@@ -90,7 +90,7 @@
      "slot": 7,
      "unit": "g1-hundreds-chart-skip-counting",
      "unitSlug": "the-hundreds-chart-and-skip-counting-grade-1-unit",
-     "lesson": 4,
+     "lesson": 5,
      "key": "1:skip-counting",
      "title": "Count by tens, fives, and twos",
      "type": "G1-123",
@@ -536,7 +536,7 @@
      "slot": 3,
      "unit": "g1-add-subtract-within-10",
      "unitSlug": "addition-and-subtraction-within-10-grade-1-unit",
-     "lesson": 7,
+     "lesson": 8,
      "key": "1:fluency-within-20",
      "title": "Fact fluency within 10",
      "type": "G1-214",
@@ -577,7 +577,7 @@
        "4c910cd4cd29af24"
       ],
       [
-       "27f2ed8773742b25"
+       "2de57e4886634962"
       ],
       [
        "4ee814b810c99b1d",
@@ -597,10 +597,10 @@
        "08a0779b228ec24b"
       ],
       [
-       "77dcffdef583ec86"
+       "918998c3f440ccfc"
       ],
       [
-       "969ca070e7fcbe2f",
+       "659083bf1521c6c0",
        "73d02f70f77a666f"
       ],
       [
@@ -622,12 +622,12 @@
       ],
       [
        [
-        "tk:900347fddff91743"
+        "tk:f62ef31bacc8dc93"
        ]
       ],
       [
        [
-        "tk:b376b9b9fe3634b2"
+        "tk:d9c8fd0c45195f5b"
        ],
        [
         "tk:492bbb7812d058d0"
@@ -676,7 +676,7 @@
        "w − w = ? ·1"
       ],
       [
-       "w − w = ?",
+       "w + w = ?",
        "w − w = ?"
       ],
       [
@@ -693,7 +693,7 @@
        5
       ],
       [
-       7
+       8
       ],
       [
        9,
@@ -716,11 +716,11 @@
        "41134265c7409c55"
       ],
       [
-       "2de57e4886634962"
+       "0d00285b5c95ab18"
       ],
       [
-       "47e19efe58796ad1",
-       "75326a230b1a494d"
+       "c1bcf4d6bf2022af",
+       "851c626c8407fe48"
       ],
       [
        "5a27432f75b98e38"
@@ -736,11 +736,11 @@
        "a6483332b21602da"
       ],
       [
-       "918998c3f440ccfc"
+       "e309516963bf1235"
       ],
       [
-       "efd66719ad250c48",
-       "58feab4ae10be945"
+       "31b3a31343b5c261",
+       "75c0b4f146808713"
       ],
       [
        "b1b835efa27ee908"
@@ -761,15 +761,15 @@
       ],
       [
        [
-        "tk:f62ef31bacc8dc93"
+        "tk:eb46c5b6464e1db4"
        ]
       ],
       [
        [
-        "tk:c12960823678817e"
+        "tk:c707a085d7e8cd09"
        ],
        [
-        "tk:4db4e3dac735c5f9"
+        "tk:c0ee4e64ce6f4070"
        ]
       ],
       [
@@ -815,7 +815,7 @@
        "w − w = ? ·1"
       ],
       [
-       "w − w = ?",
+       "w + w = ?",
        "w − w = ?"
       ],
       [
@@ -832,11 +832,11 @@
        4
       ],
       [
-       8
+       9
       ],
       [
        10,
-       8
+       7
       ],
       [
        20
@@ -891,7 +891,7 @@
      "slot": 3,
      "unit": "g1-hundreds-chart-skip-counting",
      "unitSlug": "the-hundreds-chart-and-skip-counting-grade-1-unit",
-     "lesson": 3,
+     "lesson": 4,
      "key": "1:one-ten-more-less",
      "title": "1 more, 1 less, 10 more, 10 less",
      "type": "G1-131",
@@ -939,7 +939,7 @@
      "slot": 7,
      "unit": "g2-place-value-to-1000",
      "unitSlug": "place-value-to-1000-grade-2-unit",
-     "lesson": 8,
+     "lesson": 9,
      "key": "2:hundred-more-less",
      "title": "100 more, 100 less",
      "type": "G2-226",
@@ -951,7 +951,7 @@
      "slot": 8,
      "unit": "g3-rounding-adding-subtracting",
      "unitSlug": "rounding-adding-and-subtracting-within-1000-grade-3-unit",
-     "lesson": 2,
+     "lesson": 3,
      "key": "3:rounding",
      "title": "Round to the nearest hundred",
      "type": "G3-388",
@@ -1421,7 +1421,7 @@
      "slot": 2,
      "unit": "g3-starting-multiplication",
      "unitSlug": "starting-multiplication-grade-3-unit",
-     "lesson": 4,
+     "lesson": 5,
      "key": "3:times-tables",
      "title": "Multiplication facts for 2 and 5",
      "type": "G3-364",

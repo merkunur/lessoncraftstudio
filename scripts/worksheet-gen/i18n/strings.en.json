@@ -9281,5 +9281,289 @@
   "G3-900": {
     "title": "How Communities Meet Their Needs",
     "instruction": "Read the table. Circle the community."
+  },
+  "G1-860": {
+    "title": "Strategies for Facts to 20",
+    "instruction": "Solve each fact and name the strategy the picture shows."
+  },
+  "G1-861": {
+    "title": "Stories for Number Sentences",
+    "instruction": "Check the story that fits each number sentence."
+  },
+  "G1-862": {
+    "title": "Measure With Two Units",
+    "instruction": "Count the units in each row. Which unit did it take more of?"
+  },
+  "G1-863": {
+    "title": "Shapes on Dot Paper",
+    "instruction": "Find the shape with the sides named. Then draw shapes on dot paper."
+  },
+  "G1-864": {
+    "title": "Spend, Save, or Give",
+    "instruction": "Read each card. Circle spend, save or give."
+  },
+  "G1-865": {
+    "title": "Quick Looks",
+    "instruction": "Look quickly. Write how many and circle how you saw it."
+  },
+  "G1-866": {
+    "title": "Count On and Count Back to 120",
+    "instruction": "Fill in the missing numbers, counting on and back."
+  },
+  "G1-867": {
+    "title": "Safe Sound Scientists",
+    "instruction": "Read each card. Circle safe or not safe."
+  },
+  "G1-868": {
+    "title": "Models of the Sky",
+    "instruction": "Check what each sky model can show and cannot show."
+  },
+  "G1-869": {
+    "title": "Listen for Evidence About Materials",
+    "instruction": "Read what each friend says. Check the evidence."
+  },
+  "G1-870": {
+    "title": "Light Inventions That Help",
+    "instruction": "Check how each light invention helps people."
+  },
+  "G1-871": {
+    "title": "Scientists Who Studied the Sky and Life",
+    "instruction": "Read about three scientists. Choose the answers."
+  },
+  "G1-872": {
+    "title": "Predict and Test Pushes and Pulls",
+    "instruction": "Check what each push or pull will do."
+  },
+  "G1-873": {
+    "title": "Heat in Everyday Life",
+    "instruction": "Circle the things that use heat."
+  },
+  "G1-874": {
+    "title": "Soil Detectives",
+    "instruction": "Read about three soils. Choose the soil for each clue."
+  },
+  "G1-875": {
+    "title": "Rocks, Soil, and Water Help Us",
+    "instruction": "Choose how each one uses rocks, soil or water."
+  },
+  "G1-876": {
+    "title": "Living and Nonliving in a Terrarium",
+    "instruction": "Circle living or nonliving for each card."
+  },
+  "G1-877": {
+    "title": "Food Chains",
+    "instruction": "Choose what each animal eats in the food chain."
+  },
+  "G2-840": {
+    "title": "Greater, Less, and the Open Number Line",
+    "instruction": "Choose a number greater or less. Find numbers on an open number line."
+  },
+  "G2-841": {
+    "title": "More Parts, Smaller Parts",
+    "instruction": "Compare the shaded parts of three strips."
+  },
+  "G2-842": {
+    "title": "Story Problems Within 1,000",
+    "instruction": "Solve one-step story problems."
+  },
+  "G2-843": {
+    "title": "The Missing Number Can Be Anywhere",
+    "instruction": "Use the bar model. Choose the equation and solve."
+  },
+  "G2-844": {
+    "title": "Shapes From Clues",
+    "instruction": "Find the shape for each clue. Then draw one on dot paper."
+  },
+  "G2-845": {
+    "title": "Put Shapes Together and Cut Them Apart",
+    "instruction": "Name the big shape the small shapes make."
+  },
+  "G2-846": {
+    "title": "Inches, Feet, and Centimeters",
+    "instruction": "Count the inch tiles and the centimeter cubes."
+  },
+  "G2-847": {
+    "title": "What the Graph Tells Us",
+    "instruction": "Check the sentences the bar graph shows."
+  },
+  "G2-848": {
+    "title": "Saving, Deposits, and Withdrawals",
+    "instruction": "Fill in the savings table week by week."
+  },
+  "G2-849": {
+    "title": "Spend or Save, Borrow With Care",
+    "instruction": "Sort the cards: spending or saving."
+  },
+  "G2-850": {
+    "title": "Safe Material Tests",
+    "instruction": "Read each card. Circle safe or not safe."
+  },
+  "G2-851": {
+    "title": "Materials That Solve Problems",
+    "instruction": "Check how each invention helps people."
+  },
+  "G2-852": {
+    "title": "Natural or Human-Made",
+    "instruction": "Circle natural or human-made for each card."
+  },
+  "G2-853": {
+    "title": "Models of Land and Water",
+    "instruction": "Check what each land and water model shows."
+  },
+  "G2-854": {
+    "title": "Claims and Evidence About Heating and Cooling",
+    "instruction": "Check the evidence for each claim."
+  },
+  "G2-855": {
+    "title": "Scientists Who Help Us Understand",
+    "instruction": "Read about four scientists. Choose the answers."
+  },
+  "G2-856": {
+    "title": "Build a Food Chain",
+    "instruction": "Circle producer or consumer for each card."
+  },
+  "G2-857": {
+    "title": "Body Parts for Food, Water, and Air",
+    "instruction": "Check how each animal’s body part helps it."
+  },
+  "G2-858": {
+    "title": "Pushes That Change Shape and Motion",
+    "instruction": "Check what each push or collision does."
+  },
+  "G2-859": {
+    "title": "Quiet and Loud Sounds",
+    "instruction": "Circle quiet or loud for each sound."
+  },
+  "G2-860": {
+    "title": "The Sun, the Moon, and Telescopes",
+    "instruction": "Check what is true about the Sun and the Moon."
+  },
+  "G3-905": {
+    "title": "Place Value to 100,000",
+    "instruction": "Check the expanded form, then circle the missing place value and the right sign."
+  },
+  "G3-906": {
+    "title": "Work, Skills, Income, and Credit",
+    "instruction": "Check how skills and work connect to income."
+  },
+  "G3-907": {
+    "title": "Scarcity, Price, and Planned Spending",
+    "instruction": "Choose what happens to the price."
+  },
+  "G3-908": {
+    "title": "Savings Plans and Money Decisions",
+    "instruction": "Solve savings plan problems."
+  },
+  "G3-909": {
+    "title": "Multiply With Partial Products",
+    "instruction": "Use the area model to find the partial products."
+  },
+  "G3-910": {
+    "title": "Times as Many",
+    "instruction": "Use the bar model. Choose the expression."
+  },
+  "G3-911": {
+    "title": "Faces, Edges, and Vertices",
+    "instruction": "Name each solid and say if it has a curved surface."
+  },
+  "G3-912": {
+    "title": "Fractions as Sums of Unit Fractions",
+    "instruction": "Check the sum of unit fractions for each fraction."
+  },
+  "G3-913": {
+    "title": "Safety Equipment in Science",
+    "instruction": "Choose the safety equipment for each job."
+  },
+  "G3-914": {
+    "title": "Plan a Push and Pull Test",
+    "instruction": "Check what changes the motion and what to keep the same."
+  },
+  "G3-915": {
+    "title": "Ramps, Speed, and Energy",
+    "instruction": "Read the ramp table. Choose the answers."
+  },
+  "G3-916": {
+    "title": "Models of the Sun, Earth, and Moon",
+    "instruction": "Choose what orbits what and how long it takes."
+  },
+  "G3-917": {
+    "title": "Discoveries That Changed the World",
+    "instruction": "Check how each discovery helps."
+  },
+  "G3-918": {
+    "title": "Where Scientists Learn and Work",
+    "instruction": "Check where to find out about each question."
+  },
+  "G3-919": {
+    "title": "Solids, Liquids, Gases, and Changes",
+    "instruction": "Sort solids, liquids and gases."
+  },
+  "G3-920": {
+    "title": "Energy All Around Us",
+    "instruction": "Sort light, sound, thermal and mechanical energy."
+  },
+  "G3-921": {
+    "title": "Combine Materials to Make Things",
+    "instruction": "Check the material for each part."
+  },
+  "G3-922": {
+    "title": "Slow and Fast Changes to Earth",
+    "instruction": "Sort slow and fast changes."
+  },
+  "G3-923": {
+    "title": "Use and Save Natural Resources",
+    "instruction": "Check how people use each resource."
+  },
+  "G3-924": {
+    "title": "Migration, Hibernation, and Dormancy",
+    "instruction": "Sort migration, hibernation and dormancy."
+  },
+  "G3-925": {
+    "title": "Energy Flows in a Food Chain",
+    "instruction": "Put the food chain in order and check where energy comes from."
+  },
+  "G3-926": {
+    "title": "Weather in Four Texas Cities",
+    "instruction": "Read the weather table. Find the warmest and the coldest city."
+  },
+  "K-820": {
+    "title": "Greater Than, Less Than, Equal To",
+    "instruction": "Circle the greater or the less number in each pair (numbers to 10)."
+  },
+  "K-821": {
+    "title": "Show How You Solved It",
+    "instruction": "Listen to each adding story. Show it, solve it and tell how."
+  },
+  "K-822": {
+    "title": "Flat Shapes on Solid Shapes",
+    "instruction": "Circle the flat shape each thing stamps."
+  },
+  "K-823": {
+    "title": "Make a Picture Graph",
+    "instruction": "Count two kinds of pictures and make a picture graph."
+  },
+  "K-824": {
+    "title": "Money From Work or a Gift",
+    "instruction": "Listen to each card. Circle “income” or “gift.”"
+  },
+  "K-825": {
+    "title": "Safe Scientists",
+    "instruction": "Listen to each card. Circle a face: safe or not safe."
+  },
+  "K-826": {
+    "title": "What a Model Can Show",
+    "instruction": "Listen to each question about a model. Check the best answer."
+  },
+  "K-827": {
+    "title": "Good Science Listeners",
+    "instruction": "Listen to each card. Circle a face for good listening."
+  },
+  "K-828": {
+    "title": "Inventions That Help and Three Scientists",
+    "instruction": "Listen to each question. Circle the invention that helps."
+  },
+  "K-829": {
+    "title": "Look Closely at Rocks",
+    "instruction": "Listen to each question. Circle one of two rocks."
   }
 }

@@ -9,7 +9,7 @@
    "subject": "math",
    "title": "Addition and Subtraction Within 10",
    "metaTitle": "Addition and Subtraction Within 10: Grade 1 Lesson Plans",
-   "metaDescription": "A four-week Grade 1 math unit: 7 lessons on adding and subtracting within 10, each with a teacher note, practice pages, and on-screen practice.",
+   "metaDescription": "A four-week Grade 1 math unit: 8 lessons on adding and subtracting within 10 and quick looks, each with a teacher note, practice pages, and screen practice.",
    "weeks": 4,
    "lessons": [
     {
@@ -19,6 +19,12 @@
       "G1-110"
      ],
      "activity": null
+    },
+    {
+     "point": "1:quick-looks",
+     "types": [
+      "G1-865"
+     ]
     },
     {
      "point": "1:subtract-cross-out",
@@ -326,8 +332,8 @@
    "subject": "math",
    "title": "Shapes All Around",
    "metaTitle": "Kindergarten Math Lesson Plans: Shapes All Around",
-   "metaDescription": "A three-week Kindergarten math unit: 7 lessons on naming shapes, counting sides, flat and solid shapes, naming solids, tangrams, mirror pictures, and drawing.",
-   "weeks": 3,
+   "metaDescription": "A four-week Kindergarten math unit: 8 lessons on naming shapes, sides, flat and solid shapes, faces of solids, tangrams, mirror pictures, and drawing.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "K:shape-naming",
@@ -363,6 +369,12 @@
      "activity": null,
      "standards": [
       "K.G.A.2"
+     ]
+    },
+    {
+     "point": "K:faces-of-solids",
+     "types": [
+      "K-822"
      ]
     },
     {
@@ -471,7 +483,7 @@
    "subject": "math",
    "title": "Sorting, Tallies, and the Days of the Week",
    "metaTitle": "Sorting, Tallies, Days of the Week: Kindergarten Math Unit",
-   "metaDescription": "A three-week Kindergarten math unit: 5 lessons on counting each kind, tally marks, estimating, heavier and lighter, and the days of the week.",
+   "metaDescription": "A three-week Kindergarten math unit: 6 lessons on counting each kind, tally marks, picture graphs, estimating, heavier and lighter, and the days of the week.",
    "weeks": 3,
    "lessons": [
     {
@@ -486,6 +498,12 @@
      "types": [
       "K-014",
       "K-015"
+     ]
+    },
+    {
+     "point": "K:make-a-picture-graph",
+     "types": [
+      "K-823"
      ]
     },
     {
@@ -517,7 +535,7 @@
    "subject": "math",
    "title": "Adding and Taking Away Within 10",
    "metaTitle": "Adding and Taking Away Within 10: Kindergarten Lesson Plans",
-   "metaDescription": "A three-week Kindergarten math unit: 5 lessons on putting two groups together, taking away on a ten-frame, and adding, take-away, and put-together stories.",
+   "metaDescription": "A three-week Kindergarten math unit: 6 lessons on joining groups, taking away on a ten-frame, adding and take-away stories, and telling how we solved it.",
    "weeks": 3,
    "lessons": [
     {
@@ -579,6 +597,12 @@
      "activity": null,
      "standards": [
       "K.OA.A.2"
+     ]
+    },
+    {
+     "point": "K:explain-how-i-solved",
+     "types": [
+      "K-821"
      ]
     }
    ]
@@ -684,7 +708,7 @@
    "subject": "math",
    "title": "Teen Numbers and Counting to 100",
    "metaTitle": "Teen Numbers and Counting to 100: Kindergarten Lesson Plans",
-   "metaDescription": "A four-week Kindergarten math unit: 8 lessons on teen numbers as ten and some more, counting to 100, counting on from any number, and counting by tens.",
+   "metaDescription": "A four-week Kindergarten math unit: 9 lessons on teen numbers as ten and some more, comparing numbers to 20, counting to 100, counting on, and counting by tens.",
    "weeks": 4,
    "lessons": [
     {
@@ -731,6 +755,12 @@
      "activity": null,
      "standards": [
       "K.NBT.A.1"
+     ]
+    },
+    {
+     "point": "K:compare-numbers-to-20",
+     "types": [
+      "K-820"
      ]
     },
     {
@@ -797,8 +827,8 @@
    "subject": "math",
    "title": "Doubles, Three Addends, and Addition Pyramids",
    "metaTitle": "Doubles and Three Addends: Grade 1 Math Lesson Plans",
-   "metaDescription": "A five-week Grade 1 math unit: 8 lessons on doubles, near doubles, making ten, adding to subtract, true or false equations, odd and even, and three addends.",
-   "weeks": 5,
+   "metaDescription": "A four-week Grade 1 math unit: 9 lessons on doubles, making ten, adding to subtract, naming fact strategies, true or false, odd and even, and three addends.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "1:doubles-halves",
@@ -842,6 +872,12 @@
      ]
     },
     {
+     "point": "1:fact-strategies-to-20",
+     "types": [
+      "G1-860"
+     ]
+    },
+    {
      "point": "1:true-false-equations",
      "types": [
       "G1-443"
@@ -878,7 +914,7 @@
    "subject": "math",
    "title": "Story Problems Within 20",
    "metaTitle": "Grade 1 Math Lesson Plans: Story Problems Within 20",
-   "metaDescription": "A three-week Grade 1 math unit: 5 lessons on story problems within 20: a missing part, a missing change, how many more or fewer, and three numbers to add.",
+   "metaDescription": "A three-week Grade 1 math unit: 6 lessons on story problems within 20: a missing part or change, more or fewer, three numbers, and stories for number sentences.",
    "weeks": 3,
    "lessons": [
     {
@@ -940,6 +976,12 @@
      "standardsRel": {
       "1.OA.A.2": "teaches"
      }
+    },
+    {
+     "point": "1:stories-for-number-sentences",
+     "types": [
+      "G1-861"
+     ]
     }
    ]
   },
@@ -1018,7 +1060,7 @@
    "subject": "math",
    "title": "The Hundreds Chart and Skip Counting",
    "metaTitle": "Hundreds Chart and Skip Counting: Grade 1 Math Lesson Plans",
-   "metaDescription": "A three-week Grade 1 math unit: 4 lessons on the number line, the hundreds chart, 10 more and 10 less, and skip counting, with practice pages at three levels.",
+   "metaDescription": "A three-week Grade 1 math unit: 5 lessons on the number line, the hundreds chart, counting on and back to 120, 10 more and 10 less, and skip counting.",
    "weeks": 3,
    "lessons": [
     {
@@ -1037,6 +1079,12 @@
      "standards": [
       "1.NBT.A.1",
       "1.NBT.C.5"
+     ]
+    },
+    {
+     "point": "1:count-on-back-to-120",
+     "types": [
+      "G1-866"
      ]
     },
     {
@@ -1159,8 +1207,8 @@
    "subject": "math",
    "title": "Time, Calendar, and Coins",
    "metaTitle": "Grade 1 Math Lesson Plans: Time, Calendar, and Coins",
-   "metaDescription": "A four-week Grade 1 math unit: 6 lessons on time to the hour and half hour, matching clocks, the calendar, ordinal numbers, and counting coins.",
-   "weeks": 4,
+   "metaDescription": "A three-week Grade 1 math unit: 6 lessons on time to the hour and half hour, matching clocks, the calendar, ordinal numbers, and counting coins.",
+   "weeks": 3,
    "lessons": [
     {
      "point": "1:time-read",
@@ -1220,16 +1268,22 @@
    "status": "live",
    "grade": "1",
    "subject": "math",
-   "title": "Shapes, Measuring, and Graphs",
-   "metaTitle": "Grade 1 Math Lesson Plans: Shapes, Measuring, and Graphs",
-   "metaDescription": "A five-week Grade 1 math unit: 9 lessons on shapes, tangram puzzles, measuring length, sorting, picture and bar graphs, patterns, and halves and fourths.",
-   "weeks": 5,
+   "title": "Shapes and Measuring",
+   "metaTitle": "Grade 1 Math Lesson Plans: Shapes and Measuring",
+   "metaDescription": "A three-week Grade 1 math unit: 6 lessons on shape sides and vertices, shapes on dot paper, tangrams, and measuring length with one and two units.",
+   "weeks": 3,
    "lessons": [
     {
      "point": "1:shape-attributes",
      "types": [
       "G1-381",
       "G1-382"
+     ]
+    },
+    {
+     "point": "1:shapes-on-dot-paper",
+     "types": [
+      "G1-863"
      ]
     },
     {
@@ -1262,6 +1316,24 @@
       "1.MD.A.2"
      ]
     },
+    {
+     "point": "1:units-give-different-numbers",
+     "types": [
+      "G1-862"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g1-graphs-patterns-equal-shares",
+   "slug": "graphs-patterns-and-equal-shares-grade-1-unit",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Graphs, Patterns, and Equal Shares",
+   "metaTitle": "Grade 1 Math Lesson Plans: Graphs, Patterns, Equal Shares",
+   "metaDescription": "A three-week Grade 1 math unit: 5 lessons on sorting into three groups, picture graphs, bar graphs, repeating patterns, and halves and fourths of a shape.",
+   "lessons": [
     {
      "point": "1:sort-three-groups",
      "types": [
@@ -1303,7 +1375,8 @@
       "1.G.A.3"
      ]
     }
-   ]
+   ],
+   "weeks": 3
   },
   {
    "id": "g2-fact-strategies-within-20",
@@ -1398,7 +1471,7 @@
    "subject": "math",
    "title": "Place Value to 1,000",
    "metaTitle": "Grade 2 Math Lesson Plans: Place Value to 1,000",
-   "metaDescription": "A four-week Grade 2 math unit: 8 lessons that review tens and ones and skip counting, then teach hundreds, expanded form, comparing, and 100 more and 100 less.",
+   "metaDescription": "A four-week Grade 2 math unit: 9 lessons on tens and ones, skip counting, hundreds, expanded form, comparing, the open number line, and 100 more and 100 less.",
    "weeks": 4,
    "lessons": [
     {
@@ -1470,6 +1543,12 @@
      ]
     },
     {
+     "point": "2:greater-less-open-number-line",
+     "types": [
+      "G2-840"
+     ]
+    },
+    {
      "point": "2:hundred-more-less",
      "types": [
       "G2-226"
@@ -1485,8 +1564,8 @@
    "subject": "math",
    "title": "Adding and Subtracting Within 100",
    "metaTitle": "Grade 2 Math Lesson Plans: Adding and Subtracting Within 100",
-   "metaDescription": "A five-week Grade 2 math unit: 9 lessons on number lines, the hundreds chart, adding tens and ones, regrouping, and adding and subtracting in columns.",
-   "weeks": 5,
+   "metaDescription": "A four-week Grade 2 math unit: 9 lessons on number lines, the hundreds chart, adding tens and ones, regrouping, and adding and subtracting in columns.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "2:number-line-not-from-zero",
@@ -1580,7 +1659,7 @@
    "subject": "math",
    "title": "Story Problems Within 100",
    "metaTitle": "Grade 2 Math Lesson Plans: Story Problems Within 100",
-   "metaDescription": "A two-week Grade 2 math unit: 4 lessons on story problems within 100, with a bar model, an unknown start, comparing two amounts, and stories with two steps.",
+   "metaDescription": "A two-week Grade 2 math unit: 5 lessons on story problems within 100, with a bar model, an unknown start, a missing number anywhere, comparing, and two steps.",
    "weeks": 2,
    "lessons": [
     {
@@ -1601,6 +1680,12 @@
      ],
      "tool": "missing-question",
      "activity": null
+    },
+    {
+     "point": "2:missing-number-anywhere",
+     "types": [
+      "G2-843"
+     ]
     },
     {
      "point": "2:two-step-word-problems",
@@ -1631,7 +1716,7 @@
    "subject": "math",
    "title": "Adding and Subtracting Within 1,000",
    "metaTitle": "Adding and Subtracting Within 1,000: Grade 2 Lesson Plans",
-   "metaDescription": "A three-week Grade 2 math unit: 5 lessons on adding and subtracting three-digit numbers with blocks and in columns, with a new ten or hundred and across zeros.",
+   "metaDescription": "A three-week Grade 2 math unit: 6 lessons on adding and subtracting three-digit numbers with blocks and in columns, across zeros, and in story problems.",
    "weeks": 3,
    "lessons": [
     {
@@ -1688,6 +1773,12 @@
      "standards": [
       "2.NBT.B.7"
      ]
+    },
+    {
+     "point": "2:story-problems-within-1000",
+     "types": [
+      "G2-842"
+     ]
     }
    ]
   },
@@ -1697,10 +1788,10 @@
    "status": "live",
    "grade": "2",
    "subject": "math",
-   "title": "Measurement, Time, and Money",
-   "metaTitle": "Grade 2 Math Lesson Plans: Measurement, Time, and Money",
-   "metaDescription": "A five-week Grade 2 math unit: 9 lessons on measuring with a ruler and in two units, length story problems, time to five minutes, the calendar, and money.",
-   "weeks": 5,
+   "title": "Measuring Length",
+   "metaTitle": "Grade 2 Math Lesson Plans: Measuring Length",
+   "metaDescription": "A three-week Grade 2 math unit: 6 lessons on measuring with a ruler and in two units, inches, feet, and centimeters, estimating, and length stories.",
+   "weeks": 3,
    "lessons": [
     {
      "point": "2:measure-with-ruler",
@@ -1718,6 +1809,12 @@
      "activity": null,
      "standards": [
       "2.MD.A.2"
+     ]
+    },
+    {
+     "point": "2:inches-feet-centimeters",
+     "types": [
+      "G2-846"
      ]
     },
     {
@@ -1745,7 +1842,19 @@
      "standards": [
       "2.MD.B.5"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "id": "g2-time-and-money",
+   "slug": "time-and-money-grade-2-unit",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Time and Money",
+   "metaTitle": "Grade 2 Math Lesson Plans: Time and Money",
+   "metaDescription": "A three-week Grade 2 math unit: 4 lessons on telling time to five minutes, reading a month calendar, counting mixed coins, and shopping and making change.",
+   "lessons": [
     {
      "point": "2:time-5-min-quarter",
      "types": [
@@ -1779,7 +1888,8 @@
       "G2-289"
      ]
     }
-   ]
+   ],
+   "weeks": 3
   },
   {
    "id": "g2-graphs-and-grids",
@@ -1789,7 +1899,7 @@
    "subject": "math",
    "title": "Graphs and Grids",
    "metaTitle": "Grade 2 Math Lesson Plans: Graphs and Grids",
-   "metaDescription": "A three-week Grade 2 math unit: 6 lessons on making a graph from counts, bar graphs, reading and making line plots, picture graphs with a key, and grids.",
+   "metaDescription": "A three-week Grade 2 math unit: 7 lessons on making a graph from counts, bar graphs, line plots, picture graphs with a key, grids, and what a graph tells us.",
    "weeks": 3,
    "lessons": [
     {
@@ -1849,6 +1959,12 @@
      "types": [
       "G2-238"
      ]
+    },
+    {
+     "point": "2:what-the-graph-tells",
+     "types": [
+      "G2-847"
+     ]
     }
    ]
   },
@@ -1860,8 +1976,8 @@
    "subject": "math",
    "title": "Equal Groups and Equal Shares",
    "metaTitle": "Grade 2 Math Lesson Plans: Equal Groups and Equal Shares",
-   "metaDescription": "A five-week Grade 2 math unit: 8 lessons on odd and even, equal groups, arrays, rows and columns of squares, sharing, and halves, thirds, and fourths.",
-   "weeks": 5,
+   "metaDescription": "A four-week Grade 2 math unit: 9 lessons on odd and even, equal groups, arrays, sharing, halves, thirds, and fourths, and why more parts are smaller parts.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "2:odd-even",
@@ -1926,6 +2042,12 @@
      ]
     },
     {
+     "point": "2:more-parts-smaller-parts",
+     "types": [
+      "G2-841"
+     ]
+    },
+    {
      "point": "2:fraction-of-a-set",
      "types": [
       "G2-233"
@@ -1941,13 +2063,25 @@
    "subject": "math",
    "title": "Shapes, Solids, and Symmetry",
    "metaTitle": "Grade 2 Math Lesson Plans: Shapes, Solids, and Symmetry",
-   "metaDescription": "A three-week Grade 2 math unit: 6 lessons on sorting shapes by sides; solid shapes and their faces, edges, and vertices; and a first look at symmetry.",
-   "weeks": 3,
+   "metaDescription": "A four-week Grade 2 math unit: 8 lessons on shapes by sides, shapes from clues, putting shapes together and apart, solids, and a first look at symmetry.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "2:2d-attributes",
      "types": [
       "G2-241"
+     ]
+    },
+    {
+     "point": "2:shapes-from-clues",
+     "types": [
+      "G2-844"
+     ]
+    },
+    {
+     "point": "2:compose-decompose-shapes",
+     "types": [
+      "G2-845"
      ]
     },
     {
@@ -1996,9 +2130,15 @@
    "subject": "math",
    "title": "Rounding, Adding, and Subtracting Within 1,000",
    "metaTitle": "Rounding and Regrouping Within 1,000: Grade 3 Lesson Plans",
-   "metaDescription": "A four-week Grade 3 math unit: 7 lessons on rounding to tens and hundreds, estimating sums, regrouping, the equal sign, odd and even sums, and patterns.",
+   "metaDescription": "A four-week Grade 3 math unit: 8 lessons on place value to 100,000, rounding, estimating sums, regrouping, the equal sign, odd and even sums, and patterns.",
    "weeks": 4,
    "lessons": [
+    {
+     "point": "3:place-value-to-100000",
+     "types": [
+      "G3-905"
+     ]
+    },
     {
      "point": "2:round-to-ten",
      "types": [
@@ -2062,8 +2202,8 @@
    "subject": "math",
    "title": "Starting Multiplication",
    "metaTitle": "Grade 3 Math Lesson Plans: Starting Multiplication",
-   "metaDescription": "A three-week Grade 3 math unit: 5 lessons on equal groups and arrays, hops on a number line, turning an array, the 2 and 5 times tables, and number machines.",
-   "weeks": 3,
+   "metaDescription": "A four-week Grade 3 math unit: 7 lessons on equal groups, arrays, number line hops, times as many, times tables, partial products, and number machines.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "3:mult-equal-groups",
@@ -2086,6 +2226,12 @@
      ]
     },
     {
+     "point": "3:times-as-many",
+     "types": [
+      "G3-910"
+     ]
+    },
+    {
      "point": "3:times-tables",
      "types": [
       "G3-364",
@@ -2094,6 +2240,12 @@
      ],
      "standards": [
       "3.OA.C.7"
+     ]
+    },
+    {
+     "point": "3:multiply-in-steps",
+     "types": [
+      "G3-909"
      ]
     },
     {
@@ -2112,8 +2264,8 @@
    "subject": "math",
    "title": "Division",
    "metaTitle": "Grade 3 Math Lesson Plans: Division",
-   "metaDescription": "A four-week Grade 3 math unit: 7 lessons on sharing, making groups, fact families, the facts still to learn, hard facts, remainders, and multiplying by tens.",
-   "weeks": 4,
+   "metaDescription": "A three-week Grade 3 math unit: 7 lessons on sharing, making groups, fact families, the facts still to learn, hard facts, remainders, and multiplying by tens.",
+   "weeks": 3,
    "lessons": [
     {
      "point": "3:division-sharing",
@@ -2239,8 +2391,8 @@
    "subject": "math",
    "title": "Time, Temperature, Mass, and Liquid Volume",
    "metaTitle": "Time, Temperature, Mass, Liquid Volume: Grade 3 Lesson Plans",
-   "metaDescription": "A four-week Grade 3 math unit: 6 lessons on time to the minute, elapsed time, adding and subtracting time, a thermometer, grams on a scale, and milliliters.",
-   "weeks": 4,
+   "metaDescription": "A three-week Grade 3 math unit: 6 lessons on time to the minute, elapsed time, adding and subtracting time, a thermometer, grams on a scale, and milliliters.",
+   "weeks": 3,
    "lessons": [
     {
      "point": "3:time-to-minute",
@@ -2383,8 +2535,8 @@
    "subject": "math",
    "title": "Fractions",
    "metaTitle": "Grade 3 Math Lesson Plans: Fractions",
-   "metaDescription": "A five-week Grade 3 math unit: 9 lessons on equal parts, naming fractions, fractions on a number line, comparing, equivalent fractions, and whole numbers.",
-   "weeks": 5,
+   "metaDescription": "A three-week Grade 3 math unit: 6 lessons on equal parts, unit fractions, fractions as sums of unit fractions, rebuilding the whole, and the number line.",
+   "weeks": 3,
    "lessons": [
     {
      "point": "3:partition-equal-areas",
@@ -2397,6 +2549,12 @@
      "types": [
       "G3-315",
       "G3-316"
+     ]
+    },
+    {
+     "point": "3:fractions-sums-of-unit-fractions",
+     "types": [
+      "G3-912"
      ]
     },
     {
@@ -2424,7 +2582,19 @@
      "types": [
       "G3-317"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "id": "g3-comparing-equivalent-fractions",
+   "slug": "comparing-and-equivalent-fractions-grade-3-unit",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Comparing and Equivalent Fractions",
+   "metaTitle": "Grade 3 Lesson Plans: Comparing and Equivalent Fractions",
+   "metaDescription": "A two-week Grade 3 math unit: 4 lessons on comparing fractions of the same whole, equivalent fractions, whole numbers as fractions, and a fraction of a set.",
+   "lessons": [
     {
      "point": "3:compare-fractions",
      "types": [
@@ -2462,7 +2632,8 @@
       "G3-320"
      ]
     }
-   ]
+   ],
+   "weeks": 2
   },
   {
    "id": "g3-shapes-and-data",
@@ -2472,7 +2643,7 @@
    "subject": "math",
    "title": "Shapes and Data",
    "metaTitle": "Grade 3 Math Lesson Plans: Shapes and Data",
-   "metaDescription": "A four-week Grade 3 math unit: 6 lessons on right angles, rectangles and squares, symmetry, scaled graphs, line plots, and measuring to the quarter inch.",
+   "metaDescription": "A four-week Grade 3 math unit: 7 lessons on right angles, rectangles and squares, symmetry, faces and edges, scaled graphs, line plots, and quarter inches.",
    "weeks": 4,
    "lessons": [
     {
@@ -2492,6 +2663,12 @@
      "point": "3:symmetry",
      "types": [
       "G3-342"
+     ]
+    },
+    {
+     "point": "3:faces-edges-vertices",
+     "types": [
+      "G3-911"
      ]
     },
     {
@@ -4989,12 +5166,18 @@
    "subject": "science",
    "title": "My Senses and My Body",
    "metaTitle": "Kindergarten Science Lesson Plans: My Senses and My Body",
-   "metaDescription": "A Kindergarten science unit: 4 lessons on the five senses, body parts, what a body needs to live, and living or not living, each with a hands-on routine.",
+   "metaDescription": "A Kindergarten science unit: 5 lessons on the five senses, being a safe scientist, body parts, what a body needs to live, and living or not living.",
    "lessons": [
     {
      "point": "K:five-senses",
      "types": [
       "K-355"
+     ]
+    },
+    {
+     "point": "K:safe-scientists",
+     "types": [
+      "K-825"
      ]
     },
     {
@@ -5072,7 +5255,7 @@
    "subject": "science",
    "title": "Animals and Their Homes",
    "metaTitle": "Kindergarten Science Lesson Plans: Animals and Their Homes",
-   "metaDescription": "A Kindergarten science unit: 4 lessons on where animals live, what animals eat, building a home for an animal, and how animals change the land around them.",
+   "metaDescription": "A Kindergarten science unit: 5 lessons on where animals live, what they eat, building an animal home, what a model shows, and how animals change the land.",
    "lessons": [
     {
      "point": "K:animal-groups-homes",
@@ -5094,6 +5277,12 @@
      ]
     },
     {
+     "point": "K:what-a-model-shows",
+     "types": [
+      "K-826"
+     ]
+    },
+    {
      "point": "K:animals-change-land",
      "types": [
       "K-693"
@@ -5110,7 +5299,7 @@
    "subject": "science",
    "title": "Pushes and Pulls",
    "metaTitle": "Kindergarten Science Lesson Plans: Pushes and Pulls",
-   "metaDescription": "A Kindergarten science unit: 5 lessons on pushes and pulls, harder pushes, changing direction, and building and testing ramps, each with a hands-on test.",
+   "metaDescription": "A Kindergarten science unit: 6 lessons on pushes and pulls, harder pushes, changing direction, building and testing ramps, and listening to what a friend found.",
    "lessons": [
     {
      "point": "K:push-pull",
@@ -5141,9 +5330,15 @@
      "types": [
       "K-698"
      ]
+    },
+    {
+     "point": "K:good-science-listeners",
+     "types": [
+      "K-827"
+     ]
     }
    ],
-   "weeks": 4
+   "weeks": 5
   },
   {
    "id": "k-sink-float-boats",
@@ -5223,7 +5418,7 @@
      ]
     }
    ],
-   "weeks": 4
+   "weeks": 3
   },
   {
    "id": "k-sunlight-and-earth-care",
@@ -5233,7 +5428,7 @@
    "subject": "science",
    "title": "Sunlight and Caring for Our Earth",
    "metaTitle": "Sunlight and Earth Care: Kindergarten Science Lesson Plans",
-   "metaDescription": "A Kindergarten science unit: 5 lessons on day and night, sun and shade, making shade for an ice cube, natural or made by people, and recycling and reusing.",
+   "metaDescription": "A Kindergarten science unit: 7 lessons on day and night, sun and shade, natural or made by people, rocks up close, inventions, scientists, and recycling.",
    "lessons": [
     {
      "point": "K:day-night",
@@ -5260,6 +5455,18 @@
      ]
     },
     {
+     "point": "K:observe-rocks",
+     "types": [
+      "K-829"
+     ]
+    },
+    {
+     "point": "K:inventions-and-scientists",
+     "types": [
+      "K-828"
+     ]
+    },
+    {
      "point": "K:recycling",
      "types": [
       "K-357",
@@ -5267,7 +5474,7 @@
      ]
     }
    ],
-   "weeks": 4
+   "weeks": 5
   },
   {
    "id": "k-feelings-and-friends",
@@ -5445,13 +5652,19 @@
    "subject": "science",
    "title": "Sound and Vibrations",
    "metaTitle": "Grade 1 Science Lesson Plans: Sound and Vibrations",
-   "metaDescription": "A Grade 1 science unit: 4 lessons on the five senses, how vibrations make sound, how sound makes things move, and building and testing cup telephones.",
+   "metaDescription": "A Grade 1 science unit: 7 lessons on the senses, safe sound tests, vibrations, cup telephones, testing pushes and pulls, and heat in everyday life.",
    "lessons": [
     {
      "point": "1:five-senses",
      "types": [
       "G1-357",
       "G1-358"
+     ]
+    },
+    {
+     "point": "1:safe-sound-tests",
+     "types": [
+      "G1-867"
      ]
     },
     {
@@ -5473,9 +5686,21 @@
       "G1-628"
      ],
      "days": 3
+    },
+    {
+     "point": "1:predict-test-pushes-pulls",
+     "types": [
+      "G1-872"
+     ]
+    },
+    {
+     "point": "1:heat-in-everyday-life",
+     "types": [
+      "G1-873"
+     ]
     }
    ],
-   "weeks": 4
+   "weeks": 5
   },
   {
    "id": "g1-light-shadows-signals",
@@ -5485,7 +5710,7 @@
    "subject": "science",
    "title": "Light, Shadows, and Signals",
    "metaTitle": "Grade 1 Science Lesson Plans: Light, Shadows, and Signals",
-   "metaDescription": "A Grade 1 science unit: 5 lessons on seeing only with light, what light passes through, mirrors, shadows near and far, and sending messages with light.",
+   "metaDescription": "A Grade 1 science unit: 6 lessons on seeing with light, what light passes through, mirrors, shadows near and far, messages with light, and light inventions.",
    "lessons": [
     {
      "point": "1:see-with-light",
@@ -5518,6 +5743,12 @@
       "G1-633"
      ],
      "days": 3
+    },
+    {
+     "point": "1:light-inventions",
+     "types": [
+      "G1-870"
+     ]
     }
    ],
    "weeks": 5
@@ -5530,7 +5761,7 @@
    "subject": "science",
    "title": "Weather and Sky Patterns",
    "metaTitle": "Grade 1 Science Lesson Plans: Weather and Sky Patterns",
-   "metaDescription": "A Grade 1 science unit: 6 lessons on the forecast, the Sun, Earth, and Moon, a shadow through the day, a Moon journal, the night sky, and daylight hours.",
+   "metaDescription": "A Grade 1 science unit: 8 lessons on the forecast, the Sun, Earth, and Moon, sky models, shadows, a Moon journal, the night sky, and three scientists.",
    "lessons": [
     {
      "point": "1:weather",
@@ -5544,6 +5775,12 @@
      "types": [
       "G1-378",
       "G1-391"
+     ]
+    },
+    {
+     "point": "1:models-of-the-sky",
+     "types": [
+      "G1-868"
      ]
     },
     {
@@ -5570,6 +5807,12 @@
      "types": [
       "G1-637"
      ]
+    },
+    {
+     "point": "1:scientists-sky-and-life",
+     "types": [
+      "G1-871"
+     ]
     }
    ],
    "weeks": 5
@@ -5582,7 +5825,7 @@
    "subject": "science",
    "title": "Animal Bodies, Homes, and Families",
    "metaTitle": "Animal Bodies, Homes, Families: Grade 1 Science Lesson Plans",
-   "metaDescription": "A Grade 1 science unit: 5 lessons on animal groups and coverings, body parts and their jobs, habitats, animal parents and young, and designs that copy animals.",
+   "metaDescription": "A Grade 1 science unit: 7 lessons on animal groups, body parts, habitats, a terrarium, food chains, animal parents and young, and designs that copy animals.",
    "lessons": [
     {
      "point": "1:animal-classes-coverings",
@@ -5602,6 +5845,18 @@
      "types": [
       "G1-398",
       "G1-202"
+     ]
+    },
+    {
+     "point": "1:terrarium-living-nonliving",
+     "types": [
+      "G1-876"
+     ]
+    },
+    {
+     "point": "1:food-chains",
+     "types": [
+      "G1-877"
      ]
     },
     {
@@ -5658,7 +5913,7 @@
      ]
     }
    ],
-   "weeks": 4
+   "weeks": 3
   },
   {
    "id": "g1-materials-and-rafts",
@@ -5668,13 +5923,25 @@
    "subject": "science",
    "title": "Materials and Rafts",
    "metaTitle": "Grade 1 Science Lesson Plans: Materials and Rafts",
-   "metaDescription": "A Grade 1 science and engineering unit: 5 lessons on what things are made of, testing what sinks or floats, designing and testing rafts, and heavy or light.",
+   "metaDescription": "A Grade 1 science and engineering unit: 8 lessons on what things are made of, soil, rocks and water, sink or float, rafts, evidence, and heavy or light.",
    "lessons": [
     {
      "point": "1:materials-recycling",
      "types": [
       "G1-364",
       "G1-365"
+     ]
+    },
+    {
+     "point": "1:soil-detectives",
+     "types": [
+      "G1-874"
+     ]
+    },
+    {
+     "point": "1:rocks-soil-water-uses",
+     "types": [
+      "G1-875"
      ]
     },
     {
@@ -5695,6 +5962,12 @@
      "point": "1:test-two-rafts",
      "types": [
       "G1-643"
+     ]
+    },
+    {
+     "point": "1:evidence-about-materials",
+     "types": [
+      "G1-869"
      ]
     },
     {
@@ -5907,12 +6180,18 @@
    "subject": "science",
    "title": "Properties of Materials",
    "metaTitle": "Grade 2 Science Lesson Plans: Properties of Materials",
-   "metaDescription": "A Grade 2 science unit: 5 lessons on sorting by material, testing properties, shaping clay to float, the best material for a job, and building something new.",
+   "metaDescription": "A Grade 2 science unit: 8 lessons on materials, safe tests, properties, clay that floats, the best material, inventions, and natural or human-made.",
    "lessons": [
     {
      "point": "2:materials",
      "types": [
       "G2-348"
+     ]
+    },
+    {
+     "point": "2:safe-material-tests",
+     "types": [
+      "G2-850"
      ]
     },
     {
@@ -5937,13 +6216,25 @@
      "days": 3
     },
     {
+     "point": "2:materials-solve-problems",
+     "types": [
+      "G2-851"
+     ]
+    },
+    {
      "point": "2:take-apart-build",
      "types": [
       "G2-586"
      ]
+    },
+    {
+     "point": "2:natural-or-human-made",
+     "types": [
+      "G2-852"
+     ]
     }
    ],
-   "weeks": 5
+   "weeks": 6
   },
   {
    "id": "g2-land-and-water",
@@ -5953,7 +6244,7 @@
    "subject": "science",
    "title": "Land and Water on Earth",
    "metaTitle": "Grade 2 Science Lesson Plans: Land and Water on Earth",
-   "metaDescription": "A Grade 2 science unit: 4 lessons on mapping land and water, a landform model, where water is found on Earth, and a globe toss to compare water and land.",
+   "metaDescription": "A Grade 2 science unit: 5 lessons on mapping land and water, a landform model, what models show, where water is found on Earth, and a globe toss.",
    "lessons": [
     {
      "point": "2:land-water-map",
@@ -5967,6 +6258,12 @@
       "G2-588"
      ],
      "days": 3
+    },
+    {
+     "point": "2:models-of-land-water",
+     "types": [
+      "G2-853"
+     ]
     },
     {
      "point": "2:water-on-earth",
@@ -5991,7 +6288,7 @@
    "subject": "science",
    "title": "Earth Changes, Fast and Slow",
    "metaTitle": "Grade 2 Science Lesson Plans: Earth Changes, Fast and Slow",
-   "metaDescription": "A Grade 2 science unit: 6 lessons on day and night, the Moon in a month, fast and slow Earth changes, water shaping land, and ways to stop sand washing away.",
+   "metaDescription": "A Grade 2 science unit: 7 lessons on day and night, the Moon, the Sun and telescopes, fast and slow Earth changes, and water shaping the land.",
    "lessons": [
     {
      "point": "2:day-and-night",
@@ -6003,6 +6300,12 @@
      "point": "2:moon-phases",
      "types": [
       "G2-367"
+     ]
+    },
+    {
+     "point": "2:sun-moon-telescopes",
+     "types": [
+      "G2-860"
      ]
     },
     {
@@ -6032,7 +6335,7 @@
      ]
     }
    ],
-   "weeks": 6
+   "weeks": 5
   },
   {
    "id": "g2-heating-and-cooling",
@@ -6042,7 +6345,7 @@
    "subject": "science",
    "title": "Heating and Cooling",
    "metaTitle": "Grade 2 Science Lesson Plans: Heating and Cooling",
-   "metaDescription": "A Grade 2 science unit: 4 lessons on where ice melts fastest, melting and freezing, changes we cannot undo, and a claim with evidence about changing back.",
+   "metaDescription": "A Grade 2 science unit: 7 lessons on melting ice, freezing, changes we cannot undo, claims and evidence, pushes and motion, and quiet and loud sounds.",
    "lessons": [
     {
      "point": "2:ice-melt-fastest",
@@ -6068,9 +6371,27 @@
      "types": [
       "G2-598"
      ]
+    },
+    {
+     "point": "2:claims-evidence-heating-cooling",
+     "types": [
+      "G2-854"
+     ]
+    },
+    {
+     "point": "2:pushes-change-shape-motion",
+     "types": [
+      "G2-858"
+     ]
+    },
+    {
+     "point": "2:quiet-loud-sounds",
+     "types": [
+      "G2-859"
+     ]
     }
    ],
-   "weeks": 4
+   "weeks": 5
   },
   {
    "id": "g2-plants-and-pollinators",
@@ -6117,7 +6438,7 @@
      ]
     }
    ],
-   "weeks": 5
+   "weeks": 4
   },
   {
    "id": "g2-habitats",
@@ -6127,13 +6448,19 @@
    "subject": "science",
    "title": "Habitats: Many Kinds of Life",
    "metaTitle": "Grade 2 Science Lesson Plans: Habitats: Many Kinds of Life",
-   "metaDescription": "A Grade 2 science unit: 4 lessons on habitats and adaptations, a schoolyard survey, comparing desert, rain forest, and ocean, and plant habitats.",
+   "metaDescription": "A Grade 2 science unit: 7 lessons on habitats, body parts for food and air, a schoolyard survey, comparing habitats, food chains, plants, and scientists.",
    "lessons": [
     {
      "point": "2:habitats-adaptations",
      "types": [
       "G2-380",
       "G2-381"
+     ]
+    },
+    {
+     "point": "2:body-parts-food-water-air",
+     "types": [
+      "G2-857"
      ]
     },
     {
@@ -6150,13 +6477,25 @@
      ]
     },
     {
+     "point": "2:food-chains",
+     "types": [
+      "G2-856"
+     ]
+    },
+    {
      "point": "2:plants-for-habitats",
      "types": [
       "G2-604"
      ]
+    },
+    {
+     "point": "2:scientists-who-help",
+     "types": [
+      "G2-855"
+     ]
     }
    ],
-   "weeks": 4
+   "weeks": 5
   },
   {
    "id": "g2-healthy-choices-and-goals",
@@ -6418,7 +6757,7 @@
    "subject": "science",
    "title": "Forces and Motion",
    "metaTitle": "Grade 3 Science Lesson Plans: Forces and Motion",
-   "metaDescription": "A Grade 3 science unit: 4 lessons on running a fair test, balanced and unbalanced forces, predicting the swings of a pendulum, and how friction slows a car.",
+   "metaDescription": "A Grade 3 science unit: 6 lessons on running a fair test, safety equipment, balanced forces, planning a push test, a pendulum, and friction.",
    "lessons": [
     {
      "point": "3:investigation",
@@ -6427,11 +6766,23 @@
      ]
     },
     {
+     "point": "3:safety-equipment",
+     "types": [
+      "G3-913"
+     ]
+    },
+    {
      "point": "3:balanced-forces",
      "types": [
       "G3-581"
      ],
      "days": 3
+    },
+    {
+     "point": "3:plan-push-pull-test",
+     "types": [
+      "G3-914"
+     ]
     },
     {
      "point": "3:predict-the-swing",
@@ -6457,7 +6808,7 @@
    "subject": "science",
    "title": "Magnets and Static Electricity",
    "metaTitle": "Grade 3 Science Lesson Plans: Magnets and Static Electricity",
-   "metaDescription": "A Grade 3 science unit: 5 lessons on static electricity, what magnets pull, magnet force from a distance, and designing a magnet solution to a problem.",
+   "metaDescription": "A Grade 3 science unit: 6 lessons on static electricity, what magnets pull, magnet force from a distance, a magnet design, and discoveries that help.",
    "lessons": [
     {
      "point": "3:static-electricity",
@@ -6490,9 +6841,52 @@
       "G3-588"
      ],
      "days": 3
+    },
+    {
+     "point": "3:discoveries-changed-world",
+     "types": [
+      "G3-917"
+     ]
     }
    ],
-   "weeks": 5
+   "weeks": 4
+  },
+  {
+   "id": "g3-matter-and-energy",
+   "slug": "matter-and-energy-grade-3-unit",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Matter and Energy",
+   "metaTitle": "Grade 3 Science Lesson Plans: Matter and Energy",
+   "metaDescription": "A Grade 3 science unit: 4 lessons on solids, liquids, and gases and how heat changes them, combining materials, forms of energy, and ramps and speed.",
+   "lessons": [
+    {
+     "point": "3:states-of-matter-changes",
+     "types": [
+      "G3-919"
+     ]
+    },
+    {
+     "point": "3:combine-materials",
+     "types": [
+      "G3-921"
+     ]
+    },
+    {
+     "point": "3:energy-all-around",
+     "types": [
+      "G3-920"
+     ]
+    },
+    {
+     "point": "3:ramps-speed-energy",
+     "types": [
+      "G3-915"
+     ]
+    }
+   ],
+   "weeks": 3
   },
   {
    "id": "g3-weather-and-climate",
@@ -6502,7 +6896,7 @@
    "subject": "science",
    "title": "Weather and Climate",
    "metaTitle": "Grade 3 Science Lesson Plans: Weather and Climate",
-   "metaDescription": "A Grade 3 science unit: 7 lessons on weather data, seasonal weather, the water cycle, world climates, designs that reduce weather damage, and a fair test.",
+   "metaDescription": "A Grade 3 science unit: 8 lessons on weather data, weather in four cities, seasons, the water cycle, climates, designs against weather damage, and a fair test.",
    "lessons": [
     {
      "point": "3:weather-data",
@@ -6510,6 +6904,12 @@
       "G3-589"
      ],
      "days": 3
+    },
+    {
+     "point": "3:weather-in-texas-cities",
+     "types": [
+      "G3-926"
+     ]
     },
     {
      "point": "3:seasons-weather",
@@ -6551,7 +6951,45 @@
      "days": 3
     }
    ],
-   "weeks": 7
+   "weeks": 6
+  },
+  {
+   "id": "g3-earth-and-space",
+   "slug": "earth-and-space-grade-3-unit",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Earth and Space",
+   "metaTitle": "Grade 3 Science Lesson Plans: Earth and Space",
+   "metaDescription": "A Grade 3 science unit: 4 lessons on planets in order from the Sun, Earth and Moon orbits and models, slow and fast changes to the land, and saving resources.",
+   "lessons": [
+    {
+     "point": "3:planets",
+     "types": [
+      "G3-394",
+      "G3-395"
+     ]
+    },
+    {
+     "point": "3:models-sun-earth-moon",
+     "types": [
+      "G3-916"
+     ]
+    },
+    {
+     "point": "3:slow-fast-earth-changes",
+     "types": [
+      "G3-922"
+     ]
+    },
+    {
+     "point": "3:use-save-resources",
+     "types": [
+      "G3-923"
+     ]
+    }
+   ],
+   "weeks": 3
   },
   {
    "id": "g3-life-cycles-and-traits",
@@ -6561,7 +6999,7 @@
    "subject": "science",
    "title": "Life Cycles and Traits",
    "metaTitle": "Grade 3 Science Lesson Plans: Life Cycles and Traits",
-   "metaDescription": "A Grade 3 science unit: 6 lessons on butterfly and frog life cycles, flowers and seeds, raising mealworms, traits from parents and the environment, and variation.",
+   "metaDescription": "A Grade 3 science unit: 7 lessons on life cycles, flowers and seeds, raising mealworms, traits from parents and the environment, variation, and research.",
    "lessons": [
     {
      "point": "3:life-cycles-compare",
@@ -6598,9 +7036,15 @@
     {
      "point": "3:variation-in-a-group",
      "led": true
+    },
+    {
+     "point": "3:where-scientists-learn",
+     "types": [
+      "G3-918"
+     ]
     }
    ],
-   "weeks": 6
+   "weeks": 5
   },
   {
    "id": "g3-surviving-in-a-changing-world",
@@ -6610,7 +7054,7 @@
    "subject": "science",
    "title": "Surviving in a Changing World",
    "metaTitle": "Grade 3 Science Lesson Plans: Surviving in a Changing World",
-   "metaDescription": "A Grade 3 science unit: 5 lessons on animals that live in groups, camouflage, which living things survive in a habitat, fossils, and when a habitat changes.",
+   "metaDescription": "A Grade 3 science unit: 7 lessons on groups, camouflage, surviving in a habitat, migration and dormancy, fossils, a changing habitat, and food chains.",
    "lessons": [
     {
      "point": "3:animals-in-groups",
@@ -6632,6 +7076,12 @@
      ]
     },
     {
+     "point": "3:migration-hibernation-dormancy",
+     "types": [
+      "G3-924"
+     ]
+    },
+    {
      "point": "3:fossils",
      "types": [
       "G3-600"
@@ -6642,6 +7092,12 @@
      "point": "3:habitat-change",
      "types": [
       "G3-601"
+     ]
+    },
+    {
+     "point": "3:energy-in-food-chains",
+     "types": [
+      "G3-925"
      ]
     }
    ],
@@ -7043,7 +7499,7 @@
      ]
     }
    ],
-   "weeks": 7
+   "weeks": 6
   },
   {
    "id": "k-my-family",
@@ -7091,7 +7547,7 @@
    "subject": "social",
    "title": "Helpers, Needs and Wants",
    "metaTitle": "Community Helpers, Needs, Wants: Kindergarten Lesson Plans",
-   "metaDescription": "A Kindergarten social studies unit: 5 lessons on community helpers, needs and wants, how families meet them, making a choice, and goods and services.",
+   "metaDescription": "A Kindergarten social studies unit: 6 lessons on community helpers, needs and wants, how families meet them, choices, goods and services, and income or gifts.",
    "lessons": [
     {
      "point": "K:community-helpers",
@@ -7121,6 +7577,12 @@
      "point": "K:goods-and-services",
      "types": [
       "K-718"
+     ]
+    },
+    {
+     "point": "K:income-or-gift",
+     "types": [
+      "K-824"
      ]
     }
    ],
@@ -7173,7 +7635,7 @@
      ]
     }
    ],
-   "weeks": 7
+   "weeks": 6
   },
   {
    "id": "k-maps-places-getting-around",
@@ -7439,7 +7901,7 @@
    "subject": "social",
    "title": "Goods, Services and Money",
    "metaTitle": "Goods, Services and Money: Grade 1 Social Studies Unit",
-   "metaDescription": "A Grade 1 social studies unit: 5 lessons on goods and services, the many jobs behind one good, earning money, prices at the market, and saving for a goal.",
+   "metaDescription": "A Grade 1 social studies unit: 6 lessons on goods and services, jobs behind a good, earning money, prices, saving for a goal, and spend, save, or give.",
    "lessons": [
     {
      "point": "1:goods-services-near-far",
@@ -7469,6 +7931,12 @@
      "point": "1:saving-goal",
      "types": [
       "G1-668"
+     ]
+    },
+    {
+     "point": "1:spend-save-give",
+     "types": [
+      "G1-864"
      ]
     }
    ],
@@ -7533,7 +8001,7 @@
      ]
     }
    ],
-   "weeks": 6
+   "weeks": 5
   },
   {
    "id": "g2-celebrations-landmarks-symbols",
@@ -7626,7 +8094,7 @@
      ]
     }
    ],
-   "weeks": 5
+   "weeks": 4
   },
   {
    "id": "g2-communities-near-and-far",
@@ -7675,7 +8143,7 @@
      ]
     }
    ],
-   "weeks": 5
+   "weeks": 4
   },
   {
    "id": "g2-history-of-our-community",
@@ -7752,7 +8220,7 @@
    "subject": "social",
    "title": "Producers, Consumers and Money",
    "metaTitle": "Producers, Consumers and Money: Grade 2 Social Studies Unit",
-   "metaDescription": "A Grade 2 social studies unit: 7 lessons on tools and skills, producers and consumers, resources to products, costs, banks, earning and saving, and a market.",
+   "metaDescription": "A Grade 2 social studies unit: 9 lessons on tools and skills, producers and consumers, costs, banks, saving, deposits, borrowing, and a market.",
    "lessons": [
     {
      "point": "2:tools-and-skills",
@@ -7788,6 +8256,18 @@
      "point": "2:earn-spend-save",
      "types": [
       "G2-836"
+     ]
+    },
+    {
+     "point": "2:saving-deposits-withdrawals",
+     "types": [
+      "G2-848"
+     ]
+    },
+    {
+     "point": "2:spend-save-borrow",
+     "types": [
+      "G2-849"
      ]
     },
     {
@@ -7982,7 +8462,7 @@
      ]
     }
    ],
-   "weeks": 5
+   "weeks": 4
   },
   {
    "id": "g3-our-community-then-and-now",
@@ -8049,7 +8529,7 @@
      ]
     }
    ],
-   "weeks": 6
+   "weeks": 5
   },
   {
    "id": "g3-clues-from-the-past",
@@ -8102,8 +8582,8 @@
    "subject": "social",
    "title": "Money, Choices and Work",
    "metaTitle": "Money, Choices and Work: Grade 3 Social Studies Unit",
-   "metaDescription": "A Grade 3 social studies unit: 8 lessons on costs and benefits, supply and demand, incentives, specializing, money, a budget, profit, and business founders.",
-   "weeks": 5,
+   "metaDescription": "A Grade 3 social studies unit: 6 lessons on costs and benefits, supply and demand, scarcity and spending, incentives, specializing, and income and credit.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "3:benefits-and-costs",
@@ -8115,6 +8595,12 @@
      "point": "3:supply-demand-scarcity",
      "types": [
       "G3-895"
+     ]
+    },
+    {
+     "point": "3:scarcity-price-spending",
+     "types": [
+      "G3-907"
      ]
     },
     {
@@ -8130,6 +8616,24 @@
      ]
     },
     {
+     "point": "3:work-income-credit",
+     "types": [
+      "G3-906"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g3-saving-budgets-and-business",
+   "slug": "saving-budgets-and-business-grade-3-social-studies-unit",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Saving, Budgets, and Business",
+   "metaTitle": "Saving, Budgets, and Business: Grade 3 Social Studies Unit",
+   "metaDescription": "A Grade 3 social studies unit: 5 lessons on barter and money, a budget, savings plans and money decisions, profit at a fair, and business founders.",
+   "lessons": [
+    {
      "point": "3:barter-or-money",
      "types": [
       "G3-793"
@@ -8139,6 +8643,12 @@
      "point": "3:budget",
      "types": [
       "G3-894"
+     ]
+    },
+    {
+     "point": "3:savings-plans-decisions",
+     "types": [
+      "G3-908"
      ]
     },
     {
@@ -8153,7 +8663,8 @@
       "G3-896"
      ]
     }
-   ]
+   ],
+   "weeks": 3
   },
   {
    "id": "p-theme-school",
@@ -10188,7 +10699,8 @@
     "g1-hundreds-chart-skip-counting",
     "g1-adding-within-100",
     "g1-time-calendar-coins",
-    "g1-shapes-measuring-graphs"
+    "g1-shapes-measuring-graphs",
+    "g1-graphs-patterns-equal-shares"
    ]
   },
   {
@@ -10206,6 +10718,7 @@
     "g2-story-problems-within-100",
     "g2-add-subtract-within-1000",
     "g2-measurement-time-money",
+    "g2-time-and-money",
     "g2-graphs-and-grids",
     "g2-equal-groups-equal-shares",
     "g2-shapes-solids-symmetry"
@@ -10227,6 +10740,7 @@
     "g3-time-temperature-mass-volume",
     "g3-area-perimeter-volume",
     "g3-fractions",
+    "g3-comparing-equivalent-fractions",
     "g3-shapes-and-data"
    ]
   },
@@ -10326,7 +10840,7 @@
    "subject": "science",
    "title": "Kindergarten Science Scope and Sequence",
    "metaTitle": "Kindergarten Science Scope and Sequence with Pacing Guide",
-   "metaDescription": "{units} Kindergarten science units in teaching order, about {weeks} weeks of three science sessions a week, with each unit's lessons and its NGSS standards.",
+   "metaDescription": "{units} Kindergarten science units in teaching order, about {weeks} weeks of three or four science sessions a week, with each unit's lessons and its NGSS standards.",
    "units": [
     "k-senses-and-body",
     "k-weather-and-seasons",
@@ -10344,7 +10858,7 @@
    "subject": "science",
    "title": "Grade 1 Science Scope and Sequence",
    "metaTitle": "Grade 1 Science Scope and Sequence with Pacing Guide",
-   "metaDescription": "{units} Grade 1 science units in teaching order, about {weeks} weeks of three science sessions a week, with each unit's lessons and its NGSS standards.",
+   "metaDescription": "{units} Grade 1 science units in teaching order, about {weeks} weeks of three or four science sessions a week, with each unit's lessons and its NGSS standards.",
    "units": [
     "g1-sound-and-vibrations",
     "g1-light-shadows-signals",
@@ -10361,7 +10875,7 @@
    "subject": "science",
    "title": "Grade 2 Science Scope and Sequence",
    "metaTitle": "Grade 2 Science Scope and Sequence with Pacing Guide",
-   "metaDescription": "{units} Grade 2 science units in teaching order, about {weeks} weeks of three science sessions a week, with each unit's lessons and its NGSS standards.",
+   "metaDescription": "{units} Grade 2 science units in teaching order, about {weeks} weeks of three or four science sessions a week, with each unit's lessons and its NGSS standards.",
    "units": [
     "g2-properties-of-materials",
     "g2-land-and-water",
@@ -10378,11 +10892,13 @@
    "subject": "science",
    "title": "Grade 3 Science Scope and Sequence",
    "metaTitle": "Grade 3 Science Scope and Sequence with Pacing Guide",
-   "metaDescription": "{units} Grade 3 science units in teaching order, about {weeks} weeks of three science sessions a week, with each unit's lessons and its NGSS standards.",
+   "metaDescription": "{units} Grade 3 science units in teaching order, about {weeks} weeks of four science sessions a week, with each unit's lessons and its NGSS standards.",
    "units": [
     "g3-forces-and-motion",
     "g3-magnets-and-static-electricity",
+    "g3-matter-and-energy",
     "g3-weather-and-climate",
+    "g3-earth-and-space",
     "g3-life-cycles-and-traits",
     "g3-surviving-in-a-changing-world"
    ]
@@ -10443,14 +10959,15 @@
    "subject": "social",
    "title": "Grade 3 Social Studies Scope and Sequence",
    "metaTitle": "Grade 3 Social Studies Scope, Sequence and Pacing ({weeks} Weeks)",
-   "metaDescription": "{units} Grade 3 social studies units in teaching order, about {weeks} weeks of three or four social studies sessions a week, with each unit's lessons and its C3 standards.",
+   "metaDescription": "{units} Grade 3 social studies units in teaching order, about {weeks} weeks of four social studies sessions a week, with each unit's lessons and its C3 standards.",
    "units": [
     "g3-citizens-rules-and-laws",
     "g3-maps-world-and-state",
     "g3-how-our-government-works",
     "g3-our-community-then-and-now",
     "g3-clues-from-the-past",
-    "g3-money-choices-and-work"
+    "g3-money-choices-and-work",
+    "g3-saving-budgets-and-business"
    ]
   },
   {

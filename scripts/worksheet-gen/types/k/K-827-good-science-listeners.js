@@ -1,0 +1,8 @@
+/** K-827 — Good Science Listeners (English Texas batch TX3, Daily Teaching System, 2026-12-15; SCI.K.3.C; unit k-pushes-and-pulls; American English only). curr-en-tx3.js, bank data/curr-en/tx3-k.js. */
+'use strict';
+const { makeTx3Type } = require('../_shared/curr-en-tx3.js');
+module.exports = makeTx3Type({
+  id: "K-827", slug: "good-science-listeners",
+  i18n: { en: { title: "Good Science Listeners", instruction: "Listen to each card. Circle a face for good listening." } },
+});
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, "K-827"));

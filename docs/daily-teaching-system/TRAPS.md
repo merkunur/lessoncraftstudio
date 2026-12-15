@@ -15,10 +15,17 @@
   (`pacing.js` GRADE_SESSIONS 'en:social:K': 2.25 …; say "two or three sessions a week" in the plan description and
   the design's daysPerWeek). Measure with the assembler, not by hand (units share half weeks).
 - **A new unit in a plan with checks of the year needs its part in `scripts/assessments/year/<loc>.json`** (the END
-  check's blueprint lists one part per unit; T12 fails otherwise), then `build-checks --year --unit=<that check>`.
+  check's blueprint lists one part per unit; T12 fails otherwise). Do not hand-write it: once the new unit check is
+  live, run `node scripts/assessments/year/draft.js --loc=en` (hand rulings survive in `rulings`), then
+  `build-checks --year --unit=<each check whose parts changed>`.
 - **P8 swaps (`stage-f/curr-en/tx-c2/tx2/place/swap-p8d.js`)**: `--avoid=<types>` for the types the sub-plan assembler
   says have no unused page left (its page count and the asset index differ), `--anypool:<pack>:<block>` when a block
   is stuck; restore `defs/en.json` from the backup before each try. New pages → the temp-plan fetch (P4).
+  Both in one go: `bash stage-f/curr-en/tx-c2/tx3/place/swap-loop.sh <backup> <avoid csv>` (adds every type the
+  assembler refuses to the avoid list and retries), then `fetch-p4.sh <units gates log>` (fetches the P4 pages).
+- **While a builder writes the next batch, every script that loads worksheet types** (after-publish step 4,
+  build-assets, build-points, gates) throws on its half-written files: add the batch's reserved id ranges to
+  WSG_SKIP_TYPES (`stage-f/curr-en/tx-c2/tx4-skip.txt` pattern). after-publish is safe to rerun (decks.tsv adds 0).
 - **A new type's `exerciseType` must be a key of `frontend/config/topics-taxonomy.json` axes['exercise-type']**: the wave
   build throws "family key not in taxonomy" (T4 used 'coloring-page', TX2 'social-studies'). English social studies:
   geography 'maps', economics 'money', history and civics 'family'. Put it in every BUILD brief.

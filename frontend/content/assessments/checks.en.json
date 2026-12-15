@@ -16,48 +16,50 @@
     },
     {
      "part": 2,
-     "lesson": 2,
+     "lesson": 3,
      "title": "Take away: how many are left?",
      "type": "G1-103",
      "tasks": 1
     },
     {
      "part": 3,
-     "lesson": 3,
+     "lesson": 4,
      "title": "Partners that make 10",
      "type": "G1-106",
      "tasks": 1
     },
     {
      "part": 4,
-     "lesson": 4,
+     "lesson": 5,
      "title": "Count on and count back on a number line",
      "type": "G1-116",
      "tasks": 1
     },
     {
      "part": 5,
-     "lesson": 5,
+     "lesson": 6,
      "title": "Fact families to 10",
      "type": "G1-219",
      "tasks": 2
     },
     {
      "part": 6,
-     "lesson": 6,
+     "lesson": 7,
      "title": "Find the missing number",
      "type": "G1-218",
      "tasks": 2
     },
     {
      "part": 7,
-     "lesson": 7,
+     "lesson": 8,
      "title": "Fact fluency within 10",
      "type": "G1-214",
      "tasks": 2
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    2
+   ],
    "forms": {
     "A": {
      "pages": 3,
@@ -1133,14 +1135,21 @@
     {
      "part": 5,
      "lesson": 5,
+     "title": "Flat Shapes on Solid Shapes",
+     "type": "K-822",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
      "title": "Build shapes from pieces",
      "type": "K-358",
      "tasks": 1
     }
    ],
    "notCovered": [
-    6,
-    7
+    7,
+    8
    ],
    "forms": {
     "A": {
@@ -1160,6 +1169,10 @@
       ],
       [
        "cfd2c9f70b806bed"
+      ],
+      [
+       "53fc6e9cdb842b54",
+       "34c0c131c96f1d10"
       ],
       [
        "faf2f484f5689c14"
@@ -1182,6 +1195,10 @@
        3
       ],
       [
+       0,
+       2
+      ],
+      [
        1
       ]
      ],
@@ -1202,6 +1219,10 @@
        "choose 1"
       ],
       [
+       "choose 1",
+       "choose 1"
+      ],
+      [
        "choose 1"
       ]
      ],
@@ -1219,6 +1240,10 @@
        0
       ],
       [
+       0
+      ],
+      [
+       0,
        0
       ],
       [
@@ -1245,6 +1270,10 @@
        "f55124c011f7a16f"
       ],
       [
+       "819aca9e11c3fe75",
+       "19a481f371942626"
+      ],
+      [
        "2490dd6df8e811e3"
       ]
      ],
@@ -1263,6 +1292,10 @@
       ],
       [
        3
+      ],
+      [
+       0,
+       2
       ],
       [
        1
@@ -1285,6 +1318,10 @@
        "choose 1"
       ],
       [
+       "choose 1",
+       "choose 1"
+      ],
+      [
        "choose 1"
       ]
      ],
@@ -1302,6 +1339,10 @@
        0
       ],
       [
+       0
+      ],
+      [
+       0,
        0
       ],
       [
@@ -1607,15 +1648,16 @@
     },
     {
      "part": 3,
-     "lesson": 3,
+     "lesson": 4,
      "title": "Take a good guess",
      "type": "K-029",
      "tasks": 1
     }
    ],
    "notCovered": [
-    4,
-    5
+    3,
+    5,
+    6
    ],
    "forms": {
     "A": {
@@ -1763,7 +1805,9 @@
      "tasks": 1
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    6
+   ],
    "forms": {
     "A": {
      "pages": 2,
@@ -2173,34 +2217,36 @@
     },
     {
      "part": 5,
-     "lesson": 5,
+     "lesson": 6,
      "title": "Count to 50",
      "type": "K-633",
      "tasks": 1
     },
     {
      "part": 6,
-     "lesson": 6,
+     "lesson": 7,
      "title": "Count to 100 on the hundreds chart",
      "type": "G1-129",
      "tasks": 1
     },
     {
      "part": 7,
-     "lesson": 7,
+     "lesson": 8,
      "title": "Start at any number and count on",
      "type": "K-632",
      "tasks": 1
     },
     {
      "part": 8,
-     "lesson": 8,
+     "lesson": 9,
      "title": "Count by tens to 100",
      "type": "G1-123",
      "tasks": 1
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    5
+   ],
    "forms": {
     "A": {
      "pages": 3,
@@ -2469,28 +2515,29 @@
     },
     {
      "part": 5,
-     "lesson": 6,
+     "lesson": 7,
      "title": "Odd and even numbers",
      "type": "G1-369",
      "tasks": 2
     },
     {
      "part": 6,
-     "lesson": 7,
+     "lesson": 8,
      "title": "Add three groups",
      "type": "G1-112",
      "tasks": 1
     },
     {
      "part": 7,
-     "lesson": 8,
+     "lesson": 9,
      "title": "Addition pyramids (number walls)",
      "type": "G1-266",
      "tasks": 2
     }
    ],
    "notCovered": [
-    5
+    5,
+    6
    ],
    "forms": {
     "A": {
@@ -2756,6 +2803,13 @@
      "title": "Stories with three numbers",
      "type": "G1-570",
      "tasks": 1
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Stories for Number Sentences",
+     "type": "G1-861",
+     "tasks": 1
     }
    ],
    "notCovered": [],
@@ -2777,6 +2831,9 @@
       ],
       [
        "11c86d02239a8b3d"
+      ],
+      [
+       "85f2dae81f51c830"
       ]
      ],
      "pos": [
@@ -2794,6 +2851,9 @@
       ],
       [
        null
+      ],
+      [
+       1
       ]
      ],
      "kinds": [
@@ -2811,6 +2871,9 @@
       ],
       [
        "w w w w w w w, w w w w, w w w w w. w w w w w w w? + + = ?"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -2828,6 +2891,9 @@
       ],
       [
        16
+      ],
+      [
+       0
       ]
      ]
     },
@@ -2848,6 +2914,9 @@
       ],
       [
        "6f63084c09d60929"
+      ],
+      [
+       "24d9af9ee7332f84"
       ]
      ],
      "pos": [
@@ -2865,6 +2934,9 @@
       ],
       [
        null
+      ],
+      [
+       0
       ]
      ],
      "kinds": [
@@ -2882,6 +2954,9 @@
       ],
       [
        "w w w w w w w, w w w w, w w w w w. w w w w w w w? + + = ?"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -2899,6 +2974,9 @@
       ],
       [
        18
+      ],
+      [
+       0
       ]
      ]
     }
@@ -3159,20 +3237,22 @@
     },
     {
      "part": 3,
-     "lesson": 3,
+     "lesson": 4,
      "title": "1 more, 1 less, 10 more, 10 less",
      "type": "G1-131",
      "tasks": 2
     },
     {
      "part": 4,
-     "lesson": 4,
+     "lesson": 5,
      "title": "Count by tens, fives, and twos",
      "type": "G1-123",
      "tasks": 3
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    3
+   ],
    "forms": {
     "A": {
      "pages": 2,
@@ -3750,54 +3830,27 @@
     },
     {
      "part": 2,
-     "lesson": 3,
+     "lesson": 4,
      "title": "Measure length with squares",
      "type": "G1-139",
      "tasks": 1
     },
     {
      "part": 3,
-     "lesson": 5,
-     "title": "Sort into three groups",
-     "type": "G1-160",
-     "tasks": 2
-    },
-    {
-     "part": 4,
      "lesson": 6,
-     "title": "Sort, count, and read a picture graph",
-     "type": "G1-141",
-     "tasks": 1
-    },
-    {
-     "part": 5,
-     "lesson": 7,
-     "title": "Read and make a bar graph",
-     "type": "G1-143",
-     "tasks": 1
-    },
-    {
-     "part": 6,
-     "lesson": 8,
-     "title": "Patterns: two are missing",
-     "type": "G1-155",
-     "tasks": 1
-    },
-    {
-     "part": 7,
-     "lesson": 9,
-     "title": "Equal shares: fair or not?",
-     "type": "G2-232",
+     "title": "Measure With Two Units",
+     "type": "G1-862",
      "tasks": 1
     }
    ],
    "notCovered": [
     2,
-    4
+    3,
+    5
    ],
    "forms": {
     "A": {
-     "pages": 3,
+     "pages": 2,
      "cards": [
       [
        "a92013cd59f1416f"
@@ -3806,20 +3859,7 @@
        "a74c35b3cf68db87"
       ],
       [
-       "b08356729109b70f",
-       "b0fb0a08f90f6ea7"
-      ],
-      [
-       "64edd841186aeb95"
-      ],
-      [
-       "ad78eb2e7be6aa45"
-      ],
-      [
-       "042e70c435020973"
-      ],
-      [
-       "a039b3c5fd9b52d9"
+       "d64643ecab813895"
       ]
      ],
      "pos": [
@@ -3828,19 +3868,6 @@
       ],
       [
        null
-      ],
-      [
-       2,
-       0
-      ],
-      [
-       null
-      ],
-      [
-       null
-      ],
-      [
-       0
       ],
       [
        1
@@ -3853,6 +3880,153 @@
       [
        "?"
       ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       6
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "19339355456e280d"
+      ],
+      [
+       "25e935920668b53a"
+      ],
+      [
+       "77dbfd4303dc42b6"
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       null
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "?"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       7
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g1-graphs-patterns-equal-shares",
+   "slug": "graphs-patterns-and-equal-shares-grade-1-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Sort into three groups",
+     "type": "G1-160",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Sort, count, and read a picture graph",
+     "type": "G1-141",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Read and make a bar graph",
+     "type": "G1-143",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Patterns: two are missing",
+     "type": "G1-155",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Equal shares: fair or not?",
+     "type": "G2-232",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "fcfa096ad3698f88",
+       "61101c49d66141d7"
+      ],
+      [
+       "9b00e2bcf1b5dbf2"
+      ],
+      [
+       "7ff01123b9d56c85"
+      ],
+      [
+       "d876e0b56ce2427a"
+      ],
+      [
+       "120aaafd14d6e473"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ],
+     "kinds": [
       [
        "choose 1",
        "choose 1"
@@ -3871,12 +4045,6 @@
       ]
      ],
      "sizes": [
-      [
-       0
-      ],
-      [
-       6
-      ],
       [
        0,
        0
@@ -3896,40 +4064,28 @@
      ]
     },
     "B": {
-     "pages": 3,
+     "pages": 2,
      "cards": [
       [
-       "19339355456e280d"
+       "8a5788cc7c2194ad",
+       "6ecf21a95dfdb9ac"
       ],
       [
-       "25e935920668b53a"
+       "ae8f3c86bbea7264"
       ],
       [
-       "9142ad9765d3d55c",
-       "9f771389c8f7e445"
+       "b6bddf59b41e3d6d"
       ],
       [
-       "930cd05a71b8e3e5"
+       "c3482108ab46a843"
       ],
       [
-       "dbbca75f557f7e2d"
-      ],
-      [
-       "9477f6c73b5ce64b"
-      ],
-      [
-       "316f850535904886"
+       "84bf4af64f756ccd"
       ]
      ],
      "pos": [
       [
-       1
-      ],
-      [
-       null
-      ],
-      [
-       1,
+       2,
        1
       ],
       [
@@ -3942,16 +4098,10 @@
        1
       ],
       [
-       0
+       2
       ]
      ],
      "kinds": [
-      [
-       "choose 1"
-      ],
-      [
-       "?"
-      ],
       [
        "choose 1",
        "choose 1"
@@ -3970,12 +4120,6 @@
       ]
      ],
      "sizes": [
-      [
-       0
-      ],
-      [
-       7
-      ],
       [
        0,
        0
@@ -4203,7 +4347,7 @@
     },
     {
      "part": 5,
-     "lesson": 8,
+     "lesson": 9,
      "title": "100 more, 100 less",
      "type": "G2-226",
      "tasks": 2
@@ -4212,7 +4356,8 @@
    "notCovered": [
     1,
     3,
-    6
+    6,
+    8
    ],
    "forms": {
     "A": {
@@ -4650,20 +4795,22 @@
     },
     {
      "part": 3,
-     "lesson": 3,
+     "lesson": 4,
      "title": "Compare stories: more and fewer",
      "type": "G2-512",
      "tasks": 1
     },
     {
      "part": 4,
-     "lesson": 4,
+     "lesson": 5,
      "title": "Two-step stories",
      "type": "G2-511",
      "tasks": 1
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    3
+   ],
    "forms": {
     "A": {
      "pages": 2,
@@ -4814,7 +4961,8 @@
    ],
    "notCovered": [
     1,
-    3
+    3,
+    6
    ],
    "forms": {
     "A": {
@@ -4950,47 +5098,26 @@
     },
     {
      "part": 3,
-     "lesson": 4,
+     "lesson": 5,
      "title": "How much longer?",
      "type": "G2-236",
      "tasks": 1
     },
     {
      "part": 4,
-     "lesson": 5,
+     "lesson": 6,
      "title": "Length story problems",
      "type": "G2-518",
      "tasks": 1
-    },
-    {
-     "part": 5,
-     "lesson": 6,
-     "title": "Tell time to the nearest five minutes",
-     "type": "G2-249",
-     "tasks": 2
-    },
-    {
-     "part": 6,
-     "lesson": 8,
-     "title": "Count mixed coins",
-     "type": "G1-229",
-     "tasks": 2
-    },
-    {
-     "part": 7,
-     "lesson": 9,
-     "title": "Shopping with money",
-     "type": "G2-291",
-     "tasks": 2
     }
    ],
    "notCovered": [
     3,
-    7
+    4
    ],
    "forms": {
     "A": {
-     "pages": 4,
+     "pages": 2,
      "cards": [
       [
        "c5b87d5f283ec957"
@@ -5004,18 +5131,6 @@
       ],
       [
        "ec56bc8a144ce254"
-      ],
-      [
-       "143d95d3e86d0a40",
-       "698cccd6acf2e8a3"
-      ],
-      [
-       "5e20d1edf22ae299",
-       "77aee90122a452b8"
-      ],
-      [
-       "2e16647cc54ccc03",
-       "3e02f97d5cf3cfc1"
       ]
      ],
      "pos": [
@@ -5030,18 +5145,6 @@
        null
       ],
       [
-       null
-      ],
-      [
-       1,
-       2
-      ],
-      [
-       null,
-       null
-      ],
-      [
-       null,
        null
       ]
      ],
@@ -5058,18 +5161,6 @@
       ],
       [
        "? = ? w ·compare-new"
-      ],
-      [
-       "choose 1 ·0",
-       "choose 1 ·1"
-      ],
-      [
-       "w w w w w w ? ¢ ·4",
-       "w w w w w ? ¢ ·4"
-      ],
-      [
-       "w¢ w¢ w¢ w w w . w w w w w? ? ¢ ·0",
-       "w¢ w¢ w¢ w w w w w w. w w w w? ? ¢ ·1"
       ]
      ],
      "sizes": [
@@ -5085,23 +5176,11 @@
       ],
       [
        35
-      ],
-      [
-       0,
-       0
-      ],
-      [
-       76,
-       42
-      ],
-      [
-       75,
-       60
       ]
      ]
     },
     "B": {
-     "pages": 4,
+     "pages": 2,
      "cards": [
       [
        "5a07fe8395bc5818"
@@ -5115,18 +5194,6 @@
       ],
       [
        "d479d9241bc522a5"
-      ],
-      [
-       "2b31fd409b07798f",
-       "a44b51a3a4bbf6ba"
-      ],
-      [
-       "bf11b8b03af62c8a",
-       "56e9e09eeeeb22e5"
-      ],
-      [
-       "0f49bd8809a14ee6",
-       "7bb57acf0c92c876"
       ]
      ],
      "pos": [
@@ -5141,18 +5208,6 @@
        null
       ],
       [
-       null
-      ],
-      [
-       0,
-       1
-      ],
-      [
-       null,
-       null
-      ],
-      [
-       null,
        null
       ]
      ],
@@ -5169,18 +5224,6 @@
       ],
       [
        "? = ? w ·compare-new"
-      ],
-      [
-       "choose 1 ·0",
-       "choose 1 ·1"
-      ],
-      [
-       "w w w w w w ? ¢ ·4",
-       "w w w w w ? ¢ ·4"
-      ],
-      [
-       "w¢ w¢ w¢ w w w . w w w w w? ? ¢ ·0",
-       "w¢ w¢ w¢ w w w w w w. w w w w? ? ¢ ·1"
       ]
      ],
      "sizes": [
@@ -5196,18 +5239,141 @@
       ],
       [
        28
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g2-time-and-money",
+   "slug": "time-and-money-grade-2-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Tell time to the nearest five minutes",
+     "type": "G2-249",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Count mixed coins",
+     "type": "G1-229",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Shopping with money",
+     "type": "G2-291",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [
+    2
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "e4f5891d87b7a2bf",
+       "9679bd299a98c9ff"
       ],
+      [
+       "0b8f43b61ca39be4"
+      ],
+      [
+       "8de0ed5ce583fa2a"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·0",
+       "choose 1 ·1"
+      ],
+      [
+       "w w w w w w w ? ¢ ·4"
+      ],
+      [
+       "w¢ w¢ w¢ w w w w w w. w w w w? ? ¢ ·1"
+      ]
+     ],
+     "sizes": [
       [
        0,
        0
       ],
       [
-       71,
-       46
+       62
       ],
       [
-       85,
-       50
+       60
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "7b53abfc5a90af96",
+       "79adf71d9f0d689f"
+      ],
+      [
+       "1c2e7e08d84da6d6"
+      ],
+      [
+       "9788181868d39818"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·0",
+       "choose 1 ·1"
+      ],
+      [
+       "w w w w w w w ? ¢ ·4"
+      ],
+      [
+       "w¢ w¢ w¢ w w w w w w. w w w w? ? ¢ ·1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       61
+      ],
+      [
+       70
       ]
      ]
     }
@@ -5261,7 +5427,9 @@
      "tasks": 1
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    7
+   ],
    "forms": {
     "A": {
      "pages": 3,
@@ -5460,6 +5628,13 @@
     {
      "part": 4,
      "lesson": 8,
+     "title": "More Parts, Smaller Parts",
+     "type": "G2-841",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 9,
      "title": "A fraction of a group",
      "type": "G2-233",
      "tasks": 1
@@ -5487,6 +5662,9 @@
        "86926bbcac02a611"
       ],
       [
+       "c92e9cb96432310e"
+      ],
+      [
        "350b9503cc33a63e"
       ]
      ],
@@ -5498,6 +5676,9 @@
       [
        null,
        null
+      ],
+      [
+       0
       ],
       [
        0
@@ -5519,6 +5700,9 @@
        ""
       ],
       [
+       "choose 1"
+      ],
+      [
        "w w ?"
       ]
      ],
@@ -5530,6 +5714,9 @@
       [
        16,
        10
+      ],
+      [
+       0
       ],
       [
        0
@@ -5554,6 +5741,9 @@
        "e3e367719b648119"
       ],
       [
+       "e1341fd3fd469389"
+      ],
+      [
        "3fec5b8d1053d2ad"
       ]
      ],
@@ -5568,6 +5758,9 @@
       ],
       [
        2
+      ],
+      [
+       1
       ],
       [
        null
@@ -5586,6 +5779,9 @@
        ""
       ],
       [
+       "choose 1"
+      ],
+      [
        "w w ?"
       ]
      ],
@@ -5597,6 +5793,9 @@
       [
        15,
        8
+      ],
+      [
+       0
       ],
       [
        0
@@ -5623,34 +5822,42 @@
     {
      "part": 2,
      "lesson": 3,
+     "title": "Put Shapes Together and Cut Them Apart",
+     "type": "G2-845",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
      "title": "Faces, edges, and vertices (corners)",
      "type": "G2-242",
      "tasks": 2
     },
     {
-     "part": 3,
-     "lesson": 4,
+     "part": 4,
+     "lesson": 6,
      "title": "Is it a line of symmetry?",
      "type": "G2-247",
      "tasks": 2
     },
     {
-     "part": 4,
-     "lesson": 5,
+     "part": 5,
+     "lesson": 7,
      "title": "Finish the other half",
      "type": "G2-264",
      "tasks": 2
     },
     {
-     "part": 5,
-     "lesson": 6,
+     "part": 6,
+     "lesson": 8,
      "title": "Which one matches the shadow?",
      "type": "G2-347",
      "tasks": 1
     }
    ],
    "notCovered": [
-    2
+    2,
+    4
    ],
    "forms": {
     "A": {
@@ -5658,6 +5865,10 @@
      "cards": [
       [
        "620d6902a3547efc"
+      ],
+      [
+       "a96cf89ab1002a2d",
+       "582897af3b96408b"
       ],
       [
        "7cf225172c4cce20",
@@ -5680,6 +5891,10 @@
        2
       ],
       [
+       0,
+       1
+      ],
+      [
        null,
        null
       ],
@@ -5700,6 +5915,10 @@
        "w w w w w w w w w w w w"
       ],
       [
+       "choose 1",
+       "choose 1"
+      ],
+      [
        "w w w w w w w? ?",
        "w w w w w w w w? ?"
       ],
@@ -5718,6 +5937,10 @@
      "sizes": [
       [
        6
+      ],
+      [
+       0,
+       0
       ],
       [
        8,
@@ -5743,6 +5966,10 @@
        "218579d2abd2cbac"
       ],
       [
+       "fb1f21bb341bec94",
+       "da3b9f26f44be0f7"
+      ],
+      [
        "b60afda8a832e133",
        "63e2500341902b71"
       ],
@@ -5761,6 +5988,10 @@
      "pos": [
       [
        0
+      ],
+      [
+       0,
+       2
       ],
       [
        null,
@@ -5783,6 +6014,10 @@
        "w w w w w w w w w w w w"
       ],
       [
+       "choose 1",
+       "choose 1"
+      ],
+      [
        "w w w w w w w? ?",
        "w w w w w w w w? ?"
       ],
@@ -5801,6 +6036,10 @@
      "sizes": [
       [
        6
+      ],
+      [
+       0,
+       0
       ],
       [
        8,
@@ -5828,49 +6067,50 @@
    "parts": [
     {
      "part": 1,
-     "lesson": 1,
+     "lesson": 2,
      "title": "Round to the nearest ten",
      "type": "G2-346",
      "tasks": 1
     },
     {
      "part": 2,
-     "lesson": 2,
+     "lesson": 3,
      "title": "Round to the nearest hundred",
      "type": "G3-388",
      "tasks": 1
     },
     {
      "part": 3,
-     "lesson": 3,
+     "lesson": 4,
      "title": "Round, then estimate the sum",
      "type": "G3-389",
      "tasks": 2
     },
     {
      "part": 4,
-     "lesson": 4,
+     "lesson": 5,
      "title": "Add and subtract with regrouping",
      "type": "G3-357",
      "tasks": 3
     },
     {
      "part": 5,
-     "lesson": 6,
+     "lesson": 7,
      "title": "Is the sum odd or even?",
      "type": "G3-386",
      "tasks": 1
     },
     {
      "part": 6,
-     "lesson": 7,
+     "lesson": 8,
      "title": "Find the rule of a number pattern",
      "type": "G3-326",
      "tasks": 2
     }
    ],
    "notCovered": [
-    5
+    1,
+    6
    ],
    "forms": {
     "A": {
@@ -6094,7 +6334,7 @@
     },
     {
      "part": 3,
-     "lesson": 4,
+     "lesson": 5,
      "title": "Multiplication facts for 2 and 5",
      "type": "G3-364",
      "tasks": 2
@@ -6102,7 +6342,9 @@
    ],
    "notCovered": [
     2,
-    5
+    4,
+    6,
+    7
    ],
    "forms": {
     "A": {
@@ -7160,58 +7402,32 @@
     },
     {
      "part": 3,
-     "lesson": 3,
+     "lesson": 4,
      "title": "Find the whole",
      "type": "G3-321",
      "tasks": 1
     },
     {
      "part": 4,
-     "lesson": 4,
+     "lesson": 5,
      "title": "Unit fractions on the number line",
      "type": "G3-481",
      "tasks": 2
     },
     {
      "part": 5,
-     "lesson": 5,
+     "lesson": 6,
      "title": "Fractions on a number line",
      "type": "G3-317",
      "tasks": 1
-    },
-    {
-     "part": 6,
-     "lesson": 6,
-     "title": "Which fraction is greater?",
-     "type": "G3-319",
-     "tasks": 1
-    },
-    {
-     "part": 7,
-     "lesson": 7,
-     "title": "Equivalent fractions: different names, same amount",
-     "type": "G3-318",
-     "tasks": 1
-    },
-    {
-     "part": 8,
-     "lesson": 8,
-     "title": "Whole numbers as fractions",
-     "type": "G3-492",
-     "tasks": 1
-    },
-    {
-     "part": 9,
-     "lesson": 9,
-     "title": "A fraction of a group",
-     "type": "G3-320",
-     "tasks": 1
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    3
+   ],
    "forms": {
     "A": {
-     "pages": 4,
+     "pages": 2,
      "cards": [
       [
        "1de6c1274b69ccae"
@@ -7229,18 +7445,6 @@
       ],
       [
        "74e4acf9845fcf75"
-      ],
-      [
-       "346417871ad84c5d"
-      ],
-      [
-       "533bf663b29fb9f2"
-      ],
-      [
-       "1b28d0048c9a4db3"
-      ],
-      [
-       "350b9503cc33a63e"
       ]
      ],
      "pos": [
@@ -7260,18 +7464,6 @@
       ],
       [
        1
-      ],
-      [
-       0
-      ],
-      [
-       null
-      ],
-      [
-       null
-      ],
-      [
-       null
       ]
      ],
      "kinds": [
@@ -7291,18 +7483,6 @@
       ],
       [
        "w w w w w w w w"
-      ],
-      [
-       "w w w w ·top"
-      ],
-      [
-       "write 3"
-      ],
-      [
-       "w w w w w w w"
-      ],
-      [
-       "w w ?"
       ]
      ],
      "sizes": [
@@ -7322,23 +7502,11 @@
       ],
       [
        6
-      ],
-      [
-       6
-      ],
-      [
-       0
-      ],
-      [
-       6
-      ],
-      [
-       3
       ]
      ]
     },
     "B": {
-     "pages": 4,
+     "pages": 2,
      "cards": [
       [
        "b8949fe77dfbbcbc"
@@ -7356,18 +7524,6 @@
       ],
       [
        "23a078571df2a125"
-      ],
-      [
-       "a9a117ce842de56f"
-      ],
-      [
-       "86522dc6d841a31a"
-      ],
-      [
-       "722107dc57c79c0d"
-      ],
-      [
-       "2c18e96bf860ffc9"
       ]
      ],
      "pos": [
@@ -7387,18 +7543,6 @@
       ],
       [
        2
-      ],
-      [
-       1
-      ],
-      [
-       null
-      ],
-      [
-       null
-      ],
-      [
-       null
       ]
      ],
      "kinds": [
@@ -7418,18 +7562,6 @@
       ],
       [
        "w w w w w w w w"
-      ],
-      [
-       "w w w w ·top"
-      ],
-      [
-       "write 3"
-      ],
-      [
-       "w w w w w w w"
-      ],
-      [
-       "w w ?"
       ]
      ],
      "sizes": [
@@ -7449,7 +7581,151 @@
       ],
       [
        6
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g3-comparing-equivalent-fractions",
+   "slug": "comparing-and-equivalent-fractions-grade-3-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Which fraction is greater?",
+     "type": "G3-319",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Equivalent fractions: different names, same amount",
+     "type": "G3-318",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Whole numbers as fractions",
+     "type": "G3-492",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "A fraction of a group",
+     "type": "G3-320",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "5561204943ea9c82"
       ],
+      [
+       "fe266c2805707dfa"
+      ],
+      [
+       "f7b85f6ed10885eb"
+      ],
+      [
+       "350b9503cc33a63e"
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w w w w ·top"
+      ],
+      [
+       "write 3"
+      ],
+      [
+       "w w w w w w w"
+      ],
+      [
+       "w w ?"
+      ]
+     ],
+     "sizes": [
+      [
+       6
+      ],
+      [
+       0
+      ],
+      [
+       6
+      ],
+      [
+       3
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "96396766b6908d59"
+      ],
+      [
+       "2181dbe0c66ae83e"
+      ],
+      [
+       "6b0777b8e698f600"
+      ],
+      [
+       "2c18e96bf860ffc9"
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w w w w ·top"
+      ],
+      [
+       "write 3"
+      ],
+      [
+       "w w w w w w w"
+      ],
+      [
+       "w w ?"
+      ]
+     ],
+     "sizes": [
       [
        6
       ],
@@ -7494,27 +7770,29 @@
     },
     {
      "part": 4,
-     "lesson": 4,
+     "lesson": 5,
      "title": "Graphs with a scale",
      "type": "G3-333",
      "tasks": 1
     },
     {
      "part": 5,
-     "lesson": 5,
+     "lesson": 6,
      "title": "A line plot with halves",
      "type": "G3-335",
      "tasks": 1
     },
     {
      "part": 6,
-     "lesson": 6,
+     "lesson": 7,
      "title": "Measure to the nearest quarter inch",
      "type": "G3-493",
      "tasks": 1
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    4
+   ],
    "forms": {
     "A": {
      "pages": 3,
@@ -17300,20 +17578,27 @@
     {
      "part": 2,
      "lesson": 2,
-     "title": "Parts of My Body",
-     "type": "K-354",
+     "title": "Safe Scientists",
+     "type": "K-825",
      "tasks": 2
     },
     {
      "part": 3,
      "lesson": 3,
-     "title": "What Does a Body Need to Live?",
-     "type": "K-687",
+     "title": "Parts of My Body",
+     "type": "K-354",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
+     "title": "What Does a Body Need to Live?",
+     "type": "K-687",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
      "title": "Living or Not Living?",
      "type": "K-201",
      "tasks": 2
@@ -17322,11 +17607,15 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "d0ce036fb1fa47f2",
        "3a635f812431eaaf"
+      ],
+      [
+       "76178eebdea97528",
+       "8b11cf8b9c91d726"
       ],
       [
        "ff628ab6b910f57c",
@@ -17347,6 +17636,10 @@
        0
       ],
       [
+       2,
+       0
+      ],
+      [
        0,
        2
       ],
@@ -17363,6 +17656,10 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ],
       [
        "one",
@@ -17393,15 +17690,23 @@
       [
        0,
        0
+      ],
+      [
+       0,
+       0
       ]
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "45b5b76ef108a20d",
        "7088594fa1127423"
+      ],
+      [
+       "e23d9256b1673ace",
+       "806f13ec976da47e"
       ],
       [
        "17615ec312183bd6",
@@ -17422,6 +17727,10 @@
        0
       ],
       [
+       2,
+       1
+      ],
+      [
        1,
        1
       ],
@@ -17440,6 +17749,10 @@
        "one"
       ],
       [
+       "choose 1",
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -17453,6 +17766,10 @@
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -17729,6 +18046,13 @@
     {
      "part": 4,
      "lesson": 4,
+     "title": "What a Model Can Show",
+     "type": "K-826",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 5,
      "title": "Animals Change Their World",
      "type": "K-693",
      "tasks": 2
@@ -17737,7 +18061,7 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "818644929039bfef",
@@ -17750,6 +18074,9 @@
       [
        "0eeaba136c455b97",
        "b4265f4053c51b41"
+      ],
+      [
+       "3b02a418e27c99b0"
       ],
       [
        "90794dd0e4da8b65",
@@ -17767,6 +18094,9 @@
       ],
       [
        0,
+       1
+      ],
+      [
        1
       ],
       [
@@ -17788,6 +18118,9 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ]
@@ -17806,13 +18139,16 @@
        0
       ],
       [
+       0
+      ],
+      [
        0,
        0
       ]
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "a3c1fc4e39f28b89",
@@ -17825,6 +18161,9 @@
       [
        "23b29e6cc1eb419e",
        "be369882d03be5d5"
+      ],
+      [
+       "5ecee541aca1a18d"
       ],
       [
        "bd7df586b345b0fc",
@@ -17842,6 +18181,9 @@
       ],
       [
        0,
+       2
+      ],
+      [
        2
       ],
       [
@@ -17863,6 +18205,9 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ]
@@ -17878,6 +18223,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -17927,6 +18275,13 @@
      "title": "Which Ramp Works Better?",
      "type": "K-698",
      "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Good Science Listeners",
+     "type": "K-827",
+     "tasks": 1
     }
    ],
    "notCovered": [],
@@ -17953,6 +18308,9 @@
       [
        "4779b350f58bce31",
        "1eded2d8a9a51c8b"
+      ],
+      [
+       "960c86ac6bf19205"
       ]
      ],
      "pos": [
@@ -17975,6 +18333,9 @@
       [
        2,
        0
+      ],
+      [
+       1
       ]
      ],
      "kinds": [
@@ -17997,6 +18358,9 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -18018,6 +18382,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -18044,6 +18411,9 @@
       [
        "e747d17be0277e7b",
        "8dd9ed6c030e0ef3"
+      ],
+      [
+       "14625c00e5226bfb"
       ]
      ],
      "pos": [
@@ -18066,6 +18436,9 @@
       [
        2,
        1
+      ],
+      [
+       0
       ]
      ],
      "kinds": [
@@ -18088,6 +18461,9 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -18109,6 +18485,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -18566,6 +18945,20 @@
     {
      "part": 5,
      "lesson": 5,
+     "title": "Look Closely at Rocks",
+     "type": "K-829",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Inventions That Help and Three Scientists",
+     "type": "K-828",
+     "tasks": 1
+    },
+    {
+     "part": 7,
+     "lesson": 7,
      "title": "Recycle, Reuse, and Keep Earth Clean",
      "type": "K-357",
      "tasks": 2
@@ -18574,7 +18967,7 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 4,
+     "pages": 5,
      "cards": [
       [
        "29d1e9af42ca3ab9",
@@ -18591,6 +18984,13 @@
       [
        "094635027823ab99",
        "355d0efd1c8d627e"
+      ],
+      [
+       "fcdeff444da79380",
+       "28b371d006d21813"
+      ],
+      [
+       "931612c4c9d1b4e5"
       ],
       [
        "c5c6f9df8b6d95a6",
@@ -18617,6 +19017,13 @@
       [
        0,
        1
+      ],
+      [
+       1
+      ],
+      [
+       0,
+       1
       ]
      ],
      "kinds": [
@@ -18635,6 +19042,13 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1"
       ],
       [
        "one",
@@ -18661,11 +19075,18 @@
       [
        0,
        0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
       ]
      ]
     },
     "B": {
-     "pages": 4,
+     "pages": 5,
      "cards": [
       [
        "700deee405278d8a",
@@ -18682,6 +19103,13 @@
       [
        "d3d170dc717313c2",
        "91259e5bc8a3833c"
+      ],
+      [
+       "2bff3d35a0d5367f",
+       "76201a14c945704d"
+      ],
+      [
+       "7956c0f0d50c3482"
       ],
       [
        "df5aebaca021ba89",
@@ -18707,6 +19135,13 @@
       ],
       [
        2,
+       2
+      ],
+      [
+       0
+      ],
+      [
+       2,
        1
       ]
      ],
@@ -18728,6 +19163,13 @@
        "one"
       ],
       [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ]
@@ -18747,6 +19189,13 @@
       ],
       [
        0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -19607,33 +20056,57 @@
     {
      "part": 2,
      "lesson": 2,
+     "title": "Safe Sound Scientists",
+     "type": "G1-867",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
      "title": "Feel the Buzz: Vibrations Make Sound",
      "type": "G1-626",
      "tasks": 2
     },
     {
-     "part": 3,
-     "lesson": 3,
+     "part": 4,
+     "lesson": 4,
      "title": "Sound Makes Things Move",
      "type": "G1-627",
      "tasks": 2
     },
     {
-     "part": 4,
-     "lesson": 4,
+     "part": 5,
+     "lesson": 5,
      "title": "Cup Telephones",
      "type": "G1-628",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Predict and Test Pushes and Pulls",
+     "type": "G1-872",
+     "tasks": 1
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Heat in Everyday Life",
+     "type": "G1-873",
      "tasks": 2
     }
    ],
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 4,
+     "pages": 5,
      "cards": [
       [
        "eec519d3b3cb67da",
        "f3997c5b2478ca78"
+      ],
+      [
+       "2a50d4ceb0e07d90"
       ],
       [
        "9f7c6a4b0394ca93",
@@ -19646,9 +20119,27 @@
       [
        "21c8a90ca133bc64",
        "f761767afcf9137b"
+      ],
+      [
+       "b63be780f534a57c"
+      ],
+      [
+       "521ac0cbc68fa6ac",
+       "b7d8e06cfa287ec6"
       ]
      ],
      "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0
+      ],
+      [
+       1,
+       0
+      ],
       [
        0,
        2
@@ -19658,7 +20149,6 @@
        0
       ],
       [
-       0,
        2
       ],
       [
@@ -19672,8 +20162,7 @@
        "one"
       ],
       [
-       "one",
-       "one"
+       "choose 1"
       ],
       [
        "one",
@@ -19682,6 +20171,17 @@
       [
        "one",
        "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -19690,11 +20190,21 @@
        0
       ],
       [
+       0
+      ],
+      [
        0,
        0
       ],
       [
        0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -19704,11 +20214,14 @@
      ]
     },
     "B": {
-     "pages": 4,
+     "pages": 5,
      "cards": [
       [
        "051fe9f0eb160d6b",
        "cb6ec2564b0b9cb0"
+      ],
+      [
+       "e15a91e437e02c16"
       ],
       [
        "6c1983545e0d87b8",
@@ -19721,12 +20234,22 @@
       [
        "2a31fbb5fd0bb8f9",
        "92e1435da7a4251f"
+      ],
+      [
+       "afb2396f67c8b6b7"
+      ],
+      [
+       "60e21b5ea9c1e860",
+       "de9efece7b647c66"
       ]
      ],
      "pos": [
       [
        1,
        1
+      ],
+      [
+       2
       ],
       [
        1,
@@ -19738,6 +20261,13 @@
       ],
       [
        1,
+       2
+      ],
+      [
+       1
+      ],
+      [
+       2,
        2
       ]
      ],
@@ -19747,8 +20277,7 @@
        "one"
       ],
       [
-       "one",
-       "one"
+       "choose 1"
       ],
       [
        "one",
@@ -19757,6 +20286,17 @@
       [
        "one",
        "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -19765,11 +20305,21 @@
        0
       ],
       [
+       0
+      ],
+      [
        0,
        0
       ],
       [
        0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -19819,6 +20369,13 @@
      "title": "Send a Message with Light",
      "type": "G1-633",
      "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Light Inventions That Help",
+     "type": "G1-870",
+     "tasks": 1
     }
    ],
    "notCovered": [],
@@ -19845,6 +20402,9 @@
       [
        "941eeff313504ae6",
        "9af1b890ab4fb3de"
+      ],
+      [
+       "ae30ad1946d487fe"
       ]
      ],
      "pos": [
@@ -19867,6 +20427,9 @@
       [
        1,
        2
+      ],
+      [
+       0
       ]
      ],
      "kinds": [
@@ -19889,6 +20452,9 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -19910,6 +20476,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -19936,6 +20505,9 @@
       [
        "ca5f642e3a499d1b",
        "53f0196a0646a85d"
+      ],
+      [
+       "aed83c76aef2d548"
       ]
      ],
      "pos": [
@@ -19958,6 +20530,9 @@
       [
        1,
        0
+      ],
+      [
+       2
       ]
      ],
      "kinds": [
@@ -19980,6 +20555,9 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -20001,6 +20579,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -20029,30 +20610,44 @@
     {
      "part": 3,
      "lesson": 3,
+     "title": "Models of the Sky",
+     "type": "G1-868",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
      "title": "My Shadow Through the Day",
      "type": "G1-634",
      "tasks": 2
     },
     {
-     "part": 4,
-     "lesson": 4,
+     "part": 5,
+     "lesson": 5,
      "title": "Moon Journal",
      "type": "G1-635",
      "tasks": 2
     },
     {
-     "part": 5,
-     "lesson": 5,
+     "part": 6,
+     "lesson": 6,
      "title": "Stars Come Out at Night",
      "type": "G1-636",
      "tasks": 2
     },
     {
-     "part": 6,
-     "lesson": 6,
+     "part": 7,
+     "lesson": 7,
      "title": "How Long Is the Day?",
      "type": "G1-637",
      "tasks": 2
+    },
+    {
+     "part": 8,
+     "lesson": 8,
+     "title": "Scientists Who Studied the Sky and Life",
+     "type": "G1-871",
+     "tasks": 1
     }
    ],
    "notCovered": [],
@@ -20069,6 +20664,9 @@
        "15d9103d7eced41e"
       ],
       [
+       "eb8f15c732f4f601"
+      ],
+      [
        "b56dea8751ad22dc",
        "5462cb406e2a5756"
       ],
@@ -20083,6 +20681,9 @@
       [
        "9e23dac6634705fe",
        "44ef3ea684c7654b"
+      ],
+      [
+       "032acc912fc27447"
       ]
      ],
      "pos": [
@@ -20093,6 +20694,9 @@
       [
        2,
        1
+      ],
+      [
+       0
       ],
       [
        2,
@@ -20109,6 +20713,9 @@
       [
        1,
        0
+      ],
+      [
+       1
       ]
      ],
      "kinds": [
@@ -20121,8 +20728,7 @@
        "one"
       ],
       [
-       "one",
-       "one"
+       "choose 1"
       ],
       [
        "one",
@@ -20135,6 +20741,13 @@
       [
        "one",
        "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -20147,7 +20760,6 @@
        0
       ],
       [
-       0,
        0
       ],
       [
@@ -20160,6 +20772,13 @@
       ],
       [
        0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -20176,6 +20795,9 @@
        "79880d5428a3ec5e"
       ],
       [
+       "742fc0b90d438ae5"
+      ],
+      [
        "c4067d6c387c4905",
        "b2dbbd02c667fbf0"
       ],
@@ -20190,6 +20812,9 @@
       [
        "c490fd0305b3d6b2",
        "af4225d9cb93b37f"
+      ],
+      [
+       "657e81d8c92a3837"
       ]
      ],
      "pos": [
@@ -20200,6 +20825,9 @@
       [
        2,
        1
+      ],
+      [
+       2
       ],
       [
        2,
@@ -20216,6 +20844,9 @@
       [
        1,
        2
+      ],
+      [
+       0
       ]
      ],
      "kinds": [
@@ -20228,8 +20859,7 @@
        "one"
       ],
       [
-       "one",
-       "one"
+       "choose 1"
       ],
       [
        "one",
@@ -20242,6 +20872,13 @@
       [
        "one",
        "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -20254,7 +20891,6 @@
        0
       ],
       [
-       0,
        0
       ],
       [
@@ -20267,6 +20903,13 @@
       ],
       [
        0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -20302,13 +20945,27 @@
     {
      "part": 4,
      "lesson": 4,
+     "title": "Living and Nonliving in a Terrarium",
+     "type": "G1-876",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Food Chains",
+     "type": "G1-877",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "lesson": 6,
      "title": "Animal Parents and Their Young",
      "type": "G1-638",
      "tasks": 2
     },
     {
-     "part": 5,
-     "lesson": 5,
+     "part": 7,
+     "lesson": 7,
      "title": "Copy an Animal: Design a Helper",
      "type": "G1-639",
      "tasks": 2
@@ -20330,6 +20987,12 @@
       [
        "41424c7beb4b15b5",
        "4b169ce0b8c7b240"
+      ],
+      [
+       "63de77ffad6c571b"
+      ],
+      [
+       "6f6f1db17034b2a0"
       ],
       [
        "598feb4bbdf164ce",
@@ -20354,6 +21017,12 @@
        2
       ],
       [
+       2
+      ],
+      [
+       0
+      ],
+      [
        0,
        2
       ],
@@ -20376,6 +21045,12 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -20395,6 +21070,12 @@
       ],
       [
        0,
+       0
+      ],
+      [
+       0
+      ],
+      [
        0
       ],
       [
@@ -20423,6 +21104,12 @@
        "97e0a9c4679f6735"
       ],
       [
+       "4e81696b50801126"
+      ],
+      [
+       "721bb06723a5fb18"
+      ],
+      [
        "b1652fc940287536",
        "42399c232099f7c8"
       ],
@@ -20442,6 +21129,12 @@
       ],
       [
        0,
+       1
+      ],
+      [
+       0
+      ],
+      [
        1
       ],
       [
@@ -20467,6 +21160,12 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -20486,6 +21185,12 @@
       ],
       [
        0,
+       0
+      ],
+      [
+       0
+      ],
+      [
        0
       ],
       [
@@ -20703,35 +21408,62 @@
     {
      "part": 2,
      "lesson": 2,
+     "title": "Soil Detectives",
+     "type": "G1-874",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Rocks, Soil, and Water Help Us",
+     "type": "G1-875",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
      "title": "Sink or Float? Predict and Test",
      "type": "G1-204",
      "tasks": 2
     },
     {
-     "part": 3,
-     "lesson": 3,
+     "part": 5,
+     "lesson": 5,
      "title": "Design a Raft",
      "type": "G1-642",
      "tasks": 2
     },
     {
-     "part": 4,
-     "lesson": 4,
+     "part": 6,
+     "lesson": 6,
      "title": "Test Two Rafts",
      "type": "G1-643",
      "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Listen for Evidence About Materials",
+     "type": "G1-869",
+     "tasks": 1
     }
    ],
    "notCovered": [
-    5
+    8
    ],
    "forms": {
     "A": {
-     "pages": 3,
+     "pages": 4,
      "cards": [
       [
        "3786b1f7411e9d0d",
        "9297596ec1fbbbb4"
+      ],
+      [
+       "ca1ed583acd59e71"
+      ],
+      [
+       "cf273ab5f5e0fccd"
       ],
       [
        "d4e245df4b87280a",
@@ -20744,12 +21476,21 @@
       [
        "7337745e32e5daf2",
        "9eeb225465c2990f"
+      ],
+      [
+       "0e30a76fb29b36a3"
       ]
      ],
      "pos": [
       [
        2,
        1
+      ],
+      [
+       1
+      ],
+      [
+       2
       ],
       [
        0,
@@ -20762,6 +21503,9 @@
       [
        1,
        2
+      ],
+      [
+       1
       ]
      ],
      "kinds": [
@@ -20770,8 +21514,10 @@
        "one"
       ],
       [
-       "one",
-       "one"
+       "choose 1"
+      ],
+      [
+       "choose 1"
       ],
       [
        "one",
@@ -20780,6 +21526,13 @@
       [
        "one",
        "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -20788,7 +21541,9 @@
        0
       ],
       [
-       0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -20797,16 +21552,29 @@
       ],
       [
        0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
        0
       ]
      ]
     },
     "B": {
-     "pages": 3,
+     "pages": 4,
      "cards": [
       [
        "0f75936857492cd9",
        "0e2dc04758a59fce"
+      ],
+      [
+       "e55ae57d6348eb4d"
+      ],
+      [
+       "7ad9287762ef6247"
       ],
       [
        "254dc9d84916386e",
@@ -20819,11 +21587,20 @@
       [
        "b3167d4dc530e8b0",
        "f9d53098eb83f4cf"
+      ],
+      [
+       "9b19c9554c92570a"
       ]
      ],
      "pos": [
       [
        2,
+       0
+      ],
+      [
+       0
+      ],
+      [
        0
       ],
       [
@@ -20837,6 +21614,9 @@
       [
        1,
        2
+      ],
+      [
+       0
       ]
      ],
      "kinds": [
@@ -20845,8 +21625,10 @@
        "one"
       ],
       [
-       "one",
-       "one"
+       "choose 1"
+      ],
+      [
+       "choose 1"
       ],
       [
        "one",
@@ -20855,6 +21637,13 @@
       [
        "one",
        "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -20863,7 +21652,9 @@
        0
       ],
       [
-       0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -20872,6 +21663,13 @@
       ],
       [
        0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -21838,30 +22636,51 @@
     {
      "part": 2,
      "lesson": 2,
+     "title": "Safe Material Tests",
+     "type": "G2-850",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
      "title": "Describe It: Hard, Bendy, Rough, Soaks Up Water",
      "type": "G2-584",
      "tasks": 2
     },
     {
-     "part": 3,
-     "lesson": 3,
+     "part": 4,
+     "lesson": 4,
      "title": "Floating Facts: Shape the Clay",
      "type": "G2-382",
      "tasks": 2
     },
     {
-     "part": 4,
-     "lesson": 4,
+     "part": 5,
+     "lesson": 5,
      "title": "The Best Material for the Job",
      "type": "G2-585",
      "tasks": 2
     },
     {
-     "part": 5,
-     "lesson": 5,
+     "part": 6,
+     "lesson": 6,
+     "title": "Materials That Solve Problems",
+     "type": "G2-851",
+     "tasks": 1
+    },
+    {
+     "part": 7,
+     "lesson": 7,
      "title": "Take It Apart, Build Something New",
      "type": "G2-586",
      "tasks": 2
+    },
+    {
+     "part": 8,
+     "lesson": 8,
+     "title": "Natural or Human-Made",
+     "type": "G2-852",
+     "tasks": 1
     }
    ],
    "notCovered": [],
@@ -21872,6 +22691,9 @@
       [
        "43c9e7bf42774896",
        "25afb056b5017ebd"
+      ],
+      [
+       "9fe3b4d92e655ca9"
       ],
       [
        "f26a0be1ac519357",
@@ -21886,14 +22708,23 @@
        "9221787783282097"
       ],
       [
+       "1d72be6b951ac0ed"
+      ],
+      [
        "86a1c17915d39a0f",
        "be1d412215df7e0a"
+      ],
+      [
+       "b7163db50a0a99d5"
       ]
      ],
      "pos": [
       [
        0,
        2
+      ],
+      [
+       0
       ],
       [
        2,
@@ -21908,8 +22739,14 @@
        0
       ],
       [
+       2
+      ],
+      [
        1,
        0
+      ],
+      [
+       2
       ]
      ],
      "kinds": [
@@ -21918,8 +22755,7 @@
        "one"
       ],
       [
-       "one",
-       "one"
+       "choose 1"
       ],
       [
        "one",
@@ -21932,6 +22768,16 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -21940,7 +22786,6 @@
        0
       ],
       [
-       0,
        0
       ],
       [
@@ -21953,6 +22798,16 @@
       ],
       [
        0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -21963,6 +22818,9 @@
       [
        "33d217ab31aabad6",
        "479cddfd723ea90f"
+      ],
+      [
+       "8c3be041108d968a"
       ],
       [
        "afeebf4cdf8cb067",
@@ -21977,8 +22835,14 @@
        "7ca103a1ce685b15"
       ],
       [
+       "067bfc31ef39d497"
+      ],
+      [
        "425c71025a065880",
        "6de7a0c580801e5d"
+      ],
+      [
+       "d45e4f764074c3a3"
       ]
      ],
      "pos": [
@@ -21987,6 +22851,9 @@
        2
       ],
       [
+       1
+      ],
+      [
        0,
        0
       ],
@@ -21999,8 +22866,14 @@
        0
       ],
       [
+       1
+      ],
+      [
        2,
        2
+      ],
+      [
+       1
       ]
      ],
      "kinds": [
@@ -22009,8 +22882,7 @@
        "one"
       ],
       [
-       "one",
-       "one"
+       "choose 1"
       ],
       [
        "one",
@@ -22023,6 +22895,16 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -22031,7 +22913,6 @@
        0
       ],
       [
-       0,
        0
       ],
       [
@@ -22044,6 +22925,16 @@
       ],
       [
        0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -22072,13 +22963,20 @@
     {
      "part": 3,
      "lesson": 3,
+     "title": "Models of Land and Water",
+     "type": "G2-853",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
      "title": "Where Is Water on Earth?",
      "type": "G2-589",
      "tasks": 2
     },
     {
-     "part": 4,
-     "lesson": 4,
+     "part": 5,
+     "lesson": 5,
      "title": "Globe Toss: More Water or Land?",
      "type": "G2-590",
      "tasks": 2
@@ -22098,6 +22996,9 @@
        "92b761237f106a33"
       ],
       [
+       "3080fe60a6d55b60"
+      ],
+      [
        "92ba2cf457b6d880",
        "24c25410f46fde54"
       ],
@@ -22113,6 +23014,9 @@
       ],
       [
        0,
+       1
+      ],
+      [
        1
       ],
       [
@@ -22134,6 +23038,9 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -22149,6 +23056,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -22173,6 +23083,9 @@
        "97f83fa639544f8f"
       ],
       [
+       "f0e6536327da3bc5"
+      ],
+      [
        "52150b9a2d470afe",
        "10a54e940628118d"
       ],
@@ -22189,6 +23102,9 @@
       [
        2,
        1
+      ],
+      [
+       2
       ],
       [
        1,
@@ -22209,6 +23125,9 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -22224,6 +23143,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -22260,27 +23182,34 @@
     {
      "part": 3,
      "lesson": 3,
+     "title": "The Sun, the Moon, and Telescopes",
+     "type": "G2-860",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
      "title": "Fast Changes: Earthquakes, Volcanoes, Landslides",
      "type": "G2-591",
      "tasks": 2
     },
     {
-     "part": 4,
-     "lesson": 4,
+     "part": 5,
+     "lesson": 5,
      "title": "Slow Changes: Water Shapes the Land",
      "type": "G2-592",
      "tasks": 2
     },
     {
-     "part": 5,
-     "lesson": 5,
+     "part": 6,
+     "lesson": 6,
      "title": "Stop the Sand from Washing Away",
      "type": "G2-593",
      "tasks": 2
     },
     {
-     "part": 6,
-     "lesson": 6,
+     "part": 7,
+     "lesson": 7,
      "title": "Which Real Solution Is Best?",
      "type": "G2-594",
      "tasks": 2
@@ -22298,6 +23227,9 @@
       [
        "e622a4a8d63071be",
        "073f53e96e8b938a"
+      ],
+      [
+       "3f0a18f0aef4ed1b"
       ],
       [
        "4875bf43e1d9e951",
@@ -22326,6 +23258,9 @@
        1
       ],
       [
+       2
+      ],
+      [
        0,
        2
       ],
@@ -22352,6 +23287,9 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -22375,6 +23313,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -22407,6 +23348,9 @@
        "b141770eba5d6fb7"
       ],
       [
+       "30e61a767d088b6f"
+      ],
+      [
        "53a3857bafb4dca9",
        "bc3468fbe4f697a9"
       ],
@@ -22431,6 +23375,9 @@
       [
        0,
        2
+      ],
+      [
+       0
       ],
       [
        1,
@@ -22459,6 +23406,9 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -22482,6 +23432,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -22536,12 +23489,33 @@
      "title": "Can It Change Back? Make an Argument",
      "type": "G2-598",
      "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Claims and Evidence About Heating and Cooling",
+     "type": "G2-854",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Pushes That Change Shape and Motion",
+     "type": "G2-858",
+     "tasks": 1
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Quiet and Loud Sounds",
+     "type": "G2-859",
+     "tasks": 1
     }
    ],
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 4,
+     "pages": 5,
      "cards": [
       [
        "69e78f42519ae003",
@@ -22558,6 +23532,15 @@
       [
        "6c57a649655b524c",
        "d02f2e20b0617ff2"
+      ],
+      [
+       "348d665dc80e0f1d"
+      ],
+      [
+       "38a5a6c63817cbbc"
+      ],
+      [
+       "a75f7bffb442ef7b"
       ]
      ],
      "pos": [
@@ -22576,6 +23559,15 @@
       [
        2,
        1
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       2
       ]
      ],
      "kinds": [
@@ -22594,6 +23586,15 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -22612,11 +23613,20 @@
       [
        0,
        0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
       ]
      ]
     },
     "B": {
-     "pages": 4,
+     "pages": 5,
      "cards": [
       [
        "9baa8e2235b5ce41",
@@ -22633,6 +23643,15 @@
       [
        "f5b765d044d5fa24",
        "6dc9ea8666770c2b"
+      ],
+      [
+       "fa01130df80c41e0"
+      ],
+      [
+       "30489d7a95162cdc"
+      ],
+      [
+       "e108758dc6853868"
       ]
      ],
      "pos": [
@@ -22651,6 +23670,15 @@
       [
        2,
        1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       0
       ]
      ],
      "kinds": [
@@ -22669,6 +23697,15 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -22686,6 +23723,15 @@
       ],
       [
        0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
        0
       ]
      ]
@@ -22934,33 +23980,57 @@
     {
      "part": 2,
      "lesson": 2,
+     "title": "Body Parts for Food, Water, and Air",
+     "type": "G2-857",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
      "title": "Schoolyard Survey: How Many Kinds?",
      "type": "G2-602",
      "tasks": 2
     },
     {
-     "part": 3,
-     "lesson": 3,
+     "part": 4,
+     "lesson": 4,
      "title": "Compare Habitats: Desert, Rain Forest, Ocean",
      "type": "G2-603",
      "tasks": 2
     },
     {
-     "part": 4,
-     "lesson": 4,
+     "part": 5,
+     "lesson": 5,
+     "title": "Build a Food Chain",
+     "type": "G2-856",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "lesson": 6,
      "title": "Plants for Every Habitat",
      "type": "G2-604",
      "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Scientists Who Help Us Understand",
+     "type": "G2-855",
+     "tasks": 1
     }
    ],
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 3,
+     "pages": 4,
      "cards": [
       [
        "78aea54db0c8767b",
        "3436e9fec3410510"
+      ],
+      [
+       "ce886d27fc25d472"
       ],
       [
        "a9d5cf91f2eece70",
@@ -22971,14 +24041,23 @@
        "904cbdef21bcc20d"
       ],
       [
+       "abee0c4304f64c37"
+      ],
+      [
        "03a23b785df6b901",
        "e51356bcd0220fe1"
+      ],
+      [
+       "b149283287b27074"
       ]
      ],
      "pos": [
       [
        2,
        1
+      ],
+      [
+       0
       ],
       [
        0,
@@ -22989,8 +24068,14 @@
        0
       ],
       [
+       2
+      ],
+      [
        0,
        1
+      ],
+      [
+       2
       ]
      ],
      "kinds": [
@@ -22999,8 +24084,7 @@
        "one"
       ],
       [
-       "one",
-       "one"
+       "choose 1"
       ],
       [
        "one",
@@ -23009,6 +24093,16 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -23017,7 +24111,6 @@
        0
       ],
       [
-       0,
        0
       ],
       [
@@ -23026,16 +24119,29 @@
       ],
       [
        0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
        0
       ]
      ]
     },
     "B": {
-     "pages": 3,
+     "pages": 4,
      "cards": [
       [
        "c7c42366d2fd4415",
        "788c1500a3b9b811"
+      ],
+      [
+       "056eb6b26ea4d2c8"
       ],
       [
        "ff4ae1afa6cf173b",
@@ -23046,14 +24152,23 @@
        "a59f5c1f8e908f0f"
       ],
       [
+       "f84e5a99e18ba18f"
+      ],
+      [
        "51681cc09a076524",
        "b3e94b8fc78ce772"
+      ],
+      [
+       "34fc98b20aeaa29a"
       ]
      ],
      "pos": [
       [
        0,
        1
+      ],
+      [
+       2
       ],
       [
        2,
@@ -23064,8 +24179,14 @@
        0
       ],
       [
+       1
+      ],
+      [
        0,
        1
+      ],
+      [
+       0
       ]
      ],
      "kinds": [
@@ -23074,8 +24195,7 @@
        "one"
       ],
       [
-       "one",
-       "one"
+       "choose 1"
       ],
       [
        "one",
@@ -23084,6 +24204,16 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -23092,7 +24222,6 @@
        0
       ],
       [
-       0,
        0
       ],
       [
@@ -23101,6 +24230,16 @@
       ],
       [
        0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -24280,20 +25419,34 @@
     {
      "part": 2,
      "lesson": 2,
+     "title": "Safety Equipment in Science",
+     "type": "G3-913",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
      "title": "Balanced and Unbalanced Forces",
      "type": "G3-581",
      "tasks": 2
     },
     {
-     "part": 3,
-     "lesson": 3,
+     "part": 4,
+     "lesson": 4,
+     "title": "Plan a Push and Pull Test",
+     "type": "G3-914",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 5,
      "title": "Predict the Swing",
      "type": "G3-582",
      "tasks": 2
     },
     {
-     "part": 4,
-     "lesson": 4,
+     "part": 6,
+     "lesson": 6,
      "title": "Friction Slows It Down",
      "type": "G3-583",
      "tasks": 2
@@ -24309,8 +25462,14 @@
        "084c051b51f1c6b5"
       ],
       [
+       "cfaa260f427c346d"
+      ],
+      [
        "c2e5d1739e846f1c",
        "d56fec8472b2a70f"
+      ],
+      [
+       "e98ccad891f38a54"
       ],
       [
        "de712ef042ce1183",
@@ -24327,7 +25486,13 @@
        2
       ],
       [
+       2
+      ],
+      [
        0,
+       2
+      ],
+      [
        2
       ],
       [
@@ -24345,8 +25510,14 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ],
       [
        "one",
@@ -24363,7 +25534,13 @@
        0
       ],
       [
+       0
+      ],
+      [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -24384,8 +25561,14 @@
        "7979ff946d6a7ad8"
       ],
       [
+       "da55d10ccb659d46"
+      ],
+      [
        "a9040feaf63c8baa",
        "3bbd809bab135f42"
+      ],
+      [
+       "2027c13549ec3a81"
       ],
       [
        "3feabf1f11f2eaca",
@@ -24402,8 +25585,14 @@
        2
       ],
       [
+       1
+      ],
+      [
        0,
        2
+      ],
+      [
+       0
       ],
       [
        1,
@@ -24420,8 +25609,14 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ],
       [
        "one",
@@ -24438,7 +25633,13 @@
        0
       ],
       [
+       0
+      ],
+      [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -24492,6 +25693,13 @@
      "title": "Design and Compare Magnet Solutions",
      "type": "G3-588",
      "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Discoveries That Changed the World",
+     "type": "G3-917",
+     "tasks": 1
     }
    ],
    "notCovered": [],
@@ -24518,6 +25726,9 @@
       [
        "a3f67a2acfced933",
        "963b0d666fb00711"
+      ],
+      [
+       "ae623e7899107ae7"
       ]
      ],
      "pos": [
@@ -24540,6 +25751,9 @@
       [
        2,
        1
+      ],
+      [
+       0
       ]
      ],
      "kinds": [
@@ -24562,6 +25776,9 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -24583,6 +25800,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -24609,6 +25829,9 @@
       [
        "1472738548a4ea27",
        "29ecf9d3489a47ea"
+      ],
+      [
+       "d551bd6cb3d6e2c9"
       ]
      ],
      "pos": [
@@ -24630,6 +25853,9 @@
       ],
       [
        2,
+       1
+      ],
+      [
        1
       ]
      ],
@@ -24653,6 +25879,9 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -24675,6 +25904,173 @@
       [
        0,
        0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g3-matter-and-energy",
+   "slug": "matter-and-energy-grade-3-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Solids, Liquids, Gases, and Changes",
+     "type": "G3-919",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Combine Materials to Make Things",
+     "type": "G3-921",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Energy All Around Us",
+     "type": "G3-920",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Ramps, Speed, and Energy",
+     "type": "G3-915",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "956b77b12a810091",
+       "e794deba397c8e7b"
+      ],
+      [
+       "db5b0d555af18a48"
+      ],
+      [
+       "b982aaba2df033f4"
+      ],
+      [
+       "64a445e0daa86b2e"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "5db6d41d930a90e1",
+       "f8fbc0175b1fdcc7"
+      ],
+      [
+       "5eacfa9cef6d9ab4"
+      ],
+      [
+       "b27c63f6c42bf12c"
+      ],
+      [
+       "e751d7689e21c923"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       2
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
       ]
      ]
     }
@@ -24694,48 +26090,50 @@
     },
     {
      "part": 2,
-     "lesson": 2,
+     "lesson": 3,
      "title": "What Weather to Expect Each Season",
      "type": "G3-590",
      "tasks": 2
     },
     {
      "part": 3,
-     "lesson": 3,
+     "lesson": 4,
      "title": "The Water Cycle",
      "type": "G3-385",
      "tasks": 2
     },
     {
      "part": 4,
-     "lesson": 4,
+     "lesson": 5,
      "title": "Climates Around the World",
      "type": "G3-591",
      "tasks": 2
     },
     {
      "part": 5,
-     "lesson": 5,
+     "lesson": 6,
      "title": "Define a Weather Problem",
      "type": "G3-592",
      "tasks": 2
     },
     {
      "part": 6,
-     "lesson": 6,
+     "lesson": 7,
      "title": "Which Design Reduces the Damage?",
      "type": "G3-593",
      "tasks": 2
     },
     {
      "part": 7,
-     "lesson": 7,
+     "lesson": 8,
      "title": "A Fair Test: Make Our Model House Stand Up to Wind",
      "type": "G3-841",
      "tasks": 1
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    2
+   ],
    "forms": {
     "A": {
      "pages": 6,
@@ -24978,6 +26376,133 @@
    }
   },
   {
+   "unit": "g3-earth-and-space",
+   "slug": "earth-and-space-grade-3-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Models of the Sun, Earth, and Moon",
+     "type": "G3-916",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Slow and Fast Changes to Earth",
+     "type": "G3-922",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Use and Save Natural Resources",
+     "type": "G3-923",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [
+    1
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "731a4f75ef57913f"
+      ],
+      [
+       "221b6198a23050e4"
+      ],
+      [
+       "3324684e3c577664"
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "25eb6b43c3aaecd6"
+      ],
+      [
+       "9ace735e641808c0"
+      ],
+      [
+       "c89d677142e055d4"
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
    "unit": "g3-life-cycles-and-traits",
    "slug": "life-cycles-and-traits-grade-3-unit",
    "status": "live",
@@ -25016,6 +26541,13 @@
      "title": "Traits the Environment Changes",
      "type": "G3-596",
      "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Where Scientists Learn and Work",
+     "type": "G3-918",
+     "tasks": 1
     }
    ],
    "notCovered": [
@@ -25044,6 +26576,9 @@
       [
        "451f2bcc0a754989",
        "4d8a99885b198ceb"
+      ],
+      [
+       "6557ef82f06674a8"
       ]
      ],
      "pos": [
@@ -25066,6 +26601,9 @@
       [
        0,
        1
+      ],
+      [
+       2
       ]
      ],
      "kinds": [
@@ -25088,6 +26626,9 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -25109,6 +26650,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -25135,6 +26679,9 @@
       [
        "6cd4ecee57f26da2",
        "c006b5321303fa48"
+      ],
+      [
+       "da20412d252cabcf"
       ]
      ],
      "pos": [
@@ -25157,6 +26704,9 @@
       [
        2,
        1
+      ],
+      [
+       0
       ]
      ],
      "kinds": [
@@ -25179,6 +26729,9 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -25200,6 +26753,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -25235,16 +26791,30 @@
     {
      "part": 4,
      "lesson": 4,
+     "title": "Migration, Hibernation, and Dormancy",
+     "type": "G3-924",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 5,
      "title": "Fossils Tell About Long Ago",
      "type": "G3-600",
      "tasks": 2
     },
     {
-     "part": 5,
-     "lesson": 5,
+     "part": 6,
+     "lesson": 6,
      "title": "When a Habitat Changes",
      "type": "G3-601",
      "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Energy Flows in a Food Chain",
+     "type": "G3-925",
+     "tasks": 1
     }
    ],
    "notCovered": [],
@@ -25265,12 +26835,18 @@
        "b2d53e3bb13d4ef6"
       ],
       [
+       "db7ee9531a8df78b"
+      ],
+      [
        "426f04c46987c08d",
        "981784898166799f"
       ],
       [
        "5519b08210278ad9",
        "35e848e5e85bdeb6"
+      ],
+      [
+       "47dc62306f4ef12d"
       ]
      ],
      "pos": [
@@ -25287,12 +26863,18 @@
        1
       ],
       [
+       0
+      ],
+      [
        1,
        0
       ],
       [
        1,
        0
+      ],
+      [
+       2
       ]
      ],
      "kinds": [
@@ -25309,12 +26891,18 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -25331,11 +26919,17 @@
        0
       ],
       [
+       0
+      ],
+      [
        0,
        0
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -25356,12 +26950,18 @@
        "a07c0daa092b9d4c"
       ],
       [
+       "f7c7a0efbef0b3bb"
+      ],
+      [
        "58c3e547fd83b611",
        "9b5a8d1e979191d7"
       ],
       [
        "e576b659caa66365",
        "b2c69035bc0f7f15"
+      ],
+      [
+       "3a7c676f88920f5c"
       ]
      ],
      "pos": [
@@ -25378,12 +26978,18 @@
        1
       ],
       [
+       1
+      ],
+      [
        1,
        0
       ],
       [
        2,
        0
+      ],
+      [
+       1
       ]
      ],
      "kinds": [
@@ -25400,12 +27006,18 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -25422,11 +27034,17 @@
        0
       ],
       [
+       0
+      ],
+      [
        0,
        0
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -26906,6 +28524,13 @@
      "title": "Who Makes It? Who Does It?",
      "type": "K-718",
      "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Money From Work or a Gift",
+     "type": "K-824",
+     "tasks": 1
     }
    ],
    "notCovered": [],
@@ -26931,6 +28556,9 @@
       [
        "caf7cabd754ed455",
        "d75ceedf92351b8c"
+      ],
+      [
+       "48def77030feffde"
       ]
      ],
      "pos": [
@@ -26952,6 +28580,9 @@
       [
        0,
        1
+      ],
+      [
+       2
       ]
      ],
      "kinds": [
@@ -26973,6 +28604,9 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -26993,6 +28627,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -27018,6 +28655,9 @@
       [
        "45511f68cb34ebfd",
        "2b7ebf571f1427fe"
+      ],
+      [
+       "4204ab199e698f3d"
       ]
      ],
      "pos": [
@@ -27038,6 +28678,9 @@
       ],
       [
        0,
+       1
+      ],
+      [
        1
       ]
      ],
@@ -27060,6 +28703,9 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -27080,6 +28726,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -28656,6 +30305,13 @@
      "title": "Saving for a Goal",
      "type": "G1-668",
      "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Spend, Save, or Give",
+     "type": "G1-864",
+     "tasks": 1
     }
    ],
    "notCovered": [],
@@ -28681,6 +30337,9 @@
       [
        "af64fbf233f78fe9",
        "2e21c727a6307812"
+      ],
+      [
+       "20b5c2f3b7208249"
       ]
      ],
      "pos": [
@@ -28702,6 +30361,9 @@
       [
        1,
        2
+      ],
+      [
+       1
       ]
      ],
      "kinds": [
@@ -28723,6 +30385,9 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -28743,6 +30408,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -28768,6 +30436,9 @@
       [
        "d3b6b1067de93f29",
        "defe0d03fb9ee458"
+      ],
+      [
+       "fdbb6dcb107ef499"
       ]
      ],
      "pos": [
@@ -28789,6 +30460,9 @@
       [
        1,
        2
+      ],
+      [
+       0
       ]
      ],
      "kinds": [
@@ -28810,6 +30484,9 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -28830,6 +30507,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -30177,13 +31857,22 @@
     },
     {
      "part": 7,
-     "lesson": 7,
+     "lesson": 8,
+     "title": "Spend or Save, Borrow With Care",
+     "type": "G2-849",
+     "tasks": 1
+    },
+    {
+     "part": 8,
+     "lesson": 9,
      "title": "Class Market Day",
      "type": "G2-630",
      "tasks": 2
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    7
+   ],
    "forms": {
     "A": {
      "pages": 4,
@@ -30208,6 +31897,9 @@
       ],
       [
        "9faf3a5a0bf34be4"
+      ],
+      [
+       "af636aebde5c3c18"
       ],
       [
        "3b1d4435c889ded8",
@@ -30237,6 +31929,9 @@
        0
       ],
       [
+       1
+      ],
+      [
        1,
        2
       ]
@@ -30264,6 +31959,9 @@
        "choose 1"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ]
@@ -30285,6 +31983,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -30321,6 +32022,9 @@
        "fc50a3c5f181b9ca"
       ],
       [
+       "be9128436e6eaa4c"
+      ],
+      [
        "2a4662b1bbd1cd4c",
        "8505904ff6586c72"
       ]
@@ -30342,6 +32046,9 @@
       ],
       [
        0,
+       2
+      ],
+      [
        2
       ],
       [
@@ -30375,6 +32082,9 @@
        "choose 1"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ]
@@ -30396,6 +32106,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -31972,50 +33685,36 @@
     {
      "part": 3,
      "lesson": 3,
+     "title": "Scarcity, Price, and Planned Spending",
+     "type": "G3-907",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
      "title": "Positive and Negative Incentives",
      "type": "G3-791",
      "tasks": 2
     },
     {
-     "part": 4,
-     "lesson": 4,
+     "part": 5,
+     "lesson": 5,
      "title": "Why Workers Specialize",
      "type": "G3-792",
      "tasks": 2
     },
     {
-     "part": 5,
-     "lesson": 5,
-     "title": "Barter or Money? Trading for What You Want",
-     "type": "G3-793",
-     "tasks": 2
-    },
-    {
      "part": 6,
      "lesson": 6,
-     "title": "Earn, Spend, Save, Donate and Make a Budget",
-     "type": "G3-894",
-     "tasks": 1
-    },
-    {
-     "part": 7,
-     "lesson": 7,
-     "title": "Profit at the School Fair",
-     "type": "G3-794",
-     "tasks": 2
-    },
-    {
-     "part": 8,
-     "lesson": 8,
-     "title": "People Who Started Businesses: Ford, Walton and Texas Entrepreneurs",
-     "type": "G3-896",
+     "title": "Work, Skills, Income, and Credit",
+     "type": "G3-906",
      "tasks": 1
     }
    ],
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 5,
+     "pages": 3,
      "cards": [
       [
        "63f00d6ccd91f394",
@@ -32023,6 +33722,9 @@
       ],
       [
        "a9ceeb670daaf6a8"
+      ],
+      [
+       "348e9b39152059e5"
       ],
       [
        "0bb7afd7599307ac",
@@ -32033,18 +33735,7 @@
        "1ec68513d2fd58cb"
       ],
       [
-       "9d5eee75aa1900fc",
-       "3c144d39a9720611"
-      ],
-      [
-       "84e31f229f35d05e"
-      ],
-      [
-       "3cf5217f658dd2e8",
-       "0dde40cd30d6bf6f"
-      ],
-      [
-       "de162b7d47f09de2"
+       "231dc3eb1a5ca048"
       ]
      ],
      "pos": [
@@ -32056,6 +33747,9 @@
        1
       ],
       [
+       0
+      ],
+      [
        1,
        0
       ],
@@ -32064,18 +33758,7 @@
        1
       ],
       [
-       1,
-       0
-      ],
-      [
-       2
-      ],
-      [
-       2,
-       0
-      ],
-      [
-       0
+       1
       ]
      ],
      "kinds": [
@@ -32087,19 +33770,11 @@
        "choose 1"
       ],
       [
-       "one",
-       "one"
-      ],
-      [
-       "one",
-       "one"
-      ],
-      [
-       "one",
-       "one"
-      ],
-      [
        "choose 1"
+      ],
+      [
+       "one",
+       "one"
       ],
       [
        "one",
@@ -32118,6 +33793,9 @@
        0
       ],
       [
+       0
+      ],
+      [
        0,
        0
       ],
@@ -32125,6 +33803,197 @@
        0,
        0
       ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "517bed5288ca2210",
+       "f6b93649ef515e3f"
+      ],
+      [
+       "5dc3e83dc0ada536"
+      ],
+      [
+       "1911bbafd1ec8f76"
+      ],
+      [
+       "b7980cf5d75cde89",
+       "9f3fdf3aaffc5c4f"
+      ],
+      [
+       "32e111a5a123cdad",
+       "1a8c367d9ab011fe"
+      ],
+      [
+       "1319fd9b37541c52"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g3-saving-budgets-and-business",
+   "slug": "saving-budgets-and-business-grade-3-social-studies-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Barter or Money? Trading for What You Want",
+     "type": "G3-793",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Earn, Spend, Save, Donate and Make a Budget",
+     "type": "G3-894",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Profit at the School Fair",
+     "type": "G3-794",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "People Who Started Businesses: Ford, Walton and Texas Entrepreneurs",
+     "type": "G3-896",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "3052b6c79370bd9e",
+       "27afb9b9330aa41d"
+      ],
+      [
+       "09f36e7cad964a76"
+      ],
+      [
+       "fb5dfb7edd8ec691",
+       "2fb22931ad5b9981"
+      ],
+      [
+       "88bb3d32789d92b1"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
       [
        0,
        0
@@ -32142,85 +34011,40 @@
      ]
     },
     "B": {
-     "pages": 5,
+     "pages": 2,
      "cards": [
       [
-       "517bed5288ca2210",
-       "f6b93649ef515e3f"
+       "80145af18d60b47b",
+       "4fae2c3c33278442"
       ],
       [
-       "5dc3e83dc0ada536"
+       "b17c205abb5178be"
       ],
       [
-       "b7980cf5d75cde89",
-       "9f3fdf3aaffc5c4f"
+       "b2e2c14a709c632b",
+       "01810d99a034349a"
       ],
       [
-       "32e111a5a123cdad",
-       "1a8c367d9ab011fe"
-      ],
-      [
-       "91b312f08001d911",
-       "2e8d12131e152e88"
-      ],
-      [
-       "c101c6845d206b50"
-      ],
-      [
-       "e748ab8971133b89",
-       "1374c130c92deb0f"
-      ],
-      [
-       "397aa87a4e0cc7aa"
+       "fdbf9b687aa35adf"
       ]
      ],
      "pos": [
       [
        2,
-       0
+       1
       ],
       [
-       0
+       1
       ],
       [
-       1,
+       0,
        2
       ],
       [
-       2,
        0
-      ],
-      [
-       1,
-       0
-      ],
-      [
-       1
-      ],
-      [
-       1,
-       0
-      ],
-      [
-       1
       ]
      ],
      "kinds": [
-      [
-       "one",
-       "one"
-      ],
-      [
-       "choose 1"
-      ],
-      [
-       "one",
-       "one"
-      ],
-      [
-       "one",
-       "one"
-      ],
       [
        "one",
        "one"
@@ -32237,21 +34061,6 @@
       ]
      ],
      "sizes": [
-      [
-       0,
-       0
-      ],
-      [
-       0
-      ],
-      [
-       0,
-       0
-      ],
-      [
-       0,
-       0
-      ],
       [
        0,
        0

@@ -662,21 +662,19 @@
    ],
    "words": []
   },
-  "arrays-multiplication-shapes-g3312": {
-   "pictures": [
-    "cone",
-    "parallelogram",
-    "square",
-    "trapezoid"
-   ],
-   "words": []
-  },
   "arrays-multiplication-shapes-k027": {
    "pictures": [
     "cube",
     "hexagon",
     "pentagon",
     "trapezoid"
+   ],
+   "words": []
+  },
+  "arrays-multiplication-toys-g3301": {
+   "pictures": [
+    "boat",
+    "bucket"
    ],
    "words": []
   },
@@ -3798,6 +3796,14 @@
     "pen",
     "play",
     "tablet"
+   ]
+  },
+  "family-g1658-2": {
+   "pictures": [],
+   "words": [
+    "pen",
+    "play",
+    "school bus"
    ]
   },
   "family-g2362": {
@@ -17703,19 +17709,6 @@
     "vegetables"
    ]
   },
-  "science-sort-k202-2": {
-   "pictures": [
-    "banana",
-    "broccoli",
-    "carrot",
-    "cherry",
-    "lettuce",
-    "pear"
-   ],
-   "words": [
-    "vegetables"
-   ]
-  },
   "science-sort-k203": {
    "pictures": [
     "broccoli",
@@ -17746,6 +17739,17 @@
     "lion",
     "rabbit",
     "tiger"
+   ],
+   "words": []
+  },
+  "science-sort-k204-2": {
+   "pictures": [
+    "elephant",
+    "giraffe",
+    "goldfish",
+    "parrot",
+    "rabbit",
+    "zebra"
    ],
    "words": []
   },

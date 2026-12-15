@@ -23,7 +23,7 @@
     "taught": 24,
     "near": 0,
     "open": 0,
-    "lessons": 55
+    "lessons": 59
    },
    "groups": [
     {
@@ -38,28 +38,28 @@
          "unit": "teen-numbers-and-counting-to-100-kindergarten-unit",
          "unitTitle": "Teen Numbers and Counting to 100",
          "unitGrade": "K",
-         "n": 5,
+         "n": 6,
          "title": "Count to 50"
         },
         {
          "unit": "teen-numbers-and-counting-to-100-kindergarten-unit",
          "unitTitle": "Teen Numbers and Counting to 100",
          "unitGrade": "K",
-         "n": 6,
+         "n": 7,
          "title": "Count to 100 on the hundreds chart"
         },
         {
          "unit": "teen-numbers-and-counting-to-100-kindergarten-unit",
          "unitTitle": "Teen Numbers and Counting to 100",
          "unitGrade": "K",
-         "n": 8,
+         "n": 9,
          "title": "Count by tens to 100"
         },
         {
          "unit": "the-hundreds-chart-and-skip-counting-grade-1-unit",
          "unitTitle": "The Hundreds Chart and Skip Counting",
          "unitGrade": "1",
-         "n": 4,
+         "n": 5,
          "title": "Count by tens, fives, and twos"
         }
        ]
@@ -257,6 +257,13 @@
          "unitGrade": "K",
          "n": 12,
          "title": "Which number is greater?"
+        },
+        {
+         "unit": "teen-numbers-and-counting-to-100-kindergarten-unit",
+         "unitTitle": "Teen Numbers and Counting to 100",
+         "unitGrade": "K",
+         "n": 5,
+         "title": "Greater Than, Less Than, Equal To"
         }
        ]
       }
@@ -292,20 +299,6 @@
        "text": "Children join two groups or take some away, with totals up to 10, and write how many there are in all or how many are left.",
        "lessons": [
         {
-         "unit": "addition-and-subtraction-within-10-grade-1-unit",
-         "unitTitle": "Addition and Subtraction Within 10",
-         "unitGrade": "1",
-         "n": 1,
-         "title": "Add two groups"
-        },
-        {
-         "unit": "addition-and-subtraction-within-10-grade-1-unit",
-         "unitTitle": "Addition and Subtraction Within 10",
-         "unitGrade": "1",
-         "n": 2,
-         "title": "Take away: how many are left?"
-        },
-        {
          "unit": "adding-and-taking-away-within-10-kindergarten-unit",
          "unitTitle": "Adding and Taking Away Within 10",
          "unitGrade": "K",
@@ -318,6 +311,20 @@
          "unitGrade": "K",
          "n": 4,
          "title": "Take-away stories: some go away"
+        },
+        {
+         "unit": "adding-and-taking-away-within-10-kindergarten-unit",
+         "unitTitle": "Adding and Taking Away Within 10",
+         "unitGrade": "K",
+         "n": 5,
+         "title": "Put-together stories: how many in all?"
+        },
+        {
+         "unit": "adding-and-taking-away-within-10-kindergarten-unit",
+         "unitTitle": "Adding and Taking Away Within 10",
+         "unitGrade": "K",
+         "n": 6,
+         "title": "Show How You Solved It"
         }
        ]
       },
@@ -379,7 +386,7 @@
          "unit": "addition-and-subtraction-within-10-grade-1-unit",
          "unitTitle": "Addition and Subtraction Within 10",
          "unitGrade": "1",
-         "n": 3,
+         "n": 4,
          "title": "Partners that make 10"
         }
        ]
@@ -473,7 +480,7 @@
          "unit": "sorting-tallies-and-the-days-of-the-week-kindergarten-unit",
          "unitTitle": "Sorting, Tallies, and the Days of the Week",
          "unitGrade": "K",
-         "n": 4,
+         "n": 5,
          "title": "Which is heavier?"
         }
        ]
@@ -491,10 +498,17 @@
          "title": "Count each kind"
         },
         {
-         "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unit": "sorting-tallies-and-the-days-of-the-week-kindergarten-unit",
+         "unitTitle": "Sorting, Tallies, and the Days of the Week",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "Make a Picture Graph"
+        },
+        {
+         "unit": "graphs-patterns-and-equal-shares-grade-1-unit",
+         "unitTitle": "Graphs, Patterns, and Equal Shares",
          "unitGrade": "1",
-         "n": 5,
+         "n": 1,
          "title": "Sort into three groups"
         }
        ]
@@ -520,7 +534,7 @@
          "unit": "shapes-solids-and-symmetry-grade-2-unit",
          "unitTitle": "Shapes, Solids, and Symmetry",
          "unitGrade": "2",
-         "n": 2,
+         "n": 4,
          "title": "Solid shapes around us"
         }
        ]
@@ -546,7 +560,7 @@
         },
         {
          "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unitTitle": "Shapes and Measuring",
          "unitGrade": "1",
          "n": 1,
          "title": "What makes a shape that shape?"
@@ -555,7 +569,7 @@
          "unit": "shapes-solids-and-symmetry-grade-2-unit",
          "unitTitle": "Shapes, Solids, and Symmetry",
          "unitGrade": "2",
-         "n": 2,
+         "n": 4,
          "title": "Solid shapes around us"
         }
        ]
@@ -585,6 +599,13 @@
          "unitGrade": "K",
          "n": 2,
          "title": "Count the sides"
+        },
+        {
+         "unit": "shapes-all-around-kindergarten-unit",
+         "unitTitle": "Shapes All Around",
+         "unitGrade": "K",
+         "n": 5,
+         "title": "Flat Shapes on Solid Shapes"
         }
        ]
       },
@@ -597,7 +618,7 @@
          "unit": "shapes-all-around-kindergarten-unit",
          "unitTitle": "Shapes All Around",
          "unitGrade": "K",
-         "n": 7,
+         "n": 8,
          "title": "Draw and Build Shapes"
         }
        ]
@@ -611,7 +632,7 @@
          "unit": "shapes-all-around-kindergarten-unit",
          "unitTitle": "Shapes All Around",
          "unitGrade": "K",
-         "n": 5,
+         "n": 6,
          "title": "Build shapes from pieces"
         }
        ]
@@ -641,7 +662,7 @@
     "taught": 24,
     "near": 0,
     "open": 0,
-    "lessons": 51
+    "lessons": 57
    },
    "groups": [
     {
@@ -691,7 +712,7 @@
          "unit": "doubles-three-addends-and-addition-pyramids-grade-1-unit",
          "unitTitle": "Doubles, Three Addends, and Addition Pyramids",
          "unitGrade": "1",
-         "n": 7,
+         "n": 8,
          "title": "Add three groups"
         },
         {
@@ -712,14 +733,14 @@
          "unit": "doubles-three-addends-and-addition-pyramids-grade-1-unit",
          "unitTitle": "Doubles, Three Addends, and Addition Pyramids",
          "unitGrade": "1",
-         "n": 7,
+         "n": 8,
          "title": "Add three groups"
         },
         {
          "unit": "addition-and-subtraction-within-10-grade-1-unit",
          "unitTitle": "Addition and Subtraction Within 10",
          "unitGrade": "1",
-         "n": 5,
+         "n": 6,
          "title": "Fact families to 10"
         }
        ]
@@ -733,7 +754,7 @@
          "unit": "addition-and-subtraction-within-10-grade-1-unit",
          "unitTitle": "Addition and Subtraction Within 10",
          "unitGrade": "1",
-         "n": 5,
+         "n": 6,
          "title": "Fact families to 10"
         },
         {
@@ -761,7 +782,7 @@
          "unit": "addition-and-subtraction-within-10-grade-1-unit",
          "unitTitle": "Addition and Subtraction Within 10",
          "unitGrade": "1",
-         "n": 4,
+         "n": 5,
          "title": "Count on and count back on a number line"
         }
        ]
@@ -797,7 +818,7 @@
          "unitTitle": "Addition and Subtraction Within 10",
          "unitGrade": "1",
          "n": 2,
-         "title": "Take away: how many are left?"
+         "title": "Quick Looks"
         }
        ]
       },
@@ -810,7 +831,7 @@
          "unit": "doubles-three-addends-and-addition-pyramids-grade-1-unit",
          "unitTitle": "Doubles, Three Addends, and Addition Pyramids",
          "unitGrade": "1",
-         "n": 5,
+         "n": 6,
          "title": "True or false?"
         }
        ]
@@ -824,14 +845,14 @@
          "unit": "addition-and-subtraction-within-10-grade-1-unit",
          "unitTitle": "Addition and Subtraction Within 10",
          "unitGrade": "1",
-         "n": 6,
+         "n": 7,
          "title": "Find the missing number"
         },
         {
          "unit": "doubles-three-addends-and-addition-pyramids-grade-1-unit",
          "unitTitle": "Doubles, Three Addends, and Addition Pyramids",
          "unitGrade": "1",
-         "n": 8,
+         "n": 9,
          "title": "Addition pyramids (number walls)"
         }
        ]
@@ -859,6 +880,13 @@
          "unitGrade": "1",
          "n": 2,
          "title": "The hundreds chart"
+        },
+        {
+         "unit": "the-hundreds-chart-and-skip-counting-grade-1-unit",
+         "unitTitle": "The Hundreds Chart and Skip Counting",
+         "unitGrade": "1",
+         "n": 3,
+         "title": "Count On and Count Back to 120"
         }
        ]
       },
@@ -1018,7 +1046,7 @@
          "unit": "the-hundreds-chart-and-skip-counting-grade-1-unit",
          "unitTitle": "The Hundreds Chart and Skip Counting",
          "unitGrade": "1",
-         "n": 3,
+         "n": 4,
          "title": "1 more, 1 less, 10 more, 10 less"
         },
         {
@@ -1070,9 +1098,9 @@
         },
         {
          "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unitTitle": "Shapes and Measuring",
          "unitGrade": "1",
-         "n": 3,
+         "n": 4,
          "title": "Measure length with squares"
         }
        ]
@@ -1084,16 +1112,16 @@
        "lessons": [
         {
          "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unitTitle": "Shapes and Measuring",
          "unitGrade": "1",
-         "n": 3,
+         "n": 4,
          "title": "Measure length with squares"
         },
         {
          "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unitTitle": "Shapes and Measuring",
          "unitGrade": "1",
-         "n": 4,
+         "n": 5,
          "title": "No gaps, no overlaps"
         }
        ]
@@ -1132,24 +1160,24 @@
        "text": "Children sort pictures into three groups, count each group, and read a picture graph and a bar graph to tell how many are in each group.",
        "lessons": [
         {
-         "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unit": "graphs-patterns-and-equal-shares-grade-1-unit",
+         "unitTitle": "Graphs, Patterns, and Equal Shares",
          "unitGrade": "1",
-         "n": 5,
+         "n": 1,
          "title": "Sort into three groups"
         },
         {
-         "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unit": "graphs-patterns-and-equal-shares-grade-1-unit",
+         "unitTitle": "Graphs, Patterns, and Equal Shares",
          "unitGrade": "1",
-         "n": 6,
+         "n": 2,
          "title": "Sort, count, and read a picture graph"
         },
         {
-         "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unit": "graphs-patterns-and-equal-shares-grade-1-unit",
+         "unitTitle": "Graphs, Patterns, and Equal Shares",
          "unitGrade": "1",
-         "n": 7,
+         "n": 3,
          "title": "Read and make a bar graph"
         }
        ]
@@ -1166,10 +1194,17 @@
        "lessons": [
         {
          "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unitTitle": "Shapes and Measuring",
          "unitGrade": "1",
          "n": 1,
          "title": "What makes a shape that shape?"
+        },
+        {
+         "unit": "shapes-measuring-and-graphs-grade-1-unit",
+         "unitTitle": "Shapes and Measuring",
+         "unitGrade": "1",
+         "n": 2,
+         "title": "Shapes on Dot Paper"
         }
        ]
       },
@@ -1180,10 +1215,17 @@
        "lessons": [
         {
          "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unitTitle": "Shapes and Measuring",
          "unitGrade": "1",
-         "n": 2,
+         "n": 3,
          "title": "Tangram puzzles"
+        },
+        {
+         "unit": "shapes-solids-and-symmetry-grade-2-unit",
+         "unitTitle": "Shapes, Solids, and Symmetry",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Put Shapes Together and Cut Them Apart"
         }
        ]
       },
@@ -1193,10 +1235,10 @@
        "text": "Children decide whether a circle or a rectangle is cut into equal shares and circle the shapes that are. With the teacher they name two equal shares halves and four equal shares fourths.",
        "lessons": [
         {
-         "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unit": "graphs-patterns-and-equal-shares-grade-1-unit",
+         "unitTitle": "Graphs, Patterns, and Equal Shares",
          "unitGrade": "1",
-         "n": 9,
+         "n": 5,
          "title": "Equal shares: fair or not?"
         }
        ]
@@ -1226,7 +1268,7 @@
     "taught": 28,
     "near": 0,
     "open": 0,
-    "lessons": 54
+    "lessons": 62
    },
    "groups": [
     {
@@ -1256,14 +1298,14 @@
          "unitTitle": "Story Problems Within 100",
          "unitGrade": "2",
          "n": 3,
-         "title": "Compare stories: more and fewer"
+         "title": "The Missing Number Can Be Anywhere"
         },
         {
          "unit": "story-problems-within-100-grade-2-unit",
          "unitTitle": "Story Problems Within 100",
          "unitGrade": "2",
          "n": 4,
-         "title": "Two-step stories"
+         "title": "Compare stories: more and fewer"
         }
        ]
       },
@@ -1276,7 +1318,7 @@
          "unit": "addition-and-subtraction-within-10-grade-1-unit",
          "unitTitle": "Addition and Subtraction Within 10",
          "unitGrade": "1",
-         "n": 7,
+         "n": 8,
          "title": "Fact fluency within 10"
         },
         {
@@ -1318,7 +1360,7 @@
          "unit": "doubles-three-addends-and-addition-pyramids-grade-1-unit",
          "unitTitle": "Doubles, Three Addends, and Addition Pyramids",
          "unitGrade": "1",
-         "n": 6,
+         "n": 7,
          "title": "Odd and even numbers"
         },
         {
@@ -1414,7 +1456,7 @@
          "unit": "the-hundreds-chart-and-skip-counting-grade-1-unit",
          "unitTitle": "The Hundreds Chart and Skip Counting",
          "unitGrade": "1",
-         "n": 4,
+         "n": 5,
          "title": "Count by tens, fives, and twos"
         },
         {
@@ -1458,6 +1500,13 @@
          "unitGrade": "2",
          "n": 7,
          "title": "Compare and order three-digit numbers"
+        },
+        {
+         "unit": "place-value-to-1000-grade-2-unit",
+         "unitTitle": "Place Value to 1,000",
+         "unitGrade": "2",
+         "n": 8,
+         "title": "Greater, Less, and the Open Number Line"
         }
        ]
       },
@@ -1554,7 +1603,7 @@
          "unit": "place-value-to-1000-grade-2-unit",
          "unitTitle": "Place Value to 1,000",
          "unitGrade": "2",
-         "n": 8,
+         "n": 9,
          "title": "100 more, 100 less"
         }
        ]
@@ -1585,7 +1634,7 @@
        "lessons": [
         {
          "unit": "measurement-time-and-money-grade-2-unit",
-         "unitTitle": "Measurement, Time, and Money",
+         "unitTitle": "Measuring Length",
          "unitGrade": "2",
          "n": 1,
          "title": "Measure with a ruler"
@@ -1599,10 +1648,17 @@
        "lessons": [
         {
          "unit": "measurement-time-and-money-grade-2-unit",
-         "unitTitle": "Measurement, Time, and Money",
+         "unitTitle": "Measuring Length",
          "unitGrade": "2",
          "n": 2,
          "title": "Same length, two units"
+        },
+        {
+         "unit": "measurement-time-and-money-grade-2-unit",
+         "unitTitle": "Measuring Length",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Inches, Feet, and Centimeters"
         }
        ]
       },
@@ -1613,9 +1669,9 @@
        "lessons": [
         {
          "unit": "measurement-time-and-money-grade-2-unit",
-         "unitTitle": "Measurement, Time, and Money",
+         "unitTitle": "Measuring Length",
          "unitGrade": "2",
-         "n": 3,
+         "n": 4,
          "title": "Estimate, then measure"
         }
        ]
@@ -1627,9 +1683,9 @@
        "lessons": [
         {
          "unit": "measurement-time-and-money-grade-2-unit",
-         "unitTitle": "Measurement, Time, and Money",
+         "unitTitle": "Measuring Length",
          "unitGrade": "2",
-         "n": 4,
+         "n": 5,
          "title": "How much longer?"
         }
        ]
@@ -1641,9 +1697,9 @@
        "lessons": [
         {
          "unit": "measurement-time-and-money-grade-2-unit",
-         "unitTitle": "Measurement, Time, and Money",
+         "unitTitle": "Measuring Length",
          "unitGrade": "2",
-         "n": 5,
+         "n": 6,
          "title": "Length story problems"
         }
        ]
@@ -1666,6 +1722,13 @@
          "unitGrade": "2",
          "n": 1,
          "title": "A number line that does not start at zero"
+        },
+        {
+         "unit": "place-value-to-1000-grade-2-unit",
+         "unitTitle": "Place Value to 1,000",
+         "unitGrade": "2",
+         "n": 8,
+         "title": "Greater, Less, and the Open Number Line"
         }
        ]
       },
@@ -1675,10 +1738,10 @@
        "text": "Children read a clock to the nearest five minutes and to the quarter hour and choose the matching time.",
        "lessons": [
         {
-         "unit": "measurement-time-and-money-grade-2-unit",
-         "unitTitle": "Measurement, Time, and Money",
+         "unit": "time-and-money-grade-2-unit",
+         "unitTitle": "Time and Money",
          "unitGrade": "2",
-         "n": 6,
+         "n": 1,
          "title": "Tell time to the nearest five minutes"
         }
        ]
@@ -1696,17 +1759,17 @@
          "title": "Count coins"
         },
         {
-         "unit": "measurement-time-and-money-grade-2-unit",
-         "unitTitle": "Measurement, Time, and Money",
+         "unit": "time-and-money-grade-2-unit",
+         "unitTitle": "Time and Money",
          "unitGrade": "2",
-         "n": 8,
+         "n": 3,
          "title": "Count mixed coins"
         },
         {
-         "unit": "measurement-time-and-money-grade-2-unit",
-         "unitTitle": "Measurement, Time, and Money",
+         "unit": "time-and-money-grade-2-unit",
+         "unitTitle": "Time and Money",
          "unitGrade": "2",
-         "n": 9,
+         "n": 4,
          "title": "Shopping with money"
         }
        ]
@@ -1738,10 +1801,10 @@
        "text": "Children read a tally chart, color one box of a bar graph for each one counted, and use the graph to answer questions that put together or compare.",
        "lessons": [
         {
-         "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unit": "graphs-patterns-and-equal-shares-grade-1-unit",
+         "unitTitle": "Graphs, Patterns, and Equal Shares",
          "unitGrade": "1",
-         "n": 7,
+         "n": 3,
          "title": "Read and make a bar graph"
         },
         {
@@ -1757,6 +1820,13 @@
          "unitGrade": "2",
          "n": 2,
          "title": "Make a graph from counts"
+        },
+        {
+         "unit": "graphs-and-grids-grade-2-unit",
+         "unitTitle": "Graphs and Grids",
+         "unitGrade": "2",
+         "n": 7,
+         "title": "What the Graph Tells Us"
         }
        ]
       }
@@ -1781,8 +1851,22 @@
          "unit": "shapes-solids-and-symmetry-grade-2-unit",
          "unitTitle": "Shapes, Solids, and Symmetry",
          "unitGrade": "2",
-         "n": 3,
+         "n": 2,
+         "title": "Shapes From Clues"
+        },
+        {
+         "unit": "shapes-solids-and-symmetry-grade-2-unit",
+         "unitTitle": "Shapes, Solids, and Symmetry",
+         "unitGrade": "2",
+         "n": 5,
          "title": "Faces, edges, and vertices (corners)"
+        },
+        {
+         "unit": "shapes-and-data-grade-3-unit",
+         "unitTitle": "Shapes and Data",
+         "unitGrade": "3",
+         "n": 4,
+         "title": "Faces, Edges, and Vertices"
         }
        ]
       },
@@ -1811,6 +1895,13 @@
          "unitGrade": "2",
          "n": 7,
          "title": "Halves, thirds, and fourths"
+        },
+        {
+         "unit": "equal-groups-and-equal-shares-grade-2-unit",
+         "unitTitle": "Equal Groups and Equal Shares",
+         "unitGrade": "2",
+         "n": 8,
+         "title": "More Parts, Smaller Parts"
         }
        ]
       }
@@ -1839,7 +1930,7 @@
     "taught": 34,
     "near": 0,
     "open": 0,
-    "lessons": 52
+    "lessons": 53
    },
    "groups": [
     {
@@ -1907,10 +1998,10 @@
          "title": "Divide by hopping back"
         },
         {
-         "unit": "fractions-grade-3-unit",
-         "unitTitle": "Fractions",
+         "unit": "comparing-and-equivalent-fractions-grade-3-unit",
+         "unitTitle": "Comparing and Equivalent Fractions",
          "unitGrade": "3",
-         "n": 9,
+         "n": 4,
          "title": "A fraction of a group"
         }
        ]
@@ -1980,7 +2071,7 @@
          "unit": "starting-multiplication-grade-3-unit",
          "unitTitle": "Starting Multiplication",
          "unitGrade": "3",
-         "n": 4,
+         "n": 5,
          "title": "Multiplication facts for 2 and 5"
         },
         {
@@ -2036,21 +2127,21 @@
          "unit": "rounding-adding-and-subtracting-within-1000-grade-3-unit",
          "unitTitle": "Rounding, Adding, and Subtracting Within 1,000",
          "unitGrade": "3",
-         "n": 6,
+         "n": 7,
          "title": "Is the sum odd or even?"
         },
         {
          "unit": "rounding-adding-and-subtracting-within-1000-grade-3-unit",
          "unitTitle": "Rounding, Adding, and Subtracting Within 1,000",
          "unitGrade": "3",
-         "n": 7,
+         "n": 8,
          "title": "Find the rule of a number pattern"
         },
         {
          "unit": "starting-multiplication-grade-3-unit",
          "unitTitle": "Starting Multiplication",
          "unitGrade": "3",
-         "n": 5,
+         "n": 7,
          "title": "Number machines"
         }
        ]
@@ -2069,21 +2160,21 @@
          "unit": "rounding-adding-and-subtracting-within-1000-grade-3-unit",
          "unitTitle": "Rounding, Adding, and Subtracting Within 1,000",
          "unitGrade": "3",
-         "n": 1,
+         "n": 2,
          "title": "Round to the nearest ten"
         },
         {
          "unit": "rounding-adding-and-subtracting-within-1000-grade-3-unit",
          "unitTitle": "Rounding, Adding, and Subtracting Within 1,000",
          "unitGrade": "3",
-         "n": 2,
+         "n": 3,
          "title": "Round to the nearest hundred"
         },
         {
          "unit": "rounding-adding-and-subtracting-within-1000-grade-3-unit",
          "unitTitle": "Rounding, Adding, and Subtracting Within 1,000",
          "unitGrade": "3",
-         "n": 3,
+         "n": 4,
          "title": "Round, then estimate the sum"
         }
        ]
@@ -2097,7 +2188,7 @@
          "unit": "rounding-adding-and-subtracting-within-1000-grade-3-unit",
          "unitTitle": "Rounding, Adding, and Subtracting Within 1,000",
          "unitGrade": "3",
-         "n": 4,
+         "n": 5,
          "title": "Add and subtract with regrouping"
         }
        ]
@@ -2138,6 +2229,13 @@
          "unitTitle": "Fractions",
          "unitGrade": "3",
          "n": 3,
+         "title": "Fractions as Sums of Unit Fractions"
+        },
+        {
+         "unit": "fractions-grade-3-unit",
+         "unitTitle": "Fractions",
+         "unitGrade": "3",
+         "n": 4,
          "title": "Find the whole"
         }
        ]
@@ -2151,14 +2249,14 @@
          "unit": "fractions-grade-3-unit",
          "unitTitle": "Fractions",
          "unitGrade": "3",
-         "n": 4,
+         "n": 5,
          "title": "Unit fractions on the number line"
         },
         {
          "unit": "fractions-grade-3-unit",
          "unitTitle": "Fractions",
          "unitGrade": "3",
-         "n": 5,
+         "n": 6,
          "title": "Fractions on a number line"
         }
        ]
@@ -2172,7 +2270,7 @@
          "unit": "fractions-grade-3-unit",
          "unitTitle": "Fractions",
          "unitGrade": "3",
-         "n": 5,
+         "n": 6,
          "title": "Fractions on a number line"
         }
        ]
@@ -2186,7 +2284,7 @@
          "unit": "fractions-grade-3-unit",
          "unitTitle": "Fractions",
          "unitGrade": "3",
-         "n": 5,
+         "n": 6,
          "title": "Fractions on a number line"
         }
        ]
@@ -2197,10 +2295,10 @@
        "text": "Children match a picture to a fraction that shows the same amount, such as one half and two fourths.",
        "lessons": [
         {
-         "unit": "fractions-grade-3-unit",
-         "unitTitle": "Fractions",
+         "unit": "comparing-and-equivalent-fractions-grade-3-unit",
+         "unitTitle": "Comparing and Equivalent Fractions",
          "unitGrade": "3",
-         "n": 7,
+         "n": 2,
          "title": "Equivalent fractions: different names, same amount"
         }
        ]
@@ -2211,10 +2309,10 @@
        "text": "Children match a picture to a fraction that shows the same amount, such as one half and two fourths.",
        "lessons": [
         {
-         "unit": "fractions-grade-3-unit",
-         "unitTitle": "Fractions",
+         "unit": "comparing-and-equivalent-fractions-grade-3-unit",
+         "unitTitle": "Comparing and Equivalent Fractions",
          "unitGrade": "3",
-         "n": 7,
+         "n": 2,
          "title": "Equivalent fractions: different names, same amount"
         }
        ]
@@ -2225,10 +2323,10 @@
        "text": "Children write whole numbers as fractions (1 = 4/4, 2 = 8/4, 3 = 3/1) and find the fraction and the whole number at the same point on a number line.",
        "lessons": [
         {
-         "unit": "fractions-grade-3-unit",
-         "unitTitle": "Fractions",
+         "unit": "comparing-and-equivalent-fractions-grade-3-unit",
+         "unitTitle": "Comparing and Equivalent Fractions",
          "unitGrade": "3",
-         "n": 8,
+         "n": 3,
          "title": "Whole numbers as fractions"
         }
        ]
@@ -2239,10 +2337,10 @@
        "text": "Children compare two fractions of the same whole with fraction bars and circle the greater one.",
        "lessons": [
         {
-         "unit": "fractions-grade-3-unit",
-         "unitTitle": "Fractions",
+         "unit": "comparing-and-equivalent-fractions-grade-3-unit",
+         "unitTitle": "Comparing and Equivalent Fractions",
          "unitGrade": "3",
-         "n": 6,
+         "n": 1,
          "title": "Which fraction is greater?"
         }
        ]
@@ -2317,7 +2415,7 @@
          "unit": "shapes-and-data-grade-3-unit",
          "unitTitle": "Shapes and Data",
          "unitGrade": "3",
-         "n": 4,
+         "n": 5,
          "title": "Graphs with a scale"
         }
        ]
@@ -2331,14 +2429,14 @@
          "unit": "shapes-and-data-grade-3-unit",
          "unitTitle": "Shapes and Data",
          "unitGrade": "3",
-         "n": 5,
+         "n": 6,
          "title": "A line plot with halves"
         },
         {
          "unit": "shapes-and-data-grade-3-unit",
          "unitTitle": "Shapes and Data",
          "unitGrade": "3",
-         "n": 6,
+         "n": 7,
          "title": "Measure to the nearest quarter inch"
         }
        ]
@@ -2527,7 +2625,7 @@
     "taught": 61,
     "near": 0,
     "open": 4,
-    "lessons": 74
+    "lessons": 75
    },
    "groups": [
     {
@@ -3210,6 +3308,13 @@
          "unitGrade": "K",
          "n": 1,
          "title": "Our Talk Rules"
+        },
+        {
+         "unit": "pushes-and-pulls-kindergarten-unit",
+         "unitTitle": "Pushes and Pulls",
+         "unitGrade": "K",
+         "n": 6,
+         "title": "Good Science Listeners"
         }
        ]
       },
@@ -3592,11 +3697,11 @@
    "metaTitle": "Common Core 1st Grade ELA Standards: Checklist with Lessons",
    "metaDescription": "First grade ELA standards checklist: Common Core reading, writing, and language codes with the lessons and worksheets for each, and those not yet covered.",
    "counts": {
-    "objectives": 73,
-    "taught": 70,
+    "objectives": 74,
+    "taught": 71,
     "near": 0,
     "open": 3,
-    "lessons": 81
+    "lessons": 82
    },
    "groups": [
     {
@@ -4262,6 +4367,20 @@
      "title": "Speaking and Listening",
      "items": [
       {
+       "code": "SL.1.1",
+       "state": "taught",
+       "text": "Children listen for a friend's evidence after a material test: evidence is what someone saw, felt or measured (\"It went to the bottom,\" \"It held 8 pennies\"), not what they like or know from home. They ask \"How do you know?\" and disagree respectfully: \"I think something different because ...\"",
+       "lessons": [
+        {
+         "unit": "materials-and-rafts-grade-1-unit",
+         "unitTitle": "Materials and Rafts",
+         "unitGrade": "1",
+         "n": 7,
+         "title": "Listen for Evidence About Materials"
+        }
+       ]
+      },
+      {
        "code": "SL.1.1.a",
        "state": "taught",
        "text": "Children take turns in a small-group book talk, listen to the speaker, and add on to what the last speaker said about the story.",
@@ -4785,10 +4904,10 @@
    "metaDescription": "Kindergarten math TEKS checklist for Texas: each student expectation for the grade, the lessons and worksheets that teach it, and the ones we do not cover yet.",
    "counts": {
     "objectives": 34,
-    "taught": 29,
+    "taught": 34,
     "near": 0,
-    "open": 5,
-    "lessons": 55
+    "open": 0,
+    "lessons": 60
    },
    "groups": [
     {
@@ -4803,7 +4922,7 @@
          "unit": "sorting-tallies-and-the-days-of-the-week-kindergarten-unit",
          "unitTitle": "Sorting, Tallies, and the Days of the Week",
          "unitGrade": "K",
-         "n": 4,
+         "n": 5,
          "title": "Which is heavier?"
         },
         {
@@ -4838,7 +4957,7 @@
          "unit": "sorting-tallies-and-the-days-of-the-week-kindergarten-unit",
          "unitTitle": "Sorting, Tallies, and the Days of the Week",
          "unitGrade": "K",
-         "n": 3,
+         "n": 4,
          "title": "Take a good guess"
         },
         {
@@ -4873,7 +4992,7 @@
          "unit": "sorting-tallies-and-the-days-of-the-week-kindergarten-unit",
          "unitTitle": "Sorting, Tallies, and the Days of the Week",
          "unitGrade": "K",
-         "n": 3,
+         "n": 4,
          "title": "Take a good guess"
         },
         {
@@ -5199,6 +5318,20 @@
        ]
       },
       {
+       "code": "K.2.H",
+       "state": "taught",
+       "text": "Children compare two written numbers up to 20 and say the comparison as a whole sentence: \"9 is greater than 6,\" \"6 is less than 9,\" \"7 is equal to 7.\" They check with cubes or with the counting order: the number we say later when we count is greater.",
+       "lessons": [
+        {
+         "unit": "teen-numbers-and-counting-to-100-kindergarten-unit",
+         "unitTitle": "Teen Numbers and Counting to 100",
+         "unitGrade": "K",
+         "n": 5,
+         "title": "Greater Than, Less Than, Equal To"
+        }
+       ]
+      },
+      {
        "code": "K.2.I",
        "state": "taught",
        "text": "Children break a number up to 10 into two parts and find the part that is missing in a number bond.",
@@ -5263,7 +5396,7 @@
          "unit": "addition-and-subtraction-within-10-grade-1-unit",
          "unitTitle": "Addition and Subtraction Within 10",
          "unitGrade": "1",
-         "n": 2,
+         "n": 3,
          "title": "Take away: how many are left?"
         }
        ]
@@ -5302,11 +5435,21 @@
          "title": "Word problems within 10"
         }
        ]
+      },
+      {
+       "code": "K.3.C",
+       "state": "taught",
+       "text": "Children solve adding and taking-away stories within 10 with counters on a ten-frame, write the number sentence and tell how they solved it: counted all, counted on, took away, counted back or used fingers. Explaining is the goal: any way that gives the right answer is right.",
+       "lessons": [
+        {
+         "unit": "adding-and-taking-away-within-10-kindergarten-unit",
+         "unitTitle": "Adding and Taking Away Within 10",
+         "unitGrade": "K",
+         "n": 6,
+         "title": "Show How You Solved It"
+        }
+       ]
       }
-     ],
-     "open": [
-      "K.2.H",
-      "K.3.C"
      ]
     },
     {
@@ -5342,8 +5485,22 @@
          "unit": "shapes-solids-and-symmetry-grade-2-unit",
          "unitTitle": "Shapes, Solids, and Symmetry",
          "unitGrade": "2",
-         "n": 2,
+         "n": 4,
          "title": "Solid shapes around us"
+        }
+       ]
+      },
+      {
+       "code": "K.6.C",
+       "state": "taught",
+       "text": "Children find the flat shapes on solid shapes: the face of a can, a drum or a jar stamps a circle, a box or a book stamps a rectangle, a block stamps a square. They name the flat shape a solid makes when it is pressed into paint or play dough.",
+       "lessons": [
+        {
+         "unit": "shapes-all-around-kindergarten-unit",
+         "unitTitle": "Shapes All Around",
+         "unitGrade": "K",
+         "n": 5,
+         "title": "Flat Shapes on Solid Shapes"
         }
        ]
       },
@@ -5391,7 +5548,7 @@
          "unit": "shapes-all-around-kindergarten-unit",
          "unitTitle": "Shapes All Around",
          "unitGrade": "K",
-         "n": 7,
+         "n": 8,
          "title": "Draw and Build Shapes"
         }
        ]
@@ -5426,14 +5583,11 @@
          "unit": "sorting-tallies-and-the-days-of-the-week-kindergarten-unit",
          "unitTitle": "Sorting, Tallies, and the Days of the Week",
          "unitGrade": "K",
-         "n": 4,
+         "n": 5,
          "title": "Which is heavier?"
         }
        ]
       }
-     ],
-     "open": [
-      "K.6.C"
      ]
     },
     {
@@ -5452,11 +5606,25 @@
          "title": "Count each kind"
         },
         {
-         "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unit": "graphs-patterns-and-equal-shares-grade-1-unit",
+         "unitTitle": "Graphs, Patterns, and Equal Shares",
          "unitGrade": "1",
-         "n": 5,
+         "n": 1,
          "title": "Sort into three groups"
+        }
+       ]
+      },
+      {
+       "code": "K.8.B",
+       "state": "taught",
+       "text": "Children count each kind of picture and make a picture graph: one dot or one small picture in a box for each thing, in the row of its kind. They read their graph to tell which has the most and which has the fewest, and on the hardest level how many more.",
+       "lessons": [
+        {
+         "unit": "sorting-tallies-and-the-days-of-the-week-kindergarten-unit",
+         "unitTitle": "Sorting, Tallies, and the Days of the Week",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "Make a Picture Graph"
         }
        ]
       },
@@ -5466,17 +5634,14 @@
        "text": "Children count each kind in a mixed set, write the totals in a table, and read how many a picture graph shows in each row.",
        "lessons": [
         {
-         "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unit": "graphs-patterns-and-equal-shares-grade-1-unit",
+         "unitTitle": "Graphs, Patterns, and Equal Shares",
          "unitGrade": "1",
-         "n": 6,
+         "n": 2,
          "title": "Sort, count, and read a picture graph"
         }
        ]
       }
-     ],
-     "open": [
-      "K.8.B"
      ]
     },
     {
@@ -5493,6 +5658,20 @@
          "unitGrade": "1",
          "n": 3,
          "title": "Jobs and Earning Money"
+        }
+       ]
+      },
+      {
+       "code": "K.9.B",
+       "state": "taught",
+       "text": "Children tell two ways of getting money apart: income is money earned by doing a job (washing the car, raking leaves, walking a dog), a gift is money someone gives with no job in return (birthday money from an aunt or a grandparent).",
+       "lessons": [
+        {
+         "unit": "helpers-needs-and-wants-kindergarten-social-studies-unit",
+         "unitTitle": "Helpers, Needs and Wants",
+         "unitGrade": "K",
+         "n": 6,
+         "title": "Money From Work or a Gift"
         }
        ]
       },
@@ -5519,14 +5698,11 @@
          "unit": "my-senses-and-my-body-kindergarten-unit",
          "unitTitle": "My Senses and My Body",
          "unitGrade": "K",
-         "n": 3,
+         "n": 4,
          "title": "What Does a Body Need to Live?"
         }
        ]
       }
-     ],
-     "open": [
-      "K.9.B"
      ]
     }
    ]
@@ -5549,10 +5725,10 @@
    "metaDescription": "First grade math TEKS checklist for Texas: each student expectation for the grade, the lessons and worksheets that teach it, and the ones we do not cover yet.",
    "counts": {
     "objectives": 50,
-    "taught": 42,
-    "near": 4,
-    "open": 4,
-    "lessons": 68
+    "taught": 49,
+    "near": 1,
+    "open": 0,
+    "lessons": 73
    },
    "groups": [
     {
@@ -5637,28 +5813,28 @@
          "unit": "addition-and-subtraction-within-10-grade-1-unit",
          "unitTitle": "Addition and Subtraction Within 10",
          "unitGrade": "1",
-         "n": 4,
+         "n": 5,
          "title": "Count on and count back on a number line"
         },
         {
          "unit": "addition-and-subtraction-within-10-grade-1-unit",
          "unitTitle": "Addition and Subtraction Within 10",
          "unitGrade": "1",
-         "n": 7,
+         "n": 8,
          "title": "Fact fluency within 10"
         },
         {
          "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unitTitle": "Shapes and Measuring",
          "unitGrade": "1",
-         "n": 3,
+         "n": 4,
          "title": "Measure length with squares"
         },
         {
          "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unitTitle": "Shapes and Measuring",
          "unitGrade": "1",
-         "n": 4,
+         "n": 5,
          "title": "No gaps, no overlaps"
         }
        ]
@@ -5669,10 +5845,10 @@
        "text": "Children read the number each bar shows and color a bar graph, one box for each one counted.",
        "lessons": [
         {
-         "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unit": "graphs-patterns-and-equal-shares-grade-1-unit",
+         "unitTitle": "Graphs, Patterns, and Equal Shares",
          "unitGrade": "1",
-         "n": 7,
+         "n": 3,
          "title": "Read and make a bar graph"
         },
         {
@@ -5697,10 +5873,10 @@
        "text": "Children count each kind in a mixed set, write the totals in a table, and read how many a picture graph shows in each row.",
        "lessons": [
         {
-         "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unit": "graphs-patterns-and-equal-shares-grade-1-unit",
+         "unitTitle": "Graphs, Patterns, and Equal Shares",
          "unitGrade": "1",
-         "n": 6,
+         "n": 2,
          "title": "Sort, count, and read a picture graph"
         }
        ]
@@ -5714,7 +5890,7 @@
          "unit": "addition-and-subtraction-within-10-grade-1-unit",
          "unitTitle": "Addition and Subtraction Within 10",
          "unitGrade": "1",
-         "n": 5,
+         "n": 6,
          "title": "Fact families to 10"
         },
         {
@@ -5728,7 +5904,7 @@
          "unit": "doubles-three-addends-and-addition-pyramids-grade-1-unit",
          "unitTitle": "Doubles, Three Addends, and Addition Pyramids",
          "unitGrade": "1",
-         "n": 8,
+         "n": 9,
          "title": "Addition pyramids (number walls)"
         },
         {
@@ -5747,7 +5923,7 @@
        "lessons": [
         {
          "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unitTitle": "Shapes and Measuring",
          "unitGrade": "1",
          "n": 1,
          "title": "What makes a shape that shape?"
@@ -5756,7 +5932,7 @@
          "unit": "doubles-three-addends-and-addition-pyramids-grade-1-unit",
          "unitTitle": "Doubles, Three Addends, and Addition Pyramids",
          "unitGrade": "1",
-         "n": 5,
+         "n": 6,
          "title": "True or false?"
         }
        ]
@@ -5768,16 +5944,15 @@
      "items": [
       {
        "code": "1.2.A",
-       "state": "near",
-       "text": "Children look at a small group for a moment and say how many there are without counting one by one.",
-       "rel": "prepares",
+       "state": "taught",
+       "text": "Children tell how many at a quick look, without counting one by one, by seeing the structure: a full row is 5, a full ten-frame is 10, so \"5 and 3 is 8.\" On the hardest level they also tell how many more make 10 or 20.",
        "lessons": [
         {
-         "unit": "counting-to-10-kindergarten-unit",
-         "unitTitle": "Counting to 10",
-         "unitGrade": "K",
-         "n": 8,
-         "title": "How many? Look fast"
+         "unit": "addition-and-subtraction-within-10-grade-1-unit",
+         "unitTitle": "Addition and Subtraction Within 10",
+         "unitGrade": "1",
+         "n": 2,
+         "title": "Quick Looks"
         }
        ]
       },
@@ -5860,7 +6035,7 @@
          "unit": "the-hundreds-chart-and-skip-counting-grade-1-unit",
          "unitTitle": "The Hundreds Chart and Skip Counting",
          "unitGrade": "1",
-         "n": 3,
+         "n": 4,
          "title": "1 more, 1 less, 10 more, 10 less"
         }
        ]
@@ -5979,7 +6154,7 @@
          "unit": "addition-and-subtraction-within-10-grade-1-unit",
          "unitTitle": "Addition and Subtraction Within 10",
          "unitGrade": "1",
-         "n": 3,
+         "n": 4,
          "title": "Partners that make 10"
         },
         {
@@ -6014,15 +6189,43 @@
          "unit": "addition-and-subtraction-within-10-grade-1-unit",
          "unitTitle": "Addition and Subtraction Within 10",
          "unitGrade": "1",
-         "n": 4,
+         "n": 5,
          "title": "Count on and count back on a number line"
         },
         {
          "unit": "addition-and-subtraction-within-10-grade-1-unit",
          "unitTitle": "Addition and Subtraction Within 10",
          "unitGrade": "1",
-         "n": 5,
+         "n": 6,
          "title": "Fact families to 10"
+        }
+       ]
+      },
+      {
+       "code": "1.3.E",
+       "state": "taught",
+       "text": "Children solve addition and subtraction facts to 20 and name the strategy a picture shows: make a ten (8 + 5 = 8 + 2 + 3 = 13), use a double (6 + 7 = 6 + 6 + 1 = 13), count on or count back with hops. On the hardest level they solve a fact their own way and draw it.",
+       "lessons": [
+        {
+         "unit": "doubles-three-addends-and-addition-pyramids-grade-1-unit",
+         "unitTitle": "Doubles, Three Addends, and Addition Pyramids",
+         "unitGrade": "1",
+         "n": 5,
+         "title": "Strategies for Facts to 20"
+        }
+       ]
+      },
+      {
+       "code": "1.3.F",
+       "state": "taught",
+       "text": "Children choose the story that fits a number sentence and write their own story for one: the story must use the same numbers and the same action (putting together or adding to for +, taking away for −). On the hardest level the missing number is in the middle: 14 − □ = 9.",
+       "lessons": [
+        {
+         "unit": "story-problems-within-20-grade-1-unit",
+         "unitTitle": "Story Problems Within 20",
+         "unitGrade": "1",
+         "n": 6,
+         "title": "Stories for Number Sentences"
         }
        ]
       },
@@ -6039,10 +6242,10 @@
          "title": "Count coins"
         },
         {
-         "unit": "measurement-time-and-money-grade-2-unit",
-         "unitTitle": "Measurement, Time, and Money",
+         "unit": "time-and-money-grade-2-unit",
+         "unitTitle": "Time and Money",
          "unitGrade": "2",
-         "n": 8,
+         "n": 3,
          "title": "Count mixed coins"
         },
         {
@@ -6067,10 +6270,10 @@
          "title": "Count coins"
         },
         {
-         "unit": "measurement-time-and-money-grade-2-unit",
-         "unitTitle": "Measurement, Time, and Money",
+         "unit": "time-and-money-grade-2-unit",
+         "unitTitle": "Time and Money",
          "unitGrade": "2",
-         "n": 8,
+         "n": 3,
          "title": "Count mixed coins"
         }
        ]
@@ -6088,10 +6291,10 @@
          "title": "Count coins"
         },
         {
-         "unit": "measurement-time-and-money-grade-2-unit",
-         "unitTitle": "Measurement, Time, and Money",
+         "unit": "time-and-money-grade-2-unit",
+         "unitTitle": "Time and Money",
          "unitGrade": "2",
-         "n": 8,
+         "n": 3,
          "title": "Count mixed coins"
         },
         {
@@ -6103,10 +6306,6 @@
         }
        ]
       }
-     ],
-     "open": [
-      "1.3.E",
-      "1.3.F"
      ]
     },
     {
@@ -6114,30 +6313,15 @@
      "items": [
       {
        "code": "1.5.A",
-       "state": "near",
-       "text": "Children count aloud to 50 by ones, touch each box of a number chart from 1 to 50, and write the numbers that are missing.",
-       "rel": "prepares",
+       "state": "taught",
+       "text": "Children count on and count back from any number up to 120 and fill the missing numbers of a counting strip, reading its arrow for the direction. They watch the new ten (29, 30, 31; 41, 40, 39) and keep going past 100: 99, 100, 101 ... 120.",
        "lessons": [
-        {
-         "unit": "teen-numbers-and-counting-to-100-kindergarten-unit",
-         "unitTitle": "Teen Numbers and Counting to 100",
-         "unitGrade": "K",
-         "n": 5,
-         "title": "Count to 50"
-        },
-        {
-         "unit": "teen-numbers-and-counting-to-100-kindergarten-unit",
-         "unitTitle": "Teen Numbers and Counting to 100",
-         "unitGrade": "K",
-         "n": 6,
-         "title": "Count to 100 on the hundreds chart"
-        },
         {
          "unit": "the-hundreds-chart-and-skip-counting-grade-1-unit",
          "unitTitle": "The Hundreds Chart and Skip Counting",
          "unitGrade": "1",
-         "n": 2,
-         "title": "The hundreds chart"
+         "n": 3,
+         "title": "Count On and Count Back to 120"
         }
        ]
       },
@@ -6150,14 +6334,14 @@
          "unit": "teen-numbers-and-counting-to-100-kindergarten-unit",
          "unitTitle": "Teen Numbers and Counting to 100",
          "unitGrade": "K",
-         "n": 8,
+         "n": 9,
          "title": "Count by tens to 100"
         },
         {
          "unit": "the-hundreds-chart-and-skip-counting-grade-1-unit",
          "unitTitle": "The Hundreds Chart and Skip Counting",
          "unitGrade": "1",
-         "n": 4,
+         "n": 5,
          "title": "Count by tens, fives, and twos"
         },
         {
@@ -6178,14 +6362,14 @@
          "unit": "teen-numbers-and-counting-to-100-kindergarten-unit",
          "unitTitle": "Teen Numbers and Counting to 100",
          "unitGrade": "K",
-         "n": 5,
+         "n": 6,
          "title": "Count to 50"
         },
         {
          "unit": "teen-numbers-and-counting-to-100-kindergarten-unit",
          "unitTitle": "Teen Numbers and Counting to 100",
          "unitGrade": "K",
-         "n": 6,
+         "n": 7,
          "title": "Count to 100 on the hundreds chart"
         },
         {
@@ -6199,7 +6383,7 @@
          "unit": "the-hundreds-chart-and-skip-counting-grade-1-unit",
          "unitTitle": "The Hundreds Chart and Skip Counting",
          "unitGrade": "1",
-         "n": 3,
+         "n": 4,
          "title": "1 more, 1 less, 10 more, 10 less"
         }
        ]
@@ -6249,7 +6433,7 @@
          "unit": "doubles-three-addends-and-addition-pyramids-grade-1-unit",
          "unitTitle": "Doubles, Three Addends, and Addition Pyramids",
          "unitGrade": "1",
-         "n": 5,
+         "n": 6,
          "title": "True or false?"
         }
        ]
@@ -6263,21 +6447,21 @@
          "unit": "addition-and-subtraction-within-10-grade-1-unit",
          "unitTitle": "Addition and Subtraction Within 10",
          "unitGrade": "1",
-         "n": 6,
+         "n": 7,
          "title": "Find the missing number"
         },
         {
          "unit": "doubles-three-addends-and-addition-pyramids-grade-1-unit",
          "unitTitle": "Doubles, Three Addends, and Addition Pyramids",
          "unitGrade": "1",
-         "n": 8,
+         "n": 9,
          "title": "Addition pyramids (number walls)"
         },
         {
          "unit": "rounding-adding-and-subtracting-within-1000-grade-3-unit",
          "unitTitle": "Rounding, Adding, and Subtracting Within 1,000",
          "unitGrade": "3",
-         "n": 5,
+         "n": 6,
          "title": "Make it balance"
         }
        ]
@@ -6298,7 +6482,7 @@
          "unit": "doubles-three-addends-and-addition-pyramids-grade-1-unit",
          "unitTitle": "Doubles, Three Addends, and Addition Pyramids",
          "unitGrade": "1",
-         "n": 7,
+         "n": 8,
          "title": "Add three groups"
         },
         {
@@ -6312,7 +6496,7 @@
          "unit": "addition-and-subtraction-within-10-grade-1-unit",
          "unitTitle": "Addition and Subtraction Within 10",
          "unitGrade": "1",
-         "n": 5,
+         "n": 6,
          "title": "Fact families to 10"
         }
        ]
@@ -6329,7 +6513,7 @@
        "lessons": [
         {
          "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unitTitle": "Shapes and Measuring",
          "unitGrade": "1",
          "n": 1,
          "title": "What makes a shape that shape?"
@@ -6343,7 +6527,7 @@
        "lessons": [
         {
          "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unitTitle": "Shapes and Measuring",
          "unitGrade": "1",
          "n": 1,
          "title": "What makes a shape that shape?"
@@ -6352,16 +6536,15 @@
       },
       {
        "code": "1.6.C",
-       "state": "near",
+       "state": "taught",
        "text": "Children draw named flat shapes on dot paper, giving each shape the right number of sides and corners.",
-       "rel": "prepares",
        "lessons": [
         {
-         "unit": "shapes-all-around-kindergarten-unit",
-         "unitTitle": "Shapes All Around",
-         "unitGrade": "K",
-         "n": 7,
-         "title": "Draw and Build Shapes"
+         "unit": "shapes-measuring-and-graphs-grade-1-unit",
+         "unitTitle": "Shapes and Measuring",
+         "unitGrade": "1",
+         "n": 2,
+         "title": "Shapes on Dot Paper"
         }
        ]
       },
@@ -6372,7 +6555,7 @@
        "lessons": [
         {
          "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unitTitle": "Shapes and Measuring",
          "unitGrade": "1",
          "n": 1,
          "title": "What makes a shape that shape?"
@@ -6395,14 +6578,14 @@
          "unit": "shapes-solids-and-symmetry-grade-2-unit",
          "unitTitle": "Shapes, Solids, and Symmetry",
          "unitGrade": "2",
-         "n": 2,
+         "n": 4,
          "title": "Solid shapes around us"
         },
         {
          "unit": "shapes-solids-and-symmetry-grade-2-unit",
          "unitTitle": "Shapes, Solids, and Symmetry",
          "unitGrade": "2",
-         "n": 3,
+         "n": 5,
          "title": "Faces, edges, and vertices (corners)"
         }
        ]
@@ -6416,14 +6599,14 @@
          "unit": "shapes-all-around-kindergarten-unit",
          "unitTitle": "Shapes All Around",
          "unitGrade": "K",
-         "n": 5,
+         "n": 6,
          "title": "Build shapes from pieces"
         },
         {
          "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unitTitle": "Shapes and Measuring",
          "unitGrade": "1",
-         "n": 2,
+         "n": 3,
          "title": "Tangram puzzles"
         }
        ]
@@ -6434,10 +6617,10 @@
        "text": "Children decide whether a circle or a rectangle is cut into equal shares and circle the shapes that are. With the teacher they name two equal shares halves and four equal shares fourths.",
        "lessons": [
         {
-         "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unit": "graphs-patterns-and-equal-shares-grade-1-unit",
+         "unitTitle": "Graphs, Patterns, and Equal Shares",
          "unitGrade": "1",
-         "n": 9,
+         "n": 5,
          "title": "Equal shares: fair or not?"
         },
         {
@@ -6455,10 +6638,10 @@
        "text": "Children tell equal parts from unequal parts and color one half, one third, or one fourth of a shape.",
        "lessons": [
         {
-         "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unit": "graphs-patterns-and-equal-shares-grade-1-unit",
+         "unitTitle": "Graphs, Patterns, and Equal Shares",
          "unitGrade": "1",
-         "n": 9,
+         "n": 5,
          "title": "Equal shares: fair or not?"
         },
         {
@@ -6477,21 +6660,21 @@
        "lessons": [
         {
          "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unitTitle": "Shapes and Measuring",
          "unitGrade": "1",
-         "n": 3,
+         "n": 4,
          "title": "Measure length with squares"
         },
         {
          "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unitTitle": "Shapes and Measuring",
          "unitGrade": "1",
-         "n": 4,
+         "n": 5,
          "title": "No gaps, no overlaps"
         },
         {
          "unit": "measurement-time-and-money-grade-2-unit",
-         "unitTitle": "Measurement, Time, and Money",
+         "unitTitle": "Measuring Length",
          "unitGrade": "2",
          "n": 2,
          "title": "Same length, two units"
@@ -6505,24 +6688,38 @@
        "lessons": [
         {
          "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unitTitle": "Shapes and Measuring",
          "unitGrade": "1",
-         "n": 3,
+         "n": 4,
          "title": "Measure length with squares"
         },
         {
          "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unitTitle": "Shapes and Measuring",
          "unitGrade": "1",
-         "n": 4,
+         "n": 5,
          "title": "No gaps, no overlaps"
         },
         {
          "unit": "measurement-time-and-money-grade-2-unit",
-         "unitTitle": "Measurement, Time, and Money",
+         "unitTitle": "Measuring Length",
          "unitGrade": "2",
          "n": 2,
          "title": "Same length, two units"
+        }
+       ]
+      },
+      {
+       "code": "1.7.C",
+       "state": "taught",
+       "text": "Children measure the same object twice, with a short unit (cubes) and a long unit (paper clips or craft sticks), lay the units end to end with no gaps, and explain why the numbers differ: the shorter the unit, the more of it you need.",
+       "lessons": [
+        {
+         "unit": "shapes-measuring-and-graphs-grade-1-unit",
+         "unitTitle": "Shapes and Measuring",
+         "unitGrade": "1",
+         "n": 6,
+         "title": "Measure With Two Units"
         }
        ]
       },
@@ -6533,21 +6730,21 @@
        "lessons": [
         {
          "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unitTitle": "Shapes and Measuring",
          "unitGrade": "1",
-         "n": 3,
+         "n": 4,
          "title": "Measure length with squares"
         },
         {
          "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unitTitle": "Shapes and Measuring",
          "unitGrade": "1",
-         "n": 4,
+         "n": 5,
          "title": "No gaps, no overlaps"
         },
         {
          "unit": "measurement-time-and-money-grade-2-unit",
-         "unitTitle": "Measurement, Time, and Money",
+         "unitTitle": "Measuring Length",
          "unitGrade": "2",
          "n": 2,
          "title": "Same length, two units"
@@ -6582,9 +6779,6 @@
         }
        ]
       }
-     ],
-     "open": [
-      "1.7.C"
      ]
     },
     {
@@ -6596,10 +6790,10 @@
        "text": "Children count each kind in a mixed set, write the totals in a table, and read how many a picture graph shows in each row.",
        "lessons": [
         {
-         "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unit": "graphs-patterns-and-equal-shares-grade-1-unit",
+         "unitTitle": "Graphs, Patterns, and Equal Shares",
          "unitGrade": "1",
-         "n": 6,
+         "n": 2,
          "title": "Sort, count, and read a picture graph"
         }
        ]
@@ -6610,10 +6804,10 @@
        "text": "Children read the counts for four groups and color one box in the graph for each one. Then, with the teacher, they compare the rows of the finished graph: how many more, how many fewer, how many in all.",
        "lessons": [
         {
-         "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unit": "graphs-patterns-and-equal-shares-grade-1-unit",
+         "unitTitle": "Graphs, Patterns, and Equal Shares",
          "unitGrade": "1",
-         "n": 7,
+         "n": 3,
          "title": "Read and make a bar graph"
         },
         {
@@ -6627,7 +6821,7 @@
          "unit": "weather-and-sky-patterns-grade-1-unit",
          "unitTitle": "Weather and Sky Patterns",
          "unitGrade": "1",
-         "n": 6,
+         "n": 7,
          "title": "How Long Is the Day?"
         }
        ]
@@ -6638,17 +6832,17 @@
        "text": "Children read the number each bar shows and color a bar graph, one box for each one counted.",
        "lessons": [
         {
-         "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unit": "graphs-patterns-and-equal-shares-grade-1-unit",
+         "unitTitle": "Graphs, Patterns, and Equal Shares",
          "unitGrade": "1",
-         "n": 6,
+         "n": 2,
          "title": "Sort, count, and read a picture graph"
         },
         {
-         "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unit": "graphs-patterns-and-equal-shares-grade-1-unit",
+         "unitTitle": "Graphs, Patterns, and Equal Shares",
          "unitGrade": "1",
-         "n": 7,
+         "n": 3,
          "title": "Read and make a bar graph"
         },
         {
@@ -6706,10 +6900,21 @@
          "title": "Saving for a Goal"
         }
        ]
+      },
+      {
+       "code": "1.9.D",
+       "state": "taught",
+       "text": "Children tell three things people do with money: spend it (buy something now), save it (keep it for later) or give it to help others. Giving can be money, things or time: a coat for a coat drive, $1 for the animal shelter, help for a family after a flood.",
+       "lessons": [
+        {
+         "unit": "goods-services-and-money-grade-1-social-studies-unit",
+         "unitTitle": "Goods, Services and Money",
+         "unitGrade": "1",
+         "n": 6,
+         "title": "Spend, Save, or Give"
+        }
+       ]
       }
-     ],
-     "open": [
-      "1.9.D"
      ]
     }
    ]
@@ -6732,10 +6937,10 @@
    "metaDescription": "Second grade math TEKS checklist for Texas: each student expectation for the grade, the lessons and worksheets that teach it, and the ones we do not cover yet.",
    "counts": {
     "objectives": 50,
-    "taught": 34,
-    "near": 4,
-    "open": 12,
-    "lessons": 63
+    "taught": 50,
+    "near": 0,
+    "open": 0,
+    "lessons": 64
    },
    "groups": [
     {
@@ -6764,14 +6969,14 @@
          "unit": "story-problems-within-100-grade-2-unit",
          "unitTitle": "Story Problems Within 100",
          "unitGrade": "2",
-         "n": 3,
+         "n": 4,
          "title": "Compare stories: more and fewer"
         },
         {
          "unit": "story-problems-within-100-grade-2-unit",
          "unitTitle": "Story Problems Within 100",
          "unitGrade": "2",
-         "n": 4,
+         "n": 5,
          "title": "Two-step stories"
         }
        ]
@@ -6799,14 +7004,14 @@
          "unit": "story-problems-within-100-grade-2-unit",
          "unitTitle": "Story Problems Within 100",
          "unitGrade": "2",
-         "n": 3,
+         "n": 4,
          "title": "Compare stories: more and fewer"
         },
         {
          "unit": "story-problems-within-100-grade-2-unit",
          "unitTitle": "Story Problems Within 100",
          "unitGrade": "2",
-         "n": 4,
+         "n": 5,
          "title": "Two-step stories"
         }
        ]
@@ -6897,7 +7102,7 @@
          "unit": "addition-and-subtraction-within-10-grade-1-unit",
          "unitTitle": "Addition and Subtraction Within 10",
          "unitGrade": "1",
-         "n": 5,
+         "n": 6,
          "title": "Fact families to 10"
         },
         {
@@ -6939,7 +7144,7 @@
          "unit": "shapes-solids-and-symmetry-grade-2-unit",
          "unitTitle": "Shapes, Solids, and Symmetry",
          "unitGrade": "2",
-         "n": 3,
+         "n": 5,
          "title": "Faces, edges, and vertices (corners)"
         }
        ]
@@ -7006,6 +7211,20 @@
        ]
       },
       {
+       "code": "2.2.C",
+       "state": "taught",
+       "text": "Students name a number greater or less than a given number up to 1,200, compare the two with < or >, and tell how they know by place value. Then they find numbers on an open number line, where only the ends are labeled: find the middle first, then decide which half the number is in.",
+       "lessons": [
+        {
+         "unit": "place-value-to-1000-grade-2-unit",
+         "unitTitle": "Place Value to 1,000",
+         "unitGrade": "2",
+         "n": 8,
+         "title": "Greater, Less, and the Open Number Line"
+        }
+       ]
+      },
+      {
        "code": "2.2.D",
        "state": "taught",
        "text": "Children compare two three-digit numbers with the signs for greater than, less than, and equal, and put four numbers in order.",
@@ -7021,23 +7240,15 @@
       },
       {
        "code": "2.2.E",
-       "state": "near",
-       "text": "Children read the number an arrow points to on a number line to 20 and to 30, counting on from the nearest printed number.",
-       "rel": "prepares",
+       "state": "taught",
+       "text": "Students name a number greater or less than a given number up to 1,200, compare the two with < or >, and tell how they know by place value. Then they find numbers on an open number line, where only the ends are labeled: find the middle first, then decide which half the number is in.",
        "lessons": [
         {
-         "unit": "the-hundreds-chart-and-skip-counting-grade-1-unit",
-         "unitTitle": "The Hundreds Chart and Skip Counting",
-         "unitGrade": "1",
-         "n": 1,
-         "title": "Find a number on the number line"
-        },
-        {
-         "unit": "adding-and-subtracting-within-100-grade-2-unit",
-         "unitTitle": "Adding and Subtracting Within 100",
+         "unit": "place-value-to-1000-grade-2-unit",
+         "unitTitle": "Place Value to 1,000",
          "unitGrade": "2",
-         "n": 1,
-         "title": "A number line that does not start at zero"
+         "n": 8,
+         "title": "Greater, Less, and the Open Number Line"
         }
        ]
       },
@@ -7075,10 +7286,10 @@
        "text": "Children decide whether a circle or a rectangle is cut into equal shares and circle the shapes that are. With the teacher they name two equal shares halves and four equal shares fourths.",
        "lessons": [
         {
-         "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unit": "graphs-patterns-and-equal-shares-grade-1-unit",
+         "unitTitle": "Graphs, Patterns, and Equal Shares",
          "unitGrade": "1",
-         "n": 9,
+         "n": 5,
          "title": "Equal shares: fair or not?"
         },
         {
@@ -7091,6 +7302,20 @@
        ]
       },
       {
+       "code": "2.3.B",
+       "state": "taught",
+       "text": "Students compare one part of the same whole cut into 2, 3, 4 or 8 equal parts and explain the rule: the more equal parts a whole is cut into, the smaller each part is; the fewer parts, the larger each part. One half is larger than one fourth, and one fourth is larger than one eighth.",
+       "lessons": [
+        {
+         "unit": "equal-groups-and-equal-shares-grade-2-unit",
+         "unitTitle": "Equal Groups and Equal Shares",
+         "unitGrade": "2",
+         "n": 8,
+         "title": "More Parts, Smaller Parts"
+        }
+       ]
+      },
+      {
        "code": "2.3.C",
        "state": "taught",
        "text": "Children look at one equal part and choose the bar that shows the whole it came from.",
@@ -7099,7 +7324,7 @@
          "unit": "fractions-grade-3-unit",
          "unitTitle": "Fractions",
          "unitGrade": "3",
-         "n": 3,
+         "n": 4,
          "title": "Find the whole"
         }
        ]
@@ -7110,10 +7335,10 @@
        "text": "Children tell equal parts from unequal parts and color one half, one third, or one fourth of a shape.",
        "lessons": [
         {
-         "unit": "shapes-measuring-and-graphs-grade-1-unit",
-         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unit": "graphs-patterns-and-equal-shares-grade-1-unit",
+         "unitTitle": "Graphs, Patterns, and Equal Shares",
          "unitGrade": "1",
-         "n": 9,
+         "n": 5,
          "title": "Equal shares: fair or not?"
         },
         {
@@ -7134,7 +7359,7 @@
          "unit": "addition-and-subtraction-within-10-grade-1-unit",
          "unitTitle": "Addition and Subtraction Within 10",
          "unitGrade": "1",
-         "n": 7,
+         "n": 8,
          "title": "Fact fluency within 10"
         },
         {
@@ -7197,37 +7422,29 @@
       },
       {
        "code": "2.4.C",
-       "state": "near",
-       "text": "Children solve compare stories within 100 in which the difference, the larger amount, or the smaller amount is unknown, with two bars and an equation.",
-       "rel": "prepares",
+       "state": "taught",
+       "text": "Students solve one-step and two-step addition and subtraction story problems within 1,000 and show their work with place value, an open number line or the standard algorithm. On the hardest level they also write a story problem for a number sentence.",
        "lessons": [
         {
-         "unit": "story-problems-within-100-grade-2-unit",
-         "unitTitle": "Story Problems Within 100",
+         "unit": "adding-and-subtracting-within-100-and-1000-grade-2-unit",
+         "unitTitle": "Adding and Subtracting Within 1,000",
          "unitGrade": "2",
-         "n": 1,
-         "title": "One-step stories with a bar model"
-        },
+         "n": 6,
+         "title": "Story Problems Within 1,000"
+        }
+       ]
+      },
+      {
+       "code": "2.4.D",
+       "state": "taught",
+       "text": "Students solve one-step and two-step addition and subtraction story problems within 1,000 and show their work with place value, an open number line or the standard algorithm. On the hardest level they also write a story problem for a number sentence.",
+       "lessons": [
         {
-         "unit": "story-problems-within-100-grade-2-unit",
-         "unitTitle": "Story Problems Within 100",
+         "unit": "adding-and-subtracting-within-100-and-1000-grade-2-unit",
+         "unitTitle": "Adding and Subtracting Within 1,000",
          "unitGrade": "2",
-         "n": 2,
-         "title": "What was there at the start?"
-        },
-        {
-         "unit": "story-problems-within-100-grade-2-unit",
-         "unitTitle": "Story Problems Within 100",
-         "unitGrade": "2",
-         "n": 3,
-         "title": "Compare stories: more and fewer"
-        },
-        {
-         "unit": "story-problems-within-100-grade-2-unit",
-         "unitTitle": "Story Problems Within 100",
-         "unitGrade": "2",
-         "n": 4,
-         "title": "Two-step stories"
+         "n": 6,
+         "title": "Story Problems Within 1,000"
         }
        ]
       },
@@ -7244,17 +7461,17 @@
          "title": "Count coins"
         },
         {
-         "unit": "measurement-time-and-money-grade-2-unit",
-         "unitTitle": "Measurement, Time, and Money",
+         "unit": "time-and-money-grade-2-unit",
+         "unitTitle": "Time and Money",
          "unitGrade": "2",
-         "n": 8,
+         "n": 3,
          "title": "Count mixed coins"
         },
         {
          "unit": "producers-consumers-and-money-grade-2-social-studies-unit",
          "unitTitle": "Producers, Consumers and Money",
          "unitGrade": "2",
-         "n": 7,
+         "n": 9,
          "title": "Class Market Day"
         }
        ]
@@ -7268,7 +7485,7 @@
          "unit": "producers-consumers-and-money-grade-2-social-studies-unit",
          "unitTitle": "Producers, Consumers and Money",
          "unitGrade": "2",
-         "n": 7,
+         "n": 9,
          "title": "Class Market Day"
         }
        ]
@@ -7301,11 +7518,6 @@
         }
        ]
       }
-     ],
-     "open": [
-      "2.2.C",
-      "2.3.B",
-      "2.4.D"
      ]
     },
     {
@@ -7327,7 +7539,7 @@
          "unit": "doubles-three-addends-and-addition-pyramids-grade-1-unit",
          "unitTitle": "Doubles, Three Addends, and Addition Pyramids",
          "unitGrade": "1",
-         "n": 6,
+         "n": 7,
          "title": "Odd and even numbers"
         },
         {
@@ -7348,19 +7560,44 @@
          "unit": "place-value-to-1000-grade-2-unit",
          "unitTitle": "Place Value to 1,000",
          "unitGrade": "2",
-         "n": 8,
+         "n": 9,
          "title": "100 more, 100 less"
         }
        ]
+      },
+      {
+       "code": "2.7.C",
+       "state": "taught",
+       "text": "Students solve story problems whose missing number is the start, the change or the result. They use a bar model, which Texas classrooms call a strip diagram (the whole bar is the total, the two pieces are the parts), choose the equation that fits the story, and solve it.",
+       "lessons": [
+        {
+         "unit": "story-problems-within-100-grade-2-unit",
+         "unitTitle": "Story Problems Within 100",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "The Missing Number Can Be Anywhere"
+        }
+       ]
       }
-     ],
-     "open": [
-      "2.7.C"
      ]
     },
     {
      "title": "Geometry and measurement",
      "items": [
+      {
+       "code": "2.8.A",
+       "state": "taught",
+       "text": "Students find the shape that fits a clue of sides and vertices (a vertex is a corner where two sides meet) and draw shapes on dot paper from a clue: a pentagon has 5 sides and 5 vertices, a hexagon 6, an octagon 8, and a rhombus has 4 equal sides.",
+       "lessons": [
+        {
+         "unit": "shapes-solids-and-symmetry-grade-2-unit",
+         "unitTitle": "Shapes, Solids, and Symmetry",
+         "unitGrade": "2",
+         "n": 2,
+         "title": "Shapes From Clues"
+        }
+       ]
+      },
       {
        "code": "2.8.B",
        "state": "taught",
@@ -7370,7 +7607,7 @@
          "unit": "shapes-solids-and-symmetry-grade-2-unit",
          "unitTitle": "Shapes, Solids, and Symmetry",
          "unitGrade": "2",
-         "n": 3,
+         "n": 5,
          "title": "Faces, edges, and vertices (corners)"
         }
        ]
@@ -7386,6 +7623,62 @@
          "unitGrade": "2",
          "n": 1,
          "title": "Sort shapes by sides"
+        }
+       ]
+      },
+      {
+       "code": "2.8.D",
+       "state": "taught",
+       "text": "Students name the big shape small shapes make when they are put together (six triangles, three rhombuses or two trapezoids make a hexagon; two squares make a rectangle), name the shapes a dashed line cuts a shape into, and name the solid that cubes stacked together make.",
+       "lessons": [
+        {
+         "unit": "shapes-solids-and-symmetry-grade-2-unit",
+         "unitTitle": "Shapes, Solids, and Symmetry",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Put Shapes Together and Cut Them Apart"
+        }
+       ]
+      },
+      {
+       "code": "2.8.E",
+       "state": "taught",
+       "text": "Students name the big shape small shapes make when they are put together (six triangles, three rhombuses or two trapezoids make a hexagon; two squares make a rectangle), name the shapes a dashed line cuts a shape into, and name the solid that cubes stacked together make.",
+       "lessons": [
+        {
+         "unit": "shapes-solids-and-symmetry-grade-2-unit",
+         "unitTitle": "Shapes, Solids, and Symmetry",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Put Shapes Together and Cut Them Apart"
+        }
+       ]
+      },
+      {
+       "code": "2.9.A",
+       "state": "taught",
+       "text": "Students measure lengths in inches and feet and in centimeters and 10-centimeter rods. They count on by 12s (12 inches make 1 foot) or by 10s (a rod is 10 centimeters) and explain that the smaller the unit, the more units are needed.",
+       "lessons": [
+        {
+         "unit": "measurement-time-and-money-grade-2-unit",
+         "unitTitle": "Measuring Length",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Inches, Feet, and Centimeters"
+        }
+       ]
+      },
+      {
+       "code": "2.9.B",
+       "state": "taught",
+       "text": "Students measure lengths in inches and feet and in centimeters and 10-centimeter rods. They count on by 12s (12 inches make 1 foot) or by 10s (a rod is 10 centimeters) and explain that the smaller the unit, the more units are needed.",
+       "lessons": [
+        {
+         "unit": "measurement-time-and-money-grade-2-unit",
+         "unitTitle": "Measuring Length",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Inches, Feet, and Centimeters"
         }
        ]
       },
@@ -7410,23 +7703,23 @@
        "lessons": [
         {
          "unit": "measurement-time-and-money-grade-2-unit",
-         "unitTitle": "Measurement, Time, and Money",
+         "unitTitle": "Measuring Length",
          "unitGrade": "2",
          "n": 1,
          "title": "Measure with a ruler"
         },
         {
          "unit": "measurement-time-and-money-grade-2-unit",
-         "unitTitle": "Measurement, Time, and Money",
+         "unitTitle": "Measuring Length",
          "unitGrade": "2",
-         "n": 4,
+         "n": 5,
          "title": "How much longer?"
         },
         {
          "unit": "measurement-time-and-money-grade-2-unit",
-         "unitTitle": "Measurement, Time, and Money",
+         "unitTitle": "Measuring Length",
          "unitGrade": "2",
-         "n": 5,
+         "n": 6,
          "title": "Length story problems"
         }
        ]
@@ -7438,23 +7731,23 @@
        "lessons": [
         {
          "unit": "measurement-time-and-money-grade-2-unit",
-         "unitTitle": "Measurement, Time, and Money",
+         "unitTitle": "Measuring Length",
          "unitGrade": "2",
-         "n": 3,
+         "n": 4,
          "title": "Estimate, then measure"
         },
         {
          "unit": "measurement-time-and-money-grade-2-unit",
-         "unitTitle": "Measurement, Time, and Money",
+         "unitTitle": "Measuring Length",
          "unitGrade": "2",
-         "n": 4,
+         "n": 5,
          "title": "How much longer?"
         },
         {
          "unit": "measurement-time-and-money-grade-2-unit",
-         "unitTitle": "Measurement, Time, and Money",
+         "unitTitle": "Measuring Length",
          "unitGrade": "2",
-         "n": 5,
+         "n": 6,
          "title": "Length story problems"
         }
        ]
@@ -7487,13 +7780,6 @@
         }
        ]
       }
-     ],
-     "open": [
-      "2.8.A",
-      "2.8.D",
-      "2.8.E",
-      "2.9.A",
-      "2.9.B"
      ]
     },
     {
@@ -7547,10 +7833,21 @@
          "title": "From tally marks to a bar graph"
         }
        ]
+      },
+      {
+       "code": "2.10.D",
+       "state": "taught",
+       "text": "Students read a bar graph or pictograph, check the sentences the graph shows, find how many more, and make a prediction from the data: the choice far ahead is most likely to win again if the class is asked again.",
+       "lessons": [
+        {
+         "unit": "graphs-and-grids-grade-2-unit",
+         "unitTitle": "Graphs and Grids",
+         "unitGrade": "2",
+         "n": 7,
+         "title": "What the Graph Tells Us"
+        }
+       ]
       }
-     ],
-     "open": [
-      "2.10.D"
      ]
     },
     {
@@ -7558,31 +7855,57 @@
      "items": [
       {
        "code": "2.11.A",
-       "state": "near",
-       "text": "Children follow a child who saves one dollar a week for a goal, color the savings jar week by week, and tell why people save money for something they want later.",
-       "rel": "prepares",
-       "lessons": [
-        {
-         "unit": "goods-services-and-money-grade-1-social-studies-unit",
-         "unitTitle": "Goods, Services and Money",
-         "unitGrade": "1",
-         "n": 5,
-         "title": "Saving for a Goal"
-        }
-       ]
-      },
-      {
-       "code": "2.11.C",
-       "state": "near",
-       "text": "Children learn that a bank keeps people's money safe, pays savers a little extra called interest, and lends money to people who need it, then match each sentence to the picture that shows it.",
-       "rel": "prepares",
+       "state": "taught",
+       "text": "Students fill in a savings table week by week to see that saving the same amount adds up, find the week a goal is reached, and tell deposits (money put into a bank account) from withdrawals (money taken out). On the hardest level they write the new balance after each one.",
        "lessons": [
         {
          "unit": "producers-consumers-and-money-grade-2-social-studies-unit",
          "unitTitle": "Producers, Consumers and Money",
          "unitGrade": "2",
-         "n": 5,
-         "title": "What Banks Do"
+         "n": 7,
+         "title": "Saving, Deposits, and Withdrawals"
+        }
+       ]
+      },
+      {
+       "code": "2.11.B",
+       "state": "taught",
+       "text": "Students tell spending (using money to buy something now) from saving (keeping money to use later) and explain that saving is a choice instead of spending. They tell responsible borrowing (ask first, take care of it, give it back on time, pay back money as promised) from irresponsible borrowing.",
+       "lessons": [
+        {
+         "unit": "producers-consumers-and-money-grade-2-social-studies-unit",
+         "unitTitle": "Producers, Consumers and Money",
+         "unitGrade": "2",
+         "n": 8,
+         "title": "Spend or Save, Borrow With Care"
+        }
+       ]
+      },
+      {
+       "code": "2.11.C",
+       "state": "taught",
+       "text": "Students fill in a savings table week by week to see that saving the same amount adds up, find the week a goal is reached, and tell deposits (money put into a bank account) from withdrawals (money taken out). On the hardest level they write the new balance after each one.",
+       "lessons": [
+        {
+         "unit": "producers-consumers-and-money-grade-2-social-studies-unit",
+         "unitTitle": "Producers, Consumers and Money",
+         "unitGrade": "2",
+         "n": 7,
+         "title": "Saving, Deposits, and Withdrawals"
+        }
+       ]
+      },
+      {
+       "code": "2.11.D",
+       "state": "taught",
+       "text": "Students tell spending (using money to buy something now) from saving (keeping money to use later) and explain that saving is a choice instead of spending. They tell responsible borrowing (ask first, take care of it, give it back on time, pay back money as promised) from irresponsible borrowing.",
+       "lessons": [
+        {
+         "unit": "producers-consumers-and-money-grade-2-social-studies-unit",
+         "unitTitle": "Producers, Consumers and Money",
+         "unitGrade": "2",
+         "n": 8,
+         "title": "Spend or Save, Borrow With Care"
         }
        ]
       },
@@ -7614,10 +7937,6 @@
         }
        ]
       }
-     ],
-     "open": [
-      "2.11.B",
-      "2.11.D"
      ]
     }
    ]
@@ -7640,10 +7959,10 @@
    "metaDescription": "Third grade math TEKS checklist for Texas: each student expectation for the grade, the lessons and worksheets that teach it, and the ones we do not cover yet.",
    "counts": {
     "objectives": 53,
-    "taught": 38,
-    "near": 3,
-    "open": 12,
-    "lessons": 56
+    "taught": 52,
+    "near": 0,
+    "open": 1,
+    "lessons": 63
    },
    "groups": [
     {
@@ -7693,7 +8012,7 @@
          "unit": "rounding-adding-and-subtracting-within-1000-grade-3-unit",
          "unitTitle": "Rounding, Adding, and Subtracting Within 1,000",
          "unitGrade": "3",
-         "n": 3,
+         "n": 4,
          "title": "Round, then estimate the sum"
         },
         {
@@ -7728,21 +8047,21 @@
          "unit": "rounding-adding-and-subtracting-within-1000-grade-3-unit",
          "unitTitle": "Rounding, Adding, and Subtracting Within 1,000",
          "unitGrade": "3",
-         "n": 3,
+         "n": 4,
          "title": "Round, then estimate the sum"
         },
         {
          "unit": "shapes-and-data-grade-3-unit",
          "unitTitle": "Shapes and Data",
          "unitGrade": "3",
-         "n": 5,
+         "n": 6,
          "title": "A line plot with halves"
         },
         {
          "unit": "shapes-and-data-grade-3-unit",
          "unitTitle": "Shapes and Data",
          "unitGrade": "3",
-         "n": 6,
+         "n": 7,
          "title": "Measure to the nearest quarter inch"
         }
        ]
@@ -7756,7 +8075,7 @@
          "unit": "shapes-and-data-grade-3-unit",
          "unitTitle": "Shapes and Data",
          "unitGrade": "3",
-         "n": 4,
+         "n": 5,
          "title": "Graphs with a scale"
         },
         {
@@ -7791,21 +8110,21 @@
          "unit": "shapes-and-data-grade-3-unit",
          "unitTitle": "Shapes and Data",
          "unitGrade": "3",
-         "n": 4,
+         "n": 5,
          "title": "Graphs with a scale"
         },
         {
          "unit": "shapes-and-data-grade-3-unit",
          "unitTitle": "Shapes and Data",
          "unitGrade": "3",
-         "n": 5,
+         "n": 6,
          "title": "A line plot with halves"
         },
         {
          "unit": "shapes-and-data-grade-3-unit",
          "unitTitle": "Shapes and Data",
          "unitGrade": "3",
-         "n": 6,
+         "n": 7,
          "title": "Measure to the nearest quarter inch"
         }
        ]
@@ -7819,7 +8138,7 @@
          "unit": "rounding-adding-and-subtracting-within-1000-grade-3-unit",
          "unitTitle": "Rounding, Adding, and Subtracting Within 1,000",
          "unitGrade": "3",
-         "n": 7,
+         "n": 8,
          "title": "Find the rule of a number pattern"
         },
         {
@@ -7833,7 +8152,7 @@
          "unit": "starting-multiplication-grade-3-unit",
          "unitTitle": "Starting Multiplication",
          "unitGrade": "3",
-         "n": 5,
+         "n": 7,
          "title": "Number machines"
         }
        ]
@@ -7847,7 +8166,7 @@
          "unit": "rounding-adding-and-subtracting-within-1000-grade-3-unit",
          "unitTitle": "Rounding, Adding, and Subtracting Within 1,000",
          "unitGrade": "3",
-         "n": 6,
+         "n": 7,
          "title": "Is the sum odd or even?"
         },
         {
@@ -7865,6 +8184,34 @@
      "title": "Number and operations",
      "items": [
       {
+       "code": "3.2.A",
+       "state": "taught",
+       "text": "Students read, write and compare numbers to 100,000 in standard and expanded form (98,914 = 90,000 + 8,000 + 900 + 10 + 4) and tell that ten of one place make one of the next place to the left: 10 thousands make 1 ten thousand, 100 thousands make 1 hundred thousand.",
+       "lessons": [
+        {
+         "unit": "rounding-adding-and-subtracting-within-1000-grade-3-unit",
+         "unitTitle": "Rounding, Adding, and Subtracting Within 1,000",
+         "unitGrade": "3",
+         "n": 1,
+         "title": "Place Value to 100,000"
+        }
+       ]
+      },
+      {
+       "code": "3.2.B",
+       "state": "taught",
+       "text": "Students read, write and compare numbers to 100,000 in standard and expanded form (98,914 = 90,000 + 8,000 + 900 + 10 + 4) and tell that ten of one place make one of the next place to the left: 10 thousands make 1 ten thousand, 100 thousands make 1 hundred thousand.",
+       "lessons": [
+        {
+         "unit": "rounding-adding-and-subtracting-within-1000-grade-3-unit",
+         "unitTitle": "Rounding, Adding, and Subtracting Within 1,000",
+         "unitGrade": "3",
+         "n": 1,
+         "title": "Place Value to 100,000"
+        }
+       ]
+      },
+      {
        "code": "3.2.C",
        "state": "taught",
        "text": "Children find the two tens or the two hundreds a number lies between on a number line, see which one is closer, and round to the nearest ten or hundred.",
@@ -7873,14 +8220,14 @@
          "unit": "rounding-adding-and-subtracting-within-1000-grade-3-unit",
          "unitTitle": "Rounding, Adding, and Subtracting Within 1,000",
          "unitGrade": "3",
-         "n": 1,
+         "n": 2,
          "title": "Round to the nearest ten"
         },
         {
          "unit": "rounding-adding-and-subtracting-within-1000-grade-3-unit",
          "unitTitle": "Rounding, Adding, and Subtracting Within 1,000",
          "unitGrade": "3",
-         "n": 2,
+         "n": 3,
          "title": "Round to the nearest hundred"
         }
        ]
@@ -7889,10 +8236,13 @@
        "code": "3.2.D",
        "state": "taught",
        "text": "Children compare two four-digit numbers by checking the digits place by place, starting from the left.",
-       "papers": [
+       "lessons": [
         {
-         "title": "Thousands Showdown",
-         "core": "comparing-numbers-g3325"
+         "unit": "rounding-adding-and-subtracting-within-1000-grade-3-unit",
+         "unitTitle": "Rounding, Adding, and Subtracting Within 1,000",
+         "unitGrade": "3",
+         "n": 1,
+         "title": "Place Value to 100,000"
         }
        ]
       },
@@ -7912,14 +8262,14 @@
          "unit": "fractions-grade-3-unit",
          "unitTitle": "Fractions",
          "unitGrade": "3",
-         "n": 4,
+         "n": 5,
          "title": "Unit fractions on the number line"
         },
         {
          "unit": "fractions-grade-3-unit",
          "unitTitle": "Fractions",
          "unitGrade": "3",
-         "n": 5,
+         "n": 6,
          "title": "Fractions on a number line"
         }
        ]
@@ -7933,14 +8283,14 @@
          "unit": "fractions-grade-3-unit",
          "unitTitle": "Fractions",
          "unitGrade": "3",
-         "n": 4,
+         "n": 5,
          "title": "Unit fractions on the number line"
         },
         {
          "unit": "fractions-grade-3-unit",
          "unitTitle": "Fractions",
          "unitGrade": "3",
-         "n": 5,
+         "n": 6,
          "title": "Fractions on a number line"
         }
        ]
@@ -7961,23 +8311,22 @@
          "unit": "fractions-grade-3-unit",
          "unitTitle": "Fractions",
          "unitGrade": "3",
-         "n": 3,
+         "n": 4,
          "title": "Find the whole"
         }
        ]
       },
       {
        "code": "3.3.D",
-       "state": "near",
-       "text": "Children write the fraction that the shaded parts of a shape show, and shade a shape to show a given fraction.",
-       "rel": "prepares",
+       "state": "taught",
+       "text": "Students write a fraction as a sum of unit fractions (3/4 = 1/4 + 1/4 + 1/4) and add unit fractions to name a fraction (1/8 + 1/8 + 1/8 = 3/8). Only the numerator counts the parts; the denominator, the size of the parts, stays the same.",
        "lessons": [
         {
          "unit": "fractions-grade-3-unit",
          "unitTitle": "Fractions",
          "unitGrade": "3",
-         "n": 2,
-         "title": "Name and shade a fraction"
+         "n": 3,
+         "title": "Fractions as Sums of Unit Fractions"
         }
        ]
       },
@@ -7987,10 +8336,10 @@
        "text": "Children circle a fraction of a group of pictures, such as one third of 12, and write how many that is.",
        "lessons": [
         {
-         "unit": "fractions-grade-3-unit",
-         "unitTitle": "Fractions",
+         "unit": "comparing-and-equivalent-fractions-grade-3-unit",
+         "unitTitle": "Comparing and Equivalent Fractions",
          "unitGrade": "3",
-         "n": 9,
+         "n": 4,
          "title": "A fraction of a group"
         }
        ]
@@ -8001,17 +8350,17 @@
        "text": "Children match a picture to a fraction that shows the same amount, such as one half and two fourths.",
        "lessons": [
         {
-         "unit": "fractions-grade-3-unit",
-         "unitTitle": "Fractions",
+         "unit": "comparing-and-equivalent-fractions-grade-3-unit",
+         "unitTitle": "Comparing and Equivalent Fractions",
          "unitGrade": "3",
-         "n": 7,
+         "n": 2,
          "title": "Equivalent fractions: different names, same amount"
         },
         {
-         "unit": "fractions-grade-3-unit",
-         "unitTitle": "Fractions",
+         "unit": "comparing-and-equivalent-fractions-grade-3-unit",
+         "unitTitle": "Comparing and Equivalent Fractions",
          "unitGrade": "3",
-         "n": 8,
+         "n": 3,
          "title": "Whole numbers as fractions"
         }
        ]
@@ -8022,17 +8371,17 @@
        "text": "Children write whole numbers as fractions (1 = 4/4, 2 = 8/4, 3 = 3/1) and find the fraction and the whole number at the same point on a number line.",
        "lessons": [
         {
-         "unit": "fractions-grade-3-unit",
-         "unitTitle": "Fractions",
+         "unit": "comparing-and-equivalent-fractions-grade-3-unit",
+         "unitTitle": "Comparing and Equivalent Fractions",
          "unitGrade": "3",
-         "n": 7,
+         "n": 2,
          "title": "Equivalent fractions: different names, same amount"
         },
         {
-         "unit": "fractions-grade-3-unit",
-         "unitTitle": "Fractions",
+         "unit": "comparing-and-equivalent-fractions-grade-3-unit",
+         "unitTitle": "Comparing and Equivalent Fractions",
          "unitGrade": "3",
-         "n": 8,
+         "n": 3,
          "title": "Whole numbers as fractions"
         }
        ]
@@ -8043,10 +8392,10 @@
        "text": "Children compare two fractions of the same whole with fraction bars and circle the greater one.",
        "lessons": [
         {
-         "unit": "fractions-grade-3-unit",
-         "unitTitle": "Fractions",
+         "unit": "comparing-and-equivalent-fractions-grade-3-unit",
+         "unitTitle": "Comparing and Equivalent Fractions",
          "unitGrade": "3",
-         "n": 6,
+         "n": 1,
          "title": "Which fraction is greater?"
         }
        ]
@@ -8074,7 +8423,7 @@
          "unit": "rounding-adding-and-subtracting-within-1000-grade-3-unit",
          "unitTitle": "Rounding, Adding, and Subtracting Within 1,000",
          "unitGrade": "3",
-         "n": 4,
+         "n": 5,
          "title": "Add and subtract with regrouping"
         },
         {
@@ -8095,7 +8444,7 @@
          "unit": "rounding-adding-and-subtracting-within-1000-grade-3-unit",
          "unitTitle": "Rounding, Adding, and Subtracting Within 1,000",
          "unitGrade": "3",
-         "n": 3,
+         "n": 4,
          "title": "Round, then estimate the sum"
         },
         {
@@ -8118,6 +8467,20 @@
          "unitGrade": "3",
          "n": 4,
          "title": "A letter for the unknown and an estimate to check the answer"
+        }
+       ]
+      },
+      {
+       "code": "3.4.C",
+       "state": "taught",
+       "text": "Children read prices from a shelf, add the prices of the things in a basket, and solve two story problems with those prices.",
+       "lessons": [
+        {
+         "unit": "time-and-money-grade-2-unit",
+         "unitTitle": "Time and Money",
+         "unitGrade": "2",
+         "n": 4,
+         "title": "Shopping with money"
         }
        ]
       },
@@ -8200,7 +8563,7 @@
          "unit": "starting-multiplication-grade-3-unit",
          "unitTitle": "Starting Multiplication",
          "unitGrade": "3",
-         "n": 4,
+         "n": 5,
          "title": "Multiplication facts for 2 and 5"
         },
         {
@@ -8227,6 +8590,20 @@
        ]
       },
       {
+       "code": "3.4.G",
+       "state": "taught",
+       "text": "Students multiply a two-digit number by a one-digit number with an area model and partial products: split the two-digit number into tens and ones, multiply each part, then add (88 × 4 = 320 + 32 = 352). On the hardest level they use the standard algorithm and check it with partial products.",
+       "lessons": [
+        {
+         "unit": "starting-multiplication-grade-3-unit",
+         "unitTitle": "Starting Multiplication",
+         "unitGrade": "3",
+         "n": 6,
+         "title": "Multiply With Partial Products"
+        }
+       ]
+      },
+      {
        "code": "3.4.H",
        "state": "taught",
        "text": "Children share a pile equally into bins and write how many each gets, and count how many equal groups a pile makes.",
@@ -8246,10 +8623,10 @@
          "title": "Divide by sharing"
         },
         {
-         "unit": "fractions-grade-3-unit",
-         "unitTitle": "Fractions",
+         "unit": "comparing-and-equivalent-fractions-grade-3-unit",
+         "unitTitle": "Comparing and Equivalent Fractions",
          "unitGrade": "3",
-         "n": 9,
+         "n": 4,
          "title": "A fraction of a group"
         }
        ]
@@ -8317,12 +8694,6 @@
         }
        ]
       }
-     ],
-     "open": [
-      "3.2.A",
-      "3.2.B",
-      "3.4.C",
-      "3.4.G"
      ]
     },
     {
@@ -8371,6 +8742,20 @@
        ]
       },
       {
+       "code": "3.5.C",
+       "state": "taught",
+       "text": "Students read a multiplication expression as a comparison: 4 × 6 means \"4 times as many as 6.\" They match a story to its expression with a strip diagram, or bar model (one bar for the smaller amount, the other made of that many copies of it), and, on the hardest level, draw the bars and find the value.",
+       "lessons": [
+        {
+         "unit": "starting-multiplication-grade-3-unit",
+         "unitTitle": "Starting Multiplication",
+         "unitGrade": "3",
+         "n": 4,
+         "title": "Times as Many"
+        }
+       ]
+      },
+      {
        "code": "3.5.D",
        "state": "taught",
        "text": "Children find the missing factor of an array and write the two multiplications and the two divisions that belong to it.",
@@ -8393,19 +8778,30 @@
          "unit": "starting-multiplication-grade-3-unit",
          "unitTitle": "Starting Multiplication",
          "unitGrade": "3",
-         "n": 5,
+         "n": 7,
          "title": "Number machines"
         }
        ]
       }
-     ],
-     "open": [
-      "3.5.C"
      ]
     },
     {
      "title": "Geometry and measurement",
      "items": [
+      {
+       "code": "3.6.A",
+       "state": "taught",
+       "text": "Students name solids (cube, rectangular prism, triangular prism, cone, cylinder, sphere), count their faces, edges and vertices, tell which have a curved surface, and find the solid that fits clues: a triangular prism has 5 faces, 9 edges and 6 vertices.",
+       "lessons": [
+        {
+         "unit": "shapes-and-data-grade-3-unit",
+         "unitTitle": "Shapes and Data",
+         "unitGrade": "3",
+         "n": 4,
+         "title": "Faces, Edges, and Vertices"
+        }
+       ]
+      },
       {
        "code": "3.6.B",
        "state": "taught",
@@ -8456,6 +8852,34 @@
        ]
       },
       {
+       "code": "3.6.D",
+       "state": "taught",
+       "text": "Children find the area of a rectangle by multiplying its two side lengths and say the area with its square unit (24 square feet).",
+       "lessons": [
+        {
+         "unit": "area-and-perimeter-grade-3-unit",
+         "unitTitle": "Area and Perimeter",
+         "unitGrade": "3",
+         "n": 2,
+         "title": "Area: count the squares"
+        },
+        {
+         "unit": "area-and-perimeter-grade-3-unit",
+         "unitTitle": "Area and Perimeter",
+         "unitGrade": "3",
+         "n": 3,
+         "title": "Area of a rectangle: multiply the side lengths"
+        },
+        {
+         "unit": "area-and-perimeter-grade-3-unit",
+         "unitTitle": "Area and Perimeter",
+         "unitGrade": "3",
+         "n": 6,
+         "title": "Area of an L-shape"
+        }
+       ]
+      },
+      {
        "code": "3.6.E",
        "state": "taught",
        "text": "Children decide whether a shape is cut into equal parts; with the teacher, they name one of the equal parts as a unit fraction.",
@@ -8478,28 +8902,28 @@
          "unit": "fractions-grade-3-unit",
          "unitTitle": "Fractions",
          "unitGrade": "3",
-         "n": 4,
+         "n": 5,
          "title": "Unit fractions on the number line"
         },
         {
          "unit": "fractions-grade-3-unit",
          "unitTitle": "Fractions",
          "unitGrade": "3",
-         "n": 5,
+         "n": 6,
          "title": "Fractions on a number line"
         },
         {
          "unit": "shapes-and-data-grade-3-unit",
          "unitTitle": "Shapes and Data",
          "unitGrade": "3",
-         "n": 5,
+         "n": 6,
          "title": "A line plot with halves"
         },
         {
          "unit": "shapes-and-data-grade-3-unit",
          "unitTitle": "Shapes and Data",
          "unitGrade": "3",
-         "n": 6,
+         "n": 7,
          "title": "Measure to the nearest quarter inch"
         }
        ]
@@ -8576,8 +9000,6 @@
       }
      ],
      "open": [
-      "3.6.A",
-      "3.6.D",
       "3.7.D"
      ]
     },
@@ -8607,7 +9029,7 @@
          "unit": "shapes-and-data-grade-3-unit",
          "unitTitle": "Shapes and Data",
          "unitGrade": "3",
-         "n": 4,
+         "n": 5,
          "title": "Graphs with a scale"
         }
        ]
@@ -8619,40 +9041,88 @@
      "items": [
       {
        "code": "3.9.A",
-       "state": "near",
-       "text": "Children sort the resources a local business uses into natural resources (wheat, water), human resources (a baker's skill), and capital resources (an oven, a delivery van), and do the same for a business in their own town.",
-       "rel": "prepares",
+       "state": "taught",
+       "text": "Students explain that people earn income by working, that skills and training (human capital) can lead to jobs that pay more, and that credit is borrowed money the borrower must pay back to the lender, often with interest: extra money paid for using the lender's money.",
        "lessons": [
         {
-         "unit": "our-community-then-and-now-grade-3-social-studies-unit",
-         "unitTitle": "Our Community Then and Now",
+         "unit": "money-choices-and-work-grade-3-social-studies-unit",
+         "unitTitle": "Money, Choices and Work",
          "unitGrade": "3",
-         "n": 7,
-         "title": "Resources and Jobs in Our Community"
+         "n": 6,
+         "title": "Work, Skills, Income, and Credit"
+        }
+       ]
+      },
+      {
+       "code": "3.9.B",
+       "state": "taught",
+       "text": "Students explain that when a good is scarce (not enough for everyone who wants it) its price usually goes up, and when it is plentiful its price usually goes down. They compare the costs and benefits of planned spending (a list, compared prices) and unplanned spending (a toy grabbed at the checkout).",
+       "lessons": [
+        {
+         "unit": "money-choices-and-work-grade-3-social-studies-unit",
+         "unitTitle": "Money, Choices and Work",
+         "unitGrade": "3",
+         "n": 3,
+         "title": "Scarcity, Price, and Planned Spending"
+        }
+       ]
+      },
+      {
+       "code": "3.9.C",
+       "state": "taught",
+       "text": "Students explain that when a good is scarce (not enough for everyone who wants it) its price usually goes up, and when it is plentiful its price usually goes down. They compare the costs and benefits of planned spending (a list, compared prices) and unplanned spending (a toy grabbed at the checkout).",
+       "lessons": [
+        {
+         "unit": "money-choices-and-work-grade-3-social-studies-unit",
+         "unitTitle": "Money, Choices and Work",
+         "unitGrade": "3",
+         "n": 3,
+         "title": "Scarcity, Price, and Planned Spending"
         }
        ]
       },
       {
        "code": "3.9.D",
-       "state": "near",
-       "text": "Children learn that a bank keeps people's money safe, pays savers a little extra called interest, and lends money to people who need it, then match each sentence to the picture that shows it.",
-       "rel": "prepares",
+       "state": "taught",
+       "text": "Students explain that people earn income by working, that skills and training (human capital) can lead to jobs that pay more, and that credit is borrowed money the borrower must pay back to the lender, often with interest: extra money paid for using the lender's money.",
        "lessons": [
         {
-         "unit": "producers-consumers-and-money-grade-2-social-studies-unit",
-         "unitTitle": "Producers, Consumers and Money",
-         "unitGrade": "2",
-         "n": 5,
-         "title": "What Banks Do"
+         "unit": "money-choices-and-work-grade-3-social-studies-unit",
+         "unitTitle": "Money, Choices and Work",
+         "unitGrade": "3",
+         "n": 6,
+         "title": "Work, Skills, Income, and Credit"
+        }
+       ]
+      },
+      {
+       "code": "3.9.E",
+       "state": "taught",
+       "text": "Students solve savings plan problems (how much after some weeks, how many weeks to a goal, who reaches a goal first), explain that a savings plan names a goal, an amount and a time, and sort money decisions into income, spending, saving, credit and giving.",
+       "lessons": [
+        {
+         "unit": "saving-budgets-and-business-grade-3-social-studies-unit",
+         "unitTitle": "Saving, Budgets, and Business",
+         "unitGrade": "3",
+         "n": 3,
+         "title": "Savings Plans and Money Decisions"
+        }
+       ]
+      },
+      {
+       "code": "3.9.F",
+       "state": "taught",
+       "text": "Students solve savings plan problems (how much after some weeks, how many weeks to a goal, who reaches a goal first), explain that a savings plan names a goal, an amount and a time, and sort money decisions into income, spending, saving, credit and giving.",
+       "lessons": [
+        {
+         "unit": "saving-budgets-and-business-grade-3-social-studies-unit",
+         "unitTitle": "Saving, Budgets, and Business",
+         "unitGrade": "3",
+         "n": 3,
+         "title": "Savings Plans and Money Decisions"
         }
        ]
       }
-     ],
-     "open": [
-      "3.9.B",
-      "3.9.C",
-      "3.9.E",
-      "3.9.F"
      ]
     }
    ]
@@ -11180,7 +11650,7 @@
     "taught": 13,
     "near": 0,
     "open": 0,
-    "lessons": 31
+    "lessons": 35
    },
    "groups": [
     {
@@ -11211,6 +11681,13 @@
          "unitGrade": "K",
          "n": 3,
          "title": "Change Its Direction"
+        },
+        {
+         "unit": "sound-and-vibrations-grade-1-unit",
+         "unitTitle": "Sound and Vibrations",
+         "unitGrade": "1",
+         "n": 6,
+         "title": "Predict and Test Pushes and Pulls"
         }
        ]
       },
@@ -11296,7 +11773,7 @@
          "unit": "my-senses-and-my-body-kindergarten-unit",
          "unitTitle": "My Senses and My Body",
          "unitGrade": "K",
-         "n": 3,
+         "n": 4,
          "title": "What Does a Body Need to Live?"
         }
        ]
@@ -11350,7 +11827,7 @@
          "unit": "animals-and-their-homes-kindergarten-unit",
          "unitTitle": "Animals and Their Homes",
          "unitGrade": "K",
-         "n": 4,
+         "n": 5,
          "title": "Animals Change Their World"
         }
        ]
@@ -11385,6 +11862,13 @@
          "unitGrade": "1",
          "n": 3,
          "title": "Where Animals Live and What They Need"
+        },
+        {
+         "unit": "animal-bodies-homes-and-families-grade-1-unit",
+         "unitTitle": "Animal Bodies, Homes, and Families",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "Living and Nonliving in a Terrarium"
         }
        ]
       },
@@ -11411,7 +11895,7 @@
          "unit": "sunlight-and-caring-for-our-earth-kindergarten-unit",
          "unitTitle": "Sunlight and Caring for Our Earth",
          "unitGrade": "K",
-         "n": 5,
+         "n": 7,
          "title": "Recycle, Reuse, and Keep Earth Clean"
         },
         {
@@ -11420,6 +11904,13 @@
          "unitGrade": "1",
          "n": 1,
          "title": "What Is It Made Of?"
+        },
+        {
+         "unit": "materials-and-rafts-grade-1-unit",
+         "unitTitle": "Materials and Rafts",
+         "unitGrade": "1",
+         "n": 3,
+         "title": "Rocks, Soil, and Water Help Us"
         },
         {
          "unit": "properties-of-materials-grade-2-unit",
@@ -11472,7 +11963,7 @@
          "unit": "materials-and-rafts-grade-1-unit",
          "unitTitle": "Materials and Rafts",
          "unitGrade": "1",
-         "n": 3,
+         "n": 5,
          "title": "Design a Raft"
         }
        ]
@@ -11500,14 +11991,14 @@
          "unit": "materials-and-rafts-grade-1-unit",
          "unitTitle": "Materials and Rafts",
          "unitGrade": "1",
-         "n": 4,
+         "n": 6,
          "title": "Test Two Rafts"
         },
         {
          "unit": "earth-changes-fast-and-slow-grade-2-unit",
          "unitTitle": "Earth Changes, Fast and Slow",
          "unitGrade": "2",
-         "n": 5,
+         "n": 6,
          "title": "Stop the Sand from Washing Away"
         }
        ]
@@ -11552,14 +12043,14 @@
          "unit": "sound-and-vibrations-grade-1-unit",
          "unitTitle": "Sound and Vibrations",
          "unitGrade": "1",
-         "n": 2,
+         "n": 3,
          "title": "Feel the Buzz: Vibrations Make Sound"
         },
         {
          "unit": "sound-and-vibrations-grade-1-unit",
          "unitTitle": "Sound and Vibrations",
          "unitGrade": "1",
-         "n": 3,
+         "n": 4,
          "title": "Sound Makes Things Move"
         }
        ]
@@ -11615,7 +12106,7 @@
          "unit": "sound-and-vibrations-grade-1-unit",
          "unitTitle": "Sound and Vibrations",
          "unitGrade": "1",
-         "n": 4,
+         "n": 5,
          "title": "Cup Telephones"
         },
         {
@@ -11662,7 +12153,7 @@
          "unit": "animal-bodies-homes-and-families-grade-1-unit",
          "unitTitle": "Animal Bodies, Homes, and Families",
          "unitGrade": "1",
-         "n": 5,
+         "n": 7,
          "title": "Copy an Animal: Design a Helper"
         }
        ]
@@ -11676,7 +12167,7 @@
          "unit": "animal-bodies-homes-and-families-grade-1-unit",
          "unitTitle": "Animal Bodies, Homes, and Families",
          "unitGrade": "1",
-         "n": 4,
+         "n": 6,
          "title": "Animal Parents and Their Young"
         }
        ]
@@ -11735,21 +12226,21 @@
          "unit": "weather-and-sky-patterns-grade-1-unit",
          "unitTitle": "Weather and Sky Patterns",
          "unitGrade": "1",
-         "n": 3,
+         "n": 4,
          "title": "My Shadow Through the Day"
         },
         {
          "unit": "weather-and-sky-patterns-grade-1-unit",
          "unitTitle": "Weather and Sky Patterns",
          "unitGrade": "1",
-         "n": 4,
+         "n": 5,
          "title": "Moon Journal"
         },
         {
          "unit": "weather-and-sky-patterns-grade-1-unit",
          "unitTitle": "Weather and Sky Patterns",
          "unitGrade": "1",
-         "n": 5,
+         "n": 6,
          "title": "Stars Come Out at Night"
         }
        ]
@@ -11763,7 +12254,7 @@
          "unit": "weather-and-sky-patterns-grade-1-unit",
          "unitTitle": "Weather and Sky Patterns",
          "unitGrade": "1",
-         "n": 6,
+         "n": 7,
          "title": "How Long Is the Day?"
         }
        ]
@@ -11793,7 +12284,7 @@
     "taught": 11,
     "near": 0,
     "open": 0,
-    "lessons": 26
+    "lessons": 32
    },
    "groups": [
     {
@@ -11815,14 +12306,14 @@
          "unit": "materials-and-rafts-grade-1-unit",
          "unitTitle": "Materials and Rafts",
          "unitGrade": "1",
-         "n": 2,
+         "n": 4,
          "title": "Sink or Float? Predict and Test"
         },
         {
          "unit": "materials-and-rafts-grade-1-unit",
          "unitTitle": "Materials and Rafts",
          "unitGrade": "1",
-         "n": 5,
+         "n": 8,
          "title": "Heavy or Light? Does Heavy Always Sink?"
         },
         {
@@ -11843,15 +12334,29 @@
          "unit": "properties-of-materials-grade-2-unit",
          "unitTitle": "Properties of Materials",
          "unitGrade": "2",
-         "n": 3,
+         "n": 4,
          "title": "Floating Facts: Shape the Clay"
         },
         {
          "unit": "properties-of-materials-grade-2-unit",
          "unitTitle": "Properties of Materials",
          "unitGrade": "2",
-         "n": 4,
+         "n": 5,
          "title": "The Best Material for the Job"
+        },
+        {
+         "unit": "properties-of-materials-grade-2-unit",
+         "unitTitle": "Properties of Materials",
+         "unitGrade": "2",
+         "n": 6,
+         "title": "Materials That Solve Problems"
+        },
+        {
+         "unit": "matter-and-energy-grade-3-unit",
+         "unitTitle": "Matter and Energy",
+         "unitGrade": "3",
+         "n": 2,
+         "title": "Combine Materials to Make Things"
         }
        ]
       },
@@ -11864,7 +12369,7 @@
          "unit": "properties-of-materials-grade-2-unit",
          "unitTitle": "Properties of Materials",
          "unitGrade": "2",
-         "n": 5,
+         "n": 7,
          "title": "Take It Apart, Build Something New"
         }
        ]
@@ -11965,21 +12470,21 @@
          "unit": "habitats-many-kinds-of-life-grade-2-unit",
          "unitTitle": "Habitats: Many Kinds of Life",
          "unitGrade": "2",
-         "n": 2,
+         "n": 3,
          "title": "Schoolyard Survey: How Many Kinds?"
         },
         {
          "unit": "habitats-many-kinds-of-life-grade-2-unit",
          "unitTitle": "Habitats: Many Kinds of Life",
          "unitGrade": "2",
-         "n": 3,
+         "n": 4,
          "title": "Compare Habitats: Desert, Rain Forest, Ocean"
         },
         {
          "unit": "habitats-many-kinds-of-life-grade-2-unit",
          "unitTitle": "Habitats: Many Kinds of Life",
          "unitGrade": "2",
-         "n": 4,
+         "n": 6,
          "title": "Plants for Every Habitat"
         }
        ]
@@ -11998,15 +12503,22 @@
          "unit": "earth-changes-fast-and-slow-grade-2-unit",
          "unitTitle": "Earth Changes, Fast and Slow",
          "unitGrade": "2",
-         "n": 3,
+         "n": 4,
          "title": "Fast Changes: Earthquakes, Volcanoes, Landslides"
         },
         {
          "unit": "earth-changes-fast-and-slow-grade-2-unit",
          "unitTitle": "Earth Changes, Fast and Slow",
          "unitGrade": "2",
-         "n": 4,
+         "n": 5,
          "title": "Slow Changes: Water Shapes the Land"
+        },
+        {
+         "unit": "earth-and-space-grade-3-unit",
+         "unitTitle": "Earth and Space",
+         "unitGrade": "3",
+         "n": 3,
+         "title": "Slow and Fast Changes to Earth"
         }
        ]
       }
@@ -12024,7 +12536,7 @@
          "unit": "earth-changes-fast-and-slow-grade-2-unit",
          "unitTitle": "Earth Changes, Fast and Slow",
          "unitGrade": "2",
-         "n": 6,
+         "n": 7,
          "title": "Which Real Solution Is Best?"
         }
        ]
@@ -12047,6 +12559,13 @@
          "unitGrade": "2",
          "n": 2,
          "title": "Shape the Land: A Landform Model"
+        },
+        {
+         "unit": "land-and-water-on-earth-grade-2-unit",
+         "unitTitle": "Land and Water on Earth",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Models of Land and Water"
         }
        ]
       },
@@ -12059,14 +12578,14 @@
          "unit": "land-and-water-on-earth-grade-2-unit",
          "unitTitle": "Land and Water on Earth",
          "unitGrade": "2",
-         "n": 3,
+         "n": 4,
          "title": "Where Is Water on Earth?"
         },
         {
          "unit": "land-and-water-on-earth-grade-2-unit",
          "unitTitle": "Land and Water on Earth",
          "unitGrade": "2",
-         "n": 4,
+         "n": 5,
          "title": "Globe Toss: More Water or Land?"
         }
        ]
@@ -12096,7 +12615,7 @@
     "taught": 18,
     "near": 0,
     "open": 0,
-    "lessons": 24
+    "lessons": 26
    },
    "groups": [
     {
@@ -12111,7 +12630,7 @@
          "unit": "forces-and-motion-grade-3-unit",
          "unitTitle": "Forces and Motion",
          "unitGrade": "3",
-         "n": 2,
+         "n": 3,
          "title": "Balanced and Unbalanced Forces"
         },
         {
@@ -12119,6 +12638,13 @@
          "unitTitle": "Forces and Motion",
          "unitGrade": "3",
          "n": 4,
+         "title": "Plan a Push and Pull Test"
+        },
+        {
+         "unit": "forces-and-motion-grade-3-unit",
+         "unitTitle": "Forces and Motion",
+         "unitGrade": "3",
+         "n": 6,
          "title": "Friction Slows It Down"
         }
        ]
@@ -12132,7 +12658,7 @@
          "unit": "forces-and-motion-grade-3-unit",
          "unitTitle": "Forces and Motion",
          "unitGrade": "3",
-         "n": 3,
+         "n": 5,
          "title": "Predict the Swing"
         }
        ]
@@ -12278,7 +12804,7 @@
          "unit": "surviving-in-a-changing-world-grade-3-unit",
          "unitTitle": "Surviving in a Changing World",
          "unitGrade": "3",
-         "n": 4,
+         "n": 5,
          "title": "Fossils Tell About Long Ago"
         }
        ]
@@ -12320,7 +12846,7 @@
          "unit": "surviving-in-a-changing-world-grade-3-unit",
          "unitTitle": "Surviving in a Changing World",
          "unitGrade": "3",
-         "n": 5,
+         "n": 6,
          "title": "When a Habitat Changes"
         }
        ]
@@ -12347,6 +12873,13 @@
          "unitTitle": "Weather and Climate",
          "unitGrade": "3",
          "n": 2,
+         "title": "Weather in Four Texas Cities"
+        },
+        {
+         "unit": "weather-and-climate-grade-3-unit",
+         "unitTitle": "Weather and Climate",
+         "unitGrade": "3",
+         "n": 3,
          "title": "What Weather to Expect Each Season"
         }
        ]
@@ -12360,7 +12893,7 @@
          "unit": "weather-and-climate-grade-3-unit",
          "unitTitle": "Weather and Climate",
          "unitGrade": "3",
-         "n": 4,
+         "n": 5,
          "title": "Climates Around the World"
         }
        ]
@@ -12379,7 +12912,7 @@
          "unit": "weather-and-climate-grade-3-unit",
          "unitTitle": "Weather and Climate",
          "unitGrade": "3",
-         "n": 6,
+         "n": 7,
          "title": "Which Design Reduces the Damage?"
         }
        ]
@@ -12398,7 +12931,7 @@
          "unit": "weather-and-climate-grade-3-unit",
          "unitTitle": "Weather and Climate",
          "unitGrade": "3",
-         "n": 5,
+         "n": 6,
          "title": "Define a Weather Problem"
         }
        ]
@@ -12426,7 +12959,7 @@
          "unit": "weather-and-climate-grade-3-unit",
          "unitTitle": "Weather and Climate",
          "unitGrade": "3",
-         "n": 7,
+         "n": 8,
          "title": "A Fair Test: Make Our Model House Stand Up to Wind"
         }
        ]
@@ -12457,7 +12990,7 @@
     "taught": 48,
     "near": 0,
     "open": 0,
-    "lessons": 81
+    "lessons": 85
    },
    "groups": [
     {
@@ -12751,14 +13284,14 @@
       {
        "code": "D2.Eco.2.K-2",
        "state": "taught",
-       "text": "Children tell earning (being paid for work, selling lemonade), spending (paying the rent, buying groceries or a comic book) and saving (a piggy bank, the bank, birthday money kept for a bike), solve money problems about saving and spending, and choose wisely when there is not enough money for everything.",
+       "text": "Children tell three things people do with money: spend it (buy something now), save it (keep it for later) or give it to help others. Giving can be money, things or time: a coat for a coat drive, $1 for the animal shelter, help for a family after a flood.",
        "lessons": [
         {
-         "unit": "helpers-needs-and-wants-kindergarten-social-studies-unit",
-         "unitTitle": "Helpers, Needs and Wants",
-         "unitGrade": "K",
-         "n": 4,
-         "title": "Choosing One Thing"
+         "unit": "goods-services-and-money-grade-1-social-studies-unit",
+         "unitTitle": "Goods, Services and Money",
+         "unitGrade": "1",
+         "n": 6,
+         "title": "Spend, Save, or Give"
         },
         {
          "unit": "producers-consumers-and-money-grade-2-social-studies-unit",
@@ -12766,6 +13299,20 @@
          "unitGrade": "2",
          "n": 6,
          "title": "Earn, Spend or Save"
+        },
+        {
+         "unit": "producers-consumers-and-money-grade-2-social-studies-unit",
+         "unitTitle": "Producers, Consumers and Money",
+         "unitGrade": "2",
+         "n": 8,
+         "title": "Spend or Save, Borrow With Care"
+        },
+        {
+         "unit": "helpers-needs-and-wants-kindergarten-social-studies-unit",
+         "unitTitle": "Helpers, Needs and Wants",
+         "unitGrade": "K",
+         "n": 4,
+         "title": "Choosing One Thing"
         }
        ]
       },
@@ -12820,7 +13367,7 @@
          "unit": "producers-consumers-and-money-grade-2-social-studies-unit",
          "unitTitle": "Producers, Consumers and Money",
          "unitGrade": "2",
-         "n": 7,
+         "n": 9,
          "title": "Class Market Day"
         }
        ]
@@ -12828,8 +13375,15 @@
       {
        "code": "D2.Eco.6.K-2",
        "state": "taught",
-       "text": "Children read short sentences about workers who earn money (a baker, a bus driver, a dentist, a farmer), match each worker to what he or she is paid for, and tell what families use the money they earn for.",
+       "text": "Children tell two ways of getting money apart: income is money earned by doing a job (washing the car, raking leaves, walking a dog), a gift is money someone gives with no job in return (birthday money from an aunt or a grandparent).",
        "lessons": [
+        {
+         "unit": "helpers-needs-and-wants-kindergarten-social-studies-unit",
+         "unitTitle": "Helpers, Needs and Wants",
+         "unitGrade": "K",
+         "n": 6,
+         "title": "Money From Work or a Gift"
+        },
         {
          "unit": "goods-services-and-money-grade-1-social-studies-unit",
          "unitTitle": "Goods, Services and Money",
@@ -12856,7 +13410,7 @@
       {
        "code": "D2.Eco.9.K-2",
        "state": "taught",
-       "text": "Children learn that a bank keeps people's money safe, pays savers a little extra called interest, and lends money to people who need it, then match each sentence to the picture that shows it.",
+       "text": "Students fill in a savings table week by week to see that saving the same amount adds up, find the week a goal is reached, and tell deposits (money put into a bank account) from withdrawals (money taken out). On the hardest level they write the new balance after each one.",
        "lessons": [
         {
          "unit": "producers-consumers-and-money-grade-2-social-studies-unit",
@@ -12864,6 +13418,13 @@
          "unitGrade": "2",
          "n": 5,
          "title": "What Banks Do"
+        },
+        {
+         "unit": "producers-consumers-and-money-grade-2-social-studies-unit",
+         "unitTitle": "Producers, Consumers and Money",
+         "unitGrade": "2",
+         "n": 7,
+         "title": "Saving, Deposits, and Withdrawals"
         }
        ]
       },
@@ -12873,18 +13434,25 @@
        "text": "Children follow a child who saves one dollar a week for a goal, color the savings jar week by week, and tell why people save money for something they want later.",
        "lessons": [
         {
-         "unit": "goods-services-and-money-grade-1-social-studies-unit",
-         "unitTitle": "Goods, Services and Money",
-         "unitGrade": "1",
-         "n": 5,
-         "title": "Saving for a Goal"
-        },
-        {
          "unit": "producers-consumers-and-money-grade-2-social-studies-unit",
          "unitTitle": "Producers, Consumers and Money",
          "unitGrade": "2",
          "n": 6,
          "title": "Earn, Spend or Save"
+        },
+        {
+         "unit": "producers-consumers-and-money-grade-2-social-studies-unit",
+         "unitTitle": "Producers, Consumers and Money",
+         "unitGrade": "2",
+         "n": 7,
+         "title": "Saving, Deposits, and Withdrawals"
+        },
+        {
+         "unit": "goods-services-and-money-grade-1-social-studies-unit",
+         "unitTitle": "Goods, Services and Money",
+         "unitGrade": "1",
+         "n": 5,
+         "title": "Saving for a Goal"
         }
        ]
       },
@@ -13411,10 +13979,10 @@
    "metaDescription": "Social studies standards checklist for grades 3-5: each C3 Framework indicator by code, with our 3rd grade lessons and worksheets, and those not covered yet.",
    "counts": {
     "objectives": 55,
-    "taught": 39,
+    "taught": 41,
     "near": 0,
-    "open": 16,
-    "lessons": 42
+    "open": 14,
+    "lessons": 45
    },
    "groups": [
     {
@@ -13645,7 +14213,7 @@
       {
        "code": "D2.Eco.1.3-5",
        "state": "taught",
-       "text": "Children tell earning, spending, saving and donating money, solve problems about what is left to spend after saving and donating and how many weeks of saving a goal takes, and make a simple budget whose parts add up to the whole amount.",
+       "text": "Students explain that when a good is scarce (not enough for everyone who wants it) its price usually goes up, and when it is plentiful its price usually goes down. They compare the costs and benefits of planned spending (a list, compared prices) and unplanned spending (a toy grabbed at the checkout).",
        "lessons": [
         {
          "unit": "money-choices-and-work-grade-3-social-studies-unit",
@@ -13658,8 +14226,22 @@
          "unit": "money-choices-and-work-grade-3-social-studies-unit",
          "unitTitle": "Money, Choices and Work",
          "unitGrade": "3",
-         "n": 6,
+         "n": 3,
+         "title": "Scarcity, Price, and Planned Spending"
+        },
+        {
+         "unit": "saving-budgets-and-business-grade-3-social-studies-unit",
+         "unitTitle": "Saving, Budgets, and Business",
+         "unitGrade": "3",
+         "n": 2,
          "title": "Earn, Spend, Save, Donate and Make a Budget"
+        },
+        {
+         "unit": "saving-budgets-and-business-grade-3-social-studies-unit",
+         "unitTitle": "Saving, Budgets, and Business",
+         "unitGrade": "3",
+         "n": 3,
+         "title": "Savings Plans and Money Decisions"
         }
        ]
       },
@@ -13672,7 +14254,7 @@
          "unit": "money-choices-and-work-grade-3-social-studies-unit",
          "unitTitle": "Money, Choices and Work",
          "unitGrade": "3",
-         "n": 3,
+         "n": 4,
          "title": "Positive and Negative Incentives"
         }
        ]
@@ -13700,7 +14282,7 @@
          "unit": "money-choices-and-work-grade-3-social-studies-unit",
          "unitTitle": "Money, Choices and Work",
          "unitGrade": "3",
-         "n": 4,
+         "n": 5,
          "title": "Why Workers Specialize"
         }
        ]
@@ -13711,11 +14293,25 @@
        "text": "Children follow a chain of trades in a market with no money to get Sam what he wants, and explain how money makes trading easier.",
        "lessons": [
         {
+         "unit": "saving-budgets-and-business-grade-3-social-studies-unit",
+         "unitTitle": "Saving, Budgets, and Business",
+         "unitGrade": "3",
+         "n": 1,
+         "title": "Barter or Money? Trading for What You Want"
+        }
+       ]
+      },
+      {
+       "code": "D2.Eco.6.3-5",
+       "state": "taught",
+       "text": "Students explain that people earn income by working, that skills and training (human capital) can lead to jobs that pay more, and that credit is borrowed money the borrower must pay back to the lender, often with interest: extra money paid for using the lender's money.",
+       "lessons": [
+        {
          "unit": "money-choices-and-work-grade-3-social-studies-unit",
          "unitTitle": "Money, Choices and Work",
          "unitGrade": "3",
-         "n": 5,
-         "title": "Barter or Money? Trading for What You Want"
+         "n": 6,
+         "title": "Work, Skills, Income, and Credit"
         }
        ]
       },
@@ -13725,11 +14321,25 @@
        "text": "Children find each stand's profit (money in minus costs), compare two stands, and explain why sellers care about profit.",
        "lessons": [
         {
+         "unit": "saving-budgets-and-business-grade-3-social-studies-unit",
+         "unitTitle": "Saving, Budgets, and Business",
+         "unitGrade": "3",
+         "n": 4,
+         "title": "Profit at the School Fair"
+        }
+       ]
+      },
+      {
+       "code": "D2.Eco.10.3-5",
+       "state": "taught",
+       "text": "Students explain that people earn income by working, that skills and training (human capital) can lead to jobs that pay more, and that credit is borrowed money the borrower must pay back to the lender, often with interest: extra money paid for using the lender's money.",
+       "lessons": [
+        {
          "unit": "money-choices-and-work-grade-3-social-studies-unit",
          "unitTitle": "Money, Choices and Work",
          "unitGrade": "3",
-         "n": 7,
-         "title": "Profit at the School Fair"
+         "n": 6,
+         "title": "Work, Skills, Income, and Credit"
         }
        ]
       },
@@ -13749,10 +14359,8 @@
       }
      ],
      "open": [
-      "D2.Eco.6.3-5",
       "D2.Eco.8.3-5",
       "D2.Eco.9.3-5",
-      "D2.Eco.10.3-5",
       "D2.Eco.11.3-5",
       "D2.Eco.13.3-5",
       "D2.Eco.14.3-5",

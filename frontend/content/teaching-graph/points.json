@@ -214,6 +214,26 @@
    ]
   },
   {
+   "id": "K:compare-numbers-to-20",
+   "grade": "K",
+   "subject": "math",
+   "strand": "Counting & Cardinality",
+   "skill": "Compare two written numbers to 20 and say the comparison in words: greater than, less than, equal to",
+   "code": "K.CC.C.7",
+   "types": [
+    "K-820"
+   ],
+   "families": [
+    "comparing-numbers"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 9,
+   "prerequisites": []
+  },
+  {
    "id": "K:count-how-many",
    "grade": "K",
    "subject": "math",
@@ -249,7 +269,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 9,
+   "order": 10,
    "prerequisites": [
     "K:one-to-one"
    ]
@@ -275,7 +295,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 10,
+   "order": 11,
    "prerequisites": []
   },
   {
@@ -294,7 +314,7 @@
    "activities": [],
    "planned": [],
    "verdict": "covered",
-   "order": 11,
+   "order": 12,
    "prerequisites": [
     "K:count-how-many"
    ]
@@ -324,7 +344,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 12,
+   "order": 13,
    "prerequisites": [
     "K:count-how-many"
    ]
@@ -357,7 +377,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 13,
+   "order": 14,
    "prerequisites": []
   },
   {
@@ -390,7 +410,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 14,
+   "order": 15,
    "prerequisites": []
   },
   {
@@ -410,7 +430,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 15,
+   "order": 16,
    "prerequisites": []
   },
   {
@@ -436,7 +456,7 @@
    "activities": [],
    "planned": [],
    "verdict": "out-of-scope",
-   "order": 16,
+   "order": 17,
    "prerequisites": [
     "K:numeral-formation"
    ]
@@ -460,10 +480,50 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 17,
+   "order": 18,
    "prerequisites": [
     "K:count-how-many"
    ]
+  },
+  {
+   "id": "K:make-a-picture-graph",
+   "grade": "K",
+   "subject": "math",
+   "strand": "Measurement & Data",
+   "skill": "Count each kind of picture, make a picture graph with one dot or picture in a box for each, and tell which has the most and the fewest",
+   "code": "K.MD.B.3",
+   "types": [
+    "K-823"
+   ],
+   "families": [
+    "graphing-data"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 19,
+   "prerequisites": []
+  },
+  {
+   "id": "K:income-or-gift",
+   "grade": "K",
+   "subject": "math",
+   "strand": "Measurement & Data",
+   "skill": "Tell money earned by doing a job (income) from money someone gives (a gift)",
+   "code": "D2.Eco.6.K-2",
+   "types": [
+    "K-824"
+   ],
+   "families": [
+    "money"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 20,
+   "prerequisites": []
   },
   {
    "id": "K:count-sides",
@@ -485,11 +545,31 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 18,
+   "order": 21,
    "prerequisites": [
     "K:shape-naming",
     "K:count-how-many"
    ]
+  },
+  {
+   "id": "K:faces-of-solids",
+   "grade": "K",
+   "subject": "math",
+   "strand": "Geometry",
+   "skill": "Tell the flat shape a face of a solid stamps: a can or a drum a circle, a box or a book a rectangle, a block a square",
+   "code": "K.G.B.4",
+   "types": [
+    "K-822"
+   ],
+   "families": [
+    "geometry"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 22,
+   "prerequisites": []
   },
   {
    "id": "K:count-forward-missing",
@@ -513,7 +593,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 19,
+   "order": 23,
    "prerequisites": [
     "K:numeral-formation",
     "K:count-how-many"
@@ -545,7 +625,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 20,
+   "order": 24,
    "prerequisites": [
     "K:numeral-formation",
     "K:count-how-many"
@@ -567,7 +647,7 @@
    "activities": [],
    "planned": [],
    "verdict": "covered",
-   "order": 21,
+   "order": 25,
    "prerequisites": [
     "K:count-how-many"
    ]
@@ -594,7 +674,7 @@
     205
    ],
    "verdict": "gap",
-   "order": 22,
+   "order": 26,
    "prerequisites": [
     "K:count-forward-missing"
    ]
@@ -624,7 +704,7 @@
     207
    ],
    "verdict": "gap",
-   "order": 23,
+   "order": 27,
    "prerequisites": [
     "K:count-how-many"
    ]
@@ -651,7 +731,7 @@
     210
    ],
    "verdict": "gap",
-   "order": 24,
+   "order": 28,
    "prerequisites": []
   },
   {
@@ -676,7 +756,7 @@
     206
    ],
    "verdict": "gap",
-   "order": 25,
+   "order": 29,
    "prerequisites": [
     "K:count-how-many"
    ]
@@ -699,7 +779,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 26,
+   "order": 30,
    "prerequisites": [
     "K:count-how-many"
    ]
@@ -722,7 +802,7 @@
     209
    ],
    "verdict": "gap",
-   "order": 27,
+   "order": 31,
    "prerequisites": [
     "K:compare-size-extremes"
    ]
@@ -744,7 +824,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 28,
+   "order": 32,
    "prerequisites": []
   },
   {
@@ -765,7 +845,7 @@
     212
    ],
    "verdict": "gap",
-   "order": 29,
+   "order": 33,
    "prerequisites": [
     "K:count-sides"
    ]
@@ -789,7 +869,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 30,
+   "order": 34,
    "prerequisites": [
     "K:count-how-many"
    ]
@@ -810,10 +890,30 @@
    "activities": [],
    "planned": [],
    "verdict": "covered",
-   "order": 31,
+   "order": 35,
    "prerequisites": [
     "K:count-how-many"
    ]
+  },
+  {
+   "id": "K:explain-how-i-solved",
+   "grade": "K",
+   "subject": "math",
+   "strand": "Operations & Algebraic Thinking",
+   "skill": "Solve an adding or taking-away story within 10 on a ten-frame, write the number sentence, and tell how: counted all, counted on, took away, counted back, used fingers",
+   "code": "K.OA.A.2",
+   "types": [
+    "K-821"
+   ],
+   "families": [
+    "word-problems"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 36,
+   "prerequisites": []
   },
   {
    "id": "K:count-on",
@@ -831,7 +931,7 @@
    "activities": [],
    "planned": [],
    "verdict": "covered",
-   "order": 32,
+   "order": 37,
    "prerequisites": [
     "K:combine-groups",
     "K:count-forward-missing"
@@ -874,7 +974,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 33,
+   "order": 38,
    "prerequisites": [
     "K:combine-groups"
    ]
@@ -901,7 +1001,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 34,
+   "order": 39,
    "prerequisites": [
     "K:shape-naming"
    ]
@@ -927,7 +1027,7 @@
     228
    ],
    "verdict": "gap",
-   "order": 35,
+   "order": 40,
    "prerequisites": []
   },
   {
@@ -948,7 +1048,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 36,
+   "order": 41,
    "prerequisites": [
     "K:one-to-one"
    ]
@@ -974,7 +1074,7 @@
    "activities": [],
    "planned": [],
    "verdict": "covered",
-   "order": 37,
+   "order": 42,
    "prerequisites": [
     "K:count-on"
    ]
@@ -1002,7 +1102,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 38,
+   "order": 43,
    "prerequisites": [
     "K:number-bonds-k",
     "K:take-away",
@@ -1028,7 +1128,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 39,
+   "order": 44,
    "prerequisites": [
     "K:number-bonds-k",
     "K:teen-numbers"
@@ -1062,10 +1162,30 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 40,
+   "order": 45,
    "prerequisites": [
     "K:combine-groups"
    ]
+  },
+  {
+   "id": "1:quick-looks",
+   "grade": "1",
+   "subject": "math",
+   "strand": "Operations & Algebraic Thinking",
+   "skill": "Tell how many at a quick look on a ten-frame, dice or dots by seeing 5 and some more or 10 and some more, and how many more make 10 or 20",
+   "code": "1.OA.C.6",
+   "types": [
+    "G1-865"
+   ],
+   "families": [
+    "counting-frames"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 46,
+   "prerequisites": []
   },
   {
    "id": "1:subtract-cross-out",
@@ -1087,7 +1207,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 41,
+   "order": 47,
    "prerequisites": [
     "K:take-away"
    ]
@@ -1108,7 +1228,7 @@
    "activities": [],
    "planned": [],
    "verdict": "covered",
-   "order": 42,
+   "order": 48,
    "prerequisites": [
     "1:add-within-10-models",
     "1:subtract-cross-out"
@@ -1134,7 +1254,7 @@
     226
    ],
    "verdict": "gap",
-   "order": 43,
+   "order": 49,
    "prerequisites": [
     "K:patterns"
    ]
@@ -1159,7 +1279,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 44,
+   "order": 50,
    "prerequisites": [
     "K:classify-count-kinds"
    ]
@@ -1188,7 +1308,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 45,
+   "order": 51,
    "prerequisites": [
     "K:number-bonds-k"
    ]
@@ -1216,11 +1336,31 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 46,
+   "order": 52,
    "prerequisites": [
     "K:shape-naming",
     "K:count-sides"
    ]
+  },
+  {
+   "id": "1:shapes-on-dot-paper",
+   "grade": "1",
+   "subject": "math",
+   "strand": "Geometry",
+   "skill": "Find shapes by their sides and vertices and draw rectangles, squares, rhombuses, hexagons and circles on dot paper; a square is a special rectangle and a special rhombus",
+   "code": "1.G.A.1",
+   "types": [
+    "G1-863"
+   ],
+   "families": [
+    "2d-shapes"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 53,
+   "prerequisites": []
   },
   {
    "id": "1:ordinal-numbers",
@@ -1246,7 +1386,7 @@
     207
    ],
    "verdict": "gap",
-   "order": 47,
+   "order": 54,
    "prerequisites": [
     "K:ordinal-position"
    ]
@@ -1276,7 +1416,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 48,
+   "order": 55,
    "prerequisites": [
     "K:before-after-back"
    ]
@@ -1307,7 +1447,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 49,
+   "order": 56,
    "prerequisites": [
     "1:number-line-placement",
     "K:count-on"
@@ -1347,10 +1487,30 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 50,
+   "order": 57,
    "prerequisites": [
     "1:write-the-equation"
    ]
+  },
+  {
+   "id": "1:stories-for-number-sentences",
+   "grade": "1",
+   "subject": "math",
+   "strand": "Operations & Algebraic Thinking",
+   "skill": "Choose the story that fits a number sentence and write a story for one, with the missing number at the end or in the middle",
+   "code": "1.OA.A.1",
+   "types": [
+    "G1-861"
+   ],
+   "families": [
+    "word-problems"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 58,
+   "prerequisites": []
   },
   {
    "id": "1:picture-graphs-sort-count",
@@ -1376,7 +1536,7 @@
     254
    ],
    "verdict": "partial",
-   "order": 51,
+   "order": 59,
    "prerequisites": [
     "1:sort-three-groups",
     "K:compare-groups"
@@ -1413,7 +1573,7 @@
     249
    ],
    "verdict": "gap",
-   "order": 52,
+   "order": 60,
    "prerequisites": [
     "1:add-within-10-models"
    ]
@@ -1446,7 +1606,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 53,
+   "order": 61,
    "prerequisites": [
     "K:odd-even-pairing"
    ]
@@ -1467,7 +1627,7 @@
    "activities": [],
    "planned": [],
    "verdict": "covered",
-   "order": 54,
+   "order": 62,
    "prerequisites": [
     "1:doubles-halves"
    ]
@@ -1495,7 +1655,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 55,
+   "order": 63,
    "prerequisites": [
     "1:add-within-10-models"
    ]
@@ -1532,7 +1692,7 @@
     248
    ],
    "verdict": "partial",
-   "order": 56,
+   "order": 64,
    "prerequisites": [
     "1:write-the-equation"
    ]
@@ -1561,7 +1721,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 57,
+   "order": 65,
    "prerequisites": [
     "1:write-the-equation"
    ]
@@ -1584,7 +1744,7 @@
    "activities": [],
    "planned": [],
    "verdict": "covered",
-   "order": 58,
+   "order": 66,
    "prerequisites": [
     "1:write-the-equation"
    ]
@@ -1605,7 +1765,7 @@
    "activities": [],
    "planned": [],
    "verdict": "covered",
-   "order": 59,
+   "order": 67,
    "prerequisites": [
     "1:missing-number-equations"
    ]
@@ -1630,7 +1790,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 60,
+   "order": 68,
    "prerequisites": [
     "K:compose-shapes"
    ]
@@ -1658,7 +1818,7 @@
     210
    ],
    "verdict": "gap",
-   "order": 61,
+   "order": 69,
    "prerequisites": [
     "K:days-of-week"
    ]
@@ -1682,7 +1842,7 @@
     238
    ],
    "verdict": "gap",
-   "order": 62,
+   "order": 70,
    "prerequisites": [
     "1:days-months-seasons"
    ]
@@ -1711,7 +1871,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 63,
+   "order": 71,
    "prerequisites": [
     "K:order-by-size",
     "K:count-how-many"
@@ -1725,7 +1885,8 @@
    "skill": "Measure the same object with two units and explain why the smaller unit gives the larger number",
    "code": "2.MD.A.2 (G1 readiness)",
    "types": [
-    "G1-676"
+    "G1-676",
+    "G1-862"
    ],
    "families": [
     "measurement"
@@ -1734,7 +1895,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 64,
+   "order": 72,
    "prerequisites": []
   },
   {
@@ -1766,7 +1927,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 65,
+   "order": 73,
    "prerequisites": []
   },
   {
@@ -1813,12 +1974,32 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 66,
+   "order": 74,
    "prerequisites": [
     "1:make-10",
     "1:near-doubles",
     "K:teen-numbers"
    ]
+  },
+  {
+   "id": "1:fact-strategies-to-20",
+   "grade": "1",
+   "subject": "math",
+   "strand": "Operations & Algebraic Thinking",
+   "skill": "Solve facts to 20 and name the strategy a picture shows: make a ten, use a double, count on, count back",
+   "code": "1.OA.C.6",
+   "types": [
+    "G1-860"
+   ],
+   "families": [
+    "mental-math"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 75,
+   "prerequisites": []
   },
   {
    "id": "1:number-walls",
@@ -1842,7 +2023,7 @@
     250
    ],
    "verdict": "gap",
-   "order": 67,
+   "order": 76,
    "prerequisites": [
     "1:fluency-within-20",
     "1:missing-number-equations"
@@ -1864,7 +2045,7 @@
    "activities": [],
    "planned": [],
    "verdict": "covered",
-   "order": 68,
+   "order": 77,
    "prerequisites": [
     "1:fluency-within-20",
     "1:true-false-equations"
@@ -1890,7 +2071,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 69,
+   "order": 78,
    "prerequisites": [
     "1:picture-graphs-sort-count"
    ]
@@ -1922,7 +2103,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 70,
+   "order": 79,
    "prerequisites": [
     "K:teen-numbers"
    ]
@@ -1962,7 +2143,7 @@
     253
    ],
    "verdict": "gap",
-   "order": 71,
+   "order": 80,
    "prerequisites": [
     "1:tens-and-ones"
    ]
@@ -1994,7 +2175,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 72,
+   "order": 81,
    "prerequisites": [
     "1:tens-and-ones"
    ]
@@ -2026,10 +2207,30 @@
     251
    ],
    "verdict": "gap",
-   "order": 73,
+   "order": 82,
    "prerequisites": [
     "1:tens-and-ones"
    ]
+  },
+  {
+   "id": "1:count-on-back-to-120",
+   "grade": "1",
+   "subject": "math",
+   "strand": "Number & Operations in Base Ten",
+   "skill": "Count on and count back from any number to 120, across a new ten and across 100",
+   "code": "1.NBT.A.1",
+   "types": [
+    "G1-866"
+   ],
+   "families": [
+    "number-charts"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 83,
+   "prerequisites": []
   },
   {
    "id": "1:one-ten-more-less",
@@ -2052,7 +2253,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 74,
+   "order": 84,
    "prerequisites": [
     "1:hundreds-chart"
    ]
@@ -2082,7 +2283,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 75,
+   "order": 85,
    "prerequisites": [
     "1:tens-and-ones",
     "1:one-ten-more-less",
@@ -2121,7 +2322,7 @@
     252
    ],
    "verdict": "partial",
-   "order": 76,
+   "order": 86,
    "prerequisites": [
     "1:hundreds-chart"
    ]
@@ -2151,7 +2352,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 77,
+   "order": 87,
    "prerequisites": [
     "1:time-read",
     "1:skip-counting"
@@ -2183,11 +2384,31 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 78,
+   "order": 88,
    "prerequisites": [
     "1:skip-counting",
     "1:compare-order-two-digit"
    ]
+  },
+  {
+   "id": "1:spend-save-give",
+   "grade": "1",
+   "subject": "math",
+   "strand": "Measurement & Data",
+   "skill": "Tell spending, saving and giving, and choose ways to give money, things or time to help others",
+   "code": "D2.Eco.2.K-2",
+   "types": [
+    "G1-864"
+   ],
+   "families": [
+    "money"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 89,
+   "prerequisites": []
   },
   {
    "id": "1:open-number-line",
@@ -2209,7 +2430,7 @@
    "activities": [],
    "planned": [],
    "verdict": "covered",
-   "order": 79,
+   "order": 90,
    "prerequisites": [
     "1:count-on-back-hops",
     "1:one-ten-more-less",
@@ -2240,7 +2461,7 @@
    "activities": [],
    "planned": [],
    "verdict": "covered",
-   "order": 80,
+   "order": 91,
    "prerequisites": [
     "1:one-ten-more-less",
     "1:fluency-within-20"
@@ -2262,7 +2483,7 @@
    "activities": [],
    "planned": [],
    "verdict": "covered",
-   "order": 81,
+   "order": 92,
    "prerequisites": [
     "1:make-10",
     "1:mental-math-to-100"
@@ -2289,7 +2510,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 82,
+   "order": 93,
    "prerequisites": [
     "K:teen-numbers"
    ]
@@ -2317,7 +2538,7 @@
     251
    ],
    "verdict": "partial",
-   "order": 83,
+   "order": 94,
    "prerequisites": [
     "1:one-ten-more-less"
    ]
@@ -2344,7 +2565,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 84,
+   "order": 95,
    "prerequisites": [
     "1:odd-even-pairs",
     "1:doubles-halves"
@@ -2374,7 +2595,7 @@
     269
    ],
    "verdict": "partial",
-   "order": 85,
+   "order": 96,
    "prerequisites": [
     "1:number-line-placement"
    ]
@@ -2398,10 +2619,50 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 86,
+   "order": 97,
    "prerequisites": [
     "1:shape-attributes"
    ]
+  },
+  {
+   "id": "2:shapes-from-clues",
+   "grade": "2",
+   "subject": "math",
+   "strand": "Geometry",
+   "skill": "Find and draw the shape that fits a clue of sides and vertices (a pentagon, a hexagon, an octagon, a rhombus with no square corners)",
+   "code": "2.G.A.1",
+   "types": [
+    "G2-844"
+   ],
+   "families": [
+    "2d-shapes"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 98,
+   "prerequisites": []
+  },
+  {
+   "id": "2:compose-decompose-shapes",
+   "grade": "2",
+   "subject": "math",
+   "strand": "Geometry",
+   "skill": "Name the big shape small shapes make (six triangles make a hexagon) and the shapes a line cuts a shape into, and the solids one can build",
+   "code": "1.G.A.2",
+   "types": [
+    "G2-845"
+   ],
+   "families": [
+    "geometry"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 99,
+   "prerequisites": []
   },
   {
    "id": "2:add-sub-within-100-practice",
@@ -2427,7 +2688,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 87,
+   "order": 100,
    "prerequisites": [
     "1:mental-math-to-100",
     "1:number-walls"
@@ -2455,11 +2716,31 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 88,
+   "order": 101,
    "prerequisites": [
     "1:word-problems",
     "1:mental-math-to-100"
    ]
+  },
+  {
+   "id": "2:missing-number-anywhere",
+   "grade": "2",
+   "subject": "math",
+   "strand": "Operations & Algebraic Thinking",
+   "skill": "Solve story problems whose missing number is the start, the change or the result, with a bar model and the equation that fits",
+   "code": "2.OA.A.1",
+   "types": [
+    "G2-843"
+   ],
+   "families": [
+    "word-problems"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 102,
+   "prerequisites": []
   },
   {
    "id": "2:measure-with-ruler",
@@ -2483,10 +2764,30 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 89,
+   "order": 103,
    "prerequisites": [
     "1:measure-length-units"
    ]
+  },
+  {
+   "id": "2:inches-feet-centimeters",
+   "grade": "2",
+   "subject": "math",
+   "strand": "Measurement & Data",
+   "skill": "Measure a length in inches and feet, in centimeters and 10-centimeter rods, and tell why the smaller unit takes more",
+   "code": "2.MD.A.2",
+   "types": [
+    "G2-846"
+   ],
+   "families": [
+    "measurement"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 104,
+   "prerequisites": []
   },
   {
    "id": "2:compare-lengths",
@@ -2508,7 +2809,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 90,
+   "order": 105,
    "prerequisites": [
     "2:measure-with-ruler"
    ]
@@ -2532,7 +2833,7 @@
    "verdict": "gap",
    "extra": true,
    "led": true,
-   "order": 91,
+   "order": 106,
    "prerequisites": []
   },
   {
@@ -2558,7 +2859,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 92,
+   "order": 107,
    "prerequisites": [
     "1:tens-and-ones",
     "2:bundle-ten-ones"
@@ -2588,7 +2889,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 93,
+   "order": 108,
    "prerequisites": [
     "2:read-build-3-digit"
    ]
@@ -2609,7 +2910,7 @@
    "activities": [],
    "planned": [],
    "verdict": "covered",
-   "order": 94,
+   "order": 109,
    "prerequisites": [
     "2:read-build-3-digit"
    ]
@@ -2637,7 +2938,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 95,
+   "order": 110,
    "prerequisites": [
     "1:skip-counting",
     "2:read-build-3-digit"
@@ -2664,11 +2965,31 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 96,
+   "order": 111,
    "prerequisites": [
     "2:read-build-3-digit",
     "1:compare-order-two-digit"
    ]
+  },
+  {
+   "id": "2:greater-less-open-number-line",
+   "grade": "2",
+   "subject": "math",
+   "strand": "Number & Operations in Base Ten",
+   "skill": "Write a number greater or less than a given number up to 1,200 and compare with < or >, and find numbers on an open number line from its ends and middle",
+   "code": "2.NBT.A.4 / 2.MD.B.6",
+   "types": [
+    "G2-840"
+   ],
+   "families": [
+    "number-lines"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 112,
+   "prerequisites": []
   },
   {
    "id": "2:hundred-more-less",
@@ -2688,7 +3009,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 97,
+   "order": 113,
    "prerequisites": [
     "2:read-build-3-digit",
     "1:one-ten-more-less"
@@ -2715,7 +3036,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 98,
+   "order": 114,
    "prerequisites": [
     "1:time-read",
     "1:skip-counting"
@@ -2746,7 +3067,7 @@
     273
    ],
    "verdict": "gap",
-   "order": 99,
+   "order": 115,
    "prerequisites": [
     "1:days-months-seasons"
    ]
@@ -2769,7 +3090,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 100,
+   "order": 116,
    "prerequisites": [
     "K:shape-naming"
    ]
@@ -2796,7 +3117,7 @@
     275
    ],
    "verdict": "gap",
-   "order": 101,
+   "order": 117,
    "prerequisites": [
     "2:flat-or-solid"
    ]
@@ -2824,7 +3145,7 @@
     275
    ],
    "verdict": "gap",
-   "order": 102,
+   "order": 118,
    "prerequisites": [
     "2:solids-in-real-life"
    ]
@@ -2849,7 +3170,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 103,
+   "order": 119,
    "prerequisites": [
     "2:read-build-3-digit"
    ]
@@ -2874,7 +3195,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 104,
+   "order": 120,
    "prerequisites": [
     "2:read-build-3-digit"
    ]
@@ -2909,12 +3230,32 @@
     267
    ],
    "verdict": "partial",
-   "order": 105,
+   "order": 121,
    "prerequisites": [
     "2:add-with-blocks",
     "2:subtract-with-blocks",
     "1:fluency-within-20"
    ]
+  },
+  {
+   "id": "2:story-problems-within-1000",
+   "grade": "2",
+   "subject": "math",
+   "strand": "Number & Operations in Base Ten",
+   "skill": "Solve one-step and two-step addition and subtraction story problems within 1,000 and write a story problem for a number sentence",
+   "code": "2.NBT.B.7 / 2.OA.A.1",
+   "types": [
+    "G2-842"
+   ],
+   "families": [
+    "word-problems"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 122,
+   "prerequisites": []
   },
   {
    "id": "2:explain-strategies",
@@ -2934,7 +3275,7 @@
    "verdict": "gap",
    "extra": true,
    "led": true,
-   "order": 106,
+   "order": 123,
    "prerequisites": []
   },
   {
@@ -2972,11 +3313,51 @@
     270
    ],
    "verdict": "partial",
-   "order": 107,
+   "order": 124,
    "prerequisites": [
     "1:coins",
     "2:add-sub-within-100-practice"
    ]
+  },
+  {
+   "id": "2:saving-deposits-withdrawals",
+   "grade": "2",
+   "subject": "math",
+   "strand": "Measurement & Data",
+   "skill": "Fill in a savings table week by week, find the week a goal is reached, and tell deposits from withdrawals and the new balance",
+   "code": "D2.Eco.10.K-2 / D2.Eco.9.K-2",
+   "types": [
+    "G2-848"
+   ],
+   "families": [
+    "money"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 125,
+   "prerequisites": []
+  },
+  {
+   "id": "2:spend-save-borrow",
+   "grade": "2",
+   "subject": "math",
+   "strand": "Measurement & Data",
+   "skill": "Tell spending from saving and responsible borrowing from irresponsible borrowing (ask first, take care of it, give it back, pay back as promised)",
+   "code": "D2.Eco.2.K-2",
+   "types": [
+    "G2-849"
+   ],
+   "families": [
+    "money"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 126,
+   "prerequisites": []
   },
   {
    "id": "2:bar-graphs",
@@ -2998,7 +3379,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 108,
+   "order": 127,
    "prerequisites": [
     "1:bar-graphs",
     "K:tally-marks"
@@ -3023,7 +3404,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 109,
+   "order": 128,
    "prerequisites": [
     "1:picture-graphs-sort-count",
     "1:number-line-placement"
@@ -3049,7 +3430,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 110,
+   "order": 129,
    "prerequisites": [
     "2:number-line-not-from-zero"
    ]
@@ -3077,7 +3458,7 @@
     271
    ],
    "verdict": "partial",
-   "order": 111,
+   "order": 130,
    "prerequisites": [
     "2:number-line-not-from-zero",
     "2:skip-count-5-10-100"
@@ -3103,7 +3484,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 112,
+   "order": 131,
    "prerequisites": [
     "2:number-line-not-from-zero",
     "2:skip-count-5-10-100"
@@ -3125,7 +3506,7 @@
    "activities": [],
    "planned": [],
    "verdict": "partial",
-   "order": 113,
+   "order": 132,
    "prerequisites": [
     "2:measure-with-ruler",
     "2:mass-grams",
@@ -3153,7 +3534,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 114,
+   "order": 133,
    "prerequisites": [
     "1:skip-counting"
    ]
@@ -3182,7 +3563,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 115,
+   "order": 134,
    "prerequisites": [
     "2:equal-groups-times"
    ]
@@ -3208,7 +3589,7 @@
     252
    ],
    "verdict": "gap",
-   "order": 116,
+   "order": 135,
    "prerequisites": [
     "1:skip-counting"
    ]
@@ -3233,11 +3614,31 @@
     272
    ],
    "verdict": "gap",
-   "order": 117,
+   "order": 136,
    "prerequisites": [
     "1:picture-graphs-sort-count",
     "1:skip-counting"
    ]
+  },
+  {
+   "id": "2:what-the-graph-tells",
+   "grade": "2",
+   "subject": "math",
+   "strand": "Measurement & Data",
+   "skill": "Choose the sentences a bar graph or pictograph shows, find how many more, and make a prediction from the data",
+   "code": "2.MD.D.10",
+   "types": [
+    "G2-847"
+   ],
+   "families": [
+    "graphing-data"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 137,
+   "prerequisites": []
   },
   {
    "id": "2:chance-certain-possible",
@@ -3257,7 +3658,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 118,
+   "order": 138,
    "prerequisites": []
   },
   {
@@ -3281,7 +3682,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 119,
+   "order": 139,
    "prerequisites": [
     "2:equal-groups-times"
    ]
@@ -3314,10 +3715,30 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 120,
+   "order": 140,
    "prerequisites": [
     "1:doubles-halves"
    ]
+  },
+  {
+   "id": "2:more-parts-smaller-parts",
+   "grade": "2",
+   "subject": "math",
+   "strand": "Geometry",
+   "skill": "Compare one part of the same whole cut into 2, 3, 4 or 8 equal parts: the more equal parts, the smaller each part",
+   "code": "2.G.A.3",
+   "types": [
+    "G2-841"
+   ],
+   "families": [
+    "fractions"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 141,
+   "prerequisites": []
   },
   {
    "id": "2:fraction-of-a-set",
@@ -3341,7 +3762,7 @@
     268
    ],
    "verdict": "gap",
-   "order": 121,
+   "order": 142,
    "prerequisites": [
     "2:equal-shares-shapes",
     "2:share-and-group"
@@ -3366,7 +3787,7 @@
     285
    ],
    "verdict": "gap",
-   "order": 122,
+   "order": 143,
    "prerequisites": [
     "K:mirror-image"
    ]
@@ -3398,7 +3819,7 @@
     285
    ],
    "verdict": "gap",
-   "order": 123,
+   "order": 144,
    "prerequisites": [
     "2:symmetry-line"
    ]
@@ -3427,7 +3848,7 @@
     284
    ],
    "verdict": "gap",
-   "order": 124,
+   "order": 145,
    "prerequisites": []
   },
   {
@@ -3450,7 +3871,7 @@
     274
    ],
    "verdict": "partial",
-   "order": 125,
+   "order": 146,
    "prerequisites": [
     "1:tangram-compose"
    ]
@@ -3474,10 +3895,30 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 126,
+   "order": 147,
    "prerequisites": [
     "2:compare-order-3-digit"
    ]
+  },
+  {
+   "id": "3:place-value-to-100000",
+   "grade": "3",
+   "subject": "math",
+   "strand": "Number & Operations in Base Ten",
+   "skill": "Read, write and compare numbers to 100,000 in standard and expanded form, and tell that ten of one place make one of the next",
+   "code": "4.NBT.A.2",
+   "types": [
+    "G3-905"
+   ],
+   "families": [
+    "base-ten"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 148,
+   "prerequisites": []
   },
   {
    "id": "3:historical-numerals",
@@ -3496,7 +3937,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 127,
+   "order": 149,
    "prerequisites": []
   },
   {
@@ -3522,7 +3963,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 128,
+   "order": 150,
    "prerequisites": [
     "2:round-to-ten"
    ]
@@ -3544,7 +3985,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 129,
+   "order": 151,
    "prerequisites": []
   },
   {
@@ -3564,7 +4005,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 130,
+   "order": 152,
    "prerequisites": []
   },
   {
@@ -3594,7 +4035,7 @@
     267
    ],
    "verdict": "partial",
-   "order": 131,
+   "order": 153,
    "prerequisites": [
     "2:column-method"
    ]
@@ -3625,7 +4066,7 @@
     294
    ],
    "verdict": "partial",
-   "order": 132,
+   "order": 154,
    "prerequisites": [
     "3:rounding"
    ]
@@ -3649,7 +4090,7 @@
     298
    ],
    "verdict": "gap",
-   "order": 133,
+   "order": 155,
    "prerequisites": [
     "2:add-sub-within-100-practice"
    ]
@@ -3674,7 +4115,7 @@
     296
    ],
    "verdict": "partial",
-   "order": 134,
+   "order": 156,
    "prerequisites": [
     "2:odd-even"
    ]
@@ -3702,7 +4143,7 @@
     297
    ],
    "verdict": "partial",
-   "order": 135,
+   "order": 157,
    "prerequisites": [
     "2:skip-count-5-10-100",
     "2:skip-count-3-4"
@@ -3726,7 +4167,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 136,
+   "order": 158,
    "prerequisites": [
     "2:time-5-min-quarter"
    ]
@@ -3752,7 +4193,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 137,
+   "order": 159,
    "prerequisites": [
     "2:equal-groups-times",
     "2:arrays"
@@ -3779,7 +4220,7 @@
     288
    ],
    "verdict": "partial",
-   "order": 138,
+   "order": 160,
    "prerequisites": [
     "3:mult-equal-groups",
     "2:skip-count-3-4"
@@ -3806,10 +4247,30 @@
     291
    ],
    "verdict": "gap",
-   "order": 139,
+   "order": 161,
    "prerequisites": [
     "3:mult-equal-groups"
    ]
+  },
+  {
+   "id": "3:times-as-many",
+   "grade": "3",
+   "subject": "math",
+   "strand": "Operations & Algebraic Thinking",
+   "skill": "Read a multiplication expression as a comparison: 4 × 6 means 4 times as many as 6, with a bar model, and find its value",
+   "code": "4.OA.A.1",
+   "types": [
+    "G3-910"
+   ],
+   "families": [
+    "multiplication-tables"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 162,
+   "prerequisites": []
   },
   {
    "id": "3:times-tables",
@@ -3850,7 +4311,7 @@
     293
    ],
    "verdict": "partial",
-   "order": 140,
+   "order": 163,
    "prerequisites": [
     "3:mult-number-line",
     "3:commutative"
@@ -3873,7 +4334,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 141,
+   "order": 164,
    "prerequisites": []
   },
   {
@@ -3884,16 +4345,18 @@
    "skill": "Multiply a two-digit number by a one-digit number in steps: the tens, the ones, then add (4 · 37 = 4 · 30 + 4 · 7)",
    "code": "4.NBT.B.5 (grade 3 in KMK)",
    "types": [
-    "G3-636"
+    "G3-636",
+    "G3-909"
    ],
    "families": [
-    "arrays-multiplication"
+    "arrays-multiplication",
+    "multiplication-tables"
    ],
    "activities": [],
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 142,
+   "order": 165,
    "prerequisites": []
   },
   {
@@ -3920,7 +4383,7 @@
     272
    ],
    "verdict": "partial",
-   "order": 143,
+   "order": 166,
    "prerequisites": [
     "2:scaled-pictograph",
     "2:bar-graphs"
@@ -3947,7 +4410,7 @@
     313
    ],
    "verdict": "partial",
-   "order": 144,
+   "order": 167,
    "prerequisites": [
     "2:number-line-not-from-zero",
     "2:skip-count-5-10-100"
@@ -3970,7 +4433,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 145,
+   "order": 168,
    "prerequisites": []
   },
   {
@@ -3990,7 +4453,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 146,
+   "order": 169,
    "prerequisites": []
   },
   {
@@ -4010,7 +4473,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 147,
+   "order": 170,
    "prerequisites": []
   },
   {
@@ -4031,7 +4494,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 148,
+   "order": 171,
    "prerequisites": [
     "2:share-and-group",
     "3:mult-equal-groups"
@@ -4058,7 +4521,7 @@
     288
    ],
    "verdict": "partial",
-   "order": 149,
+   "order": 172,
    "prerequisites": [
     "3:mult-number-line",
     "2:share-and-group"
@@ -4091,7 +4554,7 @@
     292
    ],
    "verdict": "partial",
-   "order": 150,
+   "order": 173,
    "prerequisites": [
     "3:times-tables",
     "3:division-sharing"
@@ -4114,7 +4577,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 151,
+   "order": 174,
    "prerequisites": []
   },
   {
@@ -4148,12 +4611,72 @@
     289
    ],
    "verdict": "partial",
-   "order": 152,
+   "order": 175,
    "prerequisites": [
     "3:division-sharing",
     "3:division-repeated-subtraction",
     "3:times-tables"
    ]
+  },
+  {
+   "id": "3:work-income-credit",
+   "grade": "3",
+   "subject": "math",
+   "strand": "Measurement & Data",
+   "skill": "Tell how skills and work connect to income, and that credit is borrowed money the borrower pays back, often with interest",
+   "code": "D2.Eco.6.3-5 / D2.Eco.10.3-5",
+   "types": [
+    "G3-906"
+   ],
+   "families": [
+    "money"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 176,
+   "prerequisites": []
+  },
+  {
+   "id": "3:scarcity-price-spending",
+   "grade": "3",
+   "subject": "math",
+   "strand": "Measurement & Data",
+   "skill": "Tell what happens to a price when a good is scarce or plentiful, and the costs and benefits of planned and unplanned spending",
+   "code": "D2.Eco.1.3-5",
+   "types": [
+    "G3-907"
+   ],
+   "families": [
+    "money"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 177,
+   "prerequisites": []
+  },
+  {
+   "id": "3:savings-plans-decisions",
+   "grade": "3",
+   "subject": "math",
+   "strand": "Measurement & Data",
+   "skill": "Solve savings plan problems (how much after 4 weeks, how many weeks to a goal, who reaches it first) and sort money decisions into income, spending, saving, credit and giving",
+   "code": "D2.Eco.1.3-5",
+   "types": [
+    "G3-908"
+   ],
+   "families": [
+    "money"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 178,
+   "prerequisites": []
   },
   {
    "id": "3:two-step-word-problems",
@@ -4174,7 +4697,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 153,
+   "order": 179,
    "prerequisites": []
   },
   {
@@ -4195,7 +4718,7 @@
     295
    ],
    "verdict": "gap",
-   "order": 154,
+   "order": 180,
    "prerequisites": [
     "3:arithmetic-patterns",
     "3:mult-div-relationship"
@@ -4218,7 +4741,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 155,
+   "order": 181,
    "prerequisites": []
   },
   {
@@ -4243,7 +4766,7 @@
     290
    ],
    "verdict": "partial",
-   "order": 156,
+   "order": 182,
    "prerequisites": [
     "1:true-false-equations",
     "3:mult-div-relationship"
@@ -4267,7 +4790,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 157,
+   "order": 183,
    "prerequisites": [
     "3:time-to-minute"
    ]
@@ -4295,7 +4818,7 @@
     303
    ],
    "verdict": "partial",
-   "order": 158,
+   "order": 184,
    "prerequisites": [
     "3:add-subtract-time"
    ]
@@ -4319,7 +4842,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 159,
+   "order": 185,
    "prerequisites": [
     "2:time-5-min-quarter"
    ]
@@ -4341,7 +4864,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 160,
+   "order": 186,
    "prerequisites": []
   },
   {
@@ -4370,7 +4893,7 @@
     305
    ],
    "verdict": "partial",
-   "order": 161,
+   "order": 187,
    "prerequisites": [
     "3:mult-equal-groups"
    ]
@@ -4392,7 +4915,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 162,
+   "order": 188,
    "prerequisites": []
   },
   {
@@ -4413,7 +4936,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 163,
+   "order": 189,
    "prerequisites": [
     "3:area-model"
    ]
@@ -4437,7 +4960,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 164,
+   "order": 190,
    "prerequisites": [
     "2:measure-with-ruler"
    ]
@@ -4462,7 +4985,7 @@
     306
    ],
    "verdict": "partial",
-   "order": 165,
+   "order": 191,
    "prerequisites": [
     "3:perimeter",
     "3:same-area"
@@ -4491,7 +5014,7 @@
     299
    ],
    "verdict": "gap",
-   "order": 166,
+   "order": 192,
    "prerequisites": [
     "3:division-sharing",
     "3:times-tables"
@@ -4515,7 +5038,7 @@
     309
    ],
    "verdict": "gap",
-   "order": 167,
+   "order": 193,
    "prerequisites": []
   },
   {
@@ -4538,11 +5061,31 @@
     308
    ],
    "verdict": "partial",
-   "order": 168,
+   "order": 194,
    "prerequisites": [
     "3:right-angles",
     "2:2d-attributes"
    ]
+  },
+  {
+   "id": "3:faces-edges-vertices",
+   "grade": "3",
+   "subject": "math",
+   "strand": "Geometry",
+   "skill": "Name solids and count their faces, edges and vertices; tell which have a curved surface and find a solid from its attributes",
+   "code": "2.G.A.1",
+   "types": [
+    "G3-911"
+   ],
+   "families": [
+    "geometry"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 195,
+   "prerequisites": []
   },
   {
    "id": "3:symmetry",
@@ -4562,7 +5105,7 @@
     285
    ],
    "verdict": "gap",
-   "order": 169,
+   "order": 196,
    "prerequisites": [
     "2:symmetry-line"
    ]
@@ -4584,7 +5127,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 170,
+   "order": 197,
    "prerequisites": []
   },
   {
@@ -4607,7 +5150,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 171,
+   "order": 198,
    "prerequisites": [
     "2:equal-shares-shapes"
    ]
@@ -4634,10 +5177,31 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 172,
+   "order": 199,
    "prerequisites": [
     "3:partition-equal-areas"
    ]
+  },
+  {
+   "id": "3:fractions-sums-of-unit-fractions",
+   "grade": "3",
+   "subject": "math",
+   "strand": "Number & Operations—Fractions",
+   "sourceStrand": "Fractions",
+   "skill": "Write a fraction as a sum of unit fractions (3/4 = 1/4 + 1/4 + 1/4) and add unit fractions to name a fraction",
+   "code": "3.NF.A.1",
+   "types": [
+    "G3-912"
+   ],
+   "families": [
+    "fractions"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 200,
+   "prerequisites": []
   },
   {
    "id": "3:whole-from-unit",
@@ -4660,7 +5224,7 @@
     300
    ],
    "verdict": "partial",
-   "order": 173,
+   "order": 201,
    "prerequisites": [
     "3:fraction-unit-build"
    ]
@@ -4687,7 +5251,7 @@
     301
    ],
    "verdict": "gap",
-   "order": 174,
+   "order": 202,
    "prerequisites": [
     "3:fraction-unit-build"
    ]
@@ -4713,7 +5277,7 @@
     302
    ],
    "verdict": "partial",
-   "order": 175,
+   "order": 203,
    "prerequisites": [
     "3:fraction-unit-build"
    ]
@@ -4740,7 +5304,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 176,
+   "order": 204,
    "prerequisites": [
     "3:fraction-unit-build"
    ]
@@ -4764,7 +5328,7 @@
     268
    ],
    "verdict": "gap",
-   "order": 177,
+   "order": 205,
    "prerequisites": [
     "2:fraction-of-a-set",
     "3:division-sharing"
@@ -4793,7 +5357,7 @@
     304
    ],
    "verdict": "partial",
-   "order": 178,
+   "order": 206,
    "prerequisites": [
     "2:line-plots",
     "3:fraction-number-line",
@@ -4817,7 +5381,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 179,
+   "order": 207,
    "prerequisites": []
   },
   {
@@ -4837,7 +5401,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 180,
+   "order": 208,
    "prerequisites": []
   },
   {
@@ -4858,7 +5422,7 @@
     307
    ],
    "verdict": "gap",
-   "order": 181,
+   "order": 209,
    "prerequisites": [
     "3:area-model"
    ]
@@ -14074,6 +14638,26 @@
    "prerequisites": []
   },
   {
+   "id": "K:safe-scientists",
+   "grade": "K",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Tell safe from unsafe things to do in science: wear goggles, never taste what you test, wash your hands, walk, tell the teacher about a spill",
+   "code": "TEKS SCI.K.1.C",
+   "types": [
+    "K-825"
+   ],
+   "families": [
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 2,
+   "prerequisites": []
+  },
+  {
    "id": "K:human-body",
    "grade": "K",
    "subject": "science",
@@ -14098,7 +14682,7 @@
     219
    ],
    "verdict": "gap",
-   "order": 2,
+   "order": 3,
    "prerequisites": []
   },
   {
@@ -14124,7 +14708,7 @@
     231
    ],
    "verdict": "partial",
-   "order": 3,
+   "order": 4,
    "prerequisites": []
   },
   {
@@ -14153,7 +14737,7 @@
     238
    ],
    "verdict": "gap",
-   "order": 4,
+   "order": 5,
    "prerequisites": []
   },
   {
@@ -14179,7 +14763,7 @@
     239
    ],
    "verdict": "gap",
-   "order": 5,
+   "order": 6,
    "prerequisites": []
   },
   {
@@ -14200,7 +14784,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 6,
+   "order": 7,
    "prerequisites": []
   },
   {
@@ -14220,7 +14804,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 7,
+   "order": 8,
    "prerequisites": []
   },
   {
@@ -14240,7 +14824,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 8,
+   "order": 9,
    "prerequisites": []
   },
   {
@@ -14263,7 +14847,7 @@
     243
    ],
    "verdict": "gap",
-   "order": 9,
+   "order": 10,
    "prerequisites": []
   },
   {
@@ -14283,7 +14867,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 10,
+   "order": 11,
    "prerequisites": []
   },
   {
@@ -14303,7 +14887,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 11,
+   "order": 12,
    "prerequisites": []
   },
   {
@@ -14328,7 +14912,7 @@
     240
    ],
    "verdict": "gap",
-   "order": 12,
+   "order": 13,
    "prerequisites": []
   },
   {
@@ -14348,7 +14932,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 13,
+   "order": 14,
    "prerequisites": []
   },
   {
@@ -14368,7 +14952,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 14,
+   "order": 15,
+   "prerequisites": []
+  },
+  {
+   "id": "K:what-a-model-shows",
+   "grade": "K",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Tell what a model shows (its shape, its color) and what it cannot do because it is not the real thing (a globe, a toy dinosaur, a paper sun)",
+   "code": "TEKS SCI.K.2.A",
+   "types": [
+    "K-826"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 16,
    "prerequisites": []
   },
   {
@@ -14388,7 +14992,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 15,
+   "order": 17,
    "prerequisites": []
   },
   {
@@ -14410,7 +15014,7 @@
     242
    ],
    "verdict": "gap",
-   "order": 16,
+   "order": 18,
    "prerequisites": []
   },
   {
@@ -14432,7 +15036,7 @@
     239
    ],
    "verdict": "gap",
-   "order": 17,
+   "order": 19,
    "prerequisites": []
   },
   {
@@ -14454,7 +15058,47 @@
     234
    ],
    "verdict": "gap",
-   "order": 18,
+   "order": 20,
+   "prerequisites": []
+  },
+  {
+   "id": "K:observe-rocks",
+   "grade": "K",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Observe rocks and describe them by size, shape, color and texture: big or small, round, flat or pointy, smooth or rough",
+   "code": "TEKS SCI.K.10.A",
+   "types": [
+    "K-829"
+   ],
+   "families": [
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 21,
+   "prerequisites": []
+  },
+  {
+   "id": "K:inventions-and-scientists",
+   "grade": "K",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Tell how inventions help people (a telephone, a wheelchair, a telescope, a refrigerator) and what Isaac Newton, Mae Jemison and Ynes Mexia did",
+   "code": "TEKS SCI.K.4.A / SCI.K.4.B",
+   "types": [
+    "K-828"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 22,
    "prerequisites": []
   },
   {
@@ -14474,7 +15118,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 19,
+   "order": 23,
    "prerequisites": []
   },
   {
@@ -14494,7 +15138,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 20,
+   "order": 24,
    "prerequisites": []
   },
   {
@@ -14514,7 +15158,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 21,
+   "order": 25,
    "prerequisites": []
   },
   {
@@ -14534,7 +15178,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 22,
+   "order": 26,
    "prerequisites": []
   },
   {
@@ -14554,7 +15198,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 23,
+   "order": 27,
    "prerequisites": []
   },
   {
@@ -14574,7 +15218,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 24,
+   "order": 28,
+   "prerequisites": []
+  },
+  {
+   "id": "K:good-science-listeners",
+   "grade": "K",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Listen like a scientist: look at the speaker, wait for a turn, ask \"How do you know?\" and tell what a friend noticed",
+   "code": "SL.K.1.a",
+   "types": [
+    "K-827"
+   ],
+   "families": [
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 29,
    "prerequisites": []
   },
   {
@@ -14595,7 +15259,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 25,
+   "order": 30,
    "prerequisites": []
   },
   {
@@ -14615,7 +15279,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 26,
+   "order": 31,
    "prerequisites": []
   },
   {
@@ -14637,7 +15301,7 @@
     233
    ],
    "verdict": "gap",
-   "order": 27,
+   "order": 32,
    "prerequisites": []
   },
   {
@@ -14657,7 +15321,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 28,
+   "order": 33,
    "prerequisites": []
   },
   {
@@ -14678,7 +15342,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 29,
+   "order": 34,
    "prerequisites": []
   },
   {
@@ -14698,7 +15362,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 30,
+   "order": 35,
    "prerequisites": []
   },
   {
@@ -14720,7 +15384,7 @@
     235
    ],
    "verdict": "gap",
-   "order": 31,
+   "order": 36,
    "prerequisites": []
   },
   {
@@ -14740,7 +15404,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 32,
+   "order": 37,
    "prerequisites": []
   },
   {
@@ -14760,7 +15424,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 33,
+   "order": 38,
    "prerequisites": []
   },
   {
@@ -14780,7 +15444,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 34,
+   "order": 39,
    "prerequisites": []
   },
   {
@@ -14804,7 +15468,7 @@
     241
    ],
    "verdict": "gap",
-   "order": 35,
+   "order": 40,
    "prerequisites": []
   },
   {
@@ -14824,7 +15488,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 36,
+   "order": 41,
    "prerequisites": []
   },
   {
@@ -14844,7 +15508,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 37,
+   "order": 42,
    "prerequisites": []
   },
   {
@@ -14871,7 +15535,27 @@
     232
    ],
    "verdict": "gap",
-   "order": 38,
+   "order": 43,
+   "prerequisites": []
+  },
+  {
+   "id": "1:safe-sound-tests",
+   "grade": "1",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Tell safe from unsafe ways to test sound: goggles for rubber bands, gentle taps, walk with jars, never put anything in an ear, tell the teacher if a jar breaks",
+   "code": "TEKS SCI.1.1.C",
+   "types": [
+    "G1-867"
+   ],
+   "families": [
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 44,
    "prerequisites": []
   },
   {
@@ -14893,7 +15577,7 @@
     219
    ],
    "verdict": "gap",
-   "order": 39,
+   "order": 45,
    "prerequisites": []
   },
   {
@@ -14916,7 +15600,7 @@
     239
    ],
    "verdict": "gap",
-   "order": 40,
+   "order": 46,
    "prerequisites": []
   },
   {
@@ -14944,7 +15628,7 @@
     264
    ],
    "verdict": "gap",
-   "order": 41,
+   "order": 47,
    "prerequisites": []
   },
   {
@@ -14966,7 +15650,7 @@
     231
    ],
    "verdict": "gap",
-   "order": 42,
+   "order": 48,
    "prerequisites": []
   },
   {
@@ -14986,7 +15670,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 43,
+   "order": 49,
    "prerequisites": []
   },
   {
@@ -15007,7 +15691,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 44,
+   "order": 50,
    "prerequisites": []
   },
   {
@@ -15028,7 +15712,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 45,
+   "order": 51,
    "prerequisites": []
   },
   {
@@ -15049,7 +15733,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 46,
+   "order": 52,
    "prerequisites": []
   },
   {
@@ -15070,7 +15754,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 47,
+   "order": 53,
    "prerequisites": []
   },
   {
@@ -15090,7 +15774,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 48,
+   "order": 54,
    "prerequisites": []
   },
   {
@@ -15110,7 +15794,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 49,
+   "order": 55,
    "prerequisites": []
   },
   {
@@ -15138,7 +15822,47 @@
     240
    ],
    "verdict": "gap",
-   "order": 50,
+   "order": 56,
+   "prerequisites": []
+  },
+  {
+   "id": "1:terrarium-living-nonliving",
+   "grade": "1",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Sort the living and nonliving parts of a terrarium and tell how they depend on each other (the snail eats the leaves, the frog hides under the rock)",
+   "code": "K-ESS3-1",
+   "types": [
+    "G1-876"
+   ],
+   "families": [
+    "habitats"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 57,
+   "prerequisites": []
+  },
+  {
+   "id": "1:food-chains",
+   "grade": "1",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Read a food chain (grass → rabbit → fox): every chain starts with a plant and the arrow points to the one that eats; put chains in order and draw one",
+   "code": "TEKS SCI.1.12.C",
+   "types": [
+    "G1-877"
+   ],
+   "families": [
+    "habitats"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 58,
    "prerequisites": []
   },
   {
@@ -15161,7 +15885,7 @@
     263
    ],
    "verdict": "gap",
-   "order": 51,
+   "order": 59,
    "prerequisites": []
   },
   {
@@ -15186,7 +15910,7 @@
     235
    ],
    "verdict": "gap",
-   "order": 52,
+   "order": 60,
    "prerequisites": []
   },
   {
@@ -15206,7 +15930,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 53,
+   "order": 61,
    "prerequisites": []
   },
   {
@@ -15226,7 +15950,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 54,
+   "order": 62,
    "prerequisites": []
   },
   {
@@ -15246,7 +15970,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 55,
+   "order": 63,
+   "prerequisites": []
+  },
+  {
+   "id": "1:predict-test-pushes-pulls",
+   "grade": "1",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Predict what a push or pull will do (start, stop, speed up, slow down, change direction), test it with a toy car, and compare the result with the prediction",
+   "code": "K-PS2-1",
+   "types": [
+    "G1-872"
+   ],
+   "families": [
+    "science-sequence"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 64,
+   "prerequisites": []
+  },
+  {
+   "id": "1:heat-in-everyday-life",
+   "grade": "1",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Tell which things use heat (an oven, a heater, an iron, a kettle) and how heat helps: cooks food, dries clothes, warms a home; only grown-ups use hot things",
+   "code": "TEKS SCI.1.8.A",
+   "types": [
+    "G1-873"
+   ],
+   "families": [
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 65,
    "prerequisites": []
   },
   {
@@ -15266,7 +16030,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 56,
+   "order": 66,
    "prerequisites": []
   },
   {
@@ -15286,7 +16050,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 57,
+   "order": 67,
    "prerequisites": []
   },
   {
@@ -15306,7 +16070,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 58,
+   "order": 68,
    "prerequisites": []
   },
   {
@@ -15328,7 +16092,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 59,
+   "order": 69,
    "prerequisites": []
   },
   {
@@ -15348,7 +16112,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 60,
+   "order": 70,
+   "prerequisites": []
+  },
+  {
+   "id": "1:light-inventions",
+   "grade": "1",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Tell how light inventions help people: a lamp to read, a lighthouse, a bike reflector, a traffic light, a fire truck's flashing lights",
+   "code": "TEKS SCI.1.4.A",
+   "types": [
+    "G1-870"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 71,
    "prerequisites": []
   },
   {
@@ -15369,7 +16153,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 61,
+   "order": 72,
    "prerequisites": []
   },
   {
@@ -15390,7 +16174,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 62,
+   "order": 73,
    "prerequisites": []
   },
   {
@@ -15410,7 +16194,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 63,
+   "order": 74,
    "prerequisites": []
   },
   {
@@ -15431,7 +16215,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 64,
+   "order": 75,
    "prerequisites": []
   },
   {
@@ -15452,7 +16236,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 65,
+   "order": 76,
    "prerequisites": []
   },
   {
@@ -15472,7 +16256,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 66,
+   "order": 77,
    "prerequisites": []
   },
   {
@@ -15492,7 +16276,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 67,
+   "order": 78,
+   "prerequisites": []
+  },
+  {
+   "id": "1:evidence-about-materials",
+   "grade": "1",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Listen for a friend's evidence about a material test (it sank, it held 8 pennies), ask \"How do you know?\" and answer respectfully",
+   "code": "SL.1.1",
+   "types": [
+    "G1-869"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 79,
    "prerequisites": []
   },
   {
@@ -15515,7 +16319,47 @@
     265
    ],
    "verdict": "gap",
-   "order": 68,
+   "order": 80,
+   "prerequisites": []
+  },
+  {
+   "id": "1:soil-detectives",
+   "grade": "1",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Tell sand, clay and topsoil apart by grain size, feel, color and what is in them, with a hand lens",
+   "code": "TEKS SCI.1.10.A",
+   "types": [
+    "G1-874"
+   ],
+   "families": [
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 81,
+   "prerequisites": []
+  },
+  {
+   "id": "1:rocks-soil-water-uses",
+   "grade": "1",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Tell how people, plants and animals use rocks, soil and water, and which actions save water and keep it clean",
+   "code": "K-ESS3-3",
+   "types": [
+    "G1-875"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 82,
    "prerequisites": []
   },
   {
@@ -15538,7 +16382,47 @@
     262
    ],
    "verdict": "gap",
-   "order": 69,
+   "order": 83,
+   "prerequisites": []
+  },
+  {
+   "id": "1:models-of-the-sky",
+   "grade": "1",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Tell what a model of the sky shows (a globe, a flashlight and a ball, a paper Moon) and what it cannot show: the real size, the real distance",
+   "code": "TEKS SCI.1.2.A",
+   "types": [
+    "G1-868"
+   ],
+   "families": [
+    "earth-and-space"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 84,
+   "prerequisites": []
+  },
+  {
+   "id": "1:scientists-sky-and-life",
+   "grade": "1",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Tell what Katherine Johnson, Sally Ride and Ernest Just studied: the math of space flight, flying into space, cells and the eggs of sea animals",
+   "code": "TEKS SCI.1.4.B",
+   "types": [
+    "G1-871"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 85,
    "prerequisites": []
   },
   {
@@ -15558,7 +16442,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 70,
+   "order": 86,
    "prerequisites": []
   },
   {
@@ -15578,7 +16462,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 71,
+   "order": 87,
    "prerequisites": []
   },
   {
@@ -15598,7 +16482,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 72,
+   "order": 88,
    "prerequisites": []
   },
   {
@@ -15618,7 +16502,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 73,
+   "order": 89,
    "prerequisites": []
   },
   {
@@ -15638,7 +16522,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 74,
+   "order": 90,
    "prerequisites": []
   },
   {
@@ -15658,7 +16542,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 75,
+   "order": 91,
+   "prerequisites": []
+  },
+  {
+   "id": "2:models-of-land-water",
+   "grade": "2",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Tell what a model of land and water shows (a sand river, a clay volcano, a blue-painted island) and what it cannot show",
+   "code": "2-ESS2-2",
+   "types": [
+    "G2-853"
+   ],
+   "families": [
+    "earth-and-space"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 92,
    "prerequisites": []
   },
   {
@@ -15681,7 +16585,7 @@
     231
    ],
    "verdict": "gap",
-   "order": 76,
+   "order": 93,
    "prerequisites": []
   },
   {
@@ -15701,7 +16605,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 77,
+   "order": 94,
    "prerequisites": []
   },
   {
@@ -15721,7 +16625,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 78,
+   "order": 95,
    "prerequisites": []
   },
   {
@@ -15741,7 +16645,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 79,
+   "order": 96,
    "prerequisites": []
   },
   {
@@ -15762,7 +16666,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 80,
+   "order": 97,
    "prerequisites": []
   },
   {
@@ -15784,7 +16688,7 @@
     264
    ],
    "verdict": "gap",
-   "order": 81,
+   "order": 98,
    "prerequisites": []
   },
   {
@@ -15809,7 +16713,27 @@
     240
    ],
    "verdict": "gap",
-   "order": 82,
+   "order": 99,
+   "prerequisites": []
+  },
+  {
+   "id": "2:body-parts-food-water-air",
+   "grade": "2",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Tell how an animal's body parts help it get food, water and air (a duck's flat bill, a frog's sticky tongue, a whale's blowhole) and compare two animals",
+   "code": "TEKS SCI.2.13.B",
+   "types": [
+    "G2-857"
+   ],
+   "families": [
+    "habitats"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 100,
    "prerequisites": []
   },
   {
@@ -15829,7 +16753,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 83,
+   "order": 101,
    "prerequisites": []
   },
   {
@@ -15849,7 +16773,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 84,
+   "order": 102,
    "prerequisites": []
   },
   {
@@ -15869,7 +16793,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 85,
+   "order": 103,
+   "prerequisites": []
+  },
+  {
+   "id": "2:scientists-who-help",
+   "grade": "2",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Tell what Alexander Graham Bell, Marie Daly, Mario Molina and Jane Goodall invented or studied",
+   "code": "TEKS SCI.2.4.B",
+   "types": [
+    "G2-855"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 104,
    "prerequisites": []
   },
   {
@@ -15889,7 +16833,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 86,
+   "order": 105,
    "prerequisites": []
   },
   {
@@ -15909,7 +16853,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 87,
+   "order": 106,
+   "prerequisites": []
+  },
+  {
+   "id": "2:materials-solve-problems",
+   "grade": "2",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Tell how inventions solve problems by the properties of their materials: a waterproof raincoat, thick oven mitts, a life jacket that floats",
+   "code": "2-PS1-2",
+   "types": [
+    "G2-851"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 107,
    "prerequisites": []
   },
   {
@@ -15929,7 +16893,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 88,
+   "order": 108,
+   "prerequisites": []
+  },
+  {
+   "id": "2:natural-or-human-made",
+   "grade": "2",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Sort natural resources (water, wood, rock, wool) from human-made (manmade) ones (cardboard, plastic, glass, steel) and tell what each human-made one is made from",
+   "code": "TEKS SCI.2.11.A",
+   "types": [
+    "G2-852"
+   ],
+   "families": [
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 109,
    "prerequisites": []
   },
   {
@@ -15949,7 +16933,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 89,
+   "order": 110,
    "prerequisites": []
   },
   {
@@ -15969,7 +16953,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 90,
+   "order": 111,
    "prerequisites": []
   },
   {
@@ -15989,7 +16973,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 91,
+   "order": 112,
    "prerequisites": []
   },
   {
@@ -16009,7 +16993,67 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 92,
+   "order": 113,
+   "prerequisites": []
+  },
+  {
+   "id": "2:claims-evidence-heating-cooling",
+   "grade": "2",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Choose the best evidence for a claim about heating or cooling (the chocolate got soft and sticky) and answer a friend respectfully",
+   "code": "2-PS1-4",
+   "types": [
+    "G2-854"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 114,
+   "prerequisites": []
+  },
+  {
+   "id": "2:pushes-change-shape-motion",
+   "grade": "2",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Tell how a push or a collision changes an object's shape or motion, and that a stronger push makes a toy car go faster and farther",
+   "code": "K-PS2-1",
+   "types": [
+    "G2-858"
+   ],
+   "families": [
+    "science-sequence"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 115,
+   "prerequisites": []
+  },
+  {
+   "id": "2:quiet-loud-sounds",
+   "grade": "2",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Sort quiet sounds from loud ones and tell why each level is used: a whisper so we do not bother others, a fire alarm to warn people",
+   "code": "TEKS SCI.2.8.B",
+   "types": [
+    "G2-859"
+   ],
+   "families": [
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 116,
    "prerequisites": []
   },
   {
@@ -16030,7 +17074,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 93,
+   "order": 117,
    "prerequisites": []
   },
   {
@@ -16051,7 +17095,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 94,
+   "order": 118,
    "prerequisites": []
   },
   {
@@ -16072,7 +17116,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 95,
+   "order": 119,
    "prerequisites": []
   },
   {
@@ -16092,7 +17136,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 96,
+   "order": 120,
    "prerequisites": []
   },
   {
@@ -16113,7 +17157,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 97,
+   "order": 121,
    "prerequisites": []
   },
   {
@@ -16134,7 +17178,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 98,
+   "order": 122,
    "prerequisites": []
   },
   {
@@ -16155,7 +17199,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 99,
+   "order": 123,
    "prerequisites": []
   },
   {
@@ -16175,7 +17219,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 100,
+   "order": 124,
    "prerequisites": []
   },
   {
@@ -16196,7 +17240,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 101,
+   "order": 125,
    "prerequisites": []
   },
   {
@@ -16208,16 +17252,18 @@
    "skill": "Put food chains of the meadow and the hedge in order, starting with the plant",
    "code": "READINESS:food-chains",
    "types": [
-    "G2-698"
+    "G2-698",
+    "G2-856"
    ],
    "families": [
+    "habitats",
     "science-sequence"
    ],
    "activities": [],
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 102,
+   "order": 126,
    "prerequisites": []
   },
   {
@@ -16238,7 +17284,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 103,
+   "order": 127,
    "prerequisites": []
   },
   {
@@ -16259,7 +17305,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 104,
+   "order": 128,
    "prerequisites": []
   },
   {
@@ -16280,7 +17326,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 105,
+   "order": 129,
    "prerequisites": []
   },
   {
@@ -16302,7 +17348,7 @@
     235
    ],
    "verdict": "gap",
-   "order": 106,
+   "order": 130,
    "prerequisites": []
   },
   {
@@ -16325,7 +17371,27 @@
     265
    ],
    "verdict": "gap",
-   "order": 107,
+   "order": 131,
+   "prerequisites": []
+  },
+  {
+   "id": "2:safe-material-tests",
+   "grade": "2",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Tell safe from unsafe ways to test materials: goggles, never taste, scissors pointing down, wave the air to smell, wipe up spills, wash hands, ask before warm water",
+   "code": "TEKS SCI.2.1.C",
+   "types": [
+    "G2-850"
+   ],
+   "families": [
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 132,
    "prerequisites": []
   },
   {
@@ -16346,7 +17412,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 108,
+   "order": 133,
    "prerequisites": []
   },
   {
@@ -16367,7 +17433,27 @@
     262
    ],
    "verdict": "gap",
-   "order": 109,
+   "order": 134,
+   "prerequisites": []
+  },
+  {
+   "id": "2:sun-moon-telescopes",
+   "grade": "2",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Tell that the Sun is a star that gives Earth light and heat, the Moon reflects the Sun's light, and a telescope makes faraway things look bigger; never look at the Sun",
+   "code": "TEKS SCI.2.9.A / SCI.2.9.B",
+   "types": [
+    "G2-860"
+   ],
+   "families": [
+    "earth-and-space"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 135,
    "prerequisites": []
   },
   {
@@ -16389,7 +17475,7 @@
     262
    ],
    "verdict": "gap",
-   "order": 110,
+   "order": 136,
    "prerequisites": []
   },
   {
@@ -16409,7 +17495,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 111,
+   "order": 137,
    "prerequisites": []
   },
   {
@@ -16429,7 +17515,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 112,
+   "order": 138,
    "prerequisites": []
   },
   {
@@ -16449,7 +17535,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 113,
+   "order": 139,
    "prerequisites": []
   },
   {
@@ -16469,7 +17555,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 114,
+   "order": 140,
    "prerequisites": []
   },
   {
@@ -16489,7 +17575,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 115,
+   "order": 141,
    "prerequisites": []
   },
   {
@@ -16509,7 +17595,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 116,
+   "order": 142,
    "prerequisites": []
   },
   {
@@ -16530,7 +17616,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 117,
+   "order": 143,
    "prerequisites": []
   },
   {
@@ -16551,7 +17637,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 118,
+   "order": 144,
    "prerequisites": []
   },
   {
@@ -16573,7 +17659,7 @@
     315
    ],
    "verdict": "gap",
-   "order": 119,
+   "order": 145,
    "prerequisites": []
   },
   {
@@ -16593,7 +17679,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 120,
+   "order": 146,
+   "prerequisites": []
+  },
+  {
+   "id": "3:weather-in-texas-cities",
+   "grade": "3",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Read a weather table of four cities and compare air temperature, wind direction and precipitation at the same time",
+   "code": "3-ESS2-1",
+   "types": [
+    "G3-926"
+   ],
+   "families": [
+    "weather-symbols"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 147,
    "prerequisites": []
   },
   {
@@ -16613,7 +17719,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 121,
+   "order": 148,
    "prerequisites": []
   },
   {
@@ -16633,7 +17739,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 122,
+   "order": 149,
    "prerequisites": []
   },
   {
@@ -16653,7 +17759,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 123,
+   "order": 150,
    "prerequisites": []
   },
   {
@@ -16673,7 +17779,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 124,
+   "order": 151,
    "prerequisites": []
   },
   {
@@ -16693,7 +17799,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 125,
+   "order": 152,
    "prerequisites": []
   },
   {
@@ -16714,7 +17820,7 @@
     231
    ],
    "verdict": "gap",
-   "order": 126,
+   "order": 153,
    "prerequisites": []
   },
   {
@@ -16735,7 +17841,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 127,
+   "order": 154,
    "prerequisites": []
   },
   {
@@ -16756,7 +17862,7 @@
     264
    ],
    "verdict": "gap",
-   "order": 128,
+   "order": 155,
    "prerequisites": []
   },
   {
@@ -16776,7 +17882,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 129,
+   "order": 156,
    "prerequisites": []
   },
   {
@@ -16796,7 +17902,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 130,
+   "order": 157,
    "prerequisites": []
   },
   {
@@ -16816,7 +17922,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 131,
+   "order": 158,
    "prerequisites": []
   },
   {
@@ -16836,7 +17942,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 132,
+   "order": 159,
    "prerequisites": []
   },
   {
@@ -16856,7 +17962,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 133,
+   "order": 160,
    "prerequisites": []
   },
   {
@@ -16876,7 +17982,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 134,
+   "order": 161,
    "prerequisites": []
   },
   {
@@ -16896,7 +18002,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 135,
+   "order": 162,
+   "prerequisites": []
+  },
+  {
+   "id": "3:migration-hibernation-dormancy",
+   "grade": "3",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Sort migration, hibernation and dormancy and tell what about the weather causes each (cold, less rain, less food)",
+   "code": "TEKS SCI.3.12.A",
+   "types": [
+    "G3-924"
+   ],
+   "families": [
+    "habitats"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 163,
+   "prerequisites": []
+  },
+  {
+   "id": "3:energy-in-food-chains",
+   "grade": "3",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Order a food chain from the Sun and tell where the energy goes; predict what happens when one living thing is removed",
+   "code": "5-PS3-1 / 5-LS2-1",
+   "types": [
+    "G3-925"
+   ],
+   "families": [
+    "habitats"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 164,
    "prerequisites": []
   },
   {
@@ -16917,7 +18063,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 136,
+   "order": 165,
    "prerequisites": []
   },
   {
@@ -16937,7 +18083,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 137,
+   "order": 166,
+   "prerequisites": []
+  },
+  {
+   "id": "3:plan-push-pull-test",
+   "grade": "3",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Plan a fair push test (change only how hard you push, keep the car and the floor the same), push three times, and listen for a classmate's evidence",
+   "code": "3-PS2-1",
+   "types": [
+    "G3-914"
+   ],
+   "families": [
+    "science-sequence"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 167,
    "prerequisites": []
   },
   {
@@ -16957,7 +18123,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 138,
+   "order": 168,
    "prerequisites": []
   },
   {
@@ -16977,7 +18143,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 139,
+   "order": 169,
+   "prerequisites": []
+  },
+  {
+   "id": "3:ramps-speed-energy",
+   "grade": "3",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Read a ramp table and tell that a higher ramp makes a marble move faster and roll farther: a faster object has more mechanical energy",
+   "code": "4-PS3-1",
+   "types": [
+    "G3-915"
+   ],
+   "families": [
+    "science-sequence"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 170,
    "prerequisites": []
   },
   {
@@ -16997,7 +18183,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 140,
+   "order": 171,
    "prerequisites": []
   },
   {
@@ -17017,7 +18203,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 141,
+   "order": 172,
    "prerequisites": []
   },
   {
@@ -17037,7 +18223,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 142,
+   "order": 173,
    "prerequisites": []
   },
   {
@@ -17057,7 +18243,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 143,
+   "order": 174,
    "prerequisites": []
   },
   {
@@ -17077,7 +18263,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 144,
+   "order": 175,
+   "prerequisites": []
+  },
+  {
+   "id": "3:discoveries-changed-world",
+   "grade": "3",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Tell how discoveries and inventions help people and changed science and life (vaccines, the airplane, the light bulb, eyeglasses, weather satellites)",
+   "code": "TEKS SCI.3.4.A",
+   "types": [
+    "G3-917"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 176,
    "prerequisites": []
   },
   {
@@ -17097,7 +18303,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 145,
+   "order": 177,
    "prerequisites": []
   },
   {
@@ -17118,7 +18324,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 146,
+   "order": 178,
    "prerequisites": []
   },
   {
@@ -17139,7 +18345,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 147,
+   "order": 179,
    "prerequisites": []
   },
   {
@@ -17160,7 +18366,67 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 148,
+   "order": 180,
+   "prerequisites": []
+  },
+  {
+   "id": "3:states-of-matter-changes",
+   "grade": "3",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Sort solids, liquids and gases (a solid keeps its shape, a liquid takes the shape of its container, a gas fills it) and predict the change heating or cooling makes",
+   "code": "2-PS1-1 / 2-PS1-4",
+   "types": [
+    "G3-919"
+   ],
+   "families": [
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 181,
+   "prerequisites": []
+  },
+  {
+   "id": "3:combine-materials",
+   "grade": "3",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Choose and combine materials for their properties (foam that floats, folded paper that is stiffer, clay that makes a sand brick stronger) and plan a tower",
+   "code": "2-PS1-2",
+   "types": [
+    "G3-921"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 182,
+   "prerequisites": []
+  },
+  {
+   "id": "3:energy-all-around",
+   "grade": "3",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Name light, sound, thermal and mechanical energy in everyday scenes (a whistle, a flashlight, a hot pan, a moving bicycle)",
+   "code": "4-PS3-2",
+   "types": [
+    "G3-920"
+   ],
+   "families": [
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 183,
    "prerequisites": []
   },
   {
@@ -17181,7 +18447,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 149,
+   "order": 184,
    "prerequisites": []
   },
   {
@@ -17202,7 +18468,27 @@
     235
    ],
    "verdict": "gap",
-   "order": 150,
+   "order": 185,
+   "prerequisites": []
+  },
+  {
+   "id": "3:safety-equipment",
+   "grade": "3",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Choose the safety equipment for each job (goggles, gloves, an apron, a first aid kit, a fire extinguisher used by an adult) and tell safe from unsafe actions",
+   "code": "TEKS SCI.3.1.C",
+   "types": [
+    "G3-913"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 186,
    "prerequisites": []
   },
   {
@@ -17224,7 +18510,67 @@
     314
    ],
    "verdict": "gap",
-   "order": 151,
+   "order": 187,
+   "prerequisites": []
+  },
+  {
+   "id": "3:models-sun-earth-moon",
+   "grade": "3",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Tell what orbits what and how long it takes (Earth around the Sun in about a year, the Moon around Earth in about a month, one spin in a day) and the strengths and limits of an orbit model",
+   "code": "TEKS SCI.3.2.A / SCI.3.9.A",
+   "types": [
+    "G3-916"
+   ],
+   "families": [
+    "earth-and-space"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 188,
+   "prerequisites": []
+  },
+  {
+   "id": "3:slow-fast-earth-changes",
+   "grade": "3",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Sort slow changes to Earth (weathering by rain, wind, ice and roots; soil forming) from fast ones (volcanoes, earthquakes, landslides) and tell how soil forms",
+   "code": "2-ESS1-1 / 4-ESS2-1",
+   "types": [
+    "G3-922"
+   ],
+   "families": [
+    "earth-and-space"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 189,
+   "prerequisites": []
+  },
+  {
+   "id": "3:use-save-resources",
+   "grade": "3",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Tell how people use natural resources (sand for glass, cotton for T-shirts, rock for roads) and why and how to conserve them: reduce, reuse, recycle",
+   "code": "5-ESS3-1",
+   "types": [
+    "G3-923"
+   ],
+   "families": [
+    "recycling"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 190,
    "prerequisites": []
   },
   {
@@ -17244,7 +18590,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 152,
+   "order": 191,
    "prerequisites": []
   },
   {
@@ -17261,7 +18607,27 @@
    "verdict": "gap",
    "extra": true,
    "led": true,
-   "order": 153,
+   "order": 192,
+   "prerequisites": []
+  },
+  {
+   "id": "3:where-scientists-learn",
+   "grade": "3",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Choose where to learn about a science question (a library, a museum, a trusted website, a science group, a mentor) and match STEM careers to their work",
+   "code": "TEKS SCI.3.4.B",
+   "types": [
+    "G3-918"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 193,
    "prerequisites": []
   },
   {

@@ -121,6 +121,16 @@
    ],
    "by": "review"
   },
+  "K:compare-numbers-to-20": {
+   "rows": [
+    {
+     "id": "K.CC.C.7",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
   "K:count-how-many": {
    "rows": [
     {
@@ -263,6 +273,26 @@
    ],
    "by": "code"
   },
+  "K:make-a-picture-graph": {
+   "rows": [
+    {
+     "id": "K.MD.B.3",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
+  "K:income-or-gift": {
+   "rows": [
+    {
+     "id": "D2.Eco.6.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
   "K:count-sides": {
    "rows": [
     {
@@ -272,6 +302,16 @@
     }
    ],
    "by": "code"
+  },
+  "K:faces-of-solids": {
+   "rows": [
+    {
+     "id": "K.G.B.4",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
   },
   "K:count-forward-missing": {
    "rows": [
@@ -477,6 +517,16 @@
    ],
    "by": "review"
   },
+  "K:explain-how-i-solved": {
+   "rows": [
+    {
+     "id": "K.OA.A.2",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
   "K:count-on": {
    "rows": [
     {
@@ -592,6 +642,16 @@
    ],
    "by": "code"
   },
+  "1:quick-looks": {
+   "rows": [
+    {
+     "id": "1.OA.C.6",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "1:subtract-cross-out": {
    "rows": [
     {
@@ -677,6 +737,16 @@
    ],
    "by": "code"
   },
+  "1:shapes-on-dot-paper": {
+   "rows": [
+    {
+     "id": "1.G.A.1",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "1:ordinal-numbers": {
    "none": "Ordinal numbers and ordinal words are not in the Common Core State Standards for Mathematics at any grade.",
    "by": "review"
@@ -717,6 +787,16 @@
      "id": "K.OA.A.2",
      "rel": "teaches",
      "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
+  "1:stories-for-number-sentences": {
+   "rows": [
+    {
+     "id": "1.OA.A.1",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "review"
@@ -914,6 +994,16 @@
    ],
    "by": "review"
   },
+  "1:fact-strategies-to-20": {
+   "rows": [
+    {
+     "id": "1.OA.C.6",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "1:number-walls": {
    "rows": [
     {
@@ -1019,6 +1109,16 @@
    ],
    "by": "review"
   },
+  "1:count-on-back-to-120": {
+   "rows": [
+    {
+     "id": "1.NBT.A.1",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "1:one-ten-more-less": {
    "rows": [
     {
@@ -1083,6 +1183,16 @@
     }
    ],
    "by": "code"
+  },
+  "1:spend-save-give": {
+   "rows": [
+    {
+     "id": "D2.Eco.2.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
   },
   "1:open-number-line": {
    "rows": [
@@ -1209,6 +1319,26 @@
    ],
    "by": "code"
   },
+  "2:shapes-from-clues": {
+   "rows": [
+    {
+     "id": "2.G.A.1",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:compose-decompose-shapes": {
+   "rows": [
+    {
+     "id": "1.G.A.2",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "2:add-sub-within-100-practice": {
    "rows": [
     {
@@ -1229,6 +1359,16 @@
    ],
    "by": "code"
   },
+  "2:missing-number-anywhere": {
+   "rows": [
+    {
+     "id": "2.OA.A.1",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "2:measure-with-ruler": {
    "rows": [
     {
@@ -1238,6 +1378,16 @@
     }
    ],
    "by": "code"
+  },
+  "2:inches-feet-centimeters": {
+   "rows": [
+    {
+     "id": "2.MD.A.2",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
   },
   "2:compare-lengths": {
    "rows": [
@@ -1328,6 +1478,21 @@
     }
    ],
    "by": "code"
+  },
+  "2:greater-less-open-number-line": {
+   "rows": [
+    {
+     "id": "2.NBT.A.4",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "2.MD.B.6",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
   },
   "2:hundred-more-less": {
    "rows": [
@@ -1438,6 +1603,21 @@
    ],
    "by": "review"
   },
+  "2:story-problems-within-1000": {
+   "rows": [
+    {
+     "id": "2.NBT.B.7",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "2.OA.A.1",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "2:explain-strategies": {
    "rows": [
     {
@@ -1457,6 +1637,31 @@
     }
    ],
    "by": "code"
+  },
+  "2:saving-deposits-withdrawals": {
+   "rows": [
+    {
+     "id": "D2.Eco.10.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    },
+    {
+     "id": "D2.Eco.9.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:spend-save-borrow": {
+   "rows": [
+    {
+     "id": "D2.Eco.2.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
   },
   "2:bar-graphs": {
    "rows": [
@@ -1593,6 +1798,16 @@
    ],
    "by": "code"
   },
+  "2:what-the-graph-tells": {
+   "rows": [
+    {
+     "id": "2.MD.D.10",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "2:chance-certain-possible": {
    "none": "the point names no standard of these documents (\"READINESS:chance\")",
    "by": "code"
@@ -1618,6 +1833,16 @@
      "id": "1.G.A.3",
      "rel": "teaches",
      "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
+  "2:more-parts-smaller-parts": {
+   "rows": [
+    {
+     "id": "2.G.A.3",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "review"
@@ -1680,6 +1905,16 @@
     }
    ],
    "by": "code"
+  },
+  "3:place-value-to-100000": {
+   "rows": [
+    {
+     "id": "4.NBT.A.2",
+     "rel": "teaches",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
   },
   "3:historical-numerals": {
    "none": "the point names no standard of these documents (\"READINESS:historical-numerals\")",
@@ -1815,6 +2050,16 @@
    ],
    "by": "code"
   },
+  "3:times-as-many": {
+   "rows": [
+    {
+     "id": "4.OA.A.1",
+     "rel": "teaches",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
+  },
   "3:times-tables": {
    "rows": [
     {
@@ -1948,6 +2193,41 @@
     }
    ],
    "by": "code"
+  },
+  "3:work-income-credit": {
+   "rows": [
+    {
+     "id": "D2.Eco.6.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    },
+    {
+     "id": "D2.Eco.10.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:scarcity-price-spending": {
+   "rows": [
+    {
+     "id": "D2.Eco.1.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:savings-plans-decisions": {
+   "rows": [
+    {
+     "id": "D2.Eco.1.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
   },
   "3:two-step-word-problems": {
    "rows": [
@@ -2128,6 +2408,16 @@
    ],
    "by": "code"
   },
+  "3:faces-edges-vertices": {
+   "rows": [
+    {
+     "id": "2.G.A.1",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "3:symmetry": {
    "rows": [
     {
@@ -2161,6 +2451,16 @@
     }
    ],
    "by": "code"
+  },
+  "3:fractions-sums-of-unit-fractions": {
+   "rows": [
+    {
+     "id": "3.NF.A.1",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
   },
   "3:whole-from-unit": {
    "rows": [
@@ -6069,6 +6369,10 @@
    ],
    "by": "review"
   },
+  "K:safe-scientists": {
+   "none": "NGSS sets no performance expectation for classroom safety; safe practice is part of every investigation of its science practices.",
+   "by": "review"
+  },
   "K:human-body": {
    "rows": [
     {
@@ -6293,6 +6597,10 @@
    ],
    "by": "code"
   },
+  "K:what-a-model-shows": {
+   "none": "NGSS names \"distinguish between a model and the actual object it represents\" as a K-2 practice, not as a performance expectation.",
+   "by": "review"
+  },
   "K:animals-change-land": {
    "rows": [
     {
@@ -6342,6 +6650,14 @@
      "grade": "2"
     }
    ],
+   "by": "review"
+  },
+  "K:observe-rocks": {
+   "none": "NGSS sets no Kindergarten performance expectation about rocks; describing materials by observable properties is 2-PS1-1, two grades up.",
+   "by": "review"
+  },
+  "K:inventions-and-scientists": {
+   "none": "NGSS treats science as a human endeavor in its connections, with no performance expectation about named scientists or inventions.",
    "by": "review"
   },
   "K:body-needs": {
@@ -6409,6 +6725,16 @@
     }
    ],
    "by": "code"
+  },
+  "K:good-science-listeners": {
+   "rows": [
+    {
+     "id": "SL.K.1.a",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
   },
   "K:autumn-finds-sort": {
    "none": "the point names no standard of these documents (\"READINESS:autumn-finds-sort\")",
@@ -6549,6 +6875,10 @@
    ],
    "by": "review"
   },
+  "1:safe-sound-tests": {
+   "none": "NGSS sets no performance expectation for classroom safety; safe practice is part of every investigation of its science practices.",
+   "by": "review"
+  },
   "1:body-parts": {
    "rows": [
     {
@@ -6660,6 +6990,20 @@
    ],
    "by": "code"
   },
+  "1:terrarium-living-nonliving": {
+   "rows": [
+    {
+     "id": "K-ESS3-1",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
+  "1:food-chains": {
+   "none": "NGSS sets food chains and food webs in grade 5 (5-LS2-1).",
+   "by": "review"
+  },
   "1:animal-classes-coverings": {
    "rows": [
     {
@@ -6720,6 +7064,20 @@
    ],
    "by": "code"
   },
+  "1:predict-test-pushes-pulls": {
+   "rows": [
+    {
+     "id": "K-PS2-1",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
+  "1:heat-in-everyday-life": {
+   "none": "NGSS K-2 names the Sun warming Earth (K-PS3-1) but no standard on heat in everyday life; energy forms are grade 4 (4-PS3-2).",
+   "by": "review"
+  },
   "1:see-with-light": {
    "rows": [
     {
@@ -6770,6 +7128,10 @@
    ],
    "by": "code"
   },
+  "1:light-inventions": {
+   "none": "NGSS 1-PS4-4 asks children to build a light or sound signal; telling how light inventions help people has no performance expectation.",
+   "by": "review"
+  },
   "1:pet-care": {
    "none": "the point names no standard of these documents (\"READINESS:pet-care\")",
    "by": "code"
@@ -6816,6 +7178,16 @@
    ],
    "by": "code"
   },
+  "1:evidence-about-materials": {
+   "rows": [
+    {
+     "id": "SL.1.1",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "1:materials-recycling": {
    "rows": [
     {
@@ -6831,6 +7203,20 @@
    ],
    "by": "code"
   },
+  "1:soil-detectives": {
+   "none": "NGSS has no K-2 standard on soil; describing materials by observable properties is 2-PS1-1, a grade up.",
+   "by": "review"
+  },
+  "1:rocks-soil-water-uses": {
+   "rows": [
+    {
+     "id": "K-ESS3-3",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
   "1:sun-earth-moon": {
    "rows": [
     {
@@ -6840,6 +7226,14 @@
     }
    ],
    "by": "code"
+  },
+  "1:models-of-the-sky": {
+   "none": "NGSS names \"distinguish between a model and the actual object it represents\" as a K-2 practice, not as a performance expectation.",
+   "by": "review"
+  },
+  "1:scientists-sky-and-life": {
+   "none": "NGSS treats science as a human endeavor in its connections, with no performance expectation about named scientists or inventions.",
+   "by": "review"
   },
   "1:shadow-through-day": {
    "rows": [
@@ -6900,6 +7294,16 @@
     }
    ],
    "by": "code"
+  },
+  "2:models-of-land-water": {
+   "rows": [
+    {
+     "id": "2-ESS2-2",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
   },
   "2:plant-parts": {
    "rows": [
@@ -6980,6 +7384,10 @@
    ],
    "by": "review"
   },
+  "2:body-parts-food-water-air": {
+   "none": "NGSS ties external parts to survival in 1-LS1-1 as a design task and in 4-LS1-1 (grade 4); none fits this page.",
+   "by": "review"
+  },
   "2:schoolyard-survey": {
    "rows": [
     {
@@ -7010,6 +7418,10 @@
    ],
    "by": "code"
   },
+  "2:scientists-who-help": {
+   "none": "NGSS treats science as a human endeavor in its connections, with no performance expectation about named scientists or inventions.",
+   "by": "review"
+  },
   "2:describe-materials": {
    "rows": [
     {
@@ -7030,6 +7442,16 @@
    ],
    "by": "code"
   },
+  "2:materials-solve-problems": {
+   "rows": [
+    {
+     "id": "2-PS1-2",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "2:take-apart-build": {
    "rows": [
     {
@@ -7039,6 +7461,10 @@
     }
    ],
    "by": "code"
+  },
+  "2:natural-or-human-made": {
+   "none": "NGSS K-2 names no standard on natural and human-made resources.",
+   "by": "review"
   },
   "2:ice-melt-fastest": {
    "rows": [
@@ -7079,6 +7505,30 @@
     }
    ],
    "by": "code"
+  },
+  "2:claims-evidence-heating-cooling": {
+   "rows": [
+    {
+     "id": "2-PS1-4",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:pushes-change-shape-motion": {
+   "rows": [
+    {
+     "id": "K-PS2-1",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
+  "2:quiet-loud-sounds": {
+   "none": "NGSS sound is 1-PS4-1 (vibrations); no standard covers how levels of sound are used.",
+   "by": "review"
   },
   "2:air-takes-space": {
    "none": "the point names no standard of these documents (\"READINESS:air-takes-space\")",
@@ -7167,6 +7617,10 @@
    ],
    "by": "review"
   },
+  "2:safe-material-tests": {
+   "none": "NGSS sets no performance expectation for classroom safety; safe practice is part of every investigation of its science practices.",
+   "by": "review"
+  },
   "2:avoid-waste": {
    "none": "the point names no standard of these documents (\"READINESS:avoid-waste\")",
    "by": "code"
@@ -7180,6 +7634,10 @@
     }
    ],
    "by": "code"
+  },
+  "2:sun-moon-telescopes": {
+   "none": "NGSS sets the Sun as a star in grade 5 (5-ESS1-1); no K-2 standard on the telescope.",
+   "by": "review"
   },
   "2:day-and-night": {
    "rows": [
@@ -7288,6 +7746,16 @@
     }
    ],
    "by": "code"
+  },
+  "3:weather-in-texas-cities": {
+   "rows": [
+    {
+     "id": "3-ESS2-1",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
   },
   "3:seasons-weather": {
    "rows": [
@@ -7433,6 +7901,25 @@
    ],
    "by": "code"
   },
+  "3:migration-hibernation-dormancy": {
+   "none": "NGSS names no standard on migration, hibernation or dormancy; 3-LS4-3 is about which organisms survive in a habitat.",
+   "by": "review"
+  },
+  "3:energy-in-food-chains": {
+   "rows": [
+    {
+     "id": "5-PS3-1",
+     "rel": "teaches",
+     "grade": "5"
+    },
+    {
+     "id": "5-LS2-1",
+     "rel": "teaches",
+     "grade": "5"
+    }
+   ],
+   "by": "review"
+  },
   "3:forest-food-web": {
    "none": "the point names no standard of these documents (\"READINESS:forest-food-web\")",
    "by": "code"
@@ -7446,6 +7933,16 @@
     }
    ],
    "by": "code"
+  },
+  "3:plan-push-pull-test": {
+   "rows": [
+    {
+     "id": "3-PS2-1",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
   },
   "3:predict-the-swing": {
    "rows": [
@@ -7466,6 +7963,16 @@
     }
    ],
    "by": "code"
+  },
+  "3:ramps-speed-energy": {
+   "rows": [
+    {
+     "id": "4-PS3-1",
+     "rel": "teaches",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
   },
   "3:static-electricity": {
    "rows": [
@@ -7517,6 +8024,10 @@
    ],
    "by": "code"
   },
+  "3:discoveries-changed-world": {
+   "none": "NGSS treats science as a human endeavor in its connections, with no performance expectation about named scientists or inventions.",
+   "by": "review"
+  },
   "3:save-water": {
    "none": "the point names no standard of these documents (\"READINESS:save-water\")",
    "by": "code"
@@ -7532,6 +8043,41 @@
   "3:changes-of-state": {
    "none": "the point names no standard of these documents (\"READINESS:changes-of-state\")",
    "by": "code"
+  },
+  "3:states-of-matter-changes": {
+   "rows": [
+    {
+     "id": "2-PS1-1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "2-PS1-4",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
+  "3:combine-materials": {
+   "rows": [
+    {
+     "id": "2-PS1-2",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
+  "3:energy-all-around": {
+   "rows": [
+    {
+     "id": "4-PS3-2",
+     "rel": "teaches",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
   },
   "3:magnet-poles": {
    "none": "the point names no standard of these documents (\"READINESS:magnet-poles\")",
@@ -7552,8 +8098,41 @@
    ],
    "by": "review"
   },
+  "3:safety-equipment": {
+   "none": "NGSS sets no performance expectation for classroom safety; safe practice is part of every investigation of its science practices.",
+   "by": "review"
+  },
   "3:planets": {
    "none": "No K-5 NGSS performance expectation asks for the order or kinds of planets; the solar system is a middle-school topic, and grade 5 Earth-and-space standards are about star brightness and shadow/day-night patterns.",
+   "by": "review"
+  },
+  "3:models-sun-earth-moon": {
+   "none": "NGSS sets the Earth-Sun-Moon orbit model in middle school (MS-ESS1-1).",
+   "by": "review"
+  },
+  "3:slow-fast-earth-changes": {
+   "rows": [
+    {
+     "id": "2-ESS1-1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "4-ESS2-1",
+     "rel": "teaches",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
+  },
+  "3:use-save-resources": {
+   "rows": [
+    {
+     "id": "5-ESS3-1",
+     "rel": "teaches",
+     "grade": "5"
+    }
+   ],
    "by": "review"
   },
   "3:fossils": {
@@ -7575,6 +8154,10 @@
     }
    ],
    "by": "code"
+  },
+  "3:where-scientists-learn": {
+   "none": "NGSS treats science as a human endeavor in its connections, with no performance expectation about named scientists or inventions.",
+   "by": "review"
   },
   "K:birds-eye-view": {
    "rows": [

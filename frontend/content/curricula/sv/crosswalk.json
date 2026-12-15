@@ -117,6 +117,10 @@
    ],
    "by": "authored"
   },
+  "K:compare-numbers-to-20": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:count-how-many": {
    "rows": [
     {
@@ -241,6 +245,14 @@
    ],
    "by": "authored"
   },
+  "K:make-a-picture-graph": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:income-or-gift": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:count-sides": {
    "rows": [
     {
@@ -254,6 +266,10 @@
      "grade": "1-3"
     }
    ],
+   "by": "authored"
+  },
+  "K:faces-of-solids": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:count-forward-missing": {
@@ -456,6 +472,10 @@
    ],
    "by": "authored"
   },
+  "K:explain-how-i-solved": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:count-on": {
    "rows": [
     {
@@ -586,6 +606,10 @@
    ],
    "by": "authored"
   },
+  "1:quick-looks": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:subtract-cross-out": {
    "rows": [
     {
@@ -651,6 +675,10 @@
    ],
    "by": "authored"
   },
+  "1:shapes-on-dot-paper": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:ordinal-numbers": {
    "rows": [
     {
@@ -694,6 +722,10 @@
      "grade": "1-3"
     }
    ],
+   "by": "authored"
+  },
+  "1:stories-for-number-sentences": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "1:picture-graphs-sort-count": {
@@ -891,6 +923,10 @@
    ],
    "by": "authored"
   },
+  "1:fact-strategies-to-20": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:number-walls": {
    "rows": [
     {
@@ -986,6 +1022,10 @@
    ],
    "by": "authored"
   },
+  "1:count-on-back-to-120": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:one-ten-more-less": {
    "rows": [
     {
@@ -1049,6 +1089,10 @@
      "grade": "1-3"
     }
    ],
+   "by": "authored"
+  },
+  "1:spend-save-give": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "1:open-number-line": {
@@ -1146,6 +1190,14 @@
    ],
    "by": "authored"
   },
+  "2:shapes-from-clues": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:compose-decompose-shapes": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:add-sub-within-100-practice": {
    "rows": [
     {
@@ -1171,6 +1223,10 @@
    ],
    "by": "authored"
   },
+  "2:missing-number-anywhere": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:measure-with-ruler": {
    "rows": [
     {
@@ -1184,6 +1240,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "2:inches-feet-centimeters": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:compare-lengths": {
@@ -1269,6 +1329,10 @@
      "grade": "1-3"
     }
    ],
+   "by": "authored"
+  },
+  "2:greater-less-open-number-line": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:hundred-more-less": {
@@ -1386,6 +1450,10 @@
    ],
    "by": "authored"
   },
+  "2:story-problems-within-1000": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:explain-strategies": {
    "rows": [
     {
@@ -1414,6 +1482,14 @@
      "grade": "1-3"
     }
    ],
+   "by": "authored"
+  },
+  "2:saving-deposits-withdrawals": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:spend-save-borrow": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:bar-graphs": {
@@ -1531,6 +1607,10 @@
    ],
    "by": "authored"
   },
+  "2:what-the-graph-tells": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:chance-certain-possible": {
    "rows": [
     {
@@ -1569,6 +1649,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "2:more-parts-smaller-parts": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:fraction-of-a-set": {
@@ -1634,6 +1718,10 @@
      "grade": "1-3"
     }
    ],
+   "by": "authored"
+  },
+  "3:place-value-to-100000": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:historical-numerals": {
@@ -1800,6 +1888,10 @@
    ],
    "by": "authored"
   },
+  "3:times-as-many": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:times-tables": {
    "rows": [
     {
@@ -1918,6 +2010,18 @@
      "grade": "1-3"
     }
    ],
+   "by": "authored"
+  },
+  "3:work-income-credit": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:scarcity-price-spending": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:savings-plans-decisions": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:two-step-word-problems": {
@@ -2138,6 +2242,10 @@
    ],
    "by": "authored"
   },
+  "3:faces-edges-vertices": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:symmetry": {
    "rows": [
     {
@@ -2180,6 +2288,10 @@
      "grade": "1-3"
     }
    ],
+   "by": "authored"
+  },
+  "3:fractions-sums-of-unit-fractions": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:whole-from-unit": {
@@ -5282,6 +5394,10 @@
    ],
    "by": "authored"
   },
+  "K:safe-scientists": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:human-body": {
    "rows": [
     {
@@ -5415,6 +5531,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:what-a-model-shows": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:animals-change-land": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5464,6 +5584,14 @@
    ],
    "by": "authored"
   },
+  "K:observe-rocks": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:inventions-and-scientists": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:body-needs": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5485,6 +5613,10 @@
    "by": "authored"
   },
   "K:compare-ramps": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:good-science-listeners": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -5617,6 +5749,10 @@
    ],
    "by": "authored"
   },
+  "1:safe-sound-tests": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:body-parts": {
    "rows": [
     {
@@ -5716,6 +5852,14 @@
    ],
    "by": "authored"
   },
+  "1:terrarium-living-nonliving": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:food-chains": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:animal-classes-coverings": {
    "rows": [
     {
@@ -5753,6 +5897,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:predict-test-pushes-pulls": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:heat-in-everyday-life": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:see-with-light": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5770,6 +5922,10 @@
    "by": "authored"
   },
   "1:light-messages": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:light-inventions": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -5807,6 +5963,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:evidence-about-materials": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:materials-recycling": {
    "rows": [
     {
@@ -5822,6 +5982,14 @@
    ],
    "by": "authored"
   },
+  "1:soil-detectives": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:rocks-soil-water-uses": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:sun-earth-moon": {
    "rows": [
     {
@@ -5830,6 +5998,14 @@
      "grade": "1-3"
     }
    ],
+   "by": "authored"
+  },
+  "1:models-of-the-sky": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:scientists-sky-and-life": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "1:shadow-through-day": {
@@ -5853,6 +6029,10 @@
    "by": "authored"
   },
   "2:landform-model": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:models-of-land-water": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -5907,6 +6087,10 @@
    ],
    "by": "authored"
   },
+  "2:body-parts-food-water-air": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:schoolyard-survey": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5919,6 +6103,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:scientists-who-help": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:describe-materials": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5927,7 +6115,15 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:materials-solve-problems": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:take-apart-build": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:natural-or-human-made": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -5944,6 +6140,18 @@
    "by": "authored"
   },
   "2:change-back-claim": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:claims-evidence-heating-cooling": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:pushes-change-shape-motion": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:quiet-loud-sounds": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6084,6 +6292,10 @@
    ],
    "by": "authored"
   },
+  "2:safe-material-tests": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:avoid-waste": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6096,6 +6308,10 @@
      "grade": "1-3"
     }
    ],
+   "by": "authored"
+  },
+  "2:sun-moon-telescopes": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:day-and-night": {
@@ -6151,6 +6367,10 @@
    "by": "authored"
   },
   "3:weather-data": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:weather-in-texas-cities": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6226,6 +6446,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:migration-hibernation-dormancy": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:energy-in-food-chains": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:forest-food-web": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6234,11 +6462,19 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:plan-push-pull-test": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:predict-the-swing": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:friction": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:ramps-speed-energy": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6262,6 +6498,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:discoveries-changed-world": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:save-water": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6275,6 +6515,18 @@
    "by": "authored"
   },
   "3:changes-of-state": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:states-of-matter-changes": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:combine-materials": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:energy-all-around": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6297,6 +6549,10 @@
    ],
    "by": "authored"
   },
+  "3:safety-equipment": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:planets": {
    "rows": [
     {
@@ -6307,11 +6563,27 @@
    ],
    "by": "authored"
   },
+  "3:models-sun-earth-moon": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:slow-fast-earth-changes": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:use-save-resources": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:fossils": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:variation-in-a-group": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:where-scientists-learn": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },

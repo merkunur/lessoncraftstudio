@@ -1682,10 +1682,14 @@
     {
      "id": "2.1.B",
      "rel": "teaches"
+    },
+    {
+     "id": "3.4.C",
+     "rel": "teaches"
     }
    ],
-   "why": "Adding prices, finding how much more and making change are one-step and multi-step addition and subtraction problems (2.4.C); Texas names money problems as such in 4.8.C. The skill line does not say coins are counted or how prices are written, so 2.5.A and 2.5.B are not claimed. [pages-review en.review.json, 2.4.C prepares] The lessons teach adding and subtracting with blocks and in columns, not word problems; the Common Core page lists Grade 2 word problems (2.OA.A.1) as not covered. (2.1.A) Story problems, shopping with a budget and pricing a lemonade stand apply mathematics to everyday life and work. (2.1.B) The child reads what is given, plans the steps, solves, and checks whether there is enough money and how much is left.",
-   "review": "c2-tx-2026-12-15",
+   "why": "Adding prices, finding how much more and making change are one-step and multi-step addition and subtraction problems (2.4.C); Texas names money problems as such in 4.8.C. The skill line does not say coins are counted or how prices are written, so 2.5.A and 2.5.B are not claimed. [pages-review en.review.json, 2.4.C prepares] The lessons teach adding and subtracting with blocks and in columns, not word problems; the Common Core page lists Grade 2 word problems (2.OA.A.1) as not covered. (2.1.A) Story problems, shopping with a budget and pricing a lemonade stand apply mathematics to everyday life and work. (2.1.B) The child reads what is given, plans the steps, solves, and checks whether there is enough money and how much is left. (3.4.C) G3-474 counts collections of coins and bills to find their value: determine the value of a collection of coins and bills.",
+   "review": "curr-en TX3 2026-12-15",
    "was": {
     "rows": [
      {
@@ -2343,10 +2347,14 @@
     {
      "id": "3.1.D",
      "rel": "teaches"
+    },
+    {
+     "id": "3.6.D",
+     "rel": "teaches"
     }
    ],
-   "why": "3.6.C: determine the area of rectangles using multiplication related to the number of rows times the number of unit squares in each row. It goes beyond covering and counting square units (2.9.F), where Texas starts area in grade 2. (3.1.D) Fractions on a number line, scaled graphs and area models represent ideas in several ways.",
-   "review": "c2-tx-2026-12-15"
+   "why": "3.6.C: determine the area of rectangles using multiplication related to the number of rows times the number of unit squares in each row. It goes beyond covering and counting square units (2.9.F), where Texas starts area in grade 2. (3.1.D) Fractions on a number line, scaled graphs and area models represent ideas in several ways. (3.6.D) G3-489 splits an L-shape into two rectangles and adds their areas: decompose composite figures formed by rectangles into non-overlapping rectangles to determine the area.",
+   "review": "curr-en TX3 2026-12-15"
   },
   "3:same-area": {
    "rows": [
@@ -15095,6 +15103,778 @@
    ],
    "why": "Circling the community in a table of Houston and Alpine or Austin and Juneau, checking why the ways differ and comparing our community compares how communities meet their needs (TEKS SS.3.2.B; C3 D2.Geo.4.3-5, how people adapt to their environments).",
    "review": "curr-en TX2 2026-12-15"
+  },
+  "K:compare-numbers-to-20": {
+   "rows": [
+    {
+     "id": "K.2.H",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the greater or the less number of each pair and completing \"12 is ____ 12\" with greater than, less than or equal to uses comparative language to describe two numbers up to 20 presented as written numerals (TEKS K.2.H; CCSS K.CC.C.7).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "K:explain-how-i-solved": {
+   "rows": [
+    {
+     "id": "K.3.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Showing each story on a ten-frame, writing the number sentence and circling \"I counted on\" or \"I took away\" explains the strategies used to solve problems within 10 in words, models and number sentences (TEKS K.3.C; CCSS K.OA.A.2).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "K:faces-of-solids": {
+   "rows": [
+    {
+     "id": "K.6.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the flat shape a book, a drum, a package or a jar stamps in paint identifies two-dimensional components of three-dimensional objects (TEKS K.6.C; CCSS K.G.B.4, the parts of two- and three-dimensional shapes).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "K:make-a-picture-graph": {
+   "rows": [
+    {
+     "id": "K.8.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Drawing one dot in a box of the graph for each fruit, then circling the kind with the most and the fewest uses data to create real-object and picture graphs (TEKS K.8.B; CCSS K.MD.B.3, classify objects and count each category).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "K:income-or-gift": {
+   "rows": [
+    {
+     "id": "K.9.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling \"income\" for money paid for washing the car or watering plants and \"gift\" for birthday money differentiates between money received as income and money received as gifts (TEKS K.9.B; C3 D2.Eco.6.K-2, how people earn income).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "K:safe-scientists": {
+   "rows": [
+    {
+     "id": "SCI.K.1.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the happy face for wearing goggles and washing hands and the sad face for putting a rock in the mouth or touching the hot plate identifies, describes and demonstrates safe practices during classroom and field investigations (TEKS SCI.K.1.C).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "K:what-a-model-shows": {
+   "rows": [
+    {
+     "id": "SCI.K.2.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing what is good about a globe, what a toy dinosaur shows and what a paper sun cannot do identifies basic advantages and limitations of models such as size, properties and materials (TEKS SCI.K.2.A).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "K:good-science-listeners": {
+   "rows": [
+    {
+     "id": "SCI.K.3.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling good and not-good listening and choosing what a friend noticed (the rock sank) listens actively and respectfully to the ideas of others in a science talk (TEKS SCI.K.3.C; CCSS SL.K.1.a, agreed-upon rules for discussions).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "K:inventions-and-scientists": {
+   "rows": [
+    {
+     "id": "SCI.K.4.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.K.4.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the invention that helps people talk far apart or keeps food cold and the scientist for each sentence identifies how science and innovations help others and the work of scientists (TEKS SCI.K.4.A and SCI.K.4.B).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "K:observe-rocks": {
+   "rows": [
+    {
+     "id": "SCI.K.10.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the rock that is black, big, rough or round and pointy, one clue or two at a time, observes and describes the physical properties of natural sources of water and rocks (TEKS SCI.K.10.A).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "1:fact-strategies-to-20": {
+   "rows": [
+    {
+     "id": "1.3.E",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Solving 8 + 6 from a ten-frame that makes a ten or 6 + 7 from two rows that show a double, naming the strategy and drawing one's own way explains strategies used to solve addition and subtraction problems up to 20 (TEKS 1.3.E; CCSS 1.OA.C.6).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "1:stories-for-number-sentences": {
+   "rows": [
+    {
+     "id": "1.3.F",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking the story that fits 18 - 5 = □ and writing stories for 20 - 3 = □ and 14 - □ = 9 generates and solves problem situations when given a number sentence (TEKS 1.3.F; CCSS 1.OA.A.1).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "1:shapes-on-dot-paper": {
+   "rows": [
+    {
+     "id": "1.6.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the shape with 6 sides and 6 vertices and drawing a rectangle that is not a square, a rhombus and a circle around a dot creates two-dimensional figures, including squares as special rectangles and rhombuses (TEKS 1.6.C; CCSS 1.G.A.1, build and draw shapes with defining attributes).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "1:spend-save-give": {
+   "rows": [
+    {
+     "id": "1.9.D",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling spend, save or give for each card and choosing a way to help the animal shelter or a family after a flood considers charitable giving (TEKS 1.9.D; C3 D2.Eco.2.K-2, the benefits and costs of personal decisions).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "1:quick-looks": {
+   "rows": [
+    {
+     "id": "1.2.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Writing how many after a quick look and circling \"5 and 3\" or \"10 and 8\", then how many more make 10 or 20, recognizes instantly the quantity of structured arrangements (TEKS 1.2.A; CCSS 1.OA.C.6, decomposing a number leading to a ten).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "1:count-on-back-to-120": {
+   "rows": [
+    {
+     "id": "1.5.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Filling the missing numbers of strips that count on or back across a new ten and across 100 up to 120 recites numbers forward and backward from any given number between 1 and 120 (TEKS 1.5.A; CCSS 1.NBT.A.1).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "1:safe-sound-tests": {
+   "rows": [
+    {
+     "id": "SCI.1.1.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling safe or not safe for stretching rubber bands, tapping a drum or carrying jars and numbering the steps of a safe rubber-band guitar test identifies, describes and demonstrates safe practices during investigations (TEKS SCI.1.1.C).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "1:models-of-the-sky": {
+   "rows": [
+    {
+     "id": "SCI.1.2.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing why a globe helps, what the flashlight stands for and what a paper Moon cannot show identifies basic advantages and limitations of models (TEKS SCI.1.2.A).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "1:evidence-about-materials": {
+   "rows": [
+    {
+     "id": "SCI.1.3.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking the evidence in what each friend says about a raft test and the respectful answer listens actively and asks questions to understand data, explanations and evidence (TEKS SCI.1.3.C; CCSS SL.1.1, collaborative conversations).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "1:light-inventions": {
+   "rows": [
+    {
+     "id": "SCI.1.4.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking how a lighthouse, a reflector, a traffic light and a flashlight help people and writing about one explains how science or an innovation can help others (TEKS SCI.1.4.A).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "1:scientists-sky-and-life": {
+   "rows": [
+    {
+     "id": "SCI.1.4.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing the scientist for each sentence and writing a question for the one the child would like to meet identifies scientists and engineers such as Katherine Johnson, Sally Ride and Ernest Just and their work (TEKS SCI.1.4.B).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "1:predict-test-pushes-pulls": {
+   "rows": [
+    {
+     "id": "SCI.1.7.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking what a kick, a pull on the wagon or a push from the side will do, numbering the steps of a push test and writing what happened plans and conducts a test to predict how pushes and pulls change an object's motion (TEKS SCI.1.7.B; NGSS K-PS2-1, taught in Kindergarten).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "1:heat-in-everyday-life": {
+   "rows": [
+    {
+     "id": "SCI.1.8.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling uses heat or does not use heat and choosing how a dryer or a heater helps identifies and discusses how thermal energy is important to everyday life (TEKS SCI.1.8.A).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "1:soil-detectives": {
+   "rows": [
+    {
+     "id": "SCI.1.10.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling sand for the biggest grains, clay for the soil that rolls into a snake and topsoil for the dark soil with bits of leaves and roots investigates and documents the particle size, texture and color of soils (TEKS SCI.1.10.A).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "1:rocks-soil-water-uses": {
+   "rows": [
+    {
+     "id": "SCI.1.11.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.1.11.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.1.11.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling what the farmer, the lizard and the tree use and sorting \"pick up trash near the river\" from \"leave the hose running\" identifies how rocks, soil and water are used and ways to conserve and protect water (TEKS SCI.1.11.A, SCI.1.11.B and SCI.1.11.C; NGSS K-ESS3-3, reducing human impact on water).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "1:terrarium-living-nonliving": {
+   "rows": [
+    {
+     "id": "SCI.1.12.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.1.12.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling living or nonliving for a snail, a jar or a worm and choosing how the frog uses the rock records the living and nonliving parts of a habitat and how they depend on each other (TEKS SCI.1.12.A and SCI.1.12.B; NGSS K-ESS3-1, a model of what living things need from the place they live).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "1:food-chains": {
+   "rows": [
+    {
+     "id": "SCI.1.12.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Answering who eats what in seaweed → fish → seal, numbering grass, rabbit and fox from the plant and drawing a chain with arrows gathers evidence of interdependence through food chains (TEKS SCI.1.12.C).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "2:greater-less-open-number-line": {
+   "rows": [
+    {
+     "id": "2.2.C",
+     "rel": "teaches"
+    },
+    {
+     "id": "2.2.E",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Writing a number greater than 1,128 or less than 777, comparing with < or >, and finding the letter for 350 on an open number line generates a greater or lesser number and locates numbers on an open number line (TEKS 2.2.C and 2.2.E; CCSS 2.NBT.A.4 and 2.MD.B.6).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "2:more-parts-smaller-parts": {
+   "rows": [
+    {
+     "id": "2.3.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the strip with the largest shaded part, ordering the parts and choosing which pizza piece is smaller explains that the more fractional parts a whole is partitioned into, the smaller the part (TEKS 2.3.B; CCSS 2.G.A.3).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "2:story-problems-within-1000": {
+   "rows": [
+    {
+     "id": "2.4.C",
+     "rel": "teaches"
+    },
+    {
+     "id": "2.4.D",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Solving how many went to the fair in all, how many pencils the store has after it got more and sold some, and writing a story for 497 + 460 = □ solves one-step and multistep word problems within 1,000 and generates problems (TEKS 2.4.C and 2.4.D; CCSS 2.NBT.B.7 and 2.OA.A.1).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "2:missing-number-anywhere": {
+   "rows": [
+    {
+     "id": "2.7.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing 43 + □ = 71 or 51 - □ = 27 from the bar model of each story and solving it represents and solves addition and subtraction word problems where unknowns may be any one of the terms (TEKS 2.7.C; CCSS 2.OA.A.1, unknowns in all positions).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "2:shapes-from-clues": {
+   "rows": [
+    {
+     "id": "2.8.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the shape with 5 sides and 5 vertices and drawing a shape with 4 equal sides and no square corners on dot paper creates two-dimensional shapes based on given attributes (TEKS 2.8.A; CCSS 2.G.A.1).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "2:compose-decompose-shapes": {
+   "rows": [
+    {
+     "id": "2.8.D",
+     "rel": "teaches"
+    },
+    {
+     "id": "2.8.E",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Naming the hexagon that triangles or trapezoids make, the two trapezoids a line cuts a hexagon into and the solids one can build from cubes composes and decomposes two-dimensional shapes and composes three-dimensional figures (TEKS 2.8.D and 2.8.E; CCSS 1.G.A.2, a grade below).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "2:inches-feet-centimeters": {
+   "rows": [
+    {
+     "id": "2.9.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "2.9.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting inch tiles and centimeter cubes, counting on by 12s or 10s and circling the unit it took more of finds lengths with standard units and describes the inverse relationship between the size of the unit and the number of units (TEKS 2.9.A and 2.9.B; CCSS 2.MD.A.2).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "2:what-the-graph-tells": {
+   "rows": [
+    {
+     "id": "2.10.D",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking that more students chose winter than spring, finding how many more chose lions than monkeys and predicting the next vote draws conclusions and makes predictions from information in a graph (TEKS 2.10.D; CCSS 2.MD.D.10).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "2:saving-deposits-withdrawals": {
+   "rows": [
+    {
+     "id": "2.11.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "2.11.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Filling in $5, $10, $15 for each week, finding the week the $35 truck is reached and circling deposit or withdrawal with the new balance calculates how money saved accumulates and distinguishes between deposits and withdrawals (TEKS 2.11.A and 2.11.C; C3 D2.Eco.10.K-2 and D2.Eco.9.K-2).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "2:spend-save-borrow": {
+   "rows": [
+    {
+     "id": "2.11.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "2.11.D",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling spending or saving for each card and choosing the responsible way to borrow a pencil or money explains that saving is an alternative to spending and distinguishes responsible from irresponsible borrowing (TEKS 2.11.B and 2.11.D; C3 D2.Eco.2.K-2).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "2:safe-material-tests": {
+   "rows": [
+    {
+     "id": "SCI.2.1.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling safe or not safe for tasting materials or carrying scissors and numbering the steps of a safe test identifies, describes and demonstrates safe practices during investigations (TEKS SCI.2.1.C).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "2:materials-solve-problems": {
+   "rows": [
+    {
+     "id": "SCI.2.4.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking how a refrigerator, a life jacket and oven mitts help and matching each problem to the invention that solves it explains how materials and inventions help people (TEKS SCI.2.4.A; NGSS 2-PS1-2, which materials suit a purpose).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "2:natural-or-human-made": {
+   "rows": [
+    {
+     "id": "SCI.2.11.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling natural or human-made for each card and the natural resource a T-shirt or paper is made from distinguishes between natural and manmade resources (TEKS SCI.2.11.A).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "2:models-of-land-water": {
+   "rows": [
+    {
+     "id": "SCI.2.2.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing an advantage of a sand river model, what the blue stands for and the limit of a clay volcano identifies basic advantages and limitations of models (TEKS SCI.2.2.A; NGSS 2-ESS2-2, a model of land and bodies of water).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "2:claims-evidence-heating-cooling": {
+   "rows": [
+    {
+     "id": "SCI.2.3.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking the evidence for \"heat makes butter melt\" and \"cooling turns water into ice\" and the respectful answer listens actively and asks questions to understand evidence (TEKS SCI.2.3.C; NGSS 2-PS1-4, an argument with evidence about heating and cooling).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "2:scientists-who-help": {
+   "rows": [
+    {
+     "id": "SCI.2.4.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing the scientist for each sentence and writing what one would study identifies scientists and inventors and how their work helps us understand the world (TEKS SCI.2.4.B).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "2:body-parts-food-water-air": {
+   "rows": [
+    {
+     "id": "SCI.2.13.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking what a duck's bill, an eagle's talons and a whale's blowhole help the animal get and comparing two animals in writing identifies how the physical characteristics of animals help them meet their basic needs (TEKS SCI.2.13.B).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "2:pushes-change-shape-motion": {
+   "rows": [
+    {
+     "id": "SCI.2.7.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.2.7.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking what a bowling ball does to the pins and squeezing clay, numbering the steps of a push test and writing what a stronger push does explains how objects push on each other and how pushes change shape and motion (TEKS SCI.2.7.A and SCI.2.7.B; NGSS K-PS2-1, taught in Kindergarten).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "2:quiet-loud-sounds": {
+   "rows": [
+    {
+     "id": "SCI.2.8.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling quiet or loud for a whisper or a siren and choosing why a lullaby is soft and a fire alarm is loud explains how different levels of sound are used in everyday life (TEKS SCI.2.8.B).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "2:sun-moon-telescopes": {
+   "rows": [
+    {
+     "id": "SCI.2.9.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.2.9.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing what the Sun gives Earth, why the Moon looks bright and what we see better with a telescope describes the Sun as a star and the Moon as reflecting light, and how tools help us observe (TEKS SCI.2.9.A and SCI.2.9.B).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "3:place-value-to-100000": {
+   "rows": [
+    {
+     "id": "3.2.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "3.2.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "3.2.D",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking the expanded form of 98,914, circling how many thousands make a ten thousand, comparing 75,842 and 75,832 and ordering three numbers composes and decomposes numbers to 100,000 and compares and orders them (TEKS 3.2.A, 3.2.B and 3.2.D; CCSS 4.NBT.A.2, a grade up).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "3:work-income-credit": {
+   "rows": [
+    {
+     "id": "3.9.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "3.9.D",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking that skills and training can lead to jobs that pay more and solving how much of a $43 payback is interest explains the connection between human capital and income and that credit is paid back to the lender, usually with interest (TEKS 3.9.A and 3.9.D; C3 D2.Eco.6.3-5 and D2.Eco.10.3-5).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "3:scarcity-price-spending": {
+   "rows": [
+    {
+     "id": "3.9.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "3.9.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling whether the price goes up after a freeze or down when the bakery made too many muffins, and choosing the cost and the benefit of a spending choice, describes how scarcity affects cost and the costs and benefits of planned and unplanned spending (TEKS 3.9.B and 3.9.C; C3 D2.Eco.1.3-5).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "3:savings-plans-decisions": {
+   "rows": [
+    {
+     "id": "3.9.E",
+     "rel": "teaches"
+    },
+    {
+     "id": "3.9.F",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Solving how many weeks $5 a week takes to reach $35, who reaches $48 first, and circling the kind of each money decision lists reasons to save, explains the benefit of a savings plan and identifies decisions about income, spending, saving, credit and giving (TEKS 3.9.E and 3.9.F; C3 D2.Eco.1.3-5).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "3:times-as-many": {
+   "rows": [
+    {
+     "id": "3.5.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling 4 × 6 for \"4 times as many shells as Leo's 6\", choosing what 3 × 13 means and drawing the bars to find the value describes a multiplication expression as a comparison (TEKS 3.5.C; CCSS 4.OA.A.1, a grade up).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "3:faces-edges-vertices": {
+   "rows": [
+    {
+     "id": "3.6.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Naming each solid, circling whether it has a curved surface, counting the 5 faces, 9 edges and 6 vertices of a triangular prism and finding the solid that fits a clue classifies three-dimensional figures by formal geometric language (TEKS 3.6.A; CCSS 2.G.A.1, faces of solids a grade below).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "3:fractions-sums-of-unit-fractions": {
+   "rows": [
+    {
+     "id": "3.3.D",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking that 5/6 = 1/6 + 1/6 + 1/6 + 1/6 + 1/6, adding 1/8 + 1/8 + 1/8 to 3/8 and writing a shaded part both ways composes and decomposes a fraction a/b as a sum of parts 1/b (TEKS 3.3.D; CCSS 3.NF.A.1).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "3:safety-equipment": {
+   "rows": [
+    {
+     "id": "SCI.3.1.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling goggles for the vinegar and baking soda test, gloves for garden soil and the first aid kit for a scraped knee, and numbering the steps of a safe test demonstrates safe practices and the use of safety equipment (TEKS SCI.3.1.C).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "3:plan-push-pull-test": {
+   "rows": [
+    {
+     "id": "SCI.3.7.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.3.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking what a kick changes, what stays the same in a fair push test and which classmate gives evidence plans a test of how a push or pull changes position and motion and listens actively to evidence (TEKS SCI.3.7.B and SCI.3.3.C; NGSS 3-PS2-1).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "3:ramps-speed-energy": {
+   "rows": [
+    {
+     "id": "SCI.3.8.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Reading how far a marble rolled from 1 to 4 books, finding how much farther it rolled and predicting the next height demonstrates that the faster a moving object goes the more mechanical energy it has (TEKS SCI.3.8.B; NGSS 4-PS3-1, a grade up).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "3:models-sun-earth-moon": {
+   "rows": [
+    {
+     "id": "SCI.3.2.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.9.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing what the Moon orbits, how long one orbit of the Sun takes, and a strength or a limit of a globe or a computer model constructs models and explains the orbits of the Sun, Earth and Moon and the limits of models (TEKS SCI.3.9.A and SCI.3.2.A).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "3:discoveries-changed-world": {
+   "rows": [
+    {
+     "id": "SCI.3.4.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking how a vaccine, eyeglasses or a weather satellite helps and how the polio vaccine changed people's lives explains how scientific discoveries and innovative solutions affect science and society (TEKS SCI.3.4.A).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "3:where-scientists-learn": {
+   "rows": [
+    {
+     "id": "SCI.3.4.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking that the library has a book about volcanoes and a bird-watching club knows local birds, and matching STEM careers to their work, researches and explores resources such as museums, libraries, professional organizations and mentors (TEKS SCI.3.4.B).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "3:states-of-matter-changes": {
+   "rows": [
+    {
+     "id": "SCI.3.6.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.6.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling solid, liquid or gas for a coin, vinegar or helium and predicting what happens to melted wax that cools or water in the freezer classifies matter by state and predicts changes caused by heating and cooling (TEKS SCI.3.6.B and SCI.3.6.C; NGSS 2-PS1-1 and 2-PS1-4, a grade below).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "3:energy-all-around": {
+   "rows": [
+    {
+     "id": "SCI.3.8.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the kind of energy of a whistle, a heater or a rolling ball and choosing the energy of a guitar string or windmill blades identifies everyday examples of energy such as light, sound, thermal and mechanical (TEKS SCI.3.8.A; NGSS 4-PS3-2, a grade up).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "3:combine-materials": {
+   "rows": [
+    {
+     "id": "SCI.3.6.D",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing foam for a boat, folding paper for a bridge, clay for a stronger brick and straw for adobe, and planning a tower, demonstrates that materials can be combined based on their physical properties and justifies the choice (TEKS SCI.3.6.D; NGSS 2-PS1-2).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "3:slow-fast-earth-changes": {
+   "rows": [
+    {
+     "id": "SCI.3.10.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.10.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling slow or fast for lava, an earthquake, ice in cracks and tree roots, choosing how clay formed and ordering soil forming explains how soil is formed by weathering and decomposition and investigates rapid changes such as volcanoes, earthquakes and landslides (TEKS SCI.3.10.B and SCI.3.10.C; NGSS 2-ESS1-1 and 4-ESS2-1).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "3:use-save-resources": {
+   "rows": [
+    {
+     "id": "SCI.3.11.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.11.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.11.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking what is made from sand and cotton, how recycling glass saves sand, and sorting reduce, reuse and recycle explores the use of natural resources, the effects of conservation and ways to conserve (TEKS SCI.3.11.A, SCI.3.11.B and SCI.3.11.C; NGSS 5-ESS3-1, protecting Earth's resources).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "3:migration-hibernation-dormancy": {
+   "rows": [
+    {
+     "id": "SCI.3.12.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling migration for gray whales, hibernation for a groundhog and dormancy for a pecan tree, and choosing what the weather causes, explains how temperature and precipitation affect animal migration and hibernation and plant dormancy (TEKS SCI.3.12.A).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "3:energy-in-food-chains": {
+   "rows": [
+    {
+     "id": "SCI.3.12.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Numbering the Sun, water plants, an insect, a frog and a heron, telling where the mouse's energy went and what happens to the herons when the frogs are removed identifies and describes the flow of energy in a food chain and predicts how changes affect the ecosystem (TEKS SCI.3.12.B; NGSS 5-PS3-1 and 5-LS2-1, grade 5).",
+   "review": "curr-en TX3 2026-12-15"
+  },
+  "3:weather-in-texas-cities": {
+   "rows": [
+    {
+     "id": "SCI.3.10.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the warmest and the coldest city, the city where the wind came from the east and how many degrees warmer Brownsville was than Amarillo compares and contrasts weather in different locations (TEKS SCI.3.10.A; NGSS 3-ESS2-1, data in tables to describe weather).",
+   "review": "curr-en TX3 2026-12-15"
   }
  }
 }

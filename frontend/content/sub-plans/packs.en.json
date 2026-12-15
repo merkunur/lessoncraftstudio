@@ -8135,16 +8135,16 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:fruit-vegetable",
-     "type": "K-202",
-     "title": "Fruits and Vegetables",
-     "instruction": "Draw a line from each food to the group it belongs to.",
-     "core": "science-sort-k202",
-     "hard": "science-sort-hard-k202-7",
-     "easy": "science-sort-easy-k202-2",
+     "point": "K:animal-groups-homes",
+     "type": "K-204",
+     "title": "Pets and Wild Animals",
+     "instruction": "Draw a line from each animal to the group it belongs to.",
+     "core": "science-sort-k204-2",
+     "hard": "science-sort-hard-k204-8",
+     "easy": "science-sort-easy-k204-3",
      "script": {
-      "say": "\"At the top of the page there are pictures. At the bottom there are two boxes, Fruits and Vegetables. Draw a line from each picture to the box where it belongs.\"",
-      "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Is this a fruit or a vegetable?\" Draw the line from the dot under the picture to its box. If a food can be called both, either box is right when the child can say why.",
+      "say": "\"At the top of the page there are pictures. At the bottom there are two boxes for two kinds of animals. Draw a line from each picture to the box where it belongs.\"",
+      "first": "Read the two boxes aloud, Pets and Wild Animals, and name every animal together. Do the first one together: ask, \"Can this animal live in a house with people, or does it live in the wild?\" Draw the line from the dot under it to its box. A rabbit can be a pet or wild; either box is right for it.",
       "stuck": "Point to one picture at a time and ask the question of the page about it. If the child is not sure, ask about something the child knows: \"Have you ever seen one? Where?\" Then let the child choose the box."
      }
     }
@@ -9587,9 +9587,9 @@
      "type": "K-202",
      "title": "Fruits and Vegetables",
      "instruction": "Draw a line from each food to the group it belongs to.",
-     "core": "science-sort-k202-2",
-     "hard": "science-sort-hard-k202-8",
-     "easy": "science-sort-easy-k202-3",
+     "core": "science-sort-k202",
+     "hard": "science-sort-hard-k202-7",
+     "easy": "science-sort-easy-k202-2",
      "script": {
       "say": "\"At the top of the page there are pictures. At the bottom there are two boxes, Fruits and Vegetables. Draw a line from each picture to the box where it belongs.\"",
       "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Is this a fruit or a vegetable?\" Draw the line from the dot under the picture to its box. If a food can be called both, either box is right when the child can say why.",
@@ -12323,17 +12323,17 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:animal-classes-coverings",
-     "type": "G1-201",
-     "title": "Sort the Animals",
-     "instruction": "Draw a line from each animal to the group it belongs to.",
-     "core": "science-sort-g1201",
-     "hard": "science-sort-hard-g1201-7",
-     "easy": "science-sort-easy-g1201-2",
+     "point": "1:school-play-long-ago",
+     "type": "G1-658",
+     "title": "School and Play Long Ago and Today",
+     "instruction": "Circle long ago or today for each picture and for each thing a child said.",
+     "core": "family-g1658",
+     "hard": "family-hard-g1658-11",
+     "easy": "family-easy-g1658-6",
      "script": {
-      "say": "\"At the top of the page there are pictures. At the bottom there are boxes: Mammals, Birds, and Reptiles. Draw a line from each picture to the box where it belongs.\"",
-      "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Does it have fur, feathers, or scales? Does it lay eggs or feed its babies milk?\" Draw the line from the dot under the picture to its box. Mammals have fur or hair, birds have feathers, and reptiles have dry scales.",
-      "stuck": "Point to one picture at a time and ask the question of the page about it. If the child is not sure, ask about something the child knows: \"Have you ever seen one? What is it like?\" Then let the child choose the box."
+      "say": "\"Look at each picture and read each sentence. Is it from long ago or today? Circle long ago or today.\"",
+      "first": "Ask the class, \"How did children go to school and play long ago, when your great-grandparents were little?\" Read the words under the first picture aloud and ask, \"Do children do that today?\" Circle together. Read the sentences aloud for the children who need it. If the page asks which school the child would like, any answer with a reason is right.",
+      "stuck": "Ask, \"Have you seen one of these at school or at home?\" Something children use today is today; something we see only in old pictures is long ago."
      }
     }
    ],
@@ -13615,9 +13615,9 @@
      "type": "G1-658",
      "title": "School and Play Long Ago and Today",
      "instruction": "Circle long ago or today for each picture and for each thing a child said.",
-     "core": "family-g1658",
-     "hard": "family-hard-g1658-11",
-     "easy": "family-easy-g1658-6",
+     "core": "family-g1658-2",
+     "hard": "family-hard-g1658-12",
+     "easy": "family-easy-g1658-7",
      "script": {
       "say": "\"Look at each picture and read each sentence. Is it from long ago or today? Circle long ago or today.\"",
       "first": "Ask the class, \"How did children go to school and play long ago, when your great-grandparents were little?\" Read the words under the first picture aloud and ask, \"Do children do that today?\" Circle together. Read the sentences aloud for the children who need it. If the page asks which school the child would like, any answer with a reason is right.",
@@ -14354,9 +14354,9 @@
      "type": "G1-201",
      "title": "Sort the Animals",
      "instruction": "Draw a line from each animal to the group it belongs to.",
-     "core": "science-sort-g1201-2",
-     "hard": "science-sort-hard-g1201-8",
-     "easy": "science-sort-easy-g1201-3",
+     "core": "science-sort-g1201",
+     "hard": "science-sort-hard-g1201-7",
+     "easy": "science-sort-easy-g1201-2",
      "script": {
       "say": "\"At the top of the page there are pictures. At the bottom there are boxes: Mammals, Birds, and Reptiles. Draw a line from each picture to the box where it belongs.\"",
       "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Does it have fur, feathers, or scales? Does it lay eggs or feed its babies milk?\" Draw the line from the dot under the picture to its box. Mammals have fur or hair, birds have feathers, and reptiles have dry scales.",
@@ -19098,15 +19098,17 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "2:plant-parts",
-     "type": "G2-363",
-     "title": "Parts of a Plant We Eat",
-     "instruction": "Look at each food. Circle the part of the plant that we eat.",
-     "core": "plants-g2363",
+     "point": "1:habitats-needs",
+     "type": "G1-202",
+     "title": "Where Do Animals Live?",
+     "instruction": "Draw a line from each animal to where it lives.",
+     "core": "science-sort-g1202-2",
+     "hard": "science-sort-hard-g1202-8",
+     "easy": "science-sort-easy-g1202-3",
      "script": {
-      "say": "\"We eat different parts of plants: roots, stems, leaves, flowers, fruits, and seeds. Look at each food and circle the part of the plant we eat.\"",
-      "first": "Draw a plant on the board and label its parts. Name the first food on the page together and ask, \"Does it grow under the ground, is it the stem, a leaf, a flower, a fruit, or a seed?\" Circle the word.",
-      "stuck": "Ask the child where the food grows: under the ground (roots), the long part that holds the plant up (stem), the flat green part (leaf), the part bees visit (flower), the part with seeds inside (fruit), or the seed itself. Let the child choose and say why."
+      "say": "\"At the top of the page there are pictures. At the bottom there are boxes: Land, Water, and Air. Draw a line from each picture to the box where it belongs.\"",
+      "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Where does this animal spend most of its time: on land, in the water, or in the air?\" Draw the line from the dot under the picture to its box. An animal that flies lives on land too, so Air and Land are both right for it when the child can say why.",
+      "stuck": "Point to one picture at a time and ask the question of the page about it. If the child is not sure, ask about something the child knows: \"Have you ever seen one? What is it like?\" Then let the child choose the box."
      }
     },
     {
@@ -19705,15 +19707,17 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "2:life-cycles",
-     "type": "G2-365",
-     "title": "Label the Butterfly Life Cycle",
-     "instruction": "Write the four stage names from the word bank on the lines under their pictures, then cross out the name that does not belong.",
-     "core": "animal-life-cycles-g2365",
+     "point": "1:animal-classes-coverings",
+     "type": "G1-201",
+     "title": "Sort the Animals",
+     "instruction": "Draw a line from each animal to the group it belongs to.",
+     "core": "science-sort-g1201-2",
+     "hard": "science-sort-hard-g1201-8",
+     "easy": "science-sort-easy-g1201-3",
      "script": {
-      "say": "\"A butterfly grows in four stages. Write the four stage names from the word bank on the lines under their pictures. Then cross out the name that is not part of a butterfly's life.\"",
-      "first": "Read the word bank aloud together. Ask, \"What does a butterfly start as?\" An egg. Find the egg picture and write egg under it together. Talk through the order: egg, caterpillar, chrysalis, butterfly. A tadpole is a baby frog.",
-      "stuck": "Have the child follow the arrows from the egg and name what each picture shows."
+      "say": "\"At the top of the page there are pictures. At the bottom there are boxes: Mammals, Birds, and Reptiles. Draw a line from each picture to the box where it belongs.\"",
+      "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Does it have fur, feathers, or scales? Does it lay eggs or feed its babies milk?\" Draw the line from the dot under the picture to its box. Mammals have fur or hair, birds have feathers, and reptiles have dry scales.",
+      "stuck": "Point to one picture at a time and ask the question of the page about it. If the child is not sure, ask about something the child knows: \"Have you ever seen one? What is it like?\" Then let the child choose the box."
      }
     },
     {
@@ -21530,7 +21534,7 @@
      "type": "G2-363",
      "title": "Parts of a Plant We Eat",
      "instruction": "Look at each food. Circle the part of the plant that we eat.",
-     "core": "plants-g2363-2",
+     "core": "plants-g2363",
      "script": {
       "say": "\"We eat different parts of plants: roots, stems, leaves, flowers, fruits, and seeds. Look at each food and circle the part of the plant we eat.\"",
       "first": "Draw a plant on the board and label its parts. Name the first food on the page together and ask, \"Does it grow under the ground, is it the stem, a leaf, a flower, a fruit, or a seed?\" Circle the word.",
@@ -23313,17 +23317,17 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:mult-div-relationship",
-     "type": "G3-312",
-     "title": "The Missing Factor",
-     "instruction": "Look at the array. Write the missing factor.",
-     "core": "arrays-multiplication-animals-g3312",
-     "hard": "arrays-multiplication-hard-insects-and-bugs-g3312",
-     "easy": "arrays-multiplication-easy-camping-g3312",
+     "point": "3:mult-equal-groups",
+     "type": "G3-301",
+     "title": "Big Arrays",
+     "instruction": "Count all the pictures. Write how many there are in all.",
+     "core": "arrays-multiplication-toys-g3301",
+     "hard": "arrays-multiplication-hard-farm-animals-bw-g3301-2",
+     "easy": "arrays-multiplication-easy-education-bw-g3301-2",
      "script": {
-      "say": "\"Count the rows of each array and the things in one row. Write the missing factor.\"",
-      "first": "Draw an array on the board, for example 2 rows of 7. Write ? × 7 = 14 and ask, \"How many rows of 7 make 14?\" Count the rows together. Do the first one on the page together.",
-      "stuck": "Have the child count the rows and the shapes in one row of the array. The missing factor is the number that is not printed: rows times shapes in a row makes the total."
+      "say": "\"Count the equal groups and how many are in each group. Finish the multiplication: the number of groups times the number in each group.\"",
+      "first": "Draw 3 groups of 4 dots on the board. Count the groups and the dots in one group: 3 groups of 4 is 3 × 4 = 12. Do the first one on the page together.",
+      "stuck": "Have the child count by the number in each group: 4, 8, 12. The number of groups is how many times they count."
      }
     },
     {
@@ -25145,9 +25149,9 @@
      "type": "G3-312",
      "title": "The Missing Factor",
      "instruction": "Look at the array. Write the missing factor.",
-     "core": "arrays-multiplication-shapes-g3312",
-     "hard": "arrays-multiplication-hard-dessert-b-w-g3312-2",
-     "easy": "arrays-multiplication-easy-home-and-nature-bw-g3312-2",
+     "core": "arrays-multiplication-animals-g3312",
+     "hard": "arrays-multiplication-hard-insects-and-bugs-g3312",
+     "easy": "arrays-multiplication-easy-camping-g3312",
      "script": {
       "say": "\"Count the rows of each array and the things in one row. Write the missing factor.\"",
       "first": "Draw an array on the board, for example 2 rows of 7. Write ? × 7 = 14 and ask, \"How many rows of 7 make 14?\" Count the rows together. Do the first one on the page together.",

@@ -5490,6 +5490,482 @@
    "strand": "Social Studies",
    "code": "D2.Geo.4.3-5",
    "skill": "Read a table comparing how two communities meet their needs (government, education, communication, transportation, recreation) and compare one's own community with one of them"
+  },
+  {
+   "tp": "K:compare-numbers-to-20",
+   "grade": "K",
+   "strand": "Counting & Cardinality",
+   "code": "K.CC.C.7",
+   "skill": "Compare two written numbers to 20 and say the comparison in words: greater than, less than, equal to"
+  },
+  {
+   "tp": "K:explain-how-i-solved",
+   "grade": "K",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "K.OA.A.2",
+   "skill": "Solve an adding or taking-away story within 10 on a ten-frame, write the number sentence, and tell how: counted all, counted on, took away, counted back, used fingers"
+  },
+  {
+   "tp": "K:faces-of-solids",
+   "grade": "K",
+   "strand": "Geometry",
+   "code": "K.G.B.4",
+   "skill": "Tell the flat shape a face of a solid stamps: a can or a drum a circle, a box or a book a rectangle, a block a square"
+  },
+  {
+   "tp": "K:make-a-picture-graph",
+   "grade": "K",
+   "strand": "Measurement & Data",
+   "code": "K.MD.B.3",
+   "skill": "Count each kind of picture, make a picture graph with one dot or picture in a box for each, and tell which has the most and the fewest"
+  },
+  {
+   "tp": "K:income-or-gift",
+   "grade": "K",
+   "strand": "Measurement & Data",
+   "code": "D2.Eco.6.K-2",
+   "skill": "Tell money earned by doing a job (income) from money someone gives (a gift)"
+  },
+  {
+   "tp": "K:safe-scientists",
+   "grade": "K",
+   "strand": "Science",
+   "code": "TEKS SCI.K.1.C",
+   "skill": "Tell safe from unsafe things to do in science: wear goggles, never taste what you test, wash your hands, walk, tell the teacher about a spill"
+  },
+  {
+   "tp": "K:what-a-model-shows",
+   "grade": "K",
+   "strand": "Science",
+   "code": "TEKS SCI.K.2.A",
+   "skill": "Tell what a model shows (its shape, its color) and what it cannot do because it is not the real thing (a globe, a toy dinosaur, a paper sun)"
+  },
+  {
+   "tp": "K:good-science-listeners",
+   "grade": "K",
+   "strand": "Science",
+   "code": "SL.K.1.a",
+   "skill": "Listen like a scientist: look at the speaker, wait for a turn, ask \"How do you know?\" and tell what a friend noticed"
+  },
+  {
+   "tp": "K:inventions-and-scientists",
+   "grade": "K",
+   "strand": "Science",
+   "code": "TEKS SCI.K.4.A / SCI.K.4.B",
+   "skill": "Tell how inventions help people (a telephone, a wheelchair, a telescope, a refrigerator) and what Isaac Newton, Mae Jemison and Ynes Mexia did"
+  },
+  {
+   "tp": "K:observe-rocks",
+   "grade": "K",
+   "strand": "Science",
+   "code": "TEKS SCI.K.10.A",
+   "skill": "Observe rocks and describe them by size, shape, color and texture: big or small, round, flat or pointy, smooth or rough"
+  },
+  {
+   "tp": "1:fact-strategies-to-20",
+   "grade": "1",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "1.OA.C.6",
+   "skill": "Solve facts to 20 and name the strategy a picture shows: make a ten, use a double, count on, count back"
+  },
+  {
+   "tp": "1:stories-for-number-sentences",
+   "grade": "1",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "1.OA.A.1",
+   "skill": "Choose the story that fits a number sentence and write a story for one, with the missing number at the end or in the middle"
+  },
+  {
+   "tp": "1:shapes-on-dot-paper",
+   "grade": "1",
+   "strand": "Geometry",
+   "code": "1.G.A.1",
+   "skill": "Find shapes by their sides and vertices and draw rectangles, squares, rhombuses, hexagons and circles on dot paper; a square is a special rectangle and a special rhombus"
+  },
+  {
+   "tp": "1:spend-save-give",
+   "grade": "1",
+   "strand": "Measurement & Data",
+   "code": "D2.Eco.2.K-2",
+   "skill": "Tell spending, saving and giving, and choose ways to give money, things or time to help others"
+  },
+  {
+   "tp": "1:quick-looks",
+   "grade": "1",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "1.OA.C.6",
+   "skill": "Tell how many at a quick look on a ten-frame, dice or dots by seeing 5 and some more or 10 and some more, and how many more make 10 or 20"
+  },
+  {
+   "tp": "1:count-on-back-to-120",
+   "grade": "1",
+   "strand": "Number & Operations in Base Ten",
+   "code": "1.NBT.A.1",
+   "skill": "Count on and count back from any number to 120, across a new ten and across 100"
+  },
+  {
+   "tp": "1:safe-sound-tests",
+   "grade": "1",
+   "strand": "Science",
+   "code": "TEKS SCI.1.1.C",
+   "skill": "Tell safe from unsafe ways to test sound: goggles for rubber bands, gentle taps, walk with jars, never put anything in an ear, tell the teacher if a jar breaks"
+  },
+  {
+   "tp": "1:models-of-the-sky",
+   "grade": "1",
+   "strand": "Science",
+   "code": "TEKS SCI.1.2.A",
+   "skill": "Tell what a model of the sky shows (a globe, a flashlight and a ball, a paper Moon) and what it cannot show: the real size, the real distance"
+  },
+  {
+   "tp": "1:evidence-about-materials",
+   "grade": "1",
+   "strand": "Science",
+   "code": "SL.1.1",
+   "skill": "Listen for a friend's evidence about a material test (it sank, it held 8 pennies), ask \"How do you know?\" and answer respectfully"
+  },
+  {
+   "tp": "1:light-inventions",
+   "grade": "1",
+   "strand": "Science",
+   "code": "TEKS SCI.1.4.A",
+   "skill": "Tell how light inventions help people: a lamp to read, a lighthouse, a bike reflector, a traffic light, a fire truck's flashing lights"
+  },
+  {
+   "tp": "1:scientists-sky-and-life",
+   "grade": "1",
+   "strand": "Science",
+   "code": "TEKS SCI.1.4.B",
+   "skill": "Tell what Katherine Johnson, Sally Ride and Ernest Just studied: the math of space flight, flying into space, cells and the eggs of sea animals"
+  },
+  {
+   "tp": "1:predict-test-pushes-pulls",
+   "grade": "1",
+   "strand": "Science",
+   "code": "K-PS2-1",
+   "skill": "Predict what a push or pull will do (start, stop, speed up, slow down, change direction), test it with a toy car, and compare the result with the prediction"
+  },
+  {
+   "tp": "1:heat-in-everyday-life",
+   "grade": "1",
+   "strand": "Science",
+   "code": "TEKS SCI.1.8.A",
+   "skill": "Tell which things use heat (an oven, a heater, an iron, a kettle) and how heat helps: cooks food, dries clothes, warms a home; only grown-ups use hot things"
+  },
+  {
+   "tp": "1:soil-detectives",
+   "grade": "1",
+   "strand": "Science",
+   "code": "TEKS SCI.1.10.A",
+   "skill": "Tell sand, clay and topsoil apart by grain size, feel, color and what is in them, with a hand lens"
+  },
+  {
+   "tp": "1:rocks-soil-water-uses",
+   "grade": "1",
+   "strand": "Science",
+   "code": "K-ESS3-3",
+   "skill": "Tell how people, plants and animals use rocks, soil and water, and which actions save water and keep it clean"
+  },
+  {
+   "tp": "1:terrarium-living-nonliving",
+   "grade": "1",
+   "strand": "Science",
+   "code": "K-ESS3-1",
+   "skill": "Sort the living and nonliving parts of a terrarium and tell how they depend on each other (the snail eats the leaves, the frog hides under the rock)"
+  },
+  {
+   "tp": "1:food-chains",
+   "grade": "1",
+   "strand": "Science",
+   "code": "TEKS SCI.1.12.C",
+   "skill": "Read a food chain (grass → rabbit → fox): every chain starts with a plant and the arrow points to the one that eats; put chains in order and draw one"
+  },
+  {
+   "tp": "2:greater-less-open-number-line",
+   "grade": "2",
+   "strand": "Number & Operations in Base Ten",
+   "code": "2.NBT.A.4 / 2.MD.B.6",
+   "skill": "Write a number greater or less than a given number up to 1,200 and compare with < or >, and find numbers on an open number line from its ends and middle"
+  },
+  {
+   "tp": "2:more-parts-smaller-parts",
+   "grade": "2",
+   "strand": "Geometry",
+   "code": "2.G.A.3",
+   "skill": "Compare one part of the same whole cut into 2, 3, 4 or 8 equal parts: the more equal parts, the smaller each part"
+  },
+  {
+   "tp": "2:story-problems-within-1000",
+   "grade": "2",
+   "strand": "Number & Operations in Base Ten",
+   "code": "2.NBT.B.7 / 2.OA.A.1",
+   "skill": "Solve one-step and two-step addition and subtraction story problems within 1,000 and write a story problem for a number sentence"
+  },
+  {
+   "tp": "2:missing-number-anywhere",
+   "grade": "2",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "2.OA.A.1",
+   "skill": "Solve story problems whose missing number is the start, the change or the result, with a bar model and the equation that fits"
+  },
+  {
+   "tp": "2:shapes-from-clues",
+   "grade": "2",
+   "strand": "Geometry",
+   "code": "2.G.A.1",
+   "skill": "Find and draw the shape that fits a clue of sides and vertices (a pentagon, a hexagon, an octagon, a rhombus with no square corners)"
+  },
+  {
+   "tp": "2:compose-decompose-shapes",
+   "grade": "2",
+   "strand": "Geometry",
+   "code": "1.G.A.2",
+   "skill": "Name the big shape small shapes make (six triangles make a hexagon) and the shapes a line cuts a shape into, and the solids one can build"
+  },
+  {
+   "tp": "2:inches-feet-centimeters",
+   "grade": "2",
+   "strand": "Measurement & Data",
+   "code": "2.MD.A.2",
+   "skill": "Measure a length in inches and feet, in centimeters and 10-centimeter rods, and tell why the smaller unit takes more"
+  },
+  {
+   "tp": "2:what-the-graph-tells",
+   "grade": "2",
+   "strand": "Measurement & Data",
+   "code": "2.MD.D.10",
+   "skill": "Choose the sentences a bar graph or pictograph shows, find how many more, and make a prediction from the data"
+  },
+  {
+   "tp": "2:saving-deposits-withdrawals",
+   "grade": "2",
+   "strand": "Measurement & Data",
+   "code": "D2.Eco.10.K-2 / D2.Eco.9.K-2",
+   "skill": "Fill in a savings table week by week, find the week a goal is reached, and tell deposits from withdrawals and the new balance"
+  },
+  {
+   "tp": "2:spend-save-borrow",
+   "grade": "2",
+   "strand": "Measurement & Data",
+   "code": "D2.Eco.2.K-2",
+   "skill": "Tell spending from saving and responsible borrowing from irresponsible borrowing (ask first, take care of it, give it back, pay back as promised)"
+  },
+  {
+   "tp": "2:safe-material-tests",
+   "grade": "2",
+   "strand": "Science",
+   "code": "TEKS SCI.2.1.C",
+   "skill": "Tell safe from unsafe ways to test materials: goggles, never taste, scissors pointing down, wave the air to smell, wipe up spills, wash hands, ask before warm water"
+  },
+  {
+   "tp": "2:materials-solve-problems",
+   "grade": "2",
+   "strand": "Science",
+   "code": "2-PS1-2",
+   "skill": "Tell how inventions solve problems by the properties of their materials: a waterproof raincoat, thick oven mitts, a life jacket that floats"
+  },
+  {
+   "tp": "2:natural-or-human-made",
+   "grade": "2",
+   "strand": "Science",
+   "code": "TEKS SCI.2.11.A",
+   "skill": "Sort natural resources (water, wood, rock, wool) from human-made (manmade) ones (cardboard, plastic, glass, steel) and tell what each human-made one is made from"
+  },
+  {
+   "tp": "2:models-of-land-water",
+   "grade": "2",
+   "strand": "Science",
+   "code": "2-ESS2-2",
+   "skill": "Tell what a model of land and water shows (a sand river, a clay volcano, a blue-painted island) and what it cannot show"
+  },
+  {
+   "tp": "2:claims-evidence-heating-cooling",
+   "grade": "2",
+   "strand": "Science",
+   "code": "2-PS1-4",
+   "skill": "Choose the best evidence for a claim about heating or cooling (the chocolate got soft and sticky) and answer a friend respectfully"
+  },
+  {
+   "tp": "2:scientists-who-help",
+   "grade": "2",
+   "strand": "Science",
+   "code": "TEKS SCI.2.4.B",
+   "skill": "Tell what Alexander Graham Bell, Marie Daly, Mario Molina and Jane Goodall invented or studied"
+  },
+  {
+   "tp": "2:body-parts-food-water-air",
+   "grade": "2",
+   "strand": "Science",
+   "code": "TEKS SCI.2.13.B",
+   "skill": "Tell how an animal's body parts help it get food, water and air (a duck's flat bill, a frog's sticky tongue, a whale's blowhole) and compare two animals"
+  },
+  {
+   "tp": "2:pushes-change-shape-motion",
+   "grade": "2",
+   "strand": "Science",
+   "code": "K-PS2-1",
+   "skill": "Tell how a push or a collision changes an object's shape or motion, and that a stronger push makes a toy car go faster and farther"
+  },
+  {
+   "tp": "2:quiet-loud-sounds",
+   "grade": "2",
+   "strand": "Science",
+   "code": "TEKS SCI.2.8.B",
+   "skill": "Sort quiet sounds from loud ones and tell why each level is used: a whisper so we do not bother others, a fire alarm to warn people"
+  },
+  {
+   "tp": "2:sun-moon-telescopes",
+   "grade": "2",
+   "strand": "Science",
+   "code": "TEKS SCI.2.9.A / SCI.2.9.B",
+   "skill": "Tell that the Sun is a star that gives Earth light and heat, the Moon reflects the Sun's light, and a telescope makes faraway things look bigger; never look at the Sun"
+  },
+  {
+   "tp": "3:place-value-to-100000",
+   "grade": "3",
+   "strand": "Number & Operations in Base Ten",
+   "code": "4.NBT.A.2",
+   "skill": "Read, write and compare numbers to 100,000 in standard and expanded form, and tell that ten of one place make one of the next"
+  },
+  {
+   "tp": "3:work-income-credit",
+   "grade": "3",
+   "strand": "Measurement & Data",
+   "code": "D2.Eco.6.3-5 / D2.Eco.10.3-5",
+   "skill": "Tell how skills and work connect to income, and that credit is borrowed money the borrower pays back, often with interest"
+  },
+  {
+   "tp": "3:scarcity-price-spending",
+   "grade": "3",
+   "strand": "Measurement & Data",
+   "code": "D2.Eco.1.3-5",
+   "skill": "Tell what happens to a price when a good is scarce or plentiful, and the costs and benefits of planned and unplanned spending"
+  },
+  {
+   "tp": "3:savings-plans-decisions",
+   "grade": "3",
+   "strand": "Measurement & Data",
+   "code": "D2.Eco.1.3-5",
+   "skill": "Solve savings plan problems (how much after 4 weeks, how many weeks to a goal, who reaches it first) and sort money decisions into income, spending, saving, credit and giving"
+  },
+  {
+   "tp": "3:times-as-many",
+   "grade": "3",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "4.OA.A.1",
+   "skill": "Read a multiplication expression as a comparison: 4 × 6 means 4 times as many as 6, with a bar model, and find its value"
+  },
+  {
+   "tp": "3:faces-edges-vertices",
+   "grade": "3",
+   "strand": "Geometry",
+   "code": "2.G.A.1",
+   "skill": "Name solids and count their faces, edges and vertices; tell which have a curved surface and find a solid from its attributes"
+  },
+  {
+   "tp": "3:fractions-sums-of-unit-fractions",
+   "grade": "3",
+   "strand": "Fractions",
+   "code": "3.NF.A.1",
+   "skill": "Write a fraction as a sum of unit fractions (3/4 = 1/4 + 1/4 + 1/4) and add unit fractions to name a fraction"
+  },
+  {
+   "tp": "3:safety-equipment",
+   "grade": "3",
+   "strand": "Science",
+   "code": "TEKS SCI.3.1.C",
+   "skill": "Choose the safety equipment for each job (goggles, gloves, an apron, a first aid kit, a fire extinguisher used by an adult) and tell safe from unsafe actions"
+  },
+  {
+   "tp": "3:plan-push-pull-test",
+   "grade": "3",
+   "strand": "Science",
+   "code": "3-PS2-1",
+   "skill": "Plan a fair push test (change only how hard you push, keep the car and the floor the same), push three times, and listen for a classmate's evidence"
+  },
+  {
+   "tp": "3:ramps-speed-energy",
+   "grade": "3",
+   "strand": "Science",
+   "code": "4-PS3-1",
+   "skill": "Read a ramp table and tell that a higher ramp makes a marble move faster and roll farther: a faster object has more mechanical energy"
+  },
+  {
+   "tp": "3:models-sun-earth-moon",
+   "grade": "3",
+   "strand": "Science",
+   "code": "TEKS SCI.3.2.A / SCI.3.9.A",
+   "skill": "Tell what orbits what and how long it takes (Earth around the Sun in about a year, the Moon around Earth in about a month, one spin in a day) and the strengths and limits of an orbit model"
+  },
+  {
+   "tp": "3:discoveries-changed-world",
+   "grade": "3",
+   "strand": "Science",
+   "code": "TEKS SCI.3.4.A",
+   "skill": "Tell how discoveries and inventions help people and changed science and life (vaccines, the airplane, the light bulb, eyeglasses, weather satellites)"
+  },
+  {
+   "tp": "3:where-scientists-learn",
+   "grade": "3",
+   "strand": "Science",
+   "code": "TEKS SCI.3.4.B",
+   "skill": "Choose where to learn about a science question (a library, a museum, a trusted website, a science group, a mentor) and match STEM careers to their work"
+  },
+  {
+   "tp": "3:states-of-matter-changes",
+   "grade": "3",
+   "strand": "Science",
+   "code": "2-PS1-1 / 2-PS1-4",
+   "skill": "Sort solids, liquids and gases (a solid keeps its shape, a liquid takes the shape of its container, a gas fills it) and predict the change heating or cooling makes"
+  },
+  {
+   "tp": "3:energy-all-around",
+   "grade": "3",
+   "strand": "Science",
+   "code": "4-PS3-2",
+   "skill": "Name light, sound, thermal and mechanical energy in everyday scenes (a whistle, a flashlight, a hot pan, a moving bicycle)"
+  },
+  {
+   "tp": "3:combine-materials",
+   "grade": "3",
+   "strand": "Science",
+   "code": "2-PS1-2",
+   "skill": "Choose and combine materials for their properties (foam that floats, folded paper that is stiffer, clay that makes a sand brick stronger) and plan a tower"
+  },
+  {
+   "tp": "3:slow-fast-earth-changes",
+   "grade": "3",
+   "strand": "Science",
+   "code": "2-ESS1-1 / 4-ESS2-1",
+   "skill": "Sort slow changes to Earth (weathering by rain, wind, ice and roots; soil forming) from fast ones (volcanoes, earthquakes, landslides) and tell how soil forms"
+  },
+  {
+   "tp": "3:use-save-resources",
+   "grade": "3",
+   "strand": "Science",
+   "code": "5-ESS3-1",
+   "skill": "Tell how people use natural resources (sand for glass, cotton for T-shirts, rock for roads) and why and how to conserve them: reduce, reuse, recycle"
+  },
+  {
+   "tp": "3:migration-hibernation-dormancy",
+   "grade": "3",
+   "strand": "Science",
+   "code": "TEKS SCI.3.12.A",
+   "skill": "Sort migration, hibernation and dormancy and tell what about the weather causes each (cold, less rain, less food)"
+  },
+  {
+   "tp": "3:energy-in-food-chains",
+   "grade": "3",
+   "strand": "Science",
+   "code": "5-PS3-1 / 5-LS2-1",
+   "skill": "Order a food chain from the Sun and tell where the energy goes; predict what happens when one living thing is removed"
+  },
+  {
+   "tp": "3:weather-in-texas-cities",
+   "grade": "3",
+   "strand": "Science",
+   "code": "3-ESS2-1",
+   "skill": "Read a weather table of four cities and compare air temperature, wind direction and precipitation at the same time"
   }
  ]
 }

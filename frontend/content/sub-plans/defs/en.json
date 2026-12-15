@@ -2756,8 +2756,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:fruit-vegetable",
-     "type": "K-202"
+     "point": "K:animal-groups-homes",
+     "type": "K-204"
     }
    ]
   },
@@ -4158,8 +4158,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:animal-classes-coverings",
-     "type": "G1-201"
+     "point": "1:school-play-long-ago",
+     "type": "G1-658"
     }
    ]
   },
@@ -6417,8 +6417,8 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "2:plant-parts",
-     "type": "G2-363"
+     "point": "1:habitats-needs",
+     "type": "G1-202"
     },
     {
      "key": "logic",
@@ -6619,8 +6619,8 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "2:life-cycles",
-     "type": "G2-365"
+     "point": "1:animal-classes-coverings",
+     "type": "G1-201"
     },
     {
      "key": "logic",
@@ -7823,8 +7823,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:mult-div-relationship",
-     "type": "G3-312"
+     "point": "3:mult-equal-groups",
+     "type": "G3-301"
     },
     {
      "key": "numbers",

@@ -6869,6 +6869,40 @@
      ]
     },
     {
+     "unit": "g2-celebrations-landmarks-symbols",
+     "lesson": "2:why-we-celebrate",
+     "n": 1,
+     "title": "Why We Celebrate: Veterans Day, Memorial Day, Independence Day",
+     "type": "G2-820",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:landmarks",
+       "n": 2,
+       "title": "Landmarks: Monuments and Government Buildings",
+       "type": "G2-821"
+      },
+      {
+       "lesson": "2:the-two-pledges",
+       "n": 3,
+       "title": "The Two Pledges Line by Line",
+       "type": "G2-824"
+      },
+      {
+       "lesson": "2:patriotic-songs",
+       "n": 4,
+       "title": "\"The Star-Spangled Banner\" and \"America the Beautiful\"",
+       "type": "G2-825"
+      },
+      {
+       "lesson": "2:symbols-of-freedom",
+       "n": 5,
+       "title": "Symbols of Freedom, Individualism and Inventiveness",
+       "type": "G2-827"
+      }
+     ]
+    },
+    {
      "unit": "g2-maps-and-our-world",
      "lesson": "2:cardinal-directions",
      "n": 1,

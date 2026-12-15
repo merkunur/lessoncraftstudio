@@ -5450,6 +5450,10 @@
    ],
    "by": "authored"
   },
+  "K:places-on-the-school-map": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:land-and-water": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5538,6 +5542,10 @@
    ],
    "by": "authored"
   },
+  "K:how-needs-and-wants-are-met": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:community-helpers": {
    "rows": [
     {
@@ -5564,7 +5572,19 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:the-two-pledges": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:patriotic-holidays": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:school-helpers": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:helpers-who-keep-rules": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -5585,6 +5605,18 @@
      "grade": "1-2"
     }
    ],
+   "by": "authored"
+  },
+  "1:where-in-the-classroom": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:texas-us-map-globe": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:landforms-water-weather": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "1:city-suburb-town": {
@@ -5629,6 +5661,14 @@
    ],
    "by": "authored"
   },
+  "1:family-celebrations-traditions": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:how-families-meet-needs": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:old-postcard-clues": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5638,6 +5678,10 @@
    "by": "authored"
   },
   "1:school-play-long-ago": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:inventions-changed-family-life": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -5669,6 +5713,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:folktales-and-legends": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:class-meeting": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5685,11 +5733,27 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:the-two-pledges": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:anthems-mottoes-customs": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:washington-lincoln": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:houston-and-washington": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:goods-services-near-far": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:many-jobs-one-good": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -5714,6 +5778,14 @@
      "grade": "3-6"
     }
    ],
+   "by": "authored"
+  },
+  "2:map-key-route": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:capitals-and-neighbors": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:continents": {
@@ -5767,11 +5839,35 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:class-vote-tally": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:two-accounts": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:why-town-changed": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:past-present-future": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:make-a-timeline": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:technology-then-now": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:marshall-rangel-roosevelt": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:good-citizens-in-history": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -5786,6 +5882,26 @@
    "by": "authored"
   },
   "2:winter-traditions": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:why-we-celebrate": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:landmarks": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:the-two-pledges": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:patriotic-songs": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:symbols-of-freedom": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -5805,6 +5921,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:earn-spend-save": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:class-market": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5821,6 +5941,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:mayor-governor-president": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:government-services": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5830,6 +5954,14 @@
    "by": "authored"
   },
   "2:tools-and-skills": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:producers-consumers": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:resource-to-product": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -5850,6 +5982,10 @@
    "by": "authored"
   },
   "2:who-does-what-in-town": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:service-to-community": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -5888,6 +6024,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:communities-meet-needs": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:towns-near-resources": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5913,6 +6053,10 @@
    "by": "authored"
   },
   "3:ways-to-decide": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:consent-of-the-governed": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -5948,7 +6092,19 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:community-builders": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:breakthroughs": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:civic-virtues": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:heroes": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -5968,7 +6124,15 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:budget": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:profit-at-the-fair": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:business-founders": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6000,7 +6164,15 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:nonprofits-civic-groups": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:benefits-and-costs": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:supply-demand-scarcity": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6013,6 +6185,10 @@
    "by": "authored"
   },
   "3:festivals-religions": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:cultural-celebrations": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },

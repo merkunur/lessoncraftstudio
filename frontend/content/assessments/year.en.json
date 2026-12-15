@@ -9736,7 +9736,7 @@
      "slot": 5,
      "unit": "g1-families-long-ago-and-today",
      "unitSlug": "families-long-ago-and-today-grade-1-social-studies-unit",
-     "lesson": 3,
+     "lesson": 5,
      "key": "1:old-postcard-clues",
      "title": "Clues in an Old Photograph",
      "type": "G1-656",
@@ -9747,7 +9747,7 @@
      "slot": 6,
      "unit": "g1-families-long-ago-and-today",
      "unitSlug": "families-long-ago-and-today-grade-1-social-studies-unit",
-     "lesson": 4,
+     "lesson": 6,
      "key": "1:ask-someone-older",
      "title": "Ask Someone Older",
      "type": "G1-657",
@@ -14860,6 +14860,17 @@
     {
      "part": 2,
      "slot": 2,
+     "unit": "g2-celebrations-landmarks-symbols",
+     "unitSlug": "celebrations-landmarks-and-symbols-grade-2-social-studies-unit",
+     "lesson": 2,
+     "key": "2:landmarks",
+     "title": "Landmarks: Monuments and Government Buildings",
+     "type": "G2-821",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "slot": 3,
      "unit": "g2-maps-and-our-world",
      "unitSlug": "maps-and-our-world-grade-2-social-studies-unit",
      "lesson": 1,
@@ -14869,8 +14880,8 @@
      "tasks": 1
     },
     {
-     "part": 3,
-     "slot": 3,
+     "part": 4,
+     "slot": 4,
      "unit": "g2-communities-near-and-far",
      "unitSlug": "communities-near-and-far-grade-2-social-studies-unit",
      "lesson": 1,
@@ -14880,8 +14891,8 @@
      "tasks": 1
     },
     {
-     "part": 4,
-     "slot": 4,
+     "part": 5,
+     "slot": 5,
      "unit": "g2-history-of-our-community",
      "unitSlug": "history-of-our-community-grade-2-social-studies-unit",
      "lesson": 1,
@@ -14891,8 +14902,8 @@
      "tasks": 1
     },
     {
-     "part": 5,
-     "slot": 5,
+     "part": 6,
+     "slot": 6,
      "unit": "g2-producers-consumers-money",
      "unitSlug": "producers-consumers-and-money-grade-2-social-studies-unit",
      "lesson": 1,
@@ -14910,6 +14921,9 @@
        "6483b804ad8d098e"
       ],
       [
+       "57d3247733fe7257"
+      ],
+      [
        "440bfc2ba2e544da"
       ],
       [
@@ -14925,6 +14939,9 @@
      "tasks": [
       [
        "6dc85425d6498d8d"
+      ],
+      [
+       "1dfaadb32d2e0c3f"
       ],
       [
        "69e4eec2d3d60a95"
@@ -14945,6 +14962,13 @@
         "wa:e3d0a79b6c9e0674",
         "tk:a19198931229099c",
         "sa:4dfa16ae8e637cc5"
+       ]
+      ],
+      [
+       [
+        "wa:1ecd7f46e17cbbf5",
+        "tk:115bd9a1a6a9754a",
+        "sa:4aa64cbf44385a73"
        ]
       ],
       [
@@ -14978,6 +15002,9 @@
        0
       ],
       [
+       1
+      ],
+      [
        2
       ],
       [
@@ -14993,6 +15020,9 @@
      "kinds": [
       [
        "one"
+      ],
+      [
+       "choose 1"
       ],
       [
        "one"
@@ -15022,6 +15052,9 @@
       ],
       [
        0
+      ],
+      [
+       0
       ]
      ]
     },
@@ -15030,6 +15063,9 @@
      "cards": [
       [
        "9c605d697e145d5a"
+      ],
+      [
+       "ddf6b30f40996019"
       ],
       [
        "677104d9bf0face8"
@@ -15047,6 +15083,9 @@
      "tasks": [
       [
        "21b141e80d03cc5c"
+      ],
+      [
+       "5203a04c1feec331"
       ],
       [
        "fc57f5b14e7d8bdf"
@@ -15067,6 +15106,12 @@
         "wa:40dc24f4ce5a3b6b",
         "tk:27f7240f351065f0",
         "sa:9c8bb7fab4e21bb3"
+       ]
+      ],
+      [
+       [
+        "wa:2b492697db8e5d41",
+        "tk:964c79a7c3829dfd"
        ]
       ],
       [
@@ -15101,6 +15146,9 @@
        2
       ],
       [
+       0
+      ],
+      [
        1
       ],
       [
@@ -15118,6 +15166,9 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one"
       ],
       [
@@ -15131,6 +15182,9 @@
       ]
      ],
      "sizes": [
+      [
+       0
+      ],
       [
        0
       ],
@@ -15175,7 +15229,7 @@
      "slot": 2,
      "unit": "g2-our-class-and-community",
      "unitSlug": "our-class-and-our-community-grade-2-social-studies-unit",
-     "lesson": 2,
+     "lesson": 3,
      "key": "2:community-laws",
      "title": "Laws in Our Community",
      "type": "G2-615",
@@ -15186,7 +15240,7 @@
      "slot": 3,
      "unit": "g2-our-class-and-community",
      "unitSlug": "our-class-and-our-community-grade-2-social-studies-unit",
-     "lesson": 3,
+     "lesson": 4,
      "key": "2:levels-of-government",
      "title": "Local, State and National Government",
      "type": "G2-616",
@@ -15208,7 +15262,7 @@
      "slot": 5,
      "unit": "g2-maps-and-our-world",
      "unitSlug": "maps-and-our-world-grade-2-social-studies-unit",
-     "lesson": 2,
+     "lesson": 4,
      "key": "2:continents",
      "title": "The Seven Continents",
      "type": "G2-370",
@@ -15219,7 +15273,7 @@
      "slot": 6,
      "unit": "g2-maps-and-our-world",
      "unitSlug": "maps-and-our-world-grade-2-social-studies-unit",
-     "lesson": 3,
+     "lesson": 5,
      "key": "2:places-change",
      "title": "How Places Change",
      "type": "G2-618",
@@ -20580,7 +20634,7 @@
      "slot": 2,
      "unit": "g3-citizens-rules-and-laws",
      "unitSlug": "citizens-rules-and-laws-grade-3-social-studies-unit",
-     "lesson": 2,
+     "lesson": 3,
      "key": "3:constitution",
      "title": "The Constitution and Our Class Constitution",
      "type": "G3-613",
@@ -20591,7 +20645,7 @@
      "slot": 3,
      "unit": "g3-citizens-rules-and-laws",
      "unitSlug": "citizens-rules-and-laws-grade-3-social-studies-unit",
-     "lesson": 3,
+     "lesson": 4,
      "key": "3:deciding-together",
      "title": "Deciding Together",
      "type": "G3-629",

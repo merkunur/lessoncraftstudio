@@ -17289,6 +17289,26 @@
    "prerequisites": []
   },
   {
+   "id": "K:places-on-the-school-map",
+   "grade": "K",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Find places on a map of a school (office, library, nurse, cafeteria, gym, playground) and tell where one is from another with next to, across the hall from and between",
+   "code": "D2.Geo.2.K-2",
+   "types": [
+    "K-812"
+   ],
+   "families": [
+    "maps"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 2,
+   "prerequisites": []
+  },
+  {
    "id": "K:land-and-water",
    "grade": "K",
    "subject": "social",
@@ -17305,7 +17325,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 2,
+   "order": 3,
    "prerequisites": []
   },
   {
@@ -17325,7 +17345,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 3,
+   "order": 4,
    "prerequisites": []
   },
   {
@@ -17345,7 +17365,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 4,
+   "order": 5,
    "prerequisites": []
   },
   {
@@ -17368,7 +17388,7 @@
     237
    ],
    "verdict": "gap",
-   "order": 5,
+   "order": 6,
    "prerequisites": []
   },
   {
@@ -17388,7 +17408,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 6,
+   "order": 7,
    "prerequisites": []
   },
   {
@@ -17408,7 +17428,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 7,
+   "order": 8,
    "prerequisites": []
   },
   {
@@ -17428,7 +17448,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 8,
+   "order": 9,
    "prerequisites": []
   },
   {
@@ -17448,7 +17468,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 9,
+   "order": 10,
    "prerequisites": []
   },
   {
@@ -17468,7 +17488,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 10,
+   "order": 11,
    "prerequisites": []
   },
   {
@@ -17488,7 +17508,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 11,
+   "order": 12,
    "prerequisites": []
   },
   {
@@ -17508,7 +17528,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 12,
+   "order": 13,
    "prerequisites": []
   },
   {
@@ -17528,7 +17548,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 13,
+   "order": 14,
    "prerequisites": []
   },
   {
@@ -17548,7 +17568,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 14,
+   "order": 15,
    "prerequisites": []
   },
   {
@@ -17571,7 +17591,7 @@
     247
    ],
    "verdict": "gap",
-   "order": 15,
+   "order": 16,
    "prerequisites": []
   },
   {
@@ -17592,7 +17612,27 @@
     245
    ],
    "verdict": "gap",
-   "order": 16,
+   "order": 17,
+   "prerequisites": []
+  },
+  {
+   "id": "K:how-needs-and-wants-are-met",
+   "grade": "K",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell needs (food, water, clothes, a home) from wants and how a family meets them: buy at a store, grow in a garden, make by sewing, build, or save money",
+   "code": "D2.Geo.8.K-2",
+   "types": [
+    "K-814"
+   ],
+   "families": [
+    "money"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 18,
    "prerequisites": []
   },
   {
@@ -17615,7 +17655,7 @@
     236
    ],
    "verdict": "gap",
-   "order": 17,
+   "order": 19,
    "prerequisites": []
   },
   {
@@ -17635,7 +17675,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 18,
+   "order": 20,
    "prerequisites": []
   },
   {
@@ -17655,7 +17695,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 19,
+   "order": 21,
    "prerequisites": []
   },
   {
@@ -17675,7 +17715,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 20,
+   "order": 22,
    "prerequisites": []
   },
   {
@@ -17695,7 +17735,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 21,
+   "order": 23,
+   "prerequisites": []
+  },
+  {
+   "id": "K:the-two-pledges",
+   "grade": "K",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Say the Pledge of Allegiance line by line with picture cues and stand for a pledge (stand up, face the flag, right hand over the heart); hear the Pledge to the Texas Flag and tell the two flags apart",
+   "code": "TEKS SS.K.9.B",
+   "types": [
+    "K-811"
+   ],
+   "families": [
+    "family"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 24,
+   "prerequisites": []
+  },
+  {
+   "id": "K:patriotic-holidays",
+   "grade": "K",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Name the national patriotic holidays (Independence Day, Presidents' Day, Veterans Day, Constitution Day) and what each remembers, and the customs of the Fourth of July (parades, flags, picnics, fireworks)",
+   "code": "D2.Geo.6.K-2",
+   "types": [
+    "K-810"
+   ],
+   "families": [
+    "family"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 25,
    "prerequisites": []
   },
   {
@@ -17715,7 +17795,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 22,
+   "order": 26,
+   "prerequisites": []
+  },
+  {
+   "id": "K:helpers-who-keep-rules",
+   "grade": "K",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Name the grown-ups who make sure rules are kept (a teacher, a crossing guard, a police officer, a bus driver, a librarian, a coach) and tell what each does so everyone is safe and treated fairly",
+   "code": "D2.Civ.1.K-2",
+   "types": [
+    "K-813"
+   ],
+   "families": [
+    "family"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 27,
    "prerequisites": []
   },
   {
@@ -17735,7 +17835,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 23,
+   "order": 28,
    "prerequisites": []
   },
   {
@@ -17760,7 +17860,67 @@
     266
    ],
    "verdict": "gap",
-   "order": 24,
+   "order": 29,
+   "prerequisites": []
+  },
+  {
+   "id": "1:where-in-the-classroom",
+   "grade": "1",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Read a classroom map and tell where things are with spatial words (just left of, just right of, next to, between), and describe where one's seat is",
+   "code": "D2.Geo.2.K-2",
+   "types": [
+    "G1-852"
+   ],
+   "families": [
+    "maps"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 30,
+   "prerequisites": []
+  },
+  {
+   "id": "1:texas-us-map-globe",
+   "grade": "1",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Find Texas, the United States, Canada and Mexico on a map and the United States, South America and the oceans on a globe, and write one's town, state and country",
+   "code": "D2.Geo.3.K-2",
+   "types": [
+    "G1-853"
+   ],
+   "families": [
+    "maps"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 31,
+   "prerequisites": []
+  },
+  {
+   "id": "1:landforms-water-weather",
+   "grade": "1",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Sort landforms, bodies of water and weather, name a resource people use (soil, wind), and describe one's own place",
+   "code": "D2.Geo.6.K-2",
+   "types": [
+    "G1-854"
+   ],
+   "families": [
+    "maps"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 32,
    "prerequisites": []
   },
   {
@@ -17781,7 +17941,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 25,
+   "order": 33,
    "prerequisites": []
   },
   {
@@ -17801,7 +17961,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 26,
+   "order": 34,
    "prerequisites": []
   },
   {
@@ -17823,7 +17983,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 27,
+   "order": 35,
    "prerequisites": []
   },
   {
@@ -17843,7 +18003,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 28,
+   "order": 36,
    "prerequisites": []
   },
   {
@@ -17863,7 +18023,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 29,
+   "order": 37,
    "prerequisites": []
   },
   {
@@ -17883,7 +18043,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 30,
+   "order": 38,
    "prerequisites": []
   },
   {
@@ -17903,7 +18063,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 31,
+   "order": 39,
    "prerequisites": []
   },
   {
@@ -17923,7 +18083,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 32,
+   "order": 40,
    "prerequisites": []
   },
   {
@@ -17946,7 +18106,47 @@
     237
    ],
    "verdict": "gap",
-   "order": 33,
+   "order": 41,
+   "prerequisites": []
+  },
+  {
+   "id": "1:family-celebrations-traditions",
+   "grade": "1",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Compare how two families celebrate a holiday (what both do, what only one does), tell what a tradition is, and why traditions and a family language matter",
+   "code": "D2.Geo.6.K-2",
+   "types": [
+    "G1-845"
+   ],
+   "families": [
+    "family"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 42,
+   "prerequisites": []
+  },
+  {
+   "id": "1:how-families-meet-needs",
+   "grade": "1",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Sort how families meet the needs for food, clothing and shelter (grow or buy, sew or buy, rent, buy or build) and tell how families meet the same need in different ways",
+   "code": "D2.Geo.8.K-2",
+   "types": [
+    "G1-846"
+   ],
+   "families": [
+    "family"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 43,
    "prerequisites": []
   },
   {
@@ -17966,7 +18166,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 34,
+   "order": 44,
    "prerequisites": []
   },
   {
@@ -17987,7 +18187,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 35,
+   "order": 45,
    "prerequisites": []
   },
   {
@@ -18007,7 +18207,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 36,
+   "order": 46,
+   "prerequisites": []
+  },
+  {
+   "id": "1:inventions-changed-family-life",
+   "grade": "1",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell what Alexander Graham Bell, Thomas Edison and Garrett Morgan invented, sort long ago from today at home, and say how each invention changed family life",
+   "code": "D2.His.2.K-2",
+   "types": [
+    "G1-847"
+   ],
+   "families": [
+    "family"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 47,
    "prerequisites": []
   },
   {
@@ -18027,7 +18247,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 37,
+   "order": 48,
    "prerequisites": []
   },
   {
@@ -18049,7 +18269,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 38,
+   "order": 49,
    "prerequisites": []
   },
   {
@@ -18069,7 +18289,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 39,
+   "order": 50,
    "prerequisites": []
   },
   {
@@ -18089,7 +18309,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 40,
+   "order": 51,
    "prerequisites": []
   },
   {
@@ -18109,7 +18329,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 41,
+   "order": 52,
    "prerequisites": []
   },
   {
@@ -18129,7 +18349,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 42,
+   "order": 53,
    "prerequisites": []
   },
   {
@@ -18149,7 +18369,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 43,
+   "order": 54,
+   "prerequisites": []
+  },
+  {
+   "id": "1:folktales-and-legends",
+   "grade": "1",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Read a folktale or legend (Johnny Appleseed, the bluebonnet) and tell what it explains and what it shows about the beliefs and traditions of the people who told it",
+   "code": "D2.Geo.6.K-2",
+   "types": [
+    "G1-851"
+   ],
+   "families": [
+    "family"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 55,
    "prerequisites": []
   },
   {
@@ -18171,7 +18411,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 44,
+   "order": 56,
    "prerequisites": []
   },
   {
@@ -18191,7 +18431,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 45,
+   "order": 57,
    "prerequisites": []
   },
   {
@@ -18211,7 +18451,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 46,
+   "order": 58,
    "prerequisites": []
   },
   {
@@ -18231,7 +18471,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 47,
+   "order": 59,
+   "prerequisites": []
+  },
+  {
+   "id": "1:the-two-pledges",
+   "grade": "1",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Read the Pledge of Allegiance and the Pledge to the Texas Flag together and tell what their words mean (pledge allegiance, indivisible, liberty, justice for all, thee)",
+   "code": "D2.Civ.8.K-2",
+   "types": [
+    "G1-849"
+   ],
+   "families": [
+    "family"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 60,
+   "prerequisites": []
+  },
+  {
+   "id": "1:anthems-mottoes-customs",
+   "grade": "1",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell the anthem, song, motto and symbols of the United States from those of Texas and how patriotic customs show freedom and individualism",
+   "code": "D2.Civ.8.K-2",
+   "types": [
+    "G1-850"
+   ],
+   "families": [
+    "family"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 61,
    "prerequisites": []
   },
   {
@@ -18251,7 +18531,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 48,
+   "order": 62,
+   "prerequisites": []
+  },
+  {
+   "id": "1:houston-and-washington",
+   "grade": "1",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Compare the lives of Sam Houston and George Washington: what each did, what both did",
+   "code": "TEKS SS.1.2.B",
+   "types": [
+    "G1-848"
+   ],
+   "families": [
+    "family"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 63,
    "prerequisites": []
   },
   {
@@ -18271,7 +18571,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 49,
+   "order": 64,
+   "prerequisites": []
+  },
+  {
+   "id": "1:many-jobs-one-good",
+   "grade": "1",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell what each worker does to bring bread or milk to the table, put the steps from farm to table in order, and tell goods from services",
+   "code": "D2.Eco.3.K-2",
+   "types": [
+    "G1-855"
+   ],
+   "families": [
+    "money"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 65,
    "prerequisites": []
   },
   {
@@ -18291,7 +18611,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 50,
+   "order": 66,
    "prerequisites": []
   },
   {
@@ -18311,7 +18631,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 51,
+   "order": 67,
    "prerequisites": []
   },
   {
@@ -18335,7 +18655,47 @@
     286
    ],
    "verdict": "gap",
-   "order": 52,
+   "order": 68,
+   "prerequisites": []
+  },
+  {
+   "id": "2:map-key-route",
+   "grade": "2",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Read a town map with a key and a route (start, end, places passed) and make a map of one's home or school with a key and a route",
+   "code": "D2.Geo.1.K-2",
+   "types": [
+    "G2-833"
+   ],
+   "families": [
+    "maps"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 69,
+   "prerequisites": []
+  },
+  {
+   "id": "2:capitals-and-neighbors",
+   "grade": "2",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Find Texas, Austin, the United States, Washington, D.C., Canada and Mexico on a map and a globe, and describe where we live",
+   "code": "D2.Geo.3.K-2",
+   "types": [
+    "G2-834"
+   ],
+   "families": [
+    "maps"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 70,
    "prerequisites": []
   },
   {
@@ -18356,7 +18716,7 @@
     287
    ],
    "verdict": "gap",
-   "order": 53,
+   "order": 71,
    "prerequisites": []
   },
   {
@@ -18376,7 +18736,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 54,
+   "order": 72,
    "prerequisites": []
   },
   {
@@ -18396,7 +18756,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 55,
+   "order": 73,
    "prerequisites": []
   },
   {
@@ -18418,7 +18778,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 56,
+   "order": 74,
    "prerequisites": []
   },
   {
@@ -18438,7 +18798,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 57,
+   "order": 75,
    "prerequisites": []
   },
   {
@@ -18458,7 +18818,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 58,
+   "order": 76,
    "prerequisites": []
   },
   {
@@ -18478,7 +18838,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 59,
+   "order": 77,
    "prerequisites": []
   },
   {
@@ -18498,7 +18858,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 60,
+   "order": 78,
    "prerequisites": []
   },
   {
@@ -18518,7 +18878,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 61,
+   "order": 79,
    "prerequisites": []
   },
   {
@@ -18538,7 +18898,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 62,
+   "order": 80,
+   "prerequisites": []
+  },
+  {
+   "id": "2:class-vote-tally",
+   "grade": "2",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Read a class vote in tally marks (most, fewest, how many more, how many in all, more than half) and tell why voting is a fair way for a group to decide",
+   "code": "D2.Civ.11.K-2",
+   "types": [
+    "G2-826"
+   ],
+   "families": [
+    "family"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 81,
    "prerequisites": []
   },
   {
@@ -18558,7 +18938,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 63,
+   "order": 82,
    "prerequisites": []
   },
   {
@@ -18578,7 +18958,107 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 64,
+   "order": 83,
+   "prerequisites": []
+  },
+  {
+   "id": "2:past-present-future",
+   "grade": "2",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Sort sentences into past, present and future by their time words, tell historical times from present times, and order events by their years",
+   "code": "D2.His.1.K-2",
+   "types": [
+    "G2-831"
+   ],
+   "families": [
+    "family"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 84,
+   "prerequisites": []
+  },
+  {
+   "id": "2:make-a-timeline",
+   "grade": "2",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Read a timeline (which came first, the year of an event, how many years apart) and make a timeline of one's own life or of the school year",
+   "code": "D2.His.1.K-2",
+   "types": [
+    "G2-832"
+   ],
+   "families": [
+    "family"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 85,
+   "prerequisites": []
+  },
+  {
+   "id": "2:technology-then-now",
+   "grade": "2",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Sort technology into communication, transportation and recreation and tell how inventions changed the way people meet their needs",
+   "code": "D2.His.2.K-2",
+   "types": [
+    "G2-830"
+   ],
+   "families": [
+    "family"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 86,
+   "prerequisites": []
+  },
+  {
+   "id": "2:marshall-rangel-roosevelt",
+   "grade": "2",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell what Thurgood Marshall, Irma Rangel and Theodore Roosevelt did for Texas and the nation",
+   "code": "D2.Civ.14.K-2",
+   "types": [
+    "G2-828"
+   ],
+   "families": [
+    "family"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 87,
+   "prerequisites": []
+  },
+  {
+   "id": "2:good-citizens-in-history",
+   "grade": "2",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell how Paul Revere, Abigail Adams, the WASPs, the Navajo Code Talkers and Sojourner Truth showed good citizenship",
+   "code": "D2.Civ.14.K-2",
+   "types": [
+    "G2-829"
+   ],
+   "families": [
+    "family"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 88,
    "prerequisites": []
   },
   {
@@ -18600,7 +19080,7 @@
     237
    ],
    "verdict": "gap",
-   "order": 65,
+   "order": 89,
    "prerequisites": []
   },
   {
@@ -18620,7 +19100,107 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 66,
+   "order": 90,
+   "prerequisites": []
+  },
+  {
+   "id": "2:why-we-celebrate",
+   "grade": "2",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell why we celebrate Veterans Day, Memorial Day, Independence Day, Labor Day, Thanksgiving, Texas Independence Day and Juneteenth, and why a celebration matters",
+   "code": "D2.Geo.6.K-2",
+   "types": [
+    "G2-820"
+   ],
+   "families": [
+    "family"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 91,
+   "prerequisites": []
+  },
+  {
+   "id": "2:landmarks",
+   "grade": "2",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell monuments (built to honor people or remember events) from government buildings (where leaders work) and why a landmark is important",
+   "code": "D2.Civ.5.K-2 / D2.Geo.6.K-2",
+   "types": [
+    "G2-821"
+   ],
+   "families": [
+    "family"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 92,
+   "prerequisites": []
+  },
+  {
+   "id": "2:the-two-pledges",
+   "grade": "2",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Say the two pledges together and tell what each word means (pledge, allegiance, Republic, indivisible, liberty, justice, honor), and explain a line in one's own words",
+   "code": "D2.Civ.8.K-2",
+   "types": [
+    "G2-824"
+   ],
+   "families": [
+    "family"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 93,
+   "prerequisites": []
+  },
+  {
+   "id": "2:patriotic-songs",
+   "grade": "2",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Sing or read the first verse of \"America the Beautiful\" and \"The Star-Spangled Banner,\" tell what their words mean and who wrote them, and which one is the national anthem",
+   "code": "TEKS SS.2.11.B",
+   "types": [
+    "G2-825"
+   ],
+   "families": [
+    "family"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 94,
+   "prerequisites": []
+  },
+  {
+   "id": "2:symbols-of-freedom",
+   "grade": "2",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell what American symbols and customs are and which idea each shows: freedom, individualism or inventiveness",
+   "code": "D2.Civ.8.K-2",
+   "types": [
+    "G2-827"
+   ],
+   "families": [
+    "family"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 95,
    "prerequisites": []
   },
   {
@@ -18640,7 +19220,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 67,
+   "order": 96,
    "prerequisites": []
   },
   {
@@ -18660,7 +19240,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 68,
+   "order": 97,
    "prerequisites": []
   },
   {
@@ -18680,7 +19260,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 69,
+   "order": 98,
    "prerequisites": []
   },
   {
@@ -18700,7 +19280,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 70,
+   "order": 99,
+   "prerequisites": []
+  },
+  {
+   "id": "2:earn-spend-save",
+   "grade": "2",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell earning, spending and saving, solve problems about saving toward a goal, and choose wisely when money is short",
+   "code": "D2.Eco.10.K-2 / D2.Eco.2.K-2",
+   "types": [
+    "G2-836"
+   ],
+   "families": [
+    "money"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 100,
    "prerequisites": []
   },
   {
@@ -18720,7 +19320,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 71,
+   "order": 101,
    "prerequisites": []
   },
   {
@@ -18740,7 +19340,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 72,
+   "order": 102,
    "prerequisites": []
   },
   {
@@ -18760,7 +19360,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 73,
+   "order": 103,
    "prerequisites": []
   },
   {
@@ -18780,7 +19380,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 74,
+   "order": 104,
+   "prerequisites": []
+  },
+  {
+   "id": "2:mayor-governor-president",
+   "grade": "2",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell what the mayor, the governor and the president do, tell elected from appointed officials, and write the names of today's mayor, governor and president",
+   "code": "D2.Civ.1.K-2",
+   "types": [
+    "G2-822"
+   ],
+   "families": [
+    "family"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 105,
    "prerequisites": []
   },
   {
@@ -18800,7 +19420,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 75,
+   "order": 106,
    "prerequisites": []
   },
   {
@@ -18820,7 +19440,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 76,
+   "order": 107,
    "prerequisites": []
   },
   {
@@ -18840,7 +19460,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 77,
+   "order": 108,
+   "prerequisites": []
+  },
+  {
+   "id": "2:producers-consumers",
+   "grade": "2",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell producing (making goods or giving services) from consuming (buying or using them) and explain how most people are both",
+   "code": "TEKS SS.2.7.A / SS.2.7.B",
+   "types": [
+    "G2-835"
+   ],
+   "families": [
+    "money"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 109,
+   "prerequisites": []
+  },
+  {
+   "id": "2:resource-to-product",
+   "grade": "2",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Match natural resources to products and put in order the steps that turn cotton into a T-shirt or a tree into paper",
+   "code": "TEKS SS.2.7.C",
+   "types": [
+    "G2-837"
+   ],
+   "families": [
+    "money"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 110,
    "prerequisites": []
   },
   {
@@ -18860,7 +19520,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 78,
+   "order": 111,
    "prerequisites": []
   },
   {
@@ -18880,7 +19540,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 79,
+   "order": 112,
    "prerequisites": []
   },
   {
@@ -18900,7 +19560,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 80,
+   "order": 113,
    "prerequisites": []
   },
   {
@@ -18920,7 +19580,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 81,
+   "order": 114,
    "prerequisites": []
   },
   {
@@ -18940,7 +19600,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 82,
+   "order": 115,
+   "prerequisites": []
+  },
+  {
+   "id": "2:service-to-community",
+   "grade": "2",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell good citizenship from acts that are not, put the steps of a service project in order (a food drive, a park cleanup), and plan one",
+   "code": "D2.Civ.2.K-2",
+   "types": [
+    "G2-823"
+   ],
+   "families": [
+    "family"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 116,
    "prerequisites": []
   },
   {
@@ -18960,7 +19640,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 83,
+   "order": 117,
    "prerequisites": []
   },
   {
@@ -18980,7 +19660,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 84,
+   "order": 118,
    "prerequisites": []
   },
   {
@@ -19002,7 +19682,7 @@
     287
    ],
    "verdict": "gap",
-   "order": 85,
+   "order": 119,
    "prerequisites": []
   },
   {
@@ -19023,7 +19703,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 86,
+   "order": 120,
    "prerequisites": []
   },
   {
@@ -19043,7 +19723,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 87,
+   "order": 121,
    "prerequisites": []
   },
   {
@@ -19063,7 +19743,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 88,
+   "order": 122,
+   "prerequisites": []
+  },
+  {
+   "id": "3:communities-meet-needs",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Read a table comparing how two communities meet their needs (government, education, communication, transportation, recreation) and compare one's own community with one of them",
+   "code": "D2.Geo.4.3-5",
+   "types": [
+    "G3-900"
+   ],
+   "families": [
+    "maps"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 123,
    "prerequisites": []
   },
   {
@@ -19083,7 +19783,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 89,
+   "order": 124,
    "prerequisites": []
   },
   {
@@ -19103,7 +19803,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 90,
+   "order": 125,
    "prerequisites": []
   },
   {
@@ -19123,7 +19823,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 91,
+   "order": 126,
    "prerequisites": []
   },
   {
@@ -19143,7 +19843,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 92,
+   "order": 127,
    "prerequisites": []
   },
   {
@@ -19163,7 +19863,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 93,
+   "order": 128,
    "prerequisites": []
   },
   {
@@ -19183,7 +19883,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 94,
+   "order": 129,
    "prerequisites": []
   },
   {
@@ -19205,7 +19905,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 95,
+   "order": 130,
+   "prerequisites": []
+  },
+  {
+   "id": "3:consent-of-the-governed",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell what consent of the governed means, sort examples of consent from no consent, and explain why choosing leaders is fair",
+   "code": "D2.Civ.5.3-5",
+   "types": [
+    "G3-897"
+   ],
+   "families": [
+    "family"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 131,
    "prerequisites": []
   },
   {
@@ -19225,7 +19945,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 96,
+   "order": 132,
    "prerequisites": []
   },
   {
@@ -19245,7 +19965,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 97,
+   "order": 133,
    "prerequisites": []
   },
   {
@@ -19265,7 +19985,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 98,
+   "order": 134,
    "prerequisites": []
   },
   {
@@ -19285,7 +20005,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 99,
+   "order": 135,
    "prerequisites": []
   },
   {
@@ -19305,7 +20025,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 100,
+   "order": 136,
    "prerequisites": []
   },
   {
@@ -19325,7 +20045,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 101,
+   "order": 137,
    "prerequisites": []
   },
   {
@@ -19345,7 +20065,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 102,
+   "order": 138,
    "prerequisites": []
   },
   {
@@ -19365,7 +20085,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 103,
+   "order": 139,
+   "prerequisites": []
+  },
+  {
+   "id": "3:community-builders",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell how L'Enfant, Banneker, Franklin, Boone, the Founding Fathers and Stephen F. Austin shaped, expanded or created communities",
+   "code": "D2.His.3.3-5",
+   "types": [
+    "G3-890"
+   ],
+   "families": [
+    "family"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 140,
+   "prerequisites": []
+  },
+  {
+   "id": "3:breakthroughs",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell what Salk, Pasteur, McCormick, Gates and Kilby created or discovered and how computers, pasteurization and vaccines changed communities",
+   "code": "D2.His.14.3-5",
+   "types": [
+    "G3-892"
+   ],
+   "families": [
+    "family"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 141,
    "prerequisites": []
   },
   {
@@ -19385,7 +20145,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 104,
+   "order": 142,
+   "prerequisites": []
+  },
+  {
+   "id": "3:heroes",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell the heroic deeds of Hector P. Garcia, James A. Lovell, the Four Chaplains, Harriet Tubman and Todd Beamer, and name a hero of one's community",
+   "code": "D2.Civ.8.3-5",
+   "types": [
+    "G3-899"
+   ],
+   "families": [
+    "family"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 143,
    "prerequisites": []
   },
   {
@@ -19405,7 +20185,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 105,
+   "order": 144,
    "prerequisites": []
   },
   {
@@ -19425,7 +20205,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 106,
+   "order": 145,
    "prerequisites": []
   },
   {
@@ -19445,7 +20225,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 107,
+   "order": 146,
    "prerequisites": []
   },
   {
@@ -19465,7 +20245,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 108,
+   "order": 147,
+   "prerequisites": []
+  },
+  {
+   "id": "3:budget",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell earning, spending, saving and donating, solve problems about what is left and how long saving takes, and make a simple budget whose parts add up to the whole",
+   "code": "D2.Eco.1.3-5",
+   "types": [
+    "G3-894"
+   ],
+   "families": [
+    "money"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 148,
    "prerequisites": []
   },
   {
@@ -19485,7 +20285,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 109,
+   "order": 149,
+   "prerequisites": []
+  },
+  {
+   "id": "3:business-founders",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell what Henry Ford, Sam Walton, Madam C. J. Walker and Texas entrepreneurs started and how new businesses help a community",
+   "code": "TEKS SS.3.6.D",
+   "types": [
+    "G3-896"
+   ],
+   "families": [
+    "money"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 150,
    "prerequisites": []
   },
   {
@@ -19505,7 +20325,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 110,
+   "order": 151,
    "prerequisites": []
   },
   {
@@ -19525,7 +20345,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 111,
+   "order": 152,
    "prerequisites": []
   },
   {
@@ -19545,7 +20365,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 112,
+   "order": 153,
    "prerequisites": []
   },
   {
@@ -19566,7 +20386,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 113,
+   "order": 154,
    "prerequisites": []
   },
   {
@@ -19586,7 +20406,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 114,
+   "order": 155,
    "prerequisites": []
   },
   {
@@ -19606,7 +20426,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 115,
+   "order": 156,
    "prerequisites": []
   },
   {
@@ -19626,7 +20446,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 116,
+   "order": 157,
+   "prerequisites": []
+  },
+  {
+   "id": "3:nonprofits-civic-groups",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell how nonprofit and civic groups serve the common good, tell a nonprofit from a business, and plan how a class can help one",
+   "code": "D2.Civ.6.3-5",
+   "types": [
+    "G3-898"
+   ],
+   "families": [
+    "family"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 158,
    "prerequisites": []
   },
   {
@@ -19646,7 +20486,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 117,
+   "order": 159,
+   "prerequisites": []
+  },
+  {
+   "id": "3:supply-demand-scarcity",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell scarcity from enough for everyone and explain how supply and demand change a price",
+   "code": "TEKS SS.3.6.A / SS.3.6.B",
+   "types": [
+    "G3-895"
+   ],
+   "families": [
+    "money"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 160,
    "prerequisites": []
   },
   {
@@ -19666,7 +20526,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 118,
+   "order": 161,
    "prerequisites": []
   },
   {
@@ -19686,7 +20546,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 119,
+   "order": 162,
    "prerequisites": []
   },
   {
@@ -19706,7 +20566,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 120,
+   "order": 163,
+   "prerequisites": []
+  },
+  {
+   "id": "3:cultural-celebrations",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell why cultural celebrations of Texas communities are important, compare two celebrations in a table, and compare one with a celebration of one's own community",
+   "code": "TEKS SS.3.10.A / SS.3.10.B",
+   "types": [
+    "G3-891"
+   ],
+   "families": [
+    "family"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 164,
    "prerequisites": []
   },
   {
@@ -19726,7 +20606,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 121,
+   "order": 165,
    "prerequisites": []
   },
   {
@@ -19746,7 +20626,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 122,
+   "order": 166,
    "prerequisites": []
   },
   {
@@ -19766,7 +20646,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 123,
+   "order": 167,
    "prerequisites": []
   },
   {
@@ -19777,16 +20657,18 @@
    "skill": "Read a timeline in years, decades and centuries and calculate with them",
    "code": "READINESS:timeline-decades",
    "types": [
-    "G3-733"
+    "G3-733",
+    "G3-893"
    ],
    "families": [
+    "family",
     "science-sequence"
    ],
    "activities": [],
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 124,
+   "order": 168,
    "prerequisites": []
   },
   {
@@ -19806,7 +20688,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 125,
+   "order": 169,
    "prerequisites": []
   },
   {

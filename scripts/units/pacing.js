@@ -58,7 +58,12 @@ const SUBJECT_SESSIONS = { science: 3, social: 2, health: 1, sachunterricht: 3 }
 // and 41 weeks, longer than a school year.
 // Grades 2 and 3 (2026-12-15, curriculum batch T3): the same 90-120 minute block, one double day a week (6 sessions);
 // without it the two plans ran 36 and 34 weeks, now 30 each.
-const GRADE_SESSIONS = { 'en:health:K': 2, 'en:health:1': 2, 'en:health:2': 2, 'en:health:3': 2, 'en:social:3': 3, 'en:literacy:K': 6, 'en:literacy:1': 7, 'en:literacy:2': 6, 'en:literacy:3': 6 };
+// English social studies (2026-12-15, Texas batch TX2): the Texas TEKS social studies lines are taught as lessons of
+// their own, so social studies runs more often, as Texas schools keep it (it alternates with science): on average 2.25
+// sessions a week in Kindergarten (two, three every fourth week), 2.75 in Grade 1 (three, two every fourth week), 3.25
+// in Grade 2 and 3.75 in Grade 3 (three or four). The averages fill each year's teaching weeks (28, Grade 3 29) without
+// passing the weeks the grade has sub days for: K 29, G1 30, G2 32, G3 30 weeks (at 2-3 a week they ran 33, 40, 51, 37).
+const GRADE_SESSIONS = { 'en:health:K': 2, 'en:health:1': 2, 'en:health:2': 2, 'en:health:3': 2, 'en:social:K': 2.25, 'en:social:1': 2.75, 'en:social:2': 3.25, 'en:social:3': 3.75, 'en:literacy:K': 6, 'en:literacy:1': 7, 'en:literacy:2': 6, 'en:literacy:3': 6 };
 const sessionsAWeek = (grade, ctx) => {
   if (ctx && GRADE_SESSIONS[ctx.loc + ':' + ctx.subject + ':' + grade]) return GRADE_SESSIONS[ctx.loc + ':' + ctx.subject + ':' + grade];
   if (ctx && SUBJECT_SESSIONS[ctx.subject]) return SUBJECT_SESSIONS[ctx.subject];

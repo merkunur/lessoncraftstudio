@@ -7003,7 +7003,7 @@
    "subject": "social",
    "title": "Me and My School",
    "metaTitle": "Kindergarten Social Studies Lesson Plans: Me and My School",
-   "metaDescription": "A Kindergarten social studies unit: 4 lessons on our class rules, taking turns and sharing, the helpers at our school, and our classroom seen from above.",
+   "metaDescription": "A Kindergarten social studies unit: 6 lessons on class rules, taking turns, school helpers, who keeps the rules, our classroom from above, and a school map.",
    "lessons": [
     {
      "point": "K:class-rules",
@@ -7024,14 +7024,26 @@
      ]
     },
     {
+     "point": "K:helpers-who-keep-rules",
+     "types": [
+      "K-813"
+     ]
+    },
+    {
      "point": "K:birds-eye-view",
      "types": [
       "K-377",
       "K-563"
      ]
+    },
+    {
+     "point": "K:places-on-the-school-map",
+     "types": [
+      "K-812"
+     ]
     }
    ],
-   "weeks": 6
+   "weeks": 7
   },
   {
    "id": "k-my-family",
@@ -7069,7 +7081,7 @@
      ]
     }
    ],
-   "weeks": 6
+   "weeks": 5
   },
   {
    "id": "k-helpers-needs-wants",
@@ -7079,7 +7091,7 @@
    "subject": "social",
    "title": "Helpers, Needs and Wants",
    "metaTitle": "Community Helpers, Needs, Wants: Kindergarten Lesson Plans",
-   "metaDescription": "A Kindergarten social studies unit: 4 lessons on community helpers and their tools, needs and wants, making a choice, and goods and services.",
+   "metaDescription": "A Kindergarten social studies unit: 5 lessons on community helpers, needs and wants, how families meet them, making a choice, and goods and services.",
    "lessons": [
     {
      "point": "K:community-helpers",
@@ -7091,6 +7103,12 @@
      "point": "K:wants-needs",
      "types": [
       "K-212"
+     ]
+    },
+    {
+     "point": "K:how-needs-and-wants-are-met",
+     "types": [
+      "K-814"
      ]
     },
     {
@@ -7116,12 +7134,24 @@
    "subject": "social",
    "title": "Our Country and Being Fair",
    "metaTitle": "Our Country and Being Fair: Kindergarten Social Studies Unit",
-   "metaDescription": "A Kindergarten social studies unit: 4 lessons on the United States and its flag, Martin Luther King Jr., being fair to everyone, and a class vote.",
+   "metaDescription": "A Kindergarten social studies unit: 6 lessons on our flag, the Pledge of Allegiance, patriotic holidays, Martin Luther King Jr., being fair, and a class vote.",
    "lessons": [
     {
      "point": "K:our-flag",
      "types": [
       "K-719"
+     ]
+    },
+    {
+     "point": "K:the-two-pledges",
+     "types": [
+      "K-811"
+     ]
+    },
+    {
+     "point": "K:patriotic-holidays",
+     "types": [
+      "K-810"
      ]
     },
     {
@@ -7143,7 +7173,7 @@
      ]
     }
    ],
-   "weeks": 6
+   "weeks": 7
   },
   {
    "id": "k-maps-places-getting-around",
@@ -7181,7 +7211,7 @@
      ]
     }
    ],
-   "weeks": 6
+   "weeks": 5
   },
   {
    "id": "g1-rules-and-good-citizens",
@@ -7218,7 +7248,7 @@
      ]
     }
    ],
-   "weeks": 6
+   "weeks": 4
   },
   {
    "id": "g1-families-long-ago-and-today",
@@ -7228,13 +7258,25 @@
    "subject": "social",
    "title": "Families Long Ago and Today",
    "metaTitle": "Families Long Ago and Today: Grade 1 Social Studies Unit",
-   "metaDescription": "A Grade 1 social studies unit: 5 lessons on family generations, my own timeline, clues in an old postcard, asking someone older, and school long ago and today.",
+   "metaDescription": "A Grade 1 social studies unit: 8 lessons on generations, traditions, meeting needs, my timeline, an old postcard, interviews, school long ago, and inventions.",
    "lessons": [
     {
      "point": "1:family-generations",
      "types": [
       "G1-385",
       "G1-386"
+     ]
+    },
+    {
+     "point": "1:family-celebrations-traditions",
+     "types": [
+      "G1-845"
+     ]
+    },
+    {
+     "point": "1:how-families-meet-needs",
+     "types": [
+      "G1-846"
      ]
     },
     {
@@ -7260,6 +7302,12 @@
      "types": [
       "G1-658"
      ]
+    },
+    {
+     "point": "1:inventions-changed-family-life",
+     "types": [
+      "G1-847"
+     ]
     }
    ],
    "weeks": 7
@@ -7272,7 +7320,7 @@
    "subject": "social",
    "title": "Maps and Places",
    "metaTitle": "Grade 1 Social Studies Lesson Plans: Maps and Places",
-   "metaDescription": "A Grade 1 social studies unit: 4 lessons on reading a map key and making a map, city, suburb and small town, work that fits the land, and caring for places.",
+   "metaDescription": "A Grade 1 social studies unit: 7 lessons on map keys, a classroom map, maps and globes, landforms and weather, city and town, work and land, and caring.",
    "lessons": [
     {
      "point": "1:map-key",
@@ -7282,6 +7330,24 @@
       "G1-530"
      ],
      "days": 3
+    },
+    {
+     "point": "1:where-in-the-classroom",
+     "types": [
+      "G1-852"
+     ]
+    },
+    {
+     "point": "1:texas-us-map-globe",
+     "types": [
+      "G1-853"
+     ]
+    },
+    {
+     "point": "1:landforms-water-weather",
+     "types": [
+      "G1-854"
+     ]
     },
     {
      "point": "1:city-suburb-town",
@@ -7302,7 +7368,7 @@
      ]
     }
    ],
-   "weeks": 6
+   "weeks": 7
   },
   {
    "id": "g1-our-country-symbols-stories",
@@ -7312,7 +7378,7 @@
    "subject": "social",
    "title": "Our Country's Symbols and Stories",
    "metaTitle": "American Symbols and Stories: Grade 1 Social Studies Unit",
-   "metaDescription": "A Grade 1 social studies unit: 4 lessons on the symbols of the United States, Washington and Lincoln, the Fourth of July, and people who made life fairer.",
+   "metaDescription": "A Grade 1 social studies unit: 8 lessons on U.S. symbols, the pledges, anthems and mottoes, Washington, Lincoln, Sam Houston, July 4, fairness, and legends.",
    "lessons": [
     {
      "point": "1:us-symbols",
@@ -7321,9 +7387,27 @@
      ]
     },
     {
+     "point": "1:the-two-pledges",
+     "types": [
+      "G1-849"
+     ]
+    },
+    {
+     "point": "1:anthems-mottoes-customs",
+     "types": [
+      "G1-850"
+     ]
+    },
+    {
      "point": "1:washington-lincoln",
      "types": [
       "G1-663"
+     ]
+    },
+    {
+     "point": "1:houston-and-washington",
+     "types": [
+      "G1-848"
      ]
     },
     {
@@ -7337,9 +7421,15 @@
      "types": [
       "G1-665"
      ]
+    },
+    {
+     "point": "1:folktales-and-legends",
+     "types": [
+      "G1-851"
+     ]
     }
    ],
-   "weeks": 6
+   "weeks": 7
   },
   {
    "id": "g1-goods-services-money",
@@ -7349,12 +7439,18 @@
    "subject": "social",
    "title": "Goods, Services and Money",
    "metaTitle": "Goods, Services and Money: Grade 1 Social Studies Unit",
-   "metaDescription": "A Grade 1 social studies unit: 4 lessons on goods and services near and far, jobs and earning money, prices at the market, and saving for a goal.",
+   "metaDescription": "A Grade 1 social studies unit: 5 lessons on goods and services, the many jobs behind one good, earning money, prices at the market, and saving for a goal.",
    "lessons": [
     {
      "point": "1:goods-services-near-far",
      "types": [
       "G1-666"
+     ]
+    },
+    {
+     "point": "1:many-jobs-one-good",
+     "types": [
+      "G1-855"
      ]
     },
     {
@@ -7376,7 +7472,7 @@
      ]
     }
    ],
-   "weeks": 6
+   "weeks": 5
   },
   {
    "id": "g2-our-class-and-community",
@@ -7386,12 +7482,18 @@
    "subject": "social",
    "title": "Our Class and Our Community",
    "metaTitle": "Our Class and Our Community: Grade 2 Social Studies Unit",
-   "metaDescription": "A Grade 2 social studies unit: 5 lessons on a class agreement, community laws, local, state and national government, its services, and working together in town.",
+   "metaDescription": "A Grade 2 social studies unit: 8 lessons on a class agreement, a class vote, laws, levels of government, our leaders, services, teamwork, and serving others.",
    "lessons": [
     {
      "point": "2:class-agreement",
      "types": [
       "G2-614"
+     ]
+    },
+    {
+     "point": "2:class-vote-tally",
+     "types": [
+      "G2-826"
      ]
     },
     {
@@ -7407,6 +7509,12 @@
      ]
     },
     {
+     "point": "2:mayor-governor-president",
+     "types": [
+      "G2-822"
+     ]
+    },
+    {
      "point": "2:government-services",
      "types": [
       "G2-617"
@@ -7417,9 +7525,58 @@
      "types": [
       "G2-757"
      ]
+    },
+    {
+     "point": "2:service-to-community",
+     "types": [
+      "G2-823"
+     ]
     }
    ],
-   "weeks": 7
+   "weeks": 6
+  },
+  {
+   "id": "g2-celebrations-landmarks-symbols",
+   "slug": "celebrations-landmarks-and-symbols-grade-2-social-studies-unit",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Celebrations, Landmarks and Symbols",
+   "metaTitle": "Holidays, Landmarks and Symbols: Grade 2 Social Studies",
+   "metaDescription": "A Grade 2 social studies unit: 5 lessons on our holidays, landmarks and monuments, the Pledge of Allegiance, patriotic songs, and symbols of freedom.",
+   "lessons": [
+    {
+     "point": "2:why-we-celebrate",
+     "types": [
+      "G2-820"
+     ]
+    },
+    {
+     "point": "2:landmarks",
+     "types": [
+      "G2-821"
+     ]
+    },
+    {
+     "point": "2:the-two-pledges",
+     "types": [
+      "G2-824"
+     ]
+    },
+    {
+     "point": "2:patriotic-songs",
+     "types": [
+      "G2-825"
+     ]
+    },
+    {
+     "point": "2:symbols-of-freedom",
+     "types": [
+      "G2-827"
+     ]
+    }
+   ],
+   "weeks": 4
   },
   {
    "id": "g2-maps-and-our-world",
@@ -7429,13 +7586,25 @@
    "subject": "social",
    "title": "Maps and Our World",
    "metaTitle": "Grade 2 Social Studies Lesson Plans: Maps and Our World",
-   "metaDescription": "A Grade 2 social studies unit: 4 lessons on north, south, east and west, the seven continents, how places change, and getting ready when disaster strikes.",
+   "metaDescription": "A Grade 2 social studies unit: 6 lessons on cardinal directions, a map with a route, capitals and neighbors, continents, how places change, and disasters.",
    "lessons": [
     {
      "point": "2:cardinal-directions",
      "types": [
       "G2-369",
       "G2-371"
+     ]
+    },
+    {
+     "point": "2:map-key-route",
+     "types": [
+      "G2-833"
+     ]
+    },
+    {
+     "point": "2:capitals-and-neighbors",
+     "types": [
+      "G2-834"
      ]
     },
     {
@@ -7457,7 +7626,7 @@
      ]
     }
    ],
-   "weeks": 6
+   "weeks": 5
   },
   {
    "id": "g2-communities-near-and-far",
@@ -7506,7 +7675,7 @@
      ]
     }
    ],
-   "weeks": 8
+   "weeks": 5
   },
   {
    "id": "g2-history-of-our-community",
@@ -7516,7 +7685,7 @@
    "subject": "social",
    "title": "History of Our Community",
    "metaTitle": "History of Our Community: Grade 2 Social Studies Unit",
-   "metaDescription": "A Grade 2 social studies unit: 4 lessons on aunts, cousins and grandparents, two stories of the same day, an old photograph, and why a town changed.",
+   "metaDescription": "A Grade 2 social studies unit: 9 lessons on family, two accounts, an old photo, a changing town, past and future, timelines, technology, and good citizens.",
    "lessons": [
     {
      "point": "2:family-relationships",
@@ -7541,6 +7710,36 @@
      "types": [
       "G2-626"
      ]
+    },
+    {
+     "point": "2:past-present-future",
+     "types": [
+      "G2-831"
+     ]
+    },
+    {
+     "point": "2:make-a-timeline",
+     "types": [
+      "G2-832"
+     ]
+    },
+    {
+     "point": "2:technology-then-now",
+     "types": [
+      "G2-830"
+     ]
+    },
+    {
+     "point": "2:marshall-rangel-roosevelt",
+     "types": [
+      "G2-828"
+     ]
+    },
+    {
+     "point": "2:good-citizens-in-history",
+     "types": [
+      "G2-829"
+     ]
     }
    ],
    "weeks": 6
@@ -7553,12 +7752,24 @@
    "subject": "social",
    "title": "Producers, Consumers and Money",
    "metaTitle": "Producers, Consumers and Money: Grade 2 Social Studies Unit",
-   "metaDescription": "A Grade 2 social studies unit: 4 lessons on tools and skills for the job, what it costs to make something, what banks do, and a three-session class market day.",
+   "metaDescription": "A Grade 2 social studies unit: 7 lessons on tools and skills, producers and consumers, resources to products, costs, banks, earning and saving, and a market.",
    "lessons": [
     {
      "point": "2:tools-and-skills",
      "types": [
       "G2-627"
+     ]
+    },
+    {
+     "point": "2:producers-consumers",
+     "types": [
+      "G2-835"
+     ]
+    },
+    {
+     "point": "2:resource-to-product",
+     "types": [
+      "G2-837"
      ]
     },
     {
@@ -7571,6 +7782,12 @@
      "point": "2:what-banks-do",
      "types": [
       "G2-629"
+     ]
+    },
+    {
+     "point": "2:earn-spend-save",
+     "types": [
+      "G2-836"
      ]
     },
     {
@@ -7591,12 +7808,18 @@
    "subject": "social",
    "title": "Citizens, Rules and Laws",
    "metaTitle": "Citizens, Rules and Laws: Grade 3 Social Studies Unit",
-   "metaDescription": "A Grade 3 social studies unit: 6 lessons on civic virtues, the Constitution, deciding together, changing laws, working together, and differing points of view.",
+   "metaDescription": "A Grade 3 social studies unit: 8 lessons on civic virtues, heroes, the Constitution, deciding together, changing laws, teamwork, nonprofits, and points of view.",
    "lessons": [
     {
      "point": "3:civic-virtues",
      "types": [
       "G3-612"
+     ]
+    },
+    {
+     "point": "3:heroes",
+     "types": [
+      "G3-899"
      ]
     },
     {
@@ -7624,6 +7847,12 @@
      ]
     },
     {
+     "point": "3:nonprofits-civic-groups",
+     "types": [
+      "G3-898"
+     ]
+    },
+    {
      "point": "3:see-a-question-differently",
      "types": [
       "G3-789"
@@ -7640,7 +7869,7 @@
    "subject": "social",
    "title": "Maps of Our World and Our State",
    "metaTitle": "Maps of Our World and Our State: Grade 3 Social Studies Unit",
-   "metaDescription": "A Grade 3 social studies unit: 8 lessons on continents and oceans, map scale, grid maps, where people live, resources, the land, climates, and maps and photos.",
+   "metaDescription": "A Grade 3 social studies unit: 9 lessons on continents and oceans, map scale, grid maps, where people live, meeting needs, resources, land, climate, and photos.",
    "lessons": [
     {
      "point": "3:continents-oceans",
@@ -7668,6 +7897,12 @@
      ]
     },
     {
+     "point": "3:communities-meet-needs",
+     "types": [
+      "G3-900"
+     ]
+    },
+    {
      "point": "3:towns-near-resources",
      "types": [
       "G3-618"
@@ -7692,7 +7927,7 @@
      ]
     }
    ],
-   "weeks": 7
+   "weeks": 6
   },
   {
    "id": "g3-how-our-government-works",
@@ -7702,7 +7937,7 @@
    "subject": "social",
    "title": "How Our Government Works",
    "metaTitle": "How Our Government Works: Grade 3 Social Studies Unit",
-   "metaDescription": "A Grade 3 social studies unit: 6 lessons on local, state and national government, the three branches, taxes, ways to decide, a community problem, and citizens.",
+   "metaDescription": "A Grade 3 social studies unit: 7 lessons on government levels, three branches, taxes, deciding, consent of the governed, a community problem, and citizens.",
    "lessons": [
     {
      "point": "3:levels-of-government",
@@ -7729,6 +7964,12 @@
      ]
     },
     {
+     "point": "3:consent-of-the-governed",
+     "types": [
+      "G3-897"
+     ]
+    },
+    {
      "point": "3:community-problem",
      "types": [
       "G3-623"
@@ -7751,7 +7992,7 @@
    "subject": "social",
    "title": "Our Community Then and Now",
    "metaTitle": "Our Community Then and Now: Grade 3 Social Studies Unit",
-   "metaDescription": "A Grade 3 social studies unit: 5 lessons on primary and secondary sources, timelines, life then and now, resources and jobs, and cause and effect in history.",
+   "metaDescription": "A Grade 3 social studies unit: 9 lessons on sources, timelines, decades, then and now, community builders, breakthroughs, resources, causes, and celebrations.",
    "lessons": [
     {
      "point": "3:primary-secondary",
@@ -7766,9 +8007,27 @@
      ]
     },
     {
+     "point": "3:timeline-decades",
+     "types": [
+      "G3-893"
+     ]
+    },
+    {
      "point": "3:then-and-now",
      "types": [
       "G3-626"
+     ]
+    },
+    {
+     "point": "3:community-builders",
+     "types": [
+      "G3-890"
+     ]
+    },
+    {
+     "point": "3:breakthroughs",
+     "types": [
+      "G3-892"
      ]
     },
     {
@@ -7782,9 +8041,15 @@
      "types": [
       "G3-628"
      ]
+    },
+    {
+     "point": "3:cultural-celebrations",
+     "types": [
+      "G3-891"
+     ]
     }
    ],
-   "weeks": 4
+   "weeks": 6
   },
   {
    "id": "g3-clues-from-the-past",
@@ -7795,7 +8060,7 @@
    "title": "Clues From the Past",
    "metaTitle": "Clues From the Past: Grade 3 Social Studies Unit",
    "metaDescription": "A Grade 3 social studies unit: 5 lessons on questions about people who made a change, who made a source and why, comparing sources, and claims with evidence.",
-   "weeks": 4,
+   "weeks": 3,
    "lessons": [
     {
      "point": "3:questions-about-change-makers",
@@ -7837,13 +8102,19 @@
    "subject": "social",
    "title": "Money, Choices and Work",
    "metaTitle": "Money, Choices and Work: Grade 3 Social Studies Unit",
-   "metaDescription": "A Grade 3 social studies unit: 5 lessons on the benefits and costs of a choice, incentives, why workers specialize, barter and money, and profit at a fair.",
-   "weeks": 4,
+   "metaDescription": "A Grade 3 social studies unit: 8 lessons on costs and benefits, supply and demand, incentives, specializing, money, a budget, profit, and business founders.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "3:benefits-and-costs",
      "types": [
       "G3-790"
+     ]
+    },
+    {
+     "point": "3:supply-demand-scarcity",
+     "types": [
+      "G3-895"
      ]
     },
     {
@@ -7865,9 +8136,21 @@
      ]
     },
     {
+     "point": "3:budget",
+     "types": [
+      "G3-894"
+     ]
+    },
+    {
      "point": "3:profit-at-the-fair",
      "types": [
       "G3-794"
+     ]
+    },
+    {
+     "point": "3:business-founders",
+     "types": [
+      "G3-896"
      ]
     }
    ]
@@ -10111,7 +10394,7 @@
    "subject": "social",
    "title": "Kindergarten Social Studies Scope and Sequence",
    "metaTitle": "Kindergarten Social Studies Scope, Sequence and Pacing",
-   "metaDescription": "{units} Kindergarten social studies units in teaching order, about {weeks} weeks of two social studies sessions a week, with each unit's lessons and its C3 standards.",
+   "metaDescription": "{units} Kindergarten social studies units in teaching order, about {weeks} weeks of two or three social studies sessions a week, with each unit's lessons and its C3 standards.",
    "units": [
     "k-me-and-my-school",
     "k-my-family",
@@ -10127,7 +10410,7 @@
    "subject": "social",
    "title": "Grade 1 Social Studies Scope and Sequence",
    "metaTitle": "Grade 1 Social Studies Scope, Sequence and Pacing ({weeks} Weeks)",
-   "metaDescription": "{units} Grade 1 social studies units in teaching order, about {weeks} weeks of two social studies sessions a week, with each unit's lessons and its C3 standards.",
+   "metaDescription": "{units} Grade 1 social studies units in teaching order, about {weeks} weeks of two or three social studies sessions a week, with each unit's lessons and its C3 standards.",
    "units": [
     "g1-rules-and-good-citizens",
     "g1-families-long-ago-and-today",
@@ -10143,9 +10426,10 @@
    "subject": "social",
    "title": "Grade 2 Social Studies Scope and Sequence",
    "metaTitle": "Grade 2 Social Studies Scope, Sequence and Pacing ({weeks} Weeks)",
-   "metaDescription": "{units} Grade 2 social studies units in teaching order, about {weeks} weeks of two social studies sessions a week, with each unit's lessons and its C3 standards.",
+   "metaDescription": "{units} Grade 2 social studies units in teaching order, about {weeks} weeks of three or four social studies sessions a week, with each unit's lessons and its C3 standards.",
    "units": [
     "g2-our-class-and-community",
+    "g2-celebrations-landmarks-symbols",
     "g2-maps-and-our-world",
     "g2-communities-near-and-far",
     "g2-history-of-our-community",
@@ -10159,7 +10443,7 @@
    "subject": "social",
    "title": "Grade 3 Social Studies Scope and Sequence",
    "metaTitle": "Grade 3 Social Studies Scope, Sequence and Pacing ({weeks} Weeks)",
-   "metaDescription": "{units} Grade 3 social studies units in teaching order, about {weeks} weeks of two social studies sessions a week, with each unit's lessons and its C3 standards.",
+   "metaDescription": "{units} Grade 3 social studies units in teaching order, about {weeks} weeks of three or four social studies sessions a week, with each unit's lessons and its C3 standards.",
    "units": [
     "g3-citizens-rules-and-laws",
     "g3-maps-world-and-state",

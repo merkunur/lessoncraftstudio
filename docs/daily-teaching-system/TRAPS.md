@@ -9,6 +9,19 @@
 
 ## 6. Rules and traps the next session needs at once
 
+- **A batch that lengthens a content-area plan has three ceilings at once**: the plan must fill its teaching weeks
+  (`design.<loc>.<subject>.json` pacing.teachingWeeks, coverage gate), stay ≤ 34 (P7), and stay ≤ the weeks the grade
+  has sub days for (coverage "subday"). Whole sessions a week often cannot hit that window: an average is allowed
+  (`pacing.js` GRADE_SESSIONS 'en:social:K': 2.25 …; say "two or three sessions a week" in the plan description and
+  the design's daysPerWeek). Measure with the assembler, not by hand (units share half weeks).
+- **A new unit in a plan with checks of the year needs its part in `scripts/assessments/year/<loc>.json`** (the END
+  check's blueprint lists one part per unit; T12 fails otherwise), then `build-checks --year --unit=<that check>`.
+- **P8 swaps (`stage-f/curr-en/tx-c2/tx2/place/swap-p8d.js`)**: `--avoid=<types>` for the types the sub-plan assembler
+  says have no unused page left (its page count and the asset index differ), `--anypool:<pack>:<block>` when a block
+  is stuck; restore `defs/en.json` from the backup before each try. New pages → the temp-plan fetch (P4).
+- **A new type's `exerciseType` must be a key of `frontend/config/topics-taxonomy.json` axes['exercise-type']**: the wave
+  build throws "family key not in taxonomy" (T4 used 'coloring-page', TX2 'social-studies'). English social studies:
+  geography 'maps', economics 'money', history and civics 'family'. Put it in every BUILD brief.
 - **A new English card type (an `en-check-items-*.js` entry) needs its check part direction** in
   `scripts/assessments/lists/en.json` `instruction` (K: "Listen as your teacher reads each question and its answers.
   Circle the right answer."; G1-3: "Read each question and its answers. Circle the right answer."). Without it the part

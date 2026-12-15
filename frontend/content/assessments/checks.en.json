@@ -26458,9 +26458,23 @@
     {
      "part": 4,
      "lesson": 4,
+     "title": "Helpers Who Keep the Rules",
+     "type": "K-813",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 5,
      "title": "The Room from Above",
      "type": "K-377",
      "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Places on Our School Campus",
+     "type": "K-812",
+     "tasks": 1
     }
    ],
    "notCovered": [],
@@ -26481,8 +26495,14 @@
        "17dec2149dcfac3d"
       ],
       [
+       "b239942faef8a26a"
+      ],
+      [
        "680075c7a50b1bd2",
        "f01633881aee89c2"
+      ],
+      [
+       "1278af16232be221"
       ]
      ],
      "pos": [
@@ -26499,7 +26519,13 @@
        2
       ],
       [
+       2
+      ],
+      [
        1,
+       2
+      ],
+      [
        2
       ]
      ],
@@ -26517,8 +26543,14 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -26535,7 +26567,13 @@
        0
       ],
       [
+       0
+      ],
+      [
        0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -26556,8 +26594,14 @@
        "c5e7bfb9df67e242"
       ],
       [
+       "35501685b0c98b22"
+      ],
+      [
        "f952b2aa89db8f93",
        "8792cf32cc8fd016"
+      ],
+      [
+       "dadabd7eca432533"
       ]
      ],
      "pos": [
@@ -26574,8 +26618,14 @@
        2
       ],
       [
+       1
+      ],
+      [
        1,
        2
+      ],
+      [
+       0
       ]
      ],
      "kinds": [
@@ -26592,8 +26642,14 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -26610,7 +26666,13 @@
        0
       ],
       [
+       0
+      ],
+      [
        0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -26827,13 +26889,20 @@
     {
      "part": 3,
      "lesson": 3,
+     "title": "How Needs and Wants Are Met",
+     "type": "K-814",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
      "title": "Choosing One Thing",
      "type": "K-717",
      "tasks": 2
     },
     {
-     "part": 4,
-     "lesson": 4,
+     "part": 5,
+     "lesson": 5,
      "title": "Who Makes It? Who Does It?",
      "type": "K-718",
      "tasks": 2
@@ -26853,6 +26922,9 @@
        "b8a4679938988c29"
       ],
       [
+       "d78427009a8b407e"
+      ],
+      [
        "38da92b4dbd66d3f",
        "83c2e21ac1debbdf"
       ],
@@ -26868,6 +26940,9 @@
       ],
       [
        0,
+       2
+      ],
+      [
        2
       ],
       [
@@ -26889,6 +26964,9 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -26904,6 +26982,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -26928,6 +27009,9 @@
        "8ce038c05a30fdab"
       ],
       [
+       "427123088e6a1075"
+      ],
+      [
        "d7a68826cc5863ca",
        "8feef83a05409faf"
       ],
@@ -26944,6 +27028,9 @@
       [
        0,
        2
+      ],
+      [
+       1
       ],
       [
        0,
@@ -26964,6 +27051,9 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -26979,6 +27069,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -27008,20 +27101,34 @@
     {
      "part": 2,
      "lesson": 2,
+     "title": "The Two Pledges With Picture Cues",
+     "type": "K-811",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Patriotic Holidays and Their Customs",
+     "type": "K-810",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
      "title": "Martin Luther King Jr.",
      "type": "K-720",
      "tasks": 2
     },
     {
-     "part": 3,
-     "lesson": 3,
+     "part": 5,
+     "lesson": 5,
      "title": "Fair for Everyone",
      "type": "K-721",
      "tasks": 2
     },
     {
-     "part": 4,
-     "lesson": 4,
+     "part": 6,
+     "lesson": 6,
      "title": "Our Class Vote",
      "type": "K-726",
      "tasks": 2
@@ -27035,6 +27142,12 @@
       [
        "056ceb5c3ad7004b",
        "705715db0ad33126"
+      ],
+      [
+       "323d88fdb3eea804"
+      ],
+      [
+       "7e27ff17a94ad45e"
       ],
       [
        "a3000dbb75150556",
@@ -27055,6 +27168,12 @@
        0
       ],
       [
+       2
+      ],
+      [
+       1
+      ],
+      [
        2,
        1
       ],
@@ -27073,6 +27192,12 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -27088,6 +27213,12 @@
      "sizes": [
       [
        0,
+       0
+      ],
+      [
+       0
+      ],
+      [
        0
       ],
       [
@@ -27112,6 +27243,12 @@
        "29cdbef81ffd2e2d"
       ],
       [
+       "9d4782b0fcffcc3e"
+      ],
+      [
+       "c6eda45b4db7e7fe"
+      ],
+      [
        "3b2236c5702ae84b",
        "bef61c830e44ae7c"
       ],
@@ -27128,6 +27265,12 @@
       [
        1,
        0
+      ],
+      [
+       0
+      ],
+      [
+       2
       ],
       [
        2,
@@ -27148,6 +27291,12 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -27163,6 +27312,12 @@
      "sizes": [
       [
        0,
+       0
+      ],
+      [
+       0
+      ],
+      [
        0
       ],
       [
@@ -27572,40 +27727,67 @@
     {
      "part": 2,
      "lesson": 2,
-     "title": "My Timeline: From Baby to First Grade",
-     "type": "G1-802",
+     "title": "How Families Celebrate and Keep Traditions",
+     "type": "G1-845",
      "tasks": 1
     },
     {
      "part": 3,
      "lesson": 3,
+     "title": "How Families Meet Their Needs",
+     "type": "G1-846",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "My Timeline: From Baby to First Grade",
+     "type": "G1-802",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 5,
      "title": "Clues in an Old Photograph",
      "type": "G1-656",
      "tasks": 2
     },
     {
-     "part": 4,
-     "lesson": 4,
+     "part": 6,
+     "lesson": 6,
      "title": "Ask Someone Older",
      "type": "G1-657",
      "tasks": 2
     },
     {
-     "part": 5,
-     "lesson": 5,
+     "part": 7,
+     "lesson": 7,
      "title": "School and Play Long Ago and Today",
      "type": "G1-658",
      "tasks": 2
+    },
+    {
+     "part": 8,
+     "lesson": 8,
+     "title": "Inventions That Changed Family Life: Bell, Edison and Morgan",
+     "type": "G1-847",
+     "tasks": 1
     }
    ],
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 4,
+     "pages": 5,
      "cards": [
       [
        "a982e7df7bc74b26",
        "2283cb32268fe8c7"
+      ],
+      [
+       "e52bf9065e03f307"
+      ],
+      [
+       "ca409ddd520b4def"
       ],
       [
        "5095889b23ef31e0"
@@ -27621,12 +27803,21 @@
       [
        "45a7df79df75a090",
        "20960bea0bc6e665"
+      ],
+      [
+       "ee1b81da470118bf"
       ]
      ],
      "pos": [
       [
        2,
        0
+      ],
+      [
+       2
+      ],
+      [
+       1
       ],
       [
        1
@@ -27642,12 +27833,21 @@
       [
        2,
        1
+      ],
+      [
+       2
       ]
      ],
      "kinds": [
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
       ],
       [
        "choose 1"
@@ -27663,6 +27863,9 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -27674,7 +27877,9 @@
        0
       ],
       [
-       0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -27683,16 +27888,29 @@
       ],
       [
        0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
        0
       ]
      ]
     },
     "B": {
-     "pages": 4,
+     "pages": 5,
      "cards": [
       [
        "548e2a2a7efe6e8c",
        "ec1a8a0e0e559948"
+      ],
+      [
+       "752c26bd64eaa866"
+      ],
+      [
+       "19175013fc2ce307"
       ],
       [
        "47ada73cfcd03427"
@@ -27708,12 +27926,21 @@
       [
        "f47b0a65aff443eb",
        "87ac425ca8f05f4f"
+      ],
+      [
+       "11b00b29a227b46d"
       ]
      ],
      "pos": [
       [
        2,
        0
+      ],
+      [
+       1
+      ],
+      [
+       2
       ],
       [
        0
@@ -27729,12 +27956,21 @@
       [
        2,
        1
+      ],
+      [
+       0
       ]
      ],
      "kinds": [
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
       ],
       [
        "choose 1"
@@ -27750,6 +27986,9 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -27761,7 +28000,9 @@
        0
       ],
       [
-       0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -27770,6 +28011,13 @@
       ],
       [
        0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -27791,20 +28039,41 @@
     {
      "part": 2,
      "lesson": 2,
+     "title": "Where Is It in Our Classroom?",
+     "type": "G1-852",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Texas and the United States on a Map and a Globe",
+     "type": "G1-853",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Landforms, Water, Resources and Weather",
+     "type": "G1-854",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 5,
      "title": "City, Suburb and Small Town",
      "type": "G1-659",
      "tasks": 2
     },
     {
-     "part": 3,
-     "lesson": 3,
+     "part": 6,
+     "lesson": 6,
      "title": "Work That Fits the Land",
      "type": "G1-660",
      "tasks": 2
     },
     {
-     "part": 4,
-     "lesson": 4,
+     "part": 7,
+     "lesson": 7,
      "title": "Caring for the Places We Share",
      "type": "G1-661",
      "tasks": 2
@@ -27813,11 +28082,20 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 4,
+     "pages": 5,
      "cards": [
       [
        "17f7051ca906e56e",
        "92933bd221ba5181"
+      ],
+      [
+       "31828c84248528aa"
+      ],
+      [
+       "87071512f2a92aa3"
+      ],
+      [
+       "02c052548ab61ebe"
       ],
       [
        "bbc7d0b1bca1ad3a",
@@ -27838,6 +28116,15 @@
        0
       ],
       [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
        1,
        2
       ],
@@ -27854,6 +28141,15 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
       ],
       [
        "one",
@@ -27874,6 +28170,15 @@
        0
       ],
       [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
        0,
        0
       ],
@@ -27888,11 +28193,20 @@
      ]
     },
     "B": {
-     "pages": 4,
+     "pages": 5,
      "cards": [
       [
        "41abc1d6afeadf32",
        "05251f7ab1581a44"
+      ],
+      [
+       "1368712d377a782e"
+      ],
+      [
+       "e8848eda176898df"
+      ],
+      [
+       "934cb21c457d30c0"
       ],
       [
        "e4ce428a3bb5e5c3",
@@ -27913,6 +28227,15 @@
        2
       ],
       [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
        0,
        2
       ],
@@ -27931,6 +28254,15 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -27946,6 +28278,15 @@
      "sizes": [
       [
        0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
        0
       ],
       [
@@ -27979,23 +28320,51 @@
     {
      "part": 2,
      "lesson": 2,
+     "title": "The Two Pledges and What They Mean",
+     "type": "G1-849",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Anthems, Mottoes and Patriotic Customs",
+     "type": "G1-850",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
      "title": "George Washington and Abraham Lincoln",
      "type": "G1-663",
      "tasks": 2
     },
     {
-     "part": 3,
-     "lesson": 3,
+     "part": 5,
+     "lesson": 5,
+     "title": "Sam Houston and George Washington",
+     "type": "G1-848",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "lesson": 6,
      "title": "Why We Have the Fourth of July",
      "type": "G1-664",
      "tasks": 2
     },
     {
-     "part": 4,
-     "lesson": 4,
+     "part": 7,
+     "lesson": 7,
      "title": "People Who Made Life Fairer",
      "type": "G1-665",
      "tasks": 2
+    },
+    {
+     "part": 8,
+     "lesson": 8,
+     "title": "What Folktales and Legends Tell Us",
+     "type": "G1-851",
+     "tasks": 1
     }
    ],
    "notCovered": [],
@@ -28008,8 +28377,17 @@
        "4167925d4a6eda08"
       ],
       [
+       "eb1506ccb434580a"
+      ],
+      [
+       "8ecca6358662e7ab"
+      ],
+      [
        "262315d3d7fa2210",
        "bea2b4272c531290"
+      ],
+      [
+       "c12c1c0ad558317b"
       ],
       [
        "4b52a2e247e2954f",
@@ -28018,6 +28396,9 @@
       [
        "5983b64604a7935d",
        "e731d4fbaecae7d7"
+      ],
+      [
+       "7a1fc04f662b91ea"
       ]
      ],
      "pos": [
@@ -28026,8 +28407,17 @@
        2
       ],
       [
+       1
+      ],
+      [
+       1
+      ],
+      [
        2,
        1
+      ],
+      [
+       0
       ],
       [
        0,
@@ -28035,6 +28425,9 @@
       ],
       [
        0,
+       2
+      ],
+      [
        2
       ]
      ],
@@ -28044,8 +28437,17 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ],
       [
        "one",
@@ -28054,6 +28456,9 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -28062,7 +28467,16 @@
        0
       ],
       [
+       0
+      ],
+      [
+       0
+      ],
+      [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -28071,6 +28485,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -28083,8 +28500,17 @@
        "3ea1d8de60c30bcd"
       ],
       [
+       "10236684dd039b0b"
+      ],
+      [
+       "9061edd780666c44"
+      ],
+      [
        "f2f2ebec2a5afd6a",
        "71bd90edfe0dbcde"
+      ],
+      [
+       "5d0dedf6079a62f9"
       ],
       [
        "a99ef3ef29517ece",
@@ -28093,6 +28519,9 @@
       [
        "d6189ec99ab8d8f5",
        "8df6e62abb7f29ce"
+      ],
+      [
+       "7b85599f270ea6a0"
       ]
      ],
      "pos": [
@@ -28101,15 +28530,27 @@
        0
       ],
       [
+       0
+      ],
+      [
+       0
+      ],
+      [
        2,
        1
       ],
       [
+       2
+      ],
+      [
        0,
        1
       ],
       [
        0,
+       1
+      ],
+      [
        1
       ]
      ],
@@ -28119,8 +28560,17 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ],
       [
        "one",
@@ -28129,6 +28579,9 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -28137,7 +28590,16 @@
        0
       ],
       [
+       0
+      ],
+      [
+       0
+      ],
+      [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -28146,6 +28608,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -28167,20 +28632,27 @@
     {
      "part": 2,
      "lesson": 2,
+     "title": "Many Jobs Make One Good",
+     "type": "G1-855",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
      "title": "Jobs and Earning Money",
      "type": "G1-667",
      "tasks": 2
     },
     {
-     "part": 3,
-     "lesson": 3,
+     "part": 4,
+     "lesson": 4,
      "title": "Prices at the Market",
      "type": "G1-670",
      "tasks": 2
     },
     {
-     "part": 4,
-     "lesson": 4,
+     "part": 5,
+     "lesson": 5,
      "title": "Saving for a Goal",
      "type": "G1-668",
      "tasks": 2
@@ -28194,6 +28666,9 @@
       [
        "37688213ad0cac5f",
        "848dfc77df158850"
+      ],
+      [
+       "d088ff4fa54d3258"
       ],
       [
        "8d36d0d27ab60cde",
@@ -28211,6 +28686,9 @@
      "pos": [
       [
        0,
+       2
+      ],
+      [
        2
       ],
       [
@@ -28232,6 +28710,9 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -28247,6 +28728,9 @@
      "sizes": [
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -28271,6 +28755,9 @@
        "b15387fb66224162"
       ],
       [
+       "ee1335ab75c63af9"
+      ],
+      [
        "1b1b7f16ce04d3f8",
        "5fe54b44e6169a3f"
       ],
@@ -28287,6 +28774,9 @@
       [
        1,
        1
+      ],
+      [
+       0
       ],
       [
        2,
@@ -28307,6 +28797,9 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -28322,6 +28815,9 @@
      "sizes": [
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -28354,34 +28850,50 @@
     },
     {
      "part": 2,
-     "lesson": 2,
+     "lesson": 3,
      "title": "Laws in Our Community",
      "type": "G2-615",
      "tasks": 2
     },
     {
      "part": 3,
-     "lesson": 3,
+     "lesson": 4,
      "title": "Local, State and National Government",
      "type": "G2-616",
      "tasks": 2
     },
     {
      "part": 4,
-     "lesson": 4,
+     "lesson": 5,
+     "title": "Mayor, Governor and President: Elected or Appointed",
+     "type": "G2-822",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 6,
      "title": "Services Our Government Provides",
      "type": "G2-617",
      "tasks": 2
     },
     {
-     "part": 5,
-     "lesson": 5,
+     "part": 6,
+     "lesson": 7,
      "title": "Who Does What? Working Together in Town",
      "type": "G2-757",
      "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 8,
+     "title": "Good Citizens Serve the Community",
+     "type": "G2-823",
+     "tasks": 1
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    2
+   ],
    "forms": {
     "A": {
      "pages": 5,
@@ -28399,12 +28911,18 @@
        "3c5d6122a6c173ae"
       ],
       [
+       "0db1837d1e660f39"
+      ],
+      [
        "923ba364552b95f0",
        "cb6869a0d0573104"
       ],
       [
        "dad9538c64399a79",
        "73110da433f85989"
+      ],
+      [
+       "67034432ac0b9b5f"
       ]
      ],
      "pos": [
@@ -28421,12 +28939,18 @@
        1
       ],
       [
+       0
+      ],
+      [
        1,
        0
       ],
       [
        1,
        2
+      ],
+      [
+       0
       ]
      ],
      "kinds": [
@@ -28443,12 +28967,18 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -28465,11 +28995,17 @@
        0
       ],
       [
+       0
+      ],
+      [
        0,
        0
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -28490,12 +29026,18 @@
        "c131c0a821b0cf95"
       ],
       [
+       "c701bf84a4b27022"
+      ],
+      [
        "560c11f06f531136",
        "be892c6b4053d15c"
       ],
       [
        "c09aa11ce7f1e4ec",
        "82f4c95317c6d1df"
+      ],
+      [
+       "8d1ebe2e90572cdb"
       ]
      ],
      "pos": [
@@ -28512,12 +29054,18 @@
        2
       ],
       [
+       1
+      ],
+      [
        2,
        2
       ],
       [
        1,
        0
+      ],
+      [
+       2
       ]
      ],
      "kinds": [
@@ -28534,12 +29082,18 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -28556,11 +29110,175 @@
        0
       ],
       [
+       0
+      ],
+      [
        0,
        0
       ],
       [
        0,
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g2-celebrations-landmarks-symbols",
+   "slug": "celebrations-landmarks-and-symbols-grade-2-social-studies-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Landmarks: Monuments and Government Buildings",
+     "type": "G2-821",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "The Two Pledges Line by Line",
+     "type": "G2-824",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "\"The Star-Spangled Banner\" and \"America the Beautiful\"",
+     "type": "G2-825",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Symbols of Freedom, Individualism and Inventiveness",
+     "type": "G2-827",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [
+    1
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "512353e91bcc8523"
+      ],
+      [
+       "32cd6a0b6a228357"
+      ],
+      [
+       "c4dd12c1063b0681"
+      ],
+      [
+       "12c7119ebd5c68b2"
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "dad546b9db385e12"
+      ],
+      [
+       "eb2c4b66d84acc85"
+      ],
+      [
+       "a67e753c48d7ad9b"
+      ],
+      [
+       "ec92b56e09d932bb"
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
        0
       ]
      ]
@@ -28582,20 +29300,34 @@
     {
      "part": 2,
      "lesson": 2,
+     "title": "A Map With a Key and a Route",
+     "type": "G2-833",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Find Texas, Austin, Washington, D.C., Canada and Mexico",
+     "type": "G2-834",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
      "title": "The Seven Continents",
      "type": "G2-370",
      "tasks": 2
     },
     {
-     "part": 3,
-     "lesson": 3,
+     "part": 5,
+     "lesson": 5,
      "title": "How Places Change",
      "type": "G2-618",
      "tasks": 2
     },
     {
-     "part": 4,
-     "lesson": 4,
+     "part": 6,
+     "lesson": 6,
      "title": "When Disaster Strikes",
      "type": "G2-619",
      "tasks": 2
@@ -28604,11 +29336,17 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 3,
+     "pages": 4,
      "cards": [
       [
        "2462a0e57e47a704",
        "d2e77cca331b8ff3"
+      ],
+      [
+       "ce04fb14e03d9fb5"
+      ],
+      [
+       "ee6a280b1581273a"
       ],
       [
        "68c1c54d4de9b4ed",
@@ -28629,6 +29367,12 @@
        2
       ],
       [
+       1
+      ],
+      [
+       2
+      ],
+      [
        1,
        0
       ],
@@ -28645,6 +29389,12 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
       ],
       [
        "one",
@@ -28665,6 +29415,12 @@
        0
       ],
       [
+       0
+      ],
+      [
+       0
+      ],
+      [
        0,
        0
       ],
@@ -28679,11 +29435,17 @@
      ]
     },
     "B": {
-     "pages": 3,
+     "pages": 4,
      "cards": [
       [
        "2222ad9e68b83049",
        "790c6333187211c2"
+      ],
+      [
+       "e1be217a159b1ea6"
+      ],
+      [
+       "23c91a4b5654052d"
       ],
       [
        "efc0d807ea69301e",
@@ -28704,6 +29466,12 @@
        1
       ],
       [
+       0
+      ],
+      [
+       0
+      ],
+      [
        1,
        0
       ],
@@ -28722,6 +29490,12 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -28737,6 +29511,12 @@
      "sizes": [
       [
        0,
+       0
+      ],
+      [
+       0
+      ],
+      [
        0
       ],
       [
@@ -29037,12 +29817,47 @@
      "title": "Why Did the Town Change?",
      "type": "G2-626",
      "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Past, Present and Future",
+     "type": "G2-831",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Read and Make a Timeline",
+     "type": "G2-832",
+     "tasks": 1
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Technology Then and Now",
+     "type": "G2-830",
+     "tasks": 1
+    },
+    {
+     "part": 8,
+     "lesson": 8,
+     "title": "Thurgood Marshall, Irma Rangel and Theodore Roosevelt",
+     "type": "G2-828",
+     "tasks": 1
+    },
+    {
+     "part": 9,
+     "lesson": 9,
+     "title": "Good Citizens: Revere, Adams, the WASPs, the Code Talkers, Truth",
+     "type": "G2-829",
+     "tasks": 1
     }
    ],
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 4,
+     "pages": 6,
      "cards": [
       [
        "4d8a10870605b07c",
@@ -29059,6 +29874,21 @@
       [
        "92e66a7ea05d83e6",
        "caa6edda4555699b"
+      ],
+      [
+       "7ad27aac4278b6fa"
+      ],
+      [
+       "08720b7b1713dcb7"
+      ],
+      [
+       "d239e11af871251a"
+      ],
+      [
+       "7e2a453cc85f87bc"
+      ],
+      [
+       "93e1236c8d75f2ff"
       ]
      ],
      "pos": [
@@ -29077,6 +29907,21 @@
       [
        1,
        0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       2
       ]
      ],
      "kinds": [
@@ -29095,6 +29940,21 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -29113,11 +29973,26 @@
       [
        0,
        0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
       ]
      ]
     },
     "B": {
-     "pages": 4,
+     "pages": 6,
      "cards": [
       [
        "03481656007b1e70",
@@ -29134,6 +30009,21 @@
       [
        "94f32916b125f136",
        "4031499d158d5da3"
+      ],
+      [
+       "7240982b4fbb3020"
+      ],
+      [
+       "850262f0df5c7e10"
+      ],
+      [
+       "60e1fdce9080406d"
+      ],
+      [
+       "c9d1a28ea443243a"
+      ],
+      [
+       "a3b06f6b1da96546"
       ]
      ],
      "pos": [
@@ -29151,6 +30041,21 @@
       ],
       [
        2,
+       0
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
        0
       ]
      ],
@@ -29170,6 +30075,21 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -29187,6 +30107,21 @@
       ],
       [
        0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
        0
       ]
      ]
@@ -29208,20 +30143,41 @@
     {
      "part": 2,
      "lesson": 2,
+     "title": "Producers and Consumers",
+     "type": "G2-835",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "From Natural Resource to Product",
+     "type": "G2-837",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
      "title": "What Does It Cost to Make?",
      "type": "G2-628",
      "tasks": 2
     },
     {
-     "part": 3,
-     "lesson": 3,
+     "part": 5,
+     "lesson": 5,
      "title": "What Banks Do",
      "type": "G2-629",
      "tasks": 2
     },
     {
-     "part": 4,
-     "lesson": 4,
+     "part": 6,
+     "lesson": 6,
+     "title": "Earn, Spend or Save",
+     "type": "G2-836",
+     "tasks": 1
+    },
+    {
+     "part": 7,
+     "lesson": 7,
      "title": "Class Market Day",
      "type": "G2-630",
      "tasks": 2
@@ -29237,12 +30193,21 @@
        "a4a715de33786bd6"
       ],
       [
+       "e48fe12fbe042afa"
+      ],
+      [
+       "4b88eaa4c9ecc19c"
+      ],
+      [
        "52c1ab452e2e007e",
        "5e56b1795e633156"
       ],
       [
        "a5df610001211386",
        "5c8e1f5cf0db0d90"
+      ],
+      [
+       "9faf3a5a0bf34be4"
       ],
       [
        "3b1d4435c889ded8",
@@ -29255,12 +30220,21 @@
        2
       ],
       [
+       1
+      ],
+      [
+       2
+      ],
+      [
        1,
        2
       ],
       [
        1,
        2
+      ],
+      [
+       0
       ],
       [
        1,
@@ -29273,12 +30247,21 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ],
       [
        "one",
@@ -29291,11 +30274,20 @@
        0
       ],
       [
+       0
+      ],
+      [
+       0
+      ],
+      [
        0,
        0
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -29312,12 +30304,21 @@
        "cf3631c74fd6bfed"
       ],
       [
+       "0488a64214f9af98"
+      ],
+      [
+       "c134c765e41e04ce"
+      ],
+      [
        "db049400fbab0423",
        "98a5e005d3d97a97"
       ],
       [
        "2f969d94a1cde23d",
        "3be053334a309d7a"
+      ],
+      [
+       "fc50a3c5f181b9ca"
       ],
       [
        "2a4662b1bbd1cd4c",
@@ -29330,11 +30331,20 @@
        2
       ],
       [
+       2
+      ],
+      [
+       1
+      ],
+      [
        0,
        0
       ],
       [
        0,
+       2
+      ],
+      [
        2
       ],
       [
@@ -29348,12 +30358,21 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ],
       [
        "one",
@@ -29366,11 +30385,20 @@
        0
       ],
       [
+       0
+      ],
+      [
+       0
+      ],
+      [
        0,
        0
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -29396,34 +30424,48 @@
     {
      "part": 2,
      "lesson": 2,
+     "title": "Heroes: Garcia, Lovell, the Four Chaplains, Tubman and Beamer",
+     "type": "G3-899",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
      "title": "The Constitution and Our Class Constitution",
      "type": "G3-613",
      "tasks": 2
     },
     {
-     "part": 3,
-     "lesson": 3,
+     "part": 4,
+     "lesson": 4,
      "title": "Deciding Together",
      "type": "G3-629",
      "tasks": 2
     },
     {
-     "part": 4,
-     "lesson": 4,
+     "part": 5,
+     "lesson": 5,
      "title": "How People Change Laws",
      "type": "G3-614",
      "tasks": 2
     },
     {
-     "part": 5,
-     "lesson": 5,
+     "part": 6,
+     "lesson": 6,
      "title": "Working Together: Benefits and Challenges",
      "type": "G3-788",
      "tasks": 2
     },
     {
-     "part": 6,
-     "lesson": 6,
+     "part": 7,
+     "lesson": 7,
+     "title": "Nonprofits and Civic Groups Serve the Common Good",
+     "type": "G3-898",
+     "tasks": 1
+    },
+    {
+     "part": 8,
+     "lesson": 8,
      "title": "Why People See a Town Question Differently",
      "type": "G3-789",
      "tasks": 2
@@ -29437,6 +30479,9 @@
       [
        "f887822e12edf3b5",
        "a0d484178fd80467"
+      ],
+      [
+       "a54bdaed40f1f415"
       ],
       [
        "e3c7c1aaa653adb2",
@@ -29455,6 +30500,9 @@
        "1e656a22eb9cc38e"
       ],
       [
+       "e9a4ed96a3efa808"
+      ],
+      [
        "cefe56322a7b3148",
        "2049805893ae26be"
       ]
@@ -29462,6 +30510,9 @@
      "pos": [
       [
        2,
+       1
+      ],
+      [
        1
       ],
       [
@@ -29479,6 +30530,9 @@
       [
        2,
        0
+      ],
+      [
+       2
       ],
       [
        0,
@@ -29491,8 +30545,7 @@
        "one"
       ],
       [
-       "one",
-       "one"
+       "choose 1"
       ],
       [
        "one",
@@ -29505,6 +30558,13 @@
       [
        "one",
        "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
       ],
       [
        "one",
@@ -29517,7 +30577,6 @@
        0
       ],
       [
-       0,
        0
       ],
       [
@@ -29530,6 +30589,13 @@
       ],
       [
        0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -29544,6 +30610,9 @@
       [
        "2a93cdb676d55f1b",
        "9426057ea2a90049"
+      ],
+      [
+       "70101634c0e97959"
       ],
       [
        "d730bc79c6d74896",
@@ -29562,6 +30631,9 @@
        "40459e3046a99c5f"
       ],
       [
+       "e0da1a3893b8ad3e"
+      ],
+      [
        "dbd82103d63e1e8c",
        "042a67b4b4c07169"
       ]
@@ -29570,6 +30642,9 @@
       [
        0,
        1
+      ],
+      [
+       0
       ],
       [
        1,
@@ -29588,6 +30663,9 @@
        0
       ],
       [
+       1
+      ],
+      [
        1,
        1
       ]
@@ -29598,8 +30676,7 @@
        "one"
       ],
       [
-       "one",
-       "one"
+       "choose 1"
       ],
       [
        "one",
@@ -29612,6 +30689,13 @@
       [
        "one",
        "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
       ],
       [
        "one",
@@ -29624,7 +30708,6 @@
        0
       ],
       [
-       0,
        0
       ],
       [
@@ -29637,6 +30720,13 @@
       ],
       [
        0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -29683,27 +30773,34 @@
     {
      "part": 5,
      "lesson": 5,
+     "title": "How Communities Meet Their Needs",
+     "type": "G3-900",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "lesson": 6,
      "title": "Towns Grow Near Resources",
      "type": "G3-618",
      "tasks": 2
     },
     {
-     "part": 6,
-     "lesson": 6,
+     "part": 7,
+     "lesson": 7,
      "title": "How People Live With the Land",
      "type": "G3-795",
      "tasks": 2
     },
     {
-     "part": 7,
-     "lesson": 7,
+     "part": 8,
+     "lesson": 8,
      "title": "Why Climates Differ Around the World",
      "type": "G3-796",
      "tasks": 2
     },
     {
-     "part": 8,
-     "lesson": 8,
+     "part": 9,
+     "lesson": 9,
      "title": "Map and Photos: Why Each Place Looks That Way",
      "type": "G3-842",
      "tasks": 1
@@ -29729,6 +30826,9 @@
       [
        "b726aa95ceccc9a7",
        "8dd99a36718d767e"
+      ],
+      [
+       "99102f6e9b097bba"
       ],
       [
        "4ae793872d844815",
@@ -29764,6 +30864,9 @@
        1
       ],
       [
+       0
+      ],
+      [
        2,
        1
       ],
@@ -29797,6 +30900,9 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -29827,6 +30933,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -29866,6 +30975,9 @@
        "4ded7c413d569db9"
       ],
       [
+       "c9492a0cc7fbe42f"
+      ],
+      [
        "932e6c7d6482440a",
        "73ea44c4d38684b5"
       ],
@@ -29897,6 +31009,9 @@
       [
        2,
        0
+      ],
+      [
+       2
       ],
       [
        0,
@@ -29932,6 +31047,9 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -29962,6 +31080,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -30019,13 +31140,20 @@
     {
      "part": 5,
      "lesson": 5,
+     "title": "Consent of the Governed",
+     "type": "G3-897",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "lesson": 6,
      "title": "Solving a Community Problem",
      "type": "G3-623",
      "tasks": 2
     },
     {
-     "part": 6,
-     "lesson": 6,
+     "part": 7,
+     "lesson": 7,
      "title": "How Citizens Take Part in a Democracy",
      "type": "G3-787",
      "tasks": 2
@@ -30051,6 +31179,9 @@
       [
        "5fd4885b86db318c",
        "9f6abe861b961f5f"
+      ],
+      [
+       "41ef6d99a506c296"
       ],
       [
        "3980ea8073614605",
@@ -30079,6 +31210,9 @@
        1
       ],
       [
+       2
+      ],
+      [
        1,
        2
       ],
@@ -30105,6 +31239,9 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -30128,6 +31265,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -30160,6 +31300,9 @@
        "67e5aa728932a744"
       ],
       [
+       "e5eec09680b1b490"
+      ],
+      [
        "006e9302f26fd116",
        "515faa6a466debd4"
       ],
@@ -30184,6 +31327,9 @@
       [
        0,
        0
+      ],
+      [
+       1
       ],
       [
        0,
@@ -30212,6 +31358,9 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -30235,6 +31384,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -30270,27 +31422,50 @@
     },
     {
      "part": 3,
-     "lesson": 3,
+     "lesson": 4,
      "title": "Life Then and Now",
      "type": "G3-626",
      "tasks": 2
     },
     {
      "part": 4,
-     "lesson": 4,
+     "lesson": 5,
+     "title": "Community Builders: L'Enfant, Banneker, Franklin and Boone",
+     "type": "G3-890",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Breakthroughs: Computers, Pasteurization and Vaccines",
+     "type": "G3-892",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "lesson": 7,
      "title": "Resources and Jobs in Our Community",
      "type": "G3-627",
      "tasks": 2
     },
     {
-     "part": 5,
-     "lesson": 5,
+     "part": 7,
+     "lesson": 8,
      "title": "Causes and Effects in a Town's History",
      "type": "G3-628",
      "tasks": 2
+    },
+    {
+     "part": 8,
+     "lesson": 9,
+     "title": "Cultural Celebrations Compared",
+     "type": "G3-891",
+     "tasks": 1
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    3
+   ],
    "forms": {
     "A": {
      "pages": 5,
@@ -30308,12 +31483,21 @@
        "88a1942200038a45"
       ],
       [
+       "fb2516e33f842991"
+      ],
+      [
+       "4e57680d9ea4ec06"
+      ],
+      [
        "25e4ed660be62610",
        "bc1f1bf225924081"
       ],
       [
        "c273a00a6119a65b",
        "4e5c76e5fc8b6988"
+      ],
+      [
+       "ce3bb6db510cf02e"
       ]
      ],
      "pos": [
@@ -30330,11 +31514,20 @@
        2
       ],
       [
+       1
+      ],
+      [
+       2
+      ],
+      [
        1,
        2
       ],
       [
        1,
+       2
+      ],
+      [
        2
       ]
      ],
@@ -30352,12 +31545,21 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -30374,11 +31576,20 @@
        0
       ],
       [
+       0
+      ],
+      [
+       0
+      ],
+      [
        0,
        0
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -30399,12 +31610,21 @@
        "2432d1ea8ae3bfa6"
       ],
       [
+       "90ae33ded3cd7951"
+      ],
+      [
+       "5f02f0579305832e"
+      ],
+      [
        "a47b8f6e2e1fdec8",
        "7523fc194feabee8"
       ],
       [
        "1e2817d78152eb1c",
        "1adc1bbc9ef5bdf2"
+      ],
+      [
+       "6e2b8efd07931eab"
       ]
      ],
      "pos": [
@@ -30421,12 +31641,21 @@
        2
       ],
       [
+       0
+      ],
+      [
+       0
+      ],
+      [
        0,
        2
       ],
       [
        0,
        2
+      ],
+      [
+       0
       ]
      ],
      "kinds": [
@@ -30443,12 +31672,21 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -30465,11 +31703,20 @@
        0
       ],
       [
+       0
+      ],
+      [
+       0
+      ],
+      [
        0,
        0
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -30718,30 +31965,51 @@
     {
      "part": 2,
      "lesson": 2,
+     "title": "Supply, Demand and Scarcity",
+     "type": "G3-895",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
      "title": "Positive and Negative Incentives",
      "type": "G3-791",
      "tasks": 2
     },
     {
-     "part": 3,
-     "lesson": 3,
+     "part": 4,
+     "lesson": 4,
      "title": "Why Workers Specialize",
      "type": "G3-792",
      "tasks": 2
     },
     {
-     "part": 4,
-     "lesson": 4,
+     "part": 5,
+     "lesson": 5,
      "title": "Barter or Money? Trading for What You Want",
      "type": "G3-793",
      "tasks": 2
     },
     {
-     "part": 5,
-     "lesson": 5,
+     "part": 6,
+     "lesson": 6,
+     "title": "Earn, Spend, Save, Donate and Make a Budget",
+     "type": "G3-894",
+     "tasks": 1
+    },
+    {
+     "part": 7,
+     "lesson": 7,
      "title": "Profit at the School Fair",
      "type": "G3-794",
      "tasks": 2
+    },
+    {
+     "part": 8,
+     "lesson": 8,
+     "title": "People Who Started Businesses: Ford, Walton and Texas Entrepreneurs",
+     "type": "G3-896",
+     "tasks": 1
     }
    ],
    "notCovered": [],
@@ -30752,6 +32020,9 @@
       [
        "63f00d6ccd91f394",
        "c70d366906493061"
+      ],
+      [
+       "a9ceeb670daaf6a8"
       ],
       [
        "0bb7afd7599307ac",
@@ -30766,8 +32037,14 @@
        "3c144d39a9720611"
       ],
       [
+       "84e31f229f35d05e"
+      ],
+      [
        "3cf5217f658dd2e8",
        "0dde40cd30d6bf6f"
+      ],
+      [
+       "de162b7d47f09de2"
       ]
      ],
      "pos": [
@@ -30776,6 +32053,9 @@
        1
       ],
       [
+       1
+      ],
+      [
        1,
        0
       ],
@@ -30788,7 +32068,13 @@
        0
       ],
       [
+       2
+      ],
+      [
        2,
+       0
+      ],
+      [
        0
       ]
      ],
@@ -30798,8 +32084,7 @@
        "one"
       ],
       [
-       "one",
-       "one"
+       "choose 1"
       ],
       [
        "one",
@@ -30812,6 +32097,16 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -30820,7 +32115,6 @@
        0
       ],
       [
-       0,
        0
       ],
       [
@@ -30833,6 +32127,16 @@
       ],
       [
        0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -30843,6 +32147,9 @@
       [
        "517bed5288ca2210",
        "f6b93649ef515e3f"
+      ],
+      [
+       "5dc3e83dc0ada536"
       ],
       [
        "b7980cf5d75cde89",
@@ -30857,13 +32164,22 @@
        "2e8d12131e152e88"
       ],
       [
+       "c101c6845d206b50"
+      ],
+      [
        "e748ab8971133b89",
        "1374c130c92deb0f"
+      ],
+      [
+       "397aa87a4e0cc7aa"
       ]
      ],
      "pos": [
       [
        2,
+       0
+      ],
+      [
        0
       ],
       [
@@ -30879,8 +32195,14 @@
        0
       ],
       [
+       1
+      ],
+      [
        1,
        0
+      ],
+      [
+       1
       ]
      ],
      "kinds": [
@@ -30889,8 +32211,7 @@
        "one"
       ],
       [
-       "one",
-       "one"
+       "choose 1"
       ],
       [
        "one",
@@ -30903,6 +32224,16 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -30911,7 +32242,6 @@
        0
       ],
       [
-       0,
        0
       ],
       [
@@ -30924,6 +32254,16 @@
       ],
       [
        0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
        0
       ]
      ]

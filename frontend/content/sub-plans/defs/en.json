@@ -1800,8 +1800,8 @@
     {
      "key": "reading",
      "minutes": 15,
-     "point": "K:family",
-     "type": "K-370"
+     "point": "K:class-rules",
+     "type": "K-712"
     },
     {
      "key": "phonics",
@@ -2019,8 +2019,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:long-ago-today",
-     "type": "K-716"
+     "point": "K:take-turns-share",
+     "type": "K-713"
     }
    ]
   },
@@ -2143,8 +2143,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:community-helpers",
-     "type": "K-213"
+     "point": "K:long-ago-today",
+     "type": "K-716"
     }
    ]
   },
@@ -2204,8 +2204,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:wants-needs",
-     "type": "K-212"
+     "point": "K:community-helpers",
+     "type": "K-213"
     }
    ]
   },
@@ -2265,8 +2265,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:choosing-one-thing",
-     "type": "K-717"
+     "point": "K:wants-needs",
+     "type": "K-212"
     }
    ]
   },
@@ -2510,8 +2510,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:our-flag",
-     "type": "K-719"
+     "point": "K:choosing-one-thing",
+     "type": "K-717"
     }
    ]
   },
@@ -2633,8 +2633,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:fair-for-everyone",
-     "type": "K-721"
+     "point": "K:our-flag",
+     "type": "K-719"
     }
    ]
   },
@@ -3003,8 +3003,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:transport-flying",
-     "type": "K-206"
+     "point": "K:fair-for-everyone",
+     "type": "K-721"
     }
    ]
   },
@@ -4834,8 +4834,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:jobs-earning-money",
-     "type": "G1-667"
+     "point": "1:animal-classes-coverings",
+     "type": "G1-201"
     }
    ]
   },
@@ -4896,8 +4896,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:prices-market",
-     "type": "G1-670"
+     "point": "1:habitats-needs",
+     "type": "G1-202"
     }
    ]
   },
@@ -5607,8 +5607,8 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:cardinal-directions",
-     "type": "G2-369"
+     "point": "2:road-signs",
+     "type": "G2-361"
     },
     {
      "key": "logic",
@@ -6079,8 +6079,8 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:where-it-comes-from",
-     "type": "G2-621"
+     "point": "2:cardinal-directions",
+     "type": "G2-369"
     },
     {
      "key": "logic",
@@ -6821,8 +6821,8 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:tools-and-skills",
-     "type": "G2-627"
+     "point": "2:community-laws",
+     "type": "G2-615"
     },
     {
      "key": "logic",
@@ -6889,8 +6889,8 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:cost-to-make",
-     "type": "G2-628"
+     "point": "2:where-it-comes-from",
+     "type": "G2-621"
     },
     {
      "key": "logic",

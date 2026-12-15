@@ -5491,7 +5491,7 @@
          "unit": "goods-services-and-money-grade-1-social-studies-unit",
          "unitTitle": "Goods, Services and Money",
          "unitGrade": "1",
-         "n": 2,
+         "n": 3,
          "title": "Jobs and Earning Money"
         }
        ]
@@ -6049,7 +6049,7 @@
          "unit": "goods-services-and-money-grade-1-social-studies-unit",
          "unitTitle": "Goods, Services and Money",
          "unitGrade": "1",
-         "n": 3,
+         "n": 4,
          "title": "Prices at the Market"
         }
        ]
@@ -6098,7 +6098,7 @@
          "unit": "goods-services-and-money-grade-1-social-studies-unit",
          "unitTitle": "Goods, Services and Money",
          "unitGrade": "1",
-         "n": 3,
+         "n": 4,
          "title": "Prices at the Market"
         }
        ]
@@ -6674,7 +6674,7 @@
          "unit": "goods-services-and-money-grade-1-social-studies-unit",
          "unitTitle": "Goods, Services and Money",
          "unitGrade": "1",
-         "n": 2,
+         "n": 3,
          "title": "Jobs and Earning Money"
         }
        ]
@@ -6688,7 +6688,7 @@
          "unit": "goods-services-and-money-grade-1-social-studies-unit",
          "unitTitle": "Goods, Services and Money",
          "unitGrade": "1",
-         "n": 2,
+         "n": 3,
          "title": "Jobs and Earning Money"
         }
        ]
@@ -6702,7 +6702,7 @@
          "unit": "goods-services-and-money-grade-1-social-studies-unit",
          "unitTitle": "Goods, Services and Money",
          "unitGrade": "1",
-         "n": 4,
+         "n": 5,
          "title": "Saving for a Goal"
         }
        ]
@@ -7254,7 +7254,7 @@
          "unit": "producers-consumers-and-money-grade-2-social-studies-unit",
          "unitTitle": "Producers, Consumers and Money",
          "unitGrade": "2",
-         "n": 4,
+         "n": 7,
          "title": "Class Market Day"
         }
        ]
@@ -7268,7 +7268,7 @@
          "unit": "producers-consumers-and-money-grade-2-social-studies-unit",
          "unitTitle": "Producers, Consumers and Money",
          "unitGrade": "2",
-         "n": 4,
+         "n": 7,
          "title": "Class Market Day"
         }
        ]
@@ -7566,7 +7566,7 @@
          "unit": "goods-services-and-money-grade-1-social-studies-unit",
          "unitTitle": "Goods, Services and Money",
          "unitGrade": "1",
-         "n": 4,
+         "n": 5,
          "title": "Saving for a Goal"
         }
        ]
@@ -7581,7 +7581,7 @@
          "unit": "producers-consumers-and-money-grade-2-social-studies-unit",
          "unitTitle": "Producers, Consumers and Money",
          "unitGrade": "2",
-         "n": 3,
+         "n": 5,
          "title": "What Banks Do"
         }
        ]
@@ -7595,7 +7595,7 @@
          "unit": "producers-consumers-and-money-grade-2-social-studies-unit",
          "unitTitle": "Producers, Consumers and Money",
          "unitGrade": "2",
-         "n": 3,
+         "n": 5,
          "title": "What Banks Do"
         }
        ]
@@ -7609,7 +7609,7 @@
          "unit": "producers-consumers-and-money-grade-2-social-studies-unit",
          "unitTitle": "Producers, Consumers and Money",
          "unitGrade": "2",
-         "n": 2,
+         "n": 4,
          "title": "What Does It Cost to Make?"
         }
        ]
@@ -8627,7 +8627,7 @@
          "unit": "our-community-then-and-now-grade-3-social-studies-unit",
          "unitTitle": "Our Community Then and Now",
          "unitGrade": "3",
-         "n": 4,
+         "n": 7,
          "title": "Resources and Jobs in Our Community"
         }
        ]
@@ -8642,7 +8642,7 @@
          "unit": "producers-consumers-and-money-grade-2-social-studies-unit",
          "unitTitle": "Producers, Consumers and Money",
          "unitGrade": "2",
-         "n": 3,
+         "n": 5,
          "title": "What Banks Do"
         }
        ]
@@ -12457,7 +12457,7 @@
     "taught": 48,
     "near": 0,
     "open": 0,
-    "lessons": 52
+    "lessons": 81
    },
    "groups": [
     {
@@ -12476,11 +12476,25 @@
          "title": "Who Helps at Our School?"
         },
         {
+         "unit": "me-and-my-school-kindergarten-social-studies-unit",
+         "unitTitle": "Me and My School",
+         "unitGrade": "K",
+         "n": 4,
+         "title": "Helpers Who Keep the Rules"
+        },
+        {
          "unit": "rules-and-good-citizens-grade-1-social-studies-unit",
          "unitTitle": "Rules and Good Citizens",
          "unitGrade": "1",
          "n": 4,
          "title": "Leaders and Their Jobs"
+        },
+        {
+         "unit": "our-class-and-our-community-grade-2-social-studies-unit",
+         "unitTitle": "Our Class and Our Community",
+         "unitGrade": "2",
+         "n": 5,
+         "title": "Mayor, Governor and President: Elected or Appointed"
         }
        ]
       },
@@ -12502,6 +12516,13 @@
          "unitGrade": "K",
          "n": 3,
          "title": "Who Helps at Our School?"
+        },
+        {
+         "unit": "our-class-and-our-community-grade-2-social-studies-unit",
+         "unitTitle": "Our Class and Our Community",
+         "unitGrade": "2",
+         "n": 8,
+         "title": "Good Citizens Serve the Community"
         }
        ]
       },
@@ -12521,7 +12542,7 @@
          "unit": "our-class-and-our-community-grade-2-social-studies-unit",
          "unitTitle": "Our Class and Our Community",
          "unitGrade": "2",
-         "n": 2,
+         "n": 3,
          "title": "Laws in Our Community"
         }
        ]
@@ -12529,13 +12550,20 @@
       {
        "code": "D2.Civ.5.K-2",
        "state": "taught",
-       "text": "Children learn that a government is the people who make laws and run services for a place, sort leaders into local (the mayor, the city council), state (the governor), and national (the president, Congress), and write one job of each level.",
+       "text": "Children tell monuments, built to honor people or remember events (the Lincoln Memorial, the San Jacinto Monument, Mount Rushmore, the Martin Luther King, Jr. Memorial), from government buildings, where leaders work (our city hall and county courthouse, the Texas State Capitol, the U.S. Capitol, the White House, the Supreme Court Building), and say why a landmark is important.",
        "lessons": [
+        {
+         "unit": "celebrations-landmarks-and-symbols-grade-2-social-studies-unit",
+         "unitTitle": "Celebrations, Landmarks and Symbols",
+         "unitGrade": "2",
+         "n": 2,
+         "title": "Landmarks: Monuments and Government Buildings"
+        },
         {
          "unit": "our-class-and-our-community-grade-2-social-studies-unit",
          "unitTitle": "Our Class and Our Community",
          "unitGrade": "2",
-         "n": 3,
+         "n": 4,
          "title": "Local, State and National Government"
         }
        ]
@@ -12549,7 +12577,7 @@
          "unit": "our-class-and-our-community-grade-2-social-studies-unit",
          "unitTitle": "Our Class and Our Community",
          "unitGrade": "2",
-         "n": 5,
+         "n": 7,
          "title": "Who Does What? Working Together in Town"
         }
        ]
@@ -12584,8 +12612,29 @@
          "unit": "our-country-and-being-fair-kindergarten-social-studies-unit",
          "unitTitle": "Our Country and Being Fair",
          "unitGrade": "K",
-         "n": 3,
+         "n": 5,
          "title": "Fair for Everyone"
+        },
+        {
+         "unit": "our-countrys-symbols-and-stories-grade-1-social-studies-unit",
+         "unitTitle": "Our Country's Symbols and Stories",
+         "unitGrade": "1",
+         "n": 2,
+         "title": "The Two Pledges and What They Mean"
+        },
+        {
+         "unit": "our-countrys-symbols-and-stories-grade-1-social-studies-unit",
+         "unitTitle": "Our Country's Symbols and Stories",
+         "unitGrade": "1",
+         "n": 3,
+         "title": "Anthems, Mottoes and Patriotic Customs"
+        },
+        {
+         "unit": "celebrations-landmarks-and-symbols-grade-2-social-studies-unit",
+         "unitTitle": "Celebrations, Landmarks and Symbols",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "The Two Pledges Line by Line"
         }
        ]
       },
@@ -12626,8 +12675,15 @@
          "unit": "our-country-and-being-fair-kindergarten-social-studies-unit",
          "unitTitle": "Our Country and Being Fair",
          "unitGrade": "K",
-         "n": 4,
+         "n": 6,
          "title": "Our Class Vote"
+        },
+        {
+         "unit": "our-class-and-our-community-grade-2-social-studies-unit",
+         "unitTitle": "Our Class and Our Community",
+         "unitGrade": "2",
+         "n": 2,
+         "title": "A Class Vote in Tally Marks"
         }
        ]
       },
@@ -12654,8 +12710,22 @@
          "unit": "our-country-and-being-fair-kindergarten-social-studies-unit",
          "unitTitle": "Our Country and Being Fair",
          "unitGrade": "K",
-         "n": 2,
+         "n": 4,
          "title": "Martin Luther King Jr."
+        },
+        {
+         "unit": "history-of-our-community-grade-2-social-studies-unit",
+         "unitTitle": "History of Our Community",
+         "unitGrade": "2",
+         "n": 8,
+         "title": "Thurgood Marshall, Irma Rangel and Theodore Roosevelt"
+        },
+        {
+         "unit": "history-of-our-community-grade-2-social-studies-unit",
+         "unitTitle": "History of Our Community",
+         "unitGrade": "2",
+         "n": 9,
+         "title": "Good Citizens: Revere, Adams, the WASPs, the Code Talkers, Truth"
         }
        ]
       }
@@ -12673,7 +12743,7 @@
          "unit": "helpers-needs-and-wants-kindergarten-social-studies-unit",
          "unitTitle": "Helpers, Needs and Wants",
          "unitGrade": "K",
-         "n": 3,
+         "n": 4,
          "title": "Choosing One Thing"
         }
        ]
@@ -12681,14 +12751,21 @@
       {
        "code": "D2.Eco.2.K-2",
        "state": "taught",
-       "text": "Children choose between two things they cannot both have, circle their choice, put an X on the one they do not pick (the one they give up), and tell one good thing their choice brings and one thing it costs them.",
+       "text": "Children tell earning (being paid for work, selling lemonade), spending (paying the rent, buying groceries or a comic book) and saving (a piggy bank, the bank, birthday money kept for a bike), solve money problems about saving and spending, and choose wisely when there is not enough money for everything.",
        "lessons": [
         {
          "unit": "helpers-needs-and-wants-kindergarten-social-studies-unit",
          "unitTitle": "Helpers, Needs and Wants",
          "unitGrade": "K",
-         "n": 3,
+         "n": 4,
          "title": "Choosing One Thing"
+        },
+        {
+         "unit": "producers-consumers-and-money-grade-2-social-studies-unit",
+         "unitTitle": "Producers, Consumers and Money",
+         "unitGrade": "2",
+         "n": 6,
+         "title": "Earn, Spend or Save"
         }
        ]
       },
@@ -12701,8 +12778,15 @@
          "unit": "helpers-needs-and-wants-kindergarten-social-studies-unit",
          "unitTitle": "Helpers, Needs and Wants",
          "unitGrade": "K",
-         "n": 4,
+         "n": 5,
          "title": "Who Makes It? Who Does It?"
+        },
+        {
+         "unit": "goods-services-and-money-grade-1-social-studies-unit",
+         "unitTitle": "Goods, Services and Money",
+         "unitGrade": "1",
+         "n": 2,
+         "title": "Many Jobs Make One Good"
         }
        ]
       },
@@ -12729,14 +12813,14 @@
          "unit": "goods-services-and-money-grade-1-social-studies-unit",
          "unitTitle": "Goods, Services and Money",
          "unitGrade": "1",
-         "n": 3,
+         "n": 4,
          "title": "Prices at the Market"
         },
         {
          "unit": "producers-consumers-and-money-grade-2-social-studies-unit",
          "unitTitle": "Producers, Consumers and Money",
          "unitGrade": "2",
-         "n": 4,
+         "n": 7,
          "title": "Class Market Day"
         }
        ]
@@ -12750,7 +12834,7 @@
          "unit": "goods-services-and-money-grade-1-social-studies-unit",
          "unitTitle": "Goods, Services and Money",
          "unitGrade": "1",
-         "n": 2,
+         "n": 3,
          "title": "Jobs and Earning Money"
         }
        ]
@@ -12764,7 +12848,7 @@
          "unit": "producers-consumers-and-money-grade-2-social-studies-unit",
          "unitTitle": "Producers, Consumers and Money",
          "unitGrade": "2",
-         "n": 2,
+         "n": 4,
          "title": "What Does It Cost to Make?"
         }
        ]
@@ -12778,7 +12862,7 @@
          "unit": "producers-consumers-and-money-grade-2-social-studies-unit",
          "unitTitle": "Producers, Consumers and Money",
          "unitGrade": "2",
-         "n": 3,
+         "n": 5,
          "title": "What Banks Do"
         }
        ]
@@ -12792,8 +12876,15 @@
          "unit": "goods-services-and-money-grade-1-social-studies-unit",
          "unitTitle": "Goods, Services and Money",
          "unitGrade": "1",
-         "n": 4,
+         "n": 5,
          "title": "Saving for a Goal"
+        },
+        {
+         "unit": "producers-consumers-and-money-grade-2-social-studies-unit",
+         "unitTitle": "Producers, Consumers and Money",
+         "unitGrade": "2",
+         "n": 6,
+         "title": "Earn, Spend or Save"
         }
        ]
       },
@@ -12806,7 +12897,7 @@
          "unit": "our-class-and-our-community-grade-2-social-studies-unit",
          "unitTitle": "Our Class and Our Community",
          "unitGrade": "2",
-         "n": 4,
+         "n": 6,
          "title": "Services Our Government Provides"
         }
        ]
@@ -12869,14 +12960,28 @@
          "unitGrade": "1",
          "n": 1,
          "title": "Read the Map Key"
+        },
+        {
+         "unit": "maps-and-our-world-grade-2-social-studies-unit",
+         "unitTitle": "Maps and Our World",
+         "unitGrade": "2",
+         "n": 2,
+         "title": "A Map With a Key and a Route"
         }
        ]
       },
       {
        "code": "D2.Geo.2.K-2",
        "state": "taught",
-       "text": "Children look at a picture map of a neighborhood seen from above, find the school, the park, and the fire station by their map pictures, and draw a path from a house to the school.",
+       "text": "Children find places on a map of a school (the office, the library, the nurse, the cafeteria, the gym, the art room, the music room, the playground) and tell where one place is from another with the words next to, across the hall from and between.",
        "lessons": [
+        {
+         "unit": "me-and-my-school-kindergarten-social-studies-unit",
+         "unitTitle": "Me and My School",
+         "unitGrade": "K",
+         "n": 6,
+         "title": "Places on Our School Campus"
+        },
         {
          "unit": "maps-places-and-getting-around-kindergarten-social-studies-unit",
          "unitTitle": "Maps, Places and Getting Around",
@@ -12892,11 +12997,11 @@
          "title": "Read the Map Key"
         },
         {
-         "unit": "maps-and-our-world-grade-2-social-studies-unit",
-         "unitTitle": "Maps and Our World",
-         "unitGrade": "2",
-         "n": 1,
-         "title": "North, South, East and West"
+         "unit": "maps-and-places-grade-1-social-studies-unit",
+         "unitTitle": "Maps and Places",
+         "unitGrade": "1",
+         "n": 2,
+         "title": "Where Is It in Our Classroom?"
         }
        ]
       },
@@ -12911,6 +13016,20 @@
          "unitGrade": "K",
          "n": 1,
          "title": "Land and Water on the Globe"
+        },
+        {
+         "unit": "maps-and-places-grade-1-social-studies-unit",
+         "unitTitle": "Maps and Places",
+         "unitGrade": "1",
+         "n": 3,
+         "title": "Texas and the United States on a Map and a Globe"
+        },
+        {
+         "unit": "maps-and-our-world-grade-2-social-studies-unit",
+         "unitTitle": "Maps and Our World",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Find Texas, Austin, Washington, D.C., Canada and Mexico"
         }
        ]
       },
@@ -12937,7 +13056,7 @@
          "unit": "maps-and-places-grade-1-social-studies-unit",
          "unitTitle": "Maps and Places",
          "unitGrade": "1",
-         "n": 4,
+         "n": 7,
          "title": "Caring for the Places We Share"
         }
        ]
@@ -12945,14 +13064,35 @@
       {
        "code": "D2.Geo.6.K-2",
        "state": "taught",
-       "text": "Children find three places on a world map (Utqiaġvik, Alaska; Hilo, Hawaii; Oaxaca, Mexico), read about their land and weather and about homes, food, and celebrations there, and match each fact to its place.",
+       "text": "Children name four national patriotic holidays and what each one remembers (Independence Day our country's birthday, Presidents' Day Washington and Lincoln, Veterans Day the people who served, Constitution Day our plan for government) and the customs of the Fourth of July: parades, flags, picnics and fireworks.",
        "lessons": [
         {
-         "unit": "communities-near-and-far-grade-2-social-studies-unit",
-         "unitTitle": "Communities Near and Far",
-         "unitGrade": "2",
+         "unit": "our-country-and-being-fair-kindergarten-social-studies-unit",
+         "unitTitle": "Our Country and Being Fair",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "Patriotic Holidays and Their Customs"
+        },
+        {
+         "unit": "maps-and-places-grade-1-social-studies-unit",
+         "unitTitle": "Maps and Places",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "Landforms, Water, Resources and Weather"
+        },
+        {
+         "unit": "families-long-ago-and-today-grade-1-social-studies-unit",
+         "unitTitle": "Families Long Ago and Today",
+         "unitGrade": "1",
          "n": 2,
-         "title": "Places Around the World and How People Live There"
+         "title": "How Families Celebrate and Keep Traditions"
+        },
+        {
+         "unit": "our-countrys-symbols-and-stories-grade-1-social-studies-unit",
+         "unitTitle": "Our Country's Symbols and Stories",
+         "unitGrade": "1",
+         "n": 8,
+         "title": "What Folktales and Legends Tell Us"
         }
        ]
       },
@@ -12973,14 +13113,28 @@
       {
        "code": "D2.Geo.8.K-2",
        "state": "taught",
-       "text": "Children compare pictures of a big city, a suburb, and a farm town, read short sentences about how people there live, travel, and get food, and write the letter of the community each sentence tells about.",
+       "text": "Children tell needs (food, water, clothes, a home) from wants (toys) and say how a family can meet them: buy at a store, grow in a garden, make by sewing, build, or save money for later.",
        "lessons": [
+        {
+         "unit": "helpers-needs-and-wants-kindergarten-social-studies-unit",
+         "unitTitle": "Helpers, Needs and Wants",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "How Needs and Wants Are Met"
+        },
         {
          "unit": "maps-and-places-grade-1-social-studies-unit",
          "unitTitle": "Maps and Places",
          "unitGrade": "1",
-         "n": 2,
+         "n": 5,
          "title": "City, Suburb and Small Town"
+        },
+        {
+         "unit": "families-long-ago-and-today-grade-1-social-studies-unit",
+         "unitTitle": "Families Long Ago and Today",
+         "unitGrade": "1",
+         "n": 3,
+         "title": "How Families Meet Their Needs"
         }
        ]
       },
@@ -12993,7 +13147,7 @@
          "unit": "maps-and-places-grade-1-social-studies-unit",
          "unitTitle": "Maps and Places",
          "unitGrade": "1",
-         "n": 3,
+         "n": 6,
          "title": "Work That Fits the Land"
         }
        ]
@@ -13007,7 +13161,7 @@
          "unit": "maps-and-our-world-grade-2-social-studies-unit",
          "unitTitle": "Maps and Our World",
          "unitGrade": "2",
-         "n": 3,
+         "n": 5,
          "title": "How Places Change"
         }
        ]
@@ -13035,7 +13189,7 @@
          "unit": "maps-and-our-world-grade-2-social-studies-unit",
          "unitTitle": "Maps and Our World",
          "unitGrade": "2",
-         "n": 4,
+         "n": 6,
          "title": "When Disaster Strikes"
         }
        ]
@@ -13054,8 +13208,22 @@
          "unit": "families-long-ago-and-today-grade-1-social-studies-unit",
          "unitTitle": "Families Long Ago and Today",
          "unitGrade": "1",
-         "n": 2,
+         "n": 4,
          "title": "My Timeline: From Baby to First Grade"
+        },
+        {
+         "unit": "history-of-our-community-grade-2-social-studies-unit",
+         "unitTitle": "History of Our Community",
+         "unitGrade": "2",
+         "n": 5,
+         "title": "Past, Present and Future"
+        },
+        {
+         "unit": "history-of-our-community-grade-2-social-studies-unit",
+         "unitTitle": "History of Our Community",
+         "unitGrade": "2",
+         "n": 6,
+         "title": "Read and Make a Timeline"
         }
        ]
       },
@@ -13075,8 +13243,22 @@
          "unit": "families-long-ago-and-today-grade-1-social-studies-unit",
          "unitTitle": "Families Long Ago and Today",
          "unitGrade": "1",
-         "n": 5,
+         "n": 7,
          "title": "School and Play Long Ago and Today"
+        },
+        {
+         "unit": "families-long-ago-and-today-grade-1-social-studies-unit",
+         "unitTitle": "Families Long Ago and Today",
+         "unitGrade": "1",
+         "n": 8,
+         "title": "Inventions That Changed Family Life: Bell, Edison and Morgan"
+        },
+        {
+         "unit": "history-of-our-community-grade-2-social-studies-unit",
+         "unitTitle": "History of Our Community",
+         "unitGrade": "2",
+         "n": 7,
+         "title": "Technology Then and Now"
         }
        ]
       },
@@ -13089,7 +13271,7 @@
          "unit": "our-countrys-symbols-and-stories-grade-1-social-studies-unit",
          "unitTitle": "Our Country's Symbols and Stories",
          "unitGrade": "1",
-         "n": 4,
+         "n": 7,
          "title": "People Who Made Life Fairer"
         }
        ]
@@ -13103,7 +13285,7 @@
          "unit": "families-long-ago-and-today-grade-1-social-studies-unit",
          "unitTitle": "Families Long Ago and Today",
          "unitGrade": "1",
-         "n": 5,
+         "n": 7,
          "title": "School and Play Long Ago and Today"
         }
        ]
@@ -13131,7 +13313,7 @@
          "unit": "our-countrys-symbols-and-stories-grade-1-social-studies-unit",
          "unitTitle": "Our Country's Symbols and Stories",
          "unitGrade": "1",
-         "n": 2,
+         "n": 4,
          "title": "George Washington and Abraham Lincoln"
         }
        ]
@@ -13145,7 +13327,7 @@
          "unit": "families-long-ago-and-today-grade-1-social-studies-unit",
          "unitTitle": "Families Long Ago and Today",
          "unitGrade": "1",
-         "n": 4,
+         "n": 6,
          "title": "Ask Someone Older"
         }
        ]
@@ -13159,7 +13341,7 @@
          "unit": "families-long-ago-and-today-grade-1-social-studies-unit",
          "unitTitle": "Families Long Ago and Today",
          "unitGrade": "1",
-         "n": 3,
+         "n": 5,
          "title": "Clues in an Old Photograph"
         }
        ]
@@ -13187,7 +13369,7 @@
          "unit": "our-countrys-symbols-and-stories-grade-1-social-studies-unit",
          "unitTitle": "Our Country's Symbols and Stories",
          "unitGrade": "1",
-         "n": 3,
+         "n": 6,
          "title": "Why We Have the Fourth of July"
         }
        ]
@@ -13232,7 +13414,7 @@
     "taught": 39,
     "near": 0,
     "open": 16,
-    "lessons": 34
+    "lessons": 42
    },
    "groups": [
     {
@@ -13261,7 +13443,7 @@
          "unit": "how-our-government-works-grade-3-social-studies-unit",
          "unitTitle": "How Our Government Works",
          "unitGrade": "3",
-         "n": 6,
+         "n": 7,
          "title": "How Citizens Take Part in a Democracy"
         }
        ]
@@ -13275,7 +13457,7 @@
          "unit": "citizens-rules-and-laws-grade-3-social-studies-unit",
          "unitTitle": "Citizens, Rules and Laws",
          "unitGrade": "3",
-         "n": 2,
+         "n": 3,
          "title": "The Constitution and Our Class Constitution"
         }
        ]
@@ -13289,7 +13471,7 @@
          "unit": "citizens-rules-and-laws-grade-3-social-studies-unit",
          "unitTitle": "Citizens, Rules and Laws",
          "unitGrade": "3",
-         "n": 2,
+         "n": 3,
          "title": "The Constitution and Our Class Constitution"
         }
        ]
@@ -13297,7 +13479,7 @@
       {
        "code": "D2.Civ.5.3-5",
        "state": "taught",
-       "text": "Children learn that the U.S. Constitution splits the national government into three branches (Congress makes the laws, the president carries them out, the courts decide what laws mean) that check each other, and that our state government has the same three parts.",
+       "text": "Children tell what \"consent of the governed\" means (a government gets its power from the people it governs, as the Declaration of Independence says), sort examples of consent from no consent, and explain why it is fair that people choose their own leaders.",
        "lessons": [
         {
          "unit": "how-our-government-works-grade-3-social-studies-unit",
@@ -13305,6 +13487,13 @@
          "unitGrade": "3",
          "n": 2,
          "title": "Three Branches"
+        },
+        {
+         "unit": "how-our-government-works-grade-3-social-studies-unit",
+         "unitTitle": "How Our Government Works",
+         "unitGrade": "3",
+         "n": 5,
+         "title": "Consent of the Governed"
         }
        ]
       },
@@ -13317,8 +13506,15 @@
          "unit": "citizens-rules-and-laws-grade-3-social-studies-unit",
          "unitTitle": "Citizens, Rules and Laws",
          "unitGrade": "3",
-         "n": 5,
+         "n": 6,
          "title": "Working Together: Benefits and Challenges"
+        },
+        {
+         "unit": "citizens-rules-and-laws-grade-3-social-studies-unit",
+         "unitTitle": "Citizens, Rules and Laws",
+         "unitGrade": "3",
+         "n": 7,
+         "title": "Nonprofits and Civic Groups Serve the Common Good"
         }
        ]
       },
@@ -13339,7 +13535,7 @@
       {
        "code": "D2.Civ.8.3-5",
        "state": "taught",
-       "text": "Children read short school situations, name the civic virtue each one calls for (honesty, respect, responsibility, fairness, courage), and write what a good citizen would do.",
+       "text": "Children tell the heroic deeds of state and national heroes (Dr. Hector P. Garcia fought for fair treatment of Mexican American veterans; James A. Lovell brought Apollo 13 home safely; the Four Chaplains gave their life jackets to save soldiers; Harriet Tubman led enslaved people to freedom; Todd Beamer and the passengers of Flight 93 fought back to save others) and name a hero of our community today.",
        "lessons": [
         {
          "unit": "citizens-rules-and-laws-grade-3-social-studies-unit",
@@ -13347,6 +13543,13 @@
          "unitGrade": "3",
          "n": 1,
          "title": "Civic Virtues at School"
+        },
+        {
+         "unit": "citizens-rules-and-laws-grade-3-social-studies-unit",
+         "unitTitle": "Citizens, Rules and Laws",
+         "unitGrade": "3",
+         "n": 2,
+         "title": "Heroes: Garcia, Lovell, the Four Chaplains, Tubman and Beamer"
         }
        ]
       },
@@ -13359,7 +13562,7 @@
          "unit": "citizens-rules-and-laws-grade-3-social-studies-unit",
          "unitTitle": "Citizens, Rules and Laws",
          "unitGrade": "3",
-         "n": 3,
+         "n": 4,
          "title": "Deciding Together"
         }
        ]
@@ -13373,7 +13576,7 @@
          "unit": "citizens-rules-and-laws-grade-3-social-studies-unit",
          "unitTitle": "Citizens, Rules and Laws",
          "unitGrade": "3",
-         "n": 6,
+         "n": 8,
          "title": "Why People See a Town Question Differently"
         }
        ]
@@ -13401,7 +13604,7 @@
          "unit": "citizens-rules-and-laws-grade-3-social-studies-unit",
          "unitTitle": "Citizens, Rules and Laws",
          "unitGrade": "3",
-         "n": 4,
+         "n": 5,
          "title": "How People Change Laws"
         }
        ]
@@ -13415,7 +13618,7 @@
          "unit": "how-our-government-works-grade-3-social-studies-unit",
          "unitTitle": "How Our Government Works",
          "unitGrade": "3",
-         "n": 5,
+         "n": 6,
          "title": "Solving a Community Problem"
         }
        ]
@@ -13429,7 +13632,7 @@
          "unit": "citizens-rules-and-laws-grade-3-social-studies-unit",
          "unitTitle": "Citizens, Rules and Laws",
          "unitGrade": "3",
-         "n": 4,
+         "n": 5,
          "title": "How People Change Laws"
         }
        ]
@@ -13442,7 +13645,7 @@
       {
        "code": "D2.Eco.1.3-5",
        "state": "taught",
-       "text": "Children read a money choice (a $10 book or a $10 movie with friends), sort what happens with each choice into benefits and costs, and say what they would choose and give up.",
+       "text": "Children tell earning, spending, saving and donating money, solve problems about what is left to spend after saving and donating and how many weeks of saving a goal takes, and make a simple budget whose parts add up to the whole amount.",
        "lessons": [
         {
          "unit": "money-choices-and-work-grade-3-social-studies-unit",
@@ -13450,6 +13653,13 @@
          "unitGrade": "3",
          "n": 1,
          "title": "Benefits and Costs of a Choice"
+        },
+        {
+         "unit": "money-choices-and-work-grade-3-social-studies-unit",
+         "unitTitle": "Money, Choices and Work",
+         "unitGrade": "3",
+         "n": 6,
+         "title": "Earn, Spend, Save, Donate and Make a Budget"
         }
        ]
       },
@@ -13462,7 +13672,7 @@
          "unit": "money-choices-and-work-grade-3-social-studies-unit",
          "unitTitle": "Money, Choices and Work",
          "unitGrade": "3",
-         "n": 2,
+         "n": 3,
          "title": "Positive and Negative Incentives"
         }
        ]
@@ -13476,7 +13686,7 @@
          "unit": "our-community-then-and-now-grade-3-social-studies-unit",
          "unitTitle": "Our Community Then and Now",
          "unitGrade": "3",
-         "n": 4,
+         "n": 7,
          "title": "Resources and Jobs in Our Community"
         }
        ]
@@ -13490,7 +13700,7 @@
          "unit": "money-choices-and-work-grade-3-social-studies-unit",
          "unitTitle": "Money, Choices and Work",
          "unitGrade": "3",
-         "n": 3,
+         "n": 4,
          "title": "Why Workers Specialize"
         }
        ]
@@ -13504,7 +13714,7 @@
          "unit": "money-choices-and-work-grade-3-social-studies-unit",
          "unitTitle": "Money, Choices and Work",
          "unitGrade": "3",
-         "n": 4,
+         "n": 5,
          "title": "Barter or Money? Trading for What You Want"
         }
        ]
@@ -13518,7 +13728,7 @@
          "unit": "money-choices-and-work-grade-3-social-studies-unit",
          "unitTitle": "Money, Choices and Work",
          "unitGrade": "3",
-         "n": 5,
+         "n": 7,
          "title": "Profit at the School Fair"
         }
        ]
@@ -13575,7 +13785,7 @@
          "unit": "maps-of-our-world-and-our-state-grade-3-social-studies-unit",
          "unitTitle": "Maps of Our World and Our State",
          "unitGrade": "3",
-         "n": 8,
+         "n": 9,
          "title": "Map and Photos: Why Each Place Looks That Way"
         }
        ]
@@ -13597,13 +13807,20 @@
       {
        "code": "D2.Geo.4.3-5",
        "state": "taught",
-       "text": "Children match ways of living (houses, clothes, farming) to a desert, the Arctic, or a rain forest, and explain how people's culture fits the land and sometimes changes it.",
+       "text": "Children read a table that compares how two communities meet their needs for government, education, communication, transportation and recreation (Houston and Alpine, or Austin and Juneau), tell why the ways differ (size, land, distance), and compare our community with one of them.",
        "lessons": [
         {
          "unit": "maps-of-our-world-and-our-state-grade-3-social-studies-unit",
          "unitTitle": "Maps of Our World and Our State",
          "unitGrade": "3",
-         "n": 6,
+         "n": 5,
+         "title": "How Communities Meet Their Needs"
+        },
+        {
+         "unit": "maps-of-our-world-and-our-state-grade-3-social-studies-unit",
+         "unitTitle": "Maps of Our World and Our State",
+         "unitGrade": "3",
+         "n": 7,
          "title": "How People Live With the Land"
         }
        ]
@@ -13617,7 +13834,7 @@
          "unit": "our-community-then-and-now-grade-3-social-studies-unit",
          "unitTitle": "Our Community Then and Now",
          "unitGrade": "3",
-         "n": 3,
+         "n": 4,
          "title": "Life Then and Now"
         }
        ]
@@ -13659,7 +13876,7 @@
          "unit": "maps-of-our-world-and-our-state-grade-3-social-studies-unit",
          "unitTitle": "Maps of Our World and Our State",
          "unitGrade": "3",
-         "n": 5,
+         "n": 6,
          "title": "Towns Grow Near Resources"
         }
        ]
@@ -13673,7 +13890,7 @@
          "unit": "maps-of-our-world-and-our-state-grade-3-social-studies-unit",
          "unitTitle": "Maps of Our World and Our State",
          "unitGrade": "3",
-         "n": 7,
+         "n": 8,
          "title": "Why Climates Differ Around the World"
         }
        ]
@@ -13699,6 +13916,13 @@
          "unitGrade": "3",
          "n": 2,
          "title": "A Double Timeline"
+        },
+        {
+         "unit": "our-community-then-and-now-grade-3-social-studies-unit",
+         "unitTitle": "Our Community Then and Now",
+         "unitGrade": "3",
+         "n": 3,
+         "title": "Year, Decade and Century"
         }
        ]
       },
@@ -13711,7 +13935,7 @@
          "unit": "our-community-then-and-now-grade-3-social-studies-unit",
          "unitTitle": "Our Community Then and Now",
          "unitGrade": "3",
-         "n": 3,
+         "n": 4,
          "title": "Life Then and Now"
         }
        ]
@@ -13727,6 +13951,13 @@
          "unitGrade": "3",
          "n": 1,
          "title": "Questions About People Who Made a Change"
+        },
+        {
+         "unit": "our-community-then-and-now-grade-3-social-studies-unit",
+         "unitTitle": "Our Community Then and Now",
+         "unitGrade": "3",
+         "n": 5,
+         "title": "Community Builders: L'Enfant, Banneker, Franklin and Boone"
         }
        ]
       },
@@ -13795,7 +14026,14 @@
          "unit": "our-community-then-and-now-grade-3-social-studies-unit",
          "unitTitle": "Our Community Then and Now",
          "unitGrade": "3",
-         "n": 5,
+         "n": 6,
+         "title": "Breakthroughs: Computers, Pasteurization and Vaccines"
+        },
+        {
+         "unit": "our-community-then-and-now-grade-3-social-studies-unit",
+         "unitTitle": "Our Community Then and Now",
+         "unitGrade": "3",
+         "n": 8,
          "title": "Causes and Effects in a Town's History"
         }
        ]

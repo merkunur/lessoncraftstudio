@@ -14595,6 +14595,506 @@
    ],
    "why": "Circling the body system each substance harms most and numbering the refusal steps (say no, give a reason, suggest something else, walk away, tell) identifies the harm of substances to body systems and demonstrates refusal skills (TEKS HE.3.8.B; NHES 1.5.3 and 4.5.5).",
    "review": "curr-en TX1 2026-12-15"
+  },
+  "K:the-two-pledges": {
+   "rows": [
+    {
+     "id": "SS.K.9.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Saying each line of the pledges after the teacher, circling the flag we face and the Statue of Liberty for \"liberty,\" and numbering the steps of saying a pledge recites the Pledge of Allegiance and the Pledge to the Texas Flag (TEKS SS.K.9.B).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "K:patriotic-holidays": {
+   "rows": [
+    {
+     "id": "SS.K.1.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.K.1.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the holiday by its picture (the flag, the medal, the quarter and the penny, the scroll and quill) and judging which acts people do on the Fourth of July identifies national patriotic holidays and their customs (TEKS SS.K.1.A and SS.K.1.B; C3 D2.Geo.6.K-2, cultural characteristics of a place).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "K:helpers-who-keep-rules": {
+   "rows": [
+    {
+     "id": "SS.K.8.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the helper for each rule and ordering what happens when a child runs in the hall or a car goes too fast by the school explains how authority figures enforce rules (TEKS SS.K.8.B; C3 D2.Civ.1.K-2, roles and responsibilities of people in authority).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "K:places-on-the-school-map": {
+   "rows": [
+    {
+     "id": "SS.K.3.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the place next to, across the hall from or between two places on a school map and drawing the way to the playground locates places on the school campus and describes their relative locations (TEKS SS.K.3.B; C3 D2.Geo.2.K-2).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "K:how-needs-and-wants-are-met": {
+   "rows": [
+    {
+     "id": "SS.K.5.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling what a family grows, buys, makes or builds to meet a need and sorting needs and wants explains how basic human needs and wants can be met (TEKS SS.K.5.C; C3 D2.Geo.8.K-2, how people use their surroundings to meet daily needs).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "1:family-celebrations-traditions": {
+   "rows": [
+    {
+     "id": "SS.1.1.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.1.14.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling what the Garcias, the Lees or both do at Thanksgiving and checking why a story about great-grandpa or songs in a family language matter compares the observance of holidays and explains the importance of the beliefs, language and traditions of families (TEKS SS.1.1.B and SS.1.14.A; C3 D2.Geo.6.K-2).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "1:how-families-meet-needs": {
+   "rows": [
+    {
+     "id": "SS.1.6.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.1.6.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the need each family meets (knitting socks, growing beans, renting an apartment) and checking what is alike and why ways differ describes how families meet basic needs and the similarities and differences between them (TEKS SS.1.6.A and SS.1.6.B; C3 D2.Geo.8.K-2).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "1:inventions-changed-family-life": {
+   "rows": [
+    {
+     "id": "SS.1.15.C",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.1.15.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Matching Bell, Edison and Morgan to the telephone, the light bulb and the traffic signal, sorting long ago and today, and checking how each changed family life identifies the contributions of inventors and how technology affected the ways families live (TEKS SS.1.15.C and SS.1.15.A; C3 D2.His.2.K-2).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "1:the-two-pledges": {
+   "rows": [
+    {
+     "id": "SS.1.13.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Reading the two pledges together and checking what \"indivisible,\" \"pledge allegiance,\" \"justice for all\" and \"thee\" mean recites the pledges with understanding (TEKS SS.1.13.B; C3 D2.Civ.8.K-2, democratic principles such as fairness).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "1:anthems-mottoes-customs": {
+   "rows": [
+    {
+     "id": "SS.1.13.C",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.1.13.E",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the United States or Texas for the anthem, the songs, the mottoes, the flags and the capitals, and checking what voting and \"liberty and justice for all\" show identifies anthems and mottoes and explains how customs reflect freedom (TEKS SS.1.13.C and SS.1.13.E; C3 D2.Civ.8.K-2).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "1:houston-and-washington": {
+   "rows": [
+    {
+     "id": "SS.1.2.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling Sam Houston, George Washington or both for each fact and writing one likeness or difference compares the lives of historical figures who influenced the state and nation (TEKS SS.1.2.B).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "1:folktales-and-legends": {
+   "rows": [
+    {
+     "id": "SS.1.14.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Reading Johnny Appleseed or the Comanche legend of the bluebonnet and checking what it explains, what its tellers cared about and why it is still told explains how folktales and legends reflect the beliefs, language and traditions of communities (TEKS SS.1.14.B; C3 D2.Geo.6.K-2).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "1:where-in-the-classroom": {
+   "rows": [
+    {
+     "id": "SS.1.3.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling what is just left of, just right of, next to or between places on a classroom map and writing where one's seat is with two place words describes the location of self and objects with spatial terms (TEKS SS.1.3.A; C3 D2.Geo.2.K-2).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "1:texas-us-map-globe": {
+   "rows": [
+    {
+     "id": "SS.1.4.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the letter for Texas, Canada and Mexico on the map and for the United States, South America and an ocean on the globe, and writing town, state and country, locates the community, Texas and the United States on maps and globes (TEKS SS.1.4.B; C3 D2.Geo.3.K-2).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "1:landforms-water-weather": {
+   "rows": [
+    {
+     "id": "SS.1.5.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling landform, water or weather, choosing what the Rio Grande, the Guadalupe Mountains, soil and wind are, and describing our place identifies the physical characteristics of place (TEKS SS.1.5.A; C3 D2.Geo.6.K-2, environmental characteristics of places).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "1:many-jobs-one-good": {
+   "rows": [
+    {
+     "id": "SS.1.9.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking what the farmer, the miller, the baker, the truck driver and the cashier do and numbering the steps from wheat to bread or from cow to carton describes how various jobs contribute to the production of goods (TEKS SS.1.9.B; C3 D2.Eco.3.K-2).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "2:class-vote-tally": {
+   "rows": [
+    {
+     "id": "SS.2.11.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Reading the tally of a class vote, finding the winner and whether it has more than half, and checking why ballots are secret and each child votes once uses voting as a method for group decision making (TEKS SS.2.11.C; C3 D2.Civ.11.K-2).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "2:mayor-governor-president": {
+   "rows": [
+    {
+     "id": "SS.2.9.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.2.9.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling what each leader or council does, sorting elected (mayor, governor) from appointed (a cabinet member, a justice, a police chief) and writing today's leaders names current public officials and how officials are selected (TEKS SS.2.9.A and SS.2.9.C; C3 D2.Civ.1.K-2).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "2:service-to-community": {
+   "rows": [
+    {
+     "id": "SS.2.10.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling good citizenship or not, numbering the steps of a food drive or a park cleanup and planning a project identifies ways to practice good citizenship, including community service (TEKS SS.2.10.C; C3 D2.Civ.2.K-2, all people play important roles in a community).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "2:why-we-celebrate": {
+   "rows": [
+    {
+     "id": "SS.2.1.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking the reason for each day, naming the day from a story (flags on the graves of soldiers, the news of freedom in Galveston) and writing why one celebration matters explains the significance of community, state and national celebrations (TEKS SS.2.1.A; C3 D2.Geo.6.K-2).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "2:landmarks": {
+   "rows": [
+    {
+     "id": "SS.2.1.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking what the U.S. Capitol, the White House, the Texas State Capitol, the Liberty Bell and the San Jacinto Monument are and sorting monuments from government buildings identifies community, state and national landmarks and their significance (TEKS SS.2.1.B; C3 D2.Civ.5.K-2 and D2.Geo.6.K-2).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "2:the-two-pledges": {
+   "rows": [
+    {
+     "id": "SS.2.11.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Saying the pledges together, circling what liberty, allegiance, Republic and indivisible mean and writing what \"with liberty and justice for all\" or \"Honor the Texas flag\" means recites the Pledge of Allegiance and the Pledge to the Texas Flag (TEKS SS.2.11.A; C3 D2.Civ.8.K-2).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "2:patriotic-songs": {
+   "rows": [
+    {
+     "id": "SS.2.11.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking what \"from sea to shining sea,\" \"amber waves of grain\" and \"by the dawn's early light\" mean, what was still there after the night and who wrote each song identifies the patriotic songs (TEKS SS.2.11.B).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "2:symbols-of-freedom": {
+   "rows": [
+    {
+     "id": "SS.2.11.E",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking what the flag, the Liberty Bell, the Statue of Liberty and Uncle Sam are and circling freedom, individualism or inventiveness for each symbol, custom and celebration identifies how they reflect an American love of individualism, inventiveness and freedom (TEKS SS.2.11.E; C3 D2.Civ.8.K-2).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "2:past-present-future": {
+   "rows": [
+    {
+     "id": "SS.2.16.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.2.16.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling past, present or future, sorting historical and present times and numbering four events by their years applies the vocabulary of chronology and describes the order of events with historical and present times (TEKS SS.2.16.A and SS.2.16.B; C3 D2.His.1.K-2).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "2:make-a-timeline": {
+   "rows": [
+    {
+     "id": "SS.2.16.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Reading a Texas or a travel timeline for order, years and years apart and drawing a timeline of one's own life or school year creates and interprets timelines (TEKS SS.2.16.C; C3 D2.His.1.K-2, a chronological sequence).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "2:technology-then-now": {
+   "rows": [
+    {
+     "id": "SS.2.13.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.2.13.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling what a train, a video call or a playground is used for and checking how the washing machine, the tractor, the refrigerator and vaccines help meet needs describes how science and technology affected communication, transportation, recreation and basic needs (TEKS SS.2.13.A and SS.2.13.B; C3 D2.His.2.K-2).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "2:marshall-rangel-roosevelt": {
+   "rows": [
+    {
+     "id": "SS.2.2.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking what each person did and reading the story of Marshall (Sweatt, Brown v. Board, the Supreme Court) or Rangel (the Texas House, the top-students law) identifies the contributions of historical figures who influenced the state and nation (TEKS SS.2.2.A; C3 D2.Civ.14.K-2, how people tried to improve their communities).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "2:good-citizens-in-history": {
+   "rows": [
+    {
+     "id": "SS.2.10.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking what each person or group did and the trait they share (courage to help others) and writing about a good citizen identifies historical figures who exemplified good citizenship (TEKS SS.2.10.B; C3 D2.Civ.14.K-2).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "2:map-key-route": {
+   "rows": [
+    {
+     "id": "SS.2.3.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling where the route starts, ends and passes on a town map and drawing a map of the home or the school with a route and a key creates maps to show places and routes (TEKS SS.2.3.B; C3 D2.Geo.1.K-2).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "2:capitals-and-neighbors": {
+   "rows": [
+    {
+     "id": "SS.2.4.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the letters for the two capitals, Texas and the neighbors on the map and the globe and writing community, state and capital, country and capital locates places on maps and globes (TEKS SS.2.4.B; C3 D2.Geo.3.K-2).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "2:producers-consumers": {
+   "rows": [
+    {
+     "id": "SS.2.7.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.2.7.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling producing or consuming and checking what the bus driver is when she drives and when she eats lunch distinguishes producing from consuming and identifies ways people are both (TEKS SS.2.7.A and SS.2.7.B).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "2:resource-to-product": {
+   "rows": [
+    {
+     "id": "SS.2.7.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the product of each natural resource and numbering the steps from cotton field to T-shirt or from forest to notebook traces the development of a product from a natural resource (TEKS SS.2.7.C).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "2:earn-spend-save": {
+   "rows": [
+    {
+     "id": "SS.2.6.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling earning, spending or saving, finding what is left after saving and how many weeks of saving buy a kite, and checking the best choice explains the choices people make about earning, spending and saving (TEKS SS.2.6.B; C3 D2.Eco.10.K-2 and D2.Eco.2.K-2).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "3:community-builders": {
+   "rows": [
+    {
+     "id": "SS.3.1.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.3.1.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking what each person did and reading how the capital city was planned or how Franklin shaped Philadelphia identifies individuals who helped shape communities and who expanded or created them (TEKS SS.3.1.B and SS.3.1.C; C3 D2.His.3.3-5, people who shaped historical change).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "3:breakthroughs": {
+   "rows": [
+    {
+     "id": "SS.3.13.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.3.13.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking what each person created and circling the breakthrough (pasteurization, computers, vaccines) behind each change identifies individuals who made breakthroughs and describes their impact on communities (TEKS SS.3.13.A and SS.3.13.B; C3 D2.His.14.3-5, effects of developments).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "3:cultural-celebrations": {
+   "rows": [
+    {
+     "id": "SS.3.10.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.3.10.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking why Lunar New Year, Cinco de Mayo, Diez y Seis and Juneteenth matter, reading a table that compares two celebrations and comparing one with our own explains the significance of cultural celebrations and compares them (TEKS SS.3.10.A and SS.3.10.B).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "3:supply-demand-scarcity": {
+   "rows": [
+    {
+     "id": "SS.3.6.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.3.6.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling scarcity or enough for everyone and circling whether a price will most likely go up or down when supply or demand changes explains how supply and demand affect price and identifies scarcity (TEKS SS.3.6.A and SS.3.6.B).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "3:budget": {
+   "rows": [
+    {
+     "id": "SS.3.5.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.3.5.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling earning, spending, saving or donating, solving what is left after donating and saving, and splitting $20 or $30 into spend, save and donate identifies ways of using money and creates a simple budget (TEKS SS.3.5.A and SS.3.5.B; C3 D2.Eco.1.3-5, benefits and costs of choices).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "3:business-founders": {
+   "rows": [
+    {
+     "id": "SS.3.6.D",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking what each entrepreneur started (Ford, Walton, Walker, Mary Kay Ash, Michael Dell, Herb Kelleher) and how new businesses help a community identifies individuals who started new businesses (TEKS SS.3.6.D).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "3:consent-of-the-governed": {
+   "rows": [
+    {
+     "id": "SS.3.8.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling consent of the governed or no consent (voters choose a governor, a king makes laws without asking) and checking the Declaration of Independence and how citizens give consent describes the concept of consent of the governed (TEKS SS.3.8.B; C3 D2.Civ.5.3-5, origins and systems of government).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "3:nonprofits-civic-groups": {
+   "rows": [
+    {
+     "id": "SS.3.9.D",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking how the Red Cross, a food bank, Habitat for Humanity and the Lions Club help and sorting nonprofits from businesses identifies nonprofit and civic organizations and how they serve the common good (TEKS SS.3.9.D; C3 D2.Civ.6.3-5, voluntary organizations).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "3:heroes": {
+   "rows": [
+    {
+     "id": "SS.3.11.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.3.11.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking what each hero did and reading the story of Dr. Garcia or of Lovell and Apollo 13 identifies and describes the heroic deeds of state and national heroes and of other individuals (TEKS SS.3.11.A and SS.3.11.B; C3 D2.Civ.8.3-5, civic virtues).",
+   "review": "curr-en TX2 2026-12-15"
+  },
+  "3:communities-meet-needs": {
+   "rows": [
+    {
+     "id": "SS.3.2.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the community in a table of Houston and Alpine or Austin and Juneau, checking why the ways differ and comparing our community compares how communities meet their needs (TEKS SS.3.2.B; C3 D2.Geo.4.3-5, how people adapt to their environments).",
+   "review": "curr-en TX2 2026-12-15"
   }
  }
 }

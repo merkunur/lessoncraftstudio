@@ -5182,6 +5182,314 @@
    "strand": "Health",
    "code": "NHES.1.5.3 / NHES.4.5.5",
    "skill": "Tell which body system tobacco, vapes, alcohol, inhalants and other drugs harm most (lungs, heart, liver, brain) and use refusal steps to say no"
+  },
+  {
+   "tp": "K:the-two-pledges",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "TEKS SS.K.9.B",
+   "skill": "Say the Pledge of Allegiance line by line with picture cues and stand for a pledge (stand up, face the flag, right hand over the heart); hear the Pledge to the Texas Flag and tell the two flags apart"
+  },
+  {
+   "tp": "K:patriotic-holidays",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "D2.Geo.6.K-2",
+   "skill": "Name the national patriotic holidays (Independence Day, Presidents' Day, Veterans Day, Constitution Day) and what each remembers, and the customs of the Fourth of July (parades, flags, picnics, fireworks)"
+  },
+  {
+   "tp": "K:helpers-who-keep-rules",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "D2.Civ.1.K-2",
+   "skill": "Name the grown-ups who make sure rules are kept (a teacher, a crossing guard, a police officer, a bus driver, a librarian, a coach) and tell what each does so everyone is safe and treated fairly"
+  },
+  {
+   "tp": "K:places-on-the-school-map",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "D2.Geo.2.K-2",
+   "skill": "Find places on a map of a school (office, library, nurse, cafeteria, gym, playground) and tell where one is from another with next to, across the hall from and between"
+  },
+  {
+   "tp": "K:how-needs-and-wants-are-met",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "D2.Geo.8.K-2",
+   "skill": "Tell needs (food, water, clothes, a home) from wants and how a family meets them: buy at a store, grow in a garden, make by sewing, build, or save money"
+  },
+  {
+   "tp": "1:family-celebrations-traditions",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "D2.Geo.6.K-2",
+   "skill": "Compare how two families celebrate a holiday (what both do, what only one does), tell what a tradition is, and why traditions and a family language matter"
+  },
+  {
+   "tp": "1:how-families-meet-needs",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "D2.Geo.8.K-2",
+   "skill": "Sort how families meet the needs for food, clothing and shelter (grow or buy, sew or buy, rent, buy or build) and tell how families meet the same need in different ways"
+  },
+  {
+   "tp": "1:inventions-changed-family-life",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "D2.His.2.K-2",
+   "skill": "Tell what Alexander Graham Bell, Thomas Edison and Garrett Morgan invented, sort long ago from today at home, and say how each invention changed family life"
+  },
+  {
+   "tp": "1:the-two-pledges",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "D2.Civ.8.K-2",
+   "skill": "Read the Pledge of Allegiance and the Pledge to the Texas Flag together and tell what their words mean (pledge allegiance, indivisible, liberty, justice for all, thee)"
+  },
+  {
+   "tp": "1:anthems-mottoes-customs",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "D2.Civ.8.K-2",
+   "skill": "Tell the anthem, song, motto and symbols of the United States from those of Texas and how patriotic customs show freedom and individualism"
+  },
+  {
+   "tp": "1:houston-and-washington",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "TEKS SS.1.2.B",
+   "skill": "Compare the lives of Sam Houston and George Washington: what each did, what both did"
+  },
+  {
+   "tp": "1:folktales-and-legends",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "D2.Geo.6.K-2",
+   "skill": "Read a folktale or legend (Johnny Appleseed, the bluebonnet) and tell what it explains and what it shows about the beliefs and traditions of the people who told it"
+  },
+  {
+   "tp": "1:where-in-the-classroom",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "D2.Geo.2.K-2",
+   "skill": "Read a classroom map and tell where things are with spatial words (just left of, just right of, next to, between), and describe where one's seat is"
+  },
+  {
+   "tp": "1:texas-us-map-globe",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "D2.Geo.3.K-2",
+   "skill": "Find Texas, the United States, Canada and Mexico on a map and the United States, South America and the oceans on a globe, and write one's town, state and country"
+  },
+  {
+   "tp": "1:landforms-water-weather",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "D2.Geo.6.K-2",
+   "skill": "Sort landforms, bodies of water and weather, name a resource people use (soil, wind), and describe one's own place"
+  },
+  {
+   "tp": "1:many-jobs-one-good",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "D2.Eco.3.K-2",
+   "skill": "Tell what each worker does to bring bread or milk to the table, put the steps from farm to table in order, and tell goods from services"
+  },
+  {
+   "tp": "2:class-vote-tally",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "D2.Civ.11.K-2",
+   "skill": "Read a class vote in tally marks (most, fewest, how many more, how many in all, more than half) and tell why voting is a fair way for a group to decide"
+  },
+  {
+   "tp": "2:mayor-governor-president",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "D2.Civ.1.K-2",
+   "skill": "Tell what the mayor, the governor and the president do, tell elected from appointed officials, and write the names of today's mayor, governor and president"
+  },
+  {
+   "tp": "2:service-to-community",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "D2.Civ.2.K-2",
+   "skill": "Tell good citizenship from acts that are not, put the steps of a service project in order (a food drive, a park cleanup), and plan one"
+  },
+  {
+   "tp": "2:why-we-celebrate",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "D2.Geo.6.K-2",
+   "skill": "Tell why we celebrate Veterans Day, Memorial Day, Independence Day, Labor Day, Thanksgiving, Texas Independence Day and Juneteenth, and why a celebration matters"
+  },
+  {
+   "tp": "2:landmarks",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "D2.Civ.5.K-2 / D2.Geo.6.K-2",
+   "skill": "Tell monuments (built to honor people or remember events) from government buildings (where leaders work) and why a landmark is important"
+  },
+  {
+   "tp": "2:the-two-pledges",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "D2.Civ.8.K-2",
+   "skill": "Say the two pledges together and tell what each word means (pledge, allegiance, Republic, indivisible, liberty, justice, honor), and explain a line in one's own words"
+  },
+  {
+   "tp": "2:patriotic-songs",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "TEKS SS.2.11.B",
+   "skill": "Sing or read the first verse of \"America the Beautiful\" and \"The Star-Spangled Banner,\" tell what their words mean and who wrote them, and which one is the national anthem"
+  },
+  {
+   "tp": "2:symbols-of-freedom",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "D2.Civ.8.K-2",
+   "skill": "Tell what American symbols and customs are and which idea each shows: freedom, individualism or inventiveness"
+  },
+  {
+   "tp": "2:past-present-future",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "D2.His.1.K-2",
+   "skill": "Sort sentences into past, present and future by their time words, tell historical times from present times, and order events by their years"
+  },
+  {
+   "tp": "2:make-a-timeline",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "D2.His.1.K-2",
+   "skill": "Read a timeline (which came first, the year of an event, how many years apart) and make a timeline of one's own life or of the school year"
+  },
+  {
+   "tp": "2:technology-then-now",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "D2.His.2.K-2",
+   "skill": "Sort technology into communication, transportation and recreation and tell how inventions changed the way people meet their needs"
+  },
+  {
+   "tp": "2:marshall-rangel-roosevelt",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "D2.Civ.14.K-2",
+   "skill": "Tell what Thurgood Marshall, Irma Rangel and Theodore Roosevelt did for Texas and the nation"
+  },
+  {
+   "tp": "2:good-citizens-in-history",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "D2.Civ.14.K-2",
+   "skill": "Tell how Paul Revere, Abigail Adams, the WASPs, the Navajo Code Talkers and Sojourner Truth showed good citizenship"
+  },
+  {
+   "tp": "2:map-key-route",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "D2.Geo.1.K-2",
+   "skill": "Read a town map with a key and a route (start, end, places passed) and make a map of one's home or school with a key and a route"
+  },
+  {
+   "tp": "2:capitals-and-neighbors",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "D2.Geo.3.K-2",
+   "skill": "Find Texas, Austin, the United States, Washington, D.C., Canada and Mexico on a map and a globe, and describe where we live"
+  },
+  {
+   "tp": "2:producers-consumers",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "TEKS SS.2.7.A / SS.2.7.B",
+   "skill": "Tell producing (making goods or giving services) from consuming (buying or using them) and explain how most people are both"
+  },
+  {
+   "tp": "2:resource-to-product",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "TEKS SS.2.7.C",
+   "skill": "Match natural resources to products and put in order the steps that turn cotton into a T-shirt or a tree into paper"
+  },
+  {
+   "tp": "2:earn-spend-save",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "D2.Eco.10.K-2 / D2.Eco.2.K-2",
+   "skill": "Tell earning, spending and saving, solve problems about saving toward a goal, and choose wisely when money is short"
+  },
+  {
+   "tp": "3:community-builders",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "D2.His.3.3-5",
+   "skill": "Tell how L'Enfant, Banneker, Franklin, Boone, the Founding Fathers and Stephen F. Austin shaped, expanded or created communities"
+  },
+  {
+   "tp": "3:breakthroughs",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "D2.His.14.3-5",
+   "skill": "Tell what Salk, Pasteur, McCormick, Gates and Kilby created or discovered and how computers, pasteurization and vaccines changed communities"
+  },
+  {
+   "tp": "3:cultural-celebrations",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "TEKS SS.3.10.A / SS.3.10.B",
+   "skill": "Tell why cultural celebrations of Texas communities are important, compare two celebrations in a table, and compare one with a celebration of one's own community"
+  },
+  {
+   "tp": "3:supply-demand-scarcity",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "TEKS SS.3.6.A / SS.3.6.B",
+   "skill": "Tell scarcity from enough for everyone and explain how supply and demand change a price"
+  },
+  {
+   "tp": "3:budget",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "D2.Eco.1.3-5",
+   "skill": "Tell earning, spending, saving and donating, solve problems about what is left and how long saving takes, and make a simple budget whose parts add up to the whole"
+  },
+  {
+   "tp": "3:business-founders",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "TEKS SS.3.6.D",
+   "skill": "Tell what Henry Ford, Sam Walton, Madam C. J. Walker and Texas entrepreneurs started and how new businesses help a community"
+  },
+  {
+   "tp": "3:consent-of-the-governed",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "D2.Civ.5.3-5",
+   "skill": "Tell what consent of the governed means, sort examples of consent from no consent, and explain why choosing leaders is fair"
+  },
+  {
+   "tp": "3:nonprofits-civic-groups",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "D2.Civ.6.3-5",
+   "skill": "Tell how nonprofit and civic groups serve the common good, tell a nonprofit from a business, and plan how a class can help one"
+  },
+  {
+   "tp": "3:heroes",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "D2.Civ.8.3-5",
+   "skill": "Tell the heroic deeds of Hector P. Garcia, James A. Lovell, the Four Chaplains, Harriet Tubman and Todd Beamer, and name a hero of one's community"
+  },
+  {
+   "tp": "3:communities-meet-needs",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "D2.Geo.4.3-5",
+   "skill": "Read a table comparing how two communities meet their needs (government, education, communication, transportation, recreation) and compare one's own community with one of them"
   }
  ]
 }

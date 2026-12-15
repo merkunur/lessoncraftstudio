@@ -3836,10 +3836,6 @@
    "pictures": [],
    "words": []
   },
-  "family-k370-2": {
-   "pictures": [],
-   "words": []
-  },
   "family-k375-2": {
    "pictures": [],
    "words": []
@@ -3963,7 +3959,15 @@
    "pictures": [],
    "words": []
   },
+  "feelings-k712-2": {
+   "pictures": [],
+   "words": []
+  },
   "feelings-k713": {
+   "pictures": [],
+   "words": []
+  },
+  "feelings-k713-2": {
    "pictures": [],
    "words": []
   },
@@ -10941,33 +10945,6 @@
     "kite"
    ]
   },
-  "money-g1670": {
-   "pictures": [
-    "apple",
-    "cookie",
-    "orange"
-   ],
-   "words": [
-    "liberty",
-    "price tag"
-   ]
-  },
-  "money-g2628": {
-   "pictures": [
-    "ball",
-    "kite",
-    "lemon"
-   ],
-   "words": [
-    "ball",
-    "cup",
-    "cups",
-    "kite",
-    "lemonade",
-    "lemons",
-    "paper"
-   ]
-  },
   "money-k717": {
    "pictures": [
     "ball",
@@ -15838,6 +15815,13 @@
     "lights"
    ]
   },
+  "road-safety-g2361-3": {
+   "pictures": [],
+   "words": [
+    "bicycles",
+    "cars"
+   ]
+  },
   "rounding-g3387": {
    "pictures": [],
    "words": []
@@ -17437,16 +17421,6 @@
    "pictures": [],
    "words": []
   },
-  "science-match-g1667": {
-   "pictures": [],
-   "words": [
-    "bread",
-    "rainbow",
-    "shoes",
-    "sun",
-    "teeth"
-   ]
-  },
   "science-match-g2615": {
    "pictures": [],
    "words": [
@@ -17455,6 +17429,13 @@
    ]
   },
   "science-match-g2615-2": {
+   "pictures": [],
+   "words": [
+    "dogs",
+    "helmet"
+   ]
+  },
+  "science-match-g2615-3": {
    "pictures": [],
    "words": [
     "dogs",
@@ -17515,6 +17496,22 @@
     "birds"
    ]
   },
+  "science-sort-g1201-2": {
+   "pictures": [
+    "cat",
+    "cobra",
+    "gecko",
+    "iguana",
+    "penguin",
+    "pig",
+    "swan",
+    "tiger",
+    "vulture"
+   ],
+   "words": [
+    "birds"
+   ]
+  },
   "science-sort-g1202": {
    "pictures": [
     "bee",
@@ -17526,6 +17523,20 @@
     "horse",
     "lion",
     "octopus"
+   ],
+   "words": []
+  },
+  "science-sort-g1202-2": {
+   "pictures": [
+    "bee",
+    "cat",
+    "flamingo",
+    "horse",
+    "octopus",
+    "parrot",
+    "rabbit",
+    "seal",
+    "whale"
    ],
    "words": []
   },
@@ -17619,24 +17630,6 @@
     "chocolate",
     "corn",
     "farmers"
-   ]
-  },
-  "science-sort-g2627": {
-   "pictures": [
-    "hammer",
-    "mixer",
-    "tractor"
-   ],
-   "words": [
-    "baker",
-    "bread",
-    "cows",
-    "farmer",
-    "hammer",
-    "mixer",
-    "nails",
-    "rolling pin",
-    "tractor"
    ]
   },
   "science-sort-g3619": {
@@ -17753,17 +17746,6 @@
     "lion",
     "rabbit",
     "tiger"
-   ],
-   "words": []
-  },
-  "science-sort-k206": {
-   "pictures": [
-    "airplane",
-    "butterfly",
-    "cat",
-    "fish",
-    "owl",
-    "rabbit"
    ],
    "words": []
   },

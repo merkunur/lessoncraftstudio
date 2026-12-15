@@ -5336,17 +5336,17 @@
     {
      "key": "reading",
      "minutes": 15,
-     "point": "K:family",
-     "type": "K-370",
-     "title": "Family Members: Who Is Who?",
-     "instruction": "Find each person on the family tree and write their number in the box next to their family word.",
-     "core": "family-k370",
-     "hard": "family-hard-k370-12",
-     "easy": "family-easy-k370-7",
+     "point": "K:class-rules",
+     "type": "K-712",
+     "title": "Our Class Rules",
+     "instruction": "Look at the two pictures in each row. Circle the picture that follows a class rule. Cross out the one that does not.",
+     "core": "feelings-k712-2",
+     "hard": "feelings-hard-k712-12",
+     "easy": "feelings-easy-k712-7",
      "script": {
-      "say": "\"This page shows a family tree. Each person has a number. Under the tree are family words. Write each person's number in the box next to their family word.\"",
-      "first": "Look at the family tree together. The child with the star is the one the words are about: each word says who a person is to that child. Read the family words aloud. Do the first one together: ask, for example, \"Which person is the mom?\" Find her number on the tree and write it in the box next to the word.",
-      "stuck": "Read the word for the child and ask who that person is to the child with the star. If a child says their own family does not look like this one, say, \"Every family is different. This page is about this child's family.\""
+      "say": "\"Each row shows the same child two times. In one picture the child follows a class rule. Circle that picture, and put an X on the other one.\"",
+      "first": "Do the first row together. Ask, \"Which picture keeps everyone safe or helps us learn?\" (walking in the hall, raising a hand, listening at story time, cleaning up the blocks). Have the children say the rule in their own words, then circle that picture and cross out the other.",
+      "stuck": "Point to each picture and ask, \"What is the child doing? Is that what we do in our class?\" Say the rule for the child (\"We walk in the hall.\") and let the child find the picture that shows it."
      }
     },
     {
@@ -5699,9 +5699,9 @@
      "type": "K-370",
      "title": "Family Members: Who Is Who?",
      "instruction": "Find each person on the family tree and write their number in the box next to their family word.",
-     "core": "family-k370-2",
-     "hard": "family-hard-k370-13",
-     "easy": "family-easy-k370-8",
+     "core": "family-k370",
+     "hard": "family-hard-k370-12",
+     "easy": "family-easy-k370-7",
      "script": {
       "say": "\"This page shows a family tree. Each person has a number. Under the tree are family words. Write each person's number in the box next to their family word.\"",
       "first": "Look at the family tree together. The child with the star is the one the words are about: each word says who a person is to that child. Read the family words aloud. Do the first one together: ask, for example, \"Which person is the mom?\" Find her number on the tree and write it in the box next to the word.",
@@ -5966,17 +5966,17 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:long-ago-today",
-     "type": "K-716",
-     "title": "Long Ago and Today",
-     "instruction": "Draw a line from each thing from long ago to the thing we use today that does the same job.",
-     "core": "family-k716",
-     "hard": "family-hard-k716-7",
-     "easy": "family-easy-k716-2",
+     "point": "K:take-turns-share",
+     "type": "K-713",
+     "title": "Taking Turns and Sharing",
+     "instruction": "Look at each picture. Circle the friends who take turns, share or help. Cross out the pictures that are not kind.",
+     "core": "feelings-k713-2",
+     "hard": "feelings-hard-k713-12",
+     "easy": "feelings-easy-k713-7",
      "script": {
-      "say": "\"The pictures on the left are things from long ago. The pictures on the right are things we use today. Draw a line from each long-ago thing to the thing that does the same job today.\"",
-      "first": "Name the long-ago things on your page together. Do the top one together: \"What job does this do? Which thing on the right does that job today?\"",
-      "stuck": "Ask, \"What job does this do?\" (washing clothes, giving light at night, getting from place to place, talking to someone far away). Then have the child find the picture on the right that does the same job."
+      "say": "\"Look at each picture. If the friends are taking turns, sharing or helping, circle it. If someone is not being kind, put an X on it.\"",
+      "first": "Do one picture together. Ask, \"What is happening here? Is that kind?\" Talk about what the child does, never about a bad child. If a picture shows grabbing, say: \"Grabbing a toy is not kind. What could the child do instead?\"",
+      "stuck": "Ask how the other friend in the picture feels: a happy friend usually means a kind picture, a sad friend means someone was not kind. Some pages have more kind pictures than others, so look at each picture on its own."
      }
     }
    ],
@@ -6328,17 +6328,17 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:community-helpers",
-     "type": "K-213",
-     "title": "Community Helpers and Their Tools",
-     "instruction": "Draw a line from each helper to the tool they use.",
-     "core": "science-match-k213",
-     "hard": "science-match-hard-k213-7",
-     "easy": "science-match-easy-k213-2",
+     "point": "K:long-ago-today",
+     "type": "K-716",
+     "title": "Long Ago and Today",
+     "instruction": "Draw a line from each thing from long ago to the thing we use today that does the same job.",
+     "core": "family-k716",
+     "hard": "family-hard-k716-7",
+     "easy": "family-easy-k716-2",
      "script": {
-      "say": "\"Each helper on the left uses one of the tools on the right. Draw a line from each helper to the tool they use.\"",
-      "first": "Name each helper and each tool on your page together. Do the top helper together: \"What does this helper do at work? Which tool helps with that job?\" If there is one more tool than helpers, one tool belongs to no one on the page; it gets no line.",
-      "stuck": "Ask, \"What does this helper do at work? What do they hold to do it?\" Let the child act it out, then find that tool."
+      "say": "\"The pictures on the left are things from long ago. The pictures on the right are things we use today. Draw a line from each long-ago thing to the thing that does the same job today.\"",
+      "first": "Name the long-ago things on your page together. Do the top one together: \"What job does this do? Which thing on the right does that job today?\"",
+      "stuck": "Ask, \"What job does this do?\" (washing clothes, giving light at night, getting from place to place, talking to someone far away). Then have the child find the picture on the right that does the same job."
      }
     }
    ],
@@ -6508,17 +6508,17 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:wants-needs",
-     "type": "K-212",
-     "title": "Wants and Needs",
-     "instruction": "Draw a line from each picture to the group it belongs to.",
-     "core": "science-sort-k212",
-     "hard": "science-sort-hard-k212-7",
-     "easy": "science-sort-easy-k212-2",
+     "point": "K:community-helpers",
+     "type": "K-213",
+     "title": "Community Helpers and Their Tools",
+     "instruction": "Draw a line from each helper to the tool they use.",
+     "core": "science-match-k213",
+     "hard": "science-match-hard-k213-7",
+     "easy": "science-match-easy-k213-2",
      "script": {
-      "say": "\"Draw a line from each picture to Needs or to Wants. Needs are things we must have to live. Wants are things that are nice to have.\"",
-      "first": "Point to the words Needs and Wants and read them aloud. Do the first picture together: \"Can we live without this? Then is it a need or a want?\"",
-      "stuck": "Ask, \"Could you live without it?\" Food, water, clothes and a home are needs; toys and treats are wants."
+      "say": "\"Each helper on the left uses one of the tools on the right. Draw a line from each helper to the tool they use.\"",
+      "first": "Name each helper and each tool on your page together. Do the top helper together: \"What does this helper do at work? Which tool helps with that job?\" If there is one more tool than helpers, one tool belongs to no one on the page; it gets no line.",
+      "stuck": "Ask, \"What does this helper do at work? What do they hold to do it?\" Let the child act it out, then find that tool."
      }
     }
    ],
@@ -6686,17 +6686,17 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:choosing-one-thing",
-     "type": "K-717",
-     "title": "Choosing One Thing",
-     "instruction": "You can have only one thing in each row. Circle the one you choose. Put an X on the one you do not pick. There is no wrong answer.",
-     "core": "money-k717",
-     "hard": "money-hard-k717-10",
-     "easy": "money-easy-k717-5",
+     "point": "K:wants-needs",
+     "type": "K-212",
+     "title": "Wants and Needs",
+     "instruction": "Draw a line from each picture to the group it belongs to.",
+     "core": "science-sort-k212",
+     "hard": "science-sort-hard-k212-7",
+     "easy": "science-sort-easy-k212-2",
      "script": {
-      "say": "\"In each row you can have only one thing. Circle the one you choose and put an X on the one you do not pick. There is no wrong answer.\"",
-      "first": "The small \"1\" at the start of a row is not a choice. Read the first row together and say what the 1 means: a hand with a coin, \"You have one coin. You can buy one of these, not both.\"; a hand with a book, \"You can take home one book.\"; just the 1, \"Recess has time for one thing.\" Ask, \"Which do you choose?\" Two children who choose differently are both right.",
-      "stuck": "Ask, \"Which one would you like more?\" Then help the child put an X on the other one: \"That is the one you give up.\" Check only that every row has one circle and one X."
+      "say": "\"Draw a line from each picture to Needs or to Wants. Needs are things we must have to live. Wants are things that are nice to have.\"",
+      "first": "Point to the words Needs and Wants and read them aloud. Do the first picture together: \"Can we live without this? Then is it a need or a want?\"",
+      "stuck": "Ask, \"Could you live without it?\" Food, water, clothes and a home are needs; toys and treats are wants."
      }
     }
    ],
@@ -7408,17 +7408,17 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:our-flag",
-     "type": "K-719",
-     "title": "Our Flag",
-     "instruction": "Color the flag like the small flag: red and white stripes, red at the top and the bottom. Color the box blue around the stars. Leave the stars white.",
-     "core": "read-and-color-k719",
-     "hard": "read-and-color-hard-k719-3",
-     "easy": "read-and-color-easy-k719-2",
+     "point": "K:choosing-one-thing",
+     "type": "K-717",
+     "title": "Choosing One Thing",
+     "instruction": "You can have only one thing in each row. Circle the one you choose. Put an X on the one you do not pick. There is no wrong answer.",
+     "core": "money-k717",
+     "hard": "money-hard-k717-10",
+     "easy": "money-easy-k717-5",
      "script": {
-      "say": "\"This is the flag of our country, the United States. If your flag has red dots, color the stripes with the dots red. Color it like the small flag: red and white stripes, red at the top and the bottom. Color the box blue around the stars, and leave the stars white.\"",
-      "first": "Look at the small colored flag together and name the stripes from the top: red, white, red. Each child needs a red crayon and a blue one; the white stripes and the stars stay white.",
-      "stuck": "Have the child put a finger on a stripe of the small flag and find the same stripe on the big one. A stripe colored by mistake is fine; go on to the next stripe together."
+      "say": "\"In each row you can have only one thing. Circle the one you choose and put an X on the one you do not pick. There is no wrong answer.\"",
+      "first": "The small \"1\" at the start of a row is not a choice. Read the first row together and say what the 1 means: a hand with a coin, \"You have one coin. You can buy one of these, not both.\"; a hand with a book, \"You can take home one book.\"; just the 1, \"Recess has time for one thing.\" Ask, \"Which do you choose?\" Two children who choose differently are both right.",
+      "stuck": "Ask, \"Which one would you like more?\" Then help the child put an X on the other one: \"That is the one you give up.\" Check only that every row has one circle and one X."
      }
     }
    ],
@@ -7772,17 +7772,17 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:fair-for-everyone",
-     "type": "K-721",
-     "title": "Fair for Everyone",
-     "instruction": "Look at the two pictures in each row. They show the same moment. Circle the picture that is fair to everyone.",
-     "core": "feelings-k721",
-     "hard": "feelings-hard-k721-8",
-     "easy": "feelings-easy-k721-3",
+     "point": "K:our-flag",
+     "type": "K-719",
+     "title": "Our Flag",
+     "instruction": "Color the flag like the small flag: red and white stripes, red at the top and the bottom. Color the box blue around the stars. Leave the stars white.",
+     "core": "read-and-color-k719",
+     "hard": "read-and-color-hard-k719-3",
+     "easy": "read-and-color-easy-k719-2",
      "script": {
-      "say": "\"The two pictures in each row show the same moment. Circle the picture that is fair to everyone.\"",
-      "first": "Do the first row together. Ask, \"In which picture does everyone get a turn, or the same?\" Talk about what the children do (keeping the swing, sharing the crackers, letting a friend play), never about a bad child.",
-      "stuck": "Ask how each child in the picture feels. In the fair picture everyone can smile; in the other one someone is left out, still waiting, or has none."
+      "say": "\"This is the flag of our country, the United States. If your flag has red dots, color the stripes with the dots red. Color it like the small flag: red and white stripes, red at the top and the bottom. Color the box blue around the stars, and leave the stars white.\"",
+      "first": "Look at the small colored flag together and name the stripes from the top: red, white, red. Each child needs a red crayon and a blue one; the white stripes and the stars stay white.",
+      "stuck": "Have the child put a finger on a stripe of the small flag and find the same stripe on the big one. A stripe colored by mistake is fine; go on to the next stripe together."
      }
     }
    ],
@@ -8864,17 +8864,17 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:transport-flying",
-     "type": "K-206",
-     "title": "Things That Fly",
-     "instruction": "Draw a line from each picture to the group it belongs to.",
-     "core": "science-sort-k206",
-     "hard": "science-sort-hard-k206-7",
-     "easy": "science-sort-easy-k206-2",
+     "point": "K:fair-for-everyone",
+     "type": "K-721",
+     "title": "Fair for Everyone",
+     "instruction": "Look at the two pictures in each row. They show the same moment. Circle the picture that is fair to everyone.",
+     "core": "feelings-k721",
+     "hard": "feelings-hard-k721-8",
+     "easy": "feelings-easy-k721-3",
      "script": {
-      "say": "\"At the top of the page there are pictures. At the bottom there are labeled boxes. Draw a line from each picture to the box where it belongs.\"",
-      "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Where does this go? Does it fly?\" Draw the line from the dot under the picture to its box.",
-      "stuck": "Point to one picture at a time and ask the question of the page about it. If the child is not sure, ask about something the child knows: \"Have you ever seen one? Where?\" Then let the child choose the box."
+      "say": "\"The two pictures in each row show the same moment. Circle the picture that is fair to everyone.\"",
+      "first": "Do the first row together. Ask, \"In which picture does everyone get a turn, or the same?\" Talk about what the children do (keeping the swing, sharing the crackers, letting a friend play), never about a bad child.",
+      "stuck": "Ask how each child in the picture feels. In the fair picture everyone can smile; in the other one someone is left out, still waiting, or has none."
      }
     }
    ],
@@ -14350,17 +14350,17 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:jobs-earning-money",
-     "type": "G1-667",
-     "title": "Jobs and Earning Money",
-     "instruction": "Draw a line from each sentence to the worker who says it. Then circle what a family can spend its pay on.",
-     "core": "science-match-g1667",
-     "hard": "science-match-hard-g1667-7",
-     "easy": "science-match-easy-g1667-2",
+     "point": "1:animal-classes-coverings",
+     "type": "G1-201",
+     "title": "Sort the Animals",
+     "instruction": "Draw a line from each animal to the group it belongs to.",
+     "core": "science-sort-g1201-2",
+     "hard": "science-sort-hard-g1201-8",
+     "easy": "science-sort-easy-g1201-3",
      "script": {
-      "say": "\"Draw a line from each sentence to the worker who says it. Then circle what a family can spend its pay on.\"",
-      "first": "Say, \"People work at jobs and get paid money. Then they can buy what they need.\" Read each sentence aloud and name the workers in the pictures together. Do the first line together. Then point to each picture of the last part and ask, \"Can a family buy this with money?\" The sun, a hug, and a rainbow cannot be bought. If the page asks for a job the child would like, any job is right.",
-      "stuck": "Read the sentence with the child and ask, \"Who does that work?\" Point to each worker and ask what that person does."
+      "say": "\"At the top of the page there are pictures. At the bottom there are boxes: Mammals, Birds, and Reptiles. Draw a line from each picture to the box where it belongs.\"",
+      "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Does it have fur, feathers, or scales? Does it lay eggs or feed its babies milk?\" Draw the line from the dot under the picture to its box. Mammals have fur or hair, birds have feathers, and reptiles have dry scales.",
+      "stuck": "Point to one picture at a time and ask the question of the page about it. If the child is not sure, ask about something the child knows: \"Have you ever seen one? What is it like?\" Then let the child choose the box."
      }
     }
    ],
@@ -14535,17 +14535,17 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:prices-market",
-     "type": "G1-670",
-     "title": "Prices at the Market",
-     "instruction": "Look at each price tag. Circle the coins that pay the price exactly. Then circle the one in each pair that costs more.",
-     "core": "money-g1670",
-     "hard": "money-hard-g1670-11",
-     "easy": "money-easy-g1670-6",
+     "point": "1:habitats-needs",
+     "type": "G1-202",
+     "title": "Where Do Animals Live?",
+     "instruction": "Draw a line from each animal to where it lives.",
+     "core": "science-sort-g1202-2",
+     "hard": "science-sort-hard-g1202-8",
+     "easy": "science-sort-easy-g1202-3",
      "script": {
-      "say": "\"Each thing at the market has a price tag. Circle the coins that pay the price exactly. Then circle the one that costs more.\"",
-      "first": "Look at the coins at the top together and name each coin and what it is worth: a penny is 1 cent, a nickel 5 cents, a dime 10 cents, a quarter 25 cents. Do the first thing together: read its price, start with the biggest coin that fits, and count on aloud as you circle each coin. Some coins are left over. Then read the two prices in \"Which costs more?\" and circle the bigger one.",
-      "stuck": "Have the child find each coin of the tray in the coins at the top. Start with the biggest coin that fits, add the next coin that still fits, and count on aloud until you reach the price."
+      "say": "\"At the top of the page there are pictures. At the bottom there are boxes: Land, Water, and Air. Draw a line from each picture to the box where it belongs.\"",
+      "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Where does this animal spend most of its time: on land, in the water, or in the air?\" Draw the line from the dot under the picture to its box. An animal that flies lives on land too, so Air and Land are both right for it when the child can say why.",
+      "stuck": "Point to one picture at a time and ask the question of the page about it. If the child is not sure, ask about something the child knows: \"Have you ever seen one? What is it like?\" Then let the child choose the box."
      }
     }
    ],
@@ -16671,17 +16671,15 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:cardinal-directions",
-     "type": "G2-369",
-     "title": "North, East, South, West: Label the Four Directions",
-     "instruction": "The orange tip on each compass rose points north; write the three missing letters in the empty boxes.",
-     "core": "maps-g2369",
-     "hard": "maps-hard-g2369-10",
-     "easy": "maps-easy-g2369-7",
+     "point": "2:road-signs",
+     "type": "G2-361",
+     "title": "Road Safety Quiz: Which Sign Fits?",
+     "instruction": "Read each sentence and circle the one road sign that fits it.",
+     "core": "road-safety-g2361-2",
      "script": {
-      "say": "\"The four directions are north, east, south, and west. On these compass roses the orange tip always points north, even when it does not point up. Write the three missing letters in the empty boxes.\"",
-      "first": "Draw a compass rose on the board: N at the top, S at the bottom, E on the right, W on the left. Say \"Never Eat Soggy Waffles\" going around clockwise from N. On the page, north is wherever the orange tip points, and on some roses it points down, left, or right. Do the first rose together: put a finger on the orange tip, say \"north,\" then go around clockwise and say east, south, west, writing each missing letter where it falls.",
-      "stuck": "Have the child put a finger on the orange tip and say north, then go around clockwise: east, south, west."
+      "say": "\"Read each sentence. Circle the one road sign that fits it.\"",
+      "first": "Read the first sentence aloud and look at the three signs next to it. Ask, \"Which sign tells drivers about this?\" Circle it together. Read each sentence aloud for children who need it.",
+      "stuck": "Read the sentence again and name the three signs; ask which one would help in that place."
      }
     },
     {
@@ -18089,17 +18087,17 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:where-it-comes-from",
-     "type": "G2-621",
-     "title": "Where Does It Come From?",
-     "instruction": "Read each label. Find the country on the map, circle it and draw a line from it to the star.",
-     "core": "maps-g2621",
-     "hard": "maps-hard-g2621-7",
-     "easy": "maps-easy-g2621-2",
+     "point": "2:cardinal-directions",
+     "type": "G2-369",
+     "title": "North, East, South, West: Label the Four Directions",
+     "instruction": "The orange tip on each compass rose points north; write the three missing letters in the empty boxes.",
+     "core": "maps-g2369",
+     "hard": "maps-hard-g2369-10",
+     "easy": "maps-easy-g2369-7",
      "script": {
-      "say": "\"Find the country of each label on the map, circle it, and draw a line from it to the star, the United States.\"",
-      "first": "Read each thing and its label aloud. Show the star on the map: it is the United States, our country. Do the first label together: find the country's name on the map, follow its short line to the land if it has one, and circle the land, not the name. Then draw a line from that country to the star. If your page asks for one thing in our classroom, first find one or two things together whose label names a country, such as a box of crayons, and read the label aloud; any child who finds no other label uses that one.",
-      "stuck": "Read the label with the child and find the country's name on the map together. Point from the name to the land, then circle the land."
+      "say": "\"The four directions are north, east, south, and west. On these compass roses the orange tip always points north, even when it does not point up. Write the three missing letters in the empty boxes.\"",
+      "first": "Draw a compass rose on the board: N at the top, S at the bottom, E on the right, W on the left. Say \"Never Eat Soggy Waffles\" going around clockwise from N. On the page, north is wherever the orange tip points, and on some roses it points down, left, or right. Do the first rose together: put a finger on the orange tip, say \"north,\" then go around clockwise and say east, south, west, writing each missing letter where it falls.",
+      "stuck": "Have the child put a finger on the orange tip and say north, then go around clockwise: east, south, west."
      }
     },
     {
@@ -18296,7 +18294,7 @@
      "type": "G2-361",
      "title": "Road Safety Quiz: Which Sign Fits?",
      "instruction": "Read each sentence and circle the one road sign that fits it.",
-     "core": "road-safety-g2361-2",
+     "core": "road-safety-g2361-3",
      "script": {
       "say": "\"Read each sentence. Circle the one road sign that fits it.\"",
       "first": "Read the first sentence aloud and look at the three signs next to it. Ask, \"Which sign tells drivers about this?\" Circle it together. Read each sentence aloud for children who need it.",
@@ -20313,17 +20311,17 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:tools-and-skills",
-     "type": "G2-627",
-     "title": "Tools and Skills for the Job",
-     "instruction": "Color the box blue for each tool or machine and orange for each skill.",
-     "core": "science-sort-g2627",
-     "hard": "science-sort-hard-g2627-7",
-     "easy": "science-sort-easy-g2627-2",
+     "point": "2:community-laws",
+     "type": "G2-615",
+     "title": "Laws in Our Community",
+     "instruction": "Read each law. Write the letter of the problem the law stops. Use each letter one time.",
+     "core": "science-match-g2615-3",
+     "hard": "science-match-hard-g2615-13",
+     "easy": "science-match-easy-g2615-8",
      "script": {
-      "say": "\"Color the box blue for each tool or machine a worker uses, and orange for each skill a worker knows.\"",
-      "first": "The children need a blue and an orange crayon. Read the key at the top aloud. Read the first card aloud and look at its picture: is the worker holding a thing, or thinking, with a thought bubble? A thing the worker uses is a tool or machine: blue. Something the worker knows, in the bubble, is a skill: orange. Color the first box together. If your page asks how a machine helps the baker make more bread, any true reason is right, such as \"it works faster than hands.\"",
-      "stuck": "Read the card with the child and ask, \"Is the worker using this thing, or thinking about something they know?\" Using a thing is blue; knowing is orange."
+      "say": "\"Each law stops a problem: read each law and write the letter of the problem it stops.\"",
+      "first": "Say, \"A law is a rule for everyone in a community.\" Read the problems in the box at the top aloud, with their letters. Read the first law aloud and look at its picture together: it shows people keeping the law. Ask, \"What could happen if no one kept this law?\" Find that problem in the box and write its letter together. If your page says \"Use each letter one time,\" each problem goes with one law. If your page asks why our community needs one law, any true reason is right.",
+      "stuck": "Read the law with the child and ask, \"What could go wrong if no one kept this law?\" Then read the problems one at a time and ask, \"Is it this one?\""
      }
     },
     {
@@ -20513,17 +20511,17 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:cost-to-make",
-     "type": "G2-628",
-     "title": "What Does It Cost to Make?",
-     "instruction": "Circle what the children must buy and add the costs. Write what 10 cups bring in at each price. Circle the lowest price that brings in more than they must pay.",
-     "core": "money-g2628",
-     "hard": "money-hard-g2628-7",
-     "easy": "money-easy-g2628-3",
+     "point": "2:where-it-comes-from",
+     "type": "G2-621",
+     "title": "Where Does It Come From?",
+     "instruction": "Read each label. Find the country on the map, circle it and draw a line from it to the star.",
+     "core": "maps-g2621",
+     "hard": "maps-hard-g2621-7",
+     "easy": "maps-easy-g2621-2",
      "script": {
-      "say": "\"Circle what the children must buy, add the costs, and find the lowest price per cup that brings in more than they must pay.\"",
-      "first": "Read the story aloud: it says what the children need. Read the price list together; some things on it are not needed. Circle the first needed thing together and write its price in the first box, then add all the prices. For the prices per cup, say, \"10 cups at $1 a cup bring in $10.\" At 50 cents a cup, 2 cups make a dollar, so 10 cups bring in $5; at 20 cents, count by 20s to 200 cents: $2. Circle the lowest price that brings in more than the total. If your page asks you to choose a price, any price that brings in more, with a reason, is right.",
-      "stuck": "Ask, \"Do they need this to make or sell lemonade?\" For a price per cup, count with the child, one cup at a time, until you reach 10 cups."
+      "say": "\"Find the country of each label on the map, circle it, and draw a line from it to the star, the United States.\"",
+      "first": "Read each thing and its label aloud. Show the star on the map: it is the United States, our country. Do the first label together: find the country's name on the map, follow its short line to the land if it has one, and circle the land, not the name. Then draw a line from that country to the star. If your page asks for one thing in our classroom, first find one or two things together whose label names a country, such as a box of crayons, and read the label aloud; any child who finds no other label uses that one.",
+      "stuck": "Read the label with the child and find the country's name on the map together. Point from the name to the land, then circle the land."
      }
     },
     {

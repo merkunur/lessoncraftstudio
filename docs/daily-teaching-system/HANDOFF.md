@@ -1,6 +1,6 @@
 # Daily Teaching System: handoff (rewritten 2026-12-13 for cost; history in LOG.md, traps in TRAPS.md)
 
-## START HERE (2026-12-14) — replace this section at the end of every step; never stack notes
+## START HERE (2026-12-15) — replace this section at the end of every step; never stack notes
 
 1. **Measure:** `node scripts/daily/status.js` → `STATUS.md` (measured rows per language + the document index). The
    measurement wins over any prose.
@@ -37,13 +37,16 @@
    chosen in the unit's theme. TEKS: 401 points never read → `curr-en\BRIEF-TX.md` (dumps out/curricula/en-tx/
    author-tx-{sss,lit}.md) — launch when an agent slot frees; merge TX-AUTHORED.json over the "not yet read" entries
    of en-tx/crosswalk-authored.json, `build-en-tx.js`. Then C1: register the Texas Prekindergarten Guidelines (TEA).
-   **E5 state (evening 2026-12-14):** T1 DONE + published (yca, 380 pages, noindex; commit 3328ab573; en strings of T1
-   still uncommitted — commit WITH T2's). TX reading merged (401 points). RUNNING: T2 fix pass (fresh agent,
-   `t2\FIX-BRIEF-T2.md`, review 10 must + 54 should + mine: tick→check, K-760 italics tell); P1 place step for T1 + the 14
-   lessons (`t1\PLACE-BRIEF-T1.md`: 4 new grade-3 units, appends, notes). NEXT: T2 publish (prefix ycb) → P2 place T2
-   → T3 (literacy 2-3, 37 lines) + T4 (preschool + leftovers, 15) build/review/publish/place → checks + sub plans +
-   guides + looks for every changed unit → deploy → re-measure. Texas C2 triage (≈540 open TEKS K-3 expectations) after
-   T3/T4; Texas Prekindergarten Guidelines C1.
+   **E5 state 2026-12-15:** T1, T2, T3 DONE and live (yca 380, ycb 455, ycc 452 pages, noindex, PDF only; commits
+   `3328ab573`, `4e9c48ff3`/`bdd933373`, `d337bffe8`/`504849d05`/`b8908ef61`). English = 167 units / 932 lessons;
+   coverage en 0 gaps; all check + unit + graph gates pass; teacher files (1936) + looks uploaded. US breadth: CCSS
+   math/ELA, NGSS, C3, NHES 0 open (near/ruled only); ELOF 7 open. NEXT, in order: (T4) preschool + leftovers, 15 lines
+   (`curr-en\t4\LINES-T4.md`; same build → US review → fix → publish → place → checks/sub days/guides/looks chain);
+   (TX-C2) triage the open TEKS K-3 lines (math 68, ELAR 133, science 79, social 77, health 96 open — map to existing
+   points or rule; NEEDS types only where a TX line is national-core too); (TX-C1) register the Texas Prekindergarten
+   Guidelines; re-measure until STATUS "Curriculum lines" is ✅. New rulings today: year-1-literacy-end drops the
+   digraphs unit (every task taken); placement fact checks `looseOfYear` (as German). Curriculum pages: a `teaches`
+   row counts only where the point has a lesson/page in the page's language.
    **GERMAN — after E5, in this order:**
    - (G1) DONE 2026-12-14 (`8304c629a`, live): Einstufungstest Einmaleins (6 steps, the harder row of each lesson) and
      Buchstaben und Laute (14 steps, every Fibel block); rulings looseOfYear/looseOfUnits (placement/de.json, gates

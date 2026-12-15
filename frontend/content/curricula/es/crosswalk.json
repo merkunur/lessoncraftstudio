@@ -2446,6 +2446,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:books-screens-sounds": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:left-to-right": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2471,6 +2475,10 @@
      "grade": "1"
     }
    ],
+   "by": "authored"
+  },
+  "K:how-many-words": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:category-sort": {
@@ -2535,6 +2543,10 @@
      "grade": "1"
     }
    ],
+   "by": "authored"
+  },
+  "K:syllable-blend-take-away-swap": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:onset-rime-blend": {
@@ -2626,6 +2638,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:characters-in-a-play": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:retell-beginning-middle-end": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2634,11 +2650,23 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:predict-and-find-clues": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:fix-up-tools": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:new-word-in-a-story": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:author-illustrator-story": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:why-read-why-write": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -2655,6 +2683,14 @@
    "by": "authored"
   },
   "K:keep-a-conversation-going": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:greet-ask-and-tell": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:follow-steps-in-order": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -2686,7 +2722,23 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:fairy-tale-fable-rhyme": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:rhyme-and-beat-in-poems": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:story-reminds-me-of": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:naming-and-action-words": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:pronouns-i-me-my": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -2840,6 +2892,14 @@
    ],
    "by": "authored"
   },
+  "K:spell-first-words": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:picture-dictionary": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:read-picture-book": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2872,11 +2932,19 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:posters-persuade": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:pictures-and-text": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:first-then": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:numbered-steps-how-to": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -2900,6 +2968,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:class-research-plan": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:small-moment-draw-write": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2913,6 +2985,10 @@
    "by": "authored"
   },
   "K:authors-chair-add-detail": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:fix-the-spelling": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -2962,6 +3038,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:finger-spaces-neat-printing": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:phoneme-boxes": {
    "rows": [
     {
@@ -2978,6 +3058,10 @@
    "by": "authored"
   },
   "1:first-middle-last-sound": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:add-change-take-away-a-sound": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -3203,11 +3287,27 @@
    ],
    "by": "authored"
   },
+  "1:purpose-and-prediction": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:mind-pictures-and-fix-ups": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:story-key-details": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:clues-and-smart-guesses": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:characters-setting-events": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:characters-and-setting-in-a-play": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -3227,11 +3327,19 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:tales-fables-folktales-rhymes": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:compare-two-characters": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "1:book-talk": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:connections-and-comments": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -3248,6 +3356,10 @@
    "by": "authored"
   },
   "1:ask-the-speaker": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:meet-tell-share-feelings": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -3349,6 +3461,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:time-words": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:noun-verb-agreement": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3377,7 +3493,15 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:my-research-plan": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:revise-and-edit-checklist": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:fix-spelling-and-publish": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -3454,6 +3578,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:time-order-or-describing": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:word-meaning-in-a-text": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3471,6 +3599,10 @@
    "by": "authored"
   },
   "1:picture-or-words": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:parts-of-digital-texts": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -3506,6 +3638,10 @@
    "by": "authored"
   },
   "2:short-or-long-vowel": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:add-take-away-change-sound": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -3566,6 +3702,10 @@
    ],
    "by": "authored"
   },
+  "2:join-with-and-or": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:sentence-types": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3614,6 +3754,10 @@
    ],
    "by": "authored"
   },
+  "2:asking-or-telling": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:answer-in-a-complete-sentence": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3641,6 +3785,18 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "2:before-during-after-reading": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:movie-in-my-mind": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:self-text-world-connections": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:predict-and-check": {
@@ -3688,6 +3844,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "2:when-and-where-words": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:articles-definite-indefinite": {
@@ -3839,7 +3999,15 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:silent-letters": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:long-vowels-two-syllable-words": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:spell-by-syllables": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -3931,6 +4099,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:publish-and-share": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:mystery-animal": {
    "rows": [
     {
@@ -3953,11 +4125,19 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:text-structure-and-purpose": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:text-features": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:bold-words-in-a-text": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:print-web-infographic": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4043,7 +4223,15 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:research-questions-and-sources": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:story-beginning-ending": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:why-the-setting-matters": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4088,6 +4276,10 @@
    "by": "authored"
   },
   "2:rhyme-repeat-and-beat": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:how-poems-look": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4151,6 +4343,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:syllable-types-split-and-spell": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:suffixes-able-ment-ness-ful-less": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4172,6 +4368,14 @@
    "by": "authored"
   },
   "3:adding-endings-spelling": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:proofread-and-publish": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:compound-contractions-abbreviations": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4197,6 +4401,10 @@
      "grade": "4"
     }
    ],
+   "by": "authored"
+  },
+  "3:abc-order-third-letter": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:words-for-real-people": {
@@ -4243,7 +4451,23 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:purpose-predict-check": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:mental-images-sketch": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:connections-self-text-world": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:central-message": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:kinds-of-traditional-tales": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4260,6 +4484,14 @@
    "by": "authored"
   },
   "3:characters-actions": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:major-minor-characters": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:setting-shapes-plot": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4355,6 +4587,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:comic-web-page-audiobook": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:domain-words-in-a-text": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4375,6 +4611,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:text-structure-and-purpose": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:text-purposes": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4384,6 +4624,10 @@
    "by": "authored"
   },
   "3:author-view-and-my-view": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:audience-purpose-message": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4467,6 +4711,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:paraphrase-and-works-cited": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:class-survey": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4491,7 +4739,15 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:prepositional-phrases": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:possessive-nouns": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:homophones": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4500,6 +4756,10 @@
    "by": "authored"
   },
   "3:capitals-in-titles": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:capitals-titles-holidays-places": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4636,6 +4896,10 @@
    "by": "authored"
   },
   "3:literal-nonliteral": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:voice-and-hyperbole": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },

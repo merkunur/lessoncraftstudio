@@ -18786,5 +18786,764 @@
     "3": {
       "en": "Listen for two clues. Circle the rock that fits both."
     }
+  },
+  "G1-880": {
+    "1": {
+      "en": "Listen to your teacher. Do the three steps on each row, in order."
+    },
+    "2": {
+      "en": "Listen to your teacher. Do three steps on each row of four pictures."
+    },
+    "3": {
+      "en": "Do four steps on each row. Then give your own directions to a partner."
+    }
+  },
+  "G1-881": {
+    "1": {
+      "en": "Read the box. Circle what kind each beginning is."
+    },
+    "2": {
+      "en": "Circle what kind each beginning is. Then circle what you know about each kind."
+    },
+    "3": {
+      "en": "Circle the kinds and what you know. Then write about a story you know."
+    }
+  },
+  "G1-882": {
+    "1": {
+      "en": "Listen to your teacher. Change a sound and circle the picture. Then add or take away a sound and circle the new word."
+    },
+    "2": {
+      "en": "Change one sound and circle the picture. Then change one sound in five words and circle each new word."
+    },
+    "3": {
+      "en": "Make each sound change. Circle the picture, then the new word."
+    }
+  },
+  "G1-883": {
+    "1": {
+      "en": "Read the box. Check the sentence with finger spaces. Then copy one sentence."
+    },
+    "2": {
+      "en": "Check the sentences with finger spaces. Then copy two sentences."
+    },
+    "3": {
+      "en": "Check the sentences with finger spaces. Then answer in two sentences of your own."
+    }
+  },
+  "G1-884": {
+    "1": {
+      "en": "Draw your guess. Read the story. Circle two answers."
+    },
+    "2": {
+      "en": "Draw your guess. Read the story. Circle three answers."
+    },
+    "3": {
+      "en": "Draw your guess. Read the story. Circle two answers. Then write what really happened."
+    }
+  },
+  "G1-885": {
+    "1": {
+      "en": "Read and make a picture in your mind. Circle two answers. Then draw it."
+    },
+    "2": {
+      "en": "Circle two answers and check two fix-up tools. Then draw your mind picture."
+    },
+    "3": {
+      "en": "Read and circle three answers. Then check three fix-up tools."
+    }
+  },
+  "G1-886": {
+    "1": {
+      "en": "Read the story. Check the connection. Then draw your connection."
+    },
+    "2": {
+      "en": "Read the story. Check two connections. Then write a comment."
+    },
+    "3": {
+      "en": "Check two connections. Write a comment. Then draw your favorite part."
+    }
+  },
+  "G1-887": {
+    "1": {
+      "en": "Read the box. Then read the story and circle three answers."
+    },
+    "2": {
+      "en": "Read the story. Use the clues to circle four answers."
+    },
+    "3": {
+      "en": "Circle four answers. Then write your own smart guess with a clue."
+    }
+  },
+  "G1-888": {
+    "1": {
+      "en": "Read the play. Check three answers about its characters and setting."
+    },
+    "2": {
+      "en": "Read the play. Check four answers about its characters and setting."
+    },
+    "3": {
+      "en": "Check four answers. Then write one more line for a character."
+    }
+  },
+  "G1-889": {
+    "1": {
+      "en": "Read the box. Read the text. Circle two answers."
+    },
+    "2": {
+      "en": "Read the text and circle three answers. Then number the steps."
+    },
+    "3": {
+      "en": "Read the text and circle three answers. Then write a sentence."
+    }
+  },
+  "G1-890": {
+    "1": {
+      "en": "Read the box. Circle three answers about digital texts."
+    },
+    "2": {
+      "en": "Circle three answers. Then check what three parts are for."
+    },
+    "3": {
+      "en": "Circle three answers. Then check what four parts are for."
+    }
+  },
+  "G1-891": {
+    "1": {
+      "en": "Fix three sentences. Then circle who would enjoy your work."
+    },
+    "2": {
+      "en": "Fix three sentences. Then circle who would enjoy each piece of writing."
+    },
+    "3": {
+      "en": "Circle and fix three misspelled words. Then check your publishing list."
+    }
+  },
+  "G1-892": {
+    "1": {
+      "en": "Check the good research questions. Then start your plan."
+    },
+    "2": {
+      "en": "Check a question and where to look. Then fill in your plan."
+    },
+    "3": {
+      "en": "Check where to look. Then fill in your whole plan."
+    }
+  },
+  "G1-893": {
+    "1": {
+      "en": "Check what a good speaker would say. Then talk with a partner."
+    },
+    "2": {
+      "en": "Check what to say three times. Then talk with a partner."
+    },
+    "3": {
+      "en": "Check what to say four times. Then talk with a partner."
+    }
+  },
+  "G1-894": {
+    "1": {
+      "en": "Read the box. Circle the time word that fits."
+    },
+    "2": {
+      "en": "Circle the time word that fits. Then sort the time words."
+    },
+    "3": {
+      "en": "Circle and sort the time words. Then write a sentence."
+    }
+  },
+  "G2-865": {
+    "1": {
+      "en": "Listen to your teacher. Say the three steps back to a partner. Then do them on each row."
+    },
+    "2": {
+      "en": "Listen to your teacher. Say the four steps back to a partner. Then do them on each row."
+    },
+    "3": {
+      "en": "Do the steps on two rows. Then write three steps for a partner and check the work."
+    }
+  },
+  "G2-866": {
+    "1": {
+      "en": "Read the box and the poem. Circle three answers about how the poem looks."
+    },
+    "2": {
+      "en": "Read the poem. Circle four answers about how it looks."
+    },
+    "3": {
+      "en": "Read the poem and circle three answers. Then write your answer at the end."
+    }
+  },
+  "G2-867": {
+    "1": {
+      "en": "Read the box and the story. Check three answers."
+    },
+    "2": {
+      "en": "Read the story. Check four answers about its setting."
+    },
+    "3": {
+      "en": "Check four answers. Then write how the story would change."
+    }
+  },
+  "G2-868": {
+    "1": {
+      "en": "Read the box. Circle asking or telling for each sentence."
+    },
+    "2": {
+      "en": "Circle asking or telling. Then check the polite way to ask."
+    },
+    "3": {
+      "en": "Circle asking or telling, and check the polite way to ask. Then practice with a partner."
+    }
+  },
+  "G2-869": {
+    "1": {
+      "en": "Read the box. Circle when or where for each word."
+    },
+    "2": {
+      "en": "Circle when or where. Then circle the prepositional phrase."
+    },
+    "3": {
+      "en": "Circle the prepositional phrases. Then add phrases to two sentences."
+    }
+  },
+  "G2-870": {
+    "1": {
+      "en": "Read the box. Check the sentence that joins the two sentences best."
+    },
+    "2": {
+      "en": "Check the best joined sentence four times. Then join two sentences yourself."
+    },
+    "3": {
+      "en": "Check the best joined sentences. Then join four sentences into two."
+    }
+  },
+  "G2-871": {
+    "1": {
+      "en": "Say each word. Add or take away a sound. Circle the new word."
+    },
+    "2": {
+      "en": "Add, take away or change a sound. Circle the new word."
+    },
+    "3": {
+      "en": "Change the sounds and circle the new words. Then make a word chain."
+    }
+  },
+  "G2-872": {
+    "1": {
+      "en": "Read the box. Read each word and circle the silent letter."
+    },
+    "2": {
+      "en": "Circle the silent letters. Then write three words from the pictures."
+    },
+    "3": {
+      "en": "Circle the silent letters. Then write four words from the clues."
+    }
+  },
+  "G2-873": {
+    "1": {
+      "en": "Read the box. Circle where each word splits into syllables."
+    },
+    "2": {
+      "en": "Circle where the words split. Then write three words from the pictures."
+    },
+    "3": {
+      "en": "Circle where the words split. Then write four words from the clues."
+    }
+  },
+  "G2-874": {
+    "1": {
+      "en": "Write why you will read and your prediction. Read the text. Check two answers."
+    },
+    "2": {
+      "en": "Fill in the top of your plan before you read. Read and check two answers. Then finish the plan."
+    },
+    "3": {
+      "en": "Fill in the top of your plan before you read. Read and check one answer. Then finish the whole plan."
+    }
+  },
+  "G2-875": {
+    "1": {
+      "en": "Read and make a picture in your mind. Check three answers. Then draw it."
+    },
+    "2": {
+      "en": "Check two answers and the best fix-up twice. Then draw your mind picture."
+    },
+    "3": {
+      "en": "Check two answers and the best fix-up. Then write about your mind picture."
+    }
+  },
+  "G2-876": {
+    "1": {
+      "en": "Read. Check two answers. Then write a comment about the text."
+    },
+    "2": {
+      "en": "Read. Check three answers. Then write a comment about the text."
+    },
+    "3": {
+      "en": "Read. Check four answers. Then write a comment about the text."
+    }
+  },
+  "G2-877": {
+    "1": {
+      "en": "Read the box. Check four answers about print and digital texts."
+    },
+    "2": {
+      "en": "Check three answers. Then circle what four parts do."
+    },
+    "3": {
+      "en": "Check three answers. Then circle what five parts do."
+    }
+  },
+  "G2-878": {
+    "1": {
+      "en": "Read the box and the text. Check three answers."
+    },
+    "2": {
+      "en": "Read the text and check three answers. Then check the best structure twice."
+    },
+    "3": {
+      "en": "Read the text and check three answers. Then write your answer at the end."
+    }
+  },
+  "G2-879": {
+    "1": {
+      "en": "Check the best audience four times. Then check off your final copy."
+    },
+    "2": {
+      "en": "Check the best audience three times and your final copy. Then write what your readers said."
+    },
+    "3": {
+      "en": "Check the best audience twice and your final copy. Then write what your readers said and what you will try next."
+    }
+  },
+  "G2-880": {
+    "1": {
+      "en": "Check the best research questions. Then read the book cover and check two answers."
+    },
+    "2": {
+      "en": "Check the best research questions. Then read the book cover and check three answers."
+    },
+    "3": {
+      "en": "Check the best research questions. Read the cover, check two answers, and write it as a source."
+    }
+  },
+  "G3-930": {
+    "1": {
+      "en": "Listen to three walks. Say each one back, follow it on the map, and circle where you are."
+    },
+    "2": {
+      "en": "Listen to four walks. Say each one back, follow it on the map, and circle the answer."
+    },
+    "3": {
+      "en": "Follow two walks and circle the answers. Then write directions for a partner and check where they end."
+    }
+  },
+  "G3-931": {
+    "1": {
+      "en": "Read the box. Circle the two words in each contraction. Then circle what each abbreviation stands for."
+    },
+    "2": {
+      "en": "Circle the answers. Then write three words from the clues."
+    },
+    "3": {
+      "en": "Circle what the abbreviations stand for. Then write five words your teacher says."
+    }
+  },
+  "G3-932": {
+    "1": {
+      "en": "Read the box. Circle where each word splits into syllables."
+    },
+    "2": {
+      "en": "Circle where words split and what kind of syllable each part is. Then spell two words."
+    },
+    "3": {
+      "en": "Circle the kind of syllable. Then spell four long words one syllable at a time."
+    }
+  },
+  "G3-933": {
+    "1": {
+      "en": "Read the box. Circle the homophone that fits each sentence."
+    },
+    "2": {
+      "en": "Circle the homophone that fits. Then write three homophones."
+    },
+    "3": {
+      "en": "Circle and write the homophones. Then write two sentences of your own."
+    }
+  },
+  "G3-934": {
+    "1": {
+      "en": "Read the box. Check the prepositional phrase in each sentence."
+    },
+    "2": {
+      "en": "Check the prepositional phrases. Then circle where, when, or how."
+    },
+    "3": {
+      "en": "Circle where, when, or how. Then add phrases to make sentences more exact."
+    }
+  },
+  "G3-935": {
+    "1": {
+      "en": "Circle and fix three misspelled words. Then check the rule for two of them."
+    },
+    "2": {
+      "en": "Circle and fix four misspelled words. Then check the rule for one of them."
+    },
+    "3": {
+      "en": "Circle and fix three misspelled words. Then check your final copy before you publish."
+    }
+  },
+  "G3-936": {
+    "1": {
+      "en": "Read the box. Check the sentence with the right capital letters."
+    },
+    "2": {
+      "en": "Check the right sentence two times. Then circle and fix three words that need a capital."
+    },
+    "3": {
+      "en": "Circle and fix five words that need a capital letter."
+    }
+  },
+  "G3-937": {
+    "1": {
+      "en": "Read the box. Circle the word that comes first in ABC order."
+    },
+    "2": {
+      "en": "Number the words in ABC order. Look at the third letter."
+    },
+    "3": {
+      "en": "Number four words in ABC order. Then make your own list."
+    }
+  },
+  "G3-938": {
+    "1": {
+      "en": "Write your purpose and prediction. Read the text. Check two answers."
+    },
+    "2": {
+      "en": "Write your purpose and prediction. Read the text. Check three answers."
+    },
+    "3": {
+      "en": "Predict, read, and check two answers. Then quote the text to test your prediction."
+    }
+  },
+  "G3-939": {
+    "1": {
+      "en": "Read and make a picture in your mind. Circle three answers. Then sketch it."
+    },
+    "2": {
+      "en": "Read and circle four answers. Then sketch and label your mind picture."
+    },
+    "3": {
+      "en": "Read and circle four answers. Then write about your mind picture."
+    }
+  },
+  "G3-940": {
+    "1": {
+      "en": "Read. Check three answers. Then write your own connection."
+    },
+    "2": {
+      "en": "Read. Check two answers. Then fill in your connections chart."
+    },
+    "3": {
+      "en": "Read. Check one answer. Then fill in your chart and a book you chose."
+    }
+  },
+  "G3-941": {
+    "1": {
+      "en": "Read the box and the story. Check three answers."
+    },
+    "2": {
+      "en": "Read the story. Check two answers. Then fill in the character web."
+    },
+    "3": {
+      "en": "Read the story. Check one answer. Then fill in the whole character web."
+    }
+  },
+  "G3-942": {
+    "1": {
+      "en": "Read the box and the story. Check three answers."
+    },
+    "2": {
+      "en": "Read the story. Check four answers about its setting and plot."
+    },
+    "3": {
+      "en": "Check two answers. Then explain how the setting changes the plot."
+    }
+  },
+  "G3-943": {
+    "1": {
+      "en": "Read the box. Check what kind of tale each beginning is."
+    },
+    "2": {
+      "en": "Check the kind of tale. Then check the clue for three kinds."
+    },
+    "3": {
+      "en": "Check two kinds and two clues. Then write about a tale you know."
+    }
+  },
+  "G3-944": {
+    "1": {
+      "en": "Read the box. Check four answers about comics, web pages, and audiobooks."
+    },
+    "2": {
+      "en": "Check three answers. Then circle the kind of text for three parts."
+    },
+    "3": {
+      "en": "Check two answers and circle three matches. Then write which text you would choose, and why."
+    }
+  },
+  "G3-945": {
+    "1": {
+      "en": "Read the box and the text. Check three answers."
+    },
+    "2": {
+      "en": "Read the text and check two answers. Then check the best structure twice."
+    },
+    "3": {
+      "en": "Read the text. Check three answers. Then explain how the structure helps."
+    }
+  },
+  "G3-946": {
+    "1": {
+      "en": "Read the box and the text. Check three answers."
+    },
+    "2": {
+      "en": "Read the text. Check four answers about its audience, purpose, and message."
+    },
+    "3": {
+      "en": "Check three answers. Then write the audience, purpose, and message yourself."
+    }
+  },
+  "G3-947": {
+    "1": {
+      "en": "Read the box. Check two hyperboles. Then check what two others really mean."
+    },
+    "2": {
+      "en": "Read the narrator’s words. Check three answers. Then check what two hyperboles mean."
+    },
+    "3": {
+      "en": "Read and check three answers about voice. Then write a hyperbole and what it means."
+    }
+  },
+  "G3-948": {
+    "1": {
+      "en": "Read the box. Check the note that is a paraphrase each time."
+    },
+    "2": {
+      "en": "Check two paraphrases. Then read the sources and check two answers."
+    },
+    "3": {
+      "en": "Read the sources and check two answers. Then fill in the whole works cited page."
+    }
+  },
+  "K-830": {
+    "1": {
+      "en": "Listen to your teacher. Do the two steps on each row."
+    },
+    "2": {
+      "en": "Listen to your teacher. Do the three steps on each row."
+    },
+    "3": {
+      "en": "Do the three steps on each row. Then say the steps back to a partner."
+    }
+  },
+  "K-831": {
+    "1": {
+      "en": "Listen to each title. Circle why we read the book."
+    },
+    "2": {
+      "en": "Circle why we read each book and why the author wrote it."
+    },
+    "3": {
+      "en": "Circle the reasons. Then draw a book you want to read."
+    }
+  },
+  "K-832": {
+    "1": {
+      "en": "Listen to the story. Check the connection. Then draw one of your own."
+    },
+    "2": {
+      "en": "Listen to the story. Check two connections. Then draw one of your own."
+    },
+    "3": {
+      "en": "Check two connections. Then draw and write a word for how the story is like your life."
+    }
+  },
+  "K-833": {
+    "1": {
+      "en": "Listen to the box. Circle what kind each beginning is."
+    },
+    "2": {
+      "en": "Circle what kind each beginning is. Then circle what you know about each kind."
+    },
+    "3": {
+      "en": "Circle the kinds and what you know. Then draw."
+    }
+  },
+  "K-834": {
+    "1": {
+      "en": "Clap the beat with your teacher. Circle two rhyming words and two rhyming pictures."
+    },
+    "2": {
+      "en": "Clap the beat with your teacher. Circle three rhyming words and two rhyming pictures."
+    },
+    "3": {
+      "en": "Circle three rhyming words. Then clap and rhyme with a partner."
+    }
+  },
+  "K-835": {
+    "1": {
+      "en": "Listen. Color one box for each word. Circle how many words."
+    },
+    "2": {
+      "en": "Listen to longer sentences. Color one box for each word. Circle how many."
+    },
+    "3": {
+      "en": "Listen to six sentences. Color one box for each word. Circle how many."
+    }
+  },
+  "K-836": {
+    "1": {
+      "en": "Listen to the parts. Put them together. Circle the picture."
+    },
+    "2": {
+      "en": "Put the parts together. Then take one part away. Circle the pictures."
+    },
+    "3": {
+      "en": "Put together, take away and swap parts. Circle the pictures."
+    }
+  },
+  "K-837": {
+    "1": {
+      "en": "Read each word. Cover it. Write it. Check it."
+    },
+    "2": {
+      "en": "Read each of five words. Cover it. Write it. Check it."
+    },
+    "3": {
+      "en": "Listen to your teacher. Write each word. Then check it."
+    }
+  },
+  "K-838": {
+    "1": {
+      "en": "Find each picture in the dictionary. Circle the letter of its page."
+    },
+    "2": {
+      "en": "Circle the letter page of two pictures. Copy two words."
+    },
+    "3": {
+      "en": "Circle one letter page. Copy two words. Then make a dictionary page."
+    }
+  },
+  "K-839": {
+    "1": {
+      "en": "Draw your guess. Listen to the story. Circle two answers."
+    },
+    "2": {
+      "en": "Draw your guess. Listen and circle two answers. Then tell a partner if your guess was right."
+    },
+    "3": {
+      "en": "Draw your guess. Listen. Circle three answers, one about how you know."
+    }
+  },
+  "K-840": {
+    "1": {
+      "en": "Listen to the box. Circle the fixer that helps."
+    },
+    "2": {
+      "en": "Circle the fixer that helps. Then circle a face for each card."
+    },
+    "3": {
+      "en": "Circle the fixers and the faces. Then draw yourself using a fixer."
+    }
+  },
+  "K-841": {
+    "1": {
+      "en": "Listen to the play. Circle the right character for two questions."
+    },
+    "2": {
+      "en": "Listen to the play. Circle the right character for three questions."
+    },
+    "3": {
+      "en": "Circle the characters for two questions. Color each one’s lines. Draw the main character."
+    }
+  },
+  "K-842": {
+    "1": {
+      "en": "Listen to the poster. Circle what it wants you to do."
+    },
+    "2": {
+      "en": "Listen to the poster. Circle three answers."
+    },
+    "3": {
+      "en": "Circle what the poster wants. Then make your own poster."
+    }
+  },
+  "K-843": {
+    "1": {
+      "en": "Listen to the how-to. Circle two answers. Then circle how-to or story two times."
+    },
+    "2": {
+      "en": "Listen to the how-to. Circle two answers. Then circle how-to or story three times."
+    },
+    "3": {
+      "en": "Listen to the how-to. Circle two answers and how-to or story once. Then talk with a partner."
+    }
+  },
+  "K-844": {
+    "1": {
+      "en": "Check the questions. Then start our research plan."
+    },
+    "2": {
+      "en": "Check where to look. Then fill in the plan."
+    },
+    "3": {
+      "en": "Check the questions. Fill in the whole research plan. Then share it with a partner."
+    }
+  },
+  "K-845": {
+    "1": {
+      "en": "Listen to the box. Check what each text uses."
+    },
+    "2": {
+      "en": "Check what each text uses. Then circle the right pictures."
+    },
+    "3": {
+      "en": "Check what each text uses. Circle the pictures. Then draw a screen page."
+    }
+  },
+  "K-846": {
+    "1": {
+      "en": "Circle the word that is spelled wrong. Write it right."
+    },
+    "2": {
+      "en": "Fix four sentences: circle the wrong word and write it right."
+    },
+    "3": {
+      "en": "Fix five sentences without pictures: circle and write it right."
+    }
+  },
+  "K-847": {
+    "1": {
+      "en": "Listen to the box. Circle the word that fits."
+    },
+    "2": {
+      "en": "Circle the word that fits. Then circle the word for the name."
+    },
+    "3": {
+      "en": "Circle the word that fits in five sentences. Then circle the word for the name."
+    }
+  },
+  "K-848": {
+    "1": {
+      "en": "Check what you can say. Then talk with a partner."
+    },
+    "2": {
+      "en": "Check what you can say three times. Then talk with a partner."
+    },
+    "3": {
+      "en": "Check what you can say four times. Then talk with a partner."
+    }
   }
 }

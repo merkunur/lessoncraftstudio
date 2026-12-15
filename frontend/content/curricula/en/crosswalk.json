@@ -2630,6 +2630,10 @@
    ],
    "by": "code"
   },
+  "K:books-screens-sounds": {
+   "none": "The Common Core names no Kindergarten standard on what print, sound and screen texts use; SL.K.2 asks only to understand information presented through media.",
+   "by": "review"
+  },
   "K:left-to-right": {
    "rows": [
     {
@@ -2675,6 +2679,16 @@
     }
    ],
    "by": "code"
+  },
+  "K:how-many-words": {
+   "rows": [
+    {
+     "id": "RF.K.2",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
   },
   "K:category-sort": {
    "rows": [
@@ -2737,6 +2751,16 @@
     }
    ],
    "by": "code"
+  },
+  "K:syllable-blend-take-away-swap": {
+   "rows": [
+    {
+     "id": "RF.K.2.b",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
   },
   "K:onset-rime-blend": {
    "rows": [
@@ -2865,6 +2889,16 @@
    ],
    "by": "code"
   },
+  "K:characters-in-a-play": {
+   "rows": [
+    {
+     "id": "RL.K.3",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
   "K:retell-beginning-middle-end": {
    "rows": [
     {
@@ -2896,6 +2930,26 @@
    ],
    "by": "review"
   },
+  "K:predict-and-find-clues": {
+   "rows": [
+    {
+     "id": "RL.K.1",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
+  "K:fix-up-tools": {
+   "rows": [
+    {
+     "id": "SL.K.3",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
   "K:new-word-in-a-story": {
    "rows": [
     {
@@ -2910,6 +2964,21 @@
    "rows": [
     {
      "id": "RL.K.6",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
+  "K:why-read-why-write": {
+   "rows": [
+    {
+     "id": "RL.K.10",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "RL.K.5",
      "rel": "teaches",
      "grade": "K"
     }
@@ -2964,6 +3033,20 @@
      "grade": "K"
     }
    ],
+   "by": "review"
+  },
+  "K:greet-ask-and-tell": {
+   "rows": [
+    {
+     "id": "SL.K.6",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
+  "K:follow-steps-in-order": {
+   "none": "The Common Core names no Kindergarten standard for following spoken directions; the Head Start ELOF goal P-LC 2 ends at age five.",
    "by": "review"
   },
   "K:ask-for-help": {
@@ -3036,6 +3119,30 @@
    ],
    "by": "review"
   },
+  "K:fairy-tale-fable-rhyme": {
+   "rows": [
+    {
+     "id": "RL.K.5",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
+  "K:rhyme-and-beat-in-poems": {
+   "rows": [
+    {
+     "id": "RF.K.2.a",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
+  "K:story-reminds-me-of": {
+   "none": "The Common Core names no K-3 standard for connections to one's own life, to other texts and to the world.",
+   "by": "review"
+  },
   "K:naming-and-action-words": {
    "rows": [
     {
@@ -3045,6 +3152,16 @@
     }
    ],
    "by": "code"
+  },
+  "K:pronouns-i-me-my": {
+   "rows": [
+    {
+     "id": "L.1.1.d",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
   },
   "K:place-words": {
    "rows": [
@@ -3273,6 +3390,25 @@
    ],
    "by": "code"
   },
+  "K:spell-first-words": {
+   "rows": [
+    {
+     "id": "RF.K.3.c",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "L.K.2.d",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
+  "K:picture-dictionary": {
+   "none": "The Common Core sets the use of a beginning dictionary in grade 2 (L.2.2.e, L.2.4.e) and names no picture dictionary in Kindergarten.",
+   "by": "review"
+  },
   "K:read-picture-book": {
    "rows": [
     {
@@ -3352,6 +3488,16 @@
    ],
    "by": "review"
   },
+  "K:posters-persuade": {
+   "rows": [
+    {
+     "id": "RI.K.8",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
   "K:pictures-and-text": {
    "rows": [
     {
@@ -3371,6 +3517,16 @@
     }
    ],
    "by": "code"
+  },
+  "K:numbered-steps-how-to": {
+   "rows": [
+    {
+     "id": "RI.K.3",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
   },
   "K:two-texts-one-topic": {
    "rows": [
@@ -3422,6 +3578,21 @@
    ],
    "by": "review"
   },
+  "K:class-research-plan": {
+   "rows": [
+    {
+     "id": "W.K.7",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "W.K.8",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
   "K:small-moment-draw-write": {
    "rows": [
     {
@@ -3449,6 +3620,16 @@
     },
     {
      "id": "SL.K.5",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
+  "K:fix-the-spelling": {
+   "rows": [
+    {
+     "id": "L.K.2.d",
      "rel": "teaches",
      "grade": "K"
     }
@@ -3531,6 +3712,16 @@
    ],
    "by": "review"
   },
+  "1:finger-spaces-neat-printing": {
+   "rows": [
+    {
+     "id": "L.1.1.a",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "1:phoneme-boxes": {
    "rows": [
     {
@@ -3555,6 +3746,16 @@
     }
    ],
    "by": "code"
+  },
+  "1:add-change-take-away-a-sound": {
+   "rows": [
+    {
+     "id": "RF.K.2.e",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
   },
   "1:similar-sounds": {
    "none": "the point names no standard of these documents (\"READINESS:sound-pairs\")",
@@ -3829,6 +4030,26 @@
    ],
    "by": "review"
   },
+  "1:purpose-and-prediction": {
+   "rows": [
+    {
+     "id": "RL.1.1",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
+  "1:mind-pictures-and-fix-ups": {
+   "rows": [
+    {
+     "id": "RL.1.4",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "1:story-key-details": {
    "rows": [
     {
@@ -3839,6 +4060,16 @@
    ],
    "by": "code"
   },
+  "1:clues-and-smart-guesses": {
+   "rows": [
+    {
+     "id": "RL.1.1",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "1:characters-setting-events": {
    "rows": [
     {
@@ -3848,6 +4079,16 @@
     }
    ],
    "by": "code"
+  },
+  "1:characters-and-setting-in-a-play": {
+   "rows": [
+    {
+     "id": "RL.1.3",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
   },
   "1:retell-and-lesson": {
    "rows": [
@@ -3889,6 +4130,10 @@
    ],
    "by": "review"
   },
+  "1:tales-fables-folktales-rhymes": {
+   "none": "The Common Core names no grade 1 standard on kinds of tales; it reads fables and folktales for their message in grade 2 (RL.2.2).",
+   "by": "review"
+  },
   "1:compare-two-characters": {
    "rows": [
     {
@@ -3912,6 +4157,10 @@
      "grade": "1"
     }
    ],
+   "by": "review"
+  },
+  "1:connections-and-comments": {
+   "none": "The Common Core names no K-3 standard for connections to one's own life, to other texts and to the world.",
    "by": "review"
   },
   "1:talk-rules": {
@@ -3948,6 +4197,21 @@
    ],
    "by": "review"
   },
+  "1:meet-tell-share-feelings": {
+   "rows": [
+    {
+     "id": "SL.1.4",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "SL.1.6",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "1:describe-with-a-drawing": {
    "rows": [
     {
@@ -3964,8 +4228,8 @@
    "by": "review"
   },
   "1:follow-oral-instructions": {
-   "none": "the point names no standard of these documents (\"READINESS:follow-oral-instructions\")",
-   "by": "code"
+   "none": "The Common Core names no K-3 standard for following and giving spoken directions.",
+   "by": "review"
   },
   "1:key-details-read-aloud": {
    "rows": [
@@ -4134,6 +4398,16 @@
    ],
    "by": "code"
   },
+  "1:time-words": {
+   "rows": [
+    {
+     "id": "L.1.1.e",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "1:noun-verb-agreement": {
    "rows": [
     {
@@ -4204,6 +4478,21 @@
    ],
    "by": "review"
   },
+  "1:my-research-plan": {
+   "rows": [
+    {
+     "id": "W.1.7",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "W.1.8",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "1:revise-and-edit-checklist": {
    "rows": [
     {
@@ -4213,6 +4502,21 @@
     }
    ],
    "by": "code"
+  },
+  "1:fix-spelling-and-publish": {
+   "rows": [
+    {
+     "id": "L.1.2.d",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "W.1.5",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
   },
   "1:shades-of-meaning": {
    "rows": [
@@ -4331,6 +4635,16 @@
    ],
    "by": "review"
   },
+  "1:time-order-or-describing": {
+   "rows": [
+    {
+     "id": "RI.1.3",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "1:word-meaning-in-a-text": {
    "rows": [
     {
@@ -4363,6 +4677,16 @@
    "rows": [
     {
      "id": "RI.1.6",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
+  "1:parts-of-digital-texts": {
+   "rows": [
+    {
+     "id": "RI.1.5",
      "rel": "teaches",
      "grade": "1"
     }
@@ -4428,6 +4752,16 @@
     }
    ],
    "by": "code"
+  },
+  "2:add-take-away-change-sound": {
+   "rows": [
+    {
+     "id": "RF.K.2.e",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
   },
   "2:vowel-length-word-pairs": {
    "none": "the point names no standard of these documents (\"READINESS:vowel-length-word-pairs\")",
@@ -4498,6 +4832,16 @@
    ],
    "by": "review"
   },
+  "2:join-with-and-or": {
+   "rows": [
+    {
+     "id": "L.2.1.f",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "2:sentence-types": {
    "none": "the point names no standard of these documents (\"READINESS:sentence-types\")",
    "by": "code"
@@ -4545,6 +4889,16 @@
    ],
    "by": "review"
   },
+  "2:asking-or-telling": {
+   "rows": [
+    {
+     "id": "SL.2.6",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "2:answer-in-a-complete-sentence": {
    "rows": [
     {
@@ -4564,6 +4918,30 @@
     }
    ],
    "by": "code"
+  },
+  "2:before-during-after-reading": {
+   "rows": [
+    {
+     "id": "RL.2.1",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:movie-in-my-mind": {
+   "rows": [
+    {
+     "id": "RF.2.4.c",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:self-text-world-connections": {
+   "none": "The Common Core names no K-3 standard for connections to one's own life, to other texts and to the world.",
+   "by": "review"
   },
   "2:predict-and-check": {
    "none": "the point names no standard of these documents (\"READINESS:predict-and-check\")",
@@ -4619,6 +4997,21 @@
      "id": "L.3.1.a",
      "rel": "prepares",
      "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
+  "2:when-and-where-words": {
+   "rows": [
+    {
+     "id": "L.2.1.e",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "L.1.1.i",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "review"
@@ -4825,6 +5218,16 @@
    ],
    "by": "code"
   },
+  "2:silent-letters": {
+   "rows": [
+    {
+     "id": "RF.2.3.e",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "2:long-vowels-two-syllable-words": {
    "rows": [
     {
@@ -4834,6 +5237,21 @@
     }
    ],
    "by": "code"
+  },
+  "2:spell-by-syllables": {
+   "rows": [
+    {
+     "id": "L.2.2.d",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "RF.2.3.c",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
   },
   "2:tricky-words-could-would-should": {
    "rows": [
@@ -4999,6 +5417,21 @@
    ],
    "by": "code"
   },
+  "2:publish-and-share": {
+   "rows": [
+    {
+     "id": "W.2.5",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "W.2.6",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "2:mystery-animal": {
    "rows": [
     {
@@ -5039,6 +5472,21 @@
    ],
    "by": "review"
   },
+  "2:text-structure-and-purpose": {
+   "rows": [
+    {
+     "id": "RI.2.6",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "RI.2.3",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "2:text-features": {
    "rows": [
     {
@@ -5053,6 +5501,16 @@
    "rows": [
     {
      "id": "RI.2.4",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:print-web-infographic": {
+   "rows": [
+    {
+     "id": "RI.2.5",
      "rel": "teaches",
      "grade": "2"
     }
@@ -5152,8 +5610,8 @@
    "by": "review"
   },
   "2:give-oral-instructions": {
-   "none": "the point names no standard of these documents (\"READINESS:give-oral-instructions\")",
-   "by": "code"
+   "none": "The Common Core names no K-3 standard for following and giving spoken directions.",
+   "by": "review"
   },
   "2:spoken-and-written-language": {
    "none": "the point names no standard of these documents (\"READINESS:spoken-and-written-language\")",
@@ -5189,6 +5647,21 @@
    ],
    "by": "code"
   },
+  "2:research-questions-and-sources": {
+   "rows": [
+    {
+     "id": "W.2.7",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "W.2.8",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "2:story-beginning-ending": {
    "rows": [
     {
@@ -5198,6 +5671,16 @@
     }
    ],
    "by": "code"
+  },
+  "2:why-the-setting-matters": {
+   "rows": [
+    {
+     "id": "RL.1.3",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
   },
   "2:describe-a-character": {
    "none": "the point names no standard of these documents (\"READINESS:describe-a-character\")",
@@ -5257,6 +5740,21 @@
      "id": "RL.2.4",
      "rel": "teaches",
      "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:how-poems-look": {
+   "rows": [
+    {
+     "id": "RL.2.4",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "RL.3.5",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "review"
@@ -5392,6 +5890,21 @@
    ],
    "by": "code"
   },
+  "3:syllable-types-split-and-spell": {
+   "rows": [
+    {
+     "id": "RF.3.3.c",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "L.3.2.f",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:suffixes-able-ment-ness-ful-less": {
    "rows": [
     {
@@ -5445,6 +5958,36 @@
    ],
    "by": "review"
   },
+  "3:proofread-and-publish": {
+   "rows": [
+    {
+     "id": "L.3.2.e",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "W.3.5",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
+  "3:compound-contractions-abbreviations": {
+   "rows": [
+    {
+     "id": "L.2.2.c",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "L.2.4.d",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "3:words-that-sound-alike": {
    "none": "the point names no standard of these documents (\"READINESS:words-that-sound-alike\")",
    "by": "code"
@@ -5459,6 +6002,16 @@
      "id": "L.2.5.b",
      "rel": "teaches",
      "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
+  "3:abc-order-third-letter": {
+   "rows": [
+    {
+     "id": "L.3.4.d",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "review"
@@ -5580,6 +6133,24 @@
    ],
    "by": "code"
   },
+  "3:purpose-predict-check": {
+   "rows": [
+    {
+     "id": "RL.3.1",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
+  "3:mental-images-sketch": {
+   "none": "The Common Core names no standard for making mental images while reading; RL.3.7 asks the reverse, what pictures add to words.",
+   "by": "review"
+  },
+  "3:connections-self-text-world": {
+   "none": "The Common Core names no K-3 standard for connections to one's own life, to other texts and to the world.",
+   "by": "review"
+  },
   "3:central-message": {
    "rows": [
     {
@@ -5589,6 +6160,16 @@
     }
    ],
    "by": "code"
+  },
+  "3:kinds-of-traditional-tales": {
+   "rows": [
+    {
+     "id": "RL.3.2",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
   },
   "3:folk-tale-features": {
    "none": "the point names no standard of these documents (\"READINESS:folk-tale-features\")",
@@ -5611,6 +6192,20 @@
     }
    ],
    "by": "code"
+  },
+  "3:major-minor-characters": {
+   "rows": [
+    {
+     "id": "RL.3.3",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
+  "3:setting-shapes-plot": {
+   "none": "The Common Core asks how characters' actions shape events (RL.3.3) but names no standard on how the setting shapes the plot before grade 5 (RL.5.3, compare settings).",
+   "by": "review"
   },
   "3:choose-a-book": {
    "none": "the point names no standard of these documents (\"READINESS:choose-a-book\")",
@@ -5691,8 +6286,8 @@
    "by": "review"
   },
   "3:give-and-follow-directions": {
-   "none": "the point names no standard of these documents (\"READINESS:give-and-follow-directions\")",
-   "by": "code"
+   "none": "The Common Core names no K-3 standard for following and giving spoken directions.",
+   "by": "review"
   },
   "3:du-or-sie": {
    "none": "the point names no standard of these documents (\"READINESS:du-or-sie\")",
@@ -5764,6 +6359,16 @@
    ],
    "by": "code"
   },
+  "3:comic-web-page-audiobook": {
+   "rows": [
+    {
+     "id": "RI.3.5",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:domain-words-in-a-text": {
    "rows": [
     {
@@ -5808,6 +6413,16 @@
    ],
    "by": "review"
   },
+  "3:text-structure-and-purpose": {
+   "rows": [
+    {
+     "id": "RI.3.8",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:text-purposes": {
    "none": "the point names no standard of these documents (\"READINESS:text-purposes\")",
    "by": "code"
@@ -5822,6 +6437,16 @@
      "id": "RI.3.6",
      "rel": "teaches",
      "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
+  "3:audience-purpose-message": {
+   "rows": [
+    {
+     "id": "RI.2.6",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "review"
@@ -5999,6 +6624,21 @@
    ],
    "by": "code"
   },
+  "3:paraphrase-and-works-cited": {
+   "rows": [
+    {
+     "id": "W.3.8",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "W.4.8",
+     "rel": "teaches",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
+  },
   "3:class-survey": {
    "rows": [
     {
@@ -6053,6 +6693,16 @@
    ],
    "by": "code"
   },
+  "3:prepositional-phrases": {
+   "rows": [
+    {
+     "id": "L.4.1.e",
+     "rel": "teaches",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
+  },
   "3:possessive-nouns": {
    "rows": [
     {
@@ -6062,6 +6712,16 @@
     }
    ],
    "by": "code"
+  },
+  "3:homophones": {
+   "rows": [
+    {
+     "id": "L.4.1.g",
+     "rel": "teaches",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
   },
   "3:end-marks-own-texts": {
    "none": "the point names no standard of these documents (\"READINESS:end-marks-own-texts\")",
@@ -6076,6 +6736,16 @@
     }
    ],
    "by": "code"
+  },
+  "3:capitals-titles-holidays-places": {
+   "rows": [
+    {
+     "id": "L.2.2.a",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
   },
   "3:capital-or-small-letter": {
    "none": "the point names no standard of these documents (\"READINESS:capital-or-small-letter\")",
@@ -6300,6 +6970,21 @@
     },
     {
      "id": "RL.3.4",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
+  "3:voice-and-hyperbole": {
+   "rows": [
+    {
+     "id": "RL.3.4",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "L.3.5.a",
      "rel": "teaches",
      "grade": "3"
     }

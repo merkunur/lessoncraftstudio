@@ -3537,7 +3537,7 @@
    "grade": "2",
    "strand": "Speaking and Listening",
    "code": "READINESS:give-oral-instructions",
-   "skill": "Give and follow spoken instructions of several steps with position and order words, and check together whether the drawing came out as meant"
+   "skill": "Follow, restate, and give spoken directions of three or four steps with order and position words (first, next, last; under, on, next to), then check together that the work matches"
   },
   {
    "tp": "2:spoken-and-written-language",
@@ -3729,7 +3729,7 @@
    "grade": "3",
    "strand": "Speaking and Listening",
    "code": "READINESS:give-and-follow-directions",
-   "skill": "Follow spoken directions on a map (straight on, left, right, past the crossing) and give a friend directions so clear that they arrive"
+   "skill": "Follow spoken directions on a map (go straight, turn left or right, walk two blocks north, go past the library) and give a partner directions clear enough to get there"
   },
   {
    "tp": "3:tone-and-body-language",
@@ -5966,6 +5966,468 @@
    "strand": "Science",
    "code": "3-ESS2-1",
    "skill": "Read a weather table of four cities and compare air temperature, wind direction and precipitation at the same time"
+  },
+  {
+   "tp": "K:greet-ask-and-tell",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "SL.K.6",
+   "skill": "Greet someone, say my name, ask a new friend's name, invite a friend to play and ask politely for what I need"
+  },
+  {
+   "tp": "K:follow-steps-in-order",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "TEKS ELAR.K.1.B",
+   "skill": "Listen to two or three spoken directions, do them in order (first, then, last) and say the steps back"
+  },
+  {
+   "tp": "K:why-read-why-write",
+   "grade": "K",
+   "strand": "Reading: Literature",
+   "code": "RL.K.10 / RL.K.5",
+   "skill": "Tell why we read a book (for a story, for facts, to learn how) and why its author wrote it (to tell a story, to teach facts, to make us laugh)"
+  },
+  {
+   "tp": "K:fairy-tale-fable-rhyme",
+   "grade": "K",
+   "strand": "Reading: Literature",
+   "code": "RL.K.5",
+   "skill": "Tell a fairy tale (once upon a time, magic, a king), a fable (talking animals and a lesson) and a nursery rhyme (short rhyming lines to clap) from their beginnings"
+  },
+  {
+   "tp": "K:rhyme-and-beat-in-poems",
+   "grade": "K",
+   "strand": "Reading: Literature",
+   "code": "RF.K.2.a",
+   "skill": "Clap the beat of a nursery rhyme or poem read aloud and find its rhyming words and pictures"
+  },
+  {
+   "tp": "K:story-reminds-me-of",
+   "grade": "K",
+   "strand": "Reading: Literature",
+   "code": "TEKS ELAR.K.6.A",
+   "skill": "Tell how a story read aloud reminds me of my own life, choose a real connection over a story detail, and draw and tell my own"
+  },
+  {
+   "tp": "K:how-many-words",
+   "grade": "K",
+   "strand": "Phonological Awareness",
+   "code": "RF.K.2",
+   "skill": "Hear a spoken sentence, clap once for each word, color one box per word and say how many words"
+  },
+  {
+   "tp": "K:syllable-blend-take-away-swap",
+   "grade": "K",
+   "strand": "Phonological Awareness",
+   "code": "RF.K.2.b",
+   "skill": "Blend spoken syllables into a word (ti ... ger, tiger), say a word without one part (cupcake without cup) and swap a part for a new one (firetruck to dump truck)"
+  },
+  {
+   "tp": "K:spell-first-words",
+   "grade": "K",
+   "strand": "Reading: Foundational Skills",
+   "code": "RF.K.3.c / L.K.2.d",
+   "skill": "Spell high-frequency words (and, the, she, me, see, can) from memory: read, cover, write, check"
+  },
+  {
+   "tp": "K:picture-dictionary",
+   "grade": "K",
+   "strand": "Vocabulary Acquisition and Use",
+   "code": "TEKS ELAR.K.3.A",
+   "skill": "Find a word in a picture dictionary: say the word, hear its first sound, turn to that letter page, and copy the word"
+  },
+  {
+   "tp": "K:characters-in-a-play",
+   "grade": "K",
+   "strand": "Reading: Literature",
+   "code": "RL.K.3",
+   "skill": "Listen to a short puppet play, tell its characters and its main character, and who says each line"
+  },
+  {
+   "tp": "K:predict-and-find-clues",
+   "grade": "K",
+   "strand": "Reading: Literature",
+   "code": "RL.K.1",
+   "skill": "Guess what a story will be about from its title and picture, listen to check the guess, and answer from the clues in the story"
+  },
+  {
+   "tp": "K:fix-up-tools",
+   "grade": "K",
+   "strand": "Reading: Literature",
+   "code": "SL.K.3",
+   "skill": "When I do not understand a story, use a fix-up tool: listen or read again, look at the picture, ask a question, use what I already know"
+  },
+  {
+   "tp": "K:numbered-steps-how-to",
+   "grade": "K",
+   "strand": "Reading: Informational Text",
+   "code": "RI.K.3",
+   "skill": "Tell why a how-to has numbered steps (to show the order) and why its author wrote it (to teach how), and tell a how-to from a story"
+  },
+  {
+   "tp": "K:posters-persuade",
+   "grade": "K",
+   "strand": "Reading: Informational Text",
+   "code": "RI.K.8",
+   "skill": "Listen to a poster and tell what it wants us to do or think, who it is for, and the reason it gives"
+  },
+  {
+   "tp": "K:class-research-plan",
+   "grade": "K",
+   "strand": "Writing",
+   "code": "W.K.7 / W.K.8",
+   "skill": "Choose a question we can find out about, plan where to look (a book, a person who knows, a video), draw what we found and share it"
+  },
+  {
+   "tp": "K:books-screens-sounds",
+   "grade": "K",
+   "strand": "Reading: Informational Text",
+   "code": "TEKS ELAR.K.8.F",
+   "skill": "Tell what a text uses: words and pictures on paper, only sounds, or moving pictures and sound on a screen, and which one shows moving pictures or can be clicked"
+  },
+  {
+   "tp": "K:fix-the-spelling",
+   "grade": "K",
+   "strand": "Language",
+   "code": "L.K.2.d",
+   "skill": "Find the word spelled wrong in a sentence (lik, hav, sed) and write it right, with short-vowel words and heart words"
+  },
+  {
+   "tp": "K:pronouns-i-me-my",
+   "grade": "K",
+   "strand": "Language",
+   "code": "L.1.1.d",
+   "skill": "Choose I, me or my and he, him or his to fit a sentence, and the pronoun (he, she) that takes the place of a name"
+  },
+  {
+   "tp": "1:tales-fables-folktales-rhymes",
+   "grade": "1",
+   "strand": "Reading: Literature",
+   "code": "TEKS ELAR.1.9.A",
+   "skill": "Tell a fairy tale, a fable, a folktale and a nursery rhyme from their beginnings and say what each kind has"
+  },
+  {
+   "tp": "1:add-change-take-away-a-sound",
+   "grade": "1",
+   "strand": "Phonological Awareness",
+   "code": "RF.K.2.e",
+   "skill": "Change, add or take away one sound in a spoken word (ship to sheep, an to pan, cat to at) and say the new word"
+  },
+  {
+   "tp": "1:finger-spaces-neat-printing",
+   "grade": "1",
+   "strand": "Handwriting",
+   "code": "L.1.1.a",
+   "skill": "Print words and sentences legibly with a finger space between words, a capital at the start and an end mark"
+  },
+  {
+   "tp": "1:purpose-and-prediction",
+   "grade": "1",
+   "strand": "Reading: Literature",
+   "code": "RL.1.1",
+   "skill": "Before reading, say why I will read a story and draw what I think will happen from its title and picture; after, check the guess"
+  },
+  {
+   "tp": "1:mind-pictures-and-fix-ups",
+   "grade": "1",
+   "strand": "Reading: Literature",
+   "code": "RL.1.4",
+   "skill": "Make a picture in my mind from the words that help me see, hear and smell, draw it, and use a fix-up tool when the reading stops making sense"
+  },
+  {
+   "tp": "1:clues-and-smart-guesses",
+   "grade": "1",
+   "strand": "Reading: Literature",
+   "code": "RL.1.1",
+   "skill": "Make a smart guess from the clues in a story and what I know (an apron, eggs and a hot pan: Mom is cooking breakfast) and name the clue"
+  },
+  {
+   "tp": "1:characters-and-setting-in-a-play",
+   "grade": "1",
+   "strand": "Reading: Literature",
+   "code": "RL.1.3",
+   "skill": "Read a short play and tell its characters, its setting (where and when), who says each line, and write one more line for a character"
+  },
+  {
+   "tp": "1:connections-and-comments",
+   "grade": "1",
+   "strand": "Reading: Literature",
+   "code": "TEKS ELAR.1.6.E / ELAR.1.7.A / ELAR.1.7.B / ELAR.1.7.E",
+   "skill": "Tell a connection to my own life, another book or the world, write a short comment about a story, and draw my connection"
+  },
+  {
+   "tp": "1:time-order-or-describing",
+   "grade": "1",
+   "strand": "Reading: Informational Text",
+   "code": "RI.1.3",
+   "skill": "Tell a text in time order (first, next, then, last) from one that describes, and why the author used time order"
+  },
+  {
+   "tp": "1:parts-of-digital-texts",
+   "grade": "1",
+   "strand": "Reading: Informational Text",
+   "code": "RI.1.5",
+   "skill": "Tell what the parts of a digital text are for: a heading, a caption, a link or button to click, and a video"
+  },
+  {
+   "tp": "1:fix-spelling-and-publish",
+   "grade": "1",
+   "strand": "Writing",
+   "code": "L.1.2.d / W.1.5",
+   "skill": "Find and fix a misspelled word in a sentence, choose who would enjoy the writing, and check a final copy before publishing it"
+  },
+  {
+   "tp": "1:my-research-plan",
+   "grade": "1",
+   "strand": "Writing",
+   "code": "W.1.7 / W.1.8",
+   "skill": "Ask a good research question about a topic, choose where to look (a book, an expert, a video or website), write what I found and choose how to share it"
+  },
+  {
+   "tp": "1:meet-tell-share-feelings",
+   "grade": "1",
+   "strand": "Speaking and Listening",
+   "code": "SL.1.4 / SL.1.6",
+   "skill": "Introduce myself and a friend, tell a friend about something I did in order, say how I feel and why, and ask politely for what I need"
+  },
+  {
+   "tp": "1:time-words",
+   "grade": "1",
+   "strand": "Language",
+   "code": "L.1.1.e",
+   "skill": "Choose the time word that fits (yesterday, today, now, soon, tomorrow) and sort time words into already happened and has not happened yet"
+  },
+  {
+   "tp": "2:why-the-setting-matters",
+   "grade": "2",
+   "strand": "Reading: Literature",
+   "code": "RL.1.3",
+   "skill": "Tell where and when a story happens, how the setting makes the problem (snow so thick Ana could not see the barn), and how the story would change in another setting"
+  },
+  {
+   "tp": "2:how-poems-look",
+   "grade": "2",
+   "strand": "Reading: Literature",
+   "code": "RL.2.4 / RL.3.5",
+   "skill": "Tell how a poem looks on the page: count its lines and stanzas, find its rhymes, and tell why a shape poem's lines make the shape of its topic"
+  },
+  {
+   "tp": "2:join-with-and-or",
+   "grade": "2",
+   "strand": "Language",
+   "code": "L.2.1.f",
+   "skill": "Join two short sentences with and or or into one with a compound subject or predicate (Mom and Dad sang; the cat ate and slept)"
+  },
+  {
+   "tp": "2:when-and-where-words",
+   "grade": "2",
+   "strand": "Language",
+   "code": "L.2.1.e / L.1.1.i",
+   "skill": "Tell words and phrases that say when (yesterday, later, before bed) from words that say where (upstairs, outside, under the bed), and find and add a prepositional phrase"
+  },
+  {
+   "tp": "2:asking-or-telling",
+   "grade": "2",
+   "strand": "Speaking and Listening",
+   "code": "SL.2.6",
+   "skill": "Tell an asking sentence (it waits for an answer) from a telling sentence (news or what to do), and turn a bossy telling into a polite question"
+  },
+  {
+   "tp": "2:add-take-away-change-sound",
+   "grade": "2",
+   "strand": "Phonological Awareness",
+   "code": "RF.K.2.e",
+   "skill": "Add, take away or change one sound in a spoken word with blends (lap to flap, clap to lap, stop to step) and make a word chain"
+  },
+  {
+   "tp": "2:silent-letters",
+   "grade": "2",
+   "strand": "Reading: Foundational Skills",
+   "code": "RF.2.3.e",
+   "skill": "Read and spell words with a silent letter: kn (knife), gn (gnat), wr (write), mb (lamb)"
+  },
+  {
+   "tp": "2:spell-by-syllables",
+   "grade": "2",
+   "strand": "Reading: Foundational Skills",
+   "code": "L.2.2.d / RF.2.3.c",
+   "skill": "Split a two-syllable word between double consonants (rab-bit, mit-ten) or between two small words (cup-cake), clap it and spell it one syllable at a time"
+  },
+  {
+   "tp": "2:before-during-after-reading",
+   "grade": "2",
+   "strand": "Reading: Literature",
+   "code": "RL.2.1",
+   "skill": "Before reading, write why I will read and a prediction; while reading, ask a question; after reading, check the prediction with what the text says"
+  },
+  {
+   "tp": "2:movie-in-my-mind",
+   "grade": "2",
+   "strand": "Reading: Literature",
+   "code": "RF.2.4.c",
+   "skill": "Make a movie in my mind from the words that help me see, hear and smell, draw and label it, and choose the best fix-up when a word stops me (reread and use the clues)"
+  },
+  {
+   "tp": "2:self-text-world-connections",
+   "grade": "2",
+   "strand": "Reading: Literature",
+   "code": "TEKS ELAR.2.6.E / ELAR.2.7.A / ELAR.2.7.B",
+   "skill": "Tell a text-to-self, a text-to-text and a text-to-world connection from a statement that is not one, and write a comment that shows what the text says and what I think"
+  },
+  {
+   "tp": "2:print-web-infographic",
+   "grade": "2",
+   "strand": "Reading: Informational Text",
+   "code": "RI.2.5",
+   "skill": "Tell a print article, a web page and an infographic apart and what their parts do: a video, an icon, a chart, a caption, a link"
+  },
+  {
+   "tp": "2:text-structure-and-purpose",
+   "grade": "2",
+   "strand": "Reading: Informational Text",
+   "code": "RI.2.6 / RI.2.3",
+   "skill": "Tell whether a text is steps in order, compare and contrast, or problem and solution, find its signal words (both, but, first) and tell why the author chose that structure"
+  },
+  {
+   "tp": "2:publish-and-share",
+   "grade": "2",
+   "strand": "Writing",
+   "code": "W.2.5 / W.2.6",
+   "skill": "Choose the best audience for a piece of writing, check off a final copy (title, spelling, capitals, end marks, neat spacing, a matching picture), share it and note what readers said"
+  },
+  {
+   "tp": "2:research-questions-and-sources",
+   "grade": "2",
+   "strand": "Writing",
+   "code": "W.2.7 / W.2.8",
+   "skill": "Choose a research question one can find out about (how do rainbows form?), read a book cover for its title and author, and write the book in a sources list"
+  },
+  {
+   "tp": "3:syllable-types-split-and-spell",
+   "grade": "3",
+   "strand": "Reading: Foundational Skills",
+   "code": "RF.3.3.c / L.3.2.f",
+   "skill": "Split a long word by its pattern (nap-kin VCCV, ro-bot VCV, hun-dred VCCCV), name each syllable type and spell the word one syllable at a time"
+  },
+  {
+   "tp": "3:compound-contractions-abbreviations",
+   "grade": "3",
+   "strand": "Reading: Foundational Skills",
+   "code": "L.2.2.c / L.2.4.d",
+   "skill": "Read and spell compound words, contractions (would not, wouldn't) and abbreviations (St., Jan., Dr.) and tell what each stands for"
+  },
+  {
+   "tp": "3:prepositional-phrases",
+   "grade": "3",
+   "strand": "Language",
+   "code": "L.4.1.e",
+   "skill": "Find the prepositional phrase in a sentence, tell whether it says where, when or how, and add one to make a sentence more exact"
+  },
+  {
+   "tp": "3:homophones",
+   "grade": "3",
+   "strand": "Language",
+   "code": "L.4.1.g",
+   "skill": "Choose the homophone that fits a sentence (their, there, they're; to, too, two; hear, here) and write the right one for flower, right and see"
+  },
+  {
+   "tp": "3:capitals-titles-holidays-places",
+   "grade": "3",
+   "strand": "Language",
+   "code": "L.2.2.a",
+   "skill": "Capitalize titles before a name (Mayor Lopez, Dr. Patel), holidays (Labor Day) and the names of places (Austin, Texas; the Rio Grande), and fix a word that needs a capital"
+  },
+  {
+   "tp": "3:proofread-and-publish",
+   "grade": "3",
+   "strand": "Language",
+   "code": "L.3.2.e / W.3.5",
+   "skill": "Proofread for misspelled words (ponys, bakeing, runing), fix each by the rule it breaks (change y to i, drop the silent e, double the consonant), and check a final copy before publishing"
+  },
+  {
+   "tp": "3:abc-order-third-letter",
+   "grade": "3",
+   "strand": "Language",
+   "code": "L.3.4.d",
+   "skill": "Put words in ABC order to the third letter (cab, can, cat) and number a list of four words that share their first two letters"
+  },
+  {
+   "tp": "3:purpose-predict-check",
+   "grade": "3",
+   "strand": "Reading: Literature",
+   "code": "RL.3.1",
+   "skill": "Set a purpose for reading, predict from the title, the picture and the kind of text, then quote the text to confirm or correct the prediction"
+  },
+  {
+   "tp": "3:mental-images-sketch",
+   "grade": "3",
+   "strand": "Reading: Literature",
+   "code": "TEKS ELAR.3.6.D",
+   "skill": "Make a picture in my mind from the words that help me see, hear, smell and feel (like dirty cotton balls, echoed), sketch it and label it with words from the text"
+  },
+  {
+   "tp": "3:connections-self-text-world",
+   "grade": "3",
+   "strand": "Reading: Literature",
+   "code": "TEKS ELAR.3.6.E / ELAR.3.7.A",
+   "skill": "Tell a text-to-self, a text-to-text and a text-to-world connection, name the part of the text it connects to, and keep a connections chart that includes a book I chose"
+  },
+  {
+   "tp": "3:kinds-of-traditional-tales",
+   "grade": "3",
+   "strand": "Reading: Literature",
+   "code": "RL.3.2",
+   "skill": "Tell a fable, a fairy tale, a folktale, a legend and a myth apart by their clues (a lesson, magic, a trickster, a hero who may have been real, something in nature explained)"
+  },
+  {
+   "tp": "3:major-minor-characters",
+   "grade": "3",
+   "strand": "Reading: Literature",
+   "code": "RL.3.3",
+   "skill": "Tell the major character of a story from the minor ones and how each minor character helps or troubles the major character, in a character web"
+  },
+  {
+   "tp": "3:setting-shapes-plot",
+   "grade": "3",
+   "strand": "Reading: Literature",
+   "code": "TEKS ELAR.3.8.D",
+   "skill": "Tell where and when a story happens and what happens because of the place or the time (a blue norther ends the picnic), and explain how another setting would change the plot"
+  },
+  {
+   "tp": "3:comic-web-page-audiobook",
+   "grade": "3",
+   "strand": "Reading: Informational Text",
+   "code": "RI.3.5",
+   "skill": "Tell what a comic (panels, speech bubbles, captions), a web page (links, a search bar, video) and an audiobook (a reader's voice, sound effects, music) use, and choose one for a purpose"
+  },
+  {
+   "tp": "3:text-structure-and-purpose",
+   "grade": "3",
+   "strand": "Reading: Informational Text",
+   "code": "RI.3.8",
+   "skill": "Name a text's structure from its signal words (sequence, compare and contrast, cause and effect, problem and solution) and explain how it helps the author's purpose"
+  },
+  {
+   "tp": "3:audience-purpose-message",
+   "grade": "3",
+   "strand": "Reading: Informational Text",
+   "code": "RI.2.6",
+   "skill": "Tell who a text was written for, whether it informs, entertains or persuades, and the message the author wants us to remember (an ad, a sign)"
+  },
+  {
+   "tp": "3:voice-and-hyperbole",
+   "grade": "3",
+   "strand": "Reading: Literature",
+   "code": "RL.3.4 / L.3.5.a",
+   "skill": "Tell how a narrator sounds (worried, excited, grumpy) from the words the author chose, find a hyperbole and say what it really means"
+  },
+  {
+   "tp": "3:paraphrase-and-works-cited",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "W.3.8 / W.4.8",
+   "skill": "Tell a paraphrase (the fact in my own words) from a copied note, and list sources on a works cited page by the author's last name"
   }
  ]
 }

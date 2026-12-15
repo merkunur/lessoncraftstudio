@@ -129,7 +129,7 @@ function loadItems() {
   if (loaded) return;
   loaded = true;
   // (each file required by name: the check builder's cache follows a type's requires, so a changed item is cut again)
-  const files = [require('./en-check-items-k.js'), require('./en-check-items-g1.js'), require('./en-check-items-g2.js'), require('./en-check-items-g3.js'), require('./en-check-items-t3.js'), require('./en-check-items-t4.js'), require('./en-check-items-tx1.js'), require('./en-check-items-tx2.js'), require('./en-check-items-tx3.js')];
+  const files = [require('./en-check-items-k.js'), require('./en-check-items-g1.js'), require('./en-check-items-g2.js'), require('./en-check-items-g3.js'), require('./en-check-items-t3.js'), require('./en-check-items-t4.js'), require('./en-check-items-tx1.js'), require('./en-check-items-tx2.js'), require('./en-check-items-tx3.js'), require('./en-check-items-tx4.js')];
   for (const items of files) for (const [id, list] of Object.entries(items)) reg(id, list);
 }
 

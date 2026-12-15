@@ -3355,6 +3355,17 @@
    ],
    "words": []
   },
+  "digraphs-g1493-4": {
+   "pictures": [
+    "crab",
+    "dragonfly",
+    "glass",
+    "plate",
+    "swimsuit",
+    "trumpet"
+   ],
+   "words": []
+  },
   "digraphs-g1588": {
    "pictures": [
     "chick",
@@ -14606,26 +14617,6 @@
     "ship"
    ]
   },
-  "reading-comprehension-g3501-2": {
-   "pictures": [
-    "astronaut"
-   ],
-   "words": [
-    "astronaut",
-    "astronauts",
-    "bags",
-    "bones",
-    "cabin",
-    "drink",
-    "earth",
-    "muscles",
-    "pencils",
-    "science",
-    "sleeping bag",
-    "straws",
-    "ties"
-   ]
-  },
   "reading-comprehension-g3502": {
    "pictures": [
     "stork"
@@ -14661,6 +14652,17 @@
     "salt",
     "soup",
     "tables"
+   ]
+  },
+  "reading-comprehension-g3502-3": {
+   "pictures": [],
+   "words": [
+    "crow",
+    "garden",
+    "pitcher",
+    "rose",
+    "sun",
+    "table"
    ]
   },
   "reading-comprehension-g3503": {
@@ -17967,6 +17969,15 @@
     "octopuses"
    ]
   },
+  "sentence-building-g2559-2": {
+   "pictures": [],
+   "words": [
+    "play",
+    "rainbow",
+    "rainbows",
+    "rains"
+   ]
+  },
   "sentence-building-g2572": {
    "pictures": [],
    "words": [
@@ -18876,6 +18887,13 @@
    "pictures": [],
    "words": []
   },
+  "spelling-rules-g2531-3": {
+   "pictures": [],
+   "words": [
+    "hay",
+    "spray"
+   ]
+  },
   "spelling-rules-g2533": {
    "pictures": [],
    "words": [
@@ -18886,21 +18904,6 @@
     "knife",
     "tie",
     "torch"
-   ]
-  },
-  "spelling-rules-g2533-2": {
-   "pictures": [],
-   "words": [
-    "ball",
-    "cat",
-    "corn",
-    "dart",
-    "fork",
-    "knife",
-    "moon",
-    "plays",
-    "rose",
-    "scarf"
    ]
   },
   "spelling-rules-g2534": {
@@ -19559,25 +19562,6 @@
     "gate"
    ]
   },
-  "story-sequencing-g3565": {
-   "pictures": [],
-   "words": [
-    "book",
-    "mitten",
-    "playground",
-    "student"
-   ]
-  },
-  "story-sequencing-g3565-2": {
-   "pictures": [],
-   "words": [
-    "boat",
-    "paper",
-    "student",
-    "table",
-    "tooth"
-   ]
-  },
   "story-sequencing-g3568": {
    "pictures": [],
    "words": [
@@ -19590,14 +19574,6 @@
     "nest",
     "ray",
     "sock"
-   ]
-  },
-  "story-sequencing-g3569": {
-   "pictures": [],
-   "words": [
-    "mitten",
-    "playground",
-    "tooth"
    ]
   },
   "story-sequencing-k379-2": {
@@ -19793,6 +19769,22 @@
     "pilot"
    ]
   },
+  "syllable-split-g3512-4": {
+   "pictures": [],
+   "words": [
+    "bacon",
+    "bison",
+    "dolphin",
+    "hotel",
+    "lilac",
+    "mouse",
+    "oval",
+    "piano",
+    "picnic",
+    "pilot",
+    "plays"
+   ]
+  },
   "syllable-split-g3513": {
    "pictures": [],
    "words": [
@@ -19907,17 +19899,6 @@
     "scared",
     "tired",
     "whale"
-   ],
-   "words": []
-  },
-  "synonyms-g1395-2": {
-   "pictures": [
-    "cake",
-    "happy",
-    "muscles",
-    "sad",
-    "scared",
-    "tired"
    ],
    "words": []
   },
@@ -20831,17 +20812,6 @@
     "pancakes",
     "play",
     "table"
-   ]
-  },
-  "verb-forms-g3535-2": {
-   "pictures": [],
-   "words": [
-    "bee",
-    "finger",
-    "judge",
-    "play",
-    "ribbon",
-    "tapes"
    ]
   },
   "verb-presens-och-preteritum-g3742-2": {
@@ -22070,10 +22040,6 @@
     "planet"
    ]
   },
-  "word-classes-g3531-2": {
-   "pictures": [],
-   "words": []
-  },
   "word-classes-k658": {
    "pictures": [],
    "words": [
@@ -22179,6 +22145,14 @@
     "cat",
     "mouse",
     "peaches"
+   ]
+  },
+  "word-parts-g3516-4": {
+   "pictures": [],
+   "words": [
+    "beach",
+    "blanket",
+    "bread"
    ]
   },
   "word-parts-g3517": {

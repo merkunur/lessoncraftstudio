@@ -1733,7 +1733,7 @@
      "slot": 3,
      "unit": "k-hearing-sounds-in-words",
      "unitSlug": "hearing-sounds-in-words-kindergarten-unit",
-     "lesson": 4,
+     "lesson": 6,
      "key": "K:beginning-sounds",
      "title": "Beginning sounds",
      "type": "K-221",
@@ -1745,7 +1745,7 @@
      "slot": 4,
      "unit": "k-hearing-sounds-in-words",
      "unitSlug": "hearing-sounds-in-words-kindergarten-unit",
-     "lesson": 5,
+     "lesson": 7,
      "key": "K:sound-position",
      "title": "Ending sounds and middle sounds",
      "type": "K-226",
@@ -2069,7 +2069,7 @@
      "slot": 1,
      "unit": "k-hearing-sounds-in-words",
      "unitSlug": "hearing-sounds-in-words-kindergarten-unit",
-     "lesson": 7,
+     "lesson": 9,
      "key": "K:cvc-build",
      "title": "Build the word",
      "type": "K-231",
@@ -2129,7 +2129,7 @@
      "slot": 7,
      "unit": "g2-long-vowels-and-vowel-teams",
      "unitSlug": "long-vowels-and-vowel-teams-grade-2-unit",
-     "lesson": 3,
+     "lesson": 4,
      "key": "2:vowel-teams-long-a-e-o",
      "title": "Vowel Teams for Long a, e, and o",
      "type": "G2-531",
@@ -2389,7 +2389,7 @@
      "cards": [
       [
        "f9b72e96f23b0c24",
-       "76e1cc4b61cd5dc5",
+       "45da208e3ce603c0",
        "d6da75385f8ba876"
       ],
       [
@@ -2419,7 +2419,7 @@
      "tasks": [
       [
        "f203f5404c7b56a0",
-       "9a534f0aa900a994",
+       "e4ba4fe88796e475",
        "cd81fe2072c93697"
       ],
       [
@@ -2452,7 +2452,7 @@
         "tk:f6cb5d5904588a26"
        ],
        [
-        "tk:b21cc4968df1bb00"
+        "tk:840147eced32ca4c"
        ],
        [
         "tk:03bef456b61410ca"
@@ -2664,7 +2664,7 @@
      "slot": 4,
      "unit": "g3-reading-long-words",
      "unitSlug": "reading-long-words-grade-3-unit",
-     "lesson": 4,
+     "lesson": 5,
      "key": "3:tricky-words-enough-though-ocean",
      "title": "Tricky words: enough, though, ocean",
      "type": "G3-518",
@@ -2673,7 +2673,7 @@
      "startAt": {
       "unit": "g2-bossy-r-and-longer-words",
       "unitSlug": "bossy-r-and-longer-words-grade-2-unit",
-      "lesson": 4,
+      "lesson": 6,
       "key": "2:tricky-words-could-would-should",
       "title": "Tricky words: could, would, should",
       "grade": "2"
@@ -2949,7 +2949,7 @@
      "slot": 1,
      "unit": "g1-sounds-spelling-syllables",
      "unitSlug": "sounds-spelling-and-syllables-grade-1-unit",
-     "lesson": 5,
+     "lesson": 6,
      "key": "1:spell-picture-words",
      "title": "Spell the picture word",
      "type": "G1-260",
@@ -2997,7 +2997,7 @@
      "slot": 5,
      "unit": "g3-reading-long-words",
      "unitSlug": "reading-long-words-grade-3-unit",
-     "lesson": 3,
+     "lesson": 4,
      "key": "3:suffixes-able-ment-ness-ful-less",
      "title": "Suffixes -able, -ment, -ness, -ful, -less",
      "type": "G3-516",
@@ -3177,7 +3177,7 @@
       [
        "96eed487b6318e5d",
        "2fcf81057950cad9",
-       "76bbd7fa65c4cfae"
+       "f991f4251e0b2812"
       ]
      ],
      "tasks": [
@@ -3199,7 +3199,7 @@
       [
        "b6c0286e63493576",
        "0ce16870814c99c2",
-       "3cf14f1fd18787a9"
+       "0a88f7ea6d5487c8"
       ]
      ],
      "more": [
@@ -3234,8 +3234,8 @@
         "tk:a88a8acd30cb60e8"
        ],
        [
-        "wa:16e412039b65440e",
-        "tk:2d8cf9626d1d25fe"
+        "wa:896ec8367a5d5e21",
+        "tk:901a3d977e8f9530"
        ]
       ]
      ],
@@ -3326,7 +3326,7 @@
      "slot": 1,
      "unit": "k-words-and-sentences",
      "unitSlug": "words-and-sentences-kindergarten-unit",
-     "lesson": 3,
+     "lesson": 4,
      "key": "K:capital-letter",
      "title": "A sentence starts with a capital letter",
      "type": "K-660",
@@ -3338,7 +3338,7 @@
      "slot": 2,
      "unit": "k-words-and-sentences",
      "unitSlug": "words-and-sentences-kindergarten-unit",
-     "lesson": 4,
+     "lesson": 5,
      "key": "K:period-or-question-mark",
      "title": "A period or a question mark?",
      "type": "K-656",

@@ -1265,7 +1265,7 @@
      "slot": 3,
      "unit": "k-hearing-sounds-in-words",
      "unitSlug": "hearing-sounds-in-words-kindergarten-unit",
-     "lesson": 5,
+     "lesson": 7,
      "key": "K:sound-position",
      "title": "Ending sounds and middle sounds",
      "type": "K-226",
@@ -1329,6 +1329,17 @@
     {
      "part": 9,
      "slot": 9,
+     "unit": "k-storybooks-tales-and-rhymes",
+     "unitSlug": "storybooks-tales-and-rhymes-kindergarten-unit",
+     "lesson": 1,
+     "key": "K:types-of-texts",
+     "title": "Storybook, Poem, or Fact Book?",
+     "type": "K-760",
+     "tasks": 1
+    },
+    {
+     "part": 10,
+     "slot": 10,
      "unit": "k-words-and-sentences",
      "unitSlug": "words-and-sentences-kindergarten-unit",
      "lesson": 1,
@@ -1338,8 +1349,8 @@
      "tasks": 2
     },
     {
-     "part": 10,
-     "slot": 10,
+     "part": 11,
+     "slot": 11,
      "unit": "k-reading-to-learn-fact-texts",
      "unitSlug": "reading-to-learn-fact-texts-kindergarten-unit",
      "lesson": 1,
@@ -1349,8 +1360,19 @@
      "tasks": 2
     },
     {
-     "part": 11,
-     "slot": 11,
+     "part": 12,
+     "slot": 12,
+     "unit": "k-fact-texts-authors-and-research",
+     "unitSlug": "fact-texts-authors-and-research-kindergarten-unit",
+     "lesson": 1,
+     "key": "K:new-word-in-a-fact-text",
+     "title": "A New Word in a Fact Text",
+     "type": "K-756",
+     "tasks": 1
+    },
+    {
+     "part": 13,
+     "slot": 13,
      "unit": "k-draw-and-write-opinions-facts-and-stories",
      "unitSlug": "draw-and-write-opinions-facts-and-stories-kindergarten-unit",
      "lesson": 1,
@@ -1362,7 +1384,7 @@
    ],
    "forms": {
     "A": {
-     "pages": 5,
+     "pages": 6,
      "cards": [
       [
        "0acdef54e452ccee",
@@ -1397,12 +1419,18 @@
        "64c0513f0ec233af"
       ],
       [
+       "04c3ffad65014094"
+      ],
+      [
        "f59336d206cb45dd",
        "36cb32d3dafc2ac4"
       ],
       [
        "aa567aff3eed44e1",
        "72462fe7bb5c7040"
+      ],
+      [
+       "fe1997bf038fb3b7"
       ],
       [
        "fe10be1dc14d8476",
@@ -1443,12 +1471,18 @@
        "77a6885591a8c00c"
       ],
       [
+       "ac31a842074ebb55"
+      ],
+      [
        "48762953b63c2fee",
        "71d0f357e7db6c4e"
       ],
       [
        "4811d48bc24cf9de",
        "d95c9a3112744b07"
+      ],
+      [
+       "cfbe382dc993b6df"
       ],
       [
        "dd18dd926f25c8b5",
@@ -1541,6 +1575,12 @@
       ],
       [
        [
+        "wa:c0b40f95359cef70",
+        "tk:d11944c2f96d30d4"
+       ]
+      ],
+      [
+       [
         "tk:6001b5eaeff7171e"
        ],
        [
@@ -1559,6 +1599,14 @@
         "tk:3e7af997d7f4cbf3",
         "pa:5db74fa6f3f1a442",
         "pf:eee8ac0c4ca83c08"
+       ]
+      ],
+      [
+       [
+        "wa:c5e84fb5168933c6",
+        "tk:38cafeee4c17add6",
+        "pa:9388bf7d4c7ac93d",
+        "pf:84166014cdf8c4c7"
        ]
       ],
       [
@@ -1612,11 +1660,17 @@
        1
       ],
       [
+       2
+      ],
+      [
        0,
        1
       ],
       [
        1,
+       2
+      ],
+      [
        2
       ],
       [
@@ -1658,12 +1712,18 @@
        "one"
       ],
       [
+       "one"
+      ],
+      [
        "choose 1",
        "choose 1"
       ],
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "one"
       ],
       [
        "choose 1",
@@ -1704,11 +1764,17 @@
        0
       ],
       [
+       0
+      ],
+      [
        0,
        0
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -1718,7 +1784,7 @@
      ]
     },
     "B": {
-     "pages": 5,
+     "pages": 6,
      "cards": [
       [
        "45f4faace28d76b1",
@@ -1753,12 +1819,18 @@
        "f3bfd4514c477d4a"
       ],
       [
+       "f8cfb9262db8a266"
+      ],
+      [
        "0720d9c0154816d3",
        "14429d9a8defc2ad"
       ],
       [
        "826a4f4239dcbe66",
        "1b58d1ff8921bf45"
+      ],
+      [
+       "b2f809d19bf208e2"
       ],
       [
        "ff8975c0c408aab4",
@@ -1799,12 +1871,18 @@
        "666912b9d86d017d"
       ],
       [
+       "1403a7f1be9f1db8"
+      ],
+      [
        "7e93ab7e1b2d6c32",
        "7c16ec32dbcce97a"
       ],
       [
        "24600df6a938522d",
        "26942420a96a500f"
+      ],
+      [
+       "2b066c049e1a1381"
       ],
       [
        "b27027c859c6e56d",
@@ -1895,6 +1973,12 @@
       ],
       [
        [
+        "wa:48af7b7b14094cd2",
+        "tk:01ac884c82b63045"
+       ]
+      ],
+      [
+       [
         "tk:752174a056d2755c"
        ],
        [
@@ -1913,6 +1997,14 @@
         "tk:d264f30319dd085b",
         "pa:96d394640eb3a3a4",
         "pf:6efbeb1cce133ee9"
+       ]
+      ],
+      [
+       [
+        "wa:deaa87707dae19ef",
+        "tk:2347318fc794e957",
+        "pa:be7051ad742f0301",
+        "pf:97de5c202e3dc3d6"
        ]
       ],
       [
@@ -1966,11 +2058,17 @@
        0
       ],
       [
+       1
+      ],
+      [
        0,
        1
       ],
       [
        0,
+       1
+      ],
+      [
        1
       ],
       [
@@ -2012,12 +2110,18 @@
        "one"
       ],
       [
+       "one"
+      ],
+      [
        "choose 1",
        "choose 1"
       ],
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "one"
       ],
       [
        "choose 1",
@@ -2058,11 +2162,17 @@
        0
       ],
       [
+       0
+      ],
+      [
        0,
        0
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -2096,17 +2206,6 @@
     {
      "part": 2,
      "slot": 2,
-     "unit": "k-letters-and-handwriting",
-     "unitSlug": "letters-and-handwriting-kindergarten-unit",
-     "lesson": 3,
-     "key": "K:letter-case",
-     "title": "Uppercase and lowercase letters",
-     "type": "K-222",
-     "tasks": 2
-    },
-    {
-     "part": 3,
-     "slot": 3,
      "unit": "k-how-books-and-print-work",
      "unitSlug": "how-books-and-print-work-kindergarten-unit",
      "lesson": 3,
@@ -2116,19 +2215,19 @@
      "tasks": 2
     },
     {
-     "part": 4,
-     "slot": 4,
+     "part": 3,
+     "slot": 3,
      "unit": "k-hearing-sounds-in-words",
      "unitSlug": "hearing-sounds-in-words-kindergarten-unit",
-     "lesson": 2,
+     "lesson": 3,
      "key": "K:count-syllables",
      "title": "Clap the syllables",
      "type": "K-233",
      "tasks": 3
     },
     {
-     "part": 5,
-     "slot": 5,
+     "part": 4,
+     "slot": 4,
      "unit": "k-first-words-to-read",
      "unitSlug": "first-words-to-read-kindergarten-unit",
      "lesson": 1,
@@ -2138,14 +2237,25 @@
      "tasks": 2
     },
     {
-     "part": 6,
-     "slot": 6,
+     "part": 5,
+     "slot": 5,
      "unit": "k-short-vowels-and-cvc-words",
      "unitSlug": "short-vowels-and-cvc-words-kindergarten-unit",
      "lesson": 4,
      "key": "K:words-one-letter-apart",
      "title": "Which word matches: cat or cot?",
      "type": "K-664",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "k-sorting-words-telling-stories",
+     "unitSlug": "sorting-opposites-and-story-order-kindergarten-unit",
+     "lesson": 1,
+     "key": "K:category-sort",
+     "title": "Sort into groups",
+     "type": "K-042",
      "tasks": 2
     }
    ],
@@ -2156,10 +2266,6 @@
       [
        "6aad4a236fb881f4",
        "860bc78ea2ccb942"
-      ],
-      [
-       "024810e063cf2063",
-       "6d355b785905fef5"
       ],
       [
        "d8e6cdae7f946183",
@@ -2177,16 +2283,16 @@
       [
        "ecc22c61028bc565",
        "8a376d404f827aeb"
+      ],
+      [
+       "23791c247b9846d5",
+       "b1435457f9e601d5"
       ]
      ],
      "tasks": [
       [
        "97937e35c3adcbf7",
        "61caa52c3334ac18"
-      ],
-      [
-       "9cddbea78d109256",
-       "023e1a959588b95a"
       ],
       [
        "d1c40795ebc05abb",
@@ -2204,6 +2310,10 @@
       [
        "9d08c7e83699def7",
        "8fa99b9d63e1b652"
+      ],
+      [
+       "303bb44998e35b09",
+       "9497afde6a08083d"
       ]
      ],
      "more": [
@@ -2213,14 +2323,6 @@
        ],
        [
         "tk:52997c2fd9c467b9"
-       ]
-      ],
-      [
-       [
-        "tk:ffb5cde8b2c52887"
-       ],
-       [
-        "tk:f3e13a5021632d5c"
        ]
       ],
       [
@@ -2267,16 +2369,24 @@
         "tk:6c4269ff84bf56ff",
         "pa:b2357905b21fe47b"
        ]
+      ],
+      [
+       [
+        "tk:4431c93a1029aa22",
+        "pa:34869dff2aa0097c",
+        "pf:dd13049de0c78117"
+       ],
+       [
+        "tk:0237f589c2b9dbe7",
+        "pa:6770e6f8337dcff7",
+        "pf:a8238266d15afe80"
+       ]
       ]
      ],
      "pos": [
       [
        2,
        0
-      ],
-      [
-       0,
-       1
       ],
       [
        3,
@@ -2294,6 +2404,10 @@
       [
        0,
        1
+      ],
+      [
+       0,
+       1
       ]
      ],
      "kinds": [
@@ -2306,13 +2420,13 @@
        "choose 1"
       ],
       [
-       "choose 1",
-       "choose 1"
-      ],
-      [
        "",
        "",
        ""
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ],
       [
        "choose 1",
@@ -2333,13 +2447,13 @@
        0
       ],
       [
-       0,
-       0
-      ],
-      [
        2,
        3,
        1
+      ],
+      [
+       0,
+       0
       ],
       [
        0,
@@ -2359,10 +2473,6 @@
        "c22b0210abcdb642"
       ],
       [
-       "eb230df6572235dc",
-       "cc14a5d77acccc83"
-      ],
-      [
        "15a83b398e27e248",
        "aca60b994e9b34f9"
       ],
@@ -2378,16 +2488,16 @@
       [
        "127c1c2e2bc260cd",
        "2c255bd5eacabfeb"
+      ],
+      [
+       "ab7a1b11de83593d",
+       "78101ea178507d61"
       ]
      ],
      "tasks": [
       [
        "aa9df66ebed1b983",
        "ff140ff277e2a064"
-      ],
-      [
-       "42eec0613e90ecea",
-       "3b0e6200a0edb57d"
       ],
       [
        "5e1105edfae9dfc2",
@@ -2405,6 +2515,10 @@
       [
        "38c0c000e742e666",
        "00c019331cf062cc"
+      ],
+      [
+       "598c85578b1474cd",
+       "9275374b15fa457c"
       ]
      ],
      "more": [
@@ -2414,14 +2528,6 @@
        ],
        [
         "tk:1f348c5cf724a02d"
-       ]
-      ],
-      [
-       [
-        "tk:fab628c8b51e9b88"
-       ],
-       [
-        "tk:ef81780a8c9741bf"
        ]
       ],
       [
@@ -2468,15 +2574,23 @@
         "tk:c76f08a51b26ff9f",
         "pa:fcac49957ba13017"
        ]
+      ],
+      [
+       [
+        "tk:01b67363e0c8e34c",
+        "pa:dc2fcac7fa71c307",
+        "pf:97b645e9e54ceaba"
+       ],
+       [
+        "tk:4d283f2cbb71dd54",
+        "pa:fd477fd7822b0ba5",
+        "pf:28745427eb3ca456"
+       ]
       ]
      ],
      "pos": [
       [
        1,
-       1
-      ],
-      [
-       0,
        1
       ],
       [
@@ -2495,6 +2609,10 @@
       [
        0,
        1
+      ],
+      [
+       1,
+       0
       ]
      ],
      "kinds": [
@@ -2507,13 +2625,13 @@
        "choose 1"
       ],
       [
-       "choose 1",
-       "choose 1"
-      ],
-      [
        "",
        "",
        ""
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ],
       [
        "choose 1",
@@ -2534,13 +2652,13 @@
        0
       ],
       [
-       0,
-       0
-      ],
-      [
        3,
        1,
        2
+      ],
+      [
+       0,
+       0
       ],
       [
        0,
@@ -2590,7 +2708,7 @@
      "slot": 3,
      "unit": "k-hearing-sounds-in-words",
      "unitSlug": "hearing-sounds-in-words-kindergarten-unit",
-     "lesson": 4,
+     "lesson": 6,
      "key": "K:beginning-sounds",
      "title": "Beginning sounds",
      "type": "K-221",
@@ -6380,7 +6498,7 @@
      "slot": 1,
      "unit": "g1-sounds-spelling-syllables",
      "unitSlug": "sounds-spelling-and-syllables-grade-1-unit",
-     "lesson": 4,
+     "lesson": 5,
      "key": "1:word-families-syllable-reading",
      "title": "Word families",
      "type": "G1-330",
@@ -7703,7 +7821,7 @@
      "slot": 3,
      "unit": "k-hearing-sounds-in-words",
      "unitSlug": "hearing-sounds-in-words-kindergarten-unit",
-     "lesson": 5,
+     "lesson": 7,
      "key": "K:sound-position",
      "title": "Ending sounds and middle sounds",
      "type": "K-226",
@@ -7747,7 +7865,7 @@
      "slot": 7,
      "unit": "k-reading-stories",
      "unitSlug": "reading-stories-kindergarten-unit",
-     "lesson": 3,
+     "lesson": 4,
      "key": "K:story-questions",
      "title": "Ask and Answer Questions About a Story",
      "type": "K-652",
@@ -12012,7 +12130,7 @@
      "slot": 1,
      "unit": "g2-long-vowels-and-vowel-teams",
      "unitSlug": "long-vowels-and-vowel-teams-grade-2-unit",
-     "lesson": 4,
+     "lesson": 5,
      "key": "2:vowel-sounds-oo-ou-ow-oi-oy",
      "title": "Vowel Sounds: oo, ou, ow, oi, and oy",
      "type": "G2-532",
@@ -12023,15 +12141,26 @@
      "slot": 2,
      "unit": "g2-sentences-and-grammar",
      "unitSlug": "sentences-and-grammar-grade-2-unit",
-     "lesson": 4,
+     "lesson": 1,
+     "key": "2:sentence-boundaries",
+     "title": "Capital letters and end marks",
+     "type": "G2-274",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "g2-verbs-pronouns-and-questions",
+     "unitSlug": "verbs-pronouns-and-questions-grade-2-unit",
+     "lesson": 1,
      "key": "2:verb-forms",
      "title": "Today and yesterday: verb forms",
      "type": "G2-317",
      "tasks": 2
     },
     {
-     "part": 3,
-     "slot": 3,
+     "part": 4,
+     "slot": 4,
      "unit": "g2-bossy-r-and-longer-words",
      "unitSlug": "bossy-r-and-longer-words-grade-2-unit",
      "lesson": 1,
@@ -12041,8 +12170,8 @@
      "tasks": 2
     },
     {
-     "part": 4,
-     "slot": 4,
+     "part": 5,
+     "slot": 5,
      "unit": "g2-spelling-and-word-building",
      "unitSlug": "spelling-word-building-and-word-choice-grade-2-unit",
      "lesson": 7,
@@ -12052,8 +12181,8 @@
      "tasks": 2
     },
     {
-     "part": 5,
-     "slot": 5,
+     "part": 6,
+     "slot": 6,
      "unit": "g2-stories-facts-and-writing",
      "unitSlug": "reading-stories-and-writing-grade-2-unit",
      "lesson": 1,
@@ -12063,8 +12192,19 @@
      "tasks": 1
     },
     {
-     "part": 6,
-     "slot": 6,
+     "part": 7,
+     "slot": 7,
+     "unit": "g2-cursive-fluency-and-dictionary",
+     "unitSlug": "cursive-fluent-reading-and-the-dictionary-grade-2-unit",
+     "lesson": 1,
+     "key": "2:cursive-writing",
+     "title": "Cursive letters and connections",
+     "type": "G2-377",
+     "tasks": 1
+    },
+    {
+     "part": 8,
+     "slot": 8,
      "unit": "g2-writing-stories",
      "unitSlug": "writing-stories-grade-2-unit",
      "lesson": 4,
@@ -12074,8 +12214,8 @@
      "tasks": 3
     },
     {
-     "part": 7,
-     "slot": 7,
+     "part": 9,
+     "slot": 9,
      "unit": "g2-reading-to-learn-informational-texts",
      "unitSlug": "reading-to-learn-informational-texts-grade-2-unit",
      "lesson": 2,
@@ -12085,8 +12225,8 @@
      "tasks": 1
     },
     {
-     "part": 8,
-     "slot": 8,
+     "part": 10,
+     "slot": 10,
      "unit": "g2-informational-texts-questions-words-reasons",
      "unitSlug": "informational-texts-questions-words-and-reasons-grade-2-unit",
      "lesson": 2,
@@ -12096,8 +12236,8 @@
      "tasks": 1
     },
     {
-     "part": 9,
-     "slot": 9,
+     "part": 11,
+     "slot": 11,
      "unit": "g2-writing-to-inform",
      "unitSlug": "writing-to-inform-grade-2-unit",
      "lesson": 3,
@@ -12107,8 +12247,8 @@
      "tasks": 3
     },
     {
-     "part": 10,
-     "slot": 10,
+     "part": 12,
+     "slot": 12,
      "unit": "g2-stories-beginnings-endings-and-versions",
      "unitSlug": "stories-beginnings-endings-and-versions-grade-2-unit",
      "lesson": 1,
@@ -12118,8 +12258,19 @@
      "tasks": 1
     },
     {
-     "part": 11,
-     "slot": 11,
+     "part": 13,
+     "slot": 13,
+     "unit": "g2-talking-listening-and-poems",
+     "unitSlug": "talking-listening-and-poems-grade-2-unit",
+     "lesson": 3,
+     "key": "2:rhyme-repeat-and-beat",
+     "title": "Rhyme, Repeat, and Beat: The Music of a Poem",
+     "type": "G2-768",
+     "tasks": 1
+    },
+    {
+     "part": 14,
+     "slot": 14,
      "unit": "g2-opinion-writing-and-letters",
      "unitSlug": "opinion-writing-and-letters-grade-2-unit",
      "lesson": 3,
@@ -12131,12 +12282,15 @@
    ],
    "forms": {
     "A": {
-     "pages": 6,
+     "pages": 7,
      "cards": [
       [
        "aeb81c2324d98b56",
        "dfc83cbe8bbf280a",
        "be81f023ea22542a"
+      ],
+      [
+       "2ffe8cc1faa27f8f"
       ],
       [
        "a7ea5a68fa44be5e",
@@ -12152,6 +12306,9 @@
       ],
       [
        "56ed395b17c77951"
+      ],
+      [
+       "5c8e1754cda15b10"
       ],
       [
        "f22a10ee26f66691",
@@ -12173,6 +12330,9 @@
        "a3a7f311be6bbab2"
       ],
       [
+       "c89a308ab5a9b55f"
+      ],
+      [
        "2049a2955e7a92f6",
        "253ff77002445f74"
       ]
@@ -12182,6 +12342,9 @@
        "e0bd15c99896f269",
        "4ce71305a73f1d9b",
        "4d2994e448837b3d"
+      ],
+      [
+       "397f74dc3bc9d1a7"
       ],
       [
        "05105364d61eba54",
@@ -12197,6 +12360,9 @@
       ],
       [
        "88e4310a0f6654fe"
+      ],
+      [
+       "1762d2ba3ffb04fd"
       ],
       [
        "53eaf02f3da6d9c3",
@@ -12218,6 +12384,9 @@
        "571b15e14cd25c78"
       ],
       [
+       "1760016d1dcfe213"
+      ],
+      [
        "db9c9c04dab02db2",
        "ee438189893d2c91"
       ]
@@ -12233,6 +12402,14 @@
        [
         "wa:6c18d36831199a25",
         "tk:f78fcb4aed833c89"
+       ]
+      ],
+      [
+       [
+        "wa:3ffcdcee20bdbb5c",
+        "tk:8677f28ab950eced",
+        "sa:6475f236bd32521b",
+        "pa:946a26ea645d9d41"
        ]
       ],
       [
@@ -12279,6 +12456,11 @@
        [
         "wa:8f9165d2478ecf17",
         "tk:f74f8c92e007354d"
+       ]
+      ],
+      [
+       [
+        "tk:6f451236354392c4"
        ]
       ],
       [
@@ -12336,6 +12518,12 @@
       ],
       [
        [
+        "wa:a3a211dfaa09f950",
+        "tk:d8f25a5b8f759966"
+       ]
+      ],
+      [
+       [
         "wa:52776af27fa1a2de",
         "tx:078079ad2144be8d",
         "tk:c987dc89d5ca184f"
@@ -12354,6 +12542,9 @@
        1
       ],
       [
+       null
+      ],
+      [
        null,
        null
       ],
@@ -12367,6 +12558,9 @@
       ],
       [
        0
+      ],
+      [
+       null
       ],
       [
        null,
@@ -12388,6 +12582,9 @@
        1
       ],
       [
+       1
+      ],
+      [
        0,
        2
       ]
@@ -12397,6 +12594,9 @@
        "write 1 ·first",
        "write 1 ·second",
        "choose 1 ·oo"
+      ],
+      [
+       "write 1"
       ],
       [
        "one",
@@ -12412,6 +12612,9 @@
       ],
       [
        "choose 2"
+      ],
+      [
+       "write 1"
       ],
       [
        "write 1 ·end",
@@ -12433,6 +12636,9 @@
        "choose 1"
       ],
       [
+       "choose 1"
+      ],
+      [
        "choose 1 ·close",
        "choose 1 ·greet"
       ]
@@ -12444,7 +12650,6 @@
        0
       ],
       [
-       0,
        0
       ],
       [
@@ -12456,10 +12661,6 @@
        0
       ],
       [
-       0
-      ],
-      [
-       0,
        0,
        0
       ],
@@ -12472,6 +12673,20 @@
       [
        0,
        0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -12484,12 +12699,15 @@
      ]
     },
     "B": {
-     "pages": 6,
+     "pages": 7,
      "cards": [
       [
        "0e99c2901d132b30",
        "3390b3c9d51569a3",
        "b77d35d54df91ae2"
+      ],
+      [
+       "0c0a5a4946a4bdc2"
       ],
       [
        "b0d0e385dcfdb517",
@@ -12505,6 +12723,9 @@
       ],
       [
        "d67a287932379d76"
+      ],
+      [
+       "d02bd91d82928bf4"
       ],
       [
        "fd4bb1a41cdc7488",
@@ -12526,6 +12747,9 @@
        "928cf82c27eb680b"
       ],
       [
+       "2ecd2db6b13d1321"
+      ],
+      [
        "51f487404797d35b",
        "329aad4ef63a148c"
       ]
@@ -12535,6 +12759,9 @@
        "edd96757455c7078",
        "a8b477b820748364",
        "4b981e02bff50dcc"
+      ],
+      [
+       "8a71935626a3ac10"
       ],
       [
        "f734e55dcee5a5e0",
@@ -12550,6 +12777,9 @@
       ],
       [
        "98a69b1203f0dd03"
+      ],
+      [
+       "8c8ee3468ab84c92"
       ],
       [
        "43ad6340d88b4e5e",
@@ -12571,6 +12801,9 @@
        "fcce32475020f60d"
       ],
       [
+       "32bcfe3cc05fb5b4"
+      ],
+      [
        "f6b16bed7594f9f9",
        "3bf28a2c4117b220"
       ]
@@ -12586,6 +12819,14 @@
        [
         "wa:7f696db3ce3ac823",
         "tk:ec468cb444d16400"
+       ]
+      ],
+      [
+       [
+        "wa:07c90aeaad02e5ee",
+        "tk:3c7bb8979ed162e7",
+        "sa:414e0618e96a4dec",
+        "pa:7c84d684141ee8ec"
        ]
       ],
       [
@@ -12632,6 +12873,11 @@
        [
         "wa:5bb592eda749718a",
         "tk:ac73f3b5bb06b6cf"
+       ]
+      ],
+      [
+       [
+        "tk:f1de922782bde959"
        ]
       ],
       [
@@ -12690,6 +12936,13 @@
       ],
       [
        [
+        "wa:3b5fd9692bb327b3",
+        "tk:d079b7f6ffccd15c",
+        "sa:cdece1eadc09a573"
+       ]
+      ],
+      [
+       [
         "wa:b1cd82d89a46793e",
         "tx:00924e5df036a194",
         "tk:77d00c8eeb8b1808"
@@ -12708,6 +12961,9 @@
        0
       ],
       [
+       null
+      ],
+      [
        null,
        null
       ],
@@ -12721,6 +12977,9 @@
       ],
       [
        1
+      ],
+      [
+       null
       ],
       [
        null,
@@ -12742,6 +13001,9 @@
        0
       ],
       [
+       0
+      ],
+      [
        1,
        1
       ]
@@ -12751,6 +13013,9 @@
        "write 1 ·first",
        "write 1 ·second",
        "choose 1 ·oo"
+      ],
+      [
+       "write 1"
       ],
       [
        "one",
@@ -12766,6 +13031,9 @@
       ],
       [
        "choose 2"
+      ],
+      [
+       "write 1"
       ],
       [
        "write 1 ·end",
@@ -12787,6 +13055,9 @@
        "choose 1"
       ],
       [
+       "choose 1"
+      ],
+      [
        "choose 1 ·close",
        "choose 1 ·greet"
       ]
@@ -12798,7 +13069,6 @@
        0
       ],
       [
-       0,
        0
       ],
       [
@@ -12810,10 +13080,6 @@
        0
       ],
       [
-       0
-      ],
-      [
-       0,
        0,
        0
       ],
@@ -12826,6 +13092,20 @@
       [
        0,
        0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -12853,7 +13133,7 @@
      "slot": 1,
      "unit": "g2-long-vowels-and-vowel-teams",
      "unitSlug": "long-vowels-and-vowel-teams-grade-2-unit",
-     "lesson": 3,
+     "lesson": 4,
      "key": "2:vowel-teams-long-a-e-o",
      "title": "Vowel Teams for Long a, e, and o",
      "type": "G2-531",
@@ -12862,20 +13142,20 @@
     {
      "part": 2,
      "slot": 2,
-     "unit": "g2-long-vowels-and-vowel-teams",
-     "unitSlug": "long-vowels-and-vowel-teams-grade-2-unit",
-     "lesson": 4,
-     "key": "2:vowel-sounds-oo-ou-ow-oi-oy",
-     "title": "Vowel Sounds: oo, ou, ow, oi, and oy",
-     "type": "G2-532",
-     "tasks": 3
+     "unit": "g2-sentences-and-grammar",
+     "unitSlug": "sentences-and-grammar-grade-2-unit",
+     "lesson": 1,
+     "key": "2:sentence-boundaries",
+     "title": "Capital letters and end marks",
+     "type": "G2-274",
+     "tasks": 1
     },
     {
      "part": 3,
      "slot": 3,
-     "unit": "g2-sentences-and-grammar",
-     "unitSlug": "sentences-and-grammar-grade-2-unit",
-     "lesson": 4,
+     "unit": "g2-verbs-pronouns-and-questions",
+     "unitSlug": "verbs-pronouns-and-questions-grade-2-unit",
+     "lesson": 1,
      "key": "2:verb-forms",
      "title": "Today and yesterday: verb forms",
      "type": "G2-317",
@@ -12909,24 +13189,22 @@
      "unit": "g2-stories-facts-and-writing",
      "unitSlug": "reading-stories-and-writing-grade-2-unit",
      "lesson": 2,
-     "key": "2:cloze-context",
-     "title": "Fill in the story's missing words",
-     "type": "G2-350",
+     "key": "2:before-during-after-reading",
+     "title": "Before, During, and After I Read",
+     "type": "G2-874",
      "tasks": 1
     }
    ],
    "forms": {
     "A": {
-     "pages": 4,
+     "pages": 3,
      "cards": [
       [
        "c9c23de4d2b74af2",
        "6bbfdfa4299a1c91"
       ],
       [
-       "7933da2dc6e59da9",
-       "339ff141655bb11d",
-       "5d4779333f7fcc66"
+       "a40bd7be3f32f132"
       ],
       [
        "247daffb3f153d29",
@@ -12941,7 +13219,7 @@
        "3bf4ac79ce46463d"
       ],
       [
-       "25f3d38c1a6362b6"
+       "3d1a9b9527ab3cdd"
       ]
      ],
      "tasks": [
@@ -12950,9 +13228,7 @@
        "62c16f37b73b293b"
       ],
       [
-       "b338c62b14e5d89e",
-       "bc0b4fa6ecd76fff",
-       "5158dab1862abe57"
+       "7f83cd7f8c8f7998"
       ],
       [
        "7515f2a42059c913",
@@ -12967,7 +13243,7 @@
        "acfdfa3a70309af0"
       ],
       [
-       "b20276f5ce1f9488"
+       "210eb8a34ed513d6"
       ]
      ],
      "more": [
@@ -12981,14 +13257,10 @@
       ],
       [
        [
-        "tk:6cbc9bcab76f78cc"
-       ],
-       [
-        "wa:2a6768e6970dc685",
-        "tk:acd896cc11ebbd1b"
-       ],
-       [
-        "tk:dcc14b7c47ea4afa"
+        "wa:6f05a44b155a1c57",
+        "tk:16a42de1fc0fe7b4",
+        "sa:8e0a2d5dcfa70e13",
+        "pa:69cd0cf7b21f8c2d"
        ]
       ],
       [
@@ -13033,10 +13305,8 @@
       ],
       [
        [
-        "wa:88c2e001bc866774",
-        "tk:21621307ecb8f88b",
-        "pa:ceb3176ebc80fe52",
-        "pf:c74847f1cc4dcbc7"
+        "wa:a8b2d0797add44c9",
+        "tk:2122588e8368c40c"
        ]
       ]
      ],
@@ -13046,8 +13316,6 @@
        null
       ],
       [
-       null,
-       0,
        null
       ],
       [
@@ -13063,7 +13331,7 @@
        2
       ],
       [
-       null
+       0
       ]
      ],
      "kinds": [
@@ -13072,9 +13340,7 @@
        "write 1 ·look"
       ],
       [
-       "write 1 ·first",
-       "choose 1 ·oo",
-       "write 1 ·second"
+       "write 1"
       ],
       [
        "one",
@@ -13089,7 +13355,7 @@
        "choose 1"
       ],
       [
-       "write 3"
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -13098,8 +13364,6 @@
        0
       ],
       [
-       0,
-       0,
        0
       ],
       [
@@ -13120,16 +13384,14 @@
      ]
     },
     "B": {
-     "pages": 4,
+     "pages": 3,
      "cards": [
       [
        "5cd9156ab4d337e7",
        "dbd13b1d46f632bc"
       ],
       [
-       "d44d521d18ed1378",
-       "a4395a0c6e7c831f",
-       "dca79d2a3aa90efe"
+       "04f3f501539ed6ac"
       ],
       [
        "0be908d50f631ba8",
@@ -13144,7 +13406,7 @@
        "e30ec697187999b7"
       ],
       [
-       "22879514b91b08a4"
+       "e078b44b05d809ac"
       ]
      ],
      "tasks": [
@@ -13153,9 +13415,7 @@
        "b9d8d96997003f11"
       ],
       [
-       "c4d6a5c159656110",
-       "2b7c7244700cb4a4",
-       "a53adc039e0a72f3"
+       "2411e384b341ced8"
       ],
       [
        "477030d913a3985e",
@@ -13170,7 +13430,7 @@
        "c30a1d3aab692051"
       ],
       [
-       "07f61aa7123a6bcb"
+       "ebcb2f7eda8889d4"
       ]
      ],
      "more": [
@@ -13184,14 +13444,10 @@
       ],
       [
        [
-        "tk:43a63073ec7b8562"
-       ],
-       [
-        "wa:35ce5dcb57d6a835",
-        "tk:7b21d1ad1bc21e16"
-       ],
-       [
-        "tk:6c7d161346811458"
+        "wa:f6d11ac65bd5e80b",
+        "tk:31247ab434ec6f11",
+        "sa:cdfba3590e82365b",
+        "pa:92068ab3fc237582"
        ]
       ],
       [
@@ -13236,10 +13492,8 @@
       ],
       [
        [
-        "wa:7060b13ac35fdff1",
-        "tk:93888b5aadc0d658",
-        "pa:9bb21489a2364827",
-        "pf:fe6186c94714b4ef"
+        "wa:5004863affa76c61",
+        "tk:3c3206289ddcd775"
        ]
       ]
      ],
@@ -13249,8 +13503,6 @@
        null
       ],
       [
-       null,
-       1,
        null
       ],
       [
@@ -13266,7 +13518,7 @@
        0
       ],
       [
-       null
+       2
       ]
      ],
      "kinds": [
@@ -13275,9 +13527,7 @@
        "write 1 ·look"
       ],
       [
-       "write 1 ·first",
-       "choose 1 ·oo",
-       "write 1 ·second"
+       "write 1"
       ],
       [
        "one",
@@ -13292,7 +13542,7 @@
        "choose 1"
       ],
       [
-       "write 3"
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -13301,8 +13551,6 @@
        0
       ],
       [
-       0,
-       0,
        0
       ],
       [
@@ -13371,7 +13619,7 @@
      "slot": 5,
      "unit": "g1-comparing-stories-listening-asking",
      "unitSlug": "comparing-stories-listening-and-asking-grade-1-unit",
-     "lesson": 2,
+     "lesson": 3,
      "key": "1:compare-two-characters",
      "title": "Two Characters, Two Adventures: Compare Them",
      "type": "G1-793",
@@ -17468,6 +17716,17 @@
     {
      "part": 3,
      "slot": 3,
+     "unit": "g3-dictionary-and-exact-words",
+     "unitSlug": "the-dictionary-and-exact-words-grade-3-unit",
+     "lesson": 4,
+     "key": "3:shades-of-certainty",
+     "title": "Knew, Believed, Suspected: How Sure Are You?",
+     "type": "G3-825",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "slot": 4,
      "unit": "g3-stories-evidence-lessons-characters",
      "unitSlug": "stories-evidence-lessons-and-characters-grade-3-unit",
      "lesson": 1,
@@ -17477,8 +17736,19 @@
      "tasks": 1
     },
     {
-     "part": 4,
-     "slot": 4,
+     "part": 5,
+     "slot": 5,
+     "unit": "g3-discussing-stories-and-reading-aloud",
+     "unitSlug": "discussing-stories-and-reading-aloud-grade-3-unit",
+     "lesson": 2,
+     "key": "3:connections-self-text-world",
+     "title": "Connections: Self, Text, and World",
+     "type": "G3-940",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "slot": 6,
      "unit": "g3-reading-to-learn-informational-texts",
      "unitSlug": "reading-to-learn-informational-texts-grade-3-unit",
      "lesson": 1,
@@ -17488,8 +17758,19 @@
      "tasks": 1
     },
     {
-     "part": 5,
-     "slot": 5,
+     "part": 7,
+     "slot": 7,
+     "unit": "g3-informational-texts-structure-and-listening",
+     "unitSlug": "informational-texts-structure-and-listening-grade-3-unit",
+     "lesson": 1,
+     "key": "3:domain-words-in-a-text",
+     "title": "Science and Social Studies Words in a Text",
+     "type": "G3-827",
+     "tasks": 1
+    },
+    {
+     "part": 8,
+     "slot": 8,
      "unit": "g3-opinion-writing",
      "unitSlug": "opinion-writing-grade-3-unit",
      "lesson": 2,
@@ -17499,8 +17780,8 @@
      "tasks": 3
     },
     {
-     "part": 6,
-     "slot": 6,
+     "part": 9,
+     "slot": 9,
      "unit": "g3-parts-of-speech",
      "unitSlug": "parts-of-speech-grade-3-unit",
      "lesson": 1,
@@ -17510,8 +17791,8 @@
      "tasks": 3
     },
     {
-     "part": 7,
-     "slot": 7,
+     "part": 10,
+     "slot": 10,
      "unit": "g3-informative-writing-and-research",
      "unitSlug": "informative-writing-and-research-grade-3-unit",
      "lesson": 1,
@@ -17521,8 +17802,8 @@
      "tasks": 2
     },
     {
-     "part": 8,
-     "slot": 8,
+     "part": 11,
+     "slot": 11,
      "unit": "g3-sentences-and-conventions",
      "unitSlug": "sentences-and-conventions-grade-3-unit",
      "lesson": 2,
@@ -17532,8 +17813,19 @@
      "tasks": 3
     },
     {
-     "part": 9,
-     "slot": 9,
+     "part": 12,
+     "slot": 12,
+     "unit": "g3-capitals-commas-and-proofreading",
+     "unitSlug": "capitals-commas-and-proofreading-grade-3-unit",
+     "lesson": 1,
+     "key": "3:capitals-in-titles",
+     "title": "Capitals in titles",
+     "type": "G3-528",
+     "tasks": 2
+    },
+    {
+     "part": 13,
+     "slot": 13,
      "unit": "g3-narrative-writing",
      "unitSlug": "narrative-writing-grade-3-unit",
      "lesson": 4,
@@ -17543,11 +17835,11 @@
      "tasks": 3
     },
     {
-     "part": 10,
-     "slot": 10,
+     "part": 14,
+     "slot": 14,
      "unit": "g3-point-of-view-and-comparing-texts",
      "unitSlug": "point-of-view-and-comparing-texts-grade-3-unit",
-     "lesson": 3,
+     "lesson": 4,
      "key": "3:literal-nonliteral",
      "title": "Literal and nonliteral language",
      "type": "G3-576",
@@ -17556,7 +17848,7 @@
    ],
    "forms": {
     "A": {
-     "pages": 6,
+     "pages": 7,
      "cards": [
       [
        "1a29296ca8e3253c",
@@ -17568,10 +17860,19 @@
        "b9bec94a97e736a6"
       ],
       [
+       "a00780913148a4ef"
+      ],
+      [
        "b3dcdf77dc48bb54"
       ],
       [
+       "480510f25b061d2f"
+      ],
+      [
        "12ae627e0e07a081"
+      ],
+      [
+       "170e97585adba4af"
       ],
       [
        "ad539783adc13951",
@@ -17591,6 +17892,10 @@
        "ba04d04d08ce22b1",
        "0621896aaaf52171",
        "3f3bb8b2b7f4675a"
+      ],
+      [
+       "9eb1ed75a57526fd",
+       "e3c138f40c338a92"
       ],
       [
        "39a8d91456d47909",
@@ -17613,10 +17918,19 @@
        "c2371a7ec80019f7"
       ],
       [
+       "608f689488382415"
+      ],
+      [
        "51ae5c37bb7af99d"
       ],
       [
+       "fdea569f59d44663"
+      ],
+      [
        "dda6f157bc2538c2"
+      ],
+      [
+       "449680cf97b5188f"
       ],
       [
        "639618cdbb751dea",
@@ -17636,6 +17950,10 @@
        "5455a102bbdba8d2",
        "f66f36dde6702aa3",
        "019f17cdd5cee1b6"
+      ],
+      [
+       "e4579fcc9d9186b8",
+       "3c2fd35b69fbf6e1"
       ],
       [
        "10fdef980d4cff1e",
@@ -17671,6 +17989,12 @@
       ],
       [
        [
+        "wa:bb9d65642edd1e4f",
+        "tk:5eeeb3ff95bb89c5"
+       ]
+      ],
+      [
+       [
         "wa:3de88b491d41c61b",
         "tx:ccea4f03de7d3e79",
         "tk:d3f9ffa988e95a69"
@@ -17678,9 +18002,22 @@
       ],
       [
        [
+        "wa:652e8b09ca299994",
+        "tk:19843e4d55c5db6c"
+       ]
+      ],
+      [
+       [
         "wa:2af0321df2fae850",
         "tx:e3a64a434a791dd4",
         "tk:a19af261c69ecd40"
+       ]
+      ],
+      [
+       [
+        "wa:da8ccab9906f412d",
+        "tk:96cf489506462d74",
+        "sa:cb6886194b5851f6"
        ]
       ],
       [
@@ -17745,6 +18082,18 @@
       ],
       [
        [
+        "wa:12ef947b4b0fd9ff",
+        "tk:0a16d7168831f070",
+        "sa:cd00144ea1dfb900"
+       ],
+       [
+        "wa:32e479ad570913fe",
+        "tk:57dfbae250fa13c7",
+        "sa:e6ed820f6c328b5c"
+       ]
+      ],
+      [
+       [
         "wa:ca2996e04e658883",
         "tx:bfc4d883743f682c",
         "tk:e1ce9227183863a2"
@@ -17784,10 +18133,19 @@
        null
       ],
       [
-       null
+       1
       ],
       [
        null
+      ],
+      [
+       1
+      ],
+      [
+       null
+      ],
+      [
+       0
       ],
       [
        2,
@@ -17807,6 +18165,10 @@
        0,
        2,
        1
+      ],
+      [
+       null,
+       null
       ],
       [
        0,
@@ -17829,10 +18191,19 @@
        "write 1"
       ],
       [
-       "write 2"
+       "choose 1"
       ],
       [
        "write 2"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "write 2"
+      ],
+      [
+       "choose 1"
       ],
       [
        "choose 1 ·result",
@@ -17852,6 +18223,10 @@
        "choose 1 ·list",
        "choose 1 ·complex",
        "choose 1 ·compound"
+      ],
+      [
+       "write 1",
+       "write 1"
       ],
       [
        "choose 1 ·say-look",
@@ -17880,8 +18255,12 @@
        0
       ],
       [
-       0,
-       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
        0
       ],
       [
@@ -17891,10 +18270,19 @@
       ],
       [
        0,
+       0,
        0
       ],
       [
        0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
        0,
        0
       ],
@@ -17910,7 +18298,7 @@
      ]
     },
     "B": {
-     "pages": 6,
+     "pages": 7,
      "cards": [
       [
        "1e599c938206359b",
@@ -17922,10 +18310,19 @@
        "da1c8c896da0906c"
       ],
       [
+       "de2c4d664ce5b670"
+      ],
+      [
        "ea4f0c84860d23ed"
       ],
       [
+       "12f6967580f4d387"
+      ],
+      [
        "f0d8173729604f99"
+      ],
+      [
+       "b85874e31d1806a4"
       ],
       [
        "0d3fce9a7241c892",
@@ -17945,6 +18342,10 @@
        "15a1fbdfa91d8a15",
        "1ba7aa8446a8864c",
        "180d5a598189ea6a"
+      ],
+      [
+       "db00a4ba883db169",
+       "9d7add4cf734e16a"
       ],
       [
        "3500f867e6bcd346",
@@ -17967,10 +18368,19 @@
        "f5172fcbd68be647"
       ],
       [
+       "0fae4e2e7b217d09"
+      ],
+      [
        "2b45745bfab67341"
       ],
       [
+       "a292ff5e3c932396"
+      ],
+      [
        "ef406828dff93492"
+      ],
+      [
+       "8b62bc0be95cd860"
       ],
       [
        "13aac7e75209b26b",
@@ -17990,6 +18400,10 @@
        "b581806d1e719ff7",
        "513cd92fd9acabf0",
        "4d695db7db96e915"
+      ],
+      [
+       "1aad8b0d3a9f9e8f",
+       "dfe0e9897a5cd977"
       ],
       [
        "ae6b00f077ea3a87",
@@ -18025,6 +18439,12 @@
       ],
       [
        [
+        "wa:fae5b3aac4f0a48a",
+        "tk:5586ef095064f014"
+       ]
+      ],
+      [
+       [
         "wa:a97286f6da5e71d6",
         "tx:b5b76468ed1f402f",
         "tk:4deb4d722aa9e8f2"
@@ -18032,9 +18452,22 @@
       ],
       [
        [
+        "wa:5e2c875ac71d44b1",
+        "tk:8c83af316bc98ffc"
+       ]
+      ],
+      [
+       [
         "wa:5431308bc427dc4e",
         "tx:8c8fd6ca118b147a",
         "tk:9909466a093140d7"
+       ]
+      ],
+      [
+       [
+        "wa:812ce6ba308a229b",
+        "tk:1e5acc275793ba13",
+        "sa:aabdb469dc9ad163"
        ]
       ],
       [
@@ -18100,6 +18533,18 @@
       ],
       [
        [
+        "wa:7d3c64a43a1d4c95",
+        "tk:05fddf3cb20814b7",
+        "sa:a8bba65c05afd23d"
+       ],
+       [
+        "wa:1687c230a69f3317",
+        "tk:c5816cabbe9fae9e",
+        "sa:e1961301c3fad1af"
+       ]
+      ],
+      [
+       [
         "wa:5eaec7536883b7dd",
         "tx:c6931b72c36c7ae9",
         "tk:c91de9a591d36bde"
@@ -18139,10 +18584,19 @@
        null
       ],
       [
-       null
+       2
       ],
       [
        null
+      ],
+      [
+       2
+      ],
+      [
+       null
+      ],
+      [
+       2
       ],
       [
        1,
@@ -18162,6 +18616,10 @@
        0,
        2,
        1
+      ],
+      [
+       null,
+       null
       ],
       [
        0,
@@ -18184,10 +18642,19 @@
        "write 1"
       ],
       [
-       "write 2"
+       "choose 1"
       ],
       [
        "write 2"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "write 2"
+      ],
+      [
+       "choose 1"
       ],
       [
        "choose 1 ·result",
@@ -18207,6 +18674,10 @@
        "choose 1 ·list",
        "choose 1 ·complex",
        "choose 1 ·compound"
+      ],
+      [
+       "write 1",
+       "write 1"
       ],
       [
        "choose 1 ·say-look",
@@ -18235,8 +18706,12 @@
        0
       ],
       [
-       0,
-       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
        0
       ],
       [
@@ -18246,10 +18721,19 @@
       ],
       [
        0,
+       0,
        0
       ],
       [
        0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
        0,
        0
       ],
@@ -18289,17 +18773,6 @@
     {
      "part": 2,
      "slot": 2,
-     "unit": "g3-reading-long-words",
-     "unitSlug": "reading-long-words-grade-3-unit",
-     "lesson": 3,
-     "key": "3:suffixes-able-ment-ness-ful-less",
-     "title": "Suffixes -able, -ment, -ness, -ful, -less",
-     "type": "G3-516",
-     "tasks": 3
-    },
-    {
-     "part": 3,
-     "slot": 3,
      "unit": "g3-words-and-their-meanings",
      "unitSlug": "words-and-their-meanings-grade-3-unit",
      "lesson": 1,
@@ -18309,25 +18782,36 @@
      "tasks": 1
     },
     {
+     "part": 3,
+     "slot": 3,
+     "unit": "g3-dictionary-and-exact-words",
+     "unitSlug": "the-dictionary-and-exact-words-grade-3-unit",
+     "lesson": 4,
+     "key": "3:shades-of-certainty",
+     "title": "Knew, Believed, Suspected: How Sure Are You?",
+     "type": "G3-825",
+     "tasks": 1
+    },
+    {
      "part": 4,
      "slot": 4,
-     "unit": "g3-words-and-their-meanings",
-     "unitSlug": "words-and-their-meanings-grade-3-unit",
-     "lesson": 3,
-     "key": "3:root-words-in-context",
-     "title": "Choose the right form of the word",
-     "type": "G3-399",
+     "unit": "g3-stories-evidence-lessons-characters",
+     "unitSlug": "stories-evidence-lessons-and-characters-grade-3-unit",
+     "lesson": 2,
+     "key": "3:purpose-predict-check",
+     "title": "Set a Purpose, Predict, and Check",
+     "type": "G3-938",
      "tasks": 1
     },
     {
      "part": 5,
      "slot": 5,
-     "unit": "g3-stories-evidence-lessons-characters",
-     "unitSlug": "stories-evidence-lessons-and-characters-grade-3-unit",
+     "unit": "g3-discussing-stories-and-reading-aloud",
+     "unitSlug": "discussing-stories-and-reading-aloud-grade-3-unit",
      "lesson": 2,
-     "key": "3:central-message",
-     "title": "Retell a Story and Find Its Central Message",
-     "type": "G3-504",
+     "key": "3:connections-self-text-world",
+     "title": "Connections: Self, Text, and World",
+     "type": "G3-940",
      "tasks": 1
     },
     {
@@ -18339,6 +18823,17 @@
      "key": "3:main-idea-key-details",
      "title": "Main Idea and Key Details",
      "type": "G3-497",
+     "tasks": 1
+    },
+    {
+     "part": 7,
+     "slot": 7,
+     "unit": "g3-informational-texts-structure-and-listening",
+     "unitSlug": "informational-texts-structure-and-listening-grade-3-unit",
+     "lesson": 1,
+     "key": "3:domain-words-in-a-text",
+     "title": "Science and Social Studies Words in a Text",
+     "type": "G3-827",
      "tasks": 1
     }
    ],
@@ -18352,21 +18847,22 @@
        "3cd9085b6a782d86"
       ],
       [
-       "08c5a35b5af95fa2",
-       "6adc67fc8aca648e",
-       "3cb4d6132142877d"
-      ],
-      [
        "5347c1cb6df31fc8"
       ],
       [
-       "621ac03d97763cb3"
+       "09a47e32ceba5bb7"
       ],
       [
-       "0ddcdc9c55e57a6c"
+       "1034af4999e77e66"
+      ],
+      [
+       "0096fe7a96f3e6cc"
       ],
       [
        "db97d3e7d8a9a566"
+      ],
+      [
+       "5d27441bb906b54f"
       ]
      ],
      "tasks": [
@@ -18376,21 +18872,22 @@
        "d605c0b468b81695"
       ],
       [
-       "82e705542a40c2b6",
-       "6d1c3d0232eb8329",
-       "f9c02dee27b14952"
-      ],
-      [
        "88ea355aa11a458d"
       ],
       [
-       "9bce21b6b5baa0eb"
+       "7cad59a2ef5f589b"
       ],
       [
-       "ac371433231d73bd"
+       "d7934c098a850685"
+      ],
+      [
+       "df5a514d0999bd47"
       ],
       [
        "35fdb6f2d5fa8896"
+      ],
+      [
+       "ef373cfbd5cf10c2"
       ]
      ],
      "more": [
@@ -18407,35 +18904,28 @@
       ],
       [
        [
-        "tk:4045e276b14071cc"
-       ],
-       [
-        "wa:882245de937e87f3",
-        "tk:c959a6bad94d1858"
-       ],
-       [
-        "wa:9d6b3fffcfe0ed1f",
-        "tk:9e221a0a02b968a0"
-       ]
-      ],
-      [
-       [
         "wa:f2709d6626f7ce38",
         "tk:7feaaa9482288db6"
        ]
       ],
       [
        [
-        "wa:8d302797559ed161",
-        "tk:be8df78712651c4b"
+        "wa:0de521f542f12e48",
+        "tk:1b496bd25e29fdbe"
        ]
       ],
       [
        [
-        "wa:09c2f18a321cc845",
-        "tx:2a9e3cb1ccd264ce",
-        "tk:7e47e6530d9210b0",
-        "sa:a50b7a6fec3fa883"
+        "wa:a898ad84c0f295a0",
+        "tk:e22fa1692dc13abc",
+        "sa:c9e6872fcb30a900"
+       ]
+      ],
+      [
+       [
+        "wa:dc0a7a25a3b3b471",
+        "tk:2968f0a770617937",
+        "sa:6f107833bd99a882"
        ]
       ],
       [
@@ -18444,6 +18934,13 @@
         "tx:f3e903b0732f5de4",
         "tk:efe34c6263b6bcdb",
         "sa:89ef5c9898b236d8"
+       ]
+      ],
+      [
+       [
+        "wa:0ffd65d19dd255cf",
+        "tk:1eed52b885522755",
+        "sa:46c427d9e198ee9e"
        ]
       ]
      ],
@@ -18454,21 +18951,22 @@
        null
       ],
       [
-       null,
-       null,
        null
       ],
       [
-       null
+       0
       ],
       [
-       null
+       0
       ],
       [
        1
       ],
       [
        1
+      ],
+      [
+       2
       ]
      ],
      "kinds": [
@@ -18478,15 +18976,16 @@
        "write 2 ·l"
       ],
       [
-       "write 4 ·match",
-       "write 1 ·build",
-       "write 1 ·able"
-      ],
-      [
        "write 3"
       ],
       [
-       "write 1"
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
       ],
       [
        "choose 1"
@@ -18502,8 +19001,9 @@
        0
       ],
       [
-       0,
-       0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -18529,21 +19029,22 @@
        "356b94e5cea3b943"
       ],
       [
-       "f7b793d0dea93536",
-       "eec44e31707fdaaa",
-       "f991f4251e0b2812"
-      ],
-      [
        "78a786a7a2e674c6"
       ],
       [
-       "4679cb0006186149"
+       "7edbe7e01dada780"
       ],
       [
-       "3038a9ff7772ca5e"
+       "2e089c84f4a79734"
+      ],
+      [
+       "474f5fe7a7ac8fe1"
       ],
       [
        "47afd019cf428abd"
+      ],
+      [
+       "5b9f8d139e3311eb"
       ]
      ],
      "tasks": [
@@ -18553,21 +19054,22 @@
        "032613642c9177a8"
       ],
       [
-       "3b60fdddc3b7a736",
-       "7e7b4f7cb8061499",
-       "0a88f7ea6d5487c8"
-      ],
-      [
        "3d82329179fded82"
       ],
       [
-       "21ee203e005561da"
+       "ea09bad26da7fc44"
       ],
       [
-       "9feb8db69f2af7c0"
+       "ea5bd714c82aec55"
+      ],
+      [
+       "23ecfdeefec81e60"
       ],
       [
        "0b00205536838a6b"
+      ],
+      [
+       "d8a5e17b6f3b1d08"
       ]
      ],
      "more": [
@@ -18584,35 +19086,27 @@
       ],
       [
        [
-        "tk:0e0cabae5e6c682f"
-       ],
-       [
-        "wa:0866eda5c8817772",
-        "tk:fc6b6e469b4cab0d"
-       ],
-       [
-        "wa:896ec8367a5d5e21",
-        "tk:901a3d977e8f9530"
-       ]
-      ],
-      [
-       [
         "wa:1d7b539ef7a0d42f",
         "tk:d13ef64a4d179d7d"
        ]
       ],
       [
        [
-        "wa:208b21b63e0cfd26",
-        "tk:29087275dbbbe68d"
+        "wa:33b2564d339d323d",
+        "tk:43107c5e8265b5c6"
        ]
       ],
       [
        [
-        "wa:8064e9ff84359072",
-        "tx:e769729cb6c24665",
-        "tk:60a0dca9569f084e",
-        "sa:c1812ca1589e87cd"
+        "wa:1aba0789ba21a4a4",
+        "tk:49cb63700db8c4ea",
+        "sa:83158914f4c7d3af"
+       ]
+      ],
+      [
+       [
+        "wa:6eccafc787832172",
+        "tk:cd47f99d2c25d208"
        ]
       ],
       [
@@ -18621,6 +19115,12 @@
         "tx:881373854e8b5e13",
         "tk:13fe347a1ba48f26",
         "sa:e37e02bd0ea54c10"
+       ]
+      ],
+      [
+       [
+        "wa:2af58678fac4494b",
+        "tk:42f080ee4a1a37c6"
        ]
       ]
      ],
@@ -18631,21 +19131,22 @@
        null
       ],
       [
-       null,
-       null,
        null
       ],
       [
-       null
+       1
       ],
       [
-       null
+       2
       ],
       [
        0
       ],
       [
        2
+      ],
+      [
+       1
       ]
      ],
      "kinds": [
@@ -18655,15 +19156,16 @@
        "write 2 ·l"
       ],
       [
-       "write 4 ·match",
-       "write 1 ·build",
-       "write 1 ·able"
-      ],
-      [
        "write 3"
       ],
       [
-       "write 1"
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
       ],
       [
        "choose 1"
@@ -18679,8 +19181,9 @@
        0
       ],
       [
-       0,
-       0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -18713,7 +19216,7 @@
      "slot": 1,
      "unit": "g2-long-vowels-and-vowel-teams",
      "unitSlug": "long-vowels-and-vowel-teams-grade-2-unit",
-     "lesson": 4,
+     "lesson": 5,
      "key": "2:vowel-sounds-oo-ou-ow-oi-oy",
      "title": "Vowel Sounds: oo, ou, ow, oi, and oy",
      "type": "G2-532",
@@ -18724,15 +19227,26 @@
      "slot": 2,
      "unit": "g2-sentences-and-grammar",
      "unitSlug": "sentences-and-grammar-grade-2-unit",
-     "lesson": 4,
+     "lesson": 1,
+     "key": "2:sentence-boundaries",
+     "title": "Capital letters and end marks",
+     "type": "G2-274",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "g2-verbs-pronouns-and-questions",
+     "unitSlug": "verbs-pronouns-and-questions-grade-2-unit",
+     "lesson": 1,
      "key": "2:verb-forms",
      "title": "Today and yesterday: verb forms",
      "type": "G2-317",
      "tasks": 1
     },
     {
-     "part": 3,
-     "slot": 3,
+     "part": 4,
+     "slot": 4,
      "unit": "g2-bossy-r-and-longer-words",
      "unitSlug": "bossy-r-and-longer-words-grade-2-unit",
      "lesson": 1,
@@ -18742,8 +19256,8 @@
      "tasks": 2
     },
     {
-     "part": 4,
-     "slot": 4,
+     "part": 5,
+     "slot": 5,
      "unit": "g2-spelling-and-word-building",
      "unitSlug": "spelling-word-building-and-word-choice-grade-2-unit",
      "lesson": 7,
@@ -18753,19 +19267,30 @@
      "tasks": 2
     },
     {
-     "part": 5,
-     "slot": 5,
+     "part": 6,
+     "slot": 6,
      "unit": "g2-stories-facts-and-writing",
      "unitSlug": "reading-stories-and-writing-grade-2-unit",
      "lesson": 2,
-     "key": "2:cloze-context",
-     "title": "Fill in the story's missing words",
-     "type": "G2-350",
+     "key": "2:before-during-after-reading",
+     "title": "Before, During, and After I Read",
+     "type": "G2-874",
      "tasks": 1
     },
     {
-     "part": 6,
-     "slot": 6,
+     "part": 7,
+     "slot": 7,
+     "unit": "g2-cursive-fluency-and-dictionary",
+     "unitSlug": "cursive-fluent-reading-and-the-dictionary-grade-2-unit",
+     "lesson": 1,
+     "key": "2:cursive-writing",
+     "title": "Cursive letters and connections",
+     "type": "G2-377",
+     "tasks": 1
+    },
+    {
+     "part": 8,
+     "slot": 8,
      "unit": "g2-writing-stories",
      "unitSlug": "writing-stories-grade-2-unit",
      "lesson": 4,
@@ -18773,28 +19298,6 @@
      "title": "Revise and edit a story with a checklist",
      "type": "G2-574",
      "tasks": 3
-    },
-    {
-     "part": 7,
-     "slot": 7,
-     "unit": "g2-reading-to-learn-informational-texts",
-     "unitSlug": "reading-to-learn-informational-texts-grade-2-unit",
-     "lesson": 4,
-     "key": "2:diagram-and-text",
-     "title": "What the Diagram Shows",
-     "type": "G2-521",
-     "tasks": 1
-    },
-    {
-     "part": 8,
-     "slot": 8,
-     "unit": "g2-informational-texts-questions-words-reasons",
-     "unitSlug": "informational-texts-questions-words-and-reasons-grade-2-unit",
-     "lesson": 2,
-     "key": "2:bold-words-in-a-text",
-     "title": "Bold Words: Use the Sentences, Then Check the Glossary",
-     "type": "G2-765",
-     "tasks": 1
     }
    ],
    "forms": {
@@ -18802,9 +19305,12 @@
      "pages": 4,
      "cards": [
       [
+       "5d4779333f7fcc66",
        "6fde05aeaaf4570f",
-       "02143e6a4b1ca6c6",
-       "08fb01e063d436ea"
+       "02143e6a4b1ca6c6"
+      ],
+      [
+       "8982eea228201c03"
       ],
       [
        "0bf743db81dc2d7b"
@@ -18818,25 +19324,25 @@
        "2928ed5a4e937dd9"
       ],
       [
-       "750f608fc67c8d33"
+       "9a703e8024576947"
+      ],
+      [
+       "ef0b3f7bf0d1bf2a"
       ],
       [
        "81efb5d682482b09",
        "2f8cb88472ec5b3b",
        "3a238b8a7863268c"
-      ],
-      [
-       "f643296591d09a56"
-      ],
-      [
-       "b102f06bd4762656"
       ]
      ],
      "tasks": [
       [
+       "5158dab1862abe57",
        "72e9760507c21d0a",
-       "72993de1a598c748",
-       "86012c3b9b114e9e"
+       "72993de1a598c748"
+      ],
+      [
+       "7f94553d80dfdd6f"
       ],
       [
        "828e11d16c0e9f4f"
@@ -18850,31 +19356,36 @@
        "37603e4fd52202fa"
       ],
       [
-       "6f4160bab21f0a40"
+       "dd78e1fac5a0acc4"
+      ],
+      [
+       "f8d5e98ee06fc154"
       ],
       [
        "38d7b8423f805f4b",
        "32ea2297e135a76b",
        "e26b25856911f595"
-      ],
-      [
-       "2900c1d1ad11d923"
-      ],
-      [
-       "b1b2e3ec9794be30"
       ]
      ],
      "more": [
       [
+       [
+        "tk:dcc14b7c47ea4afa"
+       ],
        [
         "tk:d5f47b93b9e14a40"
        ],
        [
         "wa:45898ffd5fe5d1a1",
         "tk:aee4f62fd2f013f3"
-       ],
+       ]
+      ],
+      [
        [
-        "tk:b1e686d7aff19b35"
+        "wa:72e7e4f0870104b7",
+        "tk:83b9a4af633e57d5",
+        "sa:cd850345afdd051d",
+        "pa:5ed42845052d5d0e"
        ]
       ],
       [
@@ -18911,10 +19422,14 @@
       ],
       [
        [
-        "wa:24aa193b911275d5",
-        "tk:503f2c49d78c7b01",
-        "pa:f7f5b66639426e87",
-        "pf:a946d32f63e92a37"
+        "wa:c92122a39ea47622",
+        "tk:0e82f751cbd4631a",
+        "sa:4e8103b27c860f56"
+       ]
+      ],
+      [
+       [
+        "tk:e48852d6cf62fca9"
        ]
       ],
       [
@@ -18930,26 +19445,15 @@
         "tx:a9a33e2f9e690593",
         "tk:9163341c68035d11"
        ]
-      ],
-      [
-       [
-        "wa:03253898650a1b53",
-        "tx:b9ee1edec7c68e64",
-        "tk:ba9a60078c6225ee",
-        "sa:ac1e51d8c65c62bd"
-       ]
-      ],
-      [
-       [
-        "wa:3f66d87ae33b95c0",
-        "tk:bdba974e815ebd81"
-       ]
       ]
      ],
      "pos": [
       [
        null,
-       0,
+       null,
+       0
+      ],
+      [
        null
       ],
       [
@@ -18964,25 +19468,25 @@
        3
       ],
       [
+       1
+      ],
+      [
        null
       ],
       [
        null,
        null,
        null
-      ],
-      [
-       null
-      ],
-      [
-       0
       ]
      ],
      "kinds": [
       [
+       "write 1 ·second",
        "write 1 ·first",
-       "choose 1 ·oo",
-       "write 1 ·second"
+       "choose 1 ·oo"
+      ],
+      [
+       "write 1"
       ],
       [
        "one"
@@ -18996,18 +19500,15 @@
        "choose 1"
       ],
       [
-       "write 3"
-      ],
-      [
-       "write 1 ·end",
-       "write 1 ·start",
-       "write 1 ·name"
+       "choose 1"
       ],
       [
        "write 1"
       ],
       [
-       "choose 1"
+       "write 1 ·end",
+       "write 1 ·start",
+       "write 1 ·name"
       ]
      ],
      "sizes": [
@@ -19020,7 +19521,6 @@
        0
       ],
       [
-       0,
        0
       ],
       [
@@ -19028,10 +19528,6 @@
        0
       ],
       [
-       0
-      ],
-      [
-       0,
        0,
        0
       ],
@@ -19039,6 +19535,11 @@
        0
       ],
       [
+       0
+      ],
+      [
+       0,
+       0,
        0
       ]
      ]
@@ -19047,9 +19548,12 @@
      "pages": 4,
      "cards": [
       [
+       "08fb01e063d436ea",
        "5eda005790e09231",
-       "2167f0ea77aae111",
-       "f4a1b00ee3c167f7"
+       "2167f0ea77aae111"
+      ],
+      [
+       "3217f5af30bf0d08"
       ],
       [
        "ac189ff9a088f08e"
@@ -19063,25 +19567,25 @@
        "b442fc34a3e5febb"
       ],
       [
-       "cc3b926eeddb91db"
+       "d37fc5980dc04a1a"
+      ],
+      [
+       "5d4bc36a6bde0f80"
       ],
       [
        "f9c711e763d19169",
        "9ca44d9b092dd495",
        "8c23af2f252d9285"
-      ],
-      [
-       "a356605f04486936"
-      ],
-      [
-       "ca26551fa0caec9a"
       ]
      ],
      "tasks": [
       [
+       "86012c3b9b114e9e",
        "a367acf3e9432a1c",
-       "4f10f27eece44bcd",
-       "6a0365ffa965ddbe"
+       "4f10f27eece44bcd"
+      ],
+      [
+       "efcd7c275634eb0a"
       ],
       [
        "89f7039b1c84b2af"
@@ -19095,31 +19599,36 @@
        "2bca1ba199152e57"
       ],
       [
-       "329e925837458e74"
+       "cb9ea0c5f04e6ed2"
+      ],
+      [
+       "d1fe1a85021577b4"
       ],
       [
        "ed730e9746992cbf",
        "1b698f194fa260c0",
        "733ac0f56602cf02"
-      ],
-      [
-       "1610d1914035662c"
-      ],
-      [
-       "4dbf005a0fbab0de"
       ]
      ],
      "more": [
       [
+       [
+        "tk:b1e686d7aff19b35"
+       ],
        [
         "tk:a79040b98657ee9f"
        ],
        [
         "wa:deb22c68d68119dc",
         "tk:f39c9db2f350064a"
-       ],
+       ]
+      ],
+      [
        [
-        "tk:0746748c142b71bc"
+        "wa:47c6a92da97709e3",
+        "tk:1547d7202e5c1d06",
+        "sa:37be17fd73a5d92d",
+        "pa:5345a9c76f444194"
        ]
       ],
       [
@@ -19156,10 +19665,13 @@
       ],
       [
        [
-        "wa:dc4c022000b9353e",
-        "tk:b1cead47c218d477",
-        "pa:01ed17859c226995",
-        "pf:a5ab21c7b84eb367"
+        "wa:18c9afc693920d4a",
+        "tk:bf6adca1256665fa"
+       ]
+      ],
+      [
+       [
+        "tk:f2c5fef1a4c6c1ab"
        ]
       ],
       [
@@ -19175,25 +19687,15 @@
         "tx:f18cebe17b1bae86",
         "tk:233227618b8af9af"
        ]
-      ],
-      [
-       [
-        "wa:31ac47e7479521bb",
-        "tx:08c572db9c714e82",
-        "tk:60c2259a3bb66f4a"
-       ]
-      ],
-      [
-       [
-        "wa:93c87b4e9c4dcdce",
-        "tk:dab56db3afc547b1"
-       ]
       ]
      ],
      "pos": [
       [
        null,
-       1,
+       null,
+       1
+      ],
+      [
        null
       ],
       [
@@ -19208,25 +19710,25 @@
        0
       ],
       [
+       0
+      ],
+      [
        null
       ],
       [
        null,
        null,
        null
-      ],
-      [
-       null
-      ],
-      [
-       1
       ]
      ],
      "kinds": [
       [
+       "write 1 ·second",
        "write 1 ·first",
-       "choose 1 ·oo",
-       "write 1 ·second"
+       "choose 1 ·oo"
+      ],
+      [
+       "write 1"
       ],
       [
        "one"
@@ -19240,18 +19742,15 @@
        "choose 1"
       ],
       [
-       "write 3"
-      ],
-      [
-       "write 1 ·end",
-       "write 1 ·start",
-       "write 1 ·name"
+       "choose 1"
       ],
       [
        "write 1"
       ],
       [
-       "choose 1"
+       "write 1 ·end",
+       "write 1 ·start",
+       "write 1 ·name"
       ]
      ],
      "sizes": [
@@ -19264,7 +19763,6 @@
        0
       ],
       [
-       0,
        0
       ],
       [
@@ -19272,10 +19770,6 @@
        0
       ],
       [
-       0
-      ],
-      [
-       0,
        0,
        0
       ],
@@ -19283,6 +19777,11 @@
        0
       ],
       [
+       0
+      ],
+      [
+       0,
+       0,
        0
       ]
      ]

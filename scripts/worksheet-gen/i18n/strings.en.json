@@ -9565,5 +9565,281 @@
   "K-829": {
     "title": "Look Closely at Rocks",
     "instruction": "Listen to each question. Circle one of two rocks."
+  },
+  "G1-880": {
+    "title": "Listen, Do, and Give Directions",
+    "instruction": "Listen to your teacher. Do the three steps on each row, in order."
+  },
+  "G1-881": {
+    "title": "Fairy Tale, Fable, Folktale, or Nursery Rhyme?",
+    "instruction": "Read the box. Circle what kind each beginning is."
+  },
+  "G1-882": {
+    "title": "Add, Change or Take Away a Sound",
+    "instruction": "Listen to your teacher. Change a sound and circle the picture. Then add or take away a sound and circle the new word."
+  },
+  "G1-883": {
+    "title": "Finger Spaces: Print It Neatly",
+    "instruction": "Read the box. Check the sentence with finger spaces. Then copy one sentence."
+  },
+  "G1-884": {
+    "title": "Before I Read: Why, and What Will Happen?",
+    "instruction": "Draw your guess. Read the story. Circle two answers."
+  },
+  "G1-885": {
+    "title": "Make a Picture in Your Mind",
+    "instruction": "Read and make a picture in your mind. Circle two answers. Then draw it."
+  },
+  "G1-886": {
+    "title": "My Connections and Comments",
+    "instruction": "Read the story. Check the connection. Then draw your connection."
+  },
+  "G1-887": {
+    "title": "Clues and Smart Guesses",
+    "instruction": "Read the box. Then read the story and circle three answers."
+  },
+  "G1-888": {
+    "title": "Read a Play: Characters and Setting",
+    "instruction": "Read the play. Check three answers about its characters and setting."
+  },
+  "G1-889": {
+    "title": "Time Order or Describing?",
+    "instruction": "Read the box. Read the text. Circle two answers."
+  },
+  "G1-890": {
+    "title": "Links, Captions, and Videos: Digital Texts",
+    "instruction": "Read the box. Circle three answers about digital texts."
+  },
+  "G1-891": {
+    "title": "Fix the Spelling and Publish",
+    "instruction": "Fix three sentences. Then circle who would enjoy your work."
+  },
+  "G1-892": {
+    "title": "My Research Plan: Wonder, Look, Find, Share",
+    "instruction": "Check the good research questions. Then start your plan."
+  },
+  "G1-893": {
+    "title": "Meet, Tell, and Share Feelings",
+    "instruction": "Check what a good speaker would say. Then talk with a partner."
+  },
+  "G1-894": {
+    "title": "Yesterday, Today, Tomorrow: Time Words",
+    "instruction": "Read the box. Circle the time word that fits."
+  },
+  "G2-865": {
+    "title": "Listen, Restate, and Give Directions",
+    "instruction": "Listen to your teacher. Say the three steps back to a partner. Then do them on each row."
+  },
+  "G2-866": {
+    "title": "How Poems Look: Lines, Stanzas, and Shapes",
+    "instruction": "Read the box and the poem. Circle three answers about how the poem looks."
+  },
+  "G2-867": {
+    "title": "Why the Setting Matters",
+    "instruction": "Read the box and the story. Check three answers."
+  },
+  "G2-868": {
+    "title": "Asking or Telling?",
+    "instruction": "Read the box. Circle asking or telling for each sentence."
+  },
+  "G2-869": {
+    "title": "When and Where: Adverbs and Prepositional Phrases",
+    "instruction": "Read the box. Circle when or where for each word."
+  },
+  "G2-870": {
+    "title": "Join It with And or Or",
+    "instruction": "Read the box. Check the sentence that joins the two sentences best."
+  },
+  "G2-871": {
+    "title": "Add, Take Away, or Change a Sound",
+    "instruction": "Say each word. Add or take away a sound. Circle the new word."
+  },
+  "G2-872": {
+    "title": "Silent Letters: kn, gn, wr, mb",
+    "instruction": "Read the box. Read each word and circle the silent letter."
+  },
+  "G2-873": {
+    "title": "Spell It Syllable by Syllable",
+    "instruction": "Read the box. Circle where each word splits into syllables."
+  },
+  "G2-874": {
+    "title": "Before, During, and After I Read",
+    "instruction": "Write why you will read and your prediction. Read the text. Check two answers."
+  },
+  "G2-875": {
+    "title": "A Movie in My Mind",
+    "instruction": "Read and make a picture in your mind. Check three answers. Then draw it."
+  },
+  "G2-876": {
+    "title": "Self, Text, and World Connections",
+    "instruction": "Read. Check two answers. Then write a comment about the text."
+  },
+  "G2-877": {
+    "title": "Print, Web Page, or Infographic?",
+    "instruction": "Read the box. Check four answers about print and digital texts."
+  },
+  "G2-878": {
+    "title": "How Text Structure Helps the Author",
+    "instruction": "Read the box and the text. Check three answers."
+  },
+  "G2-879": {
+    "title": "Publish and Share My Writing",
+    "instruction": "Check the best audience four times. Then check off your final copy."
+  },
+  "G2-880": {
+    "title": "Research Questions and My Sources",
+    "instruction": "Check the best research questions. Then read the book cover and check two answers."
+  },
+  "G3-930": {
+    "title": "Follow the Walk on the Town Map",
+    "instruction": "Listen to three walks. Say each one back, follow it on the map, and circle where you are."
+  },
+  "G3-931": {
+    "title": "Compound Words, Contractions, and Abbreviations",
+    "instruction": "Read the box. Circle the two words in each contraction. Then circle what each abbreviation stands for."
+  },
+  "G3-932": {
+    "title": "Syllable Types: Split It and Spell It",
+    "instruction": "Read the box. Circle where each word splits into syllables."
+  },
+  "G3-933": {
+    "title": "Homophones: Their, There, They’re, and More",
+    "instruction": "Read the box. Circle the homophone that fits each sentence."
+  },
+  "G3-934": {
+    "title": "Prepositional Phrases: Where, When, and How",
+    "instruction": "Read the box. Check the prepositional phrase in each sentence."
+  },
+  "G3-935": {
+    "title": "Proofread, Name the Rule, and Publish",
+    "instruction": "Circle and fix three misspelled words. Then check the rule for two of them."
+  },
+  "G3-936": {
+    "title": "Capital Letters: Titles, Holidays, and Places",
+    "instruction": "Read the box. Check the sentence with the right capital letters."
+  },
+  "G3-937": {
+    "title": "ABC Order to the Third Letter",
+    "instruction": "Read the box. Circle the word that comes first in ABC order."
+  },
+  "G3-938": {
+    "title": "Set a Purpose, Predict, and Check",
+    "instruction": "Write your purpose and prediction. Read the text. Check two answers."
+  },
+  "G3-939": {
+    "title": "Mental Images: Sketch What You Read",
+    "instruction": "Read and make a picture in your mind. Circle three answers. Then sketch it."
+  },
+  "G3-940": {
+    "title": "Connections: Self, Text, and World",
+    "instruction": "Read. Check three answers. Then write your own connection."
+  },
+  "G3-941": {
+    "title": "Major and Minor Characters",
+    "instruction": "Read the box and the story. Check three answers."
+  },
+  "G3-942": {
+    "title": "How the Setting Shapes the Plot",
+    "instruction": "Read the box and the story. Check three answers."
+  },
+  "G3-943": {
+    "title": "Fable, Fairy Tale, Folktale, Legend, or Myth?",
+    "instruction": "Read the box. Check what kind of tale each beginning is."
+  },
+  "G3-944": {
+    "title": "Comic, Web Page, or Audiobook?",
+    "instruction": "Read the box. Check four answers about comics, web pages, and audiobooks."
+  },
+  "G3-945": {
+    "title": "Text Structure and the Author’s Purpose",
+    "instruction": "Read the box and the text. Check three answers."
+  },
+  "G3-946": {
+    "title": "Audience, Purpose, and Message",
+    "instruction": "Read the box and the text. Check three answers."
+  },
+  "G3-947": {
+    "title": "Voice and Hyperbole",
+    "instruction": "Read the box. Check two hyperboles. Then check what two others really mean."
+  },
+  "G3-948": {
+    "title": "Paraphrase and Works Cited",
+    "instruction": "Read the box. Check the note that is a paraphrase each time."
+  },
+  "K-830": {
+    "title": "Listen and Do: Follow the Steps in Order",
+    "instruction": "Listen to your teacher. Do the two steps on each row."
+  },
+  "K-831": {
+    "title": "Why Read It? Why Write It? Book Covers",
+    "instruction": "Listen to each title. Circle why we read the book."
+  },
+  "K-832": {
+    "title": "This Story Reminds Me Of …",
+    "instruction": "Listen to the story. Check the connection. Then draw one of your own."
+  },
+  "K-833": {
+    "title": "Fairy Tale, Fable, or Nursery Rhyme?",
+    "instruction": "Listen to the box. Circle what kind each beginning is."
+  },
+  "K-834": {
+    "title": "Clap the Beat and Find the Rhymes",
+    "instruction": "Clap the beat with your teacher. Circle two rhyming words and two rhyming pictures."
+  },
+  "K-835": {
+    "title": "How Many Words? Listen, Clap, and Count",
+    "instruction": "Listen. Color one box for each word. Circle how many words."
+  },
+  "K-836": {
+    "title": "Syllable Play: Put Together, Take Away, Swap",
+    "instruction": "Listen to the parts. Put them together. Circle the picture."
+  },
+  "K-837": {
+    "title": "Read, Cover, Write, Check: My First Words",
+    "instruction": "Read each word. Cover it. Write it. Check it."
+  },
+  "K-838": {
+    "title": "Find It in the Picture Dictionary",
+    "instruction": "Find each picture in the dictionary. Circle the letter of its page."
+  },
+  "K-839": {
+    "title": "Guess, Listen, and Find the Clues",
+    "instruction": "Draw your guess. Listen to the story. Circle two answers."
+  },
+  "K-840": {
+    "title": "When I Do Not Understand: My Fix-Up Tools",
+    "instruction": "Listen to the box. Circle the fixer that helps."
+  },
+  "K-841": {
+    "title": "A Puppet Play: Who Are the Characters?",
+    "instruction": "Listen to the play. Circle the right character for two questions."
+  },
+  "K-842": {
+    "title": "Posters That Want You to Do Something",
+    "instruction": "Listen to the poster. Circle what it wants you to do."
+  },
+  "K-843": {
+    "title": "Steps or a Story? Why the Author Uses Numbers",
+    "instruction": "Listen to the how-to. Circle two answers. Then circle how-to or story two times."
+  },
+  "K-844": {
+    "title": "Our Class Research: Wonder, Look, Find, Share",
+    "instruction": "Check the questions. Then start our research plan."
+  },
+  "K-845": {
+    "title": "Books, Screens, and Sounds: What Each Text Uses",
+    "instruction": "Listen to the box. Check what each text uses."
+  },
+  "K-846": {
+    "title": "Fix the Spelling: Short Words and Heart Words",
+    "instruction": "Circle the word that is spelled wrong. Write it right."
+  },
+  "K-847": {
+    "title": "I, Me, My, He, Him, His: Choose the Pronoun",
+    "instruction": "Listen to the box. Circle the word that fits."
+  },
+  "K-848": {
+    "title": "Hello, My Name Is: Greet, Ask, and Tell",
+    "instruction": "Check what you can say. Then talk with a partner."
   }
 }

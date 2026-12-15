@@ -656,13 +656,19 @@
        "n": 2,
        "title": "Read left to right, top to bottom",
        "type": "K-667"
+      },
+      {
+       "lesson": "K:books-screens-sounds",
+       "n": 5,
+       "title": "Books, Screens, and Sounds: What Each Text Uses",
+       "type": "K-845"
       }
      ]
     },
     {
      "unit": "k-hearing-sounds-in-words",
      "lesson": "K:sound-position",
-     "n": 5,
+     "n": 7,
      "title": "Ending sounds and middle sounds",
      "type": "K-226",
      "rank": null,
@@ -670,19 +676,19 @@
      "alts": [
       {
        "lesson": "K:segment-phonemes",
-       "n": 6,
+       "n": 8,
        "title": "Say it slowly: one sound, one box",
        "type": "K-329"
       },
       {
        "lesson": "K:cvc-build",
-       "n": 7,
+       "n": 9,
        "title": "Build the word",
        "type": "K-231"
       },
       {
        "lesson": "K:beginning-sounds",
-       "n": 4,
+       "n": 6,
        "title": "Beginning sounds",
        "type": "K-221"
       }
@@ -771,25 +777,37 @@
      "alts": [
       {
        "lesson": "K:story-questions",
-       "n": 3,
+       "n": 4,
        "title": "Ask and Answer Questions About a Story",
        "type": "K-652"
       },
       {
        "lesson": "K:compare-two-stories",
-       "n": 5,
+       "n": 8,
        "title": "Two stories, two adventures",
        "type": "K-685"
       },
       {
        "lesson": "K:retell-beginning-middle-end",
-       "n": 2,
+       "n": 3,
        "title": "Retell the Story: Beginning, Middle, End",
        "type": "K-651"
       },
       {
+       "lesson": "K:predict-and-find-clues",
+       "n": 5,
+       "title": "Guess, Listen, and Find the Clues",
+       "type": "K-839"
+      },
+      {
+       "lesson": "K:fix-up-tools",
+       "n": 6,
+       "title": "When I Do Not Understand: My Fix-Up Tools",
+       "type": "K-840"
+      },
+      {
        "lesson": "K:pictures-and-words",
-       "n": 4,
+       "n": 7,
        "title": "The Pictures and the Words",
        "type": "K-653"
       }
@@ -805,21 +823,61 @@
      "alts": [
       {
        "lesson": "K:new-word-in-a-story",
-       "n": 3,
+       "n": 5,
        "title": "A New Word in a Story",
        "type": "K-755"
       },
       {
        "lesson": "K:author-illustrator-story",
-       "n": 4,
+       "n": 6,
        "title": "Who Wrote It? Who Drew It? A Storybook Cover",
        "type": "K-757"
       },
       {
-       "lesson": "K:types-of-texts",
-       "n": 5,
-       "title": "Storybook, Poem, or Fact Book?",
-       "type": "K-760"
+       "lesson": "K:greet-ask-and-tell",
+       "n": 3,
+       "title": "Hello, My Name Is: Greet, Ask, and Tell",
+       "type": "K-848"
+      },
+      {
+       "lesson": "K:follow-steps-in-order",
+       "n": 4,
+       "title": "Listen and Do: Follow the Steps in Order",
+       "type": "K-830"
+      },
+      {
+       "lesson": "K:why-read-why-write",
+       "n": 7,
+       "title": "Why Read It? Why Write It? Book Covers",
+       "type": "K-831"
+      }
+     ]
+    },
+    {
+     "unit": "k-storybooks-tales-and-rhymes",
+     "lesson": "K:types-of-texts",
+     "n": 1,
+     "title": "Storybook, Poem, or Fact Book?",
+     "type": "K-760",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:fairy-tale-fable-rhyme",
+       "n": 2,
+       "title": "Fairy Tale, Fable, or Nursery Rhyme?",
+       "type": "K-833"
+      },
+      {
+       "lesson": "K:rhyme-and-beat-in-poems",
+       "n": 3,
+       "title": "Clap the Beat and Find the Rhymes",
+       "type": "K-834"
+      },
+      {
+       "lesson": "K:story-reminds-me-of",
+       "n": 4,
+       "title": "This Story Reminds Me Of ...",
+       "type": "K-832"
       }
      ]
     },
@@ -832,38 +890,44 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "K:place-words",
+       "lesson": "K:pronouns-i-me-my",
        "n": 2,
+       "title": "I, Me, My, He, Him, His: Choose the Pronoun",
+       "type": "K-847"
+      },
+      {
+       "lesson": "K:place-words",
+       "n": 3,
        "title": "In, on top of, under, next to",
        "type": "K-548"
       },
       {
        "lesson": "K:capital-letter",
-       "n": 3,
+       "n": 4,
        "title": "A sentence starts with a capital letter",
        "type": "K-660"
       },
       {
        "lesson": "K:period-or-question-mark",
-       "n": 4,
+       "n": 5,
        "title": "A period or a question mark?",
        "type": "K-656"
       },
       {
        "lesson": "K:word-parts-s-un-less",
-       "n": 6,
+       "n": 7,
        "title": "Word Parts: -s, un-, and -less",
        "type": "K-753"
       },
       {
        "lesson": "K:ask-for-help",
-       "n": 7,
+       "n": 8,
        "title": "Who Can Help? What Can I Ask?",
        "type": "K-763"
       },
       {
        "lesson": "K:make-the-sentence-longer",
-       "n": 5,
+       "n": 6,
        "title": "Say more: make the sentence longer",
        "type": "K-657"
       }
@@ -891,33 +955,55 @@
       },
       {
        "lesson": "K:two-texts-one-topic",
-       "n": 5,
+       "n": 6,
        "title": "Two Texts, One Topic",
        "type": "K-649"
-      },
-      {
-       "lesson": "K:new-word-in-a-fact-text",
-       "n": 6,
-       "title": "A New Word in a Fact Text",
-       "type": "K-756"
-      },
-      {
-       "lesson": "K:author-illustrator-fact-book",
-       "n": 7,
-       "title": "Who Wrote It? Who Drew It? A Fact Book Cover",
-       "type": "K-758"
-      },
-      {
-       "lesson": "K:authors-reasons",
-       "n": 8,
-       "title": "The Author's Reasons: Why Does the Author Say So?",
-       "type": "K-759"
       },
       {
        "lesson": "K:pictures-and-text",
        "n": 3,
        "title": "Pictures That Teach",
        "type": "K-647"
+      },
+      {
+       "lesson": "K:numbered-steps-how-to",
+       "n": 5,
+       "title": "Steps or a Story? Why the Author Uses Numbers",
+       "type": "K-843"
+      }
+     ]
+    },
+    {
+     "unit": "k-fact-texts-authors-and-research",
+     "lesson": "K:new-word-in-a-fact-text",
+     "n": 1,
+     "title": "A New Word in a Fact Text",
+     "type": "K-756",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:author-illustrator-fact-book",
+       "n": 2,
+       "title": "Who Wrote It? Who Drew It? A Fact Book Cover",
+       "type": "K-758"
+      },
+      {
+       "lesson": "K:authors-reasons",
+       "n": 3,
+       "title": "The Author's Reasons: Why Does the Author Say So?",
+       "type": "K-759"
+      },
+      {
+       "lesson": "K:posters-persuade",
+       "n": 4,
+       "title": "Posters That Want You to Do Something",
+       "type": "K-842"
+      },
+      {
+       "lesson": "K:class-research-plan",
+       "n": 6,
+       "title": "Our Class Research: Wonder, Look, Find, Share",
+       "type": "K-844"
       }
      ]
     },
@@ -934,6 +1020,12 @@
        "n": 4,
        "title": "Author's chair: a friend asks, I add",
        "type": "K-679"
+      },
+      {
+       "lesson": "K:fix-the-spelling",
+       "n": 5,
+       "title": "Fix the Spelling: Short Words and Heart Words",
+       "type": "K-846"
       },
       {
        "lesson": "K:fact-draw-label-write",
@@ -968,33 +1060,11 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "K:letter-formation",
-       "n": 4,
-       "title": "Write the letters",
-       "type": "K-238"
+       "lesson": "K:letter-case",
+       "n": 3,
+       "title": "Uppercase and lowercase letters",
+       "type": "K-222"
       },
-      {
-       "lesson": "K:alphabet-order",
-       "n": 5,
-       "title": "The alphabet in order",
-       "type": "K-223"
-      },
-      {
-       "lesson": "K:word-sentence-tracing",
-       "n": 6,
-       "title": "Trace and write words",
-       "type": "K-289"
-      }
-     ]
-    },
-    {
-     "unit": "k-letters-and-handwriting",
-     "lesson": "K:letter-case",
-     "n": 3,
-     "title": "Uppercase and lowercase letters",
-     "type": "K-222",
-     "rank": 2,
-     "alts": [
       {
        "lesson": "K:letter-formation",
        "n": 4,
@@ -1040,40 +1110,58 @@
        "n": 2,
        "title": "Read left to right, top to bottom",
        "type": "K-667"
+      },
+      {
+       "lesson": "K:books-screens-sounds",
+       "n": 5,
+       "title": "Books, Screens, and Sounds: What Each Text Uses",
+       "type": "K-845"
       }
      ]
     },
     {
      "unit": "k-hearing-sounds-in-words",
      "lesson": "K:count-syllables",
-     "n": 2,
+     "n": 3,
      "title": "Clap the syllables",
      "type": "K-233",
      "rank": 1,
      "alts": [
       {
        "lesson": "K:beginning-sounds",
-       "n": 4,
+       "n": 6,
        "title": "Beginning sounds",
        "type": "K-221"
       },
       {
        "lesson": "K:sound-position",
-       "n": 5,
+       "n": 7,
        "title": "Ending sounds and middle sounds",
        "type": "K-226"
       },
       {
        "lesson": "K:cvc-build",
-       "n": 7,
+       "n": 9,
        "title": "Build the word",
        "type": "K-231"
       },
       {
+       "lesson": "K:syllable-blend-take-away-swap",
+       "n": 4,
+       "title": "Syllable Play: Put Together, Take Away, Swap",
+       "type": "K-836"
+      },
+      {
        "lesson": "K:segment-phonemes",
-       "n": 6,
+       "n": 8,
        "title": "Say it slowly: one sound, one box",
        "type": "K-329"
+      },
+      {
+       "lesson": "K:how-many-words",
+       "n": 2,
+       "title": "How Many Words? Listen, Clap, and Count",
+       "type": "K-835"
       }
      ]
     },
@@ -1092,14 +1180,26 @@
        "type": "K-389"
       },
       {
+       "lesson": "K:spell-first-words",
+       "n": 3,
+       "title": "Read, Cover, Write, Check: My First Words",
+       "type": "K-837"
+      },
+      {
+       "lesson": "K:picture-dictionary",
+       "n": 4,
+       "title": "Find It in the Picture Dictionary",
+       "type": "K-838"
+      },
+      {
        "lesson": "K:articles",
-       "n": 5,
+       "n": 7,
        "title": "A or an?",
        "type": "K-288"
       },
       {
        "lesson": "K:singular-plural",
-       "n": 4,
+       "n": 6,
        "title": "One and many",
        "type": "K-302"
       }
@@ -1132,11 +1232,39 @@
        "type": "K-378"
       }
      ]
+    },
+    {
+     "unit": "k-sorting-words-telling-stories",
+     "lesson": "K:category-sort",
+     "n": 1,
+     "title": "Sort into groups",
+     "type": "K-042",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:real-life-word-connections",
+       "n": 7,
+       "title": "Soft and Noisy Things at School",
+       "type": "K-754"
+      },
+      {
+       "lesson": "K:opposites",
+       "n": 3,
+       "title": "Opposites",
+       "type": "K-351"
+      },
+      {
+       "lesson": "K:story-sequencing",
+       "n": 5,
+       "title": "First, next, last",
+       "type": "K-379"
+      }
+     ]
     }
    ],
    "taughtBy": {
-    "half": 86.5,
-    "of": 173,
+    "half": 108.5,
+    "of": 217,
     "units": [
      {
       "unit": "k-letters-and-handwriting",
@@ -1144,19 +1272,23 @@
      },
      {
       "unit": "k-how-books-and-print-work",
-      "lastDay": 28
+      "lastDay": 30
      },
      {
       "unit": "k-hearing-sounds-in-words",
-      "lastDay": 45
+      "lastDay": 51
      },
      {
       "unit": "k-first-words-to-read",
-      "lastDay": 58
+      "lastDay": 68
      },
      {
       "unit": "k-short-vowels-and-cvc-words",
-      "lastDay": 75
+      "lastDay": 85
+     },
+     {
+      "unit": "k-sorting-words-telling-stories",
+      "lastDay": 104
      }
     ]
    }
@@ -1190,7 +1322,7 @@
     {
      "unit": "k-hearing-sounds-in-words",
      "lesson": "K:beginning-sounds",
-     "n": 4,
+     "n": 6,
      "title": "Beginning sounds",
      "type": "K-221",
      "rank": null,
@@ -2955,7 +3087,7 @@
     {
      "unit": "g1-sounds-spelling-syllables",
      "lesson": "1:word-families-syllable-reading",
-     "n": 4,
+     "n": 5,
      "title": "Word families",
      "type": "G1-330",
      "rank": 1,
@@ -2967,10 +3099,22 @@
        "type": "G1-314"
       },
       {
+       "lesson": "1:add-change-take-away-a-sound",
+       "n": 4,
+       "title": "Add, Change, or Take Away a Sound",
+       "type": "G1-882"
+      },
+      {
        "lesson": "1:spell-picture-words",
-       "n": 5,
+       "n": 6,
        "title": "Spell the picture word",
        "type": "G1-260"
+      },
+      {
+       "lesson": "1:finger-spaces-neat-printing",
+       "n": 8,
+       "title": "Finger Spaces: Print It Neatly",
+       "type": "G1-883"
       }
      ]
     },
@@ -2999,6 +3143,18 @@
        "n": 5,
        "title": "What happens next?",
        "type": "G1-400"
+      },
+      {
+       "lesson": "1:purpose-and-prediction",
+       "n": 6,
+       "title": "Before I Read: Why, and What Will Happen?",
+       "type": "G1-884"
+      },
+      {
+       "lesson": "1:mind-pictures-and-fix-ups",
+       "n": 7,
+       "title": "Make a Picture in Your Mind",
+       "type": "G1-885"
       }
      ]
     },
@@ -3011,28 +3167,40 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "1:characters-setting-events",
+       "lesson": "1:clues-and-smart-guesses",
        "n": 2,
+       "title": "Clues and Smart Guesses",
+       "type": "G1-887"
+      },
+      {
+       "lesson": "1:characters-setting-events",
+       "n": 3,
        "title": "Characters, Setting, and Big Events",
        "type": "G1-580"
       },
       {
        "lesson": "1:retell-and-lesson",
-       "n": 3,
+       "n": 5,
        "title": "Retell the Story and Tell Its Lesson",
        "type": "G1-581"
       },
       {
        "lesson": "1:feeling-and-sense-words",
-       "n": 4,
+       "n": 6,
        "title": "Words That Show Feelings and Senses",
        "type": "G1-582"
       },
       {
        "lesson": "1:who-tells-the-story",
-       "n": 5,
+       "n": 7,
        "title": "Who Is Telling the Story?",
        "type": "G1-583"
+      },
+      {
+       "lesson": "1:connections-and-comments",
+       "n": 9,
+       "title": "My Connections and Comments",
+       "type": "G1-886"
       }
      ]
     },
@@ -3045,22 +3213,34 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "1:compare-two-characters",
+       "lesson": "1:tales-fables-folktales-rhymes",
        "n": 2,
+       "title": "Fairy Tale, Fable, Folktale, or Nursery Rhyme?",
+       "type": "G1-881"
+      },
+      {
+       "lesson": "1:compare-two-characters",
+       "n": 3,
        "title": "Two Characters, Two Adventures: Compare Them",
        "type": "G1-793"
       },
       {
        "lesson": "1:ask-to-clear-it-up",
-       "n": 3,
+       "n": 4,
        "title": "Ask to Clear It Up: Questions in a Class Talk",
        "type": "G1-795"
       },
       {
        "lesson": "1:key-details-read-aloud",
-       "n": 4,
+       "n": 5,
        "title": "Listen and Answer: Key Details of a Text Read Aloud",
        "type": "G1-796"
+      },
+      {
+       "lesson": "1:meet-tell-share-feelings",
+       "n": 8,
+       "title": "Meet, Tell, and Share Feelings",
+       "type": "G1-893"
       }
      ]
     },
@@ -3106,6 +3286,12 @@
      "type": "G1-292",
      "rank": 1,
      "alts": [
+      {
+       "lesson": "1:time-words",
+       "n": 8,
+       "title": "Yesterday, Today, Tomorrow: Time Words",
+       "type": "G1-894"
+      },
       {
        "lesson": "1:alphabetical-order",
        "n": 1,
@@ -3175,8 +3361,14 @@
        "type": "G1-618"
       },
       {
+       "lesson": "1:fix-spelling-and-publish",
+       "n": 5,
+       "title": "Fix the Spelling and Publish",
+       "type": "G1-891"
+      },
+      {
        "lesson": "1:research-card",
-       "n": 7,
+       "n": 8,
        "title": "Research Card: Find the Answer to a Question",
        "type": "G1-801"
       },
@@ -3253,6 +3445,12 @@
        "n": 3,
        "title": "Text features: titles, headings, bold words, pictures, captions, and a glossary",
        "type": "G1-577"
+      },
+      {
+       "lesson": "1:my-research-plan",
+       "n": 6,
+       "title": "My Research Plan: Wonder, Look, Find, Share",
+       "type": "G1-892"
       }
      ]
     },
@@ -3266,27 +3464,39 @@
      "alts": [
       {
        "lesson": "1:word-meaning-in-a-text",
-       "n": 2,
+       "n": 3,
        "title": "What Does the Word Mean? Ask and Find Out",
        "type": "G1-788"
       },
       {
        "lesson": "1:picture-or-words",
-       "n": 3,
+       "n": 4,
        "title": "From the Picture or From the Words?",
        "type": "G1-789"
       },
       {
        "lesson": "1:key-idea-from-pictures",
-       "n": 4,
+       "n": 6,
        "title": "The Key Idea of Each Page: Pictures, Captions, Words",
        "type": "G1-790"
       },
       {
        "lesson": "1:authors-point-and-reasons",
-       "n": 5,
+       "n": 7,
        "title": "The Author's Point and Reasons",
        "type": "G1-791"
+      },
+      {
+       "lesson": "1:time-order-or-describing",
+       "n": 2,
+       "title": "Time Order or Describing?",
+       "type": "G1-889"
+      },
+      {
+       "lesson": "1:parts-of-digital-texts",
+       "n": 5,
+       "title": "Links, Captions, and Videos: Digital Texts",
+       "type": "G1-890"
       }
      ]
     },
@@ -3344,7 +3554,7 @@
     {
      "unit": "g1-sounds-spelling-syllables",
      "lesson": "1:word-families-syllable-reading",
-     "n": 4,
+     "n": 5,
      "title": "Word families",
      "type": "G1-330",
      "rank": 1,
@@ -3356,10 +3566,22 @@
        "type": "G1-314"
       },
       {
+       "lesson": "1:add-change-take-away-a-sound",
+       "n": 4,
+       "title": "Add, Change, or Take Away a Sound",
+       "type": "G1-882"
+      },
+      {
        "lesson": "1:spell-picture-words",
-       "n": 5,
+       "n": 6,
        "title": "Spell the picture word",
        "type": "G1-260"
+      },
+      {
+       "lesson": "1:finger-spaces-neat-printing",
+       "n": 8,
+       "title": "Finger Spaces: Print It Neatly",
+       "type": "G1-883"
       }
      ]
     },
@@ -3410,6 +3632,18 @@
        "n": 5,
        "title": "What happens next?",
        "type": "G1-400"
+      },
+      {
+       "lesson": "1:purpose-and-prediction",
+       "n": 6,
+       "title": "Before I Read: Why, and What Will Happen?",
+       "type": "G1-884"
+      },
+      {
+       "lesson": "1:mind-pictures-and-fix-ups",
+       "n": 7,
+       "title": "Make a Picture in Your Mind",
+       "type": "G1-885"
       }
      ]
     },
@@ -3431,28 +3665,40 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "1:characters-setting-events",
+       "lesson": "1:clues-and-smart-guesses",
        "n": 2,
+       "title": "Clues and Smart Guesses",
+       "type": "G1-887"
+      },
+      {
+       "lesson": "1:characters-setting-events",
+       "n": 3,
        "title": "Characters, Setting, and Big Events",
        "type": "G1-580"
       },
       {
        "lesson": "1:retell-and-lesson",
-       "n": 3,
+       "n": 5,
        "title": "Retell the Story and Tell Its Lesson",
        "type": "G1-581"
       },
       {
        "lesson": "1:feeling-and-sense-words",
-       "n": 4,
+       "n": 6,
        "title": "Words That Show Feelings and Senses",
        "type": "G1-582"
       },
       {
        "lesson": "1:who-tells-the-story",
-       "n": 5,
+       "n": 7,
        "title": "Who Is Telling the Story?",
        "type": "G1-583"
+      },
+      {
+       "lesson": "1:connections-and-comments",
+       "n": 9,
+       "title": "My Connections and Comments",
+       "type": "G1-886"
       }
      ]
     },
@@ -3465,22 +3711,34 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "1:compare-two-characters",
+       "lesson": "1:tales-fables-folktales-rhymes",
        "n": 2,
+       "title": "Fairy Tale, Fable, Folktale, or Nursery Rhyme?",
+       "type": "G1-881"
+      },
+      {
+       "lesson": "1:compare-two-characters",
+       "n": 3,
        "title": "Two Characters, Two Adventures: Compare Them",
        "type": "G1-793"
       },
       {
        "lesson": "1:ask-to-clear-it-up",
-       "n": 3,
+       "n": 4,
        "title": "Ask to Clear It Up: Questions in a Class Talk",
        "type": "G1-795"
       },
       {
        "lesson": "1:key-details-read-aloud",
-       "n": 4,
+       "n": 5,
        "title": "Listen and Answer: Key Details of a Text Read Aloud",
        "type": "G1-796"
+      },
+      {
+       "lesson": "1:meet-tell-share-feelings",
+       "n": 8,
+       "title": "Meet, Tell, and Share Feelings",
+       "type": "G1-893"
       }
      ]
     },
@@ -3520,32 +3778,32 @@
     }
    ],
    "taughtBy": {
-    "half": 98.5,
-    "of": 197,
+    "half": 113.5,
+    "of": 227,
     "units": [
      {
       "unit": "g1-sounds-spelling-syllables",
-      "lastDay": 18
+      "lastDay": 22
      },
      {
       "unit": "g1-digraphs-and-blends",
-      "lastDay": 30
+      "lastDay": 34
      },
      {
       "unit": "g1-reading-sentences-and-stories",
-      "lastDay": 46
+      "lastDay": 54
      },
      {
       "unit": "g1-reading-stories-characters-and-lessons",
-      "lastDay": 61
+      "lastDay": 75
      },
      {
       "unit": "g1-comparing-stories-listening-asking",
-      "lastDay": 74
+      "lastDay": 94
      },
      {
       "unit": "g1-long-vowels-silent-e-and-vowel-teams",
-      "lastDay": 87
+      "lastDay": 107
      }
     ]
    }
@@ -3617,13 +3875,19 @@
        "n": 2,
        "title": "Read left to right, top to bottom",
        "type": "K-667"
+      },
+      {
+       "lesson": "K:books-screens-sounds",
+       "n": 5,
+       "title": "Books, Screens, and Sounds: What Each Text Uses",
+       "type": "K-845"
       }
      ]
     },
     {
      "unit": "k-hearing-sounds-in-words",
      "lesson": "K:sound-position",
-     "n": 5,
+     "n": 7,
      "title": "Ending sounds and middle sounds",
      "type": "K-226",
      "rank": null,
@@ -3631,19 +3895,19 @@
      "alts": [
       {
        "lesson": "K:segment-phonemes",
-       "n": 6,
+       "n": 8,
        "title": "Say it slowly: one sound, one box",
        "type": "K-329"
       },
       {
        "lesson": "K:cvc-build",
-       "n": 7,
+       "n": 9,
        "title": "Build the word",
        "type": "K-231"
       },
       {
        "lesson": "K:beginning-sounds",
-       "n": 4,
+       "n": 6,
        "title": "Beginning sounds",
        "type": "K-221"
       }
@@ -3732,25 +3996,37 @@
      "alts": [
       {
        "lesson": "K:story-questions",
-       "n": 3,
+       "n": 4,
        "title": "Ask and Answer Questions About a Story",
        "type": "K-652"
       },
       {
        "lesson": "K:compare-two-stories",
-       "n": 5,
+       "n": 8,
        "title": "Two stories, two adventures",
        "type": "K-685"
       },
       {
        "lesson": "K:retell-beginning-middle-end",
-       "n": 2,
+       "n": 3,
        "title": "Retell the Story: Beginning, Middle, End",
        "type": "K-651"
       },
       {
+       "lesson": "K:predict-and-find-clues",
+       "n": 5,
+       "title": "Guess, Listen, and Find the Clues",
+       "type": "K-839"
+      },
+      {
+       "lesson": "K:fix-up-tools",
+       "n": 6,
+       "title": "When I Do Not Understand: My Fix-Up Tools",
+       "type": "K-840"
+      },
+      {
        "lesson": "K:pictures-and-words",
-       "n": 4,
+       "n": 7,
        "title": "The Pictures and the Words",
        "type": "K-653"
       }
@@ -3766,27 +4042,44 @@
      "alts": [
       {
        "lesson": "K:new-word-in-a-story",
-       "n": 3,
+       "n": 5,
        "title": "A New Word in a Story",
        "type": "K-755"
       },
       {
        "lesson": "K:author-illustrator-story",
-       "n": 4,
+       "n": 6,
        "title": "Who Wrote It? Who Drew It? A Storybook Cover",
        "type": "K-757"
       },
       {
-       "lesson": "K:types-of-texts",
-       "n": 5,
-       "title": "Storybook, Poem, or Fact Book?",
-       "type": "K-760"
+       "lesson": "K:greet-ask-and-tell",
+       "n": 3,
+       "title": "Hello, My Name Is: Greet, Ask, and Tell",
+       "type": "K-848"
+      },
+      {
+       "lesson": "K:follow-steps-in-order",
+       "n": 4,
+       "title": "Listen and Do: Follow the Steps in Order",
+       "type": "K-830"
+      },
+      {
+       "lesson": "K:why-read-why-write",
+       "n": 7,
+       "title": "Why Read It? Why Write It? Book Covers",
+       "type": "K-831"
       }
      ]
     }
    ],
    "from": "end-of-K",
    "cut": [
+    {
+     "unit": "k-storybooks-tales-and-rhymes",
+     "lesson": "K:types-of-texts",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    },
     {
      "unit": "k-words-and-sentences",
      "lesson": "K:naming-and-action-words",
@@ -3795,6 +4088,11 @@
     {
      "unit": "k-reading-to-learn-fact-texts",
      "lesson": "K:fact-text-key-details",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    },
+    {
+     "unit": "k-fact-texts-authors-and-research",
+     "lesson": "K:new-word-in-a-fact-text",
      "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
     },
     {
@@ -5978,7 +6276,7 @@
     {
      "unit": "g2-long-vowels-and-vowel-teams",
      "lesson": "2:vowel-sounds-oo-ou-ow-oi-oy",
-     "n": 4,
+     "n": 5,
      "title": "Vowel Sounds: oo, ou, ow, oi, and oy",
      "type": "G2-532",
      "rank": 1,
@@ -5996,8 +6294,14 @@
        "type": "G2-530"
       },
       {
-       "lesson": "2:vowel-teams-long-a-e-o",
+       "lesson": "2:add-take-away-change-sound",
        "n": 3,
+       "title": "Add, Take Away, or Change a Sound",
+       "type": "G2-871"
+      },
+      {
+       "lesson": "2:vowel-teams-long-a-e-o",
+       "n": 4,
        "title": "Vowel Teams for Long a, e, and o",
        "type": "G2-531"
       }
@@ -6005,24 +6309,12 @@
     },
     {
      "unit": "g2-sentences-and-grammar",
-     "lesson": "2:verb-forms",
+     "lesson": "2:when-and-where-words",
      "n": 4,
-     "title": "Today and yesterday: verb forms",
-     "type": "G2-317",
+     "title": "When and Where: Adverbs and Prepositional Phrases",
+     "type": "G2-869",
      "rank": 1,
      "alts": [
-      {
-       "lesson": "2:collective-nouns",
-       "n": 7,
-       "title": "Group Words: a Flock, a Herd, a Team",
-       "type": "G2-760"
-      },
-      {
-       "lesson": "2:reflexive-pronouns",
-       "n": 8,
-       "title": "Myself, Ourselves: Reflexive Pronouns",
-       "type": "G2-761"
-      },
       {
        "lesson": "2:sentence-boundaries",
        "n": 1,
@@ -6030,20 +6322,54 @@
        "type": "G2-274"
       },
       {
-       "lesson": "2:word-classes",
+       "lesson": "2:join-with-and-or",
        "n": 2,
+       "title": "Join It with And or Or",
+       "type": "G2-870"
+      },
+      {
+       "lesson": "2:word-classes",
+       "n": 3,
        "title": "Nouns, verbs, and adjectives: three bins",
        "type": "G2-275"
+      }
+     ]
+    },
+    {
+     "unit": "g2-verbs-pronouns-and-questions",
+     "lesson": "2:collective-nouns",
+     "n": 5,
+     "title": "Group Words: a Flock, a Herd, a Team",
+     "type": "G2-760",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:reflexive-pronouns",
+       "n": 6,
+       "title": "Myself, Ourselves: Reflexive Pronouns",
+       "type": "G2-761"
+      },
+      {
+       "lesson": "2:verb-forms",
+       "n": 1,
+       "title": "Today and yesterday: verb forms",
+       "type": "G2-317"
       },
       {
        "lesson": "2:pronouns",
-       "n": 5,
+       "n": 2,
        "title": "Who does the pronoun stand for?",
        "type": "G2-353"
       },
       {
+       "lesson": "2:asking-or-telling",
+       "n": 4,
+       "title": "Asking or Telling?",
+       "type": "G2-868"
+      },
+      {
        "lesson": "2:answer-in-a-complete-sentence",
-       "n": 9,
+       "n": 7,
        "title": "Answer in a Complete Sentence",
        "type": "G2-773"
       }
@@ -6064,14 +6390,20 @@
        "type": "G2-545"
       },
       {
-       "lesson": "2:long-vowels-two-syllable-words",
+       "lesson": "2:silent-letters",
        "n": 3,
+       "title": "Silent Letters: kn, gn, wr, mb",
+       "type": "G2-872"
+      },
+      {
+       "lesson": "2:long-vowels-two-syllable-words",
+       "n": 4,
        "title": "Long vowels in two-syllable words",
        "type": "G2-546"
       },
       {
        "lesson": "2:tricky-words-could-would-should",
-       "n": 4,
+       "n": 6,
        "title": "Tricky words: could, would, should",
        "type": "G2-548"
       }
@@ -6114,32 +6446,54 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "2:cloze-context",
+       "lesson": "2:before-during-after-reading",
        "n": 2,
+       "title": "Before, During, and After I Read",
+       "type": "G2-874"
+      },
+      {
+       "lesson": "2:movie-in-my-mind",
+       "n": 3,
+       "title": "A Movie in My Mind",
+       "type": "G2-875"
+      },
+      {
+       "lesson": "2:self-text-world-connections",
+       "n": 4,
+       "title": "Self, Text, and World Connections",
+       "type": "G2-876"
+      },
+      {
+       "lesson": "2:cloze-context",
+       "n": 5,
        "title": "Fill in the story's missing words",
        "type": "G2-350"
-      },
-      {
-       "lesson": "2:cursive-writing",
-       "n": 5,
-       "title": "Cursive letters and connections",
-       "type": "G2-377"
-      },
+      }
+     ]
+    },
+    {
+     "unit": "g2-cursive-fluency-and-dictionary",
+     "lesson": "2:cursive-writing",
+     "n": 1,
+     "title": "Cursive letters and connections",
+     "type": "G2-377",
+     "rank": 1,
+     "alts": [
       {
        "lesson": "2:what-the-picture-tells",
-       "n": 7,
+       "n": 3,
        "title": "What Does the Picture Tell That the Words Do Not?",
        "type": "G2-769"
       },
       {
        "lesson": "2:check-spelling-in-a-dictionary",
-       "n": 8,
+       "n": 4,
        "title": "Check Your Spelling in a Dictionary",
        "type": "G2-775"
       },
       {
        "lesson": "2:dictionary-and-glossary-meanings",
-       "n": 9,
+       "n": 5,
        "title": "Look It Up: Which Meaning Fits?",
        "type": "G2-776"
       }
@@ -6158,6 +6512,12 @@
        "n": 3,
        "title": "Plan and draft a true story",
        "type": "G2-571"
+      },
+      {
+       "lesson": "2:publish-and-share",
+       "n": 5,
+       "title": "Publish and Share My Writing",
+       "type": "G2-879"
       }
      ]
     },
@@ -6204,20 +6564,32 @@
        "type": "G2-765"
       },
       {
-       "lesson": "2:authors-purpose",
+       "lesson": "2:print-web-infographic",
        "n": 3,
+       "title": "Print, Web Page, or Infographic?",
+       "type": "G2-877"
+      },
+      {
+       "lesson": "2:authors-purpose",
+       "n": 4,
        "title": "What Does the Author Want to Do?",
        "type": "G2-766"
       },
       {
+       "lesson": "2:text-structure-and-purpose",
+       "n": 5,
+       "title": "How Text Structure Helps the Author",
+       "type": "G2-878"
+      },
+      {
        "lesson": "2:reasons-support-a-point",
-       "n": 4,
+       "n": 6,
        "title": "The Author's Point and the Reasons That Support It",
        "type": "G2-767"
       },
       {
        "lesson": "2:two-texts-important-points",
-       "n": 5,
+       "n": 7,
        "title": "Two Texts, One Topic: Compare the Important Points",
        "type": "G2-774"
       }
@@ -6244,8 +6616,14 @@
        "type": "G2-569"
       },
       {
-       "lesson": "2:listen-and-comment",
+       "lesson": "2:research-questions-and-sources",
        "n": 5,
+       "title": "Research Questions and My Sources",
+       "type": "G2-880"
+      },
+      {
+       "lesson": "2:listen-and-comment",
+       "n": 6,
        "title": "Listener Card: A Fact, Praise, and a Question",
        "type": "G2-772"
       }
@@ -6260,34 +6638,50 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "2:character-voices",
+       "lesson": "2:why-the-setting-matters",
        "n": 2,
+       "title": "Why the Setting Matters",
+       "type": "G2-867"
+      },
+      {
+       "lesson": "2:character-voices",
+       "n": 3,
        "title": "Different voices for different characters",
        "type": "G2-578"
       },
       {
        "lesson": "2:two-versions-of-a-tale",
-       "n": 3,
+       "n": 4,
        "title": "Two versions of one tale",
        "type": "G2-580"
-      },
-      {
-       "lesson": "2:rhyme-repeat-and-beat",
-       "n": 6,
-       "title": "Rhyme, Repeat, and Beat: The Music of a Poem",
-       "type": "G2-768"
-      },
+      }
+     ]
+    },
+    {
+     "unit": "g2-talking-listening-and-poems",
+     "lesson": "2:rhyme-repeat-and-beat",
+     "n": 3,
+     "title": "Rhyme, Repeat, and Beat: The Music of a Poem",
+     "type": "G2-768",
+     "rank": 1,
+     "alts": [
       {
        "lesson": "2:discussion-roles",
-       "n": 7,
+       "n": 5,
        "title": "Our Discussion Rules: Taking Turns to Talk and Listen",
        "type": "G2-770"
       },
       {
        "lesson": "2:ask-to-clarify",
-       "n": 8,
+       "n": 6,
        "title": "Ask to Understand: Questions That Clear Things Up",
        "type": "G2-771"
+      },
+      {
+       "lesson": "2:give-oral-instructions",
+       "n": 7,
+       "title": "Listen, Restate, and Give Directions",
+       "type": "G2-865"
       }
      ]
     },
@@ -6338,7 +6732,7 @@
     {
      "unit": "g2-long-vowels-and-vowel-teams",
      "lesson": "2:vowel-teams-long-a-e-o",
-     "n": 3,
+     "n": 4,
      "title": "Vowel Teams for Long a, e, and o",
      "type": "G2-531",
      "rank": null,
@@ -6353,47 +6747,13 @@
      ]
     },
     {
-     "unit": "g2-long-vowels-and-vowel-teams",
-     "lesson": "2:vowel-sounds-oo-ou-ow-oi-oy",
-     "n": 4,
-     "title": "Vowel Sounds: oo, ou, ow, oi, and oy",
-     "type": "G2-532",
-     "rank": 1,
-     "alts": [
-      {
-       "lesson": "2:digraphs",
-       "n": 1,
-       "title": "Review: find sh in sentences",
-       "type": "G2-372"
-      },
-      {
-       "lesson": "2:short-or-long-vowel",
-       "n": 2,
-       "title": "Short or Long Vowel?",
-       "type": "G2-530"
-      }
-     ]
-    },
-    {
      "unit": "g2-sentences-and-grammar",
-     "lesson": "2:verb-forms",
+     "lesson": "2:when-and-where-words",
      "n": 4,
-     "title": "Today and yesterday: verb forms",
-     "type": "G2-317",
+     "title": "When and Where: Adverbs and Prepositional Phrases",
+     "type": "G2-869",
      "rank": 1,
      "alts": [
-      {
-       "lesson": "2:collective-nouns",
-       "n": 7,
-       "title": "Group Words: a Flock, a Herd, a Team",
-       "type": "G2-760"
-      },
-      {
-       "lesson": "2:reflexive-pronouns",
-       "n": 8,
-       "title": "Myself, Ourselves: Reflexive Pronouns",
-       "type": "G2-761"
-      },
       {
        "lesson": "2:sentence-boundaries",
        "n": 1,
@@ -6401,20 +6761,54 @@
        "type": "G2-274"
       },
       {
-       "lesson": "2:word-classes",
+       "lesson": "2:join-with-and-or",
        "n": 2,
+       "title": "Join It with And or Or",
+       "type": "G2-870"
+      },
+      {
+       "lesson": "2:word-classes",
+       "n": 3,
        "title": "Nouns, verbs, and adjectives: three bins",
        "type": "G2-275"
+      }
+     ]
+    },
+    {
+     "unit": "g2-verbs-pronouns-and-questions",
+     "lesson": "2:collective-nouns",
+     "n": 5,
+     "title": "Group Words: a Flock, a Herd, a Team",
+     "type": "G2-760",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:reflexive-pronouns",
+       "n": 6,
+       "title": "Myself, Ourselves: Reflexive Pronouns",
+       "type": "G2-761"
+      },
+      {
+       "lesson": "2:verb-forms",
+       "n": 1,
+       "title": "Today and yesterday: verb forms",
+       "type": "G2-317"
       },
       {
        "lesson": "2:pronouns",
-       "n": 5,
+       "n": 2,
        "title": "Who does the pronoun stand for?",
        "type": "G2-353"
       },
       {
+       "lesson": "2:asking-or-telling",
+       "n": 4,
+       "title": "Asking or Telling?",
+       "type": "G2-868"
+      },
+      {
        "lesson": "2:answer-in-a-complete-sentence",
-       "n": 9,
+       "n": 7,
        "title": "Answer in a Complete Sentence",
        "type": "G2-773"
       }
@@ -6435,14 +6829,20 @@
        "type": "G2-545"
       },
       {
-       "lesson": "2:long-vowels-two-syllable-words",
+       "lesson": "2:silent-letters",
        "n": 3,
+       "title": "Silent Letters: kn, gn, wr, mb",
+       "type": "G2-872"
+      },
+      {
+       "lesson": "2:long-vowels-two-syllable-words",
+       "n": 4,
        "title": "Long vowels in two-syllable words",
        "type": "G2-546"
       },
       {
        "lesson": "2:tricky-words-could-would-should",
-       "n": 4,
+       "n": 6,
        "title": "Tricky words: could, would, should",
        "type": "G2-548"
       }
@@ -6485,61 +6885,59 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "2:cloze-context",
+       "lesson": "2:before-during-after-reading",
        "n": 2,
+       "title": "Before, During, and After I Read",
+       "type": "G2-874"
+      },
+      {
+       "lesson": "2:movie-in-my-mind",
+       "n": 3,
+       "title": "A Movie in My Mind",
+       "type": "G2-875"
+      },
+      {
+       "lesson": "2:self-text-world-connections",
+       "n": 4,
+       "title": "Self, Text, and World Connections",
+       "type": "G2-876"
+      },
+      {
+       "lesson": "2:cloze-context",
+       "n": 5,
        "title": "Fill in the story's missing words",
        "type": "G2-350"
-      },
-      {
-       "lesson": "2:cursive-writing",
-       "n": 5,
-       "title": "Cursive letters and connections",
-       "type": "G2-377"
-      },
-      {
-       "lesson": "2:what-the-picture-tells",
-       "n": 7,
-       "title": "What Does the Picture Tell That the Words Do Not?",
-       "type": "G2-769"
-      },
-      {
-       "lesson": "2:check-spelling-in-a-dictionary",
-       "n": 8,
-       "title": "Check Your Spelling in a Dictionary",
-       "type": "G2-775"
-      },
-      {
-       "lesson": "2:dictionary-and-glossary-meanings",
-       "n": 9,
-       "title": "Look It Up: Which Meaning Fits?",
-       "type": "G2-776"
       }
      ]
     }
    ],
    "taughtBy": {
-    "half": 87,
-    "of": 174,
+    "half": 107.5,
+    "of": 215,
     "units": [
      {
       "unit": "g2-long-vowels-and-vowel-teams",
-      "lastDay": 11
+      "lastDay": 13
      },
      {
       "unit": "g2-sentences-and-grammar",
-      "lastDay": 32
+      "lastDay": 26
      },
      {
-      "unit": "g2-bossy-r-and-longer-words",
+      "unit": "g2-verbs-pronouns-and-questions",
       "lastDay": 43
      },
      {
+      "unit": "g2-bossy-r-and-longer-words",
+      "lastDay": 58
+     },
+     {
       "unit": "g2-spelling-and-word-building",
-      "lastDay": 66
+      "lastDay": 81
      },
      {
       "unit": "g2-stories-facts-and-writing",
-      "lastDay": 87
+      "lastDay": 98
      }
     ]
    }
@@ -6555,7 +6953,7 @@
     {
      "unit": "g1-sounds-spelling-syllables",
      "lesson": "1:word-families-syllable-reading",
-     "n": 4,
+     "n": 5,
      "title": "Word families",
      "type": "G1-330",
      "rank": 1,
@@ -6567,10 +6965,22 @@
        "type": "G1-314"
       },
       {
+       "lesson": "1:add-change-take-away-a-sound",
+       "n": 4,
+       "title": "Add, Change, or Take Away a Sound",
+       "type": "G1-882"
+      },
+      {
        "lesson": "1:spell-picture-words",
-       "n": 5,
+       "n": 6,
        "title": "Spell the picture word",
        "type": "G1-260"
+      },
+      {
+       "lesson": "1:finger-spaces-neat-printing",
+       "n": 8,
+       "title": "Finger Spaces: Print It Neatly",
+       "type": "G1-883"
       }
      ]
     },
@@ -6627,6 +7037,18 @@
        "n": 5,
        "title": "What happens next?",
        "type": "G1-400"
+      },
+      {
+       "lesson": "1:purpose-and-prediction",
+       "n": 6,
+       "title": "Before I Read: Why, and What Will Happen?",
+       "type": "G1-884"
+      },
+      {
+       "lesson": "1:mind-pictures-and-fix-ups",
+       "n": 7,
+       "title": "Make a Picture in Your Mind",
+       "type": "G1-885"
       }
      ]
     },
@@ -6639,28 +7061,40 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "1:characters-setting-events",
+       "lesson": "1:clues-and-smart-guesses",
        "n": 2,
+       "title": "Clues and Smart Guesses",
+       "type": "G1-887"
+      },
+      {
+       "lesson": "1:characters-setting-events",
+       "n": 3,
        "title": "Characters, Setting, and Big Events",
        "type": "G1-580"
       },
       {
        "lesson": "1:retell-and-lesson",
-       "n": 3,
+       "n": 5,
        "title": "Retell the Story and Tell Its Lesson",
        "type": "G1-581"
       },
       {
        "lesson": "1:feeling-and-sense-words",
-       "n": 4,
+       "n": 6,
        "title": "Words That Show Feelings and Senses",
        "type": "G1-582"
       },
       {
        "lesson": "1:who-tells-the-story",
-       "n": 5,
+       "n": 7,
        "title": "Who Is Telling the Story?",
        "type": "G1-583"
+      },
+      {
+       "lesson": "1:connections-and-comments",
+       "n": 9,
+       "title": "My Connections and Comments",
+       "type": "G1-886"
       }
      ]
     },
@@ -6673,22 +7107,34 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "1:compare-two-characters",
+       "lesson": "1:tales-fables-folktales-rhymes",
        "n": 2,
+       "title": "Fairy Tale, Fable, Folktale, or Nursery Rhyme?",
+       "type": "G1-881"
+      },
+      {
+       "lesson": "1:compare-two-characters",
+       "n": 3,
        "title": "Two Characters, Two Adventures: Compare Them",
        "type": "G1-793"
       },
       {
        "lesson": "1:ask-to-clear-it-up",
-       "n": 3,
+       "n": 4,
        "title": "Ask to Clear It Up: Questions in a Class Talk",
        "type": "G1-795"
       },
       {
        "lesson": "1:key-details-read-aloud",
-       "n": 4,
+       "n": 5,
        "title": "Listen and Answer: Key Details of a Text Read Aloud",
        "type": "G1-796"
+      },
+      {
+       "lesson": "1:meet-tell-share-feelings",
+       "n": 8,
+       "title": "Meet, Tell, and Share Feelings",
+       "type": "G1-893"
       }
      ]
     },
@@ -6734,6 +7180,12 @@
      "type": "G1-292",
      "rank": 1,
      "alts": [
+      {
+       "lesson": "1:time-words",
+       "n": 8,
+       "title": "Yesterday, Today, Tomorrow: Time Words",
+       "type": "G1-894"
+      },
       {
        "lesson": "1:alphabetical-order",
        "n": 1,
@@ -9042,7 +9494,7 @@
      "alts": [
       {
        "lesson": "3:suffixes-able-ment-ness-ful-less",
-       "n": 3,
+       "n": 4,
        "title": "Suffixes -able, -ment, -ness, -ful, -less",
        "type": "G3-516"
       },
@@ -9053,20 +9505,32 @@
        "type": "G3-512"
       },
       {
+       "lesson": "3:syllable-types-split-and-spell",
+       "n": 3,
+       "title": "Syllable Types: Split It and Spell It",
+       "type": "G3-932"
+      },
+      {
        "lesson": "3:tricky-words-enough-though-ocean",
-       "n": 4,
+       "n": 5,
        "title": "Tricky words: enough, though, ocean",
        "type": "G3-518"
       },
       {
        "lesson": "3:adding-endings-spelling",
-       "n": 6,
+       "n": 7,
        "title": "Adding Endings: Double, Drop the e, Change y to i",
        "type": "G3-839"
       },
       {
+       "lesson": "3:compound-contractions-abbreviations",
+       "n": 8,
+       "title": "Compound Words, Contractions, and Abbreviations",
+       "type": "G3-931"
+      },
+      {
        "lesson": "3:reread-to-self-correct",
-       "n": 5,
+       "n": 6,
        "title": "Does That Make Sense? Reread and Fix the Word",
        "type": "G3-826"
       }
@@ -9080,12 +9544,6 @@
      "type": "G3-398",
      "rank": 1,
      "alts": [
-      {
-       "lesson": "3:words-for-real-people",
-       "n": 7,
-       "title": "Words for Real People: Friendly, Helpful, Patient",
-       "type": "G3-824"
-      },
       {
        "lesson": "2:prefixes",
        "n": 1,
@@ -9103,16 +9561,32 @@
        "n": 5,
        "title": "Words for go and words for look",
        "type": "G3-397"
+      }
+     ]
+    },
+    {
+     "unit": "g3-dictionary-and-exact-words",
+     "lesson": "3:abc-order-third-letter",
+     "n": 1,
+     "title": "ABC Order to the Third Letter",
+     "type": "G3-937",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:words-for-real-people",
+       "n": 3,
+       "title": "Words for Real People: Friendly, Helpful, Patient",
+       "type": "G3-824"
       },
       {
        "lesson": "3:shades-of-certainty",
-       "n": 8,
+       "n": 4,
        "title": "Knew, Believed, Suspected: How Sure Are You?",
        "type": "G3-825"
       },
       {
        "lesson": "3:root-clue-to-new-word",
-       "n": 9,
+       "n": 5,
        "title": "Use a Root Word You Know to Read a New Word",
        "type": "G3-840"
       }
@@ -9127,26 +9601,66 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "3:central-message",
+       "lesson": "3:purpose-predict-check",
        "n": 2,
+       "title": "Set a Purpose, Predict, and Check",
+       "type": "G3-938"
+      },
+      {
+       "lesson": "3:mental-images-sketch",
+       "n": 3,
+       "title": "Mental Images: Sketch What You Read",
+       "type": "G3-939"
+      },
+      {
+       "lesson": "3:central-message",
+       "n": 4,
        "title": "Retell a Story and Find Its Central Message",
        "type": "G3-504"
       },
       {
+       "lesson": "3:kinds-of-traditional-tales",
+       "n": 5,
+       "title": "Fable, Fairy Tale, Folktale, Legend, or Myth?",
+       "type": "G3-943"
+      },
+      {
        "lesson": "3:characters-actions",
-       "n": 3,
+       "n": 6,
        "title": "Characters: Traits, Feelings, and Actions",
        "type": "G3-506"
       },
       {
+       "lesson": "3:major-minor-characters",
+       "n": 7,
+       "title": "Major and Minor Characters",
+       "type": "G3-941"
+      },
+      {
+       "lesson": "3:setting-shapes-plot",
+       "n": 8,
+       "title": "How the Setting Shapes the Plot",
+       "type": "G3-942"
+      }
+     ]
+    },
+    {
+     "unit": "g3-discussing-stories-and-reading-aloud",
+     "lesson": "3:connections-self-text-world",
+     "n": 2,
+     "title": "Connections: Self, Text, and World",
+     "type": "G3-940",
+     "rank": 1,
+     "alts": [
+      {
        "lesson": "3:discussion-rules",
-       "n": 6,
+       "n": 4,
        "title": "Discussion Rules: Gaining the Floor with Respect",
        "type": "G3-831"
       },
       {
        "lesson": "3:discussion-stay-on-topic",
-       "n": 7,
+       "n": 5,
        "title": "Check, Stay on Topic, Link Your Comment",
        "type": "G3-832"
       }
@@ -9161,12 +9675,6 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "3:how-sentences-connect",
-       "n": 8,
-       "title": "How Sentences Connect: Compare, Cause and Effect, Order",
-       "type": "G3-829"
-      },
-      {
        "lesson": "3:answer-with-evidence",
        "n": 1,
        "title": "Answer with Evidence",
@@ -9179,28 +9687,56 @@
        "type": "G3-497"
       },
       {
-       "lesson": "3:maps-diagrams-photos",
+       "lesson": "3:comic-web-page-audiobook",
        "n": 4,
+       "title": "Comic, Web Page, or Audiobook?",
+       "type": "G3-944"
+      },
+      {
+       "lesson": "3:maps-diagrams-photos",
+       "n": 5,
        "title": "Maps, Diagrams, and Photos",
        "type": "G3-511"
       },
       {
        "lesson": "3:events-cause-effect",
-       "n": 5,
+       "n": 6,
        "title": "Events in Order, Cause and Effect",
        "type": "G3-501"
-      },
+      }
+     ]
+    },
+    {
+     "unit": "g3-informational-texts-structure-and-listening",
+     "lesson": "3:how-sentences-connect",
+     "n": 3,
+     "title": "How Sentences Connect: Compare, Cause and Effect, Order",
+     "type": "G3-829",
+     "rank": 1,
+     "alts": [
       {
        "lesson": "3:domain-words-in-a-text",
-       "n": 6,
+       "n": 1,
        "title": "Science and Social Studies Words in a Text",
        "type": "G3-827"
       },
       {
        "lesson": "3:author-view-and-my-view",
-       "n": 7,
+       "n": 2,
        "title": "What the Author Thinks and What I Think",
        "type": "G3-828"
+      },
+      {
+       "lesson": "3:text-structure-and-purpose",
+       "n": 4,
+       "title": "Text Structure and the Author's Purpose",
+       "type": "G3-945"
+      },
+      {
+       "lesson": "3:give-and-follow-directions",
+       "n": 6,
+       "title": "Follow the Walk on the Town Map",
+       "type": "G3-930"
       }
      ]
     },
@@ -9287,20 +9823,26 @@
        "type": "G3-558"
       },
       {
+       "lesson": "3:paraphrase-and-works-cited",
+       "n": 5,
+       "title": "Paraphrase and Works Cited",
+       "type": "G3-948"
+      },
+      {
        "lesson": "3:interview",
-       "n": 6,
+       "n": 7,
        "title": "Ask the Speaker for More Detail: Interview Questions",
        "type": "G3-834"
       },
       {
        "lesson": "3:short-talk",
-       "n": 7,
+       "n": 8,
        "title": "Plan a Short Talk: Facts and Details That Belong",
        "type": "G3-835"
       },
       {
        "lesson": "3:write-for-a-reader",
-       "n": 8,
+       "n": 9,
        "title": "Who Is It For? A News Report or a Letter to a Friend",
        "type": "G3-838"
       }
@@ -9327,34 +9869,62 @@
        "type": "G3-521"
       },
       {
-       "lesson": "3:possessive-nouns",
+       "lesson": "3:prepositional-phrases",
        "n": 4,
+       "title": "Prepositional Phrases: Where, When, and How",
+       "type": "G3-934"
+      },
+      {
+       "lesson": "3:possessive-nouns",
+       "n": 5,
        "title": "Possessives: the dog's bone, the dogs' bones",
        "type": "G3-526"
       },
       {
-       "lesson": "3:capitals-in-titles",
-       "n": 5,
-       "title": "Capitals in titles",
-       "type": "G3-528"
+       "lesson": "3:homophones",
+       "n": 6,
+       "title": "Homophones: Their, There, They're, and More",
+       "type": "G3-933"
+      }
+     ]
+    },
+    {
+     "unit": "g3-capitals-commas-and-proofreading",
+     "lesson": "3:capitals-in-titles",
+     "n": 1,
+     "title": "Capitals in titles",
+     "type": "G3-528",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:capitals-titles-holidays-places",
+       "n": 2,
+       "title": "Capital Letters: Titles, Holidays, and Places",
+       "type": "G3-936"
       },
       {
        "lesson": "3:commas-in-addresses",
-       "n": 6,
+       "n": 3,
        "title": "Commas in Addresses: City, State, and Street",
        "type": "G3-822"
       },
       {
        "lesson": "3:spoken-and-written",
-       "n": 7,
+       "n": 4,
        "title": "Said Out Loud or Written Down? Spoken and Written English",
        "type": "G3-823"
       },
       {
        "lesson": "3:complete-sentences-with-detail",
-       "n": 8,
+       "n": 5,
        "title": "Give the Detail in a Complete Sentence",
        "type": "G3-836"
+      },
+      {
+       "lesson": "3:proofread-and-publish",
+       "n": 6,
+       "title": "Proofread, Name the Rule, and Publish",
+       "type": "G3-935"
       }
      ]
     },
@@ -9395,7 +9965,7 @@
     {
      "unit": "g3-point-of-view-and-comparing-texts",
      "lesson": "3:literal-nonliteral",
-     "n": 3,
+     "n": 4,
      "title": "Literal and nonliteral language",
      "type": "G3-576",
      "rank": 1,
@@ -9413,20 +9983,32 @@
        "type": "G3-574"
       },
       {
+       "lesson": "3:audience-purpose-message",
+       "n": 3,
+       "title": "Audience, Purpose, and Message",
+       "type": "G3-946"
+      },
+      {
+       "lesson": "3:voice-and-hyperbole",
+       "n": 5,
+       "title": "Voice and Hyperbole",
+       "type": "G3-947"
+      },
+      {
        "lesson": "3:two-books-one-author",
-       "n": 4,
+       "n": 6,
        "title": "Two books by one author",
        "type": "G3-577"
       },
       {
        "lesson": "3:two-texts-one-topic",
-       "n": 5,
+       "n": 7,
        "title": "Two texts on one topic",
        "type": "G3-579"
       },
       {
        "lesson": "3:what-the-picture-adds",
-       "n": 6,
+       "n": 8,
        "title": "How the Picture Adds to the Words: Mood, Character, Setting",
        "type": "G3-830"
       }
@@ -9451,39 +10033,11 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "3:closed-open-syllables",
-       "n": 1,
-       "title": "Closed and open syllables",
-       "type": "G3-512"
-      },
-      {
-       "lesson": "3:tricky-words-enough-though-ocean",
+       "lesson": "3:suffixes-able-ment-ness-ful-less",
        "n": 4,
-       "title": "Tricky words: enough, though, ocean",
-       "type": "G3-518"
+       "title": "Suffixes -able, -ment, -ness, -ful, -less",
+       "type": "G3-516"
       },
-      {
-       "lesson": "3:adding-endings-spelling",
-       "n": 6,
-       "title": "Adding Endings: Double, Drop the e, Change y to i",
-       "type": "G3-839"
-      },
-      {
-       "lesson": "3:reread-to-self-correct",
-       "n": 5,
-       "title": "Does That Make Sense? Reread and Fix the Word",
-       "type": "G3-826"
-      }
-     ]
-    },
-    {
-     "unit": "g3-reading-long-words",
-     "lesson": "3:suffixes-able-ment-ness-ful-less",
-     "n": 3,
-     "title": "Suffixes -able, -ment, -ness, -ful, -less",
-     "type": "G3-516",
-     "rank": 2,
-     "alts": [
       {
        "lesson": "3:closed-open-syllables",
        "n": 1,
@@ -9491,20 +10045,32 @@
        "type": "G3-512"
       },
       {
+       "lesson": "3:syllable-types-split-and-spell",
+       "n": 3,
+       "title": "Syllable Types: Split It and Spell It",
+       "type": "G3-932"
+      },
+      {
        "lesson": "3:tricky-words-enough-though-ocean",
-       "n": 4,
+       "n": 5,
        "title": "Tricky words: enough, though, ocean",
        "type": "G3-518"
       },
       {
        "lesson": "3:adding-endings-spelling",
-       "n": 6,
+       "n": 7,
        "title": "Adding Endings: Double, Drop the e, Change y to i",
        "type": "G3-839"
       },
       {
+       "lesson": "3:compound-contractions-abbreviations",
+       "n": 8,
+       "title": "Compound Words, Contractions, and Abbreviations",
+       "type": "G3-931"
+      },
+      {
        "lesson": "3:reread-to-self-correct",
-       "n": 5,
+       "n": 6,
        "title": "Does That Make Sense? Reread and Fix the Word",
        "type": "G3-826"
       }
@@ -9535,56 +10101,32 @@
        "n": 5,
        "title": "Words for go and words for look",
        "type": "G3-397"
-      },
-      {
-       "lesson": "3:shades-of-certainty",
-       "n": 8,
-       "title": "Knew, Believed, Suspected: How Sure Are You?",
-       "type": "G3-825"
-      },
-      {
-       "lesson": "3:root-clue-to-new-word",
-       "n": 9,
-       "title": "Use a Root Word You Know to Read a New Word",
-       "type": "G3-840"
       }
      ]
     },
     {
-     "unit": "g3-words-and-their-meanings",
-     "lesson": "3:words-for-real-people",
-     "n": 7,
-     "title": "Words for Real People: Friendly, Helpful, Patient",
-     "type": "G3-824",
-     "rank": 2,
+     "unit": "g3-dictionary-and-exact-words",
+     "lesson": "3:abc-order-third-letter",
+     "n": 1,
+     "title": "ABC Order to the Third Letter",
+     "type": "G3-937",
+     "rank": 1,
      "alts": [
       {
-       "lesson": "2:prefixes",
-       "n": 1,
-       "title": "Prefixes change the meaning",
-       "type": "G2-320"
-      },
-      {
-       "lesson": "3:root-words-in-context",
+       "lesson": "3:words-for-real-people",
        "n": 3,
-       "title": "Choose the right form of the word",
-       "type": "G3-399"
-      },
-      {
-       "lesson": "3:word-fields",
-       "n": 5,
-       "title": "Words for go and words for look",
-       "type": "G3-397"
+       "title": "Words for Real People: Friendly, Helpful, Patient",
+       "type": "G3-824"
       },
       {
        "lesson": "3:shades-of-certainty",
-       "n": 8,
+       "n": 4,
        "title": "Knew, Believed, Suspected: How Sure Are You?",
        "type": "G3-825"
       },
       {
        "lesson": "3:root-clue-to-new-word",
-       "n": 9,
+       "n": 5,
        "title": "Use a Root Word You Know to Read a New Word",
        "type": "G3-840"
       }
@@ -9599,26 +10141,66 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "3:central-message",
+       "lesson": "3:purpose-predict-check",
        "n": 2,
+       "title": "Set a Purpose, Predict, and Check",
+       "type": "G3-938"
+      },
+      {
+       "lesson": "3:mental-images-sketch",
+       "n": 3,
+       "title": "Mental Images: Sketch What You Read",
+       "type": "G3-939"
+      },
+      {
+       "lesson": "3:central-message",
+       "n": 4,
        "title": "Retell a Story and Find Its Central Message",
        "type": "G3-504"
       },
       {
+       "lesson": "3:kinds-of-traditional-tales",
+       "n": 5,
+       "title": "Fable, Fairy Tale, Folktale, Legend, or Myth?",
+       "type": "G3-943"
+      },
+      {
        "lesson": "3:characters-actions",
-       "n": 3,
+       "n": 6,
        "title": "Characters: Traits, Feelings, and Actions",
        "type": "G3-506"
       },
       {
+       "lesson": "3:major-minor-characters",
+       "n": 7,
+       "title": "Major and Minor Characters",
+       "type": "G3-941"
+      },
+      {
+       "lesson": "3:setting-shapes-plot",
+       "n": 8,
+       "title": "How the Setting Shapes the Plot",
+       "type": "G3-942"
+      }
+     ]
+    },
+    {
+     "unit": "g3-discussing-stories-and-reading-aloud",
+     "lesson": "3:connections-self-text-world",
+     "n": 2,
+     "title": "Connections: Self, Text, and World",
+     "type": "G3-940",
+     "rank": 1,
+     "alts": [
+      {
        "lesson": "3:discussion-rules",
-       "n": 6,
+       "n": 4,
        "title": "Discussion Rules: Gaining the Floor with Respect",
        "type": "G3-831"
       },
       {
        "lesson": "3:discussion-stay-on-topic",
-       "n": 7,
+       "n": 5,
        "title": "Check, Stay on Topic, Link Your Comment",
        "type": "G3-832"
       }
@@ -9633,12 +10215,6 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "3:how-sentences-connect",
-       "n": 8,
-       "title": "How Sentences Connect: Compare, Cause and Effect, Order",
-       "type": "G3-829"
-      },
-      {
        "lesson": "3:answer-with-evidence",
        "n": 1,
        "title": "Answer with Evidence",
@@ -9651,51 +10227,91 @@
        "type": "G3-497"
       },
       {
-       "lesson": "3:maps-diagrams-photos",
+       "lesson": "3:comic-web-page-audiobook",
        "n": 4,
+       "title": "Comic, Web Page, or Audiobook?",
+       "type": "G3-944"
+      },
+      {
+       "lesson": "3:maps-diagrams-photos",
+       "n": 5,
        "title": "Maps, Diagrams, and Photos",
        "type": "G3-511"
       },
       {
        "lesson": "3:events-cause-effect",
-       "n": 5,
+       "n": 6,
        "title": "Events in Order, Cause and Effect",
        "type": "G3-501"
-      },
+      }
+     ]
+    },
+    {
+     "unit": "g3-informational-texts-structure-and-listening",
+     "lesson": "3:how-sentences-connect",
+     "n": 3,
+     "title": "How Sentences Connect: Compare, Cause and Effect, Order",
+     "type": "G3-829",
+     "rank": 1,
+     "alts": [
       {
        "lesson": "3:domain-words-in-a-text",
-       "n": 6,
+       "n": 1,
        "title": "Science and Social Studies Words in a Text",
        "type": "G3-827"
       },
       {
        "lesson": "3:author-view-and-my-view",
-       "n": 7,
+       "n": 2,
        "title": "What the Author Thinks and What I Think",
        "type": "G3-828"
+      },
+      {
+       "lesson": "3:text-structure-and-purpose",
+       "n": 4,
+       "title": "Text Structure and the Author's Purpose",
+       "type": "G3-945"
+      },
+      {
+       "lesson": "3:give-and-follow-directions",
+       "n": 6,
+       "title": "Follow the Walk on the Town Map",
+       "type": "G3-930"
       }
      ]
     }
    ],
    "taughtBy": {
-    "half": 85,
-    "of": 170,
+    "half": 110,
+    "of": 220,
     "units": [
      {
       "unit": "g3-reading-long-words",
-      "lastDay": 15
+      "lastDay": 19
      },
      {
       "unit": "g3-words-and-their-meanings",
-      "lastDay": 36
+      "lastDay": 32
+     },
+     {
+      "unit": "g3-dictionary-and-exact-words",
+      "lastDay": 45
      },
      {
       "unit": "g3-stories-evidence-lessons-characters",
-      "lastDay": 53
+      "lastDay": 64
+     },
+     {
+      "unit": "g3-discussing-stories-and-reading-aloud",
+      "lastDay": 77
      },
      {
       "unit": "g3-reading-to-learn-informational-texts",
-      "lastDay": 74
+      "lastDay": 92
+     },
+     {
+      "unit": "g3-informational-texts-structure-and-listening",
+      "lastDay": 107
      }
     ]
    }
@@ -9711,7 +10327,7 @@
     {
      "unit": "g2-long-vowels-and-vowel-teams",
      "lesson": "2:vowel-sounds-oo-ou-ow-oi-oy",
-     "n": 4,
+     "n": 5,
      "title": "Vowel Sounds: oo, ou, ow, oi, and oy",
      "type": "G2-532",
      "rank": 1,
@@ -9729,8 +10345,14 @@
        "type": "G2-530"
       },
       {
-       "lesson": "2:vowel-teams-long-a-e-o",
+       "lesson": "2:add-take-away-change-sound",
        "n": 3,
+       "title": "Add, Take Away, or Change a Sound",
+       "type": "G2-871"
+      },
+      {
+       "lesson": "2:vowel-teams-long-a-e-o",
+       "n": 4,
        "title": "Vowel Teams for Long a, e, and o",
        "type": "G2-531"
       }
@@ -9738,24 +10360,12 @@
     },
     {
      "unit": "g2-sentences-and-grammar",
-     "lesson": "2:verb-forms",
+     "lesson": "2:when-and-where-words",
      "n": 4,
-     "title": "Today and yesterday: verb forms",
-     "type": "G2-317",
+     "title": "When and Where: Adverbs and Prepositional Phrases",
+     "type": "G2-869",
      "rank": 1,
      "alts": [
-      {
-       "lesson": "2:collective-nouns",
-       "n": 7,
-       "title": "Group Words: a Flock, a Herd, a Team",
-       "type": "G2-760"
-      },
-      {
-       "lesson": "2:reflexive-pronouns",
-       "n": 8,
-       "title": "Myself, Ourselves: Reflexive Pronouns",
-       "type": "G2-761"
-      },
       {
        "lesson": "2:sentence-boundaries",
        "n": 1,
@@ -9763,20 +10373,54 @@
        "type": "G2-274"
       },
       {
-       "lesson": "2:word-classes",
+       "lesson": "2:join-with-and-or",
        "n": 2,
+       "title": "Join It with And or Or",
+       "type": "G2-870"
+      },
+      {
+       "lesson": "2:word-classes",
+       "n": 3,
        "title": "Nouns, verbs, and adjectives: three bins",
        "type": "G2-275"
+      }
+     ]
+    },
+    {
+     "unit": "g2-verbs-pronouns-and-questions",
+     "lesson": "2:collective-nouns",
+     "n": 5,
+     "title": "Group Words: a Flock, a Herd, a Team",
+     "type": "G2-760",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:reflexive-pronouns",
+       "n": 6,
+       "title": "Myself, Ourselves: Reflexive Pronouns",
+       "type": "G2-761"
+      },
+      {
+       "lesson": "2:verb-forms",
+       "n": 1,
+       "title": "Today and yesterday: verb forms",
+       "type": "G2-317"
       },
       {
        "lesson": "2:pronouns",
-       "n": 5,
+       "n": 2,
        "title": "Who does the pronoun stand for?",
        "type": "G2-353"
       },
       {
+       "lesson": "2:asking-or-telling",
+       "n": 4,
+       "title": "Asking or Telling?",
+       "type": "G2-868"
+      },
+      {
        "lesson": "2:answer-in-a-complete-sentence",
-       "n": 9,
+       "n": 7,
        "title": "Answer in a Complete Sentence",
        "type": "G2-773"
       }
@@ -9797,14 +10441,20 @@
        "type": "G2-545"
       },
       {
-       "lesson": "2:long-vowels-two-syllable-words",
+       "lesson": "2:silent-letters",
        "n": 3,
+       "title": "Silent Letters: kn, gn, wr, mb",
+       "type": "G2-872"
+      },
+      {
+       "lesson": "2:long-vowels-two-syllable-words",
+       "n": 4,
        "title": "Long vowels in two-syllable words",
        "type": "G2-546"
       },
       {
        "lesson": "2:tricky-words-could-would-should",
-       "n": 4,
+       "n": 6,
        "title": "Tricky words: could, would, should",
        "type": "G2-548"
       }
@@ -9847,32 +10497,54 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "2:cloze-context",
+       "lesson": "2:before-during-after-reading",
        "n": 2,
+       "title": "Before, During, and After I Read",
+       "type": "G2-874"
+      },
+      {
+       "lesson": "2:movie-in-my-mind",
+       "n": 3,
+       "title": "A Movie in My Mind",
+       "type": "G2-875"
+      },
+      {
+       "lesson": "2:self-text-world-connections",
+       "n": 4,
+       "title": "Self, Text, and World Connections",
+       "type": "G2-876"
+      },
+      {
+       "lesson": "2:cloze-context",
+       "n": 5,
        "title": "Fill in the story's missing words",
        "type": "G2-350"
-      },
-      {
-       "lesson": "2:cursive-writing",
-       "n": 5,
-       "title": "Cursive letters and connections",
-       "type": "G2-377"
-      },
+      }
+     ]
+    },
+    {
+     "unit": "g2-cursive-fluency-and-dictionary",
+     "lesson": "2:cursive-writing",
+     "n": 1,
+     "title": "Cursive letters and connections",
+     "type": "G2-377",
+     "rank": 1,
+     "alts": [
       {
        "lesson": "2:what-the-picture-tells",
-       "n": 7,
+       "n": 3,
        "title": "What Does the Picture Tell That the Words Do Not?",
        "type": "G2-769"
       },
       {
        "lesson": "2:check-spelling-in-a-dictionary",
-       "n": 8,
+       "n": 4,
        "title": "Check Your Spelling in a Dictionary",
        "type": "G2-775"
       },
       {
        "lesson": "2:dictionary-and-glossary-meanings",
-       "n": 9,
+       "n": 5,
        "title": "Look It Up: Which Meaning Fits?",
        "type": "G2-776"
       }
@@ -9891,74 +10563,28 @@
        "n": 3,
        "title": "Plan and draft a true story",
        "type": "G2-571"
-      }
-     ]
-    },
-    {
-     "unit": "g2-reading-to-learn-informational-texts",
-     "lesson": "2:main-topic-paragraphs",
-     "n": 2,
-     "title": "The Main Topic and Each Paragraph",
-     "type": "G2-519",
-     "rank": 1,
-     "alts": [
-      {
-       "lesson": "2:text-features",
-       "n": 3,
-       "title": "Text Features: Glossary and Index",
-       "type": "G2-520"
       },
       {
-       "lesson": "2:diagram-and-text",
-       "n": 4,
-       "title": "What the Diagram Shows",
-       "type": "G2-521"
-      },
-      {
-       "lesson": "2:steps-in-order",
+       "lesson": "2:publish-and-share",
        "n": 5,
-       "title": "Steps in Order: How It Is Made",
-       "type": "G2-522"
-      }
-     ]
-    },
-    {
-     "unit": "g2-informational-texts-questions-words-reasons",
-     "lesson": "2:wh-questions-in-a-text",
-     "n": 1,
-     "title": "Who, What, Where, When, Why, How? Find It in the Text",
-     "type": "G2-764",
-     "rank": 1,
-     "alts": [
-      {
-       "lesson": "2:bold-words-in-a-text",
-       "n": 2,
-       "title": "Bold Words: Use the Sentences, Then Check the Glossary",
-       "type": "G2-765"
-      },
-      {
-       "lesson": "2:authors-purpose",
-       "n": 3,
-       "title": "What Does the Author Want to Do?",
-       "type": "G2-766"
-      },
-      {
-       "lesson": "2:reasons-support-a-point",
-       "n": 4,
-       "title": "The Author's Point and the Reasons That Support It",
-       "type": "G2-767"
-      },
-      {
-       "lesson": "2:two-texts-important-points",
-       "n": 5,
-       "title": "Two Texts, One Topic: Compare the Important Points",
-       "type": "G2-774"
+       "title": "Publish and Share My Writing",
+       "type": "G2-879"
       }
      ]
     }
    ],
    "from": "end-of-2",
    "cut": [
+    {
+     "unit": "g2-reading-to-learn-informational-texts",
+     "lesson": "2:main-topic-paragraphs",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "g2-informational-texts-questions-words-reasons",
+     "lesson": "2:wh-questions-in-a-text",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
     {
      "unit": "g2-writing-to-inform",
      "lesson": "2:draft-facts-closing",
@@ -9967,6 +10593,11 @@
     {
      "unit": "g2-stories-beginnings-endings-and-versions",
      "lesson": "2:story-beginning-ending",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "g2-talking-listening-and-poems",
+     "lesson": "2:rhyme-repeat-and-beat",
      "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
     },
     {

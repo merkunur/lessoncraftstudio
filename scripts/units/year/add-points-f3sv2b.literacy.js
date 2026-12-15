@@ -30,7 +30,7 @@ const POINTS = [
   { tp: '2:listen-and-comment', grade: '2', strand: SL, types: ['G2-731'], after: '2:present-with-cue-cards', sv: 'SV.1-3.2.1',
     skill: 'Listen to a classmate\'s presentation, say something that was good about its content and ask a question that shows one has listened' },
   { tp: '2:give-oral-instructions', grade: '2', strand: SL, types: ['G2-732'], after: '2:listen-and-comment', sv: 'SV.1-3.2.3',
-    skill: 'Give and follow spoken instructions of several steps with position and order words, and check together whether the drawing came out as meant' },
+    skill: 'Follow, restate, and give spoken directions of three or four steps with order and position words (first, next, last; under, on, next to), then check together that the work matches' },
   { tp: '2:spoken-and-written-language', grade: '2', strand: L, types: ['G2-729'], after: '2:give-oral-instructions', sv: 'SV.1-3.4.4',
     skill: 'Compare spoken and written Swedish (dom and de, mej and mig, nån and någon, sen and sedan) and write spoken sentences as they are written' },
   { tp: '2:describe-a-character', grade: '2', strand: RL, types: ['G2-734'], after: '2:story-beginning-ending', sv: 'SV.1-3.3.2',

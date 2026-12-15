@@ -67,7 +67,10 @@ const SUBJECT_SESSIONS = { science: 3, social: 2, health: 1, sachunterricht: 3 }
 // again: each plan must fill its teaching weeks and stay within the weeks its grade has sub days for (K 30, G1 30, G2 32,
 // G3 31; TRAPS). Math keeps a daily lesson plus a second short lesson on some days (K 5.25, G1 6, G2 6, G3 5.5 a week);
 // science runs three or four periods a week (K 3.25, G1 3.75, G2 3.5, G3 4); social studies K 2.35, G2 3.5, G3 4.
-const GRADE_SESSIONS = { 'en:health:K': 2, 'en:health:1': 2, 'en:health:2': 2, 'en:health:3': 2, 'en:social:K': 2.35, 'en:social:1': 2.75, 'en:social:2': 3.5, 'en:social:3': 4, 'en:literacy:K': 6, 'en:literacy:1': 7, 'en:literacy:2': 6, 'en:literacy:3': 6, 'en:math:K': 5.25, 'en:math:1': 6, 'en:math:2': 6, 'en:math:3': 5.5, 'en:science:K': 3.25, 'en:science:1': 3.75, 'en:science:2': 3.5, 'en:science:3': 4 };
+// English literacy (2026-12-15, Texas batch TX4, 103 TEKS ELAR lines as lessons of their own): the Texas ELAR block is
+// a reading and a writing part (often 120 minutes or more), so most days carry two literacy lessons: K 7, G1 8, G2 7,
+// G3 7.75 a week. At 6/7/6/6 the four plans ran 38, 34, 38 and 39 weeks; now 30, 30, 29 and 29 (within the sub-day weeks).
+const GRADE_SESSIONS = { 'en:health:K': 2, 'en:health:1': 2, 'en:health:2': 2, 'en:health:3': 2, 'en:social:K': 2.35, 'en:social:1': 2.75, 'en:social:2': 3.5, 'en:social:3': 4, 'en:literacy:K': 7, 'en:literacy:1': 8, 'en:literacy:2': 7, 'en:literacy:3': 7.75, 'en:math:K': 5.25, 'en:math:1': 6, 'en:math:2': 6, 'en:math:3': 5.5, 'en:science:K': 3.25, 'en:science:1': 3.75, 'en:science:2': 3.5, 'en:science:3': 4 };
 const sessionsAWeek = (grade, ctx) => {
   if (ctx && GRADE_SESSIONS[ctx.loc + ':' + ctx.subject + ':' + grade]) return GRADE_SESSIONS[ctx.loc + ':' + ctx.subject + ':' + grade];
   if (ctx && SUBJECT_SESSIONS[ctx.subject]) return SUBJECT_SESSIONS[ctx.subject];

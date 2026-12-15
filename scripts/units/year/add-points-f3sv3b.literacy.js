@@ -44,7 +44,7 @@ const POINTS = [
   { tp: '3:opinion-and-reason-in-talk', grade: '3', strand: SL, types: ['G3-773'], after: '3:discussion-stay-on-topic', sv: 'SV.1-3.2.1',
     skill: 'In a conversation, say what one thinks and why, listen to the reasons of others and agree or disagree with a reason of one\'s own' },
   { tp: '3:give-and-follow-directions', grade: '3', strand: SL, types: ['G3-775'], after: '3:ask-and-summarize', sv: 'SV.1-3.2.3',
-    skill: 'Follow spoken directions on a map (straight on, left, right, past the crossing) and give a friend directions so clear that they arrive' },
+    skill: 'Follow spoken directions on a map (go straight, turn left or right, walk two blocks north, go past the library) and give a partner directions clear enough to get there' },
   { tp: '3:tone-and-body-language', grade: '3', strand: SL, types: ['G3-778'], after: '3:feedback-on-a-talk', sv: 'SV.1-3.4.3',
     skill: 'Say the same sentence in different ways with tone of voice, face and body, and hear how the way something is said changes what it means' },
   { tp: '3:write-a-letter-or-invitation', grade: '3', strand: W, types: ['G3-779'], after: '3:write-for-a-reader', sv: 'SV.1-3.1.3',

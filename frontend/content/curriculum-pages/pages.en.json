@@ -2621,11 +2621,11 @@
    "metaTitle": "Common Core Kindergarten ELA Standards Checklist",
    "metaDescription": "Kindergarten ELA standards checklist: Common Core reading, writing, and language codes with the lessons and worksheets for each, and those not yet covered.",
    "counts": {
-    "objectives": 65,
-    "taught": 61,
+    "objectives": 66,
+    "taught": 63,
     "near": 0,
-    "open": 4,
-    "lessons": 75
+    "open": 3,
+    "lessons": 91
    },
    "groups": [
     {
@@ -2640,8 +2640,15 @@
          "unit": "reading-stories-kindergarten-unit",
          "unitTitle": "Reading Stories",
          "unitGrade": "K",
-         "n": 3,
+         "n": 4,
          "title": "Ask and Answer Questions About a Story"
+        },
+        {
+         "unit": "reading-stories-kindergarten-unit",
+         "unitTitle": "Reading Stories",
+         "unitGrade": "K",
+         "n": 5,
+         "title": "Guess, Listen, and Find the Clues"
         }
        ]
       },
@@ -2654,7 +2661,7 @@
          "unit": "reading-stories-kindergarten-unit",
          "unitTitle": "Reading Stories",
          "unitGrade": "K",
-         "n": 2,
+         "n": 3,
          "title": "Retell the Story: Beginning, Middle, End"
         }
        ]
@@ -2670,6 +2677,13 @@
          "unitGrade": "K",
          "n": 1,
          "title": "Who Is in the Story, and Where?"
+        },
+        {
+         "unit": "reading-stories-kindergarten-unit",
+         "unitTitle": "Reading Stories",
+         "unitGrade": "K",
+         "n": 2,
+         "title": "A Puppet Play: Who Are the Characters?"
         }
        ]
       },
@@ -2682,7 +2696,7 @@
          "unit": "talking-about-books-kindergarten-unit",
          "unitTitle": "Talking About Books",
          "unitGrade": "K",
-         "n": 3,
+         "n": 5,
          "title": "A New Word in a Story"
         }
        ]
@@ -2690,14 +2704,28 @@
       {
        "code": "RL.K.5",
        "state": "taught",
-       "text": "Children tell a storybook page, a poem, and a fact book page apart and say what tells them: a character, rhymes, or facts.",
+       "text": "Children tell why we read a book from its title: for a story, for facts or to learn how. On the top level they also tell why its author wrote it: to tell a story, to teach facts or to make us laugh.",
        "lessons": [
         {
          "unit": "talking-about-books-kindergarten-unit",
          "unitTitle": "Talking About Books",
          "unitGrade": "K",
-         "n": 5,
+         "n": 7,
+         "title": "Why Read It? Why Write It? Book Covers"
+        },
+        {
+         "unit": "storybooks-tales-and-rhymes-kindergarten-unit",
+         "unitTitle": "Storybooks, Tales, and Rhymes",
+         "unitGrade": "K",
+         "n": 1,
          "title": "Storybook, Poem, or Fact Book?"
+        },
+        {
+         "unit": "storybooks-tales-and-rhymes-kindergarten-unit",
+         "unitTitle": "Storybooks, Tales, and Rhymes",
+         "unitGrade": "K",
+         "n": 2,
+         "title": "Fairy Tale, Fable, or Nursery Rhyme?"
         }
        ]
       },
@@ -2710,7 +2738,7 @@
          "unit": "talking-about-books-kindergarten-unit",
          "unitTitle": "Talking About Books",
          "unitGrade": "K",
-         "n": 4,
+         "n": 6,
          "title": "Who Wrote It? Who Drew It? A Storybook Cover"
         }
        ]
@@ -2724,7 +2752,7 @@
          "unit": "reading-stories-kindergarten-unit",
          "unitTitle": "Reading Stories",
          "unitGrade": "K",
-         "n": 4,
+         "n": 7,
          "title": "The Pictures and the Words"
         }
        ]
@@ -2738,14 +2766,25 @@
          "unit": "reading-stories-kindergarten-unit",
          "unitTitle": "Reading Stories",
          "unitGrade": "K",
-         "n": 5,
+         "n": 8,
          "title": "Two stories, two adventures"
         }
        ]
+      },
+      {
+       "code": "RL.K.10",
+       "state": "taught",
+       "text": "Children tell why we read a book from its title: for a story, for facts or to learn how. On the top level they also tell why its author wrote it: to tell a story, to teach facts or to make us laugh.",
+       "lessons": [
+        {
+         "unit": "talking-about-books-kindergarten-unit",
+         "unitTitle": "Talking About Books",
+         "unitGrade": "K",
+         "n": 7,
+         "title": "Why Read It? Why Write It? Book Covers"
+        }
+       ]
       }
-     ],
-     "open": [
-      "RL.K.10"
      ]
     },
     {
@@ -2790,6 +2829,13 @@
          "unitGrade": "K",
          "n": 4,
          "title": "First, Then"
+        },
+        {
+         "unit": "reading-to-learn-fact-texts-kindergarten-unit",
+         "unitTitle": "Reading to Learn: Fact Texts",
+         "unitGrade": "K",
+         "n": 5,
+         "title": "Steps or a Story? Why the Author Uses Numbers"
         }
        ]
       },
@@ -2799,10 +2845,10 @@
        "text": "Children ask what a new word in a fact text means and use what the text tells (what it is, what it does) to choose the picture that shows it.",
        "lessons": [
         {
-         "unit": "reading-to-learn-fact-texts-kindergarten-unit",
-         "unitTitle": "Reading to Learn: Fact Texts",
+         "unit": "fact-texts-authors-and-research-kindergarten-unit",
+         "unitTitle": "Fact Texts: Authors, Reasons, and Research",
          "unitGrade": "K",
-         "n": 6,
+         "n": 1,
          "title": "A New Word in a Fact Text"
         }
        ]
@@ -2827,10 +2873,10 @@
        "text": "Children find the author and the illustrator on a fact book cover and tell what each one did: the author wrote the words, the illustrator made the pictures.",
        "lessons": [
         {
-         "unit": "reading-to-learn-fact-texts-kindergarten-unit",
-         "unitTitle": "Reading to Learn: Fact Texts",
+         "unit": "fact-texts-authors-and-research-kindergarten-unit",
+         "unitTitle": "Fact Texts: Authors, Reasons, and Research",
          "unitGrade": "K",
-         "n": 7,
+         "n": 2,
          "title": "Who Wrote It? Who Drew It? A Fact Book Cover"
         }
        ]
@@ -2855,11 +2901,18 @@
        "text": "Children hear an author's point (Bees are helpful) and find the reasons the author gives for it: the sentences that tell why, not just true facts.",
        "lessons": [
         {
-         "unit": "reading-to-learn-fact-texts-kindergarten-unit",
-         "unitTitle": "Reading to Learn: Fact Texts",
+         "unit": "fact-texts-authors-and-research-kindergarten-unit",
+         "unitTitle": "Fact Texts: Authors, Reasons, and Research",
          "unitGrade": "K",
-         "n": 8,
+         "n": 3,
          "title": "The Author's Reasons: Why Does the Author Say So?"
+        },
+        {
+         "unit": "fact-texts-authors-and-research-kindergarten-unit",
+         "unitTitle": "Fact Texts: Authors, Reasons, and Research",
+         "unitGrade": "K",
+         "n": 4,
+         "title": "Posters That Want You to Do Something"
         }
        ]
       },
@@ -2872,7 +2925,7 @@
          "unit": "reading-to-learn-fact-texts-kindergarten-unit",
          "unitTitle": "Reading to Learn: Fact Texts",
          "unitGrade": "K",
-         "n": 5,
+         "n": 6,
          "title": "Two Texts, One Topic"
         }
        ]
@@ -2956,6 +3009,20 @@
        ]
       },
       {
+       "code": "RF.K.2",
+       "state": "taught",
+       "text": "Children hear a sentence spoken aloud, clap once for each word, color one box for each word and circle how many words the sentence has. They learn that a spoken sentence is made of separate words.",
+       "lessons": [
+        {
+         "unit": "hearing-sounds-in-words-kindergarten-unit",
+         "unitTitle": "Hearing Sounds in Words",
+         "unitGrade": "K",
+         "n": 2,
+         "title": "How Many Words? Listen, Clap, and Count"
+        }
+       ]
+      },
+      {
        "code": "RF.K.2.a",
        "state": "taught",
        "text": "Children say two picture words aloud and decide whether they rhyme.",
@@ -2966,6 +3033,13 @@
          "unitGrade": "K",
          "n": 1,
          "title": "Hear the rhyme"
+        },
+        {
+         "unit": "storybooks-tales-and-rhymes-kindergarten-unit",
+         "unitTitle": "Storybooks, Tales, and Rhymes",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "Clap the Beat and Find the Rhymes"
         },
         {
          "unit": "sounds-spelling-and-syllables-grade-1-unit",
@@ -2985,8 +3059,15 @@
          "unit": "hearing-sounds-in-words-kindergarten-unit",
          "unitTitle": "Hearing Sounds in Words",
          "unitGrade": "K",
-         "n": 2,
+         "n": 3,
          "title": "Clap the syllables"
+        },
+        {
+         "unit": "hearing-sounds-in-words-kindergarten-unit",
+         "unitTitle": "Hearing Sounds in Words",
+         "unitGrade": "K",
+         "n": 4,
+         "title": "Syllable Play: Put Together, Take Away, Swap"
         },
         {
          "unit": "two-syllable-words-grade-1-unit",
@@ -3006,7 +3087,7 @@
          "unit": "hearing-sounds-in-words-kindergarten-unit",
          "unitTitle": "Hearing Sounds in Words",
          "unitGrade": "K",
-         "n": 3,
+         "n": 5,
          "title": "Blend the first sound and the rest"
         }
        ]
@@ -3020,21 +3101,21 @@
          "unit": "hearing-sounds-in-words-kindergarten-unit",
          "unitTitle": "Hearing Sounds in Words",
          "unitGrade": "K",
-         "n": 4,
+         "n": 6,
          "title": "Beginning sounds"
         },
         {
          "unit": "hearing-sounds-in-words-kindergarten-unit",
          "unitTitle": "Hearing Sounds in Words",
          "unitGrade": "K",
-         "n": 5,
+         "n": 7,
          "title": "Ending sounds and middle sounds"
         },
         {
          "unit": "hearing-sounds-in-words-kindergarten-unit",
          "unitTitle": "Hearing Sounds in Words",
          "unitGrade": "K",
-         "n": 6,
+         "n": 8,
          "title": "Say it slowly: one sound, one box"
         },
         {
@@ -3057,6 +3138,20 @@
          "unitGrade": "K",
          "n": 3,
          "title": "Change one sound to make a new word"
+        },
+        {
+         "unit": "sounds-spelling-and-syllables-grade-1-unit",
+         "unitTitle": "Sounds and Short-Vowel Words",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "Add, Change, or Take Away a Sound"
+        },
+        {
+         "unit": "long-vowels-and-vowel-teams-grade-2-unit",
+         "unitTitle": "Long Vowels and Vowel Teams",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Add, Take Away, or Change a Sound"
         }
        ]
       },
@@ -3090,21 +3185,21 @@
          "unit": "hearing-sounds-in-words-kindergarten-unit",
          "unitTitle": "Hearing Sounds in Words",
          "unitGrade": "K",
-         "n": 4,
+         "n": 6,
          "title": "Beginning sounds"
         },
         {
          "unit": "hearing-sounds-in-words-kindergarten-unit",
          "unitTitle": "Hearing Sounds in Words",
          "unitGrade": "K",
-         "n": 5,
+         "n": 7,
          "title": "Ending sounds and middle sounds"
         },
         {
          "unit": "hearing-sounds-in-words-kindergarten-unit",
          "unitTitle": "Hearing Sounds in Words",
          "unitGrade": "K",
-         "n": 7,
+         "n": 9,
          "title": "Build the word"
         }
        ]
@@ -3118,14 +3213,14 @@
          "unit": "hearing-sounds-in-words-kindergarten-unit",
          "unitTitle": "Hearing Sounds in Words",
          "unitGrade": "K",
-         "n": 5,
+         "n": 7,
          "title": "Ending sounds and middle sounds"
         },
         {
          "unit": "hearing-sounds-in-words-kindergarten-unit",
          "unitTitle": "Hearing Sounds in Words",
          "unitGrade": "K",
-         "n": 7,
+         "n": 9,
          "title": "Build the word"
         },
         {
@@ -3155,6 +3250,13 @@
          "unitGrade": "K",
          "n": 2,
          "title": "Sight words"
+        },
+        {
+         "unit": "first-words-to-read-kindergarten-unit",
+         "unitTitle": "First Words to Read",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "Read, Cover, Write, Check: My First Words"
         },
         {
          "unit": "letters-and-handwriting-kindergarten-unit",
@@ -3188,7 +3290,7 @@
          "unit": "first-words-to-read-kindergarten-unit",
          "unitTitle": "First Words to Read",
          "unitGrade": "K",
-         "n": 3,
+         "n": 5,
          "title": "Read a little book"
         }
        ]
@@ -3270,8 +3372,15 @@
          "unit": "draw-and-write-opinions-facts-and-stories-kindergarten-unit",
          "unitTitle": "Draw and Write: Opinions, Facts, and Stories",
          "unitGrade": "K",
-         "n": 6,
+         "n": 7,
          "title": "Our Author Study: Books by One Author"
+        },
+        {
+         "unit": "fact-texts-authors-and-research-kindergarten-unit",
+         "unitTitle": "Fact Texts: Authors, Reasons, and Research",
+         "unitGrade": "K",
+         "n": 6,
+         "title": "Our Class Research: Wonder, Look, Find, Share"
         }
        ]
       },
@@ -3281,11 +3390,18 @@
        "text": "Children answer a class question with a fact card the teacher reads: they find the fact that answers it (not just any true fact), then draw and label the answer.",
        "lessons": [
         {
-         "unit": "reading-to-learn-fact-texts-kindergarten-unit",
-         "unitTitle": "Reading to Learn: Fact Texts",
+         "unit": "fact-texts-authors-and-research-kindergarten-unit",
+         "unitTitle": "Fact Texts: Authors, Reasons, and Research",
          "unitGrade": "K",
-         "n": 9,
+         "n": 5,
          "title": "Find the Answer: Our Question and a Fact Card"
+        },
+        {
+         "unit": "fact-texts-authors-and-research-kindergarten-unit",
+         "unitTitle": "Fact Texts: Authors, Reasons, and Research",
+         "unitGrade": "K",
+         "n": 6,
+         "title": "Our Class Research: Wonder, Look, Find, Share"
         }
        ]
       }
@@ -3341,7 +3457,7 @@
          "unit": "reading-stories-kindergarten-unit",
          "unitTitle": "Reading Stories",
          "unitGrade": "K",
-         "n": 3,
+         "n": 4,
          "title": "Ask and Answer Questions About a Story"
         }
        ]
@@ -3349,13 +3465,20 @@
       {
        "code": "SL.K.3",
        "state": "taught",
-       "text": "Children choose who can help with an everyday problem (a hurt knee, a sick dog, a spill) and the question to ask, to get help, get information, or clear up what they did not hear.",
+       "text": "Children learn what to do when they do not understand a story: listen again or read again, look at the picture, ask a question, or use what they already know. They choose the tool that fixes each problem and tell tools that help from ones that do not.",
        "lessons": [
+        {
+         "unit": "reading-stories-kindergarten-unit",
+         "unitTitle": "Reading Stories",
+         "unitGrade": "K",
+         "n": 6,
+         "title": "When I Do Not Understand: My Fix-Up Tools"
+        },
         {
          "unit": "words-and-sentences-kindergarten-unit",
          "unitTitle": "Words and Sentences",
          "unitGrade": "K",
-         "n": 7,
+         "n": 8,
          "title": "Who Can Help? What Can I Ask?"
         }
        ]
@@ -3391,13 +3514,20 @@
       {
        "code": "SL.K.6",
        "state": "taught",
-       "text": "Children say one idea clearly (\"I feel ... because ...\"), loud enough for the listeners and looking at them, and so express a feeling and its reason.",
+       "text": "Children greet a grown-up and a classmate, say their own name, ask a new friend's name, invite a friend to play and ask politely for what they need. They choose the words that fit each moment and then say them aloud with a partner.",
        "lessons": [
+        {
+         "unit": "talking-about-books-kindergarten-unit",
+         "unitTitle": "Talking About Books",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "Hello, My Name Is: Greet, Ask, and Tell"
+        },
         {
          "unit": "draw-and-write-opinions-facts-and-stories-kindergarten-unit",
          "unitTitle": "Draw and Write: Opinions, Facts, and Stories",
          "unitGrade": "K",
-         "n": 5,
+         "n": 6,
          "title": "Speaking Stars: I Feel ... Because ..."
         }
        ]
@@ -3451,7 +3581,7 @@
          "unit": "first-words-to-read-kindergarten-unit",
          "unitTitle": "First Words to Read",
          "unitGrade": "K",
-         "n": 4,
+         "n": 6,
          "title": "One and many"
         }
        ]
@@ -3469,10 +3599,10 @@
          "title": "Who, what, where"
         },
         {
-         "unit": "sentences-and-grammar-grade-2-unit",
-         "unitTitle": "Sentences and Grammar",
+         "unit": "verbs-pronouns-and-questions-grade-2-unit",
+         "unitTitle": "Verbs, Pronouns, and Questions",
          "unitGrade": "2",
-         "n": 6,
+         "n": 3,
          "title": "Write the question"
         }
        ]
@@ -3486,7 +3616,7 @@
          "unit": "words-and-sentences-kindergarten-unit",
          "unitTitle": "Words and Sentences",
          "unitGrade": "K",
-         "n": 2,
+         "n": 3,
          "title": "In, on top of, under, next to"
         }
        ]
@@ -3500,7 +3630,7 @@
          "unit": "words-and-sentences-kindergarten-unit",
          "unitTitle": "Words and Sentences",
          "unitGrade": "K",
-         "n": 5,
+         "n": 6,
          "title": "Say more: make the sentence longer"
         }
        ]
@@ -3514,7 +3644,7 @@
          "unit": "words-and-sentences-kindergarten-unit",
          "unitTitle": "Words and Sentences",
          "unitGrade": "K",
-         "n": 3,
+         "n": 4,
          "title": "A sentence starts with a capital letter"
         }
        ]
@@ -3528,7 +3658,7 @@
          "unit": "words-and-sentences-kindergarten-unit",
          "unitTitle": "Words and Sentences",
          "unitGrade": "K",
-         "n": 4,
+         "n": 5,
          "title": "A period or a question mark?"
         }
        ]
@@ -3542,7 +3672,7 @@
          "unit": "hearing-sounds-in-words-kindergarten-unit",
          "unitTitle": "Hearing Sounds in Words",
          "unitGrade": "K",
-         "n": 7,
+         "n": 9,
          "title": "Build the word"
         }
        ]
@@ -3550,14 +3680,28 @@
       {
        "code": "L.K.2.d",
        "state": "taught",
-       "text": "Children build a three-sound word for a picture from its letters, in the order of its sounds.",
+       "text": "Children learn to spell high-frequency words from memory with the routine read, cover, write, check: they read the word, cover it, write it, then uncover it and compare each letter. On the top level they write words the teacher says.",
        "lessons": [
         {
          "unit": "hearing-sounds-in-words-kindergarten-unit",
          "unitTitle": "Hearing Sounds in Words",
          "unitGrade": "K",
-         "n": 7,
+         "n": 9,
          "title": "Build the word"
+        },
+        {
+         "unit": "first-words-to-read-kindergarten-unit",
+         "unitTitle": "First Words to Read",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "Read, Cover, Write, Check: My First Words"
+        },
+        {
+         "unit": "draw-and-write-opinions-facts-and-stories-kindergarten-unit",
+         "unitTitle": "Draw and Write: Opinions, Facts, and Stories",
+         "unitGrade": "K",
+         "n": 5,
+         "title": "Fix the Spelling: Short Words and Heart Words"
         }
        ]
       },
@@ -3584,7 +3728,7 @@
          "unit": "words-and-sentences-kindergarten-unit",
          "unitTitle": "Words and Sentences",
          "unitGrade": "K",
-         "n": 6,
+         "n": 7,
          "title": "Word Parts: -s, un-, and -less"
         }
        ]
@@ -3701,7 +3845,7 @@
     "taught": 71,
     "near": 0,
     "open": 3,
-    "lessons": 82
+    "lessons": 96
    },
    "groups": [
     {
@@ -3710,14 +3854,28 @@
       {
        "code": "RL.1.1",
        "state": "taught",
-       "text": "Children answer questions about key details in a short story and show the sentence that tells the answer.",
+       "text": "Before reading, children say why they will read a story (to enjoy a story, to learn facts) and draw what they think will happen from the title and the picture. After reading, they check the guess (yes, almost, no) and answer questions about what happened.",
        "lessons": [
+        {
+         "unit": "reading-sentences-and-stories-grade-1-unit",
+         "unitTitle": "Reading Sentences and Stories",
+         "unitGrade": "1",
+         "n": 6,
+         "title": "Before I Read: Why, and What Will Happen?"
+        },
         {
          "unit": "reading-stories-characters-and-lessons-grade-1-unit",
          "unitTitle": "Reading Stories: Characters and Lessons",
          "unitGrade": "1",
          "n": 1,
          "title": "Find the Answer in the Story"
+        },
+        {
+         "unit": "reading-stories-characters-and-lessons-grade-1-unit",
+         "unitTitle": "Reading Stories: Characters and Lessons",
+         "unitGrade": "1",
+         "n": 2,
+         "title": "Clues and Smart Guesses"
         }
        ]
       },
@@ -3730,7 +3888,7 @@
          "unit": "reading-stories-characters-and-lessons-grade-1-unit",
          "unitTitle": "Reading Stories: Characters and Lessons",
          "unitGrade": "1",
-         "n": 3,
+         "n": 5,
          "title": "Retell the Story and Tell Its Lesson"
         }
        ]
@@ -3744,21 +3902,42 @@
          "unit": "reading-stories-characters-and-lessons-grade-1-unit",
          "unitTitle": "Reading Stories: Characters and Lessons",
          "unitGrade": "1",
-         "n": 2,
+         "n": 3,
          "title": "Characters, Setting, and Big Events"
+        },
+        {
+         "unit": "reading-stories-characters-and-lessons-grade-1-unit",
+         "unitTitle": "Reading Stories: Characters and Lessons",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "Read a Play: Characters and Setting"
+        },
+        {
+         "unit": "stories-beginnings-endings-and-versions-grade-2-unit",
+         "unitTitle": "Stories: Beginnings, Endings, and Versions",
+         "unitGrade": "2",
+         "n": 2,
+         "title": "Why the Setting Matters"
         }
        ]
       },
       {
        "code": "RL.1.4",
        "state": "taught",
-       "text": "Children find words in a story that tell how a character feels and words that tell how something looks, sounds, tastes, smells, or feels.",
+       "text": "Children make a picture in their mind as they read, using the words that help them see, hear and smell, then draw it and label it with words from the text. When the reading stops making sense, they choose a fix-up tool: ask a question, read it again, or look at the picture.",
        "lessons": [
+        {
+         "unit": "reading-sentences-and-stories-grade-1-unit",
+         "unitTitle": "Reading Sentences and Stories",
+         "unitGrade": "1",
+         "n": 7,
+         "title": "Make a Picture in Your Mind"
+        },
         {
          "unit": "reading-stories-characters-and-lessons-grade-1-unit",
          "unitTitle": "Reading Stories: Characters and Lessons",
          "unitGrade": "1",
-         "n": 4,
+         "n": 6,
          "title": "Words That Show Feelings and Senses"
         }
        ]
@@ -3786,7 +3965,7 @@
          "unit": "reading-stories-characters-and-lessons-grade-1-unit",
          "unitTitle": "Reading Stories: Characters and Lessons",
          "unitGrade": "1",
-         "n": 5,
+         "n": 7,
          "title": "Who Is Telling the Story?"
         }
        ]
@@ -3814,7 +3993,7 @@
          "unit": "comparing-stories-listening-and-asking-grade-1-unit",
          "unitTitle": "Comparing Stories, Listening, and Asking",
          "unitGrade": "1",
-         "n": 2,
+         "n": 3,
          "title": "Two Characters, Two Adventures: Compare Them"
         }
        ]
@@ -3866,6 +4045,13 @@
          "unitGrade": "1",
          "n": 1,
          "title": "How Are They Connected? Because and So"
+        },
+        {
+         "unit": "reading-informational-texts-closely-grade-1-unit",
+         "unitTitle": "Reading Informational Texts Closely",
+         "unitGrade": "1",
+         "n": 2,
+         "title": "Time Order or Describing?"
         }
        ]
       },
@@ -3878,7 +4064,7 @@
          "unit": "reading-informational-texts-closely-grade-1-unit",
          "unitTitle": "Reading Informational Texts Closely",
          "unitGrade": "1",
-         "n": 2,
+         "n": 3,
          "title": "What Does the Word Mean? Ask and Find Out"
         }
        ]
@@ -3886,8 +4072,15 @@
       {
        "code": "RI.1.5",
        "state": "taught",
-       "text": "Children name the text features of an informational text (title, heading, bold word, picture, caption, glossary) and use headings, bold words, a caption, and a glossary to find facts and word meanings.",
+       "text": "Children learn the parts of a digital text and what each is for: a heading tells what the page is about, a caption tells about a picture, a link or button takes you to another page, and a video shows moving pictures with sound.",
        "lessons": [
+        {
+         "unit": "reading-informational-texts-closely-grade-1-unit",
+         "unitTitle": "Reading Informational Texts Closely",
+         "unitGrade": "1",
+         "n": 5,
+         "title": "Links, Captions, and Videos: Digital Texts"
+        },
         {
          "unit": "reading-to-learn-informational-texts-grade-1-unit",
          "unitTitle": "Reading to Learn: Informational Texts",
@@ -3906,7 +4099,7 @@
          "unit": "reading-informational-texts-closely-grade-1-unit",
          "unitTitle": "Reading Informational Texts Closely",
          "unitGrade": "1",
-         "n": 3,
+         "n": 4,
          "title": "From the Picture or From the Words?"
         }
        ]
@@ -3920,7 +4113,7 @@
          "unit": "reading-informational-texts-closely-grade-1-unit",
          "unitTitle": "Reading Informational Texts Closely",
          "unitGrade": "1",
-         "n": 4,
+         "n": 6,
          "title": "The Key Idea of Each Page: Pictures, Captions, Words"
         }
        ]
@@ -3934,7 +4127,7 @@
          "unit": "reading-informational-texts-closely-grade-1-unit",
          "unitTitle": "Reading Informational Texts Closely",
          "unitGrade": "1",
-         "n": 5,
+         "n": 7,
          "title": "The Author's Point and Reasons"
         }
        ]
@@ -3948,7 +4141,7 @@
          "unit": "reading-informational-texts-closely-grade-1-unit",
          "unitTitle": "Reading Informational Texts Closely",
          "unitGrade": "1",
-         "n": 6,
+         "n": 8,
          "title": "Two Texts, One Topic: Alike and Different"
         }
        ]
@@ -4026,7 +4219,7 @@
          "unit": "hearing-sounds-in-words-kindergarten-unit",
          "unitTitle": "Hearing Sounds in Words",
          "unitGrade": "K",
-         "n": 6,
+         "n": 8,
          "title": "Say it slowly: one sound, one box"
         },
         {
@@ -4103,7 +4296,7 @@
          "unit": "sounds-spelling-and-syllables-grade-1-unit",
          "unitTitle": "Sounds and Short-Vowel Words",
          "unitGrade": "1",
-         "n": 4,
+         "n": 5,
          "title": "Word families"
         }
        ]
@@ -4250,7 +4443,7 @@
          "unit": "reading-sentences-and-stories-grade-1-unit",
          "unitTitle": "Reading Sentences and Stories",
          "unitGrade": "1",
-         "n": 6,
+         "n": 8,
          "title": "Read It Three Times: Smooth and With Expression"
         }
        ]
@@ -4327,6 +4520,13 @@
          "unitGrade": "1",
          "n": 4,
          "title": "Revise and edit with a checklist"
+        },
+        {
+         "unit": "writing-stories-opinions-and-facts-grade-1-unit",
+         "unitTitle": "Writing: Stories, Opinions, and Facts",
+         "unitGrade": "1",
+         "n": 5,
+         "title": "Fix the Spelling and Publish"
         }
        ]
       },
@@ -4339,8 +4539,15 @@
          "unit": "writing-stories-opinions-and-facts-grade-1-unit",
          "unitTitle": "Writing: Stories, Opinions, and Facts",
          "unitGrade": "1",
-         "n": 6,
+         "n": 7,
          "title": "Our Class How-To Book: Read, Then Write the Steps"
+        },
+        {
+         "unit": "reading-to-learn-informational-texts-grade-1-unit",
+         "unitTitle": "Reading to Learn: Informational Texts",
+         "unitGrade": "1",
+         "n": 6,
+         "title": "My Research Plan: Wonder, Look, Find, Share"
         }
        ]
       },
@@ -4353,8 +4560,15 @@
          "unit": "writing-stories-opinions-and-facts-grade-1-unit",
          "unitTitle": "Writing: Stories, Opinions, and Facts",
          "unitGrade": "1",
-         "n": 7,
+         "n": 8,
          "title": "Research Card: Find the Answer to a Question"
+        },
+        {
+         "unit": "reading-to-learn-informational-texts-grade-1-unit",
+         "unitTitle": "Reading to Learn: Informational Texts",
+         "unitGrade": "1",
+         "n": 6,
+         "title": "My Research Plan: Wonder, Look, Find, Share"
         }
        ]
       }
@@ -4389,7 +4603,7 @@
          "unit": "reading-stories-characters-and-lessons-grade-1-unit",
          "unitTitle": "Reading Stories: Characters and Lessons",
          "unitGrade": "1",
-         "n": 6,
+         "n": 8,
          "title": "Book Talk: Listen, Then Add On"
         }
        ]
@@ -4403,7 +4617,7 @@
          "unit": "reading-stories-characters-and-lessons-grade-1-unit",
          "unitTitle": "Reading Stories: Characters and Lessons",
          "unitGrade": "1",
-         "n": 6,
+         "n": 8,
          "title": "Book Talk: Listen, Then Add On"
         }
        ]
@@ -4417,7 +4631,7 @@
          "unit": "comparing-stories-listening-and-asking-grade-1-unit",
          "unitTitle": "Comparing Stories, Listening, and Asking",
          "unitGrade": "1",
-         "n": 3,
+         "n": 4,
          "title": "Ask to Clear It Up: Questions in a Class Talk"
         }
        ]
@@ -4431,7 +4645,7 @@
          "unit": "comparing-stories-listening-and-asking-grade-1-unit",
          "unitTitle": "Comparing Stories, Listening, and Asking",
          "unitGrade": "1",
-         "n": 4,
+         "n": 5,
          "title": "Listen and Answer: Key Details of a Text Read Aloud"
         }
        ]
@@ -4445,7 +4659,7 @@
          "unit": "comparing-stories-listening-and-asking-grade-1-unit",
          "unitTitle": "Comparing Stories, Listening, and Asking",
          "unitGrade": "1",
-         "n": 5,
+         "n": 7,
          "title": "Ask the Speaker: Questions to Find Out More"
         }
        ]
@@ -4453,13 +4667,20 @@
       {
        "code": "SL.1.4",
        "state": "taught",
-       "text": "Children plan and give a show and tell: they describe something with relevant details and use a labeled drawing to make their ideas clear.",
+       "text": "Children introduce themselves and a friend, tell a friend about something they did, in order, say how they feel and why, and ask politely for what they need. They choose what a good speaker would say and then practice with a partner.",
        "lessons": [
+        {
+         "unit": "comparing-stories-listening-and-asking-grade-1-unit",
+         "unitTitle": "Comparing Stories, Listening, and Asking",
+         "unitGrade": "1",
+         "n": 8,
+         "title": "Meet, Tell, and Share Feelings"
+        },
         {
          "unit": "writing-stories-opinions-and-facts-grade-1-unit",
          "unitTitle": "Writing: Stories, Opinions, and Facts",
          "unitGrade": "1",
-         "n": 5,
+         "n": 6,
          "title": "Show and Tell: Draw, Label, and Tell"
         }
        ]
@@ -4473,7 +4694,7 @@
          "unit": "writing-stories-opinions-and-facts-grade-1-unit",
          "unitTitle": "Writing: Stories, Opinions, and Facts",
          "unitGrade": "1",
-         "n": 5,
+         "n": 6,
          "title": "Show and Tell: Draw, Label, and Tell"
         }
        ]
@@ -4483,6 +4704,13 @@
        "state": "taught",
        "text": "Children tell a complete sentence from a part of one, finish the part, and say and write complete sentences when the task calls for them.",
        "lessons": [
+        {
+         "unit": "comparing-stories-listening-and-asking-grade-1-unit",
+         "unitTitle": "Comparing Stories, Listening, and Asking",
+         "unitGrade": "1",
+         "n": 8,
+         "title": "Meet, Tell, and Share Feelings"
+        },
         {
          "unit": "sentences-nouns-and-commas-grade-1-unit",
          "unitTitle": "Sentences, Nouns, and Commas",
@@ -4506,8 +4734,15 @@
          "unit": "sounds-spelling-and-syllables-grade-1-unit",
          "unitTitle": "Sounds and Short-Vowel Words",
          "unitGrade": "1",
-         "n": 6,
+         "n": 7,
          "title": "Print Every Letter: Lowercase Letters and Capitals"
+        },
+        {
+         "unit": "sounds-spelling-and-syllables-grade-1-unit",
+         "unitTitle": "Sounds and Short-Vowel Words",
+         "unitGrade": "1",
+         "n": 8,
+         "title": "Finger Spaces: Print It Neatly"
         }
        ]
       },
@@ -4542,8 +4777,15 @@
       {
        "code": "L.1.1.d",
        "state": "taught",
-       "text": "Children choose the pronoun that takes the place of a name and write it in a sentence.",
+       "text": "Children choose the word for a person that fits a sentence: I, me or my, and he, him or his. On higher levels they choose the word that takes the place of a name: Ben is he, Ana is she.",
        "lessons": [
+        {
+         "unit": "words-and-sentences-kindergarten-unit",
+         "unitTitle": "Words and Sentences",
+         "unitGrade": "K",
+         "n": 2,
+         "title": "I, Me, My, He, Him, His: Choose the Pronoun"
+        },
         {
          "unit": "words-and-how-they-work-grade-1-unit",
          "unitTitle": "Words in Sentences: Grammar",
@@ -4552,10 +4794,10 @@
          "title": "He, she, it, they"
         },
         {
-         "unit": "sentences-and-grammar-grade-2-unit",
-         "unitTitle": "Sentences and Grammar",
+         "unit": "verbs-pronouns-and-questions-grade-2-unit",
+         "unitTitle": "Verbs, Pronouns, and Questions",
          "unitGrade": "2",
-         "n": 5,
+         "n": 2,
          "title": "Who does the pronoun stand for?"
         }
        ]
@@ -4573,10 +4815,17 @@
          "title": "Yesterday, today, tomorrow: verb tense"
         },
         {
-         "unit": "sentences-and-grammar-grade-2-unit",
-         "unitTitle": "Sentences and Grammar",
+         "unit": "words-and-how-they-work-grade-1-unit",
+         "unitTitle": "Words in Sentences: Grammar",
+         "unitGrade": "1",
+         "n": 8,
+         "title": "Yesterday, Today, Tomorrow: Time Words"
+        },
+        {
+         "unit": "verbs-pronouns-and-questions-grade-2-unit",
+         "unitTitle": "Verbs, Pronouns, and Questions",
          "unitGrade": "2",
-         "n": 4,
+         "n": 1,
          "title": "Today and yesterday: verb forms"
         }
        ]
@@ -4597,7 +4846,7 @@
          "unit": "sentences-and-grammar-grade-2-unit",
          "unitTitle": "Sentences and Grammar",
          "unitGrade": "2",
-         "n": 2,
+         "n": 3,
          "title": "Nouns, verbs, and adjectives: three bins"
         }
        ]
@@ -4625,7 +4874,7 @@
          "unit": "first-words-to-read-kindergarten-unit",
          "unitTitle": "First Words to Read",
          "unitGrade": "K",
-         "n": 5,
+         "n": 7,
          "title": "A or an?"
         },
         {
@@ -4648,6 +4897,13 @@
          "unitGrade": "1",
          "n": 4,
          "title": "Which Way? Toward, Through, Around, and More"
+        },
+        {
+         "unit": "sentences-and-grammar-grade-2-unit",
+         "unitTitle": "Sentences and Grammar",
+         "unitGrade": "2",
+         "n": 4,
+         "title": "When and Where: Adverbs and Prepositional Phrases"
         }
        ]
       },
@@ -4664,10 +4920,10 @@
          "title": "Unscramble the sentence"
         },
         {
-         "unit": "sentences-and-grammar-grade-2-unit",
-         "unitTitle": "Sentences and Grammar",
+         "unit": "verbs-pronouns-and-questions-grade-2-unit",
+         "unitTitle": "Verbs, Pronouns, and Questions",
          "unitGrade": "2",
-         "n": 6,
+         "n": 3,
          "title": "Write the question"
         }
        ]
@@ -4730,8 +4986,15 @@
          "unit": "sounds-spelling-and-syllables-grade-1-unit",
          "unitTitle": "Sounds and Short-Vowel Words",
          "unitGrade": "1",
-         "n": 5,
+         "n": 6,
          "title": "Spell the picture word"
+        },
+        {
+         "unit": "writing-stories-opinions-and-facts-grade-1-unit",
+         "unitTitle": "Writing: Stories, Opinions, and Facts",
+         "unitGrade": "1",
+         "n": 5,
+         "title": "Fix the Spelling and Publish"
         }
        ]
       },
@@ -4744,7 +5007,7 @@
          "unit": "sounds-spelling-and-syllables-grade-1-unit",
          "unitTitle": "Sounds and Short-Vowel Words",
          "unitGrade": "1",
-         "n": 5,
+         "n": 6,
          "title": "Spell the picture word"
         }
        ]
@@ -9145,10 +9408,10 @@
    "metaDescription": "First grade ELAR TEKS checklist for Texas: each reading and language arts expectation with the lessons and worksheets that teach it, and those not yet covered.",
    "counts": {
     "objectives": 85,
-    "taught": 58,
-    "near": 4,
-    "open": 23,
-    "lessons": 62
+    "taught": 83,
+    "near": 0,
+    "open": 2,
+    "lessons": 75
    },
    "groups": [
     {
@@ -9169,6 +9432,20 @@
        ]
       },
       {
+       "code": "1.1.B",
+       "state": "taught",
+       "text": "Children listen to three or four spoken steps, say what they will do first, then do the steps in order on a row of pictures. On the top level they give their own directions to a partner, who does them and says them back.",
+       "lessons": [
+        {
+         "unit": "comparing-stories-listening-and-asking-grade-1-unit",
+         "unitTitle": "Comparing Stories, Listening, and Asking",
+         "unitGrade": "1",
+         "n": 6,
+         "title": "Listen, Do, and Give Directions"
+        }
+       ]
+      },
+      {
        "code": "1.1.C",
        "state": "taught",
        "text": "Children take turns in a small-group book talk, listen to the speaker, and add on to what the last speaker said about the story.",
@@ -9177,7 +9454,7 @@
          "unit": "reading-stories-characters-and-lessons-grade-1-unit",
          "unitTitle": "Reading Stories: Characters and Lessons",
          "unitGrade": "1",
-         "n": 6,
+         "n": 8,
          "title": "Book Talk: Listen, Then Add On"
         }
        ]
@@ -9191,7 +9468,7 @@
          "unit": "reading-stories-characters-and-lessons-grade-1-unit",
          "unitTitle": "Reading Stories: Characters and Lessons",
          "unitGrade": "1",
-         "n": 6,
+         "n": 8,
          "title": "Book Talk: Listen, Then Add On"
         },
         {
@@ -9205,22 +9482,18 @@
       },
       {
        "code": "1.1.E",
-       "state": "near",
+       "state": "taught",
        "text": "Children match faces to feeling words, circle the face that shows how they feel, and draw a face for a feeling.",
-       "rel": "prepares",
        "lessons": [
         {
-         "unit": "my-feelings-and-my-friends-kindergarten-unit",
-         "unitTitle": "My Feelings and My Friends",
-         "unitGrade": "K",
-         "n": 1,
-         "title": "How Do I Feel? Naming Feelings"
+         "unit": "comparing-stories-listening-and-asking-grade-1-unit",
+         "unitTitle": "Comparing Stories, Listening, and Asking",
+         "unitGrade": "1",
+         "n": 8,
+         "title": "Meet, Tell, and Share Feelings"
         }
        ]
       }
-     ],
-     "open": [
-      "1.1.B"
      ]
     },
     {
@@ -9269,6 +9542,20 @@
        ]
       },
       {
+       "code": "1.2.A.iv",
+       "state": "taught",
+       "text": "Children listen to a spoken word and change one sound to make a new word: change /i/ in ship to /ē/ (sheep), add /p/ to an (pan), take /k/ away from cat (at). They say the new word and circle its picture or the word.",
+       "lessons": [
+        {
+         "unit": "sounds-spelling-and-syllables-grade-1-unit",
+         "unitTitle": "Sounds and Short-Vowel Words",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "Add, Change, or Take Away a Sound"
+        }
+       ]
+      },
+      {
        "code": "1.2.A.v",
        "state": "taught",
        "text": "Children say a word slowly, write one sound in each box, and blend the sounds in the boxes back into a word.",
@@ -9279,6 +9566,20 @@
          "unitGrade": "1",
          "n": 2,
          "title": "Sound boxes"
+        }
+       ]
+      },
+      {
+       "code": "1.2.A.vi",
+       "state": "taught",
+       "text": "Children listen to a spoken word and change one sound to make a new word: change /i/ in ship to /ē/ (sheep), add /p/ to an (pan), take /k/ away from cat (at). They say the new word and circle its picture or the word.",
+       "lessons": [
+        {
+         "unit": "sounds-spelling-and-syllables-grade-1-unit",
+         "unitTitle": "Sounds and Short-Vowel Words",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "Add, Change, or Take Away a Sound"
         }
        ]
       },
@@ -9382,7 +9683,7 @@
          "unit": "sounds-spelling-and-syllables-grade-1-unit",
          "unitTitle": "Sounds and Short-Vowel Words",
          "unitGrade": "1",
-         "n": 4,
+         "n": 5,
          "title": "Word families"
         },
         {
@@ -9452,7 +9753,7 @@
          "unit": "sounds-spelling-and-syllables-grade-1-unit",
          "unitTitle": "Sounds and Short-Vowel Words",
          "unitGrade": "1",
-         "n": 5,
+         "n": 6,
          "title": "Spell the picture word"
         }
        ]
@@ -9501,7 +9802,7 @@
          "unit": "sounds-spelling-and-syllables-grade-1-unit",
          "unitTitle": "Sounds and Short-Vowel Words",
          "unitGrade": "1",
-         "n": 5,
+         "n": 6,
          "title": "Spell the picture word"
         }
        ]
@@ -9550,23 +9851,18 @@
       },
       {
        "code": "1.2.F",
-       "state": "near",
-       "text": "Children trace a short word, read it, and write it on their own from left to right.",
-       "rel": "prepares",
+       "state": "taught",
+       "text": "Children print words and sentences that others can read: a finger space between words, a capital letter at the start and an end mark. They choose the sentence that is printed well and then copy or write their own sentences.",
        "lessons": [
         {
-         "unit": "letters-and-handwriting-kindergarten-unit",
-         "unitTitle": "Letters and Handwriting",
-         "unitGrade": "K",
-         "n": 6,
-         "title": "Trace and write words"
+         "unit": "sounds-spelling-and-syllables-grade-1-unit",
+         "unitTitle": "Sounds and Short-Vowel Words",
+         "unitGrade": "1",
+         "n": 8,
+         "title": "Finger Spaces: Print It Neatly"
         }
        ]
       }
-     ],
-     "open": [
-      "1.2.A.iv",
-      "1.2.A.vi"
      ]
     },
     {
@@ -9578,10 +9874,10 @@
        "text": "Children use a beginning dictionary and a glossary to find what a word means: they read every numbered meaning, choose the one that fits the sentence, and write a sentence with another meaning.",
        "lessons": [
         {
-         "unit": "reading-stories-and-writing-grade-2-unit",
-         "unitTitle": "Reading Stories and Writing",
+         "unit": "cursive-fluent-reading-and-the-dictionary-grade-2-unit",
+         "unitTitle": "Cursive, Fluent Reading, and the Dictionary",
          "unitGrade": "2",
-         "n": 9,
+         "n": 5,
          "title": "Look It Up: Which Meaning Fits?"
         }
        ]
@@ -9662,6 +9958,20 @@
      "title": "Knowledge and skills (6)",
      "items": [
       {
+       "code": "1.6.A",
+       "state": "taught",
+       "text": "Before reading, children say why they will read a story (to enjoy a story, to learn facts) and draw what they think will happen from the title and the picture. After reading, they check the guess (yes, almost, no) and answer questions about what happened.",
+       "lessons": [
+        {
+         "unit": "reading-sentences-and-stories-grade-1-unit",
+         "unitTitle": "Reading Sentences and Stories",
+         "unitGrade": "1",
+         "n": 6,
+         "title": "Before I Read: Why, and What Will Happen?"
+        }
+       ]
+      },
+      {
        "code": "1.6.B",
        "state": "taught",
        "text": "Children ask and answer questions about key details in a short informational text and point to the sentence that tells the answer.",
@@ -9677,16 +9987,57 @@
       },
       {
        "code": "1.6.C",
-       "state": "near",
-       "text": "Children look at the pictures of a story, choose what happens next, and put the sentences of a story in order.",
-       "rel": "prepares",
+       "state": "taught",
+       "text": "Before reading, children say why they will read a story (to enjoy a story, to learn facts) and draw what they think will happen from the title and the picture. After reading, they check the guess (yes, almost, no) and answer questions about what happened.",
        "lessons": [
         {
          "unit": "reading-sentences-and-stories-grade-1-unit",
          "unitTitle": "Reading Sentences and Stories",
          "unitGrade": "1",
-         "n": 5,
-         "title": "What happens next?"
+         "n": 6,
+         "title": "Before I Read: Why, and What Will Happen?"
+        }
+       ]
+      },
+      {
+       "code": "1.6.D",
+       "state": "taught",
+       "text": "Children make a picture in their mind as they read, using the words that help them see, hear and smell, then draw it and label it with words from the text. When the reading stops making sense, they choose a fix-up tool: ask a question, read it again, or look at the picture.",
+       "lessons": [
+        {
+         "unit": "reading-sentences-and-stories-grade-1-unit",
+         "unitTitle": "Reading Sentences and Stories",
+         "unitGrade": "1",
+         "n": 7,
+         "title": "Make a Picture in Your Mind"
+        }
+       ]
+      },
+      {
+       "code": "1.6.E",
+       "state": "taught",
+       "text": "Children connect a story to their own life, to another book or to the world, and tell a connection from a sentence that only repeats the story. They write a brief comment (\"This story reminds me of ...\") and draw their connection with a label.",
+       "lessons": [
+        {
+         "unit": "reading-stories-characters-and-lessons-grade-1-unit",
+         "unitTitle": "Reading Stories: Characters and Lessons",
+         "unitGrade": "1",
+         "n": 9,
+         "title": "My Connections and Comments"
+        }
+       ]
+      },
+      {
+       "code": "1.6.F",
+       "state": "taught",
+       "text": "Children make a smart guess from clues in a story and what they already know: an apron, eggs and a hot pan tell them Mom is cooking breakfast. They name the clue that tells them, and on the top level write their own guess with a clue.",
+       "lessons": [
+        {
+         "unit": "reading-stories-characters-and-lessons-grade-1-unit",
+         "unitTitle": "Reading Stories: Characters and Lessons",
+         "unitGrade": "1",
+         "n": 2,
+         "title": "Clues and Smart Guesses"
         }
        ]
       },
@@ -9713,23 +10064,58 @@
          "unit": "reading-informational-texts-closely-grade-1-unit",
          "unitTitle": "Reading Informational Texts Closely",
          "unitGrade": "1",
-         "n": 6,
+         "n": 8,
          "title": "Two Texts, One Topic: Alike and Different"
         }
        ]
+      },
+      {
+       "code": "1.6.I",
+       "state": "taught",
+       "text": "Children make a picture in their mind as they read, using the words that help them see, hear and smell, then draw it and label it with words from the text. When the reading stops making sense, they choose a fix-up tool: ask a question, read it again, or look at the picture.",
+       "lessons": [
+        {
+         "unit": "reading-sentences-and-stories-grade-1-unit",
+         "unitTitle": "Reading Sentences and Stories",
+         "unitGrade": "1",
+         "n": 7,
+         "title": "Make a Picture in Your Mind"
+        }
+       ]
       }
-     ],
-     "open": [
-      "1.6.A",
-      "1.6.D",
-      "1.6.E",
-      "1.6.F",
-      "1.6.I"
      ]
     },
     {
      "title": "Knowledge and skills (7)",
      "items": [
+      {
+       "code": "1.7.A",
+       "state": "taught",
+       "text": "Children connect a story to their own life, to another book or to the world, and tell a connection from a sentence that only repeats the story. They write a brief comment (\"This story reminds me of ...\") and draw their connection with a label.",
+       "lessons": [
+        {
+         "unit": "reading-stories-characters-and-lessons-grade-1-unit",
+         "unitTitle": "Reading Stories: Characters and Lessons",
+         "unitGrade": "1",
+         "n": 9,
+         "title": "My Connections and Comments"
+        }
+       ]
+      },
+      {
+       "code": "1.7.B",
+       "state": "taught",
+       "text": "Children connect a story to their own life, to another book or to the world, and tell a connection from a sentence that only repeats the story. They write a brief comment (\"This story reminds me of ...\") and draw their connection with a label.",
+       "lessons": [
+        {
+         "unit": "reading-stories-characters-and-lessons-grade-1-unit",
+         "unitTitle": "Reading Stories: Characters and Lessons",
+         "unitGrade": "1",
+         "n": 9,
+         "title": "My Connections and Comments"
+        }
+       ]
+      },
       {
        "code": "1.7.C",
        "state": "taught",
@@ -9760,16 +10146,27 @@
          "unit": "reading-stories-characters-and-lessons-grade-1-unit",
          "unitTitle": "Reading Stories: Characters and Lessons",
          "unitGrade": "1",
-         "n": 3,
+         "n": 5,
          "title": "Retell the Story and Tell Its Lesson"
+        }
+       ]
+      },
+      {
+       "code": "1.7.E",
+       "state": "taught",
+       "text": "Children connect a story to their own life, to another book or to the world, and tell a connection from a sentence that only repeats the story. They write a brief comment (\"This story reminds me of ...\") and draw their connection with a label.",
+       "lessons": [
+        {
+         "unit": "reading-stories-characters-and-lessons-grade-1-unit",
+         "unitTitle": "Reading Stories: Characters and Lessons",
+         "unitGrade": "1",
+         "n": 9,
+         "title": "My Connections and Comments"
         }
        ]
       }
      ],
      "open": [
-      "1.7.A",
-      "1.7.B",
-      "1.7.E",
       "1.7.F"
      ]
     },
@@ -9785,7 +10182,7 @@
          "unit": "reading-stories-characters-and-lessons-grade-1-unit",
          "unitTitle": "Reading Stories: Characters and Lessons",
          "unitGrade": "1",
-         "n": 3,
+         "n": 5,
          "title": "Retell the Story and Tell Its Lesson"
         }
        ]
@@ -9797,9 +10194,9 @@
        "lessons": [
         {
          "unit": "reading-stories-and-writing-grade-2-unit",
-         "unitTitle": "Reading Stories and Writing",
+         "unitTitle": "Reading Stories: Strategies and Characters",
          "unitGrade": "2",
-         "n": 3,
+         "n": 6,
          "title": "How Characters Meet a Challenge"
         }
        ]
@@ -9813,7 +10210,7 @@
          "unit": "reading-stories-characters-and-lessons-grade-1-unit",
          "unitTitle": "Reading Stories: Characters and Lessons",
          "unitGrade": "1",
-         "n": 2,
+         "n": 3,
          "title": "Characters, Setting, and Big Events"
         }
        ]
@@ -9827,7 +10224,7 @@
          "unit": "reading-stories-characters-and-lessons-grade-1-unit",
          "unitTitle": "Reading Stories: Characters and Lessons",
          "unitGrade": "1",
-         "n": 2,
+         "n": 3,
          "title": "Characters, Setting, and Big Events"
         }
        ]
@@ -9838,16 +10235,44 @@
      "title": "Knowledge and skills (9)",
      "items": [
       {
+       "code": "1.9.A",
+       "state": "taught",
+       "text": "Children tell four kinds of stories and rhymes apart from a short beginning: a fairy tale has magic, a castle, a king or a fairy; a fable is a short story, often with animals, that ends with a lesson; a folktale is an old story people told out loud for many years; a nursery rhyme has short rhyming lines.",
+       "lessons": [
+        {
+         "unit": "comparing-stories-listening-and-asking-grade-1-unit",
+         "unitTitle": "Comparing Stories, Listening, and Asking",
+         "unitGrade": "1",
+         "n": 2,
+         "title": "Fairy Tale, Fable, Folktale, or Nursery Rhyme?"
+        }
+       ]
+      },
+      {
        "code": "1.9.B",
        "state": "taught",
        "text": "Children read a short poem aloud, clap its beat, find the rhymes, the repeated line, and the words that start with the same sound, and tell what the repeated line adds to the poem.",
        "lessons": [
         {
-         "unit": "stories-beginnings-endings-and-versions-grade-2-unit",
-         "unitTitle": "Stories: Beginnings, Endings, and Versions",
+         "unit": "talking-listening-and-poems-grade-2-unit",
+         "unitTitle": "Talking, Listening, and Poems",
          "unitGrade": "2",
-         "n": 6,
+         "n": 3,
          "title": "Rhyme, Repeat, and Beat: The Music of a Poem"
+        }
+       ]
+      },
+      {
+       "code": "1.9.C",
+       "state": "taught",
+       "text": "Children read a short play and tell its characters (the list at the top), its setting (the words in parentheses tell where and when) and who says each line. On the top level they write one more line for a character.",
+       "lessons": [
+        {
+         "unit": "reading-stories-characters-and-lessons-grade-1-unit",
+         "unitTitle": "Reading Stories: Characters and Lessons",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "Read a Play: Characters and Setting"
         }
        ]
       },
@@ -9880,6 +10305,20 @@
        ]
       },
       {
+       "code": "1.9.D.iii",
+       "state": "taught",
+       "text": "Children tell how an informational text is organized: time order (first, next, then, last) tells how something happens or grows; describing tells what something looks like, has and does. They tell why the author used time order: to show how it grows, or the steps.",
+       "lessons": [
+        {
+         "unit": "reading-informational-texts-closely-grade-1-unit",
+         "unitTitle": "Reading Informational Texts Closely",
+         "unitGrade": "1",
+         "n": 2,
+         "title": "Time Order or Describing?"
+        }
+       ]
+      },
+      {
        "code": "1.9.E",
        "state": "taught",
        "text": "Children look at three pretend ads (a cereal, a soda, a fruit snack), find the trick each one uses (a cartoon character, a free prize, rainbow colors, 'everybody loves it'), and tell whether the ad says anything about keeping them healthy.",
@@ -9892,14 +10331,24 @@
          "title": "What Does This Ad Want Me to Do?"
         }
        ]
+      },
+      {
+       "code": "1.9.F",
+       "state": "taught",
+       "text": "Children learn the parts of a digital text and what each is for: a heading tells what the page is about, a caption tells about a picture, a link or button takes you to another page, and a video shows moving pictures with sound.",
+       "lessons": [
+        {
+         "unit": "reading-informational-texts-closely-grade-1-unit",
+         "unitTitle": "Reading Informational Texts Closely",
+         "unitGrade": "1",
+         "n": 5,
+         "title": "Links, Captions, and Videos: Digital Texts"
+        }
+       ]
       }
      ],
      "open": [
-      "1.9.A",
-      "1.9.C",
-      "1.9.D",
-      "1.9.D.iii",
-      "1.9.F"
+      "1.9.D"
      ]
     },
     {
@@ -9914,8 +10363,22 @@
          "unit": "informational-texts-questions-words-and-reasons-grade-2-unit",
          "unitTitle": "Informational Texts: Questions, Words, and Reasons",
          "unitGrade": "2",
-         "n": 3,
+         "n": 4,
          "title": "What Does the Author Want to Do?"
+        }
+       ]
+      },
+      {
+       "code": "1.10.B",
+       "state": "taught",
+       "text": "Children tell how an informational text is organized: time order (first, next, then, last) tells how something happens or grows; describing tells what something looks like, has and does. They tell why the author used time order: to show how it grows, or the steps.",
+       "lessons": [
+        {
+         "unit": "reading-informational-texts-closely-grade-1-unit",
+         "unitTitle": "Reading Informational Texts Closely",
+         "unitGrade": "1",
+         "n": 2,
+         "title": "Time Order or Describing?"
         }
        ]
       },
@@ -9942,7 +10405,7 @@
          "unit": "reading-stories-characters-and-lessons-grade-1-unit",
          "unitTitle": "Reading Stories: Characters and Lessons",
          "unitGrade": "1",
-         "n": 4,
+         "n": 6,
          "title": "Words That Show Feelings and Senses"
         }
        ]
@@ -9956,14 +10419,11 @@
          "unit": "reading-stories-characters-and-lessons-grade-1-unit",
          "unitTitle": "Reading Stories: Characters and Lessons",
          "unitGrade": "1",
-         "n": 5,
+         "n": 7,
          "title": "Who Is Telling the Story?"
         }
        ]
       }
-     ],
-     "open": [
-      "1.10.B"
      ]
     },
     {
@@ -10104,16 +10564,15 @@
       },
       {
        "code": "1.11.D.v",
-       "state": "near",
-       "text": "Children use verbs to tell about the past, the present, and the future (Yesterday I walked. Today I walk. Tomorrow I will walk.).",
-       "rel": "prepares",
+       "state": "taught",
+       "text": "Children choose the time word that fits a sentence (yesterday, today, now, soon, tomorrow) and sort time words into \"already happened\" and \"has not happened yet.\" On the top level they write a sentence about something they did yesterday.",
        "lessons": [
         {
          "unit": "words-and-how-they-work-grade-1-unit",
          "unitTitle": "Words in Sentences: Grammar",
          "unitGrade": "1",
-         "n": 7,
-         "title": "Yesterday, today, tomorrow: verb tense"
+         "n": 8,
+         "title": "Yesterday, Today, Tomorrow: Time Words"
         }
        ]
       },
@@ -10193,11 +10652,35 @@
          "title": "Revise and edit with a checklist"
         }
        ]
+      },
+      {
+       "code": "1.11.D.x",
+       "state": "taught",
+       "text": "Children find and fix a misspelled word in a sentence, choose who would enjoy a piece of writing (the bus driver for a thank-you note, Grandma for a story about a visit to her), and check a publishing list before they share a final copy.",
+       "lessons": [
+        {
+         "unit": "writing-stories-opinions-and-facts-grade-1-unit",
+         "unitTitle": "Writing: Stories, Opinions, and Facts",
+         "unitGrade": "1",
+         "n": 5,
+         "title": "Fix the Spelling and Publish"
+        }
+       ]
+      },
+      {
+       "code": "1.11.E",
+       "state": "taught",
+       "text": "Children find and fix a misspelled word in a sentence, choose who would enjoy a piece of writing (the bus driver for a thank-you note, Grandma for a story about a visit to her), and check a publishing list before they share a final copy.",
+       "lessons": [
+        {
+         "unit": "writing-stories-opinions-and-facts-grade-1-unit",
+         "unitTitle": "Writing: Stories, Opinions, and Facts",
+         "unitGrade": "1",
+         "n": 5,
+         "title": "Fix the Spelling and Publish"
+        }
+       ]
       }
-     ],
-     "open": [
-      "1.11.D.x",
-      "1.11.E"
      ]
     },
     {
@@ -10251,6 +10734,34 @@
      "title": "Knowledge and skills (13)",
      "items": [
       {
+       "code": "1.13.A",
+       "state": "taught",
+       "text": "Children ask a good research question about a topic (How do bees make honey?), choose where to look (a book, an expert, a video or website), fill in a research plan with what they found and choose how to share it: write it, tell it or make a poster.",
+       "lessons": [
+        {
+         "unit": "reading-to-learn-informational-texts-grade-1-unit",
+         "unitTitle": "Reading to Learn: Informational Texts",
+         "unitGrade": "1",
+         "n": 6,
+         "title": "My Research Plan: Wonder, Look, Find, Share"
+        }
+       ]
+      },
+      {
+       "code": "1.13.B",
+       "state": "taught",
+       "text": "Children ask a good research question about a topic (How do bees make honey?), choose where to look (a book, an expert, a video or website), fill in a research plan with what they found and choose how to share it: write it, tell it or make a poster.",
+       "lessons": [
+        {
+         "unit": "reading-to-learn-informational-texts-grade-1-unit",
+         "unitTitle": "Reading to Learn: Informational Texts",
+         "unitGrade": "1",
+         "n": 6,
+         "title": "My Research Plan: Wonder, Look, Find, Share"
+        }
+       ]
+      },
+      {
        "code": "1.13.C",
        "state": "taught",
        "text": "Children find the answer to a question on a fact page, write it as a sentence, and tell an answer from a fact page from an answer from what the class did.",
@@ -10259,7 +10770,7 @@
          "unit": "writing-stories-opinions-and-facts-grade-1-unit",
          "unitTitle": "Writing: Stories, Opinions, and Facts",
          "unitGrade": "1",
-         "n": 7,
+         "n": 8,
          "title": "Research Card: Find the Answer to a Question"
         }
        ]
@@ -10273,16 +10784,25 @@
          "unit": "writing-stories-opinions-and-facts-grade-1-unit",
          "unitTitle": "Writing: Stories, Opinions, and Facts",
          "unitGrade": "1",
-         "n": 7,
+         "n": 8,
          "title": "Research Card: Find the Answer to a Question"
         }
        ]
+      },
+      {
+       "code": "1.13.E",
+       "state": "taught",
+       "text": "Children ask a good research question about a topic (How do bees make honey?), choose where to look (a book, an expert, a video or website), fill in a research plan with what they found and choose how to share it: write it, tell it or make a poster.",
+       "lessons": [
+        {
+         "unit": "reading-to-learn-informational-texts-grade-1-unit",
+         "unitTitle": "Reading to Learn: Informational Texts",
+         "unitGrade": "1",
+         "n": 6,
+         "title": "My Research Plan: Wonder, Look, Find, Share"
+        }
+       ]
       }
-     ],
-     "open": [
-      "1.13.A",
-      "1.13.B",
-      "1.13.E"
      ]
     }
    ]
@@ -10305,10 +10825,10 @@
    "metaDescription": "Second grade ELAR TEKS checklist for Texas: each reading and language arts expectation with the lessons and worksheets that teach it, and those not yet covered.",
    "counts": {
     "objectives": 88,
-    "taught": 61,
-    "near": 5,
-    "open": 22,
-    "lessons": 67
+    "taught": 87,
+    "near": 0,
+    "open": 1,
+    "lessons": 82
    },
    "groups": [
     {
@@ -10323,22 +10843,36 @@
          "unit": "writing-to-inform-grade-2-unit",
          "unitTitle": "Writing to Inform",
          "unitGrade": "2",
-         "n": 5,
+         "n": 6,
          "title": "Listener Card: A Fact, Praise, and a Question"
         },
         {
-         "unit": "stories-beginnings-endings-and-versions-grade-2-unit",
-         "unitTitle": "Stories: Beginnings, Endings, and Versions",
+         "unit": "talking-listening-and-poems-grade-2-unit",
+         "unitTitle": "Talking, Listening, and Poems",
          "unitGrade": "2",
-         "n": 5,
+         "n": 2,
          "title": "Tell About Something That Happened"
         },
         {
-         "unit": "stories-beginnings-endings-and-versions-grade-2-unit",
-         "unitTitle": "Stories: Beginnings, Endings, and Versions",
+         "unit": "talking-listening-and-poems-grade-2-unit",
+         "unitTitle": "Talking, Listening, and Poems",
          "unitGrade": "2",
-         "n": 8,
+         "n": 6,
          "title": "Ask to Understand: Questions That Clear Things Up"
+        }
+       ]
+      },
+      {
+       "code": "2.1.B",
+       "state": "taught",
+       "text": "Children listen to three or four spoken steps, say them back to a partner before they start, then do them in order on a row of pictures. On the top level they write three steps with First, Next and Last for a partner and check the partner's work.",
+       "lessons": [
+        {
+         "unit": "talking-listening-and-poems-grade-2-unit",
+         "unitTitle": "Talking, Listening, and Poems",
+         "unitGrade": "2",
+         "n": 7,
+         "title": "Listen, Restate, and Give Directions"
         }
        ]
       },
@@ -10348,17 +10882,17 @@
        "text": "Children build on what others say in a book talk by linking their comments to what others said.",
        "lessons": [
         {
-         "unit": "stories-beginnings-endings-and-versions-grade-2-unit",
-         "unitTitle": "Stories: Beginnings, Endings, and Versions",
+         "unit": "talking-listening-and-poems-grade-2-unit",
+         "unitTitle": "Talking, Listening, and Poems",
          "unitGrade": "2",
-         "n": 4,
+         "n": 1,
          "title": "Book club talk: build on what others say"
         },
         {
-         "unit": "stories-beginnings-endings-and-versions-grade-2-unit",
-         "unitTitle": "Stories: Beginnings, Endings, and Versions",
+         "unit": "talking-listening-and-poems-grade-2-unit",
+         "unitTitle": "Talking, Listening, and Poems",
          "unitGrade": "2",
-         "n": 5,
+         "n": 2,
          "title": "Tell About Something That Happened"
         }
        ]
@@ -10372,29 +10906,39 @@
          "unit": "writing-to-inform-grade-2-unit",
          "unitTitle": "Writing to Inform",
          "unitGrade": "2",
-         "n": 5,
+         "n": 6,
          "title": "Listener Card: A Fact, Praise, and a Question"
         },
         {
-         "unit": "stories-beginnings-endings-and-versions-grade-2-unit",
-         "unitTitle": "Stories: Beginnings, Endings, and Versions",
+         "unit": "talking-listening-and-poems-grade-2-unit",
+         "unitTitle": "Talking, Listening, and Poems",
          "unitGrade": "2",
-         "n": 4,
+         "n": 1,
          "title": "Book club talk: build on what others say"
         },
         {
-         "unit": "stories-beginnings-endings-and-versions-grade-2-unit",
-         "unitTitle": "Stories: Beginnings, Endings, and Versions",
+         "unit": "talking-listening-and-poems-grade-2-unit",
+         "unitTitle": "Talking, Listening, and Poems",
          "unitGrade": "2",
-         "n": 7,
+         "n": 5,
          "title": "Our Discussion Rules: Taking Turns to Talk and Listen"
         }
        ]
+      },
+      {
+       "code": "2.1.E",
+       "state": "taught",
+       "text": "Children tell an asking sentence, which waits for an answer, from a telling sentence, which gives news or tells someone what to do. On higher levels they choose the polite way to ask (May I have the glue, please?) over a command, and practice asking and telling with a partner.",
+       "lessons": [
+        {
+         "unit": "verbs-pronouns-and-questions-grade-2-unit",
+         "unitTitle": "Verbs, Pronouns, and Questions",
+         "unitGrade": "2",
+         "n": 4,
+         "title": "Asking or Telling?"
+        }
+       ]
       }
-     ],
-     "open": [
-      "2.1.B",
-      "2.1.E"
      ]
     },
     {
@@ -10429,6 +10973,34 @@
        ]
       },
       {
+       "code": "2.2.A.iii",
+       "state": "taught",
+       "text": "Children add a sound (lap to flap, rain to train), take one away (clap to lap, frog to fog) or change one (stop to step, map to mop) and say the new word. On the top level they make a word chain from cat, changing one sound at a time.",
+       "lessons": [
+        {
+         "unit": "long-vowels-and-vowel-teams-grade-2-unit",
+         "unitTitle": "Long Vowels and Vowel Teams",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Add, Take Away, or Change a Sound"
+        }
+       ]
+      },
+      {
+       "code": "2.2.A.iv",
+       "state": "taught",
+       "text": "Children add a sound (lap to flap, rain to train), take one away (clap to lap, frog to fog) or change one (stop to step, map to mop) and say the new word. On the top level they make a word chain from cat, changing one sound at a time.",
+       "lessons": [
+        {
+         "unit": "long-vowels-and-vowel-teams-grade-2-unit",
+         "unitTitle": "Long Vowels and Vowel Teams",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Add, Take Away, or Change a Sound"
+        }
+       ]
+      },
+      {
        "code": "2.2.B.i",
        "state": "taught",
        "text": "Children read and spell one-syllable words with the vowel teams ai, ay, ee, ea, oa, and ow, and choose the team for a word: first by its vowel sound, then by its place in the word.",
@@ -10444,15 +11016,29 @@
          "unit": "long-vowels-and-vowel-teams-grade-2-unit",
          "unitTitle": "Long Vowels and Vowel Teams",
          "unitGrade": "2",
-         "n": 3,
+         "n": 4,
          "title": "Vowel Teams for Long a, e, and o"
         },
         {
          "unit": "long-vowels-and-vowel-teams-grade-2-unit",
          "unitTitle": "Long Vowels and Vowel Teams",
          "unitGrade": "2",
-         "n": 4,
+         "n": 5,
          "title": "Vowel Sounds: oo, ou, ow, oi, and oy"
+        }
+       ]
+      },
+      {
+       "code": "2.2.B.ii",
+       "state": "taught",
+       "text": "Children learn four silent-letter patterns: k in kn (knife, knee), g in gn (gnat, sign), w in wr (write, wrist) and b in mb (lamb, comb, thumb). They circle the letter they do not hear, then write words with their silent letters from clues.",
+       "lessons": [
+        {
+         "unit": "bossy-r-and-longer-words-grade-2-unit",
+         "unitTitle": "Bossy R and Longer Words",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Silent Letters: kn, gn, wr, mb"
         }
        ]
       },
@@ -10465,7 +11051,7 @@
          "unit": "bossy-r-and-longer-words-grade-2-unit",
          "unitTitle": "Bossy R and Longer Words",
          "unitGrade": "2",
-         "n": 3,
+         "n": 4,
          "title": "Long vowels in two-syllable words"
         }
        ]
@@ -10535,7 +11121,7 @@
          "unit": "bossy-r-and-longer-words-grade-2-unit",
          "unitTitle": "Bossy R and Longer Words",
          "unitGrade": "2",
-         "n": 4,
+         "n": 6,
          "title": "Tricky words: could, would, should"
         }
        ]
@@ -10549,14 +11135,14 @@
          "unit": "long-vowels-and-vowel-teams-grade-2-unit",
          "unitTitle": "Long Vowels and Vowel Teams",
          "unitGrade": "2",
-         "n": 3,
+         "n": 4,
          "title": "Vowel Teams for Long a, e, and o"
         },
         {
          "unit": "long-vowels-and-vowel-teams-grade-2-unit",
          "unitTitle": "Long Vowels and Vowel Teams",
          "unitGrade": "2",
-         "n": 4,
+         "n": 5,
          "title": "Vowel Sounds: oo, ou, ow, oi, and oy"
         },
         {
@@ -10572,6 +11158,20 @@
          "unitGrade": "2",
          "n": 1,
          "title": "Bossy r: ar and or"
+        }
+       ]
+      },
+      {
+       "code": "2.2.C.ii",
+       "state": "taught",
+       "text": "Children learn four silent-letter patterns: k in kn (knife, knee), g in gn (gnat, sign), w in wr (write, wrist) and b in mb (lamb, comb, thumb). They circle the letter they do not hear, then write words with their silent letters from clues.",
+       "lessons": [
+        {
+         "unit": "bossy-r-and-longer-words-grade-2-unit",
+         "unitTitle": "Bossy R and Longer Words",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Silent Letters: kn, gn, wr, mb"
         }
        ]
       },
@@ -10597,6 +11197,34 @@
        ]
       },
       {
+       "code": "2.2.C.iv",
+       "state": "taught",
+       "text": "Children split two-syllable words to spell them: between double consonants (rab-bit, mit-ten, hap-py) and between two small words (rain-bow, cup-cake). They clap the word, then write it one syllable at a time.",
+       "lessons": [
+        {
+         "unit": "bossy-r-and-longer-words-grade-2-unit",
+         "unitTitle": "Bossy R and Longer Words",
+         "unitGrade": "2",
+         "n": 5,
+         "title": "Spell It Syllable by Syllable"
+        }
+       ]
+      },
+      {
+       "code": "2.2.C.v",
+       "state": "taught",
+       "text": "Children split two-syllable words to spell them: between double consonants (rab-bit, mit-ten, hap-py) and between two small words (rain-bow, cup-cake). They clap the word, then write it one syllable at a time.",
+       "lessons": [
+        {
+         "unit": "bossy-r-and-longer-words-grade-2-unit",
+         "unitTitle": "Bossy R and Longer Words",
+         "unitGrade": "2",
+         "n": 5,
+         "title": "Spell It Syllable by Syllable"
+        }
+       ]
+      },
+      {
        "code": "2.2.C.vi",
        "state": "taught",
        "text": "Children write the plural of a noun, with -s, with -es, and for nouns that change, such as mouse and mice.",
@@ -10605,7 +11233,7 @@
          "unit": "sentences-and-grammar-grade-2-unit",
          "unitTitle": "Sentences and Grammar",
          "unitGrade": "2",
-         "n": 3,
+         "n": 5,
          "title": "More than one: plural nouns"
         },
         {
@@ -10637,22 +11265,14 @@
        "text": "Children trace and write rows of four connected cursive letters (i, t, u, and w) and join two letters without lifting the pencil.",
        "lessons": [
         {
-         "unit": "reading-stories-and-writing-grade-2-unit",
-         "unitTitle": "Reading Stories and Writing",
+         "unit": "cursive-fluent-reading-and-the-dictionary-grade-2-unit",
+         "unitTitle": "Cursive, Fluent Reading, and the Dictionary",
          "unitGrade": "2",
-         "n": 5,
+         "n": 1,
          "title": "Cursive letters and connections"
         }
        ]
       }
-     ],
-     "open": [
-      "2.2.A.iii",
-      "2.2.A.iv",
-      "2.2.B.ii",
-      "2.2.C.ii",
-      "2.2.C.iv",
-      "2.2.C.v"
      ]
     },
     {
@@ -10664,10 +11284,10 @@
        "text": "Children use a beginning dictionary and a glossary to find what a word means: they read every numbered meaning, choose the one that fits the sentence, and write a sentence with another meaning.",
        "lessons": [
         {
-         "unit": "reading-stories-and-writing-grade-2-unit",
-         "unitTitle": "Reading Stories and Writing",
+         "unit": "cursive-fluent-reading-and-the-dictionary-grade-2-unit",
+         "unitTitle": "Cursive, Fluent Reading, and the Dictionary",
          "unitGrade": "2",
-         "n": 9,
+         "n": 5,
          "title": "Look It Up: Which Meaning Fits?"
         }
        ]
@@ -10679,9 +11299,9 @@
        "lessons": [
         {
          "unit": "reading-stories-and-writing-grade-2-unit",
-         "unitTitle": "Reading Stories and Writing",
+         "unitTitle": "Reading Stories: Strategies and Characters",
          "unitGrade": "2",
-         "n": 2,
+         "n": 5,
          "title": "Fill in the story's missing words"
         }
        ]
@@ -10748,17 +11368,72 @@
      "title": "Knowledge and skills (6)",
      "items": [
       {
-       "code": "2.6.B",
-       "state": "near",
-       "text": "Children write a question that asks for a given answer, choosing among who, what, where, when, why, and how.",
-       "rel": "prepares",
+       "code": "2.6.A",
+       "state": "taught",
+       "text": "Children make a reading plan: before they read, they write why they will read and what they predict; while they read, they ask questions; after they read, they check the prediction against what the text says and answer questions about it.",
        "lessons": [
         {
-         "unit": "sentences-and-grammar-grade-2-unit",
-         "unitTitle": "Sentences and Grammar",
+         "unit": "reading-stories-and-writing-grade-2-unit",
+         "unitTitle": "Reading Stories: Strategies and Characters",
          "unitGrade": "2",
-         "n": 6,
-         "title": "Write the question"
+         "n": 2,
+         "title": "Before, During, and After I Read"
+        }
+       ]
+      },
+      {
+       "code": "2.6.B",
+       "state": "taught",
+       "text": "Children make a reading plan: before they read, they write why they will read and what they predict; while they read, they ask questions; after they read, they check the prediction against what the text says and answer questions about it.",
+       "lessons": [
+        {
+         "unit": "reading-stories-and-writing-grade-2-unit",
+         "unitTitle": "Reading Stories: Strategies and Characters",
+         "unitGrade": "2",
+         "n": 2,
+         "title": "Before, During, and After I Read"
+        }
+       ]
+      },
+      {
+       "code": "2.6.C",
+       "state": "taught",
+       "text": "Children make a reading plan: before they read, they write why they will read and what they predict; while they read, they ask questions; after they read, they check the prediction against what the text says and answer questions about it.",
+       "lessons": [
+        {
+         "unit": "reading-stories-and-writing-grade-2-unit",
+         "unitTitle": "Reading Stories: Strategies and Characters",
+         "unitGrade": "2",
+         "n": 2,
+         "title": "Before, During, and After I Read"
+        }
+       ]
+      },
+      {
+       "code": "2.6.D",
+       "state": "taught",
+       "text": "Children make a movie in their mind as they read, using words that help them see, hear and smell, then draw it with three labels from the text. When the reading stops making sense, they choose the best fix-up: reread the sentence and use the clues.",
+       "lessons": [
+        {
+         "unit": "reading-stories-and-writing-grade-2-unit",
+         "unitTitle": "Reading Stories: Strategies and Characters",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "A Movie in My Mind"
+        }
+       ]
+      },
+      {
+       "code": "2.6.E",
+       "state": "taught",
+       "text": "Children sort connections into text-to-self (my life), text-to-text (another book) and text-to-world (something true in the world), and tell a real connection from a sentence that is not one. They write a comment telling what the text says and what they think about it.",
+       "lessons": [
+        {
+         "unit": "reading-stories-and-writing-grade-2-unit",
+         "unitTitle": "Reading Stories: Strategies and Characters",
+         "unitGrade": "2",
+         "n": 4,
+         "title": "Self, Text, and World Connections"
         }
        ]
       },
@@ -10799,35 +11474,55 @@
          "unit": "informational-texts-questions-words-and-reasons-grade-2-unit",
          "unitTitle": "Informational Texts: Questions, Words, and Reasons",
          "unitGrade": "2",
-         "n": 5,
+         "n": 7,
          "title": "Two Texts, One Topic: Compare the Important Points"
         }
        ]
+      },
+      {
+       "code": "2.6.I",
+       "state": "taught",
+       "text": "Children make a movie in their mind as they read, using words that help them see, hear and smell, then draw it with three labels from the text. When the reading stops making sense, they choose the best fix-up: reread the sentence and use the clues.",
+       "lessons": [
+        {
+         "unit": "reading-stories-and-writing-grade-2-unit",
+         "unitTitle": "Reading Stories: Strategies and Characters",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "A Movie in My Mind"
+        }
+       ]
       }
-     ],
-     "open": [
-      "2.6.A",
-      "2.6.C",
-      "2.6.D",
-      "2.6.E",
-      "2.6.I"
      ]
     },
     {
      "title": "Knowledge and skills (7)",
      "items": [
       {
-       "code": "2.7.B",
-       "state": "near",
-       "text": "Children build on what others say in a book talk by linking their comments to what others said.",
-       "rel": "prepares",
+       "code": "2.7.A",
+       "state": "taught",
+       "text": "Children sort connections into text-to-self (my life), text-to-text (another book) and text-to-world (something true in the world), and tell a real connection from a sentence that is not one. They write a comment telling what the text says and what they think about it.",
        "lessons": [
         {
-         "unit": "stories-beginnings-endings-and-versions-grade-2-unit",
-         "unitTitle": "Stories: Beginnings, Endings, and Versions",
+         "unit": "reading-stories-and-writing-grade-2-unit",
+         "unitTitle": "Reading Stories: Strategies and Characters",
          "unitGrade": "2",
          "n": 4,
-         "title": "Book club talk: build on what others say"
+         "title": "Self, Text, and World Connections"
+        }
+       ]
+      },
+      {
+       "code": "2.7.B",
+       "state": "taught",
+       "text": "Children sort connections into text-to-self (my life), text-to-text (another book) and text-to-world (something true in the world), and tell a real connection from a sentence that is not one. They write a comment telling what the text says and what they think about it.",
+       "lessons": [
+        {
+         "unit": "reading-stories-and-writing-grade-2-unit",
+         "unitTitle": "Reading Stories: Strategies and Characters",
+         "unitGrade": "2",
+         "n": 4,
+         "title": "Self, Text, and World Connections"
         }
        ]
       },
@@ -10838,7 +11533,7 @@
        "lessons": [
         {
          "unit": "reading-stories-and-writing-grade-2-unit",
-         "unitTitle": "Reading Stories and Writing",
+         "unitTitle": "Reading Stories: Strategies and Characters",
          "unitGrade": "2",
          "n": 1,
          "title": "Read a story and answer questions"
@@ -10852,9 +11547,9 @@
        "lessons": [
         {
          "unit": "reading-stories-and-writing-grade-2-unit",
-         "unitTitle": "Reading Stories and Writing",
+         "unitTitle": "Reading Stories: Strategies and Characters",
          "unitGrade": "2",
-         "n": 4,
+         "n": 7,
          "title": "Fables: What Is the Lesson?"
         },
         {
@@ -10882,7 +11577,6 @@
       }
      ],
      "open": [
-      "2.7.A",
       "2.7.F"
      ]
     },
@@ -10896,9 +11590,9 @@
        "lessons": [
         {
          "unit": "reading-stories-and-writing-grade-2-unit",
-         "unitTitle": "Reading Stories and Writing",
+         "unitTitle": "Reading Stories: Strategies and Characters",
          "unitGrade": "2",
-         "n": 4,
+         "n": 7,
          "title": "Fables: What Is the Lesson?"
         }
        ]
@@ -10910,9 +11604,9 @@
        "lessons": [
         {
          "unit": "reading-stories-and-writing-grade-2-unit",
-         "unitTitle": "Reading Stories and Writing",
+         "unitTitle": "Reading Stories: Strategies and Characters",
          "unitGrade": "2",
-         "n": 3,
+         "n": 6,
          "title": "How Characters Meet a Challenge"
         }
        ]
@@ -10924,9 +11618,9 @@
        "lessons": [
         {
          "unit": "reading-stories-and-writing-grade-2-unit",
-         "unitTitle": "Reading Stories and Writing",
+         "unitTitle": "Reading Stories: Strategies and Characters",
          "unitGrade": "2",
-         "n": 3,
+         "n": 6,
          "title": "How Characters Meet a Challenge"
         },
         {
@@ -10940,16 +11634,15 @@
       },
       {
        "code": "2.8.D",
-       "state": "near",
-       "text": "Children describe how the beginning of a story introduces the characters, the setting, and the problem, and how the ending solves the problem.",
-       "rel": "prepares",
+       "state": "taught",
+       "text": "Children find where and when a story happens and explain why the setting matters: the snow and the dark make the problem, and changing the place or time would change the story. On the top level they write how the story would change in another setting.",
        "lessons": [
         {
          "unit": "stories-beginnings-endings-and-versions-grade-2-unit",
          "unitTitle": "Stories: Beginnings, Endings, and Versions",
          "unitGrade": "2",
-         "n": 1,
-         "title": "How a story begins and ends"
+         "n": 2,
+         "title": "Why the Setting Matters"
         }
        ]
       }
@@ -10967,8 +11660,22 @@
          "unit": "stories-beginnings-endings-and-versions-grade-2-unit",
          "unitTitle": "Stories: Beginnings, Endings, and Versions",
          "unitGrade": "2",
-         "n": 3,
+         "n": 4,
          "title": "Two versions of one tale"
+        }
+       ]
+      },
+      {
+       "code": "2.9.B",
+       "state": "taught",
+       "text": "Children learn the words for how a poem looks on the page: a line, a stanza (a group of lines with a space after it), an acrostic and a shape poem. They count stanzas and lines, find rhymes and tell why a poet gave a poem its shape.",
+       "lessons": [
+        {
+         "unit": "talking-listening-and-poems-grade-2-unit",
+         "unitTitle": "Talking, Listening, and Poems",
+         "unitGrade": "2",
+         "n": 4,
+         "title": "How Poems Look: Lines, Stanzas, and Shapes"
         }
        ]
       },
@@ -10981,7 +11688,7 @@
          "unit": "stories-beginnings-endings-and-versions-grade-2-unit",
          "unitTitle": "Stories: Beginnings, Endings, and Versions",
          "unitGrade": "2",
-         "n": 2,
+         "n": 3,
          "title": "Different voices for different characters"
         }
        ]
@@ -11062,11 +11769,21 @@
          "title": "State an opinion and plan the reasons"
         }
        ]
+      },
+      {
+       "code": "2.9.F",
+       "state": "taught",
+       "text": "Children compare one topic in three kinds of text: a print article (words and photos on paper), a web page (words, photos, links and videos) and an infographic (facts in one picture with icons and numbers). They tell what each part does: a video, a chart, an icon, a caption and a link.",
+       "lessons": [
+        {
+         "unit": "informational-texts-questions-words-and-reasons-grade-2-unit",
+         "unitTitle": "Informational Texts: Questions, Words, and Reasons",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Print, Web Page, or Infographic?"
+        }
+       ]
       }
-     ],
-     "open": [
-      "2.9.B",
-      "2.9.F"
      ]
     },
     {
@@ -11081,8 +11798,22 @@
          "unit": "informational-texts-questions-words-and-reasons-grade-2-unit",
          "unitTitle": "Informational Texts: Questions, Words, and Reasons",
          "unitGrade": "2",
-         "n": 3,
+         "n": 4,
          "title": "What Does the Author Want to Do?"
+        }
+       ]
+      },
+      {
+       "code": "2.10.B",
+       "state": "taught",
+       "text": "Children name how an informational text is built (steps in order, compare and contrast, or problem and solution), find the signal words (first, both, but) and tell why the author chose that structure: to teach how, to show alike and different, or to show how a problem was fixed.",
+       "lessons": [
+        {
+         "unit": "informational-texts-questions-words-and-reasons-grade-2-unit",
+         "unitTitle": "Informational Texts: Questions, Words, and Reasons",
+         "unitGrade": "2",
+         "n": 5,
+         "title": "How Text Structure Helps the Author"
         }
        ]
       },
@@ -11109,14 +11840,14 @@
          "unit": "reading-stories-characters-and-lessons-grade-1-unit",
          "unitTitle": "Reading Stories: Characters and Lessons",
          "unitGrade": "1",
-         "n": 4,
+         "n": 6,
          "title": "Words That Show Feelings and Senses"
         },
         {
          "unit": "point-of-view-and-comparing-texts-grade-3-unit",
          "unitTitle": "Point of View and Comparing Texts",
          "unitGrade": "3",
-         "n": 3,
+         "n": 4,
          "title": "Literal and nonliteral language"
         }
        ]
@@ -11130,7 +11861,7 @@
          "unit": "reading-stories-characters-and-lessons-grade-1-unit",
          "unitTitle": "Reading Stories: Characters and Lessons",
          "unitGrade": "1",
-         "n": 5,
+         "n": 7,
          "title": "Who Is Telling the Story?"
         }
        ]
@@ -11141,17 +11872,14 @@
        "text": "Children read a short poem aloud, clap its beat, find the rhymes, the repeated line, and the words that start with the same sound, and tell what the repeated line adds to the poem.",
        "lessons": [
         {
-         "unit": "stories-beginnings-endings-and-versions-grade-2-unit",
-         "unitTitle": "Stories: Beginnings, Endings, and Versions",
+         "unit": "talking-listening-and-poems-grade-2-unit",
+         "unitTitle": "Talking, Listening, and Poems",
          "unitGrade": "2",
-         "n": 6,
+         "n": 3,
          "title": "Rhyme, Repeat, and Beat: The Music of a Poem"
         }
        ]
       }
-     ],
-     "open": [
-      "2.10.B"
      ]
     },
     {
@@ -11282,10 +12010,10 @@
          "title": "Capital letters and end marks"
         },
         {
-         "unit": "sentences-and-grammar-grade-2-unit",
-         "unitTitle": "Sentences and Grammar",
+         "unit": "verbs-pronouns-and-questions-grade-2-unit",
+         "unitTitle": "Verbs, Pronouns, and Questions",
          "unitGrade": "2",
-         "n": 4,
+         "n": 1,
          "title": "Today and yesterday: verb forms"
         },
         {
@@ -11303,10 +12031,10 @@
        "text": "Children write the present and the past form of a verb, including be, have, do, and go, and use the right form in a sentence.",
        "lessons": [
         {
-         "unit": "sentences-and-grammar-grade-2-unit",
-         "unitTitle": "Sentences and Grammar",
+         "unit": "verbs-pronouns-and-questions-grade-2-unit",
+         "unitTitle": "Verbs, Pronouns, and Questions",
          "unitGrade": "2",
-         "n": 4,
+         "n": 1,
          "title": "Today and yesterday: verb forms"
         }
        ]
@@ -11320,14 +12048,14 @@
          "unit": "sentences-and-grammar-grade-2-unit",
          "unitTitle": "Sentences and Grammar",
          "unitGrade": "2",
-         "n": 2,
+         "n": 3,
          "title": "Nouns, verbs, and adjectives: three bins"
         },
         {
          "unit": "sentences-and-grammar-grade-2-unit",
          "unitTitle": "Sentences and Grammar",
          "unitGrade": "2",
-         "n": 3,
+         "n": 5,
          "title": "More than one: plural nouns"
         },
         {
@@ -11348,7 +12076,7 @@
          "unit": "sentences-and-grammar-grade-2-unit",
          "unitTitle": "Sentences and Grammar",
          "unitGrade": "2",
-         "n": 2,
+         "n": 3,
          "title": "Nouns, verbs, and adjectives: three bins"
         },
         {
@@ -11362,23 +12090,29 @@
       },
       {
        "code": "2.11.D.v",
-       "state": "near",
-       "text": "Children tell adjectives from adverbs and choose between them to describe a noun or a verb (a quick dog, the dog ran quickly).",
-       "rel": "prepares",
+       "state": "taught",
+       "text": "Children find words that tell when (yesterday, later, before bed) and where (outside, upstairs, under the table) in a sentence. On higher levels they find the prepositional phrase, a group of words that starts with a word like in, on, under or after, and add one to a sentence.",
        "lessons": [
         {
-         "unit": "spelling-word-building-and-word-choice-grade-2-unit",
-         "unitTitle": "Spelling, Word Building, and Word Choice",
+         "unit": "sentences-and-grammar-grade-2-unit",
+         "unitTitle": "Sentences and Grammar",
          "unitGrade": "2",
-         "n": 10,
-         "title": "Adjective or adverb?"
-        },
+         "n": 4,
+         "title": "When and Where: Adverbs and Prepositional Phrases"
+        }
+       ]
+      },
+      {
+       "code": "2.11.D.vi",
+       "state": "taught",
+       "text": "Children find words that tell when (yesterday, later, before bed) and where (outside, upstairs, under the table) in a sentence. On higher levels they find the prepositional phrase, a group of words that starts with a word like in, on, under or after, and add one to a sentence.",
+       "lessons": [
         {
-         "unit": "writing-stories-grade-2-unit",
-         "unitTitle": "Writing Stories",
+         "unit": "sentences-and-grammar-grade-2-unit",
+         "unitTitle": "Sentences and Grammar",
          "unitGrade": "2",
-         "n": 2,
-         "title": "Retell a story: first, next, then, at the end"
+         "n": 4,
+         "title": "When and Where: Adverbs and Prepositional Phrases"
         }
        ]
       },
@@ -11388,11 +12122,25 @@
        "text": "Children find the name a pronoun stands for and rewrite a sentence with a pronoun in place of the name.",
        "lessons": [
         {
+         "unit": "verbs-pronouns-and-questions-grade-2-unit",
+         "unitTitle": "Verbs, Pronouns, and Questions",
+         "unitGrade": "2",
+         "n": 2,
+         "title": "Who does the pronoun stand for?"
+        }
+       ]
+      },
+      {
+       "code": "2.11.D.viii",
+       "state": "taught",
+       "text": "Children join two short sentences into one with and or or: Sam ran. Kim ran. becomes Sam and Kim ran. The dog barked. The dog jumped. becomes The dog barked and jumped. They choose the best joined sentence and then join sentences themselves.",
+       "lessons": [
+        {
          "unit": "sentences-and-grammar-grade-2-unit",
          "unitTitle": "Sentences and Grammar",
          "unitGrade": "2",
-         "n": 5,
-         "title": "Who does the pronoun stand for?"
+         "n": 2,
+         "title": "Join It with And or Or"
         }
        ]
       },
@@ -11451,12 +12199,21 @@
          "title": "Spelling rules: which letters go here?"
         }
        ]
+      },
+      {
+       "code": "2.11.E",
+       "state": "taught",
+       "text": "Children choose the best audience for a piece of writing (Grandpa for a birthday poem, the school nurse for a thank-you letter, families for a class trip story), check their final copy against a list, share it and write what their readers said and what they will try next.",
+       "lessons": [
+        {
+         "unit": "writing-stories-grade-2-unit",
+         "unitTitle": "Writing Stories",
+         "unitGrade": "2",
+         "n": 5,
+         "title": "Publish and Share My Writing"
+        }
+       ]
       }
-     ],
-     "open": [
-      "2.11.D.vi",
-      "2.11.D.viii",
-      "2.11.E"
      ]
     },
     {
@@ -11516,6 +12273,20 @@
     {
      "title": "Knowledge and skills (13)",
      "items": [
+      {
+       "code": "2.13.A",
+       "state": "taught",
+       "text": "Children choose a research question that can be answered with facts (How do honeybees make wax?) over an opinion question (Do you like honeybees?), read a book cover for its title, author and publisher, and write the book in a sources list: the title, then the author.",
+       "lessons": [
+        {
+         "unit": "writing-to-inform-grade-2-unit",
+         "unitTitle": "Writing to Inform",
+         "unitGrade": "2",
+         "n": 5,
+         "title": "Research Questions and My Sources"
+        }
+       ]
+      },
       {
        "code": "2.13.B",
        "state": "taught",
@@ -11595,16 +12366,15 @@
       },
       {
        "code": "2.13.F",
-       "state": "near",
-       "text": "Children take notes from two short books on one topic, tell which book each fact came from, and write one part of a class report.",
-       "rel": "prepares",
+       "state": "taught",
+       "text": "Children choose a research question that can be answered with facts (How do honeybees make wax?) over an opinion question (Do you like honeybees?), read a book cover for its title, author and publisher, and write the book in a sources list: the title, then the author.",
        "lessons": [
         {
          "unit": "writing-to-inform-grade-2-unit",
          "unitTitle": "Writing to Inform",
          "unitGrade": "2",
-         "n": 4,
-         "title": "Research with two books: a class report"
+         "n": 5,
+         "title": "Research Questions and My Sources"
         }
        ]
       },
@@ -11622,9 +12392,6 @@
         }
        ]
       }
-     ],
-     "open": [
-      "2.13.A"
      ]
     }
    ]

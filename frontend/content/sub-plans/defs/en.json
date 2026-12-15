@@ -3945,8 +3945,8 @@
     {
      "key": "phonics",
      "minutes": 20,
-     "point": "1:long-or-short-vowel",
-     "type": "G1-495"
+     "point": "1:blends-start",
+     "type": "G1-493"
     },
     {
      "key": "writing",
@@ -4496,8 +4496,8 @@
     {
      "key": "phonics",
      "minutes": 20,
-     "point": "1:synonyms",
-     "type": "G1-395"
+     "point": "1:long-or-short-vowel",
+     "type": "G1-495"
     },
     {
      "key": "writing",
@@ -5447,8 +5447,8 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "2:bossy-r-ar-or",
-     "type": "G2-533"
+     "point": "2:vowel-teams-long-a-e-o",
+     "type": "G2-531"
     },
     {
      "key": "writing",
@@ -7669,8 +7669,8 @@
     {
      "key": "reading",
      "minutes": 20,
-     "point": "3:central-message",
-     "type": "G3-504"
+     "point": "3:story-evidence",
+     "type": "G3-502"
     },
     {
      "key": "phonics",
@@ -7940,8 +7940,8 @@
     {
      "key": "reading",
      "minutes": 20,
-     "point": "3:main-idea-key-details",
-     "type": "G3-496"
+     "point": "3:central-message",
+     "type": "G3-504"
     },
     {
      "key": "phonics",
@@ -8007,8 +8007,8 @@
     {
      "key": "reading",
      "minutes": 20,
-     "point": "3:events-cause-effect",
-     "type": "G3-501"
+     "point": "3:main-idea-key-details",
+     "type": "G3-496"
     },
     {
      "key": "phonics",
@@ -8153,8 +8153,8 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:opinion-and-reasons",
-     "type": "G3-549"
+     "point": "2:draft-an-opinion",
+     "type": "G2-559"
     },
     {
      "key": "math",
@@ -8220,8 +8220,8 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:linking-words",
-     "type": "G3-551"
+     "point": "2:true-story-plan-draft",
+     "type": "G2-572"
     },
     {
      "key": "math",
@@ -8281,8 +8281,8 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "3:parts-of-speech",
-     "type": "G3-531"
+     "point": "3:suffixes-able-ment-ness-ful-less",
+     "type": "G3-516"
     },
     {
      "key": "writing",
@@ -8350,8 +8350,8 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "3:past-tense-verbs",
-     "type": "G3-535"
+     "point": "3:closed-open-syllables",
+     "type": "G3-512"
     },
     {
      "key": "writing",
@@ -8697,8 +8697,8 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:joining-words",
-     "type": "G3-521"
+     "point": "3:opinion-and-reasons",
+     "type": "G3-549"
     },
     {
      "key": "math",
@@ -8901,8 +8901,8 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:plan-a-story",
-     "type": "G3-565"
+     "point": "2:describe-a-picture",
+     "type": "G2-299"
     },
     {
      "key": "math",
@@ -8968,8 +8968,8 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:time-words-in-stories",
-     "type": "G3-569"
+     "point": "3:joining-words",
+     "type": "G3-521"
     },
     {
      "key": "math",
@@ -9035,8 +9035,8 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:plan-a-story",
-     "type": "G3-565"
+     "point": "3:linking-words",
+     "type": "G3-551"
     },
     {
      "key": "math",

@@ -23,6 +23,12 @@
   is stuck; restore `defs/en.json` from the backup before each try. New pages → the temp-plan fetch (P4).
   Both in one go: `bash stage-f/curr-en/tx-c2/tx3/place/swap-loop.sh <backup> <avoid csv>` (adds every type the
   assembler refuses to the avoid list and retries), then `fetch-p4.sh <units gates log>` (fetches the P4 pages).
+  A swap that takes the LAST block of a page out of the packs leaves its guest script orphaned ("the script of the page
+  X is for a page no pack hands out"): delete that `byPage` entry in `scripts/sub-plans/texts/en-<g>-weeks.js`, then
+  `apply-texts.js` and assemble again (TX4, 2026-12-15).
+- **A split unit needs 3 lessons with check cards in EACH half** (build-checks MIN_SECTIONS; a led or talk-only lesson has
+  none), else it gets no check and coverage shows `check:<unit>`. Balance the halves by moving a fitting card lesson
+  (TX4: "Connections" into g3-discussing-stories-and-reading-aloud), then rebuild both checks.
 - **While a builder writes the next batch, every script that loads worksheet types** (after-publish step 4,
   build-assets, build-points, gates) throws on its half-written files: add the batch's reserved id ranges to
   WSG_SKIP_TYPES (`stage-f/curr-en/tx-c2/tx4-skip.txt` pattern). after-publish is safe to rerun (decks.tsv adds 0).

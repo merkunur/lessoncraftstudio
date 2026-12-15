@@ -6677,6 +6677,699 @@
    ],
    "why": "Finding the warmest and the coldest city, the city where the wind came from the east and how many degrees warmer Brownsville was than Amarillo compares and contrasts weather in different locations (TEKS SCI.3.10.A; NGSS 3-ESS2-1, data in tables to describe weather).",
    "review": "curr-en TX3 2026-12-15"
+  },
+  "K:greet-ask-and-tell": {
+   "rows": [
+    {
+     "id": "SL.K.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking \"Good morning!\" for the teacher, \"Hi! My name is Ana.\" for a new friend and \"May I have some water, please?\" for being thirsty, then practicing the frames with a partner, develops social communication: introducing oneself, common greetings and expressing needs and wants (TEKS ELAR.K.1.E; CCSS SL.K.6, speak audibly and express thoughts, feelings and ideas clearly).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "K:follow-steps-in-order": {
+   "none": "The Common Core names no Kindergarten standard for following spoken directions; the Head Start ELOF goal P-LC 2 ends at age five.",
+   "why": "Coloring the box under the apple first and then putting an X on the banana, one row of two or three spoken steps at a time, and saying the steps back to a partner restates and follows oral directions that involve a short, related sequence of actions (TEKS ELAR.K.1.B).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "K:why-read-why-write": {
+   "rows": [
+    {
+     "id": "RL.K.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "RL.K.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling \"for a story\" for The Duck Who Lost Her Hat and \"to learn how\" for How to Build a Sandcastle, and \"make us laugh\" for The Silliest Jokes About Dogs, establishes a purpose for reading with adult assistance and discusses the author's purpose for writing (TEKS ELAR.K.5.A and ELAR.K.9.A; CCSS RL.K.10, group reading with purpose, and RL.K.5, common types of texts).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "K:fairy-tale-fable-rhyme": {
+   "rows": [
+    {
+     "id": "RL.K.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling fable for the greedy goat whose lesson is to share, nursery rhyme for \"Rain on the roof\" and fairy tale for the king with a magic mirror demonstrates knowledge of the distinguishing characteristics of fables, fairy tales and nursery rhymes (TEKS ELAR.K.8.A; CCSS RL.K.5, recognize common types of texts).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "K:rhyme-and-beat-in-poems": {
+   "rows": [
+    {
+     "id": "RF.K.2.a",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Clapping the beat of \"Little frog, little frog, jump up on the log\" and circling fog for log, hen for pen and sock for clock discusses rhyme and rhythm in nursery rhymes and poems (TEKS ELAR.K.8.B; CCSS RF.K.2.a, recognize and produce rhyming words).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "K:story-reminds-me-of": {
+   "none": "The Common Core names no K-3 standard for connections to one's own life, to other texts and to the world.",
+   "why": "Checking \"I lost my ball at the park too\" for Mia's kite that flew away, not \"Mia's kite is red,\" and drawing and telling a moment of one's own life describes personal connections to a variety of sources (TEKS ELAR.K.6.A).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "K:how-many-words": {
+   "rows": [
+    {
+     "id": "RF.K.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Clapping \"The cat is big,\" coloring one box for each word and circling 4 identifies the individual words in a spoken sentence (TEKS ELAR.K.2.A.iii; CCSS RF.K.2, understanding of spoken words, syllables and sounds).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "K:syllable-blend-take-away-swap": {
+   "rows": [
+    {
+     "id": "RF.K.2.b",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the tiger for \"ti ... ger\" and the kangaroo for \"kan ... ga ... roo,\" the cake for cupcake without cup and the starfish when jelly becomes star blends syllables to form multisyllabic words and manipulates syllables within them (TEKS ELAR.K.2.A.v and ELAR.K.2.A.ix; CCSS RF.K.2.b, blend and segment syllables).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "K:spell-first-words": {
+   "rows": [
+    {
+     "id": "RF.K.3.c",
+     "rel": "teaches"
+    },
+    {
+     "id": "L.K.2.d",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Reading and, she, the and me, covering each, writing it from memory and checking it, and at the top level writing words the teacher says, spells high-frequency words from a research-based list (TEKS ELAR.K.2.C.iii; CCSS RF.K.3.c, high-frequency words, and L.K.2.d, spell simple words).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "K:picture-dictionary": {
+   "none": "The Common Core sets the use of a beginning dictionary in grade 2 (L.2.2.e, L.2.4.e) and names no picture dictionary in Kindergarten.",
+   "why": "Circling the s page for the sun, the p page for the pen and copying moon and star from a dictionary page in ABC order uses a resource such as a picture dictionary to find words (TEKS ELAR.K.3.A).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "K:characters-in-a-play": {
+   "rows": [
+    {
+     "id": "RL.K.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the duck as the main character of \"Duck Finds Her Mom\" and the cow for \"Moo!\", then coloring each character's lines, discusses main characters in drama (TEKS ELAR.K.8.C; CCSS RL.K.3, identify characters in a story).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "K:predict-and-find-clues": {
+   "rows": [
+    {
+     "id": "RL.K.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Drawing a guess from the title \"The Snow Day\" and its picture, checking it after listening and circling \"red and cold\" as the words that tell Tom's hand was cold makes and confirms predictions and uses evidence to support understanding with adult assistance (TEKS ELAR.K.5.C and ELAR.K.5.F; CCSS RL.K.1, questions about key details).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "K:fix-up-tools": {
+   "rows": [
+    {
+     "id": "SL.K.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling \"listen again\" for \"I did not hear what the bear said,\" \"ask a question\" for why the fox ran away and \"use the picture\" for the word enormous monitors comprehension and makes adjustments when understanding breaks down, with adult assistance (TEKS ELAR.K.5.I; CCSS SL.K.3, ask questions to clarify what is not understood).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "K:numbered-steps-how-to": {
+   "rows": [
+    {
+     "id": "RI.K.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling \"to show the order\" for the numbered steps of How to Plant a Seed, \"to teach how\" for why the author wrote it, and \"a story\" for \"Long ago, a tiny bug lived in a shoe\" discusses how text structure contributes to the author's purpose (TEKS ELAR.K.9.B; CCSS RI.K.3, the connection between steps of a text).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "K:posters-persuade": {
+   "rows": [
+    {
+     "id": "RI.K.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling \"eat apples\" for what the poster wants and \"kids\" for whom it is for, and \"before you ride\" for the helmet poster, recognizes characteristics of persuasive text and states what the author is trying to persuade the reader to do (TEKS ELAR.K.8.E; CCSS RI.K.8, the reasons an author gives for a point).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "K:class-research-plan": {
+   "rows": [
+    {
+     "id": "W.K.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "W.K.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking \"How do bees make honey?\" over \"Bees are little and fuzzy,\" filling in the class plan of where to look and what we found, and choosing to draw, write or tell it generates questions for inquiry, develops and follows a research plan and presents results with adult assistance (TEKS ELAR.K.12.A, ELAR.K.12.B and ELAR.K.12.E; CCSS W.K.7, shared research, and W.K.8, gather information to answer a question).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "K:books-screens-sounds": {
+   "none": "The Common Core names no Kindergarten standard on what print, sound and screen texts use; SL.K.2 asks only to understand information presented through media.",
+   "why": "Checking \"only sounds\" for music on the radio, \"moving pictures and sound\" for a whale video on a tablet and circling the computer as the one we click with a mouse recognizes the characteristics of multimodal and digital texts (TEKS ELAR.K.8.F).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "K:fix-the-spelling": {
+   "rows": [
+    {
+     "id": "L.K.2.d",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling lik in \"I lik my pig\" and writing like, then bs for bus and sed for said, corrects the spelling of words with grade-appropriate patterns and high-frequency words (TEKS ELAR.K.10.D.ix; CCSS L.K.2.d, spell simple words phonetically).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "K:pronouns-i-me-my": {
+   "rows": [
+    {
+     "id": "L.1.1.d",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling me for \"Give the ball to ____,\" I for \"____ have a red kite,\" him for \"Look at Tom! I see ____\" and She for Ana edits for subjective, objective and possessive pronouns (TEKS ELAR.K.10.D.vi; CCSS L.1.1.d, personal and possessive pronouns, a grade up).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "1:tales-fables-folktales-rhymes": {
+   "none": "The Common Core names no grade 1 standard on kinds of tales; it reads fables and folktales for their message in grade 2 (RL.2.2).",
+   "why": "Circling fable for the thirsty crow whose lesson is to keep trying, nursery rhyme for Humpty Dumpty, fairy tale for the frog prince and folktale for the story told around the fire demonstrates knowledge of the distinguishing characteristics of folktales, fables, fairy tales and nursery rhymes (TEKS ELAR.1.9.A).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "1:add-change-take-away-a-sound": {
+   "rows": [
+    {
+     "id": "RF.K.2.e",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the sheep when /i/ in ship changes to /ē/, pan when /p/ is added to an and at when /k/ is taken from cat recognizes the change in a spoken word when a phoneme is added, changed or removed and manipulates phonemes within base words (TEKS ELAR.1.2.A.iv and ELAR.1.2.A.vi; CCSS RF.K.2.e, add or substitute sounds, a grade below).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "1:finger-spaces-neat-printing": {
+   "rows": [
+    {
+     "id": "L.1.1.a",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking \"The dog can run.\" over \"Thedog canrun.\" and copying \"The sun is hot.\" with finger spaces, then answering in two sentences of one's own, develops handwriting by printing words, sentences and answers legibly with spaces between words (TEKS ELAR.1.2.F; CCSS L.1.1.a, print all letters).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "1:purpose-and-prediction": {
+   "rows": [
+    {
+     "id": "RL.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling \"to enjoy a story\" as the reason to read The Big Race, drawing a guess from the title and the turtle and checking it after reading establishes a purpose for reading and makes and confirms predictions with adult assistance (TEKS ELAR.1.6.A and ELAR.1.6.C; CCSS RL.1.1, key details).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "1:mind-pictures-and-fix-ups": {
+   "rows": [
+    {
+     "id": "RL.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling \"blue, zoomed\" as the words that help us see the dragonfly and \"Splash!\" for the jump, drawing the mind picture, and checking \"read it again\" or \"look at the picture\" when reading stops making sense creates mental images and monitors comprehension (TEKS ELAR.1.6.D and ELAR.1.6.I; CCSS RL.1.4, words that appeal to the senses).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "1:clues-and-smart-guesses": {
+   "rows": [
+    {
+     "id": "RL.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling cooking and breakfast from the apron, the eggs and the hot pan, and \"a big yellow bus\" as the clue that Ana is going to school, makes inferences and uses evidence to support understanding (TEKS ELAR.1.6.F; CCSS RL.1.1, key details).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "1:characters-and-setting-in-a-play": {
+   "rows": [
+    {
+     "id": "RL.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking \"Fox, Owl and Bear\" as the characters and \"a snowy forest\" as the setting of The Lost Mitten, and \"on Friday afternoon\" for The Class Pet, discusses elements of drama such as characters and setting (TEKS ELAR.1.9.C; CCSS RL.1.3, describe characters and setting).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "1:connections-and-comments": {
+   "none": "The Common Core names no K-3 standard for connections to one's own life, to other texts and to the world.",
+   "why": "Checking \"I lost a tooth eating corn\" as a connection to The Lost Tooth and \"Many families grow food in gardens\" as a world connection, writing \"This story reminds me of ...\" and drawing the connection makes connections to experiences, texts and society, describes personal connections, writes brief comments and interacts with the text by illustrating and writing (TEKS ELAR.1.6.E, ELAR.1.7.A, ELAR.1.7.B and ELAR.1.7.E).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "1:time-order-or-describing": {
+   "rows": [
+    {
+     "id": "RI.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling \"in time order\" for How a Frog Grows and \"to show how it grows\" as the author's reason, and \"to show the steps\" for Making a Sandwich, recognizes chronological order and description and discusses how text structure contributes to the author's purpose (TEKS ELAR.1.9.D.iii and ELAR.1.10.B; CCSS RI.1.3, the connection between events and steps).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "1:parts-of-digital-texts": {
+   "rows": [
+    {
+     "id": "RI.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling \"under a picture\" for a caption, \"click it\" for a link and \"what a part is about\" for a heading, and matching a video to \"shows moving pictures,\" recognizes the characteristics of multimodal and digital texts (TEKS ELAR.1.9.F; CCSS RI.1.5, text features including electronic menus and icons).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "1:fix-spelling-and-publish": {
+   "rows": [
+    {
+     "id": "L.1.2.d",
+     "rel": "teaches"
+    },
+    {
+     "id": "W.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling tre and writing tree, jumpp and fluffee fixed to jump and fluffy, choosing the bus driver for a thank-you note and checking the publishing list corrects spelling with adult assistance and publishes and shares writing (TEKS ELAR.1.11.D.x and ELAR.1.11.E; CCSS L.1.2.d, conventional spelling, and W.1.5, revise and edit).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "1:my-research-plan": {
+   "rows": [
+    {
+     "id": "W.1.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "W.1.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking \"How do bees make honey?\" over \"I like bees,\" choosing a book about sharks or a vet to ask, and filling in the plan with what was found and a way to share it generates questions, develops and follows a research plan and presents results (TEKS ELAR.1.13.A, ELAR.1.13.B and ELAR.1.13.E; CCSS W.1.7, shared research, and W.1.8, gather information to answer a question).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "1:meet-tell-share-feelings": {
+   "rows": [
+    {
+     "id": "SL.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "SL.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking \"Sam, this is my cousin Ella.\" to introduce a friend, \"I went to the zoo and saw a lion!\" to tell about a weekend and \"I feel sad. My dog is sick.\" for a feeling, then talking with the frames, develops social communication: introducing oneself and others, relating experiences and expressing needs and feelings (TEKS ELAR.1.1.E; CCSS SL.1.4, describe events with details, and SL.1.6, complete sentences).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "1:time-words": {
+   "rows": [
+    {
+     "id": "L.1.1.e",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling yesterday for \"____ I had a bad cold, but today I feel fine,\" tomorrow for \"I will see Grandma ____,\" and sorting \"last week\" as already happened and \"next summer\" as not yet edits for adverbs that convey time (TEKS ELAR.1.11.D.v; CCSS L.1.1.e, verbs for past, present and future).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "2:why-the-setting-matters": {
+   "rows": [
+    {
+     "id": "RL.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking \"on a farm,\" \"Snow fell so fast\" and \"They could not see in the snow\" for The Lamb in the Snow, and writing how the night hike would change at noon, describes the importance of the setting (TEKS ELAR.2.8.D; CCSS RL.1.3, describe the setting, a grade below).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "2:how-poems-look": {
+   "rows": [
+    {
+     "id": "RL.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RL.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling 2 stanzas for Snow Day, \"a tree\" for the shape of The Tree and \"to make the trunk\" for why its last lines are short explains visual patterns and structures in poems (TEKS ELAR.2.9.B; CCSS RL.2.4, rhymes and repeated lines, and RL.3.5, stanzas, a grade up).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "2:join-with-and-or": {
+   "rows": [
+    {
+     "id": "L.2.1.f",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking \"Mom and Dad sang.\" for \"Mom sang. Dad sang.\" and \"The cat ate and slept.\" for \"The cat ate. The cat slept.\" edits for coordinating conjunctions that form compound subjects and predicates (TEKS ELAR.2.11.D.viii; CCSS L.2.1.f, produce and expand compound sentences).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "2:when-and-where-words": {
+   "rows": [
+    {
+     "id": "L.2.1.e",
+     "rel": "teaches"
+    },
+    {
+     "id": "L.1.1.i",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling where for upstairs and when for yesterday, then circling \"under the bed\" and \"during the party\" as prepositional phrases and adding one to \"The dog sleeps,\" edits for adverbs of time and place and for prepositions and prepositional phrases (TEKS ELAR.2.11.D.v and ELAR.2.11.D.vi; CCSS L.2.1.e, adverbs, and L.1.1.i, prepositions, a grade below).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "2:asking-or-telling": {
+   "rows": [
+    {
+     "id": "SL.2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling asking for \"What time is lunch?\" and telling for \"Line up at the door,\" and checking \"May I have the glue, please?\" for \"Give me the glue,\" develops social communication by distinguishing between asking and telling (TEKS ELAR.2.1.E; CCSS SL.2.6, complete sentences fit to the task and situation).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "2:add-take-away-change-sound": {
+   "rows": [
+    {
+     "id": "RF.K.2.e",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling flap when /f/ is added to lap, lap when /k/ is taken from clap and step when /o/ in stop changes to /e/, then changing cat one sound at a time, recognizes the change when a phoneme is added, changed or removed and manipulates phonemes within base words (TEKS ELAR.2.2.A.iii and ELAR.2.2.A.iv; CCSS RF.K.2.e, add or substitute sounds, taught in Kindergarten).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "2:silent-letters": {
+   "rows": [
+    {
+     "id": "RF.2.3.e",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the b of lamb, the k of knife, the g of gnat and the w of write, then writing wreath, wrist, write and comb from clues, decodes and spells words with silent letters (TEKS ELAR.2.2.B.ii and ELAR.2.2.C.ii; CCSS RF.2.3.e, words with inconsistent but common spelling-sound correspondences).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "2:spell-by-syllables": {
+   "rows": [
+    {
+     "id": "L.2.2.d",
+     "rel": "teaches"
+    },
+    {
+     "id": "RF.2.3.c",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling mit-ten, lad-der and rab-bit, then clapping and writing hammer, ladder, ribbon and cupcake from clues spells multisyllabic words with several sound-spelling patterns and by syllable division, including double consonants in the middle (TEKS ELAR.2.2.C.iv and ELAR.2.2.C.v; CCSS L.2.2.d, spelling patterns, and RF.2.3.c, two-syllable words).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "2:before-during-after-reading": {
+   "rows": [
+    {
+     "id": "RL.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Writing a purpose and a prediction for The Missing Cookies, checking \"four\" and \"paw prints,\" and filling in the reading plan (I will read to ..., I predict ..., while I read I ask ..., the text says ...) establishes purpose, generates questions before, during and after reading and corrects or confirms predictions (TEKS ELAR.2.6.A, ELAR.2.6.B and ELAR.2.6.C; CCSS RL.2.1, ask and answer questions about key details).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "2:movie-in-my-mind": {
+   "rows": [
+    {
+     "id": "RF.2.4.c",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking \"red and yellow\" for the giant wheel, \"night\" for the time and \"laughed and screamed\" for the sounds of The Fair, drawing the mind picture, and checking \"Reread the sentence and use the clues\" for lumbered creates mental images and monitors comprehension (TEKS ELAR.2.6.D and ELAR.2.6.I; CCSS RF.2.4.c, reread to confirm and self-correct).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "2:self-text-world-connections": {
+   "none": "The Common Core names no K-3 standard for connections to one's own life, to other texts and to the world.",
+   "why": "Checking text-to-text for \"I read another book where a class grew a pumpkin,\" text-to-world for food banks, \"not a connection\" for \"I read this story on a Friday,\" and writing a comment on the garden club makes connections to experiences, texts and society, describes personal connections and writes brief comments that show understanding (TEKS ELAR.2.6.E, ELAR.2.7.A and ELAR.2.7.B).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "2:print-web-infographic": {
+   "rows": [
+    {
+     "id": "RI.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking \"moving pictures\" for what a video adds, \"plays sound\" for a speaker icon, \"a print article\" for the text one cannot click and matching a chart to \"shows numbers\" recognizes the characteristics of multimodal and digital texts (TEKS ELAR.2.9.F; CCSS RI.2.5, text features including electronic menus and icons).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "2:text-structure-and-purpose": {
+   "rows": [
+    {
+     "id": "RI.2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RI.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking \"compare and contrast\" for Frogs and Toads, \"But\" as the word that shows a difference and \"to show how frogs and toads are alike and different\" as the reason, and \"problem and solution\" for The Crowded Bike Rack, discusses how text structure contributes to the author's purpose (TEKS ELAR.2.10.B; CCSS RI.2.6, the main purpose of a text, and RI.2.3, connections in a text).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "2:publish-and-share": {
+   "rows": [
+    {
+     "id": "W.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "W.2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking Grandpa for a birthday poem and \"kids and families\" for bike safety facts, checking off the final copy and writing what two readers said publishes and shares writing (TEKS ELAR.2.11.E; CCSS W.2.5, strengthen writing by revising and editing, and W.2.6, produce and publish writing).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "2:research-questions-and-sources": {
+   "rows": [
+    {
+     "id": "W.2.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "W.2.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking \"How do rainbows form?\" over \"Did you ever see a rainbow?\", circling Maria Delgado as the author of Sea Turtles of the Gulf and writing Ocean Animals A to Z by Lily Chen in a sources list generates questions for inquiry and cites sources (TEKS ELAR.2.13.A and ELAR.2.13.F; CCSS W.2.7, shared research, and W.2.8, gather information to answer a question).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "3:syllable-types-split-and-spell": {
+   "rows": [
+    {
+     "id": "RF.3.3.c",
+     "rel": "teaches"
+    },
+    {
+     "id": "L.3.2.f",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling nap-kin, hun-dred and ro-bot, naming the VCe part of cupcake and the open part of paper, and writing raincoat, turtle, market and sixteen one syllable at a time spells multisyllabic words by syllable type and by the division patterns VCCV, VCV and VCCCV (TEKS ELAR.3.2.B.i, ELAR.3.2.B.iv and ELAR.3.2.B.v; CCSS RF.3.3.c, decode multisyllable words, and L.3.2.f, syllable patterns).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "3:compound-contractions-abbreviations": {
+   "rows": [
+    {
+     "id": "L.2.2.c",
+     "rel": "teaches"
+    },
+    {
+     "id": "L.2.4.d",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling \"would not\" for wouldn't and \"they are\" for they're, Street for St. and Doctor for Dr., and writing I'm, we'll, Feb., Mr. and rainbow from dictation decodes and spells compound words, contractions and abbreviations (TEKS ELAR.3.2.A.iii and ELAR.3.2.B.iii; CCSS L.2.2.c, contractions, and L.2.4.d, compound words, a grade below).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "3:prepositional-phrases": {
+   "rows": [
+    {
+     "id": "L.4.1.e",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking \"by bus,\" \"After the storm\" and \"behind the couch,\" circling where for \"under the oak tree,\" when for \"after school\" and how for \"with a big grin,\" and adding phrases to \"The squirrel buried the nut\" edits for prepositions and prepositional phrases (TEKS ELAR.3.11.D.vi; CCSS L.4.1.e, form and use prepositional phrases, a grade up).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "3:homophones": {
+   "rows": [
+    {
+     "id": "L.4.1.g",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling They're for \"___ going to the game,\" there and their, and writing flour, write and sea where flower, right and see sound right but are spelled wrong spells homophones (TEKS ELAR.3.2.B.ii; CCSS L.4.1.g, frequently confused words such as to, too, two and there, their, a grade up).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "3:capitals-titles-holidays-places": {
+   "rows": [
+    {
+     "id": "L.2.2.a",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking \"We met Mayor Lopez today.\" and \"My aunt lives in Austin, Texas.\", then fixing governor Reyes, labor Day, the rio Grande and the alamo, edits for the capitalization of official titles of people, holidays and geographical names and places (TEKS ELAR.3.11.D.ix; CCSS L.2.2.a, capitalize holidays and geographic names, a grade below).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "3:proofread-and-publish": {
+   "rows": [
+    {
+     "id": "L.3.2.e",
+     "rel": "teaches"
+    },
+    {
+     "id": "W.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling ponys, bakeing and runing, writing ponies, baking and running, checking \"change the y at the end to i\" and \"drop the silent e at the end,\" and checking off the final copy for a class book or a display corrects spelling with orthographic rules and publishes written work for an audience (TEKS ELAR.3.11.D.xi and ELAR.3.11.E; CCSS L.3.2.e, spelling when adding suffixes, and W.3.5, revise and edit).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "3:abc-order-third-letter": {
+   "rows": [
+    {
+     "id": "L.3.4.d",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling tree before trot and truck, shark before she and shut, and numbering chew, chirp, chop, chug by their third letters alphabetizes a series of words to the third letter (TEKS ELAR.3.2.C; CCSS L.3.4.d, use glossaries and beginning dictionaries).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "3:purpose-predict-check": {
+   "rows": [
+    {
+     "id": "RL.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Writing a purpose and a prediction for the folktale Why the Owl Stays Up at Night, checking \"why owls stay up at night\" as what it explains, and quoting The Science Fair Mystery to test the prediction establishes purpose and makes and corrects or confirms predictions using genre and structure (TEKS ELAR.3.6.A and ELAR.3.6.C; CCSS RL.3.1, refer to the text for answers).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "3:mental-images-sketch": {
+   "none": "The Common Core names no standard for making mental images while reading; RL.3.7 asks the reverse, what pictures add to words.",
+   "why": "Circling \"like dirty cotton balls\" for the clouds of The Thunderstorm, \"in the corral\" for the horses and \"echoed\" for the footsteps in The Cave, then sketching and labeling the mind picture, creates mental images to deepen understanding (TEKS ELAR.3.6.D).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "3:connections-self-text-world": {
+   "none": "The Common Core names no K-3 standard for connections to one's own life, to other texts and to the world.",
+   "why": "Checking text-to-text for \"In another book I read, kids cleaned up a beach,\" writing a connection that names a part of The Recycling Team, and filling in a chart with a self-selected book makes connections to experiences, texts and society and describes personal connections, including to self-selected texts (TEKS ELAR.3.6.E and ELAR.3.7.A).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "3:kinds-of-traditional-tales": {
+   "rows": [
+    {
+     "id": "RL.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking fairy tale for the talking magic mirror, legend for the brave ranger who rode a thousand miles, fable for the hare and the tortoise, and \"It explains something in nature\" as the clue to a myth demonstrates knowledge of the characteristics of folktales, fables, fairy tales, legends and myths (TEKS ELAR.3.9.A; CCSS RL.3.2, fables, folktales and myths from diverse cultures).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "3:major-minor-characters": {
+   "rows": [
+    {
+     "id": "RL.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking Marco as the major character of The Spelling Bee, \"He tries to make him nervous\" for Trent and Elena's words as the help on stage, then filling in the character web for The Class Play, explains the relationships among the major and minor characters (TEKS ELAR.3.8.B; CCSS RL.3.3, describe characters and how their actions shape events).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "3:setting-shapes-plot": {
+   "none": "The Common Core asks how characters' actions shape events (RL.3.3) but names no standard on how the setting shapes the plot before grade 5 (RL.5.3, compare settings).",
+   "why": "Checking \"The cold wind makes them leave the park\" for The Blue Norther and \"the dinosaur skeletons\" as what made the shadows at the museum sleepover, then explaining how the setting changes the plot with words from the text, explains the influence of the setting on the plot (TEKS ELAR.3.8.D).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "3:comic-web-page-audiobook": {
+   "rows": [
+    {
+     "id": "RI.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking \"with a sound effect\" for how an audiobook shows a slammed door, \"a speech bubble\" for a character's words and matching a search bar to a web page recognizes the characteristics of multimodal and digital texts (TEKS ELAR.3.9.F; CCSS RI.3.5, text features and search tools such as hyperlinks).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "3:text-structure-and-purpose": {
+   "rows": [
+    {
+     "id": "RI.3.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking \"cause and effect\" and \"so, because, as a result\" for Why Leaves Fall, and \"sequence\" and \"to teach the steps in order\" for Making Tortillas, explains how the use of text structure contributes to the author's purpose (TEKS ELAR.3.10.B; CCSS RI.3.8, the logical connection between sentences and paragraphs).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "3:audience-purpose-message": {
+   "rows": [
+    {
+     "id": "RI.2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking \"thirsty neighbors\" as the audience of the lemonade ad, \"Come to Maya's Lemonade Stand!\" as the clue to its purpose and \"Buy lemonade to help the class.\" as its message, then writing the audience, purpose and message of the pool sign, identifies the intended audience and explains the author's purpose and message (TEKS ELAR.3.9.E.iii and ELAR.3.10.A; CCSS RI.2.6, the main purpose of a text, a grade below).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "3:voice-and-hyperbole": {
+   "rows": [
+    {
+     "id": "RL.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "L.3.5.a",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking \"I have a million things to do today\" as a hyperbole and \"It is very cold.\" for \"my teeth turned to ice,\" and worried for the narrator of The Science Test with \"What if I forget everything?\" as the words that show it, discusses how language contributes to voice and identifies and explains hyperbole (TEKS ELAR.3.10.F and ELAR.3.10.G; CCSS RL.3.4 and L.3.5.a, literal and nonliteral language).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "3:paraphrase-and-works-cited": {
+   "rows": [
+    {
+     "id": "W.3.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "W.4.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking \"An armadillo can stay without air for around six minutes.\" as the paraphrase of the source, not the copied sentence, and writing three sources in ABC order by last name on a works cited page recognizes the difference between paraphrasing and plagiarism and creates a works cited page (TEKS ELAR.3.13.F and ELAR.3.13.G; CCSS W.3.8, notes on sources, and W.4.8, paraphrase and list sources, a grade up).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "1:follow-oral-instructions": {
+   "none": "The Common Core names no K-3 standard for following and giving spoken directions.",
+   "why": "Listening to three spoken steps per row, doing them in order and giving a partner directions is TEKS ELAR.1.1.B (English page G1-880, 2026-12-15).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "2:give-oral-instructions": {
+   "none": "The Common Core names no K-3 standard for following and giving spoken directions.",
+   "why": "Saying three or four spoken steps back to a partner, doing them in order and writing First, Next, Last steps for a partner to follow is TEKS ELAR.2.1.B (English page G2-865, 2026-12-15).",
+   "review": "curr-en TX4 2026-12-15"
+  },
+  "3:give-and-follow-directions": {
+   "none": "The Common Core names no K-3 standard for following and giving spoken directions.",
+   "why": "Restating a walk of blocks east, west, north and south, following it on a town map and writing directions for a partner is TEKS ELAR.3.1.B (English page G3-930, 2026-12-15).",
+   "review": "curr-en TX4 2026-12-15"
   }
  }
 }

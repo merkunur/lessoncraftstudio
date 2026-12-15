@@ -3260,6 +3260,16 @@
    ],
    "by": "authored"
   },
+  "K:books-screens-sounds": {
+   "rows": [
+    {
+     "id": "ELAR.K.8.F",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:left-to-right": {
    "rows": [
     {
@@ -3299,6 +3309,16 @@
    "rows": [
     {
      "id": "ELAR.K.2.A.i",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:how-many-words": {
+   "rows": [
+    {
+     "id": "ELAR.K.2.A.iii",
      "rel": "teaches",
      "grade": "K"
     }
@@ -3364,6 +3384,21 @@
     },
     {
      "id": "ELAR.K.2.A.vi",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:syllable-blend-take-away-swap": {
+   "rows": [
+    {
+     "id": "ELAR.K.2.A.v",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "ELAR.K.2.A.ix",
      "rel": "teaches",
      "grade": "K"
     }
@@ -3534,6 +3569,16 @@
    ],
    "by": "authored"
   },
+  "K:characters-in-a-play": {
+   "rows": [
+    {
+     "id": "ELAR.K.8.C",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:retell-beginning-middle-end": {
    "rows": [
     {
@@ -3559,12 +3604,52 @@
    ],
    "by": "authored"
   },
+  "K:predict-and-find-clues": {
+   "rows": [
+    {
+     "id": "ELAR.K.5.C",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "ELAR.K.5.F",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:fix-up-tools": {
+   "rows": [
+    {
+     "id": "ELAR.K.5.I",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:new-word-in-a-story": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:author-illustrator-story": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:why-read-why-write": {
+   "rows": [
+    {
+     "id": "ELAR.K.5.A",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "ELAR.K.9.A",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
    "by": "authored"
   },
   "K:whole-body-listening": {
@@ -3592,6 +3677,26 @@
   },
   "K:keep-a-conversation-going": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:greet-ask-and-tell": {
+   "rows": [
+    {
+     "id": "ELAR.K.1.E",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:follow-steps-in-order": {
+   "rows": [
+    {
+     "id": "ELAR.K.1.B",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
    "by": "authored"
   },
   "K:ask-for-help": {
@@ -3671,6 +3776,36 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:fairy-tale-fable-rhyme": {
+   "rows": [
+    {
+     "id": "ELAR.K.8.A",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:rhyme-and-beat-in-poems": {
+   "rows": [
+    {
+     "id": "ELAR.K.8.B",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:story-reminds-me-of": {
+   "rows": [
+    {
+     "id": "ELAR.K.6.A",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:naming-and-action-words": {
    "rows": [
     {
@@ -3681,6 +3816,16 @@
     {
      "id": "ELAR.K.10.D.iii",
      "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:pronouns-i-me-my": {
+   "rows": [
+    {
+     "id": "ELAR.K.10.D.vi",
+     "rel": "teaches",
      "grade": "K"
     }
    ],
@@ -3925,6 +4070,26 @@
    ],
    "by": "authored"
   },
+  "K:spell-first-words": {
+   "rows": [
+    {
+     "id": "ELAR.K.2.C.iii",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:picture-dictionary": {
+   "rows": [
+    {
+     "id": "ELAR.K.3.A",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:read-picture-book": {
    "rows": [
     {
@@ -4027,6 +4192,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:posters-persuade": {
+   "rows": [
+    {
+     "id": "ELAR.K.8.E",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:pictures-and-text": {
    "rows": [
     {
@@ -4046,6 +4221,16 @@
    "rows": [
     {
      "id": "ELAR.K.8.D.iii",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:numbered-steps-how-to": {
+   "rows": [
+    {
+     "id": "ELAR.K.9.B",
      "rel": "teaches",
      "grade": "K"
     }
@@ -4126,6 +4311,26 @@
    ],
    "by": "authored"
   },
+  "K:class-research-plan": {
+   "rows": [
+    {
+     "id": "ELAR.K.12.A",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "ELAR.K.12.B",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "ELAR.K.12.E",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:small-moment-draw-write": {
    "rows": [
     {
@@ -4190,6 +4395,16 @@
     },
     {
      "id": "ELAR.K.1.A",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:fix-the-spelling": {
+   "rows": [
+    {
+     "id": "ELAR.K.10.D.ix",
      "rel": "teaches",
      "grade": "K"
     }
@@ -4280,6 +4495,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:finger-spaces-neat-printing": {
+   "rows": [
+    {
+     "id": "ELAR.1.2.F",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:phoneme-boxes": {
    "rows": [
     {
@@ -4309,6 +4534,21 @@
     },
     {
      "id": "ELAR.1.2.A.ii",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:add-change-take-away-a-sound": {
+   "rows": [
+    {
+     "id": "ELAR.1.2.A.iv",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "ELAR.1.2.A.vi",
      "rel": "teaches",
      "grade": "1"
     }
@@ -4624,10 +4864,50 @@
    ],
    "by": "authored"
   },
+  "1:purpose-and-prediction": {
+   "rows": [
+    {
+     "id": "ELAR.1.6.A",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "ELAR.1.6.C",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:mind-pictures-and-fix-ups": {
+   "rows": [
+    {
+     "id": "ELAR.1.6.D",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "ELAR.1.6.I",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:story-key-details": {
    "rows": [
     {
      "id": "ELAR.1.7.C",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:clues-and-smart-guesses": {
+   "rows": [
+    {
+     "id": "ELAR.1.6.F",
      "rel": "teaches",
      "grade": "1"
     }
@@ -4649,6 +4929,16 @@
     {
      "id": "ELAR.1.8.B",
      "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:characters-and-setting-in-a-play": {
+   "rows": [
+    {
+     "id": "ELAR.1.9.C",
+     "rel": "teaches",
      "grade": "1"
     }
    ],
@@ -4713,6 +5003,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:tales-fables-folktales-rhymes": {
+   "rows": [
+    {
+     "id": "ELAR.1.9.A",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:compare-two-characters": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4726,6 +5026,31 @@
     },
     {
      "id": "ELAR.1.1.C",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:connections-and-comments": {
+   "rows": [
+    {
+     "id": "ELAR.1.6.E",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "ELAR.1.7.A",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "ELAR.1.7.B",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "ELAR.1.7.E",
      "rel": "teaches",
      "grade": "1"
     }
@@ -4768,6 +5093,16 @@
   },
   "1:ask-the-speaker": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:meet-tell-share-feelings": {
+   "rows": [
+    {
+     "id": "ELAR.1.1.E",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "1:describe-with-a-drawing": {
@@ -4964,6 +5299,16 @@
    ],
    "by": "authored"
   },
+  "1:time-words": {
+   "rows": [
+    {
+     "id": "ELAR.1.11.D.v",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:noun-verb-agreement": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5047,6 +5392,26 @@
    ],
    "by": "authored"
   },
+  "1:my-research-plan": {
+   "rows": [
+    {
+     "id": "ELAR.1.13.A",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "ELAR.1.13.B",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "ELAR.1.13.E",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:revise-and-edit-checklist": {
    "rows": [
     {
@@ -5061,6 +5426,21 @@
     },
     {
      "id": "ELAR.1.11.D.ix",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:fix-spelling-and-publish": {
+   "rows": [
+    {
+     "id": "ELAR.1.11.D.x",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "ELAR.1.11.E",
      "rel": "teaches",
      "grade": "1"
     }
@@ -5218,6 +5598,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:time-order-or-describing": {
+   "rows": [
+    {
+     "id": "ELAR.1.9.D.iii",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "ELAR.1.10.B",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:word-meaning-in-a-text": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5281,6 +5676,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:parts-of-digital-texts": {
+   "rows": [
+    {
+     "id": "ELAR.1.9.F",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:key-idea-from-pictures": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5333,6 +5738,21 @@
     },
     {
      "id": "ELAR.2.2.B.i",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:add-take-away-change-sound": {
+   "rows": [
+    {
+     "id": "ELAR.2.2.A.iii",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "ELAR.2.2.A.iv",
      "rel": "teaches",
      "grade": "2"
     }
@@ -5418,6 +5838,16 @@
    ],
    "by": "authored"
   },
+  "2:join-with-and-or": {
+   "rows": [
+    {
+     "id": "ELAR.2.11.D.viii",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:sentence-types": {
    "rows": [
     {
@@ -5488,6 +5918,16 @@
    ],
    "by": "authored"
   },
+  "2:asking-or-telling": {
+   "rows": [
+    {
+     "id": "ELAR.2.1.E",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:answer-in-a-complete-sentence": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5502,6 +5942,61 @@
     {
      "id": "ELAR.2.8.C",
      "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:before-during-after-reading": {
+   "rows": [
+    {
+     "id": "ELAR.2.6.A",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "ELAR.2.6.B",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "ELAR.2.6.C",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:movie-in-my-mind": {
+   "rows": [
+    {
+     "id": "ELAR.2.6.D",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "ELAR.2.6.I",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:self-text-world-connections": {
+   "rows": [
+    {
+     "id": "ELAR.2.6.E",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "ELAR.2.7.A",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "ELAR.2.7.B",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -5621,6 +6116,21 @@
     {
      "id": "ELAR.2.11.D.ii",
      "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:when-and-where-words": {
+   "rows": [
+    {
+     "id": "ELAR.2.11.D.v",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "ELAR.2.11.D.vi",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -5895,6 +6405,21 @@
    ],
    "by": "authored"
   },
+  "2:silent-letters": {
+   "rows": [
+    {
+     "id": "ELAR.2.2.B.ii",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "ELAR.2.2.C.ii",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:long-vowels-two-syllable-words": {
    "rows": [
     {
@@ -5905,6 +6430,21 @@
     {
      "id": "ELAR.2.2.B.v",
      "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:spell-by-syllables": {
+   "rows": [
+    {
+     "id": "ELAR.2.2.C.iv",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "ELAR.2.2.C.v",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -6169,6 +6709,16 @@
    ],
    "by": "authored"
   },
+  "2:publish-and-share": {
+   "rows": [
+    {
+     "id": "ELAR.2.11.E",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:mystery-animal": {
    "rows": [
     {
@@ -6213,6 +6763,16 @@
    ],
    "by": "authored"
   },
+  "2:text-structure-and-purpose": {
+   "rows": [
+    {
+     "id": "ELAR.2.10.B",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:text-features": {
    "rows": [
     {
@@ -6230,6 +6790,16 @@
   },
   "2:bold-words-in-a-text": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:print-web-infographic": {
+   "rows": [
+    {
+     "id": "ELAR.2.9.F",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:diagram-and-text": {
@@ -6480,6 +7050,21 @@
    ],
    "by": "authored"
   },
+  "2:research-questions-and-sources": {
+   "rows": [
+    {
+     "id": "ELAR.2.13.A",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "ELAR.2.13.F",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:story-beginning-ending": {
    "rows": [
     {
@@ -6490,6 +7075,16 @@
     {
      "id": "ELAR.2.8.D",
      "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:why-the-setting-matters": {
+   "rows": [
+    {
+     "id": "ELAR.2.8.D",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -6694,6 +7289,16 @@
     },
     {
      "id": "ELAR.2.10.F",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:how-poems-look": {
+   "rows": [
+    {
+     "id": "ELAR.2.9.B",
      "rel": "teaches",
      "grade": "2"
     }
@@ -6929,6 +7534,26 @@
    ],
    "by": "authored"
   },
+  "3:syllable-types-split-and-spell": {
+   "rows": [
+    {
+     "id": "ELAR.3.2.B.i",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "ELAR.3.2.B.iv",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "ELAR.3.2.B.v",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:suffixes-able-ment-ness-ful-less": {
    "rows": [
     {
@@ -6987,6 +7612,36 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:proofread-and-publish": {
+   "rows": [
+    {
+     "id": "ELAR.3.11.D.xi",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "ELAR.3.11.E",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:compound-contractions-abbreviations": {
+   "rows": [
+    {
+     "id": "ELAR.3.2.A.iii",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "ELAR.3.2.B.iii",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:words-that-sound-alike": {
    "rows": [
     {
@@ -7027,6 +7682,16 @@
     {
      "id": "ELAR.3.11.C",
      "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:abc-order-third-letter": {
+   "rows": [
+    {
+     "id": "ELAR.3.2.C",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -7169,6 +7834,46 @@
    ],
    "by": "authored"
   },
+  "3:purpose-predict-check": {
+   "rows": [
+    {
+     "id": "ELAR.3.6.A",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "ELAR.3.6.C",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:mental-images-sketch": {
+   "rows": [
+    {
+     "id": "ELAR.3.6.D",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:connections-self-text-world": {
+   "rows": [
+    {
+     "id": "ELAR.3.6.E",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "ELAR.3.7.A",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:central-message": {
    "rows": [
     {
@@ -7178,6 +7883,16 @@
     },
     {
      "id": "ELAR.3.7.D",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:kinds-of-traditional-tales": {
+   "rows": [
+    {
+     "id": "ELAR.3.9.A",
      "rel": "teaches",
      "grade": "3"
     }
@@ -7238,6 +7953,26 @@
     },
     {
      "id": "ELAR.3.6.F",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:major-minor-characters": {
+   "rows": [
+    {
+     "id": "ELAR.3.8.B",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:setting-shapes-plot": {
+   "rows": [
+    {
+     "id": "ELAR.3.8.D",
      "rel": "teaches",
      "grade": "3"
     }
@@ -7633,6 +8368,16 @@
    ],
    "by": "authored"
   },
+  "3:comic-web-page-audiobook": {
+   "rows": [
+    {
+     "id": "ELAR.3.9.F",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:domain-words-in-a-text": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7686,6 +8431,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:text-structure-and-purpose": {
+   "rows": [
+    {
+     "id": "ELAR.3.10.B",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:text-purposes": {
    "rows": [
     {
@@ -7730,6 +8485,21 @@
     },
     {
      "id": "SS.3.14.E",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:audience-purpose-message": {
+   "rows": [
+    {
+     "id": "ELAR.3.9.E.iii",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "ELAR.3.10.A",
      "rel": "teaches",
      "grade": "3"
     }
@@ -8066,6 +8836,21 @@
    ],
    "by": "authored"
   },
+  "3:paraphrase-and-works-cited": {
+   "rows": [
+    {
+     "id": "ELAR.3.13.F",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "ELAR.3.13.G",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:class-survey": {
    "rows": [
     {
@@ -8144,6 +8929,16 @@
    ],
    "by": "authored"
   },
+  "3:prepositional-phrases": {
+   "rows": [
+    {
+     "id": "ELAR.3.11.D.vi",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:possessive-nouns": {
    "rows": [
     {
@@ -8154,6 +8949,16 @@
     {
      "id": "ELAR.3.11.D.iii",
      "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:homophones": {
+   "rows": [
+    {
+     "id": "ELAR.3.2.B.ii",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -8179,6 +8984,16 @@
     {
      "id": "ELAR.3.11.D.ix",
      "rel": "extends",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:capitals-titles-holidays-places": {
+   "rows": [
+    {
+     "id": "ELAR.3.11.D.ix",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -8668,6 +9483,21 @@
      "id": "ELAR.2.10.D",
      "rel": "teaches",
      "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:voice-and-hyperbole": {
+   "rows": [
+    {
+     "id": "ELAR.3.10.F",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "ELAR.3.10.G",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"

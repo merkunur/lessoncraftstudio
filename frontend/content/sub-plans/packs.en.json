@@ -11696,16 +11696,17 @@
     {
      "key": "phonics",
      "minutes": 20,
-     "point": "1:long-or-short-vowel",
-     "type": "G1-495",
-     "title": "Long or Short Vowel?",
-     "instruction": "Say each word. Is the colored vowel sound long or short? Circle the line if it is long. Circle the curve if it is short.",
-     "core": "phonological-awareness-g1495",
-     "easy": "phonological-awareness-easy-g1495-6",
+     "point": "1:blends-start",
+     "type": "G1-493",
+     "title": "Blends",
+     "instruction": "Say the name of each picture. Write the two letters the word starts with.",
+     "core": "digraphs-g1493-3",
+     "hard": "digraphs-hard-g1493-13",
+     "easy": "digraphs-easy-g1493-8",
      "script": {
-      "say": "\"Say each word. Listen to the colored vowel. Does it say its name, like the a in rake? That is a long vowel: circle the line. Does it make its short sound, like the a in bag? Circle the curve.\"",
-      "first": "Write rake and bag on the board and say both: \"rake, a says its name: long. bag, a says /a/: short.\" Read the words on the page aloud together. Do the first one together and circle the line or the curve.",
-      "stuck": "Say the word slowly and hold the vowel. Then say the letter's name: if the word says the name, it is long. For your own reference: long: rake, nose, stove, slide; short: chick, bag, fish, nest."
+      "say": "\"Each word starts with two letters that you can hear together, like s and l in sled. Say the name of each picture. Write the two letters it starts with.\"",
+      "first": "Say \"sled\" slowly: \"s-l-ed. Two sounds at the start: s and l.\" Name the pictures together: spider, dragon, flute, stove, crib, glove, plunger, snorkel. Do the first one together: \"spider, s-p.\" Write sp. For your own reference: sp, dr, fl, st, cr, gl, pl, sn.",
+      "stuck": "Say the word slowly and stretch the start: \"ssslll-ed.\" Ask the child to say the first sound, then the second sound, and write both letters."
      }
     },
     {
@@ -12065,12 +12066,12 @@
      "type": "G1-493",
      "title": "Blends",
      "instruction": "Say the name of each picture. Write the two letters the word starts with.",
-     "core": "digraphs-g1493-3",
-     "hard": "digraphs-hard-g1493-13",
-     "easy": "digraphs-easy-g1493-8",
+     "core": "digraphs-g1493-4",
+     "hard": "digraphs-hard-g1493-14",
+     "easy": "digraphs-easy-g1493-9",
      "script": {
       "say": "\"Each word starts with two letters that you can hear together, like s and l in sled. Say the name of each picture. Write the two letters it starts with.\"",
-      "first": "Say \"sled\" slowly: \"s-l-ed. Two sounds at the start: s and l.\" Name the pictures together: spider, dragon, flute, stove, crib, glove, plunger, snorkel. Do the first one together: \"spider, s-p.\" Write sp. For your own reference: sp, dr, fl, st, cr, gl, pl, sn.",
+      "first": "Say \"sled\" slowly: \"s-l-ed. Two sounds at the start: s and l.\" Name all the pictures together, so that everyone uses the same words (they are below). Do the first one together and write its two letters on the board.",
       "stuck": "Say the word slowly and stretch the start: \"ssslll-ed.\" Ask the child to say the first sound, then the second sound, and write both letters."
      }
     },
@@ -12248,12 +12249,12 @@
      "type": "G1-495",
      "title": "Long or Short Vowel?",
      "instruction": "Say each word. Is the colored vowel sound long or short? Circle the line if it is long. Circle the curve if it is short.",
-     "core": "phonological-awareness-g1495-2",
-     "easy": "phonological-awareness-easy-g1495-7",
+     "core": "phonological-awareness-g1495",
+     "easy": "phonological-awareness-easy-g1495-6",
      "script": {
       "say": "\"Say each word. Listen to the colored vowel. Does it say its name, like the a in rake? That is a long vowel: circle the line. Does it make its short sound, like the a in bag? Circle the curve.\"",
       "first": "Write rake and bag on the board and say both: \"rake, a says its name: long. bag, a says /a/: short.\" Read the words on the page aloud together. Do the first one together and circle the line or the curve.",
-      "stuck": "Say the word slowly and hold the vowel. Then say the letter's name: if the word says the name, it is long. For your own reference: long: tape, stove, globe, beet; short: shrimp, nest, leg, sled."
+      "stuck": "Say the word slowly and hold the vowel. Then say the letter's name: if the word says the name, it is long. For your own reference: long: rake, nose, stove, slide; short: chick, bag, fish, nest."
      }
     },
     {
@@ -13349,17 +13350,16 @@
     {
      "key": "phonics",
      "minutes": 20,
-     "point": "1:synonyms",
-     "type": "G1-395",
-     "title": "Synonyms with Pictures: Two Words, One Picture",
-     "instruction": "Look at each picture and circle the two words under it that mean the same and tell about the picture.",
-     "core": "synonyms-g1395",
-     "hard": "synonyms-hard-g1395-10",
-     "easy": "synonyms-easy-g1395-5",
+     "point": "1:long-or-short-vowel",
+     "type": "G1-495",
+     "title": "Long or Short Vowel?",
+     "instruction": "Say each word. Is the colored vowel sound long or short? Circle the line if it is long. Circle the curve if it is short.",
+     "core": "phonological-awareness-g1495-2",
+     "easy": "phonological-awareness-easy-g1495-7",
      "script": {
-      "say": "\"Synonyms are words that mean the same thing, like big and large. Under each picture there are words. Circle the two words that mean the same and tell about the picture.\"",
-      "first": "Write big and large on the board: \"They mean the same.\" Look at the first picture together and read its words aloud. Ask, \"Which two mean the same and fit the picture?\" Circle them.",
-      "stuck": "Read the words with the child and ask, \"Which word could you put in place of this one?\""
+      "say": "\"Say each word. Listen to the colored vowel. Does it say its name, like the a in rake? That is a long vowel: circle the line. Does it make its short sound, like the a in bag? Circle the curve.\"",
+      "first": "Write rake and bag on the board and say both: \"rake, a says its name: long. bag, a says /a/: short.\" Read the words on the page aloud together. Do the first one together and circle the line or the curve.",
+      "stuck": "Say the word slowly and hold the vowel. Then say the letter's name: if the word says the name, it is long. For your own reference: long: tape, stove, globe, beet; short: shrimp, nest, leg, sled."
      }
     },
     {
@@ -14459,9 +14459,9 @@
      "type": "G1-395",
      "title": "Synonyms with Pictures: Two Words, One Picture",
      "instruction": "Look at each picture and circle the two words under it that mean the same and tell about the picture.",
-     "core": "synonyms-g1395-2",
-     "hard": "synonyms-hard-g1395-11",
-     "easy": "synonyms-easy-g1395-6",
+     "core": "synonyms-g1395",
+     "hard": "synonyms-hard-g1395-10",
+     "easy": "synonyms-easy-g1395-5",
      "script": {
       "say": "\"Synonyms are words that mean the same thing, like big and large. Under each picture there are words. Circle the two words that mean the same and tell about the picture.\"",
       "first": "Write big and large on the board: \"They mean the same.\" Look at the first picture together and read its words aloud. Ask, \"Which two mean the same and fit the picture?\" Circle them.",
@@ -16203,17 +16203,17 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "2:bossy-r-ar-or",
-     "type": "G2-533",
-     "title": "Bossy r: ar and or",
-     "instruction": "Bossy r changes the vowel sound: ar says the sound in park, and or says the sound in storm.",
-     "core": "spelling-rules-g2533",
-     "hard": "spelling-rules-hard-g2533-11",
-     "easy": "spelling-rules-easy-g2533-6",
+     "point": "2:vowel-teams-long-a-e-o",
+     "type": "G2-531",
+     "title": "Vowel Teams for Long a, e, and o",
+     "instruction": "ai and ay spell long a. ee and ea spell long e. oa and ow spell long o.",
+     "core": "spelling-rules-g2531-2",
+     "hard": "spelling-rules-hard-g2531-12",
+     "easy": "spelling-rules-easy-g2531-7",
      "script": {
-      "say": "\"When r comes after a vowel, it bosses the vowel and changes its sound. A-r says ar, like in park. O-r says or, like in storm. Read each word and write it under ar or or.\"",
-      "first": "Write park and storm on the board and read them with the class. Read the first word on the page aloud together, listen for ar or or, and write it under its heading. Then read the second part of the page aloud together.",
-      "stuck": "Have the child look at the letter before the r: a-r is ar, o-r is or. Read the word together slowly."
+      "say": "\"Two vowels together can make one long sound. Ai and ay spell long a, ee and ea spell long e, oa and ow spell long o. Read each word and write it under its vowel sound.\"",
+      "first": "Write rain, play, feet, eat, boat, and snow on the board and read them. Read the first word on the page together, find its vowel team, and write it under its sound.",
+      "stuck": "Have the child find the two vowels together and say the long sound they make."
      }
     },
     {
@@ -16611,9 +16611,9 @@
      "type": "G2-533",
      "title": "Bossy r: ar and or",
      "instruction": "Bossy r changes the vowel sound: ar says the sound in park, and or says the sound in storm.",
-     "core": "spelling-rules-g2533-2",
-     "hard": "spelling-rules-hard-g2533-12",
-     "easy": "spelling-rules-easy-g2533-7",
+     "core": "spelling-rules-g2533",
+     "hard": "spelling-rules-hard-g2533-11",
+     "easy": "spelling-rules-easy-g2533-6",
      "script": {
       "say": "\"When r comes after a vowel, it bosses the vowel and changes its sound. A-r says ar, like in park. O-r says or, like in storm. Read each word and write it under ar or or.\"",
       "first": "Write park and storm on the board and read them with the class. Read the first word on the page aloud together, listen for ar or or, and write it under its heading. Then read the second part of the page aloud together.",
@@ -19647,9 +19647,9 @@
      "type": "G2-531",
      "title": "Vowel Teams for Long a, e, and o",
      "instruction": "ai and ay spell long a. ee and ea spell long e. oa and ow spell long o.",
-     "core": "spelling-rules-g2531-2",
-     "hard": "spelling-rules-hard-g2531-12",
-     "easy": "spelling-rules-easy-g2531-7",
+     "core": "spelling-rules-g2531-3",
+     "hard": "spelling-rules-hard-g2531-13",
+     "easy": "spelling-rules-easy-g2531-8",
      "script": {
       "say": "\"Two vowels together can make one long sound. Ai and ay spell long a, ee and ea spell long e, oa and ow spell long o. Read each word and write it under its vowel sound.\"",
       "first": "Write rain, play, feet, eat, boat, and snow on the board and read them. Read the first word on the page together, find its vowel team, and write it under its sound.",
@@ -22866,16 +22866,16 @@
     {
      "key": "reading",
      "minutes": 20,
-     "point": "3:central-message",
-     "type": "G3-504",
-     "title": "The Central Message",
-     "instruction": "Read the story. Write its central message and three things in the story that show it.",
-     "core": "reading-comprehension-g3504",
-     "hard": "reading-comprehension-hard-g3504-11",
-     "easy": "reading-comprehension-easy-g3504-6",
+     "point": "3:story-evidence",
+     "type": "G3-502",
+     "title": "Show Where the Story Says It",
+     "instruction": "Read the story. Write each answer. In the box, write the number of the paragraph that proves your answer.",
+     "core": "reading-comprehension-g3502",
+     "hard": "reading-comprehension-hard-g3502-11",
+     "easy": "reading-comprehension-easy-g3502-6",
      "script": {
-      "say": "\"Read the story carefully, all the way to the end. Then write its central message, the lesson it teaches, and three things in the story that show it.\"",
-      "first": "Read the title and the first paragraph aloud while the children follow; they read the rest on their own. Read the first question aloud and ask, \"Which paragraph tells us?\" Find it together and write the first answer together. After reading, ask, \"What does this story teach us?\"",
+      "say": "\"Read the story carefully, all the way to the end. Then write each answer. In the box, write the number of the paragraph that proves your answer.\"",
+      "first": "Read the title and the first paragraph aloud while the children follow; they read the rest on their own. Read the first question aloud and ask, \"Which paragraph tells us?\" Find it together and write the first answer together. Show the children the small numbers at the start of the paragraphs.",
       "stuck": "Read the question with the child and look for its key words in the story. Have the child put a finger on the paragraph that answers it and read it aloud before writing. A short answer in the child's own words is fine."
      }
     },
@@ -23273,9 +23273,9 @@
      "type": "G3-502",
      "title": "Show Where the Story Says It",
      "instruction": "Read the story. Write each answer. In the box, write the number of the paragraph that proves your answer.",
-     "core": "reading-comprehension-g3502",
-     "hard": "reading-comprehension-hard-g3502-11",
-     "easy": "reading-comprehension-easy-g3502-6",
+     "core": "reading-comprehension-g3502-2",
+     "hard": "reading-comprehension-hard-g3502-12",
+     "easy": "reading-comprehension-easy-g3502-7",
      "script": {
       "say": "\"Read the story carefully, all the way to the end. Then write each answer. In the box, write the number of the paragraph that proves your answer.\"",
       "first": "Read the title and the first paragraph aloud while the children follow; they read the rest on their own. Read the first question aloud and ask, \"Which paragraph tells us?\" Find it together and write the first answer together. Show the children the small numbers at the start of the paragraphs.",
@@ -23675,17 +23675,17 @@
     {
      "key": "reading",
      "minutes": 20,
-     "point": "3:main-idea-key-details",
-     "type": "G3-496",
-     "title": "Main Idea and Key Details",
-     "instruction": "Read the text. Write the main idea of the whole text and three key details that support it.",
-     "core": "reading-comprehension-g3496",
-     "hard": "reading-comprehension-hard-g3496-11",
-     "easy": "reading-comprehension-easy-g3496-6",
+     "point": "3:central-message",
+     "type": "G3-504",
+     "title": "The Central Message",
+     "instruction": "Read the story. Write its central message and three things in the story that show it.",
+     "core": "reading-comprehension-g3504",
+     "hard": "reading-comprehension-hard-g3504-11",
+     "easy": "reading-comprehension-easy-g3504-6",
      "script": {
-      "say": "\"Read the text carefully, all the way to the end. Then write the main idea of the whole text and three key details that support it.\"",
-      "first": "Read the title and the first paragraph aloud while the children follow; they read the rest on their own. Read the first question aloud and ask, \"Which paragraph tells us?\" Find it together and write the first answer together. Ask, \"What is the whole text mostly about?\" before the children write.",
-      "stuck": "Read the question with the child and look for its key words in the text. Have the child put a finger on the paragraph that answers it and read it aloud before writing. A short answer in the child's own words is fine."
+      "say": "\"Read the story carefully, all the way to the end. Then write its central message, the lesson it teaches, and three things in the story that show it.\"",
+      "first": "Read the title and the first paragraph aloud while the children follow; they read the rest on their own. Read the first question aloud and ask, \"Which paragraph tells us?\" Find it together and write the first answer together. After reading, ask, \"What does this story teach us?\"",
+      "stuck": "Read the question with the child and look for its key words in the story. Have the child put a finger on the paragraph that answers it and read it aloud before writing. A short answer in the child's own words is fine."
      }
     },
     {
@@ -23879,16 +23879,16 @@
     {
      "key": "reading",
      "minutes": 20,
-     "point": "3:events-cause-effect",
-     "type": "G3-501",
-     "title": "Cause and Effect",
-     "instruction": "Read the text. A cause makes something happen. An effect is what happens. Write the missing cause or effect.",
-     "core": "reading-comprehension-g3501",
-     "hard": "reading-comprehension-hard-g3501-11",
-     "easy": "reading-comprehension-easy-g3501-6",
+     "point": "3:main-idea-key-details",
+     "type": "G3-496",
+     "title": "Main Idea and Key Details",
+     "instruction": "Read the text. Write the main idea of the whole text and three key details that support it.",
+     "core": "reading-comprehension-g3496",
+     "hard": "reading-comprehension-hard-g3496-11",
+     "easy": "reading-comprehension-easy-g3496-6",
      "script": {
-      "say": "\"Read the text carefully, all the way to the end. Then write the missing cause or effect. A cause makes something happen; an effect is what happens.\"",
-      "first": "Read the title and the first paragraph aloud while the children follow; they read the rest on their own. Read the first question aloud and ask, \"Which paragraph tells us?\" Find it together and write the first answer together. Write \"Because it rained, the game was canceled\" on the board: the rain is the cause, the canceled game the effect.",
+      "say": "\"Read the text carefully, all the way to the end. Then write the main idea of the whole text and three key details that support it.\"",
+      "first": "Read the title and the first paragraph aloud while the children follow; they read the rest on their own. Read the first question aloud and ask, \"Which paragraph tells us?\" Find it together and write the first answer together. Ask, \"What is the whole text mostly about?\" before the children write.",
       "stuck": "Read the question with the child and look for its key words in the text. Have the child put a finger on the paragraph that answers it and read it aloud before writing. A short answer in the child's own words is fine."
      }
     },
@@ -24319,17 +24319,17 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:opinion-and-reasons",
-     "type": "G3-549",
-     "title": "Plan Your Opinion Piece",
-     "instruction": "Plan before you write: an opinion and reasons that tell why.",
-     "core": "sentence-building-g3549",
-     "hard": "sentence-building-hard-g3549-11",
-     "easy": "sentence-building-easy-g3549-6",
+     "point": "2:draft-an-opinion",
+     "type": "G2-559",
+     "title": "Write Your Opinion Piece",
+     "instruction": "Tell your opinion, give your reasons, and end with a closing sentence.",
+     "core": "sentence-building-g2559-2",
+     "hard": "sentence-building-hard-g2559-12",
+     "easy": "sentence-building-easy-g2559-7",
      "script": {
-      "say": "\"Plan your opinion piece before you write: choose a question, write your opinion, and give reasons that tell why.\"",
-      "first": "Read the questions aloud and let a few children say their opinion and one reason. Each child circles a question and fills in the plan.",
-      "stuck": "Have the child tell you the idea aloud first; then say, \"Write that.\" Help with the first words of a sentence, and let the child spell words as well as they can. A short, finished piece is better than a long, unfinished one."
+      "say": "\"Today you write an opinion piece: what you think and why. Circle one question. Write your opinion, give your reasons, and end with a closing sentence.\"",
+      "first": "Read both questions aloud and let a few children say their opinion and one reason. Write the parts on the board: I think … because … Also … That is why … Each child circles one question and writes.",
+      "stuck": "Have the child tell you the idea aloud first; then say, \"Write that.\" Help with the first words of a sentence, and let the child spell words the way they sound. A short, finished piece is better than a long, unfinished one."
      }
     },
     {
@@ -24520,17 +24520,17 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:linking-words",
-     "type": "G3-551",
-     "title": "Draft Your Opinion Piece",
-     "instruction": "Write your opinion and reasons. Join them with linking words.",
-     "core": "sentence-building-g3551",
-     "hard": "sentence-building-hard-g3551-11",
-     "easy": "sentence-building-easy-g3551-6",
+     "point": "2:true-story-plan-draft",
+     "type": "G2-572",
+     "title": "Plan Your True Story",
+     "instruction": "A plan tells who, where, when, and what happened.",
+     "core": "sentence-building-g2572-2",
+     "hard": "sentence-building-hard-g2572-12",
+     "easy": "sentence-building-easy-g2572-7",
      "script": {
-      "say": "\"Write your opinion piece. Choose one question, state your opinion, give reasons, and join them with linking words. End with a closing sentence.\"",
-      "first": "Read the questions aloud and let a few children say an opinion and a reason. Write a frame on the board: In my opinion … because … Also, … For example, … That is why … Each child circles one question and writes.",
-      "stuck": "Have the child tell you the idea aloud first; then say, \"Write that.\" Help with the first words of a sentence, and let the child spell words as well as they can. A short, finished piece is better than a long, unfinished one."
+      "say": "\"A true story tells what really happened, in order. Read the parts of a true story at the top, then do each part of the page.\"",
+      "first": "Read the box at the top aloud: beginning, middle with time words, and an ending. Do the first task together. For a plan, let a few children say their idea first.",
+      "stuck": "Have the child tell you the idea aloud first; then say, \"Write that.\" Help with the first words of a sentence, and let the child spell words the way they sound. A short, finished piece is better than a long, unfinished one."
      }
     },
     {
@@ -24708,17 +24708,17 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "3:parts-of-speech",
-     "type": "G3-531",
-     "title": "Sort the Parts of Speech",
-     "instruction": "A word’s job makes it a noun, pronoun, verb, adjective, or adverb.",
-     "core": "word-classes-g3531",
-     "hard": "word-classes-hard-g3531-11",
-     "easy": "word-classes-easy-g3531-6",
+     "point": "3:suffixes-able-ment-ness-ful-less",
+     "type": "G3-516",
+     "title": "Base Words and Suffixes",
+     "instruction": "A suffix at the end changes the word: kind + ness = kindness.",
+     "core": "word-parts-g3516-3",
+     "hard": "word-parts-hard-g3516-13",
+     "easy": "word-parts-easy-g3516-8",
      "script": {
-      "say": "\"Every word has a job. A noun names something, a pronoun takes its place, a verb shows an action or being, an adjective tells about a noun, and an adverb tells how, when, or how often. Write each word in the column of its job and cross it out. Then write two more words of your own for each job.\"",
-      "first": "Read the box with the letters for each job aloud. Read the first sentence on the page aloud and label its first word together: \"What job does this word do here?\"",
-      "stuck": "Ask the questions one by one: \"Is it a thing? Does it replace a name? Is it something you do? Does it describe a thing? Does it tell how?\" For your own reference, on this page the nouns are planet and aunt; the pronouns you, I, he, and they; the verbs hid and drank; the adjectives hungry, huge, and shiny; the adverbs neatly, now, sadly, and soon."
+      "say": "\"A suffix at the end changes a word: kind and -ness make kindness. Read each word, circle the base word, and underline the suffix. Then do the rest of the page.\"",
+      "first": "Write kindness on the board: circle kind, underline -ness. Ask what it means: being kind. Do the first word on the page together.",
+      "stuck": "Cover the suffix with a finger and read the base word. Then read the whole word and ask what it means."
      }
     },
     {
@@ -24728,9 +24728,9 @@
      "type": "G3-549",
      "title": "Plan Your Opinion Piece",
      "instruction": "Plan before you write: an opinion and reasons that tell why.",
-     "core": "sentence-building-g3549-2",
-     "hard": "sentence-building-hard-g3549-12",
-     "easy": "sentence-building-easy-g3549-7",
+     "core": "sentence-building-g3549",
+     "hard": "sentence-building-hard-g3549-11",
+     "easy": "sentence-building-easy-g3549-6",
      "script": {
       "say": "\"Plan your opinion piece before you write: choose a question, write your opinion, and give reasons that tell why.\"",
       "first": "Read the questions aloud and let a few children say their opinion and one reason. Each child circles a question and fills in the plan.",
@@ -24912,17 +24912,17 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "3:past-tense-verbs",
-     "type": "G3-535",
-     "title": "Rewrite the Story in the Past Tense",
-     "instruction": "To tell a story about the past, change every verb to the past tense.",
-     "core": "verb-forms-g3535",
-     "hard": "verb-forms-hard-g3535-11",
-     "easy": "verb-forms-easy-g3535-6",
+     "point": "3:closed-open-syllables",
+     "type": "G3-512",
+     "title": "Closed and Open Syllables",
+     "instruction": "An open syllable ends with a vowel, and the vowel says its name: ro | bot.",
+     "core": "syllable-split-g3512-3",
+     "hard": "syllable-split-hard-g3512-13",
+     "easy": "syllable-split-easy-g3512-8",
      "script": {
-      "say": "\"This little story is told in the present. Rewrite it in the past tense: change every numbered verb to its yesterday form.\"",
-      "first": "Read the story aloud. Do the first numbered verb together: \"make… yesterday we made.\" Write it on the line. Remind the children that some verbs just add -ed and some change.",
-      "stuck": "Have the child read the sentence with \"yesterday\" at the start and say the verb that sounds right."
+      "say": "\"A closed syllable ends with a consonant, and its vowel is short: rab in rabbit. An open syllable ends with a vowel, and the vowel says its name: ro in robot. Read each word, draw a line between its syllables, and write C or O for each one.\"",
+      "first": "Read the box at the top aloud. Write robot and rabbit on the board, split them together (ro|bot, rab|bit), and mark each part C or O. Read the first word on the page together and do it.",
+      "stuck": "Have the child look at the letters between the two vowels. Two consonants: split between them. One consonant: split after the first vowel and say it long; if that is not a word, split after the consonant and say it short. A part that ends with a vowel is open, a part that ends with a consonant is closed. For your own reference, on this page the splits are lo|go, pho|to, si|ren, o|val, to|tal, i|tem, si|lo, pup|pet, pic|nic, ha|lo, to|ken, ro|dent, e|mu, pen|cil, u|nit, and pro|gram; a part that ends with a vowel gets O, a part that ends with a consonant gets C. The sentences take even, broken, solo, human, raven, and minus."
      }
     },
     {
@@ -25133,9 +25133,9 @@
      "type": "G3-549",
      "title": "Plan Your Opinion Piece",
      "instruction": "Plan before you write: an opinion and reasons that tell why.",
-     "core": "sentence-building-g3549-3",
-     "hard": "sentence-building-hard-g3549-13",
-     "easy": "sentence-building-easy-g3549-8",
+     "core": "sentence-building-g3549-2",
+     "hard": "sentence-building-hard-g3549-12",
+     "easy": "sentence-building-easy-g3549-7",
      "script": {
       "say": "\"Plan your opinion piece before you write: choose a question, write your opinion, and give reasons that tell why.\"",
       "first": "Read the questions aloud and let a few children say their opinion and one reason. Each child circles a question and fills in the plan.",
@@ -25337,9 +25337,9 @@
      "type": "G3-551",
      "title": "Draft Your Opinion Piece",
      "instruction": "Write your opinion and reasons. Join them with linking words.",
-     "core": "sentence-building-g3551-2",
-     "hard": "sentence-building-hard-g3551-12",
-     "easy": "sentence-building-easy-g3551-7",
+     "core": "sentence-building-g3551",
+     "hard": "sentence-building-hard-g3551-11",
+     "easy": "sentence-building-easy-g3551-6",
      "script": {
       "say": "\"Write your opinion piece. Choose one question, state your opinion, give reasons, and join them with linking words. End with a closing sentence.\"",
       "first": "Read the questions aloud and let a few children say an opinion and a reason. Write a frame on the board: In my opinion … because … Also, … For example, … That is why … Each child circles one question and writes.",
@@ -25541,9 +25541,9 @@
      "type": "G3-549",
      "title": "Plan Your Opinion Piece",
      "instruction": "Plan before you write: an opinion and reasons that tell why.",
-     "core": "sentence-building-g3549-4",
-     "hard": "sentence-building-hard-g3549-14",
-     "easy": "sentence-building-easy-g3549-9",
+     "core": "sentence-building-g3549-3",
+     "hard": "sentence-building-hard-g3549-13",
+     "easy": "sentence-building-easy-g3549-8",
      "script": {
       "say": "\"Plan your opinion piece before you write: choose a question, write your opinion, and give reasons that tell why.\"",
       "first": "Read the questions aloud and let a few children say their opinion and one reason. Each child circles a question and fills in the plan.",
@@ -25942,17 +25942,17 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:joining-words",
-     "type": "G3-521",
-     "title": "Choose the Joining Word",
-     "instruction": "Pick the joining word that makes sense with both ideas.",
-     "core": "sentence-building-g3521",
-     "hard": "sentence-building-hard-g3521-11",
-     "easy": "sentence-building-easy-g3521-6",
+     "point": "3:opinion-and-reasons",
+     "type": "G3-549",
+     "title": "Plan Your Opinion Piece",
+     "instruction": "Plan before you write: an opinion and reasons that tell why.",
+     "core": "sentence-building-g3549-4",
+     "hard": "sentence-building-hard-g3549-14",
+     "easy": "sentence-building-easy-g3549-9",
      "script": {
-      "say": "\"A joining word shows how two ideas go together. And adds another idea, because tells why, but shows a difference, and so tells the result. Join the sentences with a word from the box.\"",
-      "first": "Read the box aloud. Read the first two sentences aloud and try each joining word between them. Ask which one makes sense and write the joined sentence together.",
-      "stuck": "Read the two sentences with each joining word and ask, \"Which one tells how they go together?\""
+      "say": "\"Plan your opinion piece before you write: choose a question, write your opinion, and give reasons that tell why.\"",
+      "first": "Read the questions aloud and let a few children say their opinion and one reason. Each child circles a question and fills in the plan.",
+      "stuck": "Have the child tell you the idea aloud first; then say, \"Write that.\" Help with the first words of a sentence, and let the child spell words as well as they can. A short, finished piece is better than a long, unfinished one."
      }
     },
     {
@@ -26116,9 +26116,9 @@
      "type": "G3-502",
      "title": "Show Where the Story Says It",
      "instruction": "Read the story. Write each answer. In the box, write the number of the paragraph that proves your answer.",
-     "core": "reading-comprehension-g3502-2",
-     "hard": "reading-comprehension-hard-g3502-12",
-     "easy": "reading-comprehension-easy-g3502-7",
+     "core": "reading-comprehension-g3502-3",
+     "hard": "reading-comprehension-hard-g3502-13",
+     "easy": "reading-comprehension-easy-g3502-8",
      "script": {
       "say": "\"Read the story carefully, all the way to the end. Then write each answer. In the box, write the number of the paragraph that proves your answer.\"",
       "first": "Read the title and the first paragraph aloud while the children follow; they read the rest on their own. Read the first question aloud and ask, \"Which paragraph tells us?\" Find it together and write the first answer together. Show the children the small numbers at the start of the paragraphs.",
@@ -26540,29 +26540,29 @@
      "type": "G3-512",
      "title": "Closed and Open Syllables",
      "instruction": "An open syllable ends with a vowel, and the vowel says its name: ro | bot.",
-     "core": "syllable-split-g3512-3",
-     "hard": "syllable-split-hard-g3512-13",
-     "easy": "syllable-split-easy-g3512-8",
+     "core": "syllable-split-g3512-4",
+     "hard": "syllable-split-hard-g3512-14",
+     "easy": "syllable-split-easy-g3512-9",
      "script": {
       "say": "\"A closed syllable ends with a consonant, and its vowel is short: rab in rabbit. An open syllable ends with a vowel, and the vowel says its name: ro in robot. Read each word, draw a line between its syllables, and write C or O for each one.\"",
       "first": "Read the box at the top aloud. Write robot and rabbit on the board, split them together (ro|bot, rab|bit), and mark each part C or O. Read the first word on the page together and do it.",
-      "stuck": "Have the child look at the letters between the two vowels. Two consonants: split between them. One consonant: split after the first vowel and say it long; if that is not a word, split after the consonant and say it short. A part that ends with a vowel is open, a part that ends with a consonant is closed. For your own reference, on this page the splits are lo|go, pho|to, si|ren, o|val, to|tal, i|tem, si|lo, pup|pet, pic|nic, ha|lo, to|ken, ro|dent, e|mu, pen|cil, u|nit, and pro|gram; a part that ends with a vowel gets O, a part that ends with a consonant gets C. The sentences take even, broken, solo, human, raven, and minus."
+      "stuck": "Have the child look at the letters between the two vowels. Two consonants: split between them. One consonant: split after the first vowel and say it long; if that is not a word, split after the consonant and say it short. A part that ends with a vowel is open, a part that ends with a consonant is closed."
      }
     },
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:plan-a-story",
-     "type": "G3-565",
-     "title": "Plan Your Story",
-     "instruction": "Plan the beginning, the middle, and the end of your story.",
-     "core": "story-sequencing-g3565",
-     "hard": "story-sequencing-hard-g3565-11",
-     "easy": "story-sequencing-easy-g3565-6",
+     "point": "2:describe-a-picture",
+     "type": "G2-299",
+     "title": "Write About the Picture: What You See",
+     "instruction": "Look at the picture and write about what you see. The sentence starters help you begin, and the word bank names everything.",
+     "core": "picture-writing-food-bw-g2299-2",
+     "hard": "picture-writing-hard-sea-life-bw-2-g2299-2",
+     "easy": "picture-writing-easy-apparel-bw-g2299-2",
      "script": {
-      "say": "\"Plan your story: choose a story idea, then plan the beginning, the middle, and the end.\"",
-      "first": "Read the story ideas aloud and let a few children say what could happen. Each child circles an idea and fills in the plan: who and where at the beginning, the problem in the middle, how it is solved at the end.",
-      "stuck": "Have the child tell you the idea aloud first; then say, \"Write that.\" Help with the first words of a sentence, and let the child spell words as well as they can. A short, finished piece is better than a long, unfinished one."
+      "say": "\"Look at the picture. You are going to write three sentences about it. The beginning of each sentence is already on the line. The word bank names everything in the picture.\"",
+      "first": "Look at the picture together and read the word bank and the sentence starters aloud. Say one sentence together using the first starter, and write it on the board. Tell the children to finish each sentence with their own words and to end it with a period.",
+      "stuck": "Ask the child, \"What do you see? What is happening?\" Have the child say the sentence aloud before writing it. A child who finishes early writes one more sentence on the last lines."
      }
     },
     {
@@ -26756,17 +26756,17 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:time-words-in-stories",
-     "type": "G3-569",
-     "title": "Write with Time Words",
-     "instruction": "Time words help a reader follow the events in order.",
-     "core": "story-sequencing-g3569",
-     "hard": "story-sequencing-hard-g3569-11",
-     "easy": "story-sequencing-easy-g3569-6",
+     "point": "3:joining-words",
+     "type": "G3-521",
+     "title": "Choose the Joining Word",
+     "instruction": "Pick the joining word that makes sense with both ideas.",
+     "core": "sentence-building-g3521",
+     "hard": "sentence-building-hard-g3521-11",
+     "easy": "sentence-building-easy-g3521-6",
      "script": {
-      "say": "\"Write a short story with time words, so a reader can follow the events in order. Read the example first.\"",
-      "first": "Read the example story aloud and point to its time words. Let a few children say a story idea. Each child writes a story with at least three time words.",
-      "stuck": "Have the child tell you the idea aloud first; then say, \"Write that.\" Help with the first words of a sentence, and let the child spell words as well as they can. A short, finished piece is better than a long, unfinished one."
+      "say": "\"A joining word shows how two ideas go together. And adds another idea, because tells why, but shows a difference, and so tells the result. Join the sentences with a word from the box.\"",
+      "first": "Read the box aloud. Read the first two sentences aloud and try each joining word between them. Ask which one makes sense and write the joined sentence together.",
+      "stuck": "Read the two sentences with each joining word and ask, \"Which one tells how they go together?\""
      }
     },
     {
@@ -26946,9 +26946,9 @@
      "type": "G3-516",
      "title": "Base Words and Suffixes",
      "instruction": "A suffix at the end changes the word: kind + ness = kindness.",
-     "core": "word-parts-g3516-3",
-     "hard": "word-parts-hard-g3516-13",
-     "easy": "word-parts-easy-g3516-8",
+     "core": "word-parts-g3516-4",
+     "hard": "word-parts-hard-g3516-14",
+     "easy": "word-parts-easy-g3516-9",
      "script": {
       "say": "\"A suffix at the end changes a word: kind and -ness make kindness. Read each word, circle the base word, and underline the suffix. Then do the rest of the page.\"",
       "first": "Write kindness on the board: circle kind, underline -ness. Ask what it means: being kind. Do the first word on the page together.",
@@ -26958,16 +26958,16 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:plan-a-story",
-     "type": "G3-565",
-     "title": "Plan Your Story",
-     "instruction": "Plan the beginning, the middle, and the end of your story.",
-     "core": "story-sequencing-g3565-2",
-     "hard": "story-sequencing-hard-g3565-12",
-     "easy": "story-sequencing-easy-g3565-7",
+     "point": "3:linking-words",
+     "type": "G3-551",
+     "title": "Draft Your Opinion Piece",
+     "instruction": "Write your opinion and reasons. Join them with linking words.",
+     "core": "sentence-building-g3551-2",
+     "hard": "sentence-building-hard-g3551-12",
+     "easy": "sentence-building-easy-g3551-7",
      "script": {
-      "say": "\"Plan your story: choose a story idea, then plan the beginning, the middle, and the end.\"",
-      "first": "Read the story ideas aloud and let a few children say what could happen. Each child circles an idea and fills in the plan: who and where at the beginning, the problem in the middle, how it is solved at the end.",
+      "say": "\"Write your opinion piece. Choose one question, state your opinion, give reasons, and join them with linking words. End with a closing sentence.\"",
+      "first": "Read the questions aloud and let a few children say an opinion and a reason. Write a frame on the board: In my opinion … because … Also, … For example, … That is why … Each child circles one question and writes.",
       "stuck": "Have the child tell you the idea aloud first; then say, \"Write that.\" Help with the first words of a sentence, and let the child spell words as well as they can. A short, finished piece is better than a long, unfinished one."
      }
     },
@@ -27335,9 +27335,9 @@
      "type": "G3-501",
      "title": "Cause and Effect",
      "instruction": "Read the text. A cause makes something happen. An effect is what happens. Write the missing cause or effect.",
-     "core": "reading-comprehension-g3501-2",
-     "hard": "reading-comprehension-hard-g3501-12",
-     "easy": "reading-comprehension-easy-g3501-7",
+     "core": "reading-comprehension-g3501",
+     "hard": "reading-comprehension-hard-g3501-11",
+     "easy": "reading-comprehension-easy-g3501-6",
      "script": {
       "say": "\"Read the text carefully, all the way to the end. Then write the missing cause or effect. A cause makes something happen; an effect is what happens.\"",
       "first": "Read the title and the first paragraph aloud while the children follow; they read the rest on their own. Read the first question aloud and ask, \"Which paragraph tells us?\" Find it together and write the first answer together. Write \"Because it rained, the game was canceled\" on the board: the rain is the cause, the canceled game the effect.",
@@ -27351,13 +27351,13 @@
      "type": "G3-531",
      "title": "Sort the Parts of Speech",
      "instruction": "A word’s job makes it a noun, pronoun, verb, adjective, or adverb.",
-     "core": "word-classes-g3531-2",
-     "hard": "word-classes-hard-g3531-12",
-     "easy": "word-classes-easy-g3531-7",
+     "core": "word-classes-g3531",
+     "hard": "word-classes-hard-g3531-11",
+     "easy": "word-classes-easy-g3531-6",
      "script": {
       "say": "\"Every word has a job. A noun names something, a pronoun takes its place, a verb shows an action or being, an adjective tells about a noun, and an adverb tells how, when, or how often. Write each word in the column of its job and cross it out. Then write two more words of your own for each job.\"",
       "first": "Read the box with the letters for each job aloud. Read the first sentence on the page aloud and label its first word together: \"What job does this word do here?\"",
-      "stuck": "Ask the questions one by one: \"Is it a thing? Does it replace a name? Is it something you do? Does it describe a thing? Does it tell how?\" For your own reference, on this page the nouns are teacher and zoo; the pronouns it, them, and we; the verbs hid, dug, and grabbed; the adjectives curly, hungry, and cozy; the adverbs always, slowly, soon, and calmly."
+      "stuck": "Ask the questions one by one: \"Is it a thing? Does it replace a name? Is it something you do? Does it describe a thing? Does it tell how?\" For your own reference, on this page the nouns are planet and aunt; the pronouns you, I, he, and they; the verbs hid and drank; the adjectives hungry, huge, and shiny; the adverbs neatly, now, sadly, and soon."
      }
     },
     {
@@ -27552,9 +27552,9 @@
      "type": "G3-535",
      "title": "Rewrite the Story in the Past Tense",
      "instruction": "To tell a story about the past, change every verb to the past tense.",
-     "core": "verb-forms-g3535-2",
-     "hard": "verb-forms-hard-g3535-12",
-     "easy": "verb-forms-easy-g3535-7",
+     "core": "verb-forms-g3535",
+     "hard": "verb-forms-hard-g3535-11",
+     "easy": "verb-forms-easy-g3535-6",
      "script": {
       "say": "\"This little story is told in the present. Rewrite it in the past tense: change every numbered verb to its yesterday form.\"",
       "first": "Read the story aloud. Do the first numbered verb together: \"make… yesterday we made.\" Write it on the line. Remind the children that some verbs just add -ed and some change.",

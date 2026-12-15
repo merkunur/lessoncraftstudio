@@ -2872,3 +2872,9 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - 71 types (ycg, noindex, PDF only), Texas review 53 rows + notes review 38 rows fixed; three safety fixes republished in place (K-824, G1-867, G3-913: 45 pages, identity chain clean).
 - 6 new/split units (English 182 units / 1119 lessons); Texas math 185/187, science 169/169. Math/science/social re-paced (fractional sessions a week; every plan in its window); 5 sub-day swaps (helpers swap-loop.sh / fetch-p4.sh, TRAPS).
 - 49 unit checks, 34 year checks (blueprint redrafted by draft.js, TRAPS), 4 placement checks rebuilt; 6 new checks read + live. Curriculum lines 1496 → 1593 of 1700; open now: Texas ELAR (TX4, built + reviewed, fixing).
+
+**2026-12-15 — English Texas TX4 (103 ELAR TEKS lines) placed, checked, live (`b0abdbe17`).** ~45 units for TX4 (build + review + fix + place + notes review).
+- 69 types (ych, 867 pages, noindex, print only); Texas review 62 rows (G1-882 rebuilt to teach add/change/take away a sound; the G3 flood story replaced) + notes review 16 rows fixed; 66 new points + 3 joined; 9 literacy units split (English 191 units / 1188 lessons); 9 new unit checks read + live.
+- Literacy paced 7/8/7/7.75 sessions a week (Texas ELAR block, two lessons most days): 30/30/29/29 weeks; 14 sub-day swaps (an orphaned guest script removed: TRAPS); a split half with < 3 card lessons got a fitting lesson moved in (TRAPS).
+- 40 unit, 12 year, 5 placement checks rebuilt (one placement blueprint lesson number corrected). Texas ELAR 339/345 (0 open); curriculum lines 1696/1700.
+- Still open for English: 2 G3 health units without a check (since TX1), checklist pages owed for TEKS science/social/health, 4 Texas lines (math 2, ELAR 1 near, health 1), the 44 teach rows, TX-C1 PreK Guidelines.

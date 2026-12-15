@@ -17,7 +17,7 @@ its science/health/social subject is built, and its DEFECT-QUEUE items are done.
 | Placement checks | 9 | ✅ |
 | Sub plans (Vertretung etc.) | whole days by grade: 1 36, 2 38, 3 37, K 36, P 30 | ✅ |
 | Checklist / curriculum pages | 19 live; owed by the taught subjects: en-tx/teks-science, en-tx/teks-social-studies, en-tx/teks-health | ❌ |
-| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 35 gaps: check 9, subday 26. | ❌ |
+| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 0 gaps: . | ✅ |
 | Readers (Part 8): 300 books | 303 of 300 books, hubs live | ✅ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 

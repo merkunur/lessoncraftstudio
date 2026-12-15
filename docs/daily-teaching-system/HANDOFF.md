@@ -49,14 +49,16 @@
    lessons), Texas math 185/187, science 169/169; curriculum lines 1593/1700. The placement recipe of TX2/TX3 is in
    `tx-c2\tx3\place\` (helpers: apply-notes-review.js for backtick notes, swap-loop.sh, fetch-p4.sh, try-pace.py,
    no-tx4.js preload while a builder writes check items).
-   NEXT, in order: (TX4) ELAR 103 lines — BUILT (69 types K-830…848, G1-880…894, G2-865…880, G3-930…948; output
-   `tx-c2\tx4\`; 34 units proposed in `tx4\work\types-table.js`), Texas review done (62 rows, `tx4\REVIEW-TX4.tsv`),
-   FIX agent running (`tx4\FIX-BRIEF-TX4.md`, writes `tx4\fix\FIXED.tsv`) → my read of sheets → publish Level Set
-   `ych` (copy `year-curr-en-tx3.config.js` / `check-zips-ycg.js`) → after-publish → place (copy `tx3\PLACE-BRIEF-TX3.md`;
-   literacy plans) → notes review → pacing window + P8 swaps → unit/year/placement checks the gates name → guides,
-   packs, looks, uploads → gates → commit → deploy. The ten texasOnly social lines are already taught by TX2 types
-   (the builder's report: map them in the crosswalk). Then the 44 teach rows (TRIAGE-en-tx.json inUnitAlready=false),
-   (TX-C1) the Texas Prekindergarten Guidelines; re-measure until "Curriculum lines" is ✅. Decided: G3-878 keeps its "two moms" card (families of more than one shape).
+   TX4 DONE 2026-12-15 (`b0abdbe17`, live): 69 ELAR types (ych, 867 pages), 9 literacy splits (English 191 units /
+   1188 lessons), literacy paced 7/8/7/7.75 a week (30/30/29/29 weeks); Texas ELAR 339/345, 0 open; curriculum lines
+   1696/1700. Recipe + helpers in `tx-c2\tx4\` and `tx3\place\` (swap-loop.sh, fetch-p4.sh, try-pace.py).
+   NEXT, in order (all English, then the STATUS rows must be ✅): (1) the 2 G3 health units without a check
+   (g3-wellness-and-health-care, g3-decisions-goals-speaking-up: find why build-checks makes none, then fix); (2) the
+   checklist pages STATUS says are owed: en-tx teks-science, teks-social-studies, teks-health
+   (`scripts/curriculum-pages/lists/build-en-defs.js`, pattern teks-math/teks-elar; then assemble, gates, review);
+   (3) the 4 Texas lines left (CURRICULUM-BREADTH.md: teks-math 1 near + 1 open, ELAR.3.2.D cursive near, health
+   1 open); (4) the 44 teach rows (TRIAGE-en-tx.json inUnitAlready=false); (5) (TX-C1) the Texas Prekindergarten
+   Guidelines; re-measure until every English STATUS row is ✅. Decided: G3-878 keeps its "two moms" card (families of more than one shape).
    **GERMAN — after E5, in this order:**
    - (G1) DONE 2026-12-14 (`8304c629a`, live): Einstufungstest Einmaleins (6 steps, the harder row of each lesson) and
      Buchstaben und Laute (14 steps, every Fibel block); rulings looseOfYear/looseOfUnits (placement/de.json, gates

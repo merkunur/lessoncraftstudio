@@ -2856,3 +2856,9 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Checks: items for 84 new types (386 for T1/T2 with 21 US-review fixes, plus T3); stem style no longer looks like an answer; 7 new unit checks read + live; year checks redrafted; 2 rulings (G1 digraphs → middle check; placement facts looseOfYear).
 - Live fixes republished in place: T2 wording 13 pages, G3-797 Wright brothers 5 pages. Curriculum checklist pages reassembled (a German point no longer "teaches" an English line).
 - Measured: coverage en 0 gaps; CCSS/NGSS/C3/NHES 0 open; ELOF 7 open; TEKS ~450 open. Next: T4 (preschool + leftovers), Texas C2 + PreK Guidelines C1.
+
+**2026-12-15 — English E5 T4 (preschool + last national lines) and Texas TX1 (84 health TEKS) placed, checked, live (`14f46a876`).** 109.4 units since 03:00 (main 17.7, 12 agents 91.7).
+- T4: 14 types (ycd, 134 pages), 12 points, 15 lessons incl. 8 preschool theme weeks; ELOF 0 open; US reviews 28 + 19 findings fixed.
+- TX1: 55 health types (yce, 803 pages), 54 points, 55 lessons, 8 new units (English 175 units / 1002 lessons); Texas health 67 → 151 of 152 taught; Texas reviews 90 page + 49 note findings fixed (disclosure line in every sensitive note; telling is never tattling).
+- English health one period a lesson, two a week (K-3 ran 51-108 weeks; now 16-33). Check part lines for the card types of T3/T4/TX1 (they printed the page direction): 36 checks rebuilt, gate T20. 15 sub-day swaps; year/placement checks that clashed rebuilt.
+- Next: TX2 (built, in review), TX3, TX4, 44 teach rows, TX-C1.

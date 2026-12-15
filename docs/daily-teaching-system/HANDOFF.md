@@ -37,19 +37,21 @@
    chosen in the unit's theme. TEKS: 401 points never read → `curr-en\BRIEF-TX.md` (dumps out/curricula/en-tx/
    author-tx-{sss,lit}.md) — launch when an agent slot frees; merge TX-AUTHORED.json over the "not yet read" entries
    of en-tx/crosswalk-authored.json, `build-en-tx.js`. Then C1: register the Texas Prekindergarten Guidelines (TEA).
-   **E5 state 2026-12-15:** T1, T2, T3 DONE and live (yca 380, ycb 455, ycc 452 pages, noindex, PDF only; commits
-   `3328ab573`, `4e9c48ff3`/`bdd933373`, `d337bffe8`/`504849d05`/`b8908ef61`). English = 167 units / 932 lessons;
-   coverage en 0 gaps; all check + unit + graph gates pass; teacher files (1936) + looks uploaded. US breadth: CCSS
-   math/ELA, NGSS, C3, NHES 0 open (near/ruled only); ELOF 7 open. NEXT, in order: (T4) preschool + leftovers, 15 lines
-   (`curr-en\t4\LINES-T4.md`; same build → US review → fix → publish → place → checks/sub days/guides/looks chain);
-   (TX-C2) DONE 2026-12-15 (`dd7099a55`): 517 open/near TEKS → 169 taught by existing points (253 links), 5 ruled,
-   343 NEED pages → four builds `curr-en\tx-c2\LINES-TX{1..4}.md` (TX1 health 84 RUNNING, reserved ids K-800/G1-830/
-   G2-800/G3-870; TX2 social 60 [10 texasOnly], TX3 science+math 96, TX4 ELAR 103); each: review → fix → publish →
-   place (44 teach rows still need their point placed in the named unit: TRIAGE-en-tx.json inUnitAlready=false; 7
-   proposed new science/SEL units) → checks/sub days/guides/looks; (TX-C1) register the Texas Prekindergarten
-   Guidelines; re-measure until STATUS "Curriculum lines" is ✅. New rulings today: year-1-literacy-end drops the
-   digraphs unit (every task taken); placement fact checks `looseOfYear` (as German). Curriculum pages: a `teaches`
-   row counts only where the point has a lesson/page in the page's language.
+   **E5 state 2026-12-15 (evening):** T1-T4 + Texas TX1 DONE and live (`14f46a876`; Level Sets yca/ycb/ycc/ycd/yce,
+   noindex, PDF only). English = 175 units / 1002 lessons; coverage en 0 gaps; every check/unit/graph/curricula gate
+   passes; 285 unit checks live; teacher files (1976) + looks uploaded. National lines: CCSS, NGSS, C3, NHES 0 open;
+   ELOF 55/59 taught + 4 ruled, 0 open; Texas health 151/152. STATUS "Curriculum lines" 1436/1700 ❌ — the rest is
+   Texas. English health pacing: a lesson = one period, two a week (pacing.js ONE_SESSION_LESSON; K-3 16/19/24/33
+   weeks). New gate T20 (a card type needs its check part line in scripts/assessments/lists/en.json: TRAPS).
+   NEXT, in order: (TX2) social 60 lines — BUILT by an agent (ids K-810…814, G1-845…855, G2-820…837, G3-890…900;
+   `curr-en\tx-c2\BUILD-BRIEF-TX2.md`, output `tx-c2\tx2\`) → Texas review (`tx1\REVIEW-BRIEF-TX1.md` pattern) → fix
+   (fresh agent, `tx1\FIX-BRIEF-TX1.md`) → publish Level Set `ycf` (copy `year-curr-en-tx1.config.js`) →
+   after-publish → place (`tx1\PLACE-BRIEF-TX1.md` pattern; also add the TX2 card types' part lines to
+   lists/en.json) → notes review (apply rows as PHRASE replacements: `tx1\place\apply-notes-review.js`) → rebuild
+   ONLY the changed units' checks (`--unit=`), then the year/placement checks the gates name → guides, packs, looks,
+   uploads → gates → commit → deploy. Then TX3 science+math 96, TX4 ELAR 103 (`LINES-TX3/4.md`), the 44 teach rows
+   still to place (TRIAGE-en-tx.json inUnitAlready=false), (TX-C1) the Texas Prekindergarten Guidelines; re-measure
+   until "Curriculum lines" is ✅. Decided today: G3-878 keeps its "two moms" card (families of more than one shape).
    **GERMAN — after E5, in this order:**
    - (G1) DONE 2026-12-14 (`8304c629a`, live): Einstufungstest Einmaleins (6 steps, the harder row of each lesson) and
      Buchstaben und Laute (14 steps, every Fibel block); rulings looseOfYear/looseOfUnits (placement/de.json, gates

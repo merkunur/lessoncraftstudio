@@ -2885,3 +2885,9 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Placement ladders now name lessons by KEY (draft.js resolver; old lesson numbers had drifted since TX4); two ladders got looseOfYear rulings; year rulings repointed after the K sounds split (TRAPS).
 - Year plans refit to ≤ 3 pages (denser rows) and the big theme guides split their week grid over sheets (7 blocks a sheet); checklist columns fit for units > 7 lessons.
 - sequence.json: "matching" under Logical Reasoning (K-871). Screen forms rebuilt and uploaded (en 460, de 226, sv 194 files = server); a screen-build bug fixed: a year-check place whose printed part is an ALTERNATE was dropped from the screen form (en 2 checks had no screen form, de 1 and sv 2 lacked a part; TRAPS). Next: GERMAN (HANDOFF START HERE).
+
+**2026-12-16 — German G2b readers live (`04e10fd4d`, 180 books) + German G5 started (Kita plans, Vorschule-Mathe/Denken units, all adaptations).**
+- G2b: 28 Erstlesebücher (Stufe 4-14 each to 6) + 32 Bilderlesebücher (A/B/C +14, F 18); one German review (11 must, 32 should) applied by a fresh fixer; 120 decks published noindex; hubs /de/readers/stufe-14 and lesestufe-f live, indexable (verified via nginx on the origin). Library picture defects queued (fire truck brand, nest chicks, gerbil, no guinea pig).
+- C1: Kita plans registered for de (Gemeinsamer Rahmen), de-nw (Bildungsgrundsätze), de-sn (Sächsischer Bildungsplan); Bavaria ruled (BayBEP not copyable, BayBL no child objectives). Uncommitted until the G5 units go live.
+- G5a: 12 units (8 Vorschule-Mathe, 4 Denken), notes written + reviewed (46 rows applied); dazu-und-weg held for symbol-free pages.
+- Adaptations: Vorschule Deutsch 85 + Klasse 1-3 Deutsch +59; Sachunterricht Vorschule 104 + Klasse 1-3 +241; Kita-Themen 197 (36 units). Builders running: Vorschule Deutsch (LIT-A), Vorschule Sachthemen (SU-A).

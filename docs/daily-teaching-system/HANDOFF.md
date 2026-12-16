@@ -38,17 +38,26 @@
      a FRESH fixer when the builder's context > 250K. Publish: HANDOFF readers recipe (`publish-wave.js <dir>
      --locales=de --noindex`; live list = scratch live-readers.js, `build-hubs.js <live> --locale=de`).
    - (G3) DONE 2026-12-14: sub-plans hub lead + meta name the lesson for every school week (`b1b34478e`).
-   - (G5) **BREADTH LIKE ENGLISH (operator 2026-12-14: "English has 158 units and 803 lessons. German has only 77 units
-     and 443 lessons.")** German has no Vorschule (English K: 33 units), no Kita themes (English P: 30), no Denken (4),
-     and a thinner Sachunterricht (25 units/103 lessons vs English science+social+health 1-3: 37/186). coverage.js said
-     "0 gaps" only because German's plan stopped at Klasse 1: complete for German now means this breadth too. Recipe
-     PLAN §0.3 (adapt the English year, never design; the German K types exist): (G5a) Vorschule Mathe + Denken — adapt
-     brief `year/ADAPT-BRIEF.de.vorschule-math.md` — lists DONE 2026-12-14 (`units/lists/de-math-vorschule.json` 9 units/47 lessons, `de-thinking.json` 4 units; `draft-defs --repeat` passes; next: notes → review on filled pages → units); (G5b) Vorschule Deutsch (Vorläuferfähigkeiten:
-     Anlaute, Reime, Silben, Schwungübungen) from English K literacy; (G5c) Sachunterricht: Vorschule Sachthemen from
-     English K science/social/health + the English 1-3 topics German lacks (Schall, Wärme, Kräfte, Tag und Nacht,
-     Lebenszyklen, Geld und Einkaufen, Freundschaft und Streit, Deutschland/Bundesland) to ~37 units; (G5d) Kita-Themen
-     from English P (30 theme units). Each: adapt → draft-defs → notes → review → units/guides/year plans → unit checks
-     + sub plans → looks/visible → deploy. Estimate ≈ 900-1,000 units for G5 + ≈ 120 for G2b-d.
+   - (G5) **BREADTH LIKE ENGLISH** (operator 2026-12-14). State 2026-12-16 (stage folder `stage-f\vorschule-de\`):
+     - **C1 DONE (uncommitted):** Kita plans registered — de/jfmk-gemeinsamer-rahmen, de-nw/bildungsgrundsaetze-nrw,
+       de-sn/saechsischer-bildungsplan (`scripts/curricula/kita-de.js`, crosswalk-preschool-authored.json); Bavaria ruled
+       (CURRICULUM-PLAN.md table).
+     - **G5a Vorschule-Mathe + Denken (uncommitted):** 12 units in defs/de.json (dek-* 8 math, 4 Denken), plan-k-math, notes
+       `notes/de-math-k.js` + `de-thinking-all.js` written, reviewed (REVIEW-K.tsv, 46 rows applied), gates pass.
+       dek-dazu-und-weg out until symbol-free pages exist (NEEDS de-math-k-1..3, YEAR-ADAPT.de.vorschule-math.md).
+       Vorschule math 44 lessons (bar 52).
+     - **Adaptations DONE (lists, not yet units):** `lists/de-literacy-vorschule.json` (14 units, 85) + `de-literacy-add.json`
+       (Klasse 1-3 +59 → 240); `de-sachunterricht-vorschule.json` (16 units, 104) + `de-sachunterricht-add.json` (Klasse 1-3
+       +241 → 344); `de-kita-themen.json` (36 units, 197). Records `year/YEAR-ADAPT.de.{literacy,sachunterricht,kita-themen}.md`
+       (NEEDS tables, sibling lists, proposed rulings).
+     - **Build (step 2), one builder + one reviewer each, in order:** LIT-A Vorschule Deutsch pages (RUNNING,
+       `vorschule-de\lit\BUILD-BRIEF-LITA.md`); LIT-B Klasse 1-3 siblings + de-lit-6..11; SU-A Vorschule (66 sibling, 18
+       NEEDS); SU-1/2/3 Klasse 1-3 (157 sibling, 54 NEEDS); KITA (18 sibling, 15 NEEDS, secular Feste pictures); de-math-k-1..3.
+       Then step 3 drawings for named slots, step 4 draft-defs --write + notes + review, step 5 checks/sub plans, deploy.
+     - **G2b readers DONE** (`04e10fd4d`, 180 live). Live list for build-hubs: query decks (language de, slug ~ '-k6(28|29|30|31)-')
+       → JSONL {loc, slug, deck_id:'x-u<unit>', type, title} (`readers-de\b2b\live-de.jsonl`); German book pages are
+       `/de/decks/lesehefte-k6xx-<unit>/` (served by nginx: check with --resolve to 127.0.0.1:443). NEXT G2c, then G2d.
+       SU-A Vorschule Sachthemen builder RUNNING (`vorschule-de\su\BUILD-BRIEF-SUA.md`, ids K-960+).
    - (G4) Re-measure: status.js, coverage, gate-visible, judge the German homepage + hubs at 360-1366; LOG; START HERE.
    **Readers publish recipe (any language):** generate `wave-rdr-<l>` → screen gate (a protocol-timeout crash = a busy
    machine, rerun) → scp to `/var/www/lcs-media/_staging/rdr/` → publish-wave dry run → delete the ZIPs named in the

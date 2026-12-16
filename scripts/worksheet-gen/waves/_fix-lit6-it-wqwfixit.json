@@ -1,0 +1,17 @@
+{
+ "id": "wave-qwfix-it",
+ "_note": "German instructions G2-311/G2-281; no animal under Was?/Cosa?/Quoi? (G1-375): pinned re-generation of the live published pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file.",
+ "seedEpoch": 1,
+ "locales": [
+  "it"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "G1-375"
+ ],
+ "themeOverrides": {}
+}

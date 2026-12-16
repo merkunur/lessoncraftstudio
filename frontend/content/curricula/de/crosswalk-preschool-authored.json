@@ -1,0 +1,2520 @@
+{
+ "$comment": "German C1 (2026-12-16): the teaching points of the English preschool and kindergarten units, de-math-vorschule and de-thinking → the objectives of the Gemeinsamer Rahmen der Länder für die frühe Bildung in Kindertageseinrichtungen (JFMK/KMK) they teach or prepare, with a one-line why. Read by scripts/curricula/build-de.js through kita-de.js addPreschoolRows. Written once per idea for the three Kita plans (de, de-nw, de-sn) where their lines are equivalent; a point names an objective only where its skill is what the line states; objectives that no point teaches stay unmapped.",
+ "points": {
+  "K:count-how-many": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting a set and naming, writing or matching its number is the counting of Mengen the plan names for the Kita years."
+  },
+  "K:count-and-mark": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Touching each picture once and saying its counting number, the last one telling how many, is counting a set in the Kita sense."
+  },
+  "K:count-out-n": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Making a set of a given number (fill the frame, colour exactly N) is counting out a Menge, as the plan names it."
+  },
+  "K:count-to-30": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Saying the counting sequence aloud and counting on from a number other than 1 builds the number sequence of the counting line."
+  },
+  "K:count-forward-missing": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Filling the missing numbers of a count-along strip practises the counting sequence the plan names."
+  },
+  "K:count-on": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Counting on from a known group is counting; it prepares seeing a number as made of a known part and more."
+  },
+  "K:before-after-back": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Naming the number before and after and counting back from 10 is knowing the counting sequence in both directions."
+  },
+  "K:dot-to-dot-sequence": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Joining dots in counting order practises the counting sequence to 10, 20 and 30."
+  },
+  "K:one-to-one": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Giving each one a partner is the one-to-one pairing by which young children compare two Mengen."
+  },
+  "K:compare-groups": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling which group has more, fewer or the same is comparing Mengen, named in the plan as such."
+  },
+  "K:conservation": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Seeing that a set keeps its number however it is laid out is the core of comparing Mengen fairly."
+  },
+  "K:one-more-one-less": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Adding or taking one and naming the new number links counting to quantity; it prepares numbers as parts and wholes."
+  },
+  "K:estimate": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Guessing a quantity and checking it by counting prepares a sense of Mengen and is checked by counting."
+  },
+  "K:classify-count-kinds": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting a mixed scene by kind and counting each kind is counting and classifying; it prepares showing data."
+  },
+  "K:subitize": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Recognising small quantities and dot, dice and frame pictures at a glance is seeing kleine Mengen auf einen Blick."
+  },
+  "K:number-bonds-k": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Splitting numbers to 10 into two parts and finding the missing part shows that a number is made of parts."
+  },
+  "K:number-bonds-20": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Splitting numbers to 20 into two parts shows that a number can be made of different parts."
+  },
+  "1:make-10": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the partner that makes 10 is a number seen as made of two parts."
+  },
+  "K:combine-groups": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Putting two groups together and counting all is joining parts to a whole."
+  },
+  "K:take-away": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Taking some away and counting what is left is a whole split into a part gone and a part left."
+  },
+  "K:teen-numbers": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Seeing 13 as a full ten-frame and 3 more is a number built from parts."
+  },
+  "K:explain-how-i-solved": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Solving a small adding or taking-away story and saying how prepares part-whole thinking and explaining one's strategy."
+  },
+  "K:odd-even-pairing": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Pairing up and finding one left over prepares sharing out fairly and comparing Mengen."
+  },
+  "K:colour-by-number": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Matching numerals to a colour key prepares knowing the written numbers that name counted sets."
+  },
+  "K:numeral-formation": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Writing the numerals prepares recording a counted Menge with its written number."
+  },
+  "K:tally-marks": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Recording a count with tally marks and reading it back is counting and a first way to show data."
+  },
+  "K:ordinal-position": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Naming the 1st to 10th in a line is the ordinal use of the counting numbers."
+  },
+  "K:measurable-attributes": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Saying what can be measured about a thing (length, weight, capacity) names what children compare in measuring."
+  },
+  "K:heavy-light": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Comparing which is heavier or lighter, bigger not always heavier, is comparing Gewichte."
+  },
+  "K:compare-size-extremes": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the biggest, tallest or longest in a row is comparing sizes and lengths."
+  },
+  "K:order-by-size": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Putting 3 to 5 things in order by size or height is comparing and ordering lengths."
+  },
+  "K:which-holds-more": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Pouring to see which container holds more is comparing Mengen of capacity, as in Messen und Vergleichen."
+  },
+  "K:scientist-tools": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Using a hand lens, a balance, a ruler and a measuring cup is using the measuring and observing tools the plans name."
+  },
+  "K:pretend-bakery": {
+   "rows": [
+    {
+     "id": "GR.3.2.0.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Playing shop and paying play coins is the experience with money in play and with shopping the plans name."
+  },
+  "K:shape-naming": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Naming circles, triangles and squares in any position is knowing the geometric Grundformen."
+  },
+  "K:scene-search": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding every shape like the target in a busy scene is finding the Grundformen in one's surroundings."
+  },
+  "K:count-sides": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting sides and sorting shapes by them is getting to know the Grundformen by their features."
+  },
+  "K:draw-shapes": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Drawing named shapes on dot paper is building and knowing the geometric Grundformen."
+  },
+  "K:name-solid-shapes": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Naming sphere, cube, cylinder and cone and finding them in real things is geometry in the surroundings."
+  },
+  "K:faces-of-solids": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling the flat shape a solid stamps links solid and flat forms of the surroundings."
+  },
+  "2:solids-in-real-life": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Matching a solid to a real object of the same shape is finding geometric forms in the surroundings."
+  },
+  "2:flat-or-solid": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting shapes into flat and solid is telling kinds of geometric forms apart."
+  },
+  "K:compose-shapes": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Making tangram figures from pieces means turning and fitting shapes: changing forms to make new ones."
+  },
+  "K:mirror-image": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Recognising the mirror image of a picture is the mirroring of forms the plans name."
+  },
+  "K:position-words": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "On, under, beside, left, right, top and bottom are the Raum-Lage-Beziehungen children learn to name."
+  },
+  "K:place-words": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Using in, on top of, under, next to, between, behind and in front of names where a thing is: spatial relations and words."
+  },
+  "K:places-on-the-school-map": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding places on a school map and saying where one is from another uses spatial relations and prepares making maps."
+  },
+  "K:make-a-picture-graph": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Making a picture graph and telling most and fewest is showing collected data in a picture."
+  },
+  "K:class-vote": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A class vote in which each child votes once and the votes are counted is a group decision and collecting the group's answers."
+  },
+  "K:patterns": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Extending and completing repeating patterns by picture, size and shape is discovering and continuing Muster."
+  },
+  "K:days-of-week": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Saying the days of the week in order is knowing the week as a regular course of time."
+  },
+  "K:my-day": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling when in the day one does things and placing one's birthday is knowing the course of the day and the year."
+  },
+  "K:matrix-logic": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Completing a picture grid where each row holds one kind is a logic puzzle: finding the rule and testing a piece."
+  },
+  "1:logic-picture-clues": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Solving a picture logic grid from clues is knobeln with a logic game and testing what fits."
+  },
+  "2:logic-grid": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Solving a logic grid from yes/no clues is knobeln: testing strategies in a logic game."
+  },
+  "3:logic-grids": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Solving a logic grid from clues is knobeln: testing strategies in a logic game."
+  },
+  "3:two-attribute-sort": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting by two features at once is ordering by shared features, the classifying behind early mathematics."
+  },
+  "K:category-sort": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting pictures into groups by kind is classifying by shared features and learns the words of each group."
+  },
+  "K:category-odd-one-out": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the one that does not belong is seeing what a group has in common and what is different."
+  },
+  "K:mazes": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Picture mazes prepare planning a route and looking closely; they are puzzles rather than a goal of the plans."
+  },
+  "1:mazes": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Picture mazes prepare planning a route and looking closely; they are puzzles rather than a goal of the plans."
+  },
+  "K:same-different-visual": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding the identical twins and the one that differs trains the close looking that later tells letters apart."
+  },
+  "K:spot-the-difference": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding what changed between two pictures trains looking closely, a precondition for telling letters apart."
+  },
+  "1:find-the-differences": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding seven differences trains careful looking, a precondition for telling look-alike letters apart."
+  },
+  "K:shadow-closure": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Matching a picture to its shadow and a whole to its part trains seeing shapes, which later helps reading."
+  },
+  "K:what-is-missing": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Remembering a row of pictures and telling which is gone trains looking and remembering in order."
+  },
+  "K:grid-copy": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Copying a picture square by square trains looking closely and finding places on a grid."
+  },
+  "K:rhyme": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hearing rhyming pairs is the language play with sounds that prepares learning to read and write."
+  },
+  "K:rhyme-and-beat-in-poems": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Clapping the beat of a nursery rhyme and finding its rhymes is the play with rhymes the plans name."
+  },
+  "K:count-syllables": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Clapping and counting syllables is hearing the parts of words, a precondition for reading and writing."
+  },
+  "K:beginning-sounds": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hearing and sorting by the first sound and its letter builds the sound awareness that comes before reading."
+  },
+  "K:sound-position": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hearing a sound at the beginning, middle or end of a word is the sound awareness that prepares reading and writing."
+  },
+  "K:onset-rime-blend": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Blending a first sound and the rest into a word is sound play that prepares reading."
+  },
+  "K:push-the-sounds": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Blending sounds into a word and saying a word sound by sound prepares reading and writing."
+  },
+  "K:segment-phonemes": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Splitting a word into its sounds, one box each, is the sound awareness that prepares writing."
+  },
+  "1:phoneme-boxes": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Splitting a word into its sounds and blending them back prepares reading and writing."
+  },
+  "K:change-one-sound": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Changing one sound of a spoken word to make a new one is sound play that prepares reading and writing."
+  },
+  "K:how-many-words": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Clapping once for each word of a sentence shows that speech is made of words, a precondition for reading."
+  },
+  "K:same-or-different-words": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hearing whether two words are the same or differ in one sound is careful listening to sounds."
+  },
+  "K:two-words-make-one": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Putting two words together into a compound word is language play with word parts."
+  },
+  "K:syllable-blend-take-away-swap": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Blending, dropping and swapping syllables is language play with the parts of words."
+  },
+  "K:digraphs-k": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hearing a word that opens with one sound written with two letters (sh, ch) is listening to the sounds of words."
+  },
+  "K:letter-identification": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding every copy of a letter among look-alikes is getting to know letters, the Schriftzeichen the plans name."
+  },
+  "K:letter-case": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Matching capital and small letters is getting to know the letters of the alphabet."
+  },
+  "K:alphabet-order": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Filling the missing letters of the alphabet is getting to know letters as a set."
+  },
+  "K:vowels-consonants": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling vowels from consonants prepares knowing the letters of the alphabet."
+  },
+  "K:label-first-sounds": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hearing a picture's first sound and writing its letter as a label is an early way of writing for a reason."
+  },
+  "K:picture-dictionary": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding a word by its first letter in a picture dictionary uses letters and books to learn words."
+  },
+  "K:left-to-right": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Following print left to right, top to bottom and page by page is how written language works on a page."
+  },
+  "K:letter-or-word": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling a written word from a single letter and a scribble is knowing what writing is."
+  },
+  "K:spaces-between-words": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Seeing that words are separated by spaces is knowing how writing is built."
+  },
+  "K:spoken-written-words": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Matching each spoken word to a written one links spoken and written language."
+  },
+  "K:word-picture-match": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "GR.3.2.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Matching a word to its picture learns the words of a theme and prepares knowing that a written word stands for a thing."
+  },
+  "K:pre-writing-strokes": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Lines, waves, loops and paths are the pre-writing strokes that prepare the hand for writing."
+  },
+  "K:letter-formation": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Tracing capital and small letters gets to know letters and prepares writing them."
+  },
+  "K:word-sentence-tracing": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Tracing and copying words and short sentences prepares writing."
+  },
+  "K:write-for-a-reason": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Writing with marks or letters for a card, a sign or a list is the early writing for a reason the plans name."
+  },
+  "K:all-about-me-personal": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A self-portrait with my favourite things and things I can do strengthens the self-image and prepares writing about oneself."
+  },
+  "K:fact-draw-label-write": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Drawing and labelling a topic with one or two facts prepares writing for a reason."
+  },
+  "K:class-thank-you-note": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Giving ideas for a shared thank-you note is taking part in writing for a reason."
+  },
+  "K:small-moment-draw-write": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling one small moment in order and how one felt is narrating; drawing and writing it prepares writing."
+  },
+  "K:story-sequencing": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Putting story pictures in order is understanding how a story goes, part of the Buch- und Erzählkultur."
+  },
+  "K:retell-beginning-middle-end": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Retelling a story heard aloud in order is taking part in the Erzählkultur."
+  },
+  "1:retell-and-lesson": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Retelling a story and its lesson is taking part in the Erzählkultur."
+  },
+  "K:story-questions": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Answering and asking who, where and what questions about a story heard aloud is the positive experience with books the plans name."
+  },
+  "K:story-who-where": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling who a story is about, where it happens and what happens is understanding a story heard aloud."
+  },
+  "K:predict-and-find-clues": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Guessing from the title and picture, then checking while listening, is engaged listening to books."
+  },
+  "K:problem-and-solution": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling a story's problem and how it was solved is understanding a story heard aloud."
+  },
+  "K:story-reminds-me-of": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Linking a story to one's own life and telling it is the conversation about books the plans name."
+  },
+  "K:pictures-and-words": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Matching each part of a story to its picture is understanding a picture book heard aloud."
+  },
+  "K:fairy-tale-fable-rhyme": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling a fairy tale, a fable and a nursery rhyme apart is getting to know the forms of the Erzählkultur."
+  },
+  "K:characters-in-a-play": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling the characters of a puppet play and who says each line is getting to know a story told in play."
+  },
+  "K:compare-two-stories": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Comparing what happened in two stories is talking about books."
+  },
+  "K:book-parts": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the cover, the title and the author is getting to know books."
+  },
+  "K:author-illustrator-story": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling who wrote the words and who drew the pictures is getting to know how books are made."
+  },
+  "K:author-illustrator-fact-book": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the author and illustrator of a fact book is getting to know how books are made."
+  },
+  "K:choose-a-book-and-read": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing a book for oneself and looking at it alone is the positive experience with books the plans name."
+  },
+  "K:types-of-texts": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling a storybook, a poem and a fact book apart is getting to know kinds of books."
+  },
+  "K:why-read-why-write": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling why we read a book and why its author wrote it is understanding what books are for."
+  },
+  "K:fix-up-tools": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Listening again, looking at the picture or asking when a story is unclear is active listening to books."
+  },
+  "K:fact-text-key-details": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Listening to a short fact text and answering about it with a picture is experience with books that inform."
+  },
+  "K:fact-text-main-topic": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Naming what a fact text is about is understanding a book that informs."
+  },
+  "K:pictures-and-text": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Matching pictures to the sentences of a fact text is reading a book through its pictures."
+  },
+  "K:new-word-in-a-story": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding out what a new word in a story means from its picture is learning new words through books."
+  },
+  "K:new-word-in-a-fact-text": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding out what a new word in a fact text means is learning new words through books."
+  },
+  "K:my-new-words": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Understanding the week's new words and using them in a sentence and in play is learning new words."
+  },
+  "K:act-out-verbs": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Acting out walk, march, tiptoe and stomp and telling how they differ learns words while accompanying action with language."
+  },
+  "K:opposites": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Matching opposites with pictures learns pairs of words."
+  },
+  "K:real-life-word-connections": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the things at school a word fits learns words in everyday use."
+  },
+  "K:two-meanings": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the two meanings of a known word is learning words and how they are used."
+  },
+  "K:articles": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing der, die or das for a noun is the differentiated use of language the plans aim at."
+  },
+  "K:singular-plural": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Saying one and many forms of nouns is the differentiated use of language."
+  },
+  "K:say-it-right": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Saying plurals, past forms and pronouns right is expressing oneself differentiated in speech."
+  },
+  "K:pronouns-i-me-my": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing the pronoun that fits is the differentiated use of language."
+  },
+  "K:make-the-sentence-longer": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Saying a complete sentence and making it longer with where and when is expressing one's thinking more fully."
+  },
+  "K:describe-and-say-more": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Describing a person, place or thing and adding a detail is expressing one's thinking sinnvoll und differenziert."
+  },
+  "K:speak-clearly": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Saying one idea clearly, I feel ... because ..., is using language to express one's feelings and thinking."
+  },
+  "K:keep-a-conversation-going": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Asking, answering and asking again for three turns is the dialogue in which children speak and listen to others."
+  },
+  "K:whole-body-listening": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Listening with eyes, ears and a still body is listening to others; it prepares reading body language."
+  },
+  "K:talk-rules": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Agreeing the talk rules with pictures and keeping them in a talking circle is making group rules and taking part in a Gesprächskreis."
+  },
+  "K:greet-ask-and-tell": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Greeting, saying one's name and asking politely for what one needs is using language to express needs and to make contact."
+  },
+  "K:ask-for-help": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing whom to ask and what to say when one did not hear or understand is using language to express a need."
+  },
+  "K:follow-steps-in-order": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Listening to two or three spoken directions and doing them in order is listening and understanding in everyday talk."
+  },
+  "K:listen-and-follow-directions": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Carrying out spoken directions with colour, size and position words is listening and understanding; it uses spatial words."
+  },
+  "K:voice-that-fits": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing a whisper, an inside or an outside voice to fit the place is using speech with regard for others."
+  },
+  "K:opinion-favorite-why": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling what one likes best and why is giving a reason for one's view, as in bringing arguments."
+  },
+  "K:share-and-celebrate": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.5.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Sharing one's page and saying what one likes in a friend's work and why is giving reasons and listening; it prepares talking about art."
+  },
+  "K:authors-chair-add-detail": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Reading one's work to the class and answering a classmate's question is speaking to and listening to the group."
+  },
+  "K:books-screens-sounds": {
+   "rows": [
+    {
+     "id": "GR.3.2.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling paper, sound and screen texts apart is getting to know media of all kinds."
+  },
+  "K:posters-persuade": {
+   "rows": [
+    {
+     "id": "GR.3.2.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling what a poster wants us to do and for whom is a first critical look at media content."
+  },
+  "K:screen-feels-bad-get-help": {
+   "rows": [
+    {
+     "id": "GR.3.2.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Knowing when something on a screen is time to stop and tell a trusted adult is facing the risks of digital media."
+  },
+  "K:digital-tools-safely": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Naming digital tools and what they do and following the tablet steps is using technical devices safely and competently."
+  },
+  "K:we-found-out": {
+   "rows": [
+    {
+     "id": "GR.3.2.4.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Looking up an answer and drawing it for the class digital book is using digital media creatively and documenting what was found."
+  },
+  "K:class-research-plan": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing a question and planning where to look is asking one's own questions and seeking answers."
+  },
+  "K:find-the-answer": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Answering a class question with a fact card prepares looking for answers to one's own questions."
+  },
+  "K:i-can": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Naming what one is good at and what one is learning strengthens the self-concept and self-confidence."
+  },
+  "K:keep-trying": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.6.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Saying \"Not yet\" and trying another way is motivation and self-regulation when something is hard."
+  },
+  "K:me-and-a-friend": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling what one is like and what one shares with a friend and what differs strengthens the self-image and the sense of difference."
+  },
+  "1:habit-to-grow": {
+   "rows": [
+    {
+     "id": "GR.3.2.6.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking one's healthy habits and choosing one to grow is taking responsibility for one's health."
+  },
+  "K:feelings": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Recognising feelings in faces and naming how one feels is emotional competence and reading facial expression."
+  },
+  "K:feelings-and-what-helps": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.6.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling how two children feel about one moment and choosing what helps with a big feeling is empathy and self-regulation."
+  },
+  "K:calm-down": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.6.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Using a calm-down tool and asking for a break is self-regulation and care for one's own well-being."
+  },
+  "K:kind-words": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling kind acts from unkind ones and using kind words knows that words can hurt or strengthen and acts with compassion."
+  },
+  "K:making-a-new-friend": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Making a new friend in steps is the social-emotional competence of making contact."
+  },
+  "K:take-turns-share": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling taking turns, sharing and helping from unkind acts is social learning and acting fairly."
+  },
+  "K:solve-a-toy-problem": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing a fair way to share one toy over grabbing it is solving a conflict without force."
+  },
+  "K:fair-for-everyone": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling a fair moment from an unfair one and making it fair is acting fairly and with compassion."
+  },
+  "K:bullying-say-stop-help-tell": {
+   "rows": [
+    {
+     "id": "GR.3.2.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling bullying from an accident and saying \"Stop!\" and telling knows that words and acts can hurt and protects oneself and others."
+  },
+  "K:everyone-learns-their-way": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Treating classmates who learn in their own way with dignity is respect for difference and compassion."
+  },
+  "K:space-bubble": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.6.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Asking before touching and saying and accepting \"Stop, please\" is expressing one's limits in words and protecting one's body."
+  },
+  "K:class-rules": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling the picture that follows a class rule and saying how the rule helps is knowing and agreeing the group's rules."
+  },
+  "K:helpers-who-keep-rules": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Naming the grown-ups who see that rules are kept prepares understanding why a community has rules."
+  },
+  "K:solve-it-in-six-steps": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Solving a class problem in six steps together is a group discussion that finds a solution without force."
+  },
+  "K:plan-do-review": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Planning one's play, doing it and telling whether the plan worked strengthens self-direction and prepares shaping the day with others."
+  },
+  "K:put-materials-back": {
+   "rows": [
+    {
+     "id": "GR.3.2.0.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Putting each thing back where it lives at clean-up time is taking responsibility in the everyday life of the group."
+  },
+  "K:family-traditions": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Getting to know family traditions such as a birthday, Thanksgiving, Diwali and Lunar New Year is getting to know different festivals and customs."
+  },
+  "K:many-kinds-of-families": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Knowing that families come in many kinds and every one is a family is tolerance of different family forms."
+  },
+  "K:family": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Naming family members on a family tree prepares talking about the different forms families take."
+  },
+  "K:how-needs-and-wants-are-met": {
+   "rows": [
+    {
+     "id": "GR.3.2.0.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Knowing that families buy, grow or make what they need is the everyday knowledge of shopping and growing food."
+  },
+  "K:wants-needs": {
+   "rows": [
+    {
+     "id": "GR.3.2.0.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling needs from wants prepares the everyday knowledge of how a household meets its needs."
+  },
+  "K:choosing-one-thing": {
+   "rows": [
+    {
+     "id": "GR.3.2.0.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Choosing one thing and giving up the other prepares everyday decisions in a household."
+  },
+  "K:community-helpers": {
+   "rows": [
+    {
+     "id": "GR.3.2.0.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Knowing community helpers and their tools prepares an understanding of everyday working life around the child."
+  },
+  "K:school-helpers": {
+   "rows": [
+    {
+     "id": "GR.3.2.0.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Knowing who helps at school with which problem prepares finding one's way in the everyday life of the institution."
+  },
+  "K:goods-and-services": {
+   "rows": [
+    {
+     "id": "GR.3.2.0.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling goods from services prepares an understanding of buying and working in everyday life."
+  },
+  "K:human-body": {
+   "rows": [
+    {
+     "id": "GR.3.2.6.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Naming and labelling the parts of the body is knowledge about the body."
+  },
+  "K:body-needs": {
+   "rows": [
+    {
+     "id": "GR.3.2.6.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling what a body needs to live from what is only nice is knowledge about how the body works."
+  },
+  "K:five-senses": {
+   "rows": [
+    {
+     "id": "GR.3.2.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Knowing which body part serves each sense is perceiving the world through feeling, smelling, tasting, hearing and seeing."
+  },
+  "K:hygiene-habits": {
+   "rows": [
+    {
+     "id": "GR.3.2.0.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.6.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Putting hand-washing in order and matching tools to body care is Körperhygiene and health habits."
+  },
+  "K:germ-busters": {
+   "rows": [
+    {
+     "id": "GR.3.2.0.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.6.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Knowing when to wash hands and washing for 20 seconds is hygiene that keeps illness from spreading."
+  },
+  "K:germs-spread-vaccines-help": {
+   "rows": [
+    {
+     "id": "GR.3.2.6.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling how germs spread and the habit that stops each is knowing how illness is passed on and what helps."
+  },
+  "K:bug-bites-and-head-lice": {
+   "rows": [
+    {
+     "id": "GR.3.2.6.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.6.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Keeping away from head lice and knowing what to do about a bite is simple action against spreading and accidents."
+  },
+  "K:healthy-food": {
+   "rows": [
+    {
+     "id": "GR.3.2.6.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling everyday foods from sometimes foods is knowledge about healthy eating."
+  },
+  "K:foods-that-help-me-grow": {
+   "rows": [
+    {
+     "id": "GR.3.2.6.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Naming the foods that help the body grow and choosing them is knowledge and skill of healthy eating."
+  },
+  "K:water-and-just-right-portions": {
+   "rows": [
+    {
+     "id": "GR.3.2.6.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Drinking water every day and choosing a child-size portion is healthy eating and deciding on amounts oneself."
+  },
+  "K:fruit-vegetable": {
+   "rows": [
+    {
+     "id": "GR.3.2.6.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.0.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Knowing which plant part we eat is knowledge about food; it prepares growing vegetables."
+  },
+  "K:food-allergies-keep-friends-safe": {
+   "rows": [
+    {
+     "id": "GR.3.2.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Never sharing food with a friend who has an allergy and including the friend is caring for others' health."
+  },
+  "K:sleep-play": {
+   "rows": [
+    {
+     "id": "GR.3.2.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.6.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Ordering a bedtime routine and choosing play that moves the whole body is health habits and the change of activity and rest."
+  },
+  "K:keep-away-from-harmful-things": {
+   "rows": [
+    {
+     "id": "GR.3.2.6.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Knowing that smoke, vapes, alcohol and strange medicine harm the body and walking away is taking responsibility for one's health."
+  },
+  "K:sharp-and-dangerous-things": {
+   "rows": [
+    {
+     "id": "GR.3.2.6.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Naming things that can hurt and the safe thing to do is accident prevention."
+  },
+  "K:safe-places-to-play": {
+   "rows": [
+    {
+     "id": "GR.3.2.6.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling a safe place to play from an unsafe one is accident prevention."
+  },
+  "K:safety-gear": {
+   "rows": [
+    {
+     "id": "GR.3.2.0.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.6.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Using the seat belt, booster and helmet every time is safe behaviour in traffic."
+  },
+  "K:road-safety": {
+   "rows": [
+    {
+     "id": "GR.3.2.0.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Reading the pedestrian signal and crossing in the right steps is safe behaviour in road traffic."
+  },
+  "K:weather-ready": {
+   "rows": [
+    {
+     "id": "GR.3.2.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.7.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Choosing what to wear and the safe thing to do in each weather is caring for one's health; it prepares knowing the weather."
+  },
+  "K:safe-scientists": {
+   "rows": [
+    {
+     "id": "GR.3.2.6.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling safe from unsafe things to do in science is accident prevention while exploring."
+  },
+  "K:trusted-adults": {
+   "rows": [
+    {
+     "id": "GR.3.2.6.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the grown-ups who could help and checking first with one's grown-up is protecting oneself."
+  },
+  "K:what-makes-a-grown-up-trusted": {
+   "rows": [
+    {
+     "id": "GR.3.2.6.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling what a trusted grown-up does, never asking to keep a worrying secret, is protecting oneself."
+  },
+  "1:say-no-go-tell": {
+   "rows": [
+    {
+     "id": "GR.3.2.6.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Saying no, going away and telling a trusted adult when something feels unsafe is protecting oneself."
+  },
+  "K:my-home-address": {
+   "rows": [
+    {
+     "id": "GR.3.2.6.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Saying one's home address and whom to tell it when lost is a skill for one's own safety."
+  },
+  "K:sink-float": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding out which things float and which sink is an everyday experiment."
+  },
+  "K:magnets-push-and-pull": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Guessing, then testing, what a magnet pulls is an experiment with a hypothesis checked."
+  },
+  "K:push-pull": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling a push from a pull by trying is a first physical experience."
+  },
+  "K:push-strength": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Comparing a gentle and a hard push finds an if-then relation by trying."
+  },
+  "K:change-direction": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Showing how a push or a bump changes a ball's direction is a physical experiment."
+  },
+  "K:light-helps-us-see": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding that we see only with light and what gives light is exploring light, as with lamps and mirrors."
+  },
+  "K:sun-warms": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Feeling that the sunny side is warmer than the shade is observing a change and a difference in nature."
+  },
+  "K:make-shade": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Building a shade that slows an ice cube melting is building and inventing and observing a change of state."
+  },
+  "K:compare-ramps": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Testing two ramps the same way is building ramps and a fair experiment."
+  },
+  "K:ramp-to-target": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Building a ramp to hit a cup, testing it and changing it is building and inventing with construction materials."
+  },
+  "K:boat-problem": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Asking what a boat must do and what would make it work is asking one's own question and inventing a solution."
+  },
+  "K:boat-test": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Building and testing a boat and choosing a change is building and experimenting with materials."
+  },
+  "K:boat-compare": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Comparing two boats by how many pennies each held is comparing results of an experiment."
+  },
+  "K:animal-home": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Building a home that gives an animal food, water and a place to hide is building and knowing what an animal needs."
+  },
+  "K:predict-and-observe": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Predicting what happens to a bean, drawing it day by day and telling what one found is hypothesis, observation and recording."
+  },
+  "K:seed-journal": {
+   "rows": [
+    {
+     "id": "GR.3.2.0.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Watching a seed grow and recording changes day by day is following a life cycle over time and recording it."
+  },
+  "K:plant-needs": {
+   "rows": [
+    {
+     "id": "GR.3.2.0.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Knowing that plants need water and light to grow is knowledge for sowing, growing and caring for plants."
+  },
+  "K:animal-babies": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Matching animal babies and their parents is noticing animals and their life in nature."
+  },
+  "K:animal-food": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling what animals eat is knowing animals and the links between living things."
+  },
+  "K:animal-groups-homes": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Knowing pets, farm and wild animals and where animals live is knowledge of animals in nature."
+  },
+  "K:animals-change-land": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Matching a hole, an anthill or a nest to the animal that made it is noticing how living things shape their surroundings."
+  },
+  "K:living-nonliving": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling living from non-living things is the basic order of nature."
+  },
+  "K:natural-made": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling what nature made from what people made is the line between nature and technology."
+  },
+  "K:observe-rocks": {
+   "rows": [
+    {
+     "id": "GR.3.2.7.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Observing and describing rocks by size, shape, colour and texture is encountering nature and looking closely."
+  },
+  "K:day-night": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling what belongs to the day sky and to the night is noticing a regular process of nature."
+  },
+  "K:seasons": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Ordering the seasons and following a tree through the year is noticing the seasons and the rhythm of the year."
+  },
+  "K:weather-temperature": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Weather symbols, a week of weather and the thermometer are observing the weather and recording it with a measuring tool."
+  },
+  "K:wind-watch": {
+   "rows": [
+    {
+     "id": "GR.3.2.7.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Watching the wind each day and recording it is observing the weather over time and recording it."
+  },
+  "K:rain-gauge": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Reading a rain gauge and comparing days is using a measuring tool and comparing weather data."
+  },
+  "K:recycling": {
+   "rows": [
+    {
+     "id": "GR.3.2.7.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.7.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Knowing which bin each finished thing goes in is sorting waste and caring for the environment."
+  },
+  "K:good-science-listeners": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Asking \"How do you know?\" and telling what a friend noticed is the researchers' dialogue in which ideas are compared."
+  },
+  "K:inventions-and-scientists": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling how inventions such as the telephone, the wheelchair and the refrigerator help people is knowing what technical devices are for."
+  },
+  "K:what-a-model-shows": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling what a model shows and what it cannot do prepares understanding globes and models of nature."
+  },
+  "K:land-and-water": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Seeing on a globe that there is more water than land prepares knowing the earth."
+  },
+  "K:what-is-this-place-like": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Naming a place's land, water and weather prepares knowing landscapes in nature."
+  },
+  "K:hot-cold-places": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Seeing that a hot or cold place changes what people wear and do prepares understanding different ways of life."
+  },
+  "K:transport-flying": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Sorting land, water and air transport prepares knowing technical means of transport."
+  },
+  "K:long-ago-today": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Matching things from long ago to things that do the same job today prepares knowing how technology changes."
+  },
+  "K:turn-a-shape-into-a-picture": {
+   "rows": [
+    {
+     "id": "GR.3.2.5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Turning a starter shape into one's own picture is fantasy and creativity in pictorial design."
+  }
+ }
+}

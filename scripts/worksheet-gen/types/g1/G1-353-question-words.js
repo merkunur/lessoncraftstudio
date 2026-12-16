@@ -925,7 +925,8 @@ function buildSort(bank, d, loc, rng, data) {
           if (tiles.filter((x) => x.kind === 'what').length >= cfg.perBin) break;
           // sortWhatObjects (it / fr, 2026-09-29 native audit): a standalone animal tile under "Che cosa? / Quoi ?" is ambiguous -
           // many children answer "Chi ? / Qui ?" for an animal - so the What bin takes objects only
-          if (bank.sortWhatObjects && /animals/i.test(th.pic.theme)) continue;
+          // (2026-12-16, German review: der Wolf, die Eule answered both Wer? and Was?) every animal theme, not only *animals*
+          if (bank.sortWhatObjects && /animal|creature|bird|insect|bug|pet|ocean|sea_|reptile|amphib|dinosaur|fish|farm|zoo|forest/i.test(th.pic.theme + " " + th.key)) continue;
           const txt = tileTextOf(th, loc, bank);
           if (!okText(txt) || seen.has(nfd(txt))) continue;
           seen.add(nfd(txt));

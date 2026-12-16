@@ -57,7 +57,37 @@
      - **G2b readers DONE** (`04e10fd4d`, 180 live). Live list for build-hubs: query decks (language de, slug ~ '-k6(28|29|30|31)-')
        → JSONL {loc, slug, deck_id:'x-u<unit>', type, title} (`readers-de\b2b\live-de.jsonl`); German book pages are
        `/de/decks/lesehefte-k6xx-<unit>/` (served by nginx: check with --resolve to 127.0.0.1:443). NEXT G2c, then G2d.
-       SU-A Vorschule Sachthemen builder RUNNING (`vorschule-de\su\BUILD-BRIEF-SUA.md`, ids K-960+).
+     - **G5 build state 2026-12-16 evening (all uncommitted, all noindex pages LIVE):** published ydt (LIT-A 257), ydu
+       (SU-A 764), ydv (LIT-A2 309), ydw (K-563 5), ydx (KITA 300; K-985 waits for 5 Sankt Martin drawings, brief
+       `vorschule-de\kita\BRIEF-ART-KITA1.md`). Units WRITTEN in defs/de.json: de-literacy-vorschule (14/85) +
+       de-sachunterricht-vorschule (16/104) + plan-k-literacy, plan-k-sachunterricht (draft-defs `--routines`: a one-page
+       Angebot's routine is its second asset). Notes WRITTEN (notes/de-literacy-k.js 85, de-sachunterricht-k.js 104),
+       cites added (`vorschule-de\fix-defs-g5bc.js`), assembled: units.de.json 119 units / 693 lessons, unit gates pass.
+       Review RUNNING (`REVIEW-BRIEF-G5BC.md` → REVIEW-G5BC.tsv; also rules on 10 page defects the writer found) → one fixer.
+       Kita units: draft-defs clean except K-985 (write after the art); Kita list: K-541/K-547 (writing) swapped for
+       K-234/K-064. LIT-B builder RUNNING (`litb\BUILD-BRIEF-LITB.md`, G1-903…949, G2-887+, G3-970+). NEXT builders:
+       SU-B Klasse 1 (`sub\BUILD-BRIEF-SUB.md`, G1-950+), then SU-C (Kl. 2), SU-D (Kl. 3) by copy; de-math-k-1..3.
+       C2 after the units are assembled (breadth today: Kita 20-63 %, SN-SU 28 %, 0 rulings anywhere).
+       **Later 2026-12-16:** Vorschule review fixed (59 rows) + 47 live pages republished in place (de 45, sv K-745 2;
+       chain clean, identity PASS). LIT-B built, reviewed (39 rows), fixed; published ydy (323) with G1-493/495; K-985 drawn
+       (art KITA-1 installed, locked, backed up), published ydz (3); print-only map + assets rebuilt (143 = the known 13/locale).
+       Units: de-literacy-add placed (`scripts/units/year/place-add.de.js --plans --write`: 33 rows + 5 new units in the plans);
+       Kita units rebuilt by `scripts/units/year/kita-defs.de.js` (month, blocks, plan-p-theme) — 16 units lack a block:
+       Kita notes writer RUNNING (`kita\BRIEF-NOTES-KITA.md`: step 1 completes the blocks in the list, step 2 notes with
+       week/check). NEXT: LIT-add notes (`BRIEF-NOTES-LITADD.md`, 59 lessons) when a slot frees; SU-B builder RUNNING.
+       defs/de.json now 160 units; units.de.json still the 119-unit assembly until the notes are in.
+       **Evening 2026-12-16:** notes in for all (Kita 213 via `notes/de-theme-p.js`, LIT-add 58 via `notes/de-literacy-add.js`);
+       Kita pages chosen per lesson (`scripts/units/year/kita-pages.de.js` into the list, `kita-defs.de.js` rebuilds; never
+       4-juli/erntedankfest/farm_animals_bw); Kita review 357 rows + LIT-add notes applied; assemble 160 units / 964 lessons,
+       0 problems; units/gates: only P8 (43 sub-day packs: rebuild German week subs after SU-B/C/D place their lessons).
+       Live fixes republished in place today: K-989 «1 Punkt» (4), G2-311/G2-281 instructions + G1-375 no animal under
+       Was?/Cosa?/Quoi? (de 43, it 16, fr 16); chains clean, identity PASS. Server .publish-cli-staging cleaned (18 GB),
+       housekeeping step 2b expires per-wave copies. G2-384/386 (Lateinische Ausgangsschrift) taken out of de2-schreibschrift.
+       RUNNING: SU-B fixer (REVIEW-SUB.tsv 87 rows, `sub\BRIEF-SUB-FIX.md`; G1-953 swimwear only, never unclothed).
+       NEXT: SU-B drawings (slots) → publish SU-B Level Set → place SU-B rows (place-add.de.js pattern for de-sachunterricht-add
+       grade 1) → SU-C (`suc\BUILD-BRIEF-SUC.md` drafted) → SU-D → C2 rulings → German week subs + checks → visible → deploy.
+       NOTHING of G5 committed yet: commit with the SU-B fix (explicit paths; never .draft-*, never audit-results/mobile).
+       ⚠ Never re-run the adaptation's `lit/build.js`: the lists now point at the built German types; it would undo that.
    - (G4) Re-measure: status.js, coverage, gate-visible, judge the German homepage + hubs at 360-1366; LOG; START HERE.
    **Readers publish recipe (any language):** generate `wave-rdr-<l>` → screen gate (a protocol-timeout crash = a busy
    machine, rerun) → scp to `/var/www/lcs-media/_staging/rdr/` → publish-wave dry run → delete the ZIPs named in the

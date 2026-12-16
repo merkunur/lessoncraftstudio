@@ -8240,7 +8240,7 @@
   },
   "K-745": {
     "title": "Autumn Walk: What We Found (Swedish)",
-    "instruction": "Check what you find. Then check: is it a leaf or a seed?"
+    "instruction": "Check what you find. Then check: is it a leaf, a seed or a cone?"
   },
   "K-746": {
     "title": "Allemansrätten: May I Do That? (Swedish)",
@@ -9921,8 +9921,7 @@
   "G3-955": {
     "title": "Harmful to How We Think, Feel, and Get Along",
     "instruction": "Read each effect. Circle mental health or social health."
-  }
-,
+  },
   "K-870": {
     "title": "I Keep Trying",
     "instruction": "Listen to the story. Circle the words that help you keep trying. Draw a hard thing you kept trying to do."
@@ -10138,5 +10137,493 @@
   "G3-969": {
     "title": "Bullying and Cyberbullying: What to Do",
     "instruction": "Circle helpful or not helpful."
+  },
+  "K-903": {
+    "title": "What Do You Hear? Noises (German)",
+    "instruction": "Listen carefully. What makes this noise? Circle the right picture."
+  },
+  "K-904": {
+    "title": "Long Words, Short Words (German)",
+    "instruction": "Say and clap both words. Circle the longer word. Careful: a big thing can have a short word!"
+  },
+  "K-905": {
+    "title": "Print Around Us (German)",
+    "instruction": "What does it say? Listen and join the writing to its picture."
+  },
+  "K-906": {
+    "title": "One Thing, Many Languages (German)",
+    "instruction": "Say each word in German and then in your language. A grown-up writes your word down."
+  },
+  "K-907": {
+    "title": "I Tell, You Write (German)",
+    "instruction": "Draw two pictures: what came first, what came next? Tell it. A grown-up writes it down."
+  },
+  "K-908": {
+    "title": "Robot Talk: First Sound and the Rest (German)",
+    "instruction": "The robot speaks very slowly. Put the word together and circle the picture."
+  },
+  "K-909": {
+    "title": "One Word, Two Pictures (German Teekesselchen)",
+    "instruction": "Listen to the word. Join the two pictures that have the same name. One picture has no partner."
+  },
+  "K-910": {
+    "title": "Nursery Rhymes: Clap and Rhyme (German)",
+    "instruction": "Say the rhyme and clap along. Join the rhyming pictures at the top. Circle the picture that rhymes at the bottom."
+  },
+  "K-911": {
+    "title": "How Many Words Are in the Sentence? (German)",
+    "instruction": "Listen to the sentence and clap for each word. Color one box for each word."
+  },
+  "K-912": {
+    "title": "Syllable Games (German)",
+    "instruction": "Listen to the long word. Leave out the first part. Circle the picture of what is left."
+  },
+  "K-913": {
+    "title": "Find It in the Picture Dictionary (German)",
+    "instruction": "Listen for the first sound. On which page of the picture dictionary is the picture? Circle the page."
+  },
+  "K-914": {
+    "title": "Same or Different? Listen Closely (German)",
+    "instruction": "Listen to the two words. If they sound the same, circle the same shapes. If they sound different, circle the different shapes."
+  },
+  "K-915": {
+    "title": "Two Words Make One New Word (German)",
+    "instruction": "Say the two words quickly one after the other. Circle the picture of the new word."
+  },
+  "K-916": {
+    "title": "Sounds with Blocks (German)",
+    "instruction": "Listen to the sounds and circle the picture. Say the picture words at the bottom very slowly and color one box for each sound."
+  },
+  "K-917": {
+    "title": "Left to Right, Top to Bottom (German)",
+    "instruction": "Point along. Color the start dot green and the end dot red. Trace the arrows."
+  },
+  "K-918": {
+    "title": "One Spoken Word, One Written Word (German)",
+    "instruction": "Circle the word in each row. Listen to the sentence and fill in a dot under each word."
+  },
+  "K-919": {
+    "title": "My Favourite Book, Because … (German)",
+    "instruction": "Draw the cover of your favourite book and what happens in it. Circle why you like it."
+  },
+  "K-920": {
+    "title": "Something I Did: Draw and Tell (German)",
+    "instruction": "Draw what happened first and what happened next. Circle how you felt. Tell a friend."
+  },
+  "K-978": {
+    "title": "What We Do in Our Family (German)",
+    "instruction": "Draw a line from each thing to the family picture where it belongs."
+  },
+  "K-979": {
+    "title": "Who Makes It? Who Helps Us? (German)",
+    "instruction": "Draw a line from each worker to what they make or do."
+  },
+  "K-980": {
+    "title": "Land and Water on the Globe (German)",
+    "instruction": "Color the water blue and the land green. Is there more water or more land?"
+  },
+  "K-983": {
+    "title": "My Address (German)",
+    "instruction": "Listen to the box. Circle the right pictures. Fill in your card with a grown-up."
+  },
+  "K-982": {
+    "title": "What Is This Place Like? (German)",
+    "instruction": "Listen. Circle the picture, land or water, or the place."
+  },
+  "K-981": {
+    "title": "Our Kita From Above (German)",
+    "instruction": "Look at the map of the Kita. Circle the right room."
+  },
+  "K-960": {
+    "title": "Our Group Rules (German)",
+    "instruction": "Is it OK or Stop? Check one for each card."
+  },
+  "K-961": {
+    "title": "Who Helps Us in the Kita? (German)",
+    "instruction": "Listen carefully: who helps? Draw a line from each sentence to the person who helps."
+  },
+  "K-962": {
+    "title": "Our Tree Through the Year (German)",
+    "instruction": "Match each tree to its season. Draw our tree in each season and check what you see."
+  },
+  "K-963": {
+    "title": "How Animals Get Ready for Winter (German)",
+    "instruction": "What does the animal do in winter? Draw a line. Then check the animals that stay here in winter."
+  },
+  "K-964": {
+    "title": "Harvest Festival: Where It Grew (German)",
+    "instruction": "Where did it grow? Check one. Then color it."
+  },
+  "K-965": {
+    "title": "Festivals in Our Families (German)",
+    "instruction": "Which festival does it belong to? Draw a line. Circle a festival your family celebrates."
+  },
+  "K-966": {
+    "title": "Our Children's Conference: We Vote (German)",
+    "instruction": "Count the dots of three choices. For each question, check the choice with the most dots."
+  },
+  "K-967": {
+    "title": "Shadow Play With a Flashlight (German)",
+    "instruction": "Draw the shadow on the wall. Check which side it is on."
+  },
+  "K-968": {
+    "title": "Brushing Teeth Morning and Evening (German)",
+    "instruction": "Write 1 to 4 in the boxes. For one week, color a tooth each morning and each evening."
+  },
+  "K-969": {
+    "title": "We Eat Together: Setting the Table (German)",
+    "instruction": "Write 1 to 4 in the boxes. Check where each thing goes on the place mat."
+  },
+  "K-970": {
+    "title": "Getting Help: Emergency Number 112 (German)",
+    "instruction": "Is it an emergency? Check one. Then check the emergency number."
+  },
+  "K-971": {
+    "title": "Watching and Caring for Animals Gently (German)",
+    "instruction": "How do you treat the animal well? Only one of three sentences is right. Check it."
+  },
+  "K-972": {
+    "title": "Sow, Water, Harvest in the Kita Garden (German)",
+    "instruction": "Write 1 to 4 in the boxes. Check each day you watered."
+  },
+  "K-973": {
+    "title": "Small Animals in the Garden (German)",
+    "instruction": "How many legs does the animal have? Check one. Then check the animals you found."
+  },
+  "K-974": {
+    "title": "Which Boat Carries More? (German)",
+    "instruction": "Count the marbles in each boat. Check the boat that carried more. Color boxes in the test."
+  },
+  "K-975": {
+    "title": "Electricity Detectives (German)",
+    "instruction": "Does it need electricity? Check one. Then check where the electricity comes from."
+  },
+  "K-976": {
+    "title": "Repair Instead of Throwing Away (German)",
+    "instruction": "Listen carefully: what can you fix it with? Draw a line."
+  },
+  "K-977": {
+    "title": "My Way to School: Practice (German)",
+    "instruction": "Do you cross the street here? Check yes or no. Color the way green and circle the crosswalk."
+  },
+  "K-921": {
+    "title": "My Name: Letters That Are Mine (German)",
+    "instruction": "Draw yourself. Find all the letters of your name and color them. Write your name in the boxes."
+  },
+  "K-922": {
+    "title": "Hello, My Name Is …: Greet, Ask and Tell (German)",
+    "instruction": "Listen: does the sentence fit? Color the thumb up or the thumb down."
+  },
+  "K-923": {
+    "title": "Our Talking Rules in Circle Time (German)",
+    "instruction": "Look at the child on the right. Does it keep our rules? Color the thumb up or the thumb down."
+  },
+  "K-924": {
+    "title": "Listening with Eyes, Ears and Body (German)",
+    "instruction": "Listen to the sentence. What helps you listen? Color the dot under the picture."
+  },
+  "K-925": {
+    "title": "A Book from Front to Back: Cover and Back (German)",
+    "instruction": "Listen to the question. Circle the part of the book."
+  },
+  "K-926": {
+    "title": "A New Word from the Picture Book (German)",
+    "instruction": "Listen to the sentence. Circle the picture of the new word."
+  },
+  "K-927": {
+    "title": "The Story Hand: Who? Where? What Happened? (German)",
+    "instruction": "Draw what you did. Tell it with the story hand: one finger for each question."
+  },
+  "K-928": {
+    "title": "I Show and Tell: Riddles (German)",
+    "instruction": "Listen to all the clues. Circle the thing that fits every clue."
+  },
+  "K-929": {
+    "title": "Ask, Answer and Ask Again (German)",
+    "instruction": "Listen to what the child tells. Circle the number of the question that fits."
+  },
+  "K-930": {
+    "title": "Quiet Voice, Loud Voice (German)",
+    "instruction": "Which voice fits here? Color the dot under it."
+  },
+  "K-931": {
+    "title": "I Feel …, Because … (German)",
+    "instruction": "Listen to the sentence. Which feeling fits? Color the dot under it and say the whole sentence."
+  },
+  "K-932": {
+    "title": "Who Can Help Me? I Ask for Help (German)",
+    "instruction": "Who can help you? Color the dot under the person."
+  },
+  "K-933": {
+    "title": "Listen and Color: a Coloring Dictation (German)",
+    "instruction": "Listen carefully: every task has two parts. Color what you hear."
+  },
+  "K-934": {
+    "title": "Listen and Do It: Step by Step (German)",
+    "instruction": "Listen to all three steps to the end. Then do them in order."
+  },
+  "K-935": {
+    "title": "Walk, Creep, Hop: Acting Out Movements (German)",
+    "instruction": "Act out the movement. Circle the animal that moves like that."
+  },
+  "K-936": {
+    "title": "Quiet Things and Loud Things (German)",
+    "instruction": "Loud or quiet? Soft or hard? Color the dot under it."
+  },
+  "K-937": {
+    "title": "Say More: Making Sentences Longer (German)",
+    "instruction": "Circle one picture in each column. Say a long sentence: who plays with what, and where?"
+  },
+  "K-938": {
+    "title": "Story, Poem or Fact Book? (German)",
+    "instruction": "Listen. What is it? Color the dot under the sign that fits."
+  },
+  "K-939": {
+    "title": "Fairy Tale, Fable or Nursery Rhyme? (German)",
+    "instruction": "Listen: fairy tale, fable or nursery rhyme? Color the dot under it."
+  },
+  "K-940": {
+    "title": "What Will Happen? Predict and Find Clues (German)",
+    "instruction": "Look at the clue and listen. What will happen? Circle it."
+  },
+  "K-941": {
+    "title": "Retelling: Beginning, Middle, End (German)",
+    "instruction": "What happens first? Write 1, 2, 3, 4 in the boxes. Retell the fairy tale."
+  },
+  "K-942": {
+    "title": "What Is the Problem? How Is It Solved? (German)",
+    "instruction": "Listen to the story. What solves the problem? Circle it."
+  },
+  "K-943": {
+    "title": "Comparing Two Fairy Tales (German)",
+    "instruction": "Little Red Riding Hood, the seven little goats or both? Color the dot under it."
+  },
+  "K-944": {
+    "title": "Puppet Play: Who Plays Along? (German)",
+    "instruction": "Who says that? Color the dot under the animal."
+  },
+  "K-945": {
+    "title": "What Do We Learn from the Fact Book? (German)",
+    "instruction": "Listen to the fact text. Circle the answer."
+  },
+  "K-946": {
+    "title": "Pictures That Explain Something (German)",
+    "instruction": "Follow the arrow with your finger. Circle the right number."
+  },
+  "K-947": {
+    "title": "Step by Step: a Picture How-To (German)",
+    "instruction": "Listen to the steps. Write 1, 2, 3, 4 in the boxes under the pictures."
+  },
+  "K-948": {
+    "title": "Picture Book, Screen, Audiobook (German)",
+    "instruction": "Picture book, film or audiobook? Listen and color the dot."
+  },
+  "K-949": {
+    "title": "What Does the Poster Want from Me? (German)",
+    "instruction": "What does the poster want? Circle what we should do."
+  },
+  "K-950": {
+    "title": "Our Project: Ask, Search, Find, Show (German)",
+    "instruction": "Circle your topic and where we look. Draw what we found out."
+  },
+  "K-951": {
+    "title": "I Choose a Book (German)",
+    "instruction": "Listen to the wish. Circle the book that fits."
+  },
+  "K-984": {
+    "title": "Harvest Table: What Is in the Basket? (German)",
+    "instruction": "Count only the kind you are asked about. Circle the number."
+  },
+  "K-985": {
+    "title": "Saint Martin Shares His Cloak: Story Order (German)",
+    "instruction": "Cut out the four pictures. Glue them in the right order."
+  },
+  "K-986": {
+    "title": "Lantern Patterns: What Comes Next? (German)",
+    "instruction": "Which lantern comes next? These patterns use three lanterns. Check it and draw it in the question mark."
+  },
+  "K-987": {
+    "title": "We Bake Biscuits: What Comes First? (German)",
+    "instruction": "What comes first? Cut out the five pictures and glue them in order."
+  },
+  "K-988": {
+    "title": "The Advent Wreath: How Many Candles Burn? (German)",
+    "instruction": "Count the burning candles. Then draw as many flames as the die shows."
+  },
+  "K-989": {
+    "title": "Nikolaus: Which Boots Belong Together? (German)",
+    "instruction": "Join the five pairs of boots. Look at the color and the pattern."
+  },
+  "K-990": {
+    "title": "Tracks in the Snow: Who Was Here? (German)",
+    "instruction": "Who was here? Join the five tracks to the animals and the child."
+  },
+  "K-991": {
+    "title": "Getting Dressed: What Goes On First? (German)",
+    "instruction": "What do you put on first? Write the order for the bottom half and for the top half."
+  },
+  "K-992": {
+    "title": "The Carnival Mask: Draw the Other Half (German)",
+    "instruction": "Which half fits? Look where the shapes are. Check it and draw the other half the same way."
+  },
+  "K-993": {
+    "title": "Carnival Picture Cards (German)",
+    "instruction": "Say the names on the eight cards and cut them out. Check what belongs to carnival."
+  },
+  "K-994": {
+    "title": "What Does the Fire Brigade Need? (German)",
+    "instruction": "Who needs it: the fire brigade or the bakery? Check."
+  },
+  "K-995": {
+    "title": "Easter Eggs With Patterns (German)",
+    "instruction": "What comes next? Look closely, the patterns are longer. Check it and draw it in the circle."
+  },
+  "K-996": {
+    "title": "From Caterpillar to Butterfly (German)",
+    "instruction": "Cut out the four pictures and glue them in the circle: from egg to butterfly."
+  },
+  "K-997": {
+    "title": "Be Seen: Who Shines in the Dark? (German)",
+    "instruction": "Who is easier to see in the dark? Check. Then check what helps you be seen."
+  },
+  "K-998": {
+    "title": "Forest Bingo: What Do You Find? (German)",
+    "instruction": "Take the card to the forest. Check what you find in the nine fields. Call out: Bingo!"
+  },
+  "G1-903": {
+    "title": "Word Spaces: a Finger Between the Words (German)",
+    "instruction": "Draw lines between the words. Count the words. Copy three sentences with a finger space."
+  },
+  "G2-887": {
+    "title": "Story or Fact Text? (German)",
+    "instruction": "Read the texts and tick the kind. Tick how you can tell."
+  },
+  "G2-888": {
+    "title": "How a Story Begins and Ends (German)",
+    "instruction": "Read the middle. Choose from four: which beginning, which ending fits?"
+  },
+  "G2-889": {
+    "title": "Two Versions of a Fairy Tale (German)",
+    "instruction": "Read both versions. Tick: Grimm, Perrault or both?"
+  },
+  "G2-890": {
+    "title": "Look It Up: Guide Words and Base Form (German)",
+    "instruction": "Look at the second, then the third letter. Write the page."
+  },
+  "G2-891": {
+    "title": "Words Ending in -el, -er and -en (German)",
+    "instruction": "Say the word in syllables. Write the ending: el, er or en."
+  },
+  "G2-892": {
+    "title": "The Expansion Test: More Exact Sentences (German)",
+    "instruction": "Tick: does the word group answer where, when or how? Make the sentence more exact."
+  },
+  "G3-970": {
+    "title": "Sayings: What Do They Mean? (German)",
+    "instruction": "Read closely. Tick from three answers what the saying means."
+  },
+  "G3-971": {
+    "title": "Joining Sentences: und, aber, weil, denn (German)",
+    "instruction": "Tick the joining word that fits from three. Watch the verb."
+  },
+  "G3-972": {
+    "title": "ABC Order by the Third Letter (German)",
+    "instruction": "Number the four words of each row in ABC order."
+  },
+  "G3-973": {
+    "title": "Unknown Words: Make Them Clear from the Text (German)",
+    "instruction": "Read the text closely. Tick from three answers what the red word means."
+  },
+  "G3-974": {
+    "title": "Notes: Write Them Down and Sort Them (German)",
+    "instruction": "Read the fact text. Sort each note under one of four headings."
+  },
+  "G3-975": {
+    "title": "Map, Chart and Text: Putting Information Together (German)",
+    "instruction": "Read the text and the map. Write the square or circle."
+  },
+  "G3-976": {
+    "title": "Listening: Hear What Matters Most (German)",
+    "instruction": "Listen twice. Tick the main idea and check six sentences."
+  },
+  "G3-977": {
+    "title": "Sentence Starters That Move the Story On (German)",
+    "instruction": "Put in the sentence starters. Rewrite a «Dann» text with other starters."
+  },
+  "G3-978": {
+    "title": "Fables: What Do We Learn? (German)",
+    "instruction": "Read the fable. Tick the lesson from three. Circle the traits."
+  },
+  "G3-979": {
+    "title": "Fairy Tale, Fable or Legend? (German)",
+    "instruction": "Tick which feature belongs to which kind. Read the texts and tick."
+  },
+  "G3-980": {
+    "title": "Places in Stories: Forest, Castle, Cave, Mountain and Sea (German)",
+    "instruction": "Circle the place. Tick what could happen at a place."
+  },
+  "G3-981": {
+    "title": "Two Books by One Author (German)",
+    "instruction": "Compare the two books. Tick what is typical of the author."
+  },
+  "G3-982": {
+    "title": "Reading a Whole Book: My Reading Log (German)",
+    "instruction": "Write what happened. Draw and describe your favourite character."
+  },
+  "G3-983": {
+    "title": "Writing an Elfchen Poem (German)",
+    "instruction": "Count the words: which poem keeps the plan? Write an Elfchen."
+  },
+  "G3-984": {
+    "title": "Adjectives with -ig and -lich (German)",
+    "instruction": "Make an adjective from the noun in brackets. Write it in the gap."
+  },
+  "G3-985": {
+    "title": "The Noun Staircase: Spot Nouns, Write Them with a Capital (German)",
+    "instruction": "Build two noun staircases. Circle the noun and copy correctly."
+  },
+  "G3-986": {
+    "title": "Comparing Languages: One Word in Many Languages (German)",
+    "instruction": "Write each word in the right row: English, Dutch, Swedish."
+  },
+  "G1-950": {
+    "title": "My Emergency Card (German)",
+    "instruction": "Read the box. Find the phone number. Fill in your card with a grown-up."
+  },
+  "G1-951": {
+    "title": "Conifers: Spruce, Pine and Fir (German)",
+    "instruction": "Match each twig and each cone to its tree."
+  },
+  "G1-952": {
+    "title": "Birds That Fly South and Birds That Stay (German)",
+    "instruction": "Does the bird fly away in autumn or stay here? Check."
+  },
+  "G1-953": {
+    "title": "My Body Belongs to Me: Naming Body Parts (German)",
+    "instruction": "Write the right number by each word. Check true or false."
+  },
+  "G1-954": {
+    "title": "My Healthy School Snack Box (German)",
+    "instruction": "Check which part of the food circle each food belongs to."
+  },
+  "G1-955": {
+    "title": "Sowing and Planting: Steps and Garden Tools (German)",
+    "instruction": "Match each garden tool to its name. Number the steps of sowing."
+  },
+  "G1-956": {
+    "title": "Advent, St. Nicholas and Christmas (German)",
+    "instruction": "Put the days in order. Match each custom to its festival."
+  },
+  "G1-957": {
+    "title": "Birds at the Bird Feeder (German)",
+    "instruction": "Use the bird key. Check which bird it is. Count the birds at the feeder."
+  },
+  "G1-958": {
+    "title": "Books, Audio Stories, Tablets: Media in My Day (German)",
+    "instruction": "Is it to listen to, to read on paper or with a screen? Check."
+  },
+  "G1-959": {
+    "title": "Places in Our Town (German)",
+    "instruction": "Match each place to what people do there."
   }
 }

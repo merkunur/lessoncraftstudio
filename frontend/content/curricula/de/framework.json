@@ -36,6 +36,63 @@
    "ids": "this registry's own (the document numbers only its chapters): area, group of standards, standard, in the order of the document",
    "citation": "Bildungsstandards für das Fach Mathematik Primarbereich. Beschluss der Kultusministerkonferenz vom 15.10.2004, i.d.F. vom 23.06.2022. Kultusministerkonferenz.",
    "checkedAgainstPdf": "65 of 65 standards found in a second reading of the PDF; the chapter's 65 bullets are all there"
+  },
+  {
+   "key": "jfmk-gemeinsamer-rahmen",
+   "short": "Gemeinsamer Rahmen (JFMK/KMK)",
+   "title": "Gemeinsamer Rahmen der Länder für die frühe Bildung in Kindertageseinrichtungen",
+   "publisher": "Jugend- und Familienministerkonferenz (JFMK) und Kultusministerkonferenz (KMK); veröffentlicht vom Sekretariat der Kultusministerkonferenz",
+   "year": "2022",
+   "officialDocument": "https://www.kmk.org/fileadmin/veroeffentlichungen_beschluesse/2004/2004_06_03-Fruehe-Bildung-Kindertageseinrichtungen.pdf",
+   "readFrom": "https://www.kmk.org/fileadmin/veroeffentlichungen_beschluesse/2004/2004_06_03-Fruehe-Bildung-Kindertageseinrichtungen.pdf",
+   "accessed": "2026-12-16",
+   "sha256": "ec1d9607089830fb340f8a12ecbad8e73cf2ae0e4a3ca254f4311a4a161ca37c",
+   "version": "Beschluss der JMK vom 13./14.05.2004 und Beschluss der KMK vom 03./04.06.2004 i. d. F. vom 06.05.2021 (JFMK) und 24.03.2022 (KMK)",
+   "band": "the Kita years from age 3 to school entry, the Vorschuljahr included: grade P; the sentence on infants (3.2.1) and section 3.3.3 (children under three) are left out; the Hort is not read",
+   "ids": "the section numbers 3.2.1 … 3.2.7 are the plan's own (3.2.0 = the opening of 3.2, the \"Erfahrungsfeld Lebenspraxis\"); the number of an objective inside its section is this registry's",
+   "objectives": "the plan is prose: the sentences of each Bildungsbereich that state a content the child learns, does or develops, each read whole from the PDF; sentences about settings, staff, parents and reasons are not objectives",
+   "citation": "Gemeinsamer Rahmen der Länder für die frühe Bildung in Kindertageseinrichtungen. Beschluss der JMK vom 13./14.05.2004 und Beschluss der KMK vom 03./04.06.2004 i. d. F. vom 06.05.2021 (JFMK) und 24.03.2022 (KMK). Kultusministerkonferenz.",
+   "checkedAgainstPdf": "43 objective sentences read whole from chapter 3.2 of the PDF, each under the heading of its section (titles checked against the table of contents); 43 found again in a second reading of the PDF (pdftotext's plain mode)",
+   "subject": "preschool",
+   "part": "every other Bildungsbereich"
+  },
+  {
+   "key": "jfmk-gemeinsamer-rahmen-arts",
+   "short": "Gemeinsamer Rahmen (JFMK/KMK)",
+   "title": "Gemeinsamer Rahmen der Länder für die frühe Bildung in Kindertageseinrichtungen",
+   "publisher": "Jugend- und Familienministerkonferenz (JFMK) und Kultusministerkonferenz (KMK); veröffentlicht vom Sekretariat der Kultusministerkonferenz",
+   "year": "2022",
+   "officialDocument": "https://www.kmk.org/fileadmin/veroeffentlichungen_beschluesse/2004/2004_06_03-Fruehe-Bildung-Kindertageseinrichtungen.pdf",
+   "readFrom": "https://www.kmk.org/fileadmin/veroeffentlichungen_beschluesse/2004/2004_06_03-Fruehe-Bildung-Kindertageseinrichtungen.pdf",
+   "accessed": "2026-12-16",
+   "sha256": "ec1d9607089830fb340f8a12ecbad8e73cf2ae0e4a3ca254f4311a4a161ca37c",
+   "version": "Beschluss der JMK vom 13./14.05.2004 und Beschluss der KMK vom 03./04.06.2004 i. d. F. vom 06.05.2021 (JFMK) und 24.03.2022 (KMK)",
+   "band": "the Kita years from age 3 to school entry, the Vorschuljahr included: grade P; the sentence on infants (3.2.1) and section 3.3.3 (children under three) are left out; the Hort is not read",
+   "ids": "the section numbers 3.2.1 … 3.2.7 are the plan's own (3.2.0 = the opening of 3.2, the \"Erfahrungsfeld Lebenspraxis\"); the number of an objective inside its section is this registry's",
+   "objectives": "the plan is prose: the sentences of each Bildungsbereich that state a content the child learns, does or develops, each read whole from the PDF; sentences about settings, staff, parents and reasons are not objectives",
+   "citation": "Gemeinsamer Rahmen der Länder für die frühe Bildung in Kindertageseinrichtungen. Beschluss der JMK vom 13./14.05.2004 und Beschluss der KMK vom 03./04.06.2004 i. d. F. vom 06.05.2021 (JFMK) und 24.03.2022 (KMK). Kultusministerkonferenz.",
+   "checkedAgainstPdf": "43 objective sentences read whole from chapter 3.2 of the PDF, each under the heading of its section (titles checked against the table of contents); 43 found again in a second reading of the PDF (pdftotext's plain mode)",
+   "subject": "arts",
+   "part": "the aesthetic Bildungsbereiche (music, art, dance, theatre): listed, not owed"
+  },
+  {
+   "key": "jfmk-gemeinsamer-rahmen-pe",
+   "short": "Gemeinsamer Rahmen (JFMK/KMK)",
+   "title": "Gemeinsamer Rahmen der Länder für die frühe Bildung in Kindertageseinrichtungen",
+   "publisher": "Jugend- und Familienministerkonferenz (JFMK) und Kultusministerkonferenz (KMK); veröffentlicht vom Sekretariat der Kultusministerkonferenz",
+   "year": "2022",
+   "officialDocument": "https://www.kmk.org/fileadmin/veroeffentlichungen_beschluesse/2004/2004_06_03-Fruehe-Bildung-Kindertageseinrichtungen.pdf",
+   "readFrom": "https://www.kmk.org/fileadmin/veroeffentlichungen_beschluesse/2004/2004_06_03-Fruehe-Bildung-Kindertageseinrichtungen.pdf",
+   "accessed": "2026-12-16",
+   "sha256": "ec1d9607089830fb340f8a12ecbad8e73cf2ae0e4a3ca254f4311a4a161ca37c",
+   "version": "Beschluss der JMK vom 13./14.05.2004 und Beschluss der KMK vom 03./04.06.2004 i. d. F. vom 06.05.2021 (JFMK) und 24.03.2022 (KMK)",
+   "band": "the Kita years from age 3 to school entry, the Vorschuljahr included: grade P; the sentence on infants (3.2.1) and section 3.3.3 (children under three) are left out; the Hort is not read",
+   "ids": "the section numbers 3.2.1 … 3.2.7 are the plan's own (3.2.0 = the opening of 3.2, the \"Erfahrungsfeld Lebenspraxis\"); the number of an objective inside its section is this registry's",
+   "objectives": "the plan is prose: the sentences of each Bildungsbereich that state a content the child learns, does or develops, each read whole from the PDF; sentences about settings, staff, parents and reasons are not objectives",
+   "citation": "Gemeinsamer Rahmen der Länder für die frühe Bildung in Kindertageseinrichtungen. Beschluss der JMK vom 13./14.05.2004 und Beschluss der KMK vom 03./04.06.2004 i. d. F. vom 06.05.2021 (JFMK) und 24.03.2022 (KMK). Kultusministerkonferenz.",
+   "checkedAgainstPdf": "43 objective sentences read whole from chapter 3.2 of the PDF, each under the heading of its section (titles checked against the table of contents); 43 found again in a second reading of the PDF (pdftotext's plain mode)",
+   "subject": "pe",
+   "part": "movement: listed, not owed"
   }
  ],
  "nodes": [
@@ -1908,6 +1965,406 @@
    "grade": "1-4",
    "parent": "M.5.2",
    "text": "schätzen Chancen für das Eintreten von Ereignissen bei alltäglichen Phänomenen oder einfachen Zufallsexperimenten ein und vergleichen (z. B. \"ist wahrscheinlicher als\", „hat größere Chancen als“) diese datenbasiert."
+  },
+  {
+   "id": "GR.3.2.0",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "area",
+   "grade": "P",
+   "text": "Erfahrungsfeld Lebenspraxis"
+  },
+  {
+   "id": "GR.3.2.0.1",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.0",
+   "text": "Bei der Gestaltung des pädagogischen Alltags sollen die Kinder in alltägliche, lebenspraktische Tätigkeiten mitgenommen und einbezogen werden und es soll ihnen so ein breitgefächertes Basiswissen eröffnet werden, das zu einer erfolgreichen Bewältigung des Lebens beiträgt."
+  },
+  {
+   "id": "GR.3.2.0.2",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.0",
+   "text": "Beispielhaft ist die Teilhabe an hauswirtschaftlichen und betriebswirtschaftlichen Abläufen zu nennen, wie etwa der Einkauf und die Zubereitung von Lebensmitteln sowie der Anbau von Gemüse."
+  },
+  {
+   "id": "GR.3.2.0.3",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.0",
+   "text": "Lebenspraktische Kompetenzen sind auch außerhalb der Einrichtung einzuüben, wie z.B. die Vermittlung sicheren Verhaltens im Straßenverkehr."
+  },
+  {
+   "id": "GR.3.2.0.4",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.0",
+   "text": "Zu den lebenspraktischen Kompetenzbereichen zählen ferner Körper- und Zahnhygiene."
+  },
+  {
+   "id": "GR.3.2.1",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "area",
+   "grade": "P",
+   "text": "Alltagsintegrierte sprachliche Bildung und Kommunikation"
+  },
+  {
+   "id": "GR.3.2.1.1",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.1",
+   "text": "Die entwicklungsgerechte Unterstützung des Spracherwerbs aller Kinder hat zum Ziel, dass das Kind sein Denken sinnvoll und differenziert ausdrückt."
+  },
+  {
+   "id": "GR.3.2.1.2",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.1",
+   "text": "Zentraler Bestandteil sprachlicher Bildung sind positive Erfahrungen der Kinder rund um Buch-, Erzähl- und Schriftkultur (early literacy)."
+  },
+  {
+   "id": "GR.3.2.1.3",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.1",
+   "text": "Bevor in der Primarstufe der systematische Schriftspracherwerb beginnt, werden in der basalen und elementaren Bildungsphase bereits komplexe Voraussetzungen für das erfolgreiche Lesen- und Schreibenlernen angelegt."
+  },
+  {
+   "id": "GR.3.2.1.4",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.1",
+   "text": "Dabei wird in der sprachlichen Interaktion zunehmende Unabhängigkeit gewonnen, Sprache wird kreativ gebraucht, Wörter erfunden, neue Wörter gelernt, Handlungen werden mit Sprache begleitet."
+  },
+  {
+   "id": "GR.3.2.2",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "area",
+   "grade": "P",
+   "text": "Personale und sozial-emotionale Entwicklung, Werteorientierung und Religiösität, kultursensitive Kompetenzen"
+  },
+  {
+   "id": "GR.3.2.2.1",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.2",
+   "text": "Zur Unterstützung der personalen Entwicklung des Kindes gehört die Stärkung seines Selbstkonzepts, die Stärkung seiner Persönlichkeit durch die Förderung von Kognition und Motivation, körperlicher Entwicklung, Gesundheit und Wohlergehen in einem sehr umfassenden Sinne (körperlich, seelisch, durch Entspannung, ausreichend Bewegung, gesunder Ernährung etc.)."
+  },
+  {
+   "id": "GR.3.2.2.2",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.2",
+   "text": "Um ein verantwortungsvolles Mitglied der Gesellschaft zu werden, sich sozial zugehörig zu fühlen und sich als Individuum positiv zu erleben, benötigt das Kind sozial-emotionale Kompetenzen, Empathie und Selbstregulation sowie orientierendes Wissen."
+  },
+  {
+   "id": "GR.3.2.2.3",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.2",
+   "text": "Zur Wertebildung und -erziehung gehören die Auseinandersetzung und Identifikation mit den geltenden Werten und Normen der demokratischen Gesellschaft sowie die Thematisierung religiöser und interreligiöser Fragen."
+  },
+  {
+   "id": "GR.3.2.2.4",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.2",
+   "text": "Der Erwerb kultursensitiver Kompetenzen und die Auseinandersetzung mit gesellschaftlich grundlegenden Werten und Prinzipien sind in einer zunehmend global ausgerichteten Welt und einer von Vielfalt und Diversität geprägten Gesellschaft unabdingbar für die Entwicklung eines vorurteilsbewussten Selbstverständnisses."
+  },
+  {
+   "id": "GR.3.2.2.5",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.2",
+   "text": "Dazu zählt auch die Toleranz gegenüber verschiedenen familiären Lebensformen und sexueller Vielfalt in unserer Gesellschaft."
+  },
+  {
+   "id": "GR.3.2.3",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "area",
+   "grade": "P",
+   "text": "MINT – Mathematik, Informatik, Naturwissenschaft und Technik"
+  },
+  {
+   "id": "GR.3.2.3.1",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.3",
+   "text": "Deshalb sollten die kindliche Neugier und der natürliche Forschergeist der Kinder, sich mit naturwissenschaftlichen Erscheinungen auseinanderzusetzen, entwicklungsgemäß gefördert werden."
+  },
+  {
+   "id": "GR.3.2.3.2",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.3",
+   "text": "Kinder hinterfragen Beobachtetes und fordern Antworten auf Unerklärliches ein."
+  },
+  {
+   "id": "GR.3.2.3.3",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.3",
+   "text": "Bereits früh entwickeln Kinder zudem ein natürliches Interesse und Verständnis für Zahlen, Mengen und geometrische Formen."
+  },
+  {
+   "id": "GR.3.2.3.4",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.3",
+   "text": "Der entwicklungsangemessene Umgang begünstigt den Erwerb früher mathematischer Kompetenzen (early numeracy), auf die in der Grundschule aufgebaut wird."
+  },
+  {
+   "id": "GR.3.2.3.5",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.3",
+   "text": "Zum MINT-Bereich gehört auch die Vermittlung von Kenntnissen über die Verwendungs- und Funktionsweisen von technischen und informationstechnischen Geräten, die den Alltag der Kinder prägen, und von Fertigkeiten des praktischen Umgangs damit."
+  },
+  {
+   "id": "GR.3.2.3.6",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.3",
+   "text": "Im Umgang mit den klassischen mechanisch-technischen Geräten kann das Zusammenspiel verschiedener Materialien erkundet und der Gebrauch von Werkzeugen geübt werden."
+  },
+  {
+   "id": "GR.3.2.3.7",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.3",
+   "text": "Kinder entwickeln ein positives Bewusstsein für ihre technikbezogenen Fähigkeiten und lernen auch, eine kritische Haltung zu bestimmten Entwicklungen aufzubauen."
+  },
+  {
+   "id": "GR.3.2.3.8",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.3",
+   "text": "Informationstechnische Geräte ermöglichen Erfahrungen der automatisierten Verarbeitung von gezielt eingegebener Information (Daten) zur Erzeugung bestimmter und beabsichtigter Ergebnisse, etwa die Erzeugung von Bild- und Tonaufnahmen durch ein Tablet oder Smartphone oder auch die Steuerung eines anderen informationstechnischen Geräts durch eine Fernbedienung."
+  },
+  {
+   "id": "GR.3.2.4",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "area",
+   "grade": "P",
+   "text": "Medien und digitale Bildung"
+  },
+  {
+   "id": "GR.3.2.4.1",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.4",
+   "text": "Zentrale Herausforderung ist es, die Kinder zu einem entwicklungsangemessenen kompetenten Umgang mit Medien aller Art zu befähigen, damit sie zusätzliche Chancen gesellschaftlicher Teilhabe nutzen können."
+  },
+  {
+   "id": "GR.3.2.4.2",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.4",
+   "text": "Gleichzeitig ist die entwicklungsangemessene und selbstkritische Auseinandersetzung mit den Risiken des Gebrauchs digitaler Medien und des Internets unabdingbar."
+  },
+  {
+   "id": "GR.3.2.4.3",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.4",
+   "text": "Medien kompetent zu nutzen, dazu gehört die Fähigkeit, mit diesen selbstbestimmt, kritisch, reflektiert, kreativ, maß- und verantwortungsvoll umzugehen."
+  },
+  {
+   "id": "GR.3.2.4.4",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.4",
+   "text": "Dabei geht es primär darum, dass die Kinder gemeinsam mit anderen Kindern und begleitet von Erwachsenen die vielfältigen kreativen Verwendungsmöglichkeiten digitaler Medien quer durch alle Bildungsbereiche aktiv kennenlernen (z.B. Verwendung digitaler Medien zur Information, Problemlösung, Kommunikation, Kooperation, Dokumentation, Präsentation, Gestaltung eigener Medienprodukte, Erschließung neuer Themen und digitaler Lese- und Musikwelten)."
+  },
+  {
+   "id": "GR.3.2.4.5",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.4",
+   "text": "Sie lernen dabei auch, sich über die Bedeutung von Medien, deren Chancen und Risiken sowie Sicherheitsthemen (z.B. Recht am eigenen Bild) reflektiert auszutauschen."
+  },
+  {
+   "id": "GR.3.2.4.6",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.4",
+   "text": "Medienkompetenz in der Kindertageseinrichtung im Sinne alltagsintegrierter Medienbildung bedeutet nicht nur, Medien technisch nutzen zu können, sondern in einem vertieften Sinn auch, dass Kinder mit digitalen Medien lernen, diese reflektiert und verantwortlich zu gebrauchen."
+  },
+  {
+   "id": "GR.3.2.5",
+   "f": "jfmk-gemeinsamer-rahmen-arts",
+   "kind": "area",
+   "grade": "P",
+   "text": "Ästhetische Bildung"
+  },
+  {
+   "id": "GR.3.2.5.1",
+   "f": "jfmk-gemeinsamer-rahmen-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.5",
+   "text": "Von Beginn an nimmt das Kind durch Fühlen, Riechen, Schmecken, Hören und Sehen Kontakt mit seiner Umwelt auf."
+  },
+  {
+   "id": "GR.3.2.5.2",
+   "f": "jfmk-gemeinsamer-rahmen-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.5",
+   "text": "Ästhetische Bildung fördert Fantasie und Kreativität sowie die personale, sozial-emotionale, motorische und kognitive Entwicklung."
+  },
+  {
+   "id": "GR.3.2.5.3",
+   "f": "jfmk-gemeinsamer-rahmen-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.5",
+   "text": "Jedes Kind muss eigene ästhetische Erfahrungen sammeln, da sie die Grundlage für den Aufbau kognitiver Strukturen bilden."
+  },
+  {
+   "id": "GR.3.2.5.4",
+   "f": "jfmk-gemeinsamer-rahmen-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.5",
+   "text": "Auch die kulturelle Identität des Kindes kann dadurch gestärkt und die Aufgeschlossenheit für kultursensitive Begegnung und Verständigung unterstützt werden."
+  },
+  {
+   "id": "GR.3.2.5.5",
+   "f": "jfmk-gemeinsamer-rahmen-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.5",
+   "text": "Ästhetische Bildung umfasst insbesondere die Bereiche Musik, Tanz, Theater, Film und bildnerisches Gestalten."
+  },
+  {
+   "id": "GR.3.2.5.6",
+   "f": "jfmk-gemeinsamer-rahmen-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.5",
+   "text": "Die vielfältigen Bereiche der ästhetischen Bildung stärken die künstlerisch-ästhetische Wahrnehmungsfähigkeit und ermöglichen verschiedene Formen der Verarbeitung sinnlicher Eindrücke."
+  },
+  {
+   "id": "GR.3.2.6",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "area",
+   "grade": "P",
+   "text": "Körper, Bewegung, Gesundheit, Prävention"
+  },
+  {
+   "id": "GR.3.2.6.1",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.6",
+   "text": "Ausgehend vom eigenen Körper und den eigenen Empfindungen und Wahrnehmungen entwickeln Kinder ein Bild von sich und ihrem Körper."
+  },
+  {
+   "id": "GR.3.2.6.2",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.6",
+   "text": "Das Kind lernt, Verantwortung für sein körperliches und seelisches Wohlbefinden und seine Gesundheit zu übernehmen."
+  },
+  {
+   "id": "GR.3.2.6.3",
+   "f": "jfmk-gemeinsamer-rahmen-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.6",
+   "text": "Darüber hinaus ist es ein Grundbedürfnis des Kindes, sich zu bewegen und die räumliche und dingliche Welt mit allen Sinnen kennen und begreifen zu lernen."
+  },
+  {
+   "id": "GR.3.2.6.4",
+   "f": "jfmk-gemeinsamer-rahmen-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.6",
+   "text": "Bewegung und Bewegungserfahrungen sind besonders wichtig für die sprachliche, kognitive, emotionale und sozial-emotionale Entwicklung des Kindes, demnach sollten der natürliche Bewegungsdrang und die Bewegungsfreude der Kinder von Beginn an unterstützt und gefördert werden."
+  },
+  {
+   "id": "GR.3.2.6.5",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.6",
+   "text": "Hierbei ist ein Voneinander- und Miteinanderlernen in Alltagssituationen, z. B. in Bezug auf Hygiene, eine wertvolle Säule für ein bewusstes verantwortungsvolles Handeln, das auch schon sehr junge Kinder durch gemeinschaftliche Aktionen entwickeln können."
+  },
+  {
+   "id": "GR.3.2.6.6",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.6",
+   "text": "Kindertageseinrichtungen sind Orte, an denen Kinder Wissen und Fertigkeiten bezüglich gesunder Ernährung erwerben und auch eine positive Esskultur erleben."
+  },
+  {
+   "id": "GR.3.2.7",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "area",
+   "grade": "P",
+   "text": "Umweltbildung und Bildung für nachhaltige Entwicklung"
+  },
+  {
+   "id": "GR.3.2.7.1",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.7",
+   "text": "Den Kindern ist die Begegnung mit der Natur zu ermöglichen und es sind ihnen darin vielfältige Gestaltungsmöglichkeiten zu eröffnen."
+  },
+  {
+   "id": "GR.3.2.7.2",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.7",
+   "text": "Zentrale Aspekte dabei sind der Einsatz für eine intakte und zukunftsfähige Umwelt, die Behebung bereits entstandener Schäden und die Wechselwirkungen zwischen Ökologie, Ökonomie, Kultur und Sozialem im Sinne der Bildung für nachhaltige Entwicklung."
+  },
+  {
+   "id": "GR.3.2.7.3",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.7",
+   "text": "Die Vermittlung nachhaltiger Lebensweisen und Grundhaltungen erfolgt besonders wirkungsvoll bereits im Kindesalter."
+  },
+  {
+   "id": "GR.3.2.7.4",
+   "f": "jfmk-gemeinsamer-rahmen",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "GR.3.2.7",
+   "text": "Kinder, ihre Eltern und Fachkräfte werden in die Lage versetzt, eine Einschätzung dafür zu gewinnen, wie sich das eigene Handeln und das Handeln im sozialen Umfeld auf das Leben und die zukünftigen Generationen auswirken."
   }
  ]
 }

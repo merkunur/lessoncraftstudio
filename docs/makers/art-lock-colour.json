@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings (redrawn and new library pictures, r10/INTEGRATION.md) the owner accepted, locked like the image library (tools/art-guard.js --set=colour). Keys are \"<theme>/<noun>\" (art-src/colour/<theme>/<noun>.svg). Never delete, move or overwrite one; a deliberate fix goes --set=colour --unlock=<theme>/<noun> → change → --lock.",
  "set": "colour",
- "count": 489,
+ "count": 502,
  "files": {
   "4th of July/balloon": "8e1df030c5ceb76557945a5904582b661b9bf6cf",
   "4th of July/drum": "c18e00eed7e07e7c49e7a59392eae0d52184ec94",
@@ -233,6 +233,7 @@
   "sachunterricht/barn-morkt": "4d54aacd973c49e3c324cb689695dbc3f5c4105b",
   "sachunterricht/barn-reflex": "40a77be7ee90effdc97052b4632a3bbb86e56d79",
   "sachunterricht/barn-vast": "8e03b748f8d8bf68e0f69c7f5f9fddeb363e403c",
+  "sachunterricht/bettler-warm": "f1e91beb289184dadfe7930e20c1409805c89b61",
   "sachunterricht/bjork": "0238be024dc5a32a49576cdfe2937bba1daa2783",
   "sachunterricht/bjorkhange": "775714d4af0e38a5c2ca772926c5d17a250f3203",
   "sachunterricht/bjorklov": "8dcaa7bd15e001ad85132ac05f472fa1f40e5a69",
@@ -266,6 +267,7 @@
   "sachunterricht/faschingsmaske": "d14bd907c504f3d8012a30b1930ac76d138e261e",
   "sachunterricht/faustkeil": "5fead33c33e73ec7c25c840e554a03eb204ba287",
   "sachunterricht/feuerzeug": "5f76c434a9774749b695f87416277140bb2fab44",
+  "sachunterricht/fichtenzweig": "2db2cb11e3bd068acf0858615c7fb4ae967fb432",
   "sachunterricht/fingerhut": "b8c23d07f9dc4f3082d7eef2bf1d75912529d2d3",
   "sachunterricht/fjallskivling": "fef18f2216e9a959ca4454985cafd8d44a1fe300",
   "sachunterricht/frost-ruta": "10a761633e0864f7a499678cb814d695abe7b22f",
@@ -315,12 +317,16 @@
   "sachunterricht/katze-hat-angst": "e4d5d515d1775a08c1669364ad14601b96a0d236",
   "sachunterricht/katze-schnurrt": "7bae560d91cc24572930dd817b67a2836ea7d326",
   "sachunterricht/kerze-am-vorhang": "8f6de474a1edb4acc7db85d44a1fb042eaaa87e2",
+  "sachunterricht/kinder-laternenumzug": "6e56f8f6c094f7cb9baef65fc2968ec586608550",
   "sachunterricht/kirche": "a78e631752b36475645d03ea65f97e8a97021469",
   "sachunterricht/klette": "5175a2edc9ffaa2f3191c4cc6a7554a05908834e",
+  "sachunterricht/koerper-badekleidung": "51f554106b7a6fb857c5ddc5436329ec927e8195",
   "sachunterricht/kohle": "55a1928cb2d38b4e2ed4e4284c325b2803c756fe",
   "sachunterricht/kopfhoerer-laut": "200da2baf6f81e49591809de3c81754e1e676d53",
   "sachunterricht/kopfhoerer-leise": "c4254cc1f657170bb227ca00d74ad1bd140556ca",
+  "sachunterricht/kranich": "aad00656a598187778e4f9825f56ca013de68aa6",
   "sachunterricht/krokus": "c9a33f5bedd4cad2f8ef965b3a54adbce2795d08",
+  "sachunterricht/kuckuck": "cdf60ba3a717dd7a068d2bf07f74fb84d5adf367",
   "sachunterricht/kuehlakku": "7e676464872f85df75f21186f3aedf74fb17e4b9",
   "sachunterricht/kurve": "8bc5c7770baa9b78575bd5347395f2e83d93f2e7",
   "sachunterricht/laerm": "9aa91c3ee2446bfb4ba6b7f86e688e9fa0cf72ad",
@@ -337,6 +343,9 @@
   "sachunterricht/luciakrona": "ab59e05c77085b5307c254fe89ea4229308a8e18",
   "sachunterricht/lussekatt": "029fda5a0b6f0542d17fdafcbeeb40efbd9de976",
   "sachunterricht/maehdrescher": "18e65053db0ca03e972803e66e6f0566eccc5e34",
+  "sachunterricht/martin-reitet": "b9b9d7b45100c4c1afe75fdaaed73dbb742e40ff",
+  "sachunterricht/martin-sieht-bettler": "132946d163439d8c3ac7d206e568b862cb7d760a",
+  "sachunterricht/martin-teilt-mantel": "262bb3843c5d6a43b306f30424b33907ac090384",
   "sachunterricht/martinslaterne": "c8632c0b2194551b43eef7724a54b69f2598122d",
   "sachunterricht/medikamente-apotheke": "d4cec4675efd20c1c680d7b38f05845d3422aa7b",
   "sachunterricht/medikamente-toilette": "ccefead79db9e5896462ff115365261bb208ceb2",
@@ -352,6 +361,7 @@
   "sachunterricht/oel-in-den-abfluss": "fa87c99e37c785538152068516ce6f3738bd8e76",
   "sachunterricht/ohrstoepsel-konzert": "053e6e60f9fcede67d2ba3edbd4430f49377cbac",
   "sachunterricht/pessach": "83b028200db5811974b684fcee721790ae13214b",
+  "sachunterricht/pflanzkelle": "8fa9fef5e33b2600c79c387f1adc9cbbce90ef7f",
   "sachunterricht/pflaster": "15c66c9212425db21e23cee8fd602862f25d7268",
   "sachunterricht/plastikbeutel": "18bcd6935a4686e30cf3972efba682044721849d",
   "sachunterricht/plastiklineal": "265fefa251dd7ede864caa022ae555ddd4b9f6b2",
@@ -396,6 +406,9 @@
   "sachunterricht/sufganiot": "479c3db3a8ad3b641c4f3b1f4eec0bc4e5b9db73",
   "sachunterricht/tall": "81d2ae31cfd24daac0c0fb5b0715531a8274cc19",
   "sachunterricht/tallkvist": "c763300b67befe2757fb967fdf1027fe5f1744c5",
+  "sachunterricht/tanne": "0bf3a03c606671d2f7710b3af23b8abf121cf190",
+  "sachunterricht/tannenzapfen": "97f57f1f298575aa349b3853c76c353ee7db776c",
+  "sachunterricht/tannenzweig": "3c194dc4f831a97a8c40e0bf5b31bb4f625cbdbc",
   "sachunterricht/teig-kneten": "4c4ace16228e252311199ea91cacc84942120c5c",
   "sachunterricht/telefon-vev": "f45e4f62b0396b411480d9fc0a5f8d24671cfae2",
   "sachunterricht/trinkflasche": "6aed6101e2a1dda548a7f6dffd9c3c257ab5be08",
@@ -1888,6 +1901,13 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/bettler-warm": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-985 Die Geschichte von Sankt Martin (German Kita, KITA-1)",
+   "accepted": "2026-12-16"
+  },
   "sachunterricht/bjork": {
    "kind": "new",
    "vocabKey": null,
@@ -2118,6 +2138,13 @@
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/fichtenzweig": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "G1-951/952/953/955 Nadelbäume, Zugvögel, Mein Körper gehört mir, Gartengeräte (German Sachunterricht Klasse 1, SUB-1)",
+   "accepted": "2026-12-16"
   },
   "sachunterricht/fingerhut": {
    "kind": "new",
@@ -2462,6 +2489,13 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/kinder-laternenumzug": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-985 Die Geschichte von Sankt Martin (German Kita, KITA-1)",
+   "accepted": "2026-12-16"
+  },
   "sachunterricht/kirche": {
    "kind": "new",
    "vocabKey": null,
@@ -2475,6 +2509,13 @@
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/koerper-badekleidung": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "G1-951/952/953/955 Nadelbäume, Zugvögel, Mein Körper gehört mir, Gartengeräte (German Sachunterricht Klasse 1, SUB-1)",
+   "accepted": "2026-12-16"
   },
   "sachunterricht/kohle": {
    "kind": "new",
@@ -2497,12 +2538,26 @@
    "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/kranich": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "G1-951/952/953/955 Nadelbäume, Zugvögel, Mein Körper gehört mir, Gartengeräte (German Sachunterricht Klasse 1, SUB-1)",
+   "accepted": "2026-12-16"
+  },
   "sachunterricht/krokus": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/kuckuck": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "G1-951/952/953/955 Nadelbäume, Zugvögel, Mein Körper gehört mir, Gartengeräte (German Sachunterricht Klasse 1, SUB-1)",
+   "accepted": "2026-12-16"
   },
   "sachunterricht/kuehlakku": {
    "kind": "new",
@@ -2616,6 +2671,27 @@
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/martin-reitet": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-985 Die Geschichte von Sankt Martin (German Kita, KITA-1)",
+   "accepted": "2026-12-16"
+  },
+  "sachunterricht/martin-sieht-bettler": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-985 Die Geschichte von Sankt Martin (German Kita, KITA-1)",
+   "accepted": "2026-12-16"
+  },
+  "sachunterricht/martin-teilt-mantel": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-985 Die Geschichte von Sankt Martin (German Kita, KITA-1)",
+   "accepted": "2026-12-16"
+  },
   "sachunterricht/martinslaterne": {
    "kind": "new",
    "vocabKey": null,
@@ -2720,6 +2796,13 @@
    "page": true,
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/pflanzkelle": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "G1-951/952/953/955 Nadelbäume, Zugvögel, Mein Körper gehört mir, Gartengeräte (German Sachunterricht Klasse 1, SUB-1)",
+   "accepted": "2026-12-16"
   },
   "sachunterricht/pflaster": {
    "kind": "new",
@@ -3028,6 +3111,27 @@
    "page": true,
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
+  },
+  "sachunterricht/tanne": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "G1-951/952/953/955 Nadelbäume, Zugvögel, Mein Körper gehört mir, Gartengeräte (German Sachunterricht Klasse 1, SUB-1)",
+   "accepted": "2026-12-16"
+  },
+  "sachunterricht/tannenzapfen": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "G1-951/952/953/955 Nadelbäume, Zugvögel, Mein Körper gehört mir, Gartengeräte (German Sachunterricht Klasse 1, SUB-1)",
+   "accepted": "2026-12-16"
+  },
+  "sachunterricht/tannenzweig": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "G1-951/952/953/955 Nadelbäume, Zugvögel, Mein Körper gehört mir, Gartengeräte (German Sachunterricht Klasse 1, SUB-1)",
+   "accepted": "2026-12-16"
   },
   "sachunterricht/teig-kneten": {
    "kind": "new",

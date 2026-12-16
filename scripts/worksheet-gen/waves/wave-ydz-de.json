@@ -1,0 +1,45 @@
+{
+  "id": "wave-ydz-de",
+  "_note": "Level Set 2026-12-16: Year pages, German Kita-Themen. Sankt Martin shares his cloak: cut out the story pictures and glue them in order, three levels, PDF only.",
+  "indexable": false,
+  "interactive": false,
+  "seedEpoch": 1,
+  "locales": [
+    "de"
+  ],
+  "themes": [],
+  "themesPerType": 1,
+  "difficulties": [
+    1,
+    2,
+    3
+  ],
+  "types": [
+    "K-985"
+  ],
+  "levels": {
+    "K-985": {
+      "1": [
+        {
+          "copy": 2,
+          "unit": null,
+          "seedVariant": 1
+        }
+      ],
+      "2": [
+        {
+          "copy": 1,
+          "unit": null,
+          "seedVariant": 1
+        }
+      ],
+      "3": [
+        {
+          "copy": 3,
+          "unit": null,
+          "seedVariant": 1
+        }
+      ]
+    }
+  }
+}

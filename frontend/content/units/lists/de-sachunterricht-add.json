@@ -1,0 +1,2905 @@
+{
+ "$comment": "Klasse 1-3 Sachunterricht: lessons added to existing German units, new units, the plan order per grade, and proposed rulings (G5c, 2026-12-16). See docs/daily-teaching-system/year/YEAR-ADAPT.de.sachunterricht.md. \"after\" names the lesson the new one follows; a lesson with \"needs\" waits for its page.",
+ "add": [
+  {
+   "unit": "su1-wir-sind-eine-klasse",
+   "after": "K:class-vote",
+   "point": "1:rules-in-places",
+   "types": [
+    "G1-653"
+   ],
+   "title": "Regeln zu Hause, in der Schule und auf dem Spielplatz",
+   "line": "HSU1/2.1.1.3 SU.1.1.s2",
+   "why": "Aus der englischen Stunde „Rules in Different Places“ (g1-rules-and-good-citizens#1). HSU1/2.1.1.3: beschreiben die Bedeutung von Aufgaben und Regeln für das Zusammenleben in der Gemeinschaft und bei Entscheidungsprozessen, gestalten sie mit und …"
+  },
+  {
+   "unit": "su1-wir-sind-eine-klasse",
+   "after": "1:rules-in-places",
+   "point": "1:class-meeting",
+   "types": [
+    "G1-669",
+    "G1-773"
+   ],
+   "title": "Unser Klassenrat",
+   "line": "HSU1/2.1.1.i1 SU.1.1.s3 SU.1-2.1.1.3",
+   "why": "Aus der englischen Stunde „Our Class Meeting“ (g1-rules-and-good-citizens#2). HSU1/2.1.1.i1: Leben in der Klassengemeinschaft (z. B. Regeln, Anwendung demokratischer Prinzipien bei Entscheidungsprozessen, Konflikte und ihre Lösungen, Feste …"
+  },
+  {
+   "unit": "su1-wir-sind-eine-klasse",
+   "after": "1:class-meeting",
+   "point": "1:good-citizen",
+   "types": [
+    "G1-654"
+   ],
+   "title": "Klassendienste: Verantwortung übernehmen",
+   "line": "HSU1/2.1.1.3 SU.1-2.1.1.3",
+   "why": "Aus der englischen Stunde „Being a Good Citizen“ (g1-rules-and-good-citizens#4). HSU1/2.1.1.3: beschreiben die Bedeutung von Aufgaben und Regeln für das Zusammenleben in der Gemeinschaft und bei Entscheidungsprozessen, gestalten sie mit und …"
+  },
+  {
+   "unit": "su1-wir-sind-eine-klasse",
+   "after": "1:good-citizen",
+   "point": "1:different-ways-to-learn",
+   "types": [
+    "G1-837"
+   ],
+   "title": "Voneinander lernen, aus Fehlern lernen",
+   "line": "SU.1-2.1.1.2 HSU1/2.1.1.4",
+   "why": "Aus der englischen Stunde „Different Ways to Learn: Helpful or Hurtful?“ (g1-feelings-and-friendships#3). SU.1-2.1.1.2: voneinander und miteinander lernen · aus Fehlern lernen · individuelle Gedächtnisstützen"
+  },
+  {
+   "unit": "su1-sicher-auf-dem-schulweg",
+   "after": "1:road-signs",
+   "point": "1:my-way-to-school-map",
+   "types": [
+    "G1-777"
+   ],
+   "title": "Mein Schulweg als Plan",
+   "line": "HSU1/2.5.1.i1 SU.4.1.s1 SU.1-2.5.1.6",
+   "why": "Neu für den Lehrplan. HSU1/2.5.1.i1: räumliche Gegebenheiten vertrauter Umgebungen (z. B. Klassenzimmer, Schulgebäude, Schulgelände, Schulweg) laut GemBek Sicherheit auf dem Schulweg …"
+  },
+  {
+   "unit": "su1-herbst-baeume-blaetter-fruechte",
+   "after": "K:seasons",
+   "point": "1:conifers",
+   "types": [
+    "G1-951"
+   ],
+   "needs": "de-su-19",
+   "title": "Nadelbäume: Fichte, Kiefer und Tanne",
+   "line": "SU.1-2.3.2.3 HSU1/2.3.1.1 SU.1-2.3.2.4",
+   "why": "Neu für den Lehrplan. SU.1-2.3.2.3: Unterscheiden von drei Vertretern der Nadelbäume"
+  },
+  {
+   "unit": "su1-herbst-baeume-blaetter-fruechte",
+   "after": "1:conifers",
+   "point": "1:mushrooms-look-never-taste",
+   "types": [
+    "G1-769"
+   ],
+   "title": "Pilze: anschauen, nie probieren",
+   "line": "HSU1/2.3.1.9 SU.3.1.s2",
+   "why": "Neu für den Lehrplan. HSU1/2.3.1.9: zeigen Sicherheitsbewusstsein im Umgang mit giftigen und unbekannten Pflanzen."
+  },
+  {
+   "unit": "su1-herbst-baeume-blaetter-fruechte",
+   "after": "1:mushrooms-look-never-taste",
+   "point": "1:migrating-birds",
+   "types": [
+    "G1-952"
+   ],
+   "needs": "de-su-20",
+   "title": "Zugvögel und Standvögel",
+   "line": "SU.1-2.3.1.2 HSU1/2.3.1.5",
+   "why": "Neu für den Lehrplan. SU.1-2.3.1.2: Lebensweise von Vögeln im Jahreslauf"
+  },
+  {
+   "unit": "su1-koerper-und-sinne",
+   "after": "1:say-no-go-tell",
+   "point": "2:protect-five-senses",
+   "types": [
+    "G2-884"
+   ],
+   "title": "Meine Sinne schützen",
+   "line": "HSU1/2.2.1.2 SU.2.2.s3 HSU1/2.2.1.3",
+   "why": "Aus der englischen Stunde „Protect Your Five Senses“ (g2-healthy-body-and-mind#4). HSU1/2.2.1.2: beschreiben die Bedeutung der Sinne für die Wahrnehmung ihrer Umwelt, auch unter dem Gesichtspunkt einer möglichen Behinderung."
+  },
+  {
+   "unit": "su1-koerper-und-sinne",
+   "after": "2:protect-five-senses",
+   "point": "2:my-two-trusted-adults",
+   "types": [
+    "G2-815"
+   ],
+   "title": "Zwei Vertrauenspersonen für mich",
+   "line": "SU.2.2.s1 SU.1-2.2.3.2 HSU1/2.1.1.5",
+   "why": "Aus der englischen Stunde „My Safety Plan: Two Trusted Adults“ (g2-staying-safe-and-telling#1). SU.2.2.s1: achten körperliche Grenzen bei anderen und fordern die Einhaltung von Grenzen für sich selbst"
+  },
+  {
+   "unit": "su1-koerper-und-sinne",
+   "after": "2:my-two-trusted-adults",
+   "point": "1:my-body-belongs-to-me",
+   "types": [
+    "G1-953"
+   ],
+   "needs": "de-su-21",
+   "title": "Mein Körper gehört mir: Körperteile richtig benennen",
+   "line": "SU.1-2.2.3.1 HSU1/2.2.1.1 SU.2.2.s1",
+   "why": "Neu für den Lehrplan. SU.1-2.2.3.1: äußere Geschlechtsteile"
+  },
+  {
+   "unit": "su1-gesund-essen-zaehne-fit",
+   "after": "K:sleep-play",
+   "point": "1:food-groups",
+   "types": [
+    "G1-207"
+   ],
+   "title": "Lebensmittel nach Gruppen sortieren",
+   "line": "HSU1/2.2.1.4 SU.1-2.2.1.2",
+   "why": "Neu für den Lehrplan. HSU1/2.2.1.4: bewerten Nahrungsmittel nach ihrem Beitrag zu einer gesunden und ausgewogenen Ernährung und stellen ihr Pausenbrot oder Frühstück entsprechend …"
+  },
+  {
+   "unit": "su1-gesund-essen-zaehne-fit",
+   "after": "1:food-groups",
+   "point": "1:find-the-added-sugar",
+   "types": [
+    "G1-833"
+   ],
+   "title": "Wie viel Zucker steckt darin?",
+   "line": "HSU1/2.2.1.5 SU.2.1.s2",
+   "why": "Aus der englischen Stunde „Find the Added Sugar“ (g1-whats-in-our-food#3). HSU1/2.2.1.5: beurteilen ihre eigenen Ernährungsgewohnheiten und stellen den Zusammenhang zwischen Ernährung, Gesundheit und Leistungsfähigkeit her."
+  },
+  {
+   "unit": "su1-gesund-essen-zaehne-fit",
+   "after": "1:find-the-added-sugar",
+   "point": "1:healthy-lunchbox",
+   "types": [
+    "G1-954"
+   ],
+   "needs": "de-su-22",
+   "title": "Mein gesundes Pausenbrot",
+   "line": "HSU1/2.2.1.4 SU.1-2.2.2",
+   "why": "Aus der englischen Stunde „Build a MyPlate Lunch“ (g1-healthy-habits-food#2). HSU1/2.2.1.4: bewerten Nahrungsmittel nach ihrem Beitrag zu einer gesunden und ausgewogenen Ernährung und stellen ihr Pausenbrot oder Frühstück entsprechend …"
+  },
+  {
+   "unit": "su1-zeit-tag-jahr-frueher-heute",
+   "after": "1:fact-or-fiction",
+   "point": "1:old-postcard-clues",
+   "types": [
+    "G1-656"
+   ],
+   "title": "Hinweise auf einem alten Foto",
+   "line": "HSU1/2.4.2.i1 HSU1/2.4.2.2",
+   "why": "Aus der englischen Stunde „Clues in an Old Photograph“ (g1-families-long-ago-and-today#5). HSU1/2.4.2.i1: Quellen zur eigenen Lebensgeschichte (z. B. Sachquellen, Bilder, Erzählungen, geschriebene Texte, Befragung von Zeitzeugen)"
+  },
+  {
+   "unit": "su1-zeit-tag-jahr-frueher-heute",
+   "after": "1:old-postcard-clues",
+   "point": "1:ask-someone-older",
+   "types": [
+    "G1-657"
+   ],
+   "title": "Frag einen älteren Menschen",
+   "line": "HSU1/2.4.2.i1 SU.6.2.s1",
+   "why": "Aus der englischen Stunde „Ask Someone Older“ (g1-families-long-ago-and-today#6). HSU1/2.4.2.i1: Quellen zur eigenen Lebensgeschichte (z. B. Sachquellen, Bilder, Erzählungen, geschriebene Texte, Befragung von Zeitzeugen)"
+  },
+  {
+   "unit": "su1-fruehling-fruehblueher-samen",
+   "after": "K:plant-needs",
+   "point": "1:sow-and-plant",
+   "types": [
+    "G1-955"
+   ],
+   "needs": "de-su-23",
+   "title": "Säen und pflanzen: die Schritte und die Gartengeräte",
+   "line": "SU.1-2.3.4.1 SU.1-2.3.4.3 SU.1-2.3.4.2",
+   "why": "Neu für den Lehrplan. SU.1-2.3.4.1: Säen und Pflanzen"
+  },
+  {
+   "unit": "su1-tiere-haustiere-bauernhof",
+   "after": "1:animal-products",
+   "point": "1:animal-classes-coverings",
+   "types": [
+    "G1-201",
+    "G1-205"
+   ],
+   "title": "Tiere sortieren: Fell, Federn, Schuppen",
+   "line": "SU.3.1.s1 HSU1/2.3.1.1",
+   "why": "Aus der englischen Stunde „Animal Groups and Body Coverings“ (g1-animal-bodies-homes-families#1). SU.3.1.s1: unterscheiden typische Tiere in deren Lebensräumen (u. a. Körperbau, Ernährung)"
+  },
+  {
+   "unit": "su1-tiere-haustiere-bauernhof",
+   "after": "1:animal-classes-coverings",
+   "point": "1:habitats-needs",
+   "id": "wo-tiere-leben-und",
+   "types": [
+    "G1-202",
+    "G1-206"
+   ],
+   "title": "Wo Tiere leben und was sie fressen",
+   "line": "SU.3.1.s1 SU.3.1.s3",
+   "why": "Aus der englischen Stunde „Where Animals Live and What They Need“ (g1-animal-bodies-homes-families#3). SU.3.1.s1: unterscheiden typische Tiere in deren Lebensräumen (u. a. Körperbau, Ernährung)"
+  },
+  {
+   "unit": "su1-tiere-haustiere-bauernhof",
+   "after": "1:habitats-needs#wo-tiere-leben-und",
+   "point": "1:terrarium-living-nonliving",
+   "types": [
+    "G1-876"
+   ],
+   "title": "Lebendes und Nichtlebendes im Terrarium",
+   "line": "SU.3.1.s3 SU.3.2.s1",
+   "why": "Aus der englischen Stunde „Living and Nonliving in a Terrarium“ (g1-animal-bodies-homes-families#4). SU.3.1.s3: erklären Abhängigkeiten von Tieren und Pflanzen von ihrem Lebensraum."
+  },
+  {
+   "unit": "su2-familie-wuensche-werbung",
+   "after": "2:ad-detective",
+   "point": "2:family-relationships",
+   "types": [
+    "G2-362"
+   ],
+   "title": "Tante, Cousin, Großeltern: Verwandtschaft",
+   "line": "HSU1/2.1.1.5 SU.1.3.s1",
+   "why": "Aus der englischen Stunde „Aunts, Cousins and Grandparents“ (g2-history-of-our-community#1). HSU1/2.1.1.5: beschreiben die Bedeutung von Bezugspersonen (insbesondere Eltern und Geschwistern) für das Leben von Kindern und zeigen Achtung und Respekt vor …"
+  },
+  {
+   "unit": "su2-familie-wuensche-werbung",
+   "after": "2:family-relationships",
+   "point": "1:family-celebrations-traditions",
+   "types": [
+    "G1-845"
+   ],
+   "title": "Wie Familien feiern",
+   "line": "SU.1.3.s1 HSU1/2.4.1.3",
+   "why": "Aus der englischen Stunde „How Families Celebrate and Keep Traditions“ (g1-families-long-ago-and-today#2). SU.1.3.s1: beschreiben Gemeinsamkeiten und Unterschiede von Lebenssituationen von Menschen in ihrem Umfeld (u. a. Familienformen, Wohnort, Freizeitgestaltung)."
+  },
+  {
+   "unit": "su2-familie-wuensche-werbung",
+   "after": "1:family-celebrations-traditions",
+   "point": "1:how-families-meet-needs",
+   "types": [
+    "G1-846"
+   ],
+   "title": "Was eine Familie zum Leben braucht",
+   "line": "HSU1/2.1.2.2 SU.1.2.s1",
+   "why": "Aus der englischen Stunde „How Families Meet Their Needs“ (g1-families-long-ago-and-today#3). HSU1/2.1.2.2: unterscheiden zwischen Bedürfnissen und Wünschen und beschreiben die Bedürfnisse einzelner sowie die von Gruppen."
+  },
+  {
+   "unit": "su2-familie-wuensche-werbung",
+   "after": "1:how-families-meet-needs",
+   "point": "1:saving-goal",
+   "types": [
+    "G1-668"
+   ],
+   "title": "Sparen für ein Ziel",
+   "line": "HSU1/2.1.2.3 HSU1/2.1.2.i3",
+   "why": "Aus der englischen Stunde „Saving for a Goal“ (g1-goods-services-money#6). HSU1/2.1.2.3: beschreiben das Prinzip des Kaufvorgangs und reflektieren die Bedeutung der verfügbaren Mittel für Kaufentscheidungen (z. B. Taschengeld)."
+  },
+  {
+   "unit": "su2-unser-ort-plaene-wege",
+   "after": "2:scooter-course",
+   "point": "2:map-key-route",
+   "types": [
+    "G2-833"
+   ],
+   "title": "Eine Karte mit Legende und Weg zeichnen",
+   "line": "HSU1/2.5.1.5 SU.4.1.s1 SU.4.1.s2",
+   "why": "Aus der englischen Stunde „A Map With a Key and a Route“ (g2-maps-and-our-world#2). HSU1/2.5.1.5: fertigen einfache Pläne (z. B. Skizzen und Grundrisse) sowie Modelle an."
+  },
+  {
+   "unit": "su2-unser-ort-plaene-wege",
+   "after": "2:map-key-route",
+   "point": "2:places-change",
+   "types": [
+    "G2-618"
+   ],
+   "title": "Wie sich unser Ort verändert",
+   "line": "HSU1/2.5.2.1 HSU1/2.4.2.3",
+   "why": "Aus der englischen Stunde „How Places Change“ (g2-maps-and-our-world#5). HSU1/2.5.2.1: beschreiben die Nutzung, Gestaltung, Veränderung und ggf. Gefährdung eines vertrauten Raums durch Menschen."
+  },
+  {
+   "unit": "su2-unser-ort-plaene-wege",
+   "after": "2:places-change",
+   "point": "2:natural-cultural-landscape",
+   "types": [
+    "G2-753"
+   ],
+   "title": "Natur und Gebautes rund um die Schule",
+   "line": "HSU1/2.5.2.i1 SU.4.2.s1 HSU1/2.5.1.1",
+   "why": "Neu für den Lehrplan. HSU1/2.5.2.i1: natürliche und kulturelle Ausstattung eines für die Schulklasse bedeutungsvollen Raums (z. B. Wohnumgebung, Stadtteil, Dorf)"
+  },
+  {
+   "unit": "su2-unser-ort-plaene-wege",
+   "after": "2:natural-cultural-landscape",
+   "point": "2:road-signs",
+   "types": [
+    "G2-360",
+    "G2-361"
+   ],
+   "title": "Verkehrszeichen: Gefahr, Verbot, Gebot",
+   "line": "HSU1/2.5.3.3 HSU1/2.5.3.i3 SU.4.3.s2",
+   "why": "Aus der englischen Stunde „Kinds of Road Signs and Which One Fits“ (g2-safe-choices-caring-friends#1). HSU1/2.5.3.3: berücksichtigen wichtige Verkehrsregeln und Verkehrszeichen sowie Sicherheitsvorkehrungen (z. B. helle Kleidung, Reflektoren)."
+  },
+  {
+   "unit": "su2-luft-wind-wetter",
+   "after": "K:weather-ready",
+   "point": "2:clean-air",
+   "needs": "de-su-24",
+   "title": "Saubere Luft: Was sie verschmutzt, was ihr hilft",
+   "line": "HSU1/2.3.3.2 HSU1/2.3.3.i2",
+   "why": "Neu für den Lehrplan. HSU1/2.3.3.2: erklären die Bedeutung von Luft als natürlicher Lebensgrundlage und beschreiben, was verantwortungsbewusstes Handeln im Umgang damit ausmacht."
+  },
+  {
+   "unit": "su2-luft-wind-wetter",
+   "after": "2:clean-air",
+   "point": "2:sun-heat-cold",
+   "types": [
+    "G2-612"
+   ],
+   "title": "Sonne, Hitze und Kälte: richtig angezogen",
+   "line": "HSU1/2.3.3.4 SU.1-2.4.4 SU.1-2.2.1.1",
+   "why": "Aus der englischen Stunde „Sun, Heat, and Cold: Dressing for the Weather“ (g2-safe-choices-caring-friends#3). HSU1/2.3.3.4: nutzen ihr Wissen über Wettererscheinungen, um sich angemessen zu verhalten (z. B. bei Gewitter)."
+  },
+  {
+   "unit": "su2-feuer-notruf-berufe",
+   "after": "K:community-helpers",
+   "point": "2:tools-and-skills",
+   "types": [
+    "G2-627"
+   ],
+   "title": "Werkzeuge und Können im Beruf",
+   "line": "HSU1/2.6.1.3 SU.5.3.s2",
+   "why": "Aus der englischen Stunde „Tools and Skills for the Job“ (g2-producers-consumers-money#1). HSU1/2.6.1.3: beschreiben aus dem Alltag bekannte Berufe, ordnen sie unterschiedlichen Arbeitsfeldern zu und bewerten die Bedeutung für unser Alltagsleben."
+  },
+  {
+   "unit": "su2-feuer-notruf-berufe",
+   "after": "2:tools-and-skills",
+   "point": "1:jobs-earning-money",
+   "types": [
+    "G1-667"
+   ],
+   "title": "Arbeiten und Geld verdienen",
+   "line": "HSU1/2.6.1.3 SU.5.3.s1",
+   "why": "Aus der englischen Stunde „Jobs and Earning Money“ (g1-goods-services-money#3). HSU1/2.6.1.3: beschreiben aus dem Alltag bekannte Berufe, ordnen sie unterschiedlichen Arbeitsfeldern zu und bewerten die Bedeutung für unser Alltagsleben."
+  },
+  {
+   "unit": "su2-feuer-notruf-berufe",
+   "after": "1:jobs-earning-money",
+   "point": "2:stop-think-choose",
+   "types": [
+    "G2-611"
+   ],
+   "title": "Stopp, denken, wählen: Helm und Schwimmweste",
+   "line": "SU.1-2.2.5.1 SU.1-2.2.5.2",
+   "why": "Aus der englischen Stunde „Stop, Think, Choose: Helmets and Life Jackets“ (g2-safe-choices-caring-friends#2). SU.1-2.2.5.1: Beachten von Unfallgefahren"
+  },
+  {
+   "unit": "su2-licht-schatten-magnete",
+   "after": "3:what-magnets-pull",
+   "point": "2:moon-phases",
+   "types": [
+    "G2-367"
+   ],
+   "title": "Der Mond verändert seine Form",
+   "line": "HSU1/2.4.1.2 SU.6.1.s1",
+   "why": "Aus der englischen Stunde „The Moon's Shapes in a Month“ (g2-earth-changes#2). HSU1/2.4.1.2: bringen Zeitspannen (Tag, Monat, Jahr) mit eigenen Beobachtungen zu Veränderungen im Tages- und Jahresablauf in Bezug und beschreiben den …"
+  },
+  {
+   "unit": "su2-wasser-und-stoffe",
+   "after": "1:ask-a-grown-up",
+   "point": "2:filter-water",
+   "types": [
+    "G2-745"
+   ],
+   "title": "Wir filtern schmutziges Wasser",
+   "line": "SU.3.2.s2 SU.1-2.4.7",
+   "why": "Neu für den Lehrplan. SU.3.2.s2: untersuchen in Versuchen chemische und physikalische Eigenschaften von Stoffen"
+  },
+  {
+   "unit": "su2-wasser-und-stoffe",
+   "after": "2:filter-water",
+   "point": "2:evaporation-diary",
+   "types": [
+    "G2-744"
+   ],
+   "title": "Wohin verschwindet das Wasser?",
+   "line": "SU.3.2.s2 HSU1/2.3.2.1",
+   "why": "Neu für den Lehrplan. SU.3.2.s2: untersuchen in Versuchen chemische und physikalische Eigenschaften von Stoffen"
+  },
+  {
+   "unit": "su2-umwelt-muell-wasser-energie",
+   "after": "1:caring-for-places",
+   "point": "2:reduce-reuse-recycle-replant",
+   "types": [
+    "G2-885"
+   ],
+   "title": "Vermeiden, wiederverwenden, recyceln: Rohstoffe schonen",
+   "line": "HSU1/2.3.2.2 HSU1/2.5.2.i2 SU.4.2.s3",
+   "why": "Aus der englischen Stunde „Reduce, Reuse, Recycle“ (g2-properties-of-materials#2). HSU1/2.3.2.2: sortieren Abfälle, wenden Möglichkeiten der Abfallreduzierung an und begründen die Bedeutung von Abfallvermeidung und -verwertung."
+  },
+  {
+   "unit": "su2-wiese-und-hecke",
+   "after": "2:seeds-on-the-move",
+   "point": "2:small-animals-in-the-grass",
+   "types": [
+    "G2-743"
+   ],
+   "title": "Kleintiere im Gras: mit Becherlupe und Kescher",
+   "line": "SU.1-2.3.5.2 HSU1/2.3.1.1",
+   "why": "Neu für den Lehrplan. SU.1-2.3.5.2: frei lebende Kleintiere in der Region"
+  },
+  {
+   "unit": "su2-wiese-und-hecke",
+   "after": "2:small-animals-in-the-grass",
+   "point": "2:schoolyard-survey",
+   "types": [
+    "G2-602"
+   ],
+   "title": "Tiere und Pflanzen zählen: Rasen und Garten",
+   "line": "HSU1/2.3.1.1 SU.3.1.s3",
+   "why": "Aus der englischen Stunde „Schoolyard Survey: How Many Kinds?“ (g2-habitats#3). HSU1/2.3.1.1: bestimmen ausgewählte heimische Tier- und Pflanzenarten mithilfe einfacher, auf Abbildungen basierender Bestimmungshilfen."
+  },
+  {
+   "unit": "su2-wiese-und-hecke",
+   "after": "2:schoolyard-survey",
+   "point": "2:food-chains",
+   "id": "pflanze-schnecke-amsel-eine",
+   "types": [
+    "G2-856"
+   ],
+   "title": "Pflanze, Schnecke, Amsel: eine Nahrungskette bauen",
+   "line": "HSU1/2.3.1.i3 HSU1/2.3.1.4",
+   "why": "Aus der englischen Stunde „Build a Food Chain“ (g2-habitats#5). HSU1/2.3.1.i3: einfache Nahrungsbeziehungen aus den Lebensräumen Wiese oder Hecke (z. B. Pflanze – Schnecke – Amsel)"
+  },
+  {
+   "unit": "su2-werkzeuge-tuerme-fahrzeuge",
+   "after": "2:build-to-plan",
+   "point": "2:pushes-change-shape-motion",
+   "types": [
+    "G2-858"
+   ],
+   "title": "Drücken und Stoßen: Form und Bewegung ändern",
+   "line": "SU.5.1.s1 HSU1/2.6.2.2",
+   "why": "Aus der englischen Stunde „Pushes That Change Shape and Motion“ (g2-heating-and-cooling#6). SU.5.1.s1: überprüfen anhand selbstgebauter Fahrzeuge das Bewegungsverhalten rollender Objekte"
+  },
+  {
+   "unit": "su2-werkzeuge-tuerme-fahrzeuge",
+   "after": "2:pushes-change-shape-motion",
+   "point": "2:famous-buildings",
+   "needs": "de-su-25",
+   "title": "Bauwerke mit Geschichte: Burg, Kirchturm, Stadtmauer",
+   "line": "HSU1/2.6.2.4 HSU1/2.6.2.i4 HSU1/2.4.1.i3",
+   "why": "Aus der englischen Stunde „Landmarks: Monuments and Government Buildings“ (g2-celebrations-landmarks-symbols#2). HSU1/2.6.2.4: beschreiben technische Leistungen auf dem Gebiet der Konstruktion von kulturell bedeutsamen Bauten anhand von Beispielen aus der Region."
+  },
+  {
+   "unit": "su3-kinderrechte-mitbestimmung-medien",
+   "after": "3:media-safety",
+   "point": "3:deciding-together",
+   "types": [
+    "G3-629"
+   ],
+   "title": "Gemeinsam entscheiden",
+   "line": "HSU3/4.1.1.3 SU.1.1.k1",
+   "why": "Aus der englischen Stunde „Deciding Together“ (g3-citizens-rules-and-laws#4). HSU3/4.1.1.3: wenden bei Entscheidungsprozessen in ihrem Umfeld demokratische Prinzipien an (z. B. bei der Klassensprecherwahl)."
+  },
+  {
+   "unit": "su3-kinderrechte-mitbestimmung-medien",
+   "after": "3:deciding-together",
+   "point": "2:majority-decides-vote",
+   "types": [
+    "G2-747"
+   ],
+   "title": "Klassensprecherwahl: Die Mehrheit entscheidet",
+   "line": "HSU3/4.1.1.i1 HSU3/4.1.1.3 SU.1.1.k3",
+   "why": "Neu für den Lehrplan. HSU3/4.1.1.i1: Merkmale demokratischer Mehrheitsentscheidungen"
+  },
+  {
+   "unit": "su3-kinderrechte-mitbestimmung-medien",
+   "after": "2:majority-decides-vote",
+   "point": "3:civic-virtues",
+   "types": [
+    "G3-612"
+   ],
+   "title": "Rechte und Pflichten in der Klasse",
+   "line": "HSU3/4.1.1.2",
+   "why": "Aus der englischen Stunde „Civic Virtues at School“ (g3-citizens-rules-and-laws#1). HSU3/4.1.1.2: reflektieren ihre Rechte und Pflichten innerhalb der Gemeinschaft und übernehmen Verantwortung in der Klasse und der Schule."
+  },
+  {
+   "unit": "su3-kinderrechte-mitbestimmung-medien",
+   "after": "3:civic-virtues",
+   "point": "2:equal-worth",
+   "types": [
+    "G2-748"
+   ],
+   "title": "Alle sind gleich viel wert",
+   "line": "SU.1.3.k3 HSU3/4.1.1.8",
+   "why": "Neu für den Lehrplan. SU.1.3.k3: setzen sich mit gender- und kulturbezogenen Vorurteilen und Stereotypen sowie auch Vorurteilen und Stereotypen gegenüber Menschen mit Behinderung …"
+  },
+  {
+   "unit": "su3-der-wald",
+   "after": "3:life-cycles-compare",
+   "point": "2:forest-species-hunt",
+   "types": [
+    "G2-742"
+   ],
+   "title": "Artenvielfalt im Wald: ein Bestimmungsgang",
+   "line": "HSU3/4.3.1.1 HSU3/4.3.1.i1",
+   "why": "Neu für den Lehrplan. HSU3/4.3.1.1: beobachten und betrachten ausgewählte Tier- und Pflanzenarten und dokumentieren ihre Beobachtungen."
+  },
+  {
+   "unit": "su3-vom-korn-zum-brot",
+   "after": "2:where-it-comes-from",
+   "point": "3:production-and-price",
+   "needs": "de-su-26",
+   "title": "Bio, Freiland, Bodenhaltung: Wie das Ei entsteht und was es kostet",
+   "line": "HSU3/4.3.1.8 HSU3/4.3.1.7",
+   "why": "Neu für den Lehrplan. HSU3/4.3.1.8: erklären anhand eines Beispiels aus der Region (z. B. Hühnerei, Getreide) den Zusammenhang zwischen der Art der Produktion, dem Preis von …"
+  },
+  {
+   "unit": "su3-vom-korn-zum-brot",
+   "after": "3:production-and-price",
+   "point": "3:food-waste",
+   "needs": "de-su-27",
+   "title": "Lebensmittel wertschätzen statt wegwerfen",
+   "line": "SU.3.3.2 HSU3/4.3.1.9",
+   "why": "Neu für den Lehrplan. SU.3.3.2: Sich positionieren zum Umgang mit Nahrungsmitteln"
+  },
+  {
+   "unit": "su3-vom-korn-zum-brot",
+   "after": "3:food-waste",
+   "point": "3:potato",
+   "needs": "de-su-28",
+   "title": "Die Kartoffel: Pflanze, Knolle und Anbau",
+   "line": "SU.3.3.1.3 HSU3/4.3.1.7",
+   "why": "Neu für den Lehrplan. SU.3.3.1.3: Anbau der Kartoffel Teile einer Kartoffelpflanze"
+  },
+  {
+   "unit": "su3-vom-korn-zum-brot",
+   "after": "3:potato",
+   "point": "2:resource-to-product",
+   "types": [
+    "G2-837"
+   ],
+   "title": "Vom Rohstoff zum Produkt",
+   "line": "HSU3/4.6.1.3 HSU3/4.3.1.7",
+   "why": "Aus der englischen Stunde „From Natural Resource to Product“ (g2-producers-consumers-money#3). HSU3/4.6.1.3: vergleichen handwerkliche Fertigung mit industrieller oder Massenproduktion und reflektieren die Auswirkungen auf Arbeitsprozesse und Menschen."
+  },
+  {
+   "unit": "su3-wasser-fest-fluessig-gasfoermig",
+   "after": "3:save-water",
+   "point": "3:states-of-matter-changes",
+   "types": [
+    "G3-919"
+   ],
+   "title": "Fest, flüssig, gasförmig: Stoffe sortieren",
+   "line": "SU.3.4.2.1 SU.3.2.k1",
+   "why": "Aus der englischen Stunde „Solids, Liquids, Gases, and Changes“ (g3-matter-and-energy#1). SU.3.4.2.1: unterschiedliche Stofflichkeit des Wassers: fest, flüssig, gasförmig"
+  },
+  {
+   "unit": "su3-wasser-fest-fluessig-gasfoermig",
+   "after": "3:states-of-matter-changes",
+   "point": "3:water-pollution",
+   "needs": "de-su-29",
+   "title": "Was das Wasser verschmutzt",
+   "line": "HSU3/4.3.3.4 HSU3/4.3.3.i3",
+   "why": "Neu für den Lehrplan. HSU3/4.3.3.4: erläutern die Gefährdung von Wasser sowie die Bedeutung von Schutzmaßnahmen und zeigen eine verantwortungsbewusste Haltung."
+  },
+  {
+   "unit": "su3-magnete-und-strom",
+   "after": "3:energy-sources",
+   "point": "3:magnet-distance",
+   "types": [
+    "G3-586"
+   ],
+   "title": "Magnetkraft wirkt auf Abstand",
+   "line": "SU.3.2.k5 SU.3.2.s3",
+   "why": "Aus der englischen Stunde „Magnet Force from a Distance“ (g3-magnets-and-static-electricity#3). SU.3.2.k5: untersuchen Naturphänomene im Hinblick auf physikalische und chemische Gesetzmäßigkeiten."
+  },
+  {
+   "unit": "su3-magnete-und-strom",
+   "after": "3:magnet-distance",
+   "point": "3:static-electricity",
+   "types": [
+    "G3-584"
+   ],
+   "title": "Luftballon-Tricks: elektrische Ladung",
+   "line": "SU.3.2.k5",
+   "why": "Aus der englischen Stunde „Balloon Tricks: Static Electricity“ (g3-magnets-and-static-electricity#1). SU.3.2.k5: untersuchen Naturphänomene im Hinblick auf physikalische und chemische Gesetzmäßigkeiten."
+  },
+  {
+   "unit": "su3-magnete-und-strom",
+   "after": "3:static-electricity",
+   "point": "3:energy-all-around",
+   "types": [
+    "G3-920"
+   ],
+   "title": "Energie um uns herum: Licht, Wärme, Bewegung",
+   "line": "HSU3/4.3.2.3",
+   "why": "Aus der englischen Stunde „Energy All Around Us“ (g3-matter-and-energy#3). HSU3/4.3.2.3: erproben und beschreiben Wirkungen der elektrischen Energie und erklären ihre Bedeutung für den Menschen."
+  },
+  {
+   "unit": "su3-gesund-bleiben",
+   "after": "3:good-and-bad-secrets",
+   "point": "3:sleep-screens-play",
+   "types": [
+    "G3-604"
+   ],
+   "title": "Schlafen, Bildschirm und Bewegung",
+   "line": "HSU3/4.2.2.4 HSU3/4.2.2.i3 HSU1/2.2.2.3",
+   "why": "Aus der englischen Stunde „Sleep, Screens, and an Hour of Play“ (g3-healthy-body-healthy-choices#5). HSU3/4.2.2.4: nutzen Möglichkeiten der aktiven Freizeitgestaltung für Kinder und Jugendliche in der erweiterten Umgebung."
+  },
+  {
+   "unit": "su3-gesund-bleiben",
+   "after": "3:sleep-screens-play",
+   "point": "3:big-feelings",
+   "types": [
+    "G3-609"
+   ],
+   "title": "Starke Gefühle: benennen und beruhigen",
+   "line": "HSU3/4.2.2.1",
+   "why": "Aus der englischen Stunde „Big Feelings: Name It, Calm It, Say It“ (g3-safe-kind-and-ready-to-help#1). HSU3/4.2.2.1: erklären die Bedeutung von Achtsamkeit gegenüber eigenen Gefühlen für Gesundheit und Wohlbefinden."
+  },
+  {
+   "unit": "su3-gesund-bleiben",
+   "after": "3:big-feelings",
+   "point": "3:first-aid-small-injuries",
+   "needs": "de-su-30",
+   "title": "Erste Hilfe bei kleinen Verletzungen",
+   "line": "HSU3/4.2.1.i4 HSU3/4.2.1.5",
+   "why": "Neu für den Lehrplan. HSU3/4.2.1.i4: Erste-Hilfe (z. B. Wundversorgung, Kühlen oder Wärmen, Schockbekämpfung, stabile Seitenlage, Beine hochlagern), Notruf absetzen"
+  },
+  {
+   "unit": "su3-gesund-bleiben",
+   "after": "3:first-aid-small-injuries",
+   "point": "3:every-child-deserves-care",
+   "types": [
+    "G3-881"
+   ],
+   "title": "Jedes Kind hat ein Recht auf Schutz",
+   "line": "HSU3/4.2.1.i1 HSU3/4.2.2.i1 SU.2.2.k5",
+   "why": "Aus der englischen Stunde „Every Child Deserves Care: Needs, Safety and Telling“ (g3-friendships-and-staying-safe#6). HSU3/4.2.1.i1: Schutz vor Missbrauch"
+  },
+  {
+   "unit": "su3-orientierung",
+   "after": "3:anticipate-traffic-dangers",
+   "point": "3:grid-map",
+   "types": [
+    "G3-616"
+   ],
+   "title": "Eine Gitterkarte unseres Ortes",
+   "line": "HSU3/4.5.1.2 SU.4.1.k1",
+   "why": "Aus der englischen Stunde „Make a Grid Map of Our Community“ (g3-maps-world-and-state#3). HSU3/4.5.1.2: lesen Karten und berücksichtigen dabei zentrale Kartenmerkmale (z. B. Höhendarstellung, Maßstab, Kartenzeichen und Legende, Generalisierung, Nordung)."
+  },
+  {
+   "unit": "su3-orientierung",
+   "after": "3:grid-map",
+   "point": "3:map-types",
+   "needs": "de-su-31",
+   "title": "Stadtplan, Wanderkarte, Wetterkarte: verschiedene Karten",
+   "line": "HSU3/4.5.1.i2 HSU3/4.5.1.3 SU.3.5.2",
+   "why": "Neu für den Lehrplan. HSU3/4.5.1.i2: unterschiedliche Karten (z. B. topographische und thematische Karten) und ihre Merkmale"
+  },
+  {
+   "unit": "su3-frueher-und-heute",
+   "after": "3:inventions",
+   "point": "3:double-timeline",
+   "types": [
+    "G3-625"
+   ],
+   "title": "Eine doppelte Zeitleiste",
+   "line": "HSU3/4.4.1.i1 SU.6.1.k1",
+   "why": "Aus der englischen Stunde „A Double Timeline“ (g3-our-community-then-and-now#2). HSU3/4.4.1.i1: Zeiteinteilung und Zeiträume: Vergangenheit – Gegenwart – Zukunft, Jahr, Jahrzehnt, Jahrhundert, Jahrtausend, Epoche"
+  },
+  {
+   "unit": "su3-frueher-und-heute",
+   "after": "3:double-timeline",
+   "point": "3:then-and-now",
+   "types": [
+    "G3-626"
+   ],
+   "title": "Leben auf dem Land früher und heute",
+   "line": "SU.3.1.2 SU.6.2.k1",
+   "why": "Aus der englischen Stunde „Life Then and Now“ (g3-our-community-then-and-now#4). SU.3.1.2: Einblick gewinnen in Lebensgewohnheiten der Region auf dem Land früher und heute"
+  }
+ ],
+ "units": [
+  {
+   "id": "de1-su-hoeren-und-schall",
+   "slug": "hoeren-und-schall-sachunterricht-klasse-1",
+   "title": "Hören und Schall",
+   "grade": "1",
+   "subject": "sachunterricht",
+   "metaTitle": "Hören und Schall – Sachunterricht Klasse 1",
+   "metaDescription": "{L} Stunden für Klasse 1: sicher forschen, Schall als Schwingung erleben, ein Becher-Telefon bauen und laute und leise Töne vergleichen.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:safe-sound-tests",
+     "types": [
+      "G1-867"
+     ],
+     "title": "Sicher forschen: Regeln beim Experimentieren",
+     "line": "SU.1-2.4.2.2 HSU1/2.3.3.1",
+     "why": "Aus der englischen Stunde „Safe Sound Scientists“ (g1-sound-and-vibrations#2). SU.1-2.4.2.2: Experimentieren als Methode zur gezielten Untersuchung"
+    },
+    {
+     "point": "1:vibrations-make-sound",
+     "types": [
+      "G1-626"
+     ],
+     "title": "Schall entsteht, wenn etwas schwingt",
+     "line": "SU.1-2.4.2.3 SU.3.2.s3",
+     "why": "Aus der englischen Stunde „Feel the Buzz: Vibrations Make Sound“ (g1-sound-and-vibrations#3). SU.1-2.4.2.3: Erzeugen von Geräuschen und Tönen durch bewegte Luft"
+    },
+    {
+     "point": "1:sound-moves-things",
+     "types": [
+      "G1-627"
+     ],
+     "title": "Schall bewegt Dinge",
+     "line": "SU.3.2.s3 SU.3.2.s2",
+     "why": "Aus der englischen Stunde „Sound Makes Things Move“ (g1-sound-and-vibrations#4). SU.3.2.s3: benennen und beschreiben Naturphänomene (u. a Magnetismus)."
+    },
+    {
+     "point": "1:cup-telephone",
+     "types": [
+      "G1-628"
+     ],
+     "title": "Das Becher-Telefon",
+     "line": "SU.5.1.s2 SU.3.2.s3",
+     "why": "Aus der englischen Stunde „Cup Telephones“ (g1-sound-and-vibrations#5). SU.5.1.s2: finden Lösungen für einfache technische Aufgaben, planen und realisieren deren Umsetzung"
+    },
+    {
+     "point": "2:quiet-loud-sounds",
+     "types": [
+      "G2-859"
+     ],
+     "title": "Laute und leise Töne",
+     "line": "SU.1-2.4.2.3 HSU1/2.2.1.2",
+     "why": "Aus der englischen Stunde „Quiet and Loud Sounds“ (g2-heating-and-cooling#7). SU.1-2.4.2.3: Erzeugen von Geräuschen und Tönen durch bewegte Luft"
+    }
+   ]
+  },
+  {
+   "id": "de1-su-licht-und-spiegel",
+   "slug": "licht-schatten-spiegel-sachunterricht-klasse-1",
+   "title": "Licht, Schatten und Spiegel",
+   "grade": "1",
+   "subject": "sachunterricht",
+   "metaTitle": "Licht, Schatten und Spiegel – Sachunterricht Klasse 1",
+   "metaDescription": "{L} Stunden für Klasse 1: ohne Licht kein Sehen, Spiegel lenken Licht, der Schatten wandert, Lichtsignale und Lampen, die Menschen erfunden haben.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:see-with-light",
+     "types": [
+      "G1-629"
+     ],
+     "title": "Ohne Licht sehen wir nichts",
+     "line": "SU.1-2.4.1.3 SU.1-2.4.1.2",
+     "why": "Aus der englischen Stunde „We See Only with Light“ (g1-light-shadows-signals#1). SU.1-2.4.1.3: Untersuchungen mit Licht · lichtdurchlässige, lichtundurchlässige und reflektierende Materialien · Beziehungen zwischen Lichtquelle, Gegenstand und …"
+    },
+    {
+     "point": "1:mirrors-bounce-light",
+     "types": [
+      "G1-631"
+     ],
+     "title": "Spiegel lenken das Licht um",
+     "line": "SU.1-2.4.1.3 SU.3.2.s3",
+     "why": "Aus der englischen Stunde „Mirrors Bounce Light“ (g1-light-shadows-signals#3). SU.1-2.4.1.3: Untersuchungen mit Licht · lichtdurchlässige, lichtundurchlässige und reflektierende Materialien · Beziehungen zwischen Lichtquelle, Gegenstand und …"
+    },
+    {
+     "point": "1:shadow-through-day",
+     "types": [
+      "G1-634"
+     ],
+     "title": "Mein Schatten im Laufe des Tages",
+     "line": "SU.1-2.4.1.1 HSU1/2.4.1.2",
+     "why": "Aus der englischen Stunde „My Shadow Through the Day“ (g1-weather-and-sky#4). SU.1-2.4.1.1: Wirkung des Sonnenlichts"
+    },
+    {
+     "point": "1:light-messages",
+     "types": [
+      "G1-633"
+     ],
+     "title": "Nachrichten mit Licht: Ampel, Leuchtturm, Blinker",
+     "line": "SU.1-2.4.1.2 SU.5.2.s2",
+     "why": "Aus der englischen Stunde „Send a Message with Light“ (g1-light-shadows-signals#5). SU.1-2.4.1.2: Bedeutung künstlicher Lichtquellen"
+    },
+    {
+     "point": "1:light-inventions",
+     "types": [
+      "G1-870"
+     ],
+     "title": "Lampen und andere Licht-Erfindungen",
+     "line": "SU.1-2.4.1.2 SU.5.2.s2",
+     "why": "Aus der englischen Stunde „Light Inventions That Help“ (g1-light-shadows-signals#6). SU.1-2.4.1.2: Bedeutung künstlicher Lichtquellen"
+    }
+   ]
+  },
+  {
+   "id": "de1-su-sonne-mond-sterne",
+   "slug": "sonne-mond-und-sterne-sachunterricht-klasse-1",
+   "title": "Sonne, Mond und Sterne",
+   "grade": "1",
+   "subject": "sachunterricht",
+   "metaTitle": "Sonne, Mond und Sterne – Sachunterricht Klasse 1",
+   "metaDescription": "{L} Stunden für Klasse 1: Sonne, Erde und Mond, Sterne in der Nacht, ein Mond-Tagebuch und warum die Tage im Sommer länger sind.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:sun-earth-moon",
+     "types": [
+      "G1-378",
+      "G1-391"
+     ],
+     "title": "Sonne, Erde und Mond",
+     "line": "HSU1/2.4.1.2 SU.3.2.s3",
+     "why": "Aus der englischen Stunde „Sun, Earth, and Moon“ (g1-weather-and-sky#2). HSU1/2.4.1.2: bringen Zeitspannen (Tag, Monat, Jahr) mit eigenen Beobachtungen zu Veränderungen im Tages- und Jahresablauf in Bezug und beschreiben den …"
+    },
+    {
+     "point": "1:day-night-sky",
+     "types": [
+      "G1-636"
+     ],
+     "title": "Sterne am Nachthimmel",
+     "line": "SU.3.2.s3 HSU1/2.4.1.1",
+     "why": "Aus der englischen Stunde „Stars Come Out at Night“ (g1-weather-and-sky#6). SU.3.2.s3: benennen und beschreiben Naturphänomene (u. a Magnetismus)."
+    },
+    {
+     "point": "1:moon-journal",
+     "types": [
+      "G1-635"
+     ],
+     "title": "Mein Mond-Tagebuch",
+     "line": "HSU1/2.4.1.2 SU.6.1.s1",
+     "why": "Aus der englischen Stunde „Moon Journal“ (g1-weather-and-sky#5). HSU1/2.4.1.2: bringen Zeitspannen (Tag, Monat, Jahr) mit eigenen Beobachtungen zu Veränderungen im Tages- und Jahresablauf in Bezug und beschreiben den …"
+    },
+    {
+     "point": "1:daylight-hours",
+     "types": [
+      "G1-637"
+     ],
+     "title": "Wie lang ist der Tag?",
+     "line": "HSU1/2.4.1.2 SU.6.1.s1",
+     "why": "Aus der englischen Stunde „How Long Is the Day?“ (g1-weather-and-sky#7). HSU1/2.4.1.2: bringen Zeitspannen (Tag, Monat, Jahr) mit eigenen Beobachtungen zu Veränderungen im Tages- und Jahresablauf in Bezug und beschreiben den …"
+    },
+    {
+     "point": "1:models-of-the-sky",
+     "types": [
+      "G1-868"
+     ],
+     "title": "Modelle vom Himmel",
+     "line": "SU.3.2.s3 HSU1/2.4.1.2",
+     "why": "Aus der englischen Stunde „Models of the Sky“ (g1-weather-and-sky#3). SU.3.2.s3: benennen und beschreiben Naturphänomene (u. a Magnetismus)."
+    }
+   ]
+  },
+  {
+   "id": "de1-su-winterzeit",
+   "slug": "winterzeit-sachunterricht-klasse-1",
+   "title": "Winterzeit: Advent, Vögel, Spuren und Wetter",
+   "grade": "1",
+   "subject": "sachunterricht",
+   "metaTitle": "Winterzeit – Sachunterricht Klasse 1",
+   "metaDescription": "{L} Stunden für Klasse 1: Advent und Nikolaus, Vögel am Futterhaus, Tierspuren im Schnee und das Winterwetter beobachten und notieren.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:advent-nikolaus",
+     "types": [
+      "G1-956"
+     ],
+     "needs": "de-su-32",
+     "title": "Advent, Nikolaus und Weihnachten",
+     "line": "HSU1/2.4.1.3 SU.1-2.5.1.4 SU.6.1.s1",
+     "why": "Neu für den Lehrplan. HSU1/2.4.1.3: ordnen Feste ihrem Datum oder ihrer zeitlichen Lage im Jahreslauf zu."
+    },
+    {
+     "point": "1:winter-birds",
+     "types": [
+      "G1-957"
+     ],
+     "needs": "de-su-33",
+     "title": "Vögel am Futterhaus",
+     "line": "SU.1-2.3.5.1 HSU1/2.3.1.1 HSU1/2.3.1.5",
+     "why": "Neu für den Lehrplan. SU.1-2.3.5.1: Unterscheiden von vier Vertretern der Vögel"
+    },
+    {
+     "point": "1:animal-tracks",
+     "types": [
+      "G1-772"
+     ],
+     "title": "Tierspuren im Schnee",
+     "line": "HSU1/2.3.1.5 SU.1-2.3.5.2",
+     "why": "Neu für den Lehrplan. HSU1/2.3.1.5: beobachten, beschreiben und dokumentieren jahreszeitliche Veränderungen typischer Tier- und Pflanzenarten eines ausgewählten Lebensraums."
+    },
+    {
+     "point": "1:weather",
+     "types": [
+      "G1-362",
+      "G1-363"
+     ],
+     "title": "Wetterwörter und Wetterbericht",
+     "line": "HSU1/2.3.3.3 SU.1-2.4.3.2",
+     "why": "Aus der englischen Stunde „Weather Words and the Weekly Forecast“ (g1-weather-and-sky#1). HSU1/2.3.3.3: untersuchen mit einfachen Messgeräten Wettererscheinungen, dokumentieren diese und setzen Veränderungen in der Natur dazu in Beziehung."
+    }
+   ]
+  },
+  {
+   "id": "de1-su-gefuehle-und-hilfe",
+   "slug": "gefuehle-freunde-hilfe-holen-sachunterricht-klasse-1",
+   "title": "Gefühle, Freunde und Hilfe holen",
+   "grade": "1",
+   "subject": "sachunterricht",
+   "metaTitle": "Gefühle, Freunde und Hilfe holen – Sachunterricht Klasse 1",
+   "metaDescription": "{L} Stunden für Klasse 1: mit Wut umgehen, Streit lösen, Ärgern von Mobbing unterscheiden, Gefahren meiden, Medien nutzen und Hilfe holen.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:big-feelings-and-stress",
+     "types": [
+      "G1-835"
+     ],
+     "title": "Wut und Stress: was mir hilft",
+     "line": "HSU1/2.2.2.2 SU.1.1.s1",
+     "why": "Aus der englischen Stunde „Big Feelings and Stress: Good Stress, Hard Stress“ (g1-feelings-and-friendships#1). HSU1/2.2.2.2: wenden Strategien an, um sich nicht von negativen Gefühlen (z. B. Wut, Ärger) überwältigen zu lassen."
+    },
+    {
+     "point": "1:make-friends-solve-conflicts",
+     "types": [
+      "G1-836"
+     ],
+     "title": "Freunde finden und Streit lösen",
+     "line": "HSU1/2.1.1.1 SU.1.1.s1",
+     "why": "Aus der englischen Stunde „Making Friends and Solving Conflicts“ (g1-feelings-and-friendships#2). HSU1/2.1.1.1: wenden Kompromisse zum Lösen von Konflikten und Problemen an."
+    },
+    {
+     "point": "1:teasing-or-bullying",
+     "types": [
+      "G1-838"
+     ],
+     "title": "Spaß, Ärgern oder Mobbing?",
+     "line": "HSU1/2.1.1.2 SU.1.1.s1",
+     "why": "Aus der englischen Stunde „Teasing, Joking, Playing or Bullying?“ (g1-feelings-and-friendships#4). HSU1/2.1.1.2: versetzen sich in fremde Rollen und Positionen und nehmen eine Situation aus unterschiedlichen Blickwinkeln wahr."
+    },
+    {
+     "point": "1:safe-or-unsafe-stay-away",
+     "types": [
+      "G1-840"
+     ],
+     "title": "Sicher oder gefährlich? Weggehen und Bescheid sagen",
+     "line": "SU.1-2.2.5.1 HSU1/2.2.1.3",
+     "why": "Aus der englischen Stunde „Safe or Unsafe? Stay Away and Tell“ (g1-feelings-and-friendships#5). SU.1-2.2.5.1: Beachten von Unfallgefahren"
+    },
+    {
+     "point": "1:medicine-safety",
+     "types": [
+      "G1-841"
+     ],
+     "title": "Medikamente nur von Erwachsenen",
+     "line": "SU.1-2.2.5.1 SU.1-2.4.6",
+     "why": "Aus der englischen Stunde „Medicine Safety and Harmful Things“ (g1-feelings-and-friendships#6). SU.1-2.2.5.1: Beachten von Unfallgefahren"
+    },
+    {
+     "point": "1:grown-ups-phone-number",
+     "types": [
+      "G1-950"
+     ],
+     "title": "Meine Notfallkarte: wen ich anrufen kann",
+     "line": "SU.1-2.2.4 SU.1-2.2.5.1",
+     "why": "Aus der englischen Stunde „My Safety Card: A Grown-Up's Phone Number“ (g1-staying-safe#4). SU.1-2.2.4: Einblick gewinnen in Erste-Hilfe-Maßnahmen beim Auftreten von Verletzungen im Alltag"
+    },
+    {
+     "point": "1:help-a-friend",
+     "types": [
+      "G1-652"
+     ],
+     "title": "Einem Freund helfen, gesund zu bleiben",
+     "line": "HSU1/2.2.1.3 SU.1.1.s1",
+     "why": "Aus der englischen Stunde „Helping a Friend Stay Healthy“ (g1-healthy-habits-food#7). HSU1/2.2.1.3: begründen die Bedeutung von Schutz und Pflege des Körpers und gehen mit ihrem eigenen Körper achtsam um."
+    },
+    {
+     "point": "1:media-in-my-day",
+     "types": [
+      "G1-958"
+     ],
+     "needs": "de-su-34",
+     "title": "Buch, Hörspiel, Tablet: Medien in meinem Alltag",
+     "line": "HSU1/2.1.2.1 HSU1/2.1.2.i1 SU.1-2.1.2",
+     "why": "Neu für den Lehrplan. HSU1/2.1.2.1: unterscheiden Medien und beschreiben, wie sie selbst Medien nutzen."
+    },
+    {
+     "point": "1:online-feels-wrong-get-help",
+     "types": [
+      "G1-896"
+     ],
+     "title": "Wenn mir online etwas komisch vorkommt",
+     "line": "HSU1/2.1.2.1 SU.1.1.s1",
+     "why": "Aus der englischen Stunde „Something Online Feels Wrong: How to Get Help“ (g1-staying-safe#8). HSU1/2.1.2.1: unterscheiden Medien und beschreiben, wie sie selbst Medien nutzen."
+    }
+   ]
+  },
+  {
+   "id": "de1-su-schule-und-umgebung",
+   "slug": "schule-und-umgebung-erkunden-sachunterricht-klasse-1",
+   "title": "Schule und Umgebung erkunden",
+   "grade": "1",
+   "subject": "sachunterricht",
+   "metaTitle": "Schule und Umgebung erkunden – Sachunterricht Klasse 1",
+   "metaDescription": "{L} Stunden für Klasse 1: sich im Schulhaus zurechtfinden, Kartenzeichen lesen, die Schulumgebung erkunden und entdecken, was es in unserem Ort gibt.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:where-in-the-classroom",
+     "types": [
+      "G1-852"
+     ],
+     "title": "Wo ist was in unserem Schulhaus?",
+     "line": "SU.1-2.5.1.1 HSU1/2.5.1.3",
+     "why": "Aus der englischen Stunde „Where Is It in Our Classroom?“ (g1-maps-and-places#2). SU.1-2.5.1.1: Orientieren im Schulhaus und Gelände"
+    },
+    {
+     "point": "1:map-key",
+     "id": "kartenzeichen-und-legende-lesen",
+     "types": [
+      "G1-379"
+     ],
+     "title": "Kartenzeichen und Legende lesen",
+     "line": "HSU1/2.5.1.4 SU.4.1.s2",
+     "why": "Aus der englischen Stunde „Read the Map Key“ (g1-maps-and-places#1). HSU1/2.5.1.4: lesen einfache Pläne (z. B. Skizzen und Grundrisse) von vertrauten Räumen sinnerfassend und nutzen Raum-Lage-Begriffe, um Wege und Objekte darauf zu …"
+    },
+    {
+     "point": "1:explore-the-neighbourhood",
+     "types": [
+      "G1-778"
+     ],
+     "title": "Wir erkunden die Umgebung der Schule",
+     "line": "HSU1/2.5.1.1 SU.1-2.5.1.3 HSU1/2.5.1.i1",
+     "why": "Neu für den Lehrplan. HSU1/2.5.1.1: beschreiben, was ihnen in Räumen auffällt, wie sie ihre Umwelt empfinden und was ihnen bedeutsam ist."
+    },
+    {
+     "point": "1:our-town-places",
+     "types": [
+      "G1-959"
+     ],
+     "needs": "de-su-35",
+     "title": "Was es in unserem Ort gibt",
+     "line": "SU.4.2.s1 HSU1/2.5.2.i1 SU.1-2.5.1.3",
+     "why": "Neu für den Lehrplan. SU.4.2.s1: benennen die räumliche Struktur ihrer vertrauten Umgebung (Wohnort, kulturelle Angebote, Freizeitangebote)"
+    },
+    {
+     "point": "1:work-fits-land",
+     "types": [
+      "G1-660"
+     ],
+     "title": "Arbeit, die zur Landschaft passt",
+     "line": "HSU1/2.5.2.1 SU.4.1.s3",
+     "why": "Aus der englischen Stunde „Work That Fits the Land“ (g1-maps-and-places#6). HSU1/2.5.2.1: beschreiben die Nutzung, Gestaltung, Veränderung und ggf. Gefährdung eines vertrauten Raums durch Menschen."
+    },
+    {
+     "point": "1:landforms-water-weather",
+     "types": [
+      "G1-854"
+     ],
+     "title": "Berge, Flüsse, Felder: Landschaften und Wetter",
+     "line": "HSU1/2.5.1.i2 HSU1/2.5.1.2",
+     "why": "Aus der englischen Stunde „Landforms, Water, Resources and Weather“ (g1-maps-and-places#4). HSU1/2.5.1.i2: Räume nah und fern"
+    }
+   ]
+  },
+  {
+   "id": "de1-su-stoffe-untersuchen",
+   "slug": "stoffe-untersuchen-sachunterricht-klasse-1",
+   "title": "Stoffe untersuchen: Boden, Steine, Wasser",
+   "grade": "1",
+   "subject": "sachunterricht",
+   "metaTitle": "Stoffe untersuchen – Sachunterricht Klasse 1",
+   "metaDescription": "{L} Stunden für Klasse 1: nach Eigenschaften sortieren, Stoffe erkennen, den Boden erforschen, Steine nutzen und dem Wasser von der Pfütze bis zum Meer folgen.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:sort-by-property",
+     "types": [
+      "G1-898"
+     ],
+     "title": "Sortieren nach Form, Farbe, Oberfläche, Größe und Gewicht",
+     "line": "SU.3.2.s1 HSU1/2.3.2.1",
+     "why": "Aus der englischen Stunde „Sort by Shape, Color, Texture, Size, and Weight“ (g1-materials-and-rafts#2). SU.3.2.s1: ordnen Materialien und Gegenstände aus ihrem Alltag nach ausgewählten Aspekten (u. a. Volumen, Form)"
+    },
+    {
+     "point": "1:soil-detectives",
+     "types": [
+      "G1-874"
+     ],
+     "title": "Boden-Detektive",
+     "line": "SU.3.2.s2 HSU1/2.3.2.1",
+     "why": "Aus der englischen Stunde „Soil Detectives“ (g1-materials-and-rafts#3). SU.3.2.s2: untersuchen in Versuchen chemische und physikalische Eigenschaften von Stoffen"
+    },
+    {
+     "point": "1:rocks-soil-water-uses",
+     "types": [
+      "G1-875"
+     ],
+     "title": "Wozu wir Steine, Boden und Wasser brauchen",
+     "line": "SU.3.2.s2 SU.3.3.s1",
+     "why": "Aus der englischen Stunde „Rocks, Soil, and Water Help Us“ (g1-materials-and-rafts#4). SU.3.2.s2: untersuchen in Versuchen chemische und physikalische Eigenschaften von Stoffen"
+    },
+    {
+     "point": "1:puddle-to-ocean",
+     "types": [
+      "G1-899"
+     ],
+     "title": "Von der Pfütze bis zum Meer",
+     "line": "SU.1-2.4.7 SU.1-2.4.5.1",
+     "why": "Aus der englischen Stunde „From a Puddle to the Ocean“ (g1-materials-and-rafts#5). SU.1-2.4.7: Sich positionieren zur Bedeutung des Wassers"
+    }
+   ]
+  },
+  {
+   "id": "de1-su-tiere-pflanzen-wachsen",
+   "slug": "tiere-und-pflanzen-wachsen-sachunterricht-klasse-1",
+   "title": "Tiere und Pflanzen wachsen",
+   "grade": "1",
+   "subject": "sachunterricht",
+   "metaTitle": "Tiere und Pflanzen wachsen – Sachunterricht Klasse 1",
+   "metaDescription": "{L} Stunden für Klasse 1: vom Ei zum Küken und Schmetterling, vom Samen zur Pflanze, Tiereltern und ihre Jungen und warum Junge den Eltern ähneln.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:life-cycles",
+     "types": [
+      "G1-203",
+      "G1-377"
+     ],
+     "title": "Vom Ei zum Küken, vom Ei zum Schmetterling",
+     "line": "SU.3.1.s1 HSU3/4.3.1.5",
+     "why": "Aus der englischen Stunde „Life Cycles in Order“ (g1-plants-and-young#2). SU.3.1.s1: unterscheiden typische Tiere in deren Lebensräumen (u. a. Körperbau, Ernährung)"
+    },
+    {
+     "point": "1:life-cycles",
+     "id": "vom-samen-zur-pflanze",
+     "types": [
+      "G1-388",
+      "G1-389"
+     ],
+     "title": "Vom Samen zur Pflanze, vom Laich zum Frosch",
+     "line": "SU.1-2.3.3.2 SU.3.1.s2",
+     "why": "Aus der englischen Stunde „Life Cycles in Order“ (g1-plants-and-young#2). SU.1-2.3.3.2: Bedingungen für Keimung - Entwicklung - Wachstum · Begriffe: Wurzel, Stängel, Blatt, Blüte, Frucht, Samen · Ausbildung der Frucht bei Obstgehölzen"
+    },
+    {
+     "point": "1:life-cycles-bird-mammal-fish",
+     "types": [
+      "G1-900"
+     ],
+     "title": "Vogel, Säugetier, Fisch: wie sie aufwachsen",
+     "line": "SU.3.1.s1",
+     "why": "Aus der englischen Stunde „Life Cycles: A Bird, a Mammal, and a Fish“ (g1-plants-and-young#3). SU.3.1.s1: unterscheiden typische Tiere in deren Lebensräumen (u. a. Körperbau, Ernährung)"
+    },
+    {
+     "point": "1:animal-parents",
+     "types": [
+      "G1-638"
+     ],
+     "title": "Tiereltern und ihre Jungen",
+     "line": "SU.3.1.s1 HSU1/2.3.1.3",
+     "why": "Aus der englischen Stunde „Animal Parents and Their Young“ (g1-animal-bodies-homes-families#6). SU.3.1.s1: unterscheiden typische Tiere in deren Lebensräumen (u. a. Körperbau, Ernährung)"
+    },
+    {
+     "point": "1:like-parents",
+     "types": [
+      "G1-640"
+     ],
+     "title": "Wie die Eltern, aber nicht ganz",
+     "line": "SU.3.1.s1 SU.3.1.s2",
+     "why": "Aus der englischen Stunde „Like Their Parents, but Not Exactly“ (g1-plants-and-young#4). SU.3.1.s1: unterscheiden typische Tiere in deren Lebensräumen (u. a. Körperbau, Ernährung)"
+    },
+    {
+     "point": "1:seedlings-and-parent",
+     "types": [
+      "G1-641"
+     ],
+     "title": "Junge Pflanze, große Pflanze",
+     "line": "SU.3.1.s2 SU.1-2.3.3.2",
+     "why": "Aus der englischen Stunde „Young Plants and Grown Plants“ (g1-plants-and-young#5). SU.3.1.s2: unterscheiden typische Pflanzen in deren Lebensräumen (Teile der Pflanze, Entwicklung)"
+    }
+   ]
+  },
+  {
+   "id": "de2-su-zusammen-in-klasse-und-gemeinde",
+   "slug": "zusammen-in-klasse-und-gemeinde-sachunterricht-klasse-2",
+   "title": "Zusammen in Klasse und Gemeinde",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "metaTitle": "Zusammen in Klasse und Gemeinde – Sachunterricht Klasse 2",
+   "metaDescription": "{L} Stunden für Klasse 2: eine Klassenvereinbarung schließen, Regeln im Ort verstehen und erfahren, was die Gemeinde für alle tut und wer welche Arbeit macht.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:class-agreement",
+     "types": [
+      "G2-614"
+     ],
+     "title": "Unsere Klassenvereinbarung",
+     "line": "HSU1/2.1.1.3 HSU1/2.1.1.i1 SU.1.1.s2",
+     "why": "Aus der englischen Stunde „Our Class Agreement“ (g2-our-class-and-community#1). HSU1/2.1.1.3: beschreiben die Bedeutung von Aufgaben und Regeln für das Zusammenleben in der Gemeinschaft und bei Entscheidungsprozessen, gestalten sie mit und …"
+    },
+    {
+     "point": "2:class-vote-tally",
+     "types": [
+      "G2-826"
+     ],
+     "title": "Abstimmen mit Strichliste",
+     "line": "HSU1/2.1.1.3 SU.1.1.s3",
+     "why": "Aus der englischen Stunde „A Class Vote in Tally Marks“ (g2-our-class-and-community#2). HSU1/2.1.1.3: beschreiben die Bedeutung von Aufgaben und Regeln für das Zusammenleben in der Gemeinschaft und bei Entscheidungsprozessen, gestalten sie mit und …"
+    },
+    {
+     "point": "2:community-laws",
+     "types": [
+      "G2-615"
+     ],
+     "title": "Regeln und Gesetze in unserem Ort",
+     "line": "HSU1/2.1.1.3 SU.1.1.s2",
+     "why": "Aus der englischen Stunde „Laws in Our Community“ (g2-our-class-and-community#4). HSU1/2.1.1.3: beschreiben die Bedeutung von Aufgaben und Regeln für das Zusammenleben in der Gemeinschaft und bei Entscheidungsprozessen, gestalten sie mit und …"
+    },
+    {
+     "point": "2:government-services",
+     "types": [
+      "G2-617"
+     ],
+     "title": "Was die Gemeinde für uns tut",
+     "line": "SU.1-2.5.1.3 HSU1/2.5.2.i1",
+     "why": "Aus der englischen Stunde „Services Our Government Provides“ (g2-our-class-and-community#7). SU.1-2.5.1.3: öffentliche Einrichtungen im Schul- und Wohnumfeld"
+    },
+    {
+     "point": "2:who-does-what-in-town",
+     "types": [
+      "G2-757"
+     ],
+     "title": "Wer macht was in unserem Ort?",
+     "line": "SU.5.3.s2 HSU1/2.6.1.3",
+     "why": "Aus der englischen Stunde „Who Does What? Working Together in Town“ (g2-our-class-and-community#8). SU.5.3.s2: ordnen aus dem Alltag bekannte Berufe verschiedenen Arbeitsfeldern zu."
+    }
+   ]
+  },
+  {
+   "id": "de2-su-materialien",
+   "slug": "materialien-pruefen-und-nutzen-sachunterricht-klasse-2",
+   "title": "Materialien prüfen und nutzen",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "metaTitle": "Materialien prüfen und nutzen – Sachunterricht Klasse 2",
+   "metaDescription": "{L} Stunden für Klasse 2: Materialien erkennen, sicher testen, Eigenschaften beschreiben, das beste Material wählen und Dinge zerlegen und neu bauen.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:materials",
+     "types": [
+      "G2-348"
+     ],
+     "title": "Woraus ist es? Materialien erkennen",
+     "line": "SU.3.2.s1 HSU1/2.3.2.2",
+     "why": "Aus der englischen Stunde „Sort by Material“ (g2-properties-of-materials#1). SU.3.2.s1: ordnen Materialien und Gegenstände aus ihrem Alltag nach ausgewählten Aspekten (u. a. Volumen, Form)"
+    },
+    {
+     "point": "2:safe-material-tests",
+     "types": [
+      "G2-850"
+     ],
+     "title": "Materialien sicher testen",
+     "line": "SU.1-2.4.2.2 HSU1/2.3.2.1",
+     "why": "Aus der englischen Stunde „Safe Material Tests“ (g2-properties-of-materials#3). SU.1-2.4.2.2: Experimentieren als Methode zur gezielten Untersuchung"
+    },
+    {
+     "point": "2:describe-materials",
+     "types": [
+      "G2-584"
+     ],
+     "title": "Hart, biegsam, rau, saugt Wasser auf",
+     "line": "HSU1/2.3.2.1 SU.3.2.s2",
+     "why": "Aus der englischen Stunde „Describe It: Hard, Bendy, Rough, Soaks Up Water“ (g2-properties-of-materials#4). HSU1/2.3.2.1: untersuchen und dokumentieren ausgewählte Eigenschaften verschiedener Stoffe."
+    },
+    {
+     "point": "2:best-material",
+     "types": [
+      "G2-585"
+     ],
+     "title": "Das beste Material für die Aufgabe",
+     "line": "SU.5.1.s2 SU.3.2.s2",
+     "why": "Aus der englischen Stunde „The Best Material for the Job“ (g2-properties-of-materials#6). SU.5.1.s2: finden Lösungen für einfache technische Aufgaben, planen und realisieren deren Umsetzung"
+    },
+    {
+     "point": "2:take-apart-build",
+     "types": [
+      "G2-586"
+     ],
+     "title": "Zerlegen und etwas Neues bauen",
+     "line": "SU.5.1.s2 SU.5.1.s3",
+     "why": "Aus der englischen Stunde „Take It Apart, Build Something New“ (g2-properties-of-materials#8). SU.5.1.s2: finden Lösungen für einfache technische Aufgaben, planen und realisieren deren Umsetzung"
+    }
+   ]
+  },
+  {
+   "id": "de2-su-warm-und-kalt",
+   "slug": "warm-und-kalt-sachunterricht-klasse-2",
+   "title": "Warm und kalt: schmelzen und erstarren",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "metaTitle": "Warm und kalt – Sachunterricht Klasse 2",
+   "metaDescription": "{L} Stunden für Klasse 2: Temperatur in Grad Celsius messen, Eis schmelzen und Wasser gefrieren lassen, Wärme im Alltag und was sich nicht mehr umkehren lässt.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:thermometer-celsius",
+     "needs": "de-su-36",
+     "title": "Das Thermometer: Grad Celsius ablesen",
+     "line": "SU.1-2.4.3.3 HSU1/2.3.3.3",
+     "why": "Neu für den Lehrplan. SU.1-2.4.3.3: Temperaturmessung mit Skalenthermometer, Begriffe: Skala, Gefrier- und Schmelzpunkt"
+    },
+    {
+     "point": "2:ice-melt-fastest",
+     "types": [
+      "G2-595"
+     ],
+     "title": "Wo schmilzt das Eis am schnellsten?",
+     "line": "SU.1-2.4.3.3 SU.3.2.s2",
+     "why": "Aus der englischen Stunde „Where Does Ice Melt Fastest?“ (g2-heating-and-cooling#1). SU.1-2.4.3.3: Temperaturmessung mit Skalenthermometer, Begriffe: Skala, Gefrier- und Schmelzpunkt"
+    },
+    {
+     "point": "2:melt-freeze-back",
+     "types": [
+      "G2-596"
+     ],
+     "title": "Schmelzen und wieder fest werden",
+     "line": "SU.3.2.s2 SU.1-2.4.3.3",
+     "why": "Aus der englischen Stunde „Melt It, Freeze It Back“ (g2-heating-and-cooling#2). SU.3.2.s2: untersuchen in Versuchen chemische und physikalische Eigenschaften von Stoffen"
+    },
+    {
+     "point": "2:changes-cannot-undo",
+     "types": [
+      "G2-597"
+     ],
+     "title": "Veränderungen, die bleiben",
+     "line": "SU.3.2.s2 HSU1/2.3.2.1",
+     "why": "Aus der englischen Stunde „Changes We Cannot Undo“ (g2-heating-and-cooling#3). SU.3.2.s2: untersuchen in Versuchen chemische und physikalische Eigenschaften von Stoffen"
+    },
+    {
+     "point": "1:heat-in-everyday-life",
+     "types": [
+      "G1-873"
+     ],
+     "title": "Wärme im Alltag",
+     "line": "SU.3.3.s1 HSU1/2.3.2.1",
+     "why": "Aus der englischen Stunde „Heat in Everyday Life“ (g1-sound-and-vibrations#7). SU.3.3.s1: untersuchen Energienutzungen im Alltag und prüfen mögliche Handlungsalternativen (u. a. Energiebedarf digitaler Geräte, Mobilität)."
+    }
+   ]
+  },
+  {
+   "id": "de2-su-land-und-wasser",
+   "slug": "land-und-wasser-auf-der-erde-sachunterricht-klasse-2",
+   "title": "Land und Wasser auf der Erde",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "metaTitle": "Land und Wasser auf der Erde – Sachunterricht Klasse 2",
+   "metaDescription": "{L} Stunden für Klasse 2: eine Karte von Land und Wasser zeichnen, Landschaften als Modell formen, Wasser auf der Erde finden und die Kontinente benennen.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:globe-toss",
+     "types": [
+      "G2-590"
+     ],
+     "title": "Globus-Wurf: mehr Wasser oder mehr Land?",
+     "line": "HSU1/2.5.1.i2 SU.4.1.s2",
+     "why": "Aus der englischen Stunde „Globe Toss: More Water or Land?“ (g2-land-and-water#5). HSU1/2.5.1.i2: Räume nah und fern"
+    },
+    {
+     "point": "2:land-water-map",
+     "types": [
+      "G2-587"
+     ],
+     "title": "Eine Karte von Land und Wasser",
+     "line": "HSU1/2.5.1.5 SU.4.1.s2",
+     "why": "Aus der englischen Stunde „Make a Map: Land and Water“ (g2-land-and-water#1). HSU1/2.5.1.5: fertigen einfache Pläne (z. B. Skizzen und Grundrisse) sowie Modelle an."
+    },
+    {
+     "point": "2:landform-model",
+     "types": [
+      "G2-588"
+     ],
+     "title": "Berg, Tal, Insel: ein Landschaftsmodell",
+     "line": "HSU1/2.5.1.5 HSU1/2.5.1.i2",
+     "why": "Aus der englischen Stunde „Shape the Land: A Landform Model“ (g2-land-and-water#2). HSU1/2.5.1.5: fertigen einfache Pläne (z. B. Skizzen und Grundrisse) sowie Modelle an."
+    },
+    {
+     "point": "2:water-on-earth",
+     "types": [
+      "G2-589"
+     ],
+     "title": "Wo ist Wasser auf der Erde?",
+     "line": "HSU1/2.5.1.i2 SU.1-2.4.7",
+     "why": "Aus der englischen Stunde „Where Is Water on Earth?“ (g2-land-and-water#4). HSU1/2.5.1.i2: Räume nah und fern"
+    },
+    {
+     "point": "2:continents",
+     "types": [
+      "G2-370"
+     ],
+     "title": "Die Kontinente benennen",
+     "line": "HSU1/2.5.1.i2 HSU1/2.5.1.2",
+     "why": "Aus der englischen Stunde „The Seven Continents“ (g2-maps-and-our-world#4). HSU1/2.5.1.i2: Räume nah und fern"
+    }
+   ]
+  },
+  {
+   "id": "de2-su-pflanzen",
+   "slug": "pflanzen-und-tiere-wachsen-sachunterricht-klasse-2",
+   "title": "Pflanzen und Tiere: wachsen, blühen, sich verwandeln",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "metaTitle": "Pflanzen und Tiere wachsen – Sachunterricht Klasse 2",
+   "metaDescription": "{L} Stunden für Klasse 2: Pflanzenteile und ihre Aufgaben, die Blüte, Bienen als Bestäuber, Licht und Wasser im Versuch und die Verwandlung vom Ei zum Falter.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:plant-parts",
+     "id": "teile-der-pflanze-und",
+     "types": [
+      "G2-364"
+     ],
+     "title": "Teile der Pflanze und ihre Aufgaben",
+     "line": "SU.3.1.s2 SU.1-2.3.3.2",
+     "why": "Aus der englischen Stunde „Plant Parts and the Parts We Eat“ (g2-plants-and-pollinators#1). SU.3.1.s2: unterscheiden typische Pflanzen in deren Lebensräumen (Teile der Pflanze, Entwicklung)"
+    },
+    {
+     "point": "3:flower-parts",
+     "types": [
+      "G3-392"
+     ],
+     "title": "Aufbau der Blüte",
+     "line": "SU.3.1.s2 HSU1/2.3.1.2",
+     "why": "Aus der englischen Stunde „Flowers Make Seeds“ (g3-life-cycles-and-traits#2). SU.3.1.s2: unterscheiden typische Pflanzen in deren Lebensräumen (Teile der Pflanze, Entwicklung)"
+    },
+    {
+     "point": "2:be-a-pollinator",
+     "types": [
+      "G2-601"
+     ],
+     "title": "Bienen und Hummeln bestäuben Blüten",
+     "line": "HSU1/2.3.1.4 HSU1/2.3.1.7",
+     "why": "Aus der englischen Stunde „Be a Pollinator“ (g2-plants-and-pollinators#4). HSU1/2.3.1.4: beschreiben einfache Nahrungsbeziehungen und zeigen Zusammenhänge in einem ausgewählten Lebensraum auf."
+    },
+    {
+     "point": "2:plants-light-water",
+     "needs": "de-su-37",
+     "title": "Brauchen Pflanzen Licht und Wasser?",
+     "line": "SU.1-2.3.4.2 SU.1-2.3.3.2",
+     "why": "Aus der englischen Stunde „Do Plants Need Light and Water?“ (g2-plants-and-pollinators#2). SU.1-2.3.4.2: Schaffen günstiger Wachstumsbedingungen für Pflanzen"
+    },
+    {
+     "point": "2:plants-for-habitats",
+     "types": [
+      "G2-604"
+     ],
+     "title": "Pflanzen für jeden Lebensraum",
+     "line": "HSU1/2.3.1.3 SU.3.1.s3",
+     "why": "Aus der englischen Stunde „Plants for Every Habitat“ (g2-habitats#6). HSU1/2.3.1.3: beschreiben, wie heimische Tier- und Pflanzenarten an ihren Lebensraum angepasst sind."
+    },
+    {
+     "point": "2:life-cycles",
+     "types": [
+      "G2-365",
+      "G2-366"
+     ],
+     "title": "Verwandlung: vom Ei zum fertigen Tier",
+     "line": "HSU3/4.3.1.5 SU.3.1.s1",
+     "why": "Aus der englischen Stunde „Life Cycles: From Egg to Grown-Up“ (g2-plants-and-pollinators#5). HSU3/4.3.1.5: beschreiben die Entwicklung einer ausgewählten Tierart über verschiedene Stadien hinweg."
+    }
+   ]
+  },
+  {
+   "id": "de2-su-gesund-bleiben",
+   "slug": "gesund-bleiben-ziele-aerzte-keime-sachunterricht-klasse-2",
+   "title": "Gesund bleiben: Ziele, Ärzte und Keime",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "metaTitle": "Gesund bleiben – Sachunterricht Klasse 2",
+   "metaDescription": "{L} Stunden für Klasse 2: gesund an Körper und Seele, ein eigenes Gesundheitsziel, wann zum Kinderarzt oder Zahnarzt, Keime und Impfen und Zecken.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:three-ways-healthy",
+     "types": [
+      "G2-605"
+     ],
+     "title": "Gesund an Körper, Gefühlen und mit Freunden",
+     "line": "HSU1/2.2.2.3 SU.2.1.s2 HSU1/2.2.2.i2",
+     "why": "Aus der englischen Stunde „Healthy in Body, Feelings, and Friendships“ (g2-healthy-choices-and-goals#1). HSU1/2.2.2.3: erklären den Zusammenhang zwischen Ernährung, Freizeitverhalten, Bewegung, Wohlbefinden und Gesundheit."
+    },
+    {
+     "point": "2:health-goal",
+     "types": [
+      "G2-608"
+     ],
+     "title": "Mein Gesundheitsziel und wer mir hilft",
+     "line": "SU.2.1.s2 HSU1/2.2.1.3",
+     "why": "Aus der englischen Stunde „My Health Goal and My Helper“ (g2-healthy-choices-and-goals#5). SU.2.1.s2: beurteilen den individuellen Einfluss auf die Gesundheit."
+    },
+    {
+     "point": "2:doctor-or-dentist",
+     "needs": "de-su-38",
+     "title": "Zum Kinderarzt oder zum Zahnarzt?",
+     "line": "SU.2.1.s1 HSU1/2.2.1.3",
+     "why": "Aus der englischen Stunde „When to See the Nurse, Doctor, or Dentist“ (g2-healthy-choices-and-goals#6). SU.2.1.s1: beschreiben Grundsätze der Körperpflege und der gesunden Lebensführung (u. a. Mundhygiene und Zahnpflege, gesunde Ernährung, Bewegung, aktive …"
+    },
+    {
+     "point": "2:germs-and-vaccines",
+     "types": [
+      "G2-800"
+     ],
+     "title": "Wie Keime sich verbreiten und wie Impfen hilft",
+     "line": "SU.2.1.s1 SU.1-2.2.1.1",
+     "why": "Aus der englischen Stunde „How Germs Spread and How Vaccines Help“ (g2-healthy-body-and-mind#3). SU.2.1.s1: beschreiben Grundsätze der Körperpflege und der gesunden Lebensführung (u. a. Mundhygiene und Zahnpflege, gesunde Ernährung, Bewegung, aktive …"
+    },
+    {
+     "point": "2:signs-after-a-bite",
+     "types": [
+      "G2-802"
+     ],
+     "title": "Zeckenstich: absuchen und Bescheid sagen",
+     "line": "SU.1-2.2.5.1 SU.2.1.s1",
+     "why": "Aus der englischen Stunde „Ticks and Mosquitoes: Signs of Illness After a Bite“ (g2-safe-choices-caring-friends#4). SU.1-2.2.5.1: Beachten von Unfallgefahren"
+    }
+   ]
+  },
+  {
+   "id": "de2-su-was-im-essen-steckt",
+   "slug": "was-in-unserem-essen-steckt-sachunterricht-klasse-2",
+   "title": "Was in unserem Essen steckt",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "metaTitle": "Was in unserem Essen steckt – Sachunterricht Klasse 2",
+   "metaDescription": "{L} Stunden für Klasse 2: Vitamine und Mineralstoffe, die Portion mit der Hand messen, die gesündere Wahl treffen und Allergien bei Freunden beachten.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "1:vitamins-and-minerals",
+     "types": [
+      "G1-831"
+     ],
+     "title": "Vitamine und Mineralstoffe",
+     "line": "HSU1/2.2.1.4 SU.1-2.2.1.2",
+     "why": "Aus der englischen Stunde „What Foods Give Us: Vitamins and Minerals“ (g1-whats-in-our-food#1). HSU1/2.2.1.4: bewerten Nahrungsmittel nach ihrem Beitrag zu einer gesunden und ausgewogenen Ernährung und stellen ihr Pausenbrot oder Frühstück entsprechend …"
+    },
+    {
+     "point": "1:portion-size",
+     "types": [
+      "G1-832"
+     ],
+     "title": "Wie groß ist eine Portion? Die Hand als Maß",
+     "line": "HSU1/2.2.1.5 SU.2.1.s1",
+     "why": "Aus der englischen Stunde „How Big Is a Portion? Compare It to Things You Know“ (g1-whats-in-our-food#2). HSU1/2.2.1.5: beurteilen ihre eigenen Ernährungsgewohnheiten und stellen den Zusammenhang zwischen Ernährung, Gesundheit und Leistungsfähigkeit her."
+    },
+    {
+     "point": "2:nutrients-and-healthier-choices",
+     "types": [
+      "G2-803"
+     ],
+     "title": "Die gesündere Wahl treffen",
+     "line": "HSU1/2.2.1.4 HSU1/2.2.1.5",
+     "why": "Aus der englischen Stunde „Food Groups: Nutrients and the Healthier Choice“ (g2-healthy-body-and-mind#1). HSU1/2.2.1.4: bewerten Nahrungsmittel nach ihrem Beitrag zu einer gesunden und ausgewogenen Ernährung und stellen ihr Pausenbrot oder Frühstück entsprechend …"
+    },
+    {
+     "point": "1:common-food-allergies",
+     "types": [
+      "G1-834"
+     ],
+     "title": "Allergien kennen, Freunde schützen",
+     "line": "SU.2.1.s2 SU.1.3.s1",
+     "why": "Aus der englischen Stunde „Common Food Allergies: Know Them, Respect Friends“ (g1-whats-in-our-food#5). SU.2.1.s2: beurteilen den individuellen Einfluss auf die Gesundheit."
+    }
+   ]
+  },
+  {
+   "id": "de2-su-gefuehle-und-schutz",
+   "slug": "gefuehle-freundschaft-schutz-sachunterricht-klasse-2",
+   "title": "Gefühle, Freundschaft und Schutz",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "metaTitle": "Gefühle, Freundschaft und Schutz – Sachunterricht Klasse 2",
+   "metaDescription": "{L} Stunden für Klasse 2: Ich-Botschaften senden, eine Freundschaft wieder heilen, Petzen von Hilfe holen unterscheiden und sicher bleiben, draußen und online.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:thoughts-feelings-i-message",
+     "types": [
+      "G2-808"
+     ],
+     "title": "Ich-Botschaften: sagen, was ich brauche",
+     "line": "HSU1/2.2.2.1 SU.1.1.s1",
+     "why": "Aus der englischen Stunde „Thoughts, Feelings and Saying What I Need“ (g2-feelings-friends-and-respect#1). HSU1/2.2.2.1: drücken eigene Gefühle, Bedürfnisse und Interessen aus und gestehen solche auch anderen zu."
+    },
+    {
+     "point": "2:reading-feelings-clues",
+     "types": [
+      "G2-809"
+     ],
+     "title": "Gefühle erkennen: Gesicht, Körper, Worte",
+     "line": "HSU1/2.2.2.1 SU.1.1.s1",
+     "why": "Aus der englischen Stunde „Reading Feelings: Face, Body and Words“ (g2-feelings-friends-and-respect#2). HSU1/2.2.2.1: drücken eigene Gefühle, Bedürfnisse und Interessen aus und gestehen solche auch anderen zu."
+    },
+    {
+     "point": "2:good-friends-fix-a-friendship",
+     "types": [
+      "G2-810"
+     ],
+     "title": "Gute Freunde und eine Freundschaft wieder heilen",
+     "line": "HSU1/2.1.1.1 HSU1/2.1.1.2",
+     "why": "Aus der englischen Stunde „Good Friends and Fixing a Friendship“ (g2-feelings-friends-and-respect#3). HSU1/2.1.1.1: wenden Kompromisse zum Lösen von Konflikten und Problemen an."
+    },
+    {
+     "point": "2:reporting-or-tattling",
+     "types": [
+      "G2-817"
+     ],
+     "title": "Petzen oder Hilfe holen?",
+     "line": "HSU1/2.1.1.i1 SU.1.1.s1",
+     "why": "Aus der englischen Stunde „Bullying: Its Harm, and Reporting or Tattling“ (g2-staying-safe-and-telling#7). HSU1/2.1.1.i1: Leben in der Klassengemeinschaft (z. B. Regeln, Anwendung demokratischer Prinzipien bei Entscheidungsprozessen, Konflikte und ihre Lösungen, Feste …"
+    },
+    {
+     "point": "2:strangers-and-unsafe-situations",
+     "types": [
+      "G2-813"
+     ],
+     "title": "Fremde und unsichere Situationen",
+     "line": "SU.1-2.2.3.2 SU.2.2.s1",
+     "why": "Aus der englischen Stunde „Strangers and Unsafe Situations“ (g2-staying-safe-and-telling#2). SU.1-2.2.3.2: Gefahr des sexuellen Missbrauchs"
+    },
+    {
+     "point": "2:online-safety-requests",
+     "types": [
+      "G2-816"
+     ],
+     "title": "Online: komische Anfragen und Erwachsene fragen",
+     "line": "HSU1/2.1.2.1 SU.1-2.2.3.2",
+     "why": "Aus der englischen Stunde „Online Safety: Unsafe Requests and Asking an Adult“ (g2-staying-safe-and-telling#3). HSU1/2.1.2.1: unterscheiden Medien und beschreiben, wie sie selbst Medien nutzen."
+    }
+   ]
+  },
+  {
+   "id": "de2-su-kaufen-und-verkaufen",
+   "slug": "kaufen-verkaufen-sparen-sachunterricht-klasse-2",
+   "title": "Kaufen, verkaufen und entscheiden",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "metaTitle": "Kaufen, verkaufen, entscheiden – Sachunterricht Klasse 2",
+   "metaDescription": "{L} Stunden für Klasse 2: Waren und Dienstleistungen, Hersteller und Käufer, Preise auf dem Markt in Euro, gut überlegt kaufen und ein Klassenflohmarkt.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:goods-services-near-far",
+     "types": [
+      "G1-666"
+     ],
+     "title": "Waren und Dienstleistungen",
+     "line": "SU.1.2.s1 HSU1/2.1.2.2",
+     "why": "Aus der englischen Stunde „Goods and Services Near and Far“ (g1-goods-services-money#1). SU.1.2.s1: unterscheiden eigene Bedürfnisse und Wünsche und erklären die Bedeutung von Gütern und Dienstleistungen für die eigene Bedürfnisbefriedigung"
+    },
+    {
+     "point": "2:producers-consumers",
+     "types": [
+      "G2-835"
+     ],
+     "title": "Wer stellt her, wer kauft?",
+     "line": "SU.1.2.s1 HSU1/2.1.2.3",
+     "why": "Aus der englischen Stunde „Producers and Consumers“ (g2-producers-consumers-money#2). SU.1.2.s1: unterscheiden eigene Bedürfnisse und Wünsche und erklären die Bedeutung von Gütern und Dienstleistungen für die eigene Bedürfnisbefriedigung"
+    },
+    {
+     "point": "1:prices-market",
+     "needs": "de-su-39",
+     "title": "Preise auf dem Wochenmarkt",
+     "line": "HSU1/2.1.2.i3 HSU1/2.1.2.3",
+     "why": "Aus der englischen Stunde „Prices at the Market“ (g1-goods-services-money#4). HSU1/2.1.2.i3: Kaufen und Verkaufen"
+    },
+    {
+     "point": "1:choices-when-we-buy",
+     "types": [
+      "G1-901"
+     ],
+     "title": "Gut überlegt kaufen",
+     "line": "HSU1/2.1.2.3 SU.1.2.s3",
+     "why": "Aus der englischen Stunde „Choices When We Buy“ (g1-goods-services-money#5). HSU1/2.1.2.3: beschreiben das Prinzip des Kaufvorgangs und reflektieren die Bedeutung der verfügbaren Mittel für Kaufentscheidungen (z. B. Taschengeld)."
+    },
+    {
+     "point": "2:class-flea-market",
+     "needs": "de-su-40",
+     "title": "Unser Klassenflohmarkt",
+     "line": "HSU1/2.1.2.i3 SU.1.2.s3 HSU1/2.1.2.3",
+     "why": "Aus der englischen Stunde „Class Market Day“ (g2-producers-consumers-money#9). HSU1/2.1.2.i3: Kaufen und Verkaufen"
+    }
+   ]
+  },
+  {
+   "id": "de2-su-frueher-heute-morgen",
+   "slug": "frueher-heute-morgen-sachunterricht-klasse-2",
+   "title": "Früher, heute, morgen",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "metaTitle": "Früher, heute, morgen – Sachunterricht Klasse 2",
+   "metaDescription": "{L} Stunden für Klasse 2: Vergangenheit, Gegenwart und Zukunft, eine Zeitleiste, alte Fotos befragen, warum sich der Ort verändert, Sagen und Feiertage.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:past-present-future",
+     "types": [
+      "G2-831"
+     ],
+     "title": "Gestern, heute, morgen",
+     "line": "SU.6.2.s1 HSU1/2.4.1.1",
+     "why": "Aus der englischen Stunde „Past, Present and Future“ (g2-history-of-our-community#5). SU.6.2.s1: ordnen Beispiele aus der Lebenswelt „früher“, „heute“ und “morgen” zu und erklären ihre Zuordnung (Mobilität, Werkzeuge, Spielzeuge)."
+    },
+    {
+     "point": "2:make-a-timeline",
+     "types": [
+      "G2-832"
+     ],
+     "title": "Eine Zeitleiste lesen und anlegen",
+     "line": "SU.6.1.s2 HSU1/2.4.2.1",
+     "why": "Aus der englischen Stunde „Read and Make a Timeline“ (g2-history-of-our-community#6). SU.6.1.s2: stellen wichtige Ereignisse und Daten zur eigenen Lebensgeschichte an einer Zeitleiste dar."
+    },
+    {
+     "point": "2:two-accounts",
+     "types": [
+      "G2-624"
+     ],
+     "title": "Zwei Berichte vom selben Tag",
+     "line": "HSU1/2.4.2.2 SU.6.3.s1",
+     "why": "Aus der englischen Stunde „Two Stories of the Same Day“ (g2-history-of-our-community#2). HSU1/2.4.2.2: erklären die Bedeutung von Quellen bei der Rekonstruktion vergangener Ereignisse und begründen, warum diese Rekonstruktion nicht immer vollständig …"
+    },
+    {
+     "point": "2:old-photo-questions",
+     "types": [
+      "G2-625"
+     ],
+     "title": "Fragen an ein altes Foto",
+     "line": "HSU1/2.4.2.i1 HSU1/2.4.2.2",
+     "why": "Aus der englischen Stunde „Questions About an Old Photograph“ (g2-history-of-our-community#3). HSU1/2.4.2.i1: Quellen zur eigenen Lebensgeschichte (z. B. Sachquellen, Bilder, Erzählungen, geschriebene Texte, Befragung von Zeitzeugen)"
+    },
+    {
+     "point": "2:why-town-changed",
+     "types": [
+      "G2-626"
+     ],
+     "title": "Warum hat sich unser Ort verändert?",
+     "line": "HSU1/2.4.2.3 SU.1-2.5.1.5",
+     "why": "Aus der englischen Stunde „Why Did the Town Change?“ (g2-history-of-our-community#4). HSU1/2.4.2.3: beschreiben Veränderungen und Kontinuitäten der Lebenswelt an einem Beispiel aus ihrem Erfahrungsbereich (z. B. durch Zuwanderung)."
+    },
+    {
+     "point": "2:technology-then-now",
+     "types": [
+      "G2-830"
+     ],
+     "title": "Telefon, Auto, Spielzeug: Technik früher und heute",
+     "line": "HSU1/2.4.2.3 SU.6.2.s1",
+     "why": "Aus der englischen Stunde „Technology Then and Now“ (g2-history-of-our-community#7). HSU1/2.4.2.3: beschreiben Veränderungen und Kontinuitäten der Lebenswelt an einem Beispiel aus ihrem Erfahrungsbereich (z. B. durch Zuwanderung)."
+    },
+    {
+     "point": "1:folktales-and-legends",
+     "needs": "de-su-41",
+     "title": "Was Sagen erzählen: wahr oder erfunden?",
+     "line": "HSU1/2.4.3.2 HSU1/2.4.3.i1",
+     "why": "Aus der englischen Stunde „What Folktales and Legends Tell Us“ (g1-our-country-symbols-stories#9). HSU1/2.4.3.2: hinterfragen den geschichtlichen Gehalt von Erzählungen, Sagen, Filmen, Comics."
+    },
+    {
+     "point": "2:german-holidays",
+     "needs": "de-su-42",
+     "title": "Feiertage in Deutschland: Tag der Deutschen Einheit und 1. Mai",
+     "line": "HSU1/2.4.1.i3 HSU1/2.4.1.3",
+     "why": "Aus der englischen Stunde „Why We Celebrate: Veterans Day, Memorial Day, Independence Day“ (g2-celebrations-landmarks-symbols#1). HSU1/2.4.1.i3: soweit gegeben: historische Feste, Gedenktage, Jubiläen, Ausstellungen, Baudenkmäler und ihre Funktion für den Tourismus"
+    }
+   ]
+  },
+  {
+   "id": "de3-su-medien-und-konsum",
+   "slug": "medien-werbung-konsum-sachunterricht-klasse-3",
+   "title": "Medien, Werbung und Konsum",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "metaTitle": "Medien, Werbung und Konsum – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: wozu wir Medien nutzen, wie Werbung wirkt, Kosten und Nutzen einer Wahl, nachhaltig einkaufen und eigene Daten schützen.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:media-functions",
+     "needs": "de-su-43",
+     "title": "Wozu nutze ich Medien?",
+     "line": "HSU3/4.1.2.1 HSU3/4.1.2.i1 SU.1.2.k1 SU.3.1.3",
+     "why": "Neu für den Lehrplan. HSU3/4.1.2.1: unterscheiden Medien nach ihrer Funktion und bewerten die eigenen Motive der Mediennutzung."
+    },
+    {
+     "point": "3:what-sways-my-choices",
+     "types": [
+      "G3-605"
+     ],
+     "title": "Was beeinflusst meine Wahl? Werbung erkennen",
+     "line": "HSU3/4.1.2.3 HSU3/4.1.2.i2 SU.1.2.k2",
+     "why": "Aus der englischen Stunde „What Sways My Choices?“ (g3-healthy-body-healthy-choices#6). HSU3/4.1.2.3: beschreiben Maßnahmen und Instrumente zur Beeinflussung des Kauf- und Freizeitverhaltens und reflektieren ihre eigene Beeinflussbarkeit."
+    },
+    {
+     "point": "3:benefits-and-costs",
+     "types": [
+      "G3-790"
+     ],
+     "title": "Was bringt es, was kostet es? Kinder als Käufer",
+     "line": "HSU3/4.1.2.4 HSU3/4.1.2.i3",
+     "why": "Aus der englischen Stunde „Benefits and Costs of a Choice“ (g3-money-choices-and-work#1). HSU3/4.1.2.4: bewerten Gründe und Kriterien für Konsumentscheidungen und reflektieren das eigene Konsumverhalten."
+    },
+    {
+     "point": "3:sustainable-shopping",
+     "needs": "de-su-44",
+     "title": "Nachhaltig einkaufen",
+     "line": "HSU3/4.1.2.5 SU.3.1.k3",
+     "why": "Neu für den Lehrplan. HSU3/4.1.2.5: erklären die Bedeutung eines bewussten Handelns als Verbraucher für Umweltschutz und Nachhaltigkeit."
+    },
+    {
+     "point": "3:beauty-ideals",
+     "needs": "de-su-45",
+     "title": "Schön wie in der Werbung? Körperbilder hinterfragen",
+     "line": "HSU3/4.2.2.3 HSU3/4.2.2.i2",
+     "why": "Neu für den Lehrplan. HSU3/4.2.2.3: hinterfragen Schönheitsideale und Körperbilder und reflektieren den Unterschied zwischen Selbst- und Fremdwahrnehmung, auch unter dem Gesichtspunkt …"
+    },
+    {
+     "point": "3:media-safety",
+     "id": "persoenliche-daten-online-schuetzen",
+     "types": [
+      "G3-882"
+     ],
+     "title": "Persönliche Daten online schützen",
+     "line": "SU.1.1.k6 SU.1.1.k5",
+     "why": "Aus der englischen Stunde „Safe Online: Keep Personal Information Private“ (g3-friendships-and-staying-safe#3). SU.1.1.k6: unterscheiden zwischen Codierung und Verschlüsselung von Daten und beschreiben Möglichkeiten zum Schutz persönlicher Daten."
+    }
+   ]
+  },
+  {
+   "id": "de3-su-wetter",
+   "slug": "wetter-beobachten-und-vorhersagen-sachunterricht-klasse-3",
+   "title": "Wetter beobachten und vorhersagen",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "metaTitle": "Wetter beobachten und vorhersagen – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: Wetterdaten in Tabellen und Diagrammen, das Wetter in deutschen Städten vergleichen, die Vorhersage im Internet und ein fairer Test.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "3:weather-data",
+     "types": [
+      "G3-589"
+     ],
+     "title": "Unsere Wetterdaten: Tabelle und Diagramm",
+     "line": "SU.3.4.1.1 HSU1/2.3.3.3",
+     "why": "Aus der englischen Stunde „Our Weather Data: Tables and Graphs“ (g3-weather-and-climate#1). SU.3.4.1.1: Bedeutung der Wettervorhersage"
+    },
+    {
+     "point": "3:weather-in-german-cities",
+     "needs": "de-su-46",
+     "title": "Das Wetter in vier deutschen Städten",
+     "line": "SU.3.4.1.1 HSU3/4.5.1.4",
+     "why": "Aus der englischen Stunde „Weather in Four Texas Cities“ (g3-weather-and-climate#2). SU.3.4.1.1: Bedeutung der Wettervorhersage"
+    },
+    {
+     "point": "3:weather-forecast-online",
+     "needs": "de-su-47",
+     "title": "Die Wettervorhersage: lesen und im Internet finden",
+     "line": "SU.3.4.1.2 SU.3.4.1.1",
+     "why": "Neu für den Lehrplan. SU.3.4.1.2: Suchen von Wetterinformationen im Internet"
+    },
+    {
+     "point": "3:seasons-weather",
+     "needs": "de-su-48",
+     "title": "Welches Wetter bringt jede Jahreszeit?",
+     "line": "SU.3.4.1.1 HSU1/2.3.3.3",
+     "why": "Aus der englischen Stunde „What Weather to Expect Each Season“ (g3-weather-and-climate#3). SU.3.4.1.1: Bedeutung der Wettervorhersage"
+    },
+    {
+     "point": "3:fair-test-a-model",
+     "types": [
+      "G3-841"
+     ],
+     "title": "Ein fairer Test: Hält das Modellhaus dem Wind stand?",
+     "line": "SU.3.6.1.1 SU.3.6.1.3",
+     "why": "Aus der englischen Stunde „A Fair Test: Make Our Model House Stand Up to Wind“ (g3-weather-and-climate#8). SU.3.6.1.1: gezielte Vorgehensweise"
+    }
+   ]
+  },
+  {
+   "id": "de3-su-wie-tiere-ueberleben",
+   "slug": "wie-tiere-ueberleben-sachunterricht-klasse-3",
+   "title": "Wie Tiere überleben",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "metaTitle": "Wie Tiere überleben – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: Tarnung, Zugvögel und Winterschlaf, wenn sich ein Lebensraum verändert, Mehlwürmer aufziehen und Wolf und Hund vergleichen.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:camouflage",
+     "types": [
+      "G3-598"
+     ],
+     "title": "Tarnen und Verstecken",
+     "line": "HSU3/4.3.1.2 SU.3.1.k1",
+     "why": "Aus der englischen Stunde „Hide and Survive: Camouflage“ (g3-surviving-in-a-changing-world#2). HSU3/4.3.1.2: beschreiben das Prinzip der Angepasstheit von Tier- und Pflanzenarten an ihren Lebensraum und zeigen dies anhand ausgewählter heimischer Vertreter."
+    },
+    {
+     "point": "3:migration-hibernation-dormancy",
+     "types": [
+      "G3-924"
+     ],
+     "title": "Wegziehen, Winterschlaf, Winterstarre",
+     "line": "HSU3/4.3.1.2 HSU3/4.3.1.1",
+     "why": "Aus der englischen Stunde „Migration, Hibernation, and Dormancy“ (g3-surviving-in-a-changing-world#5). HSU3/4.3.1.2: beschreiben das Prinzip der Angepasstheit von Tier- und Pflanzenarten an ihren Lebensraum und zeigen dies anhand ausgewählter heimischer Vertreter."
+    },
+    {
+     "point": "3:habitat-change",
+     "types": [
+      "G3-601"
+     ],
+     "title": "Wenn sich ein Lebensraum verändert",
+     "line": "SU.3.1.k2 HSU3/4.3.1.4",
+     "why": "Aus der englischen Stunde „When a Habitat Changes“ (g3-surviving-in-a-changing-world#8). SU.3.1.k2: erklären Einflüsse des Menschen auf den Lebensraum von Tieren und Pflanzen"
+    },
+    {
+     "point": "3:mealworm-life-cycle",
+     "types": [
+      "G3-594"
+     ],
+     "title": "Mehlwürmer: vom Ei zum Käfer",
+     "line": "HSU3/4.3.1.5 HSU3/4.3.1.1",
+     "why": "Aus der englischen Stunde „Raise Mealworms Through Their Life Cycle“ (g3-life-cycles-and-traits#3). HSU3/4.3.1.5: beschreiben die Entwicklung einer ausgewählten Tierart über verschiedene Stadien hinweg."
+    },
+    {
+     "point": "3:animals-in-groups",
+     "types": [
+      "G3-597"
+     ],
+     "title": "Tiere in Gruppen: Rudel, Schwarm, Staat",
+     "line": "HSU3/4.3.1.6 HSU3/4.3.1.2",
+     "why": "Aus der englischen Stunde „Animals in Groups“ (g3-surviving-in-a-changing-world#1). HSU3/4.3.1.6: vergleichen Verhaltensweisen eines Wildtieres und des entsprechenden Haustieres am Beispiel von Wolf und Hund und leiten Konsequenzen für einen …"
+    },
+    {
+     "point": "3:wolf-and-dog",
+     "needs": "de-su-49",
+     "title": "Wolf und Hund",
+     "line": "HSU3/4.3.1.6",
+     "why": "Neu für den Lehrplan. HSU3/4.3.1.6: vergleichen Verhaltensweisen eines Wildtieres und des entsprechenden Haustieres am Beispiel von Wolf und Hund und leiten Konsequenzen für einen …"
+    }
+   ]
+  },
+  {
+   "id": "de3-su-teich-und-bach",
+   "slug": "lebensraum-teich-und-bach-sachunterricht-klasse-3",
+   "title": "Lebensraum Teich und Bach",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "metaTitle": "Lebensraum Teich und Bach – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: Forschen am Teich, Wasser- und Sumpfpflanzen, wie Fische, Frösche und Libellen atmen und Junge bekommen, wie der Bach Land formt.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "2:habitats-adaptations",
+     "id": "forscherblatt-lebensraum-teich",
+     "types": [
+      "G2-381"
+     ],
+     "title": "Forscherblatt: Lebensraum Teich",
+     "line": "HSU3/4.3.1.i1 HSU3/4.3.1.1",
+     "why": "Aus der englischen Stunde „Habitats and How Animals Adapt“ (g2-habitats#1). HSU3/4.3.1.i1: Kenntnis der Artenvielfalt in den Lebensräumen Wald und Gewässer"
+    },
+    {
+     "point": "3:water-plants",
+     "needs": "de-su-50",
+     "title": "Wasser- und Sumpfpflanzen",
+     "line": "HSU3/4.3.1.i3 HSU3/4.3.1.2",
+     "why": "Neu für den Lehrplan. HSU3/4.3.1.i3: Besonderheiten von Bäumen (z. B. Verholzung, Laubwechsel) sowie von Sumpf- und Wasserpflanzen (z. B. Schwimmfähigkeit von Pflanzenteilen)"
+    },
+    {
+     "point": "3:animals-in-water",
+     "needs": "de-su-51",
+     "title": "Fische, Frösche, Libellen: atmen und Junge bekommen",
+     "line": "HSU3/4.3.1.i2 HSU3/4.3.1.5",
+     "why": "Neu für den Lehrplan. HSU3/4.3.1.i2: typische Merkmale ausgewählter Tierarten aus den Lebensräumen Wald und Gewässer (z. B. Atmungsorgane, Fortpflanzung)"
+    },
+    {
+     "point": "2:water-shapes-land",
+     "types": [
+      "G2-592"
+     ],
+     "title": "Wasser formt das Land",
+     "line": "SU.3.2.k5 HSU3/4.3.3.2",
+     "why": "Aus der englischen Stunde „Slow Changes: Water Shapes the Land“ (g2-earth-changes#5). SU.3.2.k5: untersuchen Naturphänomene im Hinblick auf physikalische und chemische Gesetzmäßigkeiten."
+    }
+   ]
+  },
+  {
+   "id": "de2-su-schwimmen-und-sinken",
+   "slug": "schwimmen-und-sinken-sachunterricht-klasse-2",
+   "title": "Schwimmen und Sinken",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "metaTitle": "Schwimmen und Sinken – Sachunterricht Klasse 2",
+   "metaDescription": "{L} Stunden für Klasse 2: vermuten und testen, ob Dinge schwimmen, Gewicht und Form vergleichen, Knete zum Schwimmen bringen und Flöße bauen und prüfen.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:sink-float",
+     "types": [
+      "G1-204",
+      "G1-399"
+     ],
+     "title": "Schwimmt es oder sinkt es? Vermuten und testen",
+     "line": "SU.3.4.4.1 SU.3.6.1.1 SU.3.2.s2",
+     "why": "Aus der englischen Stunde „Sink or Float? Predict and Test“ (g1-sink-float-and-rafts#1). SU.3.4.4.1: Schwimmfähigkeit verschiedener Materialien"
+    },
+    {
+     "point": "1:sink-float",
+     "id": "schwer-oder-leicht-sinkt",
+     "types": [
+      "G1-408"
+     ],
+     "title": "Schwer oder leicht: Sinkt Schweres immer?",
+     "line": "SU.3.4.4.2 SU.3.6.1.2",
+     "why": "Aus der englischen Stunde „Heavy or Light? Does Heavy Always Sink?“ (g1-sink-float-and-rafts#5). SU.3.4.4.2: Schwimmfähigkeit in Abhängigkeit von Schwere und Form des Gegenstandes"
+    },
+    {
+     "point": "2:sink-float",
+     "types": [
+      "G2-382",
+      "G2-383"
+     ],
+     "title": "Knete schwimmt: Es kommt auf die Form an",
+     "line": "SU.3.4.4.2 SU.3.6.1.3",
+     "why": "Aus der englischen Stunde „Floating Facts: Shape the Clay“ (g2-properties-of-materials#5). SU.3.4.4.2: Schwimmfähigkeit in Abhängigkeit von Schwere und Form des Gegenstandes"
+    },
+    {
+     "point": "1:design-a-raft",
+     "types": [
+      "G1-642"
+     ],
+     "title": "Ein Floß planen",
+     "line": "SU.5.1.k2 SU.3.4.4.1",
+     "why": "Aus der englischen Stunde „Design a Raft“ (g1-sink-float-and-rafts#2). SU.5.1.k2: bewerten und optimieren selbst konstruierte Modelle (u. a. Materialökonomie)"
+    },
+    {
+     "point": "1:test-two-rafts",
+     "needs": "de-su-52",
+     "title": "Zwei Flöße im Test",
+     "line": "SU.3.6.1.1 SU.3.6.1.3 SU.5.1.k2",
+     "why": "Aus der englischen Stunde „Test Two Rafts“ (g1-sink-float-and-rafts#3). SU.3.6.1.1: gezielte Vorgehensweise"
+    }
+   ]
+  },
+  {
+   "id": "de3-su-unser-landkreis",
+   "slug": "unser-landkreis-und-bundesland-sachunterricht-klasse-3",
+   "title": "Unser Landkreis und unser Bundesland",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "metaTitle": "Unser Landkreis und Bundesland – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: Lage, Städte, Flüsse und Berge des Landkreises, wo Menschen wohnen und arbeiten, wie sie das Land verändern, wichtige Verkehrswege.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "3:our-district",
+     "needs": "de-su-53",
+     "title": "Unser Landkreis: Lage, Städte, Flüsse, Berge",
+     "line": "SU.3.5.3.1 HSU3/4.5.1.4 SU.4.1.k3 SU.3.5.3.4",
+     "why": "Neu für den Lehrplan. SU.3.5.3.1: landschaftlich · Lage · ausgewählte Städte und Regionen · ausgewählte Oberflächenformen und Gewässer"
+    },
+    {
+     "point": "3:where-people-live",
+     "types": [
+      "G3-617"
+     ],
+     "title": "Wo Menschen wohnen und warum",
+     "line": "SU.3.5.3.1 HSU3/4.5.2.3",
+     "why": "Aus der englischen Stunde „Where People Live and Why“ (g3-maps-world-and-state#4). SU.3.5.3.1: landschaftlich · Lage · ausgewählte Städte und Regionen · ausgewählte Oberflächenformen und Gewässer"
+    },
+    {
+     "point": "3:economic-resources",
+     "types": [
+      "G3-627"
+     ],
+     "title": "Rohstoffe und Arbeit in unserer Region",
+     "line": "SU.3.5.3.2 HSU3/4.5.2.3",
+     "why": "Aus der englischen Stunde „Resources and Jobs in Our Community“ (g3-community-builders-and-heritage#4). SU.3.5.3.2: wirtschaftlich"
+    },
+    {
+     "point": "3:adapt-or-modify",
+     "types": [
+      "G3-965"
+     ],
+     "title": "Menschen passen sich an oder verändern das Land",
+     "line": "HSU3/4.5.2.2 SU.4.2.k2",
+     "why": "Aus der englischen Stunde „People Adapt to or Modify the Land“ (g3-land-resources-and-ways-of-life#4). HSU3/4.5.2.2: erklären, inwiefern bestimmte Interessen Einfluss auf die Veränderung und Gestaltung von Räumen haben."
+    },
+    {
+     "point": "3:regional-traffic-routes",
+     "needs": "de-su-54",
+     "title": "Straßen, Schienen, Flüsse: Verkehrswege in der Region",
+     "line": "SU.3.5.3.5 HSU3/4.5.3.i3 HSU3/4.5.3.7 HSU3/4.5.2.4 HSU3/4.5.2.i2 SU.4.2.k3",
+     "why": "Neu für den Lehrplan. SU.3.5.3.5: wichtige Verkehrswege"
+    }
+   ]
+  },
+  {
+   "id": "de3-su-unsere-gemeinde",
+   "slug": "unsere-gemeinde-mitreden-sachunterricht-klasse-3",
+   "title": "Unsere Gemeinde: mitreden und mitgestalten",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "metaTitle": "Unsere Gemeinde: mitreden – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: Bürgermeister und Gemeinderat, ein Problem im Ort lösen, eine Frage aus verschiedenen Blickwinkeln sehen und Vereine, die mithelfen.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "3:mayor-and-council",
+     "needs": "de-su-55",
+     "title": "Bürgermeister und Gemeinderat",
+     "line": "HSU3/4.1.1.4 SU.1.1.k2 SU.3.5.3.3",
+     "why": "Aus der englischen Stunde „Three Levels of Government“ (g3-how-our-government-works#1). HSU3/4.1.1.4: beschreiben Aufgaben und Ämter in der Kommune und erklären Merkmale demokratischer Willensbildungs- und Entscheidungsprozesse (z. B. bei der …"
+    },
+    {
+     "point": "3:community-problem",
+     "types": [
+      "G3-623"
+     ],
+     "title": "Ein Problem in unserer Gemeinde lösen",
+     "line": "HSU3/4.1.1.5 SU.1.1.k1",
+     "why": "Aus der englischen Stunde „Solving a Community Problem“ (g3-how-our-government-works#6). HSU3/4.1.1.5: vollziehen bei politischen Entscheidungen (z. B. zur Errichtung eines Spielplatzes) die Perspektiven und Bedürfnisse unterschiedlicher …"
+    },
+    {
+     "point": "3:see-a-question-differently",
+     "types": [
+      "G3-789"
+     ],
+     "title": "Ein neuer Spielplatz? Jeder sieht es anders",
+     "line": "HSU3/4.1.1.5 SU.1.1.k1",
+     "why": "Aus der englischen Stunde „Why People See a Town Question Differently“ (g3-citizens-rules-and-laws#8). HSU3/4.1.1.5: vollziehen bei politischen Entscheidungen (z. B. zur Errichtung eines Spielplatzes) die Perspektiven und Bedürfnisse unterschiedlicher …"
+    },
+    {
+     "point": "3:nonprofits-civic-groups",
+     "types": [
+      "G3-898"
+     ],
+     "title": "Vereine und Ehrenamt: für das Gemeinwohl",
+     "line": "HSU3/4.1.1.i2",
+     "why": "Aus der englischen Stunde „Nonprofits and Civic Groups Serve the Common Good“ (g3-citizens-rules-and-laws#7). HSU3/4.1.1.i2: persönliche Interessen und Gemeinwohl"
+    }
+   ]
+  },
+  {
+   "id": "de3-su-spuren-der-vergangenheit",
+   "slug": "spuren-der-vergangenheit-sachunterricht-klasse-3",
+   "title": "Spuren der Vergangenheit",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "metaTitle": "Spuren der Vergangenheit – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: Quellen vergleichen, Ursachen und Folgen finden, eine Zeitleiste des Ortes, Museum und Archiv und Geschichte im Film prüfen.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:two-sources-one-event",
+     "types": [
+      "G3-798"
+     ],
+     "title": "Zwei Quellen, ein Ereignis",
+     "line": "SU.6.3.k1 HSU3/4.4.2.1",
+     "why": "Aus der englischen Stunde „Two Sources, One Event: Compare What They Say“ (g3-clues-from-the-past#3). SU.6.3.k1: setzen aus unterschiedlichen Verfahren (u. a. Quellenarbeit, Besuch von historischen Orten und Gedenkstätten, Analyse von Erzählungen von …"
+    },
+    {
+     "point": "3:who-made-a-source",
+     "types": [
+      "G3-799"
+     ],
+     "title": "Alte Quellen: Für wen und wozu gemacht?",
+     "line": "HSU3/4.4.2.1 SU.6.3.k1",
+     "why": "Aus der englischen Stunde „Old Sources: Who Was It Made For, and Why?“ (g3-clues-from-the-past#2). HSU3/4.4.2.1: begründen den Wert der Erhaltung von Quellen und beschreiben deren Bedeutung und Grenzen als Grundlage unseres geschichtlichen Wissens."
+    },
+    {
+     "point": "3:cause-effect-history",
+     "types": [
+      "G3-628"
+     ],
+     "title": "Ursachen und Folgen in der Geschichte eines Ortes",
+     "line": "HSU3/4.4.2.i1 HSU3/4.4.2.3",
+     "why": "Aus der englischen Stunde „Causes and Effects in a Town's History“ (g3-community-builders-and-heritage#5). HSU3/4.4.2.i1: Vergangenheit und Geschichte des Wohnortes (z. B. für den Ort und die Region bedeutsame Ereignisse, Zeiträume und Veränderungen)"
+    },
+    {
+     "point": "3:local-history-timeline",
+     "needs": "de-su-56",
+     "title": "Die Geschichte unseres Ortes auf einer Zeitleiste",
+     "line": "HSU3/4.4.1.2 HSU3/4.4.1.i2 HSU3/4.4.2.3 SU.6.1.k2",
+     "why": "Neu für den Lehrplan. HSU3/4.4.1.2: dokumentieren wichtige Ereignisse und Zeitabschnitte aus der Geschichte ihres Wohnortes oder der Region auf einer Zeitleiste und gewinnen dadurch …"
+    },
+    {
+     "point": "3:museum-and-archive",
+     "needs": "de-su-57",
+     "title": "Museum und Archiv: Quellen bewahren",
+     "line": "HSU3/4.4.2.2 HSU3/4.4.2.1 HSU3/4.4.3.i1",
+     "why": "Neu für den Lehrplan. HSU3/4.4.2.2: reflektieren die Bedeutung von Museen und Archiven für die Erhaltung von Quellen."
+    },
+    {
+     "point": "3:history-in-media",
+     "needs": "de-su-58",
+     "title": "Geschichte im Film: wirklich so gewesen?",
+     "line": "HSU3/4.4.3.1 SU.6.3.k2",
+     "why": "Neu für den Lehrplan. HSU3/4.4.3.1: unterscheiden zwischen Realität und Fiktion, indem sie sich mit der Darstellung von Geschichte in populären Medien auseinandersetzen."
+    }
+   ]
+  },
+  {
+   "id": "de3-su-unser-koerper",
+   "slug": "unser-koerper-knochen-muskeln-herz-lunge-sachunterricht-klasse-3",
+   "title": "Unser Körper: Knochen, Muskeln, Herz und Lunge",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "metaTitle": "Knochen, Muskeln, Herz und Lunge – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: Skelett, Muskeln, Herz und Lunge, was Nährstoffe tun, die Zutatenliste lesen und gesund leben mit Asthma oder Allergie.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "3:four-body-systems",
+     "types": [
+      "G3-954"
+     ],
+     "title": "Skelett, Muskeln, Herz und Lunge",
+     "line": "SU.2.2.k1",
+     "why": "Aus der englischen Stunde „Four Body Systems: Skeletal, Muscular, Circulatory, Respiratory“ (g3-healthy-body-and-brain#4). SU.2.2.k1: erklären Bau und Grundfunktionen des menschlichen Körpers (u. a. Blutkreislauf, Verdauung)"
+    },
+    {
+     "point": "3:nutrients-and-fats",
+     "types": [
+      "G3-883"
+     ],
+     "title": "Nährstoffe und Fette: was sie tun",
+     "line": "SU.2.2.k1 SU.2.1.s1",
+     "why": "Aus der englischen Stunde „Nutrients and Fats: What They Do“ (g3-healthy-body-healthy-choices#3). SU.2.2.k1: erklären Bau und Grundfunktionen des menschlichen Körpers (u. a. Blutkreislauf, Verdauung)"
+    },
+    {
+     "point": "3:read-the-label",
+     "needs": "de-su-59",
+     "title": "Die Zutatenliste lesen: Zucker und Allergene",
+     "line": "HSU3/4.1.2.4 SU.2.1.k1",
+     "why": "Aus der englischen Stunde „Read the Label: Added Sugars and Allergens“ (g3-healthy-body-healthy-choices#4). HSU3/4.1.2.4: bewerten Gründe und Kriterien für Konsumentscheidungen und reflektieren das eigene Konsumverhalten."
+    },
+    {
+     "point": "3:health-conditions",
+     "types": [
+      "G3-804"
+     ],
+     "title": "Gesund leben mit Asthma oder Allergie",
+     "line": "SU.2.1.k1 SU.1.3.s1",
+     "why": "Aus der englischen Stunde „Staying Healthy With Asthma or a Food Allergy“ (g3-wellness-and-health-care#4). SU.2.1.k1: beurteilen den Einfluss der Umwelt auf die menschliche Gesundheit (u. a. Trinkwasser, Luft)"
+    }
+   ]
+  },
+  {
+   "id": "de3-su-streit-und-grenzen",
+   "slug": "streit-loesen-grenzen-setzen-sachunterricht-klasse-3",
+   "title": "Streit lösen, Grenzen setzen, Nein sagen",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "metaTitle": "Streit lösen und Grenzen setzen – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: einen Konflikt fair lösen, Grenzen setzen und achten, auf Mobbing reagieren, Medikamente richtig nutzen und Gruppendruck widerstehen.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:solve-a-conflict",
+     "types": [
+      "G3-610"
+     ],
+     "title": "Einen Streit fair lösen",
+     "line": "HSU3/4.1.1.1 SU.1.1.k1",
+     "why": "Aus der englischen Stunde „Working It Out: Solving a Conflict“ (g3-safe-kind-and-ready-to-help#2). HSU3/4.1.1.1: kritisieren konstruktiv, schließen in Konfliktsituationen Kompromisse oder nutzen andere konfliktfreie Lösungen."
+    },
+    {
+     "point": "3:active-listening",
+     "types": [
+      "G3-813"
+     ],
+     "title": "Aktiv zuhören",
+     "line": "HSU3/4.1.1.1 SU.1.1.k1",
+     "why": "Aus der englischen Stunde „Active Listening“ (g3-ready-to-help-and-stop-bullying#3). HSU3/4.1.1.1: kritisieren konstruktiv, schließen in Konfliktsituationen Kompromisse oder nutzen andere konfliktfreie Lösungen."
+    },
+    {
+     "point": "3:healthy-unhealthy-friendships",
+     "types": [
+      "G3-877"
+     ],
+     "title": "Gute und schlechte Freundschaften",
+     "line": "HSU3/4.2.2.2 SU.1.1.k5",
+     "why": "Aus der englischen Stunde „Healthy and Unhealthy Friendships“ (g3-friendships-and-staying-safe#1). HSU3/4.2.2.2: beschreiben Merkmale körperlicher Selbstbestimmung und Situationen, in denen diese Selbstbestimmung von Bedeutung ist (z. B. bei Berührungen)."
+    },
+    {
+     "point": "3:boundaries",
+     "types": [
+      "G3-815"
+     ],
+     "title": "Grenzen setzen und achten",
+     "line": "HSU3/4.2.1.1 HSU3/4.2.2.2",
+     "why": "Aus der englischen Stunde „Setting and Respecting Boundaries“ (g3-ready-to-help-and-stop-bullying#5). HSU3/4.2.1.1: achten körperliche Grenzen bei anderen und fordern die Einhaltung von Grenzen für sich selbst."
+    },
+    {
+     "point": "3:respond-to-bullying",
+     "types": [
+      "G3-969"
+     ],
+     "title": "Mobbing begegnen, auch online",
+     "line": "SU.1.1.k5 HSU3/4.1.1.1",
+     "why": "Aus der englischen Stunde „Respond to Bullying, in Person and Online“ (g3-ready-to-help-and-stop-bullying#7). SU.1.1.k5: beschreiben Formen von (Cyber- )Mobbing und (Cyber-)Gewalt sowie jugendgefährdende Inhalte und benennen Verhaltensempfehlungen"
+    },
+    {
+     "point": "3:medicine-use-and-misuse",
+     "types": [
+      "G3-875"
+     ],
+     "title": "Medikamente: richtig und falsch benutzen",
+     "line": "SU.2.1.k2 SU.3.2.2.2",
+     "why": "Aus der englischen Stunde „Medicine: Proper Use and Misuse“ (g3-medicine-drugs-and-saying-no#1). SU.2.1.k2: beschreiben die Auswirkungen von Drogenkonsum auf die Gesundheit."
+    },
+    {
+     "point": "3:friends-pressure-say-no",
+     "types": [
+      "G3-876"
+     ],
+     "title": "Gruppendruck: Nein sagen",
+     "line": "SU.2.1.k2 SU.3.2.2.2",
+     "why": "Aus der englischen Stunde „Friends, Pressure and Saying No“ (g3-medicine-drugs-and-saying-no#4). SU.2.1.k2: beschreiben die Auswirkungen von Drogenkonsum auf die Gesundheit."
+    }
+   ]
+  },
+  {
+   "id": "de3-su-kraefte-und-bewegung",
+   "slug": "kraefte-und-bewegung-sachunterricht-klasse-3",
+   "title": "Kräfte und Bewegung",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "metaTitle": "Kräfte und Bewegung – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: Kräfte im Gleichgewicht, das Pendel vorhersagen, Reibung bremst und wie Rampen Geschwindigkeit und Energie verändern.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "3:balanced-forces",
+     "types": [
+      "G3-581"
+     ],
+     "title": "Kräfte im Gleichgewicht",
+     "line": "SU.3.2.k5 HSU3/4.6.2.i4",
+     "why": "Aus der englischen Stunde „Balanced and Unbalanced Forces“ (g3-forces-and-motion#3). SU.3.2.k5: untersuchen Naturphänomene im Hinblick auf physikalische und chemische Gesetzmäßigkeiten."
+    },
+    {
+     "point": "3:predict-the-swing",
+     "types": [
+      "G3-582"
+     ],
+     "title": "Das Pendel: vorhersagen und zählen",
+     "line": "SU.3.6.1.2 SU.3.2.k5",
+     "why": "Aus der englischen Stunde „Predict the Swing“ (g3-forces-and-motion#5). SU.3.6.1.2: Ableiten von Erkenntnissen"
+    },
+    {
+     "point": "3:friction",
+     "types": [
+      "G3-583"
+     ],
+     "title": "Reibung bremst",
+     "line": "SU.3.2.k5 HSU3/4.5.3.4",
+     "why": "Aus der englischen Stunde „Friction Slows It Down“ (g3-forces-and-motion#6). SU.3.2.k5: untersuchen Naturphänomene im Hinblick auf physikalische und chemische Gesetzmäßigkeiten."
+    },
+    {
+     "point": "3:ramps-speed-energy",
+     "types": [
+      "G3-915"
+     ],
+     "title": "Rampe, Tempo und Energie",
+     "line": "SU.3.2.k5 HSU3/4.3.2.3",
+     "why": "Aus der englischen Stunde „Ramps, Speed, and Energy“ (g3-matter-and-energy#4). SU.3.2.k5: untersuchen Naturphänomene im Hinblick auf physikalische und chemische Gesetzmäßigkeiten."
+    }
+   ]
+  },
+  {
+   "id": "de3-su-bruecken-und-balance",
+   "slug": "bruecken-und-balance-sachunterricht-klasse-3",
+   "title": "Brücken und Balance: stabil bauen",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "metaTitle": "Brücken und Balance – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: Balken-, Bogen-, Fachwerk- und Hängebrücken, Papier stabil falten, eine Wippe ins Gleichgewicht bringen, Materialien verbinden.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "3:bridge-types",
+     "needs": "de-su-60",
+     "title": "Balken, Bogen, Fachwerk, Hängebrücke",
+     "line": "HSU3/4.6.2.i1 HSU3/4.6.2.3 HSU3/4.6.2.i3 HSU3/4.6.2.2 HSU3/4.6.2.4",
+     "why": "Neu für den Lehrplan. HSU3/4.6.2.i1: Konstruktionsprinzipien bei Brückenmodellen (z. B. Balken-, Bogen-, Fachwerk- und Hängebrücken)"
+    },
+    {
+     "point": "3:paper-profiles",
+     "needs": "de-su-61",
+     "title": "Papier wird stabil: Knick, Zickzack, Rolle",
+     "line": "HSU3/4.6.2.i2 HSU3/4.6.2.1 SU.5.1.k1",
+     "why": "Neu für den Lehrplan. HSU3/4.6.2.i2: Mittel zur Erhöhung der Stabilität: Umformungen aus Papier, Pappe (z. B. Winkel-, Zickzack-, U- und Rundprofile), Aussteifungen (z. B. …"
+    },
+    {
+     "point": "3:balance-devices",
+     "needs": "de-su-62",
+     "title": "Wippe und Balkenwaage: ins Gleichgewicht bringen",
+     "line": "HSU3/4.6.2.5 HSU3/4.6.2.i4",
+     "why": "Neu für den Lehrplan. HSU3/4.6.2.5: überprüfen und begründen anhand selbst gebauter Balancegeräte deren Funktionsfähigkeit und erläutern die Bedeutung von Gleichgewicht für die …"
+    },
+    {
+     "point": "3:combine-materials",
+     "types": [
+      "G3-921"
+     ],
+     "title": "Materialien klug verbinden",
+     "line": "HSU3/4.6.2.6 SU.5.1.k2",
+     "why": "Aus der englischen Stunde „Combine Materials to Make Things“ (g3-matter-and-energy#2). HSU3/4.6.2.6: vergleichen und bewerten ihre Modelle hinsichtlich Zweck, Materialökonomie und Originalität."
+    }
+   ]
+  },
+  {
+   "id": "de3-su-feuer",
+   "slug": "feuer-verbrennen-und-loeschen-sachunterricht-klasse-3",
+   "title": "Feuer: verbrennen und löschen",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "metaTitle": "Feuer: verbrennen und löschen – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: was ein Feuer zum Brennen braucht, wie man richtig löscht, ein Fluchtplan für zu Hause und die Aufgaben der Feuerwehr.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "3:fire-triangle",
+     "needs": "de-su-63",
+     "title": "Was ein Feuer zum Brennen braucht",
+     "line": "HSU3/4.3.2.7 SU.3.2.k4 HSU3/4.3.2.i3 SU.3.2.k3",
+     "why": "Neu für den Lehrplan. HSU3/4.3.2.7: beschreiben Voraussetzungen für den Verbrennungsvorgang und begründen daraus Löschmethoden."
+    },
+    {
+     "point": "3:extinguish",
+     "needs": "de-su-64",
+     "title": "Richtig löschen: Wasser, Sand, Decke",
+     "line": "HSU3/4.3.2.7 SU.3.2.k4",
+     "why": "Neu für den Lehrplan. HSU3/4.3.2.7: beschreiben Voraussetzungen für den Verbrennungsvorgang und begründen daraus Löschmethoden."
+    },
+    {
+     "point": "3:fire-escape-plan",
+     "types": [
+      "G3-607"
+     ],
+     "title": "Unser Fluchtplan für zu Hause",
+     "line": "HSU3/4.3.2.i3 SU.3.2.k4",
+     "why": "Aus der englischen Stunde „Our Home Fire Escape Plan“ (g3-ready-to-help-and-stop-bullying#1). HSU3/4.3.2.i3: Feuer, Verbrennung und Brandschutz"
+    },
+    {
+     "point": "3:fire-brigade",
+     "needs": "de-su-65",
+     "title": "Die Feuerwehr: Aufgaben und Ausrüstung",
+     "line": "SU.1.1.k2 HSU3/4.3.2.i3",
+     "why": "Neu für den Lehrplan. SU.1.1.k2: erkunden und recherchieren auch mit digitalen Werkzeugen Aufgaben und Ämter in der Kommune und Institutionen der öffentlichen Versorgung und …"
+    }
+   ]
+  },
+  {
+   "id": "de3-su-arbeit-und-technik",
+   "slug": "arbeit-und-technik-sachunterricht-klasse-3",
+   "title": "Arbeit und Technik: vom Werkzeug zur Maschine",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "metaTitle": "Arbeit und Technik – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: Hebel, Rad und schiefe Ebene, vom Waschbrett zur Waschmaschine, Handwerk und Fabrik, wie ein Gerät funktioniert und Berufe für alle.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "2:simple-machines",
+     "types": [
+      "G2-746"
+     ],
+     "title": "Hebel, Rad und schiefe Ebene",
+     "line": "HSU3/4.6.1.1 HSU3/4.6.1.i1",
+     "why": "Neu für den Lehrplan. HSU3/4.6.1.1: erklären anhand von Beispielen, welche Prinzipien bei einfachen technischen Erfindungen zu einer Arbeitserleichterung führen und inwiefern sie …"
+    },
+    {
+     "point": "3:washboard-to-machine",
+     "needs": "de-su-66",
+     "title": "Vom Waschbrett zur Waschmaschine",
+     "line": "HSU3/4.6.1.2 HSU3/4.6.1.i2 SU.5.2.k2 HSU3/4.4.2.i3 SU.5.2.k3",
+     "why": "Neu für den Lehrplan. HSU3/4.6.1.2: stellen die Entwicklung von Werkzeugen zu Maschinen dar und bewerten die damit verbundenen Veränderungen in der Arbeitswelt."
+    },
+    {
+     "point": "3:craft-to-factory",
+     "needs": "de-su-67",
+     "title": "Handwerk und Fabrik: Wie Kleidung entsteht",
+     "line": "HSU3/4.6.1.i3 HSU3/4.6.1.3 HSU3/4.6.1.4",
+     "why": "Neu für den Lehrplan. HSU3/4.6.1.i3: Arbeitsprozesse in Industrie und Handwerk (z. B. Fertigung von Kleidung)"
+    },
+    {
+     "point": "3:how-a-device-works",
+     "needs": "de-su-68",
+     "title": "Wie funktioniert eine Fahrradklingel?",
+     "line": "SU.5.2.k1 HSU3/4.6.1.1",
+     "why": "Neu für den Lehrplan. SU.5.2.k1: untersuchen den Aufbau und die Funktion einfacher technischer Geräte aus ihrem Alltag und beschreiben ihre Wirkungsweise"
+    },
+    {
+     "point": "3:jobs-for-everyone",
+     "needs": "de-su-69",
+     "title": "Berufe für alle: Mädchen und Jungen können alles",
+     "line": "SU.5.3.k2 HSU3/4.1.1.7 SU.1.3.k3",
+     "why": "Neu für den Lehrplan. SU.5.3.k2: stellen auch unter Berücksichtigung der Gender-Perspektive unterschiedliche Berufe dar."
+    }
+   ]
+  },
+  {
+   "id": "de3-su-menschen-und-waren",
+   "slug": "menschen-und-waren-in-der-welt-sachunterricht-klasse-3",
+   "title": "Menschen und Waren in der Welt",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "metaTitle": "Menschen und Waren in der Welt – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: wie Kinder anderswo leben, Klimazonen der Erde, wie Menschen und Waren reisen, Verkehrsmittel vergleichen und Essen aus der Region.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:places-and-ways-of-life",
+     "types": [
+      "G2-777"
+     ],
+     "title": "Wie Kinder anderswo leben",
+     "line": "HSU3/4.5.2.1 HSU3/4.5.2.i1 SU.4.2.k1 SU.3.1.1.1 HSU3/4.1.1.i5",
+     "why": "Aus der englischen Stunde „Places Around the World and How People Live There“ (g2-communities-near-and-far#2). HSU3/4.5.2.1: vergleichen ihre eigene Lebenssituation mit der von Menschen in anderen Räumen und erklären die Unterschiede."
+    },
+    {
+     "point": "3:climates-of-the-world",
+     "types": [
+      "G3-591"
+     ],
+     "title": "Klimazonen der Erde",
+     "line": "HSU3/4.5.2.1 HSU3/4.5.2.i1",
+     "why": "Aus der englischen Stunde „Climates Around the World“ (g3-weather-and-climate#5). HSU3/4.5.2.1: vergleichen ihre eigene Lebenssituation mit der von Menschen in anderen Räumen und erklären die Unterschiede."
+    },
+    {
+     "point": "2:made-here-sold-there",
+     "types": [
+      "G2-622"
+     ],
+     "title": "Hier hergestellt, dort verkauft",
+     "line": "HSU3/4.5.3.2 HSU3/4.5.3.1",
+     "why": "Aus der englischen Stunde „Made Here, Sold There“ (g2-communities-near-and-far#4). HSU3/4.5.3.2: vergleichen frühere und heutige Formen von Mobilität (von Menschen, Waren und Informationen) und reflektieren, was die Veränderung für ihre …"
+    },
+    {
+     "point": "3:people-goods-ideas-move",
+     "types": [
+      "G3-967"
+     ],
+     "title": "Wie Menschen, Waren und Ideen reisen",
+     "line": "HSU3/4.5.3.1 HSU3/4.5.3.2",
+     "why": "Aus der englischen Stunde „How People, Goods, and Ideas Move“ (g3-maps-world-and-state#5). HSU3/4.5.3.1: unterscheiden Gründe und Ursachen für Mobilität im Alltag und in besonderen Situationen (z. B. Ferienreisen, Flucht)."
+    },
+    {
+     "point": "3:compare-transport",
+     "needs": "de-su-70",
+     "title": "Zu Fuß, Rad, Bus, Bahn, Auto, Flugzeug: Verkehrsmittel vergleichen",
+     "line": "HSU3/4.5.3.6 SU.4.3.k1",
+     "why": "Neu für den Lehrplan. HSU3/4.5.3.6: bewerten Vor- und Nachteile unterschiedlicher Fortbewegungsarten und Verkehrsmittel (z. B. im Hinblick auf ihre Umweltfreundlichkeit und die eigene …"
+    },
+    {
+     "point": "3:regional-food",
+     "needs": "de-su-71",
+     "title": "Aus der Region oder von weit her?",
+     "line": "HSU3/4.3.1.i6 HSU3/4.3.1.9",
+     "why": "Neu für den Lehrplan. HSU3/4.3.1.i6: regionale und überregionale Lebensmittel"
+    }
+   ]
+  },
+  {
+   "id": "de3-su-sonne-erde-planeten",
+   "slug": "sonne-erde-mond-planeten-sachunterricht-klasse-3",
+   "title": "Sonne, Erde, Mond und Planeten",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "metaTitle": "Sonne, Erde, Mond und Planeten – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: die Planeten in ihrer Reihenfolge, Modelle von Sonne, Erde und Mond, Fernrohre und Orientierung mit Kompass und Sonne.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "3:planets",
+     "types": [
+      "G3-394",
+      "G3-395"
+     ],
+     "title": "Die Planeten unseres Sonnensystems",
+     "line": "SU.3.2.k5 SU.4.1.k1",
+     "why": "Aus der englischen Stunde „Planets in Order from the Sun“ (g3-earth-and-space#1). SU.3.2.k5: untersuchen Naturphänomene im Hinblick auf physikalische und chemische Gesetzmäßigkeiten."
+    },
+    {
+     "point": "3:models-sun-earth-moon",
+     "types": [
+      "G3-916"
+     ],
+     "title": "Modelle von Sonne, Erde und Mond",
+     "line": "SU.3.2.k5 SU.4.1.k2",
+     "why": "Aus der englischen Stunde „Models of the Sun, Earth, and Moon“ (g3-earth-and-space#2). SU.3.2.k5: untersuchen Naturphänomene im Hinblick auf physikalische und chemische Gesetzmäßigkeiten."
+    },
+    {
+     "point": "2:sun-moon-telescopes",
+     "types": [
+      "G2-860"
+     ],
+     "title": "Mit dem Fernrohr: Sonne und Mond erforschen",
+     "line": "SU.3.2.k5",
+     "why": "Aus der englischen Stunde „The Sun, the Moon, and Telescopes“ (g2-earth-changes#3). SU.3.2.k5: untersuchen Naturphänomene im Hinblick auf physikalische und chemische Gesetzmäßigkeiten."
+    },
+    {
+     "point": "3:compass-and-sun",
+     "needs": "de-su-72",
+     "title": "Kompass und Sonnenstand",
+     "line": "HSU3/4.5.1.1 SU.3.5.1.2 SU.4.1.k1",
+     "why": "Neu für den Lehrplan. HSU3/4.5.1.1: verwenden natürliche (z. B. Sonnenstand, markante Punkte) und technische Hilfsmittel (z. B. Kompass, Navigationsgeräte, GPS) zur Orientierung in …"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "su1-wir-sind-eine-klasse",
+   "su1-sicher-auf-dem-schulweg",
+   "de1-su-schule-und-umgebung",
+   "su1-herbst-baeume-blaetter-fruechte",
+   "de1-su-gefuehle-und-hilfe",
+   "su1-koerper-und-sinne",
+   "su1-gesund-essen-zaehne-fit",
+   "de1-su-winterzeit",
+   "su1-zeit-tag-jahr-frueher-heute",
+   "de1-su-hoeren-und-schall",
+   "de1-su-licht-und-spiegel",
+   "su1-fruehling-fruehblueher-samen",
+   "de1-su-sonne-mond-sterne",
+   "de1-su-stoffe-untersuchen",
+   "de1-su-tiere-pflanzen-wachsen",
+   "su1-tiere-haustiere-bauernhof"
+  ],
+  "2": [
+   "su2-familie-wuensche-werbung",
+   "de2-su-zusammen-in-klasse-und-gemeinde",
+   "su2-unser-ort-plaene-wege",
+   "de2-su-materialien",
+   "su2-luft-wind-wetter",
+   "de2-su-gefuehle-und-schutz",
+   "su2-feuer-notruf-berufe",
+   "su2-licht-schatten-magnete",
+   "de2-su-warm-und-kalt",
+   "su2-wasser-und-stoffe",
+   "de2-su-gesund-bleiben",
+   "de2-su-was-im-essen-steckt",
+   "su2-umwelt-muell-wasser-energie",
+   "de2-su-land-und-wasser",
+   "de2-su-pflanzen",
+   "su2-wiese-und-hecke",
+   "de2-su-kaufen-und-verkaufen",
+   "su2-werkzeuge-tuerme-fahrzeuge",
+   "de2-su-frueher-heute-morgen",
+   "de2-su-schwimmen-und-sinken"
+  ],
+  "3": [
+   "su3-kinderrechte-mitbestimmung-medien",
+   "de3-su-streit-und-grenzen",
+   "su3-der-wald",
+   "su3-vom-korn-zum-brot",
+   "de3-su-wetter",
+   "de3-su-medien-und-konsum",
+   "de3-su-feuer",
+   "de3-su-sonne-erde-planeten",
+   "su3-wasser-fest-fluessig-gasfoermig",
+   "de3-su-wie-tiere-ueberleben",
+   "de3-su-unser-koerper",
+   "su3-magnete-und-strom",
+   "de3-su-unser-landkreis",
+   "de3-su-kraefte-und-bewegung",
+   "su3-gesund-bleiben",
+   "de3-su-unsere-gemeinde",
+   "su3-orientierung",
+   "de3-su-spuren-der-vergangenheit",
+   "de3-su-teich-und-bach",
+   "de3-su-arbeit-und-technik",
+   "su3-frueher-und-heute",
+   "de3-su-bruecken-und-balance",
+   "de3-su-menschen-und-waren"
+  ]
+ },
+ "rulings": [
+  {
+   "framework": "lpplus-hsu",
+   "node": "HSU3/4.2.1.3",
+   "reason": "gehört in Klasse 4: Die Veränderungen in der Pubertät behandelt die Familien- und Sexualerziehung in der 4. Jahrgangsstufe, mit Elternabend vorab."
+  },
+  {
+   "framework": "lpplus-hsu",
+   "node": "HSU3/4.2.1.4",
+   "reason": "gehört in Klasse 4: Die Entwicklung von der Zeugung bis zur Geburt ist Teil der Sexualerziehung der 4. Jahrgangsstufe, nach Information der Eltern."
+  },
+  {
+   "framework": "lpplus-hsu",
+   "node": "HSU3/4.2.1.i3",
+   "reason": "gehört in Klasse 4: Entwicklung des Menschen und Pubertät sind Inhalte der Sexualerziehung der 4. Jahrgangsstufe."
+  },
+  {
+   "framework": "lpplus-hsu",
+   "node": "HSU3/4.5.3.i2",
+   "reason": "gehört in Klasse 4: Die Ausbildung in der Jugendverkehrsschule mit der Radfahrprüfung findet in der 4. Jahrgangsstufe statt, auf dem Schonraum und im Straßenverkehr."
+  },
+  {
+   "framework": "lp-nrw-sachunterricht",
+   "node": "SU.1.3.k4",
+   "reason": "gehört in Klasse 4: Sexuelle Orientierung und Gender werden mit der Sexualerziehung der Klasse 4 besprochen; in Klasse 1-3 lernen die Kinder, dass Familien verschieden sind."
+  },
+  {
+   "framework": "lp-nrw-sachunterricht",
+   "node": "SU.2.2.k2",
+   "reason": "gehört in Klasse 4: Die Veränderungen in der Pubertät behandelt die Sexualerziehung der Klasse 4, nach dem Elternabend."
+  },
+  {
+   "framework": "lp-nrw-sachunterricht",
+   "node": "SU.2.2.k3",
+   "reason": "gehört in Klasse 4: Die Entwicklung von der Zeugung bis zur Geburt ist Teil der Sexualerziehung der Klasse 4."
+  },
+  {
+   "framework": "lp-nrw-sachunterricht",
+   "node": "SU.2.2.k4",
+   "reason": "gehört in Klasse 4: Empfängnisverhütung und Schutz vor sexuell übertragbaren Infektionen gehören an das Ende der Sexualerziehung in Klasse 4."
+  },
+  {
+   "framework": "lp-nrw-sachunterricht",
+   "node": "SU.5.1.k3",
+   "reason": "gehört in Klasse 4: Das EVA-Prinzip wird mit der Programmiereinheit der Klasse 4 an Lernrobotern oder Tablets erarbeitet, nicht auf einem Arbeitsblatt."
+  },
+  {
+   "framework": "lp-nrw-sachunterricht",
+   "node": "SU.5.1.k4",
+   "reason": "Eine Sequenz programmieren geschieht am Lernroboter oder am Tablet; das ist eine Geräteerfahrung in Klasse 4, kein Arbeitsblatt."
+  },
+  {
+   "framework": "lp-nrw-sachunterricht",
+   "node": "SU.6.2.k3",
+   "reason": "Gemeinschaftliches Leben und Zukunftsideen im Rollenspiel darstellen ist eine szenische Arbeit der Klasse, kein Arbeitsblatt."
+  },
+  {
+   "framework": "lp-sn-sachunterricht",
+   "node": "SU.3.5.4.3",
+   "reason": "Fahrpraktische Fähigkeiten als Radfahrer werden auf dem Schulhof und im Schonraum geübt, mit dem Fahrrad, nicht auf Papier."
+  },
+  {
+   "framework": "lp-sn-sachunterricht",
+   "node": "SU.1-2.6.1.3",
+   "reason": "Persönlich bedeutsame Pflanzen und Tiere stellen die Kinder über das Jahr in einer eigenen Sammelmappe oder einem Herbarium zusammen; das ist ein Vorhaben, kein Einzelblatt."
+  },
+  {
+   "framework": "jfmk-gemeinsamer-rahmen",
+   "node": "GR.3.2.3.8",
+   "reason": "Die automatisierte Verarbeitung eingegebener Befehle erfahren die Kinder mit Bodenrobotern oder Tablets in der Kita, nicht auf einem Arbeitsblatt."
+  },
+  {
+   "framework": "jfmk-gemeinsamer-rahmen",
+   "node": "GR.3.2.4.4",
+   "reason": "Medien gemeinsam mit anderen Kindern und begleitet von Erwachsenen erkunden geschieht am Gerät im Kita-Alltag, nicht auf Papier."
+  },
+  {
+   "framework": "jfmk-gemeinsamer-rahmen",
+   "node": "GR.3.2.4.6",
+   "reason": "Alltagsintegrierte Medienbildung beschreibt die Haltung der Fachkräfte im Kita-Alltag; die Blätter zur Tablet-Zeit und zu belastenden Bildern unterstützen sie."
+  },
+  {
+   "framework": "bildungsgrundsaetze-nrw",
+   "node": "BG.3.6.5",
+   "reason": "Internationale Esskulturen lernen die Kinder beim gemeinsamen Kochen und Essen mit den Familien kennen, nicht auf einem Arbeitsblatt."
+  },
+  {
+   "framework": "bildungsgrundsaetze-nrw",
+   "node": "BG.3.7.5",
+   "reason": "Unrealistischen Körperbildern selbstbewusst begegnen üben die Kinder im Gespräch und im Spiel vor dem Spiegel; ein Blatt würde die Bilder erst zeigen."
+  },
+  {
+   "framework": "bildungsgrundsaetze-nrw",
+   "node": "BG.6.1.3",
+   "reason": "Philosophieren im Gesprächskreis mit Denkzeit und Fragebox ist ein Gespräch der Gruppe, kein Arbeitsblatt."
+  },
+  {
+   "framework": "bildungsgrundsaetze-nrw",
+   "node": "BG.6.2.2",
+   "reason": "Unterschiedliche Antworten auf die großen Fragen des Lebens erleben die Kinder im Gespräch und in Geschichten, nicht auf einem Blatt mit einer richtigen Lösung."
+  },
+  {
+   "framework": "bildungsgrundsaetze-nrw",
+   "node": "BG.6.4.4",
+   "reason": "Solidaritätsprojekte wie Nachbarschaftshilfe oder eine Spendenaktion sind Vorhaben der Gruppe über mehrere Tage, kein Arbeitsblatt."
+  },
+  {
+   "framework": "bildungsgrundsaetze-nrw",
+   "node": "BG.6.5.2",
+   "reason": "Eigene Bilder und Vorstellungen von Gott oder der Natur drücken die Kinder frei im Malen und Erzählen aus; ein Blatt mit Lösungen passt nicht."
+  },
+  {
+   "framework": "bildungsgrundsaetze-nrw",
+   "node": "BG.6.6.1",
+   "reason": "Orte, die religiös oder kulturell bedeutsam sind (Kirche, Moschee, Synagoge), lernen die Kinder bei einem Besuch kennen: ein Ausflug."
+  },
+  {
+   "framework": "bildungsgrundsaetze-nrw",
+   "node": "BG.6.6.3",
+   "reason": "Lieder und Reime aus verschiedenen Kulturen lernen und aufführen ist Singen und Spielen, kein Arbeitsblatt."
+  },
+  {
+   "framework": "bildungsgrundsaetze-nrw",
+   "node": "BG.8.1.4",
+   "reason": "Digitale Mikroskope, Endoskope und Sternenkarten-Apps sind Geräteerfahrungen in der Kita; ein Blatt kann sie nicht ersetzen."
+  },
+  {
+   "framework": "bildungsgrundsaetze-nrw",
+   "node": "BG.8.2.4",
+   "reason": "Sprachaufnahmen und digitale Pinnwände für Vermutungen werden am Gerät erstellt; das Bohnen-Tagebuch hält Vermutungen auf Papier fest."
+  },
+  {
+   "framework": "bildungsgrundsaetze-nrw",
+   "node": "BG.8.3.2",
+   "reason": "Die Küche als Labor nutzen heißt mit den Kindern kochen und backen, wiegen und beobachten: ein praktisches Angebot, kein Blatt."
+  },
+  {
+   "framework": "bildungsgrundsaetze-nrw",
+   "node": "BG.8.3.4",
+   "reason": "Geräuschpegel-Apps, Thermometer-Apps und digitale Mikroskope werden am Gerät erprobt, nicht auf einem Arbeitsblatt."
+  },
+  {
+   "framework": "bildungsgrundsaetze-nrw",
+   "node": "BG.8.4.3",
+   "reason": "Alte Geräte auseinandernehmen und Musikinstrumente bauen geschieht mit Werkzeug in der Werkstatt, nicht auf Papier."
+  },
+  {
+   "framework": "bildungsgrundsaetze-nrw",
+   "node": "BG.9.1.2",
+   "reason": "Waldtage und Waldwochen finden im Wald statt; die Einheiten zu Herbst, Baum und Tieren bereiten sie vor und nach."
+  },
+  {
+   "framework": "bildungsgrundsaetze-nrw",
+   "node": "BG.9.4.1",
+   "reason": "Stadt und Land vergleichen und Veränderungen im Stadtteil beobachten geschieht bei Ausflügen und Spaziergängen der Gruppe."
+  },
+  {
+   "framework": "bildungsgrundsaetze-nrw",
+   "node": "BG.10.1.1",
+   "reason": "Trickfilme, Hörspiele, Videos und digitale Bücher gestalten die Kinder am Tablet oder Aufnahmegerät, nicht auf einem Arbeitsblatt."
+  },
+  {
+   "framework": "bildungsgrundsaetze-nrw",
+   "node": "BG.10.1.4",
+   "reason": "Klang- und Geräuschwelten mit Apps und Aufnahmegeräten gestalten ist eine Geräte- und Hörerfahrung, kein Arbeitsblatt."
+  },
+  {
+   "framework": "bildungsgrundsaetze-nrw",
+   "node": "BG.10.2.6",
+   "reason": "Persönliche Daten und Aufnahmen schützen lernen die Kinder, wenn die Gruppe fotografiert: erst fragen, dann fotografieren, im Alltag geübt."
+  },
+  {
+   "framework": "bildungsgrundsaetze-nrw",
+   "node": "BG.10.3.7",
+   "reason": "Die Technik alter Geräte durch Auseinandernehmen erkunden ist Werkstattarbeit mit Werkzeug, kein Arbeitsblatt."
+  },
+  {
+   "framework": "bildungsgrundsaetze-nrw",
+   "node": "BG.10.4.1",
+   "reason": "Alltagserfahrungen mit Fotos oder Videos festhalten geschieht mit dem Gerät im Kita-Alltag, nicht auf einem Blatt."
+  },
+  {
+   "framework": "bildungsgrundsaetze-nrw",
+   "node": "BG.10.4.4",
+   "reason": "Wachstum und Projekte mit digitalen Fotos dokumentieren geschieht am Gerät; das Bohnen-Tagebuch dokumentiert dasselbe gezeichnet."
+  }
+ ]
+}

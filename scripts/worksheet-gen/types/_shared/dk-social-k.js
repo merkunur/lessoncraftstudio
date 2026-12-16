@@ -507,7 +507,9 @@ DK.MODES['sk-traditions'] = function traditions(d, rng) {
   const kids = cast(4 * set.length, rng);
   const ro = rightOrder(set.length, rng);
   // level 1 (review round 1): the scene cards ran past the right margin and the dots sat an inch apart
-  const h = d.n === 2 ? 318 : d.draw ? 118 : 150, lw = d.n === 2 ? 140 : d.draw ? 128 : 150, rw = d.n === 2 ? 330 : d.draw ? 240 : 300;
+  // d.size (the German twin K-978, which has three traditions, not four): row height and card widths that fill its page
+  const sz = d.size || {};
+  const h = sz.h || (d.n === 2 ? 318 : d.draw ? 118 : 150), lw = sz.lw || (d.n === 2 ? 140 : d.draw ? 128 : 150), rw = sz.rw || (d.n === 2 ? 330 : d.draw ? 240 : 300);
   const lefts = set.map((t) => ({ key: t.object, partner: t.id, html: traditionObject(t.object, Math.min(lw, h) - 20) }));
   const rights = ro.map((j) => [set[j], j]).map(([t, j]) => ({ key: t.id, html: fitScene(traditionArt(t.id, kids.slice(4 * j, 4 * j + 4), rng), rw - 8, h - 8, `data-sk-art="tradition:${t.id}"`) }));
   let html = matchRows(lefts, rights, lw, rw, h, d.n === 2 ? 150 : 90);

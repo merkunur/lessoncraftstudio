@@ -42,6 +42,7 @@ const score = (t) => { const a = assets.types[t]; const n = a.p.reduce((x, y) =>
 
 let problems = 0;
 const REPEAT = process.argv.includes('--repeat');
+const ROUTINES = process.argv.includes('--routines');   // every lesson of the list carries a routine (see the asset count below)
 const usedIds = new Set();
 const out = [];
 const gaps = [];
@@ -77,7 +78,9 @@ for (const u of list) {
     const hasAct = (p.activities || []).some((a) => assets.activities[a]);
     // practice on screen also counts when a type has a second core page with a Check button (the assembler's rule)
     const screenCopy = types.some((t) => assets.types[t].s[1] > 0 && assets.types[t].p[1] > 1);
-    if (types.length + (hasTool ? 1 : 0) + (hasAct || screenCopy ? 1 : 0) < 2) { gaps.push(u.id + ': ' + pid + ' has one worksheet type and no tool or activity in ' + loc + ' (' + types.join(' ') + ')'); usedPoints.delete(pid); continue; }
+    // --routines (2026-12-16, German Vorschule lists): every lesson of the list will carry a hands-on routine in its
+    // note (rule P3 counts it as a real asset); gates.js P3 refuses the lesson at assemble time if the routine is missing
+    if (types.length + (hasTool ? 1 : 0) + (hasAct || screenCopy ? 1 : 0) + (ROUTINES ? 1 : 0) < 2) { gaps.push(u.id + ': ' + pid + ' has one worksheet type and no tool or activity in ' + loc + ' (' + types.join(' ') + ')'); usedPoints.delete(pid); continue; }
     lessons.push(lessonId ? { point: pid, id: lessonId, types } : { point: pid, types });
   }
   const three = lessons.filter((l) => l.types.some((t) => assets.types[t].p.every((n) => n > 0))).length;

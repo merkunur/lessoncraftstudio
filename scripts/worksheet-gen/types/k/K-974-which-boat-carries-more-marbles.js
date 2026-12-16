@@ -1,0 +1,7 @@
+/** K-974 — Welches Boot trägt mehr? (Batch DE-SU-A, German Vorschule Sachthemen, Daily Teaching System, 2026-12-16; NEEDS de-su-15; German only). su-de-k.js mode 'boot'. */
+'use strict';
+const { makeSuDeKType } = require('../_shared/su-de-k.js');
+module.exports = makeSuDeKType({
+  id: "K-974", slug: "which-boat-carries-more-marbles", mode: "boot", exerciseType: "sink-or-float",
+  i18n: { en: { title: "Which Boat Carries More? (German)", instruction: 'A German Vorschule page: an adult reads every word aloud.' } },
+});

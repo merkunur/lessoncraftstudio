@@ -1617,7 +1617,7 @@
    "subject": "literacy",
    "title": "Die ersten Buchstaben: M, A, L, I, O, S, E und R",
    "metaTitle": "Deutsch Klasse 1: Die ersten Buchstaben M, A, L, I, O, S, E und R",
-   "metaDescription": "Vier Wochen Deutsch Klasse 1: 8 Stunden zu den Buchstaben M, A, L, I, O, S, E und R, zu den ersten Silben, Merkwörtern und zum Zuhören bei einer Geschichte.",
+   "metaDescription": "Fünf Wochen Deutsch Klasse 1: 9 Stunden zu M, A, L, I, O, S, E und R, zu ersten Silben, Merkwörtern, zum Abhören von Wörtern und zum Zuhören.",
    "weeks": 4,
    "lessons": [
     {
@@ -1655,6 +1655,14 @@
      ],
      "tool": "letter-tiles",
      "activity": null
+    },
+    {
+     "point": "K:segment-phonemes",
+     "id": "K:segment-phonemes#ein-laut-ein-kaestchen",
+     "types": [
+      "K-318",
+      "K-330"
+     ]
     },
     {
      "point": "K:spoken-written-words",
@@ -1708,7 +1716,7 @@
    "subject": "literacy",
    "title": "Neue Buchstaben bis Weihnachten: U, N, T, Ei, F, H, W und D",
    "metaTitle": "Deutsch Klasse 1: Neue Buchstaben bis Weihnachten",
-   "metaDescription": "Vier Wochen Deutsch Klasse 1: 8 Stunden zu den Buchstaben U, N, T, Ei, F, H, W und D, zu lauttreuen Wörtern, einem Gedicht und zur Druckschrift auf der Lineatur.",
+   "metaDescription": "Fünf Wochen Deutsch Klasse 1: 9 Stunden zu U, N, T, Ei, F, H, W und D, zu lauttreuen Wörtern, einem Gedicht, Wortabständen und zur Druckschrift.",
    "weeks": 4,
    "lessons": [
     {
@@ -1727,6 +1735,12 @@
      ],
      "tool": "letter-tiles",
      "activity": null
+    },
+    {
+     "point": "1:finger-spaces-neat-printing",
+     "types": [
+      "G1-903"
+     ]
     },
     {
      "point": "1:letter-sound-intro",
@@ -1807,7 +1821,7 @@
    "subject": "literacy",
    "title": "Neue Laute nach Weihnachten: Au, P, K, B, Sch, G, ch und Z",
    "metaTitle": "Deutsch Klasse 1: Neue Laute nach Weihnachten",
-   "metaDescription": "Drei Wochen Deutsch Klasse 1: 7 Stunden zu Au, P, K, B, Sch, G, ch und Z, zum Bilderbuchkino, zum deutlichen Sprechen und zum Malen zu einer Geschichte.",
+   "metaDescription": "Vier Wochen Deutsch Klasse 1: 9 Stunden zu Au, P, K, B, Sch, G, ch und Z, zum Bilderbuchkino, zum ersten Leseheft und zum deutlichen Sprechen.",
    "weeks": 3,
    "lessons": [
     {
@@ -1855,6 +1869,14 @@
      "activity": null
     },
     {
+     "point": "1:digraphs",
+     "id": "1:digraphs#sch-ch-au-hoeren",
+     "types": [
+      "G1-394",
+      "G1-393"
+     ]
+    },
+    {
      "point": "1:similar-sounds",
      "types": [
       "G1-699"
@@ -1869,6 +1891,17 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "titles": {
+      "K-629": "Leseheft mit Bildern",
+      "K-631": "Lesen und darüber sprechen"
+     }
     }
    ]
   },
@@ -1880,7 +1913,7 @@
    "subject": "literacy",
    "title": "Laute, Silben und erste Wörter schreiben",
    "metaTitle": "Deutsch Klasse 1: Laute, Silben und erste Wörter schreiben",
-   "metaDescription": "Deutsch Klasse 1: 7 Stunden, verteilt über das erste Schuljahr, zu Reimwörtern, Silbenbögen, Silbenteppich, Lautstreifen, sch, ch, au und zum Beschriften von Bildern.",
+   "metaDescription": "Deutsch Klasse 1: 8 Stunden, verteilt über das erste Schuljahr, zu Reimwörtern, Silbenbögen, Silbenteppich, Lautstreifen, sch, ch, au und zum Beschriften.",
    "weeks": 4,
    "lessons": [
     {
@@ -1929,6 +1962,14 @@
      ]
     },
     {
+     "point": "1:spell-picture-words",
+     "id": "1:spell-picture-words#mit-kaestchen-beschriften",
+     "types": [
+      "G1-301",
+      "G1-303"
+     ]
+    },
+    {
      "point": "1:syllable-vowel",
      "types": [
       "G1-329"
@@ -1946,7 +1987,7 @@
    "subject": "literacy",
    "title": "Umlaute, Buchstabengruppen und seltene Buchstaben",
    "metaTitle": "Deutsch Klasse 1: Umlaute, Buchstabengruppen und seltene Buchstaben",
-   "metaDescription": "Vier Wochen Deutsch Klasse 1: 8 Stunden zu Ä, Ö und Ü, eu, äu und J, ie und V, St und Sp, Pf und ck, ß, ng und nk, den seltenen Buchstaben und dem ganzen Abc.",
+   "metaDescription": "Fünf Wochen Deutsch Klasse 1: 10 Stunden zu Ä, Ö, Ü, eu, äu, J, ie, V, St, Sp, Pf, ck, ß, ng und nk, zu Kr, Tr und Fl und zu Groß- und Kleinbuchstaben.",
    "weeks": 4,
    "lessons": [
     {
@@ -1986,6 +2027,12 @@
      "activity": null
     },
     {
+     "point": "1:blends-start",
+     "types": [
+      "G1-493"
+     ]
+    },
+    {
      "point": "1:letter-sound-intro",
      "id": "1:letter-sound-intro#pf-und-ck",
      "types": [
@@ -2020,6 +2067,12 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "K:letter-case",
+     "types": [
+      "K-222"
+     ]
     }
    ]
   },
@@ -2096,7 +2149,7 @@
    "subject": "literacy",
    "title": "Abc, Nomen, Begleiter und Gegenteile",
    "metaTitle": "Deutsch Klasse 1: Abc, Nomen, Begleiter und Gegenteile",
-   "metaDescription": "Drei Wochen Deutsch Klasse 1: 5 Stunden zum Ordnen nach dem Abc, zu Nomen und Verben, zu der, die, das und zu Gegenteilen, jede mit Lehrerhinweis und Arbeitsblättern.",
+   "metaDescription": "Vier Wochen Deutsch Klasse 1: 8 Stunden zum Abc, zu Nomen und Verben, zu der, die, das, zu Einzahl und Mehrzahl und zu Gegenteilen im Satz.",
    "weeks": 3,
    "lessons": [
     {
@@ -2113,9 +2166,24 @@
      "activity": null
     },
     {
+     "point": "K:articles",
+     "types": [
+      "K-288",
+      "K-306"
+     ]
+    },
+    {
      "point": "1:articles",
      "types": [
       "G1-292"
+     ]
+    },
+    {
+     "point": "K:singular-plural",
+     "id": "K:singular-plural#einzahl-und-mehrzahl-klasse-1",
+     "types": [
+      "K-287",
+      "K-303"
      ]
     },
     {
@@ -2123,6 +2191,14 @@
      "types": [
       "G1-307",
       "G1-337"
+     ]
+    },
+    {
+     "point": "1:opposites",
+     "id": "1:opposites#gegenteile-im-satz",
+     "types": [
+      "G1-335",
+      "G1-336"
      ]
     },
     {
@@ -2196,7 +2272,7 @@
    "subject": "literacy",
    "title": "Sätze und Grammatik",
    "metaTitle": "Deutsch Klasse 2: Sätze und Grammatik | Unterrichtseinheit",
-   "metaDescription": "Drei Wochen Deutsch Klasse 2: 7 Stunden zu Satzanfang und Satzzeichen, Wortarten, Einzahl und Mehrzahl, Personalformen der Verben und Fragesätzen.",
+   "metaDescription": "Vier Wochen Deutsch Klasse 2: 9 Stunden zu Punkt und Fragezeichen, Sätze berichtigen, Wortarten, Einzahl und Mehrzahl, Verbformen und Fragesätzen.",
    "weeks": 3,
    "lessons": [
     {
@@ -2206,6 +2282,21 @@
       "G2-307"
      ],
      "activity": "sentence-clinic.fix-it.l-2-1"
+    },
+    {
+     "point": "2:sentence-boundaries",
+     "id": "2:sentence-boundaries#punkt-oder-fragezeichen",
+     "types": [
+      "G2-282",
+      "G2-311"
+     ]
+    },
+    {
+     "point": "2:sentence-boundaries",
+     "id": "2:sentence-boundaries#saetze-berichtigen",
+     "types": [
+      "G2-281"
+     ]
     },
     {
      "point": "2:word-classes",
@@ -2264,7 +2355,7 @@
    "subject": "literacy",
    "title": "Rechtschreiben und Wörter bilden",
    "metaTitle": "Deutsch Klasse 2: Rechtschreiben und Wörter bilden",
-   "metaDescription": "Drei Wochen Deutsch Klasse 2: 6 Stunden zu sch, doppelten Mitlauten, ck und ie, zusammengesetzten Nomen, Wortfamilien, Wortstamm und Vorsilben, mit Lehrerhinweisen.",
+   "metaDescription": "Vier Wochen Deutsch Klasse 2: 8 Stunden zu sch, doppelten Mitlauten, ck und ie, zusammengesetzten Nomen mit Fugen-n, Wortfamilien und Vorsilben.",
    "weeks": 3,
    "lessons": [
     {
@@ -2286,6 +2377,22 @@
      "types": [
       "G2-331",
       "G2-330"
+     ]
+    },
+    {
+     "point": "2:compound-words",
+     "id": "2:compound-words#fugen-n-und-wortdetektiv",
+     "types": [
+      "G2-329",
+      "G2-332"
+     ]
+    },
+    {
+     "point": "2:compound-words",
+     "id": "2:compound-words#wortstern",
+     "types": [
+      "G2-333",
+      "G2-316"
      ]
     },
     {
@@ -2319,7 +2426,7 @@
    "subject": "literacy",
    "title": "Bücher, Bücherei und Märchen",
    "metaTitle": "Deutsch Klasse 2: Bücher, Bücherei und Märchen",
-   "metaDescription": "Drei Wochen Deutsch Klasse 2: 6 Stunden zum Büchereibesuch, zum Buch-Steckbrief, zum Lesetagebuch, zu Märchenmerkmalen, zum Nacherzählen und zur eigenen Meinung.",
+   "metaDescription": "Vier Wochen Deutsch Klasse 2: 8 Stunden zur Bücherei, zum Lesetagebuch, zu Märchenmerkmalen, zwei Märchenfassungen, Geschichte oder Sachtext.",
    "weeks": 3,
    "lessons": [
     {
@@ -2339,6 +2446,12 @@
      "activity": null
     },
     {
+     "point": "1:story-or-information",
+     "types": [
+      "G2-887"
+     ]
+    },
+    {
      "point": "2:reading-journal",
      "types": [
       "G2-665"
@@ -2353,6 +2466,12 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "2:two-versions-of-a-tale",
+     "types": [
+      "G2-889"
+     ]
     },
     {
      "point": "2:retell-with-starters",
@@ -2696,7 +2815,7 @@
    "subject": "literacy",
    "title": "Erzählen, einladen und Briefe schreiben",
    "metaTitle": "Deutsch Klasse 2: Erzählen, einladen und Briefe schreiben",
-   "metaDescription": "Drei Wochen Deutsch Klasse 2: 5 Stunden zum Erzählen eines Erlebnisses, zum Überarbeiten, zur Rückmeldung in der Schreibkonferenz, zur Einladung und zum Brief.",
+   "metaDescription": "Drei Wochen Deutsch Klasse 2: 6 Stunden zum Erzählen eines Erlebnisses, zu Anfang und Ende, zum Überarbeiten, zur Schreibkonferenz und zum Brief.",
    "weeks": 3,
    "lessons": [
     {
@@ -2706,6 +2825,12 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "2:story-beginning-ending",
+     "types": [
+      "G2-888"
+     ]
     },
     {
      "point": "2:revise-edit-story",
@@ -2750,7 +2875,7 @@
    "subject": "literacy",
    "title": "Gedichte und flüssig lesen",
    "metaTitle": "Deutsch Klasse 2: Gedichte und flüssig lesen",
-   "metaDescription": "Zwei Wochen Deutsch Klasse 2: 4 Stunden zu Strophe, Vers und Reim, zum Auswendiglernen eines Gedichts, zum Lesen in Sinnschritten und zum Lesetandem.",
+   "metaDescription": "Drei Wochen Deutsch Klasse 2: 6 Stunden zu Strophe, Vers und Reim, zum Auswendiglernen, zum Lesen in Sinnschritten und zum Verstehen kurzer Texte.",
    "weeks": 2,
    "lessons": [
     {
@@ -2785,6 +2910,22 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "2:read-and-answer",
+     "id": "2:read-and-answer#lesen-und-verstehen-feuerwehr-meer",
+     "types": [
+      "G2-270",
+      "G2-271"
+     ]
+    },
+    {
+     "point": "2:read-and-answer",
+     "id": "2:read-and-answer#lesen-und-verstehen-turnbeutel-schnee",
+     "types": [
+      "G2-272",
+      "G2-273"
+     ]
     }
    ]
   },
@@ -2796,7 +2937,7 @@
    "subject": "literacy",
    "title": "Gespräche führen: Klassenrat, Meinung und Diskussion",
    "metaTitle": "Deutsch Klasse 3: Gespräche führen – Klassenrat, Meinung, Diskussion",
-   "metaDescription": "Drei Wochen Deutsch Klasse 3: 6 Stunden zum Klassenrat, zu Ich-Botschaften, zum Diskutieren, zur begründeten Meinung, zum Zusammenfassen und zu „du“ oder „Sie“.",
+   "metaDescription": "Vier Wochen Deutsch Klasse 3: 8 Stunden zum Klassenrat, zu Ich-Botschaften, zum Diskutieren, zum Zuhören, zu du oder Sie und zum Sprachvergleich.",
    "weeks": 3,
    "lessons": [
     {
@@ -2840,12 +2981,24 @@
      "activity": null
     },
     {
+     "point": "3:listen-for-main-idea",
+     "types": [
+      "G3-976"
+     ]
+    },
+    {
      "point": "3:du-or-sie",
      "types": [
       "G3-696"
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "3:compare-languages",
+     "types": [
+      "G3-986"
+     ]
     }
    ]
   },
@@ -2857,7 +3010,7 @@
    "subject": "literacy",
    "title": "Wortfelder, Wortfamilien und Pronomen",
    "metaTitle": "Deutsch Klasse 3: Wortfelder, Wortfamilien und Pronomen",
-   "metaDescription": "Drei Wochen Deutsch Klasse 3: 6 Stunden zu den Wortfeldern „gehen“ und „sehen“, Personenbezeichnungen auf -er und -erin, Wortfamilien im Satz und Pronomen er, sie, es.",
+   "metaDescription": "Vier Wochen Deutsch Klasse 3: 8 Stunden zu Wortfeldern, Personen auf -er und -erin, Wortfamilien, Redensarten und den Pronomen er, sie, sein, ihr.",
    "weeks": 3,
    "lessons": [
     {
@@ -2881,6 +3034,12 @@
      ]
     },
     {
+     "point": "3:literal-nonliteral",
+     "types": [
+      "G3-970"
+     ]
+    },
+    {
      "point": "1:pronouns",
      "types": [
       "G1-352",
@@ -2894,6 +3053,13 @@
       "G2-355"
      ],
      "activity": null
+    },
+    {
+     "point": "2:pronouns",
+     "id": "2:pronouns#sein-oder-ihr",
+     "types": [
+      "G2-354"
+     ]
     },
     {
      "point": "3:noun-suffixes-ung-heit-keit",
@@ -2913,7 +3079,7 @@
    "subject": "literacy",
    "title": "Wortarten genauer: Zeitformen und Steigerung",
    "metaTitle": "Deutsch Klasse 3: Wortarten genauer – Zeitformen und Steigerung",
-   "metaDescription": "Drei Wochen Deutsch Klasse 3: 5 Stunden zu Präsens und Präteritum, unregelmäßigen Verben, dem Perfekt, der Steigerung von Adjektiven und Nomen für Gefühle.",
+   "metaDescription": "Drei Wochen Deutsch Klasse 3: 6 Stunden zu Präsens und Präteritum, unregelmäßigen Verben, Perfekt, Adjektiven mit -ig und -lich und ihrer Steigerung.",
    "weeks": 3,
    "lessons": [
     {
@@ -2950,6 +3116,12 @@
      "activity": null
     },
     {
+     "point": "3:adjective-suffixes-ig-lich",
+     "types": [
+      "G3-984"
+     ]
+    },
+    {
      "point": "3:abstract-nouns",
      "types": [
       "G3-658"
@@ -2967,7 +3139,7 @@
    "subject": "literacy",
    "title": "Sätze untersuchen: Satzglieder, Komma und wörtliche Rede",
    "metaTitle": "Deutsch Klasse 3: Satzglieder, Komma und wörtliche Rede",
-   "metaDescription": "Drei Wochen Deutsch Klasse 3: 6 Stunden zur Umstellprobe, zu Prädikat und Subjekt, zum Komma bei Aufzählungen und zur wörtlichen Rede mit Begleitsatz.",
+   "metaDescription": "Drei Wochen Deutsch Klasse 3: 7 Stunden zur Umstellprobe, zu Prädikat und Subjekt, zu und, aber, weil, denn, zum Komma und zur wörtlichen Rede.",
    "weeks": 3,
    "lessons": [
     {
@@ -3003,6 +3175,12 @@
      "activity": null
     },
     {
+     "point": "3:joining-words",
+     "types": [
+      "G3-971"
+     ]
+    },
+    {
      "point": "3:dialogue-and-description",
      "types": [
       "G3-663"
@@ -3029,7 +3207,7 @@
    "subject": "literacy",
    "title": "Nachschlagen und richtig schreiben: das Wörterbuch",
    "metaTitle": "Deutsch Klasse 3: Nachschlagen und richtig schreiben",
-   "metaDescription": "Drei Wochen Deutsch Klasse 3: 5 Stunden zum Wörterbuch nach dem Abc, zur Grundform beim Nachschlagen, zu Fremdwörtern, zum Fehlerdetektiv und zu ver- und vor-.",
+   "metaDescription": "Drei Wochen Deutsch Klasse 3: 7 Stunden zum Wörterbuch nach dem Abc, zur Grundform, zu Fremdwörtern, zur Nomentreppe, zum Fehlerdetektiv und zu ver-, vor-.",
    "weeks": 3,
    "lessons": [
     {
@@ -3041,12 +3219,24 @@
      "activity": null
     },
     {
+     "point": "3:abc-order-third-letter",
+     "types": [
+      "G3-972"
+     ]
+    },
+    {
      "point": "3:look-up-base-form",
      "types": [
       "G3-666"
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "3:noun-staircase",
+     "types": [
+      "G3-985"
+     ]
     },
     {
      "point": "3:tricky-words-enough-though-ocean",
@@ -3082,7 +3272,7 @@
    "subject": "literacy",
    "title": "Eine Erzählung planen, schreiben und überarbeiten",
    "metaTitle": "Deutsch Klasse 3: Eine Erzählung planen, schreiben und überarbeiten",
-   "metaDescription": "Drei Wochen Deutsch Klasse 3: 6 Stunden zur Spannungskurve, zum gemeinsamen Planen, zum spannenden Erzählen, zur Checkliste, zur Schreibkonferenz und zur Reinschrift.",
+   "metaDescription": "Drei Wochen Deutsch Klasse 3: 7 Stunden zur Spannungskurve, zum Planen, zu Satzanfängen, zum spannenden Erzählen, zur Schreibkonferenz und zur Reinschrift.",
    "weeks": 3,
    "lessons": [
     {
@@ -3100,6 +3290,12 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "3:time-words-in-stories",
+     "types": [
+      "G3-977"
+     ]
     },
     {
      "point": "3:words-for-effect",
@@ -3197,7 +3393,7 @@
    "subject": "literacy",
    "title": "Sachtexte erschließen: Lesestrategien und Informationen",
    "metaTitle": "Deutsch Klasse 3: Sachtexte erschließen – Lesestrategien",
-   "metaDescription": "Drei Wochen Deutsch Klasse 3: 6 Stunden zu Lesestrategien vor, beim und nach dem Lesen, zu Textsorten, zu Quellen und zum eigenen Sachtext vom Cluster aus.",
+   "metaDescription": "Vier Wochen Deutsch Klasse 3: 9 Stunden zu Lesestrategien, unbekannten Wörtern, Stichwörtern, Karte und Schaubild, Textsorten und zum eigenen Sachtext.",
    "weeks": 3,
    "lessons": [
     {
@@ -3217,12 +3413,24 @@
      "activity": null
     },
     {
+     "point": "3:context-clues",
+     "types": [
+      "G3-973"
+     ]
+    },
+    {
      "point": "3:main-idea-key-details",
      "types": [
       "G3-672"
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "3:take-notes-and-sort",
+     "types": [
+      "G3-974"
+     ]
     },
     {
      "point": "3:text-purposes",
@@ -3239,6 +3447,12 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "3:maps-diagrams-photos",
+     "types": [
+      "G3-975"
+     ]
     },
     {
      "point": "3:introduce-and-group",
@@ -3335,7 +3549,7 @@
    "subject": "literacy",
    "title": "Gedichte, Vorlesen und Theater",
    "metaTitle": "Deutsch Klasse 3: Gedichte, Vorlesen und Theater",
-   "metaDescription": "Drei Wochen Deutsch Klasse 3: 7 Stunden zu Textarten, Reim und Vergleich im Gedicht, zum Vorlesen, zu Standbildern, zum Theaterstück und zur Lernlandkarte.",
+   "metaDescription": "Vier Wochen Deutsch Klasse 3: 8 Stunden zu Textarten, Reim und Vergleich im Gedicht, zum Elfchen, zum Vorlesen, zu Standbildern und zum Theaterstück.",
    "weeks": 3,
    "lessons": [
     {
@@ -3353,6 +3567,12 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "3:elfchen",
+     "types": [
+      "G3-983"
+     ]
     },
     {
      "point": "3:prepare-reading-aloud",
@@ -5521,9 +5741,5684 @@
      }
     }
    ]
+  },
+  {
+   "id": "dek-oben-unten-links-rechts",
+   "slug": "oben-unten-links-und-rechts-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "math",
+   "title": "Oben, unten, links und rechts",
+   "metaTitle": "Mathe Vorschule: Oben, unten, links und rechts | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder üben auf, unter, neben, oben, Mitte, unten, innen, außen, links und rechts und suchen Gleiches in einem Bild.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "K:position-words",
+     "types": [
+      "K-064"
+     ]
+    },
+    {
+     "point": "K:position-words",
+     "id": "K:position-words#oben-mitte-unten",
+     "types": [
+      "K-066"
+     ]
+    },
+    {
+     "point": "K:position-words",
+     "id": "K:position-words#innen-und-aussen",
+     "types": [
+      "K-067"
+     ]
+    },
+    {
+     "point": "K:position-words",
+     "id": "K:position-words#links-und-rechts",
+     "types": [
+      "K-065"
+     ]
+    },
+    {
+     "point": "K:scene-search",
+     "types": [
+      "K-059",
+      "K-070"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dek-zaehlen-bis-10",
+   "slug": "zaehlen-bis-10-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "math",
+   "title": "Zählen bis 10",
+   "metaTitle": "Mathe Vorschule: Zählen bis 10 | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder zählen Dinge einzeln ab, erkennen kleine Mengen auf einen Blick, ordnen Mengen Zahlen zu und füllen das Zehnerfeld.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "K:one-to-one",
+     "types": [
+      "K-012"
+     ]
+    },
+    {
+     "point": "K:count-how-many",
+     "id": "K:count-how-many#zaehlen-und-einkreisen",
+     "types": [
+      "K-002"
+     ]
+    },
+    {
+     "point": "K:count-how-many",
+     "id": "K:count-how-many#zaehlen-und-verbinden",
+     "types": [
+      "K-007"
+     ]
+    },
+    {
+     "point": "K:subitize",
+     "types": [
+      "K-018"
+     ]
+    },
+    {
+     "point": "K:subitize",
+     "id": "K:subitize#blitzblick",
+     "types": [
+      "K-017"
+     ]
+    },
+    {
+     "point": "K:count-out-n",
+     "types": [
+      "K-011"
+     ]
+    },
+    {
+     "point": "K:count-out-n",
+     "id": "K:count-out-n#zehnerfeld-fuellen",
+     "types": [
+      "K-005"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dek-groessen-vergleichen",
+   "slug": "gross-und-klein-lang-und-kurz-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "math",
+   "title": "Groß und klein, lang und kurz",
+   "metaTitle": "Mathe Vorschule: Größen vergleichen und ordnen | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder vergleichen groß und klein, hoch und niedrig, lang und kurz, ordnen nach Größe und finden heraus, was mehr wiegt.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "K:compare-size-extremes",
+     "types": [
+      "K-032",
+      "K-040"
+     ]
+    },
+    {
+     "point": "K:compare-size-extremes",
+     "id": "K:compare-size-extremes#hoch-und-niedrig",
+     "types": [
+      "K-035"
+     ]
+    },
+    {
+     "point": "K:compare-size-extremes",
+     "id": "K:compare-size-extremes#lang-und-kurz",
+     "types": [
+      "K-037"
+     ]
+    },
+    {
+     "point": "K:order-by-size",
+     "types": [
+      "K-033"
+     ]
+    },
+    {
+     "point": "K:order-by-size",
+     "id": "K:order-by-size#vom-kleinsten-zum-groessten",
+     "types": [
+      "K-034",
+      "K-036"
+     ]
+    },
+    {
+     "point": "K:heavy-light",
+     "types": [
+      "K-038"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dek-ziffern-bis-10",
+   "slug": "zahlen-bis-10-kennen-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "math",
+   "title": "Zahlen bis 10 kennen",
+   "metaTitle": "Mathe Vorschule: Zahlen bis 10 kennen | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder spuren Ziffern nach, malen nach Zahlen, verbinden Punkte bis 10, ergänzen die Zahlenreihe und zählen rückwärts.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "K:numeral-formation",
+     "id": "K:numeral-formation#ziffern-nachspuren",
+     "types": [
+      "K-237"
+     ]
+    },
+    {
+     "point": "K:colour-by-number",
+     "types": [
+      "K-393",
+      "K-266"
+     ],
+     "titles": {
+      "K-393": "Malen nach Zahlen: Bilder",
+      "K-266": "Malen nach Zahlen: Formen"
+     }
+    },
+    {
+     "point": "K:dot-to-dot-sequence",
+     "types": [
+      "K-294",
+      "K-285"
+     ]
+    },
+    {
+     "point": "K:count-forward-missing",
+     "types": [
+      "K-019"
+     ]
+    },
+    {
+     "point": "K:before-after-back",
+     "id": "K:before-after-back#countdown",
+     "types": [
+      "K-308"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dek-mehr-weniger-gleich-viele",
+   "slug": "mehr-weniger-gleich-viele-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "math",
+   "title": "Mehr, weniger, gleich viele",
+   "metaTitle": "Mathe Vorschule: Mengen vergleichen bis 10 | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder bilden Paare, vergleichen Mengen, finden gleich viele, auch wenn sie anders liegen, und finden eins mehr, eins weniger.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "K:compare-groups",
+     "types": [
+      "K-641"
+     ]
+    },
+    {
+     "point": "K:compare-groups",
+     "id": "K:compare-groups#mehr-oder-weniger",
+     "types": [
+      "K-008",
+      "K-009"
+     ]
+    },
+    {
+     "point": "K:compare-groups",
+     "id": "K:compare-groups#gleich-viele-finden",
+     "types": [
+      "K-010"
+     ]
+    },
+    {
+     "point": "K:conservation",
+     "types": [
+      "K-445"
+     ]
+    },
+    {
+     "point": "K:one-more-one-less",
+     "types": [
+      "K-443"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dek-formen-entdecken",
+   "slug": "formen-entdecken-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "math",
+   "title": "Formen entdecken",
+   "metaTitle": "Mathe Vorschule: Formen und Körper entdecken | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder benennen Formen, finden sie in der Umwelt, zählen Seiten, erkennen Körper, legen Tangram und erkennen Spiegelbilder.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "K:shape-naming",
+     "types": [
+      "K-368",
+      "K-265"
+     ]
+    },
+    {
+     "point": "K:scene-search",
+     "id": "K:scene-search#formen-in-der-umwelt",
+     "types": [
+      "K-371"
+     ]
+    },
+    {
+     "point": "K:count-sides",
+     "types": [
+      "K-075",
+      "K-076"
+     ]
+    },
+    {
+     "point": "2:solids-in-real-life",
+     "id": "2:solids-in-real-life#koerper-erkennen",
+     "types": [
+      "K-644"
+     ]
+    },
+    {
+     "point": "K:compose-shapes",
+     "types": [
+      "K-358",
+      "K-353"
+     ]
+    },
+    {
+     "point": "K:mirror-image",
+     "types": [
+      "K-063"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dek-muster-und-reihenfolgen",
+   "slug": "muster-und-reihenfolgen-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "math",
+   "title": "Muster und Reihenfolgen",
+   "metaTitle": "Mathe Vorschule: Muster und Reihenfolgen | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder setzen Bilder-, Groß-klein- und Auf-und-ab-Muster fort und sagen, wer Erster, Zweiter oder Dritter ist.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "K:patterns",
+     "types": [
+      "K-046",
+      "K-047"
+     ]
+    },
+    {
+     "point": "K:patterns",
+     "id": "K:patterns#aabb-muster",
+     "types": [
+      "K-048",
+      "K-049"
+     ]
+    },
+    {
+     "point": "K:patterns",
+     "id": "K:patterns#gross-klein-muster",
+     "types": [
+      "K-050",
+      "K-052"
+     ]
+    },
+    {
+     "point": "K:ordinal-position",
+     "types": [
+      "K-030",
+      "K-320"
+     ]
+    },
+    {
+     "point": "K:ordinal-position",
+     "id": "K:ordinal-position#an-welcher-stelle",
+     "types": [
+      "K-031"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dek-sortieren-strichlisten-woche",
+   "slug": "sortieren-strichlisten-und-die-woche-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "math",
+   "title": "Sortieren, Strichlisten und die Woche",
+   "metaTitle": "Mathe Vorschule: Sortieren, Strichlisten und Wochentage",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder sortieren und zählen jede Sorte, machen und lesen Strichlisten, schätzen Mengen und ordnen die Wochentage.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:classify-count-kinds",
+     "types": [
+      "K-013",
+      "K-060"
+     ]
+    },
+    {
+     "point": "K:tally-marks",
+     "types": [
+      "K-014",
+      "K-015"
+     ]
+    },
+    {
+     "point": "K:estimate",
+     "types": [
+      "K-029"
+     ]
+    },
+    {
+     "point": "K:days-of-week",
+     "types": [
+      "K-321",
+      "K-337"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dek-genau-hinschauen",
+   "slug": "genau-hinschauen-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "thinking",
+   "title": "Genau hinschauen",
+   "metaTitle": "Logisches Denken Vorschule: Genau hinschauen",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder finden Paare, Unterschiede und was fehlt, ordnen Schatten zu, lösen Labyrinthe und zeichnen Gitterbilder ab.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "K:same-different-visual",
+     "types": [
+      "K-039",
+      "K-058"
+     ]
+    },
+    {
+     "point": "K:spot-the-difference",
+     "types": [
+      "K-397",
+      "K-399"
+     ]
+    },
+    {
+     "point": "K:shadow-closure",
+     "types": [
+      "K-057",
+      "K-069"
+     ]
+    },
+    {
+     "point": "K:mazes",
+     "types": [
+      "K-405",
+      "K-406"
+     ]
+    },
+    {
+     "point": "K:grid-copy",
+     "types": [
+      "K-286",
+      "K-298"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "de1-kleine-detektive",
+   "slug": "kleine-detektive-klasse-1",
+   "status": "pilot",
+   "grade": "1",
+   "subject": "thinking",
+   "title": "Kleine Detektive",
+   "metaTitle": "Logisches Denken Klasse 1: Kleine Detektive",
+   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder zählen Unterschiede, prüfen Spiegelbilder, finden Wege durch Labyrinthe und Schnüre und lösen Logicals mit Bildhinweisen.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "1:find-the-differences",
+     "types": [
+      "G1-413",
+      "G1-412"
+     ]
+    },
+    {
+     "point": "1:find-the-differences",
+     "id": "1:find-the-differences#spiegelbild",
+     "types": [
+      "G1-415"
+     ]
+    },
+    {
+     "point": "1:mazes",
+     "types": [
+      "G1-420",
+      "G1-421"
+     ]
+    },
+    {
+     "point": "1:mazes",
+     "id": "1:mazes#verflixte-schnuere",
+     "types": [
+      "G1-423",
+      "G1-425"
+     ]
+    },
+    {
+     "point": "1:logic-picture-clues",
+     "types": [
+      "G1-349"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "de2-knobeln-und-begruenden",
+   "slug": "knobeln-und-begruenden-klasse-2",
+   "status": "pilot",
+   "grade": "2",
+   "subject": "thinking",
+   "title": "Knobeln und Begründen",
+   "metaTitle": "Logisches Denken Klasse 2: Knobeln und Begründen",
+   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder finden und beschreiben Unterschiede, suchen den kürzesten Weg und lösen Logicals mit Bildhinweisen und mit drei Hinweisen.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "2:find-differences",
+     "types": [
+      "G2-388",
+      "G2-389"
+     ]
+    },
+    {
+     "point": "1:mazes",
+     "id": "1:mazes#kuerzester-weg",
+     "types": [
+      "G1-422"
+     ]
+    },
+    {
+     "point": "1:logic-picture-clues",
+     "id": "1:logic-picture-clues#jeder-hinweis-sagt-nein",
+     "types": [
+      "G1-349"
+     ]
+    },
+    {
+     "point": "2:logic-grid",
+     "types": [
+      "G2-319",
+      "G2-345"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "de3-logik-werkstatt",
+   "slug": "logik-werkstatt-klasse-3",
+   "status": "pilot",
+   "grade": "3",
+   "subject": "thinking",
+   "title": "Logik-Werkstatt",
+   "metaTitle": "Logisches Denken Klasse 3: Logik-Werkstatt",
+   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder sortieren mit zwei Kreisen und lösen Logicals mit Entweder-oder-Hinweisen, mit sechs Hinweisen und mit zwei Merkmalen.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "3:two-attribute-sort",
+     "types": [
+      "G3-353"
+     ]
+    },
+    {
+     "point": "2:logic-grid",
+     "id": "2:logic-grid#entweder-oder",
+     "types": [
+      "G2-344"
+     ]
+    },
+    {
+     "point": "3:logic-grids",
+     "types": [
+      "G3-378"
+     ]
+    },
+    {
+     "point": "3:logic-grids",
+     "id": "3:logic-grids#zwei-merkmale",
+     "types": [
+      "G3-379"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dek-ich-du-wir",
+   "slug": "ich-du-wir-ankommen-und-miteinander-sprechen-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Ich, du, wir: ankommen und miteinander sprechen",
+   "metaTitle": "Vorschule Deutsch: Ich, du, wir – ankommen | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder stellen sich vor, entdecken ihren Namen, begrüßen sich, halten Gesprächsregeln ein und zeigen ihre Sprachen.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:all-about-me-personal",
+     "id": "K:all-about-me-personal#das-bin-ich",
+     "types": [
+      "K-323",
+      "K-342"
+     ],
+     "noHard": [
+      "K-323"
+     ],
+     "titles": {
+      "K-342": "Meine Lieblingsdinge: Einkreisen"
+     }
+    },
+    {
+     "point": "K:write-my-name",
+     "types": [
+      "K-921"
+     ]
+    },
+    {
+     "point": "K:greet-ask-and-tell",
+     "types": [
+      "K-922"
+     ]
+    },
+    {
+     "point": "K:talk-rules",
+     "types": [
+      "K-923"
+     ]
+    },
+    {
+     "point": "K:whole-body-listening",
+     "types": [
+      "K-924"
+     ]
+    },
+    {
+     "point": "K:bilingual-cards",
+     "id": "K:bilingual-cards#meine-sprachen",
+     "types": [
+      "K-906"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dek-stift-und-schwung",
+   "slug": "stift-und-schwung-striche-zacken-und-wellen-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Stift und Schwung: Striche, Zacken und Wellen",
+   "metaTitle": "Vorschule Deutsch: Schwungübungen – Striche, Zacken, Wellen",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder setzen den Stift am Startpunkt an und spuren gerade Striche, Zacken, Wellen und Bögen nach.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#wo-fange-ich-an",
+     "types": [
+      "K-387",
+      "K-426"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#striche-runter-quer-schraeg",
+     "types": [
+      "K-385",
+      "K-422"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#zacken-und-zickzack",
+     "types": [
+      "K-244",
+      "K-423"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#wellen-und-boegen",
+     "types": [
+      "K-245",
+      "K-431"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dek-lauschen-und-reimen",
+   "slug": "lauschen-und-reimen-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Lauschen und Reimen",
+   "metaTitle": "Vorschule Deutsch: Lauschen und Reimen | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder erkennen Geräusche, hören Wörter genau, finden Reimpaare, spielen Reim-Memory und klatschen Kinderreime.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:listening-to-noises",
+     "types": [
+      "K-903"
+     ]
+    },
+    {
+     "point": "K:same-or-different-words",
+     "types": [
+      "K-914"
+     ]
+    },
+    {
+     "point": "K:rhyme",
+     "id": "K:rhyme#reimt-sich-das",
+     "types": [
+      "K-352"
+     ]
+    },
+    {
+     "point": "K:rhyme",
+     "id": "K:rhyme#reimpaare-finden",
+     "types": [
+      "K-232"
+     ]
+    },
+    {
+     "point": "K:rhyme",
+     "id": "K:rhyme#reim-memory",
+     "types": [
+      "K-537"
+     ]
+    },
+    {
+     "point": "K:rhyme-and-beat-in-poems",
+     "types": [
+      "K-910"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dek-woerter-sammeln-und-sortieren",
+   "slug": "woerter-sammeln-und-sortieren-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Wörter sammeln und sortieren",
+   "metaTitle": "Vorschule Deutsch: Wörter sammeln und sortieren | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder ordnen Bilder nach Oberbegriffen, finden, was nicht passt, nennen Gegensätze und nutzen ein Bildwörterbuch.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:category-sort",
+     "types": [
+      "K-042"
+     ]
+    },
+    {
+     "point": "K:category-sort",
+     "id": "K:category-sort#nach-oberbegriffen",
+     "types": [
+      "K-235"
+     ]
+    },
+    {
+     "point": "K:category-sort",
+     "id": "K:category-sort#ausschneiden-und-sortieren",
+     "types": [
+      "K-240",
+      "K-264"
+     ]
+    },
+    {
+     "point": "K:category-odd-one-out",
+     "types": [
+      "K-043"
+     ]
+    },
+    {
+     "point": "K:opposites",
+     "types": [
+      "K-351"
+     ],
+     "noHard": [
+      "K-351"
+     ]
+    },
+    {
+     "point": "K:two-meanings",
+     "id": "K:two-meanings#teekesselchen-vorschule",
+     "types": [
+      "K-909"
+     ]
+    },
+    {
+     "point": "K:picture-dictionary",
+     "types": [
+      "K-913"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dek-bilderbuch-und-geschichten",
+   "slug": "bilderbuecher-anschauen-und-geschichten-hoeren-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Bilderbücher anschauen und Geschichten hören",
+   "metaTitle": "Vorschule Deutsch: Bilderbuch und Geschichten | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder betrachten ein Buch, hören Geschichten, malen dazu, erleben Bilderbuchkino und ordnen Bildergeschichten.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "K:book-parts",
+     "types": [
+      "K-925"
+     ]
+    },
+    {
+     "point": "K:left-to-right",
+     "types": [
+      "K-917"
+     ]
+    },
+    {
+     "point": "K:story-questions",
+     "id": "K:story-questions#geschichte-hoeren-vorschule",
+     "types": [
+      "G1-687"
+     ]
+    },
+    {
+     "point": "K:story-who-where",
+     "id": "K:story-who-where#zur-geschichte-malen-vorschule",
+     "types": [
+      "G1-700"
+     ],
+     "noHard": [
+      "G1-700"
+     ]
+    },
+    {
+     "point": "K:pictures-and-words",
+     "id": "K:pictures-and-words#bilderbuchkino-vorschule",
+     "types": [
+      "G1-696"
+     ]
+    },
+    {
+     "point": "K:story-sequencing",
+     "id": "K:story-sequencing#bildergeschichte-ordnen",
+     "types": [
+      "K-379"
+     ]
+    },
+    {
+     "point": "K:story-sequencing",
+     "id": "K:story-sequencing#zuerst-dann-zum-schluss",
+     "types": [
+      "K-381"
+     ]
+    },
+    {
+     "point": "K:new-word-in-a-story",
+     "types": [
+      "K-926"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dek-kreise-schleifen-formen",
+   "slug": "kreise-schleifen-und-formen-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Kreise, Schleifen und Formen",
+   "metaTitle": "Vorschule Deutsch: Schwungübungen – Kreise und Schleifen",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder spuren Kreise, Kringel, Schleifen und Spiralen nach, zeichnen Formen und führen den Stift groß, mittel und klein.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#immer-rundherum",
+     "types": [
+      "K-421",
+      "K-424"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#schleifen-und-spiralen",
+     "types": [
+      "K-246",
+      "K-236"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#formen-nachspuren",
+     "types": [
+      "K-386",
+      "K-430"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#gross-mittel-klein",
+     "types": [
+      "K-432",
+      "K-429"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dek-saetze-woerter-silben",
+   "slug": "saetze-woerter-und-silben-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Sätze, Wörter und Silben",
+   "metaTitle": "Vorschule Deutsch: Sätze, Wörter und Silben | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder zählen Wörter im Satz, vergleichen lange und kurze Wörter, bilden neue Wörter und klatschen und sortieren Silben.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:how-many-words",
+     "types": [
+      "K-911"
+     ]
+    },
+    {
+     "point": "K:long-and-short-words",
+     "types": [
+      "K-904"
+     ]
+    },
+    {
+     "point": "K:two-words-make-one",
+     "types": [
+      "K-915"
+     ]
+    },
+    {
+     "point": "K:count-syllables",
+     "id": "K:count-syllables#silben-klatschen",
+     "types": [
+      "K-233"
+     ]
+    },
+    {
+     "point": "K:count-syllables",
+     "id": "K:count-syllables#nach-silben-sortieren",
+     "types": [
+      "K-234"
+     ]
+    },
+    {
+     "point": "K:syllable-blend-take-away-swap",
+     "types": [
+      "K-912"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dek-erzaehlen-und-zuhoeren",
+   "slug": "erzaehlen-fragen-und-zuhoeren-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Erzählen, fragen und zuhören",
+   "metaTitle": "Vorschule Deutsch: Erzählen, fragen und zuhören | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder erzählen mit der Erzählhand, zeigen und beschreiben, fragen nach, sagen, wie sie sich fühlen, und hören genau zu.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "K:tell-an-experience",
+     "types": [
+      "K-927"
+     ]
+    },
+    {
+     "point": "K:describe-and-say-more",
+     "types": [
+      "K-928"
+     ]
+    },
+    {
+     "point": "K:keep-a-conversation-going",
+     "types": [
+      "K-929"
+     ]
+    },
+    {
+     "point": "K:voice-that-fits",
+     "types": [
+      "K-930"
+     ]
+    },
+    {
+     "point": "K:speak-clearly",
+     "types": [
+      "K-931"
+     ]
+    },
+    {
+     "point": "K:ask-for-help",
+     "types": [
+      "K-932"
+     ]
+    },
+    {
+     "point": "K:listen-and-follow-directions",
+     "types": [
+      "K-933"
+     ]
+    },
+    {
+     "point": "K:follow-steps-in-order",
+     "types": [
+      "K-934"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dek-anlaute-und-laute",
+   "slug": "anlaute-und-laute-hoeren-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Anlaute und Laute hören",
+   "metaTitle": "Vorschule Deutsch: Anlaute und Laute hören | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder hören Anlaute, finden den Laut im Wort, verbinden Anlaut und Rest und zählen und legen die Laute eines Wortes.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#gleicher-anlaut",
+     "types": [
+      "K-535"
+     ]
+    },
+    {
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#m-oder-n",
+     "types": [
+      "K-328"
+     ]
+    },
+    {
+     "point": "K:sound-position",
+     "types": [
+      "K-326"
+     ],
+     "titles": {
+      "K-326": "Anlaut, Inlaut, Auslaut: Wo hörst du den Laut?"
+     }
+    },
+    {
+     "point": "K:sound-position",
+     "id": "K:sound-position#laut-im-wort",
+     "types": [
+      "K-325"
+     ],
+     "titles": {
+      "K-325": "Wörter mit dem Laut: Hörst du ihn im Wort?"
+     }
+    },
+    {
+     "point": "K:onset-rime-blend",
+     "types": [
+      "K-908"
+     ]
+    },
+    {
+     "point": "K:segment-phonemes",
+     "types": [
+      "K-329"
+     ]
+    },
+    {
+     "point": "K:push-the-sounds",
+     "types": [
+      "K-916"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dek-genau-gesagt",
+   "slug": "genau-gesagt-woerter-und-saetze-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Genau gesagt: Wörter und Sätze",
+   "metaTitle": "Vorschule Deutsch: Genau gesagt – Wörter und Sätze",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder sagen eins und viele, beschreiben mit auf, unter, neben und in, spielen Bewegungen vor und machen Sätze länger.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:singular-plural",
+     "types": [
+      "K-349",
+      "K-302"
+     ],
+     "noHard": [
+      "K-349"
+     ]
+    },
+    {
+     "point": "K:place-words",
+     "types": [
+      "K-548"
+     ]
+    },
+    {
+     "point": "K:act-out-verbs",
+     "types": [
+      "K-935"
+     ]
+    },
+    {
+     "point": "K:real-life-word-connections",
+     "types": [
+      "K-936"
+     ]
+    },
+    {
+     "point": "K:make-the-sentence-longer",
+     "types": [
+      "K-937"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dek-maerchen-und-puppenspiel",
+   "slug": "maerchen-reime-und-puppenspiel-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Märchen, Reime und Puppenspiel",
+   "metaTitle": "Vorschule Deutsch: Märchen und Puppenspiel | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder unterscheiden Bilderbuch, Gedicht und Märchen, erzählen nach, vergleichen Geschichten und spielen mit Puppen.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:types-of-texts",
+     "types": [
+      "K-938"
+     ]
+    },
+    {
+     "point": "K:fairy-tale-fable-rhyme",
+     "types": [
+      "K-939"
+     ]
+    },
+    {
+     "point": "K:predict-and-find-clues",
+     "types": [
+      "K-940"
+     ]
+    },
+    {
+     "point": "K:retell-beginning-middle-end",
+     "types": [
+      "K-941"
+     ]
+    },
+    {
+     "point": "K:problem-and-solution",
+     "types": [
+      "K-942"
+     ]
+    },
+    {
+     "point": "K:compare-two-stories",
+     "types": [
+      "K-943"
+     ]
+    },
+    {
+     "point": "K:characters-in-a-play",
+     "types": [
+      "K-944"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dek-vom-schwung-zum-buchstaben",
+   "slug": "vom-schwung-zum-buchstaben-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Vom Schwung zum Buchstaben",
+   "metaTitle": "Vorschule Deutsch: Vom Schwung zum Buchstaben | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder spuren Schwünge nach, entdecken Buchstaben, spuren Großbuchstaben und Wörter nach und finden Schrift im Alltag.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#bilder-nachspuren",
+     "types": [
+      "K-418",
+      "K-428"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#schwungprofis",
+     "types": [
+      "K-247",
+      "K-248"
+     ]
+    },
+    {
+     "point": "K:letter-identification",
+     "types": [
+      "K-229"
+     ]
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "K:letter-formation#grossbuchstaben-vorschule",
+     "types": [
+      "K-258",
+      "K-238"
+     ],
+     "noEasy": [
+      "K-258"
+     ]
+    },
+    {
+     "point": "K:word-sentence-tracing",
+     "types": [
+      "G1-430"
+     ]
+    },
+    {
+     "point": "K:spoken-written-words",
+     "id": "K:spoken-written-words#gesagt-und-geschrieben",
+     "types": [
+      "K-918"
+     ]
+    },
+    {
+     "point": "K:print-around-us",
+     "types": [
+      "K-905"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dek-sachbuch-und-medien",
+   "slug": "sachbilderbuecher-und-medien-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Sachbilderbücher und Medien",
+   "metaTitle": "Vorschule Deutsch: Sachbilderbücher und Medien | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder entdecken Sachbilderbücher und Bildanleitungen, vergleichen Buch, Bildschirm und Hörbuch und prüfen Plakate.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:fact-text-key-details",
+     "types": [
+      "K-945"
+     ]
+    },
+    {
+     "point": "K:pictures-and-text",
+     "types": [
+      "K-946"
+     ]
+    },
+    {
+     "point": "K:numbered-steps-how-to",
+     "types": [
+      "K-947"
+     ]
+    },
+    {
+     "point": "K:books-screens-sounds",
+     "types": [
+      "K-948"
+     ]
+    },
+    {
+     "point": "K:posters-persuade",
+     "types": [
+      "K-949"
+     ]
+    },
+    {
+     "point": "K:class-research-plan",
+     "types": [
+      "K-950"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dek-unser-buch",
+   "slug": "unser-buch-zum-abschied-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Unser Buch zum Abschied",
+   "metaTitle": "Vorschule Deutsch: Unser Buch zum Abschied | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder wählen ein Lieblingsbuch, sagen, warum es ihnen gefällt, malen ein Erlebnis und diktieren ein Abschiedsbuch.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:choose-a-book-and-read",
+     "types": [
+      "K-951"
+     ]
+    },
+    {
+     "point": "K:opinion-favorite-why",
+     "types": [
+      "K-919"
+     ]
+    },
+    {
+     "point": "K:small-moment-draw-write",
+     "types": [
+      "K-920"
+     ]
+    },
+    {
+     "point": "K:dictate-a-story",
+     "types": [
+      "K-907"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dek-ich-und-die-anderen",
+   "slug": "ich-und-die-anderen-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "title": "Ich und die anderen: Gefühle und Freundschaft",
+   "metaTitle": "Sachthemen Vorschule: Gefühle und Freundschaft | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Kinder benennen Gefühle, finden Wege zur Ruhe, sagen, was sie können, und üben freundliche Worte und neue Freundschaften.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:feelings",
+     "id": "K:feelings#wie-fuehle-ich-mich",
+     "types": [
+      "K-334",
+      "K-332"
+     ],
+     "cites": {
+      "nw": [
+       "BG.4.1.1"
+      ],
+      "sn": [
+       "SBP.2.2.3.1",
+       "SBP.A.4"
+      ]
+     }
+    },
+    {
+     "point": "K:calm-down",
+     "types": [
+      "K-708"
+     ],
+     "cites": {
+      "nw": [
+       "BG.6.5.1"
+      ],
+      "sn": [
+       "SBP.2.2.3.1"
+      ]
+     }
+    },
+    {
+     "point": "K:i-can",
+     "types": [
+      "K-705"
+     ],
+     "cites": {
+      "nw": [
+       "BG.4.1.1"
+      ]
+     }
+    },
+    {
+     "point": "K:kind-words",
+     "types": [
+      "K-709"
+     ],
+     "cites": {
+      "nw": [
+       "BG.1.6.4",
+       "BG.6.4.2"
+      ],
+      "sn": [
+       "SBP.2.2.3.1"
+      ]
+     }
+    },
+    {
+     "point": "K:everyone-learns-their-way",
+     "types": [
+      "K-852"
+     ],
+     "cites": {
+      "sn": [
+       "SBP.2.2.3.2"
+      ]
+     }
+    },
+    {
+     "point": "K:making-a-new-friend",
+     "types": [
+      "K-807"
+     ],
+     "cites": {
+      "nw": [
+       "BG.4.2.1"
+      ],
+      "sn": [
+       "SBP.2.2.3.1"
+      ]
+     }
+    },
+    {
+     "point": "K:me-and-a-friend",
+     "types": [
+      "K-887",
+      "K-750"
+     ],
+     "cites": {
+      "sn": [
+       "SBP.2.2.3.2"
+      ]
+     }
+    },
+    {
+     "point": "K:space-bubble",
+     "types": [
+      "K-710"
+     ],
+     "cites": {
+      "nw": [
+       "BG.3.7.1"
+      ],
+      "sn": [
+       "SBP.2.1.3.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "dek-unser-kindergarten",
+   "slug": "unser-kindergarten-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "title": "Unser Kindergarten: Regeln, Helfer und Räume",
+   "metaTitle": "Sachthemen Vorschule: Regeln, Helfer, Räume | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Kinder vereinbaren Gruppenregeln, teilen und wechseln sich ab, lernen die Helfer im Haus kennen und lesen einen Plan der Kita.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:kita-group-rules",
+     "types": [
+      "K-960"
+     ],
+     "cites": {
+      "nw": [
+       "BG.4.5.1",
+       "BG.6.4.3"
+      ],
+      "sn": [
+       "SBP.2.2.3.4"
+      ]
+     }
+    },
+    {
+     "point": "K:take-turns-share",
+     "types": [
+      "K-713"
+     ],
+     "cites": {
+      "nw": [
+       "BG.6.4.2"
+      ],
+      "sn": [
+       "SBP.2.2.3.1"
+      ]
+     }
+    },
+    {
+     "point": "K:school-helpers",
+     "types": [
+      "K-961"
+     ],
+     "cites": {
+      "sn": [
+       "SBP.2.2.3.1"
+      ]
+     }
+    },
+    {
+     "point": "K:helpers-who-keep-rules",
+     "types": [
+      "K-813"
+     ],
+     "cites": {
+      "sn": [
+       "SBP.2.2.3.4"
+      ]
+     }
+    },
+    {
+     "point": "K:birds-eye-view",
+     "id": "K:birds-eye-view#unser-gruppenraum-von-oben",
+     "types": [
+      "K-563"
+     ],
+     "cites": {
+      "nw": [
+       "BG.7.3.4"
+      ],
+      "sn": [
+       "SBP.2.6.3.3"
+      ]
+     }
+    },
+    {
+     "point": "K:places-on-the-school-map",
+     "types": [
+      "K-981"
+     ],
+     "cites": {
+      "nw": [
+       "BG.7.3.4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "dek-herbst",
+   "slug": "herbst-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "title": "Herbst: Blätter, Früchte und Tiere",
+   "metaTitle": "Sachthemen Vorschule: Herbst entdecken | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Kinder sammeln Herbstfunde, kennen die Jahreszeiten, beobachten einen Baum und erfahren, wie Tiere sich auf den Winter einstellen.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:autumn-finds-sort",
+     "types": [
+      "K-745"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.1.1"
+      ],
+      "sn": [
+       "SBP.2.5.3.1"
+      ]
+     }
+    },
+    {
+     "point": "K:seasons",
+     "id": "K:seasons#welche-jahreszeit-ist-es",
+     "types": [
+      "K-338",
+      "K-340",
+      "K-207"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.1.1"
+      ],
+      "sn": [
+       "SBP.2.5.3.1"
+      ]
+     }
+    },
+    {
+     "point": "K:our-tree-through-the-year",
+     "types": [
+      "K-962"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.1.3",
+       "BG.9.5.2",
+       "BG.8.1.5"
+      ]
+     }
+    },
+    {
+     "point": "K:animals-prepare-for-winter",
+     "types": [
+      "K-963"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.1.1"
+      ],
+      "sn": [
+       "SBP.2.5.3.2"
+      ]
+     }
+    },
+    {
+     "point": "K:harvest-festival",
+     "types": [
+      "K-964"
+     ],
+     "cites": {
+      "nw": [
+       "BG.6.3.3",
+       "BG.9.2.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "dek-meine-familie",
+   "slug": "meine-familie-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "title": "Meine Familie und unsere Feste",
+   "metaTitle": "Sachthemen Vorschule: Familie und Feste | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Kinder erzählen von ihrer Familie, sehen, dass Familien verschieden sind, vergleichen früher und heute und lernen Feste kennen.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:family",
+     "types": [
+      "K-370"
+     ],
+     "cites": {
+      "sn": [
+       "SBP.2.2.3.1"
+      ]
+     }
+    },
+    {
+     "point": "K:many-kinds-of-families",
+     "types": [
+      "K-714"
+     ],
+     "cites": {
+      "sn": [
+       "SBP.2.2.3.2"
+      ]
+     }
+    },
+    {
+     "point": "K:family-traditions",
+     "types": [
+      "K-978"
+     ],
+     "cites": {
+      "nw": [
+       "BG.6.2.3",
+       "BG.4.4.1"
+      ]
+     }
+    },
+    {
+     "point": "K:long-ago-today",
+     "types": [
+      "K-716"
+     ],
+     "cites": {
+      "sn": [
+       "SBP.A.1"
+      ]
+     }
+    },
+    {
+     "point": "K:festivals-of-the-world",
+     "types": [
+      "K-965"
+     ],
+     "cites": {
+      "nw": [
+       "BG.6.3.3",
+       "BG.4.4.1",
+       "BG.6.2.1"
+      ],
+      "sn": [
+       "SBP.2.2.3.3",
+       "SBP.A.2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "dek-fair-teilen-wuenschen",
+   "slug": "fair-teilen-und-mitbestimmen-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "title": "Fair teilen, wünschen und mitbestimmen",
+   "metaTitle": "Sachthemen Vorschule: fair teilen, mitbestimmen",
+   "metaDescription": "{L} Angebote in {W} Wochen: Kinder trennen Wünsche von Bedürfnissen, spielen Bäckerei, lösen Streit, stimmen in der Kinderkonferenz ab und kennen ihre Rechte.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:how-needs-and-wants-are-met",
+     "types": [
+      "K-814"
+     ],
+     "cites": {
+      "sn": [
+       "SBP.2.2.3.3"
+      ]
+     }
+    },
+    {
+     "point": "K:choosing-one-thing",
+     "types": [
+      "K-717"
+     ],
+     "cites": {
+      "sn": [
+       "SBP.2.2.3.3"
+      ]
+     }
+    },
+    {
+     "point": "K:goods-and-services",
+     "types": [
+      "K-979"
+     ],
+     "cites": {
+      "sn": [
+       "SBP.2.2.3.1"
+      ]
+     }
+    },
+    {
+     "point": "K:pretend-bakery",
+     "types": [
+      "K-888"
+     ],
+     "cites": {
+      "nw": [
+       "BG.7.2.6"
+      ]
+     }
+    },
+    {
+     "point": "K:fair-for-everyone",
+     "types": [
+      "K-721"
+     ],
+     "cites": {
+      "nw": [
+       "BG.6.4.2",
+       "BG.6.1.2"
+      ],
+      "sn": [
+       "SBP.2.2.3.3"
+      ]
+     }
+    },
+    {
+     "point": "K:solve-it-in-six-steps",
+     "types": [
+      "K-900"
+     ],
+     "cites": {
+      "nw": [
+       "BG.4.3.1",
+       "BG.6.4.3"
+      ],
+      "sn": [
+       "SBP.2.2.3.1"
+      ]
+     }
+    },
+    {
+     "point": "K:children-conference",
+     "types": [
+      "K-966"
+     ],
+     "cites": {
+      "nw": [
+       "BG.4.5.2",
+       "BG.4.6.1",
+       "BG.4.6.2"
+      ],
+      "sn": [
+       "SBP.2.2.3.4"
+      ]
+     }
+    },
+    {
+     "point": "K:rights-of-every-child",
+     "types": [
+      "K-751"
+     ],
+     "cites": {
+      "sn": [
+       "SBP.2.2.3.4"
+      ],
+      "nw": [
+       "BG.6.4.2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "dek-wetter-winter",
+   "slug": "wetter-winter-tag-und-nacht-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "title": "Wetter, Winter, Tag und Nacht",
+   "metaTitle": "Sachthemen Vorschule: Wetter, Tag und Nacht",
+   "metaDescription": "{L} Angebote in {W} Wochen: Kinder beobachten das Wetter, messen Regen, ziehen sich passend an, lassen Schnee schmelzen und erforschen Licht und Schatten.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:weather-temperature",
+     "id": "K:weather-temperature#wetterzeichen-kalt-warm-sonnig",
+     "types": [
+      "K-356",
+      "K-211"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.1.1"
+      ],
+      "sn": [
+       "SBP.2.5.3.1"
+      ]
+     },
+     "noHard": [
+      "K-356"
+     ]
+    },
+    {
+     "point": "K:rain-gauge",
+     "types": [
+      "K-689"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.3.5",
+       "BG.9.5.2"
+      ],
+      "sn": [
+       "SBP.2.6.3.2"
+      ]
+     }
+    },
+    {
+     "point": "K:weather-ready",
+     "id": "K:weather-ready#gut-angezogen-bei-jedem",
+     "types": [
+      "K-690"
+     ],
+     "cites": {
+      "sn": [
+       "SBP.2.1.3.3"
+      ]
+     }
+    },
+    {
+     "point": "K:snow-ice-melt",
+     "types": [
+      "K-747"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.1.2",
+       "BG.8.3.1",
+       "BG.8.2.2"
+      ]
+     }
+    },
+    {
+     "point": "K:day-night",
+     "types": [
+      "K-208"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.1.1"
+      ],
+      "sn": [
+       "SBP.2.5.3.1"
+      ]
+     }
+    },
+    {
+     "point": "K:light-helps-us-see",
+     "types": [
+      "K-898"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.3.3"
+      ],
+      "sn": [
+       "SBP.2.5.3.1"
+      ]
+     }
+    },
+    {
+     "point": "K:flashlight-shadows",
+     "types": [
+      "K-967"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.3.3",
+       "BG.10.1.3",
+       "BG.8.2.2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "dek-mein-koerper",
+   "slug": "mein-koerper-sinne-und-sauberkeit-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "title": "Mein Körper: Sinne und Sauberkeit",
+   "metaTitle": "Sachthemen Vorschule: Körper, Sinne, Hygiene | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Kinder benennen Körperteile und Sinne, erfahren, was der Körper braucht, waschen Hände, putzen Zähne und schützen sich vor Keimen.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:five-senses",
+     "types": [
+      "K-355"
+     ],
+     "cites": {
+      "nw": [
+       "BG.3.5.1"
+      ],
+      "sn": [
+       "SBP.2.1.3.1"
+      ]
+     }
+    },
+    {
+     "point": "K:human-body",
+     "id": "K:human-body#das-ist-mein-koerper",
+     "types": [
+      "K-363"
+     ],
+     "cites": {
+      "nw": [
+       "BG.3.5.1"
+      ],
+      "sn": [
+       "SBP.2.1.3.1"
+      ]
+     }
+    },
+    {
+     "point": "K:human-body",
+     "id": "K:human-body#was-fehlt-koerperteile-zaehlen",
+     "types": [
+      "K-362",
+      "K-360"
+     ],
+     "cites": {
+      "nw": [
+       "BG.3.5.1"
+      ],
+      "sn": [
+       "SBP.2.1.3.1"
+      ]
+     }
+    },
+    {
+     "point": "K:body-needs",
+     "types": [
+      "K-687"
+     ],
+     "cites": {
+      "nw": [
+       "BG.3.5.1"
+      ]
+     }
+    },
+    {
+     "point": "K:hygiene-habits",
+     "types": [
+      "K-380",
+      "K-382"
+     ],
+     "cites": {
+      "nw": [
+       "BG.3.5.4"
+      ],
+      "sn": [
+       "SBP.2.1.3.3"
+      ]
+     }
+    },
+    {
+     "point": "K:germ-busters",
+     "types": [
+      "K-711"
+     ],
+     "cites": {
+      "nw": [
+       "BG.3.5.5"
+      ],
+      "sn": [
+       "SBP.2.1.3.3"
+      ]
+     }
+    },
+    {
+     "point": "K:tooth-brushing",
+     "types": [
+      "K-968"
+     ],
+     "cites": {
+      "nw": [
+       "BG.3.5.4"
+      ],
+      "sn": [
+       "SBP.2.1.3.3"
+      ]
+     }
+    },
+    {
+     "point": "K:germs-spread-vaccines-help",
+     "types": [
+      "K-901"
+     ],
+     "cites": {
+      "nw": [
+       "BG.3.5.5"
+      ]
+     }
+    },
+    {
+     "point": "K:bug-bites-and-head-lice",
+     "types": [
+      "K-800"
+     ],
+     "cites": {
+      "nw": [
+       "BG.3.4.1"
+      ],
+      "sn": [
+       "SBP.2.1.3.3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "dek-essen-und-trinken",
+   "slug": "essen-und-trinken-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "title": "Essen und Trinken",
+   "metaTitle": "Sachthemen Vorschule: Essen und Trinken | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Kinder lernen, welches Essen beim Wachsen hilft, trinken Wasser, bereiten ein Frühstück zu und wählen eine gute Gewohnheit.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:foods-that-help-me-grow",
+     "types": [
+      "K-853"
+     ],
+     "cites": {
+      "sn": [
+       "SBP.2.1.3.3"
+      ]
+     }
+    },
+    {
+     "point": "K:water-and-just-right-portions",
+     "types": [
+      "K-801"
+     ],
+     "cites": {
+      "nw": [
+       "BG.3.6.4"
+      ]
+     }
+    },
+    {
+     "point": "K:shared-meal",
+     "types": [
+      "K-969"
+     ],
+     "cites": {
+      "nw": [
+       "BG.3.6.2"
+      ]
+     }
+    },
+    {
+     "point": "1:habit-to-grow",
+     "types": [
+      "G1-647"
+     ],
+     "cites": {
+      "sn": [
+       "SBP.2.1.3.3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "dek-sicher-und-stark",
+   "slug": "sicher-und-stark-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "title": "Sicher und stark",
+   "metaTitle": "Sachthemen Vorschule: sicher und stark | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Kinder kennen ihre Vertrauenspersonen, meiden Gefährliches, achten auf Allergien, sagen Stopp und holen Hilfe über den Notruf 112.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:trusted-adults",
+     "types": [
+      "K-707"
+     ],
+     "cites": {
+      "nw": [
+       "BG.3.4.1"
+      ],
+      "sn": [
+       "SBP.2.1.3.3"
+      ]
+     }
+    },
+    {
+     "point": "K:what-makes-a-grown-up-trusted",
+     "types": [
+      "K-773"
+     ],
+     "cites": {
+      "nw": [
+       "BG.3.4.1"
+      ]
+     }
+    },
+    {
+     "point": "K:sharp-and-dangerous-things",
+     "types": [
+      "K-902"
+     ],
+     "cites": {
+      "nw": [
+       "BG.3.4.1"
+      ],
+      "sn": [
+       "SBP.2.1.3.3"
+      ]
+     }
+    },
+    {
+     "point": "K:keep-away-from-harmful-things",
+     "types": [
+      "K-806"
+     ],
+     "cites": {
+      "nw": [
+       "BG.3.4.1"
+      ],
+      "sn": [
+       "SBP.2.1.3.3"
+      ]
+     }
+    },
+    {
+     "point": "K:food-allergies-keep-friends-safe",
+     "types": [
+      "K-802"
+     ],
+     "cites": {
+      "nw": [
+       "BG.3.4.1",
+       "BG.6.4.2"
+      ]
+     }
+    },
+    {
+     "point": "K:bullying-say-stop-help-tell",
+     "types": [
+      "K-808"
+     ],
+     "cites": {
+      "nw": [
+       "BG.4.3.1",
+       "BG.6.4.2"
+      ],
+      "sn": [
+       "SBP.2.2.3.1"
+      ]
+     }
+    },
+    {
+     "point": "K:emergency-112",
+     "types": [
+      "K-970"
+     ],
+     "cites": {
+      "nw": [
+       "BG.3.4.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "dek-tiere-und-ihr-zuhause",
+   "slug": "tiere-und-ihr-zuhause-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "title": "Tiere und ihr Zuhause",
+   "metaTitle": "Sachthemen Vorschule: Tiere und ihr Zuhause | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Kinder ordnen Haus-, Bauernhof- und Wildtiere, finden Tierwohnungen, erfahren, was Tiere fressen, und gehen achtsam mit Tieren um.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:animal-groups-homes",
+     "types": [
+      "K-204",
+      "K-209",
+      "K-383"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.1.1"
+      ],
+      "sn": [
+       "SBP.2.5.3.1",
+       "SBP.2.5.3.2"
+      ]
+     }
+    },
+    {
+     "point": "K:animal-food",
+     "types": [
+      "K-691"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.1.1"
+      ],
+      "sn": [
+       "SBP.2.5.3.2"
+      ]
+     }
+    },
+    {
+     "point": "K:animal-home",
+     "types": [
+      "K-692"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.4.2"
+      ],
+      "sn": [
+       "SBP.2.5.3.2"
+      ]
+     }
+    },
+    {
+     "point": "K:what-a-model-shows",
+     "types": [
+      "K-826"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.2.2",
+       "BG.7.3.4"
+      ]
+     }
+    },
+    {
+     "point": "K:animals-change-land",
+     "types": [
+      "K-693"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.1.2"
+      ],
+      "sn": [
+       "SBP.2.5.3.2"
+      ]
+     }
+    },
+    {
+     "point": "K:caring-for-animals",
+     "types": [
+      "K-971"
+     ],
+     "cites": {
+      "nw": [
+       "BG.9.3.3"
+      ],
+      "sn": [
+       "SBP.2.5.3.2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "dek-fruehling-im-garten",
+   "slug": "fruehling-im-garten-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "title": "Frühling im Garten",
+   "metaTitle": "Sachthemen Vorschule: Frühling im Garten | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Kinder säen im Kita-Beet, führen ein Bohnen-Tagebuch, entdecken kleine Tiere im Garten und trennen Lebendiges von Nicht-Lebendigem.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:kita-garden",
+     "types": [
+      "K-972"
+     ],
+     "cites": {
+      "nw": [
+       "BG.9.2.1",
+       "BG.9.1.1"
+      ]
+     }
+    },
+    {
+     "point": "K:predict-and-observe",
+     "types": [
+      "K-771"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.2.2",
+       "BG.9.5.2",
+       "BG.8.3.5"
+      ]
+     }
+    },
+    {
+     "point": "K:garden-minibeasts",
+     "types": [
+      "K-973"
+     ],
+     "cites": {
+      "nw": [
+       "BG.9.5.1",
+       "BG.8.1.1"
+      ],
+      "sn": [
+       "SBP.2.5.3.2"
+      ]
+     }
+    },
+    {
+     "point": "K:living-nonliving",
+     "types": [
+      "K-201"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.1.1"
+      ],
+      "sn": [
+       "SBP.2.5.3.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "dek-kleine-forscher",
+   "slug": "kleine-forscher-schieben-ziehen-rollen-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "title": "Kleine Forscher: schieben, ziehen, rollen",
+   "metaTitle": "Sachthemen Vorschule: schieben, ziehen, rollen | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Kinder forschen sicher mit Lupe und Waage, hören einander zu, schieben und ziehen, lassen Bälle über Rampen rollen, testen Magnete.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:safe-scientists",
+     "types": [
+      "K-825"
+     ],
+     "cites": {
+      "nw": [
+       "BG.3.4.1"
+      ]
+     }
+    },
+    {
+     "point": "K:scientist-tools",
+     "types": [
+      "K-896"
+     ],
+     "cites": {
+      "nw": [
+       "BG.9.5.1"
+      ],
+      "sn": [
+       "SBP.2.6.3.2"
+      ]
+     }
+    },
+    {
+     "point": "K:good-science-listeners",
+     "types": [
+      "K-827"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.2.3",
+       "BG.4.3.2"
+      ]
+     }
+    },
+    {
+     "point": "K:push-pull",
+     "types": [
+      "K-694"
+     ],
+     "cites": {
+      "sn": [
+       "SBP.2.5.3.3"
+      ]
+     }
+    },
+    {
+     "point": "K:push-strength",
+     "types": [
+      "K-695"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.2.2"
+      ],
+      "sn": [
+       "SBP.2.5.3.3"
+      ]
+     }
+    },
+    {
+     "point": "K:change-direction",
+     "types": [
+      "K-696"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.2.2"
+      ]
+     }
+    },
+    {
+     "point": "K:ramp-to-target",
+     "types": [
+      "K-697"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.4.1",
+       "BG.8.5.3"
+      ]
+     }
+    },
+    {
+     "point": "K:compare-ramps",
+     "types": [
+      "K-698"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.4.1",
+       "BG.8.3.5"
+      ]
+     }
+    },
+    {
+     "point": "K:magnets-push-and-pull",
+     "types": [
+      "K-897"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.3.3"
+      ],
+      "sn": [
+       "SBP.2.5.3.3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "dek-wasser-und-boote",
+   "slug": "schwimmen-sinken-boote-bauen-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "title": "Schwimmen, sinken, Boote bauen",
+   "metaTitle": "Sachthemen Vorschule: schwimmen, sinken, Boote | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Kinder testen, was schwimmt und was sinkt, überlegen, was ein Boot für den Teddy können muss, planen und bauen es und testen es.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:sink-float",
+     "types": [
+      "K-384"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.2.1",
+       "BG.8.3.1"
+      ],
+      "sn": [
+       "SBP.2.5.3.1"
+      ]
+     }
+    },
+    {
+     "point": "K:boat-problem",
+     "types": [
+      "K-752"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.4.2"
+      ]
+     }
+    },
+    {
+     "point": "K:boat-plan",
+     "types": [
+      "K-699"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.4.2",
+       "BG.8.5.1"
+      ]
+     }
+    },
+    {
+     "point": "K:boat-test",
+     "types": [
+      "K-700"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.3.5",
+       "BG.8.5.3"
+      ]
+     }
+    },
+    {
+     "point": "K:boat-compare",
+     "types": [
+      "K-974"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.3.5",
+       "BG.8.2.2",
+       "BG.7.2.6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "dek-sonne-steine-erde",
+   "slug": "sonne-steine-und-unsere-erde-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "title": "Sonne, Steine und unsere Erde",
+   "metaTitle": "Sachthemen Vorschule: Sonne, Steine, Erde | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Kinder spüren, wo die Sonne wärmt, bauen Schatten, untersuchen Steine, trennen Müll und unterscheiden Natur von Gemachtem.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:sun-warms",
+     "types": [
+      "K-703"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.3.1"
+      ],
+      "sn": [
+       "SBP.2.5.3.1"
+      ]
+     }
+    },
+    {
+     "point": "K:make-shade",
+     "types": [
+      "K-704"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.4.2",
+       "BG.8.2.2"
+      ]
+     }
+    },
+    {
+     "point": "K:observe-rocks",
+     "types": [
+      "K-829"
+     ],
+     "cites": {
+      "nw": [
+       "BG.9.5.1"
+      ],
+      "sn": [
+       "SBP.2.5.3.1"
+      ]
+     }
+    },
+    {
+     "point": "K:uses-of-rocks-soil-water",
+     "types": [
+      "K-850"
+     ],
+     "cites": {
+      "sn": [
+       "SBP.2.5.3.2"
+      ]
+     }
+    },
+    {
+     "point": "K:natural-made",
+     "types": [
+      "K-214"
+     ],
+     "cites": {
+      "sn": [
+       "SBP.2.5.3.3"
+      ]
+     }
+    },
+    {
+     "point": "K:recycling",
+     "id": "K:recycling#muelltrennung-welche-tonne",
+     "types": [
+      "K-367"
+     ],
+     "cites": {
+      "nw": [
+       "BG.9.3.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "dek-bauen-und-erfinden",
+   "slug": "bauen-und-erfinden-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "title": "Bauen, erfinden, reparieren",
+   "metaTitle": "Sachthemen Vorschule: bauen und erfinden | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Kinder bauen Türme und Brücken, finden heraus, wozu Alltagsdinge da sind, suchen Geräte mit Strom und reparieren statt wegzuwerfen.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:build-towers-bridges",
+     "types": [
+      "K-749"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.4.1",
+       "BG.7.3.4"
+      ],
+      "sn": [
+       "SBP.2.5.3.3"
+      ]
+     }
+    },
+    {
+     "point": "K:what-things-are-for",
+     "types": [
+      "K-748"
+     ],
+     "cites": {
+      "sn": [
+       "SBP.2.5.3.3"
+      ]
+     }
+    },
+    {
+     "point": "K:electricity-detectives",
+     "types": [
+      "K-975"
+     ],
+     "cites": {
+      "nw": [
+       "BG.9.2.4"
+      ]
+     }
+    },
+    {
+     "point": "K:repair-not-throw-away",
+     "types": [
+      "K-976"
+     ],
+     "cites": {
+      "nw": [
+       "BG.9.3.2"
+      ],
+      "sn": [
+       "SBP.A.3"
+      ]
+     }
+    },
+    {
+     "point": "K:digital-tools-safely",
+     "types": [
+      "K-889"
+     ],
+     "cites": {
+      "nw": [
+       "BG.10.2.4"
+      ]
+     }
+    },
+    {
+     "point": "K:screen-feels-bad-get-help",
+     "types": [
+      "K-854"
+     ],
+     "cites": {
+      "nw": [
+       "BG.10.2.1",
+       "BG.3.4.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "dek-unterwegs",
+   "slug": "unterwegs-in-unserem-ort-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "title": "Unterwegs in unserem Ort",
+   "metaTitle": "Sachthemen Vorschule: unterwegs im Ort | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Kinder lesen den Plan ihres Viertels, üben den Schulweg zu Fuß, kennen Gurt und Helm, ihre Adresse und Fahrzeuge aller Art.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:neighborhood-map",
+     "types": [
+      "K-723"
+     ],
+     "cites": {
+      "sn": [
+       "SBP.2.6.3.3"
+      ]
+     }
+    },
+    {
+     "point": "K:school-way-practice",
+     "types": [
+      "K-977"
+     ],
+     "cites": {
+      "sn": [
+       "SBP.2.1.3.3"
+      ]
+     }
+    },
+    {
+     "point": "K:safety-gear",
+     "types": [
+      "K-803"
+     ],
+     "cites": {
+      "sn": [
+       "SBP.2.1.3.3"
+      ]
+     }
+    },
+    {
+     "point": "K:safe-places-to-play",
+     "types": [
+      "K-804"
+     ],
+     "cites": {
+      "nw": [
+       "BG.3.4.1"
+      ]
+     }
+    },
+    {
+     "point": "K:my-home-address",
+     "types": [
+      "K-983"
+     ],
+     "cites": {
+      "sn": [
+       "SBP.2.1.3.3"
+      ]
+     }
+    },
+    {
+     "point": "K:transport-flying",
+     "types": [
+      "K-210",
+      "K-206"
+     ],
+     "cites": {
+      "sn": [
+       "SBP.2.5.3.3"
+      ]
+     }
+    },
+    {
+     "point": "K:what-is-this-place-like",
+     "types": [
+      "K-982"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.1.1"
+      ],
+      "sn": [
+       "SBP.2.5.3.1"
+      ]
+     }
+    },
+    {
+     "point": "K:land-and-water",
+     "types": [
+      "K-980"
+     ],
+     "cites": {
+      "sn": [
+       "SBP.2.5.3.1"
+      ]
+     }
+    },
+    {
+     "point": "K:hot-cold-places",
+     "types": [
+      "K-724"
+     ],
+     "cites": {
+      "nw": [
+       "BG.4.4.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de1-laute-reime-silben",
+   "slug": "genau-hinhoeren-laute-reime-und-silben-klasse-1",
+   "status": "pilot",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Genau hinhören: Laute, Reime und Silben",
+   "metaTitle": "Deutsch Klasse 1: Laute, Reime, Silben | Unterrichtseinheit",
+   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder schreiben An-, In- und Auslaute, ergänzen und erfinden Reime, ordnen Silben und lesen und schreiben Silbenwörter.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:sound-position",
+     "id": "K:sound-position#anlaut-inlaut-auslaut",
+     "types": [
+      "K-226",
+      "K-227"
+     ]
+    },
+    {
+     "point": "1:rhyming",
+     "id": "1:rhyming#reime-ergaenzen",
+     "types": [
+      "G1-344",
+      "G1-345"
+     ]
+    },
+    {
+     "point": "1:rhyming",
+     "id": "1:rhyming#eigene-reimwoerter",
+     "types": [
+      "G1-346"
+     ]
+    },
+    {
+     "point": "1:syllables-split",
+     "id": "1:syllables-split#silbensalat",
+     "types": [
+      "G1-326",
+      "G1-327"
+     ]
+    },
+    {
+     "point": "1:syllables-split",
+     "id": "1:syllables-split#zwei-oder-drei-silben",
+     "types": [
+      "G1-328",
+      "G1-313"
+     ]
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "1:word-families-syllable-reading#silbenwoerter-lesen",
+     "types": [
+      "G1-334",
+      "G1-331"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "de1-lesen-ueben",
+   "slug": "lesen-ueben-lesehefte-leseauftraege-und-saetze-klasse-1",
+   "status": "pilot",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Lesen üben: Lesehefte, Leseaufträge und Sätze",
+   "metaTitle": "Deutsch Klasse 1: Lesen üben | Unterrichtseinheit",
+   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder lesen kleine Lesehefte, prüfen Sätze auf richtig oder falsch, setzen Wörter und Fragewörter ein und ordnen Schüttelsätze.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:read-decodable-text",
+     "types": [
+      "K-628"
+     ],
+     "titles": {
+      "K-628": "Erstes Leseheft"
+     }
+    },
+    {
+     "point": "1:read-and-follow",
+     "id": "1:read-and-follow#lies-und-pruefe",
+     "types": [
+      "G1-341",
+      "G1-308"
+     ]
+    },
+    {
+     "point": "1:cloze",
+     "id": "1:cloze#das-richtige-wort",
+     "types": [
+      "G1-367",
+      "G1-366"
+     ]
+    },
+    {
+     "point": "1:unscramble-sentence",
+     "id": "1:unscramble-sentence#wo-beginnt-der-satz",
+     "types": [
+      "G1-302",
+      "G1-283"
+     ]
+    },
+    {
+     "point": "1:question-words",
+     "id": "1:question-words#fragewoerter-einsetzen",
+     "types": [
+      "G1-374",
+      "G1-375"
+     ]
+    },
+    {
+     "point": "1:story-sequencing",
+     "id": "1:story-sequencing#anfang-mitte-schluss",
+     "types": [
+      "G1-401"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "de2-wortarten-und-saetze",
+   "slug": "wortarten-und-saetze-untersuchen-klasse-2",
+   "status": "pilot",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Wortarten und Sätze untersuchen",
+   "metaTitle": "Deutsch Klasse 2: Wortarten und Sätze untersuchen",
+   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder sortieren Nomen, Verben und Adjektive, finden Verbformen und Grundform und machen Sätze mit der Erweiterungsprobe genauer.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "1:word-classes",
+     "id": "1:word-classes#adjektive-wie-ist-etwas",
+     "types": [
+      "G1-300"
+     ]
+    },
+    {
+     "point": "2:word-classes",
+     "id": "2:word-classes#wortarten-ohne-bilder",
+     "types": [
+      "G2-285",
+      "G2-287"
+     ]
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "2:verb-forms#verbformen-zuordnen",
+     "types": [
+      "G2-334",
+      "G2-335"
+     ]
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "2:verb-forms#grundform-finden",
+     "types": [
+      "G2-338",
+      "G2-337"
+     ]
+    },
+    {
+     "point": "2:expansion-test",
+     "types": [
+      "G2-892"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "de2-richtig-schreiben",
+   "slug": "richtig-schreiben-lang-oder-kurz-endungen-woerterbuch-klasse-2",
+   "status": "pilot",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Richtig schreiben: lang oder kurz, Endungen und Wörterbuch",
+   "metaTitle": "Deutsch Klasse 2: Richtig schreiben und nachschlagen",
+   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder hören lange und kurze Selbstlaute, schreiben -el, -er und -en, prüfen doppelte Mitlaute und schlagen im Wörterbuch nach.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "1:long-or-short-vowel",
+     "types": [
+      "G1-495"
+     ]
+    },
+    {
+     "point": "2:unstressed-endings",
+     "types": [
+      "G2-891"
+     ]
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "2:spelling-rules#welche-schreibweise-stimmt",
+     "types": [
+      "G2-324",
+      "G2-325"
+     ],
+     "titles": {
+      "G2-324": "Welche Schreibweise stimmt?"
+     }
+    },
+    {
+     "point": "2:check-spelling-in-a-dictionary",
+     "types": [
+      "G2-890"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "de3-maerchen-fabeln-sagen",
+   "slug": "maerchen-fabeln-und-sagen-klasse-3",
+   "status": "pilot",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Märchen, Fabeln und Sagen",
+   "metaTitle": "Deutsch Klasse 3: Märchen, Fabeln und Sagen",
+   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder finden die Lehre einer Fabel, unterscheiden Märchen, Fabel und Sage, untersuchen Orte und lesen eine Ganzschrift.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "3:central-message",
+     "types": [
+      "G3-978"
+     ]
+    },
+    {
+     "point": "3:kinds-of-traditional-tales",
+     "types": [
+      "G3-979"
+     ]
+    },
+    {
+     "point": "3:setting-shapes-plot",
+     "types": [
+      "G3-980"
+     ]
+    },
+    {
+     "point": "3:two-books-one-author",
+     "types": [
+      "G3-981"
+     ]
+    },
+    {
+     "point": "3:chapter-book-log",
+     "types": [
+      "G3-982"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-ankommen",
+   "slug": "ankommen-in-der-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "title": "Ankommen in der Kita: Unsere Gruppe",
+   "metaTitle": "Kita-Thema Ankommen in der Kita: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder lernen Gruppenraum und Regeln kennen, stimmen über ein Buch ab, räumen auf, planen das Freispiel und spuren Wege nach.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-ankommen",
+     "pages": [
+      "bildkarten-klassenzimmer-2-s-w-k324-130",
+      "bildkarten-spielzeug-sw-2-k347-6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-ankommen",
+     "pages": [
+      "lesehefte-k629-aufdemspielplatz",
+      "lesehefte-k631-aufdemspielplatz"
+     ],
+     "titles": {
+      "lesehefte-k629-aufdemspielplatz": "Bilderbuch: Auf dem Spielplatz",
+      "lesehefte-k631-aufdemspielplatz": "Auf dem Spielplatz: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:ordinal-position",
+     "id": "K:ordinal-position#kita-ankommen",
+     "pages": [
+      "ordnungszahlen-leicht-klassenzimmer-k320-16"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:class-rules",
+     "id": "K:class-rules#kita-ankommen",
+     "pages": [
+      "gefuehle-erkennen-leicht-k712-6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:class-vote",
+     "id": "K:class-vote#kita-ankommen",
+     "pages": [
+      "diagramme-leicht-k726-6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:put-materials-back",
+     "id": "K:put-materials-back#kita-ankommen",
+     "pages": [
+      "zuordnung-leicht-k871-2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:plan-do-review",
+     "id": "K:plan-do-review#kita-ankommen",
+     "pages": [
+      "gefuehle-erkennen-leicht-k769-2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-ankommen",
+     "pages": [
+      "bilder-nachspuren-k418",
+      "schwunguebungen-leicht-klassenzimmer-2-s-w-k236-32"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-ich-bin-ich",
+   "slug": "ich-bin-ich-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "title": "Ich bin ich",
+   "metaTitle": "Kita-Thema Ich bin ich: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder zeigen, was sie schon können, klatschen ihren Namen, entdecken Sinne und Körperteile und malen aus einer Form ein Bild.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:all-about-me-personal",
+     "id": "K:all-about-me-personal#kita-ich-bin-ich",
+     "pages": [
+      "das-bin-ich-k345"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:count-syllables",
+     "id": "K:count-syllables#kita-ich-bin-ich",
+     "pages": [
+      "laute-und-silben-k234"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-ich-bin-ich",
+     "pages": [
+      "lesehefte-k629-meinkoerper",
+      "lesehefte-k631-meinkoerper"
+     ],
+     "titles": {
+      "lesehefte-k629-meinkoerper": "Bilderbuch: Mein Körper",
+      "lesehefte-k631-meinkoerper": "Mein Körper: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:shadow-closure",
+     "id": "K:shadow-closure#kita-ich-bin-ich-koerper",
+     "pages": [
+      "bilder-zuordnen-leicht-korperteile-k057-4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:five-senses",
+     "id": "K:five-senses#kita-ich-bin-ich",
+     "pages": [
+      "die-fuenf-sinne-leicht-k355-7"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:human-body",
+     "id": "K:human-body#kita-ich-bin-ich",
+     "pages": [
+      "der-koerper-leicht-k354-7",
+      "der-koerper-k361"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:turn-a-shape-into-a-picture",
+     "id": "K:turn-a-shape-into-a-picture#kita-ich-bin-ich",
+     "pages": [
+      "das-bin-ich-leicht-k770-5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-ich-bin-ich",
+     "pages": [
+      "schwunguebungen-leicht-dinosaurier-k386-3",
+      "bilder-nachspuren-k421"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-gefuehle",
+   "slug": "gefuehle-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "title": "Gefühle",
+   "metaTitle": "Kita-Thema Gefühle: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Gefühle auf Bildkarten und Gesichtern, vergleichen Mengen, sehen, dass zwei Kinder dasselbe verschieden erleben.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-gefuehle",
+     "pages": [
+      "bildkarten-emotionen-k324-138"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:conservation",
+     "id": "K:conservation#kita-gefuehle",
+     "pages": [
+      "bilder-zaehlen-leicht-emotionen-k445"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:feelings",
+     "id": "K:feelings#kita-gefuehle",
+     "pages": [
+      "gefuehle-erkennen-leicht-k331-8",
+      "gefuehle-erkennen-k333"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:feelings-and-what-helps",
+     "id": "K:feelings-and-what-helps#kita-gefuehle",
+     "pages": [
+      "gefuehle-erkennen-leicht-k872-6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-gefuehle",
+     "pages": [
+      "schwunguebungen-leicht-blumen-k385",
+      "schwunguebungen-leicht-emotionen-k236-40"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-familie",
+   "slug": "familie-und-zuhause-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "title": "Meine Familie und mein Zuhause",
+   "metaTitle": "Kita-Thema Familie und Zuhause: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder malen und zählen ihre Familie, sehen, dass Familien verschieden sind, ordnen ihren Tag und hören ein Geburtstagsbuch.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-familie",
+     "pages": [
+      "bildkarten-mobel-sw-k324-151"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-familie",
+     "pages": [
+      "lesehefte-k629-meingeburtstag",
+      "lesehefte-k631-meingeburtstag"
+     ],
+     "titles": {
+      "lesehefte-k629-meingeburtstag": "Bilderbuch: Mein Geburtstag",
+      "lesehefte-k631-meingeburtstag": "Mein Geburtstag: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:count-how-many",
+     "id": "K:count-how-many#kita-familie",
+     "pages": [
+      "das-bin-ich-k343"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:many-kinds-of-families",
+     "id": "K:many-kinds-of-families#kita-familie",
+     "pages": [
+      "familie-und-verwandtschaft-leicht-k714-6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:my-day",
+     "id": "K:my-day#kita-familie",
+     "pages": [
+      "kalender-leicht-k886-2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-familie",
+     "pages": [
+      "bilder-nachspuren-k428",
+      "schwunguebungen-leicht-haus-und-natur-sw-k236-54"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-apfel",
+   "slug": "apfel-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "title": "Der Apfel",
+   "metaTitle": "Kita-Thema Der Apfel: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder ordnen eine Bildergeschichte, benennen Früchte, wiegen Obst, sortieren Obst und Gemüse und helfen dem Igel zum Apfelbaum.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:story-sequencing",
+     "id": "K:story-sequencing#kita-apfel",
+     "pages": [
+      "bildergeschichten-leicht-k381-7",
+      "bildergeschichten-leicht-k379-7"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-apfel",
+     "pages": [
+      "bildkarten-schwer-fruchte-k324-240"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-apfel",
+     "pages": [
+      "lesehefte-k629-ichesseobst",
+      "lesehefte-k631-ichesseobst"
+     ],
+     "titles": {
+      "lesehefte-k629-ichesseobst": "Bilderbuch: Ich esse Obst",
+      "lesehefte-k631-ichesseobst": "Ich esse Obst: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:heavy-light",
+     "id": "K:heavy-light#kita-apfel",
+     "pages": [
+      "messen-fruchte-k038"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:fruit-vegetable",
+     "id": "K:fruit-vegetable#kita-apfel",
+     "pages": [
+      "sachunterricht-sortieren-schwer-k202-7"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#kita-apfel",
+     "pages": [
+      "labyrinth-raetsel-k405"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-erntedank",
+   "slug": "erntedank-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "title": "Erntedank: Obst, Gemüse und Danke sagen",
+   "metaTitle": "Kita-Thema Erntedank: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Gemüse, schauen ein Bilderbuch an, zählen und spuren Zahlen, zählen den Erntekorb und sagen Danke.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-erntedank",
+     "pages": [
+      "bildkarten-leicht-gemuse-k324-89"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-erntedank",
+     "pages": [
+      "lesehefte-k629-gemuese",
+      "lesehefte-k631-gemuese"
+     ],
+     "titles": {
+      "lesehefte-k629-gemuese": "Bilderbuch: Gemüse",
+      "lesehefte-k631-gemuese": "Gemüse: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "literacy",
+     "point": "K:class-thank-you-note",
+     "id": "K:class-thank-you-note#kita-erntedank",
+     "pages": [
+      "schreiben-zum-bild-leicht-k880-2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:harvest-table-count",
+     "id": "P:harvest-table-count#kita-erntedank",
+     "pages": [
+      "bilder-zaehlen-leicht-k984-6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:harvest-festival",
+     "id": "K:harvest-festival#kita-erntedank-gewachsen",
+     "pages": [
+      "sachunterricht-sortieren-schwer-k964-7"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-erntedank-schwung",
+     "pages": [
+      "schwunguebungen-gemuse-k236-187",
+      "schwunguebungen-leicht-gemuse-k248-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-herbst",
+   "slug": "herbst-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "title": "Herbst: Blätter, Igel und Waldtiere",
+   "metaTitle": "Kita-Thema Herbst: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Waldtiere, schauen ein Herbstbuch an, vergleichen, was mehr wiegt, malen den Baum im Jahreslauf und spuren Zacken.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-herbst",
+     "pages": [
+      "bildkarten-verschiedenes-k324-160"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-herbst",
+     "pages": [
+      "lesehefte-k629-imherbst",
+      "lesehefte-k631-imherbst"
+     ],
+     "titles": {
+      "lesehefte-k629-imherbst": "Bilderbuch: Im Herbst",
+      "lesehefte-k631-imherbst": "Im Herbst: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:heavy-light",
+     "id": "K:heavy-light#kita-herbst",
+     "pages": [
+      "messen-leicht-waldtiere-k038"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:seasons",
+     "id": "K:seasons#kita-herbst",
+     "pages": [
+      "die-vier-jahreszeiten-k322-4",
+      "die-vier-jahreszeiten-k341"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-herbst",
+     "pages": [
+      "bilder-nachspuren-leicht-k423-2",
+      "schwunguebungen-leicht-emotionen-k245"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-bauernhof",
+   "slug": "bauernhof-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "title": "Auf dem Bauernhof",
+   "metaTitle": "Kita-Thema Bauernhof: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Hoftiere, verbinden Punkte bis 10, führen Tierkinder zur Mutter, trennen Hof- und Wildtiere und vergleichen Mengen.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-bauernhof",
+     "pages": [
+      "bildkarten-bauernhoftiere-k324-140"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-bauernhof",
+     "pages": [
+      "lesehefte-k629-aufdembauernhof",
+      "lesehefte-k631-aufdembauernhof"
+     ],
+     "titles": {
+      "lesehefte-k629-aufdembauernhof": "Bilderbuch: Auf dem Bauernhof",
+      "lesehefte-k631-aufdembauernhof": "Auf dem Bauernhof: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:dot-to-dot-sequence",
+     "id": "K:dot-to-dot-sequence#kita-bauernhof",
+     "pages": [
+      "punkt-zu-punkt-leicht-k294-6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-groups",
+     "id": "K:compare-groups#kita-bauernhof",
+     "pages": [
+      "mengen-vergleichen-tiere-k008"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-groups-homes",
+     "id": "K:animal-groups-homes#kita-bauernhof",
+     "pages": [
+      "sachunterricht-sortieren-k209-2",
+      "sachunterricht-sortieren-leicht-k204-2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#kita-bauernhof",
+     "pages": [
+      "labyrinth-raetsel-k408"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-sankt-martin",
+   "slug": "sankt-martin-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "title": "Sankt Martin und Laternen",
+   "metaTitle": "Kita-Thema Sankt Martin: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder hören von Sankt Martin, der den Mantel teilt, ordnen die Geschichte, malen Laternen-Muster und finden Reime im Laternenlied.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-sankt-martin",
+     "pages": [
+      "lesehefte-k631-meinelaterne"
+     ],
+     "titles": {
+      "lesehefte-k631-meinelaterne": "Meine Laterne: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "literacy",
+     "point": "P:saint-martin-story",
+     "id": "P:saint-martin-story#kita-sankt-martin",
+     "pages": [
+      "bildergeschichten-leicht-k985-2"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:rhyme",
+     "id": "K:rhyme#kita-sankt-martin",
+     "pages": [
+      "reimwoerter-k352"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:lantern-patterns",
+     "id": "P:lantern-patterns#kita-sankt-martin",
+     "pages": [
+      "muster-fortsetzen-leicht-k986-6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:light-helps-us-see",
+     "id": "K:light-helps-us-see#kita-sankt-martin-licht",
+     "pages": [
+      "die-fuenf-sinne-k898-2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-sankt-martin",
+     "pages": [
+      "schwunguebungen-leicht-fahrzeuge-sw-3-k245-2",
+      "schwunguebungen-leicht-weltraum-sw-k246-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-haustiere",
+   "slug": "haustiere-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "title": "Haustiere",
+   "metaTitle": "Kita-Thema Haustiere: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Haustiere, verbinden Punkte zum Kätzchen, trennen Haus- und Wildtiere, lösen ein Labyrinth und bilden die Mehrzahl.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-haustiere",
+     "pages": [
+      "bildkarten-haustiere-k324-166"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-haustiere",
+     "pages": [
+      "lesehefte-k629-haustiere",
+      "lesehefte-k631-haustiere"
+     ],
+     "titles": {
+      "lesehefte-k629-haustiere": "Bilderbuch: Haustiere",
+      "lesehefte-k631-haustiere": "Haustiere: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "literacy",
+     "point": "K:say-it-right",
+     "id": "K:say-it-right#kita-haustiere",
+     "pages": [
+      "einzahl-und-mehrzahl-leicht-k875-7"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:dot-to-dot-sequence",
+     "id": "K:dot-to-dot-sequence#kita-haustiere",
+     "pages": [
+      "punkt-zu-punkt-leicht-k294-10"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-groups-homes",
+     "id": "K:animal-groups-homes#kita-haustiere",
+     "pages": [
+      "sachunterricht-sortieren-schwer-k204-11",
+      "sachunterricht-sortieren-leicht-k209-2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#kita-haustiere",
+     "pages": [
+      "labyrinth-raetsel-leicht-k406-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-baustelle",
+   "slug": "baustelle-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "title": "Baustelle und Werkzeuge",
+   "metaTitle": "Kita-Thema Baustelle: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Werkzeuge, schauen ein Baustellenbuch an, erkennen und zeichnen Formen, geben nicht auf und spuren Formen nach.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-baustelle",
+     "pages": [
+      "bildkarten-werkzeuge-k324-178",
+      "bildkarten-leicht-werkzeuge-k347-3"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-baustelle",
+     "pages": [
+      "lesehefte-k629-aufderbaustelle",
+      "lesehefte-k631-aufderbaustelle"
+     ],
+     "titles": {
+      "lesehefte-k629-aufderbaustelle": "Bilderbuch: Auf der Baustelle",
+      "lesehefte-k631-aufderbaustelle": "Auf der Baustelle: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:shape-naming",
+     "id": "K:shape-naming#kita-baustelle",
+     "pages": [
+      "geometrische-formen-leicht-k368-7"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:draw-shapes",
+     "id": "K:draw-shapes#kita-baustelle",
+     "pages": [
+      "geometrische-formen-leicht-k372-7"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:keep-trying",
+     "id": "K:keep-trying#kita-baustelle",
+     "pages": [
+      "gefuehle-erkennen-leicht-k870-4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-baustelle",
+     "pages": [
+      "schwunguebungen-leicht-camping-k386",
+      "bilder-nachspuren-k422"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-baecker",
+   "slug": "baecker-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "title": "Beim Bäcker: Brot, Brezeln und Plätzchen",
+   "metaTitle": "Kita-Thema Beim Bäcker: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Backwaren, finden den Platz in der Reihe, sortieren heiß und kalt, spielen Was fehlt? und ordnen die Backschritte.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-baecker",
+     "pages": [
+      "bildkarten-backerei-k324-116",
+      "bildkarten-backerei-k347-3"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-baecker",
+     "pages": [
+      "lesehefte-k629-beimbaecker",
+      "lesehefte-k631-beimbaecker"
+     ],
+     "titles": {
+      "lesehefte-k629-beimbaecker": "Bilderbuch: Beim Bäcker",
+      "lesehefte-k631-beimbaecker": "Beim Bäcker: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "literacy",
+     "point": "K:what-is-missing",
+     "id": "K:what-is-missing#kita-baecker",
+     "pages": [
+      "visuelle-wahrnehmung-k768"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:ordinal-position",
+     "id": "K:ordinal-position#kita-baecker",
+     "pages": [
+      "ordnungszahlen-leicht-kuchenwerkzeuge-k336-4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:weather-temperature",
+     "id": "K:weather-temperature#kita-baecker",
+     "pages": [
+      "sachunterricht-sortieren-leicht-k211-2",
+      "wettersymbole-k365"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:baking-steps",
+     "id": "P:baking-steps#kita-baecker",
+     "pages": [
+      "reihenfolge-und-lebenszyklen-leicht-k987-2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-baecker",
+     "pages": [
+      "bilder-nachspuren-leicht-k424-2",
+      "schwunguebungen-leicht-desserts-und-sussigkeiten-k246-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-advent",
+   "slug": "advent-und-weihnachten-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "title": "Advent und Weihnachten",
+   "metaTitle": "Kita-Thema Advent und Weihnachten: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Weihnachtsbilder, hören ein Adventsbuch, spuren Kugeln nach, zählen Kerzen am Adventskranz und finden Stiefelpaare.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-advent",
+     "pages": [
+      "bildkarten-leicht-weihnachten-s-w-k324-3"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-advent",
+     "pages": [
+      "lesehefte-k629-imadvent",
+      "lesehefte-k631-imadvent"
+     ],
+     "titles": {
+      "lesehefte-k629-imadvent": "Bilderbuch: Im Advent",
+      "lesehefte-k631-imadvent": "Im Advent: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:same-different-visual",
+     "id": "K:same-different-visual#kita-advent",
+     "pages": [
+      "visuelle-wahrnehmung-leicht-weihnachten-k039-5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:advent-wreath-count",
+     "id": "P:advent-wreath-count#kita-advent",
+     "pages": [
+      "bilder-zaehlen-leicht-k988-6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:boot-pairs",
+     "id": "P:boot-pairs#kita-advent",
+     "pages": [
+      "bilder-zuordnen-leicht-k989-6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:five-senses",
+     "id": "K:five-senses#kita-advent-sinne",
+     "pages": [
+      "die-fuenf-sinne-leicht-k355-11"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-advent",
+     "pages": [
+      "bilder-nachspuren-k429"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-winter",
+   "slug": "winter-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "title": "Winter",
+   "metaTitle": "Kita-Thema Winter: Angebote für zwei Wochen",
+   "metaDescription": "{L} Angebote für zwei Wochen: Kinder benennen Winterbilder, hören ein Winterbuch, vergleichen Mengen, erkennen Umrisse, spuren Formen nach und lesen Spuren.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-winter",
+     "pages": [
+      "bildkarten-winter-k324-194"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-winter",
+     "pages": [
+      "lesehefte-k629-imwinter",
+      "lesehefte-k631-imwinter"
+     ],
+     "titles": {
+      "lesehefte-k629-imwinter": "Bilderbuch: Im Winter",
+      "lesehefte-k631-imwinter": "Im Winter: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:conservation",
+     "id": "K:conservation#kita-winter",
+     "pages": [
+      "bilder-zaehlen-leicht-winter-k445-5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:shadow-closure",
+     "id": "K:shadow-closure#kita-winter",
+     "pages": [
+      "visuelle-wahrnehmung-leicht-winter-k069-4",
+      "bilder-zuordnen-schwer-winter-k057"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:snow-tracks",
+     "id": "P:snow-tracks#kita-winter",
+     "pages": [
+      "sachunterricht-zuordnen-leicht-k990-2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-winter",
+     "pages": [
+      "bilder-nachspuren-leicht-k430-6",
+      "bilder-nachspuren-k421-11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-spielzeug",
+   "slug": "spielzeug-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "title": "Spielzeug",
+   "metaTitle": "Kita-Thema Spielzeug: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Spielzeug, finden Schatten, sagen, wo der Teddy sitzt, zählen Spielsachen und führen ein Boot durchs Labyrinth.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-spielzeug",
+     "pages": [
+      "bildkarten-spielzeug-k324-180"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-spielzeug",
+     "pages": [
+      "lesehefte-k629-meinspielzeug",
+      "lesehefte-k631-meinspielzeug"
+     ],
+     "titles": {
+      "lesehefte-k629-meinspielzeug": "Bilderbuch: Mein Spielzeug",
+      "lesehefte-k631-meinspielzeug": "Mein Spielzeug: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:shadow-closure",
+     "id": "K:shadow-closure#kita-spielzeug",
+     "pages": [
+      "bilder-zuordnen-spielzeug-k057"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:position-words",
+     "id": "K:position-words#kita-spielzeug",
+     "pages": [
+      "lagebeziehungen-tiere-k064"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:count-how-many",
+     "id": "K:count-how-many#kita-spielzeug",
+     "pages": [
+      "bilder-zaehlen-spielzeug-k006"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:push-pull",
+     "id": "K:push-pull#kita-spielzeug-schieben",
+     "pages": [
+      "sachunterricht-sortieren-leicht-k694-6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#kita-spielzeug",
+     "pages": [
+      "labyrinth-raetsel-k407"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-spielzeug",
+     "pages": [
+      "schwunguebungen-leicht-spielzeug-k236-83",
+      "bilder-nachspuren-leicht-k422-5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-kleidung",
+   "slug": "kleidung-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "title": "Kleidung: Was ziehe ich an?",
+   "metaTitle": "Kita-Thema Kleidung: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Kleidung, bilden Paare, sortieren Sommer- und Winterkleidung, spuren Zacken und ziehen sich der Reihe nach an.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-kleidung",
+     "pages": [
+      "bildkarten-kleidung-k324-131"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-groups",
+     "id": "K:compare-groups#kita-kleidung",
+     "pages": [
+      "mengen-vergleichen-leicht-kleidung-k641-5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:seasons",
+     "id": "K:seasons#kita-kleidung",
+     "pages": [
+      "sachunterricht-sortieren-leicht-k207-5",
+      "die-vier-jahreszeiten-leicht-k322-7"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:dressing-order",
+     "id": "P:dressing-order#kita-kleidung",
+     "pages": [
+      "reihenfolge-und-lebenszyklen-leicht-k991-3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-kleidung",
+     "pages": [
+      "schwunguebungen-leicht-dinge-die-fliegen-k244-5",
+      "schwunguebungen-kleidung-k236-131"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-weltall",
+   "slug": "weltall-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "title": "Im Weltall: Sonne, Mond und Sterne",
+   "metaTitle": "Kita-Thema Weltall: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Bilder aus dem Weltall, zählen zum Start rückwärts, sortieren Tag und Nacht und spuren eine Rakete aus Formen.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-weltall",
+     "pages": [
+      "bildkarten-leicht-weltraum-sw-k324-75"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-weltall",
+     "pages": [
+      "lesehefte-k629-imweltall",
+      "lesehefte-k631-imweltall"
+     ],
+     "titles": {
+      "lesehefte-k629-imweltall": "Bilderbuch: Im Weltall",
+      "lesehefte-k631-imweltall": "Im Weltall: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:before-after-back",
+     "id": "K:before-after-back#kita-weltall",
+     "pages": [
+      "punkt-zu-punkt-leicht-k308-6",
+      "hundertertafel-leicht-emotionen-k023"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:day-night",
+     "id": "K:day-night#kita-weltall",
+     "pages": [
+      "sachunterricht-sortieren-leicht-k208-3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-weltall",
+     "pages": [
+      "bilder-nachspuren-k430",
+      "bilder-nachspuren-leicht-k424-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-fasching",
+   "slug": "fasching-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "title": "Fasching",
+   "metaTitle": "Kita-Thema Fasching: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder schauen ein Faschingsbuch an, benennen Kostüme, spiegeln eine Maske, malen Luftschlangen und erkennen Instrumente.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-fasching",
+     "pages": [
+      "lesehefte-k629-fasching",
+      "lesehefte-k631-fasching"
+     ],
+     "titles": {
+      "lesehefte-k629-fasching": "Bilderbuch: Fasching",
+      "lesehefte-k631-fasching": "Fasching: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "literacy",
+     "point": "P:carnival-word-cards",
+     "id": "P:carnival-word-cards#kita-fasching",
+     "pages": [
+      "bildkarten-leicht-k993-6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:carnival-mask-mirror",
+     "id": "P:carnival-mask-mirror#kita-fasching",
+     "pages": [
+      "symmetrie-leicht-k992-6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:shadow-closure",
+     "id": "K:shadow-closure#kita-fasching",
+     "pages": [
+      "visuelle-wahrnehmung-musik-k069-3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:flashlight-shadows",
+     "id": "K:flashlight-shadows#kita-fasching-schatten",
+     "pages": [
+      "sachunterricht-zuordnen-leicht-k967-3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-fasching",
+     "pages": [
+      "schwunguebungen-leicht-verschiedenes-k245-3",
+      "bilder-nachspuren-leicht-k424-4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-freundschaft",
+   "slug": "freundschaft-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "title": "Freundschaft",
+   "metaTitle": "Kita-Thema Freundschaft: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen gemeinsame Spiele, wechseln sich ab und teilen, lösen einen Streit um ein Spielzeug und spuren Wege nach.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-freundschaft",
+     "pages": [
+      "bildkarten-leicht-aktivitaten-k324-9"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-groups",
+     "id": "K:compare-groups#kita-freundschaft-paare",
+     "pages": [
+      "mengen-vergleichen-leicht-fruhling-k641"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:take-turns-share",
+     "id": "K:take-turns-share#kita-freundschaft",
+     "pages": [
+      "gefuehle-erkennen-leicht-k713-6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:solve-a-toy-problem",
+     "id": "K:solve-a-toy-problem#kita-freundschaft",
+     "pages": [
+      "gefuehle-erkennen-leicht-k873-2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-freundschaft",
+     "pages": [
+      "schwunguebungen-gesichter-sw-k387",
+      "bilder-nachspuren-leicht-k422-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-gesund-essen",
+   "slug": "gesunde-ernaehrung-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "title": "Gesund essen: Frühstück, Obst und Gemüse",
+   "metaTitle": "Kita-Thema Gesund essen: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Frühstücksbilder, schauen ein Buch an, zählen und spuren Zahlen, sortieren Lebensmittel und legen ein Obstdiagramm.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-gesund-essen",
+     "pages": [
+      "bildkarten-fruhstuck-k324-125"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-gesund-essen",
+     "pages": [
+      "lesehefte-k629-wasistgesund",
+      "lesehefte-k631-wasistgesund"
+     ],
+     "titles": {
+      "lesehefte-k629-wasistgesund": "Bilderbuch: Was ist gesund?",
+      "lesehefte-k631-wasistgesund": "Was ist gesund? Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:numeral-formation",
+     "id": "K:numeral-formation#kita-gesund-essen",
+     "pages": [
+      "zahlen-schreiben-lernen-leicht-gemuse-k467-4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:make-a-picture-graph",
+     "id": "K:make-a-picture-graph#kita-gesund-essen",
+     "pages": [
+      "diagramme-leicht-k823-6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:healthy-food",
+     "id": "K:healthy-food#kita-gesund-essen",
+     "pages": [
+      "sachunterricht-sortieren-k203-4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-gesund-essen",
+     "pages": [
+      "schwunguebungen-leicht-gemuse-sw-k236-90",
+      "bilder-nachspuren-k426"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-gesund-bleiben",
+   "slug": "gesund-bleiben-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "title": "Gesund bleiben: Hände waschen, Zähne putzen",
+   "metaTitle": "Kita-Thema Gesund bleiben: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Dinge von Arzt und Krankenhaus, hören ein Zahnputzbuch, ordnen Pflegesachen zu und sprechen über Schlaf und Spiel.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-gesund-bleiben",
+     "pages": [
+      "bildkarten-leicht-krankenhaus-k324-57"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-gesund-bleiben",
+     "pages": [
+      "lesehefte-k629-zaehneputzen",
+      "lesehefte-k631-zaehneputzen"
+     ],
+     "titles": {
+      "lesehefte-k629-zaehneputzen": "Bilderbuch: Zähne putzen",
+      "lesehefte-k631-zaehneputzen": "Zähne putzen: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:shadow-closure",
+     "id": "K:shadow-closure#kita-gesund-bleiben",
+     "pages": [
+      "visuelle-wahrnehmung-leicht-krankenhaus-k069-5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:hygiene-habits",
+     "id": "K:hygiene-habits#kita-gesund-bleiben",
+     "pages": [
+      "hygiene-und-koerperpflege-leicht-k380-5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:sleep-play",
+     "id": "K:sleep-play#kita-gesund-bleiben",
+     "pages": [
+      "hygiene-und-koerperpflege-leicht-k706-6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-gesund-bleiben",
+     "pages": [
+      "schwunguebungen-leicht-tiere-sw-3-k245-4",
+      "bilder-nachspuren-k425"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-wetter",
+   "slug": "wetter-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "title": "Das Wetter",
+   "metaTitle": "Kita-Thema Wetter: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Wetterbilder, hören ein Wetterbuch, führen einen Wetterkalender, beobachten den Wind und spuren Regenbilder nach.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-wetter",
+     "pages": [
+      "bildkarten-wetter-k324-193"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-wetter",
+     "pages": [
+      "lesehefte-k629-daswetter",
+      "lesehefte-k631-daswetter"
+     ],
+     "titles": {
+      "lesehefte-k629-daswetter": "Bilderbuch: Das Wetter",
+      "lesehefte-k631-daswetter": "Das Wetter: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:numeral-formation",
+     "id": "K:numeral-formation#kita-wetter-zaehlen",
+     "pages": [
+      "zahlen-schreiben-lernen-wetter-k467-2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:weather-temperature",
+     "id": "K:weather-temperature#kita-wetter",
+     "pages": [
+      "wettersymbole-k364",
+      "wettersymbole-leicht-k356-2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:wind-watch",
+     "id": "K:wind-watch#kita-wetter",
+     "pages": [
+      "wettersymbole-leicht-k688-6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-wetter",
+     "pages": [
+      "bilder-nachspuren-leicht-k424-6",
+      "bilder-nachspuren-leicht-k418-5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-post",
+   "slug": "post-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "title": "Briefe und Post",
+   "metaTitle": "Kita-Thema Post: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Dinge der Post, malen und kritzeln einen eigenen Brief, finden den Platz in der Reihe und helfen dem Briefträger.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-post",
+     "pages": [
+      "bildkarten-postamt-k324-167"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:write-for-a-reason",
+     "id": "K:write-for-a-reason#kita-post",
+     "pages": [
+      "schwunguebungen-leicht-k879-2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:ordinal-position",
+     "id": "K:ordinal-position#kita-post",
+     "pages": [
+      "ordnungszahlen-leicht-postamt-k320-36"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:natural-made",
+     "id": "K:natural-made#kita-post-papier",
+     "pages": [
+      "sachunterricht-sortieren-leicht-k214-2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#kita-post",
+     "pages": [
+      "labyrinth-raetsel-k405-18"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-berufe",
+   "slug": "berufe-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "title": "Berufe: Menschen, die uns helfen",
+   "metaTitle": "Kita-Thema Berufe: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Berufe, schauen ein Buch an, ordnen jedem Beruf sein Werkzeug zu, verbinden Punkte bis 10 und finden Schatten.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-berufe",
+     "pages": [
+      "bildkarten-berufe-k324-164"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-berufe",
+     "pages": [
+      "lesehefte-k629-berufe",
+      "lesehefte-k631-berufe"
+     ],
+     "titles": {
+      "lesehefte-k629-berufe": "Bilderbuch: Berufe",
+      "lesehefte-k631-berufe": "Berufe: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:dot-to-dot-sequence",
+     "id": "K:dot-to-dot-sequence#kita-berufe",
+     "pages": [
+      "punkt-zu-punkt-k294-4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:shadow-closure",
+     "id": "K:shadow-closure#kita-berufe",
+     "pages": [
+      "bilder-zuordnen-berufe-k057-6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:community-helpers",
+     "id": "K:community-helpers#kita-berufe",
+     "pages": [
+      "sachunterricht-zuordnen-leicht-k213-6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-berufe-schwung",
+     "pages": [
+      "schwunguebungen-berufe-k236-164",
+      "schwunguebungen-leicht-berufe-k386-5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-feuerwehr",
+   "slug": "feuerwehr-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "title": "Die Feuerwehr",
+   "metaTitle": "Kita-Thema Feuerwehr: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder schauen ein Feuerwehrbuch an, ordnen Schlauch, Leiter und Helm zu, lösen ein Labyrinth und spuren Fahrzeuge nach.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-feuerwehr",
+     "pages": [
+      "lesehefte-k629-diefeuerwehr",
+      "lesehefte-k631-diefeuerwehr"
+     ],
+     "titles": {
+      "lesehefte-k629-diefeuerwehr": "Bilderbuch: Die Feuerwehr",
+      "lesehefte-k631-diefeuerwehr": "Die Feuerwehr: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:heavy-light",
+     "id": "K:heavy-light#kita-feuerwehr-schwer",
+     "pages": [
+      "messen-leicht-fahrzeuge-k038-2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:fire-brigade-kit",
+     "id": "P:fire-brigade-kit#kita-feuerwehr",
+     "pages": [
+      "sachunterricht-sortieren-leicht-k994-2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#kita-feuerwehr",
+     "pages": [
+      "labyrinth-raetsel-leicht-k405-8"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-feuerwehr",
+     "pages": [
+      "bilder-nachspuren-k422-11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-ostern",
+   "slug": "ostern-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "title": "Ostern im Frühling",
+   "metaTitle": "Kita-Thema Ostern: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Osterbilder, schauen ein Osterbuch an, finden Gleiches und Anderes, malen Muster auf Ostereier und spuren Bögen.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-ostern",
+     "pages": [
+      "bildkarten-ostern-k324-136"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-ostern",
+     "pages": [
+      "lesehefte-k629-esistostern",
+      "lesehefte-k631-esistostern"
+     ],
+     "titles": {
+      "lesehefte-k629-esistostern": "Bilderbuch: Es ist Ostern",
+      "lesehefte-k631-esistostern": "Es ist Ostern: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:same-different-visual",
+     "id": "K:same-different-visual#kita-ostern",
+     "pages": [
+      "visuelle-wahrnehmung-ostern-sw-2-k039-6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:easter-egg-patterns",
+     "id": "P:easter-egg-patterns#kita-ostern",
+     "pages": [
+      "muster-fortsetzen-leicht-k995-6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:living-nonliving",
+     "id": "K:living-nonliving#kita-ostern-lebendig",
+     "pages": [
+      "sachunterricht-sortieren-k201-2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-ostern",
+     "pages": [
+      "schwunguebungen-ostern-sw-2-k236-105",
+      "schwunguebungen-leicht-fruhling-k245-5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-fruehling",
+   "slug": "fruehling-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "title": "Frühling: Tierkinder und Vögel",
+   "metaTitle": "Kita-Thema Frühling: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Frühlingsbilder, hören ein Frühlingsbuch, verbinden Punkte zum Küken, finden Tierkinder und lösen ein Labyrinth.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-fruehling",
+     "pages": [
+      "bildkarten-fruhling-k324-175"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-fruehling",
+     "pages": [
+      "lesehefte-k629-derfruehlingkommt",
+      "lesehefte-k631-derfruehlingkommt"
+     ],
+     "titles": {
+      "lesehefte-k629-derfruehlingkommt": "Bilderbuch: Der Frühling kommt",
+      "lesehefte-k631-derfruehlingkommt": "Der Frühling kommt: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:dot-to-dot-sequence",
+     "id": "K:dot-to-dot-sequence#kita-fruehling",
+     "pages": [
+      "punkt-zu-punkt-k294-5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-babies",
+     "id": "K:animal-babies#kita-fruehling",
+     "pages": [
+      "sachunterricht-zuordnen-leicht-k205-2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#kita-fruehling",
+     "pages": [
+      "labyrinth-raetsel-leicht-k406-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-garten",
+   "slug": "garten-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "title": "Pflanzen und Garten",
+   "metaTitle": "Kita-Thema Pflanzen und Garten: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Blumen, finden Plätze in der Reihe, säen Kresse, trennen Müll, spuren Linien nach und hören ein Wiesenbuch.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-garten",
+     "pages": [
+      "bildkarten-leicht-blumen-k324-45"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-garten",
+     "pages": [
+      "lesehefte-k629-aufderwiese",
+      "lesehefte-k631-aufderwiese"
+     ],
+     "titles": {
+      "lesehefte-k629-aufderwiese": "Bilderbuch: Auf der Wiese",
+      "lesehefte-k631-aufderwiese": "Auf der Wiese: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:ordinal-position",
+     "id": "K:ordinal-position#kita-garten",
+     "pages": [
+      "ordnungszahlen-leicht-blumen-k320-23"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:plant-needs",
+     "id": "K:plant-needs#kita-garten",
+     "pages": [
+      "teile-der-pflanze-k376",
+      "teile-der-pflanze-leicht-g1760-6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:recycling",
+     "id": "K:recycling#kita-garten",
+     "pages": [
+      "muelltrennung-leicht-k357-7",
+      "muelltrennung-k366"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-garten",
+     "pages": [
+      "bilder-nachspuren-k425-11",
+      "schwunguebungen-gemuse-sw-2-k236-189"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-krabbeltiere",
+   "slug": "krabbeltiere-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "title": "Krabbeltiere: Käfer, Raupen und Bienen",
+   "metaTitle": "Kita-Thema Krabbeltiere: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Krabbeltiere, spuren Zahlen nach, hören ein Bienenbuch, ordnen Raupe und Schmetterling und lösen ein Labyrinth.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-krabbeltiere",
+     "pages": [
+      "bildkarten-insekten-und-kafer-k324-157"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-krabbeltiere",
+     "pages": [
+      "lesehefte-k629-bienen",
+      "lesehefte-k631-bienen"
+     ],
+     "titles": {
+      "lesehefte-k629-bienen": "Bilderbuch: Bienen",
+      "lesehefte-k631-bienen": "Bienen: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:numeral-formation",
+     "id": "K:numeral-formation#kita-krabbeltiere",
+     "pages": [
+      "zahlen-schreiben-lernen-insekten-und-kafer-k467-3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:caterpillar-to-butterfly",
+     "id": "P:caterpillar-to-butterfly#kita-krabbeltiere",
+     "pages": [
+      "entwicklung-von-tieren-leicht-k996-2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#kita-krabbeltiere",
+     "pages": [
+      "labyrinth-raetsel-k413-10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-teich",
+   "slug": "teich-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "title": "Am Teich: Frösche und Enten",
+   "metaTitle": "Kita-Thema Am Teich: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Tiere am Teich, finden Reime, spuren und zählen Enten, hören ein Teichbuch und finden den Platz in der Froschreihe.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-teich",
+     "pages": [
+      "bildkarten-leicht-reptilien-und-amphibien-k324-70"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:rhyme",
+     "id": "K:rhyme#kita-teich",
+     "pages": [
+      "reimwoerter-leicht-k352-9-and"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-teich",
+     "pages": [
+      "lesehefte-k629-amteich",
+      "lesehefte-k631-amteich"
+     ],
+     "titles": {
+      "lesehefte-k629-amteich": "Bilderbuch: Am Teich",
+      "lesehefte-k631-amteich": "Am Teich: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:ordinal-position",
+     "id": "K:ordinal-position#kita-teich",
+     "pages": [
+      "ordnungszahlen-leicht-reptilien-und-amphibien-k336"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-home",
+     "id": "K:animal-home#kita-teich-frosch",
+     "pages": [
+      "lebensraeume-der-tiere-leicht-k692-6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-teich",
+     "pages": [
+      "bilder-nachspuren-k427",
+      "bilder-nachspuren-leicht-k425-5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-fahrzeuge",
+   "slug": "fahrzeuge-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "title": "Fahrzeuge",
+   "metaTitle": "Kita-Thema Fahrzeuge: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Fahrzeuge, finden passende Schatten, sortieren Fahrzeuge zu Land, Wasser und Luft und spuren Fahrzeuge nach.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-fahrzeuge",
+     "pages": [
+      "bildkarten-fahrzeuge-sw-2-k324-191"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-fahrzeuge",
+     "pages": [
+      "lesehefte-k629-fahrzeuge",
+      "lesehefte-k631-fahrzeuge"
+     ],
+     "titles": {
+      "lesehefte-k629-fahrzeuge": "Bilderbuch: Fahrzeuge",
+      "lesehefte-k631-fahrzeuge": "Fahrzeuge: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:shadow-closure",
+     "id": "K:shadow-closure#kita-fahrzeuge",
+     "pages": [
+      "bilder-zuordnen-fahrzeuge-k057",
+      "visuelle-wahrnehmung-schwer-fahrzeuge-k069-3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:transport-flying",
+     "id": "K:transport-flying#kita-fahrzeuge",
+     "pages": [
+      "sachunterricht-sortieren-k210-3",
+      "sachunterricht-sortieren-k206-5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-fahrzeuge",
+     "pages": [
+      "bilder-nachspuren-k432",
+      "bilder-nachspuren-leicht-k420-5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-verkehr",
+   "slug": "verkehrserziehung-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "title": "Sicher zu Fuß: Ampel und Straße",
+   "metaTitle": "Kita-Thema Sicher zu Fuß: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder sprechen über die Ampel, malen Ampeln an, üben das Überqueren der Straße, wählen helle Kleidung und spuren Zebrastreifen.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-verkehr",
+     "pages": [
+      "lesehefte-k631-dieampel"
+     ],
+     "titles": {
+      "lesehefte-k631-dieampel": "Die Ampel: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:ordinal-position",
+     "id": "K:ordinal-position#kita-verkehr-reihe",
+     "pages": [
+      "ordnungszahlen-leicht-fahrzeuge-k320-47"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:road-safety",
+     "id": "K:road-safety#kita-verkehr",
+     "pages": [
+      "verkehrserziehung-leicht-k369-7",
+      "verkehrserziehung-k373"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:road-safety",
+     "id": "K:road-safety#kita-verkehr-2",
+     "pages": [
+      "verkehrserziehung-k374",
+      "verkehrserziehung-leicht-g1767-2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:be-seen",
+     "id": "P:be-seen#kita-verkehr",
+     "pages": [
+      "verkehrserziehung-k997"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-verkehr",
+     "pages": [
+      "bilder-nachspuren-k422-7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-zoo",
+   "slug": "zoo-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "title": "Im Zoo",
+   "metaTitle": "Kita-Thema Zoo: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Zootiere, klatschen Tiernamen, finden Plätze in der Reihe, raten Tiere aus Beschreibungen und spuren ein Tier nach.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-zoo",
+     "pages": [
+      "bildkarten-zootiere-k324-195"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:count-syllables",
+     "id": "K:count-syllables#kita-zoo",
+     "pages": [
+      "laute-und-silben-k234-3"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:describe-and-say-more",
+     "id": "K:describe-and-say-more#kita-zoo",
+     "pages": [
+      "wortschatz-mit-bildern-leicht-k776-8"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-zoo",
+     "pages": [
+      "lesehefte-k629-imzoo",
+      "lesehefte-k631-imzoo"
+     ],
+     "titles": {
+      "lesehefte-k629-imzoo": "Bilderbuch: Im Zoo",
+      "lesehefte-k631-imzoo": "Im Zoo: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:ordinal-position",
+     "id": "K:ordinal-position#kita-zoo",
+     "pages": [
+      "ordnungszahlen-leicht-zootiere-k336-3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-food",
+     "id": "K:animal-food#kita-zoo-futter",
+     "pages": [
+      "lebensraeume-der-tiere-leicht-k691-6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-zoo",
+     "pages": [
+      "bilder-nachspuren-k420-8",
+      "schwunguebungen-tiere-sw-2-k236-110"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-meer",
+   "slug": "meer-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "title": "Am Meer",
+   "metaTitle": "Kita-Thema Am Meer: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Meerestiere, vergleichen, was mehr wiegt, halten ihre Entdeckungen fest und spuren Wal und Wellen nach.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-meer",
+     "pages": [
+      "bildkarten-meeresleben-k324-165",
+      "bildkarten-leicht-meeresleben-k347"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-meer",
+     "pages": [
+      "lesehefte-k629-immeer",
+      "lesehefte-k631-immeer"
+     ],
+     "titles": {
+      "lesehefte-k629-immeer": "Bilderbuch: Im Meer",
+      "lesehefte-k631-immeer": "Im Meer: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:heavy-light",
+     "id": "K:heavy-light#kita-meer",
+     "pages": [
+      "messen-leicht-meeresleben-k038-3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:we-found-out",
+     "id": "K:we-found-out#kita-meer",
+     "pages": [
+      "schreiben-zum-bild-leicht-k890-6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-meer",
+     "pages": [
+      "bilder-nachspuren-k419",
+      "bilder-nachspuren-leicht-k431-6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-sommer",
+   "slug": "sommer-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "title": "Sommer, Sonne, Wasser",
+   "metaTitle": "Kita-Thema Sommer: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder ordnen den Bau einer Sandburg, schütten Wasser um und sehen, was mehr fasst, benennen Sommerbilder und spuren Wellen nach.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:story-sequencing",
+     "id": "K:story-sequencing#kita-sommer",
+     "pages": [
+      "bildergeschichten-leicht-k381-8"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-sommer",
+     "pages": [
+      "bildkarten-strand-k324-117"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-sommer",
+     "pages": [
+      "lesehefte-k629-imsommer",
+      "lesehefte-k631-imsommer"
+     ],
+     "titles": {
+      "lesehefte-k629-imsommer": "Bilderbuch: Im Sommer",
+      "lesehefte-k631-imsommer": "Im Sommer: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:which-holds-more",
+     "id": "K:which-holds-more#kita-sommer",
+     "pages": [
+      "messen-leicht-k885-6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:sun-warms",
+     "id": "K:sun-warms#kita-sommer-sonne",
+     "pages": [
+      "sonne-mond-und-planeten-leicht-k703-6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-sommer",
+     "pages": [
+      "bilder-nachspuren-leicht-k431-2",
+      "schwunguebungen-leicht-strand-sw-2-k244-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-wald",
+   "slug": "wald-kita",
+   "status": "pilot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "title": "Waldwoche: Draußen im Wald",
+   "metaTitle": "Kita-Thema Waldwoche: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Waldtiere, finden Unterschiede, suchen versteckte Tiere, hören ein Waldbuch und spielen Wald-Bingo.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kita-wald",
+     "pages": [
+      "bildkarten-waldtiere-k324-147"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kita-wald",
+     "pages": [
+      "lesehefte-k629-imwald",
+      "lesehefte-k631-imwald"
+     ],
+     "titles": {
+      "lesehefte-k629-imwald": "Bilderbuch: Im Wald",
+      "lesehefte-k631-imwald": "Im Wald: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:spot-the-difference",
+     "id": "K:spot-the-difference#kita-wald",
+     "pages": [
+      "fehlersuchbilder-leicht-k397-2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:forest-bingo",
+     "id": "P:forest-bingo#kita-wald",
+     "pages": [
+      "bingo-leicht-k998-2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#kita-wald",
+     "pages": [
+      "bilder-nachspuren-g1433",
+      "bilder-nachspuren-leicht-k426-3"
+     ]
+    }
+   ]
   }
  ],
  "plans": [
+  {
+   "id": "plan-p-theme",
+   "slug": "kita-themen-jahresplan",
+   "grade": "P",
+   "subject": "theme",
+   "title": "Kita-Themen im Jahreslauf",
+   "metaTitle": "Kita-Themen im Jahreslauf: {units} Themen mit Wochenplänen",
+   "metaDescription": "{units} Kita-Themen in der Reihenfolge des Kita-Jahres, von der Eingewöhnung bis zum Sommer: jedes Thema mit Angeboten, Arbeitsblättern und Beobachtungsbogen.",
+   "units": [
+    "dep-ankommen",
+    "dep-ich-bin-ich",
+    "dep-gefuehle",
+    "dep-familie",
+    "dep-apfel",
+    "dep-erntedank",
+    "dep-herbst",
+    "dep-bauernhof",
+    "dep-sankt-martin",
+    "dep-haustiere",
+    "dep-baustelle",
+    "dep-baecker",
+    "dep-advent",
+    "dep-winter",
+    "dep-spielzeug",
+    "dep-kleidung",
+    "dep-weltall",
+    "dep-fasching",
+    "dep-freundschaft",
+    "dep-gesund-essen",
+    "dep-gesund-bleiben",
+    "dep-wetter",
+    "dep-post",
+    "dep-berufe",
+    "dep-feuerwehr",
+    "dep-ostern",
+    "dep-fruehling",
+    "dep-garten",
+    "dep-krabbeltiere",
+    "dep-teich",
+    "dep-fahrzeuge",
+    "dep-verkehr",
+    "dep-zoo",
+    "dep-meer",
+    "dep-sommer",
+    "dep-wald"
+   ]
+  },
+  {
+   "id": "plan-k-math",
+   "slug": "jahresplan-mathe-vorschule",
+   "grade": "K",
+   "subject": "math",
+   "title": "Mathe Vorschule: Jahresplan für {weeks} Wochen",
+   "metaTitle": "Mathe Vorschule: Jahresplan für {weeks} Wochen ({units} Einheiten)",
+   "metaDescription": "{units} Einheiten Mathe für die Vorschule in sinnvoller Reihenfolge, etwa {weeks} Wochen im Kita-Jahr, mit den Angeboten jeder Einheit.",
+   "units": [
+    "dek-oben-unten-links-rechts",
+    "dek-zaehlen-bis-10",
+    "dek-groessen-vergleichen",
+    "dek-ziffern-bis-10",
+    "dek-mehr-weniger-gleich-viele",
+    "dek-formen-entdecken",
+    "dek-muster-und-reihenfolgen",
+    "dek-sortieren-strichlisten-woche"
+   ]
+  },
+  {
+   "id": "plan-k-literacy",
+   "slug": "jahresplan-deutsch-vorschule",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Deutsch Vorschule: Jahresplan für {weeks} Wochen",
+   "metaTitle": "Deutsch Vorschule: Jahresplan für {weeks} Wochen ({units} Einheiten)",
+   "metaDescription": "{units} Einheiten Sprache und Vorläuferfähigkeiten für die Vorschule in sinnvoller Reihenfolge, etwa {weeks} Wochen im Kita-Jahr, mit den Angeboten jeder Einheit.",
+   "units": [
+    "dek-ich-du-wir",
+    "dek-stift-und-schwung",
+    "dek-lauschen-und-reimen",
+    "dek-woerter-sammeln-und-sortieren",
+    "dek-bilderbuch-und-geschichten",
+    "dek-kreise-schleifen-formen",
+    "dek-saetze-woerter-silben",
+    "dek-erzaehlen-und-zuhoeren",
+    "dek-anlaute-und-laute",
+    "dek-genau-gesagt",
+    "dek-maerchen-und-puppenspiel",
+    "dek-vom-schwung-zum-buchstaben",
+    "dek-sachbuch-und-medien",
+    "dek-unser-buch"
+   ]
+  },
+  {
+   "id": "plan-k-sachunterricht",
+   "slug": "jahresplan-sachthemen-vorschule",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "title": "Sachthemen Vorschule: Jahresplan für {weeks} Wochen",
+   "metaTitle": "Sachthemen Vorschule: Jahresplan {weeks} Wochen ({units} Einheiten)",
+   "metaDescription": "{units} Einheiten Natur, Körper, Feste und Forschen für die Vorschule in sinnvoller Reihenfolge, etwa {weeks} Wochen im Kita-Jahr, mit allen Angeboten.",
+   "units": [
+    "dek-ich-und-die-anderen",
+    "dek-unser-kindergarten",
+    "dek-herbst",
+    "dek-meine-familie",
+    "dek-fair-teilen-wuenschen",
+    "dek-wetter-winter",
+    "dek-mein-koerper",
+    "dek-essen-und-trinken",
+    "dek-sicher-und-stark",
+    "dek-tiere-und-ihr-zuhause",
+    "dek-fruehling-im-garten",
+    "dek-kleine-forscher",
+    "dek-wasser-und-boote",
+    "dek-sonne-steine-erde",
+    "dek-bauen-und-erfinden",
+    "dek-unterwegs"
+   ]
+  },
   {
    "id": "plan-1-math",
    "slug": "stoffverteilung-mathe-klasse-1",
@@ -5596,6 +11491,8 @@
     "de1-neue-laute-nach-weihnachten",
     "g1-sounds-spelling-syllables",
     "de1-umlaute-und-seltene-buchstaben",
+    "de1-laute-reime-silben",
+    "de1-lesen-ueben",
     "g1-reading-sentences-and-stories",
     "g1-words-and-how-they-work"
    ]
@@ -5611,12 +11508,14 @@
    "units": [
     "de2-miteinander-sprechen",
     "g2-sentences-and-grammar",
+    "de2-wortarten-und-saetze",
     "g2-spelling-and-word-building",
     "de2-wortschatz",
     "g2-stories-facts-and-writing",
     "de2-buecher-und-maerchen",
     "de2-schreibschrift",
     "de2-rechtschreibstrategien",
+    "de2-richtig-schreiben",
     "de2-erzaehlen-und-briefe",
     "de2-gedichte-und-fluessig-lesen"
    ]
@@ -5626,9 +11525,9 @@
    "slug": "stoffverteilung-deutsch-klasse-3",
    "grade": "3",
    "subject": "literacy",
-   "title": "Deutsch Klasse 3: Stoffverteilung für {weeks} Wochen",
-   "metaTitle": "Deutsch Klasse 3: Stoffverteilung für {weeks} Wochen ({units} Einheiten)",
-   "metaDescription": "{units} Unterrichtseinheiten für Deutsch Klasse 3 in Unterrichtsreihenfolge, etwa {weeks} Wochen (kein ganzes Schuljahr), mit den Stunden jeder Einheit.",
+   "title": "Deutsch Klasse 3: Stoffverteilung in {units} Einheiten",
+   "metaTitle": "Deutsch Klasse 3: Stoffverteilungsplan mit {units} Einheiten",
+   "metaDescription": "{units} Unterrichtseinheiten für Deutsch Klasse 3 in Unterrichtsreihenfolge, jede mit ihren Stunden, Arbeitsblättern und Wochen, zum Planen von Klasse 3.",
    "units": [
     "de3-gespraeche-fuehren",
     "g3-words-and-their-meanings",
@@ -5639,6 +11538,7 @@
     "de3-berichten-und-beschreiben",
     "de3-sachtexte-und-lesestrategien",
     "de3-buecher-vorstellen",
+    "de3-maerchen-fabeln-sagen",
     "de3-gedichte-vorlesen-theater"
    ]
   },

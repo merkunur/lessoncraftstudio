@@ -659,6 +659,24 @@
      "noun": "panda",
      "key": "panda",
      "word": "Panda"
+    },
+    {
+     "theme": "toys",
+     "noun": "doll",
+     "key": "doll",
+     "word": "Puppe"
+    },
+    {
+     "theme": "tools",
+     "noun": "paint_brush",
+     "key": "paint_brush",
+     "word": "Pinsel"
+    },
+    {
+     "theme": "At the Supermarket",
+     "noun": "pizza",
+     "key": "pizza",
+     "word": "Pizza"
     }
    ],
    "Q": [],

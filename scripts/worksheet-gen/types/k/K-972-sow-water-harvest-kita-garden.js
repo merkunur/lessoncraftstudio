@@ -1,0 +1,7 @@
+/** K-972 — Säen, gießen, ernten im Kita-Beet (Batch DE-SU-A, German Vorschule Sachthemen, Daily Teaching System, 2026-12-16; NEEDS de-su-13; German only). su-de-k.js mode 'saeen'. */
+'use strict';
+const { makeSuDeKType } = require('../_shared/su-de-k.js');
+module.exports = makeSuDeKType({
+  id: "K-972", slug: "sow-water-harvest-kita-garden", mode: "saeen", exerciseType: "science-sequence",
+  i18n: { en: { title: "Sow, Water, Harvest in the Kita Garden (German)", instruction: 'A German Vorschule page: an adult reads every word aloud.' } },
+});

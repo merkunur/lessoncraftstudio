@@ -122,7 +122,7 @@
           "vocabKey": "lamb",
           "word": "Lamm",
           "pic": {
-            "theme": "easter",
+            "theme": "spring",
             "noun": "lamb"
           },
           "sameSpelling": true,
@@ -156,19 +156,8 @@
           "vocabKey": "ice",
           "word": "Eis",
           "pic": {
-            "theme": "winter",
-            "noun": "ice"
-          },
-          "sameSpelling": true,
-          "productive": true,
-          "picOpened": true
-        },
-        {
-          "vocabKey": "circle",
-          "word": "Kreis",
-          "pic": {
-            "theme": "shapes",
-            "noun": "circle"
+            "theme": "desserts and sweets",
+            "noun": "ice_cream"
           },
           "sameSpelling": true,
           "productive": true,
@@ -178,7 +167,8 @@
       "extra": [
         "heiß",
         "weiß",
-        "Reis"
+        "Reis",
+        "Kreis"
       ],
       "nearMiss": []
     },
@@ -326,23 +316,13 @@
           "sameSpelling": true,
           "productive": true,
           "picOpened": true
-        },
-        {
-          "vocabKey": "square",
-          "word": "Quadrat",
-          "pic": {
-            "theme": "shapes",
-            "noun": "square"
-          },
-          "sameSpelling": true,
-          "productive": true,
-          "picOpened": true
         }
       ],
       "extra": [
         "Rat",
         "Draht",
-        "Spinat"
+        "Spinat",
+        "Quadrat"
       ],
       "nearMiss": []
     },
@@ -364,17 +344,6 @@
           "picOpened": true
         },
         {
-          "vocabKey": "fireplace",
-          "word": "Kamin",
-          "pic": {
-            "theme": "around the house",
-            "noun": "fireplace"
-          },
-          "sameSpelling": true,
-          "productive": true,
-          "picOpened": true
-        },
-        {
           "vocabKey": "medicine",
           "word": "Medizin",
           "pic": {
@@ -388,7 +357,8 @@
       ],
       "extra": [
         "Benzin",
-        "Jasmin"
+        "Jasmin",
+        "Kamin"
       ],
       "nearMiss": []
     },
@@ -398,17 +368,6 @@
       "sound": "iːɐ̯",
       "cap": 8,
       "members": [
-        {
-          "vocabKey": "paper",
-          "word": "Papier",
-          "pic": {
-            "theme": "classroom",
-            "noun": "paper"
-          },
-          "sameSpelling": true,
-          "productive": true,
-          "picOpened": true
-        },
         {
           "vocabKey": "piano",
           "word": "Klavier",
@@ -424,7 +383,8 @@
       "extra": [
         "Tier",
         "hier",
-        "Stier"
+        "Stier",
+        "Papier"
       ],
       "nearMiss": []
     },
@@ -748,17 +708,6 @@
       "cap": 8,
       "members": [
         {
-          "vocabKey": "head",
-          "word": "Kopf",
-          "pic": {
-            "theme": "body parts",
-            "noun": "head"
-          },
-          "sameSpelling": true,
-          "productive": true,
-          "picOpened": true
-        },
-        {
           "vocabKey": "pot",
           "word": "Topf",
           "pic": {
@@ -772,7 +721,8 @@
       ],
       "extra": [
         "Zopf",
-        "Knopf"
+        "Knopf",
+        "Kopf"
       ],
       "nearMiss": []
     },
@@ -792,20 +742,11 @@
           "sameSpelling": true,
           "productive": true,
           "picOpened": true
-        },
-        {
-          "vocabKey": "stove",
-          "word": "Herd",
-          "pic": {
-            "theme": "around the house",
-            "noun": "stove"
-          },
-          "sameSpelling": true,
-          "productive": true,
-          "picOpened": true
         }
       ],
-      "extra": [],
+      "extra": [
+        "Herd"
+      ],
       "nearMiss": []
     },
     {
@@ -824,21 +765,11 @@
           "sameSpelling": true,
           "productive": true,
           "picOpened": true
-        },
-        {
-          "vocabKey": "folder",
-          "word": "Mappe",
-          "pic": {
-            "theme": "classroom",
-            "noun": "folder"
-          },
-          "sameSpelling": true,
-          "productive": true,
-          "picOpened": true
         }
       ],
       "extra": [
-        "Klappe"
+        "Klappe",
+        "Mappe"
       ],
       "nearMiss": []
     },
@@ -1026,22 +957,12 @@
           "sameSpelling": true,
           "productive": true,
           "picOpened": true
-        },
-        {
-          "vocabKey": "leek",
-          "word": "Lauch",
-          "pic": {
-            "theme": "vegetables",
-            "noun": "leek"
-          },
-          "sameSpelling": true,
-          "productive": true,
-          "picOpened": true
         }
       ],
       "extra": [
         "Bauch",
-        "Rauch"
+        "Rauch",
+        "Lauch"
       ],
       "nearMiss": []
     },
@@ -1233,8 +1154,10 @@
     "clothing/pants": "pants",
     "around the house/comb": "comb",
     "easter/lamb": "lamb",
+    "spring/lamb": "lamb",
     "kitchen tools/sponge": "sponge",
     "winter/ice": "ice",
+    "desserts and sweets/ice_cream": "ice",
     "At the Supermarket/rice": "rice",
     "shapes/circle": "circle",
     "accessories/crown": "crown",

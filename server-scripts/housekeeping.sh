@@ -98,6 +98,17 @@ if [ -d "$STAGING" ]; then
 else
   echo "   (no staging root)"
 fi
+# 2b (2026-12-16): the per-wave working copies publish-wave leaves beside the batches (<wave>-<loc>-<idx|noidx>[-dry]):
+# 18 GB of them had piled up since October with no expiry. The published decks live in the decks root; these copies
+# are never read again after their wave, so they expire like the batches.
+echo "2b. .publish-cli-staging/<wave>-<loc>-* > 7 d (per-wave working copies)"
+if [ -d "$STAGING" ]; then
+  find "$STAGING" -mindepth 1 -maxdepth 1 -type d ! -name 'batch-*' ! -name '_*' -mtime +7 -print0 |
+  while IFS= read -r -d '' w; do
+    echo "   $(basename "$w"): $(du -sm "$w" 2>/dev/null | cut -f1) MB"
+    if [ $DRY = 0 ]; then rm -rf "$w"; fi
+  done
+fi
 
 # 3. pm2 logs older than 14 days
 echo ""

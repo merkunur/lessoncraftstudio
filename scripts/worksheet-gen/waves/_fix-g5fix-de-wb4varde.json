@@ -1,0 +1,21 @@
+{
+ "id": "wave-b4var-de",
+ "seedEpoch": 1,
+ "locales": [
+  "de"
+ ],
+ "themes": [
+  "vehicles",
+  "zoo animals"
+ ],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "K-367"
+ ],
+ "themeOverrides": {},
+ "_refused": {},
+ "_note": "Vorschule review 2026-12-16: Kita wording (listen, not read; an adult writes), K-745 a cone is not a seed: pinned re-generation of the live published pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file."
+}

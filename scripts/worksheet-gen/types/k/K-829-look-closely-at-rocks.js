@@ -1,8 +1,10 @@
 /** K-829 — Look Closely at Rocks (English Texas batch TX3, Daily Teaching System, 2026-12-15; SCI.K.10.A; unit k-sunlight-and-earth-care; American English only). curr-en-tx3.js, bank data/curr-en/tx3-k.js. */
 'use strict';
 const { makeTx3Type } = require('../_shared/curr-en-tx3.js');
-module.exports = makeTx3Type({
+// German page (Batch DE-SU-A, 2026-12-16): the English build unchanged; German texts in data/sach/su-de-k-german.js
+const { germanK } = require('../_shared/su-de-k-german.js');
+module.exports = germanK(makeTx3Type({
   id: "K-829", slug: "look-closely-at-rocks",
   i18n: { en: { title: "Look Closely at Rocks", instruction: "Listen to each question. Circle one of two rocks." } },
-});
+}));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, "K-829"));

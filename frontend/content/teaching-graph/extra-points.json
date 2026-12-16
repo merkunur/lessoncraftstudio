@@ -6931,6 +6931,356 @@
    "strand": "Health",
    "code": "NHES.4.5.3",
    "skill": "Respond to bullying in person and online, of oneself or of others: say stop, walk away, do not answer, save, block, stand by the target, tell a trusted adult; tell bullying from an accident"
+  },
+  {
+   "tp": "K:listening-to-noises",
+   "grade": "K",
+   "strand": "Phonological Awareness",
+   "code": "READINESS:listening-to-noises",
+   "skill": "Listen closely to everyday noises (animals, instruments, vehicles, things at home), tell what makes a noise and the order of two noises heard one after the other"
+  },
+  {
+   "tp": "K:long-and-short-words",
+   "grade": "K",
+   "strand": "Phonological Awareness",
+   "code": "READINESS:long-and-short-words",
+   "skill": "Clap the syllables of two or three picture words and tell which word is longer, even when the longer word names the smaller thing"
+  },
+  {
+   "tp": "K:print-around-us",
+   "grade": "K",
+   "strand": "Reading: Foundational Skills",
+   "code": "READINESS:print-around-us",
+   "skill": "Find writing in the child's world (signs, packages, letters, books), tell what it is for, and make a shopping list in scribble or first letters"
+  },
+  {
+   "tp": "K:dictate-a-story",
+   "grade": "K",
+   "strand": "Writing",
+   "code": "READINESS:dictate-a-story",
+   "skill": "Draw an experience or a story, tell it, and watch an adult write it word for word; point along as it is read back (beginning, middle and end)"
+  },
+  {
+   "tp": "K:kita-group-rules",
+   "grade": "K",
+   "strand": "Social-Emotional Learning",
+   "code": "READINESS:kita-group-rules",
+   "skill": "Tell the rules the group agreed on for the moments of the Kita day (circle time, play, tidying up, meals, washing, the playground), tell a rule from its breaking, and agree on a new rule together"
+  },
+  {
+   "tp": "K:our-tree-through-the-year",
+   "grade": "K",
+   "strand": "Science — Seasons",
+   "code": "READINESS:our-tree-through-the-year",
+   "skill": "Visit the same tree in every season, draw it and tell what it shows (green, coloured or no leaves, blossoms, fruits); match a tree picture to its season"
+  },
+  {
+   "tp": "K:animals-prepare-for-winter",
+   "grade": "K",
+   "strand": "Science — Animals",
+   "code": "READINESS:animals-prepare-for-winter",
+   "skill": "Tell how native animals get through the winter: collecting stores (squirrel), hibernating (hedgehog, bat) or flying south (stork, swallow)"
+  },
+  {
+   "tp": "K:harvest-festival",
+   "grade": "K",
+   "strand": "Science — Plants",
+   "code": "READINESS:harvest-festival",
+   "skill": "Sort harvest foods by where they grew (on a tree, in the ground, grain from the field) and tell what the harvest festival (Erntedank) celebrates"
+  },
+  {
+   "tp": "K:festivals-of-the-world",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:festivals-of-the-world",
+   "skill": "Match the symbols of festivals families celebrate (Sankt Martin, Christmas, Easter, carnival, Hanukkah, Eid al-Fitr, birthdays, New Year) to their festival and tell about one's own festival"
+  },
+  {
+   "tp": "K:children-conference",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:children-conference",
+   "skill": "Take part in a children's conference: vote with one dot per child, count the votes, find the choice with the most votes and keep to what the group decided"
+  },
+  {
+   "tp": "K:flashlight-shadows",
+   "grade": "K",
+   "strand": "Physical Science",
+   "code": "READINESS:flashlight-shadows",
+   "skill": "Make shadows with a flashlight and a toy: tell that the shadow falls on the side away from the light and grows bigger when the toy moves closer to the light"
+  },
+  {
+   "tp": "K:tooth-brushing",
+   "grade": "K",
+   "strand": "Health",
+   "code": "READINESS:tooth-brushing",
+   "skill": "Put the steps of brushing teeth in order (a pea-sized bit of toothpaste, brush, spit out, rinse the brush), brush morning and evening for a week and tell which snacks are good for the teeth"
+  },
+  {
+   "tp": "K:shared-meal",
+   "grade": "K",
+   "strand": "Health — Nutrition",
+   "code": "READINESS:shared-meal",
+   "skill": "Put the steps of making a sandwich in order and set a place at the table (fork left, knife right, plate in the middle, cup top right) for a shared meal"
+  },
+  {
+   "tp": "K:emergency-112",
+   "grade": "K",
+   "strand": "Social Studies / Safety",
+   "code": "READINESS:emergency-112",
+   "skill": "Tell an emergency (fire, a person who does not move) from a small problem, know that 112 calls the fire brigade and ambulance, and practise the call (where, what, who) on a toy phone"
+  },
+  {
+   "tp": "K:caring-for-animals",
+   "grade": "K",
+   "strand": "Science — Animals",
+   "code": "READINESS:caring-for-animals",
+   "skill": "Choose the gentle way to treat small animals and pets (look, do not hold tight, put back where found, give water and food) and look after a group animal or plant"
+  },
+  {
+   "tp": "K:kita-garden",
+   "grade": "K",
+   "strand": "Science — Plants",
+   "code": "READINESS:kita-garden",
+   "skill": "Sow seeds in the Kita bed in order (hole, seed, cover with soil, water), keep a watering calendar and watch the plant grow"
+  },
+  {
+   "tp": "K:garden-minibeasts",
+   "grade": "K",
+   "strand": "Science — Animals",
+   "code": "READINESS:garden-minibeasts",
+   "skill": "Look at small garden animals with a magnifier and tell how many legs each has (worm and snail none, insects six, spiders eight)"
+  },
+  {
+   "tp": "K:electricity-detectives",
+   "grade": "K",
+   "strand": "Physical Science",
+   "code": "READINESS:electricity-detectives",
+   "skill": "Find things that need electricity from a socket or a battery and things that work without it, and tell how to save electricity and stay safe near sockets"
+  },
+  {
+   "tp": "K:repair-not-throw-away",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:repair-not-throw-away",
+   "skill": "Match broken things to what mends them (needle and thread, tape, a pump, a screwdriver) and make something new out of something old"
+  },
+  {
+   "tp": "K:school-way-practice",
+   "grade": "K",
+   "strand": "Road Safety",
+   "code": "READINESS:school-way-practice",
+   "skill": "Practise the way to school before school starts: tell the safe places to cross (crosswalk, a green light) from unsafe ones and the steps at the curb (stop, look left, right, left)"
+  },
+  {
+   "tp": "P:harvest-table-count",
+   "grade": "K",
+   "strand": "Counting & Cardinality",
+   "code": "READINESS:harvest-table-count",
+   "skill": "Count up to five things of one kind on the harvest table (Erntedank), count one kind among two, and tell which of two baskets holds more"
+  },
+  {
+   "tp": "P:saint-martin-story",
+   "grade": "K",
+   "strand": "Reading: Literature",
+   "code": "READINESS:saint-martin-story",
+   "skill": "Retell the legend of Saint Martin in order from three to five pictures (Martin rides, sees the freezing man, shares his cloak, the man is warm; the lantern walk)"
+  },
+  {
+   "tp": "P:lantern-patterns",
+   "grade": "K",
+   "strand": "Patterning",
+   "code": "READINESS:lantern-patterns",
+   "skill": "Continue a pattern of lanterns (AB, then ABC, AAB, ABB, AABB) by naming what comes next, and make up a pattern of their own"
+  },
+  {
+   "tp": "P:baking-steps",
+   "grade": "K",
+   "strand": "Science",
+   "code": "READINESS:baking-steps",
+   "skill": "Put the steps of baking biscuits in order (wash hands, knead, roll out, cut out, bake), say why only an adult opens the oven, and count the biscuits on the tray"
+  },
+  {
+   "tp": "P:advent-wreath-count",
+   "grade": "K",
+   "strand": "Counting & Cardinality",
+   "code": "READINESS:advent-wreath-count",
+   "skill": "Count the burning candles of the Advent wreath (1 to 4), draw as many flames as a die shows, and say how many burn next Sunday (one more)"
+  },
+  {
+   "tp": "P:boot-pairs",
+   "grade": "K",
+   "strand": "Measurement & Data",
+   "code": "READINESS:boot-pairs",
+   "skill": "Find the two boots of a pair by colour, pattern, number of marks and cuff (Nikolaus: the boots put out on 5 December)"
+  },
+  {
+   "tp": "P:snow-tracks",
+   "grade": "K",
+   "strand": "Science — Animals",
+   "code": "READINESS:snow-tracks",
+   "skill": "Tell who left a track in the snow (bird, hare, fox, cat, deer, child) from the shape of the prints, and follow a trail with a finger"
+  },
+  {
+   "tp": "P:dressing-order",
+   "grade": "K",
+   "strand": "Science / Health",
+   "code": "READINESS:dressing-order",
+   "skill": "Put clothes on in the order that works (underpants before trousers before shoes; vest, jumper, jacket, gloves) and choose clothes for cold weather"
+  },
+  {
+   "tp": "P:carnival-mask-mirror",
+   "grade": "K",
+   "strand": "Geometry",
+   "code": "READINESS:carnival-mask-mirror",
+   "skill": "Find the half that mirrors a carnival mask (colours, shapes, squares of a grid) and colour the other half the same way"
+  },
+  {
+   "tp": "P:carnival-word-cards",
+   "grade": "K",
+   "strand": "Vocabulary",
+   "code": "READINESS:carnival-word-cards",
+   "skill": "Name the things of Fasching on picture cards with their article (die Maske, der Umhang), tell them from the things of other festivals, and play memory"
+  },
+  {
+   "tp": "P:fire-brigade-kit",
+   "grade": "K",
+   "strand": "Science",
+   "code": "READINESS:fire-brigade-kit",
+   "skill": "Tell what the fire brigade needs (ladder, hose, extinguisher, helmet), sort tools to the fire brigade, the bakery and the doctor, and know that fire is for adults and 112 calls help"
+  },
+  {
+   "tp": "P:easter-egg-patterns",
+   "grade": "K",
+   "strand": "Patterning",
+   "code": "READINESS:easter-egg-patterns",
+   "skill": "Continue the pattern on an Easter egg (AB, then ABC, AAB, ABB), find the two eggs that are the same, and design a pattern of their own"
+  },
+  {
+   "tp": "P:caterpillar-to-butterfly",
+   "grade": "K",
+   "strand": "Science — Animals",
+   "code": "READINESS:caterpillar-to-butterfly",
+   "skill": "Put the life cycle of a butterfly in order (eggs, caterpillar, pupa, butterfly) as a line and as a circle, and say what a real caterpillar eats"
+  },
+  {
+   "tp": "P:be-seen",
+   "grade": "K",
+   "strand": "Physical Science",
+   "code": "READINESS:be-seen",
+   "skill": "Tell who a driver sees better in the dark (light clothes, a reflector) and what helps to be seen (safety vest, reflector, torch)"
+  },
+  {
+   "tp": "P:forest-bingo",
+   "grade": "K",
+   "strand": "Life Science",
+   "code": "READINESS:forest-bingo",
+   "skill": "Look for and tick what they find on a forest day (cone, oak leaf, moss, beetle, snail …), keep a tally, and know that mushrooms are only looked at"
+  },
+  {
+   "tp": "2:unstressed-endings",
+   "grade": "2",
+   "strand": "Language",
+   "code": "L.2.2",
+   "skill": "Spell words that end in an unstressed syllable with -el, -er or -en (Tafel, Eimer, Besen): swing the syllables and speak the last one clearly, because the e is hardly heard"
+  },
+  {
+   "tp": "2:expansion-test",
+   "grade": "2",
+   "strand": "Language",
+   "code": "L.2.1.F",
+   "skill": "Make a short sentence more exact with the Erweiterungsprobe: ask where, when and how, add a word group that answers, and find those word groups in a longer sentence"
+  },
+  {
+   "tp": "3:elfchen",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "L.3.3.A",
+   "skill": "Write an Elfchen, a poem of eleven words in five lines (1-2-3-4-1: a colour, a thing, where or how it is, what I think or do, a closing word), and check a poem against that plan"
+  },
+  {
+   "tp": "3:adjective-suffixes-ig-lich",
+   "grade": "3",
+   "strand": "Language",
+   "code": "L.3.4.B",
+   "skill": "Make adjectives from nouns with -ig and -lich (sonnig, freundlich), use them in a sentence, and decide between g and ch at the end by lengthening the word (der hungrige Hund)"
+  },
+  {
+   "tp": "3:noun-staircase",
+   "grade": "3",
+   "strand": "Language",
+   "code": "L.3.1.A",
+   "skill": "Find nouns, feelings and ideas too, with the Nomentreppe: a word that takes an article and an adjective in front is a noun and starts with a capital letter"
+  },
+  {
+   "tp": "3:compare-languages",
+   "grade": "3",
+   "strand": "Language",
+   "code": "DE:compare-languages",
+   "skill": "Compare a word in German with English, Dutch, Swedish and the family language: find the words that look alike and tell what is the same and what is different"
+  },
+  {
+   "tp": "1:conifers",
+   "grade": "1",
+   "strand": "Science — Plants",
+   "code": "DE:conifers",
+   "skill": "Tell spruce, pine and fir apart by their needles (short and prickly, long in pairs, soft with two white stripes underneath), their cones (hanging, upright) and their trunk, and match twig and cone to the tree"
+  },
+  {
+   "tp": "1:migrating-birds",
+   "grade": "1",
+   "strand": "Science — Animals",
+   "code": "DE:migrating-birds",
+   "skill": "Sort native birds into those that fly south in autumn (stork, swallow, cuckoo, crane) and those that stay through the winter (blackbird, blue tit, sparrow, magpie), and tell why the migrants leave (no insects in winter)"
+  },
+  {
+   "tp": "1:my-body-belongs-to-me",
+   "grade": "1",
+   "strand": "Social Studies / Safety",
+   "code": "DE:my-body-belongs-to-me",
+   "skill": "Name the parts of the body with the right words, including the private parts; know that my body belongs to me, that I may say no, that a secret that feels bad is told, and whom I can tell"
+  },
+  {
+   "tp": "1:healthy-lunchbox",
+   "grade": "1",
+   "strand": "Health — Nutrition",
+   "code": "DE:healthy-lunchbox",
+   "skill": "Pack a healthy school snack box from the food groups (grain, vegetables and fruit, milk products, a drink of water), tell sweets and sweet drinks from everyday food and tell why a full breakfast break keeps you fit"
+  },
+  {
+   "tp": "1:sow-and-plant",
+   "grade": "1",
+   "strand": "Science — Plants",
+   "code": "DE:sow-and-plant",
+   "skill": "Name the garden tools (spade, rake, watering can, trowel, gloves) and what each does, keep the rake rule, and put the steps of sowing radishes in order (make a groove, put in the seeds, cover with soil, water, harvest)"
+  },
+  {
+   "tp": "1:advent-nikolaus",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "DE:advent-nikolaus",
+   "skill": "Put the days of Advent, St Nicholas and Christmas in their order in December and match customs (the Advent wreath, the Advent calendar, the boots on 6 December, the crib, presents) to their festival; tell about a festival of the own family"
+  },
+  {
+   "tp": "1:winter-birds",
+   "grade": "1",
+   "strand": "Science — Animals",
+   "code": "DE:winter-birds",
+   "skill": "Name the birds at the winter bird feeder (blackbird, blue tit, sparrow, robin) from their marks, tell good winter food from food that makes birds ill (bread, cake, biscuits), and count the visitors for ten minutes"
+  },
+  {
+   "tp": "1:media-in-my-day",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "DE:media-in-my-day",
+   "skill": "Sort the media of the own day into those we listen to, those we read on paper and those with a screen, keep a media diary for one day and tell which medium one likes best and why"
+  },
+  {
+   "tp": "1:our-town-places",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "DE:our-town-places",
+   "skill": "Match the places of the own town (town hall, library, bakery, post office, doctor's surgery, station, bus stop, playground, swimming pool, forest) to what people do there and tick which ones the own town has"
   }
  ]
 }

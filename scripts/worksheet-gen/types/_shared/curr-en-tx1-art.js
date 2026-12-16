@@ -127,6 +127,20 @@ function candyPile() {
   return bowlBack + rows.map(([y, xs]) => xs.map((x) => candy(x, y, CANDY[k++ % CANDY.length])).join('')).join('') + bowlFront;
 }
 
+/* the German pages of Batch DE-SU-A (review 2026-12-16): the library has no peanut and no sticking plaster
+ * (its peanut-butter jar reads as a jar of jam, its bandage is a bandaged arm) */
+function peanut(cx, cy, rot) {
+  const ink = '#6B4A2E';
+  return `<g transform="rotate(${rot} ${cx} ${cy})"><path d="M${cx - 30},${cy} C${cx - 30},${cy - 16} ${cx - 10},${cy - 17} ${cx},${cy - 9} C${cx + 10},${cy - 17} ${cx + 30},${cy - 16} ${cx + 30},${cy} C${cx + 30},${cy + 16} ${cx + 10},${cy + 17} ${cx},${cy + 9} C${cx - 10},${cy + 17} ${cx - 30},${cy + 16} ${cx - 30},${cy} Z" fill="#D9AE72" stroke="${ink}" stroke-width="2" stroke-linejoin="round"/>` +
+    [-20, -12, 12, 20].map((d) => `<line x1="${cx + d}" y1="${cy - 9}" x2="${cx + d}" y2="${cy + 9}" stroke="#B8894E" stroke-width="1.6" stroke-linecap="round"/>`).join('') +
+    `<path d="M${cx - 24},${cy - 2} L${cx - 4},${cy - 2} M${cx + 4},${cy + 2} L${cx + 24},${cy + 2}" stroke="#B8894E" stroke-width="1.4" stroke-linecap="round"/></g>`;
+}
+function peanuts() { return peanut(36, 34, -18) + peanut(62, 58, 14) + peanut(34, 78, 4); }
+function plaster() {
+  const holes = [[-28, -5], [-28, 5], [-20, 0], [20, 0], [28, -5], [28, 5]].map(([x, y]) => `<circle cx="${50 + x}" cy="${50 + y}" r="1.6" fill="#C98F68"/>`).join('');
+  return `<g transform="rotate(-28 50 50)"><rect x="8" y="34" width="84" height="32" rx="16" fill="#F2C49B" stroke="#8A5A3B" stroke-width="2"/><rect x="36" y="38" width="28" height="24" rx="4" fill="#FBEBDD" stroke="#C98F68" stroke-width="1.6"/>${holes}</g>`;
+}
+
 /** name → { the words the teacher's key uses, the drawing } */
 const ART = {
   lungs: { label: 'the lungs', draw: lungs },
@@ -140,6 +154,8 @@ const ART = {
   'cookie-pile': { label: 'a plate piled with cookies', draw: cookiePile },
   'candy-one': { label: 'one candy in a bowl', draw: candyOne },
   'candy-pile': { label: 'a bowl heaped with candy', draw: candyPile },
+  peanuts: { label: 'peanuts in their shells', draw: peanuts },
+  plaster: { label: 'a sticking plaster', draw: plaster },
 };
 const isArt = (p) => /^art:/.test(String(p));
 const artName = (p) => String(p).slice(4);

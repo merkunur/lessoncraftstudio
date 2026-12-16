@@ -1,0 +1,34 @@
+{
+ "id": "wave-b3var-de",
+ "seedEpoch": 1,
+ "locales": [
+  "de"
+ ],
+ "themes": [
+  "At the Supermarket",
+  "animals",
+  "around the house",
+  "clothing",
+  "farm animals",
+  "forest creatures",
+  "fruits",
+  "pets",
+  "toys",
+  "vehicles",
+  "zoo animals"
+ ],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "K-342",
+  "K-332",
+  "K-334"
+ ],
+ "themeOverrides": {},
+ "_refused": {
+  "G2-328": "G2-315: no rule in the bank carries the plural face — REFUSED"
+ },
+ "_note": "Vorschule review 2026-12-16: Kita wording (listen, not read; an adult writes), K-745 a cone is not a seed: pinned re-generation of the live published pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file."
+}

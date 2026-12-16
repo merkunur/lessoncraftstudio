@@ -1,0 +1,48 @@
+{
+ "id": "wave-fee-de",
+ "_note": "Vorschule review 2026-12-16: Kita wording (listen, not read; an adult writes), K-745 a cone is not a seed: pinned re-generation of the live K-332/K-334 pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file.",
+ "indexable": false,
+ "interactive": true,
+ "seedEpoch": 1,
+ "locales": [
+  "de"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  1,
+  2,
+  3
+ ],
+ "types": [
+  "K-332",
+  "K-334"
+ ],
+ "levels": {
+  "K-332": {
+   "1": [
+    {
+     "copy": 2,
+     "unit": null,
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-334": {
+   "1": [
+    {
+     "copy": 2,
+     "unit": null,
+     "seedVariant": 1
+    }
+   ],
+   "3": [
+    {
+     "copy": 3,
+     "unit": null,
+     "seedVariant": 1
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,903 @@
+{
+ "$comment": "Klasse 1-3 Deutsch: lessons added to existing German units, new units, and proposed rulings (G5b, 2026-12-16). See docs/daily-teaching-system/year/YEAR-ADAPT.de.literacy.md.",
+ "add": [
+  {
+   "unit": "de1-erste-buchstaben",
+   "after": "1:letter-sound-intro#o-und-s",
+   "point": "K:segment-phonemes",
+   "id": "ein-laut-ein-kaestchen",
+   "types": [
+    "K-318",
+    "K-330"
+   ],
+   "title": "Ein Laut, ein Kästchen: Wörter abhören und aufschreiben",
+   "line": "D1/2.4.4.a.1",
+   "why": "Lautgetreues Schreiben beginnt mit dem Abhören: Mit M, A, L, I, O und S sprechen die Kinder Bildwörter langsam und schreiben in jedes Kästchen einen Laut (Lautanalyse, Anlauttabelle)."
+  },
+  {
+   "unit": "de1-buchstaben-bis-weihnachten",
+   "after": "K:cvc-build",
+   "point": "1:finger-spaces-neat-printing",
+   "types": [
+    "G1-903"
+   ],
+   "title": "Wortabstände: ein Finger Platz zwischen den Wörtern",
+   "line": "D1/2.3.1.1",
+   "why": "Sobald die Kinder erste Wörter und Sätze selbst aufschreiben, lernen sie, Abstände zwischen den Wörtern einzuhalten; die Lehrpläne nennen das ausdrücklich."
+  },
+  {
+   "unit": "de1-neue-laute-nach-weihnachten",
+   "after": "1:letter-sound-intro#ch-und-z",
+   "point": "1:digraphs",
+   "id": "sch-ch-au-hoeren",
+   "types": [
+    "G1-394",
+    "G1-393"
+   ],
+   "title": "Wo hörst du sch, ch oder au?",
+   "line": "D1/2.4.4.a.5",
+   "why": "Nach Au, Sch und Ch im Lehrgang hören die Kinder, wo die Buchstabengruppe im Wort steckt, und lesen Wörter, in denen sie markiert ist."
+  },
+  {
+   "unit": "de1-neue-laute-nach-weihnachten",
+   "after": "K:story-who-where",
+   "point": "K:read-picture-book",
+   "types": [
+    "K-629",
+    "K-631"
+   ],
+   "title": "Ein kleines Leseheft lesen und darüber sprechen",
+   "line": "D.3.1.2",
+   "why": "Mit über zwanzig Buchstaben lesen die Kinder ihr erstes Faltheft und sprechen darüber; die englische K-Stunde \"Read a little book\" ist in Deutschland Lesekurs der Klasse 1."
+  },
+  {
+   "unit": "de1-umlaute-und-seltene-buchstaben",
+   "after": "1:letter-sound-intro#st-und-sp",
+   "point": "1:blends-start",
+   "types": [
+    "G1-493"
+   ],
+   "title": "Zwei Mitlaute am Anfang: Blume, Krone, Schrank",
+   "line": "D1/2.4.4.a.1",
+   "why": "Wörter mit zwei Mitlauten am Anfang werden beim lautgetreuen Schreiben oft verkürzt (Bume statt Blume); genaues silbisches Mitsprechen des Anfangs gehört zum Lehrgang."
+  },
+  {
+   "unit": "de1-umlaute-und-seltene-buchstaben",
+   "after": "K:alphabet-order",
+   "point": "K:letter-case",
+   "types": [
+    "K-222"
+   ],
+   "title": "Groß- und Kleinbuchstaben zuordnen",
+   "line": "DE.1-2.3.1.2",
+   "why": "Am Ende des Buchstabenlehrgangs ordnen die Kinder jedem Großbuchstaben seinen Kleinbuchstaben zu: Schrift als System von Zeichen. In der Vorschule entfällt das (Kleinbuchstaben kommen mit dem Lehrgang)."
+  },
+  {
+   "unit": "g1-sounds-spelling-syllables",
+   "after": "1:spell-picture-words",
+   "point": "1:spell-picture-words",
+   "id": "mit-kaestchen-beschriften",
+   "types": [
+    "G1-301",
+    "G1-303"
+   ],
+   "title": "Bilder beschriften mit Kästchen und Anfangsbuchstaben",
+   "line": "D.2.2.2",
+   "why": "Zwischenstufe zwischen Wortspeicher und freiem Beschriften: ein Kästchen für jeden Buchstaben, der Anfangsbuchstabe als Hilfe."
+  },
+  {
+   "unit": "g1-words-and-how-they-work",
+   "after": "1:word-classes",
+   "point": "K:articles",
+   "types": [
+    "K-288",
+    "K-306"
+   ],
+   "title": "Der, die oder das? Bild und Artikel",
+   "line": "D1/2.4.4.c.1",
+   "why": "Die Artikelprobe ist in Klasse 1 der Weg zum Nomen: erst am Bild den Artikel sprechen und einkreisen, dann Wörter sortieren (G1-292). Die englische K-Stunde \"A or an?\" gehört hierher."
+  },
+  {
+   "unit": "g1-words-and-how-they-work",
+   "after": "1:articles",
+   "point": "K:singular-plural",
+   "types": [
+    "K-287",
+    "K-303"
+   ],
+   "title": "Einzahl und Mehrzahl",
+   "line": "DE.1-2.5.4.2",
+   "why": "Mehrzahl bilden ist neben der Artikelprobe die zweite Nomenprobe der Klasse 1 und verbindet sich mit dem Artikel (die Hunde).",
+   "id": "einzahl-und-mehrzahl-klasse-1"
+  },
+  {
+   "unit": "g1-words-and-how-they-work",
+   "after": "1:opposites",
+   "point": "1:opposites",
+   "id": "gegenteile-im-satz",
+   "types": [
+    "G1-335",
+    "G1-336"
+   ],
+   "title": "Gegenteile im Satz und Gegensatzpaare",
+   "line": "D.5.4.2",
+   "why": "Nach dem Gegenteil zum Bild wenden die Kinder Gegensätze im Satz an und finden Paare in einer Wortliste: Wortschatzarbeit im Satzzusammenhang."
+  },
+  {
+   "unit": "g2-sentences-and-grammar",
+   "after": "2:sentence-boundaries",
+   "point": "2:sentence-boundaries",
+   "id": "punkt-oder-fragezeichen",
+   "types": [
+    "G2-282",
+    "G2-311"
+   ],
+   "title": "Punkt oder Fragezeichen?",
+   "line": "D.2.2.5",
+   "why": "Die Kinder entscheiden an Aussage und Frage, welches Satzzeichen ans Ende gehört, auch wenn zwei Sätze ohne Zeichen hintereinanderstehen."
+  },
+  {
+   "unit": "g2-sentences-and-grammar",
+   "after": "2:sentence-boundaries#punkt-oder-fragezeichen",
+   "point": "2:sentence-boundaries",
+   "id": "saetze-berichtigen",
+   "types": [
+    "G2-281"
+   ],
+   "title": "Sätze berichtigen: Satzanfang und Satzzeichen",
+   "line": "D.2.2.8",
+   "why": "Die Kinder prüfen drei Sätze auf großen Satzanfang und Schlusszeichen und berichtigen sie: erste Textüberprüfung auf Richtigkeit."
+  },
+  {
+   "unit": "g2-spelling-and-word-building",
+   "after": "2:compound-words",
+   "point": "2:compound-words",
+   "id": "fugen-n-und-wortdetektiv",
+   "types": [
+    "G2-329",
+    "G2-332"
+   ],
+   "title": "Fugen-n oder nicht? Der Wort-Detektiv",
+   "line": "D.5.4.1",
+   "why": "Die Kinder untersuchen, wie zusammengesetzte Nomen gebaut sind (Sonnenschirm mit n, Haustür ohne) und erkennen zusammengesetzte Wörter in einer Liste."
+  },
+  {
+   "unit": "g2-spelling-and-word-building",
+   "after": "2:compound-words#fugen-n-und-wortdetektiv",
+   "point": "2:compound-words",
+   "id": "wortstern",
+   "types": [
+    "G2-333",
+    "G2-316"
+   ],
+   "title": "Wortstern: ein Wort, viele Zusammensetzungen",
+   "line": "D.5.4.1",
+   "why": "Aus einem Grundwort bilden die Kinder viele neue Nomen (Haus: Baumhaus, Hausdach, Hundehaus) und setzen zwei Bilder zu einem Wort zusammen."
+  },
+  {
+   "unit": "de2-gedichte-und-fluessig-lesen",
+   "after": "2:partner-reading",
+   "point": "2:read-and-answer",
+   "id": "lesen-und-verstehen-feuerwehr-meer",
+   "types": [
+    "G2-270",
+    "G2-271"
+   ],
+   "title": "Lesen und verstehen: Bei der Feuerwehr, Ein Tag am Meer",
+   "line": "D.3.3.1",
+   "why": "Flüssiges Lesen wird an kurzen Sachgeschichten mit Fragen gesichert: Die Kinder entnehmen dem Text ausdrückliche Informationen."
+  },
+  {
+   "unit": "de2-gedichte-und-fluessig-lesen",
+   "after": "2:read-and-answer#lesen-und-verstehen-feuerwehr-meer",
+   "point": "2:read-and-answer",
+   "id": "lesen-und-verstehen-turnbeutel-schnee",
+   "types": [
+    "G2-272",
+    "G2-273"
+   ],
+   "title": "Lesen und verstehen: Der Turnbeutel, Der Schneetag",
+   "line": "D.3.3.4",
+   "why": "Zwei weitere Lesetexte, bei denen die Kinder Informationen verknüpfen und einfache Schlüsse ziehen (Warum fehlt der Turnbeutel?)."
+  },
+  {
+   "unit": "de2-buecher-und-maerchen",
+   "after": "2:fairy-tale-features",
+   "point": "2:two-versions-of-a-tale",
+   "types": [
+    "G2-889"
+   ],
+   "title": "Zwei Fassungen eines Märchens vergleichen",
+   "line": "D.4.3.10",
+   "why": "Märchen gibt es in mehreren Fassungen (Grimm, Bilderbuch, Film); die Kinder vergleichen zwei Fassungen und finden Gleiches und Verschiedenes."
+  },
+  {
+   "unit": "de2-buecher-und-maerchen",
+   "after": "2:book-profile",
+   "point": "1:story-or-information",
+   "types": [
+    "G2-887"
+   ],
+   "title": "Geschichte oder Sachtext?",
+   "line": "D.3.4.s2",
+   "why": "In der Klassenbücherei unterscheiden die Kinder angeleitet erzählende Bücher und Sachbücher an Titel, Bildern und Sprache."
+  },
+  {
+   "unit": "de2-erzaehlen-und-briefe",
+   "after": "2:true-story-plan-draft",
+   "point": "2:story-beginning-ending",
+   "types": [
+    "G2-888"
+   ],
+   "title": "Wie eine Geschichte anfängt und endet",
+   "line": "D.2.4.1",
+   "why": "Einleitung und Schluss machen eine Erzählung verständlich: Die Kinder untersuchen Anfänge und Schlüsse und schreiben sie zu einer eigenen Geschichte."
+  },
+  {
+   "unit": "g3-words-and-their-meanings",
+   "after": "2:pronouns",
+   "point": "2:pronouns",
+   "id": "sein-oder-ihr",
+   "types": [
+    "G2-354"
+   ],
+   "title": "Possessivpronomen: sein oder ihr?",
+   "line": "D.5.4.5",
+   "why": "Nach den Personalpronomen klären die Kinder, wem etwas gehört: sein bei er und es, ihr bei sie; ein häufiger Fehler auch bei Kindern mit Deutsch als Zweitsprache."
+  },
+  {
+   "unit": "g3-words-and-their-meanings",
+   "after": "3:root-words-in-context",
+   "point": "3:literal-nonliteral",
+   "types": [
+    "G3-970"
+   ],
+   "title": "Redensarten: Was ist gemeint?",
+   "line": "DE.3.5.1.2",
+   "why": "Redensarten wie \"Tomaten auf den Augen haben\" werden wörtlich und übertragen verstanden; der Sächsische Lehrplan nennt Sprichwörter und Redensarten für Klasse 3."
+  },
+  {
+   "unit": "de3-wortarten-genauer",
+   "after": "3:comparing-adjectives-adverbs",
+   "point": "3:adjective-suffixes-ig-lich",
+   "types": [
+    "G3-984"
+   ],
+   "title": "Adjektive mit -ig und -lich",
+   "line": "D3/4.4.3.1",
+   "why": "Mit den Nachsilben -ig und -lich bilden die Kinder Adjektive aus Nomen (sonnig, freundlich) und klären die Schreibung durch Verlängern (sonniger)."
+  },
+  {
+   "unit": "de3-saetze-untersuchen",
+   "after": "3:commas-in-lists",
+   "point": "3:joining-words",
+   "types": [
+    "G3-971"
+   ],
+   "title": "Sätze verbinden: und, aber, weil, denn",
+   "line": "D3/4.4.3.10",
+   "why": "Die Kinder verknüpfen Sätze mit geläufigen Bindewörtern, um sich genauer auszudrücken, und sehen, wie weil das Verb ans Ende schiebt."
+  },
+  {
+   "unit": "de3-woerterbuch-und-rechtschreibung",
+   "after": "3:dictionary-glossary",
+   "point": "3:abc-order-third-letter",
+   "types": [
+    "G3-972"
+   ],
+   "title": "Nach dem dritten Buchstaben ordnen",
+   "line": "D.5.8.1",
+   "why": "Schnelles Nachschlagen verlangt, Wörter mit gleichem Anfang nach dem dritten Buchstaben zu ordnen (Bank, Bart, Bau)."
+  },
+  {
+   "unit": "de3-woerterbuch-und-rechtschreibung",
+   "after": "3:look-up-base-form",
+   "point": "3:noun-staircase",
+   "types": [
+    "G3-985"
+   ],
+   "title": "Die Nomentreppe: Nomen erkennen und großschreiben",
+   "line": "D3/4.4.4.c.1",
+   "why": "Die Kinder erweitern den Nominalkern (der Ball, der rote Ball, der rote neue Ball) und erkennen so, welches Wort großgeschrieben wird, auch bei Abstrakta."
+  },
+  {
+   "unit": "de3-sachtexte-und-lesestrategien",
+   "after": "3:mark-key-words",
+   "point": "3:context-clues",
+   "types": [
+    "G3-973"
+   ],
+   "title": "Unbekannte Wörter aus dem Text klären",
+   "line": "D.3.4.2",
+   "why": "Nach dem Markieren klären die Kinder unbekannte Wörter aus dem Zusammenhang, bevor sie nachschlagen oder nachfragen."
+  },
+  {
+   "unit": "de3-sachtexte-und-lesestrategien",
+   "after": "3:main-idea-key-details",
+   "point": "3:take-notes-and-sort",
+   "types": [
+    "G3-974"
+   ],
+   "title": "Stichwörter notieren und ordnen",
+   "line": "D.2.3.1",
+   "why": "Aus einem Sachtext schreiben die Kinder Stichwörter heraus und ordnen sie nach Unterthemen: Vorbereitung für Plakat und Kurzreferat."
+  },
+  {
+   "unit": "de3-sachtexte-und-lesestrategien",
+   "after": "3:information-sources",
+   "point": "3:maps-diagrams-photos",
+   "types": [
+    "G3-975"
+   ],
+   "title": "Karte, Schaubild und Text: Informationen verbinden",
+   "line": "D.3.3.k4",
+   "why": "Sachtexte bestehen aus Text, Karte und Schaubild; die Kinder entnehmen dem nicht-linearen Teil Informationen und verbinden sie mit dem Text."
+  },
+  {
+   "unit": "de3-gespraeche-fuehren",
+   "after": "3:ask-and-summarize",
+   "point": "3:listen-for-main-idea",
+   "types": [
+    "G3-976"
+   ],
+   "title": "Zuhören: das Wichtigste heraushören",
+   "line": "DE.3.1.5.2",
+   "why": "Die Kinder hören einen vorgelesenen Sachtext mit Hörauftrag, halten die Hauptaussage und zwei Einzelheiten fest und prüfen sie im Gespräch."
+  },
+  {
+   "unit": "de3-gespraeche-fuehren",
+   "after": "3:du-or-sie",
+   "point": "3:compare-languages",
+   "types": [
+    "G3-986"
+   ],
+   "title": "Sprachen vergleichen: ein Wort in vielen Sprachen",
+   "line": "DE.3.5.3.2",
+   "why": "Die Kinder vergleichen Wörter, Grüße und Zahlen der Sprachen ihrer Klasse und entdecken Gemeinsamkeiten (Haus, house, hus) und Unterschiede."
+  },
+  {
+   "unit": "de3-erzaehlung-schreiben",
+   "after": "3:plan-a-story",
+   "point": "3:time-words-in-stories",
+   "types": [
+    "G3-977"
+   ],
+   "title": "Satzanfänge, die die Geschichte weiterführen",
+   "line": "D.2.4.6",
+   "why": "Abwechslungsreiche Satzanfänge (Am Morgen, Plötzlich, Danach) ordnen die Handlung und ersetzen das ewige \"und dann\": eine Formulierungsstrategie für Erzählungen."
+  },
+  {
+   "unit": "de3-gedichte-vorlesen-theater",
+   "after": "3:poem-rhyme-simile-repetition",
+   "point": "3:elfchen",
+   "types": [
+    "G3-983"
+   ],
+   "title": "Ein Elfchen schreiben",
+   "line": "D.2.4.4",
+   "why": "Nach dem Untersuchen von Gedichten schreiben die Kinder selbst ein Elfchen nach Bauplan: kreatives Schreiben, das in fast allen Lesebüchern der Klasse 3 steht."
+  }
+ ],
+ "units": [
+  {
+   "id": "de1-laute-reime-silben",
+   "placeAfter": "g1-sounds-spelling-syllables",
+   "slug": "genau-hinhoeren-laute-reime-und-silben-klasse-1",
+   "title": "Genau hinhören: Laute, Reime und Silben",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Deutsch Klasse 1: Laute, Reime, Silben | Unterrichtseinheit",
+   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder schreiben An-, In- und Auslaute, ergänzen und erfinden Reime, ordnen Silben und lesen und schreiben Silbenwörter.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:sound-position",
+     "id": "anlaut-inlaut-auslaut",
+     "types": [
+      "K-226",
+      "K-227"
+     ],
+     "title": "Anlaut, Inlaut, Auslaut: den Buchstaben schreiben",
+     "line": "D.2.3.s1",
+     "why": "Die Kinder hören Anfang, Mitte und Ende eines Wortes ab und schreiben den passenden Buchstaben: die englische K-Stunde \"Ending and middle sounds\" ist in Deutschland Schreiblehrgang."
+    },
+    {
+     "point": "1:rhyming",
+     "id": "reime-ergaenzen",
+     "types": [
+      "G1-344",
+      "G1-345"
+     ],
+     "title": "Reime ergänzen und Reimketten bilden",
+     "line": "D.5.4.6",
+     "why": "Die Kinder ergänzen das fehlende Reimwort in einem Zweizeiler und finden zu einem Bildwort zwei Reime: spielerischer Umgang mit Sprache."
+    },
+    {
+     "point": "1:rhyming",
+     "id": "eigene-reimwoerter",
+     "types": [
+      "G1-346"
+     ],
+     "title": "Eigene Reimwörter schreiben",
+     "line": "D.5.5.2",
+     "why": "Zu jedem Wort erfinden die Kinder zwei Reime und schreiben sie lautgetreu auf: vom Hören des Reims zum Schreiben."
+    },
+    {
+     "point": "1:syllables-split",
+     "id": "silbensalat",
+     "types": [
+      "G1-326",
+      "G1-327"
+     ],
+     "title": "Fehlende Silben und Silbensalat",
+     "line": "D.3.1.3",
+     "why": "Die Kinder setzen fehlende Silben ein und bringen vertauschte Silben in die richtige Reihenfolge: Silben als Baustein beim Lesen und Schreiben."
+    },
+    {
+     "point": "1:syllables-split",
+     "id": "zwei-oder-drei-silben",
+     "types": [
+      "G1-328",
+      "G1-313"
+     ],
+     "title": "Zwei oder drei Silben? Silben und Laute",
+     "line": "D1/2.4.4.a.1",
+     "why": "Die Kinder schwingen Wörter, sortieren sie nach der Silbenzahl und schreiben unter jedem Silbenbogen die Laute: silbisches Mitsprechen beim Schreiben."
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "silbenwoerter-lesen",
+     "types": [
+      "G1-334",
+      "G1-331"
+     ],
+     "title": "Silbenwörter lesen und schreiben",
+     "line": "DE.1-2.3.2.3",
+     "why": "Die Kinder lesen Wörter Silbe für Silbe, finden das passende Bild und setzen Silbenkarten zu ganzen Wörtern zusammen."
+    }
+   ]
+  },
+  {
+   "id": "de1-lesen-ueben",
+   "placeAfter": "g1-reading-sentences-and-stories",
+   "slug": "lesen-ueben-lesehefte-leseauftraege-und-saetze-klasse-1",
+   "title": "Lesen üben: Lesehefte, Leseaufträge und Sätze",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Deutsch Klasse 1: Lesen üben | Unterrichtseinheit",
+   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder lesen kleine Lesehefte, prüfen Sätze auf richtig oder falsch, setzen Wörter und Fragewörter ein und ordnen Schüttelsätze.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:read-decodable-text",
+     "types": [
+      "K-628"
+     ],
+     "title": "Kleine Lesetexte lesen und malen",
+     "line": "D.3.1.2",
+     "why": "Lautgetreue Faltheftchen aus bekannten Buchstaben: Die Kinder lesen jede Seite und malen, was dort steht (die englische K-Stunde \"Read a decodable book\")."
+    },
+    {
+     "point": "1:read-and-follow",
+     "id": "lies-und-pruefe",
+     "types": [
+      "G1-341",
+      "G1-308"
+     ],
+     "title": "Lies und prüfe: richtig oder falsch?",
+     "line": "D.3.3.1",
+     "why": "Die Kinder prüfen Sätze an einer Bilderreihe und führen Leseaufträge mit dem Stift aus: sinnentnehmendes Lesen auf Satzebene."
+    },
+    {
+     "point": "1:cloze",
+     "id": "das-richtige-wort",
+     "types": [
+      "G1-367",
+      "G1-366"
+     ],
+     "title": "Lückensätze: das richtige Wort einsetzen",
+     "line": "D.3.3.1",
+     "why": "Die Kinder wählen das passende Wort für eine Satzlücke und schreiben es in Buchstabenkästchen: Lesen und Schreiben verbinden."
+    },
+    {
+     "point": "1:unscramble-sentence",
+     "id": "wo-beginnt-der-satz",
+     "types": [
+      "G1-302",
+      "G1-283"
+     ],
+     "title": "Schüttelsätze: Wo beginnt der Satz?",
+     "line": "D.2.2.4",
+     "why": "Am großen Anfangsbuchstaben und am Satzzeichen finden die Kinder Anfang und Ende und schreiben den geordneten Satz auf."
+    },
+    {
+     "point": "1:question-words",
+     "id": "fragewoerter-einsetzen",
+     "types": [
+      "G1-374",
+      "G1-375"
+     ],
+     "title": "Fragewörter einsetzen",
+     "line": "D.5.4.4",
+     "why": "Zu einer Antwort finden die Kinder das Fragewort (wer, was, wo) und sortieren Antworten nach der Frage: Satzbau von Frage und Antwort."
+    },
+    {
+     "point": "1:story-sequencing",
+     "id": "anfang-mitte-schluss",
+     "types": [
+      "G1-401"
+     ],
+     "title": "Bildergeschichte: Was passiert in der Mitte?",
+     "line": "D.4.3.4",
+     "why": "Die Kinder sehen Anfang und Schluss einer Geschichte und malen die Mitte: Sie vollziehen die Handlungslogik nach."
+    }
+   ]
+  },
+  {
+   "id": "de2-wortarten-und-saetze",
+   "placeAfter": "g2-sentences-and-grammar",
+   "slug": "wortarten-und-saetze-untersuchen-klasse-2",
+   "title": "Wortarten und Sätze untersuchen",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Deutsch Klasse 2: Wortarten und Sätze untersuchen",
+   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder sortieren Nomen, Verben und Adjektive, finden Verbformen und Grundform und machen Sätze mit der Erweiterungsprobe genauer.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:word-classes",
+     "id": "adjektive-wie-ist-etwas",
+     "types": [
+      "G1-300"
+     ],
+     "title": "Adjektive: Wie ist etwas?",
+     "line": "D.5.4.5",
+     "why": "Adjektive werden in Klasse 2 eingeführt: Die Kinder sortieren Nomen und Adjektive mit Bildhilfe und fragen \"Wie ist es?\"."
+    },
+    {
+     "point": "2:word-classes",
+     "id": "wortarten-ohne-bilder",
+     "types": [
+      "G2-285",
+      "G2-287"
+     ],
+     "title": "Wortarten sortieren: neun und fünfzehn Wörter",
+     "line": "D.5.4.5",
+     "why": "Ohne Bildhilfe ordnen die Kinder neun, dann fünfzehn Wörter den drei Wortarten zu und begründen mit Artikelprobe und Fragen."
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "verbformen-zuordnen",
+     "types": [
+      "G2-334",
+      "G2-335"
+     ],
+     "title": "Verbformen zuordnen: Wer macht was?",
+     "line": "D.5.4.3",
+     "why": "Die Kinder ordnen Personalformen den Personen zu (ich spiele, wir spielen) und setzen sie im Satz mit Bildhilfe ein."
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "grundform-finden",
+     "types": [
+      "G2-338",
+      "G2-337"
+     ],
+     "title": "Das Verb und seine Grundform",
+     "line": "D.5.4.3",
+     "why": "Die Kinder finden das Verb im Satz, schreiben seine Grundform und wählen die passende Verbform: Grundlage für das Nachschlagen."
+    },
+    {
+     "point": "2:expansion-test",
+     "types": [
+      "G2-892"
+     ],
+     "title": "Die Erweiterungsprobe: Sätze genauer machen",
+     "line": "DE.1-2.5.7.4",
+     "why": "Mit Fragen (wer? wo? wann? wie?) erweitern die Kinder Kernsätze um Wortgruppen: das Verfahren, das der Sächsische Lehrplan für Klasse 1/2 nennt."
+    }
+   ]
+  },
+  {
+   "id": "de2-richtig-schreiben",
+   "placeAfter": "de2-rechtschreibstrategien",
+   "slug": "richtig-schreiben-lang-oder-kurz-endungen-woerterbuch-klasse-2",
+   "title": "Richtig schreiben: lang oder kurz, Endungen und Wörterbuch",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Deutsch Klasse 2: Richtig schreiben und nachschlagen",
+   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder hören lange und kurze Selbstlaute, schreiben -el, -er und -en, prüfen doppelte Mitlaute und schlagen im Wörterbuch nach.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:long-or-short-vowel",
+     "types": [
+      "G1-495"
+     ],
+     "title": "Lang oder kurz? Selbstlaute genau hören",
+     "line": "D1/2.4.4.a.4",
+     "why": "Ofen oder offen, Esel oder Ente: Wer lange und kurze Selbstlaute unterscheidet, versteht später doppelte Mitlaute und ie."
+    },
+    {
+     "point": "2:unstressed-endings",
+     "types": [
+      "G2-891"
+     ],
+     "title": "Wörter mit -el, -er und -en am Ende",
+     "line": "D1/2.4.4.a.3",
+     "why": "In der unbetonten Endsilbe hört man das e kaum (Tafel, Eimer, Hasen); silbisches Mitsprechen hilft, sie richtig zu schreiben."
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "welche-schreibweise-stimmt",
+     "types": [
+      "G2-324",
+      "G2-325"
+     ],
+     "title": "Welche Schreibweise stimmt? Der Regel-Detektiv",
+     "line": "D.2.2.1",
+     "why": "Die Kinder vergleichen Schreibweisen eines Wortes und begründen mit der Regel der Woche, welche stimmt."
+    },
+    {
+     "point": "2:check-spelling-in-a-dictionary",
+     "types": [
+      "G2-890"
+     ],
+     "title": "Im Wörterbuch nachschlagen",
+     "line": "DE.1-2.2.10.2",
+     "why": "Die Kinder lernen den Aufbau des Grundschulwörterbuchs und seine Suchhilfen (Leitbuchstaben, Kopfwörter) und prüfen eigene Schreibungen."
+    }
+   ]
+  },
+  {
+   "id": "de3-maerchen-fabeln-sagen",
+   "placeAfter": "de3-buecher-vorstellen",
+   "slug": "maerchen-fabeln-und-sagen-klasse-3",
+   "title": "Märchen, Fabeln und Sagen",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Deutsch Klasse 3: Märchen, Fabeln und Sagen",
+   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder finden die Lehre einer Fabel, unterscheiden Märchen, Fabel und Sage, untersuchen Orte und lesen eine Ganzschrift.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:central-message",
+     "types": [
+      "G3-978"
+     ],
+     "title": "Fabeln: Was lernen wir daraus?",
+     "line": "D.4.1.4",
+     "why": "Fabeln (Der Fuchs und der Rabe) mit sprechenden Tieren und einer Lehre stehen in den Lesebüchern der Klasse 3; die Kinder gliedern sie und formulieren die Lehre."
+    },
+    {
+     "point": "3:kinds-of-traditional-tales",
+     "types": [
+      "G3-979"
+     ],
+     "title": "Märchen, Fabel oder Sage?",
+     "line": "D.4.1.4",
+     "why": "Die Kinder ordnen Texte der Gattung zu und entwickeln Leseerwartungen; die Sage (oft aus der eigenen Region) kommt in Klasse 3 hinzu."
+    },
+    {
+     "point": "3:setting-shapes-plot",
+     "types": [
+      "G3-980"
+     ],
+     "title": "Orte in Geschichten: Wald, Schloss und Höhle",
+     "line": "D3/4.2.4.4",
+     "why": "Die Kinder beschreiben, welche Bedeutung ein Ort für Figuren und Handlung hat (der dunkle Wald im Märchen)."
+    },
+    {
+     "point": "3:two-books-one-author",
+     "types": [
+      "G3-981"
+     ],
+     "title": "Zwei Bücher einer Autorin",
+     "line": "DE.3.4.4",
+     "why": "Die Kinder lernen eine Kinderbuchautorin an zwei Büchern kennen und vergleichen Figuren, Orte und Stil."
+    },
+    {
+     "point": "3:chapter-book-log",
+     "types": [
+      "G3-982"
+     ],
+     "title": "Eine Ganzschrift lesen: mein Lesetagebuch",
+     "line": "D.3.3.g1",
+     "why": "Eine Ganzschrift im Unterricht begleiten die Kinder mit einem Lesetagebuch zu jedem Kapitel und beschreiben ihre Leseeindrücke."
+    }
+   ]
+  }
+ ],
+ "rulings": [
+  {
+   "framework": "kmk-deutsch",
+   "node": "D.1.1.8",
+   "reason": "Die eigene Stimme aufnehmen und Video- oder Audiokonferenzen führen geschieht am Gerät, nicht auf einem Arbeitsblatt."
+  },
+  {
+   "framework": "kmk-deutsch",
+   "node": "D.2.3.6",
+   "reason": "Stoffsammlungen und Mindmaps mit digitalen Schreibwerkzeugen anlegen ist Arbeit am Tablet oder Computer, kein Blatt."
+  },
+  {
+   "framework": "kmk-deutsch",
+   "node": "D.2.4.5",
+   "reason": "Digitale Textgestaltung (Schriftart, Bilder einfügen, Layout) wird am Gerät gelernt; ein Ausdruck kann sie nicht üben."
+  },
+  {
+   "framework": "kmk-deutsch",
+   "node": "D.2.5.4",
+   "reason": "Einfügen und Umstellen mit digitalen Schreibwerkzeugen beim Überarbeiten verlangt ein Textprogramm, kein Arbeitsblatt."
+  },
+  {
+   "framework": "kmk-deutsch",
+   "node": "D.3.3.3",
+   "reason": "Navigieren mit Hyperlinks in digitalen Texten setzt einen Bildschirm mit echten Links voraus."
+  },
+  {
+   "framework": "kmk-deutsch",
+   "node": "D.4.1.6",
+   "reason": "Links und digitale Textstrukturen beim Recherchieren werden im Netz oder in einer Lern-App geübt, nicht auf Papier."
+  },
+  {
+   "framework": "kmk-deutsch",
+   "node": "D.4.4.1",
+   "reason": "Erfahrungen mit digitalen Formaten beschreiben die Kinder im Medienprojekt am Gerät; ein Blatt ersetzt diese Erfahrung nicht."
+  },
+  {
+   "framework": "kmk-deutsch",
+   "node": "D.4.4.2",
+   "reason": "Die kritische Auseinandersetzung mit digitalen Umgebungen braucht die Umgebung selbst und das Gespräch darüber, kein Arbeitsblatt."
+  },
+  {
+   "framework": "kmk-deutsch",
+   "node": "D.4.4.3",
+   "reason": "Eigene mediale Produkte mit digitalen Werkzeugen gestalten (Präsentation, Hörspiel) ist Projektarbeit am Gerät."
+  },
+  {
+   "framework": "kmk-deutsch",
+   "node": "D.5.1.4",
+   "reason": "Der Austausch über digitale Technologien als Kommunikationswerkzeug gehört in die Medienbildung am Gerät, nicht in eine Arbeitsblattstunde."
+  },
+  {
+   "framework": "lp-nrw-deutsch",
+   "node": "D.2.1.k1",
+   "reason": "Eine sichere, entspannte Stifthaltung beobachtet und korrigiert die Lehrkraft beim Schreiben; ein Blatt kann die Haltung nicht prüfen."
+  },
+  {
+   "framework": "lp-nrw-deutsch",
+   "node": "D.2.1.s3",
+   "reason": "Angeleitetes Schreiben mit digitalen Werkzeugen findet am Tablet oder Computer statt, nicht auf einem gedruckten Blatt."
+  },
+  {
+   "framework": "lp-nrw-deutsch",
+   "node": "D.2.1.k3",
+   "reason": "Schreiben mit digitalen Werkzeugen und digitalen Gestaltungsmitteln verlangt ein Textprogramm, kein Arbeitsblatt."
+  },
+  {
+   "framework": "lp-nrw-deutsch",
+   "node": "D.3.3.s5",
+   "reason": "Informationen und Daten aus digitalen Medien ermitteln die Kinder an einem Gerät mit echten digitalen Quellen."
+  },
+  {
+   "framework": "lp-nrw-deutsch",
+   "node": "D.3.3.s6",
+   "reason": "Hypertexte und interaktive Informationen lesen setzt einen Bildschirm voraus; ein Ausdruck ist kein Hypertext."
+  },
+  {
+   "framework": "lp-nrw-deutsch",
+   "node": "D.3.3.k6",
+   "reason": "Daten aus digitalen Quellen für eigene Produkte nutzen ist Recherche- und Projektarbeit am Gerät."
+  },
+  {
+   "framework": "lp-nrw-deutsch",
+   "node": "D.3.3.k8",
+   "reason": "Internet-Kommunikation als öffentlich erkennen wird im Medienunterricht an echten Beispielen am Gerät besprochen."
+  },
+  {
+   "framework": "lp-nrw-deutsch",
+   "node": "D.3.5.k1",
+   "reason": "Analoge und digitale Werkzeuge für eigene Medienprodukte begründet wählen gehört in ein Medienprojekt, nicht in eine Blattstunde."
+  },
+  {
+   "framework": "lp-sn-deutsch",
+   "node": "DE.1-2.1.1.6",
+   "reason": "Digitale Werkzeuge beim Sprechen erproben (Aufnahme, Wiedergabe) geschieht am Gerät, nicht auf Papier."
+  },
+  {
+   "framework": "lp-sn-deutsch",
+   "node": "DE.1-2.2.1.2",
+   "reason": "Eine förderliche Sitz- und Schreibhaltung wird beim Schreiben beobachtet und korrigiert; ein Arbeitsblatt kann sie nicht üben."
+  },
+  {
+   "framework": "lp-sn-deutsch",
+   "node": "DE.1-2.2.1.3",
+   "reason": "Unterschiedliche Schreibgeräte erproben (Bleistift, Füller, Kreide, Pinsel) ist praktisches Tun mit dem Material selbst."
+  },
+  {
+   "framework": "lp-sn-deutsch",
+   "node": "DE.1-2.4.5.1",
+   "reason": "Elementare Bedienhandlungen eines Computers oder Tablets lernen die Kinder am Gerät, nicht auf einem Blatt."
+  },
+  {
+   "framework": "lp-sn-deutsch",
+   "node": "DE.1-2.4.5.2",
+   "reason": "Digitale Formate erproben verlangt die digitalen Formate selbst; ein Ausdruck kann sie nicht ersetzen."
+  },
+  {
+   "framework": "lp-sn-deutsch",
+   "node": "DE.3.1.1.6",
+   "reason": "Digitale Werkzeuge beim Sprechen nutzen (Aufnahme, Präsentation) ist Arbeit am Gerät, kein Arbeitsblatt."
+  },
+  {
+   "framework": "lp-sn-deutsch",
+   "node": "DE.3.2.1.4",
+   "reason": "Digitale Schreibwerkzeuge erproben findet in einem Textprogramm statt, nicht auf Papier."
+  },
+  {
+   "framework": "lp-sn-deutsch",
+   "node": "DE.3.2.11.4",
+   "reason": "Digitale Texte gestalten (Nachricht, Präsentationsfolie) verlangt ein Gerät und ein Programm."
+  },
+  {
+   "framework": "lp-sn-deutsch",
+   "node": "DE.3.2.12.4",
+   "reason": "Digitale Schreibwerkzeuge zur Textüberarbeitung einsetzen ist Arbeit in einem Textprogramm, nicht auf einem Blatt."
+  },
+  {
+   "framework": "lp-sn-deutsch",
+   "node": "DE.3.4.5.2",
+   "reason": "Altersgerechte Suchmaschinen erproben (z. B. Kindersuchmaschinen) geht nur online am Gerät."
+  },
+  {
+   "framework": "lp-sn-deutsch",
+   "node": "DE.3.4.6.1",
+   "reason": "Die kritische Auseinandersetzung mit digitalen Formaten braucht die Formate selbst und das begleitete Gespräch am Gerät."
+  },
+  {
+   "framework": "lp-sn-deutsch",
+   "node": "DE.3.4.6.2",
+   "reason": "Das eigene Mediennutzungsverhalten reflektieren die Kinder im Klassengespräch über ihren Alltag, nicht mit einem Arbeitsblatt."
+  },
+  {
+   "framework": "lp-sn-deutsch",
+   "node": "DE.3.4.6.3",
+   "reason": "Digitale Werkzeuge zur Gestaltung medialer Produkte verwenden ist Projektarbeit am Gerät (Hörspiel, Fotostory)."
+  },
+  {
+   "framework": "lpplus-deutsch",
+   "node": "D1/2.3.1.5",
+   "reason": "Körper-, Stift- und Handhaltung sowie die Lage des Blattes beobachtet und korrigiert die Lehrkraft beim Schreiben selbst."
+  },
+  {
+   "framework": "lpplus-deutsch",
+   "node": "D1/2.3.1.6",
+   "reason": "Geeignete Schreibwerkzeuge wählen und die Druckstärke anpassen ist praktisches Erproben mit den Stiften, kein Arbeitsblatt."
+  },
+  {
+   "framework": "lpplus-deutsch",
+   "node": "D3/4.3.1.3",
+   "reason": "Körperhaltung, Stifthaltung und Druckstärke selbst korrigieren geschieht beim Schreiben mit Rückmeldung der Lehrkraft."
+  },
+  {
+   "framework": "lpplus-deutsch",
+   "node": "D1/2.1.4.4",
+   "reason": "Im Gespräch mit der Lehrkraft herausfinden, wie sich das eigene Lernen entwickelt, ist ein persönliches Lerngespräch, kein Blatt."
+  },
+  {
+   "framework": "lpplus-deutsch",
+   "node": "D3/4.1.4.4",
+   "reason": "Lerngespräche für Hinweise zum eigenen Lernen nutzen ist ein individuelles Gespräch mit Lehrkraft und Mitschülern."
+  },
+  {
+   "framework": "lpplus-deutsch",
+   "node": "D1/2.1.5.4",
+   "reason": "Andere im szenischen Spiel beobachten, auch über Fotos, Podcasts oder Videos, geschieht im Raum oder am Gerät beim Spiel."
+  },
+  {
+   "framework": "lpplus-deutsch",
+   "node": "D3/4.1.5.4",
+   "reason": "Medien bewusst für Szenen einsetzen (Geräusche, Musik) ist Theaterarbeit mit Bühne und Technik, kein Arbeitsblatt."
+  }
+ ]
+}

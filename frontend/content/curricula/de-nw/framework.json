@@ -54,6 +54,63 @@
    "ids": "this registry's own (the plan numbers only its chapters): Bereich, Schwerpunkt, then s (Schuleingangsphase), k (Klasse 4) or g (both) with the place in the column",
    "citation": "Lehrplan Sachunterricht für die Primarstufe in Nordrhein-Westfalen (2021). Ministerium für Schule und Bildung des Landes Nordrhein-Westfalen. lehrplannavigator.nrw.de",
    "checkedAgainstPdf": "98 expectations read; the chapter's 98 bullets are all there; each begins as a printed line of a second reading of the PDF"
+  },
+  {
+   "key": "bildungsgrundsaetze-nrw",
+   "short": "Bildungsgrundsätze NRW",
+   "title": "Bildungsgrundsätze für Kinder von 0 bis 10 Jahren in Kindertagesbetreuung und Schulen im Primarbereich in Nordrhein-Westfalen",
+   "publisher": "Ministerium für Kinder, Jugend, Familie, Gleichstellung, Flucht und Integration und Ministerium für Schule und Bildung des Landes Nordrhein-Westfalen",
+   "year": "2026",
+   "officialDocument": "https://www.mkjfgfi.nrw/system/files/media/document/file/bildungsgrundsaetze.pdf",
+   "readFrom": "https://www.mkjfgfi.nrw/system/files/media/document/file/bildungsgrundsaetze.pdf",
+   "accessed": "2026-12-16",
+   "sha256": "9a59a9c3f36b85cd5baeead3b404e457568c8eeecc598ea4794249c7c354cb68",
+   "version": "1. Ausgabe, Stand 10/26 (the second revision of the Bildungsgrundsätze first published in 2010)",
+   "band": "the plan covers ages 0 to 10; grade P is given to the Kita lines (ages 3 to school entry, the Vorschuljahr included); lines naming only the school or the under-threes were looked for: the child lines of the Umsetzung name neither alone",
+   "ids": "the number of a Bildungsbereich (1-10) is the plan's own (shown as `label`); the number of a titled list inside its Umsetzung and of a bullet inside its list (counting every bullet, the adults' too) are this registry's",
+   "objectives": "the Umsetzung bullets whose actor is the child (opening with \"Kinder\", \"Alle Kinder\", \"Ältere Kinder\", \"Jedes Kind\", not passive; \"Sie …\" continuing such a bullet; the infinitive bullets naming the child's own activity); the bullets on what adults do or provide are not objectives, nor the summaries (principles) and the background prose",
+   "citation": "Bildungsgrundsätze für Kinder von 0 bis 10 Jahren in Kindertagesbetreuung und Schulen im Primarbereich in Nordrhein-Westfalen. 1. Ausgabe, Stand 10/26. Düsseldorf: MKJFGFI und MSB NRW. www.mkjfgfi.nrw",
+   "checkedAgainstPdf": "134 objectives from the 303 bullets of the ten Umsetzung parts (every bullet glyph read: 303), each told apart by where it stands on the page; 134 begin as a printed line of pdftotext's reading of the same PDF",
+   "subject": "preschool",
+   "part": "every other Bildungsbereich"
+  },
+  {
+   "key": "bildungsgrundsaetze-nrw-arts",
+   "short": "Bildungsgrundsätze NRW",
+   "title": "Bildungsgrundsätze für Kinder von 0 bis 10 Jahren in Kindertagesbetreuung und Schulen im Primarbereich in Nordrhein-Westfalen",
+   "publisher": "Ministerium für Kinder, Jugend, Familie, Gleichstellung, Flucht und Integration und Ministerium für Schule und Bildung des Landes Nordrhein-Westfalen",
+   "year": "2026",
+   "officialDocument": "https://www.mkjfgfi.nrw/system/files/media/document/file/bildungsgrundsaetze.pdf",
+   "readFrom": "https://www.mkjfgfi.nrw/system/files/media/document/file/bildungsgrundsaetze.pdf",
+   "accessed": "2026-12-16",
+   "sha256": "9a59a9c3f36b85cd5baeead3b404e457568c8eeecc598ea4794249c7c354cb68",
+   "version": "1. Ausgabe, Stand 10/26 (the second revision of the Bildungsgrundsätze first published in 2010)",
+   "band": "the plan covers ages 0 to 10; grade P is given to the Kita lines (ages 3 to school entry, the Vorschuljahr included); lines naming only the school or the under-threes were looked for: the child lines of the Umsetzung name neither alone",
+   "ids": "the number of a Bildungsbereich (1-10) is the plan's own (shown as `label`); the number of a titled list inside its Umsetzung and of a bullet inside its list (counting every bullet, the adults' too) are this registry's",
+   "objectives": "the Umsetzung bullets whose actor is the child (opening with \"Kinder\", \"Alle Kinder\", \"Ältere Kinder\", \"Jedes Kind\", not passive; \"Sie …\" continuing such a bullet; the infinitive bullets naming the child's own activity); the bullets on what adults do or provide are not objectives, nor the summaries (principles) and the background prose",
+   "citation": "Bildungsgrundsätze für Kinder von 0 bis 10 Jahren in Kindertagesbetreuung und Schulen im Primarbereich in Nordrhein-Westfalen. 1. Ausgabe, Stand 10/26. Düsseldorf: MKJFGFI und MSB NRW. www.mkjfgfi.nrw",
+   "checkedAgainstPdf": "134 objectives from the 303 bullets of the ten Umsetzung parts (every bullet glyph read: 303), each told apart by where it stands on the page; 134 begin as a printed line of pdftotext's reading of the same PDF",
+   "subject": "arts",
+   "part": "the aesthetic Bildungsbereiche (music, art, dance, theatre): listed, not owed"
+  },
+  {
+   "key": "bildungsgrundsaetze-nrw-pe",
+   "short": "Bildungsgrundsätze NRW",
+   "title": "Bildungsgrundsätze für Kinder von 0 bis 10 Jahren in Kindertagesbetreuung und Schulen im Primarbereich in Nordrhein-Westfalen",
+   "publisher": "Ministerium für Kinder, Jugend, Familie, Gleichstellung, Flucht und Integration und Ministerium für Schule und Bildung des Landes Nordrhein-Westfalen",
+   "year": "2026",
+   "officialDocument": "https://www.mkjfgfi.nrw/system/files/media/document/file/bildungsgrundsaetze.pdf",
+   "readFrom": "https://www.mkjfgfi.nrw/system/files/media/document/file/bildungsgrundsaetze.pdf",
+   "accessed": "2026-12-16",
+   "sha256": "9a59a9c3f36b85cd5baeead3b404e457568c8eeecc598ea4794249c7c354cb68",
+   "version": "1. Ausgabe, Stand 10/26 (the second revision of the Bildungsgrundsätze first published in 2010)",
+   "band": "the plan covers ages 0 to 10; grade P is given to the Kita lines (ages 3 to school entry, the Vorschuljahr included); lines naming only the school or the under-threes were looked for: the child lines of the Umsetzung name neither alone",
+   "ids": "the number of a Bildungsbereich (1-10) is the plan's own (shown as `label`); the number of a titled list inside its Umsetzung and of a bullet inside its list (counting every bullet, the adults' too) are this registry's",
+   "objectives": "the Umsetzung bullets whose actor is the child (opening with \"Kinder\", \"Alle Kinder\", \"Ältere Kinder\", \"Jedes Kind\", not passive; \"Sie …\" continuing such a bullet; the infinitive bullets naming the child's own activity); the bullets on what adults do or provide are not objectives, nor the summaries (principles) and the background prose",
+   "citation": "Bildungsgrundsätze für Kinder von 0 bis 10 Jahren in Kindertagesbetreuung und Schulen im Primarbereich in Nordrhein-Westfalen. 1. Ausgabe, Stand 10/26. Düsseldorf: MKJFGFI und MSB NRW. www.mkjfgfi.nrw",
+   "checkedAgainstPdf": "134 objectives from the 303 bullets of the ten Umsetzung parts (every bullet glyph read: 303), each told apart by where it stands on the page; 134 begin as a printed line of pdftotext's reading of the same PDF",
+   "subject": "pe",
+   "part": "movement: listed, not owed"
   }
  ],
  "nodes": [
@@ -2978,6 +3035,1614 @@
    "grade": "3-4",
    "parent": "SU.6.3",
    "text": "unterscheiden in der Auseinandersetzung mit medialen Geschichtsdarstellungen zwischen Realität und Fiktion (u. a. Computerspiele, filmische Darstellung)."
+  },
+  {
+   "id": "BG.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "area",
+   "grade": "P",
+   "label": "1",
+   "text": "Sprache und Kommunikation"
+  },
+  {
+   "id": "BG.1.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.1",
+   "text": "Sprachanlässe schaffen und nutzen"
+  },
+  {
+   "id": "BG.1.1.4",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.1.1",
+   "text": "Kinder nutzen mehrsprachige Materialien."
+  },
+  {
+   "id": "BG.1.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.1",
+   "text": "Vielfalt der Ausdrucksformen fördern"
+  },
+  {
+   "id": "BG.1.3",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.1",
+   "text": "Literacy-Erfahrungen ermöglichen"
+  },
+  {
+   "id": "BG.1.4",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.1",
+   "text": "Schriftliche und digitale Sprachbildung"
+  },
+  {
+   "id": "BG.1.5",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.1",
+   "text": "Mehrsprachigkeit wertschätzen"
+  },
+  {
+   "id": "BG.1.6",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.1",
+   "text": "Dialogkultur"
+  },
+  {
+   "id": "BG.1.6.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.1.6",
+   "text": "Kinder erleben, dass ihre Äußerungen ernst genommen, aufgegriffen und weitergeführt werden."
+  },
+  {
+   "id": "BG.1.6.3",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.1.6",
+   "text": "Kinder erfahren, dass Sprache ein Mittel ist, um eigene Bedürfnisse, Gefühle, Grenzen und Interessen auszudrücken."
+  },
+  {
+   "id": "BG.1.6.4",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.1.6",
+   "text": "Kinder erfahren, dass Sprache Macht haben kann: Sie kann ausschließen, beschämen oder verletzen, aber auch schützen, stärken, klären und Beteiligung ermöglichen."
+  },
+  {
+   "id": "BG.1.7",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.1",
+   "text": "Unterstützungsbedarf erkennen"
+  },
+  {
+   "id": "BG.2",
+   "f": "bildungsgrundsaetze-nrw-pe",
+   "kind": "area",
+   "grade": "P",
+   "label": "2",
+   "text": "Bewegung"
+  },
+  {
+   "id": "BG.2.1",
+   "f": "bildungsgrundsaetze-nrw-pe",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.2",
+   "text": "Bewegung im Alltag"
+  },
+  {
+   "id": "BG.2.1.2",
+   "f": "bildungsgrundsaetze-nrw-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.2.1",
+   "text": "Kinder nutzen ihre Umgebung aktiv: Treppensteigen, Balancieren, Kriechen, Bauen, Rennen usw."
+  },
+  {
+   "id": "BG.2.2",
+   "f": "bildungsgrundsaetze-nrw-pe",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.2",
+   "text": "Vielfalt der Bewegungserfahrungen"
+  },
+  {
+   "id": "BG.2.2.1",
+   "f": "bildungsgrundsaetze-nrw-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.2.2",
+   "text": "Kinder erleben zahlreiche Bewegungsformen: Laufen, Springen, Rollen, Klettern, Ringen und Raufen, Schaukeln, Werfen, Tanzen, Schwimmen."
+  },
+  {
+   "id": "BG.2.3",
+   "f": "bildungsgrundsaetze-nrw-pe",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.2",
+   "text": "Bewegungsräume gestalten"
+  },
+  {
+   "id": "BG.2.3.7",
+   "f": "bildungsgrundsaetze-nrw-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.2.3",
+   "text": "Kinder erleben den Wechsel von Aktivität und Ruhe."
+  },
+  {
+   "id": "BG.2.4",
+   "f": "bildungsgrundsaetze-nrw-pe",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.2",
+   "text": "Selbstwirksamkeit und Erfolgserlebnisse"
+  },
+  {
+   "id": "BG.2.4.1",
+   "f": "bildungsgrundsaetze-nrw-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.2.4",
+   "text": "Kinder sammeln Erfolgserlebnisse – unabhängig von ihren motorischen Voraussetzungen."
+  },
+  {
+   "id": "BG.2.4.2",
+   "f": "bildungsgrundsaetze-nrw-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.2.4",
+   "text": "Kinder dürfen ihre körperlichen Grenzen ausprobieren und dabei lernen, Unterschiede und Möglichkeiten anderer zu respektieren."
+  },
+  {
+   "id": "BG.2.5",
+   "f": "bildungsgrundsaetze-nrw-pe",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.2",
+   "text": "Partizipation, Kooperation und Gemeinschaft"
+  },
+  {
+   "id": "BG.2.5.1",
+   "f": "bildungsgrundsaetze-nrw-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.2.5",
+   "text": "Kinder gestalten Bewegungsräume aktiv mit, indem sie Materialien kreativ einsetzen oder Bewegungsbaustellen mitentwickeln."
+  },
+  {
+   "id": "BG.3",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "area",
+   "grade": "P",
+   "label": "3",
+   "text": "Körper und Gesundheit"
+  },
+  {
+   "id": "BG.3.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.3",
+   "text": "Wohlbefinden sichern"
+  },
+  {
+   "id": "BG.3.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.3",
+   "text": "Sinneserfahrungen ermöglichen"
+  },
+  {
+   "id": "BG.3.3",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.3",
+   "text": "Gesundheit, Nachhaltigkeit und Umwelt verbinden"
+  },
+  {
+   "id": "BG.3.4",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.3",
+   "text": "Vorsorge treffen"
+  },
+  {
+   "id": "BG.3.4.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.3.4",
+   "text": "Kinder lernen Unfallvermeidung, Erste Hilfe und Hygieneregeln spielerisch kennen."
+  },
+  {
+   "id": "BG.3.5",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.3",
+   "text": "Wissen über den Körper fördern"
+  },
+  {
+   "id": "BG.3.5.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.3.5",
+   "text": "Kinder stellen Fragen zu Körperfunktionen und erhalten altersgerechte Antworten."
+  },
+  {
+   "id": "BG.3.5.4",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.3.5",
+   "text": "Kinder entwickeln durch Projekte und Routinen gesundheitsfördernde Gewohnheiten, z. B. in der Körperhygiene und beim achtsamen Umgang mit dem eigenen Körper."
+  },
+  {
+   "id": "BG.3.5.5",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.3.5",
+   "text": "Kinder erfahren altersangemessen, wie Krankheiten übertragen werden können und welche einfachen Handlungen helfen, sich und andere zu schützen, z. B. regelmäßiges Lüften, Händewaschen sowie Husten und Niesen in die Armbeuge."
+  },
+  {
+   "id": "BG.3.6",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.3",
+   "text": "Ernährung und Esskultur gestalten"
+  },
+  {
+   "id": "BG.3.6.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.3.6",
+   "text": "Kinder beteiligen sich an Auswahl, Zubereitung und Präsentation der Mahlzeiten."
+  },
+  {
+   "id": "BG.3.6.4",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.3.6",
+   "text": "Kinder entscheiden selbst über Mengen und Tempo."
+  },
+  {
+   "id": "BG.3.6.5",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.3.6",
+   "text": "Internationale Esskulturen und vielfältige Gerichte kennenlernen."
+  },
+  {
+   "id": "BG.3.7",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.3",
+   "text": "Kinderschutz und Körpergefühl stärken"
+  },
+  {
+   "id": "BG.3.7.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.3.7",
+   "text": "Kinder entwickeln ein positives Körpergefühl: Sie mögen sich selbst und fühlen sich im eigenen Körper wohl."
+  },
+  {
+   "id": "BG.3.7.5",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.3.7",
+   "text": "Sie lernen, unrealistischen Körperbildern selbstbewusst zu begegnen."
+  },
+  {
+   "id": "BG.4",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "area",
+   "grade": "P",
+   "label": "4",
+   "text": "Gemeinschaft und Demokratie"
+  },
+  {
+   "id": "BG.4.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.4",
+   "text": "Selbstvertrauen und Identität stärken"
+  },
+  {
+   "id": "BG.4.1.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.4.1",
+   "text": "Kinder entwickeln Selbstvertrauen, indem ihre Ideen, Wünsche und Erfahrungen ernst genommen werden."
+  },
+  {
+   "id": "BG.4.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.4",
+   "text": "Gemeinschaft erleben und Verantwortung übernehmen"
+  },
+  {
+   "id": "BG.4.2.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.4.2",
+   "text": "Ältere Kinder übernehmen Patenschaften für Kinder, die neu in die Kita, Kindertagespflege oder Schule gekommen sind."
+  },
+  {
+   "id": "BG.4.2.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.4.2",
+   "text": "Kinder tragen Verantwortung im Alltag (Tischdienst, Blumendienst, Schülervertretung)."
+  },
+  {
+   "id": "BG.4.3",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.4",
+   "text": "Konfliktkultur und Gefühle ausdrücken"
+  },
+  {
+   "id": "BG.4.3.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.4.3",
+   "text": "Kinder lernen, Konflikte gewaltfrei zu lösen und Kompromisse auszuhandeln, beispielsweise auch in Streitschlichterprogrammen."
+  },
+  {
+   "id": "BG.4.3.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.4.3",
+   "text": "Sie üben, Argumente vorzubringen und anderen zuzuhören."
+  },
+  {
+   "id": "BG.4.4",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.4",
+   "text": "Vielfalt und interkulturelle Begegnungen"
+  },
+  {
+   "id": "BG.4.4.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.4.4",
+   "text": "Kinder lernen verschiedene Bräuche, Sprachen, Feiertage und Lebensweisen kennen."
+  },
+  {
+   "id": "BG.4.5",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.4",
+   "text": "Partizipation und Mitbestimmung"
+  },
+  {
+   "id": "BG.4.5.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.4.5",
+   "text": "Kinder entwickeln gemeinsam Regeln für die Gruppe und gestalten den Tagesablauf und die Räume mit."
+  },
+  {
+   "id": "BG.4.5.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.4.5",
+   "text": "Sie nehmen an Kinderkonferenzen, Gruppendiskussionen oder Erzählkreisen teil."
+  },
+  {
+   "id": "BG.4.6",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.4",
+   "text": "Demokratische Strukturen erfahren"
+  },
+  {
+   "id": "BG.4.6.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.4.6",
+   "text": "Kinder wirken in Kita- und Klassenräten oder Schulparlamenten mit."
+  },
+  {
+   "id": "BG.4.6.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.4.6",
+   "text": "Sie lernen, Themen vorzubereiten, Ergebnisse festzuhalten und Beschlüsse transparent zu machen."
+  },
+  {
+   "id": "BG.5",
+   "f": "bildungsgrundsaetze-nrw-arts",
+   "kind": "area",
+   "grade": "P",
+   "label": "5",
+   "text": "Kulturelle Bildung"
+  },
+  {
+   "id": "BG.5.1",
+   "f": "bildungsgrundsaetze-nrw-arts",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.5",
+   "text": "Wahrnehmung schärfen und Eindrücke sammeln"
+  },
+  {
+   "id": "BG.5.1.1",
+   "f": "bildungsgrundsaetze-nrw-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.5.1",
+   "text": "Kinder erweitern ihren Wahrnehmungshorizont und stärken ihre Aufmerksamkeit durch sinnesanregende Impulse."
+  },
+  {
+   "id": "BG.5.1.2",
+   "f": "bildungsgrundsaetze-nrw-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.5.1",
+   "text": "Kinder stellen Farben aus Naturmaterialien her, erraten Geräusche oder experimentieren mit einem Regenstab."
+  },
+  {
+   "id": "BG.5.1.3",
+   "f": "bildungsgrundsaetze-nrw-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.5.1",
+   "text": "Sie untersuchen, wie sich Ton, Holz oder Stoffe anfühlen und welche Spuren sie hinterlassen."
+  },
+  {
+   "id": "BG.5.1.4",
+   "f": "bildungsgrundsaetze-nrw-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.5.1",
+   "text": "Sie probieren Instrumente aus – vom Glockenspiel bis zur Trommel, Gitarre oder der selbst gebauten Cajon."
+  },
+  {
+   "id": "BG.5.1.5",
+   "f": "bildungsgrundsaetze-nrw-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.5.1",
+   "text": "Sie lernen Noten als Ordnungssystem für Musik kennen und experimentieren selbst damit."
+  },
+  {
+   "id": "BG.5.1.6",
+   "f": "bildungsgrundsaetze-nrw-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.5.1",
+   "text": "Kinder fotografieren, was sie spannend finden, oder nehmen Geräusche mit einem Aufnahmegerät auf. Sie erkunden dabei auf kreative Weise ihre Umgebung und machen vielleicht sogar ihre Kunst im öffentlichen Raum sichtbar."
+  },
+  {
+   "id": "BG.5.1.7",
+   "f": "bildungsgrundsaetze-nrw-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.5.1",
+   "text": "Sie hören Musik verschiedener Musikstile und -richtungen sowie aus unterschiedlichen Kulturen, beschreiben ihre Eindrücke und tauschen sich darüber aus."
+  },
+  {
+   "id": "BG.5.2",
+   "f": "bildungsgrundsaetze-nrw-arts",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.5",
+   "text": "Kreativität entfalten und Ausdruck erweitern"
+  },
+  {
+   "id": "BG.5.2.2",
+   "f": "bildungsgrundsaetze-nrw-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.5.2",
+   "text": "Sie malen großflächig auf Papierbahnen, formen Figuren aus Ton oder lassen im Upcycling-Projekt aus ungenutzten Materialien etwas Neues entstehen."
+  },
+  {
+   "id": "BG.5.2.6",
+   "f": "bildungsgrundsaetze-nrw-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.5.2",
+   "text": "Kinder singen gemeinsam, sodass ein verbindendes Erlebnis entsteht."
+  },
+  {
+   "id": "BG.5.2.7",
+   "f": "bildungsgrundsaetze-nrw-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.5.2",
+   "text": "Sie erfinden eigene Melodien und Geschichten, probieren Rhythmen auf Trommeln oder mit Bodypercussion aus."
+  },
+  {
+   "id": "BG.5.2.8",
+   "f": "bildungsgrundsaetze-nrw-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.5.2",
+   "text": "Kinder tanzen frei zur Musik oder führen kleine Szenen mit Kostümen auf, die sie selbst entworfen haben."
+  },
+  {
+   "id": "BG.5.2.9",
+   "f": "bildungsgrundsaetze-nrw-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.5.2",
+   "text": "Sie machen Fotos, nehmen Videos auf oder gestalten digitale Bilder."
+  },
+  {
+   "id": "BG.5.2.10",
+   "f": "bildungsgrundsaetze-nrw-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.5.2",
+   "text": "Kinder zeigen ihre Werke in Ausstellungen, präsentieren Lieder oder kleine Theaterszenen."
+  },
+  {
+   "id": "BG.5.2.11",
+   "f": "bildungsgrundsaetze-nrw-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.5.2",
+   "text": "Sie lernen Lieder und Tänze aus verschiedenen Kulturen kennen und bringen eigene Traditionen ein."
+  },
+  {
+   "id": "BG.5.3",
+   "f": "bildungsgrundsaetze-nrw-arts",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.5",
+   "text": "Freiräume nutzen und Prozesse gestalten"
+  },
+  {
+   "id": "BG.5.3.2",
+   "f": "bildungsgrundsaetze-nrw-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.5.3",
+   "text": "Kinder matschen, kleben, schmieren, bauen, skizzieren und modellieren, ohne dass ein fertiges Produkt erwartet wird."
+  },
+  {
+   "id": "BG.5.3.3",
+   "f": "bildungsgrundsaetze-nrw-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.5.3",
+   "text": "Sie nehmen sich Zeit, eine Idee nach ihrem eigenen Rhythmus auszuprobieren, und sind in möglichst vielen Phasen aktiv an der Ausgestaltung beteiligt."
+  },
+  {
+   "id": "BG.5.3.5",
+   "f": "bildungsgrundsaetze-nrw-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.5.3",
+   "text": "Kinder wählen Materialien selbst aus und kombinieren sie auf ihre Weise."
+  },
+  {
+   "id": "BG.5.3.6",
+   "f": "bildungsgrundsaetze-nrw-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.5.3",
+   "text": "Sie wiederholen Tätigkeiten so oft, bis sie zufrieden sind oder etwas Neues entdecken."
+  },
+  {
+   "id": "BG.5.4",
+   "f": "bildungsgrundsaetze-nrw-arts",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.5",
+   "text": "Impulse aufnehmen und gemeinsam gestalten"
+  },
+  {
+   "id": "BG.5.4.3",
+   "f": "bildungsgrundsaetze-nrw-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.5.4",
+   "text": "Kinder besuchen Künstlerinnen und Künstler in ihrem Atelier und führen dort Projekte durch."
+  },
+  {
+   "id": "BG.6",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "area",
+   "grade": "P",
+   "label": "6",
+   "text": "Religion und Werteorientierung"
+  },
+  {
+   "id": "BG.6.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.6",
+   "text": "Sinnfragen und Philosophieren mit Kindern"
+  },
+  {
+   "id": "BG.6.1.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.6.1",
+   "text": "Sie erleben, dass sie Fragen nach Anfang und Ende, Glück, Leid, Tod, Freiheit, Fairness und Zusammenleben stellen können."
+  },
+  {
+   "id": "BG.6.1.3",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.6.1",
+   "text": "Kinder philosophieren im Gesprächskreis, mit Denkzeit, einer Fragebox oder Impulskarten; Gedanken werden sichtbar gemacht (z. B. durch eine Mindmap oder ein Bodenbild)."
+  },
+  {
+   "id": "BG.6.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.6",
+   "text": "Vielfalt und Pluralität sichtbar machen"
+  },
+  {
+   "id": "BG.6.2.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.6.2",
+   "text": "Kinder lernen unterschiedliche Religionen, Weltanschauungen und kulturelle Traditionen kennen und begegnen ihnen mit Respekt."
+  },
+  {
+   "id": "BG.6.2.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.6.2",
+   "text": "Kinder erfahren, dass es unterschiedliche Antworten auf die großen Fragen des Lebens gibt – religiöse, aber auch ethische oder humanistische."
+  },
+  {
+   "id": "BG.6.2.3",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.6.2",
+   "text": "Kinder bringen Symbole oder Gegenstände von zu Hause mit und erklären ihre Bedeutung."
+  },
+  {
+   "id": "BG.6.3",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.6",
+   "text": "Rituale, Symbole und Jahreslauf"
+  },
+  {
+   "id": "BG.6.3.3",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.6.3",
+   "text": "Kinder lernen unterschiedliche Feste kennen (z. B. Erntedank, Ostern, Weihnachten, Ramadan, Chanukka, Diwali) – unabhängig davon, ob sie selbst diese Feste feiern. Sie sprechen aber auch über nicht religiöse Rituale (Geburtstage, Willkommens- und Abschiedsfeiern, Kinderkonferenzen). Ihre Bedeutung wird kindgerecht erklärt, Unterschiede und Gemeinsamkeiten werden besprochen."
+  },
+  {
+   "id": "BG.6.4",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.6",
+   "text": "Werte, Regeln und faires Miteinander (Ethik und Demokratie)"
+  },
+  {
+   "id": "BG.6.4.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.6.4",
+   "text": "Kinder handeln fair, übernehmen Verantwortung und üben Mitgefühl."
+  },
+  {
+   "id": "BG.6.4.3",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.6.4",
+   "text": "Kinder verabreden Regeln gemeinsam, visualisieren diese und erproben Konfliktlösestrategien, z. B. im Rahmen von Kinderkonferenzen oder Klassenrat."
+  },
+  {
+   "id": "BG.6.4.4",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.6.4",
+   "text": "Kinder gestalten Solidaritätsprojekte (z. B. Nachbarschaftshilfe oder Spendenaktionen)."
+  },
+  {
+   "id": "BG.6.5",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.6",
+   "text": "Spiritualität, Stille und persönliche Ausdrucksformen"
+  },
+  {
+   "id": "BG.6.5.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.6.5",
+   "text": "Kinder finden kindgerechte Rückzugsorte für Ruhe, Stille und persönliche Besinnung, die sie freiwillig nutzen können. Je nach eigener Prägung können sie diese Orte individuell für sich entdecken, z. B. zum Entspannen, Nachdenken oder auch für persönliche Ausdrucksformen."
+  },
+  {
+   "id": "BG.6.5.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.6.5",
+   "text": "Kinder äußern eigene Bilder und Vorstellungen (z. B. zu Gott, zur Transzendenz oder zur Naturverbundenheit) in Sprache, Bild, Musik und Spiel."
+  },
+  {
+   "id": "BG.6.6",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.6",
+   "text": "Orte, Begegnungen und Netzwerke"
+  },
+  {
+   "id": "BG.6.6.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.6.6",
+   "text": "Kinder lernen Orte kennen, die für Menschen weltanschaulich, kulturell oder religiös von Bedeutung sind (z. B. Kirchen, Moscheen, Synagogen, Tempel, Gedenkorte)."
+  },
+  {
+   "id": "BG.6.6.3",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.6.6",
+   "text": "Kinder lernen Lieder und Reime aus verschiedenen Kulturen kennen und gestalten daraus kleine Aufführungen."
+  },
+  {
+   "id": "BG.6.7",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.6",
+   "text": "Professionelle Haltung und Reflexion der Fachkräfte"
+  },
+  {
+   "id": "BG.7",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "area",
+   "grade": "P",
+   "label": "7",
+   "text": "Mathematik"
+  },
+  {
+   "id": "BG.7.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.7",
+   "text": "Zahl und Operation"
+  },
+  {
+   "id": "BG.7.1.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.1",
+   "text": "Kinder zählen Dinge in ihrer Umgebung, vergleichen Mengen und teilen gerecht auf."
+  },
+  {
+   "id": "BG.7.1.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.1",
+   "text": "Kinder entdecken kleine Mengen auf einen Blick und lernen, dass eine Zahl aus verschiedenen Teilen zusammengesetzt sein kann."
+  },
+  {
+   "id": "BG.7.1.3",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.1",
+   "text": "Kinder suchen Zahlen in ihrer Umwelt (z. B. auf Uhren, Hausnummern, Kalendern)."
+  },
+  {
+   "id": "BG.7.1.4",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.1",
+   "text": "Kinder erleben Zahlen in Spielen, Reimen und Geschichten."
+  },
+  {
+   "id": "BG.7.1.5",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.1",
+   "text": "Kinder nutzen digitale Werkzeuge, um Zahlen spielerisch darzustellen oder zu erkunden und um Spielstände, gemeinsame Vorhaben oder Planungen übersichtlich zu machen (z. B. Tabellen, Notizen, Apps)."
+  },
+  {
+   "id": "BG.7.1.6",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.1",
+   "text": "Kinder planen gemeinsam Vorhaben (z. B. Snacks, Turnier, Ausflug) und nutzen Zahlen, um Mengen, Zeiten oder Beiträge abzusprechen."
+  },
+  {
+   "id": "BG.7.1.7",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.1",
+   "text": "Kinder knobeln, tricksen und testen Strategien (z. B. bei Kartenspielen, Logikspielen, Escape-Rätseln) und erklären sich gegenseitig ihre Ideen."
+  },
+  {
+   "id": "BG.7.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.7",
+   "text": "Größen und Messen"
+  },
+  {
+   "id": "BG.7.2.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.2",
+   "text": "Kinder vergleichen Längen, Gewichte, Zeiten und Mengen im Alltag."
+  },
+  {
+   "id": "BG.7.2.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.2",
+   "text": "Kinder nutzen (Alltags-)Materialien als Messinstrumente (z. B. Buntstifte oder Bausteine) und entwickeln Vorstellungen davon, wie Größen verglichen und gemessen werden können."
+  },
+  {
+   "id": "BG.7.2.3",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.2",
+   "text": "Kinder nutzen Messinstrumente wie Waage, Lineal, Messbecher oder Uhr – auch in digitaler Form."
+  },
+  {
+   "id": "BG.7.2.4",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.2",
+   "text": "Kinder erproben Messinstrumente und entwickeln „Messregeln“ für die Gruppe (Wie messen wir fair? Was zählt als genau genug?)."
+  },
+  {
+   "id": "BG.7.2.5",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.2",
+   "text": "Kinder erleben Entfernungen und Geschwindigkeiten, z. B. beim Messen von Wegen oder beim Beobachten von Bewegungen."
+  },
+  {
+   "id": "BG.7.2.6",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.2",
+   "text": "Kinder machen Erfahrungen mit Geld im Spiel oder beim Einkaufen."
+  },
+  {
+   "id": "BG.7.2.7",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.2",
+   "text": "Kinder gestalten Dinge praktisch (Werkstatt, Reparatur, Basteln, Nähen, Bauen) und erleben dabei Längen, Flächen, Materialverbrauch und Gewichte."
+  },
+  {
+   "id": "BG.7.2.8",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.2",
+   "text": "Kinder schätzen Größen mithilfe vertrauter Dinge, z. B. einer Milchpackung für einen Liter, der eigenen Handspanne oder Fußlänge."
+  },
+  {
+   "id": "BG.7.2.9",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.2",
+   "text": "Kinder erfahren, dass sich Größen aus einzelnen Einheiten zusammensetzen und auf unterschiedliche Weise darstellen und vergleichen lassen."
+  },
+  {
+   "id": "BG.7.3",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.7",
+   "text": "Raum und Form"
+  },
+  {
+   "id": "BG.7.3.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.3",
+   "text": "Kinder erfahren und beschreiben Raum-Lage-Beziehungen (oben, unten, rechts, links)."
+  },
+  {
+   "id": "BG.7.3.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.3",
+   "text": "Kinder erkennen geometrische Grundformen und finden sie in ihrer Umwelt wieder."
+  },
+  {
+   "id": "BG.7.3.3",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.3",
+   "text": "Kinder probieren aus, wie sich Formen verändern lassen – sie drehen, falten oder spiegeln sie."
+  },
+  {
+   "id": "BG.7.3.4",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.3",
+   "text": "Kinder entwerfen und bauen eigene Räume, Parcours oder Bauwerke."
+  },
+  {
+   "id": "BG.7.3.5",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.3",
+   "text": "Kinder erstellen Pläne und Karten für andere (Schatzsuche, Rallye, Schulhofplan, Raumplan) und testen, ob sie „lesbar“ sind."
+  },
+  {
+   "id": "BG.7.3.6",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.3",
+   "text": "Kinder dokumentieren ihre Bauwerke und Muster auch digital mit Fotos oder Zeichenprogrammen."
+  },
+  {
+   "id": "BG.7.4",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.7",
+   "text": "Daten und Zufall"
+  },
+  {
+   "id": "BG.7.4.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.4",
+   "text": "Kinder sammeln Informationen aus ihrem Alltag, z. B. wer anwesend ist oder wer welche Farben und Tiere besonders mag."
+  },
+  {
+   "id": "BG.7.4.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.4",
+   "text": "Kinder ordnen sich nach ihren Antworten, z. B. „Wer mag lieber Äpfel, wer lieber Birnen?“, und machen Gemeinsamkeiten und Unterschiede sichtbar."
+  },
+  {
+   "id": "BG.7.4.3",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.4",
+   "text": "Kinder stellen Daten grafisch dar, z. B. mit Bauklötzen, Symbolkarten oder digitalen Hilfen."
+  },
+  {
+   "id": "BG.7.4.4",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.4",
+   "text": "Kinder machen Umfragen zu Themen, die sie wirklich interessieren (Spiele, Musik, Pausenangebote) und nutzen Ergebnisse für Entscheidungen im Gruppengeschehen."
+  },
+  {
+   "id": "BG.7.4.5",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.4",
+   "text": "Kinder erleben Zufall in Spielen mit Würfeln oder Karten und überlegen gemeinsam, welche Ereignisse häufiger vorkommen können."
+  },
+  {
+   "id": "BG.7.4.6",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.4",
+   "text": "Kinder beobachten und vergleichen Entwicklungen im Alltag (Bibliotheksausleihe, Lieblingsspiele, Wetter, Bewegung) und erzählen Daten als Geschichte."
+  },
+  {
+   "id": "BG.7.5",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.7",
+   "text": "Muster und Strukturen"
+  },
+  {
+   "id": "BG.7.5.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.5",
+   "text": "Kinder entdecken, beschreiben und setzen Muster fort oder erfinden eigene."
+  },
+  {
+   "id": "BG.7.5.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.5",
+   "text": "Kinder experimentieren mit Musik, Rhythmus, Bewegung oder Coding/ Robotik und entdecken wiederkehrende Muster („Wenn-dann“, Schleifen, Sequenzen)."
+  },
+  {
+   "id": "BG.7.5.3",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.5",
+   "text": "Kinder nutzen Materialien in verschiedenen Farben, Formen und Größen, um Muster zu legen und Strukturen sichtbar zu machen."
+  },
+  {
+   "id": "BG.7.5.4",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.5",
+   "text": "Kinder erkennen Abläufe und Rhythmen im Alltag (Tagesplan, Woche, Jahreszeiten, Geburtstage)."
+  },
+  {
+   "id": "BG.7.5.5",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.5",
+   "text": "Kinder dokumentieren Muster in ihrer Umgebung und nutzen dabei auch digitale Werkzeuge."
+  },
+  {
+   "id": "BG.7.5.6",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.5",
+   "text": "Kinder entwickeln Ordnungssysteme, Codes oder Regeln (für Material, Turniere, Tauschsysteme) und testen, ob sie praktikabel sind."
+  },
+  {
+   "id": "BG.7.5.7",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.7.5",
+   "text": "Kinder erstellen Statistiken, Grafiken und Schaubilder."
+  },
+  {
+   "id": "BG.7.6",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.7",
+   "text": "Professionelle Haltung der Fach- und Lehrkräfte"
+  },
+  {
+   "id": "BG.8",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "area",
+   "grade": "P",
+   "label": "8",
+   "text": "Naturwissenschaft und Technik"
+  },
+  {
+   "id": "BG.8.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.8",
+   "text": "Beobachten und Staunen"
+  },
+  {
+   "id": "BG.8.1.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.8.1",
+   "text": "Vorgänge in der Natur wahrnehmen: Pflanzenwachstum, Tiere, Jahreszeiten, Regenbogen."
+  },
+  {
+   "id": "BG.8.1.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.8.1",
+   "text": "Unterschiede und Veränderungen beobachten, z. B. Wasser gefriert oder Metall rostet."
+  },
+  {
+   "id": "BG.8.1.3",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.8.1",
+   "text": "Langzeitbeobachtungen durchführen, z. B. einen Baum über Monate hinweg und über die Jahreszeiten begleiten."
+  },
+  {
+   "id": "BG.8.1.4",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.8.1",
+   "text": "Digitale Hilfsmittel nutzen: Mikroskope, Endoskope, Apps für Sternenkarten."
+  },
+  {
+   "id": "BG.8.1.5",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.8.1",
+   "text": "Beobachtungen in Zeichnungen, Fotos oder Videos festhalten."
+  },
+  {
+   "id": "BG.8.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.8",
+   "text": "Fragen stellen und Hypothesen entwickeln"
+  },
+  {
+   "id": "BG.8.2.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.8.2",
+   "text": "Eigene Fragen formulieren, z. B.: „Warum schwimmt Holz, Metall aber nicht?“."
+  },
+  {
+   "id": "BG.8.2.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.8.2",
+   "text": "Hypothesen bilden und einfache Wenn-dann-Beziehungen herstellen."
+  },
+  {
+   "id": "BG.8.2.3",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.8.2",
+   "text": "In Forscherdialogen Hypothesen ausdrücken, vergleichen und weiterentwickeln."
+  },
+  {
+   "id": "BG.8.2.4",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.8.2",
+   "text": "Digitale Medien einsetzen, z. B. Sprachaufnahmen oder Pinnwände für Hypothesen."
+  },
+  {
+   "id": "BG.8.3",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.8",
+   "text": "Experimentieren und Erforschen"
+  },
+  {
+   "id": "BG.8.3.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.8.3",
+   "text": "Alltagsnahe Versuche durchführen: Wasser gefrieren lassen, Salz lösen, Sand mit Wasser mischen."
+  },
+  {
+   "id": "BG.8.3.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.8.3",
+   "text": "Die Küche als Labor nutzen: bei Koch- oder Backaktivitäten messen, wiegen und beobachten, wie Teig aufgeht."
+  },
+  {
+   "id": "BG.8.3.3",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.8.3",
+   "text": "Mit Alltagsmaterialien experimentieren: Spiegel, Taschenlampen, Bauklötze."
+  },
+  {
+   "id": "BG.8.3.4",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.8.3",
+   "text": "Digitale Werkzeuge erproben: Geräuschpegel-Apps, Thermometer-Apps, digitale Mikroskope."
+  },
+  {
+   "id": "BG.8.3.5",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.8.3",
+   "text": "Ergebnisse dokumentieren, z. B. mit Fotos oder in Forscherheften."
+  },
+  {
+   "id": "BG.8.4",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.8",
+   "text": "Konstruieren und Erfinden"
+  },
+  {
+   "id": "BG.8.4.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.8.4",
+   "text": "Mit Bau- und Konstruktionsmaterialien Türme oder Rampen bauen."
+  },
+  {
+   "id": "BG.8.4.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.8.4",
+   "text": "Eigene Erfindungen mit Baukästen oder Alltagsmaterialien entwickeln."
+  },
+  {
+   "id": "BG.8.4.3",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.8.4",
+   "text": "Alte Geräte auseinandernehmen, einfache Musikinstrumente herstellen."
+  },
+  {
+   "id": "BG.8.5",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.8",
+   "text": "Dokumentieren und Reflektieren"
+  },
+  {
+   "id": "BG.8.5.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.8.5",
+   "text": "Beobachtungen und Ergebnisse in Zeichnungen, Fotos oder Videos festhalten."
+  },
+  {
+   "id": "BG.8.5.3",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.8.5",
+   "text": "Bisherige Regeln und Annahmen von beobachtbaren Phänomenen hinterfragen und eigene Thesen entwickeln."
+  },
+  {
+   "id": "BG.9",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "area",
+   "grade": "P",
+   "label": "9",
+   "text": "Umwelt und Nachhaltigkeit"
+  },
+  {
+   "id": "BG.9.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.9",
+   "text": "Natur erfahren und Lebensräume pflegen"
+  },
+  {
+   "id": "BG.9.1.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.9.1",
+   "text": "Kinder erleben Natur unmittelbar, indem sie naturnahe Außengelände mit Beeten, Wildwiesen, Kräuterecken, Streuobstwiesen oder Komposthaufen mitgestalten und pflegen."
+  },
+  {
+   "id": "BG.9.1.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.9.1",
+   "text": "Sie nehmen an regelmäßigen Waldtagen oder Waldwochen teil und lernen das Ökosystem Wald kennen."
+  },
+  {
+   "id": "BG.9.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.9",
+   "text": "Kreisläufe und Ressourcen verstehen"
+  },
+  {
+   "id": "BG.9.2.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.9.2",
+   "text": "Kinder erfahren natürliche Lebenszyklen durch Projekte zum Säen, Wachsen, Pflegen und Ernten im Jahresverlauf. Hierfür werden auch Kooperationen mit regionalen Landwirtschaftsbetrieben genutzt."
+  },
+  {
+   "id": "BG.9.2.4",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.9.2",
+   "text": "Kinder untersuchen die Bedeutung von Strom und werden zu Stromdetektiven, probieren Geräte ohne Strom aus, kochen gemeinsam auf offenem Feuer."
+  },
+  {
+   "id": "BG.9.3",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.9",
+   "text": "Verantwortung und nachhaltiges Handeln im Alltag"
+  },
+  {
+   "id": "BG.9.3.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.9.3",
+   "text": "Kinder üben Mülltrennung und Müllvermeidung ein und lernen unterschiedliche Abfallstoffe kennen."
+  },
+  {
+   "id": "BG.9.3.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.9.3",
+   "text": "Sie reparieren Alltagsgegenstände, Spielsachen oder Fahrräder („Repair-Café“) und erproben Upcycling-Ideen. Dabei können Eltern hilfreiche Unterstützung bieten."
+  },
+  {
+   "id": "BG.9.3.3",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.9.3",
+   "text": "Kinder lernen einen artgerechten, respektvollen und ethisch reflektierten Umgang mit Tieren und Pflanzen kennen, z. B. beim Beobachten, Pflegen und Versorgen von Lebewesen."
+  },
+  {
+   "id": "BG.9.4",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.9",
+   "text": "Umwelt und Gesellschaft erkunden"
+  },
+  {
+   "id": "BG.9.4.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.9.4",
+   "text": "Kinder vergleichen Lebenswelten von Stadt und Land und beobachten Veränderungen im Stadtteil."
+  },
+  {
+   "id": "BG.9.5",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.9",
+   "text": "Forschen, reflektieren und gestalten"
+  },
+  {
+   "id": "BG.9.5.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.9.5",
+   "text": "Kinder nutzen Lupen, Ferngläser oder Mikroskope zur Beobachtung."
+  },
+  {
+   "id": "BG.9.5.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.9.5",
+   "text": "Sie dokumentieren Entwicklungen (z. B. das Wachstum von Pflanzen oder Tieren) mit Zeichnungen, Tabellen, Fotos oder Videos."
+  },
+  {
+   "id": "BG.10",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "area",
+   "grade": "P",
+   "label": "10",
+   "text": "Medien und digitale Bildung"
+  },
+  {
+   "id": "BG.10.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.10",
+   "text": "Kreativität und Ausdruck"
+  },
+  {
+   "id": "BG.10.1.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.10.1",
+   "text": "Kinder gestalten eigene Medienprodukte wie Trickfilme, Hörspiele, Videos oder digitale Bücher."
+  },
+  {
+   "id": "BG.10.1.3",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.10.1",
+   "text": "Kinder experimentieren mit Licht und Farben. Overheadprojektoren oder Beamer schaffen besondere Lichtsituationen, in denen Kinder kreativ mit Farben, transparenten Objekten oder Schattenbildern experimentieren können."
+  },
+  {
+   "id": "BG.10.1.4",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.10.1",
+   "text": "Kinder gestalten Klang- und Geräuschwelten, z. B. durch Apps oder Aufnahmegeräte, und setzen sie kreativ ein."
+  },
+  {
+   "id": "BG.10.2",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.10",
+   "text": "Reflexion und kritischer Umgang"
+  },
+  {
+   "id": "BG.10.2.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.10.2",
+   "text": "Kinder sehen und hören genau hin und setzen sich bewusst mit Medieninhalten auseinander."
+  },
+  {
+   "id": "BG.10.2.4",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.10.2",
+   "text": "Kinder sprechen über ihre Vorlieben, Mediengewohnheiten und Erfahrungen, ohne dabei bewertet zu werden."
+  },
+  {
+   "id": "BG.10.2.6",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.10.2",
+   "text": "Kinder lernen altersgerecht, persönliche Daten und Aufnahmen zu schützen. Sie erfahren, dass Fotos, Videos, Tonaufnahmen oder Namen nicht ohne Zustimmung verwendet oder weitergegeben werden dürfen."
+  },
+  {
+   "id": "BG.10.3",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.10",
+   "text": "Weltaneignung und Lernen"
+  },
+  {
+   "id": "BG.10.3.7",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.10.3",
+   "text": "Kinder erkunden die Geheimnisse der Technik durch das Auseinandernehmen alter Geräte."
+  },
+  {
+   "id": "BG.10.4",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.10",
+   "text": "Dokumentation und Erinnerung"
+  },
+  {
+   "id": "BG.10.4.1",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.10.4",
+   "text": "Kinder halten Alltagserfahrungen medial fest, z. B. durch Fotos oder Videos."
+  },
+  {
+   "id": "BG.10.4.4",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "BG.10.4",
+   "text": "Kinder nutzen digitale Fotografie, um Entwicklungsprozesse oder Projekte zu dokumentieren, z. B. das Wachstum einer Pflanze."
+  },
+  {
+   "id": "BG.10.5",
+   "f": "bildungsgrundsaetze-nrw",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "BG.10",
+   "text": "Teilhabe und Gemeinschaft"
   }
  ]
 }

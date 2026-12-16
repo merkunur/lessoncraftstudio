@@ -76,7 +76,7 @@ MODES.samlar = (lv, rng) => {
   }
   if (lv === 2) {
     const rows = sortRows(6);
-    return { html: page(tickPart(86, 56), N.part(2, 'Är det ett löv eller ett frö? Kryssa.'), N.sortTable({ cols: b.FYND_COLS, rows, colW: 150, rowH: 58, figSize: 48 }), safe),
+    return { html: page(tickPart(86, 56), N.part(2, 'Är det ett löv, ett frö eller en kotte? Kryssa.'), N.sortTable({ cols: b.FYND_COLS, rows, colW: 150, rowH: 58, figSize: 48 }), safe),
       meta: { sort: rows.map((r) => r.text) },
       extraPages: [tp('Samlarblad', [{ text: 'Efter promenaden sorterar barnen fynden i två grupper: löv och sådant som har frön i sig (frön, nötter och kottar).' }, facit(rows.map((r) => `${r.text}: ${b.FYND_COLS[r.key]}`).join(' · ')), { label: 'Säkerhet', text: 'Barnen plockar inga svampar och smakar inte på bär.' }])] };
   }
@@ -84,7 +84,7 @@ MODES.samlar = (lv, rng) => {
   const trees = ['lönn', 'ek', 'tall', 'kastanjeträd'];
   const lefts = order(rng, trees.map((t) => rng.shuffle(all.filter((x) => x.tree === t))[0]));
   const rights = order(rng, trees.slice());
-  return { html: page(N.part(1, 'Är det ett löv eller ett frö? Kryssa.'), N.sortTable({ cols: b.FYND_COLS, rows, colW: 150, rowH: 56, figSize: 48 }),
+  return { html: page(N.part(1, 'Är det ett löv, ett frö eller en kotte? Kryssa.'), N.sortTable({ cols: b.FYND_COLS, rows, colW: 150, rowH: 56, figSize: 48 }),
     N.part(2, 'Vilket träd kommer det från? Dra streck.'), N.matchBoard({ lefts: lefts.map((x) => ({ f: x.f })), rights: rights.map((t) => ({ text: t })), key: lefts.map((x) => rights.indexOf(x.tree)), cardW: 250, rightW: 200, cardH: 62, figSize: 50, gap: 8 }), safe),
   meta: { sort: rows.map((r) => r.text), match: lefts.map((x) => x.text) },
   extraPages: [tp('Samlarblad', [{ text: 'Barnen sorterar fynden och drar streck från varje fynd till trädet det kommer från. Prata om hur barnen vet det.' }, facit(rows.map((r) => `${r.text}: ${b.FYND_COLS[r.key]}`).join(' · ') + ' · ' + lefts.map((x) => `${x.text}: ${x.tree}`).join(' · ')), { label: 'Säkerhet', text: 'Barnen plockar inga svampar och smakar inte på bär.' }])] };
@@ -174,7 +174,9 @@ MODES.svamp = (lv, rng) => {
   const diagram = numbered('svamp', lv === 3 ? 156 : 190, [[50, 22], [50, 52], [50, 80]]);
   const ix = order(rng, keys.map((k) => k - 1));
   const left = lv === 1 ? wordNum(ix.map((i) => b.SVAMP_DELAR[i]), ix.map((i) => keys[i]), 'd', 300) : `<div style="display:flex;flex-direction:column;gap:10px;width:420px">${b.SVAMP_DELAR.map((_, i) => N.field(String(i + 1), 420, lv === 3 ? 40 : 46, 28)).join('')}${bank(ix.map((i) => b.SVAMP_DELAR[i]), 420)}</div>`;
-  const rows = pick(rng, b.SVAMP_SORT, lv === 3 ? 4 : 5, (x) => x.k, [0, 1], 2).map((x) => ({ f: x.f, text: x.text, key: x.k }));
+  const picked = pick(rng, b.SVAMP_SORT, lv === 3 ? 4 : 5, (x) => x.k, [0, 1], b.SVAMP_MIN || 2);
+  // opt-in (German page): the four or five things in a free order, so that no one answer shape comes back on most copies
+  const rows = (b.SVAMP_SHUFFLE ? rng.shuffle(picked.slice()) : picked).map((x) => ({ f: x.f, text: x.text, key: x.k }));
   const why = lv === 3 ? N.part(3, 'Varför smakar man aldrig på en svamp man hittar? Skriv.') + N.writeRows(2, W, 42) : '';
   return { html: page(N.part(1, lv === 1 ? 'Skriv rätt siffra vid ordet.' : 'Skriv svampens delar.'), N.rowOf(diagram + left, 24, 'align-items:center;justify-content:center'),
     N.part(2, 'Är det en svamp eller en växt? Kryssa.'), N.sortTable({ cols: ['svamp', 'växt'], rows, colW: 130, rowH: lv === 3 ? 58 : 64, figSize: lv === 3 ? 52 : 58 }), why, N.safety('Titta, rör inte, smaka aldrig på svamp.')),
@@ -221,9 +223,10 @@ MODES.tallrik = (lv, rng) => {
 
 // G1-772 Djurspår i snön (drawings: the hare and the squirrel)
 MODES.spar = (lv, rng) => {
-  const b = B(), n = { 1: 4, 2: 6, 3: 4 }[lv];
+  // b.SPAR_LAYOUT (only the German page sets it, 2026-12-16): its own number of tracks and card size a level
+  const b = B(), L = b.SPAR_LAYOUT || {}, n = (L.n || { 1: 4, 2: 6, 3: 4 })[lv];
   const lefts = order(rng, take(rng, b.SPAR, n)), rights = order(rng, lefts.slice());
-  const mb = N.matchBoard({ lefts: lefts.map((x) => ({ f: x.spar })), rights: rights.map((x) => ({ f: x.f, text: x.djur, key: x.djur })), key: lefts.map((x) => rights.indexOf(x)), cardW: 200, rightW: 250, cardH: { 1: 112, 2: 100, 3: 100 }[lv], figSize: { 1: 96, 2: 86, 3: 84 }[lv], gap: 10 });
+  const mb = N.matchBoard({ lefts: lefts.map((x) => ({ f: x.spar })), rights: rights.map((x) => ({ f: x.f, text: x.djur, key: x.djur })), key: lefts.map((x) => rights.indexOf(x)), cardW: 200, rightW: 250, cardH: (L.cardH || { 1: 112, 2: 100, 3: 100 })[lv], figSize: (L.figSize || { 1: 96, 2: 86, 3: 84 })[lv], gap: 10 });
   const tail = lv === 3 ? N.part(2, 'Välj ett spår. Vart tror du att djuret var på väg? Skriv.') + N.writeRows(2, W, 42) : lv === 1 ? N.part(2, 'Rita ett spår du har sett på skolgården.') + fill('') : '';
   return { html: page(N.part(1, 'Vem har gått här? Dra streck från spåret till djuret.'), mb, tail), meta: { spar: lefts.map((x) => x.djur), slots: lefts.filter((x) => x.f.slot).map((x) => x.f.slot) },
     extraPages: [tp('Spår i snön', [{ text: 'Rävens tassavtryck går på en rak rad. Hunden går hit och dit. Haren hoppar: de stora bakfötterna hamnar framför de små framfötterna. Rådjuret har klövar i två delar. Ekorren hoppar med fötterna bredvid varandra. Fågeln har tre tår framåt och en bakåt.' }, facit(lefts.map((x, i) => `spår ${i + 1}: ${x.djur}`).join(' · '))])] };

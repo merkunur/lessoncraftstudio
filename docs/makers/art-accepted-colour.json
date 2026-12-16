@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings the owner accepted (round 10; tools/colour-art.js source): the redrawn and new library pictures, by library key \"<theme>/<noun>\". Lock them with tools/art-guard.js --set=colour --lock.",
  "set": "colour",
- "count": 489,
+ "count": 502,
  "files": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -1397,6 +1397,13 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/bettler-warm": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-985 Die Geschichte von Sankt Martin (German Kita, KITA-1)",
+   "accepted": "2026-12-16"
+  },
   "sachunterricht/bjork": {
    "kind": "new",
    "vocabKey": null,
@@ -1627,6 +1634,13 @@
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/fichtenzweig": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "G1-951/952/953/955 Nadelbäume, Zugvögel, Mein Körper gehört mir, Gartengeräte (German Sachunterricht Klasse 1, SUB-1)",
+   "accepted": "2026-12-16"
   },
   "sachunterricht/fingerhut": {
    "kind": "new",
@@ -1971,6 +1985,13 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/kinder-laternenumzug": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-985 Die Geschichte von Sankt Martin (German Kita, KITA-1)",
+   "accepted": "2026-12-16"
+  },
   "sachunterricht/kirche": {
    "kind": "new",
    "vocabKey": null,
@@ -1984,6 +2005,13 @@
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/koerper-badekleidung": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "G1-951/952/953/955 Nadelbäume, Zugvögel, Mein Körper gehört mir, Gartengeräte (German Sachunterricht Klasse 1, SUB-1)",
+   "accepted": "2026-12-16"
   },
   "sachunterricht/kohle": {
    "kind": "new",
@@ -2006,12 +2034,26 @@
    "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/kranich": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "G1-951/952/953/955 Nadelbäume, Zugvögel, Mein Körper gehört mir, Gartengeräte (German Sachunterricht Klasse 1, SUB-1)",
+   "accepted": "2026-12-16"
+  },
   "sachunterricht/krokus": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/kuckuck": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "G1-951/952/953/955 Nadelbäume, Zugvögel, Mein Körper gehört mir, Gartengeräte (German Sachunterricht Klasse 1, SUB-1)",
+   "accepted": "2026-12-16"
   },
   "sachunterricht/kuehlakku": {
    "kind": "new",
@@ -2125,6 +2167,27 @@
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/martin-reitet": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-985 Die Geschichte von Sankt Martin (German Kita, KITA-1)",
+   "accepted": "2026-12-16"
+  },
+  "sachunterricht/martin-sieht-bettler": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-985 Die Geschichte von Sankt Martin (German Kita, KITA-1)",
+   "accepted": "2026-12-16"
+  },
+  "sachunterricht/martin-teilt-mantel": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-985 Die Geschichte von Sankt Martin (German Kita, KITA-1)",
+   "accepted": "2026-12-16"
+  },
   "sachunterricht/martinslaterne": {
    "kind": "new",
    "vocabKey": null,
@@ -2229,6 +2292,13 @@
    "page": true,
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/pflanzkelle": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "G1-951/952/953/955 Nadelbäume, Zugvögel, Mein Körper gehört mir, Gartengeräte (German Sachunterricht Klasse 1, SUB-1)",
+   "accepted": "2026-12-16"
   },
   "sachunterricht/pflaster": {
    "kind": "new",
@@ -2537,6 +2607,27 @@
    "page": true,
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
+  },
+  "sachunterricht/tanne": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "G1-951/952/953/955 Nadelbäume, Zugvögel, Mein Körper gehört mir, Gartengeräte (German Sachunterricht Klasse 1, SUB-1)",
+   "accepted": "2026-12-16"
+  },
+  "sachunterricht/tannenzapfen": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "G1-951/952/953/955 Nadelbäume, Zugvögel, Mein Körper gehört mir, Gartengeräte (German Sachunterricht Klasse 1, SUB-1)",
+   "accepted": "2026-12-16"
+  },
+  "sachunterricht/tannenzweig": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "G1-951/952/953/955 Nadelbäume, Zugvögel, Mein Körper gehört mir, Gartengeräte (German Sachunterricht Klasse 1, SUB-1)",
+   "accepted": "2026-12-16"
   },
   "sachunterricht/teig-kneten": {
    "kind": "new",

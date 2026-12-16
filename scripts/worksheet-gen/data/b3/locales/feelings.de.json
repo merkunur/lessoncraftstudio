@@ -387,7 +387,7 @@
     },
     "K-332": {
       "title": "Zeichne das Gefühlsgesicht",
-      "instruction": "Lies das Gefühlswort und zeichne in den leeren Kreis ein Gesicht, das dieses Gefühl zeigt."
+      "instruction": "Hör das Gefühlswort und zeichne in den leeren Kreis ein Gesicht, das dieses Gefühl zeigt."
     },
     "K-333": {
       "title": "Angenehm oder unangenehm? Gesichter sortieren",
@@ -395,7 +395,7 @@
     },
     "K-334": {
       "title": "Welches Gesicht zeigt das Gefühl?",
-      "instruction": "Lies das Gefühlswort und kreise in der Reihe das eine Gesicht ein, das es zeigt."
+      "instruction": "Hör das Gefühlswort und kreise in der Reihe das eine Gesicht ein, das es zeigt."
     },
     "K-335": {
       "title": "Wie fühle ich mich heute?",

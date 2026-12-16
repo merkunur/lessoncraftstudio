@@ -1,0 +1,3366 @@
+{
+ "units": [
+  {
+   "id": "dep-ankommen",
+   "slug": "ankommen-in-der-kita",
+   "title": "Ankommen in der Kita: Unsere Gruppe",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "metaTitle": "Kita-Thema Ankommen in der Kita: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder lernen Gruppenraum und Regeln kennen, stimmen über ein Buch ab, räumen auf, planen das Freispiel und spuren Wege nach.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324",
+      "K-347"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten klassenzimmer; K-347 klassenzimmer",
+     "id": "kita-ankommen",
+     "pages": [
+      "bildkarten-klassenzimmer-2-s-w-k324-130",
+      "bildkarten-spielzeug-sw-2-k347-6"
+     ]
+    },
+    {
+     "point": "K:class-rules",
+     "types": [
+      "K-712"
+     ],
+     "strand": "science",
+     "id": "kita-ankommen",
+     "pages": [
+      "gefuehle-erkennen-leicht-k712-6"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Auf dem Spielplatz» (lesehefte-k629/k631)",
+     "id": "kita-ankommen",
+     "pages": [
+      "lesehefte-k629-aufdemspielplatz",
+      "lesehefte-k631-aufdemspielplatz"
+     ],
+     "titles": {
+      "lesehefte-k629-aufdemspielplatz": "Bilderbuch: Auf dem Spielplatz",
+      "lesehefte-k631-aufdemspielplatz": "Auf dem Spielplatz: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "K:class-vote",
+     "types": [
+      "K-726"
+     ],
+     "strand": "science",
+     "id": "kita-ankommen",
+     "pages": [
+      "diagramme-leicht-k726-6"
+     ]
+    },
+    {
+     "point": "K:ordinal-position",
+     "types": [
+      "K-320"
+     ],
+     "strand": "math",
+     "hint": "leicht (die Vorschule nutzt den Typ); ordnungszahlen-leicht-klassenzimmer",
+     "id": "kita-ankommen",
+     "pages": [
+      "ordnungszahlen-leicht-klassenzimmer-k320-16"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-418",
+      "K-236"
+     ],
+     "strand": "motor",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-ankommen",
+     "pages": [
+      "bilder-nachspuren-k418",
+      "schwunguebungen-leicht-klassenzimmer-2-s-w-k236-32"
+     ]
+    },
+    {
+     "point": "K:put-materials-back",
+     "types": [
+      "K-871"
+     ],
+     "strand": "science",
+     "sibling": true,
+     "id": "kita-ankommen",
+     "pages": [
+      "zuordnung-leicht-k871-2"
+     ]
+    },
+    {
+     "point": "K:plan-do-review",
+     "types": [
+      "K-769"
+     ],
+     "strand": "science",
+     "sibling": true,
+     "id": "kita-ankommen",
+     "pages": [
+      "gefuehle-erkennen-leicht-k769-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-ich-bin-ich",
+   "slug": "ich-bin-ich-kita",
+   "title": "Ich bin ich",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "metaTitle": "Kita-Thema Ich bin ich: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder zeigen, was sie schon können, klatschen ihren Namen, entdecken Sinne und Körperteile und malen aus einer Form ein Bild.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:all-about-me-personal",
+     "types": [
+      "K-345"
+     ],
+     "strand": "literacy",
+     "id": "kita-ich-bin-ich",
+     "pages": [
+      "das-bin-ich-k345"
+     ]
+    },
+    {
+     "point": "K:count-syllables",
+     "types": [
+      "K-234"
+     ],
+     "strand": "literacy",
+     "sibling": true,
+     "hint": "Namen klatschen",
+     "id": "kita-ich-bin-ich",
+     "pages": [
+      "laute-und-silben-k234"
+     ]
+    },
+    {
+     "point": "K:five-senses",
+     "types": [
+      "K-355"
+     ],
+     "strand": "science",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-ich-bin-ich",
+     "pages": [
+      "die-fuenf-sinne-leicht-k355-7"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Mein Körper» (lesehefte-k629/k631)",
+     "id": "kita-ich-bin-ich",
+     "pages": [
+      "lesehefte-k629-meinkoerper",
+      "lesehefte-k631-meinkoerper"
+     ],
+     "titles": {
+      "lesehefte-k629-meinkoerper": "Bilderbuch: Mein Körper",
+      "lesehefte-k631-meinkoerper": "Mein Körper: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "K:human-body",
+     "types": [
+      "K-354",
+      "K-361"
+     ],
+     "strand": "science",
+     "hint": "K-354 leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-ich-bin-ich",
+     "pages": [
+      "der-koerper-leicht-k354-7",
+      "der-koerper-k361"
+     ]
+    },
+    {
+     "point": "K:turn-a-shape-into-a-picture",
+     "types": [
+      "K-770"
+     ],
+     "strand": "motor",
+     "sibling": true,
+     "id": "kita-ich-bin-ich",
+     "pages": [
+      "das-bin-ich-leicht-k770-5"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-386",
+      "K-421"
+     ],
+     "strand": "motor",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-ich-bin-ich",
+     "pages": [
+      "schwunguebungen-leicht-dinosaurier-k386-3",
+      "bilder-nachspuren-k421"
+     ]
+    },
+    {
+     "point": "K:shadow-closure",
+     "types": [
+      "K-057"
+     ],
+     "strand": "math",
+     "id": "kita-ich-bin-ich-koerper",
+     "hint": "leicht; bilder-zuordnen-leicht-korperteile (Körperteile und ihre Schatten)",
+     "pages": [
+      "bilder-zuordnen-leicht-korperteile-k057-4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-gefuehle",
+   "slug": "gefuehle-kita",
+   "title": "Gefühle",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "metaTitle": "Kita-Thema Gefühle: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Gefühle auf Bildkarten und Gesichtern, vergleichen Mengen, sehen, dass zwei Kinder dasselbe verschieden erleben.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten emotionen",
+     "id": "kita-gefuehle",
+     "pages": [
+      "bildkarten-emotionen-k324-138"
+     ]
+    },
+    {
+     "point": "K:feelings",
+     "types": [
+      "K-331",
+      "K-333"
+     ],
+     "strand": "science",
+     "id": "kita-gefuehle",
+     "pages": [
+      "gefuehle-erkennen-leicht-k331-8",
+      "gefuehle-erkennen-k333"
+     ]
+    },
+    {
+     "point": "K:conservation",
+     "types": [
+      "K-445"
+     ],
+     "strand": "math",
+     "hint": "leicht (die Vorschule nutzt den Typ); bilder-zaehlen-leicht-emotionen",
+     "id": "kita-gefuehle",
+     "pages": [
+      "bilder-zaehlen-leicht-emotionen-k445"
+     ]
+    },
+    {
+     "point": "K:feelings-and-what-helps",
+     "types": [
+      "K-872"
+     ],
+     "strand": "science",
+     "sibling": true,
+     "id": "kita-gefuehle",
+     "pages": [
+      "gefuehle-erkennen-leicht-k872-6"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-385",
+      "K-236"
+     ],
+     "strand": "motor",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-gefuehle",
+     "pages": [
+      "schwunguebungen-leicht-blumen-k385",
+      "schwunguebungen-leicht-emotionen-k236-40"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-familie",
+   "slug": "familie-und-zuhause-kita",
+   "title": "Meine Familie und mein Zuhause",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "metaTitle": "Kita-Thema Familie und Zuhause: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder malen und zählen ihre Familie, sehen, dass Familien verschieden sind, ordnen ihren Tag und hören ein Geburtstagsbuch.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten zuhause / rund ums Haus",
+     "id": "kita-familie",
+     "pages": [
+      "bildkarten-mobel-sw-k324-151"
+     ]
+    },
+    {
+     "point": "K:count-how-many",
+     "types": [
+      "K-343"
+     ],
+     "strand": "math",
+     "id": "kita-familie",
+     "pages": [
+      "das-bin-ich-k343"
+     ]
+    },
+    {
+     "point": "K:many-kinds-of-families",
+     "types": [
+      "K-714"
+     ],
+     "strand": "science",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-familie",
+     "pages": [
+      "familie-und-verwandtschaft-leicht-k714-6"
+     ]
+    },
+    {
+     "point": "K:my-day",
+     "types": [
+      "K-886"
+     ],
+     "strand": "science",
+     "sibling": true,
+     "id": "kita-familie",
+     "pages": [
+      "kalender-leicht-k886-2"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-428",
+      "K-236"
+     ],
+     "strand": "motor",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-familie",
+     "pages": [
+      "bilder-nachspuren-k428",
+      "schwunguebungen-leicht-haus-und-natur-sw-k236-54"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Mein Geburtstag» (lesehefte-k629/k631)",
+     "id": "kita-familie",
+     "pages": [
+      "lesehefte-k629-meingeburtstag",
+      "lesehefte-k631-meingeburtstag"
+     ],
+     "titles": {
+      "lesehefte-k629-meingeburtstag": "Bilderbuch: Mein Geburtstag",
+      "lesehefte-k631-meingeburtstag": "Mein Geburtstag: Lesen und darüber sprechen"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dep-apfel",
+   "slug": "apfel-kita",
+   "title": "Der Apfel",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "Kita-Thema Der Apfel: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder ordnen eine Bildergeschichte, benennen Früchte, wiegen Obst, sortieren Obst und Gemüse und helfen dem Igel zum Apfelbaum.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:story-sequencing",
+     "types": [
+      "K-381",
+      "K-379"
+     ],
+     "strand": "literacy",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-apfel",
+     "pages": [
+      "bildergeschichten-leicht-k381-7",
+      "bildergeschichten-leicht-k379-7"
+     ]
+    },
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten fruchte",
+     "id": "kita-apfel",
+     "pages": [
+      "bildkarten-schwer-fruchte-k324-240"
+     ]
+    },
+    {
+     "point": "K:heavy-light",
+     "types": [
+      "K-038"
+     ],
+     "strand": "math",
+     "hint": "leicht (die Vorschule nutzt den Typ); messen-leicht-fruchte",
+     "id": "kita-apfel",
+     "pages": [
+      "messen-fruchte-k038"
+     ]
+    },
+    {
+     "point": "K:fruit-vegetable",
+     "types": [
+      "K-202"
+     ],
+     "strand": "science",
+     "id": "kita-apfel",
+     "pages": [
+      "sachunterricht-sortieren-schwer-k202-7"
+     ]
+    },
+    {
+     "point": "K:mazes",
+     "types": [
+      "K-405"
+     ],
+     "strand": "motor",
+     "hint": "Der Igel und der Apfelbaum",
+     "id": "kita-apfel",
+     "pages": [
+      "labyrinth-raetsel-k405"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Ich esse Obst» (lesehefte-k629/k631)",
+     "id": "kita-apfel",
+     "pages": [
+      "lesehefte-k629-ichesseobst",
+      "lesehefte-k631-ichesseobst"
+     ],
+     "titles": {
+      "lesehefte-k629-ichesseobst": "Bilderbuch: Ich esse Obst",
+      "lesehefte-k631-ichesseobst": "Ich esse Obst: Lesen und darüber sprechen"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dep-erntedank",
+   "slug": "erntedank-kita",
+   "title": "Erntedank: Obst, Gemüse und Danke sagen",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "Kita-Thema Erntedank: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Gemüse, schauen ein Bilderbuch an, zählen und spuren Zahlen, zählen den Erntekorb und sagen Danke.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten gemuse (nicht die Seiten «erntedankfest»: Truthahn, Pilgerbilder)",
+     "id": "kita-erntedank",
+     "pages": [
+      "bildkarten-leicht-gemuse-k324-89"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Gemüse» (lesehefte-k629/k631)",
+     "id": "kita-erntedank",
+     "pages": [
+      "lesehefte-k629-gemuese",
+      "lesehefte-k631-gemuese"
+     ],
+     "titles": {
+      "lesehefte-k629-gemuese": "Bilderbuch: Gemüse",
+      "lesehefte-k631-gemuese": "Gemüse: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "K:class-thank-you-note",
+     "types": [
+      "K-880"
+     ],
+     "strand": "literacy",
+     "sibling": true,
+     "hint": "deutsche Fassung mit Erntedank-Bildern, ohne Thanksgiving",
+     "id": "kita-erntedank",
+     "pages": [
+      "schreiben-zum-bild-leicht-k880-2"
+     ]
+    },
+    {
+     "point": "P:harvest-table-count",
+     "types": [
+      "K-984"
+     ],
+     "title": "Unser Erntedank-Tisch: Was liegt im Korb?",
+     "line": "BG.6.3.3 BG.7.1.1 GR.3.2.3.3",
+     "strand": "math",
+     "id": "kita-erntedank",
+     "pages": [
+      "bilder-zaehlen-leicht-k984-6"
+     ]
+    },
+    {
+     "point": "K:harvest-festival",
+     "types": [
+      "K-964"
+     ],
+     "strand": "science",
+     "id": "kita-erntedank-gewachsen",
+     "hint": "leicht (die Vorschule nutzt den Typ): am Baum oder in der Erde",
+     "pages": [
+      "sachunterricht-sortieren-schwer-k964-7"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-236",
+      "K-248"
+     ],
+     "strand": "motor",
+     "id": "kita-erntedank-schwung",
+     "hint": "leicht (die Vorschule nutzt den Typ); gemuse (nicht erntedankfest)",
+     "pages": [
+      "schwunguebungen-gemuse-k236-187",
+      "schwunguebungen-leicht-gemuse-k248-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-herbst",
+   "slug": "herbst-kita",
+   "title": "Herbst: Blätter, Igel und Waldtiere",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "Kita-Thema Herbst: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Waldtiere, schauen ein Herbstbuch an, vergleichen, was mehr wiegt, malen den Baum im Jahreslauf und spuren Zacken.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten waldtiere",
+     "id": "kita-herbst",
+     "pages": [
+      "bildkarten-verschiedenes-k324-160"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Im Herbst» (lesehefte-k629/k631)",
+     "id": "kita-herbst",
+     "pages": [
+      "lesehefte-k629-imherbst",
+      "lesehefte-k631-imherbst"
+     ],
+     "titles": {
+      "lesehefte-k629-imherbst": "Bilderbuch: Im Herbst",
+      "lesehefte-k631-imherbst": "Im Herbst: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "K:heavy-light",
+     "types": [
+      "K-038"
+     ],
+     "strand": "math",
+     "hint": "leicht (die Vorschule nutzt den Typ); messen-leicht-waldtiere",
+     "id": "kita-herbst",
+     "pages": [
+      "messen-leicht-waldtiere-k038"
+     ]
+    },
+    {
+     "point": "K:seasons",
+     "types": [
+      "K-322",
+      "K-341"
+     ],
+     "strand": "science",
+     "id": "kita-herbst",
+     "pages": [
+      "die-vier-jahreszeiten-k322-4",
+      "die-vier-jahreszeiten-k341"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-423",
+      "K-245"
+     ],
+     "strand": "motor",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-herbst",
+     "pages": [
+      "bilder-nachspuren-leicht-k423-2",
+      "schwunguebungen-leicht-emotionen-k245"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-bauernhof",
+   "slug": "bauernhof-kita",
+   "title": "Auf dem Bauernhof",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "Kita-Thema Bauernhof: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Hoftiere, verbinden Punkte bis 10, führen Tierkinder zur Mutter, trennen Hof- und Wildtiere und vergleichen Mengen.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324",
+      "K-347"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten bauernhoftiere; K-347 leicht-bauernhoftiere-sw",
+     "id": "kita-bauernhof",
+     "pages": [
+      "bildkarten-bauernhoftiere-k324-140"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Auf dem Bauernhof» (lesehefte-k629/k631)",
+     "id": "kita-bauernhof",
+     "pages": [
+      "lesehefte-k629-aufdembauernhof",
+      "lesehefte-k631-aufdembauernhof"
+     ],
+     "titles": {
+      "lesehefte-k629-aufdembauernhof": "Bilderbuch: Auf dem Bauernhof",
+      "lesehefte-k631-aufdembauernhof": "Auf dem Bauernhof: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "K:dot-to-dot-sequence",
+     "types": [
+      "K-294"
+     ],
+     "strand": "math",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-bauernhof",
+     "pages": [
+      "punkt-zu-punkt-leicht-k294-6"
+     ]
+    },
+    {
+     "point": "K:mazes",
+     "types": [
+      "K-408"
+     ],
+     "strand": "motor",
+     "hint": "Tierkinder finden ihre Mütter",
+     "id": "kita-bauernhof",
+     "pages": [
+      "labyrinth-raetsel-k408"
+     ]
+    },
+    {
+     "point": "K:animal-groups-homes",
+     "types": [
+      "K-209",
+      "K-204"
+     ],
+     "strand": "science",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-bauernhof",
+     "pages": [
+      "sachunterricht-sortieren-k209-2",
+      "sachunterricht-sortieren-leicht-k204-2"
+     ]
+    },
+    {
+     "point": "K:compare-groups",
+     "types": [
+      "K-641"
+     ],
+     "strand": "math",
+     "hint": "leicht (die Vorschule nutzt den Typ); mengen-vergleichen-leicht-bauernhoftiere-sw",
+     "id": "kita-bauernhof",
+     "pages": [
+      "mengen-vergleichen-tiere-k008"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-sankt-martin",
+   "slug": "sankt-martin-kita",
+   "title": "Sankt Martin und Laternen",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "metaTitle": "Kita-Thema Sankt Martin: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder hören von Sankt Martin, der den Mantel teilt, ordnen die Geschichte, malen Laternen-Muster und finden Reime im Laternenlied.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "lesehefte-k631-meinelaterne (Meine Laterne)",
+     "id": "kita-sankt-martin",
+     "pages": [
+      "lesehefte-k631-meinelaterne"
+     ],
+     "titles": {
+      "lesehefte-k631-meinelaterne": "Meine Laterne: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "P:saint-martin-story",
+     "types": [
+      "K-985"
+     ],
+     "title": "Sankt Martin teilt seinen Mantel: Bilder ordnen",
+     "line": "BG.6.3.3 BG.6.4.2 SBP.A.2",
+     "strand": "literacy",
+     "id": "kita-sankt-martin",
+     "pages": [
+      "bildergeschichten-leicht-k985-2"
+     ]
+    },
+    {
+     "point": "P:lantern-patterns",
+     "types": [
+      "K-986"
+     ],
+     "title": "Laternen-Muster: Wie geht es weiter?",
+     "line": "BG.7.5.1 BG.7.5.3 SBP.2.6.3.1",
+     "strand": "math",
+     "id": "kita-sankt-martin",
+     "pages": [
+      "muster-fortsetzen-leicht-k986-6"
+     ]
+    },
+    {
+     "point": "K:rhyme",
+     "types": [
+      "K-352"
+     ],
+     "strand": "literacy",
+     "hint": "leicht (die Vorschule nutzt den Typ); Laternenlied «Sonne, Mond und Sterne»",
+     "id": "kita-sankt-martin",
+     "pages": [
+      "reimwoerter-k352"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-245",
+      "K-246"
+     ],
+     "strand": "motor",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-sankt-martin",
+     "pages": [
+      "schwunguebungen-leicht-fahrzeuge-sw-3-k245-2",
+      "schwunguebungen-leicht-weltraum-sw-k246-2"
+     ]
+    },
+    {
+     "point": "K:light-helps-us-see",
+     "types": [
+      "K-898"
+     ],
+     "strand": "science",
+     "id": "kita-sankt-martin-licht",
+     "hint": "leicht (die Vorschule nutzt den Typ): hell, dämmrig, dunkel",
+     "pages": [
+      "die-fuenf-sinne-k898-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-haustiere",
+   "slug": "haustiere-kita",
+   "title": "Haustiere",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "metaTitle": "Kita-Thema Haustiere: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Haustiere, verbinden Punkte zum Kätzchen, trennen Haus- und Wildtiere, lösen ein Labyrinth und bilden die Mehrzahl.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten haustiere",
+     "id": "kita-haustiere",
+     "pages": [
+      "bildkarten-haustiere-k324-166"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Haustiere» (lesehefte-k629/k631)",
+     "id": "kita-haustiere",
+     "pages": [
+      "lesehefte-k629-haustiere",
+      "lesehefte-k631-haustiere"
+     ],
+     "titles": {
+      "lesehefte-k629-haustiere": "Bilderbuch: Haustiere",
+      "lesehefte-k631-haustiere": "Haustiere: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "K:dot-to-dot-sequence",
+     "types": [
+      "K-294"
+     ],
+     "strand": "math",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-haustiere",
+     "pages": [
+      "punkt-zu-punkt-leicht-k294-10"
+     ]
+    },
+    {
+     "point": "K:animal-groups-homes",
+     "types": [
+      "K-204",
+      "K-209"
+     ],
+     "strand": "science",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-haustiere",
+     "pages": [
+      "sachunterricht-sortieren-schwer-k204-11",
+      "sachunterricht-sortieren-leicht-k209-2"
+     ]
+    },
+    {
+     "point": "K:mazes",
+     "types": [
+      "K-406"
+     ],
+     "strand": "motor",
+     "id": "kita-haustiere",
+     "pages": [
+      "labyrinth-raetsel-leicht-k406-2"
+     ]
+    },
+    {
+     "point": "K:say-it-right",
+     "types": [
+      "K-875"
+     ],
+     "strand": "literacy",
+     "sibling": true,
+     "hint": "deutsche Mehrzahl: ein Hund, zwei Hunde",
+     "id": "kita-haustiere",
+     "pages": [
+      "einzahl-und-mehrzahl-leicht-k875-7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-baustelle",
+   "slug": "baustelle-kita",
+   "title": "Baustelle und Werkzeuge",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "metaTitle": "Kita-Thema Baustelle: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Werkzeuge, schauen ein Baustellenbuch an, erkennen und zeichnen Formen, geben nicht auf und spuren Formen nach.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324",
+      "K-347"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten werkzeuge; K-347 leicht-werkzeuge",
+     "id": "kita-baustelle",
+     "pages": [
+      "bildkarten-werkzeuge-k324-178",
+      "bildkarten-leicht-werkzeuge-k347-3"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Auf der Baustelle» (lesehefte-k629/k631)",
+     "id": "kita-baustelle",
+     "pages": [
+      "lesehefte-k629-aufderbaustelle",
+      "lesehefte-k631-aufderbaustelle"
+     ],
+     "titles": {
+      "lesehefte-k629-aufderbaustelle": "Bilderbuch: Auf der Baustelle",
+      "lesehefte-k631-aufderbaustelle": "Auf der Baustelle: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "K:shape-naming",
+     "types": [
+      "K-368"
+     ],
+     "strand": "math",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-baustelle",
+     "pages": [
+      "geometrische-formen-leicht-k368-7"
+     ]
+    },
+    {
+     "point": "K:draw-shapes",
+     "types": [
+      "K-372"
+     ],
+     "strand": "math",
+     "hint": "leicht",
+     "id": "kita-baustelle",
+     "pages": [
+      "geometrische-formen-leicht-k372-7"
+     ]
+    },
+    {
+     "point": "K:keep-trying",
+     "types": [
+      "K-870"
+     ],
+     "strand": "science",
+     "sibling": true,
+     "id": "kita-baustelle",
+     "pages": [
+      "gefuehle-erkennen-leicht-k870-4"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-386",
+      "K-422"
+     ],
+     "strand": "motor",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-baustelle",
+     "pages": [
+      "schwunguebungen-leicht-camping-k386",
+      "bilder-nachspuren-k422"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-baecker",
+   "slug": "baecker-kita",
+   "title": "Beim Bäcker: Brot, Brezeln und Plätzchen",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "metaTitle": "Kita-Thema Beim Bäcker: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Backwaren, finden den Platz in der Reihe, sortieren heiß und kalt, spielen Was fehlt? und ordnen die Backschritte.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324",
+      "K-347"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten backerei; K-347 backerei",
+     "id": "kita-baecker",
+     "pages": [
+      "bildkarten-backerei-k324-116",
+      "bildkarten-backerei-k347-3"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Beim Bäcker» (lesehefte-k629/k631)",
+     "id": "kita-baecker",
+     "pages": [
+      "lesehefte-k629-beimbaecker",
+      "lesehefte-k631-beimbaecker"
+     ],
+     "titles": {
+      "lesehefte-k629-beimbaecker": "Bilderbuch: Beim Bäcker",
+      "lesehefte-k631-beimbaecker": "Beim Bäcker: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "K:ordinal-position",
+     "types": [
+      "K-336"
+     ],
+     "strand": "math",
+     "hint": "leicht; ordnungszahlen-leicht-kuchenwerkzeuge",
+     "id": "kita-baecker",
+     "pages": [
+      "ordnungszahlen-leicht-kuchenwerkzeuge-k336-4"
+     ]
+    },
+    {
+     "point": "K:weather-temperature",
+     "types": [
+      "K-211",
+      "K-365"
+     ],
+     "strand": "science",
+     "hint": "K-211 leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-baecker",
+     "pages": [
+      "sachunterricht-sortieren-leicht-k211-2",
+      "wettersymbole-k365"
+     ]
+    },
+    {
+     "point": "K:what-is-missing",
+     "types": [
+      "K-768"
+     ],
+     "strand": "literacy",
+     "sibling": true,
+     "id": "kita-baecker",
+     "pages": [
+      "visuelle-wahrnehmung-k768"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-424",
+      "K-246"
+     ],
+     "strand": "motor",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-baecker",
+     "pages": [
+      "bilder-nachspuren-leicht-k424-2",
+      "schwunguebungen-leicht-desserts-und-sussigkeiten-k246-3"
+     ]
+    },
+    {
+     "point": "P:baking-steps",
+     "types": [
+      "K-987"
+     ],
+     "title": "Wir backen Plätzchen: Was kommt zuerst?",
+     "line": "BG.8.3.2 BG.3.6.2 GR.3.2.0.2",
+     "strand": "science",
+     "id": "kita-baecker",
+     "pages": [
+      "reihenfolge-und-lebenszyklen-leicht-k987-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-advent",
+   "slug": "advent-und-weihnachten-kita",
+   "title": "Advent und Weihnachten",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "metaTitle": "Kita-Thema Advent und Weihnachten: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Weihnachtsbilder, hören ein Adventsbuch, spuren Kugeln nach, zählen Kerzen am Adventskranz und finden Stiefelpaare.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten weihnachten",
+     "id": "kita-advent",
+     "pages": [
+      "bildkarten-leicht-weihnachten-s-w-k324-3"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Im Advent» (lesehefte-k629/k631)",
+     "id": "kita-advent",
+     "pages": [
+      "lesehefte-k629-imadvent",
+      "lesehefte-k631-imadvent"
+     ],
+     "titles": {
+      "lesehefte-k629-imadvent": "Bilderbuch: Im Advent",
+      "lesehefte-k631-imadvent": "Im Advent: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-429",
+      "K-421"
+     ],
+     "strand": "motor",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-advent",
+     "pages": [
+      "bilder-nachspuren-k429"
+     ]
+    },
+    {
+     "point": "K:same-different-visual",
+     "types": [
+      "K-039",
+      "K-044"
+     ],
+     "strand": "math",
+     "hint": "visuelle-wahrnehmung-leicht-weihnachten",
+     "id": "kita-advent",
+     "pages": [
+      "visuelle-wahrnehmung-leicht-weihnachten-k039-5"
+     ]
+    },
+    {
+     "point": "P:advent-wreath-count",
+     "types": [
+      "K-988"
+     ],
+     "title": "Der Adventskranz: Wie viele Kerzen brennen?",
+     "line": "BG.6.3.3 BG.7.1.1 BG.7.1.2",
+     "strand": "math",
+     "id": "kita-advent",
+     "pages": [
+      "bilder-zaehlen-leicht-k988-6"
+     ]
+    },
+    {
+     "point": "P:boot-pairs",
+     "types": [
+      "K-989"
+     ],
+     "title": "Nikolaus: Welche Stiefel gehören zusammen?",
+     "line": "BG.6.3.3 BG.5.1.1 SBP.2.6.3.1",
+     "strand": "math",
+     "id": "kita-advent",
+     "pages": [
+      "bilder-zuordnen-leicht-k989-6"
+     ]
+    },
+    {
+     "point": "K:five-senses",
+     "types": [
+      "K-355"
+     ],
+     "strand": "science",
+     "id": "kita-advent-sinne",
+     "hint": "leicht (die Vorschule nutzt den Typ): Advent mit allen Sinnen",
+     "pages": [
+      "die-fuenf-sinne-leicht-k355-11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-winter",
+   "slug": "winter-kita",
+   "title": "Winter",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "metaTitle": "Kita-Thema Winter: Angebote für zwei Wochen",
+   "metaDescription": "{L} Angebote für zwei Wochen: Kinder benennen Winterbilder, hören ein Winterbuch, vergleichen Mengen, erkennen Umrisse, spuren Formen nach und lesen Spuren.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten winter",
+     "id": "kita-winter",
+     "pages": [
+      "bildkarten-winter-k324-194"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Im Winter» (lesehefte-k629/k631)",
+     "id": "kita-winter",
+     "pages": [
+      "lesehefte-k629-imwinter",
+      "lesehefte-k631-imwinter"
+     ],
+     "titles": {
+      "lesehefte-k629-imwinter": "Bilderbuch: Im Winter",
+      "lesehefte-k631-imwinter": "Im Winter: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "K:conservation",
+     "types": [
+      "K-445"
+     ],
+     "strand": "math",
+     "hint": "leicht (die Vorschule nutzt den Typ); bilder-zaehlen-leicht-winter",
+     "id": "kita-winter",
+     "pages": [
+      "bilder-zaehlen-leicht-winter-k445-5"
+     ]
+    },
+    {
+     "point": "K:shadow-closure",
+     "types": [
+      "K-069",
+      "K-057"
+     ],
+     "strand": "math",
+     "hint": "visuelle-wahrnehmung-leicht-winter",
+     "id": "kita-winter",
+     "pages": [
+      "visuelle-wahrnehmung-leicht-winter-k069-4",
+      "bilder-zuordnen-schwer-winter-k057"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-430",
+      "K-421"
+     ],
+     "strand": "motor",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-winter",
+     "pages": [
+      "bilder-nachspuren-leicht-k430-6",
+      "bilder-nachspuren-k421-11"
+     ]
+    },
+    {
+     "point": "P:snow-tracks",
+     "types": [
+      "K-990"
+     ],
+     "title": "Spuren im Schnee: Wer war das?",
+     "line": "BG.8.1.1 GR.3.2.7.1 SBP.2.5.3.1",
+     "strand": "science",
+     "id": "kita-winter",
+     "pages": [
+      "sachunterricht-zuordnen-leicht-k990-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-spielzeug",
+   "slug": "spielzeug-kita",
+   "title": "Spielzeug",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "metaTitle": "Kita-Thema Spielzeug: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Spielzeug, finden Schatten, sagen, wo der Teddy sitzt, zählen Spielsachen und führen ein Boot durchs Labyrinth.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten spielzeug",
+     "id": "kita-spielzeug",
+     "pages": [
+      "bildkarten-spielzeug-k324-180"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Mein Spielzeug» (lesehefte-k629/k631)",
+     "id": "kita-spielzeug",
+     "pages": [
+      "lesehefte-k629-meinspielzeug",
+      "lesehefte-k631-meinspielzeug"
+     ],
+     "titles": {
+      "lesehefte-k629-meinspielzeug": "Bilderbuch: Mein Spielzeug",
+      "lesehefte-k631-meinspielzeug": "Mein Spielzeug: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "K:shadow-closure",
+     "types": [
+      "K-057",
+      "K-069"
+     ],
+     "strand": "math",
+     "hint": "bilder-zuordnen-spielzeug",
+     "id": "kita-spielzeug",
+     "pages": [
+      "bilder-zuordnen-spielzeug-k057"
+     ]
+    },
+    {
+     "point": "K:position-words",
+     "types": [
+      "K-064"
+     ],
+     "strand": "math",
+     "sibling": true,
+     "hint": "auf, unter, neben, in: Wo ist der Teddy?",
+     "id": "kita-spielzeug",
+     "pages": [
+      "lagebeziehungen-tiere-k064"
+     ]
+    },
+    {
+     "point": "K:count-how-many",
+     "types": [
+      "K-006"
+     ],
+     "strand": "math",
+     "hint": "bilder-zaehlen-spielzeug",
+     "id": "kita-spielzeug",
+     "pages": [
+      "bilder-zaehlen-spielzeug-k006"
+     ]
+    },
+    {
+     "point": "K:mazes",
+     "types": [
+      "K-407"
+     ],
+     "strand": "motor",
+     "hint": "Das Boot zum Teddy",
+     "id": "kita-spielzeug",
+     "pages": [
+      "labyrinth-raetsel-k407"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-236",
+      "K-387"
+     ],
+     "strand": "motor",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-spielzeug",
+     "pages": [
+      "schwunguebungen-leicht-spielzeug-k236-83",
+      "bilder-nachspuren-leicht-k422-5"
+     ]
+    },
+    {
+     "point": "K:push-pull",
+     "types": [
+      "K-694"
+     ],
+     "strand": "science",
+     "id": "kita-spielzeug-schieben",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "pages": [
+      "sachunterricht-sortieren-leicht-k694-6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-kleidung",
+   "slug": "kleidung-kita",
+   "title": "Kleidung: Was ziehe ich an?",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "metaTitle": "Kita-Thema Kleidung: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Kleidung, bilden Paare, sortieren Sommer- und Winterkleidung, spuren Zacken und ziehen sich der Reihe nach an.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten kleidung",
+     "id": "kita-kleidung",
+     "pages": [
+      "bildkarten-kleidung-k324-131"
+     ]
+    },
+    {
+     "point": "K:compare-groups",
+     "types": [
+      "K-641"
+     ],
+     "strand": "math",
+     "hint": "leicht (die Vorschule nutzt den Typ); mengen-vergleichen-leicht-kleidung",
+     "id": "kita-kleidung",
+     "pages": [
+      "mengen-vergleichen-leicht-kleidung-k641-5"
+     ]
+    },
+    {
+     "point": "K:seasons",
+     "types": [
+      "K-207",
+      "K-322"
+     ],
+     "strand": "science",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-kleidung",
+     "pages": [
+      "sachunterricht-sortieren-leicht-k207-5",
+      "die-vier-jahreszeiten-leicht-k322-7"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-244",
+      "K-236"
+     ],
+     "strand": "motor",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-kleidung",
+     "pages": [
+      "schwunguebungen-leicht-dinge-die-fliegen-k244-5",
+      "schwunguebungen-kleidung-k236-131"
+     ]
+    },
+    {
+     "point": "P:dressing-order",
+     "types": [
+      "K-991"
+     ],
+     "title": "Anziehen: Was ziehe ich zuerst an?",
+     "line": "GR.3.2.0.1 SBP.A.3 SBP.2.1.3.1",
+     "strand": "science",
+     "id": "kita-kleidung",
+     "pages": [
+      "reihenfolge-und-lebenszyklen-leicht-k991-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-weltall",
+   "slug": "weltall-kita",
+   "title": "Im Weltall: Sonne, Mond und Sterne",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "metaTitle": "Kita-Thema Weltall: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Bilder aus dem Weltall, zählen zum Start rückwärts, sortieren Tag und Nacht und spuren eine Rakete aus Formen.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten weltraum",
+     "id": "kita-weltall",
+     "pages": [
+      "bildkarten-leicht-weltraum-sw-k324-75"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Im Weltall» (lesehefte-k629/k631)",
+     "id": "kita-weltall",
+     "pages": [
+      "lesehefte-k629-imweltall",
+      "lesehefte-k631-imweltall"
+     ],
+     "titles": {
+      "lesehefte-k629-imweltall": "Bilderbuch: Im Weltall",
+      "lesehefte-k631-imweltall": "Im Weltall: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "K:before-after-back",
+     "types": [
+      "K-308",
+      "K-023"
+     ],
+     "strand": "math",
+     "hint": "K-308 leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-weltall",
+     "pages": [
+      "punkt-zu-punkt-leicht-k308-6",
+      "hundertertafel-leicht-emotionen-k023"
+     ]
+    },
+    {
+     "point": "K:day-night",
+     "types": [
+      "K-208"
+     ],
+     "strand": "science",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-weltall",
+     "pages": [
+      "sachunterricht-sortieren-leicht-k208-3"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-430",
+      "K-424"
+     ],
+     "strand": "motor",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-weltall",
+     "pages": [
+      "bilder-nachspuren-k430",
+      "bilder-nachspuren-leicht-k424-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-fasching",
+   "slug": "fasching-kita",
+   "title": "Fasching",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "metaTitle": "Kita-Thema Fasching: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder schauen ein Faschingsbuch an, benennen Kostüme, spiegeln eine Maske, malen Luftschlangen und erkennen Instrumente.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Fasching» (lesehefte-k629/k631)",
+     "id": "kita-fasching",
+     "pages": [
+      "lesehefte-k629-fasching",
+      "lesehefte-k631-fasching"
+     ],
+     "titles": {
+      "lesehefte-k629-fasching": "Bilderbuch: Fasching",
+      "lesehefte-k631-fasching": "Fasching: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "P:carnival-word-cards",
+     "types": [
+      "K-993"
+     ],
+     "title": "Bildkarten Fasching: Kostüme, Konfetti, Luftschlangen",
+     "line": "BG.6.3.3 BG.4.4.1 SBP.2.3.3.2",
+     "strand": "literacy",
+     "id": "kita-fasching",
+     "pages": [
+      "bildkarten-leicht-k993-6"
+     ]
+    },
+    {
+     "point": "P:carnival-mask-mirror",
+     "types": [
+      "K-992"
+     ],
+     "title": "Die Faschingsmaske: Male die andere Hälfte",
+     "line": "BG.7.3.3 BG.5.2.8 SBP.2.6.3.3",
+     "strand": "math",
+     "id": "kita-fasching",
+     "pages": [
+      "symmetrie-leicht-k992-6"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-245",
+      "K-424"
+     ],
+     "strand": "motor",
+     "hint": "leicht (die Vorschule nutzt den Typ); Luftschlangen",
+     "id": "kita-fasching",
+     "pages": [
+      "schwunguebungen-leicht-verschiedenes-k245-3",
+      "bilder-nachspuren-leicht-k424-4"
+     ]
+    },
+    {
+     "point": "K:shadow-closure",
+     "types": [
+      "K-069",
+      "K-057"
+     ],
+     "strand": "math",
+     "hint": "visuelle-wahrnehmung-musik",
+     "id": "kita-fasching",
+     "pages": [
+      "visuelle-wahrnehmung-musik-k069-3"
+     ]
+    },
+    {
+     "point": "K:flashlight-shadows",
+     "types": [
+      "K-967"
+     ],
+     "strand": "science",
+     "id": "kita-fasching-schatten",
+     "hint": "leicht (die Vorschule nutzt den Typ): Schattentheater",
+     "pages": [
+      "sachunterricht-zuordnen-leicht-k967-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-freundschaft",
+   "slug": "freundschaft-kita",
+   "title": "Freundschaft",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "metaTitle": "Kita-Thema Freundschaft: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen gemeinsame Spiele, wechseln sich ab und teilen, lösen einen Streit um ein Spielzeug und spuren Wege nach.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten aktivitaten",
+     "id": "kita-freundschaft",
+     "pages": [
+      "bildkarten-leicht-aktivitaten-k324-9"
+     ]
+    },
+    {
+     "point": "K:take-turns-share",
+     "types": [
+      "K-713"
+     ],
+     "strand": "science",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-freundschaft",
+     "pages": [
+      "gefuehle-erkennen-leicht-k713-6"
+     ]
+    },
+    {
+     "point": "K:solve-a-toy-problem",
+     "types": [
+      "K-873"
+     ],
+     "strand": "science",
+     "sibling": true,
+     "id": "kita-freundschaft",
+     "pages": [
+      "gefuehle-erkennen-leicht-k873-2"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-387",
+      "K-422"
+     ],
+     "strand": "motor",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-freundschaft",
+     "pages": [
+      "schwunguebungen-gesichter-sw-k387",
+      "bilder-nachspuren-leicht-k422-2"
+     ]
+    },
+    {
+     "point": "K:compare-groups",
+     "types": [
+      "K-641"
+     ],
+     "strand": "math",
+     "id": "kita-freundschaft-paare",
+     "hint": "leicht (die Vorschule nutzt den Typ): Paare bilden",
+     "pages": [
+      "mengen-vergleichen-leicht-fruhling-k641"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-gesund-essen",
+   "slug": "gesunde-ernaehrung-kita",
+   "title": "Gesund essen: Frühstück, Obst und Gemüse",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "metaTitle": "Kita-Thema Gesund essen: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Frühstücksbilder, schauen ein Buch an, zählen und spuren Zahlen, sortieren Lebensmittel und legen ein Obstdiagramm.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten fruhstuck",
+     "id": "kita-gesund-essen",
+     "pages": [
+      "bildkarten-fruhstuck-k324-125"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Was ist gesund?» (lesehefte-k629/k631)",
+     "id": "kita-gesund-essen",
+     "pages": [
+      "lesehefte-k629-wasistgesund",
+      "lesehefte-k631-wasistgesund"
+     ],
+     "titles": {
+      "lesehefte-k629-wasistgesund": "Bilderbuch: Was ist gesund?",
+      "lesehefte-k631-wasistgesund": "Was ist gesund? Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "K:numeral-formation",
+     "types": [
+      "K-467"
+     ],
+     "strand": "math",
+     "id": "kita-gesund-essen",
+     "pages": [
+      "zahlen-schreiben-lernen-leicht-gemuse-k467-4"
+     ]
+    },
+    {
+     "point": "K:healthy-food",
+     "types": [
+      "K-203"
+     ],
+     "strand": "science",
+     "id": "kita-gesund-essen",
+     "pages": [
+      "sachunterricht-sortieren-k203-4"
+     ]
+    },
+    {
+     "point": "K:make-a-picture-graph",
+     "types": [
+      "K-823"
+     ],
+     "strand": "math",
+     "sibling": true,
+     "hint": "Unser Obstkorb",
+     "id": "kita-gesund-essen",
+     "pages": [
+      "diagramme-leicht-k823-6"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-236",
+      "K-426"
+     ],
+     "strand": "motor",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-gesund-essen",
+     "pages": [
+      "schwunguebungen-leicht-gemuse-sw-k236-90",
+      "bilder-nachspuren-k426"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-gesund-bleiben",
+   "slug": "gesund-bleiben-kita",
+   "title": "Gesund bleiben: Hände waschen, Zähne putzen",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "Kita-Thema Gesund bleiben: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Dinge von Arzt und Krankenhaus, hören ein Zahnputzbuch, ordnen Pflegesachen zu und sprechen über Schlaf und Spiel.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten krankenhaus",
+     "id": "kita-gesund-bleiben",
+     "pages": [
+      "bildkarten-leicht-krankenhaus-k324-57"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Zähneputzen» (lesehefte-k629/k631)",
+     "id": "kita-gesund-bleiben",
+     "pages": [
+      "lesehefte-k629-zaehneputzen",
+      "lesehefte-k631-zaehneputzen"
+     ],
+     "titles": {
+      "lesehefte-k629-zaehneputzen": "Bilderbuch: Zähne putzen",
+      "lesehefte-k631-zaehneputzen": "Zähne putzen: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "K:hygiene-habits",
+     "types": [
+      "K-380"
+     ],
+     "strand": "science",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-gesund-bleiben",
+     "pages": [
+      "hygiene-und-koerperpflege-leicht-k380-5"
+     ]
+    },
+    {
+     "point": "K:shadow-closure",
+     "types": [
+      "K-069",
+      "K-057"
+     ],
+     "strand": "math",
+     "hint": "visuelle-wahrnehmung-leicht-krankenhaus",
+     "id": "kita-gesund-bleiben",
+     "pages": [
+      "visuelle-wahrnehmung-leicht-krankenhaus-k069-5"
+     ]
+    },
+    {
+     "point": "K:sleep-play",
+     "types": [
+      "K-706"
+     ],
+     "strand": "science",
+     "id": "kita-gesund-bleiben",
+     "pages": [
+      "hygiene-und-koerperpflege-leicht-k706-6"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-245",
+      "K-425"
+     ],
+     "strand": "motor",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-gesund-bleiben",
+     "pages": [
+      "schwunguebungen-leicht-tiere-sw-3-k245-4",
+      "bilder-nachspuren-k425"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-wetter",
+   "slug": "wetter-kita",
+   "title": "Das Wetter",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "Kita-Thema Wetter: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Wetterbilder, hören ein Wetterbuch, führen einen Wetterkalender, beobachten den Wind und spuren Regenbilder nach.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten wetter",
+     "id": "kita-wetter",
+     "pages": [
+      "bildkarten-wetter-k324-193"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Das Wetter» (lesehefte-k629/k631)",
+     "id": "kita-wetter",
+     "pages": [
+      "lesehefte-k629-daswetter",
+      "lesehefte-k631-daswetter"
+     ],
+     "titles": {
+      "lesehefte-k629-daswetter": "Bilderbuch: Das Wetter",
+      "lesehefte-k631-daswetter": "Das Wetter: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "K:weather-temperature",
+     "types": [
+      "K-364",
+      "K-356"
+     ],
+     "strand": "science",
+     "id": "kita-wetter",
+     "pages": [
+      "wettersymbole-k364",
+      "wettersymbole-leicht-k356-2"
+     ]
+    },
+    {
+     "point": "K:wind-watch",
+     "types": [
+      "K-688"
+     ],
+     "strand": "science",
+     "id": "kita-wetter",
+     "pages": [
+      "wettersymbole-leicht-k688-6"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-424",
+      "K-418"
+     ],
+     "strand": "motor",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-wetter",
+     "pages": [
+      "bilder-nachspuren-leicht-k424-6",
+      "bilder-nachspuren-leicht-k418-5"
+     ]
+    },
+    {
+     "point": "K:numeral-formation",
+     "types": [
+      "K-467"
+     ],
+     "strand": "math",
+     "id": "kita-wetter-zaehlen",
+     "hint": "zahlen-schreiben-lernen-wetter",
+     "pages": [
+      "zahlen-schreiben-lernen-wetter-k467-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-post",
+   "slug": "post-kita",
+   "title": "Briefe und Post",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "Kita-Thema Post: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Dinge der Post, malen und kritzeln einen eigenen Brief, finden den Platz in der Reihe und helfen dem Briefträger.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten postamt",
+     "id": "kita-post",
+     "pages": [
+      "bildkarten-postamt-k324-167"
+     ]
+    },
+    {
+     "point": "K:write-for-a-reason",
+     "types": [
+      "K-879"
+     ],
+     "strand": "literacy",
+     "sibling": true,
+     "hint": "malen und kritzeln erlaubt",
+     "id": "kita-post",
+     "pages": [
+      "schwunguebungen-leicht-k879-2"
+     ]
+    },
+    {
+     "point": "K:ordinal-position",
+     "types": [
+      "K-320"
+     ],
+     "strand": "math",
+     "hint": "leicht (die Vorschule nutzt den Typ); ordnungszahlen-leicht-postamt",
+     "id": "kita-post",
+     "pages": [
+      "ordnungszahlen-leicht-postamt-k320-36"
+     ]
+    },
+    {
+     "point": "K:mazes",
+     "types": [
+      "K-405"
+     ],
+     "strand": "motor",
+     "hint": "Briefträger-Labyrinth",
+     "id": "kita-post",
+     "pages": [
+      "labyrinth-raetsel-k405-18"
+     ]
+    },
+    {
+     "point": "K:natural-made",
+     "types": [
+      "K-214"
+     ],
+     "strand": "science",
+     "id": "kita-post-papier",
+     "hint": "leicht (die Vorschule nutzt den Typ): Papier schöpfen",
+     "pages": [
+      "sachunterricht-sortieren-leicht-k214-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-berufe",
+   "slug": "berufe-kita",
+   "title": "Berufe: Menschen, die uns helfen",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "Kita-Thema Berufe: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Berufe, schauen ein Buch an, ordnen jedem Beruf sein Werkzeug zu, verbinden Punkte bis 10 und finden Schatten.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten berufe",
+     "id": "kita-berufe",
+     "pages": [
+      "bildkarten-berufe-k324-164"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Berufe» (lesehefte-k629/k631)",
+     "id": "kita-berufe",
+     "pages": [
+      "lesehefte-k629-berufe",
+      "lesehefte-k631-berufe"
+     ],
+     "titles": {
+      "lesehefte-k629-berufe": "Bilderbuch: Berufe",
+      "lesehefte-k631-berufe": "Berufe: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "K:community-helpers",
+     "types": [
+      "K-213"
+     ],
+     "strand": "science",
+     "id": "kita-berufe",
+     "pages": [
+      "sachunterricht-zuordnen-leicht-k213-6"
+     ]
+    },
+    {
+     "point": "K:dot-to-dot-sequence",
+     "types": [
+      "K-294"
+     ],
+     "strand": "math",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-berufe",
+     "pages": [
+      "punkt-zu-punkt-k294-4"
+     ]
+    },
+    {
+     "point": "K:shadow-closure",
+     "types": [
+      "K-057",
+      "K-069"
+     ],
+     "strand": "math",
+     "hint": "bilder-zuordnen-berufe",
+     "id": "kita-berufe",
+     "pages": [
+      "bilder-zuordnen-berufe-k057-6"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-236",
+      "K-386"
+     ],
+     "strand": "motor",
+     "id": "kita-berufe-schwung",
+     "hint": "leicht (die Vorschule nutzt den Typ); berufe",
+     "pages": [
+      "schwunguebungen-berufe-k236-164",
+      "schwunguebungen-leicht-berufe-k386-5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-feuerwehr",
+   "slug": "feuerwehr-kita",
+   "title": "Die Feuerwehr",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "Kita-Thema Feuerwehr: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder schauen ein Feuerwehrbuch an, ordnen Schlauch, Leiter und Helm zu, lösen ein Labyrinth und spuren Fahrzeuge nach.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Die Feuerwehr» (lesehefte-k629/k631)",
+     "id": "kita-feuerwehr",
+     "pages": [
+      "lesehefte-k629-diefeuerwehr",
+      "lesehefte-k631-diefeuerwehr"
+     ],
+     "titles": {
+      "lesehefte-k629-diefeuerwehr": "Bilderbuch: Die Feuerwehr",
+      "lesehefte-k631-diefeuerwehr": "Die Feuerwehr: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "P:fire-brigade-kit",
+     "types": [
+      "K-994"
+     ],
+     "title": "Was braucht die Feuerwehr?",
+     "line": "BG.3.4.1 GR.3.2.0.3 SBP.2.5.3.3",
+     "strand": "science",
+     "id": "kita-feuerwehr",
+     "pages": [
+      "sachunterricht-sortieren-leicht-k994-2"
+     ]
+    },
+    {
+     "point": "K:mazes",
+     "types": [
+      "K-405"
+     ],
+     "strand": "motor",
+     "hint": "Feuerwehrmann und Feuerwehrauto",
+     "id": "kita-feuerwehr",
+     "pages": [
+      "labyrinth-raetsel-leicht-k405-8"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-432",
+      "K-422"
+     ],
+     "strand": "motor",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-feuerwehr",
+     "pages": [
+      "bilder-nachspuren-k422-11"
+     ]
+    },
+    {
+     "point": "K:heavy-light",
+     "types": [
+      "K-038"
+     ],
+     "strand": "math",
+     "id": "kita-feuerwehr-schwer",
+     "hint": "leicht (die Vorschule nutzt den Typ); messen-leicht-fahrzeuge",
+     "pages": [
+      "messen-leicht-fahrzeuge-k038-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-ostern",
+   "slug": "ostern-kita",
+   "title": "Ostern im Frühling",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "metaTitle": "Kita-Thema Ostern: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Osterbilder, schauen ein Osterbuch an, finden Gleiches und Anderes, malen Muster auf Ostereier und spuren Bögen.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten ostern",
+     "id": "kita-ostern",
+     "pages": [
+      "bildkarten-ostern-k324-136"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Ostern» (lesehefte-k629/k631)",
+     "id": "kita-ostern",
+     "pages": [
+      "lesehefte-k629-esistostern",
+      "lesehefte-k631-esistostern"
+     ],
+     "titles": {
+      "lesehefte-k629-esistostern": "Bilderbuch: Es ist Ostern",
+      "lesehefte-k631-esistostern": "Es ist Ostern: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "K:same-different-visual",
+     "types": [
+      "K-039",
+      "K-044"
+     ],
+     "strand": "math",
+     "hint": "visuelle-wahrnehmung-ostern-sw-2",
+     "id": "kita-ostern",
+     "pages": [
+      "visuelle-wahrnehmung-ostern-sw-2-k039-6"
+     ]
+    },
+    {
+     "point": "P:easter-egg-patterns",
+     "types": [
+      "K-995"
+     ],
+     "title": "Ostereier mit Mustern: Male weiter",
+     "line": "BG.7.5.1 BG.6.3.3 SBP.2.6.3.1",
+     "strand": "math",
+     "id": "kita-ostern",
+     "pages": [
+      "muster-fortsetzen-leicht-k995-6"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-236",
+      "K-245"
+     ],
+     "strand": "motor",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-ostern",
+     "pages": [
+      "schwunguebungen-ostern-sw-2-k236-105",
+      "schwunguebungen-leicht-fruhling-k245-5"
+     ]
+    },
+    {
+     "point": "K:living-nonliving",
+     "types": [
+      "K-201"
+     ],
+     "strand": "science",
+     "id": "kita-ostern-lebendig",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "pages": [
+      "sachunterricht-sortieren-k201-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-fruehling",
+   "slug": "fruehling-kita",
+   "title": "Frühling: Tierkinder und Vögel",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "metaTitle": "Kita-Thema Frühling: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Frühlingsbilder, hören ein Frühlingsbuch, verbinden Punkte zum Küken, finden Tierkinder und lösen ein Labyrinth.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten fruhling / vogel",
+     "id": "kita-fruehling",
+     "pages": [
+      "bildkarten-fruhling-k324-175"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Der Frühling kommt» (lesehefte-k629/k631)",
+     "id": "kita-fruehling",
+     "pages": [
+      "lesehefte-k629-derfruehlingkommt",
+      "lesehefte-k631-derfruehlingkommt"
+     ],
+     "titles": {
+      "lesehefte-k629-derfruehlingkommt": "Bilderbuch: Der Frühling kommt",
+      "lesehefte-k631-derfruehlingkommt": "Der Frühling kommt: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "K:dot-to-dot-sequence",
+     "types": [
+      "K-294"
+     ],
+     "strand": "math",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-fruehling",
+     "pages": [
+      "punkt-zu-punkt-k294-5"
+     ]
+    },
+    {
+     "point": "K:animal-babies",
+     "types": [
+      "K-205"
+     ],
+     "strand": "science",
+     "id": "kita-fruehling",
+     "pages": [
+      "sachunterricht-zuordnen-leicht-k205-2"
+     ]
+    },
+    {
+     "point": "K:mazes",
+     "types": [
+      "K-406"
+     ],
+     "strand": "motor",
+     "id": "kita-fruehling",
+     "pages": [
+      "labyrinth-raetsel-leicht-k406-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-garten",
+   "slug": "garten-kita",
+   "title": "Pflanzen und Garten",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "metaTitle": "Kita-Thema Pflanzen und Garten: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Blumen, finden Plätze in der Reihe, säen Kresse, trennen Müll, spuren Linien nach und hören ein Wiesenbuch.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten blumen",
+     "id": "kita-garten",
+     "pages": [
+      "bildkarten-leicht-blumen-k324-45"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Auf der Wiese» (lesehefte-k629/k631)",
+     "id": "kita-garten",
+     "pages": [
+      "lesehefte-k629-aufderwiese",
+      "lesehefte-k631-aufderwiese"
+     ],
+     "titles": {
+      "lesehefte-k629-aufderwiese": "Bilderbuch: Auf der Wiese",
+      "lesehefte-k631-aufderwiese": "Auf der Wiese: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "K:ordinal-position",
+     "types": [
+      "K-320"
+     ],
+     "strand": "math",
+     "hint": "leicht (die Vorschule nutzt den Typ); ordnungszahlen-leicht-blumen",
+     "id": "kita-garten",
+     "pages": [
+      "ordnungszahlen-leicht-blumen-k320-23"
+     ]
+    },
+    {
+     "point": "K:plant-needs",
+     "types": [
+      "K-376",
+      "G1-760"
+     ],
+     "strand": "science",
+     "hint": "G1-760 Kresse-Versuch",
+     "id": "kita-garten",
+     "pages": [
+      "teile-der-pflanze-k376",
+      "teile-der-pflanze-leicht-g1760-6"
+     ]
+    },
+    {
+     "point": "K:recycling",
+     "types": [
+      "K-357",
+      "K-366"
+     ],
+     "strand": "science",
+     "hint": "K-357 leicht",
+     "id": "kita-garten",
+     "pages": [
+      "muelltrennung-leicht-k357-7",
+      "muelltrennung-k366"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-425",
+      "K-236"
+     ],
+     "strand": "motor",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-garten",
+     "pages": [
+      "bilder-nachspuren-k425-11",
+      "schwunguebungen-gemuse-sw-2-k236-189"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-krabbeltiere",
+   "slug": "krabbeltiere-kita",
+   "title": "Krabbeltiere: Käfer, Raupen und Bienen",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "Kita-Thema Krabbeltiere: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Krabbeltiere, spuren Zahlen nach, hören ein Bienenbuch, ordnen Raupe und Schmetterling und lösen ein Labyrinth.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten insekten-und-kafer",
+     "id": "kita-krabbeltiere",
+     "pages": [
+      "bildkarten-insekten-und-kafer-k324-157"
+     ]
+    },
+    {
+     "point": "K:numeral-formation",
+     "types": [
+      "K-467"
+     ],
+     "strand": "math",
+     "hint": "zahlen-schreiben-lernen-insekten-und-kafer",
+     "id": "kita-krabbeltiere",
+     "pages": [
+      "zahlen-schreiben-lernen-insekten-und-kafer-k467-3"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Bienen» (lesehefte-k629/k631)",
+     "id": "kita-krabbeltiere",
+     "pages": [
+      "lesehefte-k629-bienen",
+      "lesehefte-k631-bienen"
+     ],
+     "titles": {
+      "lesehefte-k629-bienen": "Bilderbuch: Bienen",
+      "lesehefte-k631-bienen": "Bienen: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "P:caterpillar-to-butterfly",
+     "types": [
+      "K-996"
+     ],
+     "title": "Von der Raupe zum Schmetterling",
+     "line": "BG.8.1.1 BG.9.2.1 SBP.2.5.3.1",
+     "strand": "science",
+     "id": "kita-krabbeltiere",
+     "pages": [
+      "entwicklung-von-tieren-leicht-k996-2"
+     ]
+    },
+    {
+     "point": "K:mazes",
+     "types": [
+      "K-413"
+     ],
+     "strand": "motor",
+     "id": "kita-krabbeltiere",
+     "pages": [
+      "labyrinth-raetsel-k413-10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-teich",
+   "slug": "teich-kita",
+   "title": "Am Teich: Frösche und Enten",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "Kita-Thema Am Teich: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Tiere am Teich, finden Reime, spuren und zählen Enten, hören ein Teichbuch und finden den Platz in der Froschreihe.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten reptilien-und-amphibien",
+     "id": "kita-teich",
+     "pages": [
+      "bildkarten-leicht-reptilien-und-amphibien-k324-70"
+     ]
+    },
+    {
+     "point": "K:rhyme",
+     "types": [
+      "K-352"
+     ],
+     "strand": "literacy",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-teich",
+     "pages": [
+      "reimwoerter-leicht-k352-9-and"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-427",
+      "K-425"
+     ],
+     "strand": "motor",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-teich",
+     "pages": [
+      "bilder-nachspuren-k427",
+      "bilder-nachspuren-leicht-k425-5"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Am Teich» (lesehefte-k629/k631)",
+     "id": "kita-teich",
+     "pages": [
+      "lesehefte-k629-amteich",
+      "lesehefte-k631-amteich"
+     ],
+     "titles": {
+      "lesehefte-k629-amteich": "Bilderbuch: Am Teich",
+      "lesehefte-k631-amteich": "Am Teich: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "K:ordinal-position",
+     "types": [
+      "K-336"
+     ],
+     "strand": "math",
+     "hint": "ordnungszahlen-leicht-reptilien-und-amphibien",
+     "id": "kita-teich",
+     "pages": [
+      "ordnungszahlen-leicht-reptilien-und-amphibien-k336"
+     ]
+    },
+    {
+     "point": "K:animal-home",
+     "types": [
+      "K-692"
+     ],
+     "strand": "science",
+     "id": "kita-teich-frosch",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "pages": [
+      "lebensraeume-der-tiere-leicht-k692-6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-fahrzeuge",
+   "slug": "fahrzeuge-kita",
+   "title": "Fahrzeuge",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "Kita-Thema Fahrzeuge: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Fahrzeuge, finden passende Schatten, sortieren Fahrzeuge zu Land, Wasser und Luft und spuren Fahrzeuge nach.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324",
+      "K-347"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten fahrzeuge; K-347 schwer-fahrzeuge-sw",
+     "id": "kita-fahrzeuge",
+     "pages": [
+      "bildkarten-fahrzeuge-sw-2-k324-191"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Fahrzeuge» (lesehefte-k629/k631)",
+     "id": "kita-fahrzeuge",
+     "pages": [
+      "lesehefte-k629-fahrzeuge",
+      "lesehefte-k631-fahrzeuge"
+     ],
+     "titles": {
+      "lesehefte-k629-fahrzeuge": "Bilderbuch: Fahrzeuge",
+      "lesehefte-k631-fahrzeuge": "Fahrzeuge: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "K:shadow-closure",
+     "types": [
+      "K-057",
+      "K-069"
+     ],
+     "strand": "math",
+     "hint": "bilder-zuordnen-fahrzeuge",
+     "id": "kita-fahrzeuge",
+     "pages": [
+      "bilder-zuordnen-fahrzeuge-k057",
+      "visuelle-wahrnehmung-schwer-fahrzeuge-k069-3"
+     ]
+    },
+    {
+     "point": "K:transport-flying",
+     "types": [
+      "K-210",
+      "K-206"
+     ],
+     "strand": "science",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-fahrzeuge",
+     "pages": [
+      "sachunterricht-sortieren-k210-3",
+      "sachunterricht-sortieren-k206-5"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-432",
+      "K-420"
+     ],
+     "strand": "motor",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-fahrzeuge",
+     "pages": [
+      "bilder-nachspuren-k432",
+      "bilder-nachspuren-leicht-k420-5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-verkehr",
+   "slug": "verkehrserziehung-kita",
+   "title": "Sicher zu Fuß: Ampel und Straße",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "Kita-Thema Sicher zu Fuß: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder sprechen über die Ampel, malen Ampeln an, üben das Überqueren der Straße, wählen helle Kleidung und spuren Zebrastreifen.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "lesehefte-k631-dieampel (Die Ampel)",
+     "id": "kita-verkehr",
+     "pages": [
+      "lesehefte-k631-dieampel"
+     ],
+     "titles": {
+      "lesehefte-k631-dieampel": "Die Ampel: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "K:road-safety",
+     "types": [
+      "K-369",
+      "K-373"
+     ],
+     "strand": "science",
+     "id": "kita-verkehr",
+     "pages": [
+      "verkehrserziehung-leicht-k369-7",
+      "verkehrserziehung-k373"
+     ]
+    },
+    {
+     "point": "K:road-safety",
+     "types": [
+      "K-374",
+      "G1-767"
+     ],
+     "strand": "science",
+     "hint": "Schritte über die Straße mit einem Erwachsenen; G1-767 sichere und gefährliche Stellen",
+     "id": "kita-verkehr-2",
+     "pages": [
+      "verkehrserziehung-k374",
+      "verkehrserziehung-leicht-g1767-2"
+     ]
+    },
+    {
+     "point": "P:be-seen",
+     "types": [
+      "K-997"
+     ],
+     "title": "Gut gesehen: Wer leuchtet im Dunkeln?",
+     "line": "GR.3.2.0.3 BG.3.4.1 SBP.2.1.3.3",
+     "strand": "science",
+     "id": "kita-verkehr",
+     "pages": [
+      "verkehrserziehung-k997"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-422",
+      "K-244"
+     ],
+     "strand": "motor",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-verkehr",
+     "pages": [
+      "bilder-nachspuren-k422-7"
+     ]
+    },
+    {
+     "point": "K:ordinal-position",
+     "types": [
+      "K-320"
+     ],
+     "strand": "math",
+     "id": "kita-verkehr-reihe",
+     "hint": "leicht (die Vorschule nutzt den Typ); ordnungszahlen-leicht-fahrzeuge",
+     "pages": [
+      "ordnungszahlen-leicht-fahrzeuge-k320-47"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-zoo",
+   "slug": "zoo-kita",
+   "title": "Im Zoo",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "metaTitle": "Kita-Thema Zoo: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Zootiere, klatschen Tiernamen, finden Plätze in der Reihe, raten Tiere aus Beschreibungen und spuren ein Tier nach.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten zootiere",
+     "id": "kita-zoo",
+     "pages": [
+      "bildkarten-zootiere-k324-195"
+     ]
+    },
+    {
+     "point": "K:count-syllables",
+     "types": [
+      "K-234"
+     ],
+     "strand": "literacy",
+     "sibling": true,
+     "hint": "Tiernamen klatschen",
+     "id": "kita-zoo",
+     "pages": [
+      "laute-und-silben-k234-3"
+     ]
+    },
+    {
+     "point": "K:ordinal-position",
+     "types": [
+      "K-336"
+     ],
+     "strand": "math",
+     "hint": "ordnungszahlen-leicht-zootiere",
+     "id": "kita-zoo",
+     "pages": [
+      "ordnungszahlen-leicht-zootiere-k336-3"
+     ]
+    },
+    {
+     "point": "K:describe-and-say-more",
+     "types": [
+      "K-776"
+     ],
+     "strand": "literacy",
+     "sibling": true,
+     "hint": "leicht (die Vorschule nutzt K-764)",
+     "id": "kita-zoo",
+     "pages": [
+      "wortschatz-mit-bildern-leicht-k776-8"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-420",
+      "K-236"
+     ],
+     "strand": "motor",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-zoo",
+     "pages": [
+      "bilder-nachspuren-k420-8",
+      "schwunguebungen-tiere-sw-2-k236-110"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Im Zoo» (lesehefte-k629/k631)",
+     "id": "kita-zoo",
+     "pages": [
+      "lesehefte-k629-imzoo",
+      "lesehefte-k631-imzoo"
+     ],
+     "titles": {
+      "lesehefte-k629-imzoo": "Bilderbuch: Im Zoo",
+      "lesehefte-k631-imzoo": "Im Zoo: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "K:animal-food",
+     "types": [
+      "K-691"
+     ],
+     "strand": "science",
+     "id": "kita-zoo-futter",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "pages": [
+      "lebensraeume-der-tiere-leicht-k691-6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-meer",
+   "slug": "meer-kita",
+   "title": "Am Meer",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "metaTitle": "Kita-Thema Am Meer: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Meerestiere, vergleichen, was mehr wiegt, halten ihre Entdeckungen fest und spuren Wal und Wellen nach.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324",
+      "K-347"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten meeresleben; K-347 leicht-meeresleben",
+     "id": "kita-meer",
+     "pages": [
+      "bildkarten-meeresleben-k324-165",
+      "bildkarten-leicht-meeresleben-k347"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Im Meer» (lesehefte-k629/k631)",
+     "id": "kita-meer",
+     "pages": [
+      "lesehefte-k629-immeer",
+      "lesehefte-k631-immeer"
+     ],
+     "titles": {
+      "lesehefte-k629-immeer": "Bilderbuch: Im Meer",
+      "lesehefte-k631-immeer": "Im Meer: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "K:heavy-light",
+     "types": [
+      "K-038"
+     ],
+     "strand": "math",
+     "hint": "leicht (die Vorschule nutzt den Typ); messen-leicht-meeresleben",
+     "id": "kita-meer",
+     "pages": [
+      "messen-leicht-meeresleben-k038-3"
+     ]
+    },
+    {
+     "point": "K:we-found-out",
+     "types": [
+      "K-890"
+     ],
+     "strand": "science",
+     "sibling": true,
+     "id": "kita-meer",
+     "pages": [
+      "schreiben-zum-bild-leicht-k890-6"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-419",
+      "K-431"
+     ],
+     "strand": "motor",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-meer",
+     "pages": [
+      "bilder-nachspuren-k419",
+      "bilder-nachspuren-leicht-k431-6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-sommer",
+   "slug": "sommer-kita",
+   "title": "Sommer, Sonne, Wasser",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "metaTitle": "Kita-Thema Sommer: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder ordnen den Bau einer Sandburg, schütten Wasser um und sehen, was mehr fasst, benennen Sommerbilder und spuren Wellen nach.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:story-sequencing",
+     "types": [
+      "K-381"
+     ],
+     "strand": "literacy",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-sommer",
+     "pages": [
+      "bildergeschichten-leicht-k381-8"
+     ]
+    },
+    {
+     "point": "K:which-holds-more",
+     "types": [
+      "K-885"
+     ],
+     "strand": "math",
+     "sibling": true,
+     "id": "kita-sommer",
+     "pages": [
+      "messen-leicht-k885-6"
+     ]
+    },
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten strand / sommer",
+     "id": "kita-sommer",
+     "pages": [
+      "bildkarten-strand-k324-117"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Im Sommer» (lesehefte-k629/k631)",
+     "id": "kita-sommer",
+     "pages": [
+      "lesehefte-k629-imsommer",
+      "lesehefte-k631-imsommer"
+     ],
+     "titles": {
+      "lesehefte-k629-imsommer": "Bilderbuch: Im Sommer",
+      "lesehefte-k631-imsommer": "Im Sommer: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-431",
+      "K-244"
+     ],
+     "strand": "motor",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-sommer",
+     "pages": [
+      "bilder-nachspuren-leicht-k431-2",
+      "schwunguebungen-leicht-strand-sw-2-k244-2"
+     ]
+    },
+    {
+     "point": "K:sun-warms",
+     "types": [
+      "K-703"
+     ],
+     "strand": "science",
+     "id": "kita-sommer-sonne",
+     "hint": "leicht (die Vorschule nutzt den Typ)",
+     "pages": [
+      "sonne-mond-und-planeten-leicht-k703-6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dep-wald",
+   "slug": "wald-kita",
+   "title": "Waldwoche: Draußen im Wald",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "metaTitle": "Kita-Thema Waldwoche: Angebote für die Woche",
+   "metaDescription": "{L} Angebote für eine Woche: Kinder benennen Waldtiere, finden Unterschiede, suchen versteckte Tiere, hören ein Waldbuch und spielen Wald-Bingo.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "strand": "literacy",
+     "hint": "Bildkarten natur-sw / haus-und-natur-sw (nicht «camping»: Grill, Hotdog)",
+     "id": "kita-wald",
+     "pages": [
+      "bildkarten-waldtiere-k324-147"
+     ]
+    },
+    {
+     "point": "K:spot-the-difference",
+     "types": [
+      "K-397"
+     ],
+     "strand": "math",
+     "hint": "leicht",
+     "id": "kita-wald",
+     "pages": [
+      "fehlersuchbilder-leicht-k397-2"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "G1-433",
+      "K-426"
+     ],
+     "strand": "motor",
+     "hint": "G1-433 versteckte Waldtiere; K-426 leicht (die Vorschule nutzt den Typ)",
+     "id": "kita-wald",
+     "pages": [
+      "bilder-nachspuren-g1433",
+      "bilder-nachspuren-leicht-k426-3"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "strand": "literacy",
+     "hint": "Bilderbuch «Im Wald» (lesehefte-k629/k631)",
+     "id": "kita-wald",
+     "pages": [
+      "lesehefte-k629-imwald",
+      "lesehefte-k631-imwald"
+     ],
+     "titles": {
+      "lesehefte-k629-imwald": "Bilderbuch: Im Wald",
+      "lesehefte-k631-imwald": "Im Wald: Lesen und darüber sprechen"
+     }
+    },
+    {
+     "point": "P:forest-bingo",
+     "types": [
+      "K-998"
+     ],
+     "title": "Wald-Bingo: Was entdeckst du im Wald?",
+     "line": "BG.9.1.2 GR.3.2.7.1 BG.8.1.1",
+     "strand": "science",
+     "id": "kita-wald",
+     "pages": [
+      "bingo-leicht-k998-2"
+     ]
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "P": [
+   "dep-ankommen",
+   "dep-ich-bin-ich",
+   "dep-gefuehle",
+   "dep-familie",
+   "dep-apfel",
+   "dep-erntedank",
+   "dep-herbst",
+   "dep-bauernhof",
+   "dep-sankt-martin",
+   "dep-haustiere",
+   "dep-baustelle",
+   "dep-baecker",
+   "dep-advent",
+   "dep-winter",
+   "dep-spielzeug",
+   "dep-kleidung",
+   "dep-weltall",
+   "dep-fasching",
+   "dep-freundschaft",
+   "dep-gesund-essen",
+   "dep-gesund-bleiben",
+   "dep-wetter",
+   "dep-post",
+   "dep-berufe",
+   "dep-feuerwehr",
+   "dep-ostern",
+   "dep-fruehling",
+   "dep-garten",
+   "dep-krabbeltiere",
+   "dep-teich",
+   "dep-fahrzeuge",
+   "dep-verkehr",
+   "dep-zoo",
+   "dep-meer",
+   "dep-sommer",
+   "dep-wald"
+  ]
+ }
+}

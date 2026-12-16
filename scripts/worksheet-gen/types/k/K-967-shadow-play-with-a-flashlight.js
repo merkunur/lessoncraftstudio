@@ -1,0 +1,7 @@
+/** K-967 — Schattenspiel mit der Taschenlampe (Batch DE-SU-A, German Vorschule Sachthemen, Daily Teaching System, 2026-12-16; NEEDS de-su-8; German only). su-de-k.js mode 'schatten'. */
+'use strict';
+const { makeSuDeKType } = require('../_shared/su-de-k.js');
+module.exports = makeSuDeKType({
+  id: "K-967", slug: "shadow-play-with-a-flashlight", mode: "schatten", exerciseType: "science-match",
+  i18n: { en: { title: "Shadow Play With a Flashlight (German)", instruction: 'A German Vorschule page: an adult reads every word aloud.' } },
+});

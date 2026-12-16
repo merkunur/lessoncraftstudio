@@ -52,6 +52,18 @@
     "kmk-mathematik": {
      "short": "Bildungsstandards (KMK)",
      "show": "area"
+    },
+    "jfmk-gemeinsamer-rahmen": {
+     "short": "Gemeinsamer Rahmen (JFMK/KMK)",
+     "show": "area"
+    },
+    "jfmk-gemeinsamer-rahmen-arts": {
+     "short": "Gemeinsamer Rahmen (JFMK/KMK)",
+     "show": "area"
+    },
+    "jfmk-gemeinsamer-rahmen-pe": {
+     "short": "Gemeinsamer Rahmen (JFMK/KMK)",
+     "show": "area"
     }
    }
   },
@@ -92,6 +104,18 @@
     "lp-nrw-sachunterricht": {
      "short": "Lehrplan NRW",
      "show": "area"
+    },
+    "bildungsgrundsaetze-nrw": {
+     "short": "Bildungsgrundsätze NRW",
+     "show": "area"
+    },
+    "bildungsgrundsaetze-nrw-arts": {
+     "short": "Bildungsgrundsätze NRW",
+     "show": "area"
+    },
+    "bildungsgrundsaetze-nrw-pe": {
+     "short": "Bildungsgrundsätze NRW",
+     "show": "area"
     }
    }
   },
@@ -112,6 +136,18 @@
     "lp-sn-sachunterricht": {
      "short": "Lehrplan Sachsen",
      "show": "label"
+    },
+    "saechsischer-bildungsplan": {
+     "short": "Sächsischer Bildungsplan",
+     "show": "label"
+    },
+    "saechsischer-bildungsplan-arts": {
+     "short": "Sächsischer Bildungsplan",
+     "show": "label"
+    },
+    "saechsischer-bildungsplan-pe": {
+     "short": "Sächsischer Bildungsplan",
+     "show": "area"
     }
    }
   },

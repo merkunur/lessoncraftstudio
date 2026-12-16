@@ -20,7 +20,7 @@
     "where": "Wo?"
   },
   "qPrefix": "",
-  "sortThingForm": "nomArticle",
+  "sortThingForm": "nomArticle", "sortWhatObjects": true,
   "genderFilter": {},
   "excludeThings": [],
   "avoidThings": ["bear", "nectarine", "lime"],

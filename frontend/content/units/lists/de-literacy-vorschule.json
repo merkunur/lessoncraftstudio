@@ -1,0 +1,831 @@
+{
+ "$comment": "Vorschule Deutsch, adapted from the English K literacy year (G5b, 2026-12-16). See docs/daily-teaching-system/year/YEAR-ADAPT.de.literacy.md. A lesson with \"needs\" has no German page yet (NEEDS table); a lesson whose types are not published in de is a sibling to be made in German.",
+ "units": [
+  {
+   "id": "dek-ich-du-wir",
+   "slug": "ich-du-wir-ankommen-und-miteinander-sprechen-vorschule",
+   "title": "Ich, du, wir: ankommen und miteinander sprechen",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Vorschule Deutsch: Ich, du, wir – ankommen | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder stellen sich vor, entdecken ihren Namen, begrüßen sich, halten Gesprächsregeln ein und zeigen ihre Sprachen.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:all-about-me-personal",
+     "types": [
+      "K-323",
+      "K-342"
+     ],
+     "id": "das-bin-ich",
+     "title": "Das bin ich"
+    },
+    {
+     "point": "K:write-my-name",
+     "types": [
+      "K-921"
+     ],
+     "title": "Mein Name: Buchstaben, die mir gehören"
+    },
+    {
+     "point": "K:greet-ask-and-tell",
+     "types": [
+      "K-922"
+     ],
+     "title": "Hallo, ich heiße …: begrüßen, fragen, erzählen"
+    },
+    {
+     "point": "K:talk-rules",
+     "types": [
+      "K-923"
+     ],
+     "title": "Unsere Gesprächsregeln im Morgenkreis"
+    },
+    {
+     "point": "K:whole-body-listening",
+     "types": [
+      "K-924"
+     ],
+     "title": "Zuhören mit Augen, Ohren und Körper"
+    },
+    {
+     "point": "K:bilingual-cards",
+     "types": [
+      "K-906"
+     ],
+     "id": "meine-sprachen",
+     "title": "Meine Sprachen: ein Ding, viele Wörter"
+    }
+   ]
+  },
+  {
+   "id": "dek-stift-und-schwung",
+   "slug": "stift-und-schwung-striche-zacken-und-wellen-vorschule",
+   "title": "Stift und Schwung: Striche, Zacken und Wellen",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Vorschule Deutsch: Schwungübungen – Striche, Zacken, Wellen",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder setzen den Stift am Startpunkt an und spuren gerade Striche, Zacken, Wellen und Bögen nach.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-387",
+      "K-426"
+     ],
+     "id": "wo-fange-ich-an",
+     "title": "Wo fange ich an? Vom Punkt dem Pfeil nach"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-385",
+      "K-422"
+     ],
+     "id": "striche-runter-quer-schraeg",
+     "title": "Runter, quer und schräg: gerade Striche"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-244",
+      "K-423"
+     ],
+     "id": "zacken-und-zickzack",
+     "title": "Zacken und Zickzack"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-245",
+      "K-431"
+     ],
+     "id": "wellen-und-boegen",
+     "title": "Wellen und Bögen"
+    }
+   ]
+  },
+  {
+   "id": "dek-lauschen-und-reimen",
+   "slug": "lauschen-und-reimen-vorschule",
+   "title": "Lauschen und Reimen",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Vorschule Deutsch: Lauschen und Reimen | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder erkennen Geräusche, hören Wörter genau, finden Reimpaare, spielen Reim-Memory und klatschen Kinderreime.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:listening-to-noises",
+     "types": [
+      "K-903"
+     ],
+     "title": "Was hörst du? Geräusche erkennen"
+    },
+    {
+     "point": "K:same-or-different-words",
+     "types": [
+      "K-914"
+     ],
+     "title": "Gleich oder anders? Wörter genau hören"
+    },
+    {
+     "point": "K:rhyme",
+     "types": [
+      "K-352"
+     ],
+     "id": "reimt-sich-das",
+     "title": "Reimt sich das?"
+    },
+    {
+     "point": "K:rhyme",
+     "types": [
+      "K-232"
+     ],
+     "id": "reimpaare-finden",
+     "title": "Reimpaare finden"
+    },
+    {
+     "point": "K:rhyme",
+     "types": [
+      "K-537"
+     ],
+     "id": "reim-memory",
+     "title": "Reim-Memory"
+    },
+    {
+     "point": "K:rhyme-and-beat-in-poems",
+     "types": [
+      "K-910"
+     ],
+     "title": "Kinderreime und Abzählreime klatschen"
+    }
+   ]
+  },
+  {
+   "id": "dek-woerter-sammeln-und-sortieren",
+   "slug": "woerter-sammeln-und-sortieren-vorschule",
+   "title": "Wörter sammeln und sortieren",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Vorschule Deutsch: Wörter sammeln und sortieren | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder ordnen Bilder nach Oberbegriffen, finden, was nicht passt, nennen Gegensätze und nutzen ein Bildwörterbuch.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:category-sort",
+     "types": [
+      "K-042"
+     ],
+     "title": "Was gehört in welche Kiste?"
+    },
+    {
+     "point": "K:category-sort",
+     "types": [
+      "K-235"
+     ],
+     "id": "nach-oberbegriffen",
+     "title": "Oberbegriffe: Tiere, Obst und Fahrzeuge"
+    },
+    {
+     "point": "K:category-sort",
+     "types": [
+      "K-240",
+      "K-264"
+     ],
+     "id": "ausschneiden-und-sortieren",
+     "title": "Ausschneiden und sortieren"
+    },
+    {
+     "point": "K:category-odd-one-out",
+     "types": [
+      "K-043"
+     ],
+     "title": "Was passt nicht?"
+    },
+    {
+     "point": "K:opposites",
+     "types": [
+      "K-351"
+     ],
+     "title": "Gegensätze: groß und klein, heiß und kalt"
+    },
+    {
+     "point": "K:two-meanings",
+     "types": [
+      "K-909"
+     ],
+     "id": "teekesselchen-vorschule",
+     "title": "Teekesselchen: ein Wort, zwei Bilder"
+    },
+    {
+     "point": "K:picture-dictionary",
+     "types": [
+      "K-913"
+     ],
+     "title": "Im Bildwörterbuch suchen"
+    }
+   ]
+  },
+  {
+   "id": "dek-bilderbuch-und-geschichten",
+   "slug": "bilderbuecher-anschauen-und-geschichten-hoeren-vorschule",
+   "title": "Bilderbücher anschauen und Geschichten hören",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Vorschule Deutsch: Bilderbuch und Geschichten | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder betrachten ein Buch, hören Geschichten, malen dazu, erleben Bilderbuchkino und ordnen Bildergeschichten.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:book-parts",
+     "types": [
+      "K-925"
+     ],
+     "title": "Ein Buch von vorn bis hinten: Titelbild und Rückseite"
+    },
+    {
+     "point": "K:left-to-right",
+     "types": [
+      "K-917"
+     ],
+     "title": "Von links nach rechts, von oben nach unten"
+    },
+    {
+     "point": "K:story-questions",
+     "types": [
+      "G1-687"
+     ],
+     "id": "geschichte-hoeren-vorschule",
+     "title": "Eine Geschichte hören und verstehen"
+    },
+    {
+     "point": "K:story-who-where",
+     "types": [
+      "G1-700"
+     ],
+     "id": "zur-geschichte-malen-vorschule",
+     "title": "Zu einer Geschichte malen: So stelle ich es mir vor"
+    },
+    {
+     "point": "K:pictures-and-words",
+     "types": [
+      "G1-696"
+     ],
+     "id": "bilderbuchkino-vorschule",
+     "title": "Bilderbuchkino: Bild, Text und Ton"
+    },
+    {
+     "point": "K:story-sequencing",
+     "types": [
+      "K-379"
+     ],
+     "id": "bildergeschichte-ordnen",
+     "title": "Bildergeschichte ordnen"
+    },
+    {
+     "point": "K:story-sequencing",
+     "types": [
+      "K-381"
+     ],
+     "id": "zuerst-dann-zum-schluss",
+     "title": "Zuerst, dann, zum Schluss"
+    },
+    {
+     "point": "K:new-word-in-a-story",
+     "types": [
+      "K-926"
+     ],
+     "title": "Ein neues Wort aus dem Bilderbuch"
+    }
+   ]
+  },
+  {
+   "id": "dek-kreise-schleifen-formen",
+   "slug": "kreise-schleifen-und-formen-vorschule",
+   "title": "Kreise, Schleifen und Formen",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Vorschule Deutsch: Schwungübungen – Kreise und Schleifen",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder spuren Kreise, Kringel, Schleifen und Spiralen nach, zeichnen Formen und führen den Stift groß, mittel und klein.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-421",
+      "K-424"
+     ],
+     "id": "immer-rundherum",
+     "title": "Immer rundherum: Kreise und Kringel"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-246",
+      "K-236"
+     ],
+     "id": "schleifen-und-spiralen",
+     "title": "Schleifen und Spiralen"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-386",
+      "K-430"
+     ],
+     "id": "formen-nachspuren",
+     "title": "Kreis, Quadrat und Dreieck nachspuren"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-432",
+      "K-429"
+     ],
+     "id": "gross-mittel-klein",
+     "title": "Groß, mittel, klein: genau nachspuren"
+    }
+   ]
+  },
+  {
+   "id": "dek-saetze-woerter-silben",
+   "slug": "saetze-woerter-und-silben-vorschule",
+   "title": "Sätze, Wörter und Silben",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Vorschule Deutsch: Sätze, Wörter und Silben | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder zählen Wörter im Satz, vergleichen lange und kurze Wörter, bilden neue Wörter und klatschen und sortieren Silben.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:how-many-words",
+     "types": [
+      "K-911"
+     ],
+     "title": "Wie viele Wörter hat der Satz?"
+    },
+    {
+     "point": "K:long-and-short-words",
+     "types": [
+      "K-904"
+     ],
+     "title": "Lange Wörter, kurze Wörter"
+    },
+    {
+     "point": "K:two-words-make-one",
+     "types": [
+      "K-915"
+     ],
+     "title": "Zwei Wörter, ein neues Wort"
+    },
+    {
+     "point": "K:count-syllables",
+     "types": [
+      "K-233"
+     ],
+     "id": "silben-klatschen",
+     "title": "Silben klatschen und zählen"
+    },
+    {
+     "point": "K:count-syllables",
+     "types": [
+      "K-234"
+     ],
+     "id": "nach-silben-sortieren",
+     "title": "Nach Silben sortieren"
+    },
+    {
+     "point": "K:syllable-blend-take-away-swap",
+     "types": [
+      "K-912"
+     ],
+     "title": "Silbenspiele: zusammensetzen, weglassen, tauschen"
+    }
+   ]
+  },
+  {
+   "id": "dek-erzaehlen-und-zuhoeren",
+   "slug": "erzaehlen-fragen-und-zuhoeren-vorschule",
+   "title": "Erzählen, fragen und zuhören",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Vorschule Deutsch: Erzählen, fragen und zuhören | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder erzählen mit der Erzählhand, zeigen und beschreiben, fragen nach, sagen, wie sie sich fühlen, und hören genau zu.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:tell-an-experience",
+     "types": [
+      "K-927"
+     ],
+     "title": "Die Erzählhand: Wer? Wo? Was ist passiert?"
+    },
+    {
+     "point": "K:describe-and-say-more",
+     "types": [
+      "K-928"
+     ],
+     "title": "Ich zeige und erzähle"
+    },
+    {
+     "point": "K:keep-a-conversation-going",
+     "types": [
+      "K-929"
+     ],
+     "title": "Fragen, antworten, nachfragen"
+    },
+    {
+     "point": "K:voice-that-fits",
+     "types": [
+      "K-930"
+     ],
+     "title": "Leise Stimme, laute Stimme"
+    },
+    {
+     "point": "K:speak-clearly",
+     "types": [
+      "K-931"
+     ],
+     "title": "Ich fühle mich …, weil …"
+    },
+    {
+     "point": "K:ask-for-help",
+     "types": [
+      "K-932"
+     ],
+     "title": "Wer kann mir helfen? Ich frage nach"
+    },
+    {
+     "point": "K:listen-and-follow-directions",
+     "types": [
+      "K-933"
+     ],
+     "title": "Mal-Diktat: Hör zu und male"
+    },
+    {
+     "point": "K:follow-steps-in-order",
+     "types": [
+      "K-934"
+     ],
+     "title": "Hör zu und tu es: Schritt für Schritt"
+    }
+   ]
+  },
+  {
+   "id": "dek-anlaute-und-laute",
+   "slug": "anlaute-und-laute-hoeren-vorschule",
+   "title": "Anlaute und Laute hören",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Vorschule Deutsch: Anlaute und Laute hören | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder hören Anlaute, finden den Laut im Wort, verbinden Anlaut und Rest und zählen und legen die Laute eines Wortes.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:beginning-sounds",
+     "types": [
+      "K-535"
+     ],
+     "id": "gleicher-anlaut",
+     "title": "Gleicher Anlaut?"
+    },
+    {
+     "point": "K:beginning-sounds",
+     "types": [
+      "K-328"
+     ],
+     "id": "m-oder-n",
+     "title": "M oder N? Genau hinhören"
+    },
+    {
+     "point": "K:sound-position",
+     "types": [
+      "K-326"
+     ],
+     "title": "Wo hörst du den Laut? Anfang, Mitte, Ende"
+    },
+    {
+     "point": "K:sound-position",
+     "types": [
+      "K-325"
+     ],
+     "id": "laut-im-wort",
+     "title": "Hörst du den Laut im Wort?"
+    },
+    {
+     "point": "K:onset-rime-blend",
+     "types": [
+      "K-908"
+     ],
+     "title": "Robotersprache: Anlaut und Rest verbinden"
+    },
+    {
+     "point": "K:segment-phonemes",
+     "types": [
+      "K-329"
+     ],
+     "title": "Laute zählen: Wie viele Laute hörst du?"
+    },
+    {
+     "point": "K:push-the-sounds",
+     "types": [
+      "K-916"
+     ],
+     "title": "Laute legen mit Klötzchen"
+    }
+   ]
+  },
+  {
+   "id": "dek-genau-gesagt",
+   "slug": "genau-gesagt-woerter-und-saetze-vorschule",
+   "title": "Genau gesagt: Wörter und Sätze",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Vorschule Deutsch: Genau gesagt – Wörter und Sätze",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder sagen eins und viele, beschreiben mit auf, unter, neben und in, spielen Bewegungen vor und machen Sätze länger.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:singular-plural",
+     "types": [
+      "K-349",
+      "K-302"
+     ],
+     "title": "Eins und viele"
+    },
+    {
+     "point": "K:place-words",
+     "types": [
+      "K-548"
+     ],
+     "title": "Wo ist die Katze? Auf, unter, neben, in"
+    },
+    {
+     "point": "K:act-out-verbs",
+     "types": [
+      "K-935"
+     ],
+     "title": "Gehen, schleichen, hüpfen: Bewegungen vorspielen"
+    },
+    {
+     "point": "K:real-life-word-connections",
+     "types": [
+      "K-936"
+     ],
+     "title": "Leise und laute Dinge: Wörter aus dem Alltag"
+    },
+    {
+     "point": "K:make-the-sentence-longer",
+     "types": [
+      "K-937"
+     ],
+     "title": "Sag mehr: Sätze länger machen"
+    }
+   ]
+  },
+  {
+   "id": "dek-maerchen-und-puppenspiel",
+   "slug": "maerchen-reime-und-puppenspiel-vorschule",
+   "title": "Märchen, Reime und Puppenspiel",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Vorschule Deutsch: Märchen und Puppenspiel | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder unterscheiden Bilderbuch, Gedicht und Märchen, erzählen nach, vergleichen Geschichten und spielen mit Puppen.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:types-of-texts",
+     "types": [
+      "K-938"
+     ],
+     "title": "Bilderbuch, Gedicht oder Sachbuch?"
+    },
+    {
+     "point": "K:fairy-tale-fable-rhyme",
+     "types": [
+      "K-939"
+     ],
+     "title": "Märchen, Fabel oder Kinderreim?"
+    },
+    {
+     "point": "K:predict-and-find-clues",
+     "types": [
+      "K-940"
+     ],
+     "title": "Was passiert wohl? Vermuten und Hinweise finden"
+    },
+    {
+     "point": "K:retell-beginning-middle-end",
+     "types": [
+      "K-941"
+     ],
+     "title": "Nacherzählen: Anfang, Mitte, Schluss"
+    },
+    {
+     "point": "K:problem-and-solution",
+     "types": [
+      "K-942"
+     ],
+     "title": "Was ist das Problem? Wie wird es gelöst?"
+    },
+    {
+     "point": "K:compare-two-stories",
+     "types": [
+      "K-943"
+     ],
+     "title": "Zwei Geschichten vergleichen"
+    },
+    {
+     "point": "K:characters-in-a-play",
+     "types": [
+      "K-944"
+     ],
+     "title": "Puppenspiel: Wer spielt mit?"
+    }
+   ]
+  },
+  {
+   "id": "dek-vom-schwung-zum-buchstaben",
+   "slug": "vom-schwung-zum-buchstaben-vorschule",
+   "title": "Vom Schwung zum Buchstaben",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Vorschule Deutsch: Vom Schwung zum Buchstaben | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder spuren Schwünge nach, entdecken Buchstaben, spuren Großbuchstaben und Wörter nach und finden Schrift im Alltag.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-418",
+      "K-428"
+     ],
+     "id": "bilder-nachspuren",
+     "title": "Bilder nachspuren und ergänzen"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-247",
+      "K-248"
+     ],
+     "id": "schwungprofis",
+     "title": "Schwungübungen für Profis"
+    },
+    {
+     "point": "K:letter-identification",
+     "types": [
+      "K-229"
+     ],
+     "title": "Buchstaben entdecken: Finde den gleichen"
+    },
+    {
+     "point": "K:letter-formation",
+     "types": [
+      "K-258",
+      "K-238"
+     ],
+     "id": "grossbuchstaben-vorschule",
+     "title": "Großbuchstaben nachspuren"
+    },
+    {
+     "point": "K:word-sentence-tracing",
+     "types": [
+      "K-310",
+      "G1-430"
+     ],
+     "title": "Wörter in Großbuchstaben nachspuren"
+    },
+    {
+     "point": "K:spoken-written-words",
+     "types": [
+      "K-918"
+     ],
+     "id": "gesagt-und-geschrieben",
+     "title": "Ein gesagtes Wort, ein geschriebenes Wort"
+    },
+    {
+     "point": "K:print-around-us",
+     "types": [
+      "K-905"
+     ],
+     "title": "Schrift um uns herum"
+    }
+   ]
+  },
+  {
+   "id": "dek-sachbuch-und-medien",
+   "slug": "sachbilderbuecher-und-medien-vorschule",
+   "title": "Sachbilderbücher und Medien",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Vorschule Deutsch: Sachbilderbücher und Medien | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder entdecken Sachbilderbücher und Bildanleitungen, vergleichen Buch, Bildschirm und Hörbuch und prüfen Plakate.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:fact-text-key-details",
+     "types": [
+      "K-945"
+     ],
+     "title": "Was erfahren wir aus dem Sachbilderbuch?"
+    },
+    {
+     "point": "K:pictures-and-text",
+     "types": [
+      "K-946"
+     ],
+     "title": "Bilder, die etwas erklären"
+    },
+    {
+     "point": "K:numbered-steps-how-to",
+     "types": [
+      "K-947"
+     ],
+     "title": "Schritt für Schritt: eine Bildanleitung"
+    },
+    {
+     "point": "K:books-screens-sounds",
+     "types": [
+      "K-948"
+     ],
+     "title": "Bilderbuch, Bildschirm, Hörbuch"
+    },
+    {
+     "point": "K:posters-persuade",
+     "types": [
+      "K-949"
+     ],
+     "title": "Was will das Plakat von mir?"
+    },
+    {
+     "point": "K:class-research-plan",
+     "types": [
+      "K-950"
+     ],
+     "title": "Unser Projekt: fragen, suchen, finden, zeigen"
+    }
+   ]
+  },
+  {
+   "id": "dek-unser-buch",
+   "slug": "unser-buch-zum-abschied-vorschule",
+   "title": "Unser Buch zum Abschied",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Vorschule Deutsch: Unser Buch zum Abschied | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder wählen ein Lieblingsbuch, sagen, warum es ihnen gefällt, malen ein Erlebnis und diktieren ein Abschiedsbuch.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:choose-a-book-and-read",
+     "types": [
+      "K-951"
+     ],
+     "title": "Ich suche mir ein Buch aus"
+    },
+    {
+     "point": "K:opinion-favorite-why",
+     "types": [
+      "K-919"
+     ],
+     "title": "Mein Lieblingsbuch, weil …"
+    },
+    {
+     "point": "K:small-moment-draw-write",
+     "types": [
+      "K-920"
+     ],
+     "title": "Das habe ich erlebt: malen und erzählen"
+    },
+    {
+     "point": "K:dictate-a-story",
+     "types": [
+      "K-907"
+     ],
+     "title": "Ich erzähle, du schreibst: unser Abschiedsbuch"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "dek-ich-du-wir",
+   "dek-stift-und-schwung",
+   "dek-lauschen-und-reimen",
+   "dek-woerter-sammeln-und-sortieren",
+   "dek-bilderbuch-und-geschichten",
+   "dek-kreise-schleifen-formen",
+   "dek-saetze-woerter-silben",
+   "dek-erzaehlen-und-zuhoeren",
+   "dek-anlaute-und-laute",
+   "dek-genau-gesagt",
+   "dek-maerchen-und-puppenspiel",
+   "dek-vom-schwung-zum-buchstaben",
+   "dek-sachbuch-und-medien",
+   "dek-unser-buch"
+  ]
+ }
+}

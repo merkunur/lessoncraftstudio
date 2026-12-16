@@ -54,6 +54,66 @@
    "ids": "the Lernbereich number is the plan's own (shown as `label`); the numbers of a goal and of a dash line are this registry's; the remarks column and the Wahlbereiche are not read",
    "citation": "Lehrplan Grundschule Sachunterricht 2004/2009/2019. Sächsisches Staatsministerium für Kultus. www.schulportal.sachsen.de/lplandb",
    "checkedAgainstPdf": "173 goals and dash lines read from the left column; each begins as a printed line of a second reading of the PDF"
+  },
+  {
+   "key": "saechsischer-bildungsplan",
+   "short": "Sächsischer Bildungsplan",
+   "title": "Der Sächsische Bildungsplan – ein Leitfaden für pädagogische Fachkräfte in Krippen, Kindergärten und Horten sowie für Kindertagespflege",
+   "publisher": "Sächsisches Staatsministerium für Kultus (Herausgeber); verlag das netz, Weimar/Berlin",
+   "year": "2011",
+   "officialDocument": "https://www.kita-bildungsserver.de/wp-content/themes/kita-bildungsserver.de/inc/dokumente_zum_download_ausliefern.inc.php?did=37",
+   "readFrom": "https://www.kita-bildungsserver.de/wp-content/themes/kita-bildungsserver.de/inc/dokumente_zum_download_ausliefern.inc.php?did=37",
+   "publisherPage": "https://www.kita-bildungsserver.de/publikationen/dokumente-zum-download/download-starten/?did=37",
+   "accessed": "2026-12-16",
+   "sha256": "dfe7cb01dbc17ad3ca60f6f52d3de04ae3e4abf826bb7593adafec4bc664b609",
+   "version": "the edition of 2011 (ISBN 978-3-86892-059-8), as the SMK's Kita-Bildungsserver serves it for download",
+   "band": "Krippe, Kindergarten and Hort in one plan: grade P is given to the contents of the six Bildungsbereiche and the annex, which hold for the Kita years (ages 3 to school entry, the Vorschuljahr included); the supplements for Kindertagespflege (x.x.5) and for the Hort (x.x.6, school age) are left out",
+   "ids": "the Bildungsbereich numbers 2.1 … 2.6 are the plan's own (shown as `label`; the annex's religious Bildungsbereich is labelled \"Anhang\"); SBP.2.6.3.n is the n-th content of section 2.6.3 \"Inhalte des Bereichs\", numbered by this registry",
+   "objectives": "the content headings of each Bildungsbereich's \"Inhalte des Bereichs\" (the plan states no lists of goals for the child; its questions are addressed to the educator and its margin keywords mix both)",
+   "citation": "Sächsisches Staatsministerium für Kultus (Hrsg.): Der Sächsische Bildungsplan – ein Leitfaden für pädagogische Fachkräfte in Krippen, Kindergärten und Horten sowie für Kindertagespflege. Weimar/Berlin: verlag das netz, 2011.",
+   "checkedAgainstPdf": "23 contents read as the headings set in the plan's heading face inside each \"Inhalte des Bereichs\"; each begins as a line of pdftotext's reading of the same PDF; every Bildungsbereich holds two or more",
+   "subject": "preschool",
+   "part": "every other Bildungsbereich"
+  },
+  {
+   "key": "saechsischer-bildungsplan-arts",
+   "short": "Sächsischer Bildungsplan",
+   "title": "Der Sächsische Bildungsplan – ein Leitfaden für pädagogische Fachkräfte in Krippen, Kindergärten und Horten sowie für Kindertagespflege",
+   "publisher": "Sächsisches Staatsministerium für Kultus (Herausgeber); verlag das netz, Weimar/Berlin",
+   "year": "2011",
+   "officialDocument": "https://www.kita-bildungsserver.de/wp-content/themes/kita-bildungsserver.de/inc/dokumente_zum_download_ausliefern.inc.php?did=37",
+   "readFrom": "https://www.kita-bildungsserver.de/wp-content/themes/kita-bildungsserver.de/inc/dokumente_zum_download_ausliefern.inc.php?did=37",
+   "publisherPage": "https://www.kita-bildungsserver.de/publikationen/dokumente-zum-download/download-starten/?did=37",
+   "accessed": "2026-12-16",
+   "sha256": "dfe7cb01dbc17ad3ca60f6f52d3de04ae3e4abf826bb7593adafec4bc664b609",
+   "version": "the edition of 2011 (ISBN 978-3-86892-059-8), as the SMK's Kita-Bildungsserver serves it for download",
+   "band": "Krippe, Kindergarten and Hort in one plan: grade P is given to the contents of the six Bildungsbereiche and the annex, which hold for the Kita years (ages 3 to school entry, the Vorschuljahr included); the supplements for Kindertagespflege (x.x.5) and for the Hort (x.x.6, school age) are left out",
+   "ids": "the Bildungsbereich numbers 2.1 … 2.6 are the plan's own (shown as `label`; the annex's religious Bildungsbereich is labelled \"Anhang\"); SBP.2.6.3.n is the n-th content of section 2.6.3 \"Inhalte des Bereichs\", numbered by this registry",
+   "objectives": "the content headings of each Bildungsbereich's \"Inhalte des Bereichs\" (the plan states no lists of goals for the child; its questions are addressed to the educator and its margin keywords mix both)",
+   "citation": "Sächsisches Staatsministerium für Kultus (Hrsg.): Der Sächsische Bildungsplan – ein Leitfaden für pädagogische Fachkräfte in Krippen, Kindergärten und Horten sowie für Kindertagespflege. Weimar/Berlin: verlag das netz, 2011.",
+   "checkedAgainstPdf": "23 contents read as the headings set in the plan's heading face inside each \"Inhalte des Bereichs\"; each begins as a line of pdftotext's reading of the same PDF; every Bildungsbereich holds two or more",
+   "subject": "arts",
+   "part": "the aesthetic Bildungsbereiche (music, art, dance, theatre): listed, not owed"
+  },
+  {
+   "key": "saechsischer-bildungsplan-pe",
+   "short": "Sächsischer Bildungsplan",
+   "title": "Der Sächsische Bildungsplan – ein Leitfaden für pädagogische Fachkräfte in Krippen, Kindergärten und Horten sowie für Kindertagespflege",
+   "publisher": "Sächsisches Staatsministerium für Kultus (Herausgeber); verlag das netz, Weimar/Berlin",
+   "year": "2011",
+   "officialDocument": "https://www.kita-bildungsserver.de/wp-content/themes/kita-bildungsserver.de/inc/dokumente_zum_download_ausliefern.inc.php?did=37",
+   "readFrom": "https://www.kita-bildungsserver.de/wp-content/themes/kita-bildungsserver.de/inc/dokumente_zum_download_ausliefern.inc.php?did=37",
+   "publisherPage": "https://www.kita-bildungsserver.de/publikationen/dokumente-zum-download/download-starten/?did=37",
+   "accessed": "2026-12-16",
+   "sha256": "dfe7cb01dbc17ad3ca60f6f52d3de04ae3e4abf826bb7593adafec4bc664b609",
+   "version": "the edition of 2011 (ISBN 978-3-86892-059-8), as the SMK's Kita-Bildungsserver serves it for download",
+   "band": "Krippe, Kindergarten and Hort in one plan: grade P is given to the contents of the six Bildungsbereiche and the annex, which hold for the Kita years (ages 3 to school entry, the Vorschuljahr included); the supplements for Kindertagespflege (x.x.5) and for the Hort (x.x.6, school age) are left out",
+   "ids": "the Bildungsbereich numbers 2.1 … 2.6 are the plan's own (shown as `label`; the annex's religious Bildungsbereich is labelled \"Anhang\"); SBP.2.6.3.n is the n-th content of section 2.6.3 \"Inhalte des Bereichs\", numbered by this registry",
+   "objectives": "the content headings of each Bildungsbereich's \"Inhalte des Bereichs\" (the plan states no lists of goals for the child; its questions are addressed to the educator and its margin keywords mix both)",
+   "citation": "Sächsisches Staatsministerium für Kultus (Hrsg.): Der Sächsische Bildungsplan – ein Leitfaden für pädagogische Fachkräfte in Krippen, Kindergärten und Horten sowie für Kindertagespflege. Weimar/Berlin: verlag das netz, 2011.",
+   "checkedAgainstPdf": "23 contents read as the headings set in the plan's heading face inside each \"Inhalte des Bereichs\"; each begins as a line of pdftotext's reading of the same PDF; every Bildungsbereich holds two or more",
+   "subject": "pe",
+   "part": "movement: listed, not owed"
   }
  ],
  "nodes": [
@@ -7195,6 +7255,246 @@
    "grade": "4",
    "parent": "SU.4.6.1",
    "text": "Präsentieren und Auswerten der Ergebnisse"
+  },
+  {
+   "id": "SBP.2.1",
+   "f": "saechsischer-bildungsplan",
+   "kind": "area",
+   "grade": "P",
+   "label": "2.1",
+   "text": "Somatische Bildung"
+  },
+  {
+   "id": "SBP.2.1.3.1",
+   "f": "saechsischer-bildungsplan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "SBP.2.1",
+   "text": "Körper"
+  },
+  {
+   "id": "SBP.2.1.3.2",
+   "f": "saechsischer-bildungsplan-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "SBP.2.1",
+   "text": "Bewegung"
+  },
+  {
+   "id": "SBP.2.1.3.3",
+   "f": "saechsischer-bildungsplan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "SBP.2.1",
+   "text": "Gesundheit"
+  },
+  {
+   "id": "SBP.2.2",
+   "f": "saechsischer-bildungsplan",
+   "kind": "area",
+   "grade": "P",
+   "label": "2.2",
+   "text": "Soziale Bildung"
+  },
+  {
+   "id": "SBP.2.2.3.1",
+   "f": "saechsischer-bildungsplan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "SBP.2.2",
+   "text": "Soziales Lernen"
+  },
+  {
+   "id": "SBP.2.2.3.2",
+   "f": "saechsischer-bildungsplan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "SBP.2.2",
+   "text": "Differenzerfahrungen"
+  },
+  {
+   "id": "SBP.2.2.3.3",
+   "f": "saechsischer-bildungsplan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "SBP.2.2",
+   "text": "Werte und Weltanschauungen"
+  },
+  {
+   "id": "SBP.2.2.3.4",
+   "f": "saechsischer-bildungsplan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "SBP.2.2",
+   "text": "Demokratie"
+  },
+  {
+   "id": "SBP.2.3",
+   "f": "saechsischer-bildungsplan",
+   "kind": "area",
+   "grade": "P",
+   "label": "2.3",
+   "text": "Kommunikative Bildung"
+  },
+  {
+   "id": "SBP.2.3.3.1",
+   "f": "saechsischer-bildungsplan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "SBP.2.3",
+   "text": "Nonverbale Kommunikation"
+  },
+  {
+   "id": "SBP.2.3.3.2",
+   "f": "saechsischer-bildungsplan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "SBP.2.3",
+   "text": "Sprache"
+  },
+  {
+   "id": "SBP.2.3.3.3",
+   "f": "saechsischer-bildungsplan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "SBP.2.3",
+   "text": "Schrift und Medien"
+  },
+  {
+   "id": "SBP.2.4",
+   "f": "saechsischer-bildungsplan-arts",
+   "kind": "area",
+   "grade": "P",
+   "label": "2.4",
+   "text": "Ästhetische Bildung"
+  },
+  {
+   "id": "SBP.2.4.3.1",
+   "f": "saechsischer-bildungsplan-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "SBP.2.4",
+   "text": "Musik"
+  },
+  {
+   "id": "SBP.2.4.3.2",
+   "f": "saechsischer-bildungsplan-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "SBP.2.4",
+   "text": "Tanz und Theater"
+  },
+  {
+   "id": "SBP.2.4.3.3",
+   "f": "saechsischer-bildungsplan-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "SBP.2.4",
+   "text": "Bildnerisches Gestalten"
+  },
+  {
+   "id": "SBP.2.5",
+   "f": "saechsischer-bildungsplan",
+   "kind": "area",
+   "grade": "P",
+   "label": "2.5",
+   "text": "Naturwissenschaftliche Bildung"
+  },
+  {
+   "id": "SBP.2.5.3.1",
+   "f": "saechsischer-bildungsplan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "SBP.2.5",
+   "text": "Natur"
+  },
+  {
+   "id": "SBP.2.5.3.2",
+   "f": "saechsischer-bildungsplan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "SBP.2.5",
+   "text": "Ökologie"
+  },
+  {
+   "id": "SBP.2.5.3.3",
+   "f": "saechsischer-bildungsplan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "SBP.2.5",
+   "text": "Technik"
+  },
+  {
+   "id": "SBP.2.6",
+   "f": "saechsischer-bildungsplan",
+   "kind": "area",
+   "grade": "P",
+   "label": "2.6",
+   "text": "Mathematische Bildung"
+  },
+  {
+   "id": "SBP.2.6.3.1",
+   "f": "saechsischer-bildungsplan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "SBP.2.6",
+   "text": "Entdecken von Regelmäßigkeiten und Entwicklung eines Zahlenverständnisses"
+  },
+  {
+   "id": "SBP.2.6.3.2",
+   "f": "saechsischer-bildungsplan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "SBP.2.6",
+   "text": "Messen, Wiegen, Vergleichen"
+  },
+  {
+   "id": "SBP.2.6.3.3",
+   "f": "saechsischer-bildungsplan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "SBP.2.6",
+   "text": "Vorstellungen über Geometrie"
+  },
+  {
+   "id": "SBP.A",
+   "f": "saechsischer-bildungsplan",
+   "kind": "area",
+   "grade": "P",
+   "label": "Anhang",
+   "text": "Religiöse Grunderfahrungen und Werteentwicklung"
+  },
+  {
+   "id": "SBP.A.1",
+   "f": "saechsischer-bildungsplan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "SBP.A",
+   "text": "Orientierungskompetenz"
+  },
+  {
+   "id": "SBP.A.2",
+   "f": "saechsischer-bildungsplan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "SBP.A",
+   "text": "Kulturelle Kompetenz"
+  },
+  {
+   "id": "SBP.A.3",
+   "f": "saechsischer-bildungsplan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "SBP.A",
+   "text": "Handlungskompetenz"
+  },
+  {
+   "id": "SBP.A.4",
+   "f": "saechsischer-bildungsplan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "SBP.A",
+   "text": "Ausdruckskompetenz"
   }
  ]
 }

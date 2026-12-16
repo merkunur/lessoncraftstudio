@@ -1,0 +1,1069 @@
+{
+ "$comment": "Vorschule Sachunterricht (Sachthemen): the Kita year adapted from the English K science, social studies and health years (G5c, 2026-12-16). See docs/daily-teaching-system/year/YEAR-ADAPT.de.sachunterricht.md. A lesson with \"needs\" waits for the page described in the NEEDS table there.",
+ "units": [
+  {
+   "id": "dek-ich-und-die-anderen",
+   "slug": "ich-und-die-anderen-vorschule",
+   "title": "Ich und die anderen: Gefühle und Freundschaft",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "metaTitle": "Sachunterricht Vorschule: Gefühle und Freundschaft | Einheit",
+   "metaDescription": "{L} Einheiten in {W} Wochen: Kinder benennen Gefühle, finden Wege zur Ruhe, sagen, was sie können, und üben freundliche Worte und neue Freundschaften.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:feelings",
+     "id": "wie-fuehle-ich-mich",
+     "types": [
+      "K-334",
+      "K-332"
+     ],
+     "title": "Wie fühle ich mich? Gefühle in Gesichtern",
+     "line": "GR.3.2.2.2 BG.4.1.1 SBP.2.2.3.1 SBP.A.4"
+    },
+    {
+     "point": "K:calm-down",
+     "types": [
+      "K-708"
+     ],
+     "title": "Zur Ruhe kommen und um Hilfe bitten",
+     "line": "GR.3.2.2.2 BG.6.5.1 SBP.2.2.3.1"
+    },
+    {
+     "point": "K:i-can",
+     "types": [
+      "K-705"
+     ],
+     "title": "Das kann ich schon!",
+     "line": "GR.3.2.2.1 BG.4.1.1"
+    },
+    {
+     "point": "K:kind-words",
+     "types": [
+      "K-709"
+     ],
+     "title": "Freundliche Worte, freundliche Hände",
+     "line": "BG.1.6.4 BG.6.4.2 SBP.2.2.3.1"
+    },
+    {
+     "point": "K:everyone-learns-their-way",
+     "types": [
+      "K-852"
+     ],
+     "title": "Jeder lernt auf seine Weise",
+     "line": "SBP.2.2.3.2 GR.3.2.2.2"
+    },
+    {
+     "point": "K:making-a-new-friend",
+     "types": [
+      "K-807"
+     ],
+     "title": "Einen neuen Freund finden",
+     "line": "BG.4.2.1 SBP.2.2.3.1"
+    },
+    {
+     "point": "K:me-and-a-friend",
+     "types": [
+      "K-887",
+      "K-750"
+     ],
+     "title": "Ich und mein Freund: gleich und anders",
+     "line": "SBP.2.2.3.2 GR.3.2.2.1"
+    },
+    {
+     "point": "K:space-bubble",
+     "types": [
+      "K-710"
+     ],
+     "title": "Meine Wohlfühlblase: erst fragen",
+     "line": "BG.3.7.1 GR.3.2.6.1 SBP.2.1.3.1"
+    }
+   ]
+  },
+  {
+   "id": "dek-unser-kindergarten",
+   "slug": "unser-kindergarten-vorschule",
+   "title": "Unser Kindergarten: Regeln, Helfer und Räume",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "metaTitle": "Sachunterricht Vorschule: Regeln, Helfer, Räume | Einheit",
+   "metaDescription": "{L} Einheiten in {W} Wochen: Kinder vereinbaren Gruppenregeln, teilen und wechseln sich ab, lernen die Helfer im Haus kennen und lesen einen Plan der Kita.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:kita-group-rules",
+     "types": [
+      "K-960"
+     ],
+     "title": "Unsere Gruppenregeln",
+     "line": "BG.4.5.1 BG.6.4.3 SBP.2.2.3.4"
+    },
+    {
+     "point": "K:take-turns-share",
+     "types": [
+      "K-713"
+     ],
+     "title": "Abwechseln, teilen, helfen",
+     "line": "BG.6.4.2 SBP.2.2.3.1"
+    },
+    {
+     "point": "K:school-helpers",
+     "types": [
+      "K-961"
+     ],
+     "title": "Wer hilft uns in der Kita?",
+     "line": "GR.3.2.0.1 SBP.2.2.3.1"
+    },
+    {
+     "point": "K:helpers-who-keep-rules",
+     "types": [
+      "K-813"
+     ],
+     "title": "Helfer, die auf Regeln achten",
+     "line": "GR.3.2.0.3 SBP.2.2.3.4"
+    },
+    {
+     "point": "K:birds-eye-view",
+     "id": "unser-gruppenraum-von-oben",
+     "types": [
+      "K-563"
+     ],
+     "title": "Unser Gruppenraum von oben",
+     "line": "BG.7.3.4 SBP.2.6.3.3"
+    },
+    {
+     "point": "K:places-on-the-school-map",
+     "types": [
+      "K-981"
+     ],
+     "title": "Unsere Kita auf dem Plan",
+     "line": "BG.7.3.4 GR.3.2.0.1"
+    }
+   ]
+  },
+  {
+   "id": "dek-herbst",
+   "slug": "herbst-vorschule",
+   "title": "Herbst: Blätter, Früchte und Tiere",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "metaTitle": "Sachunterricht Vorschule: Herbst entdecken | Einheit",
+   "metaDescription": "{L} Einheiten in {W} Wochen: Kinder sammeln Herbstfunde, kennen die Jahreszeiten, beobachten einen Baum und erfahren, wie Tiere sich auf den Winter einstellen.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:autumn-finds-sort",
+     "types": [
+      "K-745"
+     ],
+     "title": "Herbstspaziergang: Was wir gefunden haben",
+     "line": "BG.8.1.1 GR.3.2.7.1 SBP.2.5.3.1"
+    },
+    {
+     "point": "K:seasons",
+     "id": "welche-jahreszeit-ist-es",
+     "types": [
+      "K-338",
+      "K-340",
+      "K-207"
+     ],
+     "title": "Welche Jahreszeit ist es? Was ziehen wir an?",
+     "line": "BG.8.1.1 SBP.2.5.3.1"
+    },
+    {
+     "point": "K:our-tree-through-the-year",
+     "types": [
+      "K-962"
+     ],
+     "title": "Unser Baum durch das Jahr",
+     "line": "BG.8.1.3 BG.9.5.2 BG.8.1.5"
+    },
+    {
+     "point": "K:animals-prepare-for-winter",
+     "types": [
+      "K-963"
+     ],
+     "title": "Wie Tiere sich auf den Winter vorbereiten",
+     "line": "BG.8.1.1 SBP.2.5.3.2"
+    },
+    {
+     "point": "K:harvest-festival",
+     "types": [
+      "K-964"
+     ],
+     "title": "Erntedank: Was auf Feld und Baum gewachsen ist",
+     "line": "BG.6.3.3 BG.9.2.1 GR.3.2.6.6"
+    }
+   ]
+  },
+  {
+   "id": "dek-meine-familie",
+   "slug": "meine-familie-vorschule",
+   "title": "Meine Familie und unsere Feste",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "metaTitle": "Sachunterricht Vorschule: Familie und Feste | Einheit",
+   "metaDescription": "{L} Einheiten in {W} Wochen: Kinder erzählen von ihrer Familie, sehen, dass Familien verschieden sind, vergleichen früher und heute und lernen Feste kennen.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:family",
+     "types": [
+      "K-370",
+      "K-375"
+     ],
+     "title": "Wer gehört zu meiner Familie?",
+     "line": "GR.3.2.2.5 SBP.2.2.3.1"
+    },
+    {
+     "point": "K:many-kinds-of-families",
+     "types": [
+      "K-714"
+     ],
+     "title": "Familien sind verschieden",
+     "line": "GR.3.2.2.5 SBP.2.2.3.2"
+    },
+    {
+     "point": "K:family-traditions",
+     "types": [
+      "K-978"
+     ],
+     "title": "Das machen wir in unserer Familie",
+     "line": "BG.6.2.3 BG.4.4.1"
+    },
+    {
+     "point": "K:long-ago-today",
+     "types": [
+      "K-716"
+     ],
+     "title": "Früher und heute",
+     "line": "SBP.A.1 GR.3.2.3.2"
+    },
+    {
+     "point": "K:festivals-of-the-world",
+     "types": [
+      "K-965"
+     ],
+     "title": "Feste bei uns und in anderen Familien",
+     "line": "BG.6.3.3 BG.4.4.1 BG.6.2.1 SBP.2.2.3.3 SBP.A.2"
+    }
+   ]
+  },
+  {
+   "id": "dek-fair-teilen-wuenschen",
+   "slug": "fair-teilen-und-mitbestimmen-vorschule",
+   "title": "Fair teilen, wünschen und mitbestimmen",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "metaTitle": "Sachunterricht Vorschule: fair teilen, mitbestimmen",
+   "metaDescription": "{L} Einheiten in {W} Wochen: Kinder trennen Wünsche von Bedürfnissen, spielen Bäckerei, lösen Streit, stimmen in der Kinderkonferenz ab und kennen ihre Rechte.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:how-needs-and-wants-are-met",
+     "types": [
+      "K-814"
+     ],
+     "title": "Was wir brauchen und was wir uns wünschen",
+     "line": "GR.3.2.0.2 SBP.2.2.3.3"
+    },
+    {
+     "point": "K:choosing-one-thing",
+     "types": [
+      "K-717"
+     ],
+     "title": "Ich darf mir eins aussuchen",
+     "line": "GR.3.2.2.1 SBP.2.2.3.3"
+    },
+    {
+     "point": "K:goods-and-services",
+     "types": [
+      "K-979"
+     ],
+     "title": "Wer stellt es her? Wer hilft uns?",
+     "line": "GR.3.2.0.2 SBP.2.2.3.1"
+    },
+    {
+     "point": "K:pretend-bakery",
+     "types": [
+      "K-888"
+     ],
+     "title": "Wir spielen Bäckerei: kaufen und verkaufen",
+     "line": "BG.7.2.6 GR.3.2.0.2"
+    },
+    {
+     "point": "K:fair-for-everyone",
+     "types": [
+      "K-721"
+     ],
+     "title": "Was ist fair für alle?",
+     "line": "BG.6.4.2 BG.6.1.2 SBP.2.2.3.3"
+    },
+    {
+     "point": "K:solve-it-in-six-steps",
+     "types": [
+      "K-900"
+     ],
+     "title": "Streit lösen: Schritt für Schritt",
+     "line": "BG.4.3.1 BG.6.4.3 SBP.2.2.3.1"
+    },
+    {
+     "point": "K:children-conference",
+     "types": [
+      "K-966"
+     ],
+     "title": "Unsere Kinderkonferenz: wir stimmen ab",
+     "line": "BG.4.5.2 BG.4.6.1 BG.4.6.2 SBP.2.2.3.4"
+    },
+    {
+     "point": "K:rights-of-every-child",
+     "types": [
+      "K-751"
+     ],
+     "title": "Rechte, die jedes Kind hat",
+     "line": "GR.3.2.2.3 SBP.2.2.3.4 BG.6.4.2"
+    }
+   ]
+  },
+  {
+   "id": "dek-wetter-winter",
+   "slug": "wetter-winter-tag-und-nacht-vorschule",
+   "title": "Wetter, Winter, Tag und Nacht",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "metaTitle": "Sachunterricht Vorschule: Wetter, Tag und Nacht",
+   "metaDescription": "{L} Einheiten in {W} Wochen: Kinder beobachten das Wetter, messen Regen, ziehen sich passend an, lassen Schnee schmelzen und erforschen Licht und Schatten.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:weather-temperature",
+     "id": "wetterzeichen-kalt-warm-sonnig",
+     "types": [
+      "K-356",
+      "K-211"
+     ],
+     "title": "Wetterzeichen: kalt, warm, sonnig, nass",
+     "line": "BG.8.1.1 SBP.2.5.3.1"
+    },
+    {
+     "point": "K:rain-gauge",
+     "types": [
+      "K-689"
+     ],
+     "title": "Wir messen den Regen",
+     "line": "BG.8.3.5 BG.9.5.2 SBP.2.6.3.2"
+    },
+    {
+     "point": "K:weather-ready",
+     "id": "gut-angezogen-bei-jedem",
+     "types": [
+      "K-690"
+     ],
+     "title": "Gut angezogen bei jedem Wetter",
+     "line": "GR.3.2.6.2 SBP.2.1.3.3"
+    },
+    {
+     "point": "K:snow-ice-melt",
+     "types": [
+      "K-747"
+     ],
+     "title": "Schnee und Eis: Wo schmilzt es zuerst?",
+     "line": "BG.8.1.2 BG.8.3.1 BG.8.2.2"
+    },
+    {
+     "point": "K:day-night",
+     "types": [
+      "K-208"
+     ],
+     "title": "Tag und Nacht",
+     "line": "BG.8.1.1 SBP.2.5.3.1"
+    },
+    {
+     "point": "K:light-helps-us-see",
+     "types": [
+      "K-898"
+     ],
+     "title": "Hell, dämmrig, dunkel: Licht hilft uns sehen",
+     "line": "BG.8.3.3 SBP.2.5.3.1"
+    },
+    {
+     "point": "K:flashlight-shadows",
+     "types": [
+      "K-967"
+     ],
+     "title": "Schattenspiel mit der Taschenlampe",
+     "line": "BG.8.3.3 BG.10.1.3 BG.8.2.2"
+    }
+   ]
+  },
+  {
+   "id": "dek-mein-koerper",
+   "slug": "mein-koerper-sinne-und-sauberkeit-vorschule",
+   "title": "Mein Körper: Sinne und Sauberkeit",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "metaTitle": "Sachunterricht Vorschule: Körper, Sinne, Hygiene | Einheit",
+   "metaDescription": "{L} Einheiten in {W} Wochen: Kinder benennen Körperteile und Sinne, erfahren, was der Körper braucht, waschen Hände, putzen Zähne und schützen sich vor Keimen.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:five-senses",
+     "types": [
+      "K-355"
+     ],
+     "title": "Meine fünf Sinne",
+     "line": "BG.3.5.1 SBP.2.1.3.1"
+    },
+    {
+     "point": "K:human-body",
+     "id": "das-ist-mein-koerper",
+     "types": [
+      "K-354",
+      "K-363"
+     ],
+     "title": "Das ist mein Körper",
+     "line": "BG.3.5.1 GR.3.2.6.1 SBP.2.1.3.1"
+    },
+    {
+     "point": "K:human-body",
+     "id": "was-fehlt-koerperteile-zaehlen",
+     "types": [
+      "K-362",
+      "K-360"
+     ],
+     "title": "Was fehlt? Körperteile zählen und ergänzen",
+     "line": "BG.3.5.1 SBP.2.1.3.1"
+    },
+    {
+     "point": "K:body-needs",
+     "types": [
+      "K-687"
+     ],
+     "title": "Was mein Körper zum Leben braucht",
+     "line": "BG.3.5.1 GR.3.2.6.2"
+    },
+    {
+     "point": "K:hygiene-habits",
+     "types": [
+      "K-380",
+      "K-382"
+     ],
+     "title": "Richtig Hände waschen",
+     "line": "GR.3.2.6.5 BG.3.5.4 SBP.2.1.3.3"
+    },
+    {
+     "point": "K:germ-busters",
+     "types": [
+      "K-711"
+     ],
+     "title": "Keime vertreiben: Wann wasche ich die Hände?",
+     "line": "GR.3.2.6.5 BG.3.5.5 SBP.2.1.3.3"
+    },
+    {
+     "point": "K:tooth-brushing",
+     "types": [
+      "K-968"
+     ],
+     "title": "Zähne putzen: morgens und abends",
+     "line": "GR.3.2.0.4 BG.3.5.4 SBP.2.1.3.3"
+    },
+    {
+     "point": "K:germs-spread-vaccines-help",
+     "types": [
+      "K-901"
+     ],
+     "title": "Keime: Wie wir uns vor Krankheiten schützen",
+     "line": "BG.3.5.5 GR.3.2.6.5"
+    },
+    {
+     "point": "K:bug-bites-and-head-lice",
+     "types": [
+      "K-800"
+     ],
+     "title": "Zecken, Mücken und Läuse",
+     "line": "BG.3.4.1 SBP.2.1.3.3"
+    }
+   ]
+  },
+  {
+   "id": "dek-essen-und-trinken",
+   "slug": "essen-und-trinken-vorschule",
+   "title": "Essen und Trinken",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "metaTitle": "Sachunterricht Vorschule: Essen und Trinken | Einheit",
+   "metaDescription": "{L} Einheiten in {W} Wochen: Kinder lernen, welches Essen beim Wachsen hilft, trinken Wasser, bereiten ein Frühstück zu und wählen eine gute Gewohnheit.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:foods-that-help-me-grow",
+     "types": [
+      "K-853"
+     ],
+     "title": "Essen, das mir beim Wachsen hilft",
+     "line": "GR.3.2.6.6 SBP.2.1.3.3"
+    },
+    {
+     "point": "K:water-and-just-right-portions",
+     "types": [
+      "K-801"
+     ],
+     "title": "Wasser trinken und satt werden",
+     "line": "GR.3.2.6.6 BG.3.6.4"
+    },
+    {
+     "point": "K:shared-meal",
+     "types": [
+      "K-969"
+     ],
+     "title": "Wir essen gemeinsam: Tisch decken und Brote schmieren",
+     "line": "BG.3.6.2 GR.3.2.6.6 GR.3.2.0.2"
+    },
+    {
+     "point": "1:habit-to-grow",
+     "types": [
+      "G1-647"
+     ],
+     "title": "Welche gute Gewohnheit nehme ich mir vor?",
+     "line": "GR.3.2.6.2 SBP.2.1.3.3"
+    }
+   ]
+  },
+  {
+   "id": "dek-sicher-und-stark",
+   "slug": "sicher-und-stark-vorschule",
+   "title": "Sicher und stark",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "metaTitle": "Sachunterricht Vorschule: sicher und stark | Einheit",
+   "metaDescription": "{L} Einheiten in {W} Wochen: Kinder kennen ihre Vertrauenspersonen, meiden Gefährliches, achten auf Allergien, sagen Stopp und holen Hilfe über den Notruf 112.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:trusted-adults",
+     "types": [
+      "K-707"
+     ],
+     "title": "Meine Vertrauenspersonen",
+     "line": "BG.3.4.1 SBP.2.1.3.3"
+    },
+    {
+     "point": "K:what-makes-a-grown-up-trusted",
+     "types": [
+      "K-773"
+     ],
+     "title": "Woran erkenne ich eine Vertrauensperson?",
+     "line": "BG.3.4.1 GR.3.2.6.2"
+    },
+    {
+     "point": "K:sharp-and-dangerous-things",
+     "types": [
+      "K-902"
+     ],
+     "title": "Das kann wehtun: liegen lassen und Bescheid sagen",
+     "line": "BG.3.4.1 SBP.2.1.3.3"
+    },
+    {
+     "point": "K:keep-away-from-harmful-things",
+     "types": [
+      "K-806"
+     ],
+     "title": "Finger weg: Das schadet dem Körper",
+     "line": "BG.3.4.1 GR.3.2.6.2 SBP.2.1.3.3"
+    },
+    {
+     "point": "K:food-allergies-keep-friends-safe",
+     "types": [
+      "K-802"
+     ],
+     "title": "Allergien: Wir passen aufeinander auf",
+     "line": "BG.3.4.1 BG.6.4.2"
+    },
+    {
+     "point": "K:bullying-say-stop-help-tell",
+     "types": [
+      "K-808"
+     ],
+     "title": "Stopp sagen, helfen, Bescheid sagen",
+     "line": "BG.4.3.1 BG.6.4.2 SBP.2.2.3.1"
+    },
+    {
+     "point": "K:emergency-112",
+     "types": [
+      "K-970"
+     ],
+     "title": "Hilfe holen: der Notruf 112",
+     "line": "BG.3.4.1 GR.3.2.0.1"
+    }
+   ]
+  },
+  {
+   "id": "dek-tiere-und-ihr-zuhause",
+   "slug": "tiere-und-ihr-zuhause-vorschule",
+   "title": "Tiere und ihr Zuhause",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "metaTitle": "Sachunterricht Vorschule: Tiere und ihr Zuhause | Einheit",
+   "metaDescription": "{L} Einheiten in {W} Wochen: Kinder ordnen Haus-, Bauernhof- und Wildtiere, finden Tierwohnungen, erfahren, was Tiere fressen, und gehen achtsam mit Tieren um.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:animal-groups-homes",
+     "types": [
+      "K-204",
+      "K-209",
+      "K-383"
+     ],
+     "title": "Haustiere, Bauernhoftiere, Wildtiere und wo sie wohnen",
+     "line": "BG.8.1.1 SBP.2.5.3.1 SBP.2.5.3.2"
+    },
+    {
+     "point": "K:animal-food",
+     "types": [
+      "K-691"
+     ],
+     "title": "Was fressen die Tiere?",
+     "line": "BG.8.1.1 SBP.2.5.3.2"
+    },
+    {
+     "point": "K:animal-home",
+     "types": [
+      "K-692"
+     ],
+     "title": "Ein Zuhause für den Frosch",
+     "line": "BG.8.4.2 SBP.2.5.3.2"
+    },
+    {
+     "point": "K:what-a-model-shows",
+     "types": [
+      "K-826"
+     ],
+     "title": "Was zeigt uns ein Modell?",
+     "line": "BG.8.2.2 BG.7.3.4"
+    },
+    {
+     "point": "K:animals-change-land",
+     "types": [
+      "K-693"
+     ],
+     "title": "Tiere verändern ihre Umgebung",
+     "line": "BG.8.1.2 SBP.2.5.3.2"
+    },
+    {
+     "point": "K:caring-for-animals",
+     "types": [
+      "K-971"
+     ],
+     "title": "Tiere achtsam beobachten und versorgen",
+     "line": "BG.9.3.3 GR.3.2.7.1 SBP.2.5.3.2"
+    }
+   ]
+  },
+  {
+   "id": "dek-fruehling-im-garten",
+   "slug": "fruehling-im-garten-vorschule",
+   "title": "Frühling im Garten",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "metaTitle": "Sachunterricht Vorschule: Frühling im Garten | Einheit",
+   "metaDescription": "{L} Einheiten in {W} Wochen: Kinder säen im Kita-Beet, führen ein Bohnen-Tagebuch, entdecken kleine Tiere im Garten und trennen Lebendiges von Nicht-Lebendigem.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:kita-garden",
+     "types": [
+      "K-972"
+     ],
+     "title": "Säen, gießen, ernten im Kita-Beet",
+     "line": "BG.9.2.1 BG.9.1.1 GR.3.2.7.1"
+    },
+    {
+     "point": "K:predict-and-observe",
+     "types": [
+      "K-771"
+     ],
+     "title": "Mein Bohnen-Tagebuch: Ich vermute, ich sehe",
+     "line": "BG.8.2.2 BG.9.5.2 BG.8.3.5"
+    },
+    {
+     "point": "K:garden-minibeasts",
+     "types": [
+      "K-973"
+     ],
+     "title": "Kleine Tiere im Garten: Regenwurm, Schnecke, Käfer",
+     "line": "BG.9.5.1 BG.8.1.1 SBP.2.5.3.2"
+    },
+    {
+     "point": "K:living-nonliving",
+     "types": [
+      "K-201"
+     ],
+     "title": "Lebendig oder nicht lebendig?",
+     "line": "BG.8.1.1 SBP.2.5.3.1"
+    }
+   ]
+  },
+  {
+   "id": "dek-kleine-forscher",
+   "slug": "kleine-forscher-schieben-ziehen-rollen-vorschule",
+   "title": "Kleine Forscher: schieben, ziehen, rollen",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "metaTitle": "Sachunterricht Vorschule: schieben, ziehen, rollen | Einheit",
+   "metaDescription": "{L} Einheiten in {W} Wochen: Kinder forschen sicher mit Lupe und Waage, hören einander zu, schieben und ziehen, lassen Bälle über Rampen rollen, testen Magnete.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:safe-scientists",
+     "types": [
+      "K-825"
+     ],
+     "title": "Sicher forschen",
+     "line": "GR.3.2.3.1 BG.3.4.1"
+    },
+    {
+     "point": "K:scientist-tools",
+     "types": [
+      "K-896"
+     ],
+     "title": "Forscherwerkzeug: Lupe, Waage, Lineal, Becher",
+     "line": "BG.9.5.1 GR.3.2.3.6 SBP.2.6.3.2"
+    },
+    {
+     "point": "K:good-science-listeners",
+     "types": [
+      "K-827"
+     ],
+     "title": "Gute Forscher hören einander zu",
+     "line": "BG.8.2.3 BG.4.3.2"
+    },
+    {
+     "point": "K:push-pull",
+     "types": [
+      "K-694"
+     ],
+     "title": "Schieben oder ziehen?",
+     "line": "GR.3.2.3.1 SBP.2.5.3.3"
+    },
+    {
+     "point": "K:push-strength",
+     "types": [
+      "K-695"
+     ],
+     "title": "Fester geschubst, weiter gerollt",
+     "line": "BG.8.2.2 SBP.2.5.3.3"
+    },
+    {
+     "point": "K:change-direction",
+     "types": [
+      "K-696"
+     ],
+     "title": "Der Ball ändert die Richtung",
+     "line": "BG.8.2.2 GR.3.2.3.2"
+    },
+    {
+     "point": "K:ramp-to-target",
+     "types": [
+      "K-697"
+     ],
+     "title": "Der Ball soll den Becher treffen",
+     "line": "BG.8.4.1 BG.8.5.3"
+    },
+    {
+     "point": "K:compare-ramps",
+     "types": [
+      "K-698"
+     ],
+     "title": "Welche Rampe ist besser?",
+     "line": "BG.8.4.1 BG.8.3.5"
+    },
+    {
+     "point": "K:magnets-push-and-pull",
+     "types": [
+      "K-897"
+     ],
+     "title": "Was zieht der Magnet an?",
+     "line": "BG.8.3.3 GR.3.2.3.2 SBP.2.5.3.3"
+    }
+   ]
+  },
+  {
+   "id": "dek-wasser-und-boote",
+   "slug": "schwimmen-sinken-boote-bauen-vorschule",
+   "title": "Schwimmen, sinken, Boote bauen",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "metaTitle": "Sachunterricht Vorschule: schwimmen, sinken, Boote | Einheit",
+   "metaDescription": "{L} Einheiten in {W} Wochen: Kinder testen, was schwimmt und was sinkt, überlegen, was ein Boot für den Bären können muss, planen und bauen es und testen es.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:sink-float",
+     "types": [
+      "K-384"
+     ],
+     "title": "Was schwimmt, was sinkt?",
+     "line": "BG.8.2.1 BG.8.3.1 SBP.2.5.3.1"
+    },
+    {
+     "point": "K:boat-problem",
+     "types": [
+      "K-752"
+     ],
+     "title": "Was muss das Boot können?",
+     "line": "BG.8.4.2 GR.3.2.3.1"
+    },
+    {
+     "point": "K:boat-plan",
+     "types": [
+      "K-699"
+     ],
+     "title": "Ein Boot für den Bären planen",
+     "line": "BG.8.4.2 BG.8.5.1"
+    },
+    {
+     "point": "K:boat-test",
+     "types": [
+      "K-700"
+     ],
+     "title": "Wir testen unsere Boote",
+     "line": "BG.8.3.5 BG.8.5.3"
+    },
+    {
+     "point": "K:boat-compare",
+     "types": [
+      "K-974"
+     ],
+     "title": "Welches Boot trägt mehr?",
+     "line": "BG.8.3.5 BG.8.2.2 BG.7.2.6"
+    }
+   ]
+  },
+  {
+   "id": "dek-sonne-steine-erde",
+   "slug": "sonne-steine-und-unsere-erde-vorschule",
+   "title": "Sonne, Steine und unsere Erde",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "metaTitle": "Sachunterricht Vorschule: Sonne, Steine, Erde | Einheit",
+   "metaDescription": "{L} Einheiten in {W} Wochen: Kinder spüren, wo die Sonne wärmt, bauen Schatten, untersuchen Steine, trennen Müll und unterscheiden Natur von Gemachtem.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:sun-warms",
+     "types": [
+      "K-703"
+     ],
+     "title": "Sonne oder Schatten: Was ist wärmer?",
+     "line": "BG.8.3.1 SBP.2.5.3.1"
+    },
+    {
+     "point": "K:make-shade",
+     "types": [
+      "K-704"
+     ],
+     "title": "Schatten für einen Eiswürfel",
+     "line": "BG.8.4.2 BG.8.2.2"
+    },
+    {
+     "point": "K:observe-rocks",
+     "types": [
+      "K-829"
+     ],
+     "title": "Steine genau anschauen",
+     "line": "BG.9.5.1 SBP.2.5.3.1"
+    },
+    {
+     "point": "K:uses-of-rocks-soil-water",
+     "types": [
+      "K-850"
+     ],
+     "title": "Wir brauchen Steine, Erde und Wasser",
+     "line": "GR.3.2.7.2 SBP.2.5.3.2"
+    },
+    {
+     "point": "K:natural-made",
+     "types": [
+      "K-214"
+     ],
+     "title": "Aus der Natur oder von Menschen gemacht?",
+     "line": "GR.3.2.3.5 SBP.2.5.3.3"
+    },
+    {
+     "point": "K:recycling",
+     "id": "muelltrennung-welche-tonne",
+     "types": [
+      "K-367"
+     ],
+     "title": "Mülltrennung: Welche Tonne?",
+     "line": "BG.9.3.1 GR.3.2.7.3"
+    }
+   ]
+  },
+  {
+   "id": "dek-bauen-und-erfinden",
+   "slug": "bauen-und-erfinden-vorschule",
+   "title": "Bauen, erfinden, reparieren",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "metaTitle": "Sachunterricht Vorschule: bauen und erfinden | Einheit",
+   "metaDescription": "{L} Einheiten in {W} Wochen: Kinder bauen Türme und Brücken, finden heraus, wozu Alltagsdinge da sind, suchen Geräte mit Strom und reparieren statt wegzuwerfen.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:build-towers-bridges",
+     "types": [
+      "K-749"
+     ],
+     "title": "Wir bauen Türme und Brücken",
+     "line": "BG.8.4.1 BG.7.3.4 SBP.2.5.3.3 GR.3.2.3.7"
+    },
+    {
+     "point": "K:what-things-are-for",
+     "types": [
+      "K-748"
+     ],
+     "title": "Alltagsdinge: Wozu sind sie da?",
+     "line": "GR.3.2.3.5 GR.3.2.3.6 SBP.2.5.3.3"
+    },
+    {
+     "point": "K:electricity-detectives",
+     "types": [
+      "K-975"
+     ],
+     "title": "Strom-Detektive: Was braucht Strom?",
+     "line": "BG.9.2.4 GR.3.2.3.5 GR.3.2.7.4"
+    },
+    {
+     "point": "K:repair-not-throw-away",
+     "types": [
+      "K-976"
+     ],
+     "title": "Reparieren statt wegwerfen",
+     "line": "BG.9.3.2 GR.3.2.7.3 SBP.A.3"
+    },
+    {
+     "point": "K:digital-tools-safely",
+     "types": [
+      "K-889"
+     ],
+     "title": "Unsere Tablet-Zeit",
+     "line": "GR.3.2.4.3 GR.3.2.4.5 BG.10.2.4 GR.3.2.4.1"
+    },
+    {
+     "point": "K:screen-feels-bad-get-help",
+     "types": [
+      "K-854"
+     ],
+     "title": "Der Bildschirm macht mir Angst? Ausschalten und Bescheid sagen",
+     "line": "GR.3.2.4.5 BG.10.2.1 BG.3.4.1 GR.3.2.4.2"
+    }
+   ]
+  },
+  {
+   "id": "dek-unterwegs",
+   "slug": "unterwegs-in-unserem-ort-vorschule",
+   "title": "Unterwegs in unserem Ort",
+   "grade": "K",
+   "subject": "sachunterricht",
+   "metaTitle": "Sachunterricht Vorschule: unterwegs im Ort | Einheit",
+   "metaDescription": "{L} Einheiten in {W} Wochen: Kinder lesen den Plan ihres Viertels, üben den Schulweg zu Fuß, kennen Gurt und Helm, ihre Adresse und Fahrzeuge aller Art.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:neighborhood-map",
+     "types": [
+      "K-723"
+     ],
+     "title": "Ein Plan von unserem Viertel",
+     "line": "GR.3.2.0.3 SBP.2.6.3.3"
+    },
+    {
+     "point": "K:school-way-practice",
+     "types": [
+      "K-977"
+     ],
+     "title": "Mein Schulweg: üben, bevor die Schule beginnt",
+     "line": "GR.3.2.0.3 SBP.2.1.3.3"
+    },
+    {
+     "point": "K:safety-gear",
+     "types": [
+      "K-803"
+     ],
+     "title": "Gurt, Kindersitz und Helm",
+     "line": "GR.3.2.0.3 SBP.2.1.3.3"
+    },
+    {
+     "point": "K:safe-places-to-play",
+     "types": [
+      "K-804"
+     ],
+     "title": "Wo kann ich sicher spielen?",
+     "line": "BG.3.4.1 GR.3.2.0.3"
+    },
+    {
+     "point": "K:my-home-address",
+     "types": [
+      "K-983"
+     ],
+     "title": "Meine Adresse kenne ich",
+     "line": "GR.3.2.0.1 SBP.2.1.3.3"
+    },
+    {
+     "point": "K:transport-flying",
+     "types": [
+      "K-210",
+      "K-206"
+     ],
+     "title": "Zu Land, zu Wasser und in der Luft",
+     "line": "GR.3.2.3.5 SBP.2.5.3.3"
+    },
+    {
+     "point": "K:what-is-this-place-like",
+     "types": [
+      "K-982"
+     ],
+     "title": "Wie ist es dort? Land, Wasser und Wetter",
+     "line": "BG.8.1.1 GR.3.2.3.1 SBP.2.5.3.1"
+    },
+    {
+     "point": "K:land-and-water",
+     "types": [
+      "K-980"
+     ],
+     "title": "Land und Wasser auf dem Globus",
+     "line": "GR.3.2.3.1 SBP.2.5.3.1"
+    },
+    {
+     "point": "K:hot-cold-places",
+     "types": [
+      "K-724"
+     ],
+     "title": "Heiße Orte, kalte Orte",
+     "line": "BG.4.4.1 GR.3.2.2.4"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "dek-ich-und-die-anderen",
+   "dek-unser-kindergarten",
+   "dek-herbst",
+   "dek-meine-familie",
+   "dek-fair-teilen-wuenschen",
+   "dek-wetter-winter",
+   "dek-mein-koerper",
+   "dek-essen-und-trinken",
+   "dek-sicher-und-stark",
+   "dek-tiere-und-ihr-zuhause",
+   "dek-fruehling-im-garten",
+   "dek-kleine-forscher",
+   "dek-wasser-und-boote",
+   "dek-sonne-steine-erde",
+   "dek-bauen-und-erfinden",
+   "dek-unterwegs"
+  ]
+ }
+}

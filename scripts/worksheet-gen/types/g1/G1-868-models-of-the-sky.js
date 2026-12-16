@@ -1,8 +1,10 @@
 /** G1-868 — Models of the Sky (English Texas batch TX3, Daily Teaching System, 2026-12-15; SCI.1.2.A; unit g1-weather-and-sky; American English only). curr-en-tx3.js, bank data/curr-en/tx3-g1.js. */
 'use strict';
 const { makeTx3Type } = require('../_shared/curr-en-tx3.js');
-module.exports = makeTx3Type({
+// German page (Batch DE-SU-B, 2026-12-16): the English build unchanged; German texts in data/sach/su-de-1b-german.js
+const { germanK } = require('../_shared/su-de-k-german.js');
+module.exports = germanK(makeTx3Type({
   id: "G1-868", slug: "models-of-the-sky",
   i18n: { en: { title: "Models of the Sky", instruction: "Check what each sky model can show and cannot show." } },
-});
+}));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, "G1-868"));

@@ -32,6 +32,10 @@ function picOf(key) {
   return PIC.get(key) || null;
 }
 
+// shapes whose word a K child does not know (German review 2026-12-16: "Zylinder" is a maths word, the drawing reads as
+// "Dose"); a language listed here never builds a sentence with them
+const NOT_A_SHAPE_WORD = { de: ['cylinder'] };
+
 function positionItems({ locale, level, rows, rng, preps, accept, ctx }) {
   const L = String(locale || 'en').slice(0, 2);
   const want = (preps || P.LEVEL_PREPS[level] || P.LEVEL_PREPS[2]).filter((p) => !(NO_PREP[L] || []).includes(p));
@@ -45,7 +49,7 @@ function positionItems({ locale, level, rows, rng, preps, accept, ctx }) {
   const out = [];
   for (let i = 0; i < rows; i++) {
     const prep = order[i];
-    const shapes = rng.shuffle((prep === 'in' ? P.CONTAINERS : P.SHAPES).slice());
+    const shapes = rng.shuffle((prep === 'in' ? P.CONTAINERS : P.SHAPES).filter((sh) => !(NOT_A_SHAPE_WORD[L] || []).includes(sh)));
     let got = null;
     for (const sh of shapes) {
       let s = P.sentence(L, prep, sh);

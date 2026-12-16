@@ -13,7 +13,10 @@
  *   P2  points     every lesson and block names a teaching point of the content graph
  *   P3  no filler  a unit has at least 4 lessons; a lesson at least two real assets (worksheet types, a tool, practice on screen that is not the handed-out page);
  *                  a teacher note says a mistake, gives WORDS (something in quotation marks) and what to watch for;
- *                  no two teaching points share a note (word 3-grams, Jaccard 0.5 or more)
+ *                  no two teaching points share a note (word 3-grams, Jaccard 0.5 or more);
+ *                  a lesson hands out no level its definition keeps out (defs/<loc>.json, per type: `noEasy` no level-1
+ *                  page, `noHard` no level-3 page; 2026-12-16: the Vorschule lessons whose level 3 asks a five-year-old
+ *                  to write words, or whose level 1 does not build)
  *   P4  scripts    a sub pack has at least 5 blocks with reading, writing and math; every block's script has what to
  *                  say (in quotation marks), how to start together and what to do when a child is stuck; a week day's
  *                  script names only things its page shows (scripts/sub-plans/picture-words.js: a picture word of the library
@@ -83,7 +86,11 @@ function load() {
     const units = readJson(path.join(C, 'units', 'units.' + l + '.json'));
     const packs = readJson(path.join(C, 'sub-plans', 'packs.' + l + '.json'));
     if (!units && !packs) continue;
-    d.loc[l] = { units: units ? units.units : [], plans: units && units.plans ? units.plans : [], packs: packs ? packs.packs : [], uiU: readJson(path.join(C, 'units', 'ui.' + l + '.json')), uiS: readJson(path.join(C, 'sub-plans', 'ui.' + l + '.json')) };
+    // the unit definitions: which levels of a type a lesson keeps out (`noEasy`, `noHard`), by unit id and lesson key
+    const defs = readJson(path.join(C, 'units', 'defs', l + '.json'));
+    const keepOut = new Map();
+    for (const u of (defs && defs.units) || []) for (const x of u.lessons || []) if (x.noEasy || x.noHard) keepOut.set(u.id + ' ' + (x.id || x.point), { noEasy: x.noEasy || [], noHard: x.noHard || [] });
+    d.loc[l] = { keepOut, units: units ? units.units : [], plans: units && units.plans ? units.plans : [], packs: packs ? packs.packs : [], uiU: readJson(path.join(C, 'units', 'ui.' + l + '.json')), uiS: readJson(path.join(C, 'sub-plans', 'ui.' + l + '.json')) };
   }
   return d;
 }
@@ -157,6 +164,11 @@ function run(d) {
         if (x.id != null && !(typeof x.id === 'string' && x.id.startsWith(x.point + '#'))) fail('P2', lw + ': the lesson id "' + x.id + '" does not begin with its point');
         if (lessonKeys.has(key)) fail('P3', lw + ': ' + key + ' is taught by ' + lessonKeys.get(key) + ' as well (two lessons on one point need two ids, two titles and two notes)');
         lessonKeys.set(key, w + ' lesson ' + x.n);
+        const ko = L.keepOut && L.keepOut.get(u.id + ' ' + key);
+        if (ko) for (const r of x.paper || []) {
+          if (r.easy && ko.noEasy.includes(r.type)) fail('P3', lw + ': hands out a level-1 page of ' + r.type + ' (' + r.easy + '), which its definition keeps out (noEasy)');
+          if (r.hard && ko.noHard.includes(r.type)) fail('P3', lw + ': hands out a level-3 page of ' + r.type + ' (' + r.hard + '), which its definition keeps out (noHard)');
+        }
         if (n.mistake && !notes.has(key)) notes.set(key, grams([n.mistake, n.words, n.watch].join(' ')));
       }
     }
@@ -321,6 +333,8 @@ const POISONS = [
   ['a lesson with one worksheet and nothing else', 'P3', (d) => { const x = d.loc.en.units[0].lessons[0]; x.paper.length = 1; delete x.tool; delete x.screen; }],
   ['a lesson whose only screen practice is the very page it hands out', 'P3', (d) => { const x = d.loc.en.units[0].lessons[0]; x.paper.length = 1; delete x.tool; x.screen = { kind: 'page', slug: x.paper[0].core, title: x.paper[0].title }; }],
   ['a note whose words to use quote nothing', 'P3', (d) => { d.loc.en.units[0].lessons[1].note.words = 'Use clear language and encourage the children to explain their thinking.'; }],
+  ['a lesson that hands out a level-3 page its definition keeps out', 'P3', (d) => { for (const L of Object.values(d.loc)) for (const u of L.units) for (const x of u.lessons) for (const r of x.paper || []) { const ko = L.keepOut.get(u.id + ' ' + (x.id || x.point)); if (ko && ko.noHard.includes(r.type)) { r.hard = r.core + '-poison'; return; } } throw new Error('no lesson keeps a level out'); }],
+  ['a lesson that hands out a level-1 page its definition keeps out', 'P3', (d) => { for (const L of Object.values(d.loc)) for (const u of L.units) for (const x of u.lessons) for (const r of x.paper || []) { const ko = L.keepOut.get(u.id + ' ' + (x.id || x.point)); if (ko && ko.noEasy.includes(r.type)) { r.easy = r.core + '-poison'; return; } } throw new Error('no lesson keeps a level out'); }],
   ['two points with the same note', 'P3', (d) => { const a = d.loc.en.units[0].lessons; a[2].note = clone(a[3].note); }],
   ['a year plan with a unit of another grade', 'P7', (d) => { const p = d.loc.en.plans[0]; const other = d.loc.en.plans[1].units[0]; p.units[1] = clone(other); }],
   ['a year plan of two units', 'P7', (d) => { d.loc.en.plans[0].units.length = 2; }],

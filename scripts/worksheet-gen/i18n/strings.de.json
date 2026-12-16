@@ -1676,7 +1676,7 @@
   },
   "G2-281": {
     "title": "Drei Sätze berichtigen",
-    "instruction": "Schreibe jeden Satz richtig ab: mit großem Satzanfang und mit Satzzeichen."
+    "instruction": "In jedem Satz fehlen die Großbuchstaben und das Satzzeichen. Schreibe ihn richtig ab: großer Satzanfang, große Nomen, Satzzeichen."
   },
   "G2-282": {
     "title": "Punkt oder Fragezeichen setzen",
@@ -1884,7 +1884,7 @@
   },
   "G2-311": {
     "title": "Zwei Sätze: Punkt oder Fragezeichen?",
-    "instruction": "Trenne die beiden Sätze und setze am Ende das richtige Zeichen. Einer der beiden Sätze ist eine Frage."
+    "instruction": "Trenne die beiden Sätze und setze an jedes Satzende das passende Zeichen."
   },
   "G2-312": {
     "title": "Kalender lesen: Wie viele Tage später?",
@@ -2045,7 +2045,7 @@
   },
   "K-332": {
     "title": "Zeichne das Gefühlsgesicht",
-    "instruction": "Lies das Gefühlswort und zeichne in den leeren Kreis ein Gesicht, das dieses Gefühl zeigt."
+    "instruction": "Hör das Gefühlswort und zeichne in den leeren Kreis ein Gesicht, das dieses Gefühl zeigt."
   },
   "K-333": {
     "title": "Angenehm oder unangenehm? Gesichter sortieren",
@@ -2053,7 +2053,7 @@
   },
   "K-334": {
     "title": "Welches Gesicht zeigt das Gefühl?",
-    "instruction": "Lies das Gefühlswort und kreise in der Reihe das eine Gesicht ein, das es zeigt."
+    "instruction": "Hör das Gefühlswort und kreise in der Reihe das eine Gesicht ein, das es zeigt."
   },
   "K-335": {
     "title": "Wie fühle ich mich heute?",
@@ -2121,7 +2121,8 @@
   },
   "K-342": {
     "title": "Meine Lieblingsdinge: Einkreisen und abschreiben",
-    "instruction": "Kreise in jeder Reihe dein Lieblingsbild ein und schreibe sein Wort auf die Linie."
+    "instruction": "Kreise in jeder Reihe dein Lieblingsbild ein. Ein Erwachsener schreibt sein Wort auf die Linie.",
+    "printTitle": "Meine Lieblingsdinge: Einkreisen"
   },
   "K-343": {
     "title": "Meine Familie: Zeichnen und zählen",
@@ -2529,7 +2530,7 @@
   },
   "K-367": {
     "title": "Mülltrennung: Tonnen ausmalen",
-    "instruction": "Lies den Namen auf jeder Tonne und male sie in der Farbe an, die die Legende zeigt."
+    "instruction": "Hör dir den Namen jeder Tonne an und male sie in der Farbe an, die die Legende zeigt."
   },
   "G1-365": {
     "title": "Mülltrennung: Das trenne ich zu Hause",
@@ -3320,7 +3321,7 @@
   },
   "K-428": {
     "title": "Nachspuren Vorlagen: Mach die Bilder im Regal wieder ganz",
-    "instruction": "Spure die gestrichelten Teile nach: Räder, Ausguss, Griff und Henkel, die Spitze und die Ohren.",
+    "instruction": "Spure die gestrichelten Teile nach: Räder, Schnabel, Griff und Henkel, die Spitze und die Ohren.",
     "printTitle": "Was fehlt noch?"
   },
   "K-429": {
@@ -4152,7 +4153,7 @@
   },
   "K-537": {
     "title": "Reim-Memory",
-    "instruction": "Schneide die Karten aus und lege sie verdeckt hin. Decke zwei Karten auf. Wenn sich die Bilder reimen, darfst du sie behalten!"
+    "instruction": "Sag vorher mit einem Erwachsenen, wie jede Karte heißt. Schneide die Karten aus und lege sie verdeckt hin. Decke zwei Karten auf. Wenn sich die Bilder reimen, darfst du sie behalten!"
   },
   "K-538": {
     "title": "Welches reimt sich nicht?",
@@ -5739,7 +5740,7 @@
   },
   "K-707": {
     "title": "Meine Vertrauenspersonen",
-    "instruction": "Kreise jeden Erwachsenen ein, der dir helfen kann, wenn du Hilfe brauchst. Lies den Satz unten mit der Klasse. Male dann deine eigene Vertrauensperson."
+    "instruction": "Kreise jeden Erwachsenen ein, der dir helfen kann, wenn du Hilfe brauchst. Sprecht den Satz unten gemeinsam nach. Male dann deine eigene Vertrauensperson."
   },
   "G1-651": {
     "title": "Nein sagen, weggehen, Hilfe holen",
@@ -5863,7 +5864,7 @@
   },
   "K-714": {
     "title": "Familien sind verschieden",
-    "instruction": "Schau dir die Familien an. Jede ist eine Familie. Male alle, die bei dir zu Hause wohnen, in den großen Kasten. Schreibe ihre Namen dazu."
+    "instruction": "Schau dir die Familien an. Jede ist eine Familie. Male alle, die bei dir zu Hause wohnen, in den großen Kasten. Ein Erwachsener schreibt ihre Namen dazu."
   },
   "K-688": {
     "title": "Windbeobachtung",
@@ -6048,5 +6049,971 @@
   "K-631": {
     "title": "{U}: Lesen und darüber sprechen",
     "instruction": "Lies das Heft noch einmal. Sprich dann mit einem Erwachsenen darüber."
+  },
+  "K-903": {
+    "title": "Was hörst du? Geräusche erkennen",
+    "instruction": "Hör gut zu. Was macht dieses Geräusch? Kreise das richtige Bild ein."
+  },
+  "K-904": {
+    "title": "Lange Wörter, kurze Wörter",
+    "instruction": "Sprich und klatsche beide Wörter. Kreise das längere Wort ein. Pass auf: Ein großes Ding kann ein kurzes Wort haben!"
+  },
+  "K-905": {
+    "title": "Schrift um uns herum",
+    "instruction": "Was steht da? Hör zu und verbinde die Schrift mit dem passenden Bild."
+  },
+  "K-906": {
+    "title": "Ein Ding, viele Sprachen",
+    "instruction": "Sag jedes Wort auf Deutsch und dann in deiner Sprache. Ein Erwachsener schreibt dein Wort auf."
+  },
+  "K-907": {
+    "title": "Ich erzähle, du schreibst auf",
+    "instruction": "Male zwei Bilder: Was war zuerst, was war danach? Erzähle. Ein Erwachsener schreibt mit."
+  },
+  "K-908": {
+    "title": "Robotersprache: Anlaut und Rest verbinden",
+    "instruction": "Der Roboter spricht ganz langsam. Setz das Wort zusammen und kreise das Bild ein."
+  },
+  "K-909": {
+    "title": "Teekesselchen: ein Wort, zwei Bilder",
+    "instruction": "Hör das Wort. Verbinde die zwei Bilder, die gleich heißen. Ein Bild hat keinen Partner."
+  },
+  "K-910": {
+    "title": "Kinderreime und Abzählreime klatschen",
+    "instruction": "Sprich den Reim und klatsche mit. Verbinde oben die Bilder, die sich reimen. Kreise unten das Bild ein, das sich reimt."
+  },
+  "K-911": {
+    "title": "Wie viele Wörter hat der Satz?",
+    "instruction": "Hör den Satz und klatsche bei jedem Wort. Male für jedes Wort ein Kästchen an."
+  },
+  "K-912": {
+    "title": "Silbenspiele: Wörter hören und verändern",
+    "instruction": "Hör das lange Wort. Lass den ersten Teil weg. Kreise das Bild ein, das übrig bleibt."
+  },
+  "K-913": {
+    "title": "Im Bildwörterbuch suchen",
+    "instruction": "Hör auf den ersten Laut. Auf welcher Seite im Bildwörterbuch steht das Bild? Kreise die Seite ein."
+  },
+  "K-914": {
+    "title": "Gleich oder anders? Wörter genau hören",
+    "instruction": "Hör die zwei Wörter. Klingen sie gleich, kreise die gleichen Formen ein. Klingen sie anders, kreise die verschiedenen Formen ein."
+  },
+  "K-915": {
+    "title": "Zwei Wörter, ein neues Wort",
+    "instruction": "Sag die zwei Wörter schnell hintereinander. Kreise das Bild vom neuen Wort ein."
+  },
+  "K-916": {
+    "title": "Laute legen mit Klötzchen",
+    "instruction": "Hör die Laute und kreise das Bild ein. Sprich die Bildwörter unten ganz langsam und male für jeden Laut ein Kästchen an."
+  },
+  "K-917": {
+    "title": "Von links nach rechts, von oben nach unten",
+    "instruction": "Zeig mit dem Finger mit, wenn der Erwachsene liest. Male den Anfangspunkt grün und den Endpunkt rot. Fahr die Pfeile nach."
+  },
+  "K-918": {
+    "title": "Ein gesagtes Wort, ein geschriebenes Wort",
+    "instruction": "Kreise in jeder Reihe das Wort ein. Hör den Satz und male unter jedes Wort einen Punkt aus."
+  },
+  "K-919": {
+    "title": "Mein Lieblingsbuch, weil …",
+    "instruction": "Male das Titelbild von deinem Lieblingsbuch und was im Buch passiert. Kreise ein, warum du es magst."
+  },
+  "K-920": {
+    "title": "Das habe ich erlebt: malen und erzählen",
+    "instruction": "Male, was zuerst und was dann passiert ist. Kreise ein, wie du dich gefühlt hast. Erzähle es einem Kind."
+  },
+  "K-708": {
+    "title": "Ruhig werden: Was mir hilft",
+    "instruction": "Kreise ein, was du beim nächsten Mal machst, um ruhig zu werden. Kreise ein, was du sagen kannst, wenn du eine Pause oder Hilfe brauchst. Male jedes Mal einen Stern an, wenn du es machst."
+  },
+  "K-709": {
+    "title": "Freundliche Worte, freundliche Hände",
+    "instruction": "Schau dir das Kind in jeder Reihe an. Kreise ein, was ein guter Freund macht."
+  },
+  "K-711": {
+    "title": "So stoppe ich Keime: Wann wasche ich mir die Hände?",
+    "instruction": "Kreise ein, wann du dir die Hände wäschst. Male jedes Mal einen Kuchen an, wenn du singst. Male bei „So stoppe ich Keime“ alles an, was du allein gemacht hast."
+  },
+  "K-705": {
+    "title": "Das kann ich schon!",
+    "instruction": "Male etwas, das du gut kannst, und etwas, das du gerade lernst. Kreise jeden ein, der dir hilft, und male deine Familie in das leere Feld."
+  },
+  "K-689": {
+    "title": "Regenmesser: Wie viel Regen ist gefallen?",
+    "instruction": "Male nach jedem Regentag das Wasser bis zur Markierung an, die dem Wasser am nächsten ist. Kreise den Tag mit dem meisten Regen ein. Sind zwei gleich, kreise beide ein."
+  },
+  "K-690": {
+    "title": "Richtig angezogen für jedes Wetter",
+    "instruction": "Schau dir das Wetter in jeder Reihe an. Kreise ein, was du machst, anziehst oder mitnimmst."
+  },
+  "K-687": {
+    "title": "Was mein Körper braucht",
+    "instruction": "Kreise alles ein, was dein Körper zum Leben braucht. Streiche durch, was nur schön zu haben ist."
+  },
+  "K-691": {
+    "title": "Was fressen Tiere?",
+    "instruction": "Kreise jedes Futter ein, das das Tier frisst. Manche Tiere fressen Pflanzen und Tiere."
+  },
+  "K-692": {
+    "title": "Ein Zuhause für einen Frosch",
+    "instruction": "Schneide die Bilder aus. Klebe nur ein, was ein Frosch braucht. Male dann den Frosch."
+  },
+  "K-693": {
+    "title": "Tiere verändern ihre Umgebung",
+    "instruction": "Schau dir jeden Ort vorher und nachher an. Verbinde ihn mit dem Tier, das ihn verändert hat."
+  },
+  "K-694": {
+    "title": "Schieben oder ziehen?",
+    "instruction": "Schau dir jedes Bild an. Verbinde es mit „schieben“ oder mit „ziehen“."
+  },
+  "K-695": {
+    "title": "Fester geschubst, weiter gerollt",
+    "instruction": "Schubse den Ball einmal sanft, einmal mittel und einmal fest an. Male jedes Mal den Pfeil aus und male den Ball dorthin, wo er liegen blieb. Rollt er über das Ende, male das Endfeld aus. Welcher ist am weitesten gerollt? Kreise den Schubs ein."
+  },
+  "K-696": {
+    "title": "Der Ball ändert die Richtung",
+    "instruction": "Wir schauen von oben auf den Boden. Der Ball rollt und bekommt einen Schubs. Male einen Pfeil, wohin er rollt."
+  },
+  "K-697": {
+    "title": "Triff den Becher mit dem Ball",
+    "instruction": "Male die Rampe, die du gebaut hast. Kreise ein, ob es geklappt hat oder ob du es noch einmal versuchst. Versuchst du es noch einmal, male, was du änderst."
+  },
+  "K-698": {
+    "title": "Welche Rampe ist besser?",
+    "instruction": "Roll einen Ball dreimal jede Rampe hinunter. Mach für jeden Klotz, der umfällt, einen Strich. Kreise die bessere Rampe ein. Sind beide gleich, kreise beide ein."
+  },
+  "K-699": {
+    "title": "Ein Boot für unseren Teddy",
+    "instruction": "Kreise ein, was bei unserem Versuch geschwommen ist, und male andere Dinge, die wir getestet haben, in die leeren Felder. Male ein Boot, das unseren Teddy tragen kann."
+  },
+  "K-700": {
+    "title": "Wir testen unsere Boote",
+    "instruction": "Male dein Boot mit unserem Teddy im Wasser. Kreise nach dem Test ein, ob unser Teddy trocken geblieben oder nass geworden ist."
+  },
+  "K-703": {
+    "title": "Sonne oder Schatten: Wo ist es wärmer?",
+    "instruction": "Fühle jedes Ding in der Sonne und im Schatten. Male den Kreis beim wärmeren Ding rot und beim kühleren blau an."
+  },
+  "K-704": {
+    "title": "Schatten für einen Eiswürfel",
+    "instruction": "Kreise ein, was du nimmst (oder male etwas anderes in das leere Feld), und male deinen Schatten über den Eiswürfel. Male nach dem Test aus, wie viel Eis unter jedem Schatten übrig ist."
+  },
+  "K-717": {
+    "title": "Ich wähle eine Sache aus",
+    "instruction": "Du kannst in jeder Reihe nur eine Sache haben. Kreise ein, was du wählst. Streiche das andere durch. Hier gibt es kein Richtig oder Falsch."
+  },
+  "K-721": {
+    "title": "Gerecht für alle",
+    "instruction": "Schau dir die zwei Bilder in jeder Reihe an. Sie zeigen denselben Moment. Kreise das Bild ein, das für alle gerecht ist."
+  },
+  "K-723": {
+    "title": "Eine Karte von einem Wohnviertel",
+    "instruction": "Kreise die Schule ein. Mach ein X auf den Park. Male einen Weg auf den Straßen vom Haus mit der roten Tür zur Schule."
+  },
+  "K-724": {
+    "title": "Heiße Orte, kalte Orte",
+    "instruction": "Verbinde jedes Ding mit dem Ort, an dem man es braucht."
+  },
+  "K-978": {
+    "title": "Was wir in unserer Familie machen",
+    "instruction": "Verbinde jedes Ding mit dem Familienbild, zu dem es gehört."
+  },
+  "K-979": {
+    "title": "Wer macht das? Wer hilft uns?",
+    "instruction": "Verbinde jeden Menschen mit dem, was er macht oder herstellt."
+  },
+  "K-980": {
+    "title": "Land und Wasser auf dem Globus",
+    "instruction": "Male das Wasser blau und das Land grün an. Gibt es mehr Wasser oder mehr Land?"
+  },
+  "G1-647": {
+    "title": "Welche Gewohnheit will ich üben?",
+    "instruction": "Male die Sonne neben jeder Gewohnheit aus, die du gestern gemacht hast. Kreise die eine Gewohnheit ein, die du öfter machen willst."
+  },
+  "K-750": {
+    "title": "Das bin ich: Ich und mein Freund",
+    "instruction": "Male dich selbst. Kreise die Farbe deiner Haare und deiner Augen ein. Male etwas, das du und ein Freund gemeinsam habt."
+  },
+  "K-745": {
+    "title": "Herbstspaziergang: Was wir gefunden haben",
+    "instruction": "Kreuze an, was du findest. Kreuze dann an: Blatt oder Samen und Zapfen?"
+  },
+  "K-747": {
+    "title": "Schnee-Versuch: Wo schmilzt er am schnellsten?",
+    "instruction": "Vermute und kreise ein. Schau später noch einmal und kreise ein, wo der Schnee am schnellsten geschmolzen ist. Male den Becher vorher und nachher."
+  },
+  "K-749": {
+    "title": "Wir bauen Türme und Brücken",
+    "instruction": "Male den Turm und die Brücke. Kreuze für jede Etage des Turms ein Kästchen an."
+  },
+  "K-751": {
+    "title": "Rechte, die jedes Kind hat",
+    "instruction": "Ist es ein Recht, das jedes Kind hat, oder etwas, das du dir wünschst? Kreuze an."
+  },
+  "K-748": {
+    "title": "Dinge im Alltag: Wofür sind sie da?",
+    "instruction": "Wofür ist das Ding da? Verbinde das Ding mit dem, was es macht. Kreise den Teil ein, der sich bewegt."
+  },
+  "K-800": {
+    "title": "Mücken, Zecken, Läuse: So schützen wir uns",
+    "instruction": "Hör gut zu, was im Kasten steht. Kreise bei jeder Frage das richtige Bild ein."
+  },
+  "K-801": {
+    "title": "Wasser trinken und passende Portionen",
+    "instruction": "Hör gut zu, was im Kasten steht. Kreise bei jeder Frage das richtige Bild ein."
+  },
+  "K-802": {
+    "title": "Lebensmittelallergien: Wir passen auf unsere Freunde auf",
+    "instruction": "Hör gut zu, was im Kasten steht. Kreise das Essen ein, das das Kind nicht essen darf."
+  },
+  "K-803": {
+    "title": "Sicher unterwegs: Gurt, Kindersitz und Helm",
+    "instruction": "Hör gut zu, was im Kasten steht. Kreise bei jeder Frage das richtige Bild ein."
+  },
+  "K-804": {
+    "title": "Sichere Orte zum Spielen",
+    "instruction": "Hör gut zu, was im Kasten steht. Kreise den sicheren Ort zum Spielen ein."
+  },
+  "K-806": {
+    "title": "Was dem Körper schadet: Finger weg!",
+    "instruction": "Hör gut zu, was im Kasten steht. Kreise die richtigen Bilder ein und bei jeder Karte ein Gesicht."
+  },
+  "K-807": {
+    "title": "Neue Freunde finden",
+    "instruction": "Hör gut zu, was im Kasten steht. Kreise das Gesicht ein. Kreise dann bei jeder Karte ein Gesicht ein."
+  },
+  "K-808": {
+    "title": "Ärgern und Mobbing: Stopp sagen, Hilfe holen",
+    "instruction": "Hör gut zu, was im Kasten steht. Kreise ein Gesicht ein: Hilft es, oder tut es weh?"
+  },
+  "K-983": {
+    "title": "Meine Adresse",
+    "instruction": "Hör gut zu, was im Kasten steht. Kreise die richtigen Bilder ein. Füll deine Karte mit einem Erwachsenen aus."
+  },
+  "K-825": {
+    "title": "Sicher forschen",
+    "instruction": "Hör dir jede Karte an. Kreise ein Gesicht ein: sicher oder nicht sicher."
+  },
+  "K-826": {
+    "title": "Was ein Modell zeigen kann",
+    "instruction": "Hör dir jede Frage zu einem Modell an. Kreise die beste Antwort ein."
+  },
+  "K-827": {
+    "title": "Gut zuhören beim Forschen",
+    "instruction": "Hör dir jede Karte an. Kreise ein Gesicht für gutes Zuhören ein."
+  },
+  "K-829": {
+    "title": "Steine genau anschauen",
+    "instruction": "Hör dir jede Frage an. Kreise einen von zwei Steinen ein."
+  },
+  "K-850": {
+    "title": "Wir nutzen Steine, Erde und Wasser",
+    "instruction": "Hör dir jede Karte an. Kreise Steine, Erde oder Wasser ein."
+  },
+  "K-852": {
+    "title": "Jeder lernt auf seine Weise: Wir achten aufeinander",
+    "instruction": "Hör dir jede Karte an. Kreise das lachende oder das traurige Gesicht ein."
+  },
+  "K-853": {
+    "title": "Essen, das mich wachsen lässt",
+    "instruction": "Hör dir jede Frage an. Kreise das richtige Essen ein."
+  },
+  "K-854": {
+    "title": "Wenn mir etwas am Bildschirm Angst macht: Stopp und Hilfe holen",
+    "instruction": "Hör dir jede Karte an. Kreise das lachende oder das traurige Gesicht ein."
+  },
+  "K-896": {
+    "title": "Forscherwerkzeug: Lupe, Waage, Lineal und Becher",
+    "instruction": "Hör dir jede Frage an. Kreise das Werkzeug ein, das die Aufgabe erledigt."
+  },
+  "K-897": {
+    "title": "Magnete ziehen an und stoßen ab",
+    "instruction": "Zieht der Magnet es an? Kreise ja oder nein ein."
+  },
+  "K-898": {
+    "title": "Hell, dämmrig, dunkel: Licht hilft uns sehen",
+    "instruction": "Hör gut zu, was vorgelesen wird. Kreise das richtige Bild ein."
+  },
+  "K-900": {
+    "title": "Ein Problem lösen in sechs Schritten",
+    "instruction": "Kreise das Problem ein. Schreibe dann die Zahlen der sechs Schritte in die Kästchen."
+  },
+  "K-901": {
+    "title": "Keime verbreiten sich, Keime stoppen, Impfen hilft",
+    "instruction": "Hör dir jede Karte an. Kreise ein: stoppt Keime oder verbreitet Keime."
+  },
+  "K-902": {
+    "title": "Spitze und gefährliche Dinge",
+    "instruction": "Kreise bei jedem Bild ein: kann wehtun oder sicher."
+  },
+  "K-982": {
+    "title": "Wie ist es an diesem Ort?",
+    "instruction": "Hör zu. Kreise das Bild, Land oder Wasser, oder den Ort ein."
+  },
+  "K-813": {
+    "title": "Wer passt auf, dass Regeln eingehalten werden?",
+    "instruction": "Hör gut zu, was im Kasten steht. Kreise bei jeder Frage den Menschen ein, der hilft."
+  },
+  "K-814": {
+    "title": "Was wir brauchen und was wir uns wünschen",
+    "instruction": "Hör gut zu, was im Kasten steht. Kreise bei jeder Frage das richtige Bild ein."
+  },
+  "K-981": {
+    "title": "Unsere Kita von oben",
+    "instruction": "Schau dir den Plan der Kita an. Kreise den richtigen Raum ein."
+  },
+  "K-887": {
+    "title": "Wie ich und anders als ich",
+    "instruction": "Kreise ein: gleich oder anders. Male dich und einen Freund."
+  },
+  "K-888": {
+    "title": "Unsere Spiel-Bäckerei",
+    "instruction": "Spielt Bäckerei! Kreise ein, wer du bist. Bezahle für jeden Punkt eine Münze. Kreise ein, was wir brauchen."
+  },
+  "K-889": {
+    "title": "Unsere Tablet-Zeit",
+    "instruction": "Verbinde jedes Gerät mit dem, wobei es hilft. Male für jeden Schritt einen Stern aus."
+  },
+  "K-752": {
+    "title": "Was muss das Boot können?",
+    "instruction": "Hör dir das Problem an. Kreise das Bild ein, das zeigt, was das Boot können muss."
+  },
+  "K-771": {
+    "title": "Mein Bohnen-Tagebuch: Ich vermute, ich sehe, ich weiß jetzt",
+    "instruction": "Kreise ein, was du vermutest. Male die Bohne an Tag 1, Tag 5 und Tag 10. Erzähl, was du herausgefunden hast."
+  },
+  "K-773": {
+    "title": "Woran erkenne ich einen Erwachsenen, dem ich vertrauen kann?",
+    "instruction": "Hör dir jede Zeile an. Macht ein Erwachsener, dem du vertraust, so etwas? Kreise ein Gesicht ein. Male einen Erwachsenen, dem du vertraust."
+  },
+  "K-960": {
+    "title": "Unsere Gruppenregeln",
+    "instruction": "Ist das okay oder Stopp? Kreuze bei jeder Karte an."
+  },
+  "K-961": {
+    "title": "Wer hilft uns in der Kita?",
+    "instruction": "Hör gut zu: Wer hilft? Verbinde jeden Satz mit dem Menschen, der hilft."
+  },
+  "K-962": {
+    "title": "Unser Baum durch das Jahr",
+    "instruction": "Verbinde jeden Baum mit seiner Jahreszeit. Male unseren Baum zu jeder Jahreszeit und kreuze an, was du siehst."
+  },
+  "K-963": {
+    "title": "Wie Tiere sich auf den Winter vorbereiten",
+    "instruction": "Was macht das Tier im Winter? Verbinde. Kreuze dann an, welche Tiere im Winter bei uns bleiben."
+  },
+  "K-964": {
+    "title": "Erntedank: Was auf Feld und Baum gewachsen ist",
+    "instruction": "Wo ist es gewachsen? Kreuze an. Male es danach an."
+  },
+  "K-965": {
+    "title": "Feste bei uns und in anderen Familien",
+    "instruction": "Zu welchem Fest gehört das? Verbinde. Male einen Kreis um das Fest, das ihr zu Hause feiert."
+  },
+  "K-966": {
+    "title": "Unsere Kinderkonferenz: wir stimmen ab",
+    "instruction": "Zähle die Punkte bei drei Wahlen. Kreuze bei jeder Frage an, was die meisten Punkte hat."
+  },
+  "K-967": {
+    "title": "Schattenspiel mit der Taschenlampe",
+    "instruction": "Male den Schatten an die Wand. Kreuze an, auf welcher Seite er ist."
+  },
+  "K-968": {
+    "title": "Zähne putzen: morgens und abends",
+    "instruction": "Schreibe die Zahlen 1 bis 4 in die Kästchen. Male eine Woche lang jeden Morgen und jeden Abend einen Zahn an."
+  },
+  "K-969": {
+    "title": "Wir essen gemeinsam: Tisch decken und Brote schmieren",
+    "instruction": "Schreibe die Zahlen 1 bis 4 in die Kästchen. Kreuze an, wohin jedes Ding auf dem Platzdeckchen gehört."
+  },
+  "K-970": {
+    "title": "Hilfe holen: der Notruf 112",
+    "instruction": "Ist das ein Notfall? Kreuze an. Kreuze dann die Nummer vom Notruf an."
+  },
+  "K-971": {
+    "title": "Tiere achtsam beobachten und versorgen",
+    "instruction": "Wie gehst du gut mit dem Tier um? Nur ein Satz von dreien stimmt. Kreuze ihn an."
+  },
+  "K-972": {
+    "title": "Säen, gießen, ernten im Kita-Beet",
+    "instruction": "Schreibe die Zahlen 1 bis 4 in die Kästchen. Kreuze jeden Tag an, an dem du gegossen hast."
+  },
+  "K-973": {
+    "title": "Kleine Tiere im Garten: Regenwurm, Schnecke, Käfer",
+    "instruction": "Wie viele Beine hat das Tier? Kreuze an. Kreuze dann an, welche Tiere ihr gefunden habt."
+  },
+  "K-974": {
+    "title": "Welches Boot trägt mehr?",
+    "instruction": "Zähle die Murmeln in jedem Boot. Kreuze das Boot an, das mehr getragen hat. Male beim Versuch Kästchen an."
+  },
+  "K-975": {
+    "title": "Strom-Detektive: Was braucht Strom?",
+    "instruction": "Braucht es Strom? Kreuze an. Kreuze dann an, woher der Strom kommt."
+  },
+  "K-976": {
+    "title": "Reparieren statt wegwerfen",
+    "instruction": "Hör gut zu: Womit kannst du es reparieren? Verbinde. Ein Werkzeug brauchst du zweimal."
+  },
+  "K-977": {
+    "title": "Mein Schulweg: üben, bevor die Schule beginnt",
+    "instruction": "Gehst du hier über die Straße? Kreuze ja oder nein an. Male den Weg grün und einen Kreis um den Zebrastreifen."
+  },
+  "K-921": {
+    "title": "Mein Name: Buchstaben, die mir gehören",
+    "instruction": "Male dich selbst. Such alle Buchstaben deines Namens und male sie an. Schreib deinen Namen in die Kästchen."
+  },
+  "K-922": {
+    "title": "Hallo, ich heiße …: begrüßen, fragen, erzählen",
+    "instruction": "Hör zu: Passt der Satz? Male den Daumen hoch oder den Daumen runter an."
+  },
+  "K-923": {
+    "title": "Unsere Gesprächsregeln im Morgenkreis",
+    "instruction": "Schau das Kind rechts an. Hält es sich an unsere Regeln? Male den Daumen hoch oder den Daumen runter an."
+  },
+  "K-924": {
+    "title": "Zuhören mit Augen, Ohren und Körper",
+    "instruction": "Hör den Satz. Was hilft dir beim Zuhören? Male den Punkt unter dem Bild an."
+  },
+  "K-925": {
+    "title": "Ein Buch von vorn bis hinten: Titelbild und Rückseite",
+    "instruction": "Hör die Frage. Kreise den Teil vom Buch ein."
+  },
+  "K-926": {
+    "title": "Ein neues Wort aus dem Bilderbuch",
+    "instruction": "Hör den Satz. Kreise das Bild vom neuen Wort ein."
+  },
+  "K-927": {
+    "title": "Die Erzählhand: Wer? Wo? Was ist passiert?",
+    "instruction": "Male, was du erlebt hast. Erzähl mit der Erzählhand: Für jede Frage nimmst du einen Finger."
+  },
+  "K-928": {
+    "title": "Ich zeige und erzähle: Rätsel",
+    "instruction": "Hör alle Hinweise. Kreise das Ding ein, zu dem alles passt."
+  },
+  "K-929": {
+    "title": "Fragen, antworten, nachfragen",
+    "instruction": "Hör zu, was das Kind erzählt. Kreise die Nummer der Frage ein, die dazu passt."
+  },
+  "K-930": {
+    "title": "Leise Stimme, laute Stimme",
+    "instruction": "Welche Stimme passt hier? Male den Punkt darunter an."
+  },
+  "K-931": {
+    "title": "Ich fühle mich …, weil …",
+    "instruction": "Hör den Satz. Welches Gefühl passt? Male den Punkt darunter an und sag den ganzen Satz."
+  },
+  "K-932": {
+    "title": "Wer kann mir helfen? Ich frage nach",
+    "instruction": "Wer kann dir helfen? Male den Punkt unter der Person an."
+  },
+  "K-933": {
+    "title": "Mal-Diktat: Hör zu und male",
+    "instruction": "Hör genau zu: In jedem Auftrag stecken zwei Dinge. Male an, was du hörst."
+  },
+  "K-934": {
+    "title": "Hör zu und tu es: Schritt für Schritt",
+    "instruction": "Hör alle drei Schritte bis zum Ende. Dann mach sie der Reihe nach."
+  },
+  "K-935": {
+    "title": "Gehen, schleichen, hüpfen: Bewegungen vorspielen",
+    "instruction": "Spiel die Bewegung vor. Kreise das Tier ein, das sich so bewegt."
+  },
+  "K-936": {
+    "title": "Leise und laute Dinge, weiche und harte Dinge",
+    "instruction": "Laut oder leise? Weich oder hart? Male den Punkt darunter an."
+  },
+  "K-937": {
+    "title": "Sag mehr: Sätze länger machen",
+    "instruction": "Kreise in jeder Spalte ein Bild ein. Sag einen langen Satz: Wer spielt womit, und wo?"
+  },
+  "K-938": {
+    "title": "Geschichte, Sachbuch oder Gedicht?",
+    "instruction": "Hör zu. Was ist das? Male den Punkt unter dem passenden Zeichen an."
+  },
+  "K-939": {
+    "title": "Märchen, Fabel oder Kinderreim?",
+    "instruction": "Hör zu: Märchen, Fabel oder Kinderreim? Male den Punkt darunter an."
+  },
+  "K-940": {
+    "title": "Was passiert wohl? Vermuten und Hinweise finden",
+    "instruction": "Schau den Hinweis an und hör zu. Was passiert wohl? Kreise es ein."
+  },
+  "K-941": {
+    "title": "Nacherzählen: Anfang, Mitte, Schluss",
+    "instruction": "Was passiert zuerst? Male 1, 2, 3, 4 in die Kästchen. Erzähl das Märchen nach."
+  },
+  "K-942": {
+    "title": "Was ist das Problem? Wie wird es gelöst?",
+    "instruction": "Hör die Geschichte. Was löst das Problem? Kreise es ein."
+  },
+  "K-943": {
+    "title": "Zwei Märchen vergleichen: Rotkäppchen und die sieben Geißlein",
+    "instruction": "Rotkäppchen, die sieben Geißlein oder beide? Male den Punkt darunter an."
+  },
+  "K-944": {
+    "title": "Puppenspiel: Die Bremer Stadtmusikanten",
+    "instruction": "Wer sagt das? Male den Punkt unter dem Tier an."
+  },
+  "K-945": {
+    "title": "Was erfahren wir aus dem Sachbilderbuch?",
+    "instruction": "Hör den Sachtext. Kreise die Antwort ein."
+  },
+  "K-946": {
+    "title": "Bilder, die etwas erklären: Blume und Baum",
+    "instruction": "Fahr den Pfeil mit dem Finger nach. Kreise die richtige Nummer ein."
+  },
+  "K-947": {
+    "title": "Schritt für Schritt: eine Bildanleitung",
+    "instruction": "Hör die Schritte. Male 1, 2, 3, 4 in die Kästchen unter den Bildern."
+  },
+  "K-948": {
+    "title": "Bilderbuch, Bildschirm, Hörbuch",
+    "instruction": "Bilderbuch, Film oder Hörbuch? Hör zu und male den Punkt an."
+  },
+  "K-949": {
+    "title": "Was will das Plakat von mir?",
+    "instruction": "Was will das Plakat? Kreise ein, was wir tun sollen."
+  },
+  "K-950": {
+    "title": "Unser Projekt: fragen, suchen, finden, zeigen",
+    "instruction": "Kreise dein Thema ein und wo wir suchen. Male, was wir herausgefunden haben."
+  },
+  "K-951": {
+    "title": "Ich suche mir ein Buch aus",
+    "instruction": "Hör den Wunsch. Kreise das Buch ein, das passt."
+  },
+  "K-871": {
+    "title": "Aufräumen: Wo gehört es hin?",
+    "instruction": "Verbinde sechs Dinge mit ihren Kisten. Kreise ein, wie man eine Schere richtig trägt."
+  },
+  "K-769": {
+    "title": "Mein Plan für das Freispiel",
+    "instruction": "Kreise ein, wo du spielen willst, und male deinen Plan. Kreise nach dem Spielen ein, ob du deinen Plan geschafft hast. Erzähl es einem Kind."
+  },
+  "K-770": {
+    "title": "Was könnte das sein? Aus einer Form wird ein Bild",
+    "instruction": "Mach aus jeder der vier Formen ein eigenes Bild. Erzähl einem Erwachsenen, was jedes Bild ist."
+  },
+  "K-872": {
+    "title": "Ein Moment, zwei Gefühle",
+    "instruction": "Hör drei Geschichten. Kreise ein, wie sich jedes Kind fühlt und was hilft."
+  },
+  "K-886": {
+    "title": "Leos Tag: Morgen, Nachmittag und Nacht",
+    "instruction": "Kreise für fünf Dinge, die Leo macht, die Tageszeit ein."
+  },
+  "K-880": {
+    "title": "Wir sagen Danke",
+    "instruction": "Male deine Idee für unseren Brief. Kreise dann ein, wie wir ihn besser gemacht haben."
+  },
+  "K-875": {
+    "title": "Eins oder viele? Eine Maus, zwei Mäuse",
+    "instruction": "Kreise eins oder mehrere ein. Sag dann, was gestern passiert ist."
+  },
+  "K-870": {
+    "title": "Ich probiere es nochmal",
+    "instruction": "Hör die Geschichte. Bring die Bilder in die richtige Reihenfolge. Kreise die Sätze ein, die beim Weitermachen helfen."
+  },
+  "K-768": {
+    "title": "Was fehlt? Das Kim-Spiel beim Bäcker",
+    "instruction": "Schau die vier Bilder an und merk sie dir. Falte den oberen Teil nach hinten. Welches Bild ist weg? Kreise es ein."
+  },
+  "K-873": {
+    "title": "Zwei Kinder, ein Spielzeug",
+    "instruction": "Zwei Kinder wollen ein Spielzeug. Kreise alles ein, was fair ist."
+  },
+  "K-823": {
+    "title": "Obst und Gemüse zählen: unser Bilddiagramm",
+    "instruction": "Zähle drei Sorten Bilder, mach ein Diagramm und finde, wovon es am meisten und am wenigsten gibt."
+  },
+  "K-879": {
+    "title": "Ich male und schreibe einen Brief",
+    "instruction": "Schreib viermal, so wie du es schon kannst. Fang immer am grünen Punkt an. Kreise das Zeichen am Ende ein."
+  },
+  "K-776": {
+    "title": "Tierrätsel: Wer bin ich?",
+    "instruction": "Erzähl einem anderen Kind von deinem geheimen Tier: Farbe, Größe, Körper und wie es sich bewegt. Sag noch etwas dazu, wenn das Kind unsicher ist."
+  },
+  "K-890": {
+    "title": "Das haben wir herausgefunden",
+    "instruction": "Kreise ein, wie wir es herausgefunden haben. Male, was wir gelernt haben, und erzähl es der Gruppe."
+  },
+  "K-885": {
+    "title": "Wo passt mehr hinein?",
+    "instruction": "Kreise bei jedem der vier Paare das ein, wo mehr hineinpasst."
+  },
+  "K-984": {
+    "title": "Unser Erntedank-Tisch: Was liegt im Korb?",
+    "instruction": "Zähle nur die Sorte, nach der gefragt wird. Kreise die Zahl ein."
+  },
+  "K-985": {
+    "title": "Sankt Martin teilt seinen Mantel: Bilder ordnen",
+    "instruction": "Schneide die vier Bilder aus. Klebe sie in der richtigen Reihenfolge auf."
+  },
+  "K-986": {
+    "title": "Laternen-Muster: Wie geht es weiter?",
+    "instruction": "Welche Laterne kommt als Nächstes? Hier ist das Muster länger. Kreuze an und male sie in das Fragezeichen."
+  },
+  "K-987": {
+    "title": "Wir backen Plätzchen: Was kommt zuerst?",
+    "instruction": "Was kommt zuerst? Schneide die fünf Bilder aus und klebe sie der Reihe nach auf."
+  },
+  "K-988": {
+    "title": "Der Adventskranz: Wie viele Kerzen brennen?",
+    "instruction": "Zähle die brennenden Kerzen. Male dann so viele Flammen, wie der Würfel zeigt."
+  },
+  "K-989": {
+    "title": "Nikolaus: Welche Stiefel gehören zusammen?",
+    "instruction": "Verbinde die fünf Stiefelpaare. Schau auf Farbe und Muster."
+  },
+  "K-990": {
+    "title": "Spuren im Schnee: Wer war das?",
+    "instruction": "Wer war das? Verbinde die fünf Spuren mit den Tieren und dem Kind."
+  },
+  "K-991": {
+    "title": "Anziehen: Was ziehe ich zuerst an?",
+    "instruction": "Was ziehst du zuerst an? Schreib die Reihenfolge für unten herum und für oben herum."
+  },
+  "K-992": {
+    "title": "Die Faschingsmaske: Male die andere Hälfte",
+    "instruction": "Welche Hälfte passt? Schau, wo die Formen sitzen. Kreuze an und male die andere Hälfte genauso an."
+  },
+  "K-993": {
+    "title": "Bildkarten Fasching: Verkleiden und Feiern",
+    "instruction": "Sag die Namen der acht Karten und schneide sie aus. Kreuze an, was zu Fasching gehört."
+  },
+  "K-994": {
+    "title": "Was braucht die Feuerwehr?",
+    "instruction": "Wer braucht das: die Feuerwehr oder die Bäckerei? Kreuze an."
+  },
+  "K-995": {
+    "title": "Ostereier mit Mustern: Male weiter",
+    "instruction": "Was kommt als Nächstes? Schau genau, die Muster sind länger. Kreuze an und male es in den Kreis."
+  },
+  "K-996": {
+    "title": "Von der Raupe zum Schmetterling",
+    "instruction": "Schneide die vier Bilder aus und klebe sie im Kreis auf: vom Ei zum Schmetterling."
+  },
+  "K-997": {
+    "title": "Gut gesehen: Wer leuchtet im Dunkeln?",
+    "instruction": "Wen sieht man im Dunkeln besser? Kreuze an. Kreuze dann an, was hilft, gesehen zu werden."
+  },
+  "K-998": {
+    "title": "Wald-Bingo: Was entdeckst du im Wald?",
+    "instruction": "Nimm die Karte mit in den Wald. Kreuze in den neun Feldern an, was du findest. Ruf: Bingo!"
+  },
+  "G1-903": {
+    "title": "Wortabstände: ein Finger Platz zwischen den Wörtern",
+    "instruction": "Ziehe Striche zwischen die Wörter. Zähle die Wörter. Schreibe drei Sätze ab: ein Finger Platz."
+  },
+  "G2-887": {
+    "title": "Geschichte oder Sachtext?",
+    "instruction": "Lies die Texte und kreuze die Textsorte an. Kreuze an, woran du sie erkennst."
+  },
+  "G2-888": {
+    "title": "Wie eine Geschichte anfängt und endet",
+    "instruction": "Lies den Hauptteil. Wähle aus vier: Welcher Anfang, welcher Schluss passt?"
+  },
+  "G2-889": {
+    "title": "Zwei Fassungen eines Märchens vergleichen",
+    "instruction": "Lies beide Fassungen. Kreuze an: Grimm, Perrault oder beide?"
+  },
+  "G2-890": {
+    "title": "Im Wörterbuch nachschlagen: Leitwörter und Grundform",
+    "instruction": "Schau auf den zweiten, dann auf den dritten Buchstaben. Schreibe die Seite."
+  },
+  "G2-891": {
+    "title": "Wörter mit -el, -er und -en am Ende",
+    "instruction": "Sprich das Wort in Silben. Schreibe die Endung: el, er oder en.",
+    "printTitle": "Wörter mit ‑el, ‑er und ‑en am Ende"
+  },
+  "G2-892": {
+    "title": "Die Erweiterungsprobe: Sätze genauer machen",
+    "instruction": "Kreuze an: Antwortet die Wortgruppe auf wo, wann oder wie? Schreibe den Satz genauer."
+  },
+  "G3-970": {
+    "title": "Redensarten: Was ist gemeint?",
+    "instruction": "Lies genau. Kreuze aus drei Antworten an, was die Redensart bedeutet."
+  },
+  "G3-971": {
+    "title": "Sätze verbinden: und, aber, weil, denn",
+    "instruction": "Kreuze aus drei Bindewörtern das passende an. Achte auf das Verb."
+  },
+  "G3-972": {
+    "title": "Nach dem dritten Buchstaben ordnen",
+    "instruction": "Nummeriere die vier Wörter jeder Reihe nach dem Abc."
+  },
+  "G3-973": {
+    "title": "Unbekannte Wörter aus dem Text klären",
+    "instruction": "Lies den Text genau. Kreuze aus drei Antworten an, was das rote Wort bedeutet."
+  },
+  "G3-974": {
+    "title": "Stichwörter notieren und ordnen",
+    "instruction": "Lies den Sachtext. Ordne jedes Stichwort einer von vier Überschriften zu."
+  },
+  "G3-975": {
+    "title": "Karte, Schaubild und Text: Informationen verbinden",
+    "instruction": "Lies den Text und die Karte. Schreibe das Feld oder kreise ein."
+  },
+  "G3-976": {
+    "title": "Zuhören: das Wichtigste heraushören",
+    "instruction": "Hör zweimal zu. Kreuze die Hauptsache an und prüfe sechs Sätze."
+  },
+  "G3-977": {
+    "title": "Satzanfänge, die die Geschichte weiterführen",
+    "instruction": "Setze die Satzanfänge ein. Schreibe einen Dann-Text mit anderen Satzanfängen neu."
+  },
+  "G3-978": {
+    "title": "Fabeln: Was lernen wir daraus?",
+    "instruction": "Lies die Fabel. Kreuze aus drei die Lehre an. Kreise die Eigenschaften ein."
+  },
+  "G3-979": {
+    "title": "Märchen, Fabel oder Sage?",
+    "instruction": "Kreuze an, was zu welcher Textsorte passt. Lies die Texte und kreuze an."
+  },
+  "G3-980": {
+    "title": "Orte in Geschichten: Wald, Schloss, Höhle, Berg und Meer",
+    "instruction": "Kreise den Ort ein. Kreuze an, was an einem Ort passieren könnte."
+  },
+  "G3-981": {
+    "title": "Zwei Bücher einer Autorin vergleichen",
+    "instruction": "Vergleiche die zwei Bücher. Kreuze an, was typisch für die Autorin oder den Autor ist."
+  },
+  "G3-982": {
+    "title": "Eine Ganzschrift lesen: mein Lesetagebuch",
+    "instruction": "Trage ein, was passiert ist. Male und beschreibe deine Lieblingsfigur."
+  },
+  "G3-983": {
+    "title": "Ein Elfchen schreiben",
+    "instruction": "Zähle die Wörter: Welches Gedicht hält den Bauplan ein? Schreibe ein Elfchen."
+  },
+  "G3-984": {
+    "title": "Adjektive mit -ig und -lich",
+    "instruction": "Bilde aus dem Nomen in der Klammer ein Adjektiv. Schreibe es in die Lücke.",
+    "printTitle": "Adjektive mit ‑ig und ‑lich"
+  },
+  "G3-985": {
+    "title": "Die Nomentreppe: Nomen erkennen und großschreiben",
+    "instruction": "Baue zwei Nomentreppen. Kreise das Nomen ein und schreibe richtig ab."
+  },
+  "G3-986": {
+    "title": "Sprachen vergleichen: ein Wort in vielen Sprachen",
+    "instruction": "Schreibe jedes Wort in die richtige Zeile: Englisch, Niederländisch, Schwedisch."
+  },
+  "G1-653": {
+    "title": "Regeln an verschiedenen Orten",
+    "instruction": "Lies jede Regel. Verbinde die Regel mit dem Ort, an den sie gehört."
+  },
+  "G1-669": {
+    "title": "Gesprächsregeln und Klassendienste",
+    "instruction": "Kreuze jede Gesprächsregel an, an die du dich gehalten hast. Schreibe, was du gehört hast und was du denkst. Kreise dann einen Dienst ein und wie oft die Dienste wechseln."
+  },
+  "G1-773": {
+    "title": "Klassenrat: unser Protokoll",
+    "instruction": "Schreibe oder male den Vorschlag. Mach für jede Stimme einen Strich und zähle die Stimmen. Kreise ein, was die meisten Stimmen bekommen hat."
+  },
+  "G1-654": {
+    "title": "Gut zusammenleben: zuverlässig, ehrlich, freundlich, gerecht",
+    "instruction": "Lies jede Geschichte. Kreise ein, was richtig ist. Kreise dann das Wort ein, das dazu passt."
+  },
+  "G1-837": {
+    "title": "Voneinander lernen, aus Fehlern lernen",
+    "instruction": "Hör zu, was im Kasten steht. Kreise bei jeder Karte „hilft“ oder „tut weh“ ein."
+  },
+  "G1-777": {
+    "title": "Mein Schulweg als Karte",
+    "instruction": "Male deinen Schulweg. Male einen roten Punkt an eine gefährliche Stelle und einen grünen Punkt an eine sichere Stelle."
+  },
+  "G1-769": {
+    "title": "Pilze im Wald: anschauen, nie probieren",
+    "instruction": "Schreibe die Teile des Pilzes. Kreuze an: Ist es ein Pilz oder eine Pflanze?"
+  },
+  "G2-884": {
+    "title": "Meine Sinne schützen",
+    "instruction": "Hör zu, was im Kasten steht. Kreise das richtige Bild ein."
+  },
+  "G2-815": {
+    "title": "Zwei Vertrauenspersonen für mich",
+    "instruction": "Hör zu, was im Kasten steht. Sortiere die Karten. Fülle deinen Plan mit deinen Eltern aus."
+  },
+  "G1-833": {
+    "title": "Wie viel Zucker steckt darin?",
+    "instruction": "Hör zu, was im Kasten steht. Kreise bei jedem Essen „Zucker zugesetzt“ oder „kein Zucker zugesetzt“ ein."
+  },
+  "G1-656": {
+    "title": "Spuren auf einer alten Postkarte",
+    "instruction": "Schau dir die Vorderseite und die Rückseite der alten Postkarte an. Finde die Hinweise. Kreise bei jeder Frage die Antwort ein."
+  },
+  "G1-876": {
+    "title": "Lebendes und Nichtlebendes im Terrarium",
+    "instruction": "Kreise bei jeder Karte „lebendig“ oder „nicht lebendig“ ein."
+  },
+  "G1-867": {
+    "title": "Sicher forschen mit Schall",
+    "instruction": "Lies jede Karte. Kreise „sicher“ oder „nicht sicher“ ein."
+  },
+  "G1-626": {
+    "title": "Schall-Stationen: Was zittert?",
+    "instruction": "Kreise an jeder Station ein, ob du das Zittern gespürt oder gesehen hast, oder beides. Male den Teil, der sich bewegt hat."
+  },
+  "G1-627": {
+    "title": "Schall bringt Dinge in Bewegung",
+    "instruction": "Male jeden Versuch vor dem Ton und beim Ton. Kreise dann ein, was passiert ist."
+  },
+  "G1-628": {
+    "title": "Versuche mit dem Bechertelefon",
+    "instruction": "Kreise die Becher und die Schnur ein, die wir benutzt haben, und male unser Telefon. Kreise bei jedem Versuch ein, ob du es gehört hast."
+  },
+  "G2-859": {
+    "title": "Laute und leise Töne",
+    "instruction": "Kreise bei jedem Geräusch „leises Geräusch“ oder „lautes Geräusch“ ein."
+  },
+  "G1-629": {
+    "title": "Guckkasten: Kann ich es sehen?",
+    "instruction": "Schau durch das Loch in jedem Kasten. Kreise ein, ob du es gesehen hast, und male, was du gesehen hast."
+  },
+  "G1-633": {
+    "title": "Nachrichten mit Licht senden",
+    "instruction": "Denk dir mit deinem Partner einen Blink-Code aus und male eure Signallampe. Kreise bei jedem Versuch die gesendete und die gelesene Nachricht ein und ob es stimmt."
+  },
+  "G1-870": {
+    "title": "Lampen und andere Licht-Erfindungen",
+    "instruction": "Kreuze an, wie jede Licht-Erfindung den Menschen hilft."
+  },
+  "G1-636": {
+    "title": "Himmel am Tag und in der Nacht",
+    "instruction": "Male, was du am Himmel am Tag und in der Nacht sehen kannst."
+  },
+  "G1-635": {
+    "title": "Mein Mond-Tagebuch",
+    "instruction": "Male jeden Tag den hellen Teil des Mondes aus, wie bei den Formen oben. Schreibe X, wenn Wolken ihn verdeckt haben, oder einen Strich, wenn er nicht am Himmel war."
+  },
+  "G1-637": {
+    "title": "Wie lang ist der Tag?",
+    "instruction": "Schreibe die Stunden Tageslicht am 21. jedes Monats auf und male die Säule aus. Kreise den Monat mit dem kürzesten Tag ein (sind Monate gleich, kreise alle ein)."
+  },
+  "G1-868": {
+    "title": "Modelle vom Himmel",
+    "instruction": "Kreuze an, was jedes Himmelsmodell zeigen kann und was nicht."
+  },
+  "G1-772": {
+    "title": "Spuren im Schnee",
+    "instruction": "Wer ist hier gelaufen? Verbinde die Spur mit dem Tier."
+  },
+  "G1-835": {
+    "title": "Wut und Stress: Was mir hilft",
+    "instruction": "Hör zu, was im Kasten steht. Kreise bei jeder Karte „schöne Aufregung“ oder „schwerer Kummer“ ein."
+  },
+  "G1-836": {
+    "title": "Freunde finden und Streit lösen",
+    "instruction": "Hör zu, was im Kasten steht. Kreise ein, was der Freundschaft guttut oder schadet."
+  },
+  "G1-838": {
+    "title": "Spaß, Ärgern oder Mobbing?",
+    "instruction": "Hör zu, was im Kasten steht. Kreise bei jeder Karte „Spaß“, „Ärgern“ oder „Mobbing“ ein."
+  },
+  "G1-840": {
+    "title": "Sicher oder gefährlich?",
+    "instruction": "Hör zu, was im Kasten steht. Kreise bei jedem Ort „sicher“ oder „gefährlich“ ein."
+  },
+  "G1-841": {
+    "title": "Medikamente nur von Erwachsenen",
+    "instruction": "Hör zu, was im Kasten steht. Sortiere die Medikamente. Kreise dann „sicher“ oder „nicht sicher“ ein."
+  },
+  "G1-950": {
+    "title": "Meine Notfallkarte",
+    "instruction": "Hör zu, was im Kasten steht. Finde die Telefonnummer. Fülle deine Karte mit deinen Eltern aus."
+  },
+  "G1-652": {
+    "title": "Einem Freund helfen, gesund zu bleiben",
+    "instruction": "Kreise die Erinnerung ein, auf die ein Freund hört. Male dann, wie du einem Kind geholfen hast."
+  },
+  "G1-896": {
+    "title": "Wenn mir online etwas komisch vorkommt",
+    "instruction": "Nummeriere die Schritte. Kreuze dann die besten Antworten an."
+  },
+  "G1-852": {
+    "title": "Wo ist was in unserem Klassenzimmer?",
+    "instruction": "Schau dir den Plan an. Kreise den Platz links, rechts oder neben einem Ort ein."
+  },
+  "G1-778": {
+    "title": "Erkundung rund um die Schule",
+    "instruction": "Hake ab, was du siehst, und schreibe, wo du es gesehen hast. Male das Spannendste, was du gesehen hast."
+  },
+  "G1-660": {
+    "title": "Arbeit, die zur Landschaft passt",
+    "instruction": "Verbinde jede Person mit der Landschaft, in der sie arbeitet."
+  },
+  "G1-854": {
+    "title": "Berge, Flüsse, Felder: Landschaften und Wetter",
+    "instruction": "Hör zu, was im Kasten steht. Kreise „Landschaft“, „Gewässer“ oder „Wetter“ ein."
+  },
+  "G1-898": {
+    "title": "Sortieren nach Form, Farbe, Oberfläche, Größe und Gewicht",
+    "instruction": "Sortiere nach der Form. Sortiere dann nach der Farbe."
+  },
+  "G1-874": {
+    "title": "Boden-Detektive",
+    "instruction": "Lies über drei Bodenarten. Kreise zu jedem Hinweis die Bodenart ein."
+  },
+  "G1-875": {
+    "title": "Wozu wir Steine, Boden und Wasser brauchen",
+    "instruction": "Kreise ein, ob Steine, Boden oder Wasser genutzt werden."
+  },
+  "G1-899": {
+    "title": "Von der Pfütze bis zum Meer",
+    "instruction": "Ordne vom kleinsten zum größten. Beantworte dann die Fragen."
+  },
+  "G1-900": {
+    "title": "Vogel, Säugetier, Fisch: wie sie aufwachsen",
+    "instruction": "Nummeriere die Stufen beim Fisch und beim Huhn."
+  },
+  "G1-638": {
+    "title": "Tiereltern und ihre Jungen",
+    "instruction": "Kreise ein, was jedes Elterntier und jedes Junge tut. Kreise dann das Elterntier ein, das sich nie um seine Jungen kümmert."
+  },
+  "G1-640": {
+    "title": "Wie die Eltern, aber nicht ganz",
+    "instruction": "Schau dir jedes Elterntier und sein Junges an. Kreise ein, was bei beiden gleich ist. Streiche durch, was anders ist."
+  },
+  "G1-641": {
+    "title": "Keimlinge und ihre Elternpflanze",
+    "instruction": "Male jeden Keimling und zähle seine Blätter. Kreise bei jedem Teil „gleich“ oder „anders“ ein."
+  },
+  "G1-951": {
+    "title": "Nadelbäume: Fichte, Kiefer und Tanne",
+    "instruction": "Verbinde jeden Zweig und jeden Zapfen mit seinem Baum."
+  },
+  "G1-952": {
+    "title": "Zugvögel und Standvögel",
+    "instruction": "Fliegt der Vogel im Herbst fort oder bleibt er hier? Kreuze an."
+  },
+  "G1-953": {
+    "title": "Mein Körper gehört mir: Körperteile richtig benennen",
+    "instruction": "Schreibe die richtige Zahl zu jedem Wort. Kreuze bei jedem Satz an, ob er stimmt."
+  },
+  "G1-954": {
+    "title": "Mein gesundes Pausenbrot",
+    "instruction": "Kreuze an, in welches Feld vom Ernährungskreis es gehört."
+  },
+  "G1-955": {
+    "title": "Säen und pflanzen: Schritte und Gartengeräte",
+    "instruction": "Verbinde jedes Gartengerät mit seinem Namen. Nummeriere die Schritte beim Säen."
+  },
+  "G1-956": {
+    "title": "Advent, Nikolaus und Weihnachten",
+    "instruction": "Bringe die Tage in die richtige Reihenfolge. Verbinde jeden Brauch mit seinem Fest."
+  },
+  "G1-957": {
+    "title": "Vögel am Futterhaus",
+    "instruction": "Schau dir den Vogel-Schlüssel an. Kreuze an, welcher Vogel es ist. Zähle die Vögel am Futterhaus."
+  },
+  "G1-958": {
+    "title": "Buch, Hörspiel, Tablet: Medien in meinem Alltag",
+    "instruction": "Ist es zum Hören, zum Lesen auf Papier oder mit Bildschirm? Kreuze bei jedem Medium an."
+  },
+  "G1-959": {
+    "title": "Was es in unserem Ort gibt",
+    "instruction": "Verbinde jeden Ort mit dem, was man dort macht."
   }
 }

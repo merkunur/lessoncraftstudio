@@ -36,7 +36,7 @@ const taughtLines = new Set();
 const L = ['# Adapting the English ' + subject + ' year to ' + loc, '',
   'Every English unit and lesson below is LIVE. Each worksheet type is shown with its title in ' + loc + ' and whether it has published pages in ' + loc + '. "maps to" = the lines of the ' + loc + ' curriculum the lesson\'s teaching point is tied to (crosswalk).', ''];
 const enLive = en.units.filter((u) => u.status === 'live' && u.subject === subject);
-for (const g of ['K', '1', '2', '3']) {
+for (const g of ['P', 'K', '1', '2', '3']) {
   const plan = en.plans.find((p) => p.status === 'live' && String(p.grade) === g && p.subject === subject);
   const order = plan ? plan.units.map((r) => r.id) : [];
   const mine = enLive.filter((u) => String(u.grade) === g).sort((a, b) => (order.indexOf(a.id) < 0 ? 99 : order.indexOf(a.id)) - (order.indexOf(b.id) < 0 ? 99 : order.indexOf(b.id)));

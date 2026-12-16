@@ -145,3 +145,13 @@ They come in once a tool or a screen version exists for their point. The Klasse 
 Also not covered:
 - **Formen im Punktefeld zeichnen** (K:draw-shapes, K-372): the Bildungspläne ask for drawing shapes, and the page is published, but it is a single type with no tool, so it is left out for the same reason.
 - Zeitbegriffe beyond the Wochentage (Tagesablauf, vorher/nachher): no published German math sheet exists for them. Jahreszeiten are taught in German Sachunterricht (su1 units).
+
+## Changed at the notes review (2026-12-16)
+- **`dek-dazu-und-weg` taken out** until it has symbol-free pages: K-028, K-444 and K-451 print «+», «−» and «=» on every
+  level (K-451 hard: «Schreibe die Minusaufgabe»), and German Vorschule does not teach Rechenzeichen. NEEDS (G5 build
+  step, German Vorschule versions without symbols: picture stories «dazu» / «weg», the child writes or circles only the
+  final count): `de-math-k-1` Zusammen, wie viele? (K:combine-groups), `de-math-k-2` Weiterzählen ab der Kiste
+  (K:count-on), `de-math-k-3` Weg ist weg (K:take-away). Their German notes are kept in `notes/de-math-k.js`.
+- `K:one-more-one-less` (K-443) moved into `dek-mehr-weniger-gleich-viele`, replacing «Die größere Zahl» (K-606: levels 2
+  and 3 go to 20 and 99, which is Klasse 1).
+- Vorschule math now: 8 units, 44 lessons (bar 52: the missing lessons come from the Kita-plan triage and the NEEDS above).

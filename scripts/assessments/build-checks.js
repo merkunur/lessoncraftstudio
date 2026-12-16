@@ -717,7 +717,9 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
       // since then would add a part the paper form does not have
       if (SCREEN && !YEAR && PUB && Array.isArray(PUB.parts) && !PUB.parts.some((p) => p.lesson === l0.n)) continue;
       // (--screen, a check of the year) only the types the printed form has a part of (its blueprint may have grown since)
-      if (SCREEN && YEAR && PUB && Array.isArray(PUB.parts) && l0.onlyType && !PUB.parts.some((p) => p.type === l0.onlyType)) continue;
+      // (2026-12-16) the printed part may be an ALTERNATE of this place (the print build took it when the first choice gave
+      // no part): keep the place when the printed form has a part of its own type or of one of its alternates' types
+      if (SCREEN && YEAR && PUB && Array.isArray(PUB.parts) && l0.onlyType && ![l0].concat(l0.alts || []).some((x) => x.onlyType && PUB.parts.some((p) => p.type === x.onlyType))) continue;
       let found = null, dropped = false;
       const why = [];
       // (Stage C-2) a part of a check of the year may name ALTERNATES: the other parts of its unit's check, best first. When
@@ -726,6 +728,8 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
       for (const l of [l0].concat(l0.alts || [])) {
       if (found) break;
       if (l !== l0 && took.has(l.unitId + '|' + (l.id || l.point))) continue;
+      // (2026-12-16, --screen, a check of the year) only the lesson whose type the printed form has a part of
+      if (SCREEN && YEAR && PUB && Array.isArray(PUB.parts) && l.onlyType && !PUB.parts.some((p) => p.type === l.onlyType)) continue;
       if (YEAR && skip.has(l.unitId + '|' + (l.id || l.point))) continue;
       // (Stage C-2) every ruling of a lesson is its SOURCE unit's (a lesson of a check of the year carries unitId; a lesson
       // of a unit check is its unit's own: the same rules as before)

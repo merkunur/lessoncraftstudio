@@ -217,3 +217,5 @@
   "Deployment complete!": a deploy that stops at a gate leaves the OLD release live, and the prune had removed 4 pictures
   it still showed (fixed by the redeploy). (2) A new or changed lesson also needs `node scripts/curriculum-pages/assemble.js
   --loc=<l>` (the checklist pages count lessons; deploy gate Q1 "pages.<l>.json is not what assemble.js writes").
+
+- (2026-12-16) **A year check's screen form follows its PRINTED parts, alternates included.** When the print build gives a place's part to an alternate (its first choice had no box left), `build-checks --screen --year` used to drop that place (it kept only places whose FIRST type was printed): two English year checks lost their screen form ("2 lesson(s) with cards; no check") and three de/sv forms lacked a part, silently. Fixed in build-checks.js (the place is kept when any of its alternates' types is printed; the alternate loop takes only a printed type). Check after any year rebuild: every printed part type stands in `out/check-screens/<l>/<id>/a.json`.

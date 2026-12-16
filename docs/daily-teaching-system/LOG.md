@@ -2878,3 +2878,10 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Literacy paced 7/8/7/7.75 sessions a week (Texas ELAR block, two lessons most days): 30/30/29/29 weeks; 14 sub-day swaps (an orphaned guest script removed: TRAPS); a split half with < 3 card lessons got a fitting lesson moved in (TRAPS).
 - 40 unit, 12 year, 5 placement checks rebuilt (one placement blueprint lesson number corrected). Texas ELAR 339/345 (0 open); curriculum lines 1696/1700.
 - Still open for English: 2 G3 health units without a check (since TX1), checklist pages owed for TEKS science/social/health, 4 Texas lines (math 2, ELAR 1 near, health 1), the 44 teach rows, TX-C1 PreK Guidelines.
+
+**2026-12-16 — English Texas TX5-TX7: English COMPLETE against the whole bar (`ee935be81`).** 222.4 units since 12-15 22:20 (main 33.6, 23 agents 188.8).
+- Every Texas line taught or ruled out: curriculum lines 1867/1867 in 12 frameworks (TX-C1 PreK Guidelines included), 44 teach rows done, coverage 0 gaps; English 203 units / 1327 lessons, readers 303.
+- 35 unit checks rebuilt or new (6 new, incl. the 2 G3/K health units owed since TX1), all read and live: 173/173; 48 year and 9 placement checks rebuilt (gates: 315 unit, 99 year, 27 placement, all pass).
+- Placement ladders now name lessons by KEY (draft.js resolver; old lesson numbers had drifted since TX4); two ladders got looseOfYear rulings; year rulings repointed after the K sounds split (TRAPS).
+- Year plans refit to ≤ 3 pages (denser rows) and the big theme guides split their week grid over sheets (7 blocks a sheet); checklist columns fit for units > 7 lessons.
+- sequence.json: "matching" under Logical Reasoning (K-871). Screen forms rebuilt and uploaded (en 460, de 226, sv 194 files = server); a screen-build bug fixed: a year-check place whose printed part is an ALTERNATE was dropped from the screen form (en 2 checks had no screen form, de 1 and sv 2 lacked a part; TRAPS). Next: GERMAN (HANDOFF START HERE).

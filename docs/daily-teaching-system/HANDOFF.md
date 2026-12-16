@@ -1,6 +1,6 @@
 # Daily Teaching System: handoff (rewritten 2026-12-13 for cost; history in LOG.md, traps in TRAPS.md)
 
-## START HERE (2026-12-15) — replace this section at the end of every step; never stack notes
+## START HERE (2026-12-16) — replace this section at the end of every step; never stack notes
 
 1. **Measure:** `node scripts/daily/status.js` → `STATUS.md` (measured rows per language + the document index). The
    measurement wins over any prose.
@@ -11,54 +11,22 @@
    `build-bundles.js` ~2 h) runs once, after nl is complete — never per language.
 4. **Reuse prepared work:** `C:\Users\rkgen\lcs-stage-d\stage-f\` (briefs, designs, dumps per language),
    `scripts/readers/scope.<loc>.js`, `frontend/content/curricula/<loc>*`, `docs/daily-teaching-system/year/`.
-5. **State (2026-12-14).** The bar is PLAN §0 rule 9b: zero coverage gaps (frozen `coverage-known.<l>.json` = open
-   work) + readers 300 + every STATUS row + visible (`gate-visible.js`). **ENGLISH IS COMPLETE** (2026-12-14: every
-   STATUS row ✅, coverage 0 gaps, readers 303, class results ON; LOG.md). **Order (PLAN §0.4): GERMAN NOW** → Swedish
-   → French → Norwegian → Dutch → the long build (DEFECT-QUEUE batch + ONE maker release) → fi, da, it, es-MX, pt-BR.
-   **THE BAR CHANGED 2026-12-14 (PLAN §0 rule 9c, `CURRICULUM-PLAN.md`): each language = its own curriculum,
-   exhaustively.** `node scripts/daily/curriculum-breadth.js` + STATUS rows "Breadth like English" / "Curriculum lines".
-   **ENGLISH REOPENED FIRST (E5):** (C1) register the P framework (Head Start ELOF; Texas Prekindergarten Guidelines for
-   en-tx); (C2) triage every open national objective (CCSS ELA 102, NGSS, C3, NHES, CCSS math 9 — many 3-5 band lines
-   are rulings; the rest lessons added to existing units); TEKS layer: map or rule; (C3) units for what C2 adds; (C4)
-   re-measure. Then German (below) continues.
-   **E5 state 2026-12-14:** C2 DONE (`stage-f\curr-en\TRIAGE-en.{json,md}`; 181 open → 30 teach (29 crosswalk rows
-   written into `crosswalk-overrides.json`, uncommitted until the registry rebuild; K:draw-shapes → new lesson in
-   k-shapes), 36 ruled (`curriculum-rulings/en.json`), 115 NEEDS types). C1 ELOF: agent running (`curr-en\BRIEF-C1-EN.md`).
-   C3 types: T1 math/science/social/health (45 lines, `curr-en\t1\BUILD-BRIEF-T1.md`) RUNNING; T2 literacy K-1
-   (`t2\LINES-T2.md`, 38) and T3 literacy 2-3 (`t3\LINES-T3.md`, 32) next — same brief pattern; each batch: one US
-   reviewer → fix → publish (Level Set) → lesson adds + 3 new grade-3 units (community economy; health decisions,
-   goals, speaking up; historical sources) → notes → assemble → gates → deploy. TEKS layer (657 open, mostly unmapped):
-   map or rule after the national lines.
-   **E5 update 2026-12-14 (later):** C1 ELOF + C2b DONE (854/1700; commits 86a5acf07, 368de44e1). Batches: T1 (45)
-   running, T2 literacy K-1 (39, `t2\BUILD-BRIEF-T2.md`) running, T3 literacy 2-3 (37, lines ready), T4 preschool +
-   leftovers (15, `t4\LINES-T4.md`). 14 lesson adds already decided (13 preschool themes in TRIAGE-en-c2b.json teach
-   with inUnitAlready=false + K:draw-shapes → k-shapes): place them TOGETHER with the new types in ONE place-ready
-   script (pattern `scripts/units/year/place-ready-e5.en.science.js`: notes file, descriptions, chain), preschool pages
-   chosen in the unit's theme. TEKS: 401 points never read → `curr-en\BRIEF-TX.md` (dumps out/curricula/en-tx/
-   author-tx-{sss,lit}.md) — launch when an agent slot frees; merge TX-AUTHORED.json over the "not yet read" entries
-   of en-tx/crosswalk-authored.json, `build-en-tx.js`. Then C1: register the Texas Prekindergarten Guidelines (TEA).
-   **E5 state 2026-12-15 (evening):** T1-T4 + Texas TX1 DONE and live (`14f46a876`; Level Sets yca/ycb/ycc/ycd/yce,
-   noindex, PDF only). English = 175 units / 1002 lessons; coverage en 0 gaps; every check/unit/graph/curricula gate
-   passes; 285 unit checks live; teacher files (1976) + looks uploaded. National lines: CCSS, NGSS, C3, NHES 0 open;
-   ELOF 55/59 taught + 4 ruled, 0 open; Texas health 151/152. STATUS "Curriculum lines" 1436/1700 ❌ — the rest is
-   Texas. English health pacing: a lesson = one period, two a week (pacing.js ONE_SESSION_LESSON; K-3 16/19/24/33
-   weeks). New gate T20 (a card type needs its check part line in scripts/assessments/lists/en.json: TRAPS).
-   TX2 DONE 2026-12-15 (`39bf34630`, live): 45 social types (ycf, 546 pages), Texas social studies 177/177, new unit
-   g2-celebrations-landmarks-symbols; English social paced 2.25/2.75/3.25/3.75 sessions a week (K-3: 29/30/32/30 weeks).
-   TX3 DONE 2026-12-15 (`785765027`, live): 71 math/science types (ycg), 6 new/split units (English 182 units / 1119
-   lessons), Texas math 185/187, science 169/169; curriculum lines 1593/1700. The placement recipe of TX2/TX3 is in
-   `tx-c2\tx3\place\` (helpers: apply-notes-review.js for backtick notes, swap-loop.sh, fetch-p4.sh, try-pace.py,
-   no-tx4.js preload while a builder writes check items).
-   TX4 DONE 2026-12-15 (`b0abdbe17`, live): 69 ELAR types (ych, 867 pages), 9 literacy splits (English 191 units /
-   1188 lessons), literacy paced 7/8/7/7.75 a week (30/30/29/29 weeks); Texas ELAR 339/345, 0 open; curriculum lines
-   1696/1700. Recipe + helpers in `tx-c2\tx4\` and `tx3\place\` (swap-loop.sh, fetch-p4.sh, try-pace.py).
-   NEXT, in order (all English, then the STATUS rows must be ✅): (1) the 2 G3 health units without a check
-   (g3-wellness-and-health-care, g3-decisions-goals-speaking-up: find why build-checks makes none, then fix); (2) the
-   checklist pages STATUS says are owed: en-tx teks-science, teks-social-studies, teks-health
-   (`scripts/curriculum-pages/lists/build-en-defs.js`, pattern teks-math/teks-elar; then assemble, gates, review);
-   (3) the 4 Texas lines left (CURRICULUM-BREADTH.md: teks-math 1 near + 1 open, ELAR.3.2.D cursive near, health
-   1 open); (4) the 44 teach rows (TRIAGE-en-tx.json inUnitAlready=false); (5) (TX-C1) the Texas Prekindergarten
-   Guidelines; re-measure until every English STATUS row is ✅. Decided: G3-878 keeps its "two moms" card (families of more than one shape).
+5. **State (2026-12-16).** The bar is PLAN §0 rule 9b + 9c: zero coverage gaps + readers 300 + every STATUS row +
+   visible (`gate-visible.js`) + each language its own curriculum exhaustively (`curriculum-breadth.js`, STATUS rows
+   "Breadth like English" / "Curriculum lines"). **ENGLISH IS COMPLETE AGAINST THE WHOLE BAR (2026-12-16, `ee935be81`,
+   live):** every STATUS row ✅ — 203 units / 1327 lessons, curriculum lines 1867/1867 in 12 frameworks (CCSS, NGSS,
+   C3, NHES, ELOF, Texas TEKS math/ELAR/science/social/health, Texas PreK Guidelines 116 taught + 12 ruled), 173 unit
+   checks, 48 checks of the year, 9 placement checks, sub days every week, 34 checklist pages, readers 303, coverage 0
+   gaps. English is the reference: German must reach ≥ 80 % of it per band and subject group.
+   **Order (PLAN §0.4): GERMAN NOW** → Swedish → French → Norwegian → Dutch → the long build (DEFECT-QUEUE batch + ONE
+   maker release) → fi, da, it, es-MX, pt-BR.
+   Recipes of the English batches (reuse for every language): Level Set publish `tx-c2\tx3\place\` + `tx7\`
+   (checks.sh, year-place.sh, screens.sh, remap-placement2.js); TRAPS "Adding a lesson to a live unit" (placement
+   ladders by KEY, year rulings after splits, split units' checks before `--unit-tasks`, `assemble --year/--placement`
+   separately, looseOfYear when a ladder skips a step, screen forms rebuilt after any check change).
+   German breadth today (status.js): 77 of 203 units, 443 of 1327 lessons; short K literacy 0/96, K math 0/64, 1-3
+   literacy 181/282, K world 0/100, 1-3 world 103/375, P theme 0/204, K thinking 0/6, 1-3 thinking 0/14; curriculum
+   lines 870 of 1494 in 11 frameworks; readers 120 of 300.
    **GERMAN — after E5, in this order:**
    - (G1) DONE 2026-12-14 (`8304c629a`, live): Einstufungstest Einmaleins (6 steps, the harder row of each lesson) and
      Buchstaben und Laute (14 steps, every Fibel block); rulings looseOfYear/looseOfUnits (placement/de.json, gates

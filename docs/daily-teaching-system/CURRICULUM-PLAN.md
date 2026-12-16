@@ -28,7 +28,7 @@ against the English breadth.
 | lang | P (3-5) | K (year before school) | grades 1-3 (site) | world subjects 1-3 |
 |---|---|---|---|---|
 | en (US) | ✘ Head Start ELOF (+ ✘ Texas Prekindergarten Guidelines for en-tx) | ✔ CCSS/NGSS/C3/NHES K | ✔ CCSS math + ELA | ✔ NGSS, C3, NHES; ✔ TEKS layer |
-| de | ✘ Kita-Bildungspläne der Länder (BayBEP, Bildungsgrundsätze NRW, Sächsischer Bildungsplan) | ✘ same plans (Vorschuljahr) | ✔ KMK Deutsch/Mathematik; ✔ LehrplanPLUS, NRW, Sachsen | ✔ HSU / Sachunterricht (by, nw, sn); ✘ GDSU Perspektivrahmen (national reference) |
+| de | ✔ (2026-12-16) Gemeinsamer Rahmen der Länder (de), Bildungsgrundsätze NRW (de-nw), Sächsischer Bildungsplan (de-sn); Bayern not registered: BayBEP (11. Aufl. 2024) is published only as a FlippingBook whose imprint forbids digital copies, and the BayBL (LehrplanPLUS «Leitlinien») state no objectives for the child per area — Bavarian Kitas are measured by the national Gemeinsamer Rahmen | ✔ same plans (Vorschuljahr) | ✔ KMK Deutsch/Mathematik; ✔ LehrplanPLUS, NRW, Sachsen | ✔ HSU / Sachunterricht (by, nw, sn); ✘ GDSU Perspektivrahmen (national reference) |
 | sv | ✘ Lpfö 18 (förskola) | ✔ Lgr22 förskoleklass | ✔ Lgr22 svenska, matematik | ✔ Lgr22 NO, SO, teknik, idrott (hälsa) |
 | fr | ✔ maternelle (PS, MS: langage, mathématiques); ✘ explorer le monde | ✔ GS (same programme) | ✔ cycle 2 français, mathématiques | ✔ questionner le monde, histoire-géographie; ✘ EMC |
 | no | ✘ Rammeplan for barnehagen | ✘ same (school starts at 6) | ✔ LK20 norsk, matematikk | ✔ naturfag, samfunnsfag, mat og helse; ✘ KRLE |

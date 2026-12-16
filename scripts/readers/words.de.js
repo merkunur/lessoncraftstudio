@@ -113,6 +113,21 @@ const LATER = [
   'lassen', 'weiches', 'zuerst',
   // the review of G2a (2026-12-14)
   'turnen', 'Runde', 'keine',
+  // G2b (2026-12-16): the decodable books of stages 4 to 14 and the picture readers of Lesestufe A, B, C and F
+  'als', 'alt', 'aufgeregt', 'bei', 'Brei', 'Bretter', 'Brezel', 'Brezeln', 'buddelt', 'Damm', 'Durcheinander', 'erste',
+  'Euro', 'fallen', 'fest', 'Fluss', 'frei', 'halt', 'hält', 'Henne', 'Heu', 'hol', 'jede', 'Kätzchen', 'kein', 'kennt',
+  'kostet', 'lässt', 'lerne', 'mach', 'Namen', 'nass', 'Ostereier', 'paddeln', 'Pedale', 'radelt', 'rechnet',
+  'Schatzkarte', 'Scheune', 'Schlüssel', 'Schultag', 'tritt', 'überall', 'wem', 'Westen',
+  'Augen', 'basteln', 'besuchen', 'Beton', 'bläst', 'Blatt', 'blaue', 'brauchen', 'braucht', 'braun', 'brennt', 'daraus',
+  'dick', 'Fieber', 'Freunde', 'friert', 'funkelt', 'gelbe', 'gemacht', 'geschneit', 'gewinnt', 'graben',
+  'großes', 'Hälfte', 'hart', 'Haustiere', 'Herbstschätze', 'Holz', 'hoppeln', 'jedes', 'Käfer', 'Kinderarzt',
+  'kleines', 'klingelt', 'klopft', 'Laternen', 'laufe', 'laufen', 'läuft', 'Markt', 'Martin', 'Martinstag', 'Metall',
+  'misst', 'mitgebracht', 'mitten', 'Muffins', 'Müll', 'Nägel', 'neben', 'neues', 'Nikolaus', 'Nordpol', 'Obstsalat',
+  'öffne', 'packe', 'Pilze', 'platsch', 'Platz', 'sammeln', 'Sankt', 'Schätze', 'schaue', 'Scheren', 'schmeckt',
+  'schneide', 'schützt', 'Segel', 'seinen', 'singen', 'sonst', 'steigen', 'stelle', 'Stiefel', 'Stücke',
+  'Südpol', 'Tagen', 'teile', 'tock', 'Tonne', 'trägt', 'trocken', 'Waldrand', 'Watt', 'Würmer', 'zuletzt',
+  // the G2b review (2026-12-16)
+  'dein', 'leben', 'oft', 'langsam', 'Eulen',
 ];
 const NAMES = ['Mila', 'Lilli', 'Lea', 'Leo', 'Emil', 'Lena', 'Nina', 'Nils', 'Anna', 'Ole', 'Tim', 'Tom', 'Tina', 'Mio', 'Lotte', 'Max'];
 /** a parse the rule cannot give: y says i in Pony (the rule reads y as ü, as in Typ) */

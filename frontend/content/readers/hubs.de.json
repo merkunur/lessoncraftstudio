@@ -3,7 +3,7 @@
  "minBooks": 3,
  "index": {
   "metaTitle": "Lesehefte Klasse 1 zum Ausdrucken: Erstlesehefte kostenlos",
-  "metaDescription": "Erstlesehefte für Klasse 1 zum Ausdrucken: Lesehefte nach der Silbenmethode, Stufe für Stufe, und Bilderlesehefte (Lesestufe A–E), aus einem Blatt gefaltet."
+  "metaDescription": "Erstlesehefte für Klasse 1 zum Ausdrucken: Lesehefte nach der Silbenmethode, Stufe für Stufe, und Bilderlesehefte (Lesestufe A–F), aus einem Blatt gefaltet."
  },
  "sets": [
   {
@@ -101,6 +101,36 @@
       "book": "lesehefte-k628-losolelos",
       "color": null,
       "talk": "lesehefte-k631-losolelos"
+     }
+    },
+    {
+     "id": "mila-als-lama",
+     "title": "Mila als Lama",
+     "line": "Neu in diesem Heft: e und die Merkwörter das und die (das r üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-milaalslama",
+      "color": null,
+      "talk": "lesehefte-k631-milaalslama"
+     }
+    },
+    {
+     "id": "ole-ist-mama",
+     "title": "Ole ist Mama",
+     "line": "Neu in diesem Heft: e und das Merkwort der (das r üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-oleistmama",
+      "color": null,
+      "talk": "lesehefte-k631-oleistmama"
+     }
+    },
+    {
+     "id": "male-mal",
+     "title": "Male mal!",
+     "line": "Neu in diesem Heft: e und r (die Merkwörter der, die, das üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-malemal",
+      "color": null,
+      "talk": "lesehefte-k631-malemal"
      }
     }
    ]
@@ -219,6 +249,26 @@
       "book": "lesehefte-k628-nasen",
       "color": null,
       "talk": "lesehefte-k631-nasen"
+     }
+    },
+    {
+     "id": "ich-lerne-lesen",
+     "title": "Ich lerne lesen",
+     "line": "Neu in diesem Heft: u, n und das Merkwort ich.",
+     "pages": {
+      "book": "lesehefte-k628-ichlernelesen",
+      "color": null,
+      "talk": "lesehefte-k631-ichlernelesen"
+     }
+    },
+    {
+     "id": "nass",
+     "title": "Nass!",
+     "line": "Neu in diesem Heft: u und n (das Merkwort ich üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-nass",
+      "color": null,
+      "talk": "lesehefte-k631-nass"
      }
     }
    ]
@@ -348,6 +398,26 @@
       "book": "lesehefte-k628-mutterente",
       "color": null,
       "talk": "lesehefte-k631-mutterente"
+     }
+    },
+    {
+     "id": "ostereier",
+     "title": "Ostereier",
+     "line": "Neu in diesem Heft: t und ei (das Merkwort nicht üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-ostereier",
+      "color": null,
+      "talk": "lesehefte-k631-ostereier"
+     }
+    },
+    {
+     "id": "mio-in-der-tanne",
+     "title": "Mio in der Tanne",
+     "line": "Neu in diesem Heft: t und ei (das Merkwort nicht üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-mioindertanne",
+      "color": null,
+      "talk": "lesehefte-k631-mioindertanne"
      }
     }
    ]
@@ -488,6 +558,26 @@
       "book": "lesehefte-k628-andertafel",
       "color": null,
       "talk": "lesehefte-k631-andertafel"
+     }
+    },
+    {
+     "id": "die-hummel",
+     "title": "Die Hummel",
+     "line": "Neu in diesem Heft: f und h (das Merkwort sie üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-diehummel",
+      "color": null,
+      "talk": "lesehefte-k631-diehummel"
+     }
+    },
+    {
+     "id": "alle-helfen",
+     "title": "Alle helfen",
+     "line": "Neu in diesem Heft: f, h und das Merkwort sie.",
+     "pages": {
+      "book": "lesehefte-k628-allehelfen",
+      "color": null,
+      "talk": "lesehefte-k631-allehelfen"
      }
     }
    ]
@@ -646,6 +736,26 @@
       "color": null,
       "talk": "lesehefte-k631-derwurm"
      }
+    },
+    {
+     "id": "hol-den-ast",
+     "title": "Hol den Ast!",
+     "line": "Neu in diesem Heft: w und d (die Merkwörter wie und von üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-holdenast",
+      "color": null,
+      "talk": "lesehefte-k631-holdenast"
+     }
+    },
+    {
+     "id": "der-mond-im-eimer",
+     "title": "Der Mond im Eimer",
+     "line": "Neu in diesem Heft: w und d (die Merkwörter wie und von üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-dermondimeimer",
+      "color": null,
+      "talk": "lesehefte-k631-dermondimeimer"
+     }
     }
    ]
   },
@@ -802,6 +912,36 @@
       "book": "lesehefte-k628-postvonopa",
       "color": null,
       "talk": "lesehefte-k631-postvonopa"
+     }
+    },
+    {
+     "id": "mio-und-die-maus",
+     "title": "Mio und die Maus",
+     "line": "Neu in diesem Heft: au und p (das Merkwort auch üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-miounddiemaus",
+      "color": null,
+      "talk": "lesehefte-k631-miounddiemaus"
+     }
+    },
+    {
+     "id": "der-traum",
+     "title": "Der Traum",
+     "line": "Neu in diesem Heft: au und p (das Merkwort auch üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-dertraum",
+      "color": null,
+      "talk": "lesehefte-k631-dertraum"
+     }
+    },
+    {
+     "id": "opas-auto",
+     "title": "Opas Auto",
+     "line": "Neu in diesem Heft: au und p (das Merkwort auch üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-opasauto",
+      "color": null,
+      "talk": "lesehefte-k631-opasauto"
      }
     }
    ]
@@ -985,6 +1125,26 @@
       "book": "lesehefte-k628-aufdembaum",
       "color": null,
       "talk": "lesehefte-k631-aufdembaum"
+     }
+    },
+    {
+     "id": "im-kanu",
+     "title": "Im Kanu",
+     "line": "Neu in diesem Heft: k und b (das Merkwort zu üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-imkanu",
+      "color": null,
+      "talk": "lesehefte-k631-imkanu"
+     }
+    },
+    {
+     "id": "der-kran",
+     "title": "Der Kran",
+     "line": "Neu in diesem Heft: k und b (das Merkwort zu üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-derkran",
+      "color": null,
+      "talk": "lesehefte-k631-derkran"
      }
     }
    ]
@@ -1184,6 +1344,26 @@
       "book": "lesehefte-k628-wasgibtes",
       "color": null,
       "talk": "lesehefte-k631-wasgibtes"
+     }
+    },
+    {
+     "id": "der-erste-schultag",
+     "title": "Der erste Schultag",
+     "line": "Neu in diesem Heft: sch und g (das Merkwort ja üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-derersteschultag",
+      "color": null,
+      "talk": "lesehefte-k631-derersteschultag"
+     }
+    },
+    {
+     "id": "schnell-leo",
+     "title": "Schnell, Leo!",
+     "line": "Neu in diesem Heft: sch, g und das Merkwort ja.",
+     "pages": {
+      "book": "lesehefte-k628-schnellleo",
+      "color": null,
+      "talk": "lesehefte-k631-schnellleo"
      }
     }
    ]
@@ -1397,6 +1577,26 @@
       "book": "lesehefte-k628-daszelt",
       "color": null,
       "talk": "lesehefte-k631-daszelt"
+     }
+    },
+    {
+     "id": "leos-zimmer",
+     "title": "Leos Zimmer",
+     "line": "Neu in diesem Heft: ch und z.",
+     "pages": {
+      "book": "lesehefte-k628-leoszimmer",
+      "color": null,
+      "talk": "lesehefte-k631-leoszimmer"
+     }
+    },
+    {
+     "id": "die-schatzkarte",
+     "title": "Die Schatzkarte",
+     "line": "Neu in diesem Heft: ch und z.",
+     "pages": {
+      "book": "lesehefte-k628-dieschatzkarte",
+      "color": null,
+      "talk": "lesehefte-k631-dieschatzkarte"
      }
     }
    ]
@@ -1615,13 +1815,43 @@
       "color": null,
       "talk": "lesehefte-k631-broetchen"
      }
+    },
+    {
+     "id": "das-kueken",
+     "title": "Das Küken",
+     "line": "Neu in diesem Heft: ü (ä und ö üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-daskueken",
+      "color": null,
+      "talk": "lesehefte-k631-daskueken"
+     }
+    },
+    {
+     "id": "nina-isst-allein",
+     "title": "Nina isst allein",
+     "line": "Neu in diesem Heft: ö und ü (ä üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-ninaisstallein",
+      "color": null,
+      "talk": "lesehefte-k631-ninaisstallein"
+     }
+    },
+    {
+     "id": "der-schluessel",
+     "title": "Der Schlüssel",
+     "line": "Neu in diesem Heft: ü (ä und ö üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-derschluessel",
+      "color": null,
+      "talk": "lesehefte-k631-derschluessel"
+     }
     }
    ]
   },
   {
    "n": 14,
    "slug": "stufe-14",
-   "hasPage": false,
+   "hasPage": true,
    "skill": "Eu, äu und J",
    "sounds": [
     {
@@ -1825,6 +2055,56 @@
       "book": "lesehefte-k628-lenasgeburtstag",
       "color": null,
       "talk": "lesehefte-k631-lenasgeburtstag"
+     }
+    },
+    {
+     "id": "das-neue-rad",
+     "title": "Das neue Rad",
+     "line": "Neu in diesem Heft: eu (äu und j üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-dasneuerad",
+      "color": null,
+      "talk": "lesehefte-k631-dasneuerad"
+     }
+    },
+    {
+     "id": "im-heu",
+     "title": "Im Heu",
+     "line": "Neu in diesem Heft: eu (äu und j üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-imheu",
+      "color": null,
+      "talk": "lesehefte-k631-imheu"
+     }
+    },
+    {
+     "id": "zwei-euro",
+     "title": "Zwei Euro",
+     "line": "Neu in diesem Heft: eu (äu und j üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-zweieuro",
+      "color": null,
+      "talk": "lesehefte-k631-zweieuro"
+     }
+    },
+    {
+     "id": "ein-berg-laub",
+     "title": "Ein Berg Laub",
+     "line": "Neu in diesem Heft: äu (eu und j üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-einberglaub",
+      "color": null,
+      "talk": "lesehefte-k631-einberglaub"
+     }
+    },
+    {
+     "id": "ganz-leise",
+     "title": "Ganz leise",
+     "line": "Neu in diesem Heft: eu und j (das äu üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-ganzleise",
+      "color": null,
+      "talk": "lesehefte-k631-ganzleise"
      }
     }
    ]
@@ -3501,6 +3781,109 @@
       "theme": "vehicles",
       "noun": "bus"
      }
+    },
+    {
+     "id": "es-ist-ostern",
+     "title": "Es ist Ostern",
+     "pictureWords": [
+      "Hase",
+      "Osterei",
+      "Küken"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-esistostern",
+      "color": null,
+      "talk": "lesehefte-k631-esistostern"
+     },
+     "cover": {
+      "theme": "easter",
+      "noun": "egg"
+     }
+    },
+    {
+     "id": "am-himmel",
+     "title": "Am Himmel",
+     "pictureWords": [
+      "Sonne",
+      "Wolke",
+      "Regenbogen"
+     ],
+     "newWords": [
+      "Himmel"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-amhimmel",
+      "color": null,
+      "talk": "lesehefte-k631-amhimmel"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "rainbow"
+     }
+    },
+    {
+     "id": "tierkinder",
+     "title": "Tierkinder",
+     "pictureWords": [
+      "Lamm",
+      "Fohlen",
+      "Entlein"
+     ],
+     "newWords": [
+      "Tierkinder"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-tierkinder",
+      "color": null,
+      "talk": "lesehefte-k631-tierkinder"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "lamb"
+     }
+    },
+    {
+     "id": "meine-tiere",
+     "title": "Meine Tiere",
+     "pictureWords": [
+      "Hund",
+      "Katze",
+      "Schildkröte"
+     ],
+     "newWords": [
+      "Tiere"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-meinetiere",
+      "color": null,
+      "talk": "lesehefte-k631-meinetiere"
+     },
+     "cover": {
+      "theme": "pets",
+      "noun": "dog"
+     }
+    },
+    {
+     "id": "tatuetata",
+     "title": "Tatütata!",
+     "pictureWords": [
+      "Feuerwehrmann",
+      "Leiter",
+      "Krankenwagen"
+     ],
+     "newWords": [
+      "Tatütata"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-tatuetata",
+      "color": null,
+      "talk": "lesehefte-k631-tatuetata"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "ambulance"
+     }
     }
    ]
   },
@@ -3648,6 +4031,107 @@
      "cover": {
       "theme": "miscellaneous",
       "noun": "leaf"
+     }
+    },
+    {
+     "id": "im-fruehling",
+     "title": "Im Frühling",
+     "pictureWords": [
+      "Tulpe",
+      "Rotkehlchen",
+      "Schmetterling"
+     ],
+     "newWords": [
+      "Frühling",
+      "blüht"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-imfruehling",
+      "color": null,
+      "talk": "lesehefte-k631-imfruehling"
+     },
+     "cover": {
+      "theme": "flowers",
+      "noun": "tulip"
+     }
+    },
+    {
+     "id": "im-sand",
+     "title": "Im Sand",
+     "pictureWords": [
+      "Eimer",
+      "Schaufel",
+      "Muschel"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-imsand",
+      "color": null,
+      "talk": "lesehefte-k631-imsand"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "bucket"
+     }
+    },
+    {
+     "id": "am-wasser",
+     "title": "Am Wasser",
+     "pictureWords": [
+      "Frosch",
+      "Ente",
+      "Fisch"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-amwasser",
+      "color": null,
+      "talk": "lesehefte-k631-amwasser"
+     },
+     "cover": {
+      "theme": "reptiles and Amphibians",
+      "noun": "frog"
+     }
+    },
+    {
+     "id": "wer-ist-im-garten",
+     "title": "Wer ist im Garten?",
+     "pictureWords": [
+      "Marienkäfer",
+      "Raupe",
+      "Schnecke"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-weristimgarten",
+      "color": null,
+      "talk": "lesehefte-k631-weristimgarten"
+     },
+     "cover": {
+      "theme": "insects and bugs",
+      "noun": "ladybug"
+     }
+    },
+    {
+     "id": "mein-fruehstueck",
+     "title": "Mein Frühstück",
+     "pictureWords": [
+      "Ei",
+      "Marmelade",
+      "Milch"
+     ],
+     "newWords": [
+      "Frühstück",
+      "trinke"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-meinfruehstueck",
+      "color": null,
+      "talk": "lesehefte-k631-meinfruehstueck"
+     },
+     "cover": {
+      "theme": "breakfast",
+      "noun": "boiled_egg"
      }
     }
    ]
@@ -3812,6 +4296,88 @@
      "cover": {
       "theme": "space",
       "noun": "rocket"
+     }
+    },
+    {
+     "id": "wo-ist-es-kalt",
+     "title": "Wo ist es kalt?",
+     "pictureWords": [
+      "Eisbär",
+      "Pinguin",
+      "Pinguine",
+      "Robbe",
+      "Robben"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-woisteskalt",
+      "color": null,
+      "talk": "lesehefte-k631-woisteskalt"
+     },
+     "cover": {
+      "theme": "winter",
+      "noun": "polar_bear"
+     }
+    },
+    {
+     "id": "im-watt",
+     "title": "Im Watt",
+     "pictureWords": [
+      "Seehund",
+      "Krabbe",
+      "Leuchtturm"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-imwatt",
+      "color": null,
+      "talk": "lesehefte-k631-imwatt"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "lighthouse"
+     }
+    },
+    {
+     "id": "bei-oma-und-opa",
+     "title": "Bei Oma und Opa",
+     "pictureWords": [
+      "Angel",
+      "Apfelkuchen",
+      "Karten"
+     ],
+     "newWords": [
+      "angelt",
+      "spielen",
+      "gebacken"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-beiomaundopa",
+      "color": null,
+      "talk": "lesehefte-k631-beiomaundopa"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "cards"
+     }
+    },
+    {
+     "id": "auf-dem-markt",
+     "title": "Auf dem Markt",
+     "pictureWords": [
+      "Käse",
+      "Erdbeere",
+      "Blume"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-aufdemmarkt",
+      "color": null,
+      "talk": "lesehefte-k631-aufdemmarkt"
+     },
+     "cover": {
+      "theme": "breakfast",
+      "noun": "cheese"
      }
     }
    ]
@@ -4432,6 +4998,368 @@
      "cover": {
       "theme": "activities",
       "noun": "jumping"
+     }
+    }
+   ]
+  },
+  {
+   "level": "F",
+   "slug": "lesestufe-f",
+   "hasPage": true,
+   "grades": [
+    1,
+    2
+   ],
+   "metaTitle": "Bilderlesehefte Lesestufe F | Lesetexte Klasse 1 und 2",
+   "metaDescription": "Bilderlesehefte der Lesestufe F zum Ausdrucken: Geschichten und Sachhefte, bis zu drei Sätze und fünf Zeilen je Seite. Hefte für Klasse 1 und 2.",
+   "books": [
+    {
+     "id": "sankt-martin",
+     "title": "Sankt Martin",
+     "pictureWords": [
+      "Pferd",
+      "Mantel",
+      "Feuer"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-sanktmartin",
+      "color": null,
+      "talk": "lesehefte-k631-sanktmartin"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "horse"
+     }
+    },
+    {
+     "id": "der-nikolaus",
+     "title": "Der Nikolaus",
+     "pictureWords": [
+      "Stiefel",
+      "Apfel",
+      "Schokolade"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-dernikolaus",
+      "color": null,
+      "talk": "lesehefte-k631-dernikolaus"
+     },
+     "cover": {
+      "theme": "winter",
+      "noun": "boots"
+     }
+    },
+    {
+     "id": "der-igel-schlaeft",
+     "title": "Der Igel schläft",
+     "pictureWords": [
+      "Igel",
+      "Schnecke",
+      "Blatt"
+     ],
+     "newWords": [
+      "Frühling"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-derigelschlaeft",
+      "color": null,
+      "talk": "lesehefte-k631-derigelschlaeft"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "hedgehog"
+     }
+    },
+    {
+     "id": "wohin-mit-dem-muell",
+     "title": "Wohin mit dem Müll?",
+     "pictureWords": [
+      "Dose",
+      "Papier",
+      "Müllauto"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-wohinmitdemmuell",
+      "color": null,
+      "talk": "lesehefte-k631-wohinmitdemmuell"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "garbage_truck"
+     }
+    },
+    {
+     "id": "beim-kinderarzt",
+     "title": "Beim Kinderarzt",
+     "pictureWords": [
+      "Thermometer",
+      "Arzt",
+      "Medizin"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-beimkinderarzt",
+      "color": null,
+      "talk": "lesehefte-k631-beimkinderarzt"
+     },
+     "cover": {
+      "theme": "hospital",
+      "noun": "doctor"
+     }
+    },
+    {
+     "id": "sonne-mond-und-sterne",
+     "title": "Sonne, Mond und Sterne",
+     "pictureWords": [
+      "Sonne",
+      "Mond",
+      "Stern"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-sonnemondundsterne",
+      "color": null,
+      "talk": "lesehefte-k631-sonnemondundsterne"
+     },
+     "cover": {
+      "theme": "space",
+      "noun": "moon"
+     }
+    },
+    {
+     "id": "wer-klopft-da",
+     "title": "Wer klopft da?",
+     "pictureWords": [
+      "Specht",
+      "Pilz",
+      "Reh"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-werklopftda",
+      "color": null,
+      "talk": "lesehefte-k631-werklopftda"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "woodpecker"
+     }
+    },
+    {
+     "id": "vom-gras-zum-heu",
+     "title": "Vom Gras zum Heu",
+     "pictureWords": [
+      "Traktor",
+      "Heu",
+      "Kuh"
+     ],
+     "newWords": [
+      "mäht"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-vomgraszumheu",
+      "color": null,
+      "talk": "lesehefte-k631-vomgraszumheu"
+     },
+     "cover": {
+      "theme": "thanksgivinng",
+      "noun": "haystack"
+     }
+    },
+    {
+     "id": "der-schneemann",
+     "title": "Der Schneemann",
+     "pictureWords": [
+      "Handschuhe",
+      "Handschuhen",
+      "Karotte",
+      "Schneemann"
+     ],
+     "newWords": [
+      "Schneemann"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-derschneemann",
+      "color": null,
+      "talk": "lesehefte-k631-derschneemann"
+     },
+     "cover": {
+      "theme": "winter",
+      "noun": "snowman"
+     }
+    },
+    {
+     "id": "obstsalat",
+     "title": "Obstsalat",
+     "pictureWords": [
+      "Banane",
+      "Erdbeere",
+      "Schüssel"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-obstsalat",
+      "color": null,
+      "talk": "lesehefte-k631-obstsalat"
+     },
+     "cover": {
+      "theme": "kitchen tools",
+      "noun": "bowl"
+     }
+    },
+    {
+     "id": "auf-dem-see",
+     "title": "Auf dem See",
+     "pictureWords": [
+      "Schwimmweste",
+      "Segelboot",
+      "Ente"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-aufdemsee",
+      "color": null,
+      "talk": "lesehefte-k631-aufdemsee"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "sailboat"
+     }
+    },
+    {
+     "id": "in-der-pause",
+     "title": "In der Pause",
+     "pictureWords": [
+      "Brotdose",
+      "Apfel",
+      "Wasser"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-inderpause",
+      "color": null,
+      "talk": "lesehefte-k631-inderpause"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "lunchbox"
+     }
+    },
+    {
+     "id": "kleine-haustiere",
+     "title": "Kleine Haustiere",
+     "pictureWords": [
+      "Hamster",
+      "Kaninchen",
+      "Schildkröte"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-kleinehaustiere",
+      "color": null,
+      "talk": "lesehefte-k631-kleinehaustiere"
+     },
+     "cover": {
+      "theme": "pets",
+      "noun": "gerbil"
+     }
+    },
+    {
+     "id": "platsch",
+     "title": "Platsch!",
+     "pictureWords": [
+      "Schirm",
+      "Gummistiefel",
+      "Pfütze"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-platsch",
+      "color": null,
+      "talk": "lesehefte-k631-platsch"
+     },
+     "cover": {
+      "theme": "spring",
+      "noun": "puddle"
+     }
+    },
+    {
+     "id": "anna-hat-geburtstag",
+     "title": "Anna hat Geburtstag",
+     "pictureWords": [
+      "Kerze",
+      "Muffin",
+      "Geschenk"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-annahatgeburtstag",
+      "color": null,
+      "talk": "lesehefte-k631-annahatgeburtstag"
+     },
+     "cover": {
+      "theme": "christmas",
+      "noun": "present"
+     }
+    },
+    {
+     "id": "hier-wird-gebaut",
+     "title": "Hier wird gebaut",
+     "pictureWords": [
+      "Bauarbeiter",
+      "Betonmischer",
+      "Hammer"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-hierwirdgebaut",
+      "color": null,
+      "talk": "lesehefte-k631-hierwirdgebaut"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "cement_mixer"
+     }
+    },
+    {
+     "id": "herbstschaetze",
+     "title": "Herbstschätze",
+     "pictureWords": [
+      "Eichel",
+      "Zapfen",
+      "Blatt"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-herbstschaetze",
+      "color": null,
+      "talk": "lesehefte-k631-herbstschaetze"
+     },
+     "cover": {
+      "theme": "miscellaneous",
+      "noun": "leaf"
+     }
+    },
+    {
+     "id": "mit-dem-zug",
+     "title": "Mit dem Zug",
+     "pictureWords": [
+      "Rucksack",
+      "Zug",
+      "Schaf"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-mitdemzug",
+      "color": null,
+      "talk": "lesehefte-k631-mitdemzug"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "subway"
      }
     }
    ]

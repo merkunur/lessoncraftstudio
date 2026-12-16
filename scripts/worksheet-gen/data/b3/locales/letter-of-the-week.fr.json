@@ -955,7 +955,7 @@
     {
       "L": "a",
       "upper": "A",
-      "pair": "o",
+      "pair": "b",
       "avoid": [
         "o",
         "e"
@@ -1584,6 +1584,24 @@
           "noun": "bus",
           "key": "bus",
           "word": "bus"
+        },
+        {
+          "theme": "around the house",
+          "noun": "bowl",
+          "key": "bowl",
+          "word": "bol"
+        },
+        {
+          "theme": "clothing",
+          "noun": "beanie",
+          "key": "beanie",
+          "word": "bonnet"
+        },
+        {
+          "theme": "winter",
+          "noun": "boots",
+          "key": "boots",
+          "word": "bottes"
         }
       ]
     },

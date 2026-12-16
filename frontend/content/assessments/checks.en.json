@@ -310,34 +310,6 @@
      "title": "Syllable Play: Put Together, Take Away, Swap",
      "type": "K-836",
      "tasks": 2
-    },
-    {
-     "part": 4,
-     "lesson": 6,
-     "title": "Beginning sounds",
-     "type": "K-221",
-     "tasks": 3
-    },
-    {
-     "part": 5,
-     "lesson": 7,
-     "title": "Ending sounds and middle sounds",
-     "type": "K-226",
-     "tasks": 3
-    },
-    {
-     "part": 6,
-     "lesson": 8,
-     "title": "Say it slowly: one sound, one box",
-     "type": "K-329",
-     "tasks": 2
-    },
-    {
-     "part": 7,
-     "lesson": 9,
-     "title": "Build the word",
-     "type": "K-231",
-     "tasks": 3
     }
    ],
    "notCovered": [
@@ -346,7 +318,7 @@
    ],
    "forms": {
     "A": {
-     "pages": 3,
+     "pages": 1,
      "cards": [
       [
        "6bdfaa76977049c1"
@@ -359,25 +331,6 @@
       [
        "24447d74ab181e06",
        "855bcaf77d3c9ca2"
-      ],
-      [
-       "48ae2a32032603ce",
-       "f24ffc5695974410",
-       "b1f5577878136cb0"
-      ],
-      [
-       "acfb46ad4254aadb",
-       "e5d8a81b1a96a4c1",
-       "666995039974f4d8"
-      ],
-      [
-       "ed047f5a42150b2e",
-       "04f92c62b9bbdfb5"
-      ],
-      [
-       "f84a0bbabd08c9ad",
-       "6f04ca0d1bbd5f9e",
-       "d90db22b112a82c9"
       ]
      ],
      "pos": [
@@ -392,7 +345,160 @@
       [
        2,
        1
+      ]
+     ],
+     "kinds": [
+      [
+       "w w w w w “w w w w”? w w w"
       ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       5
+      ],
+      [
+       2,
+       3,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "731cfbb81aab6518"
+      ],
+      [
+       "c498224f70f8aaf7",
+       "30be702eefb601e4",
+       "ec0d207a8f41f219"
+      ],
+      [
+       "afd590d7bbc73fc8",
+       "35210b8eee3fbeb6"
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "w w w w w “w w w w”? w w w"
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       5
+      ],
+      [
+       3,
+       1,
+       2
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "k-first-sounds-and-sound-boxes",
+   "slug": "first-sounds-and-sound-boxes-kindergarten-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Beginning sounds",
+     "type": "K-221",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Ending sounds and middle sounds",
+     "type": "K-226",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Say it slowly: one sound, one box",
+     "type": "K-329",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Build the word",
+     "type": "K-231",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "4349b42f2c4c396d",
+       "2e98d27bc1a28733",
+       "89a71f19c4a6c998"
+      ],
+      [
+       "4ecb610ec2f73489",
+       "d4cbb350ae7b0336",
+       "ee4144d78ebf2dec"
+      ],
+      [
+       "04f92c62b9bbdfb5",
+       "16b2b1f189bd966f"
+      ],
+      [
+       "f69dd417fcadd63d",
+       "d90db22b112a82c9",
+       "32c40e296c19e935"
+      ]
+     ],
+     "pos": [
       [
        null,
        null,
@@ -415,18 +521,6 @@
      ],
      "kinds": [
       [
-       "w w w w w “w w w w”? w w w"
-      ],
-      [
-       "",
-       "",
-       ""
-      ],
-      [
-       "choose 1",
-       "choose 1"
-      ],
-      [
        "write 1",
        "write 1",
        "write 1"
@@ -447,18 +541,6 @@
       ]
      ],
      "sizes": [
-      [
-       5
-      ],
-      [
-       2,
-       3,
-       1
-      ],
-      [
-       0,
-       0
-      ],
       [
        0,
        0,
@@ -481,53 +563,29 @@
      ]
     },
     "B": {
-     "pages": 3,
+     "pages": 2,
      "cards": [
       [
-       "731cfbb81aab6518"
+       "73b83757fe0ed370",
+       "26f5bbe5a88dbb83",
+       "eeead8989959a877"
       ],
       [
-       "c498224f70f8aaf7",
-       "30be702eefb601e4",
-       "ec0d207a8f41f219"
+       "e37a123f1a2dfc2b",
+       "d061d84f81b38bc4",
+       "d5f35b204dd191ec"
       ],
       [
-       "afd590d7bbc73fc8",
-       "35210b8eee3fbeb6"
+       "79746adea53a9af6",
+       "a773def2d82a9719"
       ],
       [
-       "963c20f282501200",
-       "af2f0470f6e8b0f8",
-       "5bae2be2db13cefa"
-      ],
-      [
-       "69878ea2bdce4fa1",
-       "4744934ba2b9289d",
-       "8fd3b625739237ef"
-      ],
-      [
-       "16b2b1f189bd966f",
-       "79746adea53a9af6"
-      ],
-      [
-       "f69dd417fcadd63d",
-       "514ffd2b1767fc58",
-       "05014ebbacec836d"
+       "6e3949a310f5fa92",
+       "618b7063cb3925a9",
+       "f84a0bbabd08c9ad"
       ]
      ],
      "pos": [
-      [
-       1
-      ],
-      [
-       null,
-       null,
-       null
-      ],
-      [
-       2,
-       0
-      ],
       [
        null,
        null,
@@ -550,18 +608,6 @@
      ],
      "kinds": [
       [
-       "w w w w w “w w w w”? w w w"
-      ],
-      [
-       "",
-       "",
-       ""
-      ],
-      [
-       "choose 1",
-       "choose 1"
-      ],
-      [
        "write 1",
        "write 1",
        "write 1"
@@ -582,18 +628,6 @@
       ]
      ],
      "sizes": [
-      [
-       5
-      ],
-      [
-       3,
-       1,
-       2
-      ],
-      [
-       0,
-       0
-      ],
       [
        0,
        0,
@@ -2284,34 +2318,6 @@
      "title": "Ten and how many more?",
      "type": "K-634",
      "tasks": 2
-    },
-    {
-     "part": 5,
-     "lesson": 6,
-     "title": "Count to 50",
-     "type": "K-633",
-     "tasks": 1
-    },
-    {
-     "part": 6,
-     "lesson": 7,
-     "title": "Count to 100 on the hundreds chart",
-     "type": "G1-129",
-     "tasks": 1
-    },
-    {
-     "part": 7,
-     "lesson": 8,
-     "title": "Start at any number and count on",
-     "type": "K-632",
-     "tasks": 1
-    },
-    {
-     "part": 8,
-     "lesson": 9,
-     "title": "Count by tens to 100",
-     "type": "G1-123",
-     "tasks": 1
     }
    ],
    "notCovered": [
@@ -2319,7 +2325,7 @@
    ],
    "forms": {
     "A": {
-     "pages": 3,
+     "pages": 2,
      "cards": [
       [
        "9ae10e5cd277a472"
@@ -2334,18 +2340,6 @@
       [
        "a99c22743fc8f8cf",
        "d98733734f503aeb"
-      ],
-      [
-       "76aea72e1f0f05d6"
-      ],
-      [
-       "67262e8ef6e1a259"
-      ],
-      [
-       "9b80be7bbd6b9b9f"
-      ],
-      [
-       "47243e6024fee228"
       ]
      ],
      "pos": [
@@ -2361,18 +2355,6 @@
       ],
       [
        null,
-       null
-      ],
-      [
-       null
-      ],
-      [
-       null
-      ],
-      [
-       null
-      ],
-      [
        null
       ]
      ],
@@ -2390,18 +2372,6 @@
       [
        "w ? w",
        "w ? w"
-      ],
-      [
-       "w w w w w w w w w w w w w w w w w w w w w w w w w w w ? ? ?"
-      ],
-      [
-       "w w w w w w w w w w w w w w w w w w w w w w w w w w w w ? ?"
-      ],
-      [
-       "w w w w w w w ? ? ? ·0"
-      ],
-      [
-       "w w w w w w ? ?"
       ]
      ],
      "sizes": [
@@ -2418,23 +2388,11 @@
       [
        18,
        15
-      ],
-      [
-       50
-      ],
-      [
-       100
-      ],
-      [
-       57
-      ],
-      [
-       90
       ]
      ]
     },
     "B": {
-     "pages": 3,
+     "pages": 2,
      "cards": [
       [
        "8e1bd14ec3e93e76"
@@ -2449,18 +2407,122 @@
       [
        "43073916bfa20d93",
        "e84cecf432a7f1d2"
+      ]
+     ],
+     "pos": [
+      [
+       null
       ],
       [
-       "df362780338e3086"
+       null
       ],
       [
-       "fab251596946ac54"
+       null,
+       null
       ],
       [
-       "6087e72683a1118d"
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w + ? = ?"
       ],
       [
-       "9fc072cebfd38e3c"
+       "? = w + ?"
+      ],
+      [
+       "write 1 ·1",
+       "write 1 ·0"
+      ],
+      [
+       "w ? w",
+       "w ? w"
+      ]
+     ],
+     "sizes": [
+      [
+       13
+      ],
+      [
+       17
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       19,
+       12
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "k-counting-to-100-and-coins",
+   "slug": "counting-to-100-and-naming-coins-kindergarten-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Count to 50",
+     "type": "K-633",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Count to 100 on the hundreds chart",
+     "type": "G1-129",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Start at any number and count on",
+     "type": "K-632",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Count by tens to 100",
+     "type": "G1-123",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Name the Coins: Penny, Nickel, Dime, Quarter",
+     "type": "K-849",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "54eec5398148ad30"
+      ],
+      [
+       "79d51865b49b2089"
+      ],
+      [
+       "896db2befbc98f6a",
+       "042c96550c241095"
+      ],
+      [
+       "47243e6024fee228",
+       "feee758b0d642e75"
+      ],
+      [
+       "3eab249e12c2d7d5",
+       "7eef9d3aff4c2fb5"
       ]
      ],
      "pos": [
@@ -2479,33 +2541,11 @@
        null
       ],
       [
-       null
-      ],
-      [
-       null
-      ],
-      [
-       null
-      ],
-      [
-       null
+       1,
+       2
       ]
      ],
      "kinds": [
-      [
-       "w + ? = ?"
-      ],
-      [
-       "? = w + ?"
-      ],
-      [
-       "write 1 ·1",
-       "write 1 ·0"
-      ],
-      [
-       "w ? w",
-       "w ? w"
-      ],
       [
        "w w w w w w w w w w w w w w w w w w w w w w w w w w w ? ? ?"
       ],
@@ -2513,38 +2553,119 @@
        "w w w w w w w w w w w w w w w w w w w w w w w w w w w w ? ?"
       ],
       [
-       "w w w w w w w ? ? ? ·0"
+       "w w w w w w w ? ? ? ·0",
+       "w w w w w w w ? ? ? ·1"
       ],
       [
+       "w w w w w w ? ?",
        "w w w w w w ? ?"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
       [
-       13
+       40
       ],
       [
-       17
+       70
+      ],
+      [
+       79,
+       51
+      ],
+      [
+       90,
+       80
       ],
       [
        0,
        0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "c21499d1082450cd"
       ],
       [
-       19,
-       12
+       "7f9c601c47ea4862"
       ],
+      [
+       "5ae73387e4a07983",
+       "85ab57d4f80dcdb4"
+      ],
+      [
+       "3d343d06e80b8d09",
+       "afe32321ef4f40a1"
+      ],
+      [
+       "90cc7c34560f2a5e",
+       "6dd9e82ca1a11797"
+      ]
+     ],
+     "pos": [
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "w w w w w w w w w w w w w w w w w w w w w w w w w w w ? ? ?"
+      ],
+      [
+       "w w w w w w w w w w w w w w w w w w w w w w w w w w w w ? ?"
+      ],
+      [
+       "w w w w w w w ? ? ? ·0",
+       "w w w w w w w ? ? ? ·1"
+      ],
+      [
+       "w w w w w w ? ?",
+       "w w w w w w ? ?"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
       [
        40
       ],
       [
-       100
+       80
       ],
       [
-       58
+       79,
+       51
       ],
       [
-       90
+       90,
+       80
+      ],
+      [
+       0,
+       0
       ]
      ]
     }
@@ -3709,21 +3830,22 @@
     },
     {
      "part": 4,
-     "lesson": 5,
+     "lesson": 6,
      "title": "Ordinal numbers to tenth",
      "type": "G1-315",
      "tasks": 1
     },
     {
      "part": 5,
-     "lesson": 6,
+     "lesson": 7,
      "title": "Count coins",
      "type": "G1-228",
      "tasks": 2
     }
    ],
    "notCovered": [
-    1
+    1,
+    5
    ],
    "forms": {
     "A": {
@@ -5179,6 +5301,13 @@
      "title": "Length story problems",
      "type": "G2-518",
      "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Cover It with Unit Squares",
+     "type": "G3-785",
+     "tasks": 2
     }
    ],
    "notCovered": [
@@ -5187,7 +5316,7 @@
    ],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "c5b87d5f283ec957"
@@ -5201,6 +5330,10 @@
       ],
       [
        "ec56bc8a144ce254"
+      ],
+      [
+       "37cac3eca71182f3",
+       "74bd1724c4377c72"
       ]
      ],
      "pos": [
@@ -5216,6 +5349,10 @@
       ],
       [
        null
+      ],
+      [
+       2,
+       1
       ]
      ],
      "kinds": [
@@ -5231,6 +5368,10 @@
       ],
       [
        "? = ? w ·compare-new"
+      ],
+      [
+       "one",
+       "one"
       ]
      ],
      "sizes": [
@@ -5246,11 +5387,15 @@
       ],
       [
        35
+      ],
+      [
+       0,
+       0
       ]
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "5a07fe8395bc5818"
@@ -5264,6 +5409,10 @@
       ],
       [
        "d479d9241bc522a5"
+      ],
+      [
+       "a9b33bebd0d8a684",
+       "6ba6a064c4c4b48e"
       ]
      ],
      "pos": [
@@ -5279,6 +5428,10 @@
       ],
       [
        null
+      ],
+      [
+       2,
+       0
       ]
      ],
      "kinds": [
@@ -5294,6 +5447,10 @@
       ],
       [
        "? = ? w ·compare-new"
+      ],
+      [
+       "one",
+       "one"
       ]
      ],
      "sizes": [
@@ -5309,6 +5466,10 @@
       ],
       [
        28
+      ],
+      [
+       0,
+       0
       ]
      ]
     }
@@ -6878,6 +7039,13 @@
      "title": "Read a measuring cup",
      "type": "G2-260",
      "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Liquid Volume or Weight? Choose What to Measure",
+     "type": "G3-949",
+     "tasks": 2
     }
    ],
    "notCovered": [],
@@ -6907,6 +7075,10 @@
       [
        "beadee24ce739d31",
        "4abe57c4c00fb527"
+      ],
+      [
+       "ffebbf5d5276803e",
+       "3d85621a0b9a8589"
       ]
      ],
      "pos": [
@@ -6932,6 +7104,10 @@
       [
        null,
        null
+      ],
+      [
+       2,
+       0
       ]
      ],
      "kinds": [
@@ -6957,6 +7133,10 @@
       [
        "w w w w w w ? w ·0",
        "w w w w w ? w ·1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -6982,6 +7162,10 @@
       [
        1000,
        2000
+      ],
+      [
+       0,
+       0
       ]
      ]
     },
@@ -7010,6 +7194,10 @@
       [
        "8b30ad0674bc78c5",
        "35b8a577cfdc286c"
+      ],
+      [
+       "5d141a1a972966bd",
+       "2c9c8a12e4b8db39"
       ]
      ],
      "pos": [
@@ -7035,6 +7223,10 @@
       [
        null,
        null
+      ],
+      [
+       2,
+       1
       ]
      ],
      "kinds": [
@@ -7060,6 +7252,10 @@
       [
        "w w w w w w ? w ·0",
        "w w w w w ? w ·1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -7085,6 +7281,10 @@
       [
        1000,
        2000
+      ],
+      [
+       0,
+       0
       ]
      ]
     }
@@ -8292,20 +8492,27 @@
     {
      "part": 3,
      "lesson": 3,
-     "title": "One spoken word, one written word",
+     "title": "Letter or Word?",
      "type": "K-669",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
-     "title": "Spaces between words: count the words",
-     "type": "K-671",
+     "title": "One spoken word, one written word",
+     "type": "K-669",
      "tasks": 2
     },
     {
      "part": 5,
      "lesson": 5,
+     "title": "Spaces between words: count the words",
+     "type": "K-671",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
      "title": "Books, Screens, and Sounds: What Each Text Uses",
      "type": "K-845",
      "tasks": 1
@@ -8321,6 +8528,10 @@
       ],
       [
        "55ca98a846cc7bd9"
+      ],
+      [
+       "ad06008ce62fdbcb",
+       "d405bd9bfcdd8c97"
       ],
       [
        "a38884aad9d7bc5b",
@@ -8342,6 +8553,10 @@
        0
       ],
       [
+       1,
+       0
+      ],
+      [
        2,
        3
       ],
@@ -8358,6 +8573,10 @@
        "choose 2"
       ],
       [
+       "choose 1"
+      ],
+      [
+       "choose 1",
        "choose 1"
       ],
       [
@@ -8384,6 +8603,10 @@
        0
       ],
       [
+       0,
+       0
+      ],
+      [
        4,
        3
       ],
@@ -8402,6 +8625,10 @@
        "c4f3cbd1bd5e27cd"
       ],
       [
+       "0442a02109b71faa",
+       "721810e31ecd8477"
+      ],
+      [
        "c694009417bdee55",
        "c07a1e7f690be17c"
       ],
@@ -8418,6 +8645,10 @@
        0
       ],
       [
+       0
+      ],
+      [
+       1,
        0
       ],
       [
@@ -8444,6 +8675,10 @@
        "choose 1"
       ],
       [
+       "choose 1",
+       "choose 1"
+      ],
+      [
        "w w w w. ? w",
        "w w w. ? w"
       ],
@@ -8456,6 +8691,10 @@
        0
       ],
       [
+       0
+      ],
+      [
+       0,
        0
       ],
       [
@@ -8761,7 +9000,7 @@
     },
     {
      "part": 4,
-     "lesson": 5,
+     "lesson": 6,
      "title": "sh and ch",
      "type": "K-378",
      "tasks": 2
@@ -8769,8 +9008,9 @@
    ],
    "notCovered": [
     3,
-    6,
-    7
+    5,
+    7,
+    8
    ],
    "forms": {
     "A": {
@@ -9124,36 +9364,22 @@
     {
      "part": 3,
      "lesson": 4,
-     "title": "Ask and Answer Questions About a Story",
-     "type": "K-652",
-     "tasks": 2
+     "title": "A Story's Problem and How It Was Solved",
+     "type": "K-893",
+     "tasks": 1
     },
     {
      "part": 4,
      "lesson": 5,
-     "title": "Guess, Listen, and Find the Clues",
-     "type": "K-839",
+     "title": "Plums for Fay: Retell and Find the Lesson",
+     "type": "G1-581",
      "tasks": 1
     },
     {
      "part": 5,
      "lesson": 6,
-     "title": "When I Do Not Understand: My Fix-Up Tools",
-     "type": "K-840",
-     "tasks": 1
-    },
-    {
-     "part": 6,
-     "lesson": 7,
-     "title": "The Pictures and the Words",
-     "type": "K-653",
-     "tasks": 1
-    },
-    {
-     "part": 7,
-     "lesson": 8,
-     "title": "Two stories, two adventures",
-     "type": "K-685",
+     "title": "Ask and Answer Questions About a Story",
+     "type": "K-652",
      "tasks": 2
     }
    ],
@@ -9162,7 +9388,7 @@
    ],
    "forms": {
     "A": {
-     "pages": 4,
+     "pages": 3,
      "cards": [
       [
        "2cdd71fa150d9db7",
@@ -9172,21 +9398,14 @@
        "a1a9c3cb8201addf"
       ],
       [
+       "e937f47d0cc853e8"
+      ],
+      [
+       "cd38e88205ad3b84"
+      ],
+      [
        "a685e68348742984",
        "a0c1d068e2371ecf"
-      ],
-      [
-       "e184e4ac3c0be06c"
-      ],
-      [
-       "ce6c30791bd7b64d"
-      ],
-      [
-       "a34aa992c893e235"
-      ],
-      [
-       "1af834ec3323a166",
-       "07fbdb99e670b957"
       ]
      ],
      "pos": [
@@ -9198,21 +9417,14 @@
        null
       ],
       [
-       0,
-       1
+       2
       ],
       [
        0
       ],
       [
+       0,
        1
-      ],
-      [
-       null
-      ],
-      [
-       1,
-       2
       ]
      ],
      "kinds": [
@@ -9224,21 +9436,14 @@
        "? ? ?"
       ],
       [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
        "choose 1",
        "choose 1"
-      ],
-      [
-       "choose 1"
-      ],
-      [
-       "choose 1"
-      ],
-      [
-       "? ? ? ?"
-      ],
-      [
-       "choose 1 ·both",
-       "choose 1 ·one"
       ]
      ],
      "sizes": [
@@ -9250,17 +9455,10 @@
        3
       ],
       [
-       0,
        0
       ],
       [
        0
-      ],
-      [
-       0
-      ],
-      [
-       4
       ],
       [
        0,
@@ -9269,7 +9467,7 @@
      ]
     },
     "B": {
-     "pages": 4,
+     "pages": 3,
      "cards": [
       [
        "174b7318326a0a96",
@@ -9279,21 +9477,14 @@
        "a9b9e62f1f138482"
       ],
       [
+       "17d0f59f22b11a41"
+      ],
+      [
+       "be6f34424696fb37"
+      ],
+      [
        "b0b8e157fcfcae1d",
        "c744897e4a0cd315"
-      ],
-      [
-       "3eacd6d292aaaf15"
-      ],
-      [
-       "b2c3b4c9df6e758a"
-      ],
-      [
-       "a66186d5579579f8"
-      ],
-      [
-       "092d714179ef8da0",
-       "e986b583885917fe"
       ]
      ],
      "pos": [
@@ -9305,17 +9496,10 @@
        null
       ],
       [
-       1,
-       0
+       1
       ],
       [
-       2
-      ],
-      [
-       2
-      ],
-      [
-       null
+       1
       ],
       [
        1,
@@ -9331,21 +9515,14 @@
        "? ? ?"
       ],
       [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
        "choose 1",
        "choose 1"
-      ],
-      [
-       "choose 1"
-      ],
-      [
-       "choose 1"
-      ],
-      [
-       "? ? ? ?"
-      ],
-      [
-       "choose 1 ·both",
-       "choose 1 ·one"
       ]
      ],
      "sizes": [
@@ -9357,9 +9534,119 @@
        3
       ],
       [
-       0,
        0
       ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "k-stories-predict-picture-compare",
+   "slug": "stories-predict-picture-and-compare-kindergarten-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Guess, Listen, and Find the Clues",
+     "type": "K-839",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "When I Do Not Understand: My Fix-Up Tools",
+     "type": "K-840",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "The Pictures and the Words",
+     "type": "K-653",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Plums for Fay: Words We Can Feel and Picture",
+     "type": "G1-582",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Two stories, two adventures",
+     "type": "K-685",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "445e2a3b11dca45f"
+      ],
+      [
+       "119606a767321ab6"
+      ],
+      [
+       "a34aa992c893e235"
+      ],
+      [
+       "724eff4c9a866c70"
+      ],
+      [
+       "1af834ec3323a166",
+       "07fbdb99e670b957"
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "? ? ? ?"
+      ],
+      [
+       "write 1"
+      ],
+      [
+       "choose 1 ·both",
+       "choose 1 ·one"
+      ]
+     ],
+     "sizes": [
       [
        0
       ],
@@ -9368,6 +9655,84 @@
       ],
       [
        4
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "9857dfbea8d30db7"
+      ],
+      [
+       "c42019da357bcc7e"
+      ],
+      [
+       "a66186d5579579f8"
+      ],
+      [
+       "07c3b74676f4d5be"
+      ],
+      [
+       "092d714179ef8da0",
+       "e986b583885917fe"
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "? ? ? ?"
+      ],
+      [
+       "write 1"
+      ],
+      [
+       "choose 1 ·both",
+       "choose 1 ·one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       4
+      ],
+      [
+       0
       ],
       [
        0,
@@ -9426,7 +9791,8 @@
     }
    ],
    "notCovered": [
-    2
+    2,
+    8
    ],
    "forms": {
     "A": {
@@ -11503,43 +11869,15 @@
      "title": "Characters, Setting, and Big Events",
      "type": "G1-580",
      "tasks": 1
-    },
-    {
-     "part": 4,
-     "lesson": 5,
-     "title": "Retell the Story and Tell Its Lesson",
-     "type": "G1-581",
-     "tasks": 1
-    },
-    {
-     "part": 5,
-     "lesson": 6,
-     "title": "Words That Show Feelings and Senses",
-     "type": "G1-582",
-     "tasks": 1
-    },
-    {
-     "part": 6,
-     "lesson": 7,
-     "title": "Who Is Telling the Story?",
-     "type": "G1-583",
-     "tasks": 1
-    },
-    {
-     "part": 7,
-     "lesson": 9,
-     "title": "My Connections and Comments",
-     "type": "G1-886",
-     "tasks": 1
     }
    ],
    "notCovered": [
     4,
-    8
+    5
    ],
    "forms": {
     "A": {
-     "pages": 4,
+     "pages": 2,
      "cards": [
       [
        "3a74bb5affb5f435"
@@ -11549,18 +11887,6 @@
       ],
       [
        "3f01e9e19de66c50"
-      ],
-      [
-       "cd38e88205ad3b84"
-      ],
-      [
-       "724eff4c9a866c70"
-      ],
-      [
-       "3e67a652591cdcb3"
-      ],
-      [
-       "a7ad67f7c5735be5"
       ]
      ],
      "pos": [
@@ -11572,7 +11898,135 @@
       ],
       [
        null
+      ]
+     ],
+     "kinds": [
+      [
+       "write 1"
       ],
+      [
+       "choose 1"
+      ],
+      [
+       "write 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "ea4340da9f4e056f"
+      ],
+      [
+       "f438c0cf87cec523"
+      ],
+      [
+       "bcb0c9341fde9cde"
+      ]
+     ],
+     "pos": [
+      [
+       null
+      ],
+      [
+       2
+      ],
+      [
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "write 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "write 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g1-story-lessons-narrators-and-book-talk",
+   "slug": "story-lessons-narrators-and-book-talk-grade-1-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Retell the Story and Tell Its Lesson",
+     "type": "G1-581",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Words That Show Feelings and Senses",
+     "type": "G1-582",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Who Is Telling the Story?",
+     "type": "G1-583",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "My Connections and Comments",
+     "type": "G1-886",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "cd38e88205ad3b84"
+      ],
+      [
+       "724eff4c9a866c70"
+      ],
+      [
+       "3e67a652591cdcb3"
+      ],
+      [
+       "a1bb102fcc2d1f20"
+      ]
+     ],
+     "pos": [
       [
        1
       ],
@@ -11588,15 +12042,6 @@
      ],
      "kinds": [
       [
-       "write 1"
-      ],
-      [
-       "choose 1"
-      ],
-      [
-       "write 1"
-      ],
-      [
        "choose 1"
       ],
       [
@@ -11610,15 +12055,6 @@
       ]
      ],
      "sizes": [
-      [
-       0
-      ],
-      [
-       0
-      ],
-      [
-       0
-      ],
       [
        0
       ],
@@ -11634,17 +12070,8 @@
      ]
     },
     "B": {
-     "pages": 4,
+     "pages": 2,
      "cards": [
-      [
-       "ea4340da9f4e056f"
-      ],
-      [
-       "f438c0cf87cec523"
-      ],
-      [
-       "bcb0c9341fde9cde"
-      ],
       [
        "be6f34424696fb37"
       ],
@@ -11655,19 +12082,10 @@
        "5aa9e124f5cfa1d2"
       ],
       [
-       "8fe1030e0f317904"
+       "531fb67ebe414199"
       ]
      ],
      "pos": [
-      [
-       null
-      ],
-      [
-       2
-      ],
-      [
-       null
-      ],
       [
        1
       ],
@@ -11683,15 +12101,6 @@
      ],
      "kinds": [
       [
-       "write 1"
-      ],
-      [
-       "choose 1"
-      ],
-      [
-       "write 1"
-      ],
-      [
        "choose 1"
       ],
       [
@@ -11705,15 +12114,6 @@
       ]
      ],
      "sizes": [
-      [
-       0
-      ],
-      [
-       0
-      ],
-      [
-       0
-      ],
       [
        0
       ],
@@ -11752,35 +12152,42 @@
     {
      "part": 3,
      "lesson": 3,
+     "title": "The Wind: Rhyme, Rhythm, and Repeated Lines",
+     "type": "G2-768",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
      "title": "Two Characters, Two Adventures: Compare Them",
      "type": "G1-793",
      "tasks": 2
     },
     {
-     "part": 4,
-     "lesson": 4,
+     "part": 5,
+     "lesson": 5,
      "title": "Ask to Clear It Up: Questions in a Class Talk",
      "type": "G1-795",
      "tasks": 2
     },
     {
-     "part": 5,
-     "lesson": 5,
+     "part": 6,
+     "lesson": 6,
      "title": "Listen and Answer: Key Details of a Text Read Aloud",
      "type": "G1-796",
      "tasks": 2
     },
     {
-     "part": 6,
-     "lesson": 8,
+     "part": 7,
+     "lesson": 9,
      "title": "Meet, Tell, and Share Feelings",
      "type": "G1-893",
      "tasks": 1
     }
    ],
    "notCovered": [
-    6,
-    7
+    7,
+    8
    ],
    "forms": {
     "A": {
@@ -11793,6 +12200,9 @@
       [
        "5b2d5e6afe038e17",
        "7332e7504734350a"
+      ],
+      [
+       "4286eaf943d42ee5"
       ],
       [
        "2c9b7773787b287a",
@@ -11820,6 +12230,9 @@
        2
       ],
       [
+       0
+      ],
+      [
        0,
        2
       ],
@@ -11845,6 +12258,9 @@
        "choose 1"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -11867,6 +12283,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -11898,6 +12317,9 @@
        "d43ff3fc16ffc7ea"
       ],
       [
+       "4ce23ab4a8eca7cb"
+      ],
+      [
        "55315e96379b819b",
        "d375be3d4662a71c"
       ],
@@ -11921,6 +12343,9 @@
       [
        1,
        2
+      ],
+      [
+       1
       ],
       [
        0,
@@ -11948,6 +12373,9 @@
        "choose 1"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -11970,6 +12398,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -12233,36 +12664,43 @@
     {
      "part": 2,
      "lesson": 2,
-     "title": "Nouns, verbs, and adjectives",
-     "type": "G1-293",
+     "title": "Which Meaning Fits? A Dictionary Page",
+     "type": "G2-776",
      "tasks": 1
     },
     {
      "part": 3,
      "lesson": 3,
-     "title": "He, she, it, they",
-     "type": "G1-352",
+     "title": "Nouns, verbs, and adjectives",
+     "type": "G1-293",
      "tasks": 1
     },
     {
      "part": 4,
      "lesson": 4,
+     "title": "He, she, it, they",
+     "type": "G1-352",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 5,
      "title": "A or an: sort the words",
      "type": "G1-292",
      "tasks": 2
     },
     {
-     "part": 5,
-     "lesson": 8,
+     "part": 6,
+     "lesson": 9,
      "title": "Yesterday, Today, Tomorrow: Time Words",
      "type": "G1-894",
      "tasks": 2
     }
    ],
    "notCovered": [
-    5,
     6,
-    7
+    7,
+    8
    ],
    "forms": {
     "A": {
@@ -12270,6 +12708,9 @@
      "cards": [
       [
        "4820adc45f01f2f4"
+      ],
+      [
+       "a52a49b6e3b01954"
       ],
       [
        "6eeb1529b4dedd02"
@@ -12291,6 +12732,9 @@
        null
       ],
       [
+       1
+      ],
+      [
        null
       ],
       [
@@ -12310,6 +12754,9 @@
        "w w w w w w w w w w w w w w w w w w w w w w w w w w w ? w ? w ? w ?"
       ],
       [
+       "choose 1"
+      ],
+      [
        "write 4"
       ],
       [
@@ -12325,6 +12772,9 @@
       ]
      ],
      "sizes": [
+      [
+       0
+      ],
       [
        0
       ],
@@ -12351,6 +12801,9 @@
        "6a7d57fbc22cdf16"
       ],
       [
+       "e0617378c57f646b"
+      ],
+      [
        "cf3ec67380350984"
       ],
       [
@@ -12368,6 +12821,9 @@
      "pos": [
       [
        null
+      ],
+      [
+       0
       ],
       [
        null
@@ -12389,6 +12845,9 @@
        "w w w w w w w w w w w w w w w w w w w w w w w w w w w ? w ? w ? w ?"
       ],
       [
+       "choose 1"
+      ],
+      [
        "write 4"
       ],
       [
@@ -12404,6 +12863,9 @@
       ]
      ],
      "sizes": [
+      [
+       0
+      ],
       [
        0
       ],
@@ -12694,15 +13156,22 @@
     },
     {
      "part": 6,
-     "lesson": 8,
+     "lesson": 6,
+     "title": "Write a Friendly Letter",
+     "type": "G2-561",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 9,
      "title": "Research Card: Find the Answer to a Question",
      "type": "G1-801",
      "tasks": 2
     }
    ],
    "notCovered": [
-    6,
-    7
+    7,
+    8
    ],
    "forms": {
     "A": {
@@ -12728,6 +13197,10 @@
        "6fecff40c2bc19a9"
       ],
       [
+       "09d7142d878f7a27",
+       "51f487404797d35b"
+      ],
+      [
        "20d2bdb048449dce",
        "c3f09228bda6ea54"
       ]
@@ -12747,6 +13220,10 @@
        null,
        null,
        null
+      ],
+      [
+       1,
+       2
       ],
       [
        1,
@@ -12778,6 +13255,10 @@
        "choose 1"
       ],
       [
+       "choose 1 ·greet",
+       "choose 1 ·close"
+      ],
+      [
        "one",
        "one"
       ]
@@ -12795,6 +13276,10 @@
       ],
       [
        0,
+       0,
+       0
+      ],
+      [
        0,
        0
       ],
@@ -12831,6 +13316,10 @@
        "d821a72ed74060fb"
       ],
       [
+       "da3a3f6478f96034",
+       "8c0d86ea529aeeb9"
+      ],
+      [
        "79ed1c52f52f283d",
        "732e40b2d96c6366"
       ]
@@ -12856,6 +13345,10 @@
        2
       ],
       [
+       2,
+       1
+      ],
+      [
        1,
        1
       ]
@@ -12879,6 +13372,10 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1 ·greet",
+       "choose 1 ·close"
       ],
       [
        "one",
@@ -12908,12 +13405,16 @@
       [
        0,
        0
+      ],
+      [
+       0,
+       0
       ]
      ]
     }
    },
    "writing": {
-    "part": 7,
+    "part": 8,
     "type": "G1-619",
     "level": 2,
     "taskA": "opinion:season",
@@ -13386,35 +13887,12 @@
      "title": "From the Picture or From the Words?",
      "type": "G1-789",
      "tasks": 2
-    },
-    {
-     "part": 5,
-     "lesson": 5,
-     "title": "Links, Captions, and Videos: Digital Texts",
-     "type": "G1-890",
-     "tasks": 1
-    },
-    {
-     "part": 6,
-     "lesson": 6,
-     "title": "The Key Idea of Each Page: Pictures, Captions, Words",
-     "type": "G1-790",
-     "tasks": 2
-    },
-    {
-     "part": 7,
-     "lesson": 7,
-     "title": "The Author's Point and Reasons",
-     "type": "G1-791",
-     "tasks": 2
     }
    ],
-   "notCovered": [
-    8
-   ],
+   "notCovered": [],
    "forms": {
     "A": {
-     "pages": 5,
+     "pages": 3,
      "cards": [
       [
        "1f58d98929c7a4aa",
@@ -13430,17 +13908,6 @@
       [
        "04554da590c8234a",
        "c742d395a1603739"
-      ],
-      [
-       "4c7d40e7acabacd9"
-      ],
-      [
-       "fe4180e0499c5cf6",
-       "4ba21f42a895bb6b"
-      ],
-      [
-       "0b2169cf64c4982c",
-       "eb0e955c1b0b2104"
       ]
      ],
      "pos": [
@@ -13458,17 +13925,6 @@
       [
        0,
        1
-      ],
-      [
-       2
-      ],
-      [
-       1,
-       0
-      ],
-      [
-       0,
-       2
       ]
      ],
      "kinds": [
@@ -13486,31 +13942,9 @@
       [
        "one",
        "one"
-      ],
-      [
-       "choose 1"
-      ],
-      [
-       "one",
-       "one"
-      ],
-      [
-       "one",
-       "one"
       ]
      ],
      "sizes": [
-      [
-       0,
-       0
-      ],
-      [
-       0
-      ],
-      [
-       0,
-       0
-      ],
       [
        0,
        0
@@ -13529,7 +13963,7 @@
      ]
     },
     "B": {
-     "pages": 5,
+     "pages": 3,
      "cards": [
       [
        "4c9a8684b77c868c",
@@ -13545,17 +13979,6 @@
       [
        "22be6486f1e13132",
        "b5477351cad574ba"
-      ],
-      [
-       "ab1dfac1254f5ab5"
-      ],
-      [
-       "ee677f310b79c816",
-       "3a6133c19adabe85"
-      ],
-      [
-       "719d0d573fe5bf84",
-       "515e50b56e293203"
       ]
      ],
      "pos": [
@@ -13573,31 +13996,9 @@
       [
        2,
        2
-      ],
-      [
-       1
-      ],
-      [
-       1,
-       2
-      ],
-      [
-       0,
-       2
       ]
      ],
      "kinds": [
-      [
-       "one",
-       "one"
-      ],
-      [
-       "choose 1"
-      ],
-      [
-       "one",
-       "one"
-      ],
       [
        "one",
        "one"
@@ -13629,12 +14030,214 @@
       [
        0,
        0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g1-informational-texts-purpose-and-ads",
+   "slug": "informational-texts-purpose-and-ads-grade-1-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Links, Captions, and Videos: Digital Texts",
+     "type": "G1-890",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "The Key Idea of Each Page: Pictures, Captions, Words",
+     "type": "G1-790",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "The Author's Point and Reasons",
+     "type": "G1-791",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Why Did the Author Write It?",
+     "type": "G2-766",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Ad Detective: What Does This Ad Want?",
+     "type": "G2-607",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "f5dce9fc59bb95ec"
+      ],
+      [
+       "3b2b294b230111d2",
+       "567dbbcd738055b3"
+      ],
+      [
+       "51eacb6f9325e966",
+       "6a5bb6fff67f3eb3"
+      ],
+      [
+       "bd6641c75a7560f3"
+      ],
+      [
+       "adf983d785b5bff3",
+       "45d946f990ad8b89"
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
       ],
       [
        0
       ],
       [
        0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "849495049ec13453"
+      ],
+      [
+       "20df5f93588fca6a",
+       "9480f292692def62"
+      ],
+      [
+       "515e50b56e293203",
+       "e6b9b9ff1cfb18f1"
+      ],
+      [
+       "52b6df20490df5aa"
+      ],
+      [
+       "57f61ea4f4e7f096",
+       "bbce23c6bbf2ce37"
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -14544,14 +15147,21 @@
     },
     {
      "part": 5,
-     "lesson": 6,
+     "lesson": 5,
+     "title": "Closed and Open Syllables",
+     "type": "G3-512",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
      "title": "Tricky words: could, would, should",
      "type": "G2-548",
      "tasks": 2
     }
    ],
    "notCovered": [
-    5
+    6
    ],
    "forms": {
     "A": {
@@ -14572,6 +15182,10 @@
       [
        "12041452817e9890",
        "388d58fb7ffcdc9a"
+      ],
+      [
+       "6776a38390d585e1",
+       "0ba91812e48ce673"
       ],
       [
        "0618d40fe6e2b7ad",
@@ -14598,6 +15212,10 @@
       [
        null,
        null
+      ],
+      [
+       null,
+       null
       ]
      ],
      "kinds": [
@@ -14618,11 +15236,19 @@
        "choose 1"
       ],
       [
+       "write 2",
+       "write 2"
+      ],
+      [
        "write 1 ·oul",
        "write 1 ·more"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -14665,6 +15291,10 @@
        "3b94dea865cceeab"
       ],
       [
+       "a14b64f309f61a05",
+       "0543f5e37e524b30"
+      ],
+      [
        "5a050bb02660617a",
        "a09058e23a89729c"
       ]
@@ -14689,6 +15319,10 @@
       [
        null,
        null
+      ],
+      [
+       null,
+       null
       ]
      ],
      "kinds": [
@@ -14709,11 +15343,19 @@
        "choose 1"
       ],
       [
+       "write 2",
+       "write 2"
+      ],
+      [
        "write 1 ·oul",
        "write 1 ·more"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -14945,18 +15587,25 @@
     {
      "part": 5,
      "lesson": 5,
+     "title": "Choose a Just-Right Book and Keep a Reading Log",
+     "type": "G2-881",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "lesson": 6,
      "title": "Fill in the story's missing words",
      "type": "G2-350",
      "tasks": 1
     }
    ],
    "notCovered": [
-    6,
-    7
+    7,
+    8
    ],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "0957590052ae16dc"
@@ -14969,6 +15618,9 @@
       ],
       [
        "0f6aa266f4f1b2e1"
+      ],
+      [
+       "c26568a93530377d"
       ],
       [
        "7fba291ae9169d4e"
@@ -14988,12 +15640,18 @@
        0
       ],
       [
+       2
+      ],
+      [
        null
       ]
      ],
      "kinds": [
       [
        "choose 2"
+      ],
+      [
+       "choose 1"
       ],
       [
        "choose 1"
@@ -15023,11 +15681,14 @@
       ],
       [
        0
+      ],
+      [
+       0
       ]
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "5327c1a0568e7a4b"
@@ -15040,6 +15701,9 @@
       ],
       [
        "d131a0238a2ed813"
+      ],
+      [
+       "a06c337e5dd14f4e"
       ],
       [
        "2656ad7a516584be"
@@ -15059,6 +15723,9 @@
        2
       ],
       [
+       0
+      ],
+      [
        null
       ]
      ],
@@ -15076,10 +15743,16 @@
        "choose 1"
       ],
       [
+       "choose 1"
+      ],
+      [
        "write 3"
       ]
      ],
      "sizes": [
+      [
+       0
+      ],
       [
        0
       ],
@@ -15882,6 +16555,13 @@
     {
      "part": 5,
      "lesson": 6,
+     "title": "Primary and Secondary Sources",
+     "type": "G3-624",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
      "title": "Listener Card: A Fact, Praise, and a Question",
      "type": "G2-772",
      "tasks": 1
@@ -15910,6 +16590,10 @@
        "2f3a021fc2653603"
       ],
       [
+       "f54b61c3e0ca9e0e",
+       "a4c456058c059064"
+      ],
+      [
        "aac138a69939c244"
       ]
      ],
@@ -15928,6 +16612,10 @@
       ],
       [
        1
+      ],
+      [
+       1,
+       0
       ],
       [
        0
@@ -15950,6 +16638,10 @@
        "choose 1"
       ],
       [
+       "one",
+       "one"
+      ],
+      [
        "choose 1"
       ]
      ],
@@ -15967,6 +16659,10 @@
        0
       ],
       [
+       0
+      ],
+      [
+       0,
        0
       ],
       [
@@ -15993,6 +16689,10 @@
        "0090f94a9223d3f0"
       ],
       [
+       "5b4762d87794e223",
+       "08dc35f7fefdc5a8"
+      ],
+      [
        "1687d0a6f9a4cbe9"
       ]
      ],
@@ -16010,6 +16710,10 @@
        1
       ],
       [
+       2
+      ],
+      [
+       1,
        2
       ],
       [
@@ -16033,6 +16737,10 @@
        "choose 1"
       ],
       [
+       "one",
+       "one"
+      ],
+      [
        "choose 1"
       ]
      ],
@@ -16053,13 +16761,17 @@
        0
       ],
       [
+       0,
+       0
+      ],
+      [
        0
       ]
      ]
     }
    },
    "writing": {
-    "part": 6,
+    "part": 7,
     "type": "G2-568",
     "level": 2,
     "taskA": "topic:foxes",
@@ -16448,12 +17160,19 @@
      "title": "Talking to a Friend or Writing to the Principal",
      "type": "G2-762",
      "tasks": 1
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Fact or Opinion?",
+     "type": "G3-548",
+     "tasks": 2
     }
    ],
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 3,
+     "pages": 4,
      "cards": [
       [
        "3df09d01288dc4fa"
@@ -16471,6 +17190,10 @@
       ],
       [
        "558b6834f5a9d753"
+      ],
+      [
+       "ad9346a5f7ae4122",
+       "fa5a6e7d2ab1897a"
       ]
      ],
      "pos": [
@@ -16490,6 +17213,10 @@
       ],
       [
        2
+      ],
+      [
+       1,
+       0
       ]
      ],
      "kinds": [
@@ -16509,6 +17236,10 @@
       ],
       [
        "choose 1"
+      ],
+      [
+       "choose 3 ·foo",
+       "choose 3 ·ffo"
       ]
      ],
      "sizes": [
@@ -16528,11 +17259,15 @@
       ],
       [
        0
+      ],
+      [
+       0,
+       0
       ]
      ]
     },
     "B": {
-     "pages": 3,
+     "pages": 4,
      "cards": [
       [
        "d05789c57d31aa8f"
@@ -16550,6 +17285,10 @@
       ],
       [
        "77b328e86de7f6f2"
+      ],
+      [
+       "9a60de16c4d333d7",
+       "fbb44f0687ef9bad"
       ]
      ],
      "pos": [
@@ -16569,6 +17308,10 @@
       ],
       [
        0
+      ],
+      [
+       0,
+       1
       ]
      ],
      "kinds": [
@@ -16588,6 +17331,10 @@
       ],
       [
        "choose 1"
+      ],
+      [
+       "choose 3 ·foo",
+       "choose 3 ·ffo"
       ]
      ],
      "sizes": [
@@ -16607,12 +17354,16 @@
       ],
       [
        0
+      ],
+      [
+       0,
+       0
       ]
      ]
     }
    },
    "writing": {
-    "part": 6,
+    "part": 7,
     "type": "G2-559",
     "level": 2,
     "taskA": "opinion:recess-game",
@@ -17027,6 +17778,13 @@
     {
      "part": 4,
      "lesson": 5,
+     "title": "Synonyms, Antonyms, Homophones, Homographs, and Idioms",
+     "type": "G3-956",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 6,
      "title": "Words for go and words for look",
      "type": "G3-397",
      "tasks": 1
@@ -17037,7 +17795,7 @@
    ],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "159f734180e2050e"
@@ -17048,6 +17806,9 @@
       ],
       [
        "00610fee74e55c25"
+      ],
+      [
+       "772e14b06ff72589"
       ],
       [
        "680cf322e1f7f19c"
@@ -17065,6 +17826,9 @@
        null
       ],
       [
+       2
+      ],
+      [
        null
       ]
      ],
@@ -17078,6 +17842,9 @@
       ],
       [
        "write 1"
+      ],
+      [
+       "choose 1"
       ],
       [
        "write 4"
@@ -17096,11 +17863,14 @@
       ],
       [
        0
+      ],
+      [
+       0
       ]
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "6c712e5acc5e1c36"
@@ -17111,6 +17881,9 @@
       ],
       [
        "7efe59db36863cf7"
+      ],
+      [
+       "5bfc69c33cc57a46"
       ],
       [
        "14f90c3e52ffc697"
@@ -17128,6 +17901,9 @@
        null
       ],
       [
+       0
+      ],
+      [
        null
       ]
      ],
@@ -17143,6 +17919,9 @@
        "write 1"
       ],
       [
+       "choose 1"
+      ],
+      [
        "write 4"
       ]
      ],
@@ -17152,6 +17931,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -17632,14 +18414,28 @@
     },
     {
      "part": 2,
+     "lesson": 3,
+     "title": "Read, Mark, and Fix What I Do Not Understand",
+     "type": "G3-957",
+     "tasks": 1
+    },
+    {
+     "part": 3,
      "lesson": 4,
+     "title": "Choose a Chapter Book and Keep a Reading Log",
+     "type": "G3-950",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 6,
      "title": "Discussion Rules: Gaining the Floor with Respect",
      "type": "G3-831",
      "tasks": 1
     },
     {
-     "part": 3,
-     "lesson": 5,
+     "part": 5,
+     "lesson": 7,
      "title": "Check, Stay on Topic, Link Your Comment",
      "type": "G3-832",
      "tasks": 1
@@ -17647,14 +18443,20 @@
    ],
    "notCovered": [
     1,
-    3
+    5
    ],
    "forms": {
     "A": {
-     "pages": 1,
+     "pages": 2,
      "cards": [
       [
        "d444eb79f91a7804"
+      ],
+      [
+       "da72328e8b1d2f81"
+      ],
+      [
+       "62575311a13881b8"
       ],
       [
        "89d4ca1f98d9bf4a"
@@ -17666,6 +18468,12 @@
      "pos": [
       [
        0
+      ],
+      [
+       2
+      ],
+      [
+       2
       ],
       [
        2
@@ -17683,9 +18491,21 @@
       ],
       [
        "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
       [
        0
       ],
@@ -17698,10 +18518,16 @@
      ]
     },
     "B": {
-     "pages": 1,
+     "pages": 2,
      "cards": [
       [
        "b2ea68d239eb1d4e"
+      ],
+      [
+       "ea45026291754758"
+      ],
+      [
+       "45c674a79933a9a3"
       ],
       [
        "7aa1f42026599af5"
@@ -17713,6 +18539,12 @@
      "pos": [
       [
        1
+      ],
+      [
+       1
+      ],
+      [
+       0
       ],
       [
        0
@@ -17730,9 +18562,21 @@
       ],
       [
        "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
       [
        0
       ],
@@ -18981,15 +19825,24 @@
     {
      "part": 6,
      "lesson": 6,
+     "title": "Pronoun Cases: She or Her, They or Them",
+     "type": "G3-962",
+     "tasks": 1
+    },
+    {
+     "part": 7,
+     "lesson": 7,
      "title": "Homophones: Their, There, They're, and More",
      "type": "G3-933",
      "tasks": 2
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    8
+   ],
    "forms": {
     "A": {
-     "pages": 3,
+     "pages": 4,
      "cards": [
       [
        "aa8e080913255f8b",
@@ -19012,6 +19865,9 @@
       [
        "abdfd7b50f3fb1cf",
        "9f6eacae4a21311e"
+      ],
+      [
+       "f8c252363a3ffc8f"
       ],
       [
        "d3fce742145f4bb4",
@@ -19042,6 +19898,9 @@
        null
       ],
       [
+       1
+      ],
+      [
        1,
        2
       ]
@@ -19068,6 +19927,9 @@
       [
        "write 1 ·one",
        "write 1 ·many"
+      ],
+      [
+       "choose 1"
       ],
       [
        "choose 1",
@@ -19098,13 +19960,16 @@
        0
       ],
       [
+       0
+      ],
+      [
        0,
        0
       ]
      ]
     },
     "B": {
-     "pages": 3,
+     "pages": 4,
      "cards": [
       [
        "d35fef683bd5286e",
@@ -19127,6 +19992,9 @@
       [
        "8ef9ef24712d3d86",
        "4bc498d37dd5b0d1"
+      ],
+      [
+       "4ec4e448156139d5"
       ],
       [
        "916eda15a46ffffa",
@@ -19157,6 +20025,9 @@
        null
       ],
       [
+       2
+      ],
+      [
        1,
        0
       ]
@@ -19185,6 +20056,9 @@
        "write 1 ·many"
       ],
       [
+       "choose 1"
+      ],
+      [
        "choose 1",
        "choose 1"
       ]
@@ -19210,6 +20084,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -19485,6 +20362,13 @@
      "title": "Endings That Wrap Up the Story",
      "type": "G3-837",
      "tasks": 1
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Write a Poem With Craft",
+     "type": "G3-961",
+     "tasks": 1
     }
    ],
    "notCovered": [
@@ -19512,6 +20396,9 @@
       ],
       [
        "494bc1987630e7cb"
+      ],
+      [
+       "978b968093a4d898"
       ]
      ],
      "pos": [
@@ -19533,6 +20420,9 @@
       ],
       [
        0
+      ],
+      [
+       1
       ]
      ],
      "kinds": [
@@ -19554,6 +20444,9 @@
       ],
       [
        "choose 1"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -19571,6 +20464,9 @@
       [
        0,
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -19599,6 +20495,9 @@
       ],
       [
        "0a6ec7ae762dc8db"
+      ],
+      [
+       "b70277db75e5f218"
       ]
      ],
      "pos": [
@@ -19617,6 +20516,9 @@
        0,
        0,
        0
+      ],
+      [
+       2
       ],
       [
        2
@@ -19641,6 +20543,9 @@
       ],
       [
        "choose 1"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -19662,12 +20567,15 @@
       ],
       [
        0
+      ],
+      [
+       0
       ]
      ]
     }
    },
    "writing": {
-    "part": 6,
+    "part": 7,
     "type": "G3-569",
     "level": 2,
     "taskA": "idea:hamster",
@@ -19715,58 +20623,25 @@
     },
     {
      "part": 2,
-     "lesson": 2,
+     "lesson": 3,
      "title": "Whose point of view?",
      "type": "G3-574",
      "tasks": 1
     },
     {
      "part": 3,
-     "lesson": 3,
-     "title": "Audience, Purpose, and Message",
-     "type": "G3-946",
-     "tasks": 1
-    },
-    {
-     "part": 4,
      "lesson": 4,
-     "title": "Literal and nonliteral language",
-     "type": "G3-576",
-     "tasks": 2
-    },
-    {
-     "part": 5,
-     "lesson": 5,
-     "title": "Voice and Hyperbole",
-     "type": "G3-947",
-     "tasks": 1
-    },
-    {
-     "part": 6,
-     "lesson": 6,
-     "title": "Two books by one author",
-     "type": "G3-577",
-     "tasks": 1
-    },
-    {
-     "part": 7,
-     "lesson": 7,
-     "title": "Two texts on one topic",
-     "type": "G3-579",
-     "tasks": 1
-    },
-    {
-     "part": 8,
-     "lesson": 8,
-     "title": "How the Picture Adds to the Words: Mood, Character, Setting",
-     "type": "G3-830",
+     "title": "First Person or Third Person?",
+     "type": "G3-960",
      "tasks": 1
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    2
+   ],
    "forms": {
     "A": {
-     "pages": 4,
+     "pages": 2,
      "cards": [
       [
        "53cc47d70f9baf38"
@@ -19775,44 +20650,12 @@
        "436ba5297de0d466"
       ],
       [
-       "c430732478a2da40"
-      ],
-      [
-       "dec0c19836cabf39",
-       "ac19e69e4d6c2409"
-      ],
-      [
-       "dc98837b2b950dfb"
-      ],
-      [
-       "80484d0f473f42a2"
-      ],
-      [
-       "868d59df99a8868f"
-      ],
-      [
-       "37cae65b412b53dc"
+       "541df2574a2a8e5b"
       ]
      ],
      "pos": [
       [
        1
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       null,
-       null
-      ],
-      [
-       0
-      ],
-      [
-       2
       ],
       [
        1
@@ -19830,19 +20673,50 @@
       ],
       [
        "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
       ],
       [
-       "write 2 ·N",
-       "write 2 ·L"
+       0
       ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "1e119144d5d86da9"
+      ],
+      [
+       "a2bd555ef9d8bbd8"
+      ],
+      [
+       "b87667943cf5924a"
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
       [
        "choose 1"
       ],
       [
        "choose 1"
-      ],
-      [
-       "choose 1 ·both"
       ],
       [
        "choose 1"
@@ -19857,9 +20731,151 @@
       ],
       [
        0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g3-authors-craft-and-comparing-texts",
+   "slug": "authors-craft-and-comparing-texts-grade-3-reading-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Audience, Purpose, and Message",
+     "type": "G3-946",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Literal and nonliteral language",
+     "type": "G3-576",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "An Author's Tools: Imagery, Similes, Sound Words",
+     "type": "G3-959",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Voice and Hyperbole",
+     "type": "G3-947",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Two books by one author",
+     "type": "G3-577",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Two texts on one topic",
+     "type": "G3-580",
+     "tasks": 1
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "How the Picture Adds to the Words: Mood, Character, Setting",
+     "type": "G3-830",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "c97164c5b973db4c"
+      ],
+      [
+       "3a83aca0e74fd723",
+       "1fdae881d60d4a35"
+      ],
+      [
+       "76deefccc5c6dcef"
+      ],
+      [
+       "a374e5efbbc86d37"
+      ],
+      [
+       "80484d0f473f42a2"
+      ],
+      [
+       "12d0ccac723d432f"
+      ],
+      [
+       "77e8fa9830e952d7"
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "write 2 ·N",
+       "write 2 ·L"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -19877,41 +20893,32 @@
      ]
     },
     "B": {
-     "pages": 4,
+     "pages": 3,
      "cards": [
       [
-       "1e119144d5d86da9"
+       "961e9d7ea2525bf0"
       ],
       [
-       "a2bd555ef9d8bbd8"
+       "7e82e8479c3d1a03",
+       "e91f47fbc4c8b82c"
       ],
       [
-       "88da9d333f43d91d"
+       "992f59e607afb77e"
       ],
       [
-       "72ac29572c05dddb",
-       "2e94ecafe3c6443e"
+       "420561420a62660f"
       ],
       [
-       "1fea0ecae36c5433"
+       "0af4327aaa072344"
       ],
       [
-       "498acf6626e8df4c"
+       "a3fb4d960b699295"
       ],
       [
-       "7cbe9355d407a8c4"
-      ],
-      [
-       "b2e3446d9c8a91a3"
+       "f82fc8ffe5eeb657"
       ]
      ],
      "pos": [
-      [
-       2
-      ],
-      [
-       0
-      ],
       [
        0
       ],
@@ -19920,10 +20927,13 @@
        null
       ],
       [
-       1
+       2
       ],
       [
-       1
+       2
+      ],
+      [
+       0
       ],
       [
        1
@@ -19933,12 +20943,6 @@
       ]
      ],
      "kinds": [
-      [
-       "choose 1"
-      ],
-      [
-       "choose 1"
-      ],
       [
        "choose 1"
       ],
@@ -19953,7 +20957,10 @@
        "choose 1"
       ],
       [
-       "choose 1 ·both"
+       "choose 1"
+      ],
+      [
+       "choose 1"
       ],
       [
        "choose 1"
@@ -19964,13 +20971,10 @@
        0
       ],
       [
-       0
-      ],
-      [
-       0
-      ],
-      [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -20004,27 +21008,34 @@
     {
      "part": 2,
      "lesson": 2,
+     "title": "Light Helps Us See",
+     "type": "K-898",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
      "title": "Safe Scientists",
      "type": "K-825",
      "tasks": 2
     },
     {
-     "part": 3,
-     "lesson": 3,
+     "part": 4,
+     "lesson": 4,
      "title": "Parts of My Body",
      "type": "K-354",
      "tasks": 2
     },
     {
-     "part": 4,
-     "lesson": 4,
+     "part": 5,
+     "lesson": 5,
      "title": "What Does a Body Need to Live?",
      "type": "K-687",
      "tasks": 2
     },
     {
-     "part": 5,
-     "lesson": 5,
+     "part": 6,
+     "lesson": 6,
      "title": "Living or Not Living?",
      "type": "K-201",
      "tasks": 2
@@ -20038,6 +21049,9 @@
       [
        "d0ce036fb1fa47f2",
        "3a635f812431eaaf"
+      ],
+      [
+       "7da426df7db68acf"
       ],
       [
        "76178eebdea97528",
@@ -20062,6 +21076,9 @@
        0
       ],
       [
+       1
+      ],
+      [
        2,
        0
       ],
@@ -20084,6 +21101,9 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "choose 1",
        "choose 1"
       ],
@@ -20103,6 +21123,9 @@
      "sizes": [
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -20131,6 +21154,9 @@
        "7088594fa1127423"
       ],
       [
+       "e79a00f976f13792"
+      ],
+      [
        "e23d9256b1673ace",
        "806f13ec976da47e"
       ],
@@ -20151,6 +21177,9 @@
       [
        1,
        0
+      ],
+      [
+       2
       ],
       [
        2,
@@ -20175,6 +21204,9 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "choose 1",
        "choose 1"
       ],
@@ -20194,6 +21226,9 @@
      "sizes": [
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -20705,6 +21740,13 @@
     {
      "part": 6,
      "lesson": 6,
+     "title": "What Does a Magnet Pull?",
+     "type": "K-897",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
      "title": "Good Science Listeners",
      "type": "K-827",
      "tasks": 1
@@ -20713,7 +21755,7 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 4,
+     "pages": 5,
      "cards": [
       [
        "c4c10bd2f6feed62",
@@ -20734,6 +21776,10 @@
       [
        "4779b350f58bce31",
        "1eded2d8a9a51c8b"
+      ],
+      [
+       "869f518701cbfabf",
+       "104bcbafbaa7861f"
       ],
       [
        "960c86ac6bf19205"
@@ -20761,6 +21807,10 @@
        0
       ],
       [
+       2,
+       0
+      ],
+      [
        1
       ]
      ],
@@ -20784,6 +21834,10 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ],
       [
        "choose 1"
@@ -20811,12 +21865,16 @@
        0
       ],
       [
+       0,
+       0
+      ],
+      [
        0
       ]
      ]
     },
     "B": {
-     "pages": 4,
+     "pages": 5,
      "cards": [
       [
        "a348eedfea261d2b",
@@ -20837,6 +21895,10 @@
       [
        "e747d17be0277e7b",
        "8dd9ed6c030e0ef3"
+      ],
+      [
+       "222e33443a7fc9df",
+       "c26f1b546b497b80"
       ],
       [
        "14625c00e5226bfb"
@@ -20864,6 +21926,10 @@
        1
       ],
       [
+       2,
+       0
+      ],
+      [
        0
       ]
      ],
@@ -20889,10 +21955,18 @@
        "one"
       ],
       [
+       "choose 1",
+       "choose 1"
+      ],
+      [
        "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -21378,13 +22452,20 @@
     {
      "part": 6,
      "lesson": 6,
+     "title": "We Use Rocks, Soil, and Water",
+     "type": "K-850",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
      "title": "Inventions That Help and Three Scientists",
      "type": "K-828",
      "tasks": 1
     },
     {
-     "part": 7,
-     "lesson": 7,
+     "part": 8,
+     "lesson": 8,
      "title": "Recycle, Reuse, and Keep Earth Clean",
      "type": "K-357",
      "tasks": 2
@@ -21416,6 +22497,10 @@
        "28b371d006d21813"
       ],
       [
+       "2367356ee0f66f46",
+       "2c66c13df5d2ce80"
+      ],
+      [
        "931612c4c9d1b4e5"
       ],
       [
@@ -21442,6 +22527,10 @@
       ],
       [
        0,
+       1
+      ],
+      [
+       2,
        1
       ],
       [
@@ -21474,6 +22563,10 @@
        "choose 1"
       ],
       [
+       "choose 1",
+       "choose 1"
+      ],
+      [
        "choose 1"
       ],
       [
@@ -21482,6 +22575,10 @@
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -21535,6 +22632,10 @@
        "76201a14c945704d"
       ],
       [
+       "cc0acc2989de2670",
+       "b6f4281fc3a36092"
+      ],
+      [
        "7956c0f0d50c3482"
       ],
       [
@@ -21562,6 +22663,10 @@
       [
        2,
        2
+      ],
+      [
+       2,
+       0
       ],
       [
        0
@@ -21593,6 +22698,10 @@
        "choose 1"
       ],
       [
+       "choose 1",
+       "choose 1"
+      ],
+      [
        "choose 1"
       ],
       [
@@ -21601,6 +22710,10 @@
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -21668,13 +22781,20 @@
     {
      "part": 5,
      "lesson": 5,
-     "title": "Making a New Friend",
-     "type": "K-807",
+     "title": "Everyone Learns in Their Own Way",
+     "type": "K-852",
      "tasks": 1
     },
     {
      "part": 6,
      "lesson": 6,
+     "title": "Making a New Friend",
+     "type": "K-807",
+     "tasks": 1
+    },
+    {
+     "part": 7,
+     "lesson": 7,
      "title": "My Space Bubble: Ask First",
      "type": "K-710",
      "tasks": 2
@@ -21702,6 +22822,9 @@
        "8bfe6093f0dc1df2"
       ],
       [
+       "f22f9f334b77e139"
+      ],
+      [
        "48b8ca31ca5eeb8d"
       ],
       [
@@ -21725,6 +22848,9 @@
       [
        2,
        1
+      ],
+      [
+       0
       ],
       [
        1
@@ -21755,6 +22881,9 @@
        "choose 1"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ]
@@ -21774,6 +22903,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -21805,6 +22937,9 @@
        "bc70e1b2b67c5f1b"
       ],
       [
+       "d718dd3a0013bb6c"
+      ],
+      [
        "1fb63b5de1f9debe"
       ],
       [
@@ -21828,6 +22963,9 @@
       [
        0,
        0
+      ],
+      [
+       1
       ],
       [
        0
@@ -21858,6 +22996,9 @@
        "choose 1"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ]
@@ -21877,6 +23018,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -21912,50 +23056,50 @@
     {
      "part": 3,
      "lesson": 3,
-     "title": "Bug Bites and Head Lice: Keep Them Away",
-     "type": "K-800",
+     "title": "How Germs Spread, How We Stop Them",
+     "type": "K-901",
      "tasks": 1
     },
     {
      "part": 4,
      "lesson": 4,
+     "title": "Bug Bites and Head Lice: Keep Them Away",
+     "type": "K-800",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 5,
      "title": "Everyday Foods and Sometimes Foods",
      "type": "K-203",
      "tasks": 2
     },
     {
-     "part": 5,
-     "lesson": 5,
-     "title": "Water and Just-Right Portions",
-     "type": "K-801",
-     "tasks": 1
-    },
-    {
      "part": 6,
      "lesson": 6,
-     "title": "Sleep and Play Help Me Grow",
-     "type": "K-706",
+     "title": "Foods That Help Me Grow",
+     "type": "K-853",
      "tasks": 2
     },
     {
      "part": 7,
      "lesson": 7,
-     "title": "Trusted Adults and Safe Places",
-     "type": "K-707",
-     "tasks": 2
+     "title": "Water and Just-Right Portions",
+     "type": "K-801",
+     "tasks": 1
     },
     {
      "part": 8,
      "lesson": 8,
-     "title": "What Makes a Grown-Up Trusted?",
-     "type": "K-773",
-     "tasks": 1
+     "title": "Sleep and Play Help Me Grow",
+     "type": "K-706",
+     "tasks": 2
     },
     {
      "part": 9,
      "lesson": 9,
-     "title": "Crossing the Street with a Grown-Up",
-     "type": "K-374",
+     "title": "Which Habit Will I Grow?",
+     "type": "G1-647",
      "tasks": 2
     }
    ],
@@ -21973,11 +23117,18 @@
        "a399afc7dea341fd"
       ],
       [
+       "44685aa528e5ab9d"
+      ],
+      [
        "9c38871a546f2912"
       ],
       [
        "7a3069e273e26e38",
        "47699f44ebd23824"
+      ],
+      [
+       "36f0ee992892c144",
+       "1a6a305beee498b8"
       ],
       [
        "d66971df575439e9"
@@ -21987,15 +23138,8 @@
        "bacdf486883fb92a"
       ],
       [
-       "60b305defd7aff0f",
-       "bbc076673f8baf70"
-      ],
-      [
-       "140e7232866ee403"
-      ],
-      [
-       "f1eeeb9986554421",
-       "890a17837d39fd33"
+       "974aaa0a140d030f",
+       "ec591b4467a38786"
       ]
      ],
      "pos": [
@@ -22008,11 +23152,18 @@
        2
       ],
       [
+       1
+      ],
+      [
        0
       ],
       [
        1,
        2
+      ],
+      [
+       0,
+       1
       ],
       [
        0
@@ -22022,15 +23173,8 @@
        2
       ],
       [
-       1,
-       2
-      ],
-      [
-       1
-      ],
-      [
        2,
-       0
+       1
       ]
      ],
      "kinds": [
@@ -22046,10 +23190,6 @@
        "choose 1"
       ],
       [
-       "one",
-       "one"
-      ],
-      [
        "choose 1"
       ],
       [
@@ -22057,11 +23197,15 @@
        "one"
       ],
       [
-       "one",
-       "one"
+       "choose 1",
+       "choose 1"
       ],
       [
        "choose 1"
+      ],
+      [
+       "one",
+       "one"
       ],
       [
        "one",
@@ -22081,10 +23225,6 @@
        0
       ],
       [
-       0,
-       0
-      ],
-      [
        0
       ],
       [
@@ -22096,6 +23236,10 @@
        0
       ],
       [
+       0
+      ],
+      [
+       0,
        0
       ],
       [
@@ -22116,11 +23260,18 @@
        "7d5d813bcb2df35d"
       ],
       [
+       "7df31c2a7e4a346c"
+      ],
+      [
        "0dcd7cae9add10cc"
       ],
       [
        "a96df7a803692bc2",
        "e20b29048902eb7f"
+      ],
+      [
+       "4e5fe9f5c8e5b2d1",
+       "268214d094a7dd37"
       ],
       [
        "98103aec14f1f01f"
@@ -22130,15 +23281,8 @@
        "6adebcb652f94fd2"
       ],
       [
-       "932b50d9b93462d6",
-       "1a4d440c9b0ed020"
-      ],
-      [
-       "922265d21a5b0caf"
-      ],
-      [
-       "2bcd636f4f77c115",
-       "6891b8ef099eaeb4"
+       "3e61e845463a3ba9",
+       "c283f8eeae56322b"
       ]
      ],
      "pos": [
@@ -22151,11 +23295,18 @@
        2
       ],
       [
+       0
+      ],
+      [
        1
       ],
       [
        1,
        0
+      ],
+      [
+       0,
+       2
       ],
       [
        2
@@ -22165,15 +23316,8 @@
        1
       ],
       [
-       1,
-       2
-      ],
-      [
-       2
-      ],
-      [
-       2,
-       0
+       0,
+       1
       ]
      ],
      "kinds": [
@@ -22189,10 +23333,6 @@
        "choose 1"
       ],
       [
-       "one",
-       "one"
-      ],
-      [
        "choose 1"
       ],
       [
@@ -22200,11 +23340,15 @@
        "one"
       ],
       [
-       "one",
-       "one"
+       "choose 1",
+       "choose 1"
       ],
       [
        "choose 1"
+      ],
+      [
+       "one",
+       "one"
       ],
       [
        "one",
@@ -22224,6 +23368,122 @@
        0
       ],
       [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "k-trusted-adults-and-staying-safe",
+   "slug": "trusted-adults-and-staying-safe-kindergarten-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Trusted Adults and Safe Places",
+     "type": "K-707",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "What Makes a Grown-Up Trusted?",
+     "type": "K-773",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Say No, Go Away, Tell",
+     "type": "G1-651",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Crossing the Street with a Grown-Up",
+     "type": "K-374",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "bbc076673f8baf70",
+       "1a4d440c9b0ed020"
+      ],
+      [
+       "edfc96f50da05a73"
+      ],
+      [
+       "4d0a3225798b2810",
+       "48e10931cbf18981"
+      ],
+      [
+       "a5f3dd88191f82d2",
+       "db439095ad790022"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
        0,
        0
       ],
@@ -22237,8 +23497,72 @@
       [
        0,
        0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "932b50d9b93462d6",
+       "60b305defd7aff0f"
       ],
       [
+       "3563a33df26f2371"
+      ],
+      [
+       "265e73675bbfa8cb",
+       "0efc07dd30a5cb00"
+      ],
+      [
+       "890a17837d39fd33",
+       "a36349770f0639cd"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       2
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
        0
       ],
       [
@@ -22292,15 +23616,29 @@
     {
      "part": 6,
      "lesson": 6,
+     "title": "Things That Can Hurt: Leave It, Tell a Grown-Up",
+     "type": "K-902",
+     "tasks": 1
+    },
+    {
+     "part": 7,
+     "lesson": 7,
      "title": "Bullying: Say Stop, Help and Tell",
      "type": "K-808",
+     "tasks": 1
+    },
+    {
+     "part": 8,
+     "lesson": 8,
+     "title": "A Screen Makes Me Feel Bad? Stop and Get Help",
+     "type": "K-854",
      "tasks": 1
     }
    ],
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "d56aa8d5717631a0"
@@ -22318,7 +23656,13 @@
        "2630a5e3fb7a0be5"
       ],
       [
+       "7af3dfc85b0539b9"
+      ],
+      [
        "6a26af090d7ecc72"
+      ],
+      [
+       "f7136346367d1d25"
       ]
      ],
      "pos": [
@@ -22339,6 +23683,12 @@
       ],
       [
        2
+      ],
+      [
+       2
+      ],
+      [
+       1
       ]
      ],
      "kinds": [
@@ -22359,9 +23709,21 @@
       ],
       [
        "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
       [
        0
       ],
@@ -22383,7 +23745,7 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "eb0b67b659f36296"
@@ -22401,7 +23763,13 @@
        "631eb58087050950"
       ],
       [
+       "526dc87bfde2ef24"
+      ],
+      [
        "d7697bd308f1ea73"
+      ],
+      [
+       "62d374104b6a6937"
       ]
      ],
      "pos": [
@@ -22421,7 +23789,13 @@
        1
       ],
       [
+       1
+      ],
+      [
        0
+      ],
+      [
+       2
       ]
      ],
      "kinds": [
@@ -22442,9 +23816,21 @@
       ],
       [
        "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
       [
        0
       ],
@@ -23653,13 +25039,20 @@
     {
      "part": 3,
      "lesson": 3,
+     "title": "Life Cycles: A Bird, a Mammal, and a Fish",
+     "type": "G1-900",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
      "title": "Like Their Parents, but Not Exactly",
      "type": "G1-640",
      "tasks": 2
     },
     {
-     "part": 4,
-     "lesson": 4,
+     "part": 5,
+     "lesson": 5,
      "title": "Young Plants and Grown Plants",
      "type": "G1-641",
      "tasks": 2
@@ -23677,6 +25070,9 @@
       [
        "9b5db9752a98513d",
        "457738510033d2ec"
+      ],
+      [
+       "6b52870edfb95bef"
       ],
       [
        "b40de0ca639f89bb",
@@ -23697,6 +25093,9 @@
        2
       ],
       [
+       1
+      ],
+      [
        0,
        1
       ],
@@ -23715,6 +25114,9 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -23730,6 +25132,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -23754,6 +25159,9 @@
        "3f53354c0f387c7a"
       ],
       [
+       "4ec05f1b9f5da1a6"
+      ],
+      [
        "dd70fe8de8c52cf5",
        "c6e9b8e77e64c310"
       ],
@@ -23769,6 +25177,9 @@
       ],
       [
        1,
+       0
+      ],
+      [
        0
       ],
       [
@@ -23790,6 +25201,9 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -23805,6 +25219,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -23834,56 +25251,43 @@
     {
      "part": 2,
      "lesson": 2,
-     "title": "Soil Detectives",
-     "type": "G1-874",
+     "title": "Sort by Shape, Color, Texture, Size, and Weight",
+     "type": "G1-898",
      "tasks": 1
     },
     {
      "part": 3,
      "lesson": 3,
-     "title": "Rocks, Soil, and Water Help Us",
-     "type": "G1-875",
+     "title": "Soil Detectives",
+     "type": "G1-874",
      "tasks": 1
     },
     {
      "part": 4,
      "lesson": 4,
-     "title": "Sink or Float? Predict and Test",
-     "type": "G1-204",
-     "tasks": 2
+     "title": "Rocks, Soil, and Water Help Us",
+     "type": "G1-875",
+     "tasks": 1
     },
     {
      "part": 5,
      "lesson": 5,
-     "title": "Design a Raft",
-     "type": "G1-642",
-     "tasks": 2
-    },
-    {
-     "part": 6,
-     "lesson": 6,
-     "title": "Test Two Rafts",
-     "type": "G1-643",
-     "tasks": 2
-    },
-    {
-     "part": 7,
-     "lesson": 7,
-     "title": "Listen for Evidence About Materials",
-     "type": "G1-869",
+     "title": "From a Puddle to the Ocean",
+     "type": "G1-899",
      "tasks": 1
     }
    ],
-   "notCovered": [
-    8
-   ],
+   "notCovered": [],
    "forms": {
     "A": {
-     "pages": 4,
+     "pages": 2,
      "cards": [
       [
        "3786b1f7411e9d0d",
        "9297596ec1fbbbb4"
+      ],
+      [
+       "cc05907a0bd17f82"
       ],
       [
        "ca1ed583acd59e71"
@@ -23892,19 +25296,7 @@
        "cf273ab5f5e0fccd"
       ],
       [
-       "d4e245df4b87280a",
-       "e3d540ad9d717729"
-      ],
-      [
-       "11c5e65d58188e50",
-       "6caef08602862444"
-      ],
-      [
-       "7337745e32e5daf2",
-       "9eeb225465c2990f"
-      ],
-      [
-       "0e30a76fb29b36a3"
+       "20055e5485d11212"
       ]
      ],
      "pos": [
@@ -23913,21 +25305,12 @@
        1
       ],
       [
+       2
+      ],
+      [
        1
       ],
       [
-       2
-      ],
-      [
-       0,
-       2
-      ],
-      [
-       2,
-       0
-      ],
-      [
-       1,
        2
       ],
       [
@@ -23946,16 +25329,7 @@
        "choose 1"
       ],
       [
-       "one",
-       "one"
-      ],
-      [
-       "one",
-       "one"
-      ],
-      [
-       "one",
-       "one"
+       "choose 1"
       ],
       [
        "choose 1"
@@ -23972,6 +25346,183 @@
       [
        0
       ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "0f75936857492cd9",
+       "0e2dc04758a59fce"
+      ],
+      [
+       "48d3ddb698574eb8"
+      ],
+      [
+       "e55ae57d6348eb4d"
+      ],
+      [
+       "7ad9287762ef6247"
+      ],
+      [
+       "aca6db0358315307"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g1-sink-float-and-rafts",
+   "slug": "sink-or-float-and-rafts-grade-1-science-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Sink or Float? Predict and Test",
+     "type": "G1-204",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Design a Raft",
+     "type": "G1-642",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Test Two Rafts",
+     "type": "G1-643",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Listen for Evidence About Materials",
+     "type": "G1-869",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "ff2e17cf1d3a153e",
+       "e9aacfa5d74b3a03"
+      ],
+      [
+       "84ef08eb07153434",
+       "05fecb312545531e"
+      ],
+      [
+       "7ca0f0bf6d745bf6",
+       "262b9798f26354a7"
+      ],
+      [
+       "843d830497cf360e"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
       [
        0,
        0
@@ -23990,72 +25541,42 @@
      ]
     },
     "B": {
-     "pages": 4,
+     "pages": 3,
      "cards": [
       [
-       "0f75936857492cd9",
-       "0e2dc04758a59fce"
-      ],
-      [
-       "e55ae57d6348eb4d"
-      ],
-      [
-       "7ad9287762ef6247"
-      ],
-      [
-       "254dc9d84916386e",
+       "95923e06cc39c9ff",
        "6df492a5b4aae96b"
       ],
       [
-       "482fe5e7010ae55c",
-       "854a1fcd48247d98"
+       "7ca0699430cfb042",
+       "592dc319d0fc2593"
       ],
       [
-       "b3167d4dc530e8b0",
-       "f9d53098eb83f4cf"
+       "ed25c4dcd5a02a62",
+       "b9eab09607356406"
       ],
       [
-       "9b19c9554c92570a"
+       "bfd1f66d605a2edb"
       ]
      ],
      "pos": [
       [
        2,
-       0
-      ],
-      [
-       0
-      ],
-      [
-       0
-      ],
-      [
-       0,
        1
       ],
       [
-       2,
+       1,
        0
       ],
       [
-       1,
+       2,
        2
       ],
       [
-       0
+       1
       ]
      ],
      "kinds": [
-      [
-       "one",
-       "one"
-      ],
-      [
-       "choose 1"
-      ],
-      [
-       "choose 1"
-      ],
       [
        "one",
        "one"
@@ -24073,16 +25594,6 @@
       ]
      ],
      "sizes": [
-      [
-       0,
-       0
-      ],
-      [
-       0
-      ],
-      [
-       0
-      ],
       [
        0,
        0
@@ -24144,13 +25655,22 @@
     },
     {
      "part": 6,
-     "lesson": 6,
+     "lesson": 7,
      "title": "Say No, Go Away, Tell a Trusted Adult",
      "type": "G1-651",
      "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 8,
+     "title": "Something Online Feels Wrong: How to Get Help",
+     "type": "G1-896",
+     "tasks": 1
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    6
+   ],
    "forms": {
     "A": {
      "pages": 5,
@@ -24177,6 +25697,9 @@
       [
        "5ea8113074194578",
        "4248a408edcde7ac"
+      ],
+      [
+       "7878b122c9103ab5"
       ]
      ],
      "pos": [
@@ -24202,6 +25725,9 @@
       [
        1,
        0
+      ],
+      [
+       2
       ]
      ],
      "kinds": [
@@ -24227,6 +25753,9 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -24251,6 +25780,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -24280,6 +25812,9 @@
       [
        "b0a76c5f50f5b730",
        "c50d8842c7db2c85"
+      ],
+      [
+       "aab7884705281a44"
       ]
      ],
      "pos": [
@@ -24305,6 +25840,9 @@
       [
        2,
        0
+      ],
+      [
+       1
       ]
      ],
      "kinds": [
@@ -24330,6 +25868,9 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -24354,6 +25895,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -24614,20 +26158,27 @@
     {
      "part": 5,
      "lesson": 5,
-     "title": "Ticks, Mosquitoes and Lice: Where They Are, How to Avoid Them",
-     "type": "G1-830",
+     "title": "How Germs Spread, and How Vaccines Help",
+     "type": "K-901",
      "tasks": 1
     },
     {
      "part": 6,
      "lesson": 6,
+     "title": "Ticks, Mosquitoes and Lice: Where They Are, How to Avoid Them",
+     "type": "G1-830",
+     "tasks": 1
+    },
+    {
+     "part": 7,
+     "lesson": 7,
      "title": "Helping a Friend Stay Healthy",
      "type": "G1-652",
      "tasks": 2
     },
     {
-     "part": 7,
-     "lesson": 7,
+     "part": 8,
+     "lesson": 8,
      "title": "Health Helpers at School and in Town",
      "type": "G1-648",
      "tasks": 2
@@ -24653,6 +26204,9 @@
       [
        "668884eb99d99c87",
        "cbbeadc331cd3c01"
+      ],
+      [
+       "5999c06cc7ec40dc"
       ],
       [
        "aee2276bc0c3190a"
@@ -24687,6 +26241,9 @@
        1
       ],
       [
+       1
+      ],
+      [
        0,
        1
       ],
@@ -24716,6 +26273,9 @@
        "choose 1"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -24739,6 +26299,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -24774,6 +26337,9 @@
        "d84f5d3121b24f67"
       ],
       [
+       "22094eb115eb5676"
+      ],
+      [
        "fb3348ac447865b9"
       ],
       [
@@ -24800,6 +26366,9 @@
       ],
       [
        2,
+       0
+      ],
+      [
        0
       ],
       [
@@ -24835,6 +26404,9 @@
        "choose 1"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -24858,6 +26430,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -24904,6 +26479,13 @@
     {
      "part": 4,
      "lesson": 4,
+     "title": "Health Messages in the Media: Eat Well, Move More",
+     "type": "G1-895",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 5,
      "title": "Common Food Allergies: Know Them, Respect Friends",
      "type": "G1-834",
      "tasks": 1
@@ -24926,6 +26508,9 @@
        "62a52df5fd16131a"
       ],
       [
+       "734251eeb55ac1a0"
+      ],
+      [
        "b3dfbdf5561957bb"
       ]
      ],
@@ -24940,6 +26525,9 @@
       [
        0,
        1
+      ],
+      [
+       2
       ],
       [
        2
@@ -24959,6 +26547,9 @@
       ],
       [
        "choose 1"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -24971,6 +26562,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -24993,6 +26587,9 @@
        "768d6601549d1266"
       ],
       [
+       "ffdc5b3244eb7872"
+      ],
+      [
        "de7a19654a01ebb1"
       ]
      ],
@@ -25007,6 +26604,9 @@
       [
        2,
        2
+      ],
+      [
+       0
       ],
       [
        0
@@ -25026,6 +26626,9 @@
       ],
       [
        "choose 1"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -25038,6 +26641,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -25062,48 +26668,55 @@
     {
      "part": 2,
      "lesson": 2,
+     "title": "Reduce, Reuse, Recycle",
+     "type": "G2-885",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
      "title": "Safe Material Tests",
      "type": "G2-850",
      "tasks": 1
     },
     {
-     "part": 3,
-     "lesson": 3,
+     "part": 4,
+     "lesson": 4,
      "title": "Describe It: Hard, Bendy, Rough, Soaks Up Water",
      "type": "G2-584",
      "tasks": 2
     },
     {
-     "part": 4,
-     "lesson": 4,
+     "part": 5,
+     "lesson": 5,
      "title": "Floating Facts: Shape the Clay",
      "type": "G2-382",
      "tasks": 2
     },
     {
-     "part": 5,
-     "lesson": 5,
+     "part": 6,
+     "lesson": 6,
      "title": "The Best Material for the Job",
      "type": "G2-585",
      "tasks": 2
     },
     {
-     "part": 6,
-     "lesson": 6,
+     "part": 7,
+     "lesson": 7,
      "title": "Materials That Solve Problems",
      "type": "G2-851",
      "tasks": 1
     },
     {
-     "part": 7,
-     "lesson": 7,
+     "part": 8,
+     "lesson": 8,
      "title": "Take It Apart, Build Something New",
      "type": "G2-586",
      "tasks": 2
     },
     {
-     "part": 8,
-     "lesson": 8,
+     "part": 9,
+     "lesson": 9,
      "title": "Natural or Human-Made",
      "type": "G2-852",
      "tasks": 1
@@ -25117,6 +26730,10 @@
       [
        "43c9e7bf42774896",
        "25afb056b5017ebd"
+      ],
+      [
+       "d23e2696561710b5",
+       "02fecc21753f2c91"
       ],
       [
        "9fe3b4d92e655ca9"
@@ -25150,6 +26767,10 @@
        2
       ],
       [
+       2,
+       1
+      ],
+      [
        0
       ],
       [
@@ -25181,6 +26802,10 @@
        "one"
       ],
       [
+       "choose 1",
+       "choose 1"
+      ],
+      [
        "choose 1"
       ],
       [
@@ -25207,6 +26832,10 @@
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -25246,6 +26875,10 @@
        "479cddfd723ea90f"
       ],
       [
+       "dc13fa4d7e060786",
+       "786ddd1bfbad7920"
+      ],
+      [
        "8c3be041108d968a"
       ],
       [
@@ -25275,6 +26908,10 @@
       [
        0,
        2
+      ],
+      [
+       2,
+       0
       ],
       [
        1
@@ -25308,6 +26945,10 @@
        "one"
       ],
       [
+       "choose 1",
+       "choose 1"
+      ],
+      [
        "choose 1"
       ],
       [
@@ -25334,6 +26975,10 @@
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -27009,20 +28654,27 @@
     {
      "part": 4,
      "lesson": 4,
-     "title": "Asthma, Diabetes and Epilepsy: Signs to Know",
-     "type": "G2-801",
+     "title": "Protect Your Five Senses",
+     "type": "G2-884",
      "tasks": 1
     },
     {
      "part": 5,
      "lesson": 5,
-     "title": "Signs of a Food Allergy Reaction",
-     "type": "G2-805",
+     "title": "Asthma, Diabetes and Epilepsy: Signs to Know",
+     "type": "G2-801",
      "tasks": 1
     },
     {
      "part": 6,
      "lesson": 6,
+     "title": "Signs of a Food Allergy Reaction",
+     "type": "G2-805",
+     "tasks": 1
+    },
+    {
+     "part": 7,
+     "lesson": 7,
      "title": "Stress: Positive and Negative Stressors",
      "type": "G2-807",
      "tasks": 1
@@ -27044,6 +28696,9 @@
        "bd63764566813ebe"
       ],
       [
+       "a1ff9d9ca5cca1ac"
+      ],
+      [
        "31dbe9e1bc7f4b81"
       ],
       [
@@ -27063,6 +28718,9 @@
       ],
       [
        0
+      ],
+      [
+       2
       ],
       [
        1
@@ -27093,11 +28751,17 @@
       ],
       [
        "choose 1"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -27131,6 +28795,9 @@
        "b64838742d4a046a"
       ],
       [
+       "fe696b29a774f29f"
+      ],
+      [
        "8302333c527ec483"
       ],
       [
@@ -27150,6 +28817,9 @@
       ],
       [
        2
+      ],
+      [
+       0
       ],
       [
        2
@@ -27180,11 +28850,17 @@
       ],
       [
        "choose 1"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -27647,20 +29323,22 @@
     },
     {
      "part": 5,
-     "lesson": 5,
+     "lesson": 6,
      "title": "Weapons: Don't Touch, Leave, Tell",
      "type": "G2-814",
      "tasks": 1
     },
     {
      "part": 6,
-     "lesson": 6,
+     "lesson": 7,
      "title": "Bullying: Its Harm, and Reporting or Tattling",
      "type": "G2-817",
      "tasks": 1
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    5
+   ],
    "forms": {
     "A": {
      "pages": 2,
@@ -29217,27 +30895,41 @@
     {
      "part": 4,
      "lesson": 4,
-     "title": "Migration, Hibernation, and Dormancy",
-     "type": "G3-924",
+     "title": "Drought and Flood: Thrive, Perish, or Move",
+     "type": "G3-963",
      "tasks": 1
     },
     {
      "part": 5,
      "lesson": 5,
+     "title": "Migration, Hibernation, and Dormancy",
+     "type": "G3-924",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "lesson": 6,
      "title": "Fossils Tell About Long Ago",
      "type": "G3-600",
      "tasks": 2
     },
     {
-     "part": 6,
-     "lesson": 6,
+     "part": 7,
+     "lesson": 7,
+     "title": "Fossils of Texas",
+     "type": "G3-964",
+     "tasks": 1
+    },
+    {
+     "part": 8,
+     "lesson": 8,
      "title": "When a Habitat Changes",
      "type": "G3-601",
      "tasks": 2
     },
     {
-     "part": 7,
-     "lesson": 7,
+     "part": 9,
+     "lesson": 9,
      "title": "Energy Flows in a Food Chain",
      "type": "G3-925",
      "tasks": 1
@@ -29246,7 +30938,7 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 5,
+     "pages": 6,
      "cards": [
       [
        "f0abd6ef47a7fe65",
@@ -29261,11 +30953,17 @@
        "b2d53e3bb13d4ef6"
       ],
       [
+       "c7d39c845b5723ef"
+      ],
+      [
        "db7ee9531a8df78b"
       ],
       [
        "426f04c46987c08d",
        "981784898166799f"
+      ],
+      [
+       "809867dde54ac7b3"
       ],
       [
        "5519b08210278ad9",
@@ -29292,8 +30990,14 @@
        0
       ],
       [
+       0
+      ],
+      [
        1,
        0
+      ],
+      [
+       2
       ],
       [
        1,
@@ -29320,8 +31024,14 @@
        "choose 1"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ],
       [
        "one",
@@ -29348,7 +31058,13 @@
        0
       ],
       [
+       0
+      ],
+      [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -29361,7 +31077,7 @@
      ]
     },
     "B": {
-     "pages": 5,
+     "pages": 6,
      "cards": [
       [
        "88c53d0780ba115e",
@@ -29376,11 +31092,17 @@
        "a07c0daa092b9d4c"
       ],
       [
+       "82a81616365bd664"
+      ],
+      [
        "f7c7a0efbef0b3bb"
       ],
       [
        "58c3e547fd83b611",
        "9b5a8d1e979191d7"
+      ],
+      [
+       "aedd371561464baa"
       ],
       [
        "e576b659caa66365",
@@ -29404,11 +31126,17 @@
        1
       ],
       [
+       2
+      ],
+      [
        1
       ],
       [
        1,
        0
+      ],
+      [
+       1
       ],
       [
        2,
@@ -29435,8 +31163,14 @@
        "choose 1"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ],
       [
        "one",
@@ -29463,7 +31197,13 @@
        0
       ],
       [
+       0
+      ],
+      [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -29803,27 +31543,15 @@
     {
      "part": 4,
      "lesson": 4,
-     "title": "Our Home Fire Escape Plan",
-     "type": "G3-607",
-     "tasks": 2
-    },
-    {
-     "part": 5,
-     "lesson": 5,
-     "title": "Who Can Help? Trusted Adults and Health Resources",
-     "type": "G3-608",
-     "tasks": 2
+     "title": "Say No to an Unhealthy Eating Choice",
+     "type": "G3-968",
+     "tasks": 1
     }
    ],
-   "notCovered": [
-    6,
-    7,
-    8,
-    9
-   ],
+   "notCovered": [],
    "forms": {
     "A": {
-     "pages": 5,
+     "pages": 3,
      "cards": [
       [
        "4ce0f9977d72fcf3",
@@ -29838,12 +31566,7 @@
        "947ce9f2b85b475c"
       ],
       [
-       "0c1a1ef853dfcfde",
-       "05633c756d854194"
-      ],
-      [
-       "49ee80a9f7f3e42a",
-       "f638d57ae059ff1a"
+       "a7451f5af2d6c625"
       ]
      ],
      "pos": [
@@ -29860,12 +31583,7 @@
        0
       ],
       [
-       2,
        1
-      ],
-      [
-       2,
-       0
       ]
      ],
      "kinds": [
@@ -29882,12 +31600,7 @@
        "one"
       ],
       [
-       "one",
-       "one"
-      ],
-      [
-       "one",
-       "one"
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -29904,17 +31617,12 @@
        0
       ],
       [
-       0,
-       0
-      ],
-      [
-       0,
        0
       ]
      ]
     },
     "B": {
-     "pages": 5,
+     "pages": 3,
      "cards": [
       [
        "395cda382ccf54b2",
@@ -29929,12 +31637,7 @@
        "12a068d9c72014a7"
       ],
       [
-       "70dd1672d410259d",
-       "fbecd68955f33719"
-      ],
-      [
-       "345a43ef0e5142af",
-       "b19c1a491fc27327"
+       "114e00d183adc269"
       ]
      ],
      "pos": [
@@ -29951,12 +31654,7 @@
        1
       ],
       [
-       2,
        0
-      ],
-      [
-       1,
-       1
       ]
      ],
      "kinds": [
@@ -29973,12 +31671,7 @@
        "one"
       ],
       [
-       "one",
-       "one"
-      ],
-      [
-       "one",
-       "one"
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -29995,11 +31688,152 @@
        0
       ],
       [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g3-ready-to-help-and-stop-bullying",
+   "slug": "ready-to-help-and-stop-bullying-grade-3-health-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Our Home Fire Escape Plan",
+     "type": "G3-607",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Who Can Help? Trusted Adults and Health Resources",
+     "type": "G3-608",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 7,
+     "title": "Respond to Bullying, in Person and Online",
+     "type": "G3-969",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "117815b8745cb7c9",
+       "2d2cb03b98157aa3"
+      ],
+      [
+       "80dd9156c12c5975",
+       "6e3d5549d1f4b5f7"
+      ],
+      [
+       "6fe393c0b1ff91c6"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
        0,
        0
       ],
       [
        0,
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "3c3b0e13317aae3f",
+       "d914b977c5830604"
+      ],
+      [
+       "f638d57ae059ff1a",
+       "4b3247482339c8fb"
+      ],
+      [
+       "aeb01d7493b8c19f"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -30052,33 +31886,12 @@
      "title": "Every Child Deserves Care: Needs, Safety and Telling",
      "type": "G3-881",
      "tasks": 1
-    },
-    {
-     "part": 7,
-     "lesson": 7,
-     "title": "Medicine: Proper Use and Misuse",
-     "type": "G3-875",
-     "tasks": 1
-    },
-    {
-     "part": 8,
-     "lesson": 8,
-     "title": "Body Systems and Refusal Skills",
-     "type": "G3-885",
-     "tasks": 1
-    },
-    {
-     "part": 9,
-     "lesson": 9,
-     "title": "Friends, Pressure and Saying No",
-     "type": "G3-876",
-     "tasks": 1
     }
    ],
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 3,
+     "pages": 2,
      "cards": [
       [
        "dab19b086ea8f538"
@@ -30097,15 +31910,6 @@
       ],
       [
        "c626d1357e9cd372"
-      ],
-      [
-       "98ff407377bb947a"
-      ],
-      [
-       "fbc384f4e31896e9"
-      ],
-      [
-       "9a015037d61733bd"
       ]
      ],
      "pos": [
@@ -30126,6 +31930,189 @@
       ],
       [
        0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "be0764661c9a7309"
+      ],
+      [
+       "1c8546605388cd17"
+      ],
+      [
+       "11c63f4236fa1f74"
+      ],
+      [
+       "8b4e0c263bcd1625"
+      ],
+      [
+       "1b298090859df876"
+      ],
+      [
+       "b1cfebf0ec10924a"
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g3-medicine-drugs-and-saying-no",
+   "slug": "medicine-drugs-and-saying-no-grade-3-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Medicine: Proper Use and Misuse",
+     "type": "G3-875",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Body Systems and Refusal Skills",
+     "type": "G3-885",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Harmful to How We Think, Feel, and Get Along",
+     "type": "G3-955",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Friends, Pressure and Saying No",
+     "type": "G3-876",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "86d3e799b638a12a"
+      ],
+      [
+       "0d19b7a277e33c12"
+      ],
+      [
+       "0a2f33f737b14c2b"
+      ],
+      [
+       "9a015037d61733bd"
+      ]
+     ],
+     "pos": [
+      [
+       1
       ],
       [
        2
@@ -30135,6 +32122,216 @@
       ],
       [
        2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "84c67ebe136e983d"
+      ],
+      [
+       "dbc3d9ccd067186c"
+      ],
+      [
+       "fcd3d2f622145637"
+      ],
+      [
+       "73beefce750b14b2"
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g3-wellness-and-health-care",
+   "slug": "wellness-and-health-care-grade-3-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "The Parts of Wellness",
+     "type": "G3-803",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "My Strengths and Supports",
+     "type": "G3-802",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Our Surroundings and Our Health",
+     "type": "G3-805",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Staying Healthy With Asthma or a Food Allergy",
+     "type": "G3-804",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "When to Get Health Care",
+     "type": "G3-806",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Handling Health Influences",
+     "type": "G3-807",
+     "tasks": 1
+    },
+    {
+     "part": 7,
+     "lesson": 8,
+     "title": "Can I Trust This Health Claim?",
+     "type": "G3-808",
+     "tasks": 1
+    },
+    {
+     "part": 8,
+     "lesson": 9,
+     "title": "Where to Get Health Information",
+     "type": "G3-870",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "6d0b82d02a0f702d"
+      ],
+      [
+       "e35272ac95e2c7af"
+      ],
+      [
+       "dd830ba480047d34"
+      ],
+      [
+       "78ba4bc58cd0aad8"
+      ],
+      [
+       "63372770a1b7f579"
+      ],
+      [
+       "0adedf8228efbf96"
+      ],
+      [
+       "8e60f4711b94ffc7"
+      ],
+      [
+       "e38e8189c10f58cc"
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       1
       ]
      ],
      "kinds": [
@@ -30161,15 +32358,9 @@
       ],
       [
        "choose 1"
-      ],
-      [
-       "choose 1"
       ]
      ],
      "sizes": [
-      [
-       0
-      ],
       [
        0
       ],
@@ -30200,45 +32391,33 @@
      "pages": 3,
      "cards": [
       [
-       "be0764661c9a7309"
+       "a559d332517e317b"
       ],
       [
-       "1c8546605388cd17"
+       "7567188aaec203c6"
       ],
       [
-       "11c63f4236fa1f74"
+       "0f648ffe030f2651"
       ],
       [
-       "8b4e0c263bcd1625"
+       "1a682206bd75a4ac"
       ],
       [
-       "1b298090859df876"
+       "fa681faba47473f3"
       ],
       [
-       "b1cfebf0ec10924a"
+       "52be8285f0b43d85"
       ],
       [
-       "86d3e799b638a12a"
+       "e7c26e19c5f5916f"
       ],
       [
-       "6cbde2bcf184a4c0"
-      ],
-      [
-       "4d60ee0d12ad4c46"
+       "52d9813534fa3bb6"
       ]
      ],
      "pos": [
       [
-       0
-      ],
-      [
-       0
-      ],
-      [
        2
-      ],
-      [
-       0
       ],
       [
        0
@@ -30250,10 +32429,16 @@
        1
       ],
       [
+       2
+      ],
+      [
+       2
+      ],
+      [
        0
       ],
       [
-       1
+       2
       ]
      ],
      "kinds": [
@@ -30280,15 +32465,9 @@
       ],
       [
        "choose 1"
-      ],
-      [
-       "choose 1"
       ]
      ],
      "sizes": [
-      [
-       0
-      ],
       [
        0
       ],
@@ -30346,6 +32525,13 @@
     {
      "part": 4,
      "lesson": 4,
+     "title": "Four Body Systems: Skeletal, Muscular, Circulatory, Respiratory",
+     "type": "G3-954",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 5,
      "title": "When Stress Helps: Focus, Energy, Drive",
      "type": "G3-874",
      "tasks": 1
@@ -30366,6 +32552,9 @@
        "e131046b9272235d"
       ],
       [
+       "7fbe65d2924c3b3a"
+      ],
+      [
        "9c239a442dfb3e42"
       ]
      ],
@@ -30375,6 +32564,9 @@
       ],
       [
        2
+      ],
+      [
+       0
       ],
       [
        0
@@ -30395,9 +32587,15 @@
       ],
       [
        "choose 1"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0
+      ],
       [
        0
       ],
@@ -30425,6 +32623,9 @@
        "cb39766451c60d8a"
       ],
       [
+       "bb0c50ec38490dfd"
+      ],
+      [
        "0565ac9fe3db0a3c"
       ]
      ],
@@ -30434,6 +32635,9 @@
       ],
       [
        1
+      ],
+      [
+       2
       ],
       [
        2
@@ -30454,9 +32658,295 @@
       ],
       [
        "choose 1"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g3-decisions-goals-speaking-up",
+   "slug": "healthy-decisions-goals-and-speaking-up-grade-3-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Quick Choice or Careful Decision?",
+     "type": "G3-817",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Decide Alone or Ask a Grown-Up?",
+     "type": "G3-818",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Health Decisions: Options and Outcomes",
+     "type": "G3-819",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Looking Back on a Decision",
+     "type": "G3-820",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Supports and Barriers to My Health Goal",
+     "type": "G3-809",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "When Should I Speak Up for Health?",
+     "type": "G3-810",
+     "tasks": 1
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Teaming Up to Speak Up for Health",
+     "type": "G3-811",
+     "tasks": 1
+    },
+    {
+     "part": 8,
+     "lesson": 8,
+     "title": "Speak Up for Health: Make a Message",
+     "type": "G3-812",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "f110c4387aa64e23"
+      ],
+      [
+       "f91480ca7e59765d"
+      ],
+      [
+       "3961a8160c9f5cac"
+      ],
+      [
+       "426f6698e0b5976c"
+      ],
+      [
+       "6ab06209a12e4499"
+      ],
+      [
+       "7ebaf9ae264bec0d"
+      ],
+      [
+       "1e454e8028dbde2e"
+      ],
+      [
+       "56a528d6536700f7"
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "06e38bcad5a228b9"
+      ],
+      [
+       "000e4e7f3a3c95d6"
+      ],
+      [
+       "10a5ec06d1407322"
+      ],
+      [
+       "c38517ea444c2883"
+      ],
+      [
+       "1d45965b4516d45d"
+      ],
+      [
+       "967843a0f3761740"
+      ],
+      [
+       "567fbeae942e20b0"
+      ],
+      [
+       "f60638445b651ebe"
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
       [
        0
       ],
@@ -30755,12 +33245,26 @@
      "title": "Long Ago and Today",
      "type": "K-716",
      "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "A Coin and a Letter: Sources About the Past",
+     "type": "G1-663",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Ask Someone Older: When You Were Little",
+     "type": "G1-657",
+     "tasks": 2
     }
    ],
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 3,
+     "pages": 5,
      "cards": [
       [
        "6a417be78e4a0b0b",
@@ -30777,6 +33281,14 @@
       [
        "7790cd026ca37067",
        "75502da1533fe174"
+      ],
+      [
+       "bf2aab49e0753243",
+       "77ee6fb7a883633f"
+      ],
+      [
+       "e81b64936c3ae5f8",
+       "1b68380e30b746e7"
       ]
      ],
      "pos": [
@@ -30794,6 +33306,14 @@
       ],
       [
        2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
        1
       ]
      ],
@@ -30813,9 +33333,25 @@
       [
        "one",
        "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -30835,7 +33371,7 @@
      ]
     },
     "B": {
-     "pages": 3,
+     "pages": 5,
      "cards": [
       [
        "bd9e1f485f207639",
@@ -30852,6 +33388,14 @@
       [
        "93f5440871703e08",
        "a0ab40791ef97ed1"
+      ],
+      [
+       "46537daa6bf91afe",
+       "8be7d384e544b28e"
+      ],
+      [
+       "17bc545be1113d45",
+       "7e7995ccfd39aec0"
       ]
      ],
      "pos": [
@@ -30869,6 +33413,14 @@
       ],
       [
        2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
        1
       ]
      ],
@@ -30888,9 +33440,25 @@
       [
        "one",
        "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -30957,12 +33525,19 @@
      "title": "Money From Work or a Gift",
      "type": "K-824",
      "tasks": 1
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Jobs and Earning Money",
+     "type": "G1-667",
+     "tasks": 2
     }
    ],
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 3,
+     "pages": 4,
      "cards": [
       [
        "695a6fd63d794d43",
@@ -30985,6 +33560,10 @@
       ],
       [
        "48def77030feffde"
+      ],
+      [
+       "28ee0c7e4e45584b",
+       "603f5fad19a91d70"
       ]
      ],
      "pos": [
@@ -31009,6 +33588,10 @@
       ],
       [
        2
+      ],
+      [
+       1,
+       0
       ]
      ],
      "kinds": [
@@ -31033,6 +33616,10 @@
       ],
       [
        "choose 1"
+      ],
+      [
+       "one",
+       "one"
       ]
      ],
      "sizes": [
@@ -31057,11 +33644,15 @@
       ],
       [
        0
+      ],
+      [
+       0,
+       0
       ]
      ]
     },
     "B": {
-     "pages": 3,
+     "pages": 4,
      "cards": [
       [
        "7dddad0b9ac7180a",
@@ -31084,6 +33675,10 @@
       ],
       [
        "4204ab199e698f3d"
+      ],
+      [
+       "45d937792e683cc2",
+       "705a21013010b36f"
       ]
      ],
      "pos": [
@@ -31108,6 +33703,10 @@
       ],
       [
        1
+      ],
+      [
+       1,
+       0
       ]
      ],
      "kinds": [
@@ -31132,6 +33731,10 @@
       ],
       [
        "choose 1"
+      ],
+      [
+       "one",
+       "one"
       ]
      ],
      "sizes": [
@@ -31155,6 +33758,10 @@
        0
       ],
       [
+       0
+      ],
+      [
+       0,
        0
       ]
      ]
@@ -31190,20 +33797,34 @@
     {
      "part": 4,
      "lesson": 4,
+     "title": "They Helped Shape Texas and Our Country",
+     "type": "K-851",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 5,
      "title": "Martin Luther King Jr.",
      "type": "K-720",
      "tasks": 2
     },
     {
-     "part": 5,
-     "lesson": 5,
+     "part": 6,
+     "lesson": 6,
      "title": "Fair for Everyone",
      "type": "K-721",
      "tasks": 2
     },
     {
-     "part": 6,
-     "lesson": 6,
+     "part": 7,
+     "lesson": 7,
+     "title": "Solve a Class Problem in Six Steps",
+     "type": "K-900",
+     "tasks": 1
+    },
+    {
+     "part": 8,
+     "lesson": 8,
      "title": "Our Class Vote",
      "type": "K-726",
      "tasks": 2
@@ -31212,7 +33833,7 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 4,
+     "pages": 5,
      "cards": [
       [
        "056ceb5c3ad7004b",
@@ -31225,12 +33846,18 @@
        "7e27ff17a94ad45e"
       ],
       [
+       "3359184be310d5a3"
+      ],
+      [
        "a3000dbb75150556",
        "a42ee487846e2cd1"
       ],
       [
        "5f49cd4e8e501dbf",
        "5ce8adea7eb70705"
+      ],
+      [
+       "01f00bf95f6c5439"
       ],
       [
        "6227fc326c93b056",
@@ -31249,12 +33876,18 @@
        1
       ],
       [
+       2
+      ],
+      [
        2,
        1
       ],
       [
        0,
        1
+      ],
+      [
+       0
       ],
       [
        0,
@@ -31273,12 +33906,18 @@
        "choose 1"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ],
       [
        "one",
@@ -31297,11 +33936,17 @@
        0
       ],
       [
+       0
+      ],
+      [
        0,
        0
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -31311,7 +33956,7 @@
      ]
     },
     "B": {
-     "pages": 4,
+     "pages": 5,
      "cards": [
       [
        "94fe055f51a352af",
@@ -31324,12 +33969,18 @@
        "c6eda45b4db7e7fe"
       ],
       [
+       "1751b0146b81d2a1"
+      ],
+      [
        "3b2236c5702ae84b",
        "bef61c830e44ae7c"
       ],
       [
        "7e3e4d38f981e976",
        "a47d638d216e14d0"
+      ],
+      [
+       "58c94df30121d7d4"
       ],
       [
        "ab0b8fe47ee53e2d",
@@ -31348,11 +33999,17 @@
        2
       ],
       [
+       1
+      ],
+      [
        2,
        0
       ],
       [
        0,
+       2
+      ],
+      [
        2
       ],
       [
@@ -31372,12 +34029,18 @@
        "choose 1"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ],
       [
        "one",
@@ -31396,11 +34059,17 @@
        0
       ],
       [
+       0
+      ],
+      [
        0,
        0
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -31426,20 +34095,27 @@
     {
      "part": 2,
      "lesson": 2,
+     "title": "What Is This Place Like?",
+     "type": "K-899",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
      "title": "A Map of a Neighborhood",
      "type": "K-723",
      "tasks": 2
     },
     {
-     "part": 3,
-     "lesson": 3,
+     "part": 4,
+     "lesson": 4,
      "title": "On Land, on Water, in the Air",
      "type": "K-210",
      "tasks": 2
     },
     {
-     "part": 4,
-     "lesson": 4,
+     "part": 5,
+     "lesson": 5,
      "title": "Hot Places, Cold Places",
      "type": "K-724",
      "tasks": 2
@@ -31453,6 +34129,9 @@
       [
        "9e796acfa82866e7",
        "f2f0e8031fb871f2"
+      ],
+      [
+       "4391f4152120c802"
       ],
       [
        "793e2f83dc4013c7",
@@ -31470,6 +34149,9 @@
      "pos": [
       [
        2,
+       1
+      ],
+      [
        1
       ],
       [
@@ -31491,6 +34173,9 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -31506,6 +34191,9 @@
      "sizes": [
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -31530,6 +34218,9 @@
        "fafb18d97da34d60"
       ],
       [
+       "ff6b1d104b93a848"
+      ],
+      [
        "7a55063708bf5cdf",
        "2cc423c4d0cbdef0"
       ],
@@ -31546,6 +34237,9 @@
       [
        2,
        1
+      ],
+      [
+       2
       ],
       [
        2,
@@ -31566,6 +34260,9 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -31581,6 +34278,9 @@
      "sizes": [
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -31621,13 +34321,20 @@
     {
      "part": 3,
      "lesson": 3,
+     "title": "Solve It in Six Steps: Good and Bad Ideas",
+     "type": "K-900",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
      "title": "Being a Good Citizen",
      "type": "G1-654",
      "tasks": 2
     },
     {
-     "part": 4,
-     "lesson": 4,
+     "part": 5,
+     "lesson": 5,
      "title": "Leaders and Their Jobs",
      "type": "G1-655",
      "tasks": 2
@@ -31647,6 +34354,9 @@
        "6045ee77d0868ea0"
       ],
       [
+       "843499aa5c1cc590"
+      ],
+      [
        "3832a4ac5ad5a274",
        "1a02106a9a1dd636"
       ],
@@ -31662,6 +34372,9 @@
       ],
       [
        2,
+       1
+      ],
+      [
        1
       ],
       [
@@ -31683,6 +34396,9 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -31698,6 +34414,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -31722,6 +34441,9 @@
        "78edce662a2ba643"
       ],
       [
+       "eb31b52bdc0380d5"
+      ],
+      [
        "cf66813ec777d02c",
        "8ee0b8e9f5fa9f9c"
       ],
@@ -31738,6 +34460,9 @@
       [
        2,
        0
+      ],
+      [
+       2
       ],
       [
        2,
@@ -31758,6 +34483,9 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -31773,6 +34501,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -32395,48 +35126,55 @@
     {
      "part": 2,
      "lesson": 2,
-     "title": "The Two Pledges and What They Mean",
-     "type": "G1-849",
+     "title": "Symbols of Texas and the United States",
+     "type": "G1-902",
      "tasks": 1
     },
     {
      "part": 3,
      "lesson": 3,
-     "title": "Anthems, Mottoes and Patriotic Customs",
-     "type": "G1-850",
+     "title": "The Two Pledges and What They Mean",
+     "type": "G1-849",
      "tasks": 1
     },
     {
      "part": 4,
      "lesson": 4,
+     "title": "Anthems, Mottoes and Patriotic Customs",
+     "type": "G1-850",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 5,
      "title": "George Washington and Abraham Lincoln",
      "type": "G1-663",
      "tasks": 2
     },
     {
-     "part": 5,
-     "lesson": 5,
+     "part": 6,
+     "lesson": 6,
      "title": "Sam Houston and George Washington",
      "type": "G1-848",
      "tasks": 1
     },
     {
-     "part": 6,
-     "lesson": 6,
+     "part": 7,
+     "lesson": 7,
      "title": "Why We Have the Fourth of July",
      "type": "G1-664",
      "tasks": 2
     },
     {
-     "part": 7,
-     "lesson": 7,
+     "part": 8,
+     "lesson": 8,
      "title": "People Who Made Life Fairer",
      "type": "G1-665",
      "tasks": 2
     },
     {
-     "part": 8,
-     "lesson": 8,
+     "part": 9,
+     "lesson": 9,
      "title": "What Folktales and Legends Tell Us",
      "type": "G1-851",
      "tasks": 1
@@ -32445,11 +35183,14 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 4,
+     "pages": 5,
      "cards": [
       [
        "24ee0a1b60481ea8",
        "4167925d4a6eda08"
+      ],
+      [
+       "17098bf2f5fa4304"
       ],
       [
        "eb1506ccb434580a"
@@ -32482,6 +35223,9 @@
        2
       ],
       [
+       2
+      ],
+      [
        1
       ],
       [
@@ -32510,6 +35254,9 @@
       [
        "one",
        "one"
+      ],
+      [
+       "choose 1"
       ],
       [
        "choose 1"
@@ -32548,6 +35295,9 @@
        0
       ],
       [
+       0
+      ],
+      [
        0,
        0
       ],
@@ -32568,11 +35318,14 @@
      ]
     },
     "B": {
-     "pages": 4,
+     "pages": 5,
      "cards": [
       [
        "9631f88515d128b7",
        "3ea1d8de60c30bcd"
+      ],
+      [
+       "d32456c278dba096"
       ],
       [
        "10236684dd039b0b"
@@ -32605,6 +35358,9 @@
        0
       ],
       [
+       1
+      ],
+      [
        0
       ],
       [
@@ -32641,6 +35397,9 @@
        "choose 1"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -32662,6 +35421,9 @@
      "sizes": [
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -32728,13 +35490,20 @@
     {
      "part": 5,
      "lesson": 5,
+     "title": "Choices When We Buy",
+     "type": "G1-901",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "lesson": 6,
      "title": "Saving for a Goal",
      "type": "G1-668",
      "tasks": 2
     },
     {
-     "part": 6,
-     "lesson": 6,
+     "part": 7,
+     "lesson": 7,
      "title": "Spend, Save, or Give",
      "type": "G1-864",
      "tasks": 1
@@ -32761,6 +35530,9 @@
        "548895d2aea390ac"
       ],
       [
+       "6b4a761644915374"
+      ],
+      [
        "af64fbf233f78fe9",
        "2e21c727a6307812"
       ],
@@ -32783,6 +35555,9 @@
       [
        1,
        2
+      ],
+      [
+       1
       ],
       [
        1,
@@ -32809,6 +35584,9 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -32830,6 +35608,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -32860,6 +35641,9 @@
        "4837839b7a7eb1da"
       ],
       [
+       "1f3f5b38bfcd2d0c"
+      ],
+      [
        "d3b6b1067de93f29",
        "defe0d03fb9ee458"
       ],
@@ -32881,6 +35665,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -32908,6 +35695,9 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -32929,6 +35719,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -32957,41 +35750,48 @@
     {
      "part": 2,
      "lesson": 3,
+     "title": "Solve It in Six Steps: Write the Plan",
+     "type": "K-900",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 4,
      "title": "Laws in Our Community",
      "type": "G2-615",
      "tasks": 2
     },
     {
-     "part": 3,
-     "lesson": 4,
+     "part": 4,
+     "lesson": 5,
      "title": "Local, State and National Government",
      "type": "G2-616",
      "tasks": 2
     },
     {
-     "part": 4,
-     "lesson": 5,
+     "part": 5,
+     "lesson": 6,
      "title": "Mayor, Governor and President: Elected or Appointed",
      "type": "G2-822",
      "tasks": 1
     },
     {
-     "part": 5,
-     "lesson": 6,
+     "part": 6,
+     "lesson": 7,
      "title": "Services Our Government Provides",
      "type": "G2-617",
      "tasks": 2
     },
     {
-     "part": 6,
-     "lesson": 7,
+     "part": 7,
+     "lesson": 8,
      "title": "Who Does What? Working Together in Town",
      "type": "G2-757",
      "tasks": 2
     },
     {
-     "part": 7,
-     "lesson": 8,
+     "part": 8,
+     "lesson": 9,
      "title": "Good Citizens Serve the Community",
      "type": "G2-823",
      "tasks": 1
@@ -33007,6 +35807,9 @@
       [
        "c546a93d3ab71119",
        "4991afb5cec41631"
+      ],
+      [
+       "a4ba236a15a2f9f0"
       ],
       [
        "54c03a9c660a3040",
@@ -33037,6 +35840,9 @@
        0
       ],
       [
+       1
+      ],
+      [
        2,
        0
       ],
@@ -33065,6 +35871,9 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -33090,6 +35899,9 @@
      "sizes": [
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -33124,6 +35936,9 @@
        "660a456ac1cae72a"
       ],
       [
+       "b3b4d797db577e99"
+      ],
+      [
        "f959e01e797c9e99",
        "a3b09ad3059afd25"
       ],
@@ -33150,6 +35965,9 @@
       [
        1,
        2
+      ],
+      [
+       0
       ],
       [
        2,
@@ -33180,6 +35998,9 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ],
@@ -33205,6 +36026,9 @@
      "sizes": [
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -33265,10 +36089,18 @@
      "title": "Symbols of Freedom, Individualism and Inventiveness",
      "type": "G2-827",
      "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "State and National Symbols, Birds, and Flowers",
+     "type": "G1-902",
+     "tasks": 1
     }
    ],
    "notCovered": [
-    1
+    1,
+    7
    ],
    "forms": {
     "A": {
@@ -33285,6 +36117,9 @@
       ],
       [
        "12c7119ebd5c68b2"
+      ],
+      [
+       "39330a0dc0fe192b"
       ]
      ],
      "pos": [
@@ -33296,6 +36131,9 @@
       ],
       [
        0
+      ],
+      [
+       2
       ],
       [
        2
@@ -33313,9 +36151,15 @@
       ],
       [
        "choose 1"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0
+      ],
       [
        0
       ],
@@ -33344,6 +36188,9 @@
       ],
       [
        "ec92b56e09d932bb"
+      ],
+      [
+       "8a511e946fb65e9d"
       ]
      ],
      "pos": [
@@ -33358,6 +36205,9 @@
       ],
       [
        0
+      ],
+      [
+       1
       ]
      ],
      "kinds": [
@@ -33372,9 +36222,15 @@
       ],
       [
        "choose 1"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0
+      ],
       [
        0
       ],
@@ -33434,6 +36290,20 @@
     {
      "part": 6,
      "lesson": 6,
+     "title": "People Change the Land",
+     "type": "G2-886",
+     "tasks": 1
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Conserve and Replenish Earth's Resources",
+     "type": "G2-885",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "lesson": 8,
      "title": "When Disaster Strikes",
      "type": "G2-619",
      "tasks": 2
@@ -33463,6 +36333,13 @@
        "5cbc95b7e590ee03"
       ],
       [
+       "5a1407c235571af9"
+      ],
+      [
+       "6beb16e7a0ff180b",
+       "f8524fa65cc60366"
+      ],
+      [
        "349ac22c7f6ceecf",
        "d276b89591873db5"
       ]
@@ -33485,6 +36362,13 @@
       [
        1,
        2
+      ],
+      [
+       2
+      ],
+      [
+       2,
+       0
       ],
       [
        2,
@@ -33511,6 +36395,13 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ]
@@ -33528,6 +36419,13 @@
       ],
       [
        0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -33562,6 +36460,13 @@
        "933b18ea7d7c93d7"
       ],
       [
+       "6ac6534051e1795d"
+      ],
+      [
+       "0cde2cdc7766eab5",
+       "712b39fb39151e54"
+      ],
+      [
        "626cee9a98b4ebaa",
        "027215557c867b8f"
       ]
@@ -33584,6 +36489,13 @@
       [
        0,
        2
+      ],
+      [
+       1
+      ],
+      [
+       2,
+       0
       ],
       [
        2,
@@ -33610,6 +36522,13 @@
        "one"
       ],
       [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
        "one",
        "one"
       ]
@@ -33627,6 +36546,13 @@
       ],
       [
        0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -34912,43 +37838,15 @@
     {
      "part": 5,
      "lesson": 5,
-     "title": "How Communities Meet Their Needs",
-     "type": "G3-900",
-     "tasks": 1
-    },
-    {
-     "part": 6,
-     "lesson": 6,
-     "title": "Towns Grow Near Resources",
-     "type": "G3-618",
-     "tasks": 2
-    },
-    {
-     "part": 7,
-     "lesson": 7,
-     "title": "How People Live With the Land",
-     "type": "G3-795",
-     "tasks": 2
-    },
-    {
-     "part": 8,
-     "lesson": 8,
-     "title": "Why Climates Differ Around the World",
-     "type": "G3-796",
-     "tasks": 2
-    },
-    {
-     "part": 9,
-     "lesson": 9,
-     "title": "Map and Photos: Why Each Place Looks That Way",
-     "type": "G3-842",
+     "title": "How People, Goods, and Ideas Move",
+     "type": "G3-967",
      "tasks": 1
     }
    ],
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 7,
+     "pages": 4,
      "cards": [
       [
        "ba2450a735c5a5e5",
@@ -34967,22 +37865,7 @@
        "8dd99a36718d767e"
       ],
       [
-       "99102f6e9b097bba"
-      ],
-      [
-       "4ae793872d844815",
-       "93a5d5ec215c22b2"
-      ],
-      [
-       "e6e3f150a3aa980b",
-       "67030e4b08ca21ff"
-      ],
-      [
-       "e77e1f2e333fe1d5",
-       "cc21e550f404bc33"
-      ],
-      [
-       "2eef24d63dd99553"
+       "5ac22ac9af25a15e"
       ]
      ],
      "pos": [
@@ -35003,22 +37886,7 @@
        1
       ],
       [
-       0
-      ],
-      [
-       2,
-       1
-      ],
-      [
-       2,
-       1
-      ],
-      [
-       2,
-       1
-      ],
-      [
-       1
+       2
       ]
      ],
      "kinds": [
@@ -35040,41 +37908,11 @@
       ],
       [
        "choose 1"
-      ],
-      [
-       "one",
-       "one"
-      ],
-      [
-       "one",
-       "one"
-      ],
-      [
-       "one",
-       "one"
-      ],
-      [
-       "choose 1"
       ]
      ],
      "sizes": [
       [
        0,
-       0
-      ],
-      [
-       0,
-       0
-      ],
-      [
-       0,
-       0
-      ],
-      [
-       0,
-       0
-      ],
-      [
        0
       ],
       [
@@ -35095,7 +37933,7 @@
      ]
     },
     "B": {
-     "pages": 7,
+     "pages": 4,
      "cards": [
       [
        "fbbbd41f9b6768c8",
@@ -35114,22 +37952,7 @@
        "4ded7c413d569db9"
       ],
       [
-       "c9492a0cc7fbe42f"
-      ],
-      [
-       "932e6c7d6482440a",
-       "73ea44c4d38684b5"
-      ],
-      [
-       "dfb76a2e322c3cd6",
-       "98bd922bdeda96fb"
-      ],
-      [
-       "efb7e31221f4b91c",
-       "1acb8d93482d748d"
-      ],
-      [
-       "49d7bff239a60c9b"
+       "eb3711666998e7aa"
       ]
      ],
      "pos": [
@@ -35150,21 +37973,6 @@
        0
       ],
       [
-       2
-      ],
-      [
-       0,
-       1
-      ],
-      [
-       0,
-       0
-      ],
-      [
-       0,
-       1
-      ],
-      [
        0
       ]
      ],
@@ -35172,21 +37980,6 @@
       [
        "one",
        "one"
-      ],
-      [
-       "one",
-       "one"
-      ],
-      [
-       "one",
-       "one"
-      ],
-      [
-       "one",
-       "one"
-      ],
-      [
-       "choose 1"
       ],
       [
        "one",
@@ -35223,6 +38016,151 @@
       ],
       [
        0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g3-land-resources-and-ways-of-life",
+   "slug": "land-resources-and-ways-of-life-grade-3-social-studies-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "How Communities Meet Their Needs",
+     "type": "G3-900",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Towns Grow Near Resources",
+     "type": "G3-618",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "How People Live With the Land",
+     "type": "G3-795",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "People Adapt to or Modify the Land",
+     "type": "G3-965",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "How Changing the Land Shapes a Place",
+     "type": "G2-886",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Why Climates Differ Around the World",
+     "type": "G3-796",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Map and Photos: Why Each Place Looks That Way",
+     "type": "G3-842",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "73bce0c010c75ce0"
+      ],
+      [
+       "7638f97764187554",
+       "990a8dae2d2e9d49"
+      ],
+      [
+       "1257734d28f82f17",
+       "0be48d064e086b2c"
+      ],
+      [
+       "970daec30c9a7bfe"
+      ],
+      [
+       "3575a4f7f498d7b0"
+      ],
+      [
+       "a730013a1b7e2a37",
+       "1e67d5dd3189127a"
+      ],
+      [
+       "a98be67fbdd1f0cd"
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
       ],
       [
        0,
@@ -35230,6 +38168,119 @@
       ],
       [
        0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "10bc67ce6e7e41fe"
+      ],
+      [
+       "3d97844e26c6476f",
+       "c3e3fe8c06b6d676"
+      ],
+      [
+       "468c767426174e66",
+       "d03d38cc3c657e1e"
+      ],
+      [
+       "35b9d4be7bd26036"
+      ],
+      [
+       "8065cb9a9bf079b1"
+      ],
+      [
+       "511cf6d1d3c7f2f4",
+       "758cc0cb10f3aef3"
+      ],
+      [
+       "5c2d32d722cb2b42"
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
        0
       ],
       [
@@ -35565,41 +38616,6 @@
      "title": "Life Then and Now",
      "type": "G3-626",
      "tasks": 2
-    },
-    {
-     "part": 4,
-     "lesson": 5,
-     "title": "Community Builders: L'Enfant, Banneker, Franklin and Boone",
-     "type": "G3-890",
-     "tasks": 1
-    },
-    {
-     "part": 5,
-     "lesson": 6,
-     "title": "Breakthroughs: Computers, Pasteurization and Vaccines",
-     "type": "G3-892",
-     "tasks": 1
-    },
-    {
-     "part": 6,
-     "lesson": 7,
-     "title": "Resources and Jobs in Our Community",
-     "type": "G3-627",
-     "tasks": 2
-    },
-    {
-     "part": 7,
-     "lesson": 8,
-     "title": "Causes and Effects in a Town's History",
-     "type": "G3-628",
-     "tasks": 2
-    },
-    {
-     "part": 8,
-     "lesson": 9,
-     "title": "Cultural Celebrations Compared",
-     "type": "G3-891",
-     "tasks": 1
     }
    ],
    "notCovered": [
@@ -35607,7 +38623,7 @@
    ],
    "forms": {
     "A": {
-     "pages": 5,
+     "pages": 3,
      "cards": [
       [
        "8b5bfbf0585c3ea2",
@@ -35620,23 +38636,6 @@
       [
        "81cc76ebeaabcea8",
        "88a1942200038a45"
-      ],
-      [
-       "fb2516e33f842991"
-      ],
-      [
-       "4e57680d9ea4ec06"
-      ],
-      [
-       "25e4ed660be62610",
-       "bc1f1bf225924081"
-      ],
-      [
-       "c273a00a6119a65b",
-       "4e5c76e5fc8b6988"
-      ],
-      [
-       "ce3bb6db510cf02e"
       ]
      ],
      "pos": [
@@ -35651,23 +38650,6 @@
       [
        0,
        2
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       1,
-       2
-      ],
-      [
-       1,
-       2
-      ],
-      [
-       2
       ]
      ],
      "kinds": [
@@ -35682,23 +38664,6 @@
       [
        "one",
        "one"
-      ],
-      [
-       "choose 1"
-      ],
-      [
-       "choose 1"
-      ],
-      [
-       "one",
-       "one"
-      ],
-      [
-       "one",
-       "one"
-      ],
-      [
-       "choose 1"
       ]
      ],
      "sizes": [
@@ -35713,28 +38678,11 @@
       [
        0,
        0
-      ],
-      [
-       0
-      ],
-      [
-       0
-      ],
-      [
-       0,
-       0
-      ],
-      [
-       0,
-       0
-      ],
-      [
-       0
       ]
      ]
     },
     "B": {
-     "pages": 5,
+     "pages": 3,
      "cards": [
       [
        "4b6562ecfd791cc8",
@@ -35747,23 +38695,6 @@
       [
        "78405bf9b1908d61",
        "2432d1ea8ae3bfa6"
-      ],
-      [
-       "90ae33ded3cd7951"
-      ],
-      [
-       "5f02f0579305832e"
-      ],
-      [
-       "a47b8f6e2e1fdec8",
-       "7523fc194feabee8"
-      ],
-      [
-       "1e2817d78152eb1c",
-       "1adc1bbc9ef5bdf2"
-      ],
-      [
-       "6e2b8efd07931eab"
       ]
      ],
      "pos": [
@@ -35778,23 +38709,6 @@
       [
        0,
        2
-      ],
-      [
-       0
-      ],
-      [
-       0
-      ],
-      [
-       0,
-       2
-      ],
-      [
-       0,
-       2
-      ],
-      [
-       0
       ]
      ],
      "kinds": [
@@ -35809,23 +38723,6 @@
       [
        "one",
        "one"
-      ],
-      [
-       "choose 1"
-      ],
-      [
-       "choose 1"
-      ],
-      [
-       "one",
-       "one"
-      ],
-      [
-       "one",
-       "one"
-      ],
-      [
-       "choose 1"
       ]
      ],
      "sizes": [
@@ -35840,6 +38737,148 @@
       [
        0,
        0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g3-community-builders-and-heritage",
+   "slug": "community-builders-and-heritage-grade-3-social-studies-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Community Builders: L'Enfant, Banneker, Franklin and Boone",
+     "type": "G3-890",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Why People Formed Communities",
+     "type": "G3-966",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Breakthroughs: Computers, Pasteurization and Vaccines",
+     "type": "G3-892",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Resources and Jobs in Our Community",
+     "type": "G3-627",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Causes and Effects in a Town's History",
+     "type": "G3-628",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Cultural Celebrations Compared",
+     "type": "G3-891",
+     "tasks": 1
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Writers and Artists of Our Heritage",
+     "type": "G3-952",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "1fe82a49bec25226"
+      ],
+      [
+       "ab07409b2f1efcc5"
+      ],
+      [
+       "4e57680d9ea4ec06"
+      ],
+      [
+       "de5dad712ca20caa",
+       "46c7d1069f2aaf4b"
+      ],
+      [
+       "f88df385df7ff17e",
+       "06729dfd090172ef"
+      ],
+      [
+       "60ab4956d9ecbed8"
+      ],
+      [
+       "b53dd0c17356ac04"
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
       ],
       [
        0
@@ -35853,6 +38892,112 @@
       ],
       [
        0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "7aaffeec2ef53bb6"
+      ],
+      [
+       "d9a228fa22407f80"
+      ],
+      [
+       "2478c154ce67afac"
+      ],
+      [
+       "c8d2568b0081aebe",
+       "0fc11f9773b557a1"
+      ],
+      [
+       "860941555306aad4",
+       "decb389bbd7d7995"
+      ],
+      [
+       "f6b04d3eb2dd5648"
+      ],
+      [
+       "caae777e1a0f1d9a"
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
        0
       ],
       [

@@ -282,6 +282,40 @@
        "type": "K-637"
       }
      ]
+    },
+    {
+     "unit": "k-counting-to-100-and-coins",
+     "lesson": "K:count-forward-missing#start-at-any-number",
+     "n": 3,
+     "title": "Start at any number and count on",
+     "type": "K-632",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:skip-counting#count-by-tens-to-100",
+       "n": 4,
+       "title": "Count by tens to 100",
+       "type": "G1-123"
+      },
+      {
+       "lesson": "K:name-the-coins",
+       "n": 5,
+       "title": "Name the Coins: Penny, Nickel, Dime, Quarter",
+       "type": "K-849"
+      },
+      {
+       "lesson": "1:hundreds-chart#count-to-50",
+       "n": 1,
+       "title": "Count to 50",
+       "type": "K-633"
+      },
+      {
+       "lesson": "1:hundreds-chart#count-to-100",
+       "n": 2,
+       "title": "Count to 100 on the hundreds chart",
+       "type": "G1-129"
+      }
+     ]
     }
    ]
   },
@@ -523,8 +557,8 @@
     }
    ],
    "taughtBy": {
-    "half": 75,
-    "of": 150,
+    "half": 77.5,
+    "of": 155,
     "units": [
      {
       "unit": "k-position-size-patterns",
@@ -633,15 +667,21 @@
     },
     {
      "unit": "k-how-books-and-print-work",
-     "lesson": "K:spoken-written-words",
+     "lesson": "K:letter-or-word",
      "n": 3,
-     "title": "One spoken word, one written word",
+     "title": "Letter or Word?",
      "type": "K-669",
      "rank": 1,
      "alts": [
       {
-       "lesson": "K:spaces-between-words",
+       "lesson": "K:spoken-written-words",
        "n": 4,
+       "title": "One spoken word, one written word",
+       "type": "K-669"
+      },
+      {
+       "lesson": "K:spaces-between-words",
+       "n": 5,
        "title": "Spaces between words: count the words",
        "type": "K-671"
       },
@@ -659,7 +699,7 @@
       },
       {
        "lesson": "K:books-screens-sounds",
-       "n": 5,
+       "n": 6,
        "title": "Books, Screens, and Sounds: What Each Text Uses",
        "type": "K-845"
       }
@@ -667,28 +707,50 @@
     },
     {
      "unit": "k-hearing-sounds-in-words",
+     "lesson": "K:count-syllables",
+     "n": 3,
+     "title": "Clap the syllables",
+     "type": "K-233",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:syllable-blend-take-away-swap",
+       "n": 4,
+       "title": "Syllable Play: Put Together, Take Away, Swap",
+       "type": "K-836"
+      },
+      {
+       "lesson": "K:how-many-words",
+       "n": 2,
+       "title": "How Many Words? Listen, Clap, and Count",
+       "type": "K-835"
+      }
+     ]
+    },
+    {
+     "unit": "k-first-sounds-and-sound-boxes",
      "lesson": "K:sound-position",
-     "n": 7,
+     "n": 2,
      "title": "Ending sounds and middle sounds",
      "type": "K-226",
      "rank": null,
-     "placed": "[Stage C-2, core skills, 2026-11-22] By the end of Kindergarten the sounds of a word (RF.K.2.d) count more than its syllables: the part asks ending and middle sounds.",
+     "placed": "[Stage C-2, core skills, 2026-11-22] By the end of Kindergarten the sounds of a word (RF.K.2.d) count more than its syllables: the part asks ending and middle sounds. (2026-12-16: these lessons moved to the split unit k-first-sounds-and-sound-boxes.)",
      "alts": [
       {
        "lesson": "K:segment-phonemes",
-       "n": 8,
+       "n": 3,
        "title": "Say it slowly: one sound, one box",
        "type": "K-329"
       },
       {
        "lesson": "K:cvc-build",
-       "n": 9,
+       "n": 5,
        "title": "Build the word",
        "type": "K-231"
       },
       {
        "lesson": "K:beginning-sounds",
-       "n": 6,
+       "n": 1,
        "title": "Beginning sounds",
        "type": "K-221"
       }
@@ -733,7 +795,7 @@
       },
       {
        "lesson": "K:digraphs-k",
-       "n": 5,
+       "n": 6,
        "title": "sh and ch",
        "type": "K-378"
       }
@@ -777,15 +839,9 @@
      "alts": [
       {
        "lesson": "K:story-questions",
-       "n": 4,
+       "n": 6,
        "title": "Ask and Answer Questions About a Story",
        "type": "K-652"
-      },
-      {
-       "lesson": "K:compare-two-stories",
-       "n": 8,
-       "title": "Two stories, two adventures",
-       "type": "K-685"
       },
       {
        "lesson": "K:retell-beginning-middle-end",
@@ -794,22 +850,50 @@
        "type": "K-651"
       },
       {
-       "lesson": "K:predict-and-find-clues",
+       "lesson": "K:problem-and-solution",
+       "n": 4,
+       "title": "A Story's Problem and How It Was Solved",
+       "type": "K-893"
+      },
+      {
+       "lesson": "1:retell-and-lesson#k-retell-and-lesson",
        "n": 5,
+       "title": "Plums for Fay: Retell and Find the Lesson",
+       "type": "G1-581"
+      }
+     ]
+    },
+    {
+     "unit": "k-stories-predict-picture-compare",
+     "lesson": "K:compare-two-stories",
+     "n": 5,
+     "title": "Two stories, two adventures",
+     "type": "K-685",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:predict-and-find-clues",
+       "n": 1,
        "title": "Guess, Listen, and Find the Clues",
        "type": "K-839"
       },
       {
        "lesson": "K:fix-up-tools",
-       "n": 6,
+       "n": 2,
        "title": "When I Do Not Understand: My Fix-Up Tools",
        "type": "K-840"
       },
       {
        "lesson": "K:pictures-and-words",
-       "n": 7,
+       "n": 3,
        "title": "The Pictures and the Words",
        "type": "K-653"
+      },
+      {
+       "lesson": "1:feeling-and-sense-words#k-words-we-can-picture",
+       "n": 4,
+       "title": "Plums for Fay: Words We Can Feel and Picture",
+       "type": "G1-582"
       }
      ]
     },
@@ -1087,15 +1171,21 @@
     },
     {
      "unit": "k-how-books-and-print-work",
-     "lesson": "K:spoken-written-words",
+     "lesson": "K:letter-or-word",
      "n": 3,
-     "title": "One spoken word, one written word",
+     "title": "Letter or Word?",
      "type": "K-669",
      "rank": 1,
      "alts": [
       {
-       "lesson": "K:spaces-between-words",
+       "lesson": "K:spoken-written-words",
        "n": 4,
+       "title": "One spoken word, one written word",
+       "type": "K-669"
+      },
+      {
+       "lesson": "K:spaces-between-words",
+       "n": 5,
        "title": "Spaces between words: count the words",
        "type": "K-671"
       },
@@ -1113,7 +1203,7 @@
       },
       {
        "lesson": "K:books-screens-sounds",
-       "n": 5,
+       "n": 6,
        "title": "Books, Screens, and Sounds: What Each Text Uses",
        "type": "K-845"
       }
@@ -1128,40 +1218,44 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "K:beginning-sounds",
-       "n": 6,
-       "title": "Beginning sounds",
-       "type": "K-221"
-      },
-      {
-       "lesson": "K:sound-position",
-       "n": 7,
-       "title": "Ending sounds and middle sounds",
-       "type": "K-226"
-      },
-      {
-       "lesson": "K:cvc-build",
-       "n": 9,
-       "title": "Build the word",
-       "type": "K-231"
-      },
-      {
        "lesson": "K:syllable-blend-take-away-swap",
        "n": 4,
        "title": "Syllable Play: Put Together, Take Away, Swap",
        "type": "K-836"
       },
       {
-       "lesson": "K:segment-phonemes",
-       "n": 8,
-       "title": "Say it slowly: one sound, one box",
-       "type": "K-329"
-      },
-      {
        "lesson": "K:how-many-words",
        "n": 2,
        "title": "How Many Words? Listen, Clap, and Count",
        "type": "K-835"
+      }
+     ]
+    },
+    {
+     "unit": "k-first-sounds-and-sound-boxes",
+     "lesson": "K:beginning-sounds",
+     "n": 1,
+     "title": "Beginning sounds",
+     "type": "K-221",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:sound-position",
+       "n": 2,
+       "title": "Ending sounds and middle sounds",
+       "type": "K-226"
+      },
+      {
+       "lesson": "K:cvc-build",
+       "n": 5,
+       "title": "Build the word",
+       "type": "K-231"
+      },
+      {
+       "lesson": "K:segment-phonemes",
+       "n": 3,
+       "title": "Say it slowly: one sound, one box",
+       "type": "K-329"
       }
      ]
     },
@@ -1227,7 +1321,7 @@
       },
       {
        "lesson": "K:digraphs-k",
-       "n": 5,
+       "n": 6,
        "title": "sh and ch",
        "type": "K-378"
       }
@@ -1263,8 +1357,8 @@
     }
    ],
    "taughtBy": {
-    "half": 108.5,
-    "of": 217,
+    "half": 118.5,
+    "of": 237,
     "units": [
      {
       "unit": "k-letters-and-handwriting",
@@ -1272,23 +1366,27 @@
      },
      {
       "unit": "k-how-books-and-print-work",
-      "lastDay": 30
+      "lastDay": 32
      },
      {
       "unit": "k-hearing-sounds-in-words",
-      "lastDay": 51
+      "lastDay": 45
+     },
+     {
+      "unit": "k-first-sounds-and-sound-boxes",
+      "lastDay": 58
      },
      {
       "unit": "k-first-words-to-read",
-      "lastDay": 68
+      "lastDay": 75
      },
      {
       "unit": "k-short-vowels-and-cvc-words",
-      "lastDay": 85
+      "lastDay": 94
      },
      {
       "unit": "k-sorting-words-telling-stories",
-      "lastDay": 104
+      "lastDay": 113
      }
     ]
    }
@@ -1320,9 +1418,9 @@
      "level": 1
     },
     {
-     "unit": "k-hearing-sounds-in-words",
+     "unit": "k-first-sounds-and-sound-boxes",
      "lesson": "K:beginning-sounds",
-     "n": 6,
+     "n": 1,
      "title": "Beginning sounds",
      "type": "K-221",
      "rank": null,
@@ -1350,27 +1448,33 @@
      "alts": [
       {
        "lesson": "K:safe-scientists",
-       "n": 2,
+       "n": 3,
        "title": "Safe Scientists",
        "type": "K-825"
       },
       {
        "lesson": "K:human-body",
-       "n": 3,
+       "n": 4,
        "title": "Parts of My Body",
        "type": "K-354"
       },
       {
        "lesson": "K:body-needs",
-       "n": 4,
+       "n": 5,
        "title": "What Does a Body Need to Live?",
        "type": "K-687"
       },
       {
        "lesson": "K:living-nonliving",
-       "n": 5,
+       "n": 6,
        "title": "Living or Not Living?",
        "type": "K-201"
+      },
+      {
+       "lesson": "K:light-helps-us-see",
+       "n": 2,
+       "title": "Light Helps Us See",
+       "type": "K-898"
       }
      ]
     },
@@ -1475,8 +1579,14 @@
        "type": "K-698"
       },
       {
-       "lesson": "K:good-science-listeners",
+       "lesson": "K:magnets-push-and-pull",
        "n": 6,
+       "title": "What Does a Magnet Pull?",
+       "type": "K-897"
+      },
+      {
+       "lesson": "K:good-science-listeners",
+       "n": 7,
        "title": "Good Science Listeners",
        "type": "K-827"
       }
@@ -1577,14 +1687,20 @@
        "type": "K-829"
       },
       {
+       "lesson": "K:uses-of-rocks-soil-water",
+       "n": 6,
+       "title": "We Use Rocks, Soil, and Water",
+       "type": "K-850"
+      },
+      {
        "lesson": "K:recycling",
-       "n": 7,
+       "n": 8,
        "title": "Recycle, Reuse, and Keep Earth Clean",
        "type": "K-357"
       },
       {
        "lesson": "K:inventions-and-scientists",
-       "n": 6,
+       "n": 7,
        "title": "Inventions That Help and Three Scientists",
        "type": "K-828"
       }
@@ -1610,49 +1726,61 @@
      "alts": [
       {
        "lesson": "K:human-body",
-       "n": 3,
+       "n": 4,
        "title": "Parts of My Body",
        "type": "K-354"
       },
       {
        "lesson": "K:body-needs",
-       "n": 4,
+       "n": 5,
        "title": "What Does a Body Need to Live?",
        "type": "K-687"
       },
       {
        "lesson": "K:living-nonliving",
-       "n": 5,
+       "n": 6,
        "title": "Living or Not Living?",
        "type": "K-201"
+      },
+      {
+       "lesson": "K:light-helps-us-see",
+       "n": 2,
+       "title": "Light Helps Us See",
+       "type": "K-898"
       }
      ]
     },
     {
      "unit": "k-senses-and-body",
      "lesson": "K:safe-scientists",
-     "n": 2,
+     "n": 3,
      "title": "Safe Scientists",
      "type": "K-825",
      "rank": 2,
      "alts": [
       {
        "lesson": "K:human-body",
-       "n": 3,
+       "n": 4,
        "title": "Parts of My Body",
        "type": "K-354"
       },
       {
        "lesson": "K:body-needs",
-       "n": 4,
+       "n": 5,
        "title": "What Does a Body Need to Live?",
        "type": "K-687"
       },
       {
        "lesson": "K:living-nonliving",
-       "n": 5,
+       "n": 6,
        "title": "Living or Not Living?",
        "type": "K-201"
+      },
+      {
+       "lesson": "K:light-helps-us-see",
+       "n": 2,
+       "title": "Light Helps Us See",
+       "type": "K-898"
       }
      ]
     },
@@ -1770,20 +1898,20 @@
     }
    ],
    "taughtBy": {
-    "half": 47.5,
-    "of": 95,
+    "half": 50.5,
+    "of": 101,
     "units": [
      {
       "unit": "k-senses-and-body",
-      "lastDay": 13
+      "lastDay": 15
      },
      {
       "unit": "k-weather-and-seasons",
-      "lastDay": 26
+      "lastDay": 28
      },
      {
       "unit": "k-animals-and-homes",
-      "lastDay": 39
+      "lastDay": 41
      }
     ]
    }
@@ -1799,7 +1927,7 @@
     {
      "unit": "k-senses-and-body",
      "lesson": "K:human-body",
-     "n": 3,
+     "n": 4,
      "title": "Parts of My Body",
      "type": "K-354",
      "rank": null,
@@ -1900,6 +2028,18 @@
        "n": 4,
        "title": "Long Ago and Today",
        "type": "K-716"
+      },
+      {
+       "lesson": "1:washington-lincoln#k-coins-as-sources",
+       "n": 5,
+       "title": "A Coin and a Letter: Sources About the Past",
+       "type": "G1-663"
+      },
+      {
+       "lesson": "1:ask-someone-older#k-ask-someone-older",
+       "n": 6,
+       "title": "Ask Someone Older: When You Were Little",
+       "type": "G1-657"
       }
      ]
     },
@@ -1930,6 +2070,12 @@
        "type": "K-718"
       },
       {
+       "lesson": "1:jobs-earning-money#k-jobs-and-pay",
+       "n": 7,
+       "title": "Jobs and Earning Money",
+       "type": "G1-667"
+      },
+      {
        "lesson": "K:how-needs-and-wants-are-met",
        "n": 3,
        "title": "How Needs and Wants Are Met",
@@ -1953,19 +2099,19 @@
      "alts": [
       {
        "lesson": "K:martin-luther-king",
-       "n": 4,
+       "n": 5,
        "title": "Martin Luther King Jr.",
        "type": "K-720"
       },
       {
        "lesson": "K:fair-for-everyone",
-       "n": 5,
+       "n": 6,
        "title": "Fair for Everyone",
        "type": "K-721"
       },
       {
        "lesson": "K:class-vote",
-       "n": 6,
+       "n": 8,
        "title": "Our Class Vote",
        "type": "K-726"
       },
@@ -1980,6 +2126,18 @@
        "n": 3,
        "title": "Patriotic Holidays and Their Customs",
        "type": "K-810"
+      },
+      {
+       "lesson": "K:helped-shape-texas",
+       "n": 4,
+       "title": "They Helped Shape Texas and Our Country",
+       "type": "K-851"
+      },
+      {
+       "lesson": "K:solve-it-in-six-steps",
+       "n": 7,
+       "title": "Solve a Class Problem in Six Steps",
+       "type": "K-900"
       }
      ]
     },
@@ -1993,21 +2151,27 @@
      "alts": [
       {
        "lesson": "K:neighborhood-map",
-       "n": 2,
+       "n": 3,
        "title": "A Map of a Neighborhood",
        "type": "K-723"
       },
       {
        "lesson": "K:transport-flying",
-       "n": 3,
+       "n": 4,
        "title": "On Land, on Water, in the Air",
        "type": "K-210"
       },
       {
        "lesson": "K:hot-cold-places",
-       "n": 4,
+       "n": 5,
        "title": "Hot Places, Cold Places",
        "type": "K-724"
+      },
+      {
+       "lesson": "K:what-is-this-place-like",
+       "n": 2,
+       "title": "What Is This Place Like?",
+       "type": "K-899"
       }
      ]
     }
@@ -2119,6 +2283,18 @@
        "n": 4,
        "title": "Long Ago and Today",
        "type": "K-716"
+      },
+      {
+       "lesson": "1:washington-lincoln#k-coins-as-sources",
+       "n": 5,
+       "title": "A Coin and a Letter: Sources About the Past",
+       "type": "G1-663"
+      },
+      {
+       "lesson": "1:ask-someone-older#k-ask-someone-older",
+       "n": 6,
+       "title": "Ask Someone Older: When You Were Little",
+       "type": "G1-657"
       }
      ]
     },
@@ -2135,6 +2311,18 @@
        "n": 4,
        "title": "Long Ago and Today",
        "type": "K-716"
+      },
+      {
+       "lesson": "1:washington-lincoln#k-coins-as-sources",
+       "n": 5,
+       "title": "A Coin and a Letter: Sources About the Past",
+       "type": "G1-663"
+      },
+      {
+       "lesson": "1:ask-someone-older#k-ask-someone-older",
+       "n": 6,
+       "title": "Ask Someone Older: When You Were Little",
+       "type": "G1-657"
       }
      ]
     },
@@ -2152,13 +2340,25 @@
        "n": 4,
        "title": "Long Ago and Today",
        "type": "K-716"
+      },
+      {
+       "lesson": "1:washington-lincoln#k-coins-as-sources",
+       "n": 5,
+       "title": "A Coin and a Letter: Sources About the Past",
+       "type": "G1-663"
+      },
+      {
+       "lesson": "1:ask-someone-older#k-ask-someone-older",
+       "n": 6,
+       "title": "Ask Someone Older: When You Were Little",
+       "type": "G1-657"
       }
      ]
     }
    ],
    "taughtBy": {
-    "half": 33.5,
-    "of": 67,
+    "half": 39.5,
+    "of": 79,
     "units": [
      {
       "unit": "k-me-and-my-school",
@@ -2166,7 +2366,7 @@
      },
      {
       "unit": "k-my-family",
-      "lastDay": 26
+      "lastDay": 30
      }
     ]
    }
@@ -2443,7 +2643,7 @@
      "alts": [
       {
        "lesson": "1:coins",
-       "n": 6,
+       "n": 7,
        "title": "Count coins",
        "type": "G1-228"
       },
@@ -2461,7 +2661,7 @@
       },
       {
        "lesson": "1:ordinal-numbers",
-       "n": 5,
+       "n": 6,
        "title": "Ordinal numbers to tenth",
        "type": "G1-315"
       }
@@ -2775,8 +2975,8 @@
     }
    ],
    "taughtBy": {
-    "half": 82.5,
-    "of": 165,
+    "half": 83.5,
+    "of": 167,
     "units": [
      {
       "unit": "g1-add-subtract-within-10",
@@ -3074,7 +3274,14 @@
      ]
     }
    ],
-   "from": "end-of-K"
+   "from": "end-of-K",
+   "cut": [
+    {
+     "unit": "k-counting-to-100-and-coins",
+     "lesson": "K:count-forward-missing#start-at-any-number",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    }
+   ]
   },
   {
    "id": "year-1-literacy-end",
@@ -3177,28 +3384,32 @@
        "n": 3,
        "title": "Characters, Setting, and Big Events",
        "type": "G1-580"
-      },
-      {
-       "lesson": "1:retell-and-lesson",
-       "n": 5,
-       "title": "Retell the Story and Tell Its Lesson",
-       "type": "G1-581"
-      },
+      }
+     ]
+    },
+    {
+     "unit": "g1-story-lessons-narrators-and-book-talk",
+     "lesson": "1:retell-and-lesson",
+     "n": 1,
+     "title": "Retell the Story and Tell Its Lesson",
+     "type": "G1-581",
+     "rank": 1,
+     "alts": [
       {
        "lesson": "1:feeling-and-sense-words",
-       "n": 6,
+       "n": 2,
        "title": "Words That Show Feelings and Senses",
        "type": "G1-582"
       },
       {
        "lesson": "1:who-tells-the-story",
-       "n": 7,
+       "n": 3,
        "title": "Who Is Telling the Story?",
        "type": "G1-583"
       },
       {
        "lesson": "1:connections-and-comments",
-       "n": 9,
+       "n": 5,
        "title": "My Connections and Comments",
        "type": "G1-886"
       }
@@ -3220,25 +3431,31 @@
       },
       {
        "lesson": "1:compare-two-characters",
-       "n": 3,
+       "n": 4,
        "title": "Two Characters, Two Adventures: Compare Them",
        "type": "G1-793"
       },
       {
        "lesson": "1:ask-to-clear-it-up",
-       "n": 4,
+       "n": 5,
        "title": "Ask to Clear It Up: Questions in a Class Talk",
        "type": "G1-795"
       },
       {
        "lesson": "1:key-details-read-aloud",
-       "n": 5,
+       "n": 6,
        "title": "Listen and Answer: Key Details of a Text Read Aloud",
        "type": "G1-796"
       },
       {
+       "lesson": "2:rhyme-repeat-and-beat#g1-rhyme-and-repeat",
+       "n": 3,
+       "title": "The Wind: Rhyme, Rhythm, and Repeated Lines",
+       "type": "G2-768"
+      },
+      {
        "lesson": "1:meet-tell-share-feelings",
-       "n": 8,
+       "n": 9,
        "title": "Meet, Tell, and Share Feelings",
        "type": "G1-893"
       }
@@ -3281,14 +3498,14 @@
     {
      "unit": "g1-words-and-how-they-work",
      "lesson": "1:articles",
-     "n": 4,
+     "n": 5,
      "title": "A or an: sort the words",
      "type": "G1-292",
      "rank": 1,
      "alts": [
       {
        "lesson": "1:time-words",
-       "n": 8,
+       "n": 9,
        "title": "Yesterday, Today, Tomorrow: Time Words",
        "type": "G1-894"
       },
@@ -3299,14 +3516,20 @@
        "type": "G1-262"
       },
       {
-       "lesson": "1:word-classes",
+       "lesson": "2:dictionary-and-glossary-meanings#g1-dictionary-meanings",
        "n": 2,
+       "title": "Which Meaning Fits? A Dictionary Page",
+       "type": "G2-776"
+      },
+      {
+       "lesson": "1:word-classes",
+       "n": 3,
        "title": "Nouns, verbs, and adjectives",
        "type": "G1-293"
       },
       {
        "lesson": "1:pronouns",
-       "n": 3,
+       "n": 4,
        "title": "He, she, it, they",
        "type": "G1-352"
       }
@@ -3367,8 +3590,14 @@
        "type": "G1-891"
       },
       {
+       "lesson": "2:friendly-letter#g1-friendly-letter",
+       "n": 6,
+       "title": "Write a Friendly Letter",
+       "type": "G2-561"
+      },
+      {
        "lesson": "1:research-card",
-       "n": 8,
+       "n": 9,
        "title": "Research Card: Find the Answer to a Question",
        "type": "G1-801"
       },
@@ -3475,28 +3704,44 @@
        "type": "G1-789"
       },
       {
-       "lesson": "1:key-idea-from-pictures",
-       "n": 6,
-       "title": "The Key Idea of Each Page: Pictures, Captions, Words",
-       "type": "G1-790"
-      },
-      {
-       "lesson": "1:authors-point-and-reasons",
-       "n": 7,
-       "title": "The Author's Point and Reasons",
-       "type": "G1-791"
-      },
-      {
        "lesson": "1:time-order-or-describing",
        "n": 2,
        "title": "Time Order or Describing?",
        "type": "G1-889"
+      }
+     ]
+    },
+    {
+     "unit": "g1-informational-texts-purpose-and-ads",
+     "lesson": "1:key-idea-from-pictures",
+     "n": 2,
+     "title": "The Key Idea of Each Page: Pictures, Captions, Words",
+     "type": "G1-790",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:authors-point-and-reasons",
+       "n": 3,
+       "title": "The Author's Point and Reasons",
+       "type": "G1-791"
+      },
+      {
+       "lesson": "2:ad-detective#g1-ad-detective",
+       "n": 5,
+       "title": "Ad Detective: What Does This Ad Want?",
+       "type": "G2-607"
       },
       {
        "lesson": "1:parts-of-digital-texts",
-       "n": 5,
+       "n": 1,
        "title": "Links, Captions, and Videos: Digital Texts",
        "type": "G1-890"
+      },
+      {
+       "lesson": "2:authors-purpose#g1-authors-purpose",
+       "n": 4,
+       "title": "Why Did the Author Write It?",
+       "type": "G2-766"
       }
      ]
     },
@@ -3675,28 +3920,32 @@
        "n": 3,
        "title": "Characters, Setting, and Big Events",
        "type": "G1-580"
-      },
-      {
-       "lesson": "1:retell-and-lesson",
-       "n": 5,
-       "title": "Retell the Story and Tell Its Lesson",
-       "type": "G1-581"
-      },
+      }
+     ]
+    },
+    {
+     "unit": "g1-story-lessons-narrators-and-book-talk",
+     "lesson": "1:retell-and-lesson",
+     "n": 1,
+     "title": "Retell the Story and Tell Its Lesson",
+     "type": "G1-581",
+     "rank": 1,
+     "alts": [
       {
        "lesson": "1:feeling-and-sense-words",
-       "n": 6,
+       "n": 2,
        "title": "Words That Show Feelings and Senses",
        "type": "G1-582"
       },
       {
        "lesson": "1:who-tells-the-story",
-       "n": 7,
+       "n": 3,
        "title": "Who Is Telling the Story?",
        "type": "G1-583"
       },
       {
        "lesson": "1:connections-and-comments",
-       "n": 9,
+       "n": 5,
        "title": "My Connections and Comments",
        "type": "G1-886"
       }
@@ -3718,25 +3967,31 @@
       },
       {
        "lesson": "1:compare-two-characters",
-       "n": 3,
+       "n": 4,
        "title": "Two Characters, Two Adventures: Compare Them",
        "type": "G1-793"
       },
       {
        "lesson": "1:ask-to-clear-it-up",
-       "n": 4,
+       "n": 5,
        "title": "Ask to Clear It Up: Questions in a Class Talk",
        "type": "G1-795"
       },
       {
        "lesson": "1:key-details-read-aloud",
-       "n": 5,
+       "n": 6,
        "title": "Listen and Answer: Key Details of a Text Read Aloud",
        "type": "G1-796"
       },
       {
+       "lesson": "2:rhyme-repeat-and-beat#g1-rhyme-and-repeat",
+       "n": 3,
+       "title": "The Wind: Rhyme, Rhythm, and Repeated Lines",
+       "type": "G2-768"
+      },
+      {
        "lesson": "1:meet-tell-share-feelings",
-       "n": 8,
+       "n": 9,
        "title": "Meet, Tell, and Share Feelings",
        "type": "G1-893"
       }
@@ -3778,8 +4033,8 @@
     }
    ],
    "taughtBy": {
-    "half": 113.5,
-    "of": 227,
+    "half": 122.5,
+    "of": 245,
     "units": [
      {
       "unit": "g1-sounds-spelling-syllables",
@@ -3795,15 +4050,19 @@
      },
      {
       "unit": "g1-reading-stories-characters-and-lessons",
-      "lastDay": 75
+      "lastDay": 67
+     },
+     {
+      "unit": "g1-story-lessons-narrators-and-book-talk",
+      "lastDay": 80
      },
      {
       "unit": "g1-comparing-stories-listening-asking",
-      "lastDay": 94
+      "lastDay": 101
      },
      {
       "unit": "g1-long-vowels-silent-e-and-vowel-teams",
-      "lastDay": 107
+      "lastDay": 114
      }
     ]
    }
@@ -3852,15 +4111,21 @@
     },
     {
      "unit": "k-how-books-and-print-work",
-     "lesson": "K:spoken-written-words",
+     "lesson": "K:letter-or-word",
      "n": 3,
-     "title": "One spoken word, one written word",
+     "title": "Letter or Word?",
      "type": "K-669",
      "rank": 1,
      "alts": [
       {
-       "lesson": "K:spaces-between-words",
+       "lesson": "K:spoken-written-words",
        "n": 4,
+       "title": "One spoken word, one written word",
+       "type": "K-669"
+      },
+      {
+       "lesson": "K:spaces-between-words",
+       "n": 5,
        "title": "Spaces between words: count the words",
        "type": "K-671"
       },
@@ -3878,7 +4143,7 @@
       },
       {
        "lesson": "K:books-screens-sounds",
-       "n": 5,
+       "n": 6,
        "title": "Books, Screens, and Sounds: What Each Text Uses",
        "type": "K-845"
       }
@@ -3886,28 +4151,50 @@
     },
     {
      "unit": "k-hearing-sounds-in-words",
+     "lesson": "K:count-syllables",
+     "n": 3,
+     "title": "Clap the syllables",
+     "type": "K-233",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:syllable-blend-take-away-swap",
+       "n": 4,
+       "title": "Syllable Play: Put Together, Take Away, Swap",
+       "type": "K-836"
+      },
+      {
+       "lesson": "K:how-many-words",
+       "n": 2,
+       "title": "How Many Words? Listen, Clap, and Count",
+       "type": "K-835"
+      }
+     ]
+    },
+    {
+     "unit": "k-first-sounds-and-sound-boxes",
      "lesson": "K:sound-position",
-     "n": 7,
+     "n": 2,
      "title": "Ending sounds and middle sounds",
      "type": "K-226",
      "rank": null,
-     "placed": "[Stage C-2, core skills, 2026-11-22] By the end of Kindergarten the sounds of a word (RF.K.2.d) count more than its syllables: the part asks ending and middle sounds. (The beginning of the next grade asks this end list: the same lessons.)",
+     "placed": "[Stage C-2, core skills, 2026-11-22] By the end of Kindergarten the sounds of a word (RF.K.2.d) count more than its syllables: the part asks ending and middle sounds. (The beginning of the next grade asks this end list: the same lessons.) (2026-12-16: these lessons moved to the split unit k-first-sounds-and-sound-boxes.)",
      "alts": [
       {
        "lesson": "K:segment-phonemes",
-       "n": 8,
+       "n": 3,
        "title": "Say it slowly: one sound, one box",
        "type": "K-329"
       },
       {
        "lesson": "K:cvc-build",
-       "n": 9,
+       "n": 5,
        "title": "Build the word",
        "type": "K-231"
       },
       {
        "lesson": "K:beginning-sounds",
-       "n": 6,
+       "n": 1,
        "title": "Beginning sounds",
        "type": "K-221"
       }
@@ -3952,7 +4239,7 @@
       },
       {
        "lesson": "K:digraphs-k",
-       "n": 5,
+       "n": 6,
        "title": "sh and ch",
        "type": "K-378"
       }
@@ -3996,15 +4283,9 @@
      "alts": [
       {
        "lesson": "K:story-questions",
-       "n": 4,
+       "n": 6,
        "title": "Ask and Answer Questions About a Story",
        "type": "K-652"
-      },
-      {
-       "lesson": "K:compare-two-stories",
-       "n": 8,
-       "title": "Two stories, two adventures",
-       "type": "K-685"
       },
       {
        "lesson": "K:retell-beginning-middle-end",
@@ -4013,68 +4294,32 @@
        "type": "K-651"
       },
       {
-       "lesson": "K:predict-and-find-clues",
-       "n": 5,
-       "title": "Guess, Listen, and Find the Clues",
-       "type": "K-839"
-      },
-      {
-       "lesson": "K:fix-up-tools",
-       "n": 6,
-       "title": "When I Do Not Understand: My Fix-Up Tools",
-       "type": "K-840"
-      },
-      {
-       "lesson": "K:pictures-and-words",
-       "n": 7,
-       "title": "The Pictures and the Words",
-       "type": "K-653"
-      }
-     ]
-    },
-    {
-     "unit": "k-talking-about-books",
-     "lesson": "K:talk-rules",
-     "n": 1,
-     "title": "Our Talk Rules",
-     "type": "K-761",
-     "rank": 1,
-     "alts": [
-      {
-       "lesson": "K:new-word-in-a-story",
-       "n": 5,
-       "title": "A New Word in a Story",
-       "type": "K-755"
-      },
-      {
-       "lesson": "K:author-illustrator-story",
-       "n": 6,
-       "title": "Who Wrote It? Who Drew It? A Storybook Cover",
-       "type": "K-757"
-      },
-      {
-       "lesson": "K:greet-ask-and-tell",
-       "n": 3,
-       "title": "Hello, My Name Is: Greet, Ask, and Tell",
-       "type": "K-848"
-      },
-      {
-       "lesson": "K:follow-steps-in-order",
+       "lesson": "K:problem-and-solution",
        "n": 4,
-       "title": "Listen and Do: Follow the Steps in Order",
-       "type": "K-830"
+       "title": "A Story's Problem and How It Was Solved",
+       "type": "K-893"
       },
       {
-       "lesson": "K:why-read-why-write",
-       "n": 7,
-       "title": "Why Read It? Why Write It? Book Covers",
-       "type": "K-831"
+       "lesson": "1:retell-and-lesson#k-retell-and-lesson",
+       "n": 5,
+       "title": "Plums for Fay: Retell and Find the Lesson",
+       "type": "G1-581"
       }
      ]
     }
    ],
    "from": "end-of-K",
    "cut": [
+    {
+     "unit": "k-stories-predict-picture-compare",
+     "lesson": "K:compare-two-stories",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    },
+    {
+     "unit": "k-talking-about-books",
+     "lesson": "K:talk-rules",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    },
     {
      "unit": "k-storybooks-tales-and-rhymes",
      "lesson": "K:types-of-texts",
@@ -4310,15 +4555,21 @@
       },
       {
        "lesson": "1:like-parents",
-       "n": 3,
+       "n": 4,
        "title": "Like Their Parents, but Not Exactly",
        "type": "G1-640"
       },
       {
        "lesson": "1:seedlings-and-parent",
-       "n": 4,
+       "n": 5,
        "title": "Young Plants and Grown Plants",
        "type": "G1-641"
+      },
+      {
+       "lesson": "1:life-cycles-bird-mammal-fish",
+       "n": 3,
+       "title": "Life Cycles: A Bird, a Mammal, and a Fish",
+       "type": "G1-900"
       }
      ]
     },
@@ -4331,38 +4582,54 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "1:sink-float",
-       "n": 4,
-       "title": "Sink or Float? Predict and Test",
-       "type": "G1-204"
-      },
-      {
-       "lesson": "1:design-a-raft",
-       "n": 5,
-       "title": "Design a Raft",
-       "type": "G1-642"
-      },
-      {
-       "lesson": "1:test-two-rafts",
-       "n": 6,
-       "title": "Test Two Rafts",
-       "type": "G1-643"
+       "lesson": "1:sort-by-property",
+       "n": 2,
+       "title": "Sort by Shape, Color, Texture, Size, and Weight",
+       "type": "G1-898"
       },
       {
        "lesson": "1:soil-detectives",
-       "n": 2,
+       "n": 3,
        "title": "Soil Detectives",
        "type": "G1-874"
       },
       {
        "lesson": "1:rocks-soil-water-uses",
-       "n": 3,
+       "n": 4,
        "title": "Rocks, Soil, and Water Help Us",
        "type": "G1-875"
       },
       {
+       "lesson": "1:puddle-to-ocean",
+       "n": 5,
+       "title": "From a Puddle to the Ocean",
+       "type": "G1-899"
+      }
+     ]
+    },
+    {
+     "unit": "g1-sink-float-and-rafts",
+     "lesson": "1:sink-float",
+     "n": 1,
+     "title": "Sink or Float? Predict and Test",
+     "type": "G1-204",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:design-a-raft",
+       "n": 2,
+       "title": "Design a Raft",
+       "type": "G1-642"
+      },
+      {
+       "lesson": "1:test-two-rafts",
+       "n": 3,
+       "title": "Test Two Rafts",
+       "type": "G1-643"
+      },
+      {
        "lesson": "1:evidence-about-materials",
-       "n": 7,
+       "n": 4,
        "title": "Listen for Evidence About Materials",
        "type": "G1-869"
       }
@@ -4386,6 +4653,12 @@
      "type": "G1-357",
      "rank": 1,
      "alts": [
+      {
+       "lesson": "1:sound-moves-things",
+       "n": 4,
+       "title": "Sound Makes Things Move",
+       "type": "G1-627"
+      },
       {
        "lesson": "1:cup-telephone",
        "n": 5,
@@ -4421,40 +4694,11 @@
      "rank": 2,
      "alts": [
       {
-       "lesson": "1:cup-telephone",
-       "n": 5,
-       "title": "Cup Telephones",
-       "type": "G1-628"
+       "lesson": "1:sound-moves-things",
+       "n": 4,
+       "title": "Sound Makes Things Move",
+       "type": "G1-627"
       },
-      {
-       "lesson": "1:heat-in-everyday-life",
-       "n": 7,
-       "title": "Heat in Everyday Life",
-       "type": "G1-873"
-      },
-      {
-       "lesson": "1:safe-sound-tests",
-       "n": 2,
-       "title": "Safe Sound Scientists",
-       "type": "G1-867"
-      },
-      {
-       "lesson": "1:predict-test-pushes-pulls",
-       "n": 6,
-       "title": "Predict and Test Pushes and Pulls",
-       "type": "G1-872"
-      }
-     ]
-    },
-    {
-     "unit": "g1-sound-and-vibrations",
-     "lesson": "1:sound-moves-things",
-     "n": 4,
-     "title": "Sound Makes Things Move",
-     "type": "G1-627",
-     "rank": 2,
-     "topUp": "after a ruling",
-     "alts": [
       {
        "lesson": "1:cup-telephone",
        "n": 5,
@@ -4490,6 +4734,12 @@
      "rank": 1,
      "alts": [
       {
+       "lesson": "1:mirrors-bounce-light",
+       "n": 3,
+       "title": "Mirrors Bounce Light",
+       "type": "G1-631"
+      },
+      {
        "lesson": "1:shadows-near-far",
        "n": 4,
        "title": "Shadows",
@@ -4518,6 +4768,12 @@
      "rank": 2,
      "alts": [
       {
+       "lesson": "1:mirrors-bounce-light",
+       "n": 3,
+       "title": "Mirrors Bounce Light",
+       "type": "G1-631"
+      },
+      {
        "lesson": "1:shadows-near-far",
        "n": 4,
        "title": "Shadows",
@@ -4538,38 +4794,101 @@
      ]
     },
     {
-     "unit": "g1-light-shadows-signals",
-     "lesson": "1:mirrors-bounce-light",
-     "n": 3,
-     "title": "Mirrors Bounce Light",
-     "type": "G1-631",
-     "rank": 2,
-     "topUp": "after a ruling",
+     "unit": "g1-weather-and-sky",
+     "lesson": "1:weather",
+     "n": 1,
+     "title": "Weather Words and the Weekly Forecast",
+     "type": "G1-362",
+     "rank": 1,
      "alts": [
       {
-       "lesson": "1:shadows-near-far",
+       "lesson": "1:shadow-through-day",
        "n": 4,
-       "title": "Shadows",
-       "type": "G1-632"
+       "title": "My Shadow Through the Day",
+       "type": "G1-634"
       },
       {
-       "lesson": "1:light-messages",
+       "lesson": "1:moon-journal",
        "n": 5,
-       "title": "Send a Message with Light",
-       "type": "G1-633"
+       "title": "Moon Journal",
+       "type": "G1-635"
       },
       {
-       "lesson": "1:light-inventions",
+       "lesson": "1:day-night-sky",
        "n": 6,
-       "title": "Light Inventions That Help",
-       "type": "G1-870"
+       "title": "Stars Come Out at Night",
+       "type": "G1-636"
+      },
+      {
+       "lesson": "1:daylight-hours",
+       "n": 7,
+       "title": "How Long Is the Day?",
+       "type": "G1-637"
+      },
+      {
+       "lesson": "1:models-of-the-sky",
+       "n": 3,
+       "title": "Models of the Sky",
+       "type": "G1-868"
+      },
+      {
+       "lesson": "1:scientists-sky-and-life",
+       "n": 8,
+       "title": "Scientists Who Studied the Sky and Life",
+       "type": "G1-871"
+      }
+     ]
+    },
+    {
+     "unit": "g1-weather-and-sky",
+     "lesson": "1:sun-earth-moon",
+     "n": 2,
+     "title": "Sun, Earth, and Moon",
+     "type": "G1-378",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:shadow-through-day",
+       "n": 4,
+       "title": "My Shadow Through the Day",
+       "type": "G1-634"
+      },
+      {
+       "lesson": "1:moon-journal",
+       "n": 5,
+       "title": "Moon Journal",
+       "type": "G1-635"
+      },
+      {
+       "lesson": "1:day-night-sky",
+       "n": 6,
+       "title": "Stars Come Out at Night",
+       "type": "G1-636"
+      },
+      {
+       "lesson": "1:daylight-hours",
+       "n": 7,
+       "title": "How Long Is the Day?",
+       "type": "G1-637"
+      },
+      {
+       "lesson": "1:models-of-the-sky",
+       "n": 3,
+       "title": "Models of the Sky",
+       "type": "G1-868"
+      },
+      {
+       "lesson": "1:scientists-sky-and-life",
+       "n": 8,
+       "title": "Scientists Who Studied the Sky and Life",
+       "type": "G1-871"
       }
      ]
     }
    ],
    "taughtBy": {
-    "half": 53.5,
-    "of": 107,
+    "half": 58,
+    "of": 116,
     "units": [
      {
       "unit": "g1-sound-and-vibrations",
@@ -4578,6 +4897,10 @@
      {
       "unit": "g1-light-shadows-signals",
       "lastDay": 36
+     },
+     {
+      "unit": "g1-weather-and-sky",
+      "lastDay": 56
      }
     ]
    }
@@ -4600,27 +4923,33 @@
      "alts": [
       {
        "lesson": "K:safe-scientists",
-       "n": 2,
+       "n": 3,
        "title": "Safe Scientists",
        "type": "K-825"
       },
       {
        "lesson": "K:human-body",
-       "n": 3,
+       "n": 4,
        "title": "Parts of My Body",
        "type": "K-354"
       },
       {
        "lesson": "K:body-needs",
-       "n": 4,
+       "n": 5,
        "title": "What Does a Body Need to Live?",
        "type": "K-687"
       },
       {
        "lesson": "K:living-nonliving",
-       "n": 5,
+       "n": 6,
        "title": "Living or Not Living?",
        "type": "K-201"
+      },
+      {
+       "lesson": "K:light-helps-us-see",
+       "n": 2,
+       "title": "Light Helps Us See",
+       "type": "K-898"
       }
      ]
     },
@@ -4725,8 +5054,14 @@
        "type": "K-698"
       },
       {
-       "lesson": "K:good-science-listeners",
+       "lesson": "K:magnets-push-and-pull",
        "n": 6,
+       "title": "What Does a Magnet Pull?",
+       "type": "K-897"
+      },
+      {
+       "lesson": "K:good-science-listeners",
+       "n": 7,
        "title": "Good Science Listeners",
        "type": "K-827"
       }
@@ -4827,14 +5162,20 @@
        "type": "K-829"
       },
       {
+       "lesson": "K:uses-of-rocks-soil-water",
+       "n": 6,
+       "title": "We Use Rocks, Soil, and Water",
+       "type": "K-850"
+      },
+      {
        "lesson": "K:recycling",
-       "n": 7,
+       "n": 8,
        "title": "Recycle, Reuse, and Keep Earth Clean",
        "type": "K-357"
       },
       {
        "lesson": "K:inventions-and-scientists",
-       "n": 6,
+       "n": 7,
        "title": "Inventions That Help and Three Scientists",
        "type": "K-828"
       }
@@ -4867,15 +5208,21 @@
       },
       {
        "lesson": "1:good-citizen",
-       "n": 3,
+       "n": 4,
        "title": "Being a Good Citizen",
        "type": "G1-654"
       },
       {
        "lesson": "1:leaders-jobs",
-       "n": 4,
+       "n": 5,
        "title": "Leaders and Their Jobs",
        "type": "G1-655"
+      },
+      {
+       "lesson": "K:solve-it-in-six-steps#g1-solve-it-in-six-steps",
+       "n": 3,
+       "title": "Solve It in Six Steps: Good and Bad Ideas",
+       "type": "K-900"
       }
      ]
     },
@@ -4987,43 +5334,49 @@
      "alts": [
       {
        "lesson": "1:washington-lincoln",
-       "n": 4,
+       "n": 5,
        "title": "George Washington and Abraham Lincoln",
        "type": "G1-663"
       },
       {
        "lesson": "1:fourth-of-july",
-       "n": 6,
+       "n": 7,
        "title": "Why We Have the Fourth of July",
        "type": "G1-664"
       },
       {
        "lesson": "1:people-made-fairer",
-       "n": 7,
+       "n": 8,
        "title": "People Who Made Life Fairer",
        "type": "G1-665"
       },
       {
-       "lesson": "1:the-two-pledges",
+       "lesson": "1:symbols-of-texas-and-the-us",
        "n": 2,
+       "title": "Symbols of Texas and the United States",
+       "type": "G1-902"
+      },
+      {
+       "lesson": "1:the-two-pledges",
+       "n": 3,
        "title": "The Two Pledges and What They Mean",
        "type": "G1-849"
       },
       {
        "lesson": "1:anthems-mottoes-customs",
-       "n": 3,
+       "n": 4,
        "title": "Anthems, Mottoes and Patriotic Customs",
        "type": "G1-850"
       },
       {
        "lesson": "1:houston-and-washington",
-       "n": 5,
+       "n": 6,
        "title": "Sam Houston and George Washington",
        "type": "G1-848"
       },
       {
        "lesson": "1:folktales-and-legends",
-       "n": 8,
+       "n": 9,
        "title": "What Folktales and Legends Tell Us",
        "type": "G1-851"
       }
@@ -5051,7 +5404,7 @@
       },
       {
        "lesson": "1:saving-goal",
-       "n": 5,
+       "n": 6,
        "title": "Saving for a Goal",
        "type": "G1-668"
       },
@@ -5062,8 +5415,14 @@
        "type": "G1-855"
       },
       {
+       "lesson": "1:choices-when-we-buy",
+       "n": 5,
+       "title": "Choices When We Buy",
+       "type": "G1-901"
+      },
+      {
        "lesson": "1:spend-save-give",
-       "n": 6,
+       "n": 7,
        "title": "Spend, Save, or Give",
        "type": "G1-864"
       }
@@ -5089,9 +5448,15 @@
      "alts": [
       {
        "lesson": "1:leaders-jobs",
-       "n": 4,
+       "n": 5,
        "title": "Leaders and Their Jobs",
        "type": "G1-655"
+      },
+      {
+       "lesson": "K:solve-it-in-six-steps#g1-solve-it-in-six-steps",
+       "n": 3,
+       "title": "Solve It in Six Steps: Good and Bad Ideas",
+       "type": "K-900"
       }
      ]
     },
@@ -5105,16 +5470,22 @@
      "alts": [
       {
        "lesson": "1:leaders-jobs",
-       "n": 4,
+       "n": 5,
        "title": "Leaders and Their Jobs",
        "type": "G1-655"
+      },
+      {
+       "lesson": "K:solve-it-in-six-steps#g1-solve-it-in-six-steps",
+       "n": 3,
+       "title": "Solve It in Six Steps: Good and Bad Ideas",
+       "type": "K-900"
       }
      ]
     },
     {
      "unit": "g1-rules-and-good-citizens",
      "lesson": "1:good-citizen",
-     "n": 3,
+     "n": 4,
      "title": "Being a Good Citizen",
      "type": "G1-654",
      "rank": 2,
@@ -5122,9 +5493,15 @@
      "alts": [
       {
        "lesson": "1:leaders-jobs",
-       "n": 4,
+       "n": 5,
        "title": "Leaders and Their Jobs",
        "type": "G1-655"
+      },
+      {
+       "lesson": "K:solve-it-in-six-steps#g1-solve-it-in-six-steps",
+       "n": 3,
+       "title": "Solve It in Six Steps: Good and Bad Ideas",
+       "type": "K-900"
       }
      ]
     },
@@ -5251,16 +5628,16 @@
     }
    ],
    "taughtBy": {
-    "half": 41,
-    "of": 82,
+    "half": 44,
+    "of": 88,
     "units": [
      {
       "unit": "g1-rules-and-good-citizens",
-      "lastDay": 11
+      "lastDay": 13
      },
      {
       "unit": "g1-families-long-ago-and-today",
-      "lastDay": 30
+      "lastDay": 32
      }
     ]
    }
@@ -5338,6 +5715,18 @@
        "n": 4,
        "title": "Long Ago and Today",
        "type": "K-716"
+      },
+      {
+       "lesson": "1:washington-lincoln#k-coins-as-sources",
+       "n": 5,
+       "title": "A Coin and a Letter: Sources About the Past",
+       "type": "G1-663"
+      },
+      {
+       "lesson": "1:ask-someone-older#k-ask-someone-older",
+       "n": 6,
+       "title": "Ask Someone Older: When You Were Little",
+       "type": "G1-657"
       }
      ]
     },
@@ -5368,6 +5757,12 @@
        "type": "K-718"
       },
       {
+       "lesson": "1:jobs-earning-money#k-jobs-and-pay",
+       "n": 7,
+       "title": "Jobs and Earning Money",
+       "type": "G1-667"
+      },
+      {
        "lesson": "K:how-needs-and-wants-are-met",
        "n": 3,
        "title": "How Needs and Wants Are Met",
@@ -5391,19 +5786,19 @@
      "alts": [
       {
        "lesson": "K:martin-luther-king",
-       "n": 4,
+       "n": 5,
        "title": "Martin Luther King Jr.",
        "type": "K-720"
       },
       {
        "lesson": "K:fair-for-everyone",
-       "n": 5,
+       "n": 6,
        "title": "Fair for Everyone",
        "type": "K-721"
       },
       {
        "lesson": "K:class-vote",
-       "n": 6,
+       "n": 8,
        "title": "Our Class Vote",
        "type": "K-726"
       },
@@ -5418,6 +5813,18 @@
        "n": 3,
        "title": "Patriotic Holidays and Their Customs",
        "type": "K-810"
+      },
+      {
+       "lesson": "K:helped-shape-texas",
+       "n": 4,
+       "title": "They Helped Shape Texas and Our Country",
+       "type": "K-851"
+      },
+      {
+       "lesson": "K:solve-it-in-six-steps",
+       "n": 7,
+       "title": "Solve a Class Problem in Six Steps",
+       "type": "K-900"
       }
      ]
     },
@@ -5431,21 +5838,27 @@
      "alts": [
       {
        "lesson": "K:neighborhood-map",
-       "n": 2,
+       "n": 3,
        "title": "A Map of a Neighborhood",
        "type": "K-723"
       },
       {
        "lesson": "K:transport-flying",
-       "n": 3,
+       "n": 4,
        "title": "On Land, on Water, in the Air",
        "type": "K-210"
       },
       {
        "lesson": "K:hot-cold-places",
-       "n": 4,
+       "n": 5,
        "title": "Hot Places, Cold Places",
        "type": "K-724"
+      },
+      {
+       "lesson": "K:what-is-this-place-like",
+       "n": 2,
+       "title": "What Is This Place Like?",
+       "type": "K-899"
       }
      ]
     }
@@ -5603,6 +6016,12 @@
      "type": "G2-517",
      "rank": 1,
      "alts": [
+      {
+       "lesson": "3:unit-squares#g2-cover-with-unit-squares",
+       "n": 7,
+       "title": "Cover It with Unit Squares",
+       "type": "G3-785"
+      },
       {
        "lesson": "2:measure-with-ruler",
        "n": 1,
@@ -5942,8 +6361,8 @@
     }
    ],
    "taughtBy": {
-    "half": 94.5,
-    "of": 189,
+    "half": 95.5,
+    "of": 191,
     "units": [
      {
       "unit": "g2-fact-strategies-within-20",
@@ -6209,7 +6628,7 @@
      "alts": [
       {
        "lesson": "1:coins",
-       "n": 6,
+       "n": 7,
        "title": "Count coins",
        "type": "G1-228"
       },
@@ -6227,7 +6646,7 @@
       },
       {
        "lesson": "1:ordinal-numbers",
-       "n": 5,
+       "n": 6,
        "title": "Ordinal numbers to tenth",
        "type": "G1-315"
       }
@@ -6402,8 +6821,14 @@
        "type": "G2-546"
       },
       {
+       "lesson": "3:closed-open-syllables#g2-closed-open-syllables",
+       "n": 5,
+       "title": "Closed and Open Syllables",
+       "type": "G3-512"
+      },
+      {
        "lesson": "2:tricky-words-could-would-should",
-       "n": 6,
+       "n": 7,
        "title": "Tricky words: could, would, should",
        "type": "G2-548"
       }
@@ -6464,8 +6889,14 @@
        "type": "G2-876"
       },
       {
-       "lesson": "2:cloze-context",
+       "lesson": "2:reading-journal",
        "n": 5,
+       "title": "Choose a Just-Right Book and Keep a Reading Log",
+       "type": "G2-881"
+      },
+      {
+       "lesson": "2:cloze-context",
+       "n": 6,
        "title": "Fill in the story's missing words",
        "type": "G2-350"
       }
@@ -6610,6 +7041,12 @@
        "type": "G2-565"
       },
       {
+       "lesson": "3:primary-secondary#g2-primary-secondary",
+       "n": 6,
+       "title": "Primary and Secondary Sources",
+       "type": "G3-624"
+      },
+      {
        "lesson": "2:research-class-report",
        "n": 4,
        "title": "Research with two books: a class report",
@@ -6623,7 +7060,7 @@
       },
       {
        "lesson": "2:listen-and-comment",
-       "n": 6,
+       "n": 7,
        "title": "Listener Card: A Fact, Praise, and a Question",
        "type": "G2-772"
       }
@@ -6698,6 +7135,12 @@
        "n": 4,
        "title": "Capitals for holidays, places, and brand names",
        "type": "G2-563"
+      },
+      {
+       "lesson": "3:opinion-and-reasons#g2-fact-or-opinion",
+       "n": 6,
+       "title": "Fact or Opinion?",
+       "type": "G3-548"
       },
       {
        "lesson": "2:plan-an-opinion",
@@ -6841,8 +7284,14 @@
        "type": "G2-546"
       },
       {
+       "lesson": "3:closed-open-syllables#g2-closed-open-syllables",
+       "n": 5,
+       "title": "Closed and Open Syllables",
+       "type": "G3-512"
+      },
+      {
        "lesson": "2:tricky-words-could-would-should",
-       "n": 6,
+       "n": 7,
        "title": "Tricky words: could, would, should",
        "type": "G2-548"
       }
@@ -6903,8 +7352,14 @@
        "type": "G2-876"
       },
       {
-       "lesson": "2:cloze-context",
+       "lesson": "2:reading-journal",
        "n": 5,
+       "title": "Choose a Just-Right Book and Keep a Reading Log",
+       "type": "G2-881"
+      },
+      {
+       "lesson": "2:cloze-context",
+       "n": 6,
        "title": "Fill in the story's missing words",
        "type": "G2-350"
       }
@@ -6912,8 +7367,8 @@
     }
    ],
    "taughtBy": {
-    "half": 107.5,
-    "of": 215,
+    "half": 111.5,
+    "of": 223,
     "units": [
      {
       "unit": "g2-long-vowels-and-vowel-teams",
@@ -6929,15 +7384,15 @@
      },
      {
       "unit": "g2-bossy-r-and-longer-words",
-      "lastDay": 58
+      "lastDay": 60
      },
      {
       "unit": "g2-spelling-and-word-building",
-      "lastDay": 81
+      "lastDay": 83
      },
      {
       "unit": "g2-stories-facts-and-writing",
-      "lastDay": 98
+      "lastDay": 102
      }
     ]
    }
@@ -7071,28 +7526,32 @@
        "n": 3,
        "title": "Characters, Setting, and Big Events",
        "type": "G1-580"
-      },
-      {
-       "lesson": "1:retell-and-lesson",
-       "n": 5,
-       "title": "Retell the Story and Tell Its Lesson",
-       "type": "G1-581"
-      },
+      }
+     ]
+    },
+    {
+     "unit": "g1-story-lessons-narrators-and-book-talk",
+     "lesson": "1:retell-and-lesson",
+     "n": 1,
+     "title": "Retell the Story and Tell Its Lesson",
+     "type": "G1-581",
+     "rank": 1,
+     "alts": [
       {
        "lesson": "1:feeling-and-sense-words",
-       "n": 6,
+       "n": 2,
        "title": "Words That Show Feelings and Senses",
        "type": "G1-582"
       },
       {
        "lesson": "1:who-tells-the-story",
-       "n": 7,
+       "n": 3,
        "title": "Who Is Telling the Story?",
        "type": "G1-583"
       },
       {
        "lesson": "1:connections-and-comments",
-       "n": 9,
+       "n": 5,
        "title": "My Connections and Comments",
        "type": "G1-886"
       }
@@ -7114,25 +7573,31 @@
       },
       {
        "lesson": "1:compare-two-characters",
-       "n": 3,
+       "n": 4,
        "title": "Two Characters, Two Adventures: Compare Them",
        "type": "G1-793"
       },
       {
        "lesson": "1:ask-to-clear-it-up",
-       "n": 4,
+       "n": 5,
        "title": "Ask to Clear It Up: Questions in a Class Talk",
        "type": "G1-795"
       },
       {
        "lesson": "1:key-details-read-aloud",
-       "n": 5,
+       "n": 6,
        "title": "Listen and Answer: Key Details of a Text Read Aloud",
        "type": "G1-796"
       },
       {
+       "lesson": "2:rhyme-repeat-and-beat#g1-rhyme-and-repeat",
+       "n": 3,
+       "title": "The Wind: Rhyme, Rhythm, and Repeated Lines",
+       "type": "G2-768"
+      },
+      {
        "lesson": "1:meet-tell-share-feelings",
-       "n": 8,
+       "n": 9,
        "title": "Meet, Tell, and Share Feelings",
        "type": "G1-893"
       }
@@ -7175,14 +7640,14 @@
     {
      "unit": "g1-words-and-how-they-work",
      "lesson": "1:articles",
-     "n": 4,
+     "n": 5,
      "title": "A or an: sort the words",
      "type": "G1-292",
      "rank": 1,
      "alts": [
       {
        "lesson": "1:time-words",
-       "n": 8,
+       "n": 9,
        "title": "Yesterday, Today, Tomorrow: Time Words",
        "type": "G1-894"
       },
@@ -7193,56 +7658,33 @@
        "type": "G1-262"
       },
       {
-       "lesson": "1:word-classes",
+       "lesson": "2:dictionary-and-glossary-meanings#g1-dictionary-meanings",
        "n": 2,
+       "title": "Which Meaning Fits? A Dictionary Page",
+       "type": "G2-776"
+      },
+      {
+       "lesson": "1:word-classes",
+       "n": 3,
        "title": "Nouns, verbs, and adjectives",
        "type": "G1-293"
       },
       {
        "lesson": "1:pronouns",
-       "n": 3,
+       "n": 4,
        "title": "He, she, it, they",
        "type": "G1-352"
-      }
-     ]
-    },
-    {
-     "unit": "g1-sentences-nouns-and-commas",
-     "lesson": "1:complete-sentences",
-     "n": 1,
-     "title": "Say It in a Complete Sentence",
-     "type": "G1-799",
-     "rank": 1,
-     "alts": [
-      {
-       "lesson": "1:common-proper-possessive-nouns",
-       "n": 2,
-       "title": "Common, Proper, and Possessive Nouns",
-       "type": "G1-780"
-      },
-      {
-       "lesson": "1:noun-verb-agreement",
-       "n": 3,
-       "title": "He Hops, We Hop: Matching Action Words",
-       "type": "G1-781"
-      },
-      {
-       "lesson": "1:prepositions",
-       "n": 4,
-       "title": "Which Way? Toward, Through, Around, and More",
-       "type": "G1-782"
-      },
-      {
-       "lesson": "1:commas-dates-lists",
-       "n": 5,
-       "title": "Commas in Dates and Lists",
-       "type": "G1-783"
       }
      ]
     }
    ],
    "from": "end-of-1",
    "cut": [
+    {
+     "unit": "g1-sentences-nouns-and-commas",
+     "lesson": "1:complete-sentences",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
     {
      "unit": "g1-writing-stories-opinions-and-facts",
      "lesson": "1:revise-and-edit-checklist",
@@ -7261,6 +7703,11 @@
     {
      "unit": "g1-reading-informational-texts-closely",
      "lesson": "1:connect-two-things",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "g1-informational-texts-purpose-and-ads",
+     "lesson": "1:key-idea-from-pictures",
      "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
     },
     {
@@ -7287,44 +7734,50 @@
      "rank": 1,
      "alts": [
       {
+       "lesson": "2:reduce-reuse-recycle-replant",
+       "n": 2,
+       "title": "Reduce, Reuse, Recycle",
+       "type": "G2-885"
+      },
+      {
        "lesson": "2:describe-materials",
-       "n": 3,
+       "n": 4,
        "title": "Describe It: Hard, Bendy, Rough, Soaks Up Water",
        "type": "G2-584"
       },
       {
        "lesson": "2:sink-float",
-       "n": 4,
+       "n": 5,
        "title": "Floating Facts: Shape the Clay",
        "type": "G2-382"
       },
       {
        "lesson": "2:best-material",
-       "n": 5,
+       "n": 6,
        "title": "The Best Material for the Job",
        "type": "G2-585"
       },
       {
        "lesson": "2:take-apart-build",
-       "n": 7,
+       "n": 8,
        "title": "Take It Apart, Build Something New",
        "type": "G2-586"
       },
       {
        "lesson": "2:safe-material-tests",
-       "n": 2,
+       "n": 3,
        "title": "Safe Material Tests",
        "type": "G2-850"
       },
       {
        "lesson": "2:materials-solve-problems",
-       "n": 6,
+       "n": 7,
        "title": "Materials That Solve Problems",
        "type": "G2-851"
       },
       {
        "lesson": "2:natural-or-human-made",
-       "n": 8,
+       "n": 9,
        "title": "Natural or Human-Made",
        "type": "G2-852"
       }
@@ -7555,32 +8008,84 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "2:best-material",
+       "lesson": "2:sink-float",
        "n": 5,
+       "title": "Floating Facts: Shape the Clay",
+       "type": "G2-382"
+      },
+      {
+       "lesson": "2:best-material",
+       "n": 6,
        "title": "The Best Material for the Job",
        "type": "G2-585"
       },
       {
        "lesson": "2:take-apart-build",
-       "n": 7,
+       "n": 8,
        "title": "Take It Apart, Build Something New",
        "type": "G2-586"
       },
       {
        "lesson": "2:safe-material-tests",
-       "n": 2,
+       "n": 3,
        "title": "Safe Material Tests",
        "type": "G2-850"
       },
       {
        "lesson": "2:materials-solve-problems",
-       "n": 6,
+       "n": 7,
        "title": "Materials That Solve Problems",
        "type": "G2-851"
       },
       {
        "lesson": "2:natural-or-human-made",
+       "n": 9,
+       "title": "Natural or Human-Made",
+       "type": "G2-852"
+      }
+     ]
+    },
+    {
+     "unit": "g2-properties-of-materials",
+     "lesson": "2:reduce-reuse-recycle-replant",
+     "n": 2,
+     "title": "Reduce, Reuse, Recycle",
+     "type": "G2-885",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "2:sink-float",
+       "n": 5,
+       "title": "Floating Facts: Shape the Clay",
+       "type": "G2-382"
+      },
+      {
+       "lesson": "2:best-material",
+       "n": 6,
+       "title": "The Best Material for the Job",
+       "type": "G2-585"
+      },
+      {
+       "lesson": "2:take-apart-build",
        "n": 8,
+       "title": "Take It Apart, Build Something New",
+       "type": "G2-586"
+      },
+      {
+       "lesson": "2:safe-material-tests",
+       "n": 3,
+       "title": "Safe Material Tests",
+       "type": "G2-850"
+      },
+      {
+       "lesson": "2:materials-solve-problems",
+       "n": 7,
+       "title": "Materials That Solve Problems",
+       "type": "G2-851"
+      },
+      {
+       "lesson": "2:natural-or-human-made",
+       "n": 9,
        "title": "Natural or Human-Made",
        "type": "G2-852"
       }
@@ -7589,79 +8094,45 @@
     {
      "unit": "g2-properties-of-materials",
      "lesson": "2:describe-materials",
-     "n": 3,
+     "n": 4,
      "title": "Describe It: Hard, Bendy, Rough, Soaks Up Water",
      "type": "G2-584",
-     "rank": 2,
-     "alts": [
-      {
-       "lesson": "2:best-material",
-       "n": 5,
-       "title": "The Best Material for the Job",
-       "type": "G2-585"
-      },
-      {
-       "lesson": "2:take-apart-build",
-       "n": 7,
-       "title": "Take It Apart, Build Something New",
-       "type": "G2-586"
-      },
-      {
-       "lesson": "2:safe-material-tests",
-       "n": 2,
-       "title": "Safe Material Tests",
-       "type": "G2-850"
-      },
-      {
-       "lesson": "2:materials-solve-problems",
-       "n": 6,
-       "title": "Materials That Solve Problems",
-       "type": "G2-851"
-      },
-      {
-       "lesson": "2:natural-or-human-made",
-       "n": 8,
-       "title": "Natural or Human-Made",
-       "type": "G2-852"
-      }
-     ]
-    },
-    {
-     "unit": "g2-properties-of-materials",
-     "lesson": "2:sink-float",
-     "n": 4,
-     "title": "Floating Facts: Shape the Clay",
-     "type": "G2-382",
      "rank": 2,
      "topUp": "after a ruling",
      "alts": [
       {
-       "lesson": "2:best-material",
+       "lesson": "2:sink-float",
        "n": 5,
+       "title": "Floating Facts: Shape the Clay",
+       "type": "G2-382"
+      },
+      {
+       "lesson": "2:best-material",
+       "n": 6,
        "title": "The Best Material for the Job",
        "type": "G2-585"
       },
       {
        "lesson": "2:take-apart-build",
-       "n": 7,
+       "n": 8,
        "title": "Take It Apart, Build Something New",
        "type": "G2-586"
       },
       {
        "lesson": "2:safe-material-tests",
-       "n": 2,
+       "n": 3,
        "title": "Safe Material Tests",
        "type": "G2-850"
       },
       {
        "lesson": "2:materials-solve-problems",
-       "n": 6,
+       "n": 7,
        "title": "Materials That Solve Problems",
        "type": "G2-851"
       },
       {
        "lesson": "2:natural-or-human-made",
-       "n": 8,
+       "n": 9,
        "title": "Natural or Human-Made",
        "type": "G2-852"
       }
@@ -7736,16 +8207,16 @@
     }
    ],
    "taughtBy": {
-    "half": 52.5,
-    "of": 105,
+    "half": 53.5,
+    "of": 107,
     "units": [
      {
       "unit": "g2-properties-of-materials",
-      "lastDay": 21
+      "lastDay": 23
      },
      {
       "unit": "g2-land-and-water",
-      "lastDay": 35
+      "lastDay": 37
      }
     ]
    }
@@ -7958,15 +8429,21 @@
       },
       {
        "lesson": "1:like-parents",
-       "n": 3,
+       "n": 4,
        "title": "Like Their Parents, but Not Exactly",
        "type": "G1-640"
       },
       {
        "lesson": "1:seedlings-and-parent",
-       "n": 4,
+       "n": 5,
        "title": "Young Plants and Grown Plants",
        "type": "G1-641"
+      },
+      {
+       "lesson": "1:life-cycles-bird-mammal-fish",
+       "n": 3,
+       "title": "Life Cycles: A Bird, a Mammal, and a Fish",
+       "type": "G1-900"
       }
      ]
     },
@@ -7979,38 +8456,54 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "1:sink-float",
-       "n": 4,
-       "title": "Sink or Float? Predict and Test",
-       "type": "G1-204"
-      },
-      {
-       "lesson": "1:design-a-raft",
-       "n": 5,
-       "title": "Design a Raft",
-       "type": "G1-642"
-      },
-      {
-       "lesson": "1:test-two-rafts",
-       "n": 6,
-       "title": "Test Two Rafts",
-       "type": "G1-643"
+       "lesson": "1:sort-by-property",
+       "n": 2,
+       "title": "Sort by Shape, Color, Texture, Size, and Weight",
+       "type": "G1-898"
       },
       {
        "lesson": "1:soil-detectives",
-       "n": 2,
+       "n": 3,
        "title": "Soil Detectives",
        "type": "G1-874"
       },
       {
        "lesson": "1:rocks-soil-water-uses",
-       "n": 3,
+       "n": 4,
        "title": "Rocks, Soil, and Water Help Us",
        "type": "G1-875"
       },
       {
+       "lesson": "1:puddle-to-ocean",
+       "n": 5,
+       "title": "From a Puddle to the Ocean",
+       "type": "G1-899"
+      }
+     ]
+    },
+    {
+     "unit": "g1-sink-float-and-rafts",
+     "lesson": "1:sink-float",
+     "n": 1,
+     "title": "Sink or Float? Predict and Test",
+     "type": "G1-204",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:design-a-raft",
+       "n": 2,
+       "title": "Design a Raft",
+       "type": "G1-642"
+      },
+      {
+       "lesson": "1:test-two-rafts",
+       "n": 3,
+       "title": "Test Two Rafts",
+       "type": "G1-643"
+      },
+      {
        "lesson": "1:evidence-about-materials",
-       "n": 7,
+       "n": 4,
        "title": "Listen for Evidence About Materials",
        "type": "G1-869"
       }
@@ -8037,37 +8530,43 @@
      "alts": [
       {
        "lesson": "2:community-laws",
-       "n": 3,
+       "n": 4,
        "title": "Laws in Our Community",
        "type": "G2-615"
       },
       {
        "lesson": "2:levels-of-government",
-       "n": 4,
+       "n": 5,
        "title": "Local, State and National Government",
        "type": "G2-616"
       },
       {
        "lesson": "2:government-services",
-       "n": 6,
+       "n": 7,
        "title": "Services Our Government Provides",
        "type": "G2-617"
       },
       {
        "lesson": "2:who-does-what-in-town",
-       "n": 7,
+       "n": 8,
        "title": "Who Does What? Working Together in Town",
        "type": "G2-757"
       },
       {
+       "lesson": "K:solve-it-in-six-steps#g2-solve-it-in-six-steps",
+       "n": 3,
+       "title": "Solve It in Six Steps: Write the Plan",
+       "type": "K-900"
+      },
+      {
        "lesson": "2:mayor-governor-president",
-       "n": 5,
+       "n": 6,
        "title": "Mayor, Governor and President: Elected or Appointed",
        "type": "G2-822"
       },
       {
        "lesson": "2:service-to-community",
-       "n": 8,
+       "n": 9,
        "title": "Good Citizens Serve the Community",
        "type": "G2-823"
       }
@@ -8098,6 +8597,12 @@
        "n": 5,
        "title": "Symbols of Freedom, Individualism and Inventiveness",
        "type": "G2-827"
+      },
+      {
+       "lesson": "1:symbols-of-texas-and-the-us#g2-state-and-national-symbols",
+       "n": 6,
+       "title": "State and National Symbols, Birds, and Flowers",
+       "type": "G1-902"
       }
      ]
     },
@@ -8122,8 +8627,14 @@
        "type": "G2-618"
       },
       {
+       "lesson": "2:reduce-reuse-recycle-replant#g2-conserve-and-replenish",
+       "n": 7,
+       "title": "Conserve and Replenish Earth's Resources",
+       "type": "G2-885"
+      },
+      {
        "lesson": "2:disaster-ready",
-       "n": 6,
+       "n": 8,
        "title": "When Disaster Strikes",
        "type": "G2-619"
       },
@@ -8138,6 +8649,12 @@
        "n": 3,
        "title": "Find Texas, Austin, Washington, D.C., Canada and Mexico",
        "type": "G2-834"
+      },
+      {
+       "lesson": "2:people-change-the-land",
+       "n": 6,
+       "title": "People Change the Land",
+       "type": "G2-886"
       }
      ]
     },
@@ -8311,31 +8828,37 @@
      "alts": [
       {
        "lesson": "2:levels-of-government",
-       "n": 4,
+       "n": 5,
        "title": "Local, State and National Government",
        "type": "G2-616"
       },
       {
        "lesson": "2:government-services",
-       "n": 6,
+       "n": 7,
        "title": "Services Our Government Provides",
        "type": "G2-617"
       },
       {
        "lesson": "2:who-does-what-in-town",
-       "n": 7,
+       "n": 8,
        "title": "Who Does What? Working Together in Town",
        "type": "G2-757"
       },
       {
+       "lesson": "K:solve-it-in-six-steps#g2-solve-it-in-six-steps",
+       "n": 3,
+       "title": "Solve It in Six Steps: Write the Plan",
+       "type": "K-900"
+      },
+      {
        "lesson": "2:mayor-governor-president",
-       "n": 5,
+       "n": 6,
        "title": "Mayor, Governor and President: Elected or Appointed",
        "type": "G2-822"
       },
       {
        "lesson": "2:service-to-community",
-       "n": 8,
+       "n": 9,
        "title": "Good Citizens Serve the Community",
        "type": "G2-823"
       }
@@ -8344,38 +8867,44 @@
     {
      "unit": "g2-our-class-and-community",
      "lesson": "2:community-laws",
-     "n": 3,
+     "n": 4,
      "title": "Laws in Our Community",
      "type": "G2-615",
      "rank": 2,
      "alts": [
       {
        "lesson": "2:levels-of-government",
-       "n": 4,
+       "n": 5,
        "title": "Local, State and National Government",
        "type": "G2-616"
       },
       {
        "lesson": "2:government-services",
-       "n": 6,
+       "n": 7,
        "title": "Services Our Government Provides",
        "type": "G2-617"
       },
       {
        "lesson": "2:who-does-what-in-town",
-       "n": 7,
+       "n": 8,
        "title": "Who Does What? Working Together in Town",
        "type": "G2-757"
       },
       {
+       "lesson": "K:solve-it-in-six-steps#g2-solve-it-in-six-steps",
+       "n": 3,
+       "title": "Solve It in Six Steps: Write the Plan",
+       "type": "K-900"
+      },
+      {
        "lesson": "2:mayor-governor-president",
-       "n": 5,
+       "n": 6,
        "title": "Mayor, Governor and President: Elected or Appointed",
        "type": "G2-822"
       },
       {
        "lesson": "2:service-to-community",
-       "n": 8,
+       "n": 9,
        "title": "Good Citizens Serve the Community",
        "type": "G2-823"
       }
@@ -8400,6 +8929,12 @@
        "n": 5,
        "title": "Symbols of Freedom, Individualism and Inventiveness",
        "type": "G2-827"
+      },
+      {
+       "lesson": "1:symbols-of-texas-and-the-us#g2-state-and-national-symbols",
+       "n": 6,
+       "title": "State and National Symbols, Birds, and Flowers",
+       "type": "G1-902"
       }
      ]
     },
@@ -8422,6 +8957,12 @@
        "n": 5,
        "title": "Symbols of Freedom, Individualism and Inventiveness",
        "type": "G2-827"
+      },
+      {
+       "lesson": "1:symbols-of-texas-and-the-us#g2-state-and-national-symbols",
+       "n": 6,
+       "title": "State and National Symbols, Birds, and Flowers",
+       "type": "G1-902"
       }
      ]
     },
@@ -8440,8 +8981,14 @@
        "type": "G2-618"
       },
       {
+       "lesson": "2:reduce-reuse-recycle-replant#g2-conserve-and-replenish",
+       "n": 7,
+       "title": "Conserve and Replenish Earth's Resources",
+       "type": "G2-885"
+      },
+      {
        "lesson": "2:disaster-ready",
-       "n": 6,
+       "n": 8,
        "title": "When Disaster Strikes",
        "type": "G2-619"
       },
@@ -8456,6 +9003,12 @@
        "n": 3,
        "title": "Find Texas, Austin, Washington, D.C., Canada and Mexico",
        "type": "G2-834"
+      },
+      {
+       "lesson": "2:people-change-the-land",
+       "n": 6,
+       "title": "People Change the Land",
+       "type": "G2-886"
       }
      ]
     },
@@ -8474,8 +9027,14 @@
        "type": "G2-618"
       },
       {
+       "lesson": "2:reduce-reuse-recycle-replant#g2-conserve-and-replenish",
+       "n": 7,
+       "title": "Conserve and Replenish Earth's Resources",
+       "type": "G2-885"
+      },
+      {
        "lesson": "2:disaster-ready",
-       "n": 6,
+       "n": 8,
        "title": "When Disaster Strikes",
        "type": "G2-619"
       },
@@ -8490,25 +9049,31 @@
        "n": 3,
        "title": "Find Texas, Austin, Washington, D.C., Canada and Mexico",
        "type": "G2-834"
+      },
+      {
+       "lesson": "2:people-change-the-land",
+       "n": 6,
+       "title": "People Change the Land",
+       "type": "G2-886"
       }
      ]
     }
    ],
    "taughtBy": {
-    "half": 52.5,
-    "of": 105,
+    "half": 57.5,
+    "of": 115,
     "units": [
      {
       "unit": "g2-our-class-and-community",
-      "lastDay": 19
+      "lastDay": 21
      },
      {
       "unit": "g2-celebrations-landmarks-symbols",
-      "lastDay": 32
+      "lastDay": 38
      },
      {
       "unit": "g2-maps-and-our-world",
-      "lastDay": 47
+      "lastDay": 57
      }
     ]
    }
@@ -8537,15 +9102,21 @@
       },
       {
        "lesson": "1:good-citizen",
-       "n": 3,
+       "n": 4,
        "title": "Being a Good Citizen",
        "type": "G1-654"
       },
       {
        "lesson": "1:leaders-jobs",
-       "n": 4,
+       "n": 5,
        "title": "Leaders and Their Jobs",
        "type": "G1-655"
+      },
+      {
+       "lesson": "K:solve-it-in-six-steps#g1-solve-it-in-six-steps",
+       "n": 3,
+       "title": "Solve It in Six Steps: Good and Bad Ideas",
+       "type": "K-900"
       }
      ]
     },
@@ -8657,43 +9228,49 @@
      "alts": [
       {
        "lesson": "1:washington-lincoln",
-       "n": 4,
+       "n": 5,
        "title": "George Washington and Abraham Lincoln",
        "type": "G1-663"
       },
       {
        "lesson": "1:fourth-of-july",
-       "n": 6,
+       "n": 7,
        "title": "Why We Have the Fourth of July",
        "type": "G1-664"
       },
       {
        "lesson": "1:people-made-fairer",
-       "n": 7,
+       "n": 8,
        "title": "People Who Made Life Fairer",
        "type": "G1-665"
       },
       {
-       "lesson": "1:the-two-pledges",
+       "lesson": "1:symbols-of-texas-and-the-us",
        "n": 2,
+       "title": "Symbols of Texas and the United States",
+       "type": "G1-902"
+      },
+      {
+       "lesson": "1:the-two-pledges",
+       "n": 3,
        "title": "The Two Pledges and What They Mean",
        "type": "G1-849"
       },
       {
        "lesson": "1:anthems-mottoes-customs",
-       "n": 3,
+       "n": 4,
        "title": "Anthems, Mottoes and Patriotic Customs",
        "type": "G1-850"
       },
       {
        "lesson": "1:houston-and-washington",
-       "n": 5,
+       "n": 6,
        "title": "Sam Houston and George Washington",
        "type": "G1-848"
       },
       {
        "lesson": "1:folktales-and-legends",
-       "n": 8,
+       "n": 9,
        "title": "What Folktales and Legends Tell Us",
        "type": "G1-851"
       }
@@ -8721,7 +9298,7 @@
       },
       {
        "lesson": "1:saving-goal",
-       "n": 5,
+       "n": 6,
        "title": "Saving for a Goal",
        "type": "G1-668"
       },
@@ -8732,8 +9309,14 @@
        "type": "G1-855"
       },
       {
+       "lesson": "1:choices-when-we-buy",
+       "n": 5,
+       "title": "Choices When We Buy",
+       "type": "G1-901"
+      },
+      {
        "lesson": "1:spend-save-give",
-       "n": 6,
+       "n": 7,
        "title": "Spend, Save, or Give",
        "type": "G1-864"
       }
@@ -8875,6 +9458,12 @@
        "n": 6,
        "title": "Read a measuring cup",
        "type": "G2-260"
+      },
+      {
+       "lesson": "3:liquid-volume-or-weight",
+       "n": 7,
+       "title": "Liquid Volume or Weight? Choose What to Measure",
+       "type": "G3-949"
       },
       {
        "lesson": "3:add-subtract-time",
@@ -9206,8 +9795,8 @@
     }
    ],
    "taughtBy": {
-    "half": 82,
-    "of": 164,
+    "half": 83,
+    "of": 166,
     "units": [
      {
       "unit": "g3-rounding-adding-subtracting",
@@ -9379,6 +9968,12 @@
      "type": "G2-517",
      "rank": 1,
      "alts": [
+      {
+       "lesson": "3:unit-squares#g2-cover-with-unit-squares",
+       "n": 7,
+       "title": "Cover It with Unit Squares",
+       "type": "G3-785"
+      },
       {
        "lesson": "2:measure-with-ruler",
        "n": 1,
@@ -9557,8 +10152,14 @@
        "type": "G3-399"
       },
       {
-       "lesson": "3:word-fields",
+       "lesson": "3:word-partners-in-a-text",
        "n": 5,
+       "title": "Synonyms, Antonyms, Homophones, Homographs, and Idioms",
+       "type": "G3-956"
+      },
+      {
+       "lesson": "3:word-fields",
+       "n": 6,
        "title": "Words for go and words for look",
        "type": "G3-397"
       }
@@ -9653,14 +10254,26 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "3:discussion-rules",
+       "lesson": "3:read-mark-and-fix",
+       "n": 3,
+       "title": "Read, Mark, and Fix What I Do Not Understand",
+       "type": "G3-957"
+      },
+      {
+       "lesson": "3:chapter-book-log",
        "n": 4,
+       "title": "Choose a Chapter Book and Keep a Reading Log",
+       "type": "G3-950"
+      },
+      {
+       "lesson": "3:discussion-rules",
+       "n": 6,
        "title": "Discussion Rules: Gaining the Floor with Respect",
        "type": "G3-831"
       },
       {
        "lesson": "3:discussion-stay-on-topic",
-       "n": 5,
+       "n": 7,
        "title": "Check, Stay on Topic, Link Your Comment",
        "type": "G3-832"
       }
@@ -9882,9 +10495,15 @@
       },
       {
        "lesson": "3:homophones",
-       "n": 6,
+       "n": 7,
        "title": "Homophones: Their, There, They're, and More",
        "type": "G3-933"
+      },
+      {
+       "lesson": "3:pronoun-cases",
+       "n": 6,
+       "title": "Pronoun Cases: She or Her, They or Them",
+       "type": "G3-962"
       }
      ]
     },
@@ -9959,56 +10578,78 @@
        "n": 6,
        "title": "Endings That Wrap Up the Story",
        "type": "G3-837"
+      },
+      {
+       "lesson": "3:write-poems-with-craft",
+       "n": 7,
+       "title": "Write a Poem With Craft",
+       "type": "G3-961"
       }
      ]
     },
     {
      "unit": "g3-point-of-view-and-comparing-texts",
+     "lesson": "3:chapters-scenes-stanzas",
+     "n": 1,
+     "title": "Chapters, scenes, and stanzas",
+     "type": "G3-572",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:point-of-view",
+       "n": 3,
+       "title": "Whose point of view?",
+       "type": "G3-574"
+      },
+      {
+       "lesson": "3:first-or-third-person",
+       "n": 4,
+       "title": "First Person or Third Person?",
+       "type": "G3-960"
+      }
+     ]
+    },
+    {
+     "unit": "g3-authors-craft-and-comparing-texts",
      "lesson": "3:literal-nonliteral",
-     "n": 4,
+     "n": 2,
      "title": "Literal and nonliteral language",
      "type": "G3-576",
      "rank": 1,
      "alts": [
       {
-       "lesson": "3:chapters-scenes-stanzas",
-       "n": 1,
-       "title": "Chapters, scenes, and stanzas",
-       "type": "G3-572"
-      },
-      {
-       "lesson": "3:point-of-view",
-       "n": 2,
-       "title": "Whose point of view?",
-       "type": "G3-574"
-      },
-      {
        "lesson": "3:audience-purpose-message",
-       "n": 3,
+       "n": 1,
        "title": "Audience, Purpose, and Message",
        "type": "G3-946"
       },
       {
+       "lesson": "3:authors-tools",
+       "n": 3,
+       "title": "An Author's Tools: Imagery, Similes, Sound Words",
+       "type": "G3-959"
+      },
+      {
        "lesson": "3:voice-and-hyperbole",
-       "n": 5,
+       "n": 4,
        "title": "Voice and Hyperbole",
        "type": "G3-947"
       },
       {
        "lesson": "3:two-books-one-author",
-       "n": 6,
+       "n": 5,
        "title": "Two books by one author",
        "type": "G3-577"
       },
       {
        "lesson": "3:two-texts-one-topic",
-       "n": 7,
+       "n": 6,
        "title": "Two texts on one topic",
-       "type": "G3-579"
+       "type": "G3-580"
       },
       {
        "lesson": "3:what-the-picture-adds",
-       "n": 8,
+       "n": 7,
        "title": "How the Picture Adds to the Words: Mood, Character, Setting",
        "type": "G3-830"
       }
@@ -10097,8 +10738,14 @@
        "type": "G3-399"
       },
       {
-       "lesson": "3:word-fields",
+       "lesson": "3:word-partners-in-a-text",
        "n": 5,
+       "title": "Synonyms, Antonyms, Homophones, Homographs, and Idioms",
+       "type": "G3-956"
+      },
+      {
+       "lesson": "3:word-fields",
+       "n": 6,
        "title": "Words for go and words for look",
        "type": "G3-397"
       }
@@ -10193,14 +10840,26 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "3:discussion-rules",
+       "lesson": "3:read-mark-and-fix",
+       "n": 3,
+       "title": "Read, Mark, and Fix What I Do Not Understand",
+       "type": "G3-957"
+      },
+      {
+       "lesson": "3:chapter-book-log",
        "n": 4,
+       "title": "Choose a Chapter Book and Keep a Reading Log",
+       "type": "G3-950"
+      },
+      {
+       "lesson": "3:discussion-rules",
+       "n": 6,
        "title": "Discussion Rules: Gaining the Floor with Respect",
        "type": "G3-831"
       },
       {
        "lesson": "3:discussion-stay-on-topic",
-       "n": 5,
+       "n": 7,
        "title": "Check, Stay on Topic, Link Your Comment",
        "type": "G3-832"
       }
@@ -10282,8 +10941,8 @@
     }
    ],
    "taughtBy": {
-    "half": 110,
-    "of": 220,
+    "half": 120.5,
+    "of": 241,
     "units": [
      {
       "unit": "g3-reading-long-words",
@@ -10291,27 +10950,27 @@
      },
      {
       "unit": "g3-words-and-their-meanings",
-      "lastDay": 32
+      "lastDay": 34
      },
      {
       "unit": "g3-dictionary-and-exact-words",
-      "lastDay": 45
+      "lastDay": 47
      },
      {
       "unit": "g3-stories-evidence-lessons-characters",
-      "lastDay": 64
+      "lastDay": 66
      },
      {
       "unit": "g3-discussing-stories-and-reading-aloud",
-      "lastDay": 77
+      "lastDay": 83
      },
      {
       "unit": "g3-reading-to-learn-informational-texts",
-      "lastDay": 92
+      "lastDay": 98
      },
      {
       "unit": "g3-informational-texts-structure-and-listening",
-      "lastDay": 107
+      "lastDay": 113
      }
     ]
    }
@@ -10453,8 +11112,14 @@
        "type": "G2-546"
       },
       {
+       "lesson": "3:closed-open-syllables#g2-closed-open-syllables",
+       "n": 5,
+       "title": "Closed and Open Syllables",
+       "type": "G3-512"
+      },
+      {
        "lesson": "2:tricky-words-could-would-should",
-       "n": 6,
+       "n": 7,
        "title": "Tricky words: could, would, should",
        "type": "G2-548"
       }
@@ -10515,8 +11180,14 @@
        "type": "G2-876"
       },
       {
-       "lesson": "2:cloze-context",
+       "lesson": "2:reading-journal",
        "n": 5,
+       "title": "Choose a Just-Right Book and Keep a Reading Log",
+       "type": "G2-881"
+      },
+      {
+       "lesson": "2:cloze-context",
+       "n": 6,
        "title": "Fill in the story's missing words",
        "type": "G2-350"
       }
@@ -10853,25 +11524,37 @@
       },
       {
        "lesson": "3:fossils",
-       "n": 5,
+       "n": 6,
        "title": "Fossils Tell About Long Ago",
        "type": "G3-600"
       },
       {
        "lesson": "3:habitat-change",
-       "n": 6,
+       "n": 8,
        "title": "When a Habitat Changes",
        "type": "G3-601"
       },
       {
-       "lesson": "3:migration-hibernation-dormancy",
+       "lesson": "3:drought-and-flood",
        "n": 4,
+       "title": "Drought and Flood: Thrive, Perish, or Move",
+       "type": "G3-963"
+      },
+      {
+       "lesson": "3:migration-hibernation-dormancy",
+       "n": 5,
        "title": "Migration, Hibernation, and Dormancy",
        "type": "G3-924"
       },
       {
-       "lesson": "3:energy-in-food-chains",
+       "lesson": "3:texas-fossils",
        "n": 7,
+       "title": "Fossils of Texas",
+       "type": "G3-964"
+      },
+      {
+       "lesson": "3:energy-in-food-chains",
+       "n": 9,
        "title": "Energy Flows in a Food Chain",
        "type": "G3-925"
       }
@@ -11069,8 +11752,8 @@
     }
    ],
    "taughtBy": {
-    "half": 58.5,
-    "of": 117,
+    "half": 60.5,
+    "of": 121,
     "units": [
      {
       "unit": "g3-forces-and-motion",
@@ -11104,44 +11787,50 @@
      "rank": 1,
      "alts": [
       {
+       "lesson": "2:reduce-reuse-recycle-replant",
+       "n": 2,
+       "title": "Reduce, Reuse, Recycle",
+       "type": "G2-885"
+      },
+      {
        "lesson": "2:describe-materials",
-       "n": 3,
+       "n": 4,
        "title": "Describe It: Hard, Bendy, Rough, Soaks Up Water",
        "type": "G2-584"
       },
       {
        "lesson": "2:sink-float",
-       "n": 4,
+       "n": 5,
        "title": "Floating Facts: Shape the Clay",
        "type": "G2-382"
       },
       {
        "lesson": "2:best-material",
-       "n": 5,
+       "n": 6,
        "title": "The Best Material for the Job",
        "type": "G2-585"
       },
       {
        "lesson": "2:take-apart-build",
-       "n": 7,
+       "n": 8,
        "title": "Take It Apart, Build Something New",
        "type": "G2-586"
       },
       {
        "lesson": "2:safe-material-tests",
-       "n": 2,
+       "n": 3,
        "title": "Safe Material Tests",
        "type": "G2-850"
       },
       {
        "lesson": "2:materials-solve-problems",
-       "n": 6,
+       "n": 7,
        "title": "Materials That Solve Problems",
        "type": "G2-851"
       },
       {
        "lesson": "2:natural-or-human-made",
-       "n": 8,
+       "n": 9,
        "title": "Natural or Human-Made",
        "type": "G2-852"
       }
@@ -11443,32 +12132,54 @@
        "type": "G3-617"
       },
       {
-       "lesson": "3:towns-near-resources",
-       "n": 6,
-       "title": "Towns Grow Near Resources",
-       "type": "G3-618"
-      },
+       "lesson": "3:people-goods-ideas-move",
+       "n": 5,
+       "title": "How People, Goods, and Ideas Move",
+       "type": "G3-967"
+      }
+     ]
+    },
+    {
+     "unit": "g3-land-resources-and-ways-of-life",
+     "lesson": "3:towns-near-resources",
+     "n": 2,
+     "title": "Towns Grow Near Resources",
+     "type": "G3-618",
+     "rank": 1,
+     "alts": [
       {
        "lesson": "3:living-with-the-land",
-       "n": 7,
+       "n": 3,
        "title": "How People Live With the Land",
        "type": "G3-795"
       },
       {
        "lesson": "3:why-climates-differ",
-       "n": 8,
+       "n": 6,
        "title": "Why Climates Differ Around the World",
        "type": "G3-796"
       },
       {
        "lesson": "3:communities-meet-needs",
-       "n": 5,
+       "n": 1,
        "title": "How Communities Meet Their Needs",
        "type": "G3-900"
       },
       {
+       "lesson": "3:adapt-or-modify",
+       "n": 4,
+       "title": "People Adapt to or Modify the Land",
+       "type": "G3-965"
+      },
+      {
+       "lesson": "2:people-change-the-land#g3-people-change-the-land",
+       "n": 5,
+       "title": "How Changing the Land Shapes a Place",
+       "type": "G2-886"
+      },
+      {
        "lesson": "3:map-and-photos",
-       "n": 9,
+       "n": 7,
        "title": "Map and Photos: Why Each Place Looks That Way",
        "type": "G3-842"
       }
@@ -11539,36 +12250,52 @@
        "n": 4,
        "title": "Life Then and Now",
        "type": "G3-626"
-      },
-      {
-       "lesson": "3:economic-resources",
-       "n": 7,
-       "title": "Resources and Jobs in Our Community",
-       "type": "G3-627"
-      },
+      }
+     ]
+    },
+    {
+     "unit": "g3-community-builders-and-heritage",
+     "lesson": "3:economic-resources",
+     "n": 4,
+     "title": "Resources and Jobs in Our Community",
+     "type": "G3-627",
+     "rank": 1,
+     "alts": [
       {
        "lesson": "3:cause-effect-history",
-       "n": 8,
+       "n": 5,
        "title": "Causes and Effects in a Town's History",
        "type": "G3-628"
       },
       {
        "lesson": "3:community-builders",
-       "n": 5,
+       "n": 1,
        "title": "Community Builders: L'Enfant, Banneker, Franklin and Boone",
        "type": "G3-890"
       },
       {
+       "lesson": "3:why-communities-formed",
+       "n": 2,
+       "title": "Why People Formed Communities",
+       "type": "G3-966"
+      },
+      {
        "lesson": "3:breakthroughs",
-       "n": 6,
+       "n": 3,
        "title": "Breakthroughs: Computers, Pasteurization and Vaccines",
        "type": "G3-892"
       },
       {
        "lesson": "3:cultural-celebrations",
-       "n": 9,
+       "n": 6,
        "title": "Cultural Celebrations Compared",
        "type": "G3-891"
+      },
+      {
+       "lesson": "3:writers-artists-heritage",
+       "n": 7,
+       "title": "Writers and Artists of Our Heritage",
+       "type": "G3-952"
       }
      ]
     },
@@ -11797,34 +12524,10 @@
        "type": "G3-617"
       },
       {
-       "lesson": "3:towns-near-resources",
-       "n": 6,
-       "title": "Towns Grow Near Resources",
-       "type": "G3-618"
-      },
-      {
-       "lesson": "3:living-with-the-land",
-       "n": 7,
-       "title": "How People Live With the Land",
-       "type": "G3-795"
-      },
-      {
-       "lesson": "3:why-climates-differ",
-       "n": 8,
-       "title": "Why Climates Differ Around the World",
-       "type": "G3-796"
-      },
-      {
-       "lesson": "3:communities-meet-needs",
+       "lesson": "3:people-goods-ideas-move",
        "n": 5,
-       "title": "How Communities Meet Their Needs",
-       "type": "G3-900"
-      },
-      {
-       "lesson": "3:map-and-photos",
-       "n": 9,
-       "title": "Map and Photos: Why Each Place Looks That Way",
-       "type": "G3-842"
+       "title": "How People, Goods, and Ideas Move",
+       "type": "G3-967"
       }
      ]
     },
@@ -11849,32 +12552,54 @@
        "type": "G3-617"
       },
       {
-       "lesson": "3:towns-near-resources",
-       "n": 6,
-       "title": "Towns Grow Near Resources",
-       "type": "G3-618"
-      },
+       "lesson": "3:people-goods-ideas-move",
+       "n": 5,
+       "title": "How People, Goods, and Ideas Move",
+       "type": "G3-967"
+      }
+     ]
+    },
+    {
+     "unit": "g3-land-resources-and-ways-of-life",
+     "lesson": "3:towns-near-resources",
+     "n": 2,
+     "title": "Towns Grow Near Resources",
+     "type": "G3-618",
+     "rank": 1,
+     "alts": [
       {
        "lesson": "3:living-with-the-land",
-       "n": 7,
+       "n": 3,
        "title": "How People Live With the Land",
        "type": "G3-795"
       },
       {
        "lesson": "3:why-climates-differ",
-       "n": 8,
+       "n": 6,
        "title": "Why Climates Differ Around the World",
        "type": "G3-796"
       },
       {
        "lesson": "3:communities-meet-needs",
-       "n": 5,
+       "n": 1,
        "title": "How Communities Meet Their Needs",
        "type": "G3-900"
       },
       {
+       "lesson": "3:adapt-or-modify",
+       "n": 4,
+       "title": "People Adapt to or Modify the Land",
+       "type": "G3-965"
+      },
+      {
+       "lesson": "2:people-change-the-land#g3-people-change-the-land",
+       "n": 5,
+       "title": "How Changing the Land Shapes a Place",
+       "type": "G2-886"
+      },
+      {
        "lesson": "3:map-and-photos",
-       "n": 9,
+       "n": 7,
        "title": "Map and Photos: Why Each Place Looks That Way",
        "type": "G3-842"
       }
@@ -11889,45 +12614,11 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "3:taxes-services",
-       "n": 3,
-       "title": "Taxes Pay for Services",
-       "type": "G3-621"
+       "lesson": "3:three-branches",
+       "n": 2,
+       "title": "Three Branches",
+       "type": "G3-620"
       },
-      {
-       "lesson": "3:ways-to-decide",
-       "n": 4,
-       "title": "Ways to Decide",
-       "type": "G3-622"
-      },
-      {
-       "lesson": "3:community-problem",
-       "n": 6,
-       "title": "Solving a Community Problem",
-       "type": "G3-623"
-      },
-      {
-       "lesson": "3:citizens-take-part",
-       "n": 7,
-       "title": "How Citizens Take Part in a Democracy",
-       "type": "G3-787"
-      },
-      {
-       "lesson": "3:consent-of-the-governed",
-       "n": 5,
-       "title": "Consent of the Governed",
-       "type": "G3-897"
-      }
-     ]
-    },
-    {
-     "unit": "g3-how-our-government-works",
-     "lesson": "3:three-branches",
-     "n": 2,
-     "title": "Three Branches",
-     "type": "G3-620",
-     "rank": 2,
-     "alts": [
       {
        "lesson": "3:taxes-services",
        "n": 3,
@@ -11962,8 +12653,8 @@
     }
    ],
    "taughtBy": {
-    "half": 60,
-    "of": 120,
+    "half": 68,
+    "of": 136,
     "units": [
      {
       "unit": "g3-citizens-rules-and-laws",
@@ -11971,11 +12662,15 @@
      },
      {
       "unit": "g3-maps-world-and-state",
-      "lastDay": 41
+      "lastDay": 33
+     },
+     {
+      "unit": "g3-land-resources-and-ways-of-life",
+      "lastDay": 50
      },
      {
       "unit": "g3-how-our-government-works",
-      "lastDay": 58
+      "lastDay": 67
      }
     ]
    }
@@ -11998,37 +12693,43 @@
      "alts": [
       {
        "lesson": "2:community-laws",
-       "n": 3,
+       "n": 4,
        "title": "Laws in Our Community",
        "type": "G2-615"
       },
       {
        "lesson": "2:levels-of-government",
-       "n": 4,
+       "n": 5,
        "title": "Local, State and National Government",
        "type": "G2-616"
       },
       {
        "lesson": "2:government-services",
-       "n": 6,
+       "n": 7,
        "title": "Services Our Government Provides",
        "type": "G2-617"
       },
       {
        "lesson": "2:who-does-what-in-town",
-       "n": 7,
+       "n": 8,
        "title": "Who Does What? Working Together in Town",
        "type": "G2-757"
       },
       {
+       "lesson": "K:solve-it-in-six-steps#g2-solve-it-in-six-steps",
+       "n": 3,
+       "title": "Solve It in Six Steps: Write the Plan",
+       "type": "K-900"
+      },
+      {
        "lesson": "2:mayor-governor-president",
-       "n": 5,
+       "n": 6,
        "title": "Mayor, Governor and President: Elected or Appointed",
        "type": "G2-822"
       },
       {
        "lesson": "2:service-to-community",
-       "n": 8,
+       "n": 9,
        "title": "Good Citizens Serve the Community",
        "type": "G2-823"
       }
@@ -12059,6 +12760,12 @@
        "n": 5,
        "title": "Symbols of Freedom, Individualism and Inventiveness",
        "type": "G2-827"
+      },
+      {
+       "lesson": "1:symbols-of-texas-and-the-us#g2-state-and-national-symbols",
+       "n": 6,
+       "title": "State and National Symbols, Birds, and Flowers",
+       "type": "G1-902"
       }
      ]
     },
@@ -12083,8 +12790,14 @@
        "type": "G2-618"
       },
       {
+       "lesson": "2:reduce-reuse-recycle-replant#g2-conserve-and-replenish",
+       "n": 7,
+       "title": "Conserve and Replenish Earth's Resources",
+       "type": "G2-885"
+      },
+      {
        "lesson": "2:disaster-ready",
-       "n": 6,
+       "n": 8,
        "title": "When Disaster Strikes",
        "type": "G2-619"
       },
@@ -12099,6 +12812,12 @@
        "n": 3,
        "title": "Find Texas, Austin, Washington, D.C., Canada and Mexico",
        "type": "G2-834"
+      },
+      {
+       "lesson": "2:people-change-the-land",
+       "n": 6,
+       "title": "People Change the Land",
+       "type": "G2-886"
       }
      ]
     },
@@ -12284,14 +13003,14 @@
   "year-k-literacy-end": {
    "place": [
     {
-     "unit": "k-hearing-sounds-in-words",
+     "unit": "k-first-sounds-and-sound-boxes",
      "lessons": [
       "K:sound-position",
       "K:segment-phonemes",
       "K:cvc-build",
       "K:beginning-sounds"
      ],
-     "reason": "[Stage C-2, core skills, 2026-11-22] By the end of Kindergarten the sounds of a word (RF.K.2.d) count more than its syllables: the part asks ending and middle sounds."
+     "reason": "[Stage C-2, core skills, 2026-11-22] By the end of Kindergarten the sounds of a word (RF.K.2.d) count more than its syllables: the part asks ending and middle sounds. (2026-12-16: these lessons moved to the split unit k-first-sounds-and-sound-boxes.)"
     },
     {
      "unit": "k-first-words-to-read",
@@ -12410,14 +13129,14 @@
   "year-1-literacy-beginning": {
    "place": [
     {
-     "unit": "k-hearing-sounds-in-words",
+     "unit": "k-first-sounds-and-sound-boxes",
      "lessons": [
       "K:sound-position",
       "K:segment-phonemes",
       "K:cvc-build",
       "K:beginning-sounds"
      ],
-     "reason": "[Stage C-2, core skills, 2026-11-22] By the end of Kindergarten the sounds of a word (RF.K.2.d) count more than its syllables: the part asks ending and middle sounds. (The beginning of the next grade asks this end list: the same lessons.)"
+     "reason": "[Stage C-2, core skills, 2026-11-22] By the end of Kindergarten the sounds of a word (RF.K.2.d) count more than its syllables: the part asks ending and middle sounds. (The beginning of the next grade asks this end list: the same lessons.) (2026-12-16: these lessons moved to the split unit k-first-sounds-and-sound-boxes.)"
     },
     {
      "unit": "k-first-words-to-read",

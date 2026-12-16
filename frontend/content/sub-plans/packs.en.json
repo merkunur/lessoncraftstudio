@@ -4759,17 +4759,17 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:living-nonliving",
-     "type": "K-201",
-     "title": "Living and Non-living Things",
-     "instruction": "Draw a line from each picture to the group it belongs to.",
-     "core": "science-sort-k201",
-     "hard": "science-sort-hard-k201-7",
-     "easy": "science-sort-easy-k201-2",
+     "point": "K:feelings",
+     "type": "K-331",
+     "title": "How Do You Feel? Circle the Face",
+     "instruction": "Look at the picture, think how you would feel, and circle the face that matches.",
+     "core": "feelings-k331-3",
+     "hard": "feelings-hard-k331-15",
+     "easy": "feelings-easy-k331-9",
      "script": {
-      "say": "\"At the top of the page there are pictures. At the bottom there are two boxes, Living and Non-living. Draw a line from each picture to the box where it belongs.\"",
-      "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Does it grow and need water and air? Then it is living.\" Plants are living too, even though they do not walk or run. Draw the line from the dot under the picture to its box.",
-      "stuck": "Point to one picture at a time and ask the question of the page about it. If the child is not sure, ask about something the child knows: \"Have you ever seen one? Where?\" Then let the child choose the box."
+      "say": "\"Look at each picture. Think about how it would make you feel. Then circle the face that shows that feeling.\"",
+      "first": "Look at the first picture together and ask what it shows. Ask, \"How does that make you feel?\" Let two or three children answer; they may not all feel the same, and that is fine. Each child circles the face that matches their own answer.",
+      "stuck": "Ask the child what the picture shows and when they have seen one. Then point to each face and name the feeling it shows. There is no wrong answer on this page; any face the child can explain is right."
      }
     }
    ],
@@ -7237,9 +7237,9 @@
      "type": "K-201",
      "title": "Living and Non-living Things",
      "instruction": "Draw a line from each picture to the group it belongs to.",
-     "core": "science-sort-k201-2",
-     "hard": "science-sort-hard-k201-8",
-     "easy": "science-sort-easy-k201-3",
+     "core": "science-sort-k201",
+     "hard": "science-sort-hard-k201-7",
+     "easy": "science-sort-easy-k201-2",
      "script": {
       "say": "\"At the top of the page there are pictures. At the bottom there are two boxes, Living and Non-living. Draw a line from each picture to the box where it belongs.\"",
       "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Does it grow and need water and air? Then it is living.\" Plants are living too, even though they do not walk or run. Draw the line from the dot under the picture to its box.",
@@ -7592,9 +7592,9 @@
      "type": "K-331",
      "title": "How Do You Feel? Circle the Face",
      "instruction": "Look at the picture, think how you would feel, and circle the face that matches.",
-     "core": "feelings-k331-3",
-     "hard": "feelings-hard-k331-15",
-     "easy": "feelings-easy-k331-9",
+     "core": "feelings-k331-4",
+     "hard": "feelings-hard-k331-16",
+     "easy": "feelings-easy-k331-10",
      "script": {
       "say": "\"Look at each picture. Think about how it would make you feel. Then circle the face that shows that feeling.\"",
       "first": "Look at the first picture together and ask what it shows. Ask, \"How does that make you feel?\" Let two or three children answer; they may not all feel the same, and that is fine. Each child circles the face that matches their own answer.",
@@ -8319,16 +8319,17 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:animal-babies",
-     "type": "K-205",
-     "title": "Animal Babies",
-     "instruction": "Draw a line from each grown-up animal to its baby.",
-     "core": "science-match-k205",
-     "easy": "science-match-easy-k205-2",
+     "point": "K:fruit-vegetable",
+     "type": "K-202",
+     "title": "Fruits and Vegetables",
+     "instruction": "Draw a line from each food to the group it belongs to.",
+     "core": "science-sort-k202",
+     "hard": "science-sort-hard-k202-7",
+     "easy": "science-sort-easy-k202-2",
      "script": {
-      "say": "\"On the left are grown-up animals. On the right are their babies, but they are mixed up. Draw a line from each grown-up animal to its own baby.\"",
-      "first": "Name the grown-up animals together, then the babies. Do the first one together: point to the first grown-up animal and ask, \"Which baby belongs to it? How do you know?\" Draw the line from dot to dot. Some babies look very different from their parents, like a caterpillar and a butterfly.",
-      "stuck": "Point to one baby and ask what kind of animal it will be when it grows up. If the child does not know, say what the baby is called: a calf is a baby cow, a foal is a baby horse, a chick is a baby hen."
+      "say": "\"At the top of the page there are pictures. At the bottom there are two boxes, Fruits and Vegetables. Draw a line from each picture to the box where it belongs.\"",
+      "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Is this a fruit or a vegetable?\" Draw the line from the dot under the picture to its box. If a food can be called both, either box is right when the child can say why.",
+      "stuck": "Point to one picture at a time and ask the question of the page about it. If the child is not sure, ask about something the child knows: \"Have you ever seen one? Where?\" Then let the child choose the box."
      }
     }
    ],
@@ -9231,17 +9232,16 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:hot-cold-places",
-     "type": "K-724",
-     "title": "Hot Places, Cold Places",
-     "instruction": "Draw a line from each thing to the place where people would use it.",
-     "core": "science-sort-k724",
-     "hard": "science-sort-hard-k724-8",
-     "easy": "science-sort-easy-k724-3",
+     "point": "K:animal-babies",
+     "type": "K-205",
+     "title": "Animal Babies",
+     "instruction": "Draw a line from each grown-up animal to its baby.",
+     "core": "science-match-k205",
+     "easy": "science-match-easy-k205-2",
      "script": {
-      "say": "\"One big picture is a snowy, cold place and the other is a hot beach. Draw a line from each thing to the place where people would use it.\"",
-      "first": "Name the two places together and ask what the weather is like in each. Do the first thing together: \"Would people use this in the snow or at the beach? Why?\"",
-      "stuck": "Ask, \"Would this keep you warm, or help you stay cool?\" Things for cold, snowy days go with the snowy place; things for hot, sunny days go with the beach."
+      "say": "\"On the left are grown-up animals. On the right are their babies, but they are mixed up. Draw a line from each grown-up animal to its own baby.\"",
+      "first": "Name the grown-up animals together, then the babies. Do the first one together: point to the first grown-up animal and ask, \"Which baby belongs to it? How do you know?\" Draw the line from dot to dot. Some babies look very different from their parents, like a caterpillar and a butterfly.",
+      "stuck": "Point to one baby and ask what kind of animal it will be when it grows up. If the child does not know, say what the baby is called: a calf is a baby cow, a foal is a baby horse, a chick is a baby hen."
      }
     }
    ],
@@ -9587,9 +9587,9 @@
      "type": "K-202",
      "title": "Fruits and Vegetables",
      "instruction": "Draw a line from each food to the group it belongs to.",
-     "core": "science-sort-k202",
-     "hard": "science-sort-hard-k202-7",
-     "easy": "science-sort-easy-k202-2",
+     "core": "science-sort-k202-2",
+     "hard": "science-sort-hard-k202-8",
+     "easy": "science-sort-easy-k202-3",
      "script": {
       "say": "\"At the top of the page there are pictures. At the bottom there are two boxes, Fruits and Vegetables. Draw a line from each picture to the box where it belongs.\"",
       "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Is this a fruit or a vegetable?\" Draw the line from the dot under the picture to its box. If a food can be called both, either box is right when the child can say why.",
@@ -14165,16 +14165,16 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:sink-float",
-     "type": "G1-204",
-     "title": "Sink or Float?",
-     "instruction": "Draw a line from each object to the group you think it belongs to.",
-     "core": "science-sort-g1204",
-     "hard": "science-sort-hard-g1204-7",
-     "easy": "science-sort-easy-g1204-2",
+     "point": "1:habitats-needs",
+     "type": "G1-206",
+     "title": "What Animals Eat",
+     "instruction": "Draw a line from each animal to the group it belongs to.",
+     "core": "science-sort-g1206",
+     "hard": "science-sort-hard-g1206-7",
+     "easy": "science-sort-easy-g1206-2",
      "script": {
-      "say": "\"At the top of the page there are pictures. At the bottom there are boxes: Float and Sink. Draw a line from each picture to the box where it belongs.\"",
-      "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"If we put this in water, would it float on top or sink to the bottom?\" Draw the line from the dot under the picture to its box. This page asks what the children think; a child who can say why has done the page well.",
+      "say": "\"At the top of the page there are pictures. At the bottom there are boxes: Plant Eaters and Meat Eaters. Draw a line from each picture to the box where it belongs.\"",
+      "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"What does this animal eat: plants or other animals?\" Draw the line from the dot under the picture to its box.",
       "stuck": "Point to one picture at a time and ask the question of the page about it. If the child is not sure, ask about something the child knows: \"Have you ever seen one? What is it like?\" Then let the child choose the box."
      }
     }
@@ -15093,9 +15093,9 @@
      "type": "G1-206",
      "title": "What Animals Eat",
      "instruction": "Draw a line from each animal to the group it belongs to.",
-     "core": "science-sort-g1206",
-     "hard": "science-sort-hard-g1206-7",
-     "easy": "science-sort-easy-g1206-2",
+     "core": "science-sort-g1206-2",
+     "hard": "science-sort-hard-g1206-8",
+     "easy": "science-sort-easy-g1206-3",
      "script": {
       "say": "\"At the top of the page there are pictures. At the bottom there are boxes: Plant Eaters and Meat Eaters. Draw a line from each picture to the box where it belongs.\"",
       "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"What does this animal eat: plants or other animals?\" Draw the line from the dot under the picture to its box.",
@@ -15457,17 +15457,17 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:community-laws",
-     "type": "G2-615",
-     "title": "Laws in Our Community",
-     "instruction": "Read each law. Write the letter of the problem the law stops. Use each letter one time.",
-     "core": "science-match-g2615",
-     "hard": "science-match-hard-g2615-11",
-     "easy": "science-match-easy-g2615-6",
+     "point": "1:map-key",
+     "type": "G2-505",
+     "title": "Fix the Arrow Program",
+     "instruction": "Follow the arrows from the flag: each arrow is one step. One arrow is wrong: the path does not end on the star. Circle the wrong arrow and draw the correct arrow in the box under it.",
+     "core": "maps-g2505",
+     "hard": "maps-hard-g2505-11",
+     "easy": "maps-easy-g2505-6",
      "script": {
-      "say": "\"Each law stops a problem: read each law and write the letter of the problem it stops.\"",
-      "first": "Say, \"A law is a rule for everyone in a community.\" Read the problems in the box at the top aloud, with their letters. Read the first law aloud and look at its picture together: it shows people keeping the law. Ask, \"What could happen if no one kept this law?\" Find that problem in the box and write its letter together. If your page says \"Use each letter one time,\" each problem goes with one law. If your page asks why our community needs one law, any true reason is right.",
-      "stuck": "Read the law with the child and ask, \"What could go wrong if no one kept this law?\" Then read the problems one at a time and ask, \"Is it this one?\""
+      "say": "\"Follow the arrows from the flag: each arrow is one step. One arrow is wrong: the path does not end on the star. Find the wrong arrow and fix it.\"",
+      "first": "Do the first puzzle on the board: put a finger on the flag and move one square for each arrow, saying \"up, right, right.\" See where you land. Then find the arrow that takes the path the wrong way and cross it out.",
+      "stuck": "Have the child move a finger one square per arrow and stop when the path goes off course: that arrow is the wrong one."
      }
     },
     {
@@ -16875,9 +16875,9 @@
      "type": "G2-505",
      "title": "Fix the Arrow Program",
      "instruction": "Follow the arrows from the flag: each arrow is one step. One arrow is wrong: the path does not end on the star. Circle the wrong arrow and draw the correct arrow in the box under it.",
-     "core": "maps-g2505",
-     "hard": "maps-hard-g2505-11",
-     "easy": "maps-easy-g2505-6",
+     "core": "maps-g2505-2",
+     "hard": "maps-hard-g2505-12",
+     "easy": "maps-easy-g2505-7",
      "script": {
       "say": "\"Follow the arrows from the flag: each arrow is one step. One arrow is wrong: the path does not end on the star. Find the wrong arrow and fix it.\"",
       "first": "Do the first puzzle on the board: put a finger on the flag and move one square for each arrow, saying \"up, right, right.\" See where you land. Then find the arrow that takes the path the wrong way and cross it out.",
@@ -18496,9 +18496,9 @@
      "type": "G2-615",
      "title": "Laws in Our Community",
      "instruction": "Read each law. Write the letter of the problem the law stops. Use each letter one time.",
-     "core": "science-match-g2615-2",
-     "hard": "science-match-hard-g2615-12",
-     "easy": "science-match-easy-g2615-7",
+     "core": "science-match-g2615",
+     "hard": "science-match-hard-g2615-11",
+     "easy": "science-match-easy-g2615-6",
      "script": {
       "say": "\"Each law stops a problem: read each law and write the letter of the problem it stops.\"",
       "first": "Say, \"A law is a rule for everyone in a community.\" Read the problems in the box at the top aloud, with their letters. Read the first law aloud and look at its picture together: it shows people keeping the law. Ask, \"What could happen if no one kept this law?\" Find that problem in the box and write its letter together. If your page says \"Use each letter one time,\" each problem goes with one law. If your page asks why our community needs one law, any true reason is right.",
@@ -19304,9 +19304,9 @@
      "type": "G2-505",
      "title": "Fix the Arrow Program",
      "instruction": "Follow the arrows from the flag: each arrow is one step. One arrow is wrong: the path does not end on the star. Circle the wrong arrow and draw the correct arrow in the box under it.",
-     "core": "maps-g2505-2",
-     "hard": "maps-hard-g2505-12",
-     "easy": "maps-easy-g2505-7",
+     "core": "maps-g2505-3",
+     "hard": "maps-hard-g2505-13",
+     "easy": "maps-easy-g2505-8",
      "script": {
       "say": "\"Follow the arrows from the flag: each arrow is one step. One arrow is wrong: the path does not end on the star. Find the wrong arrow and fix it.\"",
       "first": "Do the first puzzle on the board: put a finger on the flag and move one square for each arrow, saying \"up, right, right.\" See where you land. Then find the arrow that takes the path the wrong way and cross it out.",
@@ -20114,15 +20114,15 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "2:habitats-adaptations",
-     "type": "G2-381",
-     "title": "My Habitat Report",
-     "instruction": "In the picture, draw three animals that live there, write their names and a plant that grows there, and circle the word that fits this habitat.",
-     "core": "habitats-g2381",
+     "point": "2:life-cycles",
+     "type": "G2-365",
+     "title": "Label the Butterfly Life Cycle",
+     "instruction": "Write the four stage names from the word bank on the lines under their pictures, then cross out the name that does not belong.",
+     "core": "animal-life-cycles-g2365",
      "script": {
-      "say": "\"This is your habitat report. In the picture, draw three animals that live there and write their names. Then write a plant that grows there, and circle whether the habitat is wet or dry.\"",
-      "first": "Read the name of the habitat on the page aloud and talk about it: \"What animals live in the ocean?\" Let a few children say ideas. Each child draws and labels three animals.",
-      "stuck": "Ask the child, \"Which animals have you seen at an aquarium, in a book, or in a movie about the sea?\" Any animal that lives in the ocean is right, and the drawing does not have to be neat. Point to the board for the spelling."
+      "say": "\"A butterfly grows in four stages. Write the four stage names from the word bank on the lines under their pictures. Then cross out the name that is not part of a butterfly's life.\"",
+      "first": "Read the word bank aloud together. Ask, \"What does a butterfly start as?\" An egg. Find the egg picture and write egg under it together. Talk through the order: egg, caterpillar, chrysalis, butterfly. A tadpole is a baby frog.",
+      "stuck": "Have the child follow the arrows from the egg and name what each picture shows."
      }
     },
     {
@@ -20319,9 +20319,9 @@
      "type": "G2-615",
      "title": "Laws in Our Community",
      "instruction": "Read each law. Write the letter of the problem the law stops. Use each letter one time.",
-     "core": "science-match-g2615-3",
-     "hard": "science-match-hard-g2615-13",
-     "easy": "science-match-easy-g2615-8",
+     "core": "science-match-g2615-2",
+     "hard": "science-match-hard-g2615-12",
+     "easy": "science-match-easy-g2615-7",
      "script": {
       "say": "\"Each law stops a problem: read each law and write the letter of the problem it stops.\"",
       "first": "Say, \"A law is a rule for everyone in a community.\" Read the problems in the box at the top aloud, with their letters. Read the first law aloud and look at its picture together: it shows people keeping the law. Ask, \"What could happen if no one kept this law?\" Find that problem in the box and write its letter together. If your page says \"Use each letter one time,\" each problem goes with one law. If your page asks why our community needs one law, any true reason is right.",

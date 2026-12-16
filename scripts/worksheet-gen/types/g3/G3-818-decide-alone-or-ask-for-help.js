@@ -6,3 +6,4 @@ module.exports = makeT1Type({
   difficulty: { 1: {}, 2: {}, 3: {} },
   i18n: { en: { title: "Decide Alone or Ask a Grown-Up?", instruction: "Read each health decision. Circle I can decide, or ask a grown-up." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, "G3-818"));

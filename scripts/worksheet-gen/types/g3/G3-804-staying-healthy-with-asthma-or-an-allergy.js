@@ -6,3 +6,4 @@ module.exports = makeT1Type({
   difficulty: { 1: {}, 2: {}, 3: {} },
   i18n: { en: { title: "Staying Healthy With Asthma or a Food Allergy", instruction: "Read about the classmate. Circle if each action helps or does not help." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, "G3-804"));

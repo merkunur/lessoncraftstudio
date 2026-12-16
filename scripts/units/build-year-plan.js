@@ -81,17 +81,17 @@ td.t { width: 14mm; border-left: 0.5pt solid #8fa39e; padding-left: 4mm; }
 td.t i { display: block; width: 6mm; height: 6mm; border: 0.9pt solid #14332d; border-radius: 1mm; }
 th:nth-child(4), th:nth-child(5) { padding-left: 2mm; }
 /* a preschool theme plan: 30 one-week rows on three sheets */
-.theme td { padding: 1.5mm 3mm 1.5mm 0; }
+.theme td { padding: 1.1mm 3mm 1.1mm 0; }
 .theme td.u b { font-size: 11pt; }
 .theme td.w { font-size: 9.5pt; }
-.theme .blocks { font-size: 8pt; line-height: 1.25; margin: 0.5mm 0 0; color: #3d4f49; }
+.theme .blocks { font-size: 8pt; line-height: 1.2; margin: 0.5mm 0 0; color: #3d4f49; }
 .theme td.t i { width: 5mm; height: 5mm; }
 /* a long plan (curriculum batch T3, 2026-12-15: Grades 1 and 3 literacy of 90+ lessons): the lessons of a unit in two
    columns and a little less air, so the plan still hangs on three sheets */
-.dense td { padding: 2mm 3mm 2mm 0; }
+.dense td { padding: 1.5mm 3mm 1.5mm 0; }
 .dense td.u ol { columns: 2; column-gap: 7mm; }
 .dense td.u li { break-inside: avoid; }
-.dense td.u ol { font-size: 9pt; line-height: 1.3; }
+.dense td.u ol { font-size: 9pt; line-height: 1.25; }
 .dense td.s { width: 32mm; }
 .dense td.d { width: 24mm; }
 .where { margin-top: 5mm; font-size: 9pt; color: #46625b; }

@@ -1,0 +1,148 @@
+/**
+ * en-check-items-tx6.js — the check cards of the English Texas batch TX6 (pre-K pages for the Texas Prekindergarten
+ * Guidelines, K-870 … K-891; engine and item forms: en-checks.js). One right option per card, listed first (the engine
+ * shuffles): every wrong option is one the child could not defend after the lesson. The teacher reads every card aloud,
+ * the child points. The pages whose work is a performance with no right or wrong answer get no card: K-879 Write It My
+ * Way, K-880 Our Class Thank-You Note, K-881 Share and Celebrate, K-882 My Name, K-890 We Found Out. Checked by
+ * qa/verify-curr-en-tx6.js.
+ */
+'use strict';
+
+module.exports = {
+  'K-870': [
+    ['Your tower falls down. What can you say?', 'I can try again.', 'I give up.', 'I quit.'],
+    ['A puzzle piece does not fit. What can you do?', 'turn it and try another way', 'throw the puzzle', 'walk away'],
+    ['A job is hard for you. What can you say?', 'I can ask for help.', 'I can’t do it.', 'I quit.'],
+    ['What does “Not yet” mean?', 'I will keep trying', 'I will never do it', 'I am all done'],
+    ['Leo’s bridge falls. He puts the blocks closer and tries again. What did Leo do?', 'tried another way', 'gave up', 'went home'],
+    ['Mia’s tower stands at last. How did she do it?', 'she kept trying', 'she gave up', 'she knocked it down'],
+  ],
+  'K-871': [
+    ['Where do the crayons go at clean-up time?', 'the crayon bin', 'the block bin', 'the floor'],
+    ['How do you carry scissors?', 'walk, points down', 'run, points up', 'wave them in the air'],
+    ['Where do the blocks go at clean-up time?', 'the block bin', 'the paper tray', 'the glue box'],
+    ['Where do the books go at clean-up time?', 'the book bin', 'the paint cup', 'under the table'],
+    ['When is clean-up time done?', 'when each thing is back in its place', 'when the toys are on the floor', 'when the paint is spilled'],
+    ['Why do we put things back in their bins?', 'so we can find them next time', 'so they get lost', 'so the room is messy'],
+  ],
+  'K-872': [
+    ['It is raining. Leo loves to jump in puddles. How does Leo feel?', 'happy', 'sad', 'scared'],
+    ['The wind takes Zoe’s balloon away. How does Zoe feel?', 'sad', 'happy', 'sleepy'],
+    ['Ben thinks the slide is too high. How does Ben feel?', 'scared', 'happy', 'hungry'],
+    ['A big dog runs up. Sam is happy and Mia is scared. Can two friends feel differently?', 'yes', 'no'],
+    ['You feel angry. What helps?', 'take a big breath', 'knock the tower down', 'hit a friend'],
+    ['You feel scared. What helps?', 'hold a grown-up’s hand', 'run away from the grown-ups', 'hide and tell no one'],
+  ],
+  'K-873': [
+    ['Two friends want one toy car. Which way is fair?', 'take turns', 'grab it', 'yell “Mine!”'],
+    ['How does a sand timer help two friends share?', 'when the sand runs out, they switch', 'it makes the toy go fast', 'it hides the toy'],
+    ['You and a friend cannot fix a problem. Who can help?', 'a grown-up', 'nobody', 'the toy'],
+    ['Which one is NOT fair?', 'grab the toy away', 'take turns', 'use a sand timer'],
+    ['A friend yells “Mine!” and keeps the ball. Is that fair?', 'no', 'yes'],
+    ['Two friends take turns with the train. Is that fair?', 'yes', 'no'],
+  ],
+  'K-874': [
+    ['A baby is sleeping. Which voice do you use?', 'a whisper', 'an outside voice'],
+    ['You cheer at a soccer game outside. Which voice do you use?', 'an outside voice', 'a whisper'],
+    ['You talk to your teacher in the classroom. Which voice do you use?', 'an inside voice', 'an outside voice'],
+    ['You are in the library at story time. Which voice do you use?', 'a whisper', 'an outside voice'],
+    ['You meet the principal in the hall. What do you say?', 'Good morning!', 'Hey, you!', 'Go away!'],
+    ['Your friend is far away on the playground. Which voice do you use?', 'an outside voice', 'a whisper'],
+  ],
+  'K-875': [
+    ['One mouse, two …', 'mice', 'mouses', 'mouse'],
+    ['One foot, two …', 'feet', 'foots', 'foot'],
+    ['One cat, two …', 'cats', 'cat', 'cates'],
+    ['One tooth, two …', 'teeth', 'tooths', 'tooth'],
+    ['Today she jumps. Yesterday she …', 'jumped', 'jumps', 'jumping'],
+    ['Ben and Leo play ball. … play ball.', 'They', 'He', 'It'],
+  ],
+  'K-876': [
+    { q: 'Listen: “bear.” Point to it.', pics: ['forest creatures/bear', 'fruits/pear', 'classroom/map'] },
+    { q: 'Listen: “coat.” Point to it.', pics: ['clothing/coat', 'farm animals/goat', 'around the house/key'] },
+    { q: 'Listen: “hen.” Point to it.', pics: ['farm animals/hen', 'classroom/pen', 'fruits/pear'] },
+    { q: 'Listen: “key.” Point to it.', pics: ['around the house/key', 'farm animals/bee', 'clothing/coat'] },
+    { q: 'Listen: “mop.” Point to it.', pics: ['around the house/mop', 'classroom/map', 'farm animals/hen'] },
+    { q: 'Listen: “cap.” Point to it.', pics: ['clothing/cap', 'pets/cat', 'farm animals/bee'] },
+  ],
+  'K-877': [
+    { q: 'Put “sun” and “flower” together. Which picture is the new word?', pics: ['flowers/sunflower', 'weather/sun', 'spring/flower'] },
+    { q: 'Put “star” and “fish” together. Which picture is the new word?', pics: ['beach/starfish', 'christmas/star', 'ocean life/fish'] },
+    { q: 'Put “cup” and “cake” together. Which picture is the new word?', pics: ['bakery/cupcake', 'kitchen tools/cup', 'bakery/cake'] },
+    { q: 'Put “tooth” and “brush” together. Which picture is the new word?', pics: ['At the Supermarket/toothbrush', 'body parts/tooth', 'around the house/brush'] },
+    { q: 'Put “rain” and “coat” together. Which picture is the new word?', pics: ['clothing/raincoat', 'weather/raindrop', 'clothing/coat'] },
+    { q: 'Put “pan” and “cake” together. Which picture is the new word?', pics: ['breakfast/pancake', 'around the house/pan', 'bakery/cake'] },
+  ],
+  'K-878': [
+    { q: 'Put the sounds together: /k/ … /a/ … /t/. Which picture?', pics: ['pets/cat', 'vehicles/bus', 'beach/net'] },
+    { q: 'Put the sounds together: /s/ … /u/ … /n/. Which picture?', pics: ['weather/sun', 'classroom/map', 'pets/dog'] },
+    { q: 'Put the sounds together: /f/ … /i/ … /sh/. Which picture?', pics: ['ocean life/fish', 'beach/hat', 'beach/boat'] },
+    { q: 'Put the sounds together: /m/ … /a/ … /p/. Which picture?', pics: ['classroom/map', 'beach/net', 'farm animals/goat'] },
+    { q: 'Put the sounds together: /b/ … /ee/. Which picture?', pics: ['farm animals/bee', 'clothing/shoe', 'bakery/pie'] },
+    { q: 'Put the sounds together: /d/ … /o/ … /g/. Which picture?', pics: ['pets/dog', 'beach/kite', 'vehicles/bus'] },
+  ],
+  'K-883': [
+    { q: 'Say the word. What letter does it start with?', f: 'space/moon', right: 'M', wrong: ['S', 'T'] },
+    { q: 'Say the word. What letter does it start with?', f: 'weather/sun', right: 'S', wrong: ['M', 'R'] },
+    { q: 'Say the word. What letter does it start with?', f: 'space/rocket', right: 'R', wrong: ['P', 'S'] },
+    { q: 'Say the word. What letter does it start with?', f: 'space/jupiter', right: 'P', wrong: ['R', 'M'] },
+    { q: 'Say the word. What letter does it start with?', f: 'space/astronaut', right: 'A', wrong: ['T', 'P'] },
+    { q: 'Say the word. What letter does it end with?', f: 'space/moon', right: 'N', wrong: ['M', 'P'] },
+  ],
+  'K-884': [
+    ['Count: … 17, 18, 19. What comes next?', '20', '10', '91'],
+    ['Count: … 27, 28, 29. What comes next?', '30', '20', '92'],
+    ['Count: 10, 11, 12. What comes next?', '13', '21', '31'],
+    ['Count: 24, 25. What comes next?', '26', '52', '20'],
+    ['Start at 14 and count on. What comes next?', '15', '13', '41'],
+    ['Count: 7, 8, 9. What comes next?', '10', '19', '90'],
+  ],
+  'K-885': [
+    { q: 'Which one holds the most water?', s: 'A cup, a spoon or a bucket?', pics: ['beach/bucket', 'kitchen tools/cup', 'kitchen tools/spoon'] },
+    { q: 'Which one holds the most water?', s: 'A bowl, a bathtub or a cup?', pics: ['around the house/bathtub', 'kitchen tools/cup', 'kitchen tools/bowl'] },
+    { q: 'Which one holds the most water?', s: 'A sink, a pitcher or a swimming pool?', pics: ['summer/pool', 'around the house/sink', 'kitchen tools/pitcher'] },
+    { q: 'Which one holds the least water?', s: 'A bucket, a bathtub or a spoon?', pics: ['kitchen tools/spoon', 'beach/bucket', 'around the house/bathtub'] },
+    { q: 'Which one holds the least water?', s: 'A swimming pool, a cup or a sink?', pics: ['kitchen tools/cup', 'summer/pool', 'around the house/sink'] },
+    { q: 'Which one holds the most water?', s: 'A spoon, a cup or a pitcher?', pics: ['kitchen tools/pitcher', 'kitchen tools/spoon', 'kitchen tools/cup'] },
+  ],
+  'K-886': [
+    ['When do you eat breakfast?', 'in the morning', 'at night', 'in the afternoon'],
+    ['When do you go to bed for the night?', 'at night', 'in the morning', 'at breakfast'],
+    ['When do we see the moon and stars?', 'at night', 'in the morning', 'at lunch'],
+    ['Which comes before lunch?', 'breakfast', 'dinner', 'bedtime'],
+    ['Which comes after lunch?', 'going to bed', 'waking up', 'eating breakfast'],
+    ['After school, Leo plays at the park. When is that?', 'in the afternoon', 'at night', 'before breakfast'],
+  ],
+  'K-887': [
+    ['Two friends both have black hair. Is their hair color the same or different?', 'the same', 'different'],
+    ['One friend has a red shirt. One friend has a blue shirt. The same or different?', 'different', 'the same'],
+    ['Ana says “Hello!” Rosa says “¡Hola!” What do both of them say?', 'hello', 'goodbye', 'thank you'],
+    ['Your friend eats rice for breakfast. You eat cereal. Is that OK?', 'yes, families eat different foods', 'no, everyone must eat cereal'],
+    ['Two friends both love soccer. Is that the same or different?', 'the same', 'different'],
+    ['One friend speaks Spanish at home. One speaks English. The same or different?', 'different', 'the same'],
+  ],
+  'K-888': [
+    ['The bread costs 2 coins. How many coins do you pay?', '2', '5', '0'],
+    { q: 'Which one is a need?', pics: ['breakfast/milk', 'bakery/cupcake', 'bakery/doughnut'] },
+    ['Who bakes the bread?', 'the baker', 'the cashier', 'the shopper'],
+    ['You have 5 coins. The pie costs 3. The doughnut costs 3. Can you buy both?', 'no', 'yes'],
+    { q: 'Which one is a want?', pics: ['bakery/cupcake', 'bakery/bread', 'breakfast/milk'] },
+    ['Who pays for the bread?', 'the shopper', 'the cashier', 'the baker'],
+  ],
+  'K-889': [
+    ['Which one do we use to take a photo?', 'a camera', 'headphones', 'a book'],
+    ['What do headphones help us do?', 'listen', 'take a photo', 'type letters'],
+    ['Before you use the tablet, what do you do?', 'ask a grown-up first', 'open any game', 'hide it'],
+    ['Something scary pops up on the screen. What do you do?', 'tell a grown-up', 'keep it a secret', 'keep watching'],
+    ['What can you open on the tablet?', 'only what the teacher opens', 'anything you find', 'a stranger’s message'],
+    ['We are done with the tablet. What do we do?', 'close it', 'hide it', 'throw it'],
+  ],
+  'K-891': [
+    ['Which flag has one big star?', 'the Texas flag', 'the United States flag'],
+    ['Which flag has many stars and many stripes?', 'the United States flag', 'the Texas flag'],
+    ['What colors are on the Texas flag?', 'red, white and blue', 'green and yellow', 'orange and purple'],
+    ['What colors are on the United States flag?', 'red, white and blue', 'green and pink', 'black and orange'],
+    ['How many stars are on the Texas flag?', 'one', 'fifty', 'none'],
+    ['What color is the star on the Texas flag?', 'white', 'green', 'black'],
+  ],
+};

@@ -3434,11 +3434,23 @@
     },
     {
      "id": "D2.Geo.7.3-5",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "Comparing a population dot map with a physical map and writing why many people live along coasts, rivers and lakes and few in deserts and high mountains describe how environmental and cultural characteristics influence population distribution (D2.Geo.6, 3-5). D2.Geo.7.3-5: Reading a population map beside a physical map, children explain why people settle where they do: how the environment shapes where people live.",
-   "review": "batch-s3 2026-11-25"
+   "why": "Comparing a population dot map with a physical map and writing why many people live along coasts, rivers and lakes and few in deserts and high mountains describe how environmental and cultural characteristics influence population distribution (D2.Geo.6, 3-5). D2.Geo.7.3-5: Reading a population map beside a physical map, children explain why people settle where they do: how the environment shapes where people live. [pages-review en.review-2026-12-16.json, D2.Geo.7.3-5 prepares] The lesson explains where people live; how goods and ideas move from place to place is not taught.",
+   "review": "batch-s3 2026-11-25",
+   "was": {
+    "rows": [
+     {
+      "id": "D2.Geo.6.3-5",
+      "rel": "teaches"
+     },
+     {
+      "id": "D2.Geo.7.3-5",
+      "rel": "teaches"
+     }
+    ]
+   }
   },
   "3:towns-near-resources": {
    "rows": [
@@ -7370,6 +7382,584 @@
    "none": "The Common Core names no K-3 standard for following and giving spoken directions.",
    "why": "Restating a walk of blocks east, west, north and south, following it on a town map and writing directions for a partner is TEKS ELAR.3.1.B (English page G3-930, 2026-12-15).",
    "review": "curr-en TX4 2026-12-15"
+  },
+  "K:name-the-coins": {
+   "none": "The Common Core names no Kindergarten standard on coins; coins come first in grade 2 (2.MD.C.8, word problems with money).",
+   "why": "Circling quarter, nickel and dime under coins drawn at their real size, circling the penny the teacher names and counting the dimes in a tray identifies U.S. coins by name, including pennies, nickels, dimes and quarters (TEKS K.4).",
+   "review": "curr-en TX5 2026-12-16"
+  },
+  "K:uses-of-rocks-soil-water": {
+   "none": "NGSS sets no K-2 performance expectation on the everyday uses of rocks, soil and water; K-ESS3-1 models where living things find what they need.",
+   "why": "Circling soil for planting carrot seeds, rocks for a paperweight and a ring around a campfire and water for the watering can, then drawing one way we use water, observes and generates examples of practical uses for rocks, soil and water (TEKS SCI.K.11).",
+   "review": "curr-en TX5 2026-12-16"
+  },
+  "K:helped-shape-texas": {
+   "rows": [
+    {
+     "id": "D2.His.3.K-2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling Austin for the Father of Texas, Columbus for the ships that reached the Americas in 1492, Washington for the army that fought for freedom and Navarro for signing the paper that said Texas was free identifies the contributions of historical figures who helped shape the state and nation (TEKS SS.K.2; C3 D2.His.3.K-2, individuals who shaped historical change).",
+   "review": "curr-en TX5 2026-12-16"
+  },
+  "K:everyone-learns-their-way": {
+   "rows": [
+    {
+     "id": "NHES.4.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the happy face for waiting while Leo finishes and pointing to the pictures for Ana, who is learning English, the sad face for copying how Mia talks, and saying it again for Omar, who wears a hearing aid, discusses how to treat peers with different learning needs with dignity (TEKS HE.K.5; NHES 4.2.5, show kindness and compassion).",
+   "review": "curr-en TX5 2026-12-16"
+  },
+  "K:foods-that-help-me-grow": {
+   "rows": [
+    {
+     "id": "NHES.1.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling broccoli as the vegetable, turkey as the protein food and cheese as the dairy food, then the apple over chips and milk over soda, identifies types of foods that help the body grow, including fruits and vegetables, dairy and protein (TEKS HE.K.6.C; NHES 1.2.4, describe health-promoting behaviors).",
+   "review": "curr-en TX5 2026-12-16"
+  },
+  "K:screen-feels-bad-get-help": {
+   "rows": [
+    {
+     "id": "NHES.4.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the sad face for a player who types mean words and a message that says \"Do not tell anyone,\" the happy face for a drawing app and a video call with Grandma, and putting stop, get a trusted adult and show the screen in order identifies situations when one should get help from a trusted adult when made to feel bullied, uncomfortable or unsafe online (TEKS HE.K.11; NHES 4.2.3, strategies to use if uncomfortable or unsafe).",
+   "review": "curr-en TX5 2026-12-16"
+  },
+  "1:health-messages-in-media": {
+   "rows": [
+    {
+     "id": "NHES.2.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling \"helps me be healthy\" for a school video on a healthy snack and \"only wants me to buy\" for a cartoon bear eating candy, and checking \"ask for sugary cereal\" for a \"Super sweet!\" cereal box, identifies examples of health information in the media and how they affect eating and activity habits (TEKS HE.1.7; NHES 2.2.1, influences on health).",
+   "review": "curr-en TX5 2026-12-16"
+  },
+  "1:online-feels-wrong-get-help": {
+   "rows": [
+    {
+     "id": "NHES.3.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Putting the four steps in order for a scary message in a game, checking \"show it to your mom\" for \"Do not tell your mom about our chat\" and acting out the talk with a trusted adult demonstrates how to get help from a trusted adult when made to feel bullied, uncomfortable or unsafe online (TEKS HE.1.12; NHES 3.2.2, when and how to seek help).",
+   "review": "curr-en TX5 2026-12-16"
+  },
+  "1:poisoning-look-get-help": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "NHES.3.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling \"could be poisoning\" for a friend who drank from a bottle under the sink and \"safe\" for Grandma's locked pills, then choosing Poison Help and 911 and getting a trusted adult first, describes what poisoning or overdose could look like and how to respond, including whom to contact (TEKS HE.1.15; NHES 1.2.3, reduce risks of injury, and 3.2.2, seek help).",
+   "review": "curr-en TX5 2026-12-16"
+  },
+  "2:individualism-and-inventiveness": {
+   "rows": [
+    {
+     "id": "D2.His.3.K-2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling Amelia Earhart for the first woman to fly alone across the Atlantic and George Washington Carver for the scientist born enslaved, and checking \"inventiveness\" for new uses of peanuts, identifies individuals who exhibited individualism and inventiveness (TEKS SS.2.14; C3 D2.His.3.K-2, individuals who shaped historical change).",
+   "review": "curr-en TX5 2026-12-16"
+  },
+  "2:poisoning-what-to-do": {
+   "rows": [
+    {
+     "id": "NHES.3.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling \"could be poisoning\" for a man who will not wake up beside spilled pills, ordering the steps for a baby brother with an open bottle of cleaner and choosing 911 when no adult is home describes what poisoning or overdose could look like and how to respond, including whom to contact (TEKS HE.2.15; NHES 3.2.2, when and how to seek help).",
+   "review": "curr-en TX5 2026-12-16"
+  },
+  "2:protect-five-senses": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling sunglasses, a sun hat and sunscreen, checking \"turn the volume down\" for loud headphones and \"cover your ears\" for fireworks, and naming the sense each safety step protects describes ways to protect the five senses (TEKS HE.2.1; NHES 1.2.3, reduce risks of injury).",
+   "review": "curr-en TX5 2026-12-16"
+  },
+  "3:liquid-volume-or-weight": {
+   "rows": [
+    {
+     "id": "3.MD.A.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling liquid volume for how much water a fish tank holds and weight for how heavy a pumpkin is, then choosing pounds for a pumpkin and liters for a bucket, determines when it is appropriate to use measurements of liquid volume (capacity) or weight (TEKS 3.7.D; CCSS 3.MD.A.2, measure liquid volumes and masses).",
+   "review": "curr-en TX5 2026-12-16"
+  },
+  "3:writers-artists-heritage": {
+   "none": "C3 names no 3-5 standard on writers and artists who keep a community's heritage; D2.Geo.6.3-5 asks how culture shapes a place.",
+   "why": "Circling Tomie dePaola for The Legend of the Bluebonnet, Carmen Lomas Garza for Family Pictures and Kadir Nelson for We Are the Ship, and checking \"a family tradition\" for a painting of a family making tamales, identifies how writers and artists contribute to the cultural heritage of communities (TEKS SS.3.12).",
+   "review": "curr-en TX5 2026-12-16"
+  },
+  "3:signs-of-poisoning": {
+   "rows": [
+    {
+     "id": "NHES.3.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking \"a strange smell on the breath\" as a sign, \"only if the expert says to\" for giving milk and \"keep it to show the helper\" for the bottle, and ordering the steps for a grown-up who will not wake up, describes the signs of poisoning or overdose and how to respond, including whom to contact (TEKS HE.3.16; NHES 3.5.1, which trusted adults and resources fit a situation).",
+   "review": "curr-en TX5 2026-12-16"
+  },
+  "3:four-body-systems": {
+   "rows": [
+    {
+     "id": "4-LS1-1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the muscles as the parts that pull on bones and the heart as the main part of the circulatory system, sorting the ribs, the heart, the windpipe and the leg muscles into their systems and placing the lungs inside the ribs names, locates and describes the functions and major components of body systems (TEKS HE.3.1; NGSS 4-LS1-1, internal structures that support survival, a grade up).",
+   "review": "curr-en TX5 2026-12-16"
+  },
+  "3:harm-to-mental-social-health": {
+   "rows": [
+    {
+     "id": "NHES.1.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling social health for broken promises that hurt a family's trust and mental health for drugs that make it hard to pay attention, and checking \"trouble remembering things\" as a mental harm, describes the harmful effects of alcohol, tobacco, other drugs and dangerous substances on mental and social health (TEKS HE.3.15; NHES 1.5.3, ways to reduce risks).",
+   "review": "curr-en TX5 2026-12-16"
+  },
+  "2:reading-journal": {
+   "none": "The Common Core names no standard for choosing one's own book and keeping a reading log; RL.2.10 asks for reading grade-level texts proficiently.",
+   "why": "Choosing a just-right book with the five-finger test and filling in one row of a reading log each time one reads alone is TEKS ELAR.2.5 (English page G2-881, 2026-12-16).",
+   "review": "curr-en TX5 2026-12-16"
+  },
+  "3:chapter-book-log": {
+   "none": "The Common Core names no standard for choosing one's own chapter book and keeping a reading log; RL.3.10 asks for reading grade-level texts proficiently.",
+   "why": "Choosing a chapter book by its back cover, the five-finger test and what one likes, and logging the chapters and minutes read alone, is TEKS ELAR.3.5 (English page G3-950, 2026-12-16).",
+   "review": "curr-en TX5 2026-12-16"
+  },
+  "K:keep-trying": {
+   "none": "Keeping at a hard task is a goal of the Head Start ELOF (P-ATL 7); no Kindergarten standard of the Common Core or the national health standards names it.",
+   "why": "Listening to the four-picture story of a tower that falls, circling \"Not yet.\" and \"I can try another way.\" over \"I give up.\" and drawing a hard thing one kept at shows initiative in trying again and perseverance with a challenge (Texas PreK PK4.I.A.4; ELOF P-ATL 7, persists in tasks).",
+   "review": "curr-en TX6 2026-12-16"
+  },
+  "K:put-materials-back": {
+   "none": "Caring for classroom materials is a goal of the Head Start ELOF (P-ATL 3); no Kindergarten standard of the Common Core or the national health standards names it.",
+   "why": "Drawing a line from paint brushes, glue, books and blocks to the bin each one lives in, and circling the child who walks with the scissors points down, takes care of and manages classroom materials (Texas PreK PK4.I.B.1.b; ELOF P-ATL 3).",
+   "review": "curr-en TX6 2026-12-16"
+  },
+  "K:feelings-and-what-helps": {
+   "none": "Seeing that others feel differently and choosing what helps with a feeling are goals of the Head Start ELOF (P-SE 6, P-SE 8); the national health standards name them from Kindergarten on only as health behaviors.",
+   "why": "Circling happy for Sam and scared for Mia when a big dog runs up, and \"tell a grown-up\" over throwing the toys when sad, connects emotions with behaviors and shows that others can feel differently about the same thing (Texas PreK PK4.I.B.2.a and PK4.I.D.1; ELOF P-SE 6 and P-SE 8).",
+   "review": "curr-en TX6 2026-12-16"
+  },
+  "K:solve-a-toy-problem": {
+   "none": "Solving a conflict with another child is a goal of the Head Start ELOF (P-SE 5); no Kindergarten standard of the Common Core or C3 names it.",
+   "why": "Circling the sand timer over grabbing the toy and \"ask a grown-up\" over yelling \"Mine!\", then acting out a fair way with a partner, starts problem-solving strategies in a conflict and seeks adult support when needed (Texas PreK PK4.I.C.5; ELOF P-SE 5).",
+   "review": "curr-en TX6 2026-12-16"
+  },
+  "K:voice-that-fits": {
+   "none": "Matching one's voice and words to the place and the listener is a goal of the Head Start ELOF (P-LC 4); the Common Core names no Kindergarten standard for it (SL.K.6 asks to speak audibly).",
+   "why": "Circling a whisper for a sleeping baby, an outside voice for cheering at a soccer game and an inside voice with the teacher, then \"Hi, Sam! Want to play?\" for a friend and \"Good morning, Mr. Diaz.\" for the principal, matches language to social contexts (Texas PreK PK4.II.B.4; ELOF P-LC 4).",
+   "review": "curr-en TX6 2026-12-16"
+  },
+  "K:say-it-right": {
+   "none": "Saying plurals, the past tense and pronouns aloud is a goal of the Head Start ELOF (P-LC 5); the Common Core takes up written plural nouns in Kindergarten (L.K.1.c, taught by K:singular-plural).",
+   "why": "Circling one mouse or more mice as the teacher says it, finishing \"Today she bakes. Yesterday she ...\" with \"baked\", and circling the girl for \"her car\" and two children for \"They jump\" uses regular and irregular plurals, the regular past tense, pronouns and subject-verb agreement (Texas PreK PK4.II.E.2; ELOF P-LC 5).",
+   "review": "curr-en TX6 2026-12-16"
+  },
+  "K:same-or-different-words": {
+   "none": "Hearing that two words differ in one sound is a goal of the Head Start ELOF (P-LIT 1); the Common Core names no Kindergarten standard for it (RF.K.2 works with the sounds of one word).",
+   "why": "Circling \"the same\" for hen ... hen and \"different\" for van ... fan with the teacher's mouth hidden, then the goat and not the coat when the teacher says one word, distinguishes differences between similar-sounding words (Texas PreK PK4.III.B.2; ELOF P-LIT 1).",
+   "review": "curr-en TX6 2026-12-16"
+  },
+  "K:two-words-make-one": {
+   "none": "Forming a compound word from two spoken words is a goal of the Head Start ELOF (P-LIT 1); the Common Core names no Kindergarten standard for compound words (L.2.4.d reads them in grade 2).",
+   "why": "Hearing \"rain ... coat\", bringing two fists together for \"raincoat\" and circling its picture among three uses two familiar base words to form a compound word with pictorial and gestural support (Texas PreK PK4.III.B.3; ELOF P-LIT 1).",
+   "review": "curr-en TX6 2026-12-16"
+  },
+  "K:push-the-sounds": {
+   "none": "Blending and segmenting sounds with counters and no letters is a goal of the Head Start ELOF (P-LIT 1); the Kindergarten standards RF.K.2.b to RF.K.2.d are taught by the Kindergarten sound points.",
+   "why": "Circling the sun after hearing /s/ ... /u/ ... /n/ and the key after /k/ ... /ee/, then coloring two boxes for shoe and three for kite, blends and segments one-syllable words by phonemes with visual and gestural support (Texas PreK PK4.III.B.9; ELOF P-LIT 1).",
+   "review": "curr-en TX6 2026-12-16"
+  },
+  "K:write-for-a-reason": {
+   "none": "Writing with marks or letters for many purposes is a goal of the Head Start ELOF (P-LIT 6, P-LIT 2); the Kindergarten writing standards (W.K.1 to W.K.3) ask for a whole opinion, fact or story text.",
+   "why": "Making a card for a friend and a sign for the bakery with marks or letters from the green start dot, circling one's end mark and telling the teacher what it says records language with marks or letters, draws and writes for many purposes, writes left to right and top to bottom and tries punctuation (Texas PreK PK4.IV.A.1, PK4.IV.A.2, PK4.IV.C.4 and PK4.IV.C.5; ELOF P-LIT 6 and P-LIT 2).",
+   "review": "curr-en TX6 2026-12-16"
+  },
+  "K:class-thank-you-note": {
+   "none": "Shared writing with the class is a goal of the Head Start ELOF (P-LIT 6); the Common Core's W.K.5 (add details with guidance) is taught by K:authors-chair-add-detail.",
+   "why": "Drawing one's idea for the class note to the cafeteria cook, then circling what the class did to make the note to the school nurse better (added a word, took one out, changed the order, fixed a capital) and the name that starts with a capital, contributes ideas to a shared draft and suggests revisions and edits (Texas PreK PK4.IV.B.1 and PK4.IV.B.2; ELOF P-LIT 6).",
+   "review": "curr-en TX6 2026-12-16"
+  },
+  "K:share-and-celebrate": {
+   "none": "The Head Start ELOF names no goal for sharing written work or for appreciating the art of others (it has no creative arts domain); the Common Core names no Kindergarten standard for it.",
+   "why": "Sitting in the author's chair to share one's page, circling what one likes in a friend's work (the colors, the shapes, the story) and saying \"I like ___ because ___.\" shares and celebrates written products and shows appreciation for the creative work of others (Texas PreK PK4.IV.B.3 and PK4.VIII.A.3).",
+   "review": "curr-en TX6 2026-12-16"
+  },
+  "K:label-first-sounds": {
+   "none": "Labeling a picture with the letter of its first sound is a goal of the Head Start ELOF (P-LIT 3, P-LIT 6); the Kindergarten standard W.K.2 asks for a whole fact text.",
+   "why": "Writing A under the astronaut, M under the moon, R under the rocket and S under the sun from the class letter bank, then the first and the last letter of a word, begins to write familiar words with letter-sound correspondences, using the letters of the first and last sounds (Texas PreK PK4.IV.C.3; ELOF P-LIT 3 and P-LIT 6).",
+   "review": "curr-en TX6 2026-12-16"
+  },
+  "K:count-to-30": {
+   "none": "Counting to 30 is a goal of the Head Start ELOF (P-MATH 1); the Kindergarten standard K.CC.A.1 (count to 100) is taught by the Kindergarten counting points.",
+   "why": "Counting the path of circles aloud to 20 and then to 30 with the teacher, touching each one and coloring 10, 20 and 30, rote counts from 1 to 30 (Texas PreK PK4.V.A.1; ELOF P-MATH 1).",
+   "review": "curr-en TX6 2026-12-16"
+  },
+  "K:which-holds-more": {
+   "none": "Comparing what containers hold by pouring is a goal of the Head Start ELOF (P-MATH 8); the Kindergarten standard K.MD.A.2 is taught by K:compare-capacity, which also counts the cups that fill a jar.",
+   "why": "Pouring water from a cup into a bucket at the water table, then circling the swimming pool over the cup and the bucket over the bowl, recognizes and compares capacity by how much space is inside an object (Texas PreK PK4.V.D.2; ELOF P-MATH 8).",
+   "review": "curr-en TX6 2026-12-16"
+  },
+  "K:my-day": {
+   "none": "The Head Start ELOF names no goal for the times of the day; the Common Core takes up time in grade 1 (1.MD.B.3, time in hours).",
+   "why": "Circling morning for eating breakfast, afternoon for the park after school and night for looking at the moon, then what comes before lunch and one's own birthday month, uses language for the passing of time within a day and connects one's life to events, time and routines (Texas PreK PK4.V.D.4 and PK4.VII.A.3).",
+   "review": "curr-en TX6 2026-12-16"
+  },
+  "K:pretend-bakery": {
+   "none": "Pretend play is a goal of the Head Start ELOF (P-ATL 13); C3 names buying and choosing in grades K-2 (D2.Eco.1.K-2) as a choice, not as play.",
+   "why": "Circling one's role, coloring one coin for each dot of the cupcake and the bread and circling milk as the need over a cookie, while acting out a trip to the bakery, shows what it means to be a consumer and recreates an experience through dramatic play (Texas PreK PK4.VII.B.2 and PK4.VIII.C.1; ELOF P-ATL 13, imagination in play).",
+   "review": "curr-en TX6 2026-12-16"
+  },
+  "K:digital-tools-safely": {
+   "none": "Using a tablet safely with the teacher is a Texas pre-K outcome; the Head Start ELOF names it only as personal safety (P-PMP 6), and no Kindergarten standard names digital tools.",
+   "why": "Drawing a line from headphones to \"listen to a story\" and from the computer to \"type letters\", coloring a star for each tablet step and circling \"tell a grown-up\" when something scary pops up, then opening the class sheet on a tablet with the teacher, opens and moves through a learning app, uses and names digital tools and practices safe behavior with them (Texas PreK PK4.X.A.1, PK4.X.A.2 and PK4.X.A.5; ELOF P-PMP 6, personal safety).",
+   "review": "curr-en TX6 2026-12-16"
+  },
+  "K:we-found-out": {
+   "none": "Looking up a class question with an adult is a goal of the Head Start ELOF (P-SCI 4); the Kindergarten standard W.K.8 (recall or gather information) is taught by K:class-research-plan.",
+   "why": "Circling how the class found out how big a whale is (a tablet, a book, a computer, a grown-up) and drawing what we learned for the class book on the computer uses technology with adult help to find information and contributes to a class-made digital product (Texas PreK PK4.X.A.3 and PK4.X.A.4; ELOF P-SCI 4, gathers information).",
+   "review": "curr-en TX6 2026-12-16"
+  },
+  "K:our-two-flags": {
+   "none": "The Texas flag is a Texas pre-K outcome; the Head Start ELOF names no social studies goal, and C3 D2.Civ.5.K-2 (the United States flag) is taught by K:our-flag.",
+   "why": "Circling the flag the teacher names, the United States flag and then the Texas flag, among four flags and telling where one sees the two flags (at school, at the post office) recognizes the United States flag and the Texas flag (Texas PreK PK4.VII.D.1).",
+   "review": "curr-en TX6 2026-12-16"
+  },
+  "K:write-my-name": {
+   "none": "Writing one's own name is a goal of the Head Start ELOF (P-LIT 6); the Common Core names no standard for it (L.K.1.a prints letters).",
+   "why": "Tracing, copying and then writing one's own name, coloring its first letter and finding its letters in an alphabet bank writes one's first name with legible letters in the proper sequence (English page K-882, 2026-12-16).",
+   "review": "curr-en TX6 2026-12-16"
+  },
+  "K:me-and-a-friend": {
+   "none": "Telling how one is like a friend and different is a goal of the Head Start ELOF (P-SE 9); C3 names no Kindergarten standard for it.",
+   "why": "Circling the same or different for the hair and the shirts of two children, how one says hello at home and what one eats for breakfast, and drawing oneself and a friend, finds similarities and differences between oneself and others (English page K-887, 2026-12-16).",
+   "review": "curr-en TX6 2026-12-16"
+  },
+  "K:spell-blend-words": {
+   "rows": [
+    {
+     "id": "L.K.2.d",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Tracing the gray blend (c r, f l) and writing the vowel and the last letter under crib, drum, flag and sled, then writing all four sounds alone and leaving a box empty for sun and bus, spells words with VC, CVC and CCVC patterns (TEKS ELAR.K.2.C.i; CCSS L.K.2.d, spell simple words phonetically).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "K:problem-and-solution": {
+   "rows": [
+    {
+     "id": "RL.K.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Listening to Kit's Kite and circling the kite stuck in the tree as the problem and Dad with the ladder as how it was solved, numbering the events of Max and the Mud, and drawing the problem and the solution of Ana and the Rain describes the main events, the problem and the resolution of a text read aloud (TEKS ELAR.K.7.C; CCSS RL.K.3, major events in a story).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "K:choose-a-book-and-read": {
+   "none": "The Common Core names no Kindergarten standard for choosing one's own book and reading alone for longer; RL.K.10 asks for group reading activities.",
+   "why": "Circling how one chose a book (the cover, a topic I like, an author I know, a librarian helped) and coloring the minutes read alone each day for one or two weeks, from 3 to 10 minutes, self-selects text and interacts independently with text for increasing periods of time (TEKS ELAR.K.4).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "K:my-new-words": {
+   "none": "Using new words from a read-aloud is a goal of the Head Start ELOF (P-LC 6); the Common Core asks it of Kindergarten (L.K.6).",
+   "why": "Circling the elephant for enormous and the zebra for striped after the read-aloud, telling a sentence with prickly, spotted and frightened, and coloring a star each time one uses furious, tiny or delighted in play understands and uses new vocabulary acquired through books, conversations and play (Texas PreK PK4.II.D.3; ELOF P-LC 6).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "K:scientist-tools": {
+   "none": "Using a hand lens, a balance, a ruler and a measuring cup is a goal of the Head Start ELOF (P-SCI 1); NGSS sets no Kindergarten performance expectation for using tools.",
+   "why": "Circling the balance for which rock is heavier, the hand lens for a tiny bug, the measuring cup for how much water and the ruler for how long a worm is, then looking at a leaf with a real hand lens and putting two things on a real balance, uses simple scientific tools to learn about objects (Texas PreK PK4.VI.A.3; ELOF P-SCI 1).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "K:magnets-push-and-pull": {
+   "none": "NGSS takes up magnets in grade 3 (3-PS2-3, taught by 3:what-magnets-pull); K-PS2-1 compares pushes and pulls of different strengths.",
+   "why": "Circling yes for a nail, a safety pin and a bobby pin and no for a ball, a feather and an eraser, guessing and then testing with a real magnet, and circling push apart for N and N and pull together for N and S describes and predicts how a magnet interacts with various materials and how magnets can push or pull (TEKS SCI.K.7).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "K:light-helps-us-see": {
+   "rows": [
+    {
+     "id": "1-PS4-2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the sunny room where the teddy bear looks bright, the dim room where it looks gray and the dark closet where one cannot see it, and circling the sun, a lamp, a flashlight and a candle as things that give light, communicates that objects can be seen only when a light source is present and compares different amounts of light (TEKS SCI.K.8.A; NGSS 1-PS4-2, objects seen only when illuminated, a grade up).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "K:what-is-this-place-like": {
+   "rows": [
+    {
+     "id": "D2.Geo.6.K-2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the mountain, the lake, the island and the hill the teacher names, sorting a river and the ocean as water, a hill as land, cloudy as weather and soil as a thing people use, and telling a desert town from a beach town identifies the physical characteristics of a place: landforms, bodies of water, Earth's resources and weather (TEKS SS.K.4.A; C3 D2.Geo.6.K-2, environmental characteristics of places).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "K:solve-it-in-six-steps": {
+   "none": "C3 names the steps of solving a problem only in its dimension Taking Informed Action (D4), which the registry does not hold; no K-2 standard of its dimension 2 names them.",
+   "why": "Circling \"only one ball\" as the problem of One Ball at Recess and numbering the six steps (name the problem, find out more, list ideas, think good and bad, choose and try, check), matching a good and a bad thing to each of three ideas, and writing all six steps for The Long Line uses a problem-solving and decision-making process (TEKS SS.K.15.B, SS.1.18.B and SS.2.17.B).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "K:germs-spread-vaccines-help": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling \"stops germs\" for washing hands before snack, drinking from one's own cup and getting vaccines at the doctor's office and \"spreads germs\" for sharing a cup, matching each way germs spread to the habit that stops it, and circling true for \"A vaccine helps your body fight some germs\" discusses how germs are transmitted, how to prevent their spread and why immunization matters (TEKS HE.K.2.C and HE.1.2.C; NHES 1.2.3, prevent or reduce risks for illnesses).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "K:sharp-and-dangerous-things": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling \"can hurt\" for a saw, a knife and a nail and \"safe\" for a teddy bear and a crayon, matching a screwdriver to poke, scissors to cut, a hammer to hit and a hot iron to burn, and choosing to leave a knife for a grown-up and to tell a grown-up about broken glass names objects that may be dangerous and explains how they can harm (TEKS HE.K.10.B; NHES 1.2.3, prevent or reduce risks for injuries).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "K:letter-or-word": {
+   "rows": [
+    {
+     "id": "RF.K.1.b",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting big cards (cat, s, mop, b) into a letter hoop and a word hoop and circling the word in each row of a word, one letter and a scribble recognizes the difference between a letter and a printed word (TEKS ELAR.K.2.D.iv; CCSS RF.K.1.b, spoken words are written with a sequence of letters).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "K:name-solid-shapes": {
+   "none": "Naming solid shapes is a goal of the Head Start ELOF (P-MATH 9); the Common Core asks it of Kindergarten (K.G.A.2), where the lesson Name the Solid Shapes of k-shapes teaches it.",
+   "why": "Feeling a ball, a block, a can and a party hat in a bag and naming them sphere, cube, cylinder and cone, drawing a line from each solid to the thing of the same shape and coloring the solids by their spoken names names at least one solid 3D shape (Texas PreK PK4.V.C.1; ELOF P-MATH 9).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "1:sort-by-property": {
+   "rows": [
+    {
+     "id": "2-PS1-1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling round or not round for a block, an orange and a feather, red or yellow, rough, smooth or soft for a rock, a pillow and a marble, larger or smaller than a crayon and heavier or lighter than a block on a balance, and naming the rule of Sam's sort classifies objects by observable physical properties (TEKS SCI.1.6.A; NGSS 2-PS1-1, classify materials by their observable properties, a grade up).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "1:puddle-to-ocean": {
+   "rows": [
+    {
+     "id": "2-ESS2-3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Ordering a puddle, a pond, a lake and the ocean from smallest to biggest, filling in a chart of size, shape and fresh or salt water for six bodies of water, and circling the color of the water and whether one can see the bottom of the ocean, a stream, a pond and a muddy puddle compares the properties of puddles, ponds, streams, rivers, lakes and oceans (TEKS SCI.1.10.C; NGSS 2-ESS2-3, where water is found on Earth, a grade up).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "1:life-cycles-bird-mammal-fish": {
+   "none": "NGSS takes up diverse life cycles in grade 3 (3-LS1-1); grade 1 (1-LS3-1) compares young animals with their parents.",
+   "why": "Numbering the stages of a fish (egg, fry, young fish, adult), a chicken and a horse (a foal born alive that drinks its mother's milk), and filling in a chart of how each baby is born, its name and whether it drinks milk records and describes the life cycles of a bird, a mammal and a fish (TEKS SCI.1.13.B).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "1:choices-when-we-buy": {
+   "rows": [
+    {
+     "id": "D2.Eco.1.K-2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling new shoes over a video game and milk over a toy car when a family can buy one thing, telling a good (a bag of apples) from a service (a bus ride), choosing the two things that fit $5 and $8, and choosing to save for a kite that costs more than one has identifies examples of choices families make when buying goods and services (TEKS SS.1.8.C; C3 D2.Eco.1.K-2, scarcity makes us decide).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "1:symbols-of-texas-and-the-us": {
+   "none": "C3 names no K-2 standard on state and national symbols; 1:us-symbols carries D2.Civ.8.K-2 for the national ones.",
+   "why": "Sorting the Alamo, the mockingbird and the Texas flag as Texas and the rose and the flag of the United States as the nation, checking what the Liberty Bell (freedom), the Statue of Liberty (a welcome) and the Alamo (the 1836 fight for Texas independence) stand for, and naming the bald eagle, the bluebonnet and Uncle Sam explains state and national patriotic symbols and identifies state and national birds and flowers and Uncle Sam (TEKS SS.1.13.A and SS.2.11.D).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "2:reduce-reuse-recycle-replant": {
+   "rows": [
+    {
+     "id": "K-ESS3-3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling reduce for printing on both sides, reuse for buttons in an old cookie tin and recycle for cans melted into new cans, naming paper, plastic or metal and the better choice (a cloth bag, the recycling bin), and sorting planting grass seed and compost as replenish and a short shower as conserve describes how reducing, reusing and recycling paper, plastic and metal limit human impact and identifies ways people conserve and replenish Earth's resources (TEKS SCI.2.11.B and SS.2.5.C; NGSS K-ESS3-3, solutions that reduce human impact, two grades down).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "2:people-change-the-land": {
+   "rows": [
+    {
+     "id": "D2.Geo.5.K-2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling building homes for a field that became rows of houses, farming for grassland that became cotton, clearing land, building a dam and drilling for oil, then why people made each change (food, fuel, homes, travel), and sorting changes as building new homes, conservation or pollution identifies ways people have modified the physical environment and describes the effects of human processes in shaping the landscape (TEKS SS.2.5.A and SS.3.3.C; C3 D2.Geo.5.K-2, how human activities affect places).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "3:word-partners-in-a-text": {
+   "rows": [
+    {
+     "id": "L.3.5.a",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling idiom for \"under the weather\", antonyms for won and lost, homographs for a tear and the tear, homophones for ate and eight and synonyms for glad and happy, writing the kind and the meaning of each numbered pair of a story, a sentence for each meaning of row and \"Hold your horses\" in plain words identifies, uses and explains antonyms, synonyms, idioms, homophones and homographs in a text (TEKS ELAR.3.3.D; CCSS L.3.5.a, literal and nonliteral meanings).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "3:read-mark-and-fix": {
+   "rows": [
+    {
+     "id": "RF.3.4.c",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling \"read on\" for a word the next sentence explains, \"reread\" for a fact told earlier and \"ask a question\" for what the text does not say, marking a story in the margin (I knew this, I wonder, surprising, I reread this), writing and answering one's own question, and fixing a wrong idea about a camel's hump with words from the text monitors comprehension and makes adjustments (TEKS ELAR.3.6.I; CCSS RF.3.4.c, reread to confirm and self-correct understanding).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "3:rhyme-scheme-and-sound-devices": {
+   "rows": [
+    {
+     "id": "RL.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RL.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Writing A or B after each line of Rainy Day and circling AABB, counting its two stanzas and eight lines, naming the ABAB and ABCB schemes of two more poems, and finding the onomatopoeia (tap, buzz), the alliteration (Pancakes pile up high) and the repeated line explains rhyme scheme, sound devices and structural elements such as stanzas in a variety of poems (TEKS ELAR.3.9.B; CCSS RL.3.5, stanzas, and RL.2.4, rhymes, alliteration and repeated lines, a grade down).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "3:authors-tools": {
+   "rows": [
+    {
+     "id": "RL.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling simile for \"my legs felt like wet noodles\", onomatopoeia for \"buzz\" and imagery for \"hot, golden sand\", checking why the author used each (to help us hear the bacon, to show how quiet it was), explaining one tool of a paragraph and rewriting \"The baby was small.\" with a simile describes how the author's use of imagery, similes and onomatopoeia achieves specific purposes (TEKS ELAR.3.10.D; CCSS RL.3.4, literal and nonliteral language).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "3:first-or-third-person": {
+   "rows": [
+    {
+     "id": "RL.4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling first person for \"We went to the county fair\" and third person for \"The twins, Ben and Ella, found a turtle\", circling the clue words and who tells each passage, looking outside the quotation marks when a character says \"I\", and rewriting \"I lost my mitten at recess.\" about Sam identifies first- and third-person point of view (TEKS ELAR.3.10.E; CCSS RL.4.6, first- and third-person narrations, a grade up).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "3:write-poems-with-craft": {
+   "rows": [
+    {
+     "id": "L.3.3.a",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Planning a poem with sense words (I see, I hear, I smell, I feel), finishing couplets with the bank word that rhymes and makes sense (plate, hot, asleep), and writing two or three stanzas with a simile and a sound word, rhyming or in free verse, with a title and a craft checklist composes poetry using genre characteristics and craft (TEKS ELAR.3.12.A; CCSS L.3.3.a, choose words and phrases for effect).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "3:pronoun-cases": {
+   "rows": [
+    {
+     "id": "L.3.1.a",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling They, him, her and us for the blanks of The Lemonade Stand and Grandpa's Photos, sorting We, us, She, theirs and her as doing the action, receiving it or showing who owns it, and fixing \"Jake and me ran\", \"Him fell\", \"for Jake and I\" and \"them gave\" in the Field Day draft edits drafts for subjective, objective and possessive pronoun cases (TEKS ELAR.3.11.D.vii; CCSS L.3.1.a, the function of pronouns).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "3:drought-and-flood": {
+   "rows": [
+    {
+     "id": "3-LS4-3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling perished for the fish, moved for the ducks and thrived for the mesquite and the prickly pear in The Pond in the Drought, perished for the young corn and thrived for the crawfish in Flood on the Bayou, and explaining with \"because\" why the fish died describes how floods and droughts cause some organisms to thrive and others to perish or move to new locations (TEKS SCI.3.12.C; NGSS 3-LS4-3, some organisms survive well, some less well, some not at all).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "3:texas-fossils": {
+   "rows": [
+    {
+     "id": "3-LS4-1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking that a Glen Rose track came from a giant reptile that walked on mud, the devil's toenail from an oyster and petrified palmwood from a tree of a warm, wet forest, matching each site to a muddy shore, a shallow sea, a grassland or a forest, and writing what one site on a map of Texas tells about long ago identifies fossils as evidence of past living organisms and environments, including common Texas fossils (TEKS SCI.3.12.D; NGSS 3-LS4-1, fossils as evidence of the organisms and environments of long ago).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "3:adapt-or-modify": {
+   "rows": [
+    {
+     "id": "D2.Geo.4.3-5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling mountains for a tunnel through rock, plains for rows of trees against the wind, desert for canals and wetland for houses on stilts, sorting thick adobe walls and storm shelters as adapting and levees and canals as modifying, and comparing El Paso with a Gulf Coast town identifies and compares how people in different communities adapt to or modify deserts, mountains, wetlands and plains (TEKS SS.3.3.B; C3 D2.Geo.4.3-5, how people modify and adapt to their environments).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "3:why-communities-formed": {
+   "none": "C3 names no 3-5 standard on why people formed communities; D2.Geo.6.3-5 asks what shapes where people live.",
+   "why": "Circling material well-being for families who settled the rich soil of the Brazos River, security and laws for Stephen F. Austin's rules for his colony and religious freedom for the Pilgrims at Plymouth, sorting more examples and writing which reason helped one's own community begin identifies reasons people have formed communities (TEKS SS.3.2.A).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "3:people-goods-ideas-move": {
+   "rows": [
+    {
+     "id": "D2.Geo.7.3-5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling goods for the ships at the Port of Houston, people for a family moving from Mexico to San Antonio and ideas for the kolaches Czech settlers brought, circling whether a flat plain, a wide desert or a shared language helps movement or makes it harder, and writing how one good and one idea came to our community explains how cultural and environmental characteristics affect the distribution and movement of people, goods and ideas (C3 D2.Geo.7.3-5).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "3:say-no-to-unhealthy-eating": {
+   "rows": [
+    {
+     "id": "NHES.4.5.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking \"No, thanks, two is plenty. Want to dance?\" for a third cupcake and \"No, I need breakfast to think. Let's play after.\" for skipping breakfast, circling the body part each habit affects most (milk and yogurt: bones, salty chips: heart, a skipped breakfast: brain) and writing a refusal script describes how healthy and unhealthy behaviors affect body systems and demonstrates refusal skills in unhealthy eating situations (TEKS HE.3.8.B; NHES 4.5.5, refusal skills).",
+   "review": "curr-en TX7 2026-12-16"
+  },
+  "3:respond-to-bullying": {
+   "rows": [
+    {
+     "id": "NHES.4.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling helpful for reporting to a teacher and standing by a child who is bullied and not helpful for hitting back or sending a mean message, checking the best response to a group chat that makes fun of a classmate and to name-calling on the bus, telling bullying from an accident and writing a plan for online and in-person bullying describes how to respond effectively to bullying and cyberbullying of oneself or others (TEKS HE.3.13.A; NHES 4.5.3, ask for and offer help).",
+   "review": "curr-en TX7 2026-12-16"
   }
  }
 }

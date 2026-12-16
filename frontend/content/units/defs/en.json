@@ -84,8 +84,8 @@
    "subject": "literacy",
    "title": "Hearing Sounds in Words",
    "metaTitle": "Hearing Sounds in Words: Kindergarten Lesson Plans",
-   "metaDescription": "A Kindergarten unit: 9 lessons from rhyme, counting words, and syllable play to sound boxes and CVC words, the last two for children who know most letters.",
-   "weeks": 3,
+   "metaDescription": "A Kindergarten sound unit: 5 lessons on rhyme, counting the words in a sentence, counting syllables, syllable play, and blending a first sound and the rest.",
+   "weeks": 2,
    "lessons": [
     {
      "point": "K:rhyme",
@@ -120,7 +120,20 @@
       "K-681",
       "K-682"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "id": "k-first-sounds-and-sound-boxes",
+   "slug": "first-sounds-and-sound-boxes-kindergarten-unit",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "First Sounds, Sound Boxes, and CVC Words",
+   "metaTitle": "Kindergarten Lesson Plans: First Sounds and Sound Boxes",
+   "metaDescription": "A Kindergarten unit: 5 lessons on first sounds, where a sound is in a word, sound boxes, blending sounds into words, and building CVC words with letters.",
+   "weeks": 2,
+   "lessons": [
     {
      "point": "K:beginning-sounds",
      "types": [
@@ -143,6 +156,19 @@
      ],
      "tool": "sound-boxes",
      "activity": null
+    },
+    {
+     "point": "1:phoneme-boxes",
+     "id": "1:phoneme-boxes#k-blend-the-sounds",
+     "types": [
+      "G1-314"
+     ],
+     "core": {
+      "G1-314": 1
+     },
+     "noHard": [
+      "G1-314"
+     ]
     },
     {
      "point": "K:cvc-build",
@@ -718,10 +744,10 @@
    "status": "live",
    "grade": "K",
    "subject": "math",
-   "title": "Teen Numbers and Counting to 100",
-   "metaTitle": "Teen Numbers and Counting to 100: Kindergarten Lesson Plans",
-   "metaDescription": "A four-week Kindergarten math unit: 9 lessons on teen numbers as ten and some more, comparing numbers to 20, counting to 100, counting on, and counting by tens.",
-   "weeks": 4,
+   "title": "Teen Numbers and Comparing to 20",
+   "metaTitle": "Teen Numbers and Comparing to 20: Kindergarten Lesson Plans",
+   "metaDescription": "A Kindergarten math unit: 5 lessons on teen numbers as ten and some more, building and drawing teen numbers, ten and how many more, and comparing numbers to 20.",
+   "weeks": 2,
    "lessons": [
     {
      "point": "K:teen-numbers",
@@ -774,7 +800,20 @@
      "types": [
       "K-820"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "id": "k-counting-to-100-and-coins",
+   "slug": "counting-to-100-and-naming-coins-kindergarten-unit",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Counting to 100 and Naming Coins",
+   "metaTitle": "Counting to 100 and Naming Coins: Kindergarten Lesson Plans",
+   "metaDescription": "A Kindergarten math unit: 5 lessons on counting to 50 and to 100, counting on from any number, counting by tens, and the penny, nickel, dime, and quarter.",
+   "weeks": 2,
+   "lessons": [
     {
      "point": "1:hundreds-chart",
      "id": "1:hundreds-chart#count-to-50",
@@ -827,6 +866,12 @@
      "activity": "posy-egg-cartons.count-tens.k-cc-a-1",
      "standards": [
       "K.CC.A.1"
+     ]
+    },
+    {
+     "point": "K:name-the-coins",
+     "types": [
+      "K-849"
      ]
     }
    ]
@@ -1219,8 +1264,8 @@
    "subject": "math",
    "title": "Time, Calendar, and Coins",
    "metaTitle": "Grade 1 Math Lesson Plans: Time, Calendar, and Coins",
-   "metaDescription": "A three-week Grade 1 math unit: 6 lessons on time to the hour and half hour, matching clocks, the calendar, ordinal numbers, and counting coins.",
-   "weeks": 3,
+   "metaDescription": "A Grade 1 math unit: 7 lessons on time to the hour and half hour, matching clocks, days, months, and seasons, reading a calendar, ordinal numbers, and coins.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "1:time-read",
@@ -1256,6 +1301,19 @@
      "types": [
       "G1-319",
       "G1-320"
+     ]
+    },
+    {
+     "point": "2:calendar",
+     "id": "2:calendar#g1-calendar",
+     "types": [
+      "G2-277"
+     ],
+     "core": {
+      "G2-277": 1
+     },
+     "noHard": [
+      "G2-277"
      ]
     },
     {
@@ -1802,7 +1860,7 @@
    "subject": "math",
    "title": "Measuring Length",
    "metaTitle": "Grade 2 Math Lesson Plans: Measuring Length",
-   "metaDescription": "A three-week Grade 2 math unit: 6 lessons on measuring with a ruler and in two units, inches, feet, and centimeters, estimating, and length stories.",
+   "metaDescription": "A Grade 2 math unit: 7 lessons on measuring with a ruler and in two units, inches, feet, and centimeters, estimating, length stories, and unit squares.",
    "weeks": 3,
    "lessons": [
     {
@@ -1853,6 +1911,19 @@
      "activity": null,
      "standards": [
       "2.MD.B.5"
+     ]
+    },
+    {
+     "point": "3:unit-squares",
+     "id": "3:unit-squares#g2-cover-with-unit-squares",
+     "types": [
+      "G3-785"
+     ],
+     "core": {
+      "G3-785": 1
+     },
+     "noHard": [
+      "G3-785"
      ]
     }
    ]
@@ -2403,8 +2474,8 @@
    "subject": "math",
    "title": "Time, Temperature, Mass, and Liquid Volume",
    "metaTitle": "Time, Temperature, Mass, Liquid Volume: Grade 3 Lesson Plans",
-   "metaDescription": "A three-week Grade 3 math unit: 6 lessons on time to the minute, elapsed time, adding and subtracting time, a thermometer, grams on a scale, and milliliters.",
-   "weeks": 3,
+   "metaDescription": "A Grade 3 math unit: 7 lessons on time to the minute, elapsed time, adding and subtracting time, a thermometer, grams, milliliters, and liquid volume or weight.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "3:time-to-minute",
@@ -2444,6 +2515,12 @@
      "types": [
       "G2-260",
       "G2-263"
+     ]
+    },
+    {
+     "point": "3:liquid-volume-or-weight",
+     "types": [
+      "G3-949"
      ]
     }
    ]
@@ -2786,7 +2863,7 @@
    "subject": "literacy",
    "title": "How Books and Print Work",
    "metaTitle": "How Books and Print Work: Kindergarten Print Concepts",
-   "metaDescription": "Kindergarten print concepts: 5 lessons on the parts of a book, left to right, one written word for each spoken word, spaces, and texts on paper and screens.",
+   "metaDescription": "Kindergarten print concepts: 6 lessons on the parts of a book, left to right, a letter or a word, one written word for each spoken word, spaces, and screens.",
    "weeks": 2,
    "lessons": [
     {
@@ -2801,6 +2878,18 @@
      "types": [
       "K-667",
       "K-668"
+     ]
+    },
+    {
+     "point": "K:letter-or-word",
+     "types": [
+      "K-669"
+     ],
+     "core": {
+      "K-669": 1
+     },
+     "noHard": [
+      "K-669"
      ]
     },
     {
@@ -2907,7 +2996,7 @@
    "subject": "literacy",
    "title": "Short Vowels and CVC Words",
    "metaTitle": "Kindergarten Lesson Plans: Short Vowels and CVC Words",
-   "metaDescription": "A Kindergarten phonics unit: 7 lessons on short a and i, short o, u, and e, changing one sound to make a new word, look-alike words, and sh and ch.",
+   "metaDescription": "A Kindergarten phonics unit: 8 lessons on short a and i, short o, u, and e, changing one sound, look-alike words, spelling crab and flag, and sh and ch.",
    "weeks": 2,
    "lessons": [
     {
@@ -2932,6 +3021,12 @@
      "point": "K:words-one-letter-apart",
      "types": [
       "K-664"
+     ]
+    },
+    {
+     "point": "K:spell-blend-words",
+     "types": [
+      "K-892"
      ]
     },
     {
@@ -2977,8 +3072,8 @@
    "subject": "literacy",
    "title": "Sorting, Opposites, and Story Order",
    "metaTitle": "Sorting, Opposites, Story Order: Kindergarten Lesson Plans",
-   "metaDescription": "A three-week Kindergarten unit: 8 lessons on sorting pictures, odd one out, opposites, two-meaning words, story order, action words, and describing things.",
-   "weeks": 3,
+   "metaDescription": "A two-week Kindergarten unit: 8 lessons on sorting pictures, odd one out, opposites, two-meaning words, story order, action words, and describing things.",
+   "weeks": 2,
    "lessons": [
     {
      "point": "K:category-sort",
@@ -3041,8 +3136,8 @@
    "subject": "literacy",
    "title": "Reading Stories",
    "metaTitle": "Kindergarten Lesson Plans: Reading Stories",
-   "metaDescription": "A Kindergarten read-aloud unit: 8 lessons on characters, a puppet play, retelling, questions, predicting, fix-up tools, pictures and words, and two stories.",
-   "weeks": 3,
+   "metaDescription": "A Kindergarten read-aloud unit: 6 lessons on characters and setting, a puppet play, retelling in order, problem and solution, the lesson, and questions.",
+   "weeks": 2,
    "lessons": [
     {
      "point": "K:story-who-where",
@@ -3063,11 +3158,43 @@
      ]
     },
     {
+     "point": "K:problem-and-solution",
+     "types": [
+      "K-893"
+     ]
+    },
+    {
+     "point": "1:retell-and-lesson",
+     "id": "1:retell-and-lesson#k-retell-and-lesson",
+     "types": [
+      "G1-581"
+     ],
+     "core": {
+      "G1-581": 1
+     },
+     "noHard": [
+      "G1-581"
+     ]
+    },
+    {
      "point": "K:story-questions",
      "types": [
       "K-652"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "id": "k-stories-predict-picture-compare",
+   "slug": "stories-predict-picture-and-compare-kindergarten-unit",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Stories: Predict, Picture, and Compare",
+   "metaTitle": "Kindergarten Read-Aloud Lesson Plans: Predict and Compare",
+   "metaDescription": "A Kindergarten read-aloud unit: 5 lessons on predicting with clues, fix-up tools, pictures and words, words that help us picture a story, and two stories.",
+   "weeks": 2,
+   "lessons": [
     {
      "point": "K:predict-and-find-clues",
      "types": [
@@ -3087,6 +3214,19 @@
      ]
     },
     {
+     "point": "1:feeling-and-sense-words",
+     "id": "1:feeling-and-sense-words#k-words-we-can-picture",
+     "types": [
+      "G1-582"
+     ],
+     "core": {
+      "G1-582": 1
+     },
+     "noHard": [
+      "G1-582"
+     ]
+    },
+    {
      "point": "K:compare-two-stories",
      "types": [
       "K-685",
@@ -3103,7 +3243,7 @@
    "subject": "literacy",
    "title": "Talking About Books",
    "metaTitle": "Kindergarten Lesson Plans: Talking About Books",
-   "metaDescription": "A Kindergarten talk and read-aloud unit: 7 lessons on talk rules, partner talk, greetings, following steps, new words, authors, and why we read and write.",
+   "metaDescription": "A Kindergarten talk and read-aloud unit: 8 lessons on talk rules, partner talk, greetings, steps, new words, authors, why we read, and choosing a book.",
    "weeks": 2,
    "lessons": [
     {
@@ -3147,6 +3287,12 @@
      "types": [
       "K-831"
      ]
+    },
+    {
+     "point": "K:choose-a-book-and-read",
+     "types": [
+      "K-894"
+     ]
     }
    ]
   },
@@ -3159,7 +3305,7 @@
    "title": "Storybooks, Tales, and Rhymes",
    "metaTitle": "Kindergarten Lesson Plans: Storybooks, Tales, and Rhymes",
    "metaDescription": "A Kindergarten read-aloud unit: 4 lessons on kinds of books, fairy tales, fables, and nursery rhymes, rhyme and beat, and stories that remind us of our lives.",
-   "weeks": 2,
+   "weeks": 1,
    "lessons": [
     {
      "point": "K:types-of-texts",
@@ -3196,7 +3342,7 @@
    "title": "Words and Sentences",
    "metaTitle": "Kindergarten Lesson Plans: Words and Sentences",
    "metaDescription": "A Kindergarten unit: 8 lessons on naming and action words, I, me, and my, place words, capitals, end marks, longer sentences, word parts, and asking for help.",
-   "weeks": 3,
+   "weeks": 2,
    "lessons": [
     {
      "point": "K:naming-and-action-words",
@@ -3487,7 +3633,7 @@
    "title": "Digraphs and Blends",
    "metaTitle": "Grade 1 Lesson Plans: Digraphs and Blends",
    "metaDescription": "A Grade 1 phonics unit on digraphs and blends: 4 lessons on sh, ch, and th, on ck, ng, and wh, and on blends at the start and at the end of a word.",
-   "weeks": 2,
+   "weeks": 1,
    "lessons": [
     {
      "point": "1:digraphs",
@@ -3527,7 +3673,7 @@
    "title": "Reading Sentences and Stories",
    "metaTitle": "Grade 1 Lesson Plans: Reading Sentences and Stories",
    "metaDescription": "A Grade 1 unit: 8 lessons on following a sentence, missing words, mixed-up sentences, question words, story order, predicting, mind pictures, and rereading.",
-   "weeks": 3,
+   "weeks": 2,
    "lessons": [
     {
      "point": "1:read-and-follow",
@@ -3593,10 +3739,10 @@
    "status": "live",
    "grade": "1",
    "subject": "literacy",
-   "title": "Reading Stories: Characters and Lessons",
-   "metaTitle": "Grade 1 Lesson Plans: Stories, Characters, and Lessons",
-   "metaDescription": "A Grade 1 unit on short stories: 9 lessons on key details, smart guesses, characters and setting, a play, the lesson, feeling words, narrators, and connections.",
-   "weeks": 3,
+   "title": "Reading Stories: Characters and Setting",
+   "metaTitle": "Grade 1 Lesson Plans: Stories, Characters, and Setting",
+   "metaDescription": "A Grade 1 unit on short stories: 5 lessons on key details, smart guesses, characters, setting, and events, why characters act, and characters in a play.",
+   "weeks": 2,
    "lessons": [
     {
      "point": "1:story-key-details",
@@ -3617,11 +3763,37 @@
      ]
     },
     {
+     "point": "2:character-challenge",
+     "id": "2:character-challenge#g1-characters-and-reasons",
+     "types": [
+      "G2-526"
+     ],
+     "core": {
+      "G2-526": 1
+     },
+     "noHard": [
+      "G2-526"
+     ]
+    },
+    {
      "point": "1:characters-and-setting-in-a-play",
      "types": [
       "G1-888"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "id": "g1-story-lessons-narrators-and-book-talk",
+   "slug": "story-lessons-narrators-and-book-talk-grade-1-unit",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Story Lessons, Narrators, and Book Talk",
+   "metaTitle": "Grade 1 Lesson Plans: Story Lessons and Book Talk",
+   "metaDescription": "A Grade 1 unit on short stories: 5 lessons on retelling and the lesson, feeling and sense words, who tells the story, book talk, and connections and comments.",
+   "weeks": 2,
+   "lessons": [
     {
      "point": "1:retell-and-lesson",
      "types": [
@@ -3662,7 +3834,7 @@
    "subject": "literacy",
    "title": "Comparing Stories, Listening, and Asking",
    "metaTitle": "Grade 1 Lesson Plans: Compare Stories, Listen, and Ask",
-   "metaDescription": "A Grade 1 reading and listening unit: 8 lessons on kinds of stories, comparing characters, asking questions, key details, directions, and meeting and sharing.",
+   "metaDescription": "A Grade 1 reading and listening unit: 9 lessons on kinds of stories, rhyme in poems, comparing characters, questions, key details, directions, and sharing.",
    "weeks": 2,
    "lessons": [
     {
@@ -3675,6 +3847,19 @@
      "point": "1:tales-fables-folktales-rhymes",
      "types": [
       "G1-881"
+     ]
+    },
+    {
+     "point": "2:rhyme-repeat-and-beat",
+     "id": "2:rhyme-repeat-and-beat#g1-rhyme-and-repeat",
+     "types": [
+      "G2-768"
+     ],
+     "core": {
+      "G2-768": 1
+     },
+     "noHard": [
+      "G2-768"
      ]
     },
     {
@@ -3766,7 +3951,7 @@
    "subject": "literacy",
    "title": "Words in Sentences: Grammar",
    "metaTitle": "Grade 1 Grammar Lesson Plans: Words in Sentences",
-   "metaDescription": "A Grade 1 grammar unit: 8 lessons on ABC order, nouns, verbs, and adjectives, pronouns, a and an, capitals, joining words, verb tense, and time words.",
+   "metaDescription": "A Grade 1 grammar unit: 9 lessons on ABC order, a dictionary page, nouns, verbs, adjectives, pronouns, a and an, capitals, joining words, tense, and time words.",
    "weeks": 2,
    "lessons": [
     {
@@ -3774,6 +3959,19 @@
      "types": [
       "G1-262",
       "G1-264"
+     ]
+    },
+    {
+     "point": "2:dictionary-and-glossary-meanings",
+     "id": "2:dictionary-and-glossary-meanings#g1-dictionary-meanings",
+     "types": [
+      "G2-776"
+     ],
+     "core": {
+      "G2-776": 1
+     },
+     "noHard": [
+      "G2-776"
      ]
     },
     {
@@ -3875,7 +4073,7 @@
    "subject": "literacy",
    "title": "Writing: Stories, Opinions, and Facts",
    "metaTitle": "Grade 1 Writing: True Stories, Opinions, and Facts",
-   "metaDescription": "Grade 1 writing: 8 lessons on a true story, an opinion and reason, an All About page, revising, spelling and publishing, show and tell, a how-to, and research.",
+   "metaDescription": "Grade 1 writing: 9 lessons on a true story, an opinion, an All About page, revising, publishing, a friendly letter, show and tell, a how-to, and research.",
    "weeks": 3,
    "lessons": [
     {
@@ -3911,6 +4109,22 @@
      "point": "1:fix-spelling-and-publish",
      "types": [
       "G1-891"
+     ]
+    },
+    {
+     "point": "2:friendly-letter",
+     "id": "2:friendly-letter#g1-friendly-letter",
+     "types": [
+      "G2-561",
+      "G2-562"
+     ],
+     "core": {
+      "G2-561": 1,
+      "G2-562": 1
+     },
+     "noHard": [
+      "G2-561",
+      "G2-562"
      ]
     },
     {
@@ -4065,8 +4279,8 @@
    "subject": "literacy",
    "title": "Reading Informational Texts Closely",
    "metaTitle": "Grade 1 Lesson Plans: Reading Informational Texts Closely",
-   "metaDescription": "A Grade 1 unit on short informational texts: 8 lessons on because and so, time order, word meanings, pictures, digital texts, key ideas, reasons, and two texts.",
-   "weeks": 2,
+   "metaDescription": "A Grade 1 unit on short informational texts: 4 lessons on because and so, time order or describing, word meanings in a text, and what pictures and words tell.",
+   "weeks": 1,
    "lessons": [
     {
      "point": "1:connect-two-things",
@@ -4091,7 +4305,20 @@
      "types": [
       "G1-789"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "id": "g1-informational-texts-purpose-and-ads",
+   "slug": "informational-texts-purpose-and-ads-grade-1-unit",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Informational Texts: Key Ideas, Purpose, and Ads",
+   "metaTitle": "Grade 1 Lesson Plans: Key Ideas, Author's Purpose, Ads",
+   "metaDescription": "A Grade 1 unit on informational texts: 6 lessons on digital texts, key ideas from pictures, the author's point, why authors write, ads, and comparing two texts.",
+   "weeks": 2,
+   "lessons": [
     {
      "point": "1:parts-of-digital-texts",
      "types": [
@@ -4108,6 +4335,32 @@
      "point": "1:authors-point-and-reasons",
      "types": [
       "G1-791"
+     ]
+    },
+    {
+     "point": "2:authors-purpose",
+     "id": "2:authors-purpose#g1-authors-purpose",
+     "types": [
+      "G2-766"
+     ],
+     "core": {
+      "G2-766": 1
+     },
+     "noHard": [
+      "G2-766"
+     ]
+    },
+    {
+     "point": "2:ad-detective",
+     "id": "2:ad-detective#g1-ad-detective",
+     "types": [
+      "G2-607"
+     ],
+     "core": {
+      "G2-607": 1
+     },
+     "noHard": [
+      "G2-607"
      ]
     },
     {
@@ -4332,7 +4585,7 @@
    "subject": "literacy",
    "title": "Bossy R and Longer Words",
    "metaTitle": "Grade 2 Lesson Plans: Bossy R and Longer Words",
-   "metaDescription": "A Grade 2 phonics unit: 6 lessons on bossy r (ar, or, er, ir, ur), silent letters, long vowels in longer words, spelling by syllables, and could, would, should.",
+   "metaDescription": "A Grade 2 phonics unit: 7 lessons on bossy r, silent letters, long vowels in longer words, closed and open syllables, spelling by syllables, and could, would.",
    "weeks": 2,
    "lessons": [
     {
@@ -4360,6 +4613,22 @@
      "types": [
       "G2-546",
       "G2-547"
+     ]
+    },
+    {
+     "point": "3:closed-open-syllables",
+     "id": "3:closed-open-syllables#g2-closed-open-syllables",
+     "types": [
+      "G3-512",
+      "G3-513"
+     ],
+     "core": {
+      "G3-512": 1,
+      "G3-513": 1
+     },
+     "noHard": [
+      "G3-512",
+      "G3-513"
      ]
     },
     {
@@ -4464,8 +4733,8 @@
    "subject": "literacy",
    "title": "Reading Stories: Strategies and Characters",
    "metaTitle": "Grade 2 Lesson Plans: Reading Stories and Characters",
-   "metaDescription": "A Grade 2 reading unit: 7 lessons on story questions, a reading plan, a movie in my mind, connections, context clues, characters, and the lesson of a fable.",
-   "weeks": 2,
+   "metaDescription": "A Grade 2 reading unit: 8 lessons on story questions, a reading plan, a movie in my mind, connections, a reading log, context clues, characters, and fables.",
+   "weeks": 3,
    "lessons": [
     {
      "point": "2:read-and-answer",
@@ -4491,6 +4760,12 @@
      "point": "2:self-text-world-connections",
      "types": [
       "G2-876"
+     ]
+    },
+    {
+     "point": "2:reading-journal",
+     "types": [
+      "G2-881"
      ]
     },
     {
@@ -4740,7 +5015,7 @@
    "subject": "literacy",
    "title": "Writing to Inform",
    "metaTitle": "Writing to Inform: Grade 2 Informative Writing Unit",
-   "metaDescription": "Grade 2 informative writing: 6 lessons on an animal fact file, a plan with headings, a draft and closing, a class report, research sources, and a listener card.",
+   "metaDescription": "Grade 2 informative writing: 7 lessons on a fact file, a plan, a draft and closing, a class report, research sources, primary and secondary sources, and talks.",
    "weeks": 2,
    "lessons": [
     {
@@ -4780,6 +5055,19 @@
      "point": "2:research-questions-and-sources",
      "types": [
       "G2-880"
+     ]
+    },
+    {
+     "point": "3:primary-secondary",
+     "id": "3:primary-secondary#g2-primary-secondary",
+     "types": [
+      "G3-624"
+     ],
+     "core": {
+      "G3-624": 1
+     },
+     "noHard": [
+      "G3-624"
      ]
     },
     {
@@ -4892,7 +5180,7 @@
    "subject": "literacy",
    "title": "Opinion Writing and Letters",
    "metaTitle": "Opinion Writing and Letters: Grade 2 Writing Lessons",
-   "metaDescription": "Grade 2 opinion writing and letters: plan and draft an opinion with reasons, write a friendly letter, capitalize names, and use formal English for a principal.",
+   "metaDescription": "Grade 2 opinion writing and letters: 6 lessons on planning and drafting an opinion, a friendly letter, capital names, formal English, and fact or opinion.",
    "weeks": 2,
    "lessons": [
     {
@@ -4928,6 +5216,19 @@
      "point": "2:formal-and-informal-english",
      "types": [
       "G2-762"
+     ]
+    },
+    {
+     "point": "3:opinion-and-reasons",
+     "id": "3:opinion-and-reasons#g2-fact-or-opinion",
+     "types": [
+      "G3-548"
+     ],
+     "core": {
+      "G3-548": 1
+     },
+     "noHard": [
+      "G3-548"
      ]
     }
    ]
@@ -5005,7 +5306,7 @@
    "subject": "literacy",
    "title": "Words and Their Meanings",
    "metaTitle": "Words and Their Meanings: Grade 3 Vocabulary Lessons",
-   "metaDescription": "A Grade 3 vocabulary unit: 5 lessons on prefixes, words for people, root words in context, context clues, and choosing exact words from a word field.",
+   "metaDescription": "A Grade 3 vocabulary unit: 6 lessons on prefixes, words for people, root words in context, context clues, synonyms, homographs and idioms, and word fields.",
    "weeks": 2,
    "lessons": [
     {
@@ -5034,6 +5335,12 @@
      "types": [
       "G3-540",
       "G3-541"
+     ]
+    },
+    {
+     "point": "3:word-partners-in-a-text",
+     "types": [
+      "G3-956"
      ]
     },
     {
@@ -5164,7 +5471,7 @@
    "subject": "literacy",
    "title": "Discussing Stories and Reading Aloud",
    "metaTitle": "Grade 3 Lesson Plans: Discussing Stories, Reading Aloud",
-   "metaDescription": "A Grade 3 speaking and listening unit: 5 lessons on talking about a story, connections to self, text, and world, reading aloud, and discussion rules.",
+   "metaDescription": "A Grade 3 reading and discussion unit: 7 lessons on story talk, connections, fixing what I miss, a reading log, reading aloud, and discussion rules.",
    "weeks": 2,
    "lessons": [
     {
@@ -5179,6 +5486,18 @@
      "point": "3:connections-self-text-world",
      "types": [
       "G3-940"
+     ]
+    },
+    {
+     "point": "3:read-mark-and-fix",
+     "types": [
+      "G3-957"
+     ]
+    },
+    {
+     "point": "3:chapter-book-log",
+     "types": [
+      "G3-950"
      ]
     },
     {
@@ -5478,7 +5797,7 @@
    "subject": "literacy",
    "title": "Sentences and Conventions",
    "metaTitle": "Grade 3 Grammar Lesson Plans: Sentences and Conventions",
-   "metaDescription": "A Grade 3 grammar unit: 6 lessons on joining words, kinds of sentences, -er and -est, prepositional phrases, possessive nouns, and homophones.",
+   "metaDescription": "A Grade 3 grammar unit: 8 lessons on joining words, kinds of sentences, -er and -est, prepositional phrases, possessives, pronouns, homophones, and cursive.",
    "weeks": 2,
    "lessons": [
     {
@@ -5516,9 +5835,21 @@
      ]
     },
     {
+     "point": "3:pronoun-cases",
+     "types": [
+      "G3-962"
+     ]
+    },
+    {
      "point": "3:homophones",
      "types": [
       "G3-933"
+     ]
+    },
+    {
+     "point": "3:cursive-sentences",
+     "types": [
+      "G3-951"
      ]
     }
    ]
@@ -5581,7 +5912,7 @@
    "subject": "literacy",
    "title": "Narrative Writing",
    "metaTitle": "Narrative Writing: Grade 3 Writing Lesson Plans",
-   "metaDescription": "A Grade 3 narrative writing unit: plan a story, write dialogue, show feelings, order events with time words, revise tired words, and write an ending.",
+   "metaDescription": "A Grade 3 narrative and poetry writing unit: 7 lessons on planning a story, dialogue, time words, words for effect, recording a story, endings, and a poem.",
    "weeks": 2,
    "lessons": [
     {
@@ -5621,6 +5952,12 @@
      "types": [
       "G3-837"
      ]
+    },
+    {
+     "point": "3:write-poems-with-craft",
+     "types": [
+      "G3-961"
+     ]
     }
    ]
   },
@@ -5630,16 +5967,22 @@
    "status": "live",
    "grade": "3",
    "subject": "literacy",
-   "title": "Point of View and Comparing Texts",
-   "metaTitle": "Point of View and Comparing Texts: Grade 3 Reading",
-   "metaDescription": "A Grade 3 reading unit: 8 lessons on chapters and stanzas, point of view, audience and purpose, nonliteral language, voice and hyperbole, and comparing texts.",
-   "weeks": 2,
+   "title": "Poems, Stanzas, and Point of View",
+   "metaTitle": "Poems, Stanzas, and Point of View: Grade 3 Reading",
+   "metaDescription": "A Grade 3 reading unit: 4 lessons on chapters, scenes, and stanzas, rhyme scheme and sound devices, point of view, and first or third person in a story.",
+   "weeks": 1,
    "lessons": [
     {
      "point": "3:chapters-scenes-stanzas",
      "types": [
       "G3-572",
       "G3-573"
+     ]
+    },
+    {
+     "point": "3:rhyme-scheme-and-sound-devices",
+     "types": [
+      "G3-958"
      ]
     },
     {
@@ -5650,6 +5993,25 @@
      ]
     },
     {
+     "point": "3:first-or-third-person",
+     "types": [
+      "G3-960"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g3-authors-craft-and-comparing-texts",
+   "slug": "authors-craft-and-comparing-texts-grade-3-reading-unit",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Author's Craft and Comparing Texts",
+   "metaTitle": "Author's Craft and Comparing Texts: Grade 3 Reading",
+   "metaDescription": "A Grade 3 reading unit: 7 lessons on audience and purpose, nonliteral language, an author's tools, voice and hyperbole, and comparing texts and pictures.",
+   "weeks": 2,
+   "lessons": [
+    {
      "point": "3:audience-purpose-message",
      "types": [
       "G3-946"
@@ -5659,6 +6021,12 @@
      "point": "3:literal-nonliteral",
      "types": [
       "G3-576"
+     ]
+    },
+    {
+     "point": "3:authors-tools",
+     "types": [
+      "G3-959"
      ]
     },
     {
@@ -5697,12 +6065,18 @@
    "subject": "science",
    "title": "My Senses and My Body",
    "metaTitle": "Kindergarten Science Lesson Plans: My Senses and My Body",
-   "metaDescription": "A Kindergarten science unit: 5 lessons on the five senses, being a safe scientist, body parts, what a body needs to live, and living or not living.",
+   "metaDescription": "A Kindergarten science unit: 6 lessons on the five senses, light that helps us see, being a safe scientist, body parts, what a body needs, and living things.",
    "lessons": [
     {
      "point": "K:five-senses",
      "types": [
       "K-355"
+     ]
+    },
+    {
+     "point": "K:light-helps-us-see",
+     "types": [
+      "K-898"
      ]
     },
     {
@@ -5830,7 +6204,7 @@
    "subject": "science",
    "title": "Pushes and Pulls",
    "metaTitle": "Kindergarten Science Lesson Plans: Pushes and Pulls",
-   "metaDescription": "A Kindergarten science unit: 6 lessons on pushes and pulls, harder pushes, changing direction, building and testing ramps, and listening to what a friend found.",
+   "metaDescription": "A Kindergarten science unit: 7 lessons on pushes and pulls, harder pushes, changing direction, building and testing ramps, magnets, and listening to a friend.",
    "lessons": [
     {
      "point": "K:push-pull",
@@ -5860,6 +6234,12 @@
      "point": "K:compare-ramps",
      "types": [
       "K-698"
+     ]
+    },
+    {
+     "point": "K:magnets-push-and-pull",
+     "types": [
+      "K-897"
      ]
     },
     {
@@ -5959,7 +6339,7 @@
    "subject": "science",
    "title": "Sunlight and Caring for Our Earth",
    "metaTitle": "Sunlight and Earth Care: Kindergarten Science Lesson Plans",
-   "metaDescription": "A Kindergarten science unit: 7 lessons on day and night, sun and shade, natural or made by people, rocks up close, inventions, scientists, and recycling.",
+   "metaDescription": "A Kindergarten science unit: 8 lessons on day and night, sun and shade, natural or made, rocks, using rocks, soil, and water, inventions, and recycling.",
    "lessons": [
     {
      "point": "K:day-night",
@@ -5992,6 +6372,12 @@
      ]
     },
     {
+     "point": "K:uses-of-rocks-soil-water",
+     "types": [
+      "K-850"
+     ]
+    },
+    {
      "point": "K:inventions-and-scientists",
      "types": [
       "K-828"
@@ -6005,7 +6391,7 @@
      ]
     }
    ],
-   "weeks": 5
+   "weeks": 6
   },
   {
    "id": "k-feelings-and-friends",
@@ -6015,7 +6401,7 @@
    "subject": "health",
    "title": "My Feelings and My Friends",
    "metaTitle": "Kindergarten Health Lesson Plans: My Feelings and My Friends",
-   "metaDescription": "A Kindergarten health unit: 6 lessons on naming feelings, calm-down tools, what I am good at, kind words and kind hands, making a new friend, and asking first.",
+   "metaDescription": "A Kindergarten health unit: 7 lessons on feelings, calm-down tools, what I am good at, kind words, friends who learn their own way, new friends, and asking.",
    "lessons": [
     {
      "point": "K:feelings",
@@ -6043,6 +6429,12 @@
      ]
     },
     {
+     "point": "K:everyone-learns-their-way",
+     "types": [
+      "K-852"
+     ]
+    },
+    {
      "point": "K:making-a-new-friend",
      "types": [
       "K-807"
@@ -6063,9 +6455,9 @@
    "status": "live",
    "grade": "K",
    "subject": "health",
-   "title": "Healthy and Safe Me",
-   "metaTitle": "Kindergarten Health Lesson Plans: Healthy and Safe Me",
-   "metaDescription": "A Kindergarten health unit: 9 lessons on body care, washing hands, bug bites, everyday foods, water, sleep and play, trusted grown-ups, and crossing the street.",
+   "title": "Healthy Habits for Me",
+   "metaTitle": "Kindergarten Health Lesson Plans: Healthy Habits for Me",
+   "metaDescription": "A Kindergarten health unit: 9 lessons on body care, washing hands, germs and vaccines, bug bites, everyday foods, foods for growing, water, sleep, and a goal.",
    "lessons": [
     {
      "point": "K:hygiene-habits",
@@ -6081,6 +6473,18 @@
      ]
     },
     {
+     "point": "K:germs-spread-vaccines-help",
+     "types": [
+      "K-901"
+     ],
+     "core": {
+      "K-901": 1
+     },
+     "noHard": [
+      "K-901"
+     ]
+    },
+    {
      "point": "K:bug-bites-and-head-lice",
      "types": [
       "K-800"
@@ -6090,6 +6494,12 @@
      "point": "K:healthy-food",
      "types": [
       "K-203"
+     ]
+    },
+    {
+     "point": "K:foods-that-help-me-grow",
+     "types": [
+      "K-853"
      ]
     },
     {
@@ -6105,6 +6515,33 @@
      ]
     },
     {
+     "point": "1:habit-to-grow",
+     "id": "1:habit-to-grow#k-habit-goal",
+     "types": [
+      "G1-647"
+     ],
+     "core": {
+      "G1-647": 1
+     },
+     "noHard": [
+      "G1-647"
+     ]
+    }
+   ],
+   "weeks": 6
+  },
+  {
+   "id": "k-trusted-adults-and-staying-safe",
+   "slug": "trusted-adults-and-staying-safe-kindergarten-unit",
+   "status": "live",
+   "grade": "K",
+   "subject": "health",
+   "title": "Trusted Adults and Staying Safe",
+   "metaTitle": "Kindergarten Health Lesson Plans: Trusted Adults and Safety",
+   "metaDescription": "A Kindergarten health unit: 4 lessons on trusted grown-ups, what makes a grown-up trusted, \"Say no, go away, tell,\" and crossing the street safely.",
+   "weeks": 4,
+   "lessons": [
+    {
      "point": "K:trusted-adults",
      "types": [
       "K-707"
@@ -6117,14 +6554,26 @@
      ]
     },
     {
+     "point": "1:say-no-go-tell",
+     "id": "1:say-no-go-tell#k-say-no-go-tell",
+     "types": [
+      "G1-651"
+     ],
+     "core": {
+      "G1-651": 1
+     },
+     "noHard": [
+      "G1-651"
+     ]
+    },
+    {
      "point": "K:road-safety",
      "types": [
       "K-374",
       "K-373"
      ]
     }
-   ],
-   "weeks": 6
+   ]
   },
   {
    "id": "k-keeping-safe",
@@ -6134,7 +6583,7 @@
    "subject": "health",
    "title": "Keeping Safe: Me and My Friends",
    "metaTitle": "Kindergarten Health Lesson Plans: Keeping Safe",
-   "metaDescription": "A Kindergarten health unit: 6 lessons on food allergies, safety gear, safe places to play, my home address, harmful things to keep away from, and bullying.",
+   "metaDescription": "A Kindergarten health unit: 8 lessons on food allergies, safety gear, safe places to play, my address, harmful things, sharp things, bullying, and screens.",
    "lessons": [
     {
      "point": "K:food-allergies-keep-friends-safe",
@@ -6167,13 +6616,25 @@
      ]
     },
     {
+     "point": "K:sharp-and-dangerous-things",
+     "types": [
+      "K-902"
+     ]
+    },
+    {
      "point": "K:bullying-say-stop-help-tell",
      "types": [
       "K-808"
      ]
+    },
+    {
+     "point": "K:screen-feels-bad-get-help",
+     "types": [
+      "K-854"
+     ]
     }
    ],
-   "weeks": 5
+   "weeks": 6
   },
   {
    "id": "g1-sound-and-vibrations",
@@ -6282,7 +6743,7 @@
      ]
     }
    ],
-   "weeks": 5
+   "weeks": 4
   },
   {
    "id": "g1-weather-and-sky",
@@ -6415,7 +6876,7 @@
    "subject": "science",
    "title": "Plants and Young Living Things",
    "metaTitle": "Grade 1 Science Lesson Plans: Plants and Young Living Things",
-   "metaDescription": "A Grade 1 science unit: 4 lessons on the parts of a plant, life cycles in order, young animals like their parents, and seedlings compared with the grown plant.",
+   "metaDescription": "A Grade 1 science unit: 5 lessons on the parts of a plant, life cycles in order, a bird, a mammal, and a fish, young animals like their parents, and seedlings.",
    "lessons": [
     {
      "point": "1:plant-parts",
@@ -6428,6 +6889,12 @@
      "types": [
       "G1-203",
       "G1-377"
+     ]
+    },
+    {
+     "point": "1:life-cycles-bird-mammal-fish",
+     "types": [
+      "G1-900"
      ]
     },
     {
@@ -6444,7 +6911,7 @@
      ]
     }
    ],
-   "weeks": 3
+   "weeks": 4
   },
   {
    "id": "g1-materials-and-rafts",
@@ -6452,15 +6919,21 @@
    "status": "live",
    "grade": "1",
    "subject": "science",
-   "title": "Materials and Rafts",
-   "metaTitle": "Grade 1 Science Lesson Plans: Materials and Rafts",
-   "metaDescription": "A Grade 1 science and engineering unit: 8 lessons on what things are made of, soil, rocks and water, sink or float, rafts, evidence, and heavy or light.",
+   "title": "Materials, Soil, and Water",
+   "metaTitle": "Grade 1 Science Lesson Plans: Materials, Soil, and Water",
+   "metaDescription": "A Grade 1 science unit: 5 lessons on what things are made of, sorting objects by their properties, soil, how we use rocks and water, and puddles to oceans.",
    "lessons": [
     {
      "point": "1:materials-recycling",
      "types": [
       "G1-364",
       "G1-365"
+     ]
+    },
+    {
+     "point": "1:sort-by-property",
+     "types": [
+      "G1-898"
      ]
     },
     {
@@ -6475,6 +6948,26 @@
       "G1-875"
      ]
     },
+    {
+     "point": "1:puddle-to-ocean",
+     "types": [
+      "G1-899"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "g1-sink-float-and-rafts",
+   "slug": "sink-or-float-and-rafts-grade-1-science-unit",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Sink or Float and Rafts",
+   "metaTitle": "Grade 1 Science Lesson Plans: Sink or Float and Rafts",
+   "metaDescription": "A Grade 1 science and engineering unit: 5 lessons on sink or float, designing a raft, testing two rafts, evidence about materials, and heavy or light.",
+   "weeks": 4,
+   "lessons": [
     {
      "point": "1:sink-float",
      "types": [
@@ -6508,8 +7001,7 @@
       "G1-408"
      ]
     }
-   ],
-   "weeks": 5
+   ]
   },
   {
    "id": "g1-staying-safe",
@@ -6519,7 +7011,7 @@
    "subject": "health",
    "title": "Staying Safe and Getting Help",
    "metaTitle": "Grade 1 Health Lesson Plans: Staying Safe and Getting Help",
-   "metaDescription": "A Grade 1 health unit: 6 lessons on whole-body listening, road signs, fire safety and 911, a grown-up's phone number, medicine, and say no, go away, tell.",
+   "metaDescription": "A Grade 1 health unit: 8 lessons on listening, road signs, fire safety and 911, a phone number, medicine, poisoning, say no, go, tell, and help online.",
    "lessons": [
     {
      "point": "1:whole-body-listening",
@@ -6552,13 +7044,25 @@
      ]
     },
     {
+     "point": "1:poisoning-look-get-help",
+     "types": [
+      "G1-897"
+     ]
+    },
+    {
      "point": "1:say-no-go-tell",
      "types": [
       "G1-651"
      ]
+    },
+    {
+     "point": "1:online-feels-wrong-get-help",
+     "types": [
+      "G1-896"
+     ]
     }
    ],
-   "weeks": 5
+   "weeks": 6
   },
   {
    "id": "g1-feelings-and-friendships",
@@ -6617,7 +7121,7 @@
    "subject": "health",
    "title": "Healthy Habits and Healthy Food",
    "metaTitle": "Grade 1 Health Lesson Plans: Healthy Habits and Healthy Food",
-   "metaDescription": "A Grade 1 health unit: 7 lessons on MyPlate food groups, a MyPlate lunch, a habit to grow, teeth and germs, biting bugs, helping a friend, and health helpers.",
+   "metaDescription": "A Grade 1 health unit: 8 lessons on MyPlate food groups, a MyPlate lunch, a habit, teeth and germs, germs and vaccines, biting bugs, friends, and helpers.",
    "lessons": [
     {
      "point": "1:myplate-groups",
@@ -6646,6 +7150,19 @@
      ]
     },
     {
+     "point": "K:germs-spread-vaccines-help",
+     "types": [
+      "K-901"
+     ],
+     "core": {
+      "K-901": 2
+     },
+     "id": "K:germs-spread-vaccines-help#g1-germs-and-vaccines",
+     "noEasy": [
+      "K-901"
+     ]
+    },
+    {
      "point": "1:where-biting-bugs-are",
      "types": [
       "G1-830"
@@ -6664,7 +7181,7 @@
      ]
     }
    ],
-   "weeks": 5
+   "weeks": 6
   },
   {
    "id": "g1-whats-in-our-food",
@@ -6674,7 +7191,7 @@
    "subject": "health",
    "title": "What's in Our Food",
    "metaTitle": "Grade 1 Health Lesson Plans: What's in Our Food",
-   "metaDescription": "A Grade 1 health unit: 4 lessons on vitamins and minerals, portion sizes compared to things you know, finding the added sugar, and common food allergies.",
+   "metaDescription": "A Grade 1 health unit: 5 lessons on vitamins and minerals, portion sizes, finding the added sugar, health messages in the media, and common food allergies.",
    "lessons": [
     {
      "point": "1:vitamins-and-minerals",
@@ -6695,6 +7212,12 @@
      ]
     },
     {
+     "point": "1:health-messages-in-media",
+     "types": [
+      "G1-895"
+     ]
+    },
+    {
      "point": "1:common-food-allergies",
      "types": [
       "G1-834"
@@ -6711,13 +7234,22 @@
    "subject": "science",
    "title": "Properties of Materials",
    "metaTitle": "Grade 2 Science Lesson Plans: Properties of Materials",
-   "metaDescription": "A Grade 2 science unit: 8 lessons on materials, safe tests, properties, clay that floats, the best material, inventions, and natural or human-made.",
+   "metaDescription": "A Grade 2 science unit: 9 lessons on materials, reduce, reuse, recycle, safe tests, properties, clay boats, the best material, inventions, and natural or made.",
    "lessons": [
     {
      "point": "2:materials",
      "types": [
       "G2-348"
      ]
+    },
+    {
+     "point": "2:reduce-reuse-recycle-replant",
+     "types": [
+      "G2-885"
+     ],
+     "core": {
+      "G2-885": 1
+     }
     },
     {
      "point": "2:safe-material-tests",
@@ -6765,7 +7297,7 @@
      ]
     }
    ],
-   "weeks": 6
+   "weeks": 7
   },
   {
    "id": "g2-land-and-water",
@@ -7103,7 +7635,7 @@
    "subject": "health",
    "title": "Healthy Body and Mind",
    "metaTitle": "Grade 2 Health Lesson Plans: Healthy Body and Mind",
-   "metaDescription": "A Grade 2 health unit: 6 lessons on nutrients, portions of each food group, germs and vaccines, asthma, diabetes, and epilepsy, food allergy signs, and stress.",
+   "metaDescription": "A Grade 2 health unit: 7 lessons on nutrients, portions, germs and vaccines, the five senses, asthma, diabetes, and epilepsy, food allergies, and stress.",
    "lessons": [
     {
      "point": "2:nutrients-and-healthier-choices",
@@ -7121,6 +7653,12 @@
      "point": "2:germs-and-vaccines",
      "types": [
       "G2-800"
+     ]
+    },
+    {
+     "point": "2:protect-five-senses",
+     "types": [
+      "G2-884"
      ]
     },
     {
@@ -7239,7 +7777,7 @@
    "subject": "health",
    "title": "Staying Safe and Telling a Trusted Adult",
    "metaTitle": "Grade 2 Health Lesson Plans: Staying Safe and Telling",
-   "metaDescription": "A Grade 2 health unit: 6 lessons on two trusted adults, strangers and unsafe situations, online requests, medicines, weapons, and reporting or tattling.",
+   "metaDescription": "A Grade 2 health unit: 7 lessons on trusted adults, strangers, online requests, medicines, poisoning and whom to call, weapons, and reporting or tattling.",
    "lessons": [
     {
      "point": "2:my-two-trusted-adults",
@@ -7263,6 +7801,12 @@
      "point": "2:medicines-and-saying-no",
      "types": [
       "G2-806"
+     ]
+    },
+    {
+     "point": "2:poisoning-what-to-do",
+     "types": [
+      "G2-883"
      ]
     },
     {
@@ -7585,7 +8129,7 @@
    "subject": "science",
    "title": "Surviving in a Changing World",
    "metaTitle": "Grade 3 Science Lesson Plans: Surviving in a Changing World",
-   "metaDescription": "A Grade 3 science unit: 7 lessons on groups, camouflage, surviving in a habitat, migration and dormancy, fossils, a changing habitat, and food chains.",
+   "metaDescription": "A Grade 3 science unit: 9 lessons on groups, camouflage, survival, drought and flood, migration, fossils, Texas fossils, habitat change, and food chains.",
    "lessons": [
     {
      "point": "3:animals-in-groups",
@@ -7607,6 +8151,12 @@
      ]
     },
     {
+     "point": "3:drought-and-flood",
+     "types": [
+      "G3-963"
+     ]
+    },
+    {
      "point": "3:migration-hibernation-dormancy",
      "types": [
       "G3-924"
@@ -7618,6 +8168,12 @@
       "G3-600"
      ],
      "days": 3
+    },
+    {
+     "point": "3:texas-fossils",
+     "types": [
+      "G3-964"
+     ]
     },
     {
      "point": "3:habitat-change",
@@ -7632,7 +8188,7 @@
      ]
     }
    ],
-   "weeks": 5
+   "weeks": 6
   },
   {
    "id": "g3-healthy-body-healthy-choices",
@@ -7695,9 +8251,9 @@
    "status": "live",
    "grade": "3",
    "subject": "health",
-   "title": "Safe, Kind and Ready to Help",
-   "metaTitle": "Grade 3 Health Lesson Plans: Safe, Kind and Ready to Help",
-   "metaDescription": "A Grade 3 health unit: 9 lessons on feelings, conflicts, saying no, a fire escape plan, trusted adults, listening, asking for help, boundaries, and kind words.",
+   "title": "Feelings, Conflicts, and Saying No",
+   "metaTitle": "Grade 3 Health Lesson Plans: Feelings, Conflicts, Saying No",
+   "metaDescription": "A Grade 3 health unit: 4 lessons on big feelings, solving a conflict, saying no and walking away, and saying no to unhealthy eating with a reason.",
    "lessons": [
     {
      "point": "3:big-feelings",
@@ -7717,6 +8273,26 @@
       "G3-611"
      ]
     },
+    {
+     "point": "3:say-no-to-unhealthy-eating",
+     "types": [
+      "G3-968"
+     ]
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "g3-ready-to-help-and-stop-bullying",
+   "slug": "ready-to-help-and-stop-bullying-grade-3-health-unit",
+   "status": "live",
+   "grade": "3",
+   "subject": "health",
+   "title": "Ready to Help and Standing Up to Bullying",
+   "metaTitle": "Grade 3 Health Lesson Plans: Ready to Help, Stop Bullying",
+   "metaDescription": "A Grade 3 health unit: 7 lessons on a fire escape plan, who can help, active listening, asking and offering help, boundaries, kind words online, and bullying.",
+   "weeks": 5,
+   "lessons": [
     {
      "point": "3:fire-escape-plan",
      "types": [
@@ -7752,9 +8328,14 @@
      "types": [
       "G3-816"
      ]
+    },
+    {
+     "point": "3:respond-to-bullying",
+     "types": [
+      "G3-969"
+     ]
     }
-   ],
-   "weeks": 6
+   ]
   },
   {
    "id": "g3-friendships-and-staying-safe",
@@ -7764,7 +8345,7 @@
    "subject": "health",
    "title": "Healthy Friendships and Staying Safe",
    "metaTitle": "Grade 3 Health Lesson Plans: Friendships and Staying Safe",
-   "metaDescription": "A Grade 3 health unit: 9 lessons on healthy friendships, acceptance, online safety, a safety plan, safe places, what every child needs, medicine, and saying no.",
+   "metaDescription": "A Grade 3 health unit: 6 lessons on healthy friendships, acceptance, media safety, a personal safety plan, safe places, and the care every child deserves.",
    "lessons": [
     {
      "point": "3:healthy-unhealthy-friendships",
@@ -7801,7 +8382,21 @@
      "types": [
       "G3-881"
      ]
-    },
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "g3-medicine-drugs-and-saying-no",
+   "slug": "medicine-drugs-and-saying-no-grade-3-unit",
+   "status": "live",
+   "grade": "3",
+   "subject": "health",
+   "title": "Medicine, Drugs, and Saying No",
+   "metaTitle": "Grade 3 Health Lesson Plans: Medicine Safety and Saying No",
+   "metaDescription": "A Grade 3 health unit: 4 lessons on using medicine safely, body systems and saying no, how drugs harm thinking and getting along, and pressure from friends.",
+   "weeks": 4,
+   "lessons": [
     {
      "point": "3:medicine-use-and-misuse",
      "types": [
@@ -7815,13 +8410,18 @@
      ]
     },
     {
+     "point": "3:harm-to-mental-social-health",
+     "types": [
+      "G3-955"
+     ]
+    },
+    {
      "point": "3:friends-pressure-say-no",
      "types": [
       "G3-876"
      ]
     }
-   ],
-   "weeks": 6
+   ]
   },
   {
    "id": "g3-wellness-and-health-care",
@@ -7831,7 +8431,7 @@
    "subject": "health",
    "title": "Wellness and Health Care",
    "metaTitle": "Grade 3 Health Lesson Plans: Wellness and Health Care",
-   "metaDescription": "A Grade 3 health unit: 8 lessons on wellness, strengths, our surroundings, asthma and allergies, getting care, health claims, and finding health information.",
+   "metaDescription": "A Grade 3 health unit: 9 lessons on wellness, strengths, surroundings, health conditions, getting care, signs of poisoning, health claims, and information.",
    "weeks": 6,
    "lessons": [
     {
@@ -7865,6 +8465,12 @@
      ]
     },
     {
+     "point": "3:signs-of-poisoning",
+     "types": [
+      "G3-953"
+     ]
+    },
+    {
      "point": "3:handle-health-influences",
      "types": [
       "G3-807"
@@ -7892,7 +8498,7 @@
    "subject": "health",
    "title": "Healthy Body and Brain",
    "metaTitle": "Grade 3 Health Lesson Plans: Healthy Body and Brain",
-   "metaDescription": "A Grade 3 health unit: 4 lessons on diseases not caused by germs, checking for ticks, keeping a growing brain healthy, and when stress can help.",
+   "metaDescription": "A Grade 3 health unit: 5 lessons on diseases not caused by germs, checking for ticks, a growing brain, four body systems, and when stress can help.",
    "lessons": [
     {
      "point": "3:diseases-not-caused-by-germs",
@@ -7910,6 +8516,12 @@
      "point": "3:your-growing-brain",
      "types": [
       "G3-873"
+     ]
+    },
+    {
+     "point": "3:four-body-systems",
+     "types": [
+      "G3-954"
      ]
     },
     {
@@ -8040,7 +8652,7 @@
    "subject": "social",
    "title": "My Family",
    "metaTitle": "Kindergarten Social Studies Lesson Plans: My Family",
-   "metaDescription": "A Kindergarten social studies unit: 4 lessons on who is in my family, the many kinds of families, family traditions, and life long ago and today.",
+   "metaDescription": "A Kindergarten social studies unit: 6 lessons on my family, kinds of families, traditions, long ago and today, coins and letters as sources, and interviews.",
    "lessons": [
     {
      "point": "K:family",
@@ -8066,9 +8678,35 @@
      "types": [
       "K-716"
      ]
+    },
+    {
+     "point": "1:washington-lincoln",
+     "id": "1:washington-lincoln#k-coins-as-sources",
+     "types": [
+      "G1-663"
+     ],
+     "core": {
+      "G1-663": 1
+     },
+     "noHard": [
+      "G1-663"
+     ]
+    },
+    {
+     "point": "1:ask-someone-older",
+     "id": "1:ask-someone-older#k-ask-someone-older",
+     "types": [
+      "G1-657"
+     ],
+     "core": {
+      "G1-657": 1
+     },
+     "noHard": [
+      "G1-657"
+     ]
     }
    ],
-   "weeks": 5
+   "weeks": 6
   },
   {
    "id": "k-helpers-needs-wants",
@@ -8078,7 +8716,7 @@
    "subject": "social",
    "title": "Helpers, Needs and Wants",
    "metaTitle": "Community Helpers, Needs, Wants: Kindergarten Lesson Plans",
-   "metaDescription": "A Kindergarten social studies unit: 6 lessons on community helpers, needs and wants, how families meet them, choices, goods and services, and income or gifts.",
+   "metaDescription": "A Kindergarten social studies unit: 7 lessons on community helpers, needs and wants, how families meet them, choices, goods and services, income, and jobs.",
    "lessons": [
     {
      "point": "K:community-helpers",
@@ -8115,6 +8753,19 @@
      "types": [
       "K-824"
      ]
+    },
+    {
+     "point": "1:jobs-earning-money",
+     "id": "1:jobs-earning-money#k-jobs-and-pay",
+     "types": [
+      "G1-667"
+     ],
+     "core": {
+      "G1-667": 1
+     },
+     "noHard": [
+      "G1-667"
+     ]
     }
    ],
    "weeks": 6
@@ -8127,7 +8778,7 @@
    "subject": "social",
    "title": "Our Country and Being Fair",
    "metaTitle": "Our Country and Being Fair: Kindergarten Social Studies Unit",
-   "metaDescription": "A Kindergarten social studies unit: 6 lessons on our flag, the Pledge of Allegiance, patriotic holidays, Martin Luther King Jr., being fair, and a class vote.",
+   "metaDescription": "A Kindergarten social studies unit: 8 lessons on our flag, the Pledge, holidays, Texas leaders, Martin Luther King Jr., fairness, solving a problem, and a vote.",
    "lessons": [
     {
      "point": "K:our-flag",
@@ -8148,6 +8799,12 @@
      ]
     },
     {
+     "point": "K:helped-shape-texas",
+     "types": [
+      "K-851"
+     ]
+    },
+    {
      "point": "K:martin-luther-king",
      "types": [
       "K-720"
@@ -8160,13 +8817,25 @@
      ]
     },
     {
+     "point": "K:solve-it-in-six-steps",
+     "types": [
+      "K-900"
+     ],
+     "core": {
+      "K-900": 1
+     },
+     "noHard": [
+      "K-900"
+     ]
+    },
+    {
      "point": "K:class-vote",
      "types": [
       "K-726"
      ]
     }
    ],
-   "weeks": 6
+   "weeks": 7
   },
   {
    "id": "k-maps-places-getting-around",
@@ -8176,12 +8845,18 @@
    "subject": "social",
    "title": "Maps, Places and Getting Around",
    "metaTitle": "Kindergarten Social Studies Lesson Plans: Maps and Places",
-   "metaDescription": "A Kindergarten social studies unit: 4 lessons on land and water on the globe, a neighborhood map, travel on land, water and air, and hot and cold places.",
+   "metaDescription": "A Kindergarten social studies unit: 5 lessons on land and water on the globe, what a place is like, a neighborhood map, travel, and hot and cold places.",
    "lessons": [
     {
      "point": "K:land-and-water",
      "types": [
       "K-722"
+     ]
+    },
+    {
+     "point": "K:what-is-this-place-like",
+     "types": [
+      "K-899"
      ]
     },
     {
@@ -8214,7 +8889,7 @@
    "subject": "social",
    "title": "Rules and Good Citizens",
    "metaTitle": "Grade 1 Social Studies Lesson Plans: Rules and Good Citizens",
-   "metaDescription": "A Grade 1 social studies unit: 4 lessons on rules in different places, a class meeting with talking rules, being a good citizen, and leaders and their jobs.",
+   "metaDescription": "A Grade 1 social studies unit: 5 lessons on rules in different places, a class meeting, solving a problem in six steps, good citizens, and leaders and jobs.",
    "lessons": [
     {
      "point": "1:rules-in-places",
@@ -8226,6 +8901,22 @@
      "point": "1:class-meeting",
      "types": [
       "G1-669"
+     ]
+    },
+    {
+     "point": "K:solve-it-in-six-steps",
+     "types": [
+      "K-900"
+     ],
+     "core": {
+      "K-900": 2
+     },
+     "id": "K:solve-it-in-six-steps#g1-solve-it-in-six-steps",
+     "noEasy": [
+      "K-900"
+     ],
+     "noHard": [
+      "K-900"
      ]
     },
     {
@@ -8303,7 +8994,7 @@
      ]
     }
    ],
-   "weeks": 7
+   "weeks": 6
   },
   {
    "id": "g1-maps-and-places",
@@ -8361,7 +9052,7 @@
      ]
     }
    ],
-   "weeks": 7
+   "weeks": 6
   },
   {
    "id": "g1-our-country-symbols-stories",
@@ -8371,13 +9062,22 @@
    "subject": "social",
    "title": "Our Country's Symbols and Stories",
    "metaTitle": "American Symbols and Stories: Grade 1 Social Studies Unit",
-   "metaDescription": "A Grade 1 social studies unit: 8 lessons on U.S. symbols, the pledges, anthems and mottoes, Washington, Lincoln, Sam Houston, July 4, fairness, and legends.",
+   "metaDescription": "A Grade 1 social studies unit: 9 lessons on U.S. symbols, Texas symbols, the pledges, anthems, Washington, Lincoln, Sam Houston, July 4, and legends.",
    "lessons": [
     {
      "point": "1:us-symbols",
      "types": [
       "G1-662"
      ]
+    },
+    {
+     "point": "1:symbols-of-texas-and-the-us",
+     "types": [
+      "G1-902"
+     ],
+     "core": {
+      "G1-902": 1
+     }
     },
     {
      "point": "1:the-two-pledges",
@@ -8432,7 +9132,7 @@
    "subject": "social",
    "title": "Goods, Services and Money",
    "metaTitle": "Goods, Services and Money: Grade 1 Social Studies Unit",
-   "metaDescription": "A Grade 1 social studies unit: 6 lessons on goods and services, jobs behind a good, earning money, prices, saving for a goal, and spend, save, or give.",
+   "metaDescription": "A Grade 1 social studies unit: 7 lessons on goods and services, jobs behind a good, earning money, prices, choices when we buy, saving, and spend or save.",
    "lessons": [
     {
      "point": "1:goods-services-near-far",
@@ -8459,6 +9159,12 @@
      ]
     },
     {
+     "point": "1:choices-when-we-buy",
+     "types": [
+      "G1-901"
+     ]
+    },
+    {
      "point": "1:saving-goal",
      "types": [
       "G1-668"
@@ -8471,7 +9177,7 @@
      ]
     }
    ],
-   "weeks": 5
+   "weeks": 6
   },
   {
    "id": "g2-our-class-and-community",
@@ -8481,7 +9187,7 @@
    "subject": "social",
    "title": "Our Class and Our Community",
    "metaTitle": "Our Class and Our Community: Grade 2 Social Studies Unit",
-   "metaDescription": "A Grade 2 social studies unit: 8 lessons on a class agreement, a class vote, laws, levels of government, our leaders, services, teamwork, and serving others.",
+   "metaDescription": "A Grade 2 social studies unit: 9 lessons on a class agreement, a vote, solving a problem, laws, levels of government, leaders, services, teamwork, and service.",
    "lessons": [
     {
      "point": "2:class-agreement",
@@ -8493,6 +9199,22 @@
      "point": "2:class-vote-tally",
      "types": [
       "G2-826"
+     ]
+    },
+    {
+     "point": "K:solve-it-in-six-steps",
+     "types": [
+      "K-900"
+     ],
+     "core": {
+      "K-900": 3
+     },
+     "id": "K:solve-it-in-six-steps#g2-solve-it-in-six-steps",
+     "noEasy": [
+      "K-900"
+     ],
+     "noHard": [
+      "K-900"
      ]
     },
     {
@@ -8532,7 +9254,7 @@
      ]
     }
    ],
-   "weeks": 5
+   "weeks": 6
   },
   {
    "id": "g2-celebrations-landmarks-symbols",
@@ -8542,7 +9264,7 @@
    "subject": "social",
    "title": "Celebrations, Landmarks and Symbols",
    "metaTitle": "Holidays, Landmarks and Symbols: Grade 2 Social Studies",
-   "metaDescription": "A Grade 2 social studies unit: 5 lessons on our holidays, landmarks and monuments, the Pledge of Allegiance, patriotic songs, and symbols of freedom.",
+   "metaDescription": "A Grade 2 social studies unit: 7 lessons on holidays, landmarks, the Pledge, songs, symbols of freedom, state birds and flowers, and Earhart and Carver.",
    "lessons": [
     {
      "point": "2:why-we-celebrate",
@@ -8573,9 +9295,31 @@
      "types": [
       "G2-827"
      ]
+    },
+    {
+     "point": "1:symbols-of-texas-and-the-us",
+     "types": [
+      "G1-902"
+     ],
+     "core": {
+      "G1-902": 3
+     },
+     "id": "1:symbols-of-texas-and-the-us#g2-state-and-national-symbols",
+     "noEasy": [
+      "G1-902"
+     ],
+     "noHard": [
+      "G1-902"
+     ]
+    },
+    {
+     "point": "2:individualism-and-inventiveness",
+     "types": [
+      "G2-882"
+     ]
     }
    ],
-   "weeks": 4
+   "weeks": 5
   },
   {
    "id": "g2-maps-and-our-world",
@@ -8585,7 +9329,7 @@
    "subject": "social",
    "title": "Maps and Our World",
    "metaTitle": "Grade 2 Social Studies Lesson Plans: Maps and Our World",
-   "metaDescription": "A Grade 2 social studies unit: 6 lessons on cardinal directions, a map with a route, capitals and neighbors, continents, how places change, and disasters.",
+   "metaDescription": "A Grade 2 social studies unit: 8 lessons on directions, a map route, capitals, continents, how places change, changing the land, resources, and disasters.",
    "lessons": [
     {
      "point": "2:cardinal-directions",
@@ -8619,13 +9363,38 @@
      ]
     },
     {
+     "point": "2:people-change-the-land",
+     "types": [
+      "G2-886"
+     ],
+     "core": {
+      "G2-886": 1
+     }
+    },
+    {
+     "point": "2:reduce-reuse-recycle-replant",
+     "types": [
+      "G2-885"
+     ],
+     "core": {
+      "G2-885": 3
+     },
+     "id": "2:reduce-reuse-recycle-replant#g2-conserve-and-replenish",
+     "noEasy": [
+      "G2-885"
+     ],
+     "noHard": [
+      "G2-885"
+     ]
+    },
+    {
      "point": "2:disaster-ready",
      "types": [
       "G2-619"
      ]
     }
    ],
-   "weeks": 4
+   "weeks": 5
   },
   {
    "id": "g2-communities-near-and-far",
@@ -8870,7 +9639,7 @@
      ]
     }
    ],
-   "weeks": 5
+   "weeks": 4
   },
   {
    "id": "g3-maps-world-and-state",
@@ -8880,7 +9649,7 @@
    "subject": "social",
    "title": "Maps of Our World and Our State",
    "metaTitle": "Maps of Our World and Our State: Grade 3 Social Studies Unit",
-   "metaDescription": "A Grade 3 social studies unit: 9 lessons on continents and oceans, map scale, grid maps, where people live, meeting needs, resources, land, climate, and photos.",
+   "metaDescription": "A Grade 3 social studies unit: 5 lessons on continents and oceans, map scale, grid maps, where people live, and how people, goods, and ideas move.",
    "lessons": [
     {
      "point": "3:continents-oceans",
@@ -8908,6 +9677,26 @@
      ]
     },
     {
+     "point": "3:people-goods-ideas-move",
+     "types": [
+      "G3-967"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "g3-land-resources-and-ways-of-life",
+   "slug": "land-resources-and-ways-of-life-grade-3-social-studies-unit",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Land, Resources, and Ways of Life",
+   "metaTitle": "Land, Resources, and Ways of Life: Grade 3 Social Studies",
+   "metaDescription": "A Grade 3 social studies unit: 7 lessons on meeting needs, towns near resources, adapting to or changing the land, why climates differ, and maps and photos.",
+   "weeks": 4,
+   "lessons": [
+    {
      "point": "3:communities-meet-needs",
      "types": [
       "G3-900"
@@ -8926,6 +9715,28 @@
      ]
     },
     {
+     "point": "3:adapt-or-modify",
+     "types": [
+      "G3-965"
+     ]
+    },
+    {
+     "point": "2:people-change-the-land",
+     "types": [
+      "G2-886"
+     ],
+     "core": {
+      "G2-886": 3
+     },
+     "id": "2:people-change-the-land#g3-people-change-the-land",
+     "noEasy": [
+      "G2-886"
+     ],
+     "noHard": [
+      "G2-886"
+     ]
+    },
+    {
      "point": "3:why-climates-differ",
      "types": [
       "G3-796"
@@ -8937,8 +9748,7 @@
       "G3-842"
      ]
     }
-   ],
-   "weeks": 6
+   ]
   },
   {
    "id": "g3-how-our-government-works",
@@ -9003,7 +9813,7 @@
    "subject": "social",
    "title": "Our Community Then and Now",
    "metaTitle": "Our Community Then and Now: Grade 3 Social Studies Unit",
-   "metaDescription": "A Grade 3 social studies unit: 9 lessons on sources, timelines, decades, then and now, community builders, breakthroughs, resources, causes, and celebrations.",
+   "metaDescription": "A Grade 3 social studies unit: 4 lessons on primary and secondary sources, a double timeline, timelines by decades, and how our community changed over time.",
    "lessons": [
     {
      "point": "3:primary-secondary",
@@ -9028,11 +9838,31 @@
      "types": [
       "G3-626"
      ]
-    },
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "g3-community-builders-and-heritage",
+   "slug": "community-builders-and-heritage-grade-3-social-studies-unit",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Community Builders, Resources, and Heritage",
+   "metaTitle": "Community Builders and Heritage: Grade 3 Social Studies",
+   "metaDescription": "A Grade 3 social studies unit: 7 lessons on community builders, why communities formed, breakthroughs, resources, causes and effects, celebrations, and artists.",
+   "weeks": 4,
+   "lessons": [
     {
      "point": "3:community-builders",
      "types": [
       "G3-890"
+     ]
+    },
+    {
+     "point": "3:why-communities-formed",
+     "types": [
+      "G3-966"
      ]
     },
     {
@@ -9058,9 +9888,14 @@
      "types": [
       "G3-891"
      ]
+    },
+    {
+     "point": "3:writers-artists-heritage",
+     "types": [
+      "G3-952"
+     ]
     }
-   ],
-   "weeks": 5
+   ]
   },
   {
    "id": "g3-clues-from-the-past",
@@ -9114,7 +9949,7 @@
    "title": "Money, Choices and Work",
    "metaTitle": "Money, Choices and Work: Grade 3 Social Studies Unit",
    "metaDescription": "A Grade 3 social studies unit: 6 lessons on costs and benefits, supply and demand, scarcity and spending, incentives, specializing, and income and credit.",
-   "weeks": 4,
+   "weeks": 3,
    "lessons": [
     {
      "point": "3:benefits-and-costs",
@@ -9226,6 +10061,27 @@
      ]
     },
     {
+     "strand": "literacy",
+     "point": "K:how-many-words",
+     "id": "K:how-many-words#p-school",
+     "pages": [
+      "phonological-awareness-easy-k835-6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:voice-that-fits",
+     "id": "K:voice-that-fits#p-school",
+     "pages": [
+      "read-and-do-easy-k874-2",
+      "read-and-do-hard-k874-3"
+     ],
+     "titles": {
+      "read-and-do-easy-k874-2": "Inside Voice, Outside Voice: Which Voice Fits?",
+      "read-and-do-hard-k874-3": "Inside Voice, Outside Voice: Who Is There, and Where?"
+     }
+    },
+    {
      "strand": "math",
      "point": "K:ordinal-position",
      "id": "K:ordinal-position#p-school",
@@ -9243,10 +10099,26 @@
     },
     {
      "strand": "science",
+     "point": "K:class-vote",
+     "id": "K:class-vote#p-school",
+     "pages": [
+      "graphing-data-easy-k726-6"
+     ]
+    },
+    {
+     "strand": "science",
      "point": "K:plan-do-review",
      "id": "K:plan-do-review#p-school",
      "pages": [
       "feelings-easy-k769-2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:our-two-flags",
+     "id": "K:our-two-flags#p-school",
+     "pages": [
+      "visual-discrimination-easy-k891-2"
      ]
     },
     {
@@ -9260,6 +10132,14 @@
      "titles": {
       "picture-tracing-k425-9": "Trace and Color the Picture: In the Classroom"
      }
+    },
+    {
+     "strand": "motor",
+     "point": "K:put-materials-back",
+     "id": "K:put-materials-back#p-school",
+     "pages": [
+      "matching-easy-k871-2"
+     ]
     }
    ]
   },
@@ -9287,11 +10167,32 @@
     },
     {
      "strand": "literacy",
+     "point": "K:i-can",
+     "id": "K:i-can#p-all-about-me",
+     "pages": [
+      "all-about-me-k705"
+     ]
+    },
+    {
+     "strand": "literacy",
      "point": "K:whole-body-listening",
      "id": "K:whole-body-listening#p-all-about-me",
      "pages": [
       "feelings-easy-k774-6"
      ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:write-my-name",
+     "id": "K:write-my-name#p-all-about-me",
+     "pages": [
+      "letter-tracing-easy-k882-2",
+      "letter-tracing-k882"
+     ],
+     "titles": {
+      "letter-tracing-easy-k882-2": "My Name: Trace It and Copy It",
+      "letter-tracing-k882": "My Name: Write It by Myself"
+     }
     },
     {
      "strand": "math",
@@ -9321,6 +10222,19 @@
      "pages": [
       "feelings-k710"
      ]
+    },
+    {
+     "strand": "science",
+     "point": "K:me-and-a-friend",
+     "id": "K:me-and-a-friend#p-all-about-me",
+     "pages": [
+      "all-about-me-easy-k887-5",
+      "all-about-me-k887"
+     ],
+     "titles": {
+      "all-about-me-easy-k887-5": "Like Me, Different From Me: Me and a Friend",
+      "all-about-me-k887": "Like Me, Different From Me: Hello and Breakfast"
+     }
     },
     {
      "strand": "motor",
@@ -9391,6 +10305,22 @@
      ]
     },
     {
+     "strand": "science",
+     "point": "K:calm-down",
+     "id": "K:calm-down#p-feelings",
+     "pages": [
+      "feelings-easy-k708-2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:feelings-and-what-helps",
+     "id": "K:feelings-and-what-helps#p-feelings",
+     "pages": [
+      "feelings-easy-k872-4"
+     ]
+    },
+    {
      "strand": "motor",
      "point": "K:pre-writing-strokes",
      "id": "K:pre-writing-strokes#p-feelings",
@@ -9427,12 +10357,36 @@
      }
     },
     {
+     "strand": "literacy",
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#p-family",
+     "pages": [
+      "letter-of-the-week-easy-k317-41-w"
+     ],
+     "titles": {
+      "letter-of-the-week-easy-k317-41-w": "Letter of the Week: Ww"
+     }
+    },
+    {
      "strand": "math",
      "point": "K:count-how-many",
      "id": "K:count-how-many#p-family",
      "pages": [
       "all-about-me-k343"
      ]
+    },
+    {
+     "strand": "math",
+     "point": "K:my-day",
+     "id": "K:my-day#p-family",
+     "pages": [
+      "calendar-easy-k886-2",
+      "calendar-hard-k886-3"
+     ],
+     "titles": {
+      "calendar-easy-k886-2": "My Day: Morning, Afternoon, Night",
+      "calendar-hard-k886-3": "My Day: Before Lunch and My Birthday"
+     }
     },
     {
      "strand": "science",
@@ -9446,6 +10400,14 @@
       "family-easy-k714-3": "Many Kinds of Families: First Set of Families",
       "family-easy-k714-4": "Many Kinds of Families: Second Set of Families"
      }
+    },
+    {
+     "strand": "science",
+     "point": "K:how-needs-and-wants-are-met",
+     "id": "K:how-needs-and-wants-are-met#p-family",
+     "pages": [
+      "money-easy-k814-6"
+     ]
     },
     {
      "strand": "motor",
@@ -9482,6 +10444,17 @@
      "pages": [
       "story-sequencing-easy-k381-11"
      ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#p-apples-fruits",
+     "pages": [
+      "letter-of-the-week-easy-k317-38-p"
+     ],
+     "titles": {
+      "letter-of-the-week-easy-k317-38-p": "Letter of the Week: Pp"
+     }
     },
     {
      "strand": "math",
@@ -9541,6 +10514,17 @@
      }
     },
     {
+     "strand": "literacy",
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#p-community-helpers",
+     "pages": [
+      "letter-of-the-week-easy-k317-31-h"
+     ],
+     "titles": {
+      "letter-of-the-week-easy-k317-31-h": "Letter of the Week: Hh"
+     }
+    },
+    {
      "strand": "math",
      "point": "K:dot-to-dot-sequence",
      "id": "K:dot-to-dot-sequence#p-community-helpers",
@@ -9560,6 +10544,14 @@
       "science-match-easy-k213-3": "Helpers and Tools: Teacher, Doctor, Builder, Gardener",
       "science-match-easy-k213-6": "Helpers and Tools: Firefighter, Teacher, Doctor, Builder"
      }
+    },
+    {
+     "strand": "science",
+     "point": "K:safe-places-to-play",
+     "id": "K:safe-places-to-play#p-community-helpers",
+     "pages": [
+      "healthy-habits-easy-k804-7"
+     ]
     },
     {
      "strand": "motor",
@@ -9600,6 +10592,30 @@
      }
     },
     {
+     "strand": "literacy",
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#p-farm",
+     "pages": [
+      "letter-of-the-week-easy-k317-29-f"
+     ],
+     "titles": {
+      "letter-of-the-week-easy-k317-29-f": "Letter of the Week: Ff"
+     }
+    },
+    {
+     "strand": "literacy",
+     "point": "K:same-or-different-words",
+     "id": "K:same-or-different-words#p-farm",
+     "pages": [
+      "phonological-awareness-easy-k876-6",
+      "phonological-awareness-hard-k876-11"
+     ],
+     "titles": {
+      "phonological-awareness-easy-k876-6": "Same or Different? Listen to the Words",
+      "phonological-awareness-hard-k876-11": "Same or Different? Circle the Word You Hear"
+     }
+    },
+    {
      "strand": "math",
      "point": "K:dot-to-dot-sequence",
      "id": "K:dot-to-dot-sequence#p-farm",
@@ -9613,6 +10629,14 @@
      "id": "K:animal-groups-homes#p-farm",
      "pages": [
       "science-sort-easy-k209-2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:fact-text-key-details",
+     "id": "K:fact-text-key-details#p-farm",
+     "pages": [
+      "reading-comprehension-k645-3"
      ]
     },
     {
@@ -9650,6 +10674,17 @@
      "pages": [
       "picture-word-cards-easy-forest-creatures-k324-49"
      ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#p-fall-forest",
+     "pages": [
+      "letter-of-the-week-easy-k317-22-s"
+     ],
+     "titles": {
+      "letter-of-the-week-easy-k317-22-s": "Letter of the Week: Ss"
+     }
     },
     {
      "strand": "math",
@@ -9716,6 +10751,17 @@
      }
     },
     {
+     "strand": "literacy",
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#p-construction",
+     "pages": [
+      "letter-of-the-week-easy-k317-40-v"
+     ],
+     "titles": {
+      "letter-of-the-week-easy-k317-40-v": "Letter of the Week: Vv"
+     }
+    },
+    {
      "strand": "math",
      "point": "K:conservation",
      "id": "K:conservation#p-construction",
@@ -9733,11 +10779,38 @@
      ]
     },
     {
+     "strand": "math",
+     "point": "K:draw-shapes",
+     "id": "K:draw-shapes#p-construction",
+     "pages": [
+      "2d-shapes-easy-k372-7"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:name-solid-shapes",
+     "id": "K:name-solid-shapes#p-construction",
+     "pages": [
+      "geometry-easy-k644-7"
+     ],
+     "titles": {
+      "geometry-easy-k644-7": "Construction: Name a Solid Shape"
+     }
+    },
+    {
      "strand": "science",
      "point": "K:goods-and-services",
      "id": "K:goods-and-services#p-construction",
      "pages": [
       "science-match-easy-k718-3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:keep-trying",
+     "id": "K:keep-trying#p-construction",
+     "pages": [
+      "feelings-easy-k870-4"
      ]
     },
     {
@@ -9770,6 +10843,29 @@
      "pages": [
       "picture-word-cards-easy-pets-k324-68"
      ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:period-or-question-mark",
+     "id": "K:period-or-question-mark#p-pets",
+     "pages": [
+      "capitals-punctuation-easy-k656-8"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:say-it-right",
+     "id": "K:say-it-right#p-pets",
+     "pages": [
+      "singular-plural-easy-k875-6",
+      "singular-plural-k875",
+      "singular-plural-hard-k875-11"
+     ],
+     "titles": {
+      "singular-plural-easy-k875-6": "Say It Right: One or More?",
+      "singular-plural-k875": "Say It Right: What Happened Yesterday",
+      "singular-plural-hard-k875-11": "Say It Right: Her, His and They"
+     }
     },
     {
      "strand": "math",
@@ -9823,6 +10919,30 @@
      ]
     },
     {
+     "strand": "literacy",
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#p-thanksgiving",
+     "pages": [
+      "letter-of-the-week-easy-k317-25-a"
+     ],
+     "titles": {
+      "letter-of-the-week-easy-k317-25-a": "Letter of the Week: Aa"
+     }
+    },
+    {
+     "strand": "literacy",
+     "point": "K:class-thank-you-note",
+     "id": "K:class-thank-you-note#p-thanksgiving",
+     "pages": [
+      "picture-writing-easy-k880-2",
+      "picture-writing-hard-k880-6"
+     ],
+     "titles": {
+      "picture-writing-easy-k880-2": "Our Class Thank-You Note: My Idea",
+      "picture-writing-hard-k880-6": "Our Class Thank-You Note: We Made It Better"
+     }
+    },
+    {
      "strand": "math",
      "point": "K:numeral-formation",
      "id": "K:numeral-formation#p-thanksgiving",
@@ -9868,6 +10988,17 @@
      "pages": [
       "cutting-practice-toys-k240"
      ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#p-toys",
+     "pages": [
+      "letter-of-the-week-easy-k317-28-e"
+     ],
+     "titles": {
+      "letter-of-the-week-easy-k317-28-e": "Letter of the Week: Ee"
+     }
     },
     {
      "strand": "math",
@@ -9959,6 +11090,14 @@
      ]
     },
     {
+     "strand": "science",
+     "point": "K:pretend-bakery",
+     "id": "K:pretend-bakery#p-cooking-baking",
+     "pages": [
+      "money-easy-k888-8"
+     ]
+    },
+    {
      "strand": "motor",
      "point": "K:pre-writing-strokes",
      "id": "K:pre-writing-strokes#p-cooking-baking",
@@ -10006,6 +11145,14 @@
      }
     },
     {
+     "strand": "literacy",
+     "point": "K:label-first-sounds",
+     "id": "K:label-first-sounds#p-space",
+     "pages": [
+      "beginning-sounds-easy-k883-4"
+     ]
+    },
+    {
      "strand": "math",
      "point": "K:before-after-back",
      "id": "K:before-after-back#p-space",
@@ -10019,6 +11166,14 @@
      "id": "K:day-night#p-space",
      "pages": [
       "science-sort-easy-k208-3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:digital-tools-safely",
+     "id": "K:digital-tools-safely#p-space",
+     "pages": [
+      "matching-easy-k889-2"
      ]
     },
     {
@@ -10064,12 +11219,36 @@
      }
     },
     {
+     "strand": "literacy",
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#p-winter",
+     "pages": [
+      "letter-of-the-week-easy-k317-30-g"
+     ],
+     "titles": {
+      "letter-of-the-week-easy-k317-30-g": "Letter of the Week: Gg"
+     }
+    },
+    {
      "strand": "math",
      "point": "K:numeral-formation",
      "id": "K:numeral-formation#p-winter",
      "pages": [
       "number-tracing-easy-winter-k467"
      ]
+    },
+    {
+     "strand": "math",
+     "point": "K:count-to-30",
+     "id": "K:count-to-30#p-winter",
+     "pages": [
+      "counting-pictures-easy-k884-6",
+      "counting-pictures-k884"
+     ],
+     "titles": {
+      "counting-pictures-easy-k884-6": "Count to 30: First to 20",
+      "counting-pictures-k884": "Count to 30: All the Way to 30"
+     }
     },
     {
      "strand": "science",
@@ -10083,6 +11262,14 @@
       "science-sort-easy-k724-4": "Hot and Cold Places: Ball, Sled, Swimsuit, Flip-Flops",
       "science-sort-easy-k724-5": "Hot and Cold Places: Coat, Mittens, Ball, Hat"
      }
+    },
+    {
+     "strand": "science",
+     "point": "K:predict-and-find-clues",
+     "id": "K:predict-and-find-clues#p-winter",
+     "pages": [
+      "reading-comprehension-easy-k839-6"
+     ]
     },
     {
      "strand": "motor",
@@ -10129,8 +11316,25 @@
      "point": "K:listen-and-follow-directions",
      "id": "K:listen-and-follow-directions#p-clothes",
      "pages": [
-      "read-and-color-easy-k775-6"
-     ]
+      "read-and-color-easy-k775-6",
+      "read-and-color-k775",
+      "read-and-color-hard-k775-11"
+     ],
+     "titles": {
+      "read-and-color-k775": "Listen and Color: Line Under, Circle Around, X",
+      "read-and-color-hard-k775-11": "Listen and Color: Three Steps"
+     }
+    },
+    {
+     "strand": "literacy",
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#p-clothes",
+     "pages": [
+      "letter-of-the-week-easy-k317-33-j"
+     ],
+     "titles": {
+      "letter-of-the-week-easy-k317-33-j": "Letter of the Week: Jj"
+     }
     },
     {
      "strand": "math",
@@ -10180,6 +11384,17 @@
      ]
     },
     {
+     "strand": "literacy",
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#p-healthy-food",
+     "pages": [
+      "letter-of-the-week-easy-k317-24-b"
+     ],
+     "titles": {
+      "letter-of-the-week-easy-k317-24-b": "Letter of the Week: Bb"
+     }
+    },
+    {
      "strand": "math",
      "point": "K:numeral-formation",
      "id": "K:numeral-formation#p-healthy-food",
@@ -10193,6 +11408,14 @@
      "id": "K:healthy-food#p-healthy-food",
      "pages": [
       "science-sort-easy-k203-3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:make-a-picture-graph",
+     "id": "K:make-a-picture-graph#p-healthy-food",
+     "pages": [
+      "graphing-data-easy-k823-9"
      ]
     },
     {
@@ -10232,6 +11455,27 @@
      "pages": [
       "reading-comprehension-easy-k667-7"
      ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:spoken-written-words",
+     "id": "K:spoken-written-words#p-post-office",
+     "pages": [
+      "sentence-building-easy-k669-6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:write-for-a-reason",
+     "id": "K:write-for-a-reason#p-post-office",
+     "pages": [
+      "pre-writing-easy-k879-2",
+      "pre-writing-k879"
+     ],
+     "titles": {
+      "pre-writing-easy-k879-2": "Write It My Way: A Card and a Sign",
+      "pre-writing-k879": "Write It My Way: Four Reasons to Write"
+     }
     },
     {
      "strand": "math",
@@ -10300,10 +11544,26 @@
     },
     {
      "strand": "science",
+     "point": "K:greet-ask-and-tell",
+     "id": "K:greet-ask-and-tell#p-friendship-valentines",
+     "pages": [
+      "all-about-me-easy-k848-4"
+     ]
+    },
+    {
+     "strand": "science",
      "point": "K:kind-words",
      "id": "K:kind-words#p-friendship-valentines",
      "pages": [
       "feelings-k709-2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:solve-a-toy-problem",
+     "id": "K:solve-a-toy-problem#p-friendship-valentines",
+     "pages": [
+      "feelings-easy-k873-2"
      ]
     },
     {
@@ -10336,6 +11596,17 @@
      "pages": [
       "picture-word-cards-easy-hospital-k324-57"
      ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#p-doctors-healthy-habits",
+     "pages": [
+      "letter-of-the-week-easy-k317-36-n"
+     ],
+     "titles": {
+      "letter-of-the-week-easy-k317-36-n": "Letter of the Week: Nn"
+     }
     },
     {
      "strand": "math",
@@ -10398,6 +11669,14 @@
      ]
     },
     {
+     "strand": "literacy",
+     "point": "K:syllable-blend-take-away-swap",
+     "id": "K:syllable-blend-take-away-swap#p-weather",
+     "pages": [
+      "syllable-split-k836"
+     ]
+    },
+    {
      "strand": "math",
      "point": "K:ordinal-position",
      "id": "K:ordinal-position#p-weather",
@@ -10453,6 +11732,17 @@
       "cutting-practice-vehicles-k240",
       "cutting-practice-vehicles-k264"
      ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#p-transportation",
+     "pages": [
+      "letter-of-the-week-easy-k317-26-c"
+     ],
+     "titles": {
+      "letter-of-the-week-easy-k317-26-c": "Letter of the Week: Cc"
+     }
     },
     {
      "strand": "math",
@@ -10514,6 +11804,25 @@
      }
     },
     {
+     "strand": "literacy",
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#p-plants-gardens",
+     "pages": [
+      "letter-of-the-week-easy-k317-23-t"
+     ],
+     "titles": {
+      "letter-of-the-week-easy-k317-23-t": "Letter of the Week: Tt"
+     }
+    },
+    {
+     "strand": "literacy",
+     "point": "K:two-words-make-one",
+     "id": "K:two-words-make-one#p-plants-gardens",
+     "pages": [
+      "compound-words-easy-k877-7"
+     ]
+    },
+    {
      "strand": "math",
      "point": "K:ordinal-position",
      "id": "K:ordinal-position#p-plants-gardens",
@@ -10535,6 +11844,14 @@
      "id": "K:predict-and-observe#p-plants-gardens",
      "pages": [
       "plants-easy-k771-6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:recycling",
+     "id": "K:recycling#p-plants-gardens",
+     "pages": [
+      "recycling-k366-4"
      ]
     },
     {
@@ -10572,6 +11889,25 @@
      ]
     },
     {
+     "strand": "literacy",
+     "point": "K:onset-rime-blend",
+     "id": "K:onset-rime-blend#p-bugs",
+     "pages": [
+      "phonological-awareness-easy-k681-6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#p-bugs",
+     "pages": [
+      "letter-of-the-week-easy-k317-35-l"
+     ],
+     "titles": {
+      "letter-of-the-week-easy-k317-35-l": "Letter of the Week: Ll"
+     }
+    },
+    {
      "strand": "math",
      "point": "K:numeral-formation",
      "id": "K:numeral-formation#p-bugs",
@@ -10588,12 +11924,33 @@
      ]
     },
     {
+     "strand": "math",
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#p-bugs",
+     "pages": [
+      "counting-frames-easy-k454-6"
+     ]
+    },
+    {
      "strand": "science",
      "point": "K:animal-groups-homes",
      "id": "K:animal-groups-homes#p-bugs",
      "pages": [
       "habitats-k383"
      ]
+    },
+    {
+     "strand": "science",
+     "point": "K:scientist-tools",
+     "id": "K:scientist-tools#p-bugs",
+     "pages": [
+      "science-match-easy-k896-6",
+      "science-match-k896"
+     ],
+     "titles": {
+      "science-match-easy-k896-6": "Scientist Tools: Which Tool Helps?",
+      "science-match-k896": "Scientist Tools: Look Closer and Weigh"
+     }
     },
     {
      "strand": "motor",
@@ -10636,6 +11993,25 @@
       "picture-word-cards-easy-birds-k324-22": "Bird Word Cards: Pelican, Flamingo, Hornbill, Toucan",
       "picture-word-cards-easy-birds-2-k324-23": "Bird Word Cards: Macaw, Toucan, Penguin, Hawk"
      }
+    },
+    {
+     "strand": "literacy",
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#p-spring-babies-birds",
+     "pages": [
+      "letter-of-the-week-easy-k317-27-d"
+     ],
+     "titles": {
+      "letter-of-the-week-easy-k317-27-d": "Letter of the Week: Dd"
+     }
+    },
+    {
+     "strand": "literacy",
+     "point": "K:share-and-celebrate",
+     "id": "K:share-and-celebrate#p-spring-babies-birds",
+     "pages": [
+      "picture-writing-easy-k881-2"
+     ]
     },
     {
      "strand": "math",
@@ -10698,6 +12074,14 @@
      "id": "K:word-picture-match#p-pond",
      "pages": [
       "picture-word-cards-easy-reptiles-and-amphibians-k324-70"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:rhyme",
+     "id": "K:rhyme#p-pond",
+     "pages": [
+      "phonological-awareness-k232"
      ]
     },
     {
@@ -10773,6 +12157,19 @@
      ]
     },
     {
+     "strand": "literacy",
+     "point": "K:my-new-words",
+     "id": "K:my-new-words#p-zoo",
+     "pages": [
+      "picture-vocabulary-easy-k895-4",
+      "picture-vocabulary-k895"
+     ],
+     "titles": {
+      "picture-vocabulary-easy-k895-4": "My New Words: Circle the Picture",
+      "picture-vocabulary-k895": "My New Words: Tell a Sentence"
+     }
+    },
+    {
      "strand": "math",
      "point": "K:compare-groups",
      "id": "K:compare-groups#p-zoo",
@@ -10836,6 +12233,17 @@
      }
     },
     {
+     "strand": "literacy",
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#p-ocean",
+     "pages": [
+      "letter-of-the-week-easy-k317-37-o"
+     ],
+     "titles": {
+      "letter-of-the-week-easy-k317-37-o": "Letter of the Week: Oo"
+     }
+    },
+    {
      "strand": "math",
      "point": "K:heavy-light",
      "id": "K:heavy-light#p-ocean",
@@ -10849,6 +12257,14 @@
      "id": "K:land-and-water#p-ocean",
      "pages": [
       "maps-hard-k722-3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:we-found-out",
+     "id": "K:we-found-out#p-ocean",
+     "pages": [
+      "picture-writing-easy-k890-6"
      ]
     },
     {
@@ -10888,11 +12304,38 @@
      ]
     },
     {
+     "strand": "literacy",
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#p-beach-summer",
+     "pages": [
+      "letter-of-the-week-easy-k317-32-i"
+     ],
+     "titles": {
+      "letter-of-the-week-easy-k317-32-i": "Letter of the Week: Ii"
+     }
+    },
+    {
+     "strand": "literacy",
+     "point": "K:push-the-sounds",
+     "id": "K:push-the-sounds#p-beach-summer",
+     "pages": [
+      "sound-boxes-easy-k878-6"
+     ]
+    },
+    {
      "strand": "math",
      "point": "K:ordinal-position",
      "id": "K:ordinal-position#p-beach-summer",
      "pages": [
       "ordinal-numbers-easy-beach-k320-9"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:which-holds-more",
+     "id": "K:which-holds-more#p-beach-summer",
+     "pages": [
+      "measurement-easy-k885-6"
      ]
     },
     {
@@ -10940,6 +12383,17 @@
      ]
     },
     {
+     "strand": "literacy",
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#p-camping",
+     "pages": [
+      "letter-of-the-week-easy-k317-21-m"
+     ],
+     "titles": {
+      "letter-of-the-week-easy-k317-21-m": "Letter of the Week: Mm"
+     }
+    },
+    {
      "strand": "math",
      "point": "K:compare-groups",
      "id": "K:compare-groups#p-camping",
@@ -10953,6 +12407,14 @@
      "id": "K:day-night#p-camping",
      "pages": [
       "science-sort-easy-k208-4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:observe-rocks",
+     "id": "K:observe-rocks#p-camping",
+     "pages": [
+      "science-sort-easy-k829-5"
      ]
     },
     {
@@ -11211,7 +12673,8 @@
     "k-sorting-tallies-days",
     "k-adding-and-taking-away-within-10",
     "k-putting-together-number-bonds",
-    "k-teen-numbers-and-counting-to-100"
+    "k-teen-numbers-and-counting-to-100",
+    "k-counting-to-100-and-coins"
    ]
   },
   {
@@ -11287,10 +12750,12 @@
     "k-letters-and-handwriting",
     "k-how-books-and-print-work",
     "k-hearing-sounds-in-words",
+    "k-first-sounds-and-sound-boxes",
     "k-first-words-to-read",
     "k-short-vowels-and-cvc-words",
     "k-sorting-words-telling-stories",
     "k-reading-stories",
+    "k-stories-predict-picture-compare",
     "k-talking-about-books",
     "k-storybooks-tales-and-rhymes",
     "k-words-and-sentences",
@@ -11312,6 +12777,7 @@
     "g1-digraphs-and-blends",
     "g1-reading-sentences-and-stories",
     "g1-reading-stories-characters-and-lessons",
+    "g1-story-lessons-narrators-and-book-talk",
     "g1-comparing-stories-listening-asking",
     "g1-long-vowels-silent-e-and-vowel-teams",
     "g1-words-and-how-they-work",
@@ -11320,6 +12786,7 @@
     "g1-word-meanings-and-word-parts",
     "g1-reading-to-learn-informational-texts",
     "g1-reading-informational-texts-closely",
+    "g1-informational-texts-purpose-and-ads",
     "g1-two-syllable-words"
    ]
   },
@@ -11370,7 +12837,8 @@
     "g3-sentences-and-conventions",
     "g3-capitals-commas-and-proofreading",
     "g3-narrative-writing",
-    "g3-point-of-view-and-comparing-texts"
+    "g3-point-of-view-and-comparing-texts",
+    "g3-authors-craft-and-comparing-texts"
    ]
   },
   {
@@ -11405,7 +12873,8 @@
     "g1-weather-and-sky",
     "g1-animal-bodies-homes-families",
     "g1-plants-and-young",
-    "g1-materials-and-rafts"
+    "g1-materials-and-rafts",
+    "g1-sink-float-and-rafts"
    ]
   },
   {
@@ -11503,8 +12972,10 @@
    "units": [
     "g3-citizens-rules-and-laws",
     "g3-maps-world-and-state",
+    "g3-land-resources-and-ways-of-life",
     "g3-how-our-government-works",
     "g3-our-community-then-and-now",
+    "g3-community-builders-and-heritage",
     "g3-clues-from-the-past",
     "g3-money-choices-and-work",
     "g3-saving-budgets-and-business"

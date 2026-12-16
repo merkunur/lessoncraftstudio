@@ -6,3 +6,4 @@ module.exports = makeT1Type({
   difficulty: { 1: {}, 2: {}, 3: {} },
   i18n: { en: { title: "Health Decisions: Options and Outcomes", instruction: "Read the situation. Draw a line from each choice to what will likely happen." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, "G3-819"));

@@ -19545,5 +19545,821 @@
     "3": {
       "en": "Check what you can say four times. Then talk with a partner."
     }
+  },
+  "K-849": {
+    "1": {
+      "en": "Look at each coin. Circle its name."
+    },
+    "2": {
+      "en": "Circle the name of each coin. Then circle the coin your teacher names."
+    },
+    "3": {
+      "en": "Circle the coin your teacher names. Then count the coins in the tray."
+    }
+  },
+  "K-850": {
+    "1": {
+      "en": "Listen to each card. Circle rocks, soil, or water."
+    },
+    "2": {
+      "en": "Circle rocks, soil, or water. Then draw one way you use it."
+    },
+    "3": {
+      "en": "Circle rocks, soil, or water for five cards. Then draw two uses."
+    }
+  },
+  "K-851": {
+    "1": {
+      "en": "Listen to each card. Circle who did it."
+    },
+    "2": {
+      "en": "Circle who did it. Then draw one person and what he did."
+    },
+    "3": {
+      "en": "Circle who did it for four cards. Then tell a partner how one person helped."
+    }
+  },
+  "K-852": {
+    "1": {
+      "en": "Listen to each card. Circle the happy face or the sad face."
+    },
+    "2": {
+      "en": "Circle the faces. Then circle the kind thing to do."
+    },
+    "3": {
+      "en": "Circle the faces and the kind thing to do. Then draw how you help a friend."
+    }
+  },
+  "K-853": {
+    "1": {
+      "en": "Listen to each question. Circle the right food."
+    },
+    "2": {
+      "en": "Circle the right foods. Then circle the foods that help you grow."
+    },
+    "3": {
+      "en": "Circle the foods that help you grow. Then draw your growing plate."
+    }
+  },
+  "K-854": {
+    "1": {
+      "en": "Listen to each card. Circle the happy face or the sad face."
+    },
+    "2": {
+      "en": "Circle a face for each card. Then number the steps."
+    },
+    "3": {
+      "en": "Circle the faces and the right answers. Then draw who you would tell."
+    }
+  },
+  "G1-895": {
+    "1": {
+      "en": "Read each message. Circle if it helps you be healthy."
+    },
+    "2": {
+      "en": "Sort the messages. Then check what each message could make people do."
+    },
+    "3": {
+      "en": "Sort the messages and check what they do. Then write about a message."
+    }
+  },
+  "G1-896": {
+    "1": {
+      "en": "Number the steps. Then check the best answers."
+    },
+    "2": {
+      "en": "Check the best answers. Then act it out with a partner."
+    },
+    "3": {
+      "en": "Number the steps and check the answers. Then write what you would say."
+    }
+  },
+  "G1-897": {
+    "1": {
+      "en": "Read each card. Circle “could be poisoning” or “safe.”"
+    },
+    "2": {
+      "en": "Read the box. Then check whom to get and what to do."
+    },
+    "3": {
+      "en": "Check what to do. Then number the steps."
+    }
+  },
+  "G2-881": {
+    "1": {
+      "en": "Read the box. Check the answers. Then fill in the card for your book."
+    },
+    "2": {
+      "en": "Check the answers. Then fill in one row of the log each time you read."
+    },
+    "3": {
+      "en": "Check the answers. Fill in the log each time you read. Then check what you did."
+    }
+  },
+  "G2-882": {
+    "1": {
+      "en": "Read the box. Circle who each fact is about."
+    },
+    "2": {
+      "en": "Read the box. Then check the best answers."
+    },
+    "3": {
+      "en": "Check the best answers. Then write how one person showed a big idea."
+    }
+  },
+  "G2-883": {
+    "1": {
+      "en": "Sort the cards. Then number the steps."
+    },
+    "2": {
+      "en": "Check whom to call and what to do. Then number the steps."
+    },
+    "3": {
+      "en": "Check the best answers. Then write what you would say or do."
+    }
+  },
+  "G2-884": {
+    "1": {
+      "en": "Read the box. Circle the right picture."
+    },
+    "2": {
+      "en": "Circle the right pictures. Then check the best answers."
+    },
+    "3": {
+      "en": "Circle the sense each way protects. Check the best answers. Then write."
+    }
+  },
+  "G3-949": {
+    "1": {
+      "en": "Read each question. Circle liquid volume or weight."
+    },
+    "2": {
+      "en": "Sort the questions. Then check the best unit or tool."
+    },
+    "3": {
+      "en": "Sort, check the units and tools, then explain your thinking."
+    }
+  },
+  "G3-950": {
+    "1": {
+      "en": "Read the box. Check the answers. Then fill in the card for your chapter book."
+    },
+    "2": {
+      "en": "Check the answers. Then fill in one row of the log each time you read."
+    },
+    "3": {
+      "en": "Check the answers. Fill in the log with your thinking. Then check what you did."
+    }
+  },
+  "G3-951": {
+    "1": {
+      "en": "Trace the model. Then answer two questions in cursive."
+    },
+    "2": {
+      "en": "Answer three questions in cursive. Then check your writing."
+    },
+    "3": {
+      "en": "Answer two questions in cursive with two or three sentences each."
+    }
+  },
+  "G3-952": {
+    "1": {
+      "en": "Read the box. Circle who made each work."
+    },
+    "2": {
+      "en": "Circle who made each work. Then check the best answers."
+    },
+    "3": {
+      "en": "Check the best answers. Then write about one writer or artist."
+    }
+  },
+  "G3-953": {
+    "1": {
+      "en": "Check the best answer. Then number the steps."
+    },
+    "2": {
+      "en": "Check the best answers. Then explain the signs and whom to call."
+    },
+    "3": {
+      "en": "Check the best answers, number the steps, and write what you would say."
+    }
+  },
+  "G3-954": {
+    "1": {
+      "en": "Read the box. Circle the right picture."
+    },
+    "2": {
+      "en": "Circle the system each part or job belongs to."
+    },
+    "3": {
+      "en": "Check the best answers. Then explain one body system."
+    }
+  },
+  "G3-955": {
+    "1": {
+      "en": "Read each effect. Circle mental health or social health."
+    },
+    "2": {
+      "en": "Sort the effects. Then check the best answers."
+    },
+    "3": {
+      "en": "Check the best answers. Then explain the harm in writing."
+    }
+  }
+,
+  "K-870": {
+    "1": {
+      "en": "Listen to the story. Circle the words that help you keep trying. Draw a hard thing you kept trying to do."
+    },
+    "2": {
+      "en": "Listen to the story. Put the pictures in order. Circle the words that help you keep trying."
+    },
+    "3": {
+      "en": "Put the story in order. Then draw how you kept trying another way."
+    }
+  },
+  "K-871": {
+    "1": {
+      "en": "Draw a line from each thing to its bin. Circle the safe way to carry scissors."
+    },
+    "2": {
+      "en": "Draw a line from six things to their bins. Circle the safe way to carry scissors."
+    },
+    "3": {
+      "en": "Draw the lines. Circle the thing in the wrong bin and the safe way to carry scissors."
+    }
+  },
+  "K-872": {
+    "1": {
+      "en": "Listen. Circle how each child feels. Then circle what helps with a big feeling."
+    },
+    "2": {
+      "en": "Listen to three stories. Circle how each child feels and what helps."
+    },
+    "3": {
+      "en": "Circle how each child feels and what helps. Draw what you do when you feel angry."
+    }
+  },
+  "K-873": {
+    "1": {
+      "en": "Two friends want one toy. Circle the fair way each time."
+    },
+    "2": {
+      "en": "Two friends want one toy. Circle every fair way."
+    },
+    "3": {
+      "en": "Circle every fair way to share. Then draw your own fair way."
+    }
+  },
+  "K-874": {
+    "1": {
+      "en": "Listen to each place. Circle the voice that fits."
+    },
+    "2": {
+      "en": "Circle the voice that fits each of five places."
+    },
+    "3": {
+      "en": "Who is there, and where? Circle the voice. Then circle the words for each listener."
+    }
+  },
+  "K-875": {
+    "1": {
+      "en": "Listen. Circle one or more than one. Say the words with your teacher."
+    },
+    "2": {
+      "en": "Circle one or more. Then say what happened yesterday."
+    },
+    "3": {
+      "en": "Circle one or more, say yesterday’s words, then circle her or his, and he or they."
+    }
+  },
+  "K-876": {
+    "1": {
+      "en": "Listen to two words. Circle the same or different."
+    },
+    "2": {
+      "en": "Listen to six pairs of words. Circle the same or different."
+    },
+    "3": {
+      "en": "The words sound almost the same. Listen. Circle the one you hear."
+    }
+  },
+  "K-877": {
+    "1": {
+      "en": "Put the two words together. Circle the picture of the new word."
+    },
+    "2": {
+      "en": "Put the two words together. Circle the new word, not its parts."
+    },
+    "3": {
+      "en": "Put the two words together. Circle the new word or draw it."
+    }
+  },
+  "K-878": {
+    "1": {
+      "en": "Listen to the sounds and circle the picture. Color one box for each sound."
+    },
+    "2": {
+      "en": "Blend three sounds and circle the picture. Color a box for each sound."
+    },
+    "3": {
+      "en": "Blend the sounds and circle the picture. Then color one box for each sound."
+    }
+  },
+  "K-879": {
+    "1": {
+      "en": "Write and draw for two reasons. Start at the green dot. Circle your end mark."
+    },
+    "2": {
+      "en": "Write for four reasons. Start at the green dot. Circle your end mark."
+    },
+    "3": {
+      "en": "Write for two reasons. Then listen and circle the end mark each sentence needs."
+    }
+  },
+  "K-880": {
+    "1": {
+      "en": "We write a thank-you note together. Draw your idea for it."
+    },
+    "2": {
+      "en": "Draw your idea for our note. Then circle how we made it better."
+    },
+    "3": {
+      "en": "Draw your idea. Circle how we made our note better and the one that starts with a capital letter."
+    }
+  },
+  "K-881": {
+    "1": {
+      "en": "Share your page. Look at a friend’s work and circle what you like."
+    },
+    "2": {
+      "en": "Share your page. Draw a work you like and circle why."
+    },
+    "3": {
+      "en": "Share your page. Draw two works and circle what you like in each."
+    }
+  },
+  "K-882": {
+    "1": {
+      "en": "Trace your name, then copy it. Color its first letter."
+    },
+    "2": {
+      "en": "Copy your name, then write it by yourself. Find its letters."
+    },
+    "3": {
+      "en": "Write your name by yourself. Find its letters and your friend’s."
+    }
+  },
+  "K-883": {
+    "1": {
+      "en": "Say each word. Write the letter of its first sound."
+    },
+    "2": {
+      "en": "Say each word. Write its first and its last letter."
+    },
+    "3": {
+      "en": "Write the first letter. Then draw your own space picture and label it."
+    }
+  },
+  "K-884": {
+    "1": {
+      "en": "Count to 20 with your teacher. Touch each circle. Color 10 and 20."
+    },
+    "2": {
+      "en": "Count to 30 with your teacher. Color 10, 20 and 30."
+    },
+    "3": {
+      "en": "Start at the yellow circle. Count on and color where you stop."
+    }
+  },
+  "K-885": {
+    "1": {
+      "en": "Look at two things. Circle the one that holds more."
+    },
+    "2": {
+      "en": "Circle the one that holds more in each of four pairs."
+    },
+    "3": {
+      "en": "Circle the one that holds more. Then put three in order, 1 to 3."
+    }
+  },
+  "K-886": {
+    "1": {
+      "en": "Listen. When does Leo do it? Circle morning, afternoon or night."
+    },
+    "2": {
+      "en": "Circle the time of day for five things Leo does."
+    },
+    "3": {
+      "en": "Circle the time of day, then what comes before or after lunch. Color your birthday month."
+    }
+  },
+  "K-887": {
+    "1": {
+      "en": "Circle the same or different. Draw you and a friend."
+    },
+    "2": {
+      "en": "Circle the same or different. Then circle your hello and your breakfast."
+    },
+    "3": {
+      "en": "Circle the same or different and your hello. Draw what is the same and what is different."
+    }
+  },
+  "K-888": {
+    "1": {
+      "en": "Play bakery! Circle your role. Pay one coin for each dot. Circle the need."
+    },
+    "2": {
+      "en": "Play bakery! Pay for three things. Circle the need."
+    },
+    "3": {
+      "en": "You have 5 coins. Can you buy both? Then circle the need and the want."
+    }
+  },
+  "K-889": {
+    "1": {
+      "en": "Draw a line from each tool to what it does. Color a star for each step."
+    },
+    "2": {
+      "en": "Match four tools to what they do. Color a star for each step."
+    },
+    "3": {
+      "en": "Match four tools. Then number the tablet steps 1 to 4."
+    }
+  },
+  "K-890": {
+    "1": {
+      "en": "We looked it up! Circle how we found out. Draw what we learned."
+    },
+    "2": {
+      "en": "Circle how we found out. Draw what we learned and tell the class."
+    },
+    "3": {
+      "en": "Circle how we found out. Draw what we learned, tell the class, then say your own question."
+    }
+  },
+  "K-891": {
+    "1": {
+      "en": "Listen. Circle the flag your teacher names."
+    },
+    "2": {
+      "en": "Circle the flag your teacher names. Then color the Texas flag."
+    },
+    "3": {
+      "en": "Circle the flag your teacher asks about. Color the Texas flag."
+    }
+  }
+,
+  "K-892": {
+    "1": {
+      "en": "Say each picture’s name. Trace the gray letters, then write the other sounds in the boxes."
+    },
+    "2": {
+      "en": "Say each picture’s name. Write one letter for each sound; the first letter is there."
+    },
+    "3": {
+      "en": "Say each picture’s name. Write one letter for each sound; leave a box empty if there are fewer sounds."
+    }
+  },
+  "K-893": {
+    "1": {
+      "en": "Listen to the story. Circle the problem, then circle how it was solved."
+    },
+    "2": {
+      "en": "Listen to the story. Number the events 1, 2, 3, then circle the problem and the solution."
+    },
+    "3": {
+      "en": "Listen to the story. Number the pictures, then draw the problem and how it was solved."
+    }
+  },
+  "K-894": {
+    "1": {
+      "en": "Circle how you chose your book. Read with the timer for one week, then color."
+    },
+    "2": {
+      "en": "Circle how you chose your book. Read for two weeks, color, and copy a title word."
+    },
+    "3": {
+      "en": "Circle how you chose your book. Read longer each week, color, and draw your favorite."
+    }
+  },
+  "K-895": {
+    "1": {
+      "en": "Listen to the story. Circle the picture that shows each new word."
+    },
+    "2": {
+      "en": "Listen to the story. Circle the picture, then tell a sentence with each new word."
+    },
+    "3": {
+      "en": "Circle the picture for each new word. Color a star each time you use the word."
+    }
+  },
+  "K-896": {
+    "1": {
+      "en": "Listen to each question. Circle the tool that does the job."
+    },
+    "2": {
+      "en": "Use a real hand lens and a real balance and draw what you found. Then circle the tools."
+    },
+    "3": {
+      "en": "Listen to each question. Circle the tool that helps you find out."
+    }
+  },
+  "G3-956": {
+    "1": {
+      "en": "Circle the kind of word partners: antonyms, synonyms, homophones, homographs, or idiom."
+    },
+    "2": {
+      "en": "Write the kind of each numbered pair in the story, then what the second word means there."
+    },
+    "3": {
+      "en": "Write the kind of each numbered pair, use the homograph both ways, and say the idiom plainly."
+    }
+  },
+  "G3-957": {
+    "1": {
+      "en": "Read the text. At each stop sign, circle the fix that works."
+    },
+    "2": {
+      "en": "Mark the text, check the answers, and write a question of your own."
+    },
+    "3": {
+      "en": "Write what you know, mark the text as you read, then fix a wrong idea with the text."
+    }
+  },
+  "G3-958": {
+    "1": {
+      "en": "Write A, B, or C after each line, then name the rhyme scheme, stanzas, and lines."
+    },
+    "2": {
+      "en": "Name the rhyme scheme of two poems and find their sound devices."
+    },
+    "3": {
+      "en": "Name the rhyme schemes, find the sound devices, and explain one."
+    }
+  },
+  "G3-959": {
+    "1": {
+      "en": "Circle the tool the author used in each set of bold words."
+    },
+    "2": {
+      "en": "Circle the tool in the bold words, then check why the author used it."
+    },
+    "3": {
+      "en": "Check the three tools in a paragraph, explain one, and write a simile of your own."
+    }
+  },
+  "G3-960": {
+    "1": {
+      "en": "Read each passage. Circle first person or third person."
+    },
+    "2": {
+      "en": "Circle the clue words, the point of view, and who tells each passage."
+    },
+    "3": {
+      "en": "Look outside the quotation marks to find the point of view, then rewrite sentences in third person."
+    }
+  },
+  "G3-961": {
+    "1": {
+      "en": "Plan a poem with your senses, then finish three little rhyming poems with words from the bank."
+    },
+    "2": {
+      "en": "Plan your poem, then write two rhyming stanzas with a simile and a sound word."
+    },
+    "3": {
+      "en": "Plan your poem, then write two or three stanzas, with or without rhyme, and check the craft list."
+    }
+  },
+  "G3-962": {
+    "1": {
+      "en": "Circle the pronoun that fits each blank."
+    },
+    "2": {
+      "en": "Circle the pronoun for each blank, then sort pronouns by the job they do."
+    },
+    "3": {
+      "en": "Find the pronoun mistakes in the draft and write each one correctly."
+    }
+  },
+  "K-897": {
+    "1": {
+      "en": "Will the magnet pull it? Circle yes or no."
+    },
+    "2": {
+      "en": "Circle your guess. Then test with a magnet and circle what happened."
+    },
+    "3": {
+      "en": "Circle push apart or pull together for each pair of magnets. Then draw how a magnet helps."
+    }
+  },
+  "K-898": {
+    "1": {
+      "en": "Listen to your teacher. Circle the right picture."
+    },
+    "2": {
+      "en": "Circle how the bear looks in each room. Then circle what gives light."
+    },
+    "3": {
+      "en": "Circle what gives light. Then draw what a flashlight shows in a dark tent."
+    }
+  },
+  "K-899": {
+    "1": {
+      "en": "Listen to your teacher. Circle the picture."
+    },
+    "2": {
+      "en": "Circle land or water. Then circle weather or something we use."
+    },
+    "3": {
+      "en": "Look at the two towns. Circle the town. Then draw your own town."
+    }
+  },
+  "K-900": {
+    "1": {
+      "en": "Circle the problem. Then number the six steps."
+    },
+    "2": {
+      "en": "Circle the idea each card is about. Then draw the class trying one idea."
+    },
+    "3": {
+      "en": "Read the story. Write all six steps for it."
+    }
+  },
+  "K-901": {
+    "1": {
+      "en": "Listen to each card. Circle stops germs or spreads germs."
+    },
+    "2": {
+      "en": "Circle the habit that stops the germs. Then draw one."
+    },
+    "3": {
+      "en": "Listen to each sentence about vaccines. Circle true or not true."
+    }
+  },
+  "K-902": {
+    "1": {
+      "en": "Circle can hurt or safe for each picture."
+    },
+    "2": {
+      "en": "Circle how each thing can hurt."
+    },
+    "3": {
+      "en": "Circle the happy face or the sad face. Then draw something only a grown-up uses."
+    }
+  },
+  "G1-898": {
+    "1": {
+      "en": "Sort by shape. Then sort by color."
+    },
+    "2": {
+      "en": "Sort by texture. Then sort by size."
+    },
+    "3": {
+      "en": "Read the balances. Then find the rule of each sort."
+    }
+  },
+  "G1-899": {
+    "1": {
+      "en": "Put them in order from smallest to biggest. Then answer the questions."
+    },
+    "2": {
+      "en": "Fill in the chart: size, shape, and fresh or salt water."
+    },
+    "3": {
+      "en": "Fill in the chart: color, clearness, and fresh or salt. Then write one difference."
+    }
+  },
+  "G1-900": {
+    "1": {
+      "en": "Number the stages of a fish and a chicken."
+    },
+    "2": {
+      "en": "Number the stages of a horse. Then fill in the chart."
+    },
+    "3": {
+      "en": "Circle the animal for each question. Then write one way two life cycles are different."
+    }
+  },
+  "G1-901": {
+    "1": {
+      "en": "Circle the need. Then circle good or service."
+    },
+    "2": {
+      "en": "Check the two things the family can buy. Then circle good or service."
+    },
+    "3": {
+      "en": "Check the best choice. Then write a choice a family makes."
+    }
+  },
+  "G1-902": {
+    "1": {
+      "en": "Circle Texas or United States for each symbol."
+    },
+    "2": {
+      "en": "Check what each symbol stands for."
+    },
+    "3": {
+      "en": "Check the right symbol for each question. Then write why one symbol is important."
+    }
+  },
+  "G2-885": {
+    "1": {
+      "en": "Circle reduce, reuse, or recycle for each action."
+    },
+    "2": {
+      "en": "Circle paper, plastic, or metal. Then check the better choice."
+    },
+    "3": {
+      "en": "Circle conserve or replenish. Then write a family plan."
+    }
+  },
+  "G2-886": {
+    "1": {
+      "en": "Read the before and the after. Circle the change."
+    },
+    "2": {
+      "en": "Circle the change. Then circle why people made it."
+    },
+    "3": {
+      "en": "Circle what shaped the land. Then write one effect of building new homes."
+    }
+  },
+  "G3-963": {
+    "1": {
+      "en": "Read the drought story. Circle thrived, perished, or moved."
+    },
+    "2": {
+      "en": "Read the flood story. Circle what happened. Then write where one animal went."
+    },
+    "3": {
+      "en": "Read the story. Check why it happened. Then explain with “because.”"
+    }
+  },
+  "G3-964": {
+    "1": {
+      "en": "Check the living thing each fossil came from."
+    },
+    "2": {
+      "en": "Check what each place in Texas was like long ago."
+    },
+    "3": {
+      "en": "Use the map of fossil sites. Then write about one site and its evidence."
+    }
+  },
+  "G3-965": {
+    "1": {
+      "en": "Circle the place that fits each way of living."
+    },
+    "2": {
+      "en": "Circle adapt or modify."
+    },
+    "3": {
+      "en": "Compare El Paso and a Gulf Coast town. Then write a likeness and a difference."
+    }
+  },
+  "G3-966": {
+    "1": {
+      "en": "Read each true story. Circle the reason."
+    },
+    "2": {
+      "en": "Circle the reason for each example."
+    },
+    "3": {
+      "en": "Check the reason for each story. Then write about your community."
+    }
+  },
+  "G3-967": {
+    "1": {
+      "en": "Circle people, goods, or ideas."
+    },
+    "2": {
+      "en": "Circle helps or makes it harder."
+    },
+    "3": {
+      "en": "Check the best answer. Then write how a good and an idea came to your community."
+    }
+  },
+  "G3-968": {
+    "1": {
+      "en": "Check the best way to say no."
+    },
+    "2": {
+      "en": "Circle the body part each habit affects. Then check the best refusal."
+    },
+    "3": {
+      "en": "Check the best refusal. Then write your own refusal script."
+    }
+  },
+  "G3-969": {
+    "1": {
+      "en": "Circle helpful or not helpful."
+    },
+    "2": {
+      "en": "Check the best thing to do."
+    },
+    "3": {
+      "en": "Circle bullying or not bullying. Then write your plan for bullying online and in person."
+    }
   }
 }

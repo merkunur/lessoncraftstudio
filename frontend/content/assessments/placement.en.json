@@ -1731,9 +1731,9 @@
     {
      "step": 3,
      "slot": 3,
-     "unit": "k-hearing-sounds-in-words",
-     "unitSlug": "hearing-sounds-in-words-kindergarten-unit",
-     "lesson": 6,
+     "unit": "k-first-sounds-and-sound-boxes",
+     "unitSlug": "first-sounds-and-sound-boxes-kindergarten-unit",
+     "lesson": 1,
      "key": "K:beginning-sounds",
      "title": "Beginning sounds",
      "type": "K-221",
@@ -1743,23 +1743,26 @@
     {
      "step": 4,
      "slot": 4,
-     "unit": "k-hearing-sounds-in-words",
-     "unitSlug": "hearing-sounds-in-words-kindergarten-unit",
-     "lesson": 7,
+     "unit": "k-first-sounds-and-sound-boxes",
+     "unitSlug": "first-sounds-and-sound-boxes-kindergarten-unit",
+     "lesson": 2,
      "key": "K:sound-position",
      "title": "Ending sounds and middle sounds",
      "type": "K-226",
      "grade": "K",
      "tasks": 3
-    }
-   ],
-   "notBuilt": [
+    },
     {
+     "step": 5,
      "slot": 5,
      "unit": "k-short-vowels-and-cvc-words",
+     "unitSlug": "short-vowels-and-cvc-words-kindergarten-unit",
      "lesson": 2,
      "key": "K:short-o-u-e",
-     "title": "Short o, short u, and short e"
+     "title": "Short o, short u, and short e",
+     "type": "K-662",
+     "grade": "K",
+     "tasks": 1
     }
    ],
    "forms": {
@@ -1775,14 +1778,17 @@
        "bf59b49c7cd1a7a1"
       ],
       [
+       "f24ffc5695974410",
        "d15da47a7d246347",
-       "26f5bbe5a88dbb83",
-       "ec72cb7b97a2c275"
+       "e635a898d7e1dca8"
       ],
       [
        "c17cc77a80e2c308",
-       "ee4144d78ebf2dec",
-       "4ecb610ec2f73489"
+       "69878ea2bdce4fa1",
+       "04b2dbc7720eddb4"
+      ],
+      [
+       "d6ccd03eb6ea7975"
       ]
      ],
      "tasks": [
@@ -1795,14 +1801,17 @@
        "086ce6f5f1d63a13"
       ],
       [
+       "e1ece3cdeb78b084",
        "7aa58a16c0bb07a2",
-       "dad488a1262ddc3c",
-       "dddf352fe5451bb8"
+       "8ea4ad77bbe3b654"
       ],
       [
        "72eef5cef17a7e8d",
-       "f0c1be860ceef1ea",
-       "7450534ccb48f31d"
+       "657d27aa861b346b",
+       "c0c67d081208f685"
+      ],
+      [
+       "42da814b6a4d5590"
       ]
      ],
      "more": [
@@ -1824,13 +1833,13 @@
       ],
       [
        [
+        "tk:ff3bd438fd63cfe4"
+       ],
+       [
         "tk:b045143e47c9a3e4"
        ],
        [
-        "tk:1fe388ef0440d685"
-       ],
-       [
-        "tk:989b7313f7bccdd0"
+        "tk:e92dce65e6a746a3"
        ]
       ],
       [
@@ -1838,10 +1847,17 @@
         "tk:31ab82f61aac4062"
        ],
        [
-        "tk:bb58b41109baf9a6"
+        "tk:52f6a9854afa037a"
        ],
        [
-        "tk:93cd91c74c05d888"
+        "tk:498e23ff849222aa"
+       ]
+      ],
+      [
+       [
+        "wa:d365b92f5b79736d",
+        "tk:048f7ebe6cf0681b",
+        "pa:20bf28cacc1ca070"
        ]
       ]
      ],
@@ -1863,6 +1879,9 @@
        null,
        null,
        null
+      ],
+      [
+       0
       ]
      ],
      "kinds": [
@@ -1883,6 +1902,9 @@
        "write 1",
        "write 1",
        "write 1"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -1903,6 +1925,9 @@
        0,
        0,
        0
+      ],
+      [
+       0
       ]
      ]
     },
@@ -1919,13 +1944,16 @@
       ],
       [
        "12af263d5e2e9827",
-       "8432ed11a3e93b3c",
+       "48ae2a32032603ce",
        "ff5f882855ad8bf4"
       ],
       [
-       "d4cbb350ae7b0336",
        "e3b4a9e5cb74633e",
-       "a8b5199b614df591"
+       "a8b5199b614df591",
+       "80abfcf1b9ab0d3c"
+      ],
+      [
+       "d1c5b687048a0edf"
       ]
      ],
      "tasks": [
@@ -1939,13 +1967,16 @@
       ],
       [
        "7d855527a305a83f",
-       "198738688fc7798d",
+       "8d210eda6740957c",
        "108474b832bce320"
       ],
       [
-       "8b5555127c6508af",
        "b55b6fa64bd716b8",
-       "5da0ca3227b31880"
+       "5da0ca3227b31880",
+       "bd7cbedc958e352d"
+      ],
+      [
+       "91ef85fc7db61570"
       ]
      ],
      "more": [
@@ -1970,7 +2001,7 @@
         "tk:db403c8a4e834392"
        ],
        [
-        "tk:c4ccdbbdd046eca7"
+        "tk:75fb1ac6aa03875f"
        ],
        [
         "tk:4755b95520ddae9d"
@@ -1978,13 +2009,20 @@
       ],
       [
        [
-        "tk:4580b582cf9f3a89"
-       ],
-       [
         "tk:aaf3b11a4db7d496"
        ],
        [
         "tk:08b8c74d3e30bd92"
+       ],
+       [
+        "tk:fedd439e8fdcbd8a"
+       ]
+      ],
+      [
+       [
+        "wa:d3d10838ff655759",
+        "tk:e8eb854d63a2112e",
+        "pa:0f8de5d340328393"
        ]
       ]
      ],
@@ -2006,6 +2044,9 @@
        null,
        null,
        null
+      ],
+      [
+       1
       ]
      ],
      "kinds": [
@@ -2026,6 +2067,9 @@
        "write 1",
        "write 1",
        "write 1"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -2045,6 +2089,9 @@
       [
        0,
        0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -2067,9 +2114,9 @@
     {
      "step": 1,
      "slot": 1,
-     "unit": "k-hearing-sounds-in-words",
-     "unitSlug": "hearing-sounds-in-words-kindergarten-unit",
-     "lesson": 9,
+     "unit": "k-first-sounds-and-sound-boxes",
+     "unitSlug": "first-sounds-and-sound-boxes-kindergarten-unit",
+     "lesson": 5,
      "key": "K:cvc-build",
      "title": "Build the word",
      "type": "K-231",
@@ -2078,10 +2125,22 @@
     },
     {
      "step": 2,
+     "slot": 2,
+     "unit": "k-short-vowels-and-cvc-words",
+     "unitSlug": "short-vowels-and-cvc-words-kindergarten-unit",
+     "lesson": 4,
+     "key": "K:words-one-letter-apart",
+     "title": "Which word matches: cat or cot?",
+     "type": "K-664",
+     "grade": "K",
+     "tasks": 2
+    },
+    {
+     "step": 3,
      "slot": 3,
      "unit": "k-short-vowels-and-cvc-words",
      "unitSlug": "short-vowels-and-cvc-words-kindergarten-unit",
-     "lesson": 5,
+     "lesson": 6,
      "key": "K:digraphs-k",
      "title": "sh and ch",
      "type": "K-378",
@@ -2089,7 +2148,7 @@
      "tasks": 2
     },
     {
-     "step": 3,
+     "step": 4,
      "slot": 4,
      "unit": "g1-long-vowels-silent-e-and-vowel-teams",
      "unitSlug": "long-vowels-silent-e-and-vowel-teams-grade-1-unit",
@@ -2101,7 +2160,7 @@
      "tasks": 1
     },
     {
-     "step": 4,
+     "step": 5,
      "slot": 5,
      "unit": "g1-long-vowels-silent-e-and-vowel-teams",
      "unitSlug": "long-vowels-silent-e-and-vowel-teams-grade-1-unit",
@@ -2113,7 +2172,7 @@
      "tasks": 2
     },
     {
-     "step": 5,
+     "step": 6,
      "slot": 6,
      "unit": "g1-two-syllable-words",
      "unitSlug": "two-syllable-words-grade-1-unit",
@@ -2125,7 +2184,7 @@
      "tasks": 2
     },
     {
-     "step": 6,
+     "step": 7,
      "slot": 7,
      "unit": "g2-long-vowels-and-vowel-teams",
      "unitSlug": "long-vowels-and-vowel-teams-grade-2-unit",
@@ -2137,7 +2196,7 @@
      "tasks": 2
     },
     {
-     "step": 7,
+     "step": 8,
      "slot": 8,
      "unit": "g3-reading-long-words",
      "unitSlug": "reading-long-words-grade-3-unit",
@@ -2149,23 +2208,18 @@
      "tasks": 2
     }
    ],
-   "notBuilt": [
-    {
-     "slot": 2,
-     "unit": "k-short-vowels-and-cvc-words",
-     "lesson": 4,
-     "key": "K:words-one-letter-apart",
-     "title": "Which word matches: cat or cot?"
-    }
-   ],
    "forms": {
     "A": {
-     "pages": 3,
+     "pages": 4,
      "cards": [
       [
        "6119510913a32e29",
        "36b650ea7b5c9596",
-       "528b41a1d459f227"
+       "3280fbf20e00d0d9"
+      ],
+      [
+       "213718892ede9976",
+       "dafcef9304c04b7d"
       ],
       [
        "ee2ebd19ecdc2560",
@@ -2195,7 +2249,11 @@
       [
        "5e95fec68ffbbf5b",
        "f859487d60734450",
-       "80fb8bcac45512c0"
+       "a5eb133bc757bd74"
+      ],
+      [
+       "c0d56055d6aabafc",
+       "7c1a2ea6485557c0"
       ],
       [
        "a46813a17f9998da",
@@ -2230,7 +2288,19 @@
         "tk:7c7cf96fd55a4c99"
        ],
        [
-        "tk:fd5bd16abcaf4dc8"
+        "tk:0ca4ba15a65cf543"
+       ]
+      ],
+      [
+       [
+        "wa:867f309c8d2a9fba",
+        "tk:b2601344e79344ea",
+        "pa:d714538238d2da82"
+       ],
+       [
+        "wa:da5c9a618b60a660",
+        "tk:005190b62abf7dac",
+        "pa:72c8c3c43625dd45"
        ]
       ],
       [
@@ -2300,6 +2370,10 @@
        null
       ],
       [
+       0,
+       1
+      ],
+      [
        1,
        0
       ],
@@ -2328,6 +2402,10 @@
        "write 3",
        "write 3",
        "write 3"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ],
       [
        "choose 1 ·ch",
@@ -2364,6 +2442,10 @@
        0
       ],
       [
+       0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -2385,12 +2467,16 @@
      ]
     },
     "B": {
-     "pages": 3,
+     "pages": 4,
      "cards": [
       [
-       "f9b72e96f23b0c24",
+       "d6da75385f8ba876",
        "45da208e3ce603c0",
-       "d6da75385f8ba876"
+       "04304eb3e8f55ac4"
+      ],
+      [
+       "004110749d6d1c1d",
+       "9d68a8a1eea948a4"
       ],
       [
        "72a681fcb7cd0eb0",
@@ -2418,9 +2504,13 @@
      ],
      "tasks": [
       [
-       "f203f5404c7b56a0",
+       "cd81fe2072c93697",
        "e4ba4fe88796e475",
-       "cd81fe2072c93697"
+       "c53fe2e7c4ae3e90"
+      ],
+      [
+       "37b26c3a51b0789d",
+       "31a8878a019c255c"
       ],
       [
        "9196a501cc50d782",
@@ -2449,13 +2539,25 @@
      "more": [
       [
        [
-        "tk:f6cb5d5904588a26"
+        "tk:03bef456b61410ca"
        ],
        [
         "tk:840147eced32ca4c"
        ],
        [
-        "tk:03bef456b61410ca"
+        "tk:fd5bd16abcaf4dc8"
+       ]
+      ],
+      [
+       [
+        "wa:643fef4c38a8d218",
+        "tk:fb6f2ea36c73e929",
+        "pa:b4b2188c37638da4"
+       ],
+       [
+        "wa:c9729d31436d2106",
+        "tk:67930cc6da405fa2",
+        "pa:0777d9b5d8b77198"
        ]
       ],
       [
@@ -2525,6 +2627,10 @@
        null
       ],
       [
+       0,
+       1
+      ],
+      [
        1,
        0
       ],
@@ -2555,6 +2661,10 @@
        "write 3"
       ],
       [
+       "choose 1",
+       "choose 1"
+      ],
+      [
        "choose 1 ·ch",
        "choose 1 ·sh"
       ],
@@ -2581,6 +2691,10 @@
      "sizes": [
       [
        0,
+       0,
+       0
+      ],
+      [
        0,
        0
       ],
@@ -2673,7 +2787,7 @@
      "startAt": {
       "unit": "g2-bossy-r-and-longer-words",
       "unitSlug": "bossy-r-and-longer-words-grade-2-unit",
-      "lesson": 6,
+      "lesson": 7,
       "key": "2:tricky-words-could-would-should",
       "title": "Tricky words: could, would, should",
       "grade": "2"

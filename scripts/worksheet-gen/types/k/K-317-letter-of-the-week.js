@@ -87,6 +87,8 @@ function askBank(bank, loc) {
   const level = bank.level === 'sound' ? 'sound' : 'letter';
   const firstOf = (x) => (level === 'sound' ? x.graphemes[0] : [...x.word.toLocaleLowerCase()][0]);
   const U7 = unheardMap(), silent = new RegExp(((U7._silentStart || {})[loc]) || '^$', 'u');
+  // (sound fix 2026-12-16: a spare that begins with the letter but not its sound stays in the list — the draw is kept byte for
+  // byte — and is swapped off the page after the draw by deaf(), like every word of the block)
   const heardAt0 = (x, L) => firstOf(x) === L && !silent.test(x.word.toLocaleLowerCase()) && !['all', 'initial'].includes((((U7[loc] || {})[L]) || {})[x.word]);
   const all = [];
   for (const b of bank.letters || []) for (const x of [...(b.items || []), ...(b.foils || [])]) if (x && x.word && Array.isArray(x.graphemes) && ok(x) && !all.some((y) => y.word === x.word)) all.push(x);
@@ -113,10 +115,33 @@ function unheardMap() {
   return (_unheardMap = platform.exists(f) ? platform.readJson(f) : {});
 }
 /** the letter L is not heard in item's word where the page looks: at the start ('initial') or inside ('inner') */
-function deaf(item, L, where) {
+function deafListed(item, L, where) {
   if (_uRead || !item || !item.word) return false;
   const m = ((unheardMap()[_uLoc] || {})[L] || {})[item.word];
   return m === 'all' || (m === 'initial' && where === 'initial');
+}
+// (sound fix 2026-12-16) the letter-initial FOILS of K-325 L3 ("the sound in the middle, not at the start") keep the round-7
+// list only (deafListed): a word like «ear» there is no wrong answer — it has no e sound in the middle either
+function deaf(item, L, where) {
+  if (_uRead || !item || !item.word) return false;
+  if (deafListed(item, L, where)) return true;
+  // (sound fix 2026-12-16, lib/first-sound.js) a word that BEGINS with the letter but not with its sound — en arm / owl /
+  // oven on A / O, fr short on S, a pair page's oil on «A or O?» — is no word for that letter's start (en de es fr it)
+  return where === 'initial' && beginsWithLetter(item, L) && FS.wrongStart(item.word, L, _uLoc) === true;
+}
+const FS = require('../../lib/first-sound.js');
+const beginsWithLetter = (item, L) => (Array.isArray(item.graphemes) && item.graphemes[0] === L) || fold(item.word).startsWith(L);
+/**
+ * (sound fix 2026-12-16) a foil that a child who JUDGES BY SOUND would also circle: on a page that asks for the start
+ * (hitPos initial / any), a foil that begins with the letter's sound (en car on K, fr eau on O); on a page that asks for the
+ * middle or the end (K-325), a foil that carries the letter's sound there spelled another way (en fox on K, es pez on S,
+ * de Hund on T). Swapped after the draw like round 7 (pickFoils), so a page that drew none keeps its draw byte for byte.
+ */
+function soundFoil(item, L, hitPos) {
+  if (_uRead || !item || !item.word) return false;
+  const pos = hitPos || 'initial';
+  if ((pos === 'initial' || pos === 'any') && FS.soundsLike(item.word, L, _uLoc)) return true;
+  return pos !== 'initial' && FS.carriesSound(item.word, L, _uLoc);
 }
 /** a hit: heard at the start (an initial hit, or an 'any' hit that begins with the letter), else inside */
 const deafHit = (item, L, hitPos) => deaf(item, L, hitPos === 'initial' || (hitPos === 'any' && (item.graphemes || [])[0] === L) ? 'initial' : 'inner')
@@ -239,16 +264,16 @@ function huntKinds(face, block, d, level, hitPos) {
   const L = block.L, policy = cfg.foilPolicy || 'any';
   const isH = (i) => items.includes(i) && isHit(i, L, level, hitPos) && !deafHit(i, L, hitPos);
   const medial = (i) => i.graphemes.indexOf(L) < i.graphemes.length - 1;
-  const clean = (x) => foilsAll.includes(x) && !fold(x.word).includes(L);
+  const clean = (x) => foilsAll.includes(x) && !fold(x.word).includes(L) && !soundFoil(x, L, hitPos);   // (sound fix 2026-12-16)
   const first = (x) => [...x.word.toLocaleLowerCase()][0];
   const is = {
     hit: isH,
     'hit-medial': (i) => isH(i) && medial(i),
     foil: policy === 'avoid' ? (x) => clean(x) && (block.avoid || []).includes(first(x))
-      : policy === 'initial' ? (i) => items.includes(i) && i.graphemes[0] === L && i.graphemes.indexOf(L, 1) < 0 && [...fold(i.word)].filter((c) => c === L).length === 1 && !deaf(i, L, 'initial')
+      : policy === 'initial' ? (i) => items.includes(i) && i.graphemes[0] === L && i.graphemes.indexOf(L, 1) < 0 && [...fold(i.word)].filter((c) => c === L).length === 1 && !deafListed(i, L, 'initial')
         : clean,
     'foil-pair': (x) => clean(x) && first(x) === block.pair,
-    'foil-carrier': (i) => items.includes(i) && i.graphemes.indexOf(L) > 0,
+    'foil-carrier': (i) => items.includes(i) && i.graphemes.indexOf(L) > 0 && !soundFoil(i, L, hitPos),
     'foil-other': (x) => clean(x) && first(x) !== block.pair,
   };
   const kindOf = (c) => {
@@ -301,7 +326,8 @@ function swapRetiredUnit(list, pool, ok, used) {
 }
 function isHit(item, L, level, hitPos) {
   const first = level === 'sound' ? item.graphemes[0] : [...item.word.toLocaleLowerCase()][0];
-  if (hitPos === 'initial') return first === L;
+  // (sound fix 2026-12-16) fr: é, è, ê are the letter e — éléphant, étoile begin with e and with its sound (lib/first-sound.js)
+  if (hitPos === 'initial') return first === L || (_uLoc === 'fr' && L === 'e' && level !== 'sound' && /^[éèê]$/.test(first));
   if (hitPos === 'final') return finalOnly(item.graphemes, L);
   if (hitPos === 'medial') return medialOnly(item.graphemes, L);
   const at = item.graphemes.indexOf(L);
@@ -330,10 +356,34 @@ function pickHits(rng, block, cfg, level) {
   return swapDeaf(hits, cand.concat(sp), () => true, (x) => deafHit(x, block.L, cfg.hitPos || 'initial'), new Set(hits.map((x) => x.word)));
 }
 function pickFoils(rng, block, cfg, hits) {
-  const got = pickFoils0(rng, block, cfg, hits), L = block.L;   // round 10b: a foil never carries the page's sound
-  if (!got.some((x) => foilSounds(x, L))) return got;
-  const pool = (cfg.foilPolicy === 'initial' ? block.items.filter((i) => i.graphemes[0] === L && i.graphemes.indexOf(L, 1) < 0) : block.foils.filter((f) => !fold(f.word).includes(L)));
-  return swapFoils(got, pool, L, new Set([...hits, ...got].map((x) => x.word)));
+  let got = pickFoils0(rng, block, cfg, hits);
+  const L = block.L;   // round 10b: a foil never carries the page's sound
+  if (got.some((x) => foilSounds(x, L))) {
+    const pool = (cfg.foilPolicy === 'initial' ? block.items.filter((i) => i.graphemes[0] === L && i.graphemes.indexOf(L, 1) < 0) : block.foils.filter((f) => !fold(f.word).includes(L)));
+    got = swapFoils(got, pool, L, new Set([...hits, ...got].map((x) => x.word)));
+  }
+  // (sound fix 2026-12-16) a foil a child judging by sound would also circle → the first word of the SAME kind (the pair
+  // letter's, an avoid letter's, a carrier, the letter-initial list) that is not one, in list order (no rng)
+  const bad = (x) => soundFoil(x, L, cfg.hitPos) || foilSounds(x, L);
+  // … and a word the draw took twice (a redraw's lists can hold it twice) leaves the same way: a page never shows one twice
+  const twice = (x, i) => got.findIndex((y) => y.word === x.word) !== i;
+  if (!got.some((x, i) => bad(x) || twice(x, i))) return got;
+  const clean = block.foils.filter((f) => !fold(f.word).includes(L));
+  const first = (x) => [...x.word.toLocaleLowerCase()][0];
+  const used = new Set([...hits, ...got].map((x) => x.word));
+  return got.map((x, i) => {
+    if (!bad(x) && !twice(x, i)) return x;
+    const carrier = block.items.includes(x);
+    const pool = cfg.foilPolicy === 'initial' ? block.items.filter((i) => i.graphemes[0] === L && i.graphemes.indexOf(L, 1) < 0 && !deafListed(i, L, 'initial'))
+      : carrier ? block.items.filter((i) => i.graphemes.indexOf(L) > 0)
+        : cfg.foilPolicy === 'avoid' ? clean.filter((f) => (block.avoid || []).includes(first(f)))
+          : cfg.foilPolicy === 'pair-noninitial' ? clean.filter((f) => (first(f) === block.pair) === (first(x) === block.pair))
+            : clean;
+    const r = pool.find((y) => !bad(y) && !used.has(y.word));
+    if (!r) throw new Error(`K-317: no foil left that does not sound like ${L}, to replace "${x.word}" (refuse)`);
+    used.add(r.word);
+    return r;
+  });
 }
 function pickFoils0(rng, block, cfg, hits) {
   const L = block.L;
@@ -349,7 +399,7 @@ function pickFoils0(rng, block, cfg, hits) {
     const usedW = new Set(hits.map((x) => x.word));
     const pool = block.items.filter((i) => i.graphemes[0] === L && i.graphemes.indexOf(L, 1) < 0 && [...fold(i.word)].filter((c) => c === L).length === 1 && !usedW.has(i.word));
     const got = want(pool, nFoils, 'letter-initial');   // round 7: the letter heard at the start of every one
-    return swapDeaf(got, pool, () => true, (x) => deaf(x, L, 'initial'), new Set([...hits, ...got].map((x) => x.word)));
+    return swapDeaf(got, pool, () => true, (x) => deafListed(x, L, 'initial'), new Set([...hits, ...got].map((x) => x.word)));
   }
   if (policy === 'avoid') return want(clean.filter((f) => (block.avoid || []).includes([...f.word.toLocaleLowerCase()][0])), nFoils, `avoid-initial (${(block.avoid || []).join('/')})`);
   if (policy === 'pair-noninitial') {
@@ -586,10 +636,19 @@ module.exports = {
       const alpha = alphabets[loc] || alphabets.en;
       for (const x of [a, b]) if (!alpha.includes(x)) throw new Error(`K-317: pair letter "${x}" is not in the ${loc} alphabet`);
       const aItems = block.items.filter((i) => isHit(i, a, level, 'initial'));
-      const bItems = block.foils.filter((f) => !fold(f.word).includes(a) && (level === 'sound' && f.graphemes ? f.graphemes[0] === b : [...f.word.toLocaleLowerCase(loc)][0] === b));
+      let bItems = block.foils.filter((f) => !fold(f.word).includes(a) && (level === 'sound' && f.graphemes ? f.graphemes[0] === b : [...f.word.toLocaleLowerCase(loc)][0] === b));
       const [na, nb] = p.split;
+      // (sound fix 2026-12-16) a b-word that begins with b but not with its sound (en «A or O?» oil, owl, oven) leaves for
+      // the first word of the list heard as b — then, when the list runs out, the b letter's OWN words (its block's items
+      // that begin with b's sound and never write a — the face's own rule)
+      const deafA = (x) => deaf(x, a, 'initial'), deafB = (x) => deaf(x, b, 'initial');
+      const bBlock = (askBank(mergedBank(loc), loc).letters || []).find((x) => x.L === b);   // the b letter's block wherever it lives (a published page reads the published bank, which may not hold b), ask-guarded like the page
+      const bSpare = bBlock ? bBlock.items.filter((i) => isHit(i, b, level, 'initial') && !fold(i.word).includes(a) && !bItems.some((y) => y.word === i.word)) : [];
+      // a list too short for the page (live «O or A?» en, 2026-12-16: it drew arm, oven, owl, airplane) takes its b words
+      // heard as b first; a page whose list is long enough draws exactly as before
+      if (bItems.length < nb + (p.legend ? 1 : 0)) bItems = bItems.concat(bSpare.filter((i) => !deafB(i)));
       if (aItems.length < na) throw new Error(`K-317: letter ${a} has ${aItems.length} initial items < ${na}`);
-      if (bItems.length < nb) throw new Error(`K-317: pair letter ${b} has ${bItems.length} initial foils < ${nb}`);
+      if (bItems.length < nb) throw new Error(`K-317: pair letter ${b} has ${bItems.length} initial foils < ${nb} (${bItems.map((x) => x.word).join(", ")})`);
       // Level Set L1: a KEY picture per letter (a legend row), never one of the cards
       let legend = '', legendOf = null, legKeys = null;
       let aPool = aItems, bPool = bItems;
@@ -606,9 +665,8 @@ module.exports = {
       // (round 7) the same draw; a word whose first letter is not heard is swapped after it (no rng)
       const sa0 = rng.sample(aPool, na), sb0 = rng.sample(bPool, nb);
       const usedP = new Set([...sa0, ...sb0].map((x) => x.word));
-      const deafA = (x) => deaf(x, a, 'initial'), deafB = (x) => deaf(x, b, 'initial');
-      const sa = swapDeaf(sa0, aPool, () => true, deafA, usedP), sb = swapDeaf(sb0, bPool, () => true, deafB, usedP);
-      if (legendOf) legend = legendOf(...swapDeaf([legKeys[0]], aItems, () => true, deafA, usedP), ...swapDeaf([legKeys[1]], bItems, () => true, deafB, usedP));
+      const sa = swapDeaf(sa0, aPool, () => true, deafA, usedP), sb = swapDeaf(sb0, bPool.concat(bSpare.filter((i) => !bItems.includes(i))), () => true, deafB, usedP);
+      if (legendOf) legend = legendOf(...swapDeaf([legKeys[0]], aItems, () => true, deafA, usedP), ...swapDeaf([legKeys[1]], bItems.concat(bSpare.filter((i) => !bItems.includes(i))), () => true, deafB, usedP));
       let cards = rng.shuffle([
         ...sa.map((i) => ({ ...i, answer: a, _kind: 'a' })),
         ...sb.map((f) => ({ ...f, graphemes: f.graphemes || [...f.word.toLocaleLowerCase(loc)], answer: b, _kind: 'b' })),
@@ -849,7 +907,8 @@ module.exports = {
               if (unitFoilPolicy === 'components' && ![...unit].every((ch) => nfd(word).includes(ch))) fails.push(`card ${i + 1}: foil "${word}" does not carry every letter of ${unit}`);
             }
           } else {
-            const derived = scope === 'initial' ? first === L
+            // (2026-12-16) fr: é, è, ê begin with the letter e (isHit)
+            const derived = scope === 'initial' ? (first === L || (String(lang).slice(0, 2) === 'fr' && L === 'e' && level !== 'sound' && /^[éèê]$/.test(first)))
               : scope === 'final' ? (g.length > 1 && g[g.length - 1] === L && g.indexOf(L) === g.length - 1)
                 : scope === 'medial' ? (g.length > 2 && g[0] !== L && g[g.length - 1] !== L && g.includes(L)) : at > 0;
             if (derived !== stamped) fails.push(`card ${i + 1}: "${word}" stamped hit=${stamped ? 1 : 0} but ${scope === 'initial' ? 'begins with ' + first : 'letter at ' + at}`);

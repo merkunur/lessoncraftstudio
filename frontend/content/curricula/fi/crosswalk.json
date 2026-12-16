@@ -56,6 +56,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:which-holds-more": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:patterns": {
    "rows": [
     {
@@ -64,6 +68,10 @@
      "grade": "1-2"
     }
    ],
+   "by": "authored"
+  },
+  "K:count-to-30": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:one-to-one": {
@@ -197,6 +205,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:name-the-coins": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:count-sides": {
    "rows": [
     {
@@ -281,6 +293,10 @@
    ],
    "by": "authored"
   },
+  "K:my-day": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:tally-marks": {
    "rows": [
     {
@@ -338,6 +354,10 @@
      "grade": "1-2"
     }
    ],
+   "by": "authored"
+  },
+  "K:name-solid-shapes": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:combine-groups": {
@@ -1878,6 +1898,10 @@
    ],
    "by": "authored"
   },
+  "3:liquid-volume-or-weight": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:kilometres-and-metres": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2336,6 +2360,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:letter-or-word": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:write-for-a-reason": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:spoken-written-words": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2357,6 +2389,10 @@
      "grade": "1-2"
     }
    ],
+   "by": "authored"
+  },
+  "K:same-or-different-words": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:how-many-words": {
@@ -2431,7 +2467,15 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:two-words-make-one": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:onset-rime-blend": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:push-the-sounds": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -2463,6 +2507,10 @@
      "grade": "1-2"
     }
    ],
+   "by": "authored"
+  },
+  "K:label-first-sounds": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:category-odd-one-out": {
@@ -2539,6 +2587,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:problem-and-solution": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:story-questions": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2563,6 +2615,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:choose-a-book-and-read": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:whole-body-listening": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2572,6 +2628,10 @@
    "by": "authored"
   },
   "K:talk-rules": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:voice-that-fits": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -2596,6 +2656,10 @@
    "by": "authored"
   },
   "K:describe-and-say-more": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:my-new-words": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -2746,6 +2810,10 @@
    ],
    "by": "authored"
   },
+  "K:say-it-right": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:word-parts-s-un-less": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2763,6 +2831,10 @@
    "by": "authored"
   },
   "K:words-one-letter-apart": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:spell-blend-words": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -2884,6 +2956,14 @@
    "by": "authored"
   },
   "K:authors-chair-add-detail": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:share-and-celebrate": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:class-thank-you-note": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4367,6 +4447,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:word-partners-in-a-text": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:dictionary-glossary": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4392,6 +4476,10 @@
    "by": "authored"
   },
   "3:connections-self-text-world": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:read-mark-and-fix": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4679,6 +4767,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:pronoun-cases": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:homophones": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4736,6 +4828,10 @@
    "by": "authored"
   },
   "3:story-endings": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:write-poems-with-craft": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4799,6 +4895,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:rhyme-scheme-and-sound-devices": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:poem-rhyme-simile-repetition": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4827,7 +4927,15 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:first-or-third-person": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:literal-nonliteral": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:authors-tools": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4874,7 +4982,15 @@
    ],
    "by": "authored"
   },
+  "K:light-helps-us-see": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:safe-scientists": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:scientist-tools": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4963,6 +5079,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:we-found-out": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:animal-groups-homes": {
    "rows": [
     {
@@ -5043,6 +5163,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:uses-of-rocks-soil-water": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:inventions-and-scientists": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5068,6 +5192,10 @@
    "by": "authored"
   },
   "K:compare-ramps": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:magnets-push-and-pull": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -5202,6 +5330,10 @@
      "grade": "3-6"
     }
    ],
+   "by": "authored"
+  },
+  "1:life-cycles-bird-mammal-fish": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "1:plant-parts": {
@@ -5391,11 +5523,19 @@
    ],
    "by": "authored"
   },
+  "1:sort-by-property": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:soil-detectives": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "1:rocks-soil-water-uses": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:puddle-to-ocean": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -5669,6 +5809,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:reduce-reuse-recycle-replant": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:moon-phases": {
    "rows": [
     {
@@ -5821,6 +5965,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:drought-and-flood": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:habitat-change": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5963,6 +6111,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:texas-fossils": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:variation-in-a-group": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5991,6 +6143,10 @@
    "by": "authored"
   },
   "K:land-and-water": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:what-is-this-place-like": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6045,6 +6201,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:solve-it-in-six-steps": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:choosing-one-thing": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6082,6 +6242,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:pretend-bakery": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:community-helpers": {
    "rows": [
     {
@@ -6108,11 +6272,19 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:our-two-flags": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:the-two-pledges": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:patriotic-holidays": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:helped-shape-texas": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6265,7 +6437,15 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:choices-when-we-buy": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:us-symbols": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:symbols-of-texas-and-the-us": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6340,6 +6520,10 @@
    "by": "authored"
   },
   "2:places-change": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:people-change-the-land": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6438,6 +6622,10 @@
    "by": "authored"
   },
   "2:symbols-of-freedom": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:individualism-and-inventiveness": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6560,6 +6748,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:people-goods-ideas-move": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:communities-meet-needs": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6573,6 +6765,10 @@
    "by": "authored"
   },
   "3:living-with-the-land": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:adapt-or-modify": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6629,6 +6825,10 @@
    "by": "authored"
   },
   "3:community-builders": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:why-communities-formed": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6728,6 +6928,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:writers-artists-heritage": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:citizens-take-part": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6802,6 +7006,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:germs-spread-vaccines-help": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:what-makes-a-grown-up-trusted": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6811,6 +7019,10 @@
    "by": "authored"
   },
   "K:keep-away-from-harmful-things": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:sharp-and-dangerous-things": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6826,6 +7038,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:everyone-learns-their-way": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:making-a-new-friend": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6835,6 +7051,14 @@
    "by": "authored"
   },
   "K:bullying-say-stop-help-tell": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:screen-feels-bad-get-help": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:digital-tools-safely": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6851,6 +7075,10 @@
      "grade": "1-2"
     }
    ],
+   "by": "authored"
+  },
+  "K:foods-that-help-me-grow": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:water-and-just-right-portions": {
@@ -6903,6 +7131,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:poisoning-look-get-help": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:medicine-safety": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6928,6 +7160,10 @@
    "by": "authored"
   },
   "1:say-no-go-tell": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:online-feels-wrong-get-help": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6998,6 +7234,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:health-messages-in-media": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:common-food-allergies": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7060,6 +7300,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:protect-five-senses": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:asthma-diabetes-epilepsy": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7109,6 +7353,10 @@
    "by": "authored"
   },
   "2:medicines-and-saying-no": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:poisoning-what-to-do": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -7232,6 +7480,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:say-no-to-unhealthy-eating": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:parts-of-wellness": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7241,6 +7493,10 @@
    "by": "authored"
   },
   "3:when-to-get-care": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:signs-of-poisoning": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -7265,6 +7521,10 @@
    "by": "authored"
   },
   "3:your-growing-brain": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:four-body-systems": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -7344,11 +7604,19 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:harm-to-mental-social-health": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:friends-pressure-say-no": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:kind-words-online": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:respond-to-bullying": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -7649,6 +7917,22 @@
    "by": "authored"
   },
   "K:plan-do-review": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:keep-trying": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:feelings-and-what-helps": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:solve-a-toy-problem": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:put-materials-back": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   }

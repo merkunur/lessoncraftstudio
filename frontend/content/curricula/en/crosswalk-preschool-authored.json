@@ -670,6 +670,216 @@
     }
    ],
    "why": "Keeping the talking-circle rules (listen, look at the one who talks, raise a hand and wait for a turn, do not talk over a friend) in a real talk follows and uses conversational rules (P-LC 4)."
+  },
+  "K:keep-trying": {
+   "rows": [
+    {
+     "id": "P-ATL 7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Trying again another way when the tower falls, and saying \"Not yet.\" instead of \"I give up.\", is the P-ATL 7 indicator of persisting with a difficult task."
+  },
+  "K:put-materials-back": {
+   "rows": [
+    {
+     "id": "P-ATL 3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Putting each material back in its labeled bin at clean-up and carrying scissors with the points down is the P-ATL 3 goal of handling and caring for classroom materials."
+  },
+  "K:feelings-and-what-helps": {
+   "rows": [
+    {
+     "id": "P-SE 6",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-SE 8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Naming how two children feel about the same moment and why is the P-SE 6 indicator of recognizing emotions in others; choosing what helps with a big feeling readies managing one's own emotions (P-SE 8), practiced in the calm-down routine."
+  },
+  "K:solve-a-toy-problem": {
+   "rows": [
+    {
+     "id": "P-SE 5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing and acting out a fair way when two children want one toy (take turns, a sand timer, ask an adult) is the P-SE 5 indicator of using basic problem-solving skills to resolve a conflict."
+  },
+  "K:voice-that-fits": {
+   "rows": [
+    {
+     "id": "P-LC 4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Using a whisper, an inside or an outside voice and a greeting that fits the listener is the P-LC 4 indicator of using social rules of communication."
+  },
+  "K:say-it-right": {
+   "rows": [
+    {
+     "id": "P-LC 5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Saying plurals (mice, feet), the past tense (jumped) and pronouns (her, they) in whole sentences after the teacher is the P-LC 5 indicator of using increasingly complex grammar."
+  },
+  "K:same-or-different-words": {
+   "rows": [
+    {
+     "id": "P-LIT 1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling whether two spoken words are the same or differ in one sound is an awareness that words are made of smaller sounds (P-LIT 1)."
+  },
+  "K:two-words-make-one": {
+   "rows": [
+    {
+     "id": "P-LIT 1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Putting two spoken words together into a compound word is the P-LIT 1 indicator of combining parts of words."
+  },
+  "K:push-the-sounds": {
+   "rows": [
+    {
+     "id": "P-LIT 1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Blending sounds into a word and pushing one counter for each sound of a short word is the P-LIT 1 awareness of the smallest sounds of words."
+  },
+  "K:write-for-a-reason": {
+   "rows": [
+    {
+     "id": "P-LIT 6",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-LIT 2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Writing a card, a sign, a list or a label with marks or letters is P-LIT 6 (writes for a variety of purposes); starting at the green dot and going left to right, top to bottom, is the P-LIT 2 rule of how print works."
+  },
+  "K:class-thank-you-note": {
+   "rows": [
+    {
+     "id": "P-LIT 6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Giving an idea for a class note and seeing the teacher write and change it is writing for a purpose with adult support (P-LIT 6)."
+  },
+  "K:label-first-sounds": {
+   "rows": [
+    {
+     "id": "P-LIT 3",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-LIT 6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Writing the letter of a word's first sound as a label joins a letter to its sound (P-LIT 3) and uses letters to write (P-LIT 6)."
+  },
+  "K:count-to-30": {
+   "rows": [
+    {
+     "id": "P-MATH 1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting aloud to 20 and then to 30 with the class, and counting on from 11, is the P-MATH 1 indicator of knowing the number names and the count sequence."
+  },
+  "K:which-holds-more": {
+   "rows": [
+    {
+     "id": "P-MATH 8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Pouring and telling which container holds more, then ordering three, compares objects by an attribute (capacity), the P-MATH 8 goal."
+  },
+  "K:pretend-bakery": {
+   "rows": [
+    {
+     "id": "P-ATL 13",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Taking a role in the class bakery and acting out buying and paying is the P-ATL 13 indicator of using imagination in play with others."
+  },
+  "K:digital-tools-safely": {
+   "rows": [
+    {
+     "id": "P-PMP 6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling a grown-up when something scary pops up on a screen is a personal safety routine (P-PMP 6); naming the tools and the tablet steps go beyond the goal."
+  },
+  "K:we-found-out": {
+   "rows": [
+    {
+     "id": "P-SCI 4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Looking up a class question with the teacher and drawing what we found out is the P-SCI 4 indicator of gathering information to answer a question."
+  },
+  "K:write-my-name": {
+   "rows": [
+    {
+     "id": "P-LIT 6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Tracing, copying and then writing one's own name, from scribbles and mock letters to letters, is the P-LIT 6 indicator of writing one's name."
+  },
+  "K:me-and-a-friend": {
+   "rows": [
+    {
+     "id": "P-SE 9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling and drawing how one is like a friend and how one is different (hair, clothes, the language one speaks at home, breakfast) recognizes oneself as a unique individual (P-SE 9)."
+  },
+  "K:my-new-words": {
+   "rows": [
+    {
+     "id": "P-LC 6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the picture of a new word from the read-aloud, saying a sentence with it and using it in play is the P-LC 6 indicator of understanding and using a wide variety of words."
+  },
+  "K:scientist-tools": {
+   "rows": [
+    {
+     "id": "P-SCI 1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Looking at a leaf through a hand lens, weighing two things on a balance and choosing the tool for a question is the P-SCI 1 indicator of observing and describing with tools."
+  },
+  "K:name-solid-shapes": {
+   "rows": [
+    {
+     "id": "P-MATH 9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Naming a sphere, a cube, a cylinder and a cone and matching each to a ball, a number cube, a can and a party hat is the P-MATH 9 indicator of identifying and describing shapes."
   }
  }
 }

@@ -180,6 +180,7 @@
       "strand": "Logical Reasoning",
       "types": [
         "sorting-categories",
+        "matching",
         "logic-puzzles",
         "visual-logic"
       ]

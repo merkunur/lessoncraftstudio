@@ -6,3 +6,4 @@ module.exports = makeT1Type({
   difficulty: { 1: {}, 2: {}, 3: {} },
   i18n: { en: { title: "When to Get Health Care", instruction: "Read each problem. Circle the care it needs." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, "G3-806"));

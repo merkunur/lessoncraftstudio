@@ -188,20 +188,20 @@ module.exports = {
     },
     'K:listen-and-follow-directions#p-clothes': {
       title: 'Clothes: Listen and Color',
-      objective: 'Children listen to a spoken direction once, with color, size, and position words, and carry it out: one step at a time at first, then two steps.',
+      objective: 'Children listen to a spoken direction once, with color, size, and position words, and carry it out: one step at a time at first, then two and three steps. They learn the words of page directions: draw a line under, draw a circle around, put an X on.',
       routine: 'Lay real clothes on the rug (a hat, a sock, a mitten, a scarf) and play Listen and Do: "Put the hat on the chair." "Give the blue sock to a friend, then sit down." Say each direction one time, slowly; children wait until you finish, then do it. Make it harder with big and small or a second step. Then a child gives a direction to the group.',
       week: [
         'Listen and Do with real clothes: "Put the hat on your head." Say it once; wait, then do.',
         'Two steps: "Pick up the sock, then put it in the basket." Children do both steps in order.',
-        'Big or small: "Give me the big mitten." Children choose by size and by color.',
-        'Partner turn: one child says a direction about a piece of clothing; the partner does it.',
-        'Listen and Color page: hear each direction once, color the piece, then color a star.',
+        'Listen and Color, Level 1: hear each direction once, color the piece, then color a star.',
+        'Page words: a line under, a circle around, an X on. Level 2 page with big and small.',
+        'Three steps: color, mark, color. Level 3 page: two directions of three steps each.',
       ],
-      check: 'Carries out a direction of one or two steps heard once',
+      check: 'Carries out a direction of one, two or three steps heard once',
       note: {
         mistake: 'Children start coloring before the direction ends, or color every piece. Many remember the color but not the piece, or do only the last of two steps. Some watch a friend instead of listening.',
         words: 'Say: "Listen to the whole direction. I say it one time. Then do just what you hear." Ask: "What will you color? Which color?" On Listen and Color: Clothes, name the crayon colors and the clothes first, then read each direction once from the teacher page ("Color the sunglasses red."); children color, then color a star.',
-        watch: 'The easy page has five pieces of clothing and four one-step directions on the teacher page; one piece is never named, so a child who colors everything did not listen for the piece. Do not show the color; let the children listen. Note on the checklist who waits for the whole direction and who needs it said again.',
+        watch: 'The Level 1 page has five pieces of clothing and four one-step directions on the teacher page; one piece is never named, so a child who colors everything did not listen for the piece. The Level 2 page uses the words of page directions (draw a line under, a circle around, an X on) with big and small; the Level 3 page gives two directions of three steps each. Do not show the color. Note who waits for the whole direction and who needs it said again.',
       },
     },
     'K:describe-and-say-more#p-zoo': {

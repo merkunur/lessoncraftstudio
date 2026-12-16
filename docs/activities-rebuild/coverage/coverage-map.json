@@ -3118,7 +3118,7 @@
     {
       "tp": "1:food-groups",
       "grade": "1",
-      "skill": "Sort foods into the four food groups",
+      "skill": "Sort foods into food groups: fruits, vegetables, grains, and protein foods",
       "code": "HEALTH:nutrition",
       "strand": "Health",
       "worksheets": [
@@ -5701,7 +5701,7 @@
     {
       "tp": "3:cursive-sentences",
       "grade": "3",
-      "skill": "Trace and copy a sentence in joined (cursive) handwriting",
+      "skill": "Trace, copy and then write one's own answers in complete sentences in cursive, joining the letters of each word and leaving a space between words",
       "code": "HANDWRITING",
       "strand": "Handwriting",
       "worksheets": [

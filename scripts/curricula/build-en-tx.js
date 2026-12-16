@@ -123,6 +123,119 @@ function pdfStatements(doc, rawSections, problems) {
   }
   return { statements: out, joined };
 }
+/**
+ * TX-C1 (2026-12-15): the Texas Prekindergarten Guidelines (TEA, 2022 revision, in effect from 2023-24), the
+ * framework a Texas pre-K teacher works to; grade P. Read from the Agency's PK4 streamlined PDF itself (the outcomes
+ * for children up to 60 months, the year before kindergarten; the PK3 outcomes, up to 48 months, are left out).
+ * The document says how it numbers: "Student age is identified by PK4 … Learning domains are indicated with Roman
+ * numerals. Within each domain, separate skills are listed with an alphabetic indicator. Under each skill, the
+ * outcomes are then numbered sequentially." Self-Regulation alone has subskills (1. Behavior Control …), its
+ * outcomes lettered under them (PK4.I.B.1.a). Nodes, ids as printed:
+ *   PK4.I        a domain   (kind domain)     "Social and Emotional Development"
+ *   PK4.I.A      a skill    (kind strand)     "Self-Concept"
+ *   PK4.I.B.1    a subskill (kind strand)     "Behavior Control"
+ *   PK4.I.A.1    an outcome (kind standard)   "Child is aware of where own body is in space …"
+ * Checks: the PDF's title and its author (the Agency) in the document's own data and on the cover; the ten domains
+ * of the table of contents each found as a domain heading in the body, in order; every outcome printed between its
+ * own domain's heading and the next; every skill's heading printed before its first outcome; skills A, B, C …,
+ * subskills 1, 2, 3 … and outcomes 1, 2, 3 … (a, b, c …) run without a gap; every code printed once.
+ */
+const TXPREK = { key: 'tx-prek', short: 'Texas PreK Guidelines', subject: 'preschool', file: '2022-texas-prekindergarten-guidelines-pk4-streamlined.pdf',
+  url: 'https://tea.texas.gov/sites/default/files/2022-texas-prekindergarten-guidelines-pk4-streamlined.pdf',
+  publisherPage: 'https://tea.texas.gov/academics/early-childhood-education/texas-prekindergarten-guidelines', accessed: '2026-12-15',
+  title: '2022 Texas Prekindergarten Guidelines (PK4)', year: '2022', publisher: 'Texas Education Agency',
+  citation: 'Texas Education Agency. 2022. 2022 Texas Prekindergarten Guidelines, PK4 Streamlined Version. Austin, TX.' };
+const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
+async function buildTxPrek(problems) {
+  const P = (m) => problems.push('tx-prek: ' + m);
+  const buf = await fetchRaw(REG, TXPREK.file, TXPREK.url);
+  const raw = pdfText(REG, TXPREK.file).replace(/‐/g, '-');
+  const bin = buf.toString('latin1');
+  // what the document says of itself: its title on the cover, and the Agency as its author in its own data
+  if (!/^2022 Texas Prekindergarten Guidelines PK4 Streamlined Version\s/.test(raw)) P('the cover does not read "2022 Texas Prekindergarten Guidelines PK4 Streamlined Version"');
+  if (!/\/Author\(Texas Education Agency\)/.test(bin) || !/<dc:creator>\s*<rdf:Seq>\s*<rdf:li>Texas Education Agency<\/rdf:li>/.test(bin)) P('the PDF does not name the Texas Education Agency as its author');
+  if (!/\/Title\(2022 Texas Prekindergarten Guidelines PK4 Streamlined\)/.test(bin)) P('the PDF\'s own title is not "2022 Texas Prekindergarten Guidelines PK4 Streamlined"');
+  if (!/Outcomes are numbered in the following manner/.test(raw)) P('the PDF no longer says how its outcomes are numbered');
+  // the table of contents: the ten domains, in order
+  const toc = raw.slice(raw.indexOf('Domains and Skills'), raw.indexOf('Appendix |'));
+  const tocDomains = [...toc.matchAll(/\b([IVX]+)\.\s+([A-Z][A-Za-z :]+?)\s*\|\s*\d+/g)].map((m) => [m[1], m[2].trim()]);
+  if (tocDomains.map((d) => d[0]).join(' ') !== ROMAN.join(' ')) P('the table of contents lists the domains ' + tocDomains.map((d) => d[0]).join(' '));
+  // each domain's heading in the body ("I. Social and Emotional Development Domain"), the first after the contents
+  const bodyFrom = raw.indexOf('Organization of the Prekindergarten Guidelines');
+  const heads = [];
+  for (const [r, name] of tocDomains) {
+    const re = new RegExp('(?:^|[\\n\\f])' + r + '\\. (' + name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '[A-Za-z :]*?) Domain\\n', 'g');
+    re.lastIndex = bodyFrom;
+    const m = re.exec(raw);
+    if (!m) { P('no heading "' + r + '. ' + name + ' … Domain" in the body'); continue; }
+    heads.push({ r, name: m[1], at: m.index });
+  }
+  heads.forEach((h, i) => { if (i && h.at < heads[i - 1].at) P('the heading of domain ' + h.r + ' stands before that of ' + heads[i - 1].r); });
+  // every outcome: its code as printed (one, "PK4.III.D. 1", has a space in it) up to the next bullet; the wording
+  // runs over the following lines until it ends as a sentence
+  const re = /PK4\.([IVX]+)\.([A-Z])\.\s?(\d+)(?:\.([a-z]))?\s+/g;
+  const outs = [];
+  let m;
+  while ((m = re.exec(raw))) {
+    const after = raw.slice(re.lastIndex);
+    const seg = after.slice(0, after.search(/•|$/));
+    let text = '';
+    for (const line of seg.split('\n')) { text += (text ? ' ' : '') + line.trim(); if (/\.$/.test(text)) break; }
+    text = text.replace(/\s+/g, ' ').trim();
+    if (!/^(?:The )?[Cc]hild\b.*\.$/.test(text) || text.length < 25) P(m[0].trim() + ': the wording does not read as an outcome: "' + text.slice(0, 80) + '"');
+    outs.push({ d: m[1], s: m[2], n: m[3], sub: m[4], at: m.index, text });
+  }
+  const nodes = [], seen = new Set();
+  for (const h of heads) nodes.push({ id: 'PK4.' + h.r, f: TXPREK.key, kind: 'domain', grade: 'P', text: h.name });
+  for (const o of outs) {
+    const di = ROMAN.indexOf(o.d);
+    const h = heads.find((x) => x.r === o.d), next = heads[heads.indexOf(h) + 1];
+    if (!h || o.at < h.at || (next && o.at > next.at)) P('PK4.' + o.d + '.' + o.s + '.' + o.n + ' is not printed inside its own domain');
+    const skill = 'PK4.' + o.d + '.' + o.s;
+    if (!seen.has(skill)) {
+      // the skill's heading: the last "B. Self-Regulation" printed before its first outcome
+      const before = raw.slice(h ? h.at : 0, o.at);
+      const hs = [...before.matchAll(new RegExp('(?:^|[\\n\\f])' + o.s + '\\. ([A-Z][A-Za-z ()\\-]+?)(?= \\d\\. | •|\\n)', 'g'))];
+      if (!hs.length) P(skill + ': no heading "' + o.s + '. …" before its first outcome');
+      nodes.push({ id: skill, f: TXPREK.key, kind: 'strand', grade: 'P', parent: 'PK4.' + o.d, text: hs.length ? hs[hs.length - 1][1].trim() : '' });
+      seen.add(skill);
+    }
+    let parent = skill, id = skill + '.' + o.n;
+    if (o.sub) {
+      parent = skill + '.' + o.n; id = parent + '.' + o.sub;
+      if (!seen.has(parent)) {
+        const hs = [...raw.slice(h.at, o.at).matchAll(new RegExp('(?:^|\\n|\\s)' + o.n + '\\. ([A-Z][A-Za-z ]+):', 'g'))];
+        if (!hs.length) P(parent + ': no subskill heading "' + o.n + '. …:" before its first outcome');
+        nodes.push({ id: parent, f: TXPREK.key, kind: 'strand', grade: 'P', parent: skill, text: hs.length ? hs[hs.length - 1][1].trim() : '' });
+        seen.add(parent);
+      }
+    }
+    if (seen.has(id)) { P(id + ' is printed twice'); continue; }
+    seen.add(id);
+    nodes.push({ id, f: TXPREK.key, kind: 'standard', grade: 'P', parent, text: o.text });
+    if (di < 0) P(id + ': not a domain numeral');
+  }
+  // numbering without a gap: skills A, B … per domain; subskills and outcomes 1, 2 … (a, b …) per parent
+  const kids = new Map();
+  for (const n of nodes) { const k = n.parent || 'domains'; if (!kids.has(k)) kids.set(k, []); kids.get(k).push(n.id.split('.').pop()); }
+  for (const [k, list] of kids) {
+    const want = k === 'domains' ? ROMAN : /^[a-z]$/.test(list[0]) ? list.map((_, i) => String.fromCharCode(97 + i)) : /^[A-Z]$/.test(list[0]) ? list.map((_, i) => String.fromCharCode(65 + i)) : list.map((_, i) => String(i + 1));
+    if (list.join(' ') !== want.join(' ')) P(k + ': its list runs ' + list.join(' ') + ' (' + want.join(' ') + ' expected)');
+  }
+  for (const h of heads) if (!nodes.some((n) => n.parent === 'PK4.' + h.r)) P('domain ' + h.r + ' (' + h.name + '): no outcome read');
+  const outcomes = nodes.filter((n) => n.kind === 'standard');
+  const printed = (raw.match(/PK4\.[IVX]+\.[A-Z]\.\s?\d+(?:\.[a-z])?\s/g) || []).length;
+  if (printed !== outcomes.length) P('the PDF prints ' + printed + ' outcome codes, the registry holds ' + outcomes.length);
+  const meta = { key: TXPREK.key, short: TXPREK.short, subject: TXPREK.subject, title: TXPREK.title, publisher: TXPREK.publisher, year: TXPREK.year, officialDocument: TXPREK.url, readFrom: TXPREK.url,
+    publisherPage: TXPREK.publisherPage, accessed: TXPREK.accessed, sha256: sha256(buf), pdfSha256: sha256(buf),
+    version: 'the 2022 revision (in effect from the 2023-24 school year), PK4 streamlined version; the PDF is dated ' + ((/xmp:CreateDate>(\d{4}-\d\d-\d\d)/.exec(bin) || [])[1] || '?'),
+    band: 'the PK4 outcomes (end-of-year expectations for children up to 60 months, the year before kindergarten): grade P; the PK3 outcomes (up to 48 months) are left out',
+    ids: 'the document\'s own outcome codes (PK4.I.A.1; Self-Regulation alone has subskills, PK4.I.B.1.a); a domain is PK4.I, a skill PK4.I.A',
+    citation: TXPREK.citation,
+    checkedAgainstPdf: outcomes.length + ' outcomes in ' + heads.length + ' domains and ' + nodes.filter((n) => n.kind === 'strand').length + ' skills and subskills read from the Agency\'s PDF itself; the title and the Agency as author found in the PDF\'s own data and the title on its cover; the ten domains of the table of contents each found as a heading in the body, in order; every outcome printed inside its own domain; every skill heading printed before its first outcome; every list numbered without a gap; every code printed once' };
+  return { meta, nodes };
+}
+
 /** the same statement in the copy and in the PDF? (a copy writes a knowledge-and-skills statement without its heading) */
 const alike = (kind, copy, pdf) => (kind === 'strand' ? flat(pdf).endsWith(flat(copy)) && flat(copy).length > 20 : flat(pdf) === flat(copy));
 
@@ -236,6 +349,15 @@ const alike = (kind, copy, pdf) => (kind === 'strand' ? flat(pdf).endsWith(flat(
     frameworks.push(meta);
     nodes.push(...mine);
   }
+  // TX-C1 (2026-12-15): the Texas Prekindergarten Guidelines, grade P (buildTxPrek); kept apart from the TEKS lists
+  // below (their own numbering is checked in buildTxPrek) and put after them in the document's order
+  const prek = await buildTxPrek(problems);
+  frameworks.push(prek.meta);
+  // (2026-12-15) a numbered statement with no lettered parts states its expectation itself ("The student is expected
+  // to identify U.S. coins by name …"): it is an objective (kind "expectation"), never a heading; counted on the
+  // checklist pages and in the breadth measure like every lettered expectation
+  const hasKids = new Set(nodes.map((n) => n.parent).filter(Boolean));
+  for (const n of nodes) if (n.kind === 'strand' && !hasKids.has(n.id) && /is expected to \S/.test(n.text)) n.kind = 'expectation';
   const seen = new Set();
   for (const n of nodes) { if (seen.has(n.id)) problems.push('two nodes share the id ' + n.id); seen.add(n.id); }
   for (const n of nodes) if (n.parent && !seen.has(n.parent)) problems.push(n.id + ': parent ' + n.parent + ' is not a node');
@@ -245,12 +367,15 @@ const alike = (kind, copy, pdf) => (kind === 'strand' ? flat(pdf).endsWith(flat(
   const roman = ['i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x', 'xi', 'xii', 'xiii', 'xiv', 'xv'];
   for (const [k, list] of kids) {
     const last = list.map((n) => n.id.split('.').pop());
-    const want = list[0].kind === 'strand' ? last.map((_, i) => String(i + 1)) : list[0].kind === 'standard' ? last.map((_, i) => String.fromCharCode(65 + i)) : last.map((_, i) => roman[i]);
-    const have = list[0].kind === 'strand' ? [...last].sort((a, b) => a - b) : list[0].kind === 'standard' ? [...last].sort() : [...last].sort((a, b) => roman.indexOf(a) - roman.indexOf(b));
+    const numbered = list[0].kind === 'strand' || list[0].kind === 'expectation';
+    const want = numbered ? last.map((_, i) => String(i + 1)) : list[0].kind === 'standard' ? last.map((_, i) => String.fromCharCode(65 + i)) : last.map((_, i) => roman[i]);
+    const have = numbered ? [...last].sort((a, b) => a - b) : list[0].kind === 'standard' ? [...last].sort() : [...last].sort((a, b) => roman.indexOf(a) - roman.indexOf(b));
     if (have.join(' ') !== want.join(' ')) problems.push(k + ': its list runs ' + have.join(' ') + ' (a number or a letter is missing)');
   }
   const order = (n) => [DOCS.findIndex((d) => d.key === n.f), 'K12345'.indexOf(n.grade)];
   nodes.sort((a, b) => { const x = order(a), y = order(b); return x[0] - y[0] || x[1] - y[1] || a.id.localeCompare(b.id, 'en', { numeric: true }); });
+  for (const n of prek.nodes) { if (seen.has(n.id)) problems.push('two nodes share the id ' + n.id); seen.add(n.id); }
+  nodes.push(...prek.nodes);
   const cw = crosswalkFromAuthored(REG, nodes);
   problems.push(...cw.problems);
   for (const m of problems.slice(0, 50)) console.log('FAIL  ' + m);

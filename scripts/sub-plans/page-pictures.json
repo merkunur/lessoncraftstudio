@@ -3950,6 +3950,22 @@
    ],
    "words": []
   },
+  "feelings-k331-4": {
+   "pictures": [
+    "angry",
+    "hammock",
+    "happy",
+    "playground",
+    "rocket",
+    "sad",
+    "scared",
+    "snowman",
+    "surprised",
+    "tired",
+    "wolf"
+   ],
+   "words": []
+  },
   "feelings-k333": {
    "pictures": [
     "content",
@@ -9935,6 +9951,12 @@
    ]
   },
   "maps-g2505-2": {
+   "pictures": [],
+   "words": [
+    "star"
+   ]
+  },
+  "maps-g2505-3": {
    "pictures": [],
    "words": [
     "star"
@@ -17443,13 +17465,6 @@
     "helmet"
    ]
   },
-  "science-match-g2615-3": {
-   "pictures": [],
-   "words": [
-    "dogs",
-    "helmet"
-   ]
-  },
   "science-match-k205": {
    "pictures": [
     "butterfly",
@@ -17586,6 +17601,17 @@
    ],
    "words": []
   },
+  "science-sort-g1206-2": {
+   "pictures": [
+    "cow",
+    "eagle",
+    "horse",
+    "shark",
+    "sheep",
+    "tiger"
+   ],
+   "words": []
+  },
   "science-sort-g1207": {
    "pictures": [
     "baguette",
@@ -17687,17 +17713,6 @@
    ],
    "words": []
   },
-  "science-sort-k201-2": {
-   "pictures": [
-    "ball",
-    "bird",
-    "book",
-    "butterfly",
-    "chair",
-    "rabbit"
-   ],
-   "words": []
-  },
   "science-sort-k202": {
    "pictures": [
     "banana",
@@ -17706,6 +17721,19 @@
     "orange",
     "potato",
     "tomato"
+   ],
+   "words": [
+    "vegetables"
+   ]
+  },
+  "science-sort-k202-2": {
+   "pictures": [
+    "banana",
+    "broccoli",
+    "carrot",
+    "cherry",
+    "lettuce",
+    "pear"
    ],
    "words": [
     "vegetables"
@@ -17831,15 +17859,6 @@
     "house",
     "leaf",
     "sun"
-   ],
-   "words": []
-  },
-  "science-sort-k724": {
-   "pictures": [
-    "coat",
-    "flip-flops",
-    "mittens",
-    "sandals"
    ],
    "words": []
   },

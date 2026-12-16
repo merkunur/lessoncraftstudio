@@ -6,3 +6,4 @@ module.exports = makeT1Type({
   difficulty: { 1: {}, 2: {}, 3: {} },
   i18n: { en: { title: "Quick Choice or Careful Decision?", instruction: "Read each situation. Circle quick choice or careful decision." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, "G3-817"));

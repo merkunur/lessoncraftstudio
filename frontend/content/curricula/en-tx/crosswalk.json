@@ -14,6 +14,11 @@
      "id": "SS.K.3.A",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.V.C.3",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -44,6 +49,11 @@
      "id": "SCI.K.5.C",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.V.D.1",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -59,6 +69,11 @@
      "id": "SCI.K.5.C",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "SCI.1.5.C",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -73,8 +88,34 @@
    ],
    "by": "authored"
   },
+  "K:which-holds-more": {
+   "rows": [
+    {
+     "id": "PK4.V.D.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:patterns": {
-   "none": "repeating and growing picture patterns are not in the Texas mathematics wording for K-5",
+   "rows": [
+    {
+     "id": "PK4.V.E.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:count-to-30": {
+   "rows": [
+    {
+     "id": "PK4.V.A.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "authored"
   },
   "K:one-to-one": {
@@ -103,6 +144,16 @@
      "id": "K.1.G",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.V.A.8",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.V.A.2",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -133,6 +184,21 @@
      "id": "K.1.D",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.V.A.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.V.A.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.V.A.6",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -148,6 +214,11 @@
      "id": "1.2.A",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "PK4.V.A.4",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -158,6 +229,16 @@
      "id": "K.2.C",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.V.A.8",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.V.A.3",
+     "rel": "extends",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -188,6 +269,21 @@
      "id": "K.6.E",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "PK4.V.C.1",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.V.C.4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.V.C.2",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -198,6 +294,21 @@
      "id": "K.2.B",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.V.A.5",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.V.A.6",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.IX.B.1",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -242,6 +353,11 @@
      "id": "K.8.B",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.V.E.2",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -250,6 +366,16 @@
    "rows": [
     {
      "id": "K.9.B",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:name-the-coins": {
+   "rows": [
+    {
+     "id": "K.4",
      "rel": "teaches",
      "grade": "K"
     }
@@ -317,6 +443,21 @@
      "id": "K.5",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "PK4.V.A.5",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.V.A.1",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.IX.B.2",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -332,6 +473,16 @@
      "id": "K.1.F",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.V.B.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.V.A.7",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -347,6 +498,16 @@
      "id": "K.2.F",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.V.A.5",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.V.A.1",
+     "rel": "extends",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -357,12 +518,37 @@
      "id": "ELAR.K.3.C",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.II.D.2",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.V.A.2",
+     "rel": "extends",
+     "grade": "P"
     }
    ],
    "by": "authored"
   },
   "K:days-of-week": {
    "none": "days of the week are not in the Texas mathematics wording",
+   "by": "authored"
+  },
+  "K:my-day": {
+   "rows": [
+    {
+     "id": "PK4.V.D.4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.VII.A.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "authored"
   },
   "K:tally-marks": {
@@ -421,6 +607,16 @@
      "id": "K.1.A",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.V.D.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.VI.A.3",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -456,6 +652,21 @@
      "id": "1.6.C",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "PK4.V.C.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:name-solid-shapes": {
+   "rows": [
+    {
+     "id": "PK4.V.C.1",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -486,6 +697,11 @@
      "id": "K.3.B",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "PK4.V.B.2",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -546,6 +762,11 @@
      "id": "K.1.F",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.V.A.7",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -833,7 +1054,7 @@
     },
     {
      "id": "1.5.D",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1"
     },
     {
@@ -1260,6 +1481,11 @@
      "id": "1.5.B",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "K.5",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -1330,6 +1556,11 @@
      "id": "2.6.A",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "K.5",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -2050,6 +2281,11 @@
      "id": "3.7.E",
      "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "SCI.3.6.A",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -2578,6 +2814,21 @@
     {
      "id": "3.8.B",
      "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "SCI.3.6.A",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:liquid-volume-or-weight": {
+   "rows": [
+    {
+     "id": "3.7.D",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -3226,6 +3477,26 @@
      "id": "ELAR.K.2.E",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "PK4.IX.B.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.IX.B.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.IV.C.2",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.IV.C.4",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -3241,6 +3512,31 @@
      "id": "ELAR.K.11.A",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "PK4.I.A.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.II.B.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.I.A.3",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.VII.A.1",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.IV.A.1",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -3276,6 +3572,56 @@
      "id": "ELAR.K.2.D.ii",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.III.E.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.III.A.3",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:letter-or-word": {
+   "rows": [
+    {
+     "id": "ELAR.K.2.D.iv",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:write-for-a-reason": {
+   "rows": [
+    {
+     "id": "PK4.IV.A.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.IV.A.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.IV.C.4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.IV.C.5",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.III.A.3",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -3284,13 +3630,18 @@
    "rows": [
     {
      "id": "ELAR.K.2.D.iv",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "K"
     },
     {
      "id": "ELAR.K.2.D.iii",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.III.E.1",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -3311,6 +3662,21 @@
      "id": "ELAR.K.2.A.i",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.III.B.6",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:same-or-different-words": {
+   "rows": [
+    {
+     "id": "PK4.III.B.2",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -3321,6 +3687,11 @@
      "id": "ELAR.K.2.A.iii",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.III.B.1",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -3331,6 +3702,16 @@
      "id": "ELAR.K.3.C",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.V.E.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.II.D.1",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -3371,6 +3752,16 @@
      "id": "ELAR.K.2.D.v",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.IV.C.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.IV.C.1",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -3386,6 +3777,11 @@
      "id": "ELAR.K.2.A.vi",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.III.B.5",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -3401,6 +3797,21 @@
      "id": "ELAR.K.2.A.ix",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.III.B.4",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:two-words-make-one": {
+   "rows": [
+    {
+     "id": "PK4.III.B.3",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -3421,6 +3832,21 @@
      "id": "ELAR.K.2.A.i",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.III.B.8",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:push-the-sounds": {
+   "rows": [
+    {
+     "id": "PK4.III.B.9",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -3446,6 +3872,36 @@
      "id": "ELAR.K.2.A.ii",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.III.B.7",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.III.C.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.III.C.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.III.C.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:label-first-sounds": {
+   "rows": [
+    {
+     "id": "PK4.IV.C.3",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -3501,7 +3957,13 @@
    "by": "authored"
   },
   "K:real-life-word-connections": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ELAR.K.10.D.iv",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
    "by": "authored"
   },
   "K:alphabet-order": {
@@ -3545,6 +4007,11 @@
      "id": "SS.K.14.B",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.III.D.1",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -3589,6 +4056,16 @@
    ],
    "by": "authored"
   },
+  "K:problem-and-solution": {
+   "rows": [
+    {
+     "id": "ELAR.K.7.C",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:story-questions": {
    "rows": [
     {
@@ -3600,6 +4077,16 @@
      "id": "ELAR.K.5.B",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.III.D.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.III.A.1",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -3615,6 +4102,11 @@
      "id": "ELAR.K.5.F",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.III.D.4",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -3652,12 +4144,49 @@
    ],
    "by": "authored"
   },
+  "K:choose-a-book-and-read": {
+   "rows": [
+    {
+     "id": "ELAR.K.4",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:whole-body-listening": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "PK4.I.B.3.b",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.II.B.2",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
    "by": "authored"
   },
   "K:listen-and-follow-directions": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "PK4.II.A.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.II.A.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.II.D.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "authored"
   },
   "K:talk-rules": {
@@ -3671,6 +4200,31 @@
      "id": "SS.K.14.E",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.II.B.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.II.B.4",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.I.B.1.a",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:voice-that-fits": {
+   "rows": [
+    {
+     "id": "PK4.II.B.4",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -3685,6 +4239,11 @@
      "id": "ELAR.K.1.E",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.II.B.1",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -3719,7 +4278,33 @@
    "by": "authored"
   },
   "K:describe-and-say-more": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "PK4.II.E.4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.II.D.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.II.B.1",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:my-new-words": {
+   "rows": [
+    {
+     "id": "PK4.II.D.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "authored"
   },
   "K:speak-clearly": {
@@ -3756,7 +4341,7 @@
     },
     {
      "id": "ELAR.K.7.C",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "K"
     },
     {
@@ -3827,6 +4412,11 @@
      "id": "ELAR.K.10.D.vi",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "ELAR.3.11.D.vii",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -3845,7 +4435,7 @@
    "rows": [
     {
      "id": "ELAR.K.10.D.vii",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "K"
     }
    ],
@@ -3857,6 +4447,16 @@
      "id": "ELAR.K.10.D.viii",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.II.C.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.III.E.3",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -3867,6 +4467,21 @@
      "id": "ELAR.K.10.D.i",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.II.E.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.II.E.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.II.E.4",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -3935,7 +4550,7 @@
    "rows": [
     {
      "id": "ELAR.K.2.C.i",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "K"
     },
     {
@@ -3950,8 +4565,23 @@
    "rows": [
     {
      "id": "ELAR.K.2.B.ii",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "PK4.II.D.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.II.D.3",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.III.E.1",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -3962,6 +4592,16 @@
      "id": "ELAR.K.10.D.iii",
      "rel": "teaches",
      "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:say-it-right": {
+   "rows": [
+    {
+     "id": "PK4.II.E.2",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -3979,12 +4619,12 @@
     },
     {
      "id": "ELAR.K.2.B.ii",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "K"
     },
     {
      "id": "ELAR.K.2.C.i",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "K"
     },
     {
@@ -4004,12 +4644,12 @@
     },
     {
      "id": "ELAR.K.2.B.ii",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "K"
     },
     {
      "id": "ELAR.K.2.C.i",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "K"
     }
    ],
@@ -4024,7 +4664,7 @@
     },
     {
      "id": "ELAR.K.2.C.i",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "K"
     }
    ],
@@ -4034,12 +4674,22 @@
    "rows": [
     {
      "id": "ELAR.K.2.B.ii",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "K"
     },
     {
      "id": "ELAR.K.2.B.iii",
      "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:spell-blend-words": {
+   "rows": [
+    {
+     "id": "ELAR.K.2.C.i",
+     "rel": "teaches",
      "grade": "K"
     }
    ],
@@ -4104,7 +4754,7 @@
     },
     {
      "id": "ELAR.K.4",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "K"
     }
    ],
@@ -4141,6 +4791,11 @@
      "id": "SS.K.13.A",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.III.D.2",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -4401,6 +5056,36 @@
    ],
    "by": "authored"
   },
+  "K:share-and-celebrate": {
+   "rows": [
+    {
+     "id": "PK4.VIII.A.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.IV.B.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:class-thank-you-note": {
+   "rows": [
+    {
+     "id": "PK4.IV.B.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.IV.B.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:fix-the-spelling": {
    "rows": [
     {
@@ -4422,6 +5107,21 @@
      "id": "ELAR.1.2.F",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "PK4.IV.C.2",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.IV.C.4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.III.E.1",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -4430,7 +5130,7 @@
    "rows": [
     {
      "id": "ELAR.K.10.D.iv",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "K"
     }
    ],
@@ -4736,7 +5436,13 @@
    "by": "authored"
   },
   "1:repeated-reading": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ELAR.1.4",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "1:alphabetical-order": {
@@ -4940,6 +5646,11 @@
      "id": "ELAR.1.9.C",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "ELAR.3.9.C",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -5295,6 +6006,11 @@
      "id": "ELAR.1.11.D.v",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "ELAR.3.11.D.ii",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -6093,7 +6809,13 @@
    "by": "authored"
   },
   "2:repeated-reading": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ELAR.2.4",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:word-classes": {
@@ -7076,6 +7798,11 @@
      "id": "ELAR.2.8.D",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "ELAR.3.8.C",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -7592,7 +8319,7 @@
    "rows": [
     {
      "id": "ELAR.3.6.I",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     }
    ],
@@ -7651,7 +8378,7 @@
     },
     {
      "id": "ELAR.3.3.D",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     }
    ],
@@ -7676,7 +8403,7 @@
    "rows": [
     {
      "id": "ELAR.3.3.D",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     },
     {
@@ -7763,6 +8490,16 @@
    "rows": [
     {
      "id": "ELAR.3.3.B",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:word-partners-in-a-text": {
+   "rows": [
+    {
+     "id": "ELAR.3.3.D",
      "rel": "teaches",
      "grade": "3"
     }
@@ -7874,6 +8611,16 @@
    ],
    "by": "authored"
   },
+  "3:read-mark-and-fix": {
+   "rows": [
+    {
+     "id": "ELAR.3.6.I",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:central-message": {
    "rows": [
     {
@@ -7948,7 +8695,7 @@
    "rows": [
     {
      "id": "ELAR.3.8.C",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     },
     {
@@ -8048,7 +8795,7 @@
     },
     {
      "id": "ELAR.3.8.C",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     },
     {
@@ -8610,7 +9357,7 @@
     },
     {
      "id": "ELAR.3.11.D.vii",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     }
    ],
@@ -8645,7 +9392,7 @@
    "rows": [
     {
      "id": "ELAR.3.11.D.ii",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     },
     {
@@ -8670,7 +9417,7 @@
    "rows": [
     {
      "id": "ELAR.3.11.D.ii",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     },
     {
@@ -8865,7 +9612,7 @@
     },
     {
      "id": "ELAR.3.13.D",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     },
     {
@@ -8954,6 +9701,16 @@
    ],
    "by": "authored"
   },
+  "3:pronoun-cases": {
+   "rows": [
+    {
+     "id": "ELAR.3.11.D.vii",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:homophones": {
    "rows": [
     {
@@ -9032,7 +9789,7 @@
    "rows": [
     {
      "id": "ELAR.3.8.C",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     },
     {
@@ -9077,7 +9834,7 @@
     },
     {
      "id": "ELAR.3.12.A",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     }
    ],
@@ -9087,7 +9844,7 @@
    "rows": [
     {
      "id": "ELAR.3.12.A",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     },
     {
@@ -9107,7 +9864,7 @@
    "rows": [
     {
      "id": "ELAR.3.12.A",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     },
     {
@@ -9122,7 +9879,7 @@
    "rows": [
     {
      "id": "ELAR.3.12.A",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     },
     {
@@ -9142,7 +9899,7 @@
    "rows": [
     {
      "id": "ELAR.3.12.A",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     },
     {
@@ -9157,11 +9914,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
-  "3:write-a-fairy-tale": {
+  "3:write-poems-with-craft": {
    "rows": [
     {
      "id": "ELAR.3.12.A",
      "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:write-a-fairy-tale": {
+   "rows": [
+    {
+     "id": "ELAR.3.12.A",
+     "rel": "prepares",
      "grade": "3"
     },
     {
@@ -9246,7 +10013,7 @@
     },
     {
      "id": "ELAR.3.11.D.ii",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     }
    ],
@@ -9361,12 +10128,12 @@
    "rows": [
     {
      "id": "ELAR.3.9.B",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     },
     {
      "id": "ELAR.3.9.C",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     },
     {
@@ -9377,16 +10144,26 @@
    ],
    "by": "authored"
   },
-  "3:poem-rhyme-simile-repetition": {
+  "3:rhyme-scheme-and-sound-devices": {
    "rows": [
     {
      "id": "ELAR.3.9.B",
      "rel": "teaches",
      "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:poem-rhyme-simile-repetition": {
+   "rows": [
+    {
+     "id": "ELAR.3.9.B",
+     "rel": "prepares",
+     "grade": "3"
     },
     {
      "id": "ELAR.3.10.D",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     },
     {
@@ -9401,7 +10178,7 @@
    "rows": [
     {
      "id": "ELAR.3.12.A",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     }
    ],
@@ -9451,7 +10228,7 @@
    "rows": [
     {
      "id": "ELAR.3.9.C",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     },
     {
@@ -9466,6 +10243,16 @@
    "rows": [
     {
      "id": "ELAR.3.10.E",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:first-or-third-person": {
+   "rows": [
+    {
+     "id": "ELAR.3.10.E",
      "rel": "teaches",
      "grade": "3"
     }
@@ -9476,13 +10263,23 @@
    "rows": [
     {
      "id": "ELAR.3.10.D",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     },
     {
      "id": "ELAR.2.10.D",
      "rel": "teaches",
      "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:authors-tools": {
+   "rows": [
+    {
+     "id": "ELAR.3.10.D",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -9556,7 +10353,7 @@
     },
     {
      "id": "ELAR.3.10.D",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     }
    ],
@@ -9607,6 +10404,31 @@
      "id": "SCI.K.5.F",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "HE.K.1",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "PK4.VI.A.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.VI.B.1",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:light-helps-us-see": {
+   "rows": [
+    {
+     "id": "SCI.K.8.A",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -9617,6 +10439,16 @@
      "id": "SCI.K.1.C",
      "rel": "teaches",
      "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:scientist-tools": {
+   "rows": [
+    {
+     "id": "PK4.VI.A.3",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -9647,6 +10479,21 @@
      "id": "ELAR.K.3.C",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.VI.B.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.V.E.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.IX.C.3",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -9672,6 +10519,16 @@
      "id": "SCI.K.5.A",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.VI.C.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.VII.B.1",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -9702,6 +10559,21 @@
      "id": "SCI.K.5.A",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.VI.A.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.VI.A.4",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.IX.C.1",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -9722,6 +10594,16 @@
      "id": "SCI.2.10.C",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "PK4.IX.C.1",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.VI.C.3",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -9782,6 +10664,16 @@
      "id": "SCI.K.5.G",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.VI.B.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.VI.B.3",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -9807,7 +10699,38 @@
    "by": "authored"
   },
   "K:predict-and-observe": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "PK4.VI.B.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.VI.A.3",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.VI.B.2",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:we-found-out": {
+   "rows": [
+    {
+     "id": "PK4.X.A.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.X.A.4",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "authored"
   },
   "K:animal-groups-homes": {
@@ -9821,6 +10744,21 @@
      "id": "SCI.K.12.B",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "PK4.VI.B.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.V.E.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.VI.B.1",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -9851,6 +10789,16 @@
      "id": "SCI.K.1.G",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.VI.B.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.VI.B.1",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -9896,6 +10844,16 @@
      "id": "SCI.K.9.B",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.VI.C.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.VI.C.3",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -9914,6 +10872,21 @@
    "rows": [
     {
      "id": "SCI.K.10.A",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "PK4.VI.C.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:uses-of-rocks-soil-water": {
+   "rows": [
+    {
+     "id": "SCI.K.11",
      "rel": "teaches",
      "grade": "K"
     }
@@ -9966,6 +10939,11 @@
      "id": "SCI.1.7.A",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "PK4.VI.A.2",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -9994,7 +10972,7 @@
    "rows": [
     {
      "id": "SCI.1.7.A",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "1"
     },
     {
@@ -10050,6 +11028,16 @@
    ],
    "by": "authored"
   },
+  "K:magnets-push-and-pull": {
+   "rows": [
+    {
+     "id": "SCI.K.7",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:good-science-listeners": {
    "rows": [
     {
@@ -10096,6 +11084,16 @@
      "id": "SCI.1.13.C",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "PK4.VI.B.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.VI.B.1",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -10241,6 +11239,11 @@
      "id": "SCI.2.11.B",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "PK4.VI.C.4",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -10266,6 +11269,11 @@
      "id": "SCI.K.5.E",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.VI.A.4",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -10306,6 +11314,11 @@
      "id": "SCI.K.13.B",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "HE.1.1",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -10349,7 +11362,7 @@
    "rows": [
     {
      "id": "SCI.1.13.B",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "1"
     },
     {
@@ -10361,6 +11374,16 @@
      "id": "SCI.K.13.C",
      "rel": "teaches",
      "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:life-cycles-bird-mammal-fish": {
+   "rows": [
+    {
+     "id": "SCI.1.13.B",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -10399,7 +11422,7 @@
     },
     {
      "id": "SCI.1.5.C",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "1"
     }
    ],
@@ -10549,7 +11572,7 @@
    "rows": [
     {
      "id": "SCI.1.6.A",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "1"
     },
     {
@@ -10626,6 +11649,11 @@
      "id": "SCI.1.7.B",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "SCI.1.7.A",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -10644,7 +11672,7 @@
    "rows": [
     {
      "id": "SCI.K.8.A",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "K"
     }
    ],
@@ -10895,6 +11923,16 @@
    ],
    "by": "authored"
   },
+  "1:sort-by-property": {
+   "rows": [
+    {
+     "id": "SCI.1.6.A",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:soil-detectives": {
    "rows": [
     {
@@ -10919,6 +11957,16 @@
     },
     {
      "id": "SCI.1.11.C",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:puddle-to-ocean": {
+   "rows": [
+    {
+     "id": "SCI.1.10.C",
      "rel": "teaches",
      "grade": "1"
     }
@@ -11764,7 +12812,7 @@
    "rows": [
     {
      "id": "SCI.2.11.B",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "2"
     },
     {
@@ -11786,6 +12834,21 @@
    "by": "authored"
   },
   "2:avoid-waste": {
+   "rows": [
+    {
+     "id": "SCI.2.11.B",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "SS.2.5.C",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:reduce-reuse-recycle-replant": {
    "rows": [
     {
      "id": "SCI.2.11.B",
@@ -11854,7 +12917,7 @@
    "rows": [
     {
      "id": "SCI.1.10.C",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "1"
     },
     {
@@ -12339,11 +13402,21 @@
    ],
    "by": "authored"
   },
-  "3:habitat-change": {
+  "3:drought-and-flood": {
    "rows": [
     {
      "id": "SCI.3.12.C",
      "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:habitat-change": {
+   "rows": [
+    {
+     "id": "SCI.3.12.C",
+     "rel": "prepares",
      "grade": "3"
     },
     {
@@ -12388,7 +13461,7 @@
     },
     {
      "id": "SS.3.3.C",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     }
    ],
@@ -12498,12 +13571,12 @@
    "rows": [
     {
      "id": "SCI.3.6.A",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     },
     {
      "id": "SCI.K.7",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "K"
     }
    ],
@@ -12693,7 +13766,7 @@
     },
     {
      "id": "SCI.3.6.A",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     }
    ],
@@ -12703,7 +13776,7 @@
    "rows": [
     {
      "id": "SCI.3.6.A",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     },
     {
@@ -12798,6 +13871,16 @@
    "rows": [
     {
      "id": "SCI.3.12.D",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:texas-fossils": {
+   "rows": [
+    {
+     "id": "SCI.3.12.D",
      "rel": "teaches",
      "grade": "3"
     }
@@ -12863,13 +13946,33 @@
     },
     {
      "id": "SS.K.4.A",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "K"
     },
     {
      "id": "SS.2.4.A",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "PK4.VII.C.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.VII.C.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:what-is-this-place-like": {
+   "rows": [
+    {
+     "id": "SS.K.4.A",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -12905,6 +14008,11 @@
      "id": "HE.K.3.D",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "PK4.VII.A.1",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -12930,6 +14038,11 @@
      "id": "SS.K.10",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.VII.A.2",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -12950,6 +14063,16 @@
      "id": "SS.2.12.A",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "PK4.VII.A.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.VII.A.1",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -12995,6 +14118,21 @@
      "id": "SS.K.14.E",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.I.B.1.a",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.I.B.1.b",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.IX.C.1",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -13010,6 +14148,21 @@
      "id": "HE.K.3.E",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.I.C.4",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.I.C.6",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.I.C.1",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -13043,8 +14196,28 @@
     },
     {
      "id": "SS.K.15.B",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:solve-it-in-six-steps": {
+   "rows": [
+    {
+     "id": "SS.K.15.B",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "SS.1.18.B",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "SS.2.17.B",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -13063,7 +14236,7 @@
     },
     {
      "id": "SS.K.15.B",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "K"
     },
     {
@@ -13090,6 +14263,11 @@
      "id": "SS.1.13.D",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "PK4.VII.D.3",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -13110,6 +14288,16 @@
      "id": "SS.1.15.B",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "PK4.V.E.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.VI.A.2",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -13135,6 +14323,31 @@
      "id": "SS.K.5.C",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.VII.B.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:pretend-bakery": {
+   "rows": [
+    {
+     "id": "PK4.VII.B.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.VIII.C.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.I.C.4",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -13150,6 +14363,11 @@
      "id": "SS.1.9.A",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "PK4.VII.B.3",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -13160,6 +14378,16 @@
      "id": "SS.K.4.B",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.VII.B.1",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.VII.C.1",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -13195,6 +14423,16 @@
      "id": "SS.1.9.B",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "PK4.VII.B.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.VII.B.2",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -13203,13 +14441,28 @@
    "rows": [
     {
      "id": "SS.K.9.A",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "K"
     },
     {
      "id": "SS.1.13.A",
      "rel": "prepares",
      "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:our-two-flags": {
+   "rows": [
+    {
+     "id": "PK4.VII.D.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "SS.K.9.A",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -13233,6 +14486,16 @@
     },
     {
      "id": "SS.K.1.B",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:helped-shape-texas": {
+   "rows": [
+    {
+     "id": "SS.K.2",
      "rel": "teaches",
      "grade": "K"
     }
@@ -13357,17 +14620,17 @@
    "rows": [
     {
      "id": "SS.2.5.A",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "2"
     },
     {
      "id": "SS.2.5.C",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "2"
     },
     {
      "id": "SS.1.18.B",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "1"
     }
    ],
@@ -13557,7 +14820,7 @@
    "rows": [
     {
      "id": "SS.1.15.B",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "1"
     },
     {
@@ -13577,6 +14840,16 @@
     },
     {
      "id": "SS.1.15.A",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "SS.2.14",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "SS.1.15.B",
      "rel": "teaches",
      "grade": "1"
     }
@@ -13732,7 +15005,7 @@
     },
     {
      "id": "SS.1.18.B",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "1"
     }
    ],
@@ -13793,7 +15066,32 @@
    ],
    "by": "authored"
   },
+  "1:choices-when-we-buy": {
+   "rows": [
+    {
+     "id": "SS.1.8.C",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:us-symbols": {
+   "rows": [
+    {
+     "id": "SS.1.13.A",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "SS.2.11.D",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:symbols-of-texas-and-the-us": {
    "rows": [
     {
      "id": "SS.1.13.A",
@@ -13932,7 +15230,7 @@
     },
     {
      "id": "SS.1.8.C",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "1"
     },
     {
@@ -14002,7 +15300,7 @@
    "rows": [
     {
      "id": "SS.2.5.A",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "2"
     },
     {
@@ -14014,6 +15312,21 @@
      "id": "SCI.2.10.A",
      "rel": "prepares",
      "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:people-change-the-land": {
+   "rows": [
+    {
+     "id": "SS.2.5.A",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "SS.3.3.C",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -14115,7 +15428,7 @@
     },
     {
      "id": "SS.2.17.B",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "2"
     }
    ],
@@ -14291,6 +15604,21 @@
      "id": "SS.2.11.E",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "SS.2.14",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:individualism-and-inventiveness": {
+   "rows": [
+    {
+     "id": "SS.2.14",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -14359,7 +15687,7 @@
     },
     {
      "id": "SS.2.17.B",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "2"
     }
    ],
@@ -14491,6 +15819,11 @@
      "id": "SS.2.9.C",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "SS.3.7.B",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -14574,7 +15907,7 @@
    "rows": [
     {
      "id": "SS.2.5.A",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "2"
     },
     {
@@ -14743,10 +16076,14 @@
     },
     {
      "id": "SS.3.3.B",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:people-goods-ideas-move": {
+   "none": "no TEKS line",
    "by": "authored"
   },
   "3:communities-meet-needs": {
@@ -14763,12 +16100,12 @@
    "rows": [
     {
      "id": "SS.3.2.A",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     },
     {
      "id": "SS.3.3.B",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     },
     {
@@ -14808,6 +16145,16 @@
    "rows": [
     {
      "id": "SS.3.3.C",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:adapt-or-modify": {
+   "rows": [
+    {
+     "id": "SS.3.3.B",
      "rel": "teaches",
      "grade": "3"
     }
@@ -14846,7 +16193,7 @@
     },
     {
      "id": "SS.3.7.B",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     },
     {
@@ -14861,6 +16208,11 @@
    "rows": [
     {
      "id": "SS.3.8.B",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "SS.3.8.A",
      "rel": "teaches",
      "grade": "3"
     }
@@ -14953,6 +16305,16 @@
    ],
    "by": "authored"
   },
+  "3:why-communities-formed": {
+   "rows": [
+    {
+     "id": "SS.3.2.A",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:breakthroughs": {
    "rows": [
     {
@@ -14977,7 +16339,7 @@
     },
     {
      "id": "SS.3.9.C",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     }
    ],
@@ -15002,7 +16364,7 @@
    "rows": [
     {
      "id": "SS.3.8.A",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     },
     {
@@ -15147,6 +16509,11 @@
      "id": "ELAR.2.13.D",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "ELAR.3.13.D",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -15175,7 +16542,7 @@
    "rows": [
     {
      "id": "SS.3.2.A",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     },
     {
@@ -15268,12 +16635,27 @@
    ],
    "by": "authored"
   },
+  "3:writers-artists-heritage": {
+   "rows": [
+    {
+     "id": "SS.3.12",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:citizens-take-part": {
    "rows": [
     {
      "id": "SS.2.10.A",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "SS.3.9.C",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -15374,6 +16756,11 @@
      "id": "HE.K.10.A",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.IX.C.1",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -15384,6 +16771,11 @@
      "id": "HE.K.2.B",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "PK4.IX.C.2",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -15437,8 +16829,23 @@
     },
     {
      "id": "HE.K.2.C",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:germs-spread-vaccines-help": {
+   "rows": [
+    {
+     "id": "HE.K.2.C",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "HE.1.2.C",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -15463,6 +16870,21 @@
      "id": "HE.K.13.B",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "HE.K.14",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:sharp-and-dangerous-things": {
+   "rows": [
+    {
+     "id": "HE.K.10.B",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -15478,6 +16900,11 @@
      "id": "HE.K.4.B",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "PK4.I.A.3",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -15503,6 +16930,11 @@
      "id": "HE.2.3.B",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "PK4.I.B.2.c",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -15516,6 +16948,31 @@
     },
     {
      "id": "HE.K.3.E",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "HE.K.5",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "PK4.I.C.6",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.I.C.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:everyone-learns-their-way": {
+   "rows": [
+    {
+     "id": "HE.K.5",
      "rel": "teaches",
      "grade": "K"
     }
@@ -15548,6 +17005,21 @@
      "id": "HE.1.10.B",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "PK4.I.A.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.I.C.5",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.IX.C.1",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -15572,10 +17044,60 @@
    ],
    "by": "authored"
   },
+  "K:screen-feels-bad-get-help": {
+   "rows": [
+    {
+     "id": "HE.K.11",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:digital-tools-safely": {
+   "rows": [
+    {
+     "id": "PK4.X.A.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.X.A.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.X.A.5",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:healthy-food": {
    "rows": [
     {
      "id": "HE.K.6.D",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "HE.K.6.C",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "PK4.IX.C.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:foods-that-help-me-grow": {
+   "rows": [
+    {
+     "id": "HE.K.6.C",
      "rel": "teaches",
      "grade": "K"
     }
@@ -15631,7 +17153,7 @@
     },
     {
      "id": "SCI.K.8.A",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "K"
     }
    ],
@@ -15646,7 +17168,7 @@
     },
     {
      "id": "HE.1.2.C",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "1"
     },
     {
@@ -15671,7 +17193,7 @@
    "rows": [
     {
      "id": "HE.K.10.B",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "K"
     },
     {
@@ -15692,6 +17214,16 @@
    ],
    "by": "authored"
   },
+  "1:poisoning-look-get-help": {
+   "rows": [
+    {
+     "id": "HE.1.15",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:medicine-safety": {
    "rows": [
     {
@@ -15702,6 +17234,21 @@
     {
      "id": "HE.1.14.B",
      "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "HE.1.16",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "HE.1.17",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "HE.1.15",
+     "rel": "prepares",
      "grade": "1"
     }
    ],
@@ -15808,6 +17355,16 @@
      "id": "HE.K.12.D",
      "rel": "teaches",
      "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:online-feels-wrong-get-help": {
+   "rows": [
+    {
+     "id": "HE.1.12",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -16027,6 +17584,16 @@
    ],
    "by": "authored"
   },
+  "1:health-messages-in-media": {
+   "rows": [
+    {
+     "id": "HE.1.7",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:common-food-allergies": {
    "rows": [
     {
@@ -16086,7 +17653,7 @@
     },
     {
      "id": "HE.K.10.B",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "K"
     },
     {
@@ -16131,7 +17698,7 @@
    "rows": [
     {
      "id": "HE.K.10.B",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "K"
     },
     {
@@ -16161,6 +17728,21 @@
    "rows": [
     {
      "id": "HE.2.2.D",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "HE.3.2.E",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:protect-five-senses": {
+   "rows": [
+    {
+     "id": "HE.2.1",
      "rel": "teaches",
      "grade": "2"
     }
@@ -16356,6 +17938,26 @@
     },
     {
      "id": "HE.2.16.A",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "HE.2.17",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "HE.2.15",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:poisoning-what-to-do": {
+   "rows": [
+    {
+     "id": "HE.2.15",
      "rel": "teaches",
      "grade": "2"
     }
@@ -16639,7 +18241,7 @@
    "rows": [
     {
      "id": "HE.3.2.E",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     }
    ],
@@ -16795,6 +18397,16 @@
    ],
    "by": "authored"
   },
+  "3:say-no-to-unhealthy-eating": {
+   "rows": [
+    {
+     "id": "HE.3.8.B",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:parts-of-wellness": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -16813,18 +18425,39 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:signs-of-poisoning": {
+   "rows": [
+    {
+     "id": "HE.3.16",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:handle-health-influences": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:trust-a-health-claim": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "HE.3.7",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:where-to-get-health-information": {
    "rows": [
     {
      "id": "HE.3.2.B",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "HE.3.7",
      "rel": "teaches",
      "grade": "3"
     }
@@ -16855,6 +18488,16 @@
    "rows": [
     {
      "id": "HE.3.3.C",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:four-body-systems": {
+   "rows": [
+    {
+     "id": "HE.3.1",
      "rel": "teaches",
      "grade": "3"
     }
@@ -17025,6 +18668,11 @@
      "id": "HE.3.14.B",
      "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "HE.3.15",
+     "rel": "prepares",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -17033,6 +18681,26 @@
    "rows": [
     {
      "id": "HE.3.8.B",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "HE.3.18",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "HE.3.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:harm-to-mental-social-health": {
+   "rows": [
+    {
+     "id": "HE.3.15",
      "rel": "teaches",
      "grade": "3"
     }
@@ -17050,6 +18718,11 @@
      "id": "HE.3.17.B",
      "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "HE.3.18",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -17061,6 +18734,16 @@
      "rel": "teaches",
      "grade": "3"
     },
+    {
+     "id": "HE.3.13.A",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:respond-to-bullying": {
+   "rows": [
     {
      "id": "HE.3.13.A",
      "rel": "teaches",
@@ -17090,7 +18773,18 @@
    "by": "authored"
   },
   "K:turn-a-shape-into-a-picture": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "PK4.VIII.A.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.IV.A.2",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
    "by": "authored"
   },
   "1:how-to-draw": {
@@ -17112,7 +18806,18 @@
    "by": "authored"
   },
   "K:mazes": {
-   "none": "a maze is not in the mathematics TEKS",
+   "rows": [
+    {
+     "id": "PK4.IX.B.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.I.B.3.a",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
    "by": "authored"
   },
   "K:shadow-closure": {
@@ -17120,11 +18825,28 @@
    "by": "authored"
   },
   "K:spot-the-difference": {
-   "none": "spot the difference is not in the mathematics TEKS",
+   "rows": [
+    {
+     "id": "PK4.I.B.3.a",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.V.E.1",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
    "by": "authored"
   },
   "K:what-is-missing": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "PK4.I.B.3.a",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
    "by": "authored"
   },
   "K:matrix-logic": {
@@ -17220,12 +18942,88 @@
      "id": "HE.1.3.A",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "PK4.I.B.2.b",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.I.B.2.a",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.I.B.2.c",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.I.D.1",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
   },
   "K:plan-do-review": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "PK4.I.B.3.a",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.I.A.4",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:keep-trying": {
+   "rows": [
+    {
+     "id": "PK4.I.A.4",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:feelings-and-what-helps": {
+   "rows": [
+    {
+     "id": "PK4.I.B.2.a",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.I.D.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:solve-a-toy-problem": {
+   "rows": [
+    {
+     "id": "PK4.I.C.5",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:put-materials-back": {
+   "rows": [
+    {
+     "id": "PK4.I.B.1.b",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "authored"
   }
  }

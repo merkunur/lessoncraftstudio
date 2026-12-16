@@ -109,7 +109,9 @@ function build(opt = {}) {
     if (!STRANDS[strand]) bad(p.tp + ': "' + strand + '" is not a STRAND_NAMES key');
     if (!strandMap.subjects.includes(subject)) bad(p.tp + ': subject "' + subject + '"');
     const own = p.worksheets.filter((w) => home.get(w) === p.tp);
-    const shared = p.worksheets.filter((w) => home.has(w) && home.get(w) !== p.tp);
+    // a point may also NAME a type it hands out whose home is another point (extra-points.json `sharedTypes`: a lesson
+    // that teaches one task of an existing page as a line of its own, TX7 2026-12-16); checked below
+    const shared = p.worksheets.filter((w) => home.has(w) && home.get(w) !== p.tp).concat((p.sharedTypes || []).filter((w) => !p.worksheets.includes(w)));
     for (const [tid, pid] of Object.entries(additions)) if (pid === p.tp) own.push(tid);
     for (const tid of own) {
       if (!types.has(tid)) bad(p.tp + ': worksheet type ' + tid + ' does not exist');
@@ -127,6 +129,10 @@ function build(opt = {}) {
     };
   }).filter(Boolean);
   for (const pid of Object.values(additions)) if (!seen.has(pid)) bad('type-additions.json points at an unknown point ' + pid);
+  for (const p of map.points) for (const w of p.sharedTypes || []) {
+    if (!types.has(w)) bad(p.tp + ': shared type ' + w + ' does not exist');
+    else if (!typeOwner.has(w) || typeOwner.get(w) === p.tp) bad(p.tp + ': shared type ' + w + ' has no home in another point');
+  }
 
   points.sort((a, b) => { for (let i = 0; i < a._key.length; i++) if (a._key[i] !== b._key[i]) return a._key[i] - b._key[i]; return a.id.localeCompare(b.id); });
   const byId = new Map(points.map((p) => [p.id, p]));
@@ -179,7 +185,7 @@ function build(opt = {}) {
   for (const p of points) visit(p.id, []);
 
   const unmapped = [...types.values()].filter((t) => !typeOwner.has(t.id)).map((t) => t.id + '\t' + t.gradeBand + '\t' + t.exerciseType + '\t' + ((t.i18n && t.i18n.en && t.i18n.en.title) || t.slug));
-  for (const p of points) if (!p.types.length && !p.led) bad(p.id + ': no worksheet type');
+  for (const p of points) if (!p.types.length && !(p.sharedTypes || []).length && !p.led) bad(p.id + ': no worksheet type');
   return { points, problems, unmapped, types: types.size };
 }
 

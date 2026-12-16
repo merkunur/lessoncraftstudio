@@ -1388,7 +1388,7 @@
     "instruction": "Draw a line from each animal to the group it belongs to."
   },
   "G1-207": {
-    "title": "The Four Food Groups",
+    "title": "Sort Foods into Food Groups",
     "instruction": "Draw a line from each food to its food group.",
     "printTitle": "Sort by Food Group"
   },
@@ -9841,5 +9841,302 @@
   "K-848": {
     "title": "Hello, My Name Is: Greet, Ask, and Tell",
     "instruction": "Check what you can say. Then talk with a partner."
+  },
+  "K-849": {
+    "title": "Name the Coins: Penny, Nickel, Dime, Quarter",
+    "instruction": "Look at each coin. Circle its name."
+  },
+  "K-850": {
+    "title": "We Use Rocks, Soil, and Water",
+    "instruction": "Listen to each card. Circle rocks, soil, or water."
+  },
+  "K-851": {
+    "title": "They Helped Shape Texas and Our Country",
+    "instruction": "Listen to each card. Circle who did it."
+  },
+  "K-852": {
+    "title": "Everyone Learns Their Own Way: Treat Friends with Dignity",
+    "instruction": "Listen to each card. Circle the happy face or the sad face."
+  },
+  "K-853": {
+    "title": "Foods That Help Me Grow",
+    "instruction": "Listen to each question. Circle the right food."
+  },
+  "K-854": {
+    "title": "A Screen Makes Me Feel Bad? Stop and Get Help",
+    "instruction": "Listen to each card. Circle the happy face or the sad face."
+  },
+  "G1-895": {
+    "title": "Health Messages in the Media: Eat Well, Move More",
+    "instruction": "Read each message. Circle if it helps you be healthy."
+  },
+  "G1-896": {
+    "title": "Something Online Feels Wrong: How to Get Help",
+    "instruction": "Number the steps. Then check the best answers."
+  },
+  "G1-897": {
+    "title": "Poisoning: Look, Do Not Touch, Get Help",
+    "instruction": "Read each card. Circle “could be poisoning” or “safe.”"
+  },
+  "G2-881": {
+    "title": "Choose a Just-Right Book and Keep a Reading Log",
+    "instruction": "Read the box. Check the answers. Then fill in the card for your book."
+  },
+  "G2-882": {
+    "title": "Amelia Earhart and George Washington Carver: New Ideas",
+    "instruction": "Read the box. Circle who each fact is about."
+  },
+  "G2-883": {
+    "title": "Poisoning: What to Do and Whom to Call",
+    "instruction": "Sort the cards. Then number the steps."
+  },
+  "G2-884": {
+    "title": "Protect Your Five Senses",
+    "instruction": "Read the box. Circle the right picture."
+  },
+  "G3-949": {
+    "title": "Liquid Volume or Weight? Choose What to Measure",
+    "instruction": "Read each question. Circle liquid volume or weight."
+  },
+  "G3-950": {
+    "title": "Choose a Chapter Book and Keep a Reading Log",
+    "instruction": "Read the box. Check the answers. Then fill in the card for your chapter book."
+  },
+  "G3-951": {
+    "title": "Answer in Cursive: Complete Sentences",
+    "instruction": "Trace the model. Then answer two questions in cursive."
+  },
+  "G3-952": {
+    "title": "Writers and Artists of Our Heritage",
+    "instruction": "Read the box. Circle who made each work."
+  },
+  "G3-953": {
+    "title": "Signs of Poisoning and How to Respond",
+    "instruction": "Check the best answer. Then number the steps."
+  },
+  "G3-954": {
+    "title": "Four Body Systems: Skeletal, Muscular, Circulatory, Respiratory",
+    "instruction": "Read the box. Circle the right picture."
+  },
+  "G3-955": {
+    "title": "Harmful to How We Think, Feel, and Get Along",
+    "instruction": "Read each effect. Circle mental health or social health."
+  }
+,
+  "K-870": {
+    "title": "I Keep Trying",
+    "instruction": "Listen to the story. Circle the words that help you keep trying. Draw a hard thing you kept trying to do."
+  },
+  "K-871": {
+    "title": "Where Does It Live? Clean-Up Time",
+    "instruction": "Draw a line from each thing to its bin. Circle the safe way to carry scissors."
+  },
+  "K-872": {
+    "title": "One Moment, Two Feelings",
+    "instruction": "Listen. Circle how each child feels. Then circle what helps with a big feeling."
+  },
+  "K-873": {
+    "title": "Two Friends, One Toy",
+    "instruction": "Two friends want one toy. Circle the fair way each time."
+  },
+  "K-874": {
+    "title": "Inside Voice, Outside Voice",
+    "instruction": "Listen to each place. Circle the voice that fits."
+  },
+  "K-875": {
+    "title": "Say It Right: One or More?",
+    "instruction": "Listen. Circle one or more than one. Say the words with your teacher."
+  },
+  "K-876": {
+    "title": "Same or Different? Listen to the Words",
+    "instruction": "Listen to two words. Circle the same or different."
+  },
+  "K-877": {
+    "title": "Two Words Make One",
+    "instruction": "Put the two words together. Circle the picture of the new word."
+  },
+  "K-878": {
+    "title": "Push the Sounds",
+    "instruction": "Listen to the sounds and circle the picture. Color one box for each sound."
+  },
+  "K-879": {
+    "title": "Write It My Way",
+    "instruction": "Write and draw for two reasons. Start at the green dot. Circle your end mark."
+  },
+  "K-880": {
+    "title": "Our Class Thank-You Note",
+    "instruction": "We write a thank-you note together. Draw your idea for it."
+  },
+  "K-881": {
+    "title": "Share and Celebrate",
+    "instruction": "Share your page. Look at a friend’s work and circle what you like."
+  },
+  "K-882": {
+    "title": "My Name",
+    "instruction": "Trace your name, then copy it. Color its first letter."
+  },
+  "K-883": {
+    "title": "Label It: First Sounds",
+    "instruction": "Say each word. Write the letter of its first sound."
+  },
+  "K-884": {
+    "title": "Count to 30",
+    "instruction": "Count to 20 with your teacher. Touch each circle. Color 10 and 20."
+  },
+  "K-885": {
+    "title": "Which Holds More?",
+    "instruction": "Look at two things. Circle the one that holds more."
+  },
+  "K-886": {
+    "title": "My Day: Morning, Afternoon, Night",
+    "instruction": "Listen. When does Leo do it? Circle morning, afternoon or night."
+  },
+  "K-887": {
+    "title": "Like Me, Different From Me",
+    "instruction": "Circle the same or different. Draw you and a friend."
+  },
+  "K-888": {
+    "title": "Our Pretend Bakery",
+    "instruction": "Play bakery! Circle your role. Pay one coin for each dot. Circle the need."
+  },
+  "K-889": {
+    "title": "Our Tablet Time",
+    "instruction": "Draw a line from each tool to what it does. Color a star for each step."
+  },
+  "K-890": {
+    "title": "We Found Out",
+    "instruction": "We looked it up! Circle how we found out. Draw what we learned."
+  },
+  "K-891": {
+    "title": "Our Two Flags",
+    "instruction": "Listen. Circle the flag your teacher names."
+  },
+  "K-892": {
+    "title": "Spell Words That Start With a Blend",
+    "instruction": "Say each picture’s name. Trace the gray letters, then write the other sounds in the boxes."
+  },
+  "K-893": {
+    "title": "The Problem and How It Was Solved",
+    "instruction": "Listen to the story. Circle the problem, then circle how it was solved."
+  },
+  "K-894": {
+    "title": "I Choose a Book and Read",
+    "instruction": "Circle how you chose your book. Read with the timer for one week, then color."
+  },
+  "K-895": {
+    "title": "My New Words From a Story",
+    "instruction": "Listen to the story. Circle the picture that shows each new word."
+  },
+  "K-896": {
+    "title": "Scientist Tools: Hand Lens, Balance, Ruler, and Cup",
+    "instruction": "Listen to each question. Circle the tool that does the job."
+  },
+  "G3-956": {
+    "title": "Word Partners in a Text",
+    "instruction": "Circle the kind of word partners: antonyms, synonyms, homophones, homographs, or idiom."
+  },
+  "G3-957": {
+    "title": "Read, Mark, and Fix",
+    "instruction": "Read the text. At each stop sign, circle the fix that works."
+  },
+  "G3-958": {
+    "title": "Poems: Rhyme Scheme and Sound Devices",
+    "instruction": "Write A, B, or C after each line, then name the rhyme scheme, stanzas, and lines."
+  },
+  "G3-959": {
+    "title": "The Author’s Tools: Imagery, Simile, and Sound Words",
+    "instruction": "Circle the tool the author used in each set of bold words."
+  },
+  "G3-960": {
+    "title": "First Person or Third Person?",
+    "instruction": "Read each passage. Circle first person or third person."
+  },
+  "G3-961": {
+    "title": "Write a Poem: Plan and Draft",
+    "instruction": "Plan a poem with your senses, then finish three little rhyming poems with words from the bank."
+  },
+  "G3-962": {
+    "title": "Pronoun Cases: Fix the Draft",
+    "instruction": "Circle the pronoun that fits each blank."
+  },
+  "K-897": {
+    "title": "Magnets Push and Pull",
+    "instruction": "Will the magnet pull it? Circle yes or no."
+  },
+  "K-898": {
+    "title": "Bright, Dim, and Dark: Light Helps Us See",
+    "instruction": "Listen to your teacher. Circle the right picture."
+  },
+  "K-899": {
+    "title": "What Is This Place Like? Land, Water, and Weather",
+    "instruction": "Listen to your teacher. Circle the picture."
+  },
+  "K-900": {
+    "title": "Solve It in Six Steps",
+    "instruction": "Circle the problem. Then number the six steps."
+  },
+  "K-901": {
+    "title": "Germs Spread, Germs Stop, Vaccines Help",
+    "instruction": "Listen to each card. Circle stops germs or spreads germs."
+  },
+  "K-902": {
+    "title": "Sharp and Dangerous Things",
+    "instruction": "Circle can hurt or safe for each picture."
+  },
+  "G1-898": {
+    "title": "Sort by Property",
+    "instruction": "Sort by shape. Then sort by color."
+  },
+  "G1-899": {
+    "title": "Puddle to Ocean: Compare Bodies of Water",
+    "instruction": "Put them in order from smallest to biggest. Then answer the questions."
+  },
+  "G1-900": {
+    "title": "Life Cycles: Bird, Mammal, and Fish",
+    "instruction": "Number the stages of a fish and a chicken."
+  },
+  "G1-901": {
+    "title": "Choices When We Buy Goods and Services",
+    "instruction": "Circle the need. Then circle good or service."
+  },
+  "G1-902": {
+    "title": "Symbols of Texas and the United States",
+    "instruction": "Circle Texas or United States for each symbol."
+  },
+  "G2-885": {
+    "title": "Reduce, Reuse, Recycle, and Replant",
+    "instruction": "Circle reduce, reuse, or recycle for each action."
+  },
+  "G2-886": {
+    "title": "People Change the Land",
+    "instruction": "Read the before and the after. Circle the change."
+  },
+  "G3-963": {
+    "title": "After the Drought, After the Flood",
+    "instruction": "Read the drought story. Circle thrived, perished, or moved."
+  },
+  "G3-964": {
+    "title": "Texas Fossils Tell a Story",
+    "instruction": "Check the living thing each fossil came from."
+  },
+  "G3-965": {
+    "title": "Desert, Mountain, Wetland, Plain",
+    "instruction": "Circle the place that fits each way of living."
+  },
+  "G3-966": {
+    "title": "Why People Formed Communities",
+    "instruction": "Read each true story. Circle the reason."
+  },
+  "G3-967": {
+    "title": "People, Goods, and Ideas on the Move",
+    "instruction": "Circle people, goods, or ideas."
+  },
+  "G3-968": {
+    "title": "Say No to Unhealthy Eating",
+    "instruction": "Check the best way to say no."
+  },
+  "G3-969": {
+    "title": "Bullying and Cyberbullying: What to Do",
+    "instruction": "Circle helpful or not helpful."
   }
 }

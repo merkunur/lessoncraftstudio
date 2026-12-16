@@ -173,7 +173,8 @@ function buildDeckHtml(o) {
   const themeName = themeNameFor(themeKey, locale);
   const levelLocalized = levelFor(manifest.age_range, locale);
   const modeName = seoHead.deriveExerciseModeName(manifest.exercise_mode, locale, TAXONOMY_JSON);
-  const skill = skillSentenceFor(spec.exerciseType, locale);
+  // a type may carry its own skill sentence when its family's sentence does not say what the page teaches (G3-956, 2026-12-16)
+  const skill = (spec.skillSentence && spec.skillSentence[locale]) || skillSentenceFor(spec.exerciseType, locale);
 
   // Variant axis (variant >1): a "Set N" disambiguator makes the <title> + meta
   // description unique per worksheet of the same type+theme+level, clearing the

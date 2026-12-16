@@ -906,7 +906,7 @@
     "instruction": "Tegn en streg fra hvert dyr til den gruppe, det hører til."
   },
   "G1-207": {
-    "title": "De fire madgrupper",
+    "title": "Sortér maden i madgrupper",
     "instruction": "Tegn en streg fra hver madvare til dens madgruppe.",
     "printTitle": "Madgrupper"
   },

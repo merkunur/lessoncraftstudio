@@ -104,11 +104,13 @@ function assemble(loc, cand, review, exclude = new Set()) {
     }
     // foils: pool words free of the letter, the panel's drops excluded, never an item word
     const itemWords = new Set(items.map((i) => i.word));
-    const clean = pool.filter((p) => !letterFold(p.word, loc).includes(l.L) && !nfdBase(p.word).includes(l.L) && !drop.has(p.word) && !itemWords.has(p.word))
+    // (sound fix 2026-12-16) never a foil that BEGINS with the letter's sound (en car on K) — lib/first-sound.js
+    const FS = require('../../lib/first-sound.js');
+    const clean = pool.filter((p) => !letterFold(p.word, loc).includes(l.L) && !nfdBase(p.word).includes(l.L) && !drop.has(p.word) && !itemWords.has(p.word) && !FS.soundsLike(p.word, l.L, loc))
       .sort((a, b) => [...a.word].length - [...b.word].length || (a.word < b.word ? -1 : 1));
     const take = (arr, n) => arr.slice(0, n);
     const initialOf = (p) => first(p.word, gOf.get(p.word));
-    const pairF = r.pair ? take(clean.filter((p) => initialOf(p) === r.pair), FOILS.pair) : [];
+    const pairF = r.pair ? take(clean.filter((p) => initialOf(p) === r.pair && FS.wrongStart(p.word, r.pair, loc) !== true), FOILS.pair) : [];   // heard as the pair letter
     const avoidF = take(clean.filter((p) => (r.avoid || []).includes(initialOf(p)) && !pairF.includes(p)), FOILS.avoid);
     // a plain foil starts with neither the pair nor an avoid letter by SOUND or by SPELLING: the builder picks
     // avoid-initial foils by first letter, the verifier by first grapheme, so de "Ei" (e-letter, ei-sound) is neither
@@ -125,7 +127,36 @@ function assemble(loc, cand, review, exclude = new Set()) {
   return { blocks, refused, notes };
 }
 
+/**
+ * The sound rules (2026-12-16, lib/first-sound.js) over letter blocks: a child judges a picture's name by its SOUND.
+ *   1. no foil BEGINS with the letter's sound (en car on K, kite on C, eye on I; fr eau on O)
+ *   2. the letter has enough items that begin with its SOUND (en arm / owl / oven do not) — the type swaps the others
+ *      off a page after the draw, so this is a count, reported with the words it will never show at the start
+ *   3. the pair letter and every avoid letter sound different from the letter (en K or C? cannot be heard)
+ * Rules 1 and 3 hold for every letter that can carry a beginning-sound page (≥ 3 items heard at the start: the K-317 L1
+ * floor); a letter below it only feeds the middle / end faces, where a foil that begins with the sound is the design.
+ * Returns [{ L, level: 'error' | 'note', msg }].
+ */
+function soundFindings(loc, blocks, level) {
+  const FS = require('../../lib/first-sound.js');
+  const out = [];
+  if (!FS.RULE_LOCALES.includes(loc)) return out;
+  const first = (x) => (level === 'sound' && x.graphemes ? x.graphemes[0] : [...x.word.toLocaleLowerCase(loc)][0]);
+  for (const b of blocks) {
+    const ini = (b.items || []).filter((i) => first(i) === b.L);
+    const wrong = ini.filter((i) => FS.wrongStart(i.word, b.L, loc) === true);
+    const heard = ini.length - wrong.length;
+    if (FS.letterSounds(b.L, loc) === null) continue;   // a silent letter (fr / es / it h): a spelling page, not judged
+    if (wrong.length) out.push({ L: b.L, level: 'note', msg: `letter ${b.L}: ${wrong.map((i) => i.word + ' [' + FS.firstSound(i.word, loc) + ']').join(', ')} begin with the letter, not its sound — swapped off a page after the draw (${heard} heard at the start)` });
+    const gated = heard >= 3 ? 'error' : 'note';
+    for (const p of [b.pair, ...(b.avoid || [])].filter(Boolean)) if (FS.sameSound(b.L, p, loc)) out.push({ L: b.L, level: gated, msg: `letter ${b.L}: ${p === b.pair ? 'pair' : 'avoid'} letter ${p} has the same sound` });
+    const sl = (b.foils || []).filter((f) => FS.soundsLike(f.word, b.L, loc));
+    if (sl.length) out.push({ L: b.L, level: gated, msg: `letter ${b.L}: foils that begin with its sound: ${sl.map((f) => f.word + ' [' + FS.firstSound(f.word, loc) + ']').join(', ')}` });
+  }
+  return out;
+}
+
 /** Findings of the family gate that only mean "this letter cannot carry that face" (never an error). */
 const CAPACITY = /initial items <|medial items <|final items <|foils < |foils begin with|initial words in the eligible/;
 
-module.exports = { enUnheardOnly, poolOf, segment, assemble, CAPACITY };
+module.exports = { enUnheardOnly, poolOf, segment, assemble, soundFindings, CAPACITY };

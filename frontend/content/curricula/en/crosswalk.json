@@ -69,6 +69,18 @@
    ],
    "by": "code"
   },
+  "K:which-holds-more": {
+   "rows": [
+    {
+     "id": "P-MATH 8",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "Comparing what containers hold by pouring is a goal of the Head Start ELOF (P-MATH 8); the Kindergarten standard K.MD.A.2 is taught by K:compare-capacity, which also counts the cups that fill a jar."
+  },
   "K:patterns": {
    "rows": [
     {
@@ -84,6 +96,18 @@
     }
    ],
    "by": "review"
+  },
+  "K:count-to-30": {
+   "rows": [
+    {
+     "id": "P-MATH 1",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "Counting to 30 is a goal of the Head Start ELOF (P-MATH 1); the Kindergarten standard K.CC.A.1 (count to 100) is taught by the Kindergarten counting points."
   },
   "K:one-to-one": {
    "rows": [
@@ -293,6 +317,10 @@
    ],
    "by": "review"
   },
+  "K:name-the-coins": {
+   "none": "The Common Core names no Kindergarten standard on coins; coins come first in grade 2 (2.MD.C.8, word problems with money).",
+   "by": "review"
+  },
   "K:count-sides": {
    "rows": [
     {
@@ -420,6 +448,10 @@
    "none": "the point names no standard of these documents (\"SS:calendar\")",
    "by": "code"
   },
+  "K:my-day": {
+   "none": "The Head Start ELOF names no goal for the times of the day; the Common Core takes up time in grade 1 (1.MD.B.3, time in hours).",
+   "by": "review"
+  },
   "K:tally-marks": {
    "rows": [
     {
@@ -480,6 +512,18 @@
     }
    ],
    "by": "code"
+  },
+  "K:name-solid-shapes": {
+   "rows": [
+    {
+     "id": "P-MATH 9",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "Naming solid shapes is a goal of the Head Start ELOF (P-MATH 9); the Common Core asks it of Kindergarten (K.G.A.2), where the lesson Name the Solid Shapes of k-shapes teaches it."
   },
   "K:combine-groups": {
    "rows": [
@@ -2115,6 +2159,16 @@
    ],
    "by": "review"
   },
+  "3:liquid-volume-or-weight": {
+   "rows": [
+    {
+     "id": "3.MD.A.2",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:kilometres-and-metres": {
    "rows": [
     {
@@ -2650,6 +2704,34 @@
    ],
    "by": "code"
   },
+  "K:letter-or-word": {
+   "rows": [
+    {
+     "id": "RF.K.1.b",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
+  "K:write-for-a-reason": {
+   "rows": [
+    {
+     "id": "P-LIT 6",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    },
+    {
+     "id": "P-LIT 2",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "Writing with marks or letters for many purposes is a goal of the Head Start ELOF (P-LIT 6, P-LIT 2); the Kindergarten writing standards (W.K.1 to W.K.3) ask for a whole opinion, fact or story text."
+  },
   "K:spoken-written-words": {
    "rows": [
     {
@@ -2679,6 +2761,18 @@
     }
    ],
    "by": "code"
+  },
+  "K:same-or-different-words": {
+   "rows": [
+    {
+     "id": "P-LIT 1",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "Hearing that two words differ in one sound is a goal of the Head Start ELOF (P-LIT 1); the Common Core names no Kindergarten standard for it (RF.K.2 works with the sounds of one word)."
   },
   "K:how-many-words": {
    "rows": [
@@ -2733,8 +2827,16 @@
    "by": "code"
   },
   "K:write-my-name": {
-   "none": "the point names no standard of these documents (\"READINESS:write-my-name\")",
-   "by": "code"
+   "rows": [
+    {
+     "id": "P-LIT 6",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "Writing one's own name is a goal of the Head Start ELOF (P-LIT 6); the Common Core names no standard for it (L.K.1.a prints letters)."
   },
   "K:count-syllables": {
    "rows": [
@@ -2762,6 +2864,18 @@
    ],
    "by": "review"
   },
+  "K:two-words-make-one": {
+   "rows": [
+    {
+     "id": "P-LIT 1",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "Forming a compound word from two spoken words is a goal of the Head Start ELOF (P-LIT 1); the Common Core names no Kindergarten standard for compound words (L.2.4.d reads them in grade 2)."
+  },
   "K:onset-rime-blend": {
    "rows": [
     {
@@ -2771,6 +2885,18 @@
     }
    ],
    "by": "code"
+  },
+  "K:push-the-sounds": {
+   "rows": [
+    {
+     "id": "P-LIT 1",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "Blending and segmenting sounds with counters and no letters is a goal of the Head Start ELOF (P-LIT 1); the Kindergarten standards RF.K.2.b to RF.K.2.d are taught by the Kindergarten sound points."
   },
   "K:letter-case": {
    "rows": [
@@ -2802,6 +2928,24 @@
     }
    ],
    "by": "review"
+  },
+  "K:label-first-sounds": {
+   "rows": [
+    {
+     "id": "P-LIT 3",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    },
+    {
+     "id": "P-LIT 6",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "Labeling a picture with the letter of its first sound is a goal of the Head Start ELOF (P-LIT 3, P-LIT 6); the Kindergarten standard W.K.2 asks for a whole fact text."
   },
   "K:category-odd-one-out": {
    "rows": [
@@ -2909,6 +3053,16 @@
    ],
    "by": "code"
   },
+  "K:problem-and-solution": {
+   "rows": [
+    {
+     "id": "RL.K.3",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
   "K:story-questions": {
    "rows": [
     {
@@ -2985,6 +3139,10 @@
    ],
    "by": "review"
   },
+  "K:choose-a-book-and-read": {
+   "none": "The Common Core names no Kindergarten standard for choosing one's own book and reading alone for longer; RL.K.10 asks for group reading activities.",
+   "by": "review"
+  },
   "K:whole-body-listening": {
    "rows": [
     {
@@ -3024,6 +3182,18 @@
     }
    ],
    "by": "review"
+  },
+  "K:voice-that-fits": {
+   "rows": [
+    {
+     "id": "P-LC 4",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "Matching one's voice and words to the place and the listener is a goal of the Head Start ELOF (P-LC 4); the Common Core names no Kindergarten standard for it (SL.K.6 asks to speak audibly)."
   },
   "K:keep-a-conversation-going": {
    "rows": [
@@ -3078,6 +3248,18 @@
     }
    ],
    "by": "review"
+  },
+  "K:my-new-words": {
+   "rows": [
+    {
+     "id": "P-LC 6",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "Using new words from a read-aloud is a goal of the Head Start ELOF (P-LC 6); the Common Core asks it of Kindergarten (L.K.6)."
   },
   "K:speak-clearly": {
    "rows": [
@@ -3315,6 +3497,18 @@
    ],
    "by": "code"
   },
+  "K:say-it-right": {
+   "rows": [
+    {
+     "id": "P-LC 5",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "Saying plurals, the past tense and pronouns aloud is a goal of the Head Start ELOF (P-LC 5); the Common Core takes up written plural nouns in Kindergarten (L.K.1.c, taught by K:singular-plural)."
+  },
   "K:word-parts-s-un-less": {
    "rows": [
     {
@@ -3364,6 +3558,16 @@
     }
    ],
    "by": "code"
+  },
+  "K:spell-blend-words": {
+   "rows": [
+    {
+     "id": "L.K.2.d",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
   },
   "K:digraphs-k": {
    "rows": [
@@ -3625,6 +3829,22 @@
     }
    ],
    "by": "review"
+  },
+  "K:share-and-celebrate": {
+   "none": "The Head Start ELOF names no goal for sharing written work or for appreciating the art of others (it has no creative arts domain); the Common Core names no Kindergarten standard for it.",
+   "by": "review"
+  },
+  "K:class-thank-you-note": {
+   "rows": [
+    {
+     "id": "P-LIT 6",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "Shared writing with the class is a goal of the Head Start ELOF (P-LIT 6); the Common Core's W.K.5 (add details with guidance) is taught by K:authors-chair-add-detail."
   },
   "K:fix-the-spelling": {
    "rows": [
@@ -5723,8 +5943,8 @@
    "by": "code"
   },
   "2:reading-journal": {
-   "none": "the point names no standard of these documents (\"READINESS:reading-journal\")",
-   "by": "code"
+   "none": "The Common Core names no standard for choosing one's own book and keeping a reading log; RL.2.10 asks for reading grade-level texts proficiently.",
+   "by": "review"
   },
   "2:fairy-tale-features": {
    "none": "the point names no standard of these documents (\"READINESS:fairy-tale-features\")",
@@ -6100,6 +6320,16 @@
    ],
    "by": "code"
   },
+  "3:word-partners-in-a-text": {
+   "rows": [
+    {
+     "id": "L.3.5.a",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:dictionary-glossary": {
    "rows": [
     {
@@ -6149,6 +6379,16 @@
   },
   "3:connections-self-text-world": {
    "none": "The Common Core names no K-3 standard for connections to one's own life, to other texts and to the world.",
+   "by": "review"
+  },
+  "3:read-mark-and-fix": {
+   "rows": [
+    {
+     "id": "RF.3.4.c",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "review"
   },
   "3:central-message": {
@@ -6212,8 +6452,8 @@
    "by": "code"
   },
   "3:chapter-book-log": {
-   "none": "the point names no standard of these documents (\"READINESS:chapter-book-log\")",
-   "by": "code"
+   "none": "The Common Core names no standard for choosing one's own chapter book and keeping a reading log; RL.3.10 asks for reading grade-level texts proficiently.",
+   "by": "review"
   },
   "3:book-presentation": {
    "none": "the point names no standard of these documents (\"READINESS:book-presentation\")",
@@ -6713,6 +6953,16 @@
    ],
    "by": "code"
   },
+  "3:pronoun-cases": {
+   "rows": [
+    {
+     "id": "L.3.1.a",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:homophones": {
    "rows": [
     {
@@ -6831,6 +7081,16 @@
    ],
    "by": "review"
   },
+  "3:write-poems-with-craft": {
+   "rows": [
+    {
+     "id": "L.3.3.a",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:write-a-fairy-tale": {
    "none": "the point names no standard of these documents (\"READINESS:write-a-fairy-tale\")",
    "by": "code"
@@ -6921,6 +7181,21 @@
    ],
    "by": "code"
   },
+  "3:rhyme-scheme-and-sound-devices": {
+   "rows": [
+    {
+     "id": "RL.3.5",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "RL.2.4",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "3:poem-rhyme-simile-repetition": {
    "none": "the point names no standard of these documents (\"READINESS:poem-rhyme-simile-repetition\")",
    "by": "code"
@@ -6961,6 +7236,16 @@
    ],
    "by": "code"
   },
+  "3:first-or-third-person": {
+   "rows": [
+    {
+     "id": "RL.4.6",
+     "rel": "teaches",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
+  },
   "3:literal-nonliteral": {
    "rows": [
     {
@@ -6968,6 +7253,16 @@
      "rel": "teaches",
      "grade": "3"
     },
+    {
+     "id": "RL.3.4",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
+  "3:authors-tools": {
+   "rows": [
     {
      "id": "RL.3.4",
      "rel": "teaches",
@@ -7054,9 +7349,31 @@
    ],
    "by": "review"
   },
+  "K:light-helps-us-see": {
+   "rows": [
+    {
+     "id": "1-PS4-2",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "K:safe-scientists": {
    "none": "NGSS sets no performance expectation for classroom safety; safe practice is part of every investigation of its science practices.",
    "by": "review"
+  },
+  "K:scientist-tools": {
+   "rows": [
+    {
+     "id": "P-SCI 1",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "Using a hand lens, a balance, a ruler and a measuring cup is a goal of the Head Start ELOF (P-SCI 1); NGSS sets no Kindergarten performance expectation for using tools."
   },
   "K:human-body": {
    "rows": [
@@ -7234,6 +7551,18 @@
    "by": "review",
    "noneSchool": "Scientific talk (predict, observe, tell what we found out) is a goal of the Head Start ELOF (P-SCI 2); NGSS sets no Kindergarten performance expectation for it."
   },
+  "K:we-found-out": {
+   "rows": [
+    {
+     "id": "P-SCI 4",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "Looking up a class question with an adult is a goal of the Head Start ELOF (P-SCI 4); the Kindergarten standard W.K.8 (recall or gather information) is taught by K:class-research-plan."
+  },
   "K:animal-groups-homes": {
    "rows": [
     {
@@ -7341,6 +7670,10 @@
    "none": "NGSS sets no Kindergarten performance expectation about rocks; describing materials by observable properties is 2-PS1-1, two grades up.",
    "by": "review"
   },
+  "K:uses-of-rocks-soil-water": {
+   "none": "NGSS sets no K-2 performance expectation on the everyday uses of rocks, soil and water; K-ESS3-1 models where living things find what they need.",
+   "by": "review"
+  },
   "K:inventions-and-scientists": {
    "none": "NGSS treats science as a human endeavor in its connections, with no performance expectation about named scientists or inventions.",
    "by": "review"
@@ -7410,6 +7743,10 @@
     }
    ],
    "by": "code"
+  },
+  "K:magnets-push-and-pull": {
+   "none": "NGSS takes up magnets in grade 3 (3-PS2-3, taught by 3:what-magnets-pull); K-PS2-1 compares pushes and pulls of different strengths.",
+   "by": "review"
   },
   "K:good-science-listeners": {
    "rows": [
@@ -7597,6 +7934,10 @@
      "grade": "1"
     }
    ],
+   "by": "review"
+  },
+  "1:life-cycles-bird-mammal-fish": {
+   "none": "NGSS takes up diverse life cycles in grade 3 (3-LS1-1); grade 1 (1-LS3-1) compares young animals with their parents.",
    "by": "review"
   },
   "1:plant-parts": {
@@ -7888,6 +8229,16 @@
    ],
    "by": "code"
   },
+  "1:sort-by-property": {
+   "rows": [
+    {
+     "id": "2-PS1-1",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "1:soil-detectives": {
    "none": "NGSS has no K-2 standard on soil; describing materials by observable properties is 2-PS1-1, a grade up.",
    "by": "review"
@@ -7898,6 +8249,16 @@
      "id": "K-ESS3-3",
      "rel": "teaches",
      "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
+  "1:puddle-to-ocean": {
+   "rows": [
+    {
+     "id": "2-ESS2-3",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "review"
@@ -8310,6 +8671,16 @@
    "none": "the point names no standard of these documents (\"READINESS:avoid-waste\")",
    "by": "code"
   },
+  "2:reduce-reuse-recycle-replant": {
+   "rows": [
+    {
+     "id": "K-ESS3-3",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
   "2:moon-phases": {
    "rows": [
     {
@@ -8576,6 +8947,16 @@
    ],
    "by": "code"
   },
+  "3:drought-and-flood": {
+   "rows": [
+    {
+     "id": "3-LS4-3",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:habitat-change": {
    "rows": [
     {
@@ -8830,6 +9211,16 @@
    ],
    "by": "code"
   },
+  "3:texas-fossils": {
+   "rows": [
+    {
+     "id": "3-LS4-1",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:variation-in-a-group": {
    "rows": [
     {
@@ -8885,6 +9276,16 @@
    ],
    "by": "review"
   },
+  "K:what-is-this-place-like": {
+   "rows": [
+    {
+     "id": "D2.Geo.6.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
   "K:neighborhood-map": {
    "rows": [
     {
@@ -8901,8 +9302,16 @@
    "by": "review"
   },
   "K:me-and-a-friend": {
-   "none": "the point names no standard of these documents (\"READINESS:me-and-a-friend\")",
-   "by": "code"
+   "rows": [
+    {
+     "id": "P-SE 9",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "Telling how one is like a friend and different is a goal of the Head Start ELOF (P-SE 9); C3 names no Kindergarten standard for it."
   },
   "K:family": {
    "none": "The C3 Framework names no family members, kinship words or family tree in its K-2 indicators (civics, economics, geography, history).",
@@ -9026,6 +9435,10 @@
    ],
    "by": "review"
   },
+  "K:solve-it-in-six-steps": {
+   "none": "C3 names the steps of solving a problem only in its dimension Taking Informed Action (D4), which the registry does not hold; no K-2 standard of its dimension 2 names them.",
+   "by": "review"
+  },
   "K:choosing-one-thing": {
    "rows": [
     {
@@ -9097,6 +9510,18 @@
     }
    ],
    "by": "review"
+  },
+  "K:pretend-bakery": {
+   "rows": [
+    {
+     "id": "P-ATL 13",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "Pretend play is a goal of the Head Start ELOF (P-ATL 13); C3 names buying and choosing in grades K-2 (D2.Eco.1.K-2) as a choice, not as play."
   },
   "K:community-helpers": {
    "rows": [
@@ -9178,6 +9603,10 @@
    ],
    "by": "review"
   },
+  "K:our-two-flags": {
+   "none": "The Texas flag is a Texas pre-K outcome; the Head Start ELOF names no social studies goal, and C3 D2.Civ.5.K-2 (the United States flag) is taught by K:our-flag.",
+   "by": "review"
+  },
   "K:the-two-pledges": {
    "none": "C3 names no standard for reciting a pledge; D2.Civ.8.K-2 (democratic principles) is about describing principles, which the Grade 1 and 2 pledge pages do.",
    "by": "review"
@@ -9186,6 +9615,16 @@
    "rows": [
     {
      "id": "D2.Geo.6.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "K:helped-shape-texas": {
+   "rows": [
+    {
+     "id": "D2.His.3.K-2",
      "rel": "teaches",
      "grade": "K-2"
     }
@@ -9489,6 +9928,16 @@
    ],
    "by": "review"
   },
+  "1:choices-when-we-buy": {
+   "rows": [
+    {
+     "id": "D2.Eco.1.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
   "1:us-symbols": {
    "rows": [
     {
@@ -9497,6 +9946,10 @@
      "grade": "K-2"
     }
    ],
+   "by": "review"
+  },
+  "1:symbols-of-texas-and-the-us": {
+   "none": "C3 names no K-2 standard on state and national symbols; 1:us-symbols carries D2.Civ.8.K-2 for the national ones.",
    "by": "review"
   },
   "1:the-two-pledges": {
@@ -9617,6 +10070,16 @@
    "rows": [
     {
      "id": "D2.Geo.10.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:people-change-the-land": {
+   "rows": [
+    {
+     "id": "D2.Geo.5.K-2",
      "rel": "teaches",
      "grade": "K-2"
     }
@@ -9828,6 +10291,16 @@
    "rows": [
     {
      "id": "D2.Civ.8.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:individualism-and-inventiveness": {
+   "rows": [
+    {
+     "id": "D2.His.3.K-2",
      "rel": "teaches",
      "grade": "K-2"
     }
@@ -10048,6 +10521,16 @@
     },
     {
      "id": "D2.Geo.7.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:people-goods-ideas-move": {
+   "rows": [
+    {
+     "id": "D2.Geo.7.3-5",
      "rel": "teaches",
      "grade": "3-5"
     }
@@ -10085,6 +10568,16 @@
    "by": "review"
   },
   "3:living-with-the-land": {
+   "rows": [
+    {
+     "id": "D2.Geo.4.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:adapt-or-modify": {
    "rows": [
     {
      "id": "D2.Geo.4.3-5",
@@ -10242,6 +10735,10 @@
      "grade": "3-5"
     }
    ],
+   "by": "review"
+  },
+  "3:why-communities-formed": {
+   "none": "C3 names no 3-5 standard on why people formed communities; D2.Geo.6.3-5 asks what shapes where people live.",
    "by": "review"
   },
   "3:breakthroughs": {
@@ -10458,6 +10955,10 @@
    "none": "C3 3-5 names no standard for cultural or ethnic celebrations.",
    "by": "review"
   },
+  "3:writers-artists-heritage": {
+   "none": "C3 names no 3-5 standard on writers and artists who keep a community's heritage; D2.Geo.6.3-5 asks how culture shapes a place.",
+   "by": "review"
+  },
   "3:citizens-take-part": {
    "rows": [
     {
@@ -10607,6 +11108,16 @@
    ],
    "by": "review"
   },
+  "K:germs-spread-vaccines-help": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
   "K:what-makes-a-grown-up-trusted": {
    "rows": [
     {
@@ -10628,6 +11139,16 @@
    "by": "review"
   },
   "K:keep-away-from-harmful-things": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "K:sharp-and-dangerous-things": {
    "rows": [
     {
      "id": "NHES.1.2.3",
@@ -10678,6 +11199,16 @@
    ],
    "by": "review"
   },
+  "K:everyone-learns-their-way": {
+   "rows": [
+    {
+     "id": "NHES.4.2.5",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
   "K:making-a-new-friend": {
    "rows": [
     {
@@ -10714,6 +11245,28 @@
    ],
    "by": "review"
   },
+  "K:screen-feels-bad-get-help": {
+   "rows": [
+    {
+     "id": "NHES.4.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "K:digital-tools-safely": {
+   "rows": [
+    {
+     "id": "P-PMP 6",
+     "rel": "prepares",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "Using a tablet safely with the teacher is a Texas pre-K outcome; the Head Start ELOF names it only as personal safety (P-PMP 6), and no Kindergarten standard names digital tools."
+  },
   "K:healthy-food": {
    "rows": [
     {
@@ -10731,6 +11284,16 @@
      "rel": "teaches",
      "grade": "P",
      "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
+  "K:foods-that-help-me-grow": {
+   "rows": [
+    {
+     "id": "NHES.1.2.4",
+     "rel": "teaches",
+     "grade": "P-2"
     }
    ],
    "by": "review"
@@ -10814,6 +11377,21 @@
    ],
    "by": "review"
   },
+  "1:poisoning-look-get-help": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
+    },
+    {
+     "id": "NHES.3.2.2",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
   "1:medicine-safety": {
    "rows": [
     {
@@ -10878,6 +11456,16 @@
    "rows": [
     {
      "id": "NHES.4.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "1:online-feels-wrong-get-help": {
+   "rows": [
+    {
+     "id": "NHES.3.2.2",
      "rel": "teaches",
      "grade": "P-2"
     }
@@ -11017,6 +11605,16 @@
    ],
    "by": "review"
   },
+  "1:health-messages-in-media": {
+   "rows": [
+    {
+     "id": "NHES.2.2.1",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
   "1:common-food-allergies": {
    "rows": [
     {
@@ -11082,6 +11680,16 @@
    "by": "review"
   },
   "2:germs-and-vaccines": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:protect-five-senses": {
    "rows": [
     {
      "id": "NHES.1.2.3",
@@ -11220,6 +11828,16 @@
    "rows": [
     {
      "id": "NHES.4.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:poisoning-what-to-do": {
+   "rows": [
+    {
+     "id": "NHES.3.2.2",
      "rel": "teaches",
      "grade": "P-2"
     }
@@ -11532,6 +12150,16 @@
    ],
    "by": "review"
   },
+  "3:say-no-to-unhealthy-eating": {
+   "rows": [
+    {
+     "id": "NHES.4.5.5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
   "3:parts-of-wellness": {
    "rows": [
     {
@@ -11556,6 +12184,16 @@
    "rows": [
     {
      "id": "NHES.1.5.7",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:signs-of-poisoning": {
+   "rows": [
+    {
+     "id": "NHES.3.5.1",
      "rel": "teaches",
      "grade": "3-5"
     }
@@ -11618,6 +12256,16 @@
      "id": "NHES.7.5.1",
      "rel": "teaches",
      "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:four-body-systems": {
+   "rows": [
+    {
+     "id": "4-LS1-1",
+     "rel": "teaches",
+     "grade": "4"
     }
    ],
    "by": "review"
@@ -11827,6 +12475,16 @@
    ],
    "by": "review"
   },
+  "3:harm-to-mental-social-health": {
+   "rows": [
+    {
+     "id": "NHES.1.5.3",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
   "3:friends-pressure-say-no": {
    "rows": [
     {
@@ -11846,6 +12504,16 @@
    "rows": [
     {
      "id": "NHES.4.5.7",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:respond-to-bullying": {
+   "rows": [
+    {
+     "id": "NHES.4.5.3",
      "rel": "teaches",
      "grade": "3-5"
     }
@@ -12087,6 +12755,60 @@
    ],
    "by": "review",
    "noneSchool": "Planning one's own center time is a goal of the Head Start ELOF (P-ATL 10); the K-12 documents name no such goal."
+  },
+  "K:keep-trying": {
+   "rows": [
+    {
+     "id": "P-ATL 7",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "Keeping at a hard task is a goal of the Head Start ELOF (P-ATL 7); no Kindergarten standard of the Common Core or the national health standards names it."
+  },
+  "K:feelings-and-what-helps": {
+   "rows": [
+    {
+     "id": "P-SE 6",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    },
+    {
+     "id": "P-SE 8",
+     "rel": "prepares",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "Seeing that others feel differently and choosing what helps with a feeling are goals of the Head Start ELOF (P-SE 6, P-SE 8); the national health standards name them from Kindergarten on only as health behaviors."
+  },
+  "K:solve-a-toy-problem": {
+   "rows": [
+    {
+     "id": "P-SE 5",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "Solving a conflict with another child is a goal of the Head Start ELOF (P-SE 5); no Kindergarten standard of the Common Core or C3 names it."
+  },
+  "K:put-materials-back": {
+   "rows": [
+    {
+     "id": "P-ATL 3",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "Caring for classroom materials is a goal of the Head Start ELOF (P-ATL 3); no Kindergarten standard of the Common Core or the national health standards names it."
   }
  }
 }

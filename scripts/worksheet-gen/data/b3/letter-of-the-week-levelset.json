@@ -5,7 +5,7 @@
    {
     "L": "a",
     "upper": "A",
-    "pair": "o",
+    "pair": "b",
     "avoid": [
      "o",
      "e"
@@ -636,17 +636,40 @@
       "noun": "jug",
       "key": "jug",
       "word": "jug"
+     },
+     {
+      "theme": "classroom",
+      "noun": "book",
+      "key": "book",
+      "word": "book"
+     },
+     {
+      "theme": "christmas",
+      "noun": "bell",
+      "key": "bell",
+      "word": "bell"
+     },
+     {
+      "theme": "spring",
+      "noun": "bird",
+      "key": "bird",
+      "word": "bird"
+     },
+     {
+      "theme": "winter",
+      "noun": "boots",
+      "key": "boots",
+      "word": "boots"
      }
     ]
    },
    {
     "L": "c",
     "upper": "C",
-    "pair": "k",
+    "pair": "g",
     "avoid": [
-     "k",
-     "o",
-     "g"
+     "g",
+     "o"
     ],
     "items": [
      {
@@ -956,40 +979,28 @@
     ],
     "foils": [
      {
-      "theme": "around the house",
-      "noun": "key",
-      "key": "key",
-      "word": "key"
+      "theme": "farm animals",
+      "noun": "goat",
+      "key": "goat",
+      "word": "goat"
      },
      {
       "theme": "Things That Fly",
-      "noun": "kite",
-      "key": "kite",
-      "word": "kite"
+      "noun": "goose",
+      "key": "goose",
+      "word": "goose"
      },
      {
-      "theme": "At the Supermarket",
-      "noun": "kiwi",
-      "key": "kiwi",
-      "word": "kiwi"
+      "theme": "accessories",
+      "noun": "glove",
+      "key": "glove",
+      "word": "glove"
      },
      {
       "theme": "around the house",
       "noun": "knife",
       "key": "knife",
       "word": "knife"
-     },
-     {
-      "theme": "animals",
-      "noun": "koala",
-      "key": "koala",
-      "word": "koala"
-     },
-     {
-      "theme": "zoo animals",
-      "noun": "kangaroo",
-      "key": "kangaroo",
-      "word": "kangaroo"
      },
      {
       "theme": "camping",
@@ -4118,12 +4129,6 @@
     ],
     "foils": [
      {
-      "theme": "body parts",
-      "noun": "ear",
-      "key": "ear",
-      "word": "ear"
-     },
-     {
       "theme": "At the Supermarket",
       "noun": "egg",
       "key": "egg",
@@ -4134,12 +4139,6 @@
       "noun": "elf",
       "key": "elf",
       "word": "elf"
-     },
-     {
-      "theme": "body parts",
-      "noun": "eye",
-      "key": "eye",
-      "word": "eye"
      },
      {
       "theme": "space",
@@ -4565,9 +4564,9 @@
    {
     "L": "k",
     "upper": "K",
-    "pair": "c",
+    "pair": "g",
     "avoid": [
-     "c",
+     "g",
      "h"
     ],
     "items": [
@@ -5055,40 +5054,40 @@
     ],
     "foils": [
      {
-      "theme": "At the Supermarket",
-      "noun": "can",
-      "key": "can",
-      "word": "can"
-     },
-     {
-      "theme": "accessories",
-      "noun": "cap",
-      "key": "cap",
-      "word": "cap"
+      "theme": "around the house",
+      "noun": "gate",
+      "key": "gate",
+      "word": "gate"
      },
      {
       "theme": "toys",
-      "noun": "car",
-      "key": "car",
-      "word": "car"
+      "noun": "girl",
+      "key": "girl",
+      "word": "girl"
      },
      {
-      "theme": "animals",
-      "noun": "cat",
-      "key": "cat",
-      "word": "cat"
+      "theme": "classroom",
+      "noun": "glue",
+      "key": "glue",
+      "word": "glue"
      },
      {
       "theme": "farm animals",
-      "noun": "cow",
-      "key": "cow",
-      "word": "cow"
+      "noun": "goat",
+      "key": "goat",
+      "word": "goat"
      },
      {
-      "theme": "around the house",
-      "noun": "cup",
-      "key": "cup",
-      "word": "cup"
+      "theme": "Things That Fly",
+      "noun": "goose",
+      "key": "goose",
+      "word": "goose"
+     },
+     {
+      "theme": "accessories",
+      "noun": "glove",
+      "key": "glove",
+      "word": "glove"
      },
      {
       "theme": "At the Supermarket",
@@ -5107,12 +5106,6 @@
       "noun": "hen",
       "key": "hen",
       "word": "hen"
-     },
-     {
-      "theme": "At the Supermarket",
-      "noun": "cart",
-      "key": "cart",
-      "word": "cart"
      },
      {
       "theme": "occupations",
@@ -6859,12 +6852,6 @@
       "word": "ant"
      },
      {
-      "theme": "body parts",
-      "noun": "arm",
-      "key": "arm",
-      "word": "arm"
-     },
-     {
       "theme": "christmas",
       "noun": "angel",
       "key": "angel",
@@ -6875,12 +6862,6 @@
       "noun": "angry",
       "key": "angry",
       "word": "angry"
-     },
-     {
-      "theme": "occupations",
-      "noun": "artist",
-      "key": "artist",
-      "word": "artist"
      },
      {
       "theme": "Things That Fly",
@@ -6983,6 +6964,18 @@
       "noun": "fan",
       "key": "fan",
       "word": "fan"
+     },
+     {
+      "theme": "fruits",
+      "noun": "apple",
+      "key": "apple",
+      "word": "apple"
+     },
+     {
+      "theme": "vehicles",
+      "noun": "ambulance",
+      "key": "ambulance",
+      "word": "ambulance"
      }
     ]
    },
@@ -12295,6 +12288,47 @@
        "t",
        "ü",
        "r"
+      ]
+     },
+     {
+      "theme": "fruits",
+      "noun": "pineapple",
+      "key": "pineapple",
+      "word": "Ananas",
+      "graphemes": [
+       "a",
+       "n",
+       "a",
+       "n",
+       "a",
+       "s"
+      ]
+     },
+     {
+      "theme": "fruits",
+      "noun": "avocado",
+      "key": "avocado",
+      "word": "Avocado",
+      "graphemes": [
+       "a",
+       "v",
+       "o",
+       "c",
+       "a",
+       "d",
+       "o"
+      ]
+     },
+     {
+      "theme": "shapes",
+      "noun": "oval",
+      "key": "oval",
+      "word": "Oval",
+      "graphemes": [
+       "o",
+       "v",
+       "a",
+       "l"
       ]
      }
     ]
@@ -37525,6 +37559,128 @@
       "split": [
        "vert"
       ]
+     },
+     {
+      "theme": "zoo animals",
+      "noun": "elephant",
+      "key": "elephant",
+      "word": "éléphant",
+      "graphemes": [
+       "é",
+       "l",
+       "é",
+       "p",
+       "h",
+       "a",
+       "n",
+       "t"
+      ],
+      "pos": 0,
+      "split": [
+       "é",
+       "lé",
+       "phant"
+      ]
+     },
+     {
+      "theme": "shapes",
+      "noun": "star",
+      "key": "star",
+      "word": "étoile",
+      "graphemes": [
+       "é",
+       "t",
+       "o",
+       "i",
+       "l",
+       "e"
+      ],
+      "pos": 0,
+      "split": [
+       "é",
+       "toile"
+      ]
+     },
+     {
+      "theme": "tools",
+      "noun": "ladder",
+      "key": "ladder",
+      "word": "échelle",
+      "graphemes": [
+       "é",
+       "c",
+       "h",
+       "e",
+       "l",
+       "l",
+       "e"
+      ],
+      "pos": 0,
+      "split": [
+       "é",
+       "chelle"
+      ]
+     },
+     {
+      "theme": "forest creatures",
+      "noun": "squirrel",
+      "key": "squirrel",
+      "word": "écureuil",
+      "graphemes": [
+       "é",
+       "c",
+       "u",
+       "r",
+       "e",
+       "u",
+       "i",
+       "l"
+      ],
+      "pos": 0,
+      "split": [
+       "é",
+       "cu",
+       "reuil"
+      ]
+     },
+     {
+      "theme": "kitchen tools",
+      "noun": "sponge",
+      "key": "sponge",
+      "word": "éponge",
+      "graphemes": [
+       "é",
+       "p",
+       "o",
+       "n",
+       "g",
+       "e"
+      ],
+      "pos": 0,
+      "split": [
+       "é",
+       "ponge"
+      ]
+     },
+     {
+      "theme": "clothing",
+      "noun": "scarf",
+      "key": "scarf",
+      "word": "écharpe",
+      "graphemes": [
+       "é",
+       "c",
+       "h",
+       "a",
+       "r",
+       "p",
+       "e"
+      ],
+      "pos": 0,
+      "split": [
+       "é",
+       "charpe"
+      ]
      }
     ],
     "foils": [
@@ -41130,12 +41286,6 @@
       "noun": "lamb",
       "key": "lamb",
       "word": "agneau"
-     },
-     {
-      "theme": "At the Supermarket",
-      "noun": "water",
-      "key": "water",
-      "word": "eau"
      },
      {
       "theme": "At the Supermarket",

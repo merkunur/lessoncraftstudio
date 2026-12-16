@@ -43,6 +43,18 @@ const ELA_STRANDS = { RL: 'Reading: Literature', RI: 'Reading: Informational Tex
 // the order of the parts in the documents themselves (the registry lists nodes by id): the domains of Common Core
 // Math by the letters their ids end with, the strands of Common Core ELA by the letters their codes begin with
 const MATH_DOMAINS = ['CC', 'OA', 'NBT', 'NF', 'MD', 'G'];
+// the strands of the TEKS for science (K-5, 2021: by the number of the knowledge and skills statement) and for ELAR
+// (K-3, 2017: by the statement's wording)
+const TEKS_SCIENCE_STRANDS = [[4, 'Scientific and engineering practices'], [5, 'Recurring themes and concepts'], [6, 'Matter and energy'], [8, 'Force, motion, and energy'], [11, 'Earth and space'], [99, 'Organisms and environments']];
+const TEKS_ELAR_STRANDS = [
+  [/develops oral language|develops word structure knowledge|newly acquired vocabulary|with fluency|texts independently/, 'Foundational language skills'],
+  [/metacognitive skills/, 'Comprehension skills'],
+  [/responds to an increasingly/, 'Response skills'],
+  [/literary elements|genre-specific characteristics/, 'Multiple genres'],
+  [/critical inquiry to analyze the authors/, "Author's purpose and craft"],
+  [/writing process recursively|genre characteristics and craft to compose/, 'Composition'],
+  [/recursive inquiry processes/, 'Inquiry and research'],
+];
 const HEADINGS = new Set(['domain', 'cluster', 'strand', 'topic', 'area', 'subarea']);
 // codes in the order a teacher reads them: K.CC.A.2 before K.CC.A.10, 1.2.B before 1.10.A
 const natural = (a, b) => { const x = a.split(/[.\-]/), y = b.split(/[.\-]/); for (let i = 0; i < Math.max(x.length, y.length); i++) { const p = x[i] || '', q = y[i] || ''; if (p === q) continue; const R = { i: 1, ii: 2, iii: 3, iv: 4, v: 5, vi: 6, vii: 7, viii: 8, ix: 9, x: 10, xi: 11, xii: 12 }; if (R[p] && R[q]) return R[p] - R[q]; const n = Number(p), m = Number(q); if (p !== '' && q !== '' && !Number.isNaN(n) && !Number.isNaN(m)) return n - m; return p < q ? -1 : 1; } return 0; };
@@ -69,6 +81,9 @@ function assemble(loc, opts = {}) {
 
   // the lessons of the live units, by teaching point; a lesson that names its own objectives keeps that list
   const lessonsOf = new Map();
+  // (2026-12-16) the PRESCHOOL theme lessons, kept apart: they are the lessons of a pre-K checklist (a page whose grade is
+  // P, e.g. the Texas Prekindergarten Guidelines), never of a Kindergarten or later one (the rule just below)
+  const themeLessonsOf = new Map();
   const LAENDER_REG = { nw: 'de-nw', by: 'de-by', sn: 'de-sn' };
   const citedLessons = new Map();
   for (const u of unitsFile.units) {
@@ -76,7 +91,15 @@ function assemble(loc, opts = {}) {
     // a PRESCHOOL THEME block (Stage D-4) practises the earliest step of a Kindergarten readiness point; it does not
     // teach the Kindergarten objective (its own page shows that row as "Later grade"), so it is no lesson of a
     // standards checklist: a Kindergarten line keeps its Kindergarten lessons
-    if (u.subject === 'theme') continue;
+    if (u.subject === 'theme') {
+      const td = unitDefs.get(u.id);
+      for (const l of u.lessons) {
+        const dl = td && td.lessons ? td.lessons.find((x) => (x.id || x.point) === (l.id || l.point)) || {} : {};
+        if (!themeLessonsOf.has(l.point)) themeLessonsOf.set(l.point, []);
+        themeLessonsOf.get(l.point).push({ unit: u.slug, unitTitle: u.title, unitGrade: String(u.grade), n: l.n, title: l.title, objective: l.objective, papers: (l.paper || []).length, own: dl.standards || null });
+      }
+      continue;
+    }
     const d = unitDefs.get(u.id);
     for (const l of u.lessons) {
       // (the definition of THIS lesson: by its id where a point carries several lessons)
@@ -224,6 +247,8 @@ function assemble(loc, opts = {}) {
     if (!meta) { bad(where + ': the registry has no framework ' + d.framework); continue; }
     if ((display[d.registry].frameworks[d.framework] || {}).show !== 'code') { pages.push(partsPage(d, R, meta, where)); continue; }
     const nodes = R.fw.nodes.filter((n) => n.f === d.framework && String(n.grade) === String(d.grade));
+    // a pre-K page: its own theme lessons first, then the Kindergarten lessons that also teach a line
+    const LO = String(d.grade) !== 'P' ? lessonsOf : { get: (pt) => [...(themeLessonsOf.get(pt) || []), ...(lessonsOf.get(pt) || [])] };
     const groups = [], byTitle = new Map();
     const groupOf = (n) => {
       let title = null, order = 0;
@@ -244,9 +269,18 @@ function assemble(loc, opts = {}) {
       else {
         let top = n; for (let g = 0; top.parent && g < 12; g++) top = R.byId.get(top.parent);
         const number = Number(shown(R.registry, top).code.split('.').pop());
-        if (top.kind === 'domain') { title = top.text; order = MATH_DOMAINS.indexOf(top.id.split('.').pop()); }
+        // the Texas Prekindergarten Guidelines: the domain by its own name, in the document's order (I … X)
+        if (top.kind === 'domain' && d.framework === 'tx-prek') { title = top.text; order = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'].indexOf(top.id.split('.').pop()); }
+        else if (top.kind === 'domain') { title = top.text; order = MATH_DOMAINS.indexOf(top.id.split('.').pop()); }
         // TEKS Math: the document's own title of the strand (several numbered statements share one)
         else if (d.framework === 'teks-math') { title = top.text.split('.')[0]; order = number; }
+        // (2026-12-15) TEKS social studies and health: the document's own strand label before the first period
+        // ("History.", "Physical health and hygiene--body systems."); TEKS science and ELAR: the strands the TEKS
+        // introductions name (science K-5: six strands by statement number; ELAR: seven strands, by the statement's
+        // wording, since Kindergarten has no fluency statement and its numbers shift)
+        else if (d.framework === 'teks-social-studies' || d.framework === 'teks-health') { title = top.text.split(/\.\s/)[0].replace(/--/g, ': '); order = number; }
+        else if (d.framework === 'teks-science') { title = TEKS_SCIENCE_STRANDS.find(([to]) => number <= to)[1]; order = number; }
+        else if (d.framework === 'teks-elar' && TEKS_ELAR_STRANDS.some(([re]) => re.test(top.text))) { title = TEKS_ELAR_STRANDS.find(([re]) => re.test(top.text))[1]; order = number; }
         // TEKS ELAR: the numbered "knowledge and skills" statement the expectation stands under (the registry holds
         // no short title for it, and none is invented)
         else { title = (d.statementWord || 'Knowledge and skills') + ' (' + number + ')'; order = number; }
@@ -268,7 +302,7 @@ function assemble(loc, opts = {}) {
       // (2026-12-15) a `teaches` row counts only where its point has something in this language: a lesson, or a printed
       // page of one of its types (a German or Swedish point's row in an English registry teaches nothing on an English
       // page; the line then stands with the rows that prepare or extend it)
-      const shows = (pt) => { const p = points.get(pt); if (!p) return true; if ((lessonsOf.get(pt) || []).some((l) => !l.own || d.registry !== loc || l.own.includes(n.id))) return true; return p.types.some((t) => { const a = assets.types[t], s = strings[t]; return a && a.p && a.p[1] > 0 && a.base && s && s.title; }); };
+      const shows = (pt) => { const p = points.get(pt); if (!p) return true; if ((LO.get(pt) || []).some((l) => !l.own || d.registry !== loc || l.own.includes(n.id))) return true; return p.types.some((t) => { const a = assets.types[t], s = strings[t]; return a && a.p && a.p[1] > 0 && a.base && s && s.title; }); };
       const state = rows.some((r) => r.rel === 'teaches' && shows(r.point)) ? 'taught' : 'near';
       const use = rows.filter((r) => (state === 'taught' ? r.rel === 'teaches' : true));
       const lessons = [], papers = [];
@@ -280,7 +314,7 @@ function assemble(loc, opts = {}) {
       for (const r of use) {
         const p = points.get(r.point);
         if (!p) { bad(where + ': ' + n.id + ' names the point ' + r.point + ', which the graph does not have'); continue; }
-        const ls = (lessonsOf.get(r.point) || []).filter((l) => !l.own || d.registry !== loc || l.own.includes(n.id));
+        const ls = (LO.get(r.point) || []).filter((l) => !l.own || d.registry !== loc || l.own.includes(n.id));
         for (const l of ls) { const k = l.unit + '#' + l.n; if (lessons.some((x) => x.unit + '#' + x.n === k)) continue; lessons.push({ unit: l.unit, unitTitle: l.unitTitle, unitGrade: l.unitGrade, n: l.n, title: l.title }); lessonKeys.add(k); cands.push(l.objective); }
         if (!ls.length) for (const t of p.types) { const a = assets.types[t], s = strings[t]; if (a && a.p && a.p[1] > 0 && a.base && s && s.title && !/\{[A-Za-z_]+\}/.test(s.printTitle || s.title) && papers.length < 3 && !papers.some((x) => x.core === a.base)) papers.push({ title: s.printTitle || s.title, core: a.base }); }
         if (!skillText && !ls.length) skillText = p.skill.replace(/[.]?$/, '.');

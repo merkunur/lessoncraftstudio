@@ -25,7 +25,7 @@ const SL = 'Speaking and Listening', RF = 'Reading: Foundational Skills', RI = '
 const L = 'Language';
 const POINTS = [
   { tp: '3:chapter-book-log', grade: '3', strand: RL, types: ['G3-741'], after: '3:choose-a-book', sv: 'SV.1-3.3.1',
-    skill: 'Read a chapter book over several weeks and keep a reading log: what happened in each chapter, a person one likes, and a thought, a feeling or a question about the book' },
+    skill: 'Choose a chapter book (the back cover, the first page, the five-finger test) and keep a reading log over several weeks: the minutes read, what happened in each chapter, and a thought, a feeling or a question about the book' },
   { tp: '3:future-tense', grade: '3', strand: L, types: ['G3-742'], after: '3:perfect-tense', sv: 'SV.1-3.1.6',
     skill: 'Write about what will happen with ska or kommer att and the infinitive, and tell yesterday, today and tomorrow apart by the form of the verb' },
   { tp: '3:story-opening', grade: '3', strand: W, types: ['G3-744'], after: '3:plan-a-story', sv: 'SV.1-3.3.2',

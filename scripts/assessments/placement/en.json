@@ -51,7 +51,7 @@
     {
      "unit": "k-counting-in-order-to-20",
      "lesson": "K:count-how-many#count-and-write-up-to-20",
-     "n": 2,
+     "n": 3,
      "title": "Count and write how many: up to 20",
      "type": "K-640",
      "grade": "K"
@@ -59,7 +59,7 @@
     {
      "unit": "k-counting-in-order-to-20",
      "lesson": "K:count-forward-missing",
-     "n": 3,
+     "n": 4,
      "title": "Fill in the missing numbers",
      "type": "K-020",
      "grade": "K"
@@ -83,7 +83,7 @@
     {
      "unit": "g1-hundreds-chart-skip-counting",
      "lesson": "1:skip-counting",
-     "n": 4,
+     "n": 5,
      "title": "Count by tens, fives, and twos",
      "type": "G1-123",
      "grade": "1"
@@ -121,7 +121,7 @@
     {
      "unit": "g1-add-subtract-within-10",
      "lesson": "1:fluency-within-20",
-     "n": 7,
+     "n": 8,
      "title": "Fact fluency within 10",
      "type": "G1-214",
      "grade": "1"
@@ -223,7 +223,7 @@
     {
      "unit": "g1-hundreds-chart-skip-counting",
      "lesson": "1:one-ten-more-less",
-     "n": 3,
+     "n": 4,
      "title": "1 more, 1 less, 10 more, 10 less",
      "type": "G1-131",
      "grade": "1"
@@ -255,7 +255,7 @@
     {
      "unit": "g2-place-value-to-1000",
      "lesson": "2:hundred-more-less",
-     "n": 8,
+     "n": 9,
      "title": "100 more, 100 less",
      "type": "G2-226",
      "grade": "2"
@@ -263,7 +263,7 @@
     {
      "unit": "g3-rounding-adding-subtracting",
      "lesson": "3:rounding",
-     "n": 2,
+     "n": 3,
      "title": "Round to the nearest hundred",
      "type": "G3-388",
      "grade": "3"
@@ -291,7 +291,7 @@
     {
      "unit": "g3-starting-multiplication",
      "lesson": "3:times-tables",
-     "n": 4,
+     "n": 5,
      "title": "Multiplication facts for 2 and 5",
      "type": "G3-364",
      "grade": "3"
@@ -354,17 +354,17 @@
      "grade": "K"
     },
     {
-     "unit": "k-hearing-sounds-in-words",
+     "unit": "k-first-sounds-and-sound-boxes",
      "lesson": "K:beginning-sounds",
-     "n": 4,
+     "n": 1,
      "title": "Beginning sounds",
      "type": "K-221",
      "grade": "K"
     },
     {
-     "unit": "k-hearing-sounds-in-words",
+     "unit": "k-first-sounds-and-sound-boxes",
      "lesson": "K:sound-position",
-     "n": 5,
+     "n": 2,
      "title": "Ending sounds and middle sounds",
      "type": "K-226",
      "grade": "K"
@@ -378,6 +378,7 @@
      "grade": "K"
     }
    ],
+   "looseOfYear": "(curriculum batch TX7, 2026-12-16, measured) The Kindergarten sound lessons moved into their own unit (k-first-sounds-and-sound-boxes), whose new unit check now takes the few picture tasks of beginning sounds, ending sounds and building a word; with the checks of the year also taken, the steps for beginning sounds and short vowels had no box left and the ladder skipped them. A placement check is given once, at the start of the year or when a child arrives, months from the checks of the year, so a step may ask a task a check of the year also asks (never a box of a unit check; the two forms never share one).",
    "ruledOut": [
     {
      "unit": "k-short-vowels-and-cvc-words",
@@ -400,9 +401,9 @@
    "grade": "K",
    "parts": [
     {
-     "unit": "k-hearing-sounds-in-words",
+     "unit": "k-first-sounds-and-sound-boxes",
      "lesson": "K:cvc-build",
-     "n": 7,
+     "n": 5,
      "title": "Build the word",
      "type": "K-231",
      "grade": "K"
@@ -418,7 +419,7 @@
     {
      "unit": "k-short-vowels-and-cvc-words",
      "lesson": "K:digraphs-k",
-     "n": 5,
+     "n": 6,
      "title": "sh and ch",
      "type": "K-378",
      "grade": "K"
@@ -450,7 +451,7 @@
     {
      "unit": "g2-long-vowels-and-vowel-teams",
      "lesson": "2:vowel-teams-long-a-e-o",
-     "n": 3,
+     "n": 4,
      "title": "Vowel Teams for Long a, e, and o",
      "type": "G2-531",
      "grade": "2"
@@ -464,6 +465,7 @@
      "grade": "3"
     }
    ],
+   "looseOfYear": "(curriculum batch TX7, 2026-12-16, measured) The Kindergarten sound lessons moved into their own unit (k-first-sounds-and-sound-boxes), whose new unit check now takes the few picture tasks of beginning sounds, ending sounds and building a word; with the checks of the year also taken, the steps for beginning sounds and short vowels had no box left and the ladder skipped them. A placement check is given once, at the start of the year or when a child arrives, months from the checks of the year, so a step may ask a task a check of the year also asks (never a box of a unit check; the two forms never share one).",
    "ruledOut": [
     {
      "unit": "g1-digraphs-and-blends",
@@ -525,7 +527,7 @@
       "unitSlug": "bossy-r-and-longer-words-grade-2-unit",
       "unitTitle": "Bossy R and Longer Words",
       "lesson": "2:tricky-words-could-would-should",
-      "n": 6,
+      "n": 7,
       "title": "Tricky words: could, would, should",
       "grade": "2",
       "reason": "The Grade 2 lesson of tricky words (could, would, should) cannot be a step: its three words stand in the unit check and in the checks of the year, and a placement box repeats none. A child who passed the Grade 1 steps and stops at the Grade 3 step starts at that Grade 2 lesson, the first tricky words no step has checked."
@@ -555,7 +557,7 @@
     {
      "unit": "g1-sounds-spelling-syllables",
      "lesson": "1:spell-picture-words",
-     "n": 5,
+     "n": 6,
      "title": "Spell the picture word",
      "type": "G1-260",
      "grade": "1"
@@ -587,7 +589,7 @@
     {
      "unit": "g3-reading-long-words",
      "lesson": "3:suffixes-able-ment-ness-ful-less",
-     "n": 3,
+     "n": 4,
      "title": "Suffixes -able, -ment, -ness, -ful, -less",
      "type": "G3-516",
      "grade": "3"
@@ -617,7 +619,7 @@
     {
      "unit": "k-words-and-sentences",
      "lesson": "K:capital-letter",
-     "n": 3,
+     "n": 4,
      "title": "A sentence starts with a capital letter",
      "type": "K-660",
      "grade": "K"
@@ -625,7 +627,7 @@
     {
      "unit": "k-words-and-sentences",
      "lesson": "K:period-or-question-mark",
-     "n": 4,
+     "n": 5,
      "title": "A period or a question mark?",
      "type": "K-656",
      "grade": "K"
@@ -697,7 +699,8 @@
      "lesson": "K:short-a-i",
      "reason": "[Stage C-3 build, 2026-11-23] Short a and short i (K-661): form B finds no word of the kind of form A that a unit check or a check of the year has not used; short o, u, and e (the next step) asks reading short-vowel words."
     }
-   ]
+   ],
+   "looseOfYear": "(curriculum batch TX7, 2026-12-16, measured) The Kindergarten sound lessons moved into their own unit (k-first-sounds-and-sound-boxes), whose new unit check now takes the few picture tasks of beginning sounds, ending sounds and building a word; with the checks of the year also taken, the steps for beginning sounds and short vowels had no box left and the ladder skipped them. A placement check is given once, at the start of the year or when a child arrives, months from the checks of the year, so a step may ask a task a check of the year also asks (never a box of a unit check; the two forms never share one)."
   },
   "placement-blending-decoding": {
    "drop": [
@@ -711,7 +714,8 @@
      "lesson": "1:digraphs",
      "reason": "[Stage C-3 build, 2026-11-23; fix round 2026-11-23] sh, ch, and th (G1-380): the Kindergarten step now asks sh and ch in two boxes a form (the shovel and the chick, the shirt and the cheese); a Grade 1 step of th alone cannot be built: the unit check asks the thumb and the tooth, and the bank holds one other th picture (the mouth), too few for two forms. The two reviewed sh and ch pictures left would ask the Kindergarten step again."
     }
-   ]
+   ],
+   "looseOfYear": "(curriculum batch TX7, 2026-12-16, measured) The Kindergarten sound lessons moved into their own unit (k-first-sounds-and-sound-boxes), whose new unit check now takes the few picture tasks of beginning sounds, ending sounds and building a word; with the checks of the year also taken, the steps for beginning sounds and short vowels had no box left and the ladder skipped them. A placement check is given once, at the start of the year or when a child arrives, months from the checks of the year, so a step may ask a task a check of the year also asks (never a box of a unit check; the two forms never share one)."
   },
   "placement-sight-words": {
    "drop": [

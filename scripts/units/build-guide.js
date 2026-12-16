@@ -42,14 +42,22 @@ const thumb = (slug) => HOST + '/' + loc + '/decks/' + slug + '/thumbnail.png';
 
 /** a preschool theme's WEEK AT A GLANCE (Stage D-4): one sheet per week, a row for each daily block and a column for each
  * day, each cell the block's own day line (the unit data, `week`). It is the plan a pre-K teacher hangs by the door. */
+// (TX7, 2026-12-16) a theme week of more than 7 blocks (the Texas pre-K lines added blocks: School has 11) does not fit one
+// sheet: its grid stands on as many sheets as it needs, the blocks shared evenly, the days repeated on each
+const GRID_ROWS = 7;
+const gridSheetsOf = (unit) => Math.ceil(unit.lessons.length / GRID_ROWS) || 1;
 function weekGrids(unit) {
   const days = (ui.weekdays || '').split('|');
+  const sheets = gridSheetsOf(unit), per = Math.ceil(unit.lessons.length / sheets);
   let out = '';
   for (let w = 0; w < unit.weeks; w++) {
     const head = '<tr><th class="blk"></th>' + days.map((d) => '<th>' + esc(d) + '</th>').join('') + '</tr>';
-    const rows = unit.lessons.map((l) => '<tr><th class="blk"><span class="strand">' + esc(ui['strand_' + l.strand] || '') + '</span>' + esc(l.title) + '</th>' + days.map((d, i) => '<td>' + esc((l.week || [])[w * 5 + i] || '') + '</td>').join('') + '</tr>').join('');
     const title = unit.weeks > 1 ? fill(ui.themeWeekDay, { w: w + 1, day: '' }).replace(/[,\s]+$/, '') : '';
-    out += '<section class="page grid"><p class="no">' + esc(ui.themeWeekTitle) + (title ? ' · ' + esc(title) : '') + '</p><h2>' + esc(unit.title) + '</h2><table><thead>' + head + '</thead><tbody>' + rows + '</tbody></table><footer>' + esc(unit.title) + ' · ' + esc(ui.guideTitle) + '</footer></section>';
+    for (let k = 0; k < sheets; k++) {
+      const rows = unit.lessons.slice(k * per, (k + 1) * per).map((l) => '<tr><th class="blk"><span class="strand">' + esc(ui['strand_' + l.strand] || '') + '</span>' + esc(l.title) + '</th>' + days.map((d, i) => '<td>' + esc((l.week || [])[w * 5 + i] || '') + '</td>').join('') + '</tr>').join('');
+      const part = sheets > 1 ? ' · ' + (k + 1) + '/' + sheets : '';
+      out += '<section class="page grid"><p class="no">' + esc(ui.themeWeekTitle) + (title ? ' · ' + esc(title) : '') + part + '</p><h2>' + esc(unit.title) + '</h2><table><thead>' + head + '</thead><tbody>' + rows + '</tbody></table><footer>' + esc(unit.title) + ' · ' + esc(ui.guideTitle) + '</footer></section>';
+    }
   }
   return out;
 }
@@ -57,7 +65,8 @@ function weekGrids(unit) {
  * It is the guide's last page and, alone, the unit's second Teacher-only file (observation-checklist.pdf). */
 function checklistSection(unit) {
   const rows = Array.from({ length: 24 }, () => '<tr><td class="name"></td>' + unit.lessons.map(() => '<td></td>').join('') + '</tr>').join('');
-  return '<section class="page record checklist"><h2>' + esc(ui.guideChecklist) + ': ' + esc(unit.title) + '</h2><p class="lead">' + esc(ui.guideChecklistLead) + '</p><table><thead><tr><th class="name">' + esc(ui.guideRecordName) + '</th>' + unit.lessons.map((l) => '<th><span class="strand">' + esc(ui['strand_' + l.strand] || '') + '</span>' + esc(l.check) + '</th>').join('') + '</tr></thead><tbody>' + rows + '</tbody></table><footer>' + esc(unit.title) + ' · ' + esc(ui.guideChecklist) + '</footer></section>';
+  // (TX7, 2026-12-16) more than 7 blocks: the column heads a step smaller and the name column narrower, so the sheet holds
+  return '<section class="page record checklist' + (unit.lessons.length > 7 ? ' many' : '') + '"><h2>' + esc(ui.guideChecklist) + ': ' + esc(unit.title) + '</h2><p class="lead">' + esc(ui.guideChecklistLead) + '</p><table><thead><tr><th class="name">' + esc(ui.guideRecordName) + '</th>' + unit.lessons.map((l) => '<th><span class="strand">' + esc(ui['strand_' + l.strand] || '') + '</span>' + esc(l.check) + '</th>').join('') + '</tr></thead><tbody>' + rows + '</tbody></table><footer>' + esc(unit.title) + ' · ' + esc(ui.guideChecklist) + '</footer></section>';
 }
 const docOf = (title, body) => '<!doctype html><html lang="' + loc + '"><head><meta charset="utf-8"><title>' + esc(title) + '</title>'
   + '<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">'
@@ -213,6 +222,11 @@ footer { position: absolute; bottom: 0; left: 0; right: 0; font-size: 8.5pt; col
 .checklist th { font-family: Nunito, sans-serif; font-weight: 600; font-size: 8.5pt; line-height: 1.3; text-align: left; vertical-align: top; }
 .checklist th .strand { display: block; margin-bottom: 1mm; }
 .checklist .name { width: 48mm; }
+.checklist.many th { font-size: 7.5pt; line-height: 1.2; }
+.checklist.many table { table-layout: fixed; }
+.checklist.many .name { width: 24mm; }
+.checklist.many th { padding: 1mm; overflow-wrap: anywhere; hyphens: auto; }
+.checklist.many th .strand { font-size: 6pt; letter-spacing: 0; overflow-wrap: normal; hyphens: none; }
 `;
 
 (async () => {
@@ -264,7 +278,7 @@ footer { position: absolute; bottom: 0; left: 0; right: 0; font-size: 8.5pt; col
     const buf = await page.pdf({ path: file, format: PAPER, printBackground: true, preferCSSPageSize: true });
     const pages = (Buffer.from(buf).toString('latin1').match(/\/Type\s*\/Page[^s]/g) || []).length;
     // a preschool theme: one week-at-a-glance grid per week of the theme, after the cover
-    const want = unit.lessons.length + 2 + (unit.subject === 'theme' ? unit.weeks : 0);
+    const want = unit.lessons.length + 2 + (unit.subject === 'theme' ? unit.weeks * gridSheetsOf(unit) : 0);
     console.log((pages === want ? 'ok    ' : 'FAIL  ') + unit.id + ': ' + pages + ' pages (' + want + ' expected: cover, ' + unit.lessons.length + ' lessons, ' + (unit.subject === 'theme' ? 'observation checklist' : 'class record') + '), ' + Math.round(buf.length / 1024) + ' KB → ' + path.relative(REPO, file));
     if (pages !== want) process.exitCode = 1;
     // a preschool theme (Stage D-4): its observation checklist alone, the unit's second Teacher-only file (ONE sheet)

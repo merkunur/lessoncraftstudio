@@ -263,6 +263,12 @@ function assemble(loc, opt = {}) {
     // (2026-12-14, English curriculum E5: a preschool objective the theme week teaches too is a SECOND lesson of the
     // block it belongs to, right after that block's first lesson, e.g. literacy, literacy, math, science, motor: a short
     // second routine of the same daily block. Every block keeps its first lesson; the order of the blocks is unchanged.)
+    // (2026-12-16, English Texas TX5: the Texas pre-K guidelines and the Letter of the Week give some blocks a THIRD
+    // lesson, e.g. the literacy block of Bugs: word cards, first sound and the rest, Letter of the Week: Ll. A block
+    // holds at most three lessons.)
+    // (2026-12-16, English Texas TX6: the last Texas pre-K outcomes give five blocks a FOURTH lesson, e.g. the literacy
+    // block of School: word cards, story questions, clap the words, inside and outside voices. A block holds at most
+    // four lessons; a theme unit keeps its one or two weeks.)
     const themeUnit = d.subject === THEME_SUBJECT;
     if (themeUnit) {
       if (String(d.grade) !== 'P') bad(where + ': a theme unit is a preschool unit (grade P)');
@@ -270,8 +276,8 @@ function assemble(loc, opt = {}) {
       if (!SCHOOL_MONTHS.includes(d.month)) bad(where + ': a theme unit names its month of the school year (' + d.month + ')');
       const strands = d.lessons.map((L) => L.strand), at = strands.map((s) => THEME_STRANDS.indexOf(s));
       const inOrder = at.every((x, i) => x >= 0 && (i === 0 || x >= at[i - 1])) && THEME_STRANDS.every((s) => strands.includes(s));
-      const twice = THEME_STRANDS.some((s) => strands.filter((x) => x === s).length > 2);
-      if (!inOrder || twice) bad(where + ': a theme unit has the four blocks ' + THEME_STRANDS.join(', ') + ' in this order, a block with at most a second lesson (has ' + strands.join(', ') + ')');
+      const tooMany = THEME_STRANDS.some((s) => strands.filter((x) => x === s).length > 4);
+      if (!inOrder || tooMany) bad(where + ': a theme unit has the four blocks ' + THEME_STRANDS.join(', ') + ' in this order, a block with at most four lessons (has ' + strands.join(', ') + ')');
     } else if (String(d.grade) === 'P') bad(where + ': a preschool unit is a theme unit');
     for (const [i, L] of d.lessons.entries()) {
       const lw = where + ' lesson ' + (i + 1) + ' (' + L.point + ')';
@@ -298,7 +304,8 @@ function assemble(loc, opt = {}) {
       // paper: the worksheet types the unit names, each with its core page and, where published, an easier and a harder one
       const paper = [];
       for (const typeId of L.types || []) {
-        if (!p.types.includes(typeId)) { bad(lw + ': type ' + typeId + ' does not belong to this teaching point'); continue; }
+        // a type at home in another point may serve this one too where the point names it (`sharedTypes`, build-points.js)
+        if (!p.types.includes(typeId) && !(p.sharedTypes || []).includes(typeId)) { bad(lw + ': type ' + typeId + ' does not belong to this teaching point'); continue; }
         const pg = pages.get(typeId);
         // a type made per picture or per letter carries a placeholder in its title ("Color by Number: {UNIT}"): the unit
         // names the type, so a placeholder at the end is dropped; one in the middle of a title cannot be shown

@@ -513,9 +513,10 @@ async function main() {
             if (h && id === 'K-326') { const s = heardShort(h[1], ['beginning', 'middle', 'end'].indexOf(h[2]), type); ok(s, `${id} ${u}: refuses although the gate counts enough words with ${h[1]} heard at the ${h[2]} (${e.message})`); console.log(`render ${id} ${u}: dropped (${e.message.replace(/^K-317: /, '')})`); continue; }
             // (round 7, a new letter below the face's floor: its pool has no word left in which the letter is HEARD to replace a
             // word marked unheard — en a on the a/o pair face, «oil» — so the page is not made. Accepted only where the word it
-            // could not replace really is marked unheard in data/literacy/unheard-letters.json)
+            // could not replace really is marked unheard in data/literacy/unheard-letters.json — or, 2026-12-16, does not begin with
+            // its letter's SOUND by the sound rule, lib/first-sound.js: en «airplane» on the O / A pair face)
             const hw = /no word left in which the letter is heard, to replace "([^"]+)"/.exec(e.message);
-            if (hw) { ok(Object.values(UNHEARD.en || {}).some((m) => m && typeof m === 'object' && m[hw[1]]), `${id} ${u}: refuses over «${hw[1]}», which no en letter marks unheard`); console.log(`render ${id} ${u}: dropped (${e.message.replace(/^K-317: /, '')})`); continue; }
+            if (hw) { ok(Object.values(UNHEARD.en || {}).some((m) => m && typeof m === 'object' && m[hw[1]]) || require('../lib/first-sound.js').wrongStart(hw[1], [...hw[1].toLowerCase()][0], 'en') === true, `${id} ${u}: refuses over «${hw[1]}», which no en letter marks unheard and which begins with its letter's sound (lib/first-sound.js)`); console.log(`render ${id} ${u}: dropped (${e.message.replace(/^K-317: /, '')})`); continue; }
             throw e;
           }
         }

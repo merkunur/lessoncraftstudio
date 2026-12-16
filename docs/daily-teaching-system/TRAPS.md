@@ -136,6 +136,15 @@
   after it; trade reading blocks between neighbouring weeks (as `build-en-weeks.js --grades=<g> --plan` proposes)
   rather than rebuilding all the grade's weeks, which reshuffles guest scripts. A row that was "not in any plan" may be
   reviewed by an old pack: placing it can make that pack wrong (the mystery animal and g2-middle-1).
+  - **(TX7, 2026-12-16) the English placement ladders now name lessons by KEY** (`STEPS_EN` in
+    `scripts/assessments/placement/draft.js`; a string second item is resolved to the lesson's number on every draft).
+    Before, numbers had drifted silently since TX4: the draft took OTHER lessons than the reviewed blueprint. After any
+    placement batch: (1) the year rulings (`rulings.*.place` of `year/en.json`) still name a unit by id; when a split
+    moves those lessons, point the ruling at the new unit; (2) build the NEW split units' unit checks BEFORE
+    `--unit-tasks` and the year build (status.js counts live units without a check); (3) `assemble.js --loc=en --year`
+    and `--placement` are separate runs (plain assemble writes the unit checks only); (4) a placement build that prints
+    "not in the check: lesson N" skipped a step (its boxes all taken): give the ladder a `looseOfYear` ruling with a
+    measured reason and rebuild that check (`--placement --unit=<id>`), never ship a ladder with a hole.
 - **Live pages built before a data fix keep the old facts:** a data fix (here animal-facts.json, 2026-11-04) changes
   no live page by itself. After a data fix, rebuild the type's live pages from today's data (`guessfix-regen.js
   --only-live`), compare pixels AND text with the live PDFs, and republish only the pages whose text is wrong; layout-

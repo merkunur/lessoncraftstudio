@@ -6,3 +6,4 @@ module.exports = makeT1Type({
   difficulty: { 1: {}, 2: {}, 3: {} },
   i18n: { en: { title: "Can I Trust This Health Claim?", instruction: "Ask who says it and why. Circle trust it, or check it with a trusted grown-up." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, "G3-808"));

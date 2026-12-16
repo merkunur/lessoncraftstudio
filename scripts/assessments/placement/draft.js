@@ -35,17 +35,19 @@ const GRADES = ['K', '1', '2', '3'];
 
 // path id → [unit, lesson number] in the order of the spec (sorted into teaching order below)
 const STEPS_EN = {
+  // (2026-12-16) the English ladders name each lesson by its KEY (l.id || l.point), not its number: the Texas batches added
+  // lessons and split units, and a number then named another lesson. The lessons are the same as the reviewed blueprint's.
   // (fix round 2026-11-23) counting ends with skip counting by tens, fives and twos (no lesson that asks skip counting by
   // hundreds has a part in its unit check); comparing three-digit numbers is a step of place value
-  'counting-number-sense': [['k-counting-to-10', 4], ['k-counting-in-order-to-20', 2], ['k-counting-in-order-to-20', 3], ['k-counting-to-10', 12], ['g1-hundreds-chart-skip-counting', 2], ['g1-tens-and-ones', 5], ['g1-hundreds-chart-skip-counting', 4]],
-  'addition-subtraction-facts': [['k-adding-and-taking-away-within-10', 1], ['k-adding-and-taking-away-within-10', 2], ['g1-add-subtract-within-10', 3], ['g1-add-subtract-within-10', 7], ['g1-doubles-three-addends-number-walls', 2], ['g1-doubles-three-addends-number-walls', 3], ['g2-fact-strategies-within-20', 4]],
-  'place-value': [['k-teen-numbers-and-counting-to-100', 4], ['g1-tens-and-ones', 3], ['g1-hundreds-chart-skip-counting', 3], ['g2-place-value-to-1000', 4], ['g2-place-value-to-1000', 5], ['g2-place-value-to-1000', 7], ['g2-place-value-to-1000', 8], ['g3-rounding-adding-subtracting', 2]],
-  'multiplication-facts': [['g2-equal-groups-equal-shares', 2], ['g3-starting-multiplication', 1], ['g3-starting-multiplication', 3], ['g3-starting-multiplication', 4], ['g3-division', 7], ['g3-division', 3]],
-  'letters-sounds': [['k-letters-and-handwriting', 2], ['k-letters-and-handwriting', 3], ['k-hearing-sounds-in-words', 4], ['k-hearing-sounds-in-words', 5], ['k-short-vowels-and-cvc-words', 1], ['k-short-vowels-and-cvc-words', 2]],
-  'blending-decoding': [['k-hearing-sounds-in-words', 7], ['k-short-vowels-and-cvc-words', 4], ['k-short-vowels-and-cvc-words', 5], ['g1-digraphs-and-blends', 1], ['g1-digraphs-and-blends', 3], ['g1-long-vowels-silent-e-and-vowel-teams', 1], ['g1-long-vowels-silent-e-and-vowel-teams', 3], ['g1-two-syllable-words', 3], ['g2-long-vowels-and-vowel-teams', 3], ['g3-reading-long-words', 1]],
-  'sight-words': [['k-first-words-to-read', 2], ['g1-two-syllable-words', 4], ['g1-reading-sentences-and-stories', 2], ['g2-bossy-r-and-longer-words', 4], ['g3-reading-long-words', 4, { startAt: ['g2-bossy-r-and-longer-words', 4], reason: 'The Grade 2 lesson of tricky words (could, would, should) cannot be a step: its three words stand in the unit check and in the checks of the year, and a placement box repeats none. A child who passed the Grade 1 steps and stops at the Grade 3 step starts at that Grade 2 lesson, the first tricky words no step has checked.' }]],
-  'spelling-patterns': [['g1-sounds-spelling-syllables', 5], ['g1-digraphs-and-blends', 2], ['g1-long-vowels-silent-e-and-vowel-teams', 4], ['g2-bossy-r-and-longer-words', 2], ['g2-spelling-and-word-building', 1], ['g3-reading-long-words', 3]],
-  'sentence-writing': [['k-words-and-sentences', 3], ['k-words-and-sentences', 4], ['g1-reading-sentences-and-stories', 3], ['g2-sentences-and-grammar', 1], ['g3-sentences-and-conventions', 2]],
+  'counting-number-sense': [['k-counting-to-10', 'K:count-how-many'], ['k-counting-in-order-to-20', 'K:count-how-many#count-and-write-up-to-20'], ['k-counting-in-order-to-20', 'K:count-forward-missing'], ['k-counting-to-10', 'K:compare-groups#which-number-is-greater'], ['g1-hundreds-chart-skip-counting', '1:hundreds-chart'], ['g1-tens-and-ones', '1:compare-order-two-digit'], ['g1-hundreds-chart-skip-counting', '1:skip-counting']],
+  'addition-subtraction-facts': [['k-adding-and-taking-away-within-10', 'K:combine-groups'], ['k-adding-and-taking-away-within-10', 'K:take-away'], ['g1-add-subtract-within-10', '1:make-10'], ['g1-add-subtract-within-10', '1:fluency-within-20'], ['g1-doubles-three-addends-number-walls', '1:near-doubles'], ['g1-doubles-three-addends-number-walls', '1:fluency-within-20#make-ten-to-add'], ['g2-fact-strategies-within-20', '1:fact-families#think-addition-and-daily-facts']],
+  'place-value': [['k-teen-numbers-and-counting-to-100', 'K:teen-numbers#ten-and-how-many-more'], ['g1-tens-and-ones', '1:tens-and-ones'], ['g1-hundreds-chart-skip-counting', '1:one-ten-more-less'], ['g2-place-value-to-1000', '2:read-build-3-digit'], ['g2-place-value-to-1000', '2:expanded-form-digit-value'], ['g2-place-value-to-1000', '2:compare-order-3-digit'], ['g2-place-value-to-1000', '2:hundred-more-less'], ['g3-rounding-adding-subtracting', '3:rounding']],
+  'multiplication-facts': [['g2-equal-groups-equal-shares', '2:equal-groups-times'], ['g3-starting-multiplication', '3:mult-equal-groups'], ['g3-starting-multiplication', '3:commutative'], ['g3-starting-multiplication', '3:times-tables'], ['g3-division', '3:times-tables#multiply-by-tens'], ['g3-division', '3:mult-div-relationship']],
+  'letters-sounds': [['k-letters-and-handwriting', 'K:letter-identification'], ['k-letters-and-handwriting', 'K:letter-case'], ['k-first-sounds-and-sound-boxes', 'K:beginning-sounds'], ['k-first-sounds-and-sound-boxes', 'K:sound-position'], ['k-short-vowels-and-cvc-words', 'K:short-a-i'], ['k-short-vowels-and-cvc-words', 'K:short-o-u-e']],
+  'blending-decoding': [['k-first-sounds-and-sound-boxes', 'K:cvc-build'], ['k-short-vowels-and-cvc-words', 'K:words-one-letter-apart'], ['k-short-vowels-and-cvc-words', 'K:digraphs-k'], ['g1-digraphs-and-blends', '1:digraphs'], ['g1-digraphs-and-blends', '1:blends-start'], ['g1-long-vowels-silent-e-and-vowel-teams', '1:silent-e'], ['g1-long-vowels-silent-e-and-vowel-teams', '1:long-a-ai-ay'], ['g1-two-syllable-words', '1:syllables-split'], ['g2-long-vowels-and-vowel-teams', '2:vowel-teams-long-a-e-o'], ['g3-reading-long-words', '3:closed-open-syllables']],
+  'sight-words': [['k-first-words-to-read', 'K:sight-words-reading'], ['g1-two-syllable-words', '1:tricky-words-said-was-of-could'], ['g1-reading-sentences-and-stories', '1:cloze'], ['g2-bossy-r-and-longer-words', '2:tricky-words-could-would-should'], ['g3-reading-long-words', '3:tricky-words-enough-though-ocean', { startAt: ['g2-bossy-r-and-longer-words', '2:tricky-words-could-would-should'], reason: 'The Grade 2 lesson of tricky words (could, would, should) cannot be a step: its three words stand in the unit check and in the checks of the year, and a placement box repeats none. A child who passed the Grade 1 steps and stops at the Grade 3 step starts at that Grade 2 lesson, the first tricky words no step has checked.' }]],
+  'spelling-patterns': [['g1-sounds-spelling-syllables', '1:spell-picture-words'], ['g1-digraphs-and-blends', '1:ck-ng-wh'], ['g1-long-vowels-silent-e-and-vowel-teams', '1:long-e-ee-ea'], ['g2-bossy-r-and-longer-words', '2:er-ir-ur'], ['g2-spelling-and-word-building', '2:spelling-rules'], ['g3-reading-long-words', '3:suffixes-able-ment-ness-ful-less']],
+  'sentence-writing': [['k-words-and-sentences', 'K:capital-letter'], ['k-words-and-sentences', 'K:period-or-question-mark'], ['g1-reading-sentences-and-stories', '1:unscramble-sentence'], ['g2-sentences-and-grammar', '2:sentence-boundaries'], ['g3-sentences-and-conventions', '3:simple-compound-complex']],
 };
 const SUBJECT = { 'counting-number-sense': 'math', 'addition-subtraction-facts': 'math', 'place-value': 'math', 'multiplication-facts': 'math' };
 const SLUG_EN = {
@@ -133,6 +135,12 @@ const planAt = new Map();
 for (const p of unitsFile.plans || []) p.units.forEach((r, i) => planAt.set(r.id, i));
 
 const problems = [];
+// (2026-12-16) a step (or its start-at) may name its lesson by KEY instead of its number: resolved here to the number
+for (const list of Object.values(STEPS)) for (const s of list) for (const ref of [s, s[2] && s[2].startAt].filter(Boolean)) {
+  if (typeof ref[1] !== 'string') continue;
+  const u = units.get(ref[0]), l = u && u.lessons.find((x) => keyOf(x) === ref[1]);
+  if (!l) { problems.push('the ladder names ' + ref[0] + ' ' + ref[1] + ', which is not a lesson of that unit'); ref[1] = -1; } else ref[1] = l.n;
+}
 const out = [];
 for (const [pathId, list] of Object.entries(STEPS)) {
   const steps = [];

@@ -563,7 +563,7 @@ module.exports = {
       check: 'Tells whether a word starts with /r/ and names the letter R',
       note: {
         mistake: 'Children choose by the letter name ("are") instead of the sound /r/, or pick a picture that has /r/ inside its name but not at the start (star, car). Some say the picture with a different name than the page means.',
-        words: 'Say: "Say it. What sound do you start with?" Ask: "Rocket: /r/. Rabbit: do you hear /r/ at the start?" On Letter of the Week: Rr, say each picture\'s name aloud with the children first; they trace R and r at the top, circle the four pictures whose names begin with /r/, and write on the lines below if they are ready.',
+        words: 'Say: "Say it. What sound do you start with?" Ask: "Rocket: /r/. Rabbit: do you hear /r/ at the start?" On Letter of the Week: Rr, say each picture\'s name aloud with the children first; they trace R and r at the top, circle the three pictures whose names begin with /r/, and write on the lines below if they are ready.',
         watch: 'A child who can say the sound but not find the letter needs letter play, not more listening. Name every picture before the children circle, so a picture called by another name does not count against them. The writing rows are a stretch for the 5s.',
       },
     },

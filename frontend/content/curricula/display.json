@@ -181,6 +181,11 @@
      "short": "TEKS",
      "show": "code",
      "strip": "HE."
+    },
+    "tx-prek": {
+     "short": "Texas PreK Guidelines",
+     "show": "code",
+     "titleKinds": ["domain", "strand"]
     }
    }
   },

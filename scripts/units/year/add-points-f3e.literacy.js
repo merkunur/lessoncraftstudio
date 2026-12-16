@@ -41,7 +41,7 @@ const POINTS = [
   { tp: '2:book-profile', grade: '2', strand: RL, types: ['G2-664'], after: '2:library-visit', de: 'D.4.1.1',
     skill: 'Find the title, the author and the illustrator on a book cover and write a book profile with the main character, the setting and what the book is about' },
   { tp: '2:reading-journal', grade: '2', strand: RL, types: ['G2-665'], after: '2:book-profile', de: 'D.4.3.1',
-    skill: 'Keep a reading journal of one\'s own book: the date, the pages read, what happened, what one liked and what one wonders' },
+    skill: 'Choose a just-right book (the five-finger test, what one likes) and keep a reading log or journal: the date, the title, the pages and minutes read, what happened, and what one noticed or wonders' },
   { tp: '2:fairy-tale-features', grade: '2', strand: RL, types: ['G2-666'], after: '2:reading-journal', de: 'D.4.1.4',
     skill: 'Recognise a fairy tale by its features (the opening and closing formula, magic, good and bad characters, the numbers three and seven, talking animals, a good ending)' },
   { tp: '2:poem-parts', grade: '2', strand: RL, types: ['G2-674'], after: '2:fairy-tale-features', de: 'D.4.3.7',

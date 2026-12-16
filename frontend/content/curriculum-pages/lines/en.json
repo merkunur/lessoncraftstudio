@@ -335,6 +335,401 @@
    "verdict": "describe",
    "text": "Children find the times in a school day when they must make a food or drink choice (breakfast, snack, lunch, a drink after recess), then build a lunch with a food from each MyPlate group and water or milk.",
    "why": "The claim is fair only through the first half (recognizing WHEN a decision is needed); the sentence should make that the point rather than the lunch-building."
+  },
+  "teks-elar-k / K.2.A.v": {
+   "verdict": "describe",
+   "text": "Children blend spoken syllables into a word (ti ... ger, tiger; kan ... ga ... roo, kangaroo) and find its picture.",
+   "why": "This line is about blending syllables; the deleting and swapping part belongs to K.2.A.ix."
+  },
+  "teks-elar-k / K.2.A.ix": {
+   "verdict": "describe",
+   "text": "Children change the parts of a spoken word: they say a word without one part (cupcake without cup is cake) and swap one part for a new one (firetruck with dump in place of fire is dump truck).",
+   "why": "This line is about changing syllables, but the shown sentence led with blending."
+  },
+  "teks-elar-k / K.2.B.i": {
+   "verdict": "describe",
+   "text": "Children match letters to the sounds they stand for: they say a picture word, hear its first sound and pick its letter, then build a three-sound word from letters in the order of its sounds.",
+   "why": "The objective is matching letters to their sounds; the shown sentence named only word building."
+  },
+  "teks-elar-k / K.2.D.v": {
+   "verdict": "describe",
+   "text": "Children name uppercase and lowercase letters, match each capital to its small letter, and find a letter among letters that look like it, such as b, d, p, and q.",
+   "why": "The objective is identifying all uppercase and lowercase letters; the shown sentence covered only look-alike letters."
+  },
+  "teks-elar-k / K.3.C": {
+   "verdict": "describe",
+   "text": "Children use words for position (on, under, beside, left, right), for order (first, second, third), and for groups (animals, food) to tell where things are, put them in order, and sort them.",
+   "why": "The linked lessons also teach order and group words; the shown sentence named only position words."
+  },
+  "teks-elar-k / K.10.B": {
+   "verdict": "describe",
+   "text": "Children plan a piece in pictures and a few words and put their ideas in order: an opinion and its reason, a topic with a label and one or two facts, or a small moment from start to end.",
+   "why": "The objective is organizing ideas in a draft across three linked lessons; the shown sentence covered only the fact piece."
+  },
+  "teks-elar-g3 / 3.1.A": {
+   "verdict": "describe",
+   "text": "Children listen closely in a group talk, ask questions to check what a classmate meant, and add comments that stay on the topic and link to what others said.",
+   "why": "The objective is active listening, clarifying questions, and pertinent comments; the shown sentence was about coming prepared."
+  },
+  "teks-elar-g3 / 3.1.C": {
+   "verdict": "describe",
+   "text": "Children plan and give a short talk with facts and details that belong to the topic, speaking clearly at a pace listeners can follow, and record a story they read smoothly.",
+   "why": "The objective is speaking clearly about a topic; the shown sentence was about asking questions."
+  },
+  "teks-elar-g3 / 3.1.D": {
+   "verdict": "describe",
+   "text": "Children come to a group talk prepared, follow the group's rules for discussion, and use their notes and the story to explain their ideas.",
+   "why": "The objective is working with others under agreed rules; the shown sentence left the rules out."
+  },
+  "teks-elar-g3 / 3.2.A.ii": {
+   "verdict": "describe",
+   "text": "Children divide long words into syllables and read each one with the right vowel sound: closed and open syllables (rab | bit, ro | bot), silent-e and vowel-team syllables, and consonant-le syllables.",
+   "why": "The second linked lesson teaches three more syllable types than the two the shown sentence named."
+  },
+  "teks-elar-g3 / 3.2.B.vii": {
+   "verdict": "describe",
+   "text": "Children spell words with endings: the person word with -er (bake, baker), plural nouns, and past-tense verbs (jumped, carried), changing the base word where the spelling rule says to.",
+   "why": "The objective is spelling base words with endings; the shown sentence covered only the -er person word."
+  },
+  "teks-elar-g3 / 3.2.D": {
+   "verdict": "describe",
+   "text": "Children trace and copy sentences in cursive, joining the letters and leaving a space between words.",
+   "why": "The shown sentence had no subject and left out spacing between words."
+  },
+  "teks-elar-g3 / 3.3.C": {
+   "verdict": "describe",
+   "text": "Children add prefixes (un-, dis-, re-, mis-) and suffixes (-ness, -ful, -less, -able, -er) to base words, tell what the new word means, and choose the form of a word that fits a sentence.",
+   "why": "The objective is the meaning of words with affixes; the shown sentence named only choosing a word form."
+  },
+  "teks-elar-g3 / 3.9.D.i": {
+   "verdict": "describe",
+   "text": "Children find the central idea of an informational text and the key details that support it, and compare the key points of two texts on the same topic.",
+   "why": "The objective is the central idea with supporting evidence; the shown sentence spoke only of comparing two texts."
+  },
+  "teks-elar-g3 / 3.11.A": {
+   "verdict": "describe",
+   "text": "Children plan a first draft: they choose the kind of writing that fits the topic, purpose, and reader (a news report or a letter to a friend), then plan an opinion and its reasons, group facts for a report, or map a story's characters, setting, and problem.",
+   "why": "The objective is planning a draft by genre, purpose, and audience across four linked lessons; the shown sentence named only an introduction."
+  },
+  "teks-elar-g3 / 3.11.B.i": {
+   "verdict": "describe",
+   "text": "Children organize a piece with an introduction that names the topic or the opinion, facts or events grouped and in order, and a conclusion that sums it up.",
+   "why": "The objective is an introduction and a conclusion; the shown sentence covered only conclusions."
+  },
+  "teks-elar-g3 / 3.11.B.ii": {
+   "verdict": "describe",
+   "text": "Children develop their idea with details that fit: reasons joined by linking words in an opinion piece, facts, definitions, and details in a report, and dialogue and description in a story.",
+   "why": "The objective is developing an idea with relevant details; the shown sentence covered only linking words."
+  },
+  "teks-elar-g3 / 3.11.C": {
+   "verdict": "describe",
+   "text": "Children revise a draft for clarity: they add a missing linking word, take out a sentence that does not belong, choose words that work, and revise their own piece with a checklist and a partner.",
+   "why": "The objective is revising sentences and word choice; the shown sentence led with editing capitals and commas."
+  },
+  "teks-elar-g3 / 3.11.D.iii": {
+   "verdict": "describe",
+   "text": "Children explain the job of a noun in a sentence and form regular and irregular plural nouns.",
+   "why": "The shown sentence spoke of all parts of speech; the fit is nouns and plurals (common and proper nouns are not named in the lessons)."
+  },
+  "teks-elar-g3 / 3.11.D.v": {
+   "verdict": "describe",
+   "text": "Children find the adverb in a sentence, tell what it says about the verb, and compare with adverbs (more carefully, most carefully).",
+   "why": "This line is about adverbs; the shown sentence spoke of all parts of speech."
+  },
+  "teks-elar-g3 / 3.11.D.x": {
+   "verdict": "describe",
+   "text": "Children use an apostrophe to show who owns something (the dog's bone, the dogs' bones) and put a comma before the joining word when they build a compound sentence.",
+   "why": "The objective is punctuation; the shown sentence was about sentence types."
+  },
+  "teks-elar-g3 / 3.11.E": {
+   "verdict": "describe",
+   "text": "Children proofread a final copy (title, margins, paragraphs, spelling) and check that it fits its readers before they publish it.",
+   "why": "The objective is publishing for an audience; the shown sentence led with spelling rules."
+  },
+  "teks-elar-g3 / 3.13.A": {
+   "verdict": "describe",
+   "text": "Children write questions to find out more about a topic: a survey question for the class and open interview questions that get answers with details.",
+   "why": "The objective is generating questions; the shown sentence was about giving a talk."
+  },
+  "teks-elar-g3 / 3.13.C": {
+   "verdict": "describe",
+   "text": "Children gather information for a research question from short print sources, a class survey, and an interview, take short notes of the key words, and sort the notes under headings.",
+   "why": "The linked lessons gather information from several sources; the shown sentence named only an interview."
+  },
+  "c3-k2 / D2.Civ.5.K-2": {
+   "verdict": "describe",
+   "text": "Children learn that our government makes laws and provides services at three levels (local, state, and national), and tell government buildings where leaders work (city hall, the Texas State Capitol, the U.S. Capitol, the White House) from monuments built to honor people or remember events.",
+   "why": "The objective is what governments are and do; the shown sentence was mostly about monuments."
+  },
+  "c3-k2 / D2.Eco.2.K-2": {
+   "verdict": "describe",
+   "text": "Children choose what to do with money (spend it now, save it for later, or give it to help others) and tell what each choice brings and what it gives up.",
+   "why": "The objective is the benefits and costs of decisions; the shown sentence did not name them."
+  },
+  "c3-k2 / D2.Eco.9.K-2": {
+   "verdict": "describe",
+   "text": "Children learn that a bank keeps people's savings safe, tell deposits (money put into a bank account) from withdrawals (money taken out), and fill in a savings table week by week to see how saving adds up to a goal.",
+   "why": "The objective is the role of banks; the shown sentence did not say what a bank does."
+  },
+  "c3-k2 / D2.Geo.6.K-2": {
+   "verdict": "describe",
+   "text": "Children describe the land, water, resources, and weather of a place and the holidays and traditions its people keep, such as Fourth of July parades, flags, picnics, and fireworks.",
+   "why": "The objective is the cultural and environmental features of places; the shown sentence named only national holidays."
+  },
+  "c3-k2 / D2.Geo.8.K-2": {
+   "verdict": "describe",
+   "text": "Children tell needs from wants and compare how families in a city, a suburb, and a small town meet their needs: buying at a store, growing food in a garden, or making and building what they need.",
+   "why": "The objective compares how different communities meet their needs; the shown sentence left out the comparison."
+  },
+  "c3-k2 / D2.His.9.K-2": {
+   "verdict": "describe",
+   "text": "Children sort the kinds of sources that tell us about George Washington, the first president, and Abraham Lincoln, the 16th, who led the country through the Civil War and worked to end slavery.",
+   "why": "The objective is kinds of historical sources; the shown sentence put the sources last."
+  },
+  "c3-g35 / D2.Civ.5.3-5": {
+   "verdict": "describe",
+   "text": "Children learn the three branches the U.S. Constitution sets up (Congress makes the laws, the president carries them out, the courts decide what laws mean) and that a government gets its power from the people it governs, as the Declaration of Independence says.",
+   "why": "The objective includes the structure set up by the Constitution; the shown sentence left out the linked Three Branches lesson."
+  },
+  "c3-g35 / D2.Civ.8.3-5": {
+   "verdict": "describe",
+   "text": "Children name core civic virtues (honesty, respect, responsibility, fairness, courage) and tell how state and national heroes showed them, such as Dr. Hector P. Garcia, who fought for fair treatment of Mexican American veterans, and Harriet Tubman, who led enslaved people to freedom.",
+   "why": "The objective is core civic virtues; the shown sentence listed heroes only."
+  },
+  "c3-g35 / D2.Eco.1.3-5": {
+   "verdict": "describe",
+   "text": "Children compare the benefits and costs of a choice, including what they give up, and weigh planned spending (a list, compared prices) against unplanned spending (a toy grabbed at the checkout).",
+   "why": "The objective is the benefits and costs of individual choices; the shown sentence led with prices and scarcity."
+  },
+  "c3-g35 / D2.Eco.6.3-5": {
+   "verdict": "describe",
+   "text": "Children explain that people earn income by working and that skills and training (human capital) can lead to jobs that pay more in the future.",
+   "why": "Credit belongs to D2.Eco.10; this line is about human capital and income."
+  },
+  "c3-g35 / D2.Eco.10.3-5": {
+   "verdict": "describe",
+   "text": "Children learn that credit is borrowed money the borrower must pay back to the lender, often with interest: extra money paid for using the lender's money.",
+   "why": "This line is about interest; income and human capital belong to D2.Eco.6."
+  },
+  "teks-science-k / K.1.A": {
+   "verdict": "describe",
+   "text": "Children ask questions and define a simple problem to solve: what a boat must do to carry a toy bear across the water and keep it dry, and how a ramp can send a ball to hit a cup.",
+   "why": "The objective is asking questions and defining problems; the shown sentence described building and testing a ramp."
+  },
+  "teks-science-k / K.1.B": {
+   "verdict": "describe",
+   "text": "Children carry out simple investigations, such as testing which shade keeps an ice cube from melting, and design solutions: a ramp that sends a ball to a target and a boat that keeps a toy bear dry.",
+   "why": "The objective covers investigations and design; the shown sentence named only drawing a boat."
+  },
+  "teks-science-k / K.6": {
+   "verdict": "describe",
+   "text": "Children describe and sort classroom objects by what they are made of, test which ones sink and which ones float, and use what they find to choose materials for a boat.",
+   "why": "The objective is describing and sorting objects by physical properties; the shown sentence covered only sink and float."
+  },
+  "teks-science-k / K.8.B": {
+   "verdict": "describe",
+   "text": "Children shine a flashlight at wax paper, plastic wrap, cardboard, a clear cup, thick cloth, and foil, sort each one (lets all light through, lets some through, or blocks it), and find that things that block light make shadows.",
+   "why": "The objective includes shadows, which a linked lesson teaches but the shown sentence left out."
+  },
+  "teks-science-k / K.12.A": {
+   "verdict": "describe",
+   "text": "Children grow grass seedlings in a sunny window and in a dark closet, watered and left dry, and find that plants need light and water to grow.",
+   "why": "The shown sentence described the grade 2 four-cup test; the kindergarten lesson fits the grade."
+  },
+  "teks-science-k / K.12.B": {
+   "verdict": "describe",
+   "text": "Children find out what animals need to live: food, water, air, and a safe home. They record what a class animal or birds at a feeder eat and build a home that gives an animal what it needs.",
+   "why": "The objective is what animals depend on; the shown sentence covered only food."
+  },
+  "teks-science-k / K.13.A": {
+   "verdict": "describe",
+   "text": "Children name the parts of a plant (roots, stem, leaves, flowers, and fruit) and find that the fruits and vegetables we eat all come from plants.",
+   "why": "The objective is naming plant parts; the shown sentence was about sorting fruits and vegetables."
+  },
+  "teks-science-k / K.13.C": {
+   "verdict": "describe",
+   "text": "Children plant a bean seed, draw it every few days as it grows, and put the stages of a plant's life cycle in order: seed, seedling, grown plant, flower, and fruit.",
+   "why": "The objective is a plant life cycle; the shown sentence led with animal life cycles."
+  },
+  "teks-science-g1 / 1.1.A": {
+   "verdict": "describe",
+   "text": "Children define a problem to solve (send a message across a dark room, carry ten pennies across water and keep them dry), plan how to solve it, and test their ideas.",
+   "why": "The objective is asking questions and defining problems; the shown sentence described testing a light code."
+  },
+  "teks-science-g1 / 1.1.D": {
+   "verdict": "describe",
+   "text": "Children use tools to test and compare: a balance scale to find which of two things is heavier, a tub of water to test whether things sink or float, and a flashlight to see which materials let light through.",
+   "why": "The objective is using tools; the shown sentence named no tool."
+  },
+  "teks-science-g1 / 1.8.B": {
+   "verdict": "describe",
+   "text": "Children melt an ice cube, butter, and chocolate in sealed bags and cool them to see each turn solid again, then compare raw and cooked foods (a raw and a hard-boiled egg, batter and a cupcake) to find that some changes from heat cannot be undone.",
+   "why": "The objective covers changes that cannot be reversed; the shown sentence covered only melting and freezing back."
+  },
+  "teks-science-g1 / 1.10.D": {
+   "verdict": "describe",
+   "text": "Children choose the weather symbol each morning, read the thermometer as cold, warm, or hot, keep a week of weather on a chart, and decide what to wear and how to get ready for each kind of weather.",
+   "why": "The objective includes how weather affects daily choices; the shown sentence left it out."
+  },
+  "teks-science-g1 / 1.13.C": {
+   "verdict": "describe",
+   "text": "Children match grown-up animals to their babies, tell how each baby is like its parents, and tell what it needs to live (a calf drinks its mother's milk, a chick pecks at seeds and bugs).",
+   "why": "The objective is how young animals resemble their parents; the shown sentence was about what babies need, and a caterpillar does not look like its parent."
+  },
+  "teks-science-g2 / 2.1.A": {
+   "verdict": "describe",
+   "text": "Children define a problem to solve (keep a toy dry under a roof, keep sand from washing off a hill), ask which material or design will work best, and test their ideas.",
+   "why": "The objective is asking questions and defining problems; the shown sentence described a materials test."
+  },
+  "teks-science-g2 / 2.6.A": {
+   "verdict": "describe",
+   "text": "Children describe and sort materials by texture (rough or smooth) and flexibility (bendy or stiff), and sort water on Earth into solid (snow, ice) and liquid (oceans, rivers, lakes).",
+   "why": "The objective is classifying matter by texture and flexibility and as solid or liquid; the shown sentence was about where water is found (relative temperature is not taught)."
+  },
+  "teks-science-g2 / 2.6.B": {
+   "verdict": "describe",
+   "text": "Children melt ice, butter, and chocolate and cool them back, and test where ice melts fastest, to see how heating and cooling change a material.",
+   "why": "The objective is changing properties by processes such as melting and freezing; the shown sentence was only about melting speed."
+  },
+  "teks-science-g2 / 2.10.A": {
+   "verdict": "describe",
+   "text": "Children pour water over a sand hill in a tray and watch it carry sand down and spread it out, test ways to keep the sand from washing away, and compare real solutions such as a sand fence that keeps wind from blowing a dune away.",
+   "why": "The objective is wind and water moving soil and rock; the shown sentence was about fast Earth events."
+  },
+  "teks-science-g2 / 2.10.C": {
+   "verdict": "describe",
+   "text": "Children learn how severe weather such as a flood or a hurricane can affect a place (roads, homes, power, schools), find on a U.S. map the Atlantic and Gulf coasts where hurricanes most often come ashore, and list ways families get ready and neighbors help.",
+   "why": "An earthquake is not a weather event; the line is about severe weather."
+  },
+  "teks-science-g2 / 2.12.A": {
+   "verdict": "describe",
+   "text": "Children list the plants and animals of a desert, a rain forest, and an ocean, compare how many kinds live in each, and tell how the plants of each habitat fit its amount of rain.",
+   "why": "The objective is how rainfall and other conditions support life; the shown sentence only counted kinds of living things."
+  },
+  "teks-science-g3 / 3.1.D": {
+   "verdict": "describe",
+   "text": "Children use science tools to observe and measure: they keep mealworms for several weeks, record each stage with a dated drawing and its length, and build a model of the darkling beetle's life cycle.",
+   "why": "Third grade science TEKS call for metric rulers, but the mealworm lesson measures in inches; the lesson should switch to centimeters."
+  },
+  "teks-science-g3 / 3.7.A": {
+   "verdict": "describe",
+   "text": "Children show forces that act by touch, such as pushes, pulls, and friction that slows a rolling car, and forces that act at a distance, such as a magnet pulling steel and a rubbed balloon pulling bits of paper.",
+   "why": "The objective is forces in contact and at a distance; the shown sentence covered only friction (and measured in inches, not metric)."
+  },
+  "teks-science-g3 / 3.13.B": {
+   "verdict": "describe",
+   "text": "Children raise mealworms and watch them become darkling beetles, record each stage, and compare the beetle's life cycle with those of a butterfly and a frog.",
+   "why": "The objective names beetles, and the linked mealworm lesson raises one; the shown sentence named only butterflies and frogs."
+  },
+  "teks-social-studies-k / K.5.B": {
+   "verdict": "describe",
+   "text": "Children sort pictures into needs, the things people must have to live (food, water, clothes, a home), and wants, the things that are nice to have (toys, candy, a TV).",
+   "why": "The objective is needs versus wants; the shown sentence described only what a body needs."
+  },
+  "teks-social-studies-k / K.13.B": {
+   "verdict": "describe",
+   "text": "Children sort the kinds of sources that tell us about George Washington, the first president, and Abraham Lincoln, the 16th, who led the country through the Civil War and worked to end slavery.",
+   "why": "The objective is kinds of historical sources; the shown sentence put the sources last."
+  },
+  "teks-social-studies-k / K.14.B": {
+   "verdict": "describe",
+   "text": "Children use time words: first, next, and last for the order of a story, and yesterday, today, and tomorrow for the days of the week.",
+   "why": "The objective is time words such as first, next, last, yesterday, today, and tomorrow; the shown sentence led with the months."
+  },
+  "teks-social-studies-g1 / 1.2.A": {
+   "verdict": "describe",
+   "text": "Children learn what Martin Luther King Jr., George Washington, and Abraham Lincoln did for our country: King worked peacefully with many others to change unfair laws that kept Black people and white people apart, Washington was the first president, and Lincoln led the country through the Civil War and worked to end slavery.",
+   "why": "The shown sentence named only Martin Luther King Jr.; Sam Houston is taught in the 1.2.B lesson, which is not linked here."
+  },
+  "teks-social-studies-g1 / 1.16.B": {
+   "verdict": "describe",
+   "text": "Children use different kinds of sources to learn about the past: clues on an old photograph, an interview with an older person, and the sources that tell us about George Washington and Abraham Lincoln.",
+   "why": "The objective is kinds of sources; the shown sentence named only an interview."
+  },
+  "teks-social-studies-g2 / 2.3.A": {
+   "verdict": "describe",
+   "text": "Children use the parts of a map: they read the key (legend), find places with north, south, east, and west on a compass rose, and make a map of an island with its own key.",
+   "why": "The objective is reading map elements such as the legend and cardinal directions; the shown sentence was about coloring a map."
+  },
+  "teks-social-studies-g2 / 2.8.A": {
+   "verdict": "describe",
+   "text": "Children learn that governments make laws that keep order and keep people safe (stop at a red light, keep dogs on a leash), sort leaders into local, state, and national, and write one job of each level.",
+   "why": "The objective is the functions of government; the shown sentence covered only the levels."
+  },
+  "teks-social-studies-g3 / 3.4.C": {
+   "verdict": "describe",
+   "text": "Children read and draw maps with a title, a compass rose, a key (legend), a scale, and a lettered and numbered grid, use the scale to measure distances, and give grid locations (B3, D1).",
+   "why": "The objective is all the map elements; the shown sentence covered only the scale."
+  },
+  "teks-social-studies-g3 / 3.6.C": {
+   "verdict": "describe",
+   "text": "Children plan a lemonade stand, add up what it costs to make (lemons, sugar, cups, a sign), and find a price per cup that brings in more than the costs, so the stand makes a profit.",
+   "why": "The objective is profit; the shown sentence did not name it."
+  },
+  "teks-social-studies-g3 / 3.7.A": {
+   "verdict": "describe",
+   "text": "Children learn how government is set up in the community, the state, and the nation: each level has its leaders (the mayor and city council, the governor and legislature, the president and Congress), and the national government has three branches that make, carry out, and judge the laws.",
+   "why": "The objective is the structure of government; the shown sentence left out the linked Three Branches lesson."
+  },
+  "teks-social-studies-g3 / 3.16.A": {
+   "verdict": "describe",
+   "text": "Children use democratic steps to decide a school question together (list the choices, give reasons, listen to every side, reach a decision or vote) and write a class constitution beginning \"We the students.\"",
+   "why": "The objective is using democratic steps to decide; the shown sentence was about the Constitution."
+  },
+  "teks-health-k / K.6.C": {
+   "verdict": "describe",
+   "text": "Children sort pictured foods by food group, such as fruits, vegetables, dairy, and protein foods.",
+   "why": "Four food groups is outdated (MyPlate has five), and the sentence had no subject; check the worksheet's groups too."
+  },
+  "teks-health-g1 / 1.3.F": {
+   "verdict": "describe",
+   "text": "Children show respect with words and with their bodies: they listen with their whole body, wait their turn, and say back what the last speaker said before adding their own idea.",
+   "why": "The objective is respectful verbal and nonverbal communication; the shown sentence left out the linked whole-body listening lesson."
+  },
+  "teks-health-g1 / 1.6.C": {
+   "verdict": "describe",
+   "text": "Children name the five MyPlate food groups (fruits, vegetables, grains, protein foods, dairy), sort foods into each group, and build a lunch with a food from every group and water or milk to drink.",
+   "why": "The objective is the food groups; the shown sentence led with mealtimes."
+  },
+  "teks-health-g2 / 2.2.E": {
+   "verdict": "describe",
+   "text": "Children sort signs by illness (asthma: wheezing, a tight chest; diabetes: very thirsty, very tired; epilepsy: seizures, staring and not answering), know that no one can catch them, and choose what to do: get an adult right away and include a classmate in play.",
+   "why": "Help with an inhaler suggests a child gives medicine; the safe action is getting an adult."
+  },
+  "teks-health-g3 / 3.3.A": {
+   "verdict": "describe",
+   "text": "Children name a feeling and how strong it is, use a calm-down tool, and say it with an I-message ('I feel ... when ... I need ...'), knowing that every feeling is OK and that what we do with it is our choice.",
+   "why": "Wording fix: 'is the choice' should read 'is our choice'."
+  },
+  "teks-health-g3 / 3.3.B": {
+   "verdict": "describe",
+   "text": "Children name a feeling and how strong it is, use a calm-down tool, and say it with an I-message ('I feel ... when ... I need ...'), knowing that every feeling is OK and that what we do with it is our choice.",
+   "why": "Wording fix: 'is the choice' should read 'is our choice'."
+  },
+  "teks-health-g3 / 3.5.D": {
+   "verdict": "describe",
+   "text": "Children name a feeling and how strong it is, use a calm-down tool, and say it with an I-message ('I feel ... when ... I need ...'), knowing that every feeling is OK and that what we do with it is our choice.",
+   "why": "Wording fix: 'is the choice' should read 'is our choice'."
+  },
+  "tx-prek-p / PK4.II.D.1": {
+   "verdict": "describe",
+   "text": "Children name and describe familiar things, people, places, and events with describing words, add one more detail when asked, and match picture words to their pictures.",
+   "why": "The objective is using many words to label and describe; the shown sentence was about reading a word."
+  },
+  "tx-prek-p / PK4.V.A.3": {
+   "verdict": "describe",
+   "text": "Children count up to 10 pictures, touching each one once, and tell that the last number they say is how many there are.",
+   "why": "The shown sentence counted 11 to 20, beyond the pre-K outcome of 10."
+  },
+  "tx-prek-p / PK4.V.A.6": {
+   "verdict": "describe",
+   "text": "Children show quantities up to 10: they count a group of pictures and write how many, and trace and write the numbers 0 to 9.",
+   "why": "The shown sentence was about writing 11 to 20, beyond the pre-K outcome of 10."
+  },
+  "tx-prek-p / PK4.IX.C.1": {
+   "verdict": "describe",
+   "text": "Children practice safe habits: what to do when a storm comes and in the school's storm drills, following class safety rules, and asking first before touching someone.",
+   "why": "The shown sentence described a weather chart, not safety habits."
   }
  }
 }

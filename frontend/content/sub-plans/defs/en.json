@@ -1607,8 +1607,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:living-nonliving",
-     "type": "K-201"
+     "point": "K:feelings",
+     "type": "K-331"
     }
    ]
   },
@@ -2818,8 +2818,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:animal-babies",
-     "type": "K-205"
+     "point": "K:fruit-vegetable",
+     "type": "K-202"
     }
    ]
   },
@@ -3125,8 +3125,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:hot-cold-places",
-     "type": "K-724"
+     "point": "K:animal-babies",
+     "type": "K-205"
     }
    ]
   },
@@ -4772,8 +4772,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:sink-float",
-     "type": "G1-204"
+     "point": "1:habitats-needs",
+     "type": "G1-206"
     }
    ]
   },
@@ -5203,8 +5203,8 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:community-laws",
-     "type": "G2-615"
+     "point": "1:map-key",
+     "type": "G2-505"
     },
     {
      "key": "logic",
@@ -6754,8 +6754,8 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "2:habitats-adaptations",
-     "type": "G2-381"
+     "point": "2:life-cycles",
+     "type": "G2-365"
     },
     {
      "key": "logic",

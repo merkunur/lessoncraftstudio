@@ -90,6 +90,25 @@
    "checkedAgainstPdf": "373 statements read from the Agency's PDF itself (no machine-readable copy holds the wording in force), 1 of them joined across a page break; 373 of 373 statements found in the Agency's PDF, each in the section of its own grade; the number of lettered expectations and of numbered parts of every grade equals the PDF's, and the number of numbered knowledge-and-skills statements too; compared with the Network's copy of this adoption (dated 2020): 314 of 373 statements are worded alike; 52 differ (HE.1.9.A, HE.1.10.A, HE.1.10.B, HE.1.11.B, HE.1.12, HE.1.13.D, HE.1.16, HE.2.10.B, HE.2.11.B, HE.2.11.C, HE.2.12.B, HE.2.13.C, HE.3.4.A, HE.3.4.B, HE.3.11.B, HE.3.11.C, HE.3.12.C, HE.3.12.D, HE.3.13.C, HE.4.4.A, HE.4.5.E, HE.4.12.A, HE.4.12.D, HE.4.14.D, HE.4.20, HE.5.3.C, HE.5.4.B, HE.5.4.C, HE.5.6.D, HE.5.6.E, HE.5.6.F, HE.5.12.A, HE.5.12.C, HE.5.14.A, HE.5.14.B, HE.5.14.C, HE.5.16.B, HE.5.20, HE.5.21.B, HE.5.21.D, HE.5.22, HE.5.22.C, HE.5.22.D, HE.K.2.A, HE.K.8.A, HE.K.9.B, HE.K.10.A, HE.K.10.B, HE.K.11, HE.K.12.C, HE.K.12.D, HE.K.14); 7 are new (HE.1.10.C, HE.2.11.D, HE.3.11.D, HE.5.4.D, HE.5.12.D, HE.5.22.E, HE.K.10.C); 5 of the copy are not in the PDF (HE.3.12.E, HE.5.14.D, HE.5.14.E, HE.5.20.A, HE.5.20.B)",
    "comparedWith": "https://asn.desire2learn.com/resources/D21299219_full.json https://asn.desire2learn.com/resources/D21299265_full.json https://asn.desire2learn.com/resources/D21299318_full.json https://asn.desire2learn.com/resources/D21299376_full.json https://asn.desire2learn.com/resources/D21299438_full.json https://asn.desire2learn.com/resources/D21299511_full.json",
    "comparedWithSha256": "4c32c797c4570d16681f29d83b494da331bb5377b112e2de56875c96b4ce8249 afac9c9772e588a5ddaf570c645ffc41bbe363097760766fad0213f82d4c0632 51c26f8923b651732d2434ce88ffe7a6a4ffb3293dafcbc6a5f94e370310ea60 62e898aba09524ba39f03e0b8842faae1268691025b51255f44ff573a5f3a72d 1d7116a579919fd833cc6bb741029a502e7742c5846a8ef9ec12c13fe8a3ad3a d64e81ff5e3b7bc1e9ca9c92e5175e2bd7a6a9971c9a2379c3cf199e96d25402"
+  },
+  {
+   "key": "tx-prek",
+   "short": "Texas PreK Guidelines",
+   "subject": "preschool",
+   "title": "2022 Texas Prekindergarten Guidelines (PK4)",
+   "publisher": "Texas Education Agency",
+   "year": "2022",
+   "officialDocument": "https://tea.texas.gov/sites/default/files/2022-texas-prekindergarten-guidelines-pk4-streamlined.pdf",
+   "readFrom": "https://tea.texas.gov/sites/default/files/2022-texas-prekindergarten-guidelines-pk4-streamlined.pdf",
+   "publisherPage": "https://tea.texas.gov/academics/early-childhood-education/texas-prekindergarten-guidelines",
+   "accessed": "2026-12-15",
+   "sha256": "531fa202830dd83fb8260d71d021a8d622f25dc24f81fac6bcddde7b4c030b96",
+   "pdfSha256": "531fa202830dd83fb8260d71d021a8d622f25dc24f81fac6bcddde7b4c030b96",
+   "version": "the 2022 revision (in effect from the 2023-24 school year), PK4 streamlined version; the PDF is dated 2022-12-20",
+   "band": "the PK4 outcomes (end-of-year expectations for children up to 60 months, the year before kindergarten): grade P; the PK3 outcomes (up to 48 months) are left out",
+   "ids": "the document's own outcome codes (PK4.I.A.1; Self-Regulation alone has subskills, PK4.I.B.1.a); a domain is PK4.I, a skill PK4.I.A",
+   "citation": "Texas Education Agency. 2022. 2022 Texas Prekindergarten Guidelines, PK4 Streamlined Version. Austin, TX.",
+   "checkedAgainstPdf": "128 outcomes in 10 domains and 39 skills and subskills read from the Agency's PDF itself; the title and the Agency as author found in the PDF's own data and the title on its cover; the ten domains of the table of contents each found as a heading in the body, in order; every outcome printed inside its own domain; every skill heading printed before its first outcome; every list numbered without a gap; every code printed once"
   }
  ],
  "nodes": [
@@ -269,14 +288,14 @@
   {
    "id": "K.4",
    "f": "teks-math",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "K",
    "text": "Number and operations. The student applies mathematical process standards to identify coins in order to recognize the need for monetary transactions. The student is expected to identify U.S. coins by name, including pennies, nickels, dimes, and quarters."
   },
   {
    "id": "K.5",
    "f": "teks-math",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "K",
    "text": "Algebraic reasoning. The student applies mathematical process standards to identify the pattern in the number word list. The student is expected to recite numbers up to at least 100 by ones and tens beginning with any given number."
   },
@@ -2620,7 +2639,7 @@
   {
    "id": "5.5",
    "f": "teks-math",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "5",
    "text": "Geometry and measurement. The student applies mathematical process standards to classify two-dimensional figures by attributes and properties. The student is expected to classify two-dimensional figures in a hierarchy of sets and subsets using graphic organizers based on their attributes and properties."
   },
@@ -2650,7 +2669,7 @@
   {
    "id": "5.7",
    "f": "teks-math",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "5",
    "text": "Geometry and measurement. The student applies mathematical process standards to select appropriate units, strategies, and tools to solve problems involving measurement. The student is expected to solve problems by calculating conversions within a measurement system, customary or metric."
   },
@@ -3075,7 +3094,7 @@
   {
    "id": "ELAR.K.4",
    "f": "teks-elar",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "K",
    "text": "The student reads grade-appropriate texts independently. The student is expected to self-select text and interact independently with text for increasing periods of time."
   },
@@ -3847,14 +3866,14 @@
   {
    "id": "ELAR.1.4",
    "f": "teks-elar",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "1",
    "text": "The student reads grade-level text with fluency and comprehension. The student is expected to use appropriate fluency rate, accuracy, and prosody when reading grade-level text."
   },
   {
    "id": "ELAR.1.5",
    "f": "teks-elar",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "1",
    "text": "The student reads grade-appropriate texts independently. The student is expected to self-select text and interact independently with text for increasing periods of time."
   },
@@ -4651,14 +4670,14 @@
   {
    "id": "ELAR.2.4",
    "f": "teks-elar",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "2",
    "text": "The student reads grade-level text with fluency and comprehension. The student is expected to use appropriate fluency rate, accuracy, and prosody when reading grade-level text."
   },
   {
    "id": "ELAR.2.5",
    "f": "teks-elar",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "2",
    "text": "The student reads grade-appropriate texts independently. The student is expected to self-select text and read independently for a sustained period of time."
   },
@@ -5473,14 +5492,14 @@
   {
    "id": "ELAR.3.4",
    "f": "teks-elar",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "3",
    "text": "The student reads grade-level text with fluency and comprehension. The student is expected to use appropriate fluency rate, accuracy, and prosody when reading grade-level text."
   },
   {
    "id": "ELAR.3.5",
    "f": "teks-elar",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "3",
    "text": "The student reads grade-appropriate texts independently. The student is expected to self-select text and read independently for a sustained period of time."
   },
@@ -6301,14 +6320,14 @@
   {
    "id": "ELAR.4.4",
    "f": "teks-elar",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "4",
    "text": "The student reads grade-level text with fluency and comprehension. The student is expected to use appropriate fluency rate, accuracy, and prosody when reading grade-level text."
   },
   {
    "id": "ELAR.4.5",
    "f": "teks-elar",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "4",
    "text": "The student reads grade-appropriate texts independently. The student is expected to self-select text and read independently for a sustained period of time."
   },
@@ -7121,14 +7140,14 @@
   {
    "id": "ELAR.5.4",
    "f": "teks-elar",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "5",
    "text": "The student reads grade-level text with fluency and comprehension. The student is expected to use appropriate fluency rate, accuracy, and prosody when reading grade-level text."
   },
   {
    "id": "ELAR.5.5",
    "f": "teks-elar",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "5",
    "text": "The student reads grade-appropriate texts independently. The student is expected to self-select text and read independently for a sustained period of time."
   },
@@ -7963,14 +7982,14 @@
   {
    "id": "SCI.K.6",
    "f": "teks-science",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "K",
    "text": "The student knows that objects have physical properties that determine how they are described and classified. The student is expected to identify and record observable physical properties of objects, including shape, color, texture, and material, and generate ways to classify objects."
   },
   {
    "id": "SCI.K.7",
    "f": "teks-science",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "K",
    "text": "Force, motion, and energy. The student knows that forces cause changes in motion and position in everyday life. The student is expected to describe and predict how a magnet interacts with various materials and how magnets can be used to push or pull."
   },
@@ -8054,7 +8073,7 @@
   {
    "id": "SCI.K.11",
    "f": "teks-science",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "K",
    "text": "The student knows that earth materials are important to everyday life. The student is expected to observe and generate examples of practical uses for rocks, soil, and water."
   },
@@ -8419,7 +8438,7 @@
   {
    "id": "SCI.1.9",
    "f": "teks-science",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "1",
    "text": "The student knows that the natural world has recognizable patterns. The student is expected to describe and predict the patterns of seasons of the year such as order of occurrence and changes in nature."
   },
@@ -9710,7 +9729,7 @@
   {
    "id": "SCI.4.7",
    "f": "teks-science",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "4",
    "text": "The student knows the nature of forces and the patterns of their interactions. The student is expected to plan and conduct descriptive investigations to explore the patterns of forces such as gravity, friction, or magnetism in contact or at a distance on an object."
   },
@@ -10199,7 +10218,7 @@
   {
    "id": "SCI.5.9",
    "f": "teks-science",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "5",
    "text": "The student recognizes patterns among the Sun, Earth, and Moon system and their effects. The student is expected to demonstrate that Earth rotates on its axis once approximately every 24 hours and explain how that causes the day/night cycle and the appearance of the Sun moving across the sky, resulting in changes in shadow positions and shapes."
   },
@@ -10237,7 +10256,7 @@
   {
    "id": "SCI.5.11",
    "f": "teks-science",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "5",
    "text": "The student understands how natural resources are important and can be managed. The student is expected to design and explain solutions such as conservation, recycling, or proper disposal to minimize environmental impact of the use of natural resources."
   },
@@ -10321,7 +10340,7 @@
   {
    "id": "SS.K.2",
    "f": "teks-social-studies",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "K",
    "text": "History. The student understands how historical figures helped shape the state and nation. The student is expected to identify contributions of historical figures, including Stephen F. Austin, George Washington, Christopher Columbus, and José Antonio Navarro, who helped to shape the state and nation."
   },
@@ -10513,7 +10532,7 @@
   {
    "id": "SS.K.10",
    "f": "teks-social-studies",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "K",
    "text": "Culture. The student understands similarities and differences among individuals. The student is expected to identify similarities and differences among individuals such as kinship and religion."
   },
@@ -11556,7 +11575,7 @@
   {
    "id": "SS.2.14",
    "f": "teks-social-studies",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "2",
    "text": "Science, technology, and society. The student identifies individuals who exhibited individualism and inventiveness. The student is expected to identify individuals who have exhibited individualism and inventiveness such as Amelia Earhart and George Washington Carver."
   },
@@ -12013,7 +12032,7 @@
   {
    "id": "SS.3.12",
    "f": "teks-social-studies",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "3",
    "text": "Culture. The student understands the importance of writers and artists to the cultural heritage of communities. The student is expected to identify how various writers and artists such as Kadir Nelson, Tomie dePaola, Carmen Lomas Garza, and Laura Ingalls Wilder and their stories, poems, statues, and paintings contribute to the cultural heritage of communities."
   },
@@ -12968,7 +12987,7 @@
   {
    "id": "SS.5.3",
    "f": "teks-social-studies",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "5",
    "text": "History. The student understands the significant individuals who contributed to the creation of the U.S. Constitution and the government it established. The student is expected to identify the contributions of Founding Fathers James Madison and George Mason who helped create the U.S. Constitution."
   },
@@ -13448,7 +13467,7 @@
   {
    "id": "SS.5.19",
    "f": "teks-social-studies",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "5",
    "text": "Citizenship. The student understands the fundamental rights of American citizens guaranteed in the Bill of Rights. The student is expected to describe the fundamental rights guaranteed in the Bill of Rights, including freedom of religion, speech, and press; the right to assemble and petition the government; the right to keep and bear arms; the right to trial by jury; and the right to an attorney."
   },
@@ -13696,7 +13715,7 @@
   {
    "id": "HE.K.1",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "K",
    "text": "Physical health and hygiene--body systems. The student examines the structure, function, and relationships of body systems and their relevance to personal health. The student is expected to name the five senses."
   },
@@ -13820,7 +13839,7 @@
   {
    "id": "HE.K.5",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "K",
    "text": "Mental health and wellness--identifying and managing mental health and wellness concerns. The student develops and uses appropriate skills to identify and manage conditions related to mental health and wellness. The student is expected to discuss how to treat peers with different learning needs with dignity."
   },
@@ -13974,7 +13993,7 @@
   {
    "id": "HE.K.11",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "K",
    "text": "Injury and violence prevention and safety--digital citizenship and media. The student understands how to be a safe and responsible citizen in digital and online environments. The student is expected to identify situations when one should get help from a teacher, parent, or other trusted adult when made to feel bullied, uncomfortable, or unsafe in a digital or online environment."
   },
@@ -14043,14 +14062,14 @@
   {
    "id": "HE.K.14",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "K",
    "text": "Alcohol, tobacco, and other drugs--risk and protective factors. The student understands how various factors can influence decisions regarding substance use and the resources available for help. The student is expected to identify refusal skills and how to get help from a parent or another trusted adult in unsafe situations involving the use or misuse of alcohol, tobacco, and other drugs."
   },
   {
    "id": "HE.1.1",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "1",
    "text": "Physical health and hygiene--body systems. The student examines the structure, function, and relationships of body systems and their relevance to personal health. The student is expected to demonstrate use of the five senses."
   },
@@ -14260,7 +14279,7 @@
   {
    "id": "HE.1.7",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "1",
    "text": "Healthy eating and physical activity--nutrition and physical activity literacy. The student obtains, processes, and understands basic physical activity and nutrition information needed to make health-promoting decisions. The student is expected to identify examples of health information provided by various media and how the examples affect nutritional habits and physical activity."
   },
@@ -14367,7 +14386,7 @@
   {
    "id": "HE.1.12",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "1",
    "text": "Injury and violence prevention and safety--digital citizenship and media. The student understands how to be a safe and responsible citizen in digital and online environments. The student is expected to demonstrate how to get help from a teacher, parent, or other trusted adult when made to feel bullied, uncomfortable, or unsafe in a digital or online environment."
   },
@@ -14436,28 +14455,28 @@
   {
    "id": "HE.1.15",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "1",
    "text": "Alcohol, tobacco, and other drugs--treatment. The student understands how to seek emergency help for self and others in poisoning and overdose situations. The student is expected to describe what poisoning or overdose could look like and identify how to respond, including who to contact for help."
   },
   {
    "id": "HE.1.16",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "1",
    "text": "Alcohol, tobacco, and other drugs--risk and protective factors. The student understands how various factors can influence decisions regarding substance use and the resources available for help. The student is expected to identify how to get help from a parent or another trusted adult related to alcohol, tobacco, and drug abuse."
   },
   {
    "id": "HE.1.17",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "1",
    "text": "Alcohol, tobacco, and other drugs--prevention. The student demonstrates refusal skills to avoid substance use and misuse. The student is expected to identify unsafe situations and practice strategies to avoid risky behaviors related to alcohol, tobacco, and other drugs."
   },
   {
    "id": "HE.2.1",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "2",
    "text": "Physical health and hygiene--body systems. The student examines the structure, function, and relationships of body systems and their relevance to personal health. The student is expected to describe ways to protect the five senses such as wearing sunglasses or using a safe volume setting on audio devices."
   },
@@ -14683,7 +14702,7 @@
   {
    "id": "HE.2.7",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "2",
    "text": "Healthy eating and physical activity--nutrition and physical activity literacy. The student obtains, processes, and understands basic physical activity and nutrition information needed to make health-promoting decisions. The student is expected to identify various media that provide health information and how media can influence an individual's health choices such as television advertisements for fast foods and breakfast cereals."
   },
@@ -14713,7 +14732,7 @@
   {
    "id": "HE.2.9",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "2",
    "text": "Injury and violence prevention and safety--safety skills and unintentional injury. The student identifies and demonstrates safety and first aid knowledge to prevent and treat injuries. The student is expected to describe steps one can take to reduce hazards, avoid accidents, and prevent accidental injuries for self and others."
   },
@@ -14867,7 +14886,7 @@
   {
    "id": "HE.2.15",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "2",
    "text": "Alcohol, tobacco, and other drugs--treatment. The student understands how to seek emergency help for self and others in poisoning and overdose situations. The student is expected to describe what poisoning or overdose could look like and identify how to respond, including who to contact for help."
   },
@@ -14897,14 +14916,14 @@
   {
    "id": "HE.2.17",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "2",
    "text": "Alcohol, tobacco, and other drugs--prevention. The student demonstrates refusal skills to avoid substance use and misuse. The student is expected to identify ways to avoid unsafe situations related to alcohol, tobacco, and other drugs and demonstrate refusal skills."
   },
   {
    "id": "HE.3.1",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "3",
    "text": "Physical health and hygiene--body systems. The student examines the structure, function, and relationships of body systems and their relevance to personal health. The student is expected to name, locate, and describe the primary functions and major components of body systems, including the skeletal, muscular, circulatory, and respiratory systems."
   },
@@ -15154,7 +15173,7 @@
   {
    "id": "HE.3.7",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "3",
    "text": "Healthy eating and physical activity--nutrition and physical activity literacy. The student obtains, processes, and understands basic physical activity and nutrition information needed to make health-promoting decisions. The student is expected to describe the importance of accessing health information through a variety of credible health resources."
   },
@@ -15184,14 +15203,14 @@
   {
    "id": "HE.3.9",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "3",
    "text": "Injury and violence prevention and safety--safety skills and unintentional injury. The student identifies and demonstrates safety and first aid knowledge to prevent and treat injuries. The student is expected to develop a home-safety and emergency response plan such as a fire safety plan."
   },
   {
    "id": "HE.3.10",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "3",
    "text": "Injury and violence prevention and safety--healthy relationships and conflict-resolution skills. The student differentiates between healthy and unhealthy relationships and demonstrates effective strategies to address conflict. The student is expected to identify refusal skills such as saying \"no\" when privacy, personal boundaries, or personal space are not respected."
   },
@@ -15330,14 +15349,14 @@
   {
    "id": "HE.3.15",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "3",
    "text": "Alcohol, tobacco, and other drugs--short- and long-term impacts. The student identifies and analyzes the short- and long-term impacts of the use and misuse of alcohol; tobacco; drugs, including prescription drugs; and other substances. The student is expected to describe the harmful effects of alcohol, tobacco, other drugs, and dangerous substances such as inhalants and household products on mental and social health."
   },
   {
    "id": "HE.3.16",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "3",
    "text": "Alcohol, tobacco, and other drugs--treatment. The student understands how to seek emergency help for self and others in poisoning and overdose situations. The student is expected to describe the signs of poisoning or overdose and identify how to respond, including who to contact for help."
   },
@@ -15367,14 +15386,14 @@
   {
    "id": "HE.3.18",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "3",
    "text": "Alcohol, tobacco, and other drugs--prevention. The student demonstrates refusal skills to avoid substance use and misuse. The student is expected to demonstrate refusal skills related to alcohol, tobacco, and other drugs using assertive communication."
   },
   {
    "id": "HE.4.1",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "4",
    "text": "Physical health and hygiene--body systems. The student examines the structure, function, and relationships of body systems and their relevance to personal health. The student is expected to name, locate, and describe the primary function and major components of the body systems, including the nervous, immune, digestive, and integumentary systems."
   },
@@ -15632,7 +15651,7 @@
   {
    "id": "HE.4.7",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "4",
    "text": "Healthy eating and physical activity--physical activity. The student identifies, analyzes, and applies strategies for enhancing and maintaining optimal personal physical fitness throughout the lifespan. The student is expected to identify the physical, mental, and social benefits of physical fitness."
   },
@@ -15685,14 +15704,14 @@
   {
    "id": "HE.4.10",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "4",
    "text": "Injury and violence prevention and safety--safety skills and unintentional injury. The student identifies and demonstrates safety and first aid knowledge to prevent and treat injuries. The student is expected to identify and demonstrate strategies for preventing and responding to injuries."
   },
   {
    "id": "HE.4.11",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "4",
    "text": "Injury and violence prevention and safety--healthy relationships and conflict-resolution skills. The student differentiates between healthy and unhealthy relationships and demonstrates effective strategies to address conflict. The student is expected to explain the importance of using refusal skills such as saying \"no\" when privacy, personal boundaries, or personal space are not respected."
   },
@@ -15854,7 +15873,7 @@
   {
    "id": "HE.4.17",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "4",
    "text": "Alcohol, tobacco, and other drugs--treatment. The student understands how to seek emergency help for self and others in poisoning and overdose situations. The student is expected to describe the signs of poisoning or overdose and identify how to respond, including who to contact for help."
   },
@@ -15930,7 +15949,7 @@
   {
    "id": "HE.5.1",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "5",
    "text": "Physical health and hygiene--body systems. The student examines the structure, function, and relationships of body systems and their relevance to personal health. The student is expected to describe the structure, functions, and interdependence of the major body systems, including the reproductive, endocrine, and urinary systems."
   },
@@ -16203,7 +16222,7 @@
   {
    "id": "HE.5.8",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "5",
    "text": "Healthy eating and physical activity--physical activity. The student identifies, analyzes, and applies strategies for enhancing and maintaining optimal personal physical fitness throughout the lifespan. The student is expected to explain the physical, mental, and social benefits of fitness."
   },
@@ -16256,7 +16275,7 @@
   {
    "id": "HE.5.11",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "5",
    "text": "Injury and violence prevention and safety--safety skills and unintentional injury. The student identifies and demonstrates safety and first aid knowledge to prevent and treat injuries. The student is expected to analyze strategies for preventing and responding to injuries."
   },
@@ -16418,7 +16437,7 @@
   {
    "id": "HE.5.17",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "5",
    "text": "Alcohol, tobacco, and other drugs--treatment. The student understands how to seek emergency help for self and others in poisoning and overdose situations. The student is expected to describe the signs of poisoning or overdose and identify how to respond, including who to contact for help."
   },
@@ -16479,7 +16498,7 @@
   {
    "id": "HE.5.20",
    "f": "teks-health",
-   "kind": "strand",
+   "kind": "expectation",
    "grade": "5",
    "text": "Reproductive and sexual health--healthy relationships. The student understands the characteristics of healthy romantic relationships. The student is expected to identify characteristics of healthy dating/romantic relationships and marriage, including sharing, kindness, honesty, respect, trust, patience, communication, and compatibility."
   },
@@ -16568,6 +16587,1412 @@
    "grade": "5",
    "parent": "HE.5.22",
    "text": "identify significant milestones of fetal development."
+  },
+  {
+   "id": "PK4.I",
+   "f": "tx-prek",
+   "kind": "domain",
+   "grade": "P",
+   "text": "Social and Emotional Development"
+  },
+  {
+   "id": "PK4.II",
+   "f": "tx-prek",
+   "kind": "domain",
+   "grade": "P",
+   "text": "Emergent Literacy: Language and Communication"
+  },
+  {
+   "id": "PK4.III",
+   "f": "tx-prek",
+   "kind": "domain",
+   "grade": "P",
+   "text": "Emergent Literacy: Reading"
+  },
+  {
+   "id": "PK4.IV",
+   "f": "tx-prek",
+   "kind": "domain",
+   "grade": "P",
+   "text": "Emergent Literacy: Writing"
+  },
+  {
+   "id": "PK4.V",
+   "f": "tx-prek",
+   "kind": "domain",
+   "grade": "P",
+   "text": "Mathematics"
+  },
+  {
+   "id": "PK4.VI",
+   "f": "tx-prek",
+   "kind": "domain",
+   "grade": "P",
+   "text": "Science"
+  },
+  {
+   "id": "PK4.VII",
+   "f": "tx-prek",
+   "kind": "domain",
+   "grade": "P",
+   "text": "Social Studies"
+  },
+  {
+   "id": "PK4.VIII",
+   "f": "tx-prek",
+   "kind": "domain",
+   "grade": "P",
+   "text": "Fine Arts"
+  },
+  {
+   "id": "PK4.IX",
+   "f": "tx-prek",
+   "kind": "domain",
+   "grade": "P",
+   "text": "Physical Development"
+  },
+  {
+   "id": "PK4.X",
+   "f": "tx-prek",
+   "kind": "domain",
+   "grade": "P",
+   "text": "Technology Applications"
+  },
+  {
+   "id": "PK4.I.A",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.I",
+   "text": "Self-Concept"
+  },
+  {
+   "id": "PK4.I.A.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.I.A",
+   "text": "Child is aware of where own body is in space and respects personal boundaries."
+  },
+  {
+   "id": "PK4.I.A.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.I.A",
+   "text": "Child shows self-awareness of physical attributes, personal preferences, and own abilities."
+  },
+  {
+   "id": "PK4.I.A.3",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.I.A",
+   "text": "Child shows reasonable opinion of his own abilities and limitations."
+  },
+  {
+   "id": "PK4.I.A.4",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.I.A",
+   "text": "Child shows initiative in trying new activities and demonstrates perseverance when attempting to overcome obstacles or challenges."
+  },
+  {
+   "id": "PK4.I.B",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.I",
+   "text": "Self-Regulation"
+  },
+  {
+   "id": "PK4.I.B.1",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.I.B",
+   "text": "Behavior Control"
+  },
+  {
+   "id": "PK4.I.B.1.a",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.I.B.1",
+   "text": "Child follows classroom rules and routines with occasional reminders from adults."
+  },
+  {
+   "id": "PK4.I.B.1.b",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.I.B.1",
+   "text": "Child takes care of and manages classroom materials."
+  },
+  {
+   "id": "PK4.I.B.1.c",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.I.B.1",
+   "text": "Child regulates own behavior with occasional reminders or assistance from adults."
+  },
+  {
+   "id": "PK4.I.B.2",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.I.B",
+   "text": "Emotional Control"
+  },
+  {
+   "id": "PK4.I.B.2.a",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.I.B.2",
+   "text": "Child begins to understand the connection between emotions and behaviors."
+  },
+  {
+   "id": "PK4.I.B.2.b",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.I.B.2",
+   "text": "Child uses verbal and nonverbal communication to communicate basic emotions and feelings."
+  },
+  {
+   "id": "PK4.I.B.2.c",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.I.B.2",
+   "text": "Child is able to manage intensity of emotions more consistently, although adult guidance is sometimes necessary."
+  },
+  {
+   "id": "PK4.I.B.3",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.I.B",
+   "text": "Control of Attention"
+  },
+  {
+   "id": "PK4.I.B.3.a",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.I.B.3",
+   "text": "Child sustains attention to personally chosen or routine (teacher-directed) tasks until completed."
+  },
+  {
+   "id": "PK4.I.B.3.b",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.I.B.3",
+   "text": "Child remains focused on engaging, teacher-led group activities for up to 20 minutes."
+  },
+  {
+   "id": "PK4.I.C",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.I",
+   "text": "Relationships with Others"
+  },
+  {
+   "id": "PK4.I.C.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.I.C",
+   "text": "Child uses effective verbal and nonverbal communication skills to build relationships with adults and peers."
+  },
+  {
+   "id": "PK4.I.C.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.I.C",
+   "text": "Child assumes various roles and responsibilities as part of the classroom community."
+  },
+  {
+   "id": "PK4.I.C.3",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.I.C",
+   "text": "Child shows competence in initiating social interactions."
+  },
+  {
+   "id": "PK4.I.C.4",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.I.C",
+   "text": "Child increasingly interacts with peers during cooperative play scenarios that share a common plan and goal."
+  },
+  {
+   "id": "PK4.I.C.5",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.I.C",
+   "text": "Child initiates problem-solving strategies when experiencing conflicts with others and seeks adult support when necessary."
+  },
+  {
+   "id": "PK4.I.C.6",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.I.C",
+   "text": "Child demonstrates empathy and caring for others."
+  },
+  {
+   "id": "PK4.I.C.7",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.I.C",
+   "text": "Child interacts with peers and has preferred friends."
+  },
+  {
+   "id": "PK4.I.D",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.I",
+   "text": "Social Awareness"
+  },
+  {
+   "id": "PK4.I.D.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.I.D",
+   "text": "Child demonstrates an understanding that others have perspectives and feelings that are similar and/or different from her own."
+  },
+  {
+   "id": "PK4.II.A",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.II",
+   "text": "Listening Comprehension"
+  },
+  {
+   "id": "PK4.II.A.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.II.A",
+   "text": "Child shows understanding by responding appropriately to what has been communicated by adults and peers."
+  },
+  {
+   "id": "PK4.II.A.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.II.A",
+   "text": "Child shows understanding by following three-step verbal directions."
+  },
+  {
+   "id": "PK4.II.B",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.II",
+   "text": "Speaking (Conversation)"
+  },
+  {
+   "id": "PK4.II.B.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.II.B",
+   "text": "Child uses language for multiple purposes."
+  },
+  {
+   "id": "PK4.II.B.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.II.B",
+   "text": "Child engages in conversations in appropriate ways, demonstrating knowledge of verbal and nonverbal conversational rules."
+  },
+  {
+   "id": "PK4.II.B.3",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.II.B",
+   "text": "Child provides appropriate information in various settings."
+  },
+  {
+   "id": "PK4.II.B.4",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.II.B",
+   "text": "Child matches language to social contexts."
+  },
+  {
+   "id": "PK4.II.C",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.II",
+   "text": "Articulation"
+  },
+  {
+   "id": "PK4.II.C.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.II.C",
+   "text": "Child’s speech is understood by both familiar and unfamiliar adults and peers."
+  },
+  {
+   "id": "PK4.II.C.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.II.C",
+   "text": "Child demonstrates growing understanding of the intonation of language."
+  },
+  {
+   "id": "PK4.II.D",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.II",
+   "text": "Vocabulary"
+  },
+  {
+   "id": "PK4.II.D.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.II.D",
+   "text": "Child understands (receptive) and uses (expressive) a wide variety of words to label, describe and make connections among objects, people, places, actions, and events."
+  },
+  {
+   "id": "PK4.II.D.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.II.D",
+   "text": "Child understands (receptive) and uses (expressive) the instructional language of the classroom."
+  },
+  {
+   "id": "PK4.II.D.3",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.II.D",
+   "text": "Child consistently understands (receptive) and uses (expressive) new vocabulary acquired through books, conversations, and play."
+  },
+  {
+   "id": "PK4.II.E",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.II",
+   "text": "Sentences and Structure"
+  },
+  {
+   "id": "PK4.II.E.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.II.E",
+   "text": "Child typically uses complete sentences of four or more words with ageappropriate grammatical complexity, usually in standard word order."
+  },
+  {
+   "id": "PK4.II.E.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.II.E",
+   "text": "Child correctly uses regular and irregular plurals, regular past tense, personal and possessive pronouns, and subject-verb agreement."
+  },
+  {
+   "id": "PK4.II.E.3",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.II.E",
+   "text": "Child uses sentences that combine multiple phrases or ideas."
+  },
+  {
+   "id": "PK4.II.E.4",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.II.E",
+   "text": "Child uses sentences that provide many details, remains on topic, and clearly communicates intended meaning."
+  },
+  {
+   "id": "PK4.III.A",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.III",
+   "text": "Motivation to Read"
+  },
+  {
+   "id": "PK4.III.A.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.III.A",
+   "text": "Child engages in story-related pre-reading activities."
+  },
+  {
+   "id": "PK4.III.A.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.III.A",
+   "text": "Child self-selects books and other written materials to engage in pre-reading behaviors."
+  },
+  {
+   "id": "PK4.III.A.3",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.III.A",
+   "text": "Child recognizes that all print carries meaning and serves as a means for communication."
+  },
+  {
+   "id": "PK4.III.B",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.III",
+   "text": "Phonological Awareness"
+  },
+  {
+   "id": "PK4.III.B.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.III.B",
+   "text": "Child identifies the individual words in a spoken sentence."
+  },
+  {
+   "id": "PK4.III.B.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.III.B",
+   "text": "Child distinguishes differences between similar-sounding words."
+  },
+  {
+   "id": "PK4.III.B.3",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.III.B",
+   "text": "Child uses two familiar base words to form a compound word with pictorial or gestural supports."
+  },
+  {
+   "id": "PK4.III.B.4",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.III.B",
+   "text": "Child manipulates compound words with pictorial or gestural support."
+  },
+  {
+   "id": "PK4.III.B.5",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.III.B",
+   "text": "Child begins to blend and segment syllables in multisyllabic words."
+  },
+  {
+   "id": "PK4.III.B.6",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.III.B",
+   "text": "Child identifies rhyming words."
+  },
+  {
+   "id": "PK4.III.B.7",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.III.B",
+   "text": "Child identifies alliterative words with pictorial support."
+  },
+  {
+   "id": "PK4.III.B.8",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.III.B",
+   "text": "Child identifies a familiar one-syllable word that is segmented by onset and rime (in English only)."
+  },
+  {
+   "id": "PK4.III.B.9",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.III.B",
+   "text": "Child blends and segments one-syllable words by phonemes with visual or gestural support."
+  },
+  {
+   "id": "PK4.III.C",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.III",
+   "text": "Alphabet Knowledge"
+  },
+  {
+   "id": "PK4.III.C.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.III.C",
+   "text": "Child recognizes and names at least 20 letters (upper- or lower-case letters)."
+  },
+  {
+   "id": "PK4.III.C.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.III.C",
+   "text": "Child recognizes at least 20 distinct letter-sound correspondences."
+  },
+  {
+   "id": "PK4.III.C.3",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.III.C",
+   "text": "Child produces at least 20 distinct letter-sound correspondences."
+  },
+  {
+   "id": "PK4.III.D",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.III",
+   "text": "Comprehension of Text"
+  },
+  {
+   "id": "PK4.III.D.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.III.D",
+   "text": "Child retells or re-enacts a story with a clear beginning, middle, and end."
+  },
+  {
+   "id": "PK4.III.D.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.III.D",
+   "text": "Child uses information learned from books by describing, relating, categorizing, or comparing and contrasting."
+  },
+  {
+   "id": "PK4.III.D.3",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.III.D",
+   "text": "Child asks and responds to questions relevant to the text read aloud."
+  },
+  {
+   "id": "PK4.III.D.4",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.III.D",
+   "text": "Child makes inferences and predictions about a text."
+  },
+  {
+   "id": "PK4.III.E",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.III",
+   "text": "Concepts of Print"
+  },
+  {
+   "id": "PK4.III.E.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.III.E",
+   "text": "Child can distinguish between elements of print including letters, words, and pictures."
+  },
+  {
+   "id": "PK4.III.E.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.III.E",
+   "text": "Child holds books right side up and demonstrates understanding of print directionality (e.g., knows where a book starts and ends, turns pages, points to words left to right, top to bottom, with correct sweeping)."
+  },
+  {
+   "id": "PK4.III.E.3",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.III.E",
+   "text": "Child can identify some conventional features of print that communicate meaning including end punctuation and case."
+  },
+  {
+   "id": "PK4.IV.A",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.IV",
+   "text": "Motivation to Write"
+  },
+  {
+   "id": "PK4.IV.A.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.IV.A",
+   "text": "Child intentionally uses marks, letters, or symbols to record language and verbally shares meaning."
+  },
+  {
+   "id": "PK4.IV.A.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.IV.A",
+   "text": "Child independently draws and writes for many purposes to communicate ideas, using a variety of writing tools."
+  },
+  {
+   "id": "PK4.IV.B",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.IV",
+   "text": "Writing as a Process"
+  },
+  {
+   "id": "PK4.IV.B.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.IV.B",
+   "text": "Child discusses and contributes ideas for drafts composed in whole/small group writing activities."
+  },
+  {
+   "id": "PK4.IV.B.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.IV.B",
+   "text": "Child interacts and provides suggestions for revisions (add, take out, change order) and edits (conventions) in whole/small group writing activities."
+  },
+  {
+   "id": "PK4.IV.B.3",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.IV.B",
+   "text": "Child shares and celebrates class-made and individual written products."
+  },
+  {
+   "id": "PK4.IV.C",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.IV",
+   "text": "Conventions in Writing"
+  },
+  {
+   "id": "PK4.IV.C.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.IV.C",
+   "text": "Child writes first name (or nickname) using legible letters in the proper sequence."
+  },
+  {
+   "id": "PK4.IV.C.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.IV.C",
+   "text": "Child progresses from using scribbles and mock letters to forming letters and letter strings as a way to communicate."
+  },
+  {
+   "id": "PK4.IV.C.3",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.IV.C",
+   "text": "Child begins to write familiar words using letter-sound correspondences, often using letters associated with beginning and/or ending sounds to write words."
+  },
+  {
+   "id": "PK4.IV.C.4",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.IV.C",
+   "text": "Child uses appropriate directionality when writing (e.g., top to bottom, left to right)."
+  },
+  {
+   "id": "PK4.IV.C.5",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.IV.C",
+   "text": "Child begins to experiment with punctuation when writing."
+  },
+  {
+   "id": "PK4.V.A",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.V",
+   "text": "Number Sense"
+  },
+  {
+   "id": "PK4.V.A.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.V.A",
+   "text": "Child rote counts from 1 to 30."
+  },
+  {
+   "id": "PK4.V.A.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.V.A",
+   "text": "Child counts up to 10 objects with one-to-one correspondence."
+  },
+  {
+   "id": "PK4.V.A.3",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.V.A",
+   "text": "Child counts up to 10 items and demonstrates cardinality by communicating that the last number indicates how many items are in the set."
+  },
+  {
+   "id": "PK4.V.A.4",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.V.A",
+   "text": "Child instantly recognizes the quantity of up to 6 objects without counting (subitizes)."
+  },
+  {
+   "id": "PK4.V.A.5",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.V.A",
+   "text": "Child recognizes numerals 0-10."
+  },
+  {
+   "id": "PK4.V.A.6",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.V.A",
+   "text": "Child represents quantities up to 10."
+  },
+  {
+   "id": "PK4.V.A.7",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.V.A",
+   "text": "Child begins to understand that numbers 0-10 can be composed and decomposed in various ways to represent a quantity."
+  },
+  {
+   "id": "PK4.V.A.8",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.V.A",
+   "text": "Child compares sets of objects up to 10 using comparative language (e.g., greater/more than, less/fewer than, equal to/same number of)."
+  },
+  {
+   "id": "PK4.V.B",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.V",
+   "text": "Joining and Separating"
+  },
+  {
+   "id": "PK4.V.B.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.V.B",
+   "text": "Child uses objects, pictorial models, and/or a verbal word problem to represent adding up to 5 objects."
+  },
+  {
+   "id": "PK4.V.B.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.V.B",
+   "text": "Child uses objects, pictorial models, and/or a verbal word problem to represent subtracting objects from a set of 5."
+  },
+  {
+   "id": "PK4.V.C",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.V",
+   "text": "Geometry and Spatial Sense"
+  },
+  {
+   "id": "PK4.V.C.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.V.C",
+   "text": "Child names and describes common 2D shapes and names at least 1 solid 3D shape."
+  },
+  {
+   "id": "PK4.V.C.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.V.C",
+   "text": "Child creates shapes using materials and/or manipulatives."
+  },
+  {
+   "id": "PK4.V.C.3",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.V.C",
+   "text": "Child demonstrates use of position words."
+  },
+  {
+   "id": "PK4.V.C.4",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.V.C",
+   "text": "Child recognizes common shapes, regardless of orientation and size."
+  },
+  {
+   "id": "PK4.V.D",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.V",
+   "text": "Measurement"
+  },
+  {
+   "id": "PK4.V.D.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.V.D",
+   "text": "Child recognizes and compares heights or lengths of people or objects."
+  },
+  {
+   "id": "PK4.V.D.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.V.D",
+   "text": "Child recognizes and compares capacity based on how much space exists within an object."
+  },
+  {
+   "id": "PK4.V.D.3",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.V.D",
+   "text": "Child recognizes and compares weights of objects."
+  },
+  {
+   "id": "PK4.V.D.4",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.V.D",
+   "text": "Child uses language to describe concepts associated with the passing of time within a day."
+  },
+  {
+   "id": "PK4.V.E",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.V",
+   "text": "Classification and Patterns"
+  },
+  {
+   "id": "PK4.V.E.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.V.E",
+   "text": "Child sorts objects that are the same and different into groups and uses language to describe how the groups are similar and different."
+  },
+  {
+   "id": "PK4.V.E.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.V.E",
+   "text": "Child collects data and organizes it in a graphic representation."
+  },
+  {
+   "id": "PK4.V.E.3",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.V.E",
+   "text": "Child recognizes, duplicates, extends, and creates patterns."
+  },
+  {
+   "id": "PK4.VI.A",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.VI",
+   "text": "Physical Science"
+  },
+  {
+   "id": "PK4.VI.A.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.VI.A",
+   "text": "Child observes, investigates, describes, and discusses characteristics of common objects."
+  },
+  {
+   "id": "PK4.VI.A.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.VI.A",
+   "text": "Child observes, investigates, describes, and discusses position and motion of objects."
+  },
+  {
+   "id": "PK4.VI.A.3",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.VI.A",
+   "text": "Child uses simple scientific tools to learn about objects."
+  },
+  {
+   "id": "PK4.VI.A.4",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.VI.A",
+   "text": "Child observes, investigates, describes, and discusses sources of energy including light, heat, and electricity."
+  },
+  {
+   "id": "PK4.VI.B",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.VI",
+   "text": "Life Science"
+  },
+  {
+   "id": "PK4.VI.B.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.VI.B",
+   "text": "Child observes, investigates, describes, and discusses the characteristics of organisms."
+  },
+  {
+   "id": "PK4.VI.B.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.VI.B",
+   "text": "Child observes, describes, and discusses the life cycles of organisms."
+  },
+  {
+   "id": "PK4.VI.B.3",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.VI.B",
+   "text": "Child observes, investigates, describes, and discusses the relationship of organisms in their environments."
+  },
+  {
+   "id": "PK4.VI.C",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.VI",
+   "text": "Earth and Space Science"
+  },
+  {
+   "id": "PK4.VI.C.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.VI.C",
+   "text": "Child observes, investigates, describes, and discusses earth materials, and their properties and uses."
+  },
+  {
+   "id": "PK4.VI.C.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.VI.C",
+   "text": "Child identifies, observes, describes, and discusses objects in the sky."
+  },
+  {
+   "id": "PK4.VI.C.3",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.VI.C",
+   "text": "Child observes and describes what happens during changes in the earth and sky."
+  },
+  {
+   "id": "PK4.VI.C.4",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.VI.C",
+   "text": "Child demonstrates an understanding of the importance of caring for our environment and our planet."
+  },
+  {
+   "id": "PK4.VII.A",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.VII",
+   "text": "People Past and Present"
+  },
+  {
+   "id": "PK4.VII.A.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.VII.A",
+   "text": "Child identifies similarities and differences between himself, classmates, and other people through specific characteristics and cultural influences."
+  },
+  {
+   "id": "PK4.VII.A.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.VII.A",
+   "text": "Child identifies similarities and differences in characteristics of families."
+  },
+  {
+   "id": "PK4.VII.A.3",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.VII.A",
+   "text": "Child connects his life to events, time, and routines."
+  },
+  {
+   "id": "PK4.VII.B",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.VII",
+   "text": "Economics"
+  },
+  {
+   "id": "PK4.VII.B.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.VII.B",
+   "text": "Child demonstrates an understanding that all people need food, clothing, and shelter."
+  },
+  {
+   "id": "PK4.VII.B.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.VII.B",
+   "text": "Child demonstrates an understanding of what it means to be a consumer."
+  },
+  {
+   "id": "PK4.VII.B.3",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.VII.B",
+   "text": "Child discusses the roles and responsibilities of family, school, and community helpers."
+  },
+  {
+   "id": "PK4.VII.C",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.VII",
+   "text": "Geography"
+  },
+  {
+   "id": "PK4.VII.C.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.VII.C",
+   "text": "Child identifies and creates common geographic features."
+  },
+  {
+   "id": "PK4.VII.C.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.VII.C",
+   "text": "Child explores geography tools and resources."
+  },
+  {
+   "id": "PK4.VII.D",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.VII",
+   "text": "Citizenship"
+  },
+  {
+   "id": "PK4.VII.D.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.VII.D",
+   "text": "Child identifies the United States and Texas flag."
+  },
+  {
+   "id": "PK4.VII.D.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.VII.D",
+   "text": "Child recites the Pledge of Allegiance to the United States flag and the Texas flag and observes a moment of silence."
+  },
+  {
+   "id": "PK4.VII.D.3",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.VII.D",
+   "text": "The child engages in voting as a method for group decision-making."
+  },
+  {
+   "id": "PK4.VIII.A",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.VIII",
+   "text": "Art"
+  },
+  {
+   "id": "PK4.VIII.A.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.VIII.A",
+   "text": "Child uses a variety of art materials for sensory experiences and exploration."
+  },
+  {
+   "id": "PK4.VIII.A.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.VIII.A",
+   "text": "Child uses art as a form of creative self-expression and representation."
+  },
+  {
+   "id": "PK4.VIII.A.3",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.VIII.A",
+   "text": "Child demonstrates interest in and shows appreciation for the creative work of others."
+  },
+  {
+   "id": "PK4.VIII.B",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.VIII",
+   "text": "Music"
+  },
+  {
+   "id": "PK4.VIII.B.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.VIII.B",
+   "text": "Child participates in classroom music activities including singing, playing musical instruments, and moving to rhythms."
+  },
+  {
+   "id": "PK4.VIII.B.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.VIII.B",
+   "text": "Child responds to different musical styles through movement and play."
+  },
+  {
+   "id": "PK4.VIII.C",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.VIII",
+   "text": "Dramatic Expression"
+  },
+  {
+   "id": "PK4.VIII.C.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.VIII.C",
+   "text": "Child creates or recreates stories, moods, or experiences through dramatic representations."
+  },
+  {
+   "id": "PK4.IX.A",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.IX",
+   "text": "Gross Motor Development"
+  },
+  {
+   "id": "PK4.IX.A.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.IX.A",
+   "text": "Child demonstrates coordination and balance in isolation."
+  },
+  {
+   "id": "PK4.IX.A.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.IX.A",
+   "text": "Child coordinates sequence of movements to perform tasks."
+  },
+  {
+   "id": "PK4.IX.B",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.IX",
+   "text": "Fine Motor Development"
+  },
+  {
+   "id": "PK4.IX.B.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.IX.B",
+   "text": "Child shows control of tasks that require small-muscle strength and control."
+  },
+  {
+   "id": "PK4.IX.B.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.IX.B",
+   "text": "Child shows increasing control of tasks that require eye-hand coordination."
+  },
+  {
+   "id": "PK4.IX.C",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.IX",
+   "text": "Personal Safety and Health"
+  },
+  {
+   "id": "PK4.IX.C.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.IX.C",
+   "text": "Child practices good habits of personal safety."
+  },
+  {
+   "id": "PK4.IX.C.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.IX.C",
+   "text": "Child practices good habits of personal health and hygiene."
+  },
+  {
+   "id": "PK4.IX.C.3",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.IX.C",
+   "text": "Child identifies good habits of nutrition and exercise."
+  },
+  {
+   "id": "PK4.X.A",
+   "f": "tx-prek",
+   "kind": "strand",
+   "grade": "P",
+   "parent": "PK4.X",
+   "text": "Technology and Devices"
+  },
+  {
+   "id": "PK4.X.A.1",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.X.A",
+   "text": "Child opens and navigates through digital learning applications and programs, when appropriate."
+  },
+  {
+   "id": "PK4.X.A.2",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.X.A",
+   "text": "Child uses and names a variety of digital tools that support and enhance learning."
+  },
+  {
+   "id": "PK4.X.A.3",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.X.A",
+   "text": "Child uses digital learning applications to contribute to class-made digital products that express own ideas, as appropriate."
+  },
+  {
+   "id": "PK4.X.A.4",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.X.A",
+   "text": "Child uses technology to access appropriate information, with adult assistance."
+  },
+  {
+   "id": "PK4.X.A.5",
+   "f": "tx-prek",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "PK4.X.A",
+   "text": "Child practices safe behavior while using digital tools and resources."
   }
  ]
 }

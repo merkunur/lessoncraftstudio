@@ -2774,7 +2774,7 @@
    "grade": "2",
    "strand": "Reading: Literature",
    "code": "READINESS:reading-journal",
-   "skill": "Keep a reading journal of one's own book: the date, the pages read, what happened, what one liked and what one wonders"
+   "skill": "Choose a just-right book (the five-finger test, what one likes) and keep a reading log or journal: the date, the title, the pages and minutes read, what happened, and what one noticed or wonders"
   },
   {
    "tp": "2:fairy-tale-features",
@@ -3579,7 +3579,7 @@
    "grade": "3",
    "strand": "Reading: Literature",
    "code": "READINESS:chapter-book-log",
-   "skill": "Read a chapter book over several weeks and keep a reading log: what happened in each chapter, a person one likes, and a thought, a feeling or a question about the book"
+   "skill": "Choose a chapter book (the back cover, the first page, the five-finger test) and keep a reading log over several weeks: the minutes read, what happened in each chapter, and a thought, a feeling or a question about the book"
   },
   {
    "tp": "3:future-tense",
@@ -6428,6 +6428,509 @@
    "strand": "Writing",
    "code": "W.3.8 / W.4.8",
    "skill": "Tell a paraphrase (the fact in my own words) from a copied note, and list sources on a works cited page by the author's last name"
+  },
+  {
+   "tp": "K:name-the-coins",
+   "grade": "K",
+   "strand": "Measurement & Data",
+   "code": "TEKS K.4",
+   "skill": "Name the U.S. coins (penny, nickel, dime, quarter) by their look, size and edge, and find the coin the teacher names"
+  },
+  {
+   "tp": "K:uses-of-rocks-soil-water",
+   "grade": "K",
+   "strand": "Science",
+   "code": "TEKS SCI.K.11",
+   "skill": "Tell what people use rocks (walls, paths, a fire ring), soil (to grow food and flowers) and water (to drink, wash and water plants) for, and draw one use"
+  },
+  {
+   "tp": "K:helped-shape-texas",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "D2.His.3.K-2",
+   "skill": "Tell what Stephen F. Austin, George Washington, Christopher Columbus and José Antonio Navarro did that helped shape Texas and the United States"
+  },
+  {
+   "tp": "K:everyone-learns-their-way",
+   "grade": "K",
+   "strand": "Health",
+   "code": "NHES.4.2.5",
+   "skill": "Treat classmates who learn in their own way (more time, a wheelchair or a hearing aid, learning English) with dignity: wait, include, help, never laugh"
+  },
+  {
+   "tp": "K:foods-that-help-me-grow",
+   "grade": "K",
+   "strand": "Health",
+   "code": "NHES.1.2.4",
+   "skill": "Name the kinds of food that help the body grow (fruits and vegetables, dairy, protein foods) and choose them over chips, candy and soda"
+  },
+  {
+   "tp": "K:screen-feels-bad-get-help",
+   "grade": "K",
+   "strand": "Health",
+   "code": "NHES.4.2.3",
+   "skill": "Tell when something on a screen is time to stop and get a trusted adult (mean words, a scary video, a secret message) and what to do: stop, do not answer, show the adult"
+  },
+  {
+   "tp": "1:health-messages-in-media",
+   "grade": "1",
+   "strand": "Health",
+   "code": "NHES.2.2.1",
+   "skill": "Tell a health message that helps us eat well and move more from one that only wants us to buy something, and what a message could make people do"
+  },
+  {
+   "tp": "1:online-feels-wrong-get-help",
+   "grade": "1",
+   "strand": "Health",
+   "code": "NHES.3.2.2",
+   "skill": "Show how to get help when something online feels wrong: stop, do not answer, go to a trusted adult, show the screen and tell what happened"
+  },
+  {
+   "tp": "1:poisoning-look-get-help",
+   "grade": "1",
+   "strand": "Health",
+   "code": "NHES.1.2.3 / NHES.3.2.2",
+   "skill": "Tell what poisoning could look like (an open bottle, spilled pills, a person throwing up or not waking up) and respond: do not touch, get a trusted adult, Poison Help or 911"
+  },
+  {
+   "tp": "2:individualism-and-inventiveness",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "D2.His.3.K-2",
+   "skill": "Tell how Amelia Earhart showed individualism (she flew when few women did) and George Washington Carver inventiveness (new ways to use peanuts and sweet potatoes, a school on wheels)"
+  },
+  {
+   "tp": "2:poisoning-what-to-do",
+   "grade": "2",
+   "strand": "Health",
+   "code": "NHES.3.2.2",
+   "skill": "Tell what poisoning or an overdose could look like and whom to contact: a trusted adult first, Poison Help (1-800-222-1222) for advice, 911 when a person will not wake up or no adult is there"
+  },
+  {
+   "tp": "2:protect-five-senses",
+   "grade": "2",
+   "strand": "Health",
+   "code": "NHES.1.2.3",
+   "skill": "Tell ways to protect each of the five senses: sunglasses and goggles for sight, a low volume and covered ears for hearing, no sniffing cleaners, safe food, sunscreen and an oven mitt for touch"
+  },
+  {
+   "tp": "3:liquid-volume-or-weight",
+   "grade": "3",
+   "strand": "Measurement & Data",
+   "code": "3.MD.A.2",
+   "skill": "Decide whether a question needs liquid volume (how much a container holds: cups, quarts, liters) or weight (how heavy: ounces, pounds, kilograms), and choose the unit and tool"
+  },
+  {
+   "tp": "3:writers-artists-heritage",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "TEKS SS.3.12",
+   "skill": "Tell what Kadir Nelson, Tomie dePaola, Carmen Lomas Garza and Laura Ingalls Wilder made, and what their stories and paintings pass on about a community"
+  },
+  {
+   "tp": "3:signs-of-poisoning",
+   "grade": "3",
+   "strand": "Health",
+   "code": "NHES.3.5.1",
+   "skill": "Name signs of poisoning or an overdose (throwing up, trouble breathing, very sleepy, burns around the mouth, a strange smell) and respond: get an adult, keep the container, Poison Help or 911"
+  },
+  {
+   "tp": "3:four-body-systems",
+   "grade": "3",
+   "strand": "Health",
+   "code": "4-LS1-1",
+   "skill": "Name the main parts of the skeletal, muscular, circulatory and respiratory systems, say where they are, and tell each system's main job"
+  },
+  {
+   "tp": "3:harm-to-mental-social-health",
+   "grade": "3",
+   "strand": "Health",
+   "code": "NHES.1.5.3",
+   "skill": "Tell how alcohol, tobacco and vaping, drugs, someone else's medicine and inhalants harm mental health (thinking, learning, feeling) and social health (trust, friends, family)"
+  },
+  {
+   "tp": "K:keep-trying",
+   "grade": "K",
+   "strand": "Social-Emotional Learning",
+   "code": "P-ATL 7",
+   "skill": "Keep trying when a task is hard: say \"Not yet\" or \"I can try another way,\" try again or ask for help, and tell about a hard thing one kept at"
+  },
+  {
+   "tp": "K:put-materials-back",
+   "grade": "K",
+   "strand": "Social-Emotional Learning",
+   "code": "P-ATL 3",
+   "skill": "Take care of classroom materials: put each thing back where it lives (paint brushes, glue, books, blocks, crayons) at clean-up time, and carry scissors safely, walking with the points down"
+  },
+  {
+   "tp": "K:feelings-and-what-helps",
+   "grade": "K",
+   "strand": "Social-Emotional Learning",
+   "code": "P-SE 6 / P-SE 8",
+   "skill": "Tell how two children feel about the same moment (one happy, one scared) and why, and choose what helps with a big feeling (tell a grown-up, hold a hand, take a big breath) over what hurts"
+  },
+  {
+   "tp": "K:solve-a-toy-problem",
+   "grade": "K",
+   "strand": "Social-Emotional Learning",
+   "code": "P-SE 5",
+   "skill": "When two friends want one toy, choose a fair way (take turns, use a sand timer, ask a grown-up for help) over grabbing it or yelling \"Mine!\", and act it out with a partner"
+  },
+  {
+   "tp": "K:voice-that-fits",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "P-LC 4",
+   "skill": "Choose the voice that fits the place and the listener (a whisper by a sleeping baby or in the library, an inside voice in class, an outside voice on the playground), and greet a friend and the principal in different words"
+  },
+  {
+   "tp": "K:say-it-right",
+   "grade": "K",
+   "strand": "Language",
+   "code": "P-LC 5",
+   "skill": "Say the right word forms aloud: one and more than one (dog, dogs; mouse, mice; foot, feet), what happened yesterday (jumps, jumped), her or his, and he or they"
+  },
+  {
+   "tp": "K:same-or-different-words",
+   "grade": "K",
+   "strand": "Phonological Awareness",
+   "code": "P-LIT 1",
+   "skill": "Hear whether two spoken words are the same or different (hen, hen; van, fan), and circle the picture of the word heard when two words differ in one sound (hat or bat, coat or goat)"
+  },
+  {
+   "tp": "K:two-words-make-one",
+   "grade": "K",
+   "strand": "Phonological Awareness",
+   "code": "P-LIT 1",
+   "skill": "Put two spoken words together into a compound word with pictures and gestures (rain + coat, raincoat; sun + flower, sunflower) and circle its picture"
+  },
+  {
+   "tp": "K:push-the-sounds",
+   "grade": "K",
+   "strand": "Phonological Awareness",
+   "code": "P-LIT 1",
+   "skill": "Blend the sounds the teacher says into a word (/s/ /u/ /n/, sun), and say a picture word slowly, pushing a counter or coloring one box for each sound (shoe: 2, kite: 3), with no letters"
+  },
+  {
+   "tp": "K:write-for-a-reason",
+   "grade": "K",
+   "strand": "Writing",
+   "code": "P-LIT 6 / P-LIT 2",
+   "skill": "Write with marks or letters for a reason (a card, a sign, a list, a label), starting at the green dot and going left to right, end with a period or a question mark, and tell what it says"
+  },
+  {
+   "tp": "K:class-thank-you-note",
+   "grade": "K",
+   "strand": "Writing",
+   "code": "P-LIT 6",
+   "skill": "Help the class write a thank-you note: give an idea by drawing or saying it, then help make the note better (add a word, take one out, change the order, fix a capital letter)"
+  },
+  {
+   "tp": "K:share-and-celebrate",
+   "grade": "K",
+   "strand": "Writing",
+   "code": "TX PreK PK4.IV.B.3 / PK4.VIII.A.3",
+   "skill": "Share one's own page from the author's chair, look at a friend's or an artist's work, and say what one likes in it and why (\"I like ___ because ___.\")"
+  },
+  {
+   "tp": "K:label-first-sounds",
+   "grade": "K",
+   "strand": "Writing",
+   "code": "P-LIT 3 / P-LIT 6",
+   "skill": "Say a picture word, hear its first sound and write that letter as a label (M for moon), then also the last sound (moon: M ... N), and label one's own drawing"
+  },
+  {
+   "tp": "K:count-to-30",
+   "grade": "K",
+   "strand": "Counting & Cardinality",
+   "code": "P-MATH 1",
+   "skill": "Count aloud from 1 to 30 with the class, touching one circle for each number, and count on from a number other than 1 (from 11, from 15)"
+  },
+  {
+   "tp": "K:which-holds-more",
+   "grade": "K",
+   "strand": "Measurement & Data",
+   "code": "P-MATH 8",
+   "skill": "Tell which of two containers holds more (a swimming pool or a cup, a bucket or a bowl) after pouring sand and water, and order three from the one that holds the least to the one that holds the most"
+  },
+  {
+   "tp": "K:my-day",
+   "grade": "K",
+   "strand": "Measurement & Data (time)",
+   "code": "TX PreK PK4.V.D.4 / PK4.VII.A.3",
+   "skill": "Tell when in the day one does things (breakfast in the morning, the park after school in the afternoon, bed at night), what comes before and after lunch, and one's birthday month"
+  },
+  {
+   "tp": "K:pretend-bakery",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "P-ATL 13",
+   "skill": "Play store in the class bakery: take a role (baker, shopper, cashier), choose, pay one play coin for each dot, and tell a need (milk) from a want (a cookie)"
+  },
+  {
+   "tp": "K:digital-tools-safely",
+   "grade": "K",
+   "strand": "Social Studies / Safety",
+   "code": "P-PMP 6",
+   "skill": "Name digital tools and what they help us do (headphones: listen to a story; a computer: type letters; a camera; a tablet), follow the tablet steps (ask a grown-up, open only what the teacher opens, tap and drag, close), and tell a grown-up when something scary pops up"
+  },
+  {
+   "tp": "K:we-found-out",
+   "grade": "K",
+   "strand": "Science",
+   "code": "P-SCI 4",
+   "skill": "Look up the answer to a class question with the teacher (on a tablet, in a book, on a computer, from a grown-up who knows), draw what we found out for the class digital book, and tell the class"
+  },
+  {
+   "tp": "K:our-two-flags",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "TX PreK PK4.VII.D.1",
+   "skill": "Tell the United States flag (many stars and stripes) from the Texas flag (one big star; blue, white and red), and say where one sees them"
+  },
+  {
+   "tp": "K:spell-blend-words",
+   "grade": "K",
+   "strand": "Reading: Foundational Skills",
+   "code": "L.K.2.d",
+   "skill": "Spell short-vowel words that start with a blend (crab, drum, flag, sled), one letter for each sound, and hear whether a word starts with one sound or two (sun, bus)"
+  },
+  {
+   "tp": "K:problem-and-solution",
+   "grade": "K",
+   "strand": "Reading: Literature",
+   "code": "RL.K.3",
+   "skill": "Tell the problem of a story read aloud and how it was solved, and put its main events in order (first, next, then)"
+  },
+  {
+   "tp": "K:choose-a-book-and-read",
+   "grade": "K",
+   "strand": "Reading: Literature",
+   "code": "TEKS ELAR.K.4",
+   "skill": "Choose a book for oneself (the cover, a topic I like, an author I know, a librarian's help) and read or look at it alone with the timer for a little longer each week"
+  },
+  {
+   "tp": "K:my-new-words",
+   "grade": "K",
+   "strand": "Language / Vocabulary",
+   "code": "P-LC 6",
+   "skill": "Understand new words from the week's read-aloud (enormous, striped, prickly, frightened) by finding their pictures, and use them in a sentence and in play"
+  },
+  {
+   "tp": "K:scientist-tools",
+   "grade": "K",
+   "strand": "Science",
+   "code": "P-SCI 1",
+   "skill": "Use simple science tools to learn about things: a hand lens to look closer, a balance for which is heavier, a ruler for how long, a measuring cup for how much"
+  },
+  {
+   "tp": "K:magnets-push-and-pull",
+   "grade": "K",
+   "strand": "Science",
+   "code": "TEKS SCI.K.7",
+   "skill": "Guess, then test, what a magnet pulls (iron or steel: a nail, a paper clip, a safety pin) and what it does not (wood, plastic, rubber, cloth), and that two magnets push apart or pull together"
+  },
+  {
+   "tp": "K:light-helps-us-see",
+   "grade": "K",
+   "strand": "Science",
+   "code": "1-PS4-2",
+   "skill": "Tell that we see things only when there is light: bright colors in bright light, gray and hard to see in dim light, nothing in the dark; tell what gives light (the sun, a lamp, a flashlight)"
+  },
+  {
+   "tp": "K:what-is-this-place-like",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "D2.Geo.6.K-2",
+   "skill": "Name what a place is like: its land (a mountain, a hill, a plain, an island), its water (a river, a lake, the ocean), its weather, and things from the earth people use (soil, water, trees, rocks)"
+  },
+  {
+   "tp": "K:solve-it-in-six-steps",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "TEKS SS.K.15.B / SS.1.18.B / SS.2.17.B",
+   "skill": "Solve a class problem in six steps: name the problem, find out more, list ideas, think what is good and bad about each, choose and try one, check whether it worked"
+  },
+  {
+   "tp": "K:germs-spread-vaccines-help",
+   "grade": "K",
+   "strand": "Health",
+   "code": "NHES.1.2.3",
+   "skill": "Tell how germs spread (dirty hands, sneezes and coughs, shared cups), the habit that stops each, and that vaccines help the body fight some germs so friends and family stay well too"
+  },
+  {
+   "tp": "K:sharp-and-dangerous-things",
+   "grade": "K",
+   "strand": "Health",
+   "code": "NHES.1.2.3",
+   "skill": "Name things that can hurt (a knife, a saw, a nail, scissors, a screwdriver, a hot iron) and how (cut, poke, hit, burn), and the safe thing to do: leave it for a grown-up, tell a grown-up"
+  },
+  {
+   "tp": "K:letter-or-word",
+   "grade": "K",
+   "strand": "Reading: Foundational Skills",
+   "code": "RF.K.1.b",
+   "skill": "Tell a printed word from a single letter (and from a scribble): a word is a group of letters with no spaces inside it (a and I, the one-letter words, come later)",
+   "sharedTypes": [
+    "K-669"
+   ]
+  },
+  {
+   "tp": "K:name-solid-shapes",
+   "grade": "K",
+   "strand": "Geometry",
+   "code": "P-MATH 9",
+   "skill": "Name the solid shapes sphere, cube, cylinder and cone, and find each in a thing of the same shape (a ball, a number cube, a can, a party hat)",
+   "sharedTypes": [
+    "K-644"
+   ]
+  },
+  {
+   "tp": "1:sort-by-property",
+   "grade": "1",
+   "strand": "Science",
+   "code": "2-PS1-1",
+   "skill": "Sort objects by one property at a time (shape, color, texture, size against a crayon, weight against a block on a balance) and tell the rule of a finished sort"
+  },
+  {
+   "tp": "1:puddle-to-ocean",
+   "grade": "1",
+   "strand": "Science",
+   "code": "2-ESS2-3",
+   "skill": "Compare puddles, ponds, streams, rivers, lakes and the ocean by size, shape, color, clearness and fresh or salt water"
+  },
+  {
+   "tp": "1:life-cycles-bird-mammal-fish",
+   "grade": "1",
+   "strand": "Science",
+   "code": "TEKS SCI.1.13.B",
+   "skill": "Put the life cycles of a bird (chicken), a mammal (horse) and a fish in order and compare them: hatched from an egg or born alive, the baby's name, milk or no milk"
+  },
+  {
+   "tp": "1:choices-when-we-buy",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "D2.Eco.1.K-2",
+   "skill": "Tell the choices families make when they buy goods and services: a need before a want, what fits the money they have, the cheaper of two that do the same job, buy now or save"
+  },
+  {
+   "tp": "1:symbols-of-texas-and-the-us",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "TEKS SS.1.13.A / SS.2.11.D",
+   "skill": "Tell the symbols of Texas (the Texas flag, the Alamo, the mockingbird, the bluebonnet) from those of the United States (its flag, the Liberty Bell, the Statue of Liberty, the bald eagle, the rose, Uncle Sam) and what each stands for"
+  },
+  {
+   "tp": "2:reduce-reuse-recycle-replant",
+   "grade": "2",
+   "strand": "Science",
+   "code": "K-ESS3-3",
+   "skill": "Tell reduce (use less), reuse (use again) and recycle (made into something new) for paper, plastic and metal, choose the better choice, and tell conserving a resource from replenishing it"
+  },
+  {
+   "tp": "2:people-change-the-land",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "D2.Geo.5.K-2",
+   "skill": "Tell how people change the land (clear it, build roads and homes, farm it, drill for oil, build a dam) and why, and sort changes into building new homes, conservation and pollution"
+  },
+  {
+   "tp": "3:word-partners-in-a-text",
+   "grade": "3",
+   "strand": "Language",
+   "code": "L.3.5.a",
+   "skill": "Find antonyms, synonyms, homophones, homographs and idioms in a text, tell what each pair means there, use a homograph both ways and say an idiom in plain words"
+  },
+  {
+   "tp": "3:read-mark-and-fix",
+   "grade": "3",
+   "strand": "Reading: Informational Text",
+   "code": "RF.3.4.c",
+   "skill": "Notice when understanding breaks down and fix it: reread, read on, use what I know or ask a question; mark the text as I read and correct a wrong idea with the text"
+  },
+  {
+   "tp": "3:rhyme-scheme-and-sound-devices",
+   "grade": "3",
+   "strand": "Reading: Literature",
+   "code": "RL.3.5 / RL.2.4",
+   "skill": "Name the rhyme scheme of a poem (AABB, ABAB, ABCB), count its stanzas and lines, and find its sound devices: onomatopoeia, alliteration and a repeated line"
+  },
+  {
+   "tp": "3:authors-tools",
+   "grade": "3",
+   "strand": "Reading: Literature",
+   "code": "RL.3.4",
+   "skill": "Tell the tool an author used (imagery, a simile, onomatopoeia) and why (to help us see, hear or feel something, to show how quiet or how fast), and write a simile of one's own"
+  },
+  {
+   "tp": "3:first-or-third-person",
+   "grade": "3",
+   "strand": "Reading: Literature",
+   "code": "RL.4.6",
+   "skill": "Tell first person (I, me, my, we: the narrator is in the story) from third person (he, she, they and names: the narrator is outside), looking outside the quotation marks, and rewrite a sentence in the third person"
+  },
+  {
+   "tp": "3:write-poems-with-craft",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "L.3.3.a",
+   "skill": "Plan a poem with sense words and a rhyme pattern, then write two or three stanzas (rhyming or free verse) with a title, a simile and a sound word, checked against a craft list"
+  },
+  {
+   "tp": "3:pronoun-cases",
+   "grade": "3",
+   "strand": "Language",
+   "code": "L.3.1.a",
+   "skill": "Choose the pronoun case that fits (she or her, they or them, we or us, his) by its job: doing the action, receiving it, or showing who owns something, and fix wrong cases in a draft (Jake and me ran)"
+  },
+  {
+   "tp": "3:drought-and-flood",
+   "grade": "3",
+   "strand": "Science",
+   "code": "3-LS4-3",
+   "skill": "Tell which living things thrive, perish or move to a new place when a drought or a flood changes their home, and explain why with \"because\""
+  },
+  {
+   "tp": "3:texas-fossils",
+   "grade": "3",
+   "strand": "Science",
+   "code": "3-LS4-1",
+   "skill": "Tell what common Texas fossils came from (dinosaur tracks at Glen Rose, the devil's toenail oyster, petrified palmwood, a mammoth tooth, ammonites) and what each shows Texas was like long ago"
+  },
+  {
+   "tp": "3:adapt-or-modify",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "D2.Geo.4.3-5",
+   "skill": "Tell how people adapt to a desert, mountains, a wetland or the plains (adobe walls, houses on stilts, storm shelters) or modify them (canals, tunnels, levees), and compare two communities"
+  },
+  {
+   "tp": "3:why-communities-formed",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "TEKS SS.3.2.A",
+   "skill": "Tell why people formed communities: security and laws, religious freedom, or material well-being (land, food, jobs), from true stories of Texas and the United States"
+  },
+  {
+   "tp": "3:people-goods-ideas-move",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "D2.Geo.7.3-5",
+   "skill": "Tell whether people, goods or ideas move, what helps or blocks the movement (rivers, coasts and flat land; mountains, deserts, a new language) and how a good and an idea came to our community"
+  },
+  {
+   "tp": "3:say-no-to-unhealthy-eating",
+   "grade": "3",
+   "strand": "Health",
+   "code": "NHES.4.5.5",
+   "skill": "Refuse an unhealthy eating choice in three steps (say no, give a reason, suggest something else) and tell the body part a habit affects most (milk: bones, salty chips: heart, skipped breakfast: brain)"
+  },
+  {
+   "tp": "3:respond-to-bullying",
+   "grade": "3",
+   "strand": "Health",
+   "code": "NHES.4.5.3",
+   "skill": "Respond to bullying in person and online, of oneself or of others: say stop, walk away, do not answer, save, block, stand by the target, tell a trusted adult; tell bullying from an accident"
   }
  ]
 }

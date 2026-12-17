@@ -675,6 +675,30 @@
    "title": "Wie viel Zeit ist vergangen?",
    "line": "MA.1-2.3.3.8",
    "why": "The child finds how much time passed between two clock times in everyday situations."
+  },
+  {
+   "unit": "dek-dazu-und-weg",
+   "after": "K:take-away",
+   "point": "K:number-bonds-k",
+   "id": "schuettelbox",
+   "types": [
+    "K-273"
+   ],
+   "title": "Zahlen zerlegen bis 5: die Schüttelbox",
+   "line": "",
+   "why": "Nach dazu und weg: eine Menge bis 5 in zwei Teile zerlegen, mit Punkten, als Brücke zur Zahlzerlegung in Klasse 1."
+  },
+  {
+   "unit": "de2-zeit-geld-umwandeln",
+   "after": "2:convert-money-time-units",
+   "point": "2:shopping-money",
+   "id": "einkaufen-vier-fragen",
+   "types": [
+    "G2-290"
+   ],
+   "title": "Einkaufen: vier Fragen zu Preisen in Euro",
+   "line": "",
+   "why": "Umgewandelte Geldbeträge prüfen an echten Preisen: vier verschiedene Fragen am Regal."
   }
  ],
  "units": [

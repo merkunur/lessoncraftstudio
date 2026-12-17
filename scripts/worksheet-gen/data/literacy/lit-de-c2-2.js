@@ -107,7 +107,7 @@ const HOWTO = [
   { t: 'Zähne putzen', s: ['Ich nehme die Zahnbürste.', 'Ich mache Zahnpasta darauf.', 'Ich putze alle Zähne.', 'Ich spüle den Mund aus.'] },
   { t: 'Kakao machen', s: ['Ich hole eine Tasse.', 'Ich gieße Milch und Kakaopulver in die Tasse.', 'Ich rühre mit dem Löffel um.', 'Ich trinke den Kakao.'] },
   { t: 'eine Blume pflanzen', s: ['Ich fülle Erde in den Topf.', 'Ich mache ein Loch in die Erde.', 'Ich setze die Blume hinein.', 'Ich gieße die Blume.'] },
-  { t: 'ein Brot schmieren', s: ['Ich lege eine Scheibe Brot auf den Teller.', 'Ich streiche Butter darauf.', 'Auf die Butter lege ich Käse.', 'Ich beiße hinein.'] },
+  { t: 'ein Brot schmieren', s: ['Ich lege eine Scheibe Brot auf den Teller.', 'Ich streiche Butter darauf.', 'Ich lege Käse auf die Butter.', 'Ich beiße hinein.'] },
   { t: 'Hände waschen', s: ['Ich mache die Hände nass.', 'Ich nehme Seife.', 'Ich reibe die Hände gut ein.', 'Ich spüle die Seife ab.', 'Ich trockne die Hände ab.'] },
   { t: 'einen Papierflieger falten', s: ['Ich nehme ein Blatt Papier.', 'Ich falte das Blatt in der Mitte.', 'Ich falte die Ecken nach innen.', 'Ich falte die Flügel.', 'Ich lasse den Flieger fliegen.'] },
 ];

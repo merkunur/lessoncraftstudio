@@ -33,6 +33,10 @@ export default async function UnitPlanPage({ locale, plan, ui }: { locale: strin
   // a preschool theme plan (Stage D-4) runs through the months of the school year: each week says its month
   const weeksOf = (r: { from: number; to: number; month?: string }) => (r.month ? r.month + ' · ' + weekText(r) : weekText(r));
   const theme = plan.subject === THEME_SUBJECT;
+  // a plan of further units to choose from (German Sachunterricht): no week numbers, each unit's own length, its own texts
+  const choice = !!plan.choice;
+  const say = (key: string) => (choice && ui['choice' + key[0].toUpperCase() + key.slice(1)]) || ui[key];
+  const over = !choice && !theme && plan.weeks > 40 && ui.planHonestOver;
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -63,18 +67,18 @@ export default async function UnitPlanPage({ locale, plan, ui }: { locale: strin
         {plan.status === 'pilot' ? <p className="un-pilot" role="note">{ui.pilotBanner}</p> : null}
 
         <header className="un-head">
-          <p className="un-eyebrow">{[gradeLabel, subjectLabel, ui.planEyebrow].join(' · ')}</p>
+          <p className="un-eyebrow">{[gradeLabel, subjectLabel, say('planEyebrow')].join(' · ')}</p>
           <h1 className="un-title un-title-wide">{plan.title}</h1>
-          <p className="un-hub-lead">{fill(theme && ui.themePlanLead ? ui.themePlanLead : ui.planLead, { units: plan.units.length, lessons, weeks: plan.weeks })}</p>
-          <p className="un-plan-honest">{theme && ui.themePlanHonest ? ui.themePlanHonest : ui.planHonest}</p>
+          <p className="un-hub-lead">{fill(theme && ui.themePlanLead ? ui.themePlanLead : say('planLead'), { units: plan.units.length, lessons, weeks: plan.weeks })}</p>
+          <p className="un-plan-honest">{theme && ui.themePlanHonest ? ui.themePlanHonest : over ? ui.planHonestOver : say('planHonest')}</p>
         </header>
 
         <section aria-labelledby="un-plan-table-title">
-          <h2 id="un-plan-table-title" className="un-lessons-title">{ui.planTableTitle}</h2>
+          <h2 id="un-plan-table-title" className="un-lessons-title">{say('planTableTitle')}</h2>
           <ol className={theme ? "un-plan un-plan-months" : "un-plan"}>
             {plan.units.map((r) => (
               <li key={r.id} className="un-plan-row">
-                <p className="un-plan-weeks">{weeksOf(r)}</p>
+                <p className="un-plan-weeks">{choice ? fill(r.weeks === 1 ? ui.factWeek : ui.factWeeks, { n: r.weeks }) : weeksOf(r)}</p>
                 <div className="un-plan-body">
                   <h3 className="un-plan-unit"><a href={`/${locale}/units/${r.slug}`}>{r.title}</a></h3>
                   <ol className="un-plan-lessons" aria-label={ui.planColLessons}>

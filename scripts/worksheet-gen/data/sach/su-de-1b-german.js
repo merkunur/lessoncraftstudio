@@ -208,8 +208,8 @@ Object.assign(GERMAN, {
     'Trace the reminder. Say it in a friendly voice.': 'Spure die Erinnerung nach. Sag sie freundlich.', 'Circle one way you helped a friend this week.': 'Kreise ein, wie du diese Woche einem Kind geholfen hast.',
     'wash before lunch': 'ans Hände­waschen erinnern', 'sit in the shade': 'ein Kind in den Schatten holen', 'ask a friend to play': 'ein Kind zum Spielen holen', 'get a grown-up': 'einen Erwachsenen holen',
     'how I helped a friend': 'so habe ich geholfen', 'trace word Let\'s wash our hands!': 'Nachspurwort Hände waschen!', 'Let\'s wash our hands!': 'Hände waschen!',
-    'a hot day at recess': 'ein heißer Tag in der Pause', 'Get out of the sun!': 'Geh aus der Sonne!', 'Come sit with me in the shade!': 'Komm, setz dich zu mir in den Schatten!',
-    'after running': 'nach dem Rennen', 'Let’s get a drink of water!': 'Komm, wir trinken Wasser!', 'Go drink water. Hurry!': 'Geh Wasser trinken. Schnell!',
+    'a hot day at recess': 'ein heißer Tag in der Pause', 'Get out of the sun!': 'Komm sofort raus aus der Sonne!', 'Come sit with me in the shade!': 'Setz dich doch zu mir in den Schatten!',
+    'after running': 'nach dem Rennen', 'Let’s get a drink of water!': 'Wollen wir zusammen Wasser trinken?', 'Go drink water. Hurry!': 'Geh Wasser trinken. Schnell!',
     'before lunch': 'vor dem Mittagessen', 'Let’s wash our hands before lunch!': 'Komm, wir waschen vor dem Essen die Hände!', 'Wash your hands. Now!': 'Wasch dir die Hände. Sofort!',
     'one way I helped a friend this week': 'so habe ich diese Woche einem Kind geholfen', 'a friend sits alone': 'ein Kind sitzt allein',
     'Do you want to play ball with us?': 'Willst du mit uns Ball spielen?', 'Stop sitting there. Play!': 'Sitz nicht rum. Spiel!',
@@ -331,8 +331,8 @@ const FAM_DE = { cat: ['Katze', 'füttert, trägt (im Maul), wärmt, beschützt'
 const PAIR_DE = { horse: 'Pferd und Fohlen', sheep: 'Schaf und Lamm', hen: 'Huhn und Küken' };
 const CLUE_DE = { size: 'Größe', color: 'Farbe', 'has four legs': 'hat vier Beine', 'has a mane': 'hat eine Mähne', 'has two legs': 'hat zwei Beine', 'has a beak': 'hat einen Schnabel', 'has wool': 'hat Wolle',
   'drinks milk from its mother': 'trinkt Milch bei der Mutter', 'has fluffy down': 'hat Flaum' };
-const FRIEND_DE = { lunch: ['vor dem Mittagessen', 'Komm, wir waschen vor dem Essen die Hände!'], shade: ['ein heißer Tag in der Pause', 'Komm, setz dich zu mir in den Schatten!'],
-  play: ['ein Kind sitzt allein', 'Willst du mit uns Ball spielen?'], water: ['nach dem Rennen', 'Komm, wir trinken Wasser!'] };
+const FRIEND_DE = { lunch: ['vor dem Mittagessen', 'Komm, wir waschen vor dem Essen die Hände!'], shade: ['ein heißer Tag in der Pause', 'Setz dich doch zu mir in den Schatten!'],
+  play: ['ein Kind sitzt allein', 'Willst du mit uns Ball spielen?'], water: ['nach dem Rennen', 'Wollen wir zusammen Wasser trinken?'] };
 const DAY_DE = { September: 12, October: 10, November: 9, December: 8, January: 9 };
 const MONTH_DE = { September: 'September', October: 'Oktober', November: 'November', December: 'Dezember', January: 'Januar' };
 const SAFE = (text) => ({ label: 'Sicherheit', text });

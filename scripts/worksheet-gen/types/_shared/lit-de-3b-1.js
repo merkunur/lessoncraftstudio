@@ -68,7 +68,8 @@ MODES.vorwissen = (lv, rng) => {
     zones.push(zone('claims', card(`${head('2. Kreuze vor dem Lesen an: ja oder nein. 3. Lies den Text. Kreuze dann rechts an.')}${heads}${rows}`, W, 'auto', '', 'display:flex;flex-direction:column;gap:3px;padding:6px 12px;flex:1 1 auto;justify-content:space-between'), 'display:flex;flex:1 1 auto'));
     zones.push(zone('learned', card(`${head('4. Das habe ich Neues gelernt:')}${writeRow(IW, 42)}`, W, 'auto', '', 'display:flex;flex-direction:column;gap:2px;padding:6px 14px')));
   } else {
-    const cols = [['K', 'Das weiß ich schon', 'Vor dem Lesen'], ['W', 'Das will ich wissen', 'Vor dem Lesen'], ['L', 'Das habe ich gelernt', 'Nach dem Lesen']];
+    // numbered columns: K/W/L are the English letters (know, want, learned), German pages name the columns
+    const cols = [['1', 'Das weiß ich schon', 'Vor dem Lesen'], ['2', 'Das will ich wissen', 'Vor dem Lesen'], ['3', 'Das habe ich gelernt', 'Nach dem Lesen']];
     const cwid = Math.floor((W - 2 * 8) / 3);
     const nRows = lv === 2 ? 10 : 6;
     const kwl = cols.map(([k, t, when]) => card(`<div style="display:flex;align-items:center;gap:6px">${letter(k)}<span class="l2-head" data-dk-box style="font-size:16px">${esc(t)}</span></div>${small(when + ': Stichwörter')}${writeRows(nRows, cwid - 24, 42, 2)}`,
@@ -82,7 +83,7 @@ MODES.vorwissen = (lv, rng) => {
   const tParts = [
     { label: 'So arbeitet die Klasse', text: lv === 1
       ? 'Die Kinder lesen zuerst nur die Überschrift und schauen die Bilder an. Sie kreuzen ein Leseziel an und kreuzen bei jedem Satz an, was sie vor dem Lesen glauben. Dabei gibt es kein Richtig oder Falsch. Erst dann lesen sie den Text auf Seite 2 und kreuzen rechts an, was im Text steht. Sprechen Sie am Ende darüber: Wo haben wir uns geirrt? Wo hat uns der Text überrascht?'
-      : 'Die Kinder lesen zuerst nur die Überschrift und schauen die Bilder an. Sie schreiben ein Leseziel auf und füllen die Spalten K (Das weiß ich schon) und W (Das will ich wissen) in Stichwörtern aus. Erst dann lesen sie den Text auf Seite 2 und füllen die Spalte L (Das habe ich gelernt). Vergleichen Sie dann K und L: Was wussten wir schon? Was war neu? Was war falsch?' + (lv === 3 ? ' Zum Schluss schreiben die Kinder ihre Fragen auf, die der Text nicht beantwortet, und überlegen, wo sie nachsehen können: im Kinderlexikon, in einem Sachbuch über Fledermäuse, mit einer Kindersuchmaschine oder bei einer Naturschutzgruppe.' : '') },
+      : 'Die Kinder lesen zuerst nur die Überschrift und schauen die Bilder an. Sie schreiben ein Leseziel auf und füllen die Spalten 1 (Das weiß ich schon) und 2 (Das will ich wissen) in Stichwörtern aus. Erst dann lesen sie den Text auf Seite 2 und füllen die Spalte 3 (Das habe ich gelernt). Vergleichen Sie dann die Spalten 1 und 3: Was wussten wir schon? Was war neu? Was war falsch?' + (lv === 3 ? ' Zum Schluss schreiben die Kinder ihre Fragen auf, die der Text nicht beantwortet, und überlegen, wo sie nachsehen können: im Kinderlexikon, in einem Sachbuch über Fledermäuse, mit einer Kindersuchmaschine oder bei einer Naturschutzgruppe.' : '') },
   ];
   if (lv === 1) tParts.push({ label: 'Lösungen dieser Seite (nach dem Lesen)', text: meta.claims.map((c) => `${c.replace('*', '')} – ${c.endsWith('*') ? 'stimmt' : 'stimmt nicht'}`).join('\n'), pre: true, small: true });
   if (lv === 3) tParts.push({ label: 'Fragen, die der Text nicht beantwortet (Beispiele)', text: 'Wie alt werden Fledermäuse? Wie schwer ist eine Fledermaus? Wie groß ist die größte Fledermaus der Welt? Wie viele Mücken frisst eine Fledermaus in einer Nacht?', small: true });

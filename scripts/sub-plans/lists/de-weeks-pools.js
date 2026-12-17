@@ -49,6 +49,7 @@ module.exports = {
       writing: 'K:all-about-me-personal K-323 to5; K:all-about-me-personal K-342 from4 to10; K:word-sentence-tracing G1-430 to12; K:pre-writing-strokes K-419 to8; K:pre-writing-strokes K-420 to10; K:pre-writing-strokes K-424 to12; K:pre-writing-strokes K-426 to12; K:pre-writing-strokes K-431 to14; K:letter-formation K-238 from4; K:word-sentence-tracing K-290 from12; K:cvc-build K-231 from8; 1:spell-picture-words G1-259; 1:spell-picture-words G1-301;'
         + '1:spell-picture-words G1-304; K:singular-plural K-302 from20; K:singular-plural K-287 from20; 1:unscramble-sentence G1-282; 1:unscramble-sentence G1-283; 1:capital-nouns G1-709',
       closing: 'K:mazes K-405; K:mazes K-406; K:mazes K-407; K:shadow-closure K-057; K:shadow-closure K-069; K:same-different-visual K-039; K:spot-the-difference K-399;'
+        + 'K:mazes K-409; K:mazes K-410; K:mazes K-413; K:same-different-visual K-044; K:spot-the-difference K-398 from20;'
         + '1:find-the-differences G1-413; 1:find-the-differences G1-415; 1:mazes G1-420; 1:mazes G1-421; 1:mazes G1-425; K:category-sort K-235',
     },
   },
@@ -81,6 +82,7 @@ module.exports = {
       writing: '2:sentence-boundaries G2-282; 2:sentence-boundaries G2-307; 2:question-words G2-356; 2:describe-a-picture G2-278; 2:retell-with-starters G2-378; 2:copy-correctly G2-642;'
         + '1:unscramble-sentence G1-282; 1:spell-picture-words G1-301; 1:spell-picture-words G1-304; 2:friendly-letter G2-673',
       closing: 'K:mazes K-405; K:mazes K-406; K:mazes K-407; 1:mazes G1-420; 1:mazes G1-421; 1:mazes G1-422; 1:find-the-differences G1-412; 1:find-the-differences G1-413; 1:find-the-differences G1-414;'
+        + 'K:mazes K-410; K:mazes K-411; K:mazes K-412; K:mazes K-413; 1:picture-sudoku G1-158; 2:find-differences G2-388; K:same-different-visual K-044;'
         + '1:find-the-differences G1-415; K:shadow-closure K-057; K:shadow-closure K-069; 1:story-sequencing G1-400',
     },
   },
@@ -99,10 +101,12 @@ module.exports = {
       problems: '3:muldiv-word-problems G3-370; 3:muldiv-word-problems G3-372; 3:muldiv-word-problems G3-374; 3:muldiv-word-problems G3-375; 3:muldiv-word-problems G3-642; 3:muldiv-word-problems G3-643;'
         + '3:two-step-word-problems G3-485; 3:two-step-word-problems G3-486; 3:two-step-word-problems G3-487; 3:estimate-by-rounding G3-641; 2:two-step-word-problems G2-511; 2:shopping-money G2-294',
       closing: '3:latin-square-sudoku G3-348; 3:two-attribute-sort~logic-cabinet G3-351; 3:two-attribute-sort G3-353; 3:symmetry G3-342; 3:volume-cubes G3-346; 2:grid-coordinates G2-303;'
+        + '3:arithmetic-patterns G3-326 from15; 3:arithmetic-patterns G3-329 from15; 2:symmetry-line G2-247; 2:grid-coordinates G2-279; 2:grid-coordinates G2-302; 3:magic-squares G3-349 from12; 3:balance-equations G3-350 from12;'
         + '2:grid-coordinates G2-308; 1:picture-analogies G1-157; 2:skip-count-5-10-100 G2-304; 1:picture-sudoku G1-158; 2:add-sub-within-100-practice G2-393; 3:rounding G3-390 from8; 3:arithmetic-patterns G3-327 from15; 2:symmetry-line G2-248; 2:odd-even G2-218; 1:check-answers G1-447; 3:input-output G3-328 from15',
     },
     literacy: {
-      morning: '3:word-fields G3-397; 3:root-words-in-context G3-399; 2:word-classes G2-286; 2:synonyms G2-358; 2:sentence-boundaries G2-311; 2:verb-forms G2-337; 3:commas-in-lists G3-662;'
+      morning: '3:abc-order-third-letter G3-972 from10; 3:adjective-suffixes-ig-lich G3-984 from20; 3:noun-staircase G3-985 from10; 3:prefixes-ver-vor G3-669 from20;'
+        + '3:word-fields G3-397; 3:root-words-in-context G3-399; 2:word-classes G2-286; 2:synonyms G2-358; 2:sentence-boundaries G2-311; 2:verb-forms G2-337; 3:commas-in-lists G3-662;'
         + '3:noun-suffixes-ung-heit-keit G3-653; 3:dictionary-glossary G3-665; 3:abstract-nouns G3-658; 1:alphabetical-order G1-264',
       reading: '2:read-and-answer G2-272; 2:read-and-answer G2-273; 2:cloze-context G2-350; 3:mark-key-words G3-671; 3:text-purposes G3-673; 3:story-arc G3-697; 3:i-messages G3-692; 3:du-or-sie G3-696;'
         + '3:spoken-and-written G3-707; 2:root-words G2-359; 2:prefixes G2-376; 1:words-by-category G2-651',
@@ -110,7 +114,8 @@ module.exports = {
         + '3:noun-suffixes-ung-heit-keit G3-653; 3:look-up-base-form G3-666; 1:pronouns G1-371; 2:pronouns G2-354; 2:pronouns G2-355; 2:word-classes G2-287; 2:verb-forms G2-338; 2:lengthen-to-spell G2-643; 2:derive-to-spell G2-644',
       writing: '3:dialogue-and-description G3-663; 3:dialogue-and-description G3-664; 3:proofread-own-text G3-668; 3:write-instructions G3-706; 3:final-copy G3-702; 3:commas-in-lists G3-662;'
         + '2:describe-a-picture G2-278; 2:retell-with-starters G2-378; 2:question-words G2-356; 2:sentence-boundaries G2-307; 2:copy-correctly G2-642',
-      closing: 'K:mazes K-405; 1:mazes G1-420; 1:mazes G1-422; 1:mazes G1-421; 1:find-the-differences G1-412; 1:find-the-differences G1-413; 1:find-the-differences G1-414; 1:find-the-differences G1-415; 2:find-differences G2-389;'
+      closing: 'K:mazes K-410; K:mazes K-411; K:mazes K-412; K:mazes K-413; 1:picture-sudoku G1-158;'
+        + 'K:mazes K-405; 1:mazes G1-420; 1:mazes G1-422; 1:mazes G1-421; 1:find-the-differences G1-412; 1:find-the-differences G1-413; 1:find-the-differences G1-414; 1:find-the-differences G1-415; 2:find-differences G2-389;'
         + 'K:shadow-closure K-069; 2:synonyms~doing-stage G2-374; 1:shades-of-meaning G1-396; K:mazes K-406; K:mazes K-407; 1:mazes G1-424; 1:mazes G1-425; K:shadow-closure K-057; 2:find-differences G2-388; K:spot-the-difference K-399; K:spot-the-difference K-400',
     },
   },
@@ -130,13 +135,17 @@ module.exports[1].sachunterricht = {
     + '1:five-senses G1-360 from12; 1:five-senses G1-361 from23; K:seasons K-322; K:seasons K-338; K:seasons G1-753; K:fruit-vegetable G1-763; K:plant-needs K-376; K:animal-groups-homes K-383;'
     + '1:tree-parts G1-754; 1:tree-leaves-fruits G1-764; 1:spring-flowers G1-765; 1:plant-parts G1-376; 1:life-cycles G1-203; 1:life-cycles G1-377; 1:life-cycles G1-390; 1:sink-float G1-204;'
     + '1:sink-float G1-408; 1:mirrors-bounce-light G1-631; 1:dog-cat-body-language G1-768; 1:animal-products G1-751; 1:weather G1-362 from12; 1:weather G1-363 from20; 1:sun-earth-moon G1-378 from23;'
-    + '1:sun-earth-moon G1-391 from20',
+    + '1:sun-earth-moon G1-391 from20;'
+    + '1:light-inventions G1-870; 1:animal-parents G1-638; 1:like-parents G1-640; 1:models-of-the-sky G1-868; 1:landforms-water-weather G1-854; 1:find-the-added-sugar G1-833',
   social: 'K:class-rules K-712; K:take-turns-share K-713; K:space-bubble K-710; K:family K-370 from10; K:family K-375 from8; K:long-ago-today K-716; 1:school-play-long-ago G1-658; 1:my-day G1-755;'
     + '1:my-timeline G1-756; 1:fact-or-fiction G1-757; K:road-safety K-369; K:road-safety K-374; K:road-safety G1-767; 1:road-signs G1-384; 1:road-signs G1-759; 1:be-seen-in-the-dark G1-758;'
-    + 'K:hygiene-habits K-380; K:hygiene-habits K-382; 1:healthy-habits G1-403; 1:healthy-habits G1-404; 1:healthy-habits G1-752; 1:nutrition-circle G1-762; 1:map-key G1-379',
+    + 'K:hygiene-habits K-380; K:hygiene-habits K-382; 1:healthy-habits G1-403; 1:healthy-habits G1-404; 1:healthy-habits G1-752; 1:nutrition-circle G1-762; 1:map-key G1-379;'
+    + '1:old-postcard-clues G1-656; 1:where-in-the-classroom G1-852; 1:big-feelings-and-stress G1-835; 1:safe-or-unsafe-stay-away G1-840;'
+    + '1:class-meeting G1-669; 1:rules-in-places G1-653; 1:my-way-to-school-map G1-777; 1:explore-the-neighbourhood G1-778; 1:day-night-sky G1-636',
   closing: 'K:feelings K-331; K:feelings K-332 from8; K:feelings K-333 from10; K:feelings K-334 from10; K:feelings K-335; K:feelings K-319 from10; K:road-safety K-373; K:human-body K-361 from12;'
     + 'K:seasons K-341; K:seasons K-339; K:spot-the-difference K-398; 1:find-the-differences G1-412; 1:find-the-differences G1-414 from12; K:mazes K-408; K:mazes K-413; 1:mazes G1-423;'
-    + '1:mazes G1-424; 1:mazes G1-425; K:grid-copy K-286',
+    + '1:mazes G1-424; 1:mazes G1-425; K:grid-copy K-286;'
+    + '1:make-friends-solve-conflicts G1-836; 1:teasing-or-bullying G1-838; 1:different-ways-to-learn G1-837; 1:good-citizen G1-654',
 };
 module.exports[2].sachunterricht = {
   morning: '1:animal-classes-coverings G1-201; 1:animal-classes-coverings G1-205; 1:food-groups G1-207; 2:materials G2-348; 1:sink-float G1-204; 1:five-senses G1-359; K:wants-needs K-212;'
@@ -159,20 +168,26 @@ module.exports[2].sachunterricht = {
     + '1:mazes G1-423; 1:mazes G1-424; 1:mazes G1-425; K:grid-copy K-286; K:grid-copy K-502',
 };
 module.exports[3].sachunterricht = {
-  morning: '2:materials G2-348; 2:road-signs G2-360; 2:road-signs G2-361; 2:family-relationships G2-362; 2:moon-phases G2-367; 1:food-groups G1-207; 1:animal-classes-coverings G1-205;'
+  morning: '2:sun-heat-cold G2-612; 2:clean-air G2-900; 2:places-change G2-618; 3:states-of-matter-changes G3-919; 3:energy-all-around G3-920;'
+    + '2:materials G2-348; 2:road-signs G2-360; 2:road-signs G2-361; 2:family-relationships G2-362; 2:moon-phases G2-367; 1:food-groups G1-207; 1:animal-classes-coverings G1-205;'
     + '1:animal-classes-coverings G1-201; 1:habitats-needs G1-398; 1:habitats-needs G1-406; 1:habitats-needs G1-202; 1:habitats-needs G1-206; 1:materials-recycling G1-364; 2:sink-float G2-383;'
     + '1:nutrition-circle G1-762; 3:flower-parts G3-392; 3:water-cycle G3-385; 3:planets G3-394; 3:planets G3-395; 2:life-cycles G2-365; 2:life-cycles G2-366; K:recycling K-366; 1:five-senses G1-360;'
     + '2:cardinal-directions G2-371; 1:map-key G1-529; 1:map-key G1-379; 2:plant-parts G2-363',
-  science: '2:habitats-adaptations G2-380; 2:habitats-adaptations G3-712; 3:forest-food-web G3-713; 3:compare-habitats G3-714; 3:life-cycles-compare G3-393; 3:grain-types G3-715; 2:plant-parts G3-717;'
+  science: '3:potato G3-869; 2:clean-air G2-900 from20;'
+    + '2:habitats-adaptations G2-380; 2:habitats-adaptations G3-712; 3:forest-food-web G3-713; 3:compare-habitats G3-714; 3:life-cycles-compare G3-393; 3:grain-types G3-715; 2:plant-parts G3-717;'
     + '2:plant-parts G2-363; 2:plant-parts G2-364; 3:changes-of-state G3-719; 3:water-cycle G3-720; 3:save-water G3-721; 3:magnet-poles G3-722; 3:electric-circuit G3-723; 3:energy-sources G3-725;'
     + '3:the-eye G3-726; 2:day-and-night G2-368; 2:day-and-night G2-688; 1:shadows-near-far G2-689; K:weather-ready G2-683; 2:water-is-liquid G2-690; 2:save-water-energy G2-694; 2:meadow-plants G2-696;'
     + '1:habitats-needs G2-697; 2:food-chains G2-698; 2:build-to-plan G2-702; 1:sun-earth-moon G1-378; 1:weather G1-363; 1:life-cycles G1-377',
-  social: '3:childrens-rights G3-708; 3:ways-to-decide G3-709; 3:media-safety G3-711; 3:grain-to-bread G3-716; 2:where-it-comes-from G3-718; 3:electricity-safety G3-724; 2:healthy-habits-why G3-727;'
+  social: '3:media-safety G3-882 from20; 3:production-and-price G3-867; 2:places-change G2-618 from20; 2:natural-cultural-landscape G2-753;'
+    + '3:childrens-rights G3-708; 3:ways-to-decide G3-709; 3:media-safety G3-711; 3:grain-to-bread G3-716; 2:where-it-comes-from G3-718; 3:electricity-safety G3-724; 2:healthy-habits-why G3-727;'
     + '2:healthy-habits-why G2-379; 2:cardinal-directions G2-369; 2:cardinal-directions G2-371; 3:map-scale G3-729; 3:continents-oceans G3-396; 3:continents-oceans G3-730; 3:safe-bicycle G3-731;'
     + '3:anticipate-traffic-dangers G3-732; 3:timeline-decades G3-733; 3:stone-age G3-734; 3:primary-secondary G3-735; 3:inventions G3-736; 2:pocket-money G2-676; 2:ad-detective G2-677;'
     + 'K:birds-eye-view G2-678; 1:city-suburb-town G2-679; 2:safe-by-bus G2-680; 2:scooter-course G2-681; 2:fire-useful-dangerous G2-684; 2:fire-protection-school G2-685; 2:emergency-call G2-686;'
     + 'K:community-helpers G2-687; 1:ask-a-grown-up G2-692; 2:avoid-waste G2-693; 1:caring-for-places G2-695; 2:tool-safety G2-699; 2:continents G2-370; 1:family-generations G1-386; 3:sleep-screens-play G3-604',
-  closing: '3:big-feelings G3-609; K:spot-the-difference K-398; 1:find-the-differences G1-412; 1:find-the-differences G1-414; 2:find-differences G2-388; 2:find-differences G2-389; K:mazes K-408;'
+  closing: '2:voice-and-effect G2-658; 2:polite-requests G2-659; 2:body-language-and-views G2-979; 2:equal-worth G2-748; 1:good-citizen G1-654;'
+    + '2:discussion-roles G2-657; 1:mazes G1-423; 1:mazes G1-424; 3:civic-virtues G3-612; 3:media-safety G3-882; 3:food-waste G3-868;'
+    + '3:latin-square-sudoku G3-348; 3:magic-squares G3-349; 2:ask-to-clarify G2-655; 2:play-a-character G2-982; 2:what-the-graph-tells G2-971; 2:bar-graphs G2-237; 2:bar-graphs G2-239; 2:scaled-pictograph G2-238;'
+    + '3:big-feelings G3-609; K:spot-the-difference K-398; 1:find-the-differences G1-412; 1:find-the-differences G1-414; 2:find-differences G2-388; 2:find-differences G2-389; K:mazes K-408;'
     + 'K:mazes K-413; 1:mazes G1-423; 1:mazes G1-424; 1:mazes G1-425; K:grid-copy K-286; K:grid-copy K-502; 3:flower-parts G3-392; 3:planets G3-394; 3:planets G3-395; 3:water-cycle G3-385;'
     + '2:moon-phases G2-367; 2:continents G2-370; 1:sun-earth-moon G1-391; K:mazes K-409; K:mazes K-410; K:mazes K-411; 1:mazes G1-422; 2:cardinal-directions G2-369; 2:cardinal-directions G2-371;'
     + '3:continents-oceans G3-396',

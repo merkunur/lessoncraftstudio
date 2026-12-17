@@ -40,6 +40,11 @@ for (const loc of Object.keys(WORD)) {
     if (d.weeks !== n) { d.weeks = n; changed++; }
     for (const k of ['metaDescription', 'metaTitle', 'title']) {
       const t = d[k]; if (typeof t !== 'string' || !MENTIONS[loc].test(t)) continue;
+      // "{W}" is filled with the counted weeks when the page is built: nothing to put in (2026-12-17); a Kita theme of one
+      // week says so in words ("für eine Woche"), right as long as the theme takes one week
+      if (t.includes('{W}')) continue;
+      const fuer = loc === 'de' && /für (\S+) Wochen?\b/.exec(t);
+      if (fuer && fuer[1].toLowerCase() === String(WORD.de[n] || '').toLowerCase()) continue;
       const p = PHRASE[loc].find((x) => x.re.test(t));
       if (!p && k !== 'metaDescription') continue; // a title may say 'Days of the Week': that is no length
       if (!p) { problems++; console.log('PROBLEM  ' + loc + ' ' + d.id + ' ' + k + ' names weeks in a way the script does not know: ' + t.slice(0, 120)); continue; }

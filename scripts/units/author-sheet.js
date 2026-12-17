@@ -29,7 +29,7 @@ for (const u of defs) {
     n++;
     const e = en[l.point];
     md += '\n### `' + l.point + '`\n';
-    for (const t of l.types) { const s = strings[t] || {}; md += '- ' + t + ' “' + (s.title || '(NO TITLE IN ' + loc + ')') + '” — ' + (s.instruction || '') + '\n'; }
+    for (const t of (l.types || [...new Set((l.pages || []).map((s) => { const m = s.match(/-(k|g[0-9])([0-9]{3})(?=-|$)/g); return m ? m[m.length - 1].slice(1).toUpperCase().replace(/^(K|G\d)/, "$1-") : s; }))])) { const s = strings[t] || {}; md += '- ' + t + ' “' + (s.title || '(NO TITLE IN ' + loc + ')') + '” — ' + (s.instruction || '') + '\n'; }
     if (e) md += '- en: ' + e.title + ' | ' + e.objective + '\n- en mistake: ' + e.note.mistake + '\n- en words: ' + e.note.words + '\n- en watch: ' + e.note.watch + '\n';
     else md += '- (no English note for this point)\n';
   }

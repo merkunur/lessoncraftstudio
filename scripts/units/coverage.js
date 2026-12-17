@@ -76,7 +76,9 @@ function measure(F) {
     holes.forEach((w) => gaps.push('hole:' + plan.id + ':' + w));
     noCheck.forEach((u) => gaps.push('check:' + u));
     yearMissing.forEach((t) => gaps.push('year:' + g + '-' + plan.subject + ':' + t));
-    if (!theme) longest.set(g, Math.max(longest.get(g) || 0, plan.weeks));
+    // sub days are owed for every SCHOOL week, at most 40 (a plan may hold more weeks of lessons than a year, to choose from:
+    // the German Sachunterricht plans of three Länder curricula, 2026-12-17)
+    if (!theme) longest.set(g, Math.min(40, Math.max(longest.get(g) || 0, plan.weeks)));
     rows.push({ plan: plan.id, grade: g, subject: plan.subject, target: targetWeeks(plan.subject, g), weeks: plan.weeks, units: plan.units.length, holes, noCheck, yearMissing });
   }
   const subRows = [];

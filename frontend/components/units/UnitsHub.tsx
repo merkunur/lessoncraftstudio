@@ -38,10 +38,14 @@ export default async function UnitsHub({ locale, ui, units, plans, live }: { loc
   const grades = GRADE_ORDER.filter((g) => units.some((u) => u.grade === g)).map((g) => ({
     grade: g,
     subjects: SUBJECT_ORDER.filter((s) => units.some((u) => u.grade === g && u.subject === s)).map((s) => {
-      const plan = plans.find((p) => p.grade === g && p.subject === s) ?? null;
+      // a grade and subject may have a year plan and a plan of further units to choose from (German Sachunterricht):
+      // the units follow the plans in their order, the year plan's first; every plan gets its link
+      const gradePlans = plans.filter((p) => p.grade === g && p.subject === s);
+      const order = gradePlans.flatMap((p) => p.units.map((r) => r.id));
+      const at = (id: string) => (order.includes(id) ? order.indexOf(id) : order.length);
       const own = units.filter((u) => u.grade === g && u.subject === s);
-      const ordered = plan ? [...own].sort((a, b) => plan.units.findIndex((r) => r.id === a.id) - plan.units.findIndex((r) => r.id === b.id)) : own;
-      return { subject: s, plan, units: ordered };
+      const ordered = gradePlans.length ? [...own].sort((a, b) => at(a.id) - at(b.id)) : own;
+      return { subject: s, plans: gradePlans, units: ordered };
     }),
   }));
 
@@ -95,9 +99,9 @@ export default async function UnitsHub({ locale, ui, units, plans, live }: { loc
             {g.subjects.map((s) => (
               <div key={s.subject} className="un-hub-subject">
                 <h3 className="un-hub-subject-title">{subjectLabel(s.subject)}</h3>
-                {s.plan ? (
-                  <p className="un-hub-plan"><a href={`/${locale}/units/${s.plan.slug}`}>{fill(ui.hubPlanLink, { title: s.plan.title })}</a></p>
-                ) : null}
+                {s.plans.map((plan) => (
+                  <p key={plan.id} className="un-hub-plan"><a href={`/${locale}/units/${plan.slug}`}>{fill((plan.choice && ui.hubChoicePlanLink) || ui.hubPlanLink, { title: plan.title })}</a></p>
+                ))}
                 <ol className="un-hub-units">
                   {s.units.map((u) => (
                     <li key={u.id} className="un-hub-unit">

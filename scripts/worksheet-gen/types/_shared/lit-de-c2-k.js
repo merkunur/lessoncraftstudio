@@ -51,7 +51,8 @@ function erde(lv, rng) {
 function essenwelt(lv, rng) {
   const o = [];
   // level 1 always has a dish from another part of the world (fix round 2026-12-17)
-  const its = lv === 1 ? rng.shuffle([D.FOOD_TOOLS.find((x) => x.world), rng.pick(D.FOOD_TOOLS.filter((x) => !x.world))]) : take(rng, D.FOOD_TOOLS, lv + 1);
+  // every level has the dish from another part of the world (fix 2026-12-17: «aus aller Welt» must show the world)
+  const its = rng.shuffle([D.FOOD_TOOLS.find((x) => x.world)].concat(take(rng, D.FOOD_TOOLS.filter((x) => !x.world), lv)));
   o.push(sec('Womit isst man das oft? Kreuze an.', () => P.mcCards(rng, its.map((x) => ({ q: '', fig: x.food, r: pic(x.r[0], x.r[1], 56), w: x.w.map((y) => pic(y[0], y[1], 56)), calc: `essen:${x.name}` })), { figSize: 84, layout: 'row', gap: 8 })));
   readList('Zum Vorlesen (Aufgabe 1)', its.map((x, i) => `${i + 1}. ${x.name}`));
   o.push(sec(lv === 3 ? 'Male ein Essen aus einem anderen Land.' : 'Male dein Lieblingsessen.', () => KIT.fill('draw', '', lv === 3 ? 'Aufgabe 2: Ein Essen aus einem anderen Land, z. B. Pizza aus Italien oder Reis mit Stäbchen. Jedes Essen zählt.' : 'Aufgabe 2: Jedes Lieblingsessen zählt; das Kind erzählt, womit es isst.', 90)));
@@ -82,8 +83,8 @@ function orte(lv, rng) {
 function distinct(make, n) { const out = [], seen = new Set(); for (let t = 0; out.length < n && t < 50; t++) { const s = KIT.snap(); const h = make(); const k = (h.match(/data-lc-count="\d+"|data-lc-tally="\d+"/g) || []).join(); if (seen.has(k)) { KIT.back(s); continue; } seen.add(k); out.push(h); } return out; }
 /** n pictures in a row; spec may be a list (the pictures alternate: girls and boys) */
 function picRowN(spec, n, size = 48) { const s = [].concat(spec); return `<div data-lc-count="${n}" style="display:flex;gap:6px">${Array.from({ length: n }, (_, i) => KIT.fig(s[i % s.length], size)).join('')}</div>`; }
-function picnicItem(rng) {
-  const kids = rng.int(3, 5), cups = kids + rng.pick([-2, -1, 0, 1]);
+function picnicItem(rng, enough) {
+  const kids = rng.int(3, 5), cups = kids + rng.pick(enough === undefined ? [-2, -1, 0, 1] : enough ? [0, 1] : [-2, -1]);
   return KIT.cardAuto(`<div style="display:flex;align-items:center;gap:16px"><div style="display:flex;flex-direction:column;gap:6px">${picRowN(rng.shuffle(D.PICNIC_KIDS.slice()), kids)}${picRowN(D.PICNIC[1][0], cups)}</div><div style="margin-left:auto">${KIT.pick(FACES(38), cups >= kids ? 0 : 1, { calc: `reicht:${kids}:${cups}`, gap: 14 })}</div></div>`, 'padding:6px 14px');
 }
 /** level 3: a paper chain that should reach the door; how many rings are still missing (counted on the dashed rings) */
@@ -106,7 +107,8 @@ function planen(lv, rng) {
   const o = [];
   const read = [];
   if (lv === 1) {
-    o.push(sec('Picknick: Bekommt jedes Kind einen Becher?', () => col(distinct(() => picnicItem(rng), 2))));
+    // one picnic where the cups are enough and one where they are not (fix 2026-12-17: two «ja» taught nothing)
+    o.push(sec('Picknick: Bekommt jedes Kind einen Becher?', () => col(rng.shuffle([true, false]).map((e) => picnicItem(rng, e)))));
     read.push('Aufgabe 1: Für jedes Kind ein Becher. Reichen die Becher? Lachendes Gesicht = ja, trauriges Gesicht = nein.');
     o.push(sec('Welche Papierkette ist am längsten? Kreuze an.', () => chainItem(rng, true)));
   } else if (lv === 2) {

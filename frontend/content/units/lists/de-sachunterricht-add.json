@@ -606,7 +606,7 @@
    "after": "3:energy-sources",
    "point": "3:magnet-distance",
    "types": [
-    "G3-586"
+    "G3-863"
    ],
    "title": "Magnetkraft wirkt auf Abstand",
    "line": "SU.3.2.k5 SU.3.2.s3",
@@ -638,6 +638,7 @@
    "unit": "su3-gesund-bleiben",
    "after": "3:good-and-bad-secrets",
    "point": "3:sleep-screens-play",
+   "id": "schlafen-bildschirm-bewegung",
    "types": [
     "G3-604"
    ],
@@ -647,7 +648,7 @@
   },
   {
    "unit": "su3-gesund-bleiben",
-   "after": "3:sleep-screens-play",
+   "after": "3:sleep-screens-play#schlafen-bildschirm-bewegung",
    "point": "3:big-feelings",
    "types": [
     "G3-609"
@@ -707,7 +708,7 @@
    "after": "3:inventions",
    "point": "3:double-timeline",
    "types": [
-    "G3-625"
+    "G3-860"
    ],
    "title": "Eine doppelte Zeitleiste",
    "line": "HSU3/4.4.1.i1 SU.6.1.k1",
@@ -1926,7 +1927,7 @@
     {
      "point": "3:weather-data",
      "types": [
-      "G3-589"
+      "G3-864"
      ],
      "title": "Unsere Wetterdaten: Tabelle und Diagramm",
      "line": "SU.3.4.1.1 HSU1/2.3.3.3",
@@ -2175,7 +2176,7 @@
     {
      "point": "3:where-people-live",
      "types": [
-      "G3-617"
+      "G3-866"
      ],
      "title": "Wo Menschen wohnen und warum",
      "line": "SU.3.5.3.1 HSU3/4.5.2.3",
@@ -2282,7 +2283,7 @@
     {
      "point": "3:who-made-a-source",
      "types": [
-      "G3-799"
+      "G3-861"
      ],
      "title": "Alte Quellen: Für wen und wozu gemacht?",
      "line": "HSU3/4.4.2.1 SU.6.3.k1",
@@ -2686,7 +2687,7 @@
     {
      "point": "3:climates-of-the-world",
      "types": [
-      "G3-591"
+      "G3-865"
      ],
      "title": "Klimazonen der Erde",
      "line": "HSU3/4.5.2.1 HSU3/4.5.2.i1",
@@ -2695,7 +2696,7 @@
     {
      "point": "2:made-here-sold-there",
      "types": [
-      "G2-622"
+      "G3-862"
      ],
      "title": "Hier hergestellt, dort verkauft",
      "line": "HSU3/4.5.3.2 HSU3/4.5.3.1",

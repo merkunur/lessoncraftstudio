@@ -79,8 +79,8 @@ const TX1 = {
    * Limonade is the fizzy drink: the can is «Limo»); «plain milk» -> «Milch (ohne Geschmack)». */
   'G1-833': {
     lines: L('HSU1/2.2.1.5 SU.2.1.s2'),
-    teach: 'Zugesetzter Zucker wird beim Herstellen in ein Essen oder Getränk gegeben: Zucker, Sirup (Glukosesirup), Honig oder Traubenzucker. Cola, Limo, Bonbons, Kekse, Kuchen, Eis und süße Getränke haben viel davon. Obst, Gemüse, Milch ohne Geschmack und Wasser haben keinen zugesetzten Zucker (Obst und Milch haben eigenen Zucker). Zu viel Zucker schadet den Zähnen und der Gesundheit. Auf der Zutatenliste stehen dann die Wörter Zucker, Sirup, Honig oder Süßstoff.',
-    learn: { title: 'Zugesetzter Zucker', lines: ['Zugesetzter Zucker kommt beim Herstellen in ein Essen oder Getränk. Cola, Bonbons und Kekse haben viel davon.', 'Obst, Gemüse, Milch und Wasser haben keinen zugesetzten Zucker. Auf der Packung suchst du die Wörter Zucker, Sirup, Honig und Süßstoff.'], pic: 'At the Supermarket/soda' },
+    teach: 'Zugesetzter Zucker wird beim Herstellen in ein Essen oder Getränk gegeben: Zucker, Sirup (Glukosesirup), Honig oder Traubenzucker. Cola, Limo, Bonbons, Kekse, Kuchen, Eis und süße Getränke haben viel davon. Obst, Gemüse, Milch ohne Geschmack und Wasser haben keinen zugesetzten Zucker (Obst und Milch haben eigenen Zucker). Zu viel Zucker schadet den Zähnen und der Gesundheit. Auf der Zutatenliste stehen dann die Wörter Zucker, Sirup, Honig oder Traubenzucker.',
+    learn: { title: 'Zugesetzter Zucker', lines: ['Zugesetzter Zucker kommt beim Herstellen in ein Essen oder Getränk. Cola, Bonbons und Kekse haben viel davon.', 'Obst, Gemüse, Milch und Wasser haben keinen zugesetzten Zucker. Auf der Packung suchst du die Wörter Zucker, Sirup, Honig und Traubenzucker.'], pic: 'At the Supermarket/soda' },
     sort: { cols: ['Zucker zugesetzt', 'kein Zucker zugesetzt'], lead: 'Kreise bei jedem Bild eine Antwort ein.', cards: [
       ['Cola', 0, 'At the Supermarket/soda'],
       ['ein Bonbon', 0, 'At the Supermarket/candy'],
@@ -313,7 +313,7 @@ TX1['G1-950'] = {
     ['einem Menschen in einem Auto, der anhält und mit mir redet', 1],
     ['einem Fenster, das in einem Tablet-Spiel aufgeht', 1],
   ] },
-  card: { title: 'Meine Notfallkarte (mit den Eltern ausfüllen)', accept: 'die echte Nummer, zu Hause mit den Eltern ausgefüllt', fields: ['Mein Name:', 'Name von Mama oder Papa:', 'Telefonnummer:', { label: 'Noch ein Erwachsener und seine Nummer:', lv: 3 }] },
+  card: { title: 'Meine Notfallkarte (mit den Eltern ausfüllen)', accept: 'die echte Nummer, zu Hause mit den Eltern ausgefüllt', fields: ['Mein Name:', 'Name eines Erwachsenen von zu Hause:', 'Telefonnummer:', { label: 'Noch ein Erwachsener und seine Nummer:', lv: 3 }] },
   plan: { 1: ['learn', 'choose:1', 'card'], 2: ['learn', 'sort:3', 'card'], 3: ['sort:4', 'choose:1', 'card'] },
 };
 
@@ -594,15 +594,15 @@ const TX5 = {
     teach: 'Spielen Sie es zuerst vor: Ein Kind spielt am Tablet, eine Nachricht macht ihm Angst, das Kind hört auf, antwortet nicht und geht zu einem vertrauten Erwachsenen: „Frau Weber, auf dem Tablet ist etwas, das mir Angst macht. Können Sie schauen?“ Lassen Sie Paare es mit einem Papp-Tablet nachspielen. Die Regel: aufhören, nicht antworten, den Bildschirm zeigen, einem vertrauten Erwachsenen sagen. Das ist nie ein Geheimnis.',
     note: 'Wenn ein Kind erzählt, was ihm online passiert ist, danken Sie ihm, bleiben Sie ruhig und gehen Sie vor, wie es an Ihrer Schule vereinbart ist.',
     sensitive: true,
-    plan: { 1: ['learn', 'order', 'choose:2'], 2: ['learn', 'choose:3', 'talk'], 3: ['order2', 'choose2:2', 'write'] },
+    plan: { 1: ['learn', 'order', 'choose:2'], 2: ['learn', 'choose:2', 'talk'], 3: ['order2', 'choose2:2', 'write'] },   // level 2: two questions (three ran the page 29 px over, 2026-12-17)
     learn: { title: 'So hole ich mir Hilfe', pic: 'classroom/tablet', lines: ['1. Hör auf. Antworte nicht und klicke nicht.', '2. Geh zu einem Erwachsenen, dem du vertraust.', '3. Zeig dem Erwachsenen den Bildschirm.', '4. Erzähl, was passiert ist. Das ist nie ein Geheimnis.'] },
     order: { lists: [
       { head: 'Eine Nachricht im Spiel macht dir Angst. Was tust du?', steps: ['Hör auf zu spielen und schreib nicht zurück.', 'Geh sofort zu einem Erwachsenen, dem du vertraust.', 'Zeig dem Erwachsenen den Bildschirm und erzähl, was passiert ist.', 'Lass den Erwachsenen helfen, es zu blockieren und zu melden.'] },
-      { head: 'Kinder beschimpfen dich im Chat. Was tust du?', steps: ['Hör auf zu lesen und antworte nicht.', 'Geh zu Mama oder Papa.', 'Zeig die Nachrichten und sag, wie du dich fühlst.', 'Lass Mama oder Papa die Kinder blockieren und dir helfen.'] },
+      { head: 'Kinder beschimpfen dich im Chat. Was tust du?', steps: ['Hör auf zu lesen und antworte nicht.', 'Geh zu deiner Vertrauensperson.', 'Zeig die Nachrichten und sag, wie du dich fühlst.', 'Lass sie die Kinder blockieren und dir helfen.'] },
     ] },
     choose: { lead: 'Lies jede Aufgabe. Kreuze die beste Antwort an.', items: [
       { s: 'Jemand, den du nicht kennst, fragt in einem Spiel: „Wo wohnst du?“ Was tust du zuerst?', right: 'aufhören und nicht antworten', wrong: ['meine Adresse schreiben und senden', 'einen Freund antworten lassen'] },
-      { s: 'Eine Nachricht sagt: „Erzähl deiner Mama nichts von unserem Chat.“ Was tust du?', right: 'sie meiner Mama zeigen', wrong: ['es geheim halten', 'sofort antworten'] },
+      { s: 'Eine Nachricht sagt: „Erzähl zu Hause nichts von unserem Chat.“ Was tust du?', right: 'sie einem Erwachsenen zeigen', wrong: ['es für mich behalten', 'schnell zurückschreiben'] },
       { s: 'Ein Video macht dir Angst. Wem kannst du es zeigen?', right: 'einem Erwachsenen, dem ich vertraue', wrong: ['dem, der es geschickt hat', 'niemandem'] },
       { s: 'Kinder in einem Spiel sagen, du darfst nicht mitspielen, weil du neu bist. Was tust du?', right: 'es meiner Lehrerin sagen', wrong: ['auch gemein zu ihnen sein', 'es für mich behalten'] },
       { s: 'Du klickst auf ein Bild, und etwas Ekliges geht auf. Was tust du?', right: 'es schließen und einem Erwachsenen sagen', wrong: ['es meinen Freunden zeigen', 'immer wieder darauf klicken'] },
@@ -611,7 +611,7 @@ const TX5 = {
     ] },
     talk: { cards: [
       { title: 'Spielt es zu zweit vor. Ein Kind ist das Kind, eins ist der vertraute Erwachsene.', starters: ['Kind: „Entschuldigung, Herr Lehmann. Etwas auf dem Tablet macht mir …“', 'Erwachsener: „Danke, dass du es mir sagst. Kannst du es mir zeigen?“', 'Kind: „Hier ist es. Da steht …“', 'Erwachsener: „Das hast du richtig gemacht. Wir lösen das zusammen.“'], accept: 'das Kind hört auf, geht zum Erwachsenen, zeigt den Bildschirm und erzählt, was passiert ist; der Erwachsene dankt dem Kind' },
-      { title: 'Spielt es zu zweit vor. Ein Kind ist das Kind, eins ist Mama oder Papa.', starters: ['Kind: „Mama, ich brauche Hilfe. Jemand in einem Spiel ist gemein zu mir.“', 'Erwachsener: „Gut, dass du es mir sagst. Zeig mal.“', 'Kind: „Schau. Sie haben geschrieben …“', 'Erwachsener: „Wir blockieren sie und melden es dem Spiel.“'], accept: 'das Kind hört auf, geht zu Mama oder Papa, zeigt den Bildschirm und erzählt, was passiert ist; der Erwachsene dankt dem Kind und hilft' },
+      { title: 'Spielt es zu zweit vor: ein Kind und ein Erwachsener.', starters: ['Kind: „Ich brauche Hilfe. Jemand in einem Spiel ist gemein zu mir.“', 'Erwachsener: „Gut, dass du es mir sagst. Zeig mal.“', 'Kind: „Schau. Sie haben geschrieben …“', 'Erwachsener: „Wir blockieren sie und melden es dem Spiel.“'], accept: 'das Kind hört auf, geht zu einem vertrauten Erwachsenen, zeigt den Bildschirm und erzählt, was passiert ist; der Erwachsene dankt dem Kind und hilft' },
     ] },
     write: { frames: [
       { rows: 2, prompt: 'Etwas im Internet macht dir Angst. Was sagst du einem Erwachsenen?', accept: 'nennt einen vertrauten Erwachsenen und bittet um Hilfe, erzählt, was passiert ist, z. B. „Herr Lehmann, eine Nachricht macht mir Angst. Können Sie schauen?“' },

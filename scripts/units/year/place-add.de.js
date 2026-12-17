@@ -31,6 +31,15 @@ for (const u of defs.units) for (const l of u.lessons) all.set(keyOf(l), u.id);
 
 // where the list's new units stand in the year plans: [plan, unit, the unit it follows]
 const PLAN_PLACES = {
+  // Sachunterricht Klasse 1-3 additions (2026-12-17): their 34 new units are NOT placed in the year plans here; they
+  // form the plans «weitere Themen zur Auswahl» (scripts/units/year/su-themen-plans.de.js), so the year plans stay in season
+  // Deutsch C3 (2026-12-17, lists/de-lit-c2-add.json): spelling practice after the dictionary unit, media and sources
+  // after reading strategies for factual texts, learning and presenting after presenting books
+  'de-lit-c2-add.json': [
+    ['plan-3-literacy', 'de3-rechtschreibung-trainieren', 'de3-woerterbuch-und-rechtschreibung'],
+    ['plan-3-literacy', 'de3-medien-und-quellen', 'de3-sachtexte-und-lesestrategien'],
+    ['plan-3-literacy', 'de3-lernen-und-praesentieren', 'de3-buecher-vorstellen'],
+  ],
   // C3 math (2026-12-17, lists/de-math-c2-add.json): symbol-free Vorschule story sums after «mehr, weniger, gleich viele»;
   // converting money and time after Größen und Daten; nets, views and plans after area and perimeter
   'de-math-c2-add.json': [

@@ -150,8 +150,8 @@
    "subject": "math",
    "title": "Plus und Minus bis 10: Aufgabenfamilien und Rechengeschichten",
    "metaTitle": "Mathe Klasse 1: Aufgabenfamilien und Rechengeschichten bis 10",
-   "metaDescription": "Drei Wochen Mathe Klasse 1: 5 Stunden zu Aufgabenfamilien, Platzhalteraufgaben und Rechengeschichten bis 10, zur Rechnung zum Bild und zum Kopfrechnen.",
-   "weeks": 3,
+   "metaDescription": "Fünf Wochen Mathe Klasse 1: 5 Stunden zu Aufgabenfamilien, Platzhalteraufgaben und Rechengeschichten bis 10, zur Rechnung zum Bild und zum Kopfrechnen.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "1:fact-families",
@@ -162,10 +162,24 @@
      "tool": null
     },
     {
+     "point": "1:check-answers",
+     "id": "1:check-answers#teach-check-answers",
+     "types": [
+      "G1-447"
+     ]
+    },
+    {
      "point": "1:missing-number-equations",
      "types": [
       "G1-218",
       "G1-115"
+     ]
+    },
+    {
+     "point": "1:true-false-equations",
+     "id": "1:true-false-equations#teach-true-false-equations",
+     "types": [
+      "G1-443"
      ]
     },
     {
@@ -750,8 +764,8 @@
    "subject": "math",
    "title": "Messen, Uhrzeit, Geld und Diagramme",
    "metaTitle": "Mathe Klasse 2: Messen, Uhrzeit, Geld und Diagramme",
-   "metaDescription": "Sechs Wochen Mathe Klasse 2: 10 Stunden zum Messen mit dem Lineal, zur Uhr auf fünf Minuten genau, zu Kalender, Geld, Diagrammen und zum Zufall.",
-   "weeks": 6,
+   "metaDescription": "Sieben Wochen Mathe Klasse 2: 10 Stunden zum Messen mit dem Lineal, zur Uhr auf fünf Minuten genau, zu Kalender, Geld, Diagrammen und zum Zufall.",
+   "weeks": 7,
    "lessons": [
     {
      "point": "2:measure-with-ruler",
@@ -993,8 +1007,8 @@
    "subject": "math",
    "title": "Teilen: Verteilen, Aufteilen und die Hälfte",
    "metaTitle": "Mathe Klasse 2: Teilen – Verteilen, Aufteilen und die Hälfte",
-   "metaDescription": "Vier Wochen Mathe Klasse 2: 7 Stunden zum Verteilen und Aufteilen, zu Umkehraufgaben, zu geraden und ungeraden Zahlen und, als Vorgriff, zu Hälften und Vierteln.",
-   "weeks": 4,
+   "metaDescription": "Fünf Wochen Mathe Klasse 2: 7 Stunden zum Verteilen und Aufteilen, zu Umkehraufgaben, zu geraden und ungeraden Zahlen und, als Vorgriff, zu Hälften und Vierteln.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "2:share-and-group",
@@ -1062,8 +1076,8 @@
    "subject": "math",
    "title": "Formen, Körper, Symmetrie und Planquadrate",
    "metaTitle": "Mathe Klasse 2: Formen, Körper, Symmetrie und Planquadrate",
-   "metaDescription": "Vier Wochen Mathe Klasse 2: 8 Stunden zu Formen, Flächen und Körpern, zu Flächen, Kanten und Ecken, zu Spiegelachsen, Tangram und Planquadraten.",
-   "weeks": 4,
+   "metaDescription": "Sieben Wochen Mathe Klasse 2: 8 Stunden zu Formen, Flächen und Körpern, zu Flächen, Kanten und Ecken, zu Spiegelachsen, Tangram und Planquadraten.",
+   "weeks": 7,
    "lessons": [
     {
      "point": "2:2d-attributes",
@@ -1174,8 +1188,8 @@
    "subject": "math",
    "title": "Zahlen bis 1000",
    "metaTitle": "Mathe Klasse 3: Zahlen bis 1000 | Unterrichtseinheit",
-   "metaDescription": "Drei Wochen Mathe Klasse 3: 5 Stunden zu Hundertern, Zehnern und Einern, zum Zerlegen, Vergleichen und Ordnen dreistelliger Zahlen und zu 100 mehr und weniger.",
-   "weeks": 3,
+   "metaDescription": "Vier Wochen Mathe Klasse 3: 5 Stunden zu Hundertern, Zehnern und Einern, zum Zerlegen, Vergleichen und Ordnen dreistelliger Zahlen und zu 100 mehr und weniger.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "2:read-build-3-digit",
@@ -1240,8 +1254,8 @@
    "subject": "math",
    "title": "Halbschriftlich addieren und subtrahieren bis 1000",
    "metaTitle": "Mathe Klasse 3: Halbschriftlich addieren und subtrahieren bis 1000",
-   "metaDescription": "Zwei Wochen Mathe Klasse 3: 4 Stunden zum Rechnen mit Hunderter- und Zehnerzahlen, zum halbschriftlichen Addieren und Subtrahieren bis 1000 und zu Zauberquadraten.",
-   "weeks": 2,
+   "metaDescription": "Drei Wochen Mathe Klasse 3: 4 Stunden zum Rechnen mit Hunderter- und Zehnerzahlen, zum halbschriftlichen Addieren und Subtrahieren bis 1000 und zu Zauberquadraten.",
+   "weeks": 3,
    "lessons": [
     {
      "point": "3:mental-math-hundreds-tens",
@@ -1382,8 +1396,8 @@
    "subject": "math",
    "title": "Malnehmen und Teilen, Gleichungen und Zahlenfolgen",
    "metaTitle": "Mathe Klasse 3: Malnehmen und Teilen, Gleichungen und Zahlenfolgen",
-   "metaDescription": "Fünf Wochen Mathe Klasse 3: 10 Stunden zu Aufgabenfamilien, Sachaufgaben, Teilen mit Rest, Gleichungen an der Waage, Zahlenfolgen und Zahlenmaschinen.",
-   "weeks": 5,
+   "metaDescription": "Sieben Wochen Mathe Klasse 3: 10 Stunden zu Aufgabenfamilien, Sachaufgaben, Teilen mit Rest, Gleichungen an der Waage, Zahlenfolgen und Zahlenmaschinen.",
+   "weeks": 7,
    "lessons": [
     {
      "point": "3:mult-div-relationship",
@@ -1398,6 +1412,14 @@
       "G3-371",
       "G3-372",
       "G3-373"
+     ]
+    },
+    {
+     "point": "3:two-step-word-problems",
+     "id": "3:two-step-word-problems#teach-two-step-word-problems",
+     "types": [
+      "G3-485",
+      "G3-486"
      ]
     },
     {
@@ -1494,8 +1516,8 @@
    "subject": "math",
    "title": "Längen und Geld: Millimeter, Kilometer und Kommaschreibweise",
    "metaTitle": "Mathe Klasse 3: Längen und Geld | Unterrichtseinheit",
-   "metaDescription": "Drei Wochen Mathe Klasse 3: 6 Stunden zu Millimetern und Kilometern, zur Kommaschreibweise bei Euro und Cent, zum Überschlagen beim Einkaufen und zu Preistabellen.",
-   "weeks": 3,
+   "metaDescription": "Vier Wochen Mathe Klasse 3: 6 Stunden zu Millimetern und Kilometern, zur Kommaschreibweise bei Euro und Cent, zum Überschlagen beim Einkaufen und zu Preistabellen.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "2:measure-with-ruler",
@@ -1573,8 +1595,8 @@
    "subject": "math",
    "title": "Zeit, Temperatur, Gewicht und Hohlmaße",
    "metaTitle": "Mathe Klasse 3: Zeit, Temperatur, Gewicht und Hohlmaße",
-   "metaDescription": "Vier Wochen Mathe Klasse 3: 7 Stunden zur Uhr auf die Minute genau, zur 24-Stunden-Zeit, zu Zeitspannen, zum Thermometer, zu Millilitern und Gramm.",
-   "weeks": 4,
+   "metaDescription": "Fünf Wochen Mathe Klasse 3: 7 Stunden zur Uhr auf die Minute genau, zur 24-Stunden-Zeit, zu Zeitspannen, zum Thermometer, zu Millilitern und Gramm.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "3:time-to-minute",
@@ -1689,8 +1711,8 @@
    "subject": "math",
    "title": "Rechte Winkel, Vierecke, Symmetrie und Diagramme",
    "metaTitle": "Mathe Klasse 3: Rechte Winkel, Vierecke, Symmetrie und Diagramme",
-   "metaDescription": "Fünf Wochen Mathe Klasse 3: 9 Stunden zu rechten Winkeln, Rechtecken und Quadraten, Spiegelachsen, Diagrammen mit Skala und zur Wahrscheinlichkeit.",
-   "weeks": 5,
+   "metaDescription": "Sechs Wochen Mathe Klasse 3: 9 Stunden zu rechten Winkeln, Rechtecken und Quadraten, Spiegelachsen, Diagrammen mit Skala und zur Wahrscheinlichkeit.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "3:right-angles",
@@ -1789,8 +1811,8 @@
    "subject": "literacy",
    "title": "Ankommen: zuhören, erzählen und Laute hören",
    "metaTitle": "Deutsch Klasse 1: Ankommen – zuhören, erzählen und Laute hören",
-   "metaDescription": "Drei Wochen Deutsch Klasse 1: 7 Stunden zu Gesprächsregeln, dem Sprachenporträt, Schwungübungen, Reimen, Silben und Anlauten, jede mit Lehrerhinweis.",
-   "weeks": 3,
+   "metaDescription": "Fünf Wochen Deutsch Klasse 1: 7 Stunden zu Gesprächsregeln, dem Sprachenporträt, Schwungübungen, Reimen, Silben und Anlauten, jede mit Lehrerhinweis.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "1:talk-rules",
@@ -1808,6 +1830,34 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "K:books-screens-sounds",
+     "id": "K:books-screens-sounds#meine-lesegeschichte",
+     "types": [
+      "K-788"
+     ]
+    },
+    {
+     "point": "K:print-around-us",
+     "id": "K:print-around-us#schrift-um-uns",
+     "types": [
+      "K-905"
+     ]
+    },
+    {
+     "point": "1:pictures-numbers-letters",
+     "id": "1:pictures-numbers-letters#bild-zahl-buchstabe",
+     "types": [
+      "G1-963"
+     ]
+    },
+    {
+     "point": "1:sit-and-hold-the-pencil",
+     "id": "1:sit-and-hold-the-pencil#so-sitze-ich",
+     "types": [
+      "G1-964"
+     ]
     },
     {
      "point": "1:language-portrait",
@@ -1864,7 +1914,7 @@
    "title": "Die ersten Buchstaben: M, A, L, I, O, S, E und R",
    "metaTitle": "Deutsch Klasse 1: Die ersten Buchstaben M, A, L, I, O, S, E und R",
    "metaDescription": "Fünf Wochen Deutsch Klasse 1: 9 Stunden zu M, A, L, I, O, S, E und R, zu ersten Silben, Merkwörtern, zum Abhören von Wörtern und zum Zuhören.",
-   "weeks": 4,
+   "weeks": 5,
    "lessons": [
     {
      "point": "1:letter-sound-intro",
@@ -1883,6 +1933,13 @@
      ],
      "tool": "letter-studio",
      "activity": null
+    },
+    {
+     "point": "K:write-for-a-reason",
+     "id": "K:write-for-a-reason#schreiben-mit-grund",
+     "types": [
+      "K-879"
+     ]
     },
     {
      "point": "1:word-families-syllable-reading",
@@ -1963,7 +2020,7 @@
    "title": "Neue Buchstaben bis Weihnachten: U, N, T, Ei, F, H, W und D",
    "metaTitle": "Deutsch Klasse 1: Neue Buchstaben bis Weihnachten",
    "metaDescription": "Fünf Wochen Deutsch Klasse 1: 9 Stunden zu U, N, T, Ei, F, H, W und D, zu lauttreuen Wörtern, einem Gedicht, Wortabständen und zur Druckschrift.",
-   "weeks": 4,
+   "weeks": 5,
    "lessons": [
     {
      "point": "1:letter-sound-intro",
@@ -2068,7 +2125,7 @@
    "title": "Neue Laute nach Weihnachten: Au, P, K, B, Sch, G, ch und Z",
    "metaTitle": "Deutsch Klasse 1: Neue Laute nach Weihnachten",
    "metaDescription": "Vier Wochen Deutsch Klasse 1: 9 Stunden zu Au, P, K, B, Sch, G, ch und Z, zum Bilderbuchkino, zum ersten Leseheft und zum deutlichen Sprechen.",
-   "weeks": 3,
+   "weeks": 4,
    "lessons": [
     {
      "point": "1:letter-sound-intro",
@@ -2160,7 +2217,7 @@
    "title": "Laute, Silben und erste Wörter schreiben",
    "metaTitle": "Deutsch Klasse 1: Laute, Silben und erste Wörter schreiben",
    "metaDescription": "Deutsch Klasse 1: 8 Stunden, verteilt über das erste Schuljahr, zu Reimwörtern, Silbenbögen, Silbenteppich, Lautstreifen, sch, ch, au und zum Beschriften.",
-   "weeks": 4,
+   "weeks": 5,
    "lessons": [
     {
      "point": "1:rhyming",
@@ -2234,7 +2291,7 @@
    "title": "Umlaute, Buchstabengruppen und seltene Buchstaben",
    "metaTitle": "Deutsch Klasse 1: Umlaute, Buchstabengruppen und seltene Buchstaben",
    "metaDescription": "Fünf Wochen Deutsch Klasse 1: 10 Stunden zu Ä, Ö, Ü, eu, äu, J, ie, V, St, Sp, Pf, ck, ß, ng und nk, zu Kr, Tr und Fl und zu Groß- und Kleinbuchstaben.",
-   "weeks": 4,
+   "weeks": 5,
    "lessons": [
     {
      "point": "1:letter-sound-intro",
@@ -2396,7 +2453,7 @@
    "title": "Abc, Nomen, Begleiter und Gegenteile",
    "metaTitle": "Deutsch Klasse 1: Abc, Nomen, Begleiter und Gegenteile",
    "metaDescription": "Vier Wochen Deutsch Klasse 1: 8 Stunden zum Abc, zu Nomen und Verben, zu der, die, das, zu Einzahl und Mehrzahl und zu Gegenteilen im Satz.",
-   "weeks": 3,
+   "weeks": 4,
    "lessons": [
     {
      "point": "1:alphabetical-order",
@@ -2465,8 +2522,8 @@
    "subject": "literacy",
    "title": "Miteinander sprechen und zuhören",
    "metaTitle": "Deutsch Klasse 2: Miteinander sprechen und zuhören",
-   "metaDescription": "Drei Wochen Deutsch Klasse 2: 5 Stunden zu Rückfragen, Zuhören mit Hörauftrag, Gesprächsrollen, Stimme und Wirkung und höflichen Bitten, jede mit Lehrerhinweis.",
-   "weeks": 3,
+   "metaDescription": "Fünf Wochen Deutsch Klasse 2: 5 Stunden zu Rückfragen, Zuhören mit Hörauftrag, Gesprächsrollen, Stimme und Wirkung und höflichen Bitten, jede mit Lehrerhinweis.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "2:ask-to-clarify",
@@ -2485,12 +2542,26 @@
      "activity": null
     },
     {
+     "point": "2:listen-with-a-purpose",
+     "id": "2:listen-with-a-purpose#hoeren-und-verknuepfen",
+     "types": [
+      "G2-980"
+     ]
+    },
+    {
      "point": "2:discussion-roles",
      "types": [
       "G2-657"
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "2:observe-guess-conclude",
+     "id": "2:observe-guess-conclude#beobachten-und-vermuten",
+     "types": [
+      "G2-976"
+     ]
     },
     {
      "point": "2:voice-and-effect",
@@ -2501,12 +2572,40 @@
      "activity": null
     },
     {
+     "point": "2:body-language-and-views",
+     "id": "2:body-language-and-views#mimik-gestik-meinungen",
+     "types": [
+      "G2-979"
+     ]
+    },
+    {
      "point": "2:polite-requests",
      "types": [
       "G2-659"
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "2:give-oral-instructions",
+     "id": "2:give-oral-instructions#erklaeren-zuerst-dann",
+     "types": [
+      "G2-981"
+     ]
+    },
+    {
+     "point": "3:feedback-on-a-talk",
+     "id": "3:feedback-on-a-talk#rueckmeldung-zum-redebeitrag",
+     "types": [
+      "G2-978"
+     ]
+    },
+    {
+     "point": "3:reflect-on-learning",
+     "id": "3:reflect-on-learning#ueber-das-lernen-sprechen",
+     "types": [
+      "G2-977"
+     ]
     }
    ]
   },
@@ -2519,7 +2618,7 @@
    "title": "Sätze und Grammatik",
    "metaTitle": "Deutsch Klasse 2: Sätze und Grammatik | Unterrichtseinheit",
    "metaDescription": "Vier Wochen Deutsch Klasse 2: 9 Stunden zu Punkt und Fragezeichen, Sätze berichtigen, Wortarten, Einzahl und Mehrzahl, Verbformen und Fragesätzen.",
-   "weeks": 3,
+   "weeks": 4,
    "lessons": [
     {
      "point": "2:sentence-boundaries",
@@ -2602,7 +2701,7 @@
    "title": "Rechtschreiben und Wörter bilden",
    "metaTitle": "Deutsch Klasse 2: Rechtschreiben und Wörter bilden",
    "metaDescription": "Vier Wochen Deutsch Klasse 2: 8 Stunden zu sch, doppelten Mitlauten, ck und ie, zusammengesetzten Nomen mit Fugen-n, Wortfamilien und Vorsilben.",
-   "weeks": 3,
+   "weeks": 4,
    "lessons": [
     {
      "point": "2:digraphs",
@@ -2672,8 +2771,8 @@
    "subject": "literacy",
    "title": "Bücher, Bücherei und Märchen",
    "metaTitle": "Deutsch Klasse 2: Bücher, Bücherei und Märchen",
-   "metaDescription": "Vier Wochen Deutsch Klasse 2: 8 Stunden zur Bücherei, zum Lesetagebuch, zu Märchenmerkmalen, zwei Märchenfassungen, Geschichte oder Sachtext.",
-   "weeks": 3,
+   "metaDescription": "Fünf Wochen Deutsch Klasse 2: 8 Stunden zur Bücherei, zum Lesetagebuch, zu Märchenmerkmalen, zwei Märchenfassungen, Geschichte oder Sachtext.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "2:library-visit",
@@ -2714,9 +2813,30 @@
      "activity": null
     },
     {
+     "point": "3:characters-actions",
+     "id": "3:characters-actions#figuren-beschreiben",
+     "types": [
+      "G3-679"
+     ]
+    },
+    {
      "point": "2:two-versions-of-a-tale",
      "types": [
       "G2-889"
+     ]
+    },
+    {
+     "point": "2:play-a-character",
+     "id": "2:play-a-character#eine-figur-spielen",
+     "types": [
+      "G2-982"
+     ]
+    },
+    {
+     "point": "3:freeze-frames",
+     "id": "3:freeze-frames#standbilder",
+     "types": [
+      "G3-688"
      ]
     },
     {
@@ -2727,6 +2847,13 @@
      ],
      "tool": "story-line",
      "activity": null
+    },
+    {
+     "point": "3:tell-with-a-story-card",
+     "id": "3:tell-with-a-story-card#nacherzaehlen-weitererzaehlen",
+     "types": [
+      "G3-464"
+     ]
     },
     {
      "point": "1:opinion-and-reason",
@@ -2796,6 +2923,13 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "3:check-my-handwriting",
+     "id": "3:check-my-handwriting#schrift-und-schreibgeraete",
+     "types": [
+      "G3-459"
+     ]
     }
    ]
   },
@@ -2877,6 +3011,13 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "2:spelling-talk",
+     "id": "2:spelling-talk#lernwoerter-nach-strategien",
+     "types": [
+      "G2-985"
+     ]
     }
    ]
   },
@@ -2888,8 +3029,8 @@
    "subject": "literacy",
    "title": "Wortschatz: gleiche Bedeutung und Wortfelder",
    "metaTitle": "Deutsch Klasse 2: Wortschatz – gleiche Bedeutung und Wortfelder",
-   "metaDescription": "Drei Wochen Deutsch Klasse 2: 7 Stunden zu Wörtern mit gleicher Bedeutung, zu Abstufungen von schwach bis stark und zum Wortfeld „sagen“, jede mit Lehrerhinweis.",
-   "weeks": 3,
+   "metaDescription": "Vier Wochen Deutsch Klasse 2: 7 Stunden zu Wörtern mit gleicher Bedeutung, zu Abstufungen von schwach bis stark und zum Wortfeld „sagen“, jede mit Lehrerhinweis.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "1:synonyms",
@@ -2926,6 +3067,13 @@
      "activity": null
     },
     {
+     "point": "3:spoken-and-written",
+     "id": "3:spoken-and-written#sprechen-oder-schreiben",
+     "types": [
+      "G3-707"
+     ]
+    },
+    {
      "point": "K:two-meanings",
      "types": [
       "G2-652"
@@ -2954,8 +3102,8 @@
    "subject": "literacy",
    "title": "Geschichten, Steckbriefe und Schreibschrift",
    "metaTitle": "Deutsch Klasse 2: Geschichten, Steckbriefe und Schreibschrift",
-   "metaDescription": "Fünf Wochen Deutsch Klasse 2: 11 Stunden zum Lesen mit Fragen, zu Lückengeschichten, zum Schreiben zu Bildern, zum Tier-Steckbrief und zur Schreibschrift.",
-   "weeks": 5,
+   "metaDescription": "Sieben Wochen Deutsch Klasse 2: 11 Stunden zum Lesen mit Fragen, zu Lückengeschichten, zum Schreiben zu Bildern, zum Tier-Steckbrief und zur Schreibschrift.",
+   "weeks": 7,
    "lessons": [
     {
      "point": "2:read-and-answer",
@@ -2964,6 +3112,13 @@
       "G2-269"
      ],
      "activity": null
+    },
+    {
+     "point": "3:choose-a-reading-strategy",
+     "id": "3:choose-a-reading-strategy#was-hilft-beim-verstehen",
+     "types": [
+      "G3-466"
+     ]
     },
     {
      "point": "2:cloze-context",
@@ -3036,6 +3191,13 @@
      "activity": null
     },
     {
+     "point": "2:read-a-kids-web-page",
+     "id": "2:read-a-kids-web-page#kinder-webseite-lesen",
+     "types": [
+      "G2-975"
+     ]
+    },
+    {
      "point": "2:animal-poster",
      "types": [
       "G2-661"
@@ -3082,8 +3244,8 @@
    "subject": "literacy",
    "title": "Erzählen, einladen und Briefe schreiben",
    "metaTitle": "Deutsch Klasse 2: Erzählen, einladen und Briefe schreiben",
-   "metaDescription": "Drei Wochen Deutsch Klasse 2: 6 Stunden zum Erzählen eines Erlebnisses, zu Anfang und Ende, zum Überarbeiten, zur Schreibkonferenz und zum Brief.",
-   "weeks": 3,
+   "metaDescription": "Vier Wochen Deutsch Klasse 2: 6 Stunden zum Erzählen eines Erlebnisses, zu Anfang und Ende, zum Überarbeiten, zur Schreibkonferenz und zum Brief.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "2:true-story-plan-draft",
@@ -3117,6 +3279,28 @@
      "activity": null
     },
     {
+     "point": "3:feedback-on-a-talk",
+     "id": "3:feedback-on-a-talk#mein-schreibziel",
+     "types": [
+      "G2-978"
+     ]
+    },
+    {
+     "point": "3:revise-a-story",
+     "id": "3:revise-a-story#schreibkonferenz-klasse-2",
+     "types": [
+      "G3-700",
+      "G3-701"
+     ]
+    },
+    {
+     "point": "3:final-copy",
+     "id": "3:final-copy#reinschrift",
+     "types": [
+      "G3-702"
+     ]
+    },
+    {
      "point": "2:write-an-invitation",
      "types": [
       "G2-672"
@@ -3142,8 +3326,8 @@
    "subject": "literacy",
    "title": "Gedichte und flüssig lesen",
    "metaTitle": "Deutsch Klasse 2: Gedichte und flüssig lesen",
-   "metaDescription": "Drei Wochen Deutsch Klasse 2: 6 Stunden zu Strophe, Vers und Reim, zum Auswendiglernen, zum Lesen in Sinnschritten und zum Verstehen kurzer Texte.",
-   "weeks": 2,
+   "metaDescription": "Vier Wochen Deutsch Klasse 2: 6 Stunden zu Strophe, Vers und Reim, zum Auswendiglernen, zum Lesen in Sinnschritten und zum Verstehen kurzer Texte.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "2:poem-parts",
@@ -3171,12 +3355,26 @@
      "activity": null
     },
     {
+     "point": "3:prepare-reading-aloud",
+     "id": "3:prepare-reading-aloud#vorlesen-vorbereiten",
+     "types": [
+      "G3-686"
+     ]
+    },
+    {
      "point": "2:partner-reading",
      "types": [
       "G2-654"
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "3:reflect-on-learning",
+     "id": "3:reflect-on-learning#mein-uebeplan",
+     "types": [
+      "G2-977"
+     ]
     },
     {
      "point": "2:read-and-answer",
@@ -3204,8 +3402,8 @@
    "subject": "literacy",
    "title": "Gespräche führen: Klassenrat, Meinung und Diskussion",
    "metaTitle": "Deutsch Klasse 3: Gespräche führen – Klassenrat, Meinung, Diskussion",
-   "metaDescription": "Vier Wochen Deutsch Klasse 3: 8 Stunden zum Klassenrat, zu Ich-Botschaften, zum Diskutieren, zum Zuhören, zu du oder Sie und zum Sprachvergleich.",
-   "weeks": 3,
+   "metaDescription": "Sechs Wochen Deutsch Klasse 3: 8 Stunden zum Klassenrat, zu Ich-Botschaften, zum Diskutieren, zum Zuhören, zu du oder Sie und zum Sprachvergleich.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "3:class-council",
@@ -3224,6 +3422,13 @@
      "activity": null
     },
     {
+     "point": "2:body-language-and-views",
+     "id": "2:body-language-and-views#missverstaendnisse",
+     "types": [
+      "G2-979"
+     ]
+    },
+    {
      "point": "3:discussion-stay-on-topic",
      "types": [
       "G3-693"
@@ -3240,6 +3445,13 @@
      "activity": null
     },
     {
+     "point": "3:deciding-together",
+     "id": "3:deciding-together#gemeinsam-entscheiden",
+     "types": [
+      "G3-629"
+     ]
+    },
+    {
      "point": "3:ask-and-summarize",
      "types": [
       "G3-695"
@@ -3248,9 +3460,30 @@
      "activity": null
     },
     {
+     "point": "2:observe-guess-conclude",
+     "id": "2:observe-guess-conclude#denkschritte-beschreiben",
+     "types": [
+      "G2-976"
+     ]
+    },
+    {
      "point": "3:listen-for-main-idea",
      "types": [
       "G3-976"
+     ]
+    },
+    {
+     "point": "3:tell-with-a-story-card",
+     "id": "3:tell-with-a-story-card#mit-der-erzaehlkarte",
+     "types": [
+      "G3-464"
+     ]
+    },
+    {
+     "point": "3:choose-a-reading-strategy",
+     "id": "3:choose-a-reading-strategy#warum-verstehe-ich-das-nicht",
+     "types": [
+      "G3-466"
      ]
     },
     {
@@ -3266,6 +3499,13 @@
      "types": [
       "G3-986"
      ]
+    },
+    {
+     "point": "3:spoken-and-written",
+     "id": "3:spoken-and-written#dialekt-und-standardsprache",
+     "types": [
+      "G3-463"
+     ]
     }
    ]
   },
@@ -3277,8 +3517,8 @@
    "subject": "literacy",
    "title": "Wortfelder, Wortfamilien und Pronomen",
    "metaTitle": "Deutsch Klasse 3: Wortfelder, Wortfamilien und Pronomen",
-   "metaDescription": "Vier Wochen Deutsch Klasse 3: 8 Stunden zu Wortfeldern, Personen auf -er und -erin, Wortfamilien, Redensarten und den Pronomen er, sie, sein, ihr.",
-   "weeks": 3,
+   "metaDescription": "Fünf Wochen Deutsch Klasse 3: 8 Stunden zu Wortfeldern, Personen auf -er und -erin, Wortfamilien, Redensarten und den Pronomen er, sie, sein, ihr.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "3:word-fields",
@@ -3295,9 +3535,23 @@
      "activity": "affix.apply.l-2-4-b"
     },
     {
+     "point": "2:compound-words",
+     "id": "2:compound-words#zusammengesetzte-nomen",
+     "types": [
+      "G3-449"
+     ]
+    },
+    {
      "point": "3:root-words-in-context",
      "types": [
       "G3-399"
+     ]
+    },
+    {
+     "point": "3:prefix-stem-suffix",
+     "id": "3:prefix-stem-suffix#wortbausteine",
+     "types": [
+      "G3-450"
      ]
     },
     {
@@ -3346,8 +3600,8 @@
    "subject": "literacy",
    "title": "Wortarten genauer: Zeitformen und Steigerung",
    "metaTitle": "Deutsch Klasse 3: Wortarten genauer – Zeitformen und Steigerung",
-   "metaDescription": "Drei Wochen Deutsch Klasse 3: 6 Stunden zu Präsens und Präteritum, unregelmäßigen Verben, Perfekt, Adjektiven mit -ig und -lich und ihrer Steigerung.",
-   "weeks": 3,
+   "metaDescription": "Vier Wochen Deutsch Klasse 3: 6 Stunden zu Präsens und Präteritum, unregelmäßigen Verben, Perfekt, Adjektiven mit -ig und -lich und ihrer Steigerung.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "3:past-tense-verbs",
@@ -3365,6 +3619,13 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "1:verb-tense",
+     "id": "1:verb-tense#gestern-oder-jetzt",
+     "types": [
+      "G3-453"
+     ]
     },
     {
      "point": "3:perfect-tense",
@@ -3395,6 +3656,20 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "3:parts-of-speech",
+     "id": "3:parts-of-speech#quatschwoerter",
+     "types": [
+      "G3-454"
+     ]
+    },
+    {
+     "point": "3:endings-that-agree",
+     "id": "3:endings-that-agree#artikelwoerter",
+     "types": [
+      "G3-452"
+     ]
     }
    ]
   },
@@ -3406,8 +3681,8 @@
    "subject": "literacy",
    "title": "Sätze untersuchen: Satzglieder, Komma und wörtliche Rede",
    "metaTitle": "Deutsch Klasse 3: Satzglieder, Komma und wörtliche Rede",
-   "metaDescription": "Drei Wochen Deutsch Klasse 3: 7 Stunden zur Umstellprobe, zu Prädikat und Subjekt, zu und, aber, weil, denn, zum Komma und zur wörtlichen Rede.",
-   "weeks": 3,
+   "metaDescription": "Vier Wochen Deutsch Klasse 3: 7 Stunden zur Umstellprobe, zu Prädikat und Subjekt, zu und, aber, weil, denn, zum Komma und zur wörtlichen Rede.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "3:sentence-parts",
@@ -3416,6 +3691,13 @@
      ],
      "tool": "reading-easel",
      "activity": null
+    },
+    {
+     "point": "2:sentence-types",
+     "id": "2:sentence-types#satzarten-und-wirkung",
+     "types": [
+      "G3-451"
+     ]
     },
     {
      "point": "3:predicate",
@@ -3432,6 +3714,13 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "3:endings-that-agree",
+     "id": "3:endings-that-agree#auf-den-satz-achten",
+     "types": [
+      "G3-452"
+     ]
     },
     {
      "point": "3:commas-in-lists",
@@ -3539,8 +3828,8 @@
    "subject": "literacy",
    "title": "Eine Erzählung planen, schreiben und überarbeiten",
    "metaTitle": "Deutsch Klasse 3: Eine Erzählung planen, schreiben und überarbeiten",
-   "metaDescription": "Drei Wochen Deutsch Klasse 3: 7 Stunden zur Spannungskurve, zum Planen, zu Satzanfängen, zum spannenden Erzählen, zur Schreibkonferenz und zur Reinschrift.",
-   "weeks": 3,
+   "metaDescription": "Vier Wochen Deutsch Klasse 3: 7 Stunden zur Spannungskurve, zum Planen, zu Satzanfängen, zum spannenden Erzählen, zur Schreibkonferenz und zur Reinschrift.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "3:story-arc",
@@ -3557,6 +3846,13 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "3:collect-ideas-before-writing",
+     "id": "3:collect-ideas-before-writing#wortspeicher-und-cluster",
+     "types": [
+      "G3-458"
+     ]
     },
     {
      "point": "3:time-words-in-stories",
@@ -3596,6 +3892,13 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "3:check-my-handwriting",
+     "id": "3:check-my-handwriting#handschrift-check",
+     "types": [
+      "G3-459"
+     ]
     }
    ]
   },
@@ -3607,8 +3910,8 @@
    "subject": "literacy",
    "title": "Berichten und beschreiben",
    "metaTitle": "Deutsch Klasse 3: Berichten und beschreiben",
-   "metaDescription": "Drei Wochen Deutsch Klasse 3: 5 Stunden zum Bericht mit den W-Fragen, zum Schreiben für Leser, zur Suchanzeige, zur Vorgangsbeschreibung und zu gesprochener Sprache.",
-   "weeks": 3,
+   "metaDescription": "Vier Wochen Deutsch Klasse 3: 5 Stunden zum Bericht mit den W-Fragen, zum Schreiben für Leser, zur Suchanzeige, zur Vorgangsbeschreibung und zu gesprochener Sprache.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "3:write-a-report",
@@ -3619,6 +3922,13 @@
      "activity": null
     },
     {
+     "point": "3:story-report-opinion",
+     "id": "3:story-report-opinion#erzaehlung-bericht-meinung",
+     "types": [
+      "G3-456"
+     ]
+    },
+    {
      "point": "3:write-for-a-reader",
      "types": [
       "G3-704"
@@ -3627,12 +3937,26 @@
      "activity": null
     },
     {
+     "point": "3:write-a-letter-or-invitation",
+     "id": "3:write-a-letter-or-invitation#bittbrief",
+     "types": [
+      "G3-457"
+     ]
+    },
+    {
      "point": "3:describe-an-object",
      "types": [
       "G3-705"
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "3:check-my-handwriting",
+     "id": "3:check-my-handwriting#welche-schrift-passt",
+     "types": [
+      "G3-459"
+     ]
     },
     {
      "point": "3:write-instructions",
@@ -3660,8 +3984,8 @@
    "subject": "literacy",
    "title": "Sachtexte erschließen: Lesestrategien und Informationen",
    "metaTitle": "Deutsch Klasse 3: Sachtexte erschließen – Lesestrategien",
-   "metaDescription": "Vier Wochen Deutsch Klasse 3: 9 Stunden zu Lesestrategien, unbekannten Wörtern, Stichwörtern, Karte und Schaubild, Textsorten und zum eigenen Sachtext.",
-   "weeks": 3,
+   "metaDescription": "Fünf Wochen Deutsch Klasse 3: 9 Stunden zu Lesestrategien, unbekannten Wörtern, Stichwörtern, Karte und Schaubild, Textsorten und zum eigenen Sachtext.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "3:prior-knowledge",
@@ -3680,6 +4004,13 @@
      "activity": null
     },
     {
+     "point": "3:choose-a-reading-strategy",
+     "id": "3:choose-a-reading-strategy#wo-hakt-es",
+     "types": [
+      "G3-466"
+     ]
+    },
+    {
      "point": "3:context-clues",
      "types": [
       "G3-973"
@@ -3692,6 +4023,13 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "3:check-statements-against-text",
+     "id": "3:check-statements-against-text#lesedetektiv",
+     "types": [
+      "G3-465"
+     ]
     },
     {
      "point": "3:take-notes-and-sort",
@@ -3728,6 +4066,13 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "3:reflect-on-learning",
+     "id": "3:reflect-on-learning#lernweg-dokumentieren",
+     "types": [
+      "G2-977"
+     ]
     }
    ]
   },
@@ -3817,7 +4162,7 @@
    "title": "Gedichte, Vorlesen und Theater",
    "metaTitle": "Deutsch Klasse 3: Gedichte, Vorlesen und Theater",
    "metaDescription": "Vier Wochen Deutsch Klasse 3: 8 Stunden zu Textarten, Reim und Vergleich im Gedicht, zum Elfchen, zum Vorlesen, zu Standbildern und zum Theaterstück.",
-   "weeks": 3,
+   "weeks": 4,
    "lessons": [
     {
      "point": "3:chapters-scenes-stanzas",
@@ -3874,6 +4219,13 @@
      "activity": null
     },
     {
+     "point": "3:perform-a-play",
+     "id": "3:perform-a-play#rollenbiografie-und-geraeusche",
+     "types": [
+      "G3-462"
+     ]
+    },
+    {
      "point": "3:reflect-on-learning",
      "types": [
       "G3-690"
@@ -3891,8 +4243,8 @@
    "subject": "sachunterricht",
    "title": "Wir sind eine Klasse",
    "metaTitle": "Wir sind eine Klasse – Sachunterricht Klasse 1",
-   "metaDescription": "Vier Wochen Sachunterricht Klasse 1: 4 Stunden zum Steckbrief „Das bin ich“, zu Gefühlen, zu unseren Klassenregeln und zum fairen Abstimmen.",
-   "weeks": 4,
+   "metaDescription": "Sechs Wochen Sachunterricht Klasse 1: 4 Stunden zum Steckbrief „Das bin ich“, zu Gefühlen, zu unseren Klassenregeln und zum fairen Abstimmen.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "K:human-body",
@@ -3961,6 +4313,66 @@
       "by": [
        "HSU1/2.1.1.1",
        "HSU1/2.1.1.2",
+       "HSU1/2.1.1.4"
+      ]
+     }
+    },
+    {
+     "point": "1:rules-in-places",
+     "types": [
+      "G1-653"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.1.1.3"
+      ],
+      "nw": [
+       "SU.1.1.s2"
+      ]
+     }
+    },
+    {
+     "point": "1:class-meeting",
+     "types": [
+      "G1-669",
+      "G1-773"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.1.1.i1"
+      ],
+      "nw": [
+       "SU.1.1.s3"
+      ],
+      "sn": [
+       "SU.1-2.1.1.3"
+      ]
+     }
+    },
+    {
+     "point": "1:good-citizen",
+     "types": [
+      "G1-654"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.1.1.3"
+      ],
+      "sn": [
+       "SU.1-2.1.1.3"
+      ]
+     }
+    },
+    {
+     "point": "1:different-ways-to-learn",
+     "types": [
+      "G1-837"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.1.1.2"
+      ],
+      "by": [
        "HSU1/2.1.1.4"
       ]
      }
@@ -4055,6 +4467,23 @@
        "SU.1-2.5.1"
       ]
      }
+    },
+    {
+     "point": "1:my-way-to-school-map",
+     "types": [
+      "G1-777"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.5.1.i1"
+      ],
+      "nw": [
+       "SU.4.1.s1"
+      ],
+      "sn": [
+       "SU.1-2.5.1.6"
+      ]
+     }
     }
    ]
   },
@@ -4066,8 +4495,8 @@
    "subject": "sachunterricht",
    "title": "Herbst: Bäume, Blätter und Früchte",
    "metaTitle": "Herbst: Bäume, Blätter, Früchte – Sachunterricht Klasse 1",
-   "metaDescription": "Vier Wochen Sachunterricht Klasse 1: 4 Stunden zu den Teilen des Baumes, zu Laubbäumen und ihren Früchten, zum Erntekalender und zu Tieren im Winter.",
-   "weeks": 4,
+   "metaDescription": "Sechs Wochen Sachunterricht Klasse 1: 4 Stunden zu den Teilen des Baumes, zu Laubbäumen und ihren Früchten, zum Erntekalender und zu Tieren im Winter.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "1:tree-parts",
@@ -4136,6 +4565,49 @@
        "SU.1-2.3.1"
       ]
      }
+    },
+    {
+     "point": "1:conifers",
+     "types": [
+      "G1-951"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.3.2.3",
+       "SU.1-2.3.2.4"
+      ],
+      "by": [
+       "HSU1/2.3.1.1"
+      ]
+     }
+    },
+    {
+     "point": "1:mushrooms-look-never-taste",
+     "types": [
+      "G1-769"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.3.1.9"
+      ],
+      "nw": [
+       "SU.3.1.s2"
+      ]
+     }
+    },
+    {
+     "point": "1:migrating-birds",
+     "types": [
+      "G1-952"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.3.1.2"
+      ],
+      "by": [
+       "HSU1/2.3.1.5"
+      ]
+     }
     }
    ]
   },
@@ -4147,8 +4619,8 @@
    "subject": "sachunterricht",
    "title": "Mein Körper und meine Sinne",
    "metaTitle": "Mein Körper und die fünf Sinne – Sachunterricht Klasse 1",
-   "metaDescription": "Vier Wochen Sachunterricht Klasse 1: 4 Stunden zu den Körperteilen, zu den fünf Sinnen, zu Sinnesversuchen und zum Neinsagen, wenn sich etwas falsch anfühlt.",
-   "weeks": 4,
+   "metaDescription": "Sechs Wochen Sachunterricht Klasse 1: 4 Stunden zu den Körperteilen, zu den fünf Sinnen, zu Sinnesversuchen und zum Neinsagen, wenn sich etwas falsch anfühlt.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "1:body-parts",
@@ -4219,6 +4691,55 @@
        "SU.1-2.2.3"
       ]
      }
+    },
+    {
+     "point": "2:protect-five-senses",
+     "types": [
+      "G2-884"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.2.1.2",
+       "HSU1/2.2.1.3"
+      ],
+      "nw": [
+       "SU.2.2.s3"
+      ]
+     }
+    },
+    {
+     "point": "2:my-two-trusted-adults",
+     "types": [
+      "G2-815"
+     ],
+     "cites": {
+      "nw": [
+       "SU.2.2.s1"
+      ],
+      "sn": [
+       "SU.1-2.2.3.2"
+      ],
+      "by": [
+       "HSU1/2.1.1.5"
+      ]
+     }
+    },
+    {
+     "point": "1:my-body-belongs-to-me",
+     "types": [
+      "G1-953"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.2.3.1"
+      ],
+      "by": [
+       "HSU1/2.2.1.1"
+      ],
+      "nw": [
+       "SU.2.2.s1"
+      ]
+     }
     }
    ]
   },
@@ -4230,8 +4751,8 @@
    "subject": "sachunterricht",
    "title": "Gesund essen, Zähne putzen, fit bleiben",
    "metaTitle": "Gesunde Ernährung und Zähneputzen – Sachunterricht Klasse 1",
-   "metaDescription": "Vier Wochen Sachunterricht Klasse 1: 4 Stunden zum gesunden Frühstück, zum Ernährungskreis, zum Zähneputzen nach KAI und zu Bewegung und Schlaf.",
-   "weeks": 4,
+   "metaDescription": "Sechs Wochen Sachunterricht Klasse 1: 4 Stunden zum gesunden Frühstück, zum Ernährungskreis, zum Zähneputzen nach KAI und zu Bewegung und Schlaf.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "K:healthy-food",
@@ -4304,6 +4825,48 @@
        "HSU1/2.2.2.4"
       ]
      }
+    },
+    {
+     "point": "1:food-groups",
+     "types": [
+      "G1-207"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.2.1.4"
+      ],
+      "sn": [
+       "SU.1-2.2.1.2"
+      ]
+     }
+    },
+    {
+     "point": "1:find-the-added-sugar",
+     "types": [
+      "G1-833"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.2.1.5"
+      ],
+      "nw": [
+       "SU.2.1.s2"
+      ]
+     }
+    },
+    {
+     "point": "1:healthy-lunchbox",
+     "types": [
+      "G1-954"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.2.1.4"
+      ],
+      "sn": [
+       "SU.1-2.2.2"
+      ]
+     }
     }
    ]
   },
@@ -4315,8 +4878,8 @@
    "subject": "sachunterricht",
    "title": "Zeit: Tag, Jahr, früher und heute",
    "metaTitle": "Zeit: Tag, Jahr, früher und heute – Sachunterricht Klasse 1",
-   "metaDescription": "Fünf Wochen Sachunterricht Klasse 1: 6 Stunden zum Tagesablauf, zum Jahreskreis, zu Festen, zur Zeitleiste, zu Spielzeug früher und zu Sachbuch und Märchen.",
-   "weeks": 5,
+   "metaDescription": "Sieben Wochen Sachunterricht Klasse 1: 6 Stunden zum Tagesablauf, zum Jahreskreis, zu Festen, zur Zeitleiste, zu Spielzeug früher und zu Sachbuch und Märchen.",
+   "weeks": 7,
    "lessons": [
     {
      "point": "1:my-day",
@@ -4331,6 +4894,21 @@
       ],
       "sn": [
        "SU.1-2.1.1"
+      ]
+     }
+    },
+    {
+     "point": "1:media-in-my-day",
+     "id": "1:media-in-my-day#teach-media-in-my-day",
+     "types": [
+      "G1-958"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.1.2.1"
+      ],
+      "sn": [
+       "DE.1-2.4.2"
       ]
      }
     },
@@ -4417,6 +4995,32 @@
        "HSU1/2.4.3.2"
       ]
      }
+    },
+    {
+     "point": "1:old-postcard-clues",
+     "types": [
+      "G1-656"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.4.2.i1",
+       "HSU1/2.4.2.2"
+      ]
+     }
+    },
+    {
+     "point": "1:ask-someone-older",
+     "types": [
+      "G1-657"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.4.2.i1"
+      ],
+      "nw": [
+       "SU.6.2.s1"
+      ]
+     }
     }
    ]
   },
@@ -4428,8 +5032,8 @@
    "subject": "sachunterricht",
    "title": "Frühling: Frühblüher und Samen",
    "metaTitle": "Frühblüher und Samen – Sachunterricht Klasse 1",
-   "metaDescription": "Vier Wochen Sachunterricht Klasse 1: 4 Stunden zu Frühblühern, zu den Teilen der Pflanze, zum Bohnen-Tagebuch und zum Kresseversuch mit Licht und Wasser.",
-   "weeks": 4,
+   "metaDescription": "Fünf Wochen Sachunterricht Klasse 1: 4 Stunden zu Frühblühern, zu den Teilen der Pflanze, zum Bohnen-Tagebuch und zum Kresseversuch mit Licht und Wasser.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "1:spring-flowers",
@@ -4495,6 +5099,19 @@
        "SU.1-2.3.4"
       ]
      }
+    },
+    {
+     "point": "1:sow-and-plant",
+     "types": [
+      "G1-955"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.3.4.1",
+       "SU.1-2.3.4.3",
+       "SU.1-2.3.4.2"
+      ]
+     }
     }
    ]
   },
@@ -4506,8 +5123,8 @@
    "subject": "sachunterricht",
    "title": "Tiere um uns: Haustiere und Bauernhof",
    "metaTitle": "Haustiere und Bauernhoftiere – Sachunterricht Klasse 1",
-   "metaDescription": "Vier Wochen Sachunterricht Klasse 1: 4 Stunden zur Pflege von Haustieren, zur Körpersprache von Hund und Katze, zu Tierkindern und zu dem, was Tiere uns geben.",
-   "weeks": 4,
+   "metaDescription": "Sechs Wochen Sachunterricht Klasse 1: 4 Stunden zur Pflege von Haustieren, zur Körpersprache von Hund und Katze, zu Tierkindern und zu dem, was Tiere uns geben.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "1:pet-care",
@@ -4572,6 +5189,47 @@
        "SU.1-2.3.5"
       ]
      }
+    },
+    {
+     "point": "1:animal-classes-coverings",
+     "types": [
+      "G1-201",
+      "G1-205"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.1.s1"
+      ],
+      "by": [
+       "HSU1/2.3.1.1"
+      ]
+     }
+    },
+    {
+     "point": "1:habitats-needs",
+     "id": "1:habitats-needs#wo-tiere-leben-und",
+     "types": [
+      "G1-202",
+      "G1-206"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.1.s1",
+       "SU.3.1.s3"
+      ]
+     }
+    },
+    {
+     "point": "1:terrarium-living-nonliving",
+     "types": [
+      "G1-876"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.1.s3",
+       "SU.3.2.s1"
+      ]
+     }
     }
    ]
   },
@@ -4583,8 +5241,8 @@
    "subject": "sachunterricht",
    "title": "Familie, Wünsche und Werbung",
    "metaTitle": "Familie, Wünsche und Werbung – Sachunterricht Klasse 2",
-   "metaDescription": "Vier Wochen Sachunterricht Klasse 2: 4 Stunden zum Stammbaum, zu Wünschen und Bedürfnissen, zum Einkaufen mit Taschengeld und zu Werbung und Medien.",
-   "weeks": 4,
+   "metaDescription": "Sechs Wochen Sachunterricht Klasse 2: 4 Stunden zum Stammbaum, zu Wünschen und Bedürfnissen, zum Einkaufen mit Taschengeld und zu Werbung und Medien.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "1:family-generations",
@@ -4653,6 +5311,60 @@
        "SU.1-2.1.2"
       ]
      }
+    },
+    {
+     "point": "2:family-relationships",
+     "types": [
+      "G2-362"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.1.1.5"
+      ],
+      "nw": [
+       "SU.1.3.s1"
+      ]
+     }
+    },
+    {
+     "point": "1:family-celebrations-traditions",
+     "types": [
+      "G2-910"
+     ],
+     "cites": {
+      "nw": [
+       "SU.1.3.s1"
+      ],
+      "by": [
+       "HSU1/2.4.1.3"
+      ]
+     }
+    },
+    {
+     "point": "1:how-families-meet-needs",
+     "types": [
+      "G1-846"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.1.2.2"
+      ],
+      "nw": [
+       "SU.1.2.s1"
+      ]
+     }
+    },
+    {
+     "point": "1:saving-goal",
+     "types": [
+      "G2-915"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.1.2.3",
+       "HSU1/2.1.2.i3"
+      ]
+     }
     }
    ]
   },
@@ -4664,8 +5376,8 @@
    "subject": "sachunterricht",
    "title": "Unser Ort: Pläne und Wege",
    "metaTitle": "Unser Ort: Pläne und Wege – Sachunterricht Klasse 2",
-   "metaDescription": "Vier Wochen Sachunterricht Klasse 2: 4 Stunden zu Plänen von oben, zu Dorf und Stadt, zum sicheren Busfahren und zum Rollerparcours auf dem Schulhof.",
-   "weeks": 4,
+   "metaDescription": "Sechs Wochen Sachunterricht Klasse 2: 4 Stunden zu Plänen von oben, zu Dorf und Stadt, zum sicheren Busfahren und zum Rollerparcours auf dem Schulhof.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "K:birds-eye-view",
@@ -4745,6 +5457,64 @@
        "HSU1/2.5.3.4"
       ]
      }
+    },
+    {
+     "point": "2:map-key-route",
+     "types": [
+      "G2-833"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.5.1.5"
+      ],
+      "nw": [
+       "SU.4.1.s1",
+       "SU.4.1.s2"
+      ]
+     }
+    },
+    {
+     "point": "2:places-change",
+     "types": [
+      "G2-618"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.5.2.1",
+       "HSU1/2.4.2.3"
+      ]
+     }
+    },
+    {
+     "point": "2:natural-cultural-landscape",
+     "types": [
+      "G2-753"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.5.2.i1",
+       "HSU1/2.5.1.1"
+      ],
+      "nw": [
+       "SU.4.2.s1"
+      ]
+     }
+    },
+    {
+     "point": "2:road-signs",
+     "types": [
+      "G2-360",
+      "G2-361"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.5.3.3",
+       "HSU1/2.5.3.i3"
+      ],
+      "nw": [
+       "SU.4.3.s2"
+      ]
+     }
     }
    ]
   },
@@ -4756,8 +5526,8 @@
    "subject": "sachunterricht",
    "title": "Luft, Wind und Wetter",
    "metaTitle": "Luft, Wind und Wetter – Sachunterricht Klasse 2",
-   "metaDescription": "Vier Wochen Sachunterricht Klasse 2: 4 Stunden zu Luftversuchen, zur Windbeobachtung, zum Thermometer und zum Verhalten bei Gewitter, Hitze und Glätte.",
-   "weeks": 4,
+   "metaDescription": "Fünf Wochen Sachunterricht Klasse 2: 4 Stunden zu Luftversuchen, zur Windbeobachtung, zum Thermometer und zum Verhalten bei Gewitter, Hitze und Glätte.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "2:air-takes-space",
@@ -4826,6 +5596,33 @@
        "SU.1-2.4.4"
       ]
      }
+    },
+    {
+     "point": "2:clean-air",
+     "types": [
+      "G2-900"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.3.3.2",
+       "HSU1/2.3.3.i2"
+      ]
+     }
+    },
+    {
+     "point": "2:sun-heat-cold",
+     "types": [
+      "G2-612"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.3.3.4"
+      ],
+      "sn": [
+       "SU.1-2.4.4",
+       "SU.1-2.2.1.1"
+      ]
+     }
     }
    ]
   },
@@ -4837,8 +5634,8 @@
    "subject": "sachunterricht",
    "title": "Feuer, Notruf 112 und Berufe",
    "metaTitle": "Feuer, Notruf 112 und Berufe – Sachunterricht Klasse 2",
-   "metaDescription": "Vier Wochen Sachunterricht Klasse 2: 4 Stunden zu Nutzen und Gefahr des Feuers, zum Brandschutz in der Schule, zum Notruf 112 und zu Berufen in unserem Ort.",
-   "weeks": 4,
+   "metaDescription": "Sechs Wochen Sachunterricht Klasse 2: 4 Stunden zu Nutzen und Gefahr des Feuers, zum Brandschutz in der Schule, zum Notruf 112 und zu Berufen in unserem Ort.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "2:fire-useful-dangerous",
@@ -4901,6 +5698,46 @@
       ],
       "by": [
        "HSU1/2.6.1.3"
+      ]
+     }
+    },
+    {
+     "point": "2:tools-and-skills",
+     "types": [
+      "G2-627"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.6.1.3"
+      ],
+      "nw": [
+       "SU.5.3.s2"
+      ]
+     }
+    },
+    {
+     "point": "1:jobs-earning-money",
+     "types": [
+      "G1-667"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.6.1.3"
+      ],
+      "nw": [
+       "SU.5.3.s1"
+      ]
+     }
+    },
+    {
+     "point": "2:stop-think-choose",
+     "types": [
+      "G2-611"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.2.5.1",
+       "SU.1-2.2.5.2"
       ]
      }
     }
@@ -4981,6 +5818,20 @@
        "HSU1/2.3.2.1"
       ]
      }
+    },
+    {
+     "point": "2:moon-phases",
+     "types": [
+      "G2-367"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.4.1.2"
+      ],
+      "nw": [
+       "SU.6.1.s1"
+      ]
+     }
     }
    ]
   },
@@ -4992,8 +5843,8 @@
    "subject": "sachunterricht",
    "title": "Wasser und andere Stoffe untersuchen",
    "metaTitle": "Wasser und Stoffe untersuchen – Sachunterricht Klasse 2",
-   "metaDescription": "Vier Wochen Sachunterricht Klasse 2: 4 Stunden zu Versuchen mit Wasser, zum Lösen von Stoffen, zum Prüfen von Materialien und zu gefährlichen Flüssigkeiten.",
-   "weeks": 4,
+   "metaDescription": "Fünf Wochen Sachunterricht Klasse 2: 4 Stunden zu Versuchen mit Wasser, zum Lösen von Stoffen, zum Prüfen von Materialien und zu gefährlichen Flüssigkeiten.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "2:water-is-liquid",
@@ -5057,6 +5908,34 @@
       "sn": [
        "SU.1-2.4.6",
        "SU.1-2.2.5"
+      ]
+     }
+    },
+    {
+     "point": "2:filter-water",
+     "types": [
+      "G2-745"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.2.s2"
+      ],
+      "sn": [
+       "SU.1-2.4.7"
+      ]
+     }
+    },
+    {
+     "point": "2:evaporation-diary",
+     "types": [
+      "G2-744"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.2.s2"
+      ],
+      "by": [
+       "HSU1/2.3.2.1"
       ]
      }
     }
@@ -5140,6 +6019,21 @@
        "HSU1/2.5.2.2"
       ]
      }
+    },
+    {
+     "point": "2:reduce-reuse-recycle-replant",
+     "types": [
+      "G2-885"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.3.2.2",
+       "HSU1/2.5.2.i2"
+      ],
+      "nw": [
+       "SU.4.2.s3"
+      ]
+     }
     }
    ]
   },
@@ -5151,8 +6045,8 @@
    "subject": "sachunterricht",
    "title": "Wiese und Hecke: Pflanzen und Tiere",
    "metaTitle": "Wiese und Hecke – Sachunterricht Klasse 2",
-   "metaDescription": "Vier Wochen Sachunterricht Klasse 2: 4 Stunden zu Wiesen- und Giftpflanzen, zu Tieren in Wiese und Hecke, zu Nahrungsketten und zur Ausbreitung von Samen.",
-   "weeks": 4,
+   "metaDescription": "Sechs Wochen Sachunterricht Klasse 2: 4 Stunden zu Wiesen- und Giftpflanzen, zu Tieren in Wiese und Hecke, zu Nahrungsketten und zur Ausbreitung von Samen.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "2:meadow-plants",
@@ -5222,6 +6116,47 @@
        "SU.1-2.3.3"
       ]
      }
+    },
+    {
+     "point": "2:small-animals-in-the-grass",
+     "types": [
+      "G2-743"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.3.5.2"
+      ],
+      "by": [
+       "HSU1/2.3.1.1"
+      ]
+     }
+    },
+    {
+     "point": "2:schoolyard-survey",
+     "types": [
+      "G2-602"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.3.1.1"
+      ],
+      "nw": [
+       "SU.3.1.s3"
+      ]
+     }
+    },
+    {
+     "point": "2:food-chains",
+     "id": "2:food-chains#pflanze-schnecke-amsel-eine",
+     "types": [
+      "G2-856"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.3.1.i3",
+       "HSU1/2.3.1.4"
+      ]
+     }
     }
    ]
   },
@@ -5233,8 +6168,8 @@
    "subject": "sachunterricht",
    "title": "Werkzeuge, Türme und Fahrzeuge",
    "metaTitle": "Werkzeuge, Türme und Fahrzeuge – Sachunterricht Klasse 2",
-   "metaDescription": "Vier Wochen Sachunterricht Klasse 2: 4 Stunden zum sicheren Umgang mit Werkzeug, zu stabilen Türmen, zu Fahrzeugen, die rollen, und zum Bauen nach Plan.",
-   "weeks": 4,
+   "metaDescription": "Fünf Wochen Sachunterricht Klasse 2: 4 Stunden zum sicheren Umgang mit Werkzeug, zu stabilen Türmen, zu Fahrzeugen, die rollen, und zum Bauen nach Plan.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "2:tool-safety",
@@ -5302,6 +6237,33 @@
        "HSU1/2.6.2.4"
       ]
      }
+    },
+    {
+     "point": "2:pushes-change-shape-motion",
+     "types": [
+      "G2-858"
+     ],
+     "cites": {
+      "nw": [
+       "SU.5.1.s1"
+      ],
+      "by": [
+       "HSU1/2.6.2.2"
+      ]
+     }
+    },
+    {
+     "point": "2:famous-buildings",
+     "types": [
+      "G2-901"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.6.2.4",
+       "HSU1/2.6.2.i4",
+       "HSU1/2.4.1.i3"
+      ]
+     }
     }
    ]
   },
@@ -5313,8 +6275,8 @@
    "subject": "sachunterricht",
    "title": "Kinderrechte, Mitbestimmung und Medien",
    "metaTitle": "Kinderrechte und Mitbestimmung – Sachunterricht Klasse 3",
-   "metaDescription": "Vier Wochen Sachunterricht Klasse 3: 4 Stunden zu Kinderrechten, zu Wahlen in Klasse und Gemeinde, zu Festen verschiedener Religionen und zu sicheren Medien.",
-   "weeks": 4,
+   "metaDescription": "Sechs Wochen Sachunterricht Klasse 3: 4 Stunden zu Kinderrechten, zu Wahlen in Klasse und Gemeinde, zu Festen verschiedener Religionen und zu sicheren Medien.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "3:childrens-rights",
@@ -5396,6 +6358,60 @@
        "SU.3.1.3"
       ]
      }
+    },
+    {
+     "point": "3:deciding-together",
+     "types": [
+      "G3-629"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.1.1.3"
+      ],
+      "nw": [
+       "SU.1.1.k1"
+      ]
+     }
+    },
+    {
+     "point": "2:majority-decides-vote",
+     "types": [
+      "G2-747"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.1.1.i1",
+       "HSU3/4.1.1.3"
+      ],
+      "nw": [
+       "SU.1.1.k3"
+      ]
+     }
+    },
+    {
+     "point": "3:civic-virtues",
+     "types": [
+      "G3-612"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.1.1.2"
+      ]
+     }
+    },
+    {
+     "point": "2:equal-worth",
+     "types": [
+      "G2-748"
+     ],
+     "cites": {
+      "nw": [
+       "SU.1.3.k3"
+      ],
+      "by": [
+       "HSU3/4.1.1.8"
+      ]
+     }
     }
    ]
   },
@@ -5473,6 +6489,18 @@
        "HSU3/4.3.1.5"
       ]
      }
+    },
+    {
+     "point": "2:forest-species-hunt",
+     "types": [
+      "G2-742"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.3.1.1",
+       "HSU3/4.3.1.i1"
+      ]
+     }
     }
    ]
   },
@@ -5484,8 +6512,8 @@
    "subject": "sachunterricht",
    "title": "Vom Korn zum Brot: Getreide und Kartoffel",
    "metaTitle": "Vom Korn zum Brot – Sachunterricht Klasse 3",
-   "metaDescription": "Vier Wochen Sachunterricht Klasse 3: 4 Stunden zu den Getreidearten, zum Weg vom Korn zum Brot, zur Kartoffelpflanze und zur Herkunft unserer Lebensmittel.",
-   "weeks": 4,
+   "metaDescription": "Sechs Wochen Sachunterricht Klasse 3: 4 Stunden zu den Getreidearten, zum Weg vom Korn zum Brot, zur Kartoffelpflanze und zur Herkunft unserer Lebensmittel.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "3:grain-types",
@@ -5558,6 +6586,58 @@
        "SU.1.2.k2"
       ]
      }
+    },
+    {
+     "point": "3:production-and-price",
+     "types": [
+      "G3-867"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.3.1.8",
+       "HSU3/4.3.1.7"
+      ]
+     }
+    },
+    {
+     "point": "3:food-waste",
+     "types": [
+      "G3-868"
+     ],
+     "cites": {
+      "sn": [
+       "SU.3.3.2"
+      ],
+      "by": [
+       "HSU3/4.3.1.9"
+      ]
+     }
+    },
+    {
+     "point": "3:potato",
+     "types": [
+      "G3-869"
+     ],
+     "cites": {
+      "sn": [
+       "SU.3.3.1.3"
+      ],
+      "by": [
+       "HSU3/4.3.1.7"
+      ]
+     }
+    },
+    {
+     "point": "2:resource-to-product",
+     "types": [
+      "G2-837"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.6.1.3",
+       "HSU3/4.3.1.7"
+      ]
+     }
     }
    ]
   },
@@ -5569,8 +6649,8 @@
    "subject": "sachunterricht",
    "title": "Wasser: fest, flüssig, gasförmig",
    "metaTitle": "Wasser: fest, flüssig, gasförmig – Sachunterricht Klasse 3",
-   "metaDescription": "Vier Wochen Sachunterricht Klasse 3: 4 Stunden zu Eis, Wasser und Wasserdampf, zum Wasserkreislauf, zum Schwimmen und Sinken und zum Wassersparen.",
-   "weeks": 4,
+   "metaDescription": "Fünf Wochen Sachunterricht Klasse 3: 4 Stunden zu Eis, Wasser und Wasserdampf, zum Wasserkreislauf, zum Schwimmen und Sinken und zum Wassersparen.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "3:changes-of-state",
@@ -5643,6 +6723,32 @@
        "SU.2.1.k1"
       ]
      }
+    },
+    {
+     "point": "3:states-of-matter-changes",
+     "types": [
+      "G3-919"
+     ],
+     "cites": {
+      "sn": [
+       "SU.3.4.2.1"
+      ],
+      "nw": [
+       "SU.3.2.k1"
+      ]
+     }
+    },
+    {
+     "point": "3:water-pollution",
+     "types": [
+      "G3-886"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.3.3.4",
+       "HSU3/4.3.3.i3"
+      ]
+     }
     }
    ]
   },
@@ -5654,8 +6760,8 @@
    "subject": "sachunterricht",
    "title": "Magnete und elektrischer Strom",
    "metaTitle": "Magnete und Stromkreis – Sachunterricht Klasse 3",
-   "metaDescription": "Vier Wochen Sachunterricht Klasse 3: 4 Stunden zu Polen und Kraft von Magneten, zum einfachen Stromkreis, zum sicheren Umgang mit Strom und zum Energiesparen.",
-   "weeks": 4,
+   "metaDescription": "Sechs Wochen Sachunterricht Klasse 3: 4 Stunden zu Polen und Kraft von Magneten, zum einfachen Stromkreis, zum sicheren Umgang mit Strom und zum Energiesparen.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "3:magnet-poles",
@@ -5722,6 +6828,40 @@
        "HSU3/4.3.2.6"
       ]
      }
+    },
+    {
+     "point": "3:magnet-distance",
+     "types": [
+      "G3-863"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.2.k5",
+       "SU.3.2.s3"
+      ]
+     }
+    },
+    {
+     "point": "3:static-electricity",
+     "types": [
+      "G3-584"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.2.k5"
+      ]
+     }
+    },
+    {
+     "point": "3:energy-all-around",
+     "types": [
+      "G3-920"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.3.2.3"
+      ]
+     }
     }
    ]
   },
@@ -5733,8 +6873,8 @@
    "subject": "sachunterricht",
    "title": "Gesund bleiben: Sinne, Erste Hilfe, Grenzen",
    "metaTitle": "Gesund bleiben und Erste Hilfe – Sachunterricht Klasse 3",
-   "metaDescription": "Vier Wochen Sachunterricht Klasse 3: 4 Stunden zum Auge, zum Schutz vor Lärm, Sonne und Drogen, zur ersten Hilfe und zu guten und schlechten Geheimnissen.",
-   "weeks": 4,
+   "metaDescription": "Sechs Wochen Sachunterricht Klasse 3: 4 Stunden zum Auge, zum Schutz vor Lärm, Sonne und Drogen, zur ersten Hilfe und zu guten und schlechten Geheimnissen.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "3:the-eye",
@@ -5807,6 +6947,58 @@
        "SU.2.2.k5"
       ]
      }
+    },
+    {
+     "point": "3:sleep-screens-play",
+     "id": "3:sleep-screens-play#schlafen-bildschirm-bewegung",
+     "types": [
+      "G3-604"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.2.2.4",
+       "HSU3/4.2.2.i3",
+       "HSU1/2.2.2.3"
+      ]
+     }
+    },
+    {
+     "point": "3:big-feelings",
+     "types": [
+      "G3-609"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.2.2.1"
+      ]
+     }
+    },
+    {
+     "point": "3:first-aid-small-injuries",
+     "types": [
+      "G3-887"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.2.1.i4",
+       "HSU3/4.2.1.5"
+      ]
+     }
+    },
+    {
+     "point": "3:every-child-deserves-care",
+     "types": [
+      "G3-881"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.2.1.i1",
+       "HSU3/4.2.2.i1"
+      ],
+      "nw": [
+       "SU.2.2.k5"
+      ]
+     }
     }
    ]
   },
@@ -5818,8 +7010,8 @@
    "subject": "sachunterricht",
    "title": "Orientierung: Himmelsrichtungen, Karten und Verkehr",
    "metaTitle": "Himmelsrichtungen und Karten – Sachunterricht Klasse 3",
-   "metaDescription": "Vier Wochen Sachunterricht Klasse 3: 5 Stunden zu Kompass und Himmelsrichtungen, zu Legende und Maßstab, zu Ort, Land und Europa und zum Fahrrad im Verkehr.",
-   "weeks": 4,
+   "metaDescription": "Sechs Wochen Sachunterricht Klasse 3: 5 Stunden zu Kompass und Himmelsrichtungen, zu Legende und Maßstab, zu Ort, Land und Europa und zum Fahrrad im Verkehr.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "2:cardinal-directions",
@@ -5917,6 +7109,35 @@
        "SU.4.3.k2"
       ]
      }
+    },
+    {
+     "point": "3:grid-map",
+     "types": [
+      "G3-616"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.5.1.2"
+      ],
+      "nw": [
+       "SU.4.1.k1"
+      ]
+     }
+    },
+    {
+     "point": "3:map-types",
+     "types": [
+      "G3-888"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.5.1.i2",
+       "HSU3/4.5.1.3"
+      ],
+      "sn": [
+       "SU.3.5.2"
+      ]
+     }
     }
    ]
   },
@@ -5928,8 +7149,8 @@
    "subject": "sachunterricht",
    "title": "Früher und heute: Zeit und Geschichte",
    "metaTitle": "Früher und heute: Steinzeit – Sachunterricht Klasse 3",
-   "metaDescription": "Vier Wochen Sachunterricht Klasse 3: 4 Stunden zur Zeitleiste mit Jahrzehnten, zum Leben in der Steinzeit, zu Spuren der Vergangenheit und zu Erfindungen.",
-   "weeks": 4,
+   "metaDescription": "Fünf Wochen Sachunterricht Klasse 3: 4 Stunden zur Zeitleiste mit Jahrzehnten, zum Leben in der Steinzeit, zu Spuren der Vergangenheit und zu Erfindungen.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "3:timeline-decades",
@@ -6006,6 +7227,34 @@
        "SU.5.2.k2"
       ]
      }
+    },
+    {
+     "point": "3:double-timeline",
+     "types": [
+      "G3-860"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.4.1.i1"
+      ],
+      "nw": [
+       "SU.6.1.k1"
+      ]
+     }
+    },
+    {
+     "point": "3:then-and-now",
+     "types": [
+      "G3-626"
+     ],
+     "cites": {
+      "sn": [
+       "SU.3.1.2"
+      ],
+      "nw": [
+       "SU.6.2.k1"
+      ]
+     }
     }
    ]
   },
@@ -6018,7 +7267,7 @@
    "title": "Oben, unten, links und rechts",
    "metaTitle": "Mathe Vorschule: Oben, unten, links und rechts | Einheit",
    "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder üben auf, unter, neben, oben, Mitte, unten, innen, außen, links und rechts und suchen Gleiches in einem Bild.",
-   "weeks": 4,
+   "weeks": 3,
    "lessons": [
     {
      "point": "K:position-words",
@@ -6065,7 +7314,7 @@
    "title": "Zählen bis 10",
    "metaTitle": "Mathe Vorschule: Zählen bis 10 | Einheit",
    "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder zählen Dinge einzeln ab, erkennen kleine Mengen auf einen Blick, ordnen Mengen Zahlen zu und füllen das Zehnerfeld.",
-   "weeks": 5,
+   "weeks": 3,
    "lessons": [
     {
      "point": "K:one-to-one",
@@ -6193,7 +7442,7 @@
    "title": "Zahlen bis 10 kennen",
    "metaTitle": "Mathe Vorschule: Zahlen bis 10 kennen | Einheit",
    "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder spuren Ziffern nach, malen nach Zahlen, verbinden Punkte bis 10, ergänzen die Zahlenreihe und zählen rückwärts.",
-   "weeks": 4,
+   "weeks": 3,
    "lessons": [
     {
      "point": "K:numeral-formation",
@@ -6251,7 +7500,7 @@
    "title": "Mehr, weniger, gleich viele",
    "metaTitle": "Mathe Vorschule: Mengen vergleichen bis 10 | Einheit",
    "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder bilden Paare, vergleichen Mengen, finden gleich viele, auch wenn sie anders liegen, und finden eins mehr, eins weniger.",
-   "weeks": 4,
+   "weeks": 3,
    "lessons": [
     {
      "point": "K:compare-groups",
@@ -6297,7 +7546,7 @@
    "title": "Formen entdecken",
    "metaTitle": "Mathe Vorschule: Formen und Körper entdecken | Einheit",
    "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder benennen Formen, finden sie in der Umwelt, zählen Seiten, erkennen Körper, legen Tangram und erkennen Spiegelbilder.",
-   "weeks": 5,
+   "weeks": 3,
    "lessons": [
     {
      "point": "K:shape-naming",
@@ -6351,7 +7600,7 @@
    "title": "Muster und Reihenfolgen",
    "metaTitle": "Mathe Vorschule: Muster und Reihenfolgen | Einheit",
    "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder setzen Bilder-, Groß-klein- und Auf-und-ab-Muster fort und sagen, wer Erster, Zweiter oder Dritter ist.",
-   "weeks": 4,
+   "weeks": 3,
    "lessons": [
     {
      "point": "K:patterns",
@@ -6462,7 +7711,7 @@
    "title": "Genau hinschauen",
    "metaTitle": "Logisches Denken Vorschule: Genau hinschauen",
    "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder finden Paare, Unterschiede und was fehlt, ordnen Schatten zu, lösen Labyrinthe und zeichnen Gitterbilder ab.",
-   "weeks": 4,
+   "weeks": 3,
    "lessons": [
     {
      "point": "K:same-different-visual",
@@ -6546,6 +7795,13 @@
      "types": [
       "G1-349"
      ]
+    },
+    {
+     "point": "1:picture-sudoku",
+     "id": "1:picture-sudoku#teach-picture-sudoku",
+     "types": [
+      "G1-158"
+     ]
     }
    ]
   },
@@ -6558,7 +7814,7 @@
    "title": "Knobeln und Begründen",
    "metaTitle": "Logisches Denken Klasse 2: Knobeln und Begründen",
    "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder finden und beschreiben Unterschiede, suchen den kürzesten Weg und lösen Logicals mit Bildhinweisen und mit drei Hinweisen.",
-   "weeks": 3,
+   "weeks": 2,
    "lessons": [
     {
      "point": "2:find-differences",
@@ -6599,7 +7855,7 @@
    "title": "Logik-Werkstatt",
    "metaTitle": "Logisches Denken Klasse 3: Logik-Werkstatt",
    "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder sortieren mit zwei Kreisen und lösen Logicals mit Entweder-oder-Hinweisen, mit sechs Hinweisen und mit zwei Merkmalen.",
-   "weeks": 3,
+   "weeks": 2,
    "lessons": [
     {
      "point": "3:two-attribute-sort",
@@ -7081,7 +8337,7 @@
    "title": "Anlaute und Laute hören",
    "metaTitle": "Vorschule Deutsch: Anlaute und Laute hören | Einheit",
    "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder hören Anlaute, finden den Laut im Wort, verbinden Anlaut und Rest und zählen und legen die Laute eines Wortes.",
-   "weeks": 4,
+   "weeks": 3,
    "lessons": [
     {
      "point": "K:beginning-sounds",
@@ -7339,6 +8595,13 @@
      ]
     },
     {
+     "point": "K:books-screens-sounds",
+     "id": "K:books-screens-sounds#meine-lieblingsmedien",
+     "types": [
+      "K-788"
+     ]
+    },
+    {
      "point": "K:posters-persuade",
      "types": [
       "K-949"
@@ -7398,7 +8661,7 @@
    "title": "Ich und die anderen: Gefühle und Freundschaft",
    "metaTitle": "Sachthemen Vorschule: Gefühle und Freundschaft | Einheit",
    "metaDescription": "{L} Angebote in {W} Wochen: Kinder benennen Gefühle, finden Wege zur Ruhe, sagen, was sie können, und üben freundliche Worte und neue Freundschaften.",
-   "weeks": 3,
+   "weeks": 6,
    "lessons": [
     {
      "point": "K:feelings",
@@ -7519,7 +8782,7 @@
    "title": "Unser Kindergarten: Regeln, Helfer und Räume",
    "metaTitle": "Sachthemen Vorschule: Regeln, Helfer, Räume | Einheit",
    "metaDescription": "{L} Angebote in {W} Wochen: Kinder vereinbaren Gruppenregeln, teilen und wechseln sich ab, lernen die Helfer im Haus kennen und lesen einen Plan der Kita.",
-   "weeks": 2,
+   "weeks": 6,
    "lessons": [
     {
      "point": "K:kita-group-rules",
@@ -7533,6 +8796,18 @@
       ],
       "sn": [
        "SBP.2.2.3.4"
+      ]
+     }
+    },
+    {
+     "point": "K:picture-signs-for-order",
+     "id": "K:picture-signs-for-order#ordnung-mit-bildzeichen",
+     "types": [
+      "K-782"
+     ],
+     "cites": {
+      "nw": [
+       "BG.7.5.6"
       ]
      }
     },
@@ -7588,6 +8863,18 @@
      }
     },
     {
+     "point": "K:birds-eye-view",
+     "id": "K:birds-eye-view#schatzkarte-von-oben",
+     "types": [
+      "K-783"
+     ],
+     "cites": {
+      "nw": [
+       "BG.7.3.5"
+      ]
+     }
+    },
+    {
      "point": "K:places-on-the-school-map",
      "types": [
       "K-981"
@@ -7609,7 +8896,7 @@
    "title": "Herbst: Blätter, Früchte und Tiere",
    "metaTitle": "Sachthemen Vorschule: Herbst entdecken | Einheit",
    "metaDescription": "{L} Angebote in {W} Wochen: Kinder sammeln Herbstfunde, kennen die Jahreszeiten, beobachten einen Baum und erfahren, wie Tiere sich auf den Winter einstellen.",
-   "weeks": 2,
+   "weeks": 4,
    "lessons": [
     {
      "point": "K:autumn-finds-sort",
@@ -7692,7 +8979,7 @@
    "title": "Meine Familie und unsere Feste",
    "metaTitle": "Sachthemen Vorschule: Familie und Feste | Einheit",
    "metaDescription": "{L} Angebote in {W} Wochen: Kinder erzählen von ihrer Familie, sehen, dass Familien verschieden sind, vergleichen früher und heute und lernen Feste kennen.",
-   "weeks": 2,
+   "weeks": 5,
    "lessons": [
     {
      "point": "K:family",
@@ -7755,6 +9042,19 @@
        "SBP.A.2"
       ]
      }
+    },
+    {
+     "point": "K:special-places-of-faith",
+     "id": "K:special-places-of-faith#besondere-orte",
+     "types": [
+      "K-780"
+     ],
+     "cites": {
+      "nw": [
+       "BG.6.6.1",
+       "BG.6.2.2"
+      ]
+     }
     }
    ]
   },
@@ -7767,7 +9067,7 @@
    "title": "Fair teilen, wünschen und mitbestimmen",
    "metaTitle": "Sachthemen Vorschule: fair teilen, mitbestimmen",
    "metaDescription": "{L} Angebote in {W} Wochen: Kinder trennen Wünsche von Bedürfnissen, spielen Bäckerei, lösen Streit, stimmen in der Kinderkonferenz ab und kennen ihre Rechte.",
-   "weeks": 3,
+   "weeks": 7,
    "lessons": [
     {
      "point": "K:how-needs-and-wants-are-met",
@@ -7860,6 +9160,18 @@
      }
     },
     {
+     "point": "K:helping-others",
+     "id": "K:helping-others#wir-helfen-anderen",
+     "types": [
+      "K-786"
+     ],
+     "cites": {
+      "nw": [
+       "BG.6.4.4"
+      ]
+     }
+    },
+    {
      "point": "K:rights-of-every-child",
      "types": [
       "K-751"
@@ -7884,7 +9196,7 @@
    "title": "Wetter, Winter, Tag und Nacht",
    "metaTitle": "Sachthemen Vorschule: Wetter, Tag und Nacht",
    "metaDescription": "{L} Angebote in {W} Wochen: Kinder beobachten das Wetter, messen Regen, ziehen sich passend an, lassen Schnee schmelzen und erforschen Licht und Schatten.",
-   "weeks": 3,
+   "weeks": 6,
    "lessons": [
     {
      "point": "K:weather-temperature",
@@ -7997,7 +9309,7 @@
    "title": "Mein Körper: Sinne und Sauberkeit",
    "metaTitle": "Sachthemen Vorschule: Körper, Sinne, Hygiene | Einheit",
    "metaDescription": "{L} Angebote in {W} Wochen: Kinder benennen Körperteile und Sinne, erfahren, was der Körper braucht, waschen Hände, putzen Zähne und schützen sich vor Keimen.",
-   "weeks": 3,
+   "weeks": 7,
    "lessons": [
     {
      "point": "K:five-senses",
@@ -8134,7 +9446,7 @@
    "title": "Essen und Trinken",
    "metaTitle": "Sachthemen Vorschule: Essen und Trinken | Einheit",
    "metaDescription": "{L} Angebote in {W} Wochen: Kinder lernen, welches Essen beim Wachsen hilft, trinken Wasser, bereiten ein Frühstück zu und wählen eine gute Gewohnheit.",
-   "weeks": 2,
+   "weeks": 4,
    "lessons": [
     {
      "point": "K:foods-that-help-me-grow",
@@ -8191,7 +9503,7 @@
    "title": "Sicher und stark",
    "metaTitle": "Sachthemen Vorschule: sicher und stark | Einheit",
    "metaDescription": "{L} Angebote in {W} Wochen: Kinder kennen ihre Vertrauenspersonen, meiden Gefährliches, achten auf Allergien, sagen Stopp und holen Hilfe über den Notruf 112.",
-   "weeks": 2,
+   "weeks": 6,
    "lessons": [
     {
      "point": "K:trusted-adults",
@@ -8295,7 +9607,7 @@
    "title": "Tiere und ihr Zuhause",
    "metaTitle": "Sachthemen Vorschule: Tiere und ihr Zuhause | Einheit",
    "metaDescription": "{L} Angebote in {W} Wochen: Kinder ordnen Haus-, Bauernhof- und Wildtiere, finden Tierwohnungen, erfahren, was Tiere fressen, und gehen achtsam mit Tieren um.",
-   "weeks": 2,
+   "weeks": 5,
    "lessons": [
     {
      "point": "K:animal-groups-homes",
@@ -8393,7 +9705,7 @@
    "title": "Frühling im Garten",
    "metaTitle": "Sachthemen Vorschule: Frühling im Garten | Einheit",
    "metaDescription": "{L} Angebote in {W} Wochen: Kinder säen im Kita-Beet, führen ein Bohnen-Tagebuch, entdecken kleine Tiere im Garten und trennen Lebendiges von Nicht-Lebendigem.",
-   "weeks": 2,
+   "weeks": 4,
    "lessons": [
     {
      "point": "K:kita-garden",
@@ -8460,7 +9772,7 @@
    "title": "Kleine Forscher: schieben, ziehen, rollen",
    "metaTitle": "Sachthemen Vorschule: schieben, ziehen, rollen | Einheit",
    "metaDescription": "{L} Angebote in {W} Wochen: Kinder forschen sicher mit Lupe und Waage, hören einander zu, schieben und ziehen, lassen Bälle über Rampen rollen, testen Magnete.",
-   "weeks": 3,
+   "weeks": 7,
    "lessons": [
     {
      "point": "K:safe-scientists",
@@ -8584,7 +9896,7 @@
    "title": "Schwimmen, sinken, Boote bauen",
    "metaTitle": "Sachthemen Vorschule: schwimmen, sinken, Boote | Einheit",
    "metaDescription": "{L} Angebote in {W} Wochen: Kinder testen, was schwimmt und was sinkt, überlegen, was ein Boot für den Teddy können muss, planen und bauen es und testen es.",
-   "weeks": 2,
+   "weeks": 4,
    "lessons": [
     {
      "point": "K:sink-float",
@@ -8660,7 +9972,7 @@
    "title": "Sonne, Steine und unsere Erde",
    "metaTitle": "Sachthemen Vorschule: Sonne, Steine, Erde | Einheit",
    "metaDescription": "{L} Angebote in {W} Wochen: Kinder spüren, wo die Sonne wärmt, bauen Schatten, untersuchen Steine, trennen Müll und unterscheiden Natur von Gemachtem.",
-   "weeks": 2,
+   "weeks": 6,
    "lessons": [
     {
      "point": "K:sun-warms",
@@ -8735,6 +10047,18 @@
        "BG.9.3.1"
       ]
      }
+    },
+    {
+     "point": "K:good-for-tomorrow",
+     "id": "K:good-for-tomorrow#gut-fuer-morgen",
+     "types": [
+      "K-778"
+     ],
+     "cites": {
+      "sn": [
+       "SBP.2.5.3.2"
+      ]
+     }
     }
    ]
   },
@@ -8747,7 +10071,7 @@
    "title": "Bauen, erfinden, reparieren",
    "metaTitle": "Sachthemen Vorschule: bauen und erfinden | Einheit",
    "metaDescription": "{L} Angebote in {W} Wochen: Kinder bauen Türme und Brücken, finden heraus, wozu Alltagsdinge da sind, suchen Geräte mit Strom und reparieren statt wegzuwerfen.",
-   "weeks": 2,
+   "weeks": 7,
    "lessons": [
     {
      "point": "K:build-towers-bridges",
@@ -8765,6 +10089,18 @@
      }
     },
     {
+     "point": "K:plan-count-measure",
+     "id": "K:plan-count-measure#papierkette-messen",
+     "types": [
+      "K-781"
+     ],
+     "cites": {
+      "nw": [
+       "BG.7.2.7"
+      ]
+     }
+    },
+    {
      "point": "K:what-things-are-for",
      "types": [
       "K-748"
@@ -8772,6 +10108,18 @@
      "cites": {
       "sn": [
        "SBP.2.5.3.3"
+      ]
+     }
+    },
+    {
+     "point": "K:build-instruments",
+     "id": "K:build-instruments#instrumente-bauen",
+     "types": [
+      "K-784"
+     ],
+     "cites": {
+      "nw": [
+       "BG.8.4.3"
       ]
      }
     },
@@ -8812,6 +10160,18 @@
      }
     },
     {
+     "point": "K:what-to-share-online",
+     "id": "K:what-to-share-online#erst-fragen",
+     "types": [
+      "K-787"
+     ],
+     "cites": {
+      "nw": [
+       "BG.10.2.6"
+      ]
+     }
+    },
+    {
      "point": "K:screen-feels-bad-get-help",
      "types": [
       "K-854"
@@ -8834,7 +10194,7 @@
    "title": "Unterwegs in unserem Ort",
    "metaTitle": "Sachthemen Vorschule: unterwegs im Ort | Einheit",
    "metaDescription": "{L} Angebote in {W} Wochen: Kinder lesen den Plan ihres Viertels, üben den Schulweg zu Fuß, kennen Gurt und Helm, ihre Adresse und Fahrzeuge aller Art.",
-   "weeks": 3,
+   "weeks": 8,
    "lessons": [
     {
      "point": "K:neighborhood-map",
@@ -8918,6 +10278,18 @@
      }
     },
     {
+     "point": "K:town-and-country",
+     "id": "K:town-and-country#stadt-oder-land",
+     "types": [
+      "K-777"
+     ],
+     "cites": {
+      "nw": [
+       "BG.9.4.1"
+      ]
+     }
+    },
+    {
      "point": "K:land-and-water",
      "types": [
       "K-980"
@@ -8950,7 +10322,7 @@
    "title": "Genau hinhören: Laute, Reime und Silben",
    "metaTitle": "Deutsch Klasse 1: Laute, Reime, Silben | Unterrichtseinheit",
    "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder schreiben An-, In- und Auslaute, ergänzen und erfinden Reime, ordnen Silben und lesen und schreiben Silbenwörter.",
-   "weeks": 3,
+   "weeks": 4,
    "lessons": [
     {
      "point": "K:sound-position",
@@ -9010,7 +10382,7 @@
    "title": "Lesen üben: Lesehefte, Leseaufträge und Sätze",
    "metaTitle": "Deutsch Klasse 1: Lesen üben | Unterrichtseinheit",
    "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder lesen kleine Lesehefte, prüfen Sätze auf richtig oder falsch, setzen Wörter und Fragewörter ein und ordnen Schüttelsätze.",
-   "weeks": 3,
+   "weeks": 4,
    "lessons": [
     {
      "point": "K:read-decodable-text",
@@ -9027,6 +10399,13 @@
      "types": [
       "G1-341",
       "G1-308"
+     ]
+    },
+    {
+     "point": "K:spell-first-words",
+     "id": "K:spell-first-words#haeufige-woerter",
+     "types": [
+      "G1-965"
      ]
     },
     {
@@ -9081,6 +10460,13 @@
      ]
     },
     {
+     "point": "2:describe-precisely-with-adjectives",
+     "id": "2:describe-precisely-with-adjectives#genauer-beschreiben",
+     "types": [
+      "G2-983"
+     ]
+    },
+    {
      "point": "2:word-classes",
      "id": "2:word-classes#wortarten-ohne-bilder",
      "types": [
@@ -9109,6 +10495,13 @@
      "types": [
       "G2-892"
      ]
+    },
+    {
+     "point": "3:sentence-parts",
+     "id": "3:sentence-parts#satzglieder-umstellen",
+     "types": [
+      "G3-659"
+     ]
     }
    ]
   },
@@ -9121,7 +10514,7 @@
    "title": "Richtig schreiben: lang oder kurz, Endungen und Wörterbuch",
    "metaTitle": "Deutsch Klasse 2: Richtig schreiben und nachschlagen",
    "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder hören lange und kurze Selbstlaute, schreiben -el, -er und -en, prüfen doppelte Mitlaute und schlagen im Wörterbuch nach.",
-   "weeks": 2,
+   "weeks": 3,
    "lessons": [
     {
      "point": "1:long-or-short-vowel",
@@ -9136,6 +10529,13 @@
      ]
     },
     {
+     "point": "2:hear-r-after-vowel",
+     "id": "2:hear-r-after-vowel#r-nach-vokal",
+     "types": [
+      "G2-984"
+     ]
+    },
+    {
      "point": "2:spelling-rules",
      "id": "2:spelling-rules#welche-schreibweise-stimmt",
      "types": [
@@ -9145,6 +10545,13 @@
      "titles": {
       "G2-324": "Welche Schreibweise stimmt?"
      }
+    },
+    {
+     "point": "K:spell-first-words",
+     "id": "K:spell-first-words#haeufige-woerter-klasse-2",
+     "types": [
+      "G1-965"
+     ]
     },
     {
      "point": "2:check-spelling-in-a-dictionary",
@@ -9178,6 +10585,13 @@
      ]
     },
     {
+     "point": "3:comics-and-picture-books",
+     "id": "3:comics-and-picture-books#fabel-als-comic",
+     "types": [
+      "G3-455"
+     ]
+    },
+    {
      "point": "3:setting-shapes-plot",
      "types": [
       "G3-980"
@@ -9193,6 +10607,3126 @@
      "point": "3:chapter-book-log",
      "types": [
       "G3-982"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dek-dazu-und-weg",
+   "slug": "dazu-und-weg-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "math",
+   "title": "Dazu und weg: zusammen, weiter und übrig",
+   "metaTitle": "Mathe Vorschule: Dazu und weg ohne Rechenzeichen | Einheit",
+   "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder legen Gruppen zusammen, zählen weiter, finden, wie viele übrig sind, und zerlegen kleine Mengen, ohne Rechenzeichen.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:combine-groups",
+     "types": [
+      "K-952"
+     ]
+    },
+    {
+     "point": "K:count-on",
+     "types": [
+      "K-953"
+     ]
+    },
+    {
+     "point": "K:take-away",
+     "types": [
+      "K-954"
+     ]
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#schuettelbox",
+     "types": [
+      "K-273"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "de2-zeit-geld-umwandeln",
+   "slug": "zeit-geld-umwandeln-und-schaetzen-klasse-2",
+   "status": "pilot",
+   "grade": "2",
+   "subject": "math",
+   "title": "Geld und Zeit: umwandeln, schätzen, prüfen",
+   "metaTitle": "Mathe Klasse 2: Geld und Zeit umwandeln und schätzen",
+   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder wandeln Euro und Cent, Stunden und Minuten um, prüfen Preise, Zeiten und Gewichte mit Stützpunkten und messen mit Körpermaßen.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "1:units-give-different-numbers",
+     "types": [
+      "G2-968"
+     ]
+    },
+    {
+     "point": "2:benchmark-quantities",
+     "types": [
+      "G2-969"
+     ]
+    },
+    {
+     "point": "2:convert-money-time-units",
+     "types": [
+      "G2-970"
+     ]
+    },
+    {
+     "point": "2:shopping-money",
+     "id": "2:shopping-money#einkaufen-vier-fragen",
+     "types": [
+      "G2-290"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g3-raum-und-form",
+   "slug": "raum-und-form-netze-ansichten-plaene-klasse-3",
+   "status": "pilot",
+   "grade": "3",
+   "subject": "math",
+   "title": "Raum und Form: Netze, Muster und Pläne",
+   "metaTitle": "Mathe Klasse 3: Würfelnetze, Bandornamente, Lagepläne",
+   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder falten Würfelnetze, kippen Würfel, vergrößern im Gitter, spiegeln, setzen Bandornamente fort und lesen Lagepläne.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "3:frieze-patterns-tilings",
+     "types": [
+      "G3-997"
+     ]
+    },
+    {
+     "point": "3:cube-nets-and-tipping",
+     "types": [
+      "G3-994"
+     ]
+    },
+    {
+     "point": "3:enlarge-reduce-grid",
+     "types": [
+      "G3-995"
+     ]
+    },
+    {
+     "point": "3:plans-and-perspectives",
+     "types": [
+      "G3-998"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "de1-su-hoeren-und-schall",
+   "slug": "hoeren-und-schall-sachunterricht-klasse-1",
+   "status": "pilot",
+   "grade": "1",
+   "subject": "sachunterricht",
+   "title": "Hören und Schall",
+   "metaTitle": "Hören und Schall – Sachunterricht Klasse 1",
+   "metaDescription": "{L} Stunden für Klasse 1: sicher forschen, Schall als Schwingung erleben, ein Becher-Telefon bauen und laute und leise Töne vergleichen.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "1:safe-sound-tests",
+     "types": [
+      "G1-867"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.4.2.2"
+      ],
+      "by": [
+       "HSU1/2.3.3.1"
+      ]
+     }
+    },
+    {
+     "point": "1:vibrations-make-sound",
+     "types": [
+      "G1-626"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.4.2.3"
+      ],
+      "nw": [
+       "SU.3.2.s3"
+      ]
+     }
+    },
+    {
+     "point": "1:sound-moves-things",
+     "types": [
+      "G1-627"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.2.s3",
+       "SU.3.2.s2"
+      ]
+     }
+    },
+    {
+     "point": "1:cup-telephone",
+     "types": [
+      "G1-628"
+     ],
+     "cites": {
+      "nw": [
+       "SU.5.1.s2",
+       "SU.3.2.s3"
+      ]
+     }
+    },
+    {
+     "point": "2:quiet-loud-sounds",
+     "types": [
+      "G2-859"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.4.2.3"
+      ],
+      "by": [
+       "HSU1/2.2.1.2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de1-su-licht-und-spiegel",
+   "slug": "licht-schatten-spiegel-sachunterricht-klasse-1",
+   "status": "pilot",
+   "grade": "1",
+   "subject": "sachunterricht",
+   "title": "Licht, Schatten und Spiegel",
+   "metaTitle": "Licht, Schatten und Spiegel – Sachunterricht Klasse 1",
+   "metaDescription": "{L} Stunden für Klasse 1: ohne Licht kein Sehen, Spiegel lenken Licht, der Schatten wandert, Lichtsignale und Lampen, die Menschen erfunden haben.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "1:see-with-light",
+     "types": [
+      "G1-629"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.4.1.3",
+       "SU.1-2.4.1.2"
+      ]
+     }
+    },
+    {
+     "point": "1:mirrors-bounce-light",
+     "types": [
+      "G1-631"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.4.1.3"
+      ],
+      "nw": [
+       "SU.3.2.s3"
+      ]
+     }
+    },
+    {
+     "point": "1:shadow-through-day",
+     "types": [
+      "G1-634"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.4.1.1"
+      ],
+      "by": [
+       "HSU1/2.4.1.2"
+      ]
+     }
+    },
+    {
+     "point": "1:light-messages",
+     "types": [
+      "G1-633"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.4.1.2"
+      ],
+      "nw": [
+       "SU.5.2.s2"
+      ]
+     }
+    },
+    {
+     "point": "1:light-inventions",
+     "types": [
+      "G1-870"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.4.1.2"
+      ],
+      "nw": [
+       "SU.5.2.s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de1-su-sonne-mond-sterne",
+   "slug": "sonne-mond-und-sterne-sachunterricht-klasse-1",
+   "status": "pilot",
+   "grade": "1",
+   "subject": "sachunterricht",
+   "title": "Sonne, Mond und Sterne",
+   "metaTitle": "Sonne, Mond und Sterne – Sachunterricht Klasse 1",
+   "metaDescription": "{L} Stunden für Klasse 1: Sonne, Erde und Mond, Sterne in der Nacht, ein Mond-Tagebuch und warum die Tage im Sommer länger sind.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "1:sun-earth-moon",
+     "types": [
+      "G1-378",
+      "G1-391"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.4.1.2"
+      ],
+      "nw": [
+       "SU.3.2.s3"
+      ]
+     }
+    },
+    {
+     "point": "1:day-night-sky",
+     "types": [
+      "G1-636"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.2.s3"
+      ],
+      "by": [
+       "HSU1/2.4.1.1"
+      ]
+     }
+    },
+    {
+     "point": "1:moon-journal",
+     "types": [
+      "G1-635"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.4.1.2"
+      ],
+      "nw": [
+       "SU.6.1.s1"
+      ]
+     }
+    },
+    {
+     "point": "1:daylight-hours",
+     "types": [
+      "G1-637"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.4.1.2"
+      ],
+      "nw": [
+       "SU.6.1.s1"
+      ]
+     }
+    },
+    {
+     "point": "1:models-of-the-sky",
+     "types": [
+      "G1-868"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.2.s3"
+      ],
+      "by": [
+       "HSU1/2.4.1.2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de1-su-winterzeit",
+   "slug": "winterzeit-sachunterricht-klasse-1",
+   "status": "pilot",
+   "grade": "1",
+   "subject": "sachunterricht",
+   "title": "Winterzeit: Advent, Vögel, Spuren und Wetter",
+   "metaTitle": "Winterzeit – Sachunterricht Klasse 1",
+   "metaDescription": "{L} Stunden für Klasse 1: Advent und Nikolaus, Vögel am Futterhaus, Tierspuren im Schnee und das Winterwetter beobachten und notieren.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "1:advent-nikolaus",
+     "types": [
+      "G1-956"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.4.1.3"
+      ],
+      "sn": [
+       "SU.1-2.5.1.4"
+      ],
+      "nw": [
+       "SU.6.1.s1"
+      ]
+     }
+    },
+    {
+     "point": "1:winter-birds",
+     "types": [
+      "G1-957"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.3.5.1"
+      ],
+      "by": [
+       "HSU1/2.3.1.1",
+       "HSU1/2.3.1.5"
+      ]
+     }
+    },
+    {
+     "point": "1:animal-tracks",
+     "types": [
+      "G1-772"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.3.1.5"
+      ],
+      "sn": [
+       "SU.1-2.3.5.2"
+      ]
+     }
+    },
+    {
+     "point": "1:weather",
+     "types": [
+      "G1-362",
+      "G1-363"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.3.3.3"
+      ],
+      "sn": [
+       "SU.1-2.4.3.2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de1-su-gefuehle-und-hilfe",
+   "slug": "gefuehle-freunde-hilfe-holen-sachunterricht-klasse-1",
+   "status": "pilot",
+   "grade": "1",
+   "subject": "sachunterricht",
+   "title": "Gefühle, Freunde und Hilfe holen",
+   "metaTitle": "Gefühle, Freunde und Hilfe holen – Sachunterricht Klasse 1",
+   "metaDescription": "{L} Stunden für Klasse 1: mit Wut umgehen, Streit lösen, Ärgern von Mobbing unterscheiden, Gefahren meiden, Medien nutzen und Hilfe holen.",
+   "weeks": 7,
+   "lessons": [
+    {
+     "point": "1:big-feelings-and-stress",
+     "types": [
+      "G1-835"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.2.2.2"
+      ],
+      "nw": [
+       "SU.1.1.s1"
+      ]
+     }
+    },
+    {
+     "point": "1:make-friends-solve-conflicts",
+     "types": [
+      "G1-836"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.1.1.1"
+      ],
+      "nw": [
+       "SU.1.1.s1"
+      ]
+     }
+    },
+    {
+     "point": "1:teasing-or-bullying",
+     "types": [
+      "G1-838"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.1.1.2"
+      ],
+      "nw": [
+       "SU.1.1.s1"
+      ]
+     }
+    },
+    {
+     "point": "1:safe-or-unsafe-stay-away",
+     "types": [
+      "G1-840"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.2.5.1"
+      ],
+      "by": [
+       "HSU1/2.2.1.3"
+      ]
+     }
+    },
+    {
+     "point": "1:medicine-safety",
+     "types": [
+      "G1-841"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.2.5.1",
+       "SU.1-2.4.6"
+      ]
+     }
+    },
+    {
+     "point": "1:grown-ups-phone-number",
+     "types": [
+      "G1-950"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.2.4",
+       "SU.1-2.2.5.1"
+      ]
+     }
+    },
+    {
+     "point": "1:help-a-friend",
+     "types": [
+      "G1-652"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.2.1.3"
+      ],
+      "nw": [
+       "SU.1.1.s1"
+      ]
+     }
+    },
+    {
+     "point": "1:media-in-my-day",
+     "types": [
+      "G1-958"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.1.2.1",
+       "HSU1/2.1.2.i1"
+      ],
+      "sn": [
+       "SU.1-2.1.2"
+      ]
+     }
+    },
+    {
+     "point": "1:online-feels-wrong-get-help",
+     "types": [
+      "G1-896"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.1.2.1"
+      ],
+      "nw": [
+       "SU.1.1.s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de1-su-schule-und-umgebung",
+   "slug": "schule-und-umgebung-erkunden-sachunterricht-klasse-1",
+   "status": "pilot",
+   "grade": "1",
+   "subject": "sachunterricht",
+   "title": "Schule und Umgebung erkunden",
+   "metaTitle": "Schule und Umgebung erkunden – Sachunterricht Klasse 1",
+   "metaDescription": "{L} Stunden für Klasse 1: sich im Schulhaus zurechtfinden, Kartenzeichen lesen, die Schulumgebung erkunden und entdecken, was es in unserem Ort gibt.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "1:where-in-the-classroom",
+     "types": [
+      "G1-852"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.5.1.1"
+      ],
+      "by": [
+       "HSU1/2.5.1.3"
+      ]
+     }
+    },
+    {
+     "point": "1:map-key",
+     "id": "1:map-key#kartenzeichen-und-legende-lesen",
+     "types": [
+      "G1-379"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.5.1.4"
+      ],
+      "nw": [
+       "SU.4.1.s2"
+      ]
+     }
+    },
+    {
+     "point": "1:explore-the-neighbourhood",
+     "types": [
+      "G1-778"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.5.1.1",
+       "HSU1/2.5.1.i1"
+      ],
+      "sn": [
+       "SU.1-2.5.1.3"
+      ]
+     }
+    },
+    {
+     "point": "1:our-town-places",
+     "types": [
+      "G1-959"
+     ],
+     "cites": {
+      "nw": [
+       "SU.4.2.s1"
+      ],
+      "by": [
+       "HSU1/2.5.2.i1"
+      ],
+      "sn": [
+       "SU.1-2.5.1.3"
+      ]
+     }
+    },
+    {
+     "point": "1:work-fits-land",
+     "types": [
+      "G1-660"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.5.2.1"
+      ],
+      "nw": [
+       "SU.4.1.s3"
+      ]
+     }
+    },
+    {
+     "point": "1:landforms-water-weather",
+     "types": [
+      "G1-854"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.5.1.i2",
+       "HSU1/2.5.1.2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de1-su-stoffe-untersuchen",
+   "slug": "stoffe-untersuchen-sachunterricht-klasse-1",
+   "status": "pilot",
+   "grade": "1",
+   "subject": "sachunterricht",
+   "title": "Stoffe untersuchen: Boden, Steine, Wasser",
+   "metaTitle": "Stoffe untersuchen – Sachunterricht Klasse 1",
+   "metaDescription": "{L} Stunden für Klasse 1: nach Eigenschaften sortieren, Stoffe erkennen, den Boden erforschen, Steine nutzen und dem Wasser von der Pfütze bis zum Meer folgen.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "1:sort-by-property",
+     "types": [
+      "G1-898"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.2.s1"
+      ],
+      "by": [
+       "HSU1/2.3.2.1"
+      ]
+     }
+    },
+    {
+     "point": "1:soil-detectives",
+     "types": [
+      "G1-874"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.2.s2"
+      ],
+      "by": [
+       "HSU1/2.3.2.1"
+      ]
+     }
+    },
+    {
+     "point": "1:rocks-soil-water-uses",
+     "types": [
+      "G1-875"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.2.s2",
+       "SU.3.3.s1"
+      ]
+     }
+    },
+    {
+     "point": "1:puddle-to-ocean",
+     "types": [
+      "G1-899"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.4.7",
+       "SU.1-2.4.5.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de1-su-tiere-pflanzen-wachsen",
+   "slug": "tiere-und-pflanzen-wachsen-sachunterricht-klasse-1",
+   "status": "pilot",
+   "grade": "1",
+   "subject": "sachunterricht",
+   "title": "Tiere und Pflanzen wachsen",
+   "metaTitle": "Tiere und Pflanzen wachsen – Sachunterricht Klasse 1",
+   "metaDescription": "{L} Stunden für Klasse 1: vom Ei zum Küken und Schmetterling, vom Samen zur Pflanze, Tiereltern und ihre Jungen und warum Junge den Eltern ähneln.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "1:life-cycles",
+     "types": [
+      "G1-203",
+      "G1-377"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.1.s1"
+      ],
+      "by": [
+       "HSU3/4.3.1.5"
+      ]
+     }
+    },
+    {
+     "point": "1:life-cycles",
+     "id": "1:life-cycles#vom-samen-zur-pflanze",
+     "types": [
+      "G1-388",
+      "G1-389"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.3.3.2"
+      ],
+      "nw": [
+       "SU.3.1.s2"
+      ]
+     }
+    },
+    {
+     "point": "1:life-cycles-bird-mammal-fish",
+     "types": [
+      "G1-900"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.1.s1"
+      ]
+     }
+    },
+    {
+     "point": "1:animal-parents",
+     "types": [
+      "G1-638"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.1.s1"
+      ],
+      "by": [
+       "HSU1/2.3.1.3"
+      ]
+     }
+    },
+    {
+     "point": "1:like-parents",
+     "types": [
+      "G1-640"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.1.s1",
+       "SU.3.1.s2"
+      ]
+     }
+    },
+    {
+     "point": "1:seedlings-and-parent",
+     "types": [
+      "G1-641"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.1.s2"
+      ],
+      "sn": [
+       "SU.1-2.3.3.2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de2-su-zusammen-in-klasse-und-gemeinde",
+   "slug": "zusammen-in-klasse-und-gemeinde-sachunterricht-klasse-2",
+   "status": "pilot",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "title": "Zusammen in Klasse und Gemeinde",
+   "metaTitle": "Zusammen in Klasse und Gemeinde – Sachunterricht Klasse 2",
+   "metaDescription": "{L} Stunden für Klasse 2: eine Klassenvereinbarung schließen, Regeln im Ort verstehen und erfahren, was die Gemeinde für alle tut und wer welche Arbeit macht.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:class-agreement",
+     "types": [
+      "G2-614"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.1.1.3",
+       "HSU1/2.1.1.i1"
+      ],
+      "nw": [
+       "SU.1.1.s2"
+      ]
+     }
+    },
+    {
+     "point": "2:class-vote-tally",
+     "types": [
+      "G2-826"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.1.1.3"
+      ],
+      "nw": [
+       "SU.1.1.s3"
+      ]
+     }
+    },
+    {
+     "point": "2:community-laws",
+     "types": [
+      "G2-615"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.1.1.3"
+      ],
+      "nw": [
+       "SU.1.1.s2"
+      ]
+     }
+    },
+    {
+     "point": "2:government-services",
+     "types": [
+      "G2-617"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.5.1.3"
+      ],
+      "by": [
+       "HSU1/2.5.2.i1"
+      ]
+     }
+    },
+    {
+     "point": "2:who-does-what-in-town",
+     "types": [
+      "G2-757"
+     ],
+     "cites": {
+      "nw": [
+       "SU.5.3.s2"
+      ],
+      "by": [
+       "HSU1/2.6.1.3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de2-su-materialien",
+   "slug": "materialien-pruefen-und-nutzen-sachunterricht-klasse-2",
+   "status": "pilot",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "title": "Materialien prüfen und nutzen",
+   "metaTitle": "Materialien prüfen und nutzen – Sachunterricht Klasse 2",
+   "metaDescription": "{L} Stunden für Klasse 2: Materialien erkennen, sicher testen, Eigenschaften beschreiben, das beste Material wählen und Dinge zerlegen und neu bauen.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:materials",
+     "types": [
+      "G2-348"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.2.s1"
+      ],
+      "by": [
+       "HSU1/2.3.2.2"
+      ]
+     }
+    },
+    {
+     "point": "2:safe-material-tests",
+     "types": [
+      "G2-850"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.4.2.2"
+      ],
+      "by": [
+       "HSU1/2.3.2.1"
+      ]
+     }
+    },
+    {
+     "point": "2:describe-materials",
+     "types": [
+      "G2-584"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.3.2.1"
+      ],
+      "nw": [
+       "SU.3.2.s2"
+      ]
+     }
+    },
+    {
+     "point": "2:best-material",
+     "types": [
+      "G2-585"
+     ],
+     "cites": {
+      "nw": [
+       "SU.5.1.s2",
+       "SU.3.2.s2"
+      ]
+     }
+    },
+    {
+     "point": "2:take-apart-build",
+     "types": [
+      "G2-586"
+     ],
+     "cites": {
+      "nw": [
+       "SU.5.1.s2",
+       "SU.5.1.s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de2-su-warm-und-kalt",
+   "slug": "warm-und-kalt-sachunterricht-klasse-2",
+   "status": "pilot",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "title": "Warm und kalt: schmelzen und erstarren",
+   "metaTitle": "Warm und kalt – Sachunterricht Klasse 2",
+   "metaDescription": "{L} Stunden für Klasse 2: Temperatur in Grad Celsius messen, Eis schmelzen und Wasser gefrieren lassen, Wärme im Alltag und was sich nicht mehr umkehren lässt.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:thermometer-celsius",
+     "types": [
+      "G2-902"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.4.3.3"
+      ],
+      "by": [
+       "HSU1/2.3.3.3"
+      ]
+     }
+    },
+    {
+     "point": "2:ice-melt-fastest",
+     "types": [
+      "G2-595"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.4.3.3"
+      ],
+      "nw": [
+       "SU.3.2.s2"
+      ]
+     }
+    },
+    {
+     "point": "2:melt-freeze-back",
+     "types": [
+      "G2-596"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.2.s2"
+      ],
+      "sn": [
+       "SU.1-2.4.3.3"
+      ]
+     }
+    },
+    {
+     "point": "2:changes-cannot-undo",
+     "types": [
+      "G2-597"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.2.s2"
+      ],
+      "by": [
+       "HSU1/2.3.2.1"
+      ]
+     }
+    },
+    {
+     "point": "1:heat-in-everyday-life",
+     "types": [
+      "G1-873"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.3.s1"
+      ],
+      "by": [
+       "HSU1/2.3.2.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de2-su-land-und-wasser",
+   "slug": "land-und-wasser-auf-der-erde-sachunterricht-klasse-2",
+   "status": "pilot",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "title": "Land und Wasser auf der Erde",
+   "metaTitle": "Land und Wasser auf der Erde – Sachunterricht Klasse 2",
+   "metaDescription": "{L} Stunden für Klasse 2: eine Karte von Land und Wasser zeichnen, Landschaften als Modell formen, Wasser auf der Erde finden und die Kontinente benennen.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:globe-toss",
+     "types": [
+      "G2-590"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.5.1.i2"
+      ],
+      "nw": [
+       "SU.4.1.s2"
+      ]
+     }
+    },
+    {
+     "point": "2:land-water-map",
+     "types": [
+      "G2-587"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.5.1.5"
+      ],
+      "nw": [
+       "SU.4.1.s2"
+      ]
+     }
+    },
+    {
+     "point": "2:landform-model",
+     "types": [
+      "G2-588"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.5.1.5",
+       "HSU1/2.5.1.i2"
+      ]
+     }
+    },
+    {
+     "point": "2:water-on-earth",
+     "types": [
+      "G2-589"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.5.1.i2"
+      ],
+      "sn": [
+       "SU.1-2.4.7"
+      ]
+     }
+    },
+    {
+     "point": "2:continents",
+     "types": [
+      "G2-370"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.5.1.i2",
+       "HSU1/2.5.1.2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de2-su-pflanzen",
+   "slug": "pflanzen-und-tiere-wachsen-sachunterricht-klasse-2",
+   "status": "pilot",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "title": "Pflanzen und Tiere: wachsen, blühen, sich verwandeln",
+   "metaTitle": "Pflanzen und Tiere wachsen – Sachunterricht Klasse 2",
+   "metaDescription": "{L} Stunden für Klasse 2: Pflanzenteile und ihre Aufgaben, die Blüte, Bienen als Bestäuber, Licht und Wasser im Versuch und die Verwandlung vom Ei zum Falter.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "2:plant-parts",
+     "id": "2:plant-parts#teile-der-pflanze-und",
+     "types": [
+      "G2-364"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.1.s2"
+      ],
+      "sn": [
+       "SU.1-2.3.3.2"
+      ]
+     }
+    },
+    {
+     "point": "3:flower-parts",
+     "types": [
+      "G3-392"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.1.s2"
+      ],
+      "by": [
+       "HSU1/2.3.1.2"
+      ]
+     }
+    },
+    {
+     "point": "2:be-a-pollinator",
+     "types": [
+      "G2-601"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.3.1.4",
+       "HSU1/2.3.1.7"
+      ]
+     }
+    },
+    {
+     "point": "2:plants-light-water",
+     "types": [
+      "G2-903"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.3.4.2",
+       "SU.1-2.3.3.2"
+      ]
+     }
+    },
+    {
+     "point": "2:plants-for-habitats",
+     "types": [
+      "G2-604"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.3.1.3"
+      ],
+      "nw": [
+       "SU.3.1.s3"
+      ]
+     }
+    },
+    {
+     "point": "2:life-cycles",
+     "types": [
+      "G2-365",
+      "G2-366"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.3.1.5"
+      ],
+      "nw": [
+       "SU.3.1.s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de2-su-gesund-bleiben",
+   "slug": "gesund-bleiben-ziele-aerzte-keime-sachunterricht-klasse-2",
+   "status": "pilot",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "title": "Gesund bleiben: Ziele, Ärzte und Keime",
+   "metaTitle": "Gesund bleiben – Sachunterricht Klasse 2",
+   "metaDescription": "{L} Stunden für Klasse 2: gesund an Körper und Seele, ein eigenes Gesundheitsziel, wann zum Kinderarzt oder Zahnarzt, Keime und Impfen und Zecken.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:three-ways-healthy",
+     "types": [
+      "G2-605"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.2.2.3",
+       "HSU1/2.2.2.i2"
+      ],
+      "nw": [
+       "SU.2.1.s2"
+      ]
+     }
+    },
+    {
+     "point": "2:health-goal",
+     "types": [
+      "G2-608"
+     ],
+     "cites": {
+      "nw": [
+       "SU.2.1.s2"
+      ],
+      "by": [
+       "HSU1/2.2.1.3"
+      ]
+     }
+    },
+    {
+     "point": "2:doctor-or-dentist",
+     "types": [
+      "G2-904"
+     ],
+     "cites": {
+      "nw": [
+       "SU.2.1.s1"
+      ],
+      "by": [
+       "HSU1/2.2.1.3"
+      ]
+     }
+    },
+    {
+     "point": "2:germs-and-vaccines",
+     "types": [
+      "G2-800"
+     ],
+     "cites": {
+      "nw": [
+       "SU.2.1.s1"
+      ],
+      "sn": [
+       "SU.1-2.2.1.1"
+      ]
+     }
+    },
+    {
+     "point": "2:signs-after-a-bite",
+     "types": [
+      "G2-802"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.2.5.1"
+      ],
+      "nw": [
+       "SU.2.1.s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de2-su-was-im-essen-steckt",
+   "slug": "was-in-unserem-essen-steckt-sachunterricht-klasse-2",
+   "status": "pilot",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "title": "Was in unserem Essen steckt",
+   "metaTitle": "Was in unserem Essen steckt – Sachunterricht Klasse 2",
+   "metaDescription": "{L} Stunden für Klasse 2: Vitamine und Mineralstoffe, die Portion mit der Hand messen, die gesündere Wahl treffen und Allergien bei Freunden beachten.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "1:vitamins-and-minerals",
+     "types": [
+      "G1-831"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.2.1.4"
+      ],
+      "sn": [
+       "SU.1-2.2.1.2"
+      ]
+     }
+    },
+    {
+     "point": "1:portion-size",
+     "types": [
+      "G2-913"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.2.1.5"
+      ],
+      "nw": [
+       "SU.2.1.s1"
+      ]
+     }
+    },
+    {
+     "point": "2:nutrients-and-healthier-choices",
+     "types": [
+      "G2-803"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.2.1.4",
+       "HSU1/2.2.1.5"
+      ]
+     }
+    },
+    {
+     "point": "1:common-food-allergies",
+     "types": [
+      "G1-834"
+     ],
+     "cites": {
+      "nw": [
+       "SU.2.1.s2",
+       "SU.1.3.s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de2-su-gefuehle-und-schutz",
+   "slug": "gefuehle-freundschaft-schutz-sachunterricht-klasse-2",
+   "status": "pilot",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "title": "Gefühle, Freundschaft und Schutz",
+   "metaTitle": "Gefühle, Freundschaft und Schutz – Sachunterricht Klasse 2",
+   "metaDescription": "{L} Stunden für Klasse 2: Ich-Botschaften senden, eine Freundschaft wieder heilen, Petzen von Hilfe holen unterscheiden und sicher bleiben, draußen und online.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "2:thoughts-feelings-i-message",
+     "types": [
+      "G2-808"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.2.2.1"
+      ],
+      "nw": [
+       "SU.1.1.s1"
+      ]
+     }
+    },
+    {
+     "point": "2:reading-feelings-clues",
+     "types": [
+      "G2-809"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.2.2.1"
+      ],
+      "nw": [
+       "SU.1.1.s1"
+      ]
+     }
+    },
+    {
+     "point": "2:good-friends-fix-a-friendship",
+     "types": [
+      "G2-810"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.1.1.1",
+       "HSU1/2.1.1.2"
+      ]
+     }
+    },
+    {
+     "point": "2:reporting-or-tattling",
+     "types": [
+      "G2-817"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.1.1.i1"
+      ],
+      "nw": [
+       "SU.1.1.s1"
+      ]
+     }
+    },
+    {
+     "point": "2:strangers-and-unsafe-situations",
+     "types": [
+      "G2-813"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.2.3.2"
+      ],
+      "nw": [
+       "SU.2.2.s1"
+      ]
+     }
+    },
+    {
+     "point": "2:online-safety-requests",
+     "types": [
+      "G2-816"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.1.2.1"
+      ],
+      "sn": [
+       "SU.1-2.2.3.2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de2-su-kaufen-und-verkaufen",
+   "slug": "kaufen-verkaufen-sparen-sachunterricht-klasse-2",
+   "status": "pilot",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "title": "Kaufen, verkaufen und entscheiden",
+   "metaTitle": "Kaufen, verkaufen, entscheiden – Sachunterricht Klasse 2",
+   "metaDescription": "{L} Stunden für Klasse 2: Waren und Dienstleistungen, Hersteller und Käufer, Preise auf dem Markt in Euro, gut überlegt kaufen und ein Klassenflohmarkt.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "1:goods-services-near-far",
+     "types": [
+      "G1-666"
+     ],
+     "cites": {
+      "nw": [
+       "SU.1.2.s1"
+      ],
+      "by": [
+       "HSU1/2.1.2.2"
+      ]
+     }
+    },
+    {
+     "point": "2:producers-consumers",
+     "types": [
+      "G2-835"
+     ],
+     "cites": {
+      "nw": [
+       "SU.1.2.s1"
+      ],
+      "by": [
+       "HSU1/2.1.2.3"
+      ]
+     }
+    },
+    {
+     "point": "1:prices-market",
+     "types": [
+      "G2-905"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.1.2.i3",
+       "HSU1/2.1.2.3"
+      ]
+     }
+    },
+    {
+     "point": "1:choices-when-we-buy",
+     "types": [
+      "G2-914"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.1.2.3"
+      ],
+      "nw": [
+       "SU.1.2.s3"
+      ]
+     }
+    },
+    {
+     "point": "2:class-flea-market",
+     "types": [
+      "G2-906"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.1.2.i3",
+       "HSU1/2.1.2.3"
+      ],
+      "nw": [
+       "SU.1.2.s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de2-su-frueher-heute-morgen",
+   "slug": "frueher-heute-morgen-sachunterricht-klasse-2",
+   "status": "pilot",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "title": "Früher, heute, morgen",
+   "metaTitle": "Früher, heute, morgen – Sachunterricht Klasse 2",
+   "metaDescription": "{L} Stunden für Klasse 2: Vergangenheit, Gegenwart und Zukunft, eine Zeitleiste, alte Fotos befragen, warum sich der Ort verändert, Sagen und Feiertage.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "2:past-present-future",
+     "types": [
+      "G2-911"
+     ],
+     "cites": {
+      "nw": [
+       "SU.6.2.s1"
+      ],
+      "by": [
+       "HSU1/2.4.1.1"
+      ]
+     }
+    },
+    {
+     "point": "2:make-a-timeline",
+     "types": [
+      "G2-912"
+     ],
+     "cites": {
+      "nw": [
+       "SU.6.1.s2"
+      ],
+      "by": [
+       "HSU1/2.4.2.1"
+      ]
+     }
+    },
+    {
+     "point": "2:two-accounts",
+     "types": [
+      "G2-624"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.4.2.2"
+      ],
+      "nw": [
+       "SU.6.3.s1"
+      ]
+     }
+    },
+    {
+     "point": "2:old-photo-questions",
+     "types": [
+      "G2-625"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.4.2.i1",
+       "HSU1/2.4.2.2"
+      ]
+     }
+    },
+    {
+     "point": "2:why-town-changed",
+     "types": [
+      "G2-626"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.4.2.3"
+      ],
+      "sn": [
+       "SU.1-2.5.1.5"
+      ]
+     }
+    },
+    {
+     "point": "2:technology-then-now",
+     "types": [
+      "G2-830"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.4.2.3"
+      ],
+      "nw": [
+       "SU.6.2.s1"
+      ]
+     }
+    },
+    {
+     "point": "1:folktales-and-legends",
+     "types": [
+      "G2-907"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.4.3.2",
+       "HSU1/2.4.3.i1"
+      ]
+     }
+    },
+    {
+     "point": "2:german-holidays",
+     "types": [
+      "G2-908"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.4.1.i3",
+       "HSU1/2.4.1.3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de3-su-medien-und-konsum",
+   "slug": "medien-werbung-konsum-sachunterricht-klasse-3",
+   "status": "pilot",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "title": "Medien, Werbung und Konsum",
+   "metaTitle": "Medien, Werbung und Konsum – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: wozu wir Medien nutzen, wie Werbung wirkt, Kosten und Nutzen einer Wahl, nachhaltig einkaufen und eigene Daten schützen.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "3:media-functions",
+     "types": [
+      "G3-889"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.1.2.1",
+       "HSU3/4.1.2.i1"
+      ],
+      "nw": [
+       "SU.1.2.k1"
+      ],
+      "sn": [
+       "SU.3.1.3"
+      ]
+     }
+    },
+    {
+     "point": "3:what-sways-my-choices",
+     "types": [
+      "G3-605"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.1.2.3",
+       "HSU3/4.1.2.i2"
+      ],
+      "nw": [
+       "SU.1.2.k2"
+      ]
+     }
+    },
+    {
+     "point": "3:benefits-and-costs",
+     "types": [
+      "G3-790"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.1.2.4",
+       "HSU3/4.1.2.i3"
+      ]
+     }
+    },
+    {
+     "point": "3:sustainable-shopping",
+     "types": [
+      "G3-901"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.1.2.5"
+      ],
+      "nw": [
+       "SU.3.1.k3"
+      ]
+     }
+    },
+    {
+     "point": "3:beauty-ideals",
+     "types": [
+      "G3-902"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.2.2.3",
+       "HSU3/4.2.2.i2"
+      ]
+     }
+    },
+    {
+     "point": "3:media-safety",
+     "id": "3:media-safety#persoenliche-daten-online-schuetzen",
+     "types": [
+      "G3-882"
+     ],
+     "cites": {
+      "nw": [
+       "SU.1.1.k6",
+       "SU.1.1.k5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de3-su-wetter",
+   "slug": "wetter-beobachten-und-vorhersagen-sachunterricht-klasse-3",
+   "status": "pilot",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "title": "Wetter beobachten und vorhersagen",
+   "metaTitle": "Wetter beobachten und vorhersagen – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: Wetterdaten in Tabelle und Diagramm, das Wetter in deutschen Städten, die Vorhersage lesen, Temperaturen im Jahr und ein fairer Test.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "3:weather-data",
+     "types": [
+      "G3-864"
+     ],
+     "cites": {
+      "sn": [
+       "SU.3.4.1.1"
+      ],
+      "by": [
+       "HSU1/2.3.3.3"
+      ]
+     }
+    },
+    {
+     "point": "3:weather-in-german-cities",
+     "types": [
+      "G3-903"
+     ],
+     "cites": {
+      "sn": [
+       "SU.3.4.1.1"
+      ],
+      "by": [
+       "HSU3/4.5.1.4"
+      ]
+     }
+    },
+    {
+     "point": "3:weather-forecast-online",
+     "types": [
+      "G3-904"
+     ],
+     "cites": {
+      "sn": [
+       "SU.3.4.1.2",
+       "SU.3.4.1.1"
+      ]
+     }
+    },
+    {
+     "point": "3:seasons-weather",
+     "types": [
+      "G3-927"
+     ],
+     "cites": {
+      "sn": [
+       "SU.3.4.1.1"
+      ],
+      "by": [
+       "HSU1/2.3.3.3"
+      ]
+     }
+    },
+    {
+     "point": "3:fair-test-a-model",
+     "types": [
+      "G3-841"
+     ],
+     "cites": {
+      "sn": [
+       "SU.3.6.1.1",
+       "SU.3.6.1.3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de3-su-wie-tiere-ueberleben",
+   "slug": "wie-tiere-ueberleben-sachunterricht-klasse-3",
+   "status": "pilot",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "title": "Wie Tiere überleben",
+   "metaTitle": "Wie Tiere überleben – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: Tarnung, Zugvögel und Winterschlaf, wenn sich ein Lebensraum verändert, Mehlwürmer aufziehen und Wolf und Hund vergleichen.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "3:camouflage",
+     "types": [
+      "G3-598"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.3.1.2"
+      ],
+      "nw": [
+       "SU.3.1.k1"
+      ]
+     }
+    },
+    {
+     "point": "3:migration-hibernation-dormancy",
+     "types": [
+      "G3-924"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.3.1.2",
+       "HSU3/4.3.1.1"
+      ]
+     }
+    },
+    {
+     "point": "3:habitat-change",
+     "types": [
+      "G3-601"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.1.k2"
+      ],
+      "by": [
+       "HSU3/4.3.1.4"
+      ]
+     }
+    },
+    {
+     "point": "3:mealworm-life-cycle",
+     "types": [
+      "G3-594"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.3.1.5",
+       "HSU3/4.3.1.1"
+      ]
+     }
+    },
+    {
+     "point": "3:animals-in-groups",
+     "types": [
+      "G3-597"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.3.1.6",
+       "HSU3/4.3.1.2"
+      ]
+     }
+    },
+    {
+     "point": "3:wolf-and-dog",
+     "types": [
+      "G3-928"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.3.1.6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de3-su-teich-und-bach",
+   "slug": "lebensraum-teich-und-bach-sachunterricht-klasse-3",
+   "status": "pilot",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "title": "Lebensraum Teich und Bach",
+   "metaTitle": "Lebensraum Teich und Bach – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: Forschen am Teich, Wasser- und Sumpfpflanzen, wie Fische, Frösche und Libellen atmen und Junge bekommen, wie der Bach Land formt.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:habitats-adaptations",
+     "id": "2:habitats-adaptations#forscherblatt-lebensraum-teich",
+     "types": [
+      "G2-381"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.3.1.i1",
+       "HSU3/4.3.1.1"
+      ]
+     }
+    },
+    {
+     "point": "3:water-plants",
+     "types": [
+      "G3-929"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.3.1.i3",
+       "HSU3/4.3.1.2"
+      ]
+     }
+    },
+    {
+     "point": "3:animals-in-water",
+     "types": [
+      "G3-412"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.3.1.i2",
+       "HSU3/4.3.1.5"
+      ]
+     }
+    },
+    {
+     "point": "2:water-shapes-land",
+     "types": [
+      "G2-592"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.2.k5"
+      ],
+      "by": [
+       "HSU3/4.3.3.2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de2-su-schwimmen-und-sinken",
+   "slug": "schwimmen-und-sinken-sachunterricht-klasse-2",
+   "status": "pilot",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "title": "Schwimmen und Sinken",
+   "metaTitle": "Schwimmen und Sinken – Sachunterricht Klasse 2",
+   "metaDescription": "{L} Stunden für Klasse 2: vermuten und testen, ob Dinge schwimmen, Gewicht und Form vergleichen, Knete zum Schwimmen bringen und Flöße bauen und prüfen.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "1:sink-float",
+     "types": [
+      "G1-204",
+      "G1-399"
+     ],
+     "cites": {
+      "sn": [
+       "SU.3.4.4.1",
+       "SU.3.6.1.1"
+      ],
+      "nw": [
+       "SU.3.2.s2"
+      ]
+     }
+    },
+    {
+     "point": "1:sink-float",
+     "id": "1:sink-float#schwer-oder-leicht-sinkt",
+     "types": [
+      "G1-408"
+     ],
+     "cites": {
+      "sn": [
+       "SU.3.4.4.2",
+       "SU.3.6.1.2"
+      ]
+     }
+    },
+    {
+     "point": "2:sink-float",
+     "types": [
+      "G2-382",
+      "G2-383"
+     ],
+     "cites": {
+      "sn": [
+       "SU.3.4.4.2",
+       "SU.3.6.1.3"
+      ]
+     }
+    },
+    {
+     "point": "1:design-a-raft",
+     "types": [
+      "G1-642"
+     ],
+     "cites": {
+      "nw": [
+       "SU.5.1.k2"
+      ],
+      "sn": [
+       "SU.3.4.4.1"
+      ]
+     }
+    },
+    {
+     "point": "1:test-two-rafts",
+     "types": [
+      "G2-909"
+     ],
+     "cites": {
+      "sn": [
+       "SU.3.6.1.1",
+       "SU.3.6.1.3"
+      ],
+      "nw": [
+       "SU.5.1.k2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de3-su-unser-landkreis",
+   "slug": "unser-landkreis-und-bundesland-sachunterricht-klasse-3",
+   "status": "pilot",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "title": "Unser Landkreis und Deutschland",
+   "metaTitle": "Unser Landkreis und Deutschland – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: Lage, Städte, Flüsse und Berge des Landkreises, wo Menschen wohnen und arbeiten, wie sie das Land verändern, wichtige Verkehrswege.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "3:our-district",
+     "types": [
+      "G3-413"
+     ],
+     "cites": {
+      "sn": [
+       "SU.3.5.3.1",
+       "SU.3.5.3.4"
+      ],
+      "by": [
+       "HSU3/4.5.1.4"
+      ],
+      "nw": [
+       "SU.4.1.k3"
+      ]
+     }
+    },
+    {
+     "point": "3:where-people-live",
+     "types": [
+      "G3-866"
+     ],
+     "cites": {
+      "sn": [
+       "SU.3.5.3.1"
+      ],
+      "by": [
+       "HSU3/4.5.2.3"
+      ]
+     }
+    },
+    {
+     "point": "3:economic-resources",
+     "types": [
+      "G3-627"
+     ],
+     "cites": {
+      "sn": [
+       "SU.3.5.3.2"
+      ],
+      "by": [
+       "HSU3/4.5.2.3"
+      ]
+     }
+    },
+    {
+     "point": "3:adapt-or-modify",
+     "types": [
+      "G3-965"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.5.2.2"
+      ],
+      "nw": [
+       "SU.4.2.k2"
+      ]
+     }
+    },
+    {
+     "point": "3:regional-traffic-routes",
+     "types": [
+      "G3-414"
+     ],
+     "cites": {
+      "sn": [
+       "SU.3.5.3.5"
+      ],
+      "by": [
+       "HSU3/4.5.3.i3",
+       "HSU3/4.5.3.7",
+       "HSU3/4.5.2.4",
+       "HSU3/4.5.2.i2"
+      ],
+      "nw": [
+       "SU.4.2.k3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de3-su-unsere-gemeinde",
+   "slug": "unsere-gemeinde-mitreden-sachunterricht-klasse-3",
+   "status": "pilot",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "title": "Unsere Gemeinde: mitreden und mitgestalten",
+   "metaTitle": "Unsere Gemeinde: mitreden – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: Bürgermeister und Gemeinderat, ein Problem im Ort lösen, eine Frage aus verschiedenen Blickwinkeln sehen und Vereine, die mithelfen.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "3:mayor-and-council",
+     "types": [
+      "G3-415"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.1.1.4"
+      ],
+      "nw": [
+       "SU.1.1.k2"
+      ],
+      "sn": [
+       "SU.3.5.3.3"
+      ]
+     }
+    },
+    {
+     "point": "3:community-problem",
+     "types": [
+      "G3-623"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.1.1.5"
+      ],
+      "nw": [
+       "SU.1.1.k1"
+      ]
+     }
+    },
+    {
+     "point": "3:see-a-question-differently",
+     "types": [
+      "G3-789"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.1.1.5"
+      ],
+      "nw": [
+       "SU.1.1.k1"
+      ]
+     }
+    },
+    {
+     "point": "3:nonprofits-civic-groups",
+     "types": [
+      "G3-898"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.1.1.i2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de3-su-spuren-der-vergangenheit",
+   "slug": "spuren-der-vergangenheit-sachunterricht-klasse-3",
+   "status": "pilot",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "title": "Spuren der Vergangenheit",
+   "metaTitle": "Spuren der Vergangenheit – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: Quellen vergleichen, Ursachen und Folgen finden, eine Zeitleiste des Ortes, Museum und Archiv und Geschichte im Film prüfen.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "3:two-sources-one-event",
+     "types": [
+      "G3-798"
+     ],
+     "cites": {
+      "nw": [
+       "SU.6.3.k1"
+      ],
+      "by": [
+       "HSU3/4.4.2.1"
+      ]
+     }
+    },
+    {
+     "point": "3:who-made-a-source",
+     "types": [
+      "G3-861"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.4.2.1"
+      ],
+      "nw": [
+       "SU.6.3.k1"
+      ]
+     }
+    },
+    {
+     "point": "3:cause-effect-history",
+     "types": [
+      "G3-628"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.4.2.i1",
+       "HSU3/4.4.2.3"
+      ]
+     }
+    },
+    {
+     "point": "3:local-history-timeline",
+     "types": [
+      "G3-416"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.4.1.2",
+       "HSU3/4.4.1.i2",
+       "HSU3/4.4.2.3"
+      ],
+      "nw": [
+       "SU.6.1.k2"
+      ]
+     }
+    },
+    {
+     "point": "3:museum-and-archive",
+     "types": [
+      "G3-417"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.4.2.2",
+       "HSU3/4.4.2.1",
+       "HSU3/4.4.3.i1"
+      ]
+     }
+    },
+    {
+     "point": "3:history-in-media",
+     "types": [
+      "G3-418"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.4.3.1"
+      ],
+      "nw": [
+       "SU.6.3.k2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de3-su-unser-koerper",
+   "slug": "unser-koerper-knochen-muskeln-herz-lunge-sachunterricht-klasse-3",
+   "status": "pilot",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "title": "Unser Körper: Knochen, Muskeln, Herz und Lunge",
+   "metaTitle": "Knochen, Muskeln, Herz und Lunge – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: Skelett, Muskeln, Herz und Lunge, was Nährstoffe tun, die Zutatenliste lesen und gesund leben mit Asthma oder Allergie.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "3:four-body-systems",
+     "types": [
+      "G3-954"
+     ],
+     "cites": {
+      "nw": [
+       "SU.2.2.k1"
+      ]
+     }
+    },
+    {
+     "point": "3:nutrients-and-fats",
+     "types": [
+      "G3-883"
+     ],
+     "cites": {
+      "nw": [
+       "SU.2.2.k1",
+       "SU.2.1.s1"
+      ]
+     }
+    },
+    {
+     "point": "3:read-the-label",
+     "types": [
+      "G3-419"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.1.2.4"
+      ],
+      "nw": [
+       "SU.2.1.k1"
+      ]
+     }
+    },
+    {
+     "point": "3:health-conditions",
+     "types": [
+      "G3-804"
+     ],
+     "cites": {
+      "nw": [
+       "SU.2.1.k1",
+       "SU.1.3.s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de3-su-streit-und-grenzen",
+   "slug": "streit-loesen-grenzen-setzen-sachunterricht-klasse-3",
+   "status": "pilot",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "title": "Streit lösen, Grenzen setzen, Nein sagen",
+   "metaTitle": "Streit lösen und Grenzen setzen – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: einen Konflikt fair lösen, Grenzen setzen und achten, auf Mobbing reagieren, Medikamente richtig nutzen und Gruppendruck widerstehen.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "3:solve-a-conflict",
+     "types": [
+      "G3-610"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.1.1.1"
+      ],
+      "nw": [
+       "SU.1.1.k1"
+      ]
+     }
+    },
+    {
+     "point": "3:active-listening",
+     "types": [
+      "G3-813"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.1.1.1"
+      ],
+      "nw": [
+       "SU.1.1.k1"
+      ]
+     }
+    },
+    {
+     "point": "3:healthy-unhealthy-friendships",
+     "types": [
+      "G3-877"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.2.2.2"
+      ],
+      "nw": [
+       "SU.1.1.k5"
+      ]
+     }
+    },
+    {
+     "point": "3:boundaries",
+     "types": [
+      "G3-815"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.2.1.1",
+       "HSU3/4.2.2.2"
+      ]
+     }
+    },
+    {
+     "point": "3:respond-to-bullying",
+     "types": [
+      "G3-969"
+     ],
+     "cites": {
+      "nw": [
+       "SU.1.1.k5"
+      ],
+      "by": [
+       "HSU3/4.1.1.1"
+      ]
+     }
+    },
+    {
+     "point": "3:medicine-use-and-misuse",
+     "types": [
+      "G3-875"
+     ],
+     "cites": {
+      "nw": [
+       "SU.2.1.k2"
+      ],
+      "sn": [
+       "SU.3.2.2.2"
+      ]
+     }
+    },
+    {
+     "point": "3:friends-pressure-say-no",
+     "types": [
+      "G3-876"
+     ],
+     "cites": {
+      "nw": [
+       "SU.2.1.k2"
+      ],
+      "sn": [
+       "SU.3.2.2.2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de3-su-kraefte-und-bewegung",
+   "slug": "kraefte-und-bewegung-sachunterricht-klasse-3",
+   "status": "pilot",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "title": "Kräfte und Bewegung",
+   "metaTitle": "Kräfte und Bewegung – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: Kräfte im Gleichgewicht, das Pendel vorhersagen, Reibung bremst und wie Rampen Geschwindigkeit und Energie verändern.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "3:balanced-forces",
+     "types": [
+      "G3-581"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.2.k5"
+      ],
+      "by": [
+       "HSU3/4.6.2.i4"
+      ]
+     }
+    },
+    {
+     "point": "3:predict-the-swing",
+     "types": [
+      "G3-582"
+     ],
+     "cites": {
+      "sn": [
+       "SU.3.6.1.2"
+      ],
+      "nw": [
+       "SU.3.2.k5"
+      ]
+     }
+    },
+    {
+     "point": "3:friction",
+     "types": [
+      "G3-583"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.2.k5"
+      ],
+      "by": [
+       "HSU3/4.5.3.4"
+      ]
+     }
+    },
+    {
+     "point": "3:ramps-speed-energy",
+     "types": [
+      "G3-915"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.2.k5"
+      ],
+      "by": [
+       "HSU3/4.3.2.3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de3-su-bruecken-und-balance",
+   "slug": "bruecken-und-balance-sachunterricht-klasse-3",
+   "status": "pilot",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "title": "Brücken und Balance: stabil bauen",
+   "metaTitle": "Brücken und Balance – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: Balken-, Bogen-, Fachwerk- und Hängebrücken, Papier stabil falten, eine Wippe ins Gleichgewicht bringen, Materialien verbinden.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "3:bridge-types",
+     "types": [
+      "G3-420"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.6.2.i1",
+       "HSU3/4.6.2.3",
+       "HSU3/4.6.2.i3",
+       "HSU3/4.6.2.2",
+       "HSU3/4.6.2.4"
+      ]
+     }
+    },
+    {
+     "point": "3:paper-profiles",
+     "types": [
+      "G3-421"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.6.2.i2",
+       "HSU3/4.6.2.1"
+      ],
+      "nw": [
+       "SU.5.1.k1"
+      ]
+     }
+    },
+    {
+     "point": "3:balance-devices",
+     "types": [
+      "G3-422"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.6.2.5",
+       "HSU3/4.6.2.i4"
+      ]
+     }
+    },
+    {
+     "point": "3:combine-materials",
+     "types": [
+      "G3-921"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.6.2.6"
+      ],
+      "nw": [
+       "SU.5.1.k2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de3-su-feuer",
+   "slug": "feuer-verbrennen-und-loeschen-sachunterricht-klasse-3",
+   "status": "pilot",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "title": "Feuer: verbrennen und löschen",
+   "metaTitle": "Feuer: verbrennen und löschen – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: was ein Feuer zum Brennen braucht, wie man richtig löscht, ein Fluchtplan für zu Hause und die Aufgaben der Feuerwehr.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "3:fire-triangle",
+     "types": [
+      "G3-423"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.3.2.7",
+       "HSU3/4.3.2.i3"
+      ],
+      "nw": [
+       "SU.3.2.k4",
+       "SU.3.2.k3"
+      ]
+     }
+    },
+    {
+     "point": "3:extinguish",
+     "types": [
+      "G3-424"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.3.2.7"
+      ],
+      "nw": [
+       "SU.3.2.k4"
+      ]
+     }
+    },
+    {
+     "point": "3:fire-escape-plan",
+     "types": [
+      "G3-607"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.3.2.i3"
+      ],
+      "nw": [
+       "SU.3.2.k4"
+      ]
+     }
+    },
+    {
+     "point": "3:fire-brigade",
+     "types": [
+      "G3-425"
+     ],
+     "cites": {
+      "nw": [
+       "SU.1.1.k2"
+      ],
+      "by": [
+       "HSU3/4.3.2.i3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de3-su-arbeit-und-technik",
+   "slug": "arbeit-und-technik-sachunterricht-klasse-3",
+   "status": "pilot",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "title": "Arbeit und Technik: vom Werkzeug zur Maschine",
+   "metaTitle": "Arbeit und Technik – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: Hebel, Rad und schiefe Ebene, vom Waschbrett zur Waschmaschine, Handwerk und Fabrik, wie ein Gerät funktioniert und Berufe für alle.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:simple-machines",
+     "types": [
+      "G2-746"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.6.1.1",
+       "HSU3/4.6.1.i1"
+      ]
+     }
+    },
+    {
+     "point": "3:washboard-to-machine",
+     "types": [
+      "G3-426"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.6.1.2",
+       "HSU3/4.6.1.i2",
+       "HSU3/4.4.2.i3"
+      ],
+      "nw": [
+       "SU.5.2.k2",
+       "SU.5.2.k3"
+      ]
+     }
+    },
+    {
+     "point": "3:craft-to-factory",
+     "types": [
+      "G3-427"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.6.1.i3",
+       "HSU3/4.6.1.3",
+       "HSU3/4.6.1.4"
+      ]
+     }
+    },
+    {
+     "point": "3:how-a-device-works",
+     "types": [
+      "G3-428"
+     ],
+     "cites": {
+      "nw": [
+       "SU.5.2.k1"
+      ],
+      "by": [
+       "HSU3/4.6.1.1"
+      ]
+     }
+    },
+    {
+     "point": "3:jobs-for-everyone",
+     "types": [
+      "G3-429"
+     ],
+     "cites": {
+      "nw": [
+       "SU.5.3.k2",
+       "SU.1.3.k3"
+      ],
+      "by": [
+       "HSU3/4.1.1.7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de3-su-menschen-und-waren",
+   "slug": "menschen-und-waren-in-der-welt-sachunterricht-klasse-3",
+   "status": "pilot",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "title": "Menschen und Waren in der Welt",
+   "metaTitle": "Menschen und Waren in der Welt – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: wie Menschen anderswo leben, Klimazonen der Erde, wie Menschen und Waren reisen, Verkehrsmittel vergleichen und Essen aus der Region.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "2:places-and-ways-of-life",
+     "types": [
+      "G2-777"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.5.2.1",
+       "HSU3/4.5.2.i1",
+       "HSU3/4.1.1.i5"
+      ],
+      "nw": [
+       "SU.4.2.k1"
+      ],
+      "sn": [
+       "SU.3.1.1.1"
+      ]
+     }
+    },
+    {
+     "point": "3:climates-of-the-world",
+     "types": [
+      "G3-865"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.5.2.1",
+       "HSU3/4.5.2.i1"
+      ]
+     }
+    },
+    {
+     "point": "2:made-here-sold-there",
+     "types": [
+      "G3-862"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.5.3.2",
+       "HSU3/4.5.3.1"
+      ]
+     }
+    },
+    {
+     "point": "3:people-goods-ideas-move",
+     "types": [
+      "G3-967"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.5.3.1",
+       "HSU3/4.5.3.2"
+      ]
+     }
+    },
+    {
+     "point": "3:compare-transport",
+     "types": [
+      "G3-430"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.5.3.6"
+      ],
+      "nw": [
+       "SU.4.3.k1"
+      ]
+     }
+    },
+    {
+     "point": "3:regional-food",
+     "types": [
+      "G3-431"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.3.1.i6",
+       "HSU3/4.3.1.9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de3-su-sonne-erde-planeten",
+   "slug": "sonne-erde-mond-planeten-sachunterricht-klasse-3",
+   "status": "pilot",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "title": "Sonne, Erde, Mond und Planeten",
+   "metaTitle": "Sonne, Erde, Mond und Planeten – Sachunterricht Klasse 3",
+   "metaDescription": "{L} Stunden für Klasse 3: die Planeten in ihrer Reihenfolge, Modelle von Sonne, Erde und Mond, Fernrohre und Orientierung mit Kompass und Sonne.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "3:planets",
+     "types": [
+      "G3-394",
+      "G3-395"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.2.k5",
+       "SU.4.1.k1"
+      ]
+     }
+    },
+    {
+     "point": "3:models-sun-earth-moon",
+     "types": [
+      "G3-916"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.2.k5",
+       "SU.4.1.k2"
+      ]
+     }
+    },
+    {
+     "point": "2:sun-moon-telescopes",
+     "types": [
+      "G2-860"
+     ],
+     "cites": {
+      "nw": [
+       "SU.3.2.k5"
+      ]
+     }
+    },
+    {
+     "point": "3:compass-and-sun",
+     "types": [
+      "G3-432"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.5.1.1"
+      ],
+      "sn": [
+       "SU.3.5.1.2"
+      ],
+      "nw": [
+       "SU.4.1.k1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "de3-medien-und-quellen",
+   "slug": "medien-und-quellen-pruefen-klasse-3",
+   "status": "pilot",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Medien nutzen und Quellen prüfen",
+   "metaTitle": "Deutsch Klasse 3: Medien und Quellen",
+   "metaDescription": "{L} Stunden in {W} Wochen: eine Kinder-Webseite lesen, mit der Kindersuchmaschine suchen, Quellen prüfen und über Schlaf, Bildschirm und Bewegung sprechen.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "2:read-a-kids-web-page",
+     "types": [
+      "G2-975"
+     ]
+    },
+    {
+     "point": "3:search-words",
+     "types": [
+      "G3-469"
+     ]
+    },
+    {
+     "point": "3:check-sources",
+     "types": [
+      "G3-468"
+     ]
+    },
+    {
+     "point": "3:media-and-what-they-are-for",
+     "types": [
+      "G3-467"
+     ]
+    },
+    {
+     "point": "3:sleep-screens-play",
+     "types": [
+      "G3-604"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "de3-lernen-und-praesentieren",
+   "slug": "lernen-und-praesentieren-klasse-3",
+   "status": "pilot",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Über das Lernen sprechen und präsentieren",
+   "metaTitle": "Deutsch Klasse 3: Lernen und Präsentieren",
+   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder sprechen über ihr Lernen, geben Rückmeldung, bereiten einen Vortrag vor und werten eine Klassenumfrage aus.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "3:reflect-on-learning",
+     "id": "3:reflect-on-learning#lernberatung-klasse-3",
+     "types": [
+      "G2-977",
+      "G3-690"
+     ]
+    },
+    {
+     "point": "3:feedback-on-a-talk",
+     "id": "3:feedback-on-a-talk#feedback-im-team",
+     "types": [
+      "G2-978"
+     ]
+    },
+    {
+     "point": "2:present-with-cue-cards",
+     "id": "2:present-with-cue-cards#vortrag-vorbereiten",
+     "types": [
+      "G3-460"
+     ]
+    },
+    {
+     "point": "3:class-survey",
+     "types": [
+      "G3-461"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "de3-rechtschreibung-trainieren",
+   "slug": "rechtschreibung-trainieren-klasse-3",
+   "status": "pilot",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Rechtschreibung trainieren",
+   "metaTitle": "Deutsch Klasse 3: Rechtschreibung trainieren",
+   "metaDescription": "{L} Stunden in {W} Wochen: Verlängern, kurzer und langer Vokal, Wortstamm, Trennen am Zeilenende, Merkwörter und die Lernwörterkartei.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "2:lengthen-to-spell",
+     "id": "2:lengthen-to-spell#verlaengern-klasse-3",
+     "types": [
+      "G3-448"
+     ]
+    },
+    {
+     "point": "3:double-consonant-or-ie",
+     "types": [
+      "G3-447"
+     ]
+    },
+    {
+     "point": "3:derive-from-the-word-stem",
+     "types": [
+      "G3-446"
+     ]
+    },
+    {
+     "point": "3:hyphenate-at-line-end",
+     "types": [
+      "G3-445"
+     ]
+    },
+    {
+     "point": "K:spell-first-words",
+     "types": [
+      "G1-965"
+     ]
+    },
+    {
+     "point": "3:practise-with-a-word-card-file",
+     "types": [
+      "G3-444"
      ]
     }
    ]
@@ -9386,6 +13920,19 @@
      "pages": [
       "bildkarten-emotionen-k324-138"
      ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:big-questions",
+     "id": "K:big-questions#grosse-fragen-gefuehle",
+     "pages": [
+      "das-bin-ich-leicht-k785-7",
+      "das-bin-ich-k785-2"
+     ],
+     "titles": {
+      "das-bin-ich-leicht-k785-7": "Große Frage: Was ist Glück?",
+      "das-bin-ich-k785-2": "Große Fragen: Was macht mich froh?"
+     }
     },
     {
      "strand": "math",
@@ -10010,6 +14557,14 @@
      ]
     },
     {
+     "strand": "math",
+     "point": "K:plan-count-measure",
+     "id": "K:plan-count-measure#rezept-mengen",
+     "pages": [
+      "mengen-vergleichen-k781"
+     ]
+    },
+    {
      "strand": "science",
      "point": "K:weather-temperature",
      "id": "K:weather-temperature#kita-baecker",
@@ -10355,6 +14910,19 @@
      }
     },
     {
+     "strand": "literacy",
+     "point": "K:big-questions",
+     "id": "K:big-questions#grosse-fragen-himmel",
+     "pages": [
+      "das-bin-ich-leicht-k785-9",
+      "das-bin-ich-k785-4"
+     ],
+     "titles": {
+      "das-bin-ich-leicht-k785-9": "Große Frage: Was ist Zeit?",
+      "das-bin-ich-k785-4": "Große Fragen: Zeit, und können Tiere denken?"
+     }
+    },
+    {
      "strand": "math",
      "point": "K:before-after-back",
      "id": "K:before-after-back#kita-weltall",
@@ -10471,6 +15039,19 @@
      ]
     },
     {
+     "strand": "literacy",
+     "point": "K:big-questions",
+     "id": "K:big-questions#grosse-fragen-freundschaft",
+     "pages": [
+      "das-bin-ich-leicht-k785-6",
+      "das-bin-ich-schwer-k785-13"
+     ],
+     "titles": {
+      "das-bin-ich-leicht-k785-6": "Große Frage: Was ist ein guter Freund?",
+      "das-bin-ich-schwer-k785-13": "Große Fragen: Freundschaft und Teilen"
+     }
+    },
+    {
      "strand": "math",
      "point": "K:compare-groups",
      "id": "K:compare-groups#kita-freundschaft-paare",
@@ -10493,6 +15074,19 @@
      "pages": [
       "gefuehle-erkennen-leicht-k873-2"
      ]
+    },
+    {
+     "strand": "science",
+     "point": "K:helping-others",
+     "id": "K:helping-others#ich-bin-pate",
+     "pages": [
+      "gefuehle-erkennen-leicht-k786-2",
+      "gefuehle-erkennen-k786"
+     ],
+     "titles": {
+      "gefuehle-erkennen-leicht-k786-2": "Helfen: Wie kannst du helfen?",
+      "gefuehle-erkennen-k786": "Helfen: Wie kannst du helfen? Mit Futter fürs Tierheim"
+     }
     },
     {
      "strand": "motor",
@@ -10561,6 +15155,19 @@
      "pages": [
       "sachunterricht-sortieren-k203-4"
      ]
+    },
+    {
+     "strand": "science",
+     "point": "K:food-from-around-the-world",
+     "id": "K:food-from-around-the-world#essen-aus-aller-welt",
+     "pages": [
+      "zuordnung-leicht-k779-2",
+      "zuordnung-k779"
+     ],
+     "titles": {
+      "zuordnung-leicht-k779-2": "Womit isst man das? Zwei Gerichte",
+      "zuordnung-k779": "Womit isst man das? Drei Gerichte"
+     }
     },
     {
      "strand": "motor",
@@ -11531,6 +16138,14 @@
      ]
     },
     {
+     "strand": "math",
+     "point": "K:plan-count-measure",
+     "id": "K:plan-count-measure#picknick-planen",
+     "pages": [
+      "mengen-vergleichen-leicht-k781-2"
+     ]
+    },
+    {
      "strand": "science",
      "point": "K:sun-warms",
      "id": "K:sun-warms#kita-sommer-sonne",
@@ -11605,105 +16220,6 @@
      "pages": [
       "bilder-nachspuren-g1433",
       "bilder-nachspuren-leicht-k426-3"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "dek-dazu-und-weg",
-   "slug": "dazu-und-weg-vorschule",
-   "status": "pilot",
-   "grade": "K",
-   "subject": "math",
-   "title": "Dazu und weg: zusammen, weiter und übrig",
-   "metaTitle": "Mathe Vorschule: Dazu und weg ohne Rechenzeichen | Einheit",
-   "metaDescription": "{L} Einheiten in {W} Wochen: Vorschulkinder legen zwei Gruppen zusammen, zählen ab einer Kiste weiter und finden, wie viele übrig sind, ganz ohne Rechenzeichen.",
-   "weeks": 2,
-   "lessons": [
-    {
-     "point": "K:combine-groups",
-     "types": [
-      "K-952"
-     ]
-    },
-    {
-     "point": "K:count-on",
-     "types": [
-      "K-953"
-     ]
-    },
-    {
-     "point": "K:take-away",
-     "types": [
-      "K-954"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "de2-zeit-geld-umwandeln",
-   "slug": "zeit-geld-umwandeln-und-schaetzen-klasse-2",
-   "status": "pilot",
-   "grade": "2",
-   "subject": "math",
-   "title": "Geld und Zeit: umwandeln, schätzen, prüfen",
-   "metaTitle": "Mathe Klasse 2: Geld und Zeit umwandeln und schätzen | Einheit",
-   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder wandeln Euro und Cent, Stunden und Minuten um, prüfen Preise, Zeiten und Gewichte mit Stützpunkten und messen mit Körpermaßen.",
-   "weeks": 2,
-   "lessons": [
-    {
-     "point": "1:units-give-different-numbers",
-     "types": [
-      "G2-968"
-     ]
-    },
-    {
-     "point": "2:benchmark-quantities",
-     "types": [
-      "G2-969"
-     ]
-    },
-    {
-     "point": "2:convert-money-time-units",
-     "types": [
-      "G2-970"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "g3-raum-und-form",
-   "slug": "raum-und-form-netze-ansichten-plaene-klasse-3",
-   "status": "pilot",
-   "grade": "3",
-   "subject": "math",
-   "title": "Raum und Form: Netze, Muster und Pläne",
-   "metaTitle": "Mathe Klasse 3: Würfelnetze, Bandornamente, Lagepläne | Einheit",
-   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder falten Würfelnetze, kippen Würfel, vergrößern im Gitter, spiegeln, setzen Bandornamente fort und lesen Lagepläne.",
-   "weeks": 2,
-   "lessons": [
-    {
-     "point": "3:frieze-patterns-tilings",
-     "types": [
-      "G3-997"
-     ]
-    },
-    {
-     "point": "3:cube-nets-and-tipping",
-     "types": [
-      "G3-994"
-     ]
-    },
-    {
-     "point": "3:enlarge-reduce-grid",
-     "types": [
-      "G3-995"
-     ]
-    },
-    {
-     "point": "3:plans-and-perspectives",
-     "types": [
-      "G3-998"
      ]
     }
    ]
@@ -11807,9 +16323,9 @@
    "slug": "jahresplan-sachthemen-vorschule",
    "grade": "K",
    "subject": "sachunterricht",
-   "title": "Sachthemen Vorschule: Jahresplan für {weeks} Wochen",
-   "metaTitle": "Sachthemen Vorschule: Jahresplan {weeks} Wochen ({units} Einheiten)",
-   "metaDescription": "{units} Einheiten Natur, Körper, Feste und Forschen für die Vorschule in sinnvoller Reihenfolge, etwa {weeks} Wochen im Kita-Jahr, mit allen Angeboten.",
+   "title": "Sachthemen Vorschule: Themenplan zur Auswahl",
+   "metaTitle": "Sachthemen Vorschule: Themenplan ({units} Einheiten)",
+   "metaDescription": "{units} Einheiten mit Sachthemen für die Vorschule in sinnvoller Reihenfolge, mehr, als ein Kita-Jahr fasst: Wähl aus, was zu deiner Gruppe passt.",
    "units": [
     "dek-ich-und-die-anderen",
     "dek-unser-kindergarten",
@@ -11834,9 +16350,9 @@
    "slug": "stoffverteilung-mathe-klasse-1",
    "grade": "1",
    "subject": "math",
-   "title": "Mathe Klasse 1: Stoffverteilung für {weeks} Wochen",
-   "metaTitle": "Mathe Klasse 1: Stoffverteilung für {weeks} Wochen ({units} Einheiten)",
-   "metaDescription": "{units} Unterrichtseinheiten für Mathe Klasse 1 in Unterrichtsreihenfolge, etwa {weeks} Wochen (kein ganzes Schuljahr), mit den Stunden jeder Einheit.",
+   "title": "Mathe Klasse 1: Stoffverteilungsplan",
+   "metaTitle": "Stoffverteilungsplan Mathe Klasse 1 ({units} Einheiten)",
+   "metaDescription": "{units} Unterrichtseinheiten für Mathe Klasse 1 in Unterrichtsreihenfolge, jede mit ihren Stunden, Zielen, Lehrerhinweisen und Arbeitsblättern.",
    "units": [
     "de1-zahlen-bis-10",
     "g1-add-subtract-within-10",
@@ -11853,9 +16369,9 @@
    "slug": "stoffverteilung-mathe-klasse-2",
    "grade": "2",
    "subject": "math",
-   "title": "Mathe Klasse 2: Stoffverteilung für {weeks} Wochen",
-   "metaTitle": "Mathe Klasse 2: Stoffverteilung für {weeks} Wochen ({units} Einheiten)",
-   "metaDescription": "{units} Unterrichtseinheiten für Mathe Klasse 2 in Unterrichtsreihenfolge, etwa {weeks} Wochen (kein ganzes Schuljahr), mit den Stunden jeder Einheit.",
+   "title": "Mathe Klasse 2: Stoffverteilungsplan",
+   "metaTitle": "Stoffverteilungsplan Mathe Klasse 2 ({units} Einheiten)",
+   "metaDescription": "{units} Unterrichtseinheiten für Mathe Klasse 2 in Unterrichtsreihenfolge, jede mit ihren Stunden, Zielen, Lehrerhinweisen und Arbeitsblättern.",
    "units": [
     "de2-zahlen-bis-100",
     "de2-plus-minus-bis-100",
@@ -11873,9 +16389,9 @@
    "slug": "stoffverteilung-mathe-klasse-3",
    "grade": "3",
    "subject": "math",
-   "title": "Mathe Klasse 3: Stoffverteilung für {weeks} Wochen",
-   "metaTitle": "Mathe Klasse 3: Stoffverteilung für {weeks} Wochen ({units} Einheiten)",
-   "metaDescription": "{units} Unterrichtseinheiten für Mathe Klasse 3 in Unterrichtsreihenfolge, etwa {weeks} Wochen (kein ganzes Schuljahr), mit den Stunden jeder Einheit.",
+   "title": "Mathe Klasse 3: Stoffverteilungsplan",
+   "metaTitle": "Stoffverteilungsplan Mathe Klasse 3 ({units} Einheiten)",
+   "metaDescription": "{units} Unterrichtseinheiten für Mathe Klasse 3 in Unterrichtsreihenfolge, jede mit ihren Stunden, Zielen, Lehrerhinweisen und Arbeitsblättern.",
    "units": [
     "de3-zahlen-bis-1000",
     "de3-halbschriftlich-plus-minus",
@@ -11893,9 +16409,9 @@
    "slug": "stoffverteilung-deutsch-klasse-1",
    "grade": "1",
    "subject": "literacy",
-   "title": "Deutsch Klasse 1: Stoffverteilung für {weeks} Wochen",
-   "metaTitle": "Deutsch Klasse 1: Stoffverteilung für {weeks} Wochen ({units} Einheiten)",
-   "metaDescription": "{units} Unterrichtseinheiten für Deutsch Klasse 1 in Unterrichtsreihenfolge, etwa {weeks} Wochen (kein ganzes Schuljahr), mit den Stunden jeder Einheit.",
+   "title": "Deutsch Klasse 1: Stoffverteilungsplan zur Auswahl",
+   "metaTitle": "Stoffverteilungsplan Deutsch Klasse 1 ({units} Einheiten)",
+   "metaDescription": "{units} Einheiten Deutsch Klasse 1 in Unterrichtsreihenfolge, mehr, als ein Schuljahr fasst: Wähl aus, was der Lehrplan deines Bundeslandes verlangt.",
    "units": [
     "de1-ankommen",
     "de1-erste-buchstaben",
@@ -11914,9 +16430,9 @@
    "slug": "stoffverteilung-deutsch-klasse-2",
    "grade": "2",
    "subject": "literacy",
-   "title": "Deutsch Klasse 2: Stoffverteilung für {weeks} Wochen",
-   "metaTitle": "Deutsch Klasse 2: Stoffverteilung für {weeks} Wochen ({units} Einheiten)",
-   "metaDescription": "{units} Unterrichtseinheiten für Deutsch Klasse 2 in Unterrichtsreihenfolge, etwa {weeks} Wochen (kein ganzes Schuljahr), mit den Stunden jeder Einheit.",
+   "title": "Deutsch Klasse 2: Stoffverteilungsplan zur Auswahl",
+   "metaTitle": "Stoffverteilungsplan Deutsch Klasse 2 ({units} Einheiten)",
+   "metaDescription": "{units} Einheiten Deutsch Klasse 2 in Unterrichtsreihenfolge, mehr, als ein Schuljahr fasst: Wähl aus, was der Lehrplan deines Bundeslandes verlangt.",
    "units": [
     "de2-miteinander-sprechen",
     "g2-sentences-and-grammar",
@@ -11937,19 +16453,22 @@
    "slug": "stoffverteilung-deutsch-klasse-3",
    "grade": "3",
    "subject": "literacy",
-   "title": "Deutsch Klasse 3: Stoffverteilung in {units} Einheiten",
-   "metaTitle": "Deutsch Klasse 3: Stoffverteilungsplan mit {units} Einheiten",
-   "metaDescription": "{units} Unterrichtseinheiten für Deutsch Klasse 3 in Unterrichtsreihenfolge, jede mit ihren Stunden, Arbeitsblättern und Wochen, zum Planen von Klasse 3.",
+   "title": "Deutsch Klasse 3: Stoffverteilungsplan zur Auswahl",
+   "metaTitle": "Stoffverteilungsplan Deutsch Klasse 3 ({units} Einheiten)",
+   "metaDescription": "{units} Einheiten Deutsch Klasse 3 in Unterrichtsreihenfolge, mehr, als ein Schuljahr fasst: Wähl aus, was der Lehrplan deines Bundeslandes verlangt.",
    "units": [
     "de3-gespraeche-fuehren",
     "g3-words-and-their-meanings",
     "de3-wortarten-genauer",
     "de3-saetze-untersuchen",
     "de3-woerterbuch-und-rechtschreibung",
+    "de3-rechtschreibung-trainieren",
     "de3-erzaehlung-schreiben",
     "de3-berichten-und-beschreiben",
     "de3-sachtexte-und-lesestrategien",
+    "de3-medien-und-quellen",
     "de3-buecher-vorstellen",
+    "de3-lernen-und-praesentieren",
     "de3-maerchen-fabeln-sagen",
     "de3-gedichte-vorlesen-theater"
    ]
@@ -11959,18 +16478,38 @@
    "slug": "stoffverteilung-sachunterricht-klasse-1",
    "grade": "1",
    "subject": "sachunterricht",
-   "title": "Sachunterricht Klasse 1: Stoffverteilung für {weeks} Wochen",
-   "metaTitle": "Stoffverteilungsplan Sachunterricht Klasse 1 ({weeks} Wochen)",
-   "metaDescription": "{units} Unterrichtseinheiten für Sachunterricht Klasse 1 in Unterrichtsreihenfolge für rund {weeks} Schulwochen, jede mit ihren Stunden und Arbeitsblättern.",
+   "title": "Sachunterricht Klasse 1: Stoffverteilungsplan",
+   "metaTitle": "Stoffverteilungsplan Sachunterricht Klasse 1 ({units} Einheiten)",
+   "metaDescription": "{units} Unterrichtseinheiten Sachunterricht Klasse 1 im Jahreslauf, jede mit ihren Stunden und Arbeitsblättern, dazu weitere Themen zur Auswahl.",
    "units": [
     "su1-wir-sind-eine-klasse",
-    "su1-sicher-auf-dem-schulweg",
     "su1-herbst-baeume-blaetter-fruechte",
+    "su1-sicher-auf-dem-schulweg",
     "su1-koerper-und-sinne",
+    "su1-fruehling-fruehblueher-samen",
     "su1-gesund-essen-zaehne-fit",
     "su1-zeit-tag-jahr-frueher-heute",
-    "su1-fruehling-fruehblueher-samen",
     "su1-tiere-haustiere-bauernhof"
+   ]
+  },
+  {
+   "id": "plan-1-sachunterricht-themen",
+   "slug": "sachunterricht-klasse-1-weitere-themen",
+   "grade": "1",
+   "subject": "sachunterricht",
+   "title": "Sachunterricht Klasse 1: weitere Themen zur Auswahl",
+   "metaTitle": "Sachunterricht Klasse 1: weitere Themen ({units} Einheiten)",
+   "metaDescription": "{units} weitere Einheiten Sachunterricht Klasse 1 zu den Lehrplänen von Bayern, NRW und Sachsen: Wähl aus, was der Lehrplan deines Landes verlangt.",
+   "choice": true,
+   "units": [
+    "de1-su-gefuehle-und-hilfe",
+    "de1-su-schule-und-umgebung",
+    "de1-su-hoeren-und-schall",
+    "de1-su-licht-und-spiegel",
+    "de1-su-winterzeit",
+    "de1-su-sonne-mond-sterne",
+    "de1-su-stoffe-untersuchen",
+    "de1-su-tiere-pflanzen-wachsen"
    ]
   },
   {
@@ -11978,19 +16517,42 @@
    "slug": "stoffverteilung-sachunterricht-klasse-2",
    "grade": "2",
    "subject": "sachunterricht",
-   "title": "Sachunterricht Klasse 2: Stoffverteilung für {weeks} Wochen",
-   "metaTitle": "Stoffverteilungsplan Sachunterricht Klasse 2 ({weeks} Wochen)",
-   "metaDescription": "{units} Unterrichtseinheiten für Sachunterricht Klasse 2 in Unterrichtsreihenfolge für rund {weeks} Schulwochen, jede mit ihren Stunden und Arbeitsblättern.",
+   "title": "Sachunterricht Klasse 2: Stoffverteilungsplan",
+   "metaTitle": "Stoffverteilungsplan Sachunterricht Klasse 2 ({units} Einheiten)",
+   "metaDescription": "{units} Unterrichtseinheiten Sachunterricht Klasse 2 im Jahreslauf, jede mit ihren Stunden und Arbeitsblättern, dazu weitere Themen zur Auswahl.",
    "units": [
     "su2-familie-wuensche-werbung",
     "su2-unser-ort-plaene-wege",
     "su2-luft-wind-wetter",
     "su2-feuer-notruf-berufe",
     "su2-licht-schatten-magnete",
+    "su2-wiese-und-hecke",
     "su2-wasser-und-stoffe",
     "su2-umwelt-muell-wasser-energie",
-    "su2-wiese-und-hecke",
     "su2-werkzeuge-tuerme-fahrzeuge"
+   ]
+  },
+  {
+   "id": "plan-2-sachunterricht-themen",
+   "slug": "sachunterricht-klasse-2-weitere-themen",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "title": "Sachunterricht Klasse 2: weitere Themen zur Auswahl",
+   "metaTitle": "Sachunterricht Klasse 2: weitere Themen ({units} Einheiten)",
+   "metaDescription": "{units} weitere Einheiten Sachunterricht Klasse 2 zu den Lehrplänen von Bayern, NRW und Sachsen: Wähl aus, was der Lehrplan deines Landes verlangt.",
+   "choice": true,
+   "units": [
+    "de2-su-zusammen-in-klasse-und-gemeinde",
+    "de2-su-gefuehle-und-schutz",
+    "de2-su-land-und-wasser",
+    "de2-su-warm-und-kalt",
+    "de2-su-gesund-bleiben",
+    "de2-su-was-im-essen-steckt",
+    "de2-su-frueher-heute-morgen",
+    "de2-su-materialien",
+    "de2-su-schwimmen-und-sinken",
+    "de2-su-kaufen-und-verkaufen",
+    "de2-su-pflanzen"
    ]
   },
   {
@@ -11998,9 +16560,9 @@
    "slug": "stoffverteilung-sachunterricht-klasse-3",
    "grade": "3",
    "subject": "sachunterricht",
-   "title": "Sachunterricht Klasse 3: Stoffverteilung für {weeks} Wochen",
-   "metaTitle": "Stoffverteilungsplan Sachunterricht Klasse 3 ({weeks} Wochen)",
-   "metaDescription": "{units} Unterrichtseinheiten für Sachunterricht Klasse 3 in Unterrichtsreihenfolge für rund {weeks} Schulwochen, jede mit ihren Stunden und Arbeitsblättern.",
+   "title": "Sachunterricht Klasse 3: Stoffverteilungsplan",
+   "metaTitle": "Stoffverteilungsplan Sachunterricht Klasse 3 ({units} Einheiten)",
+   "metaDescription": "{units} Unterrichtseinheiten Sachunterricht Klasse 3 im Jahreslauf, jede mit ihren Stunden und Arbeitsblättern, dazu weitere Themen zur Auswahl.",
    "units": [
     "su3-kinderrechte-mitbestimmung-medien",
     "su3-der-wald",
@@ -12010,6 +16572,33 @@
     "su3-gesund-bleiben",
     "su3-orientierung",
     "su3-frueher-und-heute"
+   ]
+  },
+  {
+   "id": "plan-3-sachunterricht-themen",
+   "slug": "sachunterricht-klasse-3-weitere-themen",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "title": "Sachunterricht Klasse 3: weitere Themen zur Auswahl",
+   "metaTitle": "Sachunterricht Klasse 3: weitere Themen ({units} Einheiten)",
+   "metaDescription": "{units} weitere Einheiten Sachunterricht Klasse 3 zu den Lehrplänen von Bayern, NRW und Sachsen: Wähl aus, was der Lehrplan deines Landes verlangt.",
+   "choice": true,
+   "units": [
+    "de3-su-streit-und-grenzen",
+    "de3-su-medien-und-konsum",
+    "de3-su-wie-tiere-ueberleben",
+    "de3-su-menschen-und-waren",
+    "de3-su-wetter",
+    "de3-su-feuer",
+    "de3-su-kraefte-und-bewegung",
+    "de3-su-bruecken-und-balance",
+    "de3-su-arbeit-und-technik",
+    "de3-su-unser-koerper",
+    "de3-su-unser-landkreis",
+    "de3-su-unsere-gemeinde",
+    "de3-su-spuren-der-vergangenheit",
+    "de3-su-sonne-erde-planeten",
+    "de3-su-teich-und-bach"
    ]
   }
  ]

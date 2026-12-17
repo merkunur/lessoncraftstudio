@@ -77,6 +77,8 @@ export interface UnitPlan {
   subject: string;
   title: string;
   metaTitle: string;
+  /** a plan of further units to choose from beside the year plan (German Sachunterricht): not a school year in order */
+  choice?: true;
   metaDescription: string;
   weeks: number;
   /** the name the standards of its units are shown under ("Common Core"); null when no unit shows a standard */

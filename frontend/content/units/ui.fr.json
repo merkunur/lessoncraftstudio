@@ -137,5 +137,6 @@
   "themePlanLead": "{units} thèmes dans l'ordre de l'année scolaire, {weeks} semaines en tout. Chaque thème a quatre ateliers par jour : langage, mathématiques, explorer le monde, motricité fine et arts.",
   "themePlanHonest": "Déplacez un thème à une autre semaine, ou laissez-en un de côté, pour l'adapter à votre calendrier et à votre classe.",
   "insidePagesTheme": "{n} fiches à imprimer, chacune choisie pour ce thème",
-  "themeTeacherLead": "Imprimez toutes les fiches du thème en une fois, précédées du guide de l'enseignant. Le guide présente la semaine en un coup d'œil, une page pour chaque atelier du jour avec son déroulement et sa note pour l'enseignant, et la grille d'observation."
+  "themeTeacherLead": "Imprimez toutes les fiches du thème en une fois, précédées du guide de l'enseignant. Le guide présente la semaine en un coup d'œil, une page pour chaque atelier du jour avec son déroulement et sa note pour l'enseignant, et la grille d'observation.",
+  "planHonestOver": "Ces séquences dépassent une année scolaire. Choisissez ce que demande votre programme et servez-vous du nombre de semaines pour les placer dans votre année."
 }

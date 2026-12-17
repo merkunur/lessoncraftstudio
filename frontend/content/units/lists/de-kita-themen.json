@@ -309,6 +309,23 @@
       "schwunguebungen-leicht-blumen-k385",
       "schwunguebungen-leicht-emotionen-k236-40"
      ]
+    },
+    {
+     "point": "K:big-questions",
+     "types": [
+      "K-785"
+     ],
+     "strand": "literacy",
+     "hint": "Was macht mich froh? Was ist Glück?",
+     "id": "grosse-fragen-gefuehle",
+     "pages": [
+      "das-bin-ich-leicht-k785-7",
+      "das-bin-ich-k785-2"
+     ],
+     "titles": {
+      "das-bin-ich-leicht-k785-7": "Große Frage: Was ist Glück?",
+      "das-bin-ich-k785-2": "Große Fragen: Was macht mich froh?"
+     }
     }
    ]
   },
@@ -1154,6 +1171,18 @@
      "pages": [
       "reihenfolge-und-lebenszyklen-leicht-k987-2"
      ]
+    },
+    {
+     "point": "K:plan-count-measure",
+     "types": [
+      "K-781"
+     ],
+     "strand": "math",
+     "hint": "Bildrezept: wie viele Äpfel?",
+     "id": "rezept-mengen",
+     "pages": [
+      "mengen-vergleichen-k781"
+     ]
     }
    ]
   },
@@ -1637,6 +1666,23 @@
       "bilder-nachspuren-k430",
       "bilder-nachspuren-leicht-k424-3"
      ]
+    },
+    {
+     "point": "K:big-questions",
+     "types": [
+      "K-785"
+     ],
+     "strand": "literacy",
+     "hint": "Was ist Zeit? Tag, Nacht, Jahr",
+     "id": "grosse-fragen-himmel",
+     "pages": [
+      "das-bin-ich-leicht-k785-9",
+      "das-bin-ich-k785-4"
+     ],
+     "titles": {
+      "das-bin-ich-leicht-k785-9": "Große Frage: Was ist Zeit?",
+      "das-bin-ich-k785-4": "Große Fragen: Zeit, und können Tiere denken?"
+     }
     }
    ]
   },
@@ -1808,6 +1854,40 @@
      "pages": [
       "mengen-vergleichen-leicht-fruhling-k641"
      ]
+    },
+    {
+     "point": "K:big-questions",
+     "types": [
+      "K-785"
+     ],
+     "strand": "literacy",
+     "hint": "Was ist ein guter Freund?",
+     "id": "grosse-fragen-freundschaft",
+     "pages": [
+      "das-bin-ich-leicht-k785-6",
+      "das-bin-ich-schwer-k785-13"
+     ],
+     "titles": {
+      "das-bin-ich-leicht-k785-6": "Große Frage: Was ist ein guter Freund?",
+      "das-bin-ich-schwer-k785-13": "Große Fragen: Freundschaft und Teilen"
+     }
+    },
+    {
+     "point": "K:helping-others",
+     "types": [
+      "K-786"
+     ],
+     "strand": "science",
+     "hint": "Helfen: wer braucht was?",
+     "id": "ich-bin-pate",
+     "pages": [
+      "gefuehle-erkennen-leicht-k786-2",
+      "gefuehle-erkennen-k786"
+     ],
+     "titles": {
+      "gefuehle-erkennen-leicht-k786-2": "Helfen: Wie kannst du helfen?",
+      "gefuehle-erkennen-k786": "Helfen: Wie kannst du helfen? Mit Futter fürs Tierheim"
+     }
     }
    ]
   },
@@ -1900,6 +1980,23 @@
       "schwunguebungen-leicht-gemuse-sw-k236-90",
       "bilder-nachspuren-k426"
      ]
+    },
+    {
+     "point": "K:food-from-around-the-world",
+     "types": [
+      "K-779"
+     ],
+     "strand": "science",
+     "hint": "Essen aus aller Welt: Löffel, Gabel, Stäbchen, Hand",
+     "id": "essen-aus-aller-welt",
+     "pages": [
+      "zuordnung-leicht-k779-2",
+      "zuordnung-k779"
+     ],
+     "titles": {
+      "zuordnung-leicht-k779-2": "Womit isst man das? Zwei Gerichte",
+      "zuordnung-k779": "Womit isst man das? Drei Gerichte"
+     }
     }
    ]
   },
@@ -3236,6 +3333,18 @@
      "hint": "leicht (die Vorschule nutzt den Typ)",
      "pages": [
       "sonne-mond-und-planeten-leicht-k703-6"
+     ]
+    },
+    {
+     "point": "K:plan-count-measure",
+     "types": [
+      "K-781"
+     ],
+     "strand": "math",
+     "hint": "Picknick planen: reichen die Becher?",
+     "id": "picknick-planen",
+     "pages": [
+      "mengen-vergleichen-leicht-k781-2"
      ]
     }
    ]

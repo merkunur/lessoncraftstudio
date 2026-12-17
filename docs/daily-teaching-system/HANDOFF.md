@@ -166,6 +166,16 @@ de-lit-c2-add + the 34 SU units (one notes round); the readers G2c/G2d; P8 weeks
   one round. SU-D reviewed (A 98 rows/14 must, B 55/8): fix brief `sud/BRIEF-SUD-FIX.md` (not yet sent). LIT-C2
   reviewed (57/11): fixer RUNNING (`litc2/BRIEF-LITC2-FIX.md`). Illustrator RUNNING: 24 drawings (`litc2/BRIEF-ART-LIT.md`,
   20 Deutsch/Kita slots + G2-746 gungbrada/kapsylopnare/spett/ramp, which the Swedish noso bank also waits for).
+  Night: ALL FOUR BATCHES LIVE + COMMITTED (`cfe8657e2`): ygc 732, ygd 275, yge 210, ygf 795 = 2,012 pages; 24
+  drawings locked; crosswalks with the grade-band rule (teach only at the page's grade): 276 teach / 133 needs / 49
+  ruled of 458 (the 133 need a builder batch before G4). PLACED (not yet committed): de-sachunterricht-add (34 SU units,
+  64 rows; 7 US-shaped originals swapped for their German twins G3-860…866), de-lit-c2-add (3 units, 69 rows; its 7
+  Kita rows moved into `lists/de-kita-themen.json` with exact pages, `kita-defs.de.js` rebuilt: 36 units, 220
+  lessons), math +2 rows (dek-dazu-und-weg K-273, de2-zeit-geld-umwandeln G2-290: each unit ≥ 4 lessons). German: 200
+  units, 1,352 lessons. NOTES ROUND RUNNING: brief `stage-f/vorschule-de/notes-c3/BRIEF-NOTES-C3.md`, Writer SU (251,
+  `notes/de-sachunterricht-c3.js`) + Writer DM (134, `notes/de-{literacy,math,theme}-c3.js`); then ONE reviewer, apply,
+  assemble + gates, commit. NEXT: readers G2c (brief ready `readers-de/b2c/BRIEF-G2c.md`), P8 weeks
+  (`build-de-weeks.js` after assemble), the needs batch (133), G2d, visible, deploy, G4.
 
 
 ## Not without the owner

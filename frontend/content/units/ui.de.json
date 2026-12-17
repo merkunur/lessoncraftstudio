@@ -119,5 +119,11 @@
  "dayMore": "Weitere Blätter aus dem Generator",
  "slotRoutine": "Das macht die Klasse",
  "guideNoPage": "Ohne Arbeitsblatt: Du leitest diese Stunde an",
- "dayRoutine": "die Übung mit der ganzen Klasse"
+ "dayRoutine": "die Übung mit der ganzen Klasse",
+ "hubChoicePlanLink": "Weitere Einheiten im Überblick: {title}",
+ "choicePlanEyebrow": "Weitere Themen zur Auswahl",
+ "choicePlanLead": "{units} weitere Einheiten mit {lessons} Stunden. Jede steht für sich: Wähl aus, was der Lehrplan deines Bundeslandes verlangt.",
+ "choicePlanHonest": "Diese Einheiten ergänzen den Stoffverteilungsplan der Klasse. Zusammen sind es mehr, als ein Schuljahr fasst; die Reihenfolge ist nur ein Vorschlag.",
+ "choicePlanTableTitle": "Die Einheiten im Überblick",
+ "planHonestOver": "Diese Einheiten sind mehr, als ein Schuljahr fasst. Wähl aus, was der Lehrplan deines Bundeslandes verlangt, und bau es mit den Wochenzahlen in deine Jahresplanung ein."
 }

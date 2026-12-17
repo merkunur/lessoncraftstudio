@@ -1226,10 +1226,10 @@
      "type": "G1-444"
     },
     {
-     "key": "numbers",
+     "key": "problems",
      "minutes": 10,
-     "point": "1:number-words",
-     "type": "G1-223"
+     "point": "1:word-problems",
+     "type": "G1-213"
     },
     {
      "key": "closing",
@@ -1613,8 +1613,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "1:time-read",
-     "type": "G1-148"
+     "point": "1:near-doubles",
+     "type": "G1-449"
     },
     {
      "key": "numbers",
@@ -1653,8 +1653,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "1:time-set-hands",
-     "type": "G1-233"
+     "point": "1:time-read",
+     "type": "G1-148"
     },
     {
      "key": "numbers",
@@ -1692,8 +1692,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "1:time-read",
-     "type": "G1-148"
+     "point": "1:time-set-hands",
+     "type": "G1-233"
     },
     {
      "key": "numbers",
@@ -1732,8 +1732,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "1:time-set-hands",
-     "type": "G1-233"
+     "point": "1:time-read",
+     "type": "G1-148"
     },
     {
      "key": "numbers",
@@ -1849,8 +1849,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "1:measure-length-units",
-     "type": "G1-139"
+     "point": "1:coins",
+     "type": "G1-228"
     },
     {
      "key": "numbers",
@@ -1903,6 +1903,85 @@
      "point": "K:mazes",
      "type": "K-411",
      "title": "Zähl mit dem Elefanten bis zur Wassermelone"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-32",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-32",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 32",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 32: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 32 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:shape-attributes",
+     "type": "G1-382"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "1:word-problems",
+     "type": "G1-213"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-33",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-33",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 33",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 33: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 33 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-125"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:picture-graphs-sort-count",
+     "type": "G1-141"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-words",
+     "type": "G1-223"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-411",
+     "title": "Zähl mit dem Hund bis zum Ball"
     }
    ]
   },
@@ -2046,8 +2125,8 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "1:letter-sound-intro",
-     "type": "G1-681"
+     "point": "K:rhyme",
+     "type": "K-232"
     },
     {
      "key": "writing",
@@ -2083,16 +2162,16 @@
      "type": "K-229"
     },
     {
-     "key": "phonics",
-     "minutes": 15,
-     "point": "K:rhyme",
-     "type": "K-232"
-    },
-    {
      "key": "reading",
-     "minutes": 10,
+     "minutes": 15,
      "point": "K:category-sort",
      "type": "K-235"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:all-about-me-personal",
+     "type": "K-323"
     },
     {
      "key": "closing",
@@ -2326,10 +2405,10 @@
      "type": "K-232"
     },
     {
-     "key": "writing",
+     "key": "reading",
      "minutes": 10,
-     "point": "K:cvc-build",
-     "type": "K-231"
+     "point": "K:story-sequencing",
+     "type": "K-379"
     },
     {
      "key": "closing",
@@ -2439,10 +2518,10 @@
      "type": "K-245"
     },
     {
-     "key": "phonics",
+     "key": "reading",
      "minutes": 15,
-     "point": "1:similar-sounds",
-     "type": "G1-699"
+     "point": "K:story-sequencing",
+     "type": "K-379"
     },
     {
      "key": "writing",
@@ -2481,8 +2560,8 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "1:rhyming",
-     "type": "G1-309"
+     "point": "1:letter-sound-intro",
+     "type": "G1-681"
     },
     {
      "key": "reading",
@@ -2521,8 +2600,8 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "1:similar-sounds",
-     "type": "G1-699"
+     "point": "K:rhyme",
+     "type": "K-352"
     },
     {
      "key": "writing",
@@ -2559,16 +2638,16 @@
      "title": "Buchstabe M m nachspuren"
     },
     {
-     "key": "phonics",
+     "key": "reading",
      "minutes": 15,
-     "point": "1:rhyming",
-     "type": "G1-309"
+     "point": "K:story-sequencing",
+     "type": "K-379"
     },
     {
-     "key": "reading",
+     "key": "phonics",
      "minutes": 10,
-     "point": "K:word-picture-match",
-     "type": "K-225"
+     "point": "1:letter-sound-intro",
+     "type": "G1-690"
     },
     {
      "key": "closing",
@@ -2599,10 +2678,10 @@
      "type": "K-289"
     },
     {
-     "key": "phonics",
+     "key": "reading",
      "minutes": 15,
-     "point": "1:phoneme-boxes",
-     "type": "G1-312"
+     "point": "K:word-picture-match",
+     "type": "K-225"
     },
     {
      "key": "writing",
@@ -2641,14 +2720,14 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "1:digraphs",
-     "type": "G1-380"
+     "point": "1:similar-sounds",
+     "type": "G1-699"
     },
     {
-     "key": "writing",
+     "key": "reading",
      "minutes": 10,
-     "point": "1:spell-picture-words",
-     "type": "G1-259"
+     "point": "K:story-sequencing",
+     "type": "K-379"
     },
     {
      "key": "closing",
@@ -2680,8 +2759,8 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "1:phoneme-boxes",
-     "type": "G1-312"
+     "point": "K:rhyme",
+     "type": "K-352"
     },
     {
      "key": "writing",
@@ -2720,15 +2799,14 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "1:digraphs",
-     "type": "G1-380",
-     "title": "Buchstabengruppen ei, au und ng: Welche hörst du?"
+     "point": "1:similar-sounds",
+     "type": "G1-699"
     },
     {
-     "key": "writing",
+     "key": "reading",
      "minutes": 10,
-     "point": "1:spell-picture-words",
-     "type": "G1-259"
+     "point": "K:story-sequencing",
+     "type": "K-379"
     },
     {
      "key": "closing",
@@ -2760,8 +2838,8 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "1:syllable-vowel",
-     "type": "G1-329"
+     "point": "1:phoneme-boxes",
+     "type": "G1-312"
     },
     {
      "key": "writing",
@@ -2804,10 +2882,10 @@
      "type": "K-352"
     },
     {
-     "key": "writing",
+     "key": "reading",
      "minutes": 10,
-     "point": "1:spell-picture-words",
-     "type": "G1-259"
+     "point": "K:story-sequencing",
+     "type": "K-379"
     },
     {
      "key": "closing",
@@ -2837,16 +2915,16 @@
      "type": "K-289"
     },
     {
-     "key": "reading",
+     "key": "phonics",
      "minutes": 15,
-     "point": "1:read-and-follow",
-     "type": "G1-242"
+     "point": "1:phoneme-boxes",
+     "type": "G1-312"
     },
     {
-     "key": "phonics",
+     "key": "writing",
      "minutes": 10,
-     "point": "1:similar-sounds",
-     "type": "G1-699"
+     "point": "K:cvc-build",
+     "type": "K-231"
     },
     {
      "key": "closing",
@@ -2877,16 +2955,16 @@
      "title": "Buchstabe Q q nachspuren"
     },
     {
-     "key": "reading",
+     "key": "phonics",
      "minutes": 15,
-     "point": "1:cloze",
-     "type": "G1-350"
+     "point": "1:digraphs",
+     "type": "G1-380"
     },
     {
-     "key": "phonics",
+     "key": "reading",
      "minutes": 10,
-     "point": "1:rhyming",
-     "type": "G1-309"
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-334"
     },
     {
      "key": "closing",
@@ -2916,16 +2994,16 @@
      "type": "K-289"
     },
     {
-     "key": "reading",
+     "key": "phonics",
      "minutes": 15,
-     "point": "1:read-and-follow",
-     "type": "G1-242"
+     "point": "1:syllable-vowel",
+     "type": "G1-329"
     },
     {
-     "key": "phonics",
+     "key": "writing",
      "minutes": 10,
-     "point": "1:phoneme-boxes",
-     "type": "G1-312"
+     "point": "1:spell-picture-words",
+     "type": "G1-259"
     },
     {
      "key": "closing",
@@ -2956,17 +3034,16 @@
      "title": "Buchstabe R r nachspuren"
     },
     {
-     "key": "reading",
+     "key": "phonics",
      "minutes": 15,
-     "point": "1:cloze",
-     "type": "G1-350"
+     "point": "1:letter-sound-intro",
+     "type": "G1-690"
     },
     {
-     "key": "phonics",
+     "key": "reading",
      "minutes": 10,
-     "point": "1:digraphs",
-     "type": "G1-380",
-     "title": "Buchstabengruppen pf, sch und ng: Welche hörst du?"
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-334"
     },
     {
      "key": "closing",
@@ -2997,16 +3074,16 @@
      "type": "K-284"
     },
     {
-     "key": "reading",
-     "minutes": 15,
-     "point": "1:question-words",
-     "type": "G1-374"
-    },
-    {
      "key": "phonics",
-     "minutes": 10,
+     "minutes": 15,
      "point": "1:syllable-vowel",
      "type": "G1-329"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-259"
     },
     {
      "key": "closing",
@@ -3037,16 +3114,16 @@
      "title": "Buchstabe A a nachspuren"
     },
     {
-     "key": "reading",
+     "key": "phonics",
      "minutes": 15,
-     "point": "1:opposites",
-     "type": "G1-337"
+     "point": "1:similar-sounds",
+     "type": "G1-699"
     },
     {
-     "key": "phonics",
+     "key": "reading",
      "minutes": 10,
-     "point": "K:rhyme",
-     "type": "K-352"
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-334"
     },
     {
      "key": "closing",
@@ -3054,6 +3131,439 @@
      "point": "1:mazes",
      "type": "G1-420",
      "title": "Hilf der Schildkröte zur Wassermelone"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-30",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-30",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 30",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 30: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 30 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "K-284"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme",
+     "type": "K-352"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-259"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-31",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-31",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 31",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 31: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 31 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-formation",
+     "type": "K-238"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:phoneme-boxes",
+     "type": "G1-312"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-334"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-409"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-32",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-32",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 32",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 32: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 32 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "K-284"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:digraphs",
+     "type": "G1-380",
+     "title": "Buchstabengruppen ei, au und ng: Welche hörst du?"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-259"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-33",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-33",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 33",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 33: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 33 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-formation",
+     "type": "K-238"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:letter-sound-intro",
+     "type": "G1-690"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-334"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-409",
+     "title": "Von A bis Z mit dem Hubschrauber zum Berg"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-34",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-34",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 34",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 34: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 34 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "K-284"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:syllable-vowel",
+     "type": "G1-329"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-259"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-35",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-35",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 35",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 35: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 35 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-formation",
+     "type": "K-238"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:similar-sounds",
+     "type": "G1-699"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-334"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-409"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-36",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-36",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 36",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 36: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 36 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "K-284"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:phoneme-boxes",
+     "type": "G1-312"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-259"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-37",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-37",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 37",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 37: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 37 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-formation",
+     "type": "K-238"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:digraphs",
+     "type": "G1-380",
+     "title": "Buchstabengruppen pf, sch und ng: Welche hörst du?"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:singular-plural",
+     "type": "K-302"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-38",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-38",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 38",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 38: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 38 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "K-284"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:read-and-follow",
+     "type": "G1-242"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-690"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-39",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-39",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 39,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 39",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 39: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 39 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-formation",
+     "type": "K-238"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:cloze",
+     "type": "G1-350"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:syllable-vowel",
+     "type": "G1-329"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-40",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-40",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 40,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 40",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 40: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 40 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "K-284"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:read-and-follow",
+     "type": "G1-242"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:similar-sounds",
+     "type": "G1-699"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421",
+     "title": "Hilf dem Regenwurm zum Blatt"
     }
    ]
   },
@@ -3472,8 +3982,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "2:measure-with-ruler",
-     "type": "G2-235"
+     "point": "2:number-line-not-from-zero",
+     "type": "G2-305"
     },
     {
      "key": "numbers",
@@ -3825,8 +4335,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "2:equal-groups-times",
-     "type": "G2-210"
+     "point": "1:tens-and-ones",
+     "type": "G1-563"
     },
     {
      "key": "problems",
@@ -3864,8 +4374,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "2:arrays",
-     "type": "G2-211"
+     "point": "2:bundle-ten-ones",
+     "type": "G2-404"
     },
     {
      "key": "numbers",
@@ -4021,8 +4531,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "2:share-and-group",
-     "type": "G2-217"
+     "point": "2:equal-groups-times",
+     "type": "G2-210"
     },
     {
      "key": "numbers",
@@ -4100,8 +4610,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "2:share-and-group",
-     "type": "G2-217"
+     "point": "2:compare-lengths",
+     "type": "G2-236"
     },
     {
      "key": "numbers",
@@ -4139,8 +4649,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "2:odd-even",
-     "type": "G2-218"
+     "point": "2:time-5-min-quarter",
+     "type": "G2-249"
     },
     {
      "key": "problems",
@@ -4178,8 +4688,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "2:equal-shares-shapes",
-     "type": "G2-228"
+     "point": "2:calendar",
+     "type": "G2-277"
     },
     {
      "key": "numbers",
@@ -4217,8 +4727,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "2:odd-even",
-     "type": "G2-218"
+     "point": "2:share-and-group",
+     "type": "G2-217"
     },
     {
      "key": "problems",
@@ -4256,8 +4766,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "2:equal-shares-shapes",
-     "type": "G2-228"
+     "point": "2:bar-graphs",
+     "type": "G2-237"
     },
     {
      "key": "numbers",
@@ -4295,8 +4805,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "2:2d-attributes",
-     "type": "G2-241"
+     "point": "2:share-and-group",
+     "type": "G2-217"
     },
     {
      "key": "problems",
@@ -4334,8 +4844,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "2:flat-or-solid",
-     "type": "G2-244"
+     "point": "2:odd-even",
+     "type": "G2-351"
     },
     {
      "key": "numbers",
@@ -4348,6 +4858,279 @@
      "minutes": 10,
      "point": "1:check-answers",
      "type": "G1-447"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-34",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-34",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 34",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 34: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 34 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:fluency-within-20",
+     "type": "G1-208"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:equal-shares-shapes",
+     "type": "G2-228"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "2:two-step-word-problems",
+     "type": "G2-511"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-3-4",
+     "type": "G2-208"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-35",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-35",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 35",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 35: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 35 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-124"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:odd-even",
+     "type": "G2-351"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:check-answers",
+     "type": "G1-447"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:number-walls",
+     "type": "G1-246"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-36",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-36",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 36",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 36: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 36 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:skip-count-3-4",
+     "type": "G2-208"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:fraction-of-a-set",
+     "type": "G2-233"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "1:word-problems",
+     "type": "G1-567"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:symmetry-line",
+     "type": "G2-248"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-37",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-37",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 37",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 37: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 37 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-124"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:2d-attributes",
+     "type": "G2-241"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:check-answers",
+     "type": "G1-447"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:number-walls",
+     "type": "G1-246"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-38",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-38",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 38",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 38: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 38 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:skip-count-3-4",
+     "type": "G2-208"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:symmetry-line",
+     "type": "G2-248"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "1:word-problems",
+     "type": "G1-567"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:grid-coordinates",
+     "type": "G2-279"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-39",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-39",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 39,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 39",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 39: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 39 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:fluency-within-20",
+     "type": "G1-216"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:tens-and-ones",
+     "type": "G1-563"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-walls",
+     "type": "G1-289"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:odd-even",
+     "type": "G2-218"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-40",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-40",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 40,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 40",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 40: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 40 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:skip-count-3-4",
+     "type": "G2-208"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:grid-coordinates",
+     "type": "G2-302"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "1:word-problems",
+     "type": "G1-567"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:symmetry-line",
+     "type": "G2-248"
     }
    ]
   },
@@ -4412,8 +5195,8 @@
     {
      "key": "reading",
      "minutes": 15,
-     "point": "2:voice-and-effect",
-     "type": "G2-658"
+     "point": "1:cloze",
+     "type": "G1-367"
     },
     {
      "key": "phonics",
@@ -4451,8 +5234,8 @@
     {
      "key": "reading",
      "minutes": 15,
-     "point": "2:polite-requests",
-     "type": "G2-659"
+     "point": "2:voice-and-effect",
+     "type": "G2-658"
     },
     {
      "key": "phonics",
@@ -4490,8 +5273,8 @@
     {
      "key": "reading",
      "minutes": 15,
-     "point": "2:voice-and-effect",
-     "type": "G2-658"
+     "point": "2:polite-requests",
+     "type": "G2-659"
     },
     {
      "key": "phonics",
@@ -4529,8 +5312,8 @@
     {
      "key": "reading",
      "minutes": 15,
-     "point": "2:polite-requests",
-     "type": "G2-659"
+     "point": "2:voice-and-effect",
+     "type": "G2-658"
     },
     {
      "key": "phonics",
@@ -4569,8 +5352,8 @@
     {
      "key": "reading",
      "minutes": 15,
-     "point": "2:sentence-types",
-     "type": "G2-638"
+     "point": "2:polite-requests",
+     "type": "G2-659"
     },
     {
      "key": "phonics",
@@ -4607,16 +5390,16 @@
      "type": "G1-259"
     },
     {
-     "key": "reading",
+     "key": "phonics",
      "minutes": 15,
-     "point": "2:digraphs",
-     "type": "G2-372"
+     "point": "2:word-classes",
+     "type": "G2-275"
     },
     {
-     "key": "phonics",
+     "key": "reading",
      "minutes": 10,
-     "point": "1:capital-nouns",
-     "type": "G1-709"
+     "point": "1:read-and-follow",
+     "type": "G1-252"
     },
     {
      "key": "closing",
@@ -4685,17 +5468,16 @@
      "type": "G1-259"
     },
     {
-     "key": "reading",
+     "key": "phonics",
      "minutes": 15,
-     "point": "2:digraphs",
-     "type": "G2-372",
-     "title": "Wörter mit ei in Sätzen finden und zählen"
+     "point": "2:word-classes",
+     "type": "G2-275"
     },
     {
-     "key": "phonics",
+     "key": "reading",
      "minutes": 10,
-     "point": "1:capital-nouns",
-     "type": "G1-709"
+     "point": "1:cloze",
+     "type": "G1-367"
     },
     {
      "key": "closing",
@@ -4728,8 +5510,8 @@
     {
      "key": "reading",
      "minutes": 15,
-     "point": "2:root-words",
-     "type": "G2-359"
+     "point": "2:sentence-types",
+     "type": "G2-638"
     },
     {
      "key": "phonics",
@@ -4766,16 +5548,16 @@
      "type": "G1-259"
     },
     {
-     "key": "reading",
+     "key": "phonics",
      "minutes": 15,
-     "point": "2:prefixes",
-     "type": "G2-376"
+     "point": "2:verb-forms",
+     "type": "G2-317"
     },
     {
-     "key": "phonics",
+     "key": "reading",
      "minutes": 10,
-     "point": "2:synonyms~doing-stage",
-     "type": "G2-374"
+     "point": "2:voice-and-effect",
+     "type": "G2-658"
     },
     {
      "key": "closing",
@@ -4805,16 +5587,16 @@
      "type": "G1-336"
     },
     {
-     "key": "reading",
+     "key": "phonics",
      "minutes": 15,
-     "point": "2:synonyms",
-     "type": "G2-373"
+     "point": "2:articles-definite-indefinite",
+     "type": "G2-639"
     },
     {
-     "key": "phonics",
+     "key": "reading",
      "minutes": 10,
-     "point": "2:word-classes",
-     "type": "G2-275"
+     "point": "2:polite-requests",
+     "type": "G2-659"
     },
     {
      "key": "closing",
@@ -4844,16 +5626,16 @@
      "type": "G1-346"
     },
     {
-     "key": "phonics",
+     "key": "reading",
      "minutes": 15,
-     "point": "2:synonyms~doing-stage",
-     "type": "G2-374"
+     "point": "2:digraphs",
+     "type": "G2-372"
     },
     {
-     "key": "reading",
+     "key": "phonics",
      "minutes": 10,
-     "point": "1:read-and-follow",
-     "type": "G1-252"
+     "point": "1:capital-nouns",
+     "type": "G1-709"
     },
     {
      "key": "closing",
@@ -4883,16 +5665,16 @@
      "type": "G1-366"
     },
     {
-     "key": "reading",
+     "key": "phonics",
      "minutes": 15,
-     "point": "2:read-and-answer",
-     "type": "G2-272"
+     "point": "2:spelling-rules",
+     "type": "G2-645"
     },
     {
-     "key": "phonics",
+     "key": "reading",
      "minutes": 10,
-     "point": "2:word-classes",
-     "type": "G2-275"
+     "point": "1:read-and-follow",
+     "type": "G1-252"
     },
     {
      "key": "closing",
@@ -4924,14 +5706,15 @@
     {
      "key": "reading",
      "minutes": 15,
-     "point": "2:cloze-context",
-     "type": "G2-350"
+     "point": "2:digraphs",
+     "type": "G2-372",
+     "title": "Wörter mit ei in Sätzen finden und zählen"
     },
     {
      "key": "phonics",
      "minutes": 10,
-     "point": "2:synonyms~doing-stage",
-     "type": "G2-374"
+     "point": "2:word-classes",
+     "type": "G2-275"
     },
     {
      "key": "closing",
@@ -4961,17 +5744,16 @@
      "type": "G1-366"
     },
     {
-     "key": "reading",
+     "key": "phonics",
      "minutes": 15,
-     "point": "2:read-and-answer",
-     "type": "G2-272",
-     "title": "Lesen und verstehen: Das vergessene Pausenbrot"
+     "point": "2:spelling-rules",
+     "type": "G2-645"
     },
     {
-     "key": "phonics",
+     "key": "reading",
      "minutes": 10,
-     "point": "2:word-classes",
-     "type": "G2-275"
+     "point": "2:sentence-types",
+     "type": "G2-638"
     },
     {
      "key": "closing",
@@ -5004,14 +5786,14 @@
     {
      "key": "reading",
      "minutes": 15,
-     "point": "2:cloze-context",
-     "type": "G2-350"
+     "point": "2:root-words",
+     "type": "G2-359"
     },
     {
      "key": "phonics",
      "minutes": 10,
-     "point": "2:synonyms~doing-stage",
-     "type": "G2-374"
+     "point": "2:verb-forms",
+     "type": "G2-317"
     },
     {
      "key": "closing",
@@ -5041,16 +5823,16 @@
      "type": "G1-366"
     },
     {
-     "key": "writing",
+     "key": "reading",
      "minutes": 15,
-     "point": "2:retell-with-starters",
-     "type": "G2-378"
+     "point": "2:prefixes",
+     "type": "G2-376"
     },
     {
-     "key": "reading",
+     "key": "phonics",
      "minutes": 10,
-     "point": "2:voice-and-effect",
-     "type": "G2-658"
+     "point": "2:articles-definite-indefinite",
+     "type": "G2-639"
     },
     {
      "key": "closing",
@@ -5166,10 +5948,10 @@
      "title": "Wörter mit pf in Sätzen finden und zählen"
     },
     {
-     "key": "writing",
+     "key": "phonics",
      "minutes": 10,
-     "point": "2:retell-with-starters",
-     "type": "G2-378"
+     "point": "1:capital-nouns",
+     "type": "G1-709"
     },
     {
      "key": "closing",
@@ -5238,16 +6020,16 @@
      "type": "G1-346"
     },
     {
-     "key": "writing",
+     "key": "reading",
      "minutes": 15,
-     "point": "2:copy-correctly",
-     "type": "G2-642"
+     "point": "2:read-and-answer",
+     "type": "G2-272"
     },
     {
-     "key": "reading",
+     "key": "phonics",
      "minutes": 10,
-     "point": "2:prefixes",
-     "type": "G2-376"
+     "point": "2:spelling-rules",
+     "type": "G2-645"
     },
     {
      "key": "closing",
@@ -5277,16 +6059,16 @@
      "type": "G2-358"
     },
     {
-     "key": "phonics",
+     "key": "reading",
      "minutes": 15,
-     "point": "2:lengthen-to-spell",
-     "type": "G2-643"
+     "point": "2:cloze-context",
+     "type": "G2-350"
     },
     {
-     "key": "reading",
+     "key": "phonics",
      "minutes": 10,
-     "point": "1:read-and-follow",
-     "type": "G1-252"
+     "point": "2:verb-forms",
+     "type": "G2-317"
     },
     {
      "key": "closing",
@@ -5319,15 +6101,15 @@
     {
      "key": "writing",
      "minutes": 15,
-     "point": "2:copy-correctly",
-     "type": "G2-642"
+     "point": "2:describe-a-picture",
+     "type": "G2-278"
     },
     {
      "key": "reading",
      "minutes": 10,
      "point": "2:read-and-answer",
      "type": "G2-272",
-     "title": "Lesen und verstehen: Der Klassenhamster"
+     "title": "Lesen und verstehen: Das vergessene Pausenbrot"
     },
     {
      "key": "closing",
@@ -5358,16 +6140,16 @@
      "type": "G2-358"
     },
     {
-     "key": "phonics",
+     "key": "reading",
      "minutes": 15,
-     "point": "2:lengthen-to-spell",
-     "type": "G2-643"
+     "point": "2:voice-and-effect",
+     "type": "G2-658"
     },
     {
-     "key": "reading",
+     "key": "phonics",
      "minutes": 10,
-     "point": "2:cloze-context",
-     "type": "G2-350"
+     "point": "2:articles-definite-indefinite",
+     "type": "G2-639"
     },
     {
      "key": "closing",
@@ -5398,16 +6180,16 @@
      "type": "G2-286"
     },
     {
-     "key": "phonics",
+     "key": "reading",
      "minutes": 15,
-     "point": "2:derive-to-spell",
-     "type": "G2-644"
+     "point": "1:read-and-follow",
+     "type": "G1-252"
     },
     {
-     "key": "reading",
+     "key": "phonics",
      "minutes": 10,
-     "point": "2:voice-and-effect",
-     "type": "G2-658"
+     "point": "2:synonyms~doing-stage",
+     "type": "G2-374"
     },
     {
      "key": "closing",
@@ -5438,16 +6220,16 @@
      "type": "G2-358"
     },
     {
-     "key": "phonics",
+     "key": "reading",
      "minutes": 15,
-     "point": "2:spelling-talk",
-     "type": "G2-650"
+     "point": "2:prefixes",
+     "type": "G2-376"
     },
     {
-     "key": "reading",
+     "key": "phonics",
      "minutes": 10,
-     "point": "2:polite-requests",
-     "type": "G2-659"
+     "point": "2:spelling-rules",
+     "type": "G2-645"
     },
     {
      "key": "closing",
@@ -5516,17 +6298,16 @@
      "type": "G2-358"
     },
     {
-     "key": "phonics",
+     "key": "reading",
      "minutes": 15,
-     "point": "2:spelling-talk",
-     "type": "G2-650"
+     "point": "2:polite-requests",
+     "type": "G2-659"
     },
     {
-     "key": "reading",
+     "key": "phonics",
      "minutes": 10,
-     "point": "2:digraphs",
-     "type": "G2-372",
-     "title": "Wörter mit ng in Sätzen finden und zählen"
+     "point": "2:verb-forms",
+     "type": "G2-317"
     },
     {
      "key": "closing",
@@ -5559,8 +6340,9 @@
     {
      "key": "reading",
      "minutes": 15,
-     "point": "2:poem-parts",
-     "type": "G2-674"
+     "point": "2:digraphs",
+     "type": "G2-372",
+     "title": "Wörter mit ng in Sätzen finden und zählen"
     },
     {
      "key": "writing",
@@ -5597,16 +6379,16 @@
      "type": "G2-358"
     },
     {
-     "key": "writing",
+     "key": "reading",
      "minutes": 15,
-     "point": "2:friendly-letter",
-     "type": "G2-673"
+     "point": "1:cloze",
+     "type": "G1-367"
     },
     {
-     "key": "reading",
+     "key": "writing",
      "minutes": 10,
-     "point": "2:root-words",
-     "type": "G2-359"
+     "point": "2:describe-a-picture",
+     "type": "G2-278"
     },
     {
      "key": "closing",
@@ -5614,6 +6396,320 @@
      "point": "1:find-the-differences",
      "type": "G1-412",
      "title": "Finde 7 Unterschiede: Auf dem Bauernhof"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-33",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-33",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 33",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 33: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 33 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-262"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:root-words",
+     "type": "G2-359"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:articles-definite-indefinite",
+     "type": "G2-639"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-34",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-34",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 34",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 34: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 34 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-358"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:cloze-context",
+     "type": "G2-350"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:spelling-rules",
+     "type": "G2-645"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-422"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-35",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-35",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 35",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 35: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 35 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-262"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:copy-correctly",
+     "type": "G2-642"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:read-and-answer",
+     "type": "G2-272",
+     "title": "Lesen und verstehen: Der Klassenhamster"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-36",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-36",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 36",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 36: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 36 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:unscramble-sentence",
+     "type": "G1-302"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:lengthen-to-spell",
+     "type": "G2-643"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:voice-and-effect",
+     "type": "G2-658"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-410"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-37",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-37",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 37",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 37: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 37 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-262"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:copy-correctly",
+     "type": "G2-642"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-252"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-38",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-38",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 38",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 38: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 38 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:unscramble-sentence",
+     "type": "G1-302"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:lengthen-to-spell",
+     "type": "G2-643"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:prefixes",
+     "type": "G2-376"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-410",
+     "title": "Von a bis z mit der Schnecke zum Salat"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-39",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-39",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 39,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 39",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 39: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 39 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-262"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:derive-to-spell",
+     "type": "G2-644"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:digraphs",
+     "type": "G2-372"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-40",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-40",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 40,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 40",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 40: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 40 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:unscramble-sentence",
+     "type": "G1-302"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:spelling-talk",
+     "type": "G2-650"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:retell-with-starters",
+     "type": "G2-378"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-410"
     }
    ]
   },
@@ -5873,8 +6969,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:rounding",
-     "type": "G3-323"
+     "point": "2:expanded-form-digit-value",
+     "type": "G2-401"
     },
     {
      "key": "numbers",
@@ -5912,8 +7008,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "2:expanded-form-digit-value",
-     "type": "G2-401"
+     "point": "3:rounding",
+     "type": "G3-323"
     },
     {
      "key": "numbers",
@@ -5951,8 +7047,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:rounding",
-     "type": "G3-323"
+     "point": "1:open-number-line",
+     "type": "G3-630"
     },
     {
      "key": "numbers",
@@ -6030,8 +7126,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:mult-div-relationship",
-     "type": "G3-311"
+     "point": "3:rounding",
+     "type": "G3-323"
     },
     {
      "key": "numbers",
@@ -6226,8 +7322,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:kilometres-and-metres",
-     "type": "G3-639"
+     "point": "3:mult-div-relationship",
+     "type": "G3-311"
     },
     {
      "key": "numbers",
@@ -6238,8 +7334,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "3:arithmetic-patterns",
-     "type": "G3-327"
+     "point": "2:grid-coordinates",
+     "type": "G2-279"
     }
    ]
   },
@@ -6265,8 +7361,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:comma-notation-money-length",
-     "type": "G3-640"
+     "point": "3:multiply-in-steps",
+     "type": "G3-636"
     },
     {
      "key": "numbers",
@@ -6305,8 +7401,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:kilometres-and-metres",
-     "type": "G3-639"
+     "point": "3:division-remainder",
+     "type": "G3-380"
     },
     {
      "key": "numbers",
@@ -6344,8 +7440,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:comma-notation-money-length",
-     "type": "G3-640"
+     "point": "1:open-number-line",
+     "type": "G3-630"
     },
     {
      "key": "numbers",
@@ -6384,8 +7480,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:time-to-minute",
-     "type": "G3-354"
+     "point": "3:kilometres-and-metres",
+     "type": "G3-639"
     },
     {
      "key": "numbers",
@@ -6423,8 +7519,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:elapsed-duration",
-     "type": "G3-344"
+     "point": "3:comma-notation-money-length",
+     "type": "G3-640"
     },
     {
      "key": "numbers",
@@ -6463,14 +7559,14 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:time-to-minute",
-     "type": "G3-354"
+     "point": "3:kilometres-and-metres",
+     "type": "G3-639"
     },
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "3:mult-equal-groups",
-     "type": "G3-302"
+     "point": "3:column-regrouping",
+     "type": "G3-363"
     },
     {
      "key": "closing",
@@ -6502,20 +7598,20 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:elapsed-duration",
-     "type": "G3-344"
+     "point": "3:comma-notation-money-length",
+     "type": "G3-640"
     },
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "3:column-regrouping",
-     "type": "G3-363"
+     "point": "3:arithmetic-patterns",
+     "type": "G3-327"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "3:arithmetic-patterns",
-     "type": "G3-327"
+     "point": "2:symmetry-line",
+     "type": "G2-248"
     }
    ]
   },
@@ -6541,8 +7637,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:thermometer",
-     "type": "G3-345"
+     "point": "3:time-to-minute",
+     "type": "G3-354"
     },
     {
      "key": "numbers",
@@ -6580,8 +7676,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:area-model",
-     "type": "G3-313"
+     "point": "3:elapsed-duration",
+     "type": "G3-344"
     },
     {
      "key": "numbers",
@@ -6619,8 +7715,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:perimeter",
-     "type": "G3-337"
+     "point": "3:time-to-minute",
+     "type": "G3-354"
     },
     {
      "key": "numbers",
@@ -6631,8 +7727,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "3:volume-cubes",
-     "type": "G3-346"
+     "point": "2:symmetry-line",
+     "type": "G2-248"
     }
    ]
   },
@@ -6658,8 +7754,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:same-perimeter",
-     "type": "G3-339"
+     "point": "3:elapsed-duration",
+     "type": "G3-344"
     },
     {
      "key": "numbers",
@@ -6697,8 +7793,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:right-angles",
-     "type": "G3-341"
+     "point": "3:add-subtract-time",
+     "type": "G3-356"
     },
     {
      "key": "numbers",
@@ -6709,8 +7805,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "3:volume-cubes",
-     "type": "G3-346"
+     "point": "3:arithmetic-patterns",
+     "type": "G3-327"
     }
    ]
   },
@@ -6736,8 +7832,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:classify-quadrilaterals",
-     "type": "G3-340"
+     "point": "3:area-model",
+     "type": "G3-313"
     },
     {
      "key": "numbers",
@@ -6775,8 +7871,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:scaled-graphs",
-     "type": "G3-332"
+     "point": "3:perimeter",
+     "type": "G3-337"
     },
     {
      "key": "numbers",
@@ -6789,6 +7885,357 @@
      "minutes": 10,
      "point": "3:volume-cubes",
      "type": "G3-346"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-31",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-31",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 31",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 31: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 31 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-482"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:area-model",
+     "type": "G3-313"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:column-regrouping",
+     "type": "G3-363"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:grid-coordinates",
+     "type": "G2-279"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-32",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-32",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 32",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 32: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 32 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:rounding",
+     "type": "G3-387"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:perimeter",
+     "type": "G3-337"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:division-remainder",
+     "type": "G3-382"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:volume-cubes",
+     "type": "G3-346"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-33",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-33",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 33",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 33: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 33 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-482"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:same-perimeter",
+     "type": "G3-339"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:estimate-by-rounding",
+     "type": "G3-631"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:grid-coordinates",
+     "type": "G2-302"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-34",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-34",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 34",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 34: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 34 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:rounding",
+     "type": "G3-387"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:right-angles",
+     "type": "G3-341"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:division-remainder",
+     "type": "G3-382"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:volume-cubes",
+     "type": "G3-346"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-35",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-35",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 35",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 35: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 35 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-482"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:classify-quadrilaterals",
+     "type": "G3-340"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:estimate-by-rounding",
+     "type": "G3-631"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:grid-coordinates",
+     "type": "G2-302"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-36",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-36",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 36",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 36: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 36 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:arithmetic-patterns",
+     "type": "G3-329"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:right-angles",
+     "type": "G3-341"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:division-remainder",
+     "type": "G3-382"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:balance-equations",
+     "type": "G3-350"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-37",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-37",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 37",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 37: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 37 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-482"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:classify-quadrilaterals",
+     "type": "G3-340"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:estimate-by-rounding",
+     "type": "G3-631"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:grid-coordinates",
+     "type": "G2-308"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-38",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-38",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 38",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 38: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 38 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:arithmetic-patterns",
+     "type": "G3-329"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:scaled-graphs",
+     "type": "G3-332"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:division-remainder",
+     "type": "G3-382"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:symmetry-line",
+     "type": "G2-247"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-39",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-39",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 39,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 39",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 39: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 39 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-482"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:chance-more-likely",
+     "type": "G3-484"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:estimate-by-rounding",
+     "type": "G3-631"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:grid-coordinates",
+     "type": "G2-308"
     }
    ]
   },
@@ -6931,8 +8378,8 @@
     {
      "key": "reading",
      "minutes": 15,
-     "point": "3:du-or-sie",
-     "type": "G3-696"
+     "point": "2:cloze-context",
+     "type": "G2-350"
     },
     {
      "key": "writing",
@@ -6964,14 +8411,14 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "3:word-fields",
-     "type": "G3-397"
+     "point": "2:verb-forms",
+     "type": "G2-337"
     },
     {
      "key": "reading",
      "minutes": 15,
-     "point": "2:cloze-context",
-     "type": "G2-350"
+     "point": "3:du-or-sie",
+     "type": "G3-696"
     },
     {
      "key": "phonics",
@@ -7003,14 +8450,14 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "3:root-words-in-context",
-     "type": "G3-399"
+     "point": "1:alphabetical-order",
+     "type": "G1-264"
     },
     {
      "key": "reading",
      "minutes": 15,
-     "point": "3:du-or-sie",
-     "type": "G3-696"
+     "point": "2:root-words",
+     "type": "G2-359"
     },
     {
      "key": "phonics",
@@ -7046,16 +8493,16 @@
      "type": "G3-397"
     },
     {
-     "key": "phonics",
+     "key": "reading",
      "minutes": 15,
-     "point": "3:past-tense-verbs",
-     "type": "G3-654"
+     "point": "3:du-or-sie",
+     "type": "G3-696"
     },
     {
-     "key": "reading",
+     "key": "writing",
      "minutes": 10,
-     "point": "2:root-words",
-     "type": "G2-359"
+     "point": "2:describe-a-picture",
+     "type": "G2-278"
     },
     {
      "key": "closing",
@@ -7086,17 +8533,17 @@
      "type": "G3-399"
     },
     {
-     "key": "phonics",
-     "minutes": 15,
-     "point": "3:perfect-tense",
-     "type": "G3-656"
-    },
-    {
      "key": "reading",
-     "minutes": 10,
+     "minutes": 15,
      "point": "2:read-and-answer",
      "type": "G2-272",
      "title": "Lesen und verstehen: Das vergessene Pausenbrot"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:retell-with-starters",
+     "type": "G2-378"
     },
     {
      "key": "closing",
@@ -7127,16 +8574,16 @@
      "type": "G3-397"
     },
     {
-     "key": "phonics",
-     "minutes": 15,
-     "point": "3:past-tense-verbs",
-     "type": "G3-654"
-    },
-    {
      "key": "reading",
-     "minutes": 10,
+     "minutes": 15,
      "point": "2:prefixes",
      "type": "G2-376"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:copy-correctly",
+     "type": "G2-642"
     },
     {
      "key": "closing",
@@ -7167,16 +8614,16 @@
      "type": "G3-399"
     },
     {
-     "key": "phonics",
-     "minutes": 15,
-     "point": "3:perfect-tense",
-     "type": "G3-656"
-    },
-    {
      "key": "reading",
-     "minutes": 10,
+     "minutes": 15,
      "point": "3:i-messages",
      "type": "G3-692"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:describe-a-picture",
+     "type": "G2-278"
     },
     {
      "key": "closing",
@@ -7208,14 +8655,14 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "3:comparing-adjectives-adverbs",
-     "type": "G3-657"
+     "point": "3:past-tense-verbs",
+     "type": "G3-654"
     },
     {
-     "key": "writing",
+     "key": "reading",
      "minutes": 10,
-     "point": "2:retell-with-starters",
-     "type": "G2-378"
+     "point": "2:cloze-context",
+     "type": "G2-350"
     },
     {
      "key": "closing",
@@ -7245,16 +8692,16 @@
      "type": "G3-399"
     },
     {
-     "key": "phonics",
+     "key": "reading",
      "minutes": 15,
-     "point": "3:abstract-nouns",
-     "type": "G3-658"
+     "point": "3:du-or-sie",
+     "type": "G3-696"
     },
     {
-     "key": "writing",
+     "key": "phonics",
      "minutes": 10,
-     "point": "2:copy-correctly",
-     "type": "G2-642"
+     "point": "2:word-classes",
+     "type": "G2-287"
     },
     {
      "key": "closing",
@@ -7286,14 +8733,14 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "3:predicate",
-     "type": "G3-660"
+     "point": "3:past-tense-verbs",
+     "type": "G3-654"
     },
     {
      "key": "reading",
      "minutes": 10,
-     "point": "2:cloze-context",
-     "type": "G2-350"
+     "point": "2:root-words",
+     "type": "G2-359"
     },
     {
      "key": "closing",
@@ -7325,8 +8772,8 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "3:subject",
-     "type": "G3-661"
+     "point": "3:perfect-tense",
+     "type": "G3-656"
     },
     {
      "key": "reading",
@@ -7364,8 +8811,8 @@
     {
      "key": "reading",
      "minutes": 15,
-     "point": "3:story-arc",
-     "type": "G3-697"
+     "point": "2:prefixes",
+     "type": "G2-376"
     },
     {
      "key": "phonics",
@@ -7397,20 +8844,20 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "3:dictionary-glossary",
-     "type": "G3-665"
+     "point": "2:verb-forms",
+     "type": "G2-337"
     },
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "3:look-up-base-form",
-     "type": "G3-666"
+     "point": "3:comparing-adjectives-adverbs",
+     "type": "G3-657"
     },
     {
      "key": "reading",
      "minutes": 10,
-     "point": "3:du-or-sie",
-     "type": "G3-696"
+     "point": "3:i-messages",
+     "type": "G3-692"
     },
     {
      "key": "closing",
@@ -7440,16 +8887,16 @@
      "type": "G3-658"
     },
     {
-     "key": "reading",
+     "key": "phonics",
      "minutes": 15,
-     "point": "3:story-arc",
-     "type": "G3-697"
+     "point": "3:predicate",
+     "type": "G3-660"
     },
     {
-     "key": "phonics",
+     "key": "reading",
      "minutes": 10,
-     "point": "3:perfect-tense",
-     "type": "G3-656"
+     "point": "2:read-and-answer",
+     "type": "G2-273"
     },
     {
      "key": "closing",
@@ -7476,20 +8923,20 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "3:dictionary-glossary",
-     "type": "G3-665"
+     "point": "1:alphabetical-order",
+     "type": "G1-264"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:subject",
+     "type": "G3-661"
     },
     {
      "key": "writing",
-     "minutes": 15,
-     "point": "3:final-copy",
-     "type": "G3-702"
-    },
-    {
-     "key": "reading",
      "minutes": 10,
-     "point": "2:root-words",
-     "type": "G2-359"
+     "point": "3:dialogue-and-description",
+     "type": "G3-663"
     },
     {
      "key": "closing",
@@ -7520,16 +8967,16 @@
      "type": "G3-658"
     },
     {
-     "key": "reading",
-     "minutes": 15,
-     "point": "2:prefixes",
-     "type": "G2-376"
-    },
-    {
      "key": "phonics",
-     "minutes": 10,
+     "minutes": 15,
      "point": "3:predicate",
      "type": "G3-660"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:read-and-answer",
+     "type": "G2-273"
     },
     {
      "key": "closing",
@@ -7559,16 +9006,16 @@
      "type": "G3-665"
     },
     {
-     "key": "writing",
+     "key": "phonics",
      "minutes": 15,
-     "point": "3:final-copy",
-     "type": "G3-702"
+     "point": "3:subject",
+     "type": "G3-661"
     },
     {
-     "key": "phonics",
+     "key": "writing",
      "minutes": 10,
-     "point": "3:comparing-adjectives-adverbs",
-     "type": "G3-657"
+     "point": "3:dialogue-and-description",
+     "type": "G3-663"
     },
     {
      "key": "closing",
@@ -7598,16 +9045,16 @@
      "type": "G3-658"
     },
     {
-     "key": "reading",
+     "key": "phonics",
      "minutes": 15,
-     "point": "3:spoken-and-written",
-     "type": "G3-707"
+     "point": "3:look-up-base-form",
+     "type": "G3-666"
     },
     {
-     "key": "phonics",
+     "key": "writing",
      "minutes": 10,
-     "point": "3:past-tense-verbs",
-     "type": "G3-654"
+     "point": "3:commas-in-lists",
+     "type": "G3-662"
     },
     {
      "key": "closing",
@@ -7637,10 +9084,10 @@
      "type": "G3-665"
     },
     {
-     "key": "reading",
+     "key": "writing",
      "minutes": 15,
-     "point": "3:mark-key-words",
-     "type": "G3-671"
+     "point": "3:proofread-own-text",
+     "type": "G3-668"
     },
     {
      "key": "phonics",
@@ -7676,16 +9123,16 @@
      "type": "G2-311"
     },
     {
-     "key": "reading",
-     "minutes": 15,
-     "point": "3:spoken-and-written",
-     "type": "G3-707"
-    },
-    {
      "key": "phonics",
-     "minutes": 10,
+     "minutes": 15,
      "point": "3:look-up-base-form",
      "type": "G3-666"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:words-by-category",
+     "type": "G2-651"
     },
     {
      "key": "closing",
@@ -7715,10 +9162,10 @@
      "type": "G3-665"
     },
     {
-     "key": "reading",
+     "key": "writing",
      "minutes": 15,
-     "point": "3:mark-key-words",
-     "type": "G3-671"
+     "point": "3:proofread-own-text",
+     "type": "G3-668"
     },
     {
      "key": "phonics",
@@ -7755,16 +9202,16 @@
      "type": "G2-311"
     },
     {
-     "key": "reading",
+     "key": "phonics",
      "minutes": 15,
-     "point": "3:text-purposes",
-     "type": "G3-673"
+     "point": "2:word-classes",
+     "type": "G2-287"
     },
     {
-     "key": "phonics",
+     "key": "reading",
      "minutes": 10,
-     "point": "3:predicate",
-     "type": "G3-660"
+     "point": "1:words-by-category",
+     "type": "G2-651"
     },
     {
      "key": "closing",
@@ -7791,14 +9238,14 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:verb-forms",
-     "type": "G2-337"
+     "point": "3:word-fields",
+     "type": "G3-397"
     },
     {
      "key": "reading",
      "minutes": 15,
-     "point": "3:i-messages",
-     "type": "G3-692"
+     "point": "3:story-arc",
+     "type": "G3-697"
     },
     {
      "key": "phonics",
@@ -7834,16 +9281,16 @@
      "type": "G3-662"
     },
     {
-     "key": "reading",
-     "minutes": 15,
-     "point": "3:story-arc",
-     "type": "G3-697"
-    },
-    {
      "key": "phonics",
-     "minutes": 10,
+     "minutes": 15,
      "point": "3:past-tense-verbs",
      "type": "G3-654"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:proofread-own-text",
+     "type": "G3-668"
     },
     {
      "key": "closing",
@@ -7869,14 +9316,14 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:verb-forms",
-     "type": "G2-337"
+     "point": "3:root-words-in-context",
+     "type": "G3-399"
     },
     {
-     "key": "writing",
+     "key": "reading",
      "minutes": 15,
-     "point": "3:final-copy",
-     "type": "G3-702"
+     "point": "3:story-arc",
+     "type": "G3-697"
     },
     {
      "key": "phonics",
@@ -7913,10 +9360,10 @@
      "type": "G3-662"
     },
     {
-     "key": "reading",
+     "key": "writing",
      "minutes": 15,
-     "point": "3:spoken-and-written",
-     "type": "G3-707"
+     "point": "3:final-copy",
+     "type": "G3-702"
     },
     {
      "key": "phonics",
@@ -7952,16 +9399,16 @@
      "type": "G3-653"
     },
     {
-     "key": "reading",
+     "key": "phonics",
      "minutes": 15,
-     "point": "3:mark-key-words",
-     "type": "G3-671"
+     "point": "3:predicate",
+     "type": "G3-660"
     },
     {
-     "key": "phonics",
+     "key": "writing",
      "minutes": 10,
-     "point": "3:perfect-tense",
-     "type": "G3-656"
+     "point": "3:dialogue-and-description",
+     "type": "G3-663"
     },
     {
      "key": "closing",
@@ -7992,6 +9439,242 @@
      "type": "G3-662"
     },
     {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:final-copy",
+     "type": "G3-702"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:abstract-nouns",
+     "type": "G3-658"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-32",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-32",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 32",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 32: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 32 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:dictionary-glossary",
+     "type": "G3-665"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:perfect-tense",
+     "type": "G3-656"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:proofread-own-text",
+     "type": "G3-668"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-410"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-33",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-33",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 33",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 33: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 33 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:noun-suffixes-ung-heit-keit",
+     "type": "G3-653"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:spoken-and-written",
+     "type": "G3-707"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:comparing-adjectives-adverbs",
+     "type": "G3-657"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-34",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-34",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 34",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 34: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 34 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:commas-in-lists",
+     "type": "G3-662"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:mark-key-words",
+     "type": "G3-671"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:past-tense-verbs",
+     "type": "G3-654"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-410",
+     "title": "Von a bis z mit der Schnecke zum Salat"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-35",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-35",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 35",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 35: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 35 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:dictionary-glossary",
+     "type": "G3-665"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:spoken-and-written",
+     "type": "G3-707"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:dialogue-and-description",
+     "type": "G3-663"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Bring den Fisch sicher zur Koralle"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-36",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-36",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 36",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 36: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 36 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:noun-suffixes-ung-heit-keit",
+     "type": "G3-653"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:mark-key-words",
+     "type": "G3-671"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:subject",
+     "type": "G3-661"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-411"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-37",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-37",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 37",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 37: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 37 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:abc-order-third-letter",
+     "type": "G3-972"
+    },
+    {
      "key": "reading",
      "minutes": 15,
      "point": "3:text-purposes",
@@ -8006,8 +9689,127 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:find-the-differences",
-     "type": "G1-414"
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Bring den Schmetterling sicher zur Rose"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-38",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-38",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 38",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 38: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 38 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:noun-suffixes-ung-heit-keit",
+     "type": "G3-653"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:story-arc",
+     "type": "G3-697"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:perfect-tense",
+     "type": "G3-656"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-411",
+     "title": "Zähl mit dem Elefanten bis zur Wassermelone"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-39",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-39",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 39,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 39",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 39: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 39 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:abc-order-third-letter",
+     "type": "G3-972"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:text-purposes",
+     "type": "G3-673"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:final-copy",
+     "type": "G3-702"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-389"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-40",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-40",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 40,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 40",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 40: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 40 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:noun-suffixes-ung-heit-keit",
+     "type": "G3-653"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:proofread-own-text",
+     "type": "G3-668"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:comparing-adjectives-adverbs",
+     "type": "G3-657"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-412"
     }
    ]
   },
@@ -8189,14 +9991,14 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "K:road-safety",
-     "type": "K-369"
+     "point": "1:class-meeting",
+     "type": "G1-669"
     },
     {
      "key": "science",
      "minutes": 10,
-     "point": "1:life-cycles",
-     "type": "G1-203"
+     "point": "K:seasons",
+     "type": "K-322"
     },
     {
      "key": "closing",
@@ -8229,14 +10031,14 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "1:be-seen-in-the-dark",
-     "type": "G1-758"
+     "point": "1:rules-in-places",
+     "type": "G1-653"
     },
     {
      "key": "science",
      "minutes": 10,
-     "point": "1:sink-float",
-     "type": "G1-408"
+     "point": "K:five-senses",
+     "type": "K-355"
     },
     {
      "key": "closing",
@@ -8266,22 +10068,22 @@
      "type": "K-214"
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 15,
-     "point": "1:road-signs",
-     "type": "G1-384"
+     "point": "1:tree-parts",
+     "type": "G1-754"
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 10,
-     "point": "K:human-body",
-     "type": "K-354"
+     "point": "1:class-meeting",
+     "type": "G1-669"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:spot-the-difference",
-     "type": "K-398"
+     "point": "K:mazes",
+     "type": "K-408"
     }
    ]
   },
@@ -8305,22 +10107,22 @@
      "type": "K-204"
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 15,
-     "point": "K:road-safety",
-     "type": "K-374"
+     "point": "K:seasons",
+     "type": "K-338"
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 10,
-     "point": "1:life-cycles",
-     "type": "G1-377"
+     "point": "K:space-bubble",
+     "type": "K-710"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:mazes",
-     "type": "K-408"
+     "point": "1:mazes",
+     "type": "G1-425"
     }
    ]
   },
@@ -8346,21 +10148,20 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "1:tree-parts",
-     "type": "G1-754"
+     "point": "K:fruit-vegetable",
+     "type": "G1-763"
     },
     {
      "key": "social",
      "minutes": 10,
-     "point": "1:road-signs",
-     "type": "G1-759"
+     "point": "K:family",
+     "type": "K-375"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-423",
-     "title": "Wem gehört der Drachen oder Ballon?"
+     "point": "K:mazes",
+     "type": "K-413"
     }
    ]
   },
@@ -8386,20 +10187,21 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "K:fruit-vegetable",
-     "type": "G1-763"
+     "point": "1:tree-leaves-fruits",
+     "type": "G1-764"
     },
     {
      "key": "social",
      "minutes": 10,
-     "point": "K:road-safety",
-     "type": "K-369"
+     "point": "K:space-bubble",
+     "type": "K-710"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:mazes",
-     "type": "K-413"
+     "point": "1:mazes",
+     "type": "G1-423",
+     "title": "Wem gehört der Drachen oder Ballon?"
     }
    ]
   },
@@ -8419,27 +10221,27 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:seasons",
-     "type": "K-207"
+     "point": "K:transport-flying",
+     "type": "K-206"
     },
     {
      "key": "science",
      "minutes": 15,
-     "point": "1:tree-leaves-fruits",
-     "type": "G1-764"
+     "point": "K:human-body",
+     "type": "K-344"
     },
     {
      "key": "social",
      "minutes": 10,
-     "point": "K:space-bubble",
-     "type": "K-710"
+     "point": "K:family",
+     "type": "K-370"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-424",
-     "title": "Hilf der Biene, alle Sonnenblumen zu sammeln"
+     "point": "K:mazes",
+     "type": "K-413",
+     "title": "Löse das Labyrinth und male die Wiese aus"
     }
    ]
   },
@@ -8459,20 +10261,20 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:fruit-vegetable",
-     "type": "K-202"
-    },
-    {
-     "key": "science",
-     "minutes": 15,
-     "point": "1:body-parts",
-     "type": "G1-356"
+     "point": "K:animal-groups-homes",
+     "type": "K-209"
     },
     {
      "key": "social",
+     "minutes": 15,
+     "point": "K:long-ago-today",
+     "type": "K-716"
+    },
+    {
+     "key": "science",
      "minutes": 10,
-     "point": "K:road-safety",
-     "type": "G1-767"
+     "point": "1:tree-parts",
+     "type": "G1-754"
     },
     {
      "key": "closing",
@@ -8502,22 +10304,23 @@
      "type": "K-207"
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 15,
-     "point": "1:five-senses",
-     "type": "G1-357"
+     "point": "K:road-safety",
+     "type": "K-369"
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 10,
-     "point": "K:space-bubble",
-     "type": "K-710"
+     "point": "K:human-body",
+     "type": "K-354"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:human-body",
-     "type": "K-361"
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Hilf der Biene, alle Sonnenblumen zu sammeln"
     }
    ]
   },
@@ -8541,23 +10344,23 @@
      "type": "K-209"
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 15,
-     "point": "1:body-parts",
-     "type": "G1-356"
+     "point": "K:hygiene-habits",
+     "type": "K-380"
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 10,
-     "point": "K:family",
-     "type": "K-370"
+     "point": "1:tree-parts",
+     "type": "G1-754"
     },
     {
      "key": "closing",
      "minutes": 10,
      "point": "K:mazes",
      "type": "K-413",
-     "title": "Löse das Labyrinth und male die Wiese aus"
+     "title": "Löse das Labyrinth und male die Blumenwiese aus"
     }
    ]
   },
@@ -8577,26 +10380,27 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:five-senses",
-     "type": "G1-359"
-    },
-    {
-     "key": "science",
-     "minutes": 15,
-     "point": "1:sink-float",
-     "type": "G1-204"
+     "point": "K:fruit-vegetable",
+     "type": "K-202"
     },
     {
      "key": "social",
+     "minutes": 15,
+     "point": "1:road-signs",
+     "type": "G1-384"
+    },
+    {
+     "key": "science",
      "minutes": 10,
-     "point": "K:long-ago-today",
-     "type": "K-716"
+     "point": "K:human-body",
+     "type": "K-360"
     },
     {
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-425"
+     "type": "G1-425",
+     "title": "Bring den Fisch sicher zur Koralle"
     }
    ]
   },
@@ -8616,26 +10420,26 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:fruit-vegetable",
-     "type": "K-202"
-    },
-    {
-     "key": "science",
-     "minutes": 15,
-     "point": "1:life-cycles",
-     "type": "G1-390"
+     "point": "K:transport-flying",
+     "type": "K-206"
     },
     {
      "key": "social",
+     "minutes": 15,
+     "point": "K:road-safety",
+     "type": "G1-767"
+    },
+    {
+     "key": "science",
      "minutes": 10,
-     "point": "K:family",
-     "type": "K-370"
+     "point": "K:seasons",
+     "type": "K-322"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:road-safety",
-     "type": "K-373"
+     "point": "1:find-the-differences",
+     "type": "G1-414"
     }
    ]
   },
@@ -8655,14 +10459,14 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:seasons",
-     "type": "K-340"
+     "point": "K:fruit-vegetable",
+     "type": "K-202"
     },
     {
      "key": "social",
      "minutes": 15,
-     "point": "1:nutrition-circle",
-     "type": "G1-762"
+     "point": "K:family",
+     "type": "K-375"
     },
     {
      "key": "science",
@@ -8673,8 +10477,9 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:find-the-differences",
-     "type": "G1-414"
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Hilf der Krabbe, alle Muscheln zu sammeln"
     }
    ]
   },
@@ -8694,27 +10499,26 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:healthy-food",
-     "type": "K-203"
-    },
-    {
-     "key": "social",
-     "minutes": 15,
-     "point": "1:healthy-habits",
-     "type": "G1-403"
+     "point": "K:transport-flying",
+     "type": "K-210"
     },
     {
      "key": "science",
+     "minutes": 15,
+     "point": "1:body-parts",
+     "type": "G1-356"
+    },
+    {
+     "key": "social",
      "minutes": 10,
-     "point": "K:human-body",
-     "type": "K-344"
+     "point": "1:class-meeting",
+     "type": "G1-669"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-425",
-     "title": "Bring den Fisch sicher zur Koralle"
+     "point": "K:road-safety",
+     "type": "K-373"
     }
    ]
   },
@@ -8734,26 +10538,26 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:transport-flying",
-     "type": "K-206"
-    },
-    {
-     "key": "social",
-     "minutes": 15,
-     "point": "1:nutrition-circle",
-     "type": "G1-762"
+     "point": "K:seasons",
+     "type": "K-207"
     },
     {
      "key": "science",
-     "minutes": 10,
+     "minutes": 15,
      "point": "1:five-senses",
      "type": "G1-357"
     },
     {
+     "key": "social",
+     "minutes": 10,
+     "point": "K:hygiene-habits",
+     "type": "K-380"
+    },
+    {
      "key": "closing",
      "minutes": 10,
-     "point": "K:road-safety",
-     "type": "K-373"
+     "point": "K:human-body",
+     "type": "K-361"
     }
    ]
   },
@@ -8773,26 +10577,26 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:healthy-food",
-     "type": "K-203"
-    },
-    {
-     "key": "social",
-     "minutes": 15,
-     "point": "1:my-day",
-     "type": "G1-755"
+     "point": "K:living-nonliving",
+     "type": "K-201"
     },
     {
      "key": "science",
+     "minutes": 15,
+     "point": "1:body-parts",
+     "type": "G1-356"
+    },
+    {
+     "key": "social",
      "minutes": 10,
-     "point": "1:life-cycles",
-     "type": "G1-377"
+     "point": "K:family",
+     "type": "K-370"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:seasons",
-     "type": "K-341"
+     "point": "K:road-safety",
+     "type": "K-373"
     }
    ]
   },
@@ -8816,16 +10620,16 @@
      "type": "K-206"
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 15,
-     "point": "1:healthy-habits",
-     "type": "G1-404"
+     "point": "1:five-senses",
+     "type": "G1-358"
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 10,
-     "point": "K:human-body",
-     "type": "K-360"
+     "point": "K:hygiene-habits",
+     "type": "K-380"
     },
     {
      "key": "closing",
@@ -8851,26 +10655,26 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:animal-classes-coverings",
-     "type": "G1-201"
+     "point": "K:seasons",
+     "type": "K-207"
     },
     {
      "key": "social",
      "minutes": 15,
-     "point": "1:my-timeline",
-     "type": "G1-756"
+     "point": "1:my-way-to-school-map",
+     "type": "G1-777"
     },
     {
      "key": "science",
      "minutes": 10,
-     "point": "1:five-senses",
-     "type": "G1-358"
+     "point": "K:human-body",
+     "type": "K-354"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:seasons",
-     "type": "K-339"
+     "point": "K:grid-copy",
+     "type": "K-286"
     }
    ]
   },
@@ -8896,14 +10700,14 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "1:school-play-long-ago",
-     "type": "G1-658"
+     "point": "K:hygiene-habits",
+     "type": "K-380"
     },
     {
      "key": "science",
      "minutes": 10,
-     "point": "K:human-body",
-     "type": "K-362"
+     "point": "1:five-senses",
+     "type": "G1-357"
     },
     {
      "key": "closing",
@@ -8929,20 +10733,20 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:animal-classes-coverings",
-     "type": "G1-201"
+     "point": "K:seasons",
+     "type": "K-340"
     },
     {
      "key": "social",
      "minutes": 15,
-     "point": "1:fact-or-fiction",
-     "type": "G1-757"
+     "point": "K:family",
+     "type": "K-375"
     },
     {
      "key": "science",
      "minutes": 10,
-     "point": "1:five-senses",
-     "type": "G1-358"
+     "point": "1:body-parts",
+     "type": "G1-356"
     },
     {
      "key": "closing",
@@ -8980,8 +10784,8 @@
     {
      "key": "social",
      "minutes": 10,
-     "point": "K:family",
-     "type": "K-375"
+     "point": "1:road-signs",
+     "type": "G1-759"
     },
     {
      "key": "closing",
@@ -9007,20 +10811,20 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:animal-classes-coverings",
-     "type": "G1-205"
+     "point": "1:five-senses",
+     "type": "G1-359"
     },
     {
      "key": "science",
      "minutes": 15,
-     "point": "1:plant-parts",
-     "type": "G1-376"
+     "point": "K:plant-needs",
+     "type": "K-376"
     },
     {
      "key": "social",
      "minutes": 10,
-     "point": "1:school-play-long-ago",
-     "type": "G1-658"
+     "point": "K:road-safety",
+     "type": "K-369"
     },
     {
      "key": "closing",
@@ -9046,20 +10850,20 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:food-groups",
-     "type": "G1-207"
-    },
-    {
-     "key": "social",
-     "minutes": 15,
-     "point": "1:healthy-habits",
-     "type": "G1-752"
+     "point": "K:day-night",
+     "type": "K-208"
     },
     {
      "key": "science",
+     "minutes": 15,
+     "point": "1:plant-parts",
+     "type": "G1-376"
+    },
+    {
+     "key": "social",
      "minutes": 10,
-     "point": "K:seasons",
-     "type": "K-322"
+     "point": "K:hygiene-habits",
+     "type": "K-382"
     },
     {
      "key": "closing",
@@ -9085,8 +10889,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:animal-classes-coverings",
-     "type": "G1-205"
+     "point": "K:natural-made",
+     "type": "K-214"
     },
     {
      "key": "science",
@@ -9097,14 +10901,14 @@
     {
      "key": "social",
      "minutes": 10,
-     "point": "1:my-timeline",
-     "type": "G1-756"
+     "point": "K:family",
+     "type": "K-375"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:spot-the-difference",
-     "type": "K-398"
+     "point": "1:good-citizen",
+     "type": "G1-654"
     }
    ]
   },
@@ -9124,20 +10928,20 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:food-groups",
-     "type": "G1-207"
+     "point": "K:healthy-food",
+     "type": "K-203"
     },
     {
      "key": "social",
      "minutes": 15,
-     "point": "1:map-key",
-     "type": "G1-379"
+     "point": "1:nutrition-circle",
+     "type": "G1-762"
     },
     {
      "key": "science",
      "minutes": 10,
-     "point": "1:plant-parts",
-     "type": "G1-376"
+     "point": "1:five-senses",
+     "type": "G1-360"
     },
     {
      "key": "closing",
@@ -9167,23 +10971,22 @@
      "type": "K-201"
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 15,
-     "point": "K:plant-needs",
-     "type": "K-376"
+     "point": "1:healthy-habits",
+     "type": "G1-403"
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 10,
-     "point": "K:family",
-     "type": "K-375"
+     "point": "K:human-body",
+     "type": "K-362"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:mazes",
-     "type": "K-413",
-     "title": "Löse das Labyrinth und male die Blumenwiese aus"
+     "point": "K:seasons",
+     "type": "K-339"
     }
    ]
   },
@@ -9203,20 +11006,20 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:animal-babies",
-     "type": "K-205"
-    },
-    {
-     "key": "science",
-     "minutes": 15,
-     "point": "1:dog-cat-body-language",
-     "type": "G1-768"
+     "point": "K:day-night",
+     "type": "K-208"
     },
     {
      "key": "social",
-     "minutes": 10,
+     "minutes": 15,
      "point": "1:map-key",
      "type": "G1-379"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "1:five-senses",
+     "type": "G1-357"
     },
     {
      "key": "closing",
@@ -9242,20 +11045,20 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:day-night",
-     "type": "K-208"
+     "point": "K:natural-made",
+     "type": "K-214"
     },
     {
      "key": "science",
      "minutes": 15,
-     "point": "1:animal-products",
-     "type": "G1-751"
+     "point": "1:find-the-added-sugar",
+     "type": "G1-833"
     },
     {
      "key": "social",
      "minutes": 10,
-     "point": "1:healthy-habits",
-     "type": "G1-403"
+     "point": "K:road-safety",
+     "type": "K-374"
     },
     {
      "key": "closing",
@@ -9263,6 +11066,320 @@
      "point": "1:find-the-differences",
      "type": "G1-412",
      "title": "Finde 7 Unterschiede: Auf dem Bauernhof"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-33",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-33",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 33",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 33: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 33 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:animal-groups-homes",
+     "type": "K-204"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:healthy-habits",
+     "type": "G1-404"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "1:five-senses",
+     "type": "G1-361"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:feelings",
+     "type": "K-319"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-34",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-34",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 34",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 34: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 34 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:fruit-vegetable",
+     "type": "K-202"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:my-day",
+     "type": "G1-755"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "K:five-senses",
+     "type": "K-355"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "title": "Wem gehört der Drachen oder Ballon?"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-35",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-35",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 35",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 35: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 35 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:transport-flying",
+     "type": "K-210"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:find-the-added-sugar",
+     "type": "G1-833"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "1:map-key",
+     "type": "G1-379"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-341"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-36",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-36",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 36",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 36: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 36 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:healthy-food",
+     "type": "K-203"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:healthy-habits",
+     "type": "G1-752"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "K:human-body",
+     "type": "K-354"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:road-safety",
+     "type": "K-373"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-37",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-37",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 37",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 37: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 37 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:food-groups",
+     "type": "G1-207"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:my-timeline",
+     "type": "G1-756"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "1:plant-parts",
+     "type": "G1-376"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:different-ways-to-learn",
+     "type": "G1-837"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-38",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-38",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 38",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 38: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 38 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-207"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:school-play-long-ago",
+     "type": "G1-658"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "1:five-senses",
+     "type": "G1-358"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-39",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-39",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 39,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 39",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 39: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 39 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:day-night",
+     "type": "K-208"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:fact-or-fiction",
+     "type": "G1-757"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "1:find-the-added-sugar",
+     "type": "G1-833"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:feelings",
+     "type": "K-331"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-40",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-40",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 40,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 40",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 40: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 40 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:natural-made",
+     "type": "K-214"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:plant-parts",
+     "type": "G1-376"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "1:healthy-habits",
+     "type": "G1-404"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Bring den Schmetterling sicher zur Rose"
     }
    ]
   },
@@ -9286,16 +11403,16 @@
      "type": "G1-201"
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 15,
-     "point": "2:life-cycles",
-     "type": "G2-365"
+     "point": "1:family-generations",
+     "type": "G1-385"
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 10,
-     "point": "1:school-play-long-ago",
-     "type": "G1-658"
+     "point": "1:plant-parts",
+     "type": "G1-376"
     },
     {
      "key": "closing",
@@ -9325,16 +11442,16 @@
      "type": "G1-207"
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 15,
-     "point": "2:moon-phases",
-     "type": "G2-367"
+     "point": "2:pocket-money",
+     "type": "G2-676"
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 10,
-     "point": "1:my-day",
-     "type": "G1-755"
+     "point": "1:tree-parts",
+     "type": "G1-754"
     },
     {
      "key": "closing",
@@ -9360,20 +11477,20 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:sink-float",
-     "type": "G1-204"
-    },
-    {
-     "key": "science",
-     "minutes": 15,
-     "point": "2:sink-float",
-     "type": "G2-383"
+     "point": "1:five-senses",
+     "type": "G1-359"
     },
     {
      "key": "social",
+     "minutes": 15,
+     "point": "2:ad-detective",
+     "type": "G2-677"
+    },
+    {
+     "key": "science",
      "minutes": 10,
-     "point": "1:my-timeline",
-     "type": "G1-756"
+     "point": "1:tree-leaves-fruits",
+     "type": "G1-764"
     },
     {
      "key": "closing",
@@ -9399,20 +11516,20 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:five-senses",
-     "type": "G1-359"
-    },
-    {
-     "key": "science",
-     "minutes": 15,
-     "point": "2:life-cycles",
-     "type": "G2-366"
+     "point": "1:animal-classes-coverings",
+     "type": "G1-201"
     },
     {
      "key": "social",
+     "minutes": 15,
+     "point": "1:family-generations",
+     "type": "G1-386"
+    },
+    {
+     "key": "science",
      "minutes": 10,
-     "point": "1:fact-or-fiction",
-     "type": "G1-757"
+     "point": "1:spring-flowers",
+     "type": "G1-765"
     },
     {
      "key": "closing",
@@ -9438,8 +11555,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:animal-classes-coverings",
-     "type": "G1-205"
+     "point": "1:food-groups",
+     "type": "G1-207"
     },
     {
      "key": "social",
@@ -9450,8 +11567,8 @@
     {
      "key": "science",
      "minutes": 10,
-     "point": "1:life-cycles",
-     "type": "G1-377"
+     "point": "1:body-parts",
+     "type": "G1-356"
     },
     {
      "key": "closing",
@@ -9477,8 +11594,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:food-groups",
-     "type": "G1-207"
+     "point": "1:animal-classes-coverings",
+     "type": "G1-205"
     },
     {
      "key": "social",
@@ -9516,14 +11633,14 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:sink-float",
-     "type": "G1-204"
+     "point": "K:wants-needs",
+     "type": "K-212"
     },
     {
      "key": "social",
      "minutes": 15,
-     "point": "1:city-suburb-town",
-     "type": "G2-679"
+     "point": "2:family-relationships",
+     "type": "G2-362"
     },
     {
      "key": "science",
@@ -9561,14 +11678,14 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:safe-by-bus",
-     "type": "G2-680"
+     "point": "1:city-suburb-town",
+     "type": "G2-679"
     },
     {
      "key": "science",
      "minutes": 10,
-     "point": "1:tree-leaves-fruits",
-     "type": "G1-764"
+     "point": "K:five-senses",
+     "type": "K-355"
     },
     {
      "key": "closing",
@@ -9595,8 +11712,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:materials",
-     "type": "G2-348"
+     "point": "K:wants-needs",
+     "type": "K-212"
     },
     {
      "key": "social",
@@ -9607,8 +11724,8 @@
     {
      "key": "science",
      "minutes": 10,
-     "point": "1:spring-flowers",
-     "type": "G1-765"
+     "point": "1:body-parts",
+     "type": "G1-356"
     },
     {
      "key": "closing",
@@ -9673,8 +11790,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:materials",
-     "type": "G2-348"
+     "point": "K:weather-temperature",
+     "type": "K-211"
     },
     {
      "key": "science",
@@ -9712,8 +11829,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:weather-temperature",
-     "type": "K-211"
+     "point": "K:recycling",
+     "type": "K-366"
     },
     {
      "key": "science",
@@ -9757,8 +11874,8 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:fire-protection-school",
-     "type": "G2-685"
+     "point": "2:road-signs",
+     "type": "G2-360"
     },
     {
      "key": "science",
@@ -9794,16 +11911,16 @@
      "type": "K-211"
     },
     {
-     "key": "social",
-     "minutes": 15,
-     "point": "2:emergency-call",
-     "type": "G2-686"
-    },
-    {
      "key": "science",
-     "minutes": 10,
+     "minutes": 15,
      "point": "K:fruit-vegetable",
      "type": "G1-763"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "1:school-play-long-ago",
+     "type": "G1-658"
     },
     {
      "key": "closing",
@@ -9872,16 +11989,16 @@
      "type": "K-356"
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 15,
-     "point": "2:day-and-night",
-     "type": "G2-368"
+     "point": "1:my-day",
+     "type": "G1-755"
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 10,
-     "point": "K:class-rules",
-     "type": "K-712"
+     "point": "1:five-senses",
+     "type": "G1-357"
     },
     {
      "key": "closing",
@@ -9907,8 +12024,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:community-helpers",
-     "type": "K-213"
+     "point": "K:recycling",
+     "type": "K-366"
     },
     {
      "key": "science",
@@ -9950,16 +12067,16 @@
      "type": "G1-207"
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 15,
-     "point": "1:shadows-near-far",
-     "type": "G2-689"
+     "point": "1:my-timeline",
+     "type": "G1-756"
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 10,
-     "point": "K:long-ago-today",
-     "type": "K-716"
+     "point": "K:human-body",
+     "type": "K-354"
     },
     {
      "key": "closing",
@@ -9985,20 +12102,20 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:community-helpers",
-     "type": "K-213"
-    },
-    {
-     "key": "science",
-     "minutes": 15,
-     "point": "2:day-and-night",
-     "type": "G2-688"
+     "point": "K:recycling",
+     "type": "K-357"
     },
     {
      "key": "social",
+     "minutes": 15,
+     "point": "2:fire-useful-dangerous",
+     "type": "G2-684"
+    },
+    {
+     "key": "science",
      "minutes": 10,
-     "point": "1:map-key",
-     "type": "G1-379"
+     "point": "1:five-senses",
+     "type": "G1-357"
     },
     {
      "key": "closing",
@@ -10024,20 +12141,20 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:sink-float",
-     "type": "G1-204"
-    },
-    {
-     "key": "science",
-     "minutes": 15,
-     "point": "1:shadows-near-far",
-     "type": "G2-689"
+     "point": "1:habitats-needs",
+     "type": "G1-202"
     },
     {
      "key": "social",
+     "minutes": 15,
+     "point": "2:fire-protection-school",
+     "type": "G2-685"
+    },
+    {
+     "key": "science",
      "minutes": 10,
-     "point": "1:road-signs",
-     "type": "G1-759"
+     "point": "K:human-body",
+     "type": "K-354"
     },
     {
      "key": "closing",
@@ -10067,16 +12184,16 @@
      "type": "G1-201"
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 15,
-     "point": "1:materials-recycling",
-     "type": "G1-364"
+     "point": "2:emergency-call",
+     "type": "G2-686"
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 10,
-     "point": "1:healthy-habits",
-     "type": "G1-404"
+     "point": "1:five-senses",
+     "type": "G1-358"
     },
     {
      "key": "closing",
@@ -10102,20 +12219,20 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:materials",
-     "type": "G2-348"
-    },
-    {
-     "key": "science",
-     "minutes": 15,
-     "point": "2:water-is-liquid",
-     "type": "G2-690"
+     "point": "K:recycling",
+     "type": "K-357"
     },
     {
      "key": "social",
+     "minutes": 15,
+     "point": "K:community-helpers",
+     "type": "G2-687"
+    },
+    {
+     "key": "science",
      "minutes": 10,
-     "point": "K:road-safety",
-     "type": "G1-767"
+     "point": "1:habitats-needs",
+     "type": "G2-697"
     },
     {
      "key": "closing",
@@ -10141,20 +12258,20 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:recycling",
-     "type": "K-366"
+     "point": "K:weather-temperature",
+     "type": "K-211"
     },
     {
      "key": "social",
      "minutes": 15,
-     "point": "1:ask-a-grown-up",
-     "type": "G2-692"
+     "point": "2:emergency-call",
+     "type": "G2-686"
     },
     {
      "key": "science",
      "minutes": 10,
-     "point": "1:life-cycles",
-     "type": "G1-390"
+     "point": "1:five-senses",
+     "type": "G1-360"
     },
     {
      "key": "closing",
@@ -10185,16 +12302,16 @@
      "type": "K-212"
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 15,
-     "point": "2:avoid-waste",
-     "type": "G2-693"
+     "point": "2:day-and-night",
+     "type": "G2-368"
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 10,
-     "point": "1:five-senses",
-     "type": "G1-357"
+     "point": "1:school-play-long-ago",
+     "type": "G1-658"
     },
     {
      "key": "closing",
@@ -10224,16 +12341,16 @@
      "type": "K-366"
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 15,
-     "point": "2:save-water-energy",
-     "type": "G2-694"
+     "point": "1:fact-or-fiction",
+     "type": "G1-757"
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 10,
-     "point": "1:healthy-habits",
-     "type": "G1-752"
+     "point": "1:five-senses",
+     "type": "G1-358"
     },
     {
      "key": "closing",
@@ -10263,16 +12380,16 @@
      "type": "K-211"
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 15,
-     "point": "1:caring-for-places",
-     "type": "G2-695"
+     "point": "1:shadows-near-far",
+     "type": "G2-689"
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 10,
-     "point": "K:human-body",
-     "type": "K-354"
+     "point": "1:my-timeline",
+     "type": "G1-756"
     },
     {
      "key": "closing",
@@ -10305,8 +12422,8 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "2:meadow-plants",
-     "type": "G2-696"
+     "point": "2:day-and-night",
+     "type": "G2-688"
     },
     {
      "key": "social",
@@ -10345,8 +12462,8 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "2:food-chains",
-     "type": "G2-698"
+     "point": "2:moon-phases",
+     "type": "G2-367"
     },
     {
      "key": "social",
@@ -10421,16 +12538,16 @@
      "type": "G1-202"
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 15,
-     "point": "2:tool-safety",
-     "type": "G2-699"
+     "point": "2:meadow-plants",
+     "type": "G2-696"
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 10,
-     "point": "1:plant-parts",
-     "type": "G1-376"
+     "point": "K:class-rules",
+     "type": "K-712"
     },
     {
      "key": "closing",
@@ -10502,8 +12619,8 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "2:build-to-plan",
-     "type": "G2-702"
+     "point": "2:food-chains",
+     "type": "G2-698"
     },
     {
      "key": "social",
@@ -10542,8 +12659,8 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:tool-safety",
-     "type": "G2-699"
+     "point": "K:class-rules",
+     "type": "K-712"
     },
     {
      "key": "science",
@@ -10556,6 +12673,280 @@
      "minutes": 10,
      "point": "K:spot-the-difference",
      "type": "K-398"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-34",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-34",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 34",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 34: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 34 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:community-helpers",
+     "type": "K-213"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:long-ago-today",
+     "type": "K-716"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "K:five-senses",
+     "type": "K-355"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-389"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-35",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-35",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 35",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 35: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 35 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:habitats-needs",
+     "type": "G1-206"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:map-key",
+     "type": "G1-379"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "K:human-body",
+     "type": "K-354"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:road-safety",
+     "type": "K-373"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-36",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-36",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 36",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 36: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 36 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:community-helpers",
+     "type": "K-213"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:water-is-liquid",
+     "type": "G2-690"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "1:road-signs",
+     "type": "G1-759"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-388"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-37",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-37",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 37",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 37: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 37 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:habitats-needs",
+     "type": "G1-406"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:materials-recycling",
+     "type": "G1-364"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "1:healthy-habits",
+     "type": "G1-404"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "title": "Löse das Labyrinth und male die Blumenwiese aus"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-38",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-38",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 38",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 38: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 38 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:food-groups",
+     "type": "G1-207"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:five-senses",
+     "type": "G1-361"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "K:road-safety",
+     "type": "G1-767"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-389"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-39",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-39",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 39,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 39",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 39: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 39 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:habitats-needs",
+     "type": "G1-206"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:materials-recycling",
+     "type": "G1-364"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "1:healthy-habits",
+     "type": "G1-752"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:feelings",
+     "type": "K-331"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-40",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-40",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 40,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 40",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 40: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 40 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:community-helpers",
+     "type": "K-213"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:ask-a-grown-up",
+     "type": "G2-692"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "K:weather-ready",
+     "type": "G2-683"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286"
     }
    ]
   },
@@ -10575,8 +12966,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:materials",
-     "type": "G2-348"
+     "point": "2:road-signs",
+     "type": "G2-360"
     },
     {
      "key": "social",
@@ -10632,8 +13023,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:find-the-differences",
-     "type": "G1-414"
+     "point": "1:mazes",
+     "type": "G1-423"
     }
    ]
   },
@@ -10659,8 +13050,8 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "3:sleep-screens-play",
-     "type": "G3-604"
+     "point": "3:childrens-rights",
+     "type": "G3-708"
     },
     {
      "key": "science",
@@ -10696,16 +13087,16 @@
      "type": "G1-205"
     },
     {
-     "key": "social",
-     "minutes": 15,
-     "point": "3:childrens-rights",
-     "type": "G3-708"
-    },
-    {
      "key": "science",
-     "minutes": 10,
+     "minutes": 15,
      "point": "2:meadow-plants",
      "type": "G2-696"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "2:pocket-money",
+     "type": "G2-676"
     },
     {
      "key": "closing",
@@ -10737,20 +13128,21 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "2:habitats-adaptations",
-     "type": "G2-380"
+     "point": "2:food-chains",
+     "type": "G2-698"
     },
     {
      "key": "social",
      "minutes": 10,
-     "point": "2:pocket-money",
-     "type": "G2-676"
+     "point": "K:birds-eye-view",
+     "type": "G2-678"
     },
     {
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-423"
+     "type": "G1-423",
+     "title": "Wem gehört der Drachen oder Ballon?"
     }
    ]
   },
@@ -10774,16 +13166,16 @@
      "type": "G1-364"
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 15,
-     "point": "3:forest-food-web",
-     "type": "G3-713"
+     "point": "3:media-safety",
+     "type": "G3-711"
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 10,
-     "point": "K:birds-eye-view",
-     "type": "G2-678"
+     "point": "2:day-and-night",
+     "type": "G2-688"
     },
     {
      "key": "closing",
@@ -10809,14 +13201,14 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:sink-float",
-     "type": "G2-383"
+     "point": "2:family-relationships",
+     "type": "G2-362"
     },
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:compare-habitats",
-     "type": "G3-714"
+     "point": "2:habitats-adaptations",
+     "type": "G2-380"
     },
     {
      "key": "social",
@@ -10854,8 +13246,8 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "2:habitats-adaptations",
-     "type": "G3-712"
+     "point": "3:forest-food-web",
+     "type": "G3-713"
     },
     {
      "key": "social",
@@ -10866,9 +13258,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-425",
-     "title": "Bring den Fisch sicher zur Koralle"
+     "point": "2:voice-and-effect",
+     "type": "G2-658"
     }
    ]
   },
@@ -10888,14 +13279,14 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:life-cycles",
-     "type": "G2-365"
+     "point": "K:recycling",
+     "type": "K-366"
     },
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:grain-types",
-     "type": "G3-715"
+     "point": "3:compare-habitats",
+     "type": "G3-714"
     },
     {
      "key": "social",
@@ -10927,8 +13318,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:recycling",
-     "type": "K-366"
+     "point": "1:five-senses",
+     "type": "G1-360"
     },
     {
      "key": "science",
@@ -10945,8 +13336,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:mazes",
-     "type": "K-411"
+     "point": "2:find-differences",
+     "type": "G2-389"
     }
    ]
   },
@@ -10972,8 +13363,8 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "2:plant-parts",
-     "type": "G3-717"
+     "point": "3:compare-habitats",
+     "type": "G3-714"
     },
     {
      "key": "social",
@@ -11011,8 +13402,8 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:changes-of-state",
-     "type": "G3-719"
+     "point": "3:grain-types",
+     "type": "G3-715"
     },
     {
      "key": "social",
@@ -11049,23 +13440,22 @@
      "type": "G1-206"
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 15,
-     "point": "3:water-cycle",
-     "type": "G3-720"
+     "point": "3:grain-to-bread",
+     "type": "G3-716"
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 10,
-     "point": "1:caring-for-places",
-     "type": "G2-695"
+     "point": "1:shadows-near-far",
+     "type": "G2-689"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-423",
-     "title": "Wem gehört der Drachen oder Ballon?"
+     "point": "2:polite-requests",
+     "type": "G2-659"
     }
    ]
   },
@@ -11085,20 +13475,20 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:life-cycles",
-     "type": "G2-366"
-    },
-    {
-     "key": "science",
-     "minutes": 15,
-     "point": "3:save-water",
-     "type": "G3-721"
+     "point": "2:road-signs",
+     "type": "G2-361"
     },
     {
      "key": "social",
+     "minutes": 15,
+     "point": "2:where-it-comes-from",
+     "type": "G3-718"
+    },
+    {
+     "key": "science",
      "minutes": 10,
-     "point": "2:tool-safety",
-     "type": "G2-699"
+     "point": "K:weather-ready",
+     "type": "G2-683"
     },
     {
      "key": "closing",
@@ -11124,20 +13514,20 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:five-senses",
-     "type": "G1-360"
+     "point": "1:habitats-needs",
+     "type": "G1-406"
     },
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:changes-of-state",
-     "type": "G3-719"
+     "point": "2:save-water-energy",
+     "type": "G2-694"
     },
     {
      "key": "social",
      "minutes": 10,
-     "point": "1:ask-a-grown-up",
-     "type": "G2-692"
+     "point": "1:caring-for-places",
+     "type": "G2-695"
     },
     {
      "key": "closing",
@@ -11163,26 +13553,26 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:materials",
-     "type": "G2-348"
+     "point": "1:food-groups",
+     "type": "G1-207"
     },
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:magnet-poles",
-     "type": "G3-722"
+     "point": "3:potato",
+     "type": "G3-869"
     },
     {
      "key": "social",
      "minutes": 10,
-     "point": "K:community-helpers",
-     "type": "G2-687"
+     "point": "1:family-generations",
+     "type": "G1-386"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "3:water-cycle",
-     "type": "G3-385"
+     "point": "1:good-citizen",
+     "type": "G1-654"
     }
    ]
   },
@@ -11202,26 +13592,26 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:food-groups",
-     "type": "G1-207"
-    },
-    {
-     "key": "science",
-     "minutes": 15,
-     "point": "2:food-chains",
-     "type": "G2-698"
+     "point": "1:materials-recycling",
+     "type": "G1-364"
     },
     {
      "key": "social",
+     "minutes": 15,
+     "point": "3:production-and-price",
+     "type": "G3-867"
+    },
+    {
+     "key": "science",
      "minutes": 10,
-     "point": "2:pocket-money",
-     "type": "G2-676"
+     "point": "1:habitats-needs",
+     "type": "G2-697"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "2:find-differences",
-     "type": "G2-389"
+     "point": "K:mazes",
+     "type": "K-409"
     }
    ]
   },
@@ -11241,27 +13631,26 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:materials-recycling",
-     "type": "G1-364"
-    },
-    {
-     "key": "science",
-     "minutes": 15,
-     "point": "3:electric-circuit",
-     "type": "G3-723"
+     "point": "2:family-relationships",
+     "type": "G2-362"
     },
     {
      "key": "social",
+     "minutes": 15,
+     "point": "2:ad-detective",
+     "type": "G2-677"
+    },
+    {
+     "key": "science",
      "minutes": 10,
-     "point": "2:safe-by-bus",
-     "type": "G2-680"
+     "point": "2:day-and-night",
+     "type": "G2-368"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-425",
-     "title": "Bring den Schmetterling sicher zur Rose"
+     "point": "K:grid-copy",
+     "type": "K-502"
     }
    ]
   },
@@ -11287,20 +13676,21 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:energy-sources",
-     "type": "G3-725"
+     "point": "3:changes-of-state",
+     "type": "G3-719"
     },
     {
      "key": "social",
      "minutes": 10,
-     "point": "2:emergency-call",
-     "type": "G2-686"
+     "point": "2:fire-useful-dangerous",
+     "type": "G2-684"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:grid-copy",
-     "type": "K-502"
+     "point": "K:mazes",
+     "type": "K-413",
+     "title": "Löse das Labyrinth und male die Wiese aus"
     }
    ]
   },
@@ -11326,8 +13716,8 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:the-eye",
-     "type": "G3-726"
+     "point": "3:water-cycle",
+     "type": "G3-720"
     },
     {
      "key": "social",
@@ -11338,9 +13728,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:mazes",
-     "type": "K-413",
-     "title": "Löse das Labyrinth und male die Wiese aus"
+     "point": "2:bar-graphs",
+     "type": "G2-237"
     }
    ]
   },
@@ -11364,22 +13753,23 @@
      "type": "G1-529"
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 15,
-     "point": "3:electricity-safety",
-     "type": "G3-724"
+     "point": "3:save-water",
+     "type": "G3-721"
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 10,
-     "point": "2:water-is-liquid",
-     "type": "G2-690"
+     "point": "2:pocket-money",
+     "type": "G2-676"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "2:find-differences",
-     "type": "G2-389"
+     "point": "K:mazes",
+     "type": "K-409",
+     "title": "Von A bis Z mit dem Hubschrauber zum Berg"
     }
    ]
   },
@@ -11403,22 +13793,22 @@
      "type": "G2-363"
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 15,
-     "point": "2:healthy-habits-why",
-     "type": "G3-727"
+     "point": "3:changes-of-state",
+     "type": "G3-719"
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 10,
-     "point": "2:save-water-energy",
-     "type": "G2-694"
+     "point": "K:community-helpers",
+     "type": "G2-687"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:mazes",
-     "type": "K-409"
+     "point": "3:water-cycle",
+     "type": "G3-385"
     }
    ]
   },
@@ -11450,14 +13840,14 @@
     {
      "key": "social",
      "minutes": 10,
-     "point": "3:electricity-safety",
-     "type": "G3-724"
+     "point": "2:safe-by-bus",
+     "type": "G2-680"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "3:big-feelings",
-     "type": "G3-609"
+     "point": "2:scaled-pictograph",
+     "type": "G2-238"
     }
    ]
   },
@@ -11481,23 +13871,22 @@
      "type": "G1-398"
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 15,
-     "point": "2:cardinal-directions",
-     "type": "G2-369"
+     "point": "3:magnet-poles",
+     "type": "G3-722"
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 10,
-     "point": "1:life-cycles",
-     "type": "G1-377"
+     "point": "1:ask-a-grown-up",
+     "type": "G2-692"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:mazes",
-     "type": "K-409",
-     "title": "Von A bis Z mit dem Hubschrauber zum Berg"
+     "point": "3:civic-virtues",
+     "type": "G3-612"
     }
    ]
   },
@@ -11523,20 +13912,20 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "2:day-and-night",
-     "type": "G2-688"
+     "point": "3:electric-circuit",
+     "type": "G3-723"
     },
     {
      "key": "social",
      "minutes": 10,
-     "point": "2:healthy-habits-why",
-     "type": "G3-727"
+     "point": "2:emergency-call",
+     "type": "G2-686"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "3:flower-parts",
-     "type": "G3-392"
+     "point": "2:voice-and-effect",
+     "type": "G2-658"
     }
    ]
   },
@@ -11556,26 +13945,26 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:cardinal-directions",
-     "type": "G2-371"
-    },
-    {
-     "key": "social",
-     "minutes": 15,
-     "point": "3:safe-bicycle",
-     "type": "G3-731"
+     "point": "2:road-signs",
+     "type": "G2-361"
     },
     {
      "key": "science",
+     "minutes": 15,
+     "point": "3:energy-sources",
+     "type": "G3-725"
+    },
+    {
+     "key": "social",
      "minutes": 10,
-     "point": "2:habitats-adaptations",
-     "type": "G2-380"
+     "point": "1:family-generations",
+     "type": "G1-386"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:mazes",
-     "type": "K-410"
+     "point": "3:civic-virtues",
+     "type": "G3-612"
     }
    ]
   },
@@ -11601,8 +13990,8 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "3:map-scale",
-     "type": "G3-729"
+     "point": "3:electricity-safety",
+     "type": "G3-724"
     },
     {
      "key": "science",
@@ -11613,8 +14002,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "3:planets",
-     "type": "G3-394"
+     "point": "2:polite-requests",
+     "type": "G2-659"
     }
    ]
   },
@@ -11638,23 +14027,22 @@
      "type": "G1-201"
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 15,
-     "point": "3:continents-oceans",
-     "type": "G3-396"
+     "point": "2:habitats-adaptations",
+     "type": "G3-712"
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 10,
-     "point": "3:life-cycles-compare",
-     "type": "G3-393"
+     "point": "2:tool-safety",
+     "type": "G2-699"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:mazes",
-     "type": "K-410",
-     "title": "Von a bis z mit der Schnecke zum Salat"
+     "point": "3:media-safety",
+     "type": "G3-882"
     }
    ]
   },
@@ -11675,25 +14063,25 @@
      "key": "morning",
      "minutes": 10,
      "point": "1:habitats-needs",
-     "type": "G1-406"
+     "type": "G1-202"
     },
     {
      "key": "social",
      "minutes": 15,
-     "point": "3:anticipate-traffic-dangers",
-     "type": "G3-732"
+     "point": "2:places-change",
+     "type": "G2-618"
     },
     {
      "key": "science",
      "minutes": 10,
-     "point": "3:save-water",
-     "type": "G3-721"
+     "point": "3:life-cycles-compare",
+     "type": "G3-393"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "2:cardinal-directions",
-     "type": "G2-369"
+     "point": "2:bar-graphs",
+     "type": "G2-237"
     }
    ]
   },
@@ -11717,22 +14105,22 @@
      "type": "G1-379"
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 15,
-     "point": "3:timeline-decades",
-     "type": "G3-733"
+     "point": "3:the-eye",
+     "type": "G3-726"
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 10,
-     "point": "1:shadows-near-far",
-     "type": "G2-689"
+     "point": "2:ad-detective",
+     "type": "G2-677"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "3:planets",
-     "type": "G3-395"
+     "point": "2:scaled-pictograph",
+     "type": "G2-238"
     }
    ]
   },
@@ -11752,27 +14140,377 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:habitats-needs",
-     "type": "G1-202"
+     "point": "2:places-change",
+     "type": "G2-618"
     },
     {
      "key": "social",
      "minutes": 15,
-     "point": "3:inventions",
-     "type": "G3-736"
+     "point": "2:healthy-habits-why",
+     "type": "G3-727"
     },
     {
      "key": "science",
      "minutes": 10,
-     "point": "K:weather-ready",
-     "type": "G2-683"
+     "point": "3:life-cycles-compare",
+     "type": "G3-393"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:mazes",
-     "type": "K-411",
-     "title": "Zähl mit dem Elefanten bis zur Wassermelone"
+     "point": "3:media-safety",
+     "type": "G3-882"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-32",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-32",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 32",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 32: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 32 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:habitats-needs",
+     "type": "G1-206"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:plant-parts",
+     "type": "G2-364"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "3:electricity-safety",
+     "type": "G3-724"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:bar-graphs",
+     "type": "G2-239"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-33",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-33",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 33",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 33: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 33 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:sun-heat-cold",
+     "type": "G2-612"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:healthy-habits-why",
+     "type": "G3-727"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "2:save-water-energy",
+     "type": "G2-694"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:big-feelings",
+     "type": "G3-609"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-34",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-34",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 34",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 34: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 34 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:clean-air",
+     "type": "G2-900"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:plant-parts",
+     "type": "G3-717"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "3:childrens-rights",
+     "type": "G3-708"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:bar-graphs",
+     "type": "G2-239"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-35",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-35",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 35",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 35: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 35 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:sun-heat-cold",
+     "type": "G2-612"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:water-is-liquid",
+     "type": "G2-690"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "2:healthy-habits-why",
+     "type": "G3-727"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:body-language-and-views",
+     "type": "G2-979"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-36",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-36",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 36",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 36: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 36 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:clean-air",
+     "type": "G2-900"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:cardinal-directions",
+     "type": "G2-369"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "2:habitats-adaptations",
+     "type": "G2-380"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:equal-worth",
+     "type": "G2-748"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-37",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-37",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 37",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 37: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 37 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:states-of-matter-changes",
+     "type": "G3-919"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:map-scale",
+     "type": "G3-729"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "2:plant-parts",
+     "type": "G2-364"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:discussion-roles",
+     "type": "G2-657"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-38",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-38",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 38",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 38: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 38 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:cardinal-directions",
+     "type": "G2-371"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:safe-bicycle",
+     "type": "G3-731"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "3:save-water",
+     "type": "G3-721"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:equal-worth",
+     "type": "G2-748"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-39",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-39",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 39,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 39",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 39: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 39 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:states-of-matter-changes",
+     "type": "G3-919"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:continents-oceans",
+     "type": "G3-396"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "2:habitats-adaptations",
+     "type": "G3-712"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:civic-virtues",
+     "type": "G3-612"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-40",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-40",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 40,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 40",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 40: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 40 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:cardinal-directions",
+     "type": "G2-371"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:anticipate-traffic-dangers",
+     "type": "G3-732"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "3:energy-sources",
+     "type": "G3-725"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:ask-to-clarify",
+     "type": "G2-655"
     }
    ]
   }

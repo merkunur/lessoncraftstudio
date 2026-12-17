@@ -293,7 +293,7 @@ const VERL = [
   { l: 'Nasenbluten', r: 'den Kopf nach vorn beugen und den Nacken kühlen' }, { l: 'Splitter', r: 'einem Erwachsenen zeigen, der ihn mit der Pinzette entfernt' },
   { l: 'kleine Verbrennung', r: 'die Stelle unter fließendes, kühles Wasser halten' },
 ];
-const SEITE = ['Ansprechen und anfassen: Reagiert die Person? Atmet sie?', 'Den Arm, der dir näher ist, angewinkelt nach oben legen.', 'Den anderen Arm über die Brust legen und das andere Bein anwinkeln.', 'Die Person zu dir drehen, den Kopf vorsichtig nach hinten neigen.'];
+const SEITE = ['Ansprechen und anfassen. Keine Antwort? Laut um Hilfe rufen, die Atmung prüfen und die 112 wählen lassen.', 'Den Arm, der dir näher ist, angewinkelt nach oben legen.', 'Den anderen Arm über die Brust legen, die Hand an die Wange. Das andere Bein anwinkeln.', 'Die Person zu dir drehen, den Kopf vorsichtig nach hinten neigen. Dableiben und die Atmung beobachten.'];
 TYPES.erstehilfe = {
   title: 'Erste Hilfe bei kleinen Verletzungen',
   lpKey: 'de-su-30',

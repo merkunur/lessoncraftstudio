@@ -57,6 +57,11 @@ const ENGLISH_FIRST = new Set(['slotScreenBook', 'subject_theme', 'strand_litera
 // the label of a subject that exists in one language only (2026-12-08: German Sachunterricht, one subject that holds
 // science, social studies and health): that language's units/ui file has the key, the others never need it
 const ONE_LANGUAGE_SUBJECT = { subject_sachunterricht: 'de' };
+// units/ui keys a language holds only when its plans need them (2026-12-17): the texts of a plan of further units to
+// choose from (German Sachunterricht), and the honest line of a plan longer than a school year (40 weeks)
+const CHOICE_KEYS = ['hubChoicePlanLink', 'choicePlanEyebrow', 'choicePlanLead', 'choicePlanHonest', 'choicePlanTableTitle'];
+const NEEDED_KEYS = { planHonestOver: (plans) => plans.some((p) => !p.choice && p.subject !== 'theme' && p.weeks > 40) };
+for (const k of CHOICE_KEYS) NEEDED_KEYS[k] = (plans) => plans.some((p) => p.choice);
 // the sub-plan strings of the week days and the sub binder pages (Part 5.4), which exist in English only so far
 // (2026-12-14: the versions of a day, ver…, and the preschool theme days, pk…, block_circle … position_theme)
 const SUB_ENGLISH_FIRST = /^(week[A-Z]|hubWeek|binder[A-Z]|block_social$|ver[A-Z]|pk[A-Z]|block_(circle|story|table|movement|art|calm)$|position_theme$)/;
@@ -215,7 +220,9 @@ function run(d) {
         if (p.status === 'live' && u.status !== 'live') fail('P7', w + ': the plan is live and its unit ' + r.id + ' is not');
       }
       if (p.weeks !== week) fail('P7', w + ': ' + p.weeks + ' weeks, its units add up to ' + week);
-      for (const u of L.units) if (u.grade === p.grade && u.subject === p.subject && !p.units.some((r) => r.id === u.id)) fail('P7', w + ': the unit ' + u.id + ' of this grade and subject is missing');
+      // every unit of the grade and subject stands in a plan of that grade and subject (this one, or its plan of further
+      // units to choose from, choice: true)
+      for (const u of L.units) if (u.grade === p.grade && u.subject === p.subject && !L.plans.some((q) => q.grade === p.grade && q.subject === p.subject && q.units.some((r) => r.id === u.id))) fail('P7', w + ': the unit ' + u.id + ' of this grade and subject is missing');
     }
     // sub packs: a day of review takes nothing the plans of its grade teach after the pack's time of year (P8), and a
     // grade's packs share no page (a teacher who is out twice gets a second day, not the same pages)
@@ -299,8 +306,9 @@ function run(d) {
     // the pages' own strings
     for (const [name, ui, base] of [['units/ui', L.uiU, d.loc.en && d.loc.en.uiU], ['sub-plans/ui', L.uiS, d.loc.en && d.loc.en.uiS]]) {
       if (!ui) { if ((name === 'units/ui' ? L.units : L.packs).length) fail('P6', l + ': no ' + name + ' file'); continue; }
+      if (name === 'units/ui') for (const [k, needed] of Object.entries(NEEDED_KEYS)) if (needed(L.plans || []) && !ui[k]) fail('P6', l + ' units/ui: its plans need "' + k + '"');
       for (const [k, v] of Object.entries(ui)) { if (typeof v !== 'string' || !v.trim()) fail('P6', l + ' ' + name + ': "' + k + '" is empty'); else if (FREE[l].test(v)) fail('P5', l + ' ' + name + ': "' + k + '" says free'); }
-      if (base && l !== 'en') { const keys = (o) => Object.keys(o).filter((k) => !ENGLISH_FIRST.has(k) && !(name === 'units/ui' && ONE_LANGUAGE_SUBJECT[k] === l) && !(name === 'sub-plans/ui' && SUB_ENGLISH_FIRST.test(k))).sort().join('|'); const a = keys(base), b = keys(ui); if (a !== b) fail('P6', l + ' ' + name + ': its keys are not the keys of the English file'); }
+      if (base && l !== 'en') { const keys = (o) => Object.keys(o).filter((k) => !ENGLISH_FIRST.has(k) && !(name === 'units/ui' && ONE_LANGUAGE_SUBJECT[k] === l) && !(name === 'units/ui' && NEEDED_KEYS[k]) && !(name === 'sub-plans/ui' && SUB_ENGLISH_FIRST.test(k))).sort().join('|'); const a = keys(base), b = keys(ui); if (a !== b) fail('P6', l + ' ' + name + ': its keys are not the keys of the English file'); }
     }
   }
   return fails;
@@ -364,6 +372,9 @@ const POISONS = [
   ['a Swedish week lesson in two neighbouring weeks of one subject', 'P8', (d) => { const a = d.loc.sv.packs.find((x) => x.grade === '2' && x.week === 5 && x.subject === 'literacy'), b = d.loc.sv.packs.find((x) => x.grade === '2' && x.week === 6 && x.subject === 'literacy'); b.blocks[0].point = a.blocks[0].point; }],
   ['a Swedish script that says free', 'P5', (d) => { d.loc.sv.packs.find((x) => x.week).blocks[0].script.stuck += ' Bladet är gratis för alla.'; }],
   ['a German week lesson in two neighbouring weeks of one subject', 'P8', (d) => { const a = d.loc.de.packs.find((x) => x.grade === '2' && x.week === 5 && x.subject === 'literacy'), b = d.loc.de.packs.find((x) => x.grade === '2' && x.week === 6 && x.subject === 'literacy'); b.blocks[0].point = a.blocks[0].point; }],
+  ['a plan of units to choose from without its texts', 'P6', (d) => { delete d.loc.de.uiU.choicePlanLead; }],
+  ['a week lesson that reviews what only a plan to choose from teaches', 'P8', (d) => { d.loc.de.plans.find((p) => p.id === 'plan-1-math').choice = true; }],
+  ['a unit of a choice plan in no plan of its grade', 'P7', (d) => { const p = d.loc.de.plans.find((x) => x.choice); p.units = p.units.slice(1); }],
   ['a week-day script with the answers of the page of another day', 'P4', (d) => { const p = d.loc.en.packs.find((x) => x.week); p.blocks[2].script.stuck += ' For your own reference, on the page for everyone the answers are 3 and 4.'; }],
   ['a page no pack may hand out', 'P8', (d) => { d.loc.en.packs[0].blocks[0].core = [...SKIP_PAGE][0]; }],
   ['a page in two packs of one grade', 'P8', (d) => { const ps = d.loc.en.packs.filter((x) => x.grade === 'K'); ps[1].blocks[0].core = ps[0].blocks[0].core; }],

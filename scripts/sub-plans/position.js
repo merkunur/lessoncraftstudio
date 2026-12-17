@@ -20,7 +20,12 @@ function planWeeks(unitsFile) {
   const inNominal = new Map();   // point → the first further lesson in the school year its id names
   const ORDER_OF = (g) => 'PK123'.indexOf(String(g));
   const nominal = (point) => String(point).split(':')[0];
-  for (const plan of unitsFile.plans || []) {
+  // a plan of further units to choose from (choice: true, German Sachunterricht 2026-12-17) is no school year in order
+  // and may not be taught at all: a point is placed by the year plans; one that stands ONLY in a choice plan is marked
+  // `choice`, and no review day takes it (refusedWeek)
+  const choiceOnly = new Map();
+  for (const plan of (unitsFile.plans || []).filter((p) => p.choice)) for (const row of plan.units) { const unit = unitById.get(row.id); if (unit) for (const l of unit.lessons) if (!choiceOnly.has(l.point)) choiceOnly.set(l.point, String(unit.grade)); }
+  for (const plan of (unitsFile.plans || []).filter((p) => !p.choice)) {
     // the class day on which each lesson is done (Part 4.8: a lesson carries 2 or 3 days, a unit ends with 3), so a
     // point is placed by the day ITS lesson is taught, not by the last week of the whole unit
     const UNIT_END = 3;
@@ -45,6 +50,7 @@ function planWeeks(unitsFile) {
   // the one its id names, while a further lesson teaches it in that named year (2:spelling-rules: own lesson in åk 3,
   // dubbelteckning in åk 2). The language teaches it first in its named year, so that is its place.
   for (const [p, at] of inNominal) { const o = out.get(p); if (own.has(p) && o && ORDER_OF(o.grade) > ORDER_OF(at.grade)) out.set(p, at); }
+  for (const [p, grade] of choiceOnly) if (!out.has(p)) out.set(p, { grade, choice: true });
   // a unit outside every plan still says in which school year of this country its points are taught
   for (const unit of unitsFile.units || []) for (const l of unit.lessons) if (!out.has(l.point)) out.set(l.point, { grade: String(unit.grade) });
   return out;
@@ -66,6 +72,7 @@ function refusedWeek(point, packGrade, week, weeks) {
   const pg = ORDER.indexOf(taughtIn), g = ORDER.indexOf(String(packGrade));
   if (pg < 0 || g < 0) return null;
   if (pg > g) return 'the teaching point is of grade ' + taughtIn + ', later than the pack\'s grade';
+  if (w && w.choice) return 'its lessons stand only in a plan of further units to choose from, which a class may not do';
   if (pg < g || !w || w.to == null) return null;
   if (w.day != null && w.ofDays) {
     const lastDay = Math.max(1, Math.round(w.ofDays * week / w.of));
@@ -115,7 +122,8 @@ const SKIP_PAGE = new Set(require('./skip-pages.json').pages.map((x) => x.slug))
 // the holiday words of one language's page slugs that HOLIDAY_PAGE cannot take for every language: the Swedish slugs
 // write jul, påsk (pask), alla hjärtans dag and 4 juli; "4-juli" is also a German slug, and the German packs were
 // chosen without that test, so it holds for Swedish pages only (2026-12-09, the Swedish week lessons)
-const HOLIDAY_PAGE_OF = { sv: /(?:^|-)(?:jul|julafton|julenarhar|pask|alla-hjartans-dag|4-juli|lucia|midsommar)(?:-|$)/ };
+// German (2026-12-17, the week lessons rebuilt): «4-juli» is the US Independence Day page, no German class keeps it
+const HOLIDAY_PAGE_OF = { sv: /(?:^|-)(?:jul|julafton|julenarhar|pask|alla-hjartans-dag|4-juli|lucia|midsommar)(?:-|$)/, de: /(?:^|-)4-juli(?:-|$)/ };
 /** true when a page of this language belongs to a holiday (HOLIDAY_PAGE, and the language's own holiday words) */
 const holidayPage = (loc, slug) => HOLIDAY_PAGE.test(slug) || !!(HOLIDAY_PAGE_OF[loc] && HOLIDAY_PAGE_OF[loc].test(slug));
 /** the parts of a preschool theme day, in the order of the day (2026-12-14) */

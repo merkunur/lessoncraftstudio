@@ -137,5 +137,6 @@
  "themePlanLead": "{units} thema's in de volgorde van een schooljaar, samen {weeks} weken. Elk thema heeft vier dagelijkse onderdelen: taal, rekenen, natuur en techniek, en fijne motoriek en beeldend.",
  "themePlanHonest": "Verschuif een thema naar een andere week of sla er een over, zodat het past bij je eigen kalender en je groep.",
  "insidePagesTheme": "{n} bladen om te printen, elk gekozen voor dit thema",
- "themeTeacherLead": "Print alle bladen van het thema in één keer, met de handleiding voor de leerkracht vooraan. De handleiding heeft de week in één oogopslag, één pagina per dagelijks onderdeel met de routine en de notitie voor de leerkracht, en de observatielijst."
+ "themeTeacherLead": "Print alle bladen van het thema in één keer, met de handleiding voor de leerkracht vooraan. De handleiding heeft de week in één oogopslag, één pagina per dagelijks onderdeel met de routine en de notitie voor de leerkracht, en de observatielijst.",
+ "planHonestOver": "Deze blokken zijn samen meer dan een schooljaar. Kies wat jouw school nodig heeft en pas ze met het aantal weken in je eigen jaarplanning."
 }

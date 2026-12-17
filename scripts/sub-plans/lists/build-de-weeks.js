@@ -35,7 +35,8 @@ const fs = require('fs');
 const path = require('path');
 const REPO = path.join(__dirname, '..', '..', '..');
 const { pagesOf } = require('../../units/catalog.js');
-const { planWeeks, refused, HOLIDAY_PAGE, SKIP_PAGE } = require('../position.js');
+const { planWeeks, refused, holidayPage, SKIP_PAGE } = require('../position.js');
+const HOLIDAY_PAGE = { test: (slug) => holidayPage('de', slug) };   // the general holiday words and the German ones (4-juli)
 const OUT = path.join(REPO, 'frontend', 'content', 'sub-plans', 'defs', 'de.json');
 const PLAN_ONLY = process.argv.includes('--plan');
 const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
@@ -136,7 +137,9 @@ for (const [grade, subject] of ORDER) {
   const { used, kindTypeUses } = KLASSE.get(grade);
   {
     const S = SUBJECTS[subject];
-    const N = unitsFile.plans.find((p) => p.id === 'plan-' + grade + '-' + subject).weeks;
+    // one lesson for every SCHOOL week: a German school year has at most 40 (2026-12-17: the Sachunterricht plans hold the
+    // units of three Länder curricula, up to 110 weeks of lessons, from which a teacher chooses; a year has no week 41)
+    const N = Math.min(40, unitsFile.plans.find((p) => p.id === 'plan-' + grade + '-' + subject).weeks);
     const pool = parsePool(grade, subject);
     const R = (report[grade + ' ' + subject] = { days: 0, points: new Set(), types: new Set(), ranOut: new Set(), fresh: 0 });
     for (const e of pool) {

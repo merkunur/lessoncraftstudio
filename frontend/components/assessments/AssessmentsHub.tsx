@@ -41,9 +41,10 @@ export default async function AssessmentsHub({ locale, ui, checks, units, plans 
   const grades = GRADE_ORDER.filter((g) => rows.some((r) => r.unit.grade === g)).map((g) => ({
     grade: g,
     subjects: SUBJECT_ORDER.filter((s) => rows.some((r) => r.unit.grade === g && r.unit.subject === s)).map((s) => {
-      const plan = plans.find((p) => p.grade === g && p.subject === s) ?? null;
+      // the units in the order of the plans of the grade and subject (a year plan, then any plan of further units)
+      const order = plans.filter((p) => p.grade === g && p.subject === s).flatMap((p) => p.units.map((x) => x.id));
       const own = rows.filter((r) => r.unit.grade === g && r.unit.subject === s);
-      const at = (r: { unit: Unit }) => (plan ? plan.units.findIndex((x) => x.id === r.unit.id) : units.indexOf(r.unit));
+      const at = (r: { unit: Unit }) => (order.includes(r.unit.id) ? order.indexOf(r.unit.id) : order.length + units.indexOf(r.unit));
       return { subject: s, rows: [...own].sort((a, b) => at(a) - at(b)) };
     }),
   }));

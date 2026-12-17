@@ -413,7 +413,7 @@ module.exports = {
       byType: {
         'K-382@w': {
           say: '„Hände waschen geht in Schritten. Schreibt 1 bis 5 in die Kästchen, so wie wir die Hände waschen.“',
-          first: 'Machen Sie das Händewaschen in der Luft vor und sprechen Sie dazu: nass machen, einseifen, gut reiben, abspülen, abtrocknen. Die Kinder machen mit. Suchen Sie dann gemeinsam das Bild für Schritt 1.',
+          first: 'Machen Sie das Händewaschen in der Luft vor und sprechen Sie dazu: nass machen, einseifen, gründlich waschen, abspülen, abtrocknen. Die Kinder machen mit. Suchen Sie dann gemeinsam das Bild für Schritt 1.',
           stuck: 'Das Kind macht die Schritte mit den Händen nach und sagt jeden laut. Bei jedem Schritt sucht es das Bild und schreibt die nächste Zahl.',
         },
       },

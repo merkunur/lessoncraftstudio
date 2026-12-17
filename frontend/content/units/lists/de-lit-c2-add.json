@@ -26,18 +26,6 @@
    "why": "An Bildern aus dem Alltag entscheiden die Kinder, was der Erde guttut (Wasser sparen, Sonnen- und Windstrom) und was ihr schadet, und malen, was sie selbst tun."
   },
   {
-   "unit": "dep-gesund-essen",
-   "after": "K:healthy-food#kita-gesund-essen",
-   "point": "K:food-from-around-the-world",
-   "id": "essen-aus-aller-welt",
-   "types": [
-    "K-779"
-   ],
-   "title": "Essen aus aller Welt: Womit isst du das?",
-   "line": "BG.3.6.5",
-   "why": "Die Kinder ordnen Gerichten Löffel, Gabel, Stäbchen oder die Hand zu und erfahren, dass jede Art zu essen richtig ist."
-  },
-  {
    "unit": "dek-meine-familie",
    "after": "K:festivals-of-the-world",
    "point": "K:special-places-of-faith",
@@ -48,30 +36,6 @@
    "title": "Besondere Orte: Kirche, Moschee, Synagoge",
    "line": "BG.6.6.1, BG.6.2.2",
    "why": "Die Kinder lernen Orte kennen, an denen Menschen beten, und ihre Zeichen; das Gespräch nimmt religiöse und nichtreligiöse Antworten der Familien gleich ernst."
-  },
-  {
-   "unit": "dep-sommer",
-   "after": "K:which-holds-more#kita-sommer",
-   "point": "K:plan-count-measure",
-   "id": "picknick-planen",
-   "types": [
-    "K-781"
-   ],
-   "title": "Wir planen ein Picknick: Reichen die Becher?",
-   "line": "BG.7.1.6",
-   "why": "Für das Picknick prüfen die Kinder eins zu eins, ob für jedes Kind ein Becher da ist, und planen mit Mengen."
-  },
-  {
-   "unit": "dep-baecker",
-   "after": "K:ordinal-position#kita-baecker",
-   "point": "K:plan-count-measure",
-   "id": "rezept-mengen",
-   "types": [
-    "K-781"
-   ],
-   "title": "Bildrezept: Wie viele Äpfel kommen in den Kuchen?",
-   "line": "BG.8.3.2",
-   "why": "Die Kinder lesen Mengen aus einem Bildrezept und wählen die Punktekarte mit gleich vielen Punkten: Küche als Labor."
   },
   {
    "unit": "dek-bauen-und-erfinden",
@@ -132,54 +96,6 @@
    "title": "Erst fragen! Was darfst du allein?",
    "line": "BG.10.2.6",
    "why": "An Situationen (Foto verschicken, Name eintippen, Kauf im Internet) lernen die Kinder, wann sie zuerst einen Erwachsenen fragen."
-  },
-  {
-   "unit": "dep-gefuehle",
-   "after": "K:feelings-and-what-helps#kita-gefuehle",
-   "point": "K:big-questions",
-   "id": "grosse-fragen-gefuehle",
-   "types": [
-    "K-785"
-   ],
-   "title": "Große Fragen: Was macht mich froh?",
-   "line": "BG.6.1.2",
-   "why": "Mit einer großen Frage philosophieren die Kinder: Denkzeit, eine eigene Antwort als Bild, alle Gedanken zählen."
-  },
-  {
-   "unit": "dep-freundschaft",
-   "after": "K:solve-a-toy-problem#kita-freundschaft",
-   "point": "K:big-questions",
-   "id": "grosse-fragen-freundschaft",
-   "types": [
-    "K-785"
-   ],
-   "title": "Philosophierrunde: Was ist ein guter Freund?",
-   "line": "BG.6.1.3",
-   "why": "In der Philosophierrunde malen die Kinder ihre Gedanken zu einer Freundschaftsfrage und sammeln sie als Bild-Mindmap."
-  },
-  {
-   "unit": "dep-weltall",
-   "after": "K:day-night#kita-weltall",
-   "point": "K:big-questions",
-   "id": "grosse-fragen-himmel",
-   "types": [
-    "K-785"
-   ],
-   "title": "Meine Bilder vom Großen: Wie groß ist die Welt?",
-   "line": "BG.6.5.2",
-   "why": "Die Kinder malen, woran sie beim Blick in den Himmel denken, und erzählen davon."
-  },
-  {
-   "unit": "dep-ankommen",
-   "after": "K:class-rules#kita-ankommen",
-   "point": "K:helping-others",
-   "id": "ich-bin-pate",
-   "types": [
-    "K-786"
-   ],
-   "title": "Helfen: Ich bin Pate für ein neues Kind",
-   "line": "BG.4.2.1",
-   "why": "Die Kinder erkennen, wer Hilfe braucht, und malen, wie sie einem neuen oder jüngeren Kind helfen."
   },
   {
    "unit": "dek-fair-teilen-wuenschen",
@@ -367,24 +283,11 @@
    "point": "3:reflect-on-learning",
    "id": "ueber-das-lernen-sprechen",
    "types": [
-    "G2-977",
-    "G3-690"
+    "G2-977"
    ],
    "title": "Das kann ich schon: über das Lernen sprechen",
    "line": "D1/2.1.4.2, D1/2.1.4.3, D1/2.1.4.4, D1/2.1.4.7",
-   "why": "Die Kinder schätzen ein, was sie schon können, vergleichen ihr Ergebnis mit dem eines Partners und markieren auf der Lernlandkarte, was sie noch üben."
-  },
-  {
-   "unit": "de2-gedichte-und-fluessig-lesen",
-   "after": "2:poem-parts",
-   "point": "K:rhyme-and-beat-in-poems",
-   "id": "reim-und-takt",
-   "types": [
-    "K-910"
-   ],
-   "title": "Gedichte im Takt: klatschen und Reime finden",
-   "line": "D1/2.2.4.7",
-   "why": "Die Kinder klatschen den Takt eines Gedichts und finden seine Reime: Gedichte rhythmisch lesen."
+   "why": "Die Kinder schätzen ein, was sie schon können, vergleichen ihr Ergebnis mit dem eines Partners."
   },
   {
    "unit": "de2-gedichte-und-fluessig-lesen",

@@ -96,6 +96,13 @@ const BOOKLET_UI = {
     sheet2: '{T}: Sheet 2 (it goes inside sheet 1)',
     words: '{T}: The Words of the Book',
   },
+  // German (G2c, 2026-12-17: the first German booklets, Lesestufe G and H)
+  de: {
+    theme: 'Jedes Blatt falten: zuerst die obere Hälfte nach hinten, dann die linke Hälfte nach hinten. Blatt 2 in Blatt 1 legen; eine Heftklammer oder ein Klebepunkt am Falz hält die beiden Blätter zusammen. Die Bilder benennen. Dann beim Lesen unter jedes Wort zeigen.',
+    color: 'Jedes Blatt falten: zuerst die obere Hälfte nach hinten, dann die linke Hälfte nach hinten. Blatt 2 in Blatt 1 legen; eine Heftklammer oder ein Klebepunkt am Falz hält die beiden Blätter zusammen. Die Bilder benennen, jede Seite lesen und ausmalen.',
+    sheet2: '{T}: Blatt 2 (kommt in Blatt 1)',
+    words: '{T}: Die Wörter des Heftes',
+  },
 };
 const bookletUi = (loc) => {
   const u = BOOKLET_UI[loc];

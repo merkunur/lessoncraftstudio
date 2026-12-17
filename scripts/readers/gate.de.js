@@ -236,9 +236,15 @@ function wordsOf(b, lex) {
   const nw = new Set((b.newWords || []).map((x) => x.toLowerCase()));
   // a German noun keeps its capital on the companion page, as the book prints it
   const cased = new Map([...(b.newWords || []), ...(b.pics || []).flatMap((p) => p.words), ...((b.cover && b.cover.words) || [])].map((x) => [x.toLowerCase(), x]));
+  // (2026-12-17) the form the book itself prints in the middle of a sentence comes first: a noun the lexicon does not mark
+  // ("Bahn", "Weg", "Schnee") printed in lower case on the companion page was a spelling fault
+  const mid = new Map();
+  for (const text of [b.title, ...b.pages]) for (const s of plain(text).split(/[.!?:]+(?=\s|$)|[„“]/)) {
+    s.replace(/[‚‘’»«,;–—…()"”]/g, ' ').split(/\s+/).filter(Boolean).forEach((t, k) => { if (k > 0 && !mid.has(norm(t))) mid.set(norm(t), t); });
+  }
   for (const [i, text] of [b.title, ...b.pages].entries()) for (const t of tokens(text)) {
     const w = norm(t); if (seen.has(w)) continue; seen.add(w);
-    const shown = (lex[w] && lex[w].name) || (lex[w] && lex[w].noun ? cap(w) : null) || cased.get(w) || w;
+    const shown = (lex[w] && lex[w].name) || mid.get(w) || (lex[w] && lex[w].noun ? cap(w) : null) || cased.get(w) || w;
     const carried = b.series === 'theme' && (i > 0 ? b.pics[i - 1].words : (b.cover.words || [])).map((x) => x.toLowerCase()).includes(w);
     if (b.series === 'first') (isHeartIn(w, stage, lex) ? out.heart : out.decodable).push(shown);
     else if (nw.has(w)) out.new.push(shown); else if (carried) out.picture.push(shown); else if (sight.has(w)) out.sight.push(shown); else out.decodable.push(shown);

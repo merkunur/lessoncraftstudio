@@ -2391,14 +2391,14 @@
    "rows": [
     {
      "id": "D.3.1.s2",
-     "rel": "teaches"
+     "rel": "prepares"
     },
     {
      "id": "D.3.1.s3",
      "rel": "prepares"
     }
    ],
-   "why": "'identifizieren vertraute Wörter auf einen Blick (Sichtwortschatz)' is the school target; before school it is preparation. D.3.1.s2: In de1-erste-buchstaben the child reads frequent words at a glance, alone and in sentences, and finds them among look-alikes.",
+   "why": "'identifizieren vertraute Wörter auf einen Blick (Sichtwortschatz)' is the school target; before school it is preparation. D.3.1.s2: In de1-erste-buchstaben the child reads frequent words at a glance, alone and in sentences, and finds them among look-alikes. D.3.1.s2 belongs to a higher grade band than this grade-K page, so the row prepares it.",
    "review": "author-all"
   },
   "K:word-sentence-tracing": {
@@ -4067,14 +4067,14 @@
     },
     {
      "id": "D.1.1.s3",
-     "rel": "teaches"
+     "rel": "prepares"
     },
     {
      "id": "D.4.1.s1",
      "rel": "prepares"
     }
    ],
-   "why": "'benennen ... eigene Gefühle', 'beschreiben eigene Gefühle auch unterstützt durch visuelle Hilfsmittel (Symbole)' and 'deuten Mimik': face and feeling-word sheets come before all three. D.1.1.s3: In su1-wir-sind-eine-klasse the child matches feeling faces to feeling words and names how it feels with the face symbols.",
+   "why": "'benennen ... eigene Gefühle', 'beschreiben eigene Gefühle auch unterstützt durch visuelle Hilfsmittel (Symbole)' and 'deuten Mimik': face and feeling-word sheets come before all three. D.1.1.s3: In su1-wir-sind-eine-klasse the child matches feeling faces to feeling words and names how it feels with the face symbols. D.1.1.s3 belongs to a higher grade band than this grade-K page, so the row prepares it.",
    "review": "author-all"
   },
   "K:measurable-attributes": {
@@ -6411,10 +6411,10 @@
     },
     {
      "id": "D.3.1.k1",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "Lesetandem with four rules and words-per-minute recorded each round: reading simple texts (D.3.1.s4) in exactly the cooperative format NRW names for the end of Klasse 4, 'erlesen Texte in kooperativen Verfahren (u. a. Lautlese-Tandem)', which this Klasse 2 lesson prepares. D.3.1.k1: The reading tandem (one reads, one coaches) is the Lautlese-Tandem the line names.",
+   "why": "Lesetandem with four rules and words-per-minute recorded each round: reading simple texts (D.3.1.s4) in exactly the cooperative format NRW names for the end of Klasse 4, 'erlesen Texte in kooperativen Verfahren (u. a. Lautlese-Tandem)', which this Klasse 2 lesson prepares. D.3.1.k1: The reading tandem (one reads, one coaches) is the Lautlese-Tandem the line names. D.3.1.k1 belongs to a higher grade band than this grade-2 page, so the row prepares it.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:ask-to-clarify": {
@@ -10249,6 +10249,1095 @@
     }
    ],
    "why": "SU.3.1.s1: Telling bird, hare, fox, cat and deer from their prints in the snow prepares telling typical animals apart."
+  },
+  "1:pictures-numbers-letters": {
+   "rows": [
+    {
+     "id": "D.4.2.g1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.4.2.g1: letters make words, digits make numbers, a picture shows something: 'unterscheiden Buchstaben, Silben, Wörter und Sätze'."
+  },
+  "1:sit-and-hold-the-pencil": {
+   "rows": [
+    {
+     "id": "D.2.1.s1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.2.1.s1: 'halten den Stift zunehmend sicher mit ihrer dominanten Schreibhand'."
+  },
+  "2:ask-and-write-story-problems": {
+   "rows": [
+    {
+     "id": "M.3.2.s1",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.3.2.s3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.3.2.s1 and M.3.2.s3: 'formulieren zu ... Rechengeschichten ... mathematische Fragen ... und lösen sie' and 'formulieren zu vorgegebenen Gleichungen Rechengeschichten'."
+  },
+  "2:benchmark-quantities": {
+   "rows": [
+    {
+     "id": "M.3.1.s3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.3.1.s3: 'geben Größen von vertrauten Objekten an und schätzen mithilfe von Stützpunktvorstellungen (für 1cm, 1m, 1€)'."
+  },
+  "2:body-language-and-views": {
+   "rows": [
+    {
+     "id": "D.4.1.s1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.4.1.s2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.4.1.k1",
+     "rel": "prepares"
+    },
+    {
+     "id": "D.1.2.g3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.4.1.s1, D.4.1.s2, D.4.1.k1 and D.1.2.g3: 'deuten Mimik und Gestik anderer', 'beschreiben verschiedene Sichtweisen', at level 3 words and body language that do not match: 'verbinden nonverbale und verbale Kommunikation und erkennen Verstehens- ... probleme', and the own view with a reason. D.4.1.k1 is a Klasse-3/4 line and this is a grade-2 page, so the row prepares it."
+  },
+  "2:clean-air": {
+   "rows": [
+    {
+     "id": "SU.3.3.s1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.2.1.k1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.3.3.s1: cycling and walking instead of the car, wind and solar power, the engine switched off: 'untersuchen Energienutzungen im Alltag und prüfen mögliche Handlungsalternativen (u. a. ... Mobilität)'. Air and health (SU.2.1.k1, Klasse 3/4) is prepared."
+  },
+  "2:convert-money-time-units": {
+   "rows": [
+    {
+     "id": "M.3.1.s5",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.3.1.s2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.3.1.s5 and M.3.1.s2: 'verwenden die Einheiten für Geldwerte (ct, €) ... Zeitspannen (Minute, Stunde, Tag ...) und stellen Größenangaben in unterschiedlichen Schreibweisen dar (umwandeln)', 'vergleichen und ordnen ... Zeitspannen und Geldbeträge'."
+  },
+  "2:cube-buildings-plans": {
+   "rows": [
+    {
+     "id": "M.2.3.s2",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.2.3.k2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M.2.3.s2: 'stellen einfache Würfelgebäude, auch nach Plan her' (the teacher page has them built with cubes). The more complex buildings of M.2.3.k2 are only prepared."
+  },
+  "2:describe-precisely-with-adjectives": {
+   "rows": [
+    {
+     "id": "D.4.2.g2",
+     "rel": "prepares"
+    },
+    {
+     "id": "D.2.2.g3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D.4.2.g2 and D.2.2.g3: sorting the adjectives of a riddle and writing an own description prepare 'ordnen Wörtern Wortarten (u. a. ... Adjektive ...) zu' and 'verfassen Texte strategiegeleitet (... sprachlichen Mustern ...)'."
+  },
+  "2:draw-shapes-on-grid": {
+   "rows": [
+    {
+     "id": "M.2.5.s1",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.2.2.s2",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.2.5.k2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M.2.5.s1, M.2.2.s2 and M.2.5.k2: 'zeichnen Linien, ebene Figuren und Muster ... mit Hilfsmitteln (u. a. Lineal, ... Gitterpapier)', a pattern continued and an own one invented, figures drawn in the grid. M.2.5.k2 is a Klasse-3/4 line and this is a grade-2 page, so the row prepares it."
+  },
+  "2:hear-r-after-vowel": {
+   "rows": [
+    {
+     "id": "D.2.3.s1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.3.g1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.2.3.s1 and D.2.3.g1: hearing and writing the r that is barely heard: 'beherrschen sicher das Lautprinzip der deutschen Orthographie', 'silbierendes Sprechen'."
+  },
+  "2:lines-parallel-perpendicular": {
+   "rows": [
+    {
+     "id": "M.2.5.k1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M.2.5.k1 asks for parallel and perpendicular lines drawn with Zirkel and Geodreieck; the page draws them along grid lines and checks the right angle with a folded angle, so it prepares that line."
+  },
+  "2:math-vocabulary": {
+   "rows": [
+    {
+     "id": "M.1.2.s1",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.1.2.k1",
+     "rel": "prepares"
+    },
+    {
+     "id": "M.1.2.g6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.1.2.s1, M.1.2.k1 and M.1.2.g6: 'verwenden Fachbegriffe (plus, minus, mal, geteilt)', the terms Summe, Differenz, Produkt, Quotient, and turnaround tasks: 'nutzen und beschreiben Rechengesetze an Beispielen'. M.1.2.k1 is a Klasse-3/4 line and this is a grade-2 page, so the row prepares it."
+  },
+  "2:observe-guess-conclude": {
+   "rows": [
+    {
+     "id": "D.1.2.g3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D.1.2.g3: giving the best guess with a reason prepares 'tragen ... den eigenen Standpunkt angemessen vor und begründen diese'."
+  },
+  "2:operative-packets": {
+   "rows": [
+    {
+     "id": "M.1.1.g1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.1.1.g1: in each packet the child sees how one number grows by one and the result by two and explains it: 'beschreiben Beziehungen zwischen Zahlen und in Zahlenfolgen'."
+  },
+  "2:play-a-character": {
+   "rows": [
+    {
+     "id": "D.1.2.g5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.1.2.g5: 'realisieren im szenischen Spiel unterschiedliche Sprechweisen rollenadäquat (u. a. Gestik, Mimik, ... Lautstärke, Betonung ...)'."
+  },
+  "2:read-a-kids-web-page": {
+   "rows": [
+    {
+     "id": "D.3.3.s5",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.3.3.s6",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.3.4.s1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.3.3.s5, D.3.3.s6 and D.3.4.s1: 'ermitteln Informationen ... aus digitalen Medien', 'lesen Hypertexte und einfache interaktive Informationen', 'orientieren sich ... auf Internetseiten für Kinder'."
+  },
+  "2:routes-on-a-plan": {
+   "rows": [
+    {
+     "id": "M.2.1.s1",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.2.1.s2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.2.1.s1 and M.2.1.s2: routes followed by instructions (the teacher page has them walked on a floor grid first) and described with rechts, links, nach oben: 'orientieren sich nach mündlicher Anweisung im Raum', 'beschreiben Wege und Lagebeziehungen'."
+  },
+  "2:thermometer-celsius": {
+   "none": "the NRW Sachunterricht expectations name no temperature measurement or weather observation",
+   "why": "I searched the NRW list for Temperatur, Thermometer, Wetter and Witterung; none occurs."
+  },
+  "2:times-table-strategies": {
+   "rows": [
+    {
+     "id": "M.1.3.s3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.1.3.s3: 'geben die Kernaufgaben automatisiert wieder und leiten weitere Aufgaben des kleinen Einmaleins ... ab'."
+  },
+  "2:views-of-objects": {
+   "rows": [
+    {
+     "id": "M.2.3.k3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M.2.3.k3: solids and cube buildings matched to their views from the front, the side and above: 'ordnen Körpern und Bauwerken ihre zweidimensionalen ... Darstellungen zu'; the nets named in the same line are carried by 3:cube-nets-and-tipping. M.2.3.k3 is a Klasse-3/4 line and this is a grade-2 page, so the row prepares it."
+  },
+  "3:animals-in-water": {
+   "rows": [
+    {
+     "id": "SU.3.1.k1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SU.3.1.k1: breathing with gills or lungs is how water animals fit their habitat: 'Prinzip der Angepasstheit von Tier- ... arten an ihren Lebensraum'."
+  },
+  "3:bridge-types": {
+   "rows": [
+    {
+     "id": "SU.5.1.k1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SU.5.1.k1: triangles, the arch and the cables as what makes a bridge stable: 'beschreiben die Merkmale stabiler Bauweisen (Materialumformungen, Aussteifungen)'."
+  },
+  "3:check-my-handwriting": {
+   "rows": [
+    {
+     "id": "D.2.1.k1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.1.k2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.2.1.k1 and D.2.1.k2: posture and pencil grip checked, and handwriting checked for size, slant and spacing: 'halten den Stift sicher und entspannt', 'schreiben ... in einer gut lesbaren verbundenen Handschrift'."
+  },
+  "3:check-sources": {
+   "rows": [
+    {
+     "id": "D.3.3.k9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.3.3.k9: two sources on one question compared and whom to believe said: 'untersuchen angeleitet die Qualität verschiedener altersgemäßer ... Informationsquellen und bewerten diese'."
+  },
+  "3:check-statements-against-text": {
+   "rows": [
+    {
+     "id": "D.3.1.g1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.3.1.g2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.3.1.g1 and D.3.1.g2: single facts found and linked to decide whether a statement holds: 'identifizieren Einzelinformationen in Texten', 'verknüpfen Informationen in Texten (lokale Kohärenz)'."
+  },
+  "3:choose-a-reading-strategy": {
+   "rows": [
+    {
+     "id": "D.3.2.g4",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.3.2.g5",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.3.2.g2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.3.2.g4, D.3.2.g5 and D.3.2.g2: 'begründen die Auswahl von Lesestrategien', 'begründen ihr Nichtverstehen anhand des Textes', 'wenden Strategien zur Texterschließung an (unbekannte Wörter klären ...)'."
+  },
+  "3:choose-method-exact-or-estimate": {
+   "rows": [
+    {
+     "id": "M.3.2.k3",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.1.7.k1",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.1.6.g1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.3.2.k3, M.1.7.k1 and M.1.6.g1: exact or estimate, mental, jottings or written, and the estimate set against the money one has: 'begründen, ob Näherungswerte ... ausreichen', 'entscheiden sich aufgabenbezogen ... für eine Strategie', 'setzen die Überschlagsergebnisse zu den Aufgabenanforderungen in Beziehung'."
+  },
+  "3:clever-calculating": {
+   "rows": [
+    {
+     "id": "M.1.4.k2",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.1.4.k3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.1.4.k2 and M.1.4.k3: adjusting (299 + 456 as 300 + 456 − 1), swapping and splitting, and comparing the ways children took: 'rechnen vorteilhaft mithilfe von Zahlbeziehungen und Rechengesetzen' and 'beschreiben und bewerten unterschiedliche Rechenwege'. The Klasse-3 page works up to 1000."
+  },
+  "3:collect-ideas-before-writing": {
+   "rows": [
+    {
+     "id": "D.2.2.g1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.2.g5",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.4.2.g4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.2.2.g1, D.2.2.g5 and D.4.2.g4: 'setzen Strategien zur Ideenfindung ein', the child says which writing aid fits: 'begründen die Auswahl von Schreibstrategien', and the word bank: 'legen Wortsammlungen nach thematischen, grammatischen ... Gesichtspunkten ... an'."
+  },
+  "3:convert-and-order-quantities": {
+   "rows": [
+    {
+     "id": "M.3.1.k2",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.3.1.k6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.3.1.k2 and M.3.1.k6: 'vergleichen und ordnen Größen (u. a. ... Längen, Gewichte)' and 'nutzen im Alltag gebräuchliche Bruchzahlen bei Größenangaben und wandeln diese in kleinere Einheiten um (¼, ½, ¾)'."
+  },
+  "3:cube-nets-and-tipping": {
+   "rows": [
+    {
+     "id": "M.2.1.k3",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.2.3.k3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.2.1.k3 and M.2.3.k3: 'verändern die Lage von ... Körpern in der Vorstellung ... (u. a. Kippbewegungen eines Würfels)', 'ordnen Körpern ... ihre ... Darstellungen zu (u. a. Würfelnetze)'."
+  },
+  "3:derive-from-the-word-stem": {
+   "rows": [
+    {
+     "id": "D.4.2.s3",
+     "rel": "extends"
+    },
+    {
+     "id": "D.2.3.g1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.4.2.s3 and D.2.3.g1: 'untersuchen Schreibweisen von Wörtern durch Ableiten' and 'schreiben mithilfe von Rechtschreibstrategien (... Ableiten ...)'. D.4.2.s3 is a Klasse-1/2 line and this grade-3 page goes beyond it, so the row extends it."
+  },
+  "3:divisibility-rules": {
+   "none": "the NRW Lehrplan Mathematik names no divisibility rule or digit sum",
+   "why": "I searched the NRW expectations for teilbar and Quersumme; they do not occur."
+  },
+  "3:double-consonant-or-ie": {
+   "rows": [
+    {
+     "id": "D.2.3.g2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.3.g1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.2.3.g2 and D.2.3.g1: the syllable principle of doubling and ie found in prototypical words and used by syllable speaking: 'identifizieren ... die Grundprinzipien der deutschen Orthographie', 'silbierendes Sprechen'."
+  },
+  "3:endings-that-agree": {
+   "rows": [
+    {
+     "id": "D.4.2.k2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.4.2.k2: the ending of verb and article word set by the rule of agreement: 'untersuchen Schreibweisen und wenden orthografische und grammatische Regeln an'."
+  },
+  "3:enlarge-reduce-grid": {
+   "rows": [
+    {
+     "id": "M.2.2.k4",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.2.5.k2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.2.2.k4 and M.2.5.k2: 'erstellen ebene Figuren maßstäblich durch Verkleinern und Vergrößern (u. a. auf Gitterpapier)', 'zeichnen ebene Figuren ... in Gitter- ... rastern'."
+  },
+  "3:frieze-patterns-tilings": {
+   "rows": [
+    {
+     "id": "M.2.2.k2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.2.2.k2: 'stellen Muster durch Fortsetzen her (u. a. Bandornamente, Parkettierungen), beschreiben sie'."
+  },
+  "3:hyphenate-at-line-end": {
+   "rows": [
+    {
+     "id": "D.2.3.g1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D.2.3.g1: splitting by syllables prepares 'silbierendes Sprechen' as a strategy; NRW names no hyphenation at the line end."
+  },
+  "3:information-in-word-problems": {
+   "rows": [
+    {
+     "id": "M.3.2.k1",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.3.2.k4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M.3.2.k1: level 3 asks for two own questions that calculating answers: 'formulieren ... zu Sachaufgaben mathematische Fragen und Aufgabenstellungen und lösen sie'. Writing tasks to a given equation or table (M.3.2.k4) is only prepared."
+  },
+  "3:media-and-what-they-are-for": {
+   "rows": [
+    {
+     "id": "D.3.4.k1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.3.3.k10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D.3.4.k1: the medium that helps with a task chosen with a reason: 'wählen begründet Bücher und andere Medien interessenbezogen aus'. Media for organising one's learning (D.3.3.k10) are prepared."
+  },
+  "3:order-of-operations": {
+   "none": "the NRW Lehrplan Mathematik names no Vorrangregel",
+   "why": "I searched the NRW expectations for Klammer and Punkt vor Strich; neither occurs."
+  },
+  "3:paper-profiles": {
+   "rows": [
+    {
+     "id": "SU.5.1.k1",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.4.1.k1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SU.5.1.k1 and M.4.1.k1: paper bridges tested for stability and the result drawn as a column chart: 'überprüfen die Stabilität ... und beschreiben die Merkmale stabiler Bauweisen (Materialumformungen ...)', 'stellen Daten ... in Diagrammen ... dar'."
+  },
+  "3:plans-and-perspectives": {
+   "rows": [
+    {
+     "id": "M.2.1.k1",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.2.1.k2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.2.1.k1 and M.2.1.k2: 'orientieren sich nach einem Wegeplan im Raum', 'beschreiben räumliche Beziehungen anhand von ... Plänen und aus der Vorstellung'."
+  },
+  "3:practise-with-a-word-card-file": {
+   "rows": [
+    {
+     "id": "D.2.3.g3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.4.2.g4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.2.3.g3 and D.4.2.g4: the own error words practised in the card file: 'überprüfen und bearbeiten angeleitet ausgewählte orthografische Fehlerschwerpunkte', 'legen Wortsammlungen ... für den Aufbau eines individuellen Wortschatzes an'."
+  },
+  "3:prefix-stem-suffix": {
+   "rows": [
+    {
+     "id": "D.4.2.k1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.4.2.s2",
+     "rel": "extends"
+    },
+    {
+     "id": "D.2.3.k1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.4.2.k1, D.4.2.s2 and D.2.3.k1: 'unterscheiden Möglichkeiten der Wortbildung (... Ableitung ...)', 'identifizieren Wortbausteine', and nouns with -ung, -heit, -keit capitalised: 'Prinzipien der deutschen Orthographie (bezogen auf Wortbildung, Groß- und Kleinschreibung ...)'. D.4.2.s2 is a Klasse-1/2 line and this grade-3 page goes beyond it, so the row extends it."
+  },
+  "3:story-report-opinion": {
+   "rows": [
+    {
+     "id": "D.2.2.g8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.2.2.g8: a sentence of a story, a report and an opinion: 'verfassen Texte mit verschiedenen Textfunktionen'."
+  },
+  "3:tell-with-a-story-card": {
+   "rows": [
+    {
+     "id": "D.1.2.g2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.1.2.g4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.1.2.g2 and D.1.2.g4: a story retold from the card and continued with an own idea, the card as preparation notes: 'erzählen Geschichten sinngemäß nach und setzen diese nach eigenen Ideen fort (u. a. gestützt durch Gegenstände oder Bilder)', 'Notizen zur Vorbereitung'."
+  },
+  "3:timetables": {
+   "rows": [
+    {
+     "id": "M.4.1.g2",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.3.1.k7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.4.1.g2 and M.3.1.k7: data taken from a timetable to answer which bus to take, and time spans calculated: 'entnehmen Kalendern, Diagrammen und Tabellen Daten und interpretieren sie', 'rechnen mit Größen'."
+  },
+  "3:water-plants": {
+   "rows": [
+    {
+     "id": "SU.3.1.k1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SU.3.1.k1: hollow stalks and air-filled leaves show how pond plants fit the water: 'beschreiben das Prinzip der Angepasstheit von Tier- und Pflanzenarten an ihren Lebensraum'."
+  },
+  "3:weather-forecast-online": {
+   "rows": [
+    {
+     "id": "D.3.3.k7",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.4.1.g2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.3.3.k7 and M.4.1.g2: a simple online search for the forecast and reading the three-day table: 'führen einfache – auch digitale – Recherchen ... durch', 'entnehmen ... Tabellen Daten und interpretieren sie'."
+  },
+  "3:weather-in-german-cities": {
+   "rows": [
+    {
+     "id": "M.4.1.g2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.4.1.g2: the weather table read and interpreted to answer which city is warmest and wettest: 'entnehmen ... Tabellen Daten und interpretieren sie zur Beantwortung von mathematikhaltigen ... Fragestellungen'."
+  },
+  "3:word-problems-with-sketch": {
+   "rows": [
+    {
+     "id": "M.3.2.k2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.3.2.k2: the sketch is the tool that solves the post and tree problems: 'nutzen selbstständig Bearbeitungshilfen wie Tabellen, Skizzen ... zur Lösung von Sachaufgaben'."
+  },
+  "3:written-multiplication": {
+   "rows": [
+    {
+     "id": "M.1.5.k2",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.1.6.g1",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.1.5.k1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M.1.5.k2 for multiplication and M.1.6.g1: 'führen die schriftlichen Rechenverfahren der ... Multiplikation sicher aus', 'setzen die Überschlagsergebnisse ... in Beziehung und prüfen sie auf Plausibilität'. Explaining every step (M.1.5.k1) is prepared."
+  },
+  "K:arrow-code-paths": {
+   "rows": [
+    {
+     "id": "M.2.1.s1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M.2.1.s1: following arrow cards prepares 'orientieren sich nach mündlicher Anweisung im Raum'."
+  },
+  "K:build-instruments": {
+   "rows": [
+    {
+     "id": "SU.5.1.s2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.5.1.s2: planning which household things make a drum or a shaker prepares 'finden Lösungen für einfache technische Aufgaben, planen und realisieren deren Umsetzung'."
+  },
+  "K:good-for-tomorrow": {
+   "rows": [
+    {
+     "id": "SU.3.3.s1",
+     "rel": "prepares"
+    },
+    {
+     "id": "SU.4.2.s3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.3.3.s1 and SU.4.2.s3: saving water and power and keeping a stream clean prepare 'prüfen mögliche Handlungsalternativen' and 'Grundsätze eines nachhaltigen Umgangs mit Räumen'."
+  },
+  "K:measure-fair": {
+   "rows": [
+    {
+     "id": "M.3.1.s1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M.3.1.s1: fair measuring with blocks is the readiness step for 'ermitteln Längen mit Messgeräten ... sachlich angemessen'."
+  },
+  "K:numbers-around-us": {
+   "rows": [
+    {
+     "id": "M.1.1.s2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M.1.1.s2: naming the numbers seen in daily life is the readiness step for 'benennen und schreiben Zahlen im Zahlenraum bis 100'."
+  },
+  "K:plan-count-measure": {
+   "rows": [
+    {
+     "id": "M.3.1.s2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M.3.1.s2: comparing lengths of chains in the workshop prepares 'vergleichen und ordnen Längen'."
+  },
+  "2:class-flea-market": {
+   "rows": [
+    {
+     "id": "SU.1.2.s3",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.3.1.s2",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.3.1.s6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SU.1.2.s3, M.3.1.s2 and M.3.1.s6: what one can buy with the money one has, cheapest and dearest, and change and takings in whole euros: 'beurteilen die Bedeutung der verfügbaren Mittel für Kaufentscheidungen (u. a. Taschengeld)', 'vergleichen und ordnen ... Geldbeträge' and 'rechnen mit Größen (nur ganzzahlige Maßzahlen)'."
+  },
+  "2:doctor-or-dentist": {
+   "rows": [
+    {
+     "id": "SU.2.1.s1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.2.1.s2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.2.1.s1 and SU.2.1.s2: the dentist for tooth trouble, the paediatrician for fever and check-ups (vaccination record, the yellow booklet), parents for a small graze: 'beschreiben Grundsätze der Körperpflege und der gesunden Lebensführung (u. a. Mundhygiene und Zahnpflege ...)'; judging what one can do oneself prepares 'beurteilen den individuellen Einfluss auf die Gesundheit'."
+  },
+  "2:famous-buildings": {
+   "rows": [
+    {
+     "id": "SU.6.2.s1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.6.2.s1: what an old building tells about life long ago prepares 'ordnen Beispiele aus der Lebenswelt „früher“, „heute“ und „morgen“ zu und erklären ihre Zuordnung'; the page does not sort früher/heute itself."
+  },
+  "2:german-holidays": {
+   "rows": [
+    {
+     "id": "SU.6.1.s1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SU.6.1.s1: the holidays placed in the year and matched to their dates on the calendar: 'benennen unterschiedliche Zeiteinteilungen und Zeitmessungen (Jahreszeiten, Uhrzeit, Jahreskalender)'."
+  },
+  "3:balance-devices": {
+   "rows": [
+    {
+     "id": "SU.3.2.k5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.3.2.k5: predicting the seesaw from number and distance prepares 'untersuchen Naturphänomene im Hinblick auf physikalische ... Gesetzmäßigkeiten'; the page reasons on paper and does not run the investigation."
+  },
+  "3:beauty-ideals": {
+   "rows": [
+    {
+     "id": "SU.1.2.k3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.1.2.k2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.1.2.k3: finding what was changed in the advertising photo: 'beurteilen die Wirklichkeitsnähe medialer Darstellung'; the advertising promise prepares SU.1.2.k2 'beurteilen die eigene Beeinflussbarkeit'."
+  },
+  "3:compare-transport": {
+   "rows": [
+    {
+     "id": "SU.4.3.k1",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.4.1.g2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SU.4.3.k1 and M.4.1.g2: finding the latest bus that arrives in time and choosing a way of travel from a table: 'orientieren sich auch mit digitalen Werkzeugen im ÖPNV' and 'entnehmen ... Tabellen Daten und interpretieren sie'."
+  },
+  "3:compass-and-sun": {
+   "rows": [
+    {
+     "id": "SU.4.1.k1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SU.4.1.k1: 'orientieren sich mit (digitalen) Karten und anderen Hilfsmittel in Räumen (Sonnenstand, markante Punkte, Kompass ...)'."
+  },
+  "3:craft-to-factory": {
+   "rows": [
+    {
+     "id": "SU.5.3.k1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SU.5.3.k1: craft and factory as two forms of work and what mass production changes: 'unterscheiden Formen der Arbeitsorganisation und beschreiben die Auswirkungen auf Arbeitsprozesse, Menschen und Umwelt'."
+  },
+  "3:extinguish": {
+   "rows": [
+    {
+     "id": "SU.3.2.k4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SU.3.2.k4: matching each fire to its way of putting out and saying what it takes away: 'beschreiben Voraussetzungen für den Verbrennungsvorgang und begründen daraus Löschmethoden'."
+  },
+  "3:fire-brigade": {
+   "rows": [
+    {
+     "id": "SU.1.1.k2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SU.1.1.k2: the four tasks of the fire brigade and finding out about the local volunteer brigade: 'erkunden und recherchieren ... Aufgaben und Ämter in der Kommune und Institutionen der öffentlichen Versorgung'."
+  },
+  "3:fire-triangle": {
+   "rows": [
+    {
+     "id": "SU.3.2.k4",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.3.2.k3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.3.2.k4: 'beschreiben Voraussetzungen für den Verbrennungsvorgang und begründen daraus Löschmethoden' is the fire triangle itself; the danger of burning materials prepares SU.3.2.k3 'erfassen den Nutzen und die Gefahren der Eigenschaften von Stoffen'."
+  },
+  "3:first-aid-small-injuries": {
+   "none": "the NRW Sachunterricht plan names no first-aid competence",
+   "why": "The NRW Lehrplan Sachunterricht (2021) has no line on first aid, the emergency number or the recovery position; health there is body care, the body and drugs."
+  },
+  "3:food-waste": {
+   "rows": [
+    {
+     "id": "SU.3.1.k3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.3.1.k3: tips against food waste are one of the 'Handlungsmöglichkeiten' of 'bewerten die Bedeutung von Natur- und Umweltschutz ...'; the page does not weigh environmental protection as a whole."
+  },
+  "3:history-in-media": {
+   "rows": [
+    {
+     "id": "SU.6.3.k2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SU.6.3.k2 names this page: 'unterscheiden in der Auseinandersetzung mit medialen Geschichtsdarstellungen zwischen Realität und Fiktion (u. a. Computerspiele, filmische Darstellungen)'."
+  },
+  "3:how-a-device-works": {
+   "rows": [
+    {
+     "id": "SU.5.2.k1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.3.3.k1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.5.2.k1 names this page: 'untersuchen den Aufbau und die Funktion einfacher technischer Geräte aus ihrem Alltag und beschreiben ihre Wirkungsweise'. The torch prepares SU.3.3.k1 'erstellen einfache Stromkreise'."
+  },
+  "3:jobs-for-everyone": {
+   "rows": [
+    {
+     "id": "SU.5.3.k2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.1.3.k3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SU.5.3.k2 and SU.1.3.k3: jobs matched to their work with girls and boys in each, and the cliché 'only for boys' questioned: 'stellen auch unter Berücksichtigung der Gender-Perspektive unterschiedliche Berufe dar' and 'setzen sich mit gender- ... bezogenen Vorurteilen und Stereotypen ... auseinander'."
+  },
+  "3:local-history-timeline": {
+   "rows": [
+    {
+     "id": "SU.6.1.k1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.6.1.k2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.6.1.k1: 'verorten historische Ereignisse auf einer Zeitleiste'; the events' setting prepares SU.6.1.k2 'ordnen historische Ereignisse in ihren Kontext ein'."
+  },
+  "3:map-types": {
+   "rows": [
+    {
+     "id": "SU.4.1.k1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.4.1.k2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.4.1.k1: choosing the map for each question and reading its symbols: 'orientieren sich mit (digitalen) Karten'; map against photo prepares SU.4.1.k2 '... beschreiben das Verhältnis von Wirklichkeit zu ihrer Darstellung'."
+  },
+  "3:mayor-and-council": {
+   "rows": [
+    {
+     "id": "SU.1.1.k2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.1.1.k3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.1.1.k2: mayor, council and town hall and what the town decides: 'erkunden ... Aufgaben und Ämter in der Kommune'; the council's vote prepares SU.1.1.k3 'erklären demokratische Entscheidungsprozesse im politischen Zusammenhang (u. a. Wahlen)'."
+  },
+  "3:media-functions": {
+   "rows": [
+    {
+     "id": "SU.1.2.k1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SU.1.2.k1 names this page: 'unterscheiden Medien nach ihrer Funktion und bewerten auf dieser Grundlage die eigene Mediennutzung'."
+  },
+  "3:museum-and-archive": {
+   "rows": [
+    {
+     "id": "SU.6.3.k1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SU.6.3.k1: sources and the visit to a museum as ways to learn about the past: 'setzen aus unterschiedlichen Verfahren (u. a. Quellenarbeit, Besuch von historischen Orten ...) ein Bild der Vergangenheit zusammen'."
+  },
+  "3:our-district": {
+   "rows": [
+    {
+     "id": "SU.4.1.k3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.4.1.k1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SU.4.1.k3 and SU.4.1.k1: the own town in its district, and where things are on the map: 'setzen ihre vertraute Umgebung in Beziehung zu größeren räumlichen Einheiten' and 'orientieren sich mit (digitalen) Karten'."
+  },
+  "3:potato": {
+   "rows": [
+    {
+     "id": "SU.3.1.s2",
+     "rel": "extends"
+    }
+   ],
+   "why": "SU.3.1.s2: tuber, stem, leaves, flower and berry are the parts of a plant and its growth, 'unterscheiden typische Pflanzen in deren Lebensräumen (Teile der Pflanze, Entwicklung)'; NRW has no Klasse-3/4 line on crops. SU.3.1.s2 is a Klasse-1/2 line and this grade-3 page goes beyond it, so the row extends it."
+  },
+  "3:production-and-price": {
+   "rows": [
+    {
+     "id": "SU.1.2.k2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.1.2.k2: price and the hens' life as reasons for a choice prepare 'beschreiben Einflussfaktoren auf das Kaufverhalten und beurteilen die eigene Beeinflussbarkeit'."
+  },
+  "3:regional-food": {
+   "rows": [
+    {
+     "id": "SU.3.1.k3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.3.1.k3: buying regional and in season to spare long transport prepares the 'Handlungsmöglichkeiten' of 'bewerten die Bedeutung von Natur- und Umweltschutz ...'."
+  },
+  "3:regional-traffic-routes": {
+   "rows": [
+    {
+     "id": "SU.4.2.k2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.4.2.k3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.4.2.k2: a new road weighed for those who travel and those who live beside it: 'erklären den Einfluss bestimmter Interessen auf die Gestaltung von Räumen (Tourismus, Mobilität)'; it prepares SU.4.2.k3 'entwickeln Handlungsmöglichkeiten zur Nutzung und zum Schutz von Räumen'."
+  },
+  "3:sustainable-shopping": {
+   "rows": [
+    {
+     "id": "SU.3.1.k3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.1.2.k2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.3.1.k3: the better buy for the environment is a 'Handlungsmöglichkeit' of 'bewerten die Bedeutung von Natur- und Umweltschutz ...'; labels as a buying reason prepare SU.1.2.k2 'beschreiben Einflussfaktoren auf das Kaufverhalten'."
+  },
+  "3:washboard-to-machine": {
+   "rows": [
+    {
+     "id": "SU.5.2.k2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.5.2.k3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SU.5.2.k2 and SU.5.2.k3: 'beschreiben ... die Entwicklung von Werkzeugen und Maschinen' and one gain and one cost of the machine, 'bewerten technische ... Entwicklungen im Hinblick auf die individuelle und die gesellschaftliche Bedeutung'."
+  },
+  "3:water-pollution": {
+   "rows": [
+    {
+     "id": "SU.3.1.k3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.2.1.k1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.3.1.k3: oil, paint and medicine never down the drain, to protect river life: 'bewerten die Bedeutung von Natur- und Umweltschutz für den Erhalt der Lebensbedingungen ... und leiten Handlungsmöglichkeiten ab'. Clean water and health prepares SU.2.1.k1 '(u. a. Trinkwasser)'."
+  },
+  "3:wolf-and-dog": {
+   "rows": [
+    {
+     "id": "SU.3.1.s1",
+     "rel": "extends"
+    }
+   ],
+   "why": "SU.3.1.s1: sorting traits into wolf, dog or both compares two animals by body and food, 'unterscheiden typische Tiere in deren Lebensräumen (u. a. Körperbau, Ernährung)'. SU.3.1.s1 is a Klasse-1/2 line and this grade-3 page goes beyond it, so the row extends it."
+  },
+  "K:big-questions": {
+   "rows": [
+    {
+     "id": "D.1.1.s1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D.1.1.s1: saying one's thought in the circle prepares 'formulieren eigene Gesprächsbeiträge unter Einhaltung gemeinsam vereinbarter Regeln'."
+  },
+  "K:food-from-around-the-world": {
+   "rows": [
+    {
+     "id": "SU.1.3.s1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.1.3.s1: different ways of eating in the families around us prepare 'beschreiben Gemeinsamkeiten und Unterschiede von Lebenssituationen von Menschen in ihrem Umfeld'."
+  },
+  "K:helping-others": {
+   "rows": [
+    {
+     "id": "SU.1.1.s1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.1.1.s1: noticing what another child needs prepares 'benennen und berücksichtigen eigene Gefühle, Bedürfnisse und Interessen sowie die anderer Personen im Zusammenleben'."
+  },
+  "K:picture-signs-for-order": {
+   "rows": [
+    {
+     "id": "SU.1.1.s2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.1.1.s2: a shared order for the toy boxes prepares 'verhandeln Aufgaben und Regeln für das Zusammenleben in der Klasse ... und gestalten sie mit'."
+  },
+  "K:special-places-of-faith": {
+   "rows": [
+    {
+     "id": "SU.1.3.s1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.1.3.s1: the faiths of families around us prepare 'beschreiben Gemeinsamkeiten und Unterschiede von Lebenssituationen von Menschen in ihrem Umfeld'."
+  },
+  "K:town-and-country": {
+   "rows": [
+    {
+     "id": "SU.4.1.s3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.4.1.s3: town and country pictures sorted prepare 'unterscheiden Merkmale verschiedener räumlicher Strukturen (ländlich, städtisch)'."
   }
  }
 }

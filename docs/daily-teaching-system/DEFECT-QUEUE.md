@@ -99,3 +99,10 @@ all 11. Items 1 and 3 above are done except for what is listed here, which stays
 - (2026-12-16, Kita units review) all · library theme `farm animals bw` holds crab, camel, yak, unicorn (and swan, fish, bee) beside the farm animals: every page drawn from it (picture cards, Paare bilden, Schwungübungen, sorting) can show a crab as a Bauernhoftier · fix at the source: take those pictures out of the theme (library theme membership, the protected library: no mv/rm, via the content manager / DB theme assignment), then regenerate the pages of that theme (422 live page versions in 11 languages, mostly K-236, K-324, G2-278, G1-242; list: lcs-stage-d/stage-f/vorschule-de/kita/farmbw-pages.txt); until then the Kita units never hand out a farm_animals_bw page
 - (2026-12-16, Kita units fix) de/all · K-294 Punkt zu Punkt: the picture is already drawn in full; the dots only close one outline, so nothing «appears» · hide more of the picture (the dots draw the main outline)
 - (2026-12-16, Kita units fix) de · K-347 Bildkarten und Wortkarten: no leicht vehicles page (only schwer with word cards a Kita child cannot read) · add a leicht vehicles page
+
+- **German Level Set meta descriptions read ungrammatically** (found 2026-12-17, publishing ygd): the shared lead in
+  `scripts/worksheet-gen/emit/deck-html.js` → `seoHead.buildSeoHead` puts the page title into the middle of the German
+  phrase: «Kostenloses druckbares Alle Spielpaarungen, alle Codes Leicht Arbeitsblatt für 3. Klasse.» All German Level
+  Set decks (noindex, so search never shows them) carry it. Fix at the source for `de`: a lead that names the title
+  apart, e.g. «Alle Spielpaarungen, alle Codes: kostenloses Arbeitsblatt (leicht) für die 3. Klasse.», then republish the
+  German Level Set decks in place with the long build (check the same pattern in the other ten languages).

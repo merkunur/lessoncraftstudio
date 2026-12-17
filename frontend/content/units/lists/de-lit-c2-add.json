@@ -1,0 +1,1112 @@
+{
+ "$comment": "Deutsch Klasse 1-3 and Kita/Vorschule themes (Batch DE-LIT-C2, 2026-12-17): lessons added to existing German units, three proposed units, and the TEACH rows of the German C2 triage. Written by lcs-stage-d/stage-f/vorschule-de/litc2/make-list.js from LIT-NEEDS.md and DESIGN-LITC2.md. Not served: BG.3.7.5 (needs photographs), BG.6.6.3 (a song of the Kita's choice).",
+ "add": [
+  {
+   "unit": "dek-unterwegs",
+   "after": "K:what-is-this-place-like",
+   "point": "K:town-and-country",
+   "id": "stadt-oder-land",
+   "types": [
+    "K-777"
+   ],
+   "title": "Stadt oder Land: Was gibt es wo?",
+   "line": "BG.9.4.1",
+   "why": "Die Kinder sortieren Bilder nach Stadt (Hochhaus, Straßenbahn, Ampel, Taxi) und Land (Traktor, Kuh, Mähdrescher) und erzählen, wo sie wohnen."
+  },
+  {
+   "unit": "dek-sonne-steine-erde",
+   "after": "K:recycling#muelltrennung-welche-tonne",
+   "point": "K:good-for-tomorrow",
+   "id": "gut-fuer-morgen",
+   "types": [
+    "K-778"
+   ],
+   "title": "Gut für morgen: Was hilft der Erde?",
+   "line": "GR.3.2.7.4",
+   "why": "An Bildern aus dem Alltag entscheiden die Kinder, was der Erde guttut (Wasser sparen, Sonnen- und Windstrom) und was ihr schadet, und malen, was sie selbst tun."
+  },
+  {
+   "unit": "dep-gesund-essen",
+   "after": "K:healthy-food#kita-gesund-essen",
+   "point": "K:food-from-around-the-world",
+   "id": "essen-aus-aller-welt",
+   "types": [
+    "K-779"
+   ],
+   "title": "Essen aus aller Welt: Womit isst du das?",
+   "line": "BG.3.6.5",
+   "why": "Die Kinder ordnen Gerichten Löffel, Gabel, Stäbchen oder die Hand zu und erfahren, dass jede Art zu essen richtig ist."
+  },
+  {
+   "unit": "dek-meine-familie",
+   "after": "K:festivals-of-the-world",
+   "point": "K:special-places-of-faith",
+   "id": "besondere-orte",
+   "types": [
+    "K-780"
+   ],
+   "title": "Besondere Orte: Kirche, Moschee, Synagoge",
+   "line": "BG.6.6.1, BG.6.2.2",
+   "why": "Die Kinder lernen Orte kennen, an denen Menschen beten, und ihre Zeichen; das Gespräch nimmt religiöse und nichtreligiöse Antworten der Familien gleich ernst."
+  },
+  {
+   "unit": "dep-sommer",
+   "after": "K:which-holds-more#kita-sommer",
+   "point": "K:plan-count-measure",
+   "id": "picknick-planen",
+   "types": [
+    "K-781"
+   ],
+   "title": "Wir planen ein Picknick: Reichen die Becher?",
+   "line": "BG.7.1.6",
+   "why": "Für das Picknick prüfen die Kinder eins zu eins, ob für jedes Kind ein Becher da ist, und planen mit Mengen."
+  },
+  {
+   "unit": "dep-baecker",
+   "after": "K:ordinal-position#kita-baecker",
+   "point": "K:plan-count-measure",
+   "id": "rezept-mengen",
+   "types": [
+    "K-781"
+   ],
+   "title": "Bildrezept: Wie viele Äpfel kommen in den Kuchen?",
+   "line": "BG.8.3.2",
+   "why": "Die Kinder lesen Mengen aus einem Bildrezept und wählen die Punktekarte mit gleich vielen Punkten: Küche als Labor."
+  },
+  {
+   "unit": "dek-bauen-und-erfinden",
+   "after": "K:build-towers-bridges",
+   "point": "K:plan-count-measure",
+   "id": "papierkette-messen",
+   "types": [
+    "K-781"
+   ],
+   "title": "Bastelwerkstatt: Welche Papierkette ist am längsten?",
+   "line": "BG.7.2.7",
+   "why": "In der Bastelwerkstatt vergleichen die Kinder Papierketten nach ihrer Länge und zählen die Ringe."
+  },
+  {
+   "unit": "dek-unser-kindergarten",
+   "after": "K:kita-group-rules",
+   "point": "K:picture-signs-for-order",
+   "id": "ordnung-mit-bildzeichen",
+   "types": [
+    "K-782"
+   ],
+   "title": "Ordnung mit Bildzeichen",
+   "line": "BG.7.5.6",
+   "why": "Die Kinder lesen Bildzeichen auf Kisten, räumen jedes Ding in die passende Kiste und erfinden eigene Bildzeichen für ihre Gruppe."
+  },
+  {
+   "unit": "dek-unser-kindergarten",
+   "after": "K:birds-eye-view#unser-gruppenraum-von-oben",
+   "point": "K:birds-eye-view",
+   "id": "schatzkarte-von-oben",
+   "types": [
+    "K-783"
+   ],
+   "title": "Von oben gesehen: der Weg zur Schatzkarte",
+   "line": "BG.7.3.5",
+   "why": "Die Kinder erkennen Dinge in der Vogelperspektive wieder und zeichnen ihren Tisch von oben: Vorstufe zur Schatzkarte des Gruppenraums."
+  },
+  {
+   "unit": "dek-bauen-und-erfinden",
+   "after": "K:what-things-are-for",
+   "point": "K:build-instruments",
+   "id": "instrumente-bauen",
+   "types": [
+    "K-784"
+   ],
+   "title": "Instrumente bauen: Topftrommel, Dosenrassel, Gummiband-Gitarre",
+   "line": "BG.8.4.3",
+   "why": "Die Kinder überlegen, aus welchen Haushaltsdingen Instrumente werden, bauen sie und vergleichen die Klänge."
+  },
+  {
+   "unit": "dek-bauen-und-erfinden",
+   "after": "K:digital-tools-safely",
+   "point": "K:what-to-share-online",
+   "id": "erst-fragen",
+   "types": [
+    "K-787"
+   ],
+   "title": "Erst fragen! Was darfst du allein?",
+   "line": "BG.10.2.6",
+   "why": "An Situationen (Foto verschicken, Name eintippen, Kauf im Internet) lernen die Kinder, wann sie zuerst einen Erwachsenen fragen."
+  },
+  {
+   "unit": "dep-gefuehle",
+   "after": "K:feelings-and-what-helps#kita-gefuehle",
+   "point": "K:big-questions",
+   "id": "grosse-fragen-gefuehle",
+   "types": [
+    "K-785"
+   ],
+   "title": "Große Fragen: Was macht mich froh?",
+   "line": "BG.6.1.2",
+   "why": "Mit einer großen Frage philosophieren die Kinder: Denkzeit, eine eigene Antwort als Bild, alle Gedanken zählen."
+  },
+  {
+   "unit": "dep-freundschaft",
+   "after": "K:solve-a-toy-problem#kita-freundschaft",
+   "point": "K:big-questions",
+   "id": "grosse-fragen-freundschaft",
+   "types": [
+    "K-785"
+   ],
+   "title": "Philosophierrunde: Was ist ein guter Freund?",
+   "line": "BG.6.1.3",
+   "why": "In der Philosophierrunde malen die Kinder ihre Gedanken zu einer Freundschaftsfrage und sammeln sie als Bild-Mindmap."
+  },
+  {
+   "unit": "dep-weltall",
+   "after": "K:day-night#kita-weltall",
+   "point": "K:big-questions",
+   "id": "grosse-fragen-himmel",
+   "types": [
+    "K-785"
+   ],
+   "title": "Meine Bilder vom Großen: Wie groß ist die Welt?",
+   "line": "BG.6.5.2",
+   "why": "Die Kinder malen, woran sie beim Blick in den Himmel denken, und erzählen davon."
+  },
+  {
+   "unit": "dep-ankommen",
+   "after": "K:class-rules#kita-ankommen",
+   "point": "K:helping-others",
+   "id": "ich-bin-pate",
+   "types": [
+    "K-786"
+   ],
+   "title": "Helfen: Ich bin Pate für ein neues Kind",
+   "line": "BG.4.2.1",
+   "why": "Die Kinder erkennen, wer Hilfe braucht, und malen, wie sie einem neuen oder jüngeren Kind helfen."
+  },
+  {
+   "unit": "dek-fair-teilen-wuenschen",
+   "after": "K:children-conference",
+   "point": "K:helping-others",
+   "id": "wir-helfen-anderen",
+   "types": [
+    "K-786"
+   ],
+   "title": "Wir helfen anderen: Futter für das Tierheim",
+   "line": "BG.6.4.4",
+   "why": "Die Gruppe sammelt für ein Tierheim, zählt die Spenden mit einer Strichliste und überlegt, was wirklich hilft."
+  },
+  {
+   "unit": "dek-sachbuch-und-medien",
+   "after": "K:books-screens-sounds",
+   "point": "K:books-screens-sounds",
+   "id": "meine-lieblingsmedien",
+   "types": [
+    "K-788"
+   ],
+   "title": "Meine Lieblingsmedien: Lesen, Hören, Bildschirm",
+   "line": "BG.10.2.4",
+   "why": "Die Kinder ordnen Medien nach Lesen, Hören und Bildschirm, erzählen ohne Bewertung von ihren Lieblingsmedien und malen ihr Lieblingsbuch."
+  },
+  {
+   "unit": "de1-ankommen",
+   "after": "K:all-about-me-personal",
+   "point": "K:books-screens-sounds",
+   "id": "meine-lesegeschichte",
+   "types": [
+    "K-788"
+   ],
+   "title": "Meine Lesegeschichte: Bücher, Hörspiele, Filme",
+   "line": "D1/2.2.1.1",
+   "why": "Zum Schulanfang erzählen die Kinder von ihren liebsten Büchern, Hörspielen und Filmen aus der Kindergartenzeit und malen ihr Lieblingsbuch."
+  },
+  {
+   "unit": "de1-ankommen",
+   "after": "K:books-screens-sounds#meine-lesegeschichte",
+   "point": "K:print-around-us",
+   "id": "schrift-um-uns",
+   "types": [
+    "K-905"
+   ],
+   "title": "Schrift um uns herum",
+   "line": "DE.1-2.3.1.1",
+   "why": "Die Kinder finden Schrift in ihrer Welt (Schilder, Verpackungen, Briefe) und sagen, wozu sie da ist: Schrift als Mittel der Verständigung."
+  },
+  {
+   "unit": "de1-ankommen",
+   "after": "K:print-around-us#schrift-um-uns",
+   "point": "1:pictures-numbers-letters",
+   "id": "bild-zahl-buchstabe",
+   "types": [
+    "G1-963"
+   ],
+   "title": "Bild, Zahl oder Buchstabe?",
+   "line": "DE.1-2.3.1.2",
+   "why": "Die Kinder sortieren Zeichen und entdecken: Mit Buchstaben schreibt man Wörter, mit Ziffern Zahlen, ein Bild zeigt etwas."
+  },
+  {
+   "unit": "de1-ankommen",
+   "after": "1:pictures-numbers-letters#bild-zahl-buchstabe",
+   "point": "1:sit-and-hold-the-pencil",
+   "id": "so-sitze-ich",
+   "types": [
+    "G1-964"
+   ],
+   "title": "So sitze ich, so halte ich den Stift",
+   "line": "D1/2.3.1.5, D.2.1.s1, DE.1-2.2.1.2",
+   "why": "Vor dem ersten Schreiben üben die Kinder Sitzhaltung, Dreipunktgriff und lockere Schwünge auf Linien."
+  },
+  {
+   "unit": "de1-lesen-ueben",
+   "after": "1:read-and-follow#lies-und-pruefe",
+   "point": "K:spell-first-words",
+   "id": "haeufige-woerter",
+   "types": [
+    "G1-965"
+   ],
+   "title": "Häufige Wörter: und, ist, die",
+   "line": "DE.1-2.2.7",
+   "why": "Die Kinder erkennen und schreiben die Wörter, die in fast jedem Text vorkommen: lesen, abdecken, schreiben, vergleichen."
+  },
+  {
+   "unit": "de1-erste-buchstaben",
+   "after": "1:letter-sound-intro#l-und-i",
+   "point": "K:write-for-a-reason",
+   "id": "schreiben-mit-grund",
+   "types": [
+    "K-879"
+   ],
+   "title": "Wozu schreiben wir? Karte, Schild, Liste",
+   "line": "DE.1-2.2.12.1",
+   "why": "Die Kinder schreiben aus einem Anlass (eine Karte, ein Schild, eine Liste) und erzählen, was darauf steht."
+  },
+  {
+   "unit": "g2-stories-facts-and-writing",
+   "after": "2:text-features",
+   "point": "2:read-a-kids-web-page",
+   "id": "kinder-webseite-lesen",
+   "types": [
+    "G2-975"
+   ],
+   "title": "Eine Kinder-Webseite lesen",
+   "line": "D.3.3.s5, D.3.3.s6",
+   "why": "Die Kinder finden auf einer Kinderlexikon-Seite Menü, Suchfeld, Link, Zurück-Pfeil und Bildunterschrift und beantworten Fragen aus dem Text der Seite."
+  },
+  {
+   "unit": "g2-stories-facts-and-writing",
+   "after": "2:read-and-answer",
+   "point": "3:choose-a-reading-strategy",
+   "id": "was-hilft-beim-verstehen",
+   "types": [
+    "G3-466"
+   ],
+   "title": "Lesestrategien: Was hat beim Verstehen geholfen?",
+   "line": "D1/2.2.3.9",
+   "why": "Die Kinder kreuzen an, welche Strategie beim Verstehen geholfen hat (Überschrift, Bilder, Wörter markieren, noch einmal lesen)."
+  },
+  {
+   "unit": "de2-miteinander-sprechen",
+   "after": "2:listen-with-a-purpose",
+   "point": "2:listen-with-a-purpose",
+   "id": "hoeren-und-verknuepfen",
+   "types": [
+    "G2-980"
+   ],
+   "title": "Gut zuhören: Wer hat was gemacht?",
+   "line": "D.1.3.g2",
+   "why": "Die Kinder hören einem vorgelesenen Text zu und verbinden zwei Angaben (wer was einpackt, wer was isst)."
+  },
+  {
+   "unit": "de2-miteinander-sprechen",
+   "after": "2:discussion-roles",
+   "point": "2:observe-guess-conclude",
+   "id": "beobachten-und-vermuten",
+   "types": [
+    "G2-976"
+   ],
+   "title": "Beobachten und vermuten",
+   "line": "D1/2.1.4.1",
+   "why": "Die Kinder trennen, was sie sehen, von dem, was sie vermuten, und begründen ihre Vermutung: «Ich vermute …, weil …»."
+  },
+  {
+   "unit": "de2-miteinander-sprechen",
+   "after": "2:voice-and-effect",
+   "point": "2:body-language-and-views",
+   "id": "mimik-gestik-meinungen",
+   "types": [
+    "G2-979"
+   ],
+   "title": "Mimik, Gestik und zwei Sichtweisen",
+   "line": "D.4.1.s1, D.4.1.s2",
+   "why": "Die Kinder deuten Gesten und Gesichter, sagen ihre Meinung mit Grund und lernen, die Sicht eines anderen Kindes zu achten."
+  },
+  {
+   "unit": "de2-miteinander-sprechen",
+   "after": "2:polite-requests",
+   "point": "2:give-oral-instructions",
+   "id": "erklaeren-zuerst-dann",
+   "types": [
+    "G2-981"
+   ],
+   "title": "Erklären: zuerst, dann, zum Schluss",
+   "line": "DE.1-2.1.1.3",
+   "why": "Die Kinder erklären einen Ablauf in der richtigen Reihenfolge mit Ordnungswörtern, so dass ein Partnerkind ihn nachmachen kann."
+  },
+  {
+   "unit": "de2-miteinander-sprechen",
+   "after": "2:give-oral-instructions#erklaeren-zuerst-dann",
+   "point": "3:feedback-on-a-talk",
+   "id": "rueckmeldung-zum-redebeitrag",
+   "types": [
+    "G2-978"
+   ],
+   "title": "Rückmeldung geben: erst Lob, dann Tipp",
+   "line": "D1/2.1.2.6",
+   "why": "Die Kinder bitten um Rückmeldung und geben selbst eine: zuerst etwas Gutes mit Grund, dann ein freundlicher Tipp."
+  },
+  {
+   "unit": "de2-miteinander-sprechen",
+   "after": "3:feedback-on-a-talk#rueckmeldung-zum-redebeitrag",
+   "point": "3:reflect-on-learning",
+   "id": "ueber-das-lernen-sprechen",
+   "types": [
+    "G2-977",
+    "G3-690"
+   ],
+   "title": "Das kann ich schon: über das Lernen sprechen",
+   "line": "D1/2.1.4.2, D1/2.1.4.3, D1/2.1.4.4, D1/2.1.4.7",
+   "why": "Die Kinder schätzen ein, was sie schon können, vergleichen ihr Ergebnis mit dem eines Partners und markieren auf der Lernlandkarte, was sie noch üben."
+  },
+  {
+   "unit": "de2-gedichte-und-fluessig-lesen",
+   "after": "2:poem-parts",
+   "point": "K:rhyme-and-beat-in-poems",
+   "id": "reim-und-takt",
+   "types": [
+    "K-910"
+   ],
+   "title": "Gedichte im Takt: klatschen und Reime finden",
+   "line": "D1/2.2.4.7",
+   "why": "Die Kinder klatschen den Takt eines Gedichts und finden seine Reime: Gedichte rhythmisch lesen."
+  },
+  {
+   "unit": "de2-gedichte-und-fluessig-lesen",
+   "after": "2:reading-in-phrases",
+   "point": "3:prepare-reading-aloud",
+   "id": "vorlesen-vorbereiten",
+   "types": [
+    "G3-686"
+   ],
+   "title": "Vorlesen vorbereiten: Pausen und Betonung",
+   "line": "DE.1-2.4.6.2",
+   "why": "Die Kinder markieren Pausen und Betonungen in einem Text und üben, ihn sinngestaltend vorzulesen."
+  },
+  {
+   "unit": "de2-gedichte-und-fluessig-lesen",
+   "after": "2:partner-reading",
+   "point": "3:reflect-on-learning",
+   "id": "mein-uebeplan",
+   "types": [
+    "G2-977"
+   ],
+   "title": "Mein Übeplan: So übe ich",
+   "line": "D1/2.1.4.6",
+   "why": "Die Kinder setzen sich ein Übeziel und kreuzen an, was ihnen beim Lernen hilft (Lesepartner, Wörterkartei, Lernspiel, Hörbuch)."
+  },
+  {
+   "unit": "de2-buecher-und-maerchen",
+   "after": "2:fairy-tale-features",
+   "point": "3:characters-actions",
+   "id": "figuren-beschreiben",
+   "types": [
+    "G3-679"
+   ],
+   "title": "Figuren beschreiben: Eigenschaften und Handlungen",
+   "line": "D1/2.2.4.4",
+   "why": "Die Kinder beschreiben eine Figur nach ihren Eigenschaften, Gefühlen und dem, was sie tut."
+  },
+  {
+   "unit": "de2-buecher-und-maerchen",
+   "after": "2:two-versions-of-a-tale",
+   "point": "2:play-a-character",
+   "id": "eine-figur-spielen",
+   "types": [
+    "G2-982"
+   ],
+   "title": "Eine Figur spielen: Stimme und Bewegung",
+   "line": "D1/2.1.5.1, D1/2.1.5.2, D1/2.1.5.4",
+   "why": "Die Kinder planen Stimme, Bewegung und Gefühl einer Figur, spielen Szenen (auch als Finger- oder Schattenspiel) und sagen, woran sie das Gefühl einer Figur erkannt haben."
+  },
+  {
+   "unit": "de2-buecher-und-maerchen",
+   "after": "2:play-a-character#eine-figur-spielen",
+   "point": "3:freeze-frames",
+   "id": "standbilder",
+   "types": [
+    "G3-688"
+   ],
+   "title": "Standbilder: eine Szene ohne Worte zeigen",
+   "line": "D1/2.1.5.3, D1/2.2.4.8, DE.1-2.4.6.3",
+   "why": "Die Kinder stellen eine gelesene Szene mit Mimik und Haltung als Standbild dar und geben jeder Figur einen Gedanken."
+  },
+  {
+   "unit": "de2-buecher-und-maerchen",
+   "after": "2:retell-with-starters#maerchen-nacherzaehlen",
+   "point": "3:tell-with-a-story-card",
+   "id": "nacherzaehlen-weitererzaehlen",
+   "types": [
+    "G3-464"
+   ],
+   "title": "Nacherzählen und weitererzählen",
+   "line": "D.1.2.g2",
+   "why": "Die Kinder ordnen eine Geschichte nach Anfang, Höhepunkt und Schluss, erzählen sie nach und erfinden eine Fortsetzung."
+  },
+  {
+   "unit": "de2-schreibschrift",
+   "after": "2:copy-correctly",
+   "point": "3:check-my-handwriting",
+   "id": "schrift-und-schreibgeraete",
+   "types": [
+    "G3-459"
+   ],
+   "title": "Meine Schrift und meine Schreibgeräte prüfen",
+   "line": "D1/2.3.1.6, DE.1-2.2.1.3, DE.1-2.2.2.2",
+   "why": "Die Kinder prüfen ihre Schrift (Größe, Lage, Abstände, Linie) und wählen das passende Schreibgerät; Stufe 1 der Seite."
+  },
+  {
+   "unit": "de2-erzaehlen-und-briefe",
+   "after": "2:revise-edit-story#rueckmeldung-geben",
+   "point": "3:feedback-on-a-talk",
+   "id": "mein-schreibziel",
+   "types": [
+    "G2-978"
+   ],
+   "title": "Rückmeldung zum Text und mein Schreibziel",
+   "line": "D1/2.3.3.4",
+   "why": "Aus einer Rückmeldung zu Lias Text wählen die Kinder einen hilfreichen Tipp und machen ihn zum Ziel für den nächsten eigenen Text."
+  },
+  {
+   "unit": "de2-erzaehlen-und-briefe",
+   "after": "3:feedback-on-a-talk#mein-schreibziel",
+   "point": "3:revise-a-story",
+   "id": "schreibkonferenz-klasse-2",
+   "types": [
+    "G3-700",
+    "G3-701"
+   ],
+   "title": "Schreibkonferenz: Was gelingt, was ist mein Tipp?",
+   "line": "D1/2.3.3.1, D1/2.3.3.2",
+   "why": "In der Schreibkonferenz sagen die Kinder zuerst, was im Text gelingt, und geben dann einen konkreten Tipp."
+  },
+  {
+   "unit": "de2-erzaehlen-und-briefe",
+   "after": "3:revise-a-story#schreibkonferenz-klasse-2",
+   "point": "3:final-copy",
+   "id": "reinschrift",
+   "types": [
+    "G3-702"
+   ],
+   "title": "Die Reinschrift: sauber und vollständig",
+   "line": "D1/2.3.3.6",
+   "why": "Die Kinder schreiben ihren überarbeiteten Text sauber ab, mit Überschrift, Rand und Absätzen, bereit zum Veröffentlichen."
+  },
+  {
+   "unit": "de2-rechtschreibstrategien",
+   "after": "2:spelling-talk",
+   "point": "2:spelling-talk",
+   "id": "lernwoerter-nach-strategien",
+   "types": [
+    "G2-985"
+   ],
+   "title": "Lernwörter nach Strategien ordnen",
+   "line": "D1/2.4.4.1, DE.1-2.2.6.1, DE.1-2.2.6.2",
+   "why": "Die Kinder ordnen Lern- und Klassenwörter den Strategien schwingen, verlängern, ableiten, merken zu und üben sie mit Kartei und Partnerdiktat."
+  },
+  {
+   "unit": "de2-richtig-schreiben",
+   "after": "2:unstressed-endings",
+   "point": "2:hear-r-after-vowel",
+   "id": "r-nach-vokal",
+   "types": [
+    "G2-984"
+   ],
+   "title": "Hörst du das r? -er oder -a am Ende",
+   "line": "D1/2.4.4.a.6",
+   "why": "Die Kinder sprechen deutlich und hören das r nach einem Vokal (Garten, Korb) und die Endung -er, die wie -a klingt."
+  },
+  {
+   "unit": "de2-richtig-schreiben",
+   "after": "2:spelling-rules#welche-schreibweise-stimmt",
+   "point": "K:spell-first-words",
+   "id": "haeufige-woerter-klasse-2",
+   "types": [
+    "G1-965"
+   ],
+   "title": "Häufige Wörter richtig schreiben",
+   "line": "D1/2.4.4.6",
+   "why": "Die Kinder schreiben die häufigsten Wörter sicher (und, ist, nicht, mit, der, die, das): lesen, abdecken, schreiben, prüfen."
+  },
+  {
+   "unit": "de2-wortarten-und-saetze",
+   "after": "1:word-classes#adjektive-wie-ist-etwas",
+   "point": "2:describe-precisely-with-adjectives",
+   "id": "genauer-beschreiben",
+   "types": [
+    "G2-983"
+   ],
+   "title": "Genauer beschreiben mit Adjektiven",
+   "line": "D1/2.4.3.6",
+   "why": "In Rätseln zählt jedes Adjektiv; die Kinder wählen genaue statt ungenauer Adjektive und beschreiben ein eigenes Ding."
+  },
+  {
+   "unit": "de2-wortarten-und-saetze",
+   "after": "2:expansion-test",
+   "point": "3:sentence-parts",
+   "id": "satzglieder-umstellen",
+   "types": [
+    "G3-659"
+   ],
+   "title": "Satzglieder umstellen: Was bleibt zusammen?",
+   "line": "DE.1-2.5.7.3",
+   "why": "Durch Umstellen zeigen die Kinder, welche Wörter im Satz zusammenbleiben: die Wortgruppe als Baustein des Satzes."
+  },
+  {
+   "unit": "de2-wortschatz",
+   "after": "1:words-by-category",
+   "point": "3:spoken-and-written",
+   "id": "sprechen-oder-schreiben",
+   "types": [
+    "G3-707"
+   ],
+   "title": "So sagt man es, so schreibt man es",
+   "line": "D1/2.4.2.1, DE.1-2.1.1.4, DE.1-2.5.2.1",
+   "why": "Die Kinder unterscheiden Wörter, die man nur sagt, von Wörtern für einen geschriebenen Text und schreiben gesprochene Sätze um."
+  },
+  {
+   "unit": "de3-sachtexte-und-lesestrategien",
+   "after": "3:mark-key-words",
+   "point": "3:choose-a-reading-strategy",
+   "id": "wo-hakt-es",
+   "types": [
+    "G3-466"
+   ],
+   "title": "Lesestrategien: Wo hakt es beim Lesen?",
+   "line": "D.3.2.g4, D.3.2.g5",
+   "why": "Die Kinder markieren, wo sie nicht weiterkommen (Fachwort, Dialektwort, langer Satz), und wählen eine Strategie, die hilft."
+  },
+  {
+   "unit": "de3-sachtexte-und-lesestrategien",
+   "after": "3:main-idea-key-details",
+   "point": "3:check-statements-against-text",
+   "id": "lesedetektiv",
+   "types": [
+    "G3-465"
+   ],
+   "title": "Lesedetektiv: Stimmt das?",
+   "line": "DE.3.3.3.3",
+   "why": "Die Kinder prüfen Aussagen am Text (stimmt, stimmt nicht, steht nicht im Text), nennen die Satznummer und ziehen Schlüsse."
+  },
+  {
+   "unit": "de3-sachtexte-und-lesestrategien",
+   "after": "3:introduce-and-group",
+   "point": "3:reflect-on-learning",
+   "id": "lernweg-dokumentieren",
+   "types": [
+    "G2-977"
+   ],
+   "title": "Mein Lernweg: Ergebnisse festhalten",
+   "line": "D.3.3.k10",
+   "why": "Die Kinder halten ihren Lernweg zu einer Einheit fest (was sie lernen wollten, wie sie geübt haben, was geholfen hat) und ordnen ihn für eine kurze Präsentation."
+  },
+  {
+   "unit": "de3-gespraeche-fuehren",
+   "after": "3:i-messages",
+   "point": "2:body-language-and-views",
+   "id": "missverstaendnisse",
+   "types": [
+    "G2-979"
+   ],
+   "title": "Missverständnisse: Passen Worte und Mimik zusammen?",
+   "line": "D.4.1.k1, DE.3.5.2.1",
+   "why": "Die Kinder deuten Mimik und Gestik, erkennen, wo Worte und Körpersprache nicht zusammenpassen, und achten andere Meinungen."
+  },
+  {
+   "unit": "de3-gespraeche-fuehren",
+   "after": "3:opinion-and-reasons",
+   "point": "3:deciding-together",
+   "id": "gemeinsam-entscheiden",
+   "types": [
+    "G3-629"
+   ],
+   "title": "Gemeinsam entscheiden: alle Seiten hören",
+   "line": "D.4.1.k2",
+   "why": "Die Kinder sammeln Gründe für jede Seite einer Klassenfrage und hören alle Seiten, bevor sie entscheiden."
+  },
+  {
+   "unit": "de3-gespraeche-fuehren",
+   "after": "3:ask-and-summarize",
+   "point": "2:observe-guess-conclude",
+   "id": "denkschritte-beschreiben",
+   "types": [
+    "G2-976"
+   ],
+   "title": "Denkschritte beschreiben: beobachten, vermuten, schließen",
+   "line": "D3/4.1.4.1",
+   "why": "Zu einem Rätsel beschreiben die Kinder ihre Denkschritte mit «Ich beobachte …, ich vermute …, ich schließe …»; Stufe 3 der Seite."
+  },
+  {
+   "unit": "de3-gespraeche-fuehren",
+   "after": "3:listen-for-main-idea",
+   "point": "3:tell-with-a-story-card",
+   "id": "mit-der-erzaehlkarte",
+   "types": [
+    "G3-464"
+   ],
+   "title": "Mündlich erzählen mit der Erzählkarte",
+   "line": "DE.3.1.1.1",
+   "why": "Die Kinder planen ein Erlebnis auf einer Erzählkarte (Anfang, spannender Höhepunkt, Schluss) und erzählen frei im Erzählkreis."
+  },
+  {
+   "unit": "de3-gespraeche-fuehren",
+   "after": "3:tell-with-a-story-card#mit-der-erzaehlkarte",
+   "point": "3:choose-a-reading-strategy",
+   "id": "warum-verstehe-ich-das-nicht",
+   "types": [
+    "G3-466"
+   ],
+   "title": "Warum verstehe ich das nicht? Gezielt nachfragen",
+   "line": "D3/4.1.1.5",
+   "why": "Die Kinder benennen, warum sie etwas nicht verstehen (Fremdwort, Dialektwort, langer Satz), und fragen gezielt nach."
+  },
+  {
+   "unit": "de3-gespraeche-fuehren",
+   "after": "3:compare-languages",
+   "point": "3:spoken-and-written",
+   "id": "dialekt-und-standardsprache",
+   "types": [
+    "G3-463"
+   ],
+   "title": "Dialekt, Umgangssprache, Standardsprache",
+   "line": "DE.3.1.2.3",
+   "why": "Die Kinder ordnen Dialektwörter, Umgangssprache und Standardsprache für dieselbe Sache zu und sagen, wann man wie spricht."
+  },
+  {
+   "unit": "de3-gedichte-vorlesen-theater",
+   "after": "3:perform-a-play",
+   "point": "3:perform-a-play",
+   "id": "rollenbiografie-und-geraeusche",
+   "types": [
+    "G3-462"
+   ],
+   "title": "Theater: Rollenbiografie und Geräusche",
+   "line": "D3/4.1.5.1, D3/4.1.5.4",
+   "why": "Die Kinder füllen die Rollenbiografie einer Figur aus und planen Geräusche und Musik für eine Szene nach ihrer Wirkung."
+  },
+  {
+   "unit": "de3-erzaehlung-schreiben",
+   "after": "3:plan-a-story",
+   "point": "3:collect-ideas-before-writing",
+   "id": "wortspeicher-und-cluster",
+   "types": [
+    "G3-458"
+   ],
+   "title": "Wortspeicher und Cluster: Ideen sammeln",
+   "line": "D3/4.3.2.2, DE.3.5.7.2, D.2.2.g5",
+   "why": "Vor dem Schreiben sammeln die Kinder Ideen im Cluster und ordnen einen Wortspeicher; sie begründen, welche Schreibhilfe passt."
+  },
+  {
+   "unit": "de3-erzaehlung-schreiben",
+   "after": "3:final-copy",
+   "point": "3:check-my-handwriting",
+   "id": "handschrift-check",
+   "types": [
+    "G3-459"
+   ],
+   "title": "Handschrift-Check: Größe, Lage, Abstand, Linie",
+   "line": "D3/4.3.1.1, D3/4.3.1.3, D.2.1.k1, DE.3.2.1.1, DE.3.2.1.3",
+   "why": "Die Kinder prüfen Schreibhaltung und Stifthaltung, finden Fehler in Schriftproben und schreiben einen Satz in ihrer besten Schrift."
+  },
+  {
+   "unit": "de3-berichten-und-beschreiben",
+   "after": "3:write-a-report",
+   "point": "3:story-report-opinion",
+   "id": "erzaehlung-bericht-meinung",
+   "types": [
+    "G3-456"
+   ],
+   "title": "Erzählung, Bericht oder Meinungstext?",
+   "line": "D3/4.4.3.14",
+   "why": "Die Kinder vergleichen Textsorten und ordnen typische Merkmale zu (wörtliche Rede, Zeitangaben, «weil»)."
+  },
+  {
+   "unit": "de3-berichten-und-beschreiben",
+   "after": "3:write-for-a-reader",
+   "point": "3:write-a-letter-or-invitation",
+   "id": "bittbrief",
+   "types": [
+    "G3-457"
+   ],
+   "title": "Ein Bittbrief an die Schulleitung",
+   "line": "DE.3.2.11.3",
+   "why": "Die Kinder ordnen die Teile eines Briefes (Anrede, Bitte, Begründung, Gruß) und schreiben eine eigene Bitte."
+  },
+  {
+   "unit": "de3-berichten-und-beschreiben",
+   "after": "3:describe-an-object",
+   "point": "3:check-my-handwriting",
+   "id": "welche-schrift-passt",
+   "types": [
+    "G3-459"
+   ],
+   "title": "Welche Schrift passt wozu?",
+   "line": "D3/4.3.1.2",
+   "why": "Die Kinder ordnen Druckschrift, Schreibschrift und Plakatschrift dem Zweck zu und wählen das passende Schreibgerät."
+  },
+  {
+   "unit": "g3-words-and-their-meanings",
+   "after": "3:person-words",
+   "point": "2:compound-words",
+   "id": "zusammengesetzte-nomen",
+   "types": [
+    "G3-449"
+   ],
+   "title": "Zusammengesetzte Nomen: Das Grundwort bestimmt",
+   "line": "D3/4.4.3.4",
+   "why": "Die Kinder bilden und zerlegen zusammengesetzte Nomen aus Nomen, Verb oder Adjektiv; das Grundwort bestimmt den Artikel."
+  },
+  {
+   "unit": "g3-words-and-their-meanings",
+   "after": "3:root-words-in-context",
+   "point": "3:prefix-stem-suffix",
+   "id": "wortbausteine",
+   "types": [
+    "G3-450"
+   ],
+   "title": "Wortbausteine: Vorsilbe, Wortstamm, Nachsilbe",
+   "line": "D3/4.4.3.1",
+   "why": "Die Kinder finden den Wortstamm, bauen Wörter aus Bausteinen und schreiben Nomen mit -ung, -heit, -keit groß."
+  },
+  {
+   "unit": "de3-saetze-untersuchen",
+   "after": "3:sentence-parts",
+   "point": "2:sentence-types",
+   "id": "satzarten-und-wirkung",
+   "types": [
+    "G3-451"
+   ],
+   "title": "Satzarten und Satzzeichen",
+   "line": "D3/4.4.3.9",
+   "why": "Die Kinder erkennen Aussage-, Frage-, Ausrufe- und Aufforderungssatz, setzen das Satzzeichen und sagen, was der Satz will."
+  },
+  {
+   "unit": "de3-saetze-untersuchen",
+   "after": "3:subject",
+   "point": "3:endings-that-agree",
+   "id": "auf-den-satz-achten",
+   "types": [
+    "G3-452"
+   ],
+   "title": "Endungen, die zusammenpassen",
+   "line": "D3/4.4.4.c.3",
+   "why": "Die Kinder setzen aus dem Satzzusammenhang die passende Endung von Verb und Artikelwort ein."
+  },
+  {
+   "unit": "de3-wortarten-genauer",
+   "after": "3:past-tense-verbs#unregelmaessige-verben",
+   "point": "1:verb-tense",
+   "id": "gestern-oder-jetzt",
+   "types": [
+    "G3-453"
+   ],
+   "title": "Gestern oder jetzt? Zeitwörter und Verbform",
+   "line": "DE.3.5.5.6",
+   "why": "Zeitwörter wie gestern, damals, jetzt, gerade zeigen die Zeitstufe; die Kinder setzen die passende Verbform ein."
+  },
+  {
+   "unit": "de3-wortarten-genauer",
+   "after": "3:abstract-nouns",
+   "point": "3:parts-of-speech",
+   "id": "quatschwoerter",
+   "types": [
+    "G3-454"
+   ],
+   "title": "Quatschwörter: Welche Wortart ist das?",
+   "line": "DE.3.5.4",
+   "why": "An Merkmalen (Artikel, Personalform, Vergleichsform) bestimmen die Kinder die Wortart eines Fantasieworts."
+  },
+  {
+   "unit": "de3-wortarten-genauer",
+   "after": "3:parts-of-speech#quatschwoerter",
+   "point": "3:endings-that-agree",
+   "id": "artikelwoerter",
+   "types": [
+    "G3-452"
+   ],
+   "title": "Weitere Artikelwörter: dieser, mein, kein",
+   "line": "DE.3.5.5.3",
+   "why": "Die Kinder erkennen Artikelwörter (dieser, jener, mein, dein, kein) vor Nomen und setzen sie passend ein."
+  },
+  {
+   "unit": "de3-maerchen-fabeln-sagen",
+   "after": "3:kinds-of-traditional-tales",
+   "point": "3:comics-and-picture-books",
+   "id": "fabel-als-comic",
+   "types": [
+    "G3-455"
+   ],
+   "title": "Eine Fabel als Comic erzählen",
+   "line": "D3/4.2.4.6",
+   "why": "Die Kinder erzählen eine Fabel als Comic mit Bildern und Sprechblasen und sagen, was der Comic anders zeigt als der Text."
+  },
+  {
+   "unit": "su1-zeit-tag-jahr-frueher-heute",
+   "after": "1:my-day",
+   "point": "1:media-in-my-day",
+   "id": "teach-media-in-my-day",
+   "types": [
+    "G1-958"
+   ],
+   "title": "Medien in meinem Tag",
+   "line": "D.4.4.1",
+   "why": "Die Kinder ordnen die Medien ihres Tages nach Hören, Papier und Bildschirm und sagen, welches sie am liebsten mögen."
+  },
+  {
+   "unit": "de1-aufgabenfamilien-rechengeschichten",
+   "after": "1:missing-number-equations",
+   "point": "1:true-false-equations",
+   "id": "teach-true-false-equations",
+   "types": [
+    "G1-443"
+   ],
+   "title": "Stimmt die Gleichung?",
+   "line": "M.P.1.1",
+   "why": "Die Kinder entscheiden, ob eine Gleichung stimmt, und prüfen sie: eine mathematische Aussage hinterfragen."
+  },
+  {
+   "unit": "de1-aufgabenfamilien-rechengeschichten",
+   "after": "1:fact-families",
+   "point": "1:check-answers",
+   "id": "teach-check-answers",
+   "types": [
+    "G1-447"
+   ],
+   "title": "Rechnungen prüfen und verbessern",
+   "line": "MA.1-2.2.4.5",
+   "why": "Die Kinder prüfen gerechnete Aufgaben mit der Umkehraufgabe, markieren falsche und verbessern sie."
+  },
+  {
+   "unit": "de3-mal-geteilt-gleichungen",
+   "after": "3:muldiv-word-problems",
+   "point": "3:two-step-word-problems",
+   "id": "teach-two-step-word-problems",
+   "types": [
+    "G3-485",
+    "G3-486"
+   ],
+   "title": "Sachaufgaben in zwei Schritten",
+   "line": "M3/4.1.3.2",
+   "why": "Die Kinder lösen eine Aufgabe in zwei Schritten, schreiben sie als eine Gleichung und prüfen mit einem Überschlag."
+  },
+  {
+   "unit": "de1-kleine-detektive",
+   "after": "1:logic-picture-clues",
+   "point": "1:picture-sudoku",
+   "id": "teach-picture-sudoku",
+   "types": [
+    "G1-158"
+   ],
+   "title": "Bilder-Sudoku",
+   "line": "MA.1-2.2.8.4",
+   "why": "Die Kinder lösen ein Bilder-Sudoku und erklären, wie sie jedes Bild gefunden haben."
+  }
+ ],
+ "units": [
+  {
+   "id": "de3-medien-und-quellen",
+   "placeAfter": "de3-sachtexte-und-lesestrategien",
+   "slug": "medien-und-quellen-pruefen-klasse-3",
+   "title": "Medien nutzen und Quellen prüfen",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Deutsch Klasse 3: Medien und Quellen | Unterrichtseinheit",
+   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder lesen eine Kinder-Webseite, suchen mit einer Kindersuchmaschine, prüfen Quellen und wählen Medien als Werkzeug.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:read-a-kids-web-page",
+     "id": "webseite-klasse-3",
+     "types": [
+      "G2-975"
+     ],
+     "title": "Eine Kinder-Webseite lesen: Links und Menü",
+     "line": "D.3.3.3, D.4.1.6",
+     "why": "Die Kinder erkennen Links, Menü, Suchfeld und Bildunterschrift einer Kinderseite, folgen dem Weg zur Antwort und finden zurück; Stufe 3 der Seite."
+    },
+    {
+     "point": "3:search-words",
+     "id": "kindersuchmaschine",
+     "types": [
+      "G3-469"
+     ],
+     "title": "Kindersuchmaschine: Suchwörter und Treffer",
+     "line": "D.3.3.k6, DE.3.4.5.2",
+     "why": "Die Kinder wählen Suchwörter und erkennen in einer Trefferliste den passenden Treffer, die Werbung und den Treffer zu einer anderen Frage."
+    },
+    {
+     "point": "3:check-sources",
+     "id": "quellen-pruefen",
+     "types": [
+      "G3-468"
+     ],
+     "title": "Quellen prüfen: Information, Werbung oder Meinung?",
+     "line": "D.4.2.4, D.3.3.k9, DE.3.4.5.1",
+     "why": "Die Kinder unterscheiden Information, Werbung und Meinung und vergleichen zwei Quellen zur selben Frage."
+    },
+    {
+     "point": "3:media-and-what-they-are-for",
+     "id": "medien-als-werkzeug",
+     "types": [
+      "G3-467"
+     ],
+     "title": "Medien als Werkzeug: Was nutze ich wofür?",
+     "line": "D.5.1.4, D3/4.2.1.6",
+     "why": "Die Kinder ordnen Geräten ihren Zweck zu und erkennen, was eine Kindersendung will (informieren, unterhalten)."
+    },
+    {
+     "point": "3:sleep-screens-play",
+     "id": "teach-sleep-screens-play",
+     "types": [
+      "G3-604"
+     ],
+     "title": "Schlaf, Bildschirm, Spiel: meine Woche",
+     "line": "DE.3.4.6.2",
+     "why": "Die Kinder betrachten ihre Stunden mit Bildschirm, Schlaf und Spiel und wählen eine Veränderung."
+    }
+   ]
+  },
+  {
+   "id": "de3-lernen-und-praesentieren",
+   "placeAfter": "de3-buecher-vorstellen",
+   "slug": "lernen-und-praesentieren-klasse-3",
+   "title": "Über das Lernen sprechen und präsentieren",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Deutsch Klasse 3: Lernen und Präsentieren | Unterrichtseinheit",
+   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder sprechen über ihr Lernen, geben Rückmeldung, bereiten einen Vortrag vor und werten eine Klassenumfrage aus.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:reflect-on-learning",
+     "id": "lernberatung-klasse-3",
+     "types": [
+      "G2-977",
+      "G3-690"
+     ],
+     "title": "Mein Lernweg und mein Übeplan",
+     "line": "D3/4.1.4.3, D3/4.1.4.4, D3/4.1.4.6",
+     "why": "Die Kinder vergleichen Lösungen, notieren Hinweise aus dem Lerngespräch und planen ihren nächsten Lernschritt mit Methode und Hilfe."
+    },
+    {
+     "point": "3:feedback-on-a-talk",
+     "id": "feedback-im-team",
+     "types": [
+      "G2-978"
+     ],
+     "title": "Rückmeldung im Team: Lob und Tipp",
+     "line": "D3/4.1.4.2",
+     "why": "Die Kinder beschreiben Lernweg und Lösung in der Gruppe und geben dem Team mit «Lob und Tipp» Rückmeldung."
+    },
+    {
+     "point": "2:present-with-cue-cards",
+     "id": "vortrag-vorbereiten",
+     "types": [
+      "G3-460"
+     ],
+     "title": "Einen Vortrag vorbereiten: Haltung und Stichwörter",
+     "line": "D3/4.1.2.3, D.3.5.k1",
+     "why": "Die Kinder wählen eine gute Stichwortkarte und das passende Mittel (Plakat, Bilder, Gegenstand) und üben Haltung und Blick."
+    },
+    {
+     "point": "3:class-survey",
+     "id": "leseinteressen-umfrage",
+     "types": [
+      "G3-461"
+     ],
+     "title": "Leseinteressen: eine Umfrage mit Strichliste",
+     "line": "D3/4.2.1.3",
+     "why": "Die Kinder werten eine Umfrage zu Leseinteressen aus und empfehlen passende Bücher."
+    }
+   ]
+  },
+  {
+   "id": "de3-rechtschreibung-trainieren",
+   "placeAfter": "de3-woerterbuch-und-rechtschreibung",
+   "slug": "rechtschreibung-trainieren-klasse-3",
+   "title": "Rechtschreibung trainieren",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Deutsch Klasse 3: Rechtschreibung trainieren | Unterrichtseinheit",
+   "metaDescription": "{L} Stunden in {W} Wochen: Verlängern, kurzer und langer Vokal, Wortstamm, Trennen am Zeilenende, Merkwörter und die Lernwörterkartei.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:lengthen-to-spell",
+     "id": "verlaengern-klasse-3",
+     "types": [
+      "G3-448"
+     ],
+     "title": "Verlängern: d oder t, b oder p, g oder k?",
+     "line": "D3/4.4.4.d.2, D3/4.4.4.2",
+     "why": "Die Kinder bilden zur einsilbigen die zweisilbige Form (Rad – Räder, Ball – Bälle) und begründen die Schreibung."
+    },
+    {
+     "point": "3:double-consonant-or-ie",
+     "id": "vokal-kurz-oder-lang",
+     "types": [
+      "G3-447"
+     ],
+     "title": "Kurzer oder langer Vokal? tt oder t, ie oder i",
+     "line": "D3/4.4.4.a.2",
+     "why": "Die Kinder schwingen Silben, hören den Vokal und schreiben nach kurzem Vokal einen doppelten Mitlaut, nach langem i ein ie."
+    },
+    {
+     "point": "3:derive-from-the-word-stem",
+     "id": "wortstamm-ableiten",
+     "types": [
+      "G3-446"
+     ],
+     "title": "Wortstamm und Ableiten: ä oder e, äu oder eu?",
+     "line": "D3/4.4.4.b.1",
+     "why": "Die Kinder finden Wortfamilien am Stamm und leiten ä und äu von a und au ab."
+    },
+    {
+     "point": "3:hyphenate-at-line-end",
+     "id": "trennen-am-zeilenende",
+     "types": [
+      "G3-445"
+     ],
+     "title": "Trennen am Zeilenende",
+     "line": "D3/4.4.4.a.1",
+     "why": "Die Kinder trennen nach Silben, auch am Silbengelenk (Kat-ze, Mit-te, Zu-cker)."
+    },
+    {
+     "point": "K:spell-first-words",
+     "id": "merkwoerter-klasse-3",
+     "types": [
+      "G1-965"
+     ],
+     "title": "Merkwörter sicher schreiben: nämlich, vielleicht, immer",
+     "line": "DE.3.2.6",
+     "why": "Die Kinder wählen unter ähnlichen Schreibweisen die richtige und schreiben häufige Merkwörter sicher; Stufe 3 der Seite."
+    },
+    {
+     "point": "3:practise-with-a-word-card-file",
+     "id": "lernwoerterkartei",
+     "types": [
+      "G3-444"
+     ],
+     "title": "Lernwörterkartei und richtig abschreiben",
+     "line": "D3/4.4.4.1, D3/4.4.4.4, D3/4.4.4.5, DE.3.2.5.1, DE.3.2.5.2",
+     "why": "Die Kinder schreiben in fünf Schritten ab, finden Fehler in einer Abschrift, ordnen Lernwörter einer Strategie zu und üben mit der Lernwörterkartei."
+    }
+   ]
+  }
+ ]
+}

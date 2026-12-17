@@ -36,7 +36,11 @@ const isDe = (locale) => String(locale || 'en').slice(0, 2) === 'de';
 
 // (Batch DE-SU-B, 2026-12-16: the Klasse-1 types made German keep their texts in data/sach/su-de-1b-german.js, read
 // only when the id is not a Vorschule one; a Vorschule page reads exactly what it read before)
-const specOf = (id) => { const s = require(path.join(WG, 'data', 'sach', 'su-de-k-german.js')).GERMAN[id] || (/^G[123]-/.test(id) ? require(path.join(WG, 'data', 'sach', 'su-de-1b-german.js')).GERMAN[id] : null); if (!s) throw new Error(id + ': no German texts (su-de-k-german.js, su-de-1b-german.js)'); return s; };
+// (Batch DE-SU-C, 2026-12-17: the Klasse-2 types made German keep their texts in data/sach/su-de-2c-german.js, read only
+// when neither earlier file has the id; every earlier page reads exactly what it read before)
+// (Batch DE-SU-D, 2026-12-17: the Klasse-3 types made German keep their texts in data/sach/su-de-3d-german.js, read only
+// when none of the earlier files has the id; every earlier page reads exactly what it read before)
+const specOf = (id) => { const s = require(path.join(WG, 'data', 'sach', 'su-de-k-german.js')).GERMAN[id] || (/^G[123]-/.test(id) ? require(path.join(WG, 'data', 'sach', 'su-de-1b-german.js')).GERMAN[id] || require(path.join(WG, 'data', 'sach', 'su-de-2c-german.js')).GERMAN[id] || require(path.join(WG, 'data', 'sach', 'su-de-3d-german.js')).GERMAN[id] : null); if (!s) throw new Error(id + ': no German texts (su-de-k-german.js, su-de-1b-german.js, su-de-2c-german.js, su-de-3d-german.js)'); return s; };
 
 /** every string of a bank entry (picture keys theme/noun and ids left out). The fix pass of 2026-12-16: the factory's
  * own ids (`g`, `id`: «lake», «mountain» …) are NOT German texts; counted as such they let an English picture name

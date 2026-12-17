@@ -193,6 +193,13 @@
       "G1-214"
      ],
      "activity": null
+    },
+    {
+     "point": "1:stories-for-number-sentences",
+     "id": "1:stories-for-number-sentences#rechenbilder-und-rechengeschichten",
+     "types": [
+      "G1-960"
+     ]
     }
    ]
   },
@@ -251,6 +258,13 @@
      ],
      "tool": "choral-counting",
      "activity": null
+    },
+    {
+     "point": "1:quick-looks",
+     "id": "1:quick-looks#blitzblick-wie-viele-plaettchen-siehst",
+     "types": [
+      "G1-961"
+     ]
     }
    ]
   },
@@ -427,6 +441,13 @@
      ],
      "tool": "money-mat",
      "activity": null
+    },
+    {
+     "point": "1:coins",
+     "id": "1:coins#geld-wechseln-gleicher-betrag-andere",
+     "types": [
+      "G1-962"
+     ]
     }
    ]
   },
@@ -500,6 +521,14 @@
      "point": "1:patterns-missing",
      "types": [
       "G1-155"
+     ]
+    },
+    {
+     "point": "K:position-words",
+     "id": "K:position-words#teach-position-words",
+     "types": [
+      "K-064",
+      "K-065"
      ]
     }
    ]
@@ -634,6 +663,20 @@
      },
      "tool": "open-number-line",
      "activity": null
+    },
+    {
+     "point": "2:operative-packets",
+     "id": "2:operative-packets#entdeckerpaeckchen-rechnen-fortsetzen-entdecken",
+     "types": [
+      "G2-960"
+     ]
+    },
+    {
+     "point": "2:ask-and-write-story-problems",
+     "id": "2:ask-and-write-story-problems#rechenfragen-finden-und-sachaufgaben-erfinden",
+     "types": [
+      "G2-961"
+     ]
     }
    ]
   },
@@ -688,6 +731,13 @@
      "types": [
       "G2-313",
       "G2-393"
+     ]
+    },
+    {
+     "point": "3:estimate-by-rounding",
+     "id": "3:estimate-by-rounding#ungefaehr-wie-viel-erst-ueberschlagen",
+     "types": [
+      "G2-974"
      ]
     }
    ]
@@ -772,6 +822,34 @@
      ],
      "tool": "draw-bag",
      "activity": null
+    },
+    {
+     "point": "2:what-the-graph-tells",
+     "id": "2:what-the-graph-tells#tabelle-und-diagramm-fachwoerter-fragen",
+     "types": [
+      "G2-971"
+     ]
+    },
+    {
+     "point": "3:count-all-possibilities",
+     "id": "3:count-all-possibilities#teach-count-all-possibilities",
+     "types": [
+      "G3-646"
+     ]
+    },
+    {
+     "point": "2:choose-units",
+     "id": "2:choose-units#teach-choose-units",
+     "types": [
+      "G2-477"
+     ]
+    },
+    {
+     "point": "3:elapsed-duration",
+     "id": "3:elapsed-duration#teach-elapsed-duration",
+     "types": [
+      "G3-344"
+     ]
     }
    ]
   },
@@ -897,6 +975,13 @@
      },
      "tool": "folding-wall",
      "activity": null
+    },
+    {
+     "point": "2:times-table-strategies",
+     "id": "2:times-table-strategies#einmaleins-mit-kernaufgaben-rechnen",
+     "types": [
+      "G2-972"
+     ]
     }
    ]
   },
@@ -958,6 +1043,13 @@
      "point": "2:fraction-of-a-set",
      "types": [
       "G2-233"
+     ]
+    },
+    {
+     "point": "2:math-vocabulary",
+     "id": "2:math-vocabulary#rechenwoerter-und-fachwoerter",
+     "types": [
+      "G2-973"
      ]
     }
    ]
@@ -1029,6 +1121,48 @@
       "G2-308"
      ],
      "activity": null
+    },
+    {
+     "point": "2:routes-on-a-plan",
+     "id": "2:routes-on-a-plan#wege-im-plan-gehen-und",
+     "types": [
+      "G2-962"
+     ]
+    },
+    {
+     "point": "2:views-of-objects",
+     "id": "2:views-of-objects#ansichten-wer-sieht-was",
+     "types": [
+      "G2-965"
+     ]
+    },
+    {
+     "point": "2:3d-faces-edges-vertices",
+     "id": "2:3d-faces-edges-vertices#wuerfel-quader-und-andere-koerper",
+     "types": [
+      "G2-966"
+     ]
+    },
+    {
+     "point": "2:draw-shapes-on-grid",
+     "id": "2:draw-shapes-on-grid#formen-und-muster-auf-karopapier",
+     "types": [
+      "G2-964"
+     ]
+    },
+    {
+     "point": "2:cube-buildings-plans",
+     "id": "2:cube-buildings-plans#wuerfelgebaeude-und-bauplaene",
+     "types": [
+      "G2-967"
+     ]
+    },
+    {
+     "point": "2:lines-parallel-perpendicular",
+     "id": "2:lines-parallel-perpendicular#strecke-gerade-strahl-parallel-und",
+     "types": [
+      "G2-963"
+     ]
     }
    ]
   },
@@ -1081,6 +1215,20 @@
      "types": [
       "G2-226"
      ]
+    },
+    {
+     "point": "2:read-build-3-digit",
+     "id": "2:read-build-3-digit#zahlen-bis-1000-buendeln-lesen",
+     "types": [
+      "G3-991"
+     ]
+    },
+    {
+     "point": "3:compare-4-digit",
+     "id": "3:compare-4-digit#teach-compare-4-digit",
+     "types": [
+      "G3-325"
+     ]
     }
    ]
   },
@@ -1131,6 +1279,13 @@
      },
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "3:clever-calculating",
+     "id": "3:clever-calculating#rechenwege-vergleichen-geschickt-rechnen-fehler",
+     "types": [
+      "G3-987"
+     ]
     }
    ]
   },
@@ -1202,6 +1357,20 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "3:choose-method-exact-or-estimate",
+     "id": "3:choose-method-exact-or-estimate#genau-oder-ungefaehr-kopf-oder",
+     "types": [
+      "G3-990"
+     ]
+    },
+    {
+     "point": "3:column-regrouping",
+     "id": "3:column-regrouping#schriftlich-addieren-schritte-erklaeren-und",
+     "types": [
+      "G3-988"
+     ]
     }
    ]
   },
@@ -1286,6 +1455,34 @@
      "types": [
       "G3-328"
      ]
+    },
+    {
+     "point": "3:divisibility-rules",
+     "id": "3:divisibility-rules#teilbar-durch-2-5-10",
+     "types": [
+      "G3-852"
+     ]
+    },
+    {
+     "point": "3:order-of-operations",
+     "id": "3:order-of-operations#punkt-vor-strich",
+     "types": [
+      "G3-853"
+     ]
+    },
+    {
+     "point": "3:written-multiplication",
+     "id": "3:written-multiplication#schriftlich-multiplizieren",
+     "types": [
+      "G3-989"
+     ]
+    },
+    {
+     "point": "3:division-remainder",
+     "id": "3:division-remainder#passt-das-ergebnis-rest-und",
+     "types": [
+      "G3-854"
+     ]
     }
    ]
   },
@@ -1351,6 +1548,20 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "3:information-in-word-problems",
+     "id": "3:information-in-word-problems#welche-angaben-brauchst-du-sachaufgaben",
+     "types": [
+      "G3-992"
+     ]
+    },
+    {
+     "point": "3:word-problems-with-sketch",
+     "id": "3:word-problems-with-sketch#sachaufgaben-mit-skizze-loesen",
+     "types": [
+      "G3-993"
+     ]
     }
    ]
   },
@@ -1410,6 +1621,20 @@
       "G2-252"
      ],
      "activity": null
+    },
+    {
+     "point": "3:timetables",
+     "id": "3:timetables#fahrplan-lesen-abfahrt-ankunft-und",
+     "types": [
+      "G3-850"
+     ]
+    },
+    {
+     "point": "3:convert-and-order-quantities",
+     "id": "3:convert-and-order-quantities#groessen-umwandeln-und-ordnen-auch",
+     "types": [
+      "G3-999"
+     ]
     }
    ]
   },
@@ -1532,6 +1757,27 @@
      ],
      "tool": "draw-bag",
      "activity": null
+    },
+    {
+     "point": "3:symmetry",
+     "id": "3:symmetry#spiegelbild-zeichnen-auch-mit-abstand",
+     "types": [
+      "G3-996"
+     ]
+    },
+    {
+     "point": "3:chance-more-likely",
+     "id": "3:chance-more-likely#ziehen-aus-zwei-saeckchen-strichliste",
+     "types": [
+      "G3-851"
+     ]
+    },
+    {
+     "point": "3:count-all-possibilities",
+     "id": "3:count-all-possibilities#alle-spielpaarungen-alle-codes",
+     "types": [
+      "G3-855"
+     ]
     }
    ]
   },
@@ -2804,6 +3050,27 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "3:prior-knowledge",
+     "id": "3:prior-knowledge#teach-prior-knowledge",
+     "types": [
+      "G3-670"
+     ]
+    },
+    {
+     "point": "3:mark-key-words",
+     "id": "3:mark-key-words#teach-mark-key-words",
+     "types": [
+      "G3-671"
+     ]
+    },
+    {
+     "point": "3:information-sources",
+     "id": "3:information-sources#teach-information-sources",
+     "types": [
+      "G3-674"
+     ]
     }
    ]
   },
@@ -5899,6 +6166,21 @@
      "types": [
       "K-038"
      ]
+    },
+    {
+     "point": "K:measure-fair",
+     "id": "K:measure-fair#richtig-gemessen-fair-messen-mit",
+     "types": [
+      "K-956"
+     ]
+    },
+    {
+     "point": "1:measure-length-units",
+     "id": "1:measure-length-units#teach-measure-length-units",
+     "types": [
+      "G1-140",
+      "G1-139"
+     ]
     }
    ]
   },
@@ -5949,6 +6231,13 @@
      "id": "K:before-after-back#countdown",
      "types": [
       "K-308"
+     ]
+    },
+    {
+     "point": "K:numbers-around-us",
+     "id": "K:numbers-around-us#zahlen-detektive-wo-stehen-zahlen",
+     "types": [
+      "K-955"
      ]
     }
    ]
@@ -6100,6 +6389,20 @@
      "types": [
       "K-031"
      ]
+    },
+    {
+     "point": "K:arrow-code-paths",
+     "id": "K:arrow-code-paths#pfeilwege-fuer-die-biene",
+     "types": [
+      "K-958"
+     ]
+    },
+    {
+     "point": "K:patterns",
+     "id": "K:patterns#muster-detektive-zaun-fliesen-und",
+     "types": [
+      "K-959"
+     ]
     }
    ]
   },
@@ -6139,6 +6442,13 @@
      "types": [
       "K-321",
       "K-337"
+     ]
+    },
+    {
+     "point": "K:tally-marks",
+     "id": "K:tally-marks#wuerfeln-und-striche-machen",
+     "types": [
+      "K-957"
      ]
     }
    ]
@@ -11298,6 +11608,105 @@
      ]
     }
    ]
+  },
+  {
+   "id": "dek-dazu-und-weg",
+   "slug": "dazu-und-weg-vorschule",
+   "status": "pilot",
+   "grade": "K",
+   "subject": "math",
+   "title": "Dazu und weg: zusammen, weiter und übrig",
+   "metaTitle": "Mathe Vorschule: Dazu und weg ohne Rechenzeichen | Einheit",
+   "metaDescription": "{L} Einheiten in {W} Wochen: Vorschulkinder legen zwei Gruppen zusammen, zählen ab einer Kiste weiter und finden, wie viele übrig sind, ganz ohne Rechenzeichen.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:combine-groups",
+     "types": [
+      "K-952"
+     ]
+    },
+    {
+     "point": "K:count-on",
+     "types": [
+      "K-953"
+     ]
+    },
+    {
+     "point": "K:take-away",
+     "types": [
+      "K-954"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "de2-zeit-geld-umwandeln",
+   "slug": "zeit-geld-umwandeln-und-schaetzen-klasse-2",
+   "status": "pilot",
+   "grade": "2",
+   "subject": "math",
+   "title": "Geld und Zeit: umwandeln, schätzen, prüfen",
+   "metaTitle": "Mathe Klasse 2: Geld und Zeit umwandeln und schätzen | Einheit",
+   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder wandeln Euro und Cent, Stunden und Minuten um, prüfen Preise, Zeiten und Gewichte mit Stützpunkten und messen mit Körpermaßen.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "1:units-give-different-numbers",
+     "types": [
+      "G2-968"
+     ]
+    },
+    {
+     "point": "2:benchmark-quantities",
+     "types": [
+      "G2-969"
+     ]
+    },
+    {
+     "point": "2:convert-money-time-units",
+     "types": [
+      "G2-970"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g3-raum-und-form",
+   "slug": "raum-und-form-netze-ansichten-plaene-klasse-3",
+   "status": "pilot",
+   "grade": "3",
+   "subject": "math",
+   "title": "Raum und Form: Netze, Muster und Pläne",
+   "metaTitle": "Mathe Klasse 3: Würfelnetze, Bandornamente, Lagepläne | Einheit",
+   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder falten Würfelnetze, kippen Würfel, vergrößern im Gitter, spiegeln, setzen Bandornamente fort und lesen Lagepläne.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "3:frieze-patterns-tilings",
+     "types": [
+      "G3-997"
+     ]
+    },
+    {
+     "point": "3:cube-nets-and-tipping",
+     "types": [
+      "G3-994"
+     ]
+    },
+    {
+     "point": "3:enlarge-reduce-grid",
+     "types": [
+      "G3-995"
+     ]
+    },
+    {
+     "point": "3:plans-and-perspectives",
+     "types": [
+      "G3-998"
+     ]
+    }
+   ]
   }
  ],
  "plans": [
@@ -11362,6 +11771,7 @@
     "dek-groessen-vergleichen",
     "dek-ziffern-bis-10",
     "dek-mehr-weniger-gleich-viele",
+    "dek-dazu-und-weg",
     "dek-formen-entdecken",
     "dek-muster-und-reihenfolgen",
     "dek-sortieren-strichlisten-woche"
@@ -11451,6 +11861,7 @@
     "de2-plus-minus-bis-100",
     "de2-plus-minus-zweistellig",
     "de2-groessen-daten",
+    "de2-zeit-geld-umwandeln",
     "de2-malnehmen",
     "de2-einmaleins-reihen",
     "de2-teilen",
@@ -11473,6 +11884,7 @@
     "de3-laengen-und-geld",
     "g3-time-temperature-mass-volume",
     "g3-area-perimeter-volume",
+    "g3-raum-und-form",
     "g3-shapes-and-data"
    ]
   },

@@ -1,0 +1,7 @@
+/** K-787 — Erst fragen! Was darfst du allein? (Batch DE-LIT-C2, Daily Teaching System, 2026-12-17; German only). lit-de-c2.js mode 'erstfragen'. */
+'use strict';
+const { makeLitC2Type } = require('../_shared/lit-de-c2.js');
+module.exports = makeLitC2Type({
+  id: "K-787", slug: "ask-first-what-may-you-do-alone", mode: "erstfragen", band: "K", exerciseType: "healthy-habits",
+  i18n: { en: { title: "Ask First! What May You Do Alone? (German)", instruction: "Listen. Tick for six pictures: alone or ask first?" } },
+});

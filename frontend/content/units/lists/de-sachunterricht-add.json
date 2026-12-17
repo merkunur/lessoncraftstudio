@@ -246,7 +246,7 @@
    "after": "2:family-relationships",
    "point": "1:family-celebrations-traditions",
    "types": [
-    "G1-845"
+    "G2-910"
    ],
    "title": "Wie Familien feiern",
    "line": "SU.1.3.s1 HSU1/2.4.1.3",
@@ -268,7 +268,7 @@
    "after": "1:how-families-meet-needs",
    "point": "1:saving-goal",
    "types": [
-    "G1-668"
+    "G2-915"
    ],
    "title": "Sparen für ein Ziel",
    "line": "HSU1/2.1.2.3 HSU1/2.1.2.i3",
@@ -323,6 +323,9 @@
    "unit": "su2-luft-wind-wetter",
    "after": "K:weather-ready",
    "point": "2:clean-air",
+   "types": [
+    "G2-900"
+   ],
    "needs": "de-su-24",
    "title": "Saubere Luft: Was sie verschmutzt, was ihr hilft",
    "line": "HSU1/2.3.3.2 HSU1/2.3.3.i2",
@@ -465,6 +468,9 @@
    "unit": "su2-werkzeuge-tuerme-fahrzeuge",
    "after": "2:pushes-change-shape-motion",
    "point": "2:famous-buildings",
+   "types": [
+    "G2-901"
+   ],
    "needs": "de-su-25",
    "title": "Bauwerke mit Geschichte: Burg, Kirchturm, Stadtmauer",
    "line": "HSU1/2.6.2.4 HSU1/2.6.2.i4 HSU1/2.4.1.i3",
@@ -530,6 +536,9 @@
    "after": "2:where-it-comes-from",
    "point": "3:production-and-price",
    "needs": "de-su-26",
+   "types": [
+    "G3-867"
+   ],
    "title": "Bio, Freiland, Bodenhaltung: Wie das Ei entsteht und was es kostet",
    "line": "HSU3/4.3.1.8 HSU3/4.3.1.7",
    "why": "Neu für den Lehrplan. HSU3/4.3.1.8: erklären anhand eines Beispiels aus der Region (z. B. Hühnerei, Getreide) den Zusammenhang zwischen der Art der Produktion, dem Preis von …"
@@ -539,6 +548,9 @@
    "after": "3:production-and-price",
    "point": "3:food-waste",
    "needs": "de-su-27",
+   "types": [
+    "G3-868"
+   ],
    "title": "Lebensmittel wertschätzen statt wegwerfen",
    "line": "SU.3.3.2 HSU3/4.3.1.9",
    "why": "Neu für den Lehrplan. SU.3.3.2: Sich positionieren zum Umgang mit Nahrungsmitteln"
@@ -548,6 +560,9 @@
    "after": "3:food-waste",
    "point": "3:potato",
    "needs": "de-su-28",
+   "types": [
+    "G3-869"
+   ],
    "title": "Die Kartoffel: Pflanze, Knolle und Anbau",
    "line": "SU.3.3.1.3 HSU3/4.3.1.7",
    "why": "Neu für den Lehrplan. SU.3.3.1.3: Anbau der Kartoffel Teile einer Kartoffelpflanze"
@@ -579,6 +594,9 @@
    "after": "3:states-of-matter-changes",
    "point": "3:water-pollution",
    "needs": "de-su-29",
+   "types": [
+    "G3-886"
+   ],
    "title": "Was das Wasser verschmutzt",
    "line": "HSU3/4.3.3.4 HSU3/4.3.3.i3",
    "why": "Neu für den Lehrplan. HSU3/4.3.3.4: erläutern die Gefährdung von Wasser sowie die Bedeutung von Schutzmaßnahmen und zeigen eine verantwortungsbewusste Haltung."
@@ -643,6 +661,9 @@
    "after": "3:big-feelings",
    "point": "3:first-aid-small-injuries",
    "needs": "de-su-30",
+   "types": [
+    "G3-887"
+   ],
    "title": "Erste Hilfe bei kleinen Verletzungen",
    "line": "HSU3/4.2.1.i4 HSU3/4.2.1.5",
    "why": "Neu für den Lehrplan. HSU3/4.2.1.i4: Erste-Hilfe (z. B. Wundversorgung, Kühlen oder Wärmen, Schockbekämpfung, stabile Seitenlage, Beine hochlagern), Notruf absetzen"
@@ -674,6 +695,9 @@
    "after": "3:grid-map",
    "point": "3:map-types",
    "needs": "de-su-31",
+   "types": [
+    "G3-888"
+   ],
    "title": "Stadtplan, Wanderkarte, Wetterkarte: verschiedene Karten",
    "line": "HSU3/4.5.1.i2 HSU3/4.5.1.3 SU.3.5.2",
    "why": "Neu für den Lehrplan. HSU3/4.5.1.i2: unterschiedliche Karten (z. B. topographische und thematische Karten) und ihre Merkmale"
@@ -1330,6 +1354,9 @@
    "points": [
     {
      "point": "2:thermometer-celsius",
+     "types": [
+      "G2-902"
+     ],
      "needs": "de-su-36",
      "title": "Das Thermometer: Grad Celsius ablesen",
      "line": "SU.1-2.4.3.3 HSU1/2.3.3.3",
@@ -1470,6 +1497,9 @@
     },
     {
      "point": "2:plants-light-water",
+     "types": [
+      "G2-903"
+     ],
      "needs": "de-su-37",
      "title": "Brauchen Pflanzen Licht und Wasser?",
      "line": "SU.1-2.3.4.2 SU.1-2.3.3.2",
@@ -1526,6 +1556,9 @@
     },
     {
      "point": "2:doctor-or-dentist",
+     "types": [
+      "G2-904"
+     ],
      "needs": "de-su-38",
      "title": "Zum Kinderarzt oder zum Zahnarzt?",
      "line": "SU.2.1.s1 HSU1/2.2.1.3",
@@ -1573,7 +1606,7 @@
     {
      "point": "1:portion-size",
      "types": [
-      "G1-832"
+      "G2-913"
      ],
      "title": "Wie groß ist eine Portion? Die Hand als Maß",
      "line": "HSU1/2.2.1.5 SU.2.1.s1",
@@ -1695,6 +1728,9 @@
     },
     {
      "point": "1:prices-market",
+     "types": [
+      "G2-905"
+     ],
      "needs": "de-su-39",
      "title": "Preise auf dem Wochenmarkt",
      "line": "HSU1/2.1.2.i3 HSU1/2.1.2.3",
@@ -1703,7 +1739,7 @@
     {
      "point": "1:choices-when-we-buy",
      "types": [
-      "G1-901"
+      "G2-914"
      ],
      "title": "Gut überlegt kaufen",
      "line": "HSU1/2.1.2.3 SU.1.2.s3",
@@ -1711,6 +1747,9 @@
     },
     {
      "point": "2:class-flea-market",
+     "types": [
+      "G2-906"
+     ],
      "needs": "de-su-40",
      "title": "Unser Klassenflohmarkt",
      "line": "HSU1/2.1.2.i3 SU.1.2.s3 HSU1/2.1.2.3",
@@ -1731,7 +1770,7 @@
     {
      "point": "2:past-present-future",
      "types": [
-      "G2-831"
+      "G2-911"
      ],
      "title": "Gestern, heute, morgen",
      "line": "SU.6.2.s1 HSU1/2.4.1.1",
@@ -1740,7 +1779,7 @@
     {
      "point": "2:make-a-timeline",
      "types": [
-      "G2-832"
+      "G2-912"
      ],
      "title": "Eine Zeitleiste lesen und anlegen",
      "line": "SU.6.1.s2 HSU1/2.4.2.1",
@@ -1784,6 +1823,9 @@
     },
     {
      "point": "1:folktales-and-legends",
+     "types": [
+      "G2-907"
+     ],
      "needs": "de-su-41",
      "title": "Was Sagen erzählen: wahr oder erfunden?",
      "line": "HSU1/2.4.3.2 HSU1/2.4.3.i1",
@@ -1791,6 +1833,9 @@
     },
     {
      "point": "2:german-holidays",
+     "types": [
+      "G2-908"
+     ],
      "needs": "de-su-42",
      "title": "Feiertage in Deutschland: Tag der Deutschen Einheit und 1. Mai",
      "line": "HSU1/2.4.1.i3 HSU1/2.4.1.3",
@@ -1811,6 +1856,9 @@
     {
      "point": "3:media-functions",
      "needs": "de-su-43",
+     "types": [
+      "G3-889"
+     ],
      "title": "Wozu nutze ich Medien?",
      "line": "HSU3/4.1.2.1 HSU3/4.1.2.i1 SU.1.2.k1 SU.3.1.3",
      "why": "Neu für den Lehrplan. HSU3/4.1.2.1: unterscheiden Medien nach ihrer Funktion und bewerten die eigenen Motive der Mediennutzung."
@@ -1836,6 +1884,9 @@
     {
      "point": "3:sustainable-shopping",
      "needs": "de-su-44",
+     "types": [
+      "G3-901"
+     ],
      "title": "Nachhaltig einkaufen",
      "line": "HSU3/4.1.2.5 SU.3.1.k3",
      "why": "Neu für den Lehrplan. HSU3/4.1.2.5: erklären die Bedeutung eines bewussten Handelns als Verbraucher für Umweltschutz und Nachhaltigkeit."
@@ -1843,6 +1894,9 @@
     {
      "point": "3:beauty-ideals",
      "needs": "de-su-45",
+     "types": [
+      "G3-902"
+     ],
      "title": "Schön wie in der Werbung? Körperbilder hinterfragen",
      "line": "HSU3/4.2.2.3 HSU3/4.2.2.i2",
      "why": "Neu für den Lehrplan. HSU3/4.2.2.3: hinterfragen Schönheitsideale und Körperbilder und reflektieren den Unterschied zwischen Selbst- und Fremdwahrnehmung, auch unter dem Gesichtspunkt …"
@@ -1881,6 +1935,9 @@
     {
      "point": "3:weather-in-german-cities",
      "needs": "de-su-46",
+     "types": [
+      "G3-903"
+     ],
      "title": "Das Wetter in vier deutschen Städten",
      "line": "SU.3.4.1.1 HSU3/4.5.1.4",
      "why": "Aus der englischen Stunde „Weather in Four Texas Cities“ (g3-weather-and-climate#2). SU.3.4.1.1: Bedeutung der Wettervorhersage"
@@ -1888,6 +1945,9 @@
     {
      "point": "3:weather-forecast-online",
      "needs": "de-su-47",
+     "types": [
+      "G3-904"
+     ],
      "title": "Die Wettervorhersage: lesen und im Internet finden",
      "line": "SU.3.4.1.2 SU.3.4.1.1",
      "why": "Neu für den Lehrplan. SU.3.4.1.2: Suchen von Wetterinformationen im Internet"
@@ -1895,6 +1955,9 @@
     {
      "point": "3:seasons-weather",
      "needs": "de-su-48",
+     "types": [
+      "G3-927"
+     ],
      "title": "Welches Wetter bringt jede Jahreszeit?",
      "line": "SU.3.4.1.1 HSU1/2.3.3.3",
      "why": "Aus der englischen Stunde „What Weather to Expect Each Season“ (g3-weather-and-climate#3). SU.3.4.1.1: Bedeutung der Wettervorhersage"
@@ -1968,6 +2031,9 @@
     {
      "point": "3:wolf-and-dog",
      "needs": "de-su-49",
+     "types": [
+      "G3-928"
+     ],
      "title": "Wolf und Hund",
      "line": "HSU3/4.3.1.6",
      "why": "Neu für den Lehrplan. HSU3/4.3.1.6: vergleichen Verhaltensweisen eines Wildtieres und des entsprechenden Haustieres am Beispiel von Wolf und Hund und leiten Konsequenzen für einen …"
@@ -1997,6 +2063,9 @@
     {
      "point": "3:water-plants",
      "needs": "de-su-50",
+     "types": [
+      "G3-929"
+     ],
      "title": "Wasser- und Sumpfpflanzen",
      "line": "HSU3/4.3.1.i3 HSU3/4.3.1.2",
      "why": "Neu für den Lehrplan. HSU3/4.3.1.i3: Besonderheiten von Bäumen (z. B. Verholzung, Laubwechsel) sowie von Sumpf- und Wasserpflanzen (z. B. Schwimmfähigkeit von Pflanzenteilen)"
@@ -2004,6 +2073,9 @@
     {
      "point": "3:animals-in-water",
      "needs": "de-su-51",
+     "types": [
+      "G3-412"
+     ],
      "title": "Fische, Frösche, Libellen: atmen und Junge bekommen",
      "line": "HSU3/4.3.1.i2 HSU3/4.3.1.5",
      "why": "Neu für den Lehrplan. HSU3/4.3.1.i2: typische Merkmale ausgewählter Tierarten aus den Lebensräumen Wald und Gewässer (z. B. Atmungsorgane, Fortpflanzung)"
@@ -2070,6 +2142,9 @@
     },
     {
      "point": "1:test-two-rafts",
+     "types": [
+      "G2-909"
+     ],
      "needs": "de-su-52",
      "title": "Zwei Flöße im Test",
      "line": "SU.3.6.1.1 SU.3.6.1.3 SU.5.1.k2",
@@ -2090,6 +2165,9 @@
     {
      "point": "3:our-district",
      "needs": "de-su-53",
+     "types": [
+      "G3-413"
+     ],
      "title": "Unser Landkreis: Lage, Städte, Flüsse, Berge",
      "line": "SU.3.5.3.1 HSU3/4.5.1.4 SU.4.1.k3 SU.3.5.3.4",
      "why": "Neu für den Lehrplan. SU.3.5.3.1: landschaftlich · Lage · ausgewählte Städte und Regionen · ausgewählte Oberflächenformen und Gewässer"
@@ -2124,6 +2202,9 @@
     {
      "point": "3:regional-traffic-routes",
      "needs": "de-su-54",
+     "types": [
+      "G3-414"
+     ],
      "title": "Straßen, Schienen, Flüsse: Verkehrswege in der Region",
      "line": "SU.3.5.3.5 HSU3/4.5.3.i3 HSU3/4.5.3.7 HSU3/4.5.2.4 HSU3/4.5.2.i2 SU.4.2.k3",
      "why": "Neu für den Lehrplan. SU.3.5.3.5: wichtige Verkehrswege"
@@ -2143,6 +2224,9 @@
     {
      "point": "3:mayor-and-council",
      "needs": "de-su-55",
+     "types": [
+      "G3-415"
+     ],
      "title": "Bürgermeister und Gemeinderat",
      "line": "HSU3/4.1.1.4 SU.1.1.k2 SU.3.5.3.3",
      "why": "Aus der englischen Stunde „Three Levels of Government“ (g3-how-our-government-works#1). HSU3/4.1.1.4: beschreiben Aufgaben und Ämter in der Kommune und erklären Merkmale demokratischer Willensbildungs- und Entscheidungsprozesse (z. B. bei der …"
@@ -2216,6 +2300,9 @@
     {
      "point": "3:local-history-timeline",
      "needs": "de-su-56",
+     "types": [
+      "G3-416"
+     ],
      "title": "Die Geschichte unseres Ortes auf einer Zeitleiste",
      "line": "HSU3/4.4.1.2 HSU3/4.4.1.i2 HSU3/4.4.2.3 SU.6.1.k2",
      "why": "Neu für den Lehrplan. HSU3/4.4.1.2: dokumentieren wichtige Ereignisse und Zeitabschnitte aus der Geschichte ihres Wohnortes oder der Region auf einer Zeitleiste und gewinnen dadurch …"
@@ -2223,6 +2310,9 @@
     {
      "point": "3:museum-and-archive",
      "needs": "de-su-57",
+     "types": [
+      "G3-417"
+     ],
      "title": "Museum und Archiv: Quellen bewahren",
      "line": "HSU3/4.4.2.2 HSU3/4.4.2.1 HSU3/4.4.3.i1",
      "why": "Neu für den Lehrplan. HSU3/4.4.2.2: reflektieren die Bedeutung von Museen und Archiven für die Erhaltung von Quellen."
@@ -2230,6 +2320,9 @@
     {
      "point": "3:history-in-media",
      "needs": "de-su-58",
+     "types": [
+      "G3-418"
+     ],
      "title": "Geschichte im Film: wirklich so gewesen?",
      "line": "HSU3/4.4.3.1 SU.6.3.k2",
      "why": "Neu für den Lehrplan. HSU3/4.4.3.1: unterscheiden zwischen Realität und Fiktion, indem sie sich mit der Darstellung von Geschichte in populären Medien auseinandersetzen."
@@ -2267,6 +2360,9 @@
     {
      "point": "3:read-the-label",
      "needs": "de-su-59",
+     "types": [
+      "G3-419"
+     ],
      "title": "Die Zutatenliste lesen: Zucker und Allergene",
      "line": "HSU3/4.1.2.4 SU.2.1.k1",
      "why": "Aus der englischen Stunde „Read the Label: Added Sugars and Allergens“ (g3-healthy-body-healthy-choices#4). HSU3/4.1.2.4: bewerten Gründe und Kriterien für Konsumentscheidungen und reflektieren das eigene Konsumverhalten."
@@ -2418,6 +2514,9 @@
     {
      "point": "3:bridge-types",
      "needs": "de-su-60",
+     "types": [
+      "G3-420"
+     ],
      "title": "Balken, Bogen, Fachwerk, Hängebrücke",
      "line": "HSU3/4.6.2.i1 HSU3/4.6.2.3 HSU3/4.6.2.i3 HSU3/4.6.2.2 HSU3/4.6.2.4",
      "why": "Neu für den Lehrplan. HSU3/4.6.2.i1: Konstruktionsprinzipien bei Brückenmodellen (z. B. Balken-, Bogen-, Fachwerk- und Hängebrücken)"
@@ -2425,6 +2524,9 @@
     {
      "point": "3:paper-profiles",
      "needs": "de-su-61",
+     "types": [
+      "G3-421"
+     ],
      "title": "Papier wird stabil: Knick, Zickzack, Rolle",
      "line": "HSU3/4.6.2.i2 HSU3/4.6.2.1 SU.5.1.k1",
      "why": "Neu für den Lehrplan. HSU3/4.6.2.i2: Mittel zur Erhöhung der Stabilität: Umformungen aus Papier, Pappe (z. B. Winkel-, Zickzack-, U- und Rundprofile), Aussteifungen (z. B. …"
@@ -2432,6 +2534,9 @@
     {
      "point": "3:balance-devices",
      "needs": "de-su-62",
+     "types": [
+      "G3-422"
+     ],
      "title": "Wippe und Balkenwaage: ins Gleichgewicht bringen",
      "line": "HSU3/4.6.2.5 HSU3/4.6.2.i4",
      "why": "Neu für den Lehrplan. HSU3/4.6.2.5: überprüfen und begründen anhand selbst gebauter Balancegeräte deren Funktionsfähigkeit und erläutern die Bedeutung von Gleichgewicht für die …"
@@ -2460,6 +2565,9 @@
     {
      "point": "3:fire-triangle",
      "needs": "de-su-63",
+     "types": [
+      "G3-423"
+     ],
      "title": "Was ein Feuer zum Brennen braucht",
      "line": "HSU3/4.3.2.7 SU.3.2.k4 HSU3/4.3.2.i3 SU.3.2.k3",
      "why": "Neu für den Lehrplan. HSU3/4.3.2.7: beschreiben Voraussetzungen für den Verbrennungsvorgang und begründen daraus Löschmethoden."
@@ -2467,6 +2575,9 @@
     {
      "point": "3:extinguish",
      "needs": "de-su-64",
+     "types": [
+      "G3-424"
+     ],
      "title": "Richtig löschen: Wasser, Sand, Decke",
      "line": "HSU3/4.3.2.7 SU.3.2.k4",
      "why": "Neu für den Lehrplan. HSU3/4.3.2.7: beschreiben Voraussetzungen für den Verbrennungsvorgang und begründen daraus Löschmethoden."
@@ -2483,6 +2594,9 @@
     {
      "point": "3:fire-brigade",
      "needs": "de-su-65",
+     "types": [
+      "G3-425"
+     ],
      "title": "Die Feuerwehr: Aufgaben und Ausrüstung",
      "line": "SU.1.1.k2 HSU3/4.3.2.i3",
      "why": "Neu für den Lehrplan. SU.1.1.k2: erkunden und recherchieren auch mit digitalen Werkzeugen Aufgaben und Ämter in der Kommune und Institutionen der öffentlichen Versorgung und …"
@@ -2511,6 +2625,9 @@
     {
      "point": "3:washboard-to-machine",
      "needs": "de-su-66",
+     "types": [
+      "G3-426"
+     ],
      "title": "Vom Waschbrett zur Waschmaschine",
      "line": "HSU3/4.6.1.2 HSU3/4.6.1.i2 SU.5.2.k2 HSU3/4.4.2.i3 SU.5.2.k3",
      "why": "Neu für den Lehrplan. HSU3/4.6.1.2: stellen die Entwicklung von Werkzeugen zu Maschinen dar und bewerten die damit verbundenen Veränderungen in der Arbeitswelt."
@@ -2518,6 +2635,9 @@
     {
      "point": "3:craft-to-factory",
      "needs": "de-su-67",
+     "types": [
+      "G3-427"
+     ],
      "title": "Handwerk und Fabrik: Wie Kleidung entsteht",
      "line": "HSU3/4.6.1.i3 HSU3/4.6.1.3 HSU3/4.6.1.4",
      "why": "Neu für den Lehrplan. HSU3/4.6.1.i3: Arbeitsprozesse in Industrie und Handwerk (z. B. Fertigung von Kleidung)"
@@ -2525,6 +2645,9 @@
     {
      "point": "3:how-a-device-works",
      "needs": "de-su-68",
+     "types": [
+      "G3-428"
+     ],
      "title": "Wie funktioniert eine Fahrradklingel?",
      "line": "SU.5.2.k1 HSU3/4.6.1.1",
      "why": "Neu für den Lehrplan. SU.5.2.k1: untersuchen den Aufbau und die Funktion einfacher technischer Geräte aus ihrem Alltag und beschreiben ihre Wirkungsweise"
@@ -2532,6 +2655,9 @@
     {
      "point": "3:jobs-for-everyone",
      "needs": "de-su-69",
+     "types": [
+      "G3-429"
+     ],
      "title": "Berufe für alle: Mädchen und Jungen können alles",
      "line": "SU.5.3.k2 HSU3/4.1.1.7 SU.1.3.k3",
      "why": "Neu für den Lehrplan. SU.5.3.k2: stellen auch unter Berücksichtigung der Gender-Perspektive unterschiedliche Berufe dar."
@@ -2587,6 +2713,9 @@
     {
      "point": "3:compare-transport",
      "needs": "de-su-70",
+     "types": [
+      "G3-430"
+     ],
      "title": "Zu Fuß, Rad, Bus, Bahn, Auto, Flugzeug: Verkehrsmittel vergleichen",
      "line": "HSU3/4.5.3.6 SU.4.3.k1",
      "why": "Neu für den Lehrplan. HSU3/4.5.3.6: bewerten Vor- und Nachteile unterschiedlicher Fortbewegungsarten und Verkehrsmittel (z. B. im Hinblick auf ihre Umweltfreundlichkeit und die eigene …"
@@ -2594,6 +2723,9 @@
     {
      "point": "3:regional-food",
      "needs": "de-su-71",
+     "types": [
+      "G3-431"
+     ],
      "title": "Aus der Region oder von weit her?",
      "line": "HSU3/4.3.1.i6 HSU3/4.3.1.9",
      "why": "Neu für den Lehrplan. HSU3/4.3.1.i6: regionale und überregionale Lebensmittel"
@@ -2641,6 +2773,9 @@
     {
      "point": "3:compass-and-sun",
      "needs": "de-su-72",
+     "types": [
+      "G3-432"
+     ],
      "title": "Kompass und Sonnenstand",
      "line": "HSU3/4.5.1.1 SU.3.5.1.2 SU.4.1.k1",
      "why": "Neu für den Lehrplan. HSU3/4.5.1.1: verwenden natürliche (z. B. Sonnenstand, markante Punkte) und technische Hilfsmittel (z. B. Kompass, Navigationsgeräte, GPS) zur Orientierung in …"

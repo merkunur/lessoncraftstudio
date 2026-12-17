@@ -479,20 +479,22 @@ MODES['s1-jobs'] = function jobs(d, rng) {
 /* ================================================================ G1-668 saving for a goal */
 MODES['s1-saving'] = function saving(d, rng) {
   const goal = rng.pick(B.SAVE_GOALS), name = rng.pick(B.SAVE_NAMES), price = d.price;
+  // d.per (the German twin G2-915, level 3): the child saves more than 1 a week; the jar has one part per week (price / per)
+  const per = d.per || 1, weeks = price / per;
   const at = rng.next() < 0.5 ? 0 : 1;
-  const story = box('dk-tile dk-tile--white', W, 'auto', row(col(txt(`${name} saves $1 each week to buy ${goal.word}. It costs $${price}.`, 330, 'data-s1-story="1"') + scene(A.dollarArt(), d.own ? 100 : 120, d.own ? 44 : 53, '0 0 100 44', 'data-s1-art="dollar"') + txt('$1 each week', 160, '', 's1-sm'), 6, 'align-items:flex-start') + col(pic(goal.pic, d.own ? 84 : 128) + scene(A.priceTag('$' + price), 96, 55, '0 0 70 40', `data-s1-art="tag" data-s1-price="${price}"`), 2), 24, 'justify-content:center'), 'data-s1-goal="1"', 'padding:6px 0;flex-shrink:0');
+  const story = box('dk-tile dk-tile--white', W, 'auto', row(col(txt(`${name} saves $${per} each week to buy ${goal.word}. It costs $${price}.`, 330, 'data-s1-story="1"') + scene(A.dollarArt(), d.own ? 100 : 120, d.own ? 44 : 53, '0 0 100 44', 'data-s1-art="dollar"') + txt(`$${per} each week`, 160, '', 's1-sm'), 6, 'align-items:flex-start') + col(pic(goal.pic, d.own ? 84 : 128) + scene(A.priceTag('$' + price), 96, 55, '0 0 70 40', `data-s1-art="tag" data-s1-price="${price}"`), 2), 24, 'justify-content:center'), 'data-s1-goal="1"', 'padding:6px 0;flex-shrink:0');
   const jh = d.own ? 220 : 440, jw = Math.round(jh * 0.62);
-  const jar = col(head('the savings jar') + scene(A.savingJar(price, jw, jh), jw, jh, `0 0 ${jw} ${jh}`, `data-s1-art="jar" data-s1-parts="${price}"`), 2);
+  const jar = col(head('the savings jar') + scene(A.savingJar(weeks, jw, jh), jw, jh, `0 0 ${jw} ${jh}`, `data-s1-art="jar" data-s1-parts="${weeks}"`), 2);
   const whyTwo = [{ t: B.SAVE_WHY.right, a: 'right' }, { t: B.SAVE_WHY.wrong, a: 'no' }]; if (at) whyTwo.reverse();
   // levels 2-3 also read the jar part of the way: after `wk` weeks (2 .. price-1) the child has $wk
-  const wk = d.after ? 2 + Math.floor(rng.next() * (price - 2)) : 0;
-  const afterRow = d.after ? row(txt(`After ${wk} weeks, ${name} has`, 196) + `<span class="g1-text" data-dk-box style="font-family:'Nunito',sans-serif;font-weight:800;font-size:19px">$</span>` + numBox(64, 56, `data-s1-after="${wk}" data-dk-answer="${wk}"`), 8, 'justify-content:flex-start') : '';
+  const wk = d.after ? 2 + Math.floor(rng.next() * (weeks - 2)) : 0;
+  const afterRow = d.after ? row(txt(`After ${wk} weeks, ${name} has`, 196) + `<span class="g1-text" data-dk-box style="font-family:'Nunito',sans-serif;font-weight:800;font-size:19px">$</span>` + numBox(64, 56, `data-s1-after="${wk}" data-dk-answer="${wk * per}"`), 8, 'justify-content:flex-start') : '';
   const asks = col(
-    box('dk-tile', 380, 'auto', col(txt(`Color one part for each week ${name} saves, until the jar is full.`, 350, 'data-s1-colorjar="1"') + afterRow + row(txt(`How many weeks does ${name} need to save?`, 250) + numBox(64, 56, `data-s1-weeks="1" data-dk-answer="${price}"`), 10, 'justify-content:flex-start'), 8, 'align-items:flex-start'), 'data-s1-ask="weeks"', 'padding:8px 12px') +
+    box('dk-tile', 380, 'auto', col(txt(`Color one part for each week ${name} saves, until the jar is full.`, 350, 'data-s1-colorjar="1"') + afterRow + row(txt(`How many weeks does ${name} need to save?`, 250) + numBox(64, 56, `data-s1-weeks="1" data-dk-answer="${weeks}"`), 10, 'justify-content:flex-start'), 8, 'align-items:flex-start'), 'data-s1-ask="weeks"', 'padding:8px 12px') +
     box('dk-tile', 380, 'auto', col(txt(`Why did ${name} save?`, 350) + `<div class="dk-row" data-dk-box data-g1-one="1" data-dk-item="why" style="gap:8px;flex-direction:column;align-items:flex-start">${whyTwo.map((c) => pick(c.t, c.a, `data-s1-why="${c.a}"`)).join('')}</div>`, 6, 'align-items:flex-start'), 'data-s1-ask="why"', 'padding:8px 12px'), 12, 'align-items:flex-start');
   const parts = [story, row(jar + asks, 24, 'align-items:center')];
-  if (d.own) parts.push(row(col(labelledDraw(260, 'auto', 'my goal ($20 or less)', 'data-dk-prompt="my-goal"', '', 17).replace('height:auto;', 'height:auto;flex:1 1 auto;min-height:236px;'), 0, 'align-self:stretch') + box('dk-tile dk-tile--white', 410, 'auto', col(frameLine(['My goal costs $', 90, '.'], 50) + frameLine(['If I save $1 a week, I need', 70, 'weeks.'], 50), 2, 'align-items:flex-start'), 'data-g1-frames="1" data-s1-frame="goal"', 'padding:6px 10px;justify-content:center;align-self:stretch'), 12, 'align-items:stretch;flex-shrink:0'));
-  return { html: grow(parts.join(''), 'gap:10px;justify-content:space-evenly'), meta: { items: [goal.id + ':' + price, 'why:' + (at ? 'R' : 'L'), ...(wk ? ['after:' + wk] : [])], goal: goal.id, name } };
+  if (d.own) parts.push(row(col(labelledDraw(260, 'auto', 'my goal ($20 or less)', 'data-dk-prompt="my-goal"', '', 17).replace('height:auto;', 'height:auto;flex:1 1 auto;min-height:236px;'), 0, 'align-self:stretch') + box('dk-tile dk-tile--white', 410, 'auto', col(frameLine(['My goal costs $', 90, '.'], 50) + frameLine([`If I save $${per} a week, I need`, 70, 'weeks.'], 50), 2, 'align-items:flex-start'), 'data-g1-frames="1" data-s1-frame="goal"', 'padding:6px 10px;justify-content:center;align-self:stretch'), 12, 'align-items:stretch;flex-shrink:0'));
+  return { html: grow(parts.join(''), 'gap:10px;justify-content:space-evenly'), meta: { items: [goal.id + ':' + price, 'why:' + (at ? 'R' : 'L'), ...(wk ? ['after:' + wk] : []), ...(d.per ? ['per:' + per] : [])], goal: goal.id, name } };
 };
 
 /* ================================================================ G1-670 prices at the market (review round 1) */

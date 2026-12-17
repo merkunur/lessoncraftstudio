@@ -119,8 +119,12 @@ function sortPart(B, pool, n, g, rng, st) {
   const S = B[pool], k = S.cols.length;
   let cards = null;
   for (let t = 0; t < 400 && !cards; t++) {
-    const counts = Array(k).fill(Math.floor(n / k));
-    rng.shuffle([...Array(k).keys()]).slice(0, n - counts.reduce((a, b) => a + b, 0)).forEach((i) => counts[i]++);
+    let counts;
+    // S.free (a German bank, 2026-12-17): two groups may also stand 3:1, else four cards only ever come as ABBA / BAAB
+    if (S.free && k === 2 && n >= 4) { const a = rng.int(1, n - 1); counts = [a, n - a]; } else {
+      counts = Array(k).fill(Math.floor(n / k));
+      rng.shuffle([...Array(k).keys()]).slice(0, n - counts.reduce((a, b) => a + b, 0)).forEach((i) => counts[i]++);
+    }
     const pick = [];
     let ok = true;
     S.cols.forEach((c, ci) => { const av = S.cards.filter((x) => x.c === ci && !st.used.has(x.t || x.pic)); if (av.length < counts[ci]) ok = false; else pick.push(...take(rng, av, counts[ci])); });

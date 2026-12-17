@@ -79,13 +79,13 @@ module.exports = {
   /* ---------------------------------------------------------------- G2-746 Enkla mekanismer (sv-no-2-051) */
   // k: 0 hävstång, 1 hjul och axel, 2 lutande plan
   MEKANISMER: [
-    { text: 'gungbräda', f: D('gungbrada', 'gungbräda'), k: 0 },
-    { text: 'kapsylöppnare', f: D('kapsylopnare', 'kapsylöppnare'), k: 0 },
-    { text: 'spett', f: D('spett', 'spett som lyfter en sten'), k: 0 },
+    { text: 'gungbräda', f: { art: 'gungbrada' }, k: 0 },
+    { text: 'kapsylöppnare', f: { art: 'kapsylopnare' }, k: 0 },
+    { text: 'spett', f: { art: 'spett' }, k: 0 },
     { text: 'cykel', f: P('vehicles/bicycle'), k: 1 },
     { text: 'leksaksbil', f: P('toys/car'), k: 1 },
     { text: 'rutschkana', f: P('toys/slide'), k: 2 },
-    { text: 'ramp', f: D('ramp', 'ramp upp till en dörr'), k: 2 },
+    { text: 'ramp', f: { art: 'ramp' }, k: 2 },
   ],
   MEK_COLS: ['hävstång', 'hjul och axel', 'lutande plan'],
   MEK_SANT: [

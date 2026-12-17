@@ -7281,6 +7281,685 @@
    "strand": "Social Studies",
    "code": "DE:our-town-places",
    "skill": "Match the places of the own town (town hall, library, bakery, post office, doctor's surgery, station, bus stop, playground, swimming pool, forest) to what people do there and tick which ones the own town has"
+  },
+  {
+   "tp": "2:clean-air",
+   "grade": "2",
+   "strand": "Earth Science",
+   "code": "DE:clean-air",
+   "skill": "Sort everyday actions into those that make the air dirty (car exhaust, burning leaves, wood or coal, an engine left running) and those that keep it clean (cycling, walking, planting trees, wind and solar power), and tell why clean air matters for people, animals and plants"
+  },
+  {
+   "tp": "2:famous-buildings",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "DE:famous-buildings",
+   "skill": "Match old buildings of the home region (castle, town wall, town hall, mill, bridge) to what they were built for, name the parts of a castle (battlements, moat, drawbridge, keep) and tell what an old building tells us about life long ago"
+  },
+  {
+   "tp": "2:thermometer-celsius",
+   "grade": "2",
+   "strand": "Physical Science",
+   "code": "DE:thermometer-celsius",
+   "skill": "Read a thermometer in degrees Celsius, including below zero, match known temperatures (0 °C water freezes, about 20 °C in the classroom, 37 °C a healthy body, 100 °C water boils) and record and order a week of readings"
+  },
+  {
+   "tp": "2:doctor-or-dentist",
+   "grade": "2",
+   "strand": "Health",
+   "code": "DE:doctor-or-dentist",
+   "skill": "Tell when a child goes to the paediatrician, when to the dentist and when grown-ups help at home, name what to bring (health insurance card, vaccination record, the yellow check-up booklet) and put the steps of a visit in order"
+  },
+  {
+   "tp": "2:class-flea-market",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "DE:class-flea-market",
+   "skill": "Run a class flea market: read price tags in euros, find the cheapest and the dearest thing, add prices, give change from 5 € or 10 € and agree on what the class spends the money on"
+  },
+  {
+   "tp": "2:german-holidays",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "DE:german-holidays",
+   "skill": "Put the public holidays of the year in order (New Year, Easter, 1 May, Whitsun, 3 October, Christmas), match each to its date and to why it is celebrated, and know that some holidays differ between the Länder"
+  },
+  {
+   "tp": "K:numbers-around-us",
+   "grade": "K",
+   "strand": "Counting & Cardinality",
+   "code": "DE BG 7.1.3",
+   "skill": "Find numbers in daily life (clock, calendar, house number, bus, price tag) and tell what each number is for"
+  },
+  {
+   "tp": "K:measure-fair",
+   "grade": "K",
+   "strand": "Measurement & Data",
+   "code": "DE BG 7.2.4 / 7.2.8",
+   "skill": "Measure a length fairly with blocks of one size laid end to end without gaps, and see why gaps, overlaps or mixed blocks give a wrong number"
+  },
+  {
+   "tp": "K:arrow-code-paths",
+   "grade": "K",
+   "strand": "Geometry",
+   "code": "DE BG 7.5.2",
+   "skill": "Follow and choose an arrow code (up, down, left, right) that leads a figure across a grid to its goal"
+  },
+  {
+   "tp": "2:operative-packets",
+   "grade": "2",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "DE KMK M.P.2.2",
+   "skill": "Work through Entdeckerpäckchen: calculate a row of related tasks, continue it, say how the result changes and find the task that does not fit"
+  },
+  {
+   "tp": "2:ask-and-write-story-problems",
+   "grade": "2",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "DE MA.1-2.2.8.1",
+   "skill": "Tell which questions a story lets you answer by calculating, write a number sentence and an answer sentence, and make up a story problem for a given calculation"
+  },
+  {
+   "tp": "2:routes-on-a-plan",
+   "grade": "2",
+   "strand": "Geometry",
+   "code": "DE M1/2.2.1.2",
+   "skill": "Walk a route on a plan seen from above by arrows or sentences (how many squares, which direction) and describe a route in words"
+  },
+  {
+   "tp": "2:lines-parallel-perpendicular",
+   "grade": "2",
+   "strand": "Geometry",
+   "code": "DE MA.1-2.1.3.1",
+   "skill": "Tell a line segment, a line and a ray apart, see whether two lines are parallel or perpendicular, and find a right angle with a folded paper angle"
+  },
+  {
+   "tp": "2:draw-shapes-on-grid",
+   "grade": "2",
+   "strand": "Geometry",
+   "code": "DE MA.1-2.1.4.2",
+   "skill": "Draw squares, rectangles and patterns on squared paper with a ruler, count length and width in squares, continue a pattern and copy a shape exactly"
+  },
+  {
+   "tp": "2:views-of-objects",
+   "grade": "2",
+   "strand": "Geometry",
+   "code": "DE M1/2.2.1.3",
+   "skill": "Match views to where one stands: what a child on each side of a table sees, and a solid or a cube building from the front, the side and above"
+  },
+  {
+   "tp": "2:cube-buildings-plans",
+   "grade": "2",
+   "strand": "Geometry",
+   "code": "DE M.2.3.s2",
+   "skill": "Read and write a building plan (how many cubes stand on each square), count the cubes of a building and match a building to its plan"
+  },
+  {
+   "tp": "2:benchmark-quantities",
+   "grade": "2",
+   "strand": "Measurement & Data",
+   "code": "DE M1/2.3.3.3",
+   "skill": "Use known benchmarks (a pretzel, a school lesson, a litre of milk) to judge whether a price, a time or a weight can be right"
+  },
+  {
+   "tp": "2:convert-money-time-units",
+   "grade": "2",
+   "strand": "Measurement & Data",
+   "code": "DE MA.1-2.3.1.4",
+   "skill": "Convert euros and cents (1 € = 100 ct) and hours, minutes and days (1 h = 60 min, 1 day = 24 h), and compare amounts written in different units"
+  },
+  {
+   "tp": "2:times-table-strategies",
+   "grade": "2",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "DE MA.1-2.2.6.3",
+   "skill": "Work out times-table facts from the key facts (1, 2, 5 and 10 times): five times plus the rest, ten times minus one group, doubling"
+  },
+  {
+   "tp": "2:math-vocabulary",
+   "grade": "2",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "DE M.1.2.s1",
+   "skill": "Use the words for the signs and the parts of a calculation (plus, minus, mal, geteilt; Summe, Differenz, Faktor, Produkt, Quotient) and write the turnaround and inverse facts"
+  },
+  {
+   "tp": "3:clever-calculating",
+   "grade": "3",
+   "strand": "Number & Operations in Base Ten",
+   "code": "DE M.P.2.3",
+   "skill": "Add and subtract within 1000 in more than one way (step by step, place by place, with a helping task), find the wrong step in a written way and calculate cleverly by adjusting, swapping and splitting"
+  },
+  {
+   "tp": "3:written-multiplication",
+   "grade": "3",
+   "strand": "Number & Operations in Base Ten",
+   "code": "DE MA.3.2.10",
+   "skill": "Multiply a three-digit number by a one-digit number in writing, with and without carrying, and check the size of the result with an estimate"
+  },
+  {
+   "tp": "3:choose-method-exact-or-estimate",
+   "grade": "3",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "DE M.1.7.k1",
+   "skill": "Decide whether a question needs an exact result or an estimate, choose a way to calculate (mental, jottings, written) and check by estimating whether the money is enough"
+  },
+  {
+   "tp": "3:information-in-word-problems",
+   "grade": "3",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "DE M3/4.1.3.1",
+   "skill": "Find the facts a word problem needs: the sentence not needed, the fact that is missing, and estimate with given or own facts (Fermi questions)"
+  },
+  {
+   "tp": "3:word-problems-with-sketch",
+   "grade": "3",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "DE M3/4.3.3.2",
+   "skill": "Solve word problems about lengths, distances and rows with a sketch (fence around a bed, posts along a fence, trees on both sides of a path)"
+  },
+  {
+   "tp": "3:cube-nets-and-tipping",
+   "grade": "3",
+   "strand": "Geometry",
+   "code": "DE M3/4.2.2.3",
+   "skill": "Tell whether a net folds into a cube, find opposite faces (on a die they add to 7) and work out the top face after tipping a die"
+  },
+  {
+   "tp": "3:enlarge-reduce-grid",
+   "grade": "3",
+   "strand": "Geometry",
+   "code": "DE M3/4.2.3.1",
+   "skill": "Enlarge and reduce a shape on a grid (every side twice or half as long) and see that the doubled shape has four times as many squares"
+  },
+  {
+   "tp": "3:frieze-patterns-tilings",
+   "grade": "3",
+   "strand": "Geometry",
+   "code": "DE M3/4.2.4.1",
+   "skill": "Tell whether a shape was slid, flipped or turned, continue a frieze pattern by its rule, and find which shapes tile a surface without gaps"
+  },
+  {
+   "tp": "3:plans-and-perspectives",
+   "grade": "3",
+   "strand": "Geometry",
+   "code": "DE M3/4.2.1.1",
+   "skill": "Read a layout plan (opposite, between, next to), tell left and right from the view of a person facing a way, and follow a route with turns"
+  },
+  {
+   "tp": "3:convert-and-order-quantities",
+   "grade": "3",
+   "strand": "Measurement & Data",
+   "code": "DE M3/4.3.2.2",
+   "skill": "Convert lengths, weights and times into one unit (also halves and quarters), order them and compare them with <, > and ="
+  },
+  {
+   "tp": "3:timetables",
+   "grade": "3",
+   "strand": "Measurement & Data",
+   "code": "DE M3/4.4.1.4",
+   "skill": "Read a bus timetable: departure and arrival times, journey times and waiting times, and relate time and distance"
+  },
+  {
+   "tp": "3:divisibility-rules",
+   "grade": "3",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "DE MA.3.2.7.4",
+   "skill": "Tell whether a number is divisible by 2, 5 or 10 from its last digit and by 3 from its digit sum"
+  },
+  {
+   "tp": "3:order-of-operations",
+   "grade": "3",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "DE MA.3.2.9.2",
+   "skill": "Calculate multiplication before addition and subtraction (Punkt vor Strich) and work out brackets first"
+  },
+  {
+   "tp": "3:production-and-price",
+   "grade": "3",
+   "strand": "Health — Nutrition",
+   "code": "DE:production-and-price",
+   "skill": "Read the producer code on an egg (0 organic, 1 free-range, 2 barn, 3 cage), match each digit to how the hens live, compare the prices and give a reason for one's own choice"
+  },
+  {
+   "tp": "3:food-waste",
+   "grade": "3",
+   "strand": "Health — Nutrition",
+   "code": "DE:food-waste",
+   "skill": "Tell food that can still be eaten (a wrinkly apple, stale bread, food past its best-before date that looks and smells fine) from food that must go (mould, a bulging tin, use-by date passed) and give tips against waste"
+  },
+  {
+   "tp": "3:potato",
+   "grade": "3",
+   "strand": "Science — Plants",
+   "code": "DE:potato",
+   "skill": "Name the parts of the potato plant (tuber, seed potato, stem, leaves, flower, berry), put the year on the potato field in order and know that the green parts and berries are poisonous"
+  },
+  {
+   "tp": "3:water-pollution",
+   "grade": "3",
+   "strand": "Earth Science",
+   "code": "DE:water-pollution",
+   "skill": "Sort what may go down the drain from what belongs in the bin or the hazardous-waste collection, and put the way of waste water through the sewage plant back to the river in order"
+  },
+  {
+   "tp": "3:first-aid-small-injuries",
+   "grade": "3",
+   "strand": "Health",
+   "code": "DE:first-aid-small-injuries",
+   "skill": "Match small injuries (graze, nosebleed, bee sting, burn, splinter) to the first step, know the emergency number 112 and put the steps of the recovery position in order"
+  },
+  {
+   "tp": "3:map-types",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "DE:map-types",
+   "skill": "Match questions to the map that answers them (city map, hiking map, weather map, road map) and the map symbols to their map, and tell what a map shows that a photo does not"
+  },
+  {
+   "tp": "3:media-functions",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "DE:media-functions",
+   "skill": "Sort media uses into entertainment, information, contact and learning, keep a three-day media diary and think about which use one could do without"
+  },
+  {
+   "tp": "3:sustainable-shopping",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "DE:sustainable-shopping",
+   "skill": "Choose the better buy for the environment in pairs (returnable bottle, regional apples, cloth bag, loose vegetables, one big pot) and match the Blauer Engel, organic and Fairtrade labels to what they mean"
+  },
+  {
+   "tp": "3:beauty-ideals",
+   "grade": "3",
+   "strand": "Health",
+   "code": "DE:beauty-ideals",
+   "skill": "Compare a real photo with an edited advertising photo, find what was changed, tell a true statement from an advertising promise and say something one likes about oneself"
+  },
+  {
+   "tp": "3:weather-in-german-cities",
+   "grade": "3",
+   "strand": "Earth Science",
+   "code": "DE:weather-in-german-cities",
+   "skill": "Read a weather table of German cities (temperature, rain, hours of sun), find the warmest, wettest and sunniest city, calculate differences and explain why the coast is milder in winter"
+  },
+  {
+   "tp": "3:weather-forecast-online",
+   "grade": "3",
+   "strand": "Earth Science",
+   "code": "DE:weather-forecast-online",
+   "skill": "Read a three-day forecast (weather, temperature, wind), match who needs which information (farmer, sailor, hikers), look up the forecast for one's own town and check it afterwards"
+  },
+  {
+   "tp": "3:wolf-and-dog",
+   "grade": "3",
+   "strand": "Science — Animals",
+   "code": "DE:wolf-and-dog",
+   "skill": "Sort traits into wolf, dog or both, know that the dog descends from the wolf and that wolves live in Germany again, and choose the safe way to behave with a strange dog"
+  },
+  {
+   "tp": "3:water-plants",
+   "grade": "3",
+   "strand": "Science — Plants",
+   "code": "DE:water-plants",
+   "skill": "Sort pond plants into the zones where they grow (reed bed, floating leaves, free-floating) and match each to how it stays up (air in leaf and stem, hollow stalks)"
+  },
+  {
+   "tp": "3:animals-in-water",
+   "grade": "3",
+   "strand": "Science — Animals",
+   "code": "DE:animals-in-water",
+   "skill": "Sort water animals by how they breathe (gills, lungs, first gills then lungs) and by where they lay their eggs, and put the dragonfly's life in order"
+  },
+  {
+   "tp": "3:our-district",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "DE:our-district",
+   "skill": "Read a district map with its legend (district town, towns, river, lake, forest, hills, north arrow), answer where things are, and name one's own district, its district town and neighbours"
+  },
+  {
+   "tp": "3:regional-traffic-routes",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "DE:regional-traffic-routes",
+   "skill": "Read the traffic routes of a district from a map with its legend (motorway and junction, railway and station, river port, airfield) and weigh one benefit and one cost of a new road"
+  },
+  {
+   "tp": "3:mayor-and-council",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "DE:mayor-and-council",
+   "skill": "Sort what the town decides from what the Land or the federation decides, match the mayor, council, citizens and town hall to what they do, and put the way of a children's request in order"
+  },
+  {
+   "tp": "3:local-history-timeline",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "DE:local-history-timeline",
+   "skill": "Put events of a town's history in order by their years on a timeline, find the oldest year, and collect events of one's own town"
+  },
+  {
+   "tp": "3:museum-and-archive",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "DE:museum-and-archive",
+   "skill": "Sort what is kept in a museum (objects) and in an archive (documents), tell what a historical source is and why it is protected, and prepare questions for a museum visit"
+  },
+  {
+   "tp": "3:history-in-media",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "DE:history-in-media",
+   "skill": "Sort scenes of a knights film into real and made up, and name ways to check what is true (non-fiction book, museum, castle, an expert)"
+  },
+  {
+   "tp": "3:bridge-types",
+   "grade": "3",
+   "strand": "Physical Science",
+   "code": "DE:bridge-types",
+   "skill": "Recognise beam, arch, truss and suspension bridges from drawings, tell how each carries its load (triangles, the arch, the cables) and draw a bridge from one's own area"
+  },
+  {
+   "tp": "3:paper-profiles",
+   "grade": "3",
+   "strand": "Physical Science",
+   "code": "DE:paper-profiles",
+   "skill": "Read and draw a bar chart of how many coins folded paper bridges carry (flat, fold, U, roll, zigzag), find the strongest form and explain why folding makes paper stiff"
+  },
+  {
+   "tp": "3:balance-devices",
+   "grade": "3",
+   "strand": "Physical Science",
+   "code": "DE:balance-devices",
+   "skill": "Predict which side of a seesaw goes down from the number of blocks and their distance from the pivot, and find where one block must sit to balance two"
+  },
+  {
+   "tp": "3:fire-triangle",
+   "grade": "3",
+   "strand": "Physical Science",
+   "code": "DE:fire-triangle",
+   "skill": "Name the three things a fire needs (fuel, air, heat) and tell for each way a flame goes out which of the three was taken away"
+  },
+  {
+   "tp": "3:extinguish",
+   "grade": "3",
+   "strand": "Social Studies / Safety",
+   "code": "DE:extinguish",
+   "skill": "Match each kind of fire to the right way to put it out (lid on burning fat and never water, water on paper, a fire blanket on clothes), say what each takes away from the fire, and know that children fetch adults and call 112"
+  },
+  {
+   "tp": "3:fire-brigade",
+   "grade": "3",
+   "strand": "Social Studies / Safety",
+   "code": "DE:fire-brigade",
+   "skill": "Match the four tasks of the fire brigade (rescue, extinguish, recover, protect) to examples and its equipment to its use, and find out about the local volunteer fire brigade"
+  },
+  {
+   "tp": "3:washboard-to-machine",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "DE:washboard-to-machine",
+   "skill": "Put the ways of washing clothes in order from the river and the washboard to the automatic washing machine, tell how long a washing day took and name one cost of the machine"
+  },
+  {
+   "tp": "3:craft-to-factory",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "DE:craft-to-factory",
+   "skill": "Put the steps from cotton to shirt in order, compare how many shirts a tailor and a factory worker make in a day, and name effects of mass production"
+  },
+  {
+   "tp": "3:how-a-device-works",
+   "grade": "3",
+   "strand": "Physical Science",
+   "code": "DE:how-a-device-works",
+   "skill": "Match the parts of a bicycle bell (lever, gear, clappers, bell, spring) or a torch (battery, switch, bulb, mirror, spring) to their job and put what happens when it is used in order"
+  },
+  {
+   "tp": "3:jobs-for-everyone",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "DE:jobs-for-everyone",
+   "skill": "Match jobs to their work, tell that every job is open to girls and boys, and give a reason for a job one would like"
+  },
+  {
+   "tp": "3:compare-transport",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "DE:compare-transport",
+   "skill": "Compare ways to travel by time and exhaust in a table, choose the best way for a trip, and read a bus timetable to find the latest bus that arrives in time"
+  },
+  {
+   "tp": "3:regional-food",
+   "grade": "3",
+   "strand": "Health — Nutrition",
+   "code": "DE:regional-food",
+   "skill": "Sort foods into from our region and from far away, put the way of the banana in order, know when strawberries, apples and asparagus are in season here, and explain why winter strawberries travel far"
+  },
+  {
+   "tp": "3:compass-and-sun",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "DE:compass-and-sun",
+   "skill": "Name the four directions on a compass rose (north up, east right), know that the sun stands in the east in the morning, south at noon and west in the evening and never in the north, and describe a way with directions"
+  },
+  {
+   "tp": "K:town-and-country",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "DE BG 9.4.1",
+   "skill": "Tell what belongs to the town (high-rise, tram, taxi, traffic light) and what to the country (tractor, cows, combine harvester) and say where one lives"
+  },
+  {
+   "tp": "K:good-for-tomorrow",
+   "grade": "K",
+   "strand": "Science — Materials & Recycling",
+   "code": "DE GR 3.2.7.4",
+   "skill": "Tell from everyday scenes what helps the earth (saving water, sun and wind power) and what harms it (litter in a stream, oil and paint down the drain, exhaust)"
+  },
+  {
+   "tp": "K:food-from-around-the-world",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "DE BG 3.6.5",
+   "skill": "Know that people around the world eat with different things (spoon, fork, chopsticks, hands) and that every way is right"
+  },
+  {
+   "tp": "K:special-places-of-faith",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "DE BG 6.6.1 / 6.2.2",
+   "skill": "Know places where people pray (church, mosque, synagogue) and a sign of each (bells, minaret, the Hanukkah lamp), and speak of every faith with respect"
+  },
+  {
+   "tp": "K:plan-count-measure",
+   "grade": "K",
+   "strand": "Measurement & Data",
+   "code": "DE BG 7.1.6 / 8.3.2 / 7.2.7",
+   "skill": "Plan with quantities in daily life: one cup for each child, the dot card that matches a recipe, the longest or shortest paper chain"
+  },
+  {
+   "tp": "K:picture-signs-for-order",
+   "grade": "K",
+   "strand": "Logical Reasoning",
+   "code": "DE BG 7.5.6",
+   "skill": "Read picture signs on boxes and tidy each thing into the box whose sign shows where it belongs"
+  },
+  {
+   "tp": "K:build-instruments",
+   "grade": "K",
+   "strand": "Science — Materials & Recycling",
+   "code": "DE BG 8.4.3",
+   "skill": "Build simple instruments from household things (a pot as a drum, rice in a can, rubber bands over a box) and say how they sound"
+  },
+  {
+   "tp": "K:big-questions",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "DE BG 6.1.2 / 6.1.3 / 6.5.2",
+   "skill": "Wonder about big questions (friendship, fear, where the wind goes), share a thought in a picture and listen to the thoughts of others"
+  },
+  {
+   "tp": "K:helping-others",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "DE BG 4.2.1 / 6.4.4",
+   "skill": "See who needs help and what helps, collect for an animal shelter with a tally, and help a younger child"
+  },
+  {
+   "tp": "1:pictures-numbers-letters",
+   "grade": "1",
+   "strand": "Reading: Foundational Skills",
+   "code": "DE DE.1-2.3.1.2",
+   "skill": "Tell pictures, numbers and letters apart, and letters, words and numbers: letters make words, digits make numbers"
+  },
+  {
+   "tp": "1:sit-and-hold-the-pencil",
+   "grade": "1",
+   "strand": "Handwriting",
+   "code": "DE D1/2.3.1.5 / D.2.1.s1 / DE.1-2.2.1.2",
+   "skill": "Sit upright with both feet on the floor, hold the pencil loosely with three fingers, and draw even swings on lines"
+  },
+  {
+   "tp": "2:read-a-kids-web-page",
+   "grade": "2",
+   "strand": "Reading: Informational Text",
+   "code": "DE D.3.3.s5 / s6 / D.3.3.3 / D.4.1.6",
+   "skill": "Find the parts of a children's web page (menu, search box, link, back arrow, caption), read its text, and ask an adult before clicking something odd"
+  },
+  {
+   "tp": "2:observe-guess-conclude",
+   "grade": "2",
+   "strand": "Speaking and Listening",
+   "code": "DE D1/2.1.4.1 / D3/4.1.4.1",
+   "skill": "Tell what one sees from what one guesses, choose the best guess with a reason, and solve a puzzle by drawing conclusions from clues"
+  },
+  {
+   "tp": "2:body-language-and-views",
+   "grade": "2",
+   "strand": "Speaking and Listening",
+   "code": "DE D.4.1.s1 / s2 / k1 / DE.3.5.2.1",
+   "skill": "Read what gestures and faces say without words, give an opinion with a reason, and respect a different opinion"
+  },
+  {
+   "tp": "2:play-a-character",
+   "grade": "2",
+   "strand": "Speaking and Listening",
+   "code": "DE D1/2.1.5.1 / .2 / .4",
+   "skill": "Play a character: choose a voice, a way of moving and a feeling that fit, and say a line so the feeling shows"
+  },
+  {
+   "tp": "2:describe-precisely-with-adjectives",
+   "grade": "2",
+   "strand": "Language",
+   "code": "DE D1/2.4.3.6",
+   "skill": "Read and write riddles in which every adjective counts (size, colour, shape), and choose precise adjectives over vague ones"
+  },
+  {
+   "tp": "2:hear-r-after-vowel",
+   "grade": "2",
+   "strand": "Reading: Foundational Skills",
+   "code": "DE D1/2.4.4.a.6",
+   "skill": "Hear and write the r after a vowel (Garten, Korb) and the -er ending that sounds like -a (Eimer, Fenster)"
+  },
+  {
+   "tp": "3:check-sources",
+   "grade": "3",
+   "strand": "Reading: Informational Text",
+   "code": "DE D.4.2.4 / D.3.3.k9 / DE.3.4.5.1",
+   "skill": "Tell information, advertising and opinion apart, compare two sources and say whom to believe and why"
+  },
+  {
+   "tp": "3:media-and-what-they-are-for",
+   "grade": "3",
+   "strand": "Reading: Informational Text",
+   "code": "DE D.5.1.4 / D3/4.2.1.6",
+   "skill": "Choose the medium or device that helps with a task and tell what a programme wants (inform, entertain, sell)"
+  },
+  {
+   "tp": "3:choose-a-reading-strategy",
+   "grade": "3",
+   "strand": "Reading: Informational Text",
+   "code": "DE D.3.2.g4 / g5 / D3/4.1.1.5 / D1/2.2.3.9",
+   "skill": "Notice where reading gets stuck (a technical word, a dialect word, a long sentence) and choose a strategy that helps"
+  },
+  {
+   "tp": "3:check-statements-against-text",
+   "grade": "3",
+   "strand": "Reading: Informational Text",
+   "code": "DE DE.3.3.3.3",
+   "skill": "Check statements against a text: true, not true, or not in the text, find the sentence that proves it, and tell what one can infer"
+  },
+  {
+   "tp": "3:tell-with-a-story-card",
+   "grade": "3",
+   "strand": "Speaking and Listening",
+   "code": "DE DE.3.1.1.1 / D.1.2.g2",
+   "skill": "Tell a story with a story card: beginning, climax and ending in key words, and plan an own story the same way"
+  },
+  {
+   "tp": "3:check-my-handwriting",
+   "grade": "3",
+   "strand": "Handwriting",
+   "code": "DE D3/4.3.1.1 / DE.3.2.1.1 / .3 / D3/4.3.1.3 / D.2.1.k1 / D3/4.3.1.2",
+   "skill": "Check handwriting for size, slant, spacing and the line, choose the script and the pen for a task, and copy neatly"
+  },
+  {
+   "tp": "3:collect-ideas-before-writing",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "DE D3/4.3.2.2 / DE.3.5.7.2 / D.2.2.g5",
+   "skill": "Collect ideas before writing in a cluster and a word bank sorted by word class, and use them in a text"
+  },
+  {
+   "tp": "3:story-report-opinion",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "DE D3/4.4.3.14",
+   "skill": "Tell a story, a report and an opinion text apart by their features and write a sentence of each"
+  },
+  {
+   "tp": "3:endings-that-agree",
+   "grade": "3",
+   "strand": "Language",
+   "code": "DE D3/4.4.4.c.3 / DE.3.5.5.3",
+   "skill": "Write verb endings that agree with the person (ich spiele, du spielst, wir spielen) and article words that agree with the noun (mein Ball, meine Mütze, dieses Haus)"
+  },
+  {
+   "tp": "3:prefix-stem-suffix",
+   "grade": "3",
+   "strand": "Language",
+   "code": "DE D3/4.4.3.1",
+   "skill": "Find the word stem in a word, build words from prefix, stem and suffix, and write nouns made with -ung, -heit, -keit, -er, -in with a capital"
+  },
+  {
+   "tp": "3:double-consonant-or-ie",
+   "grade": "3",
+   "strand": "Reading: Foundational Skills",
+   "code": "DE D3/4.4.4.a.2",
+   "skill": "Hear whether a vowel is short or long and write a double consonant after a short vowel and ie after a long i"
+  },
+  {
+   "tp": "3:derive-from-the-word-stem",
+   "grade": "3",
+   "strand": "Reading: Foundational Skills",
+   "code": "DE D3/4.4.4.b.1",
+   "skill": "Find word families by their stem and write ä or äu when a related word has a or au (Fähre – fahren, Häuser – Haus)"
+  },
+  {
+   "tp": "3:hyphenate-at-line-end",
+   "grade": "3",
+   "strand": "Reading: Foundational Skills",
+   "code": "DE D3/4.4.4.a.1",
+   "skill": "Split words at the end of a line by syllables: one consonant goes on, ck stays together, st is split"
+  },
+  {
+   "tp": "3:practise-with-a-word-card-file",
+   "grade": "3",
+   "strand": "Reading: Foundational Skills",
+   "code": "DE D3/4.4.4.1 / .4.4 / DE.3.2.5.1 / .5.2 / D3/4.4.4.5",
+   "skill": "Practise spelling alone: copy in five steps, find the mistake in a copy, choose a strategy, and move cards through a word card file"
   }
  ]
 }

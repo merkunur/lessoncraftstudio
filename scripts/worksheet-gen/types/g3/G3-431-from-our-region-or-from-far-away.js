@@ -1,0 +1,8 @@
+'use strict';
+// Batch DE-SU-D (German Sachunterricht Klasse 3, 2026-12-17): NEEDS row de-su-71. German only; factory types/_shared/su-de-3d.js,
+// words and facts data/sach/su-de-3d*.js; gate qa/verify-de-su-d.js.
+const { makeSuDe3dType } = require('../_shared/su-de-3d.js');
+module.exports = makeSuDe3dType({
+  id: "G3-431", slug: "from-our-region-or-from-far-away", mode: "region", exerciseType: "sorting-categories",
+  i18n: { en: {"title":"From Our Region or From Far Away? (German)","instruction":"Check: from our region or from far away."} },
+});

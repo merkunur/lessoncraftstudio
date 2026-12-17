@@ -1,0 +1,858 @@
+{
+ "codes": {
+  "HSU3/4.1.1.3": [
+   "by",
+   "Lernbereich 1: Demokratie und Gesellschaft",
+   "3-4"
+  ],
+  "SU.1.1.k1": [
+   "nw",
+   "Bereich Demokratie und Gesellschaft – Zusammenleben in der Klasse, in der Schule und in der Gesellschaft",
+   "3-4"
+  ],
+  "HSU3/4.1.1.i1": [
+   "by",
+   "Lernbereich 1: Demokratie und Gesellschaft",
+   "3-4"
+  ],
+  "SU.1.1.k3": [
+   "nw",
+   "Bereich Demokratie und Gesellschaft – Zusammenleben in der Klasse, in der Schule und in der Gesellschaft",
+   "3-4"
+  ],
+  "HSU3/4.1.1.2": [
+   "by",
+   "Lernbereich 1: Demokratie und Gesellschaft",
+   "3-4"
+  ],
+  "SU.1.3.k3": [
+   "nw",
+   "Bereich Demokratie und Gesellschaft – Leben in Vielfalt",
+   "3-4"
+  ],
+  "HSU3/4.1.1.8": [
+   "by",
+   "Lernbereich 1: Demokratie und Gesellschaft",
+   "3-4"
+  ],
+  "HSU3/4.3.1.1": [
+   "by",
+   "Lernbereich 3: Natur und Umwelt",
+   "3-4"
+  ],
+  "HSU3/4.3.1.i1": [
+   "by",
+   "Lernbereich 3: Natur und Umwelt",
+   "3-4"
+  ],
+  "HSU3/4.3.1.8": [
+   "by",
+   "Lernbereich 3: Natur und Umwelt",
+   "3-4"
+  ],
+  "HSU3/4.3.1.7": [
+   "by",
+   "Lernbereich 3: Natur und Umwelt",
+   "3-4"
+  ],
+  "SU.3.3.2": [
+   "sn",
+   "Lernbereich 3: Begegnungen mit Pflanzen und Tieren",
+   "3"
+  ],
+  "HSU3/4.3.1.9": [
+   "by",
+   "Lernbereich 3: Natur und Umwelt",
+   "3-4"
+  ],
+  "SU.3.3.1.3": [
+   "sn",
+   "Lernbereich 3: Begegnungen mit Pflanzen und Tieren",
+   "3"
+  ],
+  "HSU3/4.6.1.3": [
+   "by",
+   "Lernbereich 6: Technik und Kultur",
+   "3-4"
+  ],
+  "SU.3.4.2.1": [
+   "sn",
+   "Lernbereich 4: Begegnung mit Phänomenen der unbelebten Natur",
+   "3"
+  ],
+  "SU.3.2.k1": [
+   "nw",
+   "Bereich Natur und Umwelt – Stoffe, ihre Umwandlung und Stoffkreisläufe",
+   "3-4"
+  ],
+  "HSU3/4.3.3.4": [
+   "by",
+   "Lernbereich 3: Natur und Umwelt",
+   "3-4"
+  ],
+  "HSU3/4.3.3.i3": [
+   "by",
+   "Lernbereich 3: Natur und Umwelt",
+   "3-4"
+  ],
+  "SU.3.2.k5": [
+   "nw",
+   "Bereich Natur und Umwelt – Stoffe, ihre Umwandlung und Stoffkreisläufe",
+   "3-4"
+  ],
+  "SU.3.2.s3": [
+   "nw",
+   "Bereich Natur und Umwelt – Stoffe, ihre Umwandlung und Stoffkreisläufe",
+   "1-2"
+  ],
+  "HSU3/4.3.2.3": [
+   "by",
+   "Lernbereich 3: Natur und Umwelt",
+   "3-4"
+  ],
+  "HSU3/4.2.2.4": [
+   "by",
+   "Lernbereich 2: Körper und Gesundheit",
+   "3-4"
+  ],
+  "HSU3/4.2.2.i3": [
+   "by",
+   "Lernbereich 2: Körper und Gesundheit",
+   "3-4"
+  ],
+  "HSU1/2.2.2.3": [
+   "by",
+   "Lernbereich 2: Körper und Gesundheit",
+   "1-2"
+  ],
+  "HSU3/4.2.2.1": [
+   "by",
+   "Lernbereich 2: Körper und Gesundheit",
+   "3-4"
+  ],
+  "HSU3/4.2.1.i4": [
+   "by",
+   "Lernbereich 2: Körper und Gesundheit",
+   "3-4"
+  ],
+  "HSU3/4.2.1.5": [
+   "by",
+   "Lernbereich 2: Körper und Gesundheit",
+   "3-4"
+  ],
+  "HSU3/4.2.1.i1": [
+   "by",
+   "Lernbereich 2: Körper und Gesundheit",
+   "3-4"
+  ],
+  "HSU3/4.2.2.i1": [
+   "by",
+   "Lernbereich 2: Körper und Gesundheit",
+   "3-4"
+  ],
+  "SU.2.2.k5": [
+   "nw",
+   "Bereich Körper und Gesundheit – Körper und Entwicklung",
+   "3-4"
+  ],
+  "HSU3/4.5.1.2": [
+   "by",
+   "Lernbereich 5: Raum und Mobilität",
+   "3-4"
+  ],
+  "SU.4.1.k1": [
+   "nw",
+   "Bereich Raum und Mobilität – Orientierung in Räumen",
+   "3-4"
+  ],
+  "HSU3/4.5.1.i2": [
+   "by",
+   "Lernbereich 5: Raum und Mobilität",
+   "3-4"
+  ],
+  "HSU3/4.5.1.3": [
+   "by",
+   "Lernbereich 5: Raum und Mobilität",
+   "3-4"
+  ],
+  "SU.3.5.2": [
+   "sn",
+   "Lernbereich 5: Begegnung mit Raum und Zeit",
+   "3"
+  ],
+  "HSU3/4.4.1.i1": [
+   "by",
+   "Lernbereich 4: Zeit und Wandel",
+   "3-4"
+  ],
+  "SU.6.1.k1": [
+   "nw",
+   "Bereich Zeit und Wandel – Orientierung in der Zeit",
+   "3-4"
+  ],
+  "SU.3.1.2": [
+   "sn",
+   "Lernbereich 1: Zusammen leben und lernen",
+   "3"
+  ],
+  "SU.6.2.k1": [
+   "nw",
+   "Bereich Zeit und Wandel – Früher, heute und morgen",
+   "3-4"
+  ],
+  "HSU3/4.1.2.1": [
+   "by",
+   "Lernbereich 1: Demokratie und Gesellschaft",
+   "3-4"
+  ],
+  "HSU3/4.1.2.i1": [
+   "by",
+   "Lernbereich 1: Demokratie und Gesellschaft",
+   "3-4"
+  ],
+  "SU.1.2.k1": [
+   "nw",
+   "Bereich Demokratie und Gesellschaft – Leben in der Medien- und Konsumgesellschaft",
+   "3-4"
+  ],
+  "SU.3.1.3": [
+   "sn",
+   "Lernbereich 1: Zusammen leben und lernen",
+   "3"
+  ],
+  "HSU3/4.1.2.3": [
+   "by",
+   "Lernbereich 1: Demokratie und Gesellschaft",
+   "3-4"
+  ],
+  "HSU3/4.1.2.i2": [
+   "by",
+   "Lernbereich 1: Demokratie und Gesellschaft",
+   "3-4"
+  ],
+  "SU.1.2.k2": [
+   "nw",
+   "Bereich Demokratie und Gesellschaft – Leben in der Medien- und Konsumgesellschaft",
+   "3-4"
+  ],
+  "HSU3/4.1.2.4": [
+   "by",
+   "Lernbereich 1: Demokratie und Gesellschaft",
+   "3-4"
+  ],
+  "HSU3/4.1.2.i3": [
+   "by",
+   "Lernbereich 1: Demokratie und Gesellschaft",
+   "3-4"
+  ],
+  "HSU3/4.1.2.5": [
+   "by",
+   "Lernbereich 1: Demokratie und Gesellschaft",
+   "3-4"
+  ],
+  "SU.3.1.k3": [
+   "nw",
+   "Bereich Natur und Umwelt – Tiere, Pflanzen, Lebensräume",
+   "3-4"
+  ],
+  "HSU3/4.2.2.3": [
+   "by",
+   "Lernbereich 2: Körper und Gesundheit",
+   "3-4"
+  ],
+  "HSU3/4.2.2.i2": [
+   "by",
+   "Lernbereich 2: Körper und Gesundheit",
+   "3-4"
+  ],
+  "SU.1.1.k6": [
+   "nw",
+   "Bereich Demokratie und Gesellschaft – Zusammenleben in der Klasse, in der Schule und in der Gesellschaft",
+   "3-4"
+  ],
+  "SU.1.1.k5": [
+   "nw",
+   "Bereich Demokratie und Gesellschaft – Zusammenleben in der Klasse, in der Schule und in der Gesellschaft",
+   "3-4"
+  ],
+  "SU.3.4.1.1": [
+   "sn",
+   "Lernbereich 4: Begegnung mit Phänomenen der unbelebten Natur",
+   "3"
+  ],
+  "HSU1/2.3.3.3": [
+   "by",
+   "Lernbereich 3: Natur und Umwelt",
+   "1-2"
+  ],
+  "HSU3/4.5.1.4": [
+   "by",
+   "Lernbereich 5: Raum und Mobilität",
+   "3-4"
+  ],
+  "SU.3.4.1.2": [
+   "sn",
+   "Lernbereich 4: Begegnung mit Phänomenen der unbelebten Natur",
+   "3"
+  ],
+  "SU.3.6.1.1": [
+   "sn",
+   "Lernbereich 6: Durch Experimentieren gezielt untersuchen",
+   "3"
+  ],
+  "SU.3.6.1.3": [
+   "sn",
+   "Lernbereich 6: Durch Experimentieren gezielt untersuchen",
+   "3"
+  ],
+  "HSU3/4.3.1.2": [
+   "by",
+   "Lernbereich 3: Natur und Umwelt",
+   "3-4"
+  ],
+  "SU.3.1.k1": [
+   "nw",
+   "Bereich Natur und Umwelt – Tiere, Pflanzen, Lebensräume",
+   "3-4"
+  ],
+  "SU.3.1.k2": [
+   "nw",
+   "Bereich Natur und Umwelt – Tiere, Pflanzen, Lebensräume",
+   "3-4"
+  ],
+  "HSU3/4.3.1.4": [
+   "by",
+   "Lernbereich 3: Natur und Umwelt",
+   "3-4"
+  ],
+  "HSU3/4.3.1.5": [
+   "by",
+   "Lernbereich 3: Natur und Umwelt",
+   "3-4"
+  ],
+  "HSU3/4.3.1.6": [
+   "by",
+   "Lernbereich 3: Natur und Umwelt",
+   "3-4"
+  ],
+  "HSU3/4.3.1.i3": [
+   "by",
+   "Lernbereich 3: Natur und Umwelt",
+   "3-4"
+  ],
+  "HSU3/4.3.1.i2": [
+   "by",
+   "Lernbereich 3: Natur und Umwelt",
+   "3-4"
+  ],
+  "HSU3/4.3.3.2": [
+   "by",
+   "Lernbereich 3: Natur und Umwelt",
+   "3-4"
+  ],
+  "SU.3.5.3.1": [
+   "sn",
+   "Lernbereich 5: Begegnung mit Raum und Zeit",
+   "3"
+  ],
+  "SU.4.1.k3": [
+   "nw",
+   "Bereich Raum und Mobilität – Orientierung in Räumen",
+   "3-4"
+  ],
+  "SU.3.5.3.4": [
+   "sn",
+   "Lernbereich 5: Begegnung mit Raum und Zeit",
+   "3"
+  ],
+  "HSU3/4.5.2.3": [
+   "by",
+   "Lernbereich 5: Raum und Mobilität",
+   "3-4"
+  ],
+  "SU.3.5.3.2": [
+   "sn",
+   "Lernbereich 5: Begegnung mit Raum und Zeit",
+   "3"
+  ],
+  "HSU3/4.5.2.2": [
+   "by",
+   "Lernbereich 5: Raum und Mobilität",
+   "3-4"
+  ],
+  "SU.4.2.k2": [
+   "nw",
+   "Bereich Raum und Mobilität – Räume nutzen und schützen",
+   "3-4"
+  ],
+  "SU.3.5.3.5": [
+   "sn",
+   "Lernbereich 5: Begegnung mit Raum und Zeit",
+   "3"
+  ],
+  "HSU3/4.5.3.i3": [
+   "by",
+   "Lernbereich 5: Raum und Mobilität",
+   "3-4"
+  ],
+  "HSU3/4.5.3.7": [
+   "by",
+   "Lernbereich 5: Raum und Mobilität",
+   "3-4"
+  ],
+  "HSU3/4.5.2.4": [
+   "by",
+   "Lernbereich 5: Raum und Mobilität",
+   "3-4"
+  ],
+  "HSU3/4.5.2.i2": [
+   "by",
+   "Lernbereich 5: Raum und Mobilität",
+   "3-4"
+  ],
+  "SU.4.2.k3": [
+   "nw",
+   "Bereich Raum und Mobilität – Räume nutzen und schützen",
+   "3-4"
+  ],
+  "HSU3/4.1.1.4": [
+   "by",
+   "Lernbereich 1: Demokratie und Gesellschaft",
+   "3-4"
+  ],
+  "SU.1.1.k2": [
+   "nw",
+   "Bereich Demokratie und Gesellschaft – Zusammenleben in der Klasse, in der Schule und in der Gesellschaft",
+   "3-4"
+  ],
+  "SU.3.5.3.3": [
+   "sn",
+   "Lernbereich 5: Begegnung mit Raum und Zeit",
+   "3"
+  ],
+  "HSU3/4.1.1.5": [
+   "by",
+   "Lernbereich 1: Demokratie und Gesellschaft",
+   "3-4"
+  ],
+  "HSU3/4.1.1.i2": [
+   "by",
+   "Lernbereich 1: Demokratie und Gesellschaft",
+   "3-4"
+  ],
+  "SU.6.3.k1": [
+   "nw",
+   "Bereich Zeit und Wandel – Fakten und Fiktion",
+   "3-4"
+  ],
+  "HSU3/4.4.2.1": [
+   "by",
+   "Lernbereich 4: Zeit und Wandel",
+   "3-4"
+  ],
+  "HSU3/4.4.2.i1": [
+   "by",
+   "Lernbereich 4: Zeit und Wandel",
+   "3-4"
+  ],
+  "HSU3/4.4.2.3": [
+   "by",
+   "Lernbereich 4: Zeit und Wandel",
+   "3-4"
+  ],
+  "HSU3/4.4.1.2": [
+   "by",
+   "Lernbereich 4: Zeit und Wandel",
+   "3-4"
+  ],
+  "HSU3/4.4.1.i2": [
+   "by",
+   "Lernbereich 4: Zeit und Wandel",
+   "3-4"
+  ],
+  "SU.6.1.k2": [
+   "nw",
+   "Bereich Zeit und Wandel – Orientierung in der Zeit",
+   "3-4"
+  ],
+  "HSU3/4.4.2.2": [
+   "by",
+   "Lernbereich 4: Zeit und Wandel",
+   "3-4"
+  ],
+  "HSU3/4.4.3.i1": [
+   "by",
+   "Lernbereich 4: Zeit und Wandel",
+   "3-4"
+  ],
+  "HSU3/4.4.3.1": [
+   "by",
+   "Lernbereich 4: Zeit und Wandel",
+   "3-4"
+  ],
+  "SU.6.3.k2": [
+   "nw",
+   "Bereich Zeit und Wandel – Fakten und Fiktion",
+   "3-4"
+  ],
+  "SU.2.2.k1": [
+   "nw",
+   "Bereich Körper und Gesundheit – Körper und Entwicklung",
+   "3-4"
+  ],
+  "SU.2.1.s1": [
+   "nw",
+   "Bereich Körper und Gesundheit – Körper und gesunde Lebensführung",
+   "1-2"
+  ],
+  "SU.2.1.k1": [
+   "nw",
+   "Bereich Körper und Gesundheit – Körper und gesunde Lebensführung",
+   "3-4"
+  ],
+  "SU.1.3.s1": [
+   "nw",
+   "Bereich Demokratie und Gesellschaft – Leben in Vielfalt",
+   "1-2"
+  ],
+  "HSU3/4.1.1.1": [
+   "by",
+   "Lernbereich 1: Demokratie und Gesellschaft",
+   "3-4"
+  ],
+  "HSU3/4.2.2.2": [
+   "by",
+   "Lernbereich 2: Körper und Gesundheit",
+   "3-4"
+  ],
+  "HSU3/4.2.1.1": [
+   "by",
+   "Lernbereich 2: Körper und Gesundheit",
+   "3-4"
+  ],
+  "SU.2.1.k2": [
+   "nw",
+   "Bereich Körper und Gesundheit – Körper und gesunde Lebensführung",
+   "3-4"
+  ],
+  "SU.3.2.2.2": [
+   "sn",
+   "Lernbereich 2: Mein Körper und meine Gesundheit",
+   "3"
+  ],
+  "HSU3/4.6.2.i4": [
+   "by",
+   "Lernbereich 6: Technik und Kultur",
+   "3-4"
+  ],
+  "SU.3.6.1.2": [
+   "sn",
+   "Lernbereich 6: Durch Experimentieren gezielt untersuchen",
+   "3"
+  ],
+  "HSU3/4.5.3.4": [
+   "by",
+   "Lernbereich 5: Raum und Mobilität",
+   "3-4"
+  ],
+  "HSU3/4.6.2.i1": [
+   "by",
+   "Lernbereich 6: Technik und Kultur",
+   "3-4"
+  ],
+  "HSU3/4.6.2.3": [
+   "by",
+   "Lernbereich 6: Technik und Kultur",
+   "3-4"
+  ],
+  "HSU3/4.6.2.i3": [
+   "by",
+   "Lernbereich 6: Technik und Kultur",
+   "3-4"
+  ],
+  "HSU3/4.6.2.2": [
+   "by",
+   "Lernbereich 6: Technik und Kultur",
+   "3-4"
+  ],
+  "HSU3/4.6.2.4": [
+   "by",
+   "Lernbereich 6: Technik und Kultur",
+   "3-4"
+  ],
+  "HSU3/4.6.2.i2": [
+   "by",
+   "Lernbereich 6: Technik und Kultur",
+   "3-4"
+  ],
+  "HSU3/4.6.2.1": [
+   "by",
+   "Lernbereich 6: Technik und Kultur",
+   "3-4"
+  ],
+  "SU.5.1.k1": [
+   "nw",
+   "Bereich Technik, digitale Technologie und Arbeit – Bauen und Konstruieren",
+   "3-4"
+  ],
+  "HSU3/4.6.2.5": [
+   "by",
+   "Lernbereich 6: Technik und Kultur",
+   "3-4"
+  ],
+  "HSU3/4.6.2.6": [
+   "by",
+   "Lernbereich 6: Technik und Kultur",
+   "3-4"
+  ],
+  "SU.5.1.k2": [
+   "nw",
+   "Bereich Technik, digitale Technologie und Arbeit – Bauen und Konstruieren",
+   "3-4"
+  ],
+  "HSU3/4.3.2.7": [
+   "by",
+   "Lernbereich 3: Natur und Umwelt",
+   "3-4"
+  ],
+  "SU.3.2.k4": [
+   "nw",
+   "Bereich Natur und Umwelt – Stoffe, ihre Umwandlung und Stoffkreisläufe",
+   "3-4"
+  ],
+  "HSU3/4.3.2.i3": [
+   "by",
+   "Lernbereich 3: Natur und Umwelt",
+   "3-4"
+  ],
+  "SU.3.2.k3": [
+   "nw",
+   "Bereich Natur und Umwelt – Stoffe, ihre Umwandlung und Stoffkreisläufe",
+   "3-4"
+  ],
+  "HSU3/4.6.1.1": [
+   "by",
+   "Lernbereich 6: Technik und Kultur",
+   "3-4"
+  ],
+  "HSU3/4.6.1.i1": [
+   "by",
+   "Lernbereich 6: Technik und Kultur",
+   "3-4"
+  ],
+  "HSU3/4.6.1.2": [
+   "by",
+   "Lernbereich 6: Technik und Kultur",
+   "3-4"
+  ],
+  "HSU3/4.6.1.i2": [
+   "by",
+   "Lernbereich 6: Technik und Kultur",
+   "3-4"
+  ],
+  "SU.5.2.k2": [
+   "nw",
+   "Bereich Technik, digitale Technologie und Arbeit – Technische und digitale Entwicklungen",
+   "3-4"
+  ],
+  "HSU3/4.4.2.i3": [
+   "by",
+   "Lernbereich 4: Zeit und Wandel",
+   "3-4"
+  ],
+  "SU.5.2.k3": [
+   "nw",
+   "Bereich Technik, digitale Technologie und Arbeit – Technische und digitale Entwicklungen",
+   "3-4"
+  ],
+  "HSU3/4.6.1.i3": [
+   "by",
+   "Lernbereich 6: Technik und Kultur",
+   "3-4"
+  ],
+  "HSU3/4.6.1.4": [
+   "by",
+   "Lernbereich 6: Technik und Kultur",
+   "3-4"
+  ],
+  "SU.5.2.k1": [
+   "nw",
+   "Bereich Technik, digitale Technologie und Arbeit – Technische und digitale Entwicklungen",
+   "3-4"
+  ],
+  "SU.5.3.k2": [
+   "nw",
+   "Bereich Technik, digitale Technologie und Arbeit – Arbeit und Beruf",
+   "3-4"
+  ],
+  "HSU3/4.1.1.7": [
+   "by",
+   "Lernbereich 1: Demokratie und Gesellschaft",
+   "3-4"
+  ],
+  "HSU3/4.5.2.1": [
+   "by",
+   "Lernbereich 5: Raum und Mobilität",
+   "3-4"
+  ],
+  "HSU3/4.5.2.i1": [
+   "by",
+   "Lernbereich 5: Raum und Mobilität",
+   "3-4"
+  ],
+  "SU.4.2.k1": [
+   "nw",
+   "Bereich Raum und Mobilität – Räume nutzen und schützen",
+   "3-4"
+  ],
+  "SU.3.1.1.1": [
+   "sn",
+   "Lernbereich 1: Zusammen leben und lernen",
+   "3"
+  ],
+  "HSU3/4.1.1.i5": [
+   "by",
+   "Lernbereich 1: Demokratie und Gesellschaft",
+   "3-4"
+  ],
+  "HSU3/4.5.3.2": [
+   "by",
+   "Lernbereich 5: Raum und Mobilität",
+   "3-4"
+  ],
+  "HSU3/4.5.3.1": [
+   "by",
+   "Lernbereich 5: Raum und Mobilität",
+   "3-4"
+  ],
+  "HSU3/4.5.3.6": [
+   "by",
+   "Lernbereich 5: Raum und Mobilität",
+   "3-4"
+  ],
+  "SU.4.3.k1": [
+   "nw",
+   "Bereich Raum und Mobilität – Mobilität im Raum",
+   "3-4"
+  ],
+  "HSU3/4.3.1.i6": [
+   "by",
+   "Lernbereich 3: Natur und Umwelt",
+   "3-4"
+  ],
+  "SU.4.1.k2": [
+   "nw",
+   "Bereich Raum und Mobilität – Orientierung in Räumen",
+   "3-4"
+  ],
+  "HSU3/4.5.1.1": [
+   "by",
+   "Lernbereich 5: Raum und Mobilität",
+   "3-4"
+  ],
+  "SU.3.5.1.2": [
+   "sn",
+   "Lernbereich 5: Begegnung mit Raum und Zeit",
+   "3"
+  ]
+ },
+ "lines": {
+  "G3-629": "HSU3/4.1.1.3 SU.1.1.k1",
+  "G2-747": "HSU3/4.1.1.i1 HSU3/4.1.1.3 SU.1.1.k3",
+  "G3-612": "HSU3/4.1.1.2",
+  "G2-748": "SU.1.3.k3 HSU3/4.1.1.8",
+  "G2-742": "HSU3/4.3.1.1 HSU3/4.3.1.i1",
+  "de-su-26": "HSU3/4.3.1.8 HSU3/4.3.1.7",
+  "de-su-27": "SU.3.3.2 HSU3/4.3.1.9",
+  "de-su-28": "SU.3.3.1.3 HSU3/4.3.1.7",
+  "G2-837": "HSU3/4.6.1.3 HSU3/4.3.1.7",
+  "G3-919": "SU.3.4.2.1 SU.3.2.k1",
+  "de-su-29": "HSU3/4.3.3.4 HSU3/4.3.3.i3",
+  "G3-586": "SU.3.2.k5 SU.3.2.s3",
+  "G3-584": "SU.3.2.k5",
+  "G3-920": "HSU3/4.3.2.3",
+  "G3-604": "HSU3/4.2.2.4 HSU3/4.2.2.i3 HSU1/2.2.2.3",
+  "G3-609": "HSU3/4.2.2.1",
+  "de-su-30": "HSU3/4.2.1.i4 HSU3/4.2.1.5",
+  "G3-881": "HSU3/4.2.1.i1 HSU3/4.2.2.i1 SU.2.2.k5",
+  "G3-616": "HSU3/4.5.1.2 SU.4.1.k1",
+  "de-su-31": "HSU3/4.5.1.i2 HSU3/4.5.1.3 SU.3.5.2",
+  "G3-625": "HSU3/4.4.1.i1 SU.6.1.k1",
+  "G3-626": "SU.3.1.2 SU.6.2.k1",
+  "de-su-43": "HSU3/4.1.2.1 HSU3/4.1.2.i1 SU.1.2.k1 SU.3.1.3",
+  "G3-605": "HSU3/4.1.2.3 HSU3/4.1.2.i2 SU.1.2.k2",
+  "G3-790": "HSU3/4.1.2.4 HSU3/4.1.2.i3",
+  "de-su-44": "HSU3/4.1.2.5 SU.3.1.k3",
+  "de-su-45": "HSU3/4.2.2.3 HSU3/4.2.2.i2",
+  "G3-882": "SU.1.1.k6 SU.1.1.k5",
+  "G3-589": "SU.3.4.1.1 HSU1/2.3.3.3",
+  "de-su-46": "SU.3.4.1.1 HSU3/4.5.1.4",
+  "de-su-47": "SU.3.4.1.2 SU.3.4.1.1",
+  "de-su-48": "SU.3.4.1.1 HSU1/2.3.3.3",
+  "G3-841": "SU.3.6.1.1 SU.3.6.1.3",
+  "G3-598": "HSU3/4.3.1.2 SU.3.1.k1",
+  "G3-924": "HSU3/4.3.1.2 HSU3/4.3.1.1",
+  "G3-601": "SU.3.1.k2 HSU3/4.3.1.4",
+  "G3-594": "HSU3/4.3.1.5 HSU3/4.3.1.1",
+  "G3-597": "HSU3/4.3.1.6 HSU3/4.3.1.2",
+  "de-su-49": "HSU3/4.3.1.6",
+  "G2-381": "HSU3/4.3.1.i1 HSU3/4.3.1.1",
+  "de-su-50": "HSU3/4.3.1.i3 HSU3/4.3.1.2",
+  "de-su-51": "HSU3/4.3.1.i2 HSU3/4.3.1.5",
+  "G2-592": "SU.3.2.k5 HSU3/4.3.3.2",
+  "de-su-53": "SU.3.5.3.1 HSU3/4.5.1.4 SU.4.1.k3 SU.3.5.3.4",
+  "G3-617": "SU.3.5.3.1 HSU3/4.5.2.3",
+  "G3-627": "SU.3.5.3.2 HSU3/4.5.2.3",
+  "G3-965": "HSU3/4.5.2.2 SU.4.2.k2",
+  "de-su-54": "SU.3.5.3.5 HSU3/4.5.3.i3 HSU3/4.5.3.7 HSU3/4.5.2.4 HSU3/4.5.2.i2 SU.4.2.k3",
+  "de-su-55": "HSU3/4.1.1.4 SU.1.1.k2 SU.3.5.3.3",
+  "G3-623": "HSU3/4.1.1.5 SU.1.1.k1",
+  "G3-789": "HSU3/4.1.1.5 SU.1.1.k1",
+  "G3-898": "HSU3/4.1.1.i2",
+  "G3-798": "SU.6.3.k1 HSU3/4.4.2.1",
+  "G3-799": "HSU3/4.4.2.1 SU.6.3.k1",
+  "G3-628": "HSU3/4.4.2.i1 HSU3/4.4.2.3",
+  "de-su-56": "HSU3/4.4.1.2 HSU3/4.4.1.i2 HSU3/4.4.2.3 SU.6.1.k2",
+  "de-su-57": "HSU3/4.4.2.2 HSU3/4.4.2.1 HSU3/4.4.3.i1",
+  "de-su-58": "HSU3/4.4.3.1 SU.6.3.k2",
+  "G3-954": "SU.2.2.k1",
+  "G3-883": "SU.2.2.k1 SU.2.1.s1",
+  "de-su-59": "HSU3/4.1.2.4 SU.2.1.k1",
+  "G3-804": "SU.2.1.k1 SU.1.3.s1",
+  "G3-610": "HSU3/4.1.1.1 SU.1.1.k1",
+  "G3-813": "HSU3/4.1.1.1 SU.1.1.k1",
+  "G3-877": "HSU3/4.2.2.2 SU.1.1.k5",
+  "G3-815": "HSU3/4.2.1.1 HSU3/4.2.2.2",
+  "G3-969": "SU.1.1.k5 HSU3/4.1.1.1",
+  "G3-875": "SU.2.1.k2 SU.3.2.2.2",
+  "G3-876": "SU.2.1.k2 SU.3.2.2.2",
+  "G3-581": "SU.3.2.k5 HSU3/4.6.2.i4",
+  "G3-582": "SU.3.6.1.2 SU.3.2.k5",
+  "G3-583": "SU.3.2.k5 HSU3/4.5.3.4",
+  "G3-915": "SU.3.2.k5 HSU3/4.3.2.3",
+  "de-su-60": "HSU3/4.6.2.i1 HSU3/4.6.2.3 HSU3/4.6.2.i3 HSU3/4.6.2.2 HSU3/4.6.2.4",
+  "de-su-61": "HSU3/4.6.2.i2 HSU3/4.6.2.1 SU.5.1.k1",
+  "de-su-62": "HSU3/4.6.2.5 HSU3/4.6.2.i4",
+  "G3-921": "HSU3/4.6.2.6 SU.5.1.k2",
+  "de-su-63": "HSU3/4.3.2.7 SU.3.2.k4 HSU3/4.3.2.i3 SU.3.2.k3",
+  "de-su-64": "HSU3/4.3.2.7 SU.3.2.k4",
+  "G3-607": "HSU3/4.3.2.i3 SU.3.2.k4",
+  "de-su-65": "SU.1.1.k2 HSU3/4.3.2.i3",
+  "G2-746": "HSU3/4.6.1.1 HSU3/4.6.1.i1",
+  "de-su-66": "HSU3/4.6.1.2 HSU3/4.6.1.i2 SU.5.2.k2 HSU3/4.4.2.i3 SU.5.2.k3",
+  "de-su-67": "HSU3/4.6.1.i3 HSU3/4.6.1.3 HSU3/4.6.1.4",
+  "de-su-68": "SU.5.2.k1 HSU3/4.6.1.1",
+  "de-su-69": "SU.5.3.k2 HSU3/4.1.1.7 SU.1.3.k3",
+  "G2-777": "HSU3/4.5.2.1 HSU3/4.5.2.i1 SU.4.2.k1 SU.3.1.1.1 HSU3/4.1.1.i5",
+  "G3-591": "HSU3/4.5.2.1 HSU3/4.5.2.i1",
+  "G2-622": "HSU3/4.5.3.2 HSU3/4.5.3.1",
+  "G3-967": "HSU3/4.5.3.1 HSU3/4.5.3.2",
+  "de-su-70": "HSU3/4.5.3.6 SU.4.3.k1",
+  "de-su-71": "HSU3/4.3.1.i6 HSU3/4.3.1.9",
+  "G3-394": "SU.3.2.k5 SU.4.1.k1",
+  "G3-395": "SU.3.2.k5 SU.4.1.k1",
+  "G3-916": "SU.3.2.k5 SU.4.1.k2",
+  "G2-860": "SU.3.2.k5",
+  "de-su-72": "HSU3/4.5.1.1 SU.3.5.1.2 SU.4.1.k1"
+ }
+}

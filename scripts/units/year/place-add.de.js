@@ -31,6 +31,13 @@ for (const u of defs.units) for (const l of u.lessons) all.set(keyOf(l), u.id);
 
 // where the list's new units stand in the year plans: [plan, unit, the unit it follows]
 const PLAN_PLACES = {
+  // C3 math (2026-12-17, lists/de-math-c2-add.json): symbol-free Vorschule story sums after «mehr, weniger, gleich viele»;
+  // converting money and time after Größen und Daten; nets, views and plans after area and perimeter
+  'de-math-c2-add.json': [
+    ['plan-k-math', 'dek-dazu-und-weg', 'dek-mehr-weniger-gleich-viele'],
+    ['plan-2-math', 'de2-zeit-geld-umwandeln', 'de2-groessen-daten'],
+    ['plan-3-math', 'g3-raum-und-form', 'g3-area-perimeter-volume'],
+  ],
   'de-literacy-add.json': [
     ['plan-1-literacy', 'de1-laute-reime-silben', 'de1-umlaute-und-seltene-buchstaben'],
     ['plan-1-literacy', 'de1-lesen-ueben', 'de1-umlaute-und-seltene-buchstaben'],

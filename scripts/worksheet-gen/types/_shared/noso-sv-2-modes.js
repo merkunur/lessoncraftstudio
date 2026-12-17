@@ -382,7 +382,7 @@ MODES.landskap = (lv, rng) => {
     return { html: page(N.part(1, 'Natur eller kultur? Kryssa.'), r.html, N.part(2, 'Stämmer det? Kryssa.'), t.html, fill('Rita en sak från kulturlandskapet runt skolan.'), safe),
       meta: { landskap: r.rows.map((x) => x.text), meningar: t.rows.map((x) => x[0]) }, extraPages: [tp('Natur- och kulturlandskapet', [facit(r.key + ' · ' + t.key), ...T])] };
   }
-  const r = s(4, { rowH: 60, figSize: 52 });
+  const r = s(4, { rowH: 60, figSize: 52, min: b.LANDSKAP.min || 2 });
   const t = tfPart(rng, b.LANDSKAP_SANT, 3);
   return { html: page(N.part(1, 'Natur eller kultur? Kryssa.'), r.html, N.part(2, 'Stämmer det? Kryssa.'), t.html, N.part(3, 'Skriv två saker i kulturlandskapet runt skolan.'), lines(2), safe),
     meta: { landskap: r.rows.map((x) => x.text), meningar: t.rows.map((x) => x[0]) }, extraPages: [tp('Natur- och kulturlandskapet', [facit(r.key + ' · ' + t.key), ...T])] };

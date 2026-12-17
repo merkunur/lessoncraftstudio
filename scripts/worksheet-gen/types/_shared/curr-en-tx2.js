@@ -117,8 +117,12 @@ function sortPart(B, pool, n, g, rng, st) {
   const S = B[pool], k = S.cols.length;
   let cards = null;
   for (let t = 0; t < 400 && !cards; t++) {
-    const counts = Array(k).fill(Math.floor(n / k));
-    rng.shuffle([...Array(k).keys()]).slice(0, n - counts.reduce((a, b) => a + b, 0)).forEach((i) => counts[i]++);
+    let counts;
+    // S.free (a German bank, 2026-12-17): two groups may also stand 3:1, else four cards only ever come as ABBA / BAAB
+    if (S.free && k === 2 && n >= 4) { const a = rng.int(1, n - 1); counts = [a, n - a]; } else {
+      counts = Array(k).fill(Math.floor(n / k));
+      rng.shuffle([...Array(k).keys()]).slice(0, n - counts.reduce((a, b) => a + b, 0)).forEach((i) => counts[i]++);
+    }
     const pick = [];
     let ok = true;
     S.cols.forEach((c, ci) => { const av = S.cards.filter((x) => x.c === ci && !st.used.has(x.t)); if (av.length < counts[ci]) ok = false; else pick.push(...take(rng, av, counts[ci])); });
@@ -369,7 +373,8 @@ function timelineQs(Tl, forms, rng) {
       const others = ev.filter((x) => x.y !== e.y).map((x) => String(x.y));
       out.push({ form: f, s: `In what year did this happen: “${e.l}”?`, right: String(e.y), wrong: take(rng, [...new Set(others)], 2) });
     } else if (f === 'apart') {
-      const [a, b] = take(rng, ev, 2).sort((p, q) => p.y - q.y);
+      // a list with apartMax (the German Klasse-2 twin G2-912): only two events a child can count apart on the ruler
+      const [a, b] = Tl.apartMax ? rng.pick(ev.flatMap((p, i) => ev.slice(i + 1).map((q) => [p, q])).filter(([p, q]) => Math.abs(p.y - q.y) <= Tl.apartMax)).slice().sort((p, q) => p.y - q.y) : take(rng, ev, 2).sort((p, q) => p.y - q.y);
       const d = b.y - a.y;
       const pool = [...new Set([d + 10, d - 10 > 0 ? d - 10 : d + 20, d + 1, d + 5].filter((v) => v > 0 && v !== d))];
       out.push({ form: f, s: `How many years after “${a.l}” did this happen: “${b.l}”?`, right: `${d} years`, wrong: take(rng, pool, 2).map((v) => `${v} years`) });
@@ -575,10 +580,20 @@ function voteCounts(rng, k) {
   }
   return [9, 6, 4].slice(0, k);
 }
+/** halfMix (the German Klasse-2 page G2-826): the winner has more than half of the votes on about half the copies */
+function voteCountsMix(rng, k) {
+  const want = rng.int(0, 1) === 1;
+  for (let t = 0; t < 2000; t++) {
+    const c = voteCounts(rng, k);
+    const total = c.reduce((a, b) => a + b, 0);
+    if ((2 * Math.max(...c) > total) === want) return c;
+  }
+  return want ? [12, 3, 2].slice(0, k) : [9, 6, 4].slice(0, k);
+}
 function votePart(B, pool, lv, g, rng, ctx, st) {
   const V = B[pool];
   const P = byCopy(V.polls, ctx);
-  const counts = voteCounts(rng, P.choices.length);
+  const counts = V.halfMix ? voteCountsMix(rng, P.choices.length) : voteCounts(rng, P.choices.length);
   const ch = P.choices.map((c, i) => ({ c, n: counts[i] }));
   const total = counts.reduce((a, b) => a + b, 0);
   const max = Math.max(...counts), min = Math.min(...counts);

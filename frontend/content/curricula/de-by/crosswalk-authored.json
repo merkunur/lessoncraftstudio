@@ -5,10 +5,10 @@
    "rows": [
     {
      "id": "M1/2.2.1.1",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "The expectation asks for the 'Lagebegriffe links/rechts, neben, zwischen, oben/unten ... auf/unter' to describe where things are. The pre-school sheets practise the same words on pictures before the child has to describe positions 'im Raum' himself; inside/outside is not in the list. M1/2.2.1.1: The child uses on, under, beside, left, right, above, below, in front of and behind to describe where things are.",
+   "why": "The expectation asks for the 'Lagebegriffe links/rechts, neben, zwischen, oben/unten ... auf/unter' to describe where things are. The pre-school sheets practise the same words on pictures before the child has to describe positions 'im Raum' himself; inside/outside is not in the list. M1/2.2.1.1: The child uses on, under, beside, left, right, above, below, in front of and behind to describe where things are. M1/2.2.1.1 belongs to a higher grade band than this grade-K page, so the row prepares it.",
    "review": "author-math"
   },
   "K:scene-search": {
@@ -137,10 +137,10 @@
    "rows": [
     {
      "id": "M1/2.1.1.7",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "'schreiben Ziffern und Zahlen deutlich': tracing and writing 0–9 and 11–20 is the first step; the tidy notation in calculations and tables that the wording also asks comes later. M1/2.1.1.7: In de1-zahlen-bis-10 the child traces and writes each numeral in its correct, clear form.",
+   "why": "'schreiben Ziffern und Zahlen deutlich': tracing and writing 0–9 and 11–20 is the first step; the tidy notation in calculations and tables that the wording also asks comes later. M1/2.1.1.7: In de1-zahlen-bis-10 the child traces and writes each numeral in its correct, clear form. M1/2.1.1.7 belongs to a higher grade band than this grade-K page, so the row prepares it.",
    "review": "author-math"
   },
   "K:colour-by-number": {
@@ -1701,14 +1701,14 @@
     },
     {
      "id": "M1/2.1.2.4",
-     "rel": "teaches"
+     "rel": "extends"
     },
     {
      "id": "M1/2.1.2.3",
      "rel": "teaches"
     }
    ],
-   "why": "All tables from memory is 'Zahlensätze des kleinen Einmaleins ... automatisiert' (M3/4). Deriving a fact from a neighbour is 'nutzen die Kernaufgaben ... zur Lösung weiterer Aufgaben', and the tables of 2, 5, 10 and the squares are the Kernaufgaben of M1/2. [pages-review de.review.json, M1/2.1.2.4 prepares] Die Stunde übt die Kernaufgaben der 2er- und 5er-Reihe selbst; das Ableiten weiterer Einmaleinsaufgaben aus den Kernaufgaben, um das es hier geht, findet nicht statt. [pages-review de.review.json, M3/4.1.2.1 prepares] Die 2er- und 5er-Reihe sind die Kernaufgaben aus Jahrgangsstufe 2; hier geht es um das automatisierte Beherrschen aller Einmaleinssätze und ihrer Umkehrungen. M1/2.1.2.4: The child derives unknown facts from the core facts beside them (9 · 8 from 10 · 8): using the Kernaufgaben.",
+   "why": "All tables from memory is 'Zahlensätze des kleinen Einmaleins ... automatisiert' (M3/4). Deriving a fact from a neighbour is 'nutzen die Kernaufgaben ... zur Lösung weiterer Aufgaben', and the tables of 2, 5, 10 and the squares are the Kernaufgaben of M1/2. [pages-review de.review.json, M1/2.1.2.4 prepares] Die Stunde übt die Kernaufgaben der 2er- und 5er-Reihe selbst; das Ableiten weiterer Einmaleinsaufgaben aus den Kernaufgaben, um das es hier geht, findet nicht statt. [pages-review de.review.json, M3/4.1.2.1 prepares] Die 2er- und 5er-Reihe sind die Kernaufgaben aus Jahrgangsstufe 2; hier geht es um das automatisierte Beherrschen aller Einmaleinssätze und ihrer Umkehrungen. M1/2.1.2.4: The child derives unknown facts from the core facts beside them (9 · 8 from 10 · 8): using the Kernaufgaben. M1/2.1.2.4 belongs to a lower grade band than this grade-3 page, which goes beyond it, so the row extends it.",
    "review": "author-math",
    "was": {
     "rows": [
@@ -3017,14 +3017,14 @@
     },
     {
      "id": "D3/4.4.4.d.1",
-     "rel": "teaches"
+     "rel": "prepares"
     },
     {
      "id": "D3/4.4.3.4",
      "rel": "prepares"
     }
    ],
-   "why": "'nutzen Zusammensetzungen als Mittel der Wortbildung (z. B. Zusammensetzungen aus Nomen)' is 1/2. The joining letter is 3/4: 'schreiben Wortzusammensetzungen mit Fugenelement richtig', as is describing the rule for article and word class. D3/4.4.4.d.1: The German pages build and split compound words with the joining letter (Fugen-s), which is spelling compounds with a Fugenelement.",
+   "why": "'nutzen Zusammensetzungen als Mittel der Wortbildung (z. B. Zusammensetzungen aus Nomen)' is 1/2. The joining letter is 3/4: 'schreiben Wortzusammensetzungen mit Fugenelement richtig', as is describing the rule for article and word class. D3/4.4.4.d.1: The German pages build and split compound words with the joining letter (Fugen-s), which is spelling compounds with a Fugenelement. D3/4.4.4.d.1 belongs to a higher grade band than this grade-2 page, so the row prepares it.",
    "review": "author-rest"
   },
   "2:root-words": {
@@ -4596,10 +4596,10 @@
     },
     {
      "id": "D1/2.2.4.4",
-     "rel": "teaches"
+     "rel": "extends"
     }
    ],
-   "why": "Children put themselves in Lotta's place, name her feelings and thoughts with text evidence and (harder sheet) write her a letter: 'beschreiben eine Figur ... nach ... ihrem Handeln ... und nehmen ihre Sichtweise ein'. D1/2.2.4.4: The child describes a story character by its traits and feelings and what it does.",
+   "why": "Children put themselves in Lotta's place, name her feelings and thoughts with text evidence and (harder sheet) write her a letter: 'beschreiben eine Figur ... nach ... ihrem Handeln ... und nehmen ihre Sichtweise ein'. D1/2.2.4.4: The child describes a story character by its traits and feelings and what it does. D1/2.2.4.4 belongs to a lower grade band than this grade-3 page, which goes beyond it, so the row extends it.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:story-discussion": {
@@ -6533,10 +6533,10 @@
     },
     {
      "id": "M1/2.1.3.6",
-     "rel": "teaches"
+     "rel": "extends"
     }
    ],
-   "why": "«bestimmen die Anzahl der verschiedenen Möglichkeiten bei einfachen kombinatorischen Aufgabenstellungen (z. B. mögliche Kombinationen von 3 T-Shirts, 3 Hosen …) … und stellen Ergebnisse strukturiert dar (z. B. in Baumdiagrammen … oder in Tabellen)». M1/2.1.3.6: The child finds every combination (outfits, ice-cream scoops) by trying and shows them in a table or tree.",
+   "why": "«bestimmen die Anzahl der verschiedenen Möglichkeiten bei einfachen kombinatorischen Aufgabenstellungen (z. B. mögliche Kombinationen von 3 T-Shirts, 3 Hosen …) … und stellen Ergebnisse strukturiert dar (z. B. in Baumdiagrammen … oder in Tabellen)». M1/2.1.3.6: The child finds every combination (outfits, ice-cream scoops) by trying and shows them in a table or tree. M1/2.1.3.6 belongs to a lower grade band than this grade-3 page, which goes beyond it, so the row extends it.",
    "review": "year-design 2026-11-26"
   },
   "K:compare-capacity": {
@@ -6832,14 +6832,14 @@
     },
     {
      "id": "D3/4.2.2.5",
-     "rel": "teaches"
+     "rel": "prepares"
     },
     {
      "id": "D3/4.2.2.6",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "Lesetandem with four rules, recording words read per minute after each round: practice 'mit einem Lesepartner' to raise fluency (D1/2.2.2.4), reading correctly at a suitable pace (D1/2.2.2.1), and tracking 'Wie genau und flüssig lese ich?' (D1/2.1.4.5). D3/4.2.2.5: In the reading tandem the child rereads a text, a partner coaches and the words per minute are counted: training speed and accuracy with feedback. D3/4.2.2.6: The child records the words read per minute and sees its reading grow: making progress in fluency visible.",
+   "why": "Lesetandem with four rules, recording words read per minute after each round: practice 'mit einem Lesepartner' to raise fluency (D1/2.2.2.4), reading correctly at a suitable pace (D1/2.2.2.1), and tracking 'Wie genau und flüssig lese ich?' (D1/2.1.4.5). D3/4.2.2.5: In the reading tandem the child rereads a text, a partner coaches and the words per minute are counted: training speed and accuracy with feedback. D3/4.2.2.6: The child records the words read per minute and sees its reading grow: making progress in fluency visible. D3/4.2.2.5 and D3/4.2.2.6 belong to a higher grade band than this grade-2 page, so the row prepares them.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:ask-to-clarify": {
@@ -6904,10 +6904,10 @@
     },
     {
      "id": "D3/4.1.1.4",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "Children decide whether short sentences are spoken loud/quiet, fast/slow, happy/sad/anxious, try them with a partner and hear the change: emphasis and clear speaking (D1/2.1.2.3), expressing feelings 'durch Worte, Stimme' (D1/2.1.5.2); the conscious control of 'Lautstärke, Tempo und Satzmelodie' is the 3/4 line. [pages-review de.review-new-2026-12-09.json, D1/2.1.5.2 prepares] „So klingt meine Stimme“ varies voice on short sentences; „gestalten eine Rolle im medialen Spiel (z. B. Hand- oder Fingerpuppen …) oder im personalen Spiel“ needs a role, which the lesson does not have. D3/4.1.1.4: The child says a sentence loud or soft, fast or slow, glad or sad and describes how the voice changes what the listener understands.",
+   "why": "Children decide whether short sentences are spoken loud/quiet, fast/slow, happy/sad/anxious, try them with a partner and hear the change: emphasis and clear speaking (D1/2.1.2.3), expressing feelings 'durch Worte, Stimme' (D1/2.1.5.2); the conscious control of 'Lautstärke, Tempo und Satzmelodie' is the 3/4 line. [pages-review de.review-new-2026-12-09.json, D1/2.1.5.2 prepares] „So klingt meine Stimme“ varies voice on short sentences; „gestalten eine Rolle im medialen Spiel (z. B. Hand- oder Fingerpuppen …) oder im personalen Spiel“ needs a role, which the lesson does not have. D3/4.1.1.4: The child says a sentence loud or soft, fast or slow, glad or sad and describes how the voice changes what the listener understands. D3/4.1.1.4 belongs to a higher grade band than this grade-2 page, so the row prepares it.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09",
    "was": {
     "rows": [
@@ -6988,10 +6988,10 @@
     },
     {
      "id": "D3/4.2.1.10",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "On a library plan and in the real library children find the shelf with the right theme sign and read the lending rules: 'finden gezielt Medien (... zu bestimmten Themen), indem sie vorhandene Ordnungsprinzipien kennen und nutzen'; using Signaturen/Symbole in a regional library is the 3/4 step. D3/4.2.1.10: The child finds its way by the library plan and shelf signs and finds books by topic: using signatures, symbols and colour codes.",
+   "why": "On a library plan and in the real library children find the shelf with the right theme sign and read the lending rules: 'finden gezielt Medien (... zu bestimmten Themen), indem sie vorhandene Ordnungsprinzipien kennen und nutzen'; using Signaturen/Symbole in a regional library is the 3/4 step. D3/4.2.1.10: The child finds its way by the library plan and shelf signs and finds books by topic: using signatures, symbols and colour codes. D3/4.2.1.10 belongs to a higher grade band than this grade-2 page, so the row prepares it.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:book-profile": {
@@ -7385,14 +7385,14 @@
     },
     {
      "id": "D1/2.3.3.1",
-     "rel": "teaches"
+     "rel": "extends"
     },
     {
      "id": "D1/2.3.3.2",
-     "rel": "teaches"
+     "rel": "extends"
     }
    ],
-   "why": "Checking another child's draft with a checklist and writing a tip; a Schreibkonferenz that praises first then gives tips, and the author decides what to change: giving concrete suggestions 'und heben dabei die Stärken ... hervor', and taking them up with a revision aim. D1/2.3.3.1: In the writing conference the child gives helpful feedback that starts with what works in the text. D1/2.3.3.2: In the writing conference the child gives the author one concrete tip for the draft.",
+   "why": "Checking another child's draft with a checklist and writing a tip; a Schreibkonferenz that praises first then gives tips, and the author decides what to change: giving concrete suggestions 'und heben dabei die Stärken ... hervor', and taking them up with a revision aim. D1/2.3.3.1: In the writing conference the child gives helpful feedback that starts with what works in the text. D1/2.3.3.2: In the writing conference the child gives the author one concrete tip for the draft. D1/2.3.3.1 and D1/2.3.3.2 belong to a lower grade band than this grade-3 page, which goes beyond them, so the row extends them.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:final-copy": {
@@ -7407,10 +7407,10 @@
     },
     {
      "id": "D1/2.3.3.6",
-     "rel": "teaches"
+     "rel": "extends"
     }
    ],
-   "why": "Reinschrift rules: margin, centred heading, indented paragraphs, neat writing: 'gestalten ihren fertigen Text ansprechend ... (z. B. indem sie Absätze schaffen ...)' and 'gestalten Texte zweckmäßig, übersichtlich'. D1/2.3.3.6: The child writes a clean fair copy with title, margin and paragraphs, ready to be published.",
+   "why": "Reinschrift rules: margin, centred heading, indented paragraphs, neat writing: 'gestalten ihren fertigen Text ansprechend ... (z. B. indem sie Absätze schaffen ...)' and 'gestalten Texte zweckmäßig, übersichtlich'. D1/2.3.3.6: The child writes a clean fair copy with title, margin and paragraphs, ready to be published. D1/2.3.3.6 belongs to a lower grade band than this grade-3 page, which goes beyond it, so the row extends it.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:write-a-report": {
@@ -7461,14 +7461,14 @@
     },
     {
      "id": "D1/2.4.2.1",
-     "rel": "teaches"
+     "rel": "extends"
     },
     {
      "id": "D3/4.1.2.5",
      "rel": "teaches"
     }
    ],
-   "why": "Comparing how a child tells about sports day ('äh', 'halt', 'und dann') with the written report and recasting spoken sentences in report language: 'beschreiben und vergleichen Aspekte konzeptioneller Mündlichkeit ... und konzeptioneller Schriftlichkeit'. D1/2.4.2.1: The child sorts words one only says from words for a written text and rewrites spoken sentences: everyday versus school language in words and sentences. D3/4.1.2.5: The child tells spoken everyday words from written standard ones and rewrites spoken sentences in standard written German.",
+   "why": "Comparing how a child tells about sports day ('äh', 'halt', 'und dann') with the written report and recasting spoken sentences in report language: 'beschreiben und vergleichen Aspekte konzeptioneller Mündlichkeit ... und konzeptioneller Schriftlichkeit'. D1/2.4.2.1: The child sorts words one only says from words for a written text and rewrites spoken sentences: everyday versus school language in words and sentences. D3/4.1.2.5: The child tells spoken everyday words from written standard ones and rewrites spoken sentences in standard written German. D1/2.4.2.1 belongs to a lower grade band than this grade-3 page, which goes beyond it, so the row extends it.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:prior-knowledge": {
@@ -7483,14 +7483,14 @@
     },
     {
      "id": "D1/2.2.3.2",
-     "rel": "teaches"
+     "rel": "extends"
     },
     {
      "id": "D1/2.2.4.2",
-     "rel": "teaches"
+     "rel": "extends"
     }
    ],
-   "why": "Before reading: heading and pictures, a reading goal, what they think they know; after reading: checking what the text really says (KWL): 'benennen ihr Vorwissen ... und formulieren entsprechende Erwartungen und Fragen' and 'belegen am Text, ob ihre Erwartungen zutreffen ... welche Informationen für sie neu sind'. D1/2.2.3.2: Before reading the child uses the title and pictures to set a goal and notes what it already knows about the topic. D1/2.2.4.2: After reading the child checks what the text says against what it noted it knew: comparing new information with prior knowledge.",
+   "why": "Before reading: heading and pictures, a reading goal, what they think they know; after reading: checking what the text really says (KWL): 'benennen ihr Vorwissen ... und formulieren entsprechende Erwartungen und Fragen' and 'belegen am Text, ob ihre Erwartungen zutreffen ... welche Informationen für sie neu sind'. D1/2.2.3.2: Before reading the child uses the title and pictures to set a goal and notes what it already knows about the topic. D1/2.2.4.2: After reading the child checks what the text says against what it noted it knew: comparing new information with prior knowledge. D1/2.2.3.2 and D1/2.2.4.2 belong to a lower grade band than this grade-3 page, which goes beyond them, so the row extends them.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:mark-key-words": {
@@ -7505,10 +7505,10 @@
     },
     {
      "id": "D1/2.2.3.5",
-     "rel": "teaches"
+     "rel": "extends"
     }
    ],
-   "why": "Circling only the key words that answer the reading goal, finding the paragraph, underlining unknown words and explaining them at the margin: 'markieren beim Lesen Wörter ..., die zentrale Information enthalten, machen ggf. Randnotizen' and 'klären Wörter ..., die ihr Leseverständnis behindern'. D1/2.2.3.5: While reading the child marks the words it does not know and then clears them up.",
+   "why": "Circling only the key words that answer the reading goal, finding the paragraph, underlining unknown words and explaining them at the margin: 'markieren beim Lesen Wörter ..., die zentrale Information enthalten, machen ggf. Randnotizen' and 'klären Wörter ..., die ihr Leseverständnis behindern'. D1/2.2.3.5: While reading the child marks the words it does not know and then clears them up. D1/2.2.3.5 belongs to a lower grade band than this grade-3 page, which goes beyond it, so the row extends it.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:text-purposes": {
@@ -7533,10 +7533,10 @@
     },
     {
      "id": "D1/2.2.3.11",
-     "rel": "teaches"
+     "rel": "extends"
     }
    ],
-   "why": "Six sources (children's encyclopedia, Sachbuch, children's search engine, magazine, radio, an expert) matched to questions with a reason, then a question looked up and the source named: choosing media by 'Eignung für sachliche Information' and using research strategies to find information. D1/2.2.3.11: The child chooses the source that answers a question (children's encyclopaedia, non-fiction book, timetable), looks the answer up and names the source.",
+   "why": "Six sources (children's encyclopedia, Sachbuch, children's search engine, magazine, radio, an expert) matched to questions with a reason, then a question looked up and the source named: choosing media by 'Eignung für sachliche Information' and using research strategies to find information. D1/2.2.3.11: The child chooses the source that answers a question (children's encyclopaedia, non-fiction book, timetable), looks the answer up and names the source. D1/2.2.3.11 belongs to a lower grade band than this grade-3 page, which goes beyond it, so the row extends it.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:choose-a-book": {
@@ -7612,9 +7612,13 @@
     {
      "id": "D3/4.1.2.2",
      "rel": "teaches"
+    },
+    {
+     "id": "D3/4.1.1.4",
+     "rel": "teaches"
     }
    ],
-   "why": "Marking pauses, stress, rising voice and louder/softer, practising three times with a partner who ticks: 'zeigen beim geübten Lesevortrag ihr Verständnis durch gezielte Variation in Tempo, Lautstärke und sinnunterstützende Betonung' and feedback to others on reading. D3/4.1.2.2: The child marks pauses, stressed words, rising voice and loud and soft in a text and practises it: volume, pace and melody when presenting.",
+   "why": "Marking pauses, stress, rising voice and louder/softer, practising three times with a partner who ticks: 'zeigen beim geübten Lesevortrag ihr Verständnis durch gezielte Variation in Tempo, Lautstärke und sinnunterstützende Betonung' and feedback to others on reading. D3/4.1.2.2: The child marks pauses, stressed words, rising voice and loud and soft in a text and practises it: volume, pace and melody when presenting. D3/4.1.1.4: the reading marks for pauses, stressed words and the voice going up show 'wie die stimmliche und gestische Gestaltung von Sprache das Verstehen unterstützt (z. B. Pausen ...)'.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:read-aloud-to-an-audience": {
@@ -7651,14 +7655,14 @@
     },
     {
      "id": "D1/2.1.5.3",
-     "rel": "teaches"
+     "rel": "extends"
     },
     {
      "id": "D1/2.2.4.8",
-     "rel": "teaches"
+     "rel": "extends"
     }
    ],
-   "why": "Groups build Standbilder to short scenes, showing feelings with face and posture, and the audience says who is who, what they feel and what happens next: interpreting a role 'durch ... Körperhaltung, Gestik und Mimik', observers describing the effect, and a text turned into 'szenische Darstellung'. D1/2.1.5.3: The child shows a scene with face and posture in a freeze frame: presenting a scene through gesture and mime. D1/2.2.4.8: The child turns a scene it has read into a freeze frame with a thought for each character: a scenic form of its reading impression.",
+   "why": "Groups build Standbilder to short scenes, showing feelings with face and posture, and the audience says who is who, what they feel and what happens next: interpreting a role 'durch ... Körperhaltung, Gestik und Mimik', observers describing the effect, and a text turned into 'szenische Darstellung'. D1/2.1.5.3: The child shows a scene with face and posture in a freeze frame: presenting a scene through gesture and mime. D1/2.2.4.8: The child turns a scene it has read into a freeze frame with a thought for each character: a scenic form of its reading impression. D1/2.1.5.3 and D1/2.2.4.8 belong to a lower grade band than this grade-3 page, which goes beyond them, so the row extends them.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:perform-a-play": {
@@ -7687,14 +7691,14 @@
     },
     {
      "id": "D1/2.1.4.7",
-     "rel": "teaches"
+     "rel": "extends"
     },
     {
      "id": "D3/4.1.4.7",
      "rel": "teaches"
     }
    ],
-   "why": "On a learning map of six islands children rate themselves and write what they are proud of, what helped and what they still want to practise: 'bewerten ... ihren eigenen Lernstand, setzen sich aufgrund dieser Einschätzung selbst ... Ziele' and 'beschreiben Lernerfahrungen und Lernfortschritte'. D1/2.1.4.7: The learning map has the child mark what it can do well and what it still practises and tell others about it: judging its learning and naming its progress. D3/4.1.4.7: The child looks back on the year with a learning map against what it set out to learn and judges its success.",
+   "why": "On a learning map of six islands children rate themselves and write what they are proud of, what helped and what they still want to practise: 'bewerten ... ihren eigenen Lernstand, setzen sich aufgrund dieser Einschätzung selbst ... Ziele' and 'beschreiben Lernerfahrungen und Lernfortschritte'. D1/2.1.4.7: The learning map has the child mark what it can do well and what it still practises and tell others about it: judging its learning and naming its progress. D3/4.1.4.7: The child looks back on the year with a learning map against what it set out to learn and judges its success. D1/2.1.4.7 belongs to a lower grade band than this grade-3 page, which goes beyond it, so the row extends it.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "1:be-seen-in-the-dark": {
@@ -9923,11 +9927,11 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
   },
   "K:rhyme-and-beat-in-poems": {
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page. D1/2.2.4.7: The child claps the beat of a poem and finds its rhymes: reading poems rhythmically.",
+   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page. D1/2.2.4.7: The child claps the beat of a poem and finds its rhymes: reading poems rhythmically. D1/2.2.4.7 belongs to a higher grade band than this grade-K page, so the row prepares it.",
    "rows": [
     {
      "id": "D1/2.2.4.7",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ]
   },
@@ -10986,6 +10990,1259 @@
     }
    ],
    "why": "HSU1/2.3.1.1: Telling bird, hare, fox, cat and deer from the shape of their prints prepares identifying native animals with picture-based keys."
+  },
+  "1:pictures-numbers-letters": {
+   "none": "LehrplanPLUS Deutsch 1/2 has no line on telling signs, letters and digits apart",
+   "why": "I searched for Zeichen, Buchstabe and Schrift; the first lines begin with reading and writing words, not with the idea of a writing system."
+  },
+  "1:sit-and-hold-the-pencil": {
+   "rows": [
+    {
+     "id": "D1/2.3.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.3.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D1/2.3.1.5: 'passen Körper-, Stift- und Handhaltung sowie Lage der Arbeitsmaterialien ... der dominanten Schreibhand an'. Clear, sure writing (D1/2.3.1.1) is prepared."
+  },
+  "2:ask-and-write-story-problems": {
+   "rows": [
+    {
+     "id": "M1/2.1.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "M1/2.1.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M1/2.1.3.1 and M1/2.1.3.2: questions to a picture or story and the calculation that fits: 'entnehmen relevante Informationen aus alltagsnahen Quellen ... und formulieren dazu mathematische Fragestellungen', 'zeigen Zusammenhänge zwischen einfachen Sachsituationen und den entsprechenden Rechenoperationen auf'."
+  },
+  "2:benchmark-quantities": {
+   "rows": [
+    {
+     "id": "M1/2.3.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "M1/2.3.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M1/2.3.3.3 and M1/2.3.2.1: 'überprüfen ... die Plausibilität der Lösung von Sachproblemen mit Größen (z. B. Kann es sein, dass ein Eis 40 € kostet?)' and 'schätzen Größen unter Verwendung von ... Bezugsgrößen aus ihrer Erfahrungswelt'."
+  },
+  "2:body-language-and-views": {
+   "rows": [
+    {
+     "id": "D1/2.1.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.4.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D1/2.1.2.1: 'begründen ihre Meinung'. Gestures and faces as a cause of good understanding (D3/4.4.1.2) are prepared."
+  },
+  "2:clean-air": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.3.3.i2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU1/2.3.3.2 and HSU1/2.3.3.i2: actions that dirty the air and those that keep it clean, and why clean air matters: 'erklären die Bedeutung von Luft als natürlicher Lebensgrundlage und beschreiben, was verantwortungsbewusstes Handeln im Umgang damit ausmacht', content 'Luftverschmutzung'."
+  },
+  "2:convert-money-time-units": {
+   "rows": [
+    {
+     "id": "M1/2.3.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "M1/2.3.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M1/2.3.1.4 and M1/2.3.2.2: euros and cents in mixed notation (9 € 30 ct), hours and minutes, and amounts compared: 'verwenden Abkürzungen ... (h und min, € und ct) ... in gemischter Schreibweise', 'vergleichen und ordnen Geldbeträge ... und Zeitspannen'."
+  },
+  "2:cube-buildings-plans": {
+   "rows": [
+    {
+     "id": "M3/4.2.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M3/4.2.1.3: building and plan put in relation both ways, a year ahead of the Jahrgangsstufe-3/4 band: 'stellen zwischen zwei- und dreidimensionalen Darstellungen von räumlichen Gebilden (z. B. Würfelgebäude ...) Beziehungen her'. M3/4.2.1.3 is a Klasse-3/4 line and this is a grade-2 page, so the row prepares it."
+  },
+  "2:describe-precisely-with-adjectives": {
+   "rows": [
+    {
+     "id": "D1/2.4.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D1/2.4.3.6: 'nutzen Adjektive, um genau zu beschreiben ... (z. B. ... das blaue Haus, das neue blaue Haus)'."
+  },
+  "2:draw-shapes-on-grid": {
+   "rows": [
+    {
+     "id": "M1/2.2.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "M1/2.2.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "M1/2.2.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M1/2.2.3.1, M1/2.2.4.1 and M1/2.2.4.2: 'zeichnen ebene Figuren frei und mit Lineal in Gitternetzen', a pattern of triangles, squares and circles continued and described: 'geometrische Muster aus ebenen Figuren', 'Gesetzmäßigkeiten ... in geometrischen Mustern ... setzen diese fort'."
+  },
+  "2:hear-r-after-vowel": {
+   "rows": [
+    {
+     "id": "D1/2.4.4.a.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D1/2.4.4.a.6: 'überprüfen durch genaues Lautieren und Hören die richtige Schreibung bei <r> nach Vokal (z. B. packen – parken ...)'."
+  },
+  "2:lines-parallel-perpendicular": {
+   "rows": [
+    {
+     "id": "M3/4.2.2.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "M3/4.2.2.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "M1/2.2.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M3/4.2.2.1: the right angle found with a folded paper angle: 'verwenden zutreffend den Begriff rechter Winkel'. Drawing with the Geodreieck (M3/4.2.2.5) and lines in the grid (M1/2.2.3.1) are prepared. M3/4.2.2.1 is a Klasse-3/4 line and this is a grade-2 page, so the row prepares it."
+  },
+  "2:math-vocabulary": {
+   "rows": [
+    {
+     "id": "M1/2.1.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "M1/2.1.2.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "M3/4.1.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M1/2.1.2.1: the child circles which calculation fits a story and names it with the right word: 'ordnen den vier Grundrechenarten jeweils verschiedene Handlungen und Sachsituationen zu'. Turnaround and inverse tasks (M1/2.1.2.5) and the Klasse-3 terms (M3/4.1.2.2) are prepared."
+  },
+  "2:observe-guess-conclude": {
+   "rows": [
+    {
+     "id": "D1/2.1.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.1.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D1/2.1.4.1 and D3/4.1.4.1: 'Ich vermute …, weil …' and at level 3 'Ich beobachte …, ich schließe …': 'äußern sich ... zu ihren eigenen Beobachtungen und Vermutungen und nutzen dazu vorgegebene Formulierungen', 'beschreiben mittels bekannter Formulierungen ... einzelne Schritte beim ... Problemlösen'. D3/4.1.4.1 is a Klasse-3/4 line and this is a grade-2 page, so the row prepares it."
+  },
+  "2:operative-packets": {
+   "rows": [
+    {
+     "id": "M1/2.1.2.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M1/2.1.2.7: Entdeckerpäckchen are rows of tasks with a constant change; the child continues them and describes the pattern: 'erkennen, beschreiben und entwickeln arithmetische Muster (z. B. fortgesetzte Addition einer Zahl, gleich- und gegensinniges Verändern)'."
+  },
+  "2:play-a-character": {
+   "rows": [
+    {
+     "id": "D1/2.1.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.1.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.1.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.1.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.2.4.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D1/2.1.5.1, .5.2 and .5.4: 'benennen zentrale Merkmale ... einer Figur, ... versetzen sich in diese Rolle', 'gestalten eine Rolle im medialen Spiel (z. B. Hand- oder Fingerpuppen, Schattenspiel) ... Gefühle ... auszudrücken', 'beobachten andere im szenischen Spiel, benennen persönliche Eindrücke'. D1/2.1.5.3 and D1/2.2.4.8: a character from a story played with a fitting voice, gesture and feeling: 'stellen eine Szene (z. B. aus einem literarischen Text ...) gestisch, mimisch und darstellend dar' and 'setzen ihre Leseeindrücke in andere künstlerische Ausdrucksformen um (z. B. ... szenische)'."
+  },
+  "2:read-a-kids-web-page": {
+   "rows": [
+    {
+     "id": "D1/2.2.3.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.3.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D1/2.2.3.11: questions answered from a Kinderlexikon page: 'recherchieren in Medien (z. B. Kinderlexika ...) gezielt Informationen'. The search box prepares the Kindersuchmaschine of D3/4.2.3.9."
+  },
+  "2:routes-on-a-plan": {
+   "rows": [
+    {
+     "id": "M1/2.2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M1/2.2.1.2: the child follows a route by an instruction (2 nach rechts, 3 nach oben) and describes a route with direction and number of squares: 'beschreiben nachvollziehbar den Verlauf von Wegen ... und verfolgen Wege nach Anweisung ... in ihrer Vorstellung'."
+  },
+  "2:thermometer-celsius": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.3.3.i3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU1/2.3.3.3 and HSU1/2.3.3.i3: a week of readings recorded and ordered, including below zero: 'untersuchen mit einfachen Messgeräten Wettererscheinungen, dokumentieren diese', content 'Wettererscheinungen und ihre Messung'."
+  },
+  "2:times-table-strategies": {
+   "rows": [
+    {
+     "id": "M1/2.1.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M1/2.1.2.4 is this page: 'nutzen die Kernaufgaben des kleinen Einmaleins (Einmaleinssätze mit 1, 2, 5, 10 ...) zur Lösung weiterer Aufgaben'."
+  },
+  "2:views-of-objects": {
+   "rows": [
+    {
+     "id": "M1/2.2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M1/2.2.1.3: the child takes the place of each child at the table and matches the views: 'nehmen praktisch und in der Vorstellung verschiedene Perspektiven ein, um Ansichten ... (von vorne, von hinten, von links, von rechts, von oben) zu beschreiben'."
+  },
+  "3:animals-in-water": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.1.i2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.3.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.3.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU3/4.3.1.i2, HSU3/4.3.1.5 and HSU3/4.3.1.2: gills, lungs, first gills then lungs, where eggs are laid, and the dragonfly's life in order: 'typische Merkmale ... aus den Lebensräumen ... Gewässer (z. B. Atmungsorgane, Fortpflanzung)', 'beschreiben die Entwicklung einer ausgewählten Tierart über verschiedene Stadien'."
+  },
+  "3:bridge-types": {
+   "rows": [
+    {
+     "id": "HSU3/4.6.2.i1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.6.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.6.2.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "HSU3/4.6.2.i3",
+     "rel": "prepares"
+    },
+    {
+     "id": "HSU3/4.6.2.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "HSU3/4.6.2.i1 and HSU3/4.6.2.3: beam, arch, truss and suspension bridges and how each carries its load, and a bridge of one's own area: 'Konstruktionsprinzipien bei Brückenmodellen (z. B. Balken-, Bogen-, Fachwerk- und Hängebrücken)', 'beschreiben Bauweisen von Brücken in ihrer Umgebung'. Drawing own models, cultural buildings and their conditions (.2, .i3, .4) are prepared."
+  },
+  "3:check-my-handwriting": {
+   "rows": [
+    {
+     "id": "D3/4.3.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.3.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.3.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.3.1.6",
+     "rel": "extends"
+    }
+   ],
+   "why": "D3/4.3.1.1 to .3 and D1/2.3.1.6: 'gut lesbare, gleichmäßige persönliche Handschrift', 'passen ihre Schrift dem jeweiligen Zweck an (z. B. Druckschrift beim Beschriften ...)', 'achten auf ihre eigene Körperhaltung, ... Stifthaltung und Druckstärke und korrigieren sich selbst', 'verwenden ... geeignete Schreibwerkzeuge'. D1/2.3.1.6 is a Klasse-1/2 line and this grade-3 page goes beyond it, so the row extends it."
+  },
+  "3:check-sources": {
+   "rows": [
+    {
+     "id": "D3/4.4.1.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "D3/4.2.3.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D3/4.4.1.1 and D3/4.2.3.9: telling advertising from information prepares 'untersuchen, welche sprachlichen Mittel genutzt werden, um bestimmte Wirkungen zu erreichen (z. B. Werbung ...)' and choosing information found by research."
+  },
+  "3:check-statements-against-text": {
+   "rows": [
+    {
+     "id": "D3/4.2.3.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D3/4.2.3.8: the sentence number that proves a statement: 'belegen am Text, ob ihre Erwartungen zutreffen ...'. Relating the facts in own words (D3/4.2.3.6) is prepared."
+  },
+  "3:choose-a-reading-strategy": {
+   "rows": [
+    {
+     "id": "D1/2.2.3.9",
+     "rel": "extends"
+    },
+    {
+     "id": "D3/4.1.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D1/2.2.3.9, D3/4.1.1.5, D3/4.2.3.4 and D3/4.2.3.1: the child names why it is stuck (technical word, dialect word, long sentence) and which strategy helped: 'beschreiben und begründen, welche Lesestrategien ... hilfreich waren', 'benennen die Gründe für ihr Nicht-Verstehen (z. B. ... Fremdwörter, nicht geläufige Dialektausdrücke ...)', 'klären Wörter ... durch Nachfragen'. D1/2.2.3.9 is a Klasse-1/2 line and this grade-3 page goes beyond it, so the row extends it."
+  },
+  "3:choose-method-exact-or-estimate": {
+   "rows": [
+    {
+     "id": "M3/4.3.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "M3/4.1.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M3/4.3.3.3 and M3/4.1.2.5: 'begründen ..., ob bei einer Sachsituation ein exaktes Ergebnis notwendig ist oder ob eine Überschlagsrechnung ausreicht' and 'entscheiden ..., welche Art der Berechnung ... angemessen ist (im Kopf, halbschriftlich, schriftlich)'."
+  },
+  "3:clever-calculating": {
+   "rows": [
+    {
+     "id": "M3/4.1.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "M3/4.1.2.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M3/4.1.2.4 and M3/4.1.2.7: step by step, place by place and with a helping task within 1000, then the wrong step in a written way: 'nutzen und erklären Rechenstrategien und entwickeln vorteilhafte Lösungswege; sie vergleichen' and 'indem sie Rechenfehler finden, erklären und korrigieren'."
+  },
+  "3:collect-ideas-before-writing": {
+   "rows": [
+    {
+     "id": "D3/4.3.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.3.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D3/4.3.2.1 and D3/4.3.2.2: 'nutzen vor dem Schreiben Methoden zur Sammlung und Ordnung von Wortmaterial ... (z. B. Stichwortzettel, Mindmap)' and use typical words in the text."
+  },
+  "3:convert-and-order-quantities": {
+   "rows": [
+    {
+     "id": "M3/4.3.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "M3/4.3.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "M3/4.3.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M3/4.3.2.2, M3/4.3.2.3 and M3/4.3.1.3: 'vergleichen und ordnen Längen, Zeitspannen, Massen', '1/2; 1/4; 3/4 im Zusammenhang mit Größen ... in anderen Schreibweisen (z. B. 1/2 l = 500 ml)', 'wandeln Einheiten um'."
+  },
+  "3:cube-nets-and-tipping": {
+   "rows": [
+    {
+     "id": "M3/4.2.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "M3/4.2.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "M3/4.2.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M3/4.2.1.4 and M3/4.2.2.4: 'operieren ... in der Vorstellung (z. B. Kippbewegungen, ... gedankliches Falten von Netzen)', 'überprüfen und beschreiben begründet den Zusammenhang zwischen Netzen und Körpern'. Making the nets of cuboids (M3/4.2.2.3) is prepared."
+  },
+  "3:derive-from-the-word-stem": {
+   "rows": [
+    {
+     "id": "D3/4.4.4.b.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.4.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D3/4.4.4.b.1 and D3/4.4.3.3: 'übertragen die Schreibweise von Wortstämmen auf verwandte Wörter' and 'bilden Wortfamilien und beschreiben Auffälligkeiten, auch hinsichtlich einer Änderung des Stammvokals'."
+  },
+  "3:divisibility-rules": {
+   "none": "LehrplanPLUS Mathematik names no divisibility rule or digit sum in Jahrgangsstufen 1 to 4",
+   "why": "I searched the wording for teilbar, Teiler and Quersumme: none of them occurs in the Bavarian list."
+  },
+  "3:double-consonant-or-ie": {
+   "rows": [
+    {
+     "id": "D3/4.4.4.a.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D3/4.4.4.a.2: 'nutzen Silben und Klangunterschiede der Vokale (Qualität oder Länge), um sich Schreibungen zu erschließen (z. B. doppelter Konsonant oder <ie>)'."
+  },
+  "3:endings-that-agree": {
+   "rows": [
+    {
+     "id": "D3/4.4.4.c.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.4.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D3/4.4.4.c.3: the right ending chosen from the sentence: 'nutzen den Satzzusammenhang, um flektierbare Wörter richtig zu schreiben'. Naming the Personalform and gender (D3/4.4.3.6) is prepared."
+  },
+  "3:enlarge-reduce-grid": {
+   "rows": [
+    {
+     "id": "M3/4.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M3/4.2.3.1: 'verkleinern und vergrößern ebene Figuren (z. B. ... in Gitternetzen) und nutzen dabei grundlegende Vorstellungen zum Maßstab (z. B. 2 : 1 ...)'."
+  },
+  "3:frieze-patterns-tilings": {
+   "rows": [
+    {
+     "id": "M3/4.2.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "M3/4.2.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M3/4.2.4.2 and M3/4.2.4.1: the rule of a frieze found and continued, and the shapes that tile a surface: 'bestimmen und erklären Gesetzmäßigkeiten ... in Bandornamenten, ... setzen sie fort', 'erstellen Parkettierungen und beschreiben deren Gesetzmäßigkeiten'."
+  },
+  "3:hyphenate-at-line-end": {
+   "rows": [
+    {
+     "id": "D3/4.4.4.a.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D3/4.4.4.a.1: one consonant goes on, ck stays together, st is split: 'trennen Wörter nach Schreibsilben am Zeilenende, auch am Silbengelenk (z. B. di-cke)'."
+  },
+  "3:information-in-word-problems": {
+   "rows": [
+    {
+     "id": "M3/4.1.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "M3/4.1.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M3/4.1.3.1 and M3/4.1.3.4: facts taken from a text and a price list, own questions written at level 3, the missing fact supplied and Fermi questions: 'entnehmen relevante Informationen ... und formulieren dazu mathematische Fragestellungen', 'beschaffen sich ... fehlende Informationen (z. B. bei Fermi-Aufgaben)'."
+  },
+  "3:media-and-what-they-are-for": {
+   "rows": [
+    {
+     "id": "D3/4.2.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.1.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D3/4.2.1.6 and D3/4.2.1.9: what a programme wants (inform, entertain, sell) and the medium chosen for a need: 'unterscheiden verschiedene Formate in Kinderradio- und -fernsehprogrammen und beschreiben deren Absicht', 'wählen Medien ... nach eigenen Bedürfnissen'."
+  },
+  "3:order-of-operations": {
+   "none": "LehrplanPLUS Mathematik for Jahrgangsstufen 1 to 4 names no Vorrangregel and no brackets",
+   "why": "I searched for Klammer, Vorrang and Punkt vor Strich; the four Grundrechenarten lines do not mention it."
+  },
+  "3:paper-profiles": {
+   "rows": [
+    {
+     "id": "HSU3/4.6.2.i2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.6.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU3/4.6.2.i2 and HSU3/4.6.2.1: flat, fold, U, roll and zigzag compared by how many coins they carry, and why folding makes paper stiff: 'Umformungen aus Papier ... (z. B. Winkel-, Zickzack-, U- und Rundprofile)', 'überprüfen und begründen die Stabilität ... und beschreiben die Merkmale stabiler ... Bauweisen'."
+  },
+  "3:plans-and-perspectives": {
+   "rows": [
+    {
+     "id": "M3/4.2.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M3/4.2.1.1: the classroom sketched from above and a hidden object found by the plan: 'erstellen Skizzen und Lagepläne und nutzen diese zur Orientierung im Raum'."
+  },
+  "3:practise-with-a-word-card-file": {
+   "rows": [
+    {
+     "id": "D3/4.4.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.4.4.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.4.4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D3/4.4.4.1, .4.4 and .4.5: 'üben Rechtschreibung anhand des ... Grundwortschatzes', 'trainieren Rechtschreibung ... (z. B. mit Lernwörterkartei)', 'schreiben routiniert, zügig und fehlerlos von einer Vorlage ab'."
+  },
+  "3:prefix-stem-suffix": {
+   "rows": [
+    {
+     "id": "D3/4.4.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.4.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D3/4.4.3.1 and D3/4.4.3.2: 'bilden unter Verwendung verschiedener Wortbausteine (Wortstamm, Vorsilben, Nachsilben) ... Wörter' and suffixes that change the word class into a noun."
+  },
+  "3:story-report-opinion": {
+   "rows": [
+    {
+     "id": "D3/4.4.3.14",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D3/4.4.3.14 and D3/4.2.1.5: features of each kind (direct speech, time words, 'weil'): 'beschreiben, welche sprachlichen Gestaltungsmittel ... und Textmerkmale' a text uses, 'unterscheiden Textarten, indem sie typische Elemente und Funktionen herausarbeiten'."
+  },
+  "3:tell-with-a-story-card": {
+   "rows": [
+    {
+     "id": "D3/4.1.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.1.2.4",
+     "rel": "extends"
+    }
+   ],
+   "why": "D3/4.1.2.1 and D1/2.1.2.4: an experience told freely along a planned climax, prepared with notes: 'bauen ihre Beiträge wirkungsvoll, nachvollziehbar und logisch auf (z. B. beim Erzählen eigener Erlebnisse ...)', 'bereiten eigene Beiträge vor, indem sie einfache Notizen ... verwenden'. D1/2.1.2.4 is a Klasse-1/2 line and this grade-3 page goes beyond it, so the row extends it."
+  },
+  "3:timetables": {
+   "rows": [
+    {
+     "id": "M3/4.4.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "M3/4.4.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "M3/4.3.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "M3/4.3.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "M3/4.3.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M3/4.4.1.2, M3/4.4.1.4, M3/4.3.3.1, M3/4.3.1.4 and M3/4.3.3.4: journey and waiting times that are not printed are worked out from the timetable, and how far a cyclist comes in each minute: 'erschließen und berechnen aus ... Fahrplänen ... Daten, die nicht direkt ablesbar sind (z. B. Fahrtzeiten)', 'berechnen Zeitspannen sowie Anfangs- und Endzeitpunkte', 'je mehr – desto mehr'."
+  },
+  "3:water-plants": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.1.i3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.3.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU3/4.3.1.i3 and HSU3/4.3.1.2: reed bed, floating leaves and free-floating plants, kept up by air in leaf and stem: content 'Sumpf- und Wasserpflanzen (z. B. Schwimmfähigkeit von Pflanzenteilen)', 'beschreiben das Prinzip der Angepasstheit von ... Pflanzenarten an ihren Lebensraum'."
+  },
+  "3:weather-forecast-online": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.3.4",
+     "rel": "extends"
+    },
+    {
+     "id": "D3/4.2.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU1/2.3.3.4 and D3/4.2.3.9: who needs which forecast (farmer, sailor, hikers) and the own town's forecast looked up: 'nutzen ihr Wissen über Wettererscheinungen, um sich angemessen zu verhalten', 'nutzen Recherchestrategien ..., um in Medien (z. B. ... Internet) gezielt Informationen aufzufinden'. HSU1/2.3.3.4 is a Klasse-1/2 line and this grade-3 page goes beyond it, so the row extends it."
+  },
+  "3:weather-in-german-cities": {
+   "rows": [
+    {
+     "id": "M3/4.4.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "M3/4.4.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.5.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M3/4.4.1.5 and M3/4.4.1.4: the warmest, wettest and sunniest city read from the table and the differences calculated: 'entnehmen relevante Daten aus verschiedenen Darstellungsformen', 'erschließen und berechnen ... auch Daten, die nicht direkt ablesbar sind'. Why the coast is milder relates the home region to Germany (HSU3/4.5.1.4, prepared)."
+  },
+  "3:word-problems-with-sketch": {
+   "rows": [
+    {
+     "id": "M3/4.3.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "M3/4.1.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M3/4.3.3.2 and M3/4.1.3.3: length and distance problems solved with a sketch: 'lösen Sachsituationen mit Größen', 'entwickeln, nutzen und bewerten geeignete Darstellungsformen (z. B. Skizzen ...)'."
+  },
+  "3:written-multiplication": {
+   "rows": [
+    {
+     "id": "M3/4.1.2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "M3/4.1.2.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M3/4.1.2.6 for its multiplication part with a one-digit multiplier, and M3/4.1.2.7 for the check by estimate: 'wenden automatisiert die schriftlichen Verfahren ... der Multiplikation (ein- und zweistellige Multiplikatoren) ... an', 'Ergebnisse durch Überschlag ... überprüfen'."
+  },
+  "K:arrow-code-paths": {
+   "rows": [
+    {
+     "id": "M1/2.2.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M1/2.2.1.2: an arrow code is a route followed by an instruction, the readiness step for 'verfolgen Wege nach Anweisung'."
+  },
+  "K:build-instruments": {
+   "none": "HSU 1/2 names no sound or musical instruments",
+   "why": "I searched the Bavarian HSU wording for Schall, Ton, Klang and Instrument; none occurs in Jahrgangsstufen 1 and 2."
+  },
+  "K:good-for-tomorrow": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.3.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "HSU1/2.3.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "HSU1/2.3.3.2 and HSU1/2.3.2.2: exhaust, litter in a stream and oil down the drain against saving water and sun power prepare the Klasse-1/2 lines on responsible handling of air and on waste."
+  },
+  "K:measure-fair": {
+   "rows": [
+    {
+     "id": "M1/2.3.1.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "M1/2.3.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M1/2.3.1.1 and M1/2.3.1.5: measuring with a self-chosen unit and seeing why gaps or mixed blocks give a wrong number prepare 'messen Größen mit selbst gewählten Maßeinheiten' and 'vergleichen Messhandlungen und -ergebnisse'."
+  },
+  "K:numbers-around-us": {
+   "rows": [
+    {
+     "id": "M1/2.1.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M1/2.1.1.1: numbers on a clock, a house and a price tag lead to 'unterscheiden die Bedeutungen von Zahlen aus ihrer Umwelt (... als Zählzahlen, Platznummern ...)'."
+  },
+  "K:plan-count-measure": {
+   "rows": [
+    {
+     "id": "M1/2.3.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M1/2.3.2.2: comparing paper chains by length prepares 'vergleichen und ordnen ... Längen ... unter Verwendung der Begriffe'."
+  },
+  "2:class-flea-market": {
+   "rows": [
+    {
+     "id": "HSU1/2.1.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.1.2.i3",
+     "rel": "teaches"
+    },
+    {
+     "id": "M1/2.3.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "M1/2.3.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU1/2.1.2.3 with its content HSU1/2.1.2.i3 'Kaufen und Verkaufen', and M1/2.3.2.2 and M1/2.3.3.2: what Mia can pay with 3 €, the sales list with change and the takings: 'beschreiben das Prinzip des Kaufvorgangs und reflektieren die Bedeutung der verfügbaren Mittel für Kaufentscheidungen', 'vergleichen und ordnen Geldbeträge' and 'lösen Sachsituationen mit Größen'."
+  },
+  "2:doctor-or-dentist": {
+   "rows": [
+    {
+     "id": "HSU1/2.2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU1/2.2.1.3: when a sore tooth needs the dentist and a high fever the paediatrician, what to bring and the steps of the visit: 'begründen die Bedeutung von Schutz und Pflege des Körpers und gehen mit ihrem eigenen Körper achtsam um'."
+  },
+  "2:famous-buildings": {
+   "rows": [
+    {
+     "id": "HSU1/2.6.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.6.2.i4",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.4.1.i3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "HSU1/2.6.2.4 with its content HSU1/2.6.2.i4 'kulturell bedeutsame Bauten (z. B. Stadtmauer, Kirchturm, Kloster, Burg, Schloss)': what each old building was built for and the parts of a castle (Zinnen, Graben, Zugbrücke, Bergfried): 'beschreiben technische Leistungen auf dem Gebiet der Konstruktion von kulturell bedeutsamen Bauten anhand von Beispielen aus der Region'. Monuments as a tourist attraction (HSU1/2.4.1.i3) are only touched."
+  },
+  "2:german-holidays": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.4.1.i3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "HSU1/2.4.1.3: New Year, Easter, 1 May, Whitsun, 3 October and Christmas put in order and matched to their dates: 'ordnen Feste ihrem Datum oder ihrer zeitlichen Lage im Jahreslauf zu'. Why 3 October is kept prepares the content HSU1/2.4.1.i3 'historische Feste, Gedenktage'."
+  },
+  "3:balance-devices": {
+   "rows": [
+    {
+     "id": "HSU3/4.6.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.6.2.i4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU3/4.6.2.5 with its content HSU3/4.6.2.i4 'Gleichgewichtsprinzip bei Balancegeräten (z. B. Wippe, Balkenwaage)': which side goes down and where one block balances two: 'überprüfen und begründen anhand selbst gebauter Balancegeräte deren Funktionsfähigkeit und erläutern die Bedeutung von Gleichgewicht'."
+  },
+  "3:beauty-ideals": {
+   "rows": [
+    {
+     "id": "HSU3/4.2.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.2.2.i2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU3/4.2.2.3 with its content HSU3/4.2.2.i2 'Schönheitsideale (z. B. in Medien und Werbung)': a real and an edited photo compared, a true statement told from an advertising promise, and something one likes about oneself: 'hinterfragen Schönheitsideale und Körperbilder und reflektieren den Unterschied zwischen Selbst- und Fremdwahrnehmung'."
+  },
+  "3:compare-transport": {
+   "rows": [
+    {
+     "id": "HSU3/4.5.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "M3/4.4.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU3/4.5.3.6 and M3/4.4.1.2: walking, cycling, bus, train and car compared by time and exhaust, and the bus timetable read: 'bewerten Vor- und Nachteile unterschiedlicher Fortbewegungsarten und Verkehrsmittel (z. B. im Hinblick auf ihre Umweltfreundlichkeit ...)' and 'entnehmen relevante Daten und Informationen aus verschiedenen Quellen (z. B. Fahrpläne ...)'."
+  },
+  "3:compass-and-sun": {
+   "rows": [
+    {
+     "id": "HSU3/4.5.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.5.1.i1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU3/4.5.1.1 with its content HSU3/4.5.1.i1 'Himmelsrichtungen': north up and east right on the compass rose, the sun in the east, south and west, never in the north, and a way described by directions: 'verwenden natürliche (z. B. Sonnenstand ...) und technische Hilfsmittel (z. B. Kompass ...) zur Orientierung'."
+  },
+  "3:craft-to-factory": {
+   "rows": [
+    {
+     "id": "HSU3/4.6.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.6.1.i3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.6.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "HSU3/4.6.1.3 with its content HSU3/4.6.1.i3 'Arbeitsprozesse in Industrie und Handwerk (z. B. Fertigung von Kleidung)': the steps from cotton to shirt and shirts per day of a tailor and a factory: 'vergleichen handwerkliche Fertigung mit industrieller oder Massenproduktion'. Naming effects of mass production prepares HSU3/4.6.1.4 (judging it for the environment)."
+  },
+  "3:extinguish": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.2.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.3.2.i3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU3/4.3.2.7 with its content HSU3/4.3.2.i3 'Feuer, Verbrennung und Brandschutz': a lid on burning fat (never water), water on paper, a blanket on clothes, each said by what it takes away: '... begründen daraus Löschmethoden'."
+  },
+  "3:fire-brigade": {
+   "rows": [
+    {
+     "id": "HSU3/4.1.1.i3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.3.2.i3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.1.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "HSU3/4.1.1.i3 'Ämter ... und Aufgaben in der Gemeinde (z. B. Feuerwehr ...)' and HSU3/4.3.2.i3 'Feuer, Verbrennung und Brandschutz': rescue, extinguish, recover and protect matched to examples, the equipment to its use, and the local volunteer brigade; the brigade as one of the town's tasks prepares HSU3/4.1.1.4 'beschreiben Aufgaben und Ämter in der Kommune'."
+  },
+  "3:fire-triangle": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.2.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.3.2.i3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU3/4.3.2.7 with its content HSU3/4.3.2.i3 'Feuer, Verbrennung und Brandschutz': fuel, air and heat, and which one each way of putting out took away: 'beschreiben Voraussetzungen für den Verbrennungsvorgang und begründen daraus Löschmethoden'."
+  },
+  "3:first-aid-small-injuries": {
+   "rows": [
+    {
+     "id": "HSU3/4.2.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.2.1.i4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU3/4.2.1.5 with its content HSU3/4.2.1.i4 'Erste-Hilfe (z. B. Wundversorgung, Kühlen oder Wärmen ..., stabile Seitenlage ...), Notruf absetzen': graze, nosebleed, bee sting, burn and splinter matched to the first step, 112 and the recovery position in order: 'beschreiben die Bedeutung von Erster Hilfe und wenden einfache Erste-Hilfe-Maßnahmen beim Auftreten von leichten Verletzungen ... an'."
+  },
+  "3:food-waste": {
+   "rows": [
+    {
+     "id": "HSU3/4.1.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU3/4.1.2.5: a wrinkly apple and stale bread are still good, mould and a bulging tin are not, best-before is not use-by, and tips against waste: 'erklären die Bedeutung eines bewussten Handelns als Verbraucher für Umweltschutz und Nachhaltigkeit'."
+  },
+  "3:history-in-media": {
+   "rows": [
+    {
+     "id": "HSU3/4.4.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU3/4.4.3.1 names this page: 'unterscheiden zwischen Realität und Fiktion, indem sie sich mit der Darstellung von Geschichte in populären Medien auseinandersetzen'."
+  },
+  "3:how-a-device-works": {
+   "rows": [
+    {
+     "id": "HSU3/4.6.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.3.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "HSU3/4.6.1.1: lever, gear, spring and clappers of the bell, battery, switch and mirror of the torch, and what happens in order: 'erklären anhand von Beispielen, welche Prinzipien bei einfachen technischen Erfindungen zu einer Arbeitserleichterung führen'. The torch's battery, switch and bulb prepare HSU3/4.3.2.2 (simple circuits)."
+  },
+  "3:jobs-for-everyone": {
+   "rows": [
+    {
+     "id": "HSU3/4.1.1.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU3/4.1.1.7: every job open to girls and boys, and a reason for one's own wish: 'hinterfragen Rollenklischees für Mädchen und Buben und akzeptieren die Vielfalt an Interessen, Stärken und Handlungsmöglichkeiten aller Kinder'."
+  },
+  "3:local-history-timeline": {
+   "rows": [
+    {
+     "id": "HSU3/4.4.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.4.1.i2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.4.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "HSU3/4.4.1.2 with its content HSU3/4.4.1.i2 'Vergangenheit, Gegenwart und Zukunft des Wohnortes': events of a town ordered by year on a timeline and the own town's events collected: 'dokumentieren wichtige Ereignisse und Zeitabschnitte aus der Geschichte ihres Wohnortes oder der Region auf einer Zeitleiste'. Telling one period in depth (HSU3/4.4.2.3) is prepared."
+  },
+  "3:map-types": {
+   "rows": [
+    {
+     "id": "HSU3/4.5.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.5.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.5.1.i2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU3/4.5.1.2, HSU3/4.5.1.3 and the content HSU3/4.5.1.i2 'unterschiedliche Karten (z. B. topographische und thematische Karten) und ihre Merkmale': which map answers which question, the symbols of each map, and what a map shows that a photo does not: 'lesen Karten und berücksichtigen dabei zentrale Kartenmerkmale' and 'reflektieren das Verhältnis von Wirklichkeit und ihrer Darstellung auf Karten'."
+  },
+  "3:mayor-and-council": {
+   "rows": [
+    {
+     "id": "HSU3/4.1.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.1.1.i3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.1.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU3/4.1.1.4 with its content HSU3/4.1.1.i3 'Ämter (z. B. Bürgermeister, Gemeinderat/Stadtrat) und Aufgaben in der Gemeinde', and HSU3/4.1.1.5: who decides what, and the way of a children's request: 'beschreiben Aufgaben und Ämter in der Kommune und erklären Merkmale demokratischer Willensbildungs- und Entscheidungsprozesse' and 'vollziehen bei politischen Entscheidungen (z. B. zur Errichtung eines Spielplatzes) die Perspektiven ... nach'."
+  },
+  "3:media-functions": {
+   "rows": [
+    {
+     "id": "HSU3/4.1.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.1.2.i1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU3/4.1.2.1 with its content HSU3/4.1.2.i1 'Medien im Alltag (z. B. Unterhaltung und Zeitvertreib, Information ...)': uses sorted into entertainment, information, contact and learning, a three-day diary and what one could do without: 'unterscheiden Medien nach ihrer Funktion und bewerten die eigenen Motive der Mediennutzung'."
+  },
+  "3:museum-and-archive": {
+   "rows": [
+    {
+     "id": "HSU3/4.4.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.4.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.4.3.i1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU3/4.4.2.2, HSU3/4.4.2.1 and the content HSU3/4.4.3.i1 'Heimat- und Stadtmuseen': objects to the museum, documents to the archive, what a source is and why it is protected, and questions for a visit: 'reflektieren die Bedeutung von Museen und Archiven für die Erhaltung von Quellen' and 'begründen den Wert der Erhaltung von Quellen'."
+  },
+  "3:our-district": {
+   "rows": [
+    {
+     "id": "HSU3/4.5.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.5.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU3/4.5.1.2 and HSU3/4.5.1.4: the district map read with its legend and north arrow, and the own town placed in its district among its neighbours: 'lesen Karten und berücksichtigen dabei zentrale Kartenmerkmale (z. B. ... Kartenzeichen und Legende ...)' and 'setzen den Heimatort in Beziehung zu größeren räumlichen Einheiten'."
+  },
+  "3:potato": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.1.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU3/4.3.1.7: from seed potato to tuber, the year on the field and what is poisonous: 'beschreiben Herkunft und Produktion pflanzlicher oder tierischer Produkte in einem regionalen Betrieb (z. B. Bauernhof)'."
+  },
+  "3:production-and-price": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.1.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.3.1.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU3/4.3.1.8 and HSU3/4.3.1.7: the egg code 0 to 3, how the hens live in each, the prices compared and one's own choice: 'erklären anhand eines Beispiels aus der Region (z. B. Hühnerei, Getreide) den Zusammenhang zwischen der Art der Produktion, dem Preis von Nahrungsmitteln ...' and 'beschreiben Herkunft und Produktion ... tierischer Produkte'."
+  },
+  "3:regional-food": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.1.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.3.1.i6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU3/4.3.1.9 with its content HSU3/4.3.1.i6 'regionale und überregionale Lebensmittel': from our region or far away, the way of the banana, the seasons of strawberries, apples and asparagus, and winter strawberries: 'reflektieren, woher unsere Lebensmittel kommen, überlegen, warum regionale und überregionale Produkte angeboten werden, und bewerten das ganzjährige Angebot'."
+  },
+  "3:regional-traffic-routes": {
+   "rows": [
+    {
+     "id": "HSU3/4.5.3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.5.3.i3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.5.2.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "HSU3/4.5.3.7 with its content HSU3/4.5.3.i3 'Veränderungen in Stadt und Region durch Straßen und Verkehrswege': the traffic routes read from the map and one benefit and one cost of a new road: 'beschreiben die Veränderungen in der Region, die durch das Bedürfnis nach Mobilität entstehen'. Protecting the land a road would take prepares HSU3/4.5.2.4."
+  },
+  "3:sustainable-shopping": {
+   "rows": [
+    {
+     "id": "HSU3/4.1.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.1.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU3/4.1.2.5 and HSU3/4.1.2.4: returnable bottle, regional apples, cloth bag and loose vegetables chosen, and the three labels matched to their meaning: 'erklären die Bedeutung eines bewussten Handelns als Verbraucher für Umweltschutz und Nachhaltigkeit' and 'bewerten Gründe und Kriterien für Konsumentscheidungen'."
+  },
+  "3:washboard-to-machine": {
+   "rows": [
+    {
+     "id": "HSU3/4.6.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.6.1.i2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.4.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.4.2.i3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU3/4.6.1.2 and HSU3/4.4.2.4 with the contents HSU3/4.6.1.i2 ('vom Waschbrett zur Waschmaschine') and HSU3/4.4.2.i3: river, washboard, tub and automatic machine in order, how long a washing day took and one cost of the machine: 'stellen die Entwicklung von Werkzeugen zu Maschinen dar und bewerten die damit verbundenen Veränderungen' and 'beschreiben die Entwicklung eines technischen Alltagsgegenstandes'."
+  },
+  "3:water-pollution": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.3.3.i3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU3/4.3.3.4 with its content HSU3/4.3.3.i3 'Wasserverschmutzung (z. B. durch Waschmittel, Lösungsmittel) und Abwasserreinigung': drain, bin or hazardous-waste collection, and the sewage plant back to the river: 'erläutern die Gefährdung von Wasser sowie die Bedeutung von Schutzmaßnahmen und zeigen eine verantwortungsbewusste Haltung'."
+  },
+  "3:wolf-and-dog": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU3/4.3.1.6 names this page: 'vergleichen Verhaltensweisen eines Wildtieres und des entsprechenden Haustieres am Beispiel von Wolf und Hund und leiten Konsequenzen für einen artgerechten Umgang ab'."
+  },
+  "K:big-questions": {
+   "rows": [
+    {
+     "id": "D1/2.1.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D1/2.1.3.2: the thinking circle with its turn-taking prepares 'beachten Regeln für gemeinsame Gespräche und gemeinsames Lernen (z. B. Gesprächskreise ...)'."
+  },
+  "K:food-from-around-the-world": {
+   "rows": [
+    {
+     "id": "HSU3/4.1.1.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "HSU3/4.1.1.8: spoon, chopsticks or hands, and every way is right, lead to 'vergleichen kulturelle Gemeinsamkeiten und Unterschiede in Alltagsgewohnheiten und Gebräuchen'."
+  },
+  "K:helping-others": {
+   "rows": [
+    {
+     "id": "HSU1/2.1.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "HSU1/2.1.1.4: seeing who needs help and what helps leads to 'benennen eigene Interessen und Bedürfnisse sowie die anderer Personen und berücksichtigen diese'."
+  },
+  "K:picture-signs-for-order": {
+   "rows": [
+    {
+     "id": "HSU1/2.1.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "HSU1/2.1.1.3: tidying each thing into the box its sign shows prepares 'beschreiben die Bedeutung von Aufgaben und Regeln für das Zusammenleben in der Gemeinschaft'."
+  },
+  "K:special-places-of-faith": {
+   "rows": [
+    {
+     "id": "HSU3/4.1.1.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "HSU3/4.1.1.8: places of prayer and their signs, met with respect, lead to 'vergleichen kulturelle Gemeinsamkeiten und Unterschiede in Alltagsgewohnheiten und Gebräuchen'."
+  },
+  "K:town-and-country": {
+   "rows": [
+    {
+     "id": "HSU1/2.5.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "HSU1/2.5.1.2: high-rise and tram for the town, tractor and cows for the country lead to 'vergleichen verschiedene räumliche Situationen (z. B. nah oder fern, ländlich oder städtisch)'."
   }
  }
 }

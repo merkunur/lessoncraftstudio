@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings (redrawn and new library pictures, r10/INTEGRATION.md) the owner accepted, locked like the image library (tools/art-guard.js --set=colour). Keys are \"<theme>/<noun>\" (art-src/colour/<theme>/<noun>.svg). Never delete, move or overwrite one; a deliberate fix goes --set=colour --unlock=<theme>/<noun> → change → --lock.",
  "set": "colour",
- "count": 508,
+ "count": 532,
  "files": {
   "4th of July/balloon": "8e1df030c5ceb76557945a5904582b661b9bf6cf",
   "4th of July/drum": "c18e00eed7e07e7c49e7a59392eae0d52184ec94",
@@ -270,7 +270,11 @@
   "sachunterricht/fichtenzweig": "2db2cb11e3bd068acf0858615c7fb4ae967fb432",
   "sachunterricht/fingerhut": "b8c23d07f9dc4f3082d7eef2bf1d75912529d2d3",
   "sachunterricht/fjallskivling": "fef18f2216e9a959ca4454985cafd8d44a1fe300",
+  "sachunterricht/foto-verschicken": "6f02a6549df63a549f2daa79205f187b21bb7c28",
   "sachunterricht/frost-ruta": "10a761633e0864f7a499678cb814d695abe7b22f",
+  "sachunterricht/fuesse-baumeln": "5cdc03a02bca14c2b4a16fa2ac606a98f7cac0ea",
+  "sachunterricht/fuesse-gut": "fcaa1cf8d2679d7f500ded7b60bd8f6b45bb15bc",
+  "sachunterricht/futtersack": "b654382e189d0f0fb17af8c9799d246aa43feb27",
   "sachunterricht/gaensebluemchen": "8532f10dbae6eff08882342e77c7bb1b26300f5c",
   "sachunterricht/geburtstagstorte": "fee508b71964107118256dad609de1b0af5f5502",
   "sachunterricht/gemeinderat": "8742dacd967039fae5253bcd57ead6ed069a72a8",
@@ -284,6 +288,8 @@
   "sachunterricht/glas-wegschuetten": "22d443e8d2c3dd5dc0f6ae0643f15d97eb9ca238",
   "sachunterricht/grankotte": "ca5bbed77250d162a0ac90bb0691d6684e02af4b",
   "sachunterricht/gruenkohl": "26fed950aacae2933c49495b3a8ce6fc1350762c",
+  "sachunterricht/gummibaender": "efb98194c188d3ecafbc1d9e6ae9595c557090b6",
+  "sachunterricht/gungbrada": "85b0685668895f575b3ff0cf63c77039c9e9c558",
   "sachunterricht/hafer": "3fb5bc521550d3880e48538c1c239041a1cab660",
   "sachunterricht/hahn-reparieren": "62c165ad432edbf3c2791a12ea93e3294743cf5b",
   "sachunterricht/hahnenfuss": "d520e96bc1dc32c3c196be7eeb724f94142ba981",
@@ -292,6 +298,7 @@
   "sachunterricht/handzeichen": "598fca4922f41e5767ebe891e7373c69e16756e5",
   "sachunterricht/hare": "06bf2d34eb16a4fbe7bbfdb11f75624bd64c4815",
   "sachunterricht/herbstzeitlose": "29a75029087c67099ca37e8cb6ea736cfbd7a4a9",
+  "sachunterricht/hochhaus": "0b77ebe707bee9daef71f0dde3288874ffe73526",
   "sachunterricht/hochrad": "47b68f6d5418c1fb2a98d7aae4d4ccbe3ea8631f",
   "sachunterricht/hoehle": "d19ada8aa574a9cec9dacbd8e2f9862e9dce63ce",
   "sachunterricht/hoerspiel": "a7204f53106929cd7f80f97dc4a72a143ce9f65b",
@@ -310,6 +317,7 @@
   "sachunterricht/jul-visemannen": "e00c16418ddf7130da13c07ee5dc094ec933aa90",
   "sachunterricht/kakaopulver": "7261d7647cb169153d070ea9724fe8e4a9432612",
   "sachunterricht/kantarell": "7359e4777304c020f7bee971a227ce022558a293",
+  "sachunterricht/kapsylopnare": "f0b9a80e552193afa946641fd75428406713d937",
   "sachunterricht/karljohan": "3f1f1133697b78482b46ab64ceac3be896cfdca4",
   "sachunterricht/kastanie": "78d23da54b5b8d72ff84cdd70ca27d01ebe2680f",
   "sachunterricht/kastanienblatt": "a36d248468b8c326a316d79a2a6002bd66fba31e",
@@ -317,6 +325,7 @@
   "sachunterricht/katze-hat-angst": "e4d5d515d1775a08c1669364ad14601b96a0d236",
   "sachunterricht/katze-schnurrt": "7bae560d91cc24572930dd817b67a2836ea7d326",
   "sachunterricht/kerze-am-vorhang": "8f6de474a1edb4acc7db85d44a1fb042eaaa87e2",
+  "sachunterricht/kind-hingefallen": "bd1ed142a176caa153ab8b243b87bce961f66f82",
   "sachunterricht/kinder-laternenumzug": "6e56f8f6c094f7cb9baef65fc2968ec586608550",
   "sachunterricht/kinderzeitschrift": "79bcd9b204a9eb855323bff46e26453e9649c263",
   "sachunterricht/kirche": "a78e631752b36475645d03ea65f97e8a97021469",
@@ -351,6 +360,7 @@
   "sachunterricht/medikamente-apotheke": "d4cec4675efd20c1c680d7b38f05845d3422aa7b",
   "sachunterricht/medikamente-toilette": "ccefead79db9e5896462ff115365261bb208ceb2",
   "sachunterricht/meise": "8dca9fd908293857f438f04de9f29d3494c5f8a9",
+  "sachunterricht/minarett": "ffdd10c6de717fe7a6faa68294f1d333d079e43a",
   "sachunterricht/moske": "3b8d735d29b17a172bfca4a1037706b582a5a0d2",
   "sachunterricht/mossa": "3717800ef238bd7703ee9783b9b4b86646826aaa",
   "sachunterricht/muehle": "b1054c4b0a42c49b040e116e3ac9afff950ce502",
@@ -371,6 +381,8 @@
   "sachunterricht/putzmittel-sparsam": "37eb004390d6eec4903896a55ffc9024e1ccbdb0",
   "sachunterricht/radiergummi": "6fda210865ef813aa6b9b85f9543de68c38525c7",
   "sachunterricht/radio": "a25ef1b45eeea9861a03861addce5e520f3ab2ed",
+  "sachunterricht/ramp": "def5c8fee39d490721971d2c6765f6d660549020",
+  "sachunterricht/rassel": "beed3f01cdf3225e24997c422bcaffdf135acdf8",
   "sachunterricht/rathaus": "3adc12e4d29ac6e632da637bc38d509236b32fe9",
   "sachunterricht/recht-bildung": "a000da3ca77787959df4fb24ca0ed714ed39e0e3",
   "sachunterricht/recht-gesundheit": "51975362c6e6ecddc92eb5324797bc85b03fd770",
@@ -388,6 +400,7 @@
   "sachunterricht/saeen": "84ec525f75c345eb9197a78b5935a8f647e8f31a",
   "sachunterricht/salz": "8430ff5c40782b33183b2c820c582c6e6edd9652",
   "sachunterricht/schafgarbe": "6f5c9e9d5d1fd132e7d247daf904bbfde9a5895c",
+  "sachunterricht/schale-reis": "ca6bf6cdda96bf7e7dff14e4990cb437ac8915e6",
   "sachunterricht/schneegloeckchen": "f4b9a301d0227ce57bdddc598589dc4584e34e1f",
   "sachunterricht/schulterblick": "f314bb6c1f614a8a3934c12a6c28543ae0556112",
   "sachunterricht/situation-ball-weg": "daed4ad188e23533f00a41cb874b026f503bc2b3",
@@ -396,20 +409,31 @@
   "sachunterricht/situation-geheimnis": "3a7d19cd275e487892c069cea0d2f1656ff9d680",
   "sachunterricht/situation-kitzeln": "9208c97a7b2f069b0a35d942979ed62743123b6c",
   "sachunterricht/situation-oma-umarmung": "a2e301bc96736fb96446250d68393bd778beb895",
+  "sachunterricht/sitzen-gut": "ad585d225667c3e93cb59f669a28b96f01a31c73",
+  "sachunterricht/sitzen-schief": "d745d40d1218863c21d5098fa117f9d60d21647b",
   "sachunterricht/solaranlage": "5271eef4b43c4f674fa1beef37965d48bc406a5c",
   "sachunterricht/sonnenblumenkerne": "7d8420de4d12f3e8b0c4d000fb1e483b9fc74d8d",
+  "sachunterricht/spaghetti": "4a2398479b3ea6092ccd78b68a65fc2dda25848d",
   "sachunterricht/spargel": "4134307bb4fe09480592eff55d69dd5fbb05bf01",
   "sachunterricht/spaten": "6518cfc8204d5b12dba3e54ac8335a192ec40897",
+  "sachunterricht/spett": "24fb3dae871c26ef118529ca4ae1ce03ec515379",
   "sachunterricht/spitzwegerich": "15d48ef9148f258de5afedbdba702748dd2052e1",
   "sachunterricht/spueltaste-klein": "08e110fe13f54260dc613ba4dd90a94f5853c9dc",
   "sachunterricht/stadt": "5fa15b25e0a88bbf9d24ea7df834e219c7e5f80c",
   "sachunterricht/stadtmauer": "04f30739e179f9350cba4a13f6cceca287c27ab3",
+  "sachunterricht/staebchen": "ef17b48a5bb3867d3e039fe30e1d092b65e0a2a2",
   "sachunterricht/stiefel-mit-nuessen": "a61346a6319a1c049f5dfa4b703d0295dff2aef1",
+  "sachunterricht/stift-faust": "82d8b96339b9f3d5e8628f6674d40267141e4c90",
+  "sachunterricht/stift-gut": "75fbdd48a91b8e89d6ef99847d87cbafc7da692a",
   "sachunterricht/stjarngosse": "9b2083186bb52108cccafe40a22fb4a4de52eb9c",
   "sachunterricht/strasse-mit-abgasen": "bb0dca937dc1dd47cdd6f58b757645963e360208",
+  "sachunterricht/strassenbahn": "56fbb619c45c125e1786aadab6acf64bf95d0768",
   "sachunterricht/streichhoelzer": "ddbc6dc35df92158cf076af238c7f1b198f80f4a",
   "sachunterricht/suchbild-strom": "ace8cc148dfa6d372f973ec5f3fd959af9d78aaa",
   "sachunterricht/sufganiot": "479c3db3a8ad3b641c4f3b1f4eec0bc4e5b9db73",
+  "sachunterricht/suppe": "c87953322ff42328e07ac173f2ec54d944620bb1",
+  "sachunterricht/synagoge": "e0e673994bc16a95b412dd971a8c02a595aadaf4",
+  "sachunterricht/tablet-klick": "4467b5b6ccdd4324b73839d96aa131196e6e8ad5",
   "sachunterricht/tall": "81d2ae31cfd24daac0c0fb5b0715531a8274cc19",
   "sachunterricht/tallkvist": "c763300b67befe2757fb967fdf1027fe5f1744c5",
   "sachunterricht/tanne": "0bf3a03c606671d2f7710b3af23b8abf121cf190",
@@ -2166,12 +2190,40 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/foto-verschicken": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
   "sachunterricht/frost-ruta": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
+  },
+  "sachunterricht/fuesse-baumeln": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
+  "sachunterricht/fuesse-gut": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
+  "sachunterricht/futtersack": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
   },
   "sachunterricht/gaensebluemchen": {
    "kind": "new",
@@ -2264,6 +2316,20 @@
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/gummibaender": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
+  "sachunterricht/gungbrada": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
   "sachunterricht/hafer": {
    "kind": "new",
    "vocabKey": null,
@@ -2319,6 +2385,13 @@
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/hochhaus": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
   },
   "sachunterricht/hochrad": {
    "kind": "new",
@@ -2446,6 +2519,13 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/kapsylopnare": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
   "sachunterricht/karljohan": {
    "kind": "new",
    "vocabKey": null,
@@ -2494,6 +2574,13 @@
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/kind-hingefallen": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
   },
   "sachunterricht/kinder-laternenumzug": {
    "kind": "new",
@@ -2733,6 +2820,13 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/minarett": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
   "sachunterricht/moske": {
    "kind": "new",
    "vocabKey": null,
@@ -2873,6 +2967,20 @@
    "row": "G1-955..959 Spaten, Nikolausstiefel, Sonnenblumenkerne, Radio, Kinderzeitschrift, Post (German Sachunterricht Klasse 1, SUB-2)",
    "accepted": "2026-12-16"
   },
+  "sachunterricht/ramp": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
+  "sachunterricht/rassel": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
   "sachunterricht/rathaus": {
    "kind": "new",
    "vocabKey": null,
@@ -2992,6 +3100,13 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/schale-reis": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
   "sachunterricht/schneegloeckchen": {
    "kind": "new",
    "vocabKey": null,
@@ -3048,6 +3163,20 @@
    "row": "art batch D (Klasse 3: Kinderrechte, Gemeinderat, Situationskarten, Steinzeit-Jagd)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/sitzen-gut": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
+  "sachunterricht/sitzen-schief": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
   "sachunterricht/solaranlage": {
    "kind": "new",
    "vocabKey": null,
@@ -3062,6 +3191,13 @@
    "row": "G1-955..959 Spaten, Nikolausstiefel, Sonnenblumenkerne, Radio, Kinderzeitschrift, Post (German Sachunterricht Klasse 1, SUB-2)",
    "accepted": "2026-12-16"
   },
+  "sachunterricht/spaghetti": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
   "sachunterricht/spargel": {
    "kind": "new",
    "vocabKey": null,
@@ -3075,6 +3211,13 @@
    "page": true,
    "row": "G1-955..959 Spaten, Nikolausstiefel, Sonnenblumenkerne, Radio, Kinderzeitschrift, Post (German Sachunterricht Klasse 1, SUB-2)",
    "accepted": "2026-12-16"
+  },
+  "sachunterricht/spett": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
   },
   "sachunterricht/spitzwegerich": {
    "kind": "new",
@@ -3104,12 +3247,33 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/staebchen": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
   "sachunterricht/stiefel-mit-nuessen": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "G1-955..959 Spaten, Nikolausstiefel, Sonnenblumenkerne, Radio, Kinderzeitschrift, Post (German Sachunterricht Klasse 1, SUB-2)",
    "accepted": "2026-12-16"
+  },
+  "sachunterricht/stift-faust": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
+  "sachunterricht/stift-gut": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
   },
   "sachunterricht/stjarngosse": {
    "kind": "new",
@@ -3124,6 +3288,13 @@
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/strassenbahn": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
   },
   "sachunterricht/streichhoelzer": {
    "kind": "new",
@@ -3145,6 +3316,27 @@
    "page": true,
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
+  },
+  "sachunterricht/suppe": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
+  "sachunterricht/synagoge": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
+  "sachunterricht/tablet-klick": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
   },
   "sachunterricht/tall": {
    "kind": "new",

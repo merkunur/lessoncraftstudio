@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings the owner accepted (round 10; tools/colour-art.js source): the redrawn and new library pictures, by library key \"<theme>/<noun>\". Lock them with tools/art-guard.js --set=colour --lock.",
  "set": "colour",
- "count": 508,
+ "count": 532,
  "files": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -1656,12 +1656,40 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/foto-verschicken": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
   "sachunterricht/frost-ruta": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
+  },
+  "sachunterricht/fuesse-baumeln": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
+  "sachunterricht/fuesse-gut": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
+  "sachunterricht/futtersack": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
   },
   "sachunterricht/gaensebluemchen": {
    "kind": "new",
@@ -1754,6 +1782,20 @@
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/gummibaender": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
+  "sachunterricht/gungbrada": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
   "sachunterricht/hafer": {
    "kind": "new",
    "vocabKey": null,
@@ -1809,6 +1851,13 @@
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/hochhaus": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
   },
   "sachunterricht/hochrad": {
    "kind": "new",
@@ -1936,6 +1985,13 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/kapsylopnare": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
   "sachunterricht/karljohan": {
    "kind": "new",
    "vocabKey": null,
@@ -1984,6 +2040,13 @@
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/kind-hingefallen": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
   },
   "sachunterricht/kinder-laternenumzug": {
    "kind": "new",
@@ -2223,6 +2286,13 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/minarett": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
   "sachunterricht/moske": {
    "kind": "new",
    "vocabKey": null,
@@ -2363,6 +2433,20 @@
    "row": "G1-955..959 Spaten, Nikolausstiefel, Sonnenblumenkerne, Radio, Kinderzeitschrift, Post (German Sachunterricht Klasse 1, SUB-2)",
    "accepted": "2026-12-16"
   },
+  "sachunterricht/ramp": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
+  "sachunterricht/rassel": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
   "sachunterricht/rathaus": {
    "kind": "new",
    "vocabKey": null,
@@ -2482,6 +2566,13 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/schale-reis": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
   "sachunterricht/schneegloeckchen": {
    "kind": "new",
    "vocabKey": null,
@@ -2538,6 +2629,20 @@
    "row": "art batch D (Klasse 3: Kinderrechte, Gemeinderat, Situationskarten, Steinzeit-Jagd)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/sitzen-gut": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
+  "sachunterricht/sitzen-schief": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
   "sachunterricht/solaranlage": {
    "kind": "new",
    "vocabKey": null,
@@ -2552,6 +2657,13 @@
    "row": "G1-955..959 Spaten, Nikolausstiefel, Sonnenblumenkerne, Radio, Kinderzeitschrift, Post (German Sachunterricht Klasse 1, SUB-2)",
    "accepted": "2026-12-16"
   },
+  "sachunterricht/spaghetti": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
   "sachunterricht/spargel": {
    "kind": "new",
    "vocabKey": null,
@@ -2565,6 +2677,13 @@
    "page": true,
    "row": "G1-955..959 Spaten, Nikolausstiefel, Sonnenblumenkerne, Radio, Kinderzeitschrift, Post (German Sachunterricht Klasse 1, SUB-2)",
    "accepted": "2026-12-16"
+  },
+  "sachunterricht/spett": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
   },
   "sachunterricht/spitzwegerich": {
    "kind": "new",
@@ -2594,12 +2713,33 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/staebchen": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
   "sachunterricht/stiefel-mit-nuessen": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "G1-955..959 Spaten, Nikolausstiefel, Sonnenblumenkerne, Radio, Kinderzeitschrift, Post (German Sachunterricht Klasse 1, SUB-2)",
    "accepted": "2026-12-16"
+  },
+  "sachunterricht/stift-faust": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
+  "sachunterricht/stift-gut": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
   },
   "sachunterricht/stjarngosse": {
    "kind": "new",
@@ -2614,6 +2754,13 @@
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/strassenbahn": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
   },
   "sachunterricht/streichhoelzer": {
    "kind": "new",
@@ -2635,6 +2782,27 @@
    "page": true,
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
+  },
+  "sachunterricht/suppe": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
+  "sachunterricht/synagoge": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
+  },
+  "sachunterricht/tablet-klick": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
+   "accepted": "2026-12-17"
   },
   "sachunterricht/tall": {
    "kind": "new",

@@ -2918,6 +2918,137 @@
     }
    ],
    "why": "GR.3.2.3.1: Telling who left a track in the snow from the prints is exploring nature."
+  },
+  "K:arrow-code-paths": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.3.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "GR.3.2.3.4 and GR.3.2.3.8: arrow codes lead a figure to its goal (early numeracy, spatial); the code as an instruction prepares the 'automatisierte Verarbeitung von gezielt eingegebenen' commands."
+  },
+  "K:build-instruments": {
+   "rows": [
+    {
+     "id": "GR.3.2.5.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "GR.3.2.5.5 and GR.3.2.3.6: instruments built and played (music), and household materials tried out together: 'Ästhetische Bildung umfasst insbesondere die Bereiche Musik', 'das Zusammenspiel verschiedener Materialien erkundet'."
+  },
+  "K:good-for-tomorrow": {
+   "rows": [
+    {
+     "id": "GR.3.2.7.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.7.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.7.4 and GR.3.2.7.3: from everyday scenes the children judge what helps and what harms the earth and draw what they do themselves: 'wie sich das eigene Handeln ... auf das Leben und die zukünftigen Generationen auswirken', 'Vermittlung nachhaltiger Lebensweisen'."
+  },
+  "K:measure-fair": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.3.4: measuring a length with blocks and spotting wrong measurements is early numeracy 'auf die in der Grundschule aufgebaut wird'."
+  },
+  "K:numbers-around-us": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.3.3: the children find numbers on a clock, calendar, house, bus and price tag and say what each is for: 'natürliches Interesse und Verständnis für Zahlen'."
+  },
+  "K:plan-count-measure": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.0.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "GR.3.2.3.3 and GR.3.2.0.1: one cup for each child, the dot card that matches a recipe and the longest chain: quantities in daily tasks, 'Verständnis für Zahlen, Mengen' within 'alltägliche, lebenspraktische Tätigkeiten'."
+  },
+  "K:big-questions": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.3.2 and GR.3.2.1.1: Was ist Zeit? Können Tiere denken? — wondering and asking about the unexplained, and putting one's thought into a picture and words: 'Kinder hinterfragen Beobachtetes und fordern Antworten auf Unerklärliches ein' and 'dass das Kind sein Denken sinnvoll und differenziert ausdrückt'."
+  },
+  "K:food-from-around-the-world": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.2.4: every way of eating is right — a first 'Erwerb kultursensitiver Kompetenzen ... für die Entwicklung eines vorurteilsbewussten Selbstverständnisses'."
+  },
+  "K:helping-others": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "GR.3.2.2.2: seeing who needs help, collecting for the animal shelter and helping a younger child build 'sozial-emotionale Kompetenzen, Empathie' to become 'ein verantwortungsvolles Mitglied der Gesellschaft'. The tally prepares GR.3.2.3.4 (early numeracy)."
+  },
+  "K:picture-signs-for-order": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "GR.3.2.1.3: reading what a picture sign stands for and drawing one's own is a precursor of reading, 'werden ... bereits komplexe Voraussetzungen für das erfolgreiche Lesen- und Schreibenlernen angelegt'. Sorting things by their sign prepares GR.3.2.3.4."
+  },
+  "K:special-places-of-faith": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.2.3 and GR.3.2.2.4: places where people pray and speaking of every faith with respect: 'Thematisierung religiöser und interreligiöser Fragen' and 'Erwerb kultursensitiver Kompetenzen'."
   }
  }
 }

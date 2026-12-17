@@ -8698,10 +8698,12 @@
   },
   "G1-642": {
     "1": {
-      "en": "Check the materials you used. Color the raft."
+      "en": "Check the materials you used. Color the raft.",
+      "de": "Hake die Materialien ab, die du benutzt hast. Male das Floß an."
     },
     "3": {
-      "en": "Check the materials you used. Draw your raft, label three parts, and tell why it will float."
+      "en": "Check the materials you used. Draw your raft, label three parts, and tell why it will float.",
+      "de": "Hake die Materialien ab. Male dein Floß, beschrifte drei Teile und schreibe, warum es schwimmen wird."
     }
   },
   "G1-643": {
@@ -8776,58 +8778,72 @@
   },
   "G2-584": {
     "1": {
-      "en": "Test each material. In each box, circle the word that tells what you found."
+      "en": "Test each material. In each box, circle the word that tells what you found.",
+      "de": "Teste jedes Material. Kreise in jedem Kästchen das Wort ein, das sagt, was du herausgefunden hast."
     },
     "3": {
-      "en": "Test each material and circle what you found. Then describe one material with three properties."
+      "en": "Test each material and circle what you found. Then describe one material with three properties.",
+      "de": "Teste jedes Material und kreise ein, was du herausgefunden hast. Beschreibe dann ein Material mit drei Eigenschaften."
     }
   },
   "G2-585": {
     "1": {
-      "en": "Test each roof. Circle “wet” or “dry” to show what happened to the toy."
+      "en": "Test each roof. Circle “wet” or “dry” to show what happened to the toy.",
+      "de": "Teste jedes Dach. Kreise „nass“ oder „trocken“ ein: Was ist mit dem Spielzeug passiert?"
     },
     "3": {
-      "en": "Test each roof and record the drops. Then finish the sentences about the best umbrella and the best towel."
+      "en": "Test each roof and record the drops. Then finish the sentences about the best umbrella and the best towel.",
+      "de": "Teste jedes Dach und schreibe die Tropfen auf. Schreibe dann die Sätze über den besten Regenschirm und das beste Handtuch zu Ende."
     }
   },
   "G2-586": {
     "1": {
-      "en": "Draw the first object you built. Then take it apart and draw the new object."
+      "en": "Draw the first object you built. Then take it apart and draw the new object.",
+      "de": "Male das erste Bauwerk. Nimm es dann auseinander und male das neue Bauwerk."
     },
     "3": {
-      "en": "Draw both objects, write the piece counts, and tell how you used the pieces again."
+      "en": "Draw both objects, write the piece counts, and tell how you used the pieces again.",
+      "de": "Male beide Bauwerke, schreibe die Zahl der Bausteine und schreibe, wie du die Bausteine wieder benutzt hast."
     }
   },
   "G2-587": {
     "1": {
-      "en": "Color the key. Then color the land and the water on the map."
+      "en": "Color the key. Then color the land and the water on the map.",
+      "de": "Male die Legende an. Male dann auf der Karte das Land und das Wasser an."
     },
     "3": {
-      "en": "Draw a map of a made-up island with five features. Then make a key for it."
+      "en": "Draw a map of a made-up island with five features. Then make a key for it.",
+      "de": "Zeichne die Karte einer ausgedachten Insel mit fünf Dingen. Mach dann eine Legende dazu."
     }
   },
   "G2-588": {
     "1": {
-      "en": "Circle each landform you made in your model. Then draw your model."
+      "en": "Circle each landform you made in your model. Then draw your model.",
+      "de": "Kreise ein, was du in deinem Modell gebaut hast. Male dann dein Modell."
     },
     "3": {
-      "en": "Draw your model from the side and from above. Label five landforms and make a key."
+      "en": "Draw your model from the side and from above. Label five landforms and make a key.",
+      "de": "Male dein Modell von der Seite und von oben. Beschrifte fünf Formen und mach eine Legende."
     }
   },
   "G2-589": {
     "1": {
-      "en": "Cut out the cards. Glue each one under “liquid water” or “solid water.”"
+      "en": "Cut out the cards. Glue each one under “liquid water” or “solid water.”",
+      "de": "Schneide die Karten aus. Klebe jede unter „flüssiges Wasser“ oder „festes Wasser“."
     },
     "3": {
-      "en": "Glue each card in its box. Then finish the sentence with a word from the word bank."
+      "en": "Glue each card in its box. Then finish the sentence with a word from the word bank.",
+      "de": "Klebe jede Karte in ihr Feld. Schreibe dann den Satz mit einem Wort aus dem Wörterkasten zu Ende."
     }
   },
   "G2-590": {
     "1": {
-      "en": "Write W or L after each catch. Count each one. Circle which there were more of."
+      "en": "Write W or L after each catch. Count each one. Circle which there were more of.",
+      "de": "Schreibe nach jedem Fang W oder L. Zähle beides. Kreise ein, wovon es mehr gab."
     },
     "3": {
-      "en": "Tally each catch, write the totals, and color the graph. Then finish the sentences."
+      "en": "Tally each catch, write the totals, and color the graph. Then finish the sentences.",
+      "de": "Mach bei jedem Fang einen Strich, schreibe die Summen und male das Diagramm an. Schreibe dann die Sätze zu Ende."
     }
   },
   "G2-591": {
@@ -8837,10 +8853,12 @@
   },
   "G2-592": {
     "1": {
-      "en": "Draw the sand hill before and after the water."
+      "en": "Draw the sand hill before and after the water.",
+      "de": "Male den Sandhügel vor und nach dem Wasser."
     },
     "3": {
-      "en": "Draw, tally, and circle what you saw. Then finish the sentences with words from the word bank."
+      "en": "Draw, tally, and circle what you saw. Then finish the sentences with words from the word bank.",
+      "de": "Male, mach Striche und kreise ein, was du gesehen hast. Ergänze dann die Sätze mit Wörtern aus dem Kasten."
     }
   },
   "G2-593": {
@@ -8874,7 +8892,8 @@
   },
   "G2-597": {
     "3": {
-      "en": "Circle “can change back” or “cannot change back.” Then finish the sentence with a word from the word bank."
+      "en": "Circle “can change back” or “cannot change back.” Then finish the sentence with a word from the word bank.",
+      "de": "Kreise ein: kann sich zurückverwandeln oder nicht. Schreibe dann den Satz mit einem Wort aus dem Wörterkasten zu Ende."
     }
   },
   "G2-598": {
@@ -8908,7 +8927,8 @@
   "G2-601": {
     "3": {
       "en": "Draw the bee’s path and color the circles. Draw the pollen and write the word pollen. Then finish the sentence.",
-      "sv": "Rita biets väg och måla ringarna. Rita pollen och skriv ordet pollen. Skriv sedan klart meningen."
+      "sv": "Rita biets väg och måla ringarna. Rita pollen och skriv ordet pollen. Skriv sedan klart meningen.",
+      "de": "Zeichne den Weg der Biene und male die Kreise an. Male den Pollen und schreibe das Wort Pollen. Schreibe dann den Satz zu Ende."
     }
   },
   "G2-602": {
@@ -8931,15 +8951,18 @@
   },
   "G2-604": {
     "1": {
-      "en": "Draw a line from each plant to the place where it grows best."
+      "en": "Draw a line from each plant to the place where it grows best.",
+      "de": "Verbinde jede Pflanze mit dem Ort, an dem sie am besten wächst."
     },
     "3": {
-      "en": "Match each plant, circle the part that helps, and finish a sentence for each plant."
+      "en": "Match each plant, circle the part that helps, and finish a sentence for each plant.",
+      "de": "Verbinde jede Pflanze, kreise ein, was ihr hilft, und schreibe zu jeder Pflanze einen Satz zu Ende."
     }
   },
   "G2-605": {
     "3": {
-      "en": "Glue each card under the part it helps. Then write one more thing you do for each part."
+      "en": "Glue each card under the part it helps. Then write one more thing you do for each part.",
+      "de": "Klebe jede Karte unter den Teil, dem sie guttut. Schreibe dann zu jedem Teil noch etwas, das du tust."
     }
   },
   "G2-606": {
@@ -8960,10 +8983,12 @@
   },
   "G2-608": {
     "1": {
-      "en": "Circle your goal. Draw the grown-up who will help you. Color a sun each day you keep your goal."
+      "en": "Circle your goal. Draw the grown-up who will help you. Color a sun each day you keep your goal.",
+      "de": "Kreise dein Ziel ein. Male den Erwachsenen, der dir hilft. Male an jedem Tag, an dem du dein Ziel schaffst, eine Sonne an."
     },
     "3": {
-      "en": "Write your goal, three steps, and why it matters. Draw your helper and color the suns."
+      "en": "Write your goal, three steps, and why it matters. Draw your helper and color the suns.",
+      "de": "Schreibe dein Ziel, drei Schritte und warum es wichtig ist. Male, wer dir hilft, und male die Sonnen an."
     }
   },
   "G2-609": {
@@ -8984,15 +9009,18 @@
   },
   "G2-611": {
     "1": {
-      "en": "Look at each pair. Circle the safe choice."
+      "en": "Look at each pair. Circle the safe choice.",
+      "de": "Schau dir jedes Paar an. Kreise ein, was sicher ist."
     },
     "3": {
-      "en": "Circle the safe choices and write what could happen. Then finish the helmet rule."
+      "en": "Circle the safe choices and write what could happen. Then finish the helmet rule.",
+      "de": "Kreise ein, was sicher ist, und schreibe, was passieren könnte. Schreibe dann die Helmregel zu Ende."
     }
   },
   "G2-612": {
     "3": {
-      "en": "Draw lines from each weather to everything that protects you. Then finish the sentence."
+      "en": "Draw lines from each weather to everything that protects you. Then finish the sentence.",
+      "de": "Verbinde jedes Wetter mit allem, was dich schützt. Schreibe dann den Satz zu Ende."
     }
   },
   "G2-613": {
@@ -9005,34 +9033,42 @@
   },
   "G3-581": {
     "1": {
-      "en": "Look at the arrows on each picture. Circle “balanced” or “unbalanced” and “stays still” or “starts to move.”"
+      "en": "Look at the arrows on each picture. Circle “balanced” or “unbalanced” and “stays still” or “starts to move.”",
+      "de": "Schau dir die Pfeile in jedem Bild an. Kreise ein: „im Gleichgewicht“ oder „nicht im Gleichgewicht“ und „bleibt in Ruhe“ oder „kommt in Bewegung“."
     },
     "3": {
-      "en": "Draw the force arrows and circle your answers. Then tell why the book on the table does not fall."
+      "en": "Draw the force arrows and circle your answers. Then tell why the book on the table does not fall.",
+      "de": "Zeichne die Kraftpfeile und kreise deine Antworten ein. Erkläre dann, warum das Buch nicht vom Tisch fällt."
     }
   },
   "G3-582": {
     "1": {
-      "en": "Count the swings of your pendulum three times. Write each count. Then draw your pendulum."
+      "en": "Count the swings of your pendulum three times. Write each count. Then draw your pendulum.",
+      "de": "Zähle dreimal die Schwingungen deines Pendels. Schreibe jede Zahl auf. Male dann dein Pendel."
     },
     "3": {
-      "en": "Count the swings for three strings and find the middle counts. Color the bar graph and tell the pattern."
+      "en": "Count the swings for three strings and find the middle counts. Color the bar graph and tell the pattern.",
+      "de": "Zähle die Schwingungen von drei Fäden und finde die mittleren Zahlen. Male das Säulendiagramm aus und beschreibe, was dir auffällt."
     }
   },
   "G3-583": {
     "1": {
-      "en": "Roll the car onto two surfaces. Write how far it went. Circle where it went farther."
+      "en": "Roll the car onto two surfaces. Write how far it went. Circle where it went farther.",
+      "de": "Lass das Auto auf zwei Böden rollen. Schreibe auf, wie weit es gerollt ist. Kreise ein, wo es weiter gerollt ist."
     },
     "3": {
-      "en": "Test three surfaces, find the middle distances and color the bar graph. Explain your results with the word friction."
+      "en": "Test three surfaces, find the middle distances and color the bar graph. Explain your results with the word friction.",
+      "de": "Teste drei Böden, finde die mittleren Strecken und male das Säulendiagramm aus. Erkläre deine Ergebnisse mit dem Wort Reibung."
     }
   },
   "G3-584": {
     "1": {
-      "en": "Do each balloon test. Circle what happened."
+      "en": "Do each balloon test. Circle what happened.",
+      "de": "Mach jeden Versuch mit dem Luftballon. Kreise ein, was passiert ist."
     },
     "3": {
-      "en": "Predict, test and circle what happened. Then write what caused it."
+      "en": "Predict, test and circle what happened. Then write what caused it.",
+      "de": "Vermute, teste und kreise ein, was passiert ist. Schreibe dann auf, warum es passiert ist."
     }
   },
   "G3-585": {
@@ -9113,10 +9149,12 @@
   },
   "G3-594": {
     "1": {
-      "en": "Draw your mealworm four times and circle its stage. Then finish the life cycle."
+      "en": "Draw your mealworm four times and circle its stage. Then finish the life cycle.",
+      "de": "Male deinen Mehlwurm viermal und kreise sein Stadium ein. Ergänze dann den Lebenskreislauf."
     },
     "3": {
-      "en": "Keep the log, finish the life cycle and compare it with a butterfly’s life cycle."
+      "en": "Keep the log, finish the life cycle and compare it with a butterfly’s life cycle.",
+      "de": "Führe das Beobachtungsheft, ergänze den Lebenskreislauf und vergleiche ihn mit dem eines Schmetterlings."
     }
   },
   "G3-595": {
@@ -9137,18 +9175,22 @@
   },
   "G3-597": {
     "1": {
-      "en": "Read about two animal groups. Write how each group works and circle how it helps."
+      "en": "Read about two animal groups. Write how each group works and circle how it helps.",
+      "de": "Lies über zwei Tiergruppen. Schreibe auf, wie jede Gruppe lebt, und kreise ein, wie es ihr hilft."
     },
     "3": {
-      "en": "Read about four animal groups and fill in the chart. Then write a claim with two pieces of evidence."
+      "en": "Read about four animal groups and fill in the chart. Then write a claim with two pieces of evidence.",
+      "de": "Lies über vier Tiergruppen und schreibe zu jeder, wie sie lebt. Schreibe dann eine Behauptung mit zwei Belegen."
     }
   },
   "G3-598": {
     "1": {
-      "en": "Tally the moths of each color that were found. Then finish the sentence."
+      "en": "Tally the moths of each color that were found. Then finish the sentence.",
+      "de": "Mach Striche für die Falter jeder Farbe, die gefunden wurden. Ergänze dann den Satz."
     },
     "3": {
-      "en": "Tally the moths, color the bar graph and explain why the colors matter."
+      "en": "Tally the moths, color the bar graph and explain why the colors matter.",
+      "de": "Mach Striche für die Falter, male das Säulendiagramm aus und erkläre, warum die Farbe wichtig ist."
     }
   },
   "G3-599": {
@@ -9169,10 +9211,12 @@
   },
   "G3-601": {
     "1": {
-      "en": "Read about the highway. Look at the solution and circle each answer."
+      "en": "Read about the highway. Look at the solution and circle each answer.",
+      "de": "Lies über die Autobahn. Schau dir den Vorschlag an und kreise jede Antwort ein."
     },
     "3": {
-      "en": "Fill in the chart for both solutions. Then write a claim with evidence and one limit."
+      "en": "Fill in the chart for both solutions. Then write a claim with evidence and one limit.",
+      "de": "Fülle die Tabelle für beide Vorschläge aus. Schreibe dann eine Behauptung mit Beleg und einem Nachteil."
     }
   },
   "G3-602": {
@@ -9203,7 +9247,8 @@
   },
   "G3-605": {
     "3": {
-      "en": "Read each scene and circle your answers. Then write about an influence you noticed."
+      "en": "Read each scene and circle your answers. Then write about an influence you noticed.",
+      "de": "Lies jede Situation und kreise deine Antworten ein. Schreibe dann über einen Einfluss, der dir aufgefallen ist."
     }
   },
   "G3-606": {
@@ -9216,10 +9261,12 @@
   },
   "G3-607": {
     "1": {
-      "en": "Draw one room with two ways out. Draw the smoke alarm and the meeting place."
+      "en": "Draw one room with two ways out. Draw the smoke alarm and the meeting place.",
+      "de": "Male ein Zimmer mit zwei Wegen nach draußen. Male den Rauchmelder und den Treffpunkt."
     },
     "3": {
-      "en": "Draw your home escape plan. On the checklist, write your practice day and who tests the smoke alarms."
+      "en": "Draw your home escape plan. On the checklist, write your practice day and who tests the smoke alarms.",
+      "de": "Male euren Fluchtplan. Schreibe auf die Liste euren Übungstag und wer die Rauchmelder prüft."
     }
   },
   "G3-608": {
@@ -9240,11 +9287,13 @@
   "G3-610": {
     "1": {
       "en": "Read the steps with your teacher. Circle every fair solution. Then draw the friends after they work it out.",
-      "sv": "Läs stegen med läraren. Ringa in alla rättvisa lösningar. Rita sedan kompisarna när de har löst det."
+      "sv": "Läs stegen med läraren. Ringa in alla rättvisa lösningar. Rita sedan kompisarna när de har löst det.",
+      "de": "Lies die Schritte mit deiner Lehrkraft. Kreise jede faire Lösung ein. Male dann die Freunde, nachdem sie sich geeinigt haben."
     },
     "3": {
       "en": "Glue the steps in order and circle the fair solutions. Sort when to get a grown-up.",
-      "sv": "Klistra stegen i ordning och ringa in de rättvisa lösningarna. Sortera när ni ska hämta en vuxen."
+      "sv": "Klistra stegen i ordning och ringa in de rättvisa lösningarna. Sortera när ni ska hämta en vuxen.",
+      "de": "Klebe die Schritte der Reihe nach auf und kreise die fairen Lösungen ein. Ordne zu, wann ihr einen Erwachsenen holt."
     }
   },
   "G3-611": {
@@ -9481,13 +9530,15 @@
   },
   "G1-666": {
     "3": {
-      "en": "Color the box yellow for goods and green for services. Then read the labels and circle each label about a good from our town."
+      "en": "Color the box yellow for goods and green for services. Then read the labels and circle each label about a good from our town.",
+      "de": "Male Waren gelb und Dienstleistungen grün an. Lies dann die Schilder und kreise jedes Schild ein, das eine Ware aus unserem Ort nennt."
     }
   },
   "G1-667": {
     "3": {
       "en": "Match each sentence to its worker and circle what a family can spend pay on. Then write a job you would like.",
-      "sv": "Dra ett streck från varje mening till rätt person och ringa in vad en familj kan köpa för sin lön. Skriv sedan ett yrke du skulle vilja ha."
+      "sv": "Dra ett streck från varje mening till rätt person och ringa in vad en familj kan köpa för sin lön. Skriv sedan ett yrke du skulle vilja ha.",
+      "de": "Verbinde jeden Satz mit seinem Menschen und kreise ein, wofür eine Familie Geld ausgeben kann. Schreibe dann einen Beruf, den du gern hättest."
     }
   },
   "G1-668": {
@@ -9518,18 +9569,22 @@
   },
   "G2-614": {
     "1": {
-      "en": "Pick the rule you think matters most and write its number. Ask your partner for theirs. Finish the sentences, then write a word in each part of the circles."
+      "en": "Pick the rule you think matters most and write its number. Ask your partner for theirs. Finish the sentences, then write a word in each part of the circles.",
+      "de": "Wähle die Regel, die dir am wichtigsten ist, und schreibe ihre Nummer. Frag dein Partnerkind nach seiner. Schreibe die Sätze zu Ende und dann in jeden Teil der Kreise ein Wort."
     },
     "3": {
-      "en": "Write both views and fill in the circles. Then write one sentence for our class agreement that uses both ideas."
+      "en": "Write both views and fill in the circles. Then write one sentence for our class agreement that uses both ideas.",
+      "de": "Schreibe beide Meinungen auf und fülle die Kreise aus. Schreibe dann einen Satz für unsere Klassenvereinbarung, in dem beide Ideen stecken."
     }
   },
   "G2-615": {
     "1": {
-      "en": "Read each law. Write the letter of the problem the law stops."
+      "en": "Read each law. Write the letter of the problem the law stops.",
+      "de": "Lies jede Regel. Schreibe den Buchstaben des Problems dazu, das sie verhindert."
     },
     "3": {
-      "en": "Write the letter of the problem each law stops. Use each letter one time. Then pick one law and write why our community needs it."
+      "en": "Write the letter of the problem each law stops. Use each letter one time. Then pick one law and write why our community needs it.",
+      "de": "Schreibe zu jeder Regel den Buchstaben des Problems, das sie verhindert. Nimm jeden Buchstaben einmal. Wähle dann eine Regel und schreibe, warum unser Ort sie braucht."
     }
   },
   "G2-616": {
@@ -9539,20 +9594,24 @@
   },
   "G2-617": {
     "1": {
-      "en": "Circle every service of the government in the town."
+      "en": "Circle every service of the government in the town.",
+      "de": "Kreise im Ort jeden öffentlichen Dienst ein."
     },
     "3": {
-      "en": "Circle every service of the government and write who two of them help. Then write why one service helps everyone."
+      "en": "Circle every service of the government and write who two of them help. Then write why one service helps everyone.",
+      "de": "Kreise jeden öffentlichen Dienst ein und schreibe, wem zwei davon helfen. Schreibe dann, warum ein Dienst allen hilft."
     }
   },
   "G2-618": {
     "1": {
       "en": "Look at each place before and after. Circle who changed it: nature or people.",
-      "sv": "Titta på varje plats före och efter. Ringa in vem som ändrade den: naturen eller människor."
+      "sv": "Titta på varje plats före och efter. Ringa in vem som ändrade den: naturen eller människor.",
+      "de": "Schau dir jeden Ort vorher und nachher an. Kreise ein, wer ihn verändert hat: die Natur oder Menschen."
     },
     "3": {
       "en": "Circle who changed each place and write why. Then draw a place near our school that has changed and write how.",
-      "sv": "Ringa in vem som ändrade varje plats och skriv varför. Rita sedan en plats nära skolan som har förändrats och skriv hur."
+      "sv": "Ringa in vem som ändrade varje plats och skriv varför. Rita sedan en plats nära skolan som har förändrats och skriv hur.",
+      "de": "Kreise ein, wer jeden Ort verändert hat, und schreibe, warum. Male dann einen Ort nahe der Schule, der sich verändert hat, und schreibe, wie."
     }
   },
   "G2-619": {
@@ -9594,30 +9653,36 @@
   },
   "G2-624": {
     "1": {
-      "en": "Read both stories. Find one thing both stories say and underline it in blue. Find one thing only one story says and underline it in orange."
+      "en": "Read both stories. Find one thing both stories say and underline it in blue. Find one thing only one story says and underline it in orange.",
+      "de": "Lies beide Berichte. Unterstreiche etwas blau, das in beiden steht, und etwas orange, das nur in einem steht."
     },
     "3": {
-      "en": "Underline what both stories say in blue and what only one says in orange. Then write why the two people noticed different things."
+      "en": "Underline what both stories say in blue and what only one says in orange. Then write why the two people noticed different things.",
+      "de": "Unterstreiche blau, was in beiden steht, und orange, was nur in einem steht. Schreibe dann, warum die beiden auf verschiedene Dinge geachtet haben."
     }
   },
   "G2-625": {
     "1": {
       "en": "Look closely at the old photograph. Find and circle the five things. Then write one question you wonder about.",
-      "sv": "Titta noga på den gamla bilden. Hitta och ringa in de fem sakerna. Skriv sedan en fråga du undrar över."
+      "sv": "Titta noga på den gamla bilden. Hitta och ringa in de fem sakerna. Skriv sedan en fråga du undrar över.",
+      "de": "Schau dir das alte Bild genau an. Finde die fünf Dinge und kreise sie ein. Schreibe dann eine Frage, die du dir stellst."
     },
     "3": {
       "en": "Write what you see and think, and three questions you wonder about. Then write how we could find out an answer.",
-      "sv": "Skriv vad du ser och tror och tre frågor du undrar över. Skriv sedan hur vi kan ta reda på ett svar."
+      "sv": "Skriv vad du ser och tror och tre frågor du undrar över. Skriv sedan hur vi kan ta reda på ett svar.",
+      "de": "Schreibe, was du siehst und was du glaubst, und drei Fragen. Schreibe dann, wie wir eine Antwort herausfinden könnten."
     }
   },
   "G2-626": {
     "3": {
-      "en": "Circle the most likely reason and copy the sentence that says the town grew and tells why. Then write why one of the other reasons is less likely."
+      "en": "Circle the most likely reason and copy the sentence that says the town grew and tells why. Then write why one of the other reasons is less likely.",
+      "de": "Kreise den besten Grund ein und schreibe den Satz ab, der ihn nennt. Schreibe dann, warum ein anderer Grund weniger gut passt."
     }
   },
   "G2-627": {
     "3": {
-      "en": "Color tools and machines blue and skills orange. Then finish the sentence about the baker."
+      "en": "Color tools and machines blue and skills orange. Then finish the sentence about the baker.",
+      "de": "Male Werkzeuge und Maschinen blau an und Wissen und Können orange. Schreibe dann den Satz über den Bäcker zu Ende."
     }
   },
   "G2-628": {
@@ -9640,7 +9705,8 @@
   },
   "G3-612": {
     "3": {
-      "en": "Write the virtue each situation calls for, using each word one time, and what a good citizen would do. Then write a situation of your own for a partner."
+      "en": "Write the virtue each situation calls for, using each word one time, and what a good citizen would do. Then write a situation of your own for a partner.",
+      "de": "Schreibe zu jeder Situation den passenden Wert, nimm jedes Wort einmal, und was richtig wäre. Schreibe dann eine eigene Situation für dein Partnerkind."
     }
   },
   "G3-613": {
@@ -9669,10 +9735,12 @@
   },
   "G3-616": {
     "1": {
-      "en": "Draw our neighborhood on the grid around the school. Copy the key's symbols, write a title and the compass rose letters, and check off each place. Then write the squares of four places for a partner."
+      "en": "Draw our neighborhood on the grid around the school. Copy the key's symbols, write a title and the compass rose letters, and check off each place. Then write the squares of four places for a partner.",
+      "de": "Zeichne die Umgebung der Schule in das Gitter und hake jeden Ort ab. Schreibe dann für dein Partnerkind die Kästchen von vier Orten auf."
     },
     "3": {
-      "en": "Draw our neighborhood with a title, a compass rose, a scale and a key. Write the squares of four places for a partner. Then write two directions with distances."
+      "en": "Draw our neighborhood with a title, a compass rose, a scale and a key. Write the squares of four places for a partner. Then write two directions with distances.",
+      "de": "Zeichne unsere Umgebung mit Titel, Windrose, Maßstab und Legende. Schreibe für dein Partnerkind die Kästchen von vier Orten auf. Schreibe dann zwei Wegbeschreibungen mit Entfernungen."
     }
   },
   "G3-617": {
@@ -9725,10 +9793,12 @@
   },
   "G3-623": {
     "1": {
-      "en": "Read about the problem. Circle the solution you choose. Then finish two sentences of a letter to the city council."
+      "en": "Read about the problem. Circle the solution you choose. Then finish two sentences of a letter to the city council.",
+      "de": "Lies über das Problem. Kreise die Lösung ein, die du wählst. Ergänze dann zwei Sätze eines Briefes an den Gemeinderat."
     },
     "3": {
-      "en": "Write three solutions with a cost and a benefit for each, and a letter to the city council. Then circle who would carry out the plan."
+      "en": "Write three solutions with a cost and a benefit for each, and a letter to the city council. Then circle who would carry out the plan.",
+      "de": "Schreibe drei Lösungen mit Kosten und Nutzen und einen Brief an den Gemeinderat. Kreise dann ein, wer den Plan umsetzt."
     }
   },
   "G3-624": {
@@ -9746,20 +9816,24 @@
   },
   "G3-626": {
     "3": {
-      "en": "Write what each part of life is like today and finish the sentences. Then write which change mattered most, and why."
+      "en": "Write what each part of life is like today and finish the sentences. Then write which change mattered most, and why.",
+      "de": "Schreibe auf, wie es heute ist, und ergänze die Sätze. Schreibe dann, welche Veränderung am wichtigsten war und warum."
     }
   },
   "G3-627": {
     "1": {
-      "en": "Look at the bakery. Read what each kind of resource is. Write each card in its column: natural, human or capital."
+      "en": "Look at the bakery. Read what each kind of resource is. Write each card in its column: natural, human or capital.",
+      "de": "Schau dir die Bäckerei an. Lies, was jede Spalte bedeutet. Schreibe jede Karte in ihre Spalte."
     },
     "3": {
-      "en": "Write each card in its column. Then fill in the chart for a business in our town."
+      "en": "Write each card in its column. Then fill in the chart for a business in our town.",
+      "de": "Schreibe jede Karte in ihre Spalte. Fülle dann die Tabelle für einen Betrieb in unserem Ort aus."
     }
   },
   "G3-628": {
     "3": {
-      "en": "Draw a line from each cause to its effect, using each effect one time. Then write about a change in our town, its cause and your source."
+      "en": "Draw a line from each cause to its effect, using each effect one time. Then write about a change in our town, its cause and your source.",
+      "de": "Verbinde jede Ursache mit ihrer Folge, nimm jede Folge einmal. Schreibe dann über eine Veränderung in unserem Ort, ihre Ursache und deine Quelle."
     }
   },
   "G3-629": {
@@ -15406,99 +15480,120 @@
   "G2-742": {
     "1": {
       "en": "Tick each species you find and draw the one you liked best.",
-      "sv": "Pricka av varje art du hittar och rita den du tyckte bäst om."
+      "sv": "Pricka av varje art du hittar och rita den du tyckte bäst om.",
+      "de": "Hake jede Art ab, die du findest, und male die, die dir am besten gefallen hat."
     },
     "2": {
       "en": "Check whether it is a tree, another plant, an animal or a fungus. Write a species you found.",
-      "sv": "Kryssa om det är ett träd, en annan växt, ett djur eller en svamp. Skriv en art ni hittade."
+      "sv": "Kryssa om det är ett träd, en annan växt, ett djur eller en svamp. Skriv en art ni hittade.",
+      "de": "Kreuze an: Baum, andere Pflanze, Tier oder Pilz. Schreibe eine Art auf, die ihr gefunden habt."
     },
     "3": {
       "en": "Sort the species, check whether the sentences are true and write which species you found most of.",
-      "sv": "Sortera arterna, kryssa om meningarna stämmer och skriv vilken art ni hittade flest av."
+      "sv": "Sortera arterna, kryssa om meningarna stämmer och skriv vilken art ni hittade flest av.",
+      "de": "Kreuze für jede Art an, was sie ist, prüfe die Sätze und schreibe, von welcher Art ihr am meisten gefunden habt."
     }
   },
   "G2-743": {
     "1": {
       "en": "Tick the small animals you find, count the legs and draw an animal you saw in the magnifier.",
-      "sv": "Pricka av de smådjur du hittar, räkna benen och rita ett djur du såg i luppen."
+      "sv": "Pricka av de smådjur du hittar, räkna benen och rita ett djur du såg i luppen.",
+      "de": "Hake die Kleintiere ab, die du findest, schreibe, wie viele Beine sie haben, und male ein Tier aus der Becherlupe."
     },
     "2": {
       "en": "Count the legs and write how many. Check whether the animal is an insect.",
-      "sv": "Räkna benen och skriv hur många. Kryssa om djuret är en insekt."
+      "sv": "Räkna benen och skriv hur många. Kryssa om djuret är en insekt.",
+      "de": "Schreibe, wie viele Beine jedes Tier hat. Kreuze an, ob das Tier ein Insekt ist."
     },
     "3": {
       "en": "Count the legs, check whether the sentences are true and write how you know the ant is an insect.",
-      "sv": "Räkna benen, kryssa om meningarna stämmer och skriv hur du vet att myran är en insekt."
+      "sv": "Räkna benen, kryssa om meningarna stämmer och skriv hur du vet att myran är en insekt.",
+      "de": "Schreibe die Zahl der Beine, kreuze an, ob die Sätze stimmen, und schreibe, woran du erkennst, dass die Ameise ein Insekt ist."
     }
   },
   "G2-744": {
     "1": {
       "en": "Write 1, 2, 3, 4 in the order the water disappears. Draw the dish today.",
-      "sv": "Skriv 1, 2, 3, 4 i den ordning vattnet försvinner. Rita fatet i dag."
+      "sv": "Skriv 1, 2, 3, 4 i den ordning vattnet försvinner. Rita fatet i dag.",
+      "de": "Schreibe 1, 2, 3, 4 in der Reihenfolge, in der das Wasser verschwindet. Male die Schale, wie sie heute aussieht."
     },
     "2": {
       "en": "Draw a line where the water is each day and check what is left in the dish of salt water.",
-      "sv": "Rita ett streck där vattnet är varje dag och kryssa vad som finns kvar i fatet med saltvatten."
+      "sv": "Rita ett streck där vattnet är varje dag och kryssa vad som finns kvar i fatet med saltvatten.",
+      "de": "Zeichne jeden Tag einen Strich, wo das Wasser steht, und kreuze an, was in der Schale mit Salzwasser übrig bleibt."
     },
     "3": {
       "en": "Check where the water goes, check whether the sentences are true and write what happened.",
-      "sv": "Kryssa vart vattnet tar vägen, kryssa om meningarna stämmer och skriv vad som hände."
+      "sv": "Kryssa vart vattnet tar vägen, kryssa om meningarna stämmer och skriv vad som hände.",
+      "de": "Kreuze an, wohin das Wasser verschwindet und ob die Sätze stimmen. Schreibe, was passiert ist."
     }
   },
   "G2-745": {
     "1": {
       "en": "Write the right number next to gravel, sand and coffee filter. Guess and draw the water before and after.",
-      "sv": "Skriv rätt nummer vid grus, sand och kaffefilter. Gissa och rita vattnet före och efter."
+      "sv": "Skriv rätt nummer vid grus, sand och kaffefilter. Gissa och rita vattnet före och efter.",
+      "de": "Schreibe die richtige Nummer zu Kies, Sand und Kaffeefilter. Vermute und male das Wasser vorher und nachher."
     },
     "2": {
       "en": "Write 1 to 5 in the order you build the filter. Check whether you may drink the water.",
-      "sv": "Skriv 1 till 5 i den ordning du bygger filtret. Kryssa om du får dricka vattnet."
+      "sv": "Skriv 1 till 5 i den ordning du bygger filtret. Kryssa om du får dricka vattnet.",
+      "de": "Schreibe 1 bis 5 in der Reihenfolge, in der du den Filter baust. Kreuze an, ob du das Wasser trinken darfst."
     },
     "3": {
       "en": "Write the right number next to the parts, check whether the sentences are true and write why the water gets clearer.",
-      "sv": "Skriv rätt nummer vid delarna, kryssa om meningarna stämmer och skriv varför vattnet blir klarare."
+      "sv": "Skriv rätt nummer vid delarna, kryssa om meningarna stämmer och skriv varför vattnet blir klarare.",
+      "de": "Schreibe die richtige Nummer zu den Teilen, kreuze an, ob die Sätze stimmen, und schreibe, warum das Wasser klarer wird."
     }
   },
   "G2-746": {
     "1": {
       "en": "Check: lever, wheel and axle or ramp. Draw a thing that has wheels.",
-      "sv": "Kryssa: hävstång, hjul och axel eller lutande plan. Rita en sak som har hjul."
+      "sv": "Kryssa: hävstång, hjul och axel eller lutande plan. Rita en sak som har hjul.",
+      "de": "Kreuze an: Hebel, Rad und Achse oder schiefe Ebene. Male etwas, das Räder hat."
     },
     "2": {
       "en": "Check what each thing is. Write a thing at home that has a wheel and axle.",
-      "sv": "Kryssa vad varje sak är. Skriv en sak hemma som har hjul och axel."
+      "sv": "Kryssa vad varje sak är. Skriv en sak hemma som har hjul och axel.",
+      "de": "Kreuze an, was jeder Gegenstand ist. Schreibe etwas von zu Hause auf, das Rad und Achse hat."
     },
     "3": {
       "en": "Check what each thing is, check whether the sentences are true and write how a ramp helps you.",
-      "sv": "Kryssa vad varje sak är, kryssa om meningarna stämmer och skriv hur en ramp hjälper dig."
+      "sv": "Kryssa vad varje sak är, kryssa om meningarna stämmer och skriv hur en ramp hjälper dig.",
+      "de": "Kreuze an, was jeder Gegenstand ist, kreuze an, ob die Sätze stimmen, und schreibe, wie dir eine Rampe hilft."
     }
   },
   "G2-747": {
     "1": {
       "en": "Count the tally marks and write how many voted for each thing. Check what won.",
-      "sv": "Räkna strecken och skriv hur många röstade på varje sak. Kryssa vad som vann."
+      "sv": "Räkna strecken och skriv hur många röstade på varje sak. Kryssa vad som vann.",
+      "de": "Zähle die Striche und schreibe, wie viele für jede Sache gestimmt haben. Kreuze an, was gewonnen hat."
     },
     "2": {
       "en": "Check what won and count the votes.",
-      "sv": "Kryssa vad som vann och räkna rösterna."
+      "sv": "Kryssa vad som vann och räkna rösterna.",
+      "de": "Kreuze an, zähle und schreibe, was die Klasse für die anderen Kinder tun kann."
     },
     "3": {
       "en": "Read the vote, check whether the sentences are true and write why everyone may say what they think.",
-      "sv": "Läs omröstningen, kryssa om meningarna stämmer och skriv varför alla ska få säga vad de tycker."
+      "sv": "Läs omröstningen, kryssa om meningarna stämmer och skriv varför alla ska få säga vad de tycker.",
+      "de": "Lies die Abstimmung, kreuze an, ob die Sätze stimmen, und schreibe, warum alle sagen dürfen, was sie denken."
     }
   },
   "G2-748": {
     "1": {
       "en": "Check true or false. Draw when you help a friend.",
-      "sv": "Kryssa sant eller falskt. Rita när du hjälper en kompis."
+      "sv": "Kryssa sant eller falskt. Rita när du hjälper en kompis.",
+      "de": "Kreuze an: richtig oder falsch. Male, wie du einem anderen Kind hilfst."
     },
     "2": {
       "en": "Check true or false and check the best thing you can do.",
-      "sv": "Kryssa sant eller falskt och kryssa det bästa du kan göra."
+      "sv": "Kryssa sant eller falskt och kryssa det bästa du kan göra.",
+      "de": "Kreuze an: richtig oder falsch, und kreuze das Beste an, was du tun kannst."
     },
     "3": {
       "en": "Check the best thing you can do and write what you can say when someone is treated badly.",
-      "sv": "Kryssa det bästa du kan göra och skriv vad du kan säga när någon blir illa behandlad."
+      "sv": "Kryssa det bästa du kan göra och skriv vad du kan säga när någon blir illa behandlad.",
+      "de": "Kreuze das Beste an, was du tun kannst, und schreibe, was du sagen kannst, wenn jemand schlecht behandelt wird."
     }
   },
   "G2-749": {
@@ -15560,15 +15655,18 @@
   "G2-753": {
     "1": {
       "en": "Check natural or cultural and draw something around the school that people built.",
-      "sv": "Kryssa natur eller kultur och rita något runt skolan som människor har byggt."
+      "sv": "Kryssa natur eller kultur och rita något runt skolan som människor har byggt.",
+      "de": "Kreuze an: Natur oder von Menschen gemacht. Male etwas rund um die Schule, das Menschen gebaut haben."
     },
     "2": {
       "en": "Check natural or cultural and check whether the sentences are true.",
-      "sv": "Kryssa natur eller kultur och kryssa om meningarna stämmer."
+      "sv": "Kryssa natur eller kultur och kryssa om meningarna stämmer.",
+      "de": "Kreuze an: Natur oder von Menschen gemacht. Kreuze an, ob die Sätze stimmen."
     },
     "3": {
       "en": "Check natural or cultural, check whether the sentences are true and write two things in the cultural landscape.",
-      "sv": "Kryssa natur eller kultur, kryssa om meningarna stämmer och skriv två saker i kulturlandskapet."
+      "sv": "Kryssa natur eller kultur, kryssa om meningarna stämmer och skriv två saker i kulturlandskapet.",
+      "de": "Kreuze an: Natur oder von Menschen gemacht, und ob die Sätze stimmen. Schreibe zwei Dinge auf, die Menschen gemacht haben."
     }
   },
   "G2-754": {
@@ -15637,13 +15735,16 @@
   },
   "G2-757": {
     "1": {
-      "en": "Read the story. Draw a line from each job to who does it."
+      "en": "Read the story. Draw a line from each job to who does it.",
+      "de": "Lies die Geschichte. Verbinde jede Aufgabe mit dem, der sie macht."
     },
     "2": {
-      "en": "Read the story. Draw a line from each job to who does it. Circle the leader in charge."
+      "en": "Read the story. Draw a line from each job to who does it. Circle the leader in charge.",
+      "de": "Lies die Geschichte. Verbinde jede Aufgabe mit dem, der sie macht. Kreise ein, wer alles leitet."
     },
     "3": {
-      "en": "Read the story. Match each job to who does it. Circle the leader. Write about your class job."
+      "en": "Read the story. Match each job to who does it. Circle the leader. Write about your class job.",
+      "de": "Lies die Geschichte. Verbinde jede Aufgabe mit dem, der sie macht, und kreise ein, wer alles leitet. Schreibe über deinen Klassendienst."
     }
   },
   "G3-787": {
@@ -15670,24 +15771,30 @@
   },
   "G3-789": {
     "1": {
-      "en": "Read what each person says. Draw a line to what shapes the view."
+      "en": "Read what each person says. Draw a line to what shapes the view.",
+      "de": "Lies, was jeder Mensch sagt. Verbinde es mit dem, was hinter seiner Meinung steckt."
     },
     "2": {
-      "en": "Draw a line from each view to what shapes it. Then write your own view and why."
+      "en": "Draw a line from each view to what shapes it. Then write your own view and why.",
+      "de": "Verbinde jede Meinung mit dem, was dahintersteckt. Schreibe dann deine eigene Meinung und warum."
     },
     "3": {
-      "en": "Match each view to what shapes it. Write your view and what someone who disagrees might care about."
+      "en": "Match each view to what shapes it. Write your view and what someone who disagrees might care about.",
+      "de": "Verbinde jede Meinung mit dem, was dahintersteckt. Schreibe deine Meinung und was jemandem wichtig sein könnte, der anders denkt."
     }
   },
   "G3-790": {
     "1": {
-      "en": "Read the choice. For each card, circle the choice it goes with, then benefit or cost."
+      "en": "Read the choice. For each card, circle the choice it goes with, then benefit or cost.",
+      "de": "Lies, wofür man sich entscheiden kann. Kreise bei jeder Karte die Wahl ein, dann Nutzen oder Kosten."
     },
     "2": {
-      "en": "For each card, circle the choice, then benefit or cost. Write what you would choose and give up."
+      "en": "For each card, circle the choice, then benefit or cost. Write what you would choose and give up.",
+      "de": "Kreise bei jeder Karte die Wahl ein, dann Nutzen oder Kosten. Schreibe, was du wählen würdest und worauf du verzichtest."
     },
     "3": {
-      "en": "For each card, circle the choice, then benefit or cost. Write what you would choose and give up."
+      "en": "For each card, circle the choice, then benefit or cost. Write what you would choose and give up.",
+      "de": "Kreise bei jeder Karte die Wahl ein, dann Nutzen oder Kosten. Schreibe, was du wählen würdest und worauf du verzichtest."
     }
   },
   "G3-791": {
@@ -15769,13 +15876,16 @@
   },
   "G3-798": {
     "1": {
-      "en": "Read the diary and the newspaper. Circle which source says each thing."
+      "en": "Read the diary and the newspaper. Circle which source says each thing.",
+      "de": "Lies das Tagebuch und die Zeitung. Kreise ein, welche Quelle was sagt."
     },
     "2": {
-      "en": "Read both sources. Circle which source says each thing."
+      "en": "Read both sources. Circle which source says each thing.",
+      "de": "Lies beide Quellen. Kreise ein, welche Quelle was sagt."
     },
     "3": {
-      "en": "Circle which source says each thing. Then write which one tells more about feelings."
+      "en": "Circle which source says each thing. Then write which one tells more about feelings.",
+      "de": "Kreise ein, welche Quelle was sagt. Schreibe dann, welche mehr über Gefühle erzählt."
     }
   },
   "G3-799": {
@@ -15846,13 +15956,16 @@
   },
   "G3-804": {
     "1": {
-      "en": "Read about the classmate. Circle if each action helps or does not help."
+      "en": "Read about the classmate. Circle if each action helps or does not help.",
+      "de": "Lies über das Kind. Kreise ein, ob jede Handlung hilft oder nicht hilft."
     },
     "2": {
-      "en": "Circle if each action helps or does not help. Write how a friend can help."
+      "en": "Circle if each action helps or does not help. Write how a friend can help.",
+      "de": "Kreise ein, ob jede Handlung hilft oder nicht hilft. Schreibe, wie ein Freund helfen kann."
     },
     "3": {
-      "en": "Circle helps or does not help, and write why. Write how a friend can help and how people stay healthy."
+      "en": "Circle helps or does not help, and write why. Write how a friend can help and how people stay healthy.",
+      "de": "Kreise ein: hilft oder hilft nicht, und schreibe, warum. Schreibe, wie ein Freund helfen kann und wie Menschen gesund bleiben."
     }
   },
   "G3-805": {
@@ -15945,13 +16058,16 @@
   },
   "G3-813": {
     "1": {
-      "en": "Read each action. Circle listening or not listening."
+      "en": "Read each action. Circle listening or not listening.",
+      "de": "Lies jede Handlung. Kreise ein: zuhören oder nicht zuhören."
     },
     "2": {
-      "en": "Circle listening or not listening. Then role-play with a partner who checks each step."
+      "en": "Circle listening or not listening. Then role-play with a partner who checks each step.",
+      "de": "Kreise ein: zuhören oder nicht zuhören. Spiele dann mit einem Partnerkind, das jeden Schritt abhakt."
     },
     "3": {
-      "en": "Circle listening or not listening. Role-play with a partner. Say back what you heard."
+      "en": "Circle listening or not listening. Role-play with a partner. Say back what you heard.",
+      "de": "Kreise ein: zuhören oder nicht zuhören. Spiele mit einem Partnerkind. Sag mit eigenen Worten, was du gehört hast."
     }
   },
   "G3-814": {
@@ -15967,13 +16083,16 @@
   },
   "G3-815": {
     "1": {
-      "en": "Circle the clear, kind way to set each boundary. Circle how to respect one."
+      "en": "Circle the clear, kind way to set each boundary. Circle how to respect one.",
+      "de": "Kreise ein, wie man jede Grenze klar und freundlich zeigt. Kreise ein, wie man sie achtet."
     },
     "2": {
-      "en": "Circle the clear, kind boundary and how to respect one. Write a boundary of yours."
+      "en": "Circle the clear, kind boundary and how to respect one. Write a boundary of yours.",
+      "de": "Kreise die klare, freundliche Grenze ein und wie man sie achtet. Schreibe eine Grenze von dir auf."
     },
     "3": {
-      "en": "Circle the clear boundaries and how to respect them. Write yours, and what you can do if it is not respected."
+      "en": "Circle the clear boundaries and how to respect them. Write yours, and what you can do if it is not respected.",
+      "de": "Kreise die klaren Grenzen ein und wie man sie achtet. Schreibe deine auf und was du tun kannst, wenn sie nicht geachtet wird."
     }
   },
   "G3-816": {
@@ -16986,13 +17105,16 @@
   },
   "G2-777": {
     "1": {
-      "en": "Find the three places on the map and read their cards. Circle the letter of the place each sentence tells about."
+      "en": "Find the three places on the map and read their cards. Circle the letter of the place each sentence tells about.",
+      "de": "Sucht die drei Orte auf der Weltkarte. Lies die Ortskarten und kreise zu jedem Satz den Buchstaben ein."
     },
     "2": {
-      "en": "Read the place cards. Write the letter of the place each sentence tells about."
+      "en": "Read the place cards. Write the letter of the place each sentence tells about.",
+      "de": "Lies die Ortskarten. Schreibe zu jedem Satz den Buchstaben des Ortes."
     },
     "3": {
-      "en": "Read the place cards and write the letter for each sentence. Then finish the because sentence."
+      "en": "Read the place cards and write the letter for each sentence. Then finish the because sentence.",
+      "de": "Lies die Ortskarten und schreibe zu jedem Satz den Buchstaben. Beende dann den weil-Satz."
     }
   },
   "G2-778": {
@@ -17008,13 +17130,16 @@
   },
   "G3-841": {
     "1": {
-      "en": "Check if each test is fair. Test your model house three times, keeping the fan the same. Write one change to try next."
+      "en": "Check if each test is fair. Test your model house three times, keeping the fan the same. Write one change to try next.",
+      "de": "Prüfe, ob jeder Versuch fair ist. Teste dein Modellhaus dreimal mit demselben Ventilator, im selben Abstand und auf derselben Stufe. Schreibe deine nächste Änderung auf."
     },
     "2": {
-      "en": "Check if each test is fair. Read the class data: what failed first, and which change fixed it? Plan your next change."
+      "en": "Check if each test is fair. Read the class data: what failed first, and which change fixed it? Plan your next change.",
+      "de": "Prüfe, ob jeder Versuch fair ist. Lies die Daten der Klasse: Was gab zuerst nach, und was hat geholfen? Plane deine nächste Veränderung."
     },
     "3": {
-      "en": "Check if each test is fair. Find the class test that was not fair and why. Then write what the class should do now."
+      "en": "Check if each test is fair. Find the class test that was not fair and why. Then write what the class should do now.",
+      "de": "Prüfe, ob jeder Versuch fair ist. Finde den Versuch der Klasse, der nicht fair war, und warum. Schreibe dann, was die Klasse jetzt tun soll."
     }
   },
   "G3-842": {
@@ -17164,13 +17289,16 @@
   },
   "G1-831": {
     "1": {
-      "en": "Read the box. Circle the food group of each food."
+      "en": "Read the box. Circle the food group of each food.",
+      "de": "Lies den Kasten. Kreise bei jedem Lebensmittel seine Gruppe ein."
     },
     "2": {
-      "en": "Circle the food group of each food. Then circle what each food gives your body."
+      "en": "Circle the food group of each food. Then circle what each food gives your body.",
+      "de": "Kreise bei jedem Lebensmittel seine Gruppe ein. Verbinde dann jedes Lebensmittel mit dem, was es deinem Körper gibt."
     },
     "3": {
-      "en": "Circle the food groups and what the foods give. Then write."
+      "en": "Circle the food groups and what the foods give. Then write.",
+      "de": "Kreise die Gruppen ein und verbinde, was die Lebensmittel geben. Schreibe dann."
     }
   },
   "G1-832": {
@@ -17200,13 +17328,16 @@
   },
   "G1-834": {
     "1": {
-      "en": "Read the box. Circle the food that often causes a food allergy."
+      "en": "Read the box. Circle the food that often causes a food allergy.",
+      "de": "Lies den Kasten. Kreise das Lebensmittel ein, das oft eine Allergie auslöst."
     },
     "2": {
-      "en": "Circle the foods that often cause allergies. Then sort the cards: safe and kind, or not."
+      "en": "Circle the foods that often cause allergies. Then sort the cards: safe and kind, or not.",
+      "de": "Kreise die Lebensmittel ein, die oft Allergien auslösen. Sortiere dann die Karten: hilft dem Kind oder schadet dem Kind."
     },
     "3": {
-      "en": "Find the snack that is not safe, sort the cards, and write."
+      "en": "Find the snack that is not safe, sort the cards, and write.",
+      "de": "Kreuze die Antworten an, sortiere die Karten und schreibe."
     }
   },
   "G1-835": {
@@ -17306,13 +17437,16 @@
   },
   "G2-800": {
     "1": {
-      "en": "Read the box. Does it spread germs or stop germs? Circle one."
+      "en": "Read the box. Does it spread germs or stop germs? Circle one.",
+      "de": "Lies den Kasten. Verbreitet es Keime oder hält es Keime auf? Kreise ein."
     },
     "2": {
-      "en": "Sort the cards. Then check the best answer to each problem."
+      "en": "Sort the cards. Then check the best answer to each problem.",
+      "de": "Sortiere die Karten. Kreuze dann bei jeder Aufgabe die beste Antwort an."
     },
     "3": {
-      "en": "Sort the cards, check the best answers, and write."
+      "en": "Sort the cards, check the best answers, and write.",
+      "de": "Sortiere die Karten, kreuze die besten Antworten an und schreibe."
     }
   },
   "G2-801": {
@@ -17328,24 +17462,30 @@
   },
   "G2-802": {
     "1": {
-      "en": "Read the box. Warning sign or normal bite? Circle one."
+      "en": "Read the box. Warning sign or normal bite? Circle one.",
+      "de": "Lies den Kasten. Warnzeichen oder normaler Stich? Kreise ein."
     },
     "2": {
-      "en": "Sort the cards. Then check what to do in each problem."
+      "en": "Sort the cards. Then check what to do in each problem.",
+      "de": "Sortiere die Karten. Kreuze dann bei jeder Aufgabe an, was zu tun ist."
     },
     "3": {
-      "en": "Sort the cards, check what to do, and write."
+      "en": "Sort the cards, check what to do, and write.",
+      "de": "Sortiere die Karten, kreuze an, was zu tun ist, und schreibe."
     }
   },
   "G2-803": {
     "1": {
-      "en": "Read the box. Circle the nutrient each food gives you most."
+      "en": "Read the box. Circle the nutrient each food gives you most.",
+      "de": "Lies den Kasten. Kreise ein, welchen Nährstoff jedes Lebensmittel vor allem gibt."
     },
     "2": {
-      "en": "Circle the nutrient of each food. Then circle the healthier choice in each food group."
+      "en": "Circle the nutrient of each food. Then circle the healthier choice in each food group.",
+      "de": "Kreise den Nährstoff ein. Kreuze dann die gesündere Wahl an."
     },
     "3": {
-      "en": "Sort the foods, circle the healthier choices, and write."
+      "en": "Sort the foods, circle the healthier choices, and write.",
+      "de": "Sortiere die Lebensmittel, kreuze die gesünderen Wahlen an und schreibe."
     }
   },
   "G2-804": {
@@ -17394,35 +17534,44 @@
   },
   "G2-808": {
     "1": {
-      "en": "Read the box. Which feeling does each thought bring? Circle one."
+      "en": "Read the box. Which feeling does each thought bring? Circle one.",
+      "de": "Lies den Kasten. Welches Gefühl macht jeder Gedanke? Verbinde."
     },
     "2": {
-      "en": "Match thoughts to feelings. Then check the healthy way to say it."
+      "en": "Match thoughts to feelings. Then check the healthy way to say it.",
+      "de": "Verbinde Gedanken und Gefühle. Kreuze dann an, wie man es gut sagen kann."
     },
     "3": {
-      "en": "Match thoughts to feelings, check the healthy ways, and write."
+      "en": "Match thoughts to feelings, check the healthy ways, and write.",
+      "de": "Verbinde Gedanken und Gefühle, kreuze an, wie man es gut sagen kann, und schreibe."
     }
   },
   "G2-809": {
     "1": {
-      "en": "Read the box and the clues. Circle how each person feels."
+      "en": "Read the box and the clues. Circle how each person feels.",
+      "de": "Lies den Kasten und die Hinweise. Verbinde: Wie fühlt sich jeder?"
     },
     "2": {
-      "en": "Read the clues. Circle the feeling. Then check what you could do."
+      "en": "Read the clues. Circle the feeling. Then check what you could do.",
+      "de": "Lies die Hinweise und verbinde das Gefühl. Kreuze dann die beste Antwort an."
     },
     "3": {
-      "en": "Read the clues, check what you could do, and write."
+      "en": "Read the clues, check what you could do, and write.",
+      "de": "Lies die Hinweise, kreuze die beste Antwort an und schreibe."
     }
   },
   "G2-810": {
     "1": {
-      "en": "Read the box. Circle a good friend or not a good friend."
+      "en": "Read the box. Circle a good friend or not a good friend.",
+      "de": "Lies den Kasten. Kreise ein: ein guter Freund oder kein guter Freund."
     },
     "2": {
-      "en": "Sort the cards. Then check how to keep or fix the friendship."
+      "en": "Sort the cards. Then check how to keep or fix the friendship.",
+      "de": "Sortiere die Karten. Kreuze dann an, wie man eine Freundschaft erhält oder wieder gut macht."
     },
     "3": {
-      "en": "Sort the cards, number the steps, check the best answer, and write."
+      "en": "Sort the cards, number the steps, check the best answer, and write.",
+      "de": "Sortiere die Karten, nummeriere die Schritte, kreuze die beste Antwort an und schreibe."
     }
   },
   "G2-811": {
@@ -17449,13 +17598,16 @@
   },
   "G2-813": {
     "1": {
-      "en": "Read the box. Safe or unsafe? Circle one for each card."
+      "en": "Read the box. Safe or unsafe? Circle one for each card.",
+      "de": "Lies den Kasten. Sicher oder nicht sicher? Kreise bei jeder Karte ein."
     },
     "2": {
-      "en": "Sort the cards. Then check what to do in each problem."
+      "en": "Sort the cards. Then check what to do in each problem.",
+      "de": "Sortiere die Karten. Kreuze dann bei jeder Aufgabe an, was zu tun ist."
     },
     "3": {
-      "en": "Sort the cards, check what to do, and write."
+      "en": "Sort the cards, check what to do, and write.",
+      "de": "Sortiere die Karten, kreuze an, was zu tun ist, und schreibe."
     }
   },
   "G2-814": {
@@ -17485,24 +17637,30 @@
   },
   "G2-816": {
     "1": {
-      "en": "Read the box. Safe or unsafe request? Circle one."
+      "en": "Read the box. Safe or unsafe request? Circle one.",
+      "de": "Lies den Kasten. Sicher oder unsichere Anfrage? Kreise ein."
     },
     "2": {
-      "en": "Sort the cards. Then check what to do in each problem."
+      "en": "Sort the cards. Then check what to do in each problem.",
+      "de": "Sortiere die Karten. Kreuze dann bei jeder Aufgabe an, was zu tun ist."
     },
     "3": {
-      "en": "Sort the cards, check what to do, and write about staying safe online."
+      "en": "Sort the cards, check what to do, and write about staying safe online.",
+      "de": "Sortiere die Karten, kreuze an, was zu tun ist, und schreibe, wie du im Internet sicher bleibst."
     }
   },
   "G2-817": {
     "1": {
-      "en": "Read the box. Reporting or tattling? Circle one for each card."
+      "en": "Read the box. Reporting or tattling? Circle one for each card.",
+      "de": "Lies den Kasten. Hilfe holen oder petzen? Kreise bei jeder Karte ein."
     },
     "2": {
-      "en": "Sort the cards. Then check the best answer to each problem."
+      "en": "Sort the cards. Then check the best answer to each problem.",
+      "de": "Sortiere die Karten. Kreuze dann bei jeder Aufgabe die beste Antwort an."
     },
     "3": {
-      "en": "Sort the cards, check the best answers, and write."
+      "en": "Sort the cards, check the best answers, and write.",
+      "de": "Sortiere die Karten, kreuze die besten Antworten an und schreibe."
     }
   },
   "G3-870": {
@@ -17562,35 +17720,44 @@
   },
   "G3-875": {
     "1": {
-      "en": "Read the box. Proper use or misuse? Circle one for each card."
+      "en": "Read the box. Proper use or misuse? Circle one for each card.",
+      "de": "Lies den Kasten. Richtig oder falsch benutzt? Kreise bei jeder Karte eins ein."
     },
     "2": {
-      "en": "Sort the cards. Then circle a harmful effect of each substance."
+      "en": "Sort the cards. Then circle a harmful effect of each substance.",
+      "de": "Kreise bei jeder Karte ein. Kreise dann zu jedem Stoff einen Schaden ein."
     },
     "3": {
-      "en": "Sort the cards, circle the harmful effects, and write."
+      "en": "Sort the cards, circle the harmful effects, and write.",
+      "de": "Kreise bei jeder Karte ein, kreise die Schäden ein und schreibe."
     }
   },
   "G3-876": {
     "1": {
-      "en": "Read the box. Positive or negative influence? Circle one."
+      "en": "Read the box. Positive or negative influence? Circle one.",
+      "de": "Lies den Kasten. Guter oder schlechter Einfluss? Kreise ein."
     },
     "2": {
-      "en": "Sort the friends. Then check the best answer to each problem."
+      "en": "Sort the friends. Then check the best answer to each problem.",
+      "de": "Kreise bei jedem Satz ein. Kreuze dann bei jedem Problem die beste Antwort an."
     },
     "3": {
-      "en": "Sort the friends, check the best answers, and write."
+      "en": "Sort the friends, check the best answers, and write.",
+      "de": "Kreise bei jedem Satz ein, kreuze die besten Antworten an und schreibe."
     }
   },
   "G3-877": {
     "1": {
-      "en": "Read the box. Healthy or unhealthy? Circle one for each friendship."
+      "en": "Read the box. Healthy or unhealthy? Circle one for each friendship.",
+      "de": "Lies den Kasten. Tut das der Freundschaft gut? Kreise bei jeder Karte eins ein."
     },
     "2": {
-      "en": "Sort the friendships. Then check the best answer."
+      "en": "Sort the friendships. Then check the best answer.",
+      "de": "Kreise bei jeder Karte ein. Kreuze dann die beste Antwort an."
     },
     "3": {
-      "en": "Sort the friendships, check the best answers, and write."
+      "en": "Sort the friendships, check the best answers, and write.",
+      "de": "Kreise bei jeder Karte ein, kreuze die besten Antworten an und schreibe."
     }
   },
   "G3-878": {
@@ -17628,35 +17795,44 @@
   },
   "G3-881": {
     "1": {
-      "en": "Read the box. Is it a need or a want? Circle one."
+      "en": "Read the box. Is it a need or a want? Circle one.",
+      "de": "Lies den Kasten. Braucht das jedes Kind, oder ist es ein Wunsch? Kreise ein."
     },
     "2": {
-      "en": "Sort the cards. Then check the best answer."
+      "en": "Sort the cards. Then check the best answer.",
+      "de": "Lies die Karten und kreise ein: braucht jedes Kind oder ist ein Wunsch. Kreuze dann die beste Antwort an."
     },
     "3": {
-      "en": "Sort the cards, check the best answers, and write."
+      "en": "Sort the cards, check the best answers, and write.",
+      "de": "Lies die Karten und kreise ein: braucht jedes Kind oder ist ein Wunsch. Kreuze an und schreibe."
     }
   },
   "G3-882": {
     "1": {
-      "en": "Read the box. Okay to share or keep private? Circle one."
+      "en": "Read the box. Okay to share or keep private? Circle one.",
+      "de": "Lies den Kasten. Darf ich das sagen, oder behalte ich es für mich? Kreise ein."
     },
     "2": {
-      "en": "Sort the cards. Then check what to do in each problem."
+      "en": "Sort the cards. Then check what to do in each problem.",
+      "de": "Kreise bei jeder Karte ein. Kreuze dann an, was du bei jedem Problem tust."
     },
     "3": {
-      "en": "Sort the cards, check what to do, and write."
+      "en": "Sort the cards, check what to do, and write.",
+      "de": "Kreise bei jeder Karte ein, kreuze an, was du tust, und schreibe."
     }
   },
   "G3-883": {
     "1": {
-      "en": "Read the box. Circle the job of each nutrient."
+      "en": "Read the box. Circle the job of each nutrient.",
+      "de": "Lies den Kasten. Kreise ein, wozu der Körper jeden Nährstoff braucht."
     },
     "2": {
-      "en": "Circle the job of each nutrient. Then sort the fats."
+      "en": "Circle the job of each nutrient. Then sort the fats.",
+      "de": "Kreise ein, wozu der Körper jeden Nährstoff braucht. Kreise dann ein: tierisches oder pflanzliches Fett."
     },
     "3": {
-      "en": "Circle the jobs, sort the fats, and write."
+      "en": "Circle the jobs, sort the fats, and write.",
+      "de": "Kreise bei jeder Aufgabe die richtige Antwort ein und schreibe."
     }
   },
   "G3-884": {
@@ -17755,13 +17931,16 @@
   },
   "G1-846": {
     "1": {
-      "en": "Read the box. Circle the need each family meets."
+      "en": "Read the box. Circle the need each family meets.",
+      "de": "Lies den Kasten. Kreise ein, was die Familie braucht."
     },
     "2": {
-      "en": "Circle the need. Then check how families are alike and different."
+      "en": "Circle the need. Then check how families are alike and different.",
+      "de": "Kreise ein, was die Familie braucht. Kreuze dann an, was bei Familien gleich und was verschieden ist."
     },
     "3": {
-      "en": "Check how families are alike and different. Then write."
+      "en": "Check how families are alike and different. Then write.",
+      "de": "Kreuze an, was bei Familien gleich und was verschieden ist. Schreibe dann."
     }
   },
   "G1-847": {
@@ -17937,13 +18116,16 @@
   },
   "G2-826": {
     "1": {
-      "en": "Read the tally marks. Circle the right answers."
+      "en": "Read the tally marks. Circle the right answers.",
+      "de": "Lies die Strichliste. Kreise die richtigen Antworten ein."
     },
     "2": {
-      "en": "Read the tally marks. Circle the answers. Then check why voting is fair."
+      "en": "Read the tally marks. Circle the answers. Then check why voting is fair.",
+      "de": "Lies die Strichliste. Kreise die Antworten ein. Kreuze dann an, warum Abstimmen gerecht ist."
     },
     "3": {
-      "en": "Read the tally marks. Circle the answers. Then write about voting."
+      "en": "Read the tally marks. Circle the answers. Then write about voting.",
+      "de": "Lies die Strichliste. Kreise die Antworten ein. Schreibe dann über das Abstimmen."
     }
   },
   "G2-827": {
@@ -17981,13 +18163,16 @@
   },
   "G2-830": {
     "1": {
-      "en": "Read the box. Circle communication, transportation or recreation."
+      "en": "Read the box. Circle communication, transportation or recreation.",
+      "de": "Lies den Kasten. Kreise ein: Nachrichten, unterwegs sein oder Freizeit."
     },
     "2": {
-      "en": "Circle what each is used for. Then check how it helps meet needs."
+      "en": "Circle what each is used for. Then check how it helps meet needs.",
+      "de": "Kreise ein, wofür man es braucht. Verbinde dann, wie es hilft."
     },
     "3": {
-      "en": "Check the best answers. Then write how an invention changed life."
+      "en": "Check the best answers. Then write how an invention changed life.",
+      "de": "Kreuze die besten Antworten an. Schreibe dann, wie eine Erfindung das Leben verändert hat."
     }
   },
   "G2-831": {
@@ -18014,13 +18199,16 @@
   },
   "G2-833": {
     "1": {
-      "en": "Read the map and its key. Circle where the route starts and ends."
+      "en": "Read the map and its key. Circle where the route starts and ends.",
+      "de": "Lies die Karte und die Legende. Kreise ein, wo der Weg beginnt und endet."
     },
     "2": {
-      "en": "Read the map and its key. Circle where the route starts, ends and passes."
+      "en": "Read the map and its key. Circle where the route starts, ends and passes.",
+      "de": "Lies die Karte und die Legende. Kreise ein, wo der Weg beginnt, wo er endet und woran er vorbeiführt."
     },
     "3": {
-      "en": "Read the map. Circle the answers. Then make your own map with a key and a route."
+      "en": "Read the map. Circle the answers. Then make your own map with a key and a route.",
+      "de": "Lies die Karte und kreise die Antworten ein. Zeichne dann deine eigene Karte mit Legende und Weg."
     }
   },
   "G2-834": {
@@ -18036,13 +18224,16 @@
   },
   "G2-835": {
     "1": {
-      "en": "Read the box. Circle producing or consuming."
+      "en": "Read the box. Circle producing or consuming.",
+      "de": "Lies den Kasten. Kreise ein: stellt her oder kauft."
     },
     "2": {
-      "en": "Circle producing or consuming. Then check the best answers."
+      "en": "Circle producing or consuming. Then check the best answers.",
+      "de": "Kreise ein: stellt her oder kauft. Kreuze dann die besten Antworten an."
     },
     "3": {
-      "en": "Check the best answers. Then write how a person is both."
+      "en": "Check the best answers. Then write how a person is both.",
+      "de": "Kreuze die besten Antworten an. Schreibe dann, wie ein Mensch beides ist."
     }
   },
   "G2-836": {
@@ -18058,13 +18249,16 @@
   },
   "G2-837": {
     "1": {
-      "en": "Read the box. Circle the product of each natural resource."
+      "en": "Read the box. Circle the product of each natural resource.",
+      "de": "Lies den Kasten. Kreise ein, was aus jedem Rohstoff gemacht wird."
     },
     "2": {
-      "en": "Read the box. Number the steps from resource to product."
+      "en": "Read the box. Number the steps from resource to product.",
+      "de": "Lies den Kasten. Nummeriere die Schritte vom Rohstoff zum Produkt."
     },
     "3": {
-      "en": "Number the steps. Then trace a product you use."
+      "en": "Number the steps. Then trace a product you use.",
+      "de": "Nummeriere die Schritte. Schreibe dann auf, wie ein Produkt entsteht, das du benutzt."
     }
   },
   "G3-890": {
@@ -18157,13 +18351,16 @@
   },
   "G3-898": {
     "1": {
-      "en": "Read the box. Check how each group helps."
+      "en": "Read the box. Check how each group helps.",
+      "de": "Lies den Kasten. Kreuze an, wie jede Gruppe hilft."
     },
     "2": {
-      "en": "Circle nonprofit or business. Then check the best answers."
+      "en": "Circle nonprofit or business. Then check the best answers.",
+      "de": "Kreise ein: hilft allen oder Firma. Kreuze dann die besten Antworten an."
     },
     "3": {
-      "en": "Check the best answers. Then write about a group that serves the common good."
+      "en": "Check the best answers. Then write about a group that serves the common good.",
+      "de": "Kreuze die besten Antworten an. Schreibe dann über eine Gruppe, die allen hilft."
     }
   },
   "G3-899": {
@@ -18342,13 +18539,16 @@
   },
   "G1-873": {
     "1": {
-      "en": "Circle the things that use heat."
+      "en": "Circle the things that use heat.",
+      "de": "Kreise die Dinge ein, die Wärme nutzen."
     },
     "2": {
-      "en": "Sort the cards, then choose how heat helps."
+      "en": "Sort the cards, then choose how heat helps.",
+      "de": "Sortiere die Karten. Kreuze dann an, wobei die Wärme hilft."
     },
     "3": {
-      "en": "Sort, choose how heat helps, then write about heat at home."
+      "en": "Sort, choose how heat helps, then write about heat at home.",
+      "de": "Sortiere, kreuze an, wobei die Wärme hilft, und schreibe über Wärme zu Hause."
     }
   },
   "G1-874": {
@@ -18516,13 +18716,16 @@
   },
   "G2-850": {
     "1": {
-      "en": "Read each card. Circle safe or not safe."
+      "en": "Read each card. Circle safe or not safe.",
+      "de": "Lies jede Karte. Kreise ein: sicher oder nicht sicher."
     },
     "2": {
-      "en": "Sort the cards, then choose the safe way."
+      "en": "Sort the cards, then choose the safe way.",
+      "de": "Sortiere die Karten. Kreuze dann den sicheren Weg an."
     },
     "3": {
-      "en": "Sort, choose, then number the steps of a safe test."
+      "en": "Sort, choose, then number the steps of a safe test.",
+      "de": "Sortiere, kreuze an und nummeriere dann die Schritte eines sicheren Versuchs."
     }
   },
   "G2-851": {
@@ -18582,13 +18785,16 @@
   },
   "G2-856": {
     "1": {
-      "en": "Circle producer or consumer for each card."
+      "en": "Circle producer or consumer for each card.",
+      "de": "Kreise bei jeder Karte ein: Erzeuger oder Verbraucher."
     },
     "2": {
-      "en": "Sort, then put a food chain in order."
+      "en": "Sort, then put a food chain in order.",
+      "de": "Sortiere die Karten. Bringe dann eine Nahrungskette in die richtige Reihenfolge."
     },
     "3": {
-      "en": "Order the food chains, check the answer, then draw your own."
+      "en": "Order the food chains, check the answer, then draw your own.",
+      "de": "Bringe die Nahrungsketten in die richtige Reihenfolge, kreuze die Antwort an und male deine eigene."
     }
   },
   "G2-857": {
@@ -18604,13 +18810,16 @@
   },
   "G2-858": {
     "1": {
-      "en": "Check what each push or collision does."
+      "en": "Check what each push or collision does.",
+      "de": "Kreuze an, was jeder Druck oder Stoß bewirkt."
     },
     "2": {
-      "en": "Check the answers, then number the steps of a push test."
+      "en": "Check the answers, then number the steps of a push test.",
+      "de": "Kreuze die Antworten an. Nummeriere dann die Schritte eines Stoß-Versuchs."
     },
     "3": {
-      "en": "Check the answers, number the steps, then write what a stronger push does."
+      "en": "Check the answers, number the steps, then write what a stronger push does.",
+      "de": "Kreuze die Antworten an, nummeriere die Schritte und schreibe, was ein kräftigerer Stoß bewirkt."
     }
   },
   "G2-859": {
@@ -18629,13 +18838,16 @@
   },
   "G2-860": {
     "1": {
-      "en": "Check what is true about the Sun and the Moon."
+      "en": "Check what is true about the Sun and the Moon.",
+      "de": "Kreuze an, was über Sonne und Mond stimmt."
     },
     "2": {
-      "en": "Choose the answers, then sort what we see with eyes or a telescope."
+      "en": "Choose the answers, then sort what we see with eyes or a telescope.",
+      "de": "Kreuze die Antworten an. Kreise dann ein, was man mit bloßem Auge oder nur mit Fernrohr sieht."
     },
     "3": {
-      "en": "Choose the answers, sort the cards, then write what a telescope shows."
+      "en": "Choose the answers, sort the cards, then write what a telescope shows.",
+      "de": "Kreuze die Antworten an, kreise bei jeder Karte ein und schreibe, was ein Fernrohr zeigt."
     }
   },
   "G3-905": {
@@ -18750,24 +18962,30 @@
   },
   "G3-915": {
     "1": {
-      "en": "Read the ramp table. Choose the answers."
+      "en": "Read the ramp table. Choose the answers.",
+      "de": "Lies die Tabelle zur Rampe. Kreise die Antworten ein."
     },
     "2": {
-      "en": "Read the table, then choose what the test shows."
+      "en": "Read the table, then choose what the test shows.",
+      "de": "Lies die Tabelle. Kreuze dann an, was der Versuch zeigt."
     },
     "3": {
-      "en": "Read the table, choose, then write a conclusion."
+      "en": "Read the table, choose, then write a conclusion.",
+      "de": "Lies die Tabelle, kreuze an und schreibe ein Ergebnis."
     }
   },
   "G3-916": {
     "1": {
-      "en": "Choose what orbits what and how long it takes."
+      "en": "Choose what orbits what and how long it takes.",
+      "de": "Kreise ein, was um was kreist und wie lange es dauert."
     },
     "2": {
-      "en": "Choose the answers, then check a strength or a limit of each model."
+      "en": "Choose the answers, then check a strength or a limit of each model.",
+      "de": "Kreise die Antworten ein. Kreuze dann eine Stärke oder eine Grenze jedes Modells an."
     },
     "3": {
-      "en": "Choose the answers, then draw an orbit model and tell its limit."
+      "en": "Choose the answers, then draw an orbit model and tell its limit.",
+      "de": "Kreise die Antworten ein. Male dann ein Modell der Umlaufbahnen und schreibe, was es nicht zeigen kann."
     }
   },
   "G3-917": {
@@ -18794,35 +19012,44 @@
   },
   "G3-919": {
     "1": {
-      "en": "Sort solids, liquids and gases."
+      "en": "Sort solids, liquids and gases.",
+      "de": "Kreise ein: fest, flüssig oder gasförmig."
     },
     "2": {
-      "en": "Sort, then predict the change from heating or cooling."
+      "en": "Sort, then predict the change from heating or cooling.",
+      "de": "Kreise ein. Kreuze dann an, was beim Erwärmen oder Abkühlen passiert."
     },
     "3": {
-      "en": "Sort, predict, then write about a change you saw."
+      "en": "Sort, predict, then write about a change you saw.",
+      "de": "Kreise ein, kreuze an und schreibe über eine Veränderung, die du gesehen hast."
     }
   },
   "G3-920": {
     "1": {
-      "en": "Sort light, sound, thermal and mechanical energy."
+      "en": "Sort light, sound, thermal and mechanical energy.",
+      "de": "Kreise ein: Licht, Schall, Wärme oder Bewegung."
     },
     "2": {
-      "en": "Sort, then choose the energy in each scene."
+      "en": "Sort, then choose the energy in each scene.",
+      "de": "Kreise ein. Kreuze dann die Energie in jeder Situation an."
     },
     "3": {
-      "en": "Sort, choose, then write about energy at home."
+      "en": "Sort, choose, then write about energy at home.",
+      "de": "Kreise ein, kreuze an und schreibe über Energie bei dir zu Hause."
     }
   },
   "G3-921": {
     "1": {
-      "en": "Check the material for each part."
+      "en": "Check the material for each part.",
+      "de": "Kreuze bei jeder Frage die beste Antwort an."
     },
     "2": {
-      "en": "Choose the answers, then match each property to its job."
+      "en": "Choose the answers, then match each property to its job.",
+      "de": "Kreuze die Antworten an. Kreise dann ein, wofür jedes Material passt."
     },
     "3": {
-      "en": "Choose the answers, match the properties, then plan a tower of your own."
+      "en": "Choose the answers, match the properties, then plan a tower of your own.",
+      "de": "Kreuze die Antworten an, kreise ein, wofür die Materialien passen, und plane einen eigenen Turm."
     }
   },
   "G3-922": {
@@ -18849,13 +19076,16 @@
   },
   "G3-924": {
     "1": {
-      "en": "Sort migration, hibernation and dormancy."
+      "en": "Sort migration, hibernation and dormancy.",
+      "de": "Kreise ein: wegziehen, Winterschlaf oder Ruhezeit."
     },
     "2": {
-      "en": "Sort the cards, then choose what the weather causes."
+      "en": "Sort the cards, then choose what the weather causes.",
+      "de": "Kreise bei jeder Karte ein. Kreuze dann an, was das Wetter bewirkt."
     },
     "3": {
-      "en": "Sort the cards, choose the answers, then write about an animal in winter."
+      "en": "Sort the cards, choose the answers, then write about an animal in winter.",
+      "de": "Kreise bei jeder Karte ein, kreuze die Antworten an und schreibe über ein Tier im Winter."
     }
   },
   "G3-925": {
@@ -19982,13 +20212,16 @@
   },
   "G3-954": {
     "1": {
-      "en": "Read the box. Circle the right picture."
+      "en": "Read the box. Circle the right picture.",
+      "de": "Lies den Kasten. Kreise das richtige Bild ein."
     },
     "2": {
-      "en": "Circle the system each part or job belongs to."
+      "en": "Circle the system each part or job belongs to.",
+      "de": "Kreise ein, zu welchem System jedes Teil oder jede Aufgabe gehört."
     },
     "3": {
-      "en": "Check the best answers. Then explain one body system."
+      "en": "Check the best answers. Then explain one body system.",
+      "de": "Kreuze die besten Antworten an. Erkläre dann ein Körpersystem."
     }
   },
   "G3-955": {
@@ -20565,13 +20798,16 @@
   },
   "G2-885": {
     "1": {
-      "en": "Circle reduce, reuse, or recycle for each action."
+      "en": "Circle reduce, reuse, or recycle for each action.",
+      "de": "Kreise bei jeder Handlung ein: vermeiden, wiederverwenden oder recyceln."
     },
     "2": {
-      "en": "Circle paper, plastic, or metal. Then check the better choice."
+      "en": "Circle paper, plastic, or metal. Then check the better choice.",
+      "de": "Kreise ein: Papier, Plastik oder Metall. Kreise dann die bessere Wahl ein."
     },
     "3": {
-      "en": "Circle conserve or replenish. Then write a family plan."
+      "en": "Circle conserve or replenish. Then write a family plan.",
+      "de": "Kreise ein: sparen oder nachwachsen lassen. Schreibe dann einen Familienplan."
     }
   },
   "G2-886": {
@@ -20609,13 +20845,16 @@
   },
   "G3-965": {
     "1": {
-      "en": "Circle the place that fits each way of living."
+      "en": "Circle the place that fits each way of living.",
+      "de": "Kreise den Ort ein, zu dem jede Lebensweise passt."
     },
     "2": {
-      "en": "Circle adapt or modify."
+      "en": "Circle adapt or modify.",
+      "de": "Kreise ein: anpassen oder verändern."
     },
     "3": {
-      "en": "Compare El Paso and a Gulf Coast town. Then write a likeness and a difference."
+      "en": "Compare El Paso and a Gulf Coast town. Then write a likeness and a difference.",
+      "de": "Vergleiche das Alpendorf und die Hallig. Schreibe dann eine Gemeinsamkeit und einen Unterschied."
     }
   },
   "G3-966": {
@@ -20631,13 +20870,16 @@
   },
   "G3-967": {
     "1": {
-      "en": "Circle people, goods, or ideas."
+      "en": "Circle people, goods, or ideas.",
+      "de": "Kreise ein: Menschen, Waren oder Ideen."
     },
     "2": {
-      "en": "Circle helps or makes it harder."
+      "en": "Circle helps or makes it harder.",
+      "de": "Kreise ein: macht es leichter oder schwerer."
     },
     "3": {
-      "en": "Check the best answer. Then write how a good and an idea came to your community."
+      "en": "Check the best answer. Then write how a good and an idea came to your community.",
+      "de": "Kreuze die beste Antwort an. Schreibe dann, wie eine Ware und eine Idee in deinen Ort gekommen sind."
     }
   },
   "G3-968": {
@@ -20653,13 +20895,16 @@
   },
   "G3-969": {
     "1": {
-      "en": "Circle helpful or not helpful."
+      "en": "Circle helpful or not helpful.",
+      "de": "Kreise ein: hilfreich oder nicht hilfreich."
     },
     "2": {
-      "en": "Check the best thing to do."
+      "en": "Check the best thing to do.",
+      "de": "Kreuze an, was das Beste ist, was du tun kannst."
     },
     "3": {
-      "en": "Circle bullying or not bullying. Then write your plan for bullying online and in person."
+      "en": "Circle bullying or not bullying. Then write your plan for bullying online and in person.",
+      "de": "Kreise ein: Mobbing oder kein Mobbing. Schreibe dann deinen Plan gegen Mobbing im Internet und in der Schule."
     }
   },
   "K-903": {
@@ -22368,6 +22613,2156 @@
     "3": {
       "en": "Match each place to what people do there. Check what your town has and draw your favorite place.",
       "de": "Verbinde jeden Ort mit dem, was man dort macht. Kreuze an, was es in deinem Ort gibt, und male deinen Lieblingsort."
+    }
+  },
+  "G2-910": {
+    "1": {
+      "en": "Read about two families. Circle who does each thing.",
+      "de": "Lies über die zwei Familien. Kreise ein, wer was macht."
+    },
+    "2": {
+      "en": "Circle who does each thing. Then check the best answers.",
+      "de": "Kreise ein, wer was macht. Kreuze dann die besten Antworten an."
+    },
+    "3": {
+      "en": "Read about two families. Check the best answer. Then compare your family in the circles.",
+      "de": "Lies über die zwei Familien. Kreuze die beste Antwort an. Vergleiche dann deine Familie in den Kreisen."
+    }
+  },
+  "G2-911": {
+    "1": {
+      "en": "Read the box. Circle past, present or future.",
+      "de": "Lies den Kasten. Kreise ein: Vergangenheit, Gegenwart oder Zukunft."
+    },
+    "2": {
+      "en": "Circle past, present or future. Then circle historical or present times.",
+      "de": "Kreise ein: Vergangenheit, Gegenwart oder Zukunft. Kreuze dann die besten Antworten an."
+    },
+    "3": {
+      "en": "Number the events in order. Then write about past, present and future.",
+      "de": "Nummeriere die Ereignisse der Reihe nach. Schreibe dann über früher, heute und morgen."
+    }
+  },
+  "G2-912": {
+    "1": {
+      "en": "Read the timeline. Mark the right answers.",
+      "de": "Lies die Zeitleiste. Kreuze die richtigen Antworten an."
+    },
+    "2": {
+      "en": "Read the timeline. Find the answers and how many years apart.",
+      "de": "Lies die Zeitleiste. Finde die Antworten und wie viele Jahre dazwischen liegen."
+    },
+    "3": {
+      "en": "Read the timeline. Circle the answers. Then make a timeline of your own.",
+      "de": "Lies die Zeitleiste und kreuze die Antworten an. Lege dann deine eigene Zeitleiste an."
+    }
+  },
+  "G2-913": {
+    "1": {
+      "en": "Read the box. Circle the thing each portion is about the size of.",
+      "de": "Lies den Kasten. Verbinde jede Portion mit ihrem Handmaß."
+    },
+    "2": {
+      "en": "Circle the thing each portion matches. Then circle just right or too much.",
+      "de": "Verbinde jede Portion mit ihrem Handmaß. Kreise dann ein: gerade richtig oder zu viel."
+    },
+    "3": {
+      "en": "Match each portion, sort just right or too much, and write.",
+      "de": "Verbinde die Portionen, sortiere gerade richtig oder zu viel und schreibe."
+    }
+  },
+  "G2-914": {
+    "1": {
+      "en": "Circle the need. Then circle good or service.",
+      "de": "Kreise ein, was gebraucht wird. Kreise dann ein: Ware oder Dienstleistung."
+    },
+    "2": {
+      "en": "Check the two things the family can buy. Then circle good or service.",
+      "de": "Kreuze die zwei Dinge an, die die Familie kaufen kann. Kreise dann ein: Ware oder Dienstleistung."
+    },
+    "3": {
+      "en": "Check the best choice. Then write a choice a family makes.",
+      "de": "Kreuze die beste Wahl an. Schreibe dann eine Entscheidung, die eine Familie trifft."
+    }
+  },
+  "G2-915": {
+    "2": {
+      "en": "Color one part of the jar for each week the child saves. Answer the two questions. Circle why the child saved.",
+      "de": "Male für jede gesparte Woche einen Teil des Glases an. Beantworte die zwei Fragen. Kreise ein, warum das Kind gespart hat."
+    },
+    "3": {
+      "en": "Color the jar, answer the questions and circle why. Then draw your own goal that costs $20 or less, and write its price and the weeks you need.",
+      "de": "Male das Glas an, beantworte die Fragen und kreise ein, warum. Male dann dein eigenes Ziel, das höchstens 20 € kostet, und schreibe den Preis und die Wochen dazu."
+    }
+  },
+  "G2-900": {
+    "1": {
+      "en": "Check what makes the air dirty and what keeps it clean. Draw your way to school.",
+      "de": "Kreuze an, was die Luft schmutzig macht und was sie sauber hält. Male deinen Schulweg."
+    },
+    "2": {
+      "en": "Check what makes the air dirty and what keeps it clean. Then check true or false.",
+      "de": "Kreuze an, was die Luft schmutzig macht und was sie sauber hält. Kreuze dann richtig oder falsch an."
+    },
+    "3": {
+      "en": "Sort the sentences, check true or false and write what you can do for clean air.",
+      "de": "Kreuze an, was die Luft schmutzig oder sauber macht, dann richtig oder falsch. Schreibe, was du für saubere Luft tun kannst."
+    }
+  },
+  "G2-901": {
+    "1": {
+      "en": "Match each old building to what it was for. Draw an old building you know.",
+      "de": "Verbinde jedes Bauwerk mit dem, wofür es gebaut wurde. Male ein altes Bauwerk, das du kennst."
+    },
+    "2": {
+      "en": "Match each old building to what it was for. Check what a castle had.",
+      "de": "Verbinde jedes Bauwerk mit dem, wofür es gebaut wurde. Kreuze an, was eine Burg früher hatte."
+    },
+    "3": {
+      "en": "Check true or false, match the buildings and write the name of an old building in your town.",
+      "de": "Kreuze richtig oder falsch an, verbinde die Bauwerke und schreibe ein altes Bauwerk aus deinem Ort auf."
+    }
+  },
+  "G2-902": {
+    "1": {
+      "en": "Read each thermometer in steps of ten. Match each temperature.",
+      "de": "Lies die Thermometer in Zehnerschritten ab. Verbinde jede Temperatur mit dem, was passt."
+    },
+    "2": {
+      "en": "Read each thermometer in steps of two, also below zero. Check true or false.",
+      "de": "Lies die Thermometer in Zweierschritten ab, auch unter null. Kreuze richtig oder falsch an."
+    },
+    "3": {
+      "en": "Read the temperature of each day and write it. Order the days from cold to warm.",
+      "de": "Lies die Temperatur an jedem Tag ab und schreibe sie auf. Ordne die Tage von kalt nach warm."
+    }
+  },
+  "G2-903": {
+    "1": {
+      "en": "Compare two cress cups and check what one of them lacked.",
+      "de": "Vergleiche zwei Kressebecher und kreuze an, was einem gefehlt hat."
+    },
+    "2": {
+      "en": "Compare four cress cups: light or dark, watered or not. Check the answers.",
+      "de": "Vergleiche vier Kressebecher: hell oder dunkel, gegossen oder nicht. Kreuze an."
+    },
+    "3": {
+      "en": "Read the growing table in centimetres, write one height and check the answers.",
+      "de": "Lies die Tabelle mit den Zentimetern, schreibe eine Höhe auf und kreuze an."
+    }
+  },
+  "G2-904": {
+    "1": {
+      "en": "Check where each child should go. Check what you take to the doctor.",
+      "de": "Kreuze an, wohin jedes Kind geht. Kreuze an, was du zum Kinderarzt mitnimmst."
+    },
+    "2": {
+      "en": "Check where each of eight children should go and what you take to the doctor.",
+      "de": "Kreuze für acht Kinder an, wohin sie gehen, und was du zum Kinderarzt mitnimmst."
+    },
+    "3": {
+      "en": "Check where each child should go, number a visit to the doctor and write what helps you.",
+      "de": "Kreuze an, wohin jedes Kind geht, nummeriere den Arztbesuch und schreibe, was dir hilft."
+    }
+  },
+  "G2-905": {
+    "1": {
+      "en": "Read four prices and add two of them.",
+      "de": "Lies vier Preise und rechne zwei davon zusammen."
+    },
+    "2": {
+      "en": "Read six prices, work out the change from 5 euros and check if the money is enough.",
+      "de": "Lies sechs Preise, rechne das Wechselgeld von 5 € aus und prüfe, ob das Geld reicht."
+    },
+    "3": {
+      "en": "Shop with 10 euros: work out the change, buy twice and plan your own shopping.",
+      "de": "Kaufe mit 10 € ein: rechne das Wechselgeld, kaufe doppelt und plane deinen Einkauf."
+    }
+  },
+  "G2-906": {
+    "1": {
+      "en": "Read the price tags, find the cheapest toy and what 3 euros buy. Draw a price tag.",
+      "de": "Lies die Preisschilder, finde das Billigste und was man für 3 € kaufen kann. Male ein Preisschild."
+    },
+    "2": {
+      "en": "Read the price tags, add the sales and work out the change.",
+      "de": "Lies die Preisschilder, rechne die Einnahmen und das Wechselgeld aus."
+    },
+    "3": {
+      "en": "Fill in the change on the sales list and add up the money.",
+      "de": "Schreibe das Wechselgeld in die Verkaufsliste und rechne das ganze Geld aus."
+    }
+  },
+  "G2-907": {
+    "1": {
+      "en": "Listen to the legend and number the sentences. Check true or false and draw.",
+      "de": "Hör die Sage und nummeriere die Sätze. Kreuze richtig oder falsch an und male."
+    },
+    "2": {
+      "en": "Read the legend. Check what could have happened and what is made up.",
+      "de": "Lies die Sage. Kreuze an, was so gewesen sein kann und was erfunden ist."
+    },
+    "3": {
+      "en": "Read the legend, check true or false, check what a legend is and write one you know.",
+      "de": "Lies die Sage, kreuze richtig oder falsch an und was eine Sage ist. Schreibe eine Sage aus deiner Gegend auf."
+    }
+  },
+  "G2-908": {
+    "1": {
+      "en": "Match four holidays to their dates and number them in the order of the year.",
+      "de": "Verbinde vier Feiertage mit ihrem Datum und nummeriere sie im Jahr."
+    },
+    "2": {
+      "en": "Number six holidays in the order of the year and match why we celebrate.",
+      "de": "Nummeriere sechs Feiertage im Jahr und verbinde, warum wir feiern."
+    },
+    "3": {
+      "en": "Number the holidays, match why we celebrate and write a holiday of your state.",
+      "de": "Nummeriere die Feiertage, verbinde, warum wir feiern, und schreibe einen Feiertag deines Bundeslands auf."
+    }
+  },
+  "G2-909": {
+    "1": {
+      "en": "Count up to ten tally marks for two rafts. Draw your raft.",
+      "de": "Zähle bis zu zehn Striche für zwei Flöße. Male dein Floß."
+    },
+    "2": {
+      "en": "Count up to twenty tally marks, compare two rafts and check a fair test.",
+      "de": "Zähle bis zu zwanzig Striche, vergleiche zwei Flöße und prüfe einen fairen Test."
+    },
+    "3": {
+      "en": "Count the tally marks of three rafts, compare them and write how to make one better.",
+      "de": "Zähle die Striche von drei Flößen, vergleiche sie und schreibe, wie ein Floß besser wird."
+    }
+  },
+  "K-952": {
+    "1": {
+      "en": "Listen to the picture story. Count them all together and circle the number.",
+      "de": "Hör die Bildgeschichte. Zähle alle zusammen und kreise die Zahl ein."
+    },
+    "2": {
+      "en": "Listen to the picture story. How many are there altogether? Count them all and circle the number.",
+      "de": "Hör die Bildgeschichte. Wie viele sind es zusammen? Zähle alle und kreise die Zahl ein."
+    },
+    "3": {
+      "en": "Listen to the picture story. Count them all together and circle the number. Draw as many dots as there are altogether.",
+      "de": "Hör die Bildgeschichte. Zähle alle zusammen und kreise die Zahl ein. Male so viele Punkte, wie es zusammen sind."
+    }
+  },
+  "K-953": {
+    "1": {
+      "en": "The crate shows how many are inside. Count on and circle how many there are altogether.",
+      "de": "Auf der Kiste steht, wie viele drin sind. Zähle weiter und kreise ein, wie viele es zusammen sind."
+    },
+    "2": {
+      "en": "The crate shows how many are inside. Count on from that number and circle how many there are altogether.",
+      "de": "Auf der Kiste steht, wie viele drin sind. Zähle von dieser Zahl aus weiter und kreise ein, wie viele es zusammen sind."
+    },
+    "3": {
+      "en": "The crate shows how many are inside. Do not open it: count on and circle how many there are altogether.",
+      "de": "Auf der Kiste steht, wie viele drin sind. Mach die Kiste nicht auf: Zähle weiter und kreise ein, wie viele es zusammen sind."
+    }
+  },
+  "K-954": {
+    "1": {
+      "en": "Listen to the picture story. What is crossed out is gone. Circle how many are left.",
+      "de": "Hör die Bildgeschichte. Was durchgestrichen ist, ist weg. Kreise ein, wie viele noch da sind."
+    },
+    "2": {
+      "en": "Listen to the picture story. What is crossed out is gone. Count only what is still there and circle the number.",
+      "de": "Hör die Bildgeschichte. Was durchgestrichen ist, ist weg. Zähle nur, was noch da ist, und kreise die Zahl ein."
+    },
+    "3": {
+      "en": "Listen to the picture story. Cross out as many as the dots show. Circle how many are left.",
+      "de": "Hör die Bildgeschichte. Streiche so viele durch, wie die Punkte zeigen. Kreise ein, wie viele noch da sind."
+    }
+  },
+  "K-955": {
+    "1": {
+      "en": "Tick every picture where you see numbers. Below, circle the number you see.",
+      "de": "Kreuze jedes Bild an, auf dem du Zahlen siehst. Kreise unten die Zahl ein, die du siehst."
+    },
+    "2": {
+      "en": "Tick every picture where you see numbers. Look closely and circle the number you see below.",
+      "de": "Kreuze jedes Bild an, auf dem du Zahlen siehst. Sieh genau hin und kreise unten die Zahl ein, die du siehst."
+    },
+    "3": {
+      "en": "Tick every picture where you see numbers. Circle the number you see. Draw something at home with a number on it.",
+      "de": "Kreuze jedes Bild an, auf dem du Zahlen siehst. Kreise die Zahl ein, die du siehst. Male etwas von zu Hause, auf dem eine Zahl steht."
+    }
+  },
+  "K-956": {
+    "1": {
+      "en": "Tick where it was measured fairly: from the start, no gaps, nothing on top. Circle how many blocks long the stick is.",
+      "de": "Kreuze an, wo richtig gemessen wurde: vom Anfang an, ohne Lücken, nichts übereinander. Kreise ein, wie viele Klötze lang der Stab ist."
+    },
+    "2": {
+      "en": "Tick where it was measured fairly: from the start, no gaps, nothing on top. Then count the blocks and circle how long the stick is.",
+      "de": "Kreuze an, wo richtig gemessen wurde: vom Anfang an, ohne Lücken, nichts übereinander. Zähle dann die Klötze und kreise ein, wie lang der Stab ist."
+    },
+    "3": {
+      "en": "Tick where it was measured fairly. Circle how many blocks long the stick is. Estimate first, then measure with hands or feet.",
+      "de": "Kreuze an, wo richtig gemessen wurde. Kreise ein, wie viele Klötze lang der Stab ist. Schätze zuerst und miss dann mit Händen oder Füßen."
+    }
+  },
+  "K-957": {
+    "1": {
+      "en": "Read Lena’s tally chart and circle how often each colour came up. Then roll 10 times and make a mark for each roll.",
+      "de": "Lies Lenas Strichliste und kreise ein, wie oft jede Farbe kam. Würfle dann 10-mal und mach für jeden Wurf einen Strich."
+    },
+    "2": {
+      "en": "Read Lena’s tally chart and circle how often each number came up. Then roll 20 times and make a mark for each roll.",
+      "de": "Lies Lenas Strichliste und kreise ein, wie oft jede Zahl kam. Würfle dann 20-mal und mach für jeden Wurf einen Strich."
+    },
+    "3": {
+      "en": "Read Lena’s tally chart and circle how often each number came up. Roll two rounds of 20 and make tally marks.",
+      "de": "Lies Lenas Strichliste und kreise ein, wie oft jede Zahl kam. Würfle zwei Runden mit je 20 Würfen und mach Striche."
+    }
+  },
+  "K-958": {
+    "1": {
+      "en": "Tick the arrow path that takes the bee to the flower.",
+      "de": "Kreuze den Pfeilweg an, der die Biene zur Blume bringt."
+    },
+    "2": {
+      "en": "Tick the arrow path that takes the bee to the flower. Draw your own arrow path in the boxes.",
+      "de": "Kreuze den Pfeilweg an, der die Biene zur Blume bringt. Male deinen eigenen Pfeilweg in die Kästchen."
+    },
+    "3": {
+      "en": "Tick the arrow path that takes the bee to the flower. Tick the cards that say how often the bee goes each way.",
+      "de": "Kreuze den Pfeilweg an, der die Biene zur Blume bringt. Kreuze die Karten an, die sagen, wie oft die Biene in jede Richtung geht."
+    }
+  },
+  "K-959": {
+    "1": {
+      "en": "How does the pattern go on? Tick what goes in the empty space.",
+      "de": "Wie geht das Muster weiter? Kreuze an, was in das leere Feld kommt."
+    },
+    "2": {
+      "en": "How does the pattern go on? See what repeats and tick what goes in the empty space.",
+      "de": "Wie geht das Muster weiter? Sieh, was sich wiederholt, und kreuze an, was in das leere Feld kommt."
+    },
+    "3": {
+      "en": "How does the pattern go on? Tick what goes in the empty space. Draw the next two pieces of the necklace.",
+      "de": "Wie geht das Muster weiter? Kreuze an, was in das leere Feld kommt. Male die nächsten zwei Teile der Kette."
+    }
+  },
+  "G1-960": {
+    "1": {
+      "en": "Tick the number sentence that fits the picture. Work it out.",
+      "de": "Kreuze die Aufgabe an, die zum Bild passt. Rechne."
+    },
+    "2": {
+      "en": "Tick the question you can work out. Write the number sentence and the answer.",
+      "de": "Kreuze die Frage an, die man ausrechnen kann. Schreibe die Rechnung und die Antwort."
+    },
+    "3": {
+      "en": "Tick the story that fits the number sentence. Make up your own number story.",
+      "de": "Kreuze die Geschichte an, die zur Aufgabe passt. Erfinde eine eigene Rechengeschichte."
+    }
+  },
+  "G1-961": {
+    "1": {
+      "en": "How many counters do you see? Write the number and circle how the counters lie.",
+      "de": "Wie viele Plättchen siehst du? Schreibe die Zahl und kreise ein, wie die Plättchen liegen."
+    },
+    "2": {
+      "en": "How many counters do you see? Write the number and circle how the frame shows it.",
+      "de": "Wie viele Plättchen siehst du? Schreibe die Zahl und kreise ein, wie das Feld sie zeigt."
+    },
+    "3": {
+      "en": "Write the tens, the ones and the number. Draw a number in the twenty frame so that it can be seen at a glance.",
+      "de": "Schreibe die Zehner, die Einer und die Zahl. Male eine Zahl so ins Zwanzigerfeld, dass man sie mit einem Blick sieht."
+    }
+  },
+  "G1-962": {
+    "1": {
+      "en": "Order the money by value. Write how many you get when you change it.",
+      "de": "Ordne das Geld nach dem Wert. Schreibe, wie viele du beim Wechseln bekommst."
+    },
+    "2": {
+      "en": "Tick the purse with the same amount of money. Write how many you get when you change it.",
+      "de": "Kreuze die Geldbörse an, in der gleich viel Geld ist. Schreibe, wie viele du beim Wechseln bekommst."
+    },
+    "3": {
+      "en": "Order the money by value. Tick the matching purse. Make 1 euro in two ways.",
+      "de": "Ordne das Geld nach dem Wert. Kreuze die passende Geldbörse an. Lege 1 € auf zwei Arten."
+    }
+  },
+  "G2-960": {
+    "1": {
+      "en": "Work out each packet. Continue it and tick what you discover.",
+      "de": "Rechne jedes Päckchen. Setze es fort und kreuze an, was du entdeckst."
+    },
+    "2": {
+      "en": "Work out each packet with plus and minus. Continue it and tick what you discover.",
+      "de": "Rechne jedes Päckchen mit Plus und Minus. Setze es fort und kreuze an, was du entdeckst."
+    },
+    "3": {
+      "en": "Work out each packet. Find the troublemaker and write the task that fits.",
+      "de": "Rechne jedes Päckchen. Finde den Störenfried und schreibe die passende Aufgabe."
+    }
+  },
+  "G2-961": {
+    "1": {
+      "en": "Read the story. Circle which questions you can answer by calculating. Work it out.",
+      "de": "Lies die Geschichte. Kreise ein, welche Fragen du mit Rechnen beantworten kannst. Rechne."
+    },
+    "2": {
+      "en": "Circle which questions you can answer by calculating. Work it out. Write your own maths question.",
+      "de": "Kreise ein, welche Fragen du mit Rechnen beantworten kannst. Rechne. Schreibe eine eigene Rechenfrage."
+    },
+    "3": {
+      "en": "Tick the story that fits the number sentence. Work it out. Make up your own word problem.",
+      "de": "Kreuze die Geschichte an, die zur Aufgabe passt. Rechne. Erfinde eine eigene Sachaufgabe."
+    }
+  },
+  "G2-962": {
+    "1": {
+      "en": "Start at S and follow the arrows. Circle where you arrive. Write a way with arrows.",
+      "de": "Starte bei S und geh die Pfeile. Kreise ein, wo du ankommst. Schreibe einen Weg mit Pfeilen."
+    },
+    "2": {
+      "en": "Read the way and circle where you arrive. Tick the sentence that describes the red way.",
+      "de": "Lies den Weg und kreise ein, wo du ankommst. Kreuze an, welcher Satz den roten Weg beschreibt."
+    },
+    "3": {
+      "en": "Read the way and circle the goal. Tick the matching sentence. Draw a sketch of your way to school.",
+      "de": "Lies den Weg und kreise das Ziel ein. Kreuze den passenden Satz an. Zeichne eine Skizze von deinem Schulweg."
+    }
+  },
+  "G2-963": {
+    "1": {
+      "en": "Circle: line segment, line or ray? Draw a line segment and a ray with a ruler.",
+      "de": "Kreise ein: Strecke, Gerade oder Strahl? Zeichne mit dem Lineal eine Strecke und einen Strahl."
+    },
+    "2": {
+      "en": "Circle how the lines lie to each other. Tick the right angle using a folded paper angle.",
+      "de": "Kreise ein, wie die Linien zueinander liegen. Kreuze mit dem Faltwinkel den rechten Winkel an."
+    },
+    "3": {
+      "en": "Circle the matching word. Draw a parallel line and a perpendicular line along the grid lines.",
+      "de": "Kreise das passende Wort ein. Zeichne entlang der Kästchenlinien eine Parallele und eine Senkrechte."
+    }
+  },
+  "G2-964": {
+    "1": {
+      "en": "Tick the shape that comes next. Continue the pattern on the squared paper.",
+      "de": "Kreuze an, welche Figur als Nächstes kommt. Zeichne das Muster auf dem Karopapier weiter."
+    },
+    "2": {
+      "en": "Count how long and how wide each shape is. Draw a square and a rectangle to size.",
+      "de": "Zähle, wie lang und wie breit jede Figur ist. Zeichne ein Quadrat und ein Rechteck nach Maß."
+    },
+    "3": {
+      "en": "Tick the exactly copied shape. Copy a shape and make up your own pattern.",
+      "de": "Kreuze die genau abgezeichnete Figur an. Zeichne eine Figur ab und erfinde ein eigenes Muster."
+    }
+  },
+  "G2-965": {
+    "1": {
+      "en": "Four children sit at the table. Circle who took which photo.",
+      "de": "Vier Kinder sitzen am Tisch. Kreise ein, wer welches Foto gemacht hat."
+    },
+    "2": {
+      "en": "Tick what the solid looks like from the front and from above.",
+      "de": "Kreuze an, wie der Körper von vorne und von oben aussieht."
+    },
+    "3": {
+      "en": "Look at the cube building. Tick the view that fits.",
+      "de": "Sieh dir das Würfelgebäude an. Kreuze an, welche Ansicht passt."
+    }
+  },
+  "G2-966": {
+    "1": {
+      "en": "Count corners, edges and faces. Tick every solid that can roll.",
+      "de": "Zähle Ecken, Kanten und Flächen. Kreuze alle Körper an, die rollen können."
+    },
+    "2": {
+      "en": "Circle whether the sentences are true. Work out what you need for an edge model.",
+      "de": "Kreise ein, ob die Sätze stimmen. Rechne aus, was du für ein Kantenmodell brauchst."
+    },
+    "3": {
+      "en": "Tick the solid that fits the sentences. Circle which solid the net makes.",
+      "de": "Kreuze den Körper an, der zu den Sätzen passt. Kreise ein, welcher Körper aus dem Netz wird."
+    }
+  },
+  "G2-967": {
+    "1": {
+      "en": "Read the building plan. Write how many cubes there are and tick the matching building.",
+      "de": "Lies den Bauplan. Schreibe, wie viele Würfel es sind, und kreuze das passende Gebäude an."
+    },
+    "2": {
+      "en": "Write the building plan for each building and how many cubes there are altogether.",
+      "de": "Schreibe zu jedem Gebäude den Bauplan und wie viele Würfel es zusammen sind."
+    },
+    "3": {
+      "en": "Write how many cubes are missing to make a cuboid. Draw cubes on the dot paper.",
+      "de": "Schreibe, wie viele Würfel bis zum Quader fehlen. Zeichne Würfel im Punkteraster."
+    }
+  },
+  "G2-968": {
+    "1": {
+      "en": "Read what the children measured. Circle who has the bigger hand, the longer foot or the bigger steps.",
+      "de": "Lies, was die Kinder gemessen haben. Kreise ein, wer die größere Hand, den längeren Fuß oder die größeren Schritte hat."
+    },
+    "2": {
+      "en": "Circle who has the bigger body part. Circle: advantage or disadvantage?",
+      "de": "Kreise ein, wer den größeren Körperteil hat. Kreise ein: Vorteil oder Nachteil?"
+    },
+    "3": {
+      "en": "Circle who has the bigger body part, and advantage or disadvantage. Measure yourself and compare.",
+      "de": "Kreise ein, wer den größeren Körperteil hat und ob es ein Vorteil oder ein Nachteil ist. Miss selbst und vergleiche."
+    }
+  },
+  "G2-969": {
+    "1": {
+      "en": "Circle about how much it costs.",
+      "de": "Kreise ein, wie viel das ungefähr kostet."
+    },
+    "2": {
+      "en": "Circle about how long it takes. Estimate first, then measure with a clock.",
+      "de": "Kreise ein, wie lange das ungefähr dauert. Schätze zuerst und miss dann mit der Uhr."
+    },
+    "3": {
+      "en": "Circle whether it can be right. Circle about how long it is.",
+      "de": "Kreise ein, ob das stimmen kann. Kreise ein, wie lang das ungefähr ist."
+    }
+  },
+  "G2-970": {
+    "1": {
+      "en": "Convert euros to cents and cents to euros. Write how much money it is.",
+      "de": "Wandle Euro in Cent um und Cent in Euro. Schreibe, wie viel Geld es ist."
+    },
+    "2": {
+      "en": "Convert hours to minutes and days to hours. Circle the unit that fits.",
+      "de": "Wandle Stunden in Minuten um und Tage in Stunden. Kreise die passende Einheit ein."
+    },
+    "3": {
+      "en": "Convert first, then write <, > or =. Circle who has more money.",
+      "de": "Wandle zuerst um und setze dann <, > oder = ein. Kreise ein, wer mehr Geld hat."
+    }
+  },
+  "G2-971": {
+    "1": {
+      "en": "Circle the words. Read the bar chart and write the numbers.",
+      "de": "Kreise die Fachwörter ein. Lies das Diagramm und schreibe die Zahlen."
+    },
+    "2": {
+      "en": "Count the tally marks. Tick the matching bar chart and answer the questions.",
+      "de": "Zähle die Striche. Kreuze das passende Diagramm an und beantworte die Fragen."
+    },
+    "3": {
+      "en": "Read the bar chart. Write your own questions and plan a survey with a tally chart.",
+      "de": "Lies das Diagramm. Schreibe eigene Fragen und plane eine Umfrage mit Strichliste."
+    }
+  },
+  "G2-972": {
+    "1": {
+      "en": "Use the five-times fact and doubling.",
+      "de": "Rechne mit der Fünferaufgabe und mit dem Verdoppeln."
+    },
+    "2": {
+      "en": "Use the ten-times fact. Find Ali’s mistake and work it out correctly.",
+      "de": "Rechne mit der Zehneraufgabe. Finde Alis Fehler und rechne richtig."
+    },
+    "3": {
+      "en": "Use the given key fact. Write down your own way.",
+      "de": "Rechne mit der angegebenen Kernaufgabe. Schreibe deinen eigenen Weg auf."
+    }
+  },
+  "G2-973": {
+    "1": {
+      "en": "Circle the word for the sign. Circle which operation fits the story.",
+      "de": "Kreise das Wort zum Rechenzeichen ein. Kreise ein, welche Rechnung zur Geschichte passt."
+    },
+    "2": {
+      "en": "Circle what fits. Write the turnaround fact and the inverse fact.",
+      "de": "Kreise ein, was passt. Schreibe die Tauschaufgabe und die Umkehraufgabe."
+    },
+    "3": {
+      "en": "Work out sums, differences, products and quotients. Write the terms under the numbers.",
+      "de": "Rechne mit Summe, Differenz, Produkt und Quotient. Schreibe die Fachwörter unter die Zahlen."
+    }
+  },
+  "G2-974": {
+    "1": {
+      "en": "Round to tens and tick the estimate. Then work it out exactly.",
+      "de": "Runde auf Zehner und kreuze den Überschlag an. Rechne dann genau."
+    },
+    "2": {
+      "en": "Round both numbers to tens and tick the estimate. Then work it out exactly.",
+      "de": "Runde beide Zahlen auf Zehner und kreuze den Überschlag an. Rechne dann genau."
+    },
+    "3": {
+      "en": "Estimate and circle whether the result can be right. Work it out exactly.",
+      "de": "Überschlage und kreise ein, ob das Ergebnis stimmen kann. Rechne genau."
+    }
+  },
+  "G3-987": {
+    "1": {
+      "en": "Work the sum out three ways. Circle which way it is.",
+      "de": "Rechne die Aufgabe auf drei Wegen. Kreise ein, welcher Rechenweg es ist."
+    },
+    "2": {
+      "en": "Tick the wrong step and work it out correctly. Then use your own way.",
+      "de": "Kreuze den falschen Schritt an und rechne richtig. Rechne dann auf deinem Weg."
+    },
+    "3": {
+      "en": "Calculate cleverly: adjust, swap, split. Explain one trick.",
+      "de": "Rechne geschickt: verändern, tauschen, zerlegen. Erkläre einen Trick."
+    }
+  },
+  "G3-988": {
+    "1": {
+      "en": "Add in columns and write the carry. Tick what the small 1 means.",
+      "de": "Rechne schriftlich und schreibe den Übertrag dazu. Kreuze an, was die kleine 1 bedeutet."
+    },
+    "2": {
+      "en": "Put the steps in order. Find the forgotten carry. Add in columns.",
+      "de": "Ordne die Schritte. Finde den vergessenen Übertrag. Rechne schriftlich."
+    },
+    "3": {
+      "en": "Add in columns and check with the inverse calculation.",
+      "de": "Rechne schriftlich und mache die Probe mit der Umkehraufgabe."
+    }
+  },
+  "G3-989": {
+    "1": {
+      "en": "Multiply in columns, no carrying. Estimate and circle.",
+      "de": "Rechne schriftlich, ohne Übertrag. Überschlage und kreise ein."
+    },
+    "2": {
+      "en": "Multiply in columns with one carry. Estimate and circle.",
+      "de": "Rechne schriftlich, mit einem Übertrag. Überschlage und kreise ein."
+    },
+    "3": {
+      "en": "Multiply in columns with two carries. Estimate and circle.",
+      "de": "Rechne schriftlich, mit zwei Überträgen. Überschlage und kreise ein."
+    }
+  },
+  "G3-990": {
+    "1": {
+      "en": "Circle: do you need an exact answer, or is an estimate enough?",
+      "de": "Kreise ein: Musst du genau rechnen, oder reicht ungefähr?"
+    },
+    "2": {
+      "en": "Circle how you calculate: mentally, with jottings or in columns. Work it out exactly.",
+      "de": "Kreise ein, wie du rechnest: im Kopf, halbschriftlich oder schriftlich. Rechne genau."
+    },
+    "3": {
+      "en": "Estimate: is there enough money? Then work out exactly what is left or missing.",
+      "de": "Überschlage: Reicht das Geld? Rechne dann genau, was übrig bleibt oder fehlt."
+    }
+  },
+  "G3-991": {
+    "1": {
+      "en": "Count hundreds, tens and ones. Write the number. Group into a thousand.",
+      "de": "Zähle Hunderter, Zehner und Einer. Schreibe die Zahl. Bündle zu Tausend."
+    },
+    "2": {
+      "en": "Read the number words and write the numbers. Write number words.",
+      "de": "Lies die Zahlwörter und schreibe die Zahlen. Schreibe Zahlwörter."
+    },
+    "3": {
+      "en": "Circle what the number tells you. Put the numbers in order.",
+      "de": "Kreise ein, was die Zahl angibt. Ordne die Zahlen."
+    }
+  },
+  "G3-992": {
+    "1": {
+      "en": "Tick the sentence you do not need. Work out the entry price.",
+      "de": "Kreuze den Satz an, der nicht gebraucht wird. Rechne den Eintritt."
+    },
+    "2": {
+      "en": "Tick the missing fact and calculate. Estimate with the facts given.",
+      "de": "Kreuze die Angabe an, die fehlt, und rechne. Schätze mit den Angaben."
+    },
+    "3": {
+      "en": "Write your own questions. Calculate. Estimate with your own facts.",
+      "de": "Schreibe eigene Fragen. Rechne. Schätze mit eigenen Angaben."
+    }
+  },
+  "G3-993": {
+    "1": {
+      "en": "Look at the sketch and calculate. Draw a sketch yourself.",
+      "de": "Sieh dir die Skizze an und rechne. Zeichne selbst eine Skizze."
+    },
+    "2": {
+      "en": "Count the posts in the sketch. Draw a sketch and calculate.",
+      "de": "Zähle die Pfähle in der Skizze. Zeichne eine Skizze und rechne."
+    },
+    "3": {
+      "en": "Draw a sketch for each problem and calculate. Make up your own problem.",
+      "de": "Zeichne zu jeder Aufgabe eine Skizze und rechne. Erfinde eine eigene Aufgabe."
+    }
+  },
+  "G3-994": {
+    "1": {
+      "en": "Circle whether the net folds into a cube.",
+      "de": "Kreise ein, ob man aus dem Netz einen Würfel falten kann."
+    },
+    "2": {
+      "en": "Find the opposite face. Write the missing number of dots.",
+      "de": "Finde die gegenüberliegende Fläche. Schreibe die fehlende Augenzahl."
+    },
+    "3": {
+      "en": "Tip the die in your head. Write which number is on top.",
+      "de": "Kippe den Würfel in Gedanken. Schreibe, welche Zahl oben liegt."
+    }
+  },
+  "G3-995": {
+    "1": {
+      "en": "Tick the shape that is twice as big. Draw the shape twice as big.",
+      "de": "Kreuze die doppelt so große Figur an. Zeichne die Figur doppelt so groß."
+    },
+    "2": {
+      "en": "Tick the shape that is half as big. Draw the shape half as big.",
+      "de": "Kreuze die halb so große Figur an. Zeichne die Figur halb so groß."
+    },
+    "3": {
+      "en": "Count width, height and squares. Draw it twice as big and compare.",
+      "de": "Zähle Breite, Höhe und Kästchen. Zeichne doppelt so groß und vergleiche."
+    }
+  },
+  "G3-996": {
+    "1": {
+      "en": "Tick the correct mirror image. Draw the mirror image at the line.",
+      "de": "Kreuze das richtige Spiegelbild an. Zeichne das Spiegelbild an der Achse."
+    },
+    "2": {
+      "en": "Draw the mirror image the right distance from the mirror line.",
+      "de": "Zeichne das Spiegelbild mit dem richtigen Abstand zur Achse."
+    },
+    "3": {
+      "en": "Draw the mirror image in the horizontal line. Circle: right or wrong?",
+      "de": "Zeichne das Spiegelbild an der waagerechten Achse. Kreise ein: richtig oder falsch?"
+    }
+  },
+  "G3-997": {
+    "1": {
+      "en": "Circle: slid, flipped or turned? Tick the next shape.",
+      "de": "Kreise ein: verschoben, gespiegelt oder gedreht? Kreuze die nächste Figur an."
+    },
+    "2": {
+      "en": "Circle the rule of the band and continue it. Make up a band.",
+      "de": "Kreise die Regel des Bandes ein und zeichne weiter. Erfinde ein Band."
+    },
+    "3": {
+      "en": "Circle which shapes tile. Continue the tiling.",
+      "de": "Kreise ein, welche Formen parkettieren. Setze das Parkett fort."
+    }
+  },
+  "G3-998": {
+    "1": {
+      "en": "Read the seating plan and circle the name.",
+      "de": "Lies den Sitzplan und kreise den Namen ein."
+    },
+    "2": {
+      "en": "The child looks the way the arrow points. Circle what is in front, behind, left and right.",
+      "de": "Das Kind schaut in Pfeilrichtung. Kreise ein, was vor, hinter, links und rechts ist."
+    },
+    "3": {
+      "en": "Follow the route with turns. Circle where you arrive.",
+      "de": "Geh den Weg mit Abbiegen. Kreise ein, wo du ankommst."
+    }
+  },
+  "G3-999": {
+    "1": {
+      "en": "Convert lengths. Order them and compare with <, > or =.",
+      "de": "Wandle Längen um. Ordne sie und vergleiche mit <, > oder =."
+    },
+    "2": {
+      "en": "Convert weights. Order them and compare with <, > or =.",
+      "de": "Wandle Gewichte um. Ordne sie und vergleiche mit <, > oder =."
+    },
+    "3": {
+      "en": "Convert times. Order them and compare with <, > or =.",
+      "de": "Wandle Zeitspannen um. Ordne sie und vergleiche mit <, > oder =."
+    }
+  },
+  "G3-850": {
+    "1": {
+      "en": "Read the timetable. Write departure, arrival and journey time.",
+      "de": "Lies den Fahrplan. Schreibe Abfahrt, Ankunft und Fahrzeit."
+    },
+    "2": {
+      "en": "Work out journey and waiting times. Circle the right bus.",
+      "de": "Rechne Fahrzeiten und Wartezeiten. Kreise den passenden Bus ein."
+    },
+    "3": {
+      "en": "Read the timetable. Work out how far the cyclist gets each minute.",
+      "de": "Lies den Fahrplan. Rechne, wie weit der Radfahrer in jeder Minute kommt."
+    }
+  },
+  "G3-851": {
+    "1": {
+      "en": "Circle the bag you are more likely to draw a red ball from. Circle certain, possible or impossible.",
+      "de": "Kreise das Säckchen ein, aus dem du eher eine rote Kugel ziehst. Kreise sicher, möglich oder unmöglich ein."
+    },
+    "2": {
+      "en": "Compare the bags and circle. Circle certain, possible or impossible.",
+      "de": "Vergleiche die Säckchen und kreise ein. Kreise sicher, möglich oder unmöglich ein."
+    },
+    "3": {
+      "en": "Read the tally chart and circle the bag. Draw 20 times yourself.",
+      "de": "Lies die Strichliste und kreise das Säckchen ein. Ziehe selbst 20-mal."
+    }
+  },
+  "G3-852": {
+    "1": {
+      "en": "Tick whether the number is divisible by 2 or by 10. Tick the last digits.",
+      "de": "Kreuze an, ob die Zahl durch 2 oder durch 10 teilbar ist. Kreuze die Endziffern an."
+    },
+    "2": {
+      "en": "Tick whether the number is divisible by 2, 5 or 10. Tick the last digits.",
+      "de": "Kreuze an, ob die Zahl durch 2, 5 oder 10 teilbar ist. Kreuze die Endziffern an."
+    },
+    "3": {
+      "en": "Work out the digit sum and circle whether the number is divisible by 3.",
+      "de": "Bilde die Quersumme und kreise ein, ob die Zahl durch 3 teilbar ist."
+    }
+  },
+  "G3-853": {
+    "1": {
+      "en": "Do the multiplication first, then the plus or minus.",
+      "de": "Rechne zuerst die Malaufgabe, dann plus oder minus."
+    },
+    "2": {
+      "en": "Calculate with and without brackets. Circle whether it is right.",
+      "de": "Rechne mit und ohne Klammer. Kreise ein, ob es stimmt."
+    },
+    "3": {
+      "en": "Tick where the brackets go. Calculate multiplication first.",
+      "de": "Kreuze an, wo die Klammer hingehört. Rechne mit Punkt vor Strich."
+    }
+  },
+  "G3-854": {
+    "1": {
+      "en": "Divide with remainders. Read the stories and calculate.",
+      "de": "Teile mit Rest. Lies die Geschichten und rechne."
+    },
+    "2": {
+      "en": "Divide with remainders. Circle whether you need one more.",
+      "de": "Teile mit Rest. Kreise ein, ob du noch eins mehr brauchst."
+    },
+    "3": {
+      "en": "Circle whether the answer fits and write the right answer.",
+      "de": "Kreise ein, ob die Antwort passt, und schreibe die richtige Antwort."
+    }
+  },
+  "G3-855": {
+    "1": {
+      "en": "Write down all the matches and all the codes. How many are there?",
+      "de": "Schreibe alle Spiele und alle Codes auf. Wie viele sind es?"
+    },
+    "2": {
+      "en": "Draw a tree diagram or write down every possibility.",
+      "de": "Zeichne ein Baumdiagramm oder schreibe alle Möglichkeiten auf."
+    },
+    "3": {
+      "en": "Find all the matches and all the codes systematically.",
+      "de": "Finde systematisch alle Spiele und alle Codes."
+    }
+  },
+  "G3-860": {
+    "3": {
+      "en": "Place each event on its timeline and join the events that happened within five years of each other. Then add two events from our town.",
+      "de": "Trage jedes Ereignis auf seiner Zeitleiste ein und verbinde die Ereignisse, die höchstens fünf Jahre auseinander liegen. Schreibe dann zwei Ereignisse aus unserem Ort dazu."
+    }
+  },
+  "G3-862": {
+    "3": {
+      "en": "Write each thing in the right arrow. Then finish the two sentences.",
+      "de": "Schreibe jedes Ding in den richtigen Pfeil. Ergänze dann die zwei Sätze."
+    }
+  },
+  "G3-861": {
+    "1": {
+      "en": "Read each old source. Circle who it was made for and why it was made.",
+      "de": "Lies jede alte Quelle. Kreise ein, für wen sie gemacht wurde und warum."
+    },
+    "2": {
+      "en": "Read each old source. Circle who it was made for and why it was made.",
+      "de": "Lies jede alte Quelle. Kreise ein, für wen sie gemacht wurde und warum."
+    },
+    "3": {
+      "en": "Circle who each source was made for and why. Copy the clue that tells you.",
+      "de": "Kreise ein, für wen jede Quelle gemacht wurde und warum. Schreibe den Hinweis ab, der es dir zeigt."
+    }
+  },
+  "G3-863": {
+    "1": {
+      "en": "Read the ruler where the clip starts to move.",
+      "de": "Lies am Lineal ab, bei wie vielen Zentimetern sich die Büroklammer bewegt."
+    },
+    "2": {
+      "en": "Read the table, find the middle values and compare the magnets.",
+      "de": "Lies die Tabelle, finde die mittleren Werte und vergleiche die Magnete."
+    },
+    "3": {
+      "en": "Read the table, compare the magnets and test what the pull goes through.",
+      "de": "Lies die Tabelle, vergleiche die Magnete und teste, wodurch die Kraft wirkt."
+    }
+  },
+  "G3-864": {
+    "1": {
+      "en": "Read the weather table and answer the questions.",
+      "de": "Lies die Wettertabelle und beantworte die Fragen."
+    },
+    "2": {
+      "en": "Read the weather table, round to tens and draw the bar graph.",
+      "de": "Lies die Wettertabelle und male das Säulendiagramm."
+    },
+    "3": {
+      "en": "Measure the temperature for five days, draw the bar graph and write what you notice.",
+      "de": "Miss fünf Tage lang die Temperatur, male das Säulendiagramm und schreibe, was dir auffällt."
+    }
+  },
+  "G3-865": {
+    "1": {
+      "en": "Read the values of three places. Check the climate.",
+      "de": "Lies die Werte von drei Orten. Kreuze an, wie das Klima dort ist."
+    },
+    "2": {
+      "en": "Read the values of four places. Check the climate and answer the questions.",
+      "de": "Lies die Werte von vier Orten. Kreuze das Klima an und beantworte die Fragen."
+    },
+    "3": {
+      "en": "Check the climate, answer the question and write about the climate in Germany.",
+      "de": "Kreuze das Klima an, beantworte die Frage und schreibe, wie das Klima in Deutschland ist."
+    }
+  },
+  "G3-866": {
+    "1": {
+      "en": "Find three areas on the map. Check many or few people.",
+      "de": "Finde drei Gegenden auf der Karte. Kreuze an: viele oder wenige Menschen."
+    },
+    "2": {
+      "en": "Find four areas on the map. Check and find the best reason.",
+      "de": "Finde vier Gegenden auf der Karte. Kreuze an und finde den besten Grund."
+    },
+    "3": {
+      "en": "Check many or few people. Write about your own area.",
+      "de": "Kreuze an: viele oder wenige Menschen. Schreibe, wie es in deiner Gegend ist."
+    }
+  },
+  "G3-867": {
+    "1": {
+      "en": "Match the digit to how the hens live. Read one code.",
+      "de": "Verbinde die Ziffer mit der Haltung. Lies einen Code."
+    },
+    "2": {
+      "en": "Match the four digits. Read the codes and check the sentences.",
+      "de": "Verbinde die vier Ziffern mit der Haltung. Lies die Codes und prüfe die Sätze."
+    },
+    "3": {
+      "en": "Match the four digits, check the sentences and write which eggs you would buy.",
+      "de": "Verbinde die vier Ziffern, prüfe die Sätze und schreibe, welche Eier du kaufen würdest."
+    }
+  },
+  "G3-868": {
+    "1": {
+      "en": "Check: eat or throw away. Check the sentences.",
+      "de": "Kreuze an: noch essen oder wegwerfen. Prüfe die Sätze."
+    },
+    "2": {
+      "en": "Check ten foods: eat or throw away.",
+      "de": "Kreuze bei zehn Lebensmitteln an: noch essen oder wegwerfen."
+    },
+    "3": {
+      "en": "Check: eat or throw away. Write a tip for the class.",
+      "de": "Kreuze an: noch essen oder wegwerfen. Schreibe einen Tipp für die Klasse."
+    }
+  },
+  "G3-869": {
+    "1": {
+      "en": "Match four parts and number three steps.",
+      "de": "Verbinde vier Teile der Pflanze und nummeriere drei Schritte."
+    },
+    "2": {
+      "en": "Match six parts and number the year on the field.",
+      "de": "Verbinde sechs Teile der Pflanze und nummeriere das Jahr auf dem Feld."
+    },
+    "3": {
+      "en": "Match the parts, number the year and write three potato dishes.",
+      "de": "Verbinde die Teile, nummeriere das Jahr und schreibe drei Kartoffelgerichte."
+    }
+  },
+  "G3-886": {
+    "1": {
+      "en": "Check drain or bin. Number the way of the water.",
+      "de": "Kreuze an: Abwasser oder Mülltonne. Nummeriere den Weg des Wassers."
+    },
+    "2": {
+      "en": "Check drain, bin or hazardous waste collection.",
+      "de": "Kreuze an: Abwasser, Mülltonne oder Schadstoffsammlung."
+    },
+    "3": {
+      "en": "Check where it belongs and write what the treatment plant does.",
+      "de": "Kreuze an, wohin es gehört, und schreibe, was die Kläranlage macht."
+    }
+  },
+  "G3-887": {
+    "1": {
+      "en": "Match three injuries to the first step. Check.",
+      "de": "Verbinde drei Verletzungen mit dem ersten Schritt. Kreuze an."
+    },
+    "2": {
+      "en": "Match five injuries to the first step. Check the emergency number.",
+      "de": "Verbinde fünf Verletzungen mit dem ersten Schritt. Kreuze die Notrufnummer an."
+    },
+    "3": {
+      "en": "Match five injuries and number the recovery position.",
+      "de": "Verbinde fünf Verletzungen und nummeriere die stabile Seitenlage."
+    }
+  },
+  "G3-888": {
+    "1": {
+      "en": "Match three questions to the map. Check the sentences.",
+      "de": "Verbinde drei Fragen mit der Karte. Prüfe die Sätze."
+    },
+    "2": {
+      "en": "Match the questions and the symbols to the right map.",
+      "de": "Verbinde die Fragen und die Zeichen mit der passenden Karte."
+    },
+    "3": {
+      "en": "Match questions and symbols. Write what a photo shows but a map does not.",
+      "de": "Verbinde Fragen und Zeichen. Schreibe, was ein Foto zeigt, aber keine Karte."
+    }
+  },
+  "G3-889": {
+    "1": {
+      "en": "Check: fun, information, contact or learning.",
+      "de": "Kreuze an: Unterhaltung, Information, Kontakt oder Lernen."
+    },
+    "2": {
+      "en": "Check what each medium is used for. Keep a media diary for three days.",
+      "de": "Kreuze an, wozu man das Medium nutzt. Führe drei Tage dein Medientagebuch."
+    },
+    "3": {
+      "en": "Check, keep your media diary and write what you would give up.",
+      "de": "Kreuze an, führe dein Medientagebuch und schreibe, worauf du verzichten würdest."
+    }
+  },
+  "G3-901": {
+    "1": {
+      "en": "For each pair, check what is better for the environment.",
+      "de": "Kreuze bei jedem Paar an, was besser für die Umwelt ist."
+    },
+    "2": {
+      "en": "Check what is better and match each label to its meaning.",
+      "de": "Kreuze an, was besser ist, und verbinde jedes Siegel mit seiner Bedeutung."
+    },
+    "3": {
+      "en": "Check, match the labels and write a shopping list for a picnic.",
+      "de": "Kreuze an, verbinde die Siegel und schreibe eine Einkaufsliste für ein Picknick."
+    }
+  },
+  "G3-902": {
+    "1": {
+      "en": "Compare the photos. Check what was changed and check the sentences.",
+      "de": "Lies, was auf den beiden Fotos zu sehen ist, und vergleiche. Kreuze an, prüfe die Sätze und schreibe."
+    },
+    "2": {
+      "en": "Check what was changed. Sort the sentences: true or advertising.",
+      "de": "Lies, was auf den beiden Fotos zu sehen ist. Kreuze an, was verändert wurde und ob ein Satz stimmt."
+    },
+    "3": {
+      "en": "Check, sort the sentences and write what you like about yourself.",
+      "de": "Kreuze an, prüfe die Sätze und schreibe deine Antwort auf die Werbung."
+    }
+  },
+  "G3-903": {
+    "1": {
+      "en": "Read the table of two cities. Check the answers.",
+      "de": "Lies die Tabelle von zwei Städten. Kreuze die Antworten an."
+    },
+    "2": {
+      "en": "Read the table of four cities. Find the warmest, wettest and sunniest city.",
+      "de": "Lies die Tabelle von vier Städten. Finde die wärmste, nasseste und sonnigste Stadt."
+    },
+    "3": {
+      "en": "Read the tables and write why the coast is milder in winter.",
+      "de": "Lies die Tabellen und schreibe, warum es an der Küste im Winter milder ist."
+    }
+  },
+  "G3-904": {
+    "1": {
+      "en": "Read the forecast for one day. Check.",
+      "de": "Lies die Vorhersage für einen Tag. Kreuze an."
+    },
+    "2": {
+      "en": "Read the forecast for three days. Match who needs which information.",
+      "de": "Lies die Vorhersage für drei Tage. Verbinde: Wer braucht welche Auskunft?"
+    },
+    "3": {
+      "en": "Read the forecast, match and write the forecast for your town.",
+      "de": "Lies die Vorhersage, verbinde und schreibe die Vorhersage für deinen Ort."
+    }
+  },
+  "G3-927": {
+    "1": {
+      "en": "Draw six bars. Sort the weather words by season.",
+      "de": "Male sechs Säulen. Ordne die Wetterwörter den Jahreszeiten zu."
+    },
+    "2": {
+      "en": "Draw the bars for twelve months. Sort the weather words.",
+      "de": "Male die Säulen für zwölf Monate. Ordne die Wetterwörter zu."
+    },
+    "3": {
+      "en": "Draw the bars, compare two cities and answer the questions.",
+      "de": "Male die Säulen, vergleiche zwei Städte und beantworte die Fragen."
+    }
+  },
+  "G3-928": {
+    "1": {
+      "en": "Check: wolf or dog.",
+      "de": "Kreuze an: Wolf oder Hund."
+    },
+    "2": {
+      "en": "Check: wolf, dog or both. Check the rules for dogs.",
+      "de": "Kreuze an: Wolf, Hund oder beide. Kreuze die Regeln für Hunde an."
+    },
+    "3": {
+      "en": "Check, choose the rule and write why a dog follows its people.",
+      "de": "Kreuze an, wähle die Regel und schreibe, warum ein Hund seinen Menschen folgt."
+    }
+  },
+  "G3-929": {
+    "1": {
+      "en": "Check where three plants grow. Check the sentences.",
+      "de": "Kreuze an, wo drei Pflanzen im Teich wachsen. Prüfe die Sätze."
+    },
+    "2": {
+      "en": "Check where the plants grow and match how they stay up.",
+      "de": "Kreuze an, wo die Pflanzen wachsen, und verbinde, wie sie oben bleiben."
+    },
+    "3": {
+      "en": "Check, match and write why the water lily leaf does not sink.",
+      "de": "Kreuze an, verbinde und schreibe, warum das Seerosenblatt nicht untergeht."
+    }
+  },
+  "G3-412": {
+    "1": {
+      "en": "Check how the animals breathe.",
+      "de": "Kreuze an, wie die Tiere atmen."
+    },
+    "2": {
+      "en": "Check how they breathe and where they lay their eggs.",
+      "de": "Kreuze an, wie die Tiere atmen und wo sie ihre Eier ablegen."
+    },
+    "3": {
+      "en": "Check how they breathe, number the dragonfly stages and name the change.",
+      "de": "Kreuze an, wie sie atmen, nummeriere das Leben der Libelle und benenne die Veränderung."
+    }
+  },
+  "G3-413": {
+    "1": {
+      "en": "Read the map with the legend. Check the answers.",
+      "de": "Lies die Karte mit der Legende. Kreuze die Antworten an."
+    },
+    "2": {
+      "en": "Read the map, check and write the names of your own district.",
+      "de": "Lies die Karte, kreuze an und schreibe die Namen deines Landkreises auf."
+    },
+    "3": {
+      "en": "Read the map, check and write your district and its neighbours.",
+      "de": "Lies die Karte, kreuze an und schreibe deinen Landkreis und seine Nachbarn auf."
+    }
+  },
+  "G3-414": {
+    "1": {
+      "en": "Read the map with the legend. Check the answers.",
+      "de": "Lies die Karte mit der Legende. Kreuze die Antworten an."
+    },
+    "2": {
+      "en": "Read the map, check and check the sentences.",
+      "de": "Lies die Karte, kreuze an und prüfe die Sätze."
+    },
+    "3": {
+      "en": "Read the map and write one advantage and one disadvantage of a new road.",
+      "de": "Lies die Karte, kreuze an und schreibe einen Vorteil und einen Nachteil einer neuen Straße."
+    }
+  },
+  "G3-415": {
+    "1": {
+      "en": "Check what the town decides. Match who does what.",
+      "de": "Kreuze an, was die Gemeinde entscheidet. Verbinde, wer was tut."
+    },
+    "2": {
+      "en": "Check what the town decides and number the way of a request.",
+      "de": "Kreuze an, was die Gemeinde entscheidet, und nummeriere den Weg eines Antrags."
+    },
+    "3": {
+      "en": "Check, number the way and write a short request.",
+      "de": "Kreuze an, nummeriere den Weg und schreibe einen kurzen Antrag."
+    }
+  },
+  "G3-416": {
+    "1": {
+      "en": "Number five events and check which year is longest ago.",
+      "de": "Nummeriere fünf Ereignisse und kreuze an, welches der drei Jahre am weitesten zurückliegt."
+    },
+    "2": {
+      "en": "Number seven events and check which year is longest ago.",
+      "de": "Nummeriere sieben Ereignisse und kreuze an, welches der drei Jahre am weitesten zurückliegt."
+    },
+    "3": {
+      "en": "Number the events and write three events of your own town.",
+      "de": "Nummeriere, kreuze an, was zuerst war, und schreibe drei Ereignisse deines Ortes auf."
+    }
+  },
+  "G3-417": {
+    "1": {
+      "en": "Check: museum or archive.",
+      "de": "Kreuze an: Museum oder Archiv."
+    },
+    "2": {
+      "en": "Check museum or archive. Check why objects lie behind glass.",
+      "de": "Kreuze an: Museum oder Archiv. Kreuze an, warum Dinge hinter Glas liegen."
+    },
+    "3": {
+      "en": "Check and write three questions for a visit to the local museum.",
+      "de": "Kreuze an und schreibe drei Fragen für einen Besuch im Heimatmuseum."
+    }
+  },
+  "G3-418": {
+    "1": {
+      "en": "Check six sentences: real or made up. Check two more.",
+      "de": "Kreuze bei sechs Sätzen an: wirklich oder erfunden. Prüfe zwei Sätze."
+    },
+    "2": {
+      "en": "Check eight sentences: real or made up.",
+      "de": "Kreuze bei acht Sätzen an: wirklich oder erfunden."
+    },
+    "3": {
+      "en": "Check and write how you can find out.",
+      "de": "Kreuze an und schreibe, wie man es nachprüfen kann."
+    }
+  },
+  "G3-419": {
+    "1": {
+      "en": "Read one pack. Find the sugar.",
+      "de": "Lies eine Verpackung. Finde den Zucker."
+    },
+    "2": {
+      "en": "Read two packs. Find the sugar and the allergens.",
+      "de": "Lies zwei Verpackungen. Finde den Zucker und die Allergene."
+    },
+    "3": {
+      "en": "Compare two packs and write which cereal you choose and why.",
+      "de": "Vergleiche zwei Verpackungen und schreibe, welches Müsli du wählst und warum."
+    }
+  },
+  "G3-420": {
+    "1": {
+      "en": "Write the letter for each type of bridge. Check two sentences.",
+      "de": "Schreibe zu jeder Brückenart den Buchstaben der Zeichnung. Prüfe zwei Sätze."
+    },
+    "2": {
+      "en": "Write the letters and check the sentences about the load.",
+      "de": "Schreibe die Buchstaben und prüfe die Sätze über die Last."
+    },
+    "3": {
+      "en": "Write the letters and draw a bridge from your area.",
+      "de": "Schreibe die Buchstaben und male eine Brücke aus deiner Gegend."
+    }
+  },
+  "G3-421": {
+    "1": {
+      "en": "Read the table of three paper bridges. Check the strongest.",
+      "de": "Lies die Tabelle von drei Papierbrücken. Kreuze die stabilste an."
+    },
+    "2": {
+      "en": "Read the table, draw the bar graph, check and calculate.",
+      "de": "Lies die Tabelle, male das Säulendiagramm, kreuze an und rechne."
+    },
+    "3": {
+      "en": "Draw the bar graph, check and write why the zigzag is so strong.",
+      "de": "Male das Säulendiagramm, kreuze an und schreibe, warum der Zickzack so stabil ist."
+    }
+  },
+  "G3-422": {
+    "1": {
+      "en": "Check which side goes down on four seesaws.",
+      "de": "Kreuze bei vier Wippen an, welche Seite nach unten geht."
+    },
+    "2": {
+      "en": "Check which side goes down on three seesaws. Check the sentences.",
+      "de": "Kreuze bei drei Wippen an, welche Seite nach unten geht. Prüfe die Sätze."
+    },
+    "3": {
+      "en": "Check and write where the blocks must stand.",
+      "de": "Kreuze an und schreibe, wo die Klötze stehen müssen."
+    }
+  },
+  "G3-423": {
+    "1": {
+      "en": "Read the triangle. Check what is missing in three experiments.",
+      "de": "Lies das Dreieck. Kreuze bei drei Versuchen an, was dem Feuer fehlt."
+    },
+    "2": {
+      "en": "Read the triangle. Check what is missing in four experiments.",
+      "de": "Lies das Dreieck. Kreuze bei vier Versuchen an, was dem Feuer fehlt."
+    },
+    "3": {
+      "en": "Check what is missing in three experiments and write a rule.",
+      "de": "Kreuze bei drei Versuchen an, was fehlt, und schreibe eine Regel."
+    }
+  },
+  "G3-424": {
+    "1": {
+      "en": "Match each fire to the right way to put it out. Check the sentences.",
+      "de": "Verbinde jedes Feuer mit der richtigen Art zu löschen. Prüfe die Sätze."
+    },
+    "2": {
+      "en": "Match and check what putting it out takes away from the fire.",
+      "de": "Verbinde und kreuze an, was das Löschen dem Feuer wegnimmt."
+    },
+    "3": {
+      "en": "Match, check and write why water on burning fat is dangerous.",
+      "de": "Verbinde, kreuze an und schreibe, warum Wasser auf brennendem Fett gefährlich ist."
+    }
+  },
+  "G3-425": {
+    "1": {
+      "en": "Match the four tasks to an example.",
+      "de": "Verbinde die vier Aufgaben der Feuerwehr mit einem Beispiel."
+    },
+    "2": {
+      "en": "Match the tasks and the equipment. Check the sentences.",
+      "de": "Verbinde die Aufgaben und die Ausrüstung."
+    },
+    "3": {
+      "en": "Match tasks and equipment. Write what you find out about your local fire brigade.",
+      "de": "Verbinde Aufgaben und Ausrüstung. Schreibe, was du über die Feuerwehr deines Ortes herausfindest."
+    }
+  },
+  "G3-426": {
+    "1": {
+      "en": "Number three ways of washing from long ago to today.",
+      "de": "Nummeriere drei Arten zu waschen von früher bis heute."
+    },
+    "2": {
+      "en": "Number four ways of washing and check the answers.",
+      "de": "Nummeriere vier Arten zu waschen und kreuze die Antworten an."
+    },
+    "3": {
+      "en": "Number, check and write one disadvantage of the washing machine.",
+      "de": "Nummeriere, kreuze an und schreibe einen Nachteil der Waschmaschine."
+    }
+  },
+  "G3-427": {
+    "1": {
+      "en": "Number the steps in the shirt factory.",
+      "de": "Nummeriere, wie ein Hemd entsteht."
+    },
+    "2": {
+      "en": "Number the steps and work out how many shirts one person makes.",
+      "de": "Nummeriere die Schritte und rechne, wie viele Hemden eine Person schafft."
+    },
+    "3": {
+      "en": "Number, calculate and write two effects of mass production.",
+      "de": "Nummeriere, rechne und schreibe zwei Folgen der Massenproduktion."
+    }
+  },
+  "G3-428": {
+    "1": {
+      "en": "Match the parts of the bicycle bell to their job.",
+      "de": "Verbinde die Teile der Fahrradklingel mit ihrer Aufgabe."
+    },
+    "2": {
+      "en": "Match the parts and number what happens when it rings.",
+      "de": "Verbinde die Teile und nummeriere, was beim Klingeln passiert."
+    },
+    "3": {
+      "en": "Match the parts of the flashlight, number and write what the spring is for.",
+      "de": "Verbinde die Teile der Taschenlampe, nummeriere und schreibe, was bei einer falsch eingelegten Batterie passiert."
+    }
+  },
+  "G3-429": {
+    "1": {
+      "en": "Match four jobs to their work. Check the sentences.",
+      "de": "Verbinde vier Berufe mit ihrer Arbeit. Prüfe die Sätze."
+    },
+    "2": {
+      "en": "Match five jobs and check the sentences.",
+      "de": "Verbinde fünf Berufe und prüfe die Sätze."
+    },
+    "3": {
+      "en": "Match, check the sentences and write which job you would like.",
+      "de": "Verbinde, prüfe die Sätze und schreibe, welchen Beruf du gern hättest."
+    }
+  },
+  "G3-430": {
+    "1": {
+      "en": "Read the table and check the answers.",
+      "de": "Lies die Tabelle und kreuze die Antworten an."
+    },
+    "2": {
+      "en": "Choose the best way for each trip and check the sentences.",
+      "de": "Wähle für jede Fahrt das beste Verkehrsmittel und prüfe die Sätze."
+    },
+    "3": {
+      "en": "Read the table and the bus timetable and write how you would get to your grandma.",
+      "de": "Lies den Busfahrplan, kreuze an und schreibe, wie du zu deiner Oma fahren würdest."
+    }
+  },
+  "G3-431": {
+    "1": {
+      "en": "Check eight foods: from our region or from far away.",
+      "de": "Kreuze bei acht Lebensmitteln an: aus der Region oder von weit her."
+    },
+    "2": {
+      "en": "Check and number the way of the banana.",
+      "de": "Kreuze an und nummeriere den Weg der Banane."
+    },
+    "3": {
+      "en": "Check, choose the season and write why strawberries travel far in January.",
+      "de": "Kreuze an, wann es bei uns wächst, und schreibe, warum Erdbeeren im Januar weit reisen."
+    }
+  },
+  "G3-432": {
+    "1": {
+      "en": "Write the directions on the compass rose. Check.",
+      "de": "Schreibe die fehlenden Himmelsrichtungen auf. Prüfe die Sätze."
+    },
+    "2": {
+      "en": "Write the directions. Check where the sun is.",
+      "de": "Schreibe die Himmelsrichtungen. Kreuze an, wo die Sonne steht."
+    },
+    "3": {
+      "en": "Check where the sun is and describe your way to school with directions.",
+      "de": "Schreibe O, S und W an die Windrose, kreuze an, wo die Sonne steht, und beschreibe deinen Schulweg."
+    }
+  },
+  "K-777": {
+    "1": {
+      "en": "Look at the pictures. Tick: town or country? Then draw where you live.",
+      "de": "Schau dir die Bilder an. Kreuze an: Stadt oder Land? Male dann, wo du wohnst."
+    },
+    "2": {
+      "en": "Look at the five pictures. Tick: town or country? Then draw where you live.",
+      "de": "Schau dir die fünf Bilder an. Kreuze an: Stadt oder Land? Male dann, wo du wohnst."
+    },
+    "3": {
+      "en": "Look at the six pictures. Tick: town or country? Draw what you like doing in town and in the country.",
+      "de": "Schau dir die sechs Bilder an. Kreuze an: Stadt oder Land? Male, was du in der Stadt und auf dem Land gern machst."
+    }
+  },
+  "K-778": {
+    "1": {
+      "en": "Listen and look at the four pictures. Tick the happy or the sad face.",
+      "de": "Hör zu und schau dir die vier Bilder an. Kreuze das lachende oder das traurige Gesicht an."
+    },
+    "2": {
+      "en": "Listen and look at the six pictures. Tick the happy or the sad face.",
+      "de": "Hör zu und schau dir die sechs Bilder an. Kreuze das lachende oder das traurige Gesicht an."
+    },
+    "3": {
+      "en": "Listen, tick a face for six pictures and draw what your family does for the earth.",
+      "de": "Hör zu, kreuze bei sechs Bildern ein Gesicht an und male, was deine Familie für die Erde tut."
+    }
+  },
+  "K-779": {
+    "1": {
+      "en": "Listen. Tick what people often eat each of two foods with.",
+      "de": "Hör zu. Kreuze bei zwei Essen an, womit man es oft isst."
+    },
+    "2": {
+      "en": "Listen. Tick what people often eat each of three foods with.",
+      "de": "Hör zu. Kreuze bei drei Essen an, womit man es oft isst."
+    },
+    "3": {
+      "en": "Listen. Tick what people often eat four foods with and draw a food from another country.",
+      "de": "Hör zu. Kreuze bei vier Essen an, womit man es oft isst, und male ein Essen aus einem anderen Land."
+    }
+  },
+  "K-780": {
+    "1": {
+      "en": "Listen. Tick the place you hear about.",
+      "de": "Hör zu. Kreuze den Ort an, von dem erzählt wird."
+    },
+    "2": {
+      "en": "Listen. Tick the place the sign belongs to.",
+      "de": "Hör zu. Kreuze an, zu welchem Ort das Zeichen gehört."
+    },
+    "3": {
+      "en": "Listen. Tick the place for three signs and draw what people do there.",
+      "de": "Hör zu. Kreuze bei drei Zeichen den Ort an und male, was Menschen dort machen."
+    }
+  },
+  "K-781": {
+    "1": {
+      "en": "Are there enough cups for all the children? Tick a face. Which chain is longest?",
+      "de": "Reichen die Becher für alle Kinder? Kreuze ein Gesicht an. Welche Kette ist am längsten?"
+    },
+    "2": {
+      "en": "Are there enough cups? Tick the dot card with as many dots as apples. Which chain is longest?",
+      "de": "Reichen die Becher? Kreuze die Punktekarte mit so vielen Punkten wie Äpfeln an. Welche Kette ist am längsten?"
+    },
+    "3": {
+      "en": "Tick the dot cards with as many dots as apples. How many rings are missing to reach the door?",
+      "de": "Kreuze die Punktekarten mit so vielen Punkten wie Äpfeln an. Wie viele Ringe fehlen bis zur Tür?"
+    }
+  },
+  "K-782": {
+    "1": {
+      "en": "Look at the picture signs on the two boxes. Tick where each thing goes.",
+      "de": "Schau dir die Bildzeichen auf den zwei Kisten an. Kreuze an, wohin du jedes Ding räumst."
+    },
+    "2": {
+      "en": "Look at the picture signs on the three boxes. Tick where each thing goes.",
+      "de": "Schau dir die Bildzeichen auf den drei Kisten an. Kreuze an, wohin du jedes Ding räumst."
+    },
+    "3": {
+      "en": "Look at the picture signs on the four boxes. Tick where each thing goes.",
+      "de": "Schau dir die Bildzeichen auf den vier Kisten an. Kreuze an, wohin du jedes Ding räumst."
+    }
+  },
+  "K-783": {
+    "1": {
+      "en": "Look at the thing. Tick what it looks like from above.",
+      "de": "Schau dir das Ding an. Kreuze an, wie es von oben aussieht."
+    },
+    "2": {
+      "en": "Look at the thing. Tick which of four pictures shows it from above.",
+      "de": "Schau dir das Ding an. Kreuze von vier Bildern an, wie es von oben aussieht."
+    },
+    "3": {
+      "en": "Look at four things. Tick what they look like from above and draw your table from above.",
+      "de": "Schau dir vier Dinge an. Kreuze an, wie sie von oben aussehen, und male deinen Tisch von oben."
+    }
+  },
+  "K-784": {
+    "1": {
+      "en": "Listen. Tick what you need for the instrument.",
+      "de": "Hör zu. Kreuze an, was du für das Instrument brauchst."
+    },
+    "2": {
+      "en": "Listen. Tick what you need for three instruments.",
+      "de": "Hör zu. Kreuze für drei Instrumente an, was du brauchst."
+    },
+    "3": {
+      "en": "Listen. Tick what you need for three instruments. Which rubber band sounds lower or higher?",
+      "de": "Hör zu. Kreuze für drei Instrumente an, was du brauchst. Welches Gummiband klingt tiefer oder höher?"
+    }
+  },
+  "K-785": {
+    "1": {
+      "en": "Listen to the big question. Draw what you think.",
+      "de": "Hör die große Frage. Male, was du denkst."
+    },
+    "2": {
+      "en": "Listen to two big questions. Draw what you think about each.",
+      "de": "Hör zwei große Fragen. Male zu jeder, was du denkst."
+    },
+    "3": {
+      "en": "Listen and tick: thumbs up or thumbs down? Then draw about a big question.",
+      "de": "Hör zu und kreuze an: Daumen hoch oder Daumen runter? Male dann zu einer großen Frage."
+    }
+  },
+  "K-786": {
+    "1": {
+      "en": "Listen. Tick what helps. Draw how you help someone.",
+      "de": "Hör zu. Kreuze an, was hilft. Male, wie du jemandem hilfst."
+    },
+    "2": {
+      "en": "Listen. Tick what helps and count the tally for the animal shelter.",
+      "de": "Hör zu. Kreuze an, was hilft, und zähl die Striche für das Tierheim."
+    },
+    "3": {
+      "en": "Listen. Tick what helps, count two tallies and draw how you help a little child.",
+      "de": "Hör zu. Kreuze an, was hilft, zähl zwei Strichlisten und male, wie du einem kleinen Kind hilfst."
+    }
+  },
+  "K-787": {
+    "1": {
+      "en": "Listen. May you do it alone, or do you ask first? Tick.",
+      "de": "Hör zu. Darfst du das allein? Oder fragst du erst? Kreuze an."
+    },
+    "2": {
+      "en": "Listen. Tick for six pictures: alone or ask first?",
+      "de": "Hör zu. Kreuze bei sechs Bildern an: allein oder erst fragen?"
+    },
+    "3": {
+      "en": "Listen. Tick: alone or ask first? Draw who you ask.",
+      "de": "Hör zu. Kreuze bei sechs Bildern an: allein oder erst fragen? Male, wen du fragst."
+    }
+  },
+  "K-788": {
+    "1": {
+      "en": "Look at the three pictures. Tick: reading, listening or screen?",
+      "de": "Schau dir die drei Bilder an. Kreuze an: Lesen, Hören oder Bildschirm?"
+    },
+    "2": {
+      "en": "Look at the four pictures. Tick: reading, listening or screen?",
+      "de": "Schau dir die vier Bilder an. Kreuze an: Lesen, Hören oder Bildschirm?"
+    },
+    "3": {
+      "en": "Look at the six pictures. Tick: reading, listening or screen? Draw what you like doing without a screen.",
+      "de": "Schau dir die sechs Bilder an. Kreuze an: Lesen, Hören oder Bildschirm? Male, was du ohne Bildschirm gern machst."
+    }
+  },
+  "G1-963": {
+    "1": {
+      "en": "Look closely. Tick: picture, number or letter? Write the letters of your name.",
+      "de": "Schau genau. Kreuze an: Bild, Zahl oder Buchstabe? Schreib die Buchstaben deines Namens."
+    },
+    "2": {
+      "en": "Look closely at the six signs. Tick: picture, number or letter?",
+      "de": "Schau dir die sechs Zeichen genau an. Kreuze an: Bild, Zahl oder Buchstabe?"
+    },
+    "3": {
+      "en": "Look closely. Tick: letter, word or number? Write a word and a number.",
+      "de": "Schau genau. Kreuze an: Buchstabe, Wort oder Zahl? Schreib ein Wort und eine Zahl."
+    }
+  },
+  "G1-964": {
+    "1": {
+      "en": "Listen. Tick for two pictures: is this good? Draw swings on the lines.",
+      "de": "Hör zu. Kreuze bei zwei Bildern an: Ist das gut? Male Schwünge auf die Linien."
+    },
+    "2": {
+      "en": "Listen. Tick for four pictures: is this good? Draw swings on the lines.",
+      "de": "Hör zu. Kreuze bei vier Bildern an: Ist das gut? Male Schwünge auf die Linien."
+    },
+    "3": {
+      "en": "Listen, tick for six pictures and draw waves and arches with a relaxed hand.",
+      "de": "Hör zu, kreuze bei sechs Bildern an und male Wellen und Bögen mit lockerer Hand."
+    }
+  },
+  "G1-965": {
+    "1": {
+      "en": "Find the same word and circle it. Copy the words.",
+      "de": "Finde das gleiche Wort und kreise es ein. Schreib die Wörter ab."
+    },
+    "2": {
+      "en": "Read the sentence. Circle the word that fits.",
+      "de": "Lies den Satz. Kreise das Wort ein, das passt."
+    },
+    "3": {
+      "en": "Circle the right spelling. Read, cover, write and check three words. Write a sentence.",
+      "de": "Kreise ein, wie man das Wort richtig schreibt. Lies, decke ab, schreib und prüfe drei Wörter. Schreib einen Satz."
+    }
+  },
+  "G2-975": {
+    "1": {
+      "en": "Look at the children’s page. Write the letters for the parts. Circle an answer.",
+      "de": "Sieh dir die Kinderseite an. Schreib die Buchstaben zu den Teilen. Kreise eine Antwort ein."
+    },
+    "2": {
+      "en": "Look at the page. Write the letters for four parts. Answer two questions.",
+      "de": "Sieh dir die Kinderseite an. Schreib die Buchstaben zu vier Teilen. Beantworte zwei Fragen."
+    },
+    "3": {
+      "en": "Write the letters for the parts. Tick what you do when something flashes or asks.",
+      "de": "Schreib die Buchstaben zu den Teilen. Kreuze an, was du tust, wenn etwas blinkt oder fragt."
+    }
+  },
+  "G2-976": {
+    "1": {
+      "en": "Read the scene. Tick: do I see it or do I guess it? Circle the best guess.",
+      "de": "Lies die Szene. Kreuze an: Sehe ich das, oder vermute ich das? Kreise die beste Vermutung ein."
+    },
+    "2": {
+      "en": "Read two scenes. Tick: see or guess? Circle the best guess.",
+      "de": "Lies zwei Szenen. Kreuze an: sehen oder vermuten? Kreise die beste Vermutung ein."
+    },
+    "3": {
+      "en": "Read the clues and solve the puzzle. Tick: see or guess?",
+      "de": "Lies die Hinweise und löse das Rätsel. Kreuze an: sehen oder vermuten?"
+    }
+  },
+  "G2-977": {
+    "1": {
+      "en": "Tick honestly what you can already do. Tick what helps learning.",
+      "de": "Kreuze ehrlich an, was du schon kannst. Kreuze an, was beim Lernen hilft."
+    },
+    "2": {
+      "en": "Tick what helps learning. Tick what you say in a learning talk.",
+      "de": "Kreuze an, was beim Lernen hilft. Kreuze an, was du im Lerngespräch sagst."
+    },
+    "3": {
+      "en": "Write down your learning path. Tick what helps learning.",
+      "de": "Schreib deinen Lernweg auf. Kreuze an, was beim Lernen hilft."
+    }
+  },
+  "G2-978": {
+    "1": {
+      "en": "Tick which feedback helps. Write praise with a reason.",
+      "de": "Kreuze an, welche Rückmeldung hilft. Schreib ein Lob mit Grund."
+    },
+    "2": {
+      "en": "Tick which feedback helps. Read Lia’s text and tick the tip that helps.",
+      "de": "Kreuze an, welche Rückmeldung hilft. Lies Lias Text und kreuze den Tipp an, der hilft."
+    },
+    "3": {
+      "en": "Read Lia’s text. Tick the tip and write Lia praise and a tip.",
+      "de": "Lies Lias Text. Kreuze den Tipp an und schreib Lia ein Lob und einen Tipp."
+    }
+  },
+  "G2-979": {
+    "1": {
+      "en": "Read what the person does. Circle what they want to say.",
+      "de": "Lies, was die Person tut. Kreise ein, was sie sagen will."
+    },
+    "2": {
+      "en": "Circle what the gesture says. Tick: opinion with or without a reason?",
+      "de": "Kreise ein, was die Geste sagt. Kreuze an: Meinung mit Grund oder ohne Grund?"
+    },
+    "3": {
+      "en": "Tick what the child really means. Tick: opinion with or without a reason?",
+      "de": "Kreuze an, was das Kind wirklich meint. Kreuze an: Meinung mit oder ohne Grund?"
+    }
+  },
+  "G2-980": {
+    "1": {
+      "en": "Listen carefully. Tick what the child packs.",
+      "de": "Hör gut zu. Kreuze an, was das Kind einpackt."
+    },
+    "2": {
+      "en": "Listen carefully. Tick what is packed and who eats what.",
+      "de": "Hör gut zu. Kreuze an, was eingepackt wird und wer was isst."
+    },
+    "3": {
+      "en": "Listen carefully. Tick what is packed, who eats what and who is where when.",
+      "de": "Hör gut zu. Kreuze an, was eingepackt wird, wer was isst und wer wann wo ist."
+    }
+  },
+  "G2-981": {
+    "1": {
+      "en": "Put the four sentences in order. Circle: first, then or finally?",
+      "de": "Ordne die vier Sätze. Kreise ein: zuerst, dann oder zum Schluss?"
+    },
+    "2": {
+      "en": "Order the sentences. Circle the order word. Write instructions.",
+      "de": "Ordne die Sätze. Kreise das passende Ordnungswort ein. Schreib eine Anleitung."
+    },
+    "3": {
+      "en": "Order the sentences. Tick the missing step. Write your own instructions.",
+      "de": "Ordne die Sätze. Kreuze den fehlenden Schritt an. Schreib eine eigene Anleitung."
+    }
+  },
+  "G2-982": {
+    "1": {
+      "en": "Circle how the character speaks and moves.",
+      "de": "Kreise ein, wie die Figur spricht und wie sie sich bewegt."
+    },
+    "2": {
+      "en": "Circle how you say the line and how the character speaks.",
+      "de": "Kreise ein, wie du den Satz sagst und wie die Figur spricht."
+    },
+    "3": {
+      "en": "Circle how you say the line. Write your role card.",
+      "de": "Kreise ein, wie du den Satz sagst. Schreib deine Rollenkarte."
+    }
+  },
+  "G2-983": {
+    "1": {
+      "en": "Read three riddles carefully. Tick the matching shape.",
+      "de": "Lies drei Rätsel genau. Kreuze die passende Form an."
+    },
+    "2": {
+      "en": "Read two riddles. Tick the shape. Circle the adjective with the right ending.",
+      "de": "Lies zwei Rätsel. Kreuze die Form an. Kreise das Adjektiv mit der richtigen Endung ein."
+    },
+    "3": {
+      "en": "Read the riddles. Tick which sentence is more precise. Write your own riddle.",
+      "de": "Lies die Rätsel. Kreuze an, welcher Satz genauer beschreibt. Schreib ein eigenes Rätsel."
+    }
+  },
+  "G2-984": {
+    "1": {
+      "en": "Say the word. Circle: -er or -a at the end?",
+      "de": "Sprich das Wort. Kreise ein: -er oder -a am Ende?"
+    },
+    "2": {
+      "en": "Circle: -er or -a? Write the words with r for the pictures.",
+      "de": "Kreise ein: -er oder -a? Schreib die Wörter mit r zu den Bildern."
+    },
+    "3": {
+      "en": "Circle: -er or -a? Write four words with r for the pictures.",
+      "de": "Kreise ein: -er oder -a? Schreib vier Wörter mit r zu den Bildern."
+    }
+  },
+  "G2-985": {
+    "1": {
+      "en": "Tick the strategy for four words. Tick what you say in a spelling talk.",
+      "de": "Kreuze bei vier Wörtern die Strategie an. Kreuze an, was du im Rechtschreibgespräch sagst."
+    },
+    "2": {
+      "en": "Tick the strategy for five words. Tick two answers in a spelling talk.",
+      "de": "Kreuze bei fünf Wörtern die Strategie an. Kreuze zwei Antworten im Rechtschreibgespräch an."
+    },
+    "3": {
+      "en": "Tick the strategies. Explain in your own words how you spell „Wald“.",
+      "de": "Kreuze die Strategien an. Erkläre in eigenen Worten, wie du „Wald“ schreibst."
+    }
+  },
+  "G3-469": {
+    "1": {
+      "en": "Circle the best search words. Circle the hit that answers the question.",
+      "de": "Kreise die besten Suchwörter ein. Kreise den Treffer ein, der die Frage beantwortet."
+    },
+    "2": {
+      "en": "Read the hits. Circle the answer and the advert. Circle search words.",
+      "de": "Lies die Treffer. Kreise die Antwort und die Werbung ein. Kreise Suchwörter ein."
+    },
+    "3": {
+      "en": "Write your own search words. Circle the answer, the advert and the other hit.",
+      "de": "Schreib eigene Suchwörter. Kreise Antwort, Werbung und den anderen Treffer ein."
+    }
+  },
+  "G3-468": {
+    "1": {
+      "en": "Tick: information, advert or opinion? Write whom you believe.",
+      "de": "Kreuze an: Information, Werbung oder Meinung? Schreib, wem du glaubst."
+    },
+    "2": {
+      "en": "Tick: information, advert or opinion? Compare two sources.",
+      "de": "Kreuze an: Information, Werbung oder Meinung? Vergleiche zwei Quellen."
+    },
+    "3": {
+      "en": "Read two sources. Tick what is in both and what is in only one.",
+      "de": "Lies zwei Quellen. Kreuze an, was in beiden und was nur in einer steht."
+    }
+  },
+  "G3-467": {
+    "1": {
+      "en": "Tick the device that helps. Tick what the programme wants.",
+      "de": "Kreuze das Gerät an, das hilft. Kreuze an, was die Sendung will."
+    },
+    "2": {
+      "en": "Circle the right device. Tick what four programmes want.",
+      "de": "Kreise das passende Gerät ein. Kreuze bei vier Sendungen an, was sie wollen."
+    },
+    "3": {
+      "en": "Tick what the programmes want. Write which medium you use for what.",
+      "de": "Kreuze an, was die Sendungen wollen. Schreib, welches Medium du wofür nutzt."
+    }
+  },
+  "G3-466": {
+    "1": {
+      "en": "Tick the reading strategy that helps you.",
+      "de": "Kreuze die Lesestrategie an, die dir hilft."
+    },
+    "2": {
+      "en": "Tick where reading gets stuck. Tick the strategy.",
+      "de": "Kreuze an, wo es beim Lesen hakt. Kreuze die Strategie an."
+    },
+    "3": {
+      "en": "Tick: technical word or dialect word? Read a long sentence slowly and answer the question.",
+      "de": "Kreuze an: Fachwort oder Dialektwort? Lies einen langen Satz langsam und beantworte die Frage."
+    }
+  },
+  "G3-465": {
+    "1": {
+      "en": "Read the text. Tick: true or not true?",
+      "de": "Lies den Text. Kreuze an: stimmt oder stimmt nicht?"
+    },
+    "2": {
+      "en": "Tick: true, not true or not in the text? Write the sentence number.",
+      "de": "Kreuze an: stimmt, stimmt nicht oder steht nicht im Text? Schreib die Satznummer."
+    },
+    "3": {
+      "en": "Tick what is true. Tick what you can infer and write the sentence number.",
+      "de": "Kreuze an, was stimmt. Kreuze an, was man erschließen kann, und schreib die Satznummer."
+    }
+  },
+  "G3-464": {
+    "1": {
+      "en": "Order the story. Tick: beginning, climax or ending? Draw the climax.",
+      "de": "Ordne die Geschichte. Kreuze an: Anfang, Höhepunkt oder Schluss? Male den Höhepunkt."
+    },
+    "2": {
+      "en": "Order the story. Write key words on your story map.",
+      "de": "Ordne die Geschichte. Schreib Stichwörter auf deine Erzählkarte."
+    },
+    "3": {
+      "en": "Tick: beginning, climax or ending? Plan your own story with the story map.",
+      "de": "Kreuze an: Anfang, Höhepunkt oder Schluss? Plane eine eigene Geschichte mit der Erzählkarte."
+    }
+  },
+  "G3-463": {
+    "1": {
+      "en": "Circle the standard word. Tick: everyday or standard speech?",
+      "de": "Kreise das Wort der Standardsprache ein. Kreuze an: Umgangssprache oder Standardsprache?"
+    },
+    "2": {
+      "en": "Circle and tick. Write a sentence in standard German.",
+      "de": "Kreise ein und kreuze an. Schreib einen Satz in Standardsprache."
+    },
+    "3": {
+      "en": "Tick where you speak how. Write two sentences in standard German.",
+      "de": "Kreuze an, wo du wie sprichst. Schreib zwei Sätze in Standardsprache."
+    }
+  },
+  "G3-462": {
+    "1": {
+      "en": "Circle which sound you make this way. Tick what fits the scene.",
+      "de": "Kreise ein, welches Geräusch du so machst. Kreuze an, was zur Szene passt."
+    },
+    "2": {
+      "en": "Read the role biography and circle. Circle the sounds.",
+      "de": "Lies die Rollenbiografie und kreise ein. Kreise die Geräusche ein."
+    },
+    "3": {
+      "en": "Tick what fits the scene. Read the role biography. Write your own.",
+      "de": "Kreuze an, was zur Szene passt. Lies die Rollenbiografie. Schreib eine eigene."
+    }
+  },
+  "G3-461": {
+    "1": {
+      "en": "Count the tally marks. Circle what most children read.",
+      "de": "Zähl die Striche. Kreise ein, was die meisten Kinder lesen."
+    },
+    "2": {
+      "en": "Count the tally. Circle the most and the fewest. Tick a book tip.",
+      "de": "Zähl die Striche. Kreise ein: am meisten, am wenigsten. Kreuze eine Buchempfehlung an."
+    },
+    "3": {
+      "en": "Count the tally and calculate. Tick a book tip.",
+      "de": "Zähl die Striche und rechne. Kreuze eine Buchempfehlung an."
+    }
+  },
+  "G3-460": {
+    "1": {
+      "en": "Tick what helps when giving a talk. Tick what you show.",
+      "de": "Kreuze an, was beim Vortragen hilft. Kreuze an, was du zeigst."
+    },
+    "2": {
+      "en": "Tick what helps. Tick the good cue card. Write your own.",
+      "de": "Kreuze an, was hilft. Kreuze die gute Stichwortkarte an. Schreib eine eigene."
+    },
+    "3": {
+      "en": "Tick the good cue card and what you show. Plan your talk.",
+      "de": "Kreuze die gute Stichwortkarte an und was du zeigst. Plane deinen Vortrag."
+    }
+  },
+  "G3-459": {
+    "1": {
+      "en": "Tick what is good when writing. Circle the pen. Copy neatly.",
+      "de": "Kreuze an, was beim Schreiben gut ist. Kreise das Schreibgerät ein. Schreib schön ab."
+    },
+    "2": {
+      "en": "Tick what is wrong with the writing. Circle the right script.",
+      "de": "Kreuze an, was an der Schrift nicht stimmt. Kreise die passende Schrift ein."
+    },
+    "3": {
+      "en": "Tick the faults. Circle script and pen. Copy and check yourself.",
+      "de": "Kreuze die Fehler an. Kreise Schrift und Schreibgerät ein. Schreib ab und prüfe dich."
+    }
+  },
+  "G3-458": {
+    "1": {
+      "en": "Circle the word that does not fit the cluster. Sort the word bank.",
+      "de": "Kreise das Wort ein, das nicht in den Cluster passt. Ordne den Wortspeicher."
+    },
+    "2": {
+      "en": "Sort the word bank. Circle what helps you write.",
+      "de": "Ordne den Wortspeicher. Kreise ein, was dir beim Schreiben hilft."
+    },
+    "3": {
+      "en": "Circle what helps. Sort the word bank and make your own.",
+      "de": "Kreise ein, was hilft. Ordne den Wortspeicher und lege einen eigenen an."
+    }
+  },
+  "G3-457": {
+    "1": {
+      "en": "Order the parts of the letter. Tick what fits in the letter.",
+      "de": "Ordne die Teile des Briefes. Kreuze an, was in den Brief passt."
+    },
+    "2": {
+      "en": "Tick: request or reason? Write a request letter.",
+      "de": "Kreuze an: Bitte oder Begründung? Schreib einen Bittbrief."
+    },
+    "3": {
+      "en": "Tick which part of the letter this is. Write a request letter.",
+      "de": "Kreuze an, welcher Teil des Briefes das ist. Schreib einen Bittbrief."
+    }
+  },
+  "G3-456": {
+    "1": {
+      "en": "Tick the text type. Tick how you recognise it.",
+      "de": "Kreuze die Textsorte an. Kreuze an, woran du sie erkennst."
+    },
+    "2": {
+      "en": "Tick the type of four texts. Tick the features.",
+      "de": "Kreuze bei vier Texten die Textsorte an. Kreuze die Merkmale an."
+    },
+    "3": {
+      "en": "Tick the text type. Write a report sentence and an opinion sentence.",
+      "de": "Kreuze die Textsorte an. Schreib einen Bericht-Satz und einen Meinungs-Satz."
+    }
+  },
+  "G3-455": {
+    "1": {
+      "en": "Read the fable. Tick what the character says or thinks. Draw a picture.",
+      "de": "Lies die Fabel. Kreuze an, was die Figur sagt oder denkt. Zeichne ein Bild."
+    },
+    "2": {
+      "en": "Read the fable. Circle who says or thinks it. Draw two pictures.",
+      "de": "Lies die Fabel. Kreise ein, wer das sagt oder denkt. Zeichne zwei Bilder."
+    },
+    "3": {
+      "en": "Read the fable. Plan your comic in the table and draw four pictures.",
+      "de": "Lies die Fabel. Plane deinen Comic in der Tabelle und zeichne vier Bilder."
+    }
+  },
+  "G3-454": {
+    "1": {
+      "en": "Circle the word class of the nonsense word. Tick how you know.",
+      "de": "Kreise die Wortart des Quatschworts ein. Kreuze an, woran du sie erkennst."
+    },
+    "2": {
+      "en": "Circle the word class in six sentences. Write sentences with a nonsense word.",
+      "de": "Kreise bei sechs Sätzen die Wortart ein. Schreib Sätze mit einem Quatschwort."
+    },
+    "3": {
+      "en": "Make three word classes from one nonsense word. Circle the word classes.",
+      "de": "Mach aus einem Quatschwort drei Wortarten. Kreise die Wortarten ein."
+    }
+  },
+  "G3-453": {
+    "1": {
+      "en": "Circle the right verb form. Tick: already over or right now?",
+      "de": "Kreise die passende Verbform ein. Kreuze an: schon vorbei oder gerade jetzt?"
+    },
+    "2": {
+      "en": "Circle the verb form. Write the past form.",
+      "de": "Kreise die Verbform ein. Schreib die Form von gestern."
+    },
+    "3": {
+      "en": "Circle the verb form. Write sentences in the past.",
+      "de": "Kreise die Verbform ein. Schreib Sätze in der Vergangenheit."
+    }
+  },
+  "G3-452": {
+    "1": {
+      "en": "Write the verb ending. Circle the matching article word.",
+      "de": "Schreib die Verbendung. Kreise das passende Artikelwort ein."
+    },
+    "2": {
+      "en": "Write six verb endings. Circle four article words.",
+      "de": "Schreib sechs Verbendungen. Kreise vier Artikelwörter ein."
+    },
+    "3": {
+      "en": "Write all endings of a verb. Circle the article words. Correct a sentence.",
+      "de": "Schreib alle Endungen eines Verbs. Kreise die Artikelwörter ein. Verbessere einen Satz."
+    }
+  },
+  "G3-451": {
+    "1": {
+      "en": "Add the right punctuation mark. Circle the sentence type.",
+      "de": "Setze das passende Satzzeichen. Kreise die Satzart ein."
+    },
+    "2": {
+      "en": "Circle the type of five sentences. Tick what the sentence wants.",
+      "de": "Kreise bei fünf Sätzen die Satzart ein. Kreuze an, was der Satz will."
+    },
+    "3": {
+      "en": "Turn a statement into a question and a command. Circle the sentence type.",
+      "de": "Mach aus einem Aussagesatz eine Frage und eine Aufforderung. Kreise die Satzart ein."
+    }
+  },
+  "G3-450": {
+    "1": {
+      "en": "Write the word stem. Circle the word that really exists.",
+      "de": "Schreib den Wortstamm. Kreise das Wort ein, das es wirklich gibt."
+    },
+    "2": {
+      "en": "Find the stem in the whole word. Circle the real word.",
+      "de": "Finde den Wortstamm im ganzen Wort. Kreise das echte Wort ein."
+    },
+    "3": {
+      "en": "Build words from parts and think of capital letters.",
+      "de": "Bilde Wörter aus Bausteinen und denk an die Großschreibung."
+    }
+  },
+  "G3-449": {
+    "1": {
+      "en": "Build compound nouns. Circle the right article.",
+      "de": "Bilde zusammengesetzte Nomen. Kreise den passenden Artikel ein."
+    },
+    "2": {
+      "en": "Build nouns, circle the article and split two words.",
+      "de": "Bilde Nomen, kreise den Artikel ein und zerlege zwei Wörter."
+    },
+    "3": {
+      "en": "Split nouns. Circle the article and the word class of the first part.",
+      "de": "Zerlege Nomen. Kreise Artikel und die Wortart des Bestimmungsworts ein."
+    }
+  },
+  "G3-448": {
+    "1": {
+      "en": "Lengthen the word and circle the right letter.",
+      "de": "Verlängere und kreise den richtigen Buchstaben ein."
+    },
+    "2": {
+      "en": "Write the long form and circle the letter.",
+      "de": "Schreib die lange Form und kreise den Buchstaben ein."
+    },
+    "3": {
+      "en": "Lengthen and circle, also with double consonants. Correct mistakes.",
+      "de": "Verlängere und kreise ein, auch bei doppelten Mitlauten. Verbessere Fehler."
+    }
+  },
+  "G3-447": {
+    "1": {
+      "en": "Tick: short or long? Circle the word that fits the sentence.",
+      "de": "Kreuze an: kurz oder lang? Kreise das Wort ein, das in den Satz passt."
+    },
+    "2": {
+      "en": "Circle the word that fits. Circle: ie or i?",
+      "de": "Kreise das passende Wort ein. Kreise ein: ie oder i?"
+    },
+    "3": {
+      "en": "Circle the word that fits. Circle: double consonant or not?",
+      "de": "Kreise das passende Wort ein. Kreise ein: doppelter Mitlaut oder nicht?"
+    }
+  },
+  "G3-446": {
+    "1": {
+      "en": "Circle the word that is not in the word family. Circle: ä or e?",
+      "de": "Kreise das Wort ein, das nicht zur Wortfamilie gehört. Kreise ein: ä oder e?"
+    },
+    "2": {
+      "en": "Circle: ä or e, äu or eu? Find the odd one out.",
+      "de": "Kreise ein: ä oder e, äu oder eu? Finde das Kuckucksei."
+    },
+    "3": {
+      "en": "Write the word stem. Circle: ä or e, äu or eu?",
+      "de": "Schreib den Wortstamm. Kreise ein: ä oder e, äu oder eu?"
+    }
+  },
+  "G3-445": {
+    "1": {
+      "en": "Clap the syllables and write the word split. Circle the right split.",
+      "de": "Schwing die Silben und schreib das Wort getrennt. Kreise die richtige Trennung ein."
+    },
+    "2": {
+      "en": "Split words with ck and st. Circle the right split.",
+      "de": "Trenne Wörter mit ck und st. Kreise die richtige Trennung ein."
+    },
+    "3": {
+      "en": "Split long words. Circle the right split.",
+      "de": "Trenne lange Wörter. Kreise die richtige Trennung ein."
+    }
+  },
+  "G3-444": {
+    "1": {
+      "en": "Order the steps of copying. Find the mistake in the copy.",
+      "de": "Ordne die Schritte des Abschreibens. Finde den Fehler in der Abschrift."
+    },
+    "2": {
+      "en": "Circle where the card goes. Tick the strategy.",
+      "de": "Kreise ein, wohin die Karte kommt. Kreuze die Strategie an."
+    },
+    "3": {
+      "en": "Find the mistake. Tick the strategy. Circle the box.",
+      "de": "Finde den Fehler. Kreuze die Strategie an. Kreise das Fach ein."
     }
   }
 }

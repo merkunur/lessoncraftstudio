@@ -1764,19 +1764,6 @@
    ],
    "why": "BG.7.1.4: The children count the Advent candles of the story and play a die game drawing as many flames as the die shows: numbers in a game and a story."
   },
-  "1:measure-length-units": {
-   "rows": [
-    {
-     "id": "BG.7.2.2",
-     "rel": "teaches"
-    },
-    {
-     "id": "BG.7.2.9",
-     "rel": "teaches"
-    }
-   ],
-   "why": "BG.7.2.2: The child measures lengths with building blocks laid end to end: everyday material as a measuring instrument. BG.7.2.9: A length becomes a number of equal blocks, and three objects are compared and ordered by it: quantities built from units."
-  },
   "K:build-towers-bridges": {
    "rows": [
     {
@@ -2070,6 +2057,166 @@
     }
    ],
    "why": "BG.8.1.1: Telling who left a track in the snow is perceiving animals in nature."
+  },
+  "K:arrow-code-paths": {
+   "rows": [
+    {
+     "id": "BG.7.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "BG.7.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.7.5.2 and BG.7.3.1: coding without a computer, repeats seen as a loop (3 × vor), with up, down, left and right: 'Coding/Robotik ... (Wenn-dann, Schleifen, Sequenzen)', 'Raum-Lage-Beziehungen (oben, unten, rechts, links)'."
+  },
+  "K:build-instruments": {
+   "rows": [
+    {
+     "id": "BG.8.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "BG.5.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.8.4.3 and BG.5.1.4: 'einfache Musikinstrumente herstellen' (the teacher page has them built and played) and 'Sie probieren Instrumente aus – ... Trommel ... oder der selbst gebauten Cajon'."
+  },
+  "K:good-for-tomorrow": {
+   "rows": [
+    {
+     "id": "BG.9.3.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "BG.9.2.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "BG.9.3.1 and BG.9.2.4: litter in a stream, saving water and power prepare 'Mülltrennung und Müllvermeidung' and the 'Stromdetektive' line; the page judges scenes, it does not sort waste or test devices."
+  },
+  "K:measure-fair": {
+   "rows": [
+    {
+     "id": "BG.7.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "BG.7.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "BG.7.2.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.7.2.4 and BG.7.2.2: 'Kinder ... entwickeln Messregeln für die Gruppe (Wie messen wir fair? ...)' with 'Alltagsmaterialien als Messinstrumente (z. B. ... Bausteine)'. Estimating with familiar things (BG.7.2.8) is not on the page. BG.7.2.9: a length becomes a number of equal blocks, and gaps or mixed blocks give another number: 'Kinder erfahren, dass sich Größen aus einzelnen Einheiten zusammensetzen'."
+  },
+  "K:numbers-around-us": {
+   "rows": [
+    {
+     "id": "BG.7.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.7.1.3 names this page: 'Kinder suchen Zahlen in ihrer Umwelt (z. B. auf Uhren, Hausnummern, Kalendern)'."
+  },
+  "K:plan-count-measure": {
+   "rows": [
+    {
+     "id": "BG.7.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "BG.7.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "BG.7.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "BG.8.3.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "BG.7.2.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "BG.7.1.6, BG.7.1.1 and BG.7.2.1: planning the picnic by one cup for each child and comparing chain lengths: 'planen gemeinsam Vorhaben (z. B. Snacks ...) und nutzen Zahlen, um Mengen ... abzusprechen', 'vergleichen Mengen', 'vergleichen Längen ... im Alltag'. The baking and workshop lines are only prepared: the page reads amounts, it does not weigh or build."
+  },
+  "K:big-questions": {
+   "rows": [
+    {
+     "id": "BG.6.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "BG.6.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "BG.6.5.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "BG.6.1.2 and BG.6.1.3: friendship, happiness, fairness and time as big questions, thought about in the circle and drawn: 'dass sie Fragen nach ... Glück ... Fairness und Zusammenleben stellen können' and 'Kinder philosophieren im Gesprächskreis ...; Gedanken werden sichtbar gemacht'. Own images of God or transcendence (BG.6.5.2) are only prepared."
+  },
+  "K:food-from-around-the-world": {
+   "rows": [
+    {
+     "id": "BG.3.6.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.3.6.5 names this page: 'Internationale Esskulturen und vielfältige Gerichte kennenlernen' — spoon, fork, chopsticks or hands."
+  },
+  "K:helping-others": {
+   "rows": [
+    {
+     "id": "BG.6.4.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "BG.4.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.6.4.4 and BG.4.2.1: the collection for the animal shelter and 'Pate sein' for a smaller child: 'Kinder gestalten Solidaritätsprojekte (z. B. ... Spendenaktionen)' and 'Ältere Kinder übernehmen Patenschaften für Kinder, die neu ... gekommen sind'."
+  },
+  "K:picture-signs-for-order": {
+   "rows": [
+    {
+     "id": "BG.7.5.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.7.5.6: picture signs as an order code for the boxes, and a sign of one's own drawn for a box at home: 'Kinder entwickeln Ordnungssysteme, Codes oder Regeln (für Material ...) und testen, ob sie praktikabel sind'."
+  },
+  "K:special-places-of-faith": {
+   "rows": [
+    {
+     "id": "BG.6.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "BG.6.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "BG.6.6.1 names this page: 'Kinder lernen Orte kennen, die für Menschen ... religiös von Bedeutung sind (z. B. Kirchen, Moscheen, Synagogen ...)'. Different answers to the big questions (BG.6.2.2) are only touched: the page shows faiths, not non-religious answers."
+  },
+  "K:town-and-country": {
+   "rows": [
+    {
+     "id": "BG.9.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.9.4.1: what belongs to the town and what to the country, and where one lives: 'Kinder vergleichen Lebenswelten von Stadt und Land'."
   }
  }
 }

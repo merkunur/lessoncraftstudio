@@ -88,6 +88,16 @@
        grade 1) → SU-C (`suc\BUILD-BRIEF-SUC.md` drafted) → SU-D → C2 rulings → German week subs + checks → visible → deploy.
        NOTHING of G5 committed yet: commit with the SU-B fix (explicit paths; never .draft-*, never audit-results/mobile).
        ⚠ Never re-run the adaptation's `lit/build.js`: the lists now point at the built German types; it would undo that.
+       **2026-12-17:** G5 committed (`ec5f39747`, `e6c0a8913`). SU-B fixed (87 rows), 14 drawings (art SUB-1/SUB-2,
+       `vorschule-de\sub\art\`) installed + wired; published ygb (461, G1-950..959 + 45 made German; G1-956 print-only).
+       C2 done for Deutsch/Mathe/Kita (`stage-f\curr-de\c2\`: TRIAGE-de.json 179 teach / 230 needs / 49 ruled,
+       curriculum-rulings/de*.json, teach rows in the authored crosswalks via `apply-teach-de.js`; the 49 new points of
+       the week have rows in all four registries). Breadth with pilots counted (`curr-de\c2\breadth-all.js --loc=de`):
+       only K math 43/64 and 1-3 world 103/375 short. RUNNING: SU-C builder (Klasse 2), MATH-C2 builder
+       (`vorschule-de\mathc2\BUILD-BRIEF-MATHC2.md`: 119 math needs + de-math-k-1..3 + 18 teach rows → list
+       `de-math-c2-add.json`). NEXT: SU-C review/fix/publish → SU-D → place SU 1-3 (draft-defs --write for the 34 new
+       units of de-sachunterricht-add + place-add) with ONE notes round → math C2 review/publish/place → literacy needs
+       (92) + Kita/SU-K needs (19) batch → week subs + checks → visible → deploy. Units are `pilot` until visible.
    - (G4) Re-measure: status.js, coverage, gate-visible, judge the German homepage + hubs at 360-1366; LOG; START HERE.
    **Readers publish recipe (any language):** generate `wave-rdr-<l>` → screen gate (a protocol-timeout crash = a busy
    machine, rerun) → scp to `/var/www/lcs-media/_staging/rdr/` → publish-wave dry run → delete the ZIPs named in the
@@ -140,6 +150,23 @@
    checks show on the unit page (`/<loc>/units/<slug>`); year checks at `/<loc>/assessments/<slug>`, placement at
    `/<loc>/assessments/placement/<slug>`. A language that gets units also gets my-teaching + teacher-gate strings + looks
    (build-looks + upload-looks) in the same deploy.
+
+**2026-12-17 (later):** Sachunterricht Klasse 2 LIVE: Level Set `ygc`, 732 noindex pages, 67 types (G2-900…915 +
+51 made German). The review (48 rows) was applied: 46 rows, plus 2 left on purpose (a fixed mix would be a tell; a
+crossing count would be ambiguous). German math C2 LIVE: Level Set `ygd`, 275 noindex pages, 45 types (K-952…959,
+G1-960…962, G2-960…974, G3-850…855, G3-987…999). The review (57 rows) was applied in full. Print-only codes for both
+were added to `interactive-level-set-types.ts`; screen-rule is back to 143. **NOT YET COMMITTED:** the shared files
+(strings, level-instructions, teaching-graph, `lists/de-sachunterricht-add.json`) carry the in-progress entries of the
+two running builders, so one commit follows when they finish. RUNNING: SU-D (Klasse 3 Sachunterricht, ids G3-860+,
+`vorschule-de/sud/`) and LIT-C2 (111 Deutsch + Kita lines + 23 teach rows, ids K-777+/G1-963+/G2-975+/G3-423+,
+`vorschule-de/litc2/`, list `lists/de-lit-c2-add.json`). Then: their reviews and publishes; place de-math-c2-add +
+de-lit-c2-add + the 34 SU units (one notes round); the readers G2c/G2d; P8 weeks; visible; deploy.
+  Evening: math PLACED (`draft-defs --repeat --routines --write` for 3 new units dek-dazu-und-weg, de2-zeit-geld-
+  umwandeln, g3-raum-und-form; `place-add.de.js --plans --write`: 44 rows, PLAN_PLACES entry added); notes wait for the
+  one round. SU-D reviewed (A 98 rows/14 must, B 55/8): fix brief `sud/BRIEF-SUD-FIX.md` (not yet sent). LIT-C2
+  reviewed (57/11): fixer RUNNING (`litc2/BRIEF-LITC2-FIX.md`). Illustrator RUNNING: 24 drawings (`litc2/BRIEF-ART-LIT.md`,
+  20 Deutsch/Kita slots + G2-746 gungbrada/kapsylopnare/spett/ramp, which the Swedish noso bank also waits for).
+
 
 ## Not without the owner
 

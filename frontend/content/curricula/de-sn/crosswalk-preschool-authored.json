@@ -2697,6 +2697,142 @@
     }
    ],
    "why": "SBP.2.5.3.1: Telling who left a track in the snow is nature."
+  },
+  "K:arrow-code-paths": {
+   "rows": [
+    {
+     "id": "SBP.2.6.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.6.3.3: moving a figure across a grid by direction arrows is spatial thinking, 'Vorstellungen über Geometrie'."
+  },
+  "K:build-instruments": {
+   "rows": [
+    {
+     "id": "SBP.2.4.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.2.5.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.4.3.1 and SBP.2.5.3.3: making sounds with self-built instruments (Musik) from household technology (Technik)."
+  },
+  "K:good-for-tomorrow": {
+   "rows": [
+    {
+     "id": "SBP.2.5.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.5.3.2: what keeps water, air and earth clean is the Ökologie line of the Saxon plan."
+  },
+  "K:measure-fair": {
+   "rows": [
+    {
+     "id": "SBP.2.6.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.6.3.2: fair measuring with blocks of one size is 'Messen, Wiegen, Vergleichen'."
+  },
+  "K:numbers-around-us": {
+   "rows": [
+    {
+     "id": "SBP.2.6.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.6.3.1: numbers in daily life and what they tell, part of 'Entwicklung eines Zahlenverständnisses'."
+  },
+  "K:plan-count-measure": {
+   "rows": [
+    {
+     "id": "SBP.2.6.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.2.6.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.6.3.1 and SBP.2.6.3.2: matching quantities one to one and comparing chain lengths: 'Zahlenverständnis' and 'Messen, Wiegen, Vergleichen'."
+  },
+  "K:big-questions": {
+   "rows": [
+    {
+     "id": "SBP.2.2.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.A.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.2.3.3 and SBP.A.4: wondering about big questions and drawing one's thought are 'Werte und Weltanschauungen' and 'Ausdruckskompetenz'."
+  },
+  "K:food-from-around-the-world": {
+   "rows": [
+    {
+     "id": "SBP.2.2.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.A.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.2.3.2 and SBP.A.2: different ways of eating met with respect are 'Differenzerfahrungen' and 'Kulturelle Kompetenz'."
+  },
+  "K:helping-others": {
+   "rows": [
+    {
+     "id": "SBP.2.2.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.2.6.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SBP.2.2.3.1: seeing who needs help and helping is 'Soziales Lernen'; counting the tally prepares SBP.2.6.3.1 (number sense)."
+  },
+  "K:picture-signs-for-order": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.2.6.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SBP.2.3.3.3: a sign that stands for a thing is the first step of 'Schrift und Medien'; sorting by sign prepares SBP.2.6.3.1 (regularities)."
+  },
+  "K:special-places-of-faith": {
+   "rows": [
+    {
+     "id": "SBP.2.2.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.A.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.2.3.3 and SBP.A.2: the places and signs of three faiths, met with respect, are 'Werte und Weltanschauungen' and 'Kulturelle Kompetenz'."
+  },
+  "K:town-and-country": {
+   "rows": [
+    {
+     "id": "SBP.A.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.A.1: town and country told apart and one's own home placed in them is world orientation, 'Orientierungskompetenz'."
   }
  }
 }

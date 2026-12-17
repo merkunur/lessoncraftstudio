@@ -1,0 +1,7 @@
+/** K-780 — Besondere Orte: Kirche, Moschee, Synagoge (Batch DE-LIT-C2, Daily Teaching System, 2026-12-17; German only). lit-de-c2.js mode 'orte'. */
+'use strict';
+const { makeLitC2Type } = require('../_shared/lit-de-c2.js');
+module.exports = makeLitC2Type({
+  id: "K-780", slug: "special-places-church-mosque-synagogue", mode: "orte", band: "K", exerciseType: "matching",
+  i18n: { en: { title: "Special Places: Church, Mosque, Synagogue (German)", instruction: "Listen. Tick the place the sign belongs to." } },
+});

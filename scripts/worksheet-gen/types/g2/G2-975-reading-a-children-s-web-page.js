@@ -1,0 +1,7 @@
+/** G2-975 — Eine Kinder-Webseite lesen (Batch DE-LIT-C2, Daily Teaching System, 2026-12-17; German only). lit-de-c2.js mode 'webseite'. */
+'use strict';
+const { makeLitC2Type } = require('../_shared/lit-de-c2.js');
+module.exports = makeLitC2Type({
+  id: "G2-975", slug: "reading-a-children-s-web-page", mode: "webseite", band: "G2", exerciseType: "reading-comprehension",
+  i18n: { en: { title: "Reading a Children’s Web Page (German)", instruction: "Look at the page. Write the letters for four parts. Answer two questions." } },
+});

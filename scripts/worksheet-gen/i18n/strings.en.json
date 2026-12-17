@@ -10625,5 +10625,625 @@
   "G1-959": {
     "title": "Places in Our Town (German)",
     "instruction": "Match each place to what people do there."
+  },
+  "G2-910": {
+    "title": "How Families Celebrate New Year’s Eve (German)",
+    "instruction": "Read about the two families. Circle who does it."
+  },
+  "G2-911": {
+    "title": "Past, Present and Future (German)",
+    "instruction": "Read each card. Circle past, present or future."
+  },
+  "G2-912": {
+    "title": "Read and Make a Timeline (German)",
+    "instruction": "Read the timeline. Circle the right answers."
+  },
+  "G2-913": {
+    "title": "How Big Is a Portion? The Hand as a Measure (German)",
+    "instruction": "Compare each food with your hand. Circle the right size."
+  },
+  "G2-914": {
+    "title": "Choices When We Buy (German)",
+    "instruction": "Read each card. Circle the need first. Which two can the family buy?"
+  },
+  "G2-915": {
+    "title": "Saving for a Goal (German)",
+    "instruction": "Color one part of the jar for each week the child saves. Write how many weeks it takes."
+  },
+  "G2-900": {
+    "title": "Clean Air: What Makes Air Dirty? (German)",
+    "instruction": "Check what makes the air dirty and what keeps it clean."
+  },
+  "G2-901": {
+    "title": "Old Buildings: Castle, Town Wall and Mill (German)",
+    "instruction": "Match each old building to what it was for."
+  },
+  "G2-902": {
+    "title": "Reading a Thermometer: Degrees Celsius (German)",
+    "instruction": "Read each thermometer and check how warm it is."
+  },
+  "G2-903": {
+    "title": "A Cress Test: Plants Need Light and Water (German)",
+    "instruction": "Look at the cress cups and check what the plants needed."
+  },
+  "G2-904": {
+    "title": "To the Paediatrician or the Dentist? (German)",
+    "instruction": "Check where each child should go."
+  },
+  "G2-905": {
+    "title": "Shopping at the Weekly Market: Prices in Euros (German)",
+    "instruction": "Read the prices at the market, work out the sums and check."
+  },
+  "G2-906": {
+    "title": "Our Class Flea Market (German)",
+    "instruction": "Read the price tags, work out the money and check or write."
+  },
+  "G2-907": {
+    "title": "The Pied Piper of Hamelin: A Legend (German)",
+    "instruction": "Listen to the legend and check what is true and what is made up."
+  },
+  "G2-908": {
+    "title": "Public Holidays in Germany (German)",
+    "instruction": "Put the holidays in the order of the year and match them."
+  },
+  "G2-909": {
+    "title": "Testing Rafts: How Many Coins Can They Carry? (German)",
+    "instruction": "Count the tally marks and compare the rafts."
+  },
+  "K-952": {
+    "title": "Altogether, how many? (German)",
+    "instruction": "Listen to the picture story. How many are there altogether? Count them all and circle the number."
+  },
+  "K-953": {
+    "title": "Count on from the crate (German)",
+    "instruction": "The crate shows how many are inside. Count on from that number and circle how many there are altogether."
+  },
+  "K-954": {
+    "title": "Gone is gone: how many are left? (German)",
+    "instruction": "Listen to the picture story. What is crossed out is gone. Count only what is still there and circle the number."
+  },
+  "K-955": {
+    "title": "Number detectives: where are the numbers? (German)",
+    "instruction": "Tick every picture where you see numbers. Look closely and circle the number you see below."
+  },
+  "K-956": {
+    "title": "Measured fairly? Measuring with blocks (German)",
+    "instruction": "Tick where it was measured fairly: from the start, no gaps, nothing on top. Then count the blocks and circle how long the stick is."
+  },
+  "K-957": {
+    "title": "Roll the dice and make tally marks (German)",
+    "instruction": "Read Lena’s tally chart and circle how often each number came up. Then roll 20 times and make a mark for each roll."
+  },
+  "K-958": {
+    "title": "Arrow paths for the bee (German)",
+    "instruction": "Tick the arrow path that takes the bee to the flower. Draw your own arrow path in the boxes."
+  },
+  "K-959": {
+    "title": "Pattern detectives: fence, tiles and jumper (German)",
+    "instruction": "How does the pattern go on? See what repeats and tick what goes in the empty space."
+  },
+  "G1-960": {
+    "title": "Number pictures and number stories (German)",
+    "instruction": "Tick the question you can work out. Write the number sentence and the answer."
+  },
+  "G1-961": {
+    "title": "Quick look: how many counters do you see? (German)",
+    "instruction": "How many counters do you see? Write the number and circle how the frame shows it."
+  },
+  "G1-962": {
+    "title": "Changing money: same amount, other coins (German)",
+    "instruction": "Tick the purse with the same amount of money. Write how many you get when you change it."
+  },
+  "G2-960": {
+    "title": "Discovery packets: calculate, continue, discover (German)",
+    "instruction": "Work out each packet with plus and minus. Continue it and tick what you discover."
+  },
+  "G2-961": {
+    "title": "Finding maths questions and making up word problems (German)",
+    "instruction": "Circle which questions you can answer by calculating. Work it out. Write your own maths question."
+  },
+  "G2-962": {
+    "title": "Ways on a plan: walking and describing (German)",
+    "instruction": "Read the way and circle where you arrive. Tick the sentence that describes the red way."
+  },
+  "G2-963": {
+    "title": "Line segment, line, ray: parallel and perpendicular (German)",
+    "instruction": "Circle how the lines lie to each other. Tick the right angle using a folded paper angle."
+  },
+  "G2-964": {
+    "title": "Drawing shapes and patterns on squared paper (German)",
+    "instruction": "Count how long and how wide each shape is. Draw a square and a rectangle to size."
+  },
+  "G2-965": {
+    "title": "Views: who sees what? (German)",
+    "instruction": "Tick what the solid looks like from the front and from above."
+  },
+  "G2-966": {
+    "title": "Cubes, cuboids and other solids (German)",
+    "instruction": "Circle whether the sentences are true. Work out what you need for an edge model."
+  },
+  "G2-967": {
+    "title": "Cube buildings and building plans (German)",
+    "instruction": "Write the building plan for each building and how many cubes there are altogether."
+  },
+  "G2-968": {
+    "title": "Measuring with body parts: why different numbers? (German)",
+    "instruction": "Circle who has the bigger body part. Circle: advantage or disadvantage?"
+  },
+  "G2-969": {
+    "title": "Can that be right? Prices, times and lengths (German)",
+    "instruction": "Circle about how long it takes. Estimate first, then measure with a clock."
+  },
+  "G2-970": {
+    "title": "Converting euros and cents, hours and minutes (German)",
+    "instruction": "Convert hours to minutes and days to hours. Circle the unit that fits."
+  },
+  "G2-971": {
+    "title": "Table and bar chart: words, questions, survey (German)",
+    "instruction": "Count the tally marks. Tick the matching bar chart and answer the questions."
+  },
+  "G2-972": {
+    "title": "Times tables: using key facts (German)",
+    "instruction": "Use the ten-times fact. Find Ali’s mistake and work it out correctly."
+  },
+  "G2-973": {
+    "title": "Maths words and terms (German)",
+    "instruction": "Circle what fits. Write the turnaround fact and the inverse fact."
+  },
+  "G2-974": {
+    "title": "About how much? Estimate first, then calculate (German)",
+    "instruction": "Round both numbers to tens and tick the estimate. Then work it out exactly."
+  },
+  "G3-987": {
+    "title": "Comparing ways to calculate: clever strategies, finding mistakes (German)",
+    "instruction": "Tick the wrong step and work it out correctly. Then use your own way."
+  },
+  "G3-988": {
+    "title": "Column addition: explaining and checking the steps (German)",
+    "instruction": "Put the steps in order. Find the forgotten carry. Add in columns."
+  },
+  "G3-989": {
+    "title": "Written multiplication (German)",
+    "instruction": "Multiply in columns with one carry. Estimate and circle."
+  },
+  "G3-990": {
+    "title": "Exact or estimate? Mental or written? (German)",
+    "instruction": "Circle how you calculate: mentally, with jottings or in columns. Work it out exactly."
+  },
+  "G3-991": {
+    "title": "Numbers to 1000: grouping, reading and writing (German)",
+    "instruction": "Read the number words and write the numbers. Write number words."
+  },
+  "G3-992": {
+    "title": "Which facts do you need? Word problems and estimation questions (German)",
+    "instruction": "Tick the missing fact and calculate. Estimate with the facts given."
+  },
+  "G3-993": {
+    "title": "Solving word problems with a sketch (German)",
+    "instruction": "Count the posts in the sketch. Draw a sketch and calculate."
+  },
+  "G3-994": {
+    "title": "Cube nets and tipping a die (German)",
+    "instruction": "Find the opposite face. Write the missing number of dots."
+  },
+  "G3-995": {
+    "title": "Enlarging and reducing on a grid (German)",
+    "instruction": "Tick the shape that is half as big. Draw the shape half as big."
+  },
+  "G3-996": {
+    "title": "Drawing a mirror image, also away from the line (German)",
+    "instruction": "Draw the mirror image the right distance from the mirror line."
+  },
+  "G3-997": {
+    "title": "Slide, flip, turn: frieze patterns and tilings (German)",
+    "instruction": "Circle the rule of the band and continue it. Make up a band."
+  },
+  "G3-998": {
+    "title": "Layout plans and route plans: where is what? (German)",
+    "instruction": "The child looks the way the arrow points. Circle what is in front, behind, left and right."
+  },
+  "G3-999": {
+    "title": "Converting and ordering measures, also halves and quarters (German)",
+    "instruction": "Convert weights. Order them and compare with <, > or =."
+  },
+  "G3-850": {
+    "title": "Reading a timetable: departure, arrival and journey time (German)",
+    "instruction": "Work out journey and waiting times. Circle the right bus."
+  },
+  "G3-851": {
+    "title": "Drawing from two bags: tally and comparison (German)",
+    "instruction": "Compare the bags and circle. Circle certain, possible or impossible."
+  },
+  "G3-852": {
+    "title": "Divisible by 2, 5, 10 and 3? (German)",
+    "instruction": "Tick whether the number is divisible by 2, 5 or 10. Tick the last digits."
+  },
+  "G3-853": {
+    "title": "Multiplication before addition (German)",
+    "instruction": "Calculate with and without brackets. Circle whether it is right."
+  },
+  "G3-854": {
+    "title": "Does the answer fit? Remainders and rounding up (German)",
+    "instruction": "Divide with remainders. Circle whether you need one more."
+  },
+  "G3-855": {
+    "title": "All the matches, all the codes (German)",
+    "instruction": "Draw a tree diagram or write down every possibility."
+  },
+  "G3-860": {
+    "title": "A Double Timeline: Our Town and Germany (German)",
+    "instruction": "Write each event's letter above its year on its timeline. Then draw a line between each two events, one on each timeline, that happened within five years of each other."
+  },
+  "G3-862": {
+    "title": "Made Here, Sold There: Germany (German)",
+    "instruction": "Read each card. Write each thing in the right arrow."
+  },
+  "G3-861": {
+    "title": "Old Sources: Who Was It Made For, and Why? (German)",
+    "instruction": "Read each old source. Circle who it was made for and why it was made."
+  },
+  "G3-863": {
+    "title": "Magnet Force from a Distance in Centimeters (German)",
+    "instruction": "Read the ruler where the clip moves. Compare the magnets."
+  },
+  "G3-864": {
+    "title": "Our Weather Data in Degrees Celsius (German)",
+    "instruction": "Read the weather table. Draw a bar graph."
+  },
+  "G3-865": {
+    "title": "Climate Zones of the Earth in °C and mm (German)",
+    "instruction": "Read the values of the places. Check what the climate is like."
+  },
+  "G3-866": {
+    "title": "Where People Live in Germany and Why (German)",
+    "instruction": "Read about each area. Check many or few people."
+  },
+  "G3-867": {
+    "title": "The Egg Code: Organic, Free-Range, Barn (German)",
+    "instruction": "Read the code on the egg. Match the digit to how the hens live."
+  },
+  "G3-868": {
+    "title": "Value Food Instead of Throwing It Away (German)",
+    "instruction": "Check: can you still eat it, or must it go?"
+  },
+  "G3-869": {
+    "title": "The Potato: Plant, Tuber and Farming (German)",
+    "instruction": "Match the parts of the potato plant. Number the year on the field."
+  },
+  "G3-886": {
+    "title": "What Pollutes the Water (German)",
+    "instruction": "Check where things belong: down the drain or in the bin."
+  },
+  "G3-887": {
+    "title": "First Aid for Small Injuries (German)",
+    "instruction": "Match each injury to the first step."
+  },
+  "G3-888": {
+    "title": "City Map, Hiking Map, Weather Map: Which Map Helps? (German)",
+    "instruction": "Match each question to the map that answers it."
+  },
+  "G3-889": {
+    "title": "What Do I Use Media For? (German)",
+    "instruction": "Check what each medium is used for."
+  },
+  "G3-901": {
+    "title": "Shopping Sustainably (German)",
+    "instruction": "Check what is better for the environment."
+  },
+  "G3-902": {
+    "title": "Beautiful Like in the Advert? (German)",
+    "instruction": "Compare the real photo with the advert photo. Check what was changed."
+  },
+  "G3-903": {
+    "title": "The Weather in Four German Cities (German)",
+    "instruction": "Read the weather table. Find the warmest, wettest and sunniest city."
+  },
+  "G3-904": {
+    "title": "Reading and Using a Weather Forecast (German)",
+    "instruction": "Read the forecast. Check who needs which information."
+  },
+  "G3-927": {
+    "title": "What Weather Does Each Season Bring? (German)",
+    "instruction": "Draw the bar graph of the monthly temperatures. Sort the weather words by season."
+  },
+  "G3-928": {
+    "title": "Wolf and Dog (German)",
+    "instruction": "Check: wolf, dog or both."
+  },
+  "G3-929": {
+    "title": "Water and Marsh Plants in the Pond (German)",
+    "instruction": "Check where each plant grows in the pond. Match how it stays up."
+  },
+  "G3-412": {
+    "title": "Fish, Frogs, Dragonflies: Breathing and Young (German)",
+    "instruction": "Check how the animals breathe and where they lay their eggs."
+  },
+  "G3-413": {
+    "title": "Our District on the Map (German)",
+    "instruction": "Read the district map with its legend. Answer the questions."
+  },
+  "G3-414": {
+    "title": "Roads, Railways, Rivers: Routes in the Region (German)",
+    "instruction": "Read the map with the legend. Check the answers."
+  },
+  "G3-415": {
+    "title": "Mayor and Town Council: Who Decides? (German)",
+    "instruction": "Check what the town decides. Number the way of a request."
+  },
+  "G3-416": {
+    "title": "The History of a Town on a Timeline (German)",
+    "instruction": "Read the years. Number the events in order."
+  },
+  "G3-417": {
+    "title": "Museum and Archive: Keeping Sources (German)",
+    "instruction": "Check where the object is kept: museum or archive."
+  },
+  "G3-418": {
+    "title": "Knights in Films: How Was It Really? (German)",
+    "instruction": "Check: really like that, or made up?"
+  },
+  "G3-419": {
+    "title": "Reading the Ingredients List: Sugar and Allergens (German)",
+    "instruction": "Read the pack. Find the sugar and the allergens."
+  },
+  "G3-420": {
+    "title": "Beam, Arch, Truss, Suspension: Bridges (German)",
+    "instruction": "Write the letter of the drawing next to each type of bridge."
+  },
+  "G3-421": {
+    "title": "Paper Gets Strong: Fold, Zigzag, Roll (German)",
+    "instruction": "Read how many coins each paper bridge carries. Find the strongest shape."
+  },
+  "G3-422": {
+    "title": "Seesaw and Balance Scale (German)",
+    "instruction": "Look at each seesaw. Check which side goes down."
+  },
+  "G3-423": {
+    "title": "What a Fire Needs to Burn: the Fire Triangle (German)",
+    "instruction": "Read the fire triangle. Check what the fire is missing."
+  },
+  "G3-424": {
+    "title": "Putting Out Fires the Right Way (German)",
+    "instruction": "Match each fire to the right way to put it out."
+  },
+  "G3-425": {
+    "title": "The Fire Brigade: Tasks and Equipment (German)",
+    "instruction": "Match the tasks of the fire brigade to an example."
+  },
+  "G3-426": {
+    "title": "From Washboard to Washing Machine (German)",
+    "instruction": "Number how people washed clothes, from long ago to today."
+  },
+  "G3-427": {
+    "title": "Craft and Factory: How Clothes Are Made (German)",
+    "instruction": "Number the steps in the factory. Calculate and compare."
+  },
+  "G3-428": {
+    "title": "Bicycle Bell and Flashlight: How Do They Work? (German)",
+    "instruction": "Match the parts to their job. Number what happens when you press."
+  },
+  "G3-429": {
+    "title": "Jobs for Everyone (German)",
+    "instruction": "Match each job to its work. Check the sentences."
+  },
+  "G3-430": {
+    "title": "Comparing Ways to Travel (German)",
+    "instruction": "Read the table. Check which way to travel fits best."
+  },
+  "G3-431": {
+    "title": "From Our Region or From Far Away? (German)",
+    "instruction": "Check: from our region or from far away."
+  },
+  "G3-432": {
+    "title": "Compass and the Position of the Sun (German)",
+    "instruction": "Write the directions on the compass rose. Check where the sun is."
+  },
+  "K-777": {
+    "title": "Town or Country: What Is Where? (German)",
+    "instruction": "Look at the five pictures. Tick: town or country? Then draw where you live."
+  },
+  "K-778": {
+    "title": "Good for Tomorrow: What Helps the Earth? (German)",
+    "instruction": "Listen and look at the six pictures. Tick the happy or the sad face."
+  },
+  "K-779": {
+    "title": "Food from Around the World: What Do You Eat It With? (German)",
+    "instruction": "Listen. Tick what people often eat each of three foods with."
+  },
+  "K-780": {
+    "title": "Special Places: Church, Mosque, Synagogue (German)",
+    "instruction": "Listen. Tick the place the sign belongs to."
+  },
+  "K-781": {
+    "title": "Let Us Plan: Cups, Apples and Paper Chains (German)",
+    "instruction": "Are there enough cups? Tick the dot card with as many dots as apples. Which chain is longest?"
+  },
+  "K-782": {
+    "title": "Order with Picture Signs: Where Does It Go? (German)",
+    "instruction": "Look at the picture signs on the three boxes. Tick where each thing goes."
+  },
+  "K-783": {
+    "title": "Seen from Above: What Does It Look Like? (German)",
+    "instruction": "Look at the thing. Tick which of four pictures shows it from above."
+  },
+  "K-784": {
+    "title": "Building Instruments: What Do You Need? (German)",
+    "instruction": "Listen. Tick what you need for three instruments."
+  },
+  "K-785": {
+    "title": "Big Questions: What Do You Think? (German)",
+    "instruction": "Listen to two big questions. Draw what you think about each."
+  },
+  "K-786": {
+    "title": "Helping: Who Needs What? (German)",
+    "instruction": "Listen. Tick what helps and count the tally for the animal shelter."
+  },
+  "K-787": {
+    "title": "Ask First! What May You Do Alone? (German)",
+    "instruction": "Listen. Tick for six pictures: alone or ask first?"
+  },
+  "K-788": {
+    "title": "My Favourite Media: Reading, Listening, Screen (German)",
+    "instruction": "Look at the four pictures. Tick: reading, listening or screen?"
+  },
+  "G1-963": {
+    "title": "Picture, Number or Letter? (German)",
+    "instruction": "Look closely at the six signs. Tick: picture, number or letter?"
+  },
+  "G1-964": {
+    "title": "How I Sit, How I Hold the Pencil (German)",
+    "instruction": "Listen. Tick for four pictures: is this good? Draw swings on the lines."
+  },
+  "G1-965": {
+    "title": "Common Words: und, ist, die … (German)",
+    "instruction": "Read the sentence. Circle the word that fits."
+  },
+  "G2-975": {
+    "title": "Reading a Children’s Web Page (German)",
+    "instruction": "Look at the page. Write the letters for four parts. Answer two questions."
+  },
+  "G2-976": {
+    "title": "Observe and Guess (German)",
+    "instruction": "Read two scenes. Tick: see or guess? Circle the best guess."
+  },
+  "G2-977": {
+    "title": "I Can Already: Talking about Learning (German)",
+    "instruction": "Tick what helps learning. Tick what you say in a learning talk."
+  },
+  "G2-978": {
+    "title": "Giving Feedback: Praise First, Then a Tip (German)",
+    "instruction": "Tick which feedback helps. Read Lia’s text and tick the tip that helps."
+  },
+  "G2-979": {
+    "title": "Facial Expressions, Gestures and Opinions (German)",
+    "instruction": "Circle what the gesture says. Tick: opinion with or without a reason?"
+  },
+  "G2-980": {
+    "title": "Listening Well: What Do I Listen For? (German)",
+    "instruction": "Listen carefully. Tick what is packed and who eats what."
+  },
+  "G2-981": {
+    "title": "Explaining: First, Then, Finally (German)",
+    "instruction": "Order the sentences. Circle the order word. Write instructions."
+  },
+  "G2-982": {
+    "title": "Playing a Character: Voice and Movement (German)",
+    "instruction": "Circle how you say the line and how the character speaks."
+  },
+  "G2-983": {
+    "title": "Describing Precisely with Adjectives (German)",
+    "instruction": "Read two riddles. Tick the shape. Circle the adjective with the right ending."
+  },
+  "G2-984": {
+    "title": "Can You Hear the r? -er or -a at the End (German)",
+    "instruction": "Circle: -er or -a? Write the words with r for the pictures."
+  },
+  "G2-985": {
+    "title": "Sorting Spelling Words by Strategy (German)",
+    "instruction": "Tick the strategy for five words. Tick two answers in a spelling talk."
+  },
+  "G3-469": {
+    "title": "Children’s Search Engine: Search Words and Hits (German)",
+    "instruction": "Read the hits. Circle the answer and the advert. Circle search words."
+  },
+  "G3-468": {
+    "title": "Checking Sources: Information, Advert or Opinion? (German)",
+    "instruction": "Tick: information, advert or opinion? Compare two sources."
+  },
+  "G3-467": {
+    "title": "Media as Tools: What Do I Use for What? (German)",
+    "instruction": "Circle the right device. Tick what four programmes want."
+  },
+  "G3-466": {
+    "title": "Reading Strategies: Where Do I Get Stuck? (German)",
+    "instruction": "Tick where reading gets stuck. Tick the strategy."
+  },
+  "G3-465": {
+    "title": "Reading Detective: Is It True? (German)",
+    "instruction": "Tick: true, not true or not in the text? Write the sentence number."
+  },
+  "G3-464": {
+    "title": "Story Map: Beginning, Climax, Ending (German)",
+    "instruction": "Order the story. Write key words on your story map."
+  },
+  "G3-463": {
+    "title": "Dialect, Everyday Speech, Standard German (German)",
+    "instruction": "Circle and tick. Write a sentence in standard German."
+  },
+  "G3-462": {
+    "title": "Theatre: Role Biography and Sound Effects (German)",
+    "instruction": "Read the role biography and circle. Circle the sounds."
+  },
+  "G3-461": {
+    "title": "Reading Interests: a Survey with a Tally (German)",
+    "instruction": "Count the tally. Circle the most and the fewest. Tick a book tip."
+  },
+  "G3-460": {
+    "title": "Preparing a Talk: Posture and Key Words (German)",
+    "instruction": "Tick what helps. Tick the good cue card. Write your own."
+  },
+  "G3-459": {
+    "title": "Handwriting Check: Size, Slant, Spacing, Line (German)",
+    "instruction": "Tick what is wrong with the writing. Circle the right script."
+  },
+  "G3-458": {
+    "title": "Word Bank and Cluster: Collecting Ideas (German)",
+    "instruction": "Sort the word bank. Circle what helps you write."
+  },
+  "G3-457": {
+    "title": "A Request Letter to the Head Teacher (German)",
+    "instruction": "Tick: request or reason? Write a request letter."
+  },
+  "G3-456": {
+    "title": "Story, Report or Opinion Text? (German)",
+    "instruction": "Tick the type of four texts. Tick the features."
+  },
+  "G3-455": {
+    "title": "Telling a Fable as a Comic (German)",
+    "instruction": "Read the fable. Circle who says or thinks it. Draw two pictures."
+  },
+  "G3-454": {
+    "title": "Nonsense Words: Which Word Class Is It? (German)",
+    "instruction": "Circle the word class in six sentences. Write sentences with a nonsense word."
+  },
+  "G3-453": {
+    "title": "Yesterday or Now? The Right Verb Form (German)",
+    "instruction": "Circle the verb form. Write the past form."
+  },
+  "G3-452": {
+    "title": "Endings That Agree (German)",
+    "instruction": "Write six verb endings. Circle four article words."
+  },
+  "G3-451": {
+    "title": "Sentence Types and Punctuation (German)",
+    "instruction": "Circle the type of five sentences. Tick what the sentence wants."
+  },
+  "G3-450": {
+    "title": "Word Parts: Prefix, Stem, Suffix (German)",
+    "instruction": "Find the stem in the whole word. Circle the real word."
+  },
+  "G3-449": {
+    "title": "Compound Nouns: the Base Word Decides (German)",
+    "instruction": "Build nouns, circle the article and split two words."
+  },
+  "G3-448": {
+    "title": "Lengthening: d or t, b or p, g or k? (German)",
+    "instruction": "Write the long form and circle the letter."
+  },
+  "G3-447": {
+    "title": "Short or Long Vowel? tt or t, ie or i (German)",
+    "instruction": "Circle the word that fits. Circle: ie or i?"
+  },
+  "G3-446": {
+    "title": "Word Stem and Deriving: ä or e, äu or eu? (German)",
+    "instruction": "Circle: ä or e, äu or eu? Find the odd one out."
+  },
+  "G3-445": {
+    "title": "Hyphenating at the End of a Line (German)",
+    "instruction": "Split words with ck and st. Circle the right split."
+  },
+  "G3-444": {
+    "title": "Word Card File and Copying Correctly (German)",
+    "instruction": "Circle where the card goes. Tick the strategy."
   }
 }

@@ -8982,6 +8982,797 @@
   "P:snow-tracks": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "why": "Telling who left a track in the snow is Sachunterricht (animals); following a trail with a finger carries no Deutsch or Mathematik standard."
+  },
+  "1:pictures-numbers-letters": {
+   "rows": [
+    {
+     "id": "D.3.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D.3.1.1: telling letters, words and numbers apart prepares 'nutzen die schriftsprachlichen Informationen ... beim Lesen'."
+  },
+  "1:sit-and-hold-the-pencil": {
+   "rows": [
+    {
+     "id": "D.2.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D.2.1.2: upright sitting, a loose three-finger grip and even swings prepare 'schreiben Texte in leserlicher Handschrift'."
+  },
+  "2:ask-and-write-story-problems": {
+   "rows": [
+    {
+     "id": "M.P.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.P.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.P.4.2 and M.P.4.3: which questions a story lets one answer by calculating, a number sentence and answer sentence, and an own story for a given calculation: 'übersetzen Sachprobleme in die Sprache der Mathematik', 'formulieren zu Termen ... Sachaufgaben'."
+  },
+  "2:benchmark-quantities": {
+   "rows": [
+    {
+     "id": "M.2.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.2.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.2.1.3 and M.2.3.2: a pretzel, a school lesson of 45 minutes and a door of 2 m as benchmarks to judge whether a price, a time or a length can be right: 'Vorstellungen über Repräsentanten für ... im Alltag bedeutsame Größen (z. B. ... Dauer der Schulstunde)', 'prüfen Ergebnisse auf Plausibilität'."
+  },
+  "2:body-language-and-views": {
+   "rows": [
+    {
+     "id": "D.1.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.1.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.1.2.2 and D.1.3.2: what gestures and faces say without words, an opinion with a reason, a different opinion respected: 'zeigen Aufmerksamkeit für paraverbale ... Mittel', 'achten auf eine wertschätzende Gesprächsatmosphäre'."
+  },
+  "2:clean-air": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Clean and dirty air is Sachunterricht (environment); no Deutsch or Mathematik standard names it."
+  },
+  "2:convert-money-time-units": {
+   "rows": [
+    {
+     "id": "M.2.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.2.2.3 and M.2.1.2: 2 € 50 ct = 250 ct, 1 h = 60 min, 1 day = 24 h, amounts compared after converting: 'benennen Größenangaben mit verschiedenen Einheiten und stellen diese in unterschiedlichen Schreibweisen dar', 'kennen Standardeinheiten'."
+  },
+  "2:cube-buildings-plans": {
+   "rows": [
+    {
+     "id": "M.4.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.4.1.2: a building plan (how many cubes on each square) is read, written and matched to its building: 'erkennen, beschreiben und nutzen räumliche Beziehungen (z. B. zwei- und dreidimensionale Darstellungen ...)'."
+  },
+  "2:describe-precisely-with-adjectives": {
+   "rows": [
+    {
+     "id": "D.5.4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.5.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.5.4.5 and D.5.4.2: riddles in which every adjective counts, precise adjectives chosen over vague ones: 'Beitrag von Wörtern verschiedener Wortarten (insbesondere ... Adjektiv ...)', 'nutzen Wörter ... funktional und erweitern ihren Wortschatz'."
+  },
+  "2:draw-shapes-on-grid": {
+   "rows": [
+    {
+     "id": "M.4.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.3.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.4.2.5 and M.3.1.2: squares and rectangles drawn to size with a ruler on squared paper, a shape copied exactly and a pattern continued: 'fertigen Zeichnungen geometrischer Figuren mit und ohne Hilfsmittel an' and 'Strukturen in geometrischen ... Mustern'."
+  },
+  "2:hear-r-after-vowel": {
+   "rows": [
+    {
+     "id": "D.2.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.2.2.1: the r after a vowel (Garten, Korb) and -er that sounds like -a, found by speaking the syllables clearly: 'erschließen sich die Struktur von Kernwörtern, z. B. gliedern in Silben'."
+  },
+  "2:lines-parallel-perpendicular": {
+   "rows": [
+    {
+     "id": "M.4.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.4.2.5: segment and ray drawn with the ruler, a parallel and a perpendicular along the grid lines: 'fertigen Zeichnungen geometrischer Figuren mit und ohne Hilfsmittel an'."
+  },
+  "2:math-vocabulary": {
+   "rows": [
+    {
+     "id": "M.P.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.1.2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.P.6.2 and M.1.2.6: plus, minus, mal, geteilt matched to sign and picture, Summe … Quotient, and the turnaround task written: 'verwenden mathematische Fachbegriffe und Zeichen sachgerecht', 'Rechengesetze (z. B. Kommutativgesetz: Tauschaufgaben)'."
+  },
+  "2:observe-guess-conclude": {
+   "rows": [
+    {
+     "id": "D.1.3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.1.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D.1.3.7 and D.1.2.2: what one sees told apart from what one guesses, the best guess given with a reason, a puzzle solved from clues: 'geben Beobachtungen wieder, ... geben Erklärungen und Begründungen', 'ziehen einfache Schlussfolgerungen'."
+  },
+  "2:operative-packets": {
+   "rows": [
+    {
+     "id": "M.P.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.3.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child calculates a row of related tasks, continues it and says how the result changes and which task does not fit: 'erläutern mathematische Zusammenhänge' and 'erkennen und beschreiben Strukturen in ... arithmetischen Mustern (z. B. Zahlenfolgen)'."
+  },
+  "2:play-a-character": {
+   "rows": [
+    {
+     "id": "D.1.4.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.1.4.4: voice, movement and feeling planned for a character and scenes played (also as finger or shadow play): 'planen und gestalten unter Anleitung Formen des szenischen Sprechens und Spielens'."
+  },
+  "2:read-a-kids-web-page": {
+   "rows": [
+    {
+     "id": "D.3.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.4.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.3.3.3 and D.4.1.6: menu, search box, link, back arrow and caption of a children's web page, followed to the answer and back: 'nutzen bei digitalen Texten Navigationsstrukturen (u. a. Hyperlinks)', 'nutzen typische Formen digitaler Textstrukturierung (u. a. Links/Hyperlinks, Text-Bild-Kombinationen)'."
+  },
+  "2:routes-on-a-plan": {
+   "rows": [
+    {
+     "id": "M.4.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.4.1.1: walking a route on a plan seen from above by arrows and sentences and describing a route in words: 'orientieren sich im Raum (z. B. Wege, Pläne, Ansichten)'."
+  },
+  "2:thermometer-celsius": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Reading a thermometer in °C is Sachunterricht (weather); temperature is not among the Größen of the KMK Mathematik standards."
+  },
+  "2:times-table-strategies": {
+   "rows": [
+    {
+     "id": "M.1.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.1.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M.1.2.4: 7 · 8 from 5 · 8 + 2 · 8, ten times minus one group, doubling: 'verstehen mündliche ... Rechenstrategien zu den vier Grundrechenarten und setzen diese ... ein'. The automatic recall of M.1.2.2 is prepared."
+  },
+  "2:views-of-objects": {
+   "rows": [
+    {
+     "id": "M.4.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.4.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.4.1.1 and M.4.1.2: which photo each child at the table took, and a solid or a cube building from the front and from above: 'orientieren sich im Raum (z. B. ... Ansichten)' and 'zwei- und dreidimensionale Darstellungen'."
+  },
+  "3:animals-in-water": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Water animals, their breathing and the dragonfly life cycle are Sachunterricht; no Deutsch or Mathematik standard names them."
+  },
+  "3:bridge-types": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Bridge types are Sachunterricht (technology); no Deutsch or Mathematik standard names them."
+  },
+  "3:check-my-handwriting": {
+   "rows": [
+    {
+     "id": "D.2.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D.2.1.2: size, slant, spacing and the line checked and a text copied neatly: 'schreiben Texte in leserlicher Handschrift'. Choosing the script for a task prepares the layout line D.2.1.3."
+  },
+  "3:check-sources": {
+   "rows": [
+    {
+     "id": "D.4.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.4.2.4: information, advertising and opinion told apart and two sources compared: 'schätzen ausgewählte Informationen in Hinblick auf ihre Aussagekraft angemessen und kritisch ein'."
+  },
+  "3:check-statements-against-text": {
+   "rows": [
+    {
+     "id": "D.3.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.3.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.3.3.1 and D.3.3.4: true, not true or not in the text, the sentence that proves it, and what one can infer: 'ermitteln explizite oder durch einfaches Schließen zu gewinnende Textinformationen', 'ziehen ... Schlussfolgerungen'."
+  },
+  "3:choose-a-reading-strategy": {
+   "rows": [
+    {
+     "id": "D.3.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.3.4.2: noticing where reading gets stuck and marking, rereading or asking: 'lesen Texte organisierend (z. B. ... unbekannte Wörter unterstreichen und nachfragen/nachschlagen)'."
+  },
+  "3:choose-method-exact-or-estimate": {
+   "rows": [
+    {
+     "id": "M.1.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.2.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.1.3.2 and M.2.3.2: whether an estimate is enough (Reicht das Geld?) or an exact result is needed, then the check: 'runden und überschlagen sachadäquat', 'rechnen in Sachsituationen angemessen mit Näherungswerten und prüfen Ergebnisse auf Plausibilität'."
+  },
+  "3:clever-calculating": {
+   "rows": [
+    {
+     "id": "M.P.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.1.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child follows two ways to the same task, finds the wrong step and calculates cleverly by adjusting, swapping and splitting: 'vollziehen Lösungen und Lösungswege anderer nach, hinterfragen und entwickeln diese gemeinsam weiter' and 'beschreiben, vergleichen und bewerten verschiedene Rechenwege; finden, erklären und berichtigen Rechenfehler'."
+  },
+  "3:collect-ideas-before-writing": {
+   "rows": [
+    {
+     "id": "D.2.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.2.3.1 and D.2.3.2: a cluster and a word bank sorted by word class before writing: 'sammeln Ideen, ordnen Informationen ... z. B. ... Cluster, Mindmap', 'sammeln erste sprachliche Mittel: Wörter und Wortfelder'."
+  },
+  "3:convert-and-order-quantities": {
+   "rows": [
+    {
+     "id": "M.2.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.2.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.2.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.2.1.1, M.2.2.3 and M.2.1.4: lengths, weights and times put into one unit (also ½ kg, ¼ h) and ordered with <, > and =: 'vergleichen und ordnen Größen', 'stellen diese in unterschiedlichen Schreibweisen dar', 'einfache Brüche im Zusammenhang mit Größen'."
+  },
+  "3:cube-nets-and-tipping": {
+   "rows": [
+    {
+     "id": "M.4.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.4.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.4.1.3 and M.4.1.2: whether a net folds into a cube, opposite faces, and the top face after tipping a die: 'operieren (z. B. ... falten, drehen ...) mit geometrischen Objekten gedanklich'."
+  },
+  "3:derive-from-the-word-stem": {
+   "rows": [
+    {
+     "id": "D.2.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.5.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.2.2.1 and D.5.4.1: ä from a and äu from au by the related word (Fähre – fahren, Häuser – Haus), word families by their stem: 'ableiten', 'identifizieren Wortbausteine'."
+  },
+  "3:divisibility-rules": {
+   "none": "the KMK standards name no divisibility rule",
+   "why": "Divisibility by 2, 5, 10 from the last digit and by 3 from the digit sum goes beyond 'Strukturen in arithmetischen Darstellungen'; no Bildungsstandard asks for it."
+  },
+  "3:double-consonant-or-ie": {
+   "rows": [
+    {
+     "id": "D.2.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.2.2.1: short or long vowel heard in the syllable, double consonant after a short vowel and ie after a long i: 'erschließen sich die Struktur von Kernwörtern, z. B. gliedern in Silben'."
+  },
+  "3:endings-that-agree": {
+   "rows": [
+    {
+     "id": "D.5.4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.5.4.5: ich spiele, du spielst; mein Ball, meine Mütze: 'untersuchen den Beitrag von Wörtern verschiedener Wortarten (insbesondere Verb, ... Artikel ...) zum Aufbau von Sätzen'."
+  },
+  "3:enlarge-reduce-grid": {
+   "rows": [
+    {
+     "id": "M.4.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.4.3.1: a shape drawn twice or half as large on the grid: 'bilden ebene Figuren geometrisch ab (verkleinern, vergrößern ...)'."
+  },
+  "3:frieze-patterns-tilings": {
+   "rows": [
+    {
+     "id": "M.4.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.3.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.4.3.3 and M.3.1.2: slid, flipped or turned, a frieze continued by its rule and which shapes tile without gaps: 'erkennen und beschreiben geometrische Abbildungen ... in Mustern (z. B. in Bandornamenten)'."
+  },
+  "3:hyphenate-at-line-end": {
+   "rows": [
+    {
+     "id": "D.2.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D.2.2.1: splitting by syllables at the line end uses 'gliedern in Silben'; the KMK standards name no hyphenation, so the page prepares the line."
+  },
+  "3:information-in-word-problems": {
+   "rows": [
+    {
+     "id": "M.P.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.2.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.P.4.1 and M.2.3.2: the sentence not needed, the missing fact, and Fermi questions estimated with own facts: 'entnehmen die ... relevanten Informationen' and 'rechnen in Sachsituationen angemessen mit Näherungswerten'."
+  },
+  "3:media-and-what-they-are-for": {
+   "rows": [
+    {
+     "id": "D.5.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.4.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.5.1.4 and D.4.2.3: which device or medium helps with a task (message, call, Kinderlexikon, video): 'tauschen sich aus über die Nutzung digitaler Technologien als Werkzeuge der Kommunikation und der Informationsgewinnung', 'nutzen unterschiedliche Informationsangebote (u. a. Internet, ... Fernsehen, Bücherei)'."
+  },
+  "3:order-of-operations": {
+   "none": "the KMK standards name no rule for the order of operations",
+   "why": "Punkt vor Strich and brackets are a convention, not one of the Rechengesetze the standards list (Kommutativ-, Assoziativ-, Distributivgesetz)."
+  },
+  "3:paper-profiles": {
+   "rows": [
+    {
+     "id": "M.5.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.5.1.2: the coins each paper form carries are drawn as a bar chart and the strongest form found: 'stellen Daten in Tabellen, Schaubildern und Diagrammen dar'."
+  },
+  "3:plans-and-perspectives": {
+   "rows": [
+    {
+     "id": "M.4.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.4.1.1: a layout plan read (opposite, between, next to), left and right from another person's view, and a route with turns: 'orientieren sich im Raum (z. B. Wege, Pläne, Ansichten)'."
+  },
+  "3:practise-with-a-word-card-file": {
+   "rows": [
+    {
+     "id": "D.2.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.2.2.2 and D.2.2.6: copying in five steps, finding the mistake in a copy and moving cards through a word card file: 'schreiben Kernwörter richtig', 'verfügen über Fehleraufmerksamkeit und nutzen Strategien'."
+  },
+  "3:prefix-stem-suffix": {
+   "rows": [
+    {
+     "id": "D.5.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.5.4.1 and D.2.2.4: words built from prefix, stem and suffix, and nouns with -ung, -heit, -keit capitalised: 'identifizieren Wortbausteine und untersuchen Möglichkeiten der Wortbildung (u. a. Ableitung ...)', 'schreiben ... gängige Abstrakta ... groß'."
+  },
+  "3:story-report-opinion": {
+   "rows": [
+    {
+     "id": "D.2.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.2.4.3: a story, a report and an opinion text told apart and a sentence of each written: 'realisieren mit ausgewählten Textsorten grundlegende ... Schreibfunktionen: Ausdrücken ..., Darstellen ..., Appellieren: ... eine Meinung begründen'."
+  },
+  "3:tell-with-a-story-card": {
+   "rows": [
+    {
+     "id": "D.1.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.1.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.1.1.3 and D.1.4.1: a story told from key words on a card (beginning, climax, ending) and an own story planned the same way: 'kommunizieren ... situationsangemessen: erzählen', 'leisten kurze, auch freie Beiträge ... mit Hilfe eines Stichwortzettels'."
+  },
+  "3:timetables": {
+   "rows": [
+    {
+     "id": "M.P.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.2.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.3.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M.P.4.1 and M.2.3.3: departure, arrival, journey and waiting times read from a bus timetable and calculated: 'entnehmen ... relevanten Informationen u. a. aus Tabellen', 'lösen Sachaufgaben mit Größen'. Distance per minute (level 3) prepares the functional relation of M.3.2.1."
+  },
+  "3:water-plants": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Pond plants and their zones are Sachunterricht (habitats); no Deutsch or Mathematik standard names them."
+  },
+  "3:weather-forecast-online": {
+   "rows": [
+    {
+     "id": "D.4.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.4.2.3: the forecast for one's own town looked up online and checked afterwards: 'nutzen unterschiedliche Informationsangebote und Recherchemöglichkeiten (u. a. Internet ...)'."
+  },
+  "3:weather-in-german-cities": {
+   "rows": [
+    {
+     "id": "M.5.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M.5.1.3: reading a weather table of cities and calculating differences prepares 'interpretieren Darstellungen von Daten und reflektieren diese kritisch'; the critical part is not on the page."
+  },
+  "3:word-problems-with-sketch": {
+   "rows": [
+    {
+     "id": "M.P.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.P.5.1 and M.2.3.3: a sketch drawn for a fence around a bed, posts along a fence and trees on both sides of a path: 'wählen geeignete Darstellungsformen ... aus und nutzen' them, 'lösen Sachaufgaben mit Größen'."
+  },
+  "3:written-multiplication": {
+   "rows": [
+    {
+     "id": "M.1.2.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.1.2.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.1.2.7 and M.1.2.8: three-digit by one-digit in writing, with and without carrying, and the size checked by an estimate: 'verstehen schriftliche Verfahren der ... Multiplikation', 'kontrollieren Lösungen ... (z. B. Überschlagsrechnung)'."
+  },
+  "K:arrow-code-paths": {
+   "rows": [
+    {
+     "id": "M.4.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M.4.1.1: following an arrow code across a grid prepares 'orientieren sich im Raum (z. B. Wege, Pläne ...)'."
+  },
+  "K:build-instruments": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Building instruments from household things is Kita music and technology; no Grundschul-Bildungsstandard names it."
+  },
+  "K:good-for-tomorrow": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "What helps or harms the earth is Kita and Sachunterricht content; no Deutsch or Mathematik standard names it."
+  },
+  "K:measure-fair": {
+   "rows": [
+    {
+     "id": "M.2.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M.2.2.2: blocks of one size laid end to end without gaps prepare 'messen Längen ... mit geeigneten Einheiten'."
+  },
+  "K:numbers-around-us": {
+   "none": "the KMK standards begin with the place-value system and number representations",
+   "why": "Finding numbers on a clock, calendar, house or bus and saying what each is for is the Kita line GR.3.2.3.3; no Grundschul-Bildungsstandard names it."
+  },
+  "K:plan-count-measure": {
+   "rows": [
+    {
+     "id": "M.2.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M.2.1.1: choosing the longest or shortest paper chain prepares 'vergleichen und ordnen Größen'."
+  },
+  "2:class-flea-market": {
+   "rows": [
+    {
+     "id": "M.2.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.2.1.1 and M.2.3.3: the child reads price tags in whole euros, finds the cheapest and the dearest toy, adds the takings and works out the change from 5 € or 10 €: 'vergleichen und ordnen Größen (Geldwerte ...)' and 'lösen Sachaufgaben mit Größen'."
+  },
+  "2:doctor-or-dentist": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Choosing between paediatrician, dentist and help at home, and the steps of a visit, are Sachunterricht (health); no Deutsch or Mathematik standard names them."
+  },
+  "2:famous-buildings": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Castles, town walls, mills and bridges of the home region and what they were built for are Sachunterricht (history, technology); no Deutsch or Mathematik standard names them."
+  },
+  "2:german-holidays": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The public holidays, their dates and why they are kept are Sachunterricht (time and history); no Deutsch or Mathematik standard names them."
+  },
+  "3:balance-devices": {
+   "rows": [
+    {
+     "id": "M.3.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M.3.2.1: more blocks or a longer distance from the pivot tips the seesaw, a first 'erkennen und beschreiben funktionale Beziehungen in Sachsituationen'; the page predicts, it does not yet describe the relation in general."
+  },
+  "3:beauty-ideals": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Edited advertising photos and beauty ideals are Sachunterricht (body, media); no Deutsch or Mathematik standard names them."
+  },
+  "3:compare-transport": {
+   "rows": [
+    {
+     "id": "M.5.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "M.5.1.2: minutes and exhaust read from a table to choose the best way, and the latest bus read from the timetable: 'stellen Daten in Tabellen ... dar ... und entnehmen ihnen Informationen'. The KMK has no Sachunterricht standards for the transport side."
+  },
+  "3:compass-and-sun": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The compass rose and the course of the sun are Sachunterricht (orientation); no Deutsch or Mathematik standard names them."
+  },
+  "3:craft-to-factory": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "From cotton to shirt, tailor against factory and mass production are Sachunterricht (work and technology); no Deutsch or Mathematik standard names them."
+  },
+  "3:extinguish": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Putting out each kind of fire the right way and calling 112 are Sachunterricht (fire safety); no Deutsch or Mathematik standard names them."
+  },
+  "3:fire-brigade": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The tasks and equipment of the fire brigade and the local volunteer brigade are Sachunterricht (community, fire safety); no Deutsch or Mathematik standard names them."
+  },
+  "3:fire-triangle": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "What a fire needs and why a flame goes out are Sachunterricht (fire); no Deutsch or Mathematik standard names them."
+  },
+  "3:first-aid-small-injuries": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "First steps for small injuries, the emergency number and the recovery position are Sachunterricht (health); no Deutsch or Mathematik standard names them."
+  },
+  "3:food-waste": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Telling food that can still be eaten from food that must go, and tips against waste, are Sachunterricht (food, consumption); no Deutsch or Mathematik standard names them."
+  },
+  "3:history-in-media": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Real and made-up in a knights film and how to check it are Sachunterricht (history); no Deutsch or Mathematik standard names them."
+  },
+  "3:how-a-device-works": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The parts of a bicycle bell or a torch and what they do are Sachunterricht (technology); no Deutsch or Mathematik standard names them."
+  },
+  "3:jobs-for-everyone": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Jobs and that every job is open to girls and boys are Sachunterricht (society); no Deutsch or Mathematik standard names them."
+  },
+  "3:local-history-timeline": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "A town's history on a timeline is Sachunterricht (history); no Deutsch or Mathematik standard names it."
+  },
+  "3:map-types": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "City, hiking, weather and road maps and their symbols are Sachunterricht (space); no Deutsch or Mathematik standard names them."
+  },
+  "3:mayor-and-council": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Town, Land and federation, mayor and council and a children's request are Sachunterricht (politics); no Deutsch or Mathematik standard names them."
+  },
+  "3:media-functions": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Media uses sorted by function and a media diary are Sachunterricht (media); no Deutsch or Mathematik standard names them."
+  },
+  "3:museum-and-archive": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Museums, archives and historical sources are Sachunterricht (history); no Deutsch or Mathematik standard names them."
+  },
+  "3:our-district": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The district map, its legend and the own district are Sachunterricht (space); no Deutsch or Mathematik standard names them."
+  },
+  "3:potato": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The potato plant and the year on the potato field are Sachunterricht (plants, food); no Deutsch or Mathematik standard names them."
+  },
+  "3:production-and-price": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The producer code on an egg, how the hens live and why prices differ are Sachunterricht (food, consumption); no Deutsch or Mathematik standard names them."
+  },
+  "3:regional-food": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Regional and far-travelled food and the seasons of fruit and vegetables are Sachunterricht (food); no Deutsch or Mathematik standard names them."
+  },
+  "3:regional-traffic-routes": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Motorways, railways, ports and airfields of the district are Sachunterricht (space, mobility); no Deutsch or Mathematik standard names them."
+  },
+  "3:sustainable-shopping": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The better buy for the environment and the Blauer Engel, organic and Fairtrade labels are Sachunterricht (consumption); no Deutsch or Mathematik standard names them."
+  },
+  "3:washboard-to-machine": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "From washboard to washing machine is Sachunterricht (technology and history); no Deutsch or Mathematik standard names it."
+  },
+  "3:water-pollution": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "What may go down the drain and the way of waste water through the sewage plant are Sachunterricht (water, environment); no Deutsch or Mathematik standard names them."
+  },
+  "3:wolf-and-dog": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Wolf and dog, their descent and safe behaviour with a strange dog are Sachunterricht (animals); no Deutsch or Mathematik standard names them."
+  },
+  "K:big-questions": {
+   "rows": [
+    {
+     "id": "D.1.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D.1.3.1: sharing a thought on a big question and listening to the others prepares 'beteiligen sich an vertrauten und überschaubaren Gesprächssituationen mit verständlichen, zuhörerbezogenen, themenbezogenen Beiträgen'."
+  },
+  "K:food-from-around-the-world": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "How people around the world eat is Sachunterricht ground; no Grundschul-Bildungsstandard in Deutsch or Mathematik names it."
+  },
+  "K:helping-others": {
+   "rows": [
+    {
+     "id": "M.5.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M.5.1.1: counting the tally of food collected for the animal shelter prepares 'erfassen und strukturieren bei Beobachtungen ... Daten'. Helping others has no Grundschul-Bildungsstandard of its own."
+  },
+  "K:picture-signs-for-order": {
+   "none": "the KMK Grundschul standards begin with letters and written text, not picture signs",
+   "why": "Reading the picture signs on boxes and tidying by them is Kita ground (early literacy, order); no Deutsch or Mathematik standard of the Grundschule names it."
+  },
+  "K:special-places-of-faith": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Church, mosque and synagogue and their signs are Sachunterricht and religious education; no Grundschul-Bildungsstandard in Deutsch or Mathematik names them."
+  },
+  "K:town-and-country": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Telling what belongs to the town and what to the country is Sachunterricht ground; no Grundschul-Bildungsstandard in Deutsch or Mathematik names it."
   }
  }
 }

@@ -7015,5 +7015,1048 @@
   "G1-959": {
     "title": "Was es in unserem Ort gibt",
     "instruction": "Verbinde jeden Ort mit dem, was man dort macht."
+  },
+  "G1-846": {
+    "title": "Was eine Familie zum Leben braucht",
+    "instruction": "Lies den Kasten. Kreise ein, was die Familie braucht."
+  },
+  "G2-833": {
+    "title": "Eine Karte mit Legende und Weg",
+    "instruction": "Lies die Karte und die Legende. Kreise ein, wo der Weg beginnt und endet."
+  },
+  "G2-618": {
+    "title": "Wie sich ein Ort verändert",
+    "instruction": "Kreise ein, wer den Ort verändert hat: die Natur oder Menschen. Schreibe dann, warum."
+  },
+  "G2-753": {
+    "title": "Natur und Gebautes rund um die Schule",
+    "instruction": "Kreuze an: Hat das die Natur gemacht oder Menschen?"
+  },
+  "G2-612": {
+    "title": "Sonne, Hitze und Kälte: Was schützt uns?",
+    "instruction": "Verbinde jedes Wetter mit allem, was dich dabei schützt.",
+    "printTitle": "Sonne, Hitze und Kälte"
+  },
+  "G2-627": {
+    "title": "Werkzeuge und Können im Beruf",
+    "instruction": "Male jedes Werkzeug und jede Maschine blau an und alles, was man wissen und können muss, orange."
+  },
+  "G1-667": {
+    "title": "Arbeiten und Geld verdienen",
+    "instruction": "Verbinde jeden Satz mit dem Menschen, der ihn sagt. Kreise dann ein, wofür eine Familie ihr Geld ausgeben kann.",
+    "printTitle": "Arbeit und Geld"
+  },
+  "G2-611": {
+    "title": "Stopp, nachdenken, entscheiden: Helm und Schwimmweste",
+    "instruction": "Kreise in jedem Paar ein, was sicher ist. Schreibe, was passieren könnte.",
+    "printTitle": "Helm und Schwimmweste"
+  },
+  "G2-745": {
+    "title": "Wir filtern schmutziges Wasser",
+    "instruction": "Baue den Filter in der richtigen Reihenfolge. Vermute zuerst, teste dann und male das Wasser vorher und nachher."
+  },
+  "G2-744": {
+    "title": "Wohin verschwindet das Wasser?",
+    "instruction": "Zeichne jeden Tag einen Strich, wo das Wasser steht. Kreuze an, was übrig bleibt, wenn das Wasser verdunstet ist."
+  },
+  "G2-885": {
+    "title": "Vermeiden, wiederverwenden, recyceln",
+    "instruction": "Kreise bei jeder Handlung ein: vermeiden, wiederverwenden oder recyceln."
+  },
+  "G2-743": {
+    "title": "Kleintiere im Gras: mit Becherlupe und Kescher",
+    "instruction": "Schreibe, wie viele Beine jedes Kleintier hat. Kreuze an, ob das Tier ein Insekt ist."
+  },
+  "G2-856": {
+    "title": "Pflanze, Schnecke, Amsel: eine Nahrungskette",
+    "instruction": "Kreise bei jeder Karte ein: Erzeuger oder Verbraucher."
+  },
+  "G2-858": {
+    "title": "Drücken und Stoßen: Form und Bewegung ändern",
+    "instruction": "Kreuze an, was jeder Druck oder Stoß bewirkt."
+  },
+  "G2-614": {
+    "title": "Meine Meinung, deine Meinung: unsere Vereinbarung",
+    "instruction": "Schreibe die Regel, die dir am wichtigsten ist, und warum. Schreibe die Regel deines Partnerkinds dazu. Schreibe dann in die Kreise, was gleich und was verschieden ist.",
+    "printTitle": "Wir einigen uns"
+  },
+  "G2-826": {
+    "title": "Abstimmen mit Strichliste",
+    "instruction": "Lies die Strichliste. Kreise die richtigen Antworten ein."
+  },
+  "G2-615": {
+    "title": "Regeln und Gesetze in unserem Ort",
+    "instruction": "Lies jede Regel. Schreibe den Buchstaben des Problems dazu, das sie verhindert. Nimm jeden Buchstaben einmal."
+  },
+  "G2-617": {
+    "title": "Was die Gemeinde für uns tut",
+    "instruction": "Kreise im Ort jeden öffentlichen Dienst ein. Schreibe dann, wem zwei davon helfen.",
+    "printTitle": "Was die Gemeinde tut"
+  },
+  "G2-757": {
+    "title": "Wer macht was in unserem Ort?",
+    "instruction": "Lies die Geschichte. Verbinde jede Aufgabe mit dem, der sie macht.",
+    "printTitle": "Wer macht was im Ort?"
+  },
+  "G2-850": {
+    "title": "Materialien sicher testen",
+    "instruction": "Lies jede Karte. Kreise ein: sicher oder nicht sicher."
+  },
+  "G2-584": {
+    "title": "Hart oder weich, rau oder glatt: Materialien testen",
+    "instruction": "Teste jedes Material und kreise ein, was du herausgefunden hast. Sortiere die Materialien dann auf zwei Arten.",
+    "printTitle": "Materialien testen"
+  },
+  "G2-585": {
+    "title": "Das beste Material für einen Regenschirm",
+    "instruction": "Teste jedes Dach. Schreibe, wie viele Tropfen fielen, bis es durchtropfte, und kreise „nass“ oder „trocken“ ein. Male dann das Säulendiagramm an."
+  },
+  "G2-586": {
+    "title": "Zerlegen und etwas Neues bauen",
+    "instruction": "Male beide Bauwerke und schreibe, wie viele Bausteine jedes hat. Kreise „ja“ oder „nein“ ein.",
+    "printTitle": "Zerlegen und neu bauen"
+  },
+  "G2-597": {
+    "title": "Veränderungen, die bleiben",
+    "instruction": "Schau dir jede Veränderung an. Kreise ein: kann sich zurückverwandeln oder kann sich nicht zurückverwandeln."
+  },
+  "G1-873": {
+    "title": "Wärme im Alltag",
+    "instruction": "Kreise die Dinge ein, die Wärme nutzen."
+  },
+  "G2-590": {
+    "title": "Globus-Wurf: mehr Wasser oder mehr Land?",
+    "instruction": "Mach bei jedem Fang einen Strich. Schreibe die Summen auf und male das Diagramm an. Schreibe dann den Satz zu Ende."
+  },
+  "G2-587": {
+    "title": "Eine Karte von Land und Wasser",
+    "instruction": "Male zuerst die Legende an, dann die Karte. Schreibe zu jeder Nummer das Wort aus dem Wörterkasten.",
+    "printTitle": "Karte: Land und Wasser"
+  },
+  "G2-588": {
+    "title": "Ein Landschaftsmodell und seine Karte",
+    "instruction": "Male dein Modell von der Seite und von oben. Beschrifte drei Formen."
+  },
+  "G2-589": {
+    "title": "Wo ist Wasser auf der Erde?",
+    "instruction": "Schneide die Karten aus. Klebe jede in das Feld: flüssig oder fest, Salzwasser oder Süßwasser."
+  },
+  "G2-601": {
+    "title": "Wir spielen Biene: Blüten bestäuben",
+    "instruction": "Zeichne den Weg der Biene von Blume zu Blume. Hat eine Blume Kreide von einer anderen Blume bekommen, male ihren Kreis in dieser Kreidefarbe an.",
+    "printTitle": "Wir spielen Biene"
+  },
+  "G2-604": {
+    "title": "Pflanzen für jeden Lebensraum",
+    "instruction": "Verbinde jede Pflanze mit dem Ort, an dem sie am besten wächst. Kreise ein, was ihr dort hilft.",
+    "printTitle": "Pflanzen im Lebensraum"
+  },
+  "G2-605": {
+    "title": "Gesund an Körper, Gefühlen und mit Freunden",
+    "instruction": "Schneide die Karten aus. Klebe jede unter den Teil, dem sie guttut.",
+    "printTitle": "Rundum gesund"
+  },
+  "G2-608": {
+    "title": "Mein Gesundheitsziel und wer mir hilft",
+    "instruction": "Schreibe dein Ziel und zwei Schritte auf. Male, wer dir hilft. Male an jedem Tag, an dem du dein Ziel schaffst, eine Sonne an.",
+    "printTitle": "Mein Gesundheitsziel"
+  },
+  "G2-800": {
+    "title": "Wie Keime sich verbreiten und wie Impfen hilft",
+    "instruction": "Lies den Kasten. Verbreitet es Keime oder hält es Keime auf? Kreise ein."
+  },
+  "G2-802": {
+    "title": "Zeckenstich: absuchen und Bescheid sagen",
+    "instruction": "Lies den Kasten. Warnzeichen oder normaler Stich? Kreise ein."
+  },
+  "G1-831": {
+    "title": "Vitamine und Mineralstoffe im Essen",
+    "instruction": "Lies den Kasten. Kreise bei jedem Lebensmittel seine Gruppe ein."
+  },
+  "G2-803": {
+    "title": "Die gesündere Wahl treffen",
+    "instruction": "Lies den Kasten. Kreise ein, welchen Nährstoff jedes Lebensmittel vor allem gibt."
+  },
+  "G1-834": {
+    "title": "Allergien kennen, Freunde schützen",
+    "instruction": "Lies den Kasten. Kreise das Lebensmittel ein, das oft eine Allergie auslöst."
+  },
+  "G2-808": {
+    "title": "Gedanken, Gefühle und sagen, was ich brauche",
+    "instruction": "Lies den Kasten. Welches Gefühl macht jeder Gedanke? Verbinde.",
+    "printTitle": "Gedanken und Gefühle"
+  },
+  "G2-809": {
+    "title": "Gefühle erkennen: Gesicht, Körper, Worte",
+    "instruction": "Lies den Kasten und die Hinweise. Verbinde: Wie fühlt sich jeder?"
+  },
+  "G2-810": {
+    "title": "Gute Freunde und eine Freundschaft wieder heilen",
+    "instruction": "Lies den Kasten. Kreise ein: ein guter Freund oder kein guter Freund.",
+    "printTitle": "Gute Freunde"
+  },
+  "G2-817": {
+    "title": "Petzen oder Hilfe holen?",
+    "instruction": "Lies den Kasten. Hilfe holen oder petzen? Kreise bei jeder Karte ein."
+  },
+  "G2-813": {
+    "title": "Fremde und unsichere Situationen",
+    "instruction": "Lies den Kasten. Sicher oder nicht sicher? Kreise bei jeder Karte ein."
+  },
+  "G2-816": {
+    "title": "Online: komische Anfragen und Erwachsene fragen",
+    "instruction": "Lies den Kasten. Sicher oder unsichere Anfrage? Kreise ein."
+  },
+  "G1-666": {
+    "title": "Waren und Dienstleistungen",
+    "instruction": "Waren sind Dinge, die Menschen herstellen oder anbauen. Dienstleistungen sind Arbeiten, die jemand für dich tut. Male Waren gelb und Dienstleistungen grün an."
+  },
+  "G2-835": {
+    "title": "Wer stellt her, wer kauft?",
+    "instruction": "Lies den Kasten. Kreise ein: stellt her oder kauft."
+  },
+  "G2-624": {
+    "title": "Zwei Berichte vom selben Tag",
+    "instruction": "Lies beide Berichte. Unterstreiche blau, was in beiden steht, und orange, was nur in einem steht.",
+    "printTitle": "Zwei Berichte"
+  },
+  "G2-625": {
+    "title": "Fragen an ein altes Bild",
+    "instruction": "Schau dir das alte Bild genau an. Schreibe zwei Dinge, die du siehst, was du glaubst, und zwei Fragen, die du dir stellst."
+  },
+  "G2-626": {
+    "title": "Warum ist der Ort gewachsen?",
+    "instruction": "Lies die Geschichte des Ortes. Kreise den wahrscheinlichsten Grund ein, warum er gewachsen ist. Schreibe den Satz ab, der es sagt.",
+    "printTitle": "Ein Ort wächst"
+  },
+  "G2-830": {
+    "title": "Technik früher und heute",
+    "instruction": "Lies den Kasten. Kreise ein: Nachrichten, unterwegs sein oder Freizeit."
+  },
+  "G1-642": {
+    "title": "Ein Floß planen",
+    "instruction": "Hake die Materialien ab, die du benutzt hast. Male dein Floß und beschrifte zwei Teile, die die Münzen trocken halten."
+  },
+  "G2-910": {
+    "title": "Wie Familien Silvester feiern",
+    "instruction": "Lies über die zwei Familien. Kreise ein, wer was macht."
+  },
+  "G2-911": {
+    "title": "Früher, heute und morgen",
+    "instruction": "Lies den Kasten. Kreise ein: Vergangenheit, Gegenwart oder Zukunft."
+  },
+  "G2-912": {
+    "title": "Eine Zeitleiste lesen und anlegen",
+    "instruction": "Lies die Zeitleiste. Kreuze die richtigen Antworten an.",
+    "printTitle": "Die Zeitleiste"
+  },
+  "G2-913": {
+    "title": "Wie groß ist eine Portion? Die Hand als Maß",
+    "instruction": "Lies den Kasten. Verbinde jede Portion mit ihrem Handmaß."
+  },
+  "G2-914": {
+    "title": "Gut überlegt kaufen",
+    "instruction": "Kreise ein, was gebraucht wird. Kreise dann ein: Ware oder Dienstleistung."
+  },
+  "G2-915": {
+    "title": "Sparen für ein Ziel",
+    "instruction": "Male für jede Woche, in der das Kind spart, einen Teil des Glases an. Schreibe, wie viele Wochen es dauert. Kreise ein, warum das Kind gespart hat."
+  },
+  "G2-900": {
+    "title": "Saubere Luft: Was macht die Luft schmutzig?",
+    "instruction": "Kreuze an, was die Luft schmutzig macht und was sie sauber hält."
+  },
+  "G2-901": {
+    "title": "Bauwerke mit Geschichte: Burg, Stadtmauer und Mühle",
+    "instruction": "Verbinde jedes alte Bauwerk mit dem, wofür es gebaut wurde.",
+    "printTitle": "Bauwerke mit Geschichte"
+  },
+  "G2-902": {
+    "title": "Das Thermometer: Wir lesen Grad Celsius ab",
+    "instruction": "Lies jedes Thermometer ab und kreuze an, wie warm es ist."
+  },
+  "G2-903": {
+    "title": "Der Kresse-Versuch: Pflanzen brauchen Licht und Wasser",
+    "instruction": "Schau dir die Kressebecher an und kreuze an, was die Pflanzen brauchen.",
+    "printTitle": "Der Kresse-Versuch"
+  },
+  "G2-904": {
+    "title": "Zum Kinderarzt oder zum Zahnarzt?",
+    "instruction": "Kreuze an, wohin jedes Kind gehen soll.",
+    "printTitle": "Zum Arzt oder Zahnarzt?"
+  },
+  "G2-905": {
+    "title": "Einkaufen auf dem Wochenmarkt: Preise in Euro",
+    "instruction": "Lies die Preise auf dem Markt, rechne und kreuze an.",
+    "printTitle": "Auf dem Wochenmarkt"
+  },
+  "G2-906": {
+    "title": "Unser Klassenflohmarkt",
+    "instruction": "Lies die Preisschilder, rechne und kreuze an oder schreibe."
+  },
+  "G2-907": {
+    "title": "Der Rattenfänger von Hameln: eine Sage",
+    "instruction": "Hör die Sage und kreuze an, was wahr sein kann und was erfunden ist."
+  },
+  "G2-908": {
+    "title": "Feiertage in Deutschland: wann und warum",
+    "instruction": "Ordne die Feiertage im Jahr und verbinde.",
+    "printTitle": "Feiertage in Deutschland"
+  },
+  "G2-909": {
+    "title": "Flöße im Test: Wie viele Münzen tragen sie?",
+    "instruction": "Zähle die Striche und vergleiche die Flöße."
+  },
+  "K-952": {
+    "title": "Zusammen, wie viele?",
+    "instruction": "Hör die Bildgeschichte. Wie viele sind es zusammen? Zähle alle und kreise die Zahl ein."
+  },
+  "K-953": {
+    "title": "Weiterzählen ab der Kiste",
+    "instruction": "Auf der Kiste steht, wie viele drin sind. Zähle von dieser Zahl aus weiter und kreise ein, wie viele es zusammen sind."
+  },
+  "K-954": {
+    "title": "Weg ist weg: Wie viele sind noch da?",
+    "instruction": "Hör die Bildgeschichte. Was durchgestrichen ist, ist weg. Zähle nur, was noch da ist, und kreise die Zahl ein."
+  },
+  "K-955": {
+    "title": "Zahlen-Detektive: Wo stehen Zahlen?",
+    "instruction": "Kreuze jedes Bild an, auf dem du Zahlen siehst. Sieh genau hin und kreise unten die Zahl ein, die du siehst."
+  },
+  "K-956": {
+    "title": "Richtig gemessen? Fair messen mit Klötzen",
+    "instruction": "Kreuze an, wo richtig gemessen wurde: vom Anfang an, ohne Lücken, nichts übereinander. Zähle dann die Klötze und kreise ein, wie lang der Stab ist."
+  },
+  "K-957": {
+    "title": "Würfeln und Striche machen",
+    "instruction": "Lies Lenas Strichliste und kreise ein, wie oft jede Zahl kam. Würfle dann 20-mal und mach für jeden Wurf einen Strich."
+  },
+  "K-958": {
+    "title": "Pfeilwege für die Biene",
+    "instruction": "Kreuze den Pfeilweg an, der die Biene zur Blume bringt. Male deinen eigenen Pfeilweg in die Kästchen."
+  },
+  "K-959": {
+    "title": "Muster-Detektive: Zaun, Fliesen und Pullover",
+    "instruction": "Wie geht das Muster weiter? Sieh, was sich wiederholt, und kreuze an, was in das leere Feld kommt."
+  },
+  "G1-960": {
+    "title": "Rechenbilder und Rechengeschichten",
+    "instruction": "Kreuze die Frage an, die man ausrechnen kann. Schreibe die Rechnung und die Antwort."
+  },
+  "G1-961": {
+    "title": "Blitzblick: Wie viele Plättchen siehst du?",
+    "instruction": "Wie viele Plättchen siehst du? Schreibe die Zahl und kreise ein, wie das Feld sie zeigt."
+  },
+  "G1-962": {
+    "title": "Geld wechseln: gleicher Betrag, andere Münzen",
+    "instruction": "Kreuze die Geldbörse an, in der gleich viel Geld ist. Schreibe, wie viele du beim Wechseln bekommst."
+  },
+  "G2-960": {
+    "title": "Entdeckerpäckchen: Was entdeckst du?",
+    "instruction": "Rechne jedes Päckchen mit Plus und Minus. Setze es fort und kreuze an, was du entdeckst."
+  },
+  "G2-961": {
+    "title": "Rechenfragen finden und Sachaufgaben erfinden",
+    "instruction": "Kreise ein, welche Fragen du mit Rechnen beantworten kannst. Rechne. Schreibe eine eigene Rechenfrage."
+  },
+  "G2-962": {
+    "title": "Wege im Plan: gehen und beschreiben",
+    "instruction": "Lies den Weg und kreise ein, wo du ankommst. Kreuze an, welcher Satz den roten Weg beschreibt."
+  },
+  "G2-963": {
+    "title": "Strecke, Gerade, Strahl: parallel und senkrecht",
+    "instruction": "Kreise ein, wie die Linien zueinander liegen. Kreuze mit dem Faltwinkel den rechten Winkel an."
+  },
+  "G2-964": {
+    "title": "Formen und Muster auf Karopapier zeichnen",
+    "instruction": "Zähle, wie lang und wie breit jede Figur ist. Zeichne ein Quadrat und ein Rechteck nach Maß."
+  },
+  "G2-965": {
+    "title": "Ansichten: Wer sieht was?",
+    "instruction": "Kreuze an, wie der Körper von vorne und von oben aussieht."
+  },
+  "G2-966": {
+    "title": "Würfel, Quader und andere Körper",
+    "instruction": "Kreise ein, ob die Sätze stimmen. Rechne aus, was du für ein Kantenmodell brauchst."
+  },
+  "G2-967": {
+    "title": "Würfelgebäude und Baupläne",
+    "instruction": "Schreibe zu jedem Gebäude den Bauplan und wie viele Würfel es zusammen sind."
+  },
+  "G2-968": {
+    "title": "Körpermaße: Warum verschiedene Zahlen?",
+    "instruction": "Kreise ein, wer den größeren Körperteil hat. Kreise ein: Vorteil oder Nachteil?"
+  },
+  "G2-969": {
+    "title": "Kann das stimmen? Preise, Zeiten und Längen",
+    "instruction": "Kreise ein, wie lange das ungefähr dauert. Schätze zuerst und miss dann mit der Uhr."
+  },
+  "G2-970": {
+    "title": "Euro und Cent, Stunden und Minuten umwandeln",
+    "instruction": "Wandle Stunden in Minuten um und Tage in Stunden. Kreise die passende Einheit ein."
+  },
+  "G2-971": {
+    "title": "Säulendiagramm lesen, Umfrage planen",
+    "instruction": "Zähle die Striche. Kreuze das passende Diagramm an und beantworte die Fragen."
+  },
+  "G2-972": {
+    "title": "Einmaleins: mit Kernaufgaben rechnen",
+    "instruction": "Rechne mit der Zehneraufgabe. Finde Alis Fehler und rechne richtig."
+  },
+  "G2-973": {
+    "title": "Rechenwörter und Fachwörter",
+    "instruction": "Kreise ein, was passt. Schreibe die Tauschaufgabe und die Umkehraufgabe."
+  },
+  "G2-974": {
+    "title": "Erst überschlagen, dann genau rechnen",
+    "instruction": "Runde beide Zahlen auf Zehner und kreuze den Überschlag an. Rechne dann genau."
+  },
+  "G3-987": {
+    "title": "Rechenwege vergleichen, Fehler finden",
+    "instruction": "Kreuze den falschen Schritt an und rechne richtig. Rechne dann auf deinem Weg."
+  },
+  "G3-988": {
+    "title": "Schriftlich addieren und prüfen",
+    "instruction": "Ordne die Schritte. Finde den vergessenen Übertrag. Rechne schriftlich."
+  },
+  "G3-989": {
+    "title": "Schriftlich multiplizieren",
+    "instruction": "Rechne schriftlich, mit einem Übertrag. Überschlage und kreise ein."
+  },
+  "G3-990": {
+    "title": "Genau oder ungefähr? Kopf oder schriftlich?",
+    "instruction": "Kreise ein, wie du rechnest: im Kopf, halbschriftlich oder schriftlich. Rechne genau."
+  },
+  "G3-991": {
+    "title": "Zahlen bis 1000: bündeln, lesen und schreiben",
+    "instruction": "Lies die Zahlwörter und schreibe die Zahlen. Schreibe Zahlwörter."
+  },
+  "G3-992": {
+    "title": "Sachaufgaben: Welche Angaben brauchst du?",
+    "instruction": "Kreuze die Angabe an, die fehlt, und rechne. Schätze mit den Angaben."
+  },
+  "G3-993": {
+    "title": "Sachaufgaben mit Skizze lösen",
+    "instruction": "Zähle die Pfähle in der Skizze. Zeichne eine Skizze und rechne."
+  },
+  "G3-994": {
+    "title": "Würfelnetze und Würfel kippen",
+    "instruction": "Finde die gegenüberliegende Fläche. Schreibe die fehlende Augenzahl."
+  },
+  "G3-995": {
+    "title": "Im Gitter vergrößern und verkleinern",
+    "instruction": "Kreuze die halb so große Figur an. Zeichne die Figur halb so groß."
+  },
+  "G3-996": {
+    "title": "Spiegelbild zeichnen: auch mit Abstand zur Achse",
+    "instruction": "Zeichne das Spiegelbild mit dem richtigen Abstand zur Achse."
+  },
+  "G3-997": {
+    "title": "Bandornamente und Parkette",
+    "instruction": "Kreise die Regel des Bandes ein und zeichne weiter. Erfinde ein Band."
+  },
+  "G3-998": {
+    "title": "Lageplan und Wegeplan: Wo liegt was?",
+    "instruction": "Das Kind schaut in Pfeilrichtung. Kreise ein, was vor, hinter, links und rechts ist."
+  },
+  "G3-999": {
+    "title": "Größen umwandeln und ordnen",
+    "instruction": "Wandle Gewichte um. Ordne sie und vergleiche mit <, > oder =."
+  },
+  "G3-850": {
+    "title": "Fahrplan lesen: Abfahrt, Ankunft und Fahrzeit",
+    "instruction": "Rechne Fahrzeiten und Wartezeiten. Kreise den passenden Bus ein."
+  },
+  "G3-851": {
+    "title": "Ziehen aus zwei Säckchen: Strichliste und Vergleich",
+    "instruction": "Vergleiche die Säckchen und kreise ein. Kreise sicher, möglich oder unmöglich ein."
+  },
+  "G3-852": {
+    "title": "Teilbar durch 2, 5, 10 und 3?",
+    "instruction": "Kreuze an, ob die Zahl durch 2, 5 oder 10 teilbar ist. Kreuze die Endziffern an."
+  },
+  "G3-853": {
+    "title": "Punkt vor Strich",
+    "instruction": "Rechne mit und ohne Klammer. Kreise ein, ob es stimmt."
+  },
+  "G3-854": {
+    "title": "Passt das Ergebnis? Rest und Aufrunden",
+    "instruction": "Teile mit Rest. Kreise ein, ob du noch eins mehr brauchst."
+  },
+  "G3-855": {
+    "title": "Alle Spielpaarungen, alle Codes",
+    "instruction": "Zeichne ein Baumdiagramm oder schreibe alle Möglichkeiten auf."
+  },
+  "G3-581": {
+    "title": "Kräfte im Gleichgewicht oder nicht?",
+    "instruction": "Zeichne die Kraftpfeile in jedes Bild. Kreise dann ein: „im Gleichgewicht“ oder „nicht im Gleichgewicht“ und „bleibt in Ruhe“ oder „kommt in Bewegung“."
+  },
+  "G3-582": {
+    "title": "Wie oft schwingt das Pendel?",
+    "instruction": "Zähle bei jedem Faden dreimal die Schwingungen und finde die mittlere Zahl. Vermute vor dem Test, wie oft der Faden mit 15 cm schwingt."
+  },
+  "G3-583": {
+    "title": "Reibung bremst",
+    "instruction": "Lass das Auto dreimal auf drei verschiedene Böden rollen. Finde die mittlere Strecke. Ergänze den Satz."
+  },
+  "G3-584": {
+    "title": "Luftballon-Tricks: elektrische Ladung",
+    "instruction": "Kreise bei jedem Versuch deine Vermutung ein. Mach dann den Versuch und kreise ein, was passiert ist."
+  },
+  "G3-594": {
+    "title": "Mehlwürmer beobachten",
+    "instruction": "Male und miss deinen Mehlwurm achtmal und kreise sein Stadium ein. Ergänze dann den Lebenskreislauf."
+  },
+  "G3-597": {
+    "title": "Tiere leben in Gruppen",
+    "instruction": "Lies über vier Tiergruppen. Schreibe auf, wie jede Gruppe lebt, und kreise ein, wie es ihr hilft."
+  },
+  "G3-598": {
+    "title": "Tarnen und Überleben",
+    "instruction": "Mach Striche für die Falter, die auf jedem Untergrund gefunden wurden. Ergänze dann den Satz."
+  },
+  "G3-601": {
+    "title": "Wenn sich ein Lebensraum verändert",
+    "instruction": "Lies über die Autobahn. Schreibe auf, wie jeder Vorschlag hilft und was er kostet. Wähle dann einen aus."
+  },
+  "G3-605": {
+    "title": "Was beeinflusst meine Entscheidungen?",
+    "instruction": "Lies jede Situation. Kreise den Einfluss ein und wohin er dich lenkt. Schreibe auf, was du tun könntest."
+  },
+  "G3-610": {
+    "title": "Einen Streit fair lösen",
+    "instruction": "Klebe die Schritte der Reihe nach auf. Kreise jede faire Lösung ein, ergänze die Ich-Botschaft und male eure Lösung."
+  },
+  "G3-607": {
+    "title": "Unser Fluchtplan bei Feuer zu Hause",
+    "instruction": "Male deine Wohnung mit zwei Wegen nach draußen aus jedem Zimmer, den Rauchmeldern und dem Treffpunkt."
+  },
+  "G2-592": {
+    "title": "Wasser formt das Land",
+    "instruction": "Male den Sandhügel vorher und nachher. Mach Striche für die Becher Wasser. Kreise ein, was du gesehen hast."
+  },
+  "G3-612": {
+    "title": "Werte im Schulalltag",
+    "instruction": "Lies jede Situation. Schreibe den Wert auf, der passt. Nimm jedes Wort einmal. Schreibe dann auf, was richtig wäre."
+  },
+  "G3-616": {
+    "title": "Eine Gitterkarte von unserem Ort",
+    "instruction": "Zeichne die Umgebung unserer Schule in das Gitter. Ergänze Titel, Windrose, Maßstab und Legende. Hake jeden Ort ab. Schreibe dann für dein Partnerkind die Kästchen von vier Orten auf."
+  },
+  "G3-626": {
+    "title": "Leben früher und heute: um 1900",
+    "instruction": "Lies, wie man um 1900 lebte, und schau dir jedes Bild an. Schreibe auf, wie es heute ist. Ergänze dann die Sätze."
+  },
+  "G3-627": {
+    "title": "Bäckerei: Natur, Menschen und Hilfsmittel",
+    "instruction": "Schau dir die Bäckerei an. Schreibe jede Karte in ihre Spalte: aus der Natur, Menschen oder Hilfsmittel."
+  },
+  "G3-623": {
+    "title": "Ein Problem in unserer Gemeinde lösen",
+    "instruction": "Lies über das Problem. Schreibe drei Lösungen mit Kosten und Nutzen auf. Schreibe dann einen Brief an den Gemeinderat."
+  },
+  "G3-628": {
+    "title": "Ursachen und Folgen in der Geschichte eines Ortes",
+    "instruction": "Lies die Geschichte. Verbinde jede Ursache mit ihrer Folge. Nimm jede Folge einmal."
+  },
+  "G3-860": {
+    "title": "Eine doppelte Zeitleiste: unser Ort und Deutschland",
+    "instruction": "Schreibe den Buchstaben jedes Ereignisses über sein Jahr auf der richtigen Zeitleiste. Verbinde dann je zwei Ereignisse, eins auf jeder Zeitleiste, die höchstens fünf Jahre auseinander liegen."
+  },
+  "G3-862": {
+    "title": "Deutschland handelt mit anderen Ländern",
+    "instruction": "Lies jede Karte. Schreibe jedes Ding in den richtigen Pfeil."
+  },
+  "G3-881": {
+    "title": "Jedes Kind hat ein Recht auf Schutz",
+    "instruction": "Lies jede Karte und kreise ein. Kreuze die beste Antwort an."
+  },
+  "G3-882": {
+    "title": "Sicher im Internet: persönliche Daten schützen",
+    "instruction": "Lies jede Karte und kreise ein. Kreuze die beste Antwort an."
+  },
+  "G3-883": {
+    "title": "Nährstoffe und Fette: Was sie im Körper tun",
+    "instruction": "Kreise ein, wozu der Körper jeden Nährstoff braucht. Kreise ein: tierisches oder pflanzliches Fett."
+  },
+  "G3-877": {
+    "title": "Was tut einer Freundschaft gut?",
+    "instruction": "Lies jede Karte und kreise ein. Kreuze die beste Antwort an."
+  },
+  "G3-875": {
+    "title": "Medikamente richtig und falsch benutzt",
+    "instruction": "Lies jede Karte und kreise ein. Kreise einen Schaden ein."
+  },
+  "G3-876": {
+    "title": "Freunde, Gruppendruck und Nein sagen",
+    "instruction": "Lies jede Karte und kreise ein. Kreuze die beste Antwort an."
+  },
+  "G2-837": {
+    "title": "Vom Rohstoff zum Produkt",
+    "instruction": "Kreise ein, was aus jedem Rohstoff gemacht wird. Nummeriere die Schritte."
+  },
+  "G3-898": {
+    "title": "Vereine und Hilfsorganisationen helfen allen",
+    "instruction": "Lies jede Karte und kreuze an oder kreise ein."
+  },
+  "G3-919": {
+    "title": "Fest, flüssig, gasförmig: Stoffe verändern sich",
+    "instruction": "Kreise ein: fest, flüssig oder gasförmig. Kreuze an, was passiert."
+  },
+  "G3-920": {
+    "title": "Energie um uns herum: Licht, Schall, Wärme, Bewegung",
+    "instruction": "Kreise die Energieform ein. Kreuze die beste Antwort an."
+  },
+  "G3-924": {
+    "title": "Wie Tiere und Pflanzen den Winter überstehen",
+    "instruction": "Kreise ein: wegziehen, Winterschlaf oder Ruhezeit. Kreuze die beste Antwort an."
+  },
+  "G3-915": {
+    "title": "Rampen, Tempo und Energie",
+    "instruction": "Lies die Tabelle. Kreise die Antworten ein."
+  },
+  "G3-921": {
+    "title": "Materialien verbinden: Dinge bauen",
+    "instruction": "Kreuze das beste Material an. Kreise ein, wofür jedes Material passt."
+  },
+  "G3-916": {
+    "title": "Modelle von Sonne, Erde und Mond",
+    "instruction": "Lies jede Frage. Kreise die beste Antwort ein."
+  },
+  "G2-860": {
+    "title": "Sonne, Mond und Fernrohre",
+    "instruction": "Kreuze die beste Antwort an. Kreise ein: mit bloßem Auge oder nur mit Fernrohr."
+  },
+  "G3-954": {
+    "title": "Vier Körpersysteme: Skelett, Muskeln, Blutkreislauf, Atmung",
+    "instruction": "Ordne Teile und Aufgaben den vier Körpersystemen zu."
+  },
+  "G3-965": {
+    "title": "Wohnen in Wüste, Gebirge, Küste und Ebene",
+    "instruction": "Lies, wie die Menschen leben. Kreise den Ort ein."
+  },
+  "G3-969": {
+    "title": "Mobbing und Cybermobbing: Was tun?",
+    "instruction": "Kreise ein, was hilfreich ist. Kreuze an, was du tun würdest."
+  },
+  "G3-967": {
+    "title": "Menschen, Waren und Ideen unterwegs",
+    "instruction": "Kreise ein, was unterwegs ist: Menschen, Waren oder Ideen."
+  },
+  "G3-790": {
+    "title": "Nutzen und Kosten einer Entscheidung",
+    "instruction": "Lies, wofür man sich entscheiden kann. Kreise bei jeder Karte ein: Nutzen oder Kosten einer Wahl."
+  },
+  "G3-789": {
+    "title": "Warum Menschen im Ort verschieden denken",
+    "instruction": "Lies, was jeder Mensch sagt. Verbinde es mit dem, was hinter seiner Meinung steckt."
+  },
+  "G3-804": {
+    "title": "Gesund bleiben mit Asthma oder einer Allergie",
+    "instruction": "Lies über das Kind. Kreise ein, ob jede Handlung hilft oder nicht hilft."
+  },
+  "G3-813": {
+    "title": "Aktiv zuhören",
+    "instruction": "Lies jede Handlung. Kreise ein: zuhören oder nicht zuhören."
+  },
+  "G3-815": {
+    "title": "Grenzen setzen und achten",
+    "instruction": "Kreise ein, wie man eine Grenze klar und freundlich zeigt. Kreise ein, wie man sie achtet."
+  },
+  "G3-798": {
+    "title": "Zwei Quellen, ein Ereignis: Was sagen sie?",
+    "instruction": "Lies das Tagebuch und die Zeitung. Kreise ein, welche Quelle was sagt."
+  },
+  "G3-861": {
+    "title": "Alte Quellen: Für wen und wozu gemacht?",
+    "instruction": "Lies jede alte Quelle. Kreise ein, für wen sie gemacht wurde und warum."
+  },
+  "G3-841": {
+    "title": "Ein fairer Versuch: Modellhaus im Wind",
+    "instruction": "Prüfe, ob jeder Versuch fair ist. Lies die Daten der Klasse: Was gab zuerst nach, und was hat geholfen? Plane deine nächste Veränderung."
+  },
+  "G2-777": {
+    "title": "Orte auf der Welt und wie Menschen dort leben",
+    "instruction": "Lies die Ortskarten. Schreibe zu jedem Satz den Buchstaben des Ortes."
+  },
+  "G2-742": {
+    "title": "Artensuche im Wald: Feldblatt mit Bildschlüssel",
+    "instruction": "Hake die Arten ab, die du im Wald findest. Kreuze an: Baum, andere Pflanze, Tier oder Pilz."
+  },
+  "G2-746": {
+    "title": "Einfache Maschinen: Hebel, Rad und Achse, schiefe Ebene",
+    "instruction": "Kreuze an: Ist der Gegenstand ein Hebel, hat er Rad und Achse, oder ist er eine schiefe Ebene?"
+  },
+  "G2-747": {
+    "title": "Die Mehrheit entscheidet: eine Abstimmung lesen",
+    "instruction": "Zähle die Striche der Abstimmung. Kreuze an, was gewonnen hat, und schreibe, wie viele für etwas anderes gestimmt haben."
+  },
+  "G2-748": {
+    "title": "Gleich viel wert: Wenn jemand schlecht behandelt wird",
+    "instruction": "Kreuze an, ob der Satz stimmt. Kreuze an, was du tust, wenn jemand schlecht behandelt wird."
+  },
+  "G3-863": {
+    "title": "Magnetkraft auf Abstand: messen in Zentimetern",
+    "instruction": "Lies am Lineal ab, wann sich die Büroklammer bewegt. Vergleiche die Magnete."
+  },
+  "G3-864": {
+    "title": "Unsere Wetterdaten: Tabelle und Säulendiagramm in °C",
+    "instruction": "Lies die Wettertabelle. Zeichne ein Säulendiagramm."
+  },
+  "G3-865": {
+    "title": "Klimazonen der Erde: heiß, kalt, nass, trocken",
+    "instruction": "Lies die Werte der Orte. Kreuze an, wie das Klima dort ist."
+  },
+  "G3-866": {
+    "title": "Wo Menschen in Deutschland wohnen und warum",
+    "instruction": "Lies, wie es in jeder Gegend ist. Kreuze an: viele oder wenige Menschen."
+  },
+  "G3-867": {
+    "title": "Bio, Freiland, Boden: Was der Eiercode verrät",
+    "instruction": "Lies den Code auf dem Ei. Verbinde die Ziffer mit der Haltung der Hühner."
+  },
+  "G3-868": {
+    "title": "Lebensmittel wertschätzen statt wegwerfen",
+    "instruction": "Kreuze an: Kann man das noch essen, oder muss es weg?"
+  },
+  "G3-869": {
+    "title": "Die Kartoffel: Pflanze, Knolle und Anbau",
+    "instruction": "Verbinde die Teile der Kartoffelpflanze. Nummeriere das Jahr auf dem Feld."
+  },
+  "G3-886": {
+    "title": "Was das Wasser verschmutzt: Abwasser und Kläranlage",
+    "instruction": "Kreuze an, wohin etwas gehört: ins Abwasser oder in den Müll."
+  },
+  "G3-887": {
+    "title": "Erste Hilfe bei kleinen Verletzungen",
+    "instruction": "Verbinde jede Verletzung mit dem ersten Schritt."
+  },
+  "G3-888": {
+    "title": "Stadtplan, Wanderkarte, Wetterkarte: Welche Karte hilft?",
+    "instruction": "Verbinde jede Frage mit der Karte, die sie beantwortet."
+  },
+  "G3-889": {
+    "title": "Wozu nutze ich Medien? Unterhaltung, Information, Kontakt",
+    "instruction": "Kreuze an, wozu man das Medium nutzt."
+  },
+  "G3-901": {
+    "title": "Nachhaltig einkaufen: besser für die Umwelt",
+    "instruction": "Kreuze an, was besser für die Umwelt ist."
+  },
+  "G3-902": {
+    "title": "Schön wie in der Werbung? Werbefotos hinterfragen",
+    "instruction": "Lies, was auf den beiden Fotos zu sehen ist, und vergleiche. Kreuze an, was verändert wurde."
+  },
+  "G3-903": {
+    "title": "Das Wetter in vier deutschen Städten",
+    "instruction": "Lies die Wettertabelle. Finde die wärmste, nasseste und sonnigste Stadt."
+  },
+  "G3-904": {
+    "title": "Die Wettervorhersage lesen und nutzen",
+    "instruction": "Lies die Wettervorhersage. Kreuze an, wer welche Auskunft braucht."
+  },
+  "G3-927": {
+    "title": "Welches Wetter bringt jede Jahreszeit? Temperaturen im Jahr",
+    "instruction": "Male das Säulendiagramm der Monatstemperaturen. Ordne die Wetterwörter den Jahreszeiten zu."
+  },
+  "G3-928": {
+    "title": "Wolf und Hund: verwandt und doch verschieden",
+    "instruction": "Kreuze an: Wolf, Hund oder beide."
+  },
+  "G3-929": {
+    "title": "Wasser- und Sumpfpflanzen im Teich",
+    "instruction": "Kreuze an, wo die Pflanze im Teich wächst. Verbinde, wie sie oben bleibt."
+  },
+  "G3-412": {
+    "title": "Fische, Frösche, Libellen: atmen und Junge bekommen",
+    "instruction": "Kreuze an, wie die Tiere atmen und wo sie ihre Eier ablegen."
+  },
+  "G3-413": {
+    "title": "Unser Landkreis: Städte, Flüsse und Berge auf der Karte",
+    "instruction": "Lies die Karte des Landkreises mit der Legende. Beantworte die Fragen."
+  },
+  "G3-414": {
+    "title": "Straßen, Schienen, Flüsse: Verkehrswege in der Region",
+    "instruction": "Lies die Karte mit der Legende. Kreuze die Antworten an."
+  },
+  "G3-415": {
+    "title": "Bürgermeister und Gemeinderat: Wer entscheidet im Ort?",
+    "instruction": "Kreuze an, was die Gemeinde entscheidet. Nummeriere den Weg eines Antrags."
+  },
+  "G3-416": {
+    "title": "Die Geschichte eines Ortes auf einer Zeitleiste",
+    "instruction": "Lies die Jahreszahlen. Nummeriere die Ereignisse in der richtigen Reihenfolge."
+  },
+  "G3-417": {
+    "title": "Museum und Archiv: Quellen bewahren",
+    "instruction": "Kreuze an, wo das Ding aufbewahrt wird: im Museum oder im Archiv."
+  },
+  "G3-418": {
+    "title": "Ritter im Film: Wie war es wirklich?",
+    "instruction": "Kreuze an: So war es wirklich, oder ist es erfunden?"
+  },
+  "G3-419": {
+    "title": "Die Zutatenliste lesen: Zucker und Allergene",
+    "instruction": "Lies die Verpackung. Finde den Zucker und die Allergene."
+  },
+  "G3-420": {
+    "title": "Balken, Bogen, Fachwerk, Hängebrücke: Brücken bauen",
+    "instruction": "Schreibe zu jeder Brückenart den Buchstaben der Zeichnung."
+  },
+  "G3-421": {
+    "title": "Papier wird stabil: Knick, Zickzack, Rolle",
+    "instruction": "Lies, wie viele Münzen jede Papierbrücke trägt. Finde die stabilste Form."
+  },
+  "G3-422": {
+    "title": "Wippe und Balkenwaage: ins Gleichgewicht bringen",
+    "instruction": "Schau dir jede Wippe an. Kreuze an, welche Seite nach unten geht."
+  },
+  "G3-423": {
+    "title": "Was ein Feuer zum Brennen braucht: das Verbrennungsdreieck",
+    "instruction": "Lies das Verbrennungsdreieck. Kreuze an, was dem Feuer fehlt."
+  },
+  "G3-424": {
+    "title": "Richtig löschen: Wasser, Deckel, Decke",
+    "instruction": "Verbinde jedes Feuer mit der richtigen Art zu löschen."
+  },
+  "G3-425": {
+    "title": "Die Feuerwehr: Aufgaben und Ausrüstung",
+    "instruction": "Verbinde die Aufgaben der Feuerwehr mit einem Beispiel."
+  },
+  "G3-426": {
+    "title": "Vom Waschbrett zur Waschmaschine",
+    "instruction": "Nummeriere, wie man früher und heute Wäsche wusch."
+  },
+  "G3-427": {
+    "title": "Handwerk und Fabrik: Wie Kleidung entsteht",
+    "instruction": "Nummeriere, wie ein Hemd entsteht. Rechne und vergleiche."
+  },
+  "G3-428": {
+    "title": "Fahrradklingel und Taschenlampe: Wie funktioniert das?",
+    "instruction": "Verbinde die Teile mit ihrer Aufgabe. Nummeriere, was beim Drücken passiert."
+  },
+  "G3-429": {
+    "title": "Berufe für alle: Mädchen und Jungen können alles",
+    "instruction": "Verbinde jeden Beruf mit seiner Arbeit. Prüfe die Sätze."
+  },
+  "G3-430": {
+    "title": "Zu Fuß, Rad, Bus, Bahn, Auto: Verkehrsmittel vergleichen",
+    "instruction": "Lies die Tabelle. Kreuze an, welches Verkehrsmittel am besten passt."
+  },
+  "G3-431": {
+    "title": "Aus der Region oder von weit her?",
+    "instruction": "Kreuze an: aus unserer Region oder von weit her."
+  },
+  "G3-432": {
+    "title": "Kompass und Sonnenstand: die Himmelsrichtungen",
+    "instruction": "Schreibe die fehlenden Himmelsrichtungen auf. Kreuze an, wo die Sonne steht."
+  },
+  "K-777": {
+    "title": "Stadt oder Land: Was gibt es wo?",
+    "instruction": "Schau dir die fünf Bilder an. Kreuze an: Stadt oder Land? Male dann, wo du wohnst."
+  },
+  "K-778": {
+    "title": "Gut für morgen: Was hilft der Erde?",
+    "instruction": "Hör zu und schau dir die sechs Bilder an. Kreuze das lachende oder das traurige Gesicht an."
+  },
+  "K-779": {
+    "title": "Essen aus aller Welt: Womit isst man das?",
+    "instruction": "Hör zu. Kreuze bei drei Essen an, womit man es oft isst."
+  },
+  "K-780": {
+    "title": "Besondere Orte: Kirche, Moschee, Synagoge",
+    "instruction": "Hör zu. Kreuze an, zu welchem Ort das Zeichen gehört."
+  },
+  "K-781": {
+    "title": "Wir planen: Becher, Äpfel und Papierketten",
+    "instruction": "Reichen die Becher? Kreuze die Punktekarte mit so vielen Punkten wie Äpfeln an. Welche Kette ist am längsten?"
+  },
+  "K-782": {
+    "title": "Ordnung mit Bildzeichen: Wohin räumst du es?",
+    "instruction": "Schau dir die Bildzeichen auf den drei Kisten an. Kreuze an, wohin du jedes Ding räumst."
+  },
+  "K-783": {
+    "title": "Von oben gesehen: Wie sieht das von oben aus?",
+    "instruction": "Schau dir das Ding an. Kreuze von vier Bildern an, wie es von oben aussieht."
+  },
+  "K-784": {
+    "title": "Instrumente bauen: Was brauchst du dafür?",
+    "instruction": "Hör zu. Kreuze für drei Instrumente an, was du brauchst."
+  },
+  "K-785": {
+    "title": "Große Fragen: Was denkst du?",
+    "instruction": "Hör zwei große Fragen. Male zu jeder, was du denkst."
+  },
+  "K-786": {
+    "title": "Helfen: Wer braucht was?",
+    "instruction": "Hör zu. Kreuze an, was hilft, und zähl die Striche für das Tierheim."
+  },
+  "K-787": {
+    "title": "Erst fragen! Was darfst du allein?",
+    "instruction": "Hör zu. Kreuze bei sechs Bildern an: allein oder erst fragen?"
+  },
+  "K-788": {
+    "title": "Meine Lieblingsmedien: Lesen, Hören, Bildschirm",
+    "instruction": "Schau dir die vier Bilder an. Kreuze an: Lesen, Hören oder Bildschirm?"
+  },
+  "G1-963": {
+    "title": "Bild, Zahl oder Buchstabe?",
+    "instruction": "Schau dir die sechs Zeichen genau an. Kreuze an: Bild, Zahl oder Buchstabe?"
+  },
+  "G1-964": {
+    "title": "So sitze ich, so halte ich den Stift",
+    "instruction": "Hör zu. Kreuze bei vier Bildern an: Ist das gut? Male Schwünge auf die Linien."
+  },
+  "G1-965": {
+    "title": "Häufige Wörter: und, ist, die …",
+    "instruction": "Lies den Satz. Kreise das Wort ein, das passt."
+  },
+  "G2-975": {
+    "title": "Eine Kinder-Webseite lesen",
+    "instruction": "Sieh dir die Kinderseite an. Schreib die Buchstaben zu vier Teilen. Beantworte zwei Fragen."
+  },
+  "G2-976": {
+    "title": "Beobachten und vermuten",
+    "instruction": "Lies zwei Szenen. Kreuze an: sehen oder vermuten? Kreise die beste Vermutung ein."
+  },
+  "G2-977": {
+    "title": "Das kann ich schon: über das Lernen sprechen",
+    "instruction": "Kreuze an, was beim Lernen hilft. Kreuze an, was du im Lerngespräch sagst."
+  },
+  "G2-978": {
+    "title": "Rückmeldung geben: erst Lob, dann Tipp",
+    "instruction": "Kreuze an, welche Rückmeldung hilft. Lies Lias Text und kreuze den Tipp an, der hilft."
+  },
+  "G2-979": {
+    "title": "Mimik, Gestik und Meinungen",
+    "instruction": "Kreise ein, was die Geste sagt. Kreuze an: Meinung mit Grund oder ohne Grund?"
+  },
+  "G2-980": {
+    "title": "Gut zuhören: Worauf achte ich?",
+    "instruction": "Hör gut zu. Kreuze an, was eingepackt wird und wer was isst."
+  },
+  "G2-981": {
+    "title": "Erklären: zuerst, dann, zum Schluss",
+    "instruction": "Ordne die Sätze. Kreise das passende Ordnungswort ein. Schreib eine Anleitung."
+  },
+  "G2-982": {
+    "title": "Eine Figur spielen: Stimme und Bewegung",
+    "instruction": "Kreise ein, wie du den Satz sagst und wie die Figur spricht."
+  },
+  "G2-983": {
+    "title": "Genauer beschreiben mit Adjektiven",
+    "instruction": "Lies zwei Rätsel. Kreuze die Form an. Kreise das Adjektiv mit der richtigen Endung ein."
+  },
+  "G2-984": {
+    "title": "Hörst du das r? -er oder -a am Ende",
+    "instruction": "Kreise ein: -er oder -a? Schreib die Wörter mit r zu den Bildern."
+  },
+  "G2-985": {
+    "title": "Lernwörter nach Strategien ordnen",
+    "instruction": "Kreuze bei fünf Wörtern die Strategie an. Kreuze zwei Antworten im Rechtschreibgespräch an."
+  },
+  "G3-469": {
+    "title": "Kindersuchmaschine: Suchwörter und Treffer",
+    "instruction": "Lies die Treffer. Kreise die Antwort und die Werbung ein. Kreise Suchwörter ein."
+  },
+  "G3-468": {
+    "title": "Quellen prüfen: Information, Werbung oder Meinung?",
+    "instruction": "Kreuze an: Information, Werbung oder Meinung? Vergleiche zwei Quellen."
+  },
+  "G3-467": {
+    "title": "Medien als Werkzeug: Was nutze ich wofür?",
+    "instruction": "Kreise das passende Gerät ein. Kreuze bei vier Sendungen an, was sie wollen."
+  },
+  "G3-466": {
+    "title": "Lesestrategien: Wo hakt es beim Lesen?",
+    "instruction": "Kreuze an, wo es beim Lesen hakt. Kreuze die Strategie an."
+  },
+  "G3-465": {
+    "title": "Lesedetektiv: Stimmt das?",
+    "instruction": "Kreuze an: stimmt, stimmt nicht oder steht nicht im Text? Schreib die Satznummer."
+  },
+  "G3-464": {
+    "title": "Erzählkarte: Anfang, Höhepunkt, Schluss",
+    "instruction": "Ordne die Geschichte. Schreib Stichwörter auf deine Erzählkarte."
+  },
+  "G3-463": {
+    "title": "Dialekt, Umgangssprache, Standardsprache",
+    "instruction": "Kreise ein und kreuze an. Schreib einen Satz in Standardsprache."
+  },
+  "G3-462": {
+    "title": "Theater: Rollenbiografie und Geräusche",
+    "instruction": "Lies die Rollenbiografie und kreise ein. Kreise die Geräusche ein."
+  },
+  "G3-461": {
+    "title": "Leseinteressen: eine Umfrage mit Strichliste",
+    "instruction": "Zähl die Striche. Kreise ein: am meisten, am wenigsten. Kreuze eine Buchempfehlung an."
+  },
+  "G3-460": {
+    "title": "Einen Vortrag vorbereiten: Haltung und Stichwörter",
+    "instruction": "Kreuze an, was hilft. Kreuze die gute Stichwortkarte an. Schreib eine eigene."
+  },
+  "G3-459": {
+    "title": "Handschrift-Check: Größe, Lage, Abstand, Linie",
+    "instruction": "Kreuze an, was an der Schrift nicht stimmt. Kreise die passende Schrift ein."
+  },
+  "G3-458": {
+    "title": "Wortspeicher und Cluster: Ideen sammeln",
+    "instruction": "Ordne den Wortspeicher. Kreise ein, was dir beim Schreiben hilft."
+  },
+  "G3-457": {
+    "title": "Ein Bittbrief an die Schulleitung",
+    "instruction": "Kreuze an: Bitte oder Begründung? Schreib einen Bittbrief."
+  },
+  "G3-456": {
+    "title": "Erzählung, Bericht oder Meinungstext?",
+    "instruction": "Kreuze bei vier Texten die Textsorte an. Kreuze die Merkmale an."
+  },
+  "G3-455": {
+    "title": "Eine Fabel als Comic erzählen",
+    "instruction": "Lies die Fabel. Kreise ein, wer das sagt oder denkt. Zeichne zwei Bilder."
+  },
+  "G3-454": {
+    "title": "Quatschwörter: Welche Wortart ist das?",
+    "instruction": "Kreise bei sechs Sätzen die Wortart ein. Schreib Sätze mit einem Quatschwort."
+  },
+  "G3-453": {
+    "title": "Gestern oder jetzt? Die passende Verbform",
+    "instruction": "Kreise die Verbform ein. Schreib die Form von gestern."
+  },
+  "G3-452": {
+    "title": "Endungen, die zusammenpassen",
+    "instruction": "Schreib sechs Verbendungen. Kreise vier Artikelwörter ein."
+  },
+  "G3-451": {
+    "title": "Satzarten und Satzzeichen",
+    "instruction": "Kreise bei fünf Sätzen die Satzart ein. Kreuze an, was der Satz will."
+  },
+  "G3-450": {
+    "title": "Wortbausteine: Vorsilbe, Wortstamm, Nachsilbe",
+    "instruction": "Finde den Wortstamm im ganzen Wort. Kreise das echte Wort ein."
+  },
+  "G3-449": {
+    "title": "Zusammengesetzte Nomen: Das Grundwort bestimmt",
+    "instruction": "Bilde Nomen, kreise den Artikel ein und zerlege zwei Wörter."
+  },
+  "G3-448": {
+    "title": "Verlängern: d oder t, b oder p, g oder k?",
+    "instruction": "Schreib die lange Form und kreise den Buchstaben ein."
+  },
+  "G3-447": {
+    "title": "Kurzer oder langer Vokal? tt oder t, ie oder i",
+    "instruction": "Kreise das passende Wort ein. Kreise ein: ie oder i?"
+  },
+  "G3-446": {
+    "title": "Wortstamm und Ableiten: ä oder e, äu oder eu?",
+    "instruction": "Kreise ein: ä oder e, äu oder eu? Finde das Kuckucksei."
+  },
+  "G3-445": {
+    "title": "Trennen am Zeilenende",
+    "instruction": "Trenne Wörter mit ck und st. Kreise die richtige Trennung ein."
+  },
+  "G3-444": {
+    "title": "Lernwörterkartei und richtig abschreiben",
+    "instruction": "Kreise ein, wohin die Karte kommt. Kreuze die Strategie an."
   }
 }

@@ -5,10 +5,10 @@
    "rows": [
     {
      "id": "M1/2.2.1.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "The expectation asks for the 'Lagebegriffe links/rechts, neben, zwischen, oben/unten ... auf/unter' to describe where things are. The pre-school sheets practise the same words on pictures before the child has to describe positions 'im Raum' himself; inside/outside is not in the list.",
+   "why": "The expectation asks for the 'Lagebegriffe links/rechts, neben, zwischen, oben/unten ... auf/unter' to describe where things are. The pre-school sheets practise the same words on pictures before the child has to describe positions 'im Raum' himself; inside/outside is not in the list. M1/2.2.1.1: The child uses on, under, beside, left, right, above, below, in front of and behind to describe where things are.",
    "review": "author-math"
   },
   "K:scene-search": {
@@ -137,10 +137,10 @@
    "rows": [
     {
      "id": "M1/2.1.1.7",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "'schreiben Ziffern und Zahlen deutlich': tracing and writing 0–9 and 11–20 is the first step; the tidy notation in calculations and tables that the wording also asks comes later.",
+   "why": "'schreiben Ziffern und Zahlen deutlich': tracing and writing 0–9 and 11–20 is the first step; the tidy notation in calculations and tables that the wording also asks comes later. M1/2.1.1.7: In de1-zahlen-bis-10 the child traces and writes each numeral in its correct, clear form.",
    "review": "author-math"
   },
   "K:colour-by-number": {
@@ -1284,9 +1284,13 @@
     {
      "id": "M1/2.3.2.2",
      "rel": "teaches"
+    },
+    {
+     "id": "M1/2.3.3.1",
+     "rel": "teaches"
     }
    ],
-   "why": "'lösen Sachsituationen mit Größen' with money and 'vergleichen ... Geldbeträge ... weniger/mehr' (is it enough, how much more). Holds for prices in whole euro or in euro and cent; prices written with a comma belong to M3/4.3.1.2.",
+   "why": "'lösen Sachsituationen mit Größen' with money and 'vergleichen ... Geldbeträge ... weniger/mehr' (is it enough, how much more). Holds for prices in whole euro or in euro and cent; prices written with a comma belong to M3/4.3.1.2. M1/2.3.3.1: The child reads prices off a shop picture and works with them: taking size information from pictures.",
    "review": "author-math"
   },
   "2:bar-graphs": {
@@ -1697,14 +1701,14 @@
     },
     {
      "id": "M1/2.1.2.4",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "M1/2.1.2.3",
      "rel": "teaches"
     }
    ],
-   "why": "All tables from memory is 'Zahlensätze des kleinen Einmaleins ... automatisiert' (M3/4). Deriving a fact from a neighbour is 'nutzen die Kernaufgaben ... zur Lösung weiterer Aufgaben', and the tables of 2, 5, 10 and the squares are the Kernaufgaben of M1/2. [pages-review de.review.json, M1/2.1.2.4 prepares] Die Stunde übt die Kernaufgaben der 2er- und 5er-Reihe selbst; das Ableiten weiterer Einmaleinsaufgaben aus den Kernaufgaben, um das es hier geht, findet nicht statt. [pages-review de.review.json, M3/4.1.2.1 prepares] Die 2er- und 5er-Reihe sind die Kernaufgaben aus Jahrgangsstufe 2; hier geht es um das automatisierte Beherrschen aller Einmaleinssätze und ihrer Umkehrungen.",
+   "why": "All tables from memory is 'Zahlensätze des kleinen Einmaleins ... automatisiert' (M3/4). Deriving a fact from a neighbour is 'nutzen die Kernaufgaben ... zur Lösung weiterer Aufgaben', and the tables of 2, 5, 10 and the squares are the Kernaufgaben of M1/2. [pages-review de.review.json, M1/2.1.2.4 prepares] Die Stunde übt die Kernaufgaben der 2er- und 5er-Reihe selbst; das Ableiten weiterer Einmaleinsaufgaben aus den Kernaufgaben, um das es hier geht, findet nicht statt. [pages-review de.review.json, M3/4.1.2.1 prepares] Die 2er- und 5er-Reihe sind die Kernaufgaben aus Jahrgangsstufe 2; hier geht es um das automatisierte Beherrschen aller Einmaleinssätze und ihrer Umkehrungen. M1/2.1.2.4: The child derives unknown facts from the core facts beside them (9 · 8 from 10 · 8): using the Kernaufgaben.",
    "review": "author-math",
    "was": {
     "rows": [
@@ -3013,14 +3017,14 @@
     },
     {
      "id": "D3/4.4.4.d.1",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "D3/4.4.3.4",
      "rel": "prepares"
     }
    ],
-   "why": "'nutzen Zusammensetzungen als Mittel der Wortbildung (z. B. Zusammensetzungen aus Nomen)' is 1/2. The joining letter is 3/4: 'schreiben Wortzusammensetzungen mit Fugenelement richtig', as is describing the rule for article and word class.",
+   "why": "'nutzen Zusammensetzungen als Mittel der Wortbildung (z. B. Zusammensetzungen aus Nomen)' is 1/2. The joining letter is 3/4: 'schreiben Wortzusammensetzungen mit Fugenelement richtig', as is describing the rule for article and word class. D3/4.4.4.d.1: The German pages build and split compound words with the joining letter (Fugen-s), which is spelling compounds with a Fugenelement.",
    "review": "author-rest"
   },
   "2:root-words": {
@@ -4521,9 +4525,13 @@
     {
      "id": "D1/2.2.3.7",
      "rel": "teaches"
+    },
+    {
+     "id": "D1/2.2.3.4",
+     "rel": "teaches"
     }
    ],
-   "why": "Overview of a Sachtext on the fox via heading, subheadings and pictures, then answering questions from it: orientation with 'Überschrift ... Absatz', using heading and pictures, and showing understanding of a Sachtext by answering questions.",
+   "why": "Overview of a Sachtext on the fox via heading, subheadings and pictures, then answering questions from it: orientation with 'Überschrift ... Absatz', using heading and pictures, and showing understanding of a Sachtext by answering questions. D1/2.2.3.4: The child uses headings, bold print and captions to find the key facts of a text.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:diagram-and-text": {
@@ -4585,9 +4593,13 @@
     {
      "id": "D3/4.2.4.3",
      "rel": "teaches"
+    },
+    {
+     "id": "D1/2.2.4.4",
+     "rel": "teaches"
     }
    ],
-   "why": "Children put themselves in Lotta's place, name her feelings and thoughts with text evidence and (harder sheet) write her a letter: 'beschreiben eine Figur ... nach ... ihrem Handeln ... und nehmen ihre Sichtweise ein'.",
+   "why": "Children put themselves in Lotta's place, name her feelings and thoughts with text evidence and (harder sheet) write her a letter: 'beschreiben eine Figur ... nach ... ihrem Handeln ... und nehmen ihre Sichtweise ein'. D1/2.2.4.4: The child describes a story character by its traits and feelings and what it does.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:story-discussion": {
@@ -4756,9 +4768,14 @@
    "review": "year-design 2026-11-17"
   },
   "1:long-or-short-vowel": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for an English literacy lesson (Part 12.3) on a page type that exists in this language too; no unit of this language teaches the point yet. Read it against the wording when the literacy units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "why": "The point was added on 2026-11-17 for an English literacy lesson (Part 12.3) on a page type that exists in this language too; no unit of this language teaches the point yet. Read it against the wording when the literacy units of this language are designed. D1/2.4.4.a.4: The child hears whether the same vowel letter sounds long or short: the vowel quality the line names (Ofen – offen).",
+   "review": "year-design 2026-11-17",
+   "rows": [
+    {
+     "id": "D1/2.4.4.a.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:short-or-long-vowel": {
    "none": "not yet read against this curriculum",
@@ -4890,9 +4907,14 @@
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:joining-words": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-18 for the English grammar of Grade 3 (Part 12.3: joining words, kinds of sentences, comparing forms, possessives with an apostrophe, capitals in titles); these are conventions of English, and another language teaches its own. Read it against the wording when the grammar units of this language are designed.",
-   "review": "year-design 2026-11-18"
+   "why": "The point was added on 2026-11-18 for the English grammar of Grade 3 (Part 12.3: joining words, kinds of sentences, comparing forms, possessives with an apostrophe, capitals in titles); these are conventions of English, and another language teaches its own. Read it against the wording when the grammar units of this language are designed. D3/4.4.3.10: The child joins two sentences with the joining word that fits the meaning.",
+   "review": "year-design 2026-11-18",
+   "rows": [
+    {
+     "id": "D3/4.4.3.10",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:simple-compound-complex": {
    "none": "not yet read against this curriculum",
@@ -5142,9 +5164,14 @@
    }
   },
   "3:take-notes-and-sort": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the informative writing and research of Grade 3 (Part 12.3: notes from sources, an introduction and grouped facts, facts with definitions and details, a short research report); the linking words and the sources are English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "why": "The point was added on 2026-11-17 for the informative writing and research of Grade 3 (Part 12.3: notes from sources, an introduction and grouped facts, facts with definitions and details, a short research report); the linking words and the sources are English. Read it against the wording when the first writing units of this language are designed. D3/4.3.2.9: The child sums up a non-fiction source in brief notes in its own words: writing to grasp the text.",
+   "review": "year-design 2026-11-17",
+   "rows": [
+    {
+     "id": "D3/4.3.2.9",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:introduce-and-group": {
    "rows": [
@@ -5296,9 +5323,17 @@
     {
      "id": "D1/2.3.3.2",
      "rel": "prepares"
+    },
+    {
+     "id": "D1/2.3.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.3.3.5",
+     "rel": "teaches"
     }
    ],
-   "why": "Stunde 2 checks and improves a model text (and on the harder sheet one's own) against a checklist; Stunde 3 gives friendly feedback: what I like, a nice word, a wish. That is naming 'Gelungenes', giving 'einen konkreten Überarbeitungshinweis' and taking up a suggestion to revise. [pages-review de.review-new-2026-12-09.json, D1/2.3.3.1 removed] L273 checks a Mustertext for faults („gleiche Satzanfänge, ein fehlendes Wort“); „benennen in eigenen und fremden Texten Gelungenes“ is L274. [pages-review de.review-new-2026-12-09.json, D1/2.3.3.2 prepares] Children find faults with a checklist themselves; „geben zu Texten einen konkreten Überarbeitungshinweis“ (to another writer) is only prepared. [pages-review de.review-new-2026-12-09.json, D1/2.3.3.3 removed] „Was mir an deinem Text gefällt: Rückmeldung geben“ gives feedback but nobody „nehmen eine Anregung für die Überarbeitung auf und setzen sie um“.",
+   "why": "Stunde 2 checks and improves a model text (and on the harder sheet one's own) against a checklist; Stunde 3 gives friendly feedback: what I like, a nice word, a wish. That is naming 'Gelungenes', giving 'einen konkreten Überarbeitungshinweis' and taking up a suggestion to revise. [pages-review de.review-new-2026-12-09.json, D1/2.3.3.1 removed] L273 checks a Mustertext for faults („gleiche Satzanfänge, ein fehlendes Wort“); „benennen in eigenen und fremden Texten Gelungenes“ is L274. [pages-review de.review-new-2026-12-09.json, D1/2.3.3.2 prepares] Children find faults with a checklist themselves; „geben zu Texten einen konkreten Überarbeitungshinweis“ (to another writer) is only prepared. [pages-review de.review-new-2026-12-09.json, D1/2.3.3.3 removed] „Was mir an deinem Text gefällt: Rückmeldung geben“ gives feedback but nobody „nehmen eine Anregung für die Überarbeitung auf und setzen sie um“. D1/2.3.3.3: The child adds a detail to its own draft after a partner's question: taking up a suggestion for revision. D1/2.3.3.5: The child corrects capital letters and end marks and the order of sentences in a short text: revising for spelling and correctness.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09",
    "was": {
     "rows": [
@@ -6262,12 +6297,15 @@
    "review": "batch-s3 2026-11-25"
   },
   "3:map-scale": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages. [pages-review de.review-new-2026-12-09.json, HSU3/4.5.1.2 teaches] Add: „Vom Modell zur Karte: Legende und Maßstab“ is „lesen Karten … (z. B. … Maßstab, Kartenzeichen und Legende …)“; now only a part link.",
+   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages. [pages-review de.review-new-2026-12-09.json, HSU3/4.5.1.2 teaches] Add: „Vom Modell zur Karte: Legende und Maßstab“ is „lesen Karten … (z. B. … Maßstab, Kartenzeichen und Legende …)“; now only a part link. M3/4.2.1.2: The child measures distances on a map with a ruler and its scale and turns them into real lengths.",
    "review": "batch-s3 2026-11-25",
    "rows": [
     {
      "id": "HSU3/4.5.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "M3/4.2.1.2",
      "rel": "teaches"
     }
    ],
@@ -6492,9 +6530,13 @@
     {
      "id": "M3/4.1.3.7",
      "rel": "teaches"
+    },
+    {
+     "id": "M1/2.1.3.6",
+     "rel": "teaches"
     }
    ],
-   "why": "«bestimmen die Anzahl der verschiedenen Möglichkeiten bei einfachen kombinatorischen Aufgabenstellungen (z. B. mögliche Kombinationen von 3 T-Shirts, 3 Hosen …) … und stellen Ergebnisse strukturiert dar (z. B. in Baumdiagrammen … oder in Tabellen)».",
+   "why": "«bestimmen die Anzahl der verschiedenen Möglichkeiten bei einfachen kombinatorischen Aufgabenstellungen (z. B. mögliche Kombinationen von 3 T-Shirts, 3 Hosen …) … und stellen Ergebnisse strukturiert dar (z. B. in Baumdiagrammen … oder in Tabellen)». M1/2.1.3.6: The child finds every combination (outfits, ice-cream scoops) by trying and shows them in a table or tree.",
    "review": "year-design 2026-11-26"
   },
   "K:compare-capacity": {
@@ -6787,9 +6829,17 @@
     {
      "id": "D1/2.1.4.5",
      "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.2.6",
+     "rel": "teaches"
     }
    ],
-   "why": "Lesetandem with four rules, recording words read per minute after each round: practice 'mit einem Lesepartner' to raise fluency (D1/2.2.2.4), reading correctly at a suitable pace (D1/2.2.2.1), and tracking 'Wie genau und flüssig lese ich?' (D1/2.1.4.5).",
+   "why": "Lesetandem with four rules, recording words read per minute after each round: practice 'mit einem Lesepartner' to raise fluency (D1/2.2.2.4), reading correctly at a suitable pace (D1/2.2.2.1), and tracking 'Wie genau und flüssig lese ich?' (D1/2.1.4.5). D3/4.2.2.5: In the reading tandem the child rereads a text, a partner coaches and the words per minute are counted: training speed and accuracy with feedback. D3/4.2.2.6: The child records the words read per minute and sees its reading grow: making progress in fluency visible.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:ask-to-clarify": {
@@ -6829,9 +6879,13 @@
     {
      "id": "D1/2.1.3.4",
      "rel": "teaches"
+    },
+    {
+     "id": "D1/2.1.3.3",
+     "rel": "teaches"
     }
    ],
-   "why": "In a talk circle children take roles (Gesprächsleitung, Zeitwächter, Regelwächter) and the Regelwächter tallies rule-keeping: 'beachten Regeln für gemeinsame Gespräche' and 'überprüfen Gespräche daraufhin, ob die Gesprächsregeln eingehalten wurden'.",
+   "why": "In a talk circle children take roles (Gesprächsleitung, Zeitwächter, Regelwächter) and the Regelwächter tallies rule-keeping: 'beachten Regeln für gemeinsame Gespräche' and 'überprüfen Gespräche daraufhin, ob die Gesprächsregeln eingehalten wurden'. D1/2.1.3.3: In a group talk on a shared task with roles, each child reports, says an opinion and proposes a solution.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:voice-and-effect": {
@@ -6847,9 +6901,13 @@
     {
      "id": "D3/4.1.2.2",
      "rel": "prepares"
+    },
+    {
+     "id": "D3/4.1.1.4",
+     "rel": "teaches"
     }
    ],
-   "why": "Children decide whether short sentences are spoken loud/quiet, fast/slow, happy/sad/anxious, try them with a partner and hear the change: emphasis and clear speaking (D1/2.1.2.3), expressing feelings 'durch Worte, Stimme' (D1/2.1.5.2); the conscious control of 'Lautstärke, Tempo und Satzmelodie' is the 3/4 line. [pages-review de.review-new-2026-12-09.json, D1/2.1.5.2 prepares] „So klingt meine Stimme“ varies voice on short sentences; „gestalten eine Rolle im medialen Spiel (z. B. Hand- oder Fingerpuppen …) oder im personalen Spiel“ needs a role, which the lesson does not have.",
+   "why": "Children decide whether short sentences are spoken loud/quiet, fast/slow, happy/sad/anxious, try them with a partner and hear the change: emphasis and clear speaking (D1/2.1.2.3), expressing feelings 'durch Worte, Stimme' (D1/2.1.5.2); the conscious control of 'Lautstärke, Tempo und Satzmelodie' is the 3/4 line. [pages-review de.review-new-2026-12-09.json, D1/2.1.5.2 prepares] „So klingt meine Stimme“ varies voice on short sentences; „gestalten eine Rolle im medialen Spiel (z. B. Hand- oder Fingerpuppen …) oder im personalen Spiel“ needs a role, which the lesson does not have. D3/4.1.1.4: The child says a sentence loud or soft, fast or slow, glad or sad and describes how the voice changes what the listener understands.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09",
    "was": {
     "rows": [
@@ -6913,9 +6971,13 @@
     {
      "id": "D1/2.1.2.4",
      "rel": "teaches"
+    },
+    {
+     "id": "D1/2.2.5.2",
+     "rel": "teaches"
     }
    ],
-   "why": "Children present their animal freely with three cue cards and their poster, loud and clear, looking at listeners, while a partner ticks a checklist: presenting with 'selbst erstellte Plakate', speaking 'verständlich und deutlich', preparing 'indem sie einfache Notizen ... verwenden ... und Rückmeldungen beachten'.",
+   "why": "Children present their animal freely with three cue cards and their poster, loud and clear, looking at listeners, while a partner ticks a checklist: presenting with 'selbst erstellte Plakate', speaking 'verständlich und deutlich', preparing 'indem sie einfache Notizen ... verwenden ... und Rückmeldungen beachten'. D1/2.2.5.2: The child gives a short talk from three keyword cards and a poster, loud and clear.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:library-visit": {
@@ -6926,10 +6988,10 @@
     },
     {
      "id": "D3/4.2.1.10",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "On a library plan and in the real library children find the shelf with the right theme sign and read the lending rules: 'finden gezielt Medien (... zu bestimmten Themen), indem sie vorhandene Ordnungsprinzipien kennen und nutzen'; using Signaturen/Symbole in a regional library is the 3/4 step.",
+   "why": "On a library plan and in the real library children find the shelf with the right theme sign and read the lending rules: 'finden gezielt Medien (... zu bestimmten Themen), indem sie vorhandene Ordnungsprinzipien kennen und nutzen'; using Signaturen/Symbole in a regional library is the 3/4 step. D3/4.2.1.10: The child finds its way by the library plan and shelf signs and finds books by topic: using signatures, symbols and colour codes.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:book-profile": {
@@ -6955,9 +7017,13 @@
     {
      "id": "D1/2.3.2.7",
      "rel": "teaches"
+    },
+    {
+     "id": "D1/2.2.1.5",
+     "rel": "teaches"
     }
    ],
-   "why": "A Lesetagebuch on their own book (date, title, pages, what happened, what they like and wonder): both lines name the Lesetagebuch explicitly.",
+   "why": "A Lesetagebuch on their own book (date, title, pages, what happened, what they like and wonder): both lines name the Lesetagebuch explicitly. D1/2.2.1.5: The child chooses a book by what it likes and the five-finger test: choosing from what is on offer by its own reading interests.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:fairy-tale-features": {
@@ -7266,9 +7332,13 @@
     {
      "id": "D3/4.4.4.6",
      "rel": "teaches"
+    },
+    {
+     "id": "D3/4.3.2.11",
+     "rel": "teaches"
     }
    ],
-   "why": "A six-step checklist (capitals, punctuation, syllables, lengthen/derive, dictionary), correcting each error and naming the step, then one's own text: revising 'rechtschriftlich nach Fehlerschwerpunkten', correcting oneself, and revising 'mithilfe eines Wörterbuches'.",
+   "why": "A six-step checklist (capitals, punctuation, syllables, lengthen/derive, dictionary), correcting each error and naming the step, then one's own text: revising 'rechtschriftlich nach Fehlerschwerpunkten', correcting oneself, and revising 'mithilfe eines Wörterbuches'. D3/4.3.2.11: The child checks its own text with a checklist and corrects the spellings: spelling awareness in its own writing.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:prefixes-ver-vor": {
@@ -7294,9 +7364,13 @@
     {
      "id": "D3/4.2.4.1",
      "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.4.2",
+     "rel": "teaches"
     }
    ],
-   "why": "Placing the sections of a story on a Spannungskurve, finding the climax and writing the missing introduction: the structure 'Erzählsituation – Ereignis – Ausgang' with the event at the centre, and visualising the 'Handlungsverlauf in Erzählungen'.",
+   "why": "Placing the sections of a story on a Spannungskurve, finding the climax and writing the missing introduction: the structure 'Erzählsituation – Ereignis – Ausgang' with the event at the centre, and visualising the 'Handlungsverlauf in Erzählungen'. D3/4.2.4.2: The child places the events that set the plot going and the high point on a tension curve and uses it to plan its own story.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:revise-a-story": {
@@ -7308,9 +7382,17 @@
     {
      "id": "D3/4.3.3.2",
      "rel": "teaches"
+    },
+    {
+     "id": "D1/2.3.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.3.3.2",
+     "rel": "teaches"
     }
    ],
-   "why": "Checking another child's draft with a checklist and writing a tip; a Schreibkonferenz that praises first then gives tips, and the author decides what to change: giving concrete suggestions 'und heben dabei die Stärken ... hervor', and taking them up with a revision aim.",
+   "why": "Checking another child's draft with a checklist and writing a tip; a Schreibkonferenz that praises first then gives tips, and the author decides what to change: giving concrete suggestions 'und heben dabei die Stärken ... hervor', and taking them up with a revision aim. D1/2.3.3.1: In the writing conference the child gives helpful feedback that starts with what works in the text. D1/2.3.3.2: In the writing conference the child gives the author one concrete tip for the draft.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:final-copy": {
@@ -7322,9 +7404,13 @@
     {
      "id": "D3/4.3.1.4",
      "rel": "teaches"
+    },
+    {
+     "id": "D1/2.3.3.6",
+     "rel": "teaches"
     }
    ],
-   "why": "Reinschrift rules: margin, centred heading, indented paragraphs, neat writing: 'gestalten ihren fertigen Text ansprechend ... (z. B. indem sie Absätze schaffen ...)' and 'gestalten Texte zweckmäßig, übersichtlich'.",
+   "why": "Reinschrift rules: margin, centred heading, indented paragraphs, neat writing: 'gestalten ihren fertigen Text ansprechend ... (z. B. indem sie Absätze schaffen ...)' and 'gestalten Texte zweckmäßig, übersichtlich'. D1/2.3.3.6: The child writes a clean fair copy with title, margin and paragraphs, ready to be published.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:write-a-report": {
@@ -7372,9 +7458,17 @@
     {
      "id": "D3/4.4.2.1",
      "rel": "teaches"
+    },
+    {
+     "id": "D1/2.4.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.1.2.5",
+     "rel": "teaches"
     }
    ],
-   "why": "Comparing how a child tells about sports day ('äh', 'halt', 'und dann') with the written report and recasting spoken sentences in report language: 'beschreiben und vergleichen Aspekte konzeptioneller Mündlichkeit ... und konzeptioneller Schriftlichkeit'.",
+   "why": "Comparing how a child tells about sports day ('äh', 'halt', 'und dann') with the written report and recasting spoken sentences in report language: 'beschreiben und vergleichen Aspekte konzeptioneller Mündlichkeit ... und konzeptioneller Schriftlichkeit'. D1/2.4.2.1: The child sorts words one only says from words for a written text and rewrites spoken sentences: everyday versus school language in words and sentences. D3/4.1.2.5: The child tells spoken everyday words from written standard ones and rewrites spoken sentences in standard written German.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:prior-knowledge": {
@@ -7386,9 +7480,17 @@
     {
      "id": "D3/4.2.3.8",
      "rel": "teaches"
+    },
+    {
+     "id": "D1/2.2.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.2.4.2",
+     "rel": "teaches"
     }
    ],
-   "why": "Before reading: heading and pictures, a reading goal, what they think they know; after reading: checking what the text really says (KWL): 'benennen ihr Vorwissen ... und formulieren entsprechende Erwartungen und Fragen' and 'belegen am Text, ob ihre Erwartungen zutreffen ... welche Informationen für sie neu sind'.",
+   "why": "Before reading: heading and pictures, a reading goal, what they think they know; after reading: checking what the text really says (KWL): 'benennen ihr Vorwissen ... und formulieren entsprechende Erwartungen und Fragen' and 'belegen am Text, ob ihre Erwartungen zutreffen ... welche Informationen für sie neu sind'. D1/2.2.3.2: Before reading the child uses the title and pictures to set a goal and notes what it already knows about the topic. D1/2.2.4.2: After reading the child checks what the text says against what it noted it knew: comparing new information with prior knowledge.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:mark-key-words": {
@@ -7400,9 +7502,13 @@
     {
      "id": "D3/4.2.3.4",
      "rel": "teaches"
+    },
+    {
+     "id": "D1/2.2.3.5",
+     "rel": "teaches"
     }
    ],
-   "why": "Circling only the key words that answer the reading goal, finding the paragraph, underlining unknown words and explaining them at the margin: 'markieren beim Lesen Wörter ..., die zentrale Information enthalten, machen ggf. Randnotizen' and 'klären Wörter ..., die ihr Leseverständnis behindern'.",
+   "why": "Circling only the key words that answer the reading goal, finding the paragraph, underlining unknown words and explaining them at the margin: 'markieren beim Lesen Wörter ..., die zentrale Information enthalten, machen ggf. Randnotizen' and 'klären Wörter ..., die ihr Leseverständnis behindern'. D1/2.2.3.5: While reading the child marks the words it does not know and then clears them up.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:text-purposes": {
@@ -7424,9 +7530,13 @@
     {
      "id": "D3/4.2.3.9",
      "rel": "teaches"
+    },
+    {
+     "id": "D1/2.2.3.11",
+     "rel": "teaches"
     }
    ],
-   "why": "Six sources (children's encyclopedia, Sachbuch, children's search engine, magazine, radio, an expert) matched to questions with a reason, then a question looked up and the source named: choosing media by 'Eignung für sachliche Information' and using research strategies to find information.",
+   "why": "Six sources (children's encyclopedia, Sachbuch, children's search engine, magazine, radio, an expert) matched to questions with a reason, then a question looked up and the source named: choosing media by 'Eignung für sachliche Information' and using research strategies to find information. D1/2.2.3.11: The child chooses the source that answers a question (children's encyclopaedia, non-fiction book, timetable), looks the answer up and names the source.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:choose-a-book": {
@@ -7498,9 +7608,13 @@
     {
      "id": "D3/4.2.2.4",
      "rel": "teaches"
+    },
+    {
+     "id": "D3/4.1.2.2",
+     "rel": "teaches"
     }
    ],
-   "why": "Marking pauses, stress, rising voice and louder/softer, practising three times with a partner who ticks: 'zeigen beim geübten Lesevortrag ihr Verständnis durch gezielte Variation in Tempo, Lautstärke und sinnunterstützende Betonung' and feedback to others on reading.",
+   "why": "Marking pauses, stress, rising voice and louder/softer, practising three times with a partner who ticks: 'zeigen beim geübten Lesevortrag ihr Verständnis durch gezielte Variation in Tempo, Lautstärke und sinnunterstützende Betonung' and feedback to others on reading. D3/4.1.2.2: The child marks pauses, stressed words, rising voice and loud and soft in a text and practises it: volume, pace and melody when presenting.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:read-aloud-to-an-audience": {
@@ -7534,9 +7648,17 @@
     {
      "id": "D3/4.2.4.8",
      "rel": "teaches"
+    },
+    {
+     "id": "D1/2.1.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.2.4.8",
+     "rel": "teaches"
     }
    ],
-   "why": "Groups build Standbilder to short scenes, showing feelings with face and posture, and the audience says who is who, what they feel and what happens next: interpreting a role 'durch ... Körperhaltung, Gestik und Mimik', observers describing the effect, and a text turned into 'szenische Darstellung'.",
+   "why": "Groups build Standbilder to short scenes, showing feelings with face and posture, and the audience says who is who, what they feel and what happens next: interpreting a role 'durch ... Körperhaltung, Gestik und Mimik', observers describing the effect, and a text turned into 'szenische Darstellung'. D1/2.1.5.3: The child shows a scene with face and posture in a freeze frame: presenting a scene through gesture and mime. D1/2.2.4.8: The child turns a scene it has read into a freeze frame with a thought for each character: a scenic form of its reading impression.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:perform-a-play": {
@@ -7562,9 +7684,17 @@
     {
      "id": "D3/4.3.2.10",
      "rel": "teaches"
+    },
+    {
+     "id": "D1/2.1.4.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.1.4.7",
+     "rel": "teaches"
     }
    ],
-   "why": "On a learning map of six islands children rate themselves and write what they are proud of, what helped and what they still want to practise: 'bewerten ... ihren eigenen Lernstand, setzen sich aufgrund dieser Einschätzung selbst ... Ziele' and 'beschreiben Lernerfahrungen und Lernfortschritte'.",
+   "why": "On a learning map of six islands children rate themselves and write what they are proud of, what helped and what they still want to practise: 'bewerten ... ihren eigenen Lernstand, setzen sich aufgrund dieser Einschätzung selbst ... Ziele' and 'beschreiben Lernerfahrungen und Lernfortschritte'. D1/2.1.4.7: The learning map has the child mark what it can do well and what it still practises and tell others about it: judging its learning and naming its progress. D3/4.1.4.7: The child looks back on the year with a learning map against what it set out to learn and judges its success.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "1:be-seen-in-the-dark": {
@@ -8894,8 +9024,13 @@
    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
   },
   "1:story-or-information": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
+   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page. D1/2.4.1.1: The child tells a book that wants to entertain with a story from one that wants to inform, and says what shows it.",
+   "rows": [
+    {
+     "id": "D1/2.4.1.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:compare-two-characters": {
    "none": "not yet read against this curriculum",
@@ -8982,8 +9117,17 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
   },
   "2:check-spelling-in-a-dictionary": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
+   "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page. D1/2.3.2.8: The child finds the doubtful word in its own draft, looks it up and corrects it: spelling awareness in its own text. D1/2.4.4.5: The child finds a word in a beginners' dictionary by ABC order and guide words.",
+   "rows": [
+    {
+     "id": "D1/2.3.2.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.4.4.5",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:dictionary-and-glossary-meanings": {
    "none": "not yet read against this curriculum",
@@ -9026,8 +9170,13 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
   },
   "3:listen-for-main-idea": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
+   "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page. D3/4.1.1.2: The child listens to a text read aloud and states its main idea and key details: taking the essential information from it.",
+   "rows": [
+    {
+     "id": "D3/4.1.1.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:complete-sentences-with-detail": {
    "none": "not yet read against this curriculum",
@@ -9774,8 +9923,13 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
   },
   "K:rhyme-and-beat-in-poems": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page. D1/2.2.4.7: The child claps the beat of a poem and finds its rhymes: reading poems rhythmically.",
+   "rows": [
+    {
+     "id": "D1/2.2.4.7",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:story-reminds-me-of": {
    "none": "not yet read against this curriculum",
@@ -9998,8 +10152,13 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
   },
   "3:setting-shapes-plot": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page. D3/4.2.4.4: The child tells where a story happens and what happens because of the place: the meaning of places for the plot.",
+   "rows": [
+    {
+     "id": "D3/4.2.4.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:comic-web-page-audiobook": {
    "none": "not yet read against this curriculum",
@@ -10304,6 +10463,529 @@
   "3:respond-to-bullying": {
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
+  },
+  "2:unstressed-endings": {
+   "rows": [
+    {
+     "id": "D1/2.4.4.a.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D1/2.4.4.a.3: The child spells words ending in an unstressed -el, -er or -en syllable."
+  },
+  "3:compare-languages": {
+   "rows": [
+    {
+     "id": "D3/4.4.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D3/4.4.2.2: The child compares a word in German, English and the family language and describes what is alike and what differs."
+  },
+  "3:noun-staircase": {
+   "rows": [
+    {
+     "id": "D3/4.4.4.c.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D3/4.4.4.c.1: The Nomentreppe extends the noun with article and adjective (der rote Ball) to recognise the noun and its capital letter."
+  },
+  "1:advent-nikolaus": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU1/2.4.1.3: The child puts Advent, St Nicholas and Christmas in their order in December and matches customs to each festival: festivals placed in the course of the year."
+  },
+  "1:conifers": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU1/2.3.1.1: The child tells spruce, pine and fir apart by needles, cones and trunk and matches twig and cone to the tree with a picture key: native plants identified with picture-based keys."
+  },
+  "1:healthy-lunchbox": {
+   "rows": [
+    {
+     "id": "HSU1/2.2.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU1/2.2.1.4: The child sorts food into the food groups and packs a healthy snack box: food judged by its part in a balanced diet and the Pausenbrot put together accordingly."
+  },
+  "1:media-in-my-day": {
+   "rows": [
+    {
+     "id": "HSU1/2.1.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU1/2.1.2.1: The child sorts the media of its day into listening, reading on paper and screen and keeps a media diary: telling media apart and describing how it uses them."
+  },
+  "1:migrating-birds": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.3.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "HSU1/2.3.1.5: Which native birds leave in autumn and which stay, and why the migrants leave (no insects in winter), is a seasonal change in typical animal species."
+  },
+  "1:my-body-belongs-to-me": {
+   "rows": [
+    {
+     "id": "HSU1/2.2.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.2.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "HSU1/2.2.1.1: Naming the body with the right words and knowing that my body belongs to me is a positive relation to one's own body; saying no and telling a bad secret prepares claiming one's limits (HSU3/4.2.1.1)."
+  },
+  "1:our-town-places": {
+   "rows": [
+    {
+     "id": "HSU1/2.5.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "HSU1/2.5.2.1: The child matches the places of its town to what people do there and ticks which ones its own town has: how people use a familiar space."
+  },
+  "1:sow-and-plant": {
+   "rows": [
+    {
+     "id": "HSU1/2.6.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.6.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "HSU1/2.6.1.2: The child names spade, rake, watering can and trowel and what each does and keeps the rake rule: the function and safe use of simple tools; sowing radishes in order goes with it."
+  },
+  "1:winter-birds": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.3.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "HSU1/2.3.1.1: The child names the birds at the winter feeder from their marks with a picture key; good and bad winter food belongs to the seasonal life of the birds (HSU1/2.3.1.5)."
+  },
+  "2:expansion-test": {
+   "rows": [
+    {
+     "id": "D3/4.4.3.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D3/4.4.3.11: Making a sentence more exact with the Erweiterungsprobe (where, when, how) is the first of the operations on Satzglieder (erweitern) that Bavaria sets for 3/4."
+  },
+  "3:adjective-suffixes-ig-lich": {
+   "rows": [
+    {
+     "id": "D3/4.4.4.b.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.4.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.4.4.d.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D3/4.4.4.b.2: The Nachsilben -ig and -lich make adjectives from nouns (changing the word class, D3/4.4.3.2), and g or ch at the end is found by the two-syllable form (D3/4.4.4.d.2)."
+  },
+  "3:elfchen": {
+   "rows": [
+    {
+     "id": "D1/2.3.2.2",
+     "rel": "extends"
+    },
+    {
+     "id": "D3/4.2.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D1/2.3.2.2: Writing an Elfchen to a fixed plan continues the creative writing of poems in literary forms; checking a poem against the plan prepares naming the typical elements of poetic texts (D3/4.2.1.5)."
+  },
+  "K:animals-prepare-for-winter": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "HSU1/2.3.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Collecting stores, hibernating and flying south prepare the seasonal changes of animal species (HSU1/2.3.1.5) and how animals are adapted (HSU1/2.3.1.3)."
+  },
+  "K:caring-for-animals": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "HSU1/2.3.1.8: Choosing the gentle way to treat small animals and pets prepares dealing responsibly with pets, also for one's own protection."
+  },
+  "K:children-conference": {
+   "rows": [
+    {
+     "id": "HSU1/2.1.1.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "M1/2.4.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Voting with dots and keeping to the group decision prepares rules for decisions in the community (HSU1/2.1.1.3); counting the votes prepares collecting and comparing data (M1/2.4.1.1)."
+  },
+  "K:dictate-a-story": {
+   "rows": [
+    {
+     "id": "D1/2.1.2.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "D1/2.3.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling an experience and watching an adult write it down word for word prepares telling one's experiences (D1/2.1.2.1) and writing texts on themes that matter to the child (D1/2.3.2.1)."
+  },
+  "K:electricity-detectives": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.2.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "HSU3/4.3.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding what needs electricity and staying safe at sockets prepares the dangers and safety rules of electricity (HSU3/4.3.2.4) and its use for people (HSU3/4.3.2.3)."
+  },
+  "K:emergency-112": {
+   "rows": [
+    {
+     "id": "HSU3/4.2.1.i4",
+     "rel": "prepares"
+    },
+    {
+     "id": "HSU1/2.3.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Practising the 112 call (where, what, who) prepares making an emergency call (HSU3/4.2.1.i4); telling a fire as an emergency prepares the dangers of fire (HSU1/2.3.2.3)."
+  },
+  "K:festivals-of-the-world": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "HSU3/4.1.1.i5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Matching symbols to the festivals families celebrate prepares placing festivals in the year (HSU1/2.4.1.3) and comparing religious festivals of different cultures (HSU3/4.1.1.i5)."
+  },
+  "K:flashlight-shadows": {
+   "none": "no Bavarian HSU expectation of 1/2 or 3/4 names light and shadow",
+   "why": "I read HSU 1/2 and 3/4: Lernbereich 3 names materials, air, water, weather, fire and electricity; light appears only as an environmental factor of habitats (HSU3/4.3.1.3), not shadows."
+  },
+  "K:garden-minibeasts": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.i1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "HSU1/2.3.1.i1: Looking at garden minibeasts with a magnifier and counting their legs prepares the typical features (body form) of animal species of meadow and hedge."
+  },
+  "K:harvest-festival": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "HSU1/2.4.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Sorting harvest foods by where they grew prepares matching fruit and vegetables to their time of ripening (HSU1/2.3.1.6); what Erntedank celebrates prepares festivals in the year (HSU1/2.4.1.3)."
+  },
+  "K:kita-garden": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "HSU1/2.3.1.5: Sowing in the Kita bed, keeping a watering calendar and watching the plant grow prepares observing and documenting how plants change."
+  },
+  "K:kita-group-rules": {
+   "rows": [
+    {
+     "id": "HSU1/2.1.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "HSU1/2.1.1.3: Telling the group rules for each moment of the day, a rule from its breaking, and agreeing on a new rule prepares the meaning of rules for living together."
+  },
+  "K:listening-to-noises": {
+   "rows": [
+    {
+     "id": "D1/2.1.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D1/2.1.1.1: Listening closely to everyday noises and their order prepares directing one's attention to what is heard and to good listening conditions."
+  },
+  "K:long-and-short-words": {
+   "rows": [
+    {
+     "id": "D1/2.4.4.a.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D1/2.4.4.a.1: Clapping the syllables of two or three words and telling the longer word prepares speaking syllable by syllable when writing."
+  },
+  "K:our-tree-through-the-year": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "HSU1/2.3.1.5: Visiting one tree in every season and matching a tree picture to its season prepares observing and documenting the seasonal changes of plants."
+  },
+  "K:print-around-us": {
+   "rows": [
+    {
+     "id": "D1/2.2.3.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "D1/2.3.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling signs, packages and letters by what they are for prepares using the form of a text to know its kind (D1/2.2.3.2); the scribbled shopping list prepares writing for a purpose (D1/2.3.2.1)."
+  },
+  "K:repair-not-throw-away": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.2.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "HSU1/2.6.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Mending instead of throwing away prepares reducing waste (HSU1/2.3.2.2); matching broken things to needle, tape, pump or screwdriver prepares the function of tools (HSU1/2.6.1.2)."
+  },
+  "K:school-way-practice": {
+   "rows": [
+    {
+     "id": "HSU1/2.5.3.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "HSU1/2.5.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Practising the school way and the safe places to cross prepares using the ways around home and school safely (HSU1/2.5.3.2) and the traffic rules (HSU1/2.5.3.3)."
+  },
+  "K:shared-meal": {
+   "rows": [
+    {
+     "id": "HSU1/2.2.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "HSU1/2.2.1.4: Making a sandwich in order for a shared meal prepares putting together one's Pausenbrot; laying the table goes with it."
+  },
+  "K:tooth-brushing": {
+   "rows": [
+    {
+     "id": "HSU1/2.2.1.i4",
+     "rel": "prepares"
+    },
+    {
+     "id": "HSU1/2.2.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The steps of brushing teeth and snacks good for teeth prepare teeth and dental health (HSU1/2.2.1.i4) and caring for one's body (HSU1/2.2.1.3)."
+  },
+  "P:advent-wreath-count": {
+   "rows": [
+    {
+     "id": "M1/2.1.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M1/2.1.1.5: Counting the burning candles (1 to 4), matching a die and saying one more prepares determining and comparing numbers of things."
+  },
+  "P:baking-steps": {
+   "none": "no Bavarian HSU or Mathematik expectation of 1/2 names following the steps of a recipe",
+   "why": "I read HSU 1/2 (Lernbereiche 2 and 6) and Mathematik 1/2: food is judged for health and tools are named, but ordering the steps of baking is not an expectation; counting the biscuits is below the band."
+  },
+  "P:be-seen": {
+   "rows": [
+    {
+     "id": "HSU1/2.5.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "HSU1/2.5.3.3: Who a driver sees better in the dark and what helps to be seen prepares the safety measures the expectation names (light clothes, reflectors)."
+  },
+  "P:boot-pairs": {
+   "none": "finding the two boots of a pair by colour, pattern and marks is visual comparison that no Bavarian expectation names",
+   "why": "I read Mathematik 1/2 (Lernbereiche 1, 2 and 4): sorting is of shapes and solids by their properties, not of pictures by colour and pattern."
+  },
+  "P:carnival-mask-mirror": {
+   "rows": [
+    {
+     "id": "M1/2.2.3.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "M1/2.2.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding the mirror half of a mask and colouring the other half the same way prepares describing and making axially symmetric figures (M1/2.2.3.2, M1/2.2.3.3)."
+  },
+  "P:carnival-word-cards": {
+   "rows": [
+    {
+     "id": "D1/2.4.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D1/2.4.3.7: Naming the things of Fasching with their article (die Maske, der Umhang) prepares finding nouns by putting the article in front."
+  },
+  "P:caterpillar-to-butterfly": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.i1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "HSU1/2.3.1.i1: Putting the life cycle of a butterfly in order and saying what a caterpillar eats prepares the typical features and diet of meadow animals."
+  },
+  "P:dressing-order": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "HSU1/2.3.3.4: Choosing clothes for cold weather prepares using one's knowledge of the weather to behave fittingly; the dressing order is everyday Kita learning."
+  },
+  "P:easter-egg-patterns": {
+   "rows": [
+    {
+     "id": "M1/2.2.4.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M1/2.2.4.2: Continuing AB, ABC, AAB and ABB patterns on eggs and designing one's own prepares describing and continuing the regularities of patterns."
+  },
+  "P:fire-brigade-kit": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.2.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "HSU1/2.6.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "That fire is for adults and 112 calls help prepares the dangers of fire (HSU1/2.3.2.3); sorting tools to the fire brigade, the bakery and the doctor prepares known jobs (HSU1/2.6.1.3)."
+  },
+  "P:forest-bingo": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.1.i1",
+     "rel": "prepares"
+    },
+    {
+     "id": "HSU1/2.3.1.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding cone, oak leaf, moss and beetle on a forest day prepares the variety of species in the forest (HSU3/4.3.1.i1); mushrooms are only looked at (HSU1/2.3.1.9)."
+  },
+  "P:harvest-table-count": {
+   "rows": [
+    {
+     "id": "M1/2.1.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M1/2.1.1.5: Counting up to five things of one kind and telling which basket holds more prepares determining and comparing numbers."
+  },
+  "P:lantern-patterns": {
+   "rows": [
+    {
+     "id": "M1/2.2.4.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M1/2.2.4.2: Continuing lantern patterns by naming what comes next and making one's own prepares describing and continuing regularities in patterns."
+  },
+  "P:saint-martin-story": {
+   "rows": [
+    {
+     "id": "D1/2.2.4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "D1/2.1.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Putting three to five pictures of the Saint Martin legend in order and retelling it prepares ordering pictures to show the sequence of a story (D1/2.2.4.1) and telling (D1/2.1.2.1)."
+  },
+  "P:snow-tracks": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "HSU1/2.3.1.1: Telling bird, hare, fox, cat and deer from the shape of their prints prepares identifying native animals with picture-based keys."
   }
  }
 }

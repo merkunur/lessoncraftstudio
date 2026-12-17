@@ -500,9 +500,13 @@
     {
      "id": "BG.7.4.2",
      "rel": "teaches"
+    },
+    {
+     "id": "BG.7.4.4",
+     "rel": "teaches"
     }
    ],
-   "why": "A class vote in which each child votes once and the votes are counted is a group decision and collecting the group's answers."
+   "why": "A class vote in which each child votes once and the votes are counted is a group decision and collecting the group's answers. BG.7.4.4: The group votes on a question the children care about, counts together and acts on the result."
   },
   "K:patterns": {
    "rows": [
@@ -603,9 +607,13 @@
     {
      "id": "BG.4.1.1",
      "rel": "teaches"
+    },
+    {
+     "id": "BG.3.7.1",
+     "rel": "teaches"
     }
    ],
-   "why": "A self-portrait with my favourite things and things I can do strengthens the self-image and prepares writing about oneself."
+   "why": "A self-portrait with my favourite things and things I can do strengthens the self-image and prepares writing about oneself. BG.3.7.1: The child draws and tells about itself and what it likes in an Ich-Buch: liking oneself and one's body."
   },
   "K:speak-clearly": {
    "rows": [
@@ -792,9 +800,13 @@
     {
      "id": "BG.8.5.1",
      "rel": "teaches"
+    },
+    {
+     "id": "BG.8.3.5",
+     "rel": "teaches"
     }
    ],
-   "why": "Looking up an answer and drawing it for the class digital book is using digital media creatively and documenting what was found."
+   "why": "Looking up an answer and drawing it for the class digital book is using digital media creatively and documenting what was found. BG.8.3.5: The children draw what they found out about a class question for the class book: documenting results."
   },
   "K:class-research-plan": {
    "rows": [
@@ -1021,9 +1033,13 @@
     {
      "id": "BG.6.3.3",
      "rel": "teaches"
+    },
+    {
+     "id": "BG.6.2.3",
+     "rel": "teaches"
     }
    ],
-   "why": "Getting to know family traditions such as a birthday, Thanksgiving, Diwali and Lunar New Year is getting to know different festivals and customs."
+   "why": "Getting to know family traditions such as a birthday, Thanksgiving, Diwali and Lunar New Year is getting to know different festivals and customs. BG.6.2.3: The child shows a tradition of its own family next to those of others: bringing in and explaining what matters at home."
   },
   "K:community-helpers": {
    "rows": [
@@ -1242,9 +1258,13 @@
     {
      "id": "BG.8.2.2",
      "rel": "teaches"
+    },
+    {
+     "id": "BG.8.5.3",
+     "rel": "teaches"
     }
    ],
-   "why": "Guessing, then testing, what a magnet pulls is an experiment with a hypothesis checked."
+   "why": "Guessing, then testing, what a magnet pulls is an experiment with a hypothesis checked. BG.8.5.3: The child guesses what a magnet pulls, tests it and finds that not everything shiny is pulled: questioning an assumption and forming its own idea."
   },
   "K:push-pull": {
    "rows": [
@@ -1264,9 +1284,13 @@
     {
      "id": "BG.8.2.2",
      "rel": "teaches"
+    },
+    {
+     "id": "BG.7.2.5",
+     "rel": "teaches"
     }
    ],
-   "why": "Comparing a gentle and a hard push finds an if-then relation by trying."
+   "why": "Comparing a gentle and a hard push finds an if-then relation by trying. BG.7.2.5: The child compares a gentle and a hard push and sees the ball roll farther: experiencing distance and speed."
   },
   "K:change-direction": {
    "rows": [
@@ -1690,6 +1714,362 @@
     }
    ],
    "why": "Naming a place's land, water and weather prepares knowing landscapes in nature."
+  },
+  "K:bilingual-cards": {
+   "rows": [
+    {
+     "id": "BG.1.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.1.1.4: The children make and use bilingual picture word cards for the word wall: multilingual material."
+  },
+  "K:shared-meal": {
+   "rows": [
+    {
+     "id": "BG.3.6.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.3.6.2: The children put the steps of making a sandwich in order and lay the table for a shared meal: taking part in preparing and presenting it."
+  },
+  "K:children-conference": {
+   "rows": [
+    {
+     "id": "BG.4.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "BG.4.6.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.4.6.1: The children take part in a children's conference, vote with dots and keep to what the group decided. BG.4.6.2: The dot chart records the votes and the result for all to see, so the decision is transparent."
+  },
+  "K:calm-down": {
+   "rows": [
+    {
+     "id": "BG.6.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.6.5.1: The child uses a calm-down tool and asks for a break: finding rest and quiet for itself."
+  },
+  "P:advent-wreath-count": {
+   "rows": [
+    {
+     "id": "BG.7.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.7.1.4: The children count the Advent candles of the story and play a die game drawing as many flames as the die shows: numbers in a game and a story."
+  },
+  "1:measure-length-units": {
+   "rows": [
+    {
+     "id": "BG.7.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "BG.7.2.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.7.2.2: The child measures lengths with building blocks laid end to end: everyday material as a measuring instrument. BG.7.2.9: A length becomes a number of equal blocks, and three objects are compared and ordered by it: quantities built from units."
+  },
+  "K:build-towers-bridges": {
+   "rows": [
+    {
+     "id": "BG.7.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.7.3.4: The children build a tower and a bridge, test what makes them stand and draw how they built them."
+  },
+  "K:kita-garden": {
+   "rows": [
+    {
+     "id": "BG.9.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.9.1.1: The children sow seeds in the Kita bed and keep a watering calendar: tending a natural garden."
+  },
+  "P:forest-bingo": {
+   "rows": [
+    {
+     "id": "BG.9.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.9.1.2: On a forest day the children look for and tick what lives in the forest and keep a tally: getting to know the forest."
+  },
+  "K:electricity-detectives": {
+   "rows": [
+    {
+     "id": "BG.9.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.9.2.4: The children find what needs electricity and what works without it and how to save it: electricity detectives."
+  },
+  "K:repair-not-throw-away": {
+   "rows": [
+    {
+     "id": "BG.9.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.9.3.2: The children match broken things to what mends them and make something new out of something old: repair and upcycling."
+  },
+  "K:flashlight-shadows": {
+   "rows": [
+    {
+     "id": "BG.10.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.10.1.3: The children make shadows with a torch and a toy and change their size: experimenting with light and shadow images."
+  },
+  "K:animals-prepare-for-winter": {
+   "rows": [
+    {
+     "id": "BG.8.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.8.1.1: The children find out how native animals get through the winter: perceiving processes in nature (animals, seasons)."
+  },
+  "K:caring-for-animals": {
+   "rows": [
+    {
+     "id": "BG.9.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.9.3.3: Treating small animals gently and caring for a group animal or plant is a respectful way with animals and plants."
+  },
+  "K:dictate-a-story": {
+   "rows": [
+    {
+     "id": "BG.1.6.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "BG.1.6.2: An adult writes the child's story word for word and reads it back: the child's words are taken up and carried on."
+  },
+  "K:emergency-112": {
+   "rows": [
+    {
+     "id": "BG.3.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.3.4.1: Telling an emergency from a small problem and practising the 112 call is learning accident prevention and first aid through play."
+  },
+  "K:festivals-of-the-world": {
+   "rows": [
+    {
+     "id": "BG.6.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "BG.4.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.6.3.3: Matching the symbols of festivals families celebrate and telling of one's own is getting to know different festivals and customs."
+  },
+  "K:garden-minibeasts": {
+   "rows": [
+    {
+     "id": "BG.9.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "BG.8.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "BG.9.5.1: Looking at small garden animals with a magnifier and counting their legs is observing with magnifiers."
+  },
+  "K:harvest-festival": {
+   "rows": [
+    {
+     "id": "BG.6.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "BG.9.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "BG.6.3.3: What Erntedank celebrates is getting to know the festival the plan names; sorting harvest foods prepares the cycle of sowing and harvest."
+  },
+  "K:kita-group-rules": {
+   "rows": [
+    {
+     "id": "BG.4.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "BG.6.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.4.5.1: Telling the agreed rules for the moments of the day and agreeing on a new one is developing group rules together."
+  },
+  "K:listening-to-noises": {
+   "rows": [
+    {
+     "id": "BG.5.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.5.1.2: Listening to everyday noises and telling what makes them is guessing noises, as the plan names it."
+  },
+  "K:our-tree-through-the-year": {
+   "rows": [
+    {
+     "id": "BG.8.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.8.1.3: Visiting the same tree in every season and drawing it is the long-term observation of a tree the plan names."
+  },
+  "K:school-way-practice": {
+   "rows": [
+    {
+     "id": "BG.3.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.3.4.1: Practising the school way and the safe crossing is learning accident prevention."
+  },
+  "K:tooth-brushing": {
+   "rows": [
+    {
+     "id": "BG.3.5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.3.5.4: Brushing teeth morning and evening for a week is a health habit of body hygiene built by routine."
+  },
+  "P:baking-steps": {
+   "rows": [
+    {
+     "id": "BG.3.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "BG.8.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "BG.3.6.2: Putting the steps of baking biscuits in order is taking part in preparing food; it prepares using the kitchen as a laboratory."
+  },
+  "P:be-seen": {
+   "rows": [
+    {
+     "id": "BG.3.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.3.4.1: Knowing what helps to be seen in the dark is accident prevention."
+  },
+  "P:carnival-mask-mirror": {
+   "rows": [
+    {
+     "id": "BG.7.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.7.3.3: Finding the mirror half of a mask and colouring the other half is trying out how shapes are mirrored."
+  },
+  "P:carnival-word-cards": {
+   "rows": [
+    {
+     "id": "BG.6.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "BG.6.3.3: Telling the things of Fasching from those of other festivals prepares getting to know different festivals."
+  },
+  "P:caterpillar-to-butterfly": {
+   "rows": [
+    {
+     "id": "BG.8.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "BG.9.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "BG.8.1.1: Putting the life cycle of a butterfly in order is perceiving processes in nature; it prepares natural life cycles."
+  },
+  "P:dressing-order": {
+   "rows": [
+    {
+     "id": "BG.3.5.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "BG.3.5.4: Dressing in a working order and choosing clothes for the cold prepares health habits built by routine."
+  },
+  "P:easter-egg-patterns": {
+   "rows": [
+    {
+     "id": "BG.7.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.7.5.1: Continuing patterns on Easter eggs and inventing one's own is discovering, continuing and inventing patterns."
+  },
+  "P:fire-brigade-kit": {
+   "rows": [
+    {
+     "id": "BG.3.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.3.4.1: That fire is for adults and 112 calls help is accident prevention."
+  },
+  "P:harvest-table-count": {
+   "rows": [
+    {
+     "id": "BG.7.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.7.1.1: Counting things on the harvest table and telling which basket holds more is counting and comparing amounts."
+  },
+  "P:lantern-patterns": {
+   "rows": [
+    {
+     "id": "BG.7.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.7.5.1: Continuing lantern patterns and making one's own is continuing and inventing patterns."
+  },
+  "P:saint-martin-story": {
+   "rows": [
+    {
+     "id": "BG.6.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "BG.6.3.3: Retelling the legend of Saint Martin prepares knowing the festival and its meaning."
+  },
+  "P:snow-tracks": {
+   "rows": [
+    {
+     "id": "BG.8.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.8.1.1: Telling who left a track in the snow is perceiving animals in nature."
   }
  }
 }

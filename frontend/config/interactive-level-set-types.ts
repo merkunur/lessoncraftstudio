@@ -142,7 +142,7 @@ export const LEVEL_SET_PRINT_ONLY_VARIATIONS: Readonly<Record<string, readonly s
   rounding: ['g3648'],   // Stage E-2 SV (2026-11-26): k727, g1676, g1677, g2637, g3647-g3652 (Swedish Year pages; PDF only)
   'sound-boxes': ['g1723', 'k729', 'k732', 'k878', 'k892', 'k916'],   // Stage F-3 SV-A (yfb, 2026-11-29): Swedish F and åk 1 svenska Level Set, print only
   articles: ['g2639'],   // Stage F-3 DE-2a (yfd, 2026-11-30): German Klasse 2 Deutsch Level Set, print only
-  calendar: ['g1755', 'g1766', 'g1775', 'k886'],   // German Sachunterricht SU-1 (Klasse 1), PDF only; g1775 Advent, Lucia and Christmas (Swedish NOSO-1, 2026-12-10)
+  calendar: ['g1755', 'g1766', 'g1775', 'g1956', 'k886'],   // German Sachunterricht SU-1 (Klasse 1), PDF only; g1775 Advent, Lucia and Christmas (Swedish NOSO-1, 2026-12-10)
   'picture-writing': ['g3745', 'g3750', 'g3756'],   // Swedish svenska åk 3 SV-3a (Level Set yfq), PDF only
   pronouns: ['k847', 'g3962'],   // English Texas batch TX4 (2026-12-15, Level Set ych): ELAR pages, PDF only
 };

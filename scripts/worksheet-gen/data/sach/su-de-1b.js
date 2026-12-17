@@ -14,11 +14,11 @@
 // The rhyme every German forest school teaches: "Die Fichte sticht, die Tanne nicht." Tannenzapfen stand upright and
 // fall apart on the tree (a whole cone found on the ground is almost always a Fichtenzapfen).
 const NADEL = [
-  { id: 'fichte', de: 'Fichte', baum: { pic: 'tree/spruce', de: 'Fichte' }, zweig: { slot: 'fichtenzweig', de: 'Fichtenzweig' }, zapfen: { art: 'grankotte', de: 'Fichtenzapfen' },
+  { id: 'fichte', de: 'Fichte', baum: { pic: 'tree/spruce', de: 'Fichte' }, zweig: { art: 'fichtenzweig', de: 'Fichtenzweig' }, zapfen: { art: 'grankotte', de: 'Fichtenzapfen' },
     raetsel: ['Meine Nadeln sind kurz und spitz. Sie stechen.', 'Meine Zapfen hängen nach unten.'] },
   { id: 'kiefer', de: 'Kiefer', baum: { art: 'tall', de: 'Kiefer' }, zweig: { art: 'tallkvist', de: 'Kiefernzweig' }, zapfen: { pic: 'camping/pinecone', de: 'Kiefernzapfen' },
     raetsel: ['Meine Nadeln sind lang und wachsen immer zu zweit.', 'Mein Stamm ist oben rötlich, unten sind keine Äste.'] },
-  { id: 'tanne', de: 'Tanne', baum: { slot: 'tanne', de: 'Tanne' }, zweig: { slot: 'tannenzweig', de: 'Tannenzweig' }, zapfen: { slot: 'tannenzapfen', de: 'Tannenzapfen' },
+  { id: 'tanne', de: 'Tanne', baum: { art: 'tanne', de: 'Tanne' }, zweig: { art: 'tannenzweig', de: 'Tannenzweig' }, zapfen: { art: 'tannenzapfen', de: 'Tannenzapfen' },
     raetsel: ['Meine Zapfen stehen aufrecht auf dem Zweig.', 'Meine Nadeln sind weich und haben unten zwei weiße Streifen.'] },
 ];
 
@@ -28,8 +28,8 @@ const NADEL = [
 const ZUG = [
   { id: 'storch', f: { pic: 'birds 2/stork', de: 'Storch' }, fort: true },
   { id: 'schwalbe', f: { pic: 'birds 2/swallow', de: 'Schwalbe' }, fort: true },
-  { id: 'kuckuck', f: { slot: 'kuckuck', de: 'Kuckuck' }, fort: true },
-  { id: 'kranich', f: { slot: 'kranich', de: 'Kranich' }, fort: true },
+  { id: 'kuckuck', f: { art: 'kuckuck', de: 'Kuckuck' }, fort: true },
+  { id: 'kranich', f: { art: 'kranich', de: 'Kranich' }, fort: true },
   { id: 'amsel', f: { art: 'amsel', de: 'Amsel' }, fort: false },
   { id: 'blaumeise', f: { art: 'meise', de: 'Blaumeise' }, fort: false },
   { id: 'spatz', f: { pic: 'birds 2/sparrow', de: 'Spatz' }, fort: false },
@@ -46,7 +46,7 @@ const ZUG_WARUM = [
 // The numbers are part of the drawing: the slot names say where each number stands.
 // The one drawing of the page (operator decision 2026-12-16): a girl in a swimsuit and a boy in swim trunks, from the
 // front; the numbers stand only at parts the drawing shows (no drawing of unclothed children, ever).
-const KOERPER1 = { slot: 'koerper-badekleidung', de: 'Mädchen im Badeanzug und Junge in Badehose, von vorn, Zahlen 1 bis 6 an Kopf, Schulter, Arm, Hand, Knie, Fuß' };
+const KOERPER1 = { art: 'koerper-badekleidung', de: 'Mädchen im Badeanzug und Junge in Badehose, von vorn, Zahlen 1 bis 6 an Kopf, Schulter, Arm, Hand, Knie, Fuß' };
 const KOERPER1_WORTE = ['Kopf', 'Schulter', 'Arm', 'Hand', 'Knie', 'Fuß']; // number = index + 1
 // «Was die Badekleidung bedeckt, ist privat»: the words under the swimwear (ticked) and words that are not
 const KOERPER_PRIVAT = { ja: ['Po', 'Penis', 'Vulva', 'Hoden'], nein: ['Nase', 'Ohr', 'Ellbogen', 'Zeh'] };
@@ -91,10 +91,10 @@ const COLA = { id: 'cola', f: { pic: 'At the Supermarket/soda', de: 'Cola' } };
 
 /* ---------------------------------------------------------------- G1-955 Säen und pflanzen */
 const GERAETE = [
-  { id: 'spaten', f: { slot: 'spaten', de: 'Spaten' }, zweck: 'gräbt die Erde um' }, // the library shovels are pointed (US); a German Spaten has a straight blade
+  { id: 'spaten', f: { art: 'spaten', de: 'Spaten' }, zweck: 'gräbt die Erde um' }, // the library shovels are pointed (US); a German Spaten has a straight blade
   { id: 'harke', f: { pic: 'around the house/rake', de: 'Harke' }, zweck: 'macht die Erde glatt (in Bayern sagt man: der Rechen)' },
   { id: 'giesskanne', f: { pic: 'around the house/watering_can', de: 'Gießkanne' }, zweck: 'bringt Wasser' },
-  { id: 'pflanzkelle', f: { slot: 'pflanzkelle', de: 'Pflanzkelle' }, zweck: 'gräbt ein kleines Pflanzloch' },
+  { id: 'pflanzkelle', f: { art: 'pflanzkelle', de: 'Pflanzkelle' }, zweck: 'gräbt ein kleines Pflanzloch' },
   { id: 'handschuhe', f: { pic: 'hospital/gloves', de: 'Handschuhe' }, zweck: 'schützen die Hände' },
 ];
 // the four steps of sowing radishes (drawings in code of batch DE-SU-A, su-de-k-art.js sow) and the harvest
@@ -124,7 +124,7 @@ const BRAEUCHE = [
   { id: 'kranz', f: { svg: 'kranz-4', de: 'Adventskranz' }, de: 'jeden Sonntag eine Kerze mehr am Kranz anzünden', fest: 'Advent' },
   { id: 'kalender', f: { svg: 'kalender', de: 'Adventskalender' }, de: 'jeden Tag ein Türchen am Kalender öffnen', fest: 'Advent' },
   { id: 'stiefel', f: { pic: 'clothing/boots', de: 'Stiefel' }, de: 'die Stiefel putzen und vor die Tür stellen', fest: 'Nikolaus' },
-  { id: 'nikolaus', f: { slot: 'stiefel-mit-nuessen', de: 'Stiefel mit Nüssen und Mandarinen' }, de: 'Nüsse und Mandarinen im Stiefel finden', fest: 'Nikolaus' },
+  { id: 'nikolaus', f: { art: 'stiefel-mit-nuessen', de: 'Stiefel mit Nüssen und Mandarinen' }, de: 'Nüsse und Mandarinen im Stiefel finden', fest: 'Nikolaus' },
   { id: 'krippe', f: { pic: 'christmas/nativity', de: 'Krippe' }, de: 'das Christkind in die Krippe legen', fest: 'Weihnachten' },
   { id: 'geschenk', f: { pic: 'christmas/present', de: 'Geschenk' }, de: 'Geschenke unter dem Christbaum auspacken', fest: 'Weihnachten' },
 ];
@@ -141,7 +141,7 @@ const FUTTERVOGEL = [
 // winter food: what the NABU recommends and what makes birds ill
 const FUTTER = [
   { id: 'apfel', f: { pic: 'fruits/apple', de: 'Apfel' }, gut: true },
-  { id: 'sonnenblume', f: { slot: 'sonnenblumenkerne', de: 'Sonnenblumenkerne' }, gut: true }, // a bowl of seeds (the library sunflower is a flower in bloom)
+  { id: 'sonnenblume', f: { art: 'sonnenblumenkerne', de: 'Sonnenblumenkerne' }, gut: true }, // a bowl of seeds (the library sunflower is a flower in bloom)
   { id: 'chips', f: { pic: 'At the Supermarket/potato_chips', de: 'Kartoffelchips' }, gut: false }, // salted: «nichts Salziges»
   { id: 'schokolade', f: { pic: 'desserts and sweets/chocolate_bar', de: 'Schokolade' }, gut: false },
   { id: 'brot', f: { pic: 'bakery/bread', de: 'Brot' }, gut: false },
@@ -154,10 +154,10 @@ const FUTTER = [
 const MEDIEN_COLS = ['zum Hören', 'zum Lesen auf Papier', 'mit Bildschirm'];
 const MEDIEN = [
   { id: 'hoerspiel', f: { art: 'hoerspiel', de: 'Hörspiel' }, k: 0 },
-  { id: 'radio', f: { slot: 'radio', de: 'Radio' }, k: 0 }, // not «Musik mit Kopfhörer»: headphones hang on a tablet as often (two answers)
+  { id: 'radio', f: { art: 'radio', de: 'Radio' }, k: 0 }, // not «Musik mit Kopfhörer»: headphones hang on a tablet as often (two answers)
   { id: 'buch', f: { pic: 'classroom/book', de: 'Buch' }, k: 1 },
   { id: 'brief', f: { pic: 'post office/letter', de: 'Brief' }, k: 1 },
-  { id: 'zeitschrift', f: { slot: 'kinderzeitschrift', de: 'Kinderzeitschrift' }, k: 1 }, // not «Landkarte»: a map on a phone is a screen
+  { id: 'zeitschrift', f: { art: 'kinderzeitschrift', de: 'Kinderzeitschrift' }, k: 1 }, // not «Landkarte»: a map on a phone is a screen
   { id: 'fernseher', f: { pic: 'around the house/television', de: 'Fernseher' }, k: 2 },
   { id: 'tablet', f: { pic: 'classroom/tablet', de: 'Tablet' }, k: 2 },
   { id: 'computer', f: { pic: 'classroom/computer', de: 'Computer' }, k: 2 },
@@ -177,7 +177,7 @@ const ORTE = [
   { id: 'bahnhof', f: { pic: 'vehicles/train', de: 'Bahnhof' }, tun: 'Hier steige ich in den Zug.' },
   { id: 'baeckerei', f: { pic: 'bakery/bun', de: 'Bäckerei' }, tun: 'Hier kaufe ich Brötchen.' },
   { id: 'wald', f: { art: 'wald', de: 'Wald' }, tun: 'Hier gehe ich spazieren und sehe Tiere.' },
-  { id: 'post', f: { slot: 'postfiliale', de: 'Post' }, tun: 'Hier schicke ich einen Brief ab.' }, // the library post office carries an English sign
+  { id: 'post', f: { art: 'postfiliale', de: 'Post' }, tun: 'Hier schicke ich einen Brief ab.' }, // the library post office carries an English sign
   { id: 'haltestelle', f: { art: 'haltestelle-richtig', de: 'Haltestelle' }, tun: 'Hier warte ich auf den Bus.' },
 ];
 

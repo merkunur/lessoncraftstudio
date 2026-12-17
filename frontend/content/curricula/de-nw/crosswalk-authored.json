@@ -800,9 +800,13 @@
     {
      "id": "M.1.1.s4",
      "rel": "teaches"
+    },
+    {
+     "id": "M.1.1.s5",
+     "rel": "teaches"
     }
    ],
-   "why": "'stellen Zahlen im Zahlenraum bis 100 unter Anwendung der Struktur des Zehnersystems dar (Prinzip der Bündelung, Stellenwertschreibweise)' with rods and cubes, changing between material picture and numeral.",
+   "why": "'stellen Zahlen im Zahlenraum bis 100 unter Anwendung der Struktur des Zehnersystems dar (Prinzip der Bündelung, Stellenwertschreibweise)' with rods and cubes, changing between material picture and numeral. M.1.1.s5: The child reads quantities to 100 from tens rods and ones: using the structure of the representation to count a set.",
    "review": "author-all"
   },
   "1:number-words": {
@@ -1777,14 +1781,14 @@
    "rows": [
     {
      "id": "M.4.1.k1",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "M.4.1.g2",
      "rel": "teaches"
     }
    ],
-   "why": "Building and reading bar graphs and pictographs with a scale: 'stellen Daten und Häufigkeiten in Diagrammen und Tabellen dar', 'entnehmen ... Diagrammen ... Daten'. [pages-review de.review.json, M.4.1.k1 prepares] Die Kinder lesen Säulen- und Bilddiagramme nur ab (dafür passt Erwartung 4); selbst dargestellt werden Daten in dieser Stunde nicht.",
+   "why": "Building and reading bar graphs and pictographs with a scale: 'stellen Daten und Häufigkeiten in Diagrammen und Tabellen dar', 'entnehmen ... Diagrammen ... Daten'. [pages-review de.review.json, M.4.1.k1 prepares] Die Kinder lesen Säulen- und Bilddiagramme nur ab (dafür passt Erwartung 4); selbst dargestellt werden Daten in dieser Stunde nicht. M.4.1.k1: The child builds scaled bar graphs and pictographs from data: representing data and frequencies in diagrams.",
    "review": "author-all",
    "was": {
     "rows": [
@@ -2387,14 +2391,14 @@
    "rows": [
     {
      "id": "D.3.1.s2",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "D.3.1.s3",
      "rel": "prepares"
     }
    ],
-   "why": "'identifizieren vertraute Wörter auf einen Blick (Sichtwortschatz)' is the school target; before school it is preparation.",
+   "why": "'identifizieren vertraute Wörter auf einen Blick (Sichtwortschatz)' is the school target; before school it is preparation. D.3.1.s2: In de1-erste-buchstaben the child reads frequent words at a glance, alone and in sentences, and finds them among look-alikes.",
    "review": "author-all"
   },
   "K:word-sentence-tracing": {
@@ -4063,14 +4067,14 @@
     },
     {
      "id": "D.1.1.s3",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "D.4.1.s1",
      "rel": "prepares"
     }
    ],
-   "why": "'benennen ... eigene Gefühle', 'beschreiben eigene Gefühle auch unterstützt durch visuelle Hilfsmittel (Symbole)' and 'deuten Mimik': face and feeling-word sheets come before all three.",
+   "why": "'benennen ... eigene Gefühle', 'beschreiben eigene Gefühle auch unterstützt durch visuelle Hilfsmittel (Symbole)' and 'deuten Mimik': face and feeling-word sheets come before all three. D.1.1.s3: In su1-wir-sind-eine-klasse the child matches feeling faces to feeling words and names how it feels with the face symbols.",
    "review": "author-all"
   },
   "K:measurable-attributes": {
@@ -4233,9 +4237,13 @@
     {
      "id": "D.3.2.g3",
      "rel": "teaches"
+    },
+    {
+     "id": "D.3.1.g3",
+     "rel": "teaches"
     }
    ],
-   "why": "Subheadings for paragraphs, key words underlined, five keywords, retelling to a partner: 'Sinnabschnitte einteilen und benennen, Wichtiges unterstreichen, Notizen machen' and 'zusammenfassen, ... Austausch mit anderen über das Gelesene'.",
+   "why": "Subheadings for paragraphs, key words underlined, five keywords, retelling to a partner: 'Sinnabschnitte einteilen und benennen, Wichtiges unterstreichen, Notizen machen' and 'zusammenfassen, ... Austausch mit anderen über das Gelesene'. D.3.1.g3: The child states the main idea of a four-paragraph text and recounts its key details: an overall understanding of the text.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:text-features-search-tools": {
@@ -4420,9 +4428,14 @@
    "review": "year-design 2026-11-17"
   },
   "3:maps-diagrams-photos": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English informational texts with a map or a diagram of Grade 3 (Part 12.3); a language gets its own texts, and no unit of this language teaches the point yet. Read it against the wording when the first such texts of this language are written.",
-   "review": "year-design 2026-11-17"
+   "why": "The point was added on 2026-11-17 for the English informational texts with a map or a diagram of Grade 3 (Part 12.3); a language gets its own texts, and no unit of this language teaches the point yet. Read it against the wording when the first such texts of this language are written. D.3.3.k4: The child reads a map or diagram together with the words of a text: the structure of continuous and non-continuous texts.",
+   "review": "year-design 2026-11-17",
+   "rows": [
+    {
+     "id": "D.3.3.k4",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:place-words": {
    "none": "not yet read against this curriculum",
@@ -5990,9 +6003,14 @@
    "review": "batch-s3 2026-11-25"
   },
   "3:deciding-together": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages.",
-   "review": "batch-s3 2026-11-25"
+   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages. D.4.1.k2: The child lists the reasons on each side of a class question and listens to every side before deciding: taking and weighing different views.",
+   "review": "batch-s3 2026-11-25",
+   "rows": [
+    {
+     "id": "D.4.1.k2",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:act-out-verbs": {
    "none": "not yet read against this curriculum",
@@ -6393,10 +6411,10 @@
     },
     {
      "id": "D.3.1.k1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Lesetandem with four rules and words-per-minute recorded each round: reading simple texts (D.3.1.s4) in exactly the cooperative format NRW names for the end of Klasse 4, 'erlesen Texte in kooperativen Verfahren (u. a. Lautlese-Tandem)', which this Klasse 2 lesson prepares.",
+   "why": "Lesetandem with four rules and words-per-minute recorded each round: reading simple texts (D.3.1.s4) in exactly the cooperative format NRW names for the end of Klasse 4, 'erlesen Texte in kooperativen Verfahren (u. a. Lautlese-Tandem)', which this Klasse 2 lesson prepares. D.3.1.k1: The reading tandem (one reads, one coaches) is the Lautlese-Tandem the line names.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:ask-to-clarify": {
@@ -6425,10 +6443,14 @@
     },
     {
      "id": "D.1.3.g8",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "D.1.3.g4",
+     "rel": "teaches"
     }
    ],
-   "why": "Reading the Hörauftrag first, hearing the hedgehog text twice and circling/noting the facts is word for word D.1.3.g5 ('den Hörauftrag beachten, ... Notizen machen, ... wiederholtes Hören') and picks out single pieces of information (g1); ticking what helped is the step before justifying the choice of listening strategies (g8).",
+   "why": "Reading the Hörauftrag first, hearing the hedgehog text twice and circling/noting the facts is word for word D.1.3.g5 ('den Hörauftrag beachten, ... Notizen machen, ... wiederholtes Hören') and picks out single pieces of information (g1); ticking what helped is the step before justifying the choice of listening strategies (g8). D.1.3.g4: The child reads the listening task first and listens with it in mind: building a listening expectation by strategy. D.1.3.g8: After listening the child tells what helped it listen (the task read first, listening twice): giving reasons for its listening strategy.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:discussion-roles": {
@@ -6534,9 +6556,13 @@
     {
      "id": "D.3.3.s3",
      "rel": "teaches"
+    },
+    {
+     "id": "D.3.3.g1",
+     "rel": "teaches"
     }
    ],
-   "why": "A Lesetagebuch on their own book with what happened, a thumb rating, what they like and what they wonder: D.3.4.g3 names the 'Lesetagebuch'; children 'äußern Gedanken und Gefühle zu Texten'.",
+   "why": "A Lesetagebuch on their own book with what happened, a thumb rating, what they like and what they wonder: D.3.4.g3 names the 'Lesetagebuch'; children 'äußern Gedanken und Gefühle zu Texten'. D.3.3.g1: The child reads a children's book and writes in its journal what happened and what it noticed or wonders: describing its reading impressions.",
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:fairy-tale-features": {
@@ -7411,9 +7437,13 @@
     {
      "id": "SU.1.1.k6",
      "rel": "prepares"
+    },
+    {
+     "id": "D.3.3.k8",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Medien klug nutzen\" on SU.1.2.k1 and SU.1.2.k3 and SU.1.1.k5 and SU.1.1.k6. [pages-review de.review-new-2026-12-09.json, SU.1.1.k6 prepares] „Medien klug nutzen“ says which data stay secret but has no „Codierung und Verschlüsselung von Daten“; only the second half (Schutz persönlicher Daten) is met. [pages-review de.review-new-2026-12-09.json, SU.1.2.k1 removed] „unterscheiden Medien nach ihrer Funktion“ is not in „Medien klug nutzen“ (secrets, Beleidigung im Netz, second source). Its link to objective 6 stays.",
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Medien klug nutzen\" on SU.1.2.k1 and SU.1.2.k3 and SU.1.1.k5 and SU.1.1.k6. [pages-review de.review-new-2026-12-09.json, SU.1.1.k6 prepares] „Medien klug nutzen“ says which data stay secret but has no „Codierung und Verschlüsselung von Daten“; only the second half (Schutz persönlicher Daten) is met. [pages-review de.review-new-2026-12-09.json, SU.1.2.k1 removed] „unterscheiden Medien nach ihrer Funktion“ is not in „Medien klug nutzen“ (secrets, Beleidigung im Netz, second source). Its link to objective 6 stays. D.3.3.k8: The child learns what may not be given away on the internet because others can see it, and what to do when something feels wrong.",
    "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit",
    "was": {
     "rows": [
@@ -7743,9 +7773,14 @@
    "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
   },
   "3:chapter-book-log": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-09 for the Swedish literacy year design (Stage F-3, batch SV-3a); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+   "why": "The point was added on 2026-12-09 for the Swedish literacy year design (Stage F-3, batch SV-3a); no unit of this language teaches it yet. Read it again when one does. D.3.4.g2: Over several weeks the child reads a chapter book and notes a thought, a feeling or a question for each chapter.",
+   "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit",
+   "rows": [
+    {
+     "id": "D.3.4.g2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:future-tense": {
    "none": "not yet read against this curriculum",
@@ -8301,8 +8336,13 @@
    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
   },
   "1:story-or-information": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
+   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page. D.3.4.s2: The child tells a book that tells a story from a book that gives information.",
+   "rows": [
+    {
+     "id": "D.3.4.s2",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:compare-two-characters": {
    "none": "not yet read against this curriculum",
@@ -8389,8 +8429,13 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
   },
   "2:check-spelling-in-a-dictionary": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
+   "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page. D.2.3.s2: The child finds a word in a word list by ABC order and guide words.",
+   "rows": [
+    {
+     "id": "D.2.3.s2",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:dictionary-and-glossary-meanings": {
    "none": "not yet read against this curriculum",
@@ -9711,6 +9756,499 @@
   "3:respond-to-bullying": {
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
+  },
+  "3:compare-languages": {
+   "rows": [
+    {
+     "id": "D.4.3.k1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.4.3.k1: The child compares words in several languages of the group and finds what is alike and different."
+  },
+  "1:advent-nikolaus": {
+   "rows": [
+    {
+     "id": "SU.6.1.s1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.6.1.s1: Putting Advent, St Nicholas and Christmas in their order in December prepares the divisions of time in the year calendar; the customs are not named by the NRW plan."
+  },
+  "1:conifers": {
+   "rows": [
+    {
+     "id": "SU.3.1.s2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SU.3.1.s2: The child tells spruce, pine and fir apart by needles, cones and trunk: typical plants told apart by their parts."
+  },
+  "1:healthy-lunchbox": {
+   "rows": [
+    {
+     "id": "SU.2.1.s1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SU.2.1.s1: Packing a snack box from the food groups and telling sweets from everyday food is the principle of healthy eating the expectation names."
+  },
+  "1:media-in-my-day": {
+   "rows": [
+    {
+     "id": "SU.1.2.k1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.1.2.k1: Sorting one's media into listening, paper and screen and keeping a media diary prepares telling media apart by function and judging one's own media use."
+  },
+  "1:migrating-birds": {
+   "rows": [
+    {
+     "id": "SU.3.1.s1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.3.1.s3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SU.3.1.s1 / SU.3.1.s3: The child tells birds that fly south from those that stay and explains that the migrants leave because there are no insects in winter: animals, their food and their dependence on the habitat."
+  },
+  "1:my-body-belongs-to-me": {
+   "rows": [
+    {
+     "id": "SU.2.2.s2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.2.2.s1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SU.2.2.s2 / SU.2.2.s1: The child names the body parts with the right words, private parts included, knows that it may say no and whom to tell: body parts and claiming one's limits."
+  },
+  "1:our-town-places": {
+   "rows": [
+    {
+     "id": "SU.4.2.s1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.4.2.s2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.4.2.s1: Matching the places of one's town (library, swimming pool, playground ...) to what people do there names the spatial structure of the familiar surroundings."
+  },
+  "1:sow-and-plant": {
+   "rows": [
+    {
+     "id": "SU.5.2.s1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.3.1.s2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.5.2.s1: The child names the garden tools, what each does and the rake rule: using tools properly and safely; sowing radishes in order prepares the development of plants (SU.3.1.s2)."
+  },
+  "1:winter-birds": {
+   "rows": [
+    {
+     "id": "SU.3.1.s1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SU.3.1.s1: The child names the birds at the winter feeder from their marks and tells good winter food from bad: typical animals told apart by body and food."
+  },
+  "2:expansion-test": {
+   "rows": [
+    {
+     "id": "D.4.2.g3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.4.2.k4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D.4.2.g3: Adding a word group that answers where, when or how builds sentences flexibly from Satzglieder; the Erweiterungsprobe is one of the Sprachproben of D.4.2.k4."
+  },
+  "2:unstressed-endings": {
+   "rows": [
+    {
+     "id": "D.2.3.g1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.2.3.g1: The child spells words ending in unstressed -el, -er, -en by syllable-speaking (silbierendes Sprechen), a named spelling strategy."
+  },
+  "3:adjective-suffixes-ig-lich": {
+   "rows": [
+    {
+     "id": "D.4.2.k1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.3.g1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.4.2.k1 / D.2.3.g1: Adjectives are formed from nouns with -ig and -lich (Ableitung), and g or ch at the end is decided by lengthening the word (Verlängern)."
+  },
+  "3:elfchen": {
+   "rows": [
+    {
+     "id": "D.4.2.g5",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.2.g3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.4.2.g5 / D.2.2.g3: The child writes an Elfchen from a model plan and word box, working creatively with poetic language, and checks a poem against the plan."
+  },
+  "3:noun-staircase": {
+   "rows": [
+    {
+     "id": "D.4.2.g2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.3.k1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.4.2.g2 / D.2.3.k1: With the Nomentreppe the child tells nouns, abstract ones too, from other words and writes them with a capital letter."
+  },
+  "K:animals-prepare-for-winter": {
+   "rows": [
+    {
+     "id": "SU.3.1.s1",
+     "rel": "prepares"
+    },
+    {
+     "id": "SU.3.1.s3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How squirrel, hedgehog, bat and stork get through the winter prepares typical animals and their food (SU.3.1.s1) and their dependence on the habitat (SU.3.1.s3)."
+  },
+  "K:caring-for-animals": {
+   "none": "the NRW Sachunterricht plan names animals in their habitats, not the care of pets or group animals",
+   "why": "I read SU Bereich 3 (Natur und Leben): s1 to s3 name body, food and habitats of animals; treating and caring for animals is in the Bildungsgrundsätze (BG.9.3.3) only."
+  },
+  "K:children-conference": {
+   "rows": [
+    {
+     "id": "SU.1.1.s3",
+     "rel": "prepares"
+    },
+    {
+     "id": "M.4.1.s1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Voting with dots and keeping to the decision prepares taking part in democratic decisions (SU.1.1.s3); counting the votes prepares showing data and frequencies (M.4.1.s1)."
+  },
+  "K:dictate-a-story": {
+   "rows": [
+    {
+     "id": "D.1.2.g1",
+     "rel": "prepares"
+    },
+    {
+     "id": "D.2.2.g9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling an experience and watching it written down prepares telling of one's experiences (D.1.2.g1) and free texts about one's interests and experiences (D.2.2.g9)."
+  },
+  "K:electricity-detectives": {
+   "rows": [
+    {
+     "id": "SU.3.3.s1",
+     "rel": "prepares"
+    },
+    {
+     "id": "SU.3.3.k2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Things that need electricity and how to save it prepare the uses of energy in everyday life (SU.3.3.s1); safety at sockets prepares the dangers of electrical energy (SU.3.3.k2)."
+  },
+  "K:emergency-112": {
+   "none": "no NRW Sachunterricht expectation names the emergency call or first aid",
+   "why": "I read SU Bereich 2 (Körper, Sinne, Ernährung und Gesundheit): it names hygiene, healthy living and body limits; accidents and first aid are in the Bildungsgrundsätze (BG.3.4.1)."
+  },
+  "K:festivals-of-the-world": {
+   "rows": [
+    {
+     "id": "SU.1.3.s1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.1.3.s1: Matching the festivals families celebrate (Sankt Martin, Hanukkah, Eid al-Fitr ...) and telling of one's own prepares describing what people around us share and how they differ."
+  },
+  "K:flashlight-shadows": {
+   "rows": [
+    {
+     "id": "SU.3.2.s3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.3.2.s3: Making shadows with a torch and seeing where they fall and how they grow prepares naming and describing natural phenomena."
+  },
+  "K:garden-minibeasts": {
+   "rows": [
+    {
+     "id": "SU.3.1.s1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.3.1.s1: Counting the legs of worm, snail, insect and spider with a magnifier prepares telling typical animals apart by their body."
+  },
+  "K:harvest-festival": {
+   "rows": [
+    {
+     "id": "SU.3.1.s2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.3.1.s2: Sorting harvest foods by where they grew (tree, ground, field) prepares telling plants and their parts apart."
+  },
+  "K:kita-garden": {
+   "rows": [
+    {
+     "id": "SU.3.1.s2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.3.1.s2: Sowing in order, watering and watching the plant grow prepares the development of plants."
+  },
+  "K:kita-group-rules": {
+   "rows": [
+    {
+     "id": "SU.1.1.s2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.1.1.s2: Telling the group rules, a rule from its breaking, and agreeing on a new rule prepares negotiating and shaping rules for living together in class."
+  },
+  "K:listening-to-noises": {
+   "rows": [
+    {
+     "id": "D.1.3.g1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D.1.3.g1: Telling what makes a noise and the order of two noises prepares picking out single pieces of information while listening."
+  },
+  "K:long-and-short-words": {
+   "rows": [
+    {
+     "id": "D.4.2.g1",
+     "rel": "prepares"
+    },
+    {
+     "id": "D.2.3.g1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Clapping syllables and telling the longer word prepares telling syllables and words apart (D.4.2.g1) and syllable-speaking as a spelling strategy (D.2.3.g1)."
+  },
+  "K:our-tree-through-the-year": {
+   "rows": [
+    {
+     "id": "SU.6.1.s1",
+     "rel": "prepares"
+    },
+    {
+     "id": "SU.3.1.s2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Visiting one tree in every season and matching its picture to the season prepares the seasons as a division of time (SU.6.1.s1) and plants and their development (SU.3.1.s2)."
+  },
+  "K:print-around-us": {
+   "rows": [
+    {
+     "id": "D.2.2.g8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D.2.2.g8: Finding what writing in the child's world is for and making a scribbled shopping list prepare writing texts with different functions."
+  },
+  "K:repair-not-throw-away": {
+   "rows": [
+    {
+     "id": "SU.5.2.s1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.5.2.s1: Matching broken things to needle, tape, pump and screwdriver, used only with an adult, prepares using everyday tools properly and safely."
+  },
+  "K:school-way-practice": {
+   "rows": [
+    {
+     "id": "SU.4.3.s2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.4.3.s2: Practising the school way, the safe places to cross and the steps at the curb prepares the traffic rules and safety measures."
+  },
+  "K:shared-meal": {
+   "rows": [
+    {
+     "id": "SU.2.1.s1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.2.1.s1: Making a sandwich and setting a place for a shared meal prepares the principles of a healthy way of living."
+  },
+  "K:tooth-brushing": {
+   "rows": [
+    {
+     "id": "SU.2.1.s1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.2.1.s1: The steps of brushing teeth, morning and evening, and snacks good for teeth prepare oral hygiene and dental care."
+  },
+  "P:advent-wreath-count": {
+   "rows": [
+    {
+     "id": "M.1.1.s1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M.1.1.s1: Counting the burning candles 1 to 4 and saying one more next Sunday prepares counting forwards."
+  },
+  "P:baking-steps": {
+   "none": "no NRW expectation of Sachunterricht or Mathematik names following the steps of a recipe",
+   "why": "I read SU Bereich 2 and 5 and Mathematik 1/2: healthy living and tools are named, ordering the steps of baking is not; counting the biscuits is below the band."
+  },
+  "P:be-seen": {
+   "rows": [
+    {
+     "id": "SU.4.3.s2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.4.3.s2: Who a driver sees better in the dark and what helps to be seen prepares the safety measures the expectation names (light clothes)."
+  },
+  "P:boot-pairs": {
+   "none": "finding the two boots of a pair by colour, pattern and marks is visual comparison that no NRW expectation names",
+   "why": "I read Mathematik 1/2: patterns and symmetry are named, comparing whole pictures by attributes is not."
+  },
+  "P:carnival-mask-mirror": {
+   "rows": [
+    {
+     "id": "M.2.4.s1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M.2.4.s1: Finding the mirror half of a mask and colouring the other half the same way prepares identifying axial symmetry in simple figures."
+  },
+  "P:carnival-word-cards": {
+   "rows": [
+    {
+     "id": "D.4.2.g2",
+     "rel": "prepares"
+    },
+    {
+     "id": "D.4.2.g4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Naming carnival things with their article prepares assigning articles as a word class (D.4.2.g2); the Fasching word cards prepare thematic word collections (D.4.2.g4)."
+  },
+  "P:caterpillar-to-butterfly": {
+   "rows": [
+    {
+     "id": "SU.3.1.s1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.3.1.s1: The life cycle of a butterfly and what a caterpillar eats prepare typical animals and their food."
+  },
+  "P:dressing-order": {
+   "none": "no NRW Sachunterricht expectation names dressing or choosing clothes for the weather",
+   "why": "I read SU Bereich 2 (health) and 3 (nature): hygiene, healthy living and weather phenomena appear, dressing order and clothes for the cold do not."
+  },
+  "P:easter-egg-patterns": {
+   "rows": [
+    {
+     "id": "M.2.2.s2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M.2.2.s2: Continuing patterns on Easter eggs and designing one's own prepares making, continuing and inventing patterns."
+  },
+  "P:fire-brigade-kit": {
+   "rows": [
+    {
+     "id": "SU.5.3.s2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.5.3.s2: Sorting tools to the fire brigade, the bakery and the doctor prepares assigning known jobs to their fields of work."
+  },
+  "P:forest-bingo": {
+   "rows": [
+    {
+     "id": "SU.3.1.k1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.3.1.k1: Finding and ticking cone, oak leaf, moss, beetle and snail on a forest day prepares the plants and animals of the forest."
+  },
+  "P:harvest-table-count": {
+   "rows": [
+    {
+     "id": "M.1.1.s1",
+     "rel": "prepares"
+    },
+    {
+     "id": "M.1.1.s6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Counting up to five things of one kind prepares counting (M.1.1.s1); telling which basket holds more prepares comparing numbers (M.1.1.s6)."
+  },
+  "P:lantern-patterns": {
+   "rows": [
+    {
+     "id": "M.2.2.s2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M.2.2.s2: Continuing lantern patterns by naming what comes next and making one's own prepares continuing and inventing patterns."
+  },
+  "P:saint-martin-story": {
+   "rows": [
+    {
+     "id": "D.1.2.g2",
+     "rel": "prepares"
+    },
+    {
+     "id": "D.3.3.s1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Retelling the Saint Martin legend from pictures in order prepares retelling stories (D.1.2.g2) and describing the plot of short literary texts (D.3.3.s1)."
+  },
+  "P:snow-tracks": {
+   "rows": [
+    {
+     "id": "SU.3.1.s1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SU.3.1.s1: Telling bird, hare, fox, cat and deer from their prints in the snow prepares telling typical animals apart."
   }
  }
 }

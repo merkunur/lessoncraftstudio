@@ -522,9 +522,13 @@
     {
      "id": "M.P.4.2",
      "rel": "teaches"
+    },
+    {
+     "id": "M.P.6.1",
+     "rel": "teaches"
     }
    ],
-   "why": "'wenden bei Sachaufgaben Rechenoperationen an' and 'übersetzen Sachprobleme in die Sprache der Mathematik', within 10 and 20.",
+   "why": "'wenden bei Sachaufgaben Rechenoperationen an' and 'übersetzen Sachprobleme in die Sprache der Mathematik', within 10 and 20. M.P.6.1: Turning a story in everyday words into the matching equation is translating between everyday and symbolic language.",
    "review": "author-all"
   },
   "1:picture-graphs-sort-count": {
@@ -1512,9 +1516,13 @@
     {
      "id": "M.1.3.2",
      "rel": "teaches"
+    },
+    {
+     "id": "M.2.3.2",
+     "rel": "teaches"
     }
    ],
-   "why": "'kontrollieren Lösungen durch geeignete Vorgehensweisen (z. B. Überschlagsrechnung …)' and 'runden und überschlagen'.",
+   "why": "'kontrollieren Lösungen durch geeignete Vorgehensweisen (z. B. Überschlagsrechnung …)' and 'runden und überschlagen'. M.2.3.2: The child rounds, works with the approximate values and judges whether the exact answer is reasonable.",
    "review": "author-all"
   },
   "3:magic-squares": {
@@ -3407,9 +3415,13 @@
     {
      "id": "D.3.3.4",
      "rel": "teaches"
+    },
+    {
+     "id": "M.P.3.1",
+     "rel": "teaches"
     }
    ],
-   "why": "The grid is the 'heuristische Hilfsmittel (z. B. Tabellen)' of the problem-solving standard; the clues are sentences that must be joined and concluded from ('verknüpfen Textinformationen, ziehen … Schlussfolgerungen').",
+   "why": "The grid is the 'heuristische Hilfsmittel (z. B. Tabellen)' of the problem-solving standard; the clues are sentences that must be joined and concluded from ('verknüpfen Textinformationen, ziehen … Schlussfolgerungen'). M.P.3.1: A logic grid is solved from clues with no taught procedure: the child develops a solving idea of its own.",
    "review": "author-all"
   },
   "3:two-attribute-sort": {
@@ -3502,9 +3514,13 @@
     {
      "id": "M.P.2.1",
      "rel": "teaches"
+    },
+    {
+     "id": "M.P.1.3",
+     "rel": "teaches"
     }
    ],
-   "why": "«beschreiben, vergleichen und bewerten verschiedene Rechenwege»; «beschreiben und erklären … Lösungswege und Ergebnisse».",
+   "why": "«beschreiben, vergleichen und bewerten verschiedene Rechenwege»; «beschreiben und erklären … Lösungswege und Ergebnisse». M.P.1.3: The child explains why a way of adding or subtracting works, with place value and a drawing: formulating a reason and following another's.",
    "review": "year-design 2026-11-13"
   },
   "K:read-picture-book": {
@@ -4399,9 +4415,14 @@
    "review": "year-design 2026-11-17"
   },
   "2:two-versions-of-a-tale": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the story reading of Grade 2 (Part 12.3: how a story begins and ends, who is speaking and what characters think, two versions of one tale, building on what others say in a book talk); the stories, the tales and the talk stems are English. Read it against the wording when the first reading units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "why": "The point was added on 2026-11-17 for the story reading of Grade 2 (Part 12.3: how a story begins and ends, who is speaking and what characters think, two versions of one tale, building on what others say in a book talk); the stories, the tales and the talk stems are English. Read it against the wording when the first reading units of this language are designed. D.4.3.10: Comparing two versions of the same fairy tale (characters, setting, problem, ending) is the Märchenfassungen comparison the line names.",
+   "review": "year-design 2026-11-17",
+   "rows": [
+    {
+     "id": "D.4.3.10",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:build-on-others-talk": {
    "none": "not yet read against this curriculum",
@@ -5748,9 +5769,13 @@
     {
      "id": "D.1.2.1",
      "rel": "teaches"
+    },
+    {
+     "id": "D.5.1.3",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of literacy teaches this point with a lesson on D.1.2.1.",
+   "why": "The German year design of literacy teaches this point with a lesson on D.1.2.1. D.5.1.3: The child names why something was not understood (too fast, an unknown word, no place named) and asks back: talking about problems of understanding.",
    "review": "Stage F-4, 2026-12-07: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
   },
   "2:listen-with-a-purpose": {
@@ -5918,9 +5943,13 @@
     {
      "id": "D.5.1.2",
      "rel": "teaches"
+    },
+    {
+     "id": "D.1.1.1",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of literacy teaches this point with a lesson on D.5.1.2.",
+   "why": "The German year design of literacy teaches this point with a lesson on D.5.1.2. D.1.1.1: Choosing du or Sie by whom one speaks to is the lesson in speaking to fit the situation, in standard German, that the line asks for.",
    "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
   },
   "3:short-talk": {
@@ -6068,9 +6097,17 @@
     {
      "id": "D.2.5.1",
      "rel": "teaches"
+    },
+    {
+     "id": "D.2.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.5.5",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of literacy teaches this point with a lesson on D.2.5.1.",
+   "why": "The German year design of literacy teaches this point with a lesson on D.2.5.1. D.2.5.3: In the writing conference the child asks for feedback on a draft and gives helpful feedback on a partner's text. D.2.5.5: The draft is treated as a first version, checked against the checklist and read to a partner before the author decides what to change: first revision strategies.",
    "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
   },
   "3:final-copy": {
@@ -6098,9 +6135,13 @@
     {
      "id": "D.2.3.3",
      "rel": "teaches"
+    },
+    {
+     "id": "D.5.2.2",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of literacy teaches this point with a lesson on D.2.3.3.",
+   "why": "The German year design of literacy teaches this point with a lesson on D.2.3.3. D.5.2.2: The child writes about the same event differently for different readers, which is exactly examining the roles of writer and reader.",
    "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
   },
   "3:describe-an-object": {
@@ -6218,9 +6259,13 @@
     {
      "id": "D.3.1.5",
      "rel": "teaches"
+    },
+    {
+     "id": "D.4.5.4",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of literacy teaches this point with a lesson on D.3.1.5.",
+   "why": "The German year design of literacy teaches this point with a lesson on D.3.1.5. D.4.5.4: Reading marks for pauses, stress and voice are the reading-aloud technique; learning a poem by heart line by line is added by 1:recite-poem.",
    "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
   },
   "3:read-aloud-to-an-audience": {
@@ -6419,9 +6464,14 @@
    "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
   },
   "3:media-safety": {
-   "none": "the KMK has no Bildungsstandards for Sachunterricht",
-   "why": "The point is Sachunterricht content (the lesson \"Medien klug nutzen\" of the German year design).",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The point is Sachunterricht content (the lesson \"Medien klug nutzen\" of the German year design). D.4.4.2: The child judges what may not be given away online and what to do when something online feels wrong: critical engagement with digital environments.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit",
+   "rows": [
+    {
+     "id": "D.4.4.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:forest-food-web": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
@@ -8592,6 +8642,346 @@
   "3:respond-to-bullying": {
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
+  },
+  "3:compare-languages": {
+   "rows": [
+    {
+     "id": "D.5.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.5.3.2: The child compares a German word with English, Dutch, Swedish and the family language and finds what is alike and different."
+  },
+  "1:advent-nikolaus": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Ordering the days of Advent and matching customs to festivals is Sachunterricht; no standard of Deutsch or Mathematik names festivals."
+  },
+  "1:conifers": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Telling spruce, pine and fir apart by needles and cones is Sachunterricht (plants); Deutsch and Mathematik carry no line for it."
+  },
+  "1:healthy-lunchbox": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Packing a snack box from the food groups is health education in Sachunterricht; no Deutsch or Mathematik standard names it."
+  },
+  "1:media-in-my-day": {
+   "rows": [
+    {
+     "id": "D.4.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.4.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.4.3.1 / D.4.4.1: The child sorts the media of its day (listen, paper, screen), keeps a one-day media diary and says which medium it likes best and why: describing its own media experience, screen media included."
+  },
+  "1:migrating-birds": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Sorting birds into migrants and residents and saying why they leave is Sachunterricht (animals in the year); no Deutsch or Mathematik line fits."
+  },
+  "1:my-body-belongs-to-me": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Naming body parts and knowing that one may say no is Sachunterricht and prevention; the KMK standards for Deutsch and Mathematik do not hold it."
+  },
+  "1:our-town-places": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Matching the places of one's town to what people do there is Sachunterricht (living together, space); no Deutsch or Mathematik standard names it."
+  },
+  "1:sow-and-plant": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Garden tools and the steps of sowing radishes are Sachunterricht; ordering the steps does not carry a Deutsch standard."
+  },
+  "1:winter-birds": {
+   "rows": [
+    {
+     "id": "M.5.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M.5.1.1: Counting the visitors at the feeder for ten minutes is a first observation tally; naming the birds and their food is Sachunterricht, which has no KMK standards."
+  },
+  "2:expansion-test": {
+   "rows": [
+    {
+     "id": "D.5.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.5.4.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D.5.4.3: The Erweiterungsprobe (ask where, when, how and add a word group) is one of the grammatical operations named for examining sentences; it leads on to the Satzglieder of D.5.4.4."
+  },
+  "2:unstressed-endings": {
+   "rows": [
+    {
+     "id": "D.2.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.2.2.1: The child spells words ending in unstressed -el, -er, -en by swinging the syllables and speaking the last one clearly: a word-related spelling strategy."
+  },
+  "3:adjective-suffixes-ig-lich": {
+   "rows": [
+    {
+     "id": "D.5.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.5.4.1 / D.2.2.1: Adjectives are derived from nouns with -ig and -lich (Ableitung), and g or ch at the end is decided by lengthening the word (hungrig - der hungrige Hund)."
+  },
+  "3:elfchen": {
+   "rows": [
+    {
+     "id": "D.2.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "D.2.4.3 / D.2.5.1: The child writes a poem (Gedicht) in the Elfchen form, expressing what it sees and thinks, and checks a poem against the five-line plan: a text-type criterion for revising."
+  },
+  "3:noun-staircase": {
+   "rows": [
+    {
+     "id": "D.2.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.5.4.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D.2.2.4: With the Nomentreppe (article and adjective in front) the child finds nouns, abstract ones like feelings and ideas too, and writes them with a capital letter."
+  },
+  "K:animals-prepare-for-winter": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "How animals get through the winter is Sachunterricht at Vorschule level; no Deutsch or Mathematik standard fits."
+  },
+  "K:caring-for-animals": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Treating small animals gently and caring for a group animal is Sachunterricht and social learning; no KMK standard of Deutsch or Mathematik holds it."
+  },
+  "K:children-conference": {
+   "rows": [
+    {
+     "id": "M.5.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M.5.1.1: Voting with one dot per child, counting the dots and finding the most votes is a first simple survey with structured data; the democratic part is social learning without a KMK standard."
+  },
+  "K:dictate-a-story": {
+   "rows": [
+    {
+     "id": "D.1.1.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "D.5.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D.1.1.3 / D.5.2.1: The child tells an experience or story and watches an adult write it word for word, then points along: early telling and the first insight that spoken words become written ones."
+  },
+  "K:electricity-detectives": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Which things need electricity and how to stay safe at sockets is Sachunterricht (technology); no Deutsch or Mathematik standard fits."
+  },
+  "K:emergency-112": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Telling an emergency from a small problem and practising the 112 call is Sachunterricht and safety education; it carries no Deutsch or Mathematik standard."
+  },
+  "K:festivals-of-the-world": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Matching festival symbols to the festivals families celebrate is Sachunterricht (living in diversity); the KMK standards for Deutsch and Mathematik do not name it."
+  },
+  "K:flashlight-shadows": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Light and shadow with a torch are a Sachunterricht phenomenon; no Deutsch or Mathematik standard fits."
+  },
+  "K:garden-minibeasts": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Looking at small garden animals with a magnifier and counting their legs is Sachunterricht; the small counting part does not carry a standard here."
+  },
+  "K:harvest-festival": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Sorting harvest foods by where they grew and the meaning of Erntedank are Sachunterricht; no Deutsch or Mathematik standard fits."
+  },
+  "K:kita-garden": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Sowing seeds in order and keeping a watering calendar is Sachunterricht (plants); no KMK standard of Deutsch or Mathematik holds it."
+  },
+  "K:kita-group-rules": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Rules for the moments of the Kita day are social learning (living together), not the conversation rules of Deutsch; no KMK standard fits."
+  },
+  "K:listening-to-noises": {
+   "rows": [
+    {
+     "id": "D.1.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "D.1.2.2: Listening closely to everyday noises, telling what makes them and their order prepares attentive listening; the standard itself concerns spoken texts."
+  },
+  "K:long-and-short-words": {
+   "rows": [
+    {
+     "id": "D.2.2.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "D.3.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Clapping the syllables of picture words and comparing word length (not thing size) prepares syllable-based spelling (D.2.2.1) and reading by syllables (D.3.1.3)."
+  },
+  "K:our-tree-through-the-year": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Visiting one tree in every season is Sachunterricht (nature in the year); no Deutsch or Mathematik standard fits."
+  },
+  "K:print-around-us": {
+   "rows": [
+    {
+     "id": "D.4.1.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "D.2.4.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding writing on signs, packages and letters and saying what it is for prepares knowing pragmatic text types (D.4.1.3); the scribbled shopping list prepares writing for a purpose (D.2.4.3)."
+  },
+  "K:repair-not-throw-away": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Mending broken things and making something new from old is Sachunterricht (sustainability, technology); no KMK standard of Deutsch or Mathematik fits."
+  },
+  "K:school-way-practice": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Practising the way to school and the safe crossing is traffic education in Sachunterricht; no Deutsch or Mathematik standard fits."
+  },
+  "K:shared-meal": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Making a sandwich in order and laying a place at the table are everyday skills of Sachunterricht; no Deutsch or Mathematik standard fits."
+  },
+  "K:tooth-brushing": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The steps of brushing teeth and snacks good for teeth are health education in Sachunterricht; no Deutsch or Mathematik standard fits."
+  },
+  "P:advent-wreath-count": {
+   "rows": [
+    {
+     "id": "M.1.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M.1.1.2: Counting 1 to 4 candles, drawing as many flames as a die shows and saying one more are the first number representations below the school band."
+  },
+  "P:baking-steps": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The steps of baking, oven safety and counting the biscuits are Kita everyday learning; the counting is covered by the counting points and carries no standard here."
+  },
+  "P:be-seen": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Being seen in the dark (light clothes, reflectors) is traffic education in Sachunterricht; no Deutsch or Mathematik standard fits."
+  },
+  "P:boot-pairs": {
+   "none": "finding the two boots of a pair by colour, pattern and marks is visual comparison that no KMK standard names",
+   "why": "The page asks the child to compare whole pictures attribute by attribute; KMK Mathematik begins with numbers, shapes and patterns, none of which this is."
+  },
+  "P:carnival-mask-mirror": {
+   "rows": [
+    {
+     "id": "M.4.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M.4.3.2: Finding the mirror half of a carnival mask and colouring the other half the same way prepares the properties of axial symmetry."
+  },
+  "P:carnival-word-cards": {
+   "rows": [
+    {
+     "id": "D.5.4.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "D.1.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Naming the things of Fasching with their article (die Maske, der Umhang) prepares the article as a word class (D.5.4.5) and builds vocabulary (D.1.1.2)."
+  },
+  "P:caterpillar-to-butterfly": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The life cycle of a butterfly is Sachunterricht (animals); no Deutsch or Mathematik standard fits."
+  },
+  "P:dressing-order": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Putting clothes on in a working order and choosing clothes for the cold are everyday skills of Sachunterricht; no KMK standard fits."
+  },
+  "P:easter-egg-patterns": {
+   "rows": [
+    {
+     "id": "M.3.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M.3.1.2: Continuing AB, ABC, AAB and ABB patterns on Easter eggs and designing one's own prepares recognising and describing structures in patterns."
+  },
+  "P:fire-brigade-kit": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "What the fire brigade needs, sorting tools to jobs and calling 112 are Sachunterricht and safety; no Deutsch or Mathematik standard fits."
+  },
+  "P:forest-bingo": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Finding and ticking things on a forest day is nature experience in Sachunterricht; the tally is too small to carry a data standard."
+  },
+  "P:harvest-table-count": {
+   "rows": [
+    {
+     "id": "M.1.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M.1.1.2: Counting up to five things of one kind and telling which basket holds more are first number representations below the school band."
+  },
+  "P:lantern-patterns": {
+   "rows": [
+    {
+     "id": "M.3.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "M.3.1.2: Continuing lantern patterns (AB, ABC, AAB, ABB, AABB) by naming what comes next prepares recognising and describing structures in patterns."
+  },
+  "P:saint-martin-story": {
+   "rows": [
+    {
+     "id": "D.4.3.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "D.1.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Retelling the legend of Saint Martin in order from pictures prepares following the plot of a narrative text (D.4.3.4) and oral retelling (D.1.1.3)."
+  },
+  "P:snow-tracks": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "Telling who left a track in the snow is Sachunterricht (animals); following a trail with a finger carries no Deutsch or Mathematik standard."
   }
  }
 }

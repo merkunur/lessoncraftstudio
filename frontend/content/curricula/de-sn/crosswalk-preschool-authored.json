@@ -2330,6 +2330,373 @@
     }
    ],
    "why": "Turning a starter shape into one's own picture is fantasy and creativity in pictorial design."
+  },
+  "K:animals-prepare-for-winter": {
+   "rows": [
+    {
+     "id": "SBP.2.5.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.5.3.1: How native animals get through the winter is nature."
+  },
+  "K:caring-for-animals": {
+   "rows": [
+    {
+     "id": "SBP.2.5.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.2.2.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SBP.2.5.3.1: Treating small animals gently and caring for a group animal or plant is meeting nature; it is social learning too."
+  },
+  "K:children-conference": {
+   "rows": [
+    {
+     "id": "SBP.2.2.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.2.6.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SBP.2.2.3.4: Voting in a children's conference and keeping to the decision is democracy; counting the votes is number."
+  },
+  "K:dictate-a-story": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.2.3.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.3.3.3: Telling a story and watching it written word for word is writing and media; telling it is language."
+  },
+  "K:electricity-detectives": {
+   "rows": [
+    {
+     "id": "SBP.2.5.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.2.5.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SBP.2.5.3.3: Finding what needs electricity and staying safe near sockets is technology; saving electricity is ecology."
+  },
+  "K:emergency-112": {
+   "rows": [
+    {
+     "id": "SBP.2.1.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.1.3.3: Telling an emergency and practising the 112 call is health and safety."
+  },
+  "K:festivals-of-the-world": {
+   "rows": [
+    {
+     "id": "SBP.2.2.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.2.2.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.2.3.3: Matching the festivals families celebrate is values and world views; telling of one's own festival is an experience of difference."
+  },
+  "K:flashlight-shadows": {
+   "rows": [
+    {
+     "id": "SBP.2.5.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.5.3.1: Making shadows with a torch and seeing them grow is exploring a natural phenomenon."
+  },
+  "K:garden-minibeasts": {
+   "rows": [
+    {
+     "id": "SBP.2.5.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.5.3.1: Looking at garden minibeasts with a magnifier is nature."
+  },
+  "K:harvest-festival": {
+   "rows": [
+    {
+     "id": "SBP.2.5.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.2.2.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SBP.2.5.3.1: Sorting harvest foods by where they grew is nature; what Erntedank celebrates touches values and world views."
+  },
+  "K:kita-garden": {
+   "rows": [
+    {
+     "id": "SBP.2.5.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.5.3.1: Sowing in the Kita bed and watching the plant grow is nature."
+  },
+  "K:kita-group-rules": {
+   "rows": [
+    {
+     "id": "SBP.2.2.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.2.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.2.3.4: Agreeing on the group's rules together is democracy and social learning."
+  },
+  "K:listening-to-noises": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "SBP.2.4.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Listening closely to noises of animals, instruments and things prepares language (SBP.2.3.3.2) and music (SBP.2.4.3.1)."
+  },
+  "K:long-and-short-words": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.3.3.3: Clapping syllables and comparing word length is a step towards writing."
+  },
+  "K:our-tree-through-the-year": {
+   "rows": [
+    {
+     "id": "SBP.2.5.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.5.3.1: Visiting the same tree in every season is observing nature."
+  },
+  "K:print-around-us": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.3.3.3: Finding writing in the child's world and making a scribbled shopping list is writing and media."
+  },
+  "K:repair-not-throw-away": {
+   "rows": [
+    {
+     "id": "SBP.2.5.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.2.5.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SBP.2.5.3.2: Mending instead of throwing away is ecology; matching tools to repairs is technology."
+  },
+  "K:school-way-practice": {
+   "rows": [
+    {
+     "id": "SBP.2.1.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.1.3.3: Practising the school way safely is health and safety."
+  },
+  "K:shared-meal": {
+   "rows": [
+    {
+     "id": "SBP.2.1.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.2.2.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SBP.2.1.3.3: Making a sandwich and laying the table for a shared meal is health; the shared meal is social learning."
+  },
+  "K:tooth-brushing": {
+   "rows": [
+    {
+     "id": "SBP.2.1.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.1.3.3: Brushing teeth morning and evening and choosing snacks good for teeth is health."
+  },
+  "P:advent-wreath-count": {
+   "rows": [
+    {
+     "id": "SBP.2.6.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.6.3.1: Counting the Advent candles and one more is building number sense."
+  },
+  "P:baking-steps": {
+   "rows": [
+    {
+     "id": "SBP.2.1.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.2.6.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SBP.2.1.3.3: Washing hands first and leaving the oven to adults when baking is health and safety; counting the biscuits is number."
+  },
+  "P:be-seen": {
+   "rows": [
+    {
+     "id": "SBP.2.1.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.1.3.3: Knowing what helps to be seen in the dark is safety."
+  },
+  "P:boot-pairs": {
+   "rows": [
+    {
+     "id": "SBP.2.6.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SBP.2.6.3.1: Comparing boots by colour, pattern and number of marks prepares discovering regularities and number."
+  },
+  "P:carnival-mask-mirror": {
+   "rows": [
+    {
+     "id": "SBP.2.6.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.6.3.3: Finding the mirror half of a mask is an idea of geometry."
+  },
+  "P:carnival-word-cards": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.3.3.2: Naming the things of Fasching with their article is language."
+  },
+  "P:caterpillar-to-butterfly": {
+   "rows": [
+    {
+     "id": "SBP.2.5.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.5.3.1: The life cycle of a butterfly is nature."
+  },
+  "P:dressing-order": {
+   "rows": [
+    {
+     "id": "SBP.2.1.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.1.3.3: Dressing in a working order and choosing clothes for the cold is health."
+  },
+  "P:easter-egg-patterns": {
+   "rows": [
+    {
+     "id": "SBP.2.6.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.6.3.1: Continuing patterns on Easter eggs is discovering regularities."
+  },
+  "P:fire-brigade-kit": {
+   "rows": [
+    {
+     "id": "SBP.2.1.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.2.5.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SBP.2.1.3.3: That fire is for adults and 112 calls help is safety; the fire brigade's tools are technology."
+  },
+  "P:forest-bingo": {
+   "rows": [
+    {
+     "id": "SBP.2.5.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.5.3.1: Looking for what they find on a forest day is nature."
+  },
+  "P:harvest-table-count": {
+   "rows": [
+    {
+     "id": "SBP.2.6.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.6.3.1: Counting things on the harvest table and comparing baskets is building number sense."
+  },
+  "P:lantern-patterns": {
+   "rows": [
+    {
+     "id": "SBP.2.6.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.6.3.1: Continuing lantern patterns is discovering regularities."
+  },
+  "P:saint-martin-story": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.2.2.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "SBP.2.3.3.3: Retelling the Saint Martin legend from pictures in order is story and media; sharing the cloak touches values."
+  },
+  "P:snow-tracks": {
+   "rows": [
+    {
+     "id": "SBP.2.5.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SBP.2.5.3.1: Telling who left a track in the snow is nature."
   }
  }
 }

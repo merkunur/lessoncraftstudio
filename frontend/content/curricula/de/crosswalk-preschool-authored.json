@@ -1500,9 +1500,13 @@
     {
      "id": "GR.3.2.4.3",
      "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.4.6",
+     "rel": "teaches"
     }
    ],
-   "why": "Knowing when something on a screen is time to stop and tell a trusted adult is facing the risks of digital media."
+   "why": "Knowing when something on a screen is time to stop and tell a trusted adult is facing the risks of digital media. GR.3.2.4.6: Knowing when to stop and fetch a trusted adult when something on a screen feels wrong is reflected, responsible use of digital media at Kita level."
   },
   "K:digital-tools-safely": {
    "rows": [
@@ -1521,9 +1525,13 @@
     {
      "id": "GR.3.2.4.5",
      "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.3.8",
+     "rel": "teaches"
     }
    ],
-   "why": "Naming digital tools and what they do and following the tablet steps is using technical devices safely and competently."
+   "why": "Naming digital tools and what they do and following the tablet steps is using technical devices safely and competently. GR.3.2.3.8: The child names digital tools and what each does (a camera makes a picture, a tablet plays a story) and follows the tablet steps: input producing an intended result."
   },
   "K:we-found-out": {
    "rows": [
@@ -2515,6 +2523,401 @@
     }
    ],
    "why": "Turning a starter shape into one's own picture is fantasy and creativity in pictorial design."
+  },
+  "K:animals-prepare-for-winter": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.3.1: The children find out how native animals get through the winter: curiosity about natural phenomena."
+  },
+  "K:caring-for-animals": {
+   "rows": [
+    {
+     "id": "GR.3.2.7.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "GR.3.2.7.1: Looking after a group animal or plant and treating small animals gently is meeting nature with room to act; it builds empathy (GR.3.2.2.2)."
+  },
+  "K:children-conference": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "GR.3.2.2.3: Voting in a children's conference and keeping to the decision is living the values and rules of democracy; counting the dots is early numeracy."
+  },
+  "K:dictate-a-story": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.1.2: The children tell a story, watch it written down and point along: positive experience of story and writing culture (early literacy)."
+  },
+  "K:electricity-detectives": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.7.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "GR.3.2.3.5: Finding what runs on a socket or a battery and staying safe near sockets is knowing everyday devices and handling them; saving electricity is a sustainable habit."
+  },
+  "K:emergency-112": {
+   "rows": [
+    {
+     "id": "GR.3.2.0.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.6.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "GR.3.2.0.1: Telling an emergency from a small problem and practising the 112 call is a life-practical skill for coping with life."
+  },
+  "K:festivals-of-the-world": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.2.4: Matching the festivals families celebrate, from Sankt Martin to Hanukkah and Eid al-Fitr, builds culture-sensitive competence and touches religious questions."
+  },
+  "K:flashlight-shadows": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.3.1: Making shadows with a torch and seeing them grow is exploring a natural phenomenon."
+  },
+  "K:garden-minibeasts": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.7.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "GR.3.2.3.1: Looking at small garden animals with a magnifier and counting their legs is exploring nature as a researcher."
+  },
+  "K:harvest-festival": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "GR.3.2.3.1: Sorting harvest foods by where they grew is learning about nature; what Erntedank celebrates touches religious questions (GR.3.2.2.3)."
+  },
+  "K:kita-garden": {
+   "rows": [
+    {
+     "id": "GR.3.2.0.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.7.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.0.2: Sowing in the Kita bed, watering by a calendar and watching it grow is growing vegetables in the Kita and meeting nature."
+  },
+  "K:kita-group-rules": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.2.3: Agreeing on the group's rules and telling a rule from its breaking is identifying with shared norms; it builds social-emotional competence."
+  },
+  "K:listening-to-noises": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.1.3: Listening closely to noises and their order lays auditory foundations for learning to read and write, through hearing (GR.3.2.5.1)."
+  },
+  "K:long-and-short-words": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.1.3: Clapping syllables and telling the longer word, not the bigger thing, is a precondition for learning to read and write."
+  },
+  "K:our-tree-through-the-year": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.7.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.3.1: Visiting the same tree in every season and drawing it is observing nature over time."
+  },
+  "K:print-around-us": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.1.2: Finding writing on signs and packages and making a scribbled shopping list is positive experience of the culture of writing (early literacy)."
+  },
+  "K:repair-not-throw-away": {
+   "rows": [
+    {
+     "id": "GR.3.2.7.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.7.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.7.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "GR.3.2.7.3 / GR.3.2.7.2: Mending broken things and making something new from old is a sustainable way of life and repairing damage done."
+  },
+  "K:school-way-practice": {
+   "rows": [
+    {
+     "id": "GR.3.2.0.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.0.3: Practising the school way and the safe crossing is learning safe behaviour in traffic."
+  },
+  "K:shared-meal": {
+   "rows": [
+    {
+     "id": "GR.3.2.6.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.0.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.6.6: Making a sandwich in order and laying the table for a shared meal is preparing food and a positive eating culture."
+  },
+  "K:tooth-brushing": {
+   "rows": [
+    {
+     "id": "GR.3.2.0.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.6.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "GR.3.2.0.4: The steps of brushing teeth morning and evening are dental hygiene; snacks good for the teeth touch healthy eating."
+  },
+  "P:advent-wreath-count": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.3.3: Counting the Advent candles, drawing flames to a die and saying one more is interest in numbers and amounts."
+  },
+  "P:baking-steps": {
+   "rows": [
+    {
+     "id": "GR.3.2.0.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "GR.3.2.0.2: Putting the steps of baking biscuits in order and keeping the oven rule is taking part in preparing food; counting the biscuits is early number."
+  },
+  "P:be-seen": {
+   "rows": [
+    {
+     "id": "GR.3.2.0.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.0.3: Knowing what helps to be seen in the dark (light clothes, reflectors) is safe behaviour in traffic."
+  },
+  "P:boot-pairs": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.3.4: Finding the pair of boots by colour, pattern, number of marks and cuff is comparing by attributes, an early mathematical competence."
+  },
+  "P:carnival-mask-mirror": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.3.3: Finding the mirror half of a mask and colouring the other half the same way is interest in shapes and their symmetry."
+  },
+  "P:carnival-word-cards": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.1.1: Naming the things of Fasching with their article and playing memory builds vocabulary and grammar in language acquisition."
+  },
+  "P:caterpillar-to-butterfly": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.3.1: Putting the life cycle of a butterfly in order is exploring a natural phenomenon."
+  },
+  "P:dressing-order": {
+   "rows": [
+    {
+     "id": "GR.3.2.0.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.0.1: Putting clothes on in a working order and choosing them for the cold is an everyday life-practical skill."
+  },
+  "P:easter-egg-patterns": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.3.4: Continuing and inventing patterns on Easter eggs is an early mathematical competence (early numeracy)."
+  },
+  "P:fire-brigade-kit": {
+   "rows": [
+    {
+     "id": "GR.3.2.0.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "GR.3.2.0.1: What the fire brigade needs, that fire is for adults and that 112 calls help is life-practical knowledge; sorting tools to jobs gives orientation."
+  },
+  "P:forest-bingo": {
+   "rows": [
+    {
+     "id": "GR.3.2.7.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.7.1: Looking for and ticking what they find on a forest day is meeting nature."
+  },
+  "P:harvest-table-count": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.3.3: Counting up to five things on the harvest table and telling which basket holds more is interest in numbers and amounts."
+  },
+  "P:lantern-patterns": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.3.4: Continuing lantern patterns and making one's own is an early mathematical competence."
+  },
+  "P:saint-martin-story": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "GR.3.2.1.2: Retelling the legend of Saint Martin from pictures in order is story culture; sharing the cloak touches values."
+  },
+  "P:snow-tracks": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "GR.3.2.3.1: Telling who left a track in the snow from the prints is exploring nature."
   }
  }
 }

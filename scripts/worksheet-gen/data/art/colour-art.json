@@ -1,6 +1,6 @@
 {
  "note": "Round 10 overlay (lib/colour-art.js, tools/colour-art.js install; livefix-1130/r10/INTEGRATION.md): the redrawn and new library drawings. `review` = where the native read passed the NEW drawing ({ lang: [role | \"*\"] }); empty = no rule is lifted and no new drawing appears. Never write a review here by hand without the read.",
- "count": 523,
+ "count": 529,
  "entries": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -14165,6 +14165,46 @@
    "review": {},
    "since": "2026-12-16"
   },
+  "sachunterricht/kinderzeitschrift": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "kinderzeitschrift@3x.webp",
+   "page": true,
+   "svgSha1": "79bcd9b204a9eb855323bff46e26453e9649c263",
+   "render": {
+    "512": "82cae7a38a7f48b0282ba1b4f5cd8d7098efd7d9",
+    "3x": "895cfdaf6e9cd13ec8b6a476cf9d143ef0f9763b"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.830078125,
+     0.08528645833333333,
+     0.9518229166666666,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "000000003fe03fffe03ffff03ffff03ffff03ffff03ffff01ffff01ffff81ffff81ffff81ffff81ffff81ffff81ffff81ffffc0ffffc0ffffc0ffffc0ffffc0ffffc0fff00030000",
+     "i": "0007f80ffff8fffff8fffff8fffff8fffffcfffffcfffffc7ffffc7ffffc7ffffc7ffffe7ffffe7ffffe7ffffe3ffffe3ffffe3fffff3fffff3fffff3fffff3fffff1ffff81fe000"
+    },
+    "ink": {
+     "l": 0.085,
+     "t": 0.028,
+     "w": 0.83,
+     "h": 0.952,
+     "foot": 0.327
+    }
+   },
+   "review": {},
+   "since": "2026-12-16"
+  },
   "sachunterricht/kirche": {
    "kind": "new",
    "vocabKey": null,
@@ -16045,6 +16085,46 @@
    "review": {},
    "since": "2026-12-08"
   },
+  "sachunterricht/postfiliale": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "postfiliale@3x.webp",
+   "page": true,
+   "svgSha1": "a59e92f5ccea290cf740ff2507e09674f2d1e32e",
+   "render": {
+    "512": "767edcb6176174977a7aad711dde103d2b8c9380",
+    "3x": "f10ac7f07a86c8a4d58324d1479b4de3a1619842"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.8131510416666666,
+     0.09700520833333333
+    ],
+    "masks": {
+     "a": "0000000000001ffff83ffffc7ffffe3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc7ffffe7ffffe000000000000",
+     "i": "3ffffc3ffffc7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffeffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.097,
+     "w": 0.952,
+     "h": 0.813,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-16"
+  },
   "sachunterricht/pusteblume": {
    "kind": "new",
    "vocabKey": null,
@@ -16164,6 +16244,46 @@
    },
    "review": {},
    "since": "2026-12-08"
+  },
+  "sachunterricht/radio": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "radio@3x.webp",
+   "page": true,
+   "svgSha1": "a25ef1b45eeea9861a03861addce5e520f3ab2ed",
+   "render": {
+    "512": "2bd653327e66641cca2e33d1be78e20ce9bc4157",
+    "3x": "ee5d0e9b67ec749e00940d0399b661d1b53f55b6"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9381510416666666,
+     0.030598958333333332,
+     0.9524739583333334,
+     0.02734375
+    ],
+    "masks": {
+     "a": "00000000000200000400000401ff8807fff00e00700c00303ffffc7ffffe7ffffefffffefffffefffffefffffefffffefffffefffffefffffefffffe7ffffe7ffffe3ffffc1c0038",
+     "i": "00000100000300000600000407ffe80ffff80c00301c00307ffffefffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe3c003c"
+    },
+    "ink": {
+     "l": 0.031,
+     "t": 0.027,
+     "w": 0.938,
+     "h": 0.952,
+     "foot": 0.496
+    }
+   },
+   "review": {},
+   "since": "2026-12-16"
   },
   "sachunterricht/rathaus": {
    "kind": "new",
@@ -17205,6 +17325,46 @@
    "review": {},
    "since": "2026-12-08"
   },
+  "sachunterricht/sonnenblumenkerne": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "sonnenblumenkerne@3x.webp",
+   "page": true,
+   "svgSha1": "7d8420de4d12f3e8b0c4d000fb1e483b9fc74d8d",
+   "render": {
+    "512": "a30db2207476679129cf4c88ca786540218e51cd",
+    "3x": "1b1ba608bb9094ac5a64e888316ff68683ec4b64"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.7708333333333334,
+     0.11783854166666667
+    ],
+    "masks": {
+     "a": "00000000000000000003ff0003ffe00ffff03ffffc7ffffe7ffffeffffff7ffffe7ffffe3ffffc1ffff80ffff007ffe001ff80007e001c00701cf07818f038006000000000000000",
+     "i": "00ff0003ffc007ffe00ffff03ffffc7ffffeffffffffffffffffffffffffffffff7ffffe3ffffc3ffffc1ffff80ffff007ffe003ffc000ff00007e001c00703ce07838f03810f000"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.118,
+     "w": 0.952,
+     "h": 0.771,
+     "foot": 0.424
+    }
+   },
+   "review": {},
+   "since": "2026-12-16"
+  },
   "sachunterricht/spargel": {
    "kind": "new",
    "vocabKey": null,
@@ -17244,6 +17404,46 @@
    },
    "review": {},
    "since": "2026-12-08"
+  },
+  "sachunterricht/spaten": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "spaten@3x.webp",
+   "page": true,
+   "svgSha1": "6518cfc8204d5b12dba3e54ac8335a192ec40897",
+   "render": {
+    "512": "0b2dc2a0105cfaeb432953cea315b69ea5837436",
+    "3x": "92e13e6cc2c23a14228d42a735cf2a2362e7e66b"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.3763020833333333,
+     0.3118489583333333,
+     0.9524739583333334,
+     0.02734375
+    ],
+    "masks": {
+     "a": "00000001f80000d000007000002000002000003000003000003000003000001000001000001800001800001800001800007f0000ff00007f00007f80007f80007f80007f80003000",
+     "i": "fffc00fff8003c70000fe00003c00001c00001e00001e00000e00000f00000f000007800007800007c00007e00007e0003fffe1ffffe1ffffe0fffff0fffff0fffff07ffff07fff0"
+    },
+    "ink": {
+     "l": 0.312,
+     "t": 0.027,
+     "w": 0.376,
+     "h": 0.952,
+     "foot": 0.504
+    }
+   },
+   "review": {},
+   "since": "2026-12-16"
   },
   "sachunterricht/spitzwegerich": {
    "kind": "new",
@@ -17404,6 +17604,46 @@
    },
    "review": {},
    "since": "2026-12-08"
+  },
+  "sachunterricht/stiefel-mit-nuessen": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "stiefel-mit-nuessen@3x.webp",
+   "page": true,
+   "svgSha1": "a61346a6319a1c049f5dfa4b703d0295dff2aef1",
+   "render": {
+    "512": "57a6dddf500a140b4cc0a16776b6d96aa70c35d5",
+    "3x": "54a952f00be0296ffce54443326b7773b189a36d"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9524739583333334,
+     0.024088541666666668,
+     0.9173177083333334,
+     0.044921875
+    ],
+    "masks": {
+     "a": "000000000800001c00003e00003e00003e00003f00007f0001ff8001ff8001ff8000ff8000ff8000ff8000ff8001ff8007ff001fff001fff3c1fff3c1fffbe7fffff7ffffe000000",
+     "i": "000c00001c00003e00003e00003e00003e00007f0000ff8001ff8001ff8001ff8000ff8000ff8000ff8000ff8001ff8007ff801fff801fff9c3fffbc3fffbc3fffbffffffffffffe"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.045,
+     "w": 0.952,
+     "h": 0.917,
+     "foot": 0.501
+    }
+   },
+   "review": {},
+   "since": "2026-12-16"
   },
   "sachunterricht/stjarngosse": {
    "kind": "new",

@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings (redrawn and new library pictures, r10/INTEGRATION.md) the owner accepted, locked like the image library (tools/art-guard.js --set=colour). Keys are \"<theme>/<noun>\" (art-src/colour/<theme>/<noun>.svg). Never delete, move or overwrite one; a deliberate fix goes --set=colour --unlock=<theme>/<noun> → change → --lock.",
  "set": "colour",
- "count": 502,
+ "count": 508,
  "files": {
   "4th of July/balloon": "8e1df030c5ceb76557945a5904582b661b9bf6cf",
   "4th of July/drum": "c18e00eed7e07e7c49e7a59392eae0d52184ec94",
@@ -318,6 +318,7 @@
   "sachunterricht/katze-schnurrt": "7bae560d91cc24572930dd817b67a2836ea7d326",
   "sachunterricht/kerze-am-vorhang": "8f6de474a1edb4acc7db85d44a1fb042eaaa87e2",
   "sachunterricht/kinder-laternenumzug": "6e56f8f6c094f7cb9baef65fc2968ec586608550",
+  "sachunterricht/kinderzeitschrift": "79bcd9b204a9eb855323bff46e26453e9649c263",
   "sachunterricht/kirche": "a78e631752b36475645d03ea65f97e8a97021469",
   "sachunterricht/klette": "5175a2edc9ffaa2f3191c4cc6a7554a05908834e",
   "sachunterricht/koerper-badekleidung": "51f554106b7a6fb857c5ddc5436329ec927e8195",
@@ -365,9 +366,11 @@
   "sachunterricht/pflaster": "15c66c9212425db21e23cee8fd602862f25d7268",
   "sachunterricht/plastikbeutel": "18bcd6935a4686e30cf3972efba682044721849d",
   "sachunterricht/plastiklineal": "265fefa251dd7ede864caa022ae555ddd4b9f6b2",
+  "sachunterricht/postfiliale": "a59e92f5ccea290cf740ff2507e09674f2d1e32e",
   "sachunterricht/pusteblume": "6e24d281bcfa5e0427bd33fcf46ad72edc0a221c",
   "sachunterricht/putzmittel-sparsam": "37eb004390d6eec4903896a55ffc9024e1ccbdb0",
   "sachunterricht/radiergummi": "6fda210865ef813aa6b9b85f9543de68c38525c7",
+  "sachunterricht/radio": "a25ef1b45eeea9861a03861addce5e520f3ab2ed",
   "sachunterricht/rathaus": "3adc12e4d29ac6e632da637bc38d509236b32fe9",
   "sachunterricht/recht-bildung": "a000da3ca77787959df4fb24ca0ed714ed39e0e3",
   "sachunterricht/recht-gesundheit": "51975362c6e6ecddc92eb5324797bc85b03fd770",
@@ -394,11 +397,14 @@
   "sachunterricht/situation-kitzeln": "9208c97a7b2f069b0a35d942979ed62743123b6c",
   "sachunterricht/situation-oma-umarmung": "a2e301bc96736fb96446250d68393bd778beb895",
   "sachunterricht/solaranlage": "5271eef4b43c4f674fa1beef37965d48bc406a5c",
+  "sachunterricht/sonnenblumenkerne": "7d8420de4d12f3e8b0c4d000fb1e483b9fc74d8d",
   "sachunterricht/spargel": "4134307bb4fe09480592eff55d69dd5fbb05bf01",
+  "sachunterricht/spaten": "6518cfc8204d5b12dba3e54ac8335a192ec40897",
   "sachunterricht/spitzwegerich": "15d48ef9148f258de5afedbdba702748dd2052e1",
   "sachunterricht/spueltaste-klein": "08e110fe13f54260dc613ba4dd90a94f5853c9dc",
   "sachunterricht/stadt": "5fa15b25e0a88bbf9d24ea7df834e219c7e5f80c",
   "sachunterricht/stadtmauer": "04f30739e179f9350cba4a13f6cceca287c27ab3",
+  "sachunterricht/stiefel-mit-nuessen": "a61346a6319a1c049f5dfa4b703d0295dff2aef1",
   "sachunterricht/stjarngosse": "9b2083186bb52108cccafe40a22fb4a4de52eb9c",
   "sachunterricht/strasse-mit-abgasen": "bb0dca937dc1dd47cdd6f58b757645963e360208",
   "sachunterricht/streichhoelzer": "ddbc6dc35df92158cf076af238c7f1b198f80f4a",
@@ -2496,6 +2502,13 @@
    "row": "K-985 Die Geschichte von Sankt Martin (German Kita, KITA-1)",
    "accepted": "2026-12-16"
   },
+  "sachunterricht/kinderzeitschrift": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "G1-955..959 Spaten, Nikolausstiefel, Sonnenblumenkerne, Radio, Kinderzeitschrift, Post (German Sachunterricht Klasse 1, SUB-2)",
+   "accepted": "2026-12-16"
+  },
   "sachunterricht/kirche": {
    "kind": "new",
    "vocabKey": null,
@@ -2825,6 +2838,13 @@
    "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/postfiliale": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "G1-955..959 Spaten, Nikolausstiefel, Sonnenblumenkerne, Radio, Kinderzeitschrift, Post (German Sachunterricht Klasse 1, SUB-2)",
+   "accepted": "2026-12-16"
+  },
   "sachunterricht/pusteblume": {
    "kind": "new",
    "vocabKey": null,
@@ -2845,6 +2865,13 @@
    "page": true,
    "row": "German Sachunterricht Klasse 3 page drawings, batch F (Klasse-3 teacher review 2026-12-09)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/radio": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "G1-955..959 Spaten, Nikolausstiefel, Sonnenblumenkerne, Radio, Kinderzeitschrift, Post (German Sachunterricht Klasse 1, SUB-2)",
+   "accepted": "2026-12-16"
   },
   "sachunterricht/rathaus": {
    "kind": "new",
@@ -3028,12 +3055,26 @@
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/sonnenblumenkerne": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "G1-955..959 Spaten, Nikolausstiefel, Sonnenblumenkerne, Radio, Kinderzeitschrift, Post (German Sachunterricht Klasse 1, SUB-2)",
+   "accepted": "2026-12-16"
+  },
   "sachunterricht/spargel": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/spaten": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "G1-955..959 Spaten, Nikolausstiefel, Sonnenblumenkerne, Radio, Kinderzeitschrift, Post (German Sachunterricht Klasse 1, SUB-2)",
+   "accepted": "2026-12-16"
   },
   "sachunterricht/spitzwegerich": {
    "kind": "new",
@@ -3062,6 +3103,13 @@
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/stiefel-mit-nuessen": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "G1-955..959 Spaten, Nikolausstiefel, Sonnenblumenkerne, Radio, Kinderzeitschrift, Post (German Sachunterricht Klasse 1, SUB-2)",
+   "accepted": "2026-12-16"
   },
   "sachunterricht/stjarngosse": {
    "kind": "new",

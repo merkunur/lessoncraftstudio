@@ -63,14 +63,7 @@ const FORBIDDEN = new Set(['vehicles/fire_truck', 'pets/hamster', 'pets/gerbil']
 const SAFETY = new Set(['nadel', 'saeen', 'ort']);
 /** the drawings still to be made: the only slots a page may show ("waits for drawings") */
 const SLOTS_OK = {
-  'G1-951': ['fichtenzweig', 'tanne', 'tannenzweig', 'tannenzapfen'],
-  'G1-952': ['kuckuck', 'kranich'],
-  'G1-953': ['koerper-badekleidung'],
-  'G1-955': ['pflanzkelle', 'spaten'],
-  'G1-956': ['stiefel-mit-nuessen'],
-  'G1-957': ['sonnenblumenkerne'],
-  'G1-958': ['radio', 'kinderzeitschrift'],
-  'G1-959': ['postfiliale'],
+  // all 14 Klasse-1 slots drawn 2026-12-17 (art batches SUB-1, SUB-2: theme sachunterricht)
 };
 const ALL_SLOTS = new Set(Object.values(SLOTS_OK).flat());
 /** a du-form on the teacher's page (outside a quoted sentence of a child) */

@@ -6,3 +6,5 @@ module.exports = makeSuDe3dType({
   id: "G3-866", slug: "where-people-live-germany", mode: "wohnen", exerciseType: "maps",
   i18n: { en: {"title":"Where People Live in Germany and Why (German)","instruction":"Read about each area. Check many or few people."} },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G3-866'));

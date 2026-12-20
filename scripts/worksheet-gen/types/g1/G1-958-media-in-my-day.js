@@ -7,3 +7,5 @@ module.exports = makeSuDe1bType({
   id: "G1-958", slug: "media-in-my-day", mode: "medien", exerciseType: "sorting-categories",
   i18n: { en: { title: "Books, Audio Stories, Tablets: Media in My Day (German)", instruction: "Is it to listen to, to read on paper or with a screen? Check." } },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G1-958'));

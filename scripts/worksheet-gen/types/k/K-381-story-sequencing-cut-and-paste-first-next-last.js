@@ -14,3 +14,5 @@ module.exports = {
   difficulty: { 1: { ...D, stories: 1, tile: 186, frame: 196, frameH: 150, gap: 20, grow: 160 }, 2: D, 3: { ...D, panels: 4, sub: "sub4", tile: 132, frame: 140, frameH: 108, gap: 20 } },
   i18n: { en: { title: "Story Sequencing Cut and Paste: First, Next, Last", instruction: "Cut out the pictures on each strip and glue them on the line with the same mark, in the empty frames above First, Next and Last." } },
 };
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-381'));

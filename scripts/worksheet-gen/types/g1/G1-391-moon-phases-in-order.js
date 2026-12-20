@@ -13,3 +13,5 @@ module.exports = {
   i18n: { en: { title: "Moon Phases in Order", instruction: "The wedge in each row shows if the lit part of the Moon grows or shrinks, so write 1 to 5 under the moons in that order." } },
   gradeBand: "G1",
 };
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G1-391'));

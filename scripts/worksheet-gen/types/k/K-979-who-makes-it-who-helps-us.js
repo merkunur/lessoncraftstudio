@@ -11,3 +11,5 @@ module.exports = germanTwin('K-979', () => makeSkType({
   difficulty: {"1":{"n":2},"2":{"n":4},"3":{"n":4,"draw":true}},
   i18n: { en: { title: "Who Makes It? Who Helps Us? (German)", instruction: "Draw a line from each worker to what they make or do." } },
 }));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-979'));

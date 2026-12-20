@@ -8,3 +8,5 @@ module.exports = germanK(makeCurrEnT4Type({
   i18n: { en: { title: "Places Around the World and How People Live There", instruction: "Read the place cards. Write the letter of the place each sentence tells about." } },
 }));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-777'));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G2-777'));

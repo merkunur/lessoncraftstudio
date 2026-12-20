@@ -26,3 +26,5 @@ module.exports = {
   i18n: { en: { title: 'Which One? {UNIT}', instruction: 'Look at the picture and read the word. Circle the right letters under it, then write them in the dashed box.' } },
   unitAxis: base.unitAxisFor('choice'),
 };
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G2-324'));

@@ -7,3 +7,5 @@ module.exports = germanK(makeNosoType({
   id: "G1-772", slug: "animal-tracks-in-the-snow", mode: "spar", exerciseType: "science-match", gradeBand: "G1",
   i18n: { en: { title: "Animal Tracks in the Snow (Swedish)", instruction: "Who walked here? Draw a line from the track to the animal." } },
 }), 'sv');
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G1-772'));

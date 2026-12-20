@@ -11,3 +11,5 @@ module.exports = germanTwin('K-980', () => makeSkType({
   difficulty: {"1":{"big":true,"dots":true},"2":{"more":true},"3":{"more":true,"star":true}},
   i18n: { en: { title: "Land and Water on the Globe (German)", instruction: "Color the water blue and the land green. Is there more water or more land?" } },
 }));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-980'));

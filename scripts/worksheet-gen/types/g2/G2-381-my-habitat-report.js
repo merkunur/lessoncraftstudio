@@ -13,3 +13,5 @@ module.exports = {
   i18n: { en: { title: "My Habitat Report", instruction: "In the picture, draw three animals that live there, write their names and a plant that grows there, and circle the word that fits this habitat." } },
   gradeBand: "G2",
 };
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G2-381'));

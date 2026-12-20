@@ -1361,3 +1361,5 @@ module.exports = {
   // the lookalike TABLE (data, not logic) so the gate can assert it without a second copy that drifts
   _LOOKALIKES: LOOKALIKES,
 };
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G1-308'));

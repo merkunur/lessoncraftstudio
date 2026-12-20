@@ -9,3 +9,5 @@ module.exports = germanTwin('G2-912', () => makeTx2Type({
   id: 'G2-912', slug: 'read-and-make-a-timeline-germany',
   i18n: { en: { title: "Read and Make a Timeline (German)", instruction: "Read the timeline. Circle the right answers." } },
 }));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G2-912'));

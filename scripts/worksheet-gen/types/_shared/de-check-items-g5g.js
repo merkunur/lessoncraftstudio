@@ -284,6 +284,10 @@ module.exports = function (api) {
     ['Warum stimmen Gruppen ab?', 'damit alle mitbestimmen können', 'damit einer allein bestimmt', 'damit niemand bestimmt'],
     ['Wie viele Stimmen zeigt die Strichliste: ein Fünferbündel und noch zwei Striche?', '7', '6', '5'],
     ['Wie viele Stimmen zeigt die Strichliste: zwei Fünferbündel und noch ein Strich?', '11', '10', '12'],
+    ['Wie stimmt eine Klasse geheim ab?', 'Jedes Kind schreibt seine Wahl auf einen Zettel.', 'Alle rufen laut durcheinander.', 'Die Lehrerin entscheidet allein.'],
+    ['Zwei Vorschläge haben gleich viele Stimmen. Was ist fair?', 'noch einmal abstimmen', 'der lauteste Vorschlag gewinnt', 'das größte Kind entscheidet'],
+    ['Worüber kann eine Klasse abstimmen?', 'über ein Spiel für die Pause', 'über die Noten im Diktat', 'über das Wetter am Wochenende'],
+    ['8 Kinder sind für Fußball, 12 Kinder sind für Fangen. Was spielt die Klasse?', 'Fangen', 'Fußball', 'beides zugleich'],
   ]);
   reg('G2-615', [
     ['Welches Problem verhindert die Regel „Hunde an die Leine“?', 'Hunde laufen frei herum und erschrecken Menschen.', 'Autos fahren zu schnell.', 'Müll liegt im Park.'],
@@ -754,6 +758,10 @@ module.exports = function (api) {
     ['Wozu braucht die Feuerwehr ein Atemschutzgerät?', 'damit sie im Rauch atmen kann', 'damit sie schneller fährt', 'damit sie Wasser spart'],
     ['Wozu braucht die Feuerwehr die Drehleiter?', 'um bis in hohe Stockwerke zu kommen', 'um Wasser zu kochen', 'um Autos zu waschen'],
     ['Wer löscht in vielen Orten in Deutschland Brände?', 'Freiwillige, die noch einen anderen Beruf haben', 'nur Polizisten', 'nur Kinder'],
+    ['Womit löscht die Feuerwehr ein Feuer meistens?', 'mit Wasser', 'mit Sand aus dem Sandkasten', 'mit Milch'],
+    ['Was schützt Feuerwehrleute vor Hitze und Flammen?', 'Schutzanzug, Helm und Handschuhe', 'T-Shirt und kurze Hose', 'Schlafanzug und Hausschuhe'],
+    ['Welche Aufgabe heißt bei der Feuerwehr „Bergen“?', 'ein Unfallauto aus dem Graben ziehen', 'ein brennendes Haus löschen', 'vor einem Sturm warnen'],
+    ['Wo stehen die Feuerwehrautos, wenn kein Einsatz ist?', 'im Feuerwehrhaus', 'im Rathaus', 'in der Schule'],
     ['Kommt die Feuerwehr nur, wenn es brennt?', 'Nein, sie hilft auch bei Unfällen und Unwettern.', 'Ja, nur bei Feuer.', 'Ja, nur in der Nacht.'],
   ]);
   // de3-su-kraefte-und-bewegung
@@ -1244,4 +1252,653 @@ module.exports = function (api) {
     ['Was zeigt dir die Windrose auf einem Plan?', 'die Himmelsrichtungen', 'wie warm es ist', 'wie spät es ist'],
     ['Auf dem Plan ist Norden oben. Der See liegt links von der Schule. Wo liegt der See von der Schule aus?', 'im Westen', 'im Osten', 'im Süden'],
   ]);
+
+  /* ================================================================ G5b (2026-12-20): the types the first pass left without cards */
+  // de1-su-gefuehle-und-hilfe (lessons 5-9)
+  reg('G1-841', [
+    ['Für manche Medikamente schreibt die Ärztin etwas auf. Wie heißt das?', 'ein Rezept', 'ein Zeugnis', 'eine Postkarte'],
+    ['Wo bekommt man ein Medikament mit Rezept?', 'in der Apotheke', 'im Spielzeugladen', 'am Kiosk'],
+    ['Von wem nimmst du ein Medikament?', 'von meinen Eltern', 'von einem Freund', 'von einem fremden Menschen'],
+    ['Unter der Spüle steht eine Flasche mit Putzmittel. Was machst du?', 'Ich lasse sie stehen und sage es einem Erwachsenen.', 'Ich rieche daran.', 'Ich probiere einen Schluck.'],
+    ['Auf dem Tisch liegen bunte Tabletten. Sie sehen aus wie Bonbons. Was machst du?', 'Ich esse keine und sage es einem Erwachsenen.', 'Ich esse eine.', 'Ich teile sie mit meiner Schwester.'],
+    ['Was schadet deinem Körper?', 'Zigaretten und Alkohol', 'Wasser und Obst', 'Schlaf und Bewegung'],
+    ['Deine Freundin will dir eine von ihren Halstabletten geben. Was sagst du?', 'Nein danke, ich nehme nur meine eigenen Medikamente.', 'Ja, gern, gib mir eine.', 'Gib mir lieber zwei.'],
+  ]);
+  reg('G1-950', [
+    ['Was lernst du auswendig, damit du Hilfe bekommst?', 'die Telefonnummer meiner Eltern', 'die Farbe unseres Autos', 'den Geburtstag meiner Lehrerin'],
+    ['Eine Telefonnummer hat zwei Teile. Welche?', 'die Vorwahl und die Rufnummer', 'die Straße und die Hausnummer', 'den Tag und den Monat'],
+    ['Welches ist eine Telefonnummer?', '030 23125 456', 'Lindenstraße 12', '5. Mai 2019'],
+    ['Du hast dich im Kaufhaus verlaufen. Wem sagst du die Nummer deiner Eltern?', 'der Verkäuferin an der Kasse', 'einem Kind, das vorbeiläuft', 'niemandem'],
+    ['Ein fremder Mann auf der Straße fragt nach der Telefonnummer deiner Eltern. Was machst du?', 'Ich sage sie ihm nicht und gehe weg.', 'Ich sage sie ihm laut.', 'Ich schreibe sie ihm auf einen Zettel.'],
+    ['Wie lernst du die Nummer gut?', 'Ich übe sie jeden Tag.', 'Ich höre sie einmal.', 'Ich sage sie nur am Geburtstag.'],
+  ]);
+  reg('G1-652', [
+    ['Dein Freund will vor dem Mittagessen die Hände nicht waschen. Was sagst du freundlich?', 'Komm, wir waschen vor dem Essen die Hände!', 'Iih, deine Hände sind schmutzig!', 'Egal, wasch sie nicht.'],
+    ['Ein Kind sitzt in der Pause allein. Wie hilfst du ihm, sich zu bewegen?', 'Ich frage: „Willst du mit uns Ball spielen?“', 'Ich lasse es allein sitzen.', 'Ich sage den anderen, dass es nicht mitspielen darf.'],
+    ['Es ist heiß, und deine Freundin steht in der prallen Sonne. Wie erinnerst du sie freundlich?', '„Setz dich doch zu mir in den Schatten!“', '„Komm sofort raus aus der Sonne!“', '„Lauf noch ein bisschen in der Sonne!“'],
+    ['Dein Freund ist hingefallen und hat sich wehgetan. Was machst du?', 'Ich hole einen Erwachsenen.', 'Ich lache.', 'Ich spiele weiter.'],
+    ['Wie klingt eine gute Erinnerung an einen Freund?', 'freundlich', 'laut und herrisch', 'gemein'],
+    ['Dein Freund hat nach dem Rennen Durst. Woran erinnerst du ihn?', 'Wasser zu trinken', 'noch mehr zu rennen', 'Süßigkeiten zu essen'],
+  ]);
+  reg('G1-958', [
+    { q: 'Wie benutzt du dieses Medium?', f: 'classroom/book=Buch', right: 'zum Lesen auf Papier', wrong: ['zum Hören', 'mit Bildschirm'] },
+    { q: 'Wie benutzt du dieses Medium?', f: 'around the house/television=Fernseher', right: 'mit Bildschirm', wrong: ['zum Hören', 'zum Lesen auf Papier'] },
+    { q: 'Wie benutzt du dieses Medium?', f: 'post office/letter=Brief', right: 'zum Lesen auf Papier', wrong: ['zum Hören', 'mit Bildschirm'] },
+    { q: 'Wie benutzt du dieses Medium?', f: { art: 'radio', w: 'Radio' }, right: 'zum Hören', wrong: ['zum Lesen auf Papier', 'mit Bildschirm'] },
+    { q: 'Welches Medium ist zum Hören?', pics: [{ art: 'hoerspiel', w: 'Hörspiel' }, 'classroom/book=Buch', 'post office/letter=Brief'] },
+    { q: 'Welches Medium hat einen Bildschirm?', pics: ['classroom/tablet=Tablet', 'classroom/book=Buch', 'post office/letter=Brief'] },
+    ['Was bringen uns Medien?', 'Geschichten, Musik und Nachrichten', 'Essen und Trinken', 'Wärme und Licht'],
+  ]);
+  reg('G1-896', [
+    ['Eine Nachricht im Spiel macht dir Angst. Was tust du zuerst?', 'Ich höre auf und antworte nicht.', 'Ich antworte sofort.', 'Ich spiele weiter.'],
+    ['Etwas im Internet macht dir Angst. Zu wem gehst du?', 'zu einem Erwachsenen, dem ich vertraue', 'zu einem Fremden im Chat', 'zu niemandem'],
+    ['Du holst dir Hilfe bei einem Erwachsenen. Was zeigst du ihm?', 'den Bildschirm', 'meine Brotdose', 'meine Schuhe'],
+    ['Jemand im Internet schreibt: „Sag es niemandem.“ Was machst du?', 'Ich sage es einem Erwachsenen, dem ich vertraue.', 'Ich behalte es als Geheimnis.', 'Ich schicke ihm ein Foto von mir.'],
+    ['Kinder in einem Chat beschimpfen dich. Was machst du?', 'Ich höre auf, zeige es einem Erwachsenen und erzähle es.', 'Ich schimpfe zurück.', 'Ich lese jede gemeine Nachricht weiter.'],
+    ['Ein Spieler, den du nicht kennst, fragt nach deiner Adresse. Was machst du?', 'Ich sage es einem Erwachsenen.', 'Ich schreibe sie ihm.', 'Ich frage einen Freund, ob er sie schreibt.'],
+  ]);
+  // de1-su-schule-und-umgebung (lessons 3, 6)
+  reg('G1-778', [
+    ['Ihr macht einen Rundgang um die Schule. Wo geht ihr?', 'auf dem Gehweg', 'mitten auf der Straße', 'auf dem Radweg'],
+    ['Wo geht ihr auf dem Rundgang über die Straße?', 'am Zebrastreifen oder an der Ampel', 'zwischen zwei parkenden Autos', 'gleich hinter einer Kurve'],
+    ['Was ist auf dem Rundgang wichtig?', 'bei der Gruppe bleiben', 'allein vorauslaufen', 'fremde Hunde streicheln'],
+    ['Ihr dürft auf dem Rundgang fotografieren. Was fotografierst du nicht?', 'fremde Menschen', 'die Brücke', 'den Spielplatz'],
+    ['Ihr seht auf dem Rundgang einen Bach. Wie kommt ihr trocken auf die andere Seite?', 'über die Brücke', 'mit der Schaukel', 'quer über das Feld'],
+    ['Was ist ein Feld?', 'Land, auf dem Bauern etwas anbauen', 'ein Platz mit Schaukel und Rutsche', 'ein Weg über einen Fluss'],
+  ]);
+  reg('G1-854', [
+    ['Ist ein Berg eine Landschaft, ein Gewässer oder Wetter?', 'eine Landschaft', 'ein Gewässer', 'Wetter'],
+    ['Ist ein Fluss eine Landschaft, ein Gewässer oder Wetter?', 'ein Gewässer', 'eine Landschaft', 'Wetter'],
+    ['Ist ein Gewitter eine Landschaft, ein Gewässer oder Wetter?', 'Wetter', 'eine Landschaft', 'ein Gewässer'],
+    ['Ist ein Tal eine Landschaft, ein Gewässer oder Wetter?', 'eine Landschaft', 'ein Gewässer', 'Wetter'],
+    ['Menschen fällen Bäume und bauen aus dem Holz Häuser. Was ist das Holz?', 'etwas aus der Natur, das wir nutzen', 'eine Landschaft', 'Wetter'],
+    ['Eine Insel ist Land, …', 'um das überall Wasser ist', 'um das überall Berge sind', 'auf dem immer Schnee liegt'],
+    ['Was ist Wetter?', 'wie die Luft draußen heute ist', 'wie hoch ein Berg ist', 'wie tief ein See ist'],
+  ]);
+  // de1-su-hoeren-und-schall (lesson 5)
+  reg('G2-859', [
+    ['Welches Geräusch ist laut?', 'ein Feueralarm', 'Flüstern', 'eine schnurrende Katze'],
+    ['Welches Geräusch ist leise?', 'Flüstern', 'eine Autohupe', 'die Schulklingel'],
+    ['Warum ist ein Feueralarm laut?', 'damit alle ihn hören und schnell hinausgehen', 'damit alle weiterschlafen', 'damit er niemanden stört'],
+    ['Warum flüstern wir in der Bücherei?', 'damit wir andere nicht stören', 'damit die Bücher trocken bleiben', 'damit uns alle hören'],
+    ['Warum hat ein Krankenwagen ein lautes Martinshorn?', 'damit die Autos ihm Platz machen', 'damit er langsamer fahren kann', 'damit die Menschen einschlafen'],
+    ['Ein leises Schlaflied hilft …', 'einem Baby beim Einschlafen', 'einem Hund, von weit weg zu kommen', 'einem Baby beim Aufwachen'],
+  ]);
+  // de1-su-licht-und-spiegel (lesson 5)
+  reg('G1-870', [
+    ['Was hilft Schiffen, nachts die Küste zu sehen?', 'ein Leuchtturm', 'eine Türklingel', 'ein Briefkasten'],
+    ['Eine Leselampe hilft dir, …', 'die Seite zu sehen', 'Musik zu hören', 'trocken zu bleiben'],
+    ['Ein Rückstrahler am Fahrrad hilft den Autofahrern, …', 'das Fahrrad im Dunkeln zu sehen', 'schneller zu fahren', 'einen Parkplatz zu finden'],
+    ['Eine Ampel zeigt den Autos, …', 'wann sie halten und wann sie fahren', 'wo es Benzin gibt', 'wann sie schlafen sollen'],
+    ['Warum hat ein Feuerwehrauto ein Blaulicht?', 'damit die anderen Autos Platz machen', 'damit es schön aussieht', 'damit es im Auto warm ist'],
+    ['Früher hatten die Menschen Kerzen als Licht. Wie hat das elektrische Licht geholfen?', 'Die Menschen konnten nachts gut sehen.', 'Die Menschen brauchten mehr Kerzen.', 'Die Nächte wurden viel kürzer.'],
+  ]);
+  // de1-su-winterzeit (lessons 3, 4)
+  reg('G1-772', [
+    ['Welches Tier hat Hufe aus zwei Teilen?', 'das Reh', 'der Fuchs', 'das Eichhörnchen'],
+    ['Bei welchem Tier landen die großen Hinterpfoten vor den kleinen Vorderpfoten?', 'beim Hasen', 'beim Reh', 'bei der Krähe'],
+    ['Welches Tier hat drei Zehen nach vorn und eine nach hinten?', 'die Krähe', 'der Hund', 'der Hase'],
+    ['Die Pfotenabdrücke liegen in einer geraden Reihe wie an einer Schnur. Wer war das?', 'der Fuchs', 'der Hase', 'die Krähe'],
+    ['Was verrät dir eine Spur im Schnee?', 'welches Tier hier gelaufen ist', 'wie das Tier heißt', 'was das Tier gestern gefressen hat'],
+    ['Warum siehst du Tierspuren im Schnee so gut?', 'Die Pfoten drücken sich in den weichen Schnee.', 'Die Tiere malen sie mit Farbe.', 'Der Schnee leuchtet im Dunkeln.'],
+  ]);
+  reg('G1-363', [
+    { q: 'An welchem Tag brauchst du einen Regenschirm?', s: 'Wetterbericht: Montag Sonne, Dienstag Regen, Mittwoch Wind.', right: 'am Dienstag', wrong: ['am Montag', 'am Mittwoch'] },
+    { q: 'An welchem Tag ist es windig?', s: 'Wetterbericht: Montag Regen, Dienstag Schnee, Mittwoch Wind.', right: 'am Mittwoch', wrong: ['am Montag', 'am Dienstag'] },
+    { q: 'An welchem Tag fällt Schnee?', s: 'Wetterbericht: Donnerstag Schnee, Freitag Sonne, Samstag Regen.', right: 'am Donnerstag', wrong: ['am Freitag', 'am Samstag'] },
+    { q: 'An welchem Tag brauchst du eine Sonnenbrille?', s: 'Wetterbericht: Montag Regen, Dienstag Gewitter, Mittwoch Sonne.', right: 'am Mittwoch', wrong: ['am Montag', 'am Dienstag'] },
+    { q: 'An welchem Tag bleibt ihr wegen des Gewitters lieber drinnen?', s: 'Wetterbericht: Donnerstag Wind, Freitag Gewitter, Samstag Sonne.', right: 'am Freitag', wrong: ['am Donnerstag', 'am Samstag'] },
+    { q: 'An wie vielen Tagen regnet es?', s: 'Wetterbericht: Montag Regen, Dienstag Sonne, Mittwoch Regen, Donnerstag Wind.', right: 'an 2 Tagen', wrong: ['an 1 Tag', 'an 3 Tagen'] },
+  ]);
+  // de1-su-sonne-mond-sterne (lessons 1, 5)
+  reg('G1-391', [
+    ['Nach dem Neumond wird der helle Teil des Mondes jeden Abend …', 'größer', 'kleiner', 'gar nicht anders'],
+    ['Was kommt zwischen Neumond und Vollmond?', 'das erste Viertel', 'das letzte Viertel', 'noch ein Neumond'],
+    ['Was kommt zwischen Vollmond und Neumond?', 'das letzte Viertel', 'das erste Viertel', 'noch ein Vollmond'],
+    ['Der Mond nimmt zu. Welche dieser Formen kommt bald?', 'der Vollmond', 'der Neumond', 'das letzte Viertel'],
+    ['Der Mond nimmt ab. Welche dieser Formen kommt bald?', 'der Neumond', 'der Vollmond', 'das erste Viertel'],
+    ['Welche Reihe ist richtig?', 'Neumond, erstes Viertel, Vollmond, letztes Viertel', 'Neumond, Vollmond, erstes Viertel, letztes Viertel', 'Vollmond, Neumond, letztes Viertel, erstes Viertel'],
+  ]);
+  reg('G1-868', [
+    ['Ein Modell von Sonne und Erde ist …', 'viel kleiner als das Echte', 'genauso groß wie das Echte', 'heißer als die echte Sonne'],
+    ['Was ist gut an einem Modell vom Himmel?', 'Man sieht alles auf einmal.', 'Es ist so groß wie der Himmel.', 'Es ist so heiß wie die Sonne.'],
+    ['Im Modell ist ein Ball die Erde und eine Lampe die Sonne. Die Lampe ist …', 'nicht so heiß wie die Sonne', 'heißer als die Sonne', 'die echte Sonne'],
+    ['Ein Modell zeigt etwas Echtes …', 'kleiner oder einfacher', 'genau in echter Größe', 'lauter'],
+    ['Warum benutzen wir ein Modell von Sonne, Erde und Mond?', 'Die echten sind zu groß und zu weit weg.', 'Die echten sind sehr klein.', 'Die echten sind im Klassenzimmer.'],
+    ['Ein Globus ist ein Modell der Erde. Was kann er zeigen?', 'wo Land und Meere sind', 'wie heiß die Sonne heute ist', 'wie das Wetter morgen wird'],
+  ]);
+  // de1-su-tiere-pflanzen-wachsen (lessons 1, 2, 6)
+  reg('G1-377', [
+    ['Wohin legt ein Schmetterling seine Eier?', 'auf ein Blatt', 'ins Wasser', 'in ein Vogelnest'],
+    ['Was frisst die Raupe?', 'Blätter', 'Fleisch', 'Steine'],
+    ['Die Raupe wird immer dicker. Warum?', 'Sie frisst sehr viel.', 'Sie schläft den ganzen Tag.', 'Sie trinkt viel Regenwasser.'],
+    ['Was kommt aus der Puppe heraus?', 'ein Schmetterling', 'eine Raupe', 'ein Ei'],
+    ['Was kommt im Leben eines Schmetterlings zuerst?', 'das Ei', 'die Raupe', 'die Puppe'],
+    ['Welche Reihe ist richtig?', 'Ei, Raupe, Puppe, Schmetterling', 'Raupe, Ei, Schmetterling, Puppe', 'Ei, Puppe, Raupe, Schmetterling'],
+  ]);
+  reg('G1-389', [
+    ['Wohin legt die Froschmutter ihre Eier?', 'ins Wasser', 'auf einen Baum', 'in den Sand'],
+    ['Was schlüpft aus einem Froschei?', 'eine Kaulquappe', 'ein kleiner Frosch', 'eine Raupe'],
+    ['Was wächst einer Kaulquappe zuerst?', 'die Hinterbeine', 'die Vorderbeine', 'Flügel'],
+    ['Was verschwindet, wenn aus der Kaulquappe ein Frosch wird?', 'der Schwanz', 'die Beine', 'die Augen'],
+    ['Wo lebt eine Kaulquappe?', 'im Wasser', 'auf einer Wiese', 'in einem Baum'],
+    ['Welche Reihe ist richtig?', 'Ei, Kaulquappe, Kaulquappe mit Beinen, Frosch', 'Kaulquappe, Ei, Frosch, Kaulquappe mit Beinen', 'Ei, Frosch, Kaulquappe, Kaulquappe mit Beinen'],
+  ]);
+  reg('G1-641', [
+    ['Was haben die Bohnenkeimlinge wie die große Bohnenpflanze?', 'die gleiche Blattform', 'die gleiche Größe', 'schon Bohnen'],
+    ['Sind alle Bohnenkeimlinge genau gleich?', 'Nein, manche sind größer oder haben mehr Blätter.', 'Ja, jeder Keimling ist genau gleich.', 'Nein, aus manchen wird eine Erbse.'],
+    ['Ein Keimling ist …', 'eine junge Pflanze', 'ein großer Baum', 'eine Samentüte'],
+    ['Was ist bei einem Keimling anders als bei der großen Pflanze?', 'Er ist kleiner.', 'Er ist eine andere Pflanzenart.', 'Er hat eine andere Blattform.'],
+    ['Was wird aus einem Bohnenkeimling?', 'eine Bohnenpflanze', 'eine Erbsenpflanze', 'eine Eiche'],
+    ['Junge Pflanzen sehen aus wie ihre Elternpflanze, …', 'aber nicht genau gleich', 'und zwar genau gleich', 'aber nie ähnlich'],
+  ]);
+  /* ---------------------------------------------------------------- Klasse 2 Sachunterricht */
+  const Yg = (q, yn) => ({ q, yn });
+  // de2-su-schwimmen-und-sinken (lessons 1, 2, 3, 5)
+  reg('G1-399', [
+    { q: 'Was schwimmt oben?', pics: ['camping/pinecone=Tannenzapfen', 'tools/nail=Nagel', 'camping/rock=Stein'] },
+    { q: 'Was geht unter?', pics: ['tools/hammer=Hammer', 'fruits/apple=Apfel', 'easter/feather=Feder'] },
+    { q: 'Was schwimmt oben?', pics: ['fruits/lemon=Zitrone', 'vegetables/potato=Kartoffel', 'tools/bolt=Schraube'] },
+    { q: 'Was geht unter?', pics: ['classroom/scissors=Schere', 'classroom/pencil=Bleistift', 'miscellaneous/leaf=Blatt'] },
+    ['Du vermutest: „Die Schraube schwimmt.“ Im Versuch geht sie unter. Was schreibst du auf?', 'Meine Vermutung war falsch.', 'Der Versuch war falsch.', 'Die Schraube schwimmt doch.'],
+    ['Warum testen wir nach der Vermutung im Wasser?', 'um zu sehen, ob die Vermutung stimmt', 'damit die Dinge nass werden', 'weil Vermutungen immer stimmen'],
+  ]);
+  reg('G1-408', [
+    ['Der Holzklotz ist schwerer als die Schere. Was passiert im Wasser?', 'Der Holzklotz schwimmt, die Schere geht unter.', 'Der Holzklotz geht unter, die Schere schwimmt.', 'Beide gehen unter.'],
+    ['Die Feder ist leichter als die Schraube. Was passiert im Wasser?', 'Die Feder schwimmt, die Schraube geht unter.', 'Die Feder geht unter, die Schraube schwimmt.', 'Beide schwimmen.'],
+    ['Auf der Balkenwaage geht die Seite mit dem Hammer nach unten. Was heißt das?', 'Der Hammer ist schwerer.', 'Der Hammer ist leichter.', 'Der Hammer schwimmt.'],
+    ['Ein Apfel und eine Kartoffel sind fast gleich schwer. Was passiert im Wasser?', 'Der Apfel schwimmt, die Kartoffel geht unter.', 'Beide schwimmen.', 'Beide gehen unter.'],
+    ['Der Ball ist größer als die Schraube. Was passiert im Wasser?', 'Der Ball schwimmt, die Schraube geht unter.', 'Der Ball geht unter, die Schraube schwimmt.', 'Beide gehen unter.'],
+    ['Was zeigt dir die Balkenwaage?', 'welches Ding schwerer ist', 'welches Ding schwimmt', 'welches Ding nass ist'],
+  ]);
+  reg('G2-383', [
+    Yg('Ein schwerer Kürbis schwimmt. Stimmt das?', true),
+    Yg('Ein kleiner Nagel geht unter. Stimmt das?', true),
+    Yg('Manche leichten Dinge gehen unter. Stimmt das?', true),
+    Yg('Eine Kartoffel schwimmt. Stimmt das?', false),
+    Yg('Ein Ball voller Luft geht unter. Stimmt das?', false),
+    Yg('Alle schweren Dinge gehen unter. Stimmt das?', false),
+    Yg('Große Dinge gehen immer unter. Stimmt das?', false),
+  ]);
+  const FL = C2.FLOSS_TF;
+  reg('G2-909', [
+    Yg(FL[0][0] + ' Ist der Test so fair?', FL[0][1]),
+    Yg(FL[1][0] + ' Ist der Test so fair?', FL[1][1]),
+    Yg(FL[3][0] + ' Ist der Test so fair?', FL[3][1]),
+    { q: 'Welches Floß trägt die meisten Münzen?', s: 'Gruppe Rot: 12 Münzen. Gruppe Blau: 18 Münzen. Gruppe Grün: 9 Münzen.', right: 'das Floß der Gruppe Blau', wrong: ['das Floß der Gruppe Rot', 'das Floß der Gruppe Grün'] },
+    { q: 'Wie viele Münzen trägt das Floß der Gruppe Rot mehr als das Floß der Gruppe Grün?', s: 'Gruppe Rot: 12 Münzen. Gruppe Blau: 18 Münzen. Gruppe Grün: 9 Münzen.', right: '3', wrong: ['21', '12'] },
+    ['Wann ist ein Floß-Test fair?', 'wenn nur das Floß anders ist und alles andere gleich bleibt', 'wenn jede Gruppe andere Münzen nimmt', 'wenn jede Gruppe in einem anderen Wasser testet'],
+  ]);
+  // de2-su-warm-und-kalt (lessons 1, 5)
+  const TT = C2.TEMP_TF;
+  reg('G2-902', [
+    Yg(TT[0][0] + ' Stimmt das?', TT[0][1]),
+    Yg(TT[1][0] + ' Stimmt das?', TT[1][1]),
+    Yg(TT[2][0] + ' Stimmt das?', TT[2][1]),
+    Yg(TT[3][0] + ' Stimmt das?', TT[3][1]),
+    ['Wie warm ist es ungefähr in unserem Klassenzimmer?', '20 °C', '0 °C', '100 °C'],
+    ['Bei wie viel Grad kocht Wasser?', '100 °C', '37 °C', '20 °C'],
+    ['Welche Temperatur ist am kältesten?', '−5 °C', '0 °C', '5 °C'],
+  ]);
+  reg('G1-873', [
+    ['Welches Gerät nutzt Wärme?', 'der Toaster', 'der Kühlschrank', 'der Ventilator'],
+    ['Wobei hilft die Wärme im Wäschetrockner?', 'Sie trocknet die Wäsche.', 'Sie kühlt die Wäsche.', 'Sie macht die Wäsche bunt.'],
+    ['Wobei hilft die Wärme der Heizung?', 'Sie wärmt im Winter die Wohnung.', 'Sie kocht die Nudeln.', 'Sie glättet die Kleidung.'],
+    ['Wozu benutzen Erwachsene ein Bügeleisen?', 'um Kleidung zu glätten', 'um Wasser zu kochen', 'um Essen zu kühlen'],
+    ['Welches Gerät bringt Wasser zum Kochen?', 'der Wasserkocher', 'der Kühlschrank', 'der Mixer'],
+    ['Wie benutzen Kinder Geräte, die heiß werden?', 'nur zusammen mit einem Erwachsenen', 'ganz allein, wann sie wollen', 'heimlich, wenn keiner zusieht'],
+  ]);
+  // de2-su-gesund-bleiben (lessons 3, 5)
+  reg('G2-904', [
+    ['Ali hat beim Kauen Zahnschmerzen. Wer hilft ihm am besten?', 'der Zahnarzt', 'der Kinderarzt', 'die Eltern zu Hause'],
+    ['Tom muss geimpft werden. Wer hilft ihm am besten?', 'der Kinderarzt', 'der Zahnarzt', 'die Eltern zu Hause'],
+    ['Paul ist hingefallen. An seinem Schneidezahn fehlt eine Ecke. Wer hilft ihm am besten?', 'der Zahnarzt', 'der Kinderarzt', 'die Eltern zu Hause'],
+    ['Nora hat sich am Knie ein bisschen geschürft. Wer hilft ihr am besten?', 'die Eltern zu Hause', 'der Kinderarzt', 'der Zahnarzt'],
+    ['Mia hat seit zwei Tagen Ohrenschmerzen. Wer hilft ihr am besten?', 'der Kinderarzt', 'der Zahnarzt', 'die Eltern zu Hause'],
+    ['Was nimmst du zum Kinderarzt mit?', 'die Versichertenkarte', 'den Fahrradhelm', 'die Schwimmbrille'],
+    ['Was passiert in der Arztpraxis zuerst?', 'An der Anmeldung gibt man die Versichertenkarte ab.', 'Die Ärztin untersucht das Kind.', 'Man geht mit dem Rezept in die Apotheke.'],
+  ]);
+  reg('G2-802', [
+    ['Welches ist ein Warnzeichen nach einem Zeckenstich?', 'ein roter Ring, der jeden Tag größer wird', 'ein kleiner Punkt, der einen Tag juckt', 'ein rosa Fleck, der am nächsten Tag weg ist'],
+    ['Eine Woche nach einem Zeckenstich bekommst du Fieber. Was machst du?', 'Ich sage es einem Erwachsenen und gehe zum Arzt.', 'Ich warte ab und hoffe.', 'Ich behalte es für mich.'],
+    ['Ein kleiner Mückenstich juckt. Was machst du?', 'Ich wasche ihn und kratze möglichst nicht.', 'Ich gehe ins Krankenhaus.', 'Ich kratze ganz fest.'],
+    ['Du findest eine Zecke an deinem Bein. Wer entfernt sie?', 'ein Erwachsener', 'mein Freund', 'ich selbst mit den Fingern'],
+    ['Wo suchst du nach dem Spielen im Gras nach Zecken?', 'in den Kniekehlen, Achseln und am Haaransatz', 'nur an den Schuhen', 'nur auf der Jacke'],
+    ['Ein roter Ring um einen Zeckenstich kann ein Zeichen sein für …', 'Borreliose', 'einen Sonnenbrand', 'einen Wackelzahn'],
+  ]);
+  // de2-su-gefuehle-und-schutz (lessons 5, 6)
+  reg('G2-813', [
+    ['Ein Fremder ist jemand, …', 'den du nicht kennst', 'mit dem du zusammenwohnst', 'den du jeden Tag in der Schule siehst'],
+    ['Ein Fremder bittet dich, mit zu seinem Auto zu kommen. Was machst du?', 'Ich sage Nein, gehe weg und erzähle es einem Erwachsenen.', 'Ich gehe mit.', 'Ich rede mit ihm.'],
+    ['Du hast deine Eltern im Supermarkt verloren. Wen fragst du um Hilfe?', 'eine Kassiererin', 'einen Mann draußen auf dem Parkplatz', 'niemanden'],
+    ['Erwachsene, die Hilfe brauchen, fragen …', 'andere Erwachsene', 'Kinder', 'Haustiere'],
+    ['Ein Fremder sagt: „Deine Mama schickt mich. Komm mit!“ Was machst du?', 'Ich gehe nicht mit und erzähle es einem Erwachsenen, dem ich vertraue.', 'Ich gehe sofort mit.', 'Ich steige in sein Auto.'],
+    ['Was ist sicher?', 'beim Ausflug bei der Klasse bleiben', 'allein über ein leeres Gelände nach Hause gehen', 'Süßigkeiten von einem Fremden nehmen'],
+  ]);
+  reg('G2-816', [
+    ['Ein Spieler fragt: „Auf welche Schule gehst du?“ Das ist …', 'eine unsichere Frage', 'eine sichere Frage', 'ein Gewinn'],
+    ['Ein Spieler will sich mit dir treffen. Was machst du?', 'Ich antworte nicht und zeige es einem Erwachsenen.', 'Ich sage zu.', 'Ich frage, wie er aussieht.'],
+    ['Warum fragst du einen Erwachsenen, bevor du ein Spiel herunterlädst?', 'Er kann prüfen, ob es sicher ist.', 'Erwachsene sagen gern Nein.', 'Dann läuft das Spiel schneller.'],
+    ['Jemand schickt dir eine gemeine Nachricht. Was machst du?', 'Ich antworte nicht und zeige sie einem Erwachsenen.', 'Ich schicke eine noch gemeinere zurück.', 'Ich lösche sie und sage es niemandem.'],
+    ['Was kann Cybermobbing auslösen?', 'verletzte Gefühle und Ärger', 'gar nichts', 'eine Belohnung'],
+    ['Ein Fenster fragt nach deinem Passwort. Was machst du?', 'Ich gebe es nie ein.', 'Ich gebe es ein, um etwas zu gewinnen.', 'Ich gebe nur die Hälfte ein.'],
+  ]);
+  // de2-su-pflanzen (lessons 4, 6)
+  const KR = C2.KRESSE_TF1.concat(C2.KRESSE_TF2, C2.KRESSE_TF3);
+  reg('G2-903', [
+    ...[0, 2, 5, 7, 8, 10].map((i) => Yg(KR[i][0] + ' Stimmt das?', KR[i][1])),
+    { q: 'In welchem Becher wird die Kresse grün und kräftig?', right: 'im Becher, der hell steht und gegossen wird', wrong: ['im Becher, der dunkel steht und gegossen wird', 'im Becher, der hell steht und nicht gegossen wird'] },
+    { q: 'In welchem Becher ist die Kresse nach einer Woche am höchsten?', s: 'Becher A: hell und gegossen, 7 cm. Becher B: dunkel und gegossen, 8 cm. Becher C: hell, nicht gegossen, 0 cm.', right: 'in Becher B', wrong: ['in Becher A', 'in Becher C'] },
+  ]);
+  reg('G2-365', [
+    ['Wie heißt die Hülle, in der sich die Raupe zum Schmetterling verwandelt?', 'die Puppe', 'das Nest', 'die Eierschale'],
+    ['In welchem Abschnitt wächst der Schmetterling am meisten?', 'als Raupe', 'als Ei', 'als Puppe'],
+    ['Wie viele Abschnitte hat der Lebenskreislauf eines Schmetterlings?', '4', '3', '6'],
+    ['Was macht der Schmetterling, wenn er erwachsen ist?', 'Er legt Eier, und alles beginnt von vorn.', 'Er wird wieder zur Raupe.', 'Er baut ein Nest aus Blättern.'],
+    ['Die Raupe häutet sich mehrmals. Warum?', 'Sie wächst, und die alte Haut wird zu eng.', 'Sie friert in ihrer Haut.', 'Sie will ihre Farbe wechseln.'],
+    ['Wo hängt eine Schmetterlingspuppe oft?', 'an einem Zweig oder Blatt', 'unter Wasser', 'in einem Vogelnest'],
+  ]);
+  reg('G2-366', [
+    ['Was schlüpft aus dem Froschlaich?', 'Kaulquappen', 'Raupen', 'Marienkäfer'],
+    ['Eine Kaulquappe hat schon Beine. Was wird bald aus ihr?', 'ein Frosch', 'ein Schmetterling', 'ein Marienkäfer'],
+    { q: 'Was wird aus einer Raupe?', pics: ['insects and bugs/butterfly=Schmetterling', 'forest creatures/frog=Frosch', 'insects and bugs/ladybug=Marienkäfer'] },
+    ['Welche zwei Tiere werden erst zu einer Puppe?', 'Schmetterling und Marienkäfer', 'Frosch und Schmetterling', 'Frosch und Marienkäfer'],
+    ['Welches Jungtier verwandelt sich ganz, bevor es erwachsen ist?', 'die Kaulquappe', 'das Küken', 'das Kätzchen'],
+    ['Was ist eine Verwandlung (Metamorphose)?', 'Ein Tier verändert seinen Körper ganz, bis es erwachsen ist.', 'Ein Tier wechselt nur seine Farbe.', 'Ein Tier zieht in ein neues Nest.'],
+  ]);
+  // de2-su-land-und-wasser (lesson 5)
+  reg('G2-370', [
+    ['Auf welchem Kontinent liegt Deutschland?', 'Europa', 'Afrika', 'Asien'],
+    ['Wie viele Kontinente zeigt unsere Karte?', 'sieben', 'drei', 'zwölf'],
+    ['Welcher Kontinent liegt am Südpol und ist mit Eis bedeckt?', 'die Antarktis', 'Asien', 'Australien'],
+    ['Welcher Kontinent ist der größte?', 'Asien', 'Australien', 'Europa'],
+    ['Welcher Kontinent ist zugleich ein Land?', 'Australien', 'Afrika', 'die Antarktis'],
+    ['Welcher Ozean liegt zwischen Europa und Nordamerika?', 'der Atlantik', 'der Pazifik', 'der Indische Ozean'],
+  ]);
+  // de2-su-materialien (lesson 5)
+  reg('G2-586', [
+    ['Du baust aus Bausteinen ein Haus und nimmst es wieder auseinander. Was kannst du mit denselben Steinen machen?', 'etwas ganz anderes bauen', 'gar nichts mehr', 'nur wieder dasselbe Haus bauen'],
+    ['Bauwerk 1 hat 10 Bausteine. Du baust mit allen diesen Steinen Bauwerk 2. Wie viele Steine hat Bauwerk 2?', 'genau 10', 'mehr als 10', 'weniger als 10'],
+    ['Du nimmst einen Turm aus 8 Steinen auseinander und baust mit allen Steinen ein Auto. Wie viele Steine hat das Auto?', '8', '4', '16'],
+    ['Was zeigt der Bausteinversuch?', 'Aus denselben Teilen kann man viele Dinge bauen.', 'Bausteine sind nur für Häuser.', 'Auseinandernehmen macht Dinge kaputt.'],
+    ['Eine Mauer ist aus vielen Ziegelsteinen gebaut. Was sind die Ziegelsteine?', 'kleine Teile des großen Bauwerks', 'etwas, das man nie auseinandernehmen kann', 'eine Art Dach'],
+    ['Warum kann man aus alten Teilen etwas Neues bauen?', 'Große Dinge bestehen aus kleineren Teilen.', 'Die Teile wachsen über Nacht.', 'Die Teile ändern beim Bauen die Farbe.'],
+  ]);
+  // de2-su-zusammen-in-klasse-und-gemeinde (lesson 5)
+  reg('G2-757', [
+    ['Wer leitet eine Gemeinde?', 'die Bürgermeisterin', 'die Briefträgerin', 'eine Freiwillige'],
+    ['Menschen, die helfen, ohne dafür bezahlt zu werden, heißen …', 'Freiwillige', 'Bürgermeister', 'Verkäufer'],
+    ['Wer legt beim Bücherflohmarkt den Tag und die Preise fest?', 'die Leiterin der Bücherei', 'die Familien', 'unsere Klasse'],
+    ['Wer gibt für den Bücherflohmarkt ausgelesene Bücher ab?', 'die Familien', 'die Leiterin der Bücherei', 'die Bürgermeisterin'],
+    ['Warum teilen Menschen die Arbeit auf?', 'damit die Arbeit schneller fertig wird', 'damit einer allein alles macht', 'damit niemand helfen muss'],
+    ['Dein Klassendienst ist, die Fische zu füttern. Was passiert, wenn du es vergisst?', 'Die Fische haben Hunger.', 'Die Fische bekommen einen neuen Dienst.', 'Es passiert gar nichts.'],
+  ]);
+  // de2-su-was-im-essen-steckt (lesson 2)
+  reg('G2-913', [
+    ['Wie groß ist eine Portion Apfel?', 'so groß wie deine Faust', 'so groß wie zwei Finger', 'so groß wie deine Daumenspitze'],
+    ['Wie viel Gemüse, zum Beispiel Brokkoli, ist eine Portion?', 'zwei Hände voll', 'eine Daumenspitze', 'zwei Finger'],
+    ['Wie groß ist ein Stück Käse für eine Portion?', 'so groß wie zwei Finger', 'zwei Hände voll', 'so groß wie die Faust'],
+    ['Wie viel Butter kommt auf ein Brot?', 'so viel wie deine Daumenspitze', 'zwei Hände voll', 'so viel wie deine Faust'],
+    ['Wie viele Beeren sind eine Portion?', 'so viele, wie in eine Hand passen', 'so viele, wie auf eine Daumenspitze passen', 'ein ganzer Eimer voll'],
+    ['Warum ist deine Hand ein gutes Maß für deine Portion?', 'Sie wächst mit dir mit.', 'Sie ist bei allen Menschen gleich groß.', 'Sie wird nie größer.'],
+  ]);
+  // de2-su-frueher-heute-morgen (lessons 1, 2, 6, 7, 8)
+  reg('G2-911', [
+    ['Wie heißt die Zeit, in der schon alles passiert ist?', 'die Vergangenheit', 'die Gegenwart', 'die Zukunft'],
+    ['Zu welcher Zeit gehört „morgen“?', 'zur Zukunft', 'zur Vergangenheit', 'zur Gegenwart'],
+    ['Zu welcher Zeit gehört „letztes Jahr“?', 'zur Vergangenheit', 'zur Zukunft', 'zur Gegenwart'],
+    ['Zu welcher Zeit gehört „jetzt“?', 'zur Gegenwart', 'zur Vergangenheit', 'zur Zukunft'],
+    { q: 'Wann ist das?', s: 'Nächsten Sommer fahren wir an die Ostsee.', right: 'in der Zukunft', wrong: ['in der Vergangenheit', 'in der Gegenwart'] },
+    { q: 'Wann ist das?', s: 'Als meine Oma ein Kind war, gab es noch keine Handys.', right: 'in der Vergangenheit', wrong: ['in der Gegenwart', 'in der Zukunft'] },
+  ]);
+  const TL1 = 'Zeitleiste vom Reisen: 1835 die erste Eisenbahn in Deutschland, 1886 das erste Auto, 1903 das erste Flugzeug mit Motor.';
+  const TL2 = 'Leas Zeitleiste: 2018 Lea wird geboren, 2021 Lea kommt in die Kita, 2024 Lea kommt in die Schule.';
+  reg('G2-912', [
+    { q: 'Was gab es zuerst?', s: TL1, right: 'die Eisenbahn', wrong: ['das Auto', 'das Flugzeug mit Motor'] },
+    { q: 'Wie viele Jahre liegen zwischen dem ersten Auto und dem ersten Flugzeug mit Motor?', s: TL1, right: '17 Jahre', wrong: ['10 Jahre', '27 Jahre'] },
+    { q: 'In welchem Jahr kam Lea in die Schule?', s: TL2, right: '2024', wrong: ['2021', '2018'] },
+    { q: 'Wie viele Jahre liegen zwischen Leas Geburt und dem Tag, an dem sie in die Kita kam?', s: TL2, right: '3 Jahre', wrong: ['6 Jahre', '1 Jahr'] },
+    ['Auf einer Zeitleiste steht links, was …', 'früher passiert ist', 'später passiert ist', 'am wichtigsten ist'],
+    { q: 'Was kam zuletzt?', s: 'Zeitleiste vom Fahrrad: 1817 Laufmaschine von Karl Drais, 1861 Fahrrad mit Pedalen, 1888 Fahrrad mit Luftreifen.', right: 'das Fahrrad mit Luftreifen', wrong: ['die Laufmaschine', 'das Fahrrad mit Pedalen'] },
+  ]);
+  reg('G2-830', [
+    ['Wozu gehört ein Brief?', 'zum Nachrichten-Weitergeben', 'zum Unterwegssein', 'zur Freizeit'],
+    ['Wozu gehört ein Zug?', 'zum Unterwegssein', 'zum Nachrichten-Weitergeben', 'zur Freizeit'],
+    ['Wozu gehört ein Brettspiel?', 'zur Freizeit', 'zum Unterwegssein', 'zum Nachrichten-Weitergeben'],
+    ['Wie hilft der Kühlschrank einer Familie beim Essen?', 'Er hält das Essen länger frisch.', 'Er kocht das Essen.', 'Er lässt das Essen wachsen.'],
+    ['Wie hat das Flugzeug das Reisen verändert?', 'Weite Reisen dauern Stunden statt Wochen.', 'Reisen dauern länger.', 'Niemand reist mehr in andere Länder.'],
+    ['Wie reisten die meisten Menschen über Land, bevor es Autos gab?', 'zu Fuß, zu Pferd und mit Kutschen', 'mit Flugzeugen', 'mit Raketen'],
+  ]);
+  const ST = C2.SAGE_TF1, SS = C2.SAGE_SORT, SC = C2.SAGE_COLS;
+  reg('G2-907', [
+    Yg(ST[0][0] + ' Stimmt das?', ST[0][1]),
+    Yg(ST[1][0] + ' Stimmt das?', ST[1][1]),
+    Yg(ST[3][0] + ' Stimmt das?', ST[3][1]),
+    [C2.HAMELN_WO.q, C2.HAMELN_WO.right, ...C2.HAMELN_WO.wrong],
+    [C2.SAGE_WAS.q, C2.SAGE_WAS.right, ...C2.SAGE_WAS.wrong],
+    { q: 'Kann das so gewesen sein, oder ist es erfunden?', s: SS[1][0], right: SC[SS[1][1]], wrong: [SC[1 - SS[1][1]]] },
+    { q: 'Kann das so gewesen sein, oder ist es erfunden?', s: SS[3][0], right: SC[SS[3][1]], wrong: [SC[1 - SS[3][1]]] },
+  ]);
+  reg('G2-908', [
+    ['Wann ist der Tag der Deutschen Einheit?', 'am 3. Oktober', 'am 1. Mai', 'am 1. Januar'],
+    ['Woran denken wir am Tag der Deutschen Einheit?', 'Seit 1990 sind Ost und West wieder ein Land.', 'Ein neues Jahr beginnt.', 'Jesus wurde geboren.'],
+    ['Welcher Feiertag ist am 1. Mai?', 'der Tag der Arbeit', 'Neujahr', 'Pfingsten'],
+    ['Was feiern Christen an Weihnachten?', 'die Geburt von Jesus', 'dass ein neues Jahr beginnt', 'dass Ost und West wieder ein Land sind'],
+    ['Wann ist Pfingsten?', 'sieben Wochen nach Ostern', 'am 25. Dezember', 'am 3. Oktober'],
+    ['Welcher dieser Feiertage hat kein festes Datum?', 'Ostern', 'Neujahr', 'der Tag der Deutschen Einheit'],
+  ]);
+  // de2-su-kaufen-und-verkaufen (lessons 4, 5)
+  reg('G2-914', [
+    ['Was braucht eine Familie zuerst?', 'Essen', 'ein neues Spielzeug', 'Süßigkeiten'],
+    ['Was braucht ein Mensch zum Leben?', 'Kleidung', 'einen Kinobesuch', 'einen Spielzeugroboter'],
+    ['Was ist ein Wunsch, der warten kann?', 'ein neues Videospiel', 'Brot für das Frühstück', 'warme Schuhe für den Winter'],
+    ['Warum muss eine Familie beim Einkaufen auswählen?', 'Sie kann nicht alles kaufen.', 'Alles im Laden ist umsonst.', 'Sie darf nur eine Sache kaufen.'],
+    { q: 'Welche zwei Dinge kann die Familie mit 10 € kaufen?', s: 'Brot 3 €, Milch 2 €, Spielzeugauto 9 €', right: 'Brot und Milch', wrong: ['Brot und Spielzeugauto', 'Milch und Spielzeugauto'] },
+    { q: 'Wie viel Geld bleibt übrig?', s: 'Papa hat 20 €. Er kauft für Ben Schuhe für 15 €.', right: '5 €', wrong: ['35 €', '15 €'] },
+  ]);
+  reg('G2-906', [
+    { q: 'Was kostet am wenigsten?', s: 'Preisschilder: Ball 3 €, Teddy 4 €, Buch 1 €', right: 'das Buch', wrong: ['der Ball', 'der Teddy'] },
+    { q: 'Was ist am teuersten?', s: 'Preisschilder: Puppe 2 €, Roboter 5 €, Bausteine 4 €', right: 'der Roboter', wrong: ['die Puppe', 'die Bausteine'] },
+    { q: 'Mia hat 3 €. Was davon kann sie bezahlen?', s: 'Preisschilder: Drachen 4 €, Puzzle 3 €, Teddy 5 €', right: 'das Puzzle', wrong: ['den Drachen', 'den Teddy'] },
+    { q: 'Wie viel Geld kommt in die Kasse?', s: 'Wir verkaufen einen Ball für 3 €, ein Puzzle für 2 € und einen Drachen für 4 €.', right: '9 €', wrong: ['8 €', '7 €'] },
+    { q: 'Wie viel Geld bekommt Jonas zurück?', s: 'Jonas kauft einen Teddy für 3 € und bezahlt mit einem 5-€-Schein.', right: '2 €', wrong: ['3 €', '8 €'] },
+    { q: 'Wie viel kostet beides zusammen?', s: 'Aylin kauft ein Buch für 1 € und einen Ball für 2 €.', right: '3 €', wrong: ['2 €', '1 €'] },
+  ]);
+
+  /* ---------------------------------------------------------------- Deutsch und Mathe Klasse 1-3 */
+  // de1-lesen-ueben (lessons 2, 3, 6): a sentence about a row of pictures, stimmt / stimmt nicht
+  const { KIT: K5, TICK: TK, CROSS: CR } = api;
+  const hsh = (s) => { let h = 5381; for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) >>> 0; return h.toString(16); };
+  const RP = { Ball: 'toys/ball', Apfel: 'fruits/apple', Katze: 'animals/cat', Auto: 'vehicles/car', Hund: 'animals/dog' };
+  const rowCard = (id, [row, s, yn]) => {
+    const pics = `<div class="g5-scene">${row.map((w) => K5.picImg(RP[w], 46)).join('')}</div>`;
+    const o = (ok, html, w) => `<span class="dec-o"${ok ? ' data-lcs-correct="1"' : ''} data-lcs-choice="${w}">${html}</span>`;
+    return K5.card(`<div style="display:flex;flex-direction:column;gap:8px">${K5.p('Schau die Bilder an. Lies den Satz. Stimmt er?', 'dec-q')}${pics}<div class="g5-s">${K5.esc(s)}</div><div class="dec-opts g5-pics">${o(yn, TK(44), 'stimmt')}${o(!yn, CR(44), 'stimmt nicht')}</div></div>`, `data-g5-item="${hsh(id + '|' + row.join() + '|' + s)}"`);
+  };
+  const rows = (id, list) => api.maker(id, (rng) => rng.shuffle(list.slice()).map((x) => rowCard(id, x)));
+  rows('G1-341', [
+    [['Apfel', 'Ball', 'Apfel', 'Apfel'], 'Es sind drei Äpfel.', true],
+    [['Katze', 'Hund', 'Hund', 'Auto'], 'Das erste Bild ist ein Hund.', false],
+    [['Ball', 'Auto', 'Katze', 'Ball'], 'Das letzte Bild ist ein Ball.', true],
+    [['Hund', 'Apfel', 'Auto', 'Katze'], 'Das zweite Bild ist eine Katze.', false],
+    [['Auto', 'Auto', 'Ball', 'Hund'], 'Es sind mehr Autos als Bälle.', true],
+    [['Katze', 'Apfel', 'Katze', 'Ball'], 'Es sind drei Katzen.', false],
+  ]);
+  rows('G1-308', [
+    [['Hund', 'Hund', 'Ball', 'Hund'], 'Es sind drei Hunde.', true],
+    [['Apfel', 'Katze', 'Auto', 'Ball'], 'Das erste Bild ist ein Apfel.', true],
+    [['Auto', 'Hund', 'Apfel', 'Katze'], 'Das letzte Bild ist ein Auto.', false],
+    [['Ball', 'Katze', 'Hund', 'Apfel'], 'Das dritte Bild ist ein Hund.', true],
+    [['Apfel', 'Apfel', 'Ball', 'Ball', 'Ball'], 'Es sind weniger Bälle als Äpfel.', false],
+    [['Katze', 'Auto', 'Auto', 'Katze'], 'Es sind zwei Hunde.', false],
+  ]);
+  reg('G1-375', [['der Bäcker', 'Wer'], ['eine Banane', 'Was'], ['auf dem Dach', 'Wo'], ['meine Lehrerin', 'Wer'], ['ein Fahrrad', 'Was'], ['im Schrank', 'Wo'], ['unser Nachbar', 'Wer'], ['eine Schere', 'Was'], ['hinter dem Haus', 'Wo']]
+    .map(([a, w]) => ({ q: 'Zu welchem Fragewort passt diese Antwort?', s: '„' + a + '“', right: w, wrong: ['Wer', 'Was', 'Wo'].filter((x) => x !== w) })));
+  // G1-965 Häufige Wörter (de1-lesen-ueben, de2-richtig-schreiben, de3-rechtschreibung-trainieren): its own bank
+  const HW = require('../../data/literacy/lit-de-c2-k.js');
+  reg('G1-965', [
+    ...HW.FIND.map(([w, x]) => ({ q: 'Finde das gleiche Wort.', s: w, right: w, wrong: x })),
+    ...HW.CLOZE.map(([s, r, x]) => ({ q: 'Welches Wort passt in den Satz?', s, right: r, wrong: x })),
+    ...HW.SPELL3.map(([r, x]) => ({ q: 'Wie schreibt man das Wort richtig?', right: r, wrong: x, lv: 3 })),
+  ]);
+  // de2-richtig-schreiben (lesson 4): tt/t, ll/l, nn/n, ss/s, ck/k, tz/z, ie/i from the type's own bank (data/b3/locales/spelling-rules.de.json)
+  const SR = require('../../data/b3/locales/spelling-rules.de.json').rules;
+  const srOf = (rule, word) => { const x = SR[rule].items.find((y) => y.word === word); if (!x) throw new Error('de-check-items-g5g: no ' + word + ' in ' + rule); return x; };
+  const gapped = (x) => { const g = x.gaps[0]; return x.word.slice(0, g.from) + '…' + x.word.slice(g.from + g.len); };
+  reg('G2-324', [['tt', 'Hütte'], ['tt', 'Flöte'], ['ll', 'Gorilla'], ['ll', 'Vogel'], ['nn', 'Pfanne'], ['nn', 'Zitrone'], ['ss', 'Walross'], ['ss', 'Maus'], ['ck', 'Heuschrecke'], ['ck', 'Gurke'], ['tz', 'Spatz'], ['tz', 'Brezel'], ['ie', 'Brief'], ['ie', 'Fisch']]
+    .map(([rule, w]) => { const x = srOf(rule, w), pair = SR[rule].pair; return { q: 'Sprich das Wort deutlich. Was fehlt: ' + pair[0] + ' oder ' + pair[1] + '?', s: gapped(x), f: x.theme + '/' + x.noun + '=' + x.word, right: x.g, wrong: pair.filter((p) => p !== x.g) }; }));
+  const pk = (rule, w) => { const x = srOf(rule, w); return x.theme + '/' + x.noun + '=' + x.word; };
+  reg('G2-325', [['tt', 'Schlitten', 'Boot', 'Brot'], ['ll', 'Qualle', 'Kamel', 'Apfel'], ['nn', 'Badewanne', 'Biene', 'Bank'], ['ss', 'Kissen', 'Glas', 'Gras'], ['ck', 'Glocke', 'Wolke', 'Schrank'], ['tz', 'Mütze', 'Kerze', 'Kreuz'], ['ie', 'Stiefel', 'Kirche', 'Ring']]
+    .map(([rule, r, a, b]) => ({ q: 'Sprich die Wörter zu den Bildern. Welches Wort schreibt man mit ' + rule + '?', pics: [pk(rule, r), pk(rule, a), pk(rule, b)] })));
+  // de2-zeit-geld-umwandeln (lesson 4): shopping maths
+  reg('G2-290', [
+    { q: 'Wie viel kostet beides zusammen?', s: 'Ein Heft kostet 1 € 20 ct. Ein Stift kostet 80 ct.', right: '2 €', wrong: ['1 € 80 ct', '2 € 20 ct'] },
+    { q: 'Wie viel Geld bekommst du zurück?', s: 'Du kaufst einen Ball für 3 € 50 ct und bezahlst mit einem 5-€-Schein.', right: '1 € 50 ct', wrong: ['2 € 50 ct', '1 €'] },
+    { q: 'Was ist teurer?', s: 'Ein Apfel kostet 45 ct. Eine Banane kostet 54 ct.', right: 'die Banane', wrong: ['der Apfel', 'Beide kosten gleich viel.'] },
+    { q: 'Um wie viel Euro ist das Buch teurer als das Heft?', s: 'Ein Buch kostet 8 €. Ein Heft kostet 2 €.', right: '6 €', wrong: ['10 €', '4 €'] },
+    { q: 'Reicht das Geld?', s: 'Lina hat 5 €. Sie möchte ein Puzzle für 3 € und einen Ball für 3 € kaufen.', right: 'Nein, es fehlt 1 €.', wrong: ['Ja, es bleibt 1 € übrig.', 'Ja, es reicht genau.'] },
+    { q: 'Wie viel kosten 3 Brötchen?', s: 'Ein Brötchen kostet 40 ct.', right: '1 € 20 ct', wrong: ['1 € 40 ct', '1 € 30 ct'] },
+  ]);
+  /* ---------------------------------------------------------------- Klasse 3 Sachunterricht */
+  // de3-su-medien-und-konsum (lessons 1, 4, 5)
+  const MZ = (s, r, w) => ({ q: 'Wozu nutzt man das?', s, right: r, wrong: w });
+  reg('G3-889', [
+    MZ('im Busfahrplan nachsehen', 'Information', ['Unterhaltung', 'Kontakt']),
+    MZ('die Öffnungszeiten vom Freibad suchen', 'Information', ['Unterhaltung', 'Lernen']),
+    MZ('mit Oma telefonieren', 'Kontakt', ['Information', 'Lernen']),
+    MZ('mit einer App Englischwörter üben', 'Lernen', ['Kontakt', 'Information']),
+    MZ('am Computer Rechenaufgaben üben', 'Lernen', ['Kontakt', 'Information']),
+    MZ('ein Hörspiel hören', 'Unterhaltung', ['Kontakt', 'Information']),
+  ]);
+  reg('G3-901', [
+    ['Du kaufst Saft. Welche Flasche ist besser für die Umwelt?', 'die Mehrwegflasche', 'die Einwegflasche'],
+    ['Du kaufst im Herbst Äpfel. Welche sind besser für die Umwelt?', 'Äpfel aus der Region', 'Äpfel, die mit dem Schiff aus Neuseeland kommen'],
+    ['Worin trägst du deinen Einkauf am besten nach Hause?', 'im Stoffbeutel', 'in einer neuen Plastiktüte'],
+    ['Joghurt für die ganze Familie: Was ist besser für die Umwelt?', 'ein großer Becher', 'viele kleine Becher'],
+    Yg('Mehrwegflaschen werden gespült und wieder befüllt. Stimmt das?', true),
+    Yg('Was verpackt ist, ist immer gesünder. Stimmt das?', false),
+    ['Was zeigt das Fairtrade-Siegel?', 'Die Bauern in anderen Ländern bekommen faire Preise.', 'Das Essen ist besonders süß.', 'Das Produkt ist aus Recyclingpapier.'],
+    ['Wofür steht der Blaue Engel?', 'für umweltfreundliche Produkte wie Recyclingpapier', 'für faire Preise für Bauern', 'für Spielzeug aus Holz'],
+  ]);
+  reg('G3-902', [
+    Yg('Auf Werbefotos wird oft etwas verändert. Stimmt das?', true),
+    Yg('Ein Werbefoto zeigt immer, wie jemand wirklich aussieht. Stimmt das?', false),
+    Yg('Alle Menschen sehen aus wie auf Werbefotos. Stimmt das?', false),
+    ['Was wird auf Werbefotos oft verändert?', 'Die Zähne werden weißer gemacht.', 'Die Kleidung wird schmutziger gemacht.', 'Die Haut bekommt mehr Pickel.'],
+    { q: 'Stimmt das, oder will die Werbung etwas verkaufen?', s: '„Mit dieser Creme hast du nie wieder Pickel.“', right: 'Die Werbung will etwas verkaufen.', wrong: ['Das stimmt.'] },
+    { q: 'Stimmt das, oder will die Werbung etwas verkaufen?', s: '„Menschen sehen ganz verschieden aus.“', right: 'Das stimmt.', wrong: ['Die Werbung will etwas verkaufen.'] },
+    ['Was verspricht Werbung oft?', 'mehr, als ein Produkt kann', 'genau das, was ein Produkt kann', 'weniger, als ein Produkt kann'],
+  ]);
+  // de3-su-unser-landkreis (lessons 1, 2)
+  reg('G3-413', [
+    ['Woraus besteht ein Landkreis?', 'aus mehreren Städten und Gemeinden', 'aus einer einzigen Straße', 'aus mehreren Bundesländern'],
+    ['Wie heißt die Stadt, von der aus ein Landkreis verwaltet wird?', 'die Kreisstadt', 'die Landeshauptstadt', 'der kleinste Ort'],
+    ['Wo arbeitet die Verwaltung eines Landkreises?', 'im Landratsamt', 'im Bahnhof', 'in der Grundschule'],
+    ['Eine große Stadt, die zu keinem Landkreis gehört, heißt …', 'kreisfreie Stadt', 'Kreisstadt', 'Dorf'],
+    ['Wie zeigt eine Karte den Landkreis?', 'von oben gesehen', 'von der Seite gesehen', 'von unten gesehen'],
+    ['Wo findest du die Karte deines eigenen Landkreises?', 'im Atlas oder beim Landratsamt', 'im Kochbuch', 'auf dem Fahrplan des Schulbusses'],
+  ]);
+  reg('G3-866', [
+    ['Warum wohnen im Ruhrgebiet viele Menschen?', 'Dort gibt es viele Arbeitsplätze.', 'Dort gibt es steile Berge.', 'Dort gibt es kaum Arbeit.'],
+    ['Warum wohnen in Hamburg viele Menschen?', 'Dort gibt es einen großen Hafen und viel Arbeit.', 'Dort gibt es hohe Berge und wenig Arbeit.', 'Dort gibt es kaum Straßen und Bahnen.'],
+    { q: 'Wohnen dort viele oder wenige Menschen?', s: 'in den Alpen', right: 'wenige', wrong: ['viele'] },
+    { q: 'Wohnen dort viele oder wenige Menschen?', s: 'im Rhein-Main-Gebiet', right: 'viele', wrong: ['wenige'] },
+    { q: 'Wohnen dort viele oder wenige Menschen?', s: 'im Bayerischen Wald', right: 'wenige', wrong: ['viele'] },
+    ['Wo wohnen meistens viele Menschen?', 'wo das Land flach ist und es Arbeit gibt', 'hoch oben in den Bergen', 'wo es kaum Straßen gibt'],
+  ]);
+  // de3-su-spuren-der-vergangenheit (lessons 2, 4, 6)
+  const SCH = 'SCHÜTZENFEST! 14. bis 16. Juli. Mit Umzug, Karussell und Blasmusik! Bringt die ganze Familie mit.';
+  const BRF = 'Liebe Mama, mir geht es gut bei Tante Grete auf dem Hof. Bitte schick mir meine warme Jacke. Es ist kalt hier. Deine Anna';
+  reg('G3-861', [
+    { q: 'Für wen wurde dieses Plakat gemacht?', s: SCH, right: 'für Familien aus dem Ort', wrong: ['für Soldaten in einer Kaserne', 'für Ladenbesitzer in einer großen Stadt'] },
+    { q: 'Warum wurde dieses Plakat gemacht?', s: SCH, right: 'um Leute zum Schützenfest einzuladen', wrong: ['um die Regeln beim Schießen zu erklären', 'um ein Karussell zu verkaufen'] },
+    { q: 'Für wen wurde dieses Plakat gemacht?', s: 'KINDER! Jeden Mittwoch liest Fräulein Berg in der Stadtbücherei Märchen vor. Eintritt frei.', right: 'für Kinder', wrong: ['für Lehrerinnen und Lehrer', 'für die Leute, die in der Bücherei arbeiten'] },
+    { q: 'Für wen wurde dieser Brief geschrieben?', s: BRF, right: 'für Annas Mutter', wrong: ['für Annas Lehrerin', 'für Tante Grete'] },
+    { q: 'Warum wurde dieser Brief geschrieben?', s: BRF, right: 'damit Mama die warme Jacke schickt', wrong: ['damit Mama von einer neuen Freundin erfährt', 'damit Tante Grete zu Besuch kommt'] },
+    { q: 'Warum wurde dieses Schild gemacht?', s: 'AN ALLE REISENDEN: Die Züge nach Berlin fahren um 9 Uhr und um 4 Uhr nachmittags. Fahrkarten gibt es am Schalter.', right: 'um zu sagen, wann die Züge fahren', wrong: ['um zu sagen, wie schnell die Züge fahren', 'um Karten für ein Theater zu verkaufen'] },
+    { q: 'Für wen wurde diese Anzeige gemacht?', s: 'FRISCHE ÄPFEL! Direkt vom Baum aus dem Alten Land. Kauft sie auf dem Wochenmarkt!', right: 'für Leute, die auf dem Markt einkaufen', wrong: ['für die Bauern, die Äpfel pflücken', 'für Kinder in der Schule'] },
+  ]);
+  reg('G3-416', [
+    ['Welches dieser drei Jahre liegt am weitesten zurück?', '1150', '2005', '2020'],
+    ['Welches dieser drei Jahre liegt am weitesten zurück?', '1847', '2005', '1962'],
+    ['Welches dieser drei Jahre liegt am weitesten zurück?', '1480', '1632', '1847'],
+    ['Je kleiner die Jahreszahl, …', 'desto länger ist es her', 'desto kürzer ist es her', 'desto wichtiger war es'],
+    ['Viele Orte feiern ein Gründungsjahr. Was geschah meistens in diesem Jahr?', 'Der Ort wurde zum ersten Mal in einer Urkunde genannt.', 'Die Eisenbahn kam in den Ort.', 'Die Grundschule wurde gebaut.'],
+    ['Was war in Lindenau zuerst?', 'Lindenau wird zum ersten Mal in einer Urkunde genannt.', 'Die Eisenbahn kommt nach Lindenau.', 'Ein Neubaugebiet mit vielen Häusern entsteht.'],
+    ['Wo erfährst du, was früher in deinem Ort passiert ist?', 'beim Heimatverein oder im Rathaus', 'im Schuhgeschäft', 'an der Tankstelle'],
+  ]);
+  const WE = (s, r) => ({ q: 'Ist das wirklich so gewesen oder erfunden?', s, right: r, wrong: [r === 'wirklich' ? 'erfunden' : 'wirklich'] });
+  reg('G3-418', [
+    Yg('Ein Film zeigt immer genau, wie es früher war. Stimmt das?', false),
+    Yg('Im Sachbuch kann man nachlesen, wie Ritter lebten. Stimmt das?', true),
+    WE('Ein Junge wurde erst Page, dann Knappe, dann Ritter.', 'wirklich'),
+    WE('Ritter hatten Zauberschwerter, die von allein kämpften.', 'erfunden'),
+    WE('Burgen hatten dicke Mauern zum Schutz.', 'wirklich'),
+    WE('Riesen halfen beim Bau der Burgen.', 'erfunden'),
+    ['Wie kannst du prüfen, ob etwas im Film wirklich so war?', 'in einem Sachbuch nachlesen', 'den Film noch einmal ansehen', 'die Werbung im Fernsehen ansehen'],
+    ['Welche Menschen gab es im Mittelalter am meisten?', 'Bauern', 'Ritter', 'Könige'],
+  ]);
+  // de3-su-bruecken-und-balance (lesson 2)
+  const PP = 'Unsere Papierbrücken: flach 2 Münzen, Rolle 9 Münzen, Zickzack 17 Münzen.';
+  reg('G3-421', [
+    Yg('Gefaltetes Papier trägt mehr als flaches Papier. Stimmt das?', true),
+    Yg('Flaches Papier trägt am meisten. Stimmt das?', false),
+    Yg('Brücken aus Stahl haben auch geformte Träger. Stimmt das?', true),
+    { q: 'Welche Form hat am meisten getragen?', s: PP, right: 'Zickzack', wrong: ['Rolle', 'flach'] },
+    { q: 'Wie viele Münzen hat die Rolle mehr getragen als das flache Papier?', s: PP, right: '7', wrong: ['9', '11'] },
+    ['Warum trägt gefaltetes Papier mehr?', 'Es steht hochkant und biegt sich weniger.', 'Es wird dabei schwerer.', 'Es wird dabei nass.'],
+    ['Wo findest du dasselbe Prinzip wie beim Zickzack-Papier?', 'in Wellpappe', 'in einem Blatt Schreibpapier', 'in einem Wattebausch'],
+  ]);
+  // de3-su-wetter (lessons 1, 2)
+  reg('G3-864', [
+    { q: 'An welchem Tag war es am wärmsten?', s: 'Montag 12 °C, Dienstag 15 °C, Mittwoch 9 °C, Donnerstag 13 °C', right: 'am Dienstag', wrong: ['am Montag', 'am Mittwoch', 'am Donnerstag'] },
+    { q: 'An welchem Tag war es am kältesten?', s: 'Montag 8 °C, Dienstag 11 °C, Mittwoch 6 °C, Donnerstag 10 °C', right: 'am Mittwoch', wrong: ['am Montag', 'am Dienstag', 'am Donnerstag'] },
+    { q: 'Um wie viel Grad war es am Freitag wärmer als am Montag?', s: 'Montag 9 °C, Freitag 14 °C', right: '5 °C', wrong: ['23 °C', '4 °C'] },
+    ['Wo misst man die Lufttemperatur richtig?', 'im Schatten', 'in der prallen Sonne', 'direkt neben der Heizung'],
+    ['Warum misst man jeden Tag zur gleichen Zeit?', 'damit man die Werte vergleichen kann', 'damit das Thermometer nicht kaputtgeht', 'damit es wärmer wird'],
+    ['Im Säulendiagramm ist jede Linie 2 °C. Eine Säule endet genau in der Mitte zwischen der Linie für 10 °C und der Linie für 12 °C. Wie warm war es?', '11 °C', '10 °C', '12 °C'],
+  ]);
+  reg('G3-903', [
+    { q: 'Wo war es am wärmsten?', s: '14. Mai: Hamburg 16 °C, Berlin 19 °C, Köln 18 °C, München 21 °C', right: 'in München', wrong: ['in Hamburg', 'in Berlin', 'in Köln'] },
+    { q: 'Wo hat es am meisten geregnet?', s: '14. Mai: Hamburg 6 mm, Berlin 1 mm, Köln 3 mm, München 0 mm', right: 'in Hamburg', wrong: ['in Berlin', 'in Köln', 'in München'] },
+    { q: 'Wo schien die Sonne am längsten?', s: '14. Mai: Hamburg 4 Stunden, Berlin 12 Stunden, Köln 7 Stunden, München 10 Stunden', right: 'in Berlin', wrong: ['in Hamburg', 'in Köln', 'in München'] },
+    ['Was bedeutet 1 mm Niederschlag?', '1 Liter Wasser auf 1 m²', '1 Eimer Wasser auf jeder Straße', '1 Regentropfen in jeder Stunde'],
+    ['Warum ist es an der Küste im Winter milder?', 'Das Meer speichert Wärme.', 'An der Küste scheint im Winter immer die Sonne.', 'An der Küste weht nie Wind.'],
+    ['Wer misst in ganz Deutschland das Wetter?', 'der Deutsche Wetterdienst', 'die Feuerwehr', 'die Polizei'],
+  ]);
+  // de3-su-wie-tiere-ueberleben (lessons 5, 6)
+  reg('G3-597', [
+    ['Wie hilft das Jagen im Rudel den Wölfen?', 'Sie fangen zusammen große Tiere.', 'Sie fliegen zusammen weiter.', 'Sie wachsen im Rudel schneller.'],
+    ['Wie hilft die V-Form den Wildgänsen?', 'Sie brauchen weniger Kraft.', 'Sie bleiben im Nest warm.', 'Sie können besser graben.'],
+    ['Wie hilft der Schwarm den kleinen Fischen?', 'Sie sind vor Raubfischen sicherer.', 'Ihnen wachsen dabei Beine.', 'Das Wasser wird dabei wärmer.'],
+    ['Wie hilft das Leben im Bienenstock den Honigbienen?', 'Jede Biene hat eine Aufgabe.', 'Jede Biene lebt ganz allein.', 'Keine Biene muss arbeiten.'],
+    ['Warum leben viele Tiere in Gruppen?', 'um sich zu schützen und Futter zu finden', 'um sich zu langweilen', 'um weniger zu fressen'],
+    ['Welche Tiere leben in einem Rudel?', 'Wölfe', 'Schnecken', 'Igel'],
+  ]);
+  const WH = (s, r) => ({ q: 'Wolf oder Hund?', s, right: r, wrong: [r === 'Wolf' ? 'Hund' : 'Wolf'] });
+  reg('G3-928', [
+    Yg('Der Hund stammt vom Wolf ab. Stimmt das?', true),
+    Yg('In Deutschland leben heute wieder Wölfe. Stimmt das?', true),
+    Yg('Ein Wolf ist ein Haustier. Stimmt das?', false),
+    Yg('Wölfe jagen vor allem Menschen. Stimmt das?', false),
+    WH('lebt wild im Wald', 'Wolf'),
+    WH('geht an der Leine spazieren', 'Hund'),
+    ['Ein fremder Hund kommt auf dich zu. Was tust du?', 'ruhig stehen bleiben', 'schnell wegrennen', 'ihn fest anstarren'],
+    ['Du möchtest einen fremden Hund streicheln. Was tust du zuerst?', 'den Halter fragen', 'einfach hinlaufen', 'ihn von hinten anfassen'],
+  ]);
+  // de3-su-streit-und-grenzen (lessons 2, 4, 7)
+  const ZU = (s, r) => ({ q: 'Ist das Zuhören oder nicht?', s, right: r, wrong: [r === 'zuhören' ? 'nicht zuhören' : 'zuhören'] });
+  reg('G3-813', [
+    ZU('Mit eigenen Worten wiederholen, was du gehört hast.', 'zuhören'),
+    ZU('Nicken oder „Mhm“ sagen.', 'zuhören'),
+    ZU('Eine Frage zu dem stellen, was der andere gesagt hat.', 'zuhören'),
+    ZU('Die Sätze des anderen zu Ende sprechen.', 'nicht zuhören'),
+    ZU('Sich im Raum nach anderen Dingen umschauen.', 'nicht zuhören'),
+    ZU('Sofort die eigene Geschichte erzählen.', 'nicht zuhören'),
+    ['Was zeigst du jemandem, wenn du aktiv zuhörst?', 'dass er dir wichtig ist', 'dass du keine Zeit hast', 'dass du es besser weißt'],
+  ]);
+  const GR = 'Welche Antwort ist klar und freundlich?';
+  reg('G3-815', [
+    { q: GR, s: 'Ein Freund liest in deinem Heft, ohne zu fragen.', right: '„Mein Heft ist privat. Frag vorher.“', wrong: ['„Bist du neugierig! Hau ab!“', 'das Heft verstecken und schweigen'] },
+    { q: GR, s: 'Ein Freund nimmt deine Filzstifte, ohne zu fragen.', right: '„Frag bitte, bevor du sie nimmst.“', wrong: ['„Gib meine Stifte her, du Dieb!“', 'nichts sagen und sauer sein'] },
+    { q: GR, s: 'Jemand tritt immer wieder hinten gegen deinen Stuhl.', right: '„Bitte hör auf zu treten.“', wrong: ['„Noch einmal, und du bereust es!“', 'ohne ein Wort den Platz wechseln'] },
+    { q: GR, s: 'Ein Mitschüler umarmt dich. Du magst das nicht.', right: '„Ich mag keine Umarmung. Abklatschen?“', wrong: ['„Geh weg von mir! Igitt!“', 'es zulassen und sich mies fühlen'] },
+    { q: 'Was tust du?', s: 'Deine Freundin sagt: „Bitte hör auf, mich zu kitzeln.“', right: 'sofort aufhören', wrong: ['weitermachen, ist doch nur Spaß'] },
+    { q: 'Was tust du?', s: 'Dein Freund sagt: „Bitte stell mein Foto nicht ins Internet.“', right: 'das Foto nicht ins Internet stellen', wrong: ['das Foto trotzdem hochladen, weil es schön ist'] },
+    { q: 'Was tust du?', s: 'Ein Mitschüler sagt: „Ich will gerade nicht spielen.“', right: '„Okay“ sagen und jemand anderen fragen', wrong: ['so lange fragen, bis er Ja sagt'] },
+  ]);
+  const EF = (s, r) => ({ q: 'Ist das ein guter oder ein schlechter Einfluss?', s, right: r, wrong: [r === 'ein guter Einfluss' ? 'ein schlechter Einfluss' : 'ein guter Einfluss'] });
+  reg('G3-876', [
+    EF('„Das machen doch alle. Probier mal!“', 'ein schlechter Einfluss'),
+    EF('„Lass uns das nicht machen. Komm, wir spielen Basketball.“', 'ein guter Einfluss'),
+    EF('„Sei kein Baby! Nur einmal!“', 'ein schlechter Einfluss'),
+    ['Was ist der erste Schritt beim Neinsagen?', 'deutlich Nein sagen', '„Vielleicht“ sagen', '„Ja“ sagen'],
+    ['Du hast Nein gesagt und bist weggegangen. Was machst du dann?', 'Ich erzähle es einem Erwachsenen, dem ich vertraue.', 'Ich behalte es als Geheimnis.', 'Ich gehe wieder zurück.'],
+    ['Du erzählst deiner Mama, was dir angeboten wurde. Das ist …', 'Bescheid sagen, damit alle sicher sind', 'Petzen', 'unwichtig'],
+    ['Was erzählst du dem Erwachsenen?', 'was angeboten wurde, von wem und wo', 'nur, dass alles gut ist', 'gar nichts'],
+  ]);
+  // de3-su-menschen-und-waren (lessons 1, 3, 4)
+  reg('G2-777', [
+    ['In Utqiaġvik in Alaska sind die Winter …', 'lang, dunkel und sehr kalt', 'kurz und heiß', 'warm und regnerisch'],
+    ['Welcher Ort liegt auf einer Insel mit Vulkanen?', 'Hilo auf Hawaii', 'Oaxaca in Mexiko', 'Utqiaġvik in Alaska'],
+    ['Warum schmücken Familien in Oaxaca am Tag der Toten mit Studentenblumen?', 'um an geliebte Verstorbene zu denken', 'um sich im langen Winter zu wärmen', 'um im Meer Fische zu fangen'],
+    ['Was gehört zur Kultur eines Ortes?', 'das Essen der Menschen', 'das Wetter', 'die Berge'],
+    ['Was gehört zur Natur eines Ortes?', 'das Wetter', 'ein Fest', 'das Essen der Menschen'],
+    ['In Hilo ist es warm, und es regnet oft. Darum ist das Land …', 'sehr grün', 'immer gefroren', 'eine trockene Wüste'],
+  ]);
+  reg('G3-862', [
+    ['Wo wachsen zum Beispiel die Kakaobohnen für unsere Schokolade?', 'in Ghana', 'in Hamburg', 'in Bayern'],
+    ['Warum kauft Deutschland Bananen aus anderen Ländern?', 'Bananen wachsen, wo es das ganze Jahr warm ist.', 'In Deutschland mag niemand Bananen.', 'Bananen sind in Deutschland verboten.'],
+    ['Was verkauft Deutschland an andere Länder?', 'Autos und Traktoren', 'Bananen und Kaffee', 'Kakaobohnen'],
+    ['Wo werden in Deutschland viele Flugzeuge gebaut?', 'in Hamburg', 'in Ecuador', 'auf der Zugspitze'],
+    ['Aus welchem Land kommt zum Beispiel unser Kaffee?', 'aus Brasilien', 'aus Norwegen', 'aus Österreich'],
+    { q: 'Kommt das aus anderen Ländern, oder geht es in andere Länder?', s: 'Bananen aus Ecuador', right: 'kommt aus anderen Ländern', wrong: ['geht in andere Länder'] },
+  ]);
+  const UW = (s, r) => ({ q: 'Was ist hier unterwegs?', s, right: r, wrong: ['Menschen', 'Waren', 'Ideen'].filter((x) => x !== r) });
+  reg('G3-967', [
+    UW('Eine Familie zieht aus Polen nach Berlin, weil es dort neue Arbeit gibt.', 'Menschen'),
+    UW('Schiffe bringen auf dem Rhein Kohle und Getreide flussaufwärts.', 'Waren'),
+    UW('Eine Klasse in München spricht per Videoanruf mit einer Klasse in Japan und lernt ein neues Spiel.', 'Ideen'),
+    { q: 'Wird der Weg leichter oder schwerer?', s: 'Der Rhein ist breit und tief, darum können große Schiffe dort fahren.', right: 'leichter', wrong: ['schwerer'] },
+    { q: 'Wird der Weg leichter oder schwerer?', s: 'Zwischen zwei Dörfern liegen hohe, steile Berge.', right: 'schwerer', wrong: ['leichter'] },
+    ['Warum ziehen Menschen um?', 'um Arbeit, ihre Familie oder ein gutes Zuhause zu finden', 'weil sie gern Kisten packen', 'weil es am neuen Ort keine Arbeit gibt'],
+    ['Was bringen Menschen mit, wenn sie umziehen?', 'ihre Sprache, ihr Essen, ihre Musik und Feste', 'nur ihre Koffer', 'gar nichts'],
+  ]);
+  // de3-su-arbeit-und-technik (lesson 1)
+  reg('G2-746', [
+    Yg('Es ist leichter, etwas eine Rampe hinaufzurollen, als es gerade hochzuheben. Stimmt das?', true),
+    Yg('Ein Hebel hilft dir, etwas Schweres hochzuheben. Stimmt das?', true),
+    Yg('Eine Rutsche ist ein Hebel. Stimmt das?', false),
+    Yg('Räder machen es schwerer, Dinge zu bewegen. Stimmt das?', false),
+    ['Welche einfache Maschine ist eine Wippe?', 'ein Hebel', 'eine schiefe Ebene', 'Rad und Achse'],
+    ['Welche einfache Maschine ist eine Rampe?', 'eine schiefe Ebene', 'ein Hebel', 'Rad und Achse'],
+    ['Welche einfache Maschine steckt in einem Spielzeugauto?', 'Rad und Achse', 'ein Hebel', 'eine schiefe Ebene'],
+  ]);
+  // de3-su-teich-und-bach (lesson 1)
+  const LR = (f, r, w) => ({ q: 'Wo lebt dieses Tier?', f, right: r, wrong: w });
+  reg('G2-381', [
+    LR('ocean life/starfish=Seestern', 'im Meer', ['im Teich', 'im Wald']),
+    LR('forest creatures/squirrel=Eichhörnchen', 'im Wald', ['im Meer', 'im Teich']),
+    LR('forest creatures/beaver=Biber', 'am Teich', ['im Meer', 'auf der Wiese']),
+    LR('ocean life/jellyfish=Qualle', 'im Meer', ['im Teich', 'im Wald']),
+    LR('birds 2/swan=Schwan', 'am Teich', ['im Meer', 'im Wald']),
+    ['Was braucht jedes Tier in seinem Lebensraum?', 'Futter, Wasser und Schutz', 'nur Sonne', 'nur Steine'],
+    { q: 'Welches Tier ist das?', s: 'Es hat Schwimmhäute zwischen den Zehen und paddelt damit durchs Wasser.', right: 'die Ente', wrong: ['das Eichhörnchen', 'der Specht'] },
+  ]);
+  // de3-su-sonne-erde-planeten (lesson 1)
+  reg('G3-394', [
+    ['Welcher Planet ist der Sonne am nächsten?', 'Merkur', 'Venus', 'Mars'],
+    ['Welcher Planet kommt von der Sonne aus direkt nach der Erde?', 'Mars', 'Venus', 'Jupiter'],
+    ['Welcher Planet ist am weitesten von der Sonne entfernt?', 'Neptun', 'Uranus', 'Saturn'],
+    ['Welcher Planet liegt zwischen Merkur und Erde?', 'Venus', 'Mars', 'Jupiter'],
+    ['Im Merksatz „Mein Vater erklärt mir jeden Sonntag unseren Nachthimmel“ steht „Sonntag“ für …', 'Saturn', 'Sonne', 'Stern'],
+    ['Der wievielte Planet von der Sonne aus ist die Erde?', 'der dritte', 'der erste', 'der fünfte'],
+  ]);
+  const RG = (s, r) => ({ q: 'Riesenplanet, kleiner Gesteinsplanet oder kein Planet?', s, right: r, wrong: ['ein Riesenplanet', 'ein kleiner Gesteinsplanet', 'kein Planet'].filter((x) => x !== r) });
+  reg('G3-395', [
+    RG('Jupiter', 'ein Riesenplanet'),
+    RG('Mars', 'ein kleiner Gesteinsplanet'),
+    RG('die Sonne', 'kein Planet'),
+    RG('Saturn', 'ein Riesenplanet'),
+    RG('der Mond', 'kein Planet'),
+    RG('Venus', 'ein kleiner Gesteinsplanet'),
+    ['Wie viele Planeten kreisen um unsere Sonne?', 'acht', 'neun', 'drei'],
+  ]);
+  // de3-medien-und-quellen (lesson 5): schlafen, Bildschirm, Bewegung
+  reg('G3-604', [
+    ['Wie viele Stunden Schlaf brauchen Kinder in deinem Alter jede Nacht?', 'etwa 9 bis 12 Stunden', 'etwa 4 bis 5 Stunden', 'etwa 20 Stunden'],
+    ['Wie lange sollten Kinder sich jeden Tag viel bewegen?', 'mindestens eine Stunde', 'etwa fünf Minuten', 'gar nicht'],
+    ['Ein Kind ist morgens immer müde. Was hilft?', 'früher ins Bett gehen', 'abends länger am Tablet spielen', 'das Frühstück weglassen'],
+    ['Warum lieber keinen Bildschirm kurz vor dem Schlafen?', 'Man schläft dann schwerer ein.', 'Man wird davon sofort müde.', 'Die Augen ruhen sich dabei aus.'],
+    ['Was ist eine Stunde Bewegung mit Spaß?', 'draußen Rad fahren und Fangen spielen', 'einen langen Film ansehen', 'den ganzen Nachmittag am Computer sitzen'],
+    ['Dein Tagesstreifen geht von 7 Uhr bis 7 Uhr am nächsten Morgen. Wie viele Stunden sind das?', '24', '12', '7'],
+  ]);
+  // de3-maerchen-fabeln-sagen (lesson 3): eine Fabel als Comic (its own fables, data/literacy/lit-de-c2-3.js)
+  const FB = require('../../data/literacy/lit-de-c2-3.js');
+  reg('G3-455', [
+    ...FB.FABLES.flatMap((F) => { const who = [...new Set(F.panels.map((p) => p[2]))]; return F.panels.map((p) => ({ q: `Wer ${p[3]} das in der Fabel „${F.title}“?`, s: '„' + p[1] + '“', right: p[2], wrong: who.filter((x) => x !== p[2]) })); }),
+    ...FB.COMIC_DIFF.map((c) => [c.q, c.r, ...c.w]),
+    ['Wie zeigt ein Comic, was eine Figur denkt?', 'mit einer Denkblase', 'mit einer Sprechblase', 'mit einer Überschrift'],
+  ]);
+  // END G5b
 };

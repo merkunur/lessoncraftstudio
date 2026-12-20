@@ -80,6 +80,11 @@ module.exports = function ({ reg }) {
     Y('Helfer achten auf Regeln, damit alle sicher sind. Stimmt das?', true),
     Y('Helfer achten auf Regeln, weil sie gemein sind. Stimmt das?', false),
     Y('Zu Hause achten Mama, Papa oder andere Erwachsene auf die Regeln. Stimmt das?', true),
+    Y('Im Schwimmbad passt der Bademeister auf, dass niemand ein anderes Kind ins Wasser schubst. Stimmt das?', true),
+    Y('Beim Fußball achtet die Schiedsrichterin darauf, dass alle nach den Regeln spielen. Stimmt das?', true),
+    Y('Der Lotse an der Straße schickt die Kinder über die Straße, wenn gerade ein Auto kommt. Stimmt das?', false),
+    Y('Im Bus sagt die Busfahrerin: „Bitte gut festhalten!“ So fällt niemand hin. Stimmt das?', true),
+    Y('In der Bücherei achtet die Bibliothekarin darauf, dass die Kinder laut durch die Regale rennen. Stimmt das?', false),
   ]);
 
   /* ---------------------------------------------------------------- dek-herbst */
@@ -352,6 +357,11 @@ module.exports = function ({ reg }) {
     Y('Ein Vogel baut ein Nest, damit seine Eier sicher sind. Stimmt das?', true),
     Y('Der Biber fällt kleine Bäume, um damit sein Zuhause zu bauen. Stimmt das?', true),
     Y('Eine Ameise baut ihr Nest aus Wolken. Stimmt das?', false),
+    { q: 'Welches Tier trägt sein Haus immer mit sich herum?', pics: ['animals/turtle=Schildkröte', 'forest creatures/fox=Fuchs', 'farm animals/horse=Pferd'] },
+    Y('Der Fuchs wohnt in einem Bau unter der Erde. Stimmt das?', true),
+    Y('Der Specht klopft sich mit dem Schnabel eine Höhle in den Baumstamm. Stimmt das?', true),
+    Y('Ein Fisch baut sich ein Nest oben im Baum. Stimmt das?', false),
+    Y('Bienen wohnen in einem Bienenstock. Stimmt das?', true),
   ]);
   reg('K-971', D.ACHTSAM.flatMap((a) => [Y(`„${a.gut}“ Ist das gut für das Tier?`, true, F(a.f)), Y(`„${a.schlecht}“ Ist das gut für das Tier?`, false, F(a.f)), Y(`„${a.schlecht2}“ Ist das gut für das Tier?`, false, F(a.f))]));
 
@@ -490,7 +500,13 @@ module.exports = function ({ reg }) {
   ]);
 
   /* ---------------------------------------------------------------- dek-bauen-und-erfinden */
-  reg('K-975', D.STROM.map((s) => Y('Braucht das Strom?', s.strom, F(s.f))));
+  reg('K-975', D.STROM.map((s) => Y('Braucht das Strom?', s.strom, F(s.f))).concat([
+    Y('Kinder stecken nie etwas in eine Steckdose. Stimmt das?', true),
+    Y('Du fasst einen Stecker mit nassen Händen an. Ist das richtig?', false),
+    Y('Eine Taschenlampe bekommt ihren Strom aus Batterien. Stimmt das?', true),
+    Y('Ein Ball braucht Strom, damit er rollt. Stimmt das?', false),
+    Y('Ein Kabel ist kaputt. Du sagst einem Erwachsenen Bescheid und fasst es nicht an. Ist das richtig?', true),
+  ]));
   reg('K-976', D.KAPUTT.map((k, i) => { const o = Object.keys(D.WERKZEUG).filter((x) => x !== k.mit); return { q: `„${k.de}“ Womit reparierst du das?`, pics: [F(D.WERKZEUG[k.mit].f), F(D.WERKZEUG[o[i % 3]].f), F(D.WERKZEUG[o[(i + 1) % 3]].f)] }; }).concat([
     Y('Etwas ist kaputt. Wir versuchen zuerst, es zu reparieren, statt es wegzuwerfen. Stimmt das?', true),
     Y('Ein Teddy mit einem kleinen Loch muss sofort in den Müll. Stimmt das?', false),
@@ -546,4 +562,473 @@ module.exports = function ({ reg }) {
     Y('Ein eingezäunter Garten ist ein sicherer Ort zum Spielen. Stimmt das?', true),
     Y('Neben einem heißen Herd zu spielen, ist sicher. Stimmt das?', false),
   ]);
+
+  /* ================================================================ G5b (2026-12-20): the types the first pass left without cards */
+  const KG = () => require('../../data/sach/su-de-k-german.js').GERMAN;     // the German page banks (data only)
+  const bankChoose = (id) => KG()[id].bank.entry.choose.items.map((x) => ({ q: x.q, s: x.s, right: x.right, wrong: x.wrong }));
+  const AHOME = { nest: 'Vogelnest', hive: 'Bienennest', web: 'Spinnennetz', anthill: 'Ameisenhaufen' };
+  const home = (k) => ({ html: (px) => require('../../primitives/animal-home.js').animalHome({ id: k, px: Math.max(px, 72) }).svg.replace(/width="\d+" height="\d+"/, `width="${px}" height="${px}"`), w: AHOME[k] });
+
+  // dek-tiere-und-ihr-zuhause, lesson 1: Haustiere, Bauernhoftiere, Wildtiere, wo Tiere wohnen
+  reg('K-204', [
+    Y('Ist dieses Tier ein Haustier?', true, 'pets/hamster=Hamster'),
+    Y('Ist dieses Tier ein Haustier?', false, 'zoo animals/lion=Löwe'),
+    Y('Ist dieses Tier ein Haustier?', true, 'pets/goldfish=Goldfisch'),
+    Y('Ist dieses Tier ein Haustier?', false, 'zoo animals/giraffe=Giraffe'),
+    Y('Ist dieses Tier ein Wildtier?', true, 'zoo animals/zebra=Zebra'),
+    Y('Ist dieses Tier ein Wildtier?', false, 'pets/rabbit=Kaninchen'),
+    Y('Ein Haustier wohnt bei Menschen, und sie sorgen für es. Stimmt das?', true),
+  ]);
+  reg('K-209', [
+    Y('Lebt dieses Tier auf dem Bauernhof?', true, 'farm animals/pig=Schwein'),
+    Y('Lebt dieses Tier auf dem Bauernhof?', false, 'zoo animals/bear=Bär'),
+    Y('Lebt dieses Tier auf dem Bauernhof?', true, 'farm animals/goat=Ziege'),
+    Y('Lebt dieses Tier auf dem Bauernhof?', false, 'zoo animals/monkey=Affe'),
+    Y('Lebt dieses Tier auf dem Bauernhof?', false, 'zoo animals/elephant=Elefant'),
+    Y('Das Huhn legt Eier. Stimmt das?', true),
+    Y('Die Kuh gibt uns Milch. Stimmt das?', true),
+  ]);
+  reg('K-383', [
+    { q: 'Wo wohnt die Biene?', f: 'forest creatures/bee=Biene', pics: [home('hive'), home('web'), home('anthill')] },
+    { q: 'Wo wohnt die Spinne?', f: 'forest creatures/spider=Spinne', pics: [home('web'), home('hive'), home('nest')] },
+    { q: 'Wo lebt der Fisch?', f: 'animals/fish=Fisch', right: 'im Wasser', wrong: ['im Baum', 'in der Erde'] },
+    { q: 'Wo lebt das Eichhörnchen?', f: 'forest creatures/squirrel=Eichhörnchen', right: 'im Baum', wrong: ['im Wasser', 'in der Erde'] },
+    { q: 'Wo lebt der Regenwurm?', f: 'insects and bugs/worm=Regenwurm', right: 'in der Erde', wrong: ['im Baum', 'im Wasser'] },
+  ]);
+  // lesson 4: Modelle
+  reg('K-826', bankChoose('K-826'));
+
+  // dek-kleine-forscher, lessons 2, 3, 7, 8, 9
+  const TOOL = (q, f, r) => ({ q, f, right: r, wrong: ['mit der Lupe', 'mit der Waage', 'mit dem Lineal', 'mit dem Messbecher'].filter((x) => x !== r).slice(0, 2) });
+  reg('K-896', [
+    TOOL('Womit schaust du dir einen winzigen Käfer genauer an?', 'insects and bugs/ladybug=Marienkäfer', 'mit der Lupe'),
+    TOOL('Womit findest du heraus, welcher Stein schwerer ist?', 'camping/rock=Stein', 'mit der Waage'),
+    TOOL('Womit misst du, wie lang ein Regenwurm ist?', 'insects and bugs/worm=Regenwurm', 'mit dem Lineal'),
+    { q: 'Womit misst du, wie viel Wasser du eingießt?', f: 'kitchen tools/jug=Krug', right: 'mit dem Messbecher', wrong: ['mit der Lupe', 'mit dem Lineal'] },
+    TOOL('Womit siehst du die feinen Linien auf einem Blatt?', 'spring/leaf=Blatt', 'mit der Lupe'),
+    TOOL('Womit findest du heraus, ob der Apfel oder die Feder schwerer ist?', 'fruits/apple=Apfel', 'mit der Waage'),
+  ]);
+  const ZH = (s, yn) => Y(`„${s}“ Ist das gut zugehört?`, yn);
+  reg('K-827', [
+    ...bankChoose('K-827'),
+    ZH('Ich schaue das Kind an, das spricht.', true),
+    ZH('Ich rede dazwischen, während mein Freund spricht.', false),
+    ZH('Ich frage: Woher weißt du das?', true),
+    ZH('Ich lache über die Idee von meinem Freund.', false),
+  ]);
+  reg('K-697', [
+    Y('Wir machen die Rampe höher. Dann rollt das Auto weiter. Stimmt das?', true),
+    Y('Wände an der Seite halten das Auto auf der Rampe. Stimmt das?', true),
+    Y('Der Versuch hat nicht geklappt. Wir ändern etwas und probieren es noch mal. Ist das richtig?', true),
+    Y('Der Versuch hat nicht geklappt. Forscher hören dann sofort auf. Stimmt das?', false),
+    { q: 'Was rollt gut eine Rampe hinunter?', pics: ['toys/car=Spielzeugauto', 'toys/blocks=Bauklötze', 'toys/teddy_bear=Teddy'] },
+  ]);
+  reg('K-698', [
+    { q: 'Beim ersten Versuch fallen drei Klötze um, beim zweiten Versuch fünf Klötze. Wann fallen mehr Klötze um?', right: 'beim zweiten Versuch', wrong: ['beim ersten Versuch'] },
+    { q: 'Beim ersten Versuch fallen zwei Klötze um, beim zweiten vier, beim dritten einer. Wann fallen die meisten Klötze um?', right: 'beim zweiten Versuch', wrong: ['beim ersten Versuch', 'beim dritten Versuch'] },
+    { q: 'Beim ersten Versuch fallen zwei Klötze um und beim zweiten auch zwei. Wie viele Klötze sind es zusammen?', right: 'vier', wrong: ['zwei', 'drei'] },
+    Y('Nach jedem Versuch zählen wir, wie viele Klötze umgefallen sind. Ist das richtig?', true),
+    Y('Wir probieren es nur einmal und vergleichen nicht. So finden Forscher etwas heraus. Stimmt das?', false),
+  ]);
+  reg('K-897', [
+    Y('Zieht der Magnet das an?', true, 'tools/nail=Nagel'),
+    Y('Zieht der Magnet das an?', false, 'classroom/eraser=Radiergummi'),
+    Y('Zieht der Magnet das an?', false, 'fruits/banana=Banane'),
+    Y('Zieht der Magnet das an?', false, 'classroom/crayon=Wachsmalstift'),
+    Y('Ein Magnet zieht eine Büroklammer aus Stahl an. Stimmt das?', true),
+    Y('Ein Magnet zieht ein Blatt Papier an. Stimmt das?', false),
+    Y('Zwei gleiche Enden von zwei Magneten stoßen sich ab. Stimmt das?', true),
+    Y('Der Nordpol und der Südpol von zwei Magneten ziehen sich an. Stimmt das?', true),
+  ]);
+
+  // dek-unterwegs, lessons 5-10
+  reg('K-983', [
+    { q: 'Was gehört zu deiner Adresse?', right: 'die Straße, die Hausnummer und der Ort', wrong: ['dein Lieblingsessen und deine Lieblingsfarbe', 'der Name von deinem Kuscheltier'] },
+    Y('Du hast dich verlaufen. Du sagst deine Adresse einer Polizistin. Ist das richtig?', true, 'occupations/police_officer=Polizistin'),
+    Y('Du hast dich im Supermarkt verlaufen. Du sagst deine Adresse der Verkäuferin an der Kasse. Ist das richtig?', true, 'occupations/cashier=Verkäuferin'),
+    Y('Ein Fremder im Park fragt nach deiner Adresse. Sagst du sie ihm?', false),
+    Y('Ein Spiel im Internet fragt nach deiner Adresse. Schreibst du sie hinein?', false),
+    Y('Im Notfall sagst du deine Adresse am Telefon unter 112. Ist das richtig?', true),
+    Y('Ein Fremder in einem Auto fragt nach deiner Adresse. Sagst du sie ihm?', false),
+  ]);
+  reg('K-210', [
+    { q: 'Wo fährt das?', f: 'vehicles/sailboat=Segelboot', right: 'auf dem Wasser', wrong: ['auf dem Land'] },
+    { q: 'Wo fährt das?', f: 'vehicles/truck=Lastwagen', right: 'auf dem Land', wrong: ['auf dem Wasser'] },
+    { q: 'Wo fährt das?', f: 'vehicles/ship=Schiff', right: 'auf dem Wasser', wrong: ['auf dem Land'] },
+    { q: 'Wo fährt das?', f: 'vehicles/train=Zug', right: 'auf dem Land', wrong: ['auf dem Wasser'] },
+    { q: 'Wo fährt das?', f: 'vehicles/canoe=Kanu', right: 'auf dem Wasser', wrong: ['auf dem Land'] },
+    { q: 'Wo fährt das?', f: 'vehicles/bus=Bus', right: 'auf dem Land', wrong: ['auf dem Wasser'] },
+  ]);
+  reg('K-206', [
+    Y('Kann das fliegen?', true, 'Things That Fly/bee=Biene'),
+    Y('Kann das fliegen?', false, 'animals/dog=Hund'),
+    Y('Kann das fliegen?', true, 'Things That Fly/owl=Eule'),
+    Y('Kann das fliegen?', false, 'animals/turtle=Schildkröte'),
+    Y('Kann das fliegen?', true, 'Things That Fly/butterfly=Schmetterling'),
+    Y('Kann das fliegen?', false, 'animals/horse=Pferd'),
+    Y('Kann das fliegen?', true, 'Things That Fly/airplane=Flugzeug'),
+  ]);
+  reg('K-982', [
+    { q: 'Was zeigt das Bild?', f: 'camping/mountain=Berg', right: 'einen Berg', wrong: ['einen See', 'eine Insel'] },
+    { q: 'Was zeigt das Bild?', f: 'camping/river=Fluss', right: 'einen Fluss', wrong: ['einen Berg', 'eine Insel'] },
+    { q: 'Was zeigt das Bild?', f: 'beach/island=Insel', right: 'eine Insel', wrong: ['einen Fluss', 'einen Berg'] },
+    { q: 'Wo fährst du mit einer Seilbahn nach oben?', right: 'in den Bergen', wrong: ['am Meer'] },
+    { q: 'Wo steht ein Leuchtturm, der den Schiffen den Weg zeigt?', right: 'am Meer', wrong: ['in den Bergen'] },
+    { q: 'Wo kannst du Muscheln sammeln?', right: 'am Meer', wrong: ['in den Bergen'] },
+    Y('Eine Insel ist Land mit Wasser rundherum. Stimmt das?', true),
+  ]);
+  const HH = { art: 'hochhaus', w: 'Hochhaus' }, SB = { art: 'strassenbahn', w: 'Straßenbahn' }, MD = { art: 'maehdrescher', w: 'Mähdrescher' };
+  reg('K-777', [
+    { q: 'Siehst du das eher in der Stadt oder auf dem Land?', f: 'vehicles/tractor=Traktor', right: 'auf dem Land', wrong: ['in der Stadt'] },
+    { q: 'Siehst du das eher in der Stadt oder auf dem Land?', f: 'vehicles/taxi=Taxi', right: 'in der Stadt', wrong: ['auf dem Land'] },
+    { q: 'Siehst du das eher in der Stadt oder auf dem Land?', f: HH, right: 'in der Stadt', wrong: ['auf dem Land'] },
+    { q: 'Siehst du das eher in der Stadt oder auf dem Land?', f: MD, right: 'auf dem Land', wrong: ['in der Stadt'] },
+    { q: 'Siehst du das eher in der Stadt oder auf dem Land?', f: SB, right: 'in der Stadt', wrong: ['auf dem Land'] },
+    { q: 'Siehst du das eher in der Stadt oder auf dem Land?', f: 'farm animals/cow=Kuh', right: 'auf dem Land', wrong: ['in der Stadt'] },
+  ]);
+  reg('K-980', [
+    Y('Ein Globus ist ein Modell der Erde. Stimmt das?', true),
+    { q: 'Was ist auf dem Globus blau?', right: 'das Wasser', wrong: ['das Land'] },
+    { q: 'Gibt es auf der Erde mehr Land oder mehr Wasser?', right: 'mehr Wasser', wrong: ['mehr Land'] },
+    { q: 'Welche Form hat ein Globus?', right: 'rund wie ein Ball', wrong: ['flach wie ein Blatt', 'eckig wie ein Würfel'] },
+    Y('Deutschland liegt in Europa. Stimmt das?', true),
+  ]);
+  reg('K-724', [
+    { q: 'Es schneit, und es ist sehr kalt. Was ziehst du draußen an?', pics: ['winter/mittens=Fäustlinge', 'clothing/swimsuit=Badeanzug', 'summer/sandals=Sandalen'] },
+    { q: 'Im Sommer am Meer ist es heiß. Was ziehst du an?', pics: ['summer/sun_hat=Sonnenhut', 'clothing/scarf=Schal', 'clothing/boots=Stiefel'] },
+    { q: 'Was kannst du im Schnee in den Bergen machen?', right: 'Schlitten fahren', wrong: ['Sandburgen bauen', 'im warmen Meer baden'] },
+    { q: 'Was kannst du im Sommer am Strand machen?', right: 'Sandburgen bauen', wrong: ['Schlitten fahren', 'einen Schneemann bauen'] },
+    { q: 'Warum tragen Menschen an heißen Tagen leichte Kleidung?', right: 'damit ihnen nicht zu heiß wird', wrong: ['damit ihnen warm wird', 'damit sie trocken bleiben'] },
+  ]);
+  // dek-herbst, lessons 1, 2
+  reg('K-745', [
+    Y('Beim Herbstspaziergang pflückst du allein Pilze und isst sie. Ist das richtig?', false, 'vegetables/mushroom=Pilz'),
+    Y('Du findest Beeren am Weg. Du isst sie nicht. Ist das richtig?', true, 'fruits/blackberry=Beeren'),
+    { q: 'Von welchem Baum kommt die Eichel?', f: 'miscellaneous/acorn=Eichel', right: 'von der Eiche', wrong: ['vom Ahorn', 'von der Kiefer'] },
+    { q: 'Von welchem Baum kommt der Zapfen?', f: 'miscellaneous/pinecone=Kiefernzapfen', right: 'von der Kiefer', wrong: ['von der Eiche', 'vom Kastanienbaum'] },
+    { q: 'Ist eine Kastanie ein Blatt oder ein Samen?', right: 'ein Samen', wrong: ['ein Blatt'] },
+  ]);
+  reg('K-340', [
+    Y('Gehört das zum Winter?', true, 'winter/sled=Schlitten'),
+    Y('Gehört das zum Winter?', false, 'beach/sandcastle=Sandburg'),
+    Y('Gehört das zum Sommer?', true, 'desserts and sweets/popsicle=Eis am Stiel'),
+    Y('Gehört das zum Sommer?', false, 'winter/icicle=Eiszapfen'),
+    Y('Gehört das zum Frühling?', true, 'flowers/tulip=Tulpe'),
+    Y('Gehört das zum Herbst?', true, 'vegetables/pumpkin=Kürbis'),
+  ]);
+  reg('K-207', [
+    { q: 'Ziehst du das eher im Sommer oder im Winter an?', f: 'clothing/scarf=Schal', right: 'im Winter', wrong: ['im Sommer'] },
+    { q: 'Ziehst du das eher im Sommer oder im Winter an?', f: 'clothing/swimsuit=Badeanzug', right: 'im Sommer', wrong: ['im Winter'] },
+    { q: 'Ziehst du das eher im Sommer oder im Winter an?', f: 'winter/earmuffs=Ohrenschützer', right: 'im Winter', wrong: ['im Sommer'] },
+    { q: 'Ziehst du das eher im Sommer oder im Winter an?', f: 'clothing/sweater=Pullover', right: 'im Winter', wrong: ['im Sommer'] },
+    { q: 'Ziehst du das eher im Sommer oder im Winter an?', f: 'clothing/t-shirt=T-Shirt', right: 'im Sommer', wrong: ['im Winter'] },
+  ]);
+  // dek-wetter-winter, lessons 1, 4, 7
+  reg('K-211', [
+    Y('Ist das heiß?', true, 'summer/campfire=Lagerfeuer'),
+    Y('Ist das heiß?', false, 'winter/icicle=Eiszapfen'),
+    Y('Ist das heiß?', true, 'winter/fireplace=Kaminfeuer'),
+    Y('Ist das kalt?', true, 'winter/snowman=Schneemann'),
+    Y('Ist das kalt?', false, 'weather/sun=Sonne'),
+    Y('Ist das kalt?', true, 'desserts and sweets/popsicle=Eis am Stiel'),
+    Y('Heiße Sachen fasst du nicht an. Ist das richtig?', true),
+  ]);
+  const WS = { sonne: 'weather/sunny=Sonne', wolke: 'weather/cloudy=Wolke', regen: 'weather/rainy=Regen', gewitter: 'weather/thunderstorm=Gewitter', schnee: 'weather/snowflake=Schnee', bogen: 'weather/rainbow=Regenbogen' };
+  reg('K-356', [
+    { q: 'Welches Wetter zeigt dieses Zeichen?', f: WS.regen, right: 'Regen', wrong: ['Sonne', 'Schnee'] },
+    { q: 'Welches Wetter zeigt dieses Zeichen?', f: WS.sonne, right: 'Sonne', wrong: ['Gewitter', 'Regen'] },
+    { q: 'Welches Wetter zeigt dieses Zeichen?', f: WS.schnee, right: 'Schnee', wrong: ['Sonne', 'Regenbogen'] },
+    { q: 'Welches Wetter zeigt dieses Zeichen?', f: WS.gewitter, right: 'Gewitter', wrong: ['Sonne', 'Schnee'] },
+    { q: 'Welches Wetter zeigt dieses Zeichen?', f: WS.bogen, right: 'Regenbogen', wrong: ['Wolke', 'Schnee'] },
+    { q: 'Welches Wetter zeigt dieses Zeichen?', f: WS.wolke, right: 'Wolke', wrong: ['Sonne', 'Regenbogen'] },
+  ]);
+  reg('K-747', [
+    { q: 'Wo schmilzt der Schnee meistens am schnellsten?', right: 'wo es am wärmsten ist', wrong: ['wo es am kältesten ist'] },
+    { q: 'Ein Becher Schnee steht drinnen, einer draußen im Frost. Wo schmilzt der Schnee schneller?', right: 'drinnen', wrong: ['draußen im Frost'] },
+    Y('Schnee wird zu Wasser, wenn es warm wird. Stimmt das?', true),
+    Y('Für den Versuch stellen wir den Schnee auf die heiße Herdplatte. Ist das richtig?', false),
+  ]);
+  reg('K-967', [
+    { q: 'Die Taschenlampe leuchtet von links auf den Teddy. Auf welcher Seite ist sein Schatten?', right: 'rechts', wrong: ['links'] },
+    { q: 'Die Taschenlampe leuchtet von rechts auf den Ball. Auf welcher Seite ist sein Schatten?', right: 'links', wrong: ['rechts'] },
+    { q: 'Der Teddy geht ganz nah an die Lampe. Wird sein Schatten groß oder klein?', right: 'groß', wrong: ['klein'] },
+    Y('Ohne Licht gibt es keinen Schatten. Stimmt das?', true),
+    Y('Der Schatten fällt auf die Seite, auf der die Lampe steht. Stimmt das?', false),
+  ]);
+
+  // dek-mein-koerper, lessons 2, 3, 5, 8, 9
+  const BP = { auge: 'body parts/eye=Auge', ohr: 'body parts/ear=Ohr', hand: 'body parts/hand=Hand', fuss: 'body parts/foot=Fuß', knie: 'body parts/knee=Knie', nase: 'body parts/nose=Nase', mund: 'body parts/mouth=Mund' };
+  reg('K-363', [
+    Y('Hast du diesen Körperteil zweimal?', true, BP.auge),
+    Y('Hast du diesen Körperteil zweimal?', true, BP.ohr),
+    Y('Hast du diesen Körperteil zweimal?', false, BP.nase),
+    Y('Hast du diesen Körperteil zweimal?', true, BP.hand),
+    Y('Hast du diesen Körperteil zweimal?', false, BP.mund),
+    Y('Hast du diesen Körperteil zweimal?', true, BP.knie),
+  ]);
+  reg('K-360', [
+    ['Wie viele Finger hast du an einer Hand?', 'fünf', 'vier', 'zehn'],
+    ['Wie viele Finger hast du an beiden Händen zusammen?', 'zehn', 'fünf', 'acht'],
+    ['Wie viele Zehen hast du an einem Fuß?', 'fünf', 'drei', 'zehn'],
+    ['Wie viele Daumen hast du an einer Hand?', 'einen', 'zwei', 'fünf'],
+    ['Wie viele Beine hast du?', 'zwei', 'vier', 'drei'],
+  ]);
+  reg('K-380', [
+    { q: 'Wofür benutzt du das?', f: 'around the house/comb=Kamm', right: 'zum Haarekämmen', wrong: ['zum Zähneputzen', 'zum Naseputzen'] },
+    { q: 'Wofür benutzt du das?', f: 'At the Supermarket/toothbrush=Zahnbürste', right: 'zum Zähneputzen', wrong: ['zum Haarekämmen', 'zum Schlafen'] },
+    { q: 'Wofür benutzt du das?', f: 'hospital/tissue=Taschentuch', right: 'zum Naseputzen', wrong: ['zum Zähneputzen', 'zum Haarekämmen'] },
+    { q: 'Wofür benutzt du das?', f: 'furniture/bed=Bett', right: 'zum Schlafen', wrong: ['zum Naseputzen', 'zum Zähneputzen'] },
+    { q: 'Wofür benutzt du das?', f: 'summer/sun_hat=Sonnenhut', right: 'gegen die heiße Sonne', wrong: ['zum Schlafen', 'zum Haarekämmen'] },
+  ]);
+  reg('K-382', [
+    ['Beim Händewaschen: Was machst du zuerst?', 'die Hände nass machen', 'die Hände abtrocknen', 'die Seife abspülen'],
+    ['Beim Händewaschen: Was kommt nach dem Nassmachen?', 'die Hände einseifen', 'die Hände abtrocknen', 'die Seife abspülen'],
+    ['Beim Händewaschen: Was kommt nach dem Einseifen?', 'die Hände gut reiben', 'die Hände abtrocknen', 'die Hände nass machen'],
+    ['Beim Händewaschen: Was kommt nach dem Reiben?', 'die Seife abspülen', 'die Hände einseifen', 'die Hände nass machen'],
+    ['Beim Händewaschen: Was machst du ganz zum Schluss?', 'die Hände abtrocknen', 'die Hände einseifen', 'die Hände nass machen'],
+    Y('Beim Händewaschen reibst du auch zwischen den Fingern. Ist das richtig?', true),
+  ]);
+  reg('K-901', [
+    Y('Du trinkst aus deinem eigenen Becher. Stoppt das Keime?', true, 'kitchen tools/cup=Becher'),
+    Y('Du trinkst mit einem Freund aus einem Becher. Stoppt das Keime?', false),
+    Y('Du benutzt die Zahnbürste von deinem Bruder. Stoppt das Keime?', false, 'around the house/toothbrush=Zahnbürste'),
+    Y('Keime sind so klein, dass du sie nicht sehen kannst. Stimmt das?', true),
+    Y('Impfungen helfen, dass wir nicht krank werden. Stimmt das?', true),
+    Y('Wer krank ist, bleibt am besten zu Hause. Stimmt das?', true),
+  ]);
+  reg('K-800', [
+    { q: 'Welches Tier kann dich stechen, und dann juckt die Haut?', pics: ['insects and bugs/mosquito=Mücke', 'insects and bugs/butterfly=Schmetterling', 'insects and bugs/snail=Schnecke'] },
+    { q: 'Was teilst du nicht mit einem anderen Kind?', pics: ['clothing/beanie=Mütze', 'classroom/crayon=Wachsmalstift', 'toys/blocks=Bauklötze'] },
+    Y('Etwas hat dich gestochen. Du sagst es einem Erwachsenen. Ist das richtig?', true),
+    Y('Du kratzt den Stich auf, bis er blutet. Ist das richtig?', false),
+    Y('Eine Zecke ziehst du selbst heraus. Ist das richtig?', false),
+    Y('Ein kühles Tuch auf dem Mückenstich hilft gegen das Jucken. Stimmt das?', true),
+    Y('Läuse sind winzige Tiere, die in den Haaren leben. Stimmt das?', true),
+  ]);
+
+  // dek-sicher-und-stark, lessons 3, 5, 6
+  const WEH = (s, r, w) => ({ q: `Wie kann dir ${s} wehtun?`, right: r, wrong: w });
+  reg('K-902', [
+    Y('Kann dir das wehtun?', true, 'kitchen tools/knife=Messer'),
+    Y('Kann dir das wehtun?', false, 'toys/teddy_bear=Teddy'),
+    Y('Kann dir das wehtun?', true, 'tools/handsaw=Säge'),
+    Y('Kann dir das wehtun?', false, 'classroom/book=Buch'),
+    Y('Kann dir das wehtun?', true, 'tools/screwdriver=Schraubenzieher'),
+    WEH('ein Messer', 'es kann schneiden', ['es kann verbrennen', 'es kann schlagen']),
+    WEH('ein Nagel', 'er kann stechen', ['er kann verbrennen', 'er kann schlagen']),
+    WEH('eine Kerzenflamme', 'sie kann verbrennen', ['sie kann schneiden', 'sie kann stechen']),
+    Y('Du trägst die Schere geschlossen, mit der Spitze nach unten. Ist das richtig?', true, 'classroom/scissors=Schere'),
+    Y('Du findest Scherben. Du hebst sie mit den Händen auf. Ist das richtig?', false),
+  ]);
+  const ALG = (who, was, r, w) => ({ q: `${who} hat eine Allergie gegen ${was}. Was darf ${who} nicht essen?`, pics: [r, ...w] });
+  reg('K-802', [
+    ALG('Ben', 'Eier', 'At the Supermarket/egg=Ei', ['fruits/apple=Apfel', 'vegetables/carrot=Möhre']),
+    ALG('Leo', 'Milch', 'At the Supermarket/cheese=Käse', ['fruits/banana=Banane', 'vegetables/cucumber=Gurke']),
+    ALG('Lina', 'Fisch', 'At the Supermarket/fish=Fisch', ['fruits/orange=Orange', 'vegetables/potato=Kartoffel']),
+    ALG('Paul', 'Weizen', 'At the Supermarket/bread=Brot', ['fruits/pear=Birne', 'vegetables/broccoli=Brokkoli']),
+    Y('Du tauschst dein Frühstück mit einem anderen Kind. Ist das eine gute Wahl?', false),
+    Y('Du fragst einen Erwachsenen, bevor du Essen teilst. Ist das eine gute Wahl?', true),
+    Y('Du setzt dich zu einem Kind, das eine Allergie hat. Ist das eine gute Wahl?', true),
+  ]);
+  reg('K-808', [
+    Y('Jemand ärgert dich immer wieder. Du sagst laut und deutlich „Stopp!“. Ist das richtig?', true),
+    { q: 'Jemand ärgert dich immer wieder. Du hast „Stopp!“ gesagt. Was machst du dann?', right: 'weggehen und es einem vertrauten Erwachsenen sagen', wrong: ['zurückhauen', 'es niemandem erzählen'] },
+    Y('Kinder beschimpfen ein Kind. Du lachst mit. Hilft das?', false),
+    Y('Du setzt dich zu einem Kind, das allein ist. Hilft das?', true),
+    Y('Du erzählst einer Erzieherin, dass ein Kind immer wieder geärgert wird. Hilft das?', true),
+    Y('Jeden Tag sagt ein Kind zu Ella: „Du darfst nicht mitspielen.“ Ist das in Ordnung?', false),
+  ]);
+
+  // dek-ich-und-die-anderen, lessons 1, 5, 6, 7
+  const EMO = { froh: 'emotions/happy=fröhlich', traurig: 'emotions/sad=traurig', wuetend: 'emotions/angry=wütend', aufgeregt: 'emotions/excited=aufgeregt' };
+  reg('K-332', [
+    { q: 'Ein Kind hat Geburtstag und bekommt ein Geschenk. Wie fühlt es sich?', right: 'fröhlich', wrong: ['traurig', 'wütend'] },
+    { q: 'Ein Kind hat sein Kuscheltier verloren. Wie fühlt es sich?', right: 'traurig', wrong: ['fröhlich', 'aufgeregt'] },
+    { q: 'Ein Kind wirft mit Absicht Toms Turm um. Wie fühlt sich Tom vielleicht?', right: 'wütend', wrong: ['fröhlich', 'aufgeregt'] },
+    { q: 'Morgen fahrt ihr in den Zoo. Du kannst es kaum erwarten. Wie fühlst du dich?', right: 'aufgeregt', wrong: ['traurig', 'wütend'] },
+  ]);
+  reg('K-852', [
+    ...KG()['K-852'].bank.entry.choose.items.map((x) => ({ q: x.s, right: x.right, wrong: x.wrong })),
+    Y('Ana lernt gerade Deutsch. Du zeigst auf die Bilder, damit sie dich versteht. Ist das freundlich?', true),
+    Y('Du lässt Sam nicht mitspielen, weil er im Rollstuhl fährt. Ist das freundlich?', false),
+  ]);
+  reg('K-807', [
+    Y('Ein neues Kind kommt in die Gruppe. Du lächelst und sagst Hallo. Ist das freundlich?', true),
+    Y('Das neue Kind sagt Hallo. Du gehst weg. Ist das freundlich?', false),
+    Y('Du fragst das neue Kind: „Spielst du mit mir?“ Ist das freundlich?', true),
+    Y('Du zeigst dem neuen Kind, wo die Bauklötze sind. Ist das freundlich?', true),
+    Y('Du nimmst dem neuen Kind das Spielzeug weg. Ist das freundlich?', false),
+  ]);
+  const GA = (q, r) => ({ q, right: r, wrong: [r === 'gleich' ? 'anders' : 'gleich'] });
+  reg('K-887', [
+    GA('Zwei Freunde haben beide schwarze Haare. Ist ihre Haarfarbe gleich oder anders?', 'gleich'),
+    GA('Ein Freund hat ein rotes T-Shirt, einer ein blaues. Ist das gleich oder anders?', 'anders'),
+    GA('Zwei Freunde spielen beide gern Fußball. Ist das gleich oder anders?', 'gleich'),
+    GA('Ein Freund spricht zu Hause Türkisch, einer Deutsch. Ist das gleich oder anders?', 'anders'),
+    { q: 'Ana sagt „Hallo!“, Elif sagt „Merhaba!“. Was sagen beide?', right: 'Hallo', wrong: ['Tschüss', 'Danke'] },
+    { q: 'Dein Freund isst zum Frühstück Reis, du isst Müsli. Ist das in Ordnung?', right: 'Ja, Familien essen verschiedene Sachen.', wrong: ['Nein, alle müssen Müsli essen.'] },
+  ]);
+
+  // dek-unser-kindergarten, lessons 2, 6, 7, 8
+  const kb = (p, w) => p + '=' + w;
+  reg('K-782', [
+    { q: 'In welche Kiste räumst du das?', f: 'around the house/brush=Pinsel', right: 'in die Bastelkiste', wrong: ['in die Musikkiste', 'in die Küchenkiste'] },
+    { q: 'In welche Kiste räumst du das?', f: 'music/flute=Flöte', right: 'in die Musikkiste', wrong: ['in die Küchenkiste', 'in die Bastelkiste'] },
+    { q: 'In welche Kiste räumst du das?', f: 'around the house/spoon=Löffel', right: 'in die Küchenkiste', wrong: ['in die Bastelkiste', 'in die Musikkiste'] },
+    { q: 'Wohin räumst du das?', f: 'accessories/scarf=Schal', right: 'an die Garderobe', wrong: ['in die Musikkiste', 'in die Bastelkiste'] },
+    { q: 'In welche Kiste räumst du das?', f: 'classroom/glue=Kleber', right: 'in die Bastelkiste', wrong: ['in die Küchenkiste', 'in die Musikkiste'] },
+    Y('Das Bild auf der Kiste zeigt, was hineingehört. Stimmt das?', true),
+  ]);
+  const TSV = (m, view) => ({ html: (px) => require('../../primitives/top-side-view.js').topSideView({ model: m, view, box: Math.max(px, 72) }).svg.replace(/width="[\d.]+" height="[\d.]+"/, `width="${px}" height="${px}"`), w: { bed: 'Bett', sofa: 'Sofa', bookshelf: 'Bücherregal', chair: 'Stuhl', roundTable: 'runder Tisch', lamp: 'Lampe' }[m] + (view === 'top' ? ' von oben' : '') });
+  const ROOMQ = (m, a, b) => ({ q: `Wie sieht ${{ bed: 'das Bett', sofa: 'das Sofa', bookshelf: 'das Bücherregal', chair: 'der Stuhl', roundTable: 'der runde Tisch', lamp: 'die Lampe' }[m]} von oben aus?`, f: TSV(m, 'side'), pics: [TSV(m, 'top'), TSV(a, 'top'), TSV(b, 'top')] });
+  // chair and lamp seen from above fall under the drawing floor at card size: the four large pieces only
+  reg('K-563', [ROOMQ('bed', 'sofa', 'bookshelf'), ROOMQ('sofa', 'roundTable', 'bed'), ROOMQ('bookshelf', 'roundTable', 'sofa'), ROOMQ('roundTable', 'bed', 'bookshelf')]);
+  const TOPW = { tasse: 'Tasse', ball: 'Ball', auto: 'Auto', tisch: 'Tisch', topf: 'Topf', bett: 'Bett' };
+  const LA = () => require('./lit-de-c2-art.js');
+  const TOPV = (k, of) => ({ html: (px) => LA().topView(k, px, of ? LA().TOP_COL[of] : undefined), w: TOPW[k] + ' von oben' });
+  // the wrong top views are drawn in the colour of the right one (as on the page), so the colour tells nothing
+  const TOPQ = (k, p, w, a, b) => ({ q: `Wie sieht ${w} von oben aus?`, f: p, pics: [TOPV(k), TOPV(a, k), TOPV(b, k)] });
+  reg('K-783', [
+    TOPQ('tasse', 'around the house/cup=Tasse', 'die Tasse', 'ball', 'auto'),
+    TOPQ('ball', 'toys/ball=Ball', 'der Ball', 'tasse', 'topf'),
+    TOPQ('topf', 'around the house/pot=Topf', 'der Topf', 'tasse', 'ball'),
+    TOPQ('auto', 'vehicles/car=Auto', 'das Auto', 'ball', 'topf'),
+    Y('Von oben sieht ein Ball rund aus. Stimmt das?', true),
+  ]);
+  const RAUM = (q, r, w) => ({ q, right: r, wrong: w });
+  reg('K-981', [
+    RAUM('Wo essen die Kinder in der Kita zu Mittag?', 'im Essraum', ['im Turnraum', 'im Büro']),
+    RAUM('Wo turnen die Kinder?', 'im Turnraum', ['im Schlafraum', 'in der Bücherei']),
+    RAUM('Wo schauen die Kinder Bücher an?', 'in der Bücherei', ['im Turnraum', 'im Essraum']),
+    RAUM('Wo ruhen sich die Kinder nach dem Essen aus?', 'im Schlafraum', ['im Musikraum', 'im Turnraum']),
+    RAUM('Wo machen die Kinder mit Trommeln und Glocken Musik?', 'im Musikraum', ['im Schlafraum', 'im Büro']),
+    Y('Ein Plan zeigt die Kita so, wie ein Vogel sie von oben sieht. Stimmt das?', true),
+  ]);
+
+  // dek-meine-familie, lesson 6
+  const PL = { kirche: { art: 'kirche', w: 'Kirche' }, moschee: { art: 'moske', w: 'Moschee' }, synagoge: { art: 'synagoge', w: 'Synagoge' } };
+  reg('K-780', [
+    { q: 'Wo beten Christen?', pics: [PL.kirche, PL.moschee, PL.synagoge] },
+    { q: 'Wo beten Muslime?', pics: [PL.moschee, PL.synagoge, PL.kirche] },
+    { q: 'Wo beten Juden?', pics: [PL.synagoge, PL.kirche, PL.moschee] },
+    { q: 'Wo wird aus der Tora gelesen?', right: 'in der Synagoge', wrong: ['in der Kirche', 'in der Moschee'] },
+    { q: 'Wo wird vom Minarett aus zum Gebet gerufen?', right: 'an der Moschee', wrong: ['an der Kirche', 'an der Synagoge'] },
+    Y('In der Kirche, der Moschee und der Synagoge treffen sich Menschen und feiern Feste. Stimmt das?', true),
+  ]);
+
+  // dek-fair-teilen-wuenschen, lessons 3, 6, 7, 8, 9
+  const JOB = (q, r, w) => ({ q, pics: ['occupations/' + r, ...w.map((x) => 'occupations/' + x)] });
+  reg('K-979', [
+    { q: 'Was macht man in diesem Beruf?', f: 'occupations/mail_carrier=Postbote', right: 'Briefe bringen', wrong: ['Haare schneiden', 'Autos reparieren'] },
+    { q: 'Was macht man in diesem Beruf?', f: 'occupations/firefighter=Feuerwehrmann', right: 'Feuer löschen', wrong: ['Briefe bringen', 'Kleider nähen'] },
+    { q: 'Was macht man in diesem Beruf?', f: 'occupations/veterinarian=Tierärztin', right: 'kranken Tieren helfen', wrong: ['Feuer löschen', 'Haare schneiden'] },
+    { q: 'Was macht man in diesem Beruf?', f: 'occupations/mechanic=Mechaniker', right: 'Autos reparieren', wrong: ['Kleider nähen', 'Briefe bringen'] },
+    { q: 'Was macht man in diesem Beruf?', f: 'occupations/tailor=Schneiderin', right: 'Kleider nähen', wrong: ['Autos reparieren', 'Feuer löschen'] },
+    { q: 'Was macht man in diesem Beruf?', f: 'occupations/barber=Friseur', right: 'Haare schneiden', wrong: ['kranken Tieren helfen', 'Briefe bringen'] },
+  ]);
+  reg('K-900', [
+    { q: 'Zwanzig Kinder wollen im Garten spielen, aber es gibt nur einen Ball. Was ist das Problem?', right: 'nur ein Ball', wrong: ['ein Regentag im Garten', 'ein verlorener Schuh'] },
+    { q: 'Das Wasser im Aquarium ist grün und trüb. Was ist das Problem?', right: 'ein schmutziges Aquarium', wrong: ['große Fische', 'kein Futter für die Fische'] },
+    { q: 'Du willst ein Problem lösen. Was machst du zuerst?', right: 'das Problem benennen', wrong: ['eine Idee ausprobieren', 'prüfen, ob es geklappt hat'] },
+    { q: 'Du hast eine Idee ausprobiert. Was machst du dann?', right: 'prüfen, ob es geklappt hat', wrong: ['das Problem benennen', 'mehr herausfinden'] },
+    Y('Für ein Problem kann man viele Ideen sammeln. Stimmt das?', true),
+  ]);
+  reg('K-966', [
+    { q: 'Ball spielen hat vier Stimmen, rutschen hat zwei Stimmen. Was spielt die Gruppe?', right: 'Ball spielen', wrong: ['rutschen'] },
+    { q: 'Katze hat drei Stimmen, Kaninchen fünf Stimmen, Igel zwei Stimmen. Welches Tier malt die Gruppe?', right: 'Kaninchen', wrong: ['Katze', 'Igel'] },
+    Y('In der Kinderkonferenz hat jedes Kind eine Stimme. Stimmt das?', true),
+    Y('Wer bei der Abstimmung verliert, darf traurig sein. Stimmt das?', true),
+    Y('In der Kinderkonferenz entscheidet das lauteste Kind allein für alle. Stimmt das?', false),
+  ]);
+  reg('K-786', [
+    { q: 'Wer braucht Hilfe?', pics: [{ art: 'kind-hingefallen', w: 'das Kind, das hingefallen ist' }, { art: 'situation-freunde-spielen', w: 'Kinder, die zusammen spielen' }, 'activities/reading=ein Kind, das ein Buch liest'] },
+    { q: 'Was braucht der Hund im Tierheim?', pics: [{ art: 'futtersack', w: 'Futter' }, 'christmas/candle=Kerze', 'accessories/sunglasses=Sonnenbrille'] },
+    { q: 'Ein Spielzeug ist kaputt. Was hilft?', pics: ['classroom/glue=Kleber', 'fruits/pear=Birne', 'accessories/sock=Socke'] },
+    Y('Ein kleines Kind kann seine Jacke nicht zumachen. Du hilfst ihm. Ist das eine Hilfe?', true),
+    Y('Die Gruppe sammelt Futter für das Tierheim. So helft ihr den Tieren. Stimmt das?', true),
+  ]);
+  const RW = (s, r) => ({ q: 'Ist es ein Recht, das alle Kinder haben, oder ein Wunsch?', s, right: r, wrong: [r === 'ein Recht' ? 'ein Wunsch' : 'ein Recht'] });
+  reg('K-751', [
+    RW('gehört werden', 'ein Recht'), RW('ein Tablet haben', 'ein Wunsch'), RW('spielen dürfen', 'ein Recht'),
+    RW('Süßigkeiten bekommen', 'ein Wunsch'), RW('Hilfe vom Arzt bekommen', 'ein Recht'), RW('genug zu essen bekommen', 'ein Recht'),
+    Y('Ein Recht haben alle Kinder, egal wo sie wohnen. Stimmt das?', true),
+  ]);
+
+  // dek-wasser-und-boote, lesson 5
+  reg('K-974', [
+    { q: 'Boot A trug sechs Murmeln, Boot B trug neun. Welches Boot hat mehr getragen?', right: 'Boot B', wrong: ['Boot A'] },
+    { q: 'Boot A trug acht Murmeln, Boot B trug fünf. Welches Boot hat mehr getragen?', right: 'Boot A', wrong: ['Boot B'] },
+    Y('Wir legen die Murmeln einzeln ins Boot, bis es sinkt. Stimmt das?', true),
+    Y('Murmeln nimmst du nicht in den Mund. Ist das richtig?', true),
+    { q: 'Wann hörst du auf, Murmeln ins Boot zu legen?', right: 'wenn das Boot sinkt', wrong: ['nach der ersten Murmel'] },
+  ]);
+
+  // dek-sonne-steine-erde, lessons 3, 6, 7
+  reg('K-829', [
+    { q: 'Du fühlst kleine Huckel an einem Stein. Ist er glatt oder rau?', right: 'rau', wrong: ['glatt'] },
+    { q: 'Ein Stein glänzt und fühlt sich ganz eben an. Ist er glatt oder rau?', right: 'glatt', wrong: ['rau'] },
+    { q: 'Was kannst du dir an einem Stein genau anschauen?', right: 'seine Größe, Form und Farbe', wrong: ['wie er schmeckt', 'wie laut er singt'] },
+    { q: 'Ein Stein ist dünn und eben wie ein Keks. Welche Form hat er?', right: 'flach', wrong: ['rund', 'spitz'] },
+    { q: 'Womit kannst du einen Stein genauer anschauen?', right: 'mit einer Lupe', wrong: ['mit einem Löffel', 'mit einem Kissen'] },
+  ]);
+  const TON = (s, r) => ({ q: `Wohin kommt ${s}?`, right: r, wrong: ['in die Papiertonne', 'in die Biotonne', 'in die Gelbe Tonne', 'in den Glascontainer'].filter((x) => x !== r).slice(0, 2) });
+  reg('K-367', [
+    TON('eine alte Zeitung', 'in die Papiertonne'),
+    TON('eine Bananenschale', 'in die Biotonne'),
+    TON('ein leeres Marmeladenglas', 'in den Glascontainer'),
+    TON('ein leerer Joghurtbecher aus Plastik', 'in die Gelbe Tonne'),
+    TON('ein leerer Karton', 'in die Papiertonne'),
+    TON('ein Apfelrest', 'in die Biotonne'),
+  ]);
+  const ER = (art, s, yn) => Y(`${s} Ist das gut für die Erde?`, yn, { art, w: s });
+  reg('K-778', [
+    ER('wasserhahn-zudrehen', 'Ein Kind dreht den Wasserhahn zu.', true),
+    ER('solaranlage', 'Auf dem Dach macht die Sonne Strom.', true),
+    ER('windrad', 'Das Windrad macht Strom aus Wind.', true),
+    ER('muell-am-bach', 'Ein Kind wirft Müll in den Bach.', false),
+    ER('oel-in-den-abfluss', 'Jemand kippt Öl in den Abfluss.', false),
+    ER('strasse-mit-abgasen', 'Viele Autos machen dreckige Luft.', false),
+  ]);
+
+  // dek-bauen-und-erfinden, lessons 1, 2, 3, 4, 8
+  reg('K-749', [
+    { q: 'Welcher Turm fällt nicht so leicht um?', right: 'der Turm, der unten breit ist', wrong: ['der Turm, der unten ganz schmal ist'] },
+    { q: 'Wohin legst du beim Bauen die schweren Klötze?', right: 'nach unten', wrong: ['ganz nach oben'] },
+    { q: 'Was kann zwei Türme verbinden wie eine Brücke?', right: 'ein langer Klotz, der auf beiden Türmen liegt', wrong: ['ein kleiner Klotz auf einem Turm'] },
+    Y('Scheren benutzt ihr nur am Tisch und mit einem Erwachsenen. Stimmt das?', true),
+  ]);
+  reg('K-781', [
+    { q: 'Drei Kinder machen Picknick. Es gibt drei Becher. Bekommt jedes Kind einen Becher?', right: 'ja', wrong: ['nein'] },
+    { q: 'Vier Kinder machen Picknick. Es gibt drei Becher. Bekommt jedes Kind einen Becher?', right: 'nein', wrong: ['ja'] },
+    { q: 'Fünf Kinder, aber nur vier Teller. Wie viele Teller fehlen?', right: 'einer', wrong: ['zwei', 'keiner'] },
+    { q: 'Welche Papierkette ist länger: eine mit fünf Ringen oder eine mit acht gleich großen Ringen?', right: 'die mit acht Ringen', wrong: ['die mit fünf Ringen'] },
+    Y('Wir legen zu jedem Kind einen Becher. So sehen wir, ob die Becher reichen. Stimmt das?', true),
+  ]);
+  reg('K-748', [
+    { q: 'Wofür ist das da?', f: 'classroom/scissors=Schere', right: 'zum Schneiden', wrong: ['zum Leuchten', 'zum Graben'] },
+    { q: 'Wofür ist das da?', f: 'around the house/lamp=Lampe', right: 'zum Leuchten', wrong: ['zum Schneiden', 'zum Tragen'] },
+    { q: 'Wofür ist das da?', f: 'toys/shovel=Schaufel', right: 'zum Graben', wrong: ['zum Leuchten', 'zum Schneiden'] },
+    { q: 'Wofür ist das da?', f: 'accessories/backpack=Rucksack', right: 'zum Tragen von Sachen', wrong: ['zum Graben', 'zum Leuchten'] },
+    { q: 'Wofür ist das da?', f: 'accessories/umbrella=Regenschirm', right: 'gegen den Regen', wrong: ['zum Schneiden', 'zum Graben'] },
+    { q: 'Wofür ist das da?', f: 'around the house/faucet=Wasserhahn', right: 'es gibt Wasser', wrong: ['es leuchtet', 'es schneidet'] },
+    { q: 'Was bewegt sich vorn auf dem Zifferblatt einer Uhr?', right: 'die Zeiger', wrong: ['die Zahlen', 'der Rand'] },
+    { q: 'Was dreht sich an einem Spielzeugauto, wenn es fährt?', right: 'die Räder', wrong: ['die Fenster', 'das Dach'] },
+  ]);
+  reg('K-784', [
+    { q: 'Worauf kannst du trommeln wie auf einer Trommel?', pics: ['around the house/pot=Topf', 'accessories/sock=Socke', 'around the house/cushion=Kissen'] },
+    { q: 'Was kommt in die Dose, damit sie rasselt?', pics: ['At the Supermarket/rice=Reis', 'easter/feather=Feder', 'kitchen tools/sponge=Schwamm'] },
+    { q: 'Was spannst du über eine Schachtel für eine Gitarre?', pics: [{ art: 'gummibaender', w: 'Gummibänder' }, 'around the house/spoon=Löffel', 'fruits/pear=Birne'] },
+    { q: 'Was füllst du in die Flaschen, damit sie wie ein Xylophon klingen?', pics: ['At the Supermarket/water=Wasser', 'classroom/crayon=Wachsmalstift', 'fruits/lemon=Zitrone'] },
+    Y('Ein dünnes Gummiband klingt höher als ein dickes. Stimmt das?', true),
+  ]);
+  const DA = (s, yn, f) => Y(`${s} Darfst du das allein?`, yn, f);
+  reg('K-787', [
+    DA('Du schaust dir ein Bilderbuch an.', true, 'classroom/book=Bilderbuch'),
+    DA('Du willst ein Foto von dir verschicken.', false),
+    DA('Du willst im Internet etwas kaufen.', false, 'classroom/computer=Computer'),
+    DA('Du hörst ein Hörspiel.', true),
+    DA('Du malst ein Bild mit Wachsmalstiften.', true),
+    DA('Du hörst leise Musik mit Kopfhörern.', true),
+  ]);
+  // END G5b
 };

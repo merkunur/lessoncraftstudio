@@ -13,3 +13,5 @@ module.exports = {
   i18n: { en: { title: "Read the Weekly Forecast", instruction: "Look at the weather for the week, read each question and circle the right day." } },
   gradeBand: "G1",
 };
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G1-363'));

@@ -9,3 +9,5 @@ module.exports = germanTwin('G2-911', () => makeTx2Type({
   id: 'G2-911', slug: 'past-present-and-future-germany',
   i18n: { en: { title: "Past, Present and Future (German)", instruction: "Read each card. Circle past, present or future." } },
 }));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G2-911'));

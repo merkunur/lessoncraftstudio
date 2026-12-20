@@ -14,3 +14,5 @@ module.exports = {
   interactive: undefined,   // open-ended: no single right answer → printable only (operator rule 2026-09-27)
   i18n: { en: { title: "Draw the Feeling Face", instruction: "Read the feeling word and draw a face that shows it in the empty circle." } },
 };
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-332'));

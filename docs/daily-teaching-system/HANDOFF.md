@@ -48,10 +48,12 @@
      OPEN: 176 type files without the de-checks hook (`unhooked-types.txt`) → 141 lessons in 63 units missing from their
      unit check; 10 lessons not fitted (`notfit.txt`). 117 teacher PDFs are in `out/teacher-files/de/checks/` (not uploaded).
    **NEXT, in this order (one checks rebuild at the end, never one per step):**
-   1. RUNNING 2026-12-20 evening (brief `checks-g5\BRIEF-CHECKS-G5b.md`; if the session ended mid-way, rerun `hook.js`
-      (dry) to see what is left and start a fresh builder on the same brief). Hook the 176 unhooked types (one builder; pattern `checks-g5\hook.js`, items in `de-check-items-g5{k,s,g}.js`;
-      types must load without the picture cache: `check-types-load-without-cache.js` + `--poison`). Fix notfit where
-      possible.
+   1. DONE 2026-12-20 (brief `checks-g5\BRIEF-CHECKS-G5b.md`): 154 of the 176 types hooked (items in
+      `de-check-items-g5{k,s,g}.js`, 420 hooked types in all); 22 left unhooked on purpose (pen-control tracing K-236,
+      K-247, K-248, K-418, K-422-K-431, G1-430; open/personal answers K-323, K-342, K-750, K-978, K-919, G1-700, G3-690,
+      G3-982; K-628 book-bound). notfit: items added for G2-826, G3-425, K-693, K-813, K-924, K-975 (proven only by the
+      step-4 rebuild); G1-495, K-535, K-352, K-043 fail in the cutter. Proofs: no-cache load + poison, identity 65,025
+      pages + 16,354 string sets unchanged, smoke d1-3 all 1260. Its items get the step-4 German review with the checks.
    2. PARTLY DONE 2026-12-20 (`scripts/units/year/add-units-c4.de.js --write` wrote de2-lesestrategien +
       de2-daten-kombinieren as pilot; `place-add.de.js --plans --write` placed 72 C4 lessons into 45 units + the two units
       into plan-2-literacy/plan-2-math). STILL OPEN in step 2: Kita K-795/K-796 (add them to `lists/de-kita-themen.json`

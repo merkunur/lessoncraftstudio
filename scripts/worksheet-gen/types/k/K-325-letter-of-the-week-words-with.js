@@ -49,3 +49,5 @@ module.exports = {
   },
   i18n: { en: { title: "Words with {U}: Hear It Anywhere", instruction: "Trace the letter, then circle the four pictures that have the {U} sound somewhere inside the word, not at the start." } },
 };
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-325'));

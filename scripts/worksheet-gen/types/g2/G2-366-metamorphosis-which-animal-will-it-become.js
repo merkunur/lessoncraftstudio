@@ -13,3 +13,5 @@ module.exports = {
   i18n: { en: { title: "Metamorphosis: Which Animal Will It Become?", instruction: "Look at each stage and write its letter in a box under the animal it will grow into; some boxes stay empty." } },
   gradeBand: "G2",
 };
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G2-366'));

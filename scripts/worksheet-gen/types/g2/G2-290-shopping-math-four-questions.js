@@ -13,3 +13,5 @@ module.exports = {
   difficulty: { 1: { ...D, ...{"baseMax":6} }, 2: D, 3: { ...D, ...{"items":6,"baseMax":9,"kinds":["total3","change","canBuy","diff"]} } },
   i18n: { en: { title: "Shopping Math: Four Questions", instruction: "Four cards, four different shopping questions to answer." } },
 };
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G2-290'));

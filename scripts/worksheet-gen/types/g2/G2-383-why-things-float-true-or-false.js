@@ -13,3 +13,5 @@ module.exports = {
   i18n: { en: { title: "Floating Facts: Sink or Float True or False", instruction: "Read each sentence and circle true or false." } },
   gradeBand: "G2",
 };
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G2-383'));

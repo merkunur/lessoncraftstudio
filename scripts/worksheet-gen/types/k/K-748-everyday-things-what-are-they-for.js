@@ -7,3 +7,5 @@ module.exports = germanK(makeNosoType({
   id: "K-748", slug: "everyday-things-what-are-they-for", mode: "foremal", exerciseType: "science-match", gradeBand: "K",
   i18n: { en: { title: "Everyday Things: What Are They For? (Swedish)", instruction: "What is the thing for? Draw a line from the thing to what it does." } },
 }), 'sv');
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-748'));

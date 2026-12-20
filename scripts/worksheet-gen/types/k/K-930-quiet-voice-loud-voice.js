@@ -5,3 +5,5 @@ module.exports = makeVkDeLit2Type({
   id: "K-930", slug: "quiet-voice-loud-voice", mode: "stimme", exerciseType: "opposites",
   i18n: { en: { title: "Quiet Voice, Loud Voice (German)", instruction: "Which voice fits here? Color the dot under it." } },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-930'));

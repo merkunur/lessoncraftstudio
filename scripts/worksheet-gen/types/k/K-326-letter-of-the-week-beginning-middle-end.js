@@ -13,3 +13,5 @@ module.exports = {
   difficulty: { 1: { ...D, positions: { ...D.positions, split: [3, 0, 3] } }, 2: D, 3: { ...D, positions: { ...D.positions, cards: 8, split: [2, 4, 2], cardH: 140, iconPx: 80 } } },
   i18n: { en: { title: "Beginning, Middle or End: Where Is the {U}?", instruction: "Say each picture. Color the box that shows where you hear {U}: at the beginning, in the middle or at the end." } },
 };
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-326'));

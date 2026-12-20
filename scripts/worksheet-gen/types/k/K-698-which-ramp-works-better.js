@@ -9,3 +9,5 @@ module.exports = germanK(makeDkKinderType({
   i18n: { en: { title: "Which Ramp Works Better?", instruction: "Roll a ball down each ramp three times. Make a tally mark for each block that fell. Circle the ramp that worked better. If they are the same, circle both." } },
 }));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-698'));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-698'));

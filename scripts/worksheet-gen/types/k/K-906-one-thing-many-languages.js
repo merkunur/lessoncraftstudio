@@ -5,3 +5,5 @@ module.exports = makeVkDeLitType({
   id: "K-906", slug: "one-thing-many-languages", mode: "sprachen", exerciseType: "picture-word-cards",
   i18n: { en: { title: "One Thing, Many Languages (German)", instruction: "Say each word in German and in your family language. Draw the flag or a sign for your language." } },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-906'));

@@ -7,3 +7,5 @@ module.exports = makeSuDe2cType({
   id: "G2-904", slug: "paediatrician-or-dentist", mode: "arzt", exerciseType: "healthy-habits",
   i18n: { en: {"title":"To the Paediatrician or the Dentist? (German)","instruction":"Check where each child should go."} },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G2-904'));

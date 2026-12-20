@@ -13,3 +13,5 @@ module.exports = {
   i18n: { en: { title: "Giant and Rocky Planets", instruction: "Sort the names. Write each one in the right box: giant planet, small rocky planet or not a planet." } },
   gradeBand: "G3",
 };
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G3-395'));

@@ -11,3 +11,5 @@ module.exports = germanTwin('G3-861', () => makeT1Type({
   difficulty: { 1: {}, 2: {}, 3: {} },
   i18n: { en: { title: "Old Sources: Who Was It Made For, and Why? (German)", instruction: "Read each old source. Circle who it was made for and why it was made." } },
 }));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G3-861'));

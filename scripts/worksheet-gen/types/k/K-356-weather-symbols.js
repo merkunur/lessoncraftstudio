@@ -1036,3 +1036,5 @@ const wrapped = withFixedTheme(type, THEME);
 for (const k of Object.keys(type)) if (!Object.prototype.hasOwnProperty.call(wrapped, k)) wrapped[k] = type[k];
 module.exports = wrapped;
 module.exports._type = type;   // the unwrapped spec (the gate's poison seam; withFixedTheme's Object.create shares every method)
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-356'));

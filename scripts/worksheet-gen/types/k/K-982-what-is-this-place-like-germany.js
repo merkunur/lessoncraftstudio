@@ -10,3 +10,5 @@ module.exports = germanTwin('K-982', () => makeTx7bType({
   id: 'K-982', slug: 'what-is-this-place-like-germany', exerciseType: 'maps',
   i18n: { en: { title: "What Is This Place Like? (German)", instruction: "Listen. Circle the picture, land or water, or the place." } },
 }));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-982'));

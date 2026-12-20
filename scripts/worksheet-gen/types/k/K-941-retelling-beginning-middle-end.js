@@ -5,3 +5,5 @@ module.exports = makeVkDeLit2Type({
   id: "K-941", slug: "retelling-beginning-middle-end", mode: "nacherzaehlen", exerciseType: "story-sequencing",
   i18n: { en: { title: "Retelling: Beginning, Middle, End (German)", instruction: "Number the pictures in the order of the fairy tale. Retell it." } },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-941'));

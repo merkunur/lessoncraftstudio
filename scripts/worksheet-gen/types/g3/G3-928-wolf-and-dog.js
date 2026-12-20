@@ -6,3 +6,5 @@ module.exports = makeSuDe3dType({
   id: "G3-928", slug: "wolf-and-dog", mode: "wolfhund", exerciseType: "animal-fact-file",
   i18n: { en: {"title":"Wolf and Dog (German)","instruction":"Check: wolf, dog or both."} },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G3-928'));

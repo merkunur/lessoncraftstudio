@@ -13,3 +13,5 @@ module.exports = {
   i18n: { en: { title: "Planets in Order from the Sun", instruction: "Write the name of each planet on its line, starting next to the Sun. Use every name in the bank once." } },
   gradeBand: "G3",
 };
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G3-394'));

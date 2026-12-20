@@ -9,3 +9,5 @@ module.exports = germanTwin('G2-913', () => makeTx1Type({
   id: 'G2-913', slug: 'how-big-is-a-portion-the-hand-as-a-measure',
   i18n: { en: { title: "How Big Is a Portion? The Hand as a Measure (German)", instruction: "Compare each food with your hand. Circle the right size." } },
 }));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G2-913'));

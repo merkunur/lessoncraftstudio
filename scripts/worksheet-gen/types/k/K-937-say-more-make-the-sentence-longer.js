@@ -5,3 +5,5 @@ module.exports = makeVkDeLit2Type({
   id: "K-937", slug: "say-more-make-the-sentence-longer", mode: "satzbau", exerciseType: "question-words",
   i18n: { en: { title: "Say More: Making Sentences Longer (German)", instruction: "Circle one picture in each row. Say a long sentence." } },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-937'));

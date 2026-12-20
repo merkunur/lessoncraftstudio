@@ -12,3 +12,5 @@ module.exports = {
   difficulty: { 1: D, 2: D, 3: D },
   i18n: { en: { title: "Parts of the Body: How Many?", instruction: "How many of each do you have? Count on your own body and write the number in the box." } },
 };
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-360'));

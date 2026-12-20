@@ -10,3 +10,5 @@ module.exports = germanTwin('K-981', () => makeTx2Type({
   id: 'K-981', slug: 'our-kita-from-above',
   i18n: { en: { title: "Our Kita From Above (German)", instruction: "Look at the map of the Kita. Circle the right room." } },
 }));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-981'));

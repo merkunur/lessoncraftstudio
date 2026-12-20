@@ -9,3 +9,5 @@ module.exports = germanTwin('G2-914', () => makeTx7bType({
   id: 'G2-914', slug: 'choices-when-we-buy-euro', exerciseType: 'money',
   i18n: { en: { title: "Choices When We Buy (German)", instruction: "Read each card. Circle the need first. Which two can the family buy?" } },
 }));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G2-914'));

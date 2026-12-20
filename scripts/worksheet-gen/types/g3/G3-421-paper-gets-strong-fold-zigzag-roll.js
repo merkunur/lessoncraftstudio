@@ -6,3 +6,5 @@ module.exports = makeSuDe3dType({
   id: "G3-421", slug: "paper-gets-strong-fold-zigzag-roll", mode: "papierprofile", exerciseType: "graphing-data",
   i18n: { en: {"title":"Paper Gets Strong: Fold, Zigzag, Roll (German)","instruction":"Read how many coins each paper bridge carries. Find the strongest shape."} },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G3-421'));

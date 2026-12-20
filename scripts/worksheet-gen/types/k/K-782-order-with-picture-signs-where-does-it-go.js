@@ -5,3 +5,5 @@ module.exports = makeLitC2Type({
   id: "K-782", slug: "order-with-picture-signs-where-does-it-go", mode: "bildzeichen", band: "K", exerciseType: "sorting-categories",
   i18n: { en: { title: "Order with Picture Signs: Where Does It Go? (German)", instruction: "Look at the picture signs on the three boxes. Tick where each thing goes." } },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-782'));

@@ -412,3 +412,5 @@ module.exports = {
 };
 // the scene pool and its bands, for the other dot-to-dot builders (G1-486 Dot-to-Dot with Sums)
 Object.defineProperty(module.exports, 'd2d', { value: { d2dPool, LS_BANDS, fullScene, figKey, copyOf, withPath, placeable: _placeable, pageScene, libFigs: _libFigs, libScene, figureOf } });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-285'));

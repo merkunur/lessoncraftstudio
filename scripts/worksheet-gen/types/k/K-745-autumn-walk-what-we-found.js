@@ -7,3 +7,5 @@ module.exports = germanK(makeNosoType({
   id: "K-745", slug: "autumn-walk-what-we-found", mode: "samlar", exerciseType: "science-sort", gradeBand: "K",
   i18n: { en: { title: "Autumn Walk: What We Found (Swedish)", instruction: "Check what you find. Then check: is it a leaf, or a seed or a cone?" } },
 }), 'sv');
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-745'));

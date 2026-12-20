@@ -7,3 +7,5 @@ module.exports = makeSuDe2cType({
   id: "G2-908", slug: "public-holidays-in-germany", mode: "feier", exerciseType: "calendar",
   i18n: { en: {"title":"Public Holidays in Germany (German)","instruction":"Put the holidays in the order of the year and match them."} },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G2-908'));

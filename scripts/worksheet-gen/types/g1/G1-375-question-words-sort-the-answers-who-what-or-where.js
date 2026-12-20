@@ -14,3 +14,5 @@ module.exports = {
   difficulty: { 1: { ...D, tiles: 6, perBin: 2, shelfMin: true }, 2: D, 3: { ...D, tiles: 12, bins: ['who', 'what', 'where', 'when'], perBin: 3, grid2: true, shelfRows: 3, tileGuard: 180, lineMin: 4, binW: null } },
   i18n: { en: { title: "Sort the Answers: Who, What or Where", instruction: "Read each word tile. Write it in the bin under the question it answers: Who, What or Where." } },
 };
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G1-375'));

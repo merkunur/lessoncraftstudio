@@ -10,3 +10,5 @@ module.exports = germanTwin('G1-950', () => makeTx1Type({
   id: 'G1-950', slug: 'my-emergency-card-germany',
   i18n: { en: { title: "My Emergency Card (German)", instruction: "Read the box. Find the phone number. Fill in your card with a grown-up." } },
 }));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G1-950'));

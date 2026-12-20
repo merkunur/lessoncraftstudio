@@ -7,3 +7,5 @@ module.exports = germanK(makeNosoType({
   id: "K-749", slug: "we-build-towers-and-bridges", mode: "bygge", exerciseType: "science-sequence", gradeBand: "K",
   i18n: { en: { title: "We Build Towers and Bridges (Swedish)", instruction: "Draw the tower and the bridge. Check one box for each block in the tower." } },
 }), 'sv');
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-749'));

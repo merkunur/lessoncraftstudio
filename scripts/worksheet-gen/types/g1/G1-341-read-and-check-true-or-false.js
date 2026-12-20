@@ -19,3 +19,5 @@ module.exports = {
   },
   i18n: { en: { title: "Read and Check: True or False", instruction: "Read each sentence and look at the row of pictures. Is the sentence true or false? Circle the right word." } },
 };
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G1-341'));

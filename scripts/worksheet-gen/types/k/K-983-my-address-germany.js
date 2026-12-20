@@ -9,3 +9,5 @@ module.exports = germanTwin('K-983', () => makeTx1Type({
   id: 'K-983', slug: 'my-address-germany',
   i18n: { en: { title: "My Address (German)", instruction: "Listen to the box. Circle the right pictures. Fill in your card with a grown-up." } },
 }));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-983'));

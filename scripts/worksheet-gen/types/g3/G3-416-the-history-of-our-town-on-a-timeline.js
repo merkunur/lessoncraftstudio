@@ -6,3 +6,5 @@ module.exports = makeSuDe3dType({
   id: "G3-416", slug: "the-history-of-our-town-on-a-timeline", mode: "ortsgeschichte", exerciseType: "story-sequencing",
   i18n: { en: {"title":"The History of a Town on a Timeline (German)","instruction":"Read the years. Number the events in order."} },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G3-416'));

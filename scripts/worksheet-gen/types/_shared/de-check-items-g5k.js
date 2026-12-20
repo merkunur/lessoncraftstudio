@@ -182,7 +182,13 @@ module.exports = function ({ reg, maker, KIT }) {
   reg('K-923', [...V2.SCENES.map((s) => ({ q: `Hör gut zu: ${s.say} Hält sich das Kind an unsere Gesprächsregeln?`, yn: s.keep })),
     ...V2.RULES.map((r) => ({ q: `Welches Zeichen gehört zu der Regel: „${r.rule}“?`, pics: [pw(r.id === 'ohr' ? 'Ohr' : r.id === 'hand' ? 'Hand' : 'Auge', r.sign), ...V2.RULES.filter((x) => x !== r).map((x) => pw(x.id === 'ohr' ? 'Ohr' : x.id === 'hand' ? 'Hand' : 'Auge', x.sign))] }))]);
   // K-924 Zuhören mit dem ganzen Körper: which part of the body the rule is about (the sentence does not name it)
-  reg('K-924', V2.BODY.flatMap((b, i) => b.hard.map((s, j) => { const o = V2.BODY.filter((x) => x !== b); return { q: `Hör gut zu: „${s}“ Welcher Körperteil hilft dir dabei?`, pics: [pw(b.w, b.pic), pw(o[(i + j) % 4].w, o[(i + j) % 4].pic), pw(o[(i + j + 2) % 4].w, o[(i + j + 2) % 4].pic)] }; })));
+  reg('K-924', V2.BODY.flatMap((b, i) => b.hard.map((s, j) => { const o = V2.BODY.filter((x) => x !== b); return { q: `Hör gut zu: „${s}“ Welcher Körperteil hilft dir dabei?`, pics: [pw(b.w, b.pic), pw(o[(i + j) % 4].w, o[(i + j) % 4].pic), pw(o[(i + j + 2) % 4].w, o[(i + j + 2) % 4].pic)] }; })).concat([
+    Y('Ein Kind erzählt. Du spielst dabei mit dem Spielzeug in deiner Hand. Hörst du gut zu?', false),
+    Y('Ein Kind erzählt. Du nickst, wenn du etwas verstanden hast. Hörst du gut zu?', true),
+    Y('Ein Kind erzählt. Du hältst dir die Ohren zu. Hörst du gut zu?', false),
+    Y('Du hast etwas nicht verstanden. Du fragst nach, wenn das Kind fertig ist. Hörst du gut zu?', true),
+    Y('Ein Kind erzählt. Du sitzt still auf deinem Platz. Hörst du gut zu?', true),
+  ]));
   // K-926 Ein neues Wort aus dem Bilderbuch: the clue of the sentence tells the word (never two of one group)
   reg('K-926', V2.NEWWORD.map((n, i) => { const o = V2.NEWWORD.filter((x) => x.g !== n.g); return { q: `Hör gut zu: „${n.s}“ Welches Bild zeigt das Wort „${n.w}“?`, pics: [P(n), P(o[(i * 5) % o.length]), P(o[(i * 5 + 8) % o.length])] }; }));
   // K-925 Ein Buch von vorn bis hinten: the views of a book
@@ -378,4 +384,230 @@ module.exports = function ({ reg, maker, KIT }) {
     { q: 'Hör gut zu: „Wir waren am Meer und haben eine Sandburg gebaut. Es war ein toller Tag!“ Wie hat sich das Kind gefühlt?', pics: [fp('froehlich'), fp('aengstlich'), fp('wuetend')] },
     { q: 'Hör gut zu: „Mein Hase ist krank, und ich darf heute nicht mit ihm spielen.“ Wie fühlt sich das Kind?', pics: [fp('traurig'), fp('froehlich'), fp('muede')] },
   ]);
+
+  /* ================================================================ G5b (2026-12-20): the types the first pass left without cards */
+  const optHtml = (inner, ok, w) => `<span class="dec-o"${ok ? ' data-lcs-correct="1"' : ''} data-lcs-choice="${KIT.esc(w)}" style="padding:4px 6px;border-radius:12px;line-height:0">${inner}</span>`;
+  /** n dots (1 … 10) in rows of five, the way a child counts them */
+  const dotCard = (n) => { const r = 7, g = 4, cols = Math.min(n, 5), rows = n > 5 ? 2 : 1, w = cols * (2 * r + g) + g, h = rows * (2 * r + g) + g;
+    let c = ''; for (let i = 0; i < n; i++) { const x = g + r + (i % 5) * (2 * r + g), y = g + r + Math.floor(i / 5) * (2 * r + g); c += `<circle cx="${x}" cy="${y}" r="${r}" fill="#3A3530"/>`; }
+    return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" style="border:2px solid #E8D9B8;border-radius:6px;background:#FFFFFF">${c}</svg>`; };
+  const bigDigit = (n) => `<div style="display:flex;align-items:center;justify-content:center;width:62px;height:62px;border:3px solid #146B5E;border-radius:10px;font-family:'Nunito',sans-serif;font-weight:800;font-size:38px;color:#3A3530">${n}</div>`;
+  /** a dot of a dot-to-dot picture with its number beside it */
+  const dotNum = (n) => `<svg width="52" height="40" viewBox="0 0 52 40"><circle cx="12" cy="20" r="6" fill="#3A3530"/><text x="24" y="28" font-family="Nunito,sans-serif" font-weight="800" font-size="22" fill="#3A3530">${n}</text></svg>`;
+  const three3 = (rng, right, cands) => { const o = [right, ...rng.shuffle(cands.filter((x) => x !== right && x >= 1 && x <= 10)).slice(0, 2)]; return o.length === 3 ? rng.shuffle(o) : null; };
+  // K-266 Malen nach Zahlen: a digit and three dot cards; the card with as many dots (neighbours and 6/9 stand beside it)
+  maker('K-266', (rng) => some(rng, 12, () => {
+    const n = rng.int(1, 10), o = three3(rng, n, n === 1 ? [2, 3] : n === 6 ? [5, 9] : n === 9 ? [6, 8] : n === 10 ? [9, 8] : [n - 1, n + 1]);
+    if (!o) return null;
+    return { key: 'd' + n, html: cardOf('K-266|' + n, `<div style="display:flex;align-items:center;gap:14px">${bigDigit(n)}<div style="display:flex;flex-direction:column;gap:8px">${q('Hier steht eine Zahl. Welche Karte hat genau so viele Punkte?')}<div class="dec-opts g5-pics">${o.map((m) => optHtml(dotCard(m), m === n, m + ' Punkte')).join('')}</div></div></div>`) };
+  }));
+  // K-393 Malen nach Zahlen (Bilder): count the pictures, circle the digit
+  maker('K-393', (rng) => some(rng, 12, () => {
+    const t = rng.pick(THINGS), n = rng.int(3, 10);
+    const pics = `<div style="display:flex;flex-direction:column;gap:3px">${row(t[2], Math.min(n, 5), 28)}${n > 5 ? row(t[2], n - 5, 28) : ''}</div>`;
+    return { key: t[0] + n, html: cardOf('K-393|' + t[0] + n, q(`Wie viele ${t[1]} sind das? Kreise die Zahl ein.`) + scene(pics) + nums(rng, n, 1, 10)) };
+  }));
+  // K-294 Punkte verbinden 1 bis 10: the dot that comes next
+  maker('K-294', (rng) => some(rng, 12, () => {
+    const n = rng.int(1, 9), o = three3(rng, n + 1, n === 1 ? [3, 4] : n === 9 ? [8, 7] : [n - 1, n + 2]);
+    if (!o) return null;
+    return { key: 'n' + n, html: cardOf('K-294|' + n, q(`Du verbindest die Punkte der Reihe nach. Du bist bei der ${n}. Zu welchem Punkt ziehst du den Strich jetzt?`) + `<div class="dec-opts g5-pics">${o.map((m) => optHtml(dotNum(m), m === n + 1, String(m))).join('')}</div>`) };
+  }));
+  // K-285 Punkte verbinden: the dot just before
+  maker('K-285', (rng) => some(rng, 12, () => {
+    const n = rng.int(2, 10), o = three3(rng, n - 1, n === 10 ? [8, 7] : n === 2 ? [3, 4] : [n + 1, n - 2]);
+    if (!o) return null;
+    return { key: 'v' + n, html: cardOf('K-285|' + n, q(`Du verbindest die Punkte der Reihe nach. Welcher Punkt kommt direkt vor der ${n}?`) + `<div class="dec-opts g5-pics">${o.map((m) => optHtml(dotNum(m), m === n - 1, String(m))).join('')}</div>`) };
+  }));
+  // K-234 Silben sortieren: the word with as many syllables as the word in the picture (never the size of the thing)
+  const SY = (q0, f, pics) => ({ q: `Hör gut zu und klatsche: „${q0}“. Welches Wort hat genauso viele Silben?`, f, pics });
+  reg('K-234', [
+    SY('Löffel', 'kitchen tools/spoon=Löffel', ['easter/feather=Feder', 'accessories/ring=Ring', 'vegetables/potato=Kartoffel']),
+    SY('Schuh', 'clothing/shoe=Schuh', ['accessories/hat=Hut', 'tools/hammer=Hammer', 'fruits/strawberry=Erdbeere']),
+    SY('Känguru', 'zoo animals/kangaroo=Känguru', ['birds/parrot=Papagei', 'tools/paint_brush=Pinsel', 'At the Supermarket/bread=Brot']),
+    SY('Traktor', 'vehicles/tractor=Traktor', ['christmas/candle=Kerze', 'animals/fish=Fisch', 'vegetables/tomato=Tomate']),
+    SY('Schaf', 'farm animals/sheep=Schaf', ['toys/ball=Ball', 'kitchen tools/fork=Gabel', 'fruits/banana=Banane']),
+  ]);
+  // K-235 Wörter nach Gruppen sortieren: the picture of the same group (Tiere, Obst, Fahrzeuge)
+  const GR = 'Welches Bild gehört in dieselbe Gruppe?';
+  reg('K-235', [
+    { q: GR, f: 'animals/bat=Fledermaus', pics: ['animals/dog=Hund', 'fruits/apple=Apfel', 'vehicles/bicycle=Fahrrad'] },
+    { q: GR, f: 'fruits/blackberry=Brombeere', pics: ['fruits/banana=Banane', 'animals/camel=Kamel', 'vehicles/bus=Bus'] },
+    { q: GR, f: 'vehicles/boat=Boot', pics: ['vehicles/airplane=Flugzeug', 'animals/cat=Katze', 'fruits/blueberry=Blaubeere'] },
+    { q: GR, f: 'animals/dolphin=Delfin', pics: ['animals/antelope=Antilope', 'vehicles/bulldozer=Bulldozer', 'fruits/cherry=Kirsche'] },
+    { q: GR, f: 'fruits/apricot=Aprikose', pics: ['fruits/pear=Birne', 'animals/duck=Ente', 'vehicles/ambulance=Krankenwagen'] },
+  ]);
+  // K-240 Ausschneiden und aufkleben: the tools and the safe way with scissors
+  reg('K-240', [
+    { q: 'Womit schneidest du die Bilder aus?', pics: ['classroom/scissors=Schere', 'classroom/glue=Kleber', 'classroom/ruler=Lineal'] },
+    { q: 'Womit klebst du die Bilder ein?', pics: ['classroom/glue=Kleber', 'classroom/eraser=Radiergummi', 'classroom/scissors=Schere'] },
+    Y('Erst schneidest du ein Bild aus, dann klebst du es ein. Stimmt das?', true),
+    Y('Du läufst mit der offenen Schere durch den Raum. Ist das richtig?', false),
+    Y('Du gibst einem Kind die Schere mit dem Griff zuerst. Ist das richtig?', true),
+    Y('Beim Schneiden hältst du die Finger der anderen Hand dicht vor die Klinge. Ist das richtig?', false),
+  ]);
+  // K-264 Zwei große Gruppen: Spielzeug und Essen
+  reg('K-264', [
+    Y('Wir sortieren in zwei Gruppen: Spielzeug und Essen. Gehört das zum Spielzeug?', true, 'toys/kite=Drachen'),
+    Y('Wir sortieren in zwei Gruppen: Spielzeug und Essen. Gehört das zum Spielzeug?', false, 'At the Supermarket/cheese=Käse'),
+    Y('Wir sortieren in zwei Gruppen: Spielzeug und Essen. Gehört das zum Essen?', true, 'vegetables/carrot=Möhre'),
+    Y('Wir sortieren in zwei Gruppen: Spielzeug und Essen. Gehört das zum Essen?', false, 'toys/doll=Puppe'),
+    Y('Wir sortieren in zwei Gruppen: Spielzeug und Essen. Gehört das zum Spielzeug?', true, 'toys/blocks=Bauklötze'),
+    Y('Wir sortieren in zwei Gruppen: Spielzeug und Essen. Gehört das zum Essen?', true, 'fruits/pear=Birne'),
+  ]);
+  // K-328 M oder N? the first sound
+  const MN = (w, pic, m) => ({ q: `Hör gut zu: „${w}“. Hörst du am Anfang ein M oder ein N?`, f: pic + '=' + w, right: m ? 'M' : 'N', wrong: [m ? 'N' : 'M'] });
+  reg('K-328', [MN('Maus', 'forest creatures/mouse', true), MN('Nase', 'body parts/nose', false), MN('Nest', 'camping/nest', false), MN('Melone', 'At the Supermarket/melon', true), MN('Nagel', 'tools/nail', false), MN('Milch', 'At the Supermarket/milk', true)]);
+  // K-326 Wo hörst du das M? Anfang, Mitte oder Ende (three boxes, one marked)
+  const posBox = (at) => ({ html: () => `<div style="display:flex;gap:3px">${[0, 1, 2].map((i) => `<span style="display:inline-block;width:18px;height:18px;border:2px solid #3A3530;border-radius:3px;background:${i === at ? '#146B5E' : '#FFFFFF'}"></span>`).join('')}</div>`, w: ['am Anfang', 'in der Mitte', 'am Ende'][at] });
+  const MP = (w, pic, at) => ({ q: `Hör gut zu: „${w}“. Wo hörst du das M: am Anfang, in der Mitte oder am Ende?`, f: pic + '=' + w, pics: [posBox(at), ...[0, 1, 2].filter((i) => i !== at).map(posBox)] });
+  reg('K-326', [MP('Mond', 'space/moon', 0), MP('Lampe', 'furniture/lamp', 1), MP('Baum', 'tree/oak', 2), MP('Ameise', 'insects and bugs/ant', 1), MP('Mais', 'vegetables/corn', 0), MP('Lamm', 'farm animals/lamb', 2)]);
+  // K-325 Wörter mit M: is there an M anywhere in the word?
+  const HM = (w, pic, yn) => Y(`Hör gut zu: „${w}“. Hörst du irgendwo in dem Wort ein M?`, yn, pic + '=' + w);
+  reg('K-325', [HM('Kamel', 'zoo animals/camel', true), HM('Blume', 'spring/flower', true), HM('Sonne', 'weather/sun', false), HM('Tomate', 'vegetables/tomato', true), HM('Hose', 'clothing/pants', false), HM('Gabel', 'kitchen tools/fork', false)]);
+  // K-349 Eins und viele: the picture that fits the word (one thing or three of it)
+  const many = (p, n, w) => ({ html: (px) => (n === 1 ? img(p, Math.round(px * 0.7)) : `<div style="display:grid;grid-template-columns:1fr 1fr;gap:2px;justify-items:center">${img(p, Math.round(px * 0.42))}${img(p, Math.round(px * 0.42))}<div style="grid-column:span 2">${img(p, Math.round(px * 0.42))}</div></div>`), w });
+  const EV = (word, right, w2, w3) => ({ q: `Hör gut zu: „${word}“. Welches Bild passt?`, pics: [right, w2, w3] });
+  reg('K-349', [
+    EV('die Birnen', many('fruits/pear', 3, 'drei Birnen'), many('fruits/pear', 1, 'eine Birne'), many('fruits/apple', 3, 'drei Äpfel')),
+    EV('der Frosch', many('forest creatures/frog', 1, 'ein Frosch'), many('forest creatures/frog', 3, 'drei Frösche'), many('animals/duck', 1, 'eine Ente')),
+    EV('die Autos', many('toys/car', 3, 'drei Autos'), many('toys/car', 1, 'ein Auto'), many('toys/ball', 3, 'drei Bälle')),
+    EV('die Katze', many('pets/cat', 1, 'eine Katze'), many('pets/cat', 3, 'drei Katzen'), many('forest creatures/rabbit', 1, 'ein Hase')),
+    EV('die Blumen', many('spring/flower', 3, 'drei Blumen'), many('spring/flower', 1, 'eine Blume'), many('christmas/candle', 3, 'drei Kerzen')),
+  ]);
+  // G1-687 Eine Geschichte hören und verstehen: a short story read aloud, one question about it
+  reg('G1-687', [
+    { q: 'Hör gut zu: Mia geht mit Opa in den Park. Am Teich füttern sie die Enten. Dann fängt es an zu regnen, und sie laufen schnell nach Hause. Welche Tiere füttern Mia und Opa?', pics: ['animals/duck=Ente', 'forest creatures/rabbit=Hase', 'pets/cat=Katze'] },
+    { q: 'Hör gut zu: Paul sucht seine Mütze. Sie ist nicht unter dem Bett und nicht unter dem Tisch. Endlich findet er sie in seinem Rucksack. Wo war die Mütze?', pics: ['accessories/backpack=Rucksack', 'furniture/bed=Bett', 'furniture/table=Tisch'] },
+    { q: 'Hör gut zu: Lena will mit Mama einen Kuchen backen. Sie brauchen Mehl, Eier und Milch. Aber die Milch ist alle! Lena holt schnell Milch bei der Nachbarin. Was hat gefehlt?', pics: ['At the Supermarket/milk=Milch', 'At the Supermarket/egg=Ei', 'At the Supermarket/cheese=Käse'] },
+    { q: 'Hör gut zu: Der kleine Bär kann nicht einschlafen. Mama Bär singt ihm ein Lied. Dann gibt sie ihm sein Kuscheltier. Was gibt Mama Bär ihm?', pics: ['toys/teddy_bear=Kuscheltier', 'around the house/pillow=Kissen', 'classroom/book=Buch'] },
+    { q: 'Hör gut zu: Tom und Ali spielen Fußball. Der Ball fliegt in den Garten von Frau Müller. Tom klingelt und fragt freundlich. Frau Müller gibt ihnen den Ball zurück. Wohin ist der Ball geflogen?', pics: ['spring/garden=Garten', 'activities/playground=Spielplatz', 'camping/forest=Wald'] },
+  ]);
+  // G1-696 Bilderbuchkino: which thing makes the sound
+  const KL = (sound, right, w2, w3) => ({ q: `Hör gut zu: „${sound}“ Was macht dieses Geräusch?`, pics: [right, w2, w3] });
+  reg('G1-696', [
+    KL('Kikeriki!', 'farm animals/rooster=Hahn', 'farm animals/cow=Kuh', 'farm animals/sheep=Schaf'),
+    KL('Tatü-tata!', 'vehicles/fire_truck=Feuerwehrauto', 'vehicles/bicycle=Fahrrad', 'vehicles/tractor=Traktor'),
+    KL('Tick, tack, tick, tack.', 'around the house/clock=Uhr', 'music/drum=Trommel', 'pets/dog=Hund'),
+    KL('Summ, summ, summ!', 'insects and bugs/bee=Biene', 'animals/fish=Fisch', 'forest creatures/snail=Schnecke'),
+    KL('Bum, bum, bum!', 'music/drum=Trommel', 'easter/feather=Feder', 'spring/flower=Blume'),
+  ]);
+  // K-381 Erst, dann, zum Schluss
+  reg('K-381', [
+    { q: 'Wir pflanzen eine Blume. Was machst du zuerst?', right: 'ein Loch in die Erde graben', wrong: ['die Blume gießen', 'an der Blüte riechen'] },
+    { q: 'Du ziehst dich für draußen an. Was kommt zum Schluss?', right: 'die Schuhe anziehen', wrong: ['die Socken anziehen', 'die Hose anziehen'] },
+    { q: 'Wir bauen einen Schneemann. Was machst du zuerst?', right: 'eine große Kugel rollen', wrong: ['die Möhre als Nase hineinstecken', 'den Hut aufsetzen'] },
+    { q: 'Du putzt dir die Zähne. Was kommt zum Schluss?', right: 'den Mund ausspülen', wrong: ['Zahnpasta auf die Bürste geben', 'die Zähne bürsten'] },
+    { q: 'Ein Küken schlüpft. Was kommt zuerst?', right: 'Das Ei liegt im Nest.', wrong: ['Das Ei bekommt einen Riss.', 'Das Küken läuft herum.'] },
+  ]);
+  // K-927 Die Erzählhand: who, where, when, what happened
+  reg('K-927', [
+    { q: 'Hör gut zu: „Gestern war ich mit Papa im Wald. Wir haben Pilze gesucht.“ Wo war das Kind?', pics: ['camping/forest=Wald', 'beach/sandcastle=Strand', 'activities/playground=Spielplatz'] },
+    { q: 'Hör gut zu: „Heute Morgen habe ich mit meiner Schwester einen Schneemann gebaut.“ Was ist passiert?', pics: ['christmas/snowman=Schneemann', 'beach/sandcastle=Sandburg', 'toys/kite=Drachen'] },
+    { q: 'Hör gut zu: „Es war schon dunkel und der Mond schien. Da habe ich eine Eule gehört.“ Wann war das?', pics: ['weather/moon=in der Nacht', 'weather/sun=am Tag', 'weather/rainbow=nach dem Regen'] },
+    { q: 'Hör gut zu: „Ich war mit meinem Hund auf der Wiese. Er hat einen Stock gefunden.“ Wer war dabei?', pics: ['pets/dog=Hund', 'pets/cat=Katze', 'farm animals/horse=Pferd'] },
+    Y('Hör gut zu: „Mein Freund hat mir sein neues Fahrrad gezeigt. Das fand ich super!“ Hat es dem Kind gefallen?', true),
+    Y('Wer erzählt, sagt auch, wo es war. Dann können die anderen es sich besser vorstellen. Stimmt das?', true),
+  ]);
+  // K-930 Leise Stimme, laute Stimme
+  const VO = (s, v) => ({ q: 'Wie sprichst du hier: leise, normal oder laut?', s, right: ['leise', 'normal', 'laut'][v - 1], wrong: ['leise', 'normal', 'laut'].filter((x, i) => i !== v - 1) });
+  reg('K-930', [
+    VO('Oma liegt im Krankenhaus im Bett und ruht sich aus.', 1),
+    VO('Im Kino fängt der Film an.', 1),
+    VO('Dein Opa ist ganz hinten im Garten. Er soll zum Essen kommen.', 3),
+    VO('Beim Fußball auf dem Sportplatz feuerst du deine Mannschaft an.', 3),
+    VO('Beim Bäcker sagst du an der Theke: „Ein Brötchen, bitte.“', 2),
+    VO('Du fragst die Erzieherin am Tisch, ob du noch Wasser bekommst.', 2),
+  ]);
+  // K-933 Hören und malen: which colour the dictation gives
+  const FA = (said, ask, right, wrong) => ({ q: `Hör gut zu: „${said}“ ${ask}`, right, wrong });
+  reg('K-933', [
+    FA('Male den Ball rot und das Auto blau.', 'Welche Farbe bekommt das Auto?', 'blau', ['rot', 'grün']),
+    FA('Male die Blume gelb und das Blatt grün.', 'Welche Farbe bekommt die Blume?', 'gelb', ['grün', 'blau']),
+    FA('Male den Fisch orange und das Wasser blau.', 'Welche Farbe bekommt der Fisch?', 'orange', ['blau', 'braun']),
+    FA('Male den Hut braun und den Schal rot.', 'Welche Farbe bekommt der Schal?', 'rot', ['braun', 'gelb']),
+    { lv: 3, ...FA('Male das Haus gelb, das Dach rot und die Tür braun.', 'Welche Farbe bekommt das Dach?', 'rot', ['gelb', 'braun']) },
+  ]);
+  // K-934 Hören und tun, Schritt für Schritt: the order of two or three steps
+  reg('K-934', [
+    { q: 'Hör gut zu: „Zeig zuerst auf die Katze und dann auf den Ball.“ Worauf zeigst du zuerst?', pics: ['pets/cat=Katze', 'toys/ball=Ball', 'animals/duck=Ente'] },
+    { q: 'Hör gut zu: „Hol erst den Eimer und dann die Schaufel.“ Was holst du als Zweites?', pics: ['toys/shovel=Schaufel', 'toys/bucket=Eimer', 'toys/car=Auto'] },
+    { q: 'Hör gut zu: „Leg den Löffel auf den Tisch, dann die Gabel und zum Schluss den Teller.“ Was legst du zuletzt hin?', pics: ['kitchen tools/plate=Teller', 'kitchen tools/fork=Gabel', 'kitchen tools/spoon=Löffel'] },
+    { q: 'Hör gut zu: „Leg das Buch ins Regal und bring mir dann die Schere.“ Was bringst du mir?', pics: ['classroom/scissors=Schere', 'classroom/book=Buch', 'classroom/glue=Kleber'] },
+    { q: 'Hör gut zu: „Nimm den gelben Stift und male die Sonne an. Den Mond malst du nicht an.“ Was malst du an?', pics: ['weather/sun=Sonne', 'weather/moon=Mond', 'weather/rainbow=Regenbogen'] },
+  ]);
+  // K-937 Mehr sagen: the picture that says WHERE, WITH WHAT or WHEN (the other two answer another question)
+  reg('K-937', [
+    { q: 'Hör gut zu: „Die Ente schwimmt.“ Jetzt sagst du noch, WO sie schwimmt. Welches Bild passt?', pics: ['camping/lake=auf dem See', 'toys/ball=mit dem Ball', 'weather/moon=in der Nacht'] },
+    { q: 'Hör gut zu: „Das Kind spielt.“ Jetzt sagst du noch, WOMIT es spielt. Welches Bild passt?', pics: ['toys/doll=mit der Puppe', 'activities/playground=auf dem Spielplatz', 'weather/sun=am Tag'] },
+    { q: 'Hör gut zu: „Der Igel schläft.“ Jetzt sagst du noch, WANN er schläft. Welches Bild passt?', pics: ['winter/snowflake=im Winter', 'camping/forest=im Wald', 'toys/ball=mit dem Ball'] },
+    { q: 'Hör gut zu: „Die Katze klettert.“ Jetzt sagst du noch, WO sie klettert. Welches Bild passt?', pics: ['tree/oak=auf den Baum', 'toys/blocks=mit den Bauklötzen', 'spring/rain=im Regen'] },
+    Y('„Der Hund spielt mit dem Ball im Garten.“ Sagt dieser Satz mehr als „Der Hund spielt.“?', true),
+  ]);
+  // K-938 Geschichte, Gedicht, Sachtext oder Rezept? (new short pieces, never the sheet's)
+  const KI = ['eine Geschichte', 'ein Gedicht', 'ein Sachtext', 'ein Rezept'];
+  const AR = (s, k, not) => ({ q: 'Hör gut zu. Was ist das?', s, right: KI[k], wrong: KI.filter((x, i) => i !== k && i !== not) });
+  reg('K-938', [
+    AR('Eines Tages saß eine kleine Katze vor Max’ Tür. Sie miaute ganz leise. Was sollte Max nur tun?', 0, 3),
+    AR('Kleine Maus im Mäusehaus, / guckt zum runden Fenster raus.', 1, 3),
+    AR('Frösche legen ihre Eier ins Wasser. Aus den Eiern schlüpfen Kaulquappen.', 2, 3),
+    AR('Du brauchst eine Gurke und Joghurt. Schneide die Gurke klein und rühre sie in den Joghurt.', 3, 2),
+    AR('Ein Elefant trinkt mit seinem Rüssel. Damit spritzt er sich auch Wasser über den Rücken.', 2, 0),
+  ]);
+  // K-941 Nacherzählen: Anfang, Mitte, Schluss von Rotkäppchen
+  const TEIL = ['am Anfang', 'in der Mitte', 'am Schluss'];
+  const RK = (s, k) => ({ q: 'Kommt das bei Rotkäppchen am Anfang, in der Mitte oder am Schluss?', s, right: TEIL[k], wrong: TEIL.filter((x, i) => i !== k) });
+  reg('K-941', [
+    RK('Rotkäppchen verabschiedet sich von der Mutter und geht los.', 0),
+    RK('Der Wolf fragt Rotkäppchen, wohin sie geht.', 1),
+    RK('Rotkäppchen fragt: „Großmutter, warum hast du so große Ohren?“', 1),
+    RK('Rotkäppchen, die Großmutter und der Jäger sitzen zusammen und essen Kuchen.', 2),
+    Y('Am Schluss einer Geschichte erfährst du, wie alles ausgeht. Stimmt das?', true),
+  ]);
+  // K-943 Zwei Märchen vergleichen: Rotkäppchen, die sieben Geißlein, beide (the basket is the puppet show's, never here)
+  const WO = ['bei Rotkäppchen', 'bei den sieben Geißlein', 'in beiden Märchen'];
+  const MZ = (f, k) => ({ q: 'In welchem Märchen kommt das vor?', f, right: WO[k], wrong: WO.filter((x, i) => i !== k) });
+  reg('K-943', [
+    MZ({ html: (px) => A2.standuhr(px), w: 'Standuhr' }, 1),
+    MZ('animals/wolf=Wolf', 2),
+    MZ({ html: (px) => A2.hunterArt(px), w: 'Jäger' }, 0),
+    MZ('occupations/baker=Bäcker', 1),
+    MZ('classroom/scissors=Schere', 2),
+    MZ({ html: (px) => A2.grandmaArt(px), w: 'Großmutter' }, 0),
+  ]);
+  // K-946 Bilder, die etwas erklären: the parts of a plant and a tree
+  reg('K-946', [
+    { q: 'Welcher Teil der Pflanze holt das Wasser aus der Erde?', right: 'die Wurzeln', wrong: ['die Blüte', 'das Blatt'] },
+    { q: 'Welcher Teil der Blume ist oft bunt und duftet?', right: 'die Blüte', wrong: ['der Stängel', 'die Wurzeln'] },
+    { q: 'Was ist beim Baum zwischen den Wurzeln und der Krone?', right: 'der Stamm', wrong: ['die Blüte', 'die Wurzeln'] },
+    { q: 'Woran hängen die Äpfel am Apfelbaum?', right: 'an den Ästen', wrong: ['an den Wurzeln', 'am Stamm'] },
+    Y('Auf einem Bild, das etwas erklärt, zeigen Striche, wie jeder Teil heißt. Stimmt das?', true),
+  ]);
+  // K-950 Unser Projekt: fragen, suchen, finden, zeigen
+  reg('K-950', [
+    { q: 'Du willst wissen, was Igel fressen. Wo kannst du nachschauen?', pics: ['classroom/book=Sachbuch', 'toys/ball=Ball', 'kitchen tools/spoon=Löffel'] },
+    { q: 'Du willst die Vögel im Garten von Weitem genau beobachten. Was hilft dir?', pics: ['camping/binoculars=Fernglas', 'classroom/scissors=Schere', 'around the house/comb=Kamm'] },
+    { q: 'Du willst wissen, wie ein Feuerwehrauto innen aussieht. Wen fragst du?', pics: ['occupations/firefighter=Feuerwehrmann', 'toys/baby=Baby', 'pets/cat=Katze'] },
+    Y('Im Internet suchst du nur zusammen mit einem Erwachsenen. Stimmt das?', true),
+    Y('Bevor wir suchen, überlegen wir uns eine Frage. Stimmt das?', true),
+    Y('Was wir herausgefunden haben, behalten wir für uns und zeigen es niemandem. Stimmt das?', false),
+  ]);
+  // K-788 Lesen, Hören, Bildschirm (the sheet's media; which medium has what is K-948's, never asked here)
+  reg('K-788', [
+    Y('Ein Hörspiel zeigt dir bunte Bilder auf einem Bildschirm. Stimmt das?', false, { art: 'hoerspiel', w: 'Hörspiel' }),
+    Y('In einer Kinderzeitschrift blätterst du die Seiten um. Stimmt das?', true, { art: 'kinderzeitschrift', w: 'Kinderzeitschrift' }),
+    Y('Nach einer Folge machst du den Bildschirm aus und spielst etwas anderes. Ist das eine gute Wahl?', true),
+    Y('Du schaust abends so lange Videos, bis du ganz müde bist. Ist das eine gute Wahl?', false),
+    Y('Mit Kopfhörern kannst du hören, ohne die anderen zu stören. Stimmt das?', true),
+  ]);
+  // K-906 Ein Ding, viele Sprachen
+  reg('K-906', [
+    Y('Elif sagt zu Hause „kedi“. Im Kindergarten sagt sie „Katze“. Meint sie dasselbe Tier?', true, 'pets/cat=Katze'),
+    Y('Tom sagt „Apfel“. Seine Oma in England sagt „apple“. Meinen beide dasselbe Obst?', true, 'fruits/apple=Apfel'),
+    Y('Ein Ding hat in jeder Sprache genau denselben Namen. Stimmt das?', false),
+    Y('Viele Kinder sprechen zwei Sprachen oder mehr. Stimmt das?', true),
+    Y('Jan sagt zu Hause auf Polnisch „pies“. Auf Deutsch heißt das „Hund“. Meint Jan eine Katze?', false),
+    { q: 'Hör gut zu: Auf Spanisch heißt es „sol“, auf Englisch „sun“ und auf Deutsch „Sonne“. Welches Bild ist das?', pics: ['weather/sun=Sonne', 'weather/moon=Mond', 'weather/rainbow=Regenbogen'] },
+  ]);
+  // END G5b
 };

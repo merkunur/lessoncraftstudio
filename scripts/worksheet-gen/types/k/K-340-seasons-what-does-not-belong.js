@@ -12,3 +12,5 @@ module.exports = {
   difficulty: { 1: D, 2: D, 3: D },
   i18n: { en: { title: "Seasons: What Does Not Belong?", instruction: "Cross out the one picture in each row that belongs to a different season." } },
 };
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-340'));

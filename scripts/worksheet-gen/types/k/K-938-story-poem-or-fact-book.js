@@ -5,3 +5,5 @@ module.exports = makeVkDeLit2Type({
   id: "K-938", slug: "story-poem-or-fact-book", mode: "textsorten", exerciseType: "sorting-categories",
   i18n: { en: { title: "Story, Poem or Fact Book? (German)", instruction: "Listen. What kind of text is it? Color the dot under its sign." } },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-938'));

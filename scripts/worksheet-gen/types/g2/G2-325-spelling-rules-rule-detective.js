@@ -14,3 +14,5 @@ module.exports = {
   difficulty: { 1: { ...D, cards: 6, rows: 3, maxLetters: 7, pic: 88, minPool: 8 }, 2: D, 3: { ...D, minLetters: 6, models: 0 } },
   i18n: { en: { title: "Rule Detective: {UNIT}", instruction: "Read each word. Find the rule letters, circle them in the word, then copy them into the small box." } },
 };
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G2-325'));

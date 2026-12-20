@@ -7,3 +7,5 @@ module.exports = germanK(makeNosoType({
   id: "K-751", slug: "rights-every-child-has", mode: "rattigheter", exerciseType: "science-match", gradeBand: "K",
   i18n: { en: { title: "Rights Every Child Has (Swedish)", instruction: "Is it a right every child has, or something you would like to have? Check." } },
 }), 'sv');
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-751'));

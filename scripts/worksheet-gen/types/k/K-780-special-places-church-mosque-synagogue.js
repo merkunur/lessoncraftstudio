@@ -5,3 +5,5 @@ module.exports = makeLitC2Type({
   id: "K-780", slug: "special-places-church-mosque-synagogue", mode: "orte", band: "K", exerciseType: "matching",
   i18n: { en: { title: "Special Places: Church, Mosque, Synagogue (German)", instruction: "Listen. Tick the place the sign belongs to." } },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-780'));

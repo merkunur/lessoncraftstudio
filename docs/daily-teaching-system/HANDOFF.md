@@ -1,6 +1,6 @@
 # Daily Teaching System: handoff (rewritten 2026-12-13 for cost; history in LOG.md, traps in TRAPS.md)
 
-## START HERE (2026-12-16) — replace this section at the end of every step; never stack notes
+## START HERE (2026-12-20) — replace this section at the end of every step; never stack notes
 
 1. **Measure:** `node scripts/daily/status.js` → `STATUS.md` (measured rows per language + the document index). The
    measurement wins over any prose.
@@ -11,7 +11,7 @@
    `build-bundles.js` ~2 h) runs once, after nl is complete — never per language.
 4. **Reuse prepared work:** `C:\Users\rkgen\lcs-stage-d\stage-f\` (briefs, designs, dumps per language),
    `scripts/readers/scope.<loc>.js`, `frontend/content/curricula/<loc>*`, `docs/daily-teaching-system/year/`.
-5. **State (2026-12-16).** The bar is PLAN §0 rule 9b + 9c: zero coverage gaps + readers 300 + every STATUS row +
+5. **State (2026-12-20).** The bar is PLAN §0 rule 9b + 9c: zero coverage gaps + readers 300 + every STATUS row +
    visible (`gate-visible.js`) + each language its own curriculum exhaustively (`curriculum-breadth.js`, STATUS rows
    "Breadth like English" / "Curriculum lines"). **ENGLISH IS COMPLETE AGAINST THE WHOLE BAR (2026-12-16, `ee935be81`,
    live):** every STATUS row ✅ — 203 units / 1327 lessons, curriculum lines 1867/1867 in 12 frameworks (CCSS, NGSS,
@@ -24,81 +24,57 @@
    (checks.sh, year-place.sh, screens.sh, remap-placement2.js); TRAPS "Adding a lesson to a live unit" (placement
    ladders by KEY, year rulings after splits, split units' checks before `--unit-tasks`, `assemble --year/--placement`
    separately, looseOfYear when a ladder skips a step, screen forms rebuilt after any check change).
-   German breadth today (status.js): 77 of 203 units, 443 of 1327 lessons; short K literacy 0/96, K math 0/64, 1-3
-   literacy 181/282, K world 0/100, 1-3 world 103/375, P theme 0/204, K thinking 0/6, 1-3 thinking 0/14; curriculum
-   lines 870 of 1494 in 11 frameworks; readers 120 of 300.
-   **GERMAN — after E5, in this order:**
-   - (G1) DONE 2026-12-14 (`8304c629a`, live): Einstufungstest Einmaleins (6 steps, the harder row of each lesson) and
-     Buchstaben und Laute (14 steps, every Fibel block); rulings looseOfYear/looseOfUnits (placement/de.json, gates
-     T17/T19 honour only a ruled check); placement teacher pages fixed in en/de/sv; coverage de 0 gaps. Worksheet-type
-     wording items from the review are in DEFECT-QUEUE (batch after nl).
-   - (G2) **Readers 60 → 300** — plan `stage-f\readers-de\PLAN-300.md`. G2a DONE 2026-12-14 (`6c3d646f3`, 120 books,
-     Stufen 15-19 + Lesestufen D/E, LEVELS D-I set: H 17 / I 18 words measured). NEXT G2b (stages 4-14 to 6 each +
-     A/B/C to 12 + F 18), G2c, G2d. Brief pattern: `readers-de\b2a\{BRIEF-G2a, REVIEW-BRIEF-G2a, BRIEF-G2a-FIX}.md`;
-     a FRESH fixer when the builder's context > 250K. Publish: HANDOFF readers recipe (`publish-wave.js <dir>
-     --locales=de --noindex`; live list = scratch live-readers.js, `build-hubs.js <live> --locale=de`).
-   - (G3) DONE 2026-12-14: sub-plans hub lead + meta name the lesson for every school week (`b1b34478e`).
-   - (G5) **BREADTH LIKE ENGLISH** (operator 2026-12-14). State 2026-12-16 (stage folder `stage-f\vorschule-de\`):
-     - **C1 DONE (uncommitted):** Kita plans registered — de/jfmk-gemeinsamer-rahmen, de-nw/bildungsgrundsaetze-nrw,
-       de-sn/saechsischer-bildungsplan (`scripts/curricula/kita-de.js`, crosswalk-preschool-authored.json); Bavaria ruled
-       (CURRICULUM-PLAN.md table).
-     - **G5a Vorschule-Mathe + Denken (uncommitted):** 12 units in defs/de.json (dek-* 8 math, 4 Denken), plan-k-math, notes
-       `notes/de-math-k.js` + `de-thinking-all.js` written, reviewed (REVIEW-K.tsv, 46 rows applied), gates pass.
-       dek-dazu-und-weg out until symbol-free pages exist (NEEDS de-math-k-1..3, YEAR-ADAPT.de.vorschule-math.md).
-       Vorschule math 44 lessons (bar 52).
-     - **Adaptations DONE (lists, not yet units):** `lists/de-literacy-vorschule.json` (14 units, 85) + `de-literacy-add.json`
-       (Klasse 1-3 +59 → 240); `de-sachunterricht-vorschule.json` (16 units, 104) + `de-sachunterricht-add.json` (Klasse 1-3
-       +241 → 344); `de-kita-themen.json` (36 units, 197). Records `year/YEAR-ADAPT.de.{literacy,sachunterricht,kita-themen}.md`
-       (NEEDS tables, sibling lists, proposed rulings).
-     - **Build (step 2), one builder + one reviewer each, in order:** LIT-A Vorschule Deutsch pages (RUNNING,
-       `vorschule-de\lit\BUILD-BRIEF-LITA.md`); LIT-B Klasse 1-3 siblings + de-lit-6..11; SU-A Vorschule (66 sibling, 18
-       NEEDS); SU-1/2/3 Klasse 1-3 (157 sibling, 54 NEEDS); KITA (18 sibling, 15 NEEDS, secular Feste pictures); de-math-k-1..3.
-       Then step 3 drawings for named slots, step 4 draft-defs --write + notes + review, step 5 checks/sub plans, deploy.
-     - **G2b readers DONE** (`04e10fd4d`, 180 live). Live list for build-hubs: query decks (language de, slug ~ '-k6(28|29|30|31)-')
-       → JSONL {loc, slug, deck_id:'x-u<unit>', type, title} (`readers-de\b2b\live-de.jsonl`); German book pages are
-       `/de/decks/lesehefte-k6xx-<unit>/` (served by nginx: check with --resolve to 127.0.0.1:443). NEXT G2c, then G2d.
-     - **G5 build state 2026-12-16 evening (all uncommitted, all noindex pages LIVE):** published ydt (LIT-A 257), ydu
-       (SU-A 764), ydv (LIT-A2 309), ydw (K-563 5), ydx (KITA 300; K-985 waits for 5 Sankt Martin drawings, brief
-       `vorschule-de\kita\BRIEF-ART-KITA1.md`). Units WRITTEN in defs/de.json: de-literacy-vorschule (14/85) +
-       de-sachunterricht-vorschule (16/104) + plan-k-literacy, plan-k-sachunterricht (draft-defs `--routines`: a one-page
-       Angebot's routine is its second asset). Notes WRITTEN (notes/de-literacy-k.js 85, de-sachunterricht-k.js 104),
-       cites added (`vorschule-de\fix-defs-g5bc.js`), assembled: units.de.json 119 units / 693 lessons, unit gates pass.
-       Review RUNNING (`REVIEW-BRIEF-G5BC.md` → REVIEW-G5BC.tsv; also rules on 10 page defects the writer found) → one fixer.
-       Kita units: draft-defs clean except K-985 (write after the art); Kita list: K-541/K-547 (writing) swapped for
-       K-234/K-064. LIT-B builder RUNNING (`litb\BUILD-BRIEF-LITB.md`, G1-903…949, G2-887+, G3-970+). NEXT builders:
-       SU-B Klasse 1 (`sub\BUILD-BRIEF-SUB.md`, G1-950+), then SU-C (Kl. 2), SU-D (Kl. 3) by copy; de-math-k-1..3.
-       C2 after the units are assembled (breadth today: Kita 20-63 %, SN-SU 28 %, 0 rulings anywhere).
-       **Later 2026-12-16:** Vorschule review fixed (59 rows) + 47 live pages republished in place (de 45, sv K-745 2;
-       chain clean, identity PASS). LIT-B built, reviewed (39 rows), fixed; published ydy (323) with G1-493/495; K-985 drawn
-       (art KITA-1 installed, locked, backed up), published ydz (3); print-only map + assets rebuilt (143 = the known 13/locale).
-       Units: de-literacy-add placed (`scripts/units/year/place-add.de.js --plans --write`: 33 rows + 5 new units in the plans);
-       Kita units rebuilt by `scripts/units/year/kita-defs.de.js` (month, blocks, plan-p-theme) — 16 units lack a block:
-       Kita notes writer RUNNING (`kita\BRIEF-NOTES-KITA.md`: step 1 completes the blocks in the list, step 2 notes with
-       week/check). NEXT: LIT-add notes (`BRIEF-NOTES-LITADD.md`, 59 lessons) when a slot frees; SU-B builder RUNNING.
-       defs/de.json now 160 units; units.de.json still the 119-unit assembly until the notes are in.
-       **Evening 2026-12-16:** notes in for all (Kita 213 via `notes/de-theme-p.js`, LIT-add 58 via `notes/de-literacy-add.js`);
-       Kita pages chosen per lesson (`scripts/units/year/kita-pages.de.js` into the list, `kita-defs.de.js` rebuilds; never
-       4-juli/erntedankfest/farm_animals_bw); Kita review 357 rows + LIT-add notes applied; assemble 160 units / 964 lessons,
-       0 problems; units/gates: only P8 (43 sub-day packs: rebuild German week subs after SU-B/C/D place their lessons).
-       Live fixes republished in place today: K-989 «1 Punkt» (4), G2-311/G2-281 instructions + G1-375 no animal under
-       Was?/Cosa?/Quoi? (de 43, it 16, fr 16); chains clean, identity PASS. Server .publish-cli-staging cleaned (18 GB),
-       housekeeping step 2b expires per-wave copies. G2-384/386 (Lateinische Ausgangsschrift) taken out of de2-schreibschrift.
-       RUNNING: SU-B fixer (REVIEW-SUB.tsv 87 rows, `sub\BRIEF-SUB-FIX.md`; G1-953 swimwear only, never unclothed).
-       NEXT: SU-B drawings (slots) → publish SU-B Level Set → place SU-B rows (place-add.de.js pattern for de-sachunterricht-add
-       grade 1) → SU-C (`suc\BUILD-BRIEF-SUC.md` drafted) → SU-D → C2 rulings → German week subs + checks → visible → deploy.
-       NOTHING of G5 committed yet: commit with the SU-B fix (explicit paths; never .draft-*, never audit-results/mobile).
-       ⚠ Never re-run the adaptation's `lit/build.js`: the lists now point at the built German types; it would undo that.
-       **2026-12-17:** G5 committed (`ec5f39747`, `e6c0a8913`). SU-B fixed (87 rows), 14 drawings (art SUB-1/SUB-2,
-       `vorschule-de\sub\art\`) installed + wired; published ygb (461, G1-950..959 + 45 made German; G1-956 print-only).
-       C2 done for Deutsch/Mathe/Kita (`stage-f\curr-de\c2\`: TRIAGE-de.json 179 teach / 230 needs / 49 ruled,
-       curriculum-rulings/de*.json, teach rows in the authored crosswalks via `apply-teach-de.js`; the 49 new points of
-       the week have rows in all four registries). Breadth with pilots counted (`curr-de\c2\breadth-all.js --loc=de`):
-       only K math 43/64 and 1-3 world 103/375 short. RUNNING: SU-C builder (Klasse 2), MATH-C2 builder
-       (`vorschule-de\mathc2\BUILD-BRIEF-MATHC2.md`: 119 math needs + de-math-k-1..3 + 18 teach rows → list
-       `de-math-c2-add.json`). NEXT: SU-C review/fix/publish → SU-D → place SU 1-3 (draft-defs --write for the 34 new
-       units of de-sachunterricht-add + place-add) with ONE notes round → math C2 review/publish/place → literacy needs
-       (92) + Kita/SU-K needs (19) batch → week subs + checks → visible → deploy. Units are `pilot` until visible.
-   - (G4) Re-measure: status.js, coverage, gate-visible, judge the German homepage + hubs at 360-1366; LOG; START HERE.
+   **GERMAN — state 2026-12-20 (commit `c6442274f`, pushed, NOT deployed).** Done earlier: G1 placement (`8304c629a`),
+   G3 sub-plans hub lead (`b1b34478e`), G5 Kita/Vorschule/Sachunterricht/C2/C3 built (`ec5f39747`…`219fe3574`).
+   - **The server runs `04e10fd4d`.** Seven commits wait for the next deploy: ec5f39747, e6c0a8913, cfe8657e2,
+     219fe3574, e7ff570c9 (G2c readers), 167e3041e (reader hubs 240 books, Lesestufe G/H), c6442274f. All their
+     worksheet pages are ALREADY live noindex; what waits is the units/checks/sub-plans/hubs code + content files.
+   - **Deploy is blocked until steps 1-4 below are done:** units gates show 25 × P8 (Klasse 1-2 Sachunterricht sub
+     weeks s1-woche-{5,8,9,10,11,12,17,20,24,28}, s2-woche-{6,10,11,12,14,17,19,22,25,27,29,31,34} use K:* points that no
+     longer count as taught since plan-k-sachunterricht became a `choice` plan); assessments T11 (15 lines) until the
+     pilot units go live. Never deploy before both are 0.
+   - **Readers:** 240 of 300 live (G2c `e7ff570c9`; wordsOf in gate.de.js prints the mid-sentence form, so nouns are
+     capitalised on the word chips). G2d (60 books) is still owed: plan `stage-f\readers-de\PLAN-300.md`, brief pattern
+     `readers-de\b2c\`.
+   - **C4 (the last open curriculum lines):** LIT-C4 50 types (ygh, 356 pages) + MATH-C4 34 types (ygg, 114 pages)
+     reviewed, fixed, published noindex, after-publish + print-only + build-assets done (screen rule = the known 143).
+     Their unit lists `frontend/content/units/lists/de-lit-c4-add.json` + `de-math-c4-add.json` are NOT placed yet.
+   - **Units:** units.de.json 200 units: 77 live, 123 pilot = the 83 of `stage-f\vorschule-de\checks-g5\live83.txt`
+     (Vorschule, Sachunterricht 1-3 additions, C2/C3) + 40 (36 Kita-Themen dep-*, 4 Denken). Sub-plan packs vk-woche-1..40
+     (Vorschule, reviewed, 26 rows applied) are `pilot` too → coverage "subday 40" closes when they go live.
+   - **Checks (`stage-f\vorschule-de\checks-g5\`, brief BRIEF-CHECKS-G5.md):** 75 unit checks (pilot), 6 Vorschule year
+     checks, all 33 year + 9 placement checks rebuilt; placement ladder now names lessons by KEY. With the 83 units live:
+     assessment gates all pass (77 poisons caught), coverage 41 = subday 40 + weeks 1 (plan-k-math 27 weeks).
+     OPEN: 176 type files without the de-checks hook (`unhooked-types.txt`) → 141 lessons in 63 units missing from their
+     unit check; 10 lessons not fitted (`notfit.txt`). 117 teacher PDFs are in `out/teacher-files/de/checks/` (not uploaded).
+   **NEXT, in this order (one checks rebuild at the end, never one per step):**
+   1. Hook the 176 unhooked types (one builder; pattern `checks-g5\hook.js`, items in `de-check-items-g5{k,s,g}.js`;
+      types must load without the picture cache: `check-types-load-without-cache.js` + `--poison`). Fix notfit where
+      possible.
+   2. Place the C4 lists into units (`scripts/units/year/place-add.de.js` pattern): de2-lesestrategien,
+      de2-daten-kombinieren (new unit), Kita K-795 → dep-weltall, K-796 → dep-baecker, plan-k-math to ≥ 28 weeks (closes
+      "weeks 1"); notes for the new lessons (writer + ONE German reviewer), pacing, `assemble.js`, units gates.
+   3. Rebuild the s1/s2 Sachunterricht sub weeks: in `scripts/sub-plans/lists/de-weeks-pools.js` the 1./2.sachunterricht
+      pools take points taught by that week (not K:*); `build-de-weeks.js`, `apply-texts.js --loc=de`, `assemble.js`,
+      units gates P8 = 0. Then the FULL sub-plans assemble (Klasse 1-3 packs pick up the shared-script changes:
+      `block_sprache`, maze text), `fetch-pages`, `page-pictures`, `build-pack.js --loc=de`.
+   4. Rebuild the checks of every unit touched by 1-2 + the year/placement checks (`assemble --year`, `--placement`,
+      `--unit-tasks` separately; TRAPS "Adding a lesson to a live unit"); ONE German reviewer over the check dump
+      (`checks-g5\dump.js`) + my own read; fix; screen forms `build-checks.js --screen` + `upload-check-screens.sh de`.
+   5. Flip live: the 83 + 40 units and vk-woche-1..40 (`status: live` in defs/de.json + sub-plans defs), assemble,
+      coverage.js --loc=de = 0 gaps, assessments gates 0, units gates 0.
+   6. Teacher files: `build-guide.js --loc=de`, `upload-teacher-files.sh de` (+ `--check`), `build-looks.js --loc=de` +
+      `upload-looks.sh de`. Local deploy gates (`node C:/Users/rkgen/lcs-stage-d/run-deploy-gates.js`; PC-only fails:
+      check-looks-served, gate-hubs --decks-root, check-payment-env, verify-level-set-pathways). Commit (explicit paths),
+      push, deploy, `upload-looks.sh de --prune`, verify live (units hub, a Vorschule unit, a check, a sub week, reader
+      hubs Lesestufe G/H: 200 + indexable).
+   7. G2d readers 240 → 300 (one writer + one reviewer, publish recipe below), hubs, deploy.
+   8. (G4) Re-measure: `status.js` (breadth + curriculum lines with the pilots live; the 3 Kita frameworks get units when
+      dep-* go live), `gate-visible.js`, judge the German homepage + hubs at 360-1366. German done only when every STATUS
+      row is ✅. Then LOG + this section → SWEDISH.
+   **Cost so far for German G5 (session-cost since 2026-12-16 20:00): 702 units (main 95, 46 agents 608)** against the
+   §0.3 recipe of ≈ 500-650 per whole language. Keep the remaining German steps lean: one builder at a time, one
+   reviewer per content task, fixes to the same agent when its context < 250K, no re-review rounds.
    **Readers publish recipe (any language):** generate `wave-rdr-<l>` → screen gate (a protocol-timeout crash = a busy
    machine, rerun) → scp to `/var/www/lcs-media/_staging/rdr/` → publish-wave dry run → delete the ZIPs named in the
    batch's `_collisions.txt` (already-live books) → `--noindex --confirm` → `bash scripts/units/year/after-publish.sh rdr

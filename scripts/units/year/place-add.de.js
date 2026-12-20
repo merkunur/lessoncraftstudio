@@ -47,6 +47,13 @@ const PLAN_PLACES = {
     ['plan-2-math', 'de2-zeit-geld-umwandeln', 'de2-groessen-daten'],
     ['plan-3-math', 'g3-raum-und-form', 'g3-area-perimeter-volume'],
   ],
+  // C4 (2026-12-20): reading strategies after stories and facts (Klasse 2); data and combinations after Größen und Daten
+  'de-lit-c4-add.json': [
+    ['plan-2-literacy', 'de2-lesestrategien', 'g2-stories-facts-and-writing'],
+  ],
+  'de-math-c4-add.json': [
+    ['plan-2-math', 'de2-daten-kombinieren', 'de2-groessen-daten'],
+  ],
   'de-literacy-add.json': [
     ['plan-1-literacy', 'de1-laute-reime-silben', 'de1-umlaute-und-seltene-buchstaben'],
     ['plan-1-literacy', 'de1-lesen-ueben', 'de1-umlaute-und-seltene-buchstaben'],

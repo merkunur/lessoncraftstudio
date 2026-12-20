@@ -48,10 +48,15 @@
      OPEN: 176 type files without the de-checks hook (`unhooked-types.txt`) → 141 lessons in 63 units missing from their
      unit check; 10 lessons not fitted (`notfit.txt`). 117 teacher PDFs are in `out/teacher-files/de/checks/` (not uploaded).
    **NEXT, in this order (one checks rebuild at the end, never one per step):**
-   1. Hook the 176 unhooked types (one builder; pattern `checks-g5\hook.js`, items in `de-check-items-g5{k,s,g}.js`;
+   1. RUNNING 2026-12-20 evening (brief `checks-g5\BRIEF-CHECKS-G5b.md`; if the session ended mid-way, rerun `hook.js`
+      (dry) to see what is left and start a fresh builder on the same brief). Hook the 176 unhooked types (one builder; pattern `checks-g5\hook.js`, items in `de-check-items-g5{k,s,g}.js`;
       types must load without the picture cache: `check-types-load-without-cache.js` + `--poison`). Fix notfit where
       possible.
-   2. Place the C4 lists into units (`scripts/units/year/place-add.de.js` pattern): de2-lesestrategien,
+   2. PARTLY DONE 2026-12-20 (`scripts/units/year/add-units-c4.de.js --write` wrote de2-lesestrategien +
+      de2-daten-kombinieren as pilot; `place-add.de.js --plans --write` placed 72 C4 lessons into 45 units + the two units
+      into plan-2-literacy/plan-2-math). STILL OPEN in step 2: Kita K-795/K-796 (add them to `lists/de-kita-themen.json`
+      dep-weltall/dep-baecker, then `kita-defs.de.js`), notes for the ~80 new lessons, pacing, assemble. Original item:
+      Place the C4 lists into units (`scripts/units/year/place-add.de.js` pattern): de2-lesestrategien,
       de2-daten-kombinieren (new unit), Kita K-795 → dep-weltall, K-796 → dep-baecker, plan-k-math to ≥ 28 weeks (closes
       "weeks 1"); notes for the new lessons (writer + ONE German reviewer), pacing, `assemble.js`, units gates.
    3. Rebuild the s1/s2 Sachunterricht sub weeks: in `scripts/sub-plans/lists/de-weeks-pools.js` the 1./2.sachunterricht

@@ -77,6 +77,13 @@
      "tool": "part-whole-frame",
      "activity": null,
      "exitType": "K-638"
+    },
+    {
+     "point": "1:write-digits-clearly",
+     "id": "1:write-digits-clearly#ziffern-deutlich-schreiben-im-kaestchen",
+     "types": [
+      "G1-988"
+     ]
     }
    ]
   },
@@ -279,6 +286,13 @@
      "types": [
       "G1-961"
      ]
+    },
+    {
+     "point": "1:quick-look-say-how",
+     "id": "1:quick-look-say-how#blitzblick-so-habe-ich-die",
+     "types": [
+      "G1-987"
+     ]
     }
    ]
   },
@@ -462,6 +476,13 @@
      "types": [
       "G1-962"
      ]
+    },
+    {
+     "point": "1:change-money",
+     "id": "1:change-money#ein-betrag-viele-wege-geld",
+     "types": [
+      "G1-986"
+     ]
     }
    ]
   },
@@ -543,6 +564,13 @@
      "types": [
       "K-064",
       "K-065"
+     ]
+    },
+    {
+     "point": "1:position-words-in-pictures",
+     "id": "1:position-words-in-pictures#wo-ist-was-lagewoerter-im",
+     "types": [
+      "G1-989"
      ]
     }
    ]
@@ -752,6 +780,13 @@
      "id": "3:estimate-by-rounding#ungefaehr-wie-viel-erst-ueberschlagen",
      "types": [
       "G2-974"
+     ]
+    },
+    {
+     "point": "2:estimate-then-calculate",
+     "id": "2:estimate-then-calculate#zuerst-ungefaehr-dann-genau-ergebnisse",
+     "types": [
+      "G2-942"
      ]
     }
    ]
@@ -1177,6 +1212,13 @@
      "types": [
       "G2-963"
      ]
+    },
+    {
+     "point": "2:cube-and-cuboid-compared",
+     "id": "2:cube-and-cuboid-compared#wuerfel-und-quader-was-ist",
+     "types": [
+      "G2-938"
+     ]
     }
    ]
   },
@@ -1243,6 +1285,20 @@
      "types": [
       "G3-325"
      ]
+    },
+    {
+     "point": "3:thousand-bundled",
+     "id": "3:thousand-bundled#tausend-10-hunderter-100-zehner",
+     "types": [
+      "G3-282"
+     ]
+    },
+    {
+     "point": "3:represent-numbers-to-1000",
+     "id": "3:represent-numbers-to-1000#zahlen-bis-1000-lesen-schreiben",
+     "types": [
+      "G3-283"
+     ]
     }
    ]
   },
@@ -1299,6 +1355,20 @@
      "id": "3:clever-calculating#rechenwege-vergleichen-geschickt-rechnen-fehler",
      "types": [
       "G3-987"
+     ]
+    },
+    {
+     "point": "3:check-results",
+     "id": "3:check-results#probe-mit-umkehraufgabe-und-ueberschlag",
+     "types": [
+      "G3-292"
+     ]
+    },
+    {
+     "point": "3:operation-words",
+     "id": "3:operation-words#summe-differenz-produkt-quotient-fachwoerter",
+     "types": [
+      "G3-297"
      ]
     }
    ]
@@ -1384,6 +1454,13 @@
      "id": "3:column-regrouping#schriftlich-addieren-schritte-erklaeren-und",
      "types": [
       "G3-988"
+     ]
+    },
+    {
+     "point": "3:explain-written-addition",
+     "id": "3:explain-written-addition#schriftlich-addieren-jeden-schritt-erklaeren",
+     "types": [
+      "G3-291"
      ]
     }
    ]
@@ -1505,6 +1582,13 @@
      "types": [
       "G3-854"
      ]
+    },
+    {
+     "point": "3:does-the-result-fit",
+     "id": "3:does-the-result-fit#passt-das-ergebnis-loesungswege-pruefen",
+     "types": [
+      "G3-293"
+     ]
     }
    ]
   },
@@ -1584,6 +1668,20 @@
      "types": [
       "G3-993"
      ]
+    },
+    {
+     "point": "3:quantity-and-price",
+     "id": "3:quantity-and-price#menge-und-preis-preistabellen-fortsetzen",
+     "types": [
+      "G3-280"
+     ]
+    },
+    {
+     "point": "3:invent-word-problems",
+     "id": "3:invent-word-problems#sachaufgaben-erfinden-zu-rechnung-und",
+     "types": [
+      "G3-290"
+     ]
     }
    ]
   },
@@ -1657,6 +1755,20 @@
      "types": [
       "G3-999"
      ]
+    },
+    {
+     "point": "3:weights-benchmarks-weighing",
+     "id": "3:weights-benchmarks-weighing#wie-schwer-ungefaehr-stuetzpunkte-schaetzen",
+     "types": [
+      "G3-294"
+     ]
+    },
+    {
+     "point": "3:weight-word-problems",
+     "id": "3:weight-word-problems#sachaufgaben-mit-gewichten-einkauf-paket",
+     "types": [
+      "G3-295"
+     ]
     }
    ]
   },
@@ -1699,6 +1811,13 @@
      "point": "3:volume-cubes",
      "types": [
       "G3-346"
+     ]
+    },
+    {
+     "point": "3:cube-buildings-plans",
+     "id": "3:cube-buildings-plans#wuerfelgebaeude-bauplan-schreiben-und-zum",
+     "types": [
+      "G3-289"
      ]
     }
    ]
@@ -1799,6 +1918,34 @@
      "id": "3:count-all-possibilities#alle-spielpaarungen-alle-codes",
      "types": [
       "G3-855"
+     ]
+    },
+    {
+     "point": "3:misleading-charts",
+     "id": "3:misleading-charts#diagramme-kritisch-lesen-welches-fuehrt",
+     "types": [
+      "G3-281"
+     ]
+    },
+    {
+     "point": "3:questions-about-data",
+     "id": "3:questions-about-data#fragen-an-stundenplan-fahrplan-und",
+     "types": [
+      "G3-287"
+     ]
+    },
+    {
+     "point": "3:chance-experiments",
+     "id": "3:chance-experiments#ziehen-aus-dem-saeckchen-vermuten",
+     "types": [
+      "G3-288"
+     ]
+    },
+    {
+     "point": "3:pairings-and-codes",
+     "id": "3:pairings-and-codes#spielpaarungen-und-zahlenschloesser-systematisch-zaehlen",
+     "types": [
+      "G3-296"
      ]
     }
    ]
@@ -1902,6 +2049,20 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "1:my-reading-story",
+     "id": "1:my-reading-story#meine-lesegeschichte",
+     "types": [
+      "G1-966"
+     ]
+    },
+    {
+     "point": "1:writing-tells-something",
+     "id": "1:writing-tells-something#schrift-sagt-etwas",
+     "types": [
+      "G1-970"
+     ]
     }
    ]
   },
@@ -2008,6 +2169,13 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "1:flash-words",
+     "id": "1:flash-words#blitzwoerter",
+     "types": [
+      "G1-967"
+     ]
     }
    ]
   },
@@ -2606,6 +2774,27 @@
      "types": [
       "G2-977"
      ]
+    },
+    {
+     "point": "2:talk-about-my-learning",
+     "id": "2:talk-about-my-learning#ueber-mein-lernen-sprechen",
+     "types": [
+      "G2-916"
+     ]
+    },
+    {
+     "point": "2:give-oral-instructions",
+     "id": "2:give-oral-instructions#erklaeren-mit-bildkarten",
+     "types": [
+      "G2-927"
+     ]
+    },
+    {
+     "point": "2:listen-with-a-purpose",
+     "id": "2:listen-with-a-purpose#zuhoeren-und-verbinden",
+     "types": [
+      "G2-928"
+     ]
     }
    ]
   },
@@ -2930,6 +3119,13 @@
      "types": [
       "G3-459"
      ]
+    },
+    {
+     "point": "2:writing-tools-and-legible-script",
+     "id": "2:writing-tools-and-legible-script#schreibgeraete-erproben-und-meine-schrift-pruefen",
+     "types": [
+      "G2-929"
+     ]
     }
    ]
   },
@@ -3018,6 +3214,13 @@
      "types": [
       "G2-985"
      ]
+    },
+    {
+     "point": "2:practise-learning-words",
+     "id": "2:practise-learning-words#lernwoerter-ueben",
+     "types": [
+      "G2-920"
+     ]
     }
    ]
   },
@@ -3091,6 +3294,13 @@
      },
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "2:everyday-and-school-language",
+     "id": "2:everyday-and-school-language#alltagssprache-und-schulsprache",
+     "types": [
+      "G2-926"
+     ]
     }
    ]
   },
@@ -3315,6 +3525,20 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "2:feedback-and-writing-goal",
+     "id": "2:feedback-and-writing-goal#rueckmeldung",
+     "types": [
+      "G2-918"
+     ]
+    },
+    {
+     "point": "2:fair-copy",
+     "id": "2:fair-copy#reinschrift",
+     "types": [
+      "G2-919"
+     ]
     }
    ]
   },
@@ -3390,6 +3614,20 @@
      "types": [
       "G2-272",
       "G2-273"
+     ]
+    },
+    {
+     "point": "2:my-practice-plan",
+     "id": "2:my-practice-plan#mein-uebeplan",
+     "types": [
+      "G2-917"
+     ]
+    },
+    {
+     "point": "2:read-aloud-with-marks",
+     "id": "2:read-aloud-with-marks#vorlesen-mit-zeichen",
+     "types": [
+      "G2-930"
      ]
     }
    ]
@@ -3506,6 +3744,20 @@
      "types": [
       "G3-463"
      ]
+    },
+    {
+     "point": "3:dialect-colloquial-standard",
+     "id": "3:dialect-colloquial-standard#dialekt-umgangssprache-standardsprache",
+     "types": [
+      "G3-262"
+     ]
+    },
+    {
+     "point": "3:clear-up-misunderstandings",
+     "id": "3:clear-up-misunderstandings#missverstaendnisse-klaeren",
+     "types": [
+      "G3-263"
+     ]
     }
    ]
   },
@@ -3589,6 +3841,20 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "3:compound-nouns-and-linking-letters",
+     "id": "3:compound-nouns-and-linking-letters#zusammengesetzte-nomen",
+     "types": [
+      "G3-441"
+     ]
+    },
+    {
+     "point": "3:superordinate-words",
+     "id": "3:superordinate-words#oberbegriffe-und-unterbegriffe",
+     "types": [
+      "G3-442"
+     ]
     }
    ]
   },
@@ -3662,6 +3928,13 @@
      "id": "3:parts-of-speech#quatschwoerter",
      "types": [
       "G3-454"
+     ]
+    },
+    {
+     "point": "3:past-tense-verbs",
+     "id": "3:past-tense-verbs#zeitstufen",
+     "types": [
+      "G3-261"
      ]
     },
     {
@@ -3752,6 +4025,13 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "3:sentence-types-and-effect",
+     "id": "3:sentence-types-and-effect#satzarten-und-ihre-wirkung",
+     "types": [
+      "G3-443"
+     ]
     }
    ]
   },
@@ -3973,6 +4253,13 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "3:write-a-letter-or-invitation",
+     "id": "3:write-a-letter-or-invitation#eine-bitte-an-die-schulleitung-schreiben",
+     "types": [
+      "G3-265"
+     ]
     }
    ]
   },
@@ -4150,6 +4437,20 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "3:book-presentation",
+     "id": "3:book-presentation#vortrag-vorbereiten",
+     "types": [
+      "G3-433"
+     ]
+    },
+    {
+     "point": "3:find-a-book-in-the-library",
+     "id": "3:find-a-book-in-the-library#in-der-buecherei",
+     "types": [
+      "G3-269"
+     ]
     }
    ]
   },
@@ -4232,6 +4533,27 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "3:perform-a-play",
+     "id": "3:perform-a-play#rollenbiografie-und-geraeuschepartitur",
+     "types": [
+      "G3-438"
+     ]
+    },
+    {
+     "point": "3:measure-reading-fluency",
+     "id": "3:measure-reading-fluency#lesetempo-und-lesepass",
+     "types": [
+      "G3-267"
+     ]
+    },
+    {
+     "point": "3:read-aloud-in-tandem",
+     "id": "3:read-aloud-in-tandem#lautlese-tandem",
+     "types": [
+      "G3-268"
+     ]
     }
    ]
   },
@@ -4376,6 +4698,13 @@
        "HSU1/2.1.1.4"
       ]
      }
+    },
+    {
+     "point": "1:meet-tell-share-feelings",
+     "id": "1:meet-tell-share-feelings#gefuehle-zeigen",
+     "types": [
+      "G1-969"
+     ]
     }
    ]
   },
@@ -7430,6 +7759,13 @@
       "G1-140",
       "G1-139"
      ]
+    },
+    {
+     "point": "K:estimate-with-hands-and-feet",
+     "id": "K:estimate-with-hands-and-feet#wie-viele-haende-lang-erst",
+     "types": [
+      "K-180"
+     ]
     }
    ]
   },
@@ -7652,6 +7988,13 @@
      "types": [
       "K-959"
      ]
+    },
+    {
+     "point": "K:patterns-around-us",
+     "id": "K:patterns-around-us#muster-um-uns-herum-finden",
+     "types": [
+      "K-182"
+     ]
     }
    ]
   },
@@ -7698,6 +8041,13 @@
      "id": "K:tally-marks#wuerfeln-und-striche-machen",
      "types": [
       "K-957"
+     ]
+    },
+    {
+     "point": "K:dice-tally-which-more-often",
+     "id": "K:dice-tally-which-more-often#wuerfeln-mit-strichliste-welche-zahl",
+     "types": [
+      "K-181"
      ]
     }
    ]
@@ -8612,6 +8962,13 @@
      "types": [
       "K-950"
      ]
+    },
+    {
+     "point": "K:my-favourite-media",
+     "id": "K:my-favourite-media#was-ich-gern-lese-hoere-und-schaue",
+     "types": [
+      "K-789"
+     ]
     }
    ]
   },
@@ -8884,6 +9241,13 @@
        "BG.7.3.4"
       ]
      }
+    },
+    {
+     "point": "K:birds-eye-view",
+     "id": "K:birds-eye-view#schatzkarte",
+     "types": [
+      "K-794"
+     ]
     }
    ]
   },
@@ -9055,6 +9419,20 @@
        "BG.6.2.2"
       ]
      }
+    },
+    {
+     "point": "K:many-answers-to-big-questions",
+     "id": "K:many-answers-to-big-questions#eine-grosse-frage-viele-antworten",
+     "types": [
+      "K-790"
+     ]
+    },
+    {
+     "point": "K:songs-from-around-the-world",
+     "id": "K:songs-from-around-the-world#lieder-aus-aller-welt",
+     "types": [
+      "K-791"
+     ]
     }
    ]
   },
@@ -10182,6 +10560,20 @@
        "BG.3.4.1"
       ]
      }
+    },
+    {
+     "point": "K:measure-material-for-crafts",
+     "id": "K:measure-material-for-crafts#bastelwerkstatt",
+     "types": [
+      "K-792"
+     ]
+    },
+    {
+     "point": "K:what-to-share-online",
+     "id": "K:what-to-share-online#foto-name-tonaufnahme",
+     "types": [
+      "K-793"
+     ]
     }
    ]
   },
@@ -10438,6 +10830,13 @@
      "types": [
       "G1-401"
      ]
+    },
+    {
+     "point": "1:write-function-words",
+     "id": "1:write-function-words#kleine-woerter",
+     "types": [
+      "G1-968"
+     ]
     }
    ]
   },
@@ -10502,6 +10901,13 @@
      "types": [
       "G3-659"
      ]
+    },
+    {
+     "point": "2:word-groups",
+     "id": "2:word-groups#wortgruppen",
+     "types": [
+      "G2-931"
+     ]
     }
    ]
   },
@@ -10557,6 +10963,13 @@
      "point": "2:check-spelling-in-a-dictionary",
      "types": [
       "G2-890"
+     ]
+    },
+    {
+     "point": "2:spell-frequent-words",
+     "id": "2:spell-frequent-words#haeufige-woerter-sicher-schreiben",
+     "types": [
+      "G2-921"
      ]
     }
    ]
@@ -10684,6 +11097,13 @@
      "types": [
       "G2-290"
      ]
+    },
+    {
+     "point": "2:body-measures-and-centimetres",
+     "id": "2:body-measures-and-centimetres#spanne-fuss-lineal-warum-messen",
+     "types": [
+      "G2-939"
+     ]
     }
    ]
   },
@@ -10720,6 +11140,41 @@
      "point": "3:plans-and-perspectives",
      "types": [
       "G3-998"
+     ]
+    },
+    {
+     "point": "3:sort-solids-and-models",
+     "id": "3:sort-solids-and-models#koerper-sortieren-ecken-kanten-flaechen",
+     "types": [
+      "G3-284"
+     ]
+    },
+    {
+     "point": "3:cube-and-cuboid-nets",
+     "id": "3:cube-and-cuboid-nets#wuerfelnetz-oder-quadernetz-netze-erkennen",
+     "types": [
+      "G3-285"
+     ]
+    },
+    {
+     "point": "3:draw-mirror-images",
+     "id": "3:draw-mirror-images#spiegelbilder-auf-karopapier-zeichnen-und",
+     "types": [
+      "G3-286"
+     ]
+    },
+    {
+     "point": "3:views-of-solids",
+     "id": "3:views-of-solids#ansichten-koerper-von-vorne-von",
+     "types": [
+      "G3-298"
+     ]
+    },
+    {
+     "point": "3:geodreieck-parallel-perpendicular",
+     "id": "3:geodreieck-parallel-perpendicular#mit-dem-geodreieck-parallel-und",
+     "types": [
+      "G3-299"
      ]
     }
    ]
@@ -13637,6 +14092,13 @@
      "types": [
       "G3-604"
      ]
+    },
+    {
+     "point": "3:search-words",
+     "id": "3:search-words#mit-der-kindersuchmaschine-suchen-und-notieren",
+     "types": [
+      "G3-264"
+     ]
     }
    ]
   },
@@ -13677,6 +14139,34 @@
      "point": "3:class-survey",
      "types": [
       "G3-461"
+     ]
+    },
+    {
+     "point": "3:compare-solutions-and-team-feedback",
+     "id": "3:compare-solutions-and-team-feedback#loesungen-vergleichen-und-feedback-im-team",
+     "types": [
+      "G3-434"
+     ]
+    },
+    {
+     "point": "3:reflect-on-learning",
+     "id": "3:reflect-on-learning#lernberatung-uebeplan-und-lerntagebuch",
+     "types": [
+      "G3-435"
+     ]
+    },
+    {
+     "point": "3:describe-thinking-steps",
+     "id": "3:describe-thinking-steps#denkschritte",
+     "types": [
+      "G3-437"
+     ]
+    },
+    {
+     "point": "3:class-survey",
+     "id": "3:class-survey#was-liest-du-gern-umfrage-und-buchtipp",
+     "types": [
+      "G3-439"
      ]
     }
    ]
@@ -13727,6 +14217,20 @@
      "point": "3:practise-with-a-word-card-file",
      "types": [
       "G3-444"
+     ]
+    },
+    {
+     "point": "3:frequent-words-by-heart",
+     "id": "3:frequent-words-by-heart#merkwoerter-sicher-schreiben",
+     "types": [
+      "G3-436"
+     ]
+    },
+    {
+     "point": "3:lengthen-for-every-case",
+     "id": "3:lengthen-for-every-case#verlaengern-und-doppelkonsonant",
+     "types": [
+      "G3-440"
      ]
     }
    ]
@@ -16223,6 +16727,88 @@
      ]
     }
    ]
+  },
+  {
+   "id": "de2-lesestrategien",
+   "slug": "lesestrategien-klasse-2",
+   "status": "pilot",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Lesestrategien: vorhersagen, klären, nachschlagen",
+   "metaTitle": "Deutsch Klasse 2: Lesestrategien | Unterrichtseinheit",
+   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder sagen aus Überschrift und Bild voraus, klären unklare Wörter, halten fest, was sie Neues erfahren, und finden die passende Quelle.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "point": "2:predict-and-check",
+     "id": "vor-dem-lesen",
+     "types": [
+      "G2-922"
+     ]
+    },
+    {
+     "point": "2:hard-words-detective",
+     "id": "unklare-woerter-klaeren",
+     "types": [
+      "G2-923"
+     ]
+    },
+    {
+     "point": "2:what-i-knew-what-i-learned",
+     "id": "was-weiss-ich-jetzt-neues-vorher-und-nachher",
+     "types": [
+      "G2-924"
+     ]
+    },
+    {
+     "point": "2:research-questions-and-sources",
+     "id": "wo-finde-ich-das-lexikon-sachbuch-kinderseite-plakat",
+     "types": [
+      "G2-925"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "de2-daten-kombinieren",
+   "slug": "daten-diagramme-kombinationen-klasse-2",
+   "status": "pilot",
+   "grade": "2",
+   "subject": "math",
+   "title": "Daten und Kombinationen: Diagramme, Umfrage, alle Möglichkeiten",
+   "metaTitle": "Mathe Klasse 2: Diagramme, Umfrage, Kombinationen | Einheit",
+   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder benennen Teile von Tabelle und Diagramm, werten eine Taschengeld-Umfrage aus und finden alle Kombinationen der Reihe nach.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "2:chart-words-and-own-questions",
+     "id": "tabelle-und-diagramm-fachwoerter-und",
+     "types": [
+      "G2-940"
+     ]
+    },
+    {
+     "point": "2:pocket-money-survey",
+     "id": "taschengeld-umfrage-wofuer-geben-kinder",
+     "types": [
+      "G2-941"
+     ]
+    },
+    {
+     "point": "2:find-all-combinations",
+     "id": "hosen-t-shirts-eisbecher-alle",
+     "types": [
+      "G2-943"
+     ]
+    },
+    {
+     "point": "2:combinations-system-and-word",
+     "id": "kombinationen-der-reihe-nach-suchen",
+     "types": [
+      "G2-944"
+     ]
+    }
+   ]
   }
  ],
  "plans": [
@@ -16378,6 +16964,7 @@
     "de2-plus-minus-bis-100",
     "de2-plus-minus-zweistellig",
     "de2-groessen-daten",
+    "de2-daten-kombinieren",
     "de2-zeit-geld-umwandeln",
     "de2-malnehmen",
     "de2-einmaleins-reihen",
@@ -16441,6 +17028,7 @@
     "g2-spelling-and-word-building",
     "de2-wortschatz",
     "g2-stories-facts-and-writing",
+    "de2-lesestrategien",
     "de2-buecher-und-maerchen",
     "de2-schreibschrift",
     "de2-rechtschreibstrategien",

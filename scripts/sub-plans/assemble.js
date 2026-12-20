@@ -36,7 +36,7 @@ const has = (k) => process.argv.includes('--' + k);
 const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 const { planWeeks, refused, holidayPage, SKIP_PAGE, packShape, PRESCHOOL_BLOCKS } = require('./position.js');
 const { versionsOf, VERSION_LOCALES } = require('./versions.js');
-const BLOCKS = ['morning', 'reading', 'phonics', 'writing', 'math', 'numbers', 'problems', 'science', 'social', 'logic', 'drawing', 'closing', ...PRESCHOOL_BLOCKS];
+const BLOCKS = ['morning', 'reading', 'phonics', 'writing', 'math', 'numbers', 'problems', 'science', 'social', 'logic', 'drawing', 'closing', 'sprache', ...PRESCHOOL_BLOCKS];  // sprache: the German Vorschule language block (2026-12-20)
 // pages that the lessons of ONE school year and subject of a language do not hand out (skip-pages-lessons.json,
 // 2026-12-13): a page with a defect queued for the content-fix session that older lessons already hand out, so the
 // global SKIP_PAGE would move their pages; the new lessons take the next copy instead

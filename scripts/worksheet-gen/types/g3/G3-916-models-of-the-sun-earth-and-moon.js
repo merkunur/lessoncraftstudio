@@ -8,3 +8,5 @@ module.exports = germanK(makeTx3Type({
   i18n: { en: { title: "Models of the Sun, Earth, and Moon", instruction: "Choose what orbits what and how long it takes." } },
 }));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, "G3-916"));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G3-916'));

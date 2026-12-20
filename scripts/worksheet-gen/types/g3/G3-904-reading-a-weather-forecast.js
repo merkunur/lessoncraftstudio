@@ -6,3 +6,5 @@ module.exports = makeSuDe3dType({
   id: "G3-904", slug: "reading-a-weather-forecast", mode: "vorhersage", exerciseType: "weather-symbols",
   i18n: { en: {"title":"Reading and Using a Weather Forecast (German)","instruction":"Read the forecast. Check who needs which information."} },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G3-904'));

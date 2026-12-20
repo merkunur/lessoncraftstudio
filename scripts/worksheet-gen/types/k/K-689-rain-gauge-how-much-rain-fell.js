@@ -9,3 +9,5 @@ module.exports = germanK(makeDkKinderType({
   i18n: { en: { title: "Rain Gauge: How Much Rain Fell?", instruction: "After each rainy day, color the water up to the tape mark closest to the water. Circle the day with the most rain. If two are the same, circle both." } },
 }));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-689'));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-689'));

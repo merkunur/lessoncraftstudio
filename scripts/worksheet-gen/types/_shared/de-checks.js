@@ -1239,4 +1239,6 @@ function suSharedHooks(id) {
   return { checkPage(args, ctx) { const a = args || {}, x = ctx || {}; return String(a.locale || 'en').slice(0, 2) === 'de' ? c.page(a, x) : this.build(a, x.answerKey ? Object.assign({}, x, { check: false }) : x); } };
 }
 
-module.exports = { CHECKS, hooks: (id) => KIT.hooks(CHECKS, id), sharedHooks: suSharedHooks, fibelCards, SU_ITEMS, SU_SHARED };
+module.exports = { CHECKS, hooks: (id) => KIT.hooks(CHECKS, id), sharedHooks: suSharedHooks, fibelCards, SU_ITEMS, SU_SHARED,
+  // (Stage G5, 2026-12-17) the cards of the Vorschule and G5 types: de-checks-g5.js
+  chain: (mod, id) => require('./de-checks-g5.js').chain(mod, id) };

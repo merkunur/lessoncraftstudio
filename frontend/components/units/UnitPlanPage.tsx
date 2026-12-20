@@ -35,8 +35,10 @@ export default async function UnitPlanPage({ locale, plan, ui }: { locale: strin
   const theme = plan.subject === THEME_SUBJECT;
   // a plan of further units to choose from (German Sachunterricht): no week numbers, each unit's own length, its own texts
   const choice = !!plan.choice;
-  const say = (key: string) => (choice && ui['choice' + key[0].toUpperCase() + key.slice(1)]) || ui[key];
-  const over = !choice && !theme && plan.weeks > 40 && ui.planHonestOver;
+  // a string may have a version for one grade (key_K: Vorschule speaks of the Kita year, not of a school year and its Lehrplan)
+  const pick = (key: string) => ui[key + '_' + plan.grade] || ui[key];
+  const say = (key: string) => (choice && pick('choice' + key[0].toUpperCase() + key.slice(1))) || pick(key);
+  const over = !choice && !theme && plan.weeks > 40 && pick('planHonestOver');
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -70,7 +72,7 @@ export default async function UnitPlanPage({ locale, plan, ui }: { locale: strin
           <p className="un-eyebrow">{[gradeLabel, subjectLabel, say('planEyebrow')].join(' · ')}</p>
           <h1 className="un-title un-title-wide">{plan.title}</h1>
           <p className="un-hub-lead">{fill(theme && ui.themePlanLead ? ui.themePlanLead : say('planLead'), { units: plan.units.length, lessons, weeks: plan.weeks })}</p>
-          <p className="un-plan-honest">{theme && ui.themePlanHonest ? ui.themePlanHonest : over ? ui.planHonestOver : say('planHonest')}</p>
+          <p className="un-plan-honest">{theme && ui.themePlanHonest ? ui.themePlanHonest : over ? over : say('planHonest')}</p>
         </header>
 
         <section aria-labelledby="un-plan-table-title">

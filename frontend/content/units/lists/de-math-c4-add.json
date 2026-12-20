@@ -1,0 +1,509 @@
+{
+ "$comment": "Mathematik Vorschule and Klasse 1-3 (Batch DE-MATH-C4, 2026-12-17): lessons added to existing German units and one proposed unit, for the 54 C4 NEEDS lines. Written by lcs-stage-d/stage-f/vorschule-de/c4/math/make-list.js from NEEDS-math.md and DESIGN.md.",
+ "add": [
+  {
+   "unit": "dek-groessen-vergleichen",
+   "after": "1:measure-length-units#teach-measure-length-units",
+   "point": "K:estimate-with-hands-and-feet",
+   "id": "wie-viele-haende-lang-erst",
+   "types": [
+    "K-180"
+   ],
+   "title": "Wie viele Hände lang? Erst schätzen, dann messen",
+   "line": "BG.7.2.8",
+   "why": "Schätzen mit vertrauten Dingen: Wie viele Hände lang ist der Tisch? Wie viele Füße der Teppich? – erst schätzen, dann nachmessen"
+  },
+  {
+   "unit": "dek-sortieren-strichlisten-woche",
+   "after": "K:tally-marks#wuerfeln-und-striche-machen",
+   "point": "K:dice-tally-which-more-often",
+   "id": "wuerfeln-mit-strichliste-welche-zahl",
+   "types": [
+    "K-181"
+   ],
+   "title": "Würfeln mit Strichliste: Welche Zahl kommt öfter?",
+   "line": "BG.7.4.5",
+   "why": "Würfelspiel mit Strichliste: 20-mal würfeln, jede Zahl mit einem Strich festhalten – Welche kommt öfter? Ist das jedes Mal so?"
+  },
+  {
+   "unit": "dek-muster-und-reihenfolgen",
+   "after": "K:patterns#muster-detektive-zaun-fliesen-und",
+   "point": "K:patterns-around-us",
+   "id": "muster-um-uns-herum-finden",
+   "types": [
+    "K-182"
+   ],
+   "title": "Muster um uns herum: finden, abmalen, weitermalen",
+   "line": "BG.7.5.5",
+   "why": "Muster-Detektive: Muster in der Umgebung finden (Fliesen, Zaun, Pullover), abmalen und weiterführen"
+  },
+  {
+   "unit": "g1-time-calendar-coins",
+   "after": "1:coins#geld-wechseln-gleicher-betrag-andere",
+   "point": "1:change-money",
+   "id": "ein-betrag-viele-wege-geld",
+   "types": [
+    "G1-986"
+   ],
+   "title": "Ein Betrag, viele Wege: Geld legen und wechseln",
+   "line": "M1/2.3.2.3",
+   "moreLines": [
+    "MA.1-2.3.1.3"
+   ],
+   "why": "Geld wechseln und darstellen: Münzen und Scheine nach Wert ordnen und denselben Betrag (10 €, 1 €) auf verschiedene Weise legen"
+  },
+  {
+   "unit": "de1-zahlen-bis-20",
+   "after": "1:quick-looks#blitzblick-wie-viele-plaettchen-siehst",
+   "point": "1:quick-look-say-how",
+   "id": "blitzblick-so-habe-ich-die",
+   "types": [
+    "G1-987"
+   ],
+   "title": "Blitzblick: So habe ich die Plättchen gesehen",
+   "line": "M1/2.1.1.3",
+   "why": "Blitzblick: Anzahlen im Zwanzigerfeld und Hunderterfeld mit der 5er- und 10er-Struktur schnell erkennen und sagen, wie man gesehen hat"
+  },
+  {
+   "unit": "de1-zahlen-bis-10",
+   "after": "K:number-bonds-k#zahlenhaeuser",
+   "point": "1:write-digits-clearly",
+   "id": "ziffern-deutlich-schreiben-im-kaestchen",
+   "types": [
+    "G1-988"
+   ],
+   "title": "Ziffern deutlich schreiben: im Kästchen und in der Tabelle",
+   "line": "M1/2.1.1.7",
+   "why": "Ziffern deutlich schreiben: Ziffern in der richtigen Größe und Richtung ins Kästchen schreiben und in einer Rechnung und einer kleinen Tabelle lesbar notieren"
+  },
+  {
+   "unit": "g1-shapes-measuring-graphs",
+   "after": "K:position-words#teach-position-words",
+   "point": "1:position-words-in-pictures",
+   "id": "wo-ist-was-lagewoerter-im",
+   "types": [
+    "G1-989"
+   ],
+   "title": "Wo ist was? Lagewörter im Bild",
+   "line": "M1/2.2.1.1",
+   "moreLines": [
+    "MA.1-2.1.1.1",
+    "MA.1-2.1.1.3"
+   ],
+   "why": "Lagebegriffe: Im Bild beschreiben und einzeichnen, was links/rechts, neben, zwischen, oben/unten, vor/hinter, über/unter liegt"
+  },
+  {
+   "unit": "g2-shapes-solids-symmetry",
+   "after": "2:lines-parallel-perpendicular#strecke-gerade-strahl-parallel-und",
+   "point": "2:cube-and-cuboid-compared",
+   "id": "wuerfel-und-quader-was-ist",
+   "types": [
+    "G2-938"
+   ],
+   "title": "Würfel und Quader: Was ist gleich, was ist anders?",
+   "line": "M1/2.2.2.6",
+   "why": "Würfel und Quader vergleichen: Flächen, Kanten und Ecken zählen; der Würfel ist ein besonderer Quader (alle Flächen gleich große Quadrate)"
+  },
+  {
+   "unit": "de2-zeit-geld-umwandeln",
+   "after": "2:shopping-money#einkaufen-vier-fragen",
+   "point": "2:body-measures-and-centimetres",
+   "id": "spanne-fuss-lineal-warum-messen",
+   "types": [
+    "G2-939"
+   ],
+   "title": "Spanne, Fuß, Lineal: Warum messen wir in Zentimetern?",
+   "line": "M1/2.3.1.5",
+   "alsoUnits": [
+    "de2-groessen-daten"
+   ],
+   "why": "Mit Fuß, Spanne und Lineal messen: Warum bekommen Kinder verschiedene Zahlen? Vor- und Nachteile von Körpermaßen und Zentimetern vergleichen"
+  },
+  {
+   "unit": "de2-plus-minus-zweistellig",
+   "after": "3:estimate-by-rounding#ungefaehr-wie-viel-erst-ueberschlagen",
+   "point": "2:estimate-then-calculate",
+   "id": "zuerst-ungefaehr-dann-genau-ergebnisse",
+   "types": [
+    "G2-942"
+   ],
+   "title": "Zuerst ungefähr, dann genau: Ergebnisse bis 100 überschlagen",
+   "line": "M.1.6.s1",
+   "why": "Ungefähr wie viel? Vor dem Rechnen die Größenordnung des Ergebnisses angeben (38 + 41 ist ungefähr 80) und danach vergleichen"
+  },
+  {
+   "unit": "de3-laengen-und-geld",
+   "after": "3:word-problems-with-sketch#sachaufgaben-mit-skizze-loesen",
+   "point": "3:quantity-and-price",
+   "id": "menge-und-preis-preistabellen-fortsetzen",
+   "types": [
+    "G3-280"
+   ],
+   "title": "Menge und Preis: Preistabellen fortsetzen und nutzen",
+   "line": "M.3.2.1",
+   "moreLines": [
+    "M.3.2.3",
+    "MA.3.3.1.2"
+   ],
+   "why": "Menge und Preis: In einer Preistabelle (1 Brezel 60 ct, 2, 3, 4 …) die Beziehung erkennen, fortsetzen und beschreiben (doppelt so viele – doppelt so teuer)"
+  },
+  {
+   "unit": "g3-shapes-and-data",
+   "after": "3:count-all-possibilities#alle-spielpaarungen-alle-codes",
+   "point": "3:misleading-charts",
+   "id": "diagramme-kritisch-lesen-welches-fuehrt",
+   "types": [
+    "G3-281"
+   ],
+   "title": "Diagramme kritisch lesen: Welches führt in die Irre?",
+   "line": "M.5.1.3",
+   "why": "Diagramme kritisch lesen: Zwei Diagramme zu denselben Daten vergleichen – Was zeigt das Diagramm, was nicht? Welches führt in die Irre?"
+  },
+  {
+   "unit": "de3-zahlen-bis-1000",
+   "after": "3:compare-4-digit#teach-compare-4-digit",
+   "point": "3:thousand-bundled",
+   "id": "tausend-10-hunderter-100-zehner",
+   "types": [
+    "G3-282"
+   ],
+   "title": "Tausend: 10 Hunderter, 100 Zehner, 1000 Einer",
+   "line": "M3/4.1.1.2",
+   "why": "Tausend gebündelt: 1000 als 10 Hunderter, 100 Zehner und 1000 Einer zeigen (Tausenderbuch, Tausenderwürfel) und begründen"
+  },
+  {
+   "unit": "de3-zahlen-bis-1000",
+   "after": "3:thousand-bundled#tausend-10-hunderter-100-zehner",
+   "point": "3:represent-numbers-to-1000",
+   "id": "zahlen-bis-1000-lesen-schreiben",
+   "types": [
+    "G3-283"
+   ],
+   "title": "Zahlen bis 1000: lesen, schreiben und darstellen",
+   "line": "MA.3.2.1.1",
+   "moreLines": [
+    "MA.3.2.2.2",
+    "MA.3.2.3.2"
+   ],
+   "why": "Zahlen bis 1000 in der Umwelt: Zahlen lesen, als Zahlwort schreiben und sagen, was sie bedeuten (Anzahl, Preis, Hausnummer)"
+  },
+  {
+   "unit": "g3-raum-und-form",
+   "after": "3:plans-and-perspectives",
+   "point": "3:sort-solids-and-models",
+   "id": "koerper-sortieren-ecken-kanten-flaechen",
+   "types": [
+    "G3-284"
+   ],
+   "title": "Körper sortieren: Ecken, Kanten, Flächen und Kantenmodell",
+   "line": "M3/4.2.2.2",
+   "moreLines": [
+    "M.2.3.k1",
+    "MA.3.1.5.4"
+   ],
+   "alsoUnits": [
+    "g3-shapes-and-data"
+   ],
+   "why": "Würfel und Quader: Kanten- und Flächenmodell vergleichen (Anzahl und Länge der Kanten, Form der Flächen)"
+  },
+  {
+   "unit": "g3-raum-und-form",
+   "after": "3:sort-solids-and-models#koerper-sortieren-ecken-kanten-flaechen",
+   "point": "3:cube-and-cuboid-nets",
+   "id": "wuerfelnetz-oder-quadernetz-netze-erkennen",
+   "types": [
+    "G3-285"
+   ],
+   "title": "Würfelnetz oder Quadernetz? Netze erkennen und zeichnen",
+   "line": "M3/4.2.2.3",
+   "moreLines": [
+    "MA.3.1.6.3"
+   ],
+   "alsoUnits": [
+    "g3-shapes-and-data"
+   ],
+   "why": "Würfelnetze: Welche Netze lassen sich zum Würfel falten? Deckungsgleiche Netze finden und ein Quadernetz zeichnen"
+  },
+  {
+   "unit": "g3-raum-und-form",
+   "after": "3:cube-and-cuboid-nets#wuerfelnetz-oder-quadernetz-netze-erkennen",
+   "point": "3:draw-mirror-images",
+   "id": "spiegelbilder-auf-karopapier-zeichnen-und",
+   "types": [
+    "G3-286"
+   ],
+   "title": "Spiegelbilder auf Karopapier zeichnen und prüfen",
+   "line": "M3/4.2.3.3",
+   "moreLines": [
+    "M.2.4.k1"
+   ],
+   "alsoUnits": [
+    "g3-shapes-and-data"
+   ],
+   "why": "Spiegelbild zeichnen: Figuren an einer Spiegelachse auf Karopapier spiegeln (auch mit Abstand zur Achse) und mit dem Spiegel prüfen"
+  },
+  {
+   "unit": "g3-shapes-and-data",
+   "after": "3:misleading-charts#diagramme-kritisch-lesen-welches-fuehrt",
+   "point": "3:questions-about-data",
+   "id": "fragen-an-stundenplan-fahrplan-und",
+   "types": [
+    "G3-287"
+   ],
+   "title": "Fragen an Stundenplan, Fahrplan und Diagramm",
+   "line": "M3/4.4.1.3",
+   "moreLines": [
+    "MA.3.4.2.1"
+   ],
+   "why": "Fragen zu Tabellen und Diagrammen stellen und mit Begründung beantworten (Stundenplan, Busfahrplan, Säulendiagramm)"
+  },
+  {
+   "unit": "g3-shapes-and-data",
+   "after": "3:questions-about-data#fragen-an-stundenplan-fahrplan-und",
+   "point": "3:chance-experiments",
+   "id": "ziehen-aus-dem-saeckchen-vermuten",
+   "types": [
+    "G3-288"
+   ],
+   "title": "Ziehen aus dem Säckchen: vermuten, ziehen, vergleichen",
+   "line": "M3/4.4.2.2",
+   "moreLines": [
+    "MA.3.4.4.2"
+   ],
+   "why": "Zufallsexperiment verändern: Je 20-mal aus zwei Säckchen mit verschiedenen Kugeln ziehen, Strichliste führen, Ergebnisse vergleichen und bewerten"
+  },
+  {
+   "unit": "g3-area-perimeter-volume",
+   "after": "3:volume-cubes",
+   "point": "3:cube-buildings-plans",
+   "id": "wuerfelgebaeude-bauplan-schreiben-und-zum",
+   "types": [
+    "G3-289"
+   ],
+   "title": "Würfelgebäude: Bauplan schreiben und zum Quader ergänzen",
+   "line": "M.2.3.k2",
+   "moreLines": [
+    "MA.3.1.1.3"
+   ],
+   "why": "Komplexere Würfelgebäude: Nach Bauplan bauen, zu einem Gebäude den Bauplan schreiben, fehlende Würfel bis zum Quader ergänzen"
+  },
+  {
+   "unit": "de3-laengen-und-geld",
+   "after": "3:quantity-and-price#menge-und-preis-preistabellen-fortsetzen",
+   "point": "3:invent-word-problems",
+   "id": "sachaufgaben-erfinden-zu-rechnung-und",
+   "types": [
+    "G3-290"
+   ],
+   "title": "Sachaufgaben erfinden: zu Rechnung und Tabelle",
+   "line": "M.3.2.k4",
+   "alsoUnits": [
+    "de3-mal-geteilt-gleichungen"
+   ],
+   "why": "Sachaufgaben erfinden: Zu einer Gleichung oder einer Tabelle eine passende Sachaufgabe schreiben"
+  },
+  {
+   "unit": "de3-runden-schriftlich",
+   "after": "3:column-regrouping#schriftlich-addieren-schritte-erklaeren-und",
+   "point": "3:explain-written-addition",
+   "id": "schriftlich-addieren-jeden-schritt-erklaeren",
+   "types": [
+    "G3-291"
+   ],
+   "title": "Schriftlich addieren: Jeden Schritt erklären",
+   "line": "M.1.5.k1",
+   "why": "Schriftliche Addition erklären: Jeden Rechenschritt mit Übertrag an einem Beispiel beschreiben (Einer zuerst, Übertrag notieren)"
+  },
+  {
+   "unit": "de3-halbschriftlich-plus-minus",
+   "after": "3:clever-calculating#rechenwege-vergleichen-geschickt-rechnen-fehler",
+   "point": "3:check-results",
+   "id": "probe-mit-umkehraufgabe-und-ueberschlag",
+   "types": [
+    "G3-292"
+   ],
+   "title": "Probe: mit Umkehraufgabe und Überschlag prüfen",
+   "line": "MA.3.2.4.3",
+   "moreLines": [
+    "MA.3.2.11.2"
+   ],
+   "alsoUnits": [
+    "de3-runden-schriftlich"
+   ],
+   "why": "Probe mit der Umkehraufgabe: Additions- und Subtraktionsaufgaben bis 1000 mit der Umkehraufgabe prüfen"
+  },
+  {
+   "unit": "de3-mal-geteilt-gleichungen",
+   "after": "3:division-remainder#passt-das-ergebnis-rest-und",
+   "point": "3:does-the-result-fit",
+   "id": "passt-das-ergebnis-loesungswege-pruefen",
+   "types": [
+    "G3-293"
+   ],
+   "title": "Passt das Ergebnis? Lösungswege prüfen und bewerten",
+   "line": "MA.3.2.12.3",
+   "why": "Lösung prüfen und bewerten: Passt das Ergebnis zur Sachsituation (Rest, aufrunden bei Bussen)? Lösungswege diskutieren"
+  },
+  {
+   "unit": "g3-time-temperature-mass-volume",
+   "after": "3:convert-and-order-quantities#groessen-umwandeln-und-ordnen-auch",
+   "point": "3:weights-benchmarks-weighing",
+   "id": "wie-schwer-ungefaehr-stuetzpunkte-schaetzen",
+   "types": [
+    "G3-294"
+   ],
+   "title": "Wie schwer ungefähr? Stützpunkte, schätzen, wiegen",
+   "line": "MA.3.3.4.3",
+   "moreLines": [
+    "MA.3.3.4.4",
+    "MA.3.3.4.2"
+   ],
+   "why": "Wie schwer ungefähr? Stützpunkte (1 g Büroklammer, 1 kg Mehl, 10 kg Kind) zuordnen"
+  },
+  {
+   "unit": "g3-time-temperature-mass-volume",
+   "after": "3:weights-benchmarks-weighing#wie-schwer-ungefaehr-stuetzpunkte-schaetzen",
+   "point": "3:weight-word-problems",
+   "id": "sachaufgaben-mit-gewichten-einkauf-paket",
+   "types": [
+    "G3-295"
+   ],
+   "title": "Sachaufgaben mit Gewichten: Einkauf, Paket, Tiere",
+   "line": "MA.3.3.4.6",
+   "why": "Sachaufgaben mit Gewichten: Einkauf, Paket und Tiergewichte addieren und vergleichen"
+  },
+  {
+   "unit": "g3-shapes-and-data",
+   "after": "3:chance-experiments#ziehen-aus-dem-saeckchen-vermuten",
+   "point": "3:pairings-and-codes",
+   "id": "spielpaarungen-und-zahlenschloesser-systematisch-zaehlen",
+   "types": [
+    "G3-296"
+   ],
+   "title": "Spielpaarungen und Zahlenschlösser systematisch zählen",
+   "line": "MA.3.4.3.2",
+   "why": "Gegenpaarbildung und Tachometerprinzip: Alle Spielpaarungen finden und alle Codes eines Zahlenschlosses systematisch aufschreiben"
+  },
+  {
+   "unit": "de3-halbschriftlich-plus-minus",
+   "after": "3:check-results#probe-mit-umkehraufgabe-und-ueberschlag",
+   "point": "3:operation-words",
+   "id": "summe-differenz-produkt-quotient-fachwoerter",
+   "types": [
+    "G3-297"
+   ],
+   "title": "Summe, Differenz, Produkt, Quotient: Fachwörter",
+   "line": "M.1.2.k1",
+   "alsoUnits": [
+    "de3-mal-geteilt-gleichungen"
+   ],
+   "why": "Fachwörter: Summe, Differenz, Produkt, Quotient, addieren, subtrahieren, multiplizieren, dividieren – Aufgabe, Fachwort und Ergebnis zuordnen"
+  },
+  {
+   "unit": "g3-raum-und-form",
+   "after": "3:draw-mirror-images#spiegelbilder-auf-karopapier-zeichnen-und",
+   "point": "3:views-of-solids",
+   "id": "ansichten-koerper-von-vorne-von",
+   "types": [
+    "G3-298"
+   ],
+   "title": "Ansichten: Körper von vorne, von oben, von der Seite",
+   "line": "MA.3.1.5.3",
+   "alsoUnits": [
+    "g3-shapes-and-data"
+   ],
+   "why": "Körper aus verschiedenen Blickwinkeln: Ansicht von vorne, von oben und von der Seite dem Körper zuordnen"
+  },
+  {
+   "unit": "g3-raum-und-form",
+   "after": "3:views-of-solids#ansichten-koerper-von-vorne-von",
+   "point": "3:geodreieck-parallel-perpendicular",
+   "id": "mit-dem-geodreieck-parallel-und",
+   "types": [
+    "G3-299"
+   ],
+   "title": "Mit dem Geodreieck: parallel und senkrecht zeichnen",
+   "line": "MA.3.1.2",
+   "alsoUnits": [
+    "g3-shapes-and-data"
+   ],
+   "why": "Mit dem Geodreieck: Parallele und senkrechte Geraden und Strecken zeichnen"
+  }
+ ],
+ "units": [
+  {
+   "id": "de2-daten-kombinieren",
+   "placeAfter": "de2-groessen-daten",
+   "slug": "daten-diagramme-kombinationen-klasse-2",
+   "title": "Daten und Kombinationen: Diagramme, Umfrage, alle Möglichkeiten",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Mathe Klasse 2: Diagramme, Umfrage, Kombinationen | Einheit",
+   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder benennen Teile von Tabelle und Diagramm, werten eine Taschengeld-Umfrage aus und finden alle Kombinationen der Reihe nach.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:chart-words-and-own-questions",
+     "id": "tabelle-und-diagramm-fachwoerter-und",
+     "types": [
+      "G2-940"
+     ],
+     "title": "Tabelle und Diagramm: Fachwörter und eigene Fragen",
+     "line": "M1/2.4.1.3",
+     "moreLines": [
+      "MA.1-2.4.1.4"
+     ],
+     "alsoUnits": [
+      "de2-groessen-daten"
+     ],
+     "why": "Fragen zum Diagramm: Zu einer Tabelle oder einem Säulendiagramm selbst zwei Fragen stellen und mit den Daten beantworten"
+    },
+    {
+     "point": "2:pocket-money-survey",
+     "id": "taschengeld-umfrage-wofuer-geben-kinder",
+     "types": [
+      "G2-941"
+     ],
+     "title": "Taschengeld-Umfrage: Wofür geben Kinder Geld aus?",
+     "line": "M.4.1.g1",
+     "alsoUnits": [
+      "de2-groessen-daten"
+     ],
+     "why": "Taschengeld-Umfrage: Wofür geben Kinder Geld aus? Daten mit einer Strichliste sammeln, darstellen und über Wünsche und Bedürfnisse sprechen"
+    },
+    {
+     "point": "2:find-all-combinations",
+     "id": "hosen-t-shirts-eisbecher-alle",
+     "types": [
+      "G2-943"
+     ],
+     "title": "Hosen, T-Shirts, Eisbecher: alle Kombinationen finden",
+     "line": "M1/2.1.3.6",
+     "moreLines": [
+      "MA.1-2.4.3.1"
+     ],
+     "alsoUnits": [
+      "de2-groessen-daten"
+     ],
+     "why": "Kombinieren: Wie viele verschiedene Eisbecher mit zwei Kugeln aus drei Sorten gibt es? Alle Möglichkeiten durch Probieren und Legen finden und zählen"
+    },
+    {
+     "point": "2:combinations-system-and-word",
+     "id": "kombinationen-der-reihe-nach-suchen",
+     "types": [
+      "G2-944"
+     ],
+     "title": "Kombinationen: der Reihe nach suchen und prüfen",
+     "line": "MA.1-2.4.3.2",
+     "moreLines": [
+      "MA.1-2.4.3.3"
+     ],
+     "alsoUnits": [
+      "de2-groessen-daten"
+     ],
+     "why": "Mein Lösungsweg: Beschreiben, wie ich alle Kombinationen gefunden habe (der Reihe nach, mit Tabelle), und prüfen, dass keine fehlt"
+    }
+   ]
+  }
+ ]
+}

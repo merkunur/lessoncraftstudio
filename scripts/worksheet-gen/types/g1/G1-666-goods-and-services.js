@@ -9,3 +9,5 @@ module.exports = germanK(makeS1Type({
   i18n: { en: { title: "Goods and Services", instruction: "Goods are things people make or grow. Services are work someone does for you. Color the box yellow for goods and green for services." } },
 }));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-666'));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G1-666'));

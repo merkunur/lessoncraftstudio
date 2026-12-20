@@ -3,6 +3,3427 @@
  "locale": "de",
  "checks": [
   {
+   "id": "year-k-math-end",
+   "grade": "K",
+   "subject": "math",
+   "time": "end",
+   "slug": "lernstand-mathe-vorschule",
+   "plan": "plan-k-math",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "dek-oben-unten-links-rechts",
+     "unitSlug": "oben-unten-links-und-rechts-vorschule",
+     "lesson": 1,
+     "key": "K:position-words",
+     "title": "Auf, unter, neben",
+     "type": "K-064",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "dek-zaehlen-bis-10",
+     "unitSlug": "zaehlen-bis-10-vorschule",
+     "lesson": 2,
+     "key": "K:count-how-many#zaehlen-und-einkreisen",
+     "title": "Zählen und Einkreisen",
+     "type": "K-002",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "dek-groessen-vergleichen",
+     "unitSlug": "gross-und-klein-lang-und-kurz-vorschule",
+     "lesson": 1,
+     "key": "K:compare-size-extremes",
+     "title": "Groß und klein",
+     "type": "K-032",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "dek-ziffern-bis-10",
+     "unitSlug": "zahlen-bis-10-kennen-vorschule",
+     "lesson": 5,
+     "key": "K:before-after-back#countdown",
+     "title": "Countdown: rückwärts von 10",
+     "type": "K-308",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "dek-mehr-weniger-gleich-viele",
+     "unitSlug": "mehr-weniger-gleich-viele-vorschule",
+     "lesson": 1,
+     "key": "K:compare-groups",
+     "title": "Paare bilden: mehr, weniger oder gleich viele",
+     "type": "K-641",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "dek-dazu-und-weg",
+     "unitSlug": "dazu-und-weg-vorschule",
+     "lesson": 1,
+     "key": "K:combine-groups",
+     "title": "Wie viele zusammen?",
+     "type": "K-952",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "slot": 7,
+     "unit": "dek-formen-entdecken",
+     "unitSlug": "formen-entdecken-vorschule",
+     "lesson": 3,
+     "key": "K:count-sides",
+     "title": "Seiten zählen",
+     "type": "K-075",
+     "tasks": 1
+    },
+    {
+     "part": 8,
+     "slot": 8,
+     "unit": "dek-muster-und-reihenfolgen",
+     "unitSlug": "muster-und-reihenfolgen-vorschule",
+     "lesson": 1,
+     "key": "K:patterns",
+     "title": "Was kommt als Nächstes?",
+     "type": "K-046",
+     "tasks": 1
+    },
+    {
+     "part": 9,
+     "slot": 9,
+     "unit": "dek-sortieren-strichlisten-woche",
+     "unitSlug": "sortieren-strichlisten-und-die-woche-vorschule",
+     "lesson": 2,
+     "key": "K:tally-marks",
+     "title": "Strichlisten machen und lesen",
+     "type": "K-014",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 6,
+     "cards": [
+      [
+       "8d8d3baaf0af4cd0",
+       "7253b89617c15532"
+      ],
+      [
+       "09a90701756f2810",
+       "051c8aa0cf6d5f74"
+      ],
+      [
+       "89c478f4840f12a7"
+      ],
+      [
+       "639d4041849c723f",
+       "7edb98185fe82ad3"
+      ],
+      [
+       "306257440eac739c",
+       "39a4435880e35a1d"
+      ],
+      [
+       "f143a3860ffba891",
+       "7e195de2eea05ab3"
+      ],
+      [
+       "f3281aa6c8101630"
+      ],
+      [
+       "1f749d23c56e8a95"
+      ],
+      [
+       "f31ca012dcb07e72",
+       "1c95f602eddd6b5f"
+      ]
+     ],
+     "tasks": [
+      [
+       "ec6f382c09f47d9a",
+       "7ac640a971b88ec6"
+      ],
+      [
+       "40e4f7f26b4a2bee",
+       "84d15450ccbfe866"
+      ],
+      [
+       "af4e86244bb27638"
+      ],
+      [
+       "e0a7b322d6a9098a",
+       "185090cebffb4ac0"
+      ],
+      [
+       "0db169685d33ed40",
+       "9f7478b7e3c590c6"
+      ],
+      [
+       "3565019b8e3d8028",
+       "0e2a09ab55db9e85"
+      ],
+      [
+       "dd1c1823cae512ad"
+      ],
+      [
+       "bb43fda99bdc2d68"
+      ],
+      [
+       "7363430e029ca63f",
+       "d72463aec662c55d"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:ca028a2aeed5dd9f",
+        "tk:0df0439b1c93e8b3",
+        "pa:01c4d9e86e87d459",
+        "pf:14174b8b9b0b5bce"
+       ],
+       [
+        "wa:adc19f1d572ad087",
+        "tk:4dd04bb0be1af927",
+        "pa:38f5f031c8543712",
+        "pf:51203441e4062491"
+       ]
+      ],
+      [
+       [
+        "tk:292fdec61440e954"
+       ],
+       [
+        "tk:60b67003993d3af6"
+       ]
+      ],
+      [
+       [
+        "tk:7ddf7c086752dbc1",
+        "pa:e73c5bdccc207643",
+        "pf:40ac724b6bf26ebe"
+       ]
+      ],
+      [
+       [
+        "tk:c3923bd0f5548636"
+       ],
+       [
+        "tk:89ebe67dc8052d0c"
+       ]
+      ],
+      [
+       [
+        "tk:f7eae4d616ba9b53",
+        "pa:6ae851d0e02a16eb",
+        "pf:5e05b4b94225f9c1"
+       ],
+       [
+        "tk:8bf112272bc23d78",
+        "pa:612e4e2eae1500fe",
+        "pf:fe7fba1d7c76490b"
+       ]
+      ],
+      [
+       [
+        "tk:7a03dc03c7176143"
+       ],
+       [
+        "tk:63ba8378b20769e5"
+       ]
+      ],
+      [
+       [
+        "tk:1e6dbe2cce0f0388"
+       ]
+      ],
+      [
+       [
+        "tk:78fb4f00e5752b0d",
+        "pa:287f97655daec422",
+        "pf:017238d040e8dff7"
+       ]
+      ],
+      [
+       [
+        "tk:b8521b8177b985a1"
+       ],
+       [
+        "tk:88b85be64899f53a"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       3
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null
+      ],
+      [
+       2
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w w w",
+       "w w w"
+      ],
+      [
+       "w w w",
+       "w w w"
+      ],
+      [
+       ""
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "?"
+      ],
+      [
+       "?"
+      ],
+      [
+       "?",
+       "?"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       9,
+       5
+      ],
+      [
+       0
+      ],
+      [
+       9,
+       6
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       9,
+       6
+      ],
+      [
+       4
+      ],
+      [
+       0
+      ],
+      [
+       9,
+       7
+      ]
+     ]
+    },
+    "B": {
+     "pages": 6,
+     "cards": [
+      [
+       "7281b58bdc8d6884",
+       "d75f6b1a6d742b02"
+      ],
+      [
+       "1e05eb1c316f1845",
+       "d2b3b1ab82d83876"
+      ],
+      [
+       "182d4b6266428d36"
+      ],
+      [
+       "d51ede1192eebd51",
+       "caaa6358bde1a4a3"
+      ],
+      [
+       "57d7413091737ec6",
+       "5bd89d36d45cbb37"
+      ],
+      [
+       "5fc628090383b112",
+       "b0527ff8e4f55382"
+      ],
+      [
+       "715fad0dc1c2ff96"
+      ],
+      [
+       "b82495e9fae172f5"
+      ],
+      [
+       "e0a5247eddcadd44",
+       "61766e2e94de51b7"
+      ]
+     ],
+     "tasks": [
+      [
+       "4407407054ff1ff0",
+       "927d5e18376faf5f"
+      ],
+      [
+       "ac9f7c0bb2488d82",
+       "260ba811e106aea5"
+      ],
+      [
+       "ff2f3f61a43608b8"
+      ],
+      [
+       "238d1f880576aae3",
+       "421839aee3d52888"
+      ],
+      [
+       "4cfae05690259e84",
+       "e05483a71dd6e4bc"
+      ],
+      [
+       "2be6bf92e3216528",
+       "04de9356782f10e4"
+      ],
+      [
+       "a5c6aa21c5368429"
+      ],
+      [
+       "2733a2e458a8cffb"
+      ],
+      [
+       "defaa9f9ab8bfaaa",
+       "4d23619b2fc74151"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:be0efa06192e6aa1",
+        "tk:3bbeecd04f54c88d",
+        "pa:2cd5ec9f2b17ac0b",
+        "pf:9f8e10b64ee463a6"
+       ],
+       [
+        "wa:4dce3e765f57ed2b",
+        "tk:f75041e0bc2cdd3e",
+        "pa:01678c944e129216",
+        "pf:6c1ce3ac1fbd0e17"
+       ]
+      ],
+      [
+       [
+        "tk:d6a7ceb9b049797c"
+       ],
+       [
+        "tk:b43e9ce61cdab6ac"
+       ]
+      ],
+      [
+       [
+        "tk:73c98ad7ad5462ad",
+        "pa:cc14347253a186a3",
+        "pf:1c5fbd3ca67fc8cc"
+       ]
+      ],
+      [
+       [
+        "tk:53ff1fe84d617832"
+       ],
+       [
+        "tk:34b912ef2299f75d"
+       ]
+      ],
+      [
+       [
+        "tk:828cc053c5f3660e",
+        "pa:6937a6a28f68a416",
+        "pf:e1495ce9482dbb6e"
+       ],
+       [
+        "tk:dcd6f499db9e4b1a",
+        "pa:5789418cfcbd3aa3",
+        "pf:51c8eaa54d60c254"
+       ]
+      ],
+      [
+       [
+        "tk:773e719e67cff2ee"
+       ],
+       [
+        "tk:219946f3901a0424"
+       ]
+      ],
+      [
+       [
+        "tk:1850c148557abf3e"
+       ]
+      ],
+      [
+       [
+        "tk:80134488a7926ce1",
+        "pa:19dbf0e239865127",
+        "pf:dc4a4eb4368d3b82"
+       ]
+      ],
+      [
+       [
+        "tk:a6b9efd9eacf3e13"
+       ],
+       [
+        "tk:8f866d961230c563"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       null
+      ],
+      [
+       1
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w w w",
+       "w w w"
+      ],
+      [
+       "w w w",
+       "w w w"
+      ],
+      [
+       ""
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "?"
+      ],
+      [
+       "?"
+      ],
+      [
+       "?",
+       "?"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       10,
+       5
+      ],
+      [
+       0
+      ],
+      [
+       9,
+       6
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       9,
+       6
+      ],
+      [
+       4
+      ],
+      [
+       0
+      ],
+      [
+       8,
+       6
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-k-math-middle",
+   "grade": "K",
+   "subject": "math",
+   "time": "middle",
+   "slug": "lernstand-mathe-vorschule",
+   "plan": "plan-k-math",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "dek-oben-unten-links-rechts",
+     "unitSlug": "oben-unten-links-und-rechts-vorschule",
+     "lesson": 1,
+     "key": "K:position-words",
+     "title": "Auf, unter, neben",
+     "type": "K-064",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "dek-oben-unten-links-rechts",
+     "unitSlug": "oben-unten-links-und-rechts-vorschule",
+     "lesson": 4,
+     "key": "K:position-words#links-und-rechts",
+     "title": "Links und rechts",
+     "type": "K-065",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "dek-zaehlen-bis-10",
+     "unitSlug": "zaehlen-bis-10-vorschule",
+     "lesson": 2,
+     "key": "K:count-how-many#zaehlen-und-einkreisen",
+     "title": "Zählen und Einkreisen",
+     "type": "K-002",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "dek-zaehlen-bis-10",
+     "unitSlug": "zaehlen-bis-10-vorschule",
+     "lesson": 4,
+     "key": "K:subitize",
+     "title": "Wie viele auf einen Blick?",
+     "type": "K-018",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "dek-groessen-vergleichen",
+     "unitSlug": "gross-und-klein-lang-und-kurz-vorschule",
+     "lesson": 1,
+     "key": "K:compare-size-extremes",
+     "title": "Groß und klein",
+     "type": "K-032",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "dek-ziffern-bis-10",
+     "unitSlug": "zahlen-bis-10-kennen-vorschule",
+     "lesson": 1,
+     "key": "K:numeral-formation#ziffern-nachspuren",
+     "title": "Ziffern nachspuren",
+     "type": "K-237",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "b1d130e04ad6759e",
+       "2132a3d706dfe8bd"
+      ],
+      [
+       "4258dd7a06ad3080",
+       "b73e4349ce61682b"
+      ],
+      [
+       "3d538cba8cf70747",
+       "259f7792a4f97a81"
+      ],
+      [
+       "a78d89dc6d3533e3",
+       "ec2182e6054e3681"
+      ],
+      [
+       "f847765b91234f6e"
+      ],
+      [
+       "fe3ac740cffff7d9",
+       "37a921da080bff0c"
+      ]
+     ],
+     "tasks": [
+      [
+       "1f85ccef954df79c",
+       "f8e825a6e531568b"
+      ],
+      [
+       "52e65722d0217f62",
+       "da8ddad68e108695"
+      ],
+      [
+       "9beeff0a68983cd1",
+       "e9805f087fbee66f"
+      ],
+      [
+       "0f4d27878f8b1444",
+       "358f3bf2f7d1eacb"
+      ],
+      [
+       "fa39a3b57c2e3a8e"
+      ],
+      [
+       "50482c3de08ab45a",
+       "259fd1993f822f10"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:0d317ec2c4784d07",
+        "tk:71c8d7e228f49f75",
+        "pa:d4d3efda553db775",
+        "pf:c993679bb8568061"
+       ],
+       [
+        "wa:a0842f6d22fd3751",
+        "tk:680d32fda357b1d3",
+        "pa:c15f4afe37dedde4",
+        "pf:cd71885d8b11e2ce"
+       ]
+      ],
+      [
+       [
+        "wa:386f66457facc6fc",
+        "tk:6a5ffbd6e428aad1",
+        "pa:c553b0b071e37d29"
+       ],
+       [
+        "wa:b72222e0549a34de",
+        "tk:4a67ee38a36d43b0",
+        "pa:b8ac15b12494f57d"
+       ]
+      ],
+      [
+       [
+        "tk:be62529924995f5c"
+       ],
+       [
+        "tk:3f3d08fb201b0c9a"
+       ]
+      ],
+      [
+       [
+        "tk:e04c73d48d805c99"
+       ],
+       [
+        "tk:256d29ebee6defb8"
+       ]
+      ],
+      [
+       [
+        "tk:ab65dcc6fad63d98",
+        "pa:0a5f336a9d34c5fe",
+        "pf:b36f38d253e621d2"
+       ]
+      ],
+      [
+       [],
+       []
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w w w",
+       "w w w"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "w w w",
+       "w w w"
+      ],
+      [
+       "w w w",
+       "w w w"
+      ],
+      [
+       ""
+      ],
+      [
+       "?",
+       "?"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       9,
+       6
+      ],
+      [
+       9,
+       6
+      ],
+      [
+       0
+      ],
+      [
+       5,
+       2
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "d0cae1ca5a478824",
+       "51f9f07cbb05d9e0"
+      ],
+      [
+       "0a16294d803147b0",
+       "bcdb459f1cce62d5"
+      ],
+      [
+       "7dc07f48d17513be",
+       "b1270ad3bd365d1d"
+      ],
+      [
+       "6fd731f3a5594d7e",
+       "2f4ea2e7b43c1ca9"
+      ],
+      [
+       "0ffabbd0624e9c97"
+      ],
+      [
+       "f97453607ad8f394",
+       "380c93fcc647897e"
+      ]
+     ],
+     "tasks": [
+      [
+       "c7aa05994d5e738c",
+       "85f52d8901107ff3"
+      ],
+      [
+       "30b24d5dc64dec6c",
+       "1c32baba22490fc7"
+      ],
+      [
+       "907f06a43620bdf8",
+       "792e251d6299a233"
+      ],
+      [
+       "c7725e696c0104ff",
+       "291f27b18b30ef01"
+      ],
+      [
+       "88604f934a63e1f2"
+      ],
+      [
+       "54a45f9c873f6337",
+       "fd56b0ddde1f8ba8"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:0326b5a26aa07519",
+        "tk:487f7232eb60fec8",
+        "pa:a11b7a1f87481a74",
+        "pf:c3d751772aa7e9b0"
+       ],
+       [
+        "wa:2bd48853fc6f74f0",
+        "tk:c8e9da141ff981e7",
+        "pa:8da86aa2cce8f26b",
+        "pf:c69fc5679050e95b"
+       ]
+      ],
+      [
+       [
+        "wa:d08434e6dad3561c",
+        "tk:402b85871d5e0775",
+        "pa:ad19117fc09676cf"
+       ],
+       [
+        "wa:21c2ef04d720d5e6",
+        "tk:fc198a5f1bf04813",
+        "pa:69ab72db83fff950"
+       ]
+      ],
+      [
+       [
+        "tk:8c708efff86e3903"
+       ],
+       [
+        "tk:8789697a3d83c945"
+       ]
+      ],
+      [
+       [
+        "tk:d8a5c0c161c70338"
+       ],
+       [
+        "tk:4ab264f61ec034b9"
+       ]
+      ],
+      [
+       [
+        "tk:8532ccf3cc37ac29",
+        "pa:d2e552a193d03cc8",
+        "pf:a0572cee4f32bd04"
+       ]
+      ],
+      [
+       [],
+       []
+      ]
+     ],
+     "pos": [
+      [
+       3,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w w w",
+       "w w w"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "w w w",
+       "w w w"
+      ],
+      [
+       "w w w",
+       "w w w"
+      ],
+      [
+       ""
+      ],
+      [
+       "?",
+       "?"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       10,
+       7
+      ],
+      [
+       9,
+       6
+      ],
+      [
+       0
+      ],
+      [
+       6,
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-k-math-beginning",
+   "grade": "K",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "lernstand-mathe-vorschule",
+   "plan": "plan-k-math",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "dek-oben-unten-links-rechts",
+     "unitSlug": "oben-unten-links-und-rechts-vorschule",
+     "lesson": 2,
+     "key": "K:position-words#oben-mitte-unten",
+     "title": "Oben, Mitte, unten",
+     "type": "K-066",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "dek-oben-unten-links-rechts",
+     "unitSlug": "oben-unten-links-und-rechts-vorschule",
+     "lesson": 3,
+     "key": "K:position-words#innen-und-aussen",
+     "title": "Innen und außen",
+     "type": "K-067",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "slot": 4,
+     "unit": "dek-zaehlen-bis-10",
+     "unitSlug": "zaehlen-bis-10-vorschule",
+     "lesson": 2,
+     "key": "K:count-how-many#zaehlen-und-einkreisen",
+     "title": "Zählen und Einkreisen",
+     "type": "K-002",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 5,
+     "unit": "dek-groessen-vergleichen",
+     "unitSlug": "gross-und-klein-lang-und-kurz-vorschule",
+     "lesson": 1,
+     "key": "K:compare-size-extremes",
+     "title": "Groß und klein",
+     "type": "K-032",
+     "tasks": 1
+    }
+   ],
+   "notBuilt": [
+    {
+     "slot": 3,
+     "unit": "dek-oben-unten-links-rechts",
+     "lesson": 4,
+     "key": "K:position-words#links-und-rechts",
+     "title": "Links und rechts"
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "408a0f878404a698"
+      ],
+      [
+       "d7fa384fa46e1d17"
+      ],
+      [
+       "45e7e4e0a05491eb",
+       "2763cc0dd652cb6f"
+      ],
+      [
+       "2f87229d1ff96275"
+      ]
+     ],
+     "tasks": [
+      [
+       "09950e4ab13a6590"
+      ],
+      [
+       "30be93c436e133b8"
+      ],
+      [
+       "e306abbb781f0cf2",
+       "640e92aa0d52c788"
+      ],
+      [
+       "f0368ea585f19585"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:777f166fb02d1570",
+        "tk:f3b7c9a7cb1a7713",
+        "pa:5bd7f19b2768280e",
+        "pf:e223e7691176f176"
+       ]
+      ],
+      [
+       [
+        "wa:d47504d7ba3c453f",
+        "tk:3029846efb064942",
+        "pa:be773aa460a07ac3",
+        "pf:e82eb02f83ce7548"
+       ]
+      ],
+      [
+       [
+        "tk:7aced3b35d7b9620"
+       ],
+       [
+        "tk:21a4420cb051d0dc"
+       ]
+      ],
+      [
+       [
+        "tk:7f4abbb8b765a9de",
+        "pa:134c1a8d9ee289c2",
+        "pf:ec9b37c6e7bcc0a4"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "w w w",
+       "w w w"
+      ],
+      [
+       ""
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       5,
+       4
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "58e3f9e0925caa9a"
+      ],
+      [
+       "5ce753029c91d40e"
+      ],
+      [
+       "4b0398e694c04490",
+       "350b9503cc33a63e"
+      ],
+      [
+       "20176e8a5c7fd6ac"
+      ]
+     ],
+     "tasks": [
+      [
+       "26439d45652f7223"
+      ],
+      [
+       "a744e9b1c8151805"
+      ],
+      [
+       "e3f9e33a924e0c40",
+       "6324f63b21d4d748"
+      ],
+      [
+       "6e245f7c92b6f2a4"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:b882f11bc596e07a",
+        "tk:6b7e3ca4276c246e",
+        "pa:478f4672eda35557",
+        "pf:266f33c084902a0b"
+       ]
+      ],
+      [
+       [
+        "wa:304faf6f0f4a6c3a",
+        "tk:3199eab7bfa0282e",
+        "pa:2329acdf1987e882",
+        "pf:8a33bcb52382f469"
+       ]
+      ],
+      [
+       [
+        "tk:18cda6b78c3d4bcf"
+       ],
+       [
+        "tk:e54c142d75c4e7cf"
+       ]
+      ],
+      [
+       [
+        "tk:3552ba9493c05dae",
+        "pa:671e136107c99226",
+        "pf:6a36e8c1b074f52f"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "w w w",
+       "w w w"
+      ],
+      [
+       ""
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       4,
+       3
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-k-literacy-end",
+   "grade": "K",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "lernstand-deutsch-vorschule",
+   "plan": "plan-k-literacy",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "dek-ich-du-wir",
+     "unitSlug": "ich-du-wir-ankommen-und-miteinander-sprechen-vorschule",
+     "lesson": 2,
+     "key": "K:write-my-name",
+     "title": "Mein Name: Buchstaben, die mir gehören",
+     "type": "K-921",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "dek-stift-und-schwung",
+     "unitSlug": "stift-und-schwung-striche-zacken-und-wellen-vorschule",
+     "lesson": 2,
+     "key": "K:pre-writing-strokes#striche-runter-quer-schraeg",
+     "title": "Runter, quer und schräg: gerade Striche",
+     "type": "K-385",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "dek-lauschen-und-reimen",
+     "unitSlug": "lauschen-und-reimen-vorschule",
+     "lesson": 1,
+     "key": "K:listening-to-noises",
+     "title": "Was hörst du? Geräusche erkennen",
+     "type": "K-903",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "dek-woerter-sammeln-und-sortieren",
+     "unitSlug": "woerter-sammeln-und-sortieren-vorschule",
+     "lesson": 1,
+     "key": "K:category-sort",
+     "title": "Was gehört in welche Kiste?",
+     "type": "K-042",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "dek-bilderbuch-und-geschichten",
+     "unitSlug": "bilderbuecher-anschauen-und-geschichten-hoeren-vorschule",
+     "lesson": 1,
+     "key": "K:book-parts",
+     "title": "Ein Buch von vorn bis hinten: Titelbild und Rückseite",
+     "type": "K-925",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "dek-kreise-schleifen-formen",
+     "unitSlug": "kreise-schleifen-und-formen-vorschule",
+     "lesson": 2,
+     "key": "K:pre-writing-strokes#schleifen-und-spiralen",
+     "title": "Schleifen und Spiralen",
+     "type": "K-246",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "slot": 7,
+     "unit": "dek-saetze-woerter-silben",
+     "unitSlug": "saetze-woerter-und-silben-vorschule",
+     "lesson": 4,
+     "key": "K:count-syllables#silben-klatschen",
+     "title": "Silben klatschen und zählen",
+     "type": "K-233",
+     "tasks": 3
+    },
+    {
+     "part": 8,
+     "slot": 8,
+     "unit": "dek-erzaehlen-und-zuhoeren",
+     "unitSlug": "erzaehlen-fragen-und-zuhoeren-vorschule",
+     "lesson": 2,
+     "key": "K:describe-and-say-more",
+     "title": "Ich zeige und erzähle",
+     "type": "K-928",
+     "tasks": 2
+    },
+    {
+     "part": 9,
+     "slot": 9,
+     "unit": "dek-anlaute-und-laute",
+     "unitSlug": "anlaute-und-laute-hoeren-vorschule",
+     "lesson": 5,
+     "key": "K:onset-rime-blend",
+     "title": "Robotersprache: Anlaut und Rest verbinden",
+     "type": "K-908",
+     "tasks": 2
+    },
+    {
+     "part": 10,
+     "slot": 10,
+     "unit": "dek-genau-gesagt",
+     "unitSlug": "genau-gesagt-woerter-und-saetze-vorschule",
+     "lesson": 2,
+     "key": "K:place-words",
+     "title": "Wo ist die Katze? Auf, unter, neben, in",
+     "type": "K-548",
+     "tasks": 2
+    },
+    {
+     "part": 11,
+     "slot": 11,
+     "unit": "dek-maerchen-und-puppenspiel",
+     "unitSlug": "maerchen-reime-und-puppenspiel-vorschule",
+     "lesson": 3,
+     "key": "K:predict-and-find-clues",
+     "title": "Was passiert wohl? Vermuten und Hinweise finden",
+     "type": "K-940",
+     "tasks": 2
+    },
+    {
+     "part": 12,
+     "slot": 12,
+     "unit": "dek-vom-schwung-zum-buchstaben",
+     "unitSlug": "vom-schwung-zum-buchstaben-vorschule",
+     "lesson": 3,
+     "key": "K:letter-identification",
+     "title": "Buchstaben entdecken: Finde den gleichen",
+     "type": "K-229",
+     "tasks": 2
+    },
+    {
+     "part": 13,
+     "slot": 13,
+     "unit": "dek-sachbuch-und-medien",
+     "unitSlug": "sachbilderbuecher-und-medien-vorschule",
+     "lesson": 3,
+     "key": "K:numbered-steps-how-to",
+     "title": "Schritt für Schritt: eine Bildanleitung",
+     "type": "K-947",
+     "tasks": 2
+    },
+    {
+     "part": 14,
+     "slot": 14,
+     "unit": "dek-unser-buch",
+     "unitSlug": "unser-buch-zum-abschied-vorschule",
+     "lesson": 3,
+     "key": "K:small-moment-draw-write",
+     "title": "Das habe ich erlebt: malen und erzählen",
+     "type": "K-920",
+     "tasks": 1
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 8,
+     "cards": [
+      [
+       "328a38b08f2ad759",
+       "2356dbc43dce378d"
+      ],
+      [
+       "14fb4c90b90da830",
+       "bebbfca3ddad7050"
+      ],
+      [
+       "771e505d4b1fa39c",
+       "309777c0b2a2bdc3"
+      ],
+      [
+       "1193d241f453f0ed",
+       "1171651df7528c68"
+      ],
+      [
+       "10e4534f02bd7816",
+       "3616dab36f2a21b5"
+      ],
+      [
+       "41c8dc6c8d64d61b",
+       "1c78e4b3b52ccdd4"
+      ],
+      [
+       "28eb3962f375725b",
+       "067b2135684055a3",
+       "755ec18182a25ed4"
+      ],
+      [
+       "ec0aadde4de8605d",
+       "98d8b75e17d274da"
+      ],
+      [
+       "f08bf521424c0727",
+       "f81bbde84dc62b64"
+      ],
+      [
+       "d5123035f78619b8",
+       "eec05c9c613ffe1e"
+      ],
+      [
+       "2753bbb7ea74e47c",
+       "e5faf0ea322ba152"
+      ],
+      [
+       "6832e885119b4619",
+       "e37c706dd65b98a8"
+      ],
+      [
+       "5f5945d994f8895a",
+       "fd12d21acac65094"
+      ],
+      [
+       "11dc5b31861ba37f"
+      ]
+     ],
+     "tasks": [
+      [
+       "b3cb02210a06daf6",
+       "d7ae088f4790cea4"
+      ],
+      [
+       "9a4d115ceab12287",
+       "2e7319b7a4dddfa3"
+      ],
+      [
+       "1adc3530806df97b",
+       "8b9cacc0aedc2c11"
+      ],
+      [
+       "2f5a98a98ee4c4ac",
+       "42cf2c0c5b77a126"
+      ],
+      [
+       "784a9d99508376e8",
+       "7833401abff0b76e"
+      ],
+      [
+       "53ab75470369502d",
+       "661f7fd2b1fc3ee7"
+      ],
+      [
+       "884f799472ae104e",
+       "a4f23e85141e2e6f",
+       "071f18d639ac6bea"
+      ],
+      [
+       "48905b1f731d2e63",
+       "c612a804959eb407"
+      ],
+      [
+       "704011d8999e8751",
+       "a30cc7c871e1ed1b"
+      ],
+      [
+       "6576cc97cfe99a2c",
+       "76eac5e5f00835cf"
+      ],
+      [
+       "9025b78350687ec6",
+       "42ae2520e96265de"
+      ],
+      [
+       "bf6e65cb1c3e6741",
+       "590ea4d4e53731a1"
+      ],
+      [
+       "390016d62e035341",
+       "723dc395f83acdd9"
+      ],
+      [
+       "c2adaf78fc42b84e"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:7893142d65db04ea"
+       ],
+       [
+        "tk:c98a66e5f763c48e"
+       ]
+      ],
+      [
+       [
+        "wa:47f53c55dd5a5a3d",
+        "tk:4ff4bc4f4c1cd9c5"
+       ],
+       [
+        "wa:d881d318044afd22",
+        "tk:a2570386915d5c22",
+        "sa:a78c0c1efdf65053"
+       ]
+      ],
+      [
+       [
+        "wa:9b20eddfa07228da",
+        "tk:58a04e914150e3bf",
+        "pa:84efaef023c90851",
+        "pf:916f335a753c8667"
+       ],
+       [
+        "wa:423dc40d02aff815",
+        "tk:86bc27a35ca0c344",
+        "pa:0ddd5a2b873bb00d",
+        "pf:31897cf9253fba3b"
+       ]
+      ],
+      [
+       [
+        "tk:fd744e50a7cf1e0e",
+        "pa:e4ffd96aa05ce406",
+        "pf:74635bd88251f888"
+       ],
+       [
+        "tk:2abbc0ae3d8e50b4",
+        "pa:768dcd6a0e012124",
+        "pf:46d7fa6592e30566"
+       ]
+      ],
+      [
+       [
+        "wa:0203794d05409057",
+        "tk:4b8afcb0ed800205"
+       ],
+       [
+        "wa:bc8b457aafd311f7",
+        "tk:abb9e71aee6588db"
+       ]
+      ],
+      [
+       [
+        "wa:53e78463957e9927",
+        "tk:799c3cf66b84372d"
+       ],
+       [
+        "wa:f76cc515bb131cb4",
+        "tk:533cf350537916fc"
+       ]
+      ],
+      [
+       [
+        "tk:106a4cb5c8c7e07a"
+       ],
+       [
+        "tk:510922b59297c686"
+       ],
+       [
+        "tk:e1691254c8d60aae"
+       ]
+      ],
+      [
+       [
+        "wa:60c727fc56cd7dc4",
+        "tk:8a0fd8c8bda675f6",
+        "pa:7222cffb84e77f96",
+        "pf:419f70e055774683"
+       ],
+       [
+        "wa:f90bcac1f756cf85",
+        "tk:b7ab73b83ff26826",
+        "pa:c1fcde17b2f527a9",
+        "pf:a5bd5e4c4ce4e76a"
+       ]
+      ],
+      [
+       [
+        "wa:13d5b58abc7df1d5",
+        "tk:abbbf16e69c29c55",
+        "pa:b70ddf3479321532",
+        "pf:4556488133830485"
+       ],
+       [
+        "wa:b9e7c76719af98d9",
+        "tk:26d05e282a3bb0ba",
+        "pa:b79d17217b27c2eb",
+        "pf:b44bd692593ec582"
+       ]
+      ],
+      [
+       [
+        "wa:424c3ad703d8c462",
+        "tk:7babf151d2ada5fa",
+        "pa:05b16941415572b0"
+       ],
+       [
+        "wa:32631f6a6d0307a4",
+        "tk:33090429a60a03df",
+        "pa:656ccb63a875a541"
+       ]
+      ],
+      [
+       [
+        "wa:33a694506df46312",
+        "tk:8c6040ec10766755",
+        "pa:b5156850fdf2e893",
+        "pf:5d1c051c8fe0fd3a"
+       ],
+       [
+        "wa:81159b8d1ea6f9bd",
+        "tk:f5687f8e4497a76c",
+        "pa:e06a29787f90d60b",
+        "pf:64dbc46c01eb3215"
+       ]
+      ],
+      [
+       [
+        "tk:66197405ebba1627"
+       ],
+       [
+        "tk:04d918704cbf2597"
+       ]
+      ],
+      [
+       [
+        "wa:b86c02819d0797ec",
+        "tk:303bfc734e7830fd",
+        "sa:2c1bf973cfd3f77e",
+        "pa:1774b3555cec9644",
+        "pf:71edd7eda953f34b"
+       ],
+       [
+        "wa:16d90f340ff24052",
+        "tk:eddba03fe3eda66e",
+        "sa:74f276ab4271b9b5",
+        "pa:77b99df5328e949f",
+        "pf:b69edb080ebce96c"
+       ]
+      ],
+      [
+       [
+        "wa:8e298e79cf177af8",
+        "tk:1d4878051f2e9592",
+        "pa:fcc0a1d2d41e7e2e",
+        "pf:aef2f99a98d7250e"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       3,
+       8
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 3",
+       "choose 3"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       3,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 8,
+     "cards": [
+      [
+       "2f69a143bac3cd09",
+       "a7e7d615ec999ccf"
+      ],
+      [
+       "f559bff18eda1282",
+       "b733c7040ce51bd9"
+      ],
+      [
+       "d3b12df8b8be53a8",
+       "678834e96f7739e6"
+      ],
+      [
+       "04eb67b94cc7a403",
+       "78dc66667c92f64e"
+      ],
+      [
+       "4dd5cda162f25208",
+       "bd4f125736244336"
+      ],
+      [
+       "82d67bf6469aa29c",
+       "a996ed14fc61fca4"
+      ],
+      [
+       "5716967c359a0508",
+       "3920dbfffc1a64ae",
+       "00e621ad37957012"
+      ],
+      [
+       "23fa2bd1cfca6e32",
+       "f0f77cfe466fce43"
+      ],
+      [
+       "db1a74ccf9cbfe55",
+       "0e30db6a414e997b"
+      ],
+      [
+       "74d5c510122f222a",
+       "82cb7d0ee8efc1eb"
+      ],
+      [
+       "d6ddabfc10a3ceeb",
+       "92c86bd46a00f054"
+      ],
+      [
+       "b97a90cf4c403a37",
+       "e4359ebd8c2412b8"
+      ],
+      [
+       "94a693b10c51dcab",
+       "6683281ed2421d2e"
+      ],
+      [
+       "799901eb51dc1f87"
+      ]
+     ],
+     "tasks": [
+      [
+       "bedb3abf17213b06",
+       "a0ce880ae1f2f828"
+      ],
+      [
+       "bcf0c26070e120f9",
+       "70c499f1cf56ae9a"
+      ],
+      [
+       "c89ec5b5aae1ca5f",
+       "422cc2174db01c5a"
+      ],
+      [
+       "cf231ee2819a07c2",
+       "07f38c9a078a8358"
+      ],
+      [
+       "6cdc401268851abf",
+       "27e7ec097525a4ad"
+      ],
+      [
+       "5f6a9b2caa3d63c0",
+       "59f1c8c798ca7bfd"
+      ],
+      [
+       "b44dc4f4cc03dfb4",
+       "bd51eda2d7d0c703",
+       "0f516ef6e935fa6b"
+      ],
+      [
+       "459912775daff734",
+       "6c6e13af811887b8"
+      ],
+      [
+       "b8352ed15c3f3882",
+       "560d6176abb158a9"
+      ],
+      [
+       "93d421a0703164d6",
+       "eca9d8e364b48319"
+      ],
+      [
+       "e5fd014e8ea8fbc9",
+       "0c067139cfa8e2ab"
+      ],
+      [
+       "f1f3f895b4169a17",
+       "ef7c954364e91dd9"
+      ],
+      [
+       "df8ff5b7650a1ca9",
+       "63b4363da2cf687f"
+      ],
+      [
+       "5fa54a9fa4793ee6"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:208a6d80835e272e"
+       ],
+       [
+        "tk:46c0794fd28b3772"
+       ]
+      ],
+      [
+       [
+        "wa:5a91b4339174284a",
+        "tk:0cd5f2c76759860f"
+       ],
+       [
+        "wa:3be0dc21121494e1",
+        "tk:fbd4d3bc6d206dde"
+       ]
+      ],
+      [
+       [
+        "wa:6f502ee55c3d867d",
+        "tk:c2e44cae834df850",
+        "pa:e9dc120baa2d7d20",
+        "pf:f273701ae9997f69"
+       ],
+       [
+        "wa:864317b47859ec98",
+        "tk:ee57dc6f8cc896e2",
+        "pa:e798c9b2ca574beb",
+        "pf:f3b6872431f57f0f"
+       ]
+      ],
+      [
+       [
+        "tk:8be4052743aa7a2b",
+        "pa:bd1a4bcb6a02de94",
+        "pf:24cb94c591b38204"
+       ],
+       [
+        "tk:f0355bbce96fb640",
+        "pa:674412f7ba385880",
+        "pf:122204d99da38864"
+       ]
+      ],
+      [
+       [
+        "wa:8935234b1d47bf60",
+        "tk:f91edc484f0f1ced"
+       ],
+       [
+        "wa:d99dfd8a581e919a",
+        "tk:418c7934f08f4f59"
+       ]
+      ],
+      [
+       [
+        "wa:6a1ae7b4490ff6f1",
+        "tk:c69b9766d96bb6bd"
+       ],
+       [
+        "wa:c9984fe281735168",
+        "tk:254e4635f471bef5"
+       ]
+      ],
+      [
+       [
+        "tk:1020bbf03d1ca605"
+       ],
+       [
+        "tk:6904229d1f6f6f10"
+       ],
+       [
+        "tk:0045ed4042c2980f"
+       ]
+      ],
+      [
+       [
+        "wa:5322c8a36b10db0e",
+        "tk:15fa4c37a667eaba",
+        "pa:df76736fc6ca4649",
+        "pf:be7d0f48fb7e71de"
+       ],
+       [
+        "wa:0b6e52a8c0c15f18",
+        "tk:20bc55229b503566",
+        "pa:6f761129e83d5a03",
+        "pf:36dd498530bc5e1c"
+       ]
+      ],
+      [
+       [
+        "wa:0741ad618b2ae425",
+        "tk:c7cc65b04b9dbf13",
+        "pa:39a8c1889e41500f",
+        "pf:b2a14aef5c65b4ef"
+       ],
+       [
+        "wa:d070e3b5fbbd9e04",
+        "tk:8b9513589d06642c",
+        "pa:1e5d6d21a0b8c4ed",
+        "pf:dc5439bec4d53fb6"
+       ]
+      ],
+      [
+       [
+        "wa:7dbedc81a5625439",
+        "tk:dcecd63c63c0f6b7",
+        "pa:de33e8fc2f48814c"
+       ],
+       [
+        "wa:ad0e594a1c1906cf",
+        "tk:2dfed5cb6765072c",
+        "pa:633fa1fe7aeec643"
+       ]
+      ],
+      [
+       [
+        "wa:ab2314f30e6862b3",
+        "tk:4b1b96f1a1dc6b89",
+        "pa:ae34ebd972f9d361",
+        "pf:83bba26a1b721da2"
+       ],
+       [
+        "wa:e6d8ac9157e9f7c9",
+        "tk:fc132a7606bee0bc",
+        "pa:d0129ecd8b0445de",
+        "pf:77b1e2e24bdf79ed"
+       ]
+      ],
+      [
+       [
+        "tk:c3b4f84d99ca4bab"
+       ],
+       [
+        "tk:48ee8300ff9faedc"
+       ]
+      ],
+      [
+       [
+        "wa:3ef2f43371faf478",
+        "tk:147eab93b17c1b18",
+        "sa:a282db07aa7d2d89",
+        "pa:c8601ce9c46691df",
+        "pf:d40f17f2279d1bed"
+       ],
+       [
+        "wa:44368f13624bd731",
+        "tk:d11e9a4a3faa3713",
+        "sa:a32ae9b77de0dd50",
+        "pa:53dc3d7dbb2aa51d",
+        "pf:326e316853866c86"
+       ]
+      ],
+      [
+       [
+        "wa:56e228f756cb9380",
+        "tk:63dcfea13b66d9de",
+        "pa:0d17a057cfaec010",
+        "pf:406cc67b2430ffa4"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 3",
+       "choose 3"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       1,
+       2
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-k-literacy-middle",
+   "grade": "K",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "lernstand-deutsch-vorschule",
+   "plan": "plan-k-literacy",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "dek-ich-du-wir",
+     "unitSlug": "ich-du-wir-ankommen-und-miteinander-sprechen-vorschule",
+     "lesson": 2,
+     "key": "K:write-my-name",
+     "title": "Mein Name: Buchstaben, die mir gehören",
+     "type": "K-921",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "dek-stift-und-schwung",
+     "unitSlug": "stift-und-schwung-striche-zacken-und-wellen-vorschule",
+     "lesson": 2,
+     "key": "K:pre-writing-strokes#striche-runter-quer-schraeg",
+     "title": "Runter, quer und schräg: gerade Striche",
+     "type": "K-385",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "dek-lauschen-und-reimen",
+     "unitSlug": "lauschen-und-reimen-vorschule",
+     "lesson": 1,
+     "key": "K:listening-to-noises",
+     "title": "Was hörst du? Geräusche erkennen",
+     "type": "K-903",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "dek-woerter-sammeln-und-sortieren",
+     "unitSlug": "woerter-sammeln-und-sortieren-vorschule",
+     "lesson": 1,
+     "key": "K:category-sort",
+     "title": "Was gehört in welche Kiste?",
+     "type": "K-042",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "dek-bilderbuch-und-geschichten",
+     "unitSlug": "bilderbuecher-anschauen-und-geschichten-hoeren-vorschule",
+     "lesson": 2,
+     "key": "K:left-to-right",
+     "title": "Von links nach rechts, von oben nach unten",
+     "type": "K-917",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "dek-kreise-schleifen-formen",
+     "unitSlug": "kreise-schleifen-und-formen-vorschule",
+     "lesson": 3,
+     "key": "K:pre-writing-strokes#formen-nachspuren",
+     "title": "Kreis, Quadrat und Dreieck nachspuren",
+     "type": "K-386",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "slot": 7,
+     "unit": "dek-saetze-woerter-silben",
+     "unitSlug": "saetze-woerter-und-silben-vorschule",
+     "lesson": 4,
+     "key": "K:count-syllables#silben-klatschen",
+     "title": "Silben klatschen und zählen",
+     "type": "K-233",
+     "tasks": 3
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 5,
+     "cards": [
+      [
+       "f69697e50c53610b",
+       "b67244957f740998"
+      ],
+      [
+       "17f7e10af950b810",
+       "a11fd8071bc19e7e"
+      ],
+      [
+       "3e76c70098109de3",
+       "3fc1d04612283e4b"
+      ],
+      [
+       "23791c247b9846d5",
+       "b1435457f9e601d5"
+      ],
+      [
+       "a39a670699ca8c7d",
+       "4789782ce3561160"
+      ],
+      [
+       "cecc9deebbe04bfb",
+       "e63a9d04c73ddc8f"
+      ],
+      [
+       "c4b9588885a07882",
+       "bb03074b63c853ac",
+       "ed6a58d4e3035def"
+      ]
+     ],
+     "tasks": [
+      [
+       "a4a6887619806927",
+       "8f41c0d42ca05bce"
+      ],
+      [
+       "3a8430a0d297a675",
+       "f2d23babe5b7c9d2"
+      ],
+      [
+       "97891373eeeff7c7",
+       "c519b05cd36ddc52"
+      ],
+      [
+       "303bb44998e35b09",
+       "9497afde6a08083d"
+      ],
+      [
+       "1afbf728ad86bd87",
+       "d3e41c16ec498b94"
+      ],
+      [
+       "b41bd705b2cae8a5",
+       "942c140201645524"
+      ],
+      [
+       "786ab2d25554360a",
+       "83fe3defb4227962",
+       "1c5e54eba865e551"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:0f50fb18ba64f64b"
+       ],
+       [
+        "tk:90eede40ebf49699"
+       ]
+      ],
+      [
+       [
+        "wa:7f056ec10bda0946",
+        "tk:b8a26965905d8fe9"
+       ],
+       [
+        "wa:69c1aa6502717b79",
+        "tk:4244d2482edfe7ad"
+       ]
+      ],
+      [
+       [
+        "wa:1b4b8554ade9ea81",
+        "tk:7a5e2a0b035142fd",
+        "pa:9b4a81e38c3c15f8",
+        "pf:97269d2c753e776d"
+       ],
+       [
+        "wa:64cbd1312ac34f45",
+        "tk:0aac063e59513b07",
+        "pa:f1f3c5a43966ec06",
+        "pf:3f8c83d2a9451437"
+       ]
+      ],
+      [
+       [
+        "tk:4431c93a1029aa22",
+        "pa:34869dff2aa0097c",
+        "pf:dd13049de0c78117"
+       ],
+       [
+        "tk:0237f589c2b9dbe7",
+        "pa:6770e6f8337dcff7",
+        "pf:a8238266d15afe80"
+       ]
+      ],
+      [
+       [
+        "wa:254fced8516733ce",
+        "tk:54c2661daec3336a",
+        "pa:f83d1f53a7df575e"
+       ],
+       [
+        "wa:5c3f55a43d2f9365",
+        "tk:a8a68653ed8c339c",
+        "pa:7a443c308912fe59"
+       ]
+      ],
+      [
+       [
+        "wa:ce39b0e99f510079",
+        "tk:3dcbd7693d2ff516"
+       ],
+       [
+        "wa:1ffaa7f28dbe81b2",
+        "tk:54bfed36de0fdd69"
+       ]
+      ],
+      [
+       [
+        "tk:499fb5f213c72d27"
+       ],
+       [
+        "tk:90428cdb3f0dfa14"
+       ],
+       [
+        "tk:d7dfc4fb3dac0cde"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       3,
+       1
+      ]
+     ]
+    },
+    "B": {
+     "pages": 5,
+     "cards": [
+      [
+       "fcee5ab1c9e39af0",
+       "4a01306b7fcc5df1"
+      ],
+      [
+       "827990792247d21d",
+       "de277cd85bf0ebc5"
+      ],
+      [
+       "996500ad2db2809c",
+       "6e4206520b223a37"
+      ],
+      [
+       "78101ea178507d61",
+       "ab7a1b11de83593d"
+      ],
+      [
+       "1125a4a9ad31514b",
+       "89b30b5ec057c435"
+      ],
+      [
+       "fd95287d2c731007",
+       "906a1d624a01c2c8"
+      ],
+      [
+       "0a607fd1018495a9",
+       "45511b2eb7a1c8f7",
+       "7258ef2d1c99dd79"
+      ]
+     ],
+     "tasks": [
+      [
+       "a8bde5e2eba48f55",
+       "5d2b9a7f0a8f2dca"
+      ],
+      [
+       "340e0a2c7fcfb92c",
+       "ca7244ea6ccda802"
+      ],
+      [
+       "1c0b79aa6e7894a9",
+       "ba5af77e59cd0b05"
+      ],
+      [
+       "9275374b15fa457c",
+       "598c85578b1474cd"
+      ],
+      [
+       "9faee8905efd9d68",
+       "5cf2b0d7d3cf1a52"
+      ],
+      [
+       "ea97eb04de8f30ac",
+       "957c1650e834380a"
+      ],
+      [
+       "b1af80a4792e62ed",
+       "326c349144634433",
+       "b501f054dac121de"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:1299d8449291dde6"
+       ],
+       [
+        "tk:7570fd33500d4430"
+       ]
+      ],
+      [
+       [
+        "wa:d2fdef63f4ad190a",
+        "tk:b4dc333857d54aa8"
+       ],
+       [
+        "wa:dd9b2d669c018993",
+        "tk:aa8cde238f8b12bf"
+       ]
+      ],
+      [
+       [
+        "wa:da4207177e6c88af",
+        "tk:3f215b635f5f11ba",
+        "pa:4eb22e7498322e11",
+        "pf:38ffae538c2fe027"
+       ],
+       [
+        "wa:609fca37e8bdf15f",
+        "tk:ea2e47151ac48ab7",
+        "pa:16a34fe4052c0c24",
+        "pf:4c664ac0e50a0898"
+       ]
+      ],
+      [
+       [
+        "tk:4d283f2cbb71dd54",
+        "pa:fd477fd7822b0ba5",
+        "pf:28745427eb3ca456"
+       ],
+       [
+        "tk:01b67363e0c8e34c",
+        "pa:dc2fcac7fa71c307",
+        "pf:97b645e9e54ceaba"
+       ]
+      ],
+      [
+       [
+        "wa:523bc0da9757117a",
+        "tk:64ae26224f8e17b6",
+        "pa:8704f83eddd2b419"
+       ],
+       [
+        "wa:991542b280546360",
+        "tk:02d39e5a4e0c53db",
+        "pa:03267a23c2fb0173"
+       ]
+      ],
+      [
+       [
+        "wa:0d298fcbfefa8ae8",
+        "tk:60b470ac825f4cb1"
+       ],
+       [
+        "wa:129a1d0b0a969835",
+        "tk:ee11fc3b0685131f"
+       ]
+      ],
+      [
+       [
+        "tk:401825a60190feb1"
+       ],
+       [
+        "tk:fb8055a3a2dd24d1"
+       ],
+       [
+        "tk:33feae45b77c3616"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       1,
+       2
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-k-literacy-beginning",
+   "grade": "K",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "lernstand-deutsch-vorschule",
+   "plan": "plan-k-literacy",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "dek-ich-du-wir",
+     "unitSlug": "ich-du-wir-ankommen-und-miteinander-sprechen-vorschule",
+     "lesson": 3,
+     "key": "K:greet-ask-and-tell",
+     "title": "Hallo, ich heiße …: begrüßen, fragen, erzählen",
+     "type": "K-922",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "dek-stift-und-schwung",
+     "unitSlug": "stift-und-schwung-striche-zacken-und-wellen-vorschule",
+     "lesson": 4,
+     "key": "K:pre-writing-strokes#wellen-und-boegen",
+     "title": "Wellen und Bögen",
+     "type": "K-245",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "dek-lauschen-und-reimen",
+     "unitSlug": "lauschen-und-reimen-vorschule",
+     "lesson": 1,
+     "key": "K:listening-to-noises",
+     "title": "Was hörst du? Geräusche erkennen",
+     "type": "K-903",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "dek-lauschen-und-reimen",
+     "unitSlug": "lauschen-und-reimen-vorschule",
+     "lesson": 2,
+     "key": "K:same-or-different-words",
+     "title": "Gleich oder anders? Wörter genau hören",
+     "type": "K-914",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "dek-lauschen-und-reimen",
+     "unitSlug": "lauschen-und-reimen-vorschule",
+     "lesson": 4,
+     "key": "K:rhyme#reimpaare-finden",
+     "title": "Reimpaare finden",
+     "type": "K-232",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "f700898d4d373679",
+       "124d4eca1db3fb0c"
+      ],
+      [
+       "3c7619d164ef0aeb",
+       "1a107a6d3a4c1a4c"
+      ],
+      [
+       "526fdba9040124a2",
+       "f8525c101c3f7843"
+      ],
+      [
+       "0c83b9149b1dd5e9",
+       "2e449e895994a7fa"
+      ],
+      [
+       "ea268faf8013d7a3",
+       "19b7265e2184311f"
+      ]
+     ],
+     "tasks": [
+      [
+       "1ccea2e9da1e6ef8",
+       "0a1409ff0d27d16f"
+      ],
+      [
+       "924829297ae8d667",
+       "56efd8f823cab6b6"
+      ],
+      [
+       "6e6283d6948fa40c",
+       "6cacf59d01af3ef0"
+      ],
+      [
+       "d8074fcffd68cbf3",
+       "b7135f399c6b7f92"
+      ],
+      [
+       "b7cc328af119b09f",
+       "8382fb13c79a3687"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:f46a8bb70ad52ad4",
+        "tk:28a011931dab14a3",
+        "pa:7bf2d256d288e098"
+       ],
+       [
+        "wa:dd60007cb74668ce",
+        "tk:2a3c48663ca82f3c",
+        "pa:7c7d110413e6748f"
+       ]
+      ],
+      [
+       [
+        "wa:e781fe7e4c72d1fc",
+        "tk:89373dd6edf6f470"
+       ],
+       [
+        "wa:4445bd33900a71ed",
+        "tk:7e82e6c31bfc8eca"
+       ]
+      ],
+      [
+       [
+        "wa:854a9ff55f195f88",
+        "tk:81d6b9c12466d1c7",
+        "pa:39726ab32e8c12ef",
+        "pf:7c9725ce7e57a584"
+       ],
+       [
+        "wa:1e3394db1be91d9d",
+        "tk:38b74bcea8813151",
+        "pa:e3d248ca4273d189",
+        "pf:07709677601af47a"
+       ]
+      ],
+      [
+       [
+        "wa:7b02accf2f2bc145",
+        "tk:bd41210a2cf1df71"
+       ],
+       [
+        "wa:519b57834338e331",
+        "tk:1f8ec990de367b5f"
+       ]
+      ],
+      [
+       [
+        "wa:a217671a31a78135",
+        "tk:6adea950b1f470cd",
+        "pa:a5b646fe9558f29f",
+        "pf:6604c4877fc930b5"
+       ],
+       [
+        "wa:19d25219df71398d",
+        "tk:ab35d924d74c0217",
+        "pa:678b798bfd974da9",
+        "pf:e9a5e92c452a83ab"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "eaafb5fd083743f8",
+       "ce9717fd4795ad8a"
+      ],
+      [
+       "693e0ae67cc04f08",
+       "3127262029fed9d2"
+      ],
+      [
+       "b64facb7f7cfb243",
+       "ccc90b4d47c1c651"
+      ],
+      [
+       "0a4cf79ff937535e",
+       "ae492a4b3047569f"
+      ],
+      [
+       "bd3c5f664ac34d63",
+       "518c220c6e76c839"
+      ]
+     ],
+     "tasks": [
+      [
+       "f3c85af3228bee25",
+       "58e2677e46eb6a44"
+      ],
+      [
+       "3e26ee539b16ea6f",
+       "a2fd5d5219862700"
+      ],
+      [
+       "3407c20d250d3635",
+       "a2a02862fec2abb3"
+      ],
+      [
+       "88bbd81f192f1644",
+       "d16d29c306bd62a7"
+      ],
+      [
+       "4ed013b04098b7ae",
+       "19bff17ef7967c6a"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:179fade5302f47ca",
+        "tk:0068e5e80ca42232",
+        "pa:df4fbf34c3595022"
+       ],
+       [
+        "wa:75fd0e1d840072c8",
+        "tk:97dbb8d3b5d19fc2",
+        "pa:a5f23b28b68d0f25"
+       ]
+      ],
+      [
+       [
+        "wa:e8221ee1a61c55c2",
+        "tk:cc47d336bbd00f74"
+       ],
+       [
+        "wa:f56c771a9c855b14",
+        "tk:c7ac8b555118c867"
+       ]
+      ],
+      [
+       [
+        "wa:335b8d1d6b47b8e6",
+        "tk:99453fe83dbfac8f",
+        "pa:fd04591f235941cc",
+        "pf:a59f6f9e37e36402"
+       ],
+       [
+        "wa:2c55942f9ccb6f5d",
+        "tk:dc5974d09f3e927d",
+        "pa:5cafc81907b204ba",
+        "pf:75de956a333a163c"
+       ]
+      ],
+      [
+       [
+        "wa:b4e54c7392308c1a",
+        "tk:3e3e242e511c4df4"
+       ],
+       [
+        "wa:a647a9c2896dca97",
+        "tk:0c22c97af0d19142"
+       ]
+      ],
+      [
+       [
+        "wa:4f79dec12fb95993",
+        "tk:18fe298b4c5f1160",
+        "pa:f7dc4b108ee23aa1",
+        "pf:858803a3779e7c0e"
+       ],
+       [
+        "wa:14b6cf861c867b25",
+        "tk:f65bd47956b5e8ac",
+        "pa:b65a19480db0b990",
+        "pf:1d98fb0be7c13b87"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "year-1-math-end",
    "grade": "1",
    "subject": "math",
@@ -93,11 +3514,11 @@
      "slot": 8,
      "unit": "g1-shapes-measuring-graphs",
      "unitSlug": "formen-messen-und-diagramme-klasse-1",
-     "lesson": 5,
-     "key": "1:measure-length-units",
-     "title": "Längen mit Kästchen messen",
-     "type": "G1-139",
-     "tasks": 1
+     "lesson": 9,
+     "key": "K:position-words#teach-position-words",
+     "title": "Auf, unter, neben, links und rechts",
+     "type": "K-064",
+     "tasks": 2
     }
    ],
    "forms": {
@@ -131,7 +3552,8 @@
        "12a2cce8ac7ab416"
       ],
       [
-       "c8a66c77cbcce8fb"
+       "53f2abd69feb206c",
+       "bebf9c606313fa41"
       ]
      ],
      "tasks": [
@@ -162,7 +3584,8 @@
        "8f27dc8de30f6ba5"
       ],
       [
-       "5bc3c6d4b37f41e2"
+       "9f9cda63b985506f",
+       "ffda52425a53fee8"
       ]
      ],
      "more": [
@@ -218,7 +3641,16 @@
       ],
       [
        [
-        "tk:1c8fb86af82e924d"
+        "wa:e3ea067a3bc4e7e4",
+        "tk:cb7ae3c935e1af66",
+        "pa:019b609abc6be228",
+        "pf:60fd208425fd347d"
+       ],
+       [
+        "wa:d6b62bcf7b6cede1",
+        "tk:b6b096b49f67d288",
+        "pa:6eaccc8665465df6",
+        "pf:e786c9f69c54053a"
        ]
       ]
      ],
@@ -250,7 +3682,8 @@
        null
       ],
       [
-       null
+       3,
+       2
       ]
      ],
      "kinds": [
@@ -281,7 +3714,8 @@
        "write 1"
       ],
       [
-       "?"
+       "w w w",
+       "w w w"
       ]
      ],
      "sizes": [
@@ -312,7 +3746,8 @@
        0
       ],
       [
-       6
+       0,
+       0
       ]
      ]
     },
@@ -346,7 +3781,8 @@
        "3bd8e8ab6523ffc8"
       ],
       [
-       "78092f94a67e2401"
+       "74ecd9d5b2d28967",
+       "9c59dbfb3f30ef2a"
       ]
      ],
      "tasks": [
@@ -377,7 +3813,8 @@
        "21a32fcdf525a92b"
       ],
       [
-       "0261242a4725348f"
+       "80ae08ba67741518",
+       "7230711fe33c8e7e"
       ]
      ],
      "more": [
@@ -433,7 +3870,16 @@
       ],
       [
        [
-        "tk:e2ab4d28dd709d62"
+        "wa:e7e9b1a938292e24",
+        "tk:af296a3a87cb30f4",
+        "pa:12bd683638b7350c",
+        "pf:a7121d1e46595558"
+       ],
+       [
+        "wa:ceb04ae4c6d0adb6",
+        "tk:a9f67fb29dc7ce08",
+        "pa:214eb126abdb14e4",
+        "pf:46742e846ae3dc26"
        ]
       ]
      ],
@@ -465,7 +3911,8 @@
        null
       ],
       [
-       null
+       1,
+       3
       ]
      ],
      "kinds": [
@@ -496,7 +3943,8 @@
        "write 1"
       ],
       [
-       "?"
+       "w w w",
+       "w w w"
       ]
      ],
      "sizes": [
@@ -527,7 +3975,8 @@
        0
       ],
       [
-       5
+       0,
+       0
       ]
      ]
     }
@@ -591,21 +4040,21 @@
      "slot": 5,
      "unit": "de1-aufgabenfamilien-rechengeschichten",
      "unitSlug": "aufgabenfamilien-und-rechengeschichten-bis-10-klasse-1",
-     "lesson": 2,
-     "key": "1:missing-number-equations",
-     "title": "Platzhalteraufgaben: Welche Zahl fehlt?",
-     "type": "G1-218",
+     "lesson": 6,
+     "key": "1:write-the-equation",
+     "title": "Die Rechnung zum Bild: Plus oder Minus?",
+     "type": "G1-444",
      "tasks": 2
     },
     {
      "part": 6,
      "slot": 6,
-     "unit": "de1-zahlen-bis-20",
-     "unitSlug": "zahlen-bis-20-zahlwoerter-und-zahlenstrahl-klasse-1",
+     "unit": "de1-aufgabenfamilien-rechengeschichten",
+     "unitSlug": "aufgabenfamilien-und-rechengeschichten-bis-10-klasse-1",
      "lesson": 3,
-     "key": "1:number-words",
-     "title": "Zahlwörter bis zwanzig",
-     "type": "G1-223",
+     "key": "1:missing-number-equations",
+     "title": "Platzhalteraufgaben: Welche Zahl fehlt?",
+     "type": "G1-218",
      "tasks": 2
     }
    ],
@@ -627,12 +4076,12 @@
        "4ee814b810c99b1d"
       ],
       [
-       "78d17935e94e6f18",
-       "75326a230b1a494d"
+       "7ddd27c7ce5af6e5",
+       "499c39496fd43807"
       ],
       [
-       "ebbe34080fc0a84e",
-       "fb4e167f172cd79e"
+       "78d17935e94e6f18",
+       "75326a230b1a494d"
       ]
      ],
      "tasks": [
@@ -650,12 +4099,12 @@
        "eaefa4cf95490143"
       ],
       [
-       "f73027804cc0ea04",
-       "a3742345815ef8ba"
+       "d1cc16935ac66729",
+       "9702335581550726"
       ],
       [
-       "a03ad94221325eb7",
-       "1a64fe5bdff7ee10"
+       "f73027804cc0ea04",
+       "a3742345815ef8ba"
       ]
      ],
      "more": [
@@ -682,20 +4131,18 @@
       ],
       [
        [
-        "tk:0196b9d3603cf641"
+        "tk:9f8b77f9fa293f54"
        ],
        [
-        "tk:40ffaddf4f108c28"
+        "tk:e2c3dd9984731d11"
        ]
       ],
       [
        [
-        "wa:51dff348b5be8345",
-        "tk:b9585b15e148fb3b"
+        "tk:0196b9d3603cf641"
        ],
        [
-        "wa:8fd26f08add0df5f",
-        "tk:4eb539b062af407c"
+        "tk:40ffaddf4f108c28"
        ]
       ]
      ],
@@ -718,8 +4165,8 @@
        null
       ],
       [
-       0,
-       1
+       null,
+       null
       ]
      ],
      "kinds": [
@@ -737,12 +4184,12 @@
        "w + w = ? w + w = ?"
       ],
       [
-       "w − ? = w",
-       "w − ? = w"
+       "write 4 ·0",
+       "write 4 ·1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "w − ? = w",
+       "w − ? = w"
       ]
      ],
      "sizes": [
@@ -760,12 +4207,12 @@
        9
       ],
       [
-       9,
-       8
-      ],
-      [
        0,
        0
+      ],
+      [
+       9,
+       8
       ]
      ]
     },
@@ -786,12 +4233,12 @@
        "c1bcf4d6bf2022af"
       ],
       [
-       "91c2c0cd8e56849f",
-       "b1270ad3bd365d1d"
+       "bd7b996a364b1b42",
+       "575c22c67ee0ae64"
       ],
       [
-       "44d95c6948e959a6",
-       "101ca32b6204c860"
+       "91c2c0cd8e56849f",
+       "b1270ad3bd365d1d"
       ]
      ],
      "tasks": [
@@ -809,12 +4256,12 @@
        "9be6dc40ac4e7a98"
       ],
       [
-       "f8fc3c18e70308dd",
-       "16e5149d784b58d2"
+       "41982aecab6e8922",
+       "9e24e084008248fe"
       ],
       [
-       "db23057e0115ce0f",
-       "b5e6784bd8b01219"
+       "f8fc3c18e70308dd",
+       "16e5149d784b58d2"
       ]
      ],
      "more": [
@@ -841,20 +4288,18 @@
       ],
       [
        [
-        "tk:7945768200b0a17d"
+        "tk:9d7936ffa2c4298b"
        ],
        [
-        "tk:492bbb7812d058d0"
+        "tk:32b98cd4df21a5d3"
        ]
       ],
       [
        [
-        "wa:9a2a09b34871f9df",
-        "tk:760d4b5cea1bfca4"
+        "tk:7945768200b0a17d"
        ],
        [
-        "wa:954d724cf4046f9d",
-        "tk:9e9623e8b5677e9d"
+        "tk:492bbb7812d058d0"
        ]
       ]
      ],
@@ -877,8 +4322,8 @@
        null
       ],
       [
-       2,
-       1
+       null,
+       null
       ]
      ],
      "kinds": [
@@ -896,12 +4341,12 @@
        "w + w = ? w + w = ?"
       ],
       [
-       "w − ? = w",
-       "w − ? = w"
+       "write 4 ·0",
+       "write 4 ·1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "w − ? = w",
+       "w − ? = w"
       ]
      ],
      "sizes": [
@@ -919,12 +4364,12 @@
        10
       ],
       [
-       8,
-       7
-      ],
-      [
        0,
        0
+      ],
+      [
+       8,
+       7
       ]
      ]
     }
@@ -1154,7 +4599,7 @@
      "slot": 1,
      "unit": "de1-ankommen",
      "unitSlug": "ankommen-zuhoeren-erzaehlen-und-laute-hoeren-klasse-1",
-     "lesson": 6,
+     "lesson": 10,
      "key": "K:count-syllables",
      "title": "Silben klatschen und zählen",
      "type": "K-233",
@@ -1165,7 +4610,7 @@
      "slot": 2,
      "unit": "de1-buchstaben-bis-weihnachten",
      "unitSlug": "neue-buchstaben-bis-weihnachten-klasse-1",
-     "lesson": 3,
+     "lesson": 4,
      "key": "1:letter-sound-intro#t-und-ei",
      "title": "Die Buchstaben T t und Ei ei",
      "type": "G1-690",
@@ -1207,6 +4652,28 @@
     {
      "part": 6,
      "slot": 6,
+     "unit": "de1-laute-reime-silben",
+     "unitSlug": "genau-hinhoeren-laute-reime-und-silben-klasse-1",
+     "lesson": 1,
+     "key": "K:sound-position#anlaut-inlaut-auslaut",
+     "title": "Anlaut, Inlaut, Auslaut: den Buchstaben schreiben",
+     "type": "K-226",
+     "tasks": 3
+    },
+    {
+     "part": 7,
+     "slot": 7,
+     "unit": "de1-lesen-ueben",
+     "unitSlug": "lesen-ueben-lesehefte-leseauftraege-und-saetze-klasse-1",
+     "lesson": 4,
+     "key": "1:cloze#das-richtige-wort",
+     "title": "Lückensätze: das richtige Wort einsetzen",
+     "type": "G1-367",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "slot": 8,
      "unit": "g1-reading-sentences-and-stories",
      "unitSlug": "saetze-und-geschichten-lesen-klasse-1",
      "lesson": 2,
@@ -1216,11 +4683,11 @@
      "tasks": 1
     },
     {
-     "part": 7,
-     "slot": 7,
+     "part": 9,
+     "slot": 9,
      "unit": "g1-words-and-how-they-work",
      "unitSlug": "abc-nomen-begleiter-und-gegenteile-klasse-1",
-     "lesson": 4,
+     "lesson": 6,
      "key": "1:opposites",
      "title": "Gegenteile",
      "type": "G1-337",
@@ -1229,12 +4696,12 @@
    ],
    "forms": {
     "A": {
-     "pages": 4,
+     "pages": 5,
      "cards": [
       [
        "377cd341835145c5",
        "118a981117751d3b",
-       "a903fe945deae4b9"
+       "7bcce6dc7e1daed5"
       ],
       [
        "379e66710f98f249"
@@ -1252,6 +4719,15 @@
        "3537b585c5972bbd"
       ],
       [
+       "cb76ec70768498da",
+       "c324f69fb5603154",
+       "d061d84f81b38bc4"
+      ],
+      [
+       "dc62cf169dace133",
+       "1c6082bd2375d6a1"
+      ],
+      [
        "f36ddc852fe3b90c"
       ],
       [
@@ -1263,7 +4739,7 @@
       [
        "b36216407d69ad46",
        "b4f1a49c38d19f8a",
-       "faf43e0ad1e650f0"
+       "508934db8cc96583"
       ],
       [
        "73853e6bf5a7c217"
@@ -1279,6 +4755,15 @@
       [
        "88a27db8739d46bc",
        "b94fc6f69b763864"
+      ],
+      [
+       "d125d4a32cf7291e",
+       "20485492bfebeaba",
+       "46c1c9af7237e8b1"
+      ],
+      [
+       "30eb7fac6a254435",
+       "7caec82977b81c43"
       ],
       [
        "79bbf5f2524e5564"
@@ -1297,7 +4782,7 @@
         "tk:21e2eb9ebf14f257"
        ],
        [
-        "tk:dfe5784c35fefba6"
+        "tk:360238661c870a9a"
        ]
       ],
       [
@@ -1329,6 +4814,29 @@
        ],
        [
         "tk:a563c81937ef5f16"
+       ]
+      ],
+      [
+       [
+        "tk:3ab4c7b896822a28"
+       ],
+       [
+        "tk:dcab36ec8eb43ea5"
+       ],
+       [
+        "tk:86376a485866adb7"
+       ]
+      ],
+      [
+       [
+        "wa:84540ae88ce6574a",
+        "tk:1f8b951a691e10f3",
+        "pa:1d0fb5421daf9354"
+       ],
+       [
+        "wa:599a20720bbbec71",
+        "tk:4d8d74cc3ad9a396",
+        "pa:62a1da7da0a5e822"
        ]
       ],
       [
@@ -1371,6 +4879,15 @@
        1
       ],
       [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
        null
       ],
       [
@@ -1398,6 +4915,15 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "write 1",
+       "write 1",
+       "write 1"
+      ],
+      [
+       "write 1",
+       "write 1"
       ],
       [
        "write 1"
@@ -1429,6 +4955,15 @@
        0
       ],
       [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -1438,12 +4973,12 @@
      ]
     },
     "B": {
-     "pages": 4,
+     "pages": 5,
      "cards": [
       [
        "363254037b5381c5",
        "e032c0f38db40558",
-       "c4b9588885a07882"
+       "04883c87c9b82d6f"
       ],
       [
        "d6355bb3f9b5750b"
@@ -1461,6 +4996,15 @@
        "483177f57639bdbe"
       ],
       [
+       "99523645353dc0ca",
+       "ff8c5fceb9835dd6",
+       "f9a74ff95b2a70ac"
+      ],
+      [
+       "4ca685ac3c0b51e3",
+       "55cc375e0de0ca9b"
+      ],
+      [
        "841635e17622f53c"
       ],
       [
@@ -1472,7 +5016,7 @@
       [
        "61151121683630d4",
        "4878d4ca76b1cbd9",
-       "786ab2d25554360a"
+       "f4c58739bbb3d54f"
       ],
       [
        "a3c4df341b2246df"
@@ -1488,6 +5032,15 @@
       [
        "a4d76da7fe5b818f",
        "ea519a6f4eec1360"
+      ],
+      [
+       "8a422560401a2b97",
+       "e456914620c6b712",
+       "6b18e861201afb8e"
+      ],
+      [
+       "78c7c8d171be937e",
+       "789780c795826254"
       ],
       [
        "094a299e5ed81299"
@@ -1506,7 +5059,7 @@
         "tk:edd598366ef93cd3"
        ],
        [
-        "tk:499fb5f213c72d27"
+        "tk:ab6ba531158dd10f"
        ]
       ],
       [
@@ -1539,6 +5092,29 @@
        ],
        [
         "tk:855e282e6643f00a"
+       ]
+      ],
+      [
+       [
+        "tk:acda1720d62225d3"
+       ],
+       [
+        "tk:4c4568f4b272a56e"
+       ],
+       [
+        "tk:2824fddcb52fab21"
+       ]
+      ],
+      [
+       [
+        "wa:421abc3f627ccc97",
+        "tk:2cda2a2ce3b8fb2a",
+        "pa:7baa86cc15d38e0a"
+       ],
+       [
+        "wa:fa89ce4f215c9b73",
+        "tk:f650dbd92b6ef7a8",
+        "pa:770b8c5abe7db55f"
        ]
       ],
       [
@@ -1581,6 +5157,15 @@
        2
       ],
       [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
        null
       ],
       [
@@ -1608,6 +5193,15 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "write 1",
+       "write 1",
+       "write 1"
+      ],
+      [
+       "write 1",
+       "write 1"
       ],
       [
        "write 1"
@@ -1639,6 +5233,15 @@
        0
       ],
       [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -1663,7 +5266,7 @@
      "slot": 1,
      "unit": "de1-ankommen",
      "unitSlug": "ankommen-zuhoeren-erzaehlen-und-laute-hoeren-klasse-1",
-     "lesson": 6,
+     "lesson": 10,
      "key": "K:count-syllables",
      "title": "Silben klatschen und zählen",
      "type": "K-233",
@@ -1674,7 +5277,7 @@
      "slot": 2,
      "unit": "de1-ankommen",
      "unitSlug": "ankommen-zuhoeren-erzaehlen-und-laute-hoeren-klasse-1",
-     "lesson": 7,
+     "lesson": 11,
      "key": "K:beginning-sounds",
      "title": "Anlaute hören: die Anlauttabelle",
      "type": "K-221",
@@ -1696,7 +5299,7 @@
      "slot": 4,
      "unit": "de1-erste-buchstaben",
      "unitSlug": "die-ersten-buchstaben-m-a-l-i-o-s-e-r-klasse-1",
-     "lesson": 4,
+     "lesson": 5,
      "key": "1:letter-sound-intro#o-und-s",
      "title": "Die Buchstaben O o und S s",
      "type": "G1-684",
@@ -1707,7 +5310,7 @@
      "slot": 5,
      "unit": "de1-erste-buchstaben",
      "unitSlug": "die-ersten-buchstaben-m-a-l-i-o-s-e-r-klasse-1",
-     "lesson": 7,
+     "lesson": 9,
      "key": "K:sight-words-reading",
      "title": "Die ersten Merkwörter: ist, und, der, die, das",
      "type": "K-389",
@@ -1718,16 +5321,27 @@
      "slot": 6,
      "unit": "de1-buchstaben-bis-weihnachten",
      "unitSlug": "neue-buchstaben-bis-weihnachten-klasse-1",
-     "lesson": 8,
+     "lesson": 9,
      "key": "K:letter-formation",
      "title": "Druckschrift: Buchstaben auf der Lineatur",
      "type": "K-238",
      "tasks": 1
+    },
+    {
+     "part": 7,
+     "slot": 7,
+     "unit": "de1-neue-laute-nach-weihnachten",
+     "unitSlug": "neue-laute-nach-weihnachten-klasse-1",
+     "lesson": 4,
+     "key": "1:letter-sound-intro#sch-und-g",
+     "title": "Die Buchstaben Sch sch und G g",
+     "type": "G1-697",
+     "tasks": 2
     }
    ],
    "forms": {
     "A": {
-     "pages": 3,
+     "pages": 4,
      "cards": [
       [
        "cd3dfa45239235d6",
@@ -1751,6 +5365,10 @@
       ],
       [
        "4226f4fe3ceccf0f"
+      ],
+      [
+       "916c36056dd4b2c0",
+       "7ebb28cbd1ef42be"
       ]
      ],
      "tasks": [
@@ -1776,6 +5394,10 @@
       ],
       [
        "10856334f472c365"
+      ],
+      [
+       "02b71dd348da39eb",
+       "04d513352dd76e61"
       ]
      ],
      "more": [
@@ -1825,6 +5447,15 @@
        [
         "tx:e2415cb7f63df0c9"
        ]
+      ],
+      [
+       [
+        "tk:2438692c56625acf",
+        "pa:8653f765d3861523"
+       ],
+       [
+        "tk:1a1f2be96c07d3a3"
+       ]
       ]
      ],
      "pos": [
@@ -1850,6 +5481,10 @@
       ],
       [
        null
+      ],
+      [
+       2,
+       0
       ]
      ],
      "kinds": [
@@ -1875,6 +5510,10 @@
       ],
       [
        "write 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -1900,14 +5539,18 @@
       ],
       [
        0
+      ],
+      [
+       0,
+       0
       ]
      ]
     },
     "B": {
-     "pages": 3,
+     "pages": 4,
      "cards": [
       [
-       "bb03074b63c853ac",
+       "43fb72e83e4ac54d",
        "792b2b7b3fb215c6",
        "3b1343021c13dd0d"
       ],
@@ -1928,11 +5571,15 @@
       ],
       [
        "0e7a55b70ad0e218"
+      ],
+      [
+       "b2d4660f39b80802",
+       "cd6f9ae2da5c4266"
       ]
      ],
      "tasks": [
       [
-       "83fe3defb4227962",
+       "5f30e6f5aaece749",
        "a5efbb4e65e5f8d2",
        "ac951b6131d6cac1"
       ],
@@ -1953,12 +5600,16 @@
       ],
       [
        "5d26e97d82aba67b"
+      ],
+      [
+       "4a828917be738013",
+       "9b6140032ecb69fe"
       ]
      ],
      "more": [
       [
        [
-        "tk:90428cdb3f0dfa14"
+        "tk:d922ea76e0537834"
        ],
        [
         "tk:6cc649b179d18251"
@@ -2002,6 +5653,15 @@
        [
         "tx:e69f20e9f683920d"
        ]
+      ],
+      [
+       [
+        "tk:5194ae8af391e912",
+        "pa:7d13b42e7fb143b9"
+       ],
+       [
+        "tk:e6adb19a34aaa0d7"
+       ]
       ]
      ],
      "pos": [
@@ -2027,6 +5687,10 @@
       ],
       [
        null
+      ],
+      [
+       2,
+       1
       ]
      ],
      "kinds": [
@@ -2052,6 +5716,10 @@
       ],
       [
        "write 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -2077,6 +5745,10 @@
       ],
       [
        0
+      ],
+      [
+       0,
+       0
       ]
      ]
     }
@@ -2096,7 +5768,7 @@
      "slot": 1,
      "unit": "de1-ankommen",
      "unitSlug": "ankommen-zuhoeren-erzaehlen-und-laute-hoeren-klasse-1",
-     "lesson": 6,
+     "lesson": 10,
      "key": "K:count-syllables",
      "title": "Silben klatschen und zählen",
      "type": "K-233",
@@ -2107,7 +5779,7 @@
      "slot": 2,
      "unit": "de1-ankommen",
      "unitSlug": "ankommen-zuhoeren-erzaehlen-und-laute-hoeren-klasse-1",
-     "lesson": 7,
+     "lesson": 11,
      "key": "K:beginning-sounds",
      "title": "Anlaute hören: die Anlauttabelle",
      "type": "K-221",
@@ -2131,7 +5803,7 @@
      "cards": [
       [
        "e0d15dc31535d7cb",
-       "0a607fd1018495a9",
+       "1a27d6ed6894803a",
        "aefd44a465bcaaa3"
       ],
       [
@@ -2146,7 +5818,7 @@
      "tasks": [
       [
        "c47aefbacfd4293e",
-       "b1af80a4792e62ed",
+       "83bce73da2f6eb1f",
        "82d5b0e2e2d8aca3"
       ],
       [
@@ -2164,7 +5836,7 @@
         "tk:441111bdf4d0bc12"
        ],
        [
-        "tk:401825a60190feb1"
+        "tk:fa98d282a40a3dbf"
        ],
        [
         "tk:ef399dff9c751250"
@@ -2365,23 +6037,23 @@
     {
      "part": 2,
      "slot": 2,
-     "unit": "su1-sicher-auf-dem-schulweg",
-     "unitSlug": "sicher-auf-dem-schulweg-sachunterricht-klasse-1",
-     "lesson": 2,
-     "key": "K:road-safety#zebrastreifen-und-luecken",
-     "title": "Sicher über die Straße: Zebrastreifen und Lücken",
-     "type": "G1-767",
-     "tasks": 2
-    },
-    {
-     "part": 3,
-     "slot": 3,
      "unit": "su1-herbst-baeume-blaetter-fruechte",
      "unitSlug": "herbst-baeume-blaetter-und-fruechte-klasse-1",
      "lesson": 1,
      "key": "1:tree-parts",
      "title": "Der Baum: Wurzel, Stamm und Krone",
      "type": "G1-754",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "su1-sicher-auf-dem-schulweg",
+     "unitSlug": "sicher-auf-dem-schulweg-sachunterricht-klasse-1",
+     "lesson": 2,
+     "key": "K:road-safety#zebrastreifen-und-luecken",
+     "title": "Sicher über die Straße: Zebrastreifen und Lücken",
+     "type": "G1-767",
      "tasks": 2
     },
     {
@@ -2398,6 +6070,17 @@
     {
      "part": 5,
      "slot": 5,
+     "unit": "su1-fruehling-fruehblueher-samen",
+     "unitSlug": "fruehling-fruehblueher-und-samen-klasse-1",
+     "lesson": 1,
+     "key": "1:spring-flowers",
+     "title": "Frühblüher erkennen",
+     "type": "G1-765",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
      "unit": "su1-gesund-essen-zaehne-fit",
      "unitSlug": "gesund-essen-zaehne-putzen-fit-bleiben-klasse-1",
      "lesson": 2,
@@ -2407,25 +6090,14 @@
      "tasks": 2
     },
     {
-     "part": 6,
-     "slot": 6,
+     "part": 7,
+     "slot": 7,
      "unit": "su1-zeit-tag-jahr-frueher-heute",
      "unitSlug": "zeit-tag-jahr-frueher-und-heute-klasse-1",
      "lesson": 1,
      "key": "1:my-day",
      "title": "Mein Tag: morgens, mittags, abends",
      "type": "G1-755",
-     "tasks": 2
-    },
-    {
-     "part": 7,
-     "slot": 7,
-     "unit": "su1-fruehling-fruehblueher-samen",
-     "unitSlug": "fruehling-fruehblueher-und-samen-klasse-1",
-     "lesson": 1,
-     "key": "1:spring-flowers",
-     "title": "Frühblüher erkennen",
-     "type": "G1-765",
      "tasks": 2
     },
     {
@@ -2442,23 +6114,27 @@
    ],
    "forms": {
     "A": {
-     "pages": 6,
+     "pages": 5,
      "cards": [
       [
-       "48cfacac16c8e4da",
-       "6e6cf19d8b270e60"
+       "312f49f34f36b8f7",
+       "562d6507a3c40d6f"
+      ],
+      [
+       "7f1278f25ba8ad0a",
+       "3bdc6cca494e34cb"
       ],
       [
        "9eb439ad16ee8d30",
-       "edcecd1da4527464"
-      ],
-      [
-       "918e85e30c7b1811",
-       "7f1278f25ba8ad0a"
+       "c2e4bef889af28b0"
       ],
       [
        "3172320d5896b974",
        "13ade2782f98876d"
+      ],
+      [
+       "ce7b883bf352ec66",
+       "156bda48a4c74c17"
       ],
       [
        "116adbfb09442f36",
@@ -2469,30 +6145,30 @@
        "3683571ad3d07c0a"
       ],
       [
-       "ce7b883bf352ec66",
-       "156bda48a4c74c17"
-      ],
-      [
        "48b4e1a403039fd0",
        "91649bc0fae70d5e"
       ]
      ],
      "tasks": [
       [
-       "2c92c10cbb762b77",
-       "6dbdabc5e7ab1080"
+       "d55486631a3d60ec",
+       "2352a9b3b0883428"
+      ],
+      [
+       "f4c33cd6e8101494",
+       "80e40592279d86bd"
       ],
       [
        "3e4a98c53b11a234",
-       "ade14664efd51c16"
-      ],
-      [
-       "8cb8f183be24d9af",
-       "f4c33cd6e8101494"
+       "52f0a778f59e8bda"
       ],
       [
        "7ae9eb6716c6e6eb",
        "4439c5e40c94f113"
+      ],
+      [
+       "cd859358f0fa3de9",
+       "7252be7875fd983a"
       ],
       [
        "0c28c64e5fb08f40",
@@ -2503,10 +6179,6 @@
        "e3e50475c851bb45"
       ],
       [
-       "cd859358f0fa3de9",
-       "7252be7875fd983a"
-      ],
-      [
        "a2dd6af3dcb22bb1",
        "8db24b2bc4a8bc1b"
       ]
@@ -2514,12 +6186,23 @@
      "more": [
       [
        [
-        "wa:01ee7118f03f1294",
-        "tk:d6108f2e80fe638b"
+        "wa:de041ce8f686f6d3",
+        "tk:a5d6b3b3df5e0311"
        ],
        [
-        "wa:f6caf42a0add259e",
-        "tk:d9e9ca8d94b7289b"
+        "wa:18b31cc672a91f0d",
+        "tk:37d6cb3b9c3bedf9",
+        "sa:184910be8f31bfd9"
+       ]
+      ],
+      [
+       [
+        "wa:b86ae7774d25723c",
+        "tk:e6cad3ffc21b79c0"
+       ],
+       [
+        "wa:76fefabd9490f541",
+        "tk:c6121c772f91cd09"
        ]
       ],
       [
@@ -2528,19 +6211,9 @@
         "tk:b09f0a02358c4a13"
        ],
        [
-        "wa:8eab786ac6d621e3",
-        "tk:7e94567f01656240",
-        "sa:845592411aff4983"
-       ]
-      ],
-      [
-       [
-        "wa:81427ad52977e96a",
-        "tk:d303ed5f2d39da23"
-       ],
-       [
-        "wa:b86ae7774d25723c",
-        "tk:e6cad3ffc21b79c0"
+        "wa:0d7b474522e7a626",
+        "tk:58988d63dfac86e4",
+        "sa:b6dd810b41f72947"
        ]
       ],
       [
@@ -2551,6 +6224,18 @@
        [
         "wa:da8e1c3ea2601d64",
         "tk:bcb24191d2719ea7"
+       ]
+      ],
+      [
+       [
+        "wa:497d90a1b8f9a330",
+        "tk:bbca0188f9ef99f8",
+        "pa:c823d974cb1c0bb5"
+       ],
+       [
+        "wa:fa1fbde180748e47",
+        "tk:33e690608672c4e4",
+        "sa:769d19ac20848631"
        ]
       ],
       [
@@ -2577,18 +6262,6 @@
       ],
       [
        [
-        "wa:497d90a1b8f9a330",
-        "tk:bbca0188f9ef99f8",
-        "pa:c823d974cb1c0bb5"
-       ],
-       [
-        "wa:fa1fbde180748e47",
-        "tk:33e690608672c4e4",
-        "sa:769d19ac20848631"
-       ]
-      ],
-      [
-       [
         "wa:8decf86ca3a9177d",
         "tk:6be26e455340c3ce"
        ],
@@ -2600,8 +6273,12 @@
      ],
      "pos": [
       [
-       2,
-       1
+       0,
+       2
+      ],
+      [
+       0,
+       2
       ],
       [
        1,
@@ -2609,7 +6286,7 @@
       ],
       [
        1,
-       0
+       2
       ],
       [
        1,
@@ -2621,10 +6298,6 @@
       ],
       [
        0,
-       2
-      ],
-      [
-       1,
        2
       ],
       [
@@ -2702,23 +6375,27 @@
      ]
     },
     "B": {
-     "pages": 6,
+     "pages": 5,
      "cards": [
       [
-       "017178038571b4bf",
+       "6e6cf19d8b270e60",
        "a121c647598f8b92"
       ],
       [
-       "116fd54f45881c5a",
-       "948e9495e8dbca9e"
+       "2fd9a1d6d7f7aeb8",
+       "a2ff9fc94b6ec24e"
       ],
       [
-       "8039ae1cccee7bcc",
-       "2fd9a1d6d7f7aeb8"
+       "2dad4fd376b4e518",
+       "948e9495e8dbca9e"
       ],
       [
        "07c2c224fb19e2c9",
        "344d10aa2169c12d"
+      ],
+      [
+       "9a5e0826204b7ef4",
+       "5a99d7103fbe53db"
       ],
       [
        "8a1811c9af873aa5",
@@ -2729,30 +6406,30 @@
        "151ced151b8c099c"
       ],
       [
-       "9a5e0826204b7ef4",
-       "5a99d7103fbe53db"
-      ],
-      [
        "fbd86aa0f0314f41",
        "4598bcaec5273673"
       ]
      ],
      "tasks": [
       [
-       "db3f5e38c15bd73a",
+       "6dbdabc5e7ab1080",
        "9e9114156729b75b"
       ],
       [
-       "008d0f9d4f624754",
-       "7ec1b599774c8e88"
+       "70b7f83d20bb4787",
+       "199641ae92accca8"
       ],
       [
-       "184d7f21a618366b",
-       "70b7f83d20bb4787"
+       "251890d7179c3b6c",
+       "7ec1b599774c8e88"
       ],
       [
        "c1922bccbb470338",
        "1d34ea8b66b1f20b"
+      ],
+      [
+       "c69d4de8d3656f3f",
+       "525add04aa05418e"
       ],
       [
        "e6f93f7699f30440",
@@ -2763,10 +6440,6 @@
        "19efe7c61c34a1ee"
       ],
       [
-       "c69d4de8d3656f3f",
-       "525add04aa05418e"
-      ],
-      [
        "51a2d2f7fb97728b",
        "0a2b5c7f3fbadcfa"
       ]
@@ -2774,9 +6447,8 @@
      "more": [
       [
        [
-        "wa:9567129d6a8ba392",
-        "tk:5bf3d8d31c5733d2",
-        "sa:9778583e68d44188"
+        "wa:f6caf42a0add259e",
+        "tk:d9e9ca8d94b7289b"
        ],
        [
         "wa:773e7a31529586e8",
@@ -2786,23 +6458,23 @@
       ],
       [
        [
-        "wa:c3d7d847ee5fe2c3",
-        "tk:d0db4953c049af2c"
+        "wa:c910d6e963141ad5",
+        "tk:3a615158957e0dad"
+       ],
+       [
+        "wa:731a2e4cfa2c5892",
+        "tk:a58f4dd520416a5c"
+       ]
+      ],
+      [
+       [
+        "wa:9cb180d21a5c51f1",
+        "tk:e4ff214514a32f91"
        ],
        [
         "wa:3c619b46113fd2a2",
         "tk:510a8840999e02a4",
         "sa:29cdd1d628e0e0a0"
-       ]
-      ],
-      [
-       [
-        "wa:76fefabd9490f541",
-        "tk:c6121c772f91cd09"
-       ],
-       [
-        "wa:c910d6e963141ad5",
-        "tk:3a615158957e0dad"
        ]
       ],
       [
@@ -2813,6 +6485,18 @@
        [
         "wa:e0c0b44a2edc9204",
         "tk:940984cdba7b91f7"
+       ]
+      ],
+      [
+       [
+        "wa:27e7bf229b9bdd9c",
+        "tk:9197a0ad9218d2cd",
+        "pa:ac09ae7b02836432"
+       ],
+       [
+        "wa:5ff6bc05fa52e9dc",
+        "tk:7e4f232f1464bae8",
+        "sa:5847a8261d2bc0a4"
        ]
       ],
       [
@@ -2840,18 +6524,6 @@
       ],
       [
        [
-        "wa:27e7bf229b9bdd9c",
-        "tk:9197a0ad9218d2cd",
-        "pa:ac09ae7b02836432"
-       ],
-       [
-        "wa:5ff6bc05fa52e9dc",
-        "tk:7e4f232f1464bae8",
-        "sa:5847a8261d2bc0a4"
-       ]
-      ],
-      [
-       [
         "wa:a5042da4c9c5d8e7",
         "tk:f8d876550d11703b"
        ],
@@ -2863,15 +6535,19 @@
      ],
      "pos": [
       [
-       0,
-       1
-      ],
-      [
-       0,
-       0
-      ],
-      [
        1,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
        0
       ],
       [
@@ -2885,10 +6561,6 @@
       [
        0,
        1
-      ],
-      [
-       0,
-       0
       ],
       [
        1,
@@ -3000,34 +6672,34 @@
     {
      "part": 3,
      "slot": 3,
-     "unit": "su1-sicher-auf-dem-schulweg",
-     "unitSlug": "sicher-auf-dem-schulweg-sachunterricht-klasse-1",
-     "lesson": 2,
-     "key": "K:road-safety#zebrastreifen-und-luecken",
-     "title": "Sicher über die Straße: Zebrastreifen und Lücken",
-     "type": "G1-767",
-     "tasks": 2
-    },
-    {
-     "part": 4,
-     "slot": 4,
-     "unit": "su1-sicher-auf-dem-schulweg",
-     "unitSlug": "sicher-auf-dem-schulweg-sachunterricht-klasse-1",
-     "lesson": 3,
-     "key": "1:be-seen-in-the-dark",
-     "title": "Sehen und gesehen werden",
-     "type": "G1-758",
-     "tasks": 2
-    },
-    {
-     "part": 5,
-     "slot": 5,
      "unit": "su1-herbst-baeume-blaetter-fruechte",
      "unitSlug": "herbst-baeume-blaetter-und-fruechte-klasse-1",
      "lesson": 1,
      "key": "1:tree-parts",
      "title": "Der Baum: Wurzel, Stamm und Krone",
      "type": "G1-754",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "su1-herbst-baeume-blaetter-fruechte",
+     "unitSlug": "herbst-baeume-blaetter-und-fruechte-klasse-1",
+     "lesson": 2,
+     "key": "1:tree-leaves-fruits",
+     "title": "Laubbäume an ihren Blättern erkennen",
+     "type": "G1-764",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "su1-sicher-auf-dem-schulweg",
+     "unitSlug": "sicher-auf-dem-schulweg-sachunterricht-klasse-1",
+     "lesson": 2,
+     "key": "K:road-safety#zebrastreifen-und-luecken",
+     "title": "Sicher über die Straße: Zebrastreifen und Lücken",
+     "type": "G1-767",
      "tasks": 2
     },
     {
@@ -3047,24 +6719,24 @@
      "pages": 5,
      "cards": [
       [
-       "b0f543e95cb267a4",
-       "771e040021c8a800"
+       "b8aa22c042d926a0",
+       "b0f543e95cb267a4"
       ],
       [
-       "456c23df96a506f4",
+       "341c71f2a69c776d",
        "8aac9c1e4fd080c6"
       ],
       [
-       "56d81a84443cf4e2",
-       "ce51848ca84f4ae8"
-      ],
-      [
-       "ef186ac480c933fc",
-       "aac7718c0a7c1280"
-      ],
-      [
        "2d06237c85ba3b18",
-       "d2b8a48f89de0135"
+       "0b1f560bf83bf610"
+      ],
+      [
+       "1bdf482e7735c29f",
+       "e73e40b9b03b2659"
+      ],
+      [
+       "56d81a84443cf4e2",
+       "ece98095924a7d15"
       ],
       [
        "999e21f9d6bd7b10",
@@ -3073,24 +6745,24 @@
      ],
      "tasks": [
       [
-       "5f743b57770c0c5d",
-       "300f484990fcde89"
+       "6eeb69333606a9fc",
+       "5f743b57770c0c5d"
       ],
       [
-       "03b289e69f405c50",
+       "965156e74cb82df4",
        "4a8f3e442e3712bd"
       ],
       [
-       "098e5f9505683e0e",
-       "35ca6d4cccfc795c"
-      ],
-      [
-       "c53ead7ca33c7f3d",
-       "e54e8a1f29113554"
-      ],
-      [
        "00244ea11fbe0fc8",
-       "07ecd01cd7e9e969"
+       "4300389ada30aac3"
+      ],
+      [
+       "42b3f6d7de067917",
+       "5cdc1159631276e5"
+      ],
+      [
+       "098e5f9505683e0e",
+       "5f25047ae1f9c434"
       ],
       [
        "3c00defff5dcda8c",
@@ -3100,19 +6772,20 @@
      "more": [
       [
        [
+        "wa:9567129d6a8ba392",
+        "tk:5bf3d8d31c5733d2",
+        "sa:9778583e68d44188"
+       ],
+       [
         "wa:7c96144235cec5f2",
         "tk:9a73d14c10899bb2",
         "sa:adf3b0d077374a4c"
-       ],
-       [
-        "wa:3e82fd822de0270a",
-        "tk:81907266d89971c5"
        ]
       ],
       [
        [
-        "wa:31839efd2b714f7f",
-        "tk:889333f0d9ba9c53"
+        "wa:1c1312d706f039be",
+        "tk:c70adbb48afecaca"
        ],
        [
         "wa:c51da600f16b7a6c",
@@ -3121,34 +6794,35 @@
       ],
       [
        [
-        "wa:2142a5ee49a26833",
-        "tk:d5e457e64383c4de"
-       ],
-       [
-        "wa:e18f495da8f71bbe",
-        "tk:f2c9348f8dbc33b9",
-        "sa:b76bbd04ded3cdab"
-       ]
-      ],
-      [
-       [
-        "wa:64f8a38e9f84257c",
-        "tk:a8c53bb84101c923"
-       ],
-       [
-        "wa:b31242e54d2f2615",
-        "tk:8f1d924e645e6220",
-        "sa:8043e896454b388e"
-       ]
-      ],
-      [
-       [
         "wa:b110298a5ce0cd50",
         "tk:056281320e907c6e"
        ],
        [
-        "wa:761ff05370da1f66",
-        "tk:66049d4bf0522bbb"
+        "wa:a8e5c450f637e3b5",
+        "tk:dd8f78b52dd6e0d6",
+        "sa:e9e3aeed0a392191"
+       ]
+      ],
+      [
+       [
+        "wa:d46ee0f9c6f9e46a",
+        "tk:4e3b3ea823da0b19",
+        "pa:112940200a14e1e7"
+       ],
+       [
+        "wa:0226777ecf3922ec",
+        "tk:5fff7661570b30d0",
+        "pa:b783d1bfa81579d3"
+       ]
+      ],
+      [
+       [
+        "wa:2142a5ee49a26833",
+        "tk:d5e457e64383c4de"
+       ],
+       [
+        "wa:c3d7d847ee5fe2c3",
+        "tk:d0db4953c049af2c"
        ]
       ],
       [
@@ -3164,8 +6838,12 @@
      ],
      "pos": [
       [
-       2,
-       0
+       1,
+       2
+      ],
+      [
+       1,
+       2
       ],
       [
        1,
@@ -3176,12 +6854,8 @@
        2
       ],
       [
-       0,
-       1
-      ],
-      [
        1,
-       0
+       2
       ],
       [
        2,
@@ -3245,24 +6919,24 @@
      "pages": 5,
      "cards": [
       [
-       "30ce0ef40d5d64e8",
-       "a45130de792df1fb"
+       "cf39ec55cad1961b",
+       "8e83caeaff6296d7"
       ],
       [
-       "e256c321ce39ac09",
-       "acd00d122d7d46ac"
+       "207ff177612ef577",
+       "d960e383d60f4866"
+      ],
+      [
+       "f99d2747534ca854",
+       "58ac070c544c7dfd"
+      ],
+      [
+       "5b23d785ac805e96",
+       "c242ffb9075a6f83"
       ],
       [
        "e171613b4b1e62f3",
-       "829607edc467d5b3"
-      ],
-      [
-       "dac3de54df78f3e8",
-       "f842e9bcd394ff1e"
-      ],
-      [
-       "7ac1ddd863715eb0",
-       "58ac070c544c7dfd"
+       "6dad7c51567da523"
       ],
       [
        "532c2710e9c015a2",
@@ -3271,24 +6945,24 @@
      ],
      "tasks": [
       [
-       "19fb157c461e1c06",
-       "b3e6f9f247625511"
+       "6baea24bfaa29b7a",
+       "f6d4d48e643163f3"
       ],
       [
-       "b6a73e82a4e1737f",
-       "28e3a80ee521f89a"
+       "ab0575ac1e26330b",
+       "60143248ea6b5af8"
+      ],
+      [
+       "715c4e40df86bc1a",
+       "00f4eb5a00a0452f"
+      ],
+      [
+       "7080bbe47a18c51b",
+       "b3b5a44b04803e6b"
       ],
       [
        "3f529085a420a4d0",
-       "1e258b98606aee15"
-      ],
-      [
-       "7bb5af5b52621ce6",
-       "e3d55015471e6fe4"
-      ],
-      [
-       "6e164007f96ee331",
-       "00f4eb5a00a0452f"
+       "308985279963a9d6"
       ],
       [
        "4a5d76c436ee13e4",
@@ -3298,23 +6972,45 @@
      "more": [
       [
        [
-        "wa:18b31cc672a91f0d",
-        "tk:37d6cb3b9c3bedf9",
-        "sa:184910be8f31bfd9"
+        "wa:3e82fd822de0270a",
+        "tk:81907266d89971c5"
        ],
        [
-        "wa:4abd12f80cd5323f",
-        "tk:229af4806574b092"
+        "wa:7a244aa246c8caf8",
+        "tk:79bf57972ae03284"
        ]
       ],
       [
        [
-        "wa:ca042eb1d815cd59",
-        "tk:44e58ca7614efb90"
+        "wa:c9f6fc103e9fc2d4",
+        "tk:352d777ae1ad0a25",
+        "sa:66c53898b175e049"
        ],
        [
-        "wa:bb0a14a724332faf",
-        "tk:b260b01f80b9b0db"
+        "wa:b2acadf8921a5495",
+        "tk:0f0e954b98e3369c"
+       ]
+      ],
+      [
+       [
+        "wa:77f23e543a5d510f",
+        "tk:6d066e2eda372d42"
+       ],
+       [
+        "wa:5da6639d55516896",
+        "tk:0b6cb3593881324e"
+       ]
+      ],
+      [
+       [
+        "wa:8ed934fa6e51a0df",
+        "tk:8f3418307e499d60",
+        "pa:200d060bc3ed3650"
+       ],
+       [
+        "wa:84c0aba000aa94b4",
+        "tk:b55f480e4b1b6f1f",
+        "pa:58d47f068a230f0e"
        ]
       ],
       [
@@ -3324,30 +7020,8 @@
         "sa:d17feb90a0b620e4"
        ],
        [
-        "wa:0d7b474522e7a626",
-        "tk:58988d63dfac86e4",
-        "sa:b6dd810b41f72947"
-       ]
-      ],
-      [
-       [
-        "wa:6255dc77c8d432d3",
-        "tk:8b01ee08adbfbf9b",
-        "sa:a20660bb3cfbe65c"
-       ],
-       [
-        "wa:8a0173e0bfffe504",
-        "tk:2049edf46b808f0e"
-       ]
-      ],
-      [
-       [
-        "wa:731a2e4cfa2c5892",
-        "tk:a58f4dd520416a5c"
-       ],
-       [
-        "wa:5da6639d55516896",
-        "tk:0b6cb3593881324e"
+        "wa:f230b7b27388ffb5",
+        "tk:8d0906e2e5cf1848"
        ]
       ],
       [
@@ -3363,24 +7037,24 @@
      ],
      "pos": [
       [
-       2,
-       0
+       1,
+       2
       ],
       [
        1,
        2
       ],
       [
-       1,
-       0
-      ],
-      [
        0,
-       1
+       0
       ],
       [
        1,
        0
+      ],
+      [
+       1,
+       2
       ],
       [
        0,
@@ -3464,18 +7138,7 @@
     },
     {
      "part": 2,
-     "slot": 2,
-     "unit": "su1-sicher-auf-dem-schulweg",
-     "unitSlug": "sicher-auf-dem-schulweg-sachunterricht-klasse-1",
-     "lesson": 2,
-     "key": "K:road-safety#zebrastreifen-und-luecken",
-     "title": "Sicher über die Straße: Zebrastreifen und Lücken",
-     "type": "G1-767",
-     "tasks": 2
-    },
-    {
-     "part": 3,
-     "slot": 4,
+     "slot": 3,
      "unit": "su1-herbst-baeume-blaetter-fruechte",
      "unitSlug": "herbst-baeume-blaetter-und-fruechte-klasse-1",
      "lesson": 3,
@@ -3485,8 +7148,8 @@
      "tasks": 2
     },
     {
-     "part": 4,
-     "slot": 5,
+     "part": 3,
+     "slot": 4,
      "unit": "su1-herbst-baeume-blaetter-fruechte",
      "unitSlug": "herbst-baeume-blaetter-und-fruechte-klasse-1",
      "lesson": 4,
@@ -3494,11 +7157,22 @@
      "title": "Wie Bäume und Tiere sich auf den Winter vorbereiten",
      "type": "G1-753",
      "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 5,
+     "unit": "su1-sicher-auf-dem-schulweg",
+     "unitSlug": "sicher-auf-dem-schulweg-sachunterricht-klasse-1",
+     "lesson": 2,
+     "key": "K:road-safety#zebrastreifen-und-luecken",
+     "title": "Sicher über die Straße: Zebrastreifen und Lücken",
+     "type": "G1-767",
+     "tasks": 2
     }
    ],
    "notBuilt": [
     {
-     "slot": 3,
+     "slot": 2,
      "unit": "su1-herbst-baeume-blaetter-fruechte",
      "lesson": 1,
      "key": "1:tree-parts",
@@ -3511,11 +7185,7 @@
      "cards": [
       [
        "d38e954d42b42414",
-       "ee18ddf20509a988"
-      ],
-      [
-       "76443b1f97ca1d6b",
-       "a39bad9e642934a4"
+       "a50e32c9365e3f2b"
       ],
       [
        "24c6a5782d9c3a32",
@@ -3524,16 +7194,16 @@
       [
        "43c389065de85c30",
        "24b4ecf5f69f71d4"
+      ],
+      [
+       "2ff7efcf41e4781f",
+       "be17c579b18dd236"
       ]
      ],
      "tasks": [
       [
        "5b9c2da8bb686675",
-       "8d9dd34f98b574b2"
-      ],
-      [
-       "a6a7abec76993dc9",
-       "e0c419363aee1781"
+       "9af2d2f55f6c1949"
       ],
       [
        "a519ff6ea7f9fb73",
@@ -3542,6 +7212,10 @@
       [
        "a5c00ab0cf8f65cf",
        "497df2e5ae57de49"
+      ],
+      [
+       "072b9467eed6ef76",
+       "77f81d15ff4b9cdb"
       ]
      ],
      "more": [
@@ -3551,19 +7225,8 @@
         "tk:c47fee677d3e9e02"
        ],
        [
-        "wa:c1dda99c27daaccd",
-        "tk:b4c820943874e26c"
-       ]
-      ],
-      [
-       [
-        "wa:f230b7b27388ffb5",
-        "tk:0154d7f769589805"
-       ],
-       [
-        "wa:de624272d2eb1faa",
-        "tk:ea7be9f1d176ac00",
-        "sa:444ecc0fc4f6a9ef"
+        "wa:fa75a1d20754ebfa",
+        "tk:aecfd5c0f9245737"
        ]
       ],
       [
@@ -3587,6 +7250,17 @@
         "wa:99906ecb221d0fff",
         "tk:8d5f5a7491d92196"
        ]
+      ],
+      [
+       [
+        "wa:9766c0f65f5abd84",
+        "tk:e29b22e203a3c448"
+       ],
+       [
+        "wa:dddc71e89f946664",
+        "tk:3db7cce55333264b",
+        "sa:99b0aac2a81b5506"
+       ]
       ]
      ],
      "pos": [
@@ -3595,16 +7269,16 @@
        0
       ],
       [
-       0,
-       1
-      ],
-      [
        2,
        1
       ],
       [
        0,
        2
+      ],
+      [
+       2,
+       0
       ]
      ],
      "kinds": [
@@ -3648,12 +7322,8 @@
      "pages": 4,
      "cards": [
       [
-       "91d40848184246ab",
-       "9a9405f583fd6062"
-      ],
-      [
-       "09ab03441b7763b9",
-       "2ff7efcf41e4781f"
+       "1ffd8edf5c437852",
+       "0fecd26f904a46af"
       ],
       [
        "ee9faad2ad428cac",
@@ -3662,16 +7332,16 @@
       [
        "a22de69e531525cb",
        "c9108c712eeb5114"
+      ],
+      [
+       "2b19792f1a72f22a",
+       "09ab03441b7763b9"
       ]
      ],
      "tasks": [
       [
-       "69108b5a74dd74b3",
-       "a4dd8a5422ff664d"
-      ],
-      [
-       "c862cbba9ce9682b",
-       "072b9467eed6ef76"
+       "05781e6e9babdabf",
+       "8e1a6dbb4d841ccc"
       ],
       [
        "18691d355bf93d36",
@@ -3680,29 +7350,23 @@
       [
        "94525ff64c1baf96",
        "6f90b6c57d8cb036"
+      ],
+      [
+       "8a1bcb21272698b6",
+       "c862cbba9ce9682b"
       ]
      ],
      "more": [
       [
        [
-        "wa:e611574f751cedab",
-        "tk:ae7eab754e6f40cd",
-        "sa:7b4d37ea14a7f63f"
+        "wa:a2210f6ac580368f",
+        "tk:ceefd99072b1482a",
+        "sa:c0e03e7758e0d8a6"
        ],
        [
-        "wa:f845b745056c150f",
-        "tk:b2051fec2817c9ea"
-       ]
-      ],
-      [
-       [
-        "wa:f37862d9661e7d22",
-        "tk:d5cbe137f7bf1510",
-        "sa:f40619faf3acf55d"
-       ],
-       [
-        "wa:9766c0f65f5abd84",
-        "tk:e29b22e203a3c448"
+        "wa:1052a91e26b87342",
+        "tk:35715ac0024a0fd0",
+        "sa:38b2c47d7dd98a88"
        ]
       ],
       [
@@ -3729,6 +7393,18 @@
         "tk:6b7d7044f183d97f",
         "pa:080b6ca26b61b5db"
        ]
+      ],
+      [
+       [
+        "wa:b9cd604388e6b239",
+        "tk:12680476ad1e6cc9",
+        "sa:0714c2d066ab15e2"
+       ],
+       [
+        "wa:f37862d9661e7d22",
+        "tk:d5cbe137f7bf1510",
+        "sa:f40619faf3acf55d"
+       ]
       ]
      ],
      "pos": [
@@ -3738,15 +7414,15 @@
       ],
       [
        0,
-       2
-      ],
-      [
-       0,
        1
       ],
       [
        1,
        1
+      ],
+      [
+       2,
+       0
       ]
      ],
      "kinds": [
@@ -3844,6 +7520,17 @@
     {
      "part": 5,
      "slot": 5,
+     "unit": "de2-zeit-geld-umwandeln",
+     "unitSlug": "zeit-geld-umwandeln-und-schaetzen-klasse-2",
+     "lesson": 1,
+     "key": "1:units-give-different-numbers",
+     "title": "Körpermaße: Warum verschiedene Zahlen?",
+     "type": "G2-968",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
      "unit": "de2-malnehmen",
      "unitSlug": "malnehmen-gruppen-felder-und-erste-einmaleinsreihen-klasse-2",
      "lesson": 5,
@@ -3853,8 +7540,8 @@
      "tasks": 2
     },
     {
-     "part": 6,
-     "slot": 6,
+     "part": 7,
+     "slot": 7,
      "unit": "de2-teilen",
      "unitSlug": "teilen-verteilen-aufteilen-und-die-haelfte-klasse-2",
      "lesson": 4,
@@ -3864,20 +7551,20 @@
      "tasks": 1
     },
     {
-     "part": 7,
-     "slot": 7,
+     "part": 8,
+     "slot": 8,
      "unit": "g2-shapes-solids-symmetry",
      "unitSlug": "formen-koerper-und-symmetrie-klasse-2",
-     "lesson": 2,
-     "key": "2:flat-or-solid",
-     "title": "Flach oder räumlich? Flächen und Körper unterscheiden",
-     "type": "G2-244",
+     "lesson": 1,
+     "key": "2:2d-attributes",
+     "title": "Formen nach Ecken und Seiten sortieren",
+     "type": "G2-241",
      "tasks": 1
     }
    ],
    "forms": {
     "A": {
-     "pages": 3,
+     "pages": 4,
      "cards": [
       [
        "62023fab1b0e95f2",
@@ -3895,6 +7582,10 @@
        "5eff2e26db9da77b"
       ],
       [
+       "17a596b8e328e44f",
+       "f5dbf9675e8d1034"
+      ],
+      [
        "5561204943ea9c82",
        "d998ec81d5a62871"
       ],
@@ -3902,7 +7593,7 @@
        "1e24a3be768fb736"
       ],
       [
-       "89c8963d3401c4bb"
+       "43811b89f4bdb179"
       ]
      ],
      "tasks": [
@@ -3922,6 +7613,10 @@
        "96dd9f4d4c6289f5"
       ],
       [
+       "2d24bd5e6df08664",
+       "867793d593b0e066"
+      ],
+      [
        "c8495cd3246ba179",
        "926319a89144fa79"
       ],
@@ -3929,7 +7624,7 @@
        "d0ef10850db1a3a4"
       ],
       [
-       "3adcb05ea394fe62"
+       "093998dea126e148"
       ]
      ],
      "more": [
@@ -3964,6 +7659,17 @@
       ],
       [
        [
+        "wa:b8a7530b65c3f8ad",
+        "tk:91202b8d06903e6a",
+        "sa:0e528567a74c81d5"
+       ],
+       [
+        "wa:6ab4a2597c06272c",
+        "tk:2497d8d135e4a07b"
+       ]
+      ],
+      [
+       [
         "tk:beb1b910a3f439c5"
        ],
        [
@@ -3977,7 +7683,7 @@
       ],
       [
        [
-        "tk:97528355667b9026"
+        "tk:fad6db69a21bc548"
        ]
       ]
      ],
@@ -3998,6 +7704,10 @@
        0
       ],
       [
+       1,
+       0
+      ],
+      [
        null,
        null
       ],
@@ -4005,7 +7715,7 @@
        null
       ],
       [
-       6
+       2
       ]
      ],
      "kinds": [
@@ -4025,6 +7735,10 @@
        "choose 1 ·1"
       ],
       [
+       "one",
+       "one"
+      ],
+      [
        "w · w = ? ·0",
        "w · w = ? ·1"
       ],
@@ -4032,7 +7746,7 @@
        "w · w = ? w · w = ? w : w = ? w : w = ?"
       ],
       [
-       "choose 1"
+       "w w w w w w w w w w w w"
       ]
      ],
      "sizes": [
@@ -4052,6 +7766,10 @@
        0
       ],
       [
+       0,
+       0
+      ],
+      [
        6,
        50
       ],
@@ -4059,12 +7777,12 @@
        15
       ],
       [
-       0
+       6
       ]
      ]
     },
     "B": {
-     "pages": 3,
+     "pages": 4,
      "cards": [
       [
        "b4f9e8cffaea2f1a",
@@ -4082,6 +7800,10 @@
        "5f435e482df36228"
       ],
       [
+       "92e56a8fe63336c2",
+       "b46b0de67cc3abf4"
+      ],
+      [
        "672919f21bb45883",
        "d587c1473ab7d804"
       ],
@@ -4089,7 +7811,7 @@
        "48741ff7ac0dbe85"
       ],
       [
-       "f38b99b2d85edaab"
+       "ebfee45d3058ef74"
       ]
      ],
      "tasks": [
@@ -4109,6 +7831,10 @@
        "19b0204f546e775b"
       ],
       [
+       "2abc4537fc8ebaf2",
+       "978e9151479d295b"
+      ],
+      [
        "a1a5468c531bae74",
        "9079ebcf74c21761"
       ],
@@ -4116,7 +7842,7 @@
        "9b9ebb24bc93458a"
       ],
       [
-       "74b4f12a9713c792"
+       "339d27ca38f8a13c"
       ]
      ],
      "more": [
@@ -4151,6 +7877,17 @@
       ],
       [
        [
+        "wa:6433f3c24580b667",
+        "tk:9217497716080670",
+        "sa:e2bdb40d7216f805"
+       ],
+       [
+        "wa:8d3a27eebd71f0dd",
+        "tk:81c5a0bf5a60c3cc"
+       ]
+      ],
+      [
+       [
         "tk:e272990f7fb41c41"
        ],
        [
@@ -4164,7 +7901,7 @@
       ],
       [
        [
-        "tk:1f308526de955685"
+        "tk:96551f71b15144ad"
        ]
       ]
      ],
@@ -4185,6 +7922,10 @@
        2
       ],
       [
+       2,
+       2
+      ],
+      [
        null,
        null
       ],
@@ -4192,7 +7933,7 @@
        null
       ],
       [
-       6
+       1
       ]
      ],
      "kinds": [
@@ -4212,6 +7953,10 @@
        "choose 1 ·1"
       ],
       [
+       "one",
+       "one"
+      ],
+      [
        "w · w = ? ·0",
        "w · w = ? ·1"
       ],
@@ -4219,7 +7964,7 @@
        "w · w = ? w · w = ? w : w = ? w : w = ?"
       ],
       [
-       "choose 1"
+       "w w w w w w w w w w w w"
       ]
      ],
      "sizes": [
@@ -4239,6 +7984,10 @@
        0
       ],
       [
+       0,
+       0
+      ],
+      [
        4,
        40
       ],
@@ -4246,7 +7995,7 @@
        12
       ],
       [
-       0
+       6
       ]
      ]
     }
@@ -4717,7 +8466,7 @@
      "slot": 3,
      "unit": "de1-aufgabenfamilien-rechengeschichten",
      "unitSlug": "aufgabenfamilien-und-rechengeschichten-bis-10-klasse-1",
-     "lesson": 4,
+     "lesson": 6,
      "key": "1:write-the-equation",
      "title": "Die Rechnung zum Bild: Plus oder Minus?",
      "type": "G1-444",
@@ -4772,11 +8521,11 @@
      "slot": 8,
      "unit": "g1-shapes-measuring-graphs",
      "unitSlug": "formen-messen-und-diagramme-klasse-1",
-     "lesson": 1,
-     "key": "1:shape-attributes",
-     "title": "Dreieck, Rechteck, Quadrat: Woran erkenne ich die Form?",
-     "type": "G1-381",
-     "tasks": 1
+     "lesson": 9,
+     "key": "K:position-words#teach-position-words",
+     "title": "Auf, unter, neben, links und rechts",
+     "type": "K-064",
+     "tasks": 2
     }
    ],
    "forms": {
@@ -4796,7 +8545,7 @@
       ],
       [
        "97ecc0ef28c26417",
-       "1cbd48cd72df85e3"
+       "46439a66ca124663"
       ],
       [
        "133a317a955a1397",
@@ -4811,7 +8560,8 @@
        "4b0398e694c04490"
       ],
       [
-       "fa4c6f67557d3955"
+       "d926366476755b5b",
+       "6343fe1d891c9718"
       ]
      ],
      "tasks": [
@@ -4828,7 +8578,7 @@
       ],
       [
        "489279075757798f",
-       "b3451daf67619a66"
+       "a146b116baa62a93"
       ],
       [
        "71a1bed7afc59970",
@@ -4843,7 +8593,8 @@
        "7d9c570cf1b4003c"
       ],
       [
-       "2784c3d2b7dd0171"
+       "0d7bbe2ab89ddc12",
+       "35797db2368b625e"
       ]
      ],
      "more": [
@@ -4870,8 +8621,8 @@
         "tk:420d6f506060944c"
        ],
        [
-        "wa:fc7a9dd49952f6b8",
-        "tk:cba64b8c3a569f71"
+        "wa:51dff348b5be8345",
+        "tk:b01eb5089f85af8e"
        ]
       ],
       [
@@ -4900,8 +8651,16 @@
       ],
       [
        [
-        "wa:1b4f11f23780faca",
-        "tk:55a0f9c614fba0e7"
+        "wa:5417f219f698e136",
+        "tk:dffe9b43b6fd5f37",
+        "pa:485223a801b5629e",
+        "pf:079abb63bd2ceabc"
+       ],
+       [
+        "wa:7819d256a575631c",
+        "tk:5d89ab2729ba06d7",
+        "pa:d2ae8d9109f043f6",
+        "pf:c3cca42a0be607b7"
        ]
       ]
      ],
@@ -4919,7 +8678,7 @@
       ],
       [
        1,
-       2
+       0
       ],
       [
        null,
@@ -4934,6 +8693,242 @@
        null
       ],
       [
+       1,
+       3
+      ]
+     ],
+     "kinds": [
+      [
+       "?",
+       "?"
+      ],
+      [
+       "w + w = ? w + w = ?"
+      ],
+      [
+       "write 4 ·1",
+       "write 4 ·0"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "w − w = ? w − w = ?",
+       "w − w = ? w − w = ?"
+      ],
+      [
+       "w + w = ?",
+       "w − w = ?"
+      ],
+      [
+       "w w w ? w",
+       "w w w ? w"
+      ],
+      [
+       "w w w",
+       "w w w"
+      ]
+     ],
+     "sizes": [
+      [
+       8,
+       5
+      ],
+      [
+       8
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       18,
+       15
+      ],
+      [
+       17,
+       12
+      ],
+      [
+       12,
+       4
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "860bde2a0e43b64b",
+       "3f465346705e013a"
+      ],
+      [
+       "b1270ad3bd365d1d"
+      ],
+      [
+       "0753b2b02b271a58",
+       "6bcebaaad36cdb22"
+      ],
+      [
+       "bb6e1657696e7009",
+       "244cdcaeb0b7fe12"
+      ],
+      [
+       "5597cf5638d277b1",
+       "38435f58d603d8e0"
+      ],
+      [
+       "78bb30e04885b02d",
+       "5003c137f3845f4d"
+      ],
+      [
+       "aec74ecd68b3f339",
+       "36e71f7aae1616ca"
+      ],
+      [
+       "2fa5842cf117c685",
+       "d90fdde48db0fd2b"
+      ]
+     ],
+     "tasks": [
+      [
+       "ba77ee82466beb3e",
+       "77066b68b6b35189"
+      ],
+      [
+       "37f852dbd5641015"
+      ],
+      [
+       "ead61a92ea75a19f",
+       "6053330cfbca2ac5"
+      ],
+      [
+       "47db9b40839e6143",
+       "ade3e97ccfe87da6"
+      ],
+      [
+       "ed62678ff4c87702",
+       "341a6394863b51cb"
+      ],
+      [
+       "eb342ac420333865",
+       "75041f4b475b34d8"
+      ],
+      [
+       "74d32b774380d9e2",
+       "16dd2370ab00d560"
+      ],
+      [
+       "43bb2ad2ab0cf5ec",
+       "80eb57d68dc2b51f"
+      ]
+     ],
+     "more": [
+      [
+       [],
+       []
+      ],
+      [
+       [
+        "tk:ae5980b8123c3e79"
+       ]
+      ],
+      [
+       [
+        "tk:2a9540632f5729e8"
+       ],
+       [
+        "tk:d998e4624fc25799"
+       ]
+      ],
+      [
+       [
+        "wa:1df9e4d4a00b9fbf",
+        "tk:2c43fc7ee6260981"
+       ],
+       [
+        "wa:9a2a09b34871f9df",
+        "tk:760d4b5cea1bfca4"
+       ]
+      ],
+      [
+       [
+        "tk:157f5823e00ef6d0"
+       ],
+       [
+        "tk:bf049756553b099d"
+       ]
+      ],
+      [
+       [
+        "tk:6e20e1dc7967fec1"
+       ],
+       [
+        "tk:5df7c983a923333a"
+       ]
+      ],
+      [
+       [
+        "tk:057275b548b234ad"
+       ],
+       [
+        "tk:579eeaaa9ab78556"
+       ]
+      ],
+      [
+       [
+        "wa:55ee445fa428f741",
+        "tk:15ccf4312d858390",
+        "pa:35ff047d905075e1",
+        "pf:a8c232e4e0c2bde3"
+       ],
+       [
+        "wa:034ee08f9957cdbb",
+        "tk:f89c9b4a391df0cd",
+        "pa:e9d4e1da172c9110",
+        "pf:aab109ee3dd1ddc0"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
        1
       ]
      ],
@@ -4966,229 +8961,8 @@
        "w w w ? w"
       ],
       [
-       "choose 2"
-      ]
-     ],
-     "sizes": [
-      [
-       8,
-       5
-      ],
-      [
-       8
-      ],
-      [
-       0,
-       0
-      ],
-      [
-       0,
-       0
-      ],
-      [
-       18,
-       15
-      ],
-      [
-       17,
-       12
-      ],
-      [
-       12,
-       4
-      ],
-      [
-       0
-      ]
-     ]
-    },
-    "B": {
-     "pages": 4,
-     "cards": [
-      [
-       "860bde2a0e43b64b",
-       "3f465346705e013a"
-      ],
-      [
-       "b1270ad3bd365d1d"
-      ],
-      [
-       "0753b2b02b271a58",
-       "6bcebaaad36cdb22"
-      ],
-      [
-       "bb6e1657696e7009",
-       "bbec702ce1ef7f45"
-      ],
-      [
-       "5597cf5638d277b1",
-       "38435f58d603d8e0"
-      ],
-      [
-       "78bb30e04885b02d",
-       "5003c137f3845f4d"
-      ],
-      [
-       "aec74ecd68b3f339",
-       "36e71f7aae1616ca"
-      ],
-      [
-       "be4d9ff78d66df35"
-      ]
-     ],
-     "tasks": [
-      [
-       "ba77ee82466beb3e",
-       "77066b68b6b35189"
-      ],
-      [
-       "37f852dbd5641015"
-      ],
-      [
-       "ead61a92ea75a19f",
-       "6053330cfbca2ac5"
-      ],
-      [
-       "47db9b40839e6143",
-       "4f7fa7c6197ebd49"
-      ],
-      [
-       "ed62678ff4c87702",
-       "341a6394863b51cb"
-      ],
-      [
-       "eb342ac420333865",
-       "75041f4b475b34d8"
-      ],
-      [
-       "74d32b774380d9e2",
-       "16dd2370ab00d560"
-      ],
-      [
-       "5b9a64d11ca04769"
-      ]
-     ],
-     "more": [
-      [
-       [],
-       []
-      ],
-      [
-       [
-        "tk:ae5980b8123c3e79"
-       ]
-      ],
-      [
-       [
-        "tk:2a9540632f5729e8"
-       ],
-       [
-        "tk:d998e4624fc25799"
-       ]
-      ],
-      [
-       [
-        "wa:1df9e4d4a00b9fbf",
-        "tk:2c43fc7ee6260981"
-       ],
-       [
-        "wa:d08830304672e935",
-        "tk:0141451521b188d6"
-       ]
-      ],
-      [
-       [
-        "tk:157f5823e00ef6d0"
-       ],
-       [
-        "tk:bf049756553b099d"
-       ]
-      ],
-      [
-       [
-        "tk:6e20e1dc7967fec1"
-       ],
-       [
-        "tk:5df7c983a923333a"
-       ]
-      ],
-      [
-       [
-        "tk:057275b548b234ad"
-       ],
-       [
-        "tk:579eeaaa9ab78556"
-       ]
-      ],
-      [
-       [
-        "wa:b313170890f42ea0",
-        "tk:3362af72f4d02550"
-       ]
-      ]
-     ],
-     "pos": [
-      [
-       null,
-       null
-      ],
-      [
-       null
-      ],
-      [
-       null,
-       null
-      ],
-      [
-       1,
-       2
-      ],
-      [
-       null,
-       null
-      ],
-      [
-       null,
-       null
-      ],
-      [
-       null,
-       null
-      ],
-      [
-       2
-      ]
-     ],
-     "kinds": [
-      [
-       "?",
-       "?"
-      ],
-      [
-       "w + w = ? w + w = ?"
-      ],
-      [
-       "write 4 ·1",
-       "write 4 ·0"
-      ],
-      [
-       "choose 1",
-       "choose 1"
-      ],
-      [
-       "w − w = ? w − w = ?",
-       "w − w = ? w − w = ?"
-      ],
-      [
-       "w + w = ?",
-       "w − w = ?"
-      ],
-      [
-       "w w w ? w",
-       "w w w ? w"
-      ],
-      [
-       "choose 2"
+       "w w w",
+       "w w w"
       ]
      ],
      "sizes": [
@@ -5220,6 +8994,7 @@
        5
       ],
       [
+       0,
        0
       ]
      ]
@@ -5240,7 +9015,7 @@
      "slot": 1,
      "unit": "de2-miteinander-sprechen",
      "unitSlug": "miteinander-sprechen-und-zuhoeren-klasse-2",
-     "lesson": 4,
+     "lesson": 6,
      "key": "2:voice-and-effect",
      "title": "So klingt meine Stimme: laut, leise, schnell, langsam",
      "type": "G2-658",
@@ -5251,7 +9026,7 @@
      "slot": 2,
      "unit": "g2-sentences-and-grammar",
      "unitSlug": "saetze-und-grammatik-klasse-2",
-     "lesson": 4,
+     "lesson": 6,
      "key": "2:verb-forms",
      "title": "Verben verändern sich: ich, du, er, wir, ihr, sie",
      "type": "G2-317",
@@ -5260,17 +9035,28 @@
     {
      "part": 3,
      "slot": 3,
-     "unit": "g2-spelling-and-word-building",
-     "unitSlug": "rechtschreiben-und-woerter-bilden-klasse-2",
-     "lesson": 6,
-     "key": "2:prefixes",
-     "title": "Vorsilben: un-, ein-, aus- und um-",
-     "type": "G2-320",
+     "unit": "de2-wortarten-und-saetze",
+     "unitSlug": "wortarten-und-saetze-untersuchen-klasse-2",
+     "lesson": 7,
+     "key": "3:sentence-parts#satzglieder-umstellen",
+     "title": "Die Umstellprobe: Satzglieder finden",
+     "type": "G3-659",
      "tasks": 2
     },
     {
      "part": 4,
      "slot": 4,
+     "unit": "g2-spelling-and-word-building",
+     "unitSlug": "rechtschreiben-und-woerter-bilden-klasse-2",
+     "lesson": 5,
+     "key": "2:compound-words#wortstern",
+     "title": "Wortstern: ein Wort, viele Zusammensetzungen",
+     "type": "G2-316",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
      "unit": "de2-wortschatz",
      "unitSlug": "wortschatz-gleiche-bedeutung-und-wortfelder-klasse-2",
      "lesson": 1,
@@ -5280,19 +9066,19 @@
      "tasks": 2
     },
     {
-     "part": 5,
-     "slot": 5,
+     "part": 6,
+     "slot": 6,
      "unit": "g2-stories-facts-and-writing",
      "unitSlug": "geschichten-steckbriefe-und-schreibschrift-klasse-2",
-     "lesson": 6,
+     "lesson": 7,
      "key": "2:cursive-writing",
      "title": "Schreibschrift: Buchstaben verbinden",
      "type": "G2-377",
      "tasks": 2
     },
     {
-     "part": 6,
-     "slot": 6,
+     "part": 7,
+     "slot": 7,
      "unit": "de2-buecher-und-maerchen",
      "unitSlug": "buecher-buecherei-und-maerchen-klasse-2",
      "lesson": 1,
@@ -5302,8 +9088,8 @@
      "tasks": 2
     },
     {
-     "part": 7,
-     "slot": 7,
+     "part": 8,
+     "slot": 8,
      "unit": "de2-schreibschrift",
      "unitSlug": "schreibschrift-buchstaben-woerter-und-saetze-klasse-2",
      "lesson": 1,
@@ -5313,8 +9099,8 @@
      "tasks": 2
     },
     {
-     "part": 8,
-     "slot": 8,
+     "part": 9,
+     "slot": 9,
      "unit": "de2-rechtschreibstrategien",
      "unitSlug": "rechtschreibstrategien-nachdenken-und-merken-klasse-2",
      "lesson": 1,
@@ -5324,19 +9110,30 @@
      "tasks": 2
     },
     {
-     "part": 9,
-     "slot": 9,
+     "part": 10,
+     "slot": 10,
+     "unit": "de2-richtig-schreiben",
+     "unitSlug": "richtig-schreiben-lang-oder-kurz-endungen-woerterbuch-klasse-2",
+     "lesson": 2,
+     "key": "2:unstressed-endings",
+     "title": "Wörter mit -el, -er und -en am Ende",
+     "type": "G2-891",
+     "tasks": 2
+    },
+    {
+     "part": 11,
+     "slot": 11,
      "unit": "de2-erzaehlen-und-briefe",
      "unitSlug": "erzaehlen-einladen-und-briefe-schreiben-klasse-2",
-     "lesson": 5,
+     "lesson": 9,
      "key": "2:friendly-letter",
      "title": "Einen Brief schreiben",
      "type": "G2-673",
      "tasks": 2
     },
     {
-     "part": 10,
-     "slot": 10,
+     "part": 12,
+     "slot": 12,
      "unit": "de2-gedichte-und-fluessig-lesen",
      "unitSlug": "gedichte-und-fluessig-lesen-klasse-2",
      "lesson": 1,
@@ -5348,7 +9145,7 @@
    ],
    "forms": {
     "A": {
-     "pages": 4,
+     "pages": 5,
      "cards": [
       [
        "1a579c70d36ba3de",
@@ -5359,8 +9156,12 @@
        "90672887759ab53f"
       ],
       [
-       "868268413c0546de",
-       "16b3595e7b64b95c"
+       "54e3a03d96e463b6",
+       "d65ac725bd2546d2"
+      ],
+      [
+       "7655653ec833d73d",
+       "86cabcc2ef6353ac"
       ],
       [
        "4a6d383e1eb82ad6",
@@ -5383,6 +9184,10 @@
        "93e57f9757347554"
       ],
       [
+       "b6746a38c7311390",
+       "54fa7eff5caf5ffe"
+      ],
+      [
        "e62a218b7bb0f331",
        "313d2e4940177410"
       ],
@@ -5401,8 +9206,12 @@
        "383d059b009a3771"
       ],
       [
-       "23e72460c9f938b1",
-       "24a5f8ad5e49f6e2"
+       "1b26bc1c07509174",
+       "2ec7a99b3fe59919"
+      ],
+      [
+       "b15de0ed7fc75fc8",
+       "25f4bf49678a51b1"
       ],
       [
        "48f8d99290ca0b98",
@@ -5423,6 +9232,10 @@
       [
        "61d2791c76e58c24",
        "a6edbb71813d1a2f"
+      ],
+      [
+       "6dc81ba48e6847c2",
+       "c5bd3c02810da26c"
       ],
       [
        "0f9d26b7a9630d8a",
@@ -5456,12 +9269,22 @@
       ],
       [
        [
-        "wa:fd66480ae7e43bc0",
-        "tk:f099c698517dbdb2"
+        "wa:c1e661eb9f62ec12",
+        "tk:d4c55ec0cfd1dbff"
        ],
        [
-        "wa:2546bce49396a3e2",
-        "tk:bcdecc8cf64b5cf3"
+        "wa:0c0912d4e2c588fb",
+        "tk:36fa5b111b1d44f6"
+       ]
+      ],
+      [
+       [
+        "tk:d3997d2cdd7e9c9c",
+        "pa:94d0c863459f9811"
+       ],
+       [
+        "tk:9afdd948533c66cc",
+        "pa:a6d42fcac2eaf342"
        ]
       ],
       [
@@ -5512,6 +9335,14 @@
       ],
       [
        [
+        "tk:512fa6a8383611b6"
+       ],
+       [
+        "tk:8c53a24b8747a262"
+       ]
+      ],
+      [
+       [
         "wa:0ebe37d0491a94ec",
         "tk:81a7ffc6c62ee6a6"
        ],
@@ -5545,6 +9376,10 @@
        null
       ],
       [
+       null,
+       null
+      ],
+      [
        0,
        1
       ],
@@ -5566,6 +9401,10 @@
       ],
       [
        1,
+       0
+      ],
+      [
+       1,
        2
       ],
       [
@@ -5577,6 +9416,10 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "write 1",
+       "write 1"
       ],
       [
        "write 1",
@@ -5605,6 +9448,10 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "one",
+       "one"
       ],
       [
        "choose 1",
@@ -5655,11 +9502,19 @@
       [
        0,
        0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
       ]
      ]
     },
     "B": {
-     "pages": 4,
+     "pages": 5,
      "cards": [
       [
        "8a201270399a06dd",
@@ -5670,8 +9525,12 @@
        "d7277ea3b61d559e"
       ],
       [
-       "ecf1d3fc47c05808",
-       "2f82d4e6e268a00d"
+       "08b00b368577503f",
+       "e2ce50ac27df226c"
+      ],
+      [
+       "b9ace81e9407e61b",
+       "5762bd3221a3271c"
       ],
       [
        "b5eb2a70ac653dd5",
@@ -5694,6 +9553,10 @@
        "3c2abc3d98c17808"
       ],
       [
+       "b778d06644468997",
+       "7c4b77e60b7a4d6e"
+      ],
+      [
        "5fb0c0ba82896d07",
        "ec97bf2b1c2c592c"
       ],
@@ -5712,8 +9575,12 @@
        "16deb34475fb210f"
       ],
       [
-       "5db52e17552d3692",
-       "e17782fac3c47864"
+       "3d38cd89c041a529",
+       "3e98b213be6d4ee0"
+      ],
+      [
+       "23066b053d0bc4ee",
+       "f0e2ae5e8f673aa6"
       ],
       [
        "053541d35f1ac863",
@@ -5734,6 +9601,10 @@
       [
        "a50bce4c1d3bf22d",
        "ca807d8b6250d78f"
+      ],
+      [
+       "6e094bae99ab1b93",
+       "1674cda7ded1a383"
       ],
       [
        "5ae23030074dfff4",
@@ -5767,12 +9638,22 @@
       ],
       [
        [
-        "wa:f1a1b1427efc5685",
-        "tk:52d8875ad1172808"
+        "wa:e0ac1a42fe73db7e",
+        "tk:7273105135fc21c9"
        ],
        [
-        "wa:4c6fb05b67bb80cc",
-        "tk:f8f290a084faca6f"
+        "wa:c2b2a5c1f0a94129",
+        "tk:a4bd9a57a4e9500d"
+       ]
+      ],
+      [
+       [
+        "tk:88fdba5fa30369e4",
+        "pa:39edcc38e874b3ef"
+       ],
+       [
+        "tk:69696e4a0c783ebc",
+        "pa:f8bf9e73ce4b2693"
        ]
       ],
       [
@@ -5823,6 +9704,14 @@
       ],
       [
        [
+        "tk:c111299702cb6a95"
+       ],
+       [
+        "tk:1587a13b516fa83a"
+       ]
+      ],
+      [
+       [
         "wa:05a944346fe71466",
         "tk:9f408299c18f2db2"
        ],
@@ -5856,6 +9745,10 @@
        null
       ],
       [
+       null,
+       null
+      ],
+      [
        0,
        1
       ],
@@ -5877,6 +9770,10 @@
       ],
       [
        1,
+       0
+      ],
+      [
+       1,
        2
       ],
       [
@@ -5888,6 +9785,10 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "write 1",
+       "write 1"
       ],
       [
        "write 1",
@@ -5918,6 +9819,10 @@
        "choose 1"
       ],
       [
+       "one",
+       "one"
+      ],
+      [
        "choose 1",
        "choose 1"
       ],
@@ -5927,6 +9832,14 @@
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -5985,7 +9898,7 @@
      "slot": 1,
      "unit": "de2-miteinander-sprechen",
      "unitSlug": "miteinander-sprechen-und-zuhoeren-klasse-2",
-     "lesson": 4,
+     "lesson": 6,
      "key": "2:voice-and-effect",
      "title": "So klingt meine Stimme: laut, leise, schnell, langsam",
      "type": "G2-658",
@@ -5996,7 +9909,7 @@
      "slot": 2,
      "unit": "de2-miteinander-sprechen",
      "unitSlug": "miteinander-sprechen-und-zuhoeren-klasse-2",
-     "lesson": 5,
+     "lesson": 8,
      "key": "2:polite-requests",
      "title": "Höflich bitten: Wie wirkt mein Satz?",
      "type": "G2-659",
@@ -6018,7 +9931,7 @@
      "slot": 4,
      "unit": "g2-sentences-and-grammar",
      "unitSlug": "saetze-und-grammatik-klasse-2",
-     "lesson": 4,
+     "lesson": 6,
      "key": "2:verb-forms",
      "title": "Verben verändern sich: ich, du, er, wir, ihr, sie",
      "type": "G2-317",
@@ -6027,23 +9940,23 @@
     {
      "part": 5,
      "slot": 5,
-     "unit": "g2-spelling-and-word-building",
-     "unitSlug": "rechtschreiben-und-woerter-bilden-klasse-2",
-     "lesson": 4,
-     "key": "1:root-words",
-     "title": "Wortfamilien: Welches Wort gehört dazu?",
-     "type": "G1-397",
-     "tasks": 1
+     "unit": "de2-wortarten-und-saetze",
+     "unitSlug": "wortarten-und-saetze-untersuchen-klasse-2",
+     "lesson": 5,
+     "key": "2:verb-forms#grundform-finden",
+     "title": "Das Verb und seine Grundform",
+     "type": "G2-337",
+     "tasks": 2
     },
     {
      "part": 6,
      "slot": 6,
      "unit": "g2-spelling-and-word-building",
      "unitSlug": "rechtschreiben-und-woerter-bilden-klasse-2",
-     "lesson": 6,
-     "key": "2:prefixes",
-     "title": "Vorsilben: un-, ein-, aus- und um-",
-     "type": "G2-320",
+     "lesson": 4,
+     "key": "2:compound-words#fugen-n-und-wortdetektiv",
+     "title": "Fugen-n oder nicht? Der Wort-Detektiv",
+     "type": "G2-329",
      "tasks": 2
     }
    ],
@@ -6067,11 +9980,12 @@
        "7576f3db7e962aaf"
       ],
       [
-       "5e0b2280b50c6212"
+       "06133a42787b85e4",
+       "9a58cb53a1da7306"
       ],
       [
-       "63a8824c45aa21f1",
-       "3936cbb3fe316388"
+       "92f987d8bc21abfa",
+       "d336b2996f5cc788"
       ]
      ],
      "tasks": [
@@ -6091,11 +10005,12 @@
        "aaacbdbb7f3ab415"
       ],
       [
-       "53193faa0569908f"
+       "dec58a15ddf67537",
+       "43958160ab96ac4e"
       ],
       [
-       "24a373f0067abc4b",
-       "a7b83f6d4851ff05"
+       "8cf4528ee31aca90",
+       "d51ccef92f95e6ec"
       ]
      ],
      "more": [
@@ -6143,18 +10058,26 @@
       ],
       [
        [
-        "tk:0f5e5d3ffc0b347c",
-        "pa:e1cc0e530fea4941"
+        "wa:0e5307ecbe5ae614",
+        "tk:85ea3f5b19b40d4d",
+        "pa:4eeaddb61bd50408"
+       ],
+       [
+        "wa:158aed7b9603b579",
+        "tk:f27fc271764719bb",
+        "pa:2ec2ee66646ef4d7"
        ]
       ],
       [
        [
-        "wa:5c710b07e5a10bd5",
-        "tk:95bf13c20857e31d"
+        "wa:0f5e1325163b4616",
+        "tk:0ab7e56ce010d7ec",
+        "pa:f80dacb8d659228a"
        ],
        [
-        "wa:c18971e6bbda9052",
-        "tk:9fc4d289eac7fea2"
+        "wa:5c67921c443a0f94",
+        "tk:b64ff10e8617cbdf",
+        "pa:1255791dfb56286e"
        ]
       ]
      ],
@@ -6175,7 +10098,8 @@
        null
       ],
       [
-       0
+       0,
+       1
       ],
       [
        null,
@@ -6199,6 +10123,7 @@
        "write 1"
       ],
       [
+       "choose 1",
        "choose 1"
       ],
       [
@@ -6223,6 +10148,7 @@
        0
       ],
       [
+       0,
        0
       ],
       [
@@ -6250,11 +10176,12 @@
        "088be3847c49e2dd"
       ],
       [
-       "61093b724f1a685e"
+       "6c0073141251b9b0",
+       "2dd5ea49630a83fc"
       ],
       [
-       "cb64cdcc169ae98d",
-       "53db126dbf8fba9f"
+       "90f741ba5a0a39fc",
+       "7ee33dc1f78c76ed"
       ]
      ],
      "tasks": [
@@ -6274,11 +10201,12 @@
        "f54cb4f2cdd35b96"
       ],
       [
-       "647fffc2245fb59a"
+       "17e6a01dd38cd80b",
+       "ed3196a921c0d0f9"
       ],
       [
-       "e0c1c8faedcc0b17",
-       "e6b5041800031040"
+       "f1e790aa7c9bf57b",
+       "ee21dbb134abb28e"
       ]
      ],
      "more": [
@@ -6326,18 +10254,25 @@
       ],
       [
        [
-        "tk:41828b5f923931e7",
-        "pa:046bcf2634b78e43"
+        "wa:44183e548e617299",
+        "tk:ba3752de5f2f63e0",
+        "pa:137d157fc3cc9ff1"
+       ],
+       [
+        "wa:3d9d474c65e21a0a",
+        "tk:0cd3c11adadfa6ac"
        ]
       ],
       [
        [
-        "wa:23dfb12abbb5d565",
-        "tk:34e86556af5d7699"
+        "wa:516f406ede546edc",
+        "tk:1c0ae015b7d5b098",
+        "pa:22def5a22d4fdcb3"
        ],
        [
-        "wa:4c188418de0b3e07",
-        "tk:3310a646494594e0"
+        "wa:2785954aaa222234",
+        "tk:386f03ced1d26920",
+        "pa:6150066f3d0fc7c0"
        ]
       ]
      ],
@@ -6358,7 +10293,8 @@
        null
       ],
       [
-       0
+       0,
+       1
       ],
       [
        null,
@@ -6382,6 +10318,7 @@
        "write 1"
       ],
       [
+       "choose 1",
        "choose 1"
       ],
       [
@@ -6406,6 +10343,7 @@
        0
       ],
       [
+       0,
        0
       ],
       [
@@ -6430,7 +10368,7 @@
      "slot": 1,
      "unit": "de1-ankommen",
      "unitSlug": "ankommen-zuhoeren-erzaehlen-und-laute-hoeren-klasse-1",
-     "lesson": 6,
+     "lesson": 10,
      "key": "K:count-syllables",
      "title": "Silben klatschen und zählen",
      "type": "K-233",
@@ -6452,7 +10390,7 @@
      "slot": 3,
      "unit": "de1-buchstaben-bis-weihnachten",
      "unitSlug": "neue-buchstaben-bis-weihnachten-klasse-1",
-     "lesson": 5,
+     "lesson": 6,
      "key": "1:letter-sound-intro#f-und-h",
      "title": "Die Buchstaben F f und H h",
      "type": "G1-691",
@@ -6494,23 +10432,23 @@
     {
      "part": 7,
      "slot": 7,
-     "unit": "g1-reading-sentences-and-stories",
-     "unitSlug": "saetze-und-geschichten-lesen-klasse-1",
-     "lesson": 2,
-     "key": "1:cloze",
-     "title": "Das fehlende Wort einsetzen",
-     "type": "G1-350",
-     "tasks": 1
+     "unit": "de1-laute-reime-silben",
+     "unitSlug": "genau-hinhoeren-laute-reime-und-silben-klasse-1",
+     "lesson": 1,
+     "key": "K:sound-position#anlaut-inlaut-auslaut",
+     "title": "Anlaut, Inlaut, Auslaut: den Buchstaben schreiben",
+     "type": "K-226",
+     "tasks": 3
     },
     {
      "part": 8,
      "slot": 8,
-     "unit": "g1-words-and-how-they-work",
-     "unitSlug": "abc-nomen-begleiter-und-gegenteile-klasse-1",
+     "unit": "de1-lesen-ueben",
+     "unitSlug": "lesen-ueben-lesehefte-leseauftraege-und-saetze-klasse-1",
      "lesson": 4,
-     "key": "1:opposites",
-     "title": "Gegenteile",
-     "type": "G1-337",
+     "key": "1:cloze#das-richtige-wort",
+     "title": "Lückensätze: das richtige Wort einsetzen",
+     "type": "G1-367",
      "tasks": 2
     }
    ],
@@ -6520,7 +10458,7 @@
      "cards": [
       [
        "ef496c507ec1bc92",
-       "38c11b6fd8eedd48",
+       "5d5f678b68f6ce55",
        "7678ebff4b298046"
       ],
       [
@@ -6535,7 +10473,7 @@
        "a01e7597b05b4fb7"
       ],
       [
-       "7fa62a7450711fa1",
+       "ac4cf7dda0ce68b1",
        "0f848c0b66f80d6f"
       ],
       [
@@ -6543,17 +10481,19 @@
        "a42c478f6b32e486"
       ],
       [
-       "c094d26e3f9a099b"
+       "2a5a085a9a1bb9c8",
+       "07a23f6389ec266c",
+       "578aeb5a6ba61981"
       ],
       [
-       "a0593283eb648535",
-       "f136a13768037743"
+       "3277e95f11ee57f7",
+       "a15c7d3ac00a4be1"
       ]
      ],
      "tasks": [
       [
        "6a52f148127afc10",
-       "ee8ce3c1f158a7dc",
+       "39f6551e76fa3e54",
        "2743aa2ecea927e0"
       ],
       [
@@ -6568,7 +10508,7 @@
        "3c624f1072b9e241"
       ],
       [
-       "dcf175da151c5418",
+       "00d41b42984fd7e2",
        "e256dd0d19b75bf2"
       ],
       [
@@ -6576,11 +10516,13 @@
        "f1f320479282491e"
       ],
       [
-       "de09eab7438b4900"
+       "d83ee66814eb49e0",
+       "dd62beceb24c06e2",
+       "8644ae4795257b75"
       ],
       [
-       "888644e8f5873406",
-       "93c7e6ddb6dd268c"
+       "7dcbb059766c4ddc",
+       "0da4dc5c7ad17de4"
       ]
      ],
      "more": [
@@ -6589,7 +10531,7 @@
         "tk:eb30fb2a9ab92042"
        ],
        [
-        "tk:b6fd2ef60b647a91"
+        "tk:3a5bff3b4deb6afa"
        ],
        [
         "tk:8d1c77fe097ffb6f"
@@ -6619,8 +10561,8 @@
       ],
       [
        [
-        "tk:02dfac070f4dcfb6",
-        "pa:04ebad196867636d"
+        "tk:20ffe007a692aa81",
+        "pa:44c293232dbd7dc0"
        ],
        [
         "tk:7a498594fc7513b0",
@@ -6639,18 +10581,25 @@
       ],
       [
        [
-        "wa:8163f498cbfc64c8",
-        "tk:2112b7101d66df91",
-        "pa:b382a7071de555d6",
-        "pf:97fb2db8f4291206"
+        "tk:7fadd13078cf6b44"
+       ],
+       [
+        "tk:0305d60da1ed1920"
+       ],
+       [
+        "tk:902da00fd809b117"
        ]
       ],
       [
        [
-        "tk:5db6e9dbfc114c93"
+        "wa:a7b99d491cb40dec",
+        "tk:a31f2e675c687ac3",
+        "pa:a8d2292e23f1d16a"
        ],
        [
-        "tk:d70ba600296e0b26"
+        "wa:5306ad222842d96f",
+        "tk:d5a3b22eaa372a36",
+        "pa:b1d99e624fb72b6a"
        ]
       ]
      ],
@@ -6680,11 +10629,13 @@
        0
       ],
       [
+       null,
+       null,
        null
       ],
       [
-       1,
-       2
+       null,
+       null
       ]
      ],
      "kinds": [
@@ -6713,11 +10664,13 @@
        "choose 1"
       ],
       [
+       "write 1",
+       "write 1",
        "write 1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "write 1",
+       "write 1"
       ]
      ],
      "sizes": [
@@ -6746,6 +10699,8 @@
        0
       ],
       [
+       0,
+       0,
        0
       ],
       [
@@ -6758,9 +10713,9 @@
      "pages": 4,
      "cards": [
       [
-       "bba9da888f88948e",
+       "d2d21fa541135e53",
        "2bdd14fb8b2a5b52",
-       "00e621ad37957012"
+       "929409a54345da97"
       ],
       [
        "877b6a948db063d9"
@@ -6775,25 +10730,27 @@
       ],
       [
        "2356b73794193ce7",
-       "ac4cf7dda0ce68b1"
+       "647451f7de6b9557"
       ],
       [
        "c43dc19354238f0c",
        "c1670fc08c03a86e"
       ],
       [
-       "c82042927b40633c"
+       "7974d716d7d56f28",
+       "541eb6699cd6df4d",
+       "4a27f37c489be7fc"
       ],
       [
-       "68f9f6b0d24d1d37",
-       "41b255a48ac32bd2"
+       "789578229f5d0f40",
+       "603c52aa8b5cfef5"
       ]
      ],
      "tasks": [
       [
-       "c934f2509210ea5c",
+       "82108bb109ea2923",
        "52d5920ced28d924",
-       "0f516ef6e935fa6b"
+       "482a9f9e1f54c8f0"
       ],
       [
        "5777dfc38f6203f3"
@@ -6808,30 +10765,32 @@
       ],
       [
        "5063e1e068ea4391",
-       "14e15c25143f0b8f"
+       "04ecfcafd65260a0"
       ],
       [
        "9d3cf5d2e3e021be",
        "12cb6b7f532032a8"
       ],
       [
-       "db28bc55c3a8cf53"
+       "bd6c172a0b78ce20",
+       "821eea2b3f8147f3",
+       "6d20128b9c51cce1"
       ],
       [
-       "6e165e6a3ece3ba8",
-       "0fcfc3f3d2ff853d"
+       "71d47df91eef2881",
+       "df708eae3cf49342"
       ]
      ],
      "more": [
       [
        [
-        "tk:3a660d7354cd93fc"
+        "tk:5f4564a3ac83df92"
        ],
        [
         "tk:c8001687799d314d"
        ],
        [
-        "tk:0045ed4042c2980f"
+        "tk:6f2fca88d036e277"
        ]
       ],
       [
@@ -6862,8 +10821,8 @@
         "pa:2245fd8d4999dd4b"
        ],
        [
-        "tk:a3a8b1f1cc18af72",
-        "pa:6a7aab9ddbf75295"
+        "tk:5bd7972d22ee4246",
+        "pa:0135c04e108c131e"
        ]
       ],
       [
@@ -6878,18 +10837,25 @@
       ],
       [
        [
-        "wa:01639331ce5b3551",
-        "tk:40104505578e02c3",
-        "pa:a7fbdbdf1dc6d5b2",
-        "pf:a6d79dc12a71fac6"
+        "tk:52913780b6cb2f50"
+       ],
+       [
+        "tk:cefa38f51901786f"
+       ],
+       [
+        "tk:848a1288d81ee103"
        ]
       ],
       [
        [
-        "tk:87165a8f6b7ba4a0"
+        "wa:9d167a5716445a4f",
+        "tk:e30138b3816d24d2",
+        "pa:56be49681ccd6458"
        ],
        [
-        "tk:4a6a6e8b7bb0154b"
+        "wa:e6e0cc23a226fc53",
+        "tk:056d49887f484b9a",
+        "pa:93c917f39ed654d5"
        ]
       ]
      ],
@@ -6919,11 +10885,13 @@
        1
       ],
       [
+       null,
+       null,
        null
       ],
       [
-       1,
-       2
+       null,
+       null
       ]
      ],
      "kinds": [
@@ -6952,11 +10920,13 @@
        "choose 1"
       ],
       [
+       "write 1",
+       "write 1",
        "write 1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "write 1",
+       "write 1"
       ]
      ],
      "sizes": [
@@ -6985,6 +10955,8 @@
        0
       ],
       [
+       0,
+       0,
        0
       ],
       [
@@ -7062,6 +11034,17 @@
     {
      "part": 6,
      "slot": 6,
+     "unit": "su2-wiese-und-hecke",
+     "unitSlug": "wiese-und-hecke-pflanzen-und-tiere-klasse-2",
+     "lesson": 1,
+     "key": "2:meadow-plants",
+     "title": "Pflanzen der Wiese bestimmen",
+     "type": "G2-696",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "slot": 7,
      "unit": "su2-wasser-und-stoffe",
      "unitSlug": "wasser-und-andere-stoffe-untersuchen-klasse-2",
      "lesson": 1,
@@ -7071,25 +11054,14 @@
      "tasks": 2
     },
     {
-     "part": 7,
-     "slot": 7,
+     "part": 8,
+     "slot": 8,
      "unit": "su2-umwelt-muell-wasser-energie",
      "unitSlug": "achtsam-mit-der-umwelt-muell-wasser-energie-klasse-2",
      "lesson": 2,
      "key": "2:avoid-waste",
      "title": "Müll vermeiden und wiederverwenden",
      "type": "G2-693",
-     "tasks": 2
-    },
-    {
-     "part": 8,
-     "slot": 8,
-     "unit": "su2-wiese-und-hecke",
-     "unitSlug": "wiese-und-hecke-pflanzen-und-tiere-klasse-2",
-     "lesson": 1,
-     "key": "2:meadow-plants",
-     "title": "Pflanzen der Wiese bestimmen",
-     "type": "G2-696",
      "tasks": 2
     },
     {
@@ -7129,16 +11101,16 @@
        "2519c54e8c747cc6"
       ],
       [
+       "f3e39efa492a9b5c",
+       "4e4fc6f350a4a6d0"
+      ],
+      [
        "ef77b383e491e234",
        "abc90ca78eef955b"
       ],
       [
        "f329d5259669ef07",
        "508c89fb2bbd13ef"
-      ],
-      [
-       "f3e39efa492a9b5c",
-       "4e4fc6f350a4a6d0"
       ],
       [
        "194e4f6baf3a88a3",
@@ -7167,16 +11139,16 @@
        "f97f7b360ec3b27a"
       ],
       [
+       "b3cd1430320bc216",
+       "5e4bfb4fa0f3cb59"
+      ],
+      [
        "4ae66dd1095babdc",
        "b1279e15df8c51b0"
       ],
       [
        "7b4dcd48bd26f720",
        "ec4b444e368c55b5"
-      ],
-      [
-       "b3cd1430320bc216",
-       "5e4bfb4fa0f3cb59"
       ],
       [
        "50fa86861a496db8",
@@ -7243,6 +11215,18 @@
       ],
       [
        [
+        "wa:d6025ccd3af831ee",
+        "tk:b6e08d4e438ed042",
+        "pa:243388643bb9bd5e"
+       ],
+       [
+        "wa:4e8b6024d6c608f0",
+        "tk:fc8a7dc190f4fe41",
+        "sa:2be05f41a868dc06"
+       ]
+      ],
+      [
+       [
         "wa:58c722b3b7868d0e",
         "tk:314e86803ed6a954",
         "sa:2aae0de5e2daaefc"
@@ -7262,18 +11246,6 @@
        [
         "wa:eca04166a77efa81",
         "tk:84035f873786e4cd"
-       ]
-      ],
-      [
-       [
-        "wa:d6025ccd3af831ee",
-        "tk:b6e08d4e438ed042",
-        "pa:243388643bb9bd5e"
-       ],
-       [
-        "wa:4e8b6024d6c608f0",
-        "tk:fc8a7dc190f4fe41",
-        "sa:2be05f41a868dc06"
        ]
       ],
       [
@@ -7311,16 +11283,16 @@
        0
       ],
       [
+       1,
+       2
+      ],
+      [
        2,
        1
       ],
       [
        2,
        0
-      ],
-      [
-       1,
-       2
       ],
       [
        0,
@@ -7428,16 +11400,16 @@
        "a548b8f3795bc161"
       ],
       [
+       "fa5f92c85c3b0bcb",
+       "58fcf16cf19820b0"
+      ],
+      [
        "fd858acb4f1682d6",
        "6592f9485e5e4d92"
       ],
       [
        "0b4c46ad80dc7a2d",
        "be5b13b64efa5021"
-      ],
-      [
-       "fa5f92c85c3b0bcb",
-       "58fcf16cf19820b0"
       ],
       [
        "5775428015bf95b6",
@@ -7466,16 +11438,16 @@
        "f4d753318e674ac4"
       ],
       [
+       "ee0fb1ca50e1f93f",
+       "0cc2ba4bc290b228"
+      ],
+      [
        "ffc48dec83da68e2",
        "c79e27505ce228ca"
       ],
       [
        "a8a4e8c91ea83255",
        "7d46f512e9176db9"
-      ],
-      [
-       "ee0fb1ca50e1f93f",
-       "0cc2ba4bc290b228"
       ],
       [
        "8737e9db3ee709b6",
@@ -7539,6 +11511,18 @@
       ],
       [
        [
+        "wa:b1cad00b27a57ae2",
+        "tk:a1cb0b0aff6595fb",
+        "sa:9ea2acaeb0acf582"
+       ],
+       [
+        "wa:d5ceeb31aac18ae0",
+        "tk:3214df8d18093646",
+        "pa:a74ef05c0e142139"
+       ]
+      ],
+      [
+       [
         "wa:0b018a881e0f1ebe",
         "tk:25a25244146623cf",
         "sa:d78655f1e438a425"
@@ -7556,18 +11540,6 @@
        [
         "wa:5479c105d163828b",
         "tk:bb02ca0330f6951b"
-       ]
-      ],
-      [
-       [
-        "wa:b1cad00b27a57ae2",
-        "tk:a1cb0b0aff6595fb",
-        "sa:9ea2acaeb0acf582"
-       ],
-       [
-        "wa:d5ceeb31aac18ae0",
-        "tk:3214df8d18093646",
-        "pa:a74ef05c0e142139"
        ]
       ],
       [
@@ -7605,16 +11577,16 @@
        1
       ],
       [
-       2,
-       1
-      ],
-      [
-       2,
-       1
-      ],
-      [
        1,
        0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
       ],
       [
        1,
@@ -8181,28 +12153,28 @@
      "key": "K:feelings",
      "title": "Gefühle erkennen und zeigen",
      "type": "K-331",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 2,
      "slot": 2,
-     "unit": "su1-sicher-auf-dem-schulweg",
-     "unitSlug": "sicher-auf-dem-schulweg-sachunterricht-klasse-1",
-     "lesson": 2,
-     "key": "K:road-safety#zebrastreifen-und-luecken",
-     "title": "Sicher über die Straße: Zebrastreifen und Lücken",
-     "type": "G1-767",
-     "tasks": 2
-    },
-    {
-     "part": 3,
-     "slot": 3,
      "unit": "su1-herbst-baeume-blaetter-fruechte",
      "unitSlug": "herbst-baeume-blaetter-und-fruechte-klasse-1",
      "lesson": 2,
      "key": "1:tree-leaves-fruits",
      "title": "Laubbäume an ihren Blättern erkennen",
      "type": "G1-764",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "su1-sicher-auf-dem-schulweg",
+     "unitSlug": "sicher-auf-dem-schulweg-sachunterricht-klasse-1",
+     "lesson": 2,
+     "key": "K:road-safety#zebrastreifen-und-luecken",
+     "title": "Sicher über die Straße: Zebrastreifen und Lücken",
+     "type": "G1-767",
      "tasks": 2
     },
     {
@@ -8219,6 +12191,17 @@
     {
      "part": 5,
      "slot": 5,
+     "unit": "su1-fruehling-fruehblueher-samen",
+     "unitSlug": "fruehling-fruehblueher-und-samen-klasse-1",
+     "lesson": 1,
+     "key": "1:spring-flowers",
+     "title": "Frühblüher erkennen",
+     "type": "G1-765",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "slot": 6,
      "unit": "su1-gesund-essen-zaehne-fit",
      "unitSlug": "gesund-essen-zaehne-putzen-fit-bleiben-klasse-1",
      "lesson": 2,
@@ -8228,25 +12211,14 @@
      "tasks": 2
     },
     {
-     "part": 6,
-     "slot": 6,
+     "part": 7,
+     "slot": 7,
      "unit": "su1-zeit-tag-jahr-frueher-heute",
      "unitSlug": "zeit-tag-jahr-frueher-und-heute-klasse-1",
      "lesson": 1,
      "key": "1:my-day",
      "title": "Mein Tag: morgens, mittags, abends",
      "type": "G1-755",
-     "tasks": 1
-    },
-    {
-     "part": 7,
-     "slot": 7,
-     "unit": "su1-fruehling-fruehblueher-samen",
-     "unitSlug": "fruehling-fruehblueher-und-samen-klasse-1",
-     "lesson": 1,
-     "key": "1:spring-flowers",
-     "title": "Frühblüher erkennen",
-     "type": "G1-765",
      "tasks": 1
     },
     {
@@ -8263,22 +12235,26 @@
    ],
    "forms": {
     "A": {
-     "pages": 4,
+     "pages": 5,
      "cards": [
       [
-       "025f8fcc1567588b"
+       "4ee6f9765d2ccc1d",
+       "87b4ce0ea4259852"
+      ],
+      [
+       "b228a7b307dbbcb9",
+       "8054e2a20991de54"
       ],
       [
        "05c7db4a263d7a3a",
        "ae9bf647afac78f9"
       ],
       [
-       "4d456e64f7a7c207",
-       "1f601ef7c485fac3"
-      ],
-      [
        "99ce434ad567954f",
        "6719e1a98b77281a"
+      ],
+      [
+       "7cd84d2638923913"
       ],
       [
        "452c5c2bbd263620",
@@ -8288,28 +12264,29 @@
        "df74dda164a73aba"
       ],
       [
-       "7cd84d2638923913"
-      ],
-      [
        "4e921ca4c2394cf4",
        "7a57f19e01bcd568"
       ]
      ],
      "tasks": [
       [
-       "3ff504a7ac734123"
+       "892ea2100ecc8fd7",
+       "a9b968bb3e298a40"
+      ],
+      [
+       "76f2f158c7056c0e",
+       "93d401e98396e0df"
       ],
       [
        "0744d379cf40437f",
        "9e3df58d251aa653"
       ],
       [
-       "b7a2633728c52c43",
-       "4ad9a7c683c3d12d"
-      ],
-      [
        "5e92a0bce9d74c36",
        "455a60c54a8c7535"
+      ],
+      [
+       "d123a661111cc690"
       ],
       [
        "822b6a0c44896a2d",
@@ -8319,9 +12296,6 @@
        "8444c3d3efe19bc9"
       ],
       [
-       "d123a661111cc690"
-      ],
-      [
        "875f5b7e97c17ecb",
        "5e1fd4c6ca7f2389"
       ]
@@ -8329,8 +12303,25 @@
      "more": [
       [
        [
-        "wa:b64732fb34bc6b9a",
-        "tk:342aafc34ff1af4e"
+        "wa:31839efd2b714f7f",
+        "tk:889333f0d9ba9c53"
+       ],
+       [
+        "wa:f234882801506b94",
+        "tk:c241c1de2874f0bf",
+        "sa:7599be9bb3516d63"
+       ]
+      ],
+      [
+       [
+        "wa:d258d897edbbfed8",
+        "tk:19946f465fd28cb4",
+        "pa:1ade58b044a12438"
+       ],
+       [
+        "wa:55dd573e5a54620b",
+        "tk:5b2c459d4fc4ca36",
+        "pa:c24a9655f2b0943b"
        ]
       ],
       [
@@ -8347,18 +12338,6 @@
       ],
       [
        [
-        "wa:d46ee0f9c6f9e46a",
-        "tk:2d2278094c63853b",
-        "pa:112940200a14e1e7"
-       ],
-       [
-        "wa:f78204be6135e7d1",
-        "tk:3179a1a651c91b5f",
-        "pa:2bb2017081c328c6"
-       ]
-      ],
-      [
-       [
         "wa:2073aeb1fe777ed9",
         "tk:b006107133bcb7a9"
        ],
@@ -8366,6 +12345,13 @@
         "wa:00abd642a17866ce",
         "tk:d31eef38a46fc247",
         "sa:0f64e21f6fa476b6"
+       ]
+      ],
+      [
+       [
+        "wa:d192b04ccfc70ba7",
+        "tk:0d4a09f61078f98e",
+        "pa:30ef9e5a30fde48b"
        ]
       ],
       [
@@ -8389,13 +12375,6 @@
       ],
       [
        [
-        "wa:d192b04ccfc70ba7",
-        "tk:0d4a09f61078f98e",
-        "pa:30ef9e5a30fde48b"
-       ]
-      ],
-      [
-       [
         "wa:28b717f8d31d6a4b",
         "tk:393493a5c3c11442",
         "sa:e37ec8488f781ac1"
@@ -8409,10 +12388,11 @@
      ],
      "pos": [
       [
-       0
+       0,
+       1
       ],
       [
-       2,
+       1,
        0
       ],
       [
@@ -8424,14 +12404,14 @@
        1
       ],
       [
+       1
+      ],
+      [
        1,
        0
       ],
       [
        2
-      ],
-      [
-       1
       ],
       [
        1,
@@ -8440,9 +12420,6 @@
      ],
      "kinds": [
       [
-       "one"
-      ],
-      [
        "one",
        "one"
       ],
@@ -8459,6 +12436,10 @@
        "one"
       ],
       [
+       "one"
+      ],
+      [
+       "one",
        "one"
       ],
       [
@@ -8471,9 +12452,6 @@
      ],
      "sizes": [
       [
-       0
-      ],
-      [
        0,
        0
       ],
@@ -8490,6 +12468,10 @@
        0
       ],
       [
+       0
+      ],
+      [
+       0,
        0
       ],
       [
@@ -8502,22 +12484,26 @@
      ]
     },
     "B": {
-     "pages": 4,
+     "pages": 5,
      "cards": [
       [
-       "d960e383d60f4866"
+       "86437b24cfc5f675",
+       "e027008989814c88"
+      ],
+      [
+       "29ffcec6278df54d",
+       "e3fbc20fbe891e33"
       ],
       [
        "2b19792f1a72f22a",
-       "a39bad9e642934a4"
-      ],
-      [
-       "1e0bcfaed9760091",
-       "29ffcec6278df54d"
+       "ef2bade8629da49c"
       ],
       [
        "355f2d147ab44835",
        "d873900260fe9fb7"
+      ],
+      [
+       "5db56769bca47949"
       ],
       [
        "850bda23d524ca7e",
@@ -8527,28 +12513,29 @@
        "4a3be7c45dbe82df"
       ],
       [
-       "5db56769bca47949"
-      ],
-      [
        "1193d3752b443004",
        "f5296fbafbdb6b46"
       ]
      ],
      "tasks": [
       [
-       "60143248ea6b5af8"
+       "4f6ac416cd015805",
+       "56f3078a4b598dbf"
+      ],
+      [
+       "264b6e41893232a3",
+       "cedf2b5e0b0f7945"
       ],
       [
        "8a1bcb21272698b6",
-       "e0c419363aee1781"
-      ],
-      [
-       "7b18b1dec2290f1d",
-       "264b6e41893232a3"
+       "33d1e9450c600697"
       ],
       [
        "edb82be1af6ddbfc",
        "493dee2b29b8ac3c"
+      ],
+      [
+       "b09cd39ccbebe95f"
       ],
       [
        "b608d67f0cfe86d5",
@@ -8558,9 +12545,6 @@
        "98168283faa14fa7"
       ],
       [
-       "b09cd39ccbebe95f"
-      ],
-      [
        "89881dd8386ebe54",
        "fc2f520ade15deef"
       ]
@@ -8568,8 +12552,24 @@
      "more": [
       [
        [
-        "wa:b2acadf8921a5495",
-        "tk:0f0e954b98e3369c"
+        "wa:258328c74b308aa2",
+        "tk:e2fadd5f1f2446a6"
+       ],
+       [
+        "wa:b64732fb34bc6b9a",
+        "tk:342aafc34ff1af4e"
+       ]
+      ],
+      [
+       [
+        "wa:9dbc705edcf74dff",
+        "tk:cba6fb3d8ceb1a57",
+        "pa:db76c05a646b1f6f"
+       ],
+       [
+        "wa:32a0ff7aa2fd7ea5",
+        "tk:b722af5b3ec49a25",
+        "pa:c82705f89db7562a"
        ]
       ],
       [
@@ -8579,21 +12579,8 @@
         "sa:0714c2d066ab15e2"
        ],
        [
-        "wa:de624272d2eb1faa",
-        "tk:ea7be9f1d176ac00",
-        "sa:444ecc0fc4f6a9ef"
-       ]
-      ],
-      [
-       [
-        "wa:32a0ff7aa2fd7ea5",
-        "tk:f02c4f2057f7df43",
-        "pa:c82705f89db7562a"
-       ],
-       [
-        "wa:9dbc705edcf74dff",
-        "tk:cba6fb3d8ceb1a57",
-        "pa:db76c05a646b1f6f"
+        "wa:9766c0f65f5abd84",
+        "tk:7c1a348a29a69ebe"
        ]
       ],
       [
@@ -8604,6 +12591,13 @@
        [
         "wa:37c8defe9fa65d46",
         "tk:4953b0247e9cb10e"
+       ]
+      ],
+      [
+       [
+        "wa:a32127ab97b0abcf",
+        "tk:f9d107eafbba89c0",
+        "pa:7641b87789d409c0"
        ]
       ],
       [
@@ -8627,13 +12621,6 @@
       ],
       [
        [
-        "wa:a32127ab97b0abcf",
-        "tk:f9d107eafbba89c0",
-        "pa:7641b87789d409c0"
-       ]
-      ],
-      [
-       [
         "wa:8474ab83227e8bb2",
         "tk:c20cc1da388e17fd",
         "sa:161007d5418c7c7b"
@@ -8647,29 +12634,30 @@
      ],
      "pos": [
       [
-       2
+       0,
+       1
+      ],
+      [
+       0,
+       0
       ],
       [
        2,
        1
-      ],
-      [
-       1,
-       0
       ],
       [
        0,
        1
       ],
       [
+       0
+      ],
+      [
        2,
        2
       ],
       [
        1
-      ],
-      [
-       0
       ],
       [
        1,
@@ -8678,9 +12666,6 @@
      ],
      "kinds": [
       [
-       "one"
-      ],
-      [
        "one",
        "one"
       ],
@@ -8697,6 +12682,10 @@
        "one"
       ],
       [
+       "one"
+      ],
+      [
+       "one",
        "one"
       ],
       [
@@ -8709,9 +12698,6 @@
      ],
      "sizes": [
       [
-       0
-      ],
-      [
        0,
        0
       ],
@@ -8728,6 +12714,10 @@
        0
       ],
       [
+       0
+      ],
+      [
+       0,
        0
       ],
       [
@@ -8788,7 +12778,7 @@
      "slot": 4,
      "unit": "de3-mal-geteilt-gleichungen",
      "unitSlug": "malnehmen-und-teilen-gleichungen-und-zahlenfolgen-klasse-3",
-     "lesson": 9,
+     "lesson": 10,
      "key": "3:arithmetic-patterns",
      "title": "Zahlenfolgen: die Regel finden",
      "type": "G3-327",
@@ -8830,6 +12820,17 @@
     {
      "part": 8,
      "slot": 8,
+     "unit": "g3-raum-und-form",
+     "unitSlug": "raum-und-form-netze-ansichten-plaene-klasse-3",
+     "lesson": 1,
+     "key": "3:frieze-patterns-tilings",
+     "title": "Bandornamente und Parkette",
+     "type": "G3-997",
+     "tasks": 2
+    },
+    {
+     "part": 9,
+     "slot": 9,
      "unit": "g3-shapes-and-data",
      "unitSlug": "rechte-winkel-vierecke-symmetrie-und-diagramme-klasse-3",
      "lesson": 1,
@@ -8841,7 +12842,7 @@
    ],
    "forms": {
     "A": {
-     "pages": 4,
+     "pages": 5,
      "cards": [
       [
        "aac0317912ff80d0",
@@ -8872,6 +12873,10 @@
       [
        "85bbe9ae4fe11e0e",
        "c151dcce309c7a1f"
+      ],
+      [
+       "8759731212bae8da",
+       "d61c9844e272eda7"
       ],
       [
        "5c9a24b11b87bbe4"
@@ -8907,6 +12912,10 @@
       [
        "a716e5298f857a82",
        "24403b00399d6866"
+      ],
+      [
+       "d08d170d0cb25427",
+       "429e73b5b5d77b99"
       ],
       [
        "c8d324681721064a"
@@ -8972,6 +12981,17 @@
        []
       ],
       [
+       [
+        "wa:bd4465034662ac0b",
+        "tk:a25a9f3c9d83c81b",
+        "sa:3274b7bcaf6da081"
+       ],
+       [
+        "wa:5fe583e404af756d",
+        "tk:21c88da08b8b2629"
+       ]
+      ],
+      [
        []
       ]
      ],
@@ -9005,6 +13025,10 @@
       [
        null,
        null
+      ],
+      [
+       1,
+       0
       ],
       [
        0
@@ -9042,6 +13066,10 @@
        "?"
       ],
       [
+       "one",
+       "one"
+      ],
+      [
        ""
       ]
      ],
@@ -9077,12 +13105,16 @@
        16
       ],
       [
+       0,
+       0
+      ],
+      [
        0
       ]
      ]
     },
     "B": {
-     "pages": 4,
+     "pages": 5,
      "cards": [
       [
        "d3360063b6115f41",
@@ -9113,6 +13145,10 @@
       [
        "f8d55b0ae7e06af1",
        "1f1ab2f39918ac75"
+      ],
+      [
+       "15c875c8d1c6a805",
+       "286fa8081a67f4c8"
       ],
       [
        "6e5f8b65b98745b5"
@@ -9148,6 +13184,10 @@
       [
        "56f05ccb7af99281",
        "8c92cb035668d61e"
+      ],
+      [
+       "41c53e1a13b27cb1",
+       "c8d267c3f1d3bf76"
       ],
       [
        "aaa0fbbbd233557e"
@@ -9213,6 +13253,18 @@
        []
       ],
       [
+       [
+        "wa:9e3e28f67ec37b7e",
+        "tk:4efc34154d254956",
+        "sa:31cabd123b1d4c0d"
+       ],
+       [
+        "wa:d2c518d9d1cfb9d5",
+        "tk:4119dac6f3887801",
+        "sa:11aeca48cbec778e"
+       ]
+      ],
+      [
        []
       ]
      ],
@@ -9246,6 +13298,10 @@
       [
        null,
        null
+      ],
+      [
+       1,
+       0
       ],
       [
        1
@@ -9283,6 +13339,10 @@
        "?"
       ],
       [
+       "one",
+       "one"
+      ],
+      [
        ""
       ]
      ],
@@ -9316,6 +13376,10 @@
       [
        26,
        14
+      ],
+      [
+       0,
+       0
       ],
       [
        0
@@ -9393,7 +13457,7 @@
      "slot": 6,
      "unit": "de3-mal-geteilt-gleichungen",
      "unitSlug": "malnehmen-und-teilen-gleichungen-und-zahlenfolgen-klasse-3",
-     "lesson": 6,
+     "lesson": 7,
      "key": "3:division-remainder",
      "title": "Teilen mit Rest",
      "type": "G3-377",
@@ -9621,7 +13685,7 @@
        "49242036cb7a09b1"
       ],
       [
-       "93a98f3b5ca212e6"
+       "285f92476f501a8c"
       ]
      ],
      "tasks": [
@@ -9648,7 +13712,7 @@
        "b7d9d4366a9adcdf"
       ],
       [
-       "1e9873bb98d72664"
+       "fb8adc84d2cb6737"
       ]
      ],
      "more": [
@@ -9700,10 +13764,10 @@
       ],
       [
        [
-        "wa:373a8f28b8eeac9c",
-        "tk:bd0747070c1a19ef",
-        "pa:57e0d21c2f403393",
-        "pf:b8a56f5c8d453946"
+        "wa:1552cbc2827f83d2",
+        "tk:0a0401580c14c293",
+        "pa:1a2f3afb3ca34128",
+        "pf:d0393f1707b7f5e2"
        ]
       ]
      ],
@@ -9785,7 +13849,7 @@
        6
       ],
       [
-       23
+       22
       ]
      ]
     }
@@ -9846,7 +13910,7 @@
     },
     {
      "part": 5,
-     "slot": 5,
+     "slot": 6,
      "unit": "de2-malnehmen",
      "unitSlug": "malnehmen-gruppen-felder-und-erste-einmaleinsreihen-klasse-2",
      "lesson": 3,
@@ -9857,7 +13921,7 @@
     },
     {
      "part": 6,
-     "slot": 7,
+     "slot": 8,
      "unit": "de2-teilen",
      "unitSlug": "teilen-verteilen-aufteilen-und-die-haelfte-klasse-2",
      "lesson": 4,
@@ -9865,22 +13929,18 @@
      "title": "Umkehraufgaben: Mal und Geteilt gehören zusammen",
      "type": "G3-311",
      "tasks": 1
-    },
-    {
-     "part": 7,
-     "slot": 8,
-     "unit": "g2-shapes-solids-symmetry",
-     "unitSlug": "formen-koerper-und-symmetrie-klasse-2",
-     "lesson": 2,
-     "key": "2:flat-or-solid",
-     "title": "Flach oder räumlich? Flächen und Körper unterscheiden",
-     "type": "G2-244",
-     "tasks": 1
     }
    ],
    "notBuilt": [
     {
-     "slot": 6,
+     "slot": 5,
+     "unit": "de2-zeit-geld-umwandeln",
+     "lesson": 1,
+     "key": "1:units-give-different-numbers",
+     "title": "Körpermaße: Warum verschiedene Zahlen?"
+    },
+    {
+     "slot": 7,
      "unit": "de2-einmaleins-reihen",
      "lesson": 3,
      "key": "3:times-tables#vierer-und-achter",
@@ -9911,9 +13971,6 @@
       ],
       [
        "91a5321796fda9da"
-      ],
-      [
-       "f12b050e82d2690c"
       ]
      ],
      "tasks": [
@@ -9937,9 +13994,6 @@
       ],
       [
        "37a3deea7bd96ead"
-      ],
-      [
-       "4f7637b8fb7ed6ff"
       ]
      ],
      "more": [
@@ -9981,11 +14035,6 @@
        [
         "tk:722af3c462c35933"
        ]
-      ],
-      [
-       [
-        "tk:e215893f213a0cf9"
-       ]
       ]
      ],
      "pos": [
@@ -10009,9 +14058,6 @@
       ],
       [
        null
-      ],
-      [
-       6
       ]
      ],
      "kinds": [
@@ -10035,9 +14081,6 @@
       ],
       [
        "w · w = ? w · w = ? w : w = ? w : w = ?"
-      ],
-      [
-       "choose 1"
       ]
      ],
      "sizes": [
@@ -10061,9 +14104,6 @@
       ],
       [
        12
-      ],
-      [
-       0
       ]
      ]
     },
@@ -10090,9 +14130,6 @@
       ],
       [
        "54c96ecf2dfcee0a"
-      ],
-      [
-       "11f0f38d176d009e"
       ]
      ],
      "tasks": [
@@ -10116,9 +14153,6 @@
       ],
       [
        "0f74a56a3c580d2b"
-      ],
-      [
-       "28c2da9f9560f2e2"
       ]
      ],
      "more": [
@@ -10160,11 +14194,6 @@
        [
         "tk:66ca14ef74f2abc8"
        ]
-      ],
-      [
-       [
-        "tk:1094ef24ed05156e"
-       ]
       ]
      ],
      "pos": [
@@ -10188,9 +14217,6 @@
       ],
       [
        null
-      ],
-      [
-       6
       ]
      ],
      "kinds": [
@@ -10214,9 +14240,6 @@
       ],
       [
        "w · w = ? w · w = ? w : w = ? w : w = ?"
-      ],
-      [
-       "choose 1"
       ]
      ],
      "sizes": [
@@ -10240,9 +14263,6 @@
       ],
       [
        10
-      ],
-      [
-       0
       ]
      ]
     }
@@ -10273,7 +14293,7 @@
      "slot": 2,
      "unit": "g3-words-and-their-meanings",
      "unitSlug": "wortfelder-wortfamilien-und-pronomen-klasse-3",
-     "lesson": 3,
+     "lesson": 4,
      "key": "3:root-words-in-context",
      "title": "Wortfamilien im Satz",
      "type": "G3-399",
@@ -10306,7 +14326,7 @@
      "slot": 5,
      "unit": "de3-woerterbuch-und-rechtschreibung",
      "unitSlug": "nachschlagen-und-richtig-schreiben-das-woerterbuch-klasse-3",
-     "lesson": 2,
+     "lesson": 3,
      "key": "3:look-up-base-form",
      "title": "Wörter in der Grundform nachschlagen",
      "type": "G3-666",
@@ -10315,28 +14335,50 @@
     {
      "part": 6,
      "slot": 6,
-     "unit": "de3-erzaehlung-schreiben",
-     "unitSlug": "eine-erzaehlung-planen-schreiben-und-ueberarbeiten-klasse-3",
-     "lesson": 5,
-     "key": "3:revise-a-story#schreibkonferenz",
-     "title": "Die Schreibkonferenz",
-     "type": "G3-701",
-     "tasks": 1
+     "unit": "de3-rechtschreibung-trainieren",
+     "unitSlug": "rechtschreibung-trainieren-klasse-3",
+     "lesson": 1,
+     "key": "2:lengthen-to-spell#verlaengern-klasse-3",
+     "title": "Verlängern: d oder t, b oder p, g oder k?",
+     "type": "G3-448",
+     "tasks": 2
     },
     {
      "part": 7,
      "slot": 7,
+     "unit": "de3-erzaehlung-schreiben",
+     "unitSlug": "eine-erzaehlung-planen-schreiben-und-ueberarbeiten-klasse-3",
+     "lesson": 1,
+     "key": "3:story-arc",
+     "title": "Der Aufbau einer Erzählung: Einleitung, Hauptteil, Schluss",
+     "type": "G3-697",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "slot": 8,
      "unit": "de3-sachtexte-und-lesestrategien",
      "unitSlug": "sachtexte-erschliessen-lesestrategien-und-informationen-klasse-3",
-     "lesson": 4,
+     "lesson": 8,
      "key": "3:text-purposes",
      "title": "Texte, die informieren, anleiten oder regeln",
      "type": "G3-673",
      "tasks": 1
     },
     {
-     "part": 8,
-     "slot": 8,
+     "part": 9,
+     "slot": 9,
+     "unit": "de3-medien-und-quellen",
+     "unitSlug": "medien-und-quellen-pruefen-klasse-3",
+     "lesson": 1,
+     "key": "2:read-a-kids-web-page",
+     "title": "Eine Kinder-Webseite lesen und sicher nutzen",
+     "type": "G2-975",
+     "tasks": 2
+    },
+    {
+     "part": 10,
+     "slot": 10,
      "unit": "de3-buecher-vorstellen",
      "unitSlug": "buecher-lesen-vorstellen-und-praesentieren-klasse-3",
      "lesson": 8,
@@ -10344,11 +14386,33 @@
      "title": "Ein Interview führen",
      "type": "G3-683",
      "tasks": 2
+    },
+    {
+     "part": 11,
+     "slot": 11,
+     "unit": "de3-lernen-und-praesentieren",
+     "unitSlug": "lernen-und-praesentieren-klasse-3",
+     "lesson": 1,
+     "key": "3:reflect-on-learning#lernberatung-klasse-3",
+     "title": "Lernberatung: Meine Lernlandkarte für Klasse 3",
+     "type": "G2-977",
+     "tasks": 2
+    },
+    {
+     "part": 12,
+     "slot": 12,
+     "unit": "de3-maerchen-fabeln-sagen",
+     "unitSlug": "maerchen-fabeln-und-sagen-klasse-3",
+     "lesson": 1,
+     "key": "3:central-message",
+     "title": "Fabeln: Was lernen wir daraus?",
+     "type": "G3-978",
+     "tasks": 2
     }
    ],
    "forms": {
     "A": {
-     "pages": 3,
+     "pages": 7,
      "cards": [
       [
        "eeffd22f158a5f56",
@@ -10364,7 +14428,7 @@
       ],
       [
        "da0c0aac0cd28e54",
-       "c2df264f455226f5"
+       "54e3a03d96e463b6"
       ],
       [
        "59d0965a2a8d94bd",
@@ -10372,14 +14436,31 @@
        "122270bd59b89337"
       ],
       [
-       "7e9bbfeae3308534"
+       "1bb8c3cfa7b5ee6d",
+       "7e92ca1e7c8a8d4d"
+      ],
+      [
+       "795edd8072f5d51f",
+       "71a7aa0dcaebe893"
       ],
       [
        "7be647450ce41eb2"
       ],
       [
+       "e51e8efa2842c7ea",
+       "bd1f9223807a2cbb"
+      ],
+      [
        "50b6e2384b44a898",
        "1a75ef74f7f8eb59"
+      ],
+      [
+       "2e2b707a1b4f0782",
+       "c7ff0ace0a9f8486"
+      ],
+      [
+       "2994a4de5a7494b9",
+       "207d1c755bb8059a"
       ]
      ],
      "tasks": [
@@ -10397,7 +14478,7 @@
       ],
       [
        "08be338222c879bb",
-       "43baec7c7ad145f7"
+       "1b26bc1c07509174"
       ],
       [
        "8509123ad62092d8",
@@ -10405,14 +14486,31 @@
        "81ea20ac1622b1d9"
       ],
       [
-       "ffaceec90655ba06"
+       "1588f6574ed8de89",
+       "87a3f88ccbabcf9b"
+      ],
+      [
+       "aae0be0054981509",
+       "faff5f1668e0af01"
       ],
       [
        "f733dbf11be739f3"
       ],
       [
+       "f1185f9ddb10f322",
+       "9570292149f96734"
+      ],
+      [
        "b43847ede500b289",
        "f4d43085a1432ec8"
+      ],
+      [
+       "b94dd0925057c760",
+       "f80116d3caf0cd54"
+      ],
+      [
+       "08828a0a986a84eb",
+       "f5c011b4273712ae"
       ]
      ],
      "more": [
@@ -10452,8 +14550,8 @@
         "tk:518609546420543d"
        ],
        [
-        "wa:6dc09dbdf37476d6",
-        "tk:3cf105acdc3ef3bd"
+        "wa:c1e661eb9f62ec12",
+        "tk:d4c55ec0cfd1dbff"
        ]
       ],
       [
@@ -10472,8 +14570,20 @@
       ],
       [
        [
-        "tk:1187d7e292c758ff",
-        "sa:6e10e5eb8e969ece"
+        "tk:5edbdacdf5325e56"
+       ],
+       [
+        "tk:7e93ccec00208a4f"
+       ]
+      ],
+      [
+       [
+        "wa:5026960ba270d109",
+        "tk:3da366f9f75c5b7a"
+       ],
+       [
+        "wa:3132ed95490ac6bf",
+        "tk:b19d83a552f00a3d"
        ]
       ],
       [
@@ -10484,12 +14594,45 @@
       ],
       [
        [
+        "wa:7861cffc5dd8e6f2",
+        "tk:bb16dd62ca5bd3a8"
+       ],
+       [
+        "wa:da035ccc4e2e1cab",
+        "tk:2433c53ba44259f6"
+       ]
+      ],
+      [
+       [
         "wa:62c3907b0837b6f1",
         "tk:739604fd4f3d9129"
        ],
        [
         "wa:b8b80f79b08f5c29",
         "tk:246dea2476066c6d"
+       ]
+      ],
+      [
+       [
+        "wa:8bc45e814b493acb",
+        "tk:7bd833ee80699d55",
+        "sa:d952070c3f8b5683"
+       ],
+       [
+        "wa:8249be25143cfe87",
+        "tk:e352c9786a096eaf",
+        "sa:a2f4a3ccf479b320"
+       ]
+      ],
+      [
+       [
+        "wa:207a1c2a50b59c69",
+        "tk:c823ce05dfea2d58"
+       ],
+       [
+        "wa:a973fd60b1e84fc7",
+        "tk:bce1db0e14ad00a3",
+        "sa:83679f8b623b0102"
        ]
       ]
      ],
@@ -10516,14 +14659,31 @@
        null
       ],
       [
-       2
+       1,
+       0
+      ],
+      [
+       0,
+       1
       ],
       [
        2
+      ],
+      [
+       2,
+       1
       ],
       [
        1,
        0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
       ]
      ],
      "kinds": [
@@ -10549,14 +14709,31 @@
        "write 1"
       ],
       [
-       "choose 1"
-      ],
-      [
-       "choose 1"
+       "one",
+       "one"
       ],
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
       ]
      ],
      "sizes": [
@@ -10582,9 +14759,26 @@
        0
       ],
       [
+       0,
        0
       ],
       [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
        0
       ],
       [
@@ -10594,7 +14788,7 @@
      ]
     },
     "B": {
-     "pages": 3,
+     "pages": 7,
      "cards": [
       [
        "80dadb659b8a569d",
@@ -10609,7 +14803,7 @@
        "992d2d3c0f5a8ef7"
       ],
       [
-       "d65ac725bd2546d2",
+       "e2ce50ac27df226c",
        "08b00b368577503f"
       ],
       [
@@ -10618,14 +14812,31 @@
        "7c13e79080e773a6"
       ],
       [
-       "b7952371f59c4e1f"
+       "fcd21a6c39d3d690",
+       "2441901684f4a1bf"
+      ],
+      [
+       "652aa0a1e6bfeb26",
+       "9fbd04dfeaef3b26"
       ],
       [
        "82f4fed1c8f4e1ae"
       ],
       [
+       "5df069b968a2c652",
+       "4f96dae19c7570a4"
+      ],
+      [
        "6cb71fba13e3d3e0",
        "e45440b5952f8a2f"
+      ],
+      [
+       "6881c21569bbda05",
+       "4906763322b6eeb5"
+      ],
+      [
+       "e4aaa911e2098979",
+       "73fd1616af04083c"
       ]
      ],
      "tasks": [
@@ -10642,7 +14853,7 @@
        "fc26d9b7d12b67be"
       ],
       [
-       "2ec7a99b3fe59919",
+       "3e98b213be6d4ee0",
        "3d38cd89c041a529"
       ],
       [
@@ -10651,14 +14862,31 @@
        "bfd20baef432d2ba"
       ],
       [
-       "105d352b6045fdae"
+       "13477ce2bc870169",
+       "a5325f2e67141146"
+      ],
+      [
+       "70ff5ffea342a586",
+       "8f7c6141cd7c2f86"
       ],
       [
        "1b5dbd7ec6999c7d"
       ],
       [
+       "292bdd992cb1f5a6",
+       "6cce73e371d7dc97"
+      ],
+      [
        "eb919e978fc376ed",
        "19f3643efbccd109"
+      ],
+      [
+       "a46257d52d805cfc",
+       "a94fb26b6d3ddbf9"
+      ],
+      [
+       "d19f372e774a4787",
+       "8b0543463c007786"
       ]
      ],
      "more": [
@@ -10694,8 +14922,8 @@
       ],
       [
        [
-        "wa:0c0912d4e2c588fb",
-        "tk:36fa5b111b1d44f6"
+        "wa:c2b2a5c1f0a94129",
+        "tk:a4bd9a57a4e9500d"
        ],
        [
         "wa:e0ac1a42fe73db7e",
@@ -10718,8 +14946,20 @@
       ],
       [
        [
-        "tk:7f87b3d19febbda4",
-        "sa:f47a6b42db99ef11"
+        "tk:2a6541730e17911b"
+       ],
+       [
+        "tk:e3324c8b099d57a0"
+       ]
+      ],
+      [
+       [
+        "wa:a15f668c31026486",
+        "tk:ffe8d7d221b2be58"
+       ],
+       [
+        "wa:82674d42ca6afa25",
+        "tk:152141eeed04981d"
        ]
       ],
       [
@@ -10730,12 +14970,45 @@
       ],
       [
        [
+        "wa:a2a7b5e6d3ce99c5",
+        "tk:892f46b1c4a642ca"
+       ],
+       [
+        "wa:acb56d3af07e7b37",
+        "tk:2619df40f81ab92a"
+       ]
+      ],
+      [
+       [
         "wa:f71eb564ba2fe0a3",
         "tk:71b81c64fa852e79"
        ],
        [
         "wa:9bf6aee61bb36b8b",
         "tk:63fcd0f2927c4044"
+       ]
+      ],
+      [
+       [
+        "wa:81adb317a9f80526",
+        "tk:146c08a863999ef9",
+        "sa:d5c15358d8cf910d"
+       ],
+       [
+        "wa:425723a44ae15ef5",
+        "tk:7be3bd583d7ee790",
+        "sa:e97ec0b86ab7378f"
+       ]
+      ],
+      [
+       [
+        "wa:b380a1ffc6b32bbb",
+        "tk:0ece71462f4e8ab1",
+        "sa:21f837a103e87abc"
+       ],
+       [
+        "wa:554570b090082fe2",
+        "tk:5bfcc110ede3325f"
        ]
       ]
      ],
@@ -10762,14 +15035,31 @@
        null
       ],
       [
+       1,
        0
       ],
       [
+       2,
+       1
+      ],
+      [
        0
+      ],
+      [
+       2,
+       1
       ],
       [
        1,
        0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       2
       ]
      ],
      "kinds": [
@@ -10795,14 +15085,31 @@
        "write 1"
       ],
       [
-       "choose 1"
-      ],
-      [
-       "choose 1"
+       "one",
+       "one"
       ],
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
       ]
      ],
      "sizes": [
@@ -10828,9 +15135,26 @@
        0
       ],
       [
+       0,
        0
       ],
       [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
        0
       ],
       [
@@ -10864,28 +15188,17 @@
     {
      "part": 2,
      "slot": 2,
-     "unit": "de3-gespraeche-fuehren",
-     "unitSlug": "gespraeche-fuehren-klassenrat-meinung-und-diskussion-klasse-3",
-     "lesson": 2,
-     "key": "3:i-messages",
-     "title": "Auf andere eingehen: Ich-Botschaften",
-     "type": "G3-692",
+     "unit": "g3-words-and-their-meanings",
+     "unitSlug": "wortfelder-wortfamilien-und-pronomen-klasse-3",
+     "lesson": 9,
+     "key": "2:pronouns#sein-oder-ihr",
+     "title": "Possessivpronomen: sein oder ihr?",
+     "type": "G2-354",
      "tasks": 2
     },
     {
      "part": 3,
      "slot": 3,
-     "unit": "g3-words-and-their-meanings",
-     "unitSlug": "wortfelder-wortfamilien-und-pronomen-klasse-3",
-     "lesson": 1,
-     "key": "3:word-fields",
-     "title": "Wortfelder: gehen und sehen",
-     "type": "G3-397",
-     "tasks": 1
-    },
-    {
-     "part": 4,
-     "slot": 4,
      "unit": "de3-wortarten-genauer",
      "unitSlug": "wortarten-genauer-zeitformen-und-steigerung-klasse-3",
      "lesson": 2,
@@ -10895,42 +15208,50 @@
      "tasks": 3
     },
     {
-     "part": 5,
-     "slot": 5,
+     "part": 4,
+     "slot": 4,
      "unit": "de3-saetze-untersuchen",
      "unitSlug": "saetze-untersuchen-satzglieder-komma-und-woertliche-rede-klasse-3",
-     "lesson": 3,
+     "lesson": 4,
      "key": "3:subject",
      "title": "Das Subjekt: Wer oder was?",
      "type": "G3-661",
      "tasks": 2
     },
     {
-     "part": 6,
-     "slot": 6,
+     "part": 5,
+     "slot": 5,
      "unit": "de3-woerterbuch-und-rechtschreibung",
      "unitSlug": "nachschlagen-und-richtig-schreiben-das-woerterbuch-klasse-3",
-     "lesson": 2,
+     "lesson": 3,
      "key": "3:look-up-base-form",
      "title": "Wörter in der Grundform nachschlagen",
      "type": "G3-666",
      "tasks": 3
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "de3-rechtschreibung-trainieren",
+     "unitSlug": "rechtschreibung-trainieren-klasse-3",
+     "lesson": 1,
+     "key": "2:lengthen-to-spell#verlaengern-klasse-3",
+     "title": "Verlängern: d oder t, b oder p, g oder k?",
+     "type": "G3-448",
+     "tasks": 2
     }
    ],
    "forms": {
     "A": {
-     "pages": 3,
+     "pages": 2,
      "cards": [
       [
        "1ae04597dea47ee4",
        "f00c7c983f7201ec"
       ],
       [
-       "e5df394ea9f68d64",
-       "79983d3f30dee8f3"
-      ],
-      [
-       "585f98aba4f10c3e"
+       "94b11e130ae87bcf",
+       "5a9f29b0d8aaa4fb"
       ],
       [
        "b1d7cdba421efc1c",
@@ -10945,6 +15266,10 @@
        "e08898436881b2e5",
        "3c4d79fa3997eeab",
        "aec21247ca40c671"
+      ],
+      [
+       "503a16dac413f4af",
+       "1216303454cfa106"
       ]
      ],
      "tasks": [
@@ -10953,11 +15278,8 @@
        "738e5a1ec0a293e2"
       ],
       [
-       "e45a59e9a5bcd07f",
-       "90c7e70ad86f8152"
-      ],
-      [
-       "f2bdb30d22565b9d"
+       "9eaa6dc7b498aeea",
+       "2d7724ebe1cd38bc"
       ],
       [
        "8ff03381de47bcf4",
@@ -10972,6 +15294,10 @@
        "05ffe95e3175d65a",
        "8d13a9c5dfd059c7",
        "fb86d92f04c78ef7"
+      ],
+      [
+       "4c1f26d86dee77c9",
+       "262c2673940827cf"
       ]
      ],
      "more": [
@@ -10987,18 +15313,14 @@
       ],
       [
        [
-        "wa:c92925b9560effbe",
-        "tk:4d5ab06b0d5f94ae"
+        "wa:1fb2283600392517",
+        "tk:081edf42c5d8461f",
+        "pa:aac74f4d01f06637"
        ],
        [
-        "wa:8cb13719e46b1af0",
-        "tk:7abb0c1eedc2d761"
-       ]
-      ],
-      [
-       [
-        "wa:ae6d51f1e3d40535",
-        "tk:a8a56d355c823750"
+        "wa:b1c79281f5b912f1",
+        "tk:c59c51975716a370",
+        "pa:8326fbd6f33de1b6"
        ]
       ],
       [
@@ -11038,6 +15360,14 @@
         "wa:2095d6e045f31f58",
         "tk:e9c25d3f9a96af8d"
        ]
+      ],
+      [
+       [
+        "tk:9c2985e015526c5e"
+       ],
+       [
+        "tk:44ae6d5d262a6850"
+       ]
       ]
      ],
      "pos": [
@@ -11047,10 +15377,7 @@
       ],
       [
        1,
-       0
-      ],
-      [
-       null
+       3
       ],
       [
        null,
@@ -11065,6 +15392,10 @@
        null,
        null,
        null
+      ],
+      [
+       1,
+       0
       ]
      ],
      "kinds": [
@@ -11077,9 +15408,6 @@
        "choose 1"
       ],
       [
-       "write 4"
-      ],
-      [
        "write 1",
        "write 1",
        "write 1"
@@ -11092,6 +15420,10 @@
        "write 1",
        "write 1",
        "write 1"
+      ],
+      [
+       "one",
+       "one"
       ]
      ],
      "sizes": [
@@ -11104,9 +15436,6 @@
        0
       ],
       [
-       0
-      ],
-      [
        0,
        0,
        0
@@ -11117,24 +15446,25 @@
       ],
       [
        0,
+       0,
+       0
+      ],
+      [
        0,
        0
       ]
      ]
     },
     "B": {
-     "pages": 3,
+     "pages": 2,
      "cards": [
       [
        "7b4392833de6d4c9",
        "6c11293701616ecf"
       ],
       [
-       "18ab48dd719fcd3f",
-       "0328c9f69ea6ec72"
-      ],
-      [
-       "bbda876165a77a2e"
+       "f08de9e9b3afadc0",
+       "fb05761fb4d6bc77"
       ],
       [
        "9bd3876ba08472f5",
@@ -11149,6 +15479,10 @@
        "f44d559f39924247",
        "6fbcc4a75678d04f",
        "1d82a16663f8d170"
+      ],
+      [
+       "1ebd4e824ed4ffc8",
+       "ab1114555d8359df"
       ]
      ],
      "tasks": [
@@ -11157,11 +15491,8 @@
        "bed4b24c55e2436e"
       ],
       [
-       "153a1febb555adbc",
-       "bd0c35fba6a4e76f"
-      ],
-      [
-       "f8b3f732e78a1b18"
+       "3d3ccc4d6d091264",
+       "7a93c6c568c77bdd"
       ],
       [
        "c197e14e2fa77166",
@@ -11176,6 +15507,10 @@
        "b74d07cda763d625",
        "3e0ff4ddd34ab52e",
        "2f4d74d7d9bc1b32"
+      ],
+      [
+       "ddf5814eeb5c9a1b",
+       "14b30165d0bbfe47"
       ]
      ],
      "more": [
@@ -11191,18 +15526,14 @@
       ],
       [
        [
-        "wa:afff74818c8694cd",
-        "tk:a6201763f2b60904"
+        "wa:11430eb5e5724cf7",
+        "tk:499ca1f4570abb81",
+        "pa:b295e800792b362d"
        ],
        [
-        "wa:11746405b524a24e",
-        "tk:1f00b7e4ff8574bc"
-       ]
-      ],
-      [
-       [
-        "wa:4d160035a3609687",
-        "tk:1f8c54bf5f2c42fa"
+        "wa:01b0e8be0b8733a2",
+        "tk:29acf27d702cf001",
+        "pa:d0b11cfdc7d73e1c"
        ]
       ],
       [
@@ -11242,6 +15573,14 @@
         "wa:bddb21764f18f801",
         "tk:b2806a5a23f38031"
        ]
+      ],
+      [
+       [
+        "tk:e64365722036a69c"
+       ],
+       [
+        "tk:216d41afa9b3f127"
+       ]
       ]
      ],
      "pos": [
@@ -11250,11 +15589,8 @@
        1
       ],
       [
-       1,
-       0
-      ],
-      [
-       null
+       0,
+       2
       ],
       [
        null,
@@ -11269,6 +15605,10 @@
        null,
        null,
        null
+      ],
+      [
+       1,
+       0
       ]
      ],
      "kinds": [
@@ -11281,9 +15621,6 @@
        "choose 1"
       ],
       [
-       "write 4"
-      ],
-      [
        "write 1",
        "write 1",
        "write 1"
@@ -11296,6 +15633,10 @@
        "write 1",
        "write 1",
        "write 1"
+      ],
+      [
+       "one",
+       "one"
       ]
      ],
      "sizes": [
@@ -11308,9 +15649,6 @@
        0
       ],
       [
-       0
-      ],
-      [
        0,
        0,
        0
@@ -11321,6 +15659,10 @@
       ],
       [
        0,
+       0,
+       0
+      ],
+      [
        0,
        0
       ]
@@ -11353,7 +15695,7 @@
      "slot": 2,
      "unit": "g2-sentences-and-grammar",
      "unitSlug": "saetze-und-grammatik-klasse-2",
-     "lesson": 4,
+     "lesson": 6,
      "key": "2:verb-forms",
      "title": "Verben verändern sich: ich, du, er, wir, ihr, sie",
      "type": "G2-317",
@@ -11362,28 +15704,39 @@
     {
      "part": 3,
      "slot": 3,
+     "unit": "de2-wortarten-und-saetze",
+     "unitSlug": "wortarten-und-saetze-untersuchen-klasse-2",
+     "lesson": 1,
+     "key": "1:word-classes#adjektive-wie-ist-etwas",
+     "title": "Adjektive: Wie ist etwas?",
+     "type": "G1-300",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "slot": 4,
      "unit": "g2-spelling-and-word-building",
      "unitSlug": "rechtschreiben-und-woerter-bilden-klasse-2",
-     "lesson": 6,
+     "lesson": 8,
      "key": "2:prefixes",
      "title": "Vorsilben: un-, ein-, aus- und um-",
      "type": "G2-320",
      "tasks": 2
     },
     {
-     "part": 4,
-     "slot": 4,
-     "unit": "g2-stories-facts-and-writing",
-     "unitSlug": "geschichten-steckbriefe-und-schreibschrift-klasse-2",
-     "lesson": 1,
-     "key": "2:read-and-answer",
-     "title": "Eine Geschichte lesen und Fragen beantworten",
-     "type": "G2-254",
-     "tasks": 1
-    },
-    {
      "part": 5,
      "slot": 5,
+     "unit": "g2-stories-facts-and-writing",
+     "unitSlug": "geschichten-steckbriefe-und-schreibschrift-klasse-2",
+     "lesson": 16,
+     "key": "3:information-sources#teach-information-sources",
+     "title": "Wo finde ich Informationen? Quellen nutzen",
+     "type": "G3-674",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
      "unit": "de2-buecher-und-maerchen",
      "unitSlug": "buecher-buecherei-und-maerchen-klasse-2",
      "lesson": 1,
@@ -11393,25 +15746,14 @@
      "tasks": 2
     },
     {
-     "part": 6,
-     "slot": 6,
+     "part": 7,
+     "slot": 7,
      "unit": "de2-schreibschrift",
      "unitSlug": "schreibschrift-buchstaben-woerter-und-saetze-klasse-2",
      "lesson": 1,
      "key": "2:cursive-writing#kleine-buchstaben",
      "title": "Schreibschrift: die kleinen Buchstaben",
      "type": "G2-640",
-     "tasks": 2
-    },
-    {
-     "part": 7,
-     "slot": 7,
-     "unit": "de2-rechtschreibstrategien",
-     "unitSlug": "rechtschreibstrategien-nachdenken-und-merken-klasse-2",
-     "lesson": 1,
-     "key": "2:lengthen-to-spell",
-     "title": "Verlängern: Hund oder Hunt?",
-     "type": "G2-643",
      "tasks": 2
     }
    ],
@@ -11427,11 +15769,15 @@
        "54c45e8202bc14e9"
       ],
       [
+       "209a07982ef7c387"
+      ],
+      [
        "a2263d95df991a73",
        "18d0521bd9782b96"
       ],
       [
-       "047a03701c011d88"
+       "6c8be6e2614f1086",
+       "0518594f6eeb7243"
       ],
       [
        "03ebc5ed14462d6e",
@@ -11440,10 +15786,6 @@
       [
        "e0a8ccf0dad451fe",
        "9f343a3b513b6bd1"
-      ],
-      [
-       "c325f59799d42dc2",
-       "8aac2e821352ccf5"
       ]
      ],
      "tasks": [
@@ -11455,11 +15797,15 @@
        "81230a09763f8efd"
       ],
       [
+       "27e742850cbd8c2d"
+      ],
+      [
        "08ac01131dfb4c0c",
        "243851cc45858b2a"
       ],
       [
-       "0efcc178875c4e3f"
+       "0bcd5c07db5fbe8f",
+       "636de0a765ac8db7"
       ],
       [
        "d24a307e31e0dd17",
@@ -11468,10 +15814,6 @@
       [
        "0df02fa48603f0bf",
        "4b811c30dae8c225"
-      ],
-      [
-       "bd9fcc9337466f70",
-       "9edae6cdf763b86e"
       ]
      ],
      "more": [
@@ -11494,6 +15836,12 @@
       ],
       [
        [
+        "wa:561d3b423672bda8",
+        "tk:119575b2841c7625"
+       ]
+      ],
+      [
+       [
         "wa:720240d2e278b562",
         "tk:b4525cfef3ea3410"
        ],
@@ -11504,8 +15852,12 @@
       ],
       [
        [
-        "wa:3cd472ef7d138726",
-        "tk:500a153ad6f033b5"
+        "wa:c9d74cc4342e43d9",
+        "tk:e1fed4c63caa324e"
+       ],
+       [
+        "wa:80da2790106ecf5c",
+        "tk:6f7278a1abf4464b"
        ]
       ],
       [
@@ -11525,14 +15877,6 @@
        [
         "tk:4fc32b2da0bbcb22"
        ]
-      ],
-      [
-       [
-        "tk:ce48d9d858438fbc"
-       ],
-       [
-        "tk:699d0fd8d7ab0f5f"
-       ]
       ]
      ],
      "pos": [
@@ -11544,11 +15888,15 @@
        null
       ],
       [
+       null
+      ],
+      [
        null,
        null
       ],
       [
-       1
+       1,
+       2
       ],
       [
        1,
@@ -11556,10 +15904,6 @@
       ],
       [
        2,
-       0
-      ],
-      [
-       1,
        0
       ]
      ],
@@ -11572,11 +15916,11 @@
        "write 1"
       ],
       [
-       "write 1",
-       "write 1"
+       "write 4"
       ],
       [
-       "choose 2"
+       "write 1",
+       "write 1"
       ],
       [
        "choose 1",
@@ -11600,10 +15944,10 @@
        0
       ],
       [
-       0,
        0
       ],
       [
+       0,
        0
       ],
       [
@@ -11627,15 +15971,19 @@
        "d46ddb00ac3bae58"
       ],
       [
-       "c2a43fceef4950b6",
-       "007a31c82255d248"
+       "4bbe993a5ae99ccc",
+       "43fb0c5b54cd80c6"
       ],
       [
-       "817fa8527e371306",
-       "1d9a457e35bbec62"
+       "b46a65cbc772b43d"
       ],
       [
-       "ec4ae0a7b431f655"
+       "ecf1d3fc47c05808",
+       "16b3595e7b64b95c"
+      ],
+      [
+       "0a4ba5ead19459b3",
+       "a1cd20e6be2a68e3"
       ],
       [
        "4df58784190f9399",
@@ -11644,10 +15992,6 @@
       [
        "4ce4a61ea638ef4e",
        "0469fec62af74a66"
-      ],
-      [
-       "a9f737894f2e2b9c",
-       "3bb57ac3ec2aa739"
       ]
      ],
      "tasks": [
@@ -11655,15 +15999,19 @@
        "9e9642a08b42d113"
       ],
       [
-       "89e76e220a57062c",
-       "05acbcafa37c5547"
+       "9c88d3c8a58435fb",
+       "4008ae1d0ef475a7"
       ],
       [
-       "da3ce7d018870129",
-       "20008a09d7b07143"
+       "a45d8e9d5d881628"
       ],
       [
-       "b9dd47d38c13ed86"
+       "5db52e17552d3692",
+       "24a5f8ad5e49f6e2"
+      ],
+      [
+       "586291e3cf06bea6",
+       "3ae0802acdf5ce69"
       ],
       [
        "24d9aca3a00741f4",
@@ -11672,10 +16020,6 @@
       [
        "e1f26a7c03ff4f19",
        "1e46cbb439e0dfff"
-      ],
-      [
-       "b122d4cfa6002f22",
-       "d162f808bfea30ef"
       ]
      ],
      "more": [
@@ -11688,29 +16032,39 @@
       ],
       [
        [
-        "wa:707584281c573606",
-        "tk:2e768b353359c571"
+        "wa:7cafbc00342f5cb0",
+        "tk:6f8e929262d8d1ab"
        ],
        [
-        "wa:e84de7a95663fb82",
-        "tk:2643427c19998bcb",
-        "pa:2ec2ee66646ef4d7"
+        "wa:376358134018e3bd",
+        "tk:f5f2ac9033c5aa23",
+        "pa:4997216b6e6e09fb"
        ]
       ],
       [
        [
-        "wa:7a1a17a2810e5021",
-        "tk:3039998952c1220b"
-       ],
-       [
-        "wa:ee71fe0d7424026d",
-        "tk:516d6fc16e7a9cf3"
+        "wa:2116c79635f78685",
+        "tk:92261524890c5c3a"
        ]
       ],
       [
        [
-        "wa:38b0589c90c2cea9",
-        "tk:d60c09b2bb728a47"
+        "wa:f1a1b1427efc5685",
+        "tk:52d8875ad1172808"
+       ],
+       [
+        "wa:2546bce49396a3e2",
+        "tk:bcdecc8cf64b5cf3"
+       ]
+      ],
+      [
+       [
+        "wa:8a07df79c7196525",
+        "tk:f4416fc528d10ed4"
+       ],
+       [
+        "wa:0acd55f2b17e327a",
+        "tk:c5447067c99e2205"
        ]
       ],
       [
@@ -11730,14 +16084,6 @@
        [
         "tk:e233be3b6d7bdd9c"
        ]
-      ],
-      [
-       [
-        "tk:906a71da0d37aa60"
-       ],
-       [
-        "tk:b2fef15af339eb37"
-       ]
       ]
      ],
      "pos": [
@@ -11749,11 +16095,11 @@
        null
       ],
       [
-       null,
        null
       ],
       [
-       0
+       null,
+       null
       ],
       [
        1,
@@ -11761,7 +16107,7 @@
       ],
       [
        1,
-       0
+       2
       ],
       [
        1,
@@ -11777,11 +16123,11 @@
        "write 1"
       ],
       [
-       "write 1",
-       "write 1"
+       "write 4"
       ],
       [
-       "choose 2"
+       "write 1",
+       "write 1"
       ],
       [
        "choose 1",
@@ -11805,10 +16151,10 @@
        0
       ],
       [
-       0,
        0
       ],
       [
+       0,
        0
       ],
       [
@@ -12746,7 +17092,7 @@
      "pages": 6,
      "cards": [
       [
-       "8875bf483e219b92",
+       "b10bdb298c10030d",
        "4f71c77b82d2d619"
       ],
       [
@@ -12772,7 +17118,7 @@
      ],
      "tasks": [
       [
-       "aa92f2ad4c1a46a0",
+       "1f776118044b2569",
        "9df77d71f066deb7"
       ],
       [
@@ -12799,8 +17145,8 @@
      "more": [
       [
        [
-        "wa:73e50ac1be48a48b",
-        "tk:600adfb964aba632"
+        "wa:34d8ff2519a43b70",
+        "tk:32930ad116b92c97"
        ],
        [
         "wa:a51f92e67565b285",
@@ -13013,6 +17359,17 @@
     {
      "part": 6,
      "slot": 6,
+     "unit": "su2-wiese-und-hecke",
+     "unitSlug": "wiese-und-hecke-pflanzen-und-tiere-klasse-2",
+     "lesson": 1,
+     "key": "2:meadow-plants",
+     "title": "Pflanzen der Wiese bestimmen",
+     "type": "G2-696",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "slot": 7,
      "unit": "su2-wasser-und-stoffe",
      "unitSlug": "wasser-und-andere-stoffe-untersuchen-klasse-2",
      "lesson": 1,
@@ -13022,25 +17379,14 @@
      "tasks": 2
     },
     {
-     "part": 7,
-     "slot": 7,
+     "part": 8,
+     "slot": 8,
      "unit": "su2-umwelt-muell-wasser-energie",
      "unitSlug": "achtsam-mit-der-umwelt-muell-wasser-energie-klasse-2",
      "lesson": 2,
      "key": "2:avoid-waste",
      "title": "Müll vermeiden und wiederverwenden",
      "type": "G2-693",
-     "tasks": 2
-    },
-    {
-     "part": 8,
-     "slot": 8,
-     "unit": "su2-wiese-und-hecke",
-     "unitSlug": "wiese-und-hecke-pflanzen-und-tiere-klasse-2",
-     "lesson": 1,
-     "key": "2:meadow-plants",
-     "title": "Pflanzen der Wiese bestimmen",
-     "type": "G2-696",
      "tasks": 2
     }
    ],
@@ -13069,16 +17415,16 @@
        "4348f091afdbbb70"
       ],
       [
+       "551efbf6da103029",
+       "b0585bc90d38f42a"
+      ],
+      [
        "871b3a0fee3027e7",
        "a0ce84b2d3725cdb"
       ],
       [
        "17955b97ad11586c",
        "c6a9dcaac51233c7"
-      ],
-      [
-       "551efbf6da103029",
-       "b0585bc90d38f42a"
       ]
      ],
      "tasks": [
@@ -13103,16 +17449,16 @@
        "ebc160fd02eedfc4"
       ],
       [
+       "41ed583a3775c97b",
+       "8a05962f455af4af"
+      ],
+      [
        "d711ba77705bb90c",
        "23ad3491fc4ea14a"
       ],
       [
        "5a573a617928b896",
        "636958069673c82e"
-      ],
-      [
-       "41ed583a3775c97b",
-       "8a05962f455af4af"
       ]
      ],
      "more": [
@@ -13175,6 +17521,18 @@
       ],
       [
        [
+        "wa:a2657c73923a37e3",
+        "tk:bde23f5475a0d42e",
+        "sa:c62505de51464799"
+       ],
+       [
+        "wa:4a3b71db083911de",
+        "tk:6c221774f64f3ab0",
+        "sa:45635795b2cf2bc9"
+       ]
+      ],
+      [
+       [
         "wa:f2ccf604069829eb",
         "tk:6efd1298909394e8",
         "sa:a0980f9dd84bb3e1"
@@ -13193,18 +17551,6 @@
        [
         "wa:9f5e258c80b57a1c",
         "tk:0d826e59b1ee139a"
-       ]
-      ],
-      [
-       [
-        "wa:a2657c73923a37e3",
-        "tk:bde23f5475a0d42e",
-        "sa:c62505de51464799"
-       ],
-       [
-        "wa:4a3b71db083911de",
-        "tk:6c221774f64f3ab0",
-        "sa:45635795b2cf2bc9"
        ]
       ]
      ],
@@ -13230,12 +17576,12 @@
        0
       ],
       [
-       0,
-       2
-      ],
-      [
        2,
        0
+      ],
+      [
+       0,
+       2
       ],
       [
        2,
@@ -13335,16 +17681,16 @@
        "2fc5ff4fe8196f35"
       ],
       [
+       "cf018d57f10cd341",
+       "0e7fff0639908e16"
+      ],
+      [
        "caf8300379767a49",
        "a13b53dce5139d2d"
       ],
       [
        "07b5686ccd48a943",
        "8d04cb5fa324aad2"
-      ],
-      [
-       "cf018d57f10cd341",
-       "0e7fff0639908e16"
       ]
      ],
      "tasks": [
@@ -13369,16 +17715,16 @@
        "d90d5646184b7836"
       ],
       [
+       "cca5a1625bdde81b",
+       "b51065ed905e1ad9"
+      ],
+      [
        "9f84d3d90adf6549",
        "960d8a777355258b"
       ],
       [
        "a77d5740574ccf3a",
        "da428bdf582683ce"
-      ],
-      [
-       "cca5a1625bdde81b",
-       "b51065ed905e1ad9"
       ]
      ],
      "more": [
@@ -13441,6 +17787,17 @@
       ],
       [
        [
+        "wa:e1cbc0777485297d",
+        "tk:19a245039520bfa0",
+        "pa:0c65762f6003d050"
+       ],
+       [
+        "wa:8b180b335cc0e485",
+        "tk:6b5bed6651ae31f9"
+       ]
+      ],
+      [
+       [
         "wa:cc25f04b436252fd",
         "tk:2aabf0b6b9e57c4e"
        ],
@@ -13459,17 +17816,6 @@
        [
         "wa:a1e1b1ce8732c0d8",
         "tk:06791fd96ccfb21b"
-       ]
-      ],
-      [
-       [
-        "wa:e1cbc0777485297d",
-        "tk:19a245039520bfa0",
-        "pa:0c65762f6003d050"
-       ],
-       [
-        "wa:8b180b335cc0e485",
-        "tk:6b5bed6651ae31f9"
        ]
       ]
      ],
@@ -13495,12 +17841,12 @@
        0
       ],
       [
-       0,
-       2
-      ],
-      [
        2,
        0
+      ],
+      [
+       0,
+       2
       ],
       [
        2,

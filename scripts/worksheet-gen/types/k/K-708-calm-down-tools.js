@@ -9,3 +9,5 @@ module.exports = germanK(makeK2Type({
   i18n: { en: { title: "Calm-Down Tools", instruction: "Circle the calm-down tool you will use next time. Circle what you can say when you need a break or need help. Color a star each time you use a tool." } },
 }));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-708'));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-708'));

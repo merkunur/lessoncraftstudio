@@ -11,3 +11,5 @@ module.exports = germanK(makeG1Type({
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-626'));
 // NOSO-2 (2026-12-10): a Swedish build prints this page in Swedish (lesson sv-no-2-047; texts in data/noso/noso-sv-2-swedish.js); every other build is unchanged.
 module.exports = require('../_shared/noso-sv-2.js').swedify2(module.exports);
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G1-626'));

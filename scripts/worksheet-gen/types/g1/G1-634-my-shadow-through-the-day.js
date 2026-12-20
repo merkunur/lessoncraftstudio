@@ -9,3 +9,5 @@ module.exports = germanize(makeG1Type({
   i18n: { en: { title: "My Shadow Through the Day", instruction: "Draw the Sun and the stick’s shadow at each time. Circle when the shadow was shortest." } },
 }), 'su-de-2-german.js');
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-634'));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G1-634'));

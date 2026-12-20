@@ -5,3 +5,5 @@ module.exports = makeMathC2Type({
   id: "K-952", slug: "altogether-how-many", mode: "zusammen", band: "K", exerciseType: "counting-pictures",
   i18n: { en: { title: "Altogether, how many? (German)", instruction: "Listen to the picture story. How many are there altogether? Count them all and circle the number." } },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-952'));

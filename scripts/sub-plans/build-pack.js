@@ -28,7 +28,11 @@ const { versionKind } = require('./versions.js');
 const S = path.join(REPO, 'frontend', 'content', 'sub-plans');
 const allPacks = JSON.parse(fs.readFileSync(path.join(S, 'packs.' + loc + '.json'), 'utf8')).packs;
 const packs = allPacks.filter((p) => (!only || p.id === only) && (!WEEKS || p.week) && !BINDER);
-const ui = JSON.parse(fs.readFileSync(path.join(S, 'ui.' + loc + '.json'), 'utf8'));
+const BASE_UI = JSON.parse(fs.readFileSync(path.join(S, 'ui.' + loc + '.json'), 'utf8'));
+// a text of one grade (key + '_' + grade) stands over the general text in that grade's files (2026-12-17: the German
+// Vorschule packs speak of a Kita group, an Angebot and a Fachkraft, not of a class, a lesson and a Lehrkraft)
+const forGrade = (g) => { const o = { ...BASE_UI }; for (const k of Object.keys(BASE_UI)) if (BASE_UI[k + '_' + g] != null) o[k] = BASE_UI[k + '_' + g]; return o; };
+let ui = BASE_UI;
 // the sub binder pages (Part 5.4) of every grade that has week days, in a language whose strings have them
 const BINDER_GRADES = only || !ui.binderTitle ? [] : [...new Set(allPacks.filter((p) => p.week).map((p) => String(p.grade)))];
 const GRADE_ID = { P: 'p', K: 'k', 1: 'g1', 2: 'g2', 3: 'g3', 4: 'g4', 5: 'g5' };
@@ -183,6 +187,7 @@ dd.say { font-size: 11.2pt; font-weight: 600; background: #fff3c9; border-left: 
 (async () => {
   const browser = await puppeteer.launch({ headless: 'new' });
   for (const pack of packs) for (const ver of [null, ...(FULL_ONLY ? [] : pack.versions || [])]) {
+    ui = forGrade(String(pack.grade));
     const page = await browser.newPage();
     const built = html(pack, ver);
     await page.setContent(built.page, { waitUntil: 'networkidle0', timeout: 120000 });
@@ -201,6 +206,7 @@ dd.say { font-size: 11.2pt; font-weight: 600; background: #fff3c9; border-left: 
   }
   // the sub binder pages of each grade that has week days (Part 5.4): class list, a normal day, emergency information
   for (const grade of BINDER_GRADES) {
+    ui = forGrade(String(grade));
     const page = await browser.newPage();
     await page.setContent(binderHtml(grade), { waitUntil: 'networkidle0', timeout: 120000 });
     await page.evaluate(() => document.fonts.ready);

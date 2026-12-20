@@ -478,7 +478,7 @@
      "slot": 4,
      "unit": "de1-aufgabenfamilien-rechengeschichten",
      "unitSlug": "aufgabenfamilien-und-rechengeschichten-bis-10-klasse-1",
-     "lesson": 2,
+     "lesson": 3,
      "key": "1:missing-number-equations",
      "title": "Platzhalteraufgaben: Welche Zahl fehlt?",
      "type": "G1-218",
@@ -1704,7 +1704,7 @@
      "slot": 1,
      "unit": "de1-ankommen",
      "unitSlug": "ankommen-zuhoeren-erzaehlen-und-laute-hoeren-klasse-1",
-     "lesson": 7,
+     "lesson": 11,
      "key": "K:beginning-sounds",
      "title": "Anlaute hören: die Anlauttabelle",
      "type": "K-221",
@@ -1740,7 +1740,7 @@
      "slot": 4,
      "unit": "de1-erste-buchstaben",
      "unitSlug": "die-ersten-buchstaben-m-a-l-i-o-s-e-r-klasse-1",
-     "lesson": 6,
+     "lesson": 8,
      "key": "1:letter-sound-intro#e-und-r",
      "title": "Die Buchstaben E e und R r",
      "type": "G1-686",
@@ -1764,7 +1764,7 @@
      "slot": 6,
      "unit": "de1-buchstaben-bis-weihnachten",
      "unitSlug": "neue-buchstaben-bis-weihnachten-klasse-1",
-     "lesson": 3,
+     "lesson": 4,
      "key": "1:letter-sound-intro#t-und-ei",
      "title": "Die Buchstaben T t und Ei ei",
      "type": "G1-690",
@@ -1776,7 +1776,7 @@
      "slot": 7,
      "unit": "de1-buchstaben-bis-weihnachten",
      "unitSlug": "neue-buchstaben-bis-weihnachten-klasse-1",
-     "lesson": 5,
+     "lesson": 6,
      "key": "1:letter-sound-intro#f-und-h",
      "title": "Die Buchstaben F f und H h",
      "type": "G1-691",
@@ -1860,7 +1860,7 @@
      "slot": 14,
      "unit": "de1-umlaute-und-seltene-buchstaben",
      "unitSlug": "umlaute-buchstabengruppen-und-seltene-buchstaben-klasse-1",
-     "lesson": 6,
+     "lesson": 7,
      "key": "1:letter-sound-intro#ss-ng-und-nk",
      "title": "ß, ng und nk",
      "type": "G1-706",
@@ -1903,7 +1903,7 @@
       ],
       [
        "ff09cecfeb0dbd58",
-       "cd6f9ae2da5c4266"
+       "cbf15e852f213a09"
       ],
       [
        "b3ffd5e582d6280a"
@@ -1952,7 +1952,7 @@
       ],
       [
        "f54696f8b94969a0",
-       "9b6140032ecb69fe"
+       "971ee43f7f59c43f"
       ],
       [
        "c655ed9af427dc02"
@@ -2027,7 +2027,7 @@
         "pa:781aa609bea8ef32"
        ],
        [
-        "tk:e6adb19a34aaa0d7"
+        "tk:0cbf454dc09fc900"
        ]
       ],
       [
@@ -2093,7 +2093,7 @@
       ],
       [
        1,
-       2
+       0
       ],
       [
        2
@@ -2243,7 +2243,7 @@
       ],
       [
        "e49b8c6988d59ffa",
-       "916c36056dd4b2c0"
+       "10135bf13e5ad0f5"
       ],
       [
        "4e1ac26fe934fc32"
@@ -2292,7 +2292,7 @@
       ],
       [
        "a097798c78511a79",
-       "02b71dd348da39eb"
+       "98a06610d1fe0de5"
       ],
       [
        "1a08bbabd1e56af6"
@@ -2368,8 +2368,8 @@
         "tk:9650633f98c02b34"
        ],
        [
-        "tk:2438692c56625acf",
-        "pa:8653f765d3861523"
+        "tk:34ac983bd22583ef",
+        "pa:8ca8074621ba52e2"
        ]
       ],
       [
@@ -2569,7 +2569,7 @@
      "slot": 1,
      "unit": "de1-ankommen",
      "unitSlug": "ankommen-zuhoeren-erzaehlen-und-laute-hoeren-klasse-1",
-     "lesson": 6,
+     "lesson": 10,
      "key": "K:count-syllables",
      "title": "Silben klatschen und zählen",
      "type": "K-233",
@@ -2630,9 +2630,9 @@
      "pages": 2,
      "cards": [
       [
-       "f5f8c037848e5133",
+       "bb5dcfbb576536c5",
        "d70d3ea3ff54ac0e",
-       "45511b2eb7a1c8f7"
+       "5b8b19abcc298d36"
       ],
       [
        "c96ed843f43d7e81"
@@ -2651,9 +2651,9 @@
      ],
      "tasks": [
       [
-       "a8588d702ee3850f",
+       "8b6258f21e280f13",
        "7094ea48c14e6cbb",
-       "326c349144634433"
+       "8d352fba28700656"
       ],
       [
        "c24f98ffea06f551"
@@ -2673,13 +2673,13 @@
      "more": [
       [
        [
-        "tk:3a4c480f46d75cd1"
+        "tk:d5f79d34f7be105f"
        ],
        [
         "tk:f1846723985e55d3"
        ],
        [
-        "tk:fb8055a3a2dd24d1"
+        "tk:74a40dbdc2c30ef4"
        ]
       ],
       [
@@ -2800,7 +2800,7 @@
        "d29e8ba8a5392323"
       ],
       [
-       "c2822a6acd744cac"
+       "ec4ae0a7b431f655"
       ]
      ],
      "tasks": [
@@ -2821,7 +2821,7 @@
        "8d99ce418bad5d48"
       ],
       [
-       "28fb3337197f6e78"
+       "b9dd47d38c13ed86"
       ]
      ],
      "more": [
@@ -2865,8 +2865,8 @@
       ],
       [
        [
-        "wa:055de1b50b991c11",
-        "tk:3e3888e1d3e87895"
+        "wa:38b0589c90c2cea9",
+        "tk:d60c09b2bb728a47"
        ]
       ]
      ],
@@ -2888,7 +2888,7 @@
        null
       ],
       [
-       1
+       0
       ]
      ],
      "kinds": [
@@ -2951,7 +2951,7 @@
      "slot": 1,
      "unit": "de1-erste-buchstaben",
      "unitSlug": "die-ersten-buchstaben-m-a-l-i-o-s-e-r-klasse-1",
-     "lesson": 7,
+     "lesson": 9,
      "key": "K:sight-words-reading",
      "title": "Die ersten Merkwörter: ist, und, der, die, das",
      "type": "K-389",
@@ -3228,7 +3228,7 @@
      "slot": 5,
      "unit": "de3-woerterbuch-und-rechtschreibung",
      "unitSlug": "nachschlagen-und-richtig-schreiben-das-woerterbuch-klasse-3",
-     "lesson": 5,
+     "lesson": 7,
      "key": "3:prefixes-ver-vor",
      "title": "Wörter mit ver- und vor-",
      "type": "G3-669",
@@ -3398,7 +3398,7 @@
      "pages": 2,
      "cards": [
       [
-       "9e626721647f308c",
+       "0ce40b2e99cad193",
        "70905930ca33e814"
       ],
       [
@@ -3420,7 +3420,7 @@
      ],
      "tasks": [
       [
-       "e9734609a2f0d923",
+       "67166f12f8e596e7",
        "e0f6fff36b86821a"
       ],
       [
@@ -3443,7 +3443,7 @@
      "more": [
       [
        [
-        "tk:5f020c18bf1372d1"
+        "tk:b2fef15af339eb37"
        ],
        [
         "tk:7b4bf0ccc3651f24"
@@ -3591,22 +3591,10 @@
     },
     {
      "step": 3,
-     "slot": 3,
-     "unit": "de3-saetze-untersuchen",
-     "unitSlug": "saetze-untersuchen-satzglieder-komma-und-woertliche-rede-klasse-3",
-     "lesson": 1,
-     "key": "3:sentence-parts",
-     "title": "Die Umstellprobe: Satzglieder finden",
-     "type": "G3-659",
-     "grade": "3",
-     "tasks": 1
-    },
-    {
-     "step": 4,
      "slot": 4,
      "unit": "de3-saetze-untersuchen",
      "unitSlug": "saetze-untersuchen-satzglieder-komma-und-woertliche-rede-klasse-3",
-     "lesson": 4,
+     "lesson": 6,
      "key": "3:commas-in-lists",
      "title": "Das Komma bei Aufzählungen",
      "type": "G3-662",
@@ -3614,16 +3602,25 @@
      "tasks": 2
     },
     {
-     "step": 5,
+     "step": 4,
      "slot": 5,
      "unit": "de3-saetze-untersuchen",
      "unitSlug": "saetze-untersuchen-satzglieder-komma-und-woertliche-rede-klasse-3",
-     "lesson": 5,
+     "lesson": 8,
      "key": "3:dialogue-and-description",
      "title": "Wörtliche Rede: Redezeichen setzen",
      "type": "G3-663",
      "grade": "3",
      "tasks": 2
+    }
+   ],
+   "notBuilt": [
+    {
+     "slot": 3,
+     "unit": "de3-saetze-untersuchen",
+     "lesson": 1,
+     "key": "3:sentence-parts",
+     "title": "Die Umstellprobe: Satzglieder finden"
     }
    ],
    "forms": {
@@ -3635,9 +3632,6 @@
       ],
       [
        "4cd350e944688449"
-      ],
-      [
-       "e2ce50ac27df226c"
       ],
       [
        "5a70b2d8dc74ff93",
@@ -3654,9 +3648,6 @@
       ],
       [
        "ef4453360db96dc5"
-      ],
-      [
-       "3e98b213be6d4ee0"
       ],
       [
        "d8cf8cf5eaa3c08d",
@@ -3682,12 +3673,6 @@
         "tk:8abcd61db5dc6a0c",
         "sa:1b7d96ea417030ae",
         "pa:405d6cc9dccb093d"
-       ]
-      ],
-      [
-       [
-        "wa:c2b2a5c1f0a94129",
-        "tk:a4bd9a57a4e9500d"
        ]
       ],
       [
@@ -3719,9 +3704,6 @@
        null
       ],
       [
-       null
-      ],
-      [
        0,
        2
       ],
@@ -3738,9 +3720,6 @@
        "write 1"
       ],
       [
-       "write 1"
-      ],
-      [
        "choose 1",
        "choose 1"
       ],
@@ -3750,9 +3729,6 @@
       ]
      ],
      "sizes": [
-      [
-       0
-      ],
       [
        0
       ],
@@ -3779,9 +3755,6 @@
        "ba28ea73be331ce0"
       ],
       [
-       "54e3a03d96e463b6"
-      ],
-      [
        "8b82a340c518f21e",
        "11998e9c38ff211a"
       ],
@@ -3796,9 +3769,6 @@
       ],
       [
        "3a30f12736698e17"
-      ],
-      [
-       "1b26bc1c07509174"
       ],
       [
        "9eb51ec93288508c",
@@ -3824,12 +3794,6 @@
         "tk:62f48a931680c8cd",
         "sa:0ff5ec5d5b608a1f",
         "pa:c081c2d201f3a125"
-       ]
-      ],
-      [
-       [
-        "wa:c1e661eb9f62ec12",
-        "tk:d4c55ec0cfd1dbff"
        ]
       ],
       [
@@ -3861,9 +3825,6 @@
        null
       ],
       [
-       null
-      ],
-      [
        0,
        2
       ],
@@ -3880,9 +3841,6 @@
        "write 1"
       ],
       [
-       "write 1"
-      ],
-      [
        "choose 1",
        "choose 1"
       ],
@@ -3892,9 +3850,6 @@
       ]
      ],
      "sizes": [
-      [
-       0
-      ],
       [
        0
       ],

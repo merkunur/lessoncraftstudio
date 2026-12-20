@@ -5,3 +5,5 @@ module.exports = makeVkDeLit2Type({
   id: "K-951", slug: "i-choose-a-book", mode: "buchwahl", exerciseType: "matching",
   i18n: { en: { title: "I Choose a Book (German)", instruction: "Listen to the wish. Circle the book that fits." } },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-951'));

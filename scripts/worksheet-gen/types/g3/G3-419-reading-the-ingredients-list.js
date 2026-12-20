@@ -6,3 +6,5 @@ module.exports = makeSuDe3dType({
   id: "G3-419", slug: "reading-the-ingredients-list", mode: "zutaten", exerciseType: "reading-comprehension",
   i18n: { en: {"title":"Reading the Ingredients List: Sugar and Allergens (German)","instruction":"Read the pack. Find the sugar and the allergens."} },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G3-419'));

@@ -93,7 +93,9 @@ const ENTRY_WORDS = {
 };
 // (Stage F-6) a grade whose check of the beginning is an ENTRY check although it is not the first grade of its language:
 // Swedish årskurs 1 (its beginning check asks the first lessons of åk 1, what a child brings from förskoleklass)
-const ENTRY_GRADES = { sv: ['1'] };
+// Klasse 1 opens with an ENTRY check where the year before school is not compulsory (Swedish förskoleklass; German
+// Vorschule, 2026-12-17: many children come to Klasse 1 straight from the Kita)
+const ENTRY_GRADES = { sv: ['1'], de: ['1'] };
 const NOT_STANDARDIZED = { en: /\bnot a standardized test\b/i, de: /(?<!\p{L})kein standardisierter Test(?!\p{L})/i, sv: /(?<!\p{L})inget standardiserat test(?!\p{L})/i };
 const STANDARDIZED = { en: /\bstandardi[sz]ed\b/gi, de: /standardisiert\p{L}*/giu, sv: /standardisera\p{L}*/giu };
 
@@ -275,7 +277,7 @@ function yearFails(loc, L, fail) {
     if (!['beginning', 'middle', 'end'].includes(c.time) || c.id !== 'year-' + String(c.grade).toLowerCase() + '-' + c.subject + '-' + c.time) fail('T11', w + ': its id is not year-<grade>-<subject>-<time>');
     const gs = c.grade + '-' + c.subject;
     if (slugOf.has(gs) && slugOf.get(gs) !== c.slug) fail('T11', w + ': the checks of one grade and subject name two pages'); slugOf.set(gs, c.slug);
-    const plan = L.plans.find((p) => String(p.grade) === String(c.grade) && p.subject === c.subject);
+    const plan = L.plans.find((p) => String(p.grade) === String(c.grade) && p.subject === c.subject && !p.choice);
     if (!plan) { fail('T11', w + ': no plan of its grade and subject'); continue; }
     // the blueprint names this check and these parts (a part the build could not make stands in notBuilt)
     const bc = (L.blueprint.checks || []).find((x) => x.id === c.id);

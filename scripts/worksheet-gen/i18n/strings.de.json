@@ -8058,5 +8058,341 @@
   "G3-444": {
     "title": "Lernwörterkartei und richtig abschreiben",
     "instruction": "Kreise ein, wohin die Karte kommt. Kreuze die Strategie an."
+  },
+  "K-789": {
+    "title": "Was ich gern lese, höre und schaue",
+    "instruction": "Kreise ein, was du magst, kreuze an, wie oft du es machst, und male dein Lieblingsding."
+  },
+  "K-790": {
+    "title": "Eine große Frage, viele Antworten",
+    "instruction": "Hör zu, kreuze die Antworten an, die du kennst, und male, was du selbst denkst."
+  },
+  "K-791": {
+    "title": "Lieder aus aller Welt: unsere Liedkarte",
+    "instruction": "Hör das Lied. Kreuze an, welches Bild fehlt und was im Lied danach kommt."
+  },
+  "K-792": {
+    "title": "Bastelwerkstatt: Wie viele Streifen braucht die Kette?",
+    "instruction": "Vergleiche die Ketten und kreuze an, wie viele Streifen die Kette braucht."
+  },
+  "K-793": {
+    "title": "Foto, Name, Tonaufnahme: Darf man das zeigen?",
+    "instruction": "Hör zu. Kreuze bei sechs Bildern an: Darf man das, ja oder nein?"
+  },
+  "K-794": {
+    "title": "Schatzkarte: Ich zeichne unseren Raum von oben",
+    "instruction": "Kreuze an, was du von oben siehst und unter welchem Ding der Schatz liegt."
+  },
+  "K-795": {
+    "title": "Meine Bilder vom Großen: Himmel und Herz",
+    "instruction": "Male, was dir ganz wichtig ist, und male, woran du beim Blick in den Himmel denkst."
+  },
+  "K-796": {
+    "title": "Küche als Labor: unser Bildrezept",
+    "instruction": "Zähle die Zutaten, kreuze die Punktekarte an und kreuze an, was schwerer ist."
+  },
+  "G1-966": {
+    "title": "Meine Lesegeschichte: Bilderbuch, Hörbuch, Film",
+    "instruction": "Male deine Lieblingsgeschichte, kreuze an, was es war, und male die Lieblingsgeschichte eines anderen Kindes."
+  },
+  "G1-967": {
+    "title": "Blitzwörter: schnell lesen und wiederfinden",
+    "instruction": "Kreise die Wörter der Blitzkarten ein. Zähle, wie oft zwei Wörter im Text stehen."
+  },
+  "G1-968": {
+    "title": "Kleine Wörter: lesen, abdecken, schreiben, vergleichen",
+    "instruction": "Kreise ein, setz das passende Wort in die Lücke und übe mit Lesen, Abdecken, Schreiben."
+  },
+  "G1-969": {
+    "title": "Gefühle zeigen: Wie fühle ich mich heute?",
+    "instruction": "Kreise ein, wie sich die Kinder fühlen, zeig dein Gefühl und schreib, warum."
+  },
+  "G1-970": {
+    "title": "Schrift sagt etwas: Schilder und Zettel",
+    "instruction": "Hör zu, was auf sechs Schildern und Zetteln steht. Kreuze an: ja oder nein."
+  },
+  "G2-916": {
+    "title": "Über mein Lernen sprechen: kann ich, übe ich, hilft mir",
+    "instruction": "Ordne die Sätze zu, kreuze an, was beim Üben hilft, und füll deine Lernlandkarte aus."
+  },
+  "G2-917": {
+    "title": "Mein Übeplan: Ziel, Übeweg und Ergebnis",
+    "instruction": "Lies den Plan, kreise ein, womit man übt, und füll deinen eigenen Übeplan aus."
+  },
+  "G2-918": {
+    "title": "Rückmeldung: Lob, Tipp und mein Schreibziel",
+    "instruction": "Kreuze an: Lob, Tipp oder verletzend? Lies Pauls Geschichte und kreuze an, was gelungen ist und welcher Tipp passt."
+  },
+  "G2-919": {
+    "title": "Reinschrift: sauber abschreiben und gestalten",
+    "instruction": "Kreuze die richtige Reinschrift an und schreib zwei verbesserte Sätze sauber ab."
+  },
+  "G2-920": {
+    "title": "Lernwörter üben: Abschreiben und Partnerdiktat",
+    "instruction": "Ordne die Schritte, sortiere Lernwörter nach Strategien und kreuze an, wie das Partnerdiktat geht."
+  },
+  "G2-921": {
+    "title": "Häufige Wörter sicher schreiben",
+    "instruction": "Kreise ein, setz das passende Wort in die Lücke und übe mit Lesen, Abdecken, Schreiben, Prüfen."
+  },
+  "G2-922": {
+    "title": "Vor dem Lesen: Überschrift, Bild und Textform",
+    "instruction": "Kreuze die Textform an, vermute aus Überschrift und Bild, worum es geht, lies und prüfe."
+  },
+  "G2-923": {
+    "title": "Unklare Wörter klären: Satz, Bild oder Nachfragen",
+    "instruction": "Lies zwei Texte. Kreuze bei jedem markierten Wort an, wie du es klärst, und was es bedeutet."
+  },
+  "G2-924": {
+    "title": "Was weiß ich jetzt Neues? Vorher und nachher",
+    "instruction": "Kreuze an, was für Tom neu ist und was wirklich im Text steht."
+  },
+  "G2-925": {
+    "title": "Wo finde ich das? Lexikon, Sachbuch, Kinderseite, Plakat",
+    "instruction": "Kreise ein, wo du nachschaust, und finde die Antwort in der Quelle."
+  },
+  "G2-926": {
+    "title": "Alltagssprache und Schulsprache",
+    "instruction": "Kreuze den genauen Satz an und kreise das genaue Wort ein, das „Ding“ oder „macht“ ersetzt."
+  },
+  "G2-927": {
+    "title": "Erklären mit Bildkarten: zuerst, dann, zum Schluss",
+    "instruction": "Nummeriere zweimal vier Bildkarten und erkläre einen Ablauf einem Partner."
+  },
+  "G2-928": {
+    "title": "Zuhören und verbinden: Wer hat wann was gemacht?",
+    "instruction": "Hör die Geschichte. Beantworte drei Fragen, für die du zwei Angaben verbinden musst."
+  },
+  "G2-929": {
+    "title": "Schreibgeräte erproben und meine Schrift prüfen",
+    "instruction": "Schreib die Schwungreihe mit zwei Stiften, kreuze an, was an der Schrift nicht stimmt, und kreise den passenden Stift ein."
+  },
+  "G2-930": {
+    "title": "Vorlesen mit Zeichen: Takt, Pause, laut und leise",
+    "instruction": "Kreuze die Klangwörter an und kreise ein, wie du jeden Satz vorliest: laut, leise oder fragend."
+  },
+  "G2-931": {
+    "title": "Wortgruppen: Was bleibt beim Umstellen zusammen?",
+    "instruction": "Kreuze an, wo man richtig schneidet und welcher umgestellte Satz richtig ist."
+  },
+  "G3-433": {
+    "title": "Vortrag vorbereiten: Mittel, Pausen und Haltung",
+    "instruction": "Kreuze an, was beim Vortrag hilft, und kreuze die Stichwortkarte mit richtigen Pausenzeichen an."
+  },
+  "G3-434": {
+    "title": "Lösungen vergleichen und Feedback im Team",
+    "instruction": "Vergleiche zwei Lösungen, kreuze an, welches Feedback hilft, und füll den Feedbackbogen aus."
+  },
+  "G3-435": {
+    "title": "Lernberatung, Übeplan und Lerntagebuch",
+    "instruction": "Kreise zu jedem Ziel die passende Hilfe ein und füll deinen Wochenplan aus."
+  },
+  "G3-436": {
+    "title": "Merkwörter sicher schreiben: denn, wenn, weil, nämlich",
+    "instruction": "Kreise ein, setz das passende Bindewort in die Lücke und übe mit Lesen, Abdecken, Schreiben, Prüfen."
+  },
+  "G3-437": {
+    "title": "Denkschritte: Ich beobachte, ich vermute, ich schließe",
+    "instruction": "Löse das Knobelrätsel, ordne die Denkschritte zu und beschreib, wie du es gelöst hast."
+  },
+  "G3-438": {
+    "title": "Rollenbiografie und Geräuschepartitur",
+    "instruction": "Füll den Steckbrief aus und plane mit der Geräuschepartitur, welches Geräusch wann kommt."
+  },
+  "G3-439": {
+    "title": "Was liest du gern? Umfrage und Buchtipp",
+    "instruction": "Werte die Umfrage aus, vergleiche zwei Ergebnisse und ordne einen Buchtipp ein."
+  },
+  "G3-440": {
+    "title": "Verlängern und Doppelkonsonant: gemischt trainieren",
+    "instruction": "Verlängere selbst, kreise ein und entscheide: doppelter Mitlaut oder nicht?"
+  },
+  "G3-441": {
+    "title": "Zusammengesetzte Nomen: Grundwort und Fugen-s",
+    "instruction": "Kreise das richtige Fugenelement ein und bestimme die Wortart des Bestimmungsworts."
+  },
+  "G3-442": {
+    "title": "Oberbegriffe und Unterbegriffe",
+    "instruction": "Kreise den Oberbegriff ein und das Wort, das nicht dazugehört."
+  },
+  "G3-443": {
+    "title": "Satzarten und ihre Wirkung: Punkt, Frage, Ausruf",
+    "instruction": "Kreise das fehlende Satzzeichen ein und bestimme die Satzart."
+  },
+  "G3-260": {
+    "title": "Quatschwörter: Artikel, Personalform, Vergleichsform",
+    "instruction": "Kreise die Wortart ein und das Merkmal, an dem du sie erkennst."
+  },
+  "G3-261": {
+    "title": "Zeitstufen: gestern, früher, jetzt, morgen",
+    "instruction": "Kreise Verbformen ein, kreuze die Zeitangaben an und ordne sie den Zeitstufen zu."
+  },
+  "G3-262": {
+    "title": "Dialekt, Umgangssprache, Standardsprache: Wann spricht man wie?",
+    "instruction": "Kreise zu jedem Dialektwort das Wort der Standardsprache ein und ordne zu."
+  },
+  "G3-263": {
+    "title": "Missverständnisse klären: Worte, Tonfall, Mimik",
+    "instruction": "Kreuze an, was gemeint ist und welche Frage das Missverständnis klärt."
+  },
+  "G3-264": {
+    "title": "Mit der Kindersuchmaschine suchen und notieren",
+    "instruction": "Kreise Suchwörter ein und den Treffer, der die Frage beantwortet."
+  },
+  "G3-265": {
+    "title": "Eine Bitte an die Schulleitung schreiben",
+    "instruction": "Kreuze die passende Begründung an und kreise Anrede und Gruß ein."
+  },
+  "G3-266": {
+    "title": "Fabel als Comic: vier Bilder und Sprechblasen",
+    "instruction": "Nummeriere die Bilder, kreise ein, wer was sagt, und kreuze an, was der Comic anders zeigt."
+  },
+  "G3-267": {
+    "title": "Lesetempo und Lesepass: Wörter pro Minute",
+    "instruction": "Zähle die gelesenen Wörter, zieh die Fehler ab und vergleiche zwei Wochen."
+  },
+  "G3-268": {
+    "title": "Lautlese-Tandem: Chor, Echo, Partner",
+    "instruction": "Kreuze an, was Leser und Trainer tun, und kreise den Namen jedes Leseverfahrens ein."
+  },
+  "G3-269": {
+    "title": "In der Bücherei: Plan, Regalschild und Signatur",
+    "instruction": "Finde das Regal und kreise ein, welches Buch im Regal zuerst steht."
+  },
+  "K-180": {
+    "title": "Wie viele Hände lang? Erst schätzen, dann messen",
+    "instruction": "Zähle die Hände, vergleiche, was länger ist, und miss selbst mit deiner Hand."
+  },
+  "K-181": {
+    "title": "Würfeln mit Strichliste: Welche Zahl kommt öfter?",
+    "instruction": "Vergleiche die Striche von Mia und Ben. Dann würfle selbst 20-mal und mach Striche."
+  },
+  "K-182": {
+    "title": "Muster um uns herum: finden, abmalen, weitermalen",
+    "instruction": "Finde alle Muster. Male drei längere Muster ab und male sie weiter."
+  },
+  "G1-986": {
+    "title": "Ein Betrag, viele Wege: Geld legen und wechseln",
+    "instruction": "Vergleiche Geldbörsen, finde den fehlenden Betrag und lege einen Betrag auf zwei Arten."
+  },
+  "G1-987": {
+    "title": "Blitzblick: So habe ich die Plättchen gesehen",
+    "instruction": "Sieh kurz hin, kreuze an, wie du gesehen hast, und schreibe es selbst auf."
+  },
+  "G1-988": {
+    "title": "Ziffern deutlich schreiben: im Kästchen und in der Tabelle",
+    "instruction": "Finde die richtig geschriebene Ziffer, schreibe Rechnungen in Kästchen ab und zähle Striche."
+  },
+  "G1-989": {
+    "title": "Wo ist was? Lagewörter im Bild",
+    "instruction": "Finde Dinge im Regal, kreise ein, wo etwas ist (auch vor und hinter), und male nach Anweisung."
+  },
+  "G2-938": {
+    "title": "Würfel und Quader: Was ist gleich, was ist anders?",
+    "instruction": "Erkenne Würfel, zähle Ecken, Kanten und Flächen und prüfe Aussagen."
+  },
+  "G2-939": {
+    "title": "Spanne, Fuß, Lineal: Warum messen wir in Zentimetern?",
+    "instruction": "Vergleiche Messungen mit Spanne und Fuß und überlege Vorteile und Nachteile."
+  },
+  "G2-940": {
+    "title": "Tabelle und Diagramm: Fachwörter und eigene Fragen",
+    "instruction": "Benenne die Teile der Tabelle, unterscheide Säulen- und Balkendiagramm und stelle eine eigene Frage."
+  },
+  "G2-941": {
+    "title": "Taschengeld-Umfrage: Wofür geben Kinder Geld aus?",
+    "instruction": "Werte die Umfrage aus, zeichne das Diagramm und unterscheide Wünsche und Bedürfnisse."
+  },
+  "G2-942": {
+    "title": "Zuerst ungefähr, dann genau: Ergebnisse bis 100 überschlagen",
+    "instruction": "Überschlage Minusaufgaben mit Zehnern, rechne genau und vergleiche beide Ergebnisse."
+  },
+  "G2-943": {
+    "title": "Hosen, T-Shirts, Eisbecher: alle Kombinationen finden",
+    "instruction": "Finde alle Kombinationen in der Tabelle und alle Eisbecher mit zwei Kugeln."
+  },
+  "G2-944": {
+    "title": "Kombinationen: der Reihe nach suchen und prüfen",
+    "instruction": "Prüfe Listen, finde fehlende und doppelte Kombinationen und rechne die Anzahl."
+  },
+  "G3-280": {
+    "title": "Menge und Preis: Preistabellen fortsetzen und nutzen",
+    "instruction": "Setze Preistabellen fort, rechne über den Preis für 1 Stück und kaufe ein."
+  },
+  "G3-281": {
+    "title": "Diagramme kritisch lesen: Welches führt in die Irre?",
+    "instruction": "Vergleiche zwei Diagramme, rechne mit den Zahlen und prüfe, was die Säulen vortäuschen."
+  },
+  "G3-282": {
+    "title": "Tausend: 10 Hunderter, 100 Zehner, 1000 Einer",
+    "instruction": "Bündle 1000, finde fehlende Zehner bis 1000 und suche Zahlen im Tausenderbuch."
+  },
+  "G3-283": {
+    "title": "Zahlen bis 1000: lesen, schreiben und darstellen",
+    "instruction": "Lies Zahlen, finde Zahlwörter, lies Blöcke, Zahlenstrahl und Geld und finde die andere Zahl."
+  },
+  "G3-284": {
+    "title": "Körper sortieren: Ecken, Kanten, Flächen und Kantenmodell",
+    "instruction": "Benenne und sortiere Körper, zähle Ecken, Kanten und Flächen und plane ein Kantenmodell."
+  },
+  "G3-285": {
+    "title": "Würfelnetz oder Quadernetz? Netze erkennen und zeichnen",
+    "instruction": "Finde Würfelnetze und entscheide, ob ein Netz einen Würfel, einen Quader oder keinen Körper ergibt."
+  },
+  "G3-286": {
+    "title": "Spiegelbilder auf Karopapier zeichnen und prüfen",
+    "instruction": "Finde und zeichne Spiegelbilder mit Abstand zur Achse und prüfe, ob sie stimmen."
+  },
+  "G3-287": {
+    "title": "Fragen an Stundenplan, Fahrplan und Diagramm",
+    "instruction": "Beantworte Fragen zum Busfahrplan und prüfe Sätze zum Diagramm mit Begründung."
+  },
+  "G3-288": {
+    "title": "Ziehen aus dem Säckchen: vermuten, ziehen, vergleichen",
+    "instruction": "Vermute, vergleiche mit der Strichliste und finde das bessere Säckchen, auch bei verschieden vielen Kugeln."
+  },
+  "G3-289": {
+    "title": "Würfelgebäude: Bauplan schreiben und zum Quader ergänzen",
+    "instruction": "Schreibe und lies Baupläne und ergänze Würfelgebäude zum Quader."
+  },
+  "G3-290": {
+    "title": "Sachaufgaben erfinden: zu Rechnung und Tabelle",
+    "instruction": "Finde die Geschichte zur Rechnung, löse Aufgaben zur Tabelle und erfinde eine Sachaufgabe."
+  },
+  "G3-291": {
+    "title": "Schriftlich addieren: Jeden Schritt erklären",
+    "instruction": "Addiere schriftlich mit zwei Überträgen, wähle die richtige Erklärung und finde den vergessenen Übertrag."
+  },
+  "G3-292": {
+    "title": "Probe: mit Umkehraufgabe und Überschlag prüfen",
+    "instruction": "Finde Umkehraufgaben auch zum Malnehmen, prüfe mit dem Überschlag und mache die Probe."
+  },
+  "G3-293": {
+    "title": "Passt das Ergebnis? Lösungswege prüfen und bewerten",
+    "instruction": "Prüfe Lösungswege beim Einmaleins und bewerte drei Lösungen von Sachaufgaben."
+  },
+  "G3-294": {
+    "title": "Wie schwer ungefähr? Stützpunkte, schätzen, wiegen",
+    "instruction": "Schätze Gewichte, lies Waagen ab, rechne um und vergleiche Gewichte."
+  },
+  "G3-295": {
+    "title": "Sachaufgaben mit Gewichten: Einkauf, Paket, Tiere",
+    "instruction": "Löse Sachaufgaben mit Kilogramm und Gramm und erfinde selbst eine Aufgabe."
+  },
+  "G3-296": {
+    "title": "Spielpaarungen und Zahlenschlösser systematisch zählen",
+    "instruction": "Finde alle Spiele und Codes mit drei Ziffern, auch wenn Ziffern doppelt vorkommen dürfen."
+  },
+  "G3-297": {
+    "title": "Summe, Differenz, Produkt, Quotient: Fachwörter",
+    "instruction": "Benenne Ergebnisse, Summanden und Faktoren und rechne mit den Fachwörtern."
+  },
+  "G3-298": {
+    "title": "Ansichten: Körper von vorne, von oben, von der Seite",
+    "instruction": "Finde Ansichten von Würfelgebäuden von vorne und von rechts und erkenne einen Körper an zwei Ansichten."
+  },
+  "G3-299": {
+    "title": "Mit dem Geodreieck: parallel und senkrecht zeichnen",
+    "instruction": "Prüfe Linien, zeichne eine Senkrechte und eine Parallele und zähle rechte Winkel."
   }
 }

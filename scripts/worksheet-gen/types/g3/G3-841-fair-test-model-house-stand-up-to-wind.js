@@ -8,3 +8,5 @@ module.exports = germanK(makeCurrEnT4Type({
   i18n: { en: { title: "A Fair Test: Make Our Model House Stand Up to Wind", instruction: "Check if each test is fair. Read the class data: what failed first, and which change fixed it? Plan your next change." } },
 }));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-841'));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G3-841'));

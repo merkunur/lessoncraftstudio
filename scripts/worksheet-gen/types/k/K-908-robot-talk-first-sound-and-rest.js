@@ -5,3 +5,5 @@ module.exports = makeVkDeLitType({
   id: "K-908", slug: "robot-talk-first-sound-and-rest", mode: "roboter", exerciseType: "phonological-awareness",
   i18n: { en: { title: "Robot Talk: First Sound and the Rest (German)", instruction: "Listen to the robot. Circle the picture of the word." } },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-908'));

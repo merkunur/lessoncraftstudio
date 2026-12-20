@@ -8,3 +8,5 @@ module.exports = germanK(makeTx2Type({
   i18n: { en: { title: "Where Is It in Our Classroom?", instruction: "Look at the map. Circle the place left of, right of or next to." } },
 }));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, "G1-852"));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G1-852'));

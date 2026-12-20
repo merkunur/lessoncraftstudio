@@ -9,3 +9,5 @@ module.exports = germanK(makeS2Type({
   i18n: { en: { title: "Two Stories of the Same Day", instruction: "Read both stories. Underline what both stories say in blue and what only one story says in orange." } },
 }));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-624'));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G2-624'));

@@ -9,3 +9,5 @@ module.exports = germanK(makeK2Type({
   i18n: { en: { title: "Germ Busters: When Do I Wash?", instruction: "Circle the times you wash your hands. Color a cake each time you sing. Color each germ buster you did by yourself." } },
 }));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-711'));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-711'));

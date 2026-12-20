@@ -6,3 +6,5 @@ module.exports = makeSuDe3dType({
   id: "G3-415", slug: "mayor-and-town-council", mode: "gemeinderat", exerciseType: "sorting-categories",
   i18n: { en: {"title":"Mayor and Town Council: Who Decides? (German)","instruction":"Check what the town decides. Number the way of a request."} },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G3-415'));

@@ -27,12 +27,16 @@ import { getTeacherGate } from '@/lib/teacher-gate';
 
 const LEVEL_KEY: Record<string, string> = { P: 'preschool', K: 'kindergarten', '1': 'grade_1', '2': 'grade_2', '3': 'grade_3', '4': 'grade_4', '5': 'grade_5' };
 
-export default async function SubPlanPage({ locale, pack, ui, others = [], prev = null, next = null, unit = null }: { locale: string; pack: SubPack; ui: SubUi; others?: SubPack[]; prev?: SubPack | null; next?: SubPack | null; unit?: { title: string; slug: string } | null }) {
+export default async function SubPlanPage({ locale, pack, ui: baseUi, others = [], prev = null, next = null, unit = null }: { locale: string; pack: SubPack; ui: SubUi; others?: SubPack[]; prev?: SubPack | null; next?: SubPack | null; unit?: { title: string; slug: string } | null }) {
   const [tLevel, tTier, tBreadcrumb] = await Promise.all([
     getTranslations({ locale, namespace: 'seo.educational_level' }),
     getTranslations({ locale, namespace: 'pricingPage.tier' }),
     getTranslations({ locale, namespace: 'topicPage.breadcrumb' }),
   ]);
+  // a text of one grade (key + '_' + grade) stands over the general text (2026-12-17: the German Vorschule packs speak of a
+  // Kita group, an Angebot and a Fachkraft, not of a class, a lesson and a Lehrkraft)
+  const ui: SubUi = { ...baseUi };
+  for (const k of Object.keys(baseUi)) if (baseUi[k + '_' + pack.grade] != null) ui[k] = baseUi[k + '_' + pack.grade];
   const plan = tTier('name');
   const gate = await getTeacherGate(locale);
   const gradeLabel = LEVEL_KEY[pack.grade] ? tLevel(LEVEL_KEY[pack.grade]) : pack.grade;

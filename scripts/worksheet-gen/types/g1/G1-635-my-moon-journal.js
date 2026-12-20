@@ -9,3 +9,5 @@ module.exports = germanK(makeG1Type({
   i18n: { en: { title: "My Moon Journal", instruction: "Each day, color the bright part of the Moon, like the shapes at the top. Write X if clouds hid it, or a dash if it was not in the sky." } },
 }));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-635'));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G1-635'));

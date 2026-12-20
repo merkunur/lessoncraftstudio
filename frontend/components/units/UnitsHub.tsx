@@ -100,7 +100,7 @@ export default async function UnitsHub({ locale, ui, units, plans, live }: { loc
               <div key={s.subject} className="un-hub-subject">
                 <h3 className="un-hub-subject-title">{subjectLabel(s.subject)}</h3>
                 {s.plans.map((plan) => (
-                  <p key={plan.id} className="un-hub-plan"><a href={`/${locale}/units/${plan.slug}`}>{fill((plan.choice && ui.hubChoicePlanLink) || ui.hubPlanLink, { title: plan.title })}</a></p>
+                  <p key={plan.id} className="un-hub-plan"><a href={`/${locale}/units/${plan.slug}`}>{fill((plan.choice && (ui['hubChoicePlanLink_' + plan.grade] || ui.hubChoicePlanLink)) || ui.hubPlanLink, { title: plan.title })}</a></p>
                 ))}
                 <ol className="un-hub-units">
                   {s.units.map((u) => (

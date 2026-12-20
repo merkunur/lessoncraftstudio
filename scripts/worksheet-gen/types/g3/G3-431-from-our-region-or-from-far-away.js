@@ -6,3 +6,5 @@ module.exports = makeSuDe3dType({
   id: "G3-431", slug: "from-our-region-or-from-far-away", mode: "region", exerciseType: "sorting-categories",
   i18n: { en: {"title":"From Our Region or From Far Away? (German)","instruction":"Check: from our region or from far away."} },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G3-431'));

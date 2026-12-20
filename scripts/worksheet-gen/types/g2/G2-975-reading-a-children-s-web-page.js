@@ -5,3 +5,5 @@ module.exports = makeLitC2Type({
   id: "G2-975", slug: "reading-a-children-s-web-page", mode: "webseite", band: "G2", exerciseType: "reading-comprehension",
   i18n: { en: { title: "Reading a Children’s Web Page (German)", instruction: "Look at the page. Write the letters for four parts. Answer two questions." } },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G2-975'));

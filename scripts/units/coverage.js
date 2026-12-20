@@ -71,14 +71,16 @@ function measure(F) {
     const noCheck = theme
       ? plan.units.filter((r) => units.has(r.id) && !units.get(r.id).lessons.every((l) => l.check)).map((r) => r.id)
       : plan.units.filter((r) => units.has(r.id) && !liveCheck.has(r.id)).map((r) => r.id);
-    const yearMissing = theme ? [] : TIMES.filter((t) => !year.has(g + '-' + plan.subject + ':' + t));
-    if (plan.weeks < targetWeeks(plan.subject, g)) gaps.push('weeks:' + plan.id);
+    // a plan to CHOOSE from (choice: true) has no beginning, middle and end of a year: its units owe a unit check, not a
+    // check of the year, and its weeks are not a school year (German Sachunterricht Vorschule and the Klasse 1-3 Themen, 2026-12-17)
+    const yearMissing = theme || plan.choice ? [] : TIMES.filter((t) => !year.has(g + '-' + plan.subject + ':' + t));
+    if (!plan.choice && plan.weeks < targetWeeks(plan.subject, g)) gaps.push('weeks:' + plan.id);
     holes.forEach((w) => gaps.push('hole:' + plan.id + ':' + w));
     noCheck.forEach((u) => gaps.push('check:' + u));
     yearMissing.forEach((t) => gaps.push('year:' + g + '-' + plan.subject + ':' + t));
     // sub days are owed for every SCHOOL week, at most 40 (a plan may hold more weeks of lessons than a year, to choose from:
     // the German Sachunterricht plans of three Länder curricula, 2026-12-17)
-    if (!theme) longest.set(g, Math.min(40, Math.max(longest.get(g) || 0, plan.weeks)));
+    if (!theme && !plan.choice) longest.set(g, Math.min(40, Math.max(longest.get(g) || 0, plan.weeks)));
     rows.push({ plan: plan.id, grade: g, subject: plan.subject, target: targetWeeks(plan.subject, g), weeks: plan.weeks, units: plan.units.length, holes, noCheck, yearMissing });
   }
   const subRows = [];

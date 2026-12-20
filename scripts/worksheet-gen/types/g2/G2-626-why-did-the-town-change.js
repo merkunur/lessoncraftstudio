@@ -9,3 +9,5 @@ module.exports = germanK(makeS2Type({
   i18n: { en: { title: "Why Did the Town Change?", instruction: "Read the story of the town. Circle the most likely reason it grew. Copy the sentence that says the town grew and tells why." } },
 }));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-626'));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G2-626'));

@@ -5,3 +5,5 @@ module.exports = makeLitC2Type({
   id: "G3-446", slug: "word-stem-and-deriving-or-e-u-or-eu", mode: "wortstamm", band: "G3", exerciseType: "word-parts",
   i18n: { en: { title: "Word Stem and Deriving: ä or e, äu or eu? (German)", instruction: "Circle: ä or e, äu or eu? Find the odd one out." } },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G3-446'));

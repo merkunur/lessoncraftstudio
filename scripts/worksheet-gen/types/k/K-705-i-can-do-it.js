@@ -9,3 +9,5 @@ module.exports = germanK(makeDkKinderType({
   i18n: { en: { title: "I Can Do It!", instruction: "Draw something you are good at and something you are learning. Circle every person who helps you, and draw your family in the empty box." } },
 }));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-705'));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-705'));

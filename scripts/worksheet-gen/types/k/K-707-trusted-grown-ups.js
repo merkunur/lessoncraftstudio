@@ -9,3 +9,5 @@ module.exports = germanize(makeDkKinderType({
   i18n: { en: { title: "Trusted Grown-Ups", instruction: "Circle each grown-up who could help you if you need help. Read the line at the bottom together. Then draw your own trusted grown-up." } },
 }));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-707'));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-707'));

@@ -7960,6 +7960,475 @@
    "strand": "Reading: Foundational Skills",
    "code": "DE D3/4.4.4.1 / .4.4 / DE.3.2.5.1 / .5.2 / D3/4.4.4.5",
    "skill": "Practise spelling alone: copy in five steps, find the mistake in a copy, choose a strategy, and move cards through a word card file"
+  },
+  {
+   "tp": "K:my-favourite-media",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "DE BG 10.2.4",
+   "skill": "Show and tell which picture books, audio plays, films and games one likes, how often one uses them, and listen to what another child likes"
+  },
+  {
+   "tp": "K:many-answers-to-big-questions",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "DE BG 6.2.2",
+   "skill": "Hear how Christian, Muslim, Jewish and non-religious families answer the same big question, point to each answer and draw what one thinks oneself"
+  },
+  {
+   "tp": "K:songs-from-around-the-world",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "DE BG 6.6.3",
+   "skill": "Learn a children’s song from another country, follow its picture song card, find the missing picture and tell what comes next in the song"
+  },
+  {
+   "tp": "K:measure-material-for-crafts",
+   "grade": "K",
+   "strand": "Measurement & Data",
+   "code": "DE BG 7.2.7",
+   "skill": "Measure craft material with paper strips: compare two chains, count the strips of a chain and work out how many strips a longer chain or two crowns need"
+  },
+  {
+   "tp": "P:pictures-of-the-great",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:pictures-of-the-great",
+   "skill": "Draw what one thinks of when looking at the sky and what is very important or precious to oneself, and tell about the picture"
+  },
+  {
+   "tp": "P:kitchen-lab",
+   "grade": "K",
+   "strand": "Measurement & Data",
+   "code": "READINESS:kitchen-lab",
+   "skill": "Read a picture recipe, count the ingredients on a dot card, tell which of two things is heavier on a balance and how much is needed for two doughs"
+  },
+  {
+   "tp": "1:my-reading-story",
+   "grade": "1",
+   "strand": "Reading: Literature",
+   "code": "DE D1/2.2.1.1",
+   "skill": "At the start of school, draw and name one’s favourite picture book, audiobook or film from kindergarten and compare it with another child’s"
+  },
+  {
+   "tp": "1:flash-words",
+   "grade": "1",
+   "strand": "Reading: Foundational Skills",
+   "code": "DE D.3.1.s2 / DE.1-2.3.2.4",
+   "skill": "Read frequent little words (und, ist, die, ein …) at a glance from flash cards and find them again in a short text"
+  },
+  {
+   "tp": "1:write-function-words",
+   "grade": "1",
+   "strand": "Reading: Foundational Skills",
+   "code": "DE DE.1-2.2.7",
+   "skill": "Write the little words und, ist, der, die, das, ein, nicht and mit correctly with read, cover, write and compare"
+  },
+  {
+   "tp": "1:writing-tells-something",
+   "grade": "1",
+   "strand": "Reading: Foundational Skills",
+   "code": "DE DE.1-2.3.1.1",
+   "skill": "Understand that writing tells something: what signs, notes and invitations say, and write a sign of one’s own"
+  },
+  {
+   "tp": "2:talk-about-my-learning",
+   "grade": "2",
+   "strand": "Speaking and Listening",
+   "code": "DE D1/2.1.4.2 / D1/2.1.4.4 / D1/2.1.4.7",
+   "skill": "Say what one can already do, what one still practises and what helped, and choose a way of practising that really helps"
+  },
+  {
+   "tp": "2:my-practice-plan",
+   "grade": "2",
+   "strand": "Speaking and Listening",
+   "code": "DE D1/2.1.4.6 / D1/2.1.4.3",
+   "skill": "Read and keep a practice plan with a goal, a way of practising, practice days and a result, and compare two results of the same task"
+  },
+  {
+   "tp": "2:feedback-and-writing-goal",
+   "grade": "2",
+   "strand": "Writing",
+   "code": "DE D1/2.1.2.6 / D1/2.3.3.1 / D1/2.3.3.2 / D1/2.3.3.4",
+   "skill": "Give friendly feedback with praise and a tip, check what went well in a story, choose the tip that fits and set oneself a writing goal"
+  },
+  {
+   "tp": "2:fair-copy",
+   "grade": "2",
+   "strand": "Handwriting",
+   "code": "DE D1/2.3.3.6",
+   "skill": "Read revision marks (crossed out and corrected, inserted word) and copy the revised text neatly and without mistakes as a fair copy"
+  },
+  {
+   "tp": "2:practise-learning-words",
+   "grade": "2",
+   "strand": "Language",
+   "code": "DE D1/2.4.4.1 / DE.1-2.2.6.1 / DE.1-2.2.6.2",
+   "skill": "Practise learning words with copying in five steps and partner dictation, and sort words by spelling strategy (syllables, lengthening, remembering)"
+  },
+  {
+   "tp": "2:spell-frequent-words",
+   "grade": "2",
+   "strand": "Reading: Foundational Skills",
+   "code": "DE D1/2.4.4.6",
+   "skill": "Write frequent words such as sind, sie, hat, war and sehr correctly with read, cover, write and check"
+  },
+  {
+   "tp": "2:what-i-knew-what-i-learned",
+   "grade": "2",
+   "strand": "Reading: Informational Text",
+   "code": "DE D1/2.2.4.2 / D1/2.2.3.9",
+   "skill": "Compare what one knew before reading with what the text adds, check what the text really says and tell what helped understanding"
+  },
+  {
+   "tp": "2:everyday-and-school-language",
+   "grade": "2",
+   "strand": "Language",
+   "code": "DE D1/2.4.2.1 / DE.1-2.1.1.4 / DE.1-2.5.2.1",
+   "skill": "Turn vague everyday sentences (das Ding, macht) into precise school-language sentences and write a told scene down properly"
+  },
+  {
+   "tp": "2:writing-tools-and-legible-script",
+   "grade": "2",
+   "strand": "Handwriting",
+   "code": "DE D1/2.3.1.6 / DE.1-2.2.1.3 / DE.1-2.2.2.2",
+   "skill": "Try pencil, crayon, fountain pen and felt pen, choose the pen for a job and check handwriting for size, slant, spacing and the line"
+  },
+  {
+   "tp": "2:read-aloud-with-marks",
+   "grade": "2",
+   "strand": "Reading: Foundational Skills",
+   "code": "DE D1/2.2.4.7 / DE.1-2.4.6.2",
+   "skill": "Prepare reading aloud: find sound words, clap on the stressed syllable and read a sentence softly, loudly or asking as its speech verb says"
+  },
+  {
+   "tp": "2:word-groups",
+   "grade": "2",
+   "strand": "Language",
+   "code": "DE DE.1-2.5.7.3",
+   "skill": "Cut sentences into word groups and move them: a word group stays together and the verb stays in second place"
+  },
+  {
+   "tp": "3:compare-solutions-and-team-feedback",
+   "grade": "3",
+   "strand": "Speaking and Listening",
+   "code": "DE D3/4.1.4.2 / D3/4.1.4.3",
+   "skill": "Compare two solutions of the same task, tell learning path, solution and teamwork apart and give one’s team helpful feedback"
+  },
+  {
+   "tp": "3:frequent-words-by-heart",
+   "grade": "3",
+   "strand": "Reading: Foundational Skills",
+   "code": "DE DE.3.2.6",
+   "skill": "Write words by heart (nämlich, vielleicht, plötzlich) and the joining words denn, wenn, dann and weil correctly"
+  },
+  {
+   "tp": "3:describe-thinking-steps",
+   "grade": "3",
+   "strand": "Speaking and Listening",
+   "code": "DE D3/4.1.4.1",
+   "skill": "Tell observation, guess and conclusion apart, solve a logic puzzle from clues and describe the thinking steps with sentence starters"
+  },
+  {
+   "tp": "3:lengthen-for-every-case",
+   "grade": "3",
+   "strand": "Reading: Foundational Skills",
+   "code": "DE D3/4.4.4.2 / D3/4.4.4.d.2",
+   "skill": "Decide the last letter by lengthening (Hund – Hunde, kalt – kälter) and the double consonant after a short vowel, mixed, and give the reason"
+  },
+  {
+   "tp": "3:compound-nouns-and-linking-letters",
+   "grade": "3",
+   "strand": "Language",
+   "code": "DE D3/4.4.3.4 / DE.3.5.6.1 / D3/4.4.4.d.1",
+   "skill": "Build compound nouns, take the article from the head word, name the word class of the first word and set linking letters (Geburtstagskuchen)"
+  },
+  {
+   "tp": "3:superordinate-words",
+   "grade": "3",
+   "strand": "Language",
+   "code": "DE DE.3.5.7.3",
+   "skill": "Find the umbrella term for a group of words, spot the word that does not belong and write members for an umbrella term"
+  },
+  {
+   "tp": "3:sentence-types-and-effect",
+   "grade": "3",
+   "strand": "Language",
+   "code": "DE D3/4.4.3.9",
+   "skill": "Tell statements, questions, exclamations and commands apart, set the matching punctuation mark and say how a sentence works"
+  },
+  {
+   "tp": "3:dialect-colloquial-standard",
+   "grade": "3",
+   "strand": "Language",
+   "code": "DE DE.3.1.2.3",
+   "skill": "Sort Saxon dialect, colloquial and standard words for the same thing, translate dialect words and say where standard German matters"
+  },
+  {
+   "tp": "3:clear-up-misunderstandings",
+   "grade": "3",
+   "strand": "Speaking and Listening",
+   "code": "DE D.4.1.k1 / DE.3.5.2.1",
+   "skill": "Notice when words, tone and face mean something other than the words alone, say what is meant and clear it up with a friendly question"
+  },
+  {
+   "tp": "3:measure-reading-fluency",
+   "grade": "3",
+   "strand": "Reading: Foundational Skills",
+   "code": "DE D3/4.2.2.5 / D3/4.2.2.6",
+   "skill": "Measure reading speed in words per minute, subtract the mistakes, compare with last week and read progress in a reading passport with columns"
+  },
+  {
+   "tp": "3:read-aloud-in-tandem",
+   "grade": "3",
+   "strand": "Reading: Foundational Skills",
+   "code": "DE D.3.1.k1 / DE.3.3.1.2",
+   "skill": "Know the roles of the reading tandem, tell choral, echo, tandem and silent reading apart and judge one’s fluency before and after practice"
+  },
+  {
+   "tp": "3:find-a-book-in-the-library",
+   "grade": "3",
+   "strand": "Reading: Informational Text",
+   "code": "DE D3/4.2.1.10",
+   "skill": "Read a library plan, find the shelf with the shelf sign and call number and the place on the shelf by the alphabet of the authors"
+  },
+  {
+   "tp": "K:estimate-with-hands-and-feet",
+   "grade": "K",
+   "strand": "Measurement & Data",
+   "code": "DE NW BG.7.2.8",
+   "skill": "Estimate how many hands or feet long a thing is, then measure it hand by hand without gaps and compare estimate and measurement"
+  },
+  {
+   "tp": "K:dice-tally-which-more-often",
+   "grade": "K",
+   "strand": "Measurement & Data",
+   "code": "DE NW BG.7.4.5",
+   "skill": "Roll a die twenty times, keep a tally and tell which number came up most often, and see that another round can come out differently"
+  },
+  {
+   "tp": "K:patterns-around-us",
+   "grade": "K",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "DE NW BG.7.5.5",
+   "skill": "Find repeating patterns on a fence, tiles, a jumper or a necklace, tell them from rows without a rule, copy and continue them"
+  },
+  {
+   "tp": "1:change-money",
+   "grade": "1",
+   "strand": "Measurement & Data",
+   "code": "DE BY M1/2.3.2.3 / SN MA.1-2.3.1.3",
+   "skill": "Compare coins and notes by value (not by size), tell whether two purses hold the same amount, find the amount still missing and make one amount in two ways"
+  },
+  {
+   "tp": "1:quick-look-say-how",
+   "grade": "1",
+   "strand": "Counting & Cardinality",
+   "code": "DE BY M1/2.1.1.3",
+   "skill": "See a number of counters in a twenty frame at a glance and say how it was seen (5 and 3, 10 and 4, 5 and 5 and 2)"
+  },
+  {
+   "tp": "1:write-digits-clearly",
+   "grade": "1",
+   "strand": "Counting & Cardinality",
+   "code": "DE BY M1/2.1.1.7",
+   "skill": "Write digits the right way round and as big as a box, copy number sentences one sign per box and enter tally counts in a table"
+  },
+  {
+   "tp": "1:position-words-in-pictures",
+   "grade": "1",
+   "strand": "Geometry",
+   "code": "DE BY M1/2.2.1.1 / SN MA.1-2.1.1.1 / MA.1-2.1.1.3",
+   "skill": "Describe where things are with above, below, next to, left of, right of, on, under, in front of and behind, and know the own left hand"
+  },
+  {
+   "tp": "2:cube-and-cuboid-compared",
+   "grade": "2",
+   "strand": "Geometry",
+   "code": "DE BY M1/2.2.2.6",
+   "skill": "Tell cubes from cuboids, count their corners, edges and faces and check statements: a cube is a special cuboid with six equal square faces"
+  },
+  {
+   "tp": "2:body-measures-and-centimetres",
+   "grade": "2",
+   "strand": "Measurement & Data",
+   "code": "DE BY M1/2.3.1.5",
+   "skill": "Compare measurements in hand spans and feet, see why different hands give different numbers and why the centimetre is the same for everyone"
+  },
+  {
+   "tp": "2:chart-words-and-own-questions",
+   "grade": "2",
+   "strand": "Measurement & Data",
+   "code": "DE BY M1/2.4.1.3 / SN MA.1-2.4.1.4",
+   "skill": "Name the parts of a table and a chart (row, column, cell, axis, bar), tell column from bar charts and ask questions the data can answer"
+  },
+  {
+   "tp": "2:pocket-money-survey",
+   "grade": "2",
+   "strand": "Measurement & Data",
+   "code": "DE NW M.4.1.g1",
+   "skill": "Evaluate a class survey about pocket money with a tally chart and a column chart, and tell wants from needs"
+  },
+  {
+   "tp": "2:estimate-then-calculate",
+   "grade": "2",
+   "strand": "Number & Operations in Base Ten",
+   "code": "DE NW M.1.6.s1",
+   "skill": "Round to tens to estimate a sum or difference within 100, calculate exactly, compare both and judge whether a result can be right"
+  },
+  {
+   "tp": "2:find-all-combinations",
+   "grade": "2",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "DE BY M1/2.1.3.6 / SN MA.1-2.4.3.1",
+   "skill": "Find all combinations of trousers and T-shirts with a table and all ice-cream cups with two scoops when the order does not matter"
+  },
+  {
+   "tp": "2:combinations-system-and-word",
+   "grade": "2",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "DE SN MA.1-2.4.3.2 / MA.1-2.4.3.3",
+   "skill": "Search for combinations in order, find the missing and the doubled ones in a list, use the word Kombination and work out how many there are"
+  },
+  {
+   "tp": "3:quantity-and-price",
+   "grade": "3",
+   "strand": "Measurement & Data",
+   "code": "DE M.3.2.1 / M.3.2.3 / SN MA.3.3.1.2",
+   "skill": "Continue price tables (twice as many cost twice as much), work out the price of one item and use price tables when shopping"
+  },
+  {
+   "tp": "3:misleading-charts",
+   "grade": "3",
+   "strand": "Measurement & Data",
+   "code": "DE M.5.1.3",
+   "skill": "Compare two charts of the same data, find the one with a cut axis that makes differences look bigger and calculate with the real numbers"
+  },
+  {
+   "tp": "3:thousand-bundled",
+   "grade": "3",
+   "strand": "Number & Operations in Base Ten",
+   "code": "DE BY M3/4.1.1.2",
+   "skill": "Understand 1000 as 10 hundreds, 100 tens or 1000 ones, find how many hundreds or tens are missing to 1000 and use the thousand book"
+  },
+  {
+   "tp": "3:represent-numbers-to-1000",
+   "grade": "3",
+   "strand": "Number & Operations in Base Ten",
+   "code": "DE SN MA.3.2.1.1 / MA.3.2.2.2 / MA.3.2.3.2",
+   "skill": "Read and write numbers to 1000 in everyday life and as number words, and link place-value table, blocks, money and number line"
+  },
+  {
+   "tp": "3:sort-solids-and-models",
+   "grade": "3",
+   "strand": "Geometry",
+   "code": "DE BY M3/4.2.2.2 / NW M.2.3.k1 / SN MA.3.1.5.4",
+   "skill": "Name and sort solids (tip, rolling), find them in everyday things, count corners, edges and faces and plan edge and face models"
+  },
+  {
+   "tp": "3:cube-and-cuboid-nets",
+   "grade": "3",
+   "strand": "Geometry",
+   "code": "DE BY M3/4.2.2.3 / SN MA.3.1.6.3",
+   "skill": "Tell cube and cuboid nets from figures that do not fold, check whether two nets are congruent and draw a cuboid net on squared paper"
+  },
+  {
+   "tp": "3:draw-mirror-images",
+   "grade": "3",
+   "strand": "Geometry",
+   "code": "DE BY M3/4.2.3.3 / NW M.2.4.k1",
+   "skill": "Draw mirror images on squared paper at a vertical or horizontal axis, also at a distance from it, and check them with a mirror"
+  },
+  {
+   "tp": "3:questions-about-data",
+   "grade": "3",
+   "strand": "Measurement & Data",
+   "code": "DE BY M3/4.4.1.3 / SN MA.3.4.2.1",
+   "skill": "Answer and ask questions about a school timetable, a bus timetable and a column chart, and give reasons with the numbers"
+  },
+  {
+   "tp": "3:chance-experiments",
+   "grade": "3",
+   "strand": "Measurement & Data",
+   "code": "DE BY M3/4.4.2.2 / SN MA.3.4.4.2",
+   "skill": "Guess which colour is drawn more often from a bag, compare with a tally of twenty draws and see how the balls in the bag change the chance"
+  },
+  {
+   "tp": "3:cube-buildings-plans",
+   "grade": "3",
+   "strand": "Geometry",
+   "code": "DE NW M.2.3.k2 / SN MA.3.1.1.3",
+   "skill": "Write and read building plans of cube buildings, count the cubes and complete a building to the smallest cuboid around it"
+  },
+  {
+   "tp": "3:invent-word-problems",
+   "grade": "3",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "DE NW M.3.2.k4",
+   "skill": "Match stories to calculations, solve word problems with a price table and invent own word problems with a question and an answer sentence"
+  },
+  {
+   "tp": "3:explain-written-addition",
+   "grade": "3",
+   "strand": "Number & Operations in Base Ten",
+   "code": "DE NW M.1.5.k1",
+   "skill": "Add in columns with carrying, explain each step with bundling and find the mistake when a carry was forgotten"
+  },
+  {
+   "tp": "3:check-results",
+   "grade": "3",
+   "strand": "Number & Operations in Base Ten",
+   "code": "DE SN MA.3.2.4.3 / MA.3.2.11.2",
+   "skill": "Check results with the inverse calculation and with an estimate to hundreds, and do the check after own calculations"
+  },
+  {
+   "tp": "3:does-the-result-fit",
+   "grade": "3",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "DE SN MA.3.2.12.3",
+   "skill": "Check other people's ways of solving times-table tasks and judge whether a calculation and its answer sentence fit the question, also with a remainder"
+  },
+  {
+   "tp": "3:weights-benchmarks-weighing",
+   "grade": "3",
+   "strand": "Measurement & Data",
+   "code": "DE SN MA.3.3.4.2 / MA.3.3.4.3 / MA.3.3.4.4",
+   "skill": "Estimate weights with benchmarks (paper clip 1 g, chocolate bar 100 g, flour 1 kg), read scales, convert kg and g and compare weights"
+  },
+  {
+   "tp": "3:weight-word-problems",
+   "grade": "3",
+   "strand": "Measurement & Data",
+   "code": "DE SN MA.3.3.4.6",
+   "skill": "Solve word problems with weights (shopping, a parcel with a maximum weight, animals) converting kilograms into grams"
+  },
+  {
+   "tp": "3:pairings-and-codes",
+   "grade": "3",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "DE SN MA.3.4.3.2",
+   "skill": "Count the matches of a tournament, the codes of a number lock and the handshakes in a group systematically, telling when order matters"
+  },
+  {
+   "tp": "3:operation-words",
+   "grade": "3",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "DE NW M.1.2.k1",
+   "skill": "Use the words sum, difference, product and quotient, addend and factor, calculate with them and solve number riddles"
+  },
+  {
+   "tp": "3:views-of-solids",
+   "grade": "3",
+   "strand": "Geometry",
+   "code": "DE SN MA.3.1.5.3",
+   "skill": "Match views from the front, from the side and from above to solids and cube buildings and recognise a solid from its views"
+  },
+  {
+   "tp": "3:geodreieck-parallel-perpendicular",
+   "grade": "3",
+   "strand": "Geometry",
+   "code": "DE SN MA.3.1.2",
+   "skill": "Check with a set square whether lines are perpendicular or parallel, draw perpendiculars and parallels, count right angles and draw a rectangle"
   }
  ]
 }

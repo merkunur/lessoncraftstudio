@@ -9,3 +9,5 @@ module.exports = germanK(makeG1Type({
   i18n: { en: { title: "Send a Message with Light", instruction: "Make a flash code and draw our signal light. For each test, circle the message we sent, the message our friend read, and “right” or “wrong.”" } },
 }));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-633'));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G1-633'));

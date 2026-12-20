@@ -6,3 +6,5 @@ module.exports = makeSuDe3dType({
   id: "G3-865", slug: "climates-around-the-world-germany", mode: "klima", exerciseType: "science-sort",
   i18n: { en: {"title":"Climate Zones of the Earth in °C and mm (German)","instruction":"Read the values of the places. Check what the climate is like."} },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G3-865'));

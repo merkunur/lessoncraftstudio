@@ -6,3 +6,5 @@ module.exports = makeSuDe3dType({
   id: "G3-430", slug: "comparing-ways-to-travel", mode: "verkehrsmittel", exerciseType: "reading-comprehension",
   i18n: { en: {"title":"Comparing Ways to Travel (German)","instruction":"Read the table. Check which way to travel fits best."} },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G3-430'));

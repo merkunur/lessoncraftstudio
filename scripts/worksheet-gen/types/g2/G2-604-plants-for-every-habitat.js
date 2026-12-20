@@ -9,3 +9,5 @@ module.exports = germanK(makeG2Type({
   i18n: { en: { title: "Plants for Every Habitat", instruction: "Draw a line from each plant to where it grows best. Circle the part that helps it grow there." } },
 }));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-604'));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G2-604'));

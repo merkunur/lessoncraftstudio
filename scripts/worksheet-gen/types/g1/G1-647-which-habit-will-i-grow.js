@@ -9,3 +9,5 @@ module.exports = germanK(makeG1Type({
   i18n: { en: { title: "Which Habit Will I Grow?", instruction: "Color the sun next to each habit you did yesterday. Circle the one habit you will do more." } },
 }));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-647'));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G1-647'));

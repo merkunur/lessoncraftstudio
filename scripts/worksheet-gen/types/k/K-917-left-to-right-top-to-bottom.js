@@ -5,3 +5,5 @@ module.exports = makeVkDeLitType({
   id: "K-917", slug: "left-to-right-top-to-bottom", mode: "links", exerciseType: "letter-knowledge",
   i18n: { en: { title: "Left to Right, Top to Bottom (German)", instruction: "Point to each word as the grown-up reads. Trace the arrows." } },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-917'));

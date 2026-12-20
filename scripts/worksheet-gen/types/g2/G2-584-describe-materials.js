@@ -9,3 +9,5 @@ module.exports = germanK(makeG2Type({
   i18n: { en: { title: "Describe Materials", instruction: "Test each material and circle what you found. Then sort the materials two ways." } },
 }));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-584'));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G2-584'));

@@ -9,3 +9,5 @@ module.exports = germanK(makeDkKinderType({
   i18n: { en: { title: "Shade for an Ice Cube", instruction: "Circle what you will use (or draw something else in the empty box), and draw your shade over the ice cube. After the test, color how much ice was left under each shade." } },
 }));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-704'));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-704'));

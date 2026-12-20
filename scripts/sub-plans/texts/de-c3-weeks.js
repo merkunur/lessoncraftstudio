@@ -20,6 +20,11 @@ module.exports = {
       say: '„Auf diesem Blatt sind die Bilder einer Geschichte durcheinandergeraten. Schaut genau, was sich von Bild zu Bild verändert, und schreibt die Zahlen der Reihe nach in die Kästchen: 1 für das erste Bild, dann 2, 3 und so weiter.“',
       first: 'Nehmen Sie die erste Geschichte gemeinsam. Fragen Sie: „Was passiert ganz am Anfang? Und was ist am Ende anders?“ Die Kinder schreiben zuerst die 1 unter das Anfangsbild und die letzte Zahl unter das Schlussbild, dann ordnen alle die Bilder dazwischen.',
       stuck: 'Das Kind sucht zuerst das Bild, auf dem noch nichts passiert ist, und dann das Bild, auf dem alles fertig ist. Fragen Sie bei den übrigen Bildern: „Was muss vorher geschehen sein?“ Lassen Sie das Kind die Geschichte zum Schluss in der richtigen Reihenfolge erzählen.',
+      byType: {
+        'K-379': {
+          first: 'Nehmen Sie die erste Geschichte gemeinsam. Fragen Sie: „Was passiert ganz am Anfang? Und was ist am Ende anders?“ Die Kinder schreiben zuerst die 1 in das Kästchen des Anfangsbildes und die letzte Zahl in das Kästchen des Schlussbildes, dann ordnen alle die Bilder dazwischen.',
+        },
+      },
     },
     'K:singular-plural': {
       say: '„Ist nur eins zu sehen, sagen wir die Einzahl. Sind es mehrere, sagen wir die Mehrzahl, und das Wort heißt anders. Spurt bei jedem Bild das Wort für viele nach.“',

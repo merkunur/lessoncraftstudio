@@ -5,3 +5,5 @@ module.exports = makeVkDeLit2Type({
   id: "K-939", slug: "fairy-tale-fable-or-nursery-rhyme", mode: "maerchen", exerciseType: "sorting-categories",
   i18n: { en: { title: "Fairy Tale, Fable or Nursery Rhyme? (German)", instruction: "Listen. Is it a fairy tale, a fable or a nursery rhyme? Color the dot." } },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-939'));

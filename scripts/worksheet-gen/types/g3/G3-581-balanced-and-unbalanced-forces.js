@@ -9,3 +9,5 @@ module.exports = germanK(makeG3Type({
   i18n: { en: { title: "Balanced and Unbalanced Forces", instruction: "Draw the force arrows on each picture. Then circle “balanced” or “unbalanced” and “stays still” or “starts to move.”" } },
 }));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-581'));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G3-581'));

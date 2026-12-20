@@ -5,3 +5,5 @@ module.exports = makeVkDeLit2Type({
   id: "K-921", slug: "my-name-letters-that-are-mine", mode: "name", exerciseType: "letter-knowledge",
   i18n: { en: { title: "My Name: Letters That Are Mine (German)", instruction: "Draw yourself. Find the letters of your name and color them. Write your name, one letter in each box." } },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-921'));

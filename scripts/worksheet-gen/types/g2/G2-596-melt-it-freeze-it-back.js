@@ -9,3 +9,5 @@ module.exports = germanize(makeG2Type({
   i18n: { en: { title: "Melt It, Freeze It Back", instruction: "Draw each one before, after warming, and after cooling. Circle if it changed back." } },
 }), 'su-de-3-german.js');
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-596'));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G2-596'));

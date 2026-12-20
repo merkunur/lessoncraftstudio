@@ -15,3 +15,5 @@ module.exports = {
   difficulty: { 1: { ...S, reps: 3, laneH: 120, fade: 'all' }, 2: { ...S, fade: 'core' }, 3: { ...S, fade: 'fade' } },
   i18n: { en: { title: 'Down Lines, Slants and Crosses', instruction: 'Trace each line with your pencil. Start at the orange dot and follow the arrow.' } },
 };
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-385'));

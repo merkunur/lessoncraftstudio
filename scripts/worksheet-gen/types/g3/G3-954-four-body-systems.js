@@ -8,3 +8,5 @@ module.exports = germanK(makeTx5Type({
   i18n: { en: { title: "Four Body Systems: Skeletal, Muscular, Circulatory, Respiratory", instruction: "Read the box. Circle the right picture." } },
 }));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, "G3-954"));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G3-954'));

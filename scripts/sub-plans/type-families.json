@@ -2840,6 +2840,9 @@
   "K-077": {
    "family": "patterns"
   },
+  "K-078": {
+   "family": "visual-matching"
+  },
   "K-079": {
    "family": "comparing-sizes"
   },
@@ -2967,6 +2970,9 @@
    "family": "pre-writing"
   },
   "K-251": {
+   "family": "number-tracing"
+  },
+  "K-252": {
    "family": "number-tracing"
   },
   "K-257": {
@@ -3145,6 +3151,12 @@
   },
   "K-357": {
    "family": "recycling"
+  },
+  "K-358": {
+   "family": "tangram"
+  },
+  "K-359": {
+   "family": "tangram"
   },
   "K-360": {
    "family": "human-body"
@@ -3341,6 +3353,9 @@
   "K-502": {
    "family": "grid-copy"
   },
+  "K-535": {
+   "family": "beginning-sounds"
+  },
   "K-548": {
    "family": "position-words"
   },
@@ -3465,6 +3480,48 @@
   },
   "K-744": {
    "family": "sorting-categories"
+  },
+  "K-770": {
+   "family": "all-about-me"
+  },
+  "K-875": {
+   "family": "singular-plural"
+  },
+  "K-904": {
+   "family": "syllable-split"
+  },
+  "K-910": {
+   "family": "rhyming-words"
+  },
+  "K-918": {
+   "family": "letter-knowledge"
+  },
+  "K-924": {
+   "family": "five-senses"
+  },
+  "K-926": {
+   "family": "picture-vocabulary"
+  },
+  "K-927": {
+   "family": "question-words"
+  },
+  "K-933": {
+   "family": "read-and-color"
+  },
+  "K-936": {
+   "family": "opposites"
+  },
+  "K-942": {
+   "family": "story-sequencing"
+  },
+  "K-946": {
+   "family": "plants"
+  },
+  "K-954": {
+   "family": "counting-pictures"
+  },
+  "K-958": {
+   "family": "visual-logic"
   }
  }
 }

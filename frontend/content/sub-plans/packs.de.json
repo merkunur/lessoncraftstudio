@@ -29087,6 +29087,3093 @@
      }
     }
    ]
+  },
+  {
+   "id": "vk-woche-1",
+   "slug": "vertretung-vorschule-woche-1",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 1",
+   "metaTitle": "Vertretung Vorschule, Woche 1: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 1 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-058",
+     "title": "Paare finden",
+     "instruction": "Jedes Bild hat einen Zwilling. Verbinde die Paare mit einer Linie.",
+     "core": "bilder-zuordnen-formen-k058",
+     "script": {
+      "say": "„Jedes Bild hat auf dem Blatt einen Zwilling, der genauso aussieht. Sucht die beiden Zwillinge. Verbindet sie mit einer Linie.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Suchen Sie gemeinsam den Zwilling des ersten Bildes und ziehen Sie die Linie mit dem Finger am Blatt. Sagen Sie: Jedes Bild bekommt genau eine Linie.",
+      "stuck": "Das Kind legt einen Finger auf ein Bild und sucht mit dem anderen Finger auf der anderen Seite, bis es dasselbe Bild findet. Bilder, die schon eine Linie haben, bekommen einen kleinen Haken."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:position-words",
+     "type": "K-065",
+     "title": "Links und rechts",
+     "instruction": "Kreise jedes Bild auf der LINKEN Seite der Linie ein.",
+     "core": "lagebeziehungen-fruchte-k065",
+     "script": {
+      "say": "„Auf eurem Blatt sind Bilder links und rechts von einer Linie. Kreist jedes Bild auf der linken Seite der Linie ein. Die Bilder rechts bleiben frei.“",
+      "first": "Stellen Sie sich mit dem Rücken zur Gruppe, damit Ihr Links das Links der Kinder ist, und heben Sie die linke Hand; alle machen mit. Halten Sie dann das Blatt hoch, lesen Sie die Aufgabe vor und zeigen Sie die Linie. Kreisen Sie gemeinsam das erste Bild links ein.",
+      "stuck": "Tippen Sie dem Kind auf die linke Hand und sagen Sie: „Das ist deine linke Hand.“ Das Kind legt diese Hand flach neben das Blatt. Die Seite, auf der die Hand liegt, ist links. Dann kreist es nur die Bilder auf dieser Seite der Linie ein."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:five-senses",
+     "type": "K-355",
+     "title": "Die fünf Sinne",
+     "instruction": "Verbinde jedes Bild mit dem Körperteil, das du dafür brauchst.",
+     "core": "die-fuenf-sinne-k355",
+     "easy": "die-fuenf-sinne-leicht-k355-7",
+     "script": {
+      "say": "„Wir haben fünf Sinne: sehen, hören, riechen, schmecken und fühlen. Verbindet jedes Bild mit dem Körperteil, das ihr dafür braucht.“",
+      "first": "Zeigen Sie nacheinander auf Augen, Ohren, Nase, Mund und Hände und fragen Sie: „Was können wir damit?“ Lösen Sie das erste Bild gemeinsam: Was macht man damit? Welcher Körperteil hilft dabei?",
+      "stuck": "Das Kind stellt sich vor, es hat das Ding vor sich: Schaut es hin, hört es zu, riecht es daran, schmeckt es oder fasst es an? Dann sucht es den Körperteil dazu."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "title": "Was passt in die Lücke?",
+     "instruction": "Jede Reihe zeigt eine Bildsorte. Kreise ein, was ins leere Kästchen passt.",
+     "core": "logikraetsel-formen-k068",
+     "script": {
+      "say": "„Jede Reihe zeigt eine Sorte von Bildern. In einem Kästchen fehlt eines. Schaut, was in der Reihe und in der Spalte schon da ist, und kreist ein, was ins leere Kästchen passt.“",
+      "first": "Zeigen Sie die Tabelle am hochgehaltenen Blatt. Gehen Sie mit dem Finger eine volle Reihe entlang und fragen Sie: „Was ist in dieser Reihe gleich?“ Dann gehen Sie die Spalte mit dem leeren Kästchen hinunter. Lassen Sie die Kinder sagen, was fehlt, bevor sie es einkreisen.",
+      "stuck": "Das Kind legt einen Finger auf die Reihe des leeren Kästchens und einen auf seine Spalte. Fragen Sie: „Welches Bild gehört zu dieser Reihe und passt auch in diese Spalte?“ Bilder, die nicht passen, darf es durchstreichen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-2",
+   "slug": "vertretung-vorschule-woche-2",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 2",
+   "metaTitle": "Vertretung Vorschule, Woche 2: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 2 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:turn-a-shape-into-a-picture",
+     "type": "K-770",
+     "title": "Was könnte das sein? Aus einer Form wird ein Bild",
+     "instruction": "Mach aus jeder der vier Formen ein eigenes Bild. Erzähl einem Erwachsenen, was jedes Bild ist.",
+     "core": "das-bin-ich-k770",
+     "hard": "das-bin-ich-schwer-k770-10",
+     "easy": "das-bin-ich-leicht-k770-5",
+     "script": {
+      "say": "„Auf eurem Blatt sind Formen. Was könnte aus jeder Form werden? Malt etwas dazu, sodass ein Bild daraus wird.“",
+      "first": "Halten Sie das Blatt hoch, zeigen Sie auf die erste Form und fragen Sie: „Was könnte das sein?“ Sammeln Sie zwei oder drei Ideen der Kinder, aber malen Sie selbst nichts vor. Gehen Sie danach von Kind zu Kind: Jedes erzählt Ihnen, was es gemalt hat, und Sie schreiben seine Worte auf die Linie „Das ist …“. Jede Idee ist richtig.",
+      "stuck": "Drehen Sie das Blatt und fragen Sie: „Sieht es jetzt aus wie etwas?“ Fragen Sie auch: „Ist es ein Tier, ein Ding zum Spielen oder etwas zum Essen?“ Schon ein paar Striche, die aus der Form etwas machen, sind genug."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:whole-body-listening",
+     "type": "K-924",
+     "title": "Zuhören mit Augen, Ohren und Körper",
+     "instruction": "Hör den Satz. Was hilft dir beim Zuhören? Male den Punkt unter dem Bild an.",
+     "core": "die-fuenf-sinne-k924",
+     "hard": "die-fuenf-sinne-schwer-k924-3",
+     "easy": "die-fuenf-sinne-leicht-k924-2",
+     "script": {
+      "say": "„Ich lese euch Sätze vor. Bei jedem Satz überlegt ihr: Was hilft mir da beim Zuhören? Malt in der Reihe den Punkt unter diesem Bild an.“",
+      "first": "Machen Sie es zuerst zusammen vor: Die Ohren hören, der Mund ist still, die Hände sind ruhig, die Augen schauen zu dem, der spricht. Sagen Sie dazu: Manche Kinder hören auch gut zu, wenn sie woanders hinschauen. Die Sätze zum Vorlesen und die Lösungen stehen unten auf dem Blatt im Kasten „Für die Erwachsenen“. Lösen Sie die erste Reihe gemeinsam und lesen Sie danach Satz für Satz vor; warten Sie, bis alle ihren Punkt angemalt haben.",
+      "stuck": "Lesen Sie den Satz noch einmal langsam vor. Das Kind macht vor, was der Satz sagt, und zeigt an sich selbst auf den Körperteil, der dabei hilft. Dann sucht es das Bild dazu."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:scene-search",
+     "type": "K-059",
+     "title": "Suchen und Einkreisen",
+     "instruction": "Finde alle Bilder wie das im Kasten. Kreise sie alle ein.",
+     "core": "bilder-zaehlen-formen-k059",
+     "script": {
+      "say": "„Im Kasten seht ihr ein Bild. Es ist auf dem Blatt noch oft versteckt. Sucht jedes Bild, das genauso aussieht, und kreist es ein.“",
+      "first": "Halten Sie das Blatt hoch und zeigen Sie auf das Bild im Kasten. Fragen Sie: „Wie sieht es aus? Welche Form, welche Farbe?“ Suchen Sie gemeinsam ein gleiches Bild auf dem Blatt und kreisen Sie es mit dem Finger ein. Sagen Sie: Ein Bild, das nur ähnlich aussieht, bleibt frei.",
+      "stuck": "Das Kind legt einen Finger auf das Bild im Kasten und sucht mit dem anderen Finger Stück für Stück, von oben nach unten. Jedes gefundene Bild wird sofort eingekreist. Zum Schluss schaut es noch einmal über das ganze Blatt."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Hilf dem Igel zum Apfelbaum",
+     "instruction": "Hilf dem Igel, zum Apfelbaum zu kommen. Zeichne eine Linie entlang des Weges.",
+     "core": "labyrinth-raetsel-k405",
+     "hard": "labyrinth-raetsel-schwer-k405-24",
+     "easy": "labyrinth-raetsel-leicht-k405-2",
+     "script": {
+      "say": "„Das ist ein Labyrinth. Ich lese euch vor, wer wohin möchte. Sucht zuerst mit dem Finger den Weg und zeichnet ihn dann mit dem Stift ein. Der Stift bleibt auf dem Weg und geht nicht über die Wände.“",
+      "first": "Lesen Sie die Überschrift vor und zeigen Sie am hochgehaltenen Blatt, wo der Weg anfängt und wo er hinführt. Fahren Sie das erste Stück des Weges mit dem Finger vor. Sagen Sie: Wer in eine Sackgasse kommt, geht mit dem Finger zurück bis zur letzten Kreuzung und probiert den anderen Weg.",
+      "stuck": "Das Kind sucht den Weg rückwärts: vom Ziel aus zurück zum Anfang. Erst wenn der Finger den ganzen Weg gefunden hat, wird gezeichnet. Ein falscher Strich darf durchgestrichen werden."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-3",
+   "slug": "vertretung-vorschule-woche-3",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 3",
+   "metaTitle": "Vertretung Vorschule, Woche 3: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 3 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-058",
+     "title": "Paare finden",
+     "instruction": "Jedes Bild hat einen Zwilling. Verbinde die Paare mit einer Linie.",
+     "core": "bilder-zuordnen-spielzeug-k058",
+     "script": {
+      "say": "„Jedes Bild hat auf dem Blatt einen Zwilling, der genauso aussieht. Sucht die beiden Zwillinge. Verbindet sie mit einer Linie.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Suchen Sie gemeinsam den Zwilling des ersten Bildes und ziehen Sie die Linie mit dem Finger am Blatt. Sagen Sie: Jedes Bild bekommt genau eine Linie.",
+      "stuck": "Das Kind legt einen Finger auf ein Bild und sucht mit dem anderen Finger auf der anderen Seite, bis es dasselbe Bild findet. Bilder, die schon eine Linie haben, bekommen einen kleinen Haken."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:position-words",
+     "type": "K-065",
+     "title": "Links und rechts",
+     "instruction": "Kreise jedes Bild auf der LINKEN Seite der Linie ein.",
+     "core": "lagebeziehungen-tiere-k065",
+     "script": {
+      "say": "„Auf eurem Blatt sind Bilder links und rechts von einer Linie. Kreist jedes Bild auf der linken Seite der Linie ein. Die Bilder rechts bleiben frei.“",
+      "first": "Stellen Sie sich mit dem Rücken zur Gruppe, damit Ihr Links das Links der Kinder ist, und heben Sie die linke Hand; alle machen mit. Halten Sie dann das Blatt hoch, lesen Sie die Aufgabe vor und zeigen Sie die Linie. Kreisen Sie gemeinsam das erste Bild links ein.",
+      "stuck": "Tippen Sie dem Kind auf die linke Hand und sagen Sie: „Das ist deine linke Hand.“ Das Kind legt diese Hand flach neben das Blatt. Die Seite, auf der die Hand liegt, ist links. Dann kreist es nur die Bilder auf dieser Seite der Linie ein."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:five-senses",
+     "type": "K-355",
+     "title": "Die fünf Sinne",
+     "instruction": "Verbinde jedes Bild mit dem Körperteil, das du dafür brauchst.",
+     "core": "die-fuenf-sinne-k355-2",
+     "easy": "die-fuenf-sinne-leicht-k355-8",
+     "script": {
+      "say": "„Wir haben fünf Sinne: sehen, hören, riechen, schmecken und fühlen. Verbindet jedes Bild mit dem Körperteil, das ihr dafür braucht.“",
+      "first": "Zeigen Sie nacheinander auf Augen, Ohren, Nase, Mund und Hände und fragen Sie: „Was können wir damit?“ Lösen Sie das erste Bild gemeinsam: Was macht man damit? Welcher Körperteil hilft dabei?",
+      "stuck": "Das Kind stellt sich vor, es hat das Ding vor sich: Schaut es hin, hört es zu, riecht es daran, schmeckt es oder fasst es an? Dann sucht es den Körperteil dazu."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "title": "Was fehlt im Bild?",
+     "instruction": "Kreise im unteren Bild die 3 leeren Stellen ein, an denen etwas aus dem oberen Bild fehlt, und hake für jede ein Kästchen ab.",
+     "core": "fehlersuchbilder-k399",
+     "hard": "fehlersuchbilder-schwer-k399-17",
+     "easy": "fehlersuchbilder-leicht-k399-2",
+     "script": {
+      "say": "„Oben und unten seht ihr fast dasselbe Bild. Aber im unteren Bild fehlt etwas, an drei Stellen. Kreist im unteren Bild jede leere Stelle ein und hakt für jede ein Kästchen ab.“",
+      "first": "Halten Sie das Blatt hoch und zeigen Sie die beiden Bilder. Zeigen Sie, wie man vergleicht: einen Teil im oberen Bild ansehen, dann dieselbe Stelle im unteren Bild suchen. Suchen Sie die erste fehlende Sache gemeinsam.",
+      "stuck": "Das Kind geht das obere Bild Stück für Stück durch, von links nach rechts, und fragt bei jedem Ding: „Ist das unten auch da?“ Ein Blatt Papier, das einen Teil abdeckt, hilft beim genauen Vergleichen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-4",
+   "slug": "vertretung-vorschule-woche-4",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 4",
+   "metaTitle": "Vertretung Vorschule, Woche 4: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 4 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:turn-a-shape-into-a-picture",
+     "type": "K-770",
+     "title": "Was könnte das sein? Aus einer Form wird ein Bild",
+     "instruction": "Mach aus jeder der vier Formen ein eigenes Bild. Erzähl einem Erwachsenen, was jedes Bild ist.",
+     "core": "das-bin-ich-k770-2",
+     "hard": "das-bin-ich-schwer-k770-11",
+     "easy": "das-bin-ich-leicht-k770-6",
+     "script": {
+      "say": "„Auf eurem Blatt sind Formen. Was könnte aus jeder Form werden? Malt etwas dazu, sodass ein Bild daraus wird.“",
+      "first": "Halten Sie das Blatt hoch, zeigen Sie auf die erste Form und fragen Sie: „Was könnte das sein?“ Sammeln Sie zwei oder drei Ideen der Kinder, aber malen Sie selbst nichts vor. Gehen Sie danach von Kind zu Kind: Jedes erzählt Ihnen, was es gemalt hat, und Sie schreiben seine Worte auf die Linie „Das ist …“. Jede Idee ist richtig.",
+      "stuck": "Drehen Sie das Blatt und fragen Sie: „Sieht es jetzt aus wie etwas?“ Fragen Sie auch: „Ist es ein Tier, ein Ding zum Spielen oder etwas zum Essen?“ Schon ein paar Striche, die aus der Form etwas machen, sind genug."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:say-it-right",
+     "type": "K-875",
+     "title": "Eins oder viele? Eine Maus, zwei Mäuse",
+     "instruction": "Kreise eins oder mehrere ein. Sag dann, was gestern passiert ist.",
+     "core": "einzahl-und-mehrzahl-k875",
+     "hard": "einzahl-und-mehrzahl-schwer-k875-11",
+     "easy": "einzahl-und-mehrzahl-leicht-k875-6",
+     "script": {
+      "say": "„Hört gut zu: Ich sage ein Wort, und ihr kreist das Bild ein, das ihr hört. Ist es eins oder sind es mehrere? Danach sprechen wir zusammen ganze Sätze.“",
+      "first": "Die Sätze zum Vorlesen und die Lösungen stehen unten auf dem Blatt im Kasten „Für die Erwachsenen“. Sprechen Sie zuerst ein Paar laut vor und lassen Sie alle nachsprechen, etwa „ein Kind, zwei Kinder“. Lesen Sie dann Zeile für Zeile vor; die Kinder kreisen das Bild ein, das sie hören. Beim Teil mit „heute und gestern“ sprechen die Kinder den Satz zu Ende und malen den Stern an.",
+      "stuck": "Sagen Sie das Wort noch einmal und betonen Sie das Ende. Fragen Sie: „Hörst du eins oder viele?“ Das Kind spricht das Wort nach und zeigt dann auf das passende Bild."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:scene-search",
+     "type": "K-059",
+     "title": "Suchen und Einkreisen",
+     "instruction": "Finde alle Bilder wie das im Kasten. Kreise sie alle ein.",
+     "core": "bilder-zaehlen-tiere-k059",
+     "script": {
+      "say": "„Im Kasten seht ihr ein Bild. Es ist auf dem Blatt noch oft versteckt. Sucht jedes Bild, das genauso aussieht, und kreist es ein.“",
+      "first": "Halten Sie das Blatt hoch und zeigen Sie auf das Bild im Kasten. Fragen Sie: „Wie sieht es aus? Welche Form, welche Farbe?“ Suchen Sie gemeinsam ein gleiches Bild auf dem Blatt und kreisen Sie es mit dem Finger ein. Sagen Sie: Ein Bild, das nur ähnlich aussieht, bleibt frei.",
+      "stuck": "Das Kind legt einen Finger auf das Bild im Kasten und sucht mit dem anderen Finger Stück für Stück, von oben nach unten. Jedes gefundene Bild wird sofort eingekreist. Zum Schluss schaut es noch einmal über das ganze Blatt."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "title": "Was passt in die Lücke?",
+     "instruction": "Jede Reihe zeigt eine Bildsorte. Kreise ein, was ins leere Kästchen passt.",
+     "core": "logikraetsel-spielzeug-k068",
+     "script": {
+      "say": "„Jede Reihe zeigt eine Sorte von Bildern. In einem Kästchen fehlt eines. Schaut, was in der Reihe und in der Spalte schon da ist, und kreist ein, was ins leere Kästchen passt.“",
+      "first": "Zeigen Sie die Tabelle am hochgehaltenen Blatt. Gehen Sie mit dem Finger eine volle Reihe entlang und fragen Sie: „Was ist in dieser Reihe gleich?“ Dann gehen Sie die Spalte mit dem leeren Kästchen hinunter. Lassen Sie die Kinder sagen, was fehlt, bevor sie es einkreisen.",
+      "stuck": "Das Kind legt einen Finger auf die Reihe des leeren Kästchens und einen auf seine Spalte. Fragen Sie: „Welches Bild gehört zu dieser Reihe und passt auch in diese Spalte?“ Bilder, die nicht passen, darf es durchstreichen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-5",
+   "slug": "vertretung-vorschule-woche-5",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 5",
+   "metaTitle": "Vertretung Vorschule, Woche 5: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 5 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-419",
+     "title": "Mein erstes Nachspuren",
+     "instruction": "Fang am Punkt an. Spure den großen Wal langsam nach, einmal ganz herum.",
+     "core": "bilder-nachspuren-k419",
+     "hard": "bilder-nachspuren-schwer-k419-12",
+     "easy": "bilder-nachspuren-leicht-k419-2",
+     "script": {
+      "say": "„Auf eurem Blatt ist ein großes Bild aus gestrichelten Linien. Fangt am Punkt an und fahrt die Linie mit dem Stift ganz langsam einmal ganz herum. Bleibt dabei genau auf der Linie.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Überschrift und die Aufgabe vor. Stellen Sie sich mit dem Rücken zur Gruppe und fahren Sie ein Stück der Linie groß mit dem Finger in der Luft vor; alle Kinder machen dieselbe Bewegung mit. Achten Sie darauf, dass jedes Kind den Stift locker mit Daumen und Zeigefinger hält und er auf dem Mittelfinger aufliegt.",
+      "stuck": "Das Kind fährt die Linie zuerst mit dem Finger nach, dann mit dem Stift. Wer von der Linie abrutscht, setzt einfach an der Stelle wieder an. Langsam und genau ist wichtiger als schnell."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:one-to-one",
+     "type": "K-012",
+     "title": "Eins für jeden",
+     "instruction": "Jedes Bild bekommt einen Partner. Verbinde sie Paar für Paar.",
+     "core": "bilder-zaehlen-formen-k012",
+     "script": {
+      "say": "„Jedes Bild bekommt einen Partner. Verbindet immer ein Bild mit genau einem anderen Bild. Kein Bild bleibt allein und keines bekommt zwei Linien.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Ziehen Sie mit dem Finger am Blatt die erste Linie vor und sagen Sie: „Dieses Bild hat jetzt seinen Partner.“ Zeigen Sie, dass jedes Bild genau eine Linie bekommt.",
+      "stuck": "Das Kind macht an jedes Bild, das schon eine Linie hat, einen kleinen Haken. Dann sucht es das nächste Bild ohne Haken. So sieht es, wer noch einen Partner braucht."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:five-senses",
+     "type": "K-355",
+     "title": "Die fünf Sinne",
+     "instruction": "Verbinde jedes Bild mit dem Körperteil, das du dafür brauchst.",
+     "core": "die-fuenf-sinne-k355-3",
+     "easy": "die-fuenf-sinne-leicht-k355-9",
+     "script": {
+      "say": "„Wir haben fünf Sinne: sehen, hören, riechen, schmecken und fühlen. Verbindet jedes Bild mit dem Körperteil, das ihr dafür braucht.“",
+      "first": "Zeigen Sie nacheinander auf Augen, Ohren, Nase, Mund und Hände und fragen Sie: „Was können wir damit?“ Lösen Sie das erste Bild gemeinsam: Was macht man damit? Welcher Körperteil hilft dabei?",
+      "stuck": "Das Kind stellt sich vor, es hat das Ding vor sich: Schaut es hin, hört es zu, riecht es daran, schmeckt es oder fasst es an? Dann sucht es den Körperteil dazu."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Hilf dem Schwein zur Matschpfütze",
+     "instruction": "Hilf dem Igel, zum Apfelbaum zu kommen. Zeichne eine Linie entlang des Weges.",
+     "core": "labyrinth-raetsel-k405-13",
+     "hard": "labyrinth-raetsel-schwer-k405-25",
+     "easy": "labyrinth-raetsel-leicht-k405-3",
+     "script": {
+      "say": "„Das ist ein Labyrinth. Ich lese euch vor, wer wohin möchte. Sucht zuerst mit dem Finger den Weg und zeichnet ihn dann mit dem Stift ein. Der Stift bleibt auf dem Weg und geht nicht über die Wände.“",
+      "first": "Lesen Sie die Überschrift vor und zeigen Sie am hochgehaltenen Blatt, wo der Weg anfängt und wo er hinführt. Fahren Sie das erste Stück des Weges mit dem Finger vor. Sagen Sie: Wer in eine Sackgasse kommt, geht mit dem Finger zurück bis zur letzten Kreuzung und probiert den anderen Weg.",
+      "stuck": "Das Kind sucht den Weg rückwärts: vom Ziel aus zurück zum Anfang. Erst wenn der Finger den ganzen Weg gefunden hat, wird gezeichnet. Ein falscher Strich darf durchgestrichen werden."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-6",
+   "slug": "vertretung-vorschule-woche-6",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 6",
+   "metaTitle": "Vertretung Vorschule, Woche 6: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 6 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:turn-a-shape-into-a-picture",
+     "type": "K-770",
+     "title": "Was könnte das sein? Aus einer Form wird ein Bild",
+     "instruction": "Mach aus jeder der vier Formen ein eigenes Bild. Erzähl einem Erwachsenen, was jedes Bild ist.",
+     "core": "das-bin-ich-k770-3",
+     "hard": "das-bin-ich-schwer-k770-12",
+     "easy": "das-bin-ich-leicht-k770-7",
+     "script": {
+      "say": "„Auf eurem Blatt sind Formen. Was könnte aus jeder Form werden? Malt etwas dazu, sodass ein Bild daraus wird.“",
+      "first": "Halten Sie das Blatt hoch, zeigen Sie auf die erste Form und fragen Sie: „Was könnte das sein?“ Sammeln Sie zwei oder drei Ideen der Kinder, aber malen Sie selbst nichts vor. Gehen Sie danach von Kind zu Kind: Jedes erzählt Ihnen, was es gemalt hat, und Sie schreiben seine Worte auf die Linie „Das ist …“. Jede Idee ist richtig.",
+      "stuck": "Drehen Sie das Blatt und fragen Sie: „Sieht es jetzt aus wie etwas?“ Fragen Sie auch: „Ist es ein Tier, ein Ding zum Spielen oder etwas zum Essen?“ Schon ein paar Striche, die aus der Form etwas machen, sind genug."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:say-it-right",
+     "type": "K-875",
+     "title": "Eins oder viele? Eine Maus, zwei Mäuse",
+     "instruction": "Kreise eins oder mehrere ein. Sag dann, was gestern passiert ist.",
+     "core": "einzahl-und-mehrzahl-k875-2",
+     "hard": "einzahl-und-mehrzahl-schwer-k875-12",
+     "easy": "einzahl-und-mehrzahl-leicht-k875-7",
+     "script": {
+      "say": "„Hört gut zu: Ich sage ein Wort, und ihr kreist das Bild ein, das ihr hört. Ist es eins oder sind es mehrere? Danach sprechen wir zusammen ganze Sätze.“",
+      "first": "Die Sätze zum Vorlesen und die Lösungen stehen unten auf dem Blatt im Kasten „Für die Erwachsenen“. Sprechen Sie zuerst ein Paar laut vor und lassen Sie alle nachsprechen, etwa „ein Kind, zwei Kinder“. Lesen Sie dann Zeile für Zeile vor; die Kinder kreisen das Bild ein, das sie hören. Beim Teil mit „heute und gestern“ sprechen die Kinder den Satz zu Ende und malen den Stern an.",
+      "stuck": "Sagen Sie das Wort noch einmal und betonen Sie das Ende. Fragen Sie: „Hörst du eins oder viele?“ Das Kind spricht das Wort nach und zeigt dann auf das passende Bild."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:position-words",
+     "type": "K-067",
+     "title": "Innen und außen",
+     "instruction": "Kreise jedes Bild ein, das IN der großen Form ist.",
+     "core": "lagebeziehungen-fahrzeuge-k067",
+     "script": {
+      "say": "„Auf eurem Blatt ist eine große Form. Manche Bilder sind darin, manche draußen. Kreist jedes Bild ein, das in der großen Form ist.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Fahren Sie den Rand der großen Form mit dem Finger nach und sagen Sie: „Alles hier drin ist innen.“ Kreisen Sie gemeinsam das erste Bild innen ein.",
+      "stuck": "Das Kind fährt den Rand der großen Form mit einem Buntstift ganz leicht nach. Dann kreist es nur die Bilder ein, die ganz in diesem Rand liegen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "title": "Gleich und anders",
+     "instruction": "Schau dir jede Reihe an. Kreise das Bild ein, das anders ist.",
+     "core": "visuelle-wahrnehmung-fruchte-k039",
+     "hard": "visuelle-wahrnehmung-schwer-blumen-k039",
+     "easy": "visuelle-wahrnehmung-leicht-fahrzeuge-k039",
+     "script": {
+      "say": "„In jeder Reihe sehen sich die Bilder sehr ähnlich. Aber eines ist anders. Schaut ganz genau hin und kreist das Bild ein, das anders ist.“",
+      "first": "Halten Sie das Blatt hoch und zeigen Sie die erste Reihe. Fragen Sie: „Welches Bild ist anders? Woran seht ihr es?“ Lassen Sie die Kinder den Unterschied genau beschreiben, bevor eingekreist wird. Der Unterschied kann klein sein.",
+      "stuck": "Das Kind vergleicht immer nur zwei Bilder nebeneinander: „Sind diese beiden gleich?“ Dann das nächste Paar. Ein Bild, das es schon geprüft hat, darf es mit einem kleinen Haken markieren."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-7",
+   "slug": "vertretung-vorschule-woche-7",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 7",
+   "metaTitle": "Vertretung Vorschule, Woche 7: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 7 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-421",
+     "title": "Immer rundherum",
+     "instruction": "Fang an jedem Punkt an und spure immer rundherum, so wie beim o.",
+     "core": "bilder-nachspuren-k421",
+     "hard": "bilder-nachspuren-schwer-k421-12",
+     "easy": "bilder-nachspuren-leicht-k421-2",
+     "script": {
+      "say": "„Auf eurem Blatt ist eine Reihe von Kringeln aus gestrichelten Linien. Fangt bei jedem Kringel am Punkt an und fahrt ganz langsam rundherum, so wie beim o. Bleibt dabei genau auf der Linie.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Überschrift und die Aufgabe vor. Stellen Sie sich mit dem Rücken zur Gruppe und fahren Sie ein Stück der Linie groß mit dem Finger in der Luft vor; alle Kinder machen dieselbe Bewegung mit. Achten Sie darauf, dass jedes Kind den Stift locker mit Daumen und Zeigefinger hält und er auf dem Mittelfinger aufliegt.",
+      "stuck": "Das Kind fährt die Linie zuerst mit dem Finger nach, dann mit dem Stift. Wer von der Linie abrutscht, setzt einfach an der Stelle wieder an. Langsam und genau ist wichtiger als schnell."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:subitize",
+     "type": "K-018",
+     "title": "Wie viele auf einen Blick?",
+     "instruction": "Schau schnell hin und kreise ein, wie viele du siehst.",
+     "core": "zehnerfeld-fruchte-k018",
+     "script": {
+      "say": "„Schaut auf jedes Feld nur ganz kurz und zählt nicht einzeln. Wie viele seht ihr auf einen Blick? Kreist die Zahl ein.“",
+      "first": "Halten Sie eine Hand hoch und zeigen Sie kurz zwei, drei oder fünf Finger; die Kinder rufen, wie viele es sind, ohne zu zählen. Lesen Sie dann die Aufgabe vor und lösen Sie das erste Feld gemeinsam: kurz hinschauen, Zahl sagen, Zahl einkreisen.",
+      "stuck": "Das Kind sucht im Feld kleine Gruppen, etwa zwei und zwei, und legt sie in Gedanken zusammen. Zur Kontrolle darf es danach mit dem Finger nachzählen."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:five-senses",
+     "type": "K-355",
+     "title": "Die fünf Sinne",
+     "instruction": "Verbinde jedes Bild mit dem Körperteil, das du dafür brauchst.",
+     "core": "die-fuenf-sinne-k355-4",
+     "easy": "die-fuenf-sinne-leicht-k355-10",
+     "script": {
+      "say": "„Wir haben fünf Sinne: sehen, hören, riechen, schmecken und fühlen. Verbindet jedes Bild mit dem Körperteil, das ihr dafür braucht.“",
+      "first": "Zeigen Sie nacheinander auf Augen, Ohren, Nase, Mund und Hände und fragen Sie: „Was können wir damit?“ Lösen Sie das erste Bild gemeinsam: Was macht man damit? Welcher Körperteil hilft dabei?",
+      "stuck": "Das Kind stellt sich vor, es hat das Ding vor sich: Schaut es hin, hört es zu, riecht es daran, schmeckt es oder fasst es an? Dann sucht es den Körperteil dazu."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "title": "Was fehlt im Bild?",
+     "instruction": "Kreise im unteren Bild die 3 leeren Stellen ein, an denen etwas aus dem oberen Bild fehlt, und hake für jede ein Kästchen ab.",
+     "core": "fehlersuchbilder-k399-9",
+     "hard": "fehlersuchbilder-schwer-k399-18",
+     "easy": "fehlersuchbilder-leicht-k399-3",
+     "script": {
+      "say": "„Oben und unten seht ihr fast dasselbe Bild. Aber im unteren Bild fehlt etwas, an drei Stellen. Kreist im unteren Bild jede leere Stelle ein und hakt für jede ein Kästchen ab.“",
+      "first": "Halten Sie das Blatt hoch und zeigen Sie die beiden Bilder. Zeigen Sie, wie man vergleicht: einen Teil im oberen Bild ansehen, dann dieselbe Stelle im unteren Bild suchen. Suchen Sie die erste fehlende Sache gemeinsam.",
+      "stuck": "Das Kind geht das obere Bild Stück für Stück durch, von links nach rechts, und fragt bei jedem Ding: „Ist das unten auch da?“ Ein Blatt Papier, das einen Teil abdeckt, hilft beim genauen Vergleichen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-8",
+   "slug": "vertretung-vorschule-woche-8",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 8",
+   "metaTitle": "Vertretung Vorschule, Woche 8: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 8 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:turn-a-shape-into-a-picture",
+     "type": "K-770",
+     "title": "Was könnte das sein? Aus einer Form wird ein Bild",
+     "instruction": "Mach aus jeder der vier Formen ein eigenes Bild. Erzähl einem Erwachsenen, was jedes Bild ist.",
+     "core": "das-bin-ich-k770-4",
+     "hard": "das-bin-ich-schwer-k770-13",
+     "easy": "das-bin-ich-leicht-k770-8",
+     "script": {
+      "say": "„Auf eurem Blatt sind Formen. Was könnte aus jeder Form werden? Malt etwas dazu, sodass ein Bild daraus wird.“",
+      "first": "Halten Sie das Blatt hoch, zeigen Sie auf die erste Form und fragen Sie: „Was könnte das sein?“ Sammeln Sie zwei oder drei Ideen der Kinder, aber malen Sie selbst nichts vor. Gehen Sie danach von Kind zu Kind: Jedes erzählt Ihnen, was es gemalt hat, und Sie schreiben seine Worte auf die Linie „Das ist …“. Jede Idee ist richtig.",
+      "stuck": "Drehen Sie das Blatt und fragen Sie: „Sieht es jetzt aus wie etwas?“ Fragen Sie auch: „Ist es ein Tier, ein Ding zum Spielen oder etwas zum Essen?“ Schon ein paar Striche, die aus der Form etwas machen, sind genug."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:rhyme-and-beat-in-poems",
+     "type": "K-910",
+     "title": "Kinderreime und Abzählreime klatschen",
+     "instruction": "Sprich den Reim und klatsche mit. Verbinde oben die Bilder, die sich reimen. Kreise unten das Bild ein, das sich reimt.",
+     "core": "reimwoerter-k910",
+     "hard": "reimwoerter-schwer-k910-11",
+     "easy": "reimwoerter-leicht-k910-6",
+     "script": {
+      "say": "„Heute sprechen und klatschen wir einen Reim. Danach sucht ihr Bilder, die sich reimen. Hört gut auf das Ende der Wörter.“",
+      "first": "Der Reim, die Bildwörter und die Lösungen stehen unten auf dem Blatt im Kasten „Für die Erwachsenen“. Sprechen Sie den Reim zweimal vor und klatschen Sie die Silben; die Kinder sprechen und klatschen mit. Benennen Sie danach alle Bilder gemeinsam und lösen Sie das erste Reimpaar zusammen.",
+      "stuck": "Sprechen Sie die Wörter langsam und betonen Sie das Ende. Fragen Sie: „Klingt das Ende gleich?“ Das Kind spricht beide Wörter nach und hört, ob sie zusammen klingen."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:one-to-one",
+     "type": "K-012",
+     "title": "Eins für jeden",
+     "instruction": "Jedes Bild bekommt einen Partner. Verbinde sie Paar für Paar.",
+     "core": "bilder-zaehlen-tiere-k012",
+     "script": {
+      "say": "„Jedes Bild bekommt einen Partner. Verbindet immer ein Bild mit genau einem anderen Bild. Kein Bild bleibt allein und keines bekommt zwei Linien.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Ziehen Sie mit dem Finger am Blatt die erste Linie vor und sagen Sie: „Dieses Bild hat jetzt seinen Partner.“ Zeigen Sie, dass jedes Bild genau eine Linie bekommt.",
+      "stuck": "Das Kind macht an jedes Bild, das schon eine Linie hat, einen kleinen Haken. Dann sucht es das nächste Bild ohne Haken. So sieht es, wer noch einen Partner braucht."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "title": "Was passt in die Lücke?",
+     "instruction": "Jede Reihe zeigt eine Bildsorte. Kreise ein, was ins leere Kästchen passt.",
+     "core": "logikraetsel-gesichter-sw-k068-3",
+     "script": {
+      "say": "„Jede Reihe zeigt eine Sorte von Bildern. In einem Kästchen fehlt eines. Schaut, was in der Reihe und in der Spalte schon da ist, und kreist ein, was ins leere Kästchen passt.“",
+      "first": "Zeigen Sie die Tabelle am hochgehaltenen Blatt. Gehen Sie mit dem Finger eine volle Reihe entlang und fragen Sie: „Was ist in dieser Reihe gleich?“ Dann gehen Sie die Spalte mit dem leeren Kästchen hinunter. Lassen Sie die Kinder sagen, was fehlt, bevor sie es einkreisen.",
+      "stuck": "Das Kind legt einen Finger auf die Reihe des leeren Kästchens und einen auf seine Spalte. Fragen Sie: „Welches Bild gehört zu dieser Reihe und passt auch in diese Spalte?“ Bilder, die nicht passen, darf es durchstreichen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-9",
+   "slug": "vertretung-vorschule-woche-9",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 9",
+   "metaTitle": "Vertretung Vorschule, Woche 9: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 9 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-424",
+     "title": "Die Kringel-Galerie",
+     "instruction": "Spure die Kringel rundherum nach: Schnecke, Lutscher, Schleife, Brezel und Windrad.",
+     "core": "bilder-nachspuren-k424",
+     "hard": "bilder-nachspuren-schwer-k424-12",
+     "easy": "bilder-nachspuren-leicht-k424-2",
+     "script": {
+      "say": "„Auf eurem Blatt ist eine Reihe von Bildern mit Kringeln aus gestrichelten Linien. Fahrt die Linien mit dem Stift ganz langsam nach. Bleibt dabei genau auf der Linie.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Überschrift und die Aufgabe vor. Stellen Sie sich mit dem Rücken zur Gruppe und fahren Sie ein Stück der Linie groß mit dem Finger in der Luft vor; alle Kinder machen dieselbe Bewegung mit. Achten Sie darauf, dass jedes Kind den Stift locker mit Daumen und Zeigefinger hält und er auf dem Mittelfinger aufliegt.",
+      "stuck": "Das Kind fährt die Linie zuerst mit dem Finger nach, dann mit dem Stift. Wer von der Linie abrutscht, setzt einfach an der Stelle wieder an. Langsam und genau ist wichtiger als schnell."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:compare-size-extremes",
+     "type": "K-032",
+     "title": "Groß und klein",
+     "instruction": "Kreise in jeder Reihe das GRÖSSTE Bild ein.",
+     "core": "groessen-vergleichen-formen-k032",
+     "script": {
+      "say": "„Schaut euch jede Reihe genau an. Welches Bild ist das größte? Kreist in jeder Reihe genau ein Bild ein.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Zeigen Sie die erste Reihe und vergleichen Sie gemeinsam: „Welches ist größer, dieses oder dieses?“ So lange, bis das größte gefunden ist.",
+      "stuck": "Das Kind vergleicht immer nur zwei Bilder: Es legt den Finger auf das größere und vergleicht es mit dem nächsten. Der Finger bleibt immer auf dem größeren, bis die Reihe zu Ende ist."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-235",
+     "title": "Nach Kategorien sortieren",
+     "instruction": "Verbinde jedes Bild mit der Gruppe, zu der es gehört.",
+     "core": "wortschatz-mit-bildern-k235",
+     "script": {
+      "say": "„Oben seht ihr Bilder, unten stehen Gruppen. Jedes Bild gehört in eine Gruppe. Verbindet jedes Bild mit einer Linie mit seiner Gruppe.“",
+      "first": "Lesen Sie die Namen der Gruppen vor und zeigen Sie auf jedes Feld; die Kinder müssen sie noch nicht selbst lesen können. Benennen Sie danach alle Bilder gemeinsam. Machen Sie das erste Bild zusammen: „Was ist das? Zu welcher Gruppe gehört es?“ Ziehen Sie die Linie gemeinsam.",
+      "stuck": "Zeigen Sie auf ein Bild und lesen Sie die Gruppen nacheinander vor: „Ist das ein …?“ So lange, bis das Kind die Gruppe findet. Hilft das nicht, fragen Sie: „Was macht man damit? Wo findet man es?“"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Hilf dem Jungen auf dem Rad zur Rutsche",
+     "instruction": "Hilf dem Igel, zum Apfelbaum zu kommen. Zeichne eine Linie entlang des Weges.",
+     "core": "labyrinth-raetsel-k405-14",
+     "hard": "labyrinth-raetsel-schwer-k405-26",
+     "easy": "labyrinth-raetsel-leicht-k405-4",
+     "script": {
+      "say": "„Das ist ein Labyrinth. Ich lese euch vor, wer wohin möchte. Sucht zuerst mit dem Finger den Weg und zeichnet ihn dann mit dem Stift ein. Der Stift bleibt auf dem Weg und geht nicht über die Wände.“",
+      "first": "Lesen Sie die Überschrift vor und zeigen Sie am hochgehaltenen Blatt, wo der Weg anfängt und wo er hinführt. Fahren Sie das erste Stück des Weges mit dem Finger vor. Sagen Sie: Wer in eine Sackgasse kommt, geht mit dem Finger zurück bis zur letzten Kreuzung und probiert den anderen Weg.",
+      "stuck": "Das Kind sucht den Weg rückwärts: vom Ziel aus zurück zum Anfang. Erst wenn der Finger den ganzen Weg gefunden hat, wird gezeichnet. Ein falscher Strich darf durchgestrichen werden."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-10",
+   "slug": "vertretung-vorschule-woche-10",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 10",
+   "metaTitle": "Vertretung Vorschule, Woche 10: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 10 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-027",
+     "title": "Reihen zählen",
+     "instruction": "Zähle alle Bilder. Schreibe auf, wie viele es zusammen sind.",
+     "core": "einmaleins-formen-k027",
+     "hard": "einmaleins-schwer-vogel-2-k027",
+     "easy": "einmaleins-leicht-meeresleben-k027",
+     "script": {
+      "say": "„In jeder Reihe sind Bilder. Zählt alle Bilder der Reihe. Schreibt auf, wie viele es zusammen sind.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Zählen Sie die erste Reihe gemeinsam laut und tippen Sie bei jeder Zahl auf ein Bild. Schreiben Sie die Zahl zusammen in das Kästchen; zeigen Sie die Zahl, wenn nötig, groß auf einem Blatt Papier.",
+      "stuck": "Das Kind tippt jedes Bild an und macht einen kleinen Punkt darauf, damit es keines doppelt zählt. Kann es die Zahl noch nicht schreiben, zeigt es sie an den Fingern, und Sie schreiben sie zum Nachspuren ganz leicht vor."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:rhyme-and-beat-in-poems",
+     "type": "K-910",
+     "title": "Kinderreime und Abzählreime klatschen",
+     "instruction": "Sprich den Reim und klatsche mit. Verbinde oben die Bilder, die sich reimen. Kreise unten das Bild ein, das sich reimt.",
+     "core": "reimwoerter-k910-2",
+     "hard": "reimwoerter-schwer-k910-12",
+     "easy": "reimwoerter-leicht-k910-7",
+     "script": {
+      "say": "„Heute sprechen und klatschen wir einen Reim. Danach sucht ihr Bilder, die sich reimen. Hört gut auf das Ende der Wörter.“",
+      "first": "Der Reim, die Bildwörter und die Lösungen stehen unten auf dem Blatt im Kasten „Für die Erwachsenen“. Sprechen Sie den Reim zweimal vor und klatschen Sie die Silben; die Kinder sprechen und klatschen mit. Benennen Sie danach alle Bilder gemeinsam und lösen Sie das erste Reimpaar zusammen.",
+      "stuck": "Sprechen Sie die Wörter langsam und betonen Sie das Ende. Fragen Sie: „Klingt das Ende gleich?“ Das Kind spricht beide Wörter nach und hört, ob sie zusammen klingen."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:position-words",
+     "type": "K-064",
+     "title": "Auf, unter, neben",
+     "instruction": "Auf jeder Karte steht, wo du schauen sollst: AUF, UNTER oder NEBEN der Kiste. Kreise das Bild ein, das dort ist.",
+     "core": "lagebeziehungen-formen-k064",
+     "script": {
+      "say": "„Auf jeder Karte steht, wo ihr schauen sollt: auf der Kiste, unter der Kiste oder neben der Kiste. Kreist das Bild ein, das genau dort ist.“",
+      "first": "Stellen Sie eine Schachtel oder ein Mäppchen auf den Tisch und legen Sie einen Stift einmal darauf, einmal darunter und einmal daneben. Die Kinder sagen jedes Mal, wo er liegt. Lesen Sie dann die Wörter auf den Karten der Reihe nach vor, denn die Kinder lesen sie noch nicht selbst; alle legen dabei den Finger auf die Karte. Lösen Sie die erste Karte gemeinsam.",
+      "stuck": "Lesen Sie dem Kind das Wort auf der Karte vor. Es legt den Finger auf die Kiste und bewegt ihn nach oben, nach unten oder zur Seite, bis es das Bild an dieser Stelle findet."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "title": "Gleich und anders",
+     "instruction": "Schau dir jede Reihe an. Kreise das Bild ein, das anders ist.",
+     "core": "visuelle-wahrnehmung-tiere-k039",
+     "hard": "visuelle-wahrnehmung-schwer-musik-k039-3",
+     "easy": "visuelle-wahrnehmung-leicht-mobel-sw-k039-2",
+     "script": {
+      "say": "„In jeder Reihe sehen sich die Bilder sehr ähnlich. Aber eines ist anders. Schaut ganz genau hin und kreist das Bild ein, das anders ist.“",
+      "first": "Halten Sie das Blatt hoch und zeigen Sie die erste Reihe. Fragen Sie: „Welches Bild ist anders? Woran seht ihr es?“ Lassen Sie die Kinder den Unterschied genau beschreiben, bevor eingekreist wird. Der Unterschied kann klein sein.",
+      "stuck": "Das Kind vergleicht immer nur zwei Bilder nebeneinander: „Sind diese beiden gleich?“ Dann das nächste Paar. Ein Bild, das es schon geprüft hat, darf es mit einem kleinen Haken markieren."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-11",
+   "slug": "vertretung-vorschule-woche-11",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 11",
+   "metaTitle": "Vertretung Vorschule, Woche 11: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 11 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-467",
+     "title": "Zählen und Zahlen nachspuren",
+     "instruction": "Zähle die Bilder in jeder Reihe. Wie viele sind es? Spure die Zahl nach.",
+     "core": "zahlen-schreiben-lernen-dinosaurier-k467",
+     "hard": "zahlen-schreiben-lernen-schwer-kuchenwerkzeuge-k467",
+     "easy": "zahlen-schreiben-lernen-leicht-berufe-k467-2",
+     "script": {
+      "say": "„Zählt die Bilder in jeder Reihe. Wie viele sind es? Spurt die Zahl nach oder schreibt sie dazu.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Zählen Sie die erste Reihe gemeinsam laut. Stellen Sie sich mit dem Rücken zur Gruppe und malen Sie die Zahl groß mit dem Finger in die Luft; die Kinder machen mit. Dann wird sie auf dem Blatt nachgespurt.",
+      "stuck": "Das Kind tippt jedes Bild beim Zählen an. Für die Zahl fährt es sie zuerst mit dem Finger nach und schreibt dann mit dem Stift. Wo ein Punkt den Anfang zeigt, beginnt es dort."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:order-by-size",
+     "type": "K-033",
+     "title": "Klein, mittel, groß",
+     "instruction": "Nummeriere die Bilder von 1 (am kleinsten) bis 3 (am größten).",
+     "core": "groessen-vergleichen-formen-k033",
+     "script": {
+      "say": "„In jeder Reihe sind die Bilder durcheinander. Sucht zuerst das kleinste und schreibt eine 1 darunter. Dann kommt das nächstgrößere mit der 2, bis zum größten.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Lösen Sie die erste Reihe gemeinsam: „Welches ist das kleinste? Das bekommt die 1.“ Fragen Sie dann nach dem nächsten, bis jedes Bild eine Zahl hat.",
+      "stuck": "Das Kind sucht immer nur das kleinste Bild, das noch keine Zahl hat. Es schreibt die nächste Zahl darunter und sucht weiter. Die Zahlen darf es vorher an den Fingern abzählen."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:say-it-right",
+     "type": "K-875",
+     "title": "Eins oder viele? Eine Maus, zwei Mäuse",
+     "instruction": "Kreise eins oder mehrere ein. Sag dann, was gestern passiert ist.",
+     "core": "einzahl-und-mehrzahl-k875-3",
+     "hard": "einzahl-und-mehrzahl-schwer-k875-13",
+     "easy": "einzahl-und-mehrzahl-leicht-k875-8",
+     "script": {
+      "say": "„Hört gut zu: Ich sage ein Wort, und ihr kreist das Bild ein, das ihr hört. Ist es eins oder sind es mehrere? Danach sprechen wir zusammen ganze Sätze.“",
+      "first": "Die Sätze zum Vorlesen und die Lösungen stehen unten auf dem Blatt im Kasten „Für die Erwachsenen“. Sprechen Sie zuerst ein Paar laut vor und lassen Sie alle nachsprechen, etwa „ein Kind, zwei Kinder“. Lesen Sie dann Zeile für Zeile vor; die Kinder kreisen das Bild ein, das sie hören. Beim Teil mit „heute und gestern“ sprechen die Kinder den Satz zu Ende und malen den Stern an.",
+      "stuck": "Sagen Sie das Wort noch einmal und betonen Sie das Ende. Fragen Sie: „Hörst du eins oder viele?“ Das Kind spricht das Wort nach und zeigt dann auf das passende Bild."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "title": "Was fehlt im Bild?",
+     "instruction": "Kreise im unteren Bild die 3 leeren Stellen ein, an denen etwas aus dem oberen Bild fehlt, und hake für jede ein Kästchen ab.",
+     "core": "fehlersuchbilder-k399-10",
+     "hard": "fehlersuchbilder-schwer-k399-19",
+     "easy": "fehlersuchbilder-leicht-k399-4",
+     "script": {
+      "say": "„Oben und unten seht ihr fast dasselbe Bild. Aber im unteren Bild fehlt etwas, an drei Stellen. Kreist im unteren Bild jede leere Stelle ein und hakt für jede ein Kästchen ab.“",
+      "first": "Halten Sie das Blatt hoch und zeigen Sie die beiden Bilder. Zeigen Sie, wie man vergleicht: einen Teil im oberen Bild ansehen, dann dieselbe Stelle im unteren Bild suchen. Suchen Sie die erste fehlende Sache gemeinsam.",
+      "stuck": "Das Kind geht das obere Bild Stück für Stück durch, von links nach rechts, und fragt bei jedem Ding: „Ist das unten auch da?“ Ein Blatt Papier, das einen Teil abdeckt, hilft beim genauen Vergleichen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-12",
+   "slug": "vertretung-vorschule-woche-12",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 12",
+   "metaTitle": "Vertretung Vorschule, Woche 12: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 12 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-027",
+     "title": "Reihen zählen",
+     "instruction": "Zähle alle Bilder. Schreibe auf, wie viele es zusammen sind.",
+     "core": "einmaleins-spielzeug-k027",
+     "hard": "einmaleins-schwer-sport-sw-2-k027-2",
+     "easy": "einmaleins-leicht-strand-sw-2-k027-2",
+     "script": {
+      "say": "„In jeder Reihe sind Bilder. Zählt alle Bilder der Reihe. Schreibt auf, wie viele es zusammen sind.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Zählen Sie die erste Reihe gemeinsam laut und tippen Sie bei jeder Zahl auf ein Bild. Schreiben Sie die Zahl zusammen in das Kästchen; zeigen Sie die Zahl, wenn nötig, groß auf einem Blatt Papier.",
+      "stuck": "Das Kind tippt jedes Bild an und macht einen kleinen Punkt darauf, damit es keines doppelt zählt. Kann es die Zahl noch nicht schreiben, zeigt es sie an den Fingern, und Sie schreiben sie zum Nachspuren ganz leicht vor."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:category-sort",
+     "type": "K-235",
+     "title": "Nach Kategorien sortieren",
+     "instruction": "Verbinde jedes Bild mit der Gruppe, zu der es gehört.",
+     "core": "wortschatz-mit-bildern-k235-2",
+     "script": {
+      "say": "„Oben seht ihr Bilder, unten stehen Gruppen. Jedes Bild gehört in eine Gruppe. Verbindet jedes Bild mit einer Linie mit seiner Gruppe.“",
+      "first": "Lesen Sie die Namen der Gruppen vor und zeigen Sie auf jedes Feld; die Kinder müssen sie noch nicht selbst lesen können. Benennen Sie danach alle Bilder gemeinsam. Machen Sie das erste Bild zusammen: „Was ist das? Zu welcher Gruppe gehört es?“ Ziehen Sie die Linie gemeinsam.",
+      "stuck": "Zeigen Sie auf ein Bild und lesen Sie die Gruppen nacheinander vor: „Ist das ein …?“ So lange, bis das Kind die Gruppe findet. Hilft das nicht, fragen Sie: „Was macht man damit? Wo findet man es?“"
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:subitize",
+     "type": "K-018",
+     "title": "Wie viele auf einen Blick?",
+     "instruction": "Schau schnell hin und kreise ein, wie viele du siehst.",
+     "core": "zehnerfeld-tiere-k018",
+     "script": {
+      "say": "„Schaut auf jedes Feld nur ganz kurz und zählt nicht einzeln. Wie viele seht ihr auf einen Blick? Kreist die Zahl ein.“",
+      "first": "Halten Sie eine Hand hoch und zeigen Sie kurz zwei, drei oder fünf Finger; die Kinder rufen, wie viele es sind, ohne zu zählen. Lesen Sie dann die Aufgabe vor und lösen Sie das erste Feld gemeinsam: kurz hinschauen, Zahl sagen, Zahl einkreisen.",
+      "stuck": "Das Kind sucht im Feld kleine Gruppen, etwa zwei und zwei, und legt sie in Gedanken zusammen. Zur Kontrolle darf es danach mit dem Finger nachzählen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "title": "Hilf dem Hund zum Ball",
+     "instruction": "Hilf dem Hund, zum Ball zu kommen. Zeichne eine Linie auf dem breiten Weg und bleib zwischen den Rändern.",
+     "core": "labyrinth-raetsel-k406",
+     "hard": "labyrinth-raetsel-schwer-k406-10",
+     "easy": "labyrinth-raetsel-leicht-k406-2",
+     "script": {
+      "say": "„Das ist ein Labyrinth. Ich lese euch vor, wer wohin möchte. Sucht zuerst mit dem Finger den Weg und zeichnet ihn dann mit dem Stift ein. Der Stift bleibt auf dem Weg und geht nicht über die Wände.“",
+      "first": "Lesen Sie die Überschrift vor und zeigen Sie am hochgehaltenen Blatt, wo der Weg anfängt und wo er hinführt. Fahren Sie das erste Stück des Weges mit dem Finger vor. Sagen Sie: Wer in eine Sackgasse kommt, geht mit dem Finger zurück bis zur letzten Kreuzung und probiert den anderen Weg.",
+      "stuck": "Das Kind sucht den Weg rückwärts: vom Ziel aus zurück zum Anfang. Erst wenn der Finger den ganzen Weg gefunden hat, wird gezeichnet. Ein falscher Strich darf durchgestrichen werden."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-13",
+   "slug": "vertretung-vorschule-woche-13",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 13",
+   "metaTitle": "Vertretung Vorschule, Woche 13: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 13 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-467",
+     "title": "Zählen und Zahlen nachspuren",
+     "instruction": "Zähle die Bilder in jeder Reihe. Wie viele sind es? Spure die Zahl nach.",
+     "core": "zahlen-schreiben-lernen-wetter-k467-2",
+     "hard": "zahlen-schreiben-lernen-schwer-krankenhaus-k467-2",
+     "easy": "zahlen-schreiben-lernen-leicht-dinosaurier-k467-3",
+     "script": {
+      "say": "„Zählt die Bilder in jeder Reihe. Wie viele sind es? Spurt die Zahl nach oder schreibt sie dazu.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Zählen Sie die erste Reihe gemeinsam laut. Stellen Sie sich mit dem Rücken zur Gruppe und malen Sie die Zahl groß mit dem Finger in die Luft; die Kinder machen mit. Dann wird sie auf dem Blatt nachgespurt.",
+      "stuck": "Das Kind tippt jedes Bild beim Zählen an. Für die Zahl fährt es sie zuerst mit dem Finger nach und schreibt dann mit dem Stift. Wo ein Punkt den Anfang zeigt, beginnt es dort."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:position-words",
+     "type": "K-066",
+     "title": "Oben, Mitte, unten",
+     "instruction": "Kreise jedes Bild in der MITTLEREN Reihe ein.",
+     "core": "lagebeziehungen-fahrzeuge-k066",
+     "script": {
+      "say": "„Euer Blatt hat drei Reihen: oben, in der Mitte und unten. Ich lese euch vor, welche Reihe gemeint ist. Kreist jedes Bild in dieser Reihe ein.“",
+      "first": "Halten Sie das Blatt hoch, fahren Sie die beiden Trennlinien mit dem Finger nach und zeigen Sie: oben, in der Mitte, unten. Die Kinder zeigen mit: Hand nach oben, auf den Bauch, nach unten. Lesen Sie dann die Aufgabe vor; das großgeschriebene Wort sagt, welche Reihe gemeint ist. Kreisen Sie gemeinsam das erste Bild dieser Reihe ein.",
+      "stuck": "Das Kind legt die Hände flach auf die Reihen, die nicht gemeint sind, sodass nur die richtige Reihe frei bleibt. Dann kreist es jedes Bild ein, das es dort sieht."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:rhyme-and-beat-in-poems",
+     "type": "K-910",
+     "title": "Kinderreime und Abzählreime klatschen",
+     "instruction": "Sprich den Reim und klatsche mit. Verbinde oben die Bilder, die sich reimen. Kreise unten das Bild ein, das sich reimt.",
+     "core": "reimwoerter-k910-3",
+     "hard": "reimwoerter-schwer-k910-13",
+     "easy": "reimwoerter-leicht-k910-8",
+     "script": {
+      "say": "„Heute sprechen und klatschen wir einen Reim. Danach sucht ihr Bilder, die sich reimen. Hört gut auf das Ende der Wörter.“",
+      "first": "Der Reim, die Bildwörter und die Lösungen stehen unten auf dem Blatt im Kasten „Für die Erwachsenen“. Sprechen Sie den Reim zweimal vor und klatschen Sie die Silben; die Kinder sprechen und klatschen mit. Benennen Sie danach alle Bilder gemeinsam und lösen Sie das erste Reimpaar zusammen.",
+      "stuck": "Sprechen Sie die Wörter langsam und betonen Sie das Ende. Fragen Sie: „Klingt das Ende gleich?“ Das Kind spricht beide Wörter nach und hört, ob sie zusammen klingen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "title": "Gleich und anders",
+     "instruction": "Schau dir jede Reihe an. Kreise das Bild ein, das anders ist.",
+     "core": "visuelle-wahrnehmung-sport-sw-2-k039-2",
+     "hard": "visuelle-wahrnehmung-schwer-kleidung-sw-k039-4",
+     "easy": "visuelle-wahrnehmung-leicht-backerei-k039-3",
+     "script": {
+      "say": "„In jeder Reihe sehen sich die Bilder sehr ähnlich. Aber eines ist anders. Schaut ganz genau hin und kreist das Bild ein, das anders ist.“",
+      "first": "Halten Sie das Blatt hoch und zeigen Sie die erste Reihe. Fragen Sie: „Welches Bild ist anders? Woran seht ihr es?“ Lassen Sie die Kinder den Unterschied genau beschreiben, bevor eingekreist wird. Der Unterschied kann klein sein.",
+      "stuck": "Das Kind vergleicht immer nur zwei Bilder nebeneinander: „Sind diese beiden gleich?“ Dann das nächste Paar. Ein Bild, das es schon geprüft hat, darf es mit einem kleinen Haken markieren."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-14",
+   "slug": "vertretung-vorschule-woche-14",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 14",
+   "metaTitle": "Vertretung Vorschule, Woche 14: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 14 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:subitize",
+     "type": "K-017",
+     "title": "Blitzblick",
+     "instruction": "Zähle nicht einzeln! Schau schnell hin und kreise ein, wie viele es sind.",
+     "core": "zehnerfeld-k017",
+     "script": {
+      "say": "„Schaut auf jedes Feld nur ganz kurz und zählt nicht einzeln. Wie viele seht ihr auf einen Blick? Kreist die Zahl ein.“",
+      "first": "Halten Sie eine Hand hoch und zeigen Sie kurz zwei, drei oder fünf Finger; die Kinder rufen, wie viele es sind, ohne zu zählen. Lesen Sie dann die Aufgabe vor und lösen Sie das erste Feld gemeinsam: kurz hinschauen, Zahl sagen, Zahl einkreisen.",
+      "stuck": "Das Kind sucht im Feld kleine Gruppen, etwa zwei und zwei, und legt sie in Gedanken zusammen. Zur Kontrolle darf es danach mit dem Finger nachzählen."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:story-sequencing",
+     "type": "K-379",
+     "title": "Bildergeschichte ordnen: Bilder nummerieren",
+     "instruction": "Schau genau, was sich verändert, und schreibe 1, 2, 3 und 4 in die Kästchen, damit jede Geschichte richtig geordnet ist.",
+     "core": "bildergeschichten-k379",
+     "hard": "bildergeschichten-schwer-k379-12",
+     "easy": "bildergeschichten-leicht-k379-7",
+     "script": {
+      "say": "„Auf diesem Blatt sind die Bilder einer Geschichte durcheinandergeraten. Schaut genau, was sich von Bild zu Bild verändert, und schreibt die Zahlen der Reihe nach in die Kästchen: 1 für das erste Bild, dann 2, 3 und so weiter.“",
+      "first": "Nehmen Sie die erste Geschichte gemeinsam. Fragen Sie: „Was passiert ganz am Anfang? Und was ist am Ende anders?“ Die Kinder schreiben zuerst die 1 in das Kästchen des Anfangsbildes und die letzte Zahl in das Kästchen des Schlussbildes, dann ordnen alle die Bilder dazwischen.",
+      "stuck": "Das Kind sucht zuerst das Bild, auf dem noch nichts passiert ist, und dann das Bild, auf dem alles fertig ist. Fragen Sie bei den übrigen Bildern: „Was muss vorher geschehen sein?“ Lassen Sie das Kind die Geschichte zum Schluss in der richtigen Reihenfolge erzählen."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:order-by-size",
+     "type": "K-033",
+     "title": "Klein, mittel, groß",
+     "instruction": "Nummeriere die Bilder von 1 (am kleinsten) bis 3 (am größten).",
+     "core": "groessen-vergleichen-tiere-k033",
+     "script": {
+      "say": "„In jeder Reihe sind die Bilder durcheinander. Sucht zuerst das kleinste und schreibt eine 1 darunter. Dann kommt das nächstgrößere mit der 2, bis zum größten.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Lösen Sie die erste Reihe gemeinsam: „Welches ist das kleinste? Das bekommt die 1.“ Fragen Sie dann nach dem nächsten, bis jedes Bild eine Zahl hat.",
+      "stuck": "Das Kind sucht immer nur das kleinste Bild, das noch keine Zahl hat. Es schreibt die nächste Zahl darunter und sucht weiter. Die Zahlen darf es vorher an den Fingern abzählen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398",
+     "title": "Fehlersuchbild in Farbe: Finde die Unterschiede",
+     "instruction": "Kreise im unteren bunten Bild die 5 Dinge ein, die anders sind, und setze für jeden Unterschied ein Häkchen; achte dabei auch auf die Farben.",
+     "core": "fehlersuchbilder-k398",
+     "hard": "fehlersuchbilder-schwer-k398-8",
+     "easy": "fehlersuchbilder-leicht-k398-2",
+     "script": {
+      "say": "„Die zwei Bilder sehen fast gleich aus. Kreist im unteren Bild die Dinge ein, die anders sind, und setzt für jeden Unterschied ein Häkchen. Achtet auch auf die Farben.“",
+      "first": "Zeigen Sie, wie man Stück für Stück vergleicht: zuerst die eine Ecke oben, dann unten, dann die andere Seite. Die Kinder legen dabei einen Finger auf jedes Bild.",
+      "stuck": "Das Kind vergleicht eine kleine Stelle nach der anderen. Fragen Sie: „Ist die Farbe gleich? Fehlt etwas? Ist etwas größer?“"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-15",
+   "slug": "vertretung-vorschule-woche-15",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 15",
+   "metaTitle": "Vertretung Vorschule, Woche 15: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 15 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-467",
+     "title": "Zählen und Zahlen nachspuren",
+     "instruction": "Zähle die Bilder in jeder Reihe. Wie viele sind es? Spure die Zahl nach.",
+     "core": "zahlen-schreiben-lernen-insekten-und-kafer-k467-3",
+     "hard": "zahlen-schreiben-lernen-schwer-verschiedenes-k467-4",
+     "easy": "zahlen-schreiben-lernen-leicht-gemuse-k467-4",
+     "script": {
+      "say": "„Zählt die Bilder in jeder Reihe. Wie viele sind es? Spurt die Zahl nach oder schreibt sie dazu.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Zählen Sie die erste Reihe gemeinsam laut. Stellen Sie sich mit dem Rücken zur Gruppe und malen Sie die Zahl groß mit dem Finger in die Luft; die Kinder machen mit. Dann wird sie auf dem Blatt nachgespurt.",
+      "stuck": "Das Kind tippt jedes Bild beim Zählen an. Für die Zahl fährt es sie zuerst mit dem Finger nach und schreibt dann mit dem Stift. Wo ein Punkt den Anfang zeigt, beginnt es dort."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:conservation",
+     "type": "K-445",
+     "title": "Gleich viele?",
+     "instruction": "Zähle jede Gruppe und schreibe auf, wie viele es sind. Sind es in beiden Gruppen gleich viele? Kreise ✓ für ja oder ✗ für nein ein.",
+     "core": "bilder-zaehlen-essen-sw-3-k445",
+     "hard": "bilder-zaehlen-schwer-winter-k445",
+     "easy": "bilder-zaehlen-leicht-emotionen-k445",
+     "script": {
+      "say": "„In jedem Feld seht ihr zwei Gruppen. Zählt jede Gruppe und schreibt die Zahl dazu. Dann überlegt ihr: Sind es gleich viele? Wenn ja, kreist den Haken ein. Wenn nicht, das Kreuz.“",
+      "first": "Zeigen Sie das erste Feld am hochgehaltenen Blatt. Lassen Sie die erste Gruppe gemeinsam zählen und dabei jedes Bild antippen, dann die zweite. Fragen Sie: „Sind es gleich viele?“ Sagen Sie dazu: Wie weit die Bilder auseinanderliegen, ist egal; es kommt nur auf die Anzahl an.",
+      "stuck": "Das Kind tippt beim Zählen jedes Bild an oder macht einen kleinen Punkt darauf, damit es keines doppelt zählt. Dann vergleicht es nur die beiden Zahlen, die es aufgeschrieben hat."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:say-it-right",
+     "type": "K-875",
+     "title": "Eins oder viele? Eine Maus, zwei Mäuse",
+     "instruction": "Kreise eins oder mehrere ein. Sag dann, was gestern passiert ist.",
+     "core": "einzahl-und-mehrzahl-k875-4",
+     "hard": "einzahl-und-mehrzahl-schwer-k875-14",
+     "easy": "einzahl-und-mehrzahl-leicht-k875-9",
+     "script": {
+      "say": "„Hört gut zu: Ich sage ein Wort, und ihr kreist das Bild ein, das ihr hört. Ist es eins oder sind es mehrere? Danach sprechen wir zusammen ganze Sätze.“",
+      "first": "Die Sätze zum Vorlesen und die Lösungen stehen unten auf dem Blatt im Kasten „Für die Erwachsenen“. Sprechen Sie zuerst ein Paar laut vor und lassen Sie alle nachsprechen, etwa „ein Kind, zwei Kinder“. Lesen Sie dann Zeile für Zeile vor; die Kinder kreisen das Bild ein, das sie hören. Beim Teil mit „heute und gestern“ sprechen die Kinder den Satz zu Ende und malen den Stern an.",
+      "stuck": "Sagen Sie das Wort noch einmal und betonen Sie das Ende. Fragen Sie: „Hörst du eins oder viele?“ Das Kind spricht das Wort nach und zeigt dann auf das passende Bild."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "title": "Hilf dem Kätzchen zur Milch",
+     "instruction": "Hilf dem Hund, zum Ball zu kommen. Zeichne eine Linie auf dem breiten Weg und bleib zwischen den Rändern.",
+     "core": "labyrinth-raetsel-k406-6",
+     "hard": "labyrinth-raetsel-schwer-k406-11",
+     "easy": "labyrinth-raetsel-leicht-k406-3",
+     "script": {
+      "say": "„Das ist ein Labyrinth. Ich lese euch vor, wer wohin möchte. Sucht zuerst mit dem Finger den Weg und zeichnet ihn dann mit dem Stift ein. Der Stift bleibt auf dem Weg und geht nicht über die Wände.“",
+      "first": "Lesen Sie die Überschrift vor und zeigen Sie am hochgehaltenen Blatt, wo der Weg anfängt und wo er hinführt. Fahren Sie das erste Stück des Weges mit dem Finger vor. Sagen Sie: Wer in eine Sackgasse kommt, geht mit dem Finger zurück bis zur letzten Kreuzung und probiert den anderen Weg.",
+      "stuck": "Das Kind sucht den Weg rückwärts: vom Ziel aus zurück zum Anfang. Erst wenn der Finger den ganzen Weg gefunden hat, wird gezeichnet. Ein falscher Strich darf durchgestrichen werden."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-16",
+   "slug": "vertretung-vorschule-woche-16",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 16",
+   "metaTitle": "Vertretung Vorschule, Woche 16: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 16 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-027",
+     "title": "Reihen zählen",
+     "instruction": "Zähle alle Bilder. Schreibe auf, wie viele es zusammen sind.",
+     "core": "einmaleins-fruchte-sw-k027-2",
+     "hard": "einmaleins-schwer-dinosaurier-k027-3",
+     "easy": "einmaleins-leicht-werkzeuge-k027-3",
+     "script": {
+      "say": "„In jeder Reihe sind Bilder. Zählt alle Bilder der Reihe. Schreibt auf, wie viele es zusammen sind.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Zählen Sie die erste Reihe gemeinsam laut und tippen Sie bei jeder Zahl auf ein Bild. Schreiben Sie die Zahl zusammen in das Kästchen; zeigen Sie die Zahl, wenn nötig, groß auf einem Blatt Papier.",
+      "stuck": "Das Kind tippt jedes Bild an und macht einen kleinen Punkt darauf, damit es keines doppelt zählt. Kann es die Zahl noch nicht schreiben, zeigt es sie an den Fingern, und Sie schreiben sie zum Nachspuren ganz leicht vor."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:story-sequencing",
+     "type": "K-379",
+     "title": "Bildergeschichte ordnen: Bilder nummerieren",
+     "instruction": "Schau genau, was sich verändert, und schreibe 1, 2, 3 und 4 in die Kästchen, damit jede Geschichte richtig geordnet ist.",
+     "core": "bildergeschichten-k379-2",
+     "hard": "bildergeschichten-schwer-k379-13",
+     "easy": "bildergeschichten-leicht-k379-8",
+     "script": {
+      "say": "„Auf diesem Blatt sind die Bilder einer Geschichte durcheinandergeraten. Schaut genau, was sich von Bild zu Bild verändert, und schreibt die Zahlen der Reihe nach in die Kästchen: 1 für das erste Bild, dann 2, 3 und so weiter.“",
+      "first": "Nehmen Sie die erste Geschichte gemeinsam. Fragen Sie: „Was passiert ganz am Anfang? Und was ist am Ende anders?“ Die Kinder schreiben zuerst die 1 in das Kästchen des Anfangsbildes und die letzte Zahl in das Kästchen des Schlussbildes, dann ordnen alle die Bilder dazwischen.",
+      "stuck": "Das Kind sucht zuerst das Bild, auf dem noch nichts passiert ist, und dann das Bild, auf dem alles fertig ist. Fragen Sie bei den übrigen Bildern: „Was muss vorher geschehen sein?“ Lassen Sie das Kind die Geschichte zum Schluss in der richtigen Reihenfolge erzählen."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:draw-shapes",
+     "type": "K-372",
+     "title": "Geometrische Formen im Punktefeld zeichnen",
+     "instruction": "Lies den Namen der Form und verbinde die Punkte, beginne an der dicken Linie, wenn es eine gibt.",
+     "core": "geometrische-formen-k372",
+     "hard": "geometrische-formen-schwer-k372-12",
+     "easy": "geometrische-formen-leicht-k372-7",
+     "script": {
+      "say": "„In jedem Feld steht der Name einer Form. Ich lese ihn euch vor. Zeichnet die Form, indem ihr Punkte mit geraden Linien verbindet. Wo schon ein dicker Strich ist, fangt ihr dort an.“",
+      "first": "Lesen Sie die Namen der Formen auf dem Blatt der Reihe nach vor; die Kinder zeigen dabei auf das Feld und sagen, wie viele Ecken diese Form hat. Zeichnen Sie die erste Form groß auf ein Blatt Papier vor und zeigen Sie, wie man ganz ruhig mit dem Stift von Punkt zu Punkt zieht.",
+      "stuck": "Fragen Sie: „Wie viele Ecken hat die Form?“ Das Kind setzt zuerst auf jeden Eckpunkt einen kleinen Kringel und verbindet dann die Kringel der Reihe nach. Beim Quadrat sind alle Seiten gleich lang; das Kind zählt die Punkte."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "title": "Welche Größe passt nicht?",
+     "instruction": "Schau dir jede Reihe an. Kreise das Bild ein, das eine andere Größe hat.",
+     "core": "visuelle-wahrnehmung-formen-k044",
+     "hard": "visuelle-wahrnehmung-schwer-vogel-2-k044",
+     "easy": "visuelle-wahrnehmung-leicht-meeresleben-k044",
+     "script": {
+      "say": "„In jeder Reihe sind die Bilder fast gleich. Aber eines hat eine andere Größe: Es ist größer oder kleiner als die anderen. Schaut genau hin und kreist dieses Bild ein.“",
+      "first": "Halten Sie das Blatt hoch und zeigen Sie die erste Reihe. Fragen Sie: „Welches Bild ist anders? Woran seht ihr es?“ Lassen Sie die Kinder den Unterschied genau beschreiben, bevor eingekreist wird. Der Unterschied kann klein sein.",
+      "stuck": "Das Kind vergleicht immer nur zwei Bilder nebeneinander: „Sind diese beiden gleich groß?“ Dann das nächste Paar. Ein Bild, das es schon geprüft hat, darf es mit einem kleinen Haken markieren."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-17",
+   "slug": "vertretung-vorschule-woche-17",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 17",
+   "metaTitle": "Vertretung Vorschule, Woche 17: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 17 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-467",
+     "title": "Zählen und Zahlen nachspuren",
+     "instruction": "Zähle die Bilder in jeder Reihe. Wie viele sind es? Spure die Zahl nach.",
+     "core": "zahlen-schreiben-lernen-camping-k467-4",
+     "hard": "zahlen-schreiben-lernen-schwer-berufe-k467-5",
+     "easy": "zahlen-schreiben-lernen-leicht-krankenhaus-k467-5",
+     "script": {
+      "say": "„Zählt die Bilder in jeder Reihe. Wie viele sind es? Spurt die Zahl nach oder schreibt sie dazu.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Zählen Sie die erste Reihe gemeinsam laut. Stellen Sie sich mit dem Rücken zur Gruppe und malen Sie die Zahl groß mit dem Finger in die Luft; die Kinder machen mit. Dann wird sie auf dem Blatt nachgespurt.",
+      "stuck": "Das Kind tippt jedes Bild beim Zählen an. Für die Zahl fährt es sie zuerst mit dem Finger nach und schreibt dann mit dem Stift. Wo ein Punkt den Anfang zeigt, beginnt es dort."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:conservation",
+     "type": "K-445",
+     "title": "Gleich viele?",
+     "instruction": "Zähle jede Gruppe und schreibe auf, wie viele es sind. Sind es in beiden Gruppen gleich viele? Kreise ✓ für ja oder ✗ für nein ein.",
+     "core": "bilder-zaehlen-kleidung-k445-2",
+     "hard": "bilder-zaehlen-schwer-klassenzimmer-s-w-k445-2",
+     "easy": "bilder-zaehlen-leicht-weltraum-sw-k445-2",
+     "script": {
+      "say": "„In jedem Feld seht ihr zwei Gruppen. Zählt jede Gruppe und schreibt die Zahl dazu. Dann überlegt ihr: Sind es gleich viele? Wenn ja, kreist den Haken ein. Wenn nicht, das Kreuz.“",
+      "first": "Zeigen Sie das erste Feld am hochgehaltenen Blatt. Lassen Sie die erste Gruppe gemeinsam zählen und dabei jedes Bild antippen, dann die zweite. Fragen Sie: „Sind es gleich viele?“ Sagen Sie dazu: Wie weit die Bilder auseinanderliegen, ist egal; es kommt nur auf die Anzahl an.",
+      "stuck": "Das Kind tippt beim Zählen jedes Bild an oder macht einen kleinen Punkt darauf, damit es keines doppelt zählt. Dann vergleicht es nur die beiden Zahlen, die es aufgeschrieben hat."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-235",
+     "title": "Nach Kategorien sortieren",
+     "instruction": "Verbinde jedes Bild mit der Gruppe, zu der es gehört.",
+     "core": "wortschatz-mit-bildern-k235-3",
+     "script": {
+      "say": "„Oben seht ihr Bilder, unten stehen Gruppen. Jedes Bild gehört in eine Gruppe. Verbindet jedes Bild mit einer Linie mit seiner Gruppe.“",
+      "first": "Lesen Sie die Namen der Gruppen vor und zeigen Sie auf jedes Feld; die Kinder müssen sie noch nicht selbst lesen können. Benennen Sie danach alle Bilder gemeinsam. Machen Sie das erste Bild zusammen: „Was ist das? Zu welcher Gruppe gehört es?“ Ziehen Sie die Linie gemeinsam.",
+      "stuck": "Zeigen Sie auf ein Bild und lesen Sie die Gruppen nacheinander vor: „Ist das ein …?“ So lange, bis das Kind die Gruppe findet. Hilft das nicht, fragen Sie: „Was macht man damit? Wo findet man es?“"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398",
+     "title": "Fehlersuchbild in Farbe: Finde die Unterschiede",
+     "instruction": "Kreise im unteren bunten Bild die 5 Dinge ein, die anders sind, und setze für jeden Unterschied ein Häkchen; achte dabei auch auf die Farben.",
+     "core": "fehlersuchbilder-k398-5",
+     "hard": "fehlersuchbilder-schwer-k398-9",
+     "easy": "fehlersuchbilder-leicht-k398-3",
+     "script": {
+      "say": "„Die zwei Bilder sehen fast gleich aus. Kreist im unteren Bild die Dinge ein, die anders sind, und setzt für jeden Unterschied ein Häkchen. Achtet auch auf die Farben.“",
+      "first": "Zeigen Sie, wie man Stück für Stück vergleicht: zuerst die eine Ecke oben, dann unten, dann die andere Seite. Die Kinder legen dabei einen Finger auf jedes Bild.",
+      "stuck": "Das Kind vergleicht eine kleine Stelle nach der anderen. Fragen Sie: „Ist die Farbe gleich? Fehlt etwas? Ist etwas größer?“"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-18",
+   "slug": "vertretung-vorschule-woche-18",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 18",
+   "metaTitle": "Vertretung Vorschule, Woche 18: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 18 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-027",
+     "title": "Reihen zählen",
+     "instruction": "Zähle alle Bilder. Schreibe auf, wie viele es zusammen sind.",
+     "core": "einmaleins-rund-ums-haus-k027-3",
+     "hard": "einmaleins-schwer-gemuse-sw-2-k027-4",
+     "easy": "einmaleins-leicht-bauernhoftiere-sw-k027-4",
+     "script": {
+      "say": "„In jeder Reihe sind Bilder. Zählt alle Bilder der Reihe. Schreibt auf, wie viele es zusammen sind.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Zählen Sie die erste Reihe gemeinsam laut und tippen Sie bei jeder Zahl auf ein Bild. Schreiben Sie die Zahl zusammen in das Kästchen; zeigen Sie die Zahl, wenn nötig, groß auf einem Blatt Papier.",
+      "stuck": "Das Kind tippt jedes Bild an und macht einen kleinen Punkt darauf, damit es keines doppelt zählt. Kann es die Zahl noch nicht schreiben, zeigt es sie an den Fingern, und Sie schreiben sie zum Nachspuren ganz leicht vor."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:new-word-in-a-story",
+     "type": "K-926",
+     "title": "Ein neues Wort aus dem Bilderbuch",
+     "instruction": "Hör den Satz. Kreise das Bild vom neuen Wort ein.",
+     "core": "wortschatz-mit-bildern-k926",
+     "hard": "wortschatz-mit-bildern-schwer-k926-11",
+     "easy": "wortschatz-mit-bildern-leicht-k926-6",
+     "script": {
+      "say": "„Ich lese euch Sätze aus einem Bilderbuch vor. In jedem Satz steckt ein neues Wort. Hört genau zu und kreist das Bild ein, das zu dem neuen Wort passt.“",
+      "first": "Die Sätze zum Vorlesen und die Lösungen stehen unten auf dem Blatt im Kasten „Für die Erwachsenen“. Lesen Sie den ersten Satz vor und betonen Sie das neue Wort. Fragen Sie: „Was kann das sein? Was hilft uns im Satz?“ Lösen Sie die erste Reihe gemeinsam, dann lesen Sie Satz für Satz vor.",
+      "stuck": "Lesen Sie den Satz noch einmal vor und fragen Sie: „Was macht man damit? Wo ist es?“ Das Kind schaut, welches Bild dazu passt. Danach sprechen Sie das neue Wort zusammen und klatschen seine Silben."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:compare-groups",
+     "type": "K-008",
+     "title": "Mehr oder weniger?",
+     "instruction": "Schau dir beide Gruppen an. Kreise die Gruppe mit MEHR ein.",
+     "core": "mengen-vergleichen-fruchte-k008",
+     "script": {
+      "say": "„In jeder Reihe seht ihr zwei Gruppen. In einer Gruppe sind mehr. Schaut genau hin und kreist die Gruppe ein, in der MEHR sind.“",
+      "first": "Halten Sie das Blatt hoch und zeigen Sie die erste Reihe. Fragen Sie: „Wo sind mehr? Woran seht ihr das?“ Lassen Sie beide Gruppen gemeinsam zählen und die größere einkreisen. Sagen Sie dazu: Wenn zwei Gruppen fast gleich groß aussehen, hilft nur Zählen.",
+      "stuck": "Das Kind zählt beide Gruppen, tippt dabei jedes Bild an und schreibt die Zahl klein daneben. Dann fragen Sie: „Welche Zahl ist größer?“ Die Gruppe mit der größeren Zahl wird eingekreist."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:position-words",
+     "type": "K-067",
+     "title": "Innen und außen",
+     "instruction": "Kreise jedes Bild ein, das IN der großen Form ist.",
+     "core": "lagebeziehungen-spielzeug-k067",
+     "script": {
+      "say": "„Auf eurem Blatt ist eine große Form. Manche Bilder sind darin, manche draußen. Kreist jedes Bild ein, das in der großen Form ist.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Fahren Sie den Rand der großen Form mit dem Finger nach und sagen Sie: „Alles hier drin ist innen.“ Kreisen Sie gemeinsam das erste Bild innen ein.",
+      "stuck": "Das Kind fährt den Rand der großen Form mit einem Buntstift ganz leicht nach. Dann kreist es nur die Bilder ein, die ganz in diesem Rand liegen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-19",
+   "slug": "vertretung-vorschule-woche-19",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 19",
+   "metaTitle": "Vertretung Vorschule, Woche 19: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 19 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294",
+     "title": "Von Punkt zu Punkt: 1 bis 10",
+     "instruction": "Beginne am orangen Punkt. Verbinde die Punkte von 1 bis 10. Die Zahlenreihe unten hilft dir.",
+     "core": "punkt-zu-punkt-k294",
+     "hard": "punkt-zu-punkt-schwer-k294-11",
+     "easy": "punkt-zu-punkt-leicht-k294-6",
+     "script": {
+      "say": "„Auf diesem Blatt versteckt sich ein Bild. Verbindet die Punkte der Reihe nach, von 1 bis 10. Los geht es am orangen Punkt.“",
+      "first": "Zählen Sie mit der Gruppe laut bis 10. Halten Sie das Blatt hoch, zeigen Sie den orangen Punkt und ziehen Sie gemeinsam mit dem Finger den ersten Strich zur 2. Wo unten eine Zahlenreihe steht, hilft sie beim Weiterzählen. Wer fertig ist, darf das Bild ausmalen.",
+      "stuck": "Das Kind sagt die Zahl, bei der es gerade ist, und fragt sich: „Welche Zahl kommt danach?“ Es sucht nur diese eine Zahl auf dem Blatt."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:combine-groups",
+     "type": "K-028",
+     "title": "Wie viele zusammen?",
+     "instruction": "Zähle beide Gruppen zusammen. Schreibe auf, wie viele es insgesamt sind.",
+     "core": "bilder-zaehlen-formen-k028",
+     "script": {
+      "say": "„In jeder Reihe seht ihr zwei Gruppen. Zählt beide Gruppen zusammen. Schreibt auf, wie viele es insgesamt sind.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Die Zeichen zwischen den Gruppen müssen die Kinder nicht kennen; sagen Sie einfach „und dazu“ und „zusammen sind es“. Zählen Sie in der ersten Reihe gemeinsam: erst die eine Gruppe, dann ohne neu anzufangen weiter durch die zweite Gruppe. Schreiben Sie die Zahl zusammen in das letzte Kästchen.",
+      "stuck": "Das Kind tippt jedes Bild beim Zählen an und macht einen kleinen Punkt darauf, damit es keines doppelt zählt. Es zählt beide Gruppen ohne Pause durch."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:rhyme-and-beat-in-poems",
+     "type": "K-910",
+     "title": "Kinderreime und Abzählreime klatschen",
+     "instruction": "Sprich den Reim und klatsche mit. Verbinde oben die Bilder, die sich reimen. Kreise unten das Bild ein, das sich reimt.",
+     "core": "reimwoerter-k910-4",
+     "hard": "reimwoerter-schwer-k910-14",
+     "easy": "reimwoerter-leicht-k910-9",
+     "script": {
+      "say": "„Heute sprechen und klatschen wir einen Reim. Danach sucht ihr Bilder, die sich reimen. Hört gut auf das Ende der Wörter.“",
+      "first": "Der Reim, die Bildwörter und die Lösungen stehen unten auf dem Blatt im Kasten „Für die Erwachsenen“. Sprechen Sie den Reim zweimal vor und klatschen Sie die Silben; die Kinder sprechen und klatschen mit. Benennen Sie danach alle Bilder gemeinsam und lösen Sie das erste Reimpaar zusammen.",
+      "stuck": "Sprechen Sie die Wörter langsam und betonen Sie das Ende. Fragen Sie: „Klingt das Ende gleich?“ Das Kind spricht beide Wörter nach und hört, ob sie zusammen klingen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "title": "Welche Größe passt nicht?",
+     "instruction": "Schau dir jede Reihe an. Kreise das Bild ein, das eine andere Größe hat.",
+     "core": "visuelle-wahrnehmung-tiere-k044",
+     "hard": "visuelle-wahrnehmung-schwer-sport-sw-2-k044-2",
+     "easy": "visuelle-wahrnehmung-leicht-strand-sw-2-k044-2",
+     "script": {
+      "say": "„In jeder Reihe sind die Bilder fast gleich. Aber eines hat eine andere Größe: Es ist größer oder kleiner als die anderen. Schaut genau hin und kreist dieses Bild ein.“",
+      "first": "Halten Sie das Blatt hoch und zeigen Sie die erste Reihe. Fragen Sie: „Welches Bild ist anders? Woran seht ihr es?“ Lassen Sie die Kinder den Unterschied genau beschreiben, bevor eingekreist wird. Der Unterschied kann klein sein.",
+      "stuck": "Das Kind vergleicht immer nur zwei Bilder nebeneinander: „Sind diese beiden gleich groß?“ Dann das nächste Paar. Ein Bild, das es schon geprüft hat, darf es mit einem kleinen Haken markieren."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-20",
+   "slug": "vertretung-vorschule-woche-20",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 20",
+   "metaTitle": "Vertretung Vorschule, Woche 20: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 20 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-019",
+     "title": "Fehlende Zahlen bis 10",
+     "instruction": "Zähle den Zahlenstreifen entlang. Schreibe jede fehlende Zahl auf.",
+     "core": "hundertertafel-fahrzeuge-k019",
+     "hard": "hundertertafel-schwer-bauernhoftiere-k019",
+     "easy": "hundertertafel-leicht-wetter-k019",
+     "script": {
+      "say": "„Auf jedem Zahlenstreifen fehlen Zahlen. Zählt den Streifen von vorne entlang und schreibt jede fehlende Zahl in ihr leeres Feld.“",
+      "first": "Zählen Sie mit den Kindern laut bis zu der Zahl, mit der die Streifen enden. Lesen Sie den ersten Streifen gemeinsam von vorne und halten Sie an der ersten Lücke an: „Welche Zahl kommt hier? Welche kommt davor, welche danach?“ Die Kinder schreiben sie in das leere Feld.",
+      "stuck": "Das Kind zählt laut von der ersten Zahl des Streifens an und tippt dabei jedes Feld an. Wo es auf ein leeres Feld tippt, schreibt es die Zahl hinein, die es gerade gesagt hat."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:long-and-short-words",
+     "type": "K-904",
+     "title": "Lange Wörter, kurze Wörter",
+     "instruction": "Sprich und klatsche beide Wörter. Kreise das längere Wort ein. Pass auf: Ein großes Ding kann ein kurzes Wort haben!",
+     "core": "silbenboegen-k904",
+     "hard": "silbenboegen-schwer-k904-11",
+     "easy": "silbenboegen-leicht-k904-6",
+     "script": {
+      "say": "„Wir sprechen die Wörter zu den Bildern und klatschen dabei. Welches Wort ist länger? Das hört ihr an den Klatschern, nicht an der Größe des Dings.“",
+      "first": "Die Bildwörter und die Lösungen stehen unten auf dem Blatt im Kasten „Für die Erwachsenen“. Sprechen Sie die Wörter der ersten Reihe vor und klatschen Sie die Silben; alle sprechen und klatschen mit. Lesen Sie dann die Aufgabe vor und lösen Sie die erste Reihe gemeinsam.",
+      "stuck": "Sprechen Sie das Wort noch einmal langsam und klatschen Sie mit dem Kind. Das Kind zählt die Klatscher an den Fingern. Mehr Klatscher heißt: das längere Wort."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:conservation",
+     "type": "K-445",
+     "title": "Gleich viele?",
+     "instruction": "Zähle jede Gruppe und schreibe auf, wie viele es sind. Sind es in beiden Gruppen gleich viele? Kreise ✓ für ja oder ✗ für nein ein.",
+     "core": "bilder-zaehlen-zuhause-sw-k445-3",
+     "hard": "bilder-zaehlen-schwer-camping-k445-3",
+     "easy": "bilder-zaehlen-leicht-meeresleben-k445-3",
+     "script": {
+      "say": "„In jedem Feld seht ihr zwei Gruppen. Zählt jede Gruppe und schreibt die Zahl dazu. Dann überlegt ihr: Sind es gleich viele? Wenn ja, kreist den Haken ein. Wenn nicht, das Kreuz.“",
+      "first": "Zeigen Sie das erste Feld am hochgehaltenen Blatt. Lassen Sie die erste Gruppe gemeinsam zählen und dabei jedes Bild antippen, dann die zweite. Fragen Sie: „Sind es gleich viele?“ Sagen Sie dazu: Wie weit die Bilder auseinanderliegen, ist egal; es kommt nur auf die Anzahl an.",
+      "stuck": "Das Kind tippt beim Zählen jedes Bild an oder macht einen kleinen Punkt darauf, damit es keines doppelt zählt. Dann vergleicht es nur die beiden Zahlen, die es aufgeschrieben hat."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398",
+     "title": "Fehlersuchbild in Farbe: Finde die Unterschiede",
+     "instruction": "Kreise im unteren bunten Bild die 5 Dinge ein, die anders sind, und setze für jeden Unterschied ein Häkchen; achte dabei auch auf die Farben.",
+     "core": "fehlersuchbilder-k398-6",
+     "hard": "fehlersuchbilder-schwer-k398-10",
+     "easy": "fehlersuchbilder-leicht-k398-4",
+     "script": {
+      "say": "„Die zwei Bilder sehen fast gleich aus. Kreist im unteren Bild die Dinge ein, die anders sind, und setzt für jeden Unterschied ein Häkchen. Achtet auch auf die Farben.“",
+      "first": "Zeigen Sie, wie man Stück für Stück vergleicht: zuerst die eine Ecke oben, dann unten, dann die andere Seite. Die Kinder legen dabei einen Finger auf jedes Bild.",
+      "stuck": "Das Kind vergleicht eine kleine Stelle nach der anderen. Fragen Sie: „Ist die Farbe gleich? Fehlt etwas? Ist etwas größer?“"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-21",
+   "slug": "vertretung-vorschule-woche-21",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 21",
+   "metaTitle": "Vertretung Vorschule, Woche 21: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 21 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294",
+     "title": "Von Punkt zu Punkt: 1 bis 10",
+     "instruction": "Beginne am orangen Punkt. Verbinde die Punkte von 1 bis 10. Die Zahlenreihe unten hilft dir.",
+     "core": "punkt-zu-punkt-k294-2",
+     "hard": "punkt-zu-punkt-schwer-k294-12",
+     "easy": "punkt-zu-punkt-leicht-k294-7",
+     "script": {
+      "say": "„Auf diesem Blatt versteckt sich ein Bild. Verbindet die Punkte der Reihe nach, von 1 bis 10. Los geht es am orangen Punkt.“",
+      "first": "Zählen Sie mit der Gruppe laut bis 10. Halten Sie das Blatt hoch, zeigen Sie den orangen Punkt und ziehen Sie gemeinsam mit dem Finger den ersten Strich zur 2. Wo unten eine Zahlenreihe steht, hilft sie beim Weiterzählen. Wer fertig ist, darf das Bild ausmalen.",
+      "stuck": "Das Kind sagt die Zahl, bei der es gerade ist, und fragt sich: „Welche Zahl kommt danach?“ Es sucht nur diese eine Zahl auf dem Blatt."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:shape-naming",
+     "type": "K-265",
+     "title": "Formen nach Farbcode ausmalen",
+     "instruction": "Schau genau auf den Farbcode. Male jede Form in der passenden Farbe aus.",
+     "core": "rechnen-und-ausmalen-k265",
+     "script": {
+      "say": "„Oben steht der Farbcode: Jede Form hat ihre Farbe. Sagt, wie jede Form heißt, und malt sie in ihrer Farbe aus.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Zeigen Sie auf jede Form im Farbcode; die Kinder sagen, wie sie heißt, und Sie lesen die Farbe dazu vor. Malen Sie gemeinsam die erste Form aus: Form benennen, im Farbcode suchen, in ihrer Farbe ausmalen.",
+      "stuck": "Das Kind legt einen Finger auf die Form und sucht mit einem anderen Finger dieselbe Form im Farbcode. Sagen Sie gemeinsam ihren Namen; dann nimmt es den Stift in der Farbe, die daneben steht."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:say-it-right",
+     "type": "K-875",
+     "title": "Eins oder viele? Eine Maus, zwei Mäuse",
+     "instruction": "Kreise eins oder mehrere ein. Sag dann, was gestern passiert ist.",
+     "core": "einzahl-und-mehrzahl-k875-5",
+     "hard": "einzahl-und-mehrzahl-schwer-k875-15",
+     "easy": "einzahl-und-mehrzahl-leicht-k875-10",
+     "script": {
+      "say": "„Hört gut zu: Ich sage ein Wort, und ihr kreist das Bild ein, das ihr hört. Ist es eins oder sind es mehrere? Danach sprechen wir zusammen ganze Sätze.“",
+      "first": "Die Sätze zum Vorlesen und die Lösungen stehen unten auf dem Blatt im Kasten „Für die Erwachsenen“. Sprechen Sie zuerst ein Paar laut vor und lassen Sie alle nachsprechen, etwa „ein Kind, zwei Kinder“. Lesen Sie dann Zeile für Zeile vor; die Kinder kreisen das Bild ein, das sie hören. Beim Teil mit „heute und gestern“ sprechen die Kinder den Satz zu Ende und malen den Stern an.",
+      "stuck": "Sagen Sie das Wort noch einmal und betonen Sie das Ende. Fragen Sie: „Hörst du eins oder viele?“ Das Kind spricht das Wort nach und zeigt dann auf das passende Bild."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Fahr mit dem Boot zum Teddy",
+     "instruction": "Hilf dem Boot, den Bach entlang zum Teddy auf dem Steg zu fahren. Zeichne eine Linie durch das Wasser.",
+     "core": "labyrinth-raetsel-k407",
+     "hard": "labyrinth-raetsel-schwer-k407-10",
+     "easy": "labyrinth-raetsel-leicht-k407-2",
+     "script": {
+      "say": "„Das ist ein Labyrinth. Ich lese euch vor, wer wohin möchte. Sucht zuerst mit dem Finger den Weg und zeichnet ihn dann mit dem Stift ein. Der Stift bleibt auf dem Weg und geht nicht über die Wände.“",
+      "first": "Lesen Sie die Überschrift vor und zeigen Sie am hochgehaltenen Blatt, wo der Weg anfängt und wo er hinführt. Fahren Sie das erste Stück des Weges mit dem Finger vor. Sagen Sie: Wer in eine Sackgasse kommt, geht mit dem Finger zurück bis zur letzten Kreuzung und probiert den anderen Weg.",
+      "stuck": "Das Kind sucht den Weg rückwärts: vom Ziel aus zurück zum Anfang. Erst wenn der Finger den ganzen Weg gefunden hat, wird gezeichnet. Ein falscher Strich darf durchgestrichen werden."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-22",
+   "slug": "vertretung-vorschule-woche-22",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 22",
+   "metaTitle": "Vertretung Vorschule, Woche 22: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 22 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-027",
+     "title": "Reihen zählen",
+     "instruction": "Zähle alle Bilder. Schreibe auf, wie viele es zusammen sind.",
+     "core": "einmaleins-objekte-sw-k027-4",
+     "hard": "einmaleins-schwer-insekten-und-kafer-k027-5",
+     "easy": "einmaleins-leicht-dinge-die-fliegen-k027-5",
+     "script": {
+      "say": "„In jeder Reihe sind Bilder. Zählt alle Bilder der Reihe. Schreibt auf, wie viele es zusammen sind.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Zählen Sie die erste Reihe gemeinsam laut und tippen Sie bei jeder Zahl auf ein Bild. Schreiben Sie die Zahl zusammen in das Kästchen; zeigen Sie die Zahl, wenn nötig, groß auf einem Blatt Papier.",
+      "stuck": "Das Kind tippt jedes Bild an und macht einen kleinen Punkt darauf, damit es keines doppelt zählt. Kann es die Zahl noch nicht schreiben, zeigt es sie an den Fingern, und Sie schreiben sie zum Nachspuren ganz leicht vor."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:tell-an-experience",
+     "type": "K-927",
+     "title": "Die Erzählhand: Wer? Wo? Was ist passiert?",
+     "instruction": "Male, was du erlebt hast. Erzähl mit der Erzählhand: Für jede Frage nimmst du einen Finger.",
+     "core": "w-fragen-k927",
+     "hard": "w-fragen-schwer-k927-11",
+     "easy": "w-fragen-leicht-k927-6",
+     "script": {
+      "say": "„Malt etwas, das ihr selbst erlebt habt. Danach erzählt ihr davon mit der Erzählhand: Für jede Frage tippt ihr auf einen Finger.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Die Fragen der Erzählhand stehen unten im Kasten „Für die Erwachsenen“. Erzählen Sie selbst kurz etwas mit der Erzählhand und tippen Sie bei jeder Frage auf einen Finger. Die Ideen auf dem Blatt sind nur Vorschläge; niemand muss erzählen, was er nicht erzählen möchte. Wer fertig gemalt hat, erzählt Ihnen oder einem anderen Kind.",
+      "stuck": "Fragen Sie nach etwas von heute oder gestern: „Was hast du heute Morgen gemacht?“ Das Kind malt nur ein Ding davon. Beim Erzählen tippen Sie gemeinsam Finger für Finger an und stellen die Frage dazu."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:patterns",
+     "type": "K-047",
+     "title": "ABC-Muster",
+     "instruction": "Schau dir das Muster an. Kreise ein, was als Nächstes kommt.",
+     "core": "muster-fortsetzen-fahrzeuge-k047",
+     "script": {
+      "say": "„In jeder Reihe wiederholt sich ein Muster aus drei Bildern. Am Ende fehlt ein Bild. Überlegt, was als Nächstes kommt, und kreist es ein.“",
+      "first": "Sprechen Sie die erste Reihe gemeinsam im Chor: Die Kinder zeigen auf jedes Bild und sagen seinen Namen oder seine Farbe. Am Fragezeichen halten alle an: „Was kommt jetzt?“ Kreisen Sie das Bild gemeinsam ein.",
+      "stuck": "Das Kind sagt das Muster halblaut auf und geht mit dem Finger mit. Nach drei Bildern fängt das Muster von vorne an; beim Sprechen hört es meist von selbst, wie es weitergeht."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "title": "Welche Größe passt nicht?",
+     "instruction": "Schau dir jede Reihe an. Kreise das Bild ein, das eine andere Größe hat.",
+     "core": "visuelle-wahrnehmung-fruchte-sw-k044-2",
+     "hard": "visuelle-wahrnehmung-schwer-dinosaurier-k044-3",
+     "easy": "visuelle-wahrnehmung-leicht-werkzeuge-k044-3",
+     "script": {
+      "say": "„In jeder Reihe sind die Bilder fast gleich. Aber eines hat eine andere Größe: Es ist größer oder kleiner als die anderen. Schaut genau hin und kreist dieses Bild ein.“",
+      "first": "Halten Sie das Blatt hoch und zeigen Sie die erste Reihe. Fragen Sie: „Welches Bild ist anders? Woran seht ihr es?“ Lassen Sie die Kinder den Unterschied genau beschreiben, bevor eingekreist wird. Der Unterschied kann klein sein.",
+      "stuck": "Das Kind vergleicht immer nur zwei Bilder nebeneinander: „Sind diese beiden gleich groß?“ Dann das nächste Paar. Ein Bild, das es schon geprüft hat, darf es mit einem kleinen Haken markieren."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-23",
+   "slug": "vertretung-vorschule-woche-23",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 23",
+   "metaTitle": "Vertretung Vorschule, Woche 23: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 23 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294",
+     "title": "Von Punkt zu Punkt: 1 bis 10",
+     "instruction": "Beginne am orangen Punkt. Verbinde die Punkte von 1 bis 10. Die Zahlenreihe unten hilft dir.",
+     "core": "punkt-zu-punkt-k294-3",
+     "hard": "punkt-zu-punkt-schwer-k294-13",
+     "easy": "punkt-zu-punkt-leicht-k294-8",
+     "script": {
+      "say": "„Auf diesem Blatt versteckt sich ein Bild. Verbindet die Punkte der Reihe nach, von 1 bis 10. Los geht es am orangen Punkt.“",
+      "first": "Zählen Sie mit der Gruppe laut bis 10. Halten Sie das Blatt hoch, zeigen Sie den orangen Punkt und ziehen Sie gemeinsam mit dem Finger den ersten Strich zur 2. Wo unten eine Zahlenreihe steht, hilft sie beim Weiterzählen. Wer fertig ist, darf das Bild ausmalen.",
+      "stuck": "Das Kind sagt die Zahl, bei der es gerade ist, und fragt sich: „Welche Zahl kommt danach?“ Es sucht nur diese eine Zahl auf dem Blatt."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:mirror-image",
+     "type": "K-063",
+     "title": "Spieglein, Spieglein",
+     "instruction": "Kreise das Bild ein, das das Spiegelbild zeigt.",
+     "core": "visuelle-wahrnehmung-spielzeug-k063",
+     "script": {
+      "say": "„Neben jedem Bild seht ihr mehrere Bilder. Nur eines zeigt das Spiegelbild. Kreist es ein.“",
+      "first": "Halten Sie beide Hände nebeneinander hoch, die Handflächen zur Gruppe: Die Daumen zeigen zueinander, die eine Hand ist das Spiegelbild der anderen. Gibt es im Raum einen Spiegel, zeigen Sie es dort. Halten Sie dann das Blatt hoch, lesen Sie die Aufgabe vor und lösen Sie die erste Reihe gemeinsam. Fragen Sie: „Wohin schaut das Bild? Wohin müsste es im Spiegel schauen?“",
+      "stuck": "Das Kind sucht am Bild eine Stelle, die nur auf einer Seite ist, etwa einen Kopf oder einen Griff. Dann schaut es, auf welcher Seite diese Stelle beim Spiegelbild sein muss: auf der anderen."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:story-sequencing",
+     "type": "K-379",
+     "title": "Bildergeschichte ordnen: Bilder nummerieren",
+     "instruction": "Schau genau, was sich verändert, und schreibe 1, 2, 3 und 4 in die Kästchen, damit jede Geschichte richtig geordnet ist.",
+     "core": "bildergeschichten-k379-3",
+     "hard": "bildergeschichten-schwer-k379-14",
+     "easy": "bildergeschichten-leicht-k379-9",
+     "script": {
+      "say": "„Auf diesem Blatt sind die Bilder einer Geschichte durcheinandergeraten. Schaut genau, was sich von Bild zu Bild verändert, und schreibt die Zahlen der Reihe nach in die Kästchen: 1 für das erste Bild, dann 2, 3 und so weiter.“",
+      "first": "Nehmen Sie die erste Geschichte gemeinsam. Fragen Sie: „Was passiert ganz am Anfang? Und was ist am Ende anders?“ Die Kinder schreiben zuerst die 1 in das Kästchen des Anfangsbildes und die letzte Zahl in das Kästchen des Schlussbildes, dann ordnen alle die Bilder dazwischen.",
+      "stuck": "Das Kind sucht zuerst das Bild, auf dem noch nichts passiert ist, und dann das Bild, auf dem alles fertig ist. Fragen Sie bei den übrigen Bildern: „Was muss vorher geschehen sein?“ Lassen Sie das Kind die Geschichte zum Schluss in der richtigen Reihenfolge erzählen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-400",
+     "title": "Bildpaare: Finde den Unterschied",
+     "instruction": "Jede Reihe zeigt denselben Ausschnitt zweimal; kreise im rechten Bild die eine Stelle ein, die anders ist, und hake das Kästchen der Reihe ab.",
+     "core": "fehlersuchbilder-k400",
+     "hard": "fehlersuchbilder-schwer-k400-7",
+     "easy": "fehlersuchbilder-leicht-k400-2",
+     "script": {
+      "say": "„In jeder Reihe seht ihr denselben Ausschnitt zweimal. Im rechten Bild ist an einer Stelle etwas anders. Kreist diese Stelle im rechten Bild ein und hakt das Kästchen der Reihe ab.“",
+      "first": "Halten Sie das Blatt hoch und zeigen Sie die erste Reihe. Vergleichen Sie gemeinsam: oben links, oben rechts, unten links, unten rechts. Fragen Sie: „Was ist im rechten Bild anders: die Farbe, die Größe, oder fehlt etwas?“",
+      "stuck": "Das Kind vergleicht die beiden Bilder Teil für Teil, immer dieselbe Stelle links und rechts. Es legt dabei einen Finger auf das linke und einen auf das rechte Bild."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-24",
+   "slug": "vertretung-vorschule-woche-24",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 24",
+   "metaTitle": "Vertretung Vorschule, Woche 24: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 24 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-431",
+     "title": "Eine Postkarte vom Meer",
+     "instruction": "Spure die Wellen von links nach rechts nach. Dann das Boot und alles am Strand.",
+     "core": "bilder-nachspuren-k431",
+     "hard": "bilder-nachspuren-schwer-k431-12",
+     "easy": "bilder-nachspuren-leicht-k431-2",
+     "script": {
+      "say": "„Auf eurem Blatt ist ein Bild aus gestrichelten Linien. Fahrt zuerst die Wellen von links nach rechts nach, dann den Rest des Bildes. Ganz langsam, und bleibt dabei genau auf der Linie.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Überschrift und die Aufgabe vor. Stellen Sie sich mit dem Rücken zur Gruppe und fahren Sie ein Stück der Linie groß mit dem Finger in der Luft vor; alle Kinder machen dieselbe Bewegung mit. Achten Sie darauf, dass jedes Kind den Stift locker mit Daumen und Zeigefinger hält und er auf dem Mittelfinger aufliegt.",
+      "stuck": "Das Kind fährt die Linie zuerst mit dem Finger nach, dann mit dem Stift. Wer von der Linie abrutscht, setzt einfach an der Stelle wieder an. Langsam und genau ist wichtiger als schnell."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:beginning-sounds",
+     "type": "K-535",
+     "title": "Gleicher Anlaut?",
+     "instruction": "Sag, wie die beiden Bilder heißen. Wenn sie mit dem gleichen Laut anfangen, kreise den Haken ein. Wenn nicht, kreise das Kreuz ein.",
+     "core": "anlaute-k535",
+     "hard": "anlaute-schwer-k535-11",
+     "easy": "anlaute-leicht-k535-6",
+     "script": {
+      "say": "„Sagt, wie die beiden Bilder heißen. Fangen beide Wörter mit demselben Laut an, kreist ihr den Haken ein. Wenn nicht, kreist ihr das Kreuz ein.“",
+      "first": "Benennen Sie zuerst alle Bilder gemeinsam, damit jedes Kind dasselbe Wort meint. Machen Sie es an zwei Wörtern vor, die nicht auf dem Blatt sind: „Mmmaus und Mmmond fangen gleich an. Mmmaus und Sssonne nicht.“ Lösen Sie dann das erste Paar gemeinsam: beide Wörter langsam sprechen, den ersten Laut lang ziehen, Haken oder Kreuz einkreisen.",
+      "stuck": "Sprechen Sie beide Wörter langsam und ziehen Sie den ersten Laut lang. Das Kind spricht nach und sagt nur den ersten Laut jedes Wortes. Klingen beide gleich, kreist es den Haken ein, sonst das Kreuz."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:combine-groups",
+     "type": "K-028",
+     "title": "Wie viele zusammen?",
+     "instruction": "Zähle beide Gruppen zusammen. Schreibe auf, wie viele es insgesamt sind.",
+     "core": "bilder-zaehlen-tiere-k028",
+     "script": {
+      "say": "„In jeder Reihe seht ihr zwei Gruppen. Zählt beide Gruppen zusammen. Schreibt auf, wie viele es insgesamt sind.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Die Zeichen zwischen den Gruppen müssen die Kinder nicht kennen; sagen Sie einfach „und dazu“ und „zusammen sind es“. Zählen Sie in der ersten Reihe gemeinsam: erst die eine Gruppe, dann ohne neu anzufangen weiter durch die zweite Gruppe. Schreiben Sie die Zahl zusammen in das letzte Kästchen.",
+      "stuck": "Das Kind tippt jedes Bild beim Zählen an und macht einen kleinen Punkt darauf, damit es keines doppelt zählt. Es zählt beide Gruppen ohne Pause durch."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Paddle mit dem Kajak zur Hütte",
+     "instruction": "Hilf dem Boot, den Bach entlang zum Teddy auf dem Steg zu fahren. Zeichne eine Linie durch das Wasser.",
+     "core": "labyrinth-raetsel-k407-6",
+     "hard": "labyrinth-raetsel-schwer-k407-11",
+     "easy": "labyrinth-raetsel-leicht-k407-3",
+     "script": {
+      "say": "„Das ist ein Labyrinth. Ich lese euch vor, wer wohin möchte. Sucht zuerst mit dem Finger den Weg und zeichnet ihn dann mit dem Stift ein. Der Stift bleibt auf dem Weg und geht nicht über die Wände.“",
+      "first": "Lesen Sie die Überschrift vor und zeigen Sie am hochgehaltenen Blatt, wo der Weg anfängt und wo er hinführt. Fahren Sie das erste Stück des Weges mit dem Finger vor. Sagen Sie: Wer in eine Sackgasse kommt, geht mit dem Finger zurück bis zur letzten Kreuzung und probiert den anderen Weg.",
+      "stuck": "Das Kind sucht den Weg rückwärts: vom Ziel aus zurück zum Anfang. Erst wenn der Finger den ganzen Weg gefunden hat, wird gezeichnet. Ein falscher Strich darf durchgestrichen werden."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-25",
+   "slug": "vertretung-vorschule-woche-25",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 25",
+   "metaTitle": "Vertretung Vorschule, Woche 25: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 25 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294",
+     "title": "Von Punkt zu Punkt: 1 bis 10",
+     "instruction": "Beginne am orangen Punkt. Verbinde die Punkte von 1 bis 10. Die Zahlenreihe unten hilft dir.",
+     "core": "punkt-zu-punkt-k294-4",
+     "hard": "punkt-zu-punkt-schwer-k294-14",
+     "easy": "punkt-zu-punkt-leicht-k294-9",
+     "script": {
+      "say": "„Auf diesem Blatt versteckt sich ein Bild. Verbindet die Punkte der Reihe nach, von 1 bis 10. Los geht es am orangen Punkt.“",
+      "first": "Zählen Sie mit der Gruppe laut bis 10. Halten Sie das Blatt hoch, zeigen Sie den orangen Punkt und ziehen Sie gemeinsam mit dem Finger den ersten Strich zur 2. Wo unten eine Zahlenreihe steht, hilft sie beim Weiterzählen. Wer fertig ist, darf das Bild ausmalen.",
+      "stuck": "Das Kind sagt die Zahl, bei der es gerade ist, und fragt sich: „Welche Zahl kommt danach?“ Es sucht nur diese eine Zahl auf dem Blatt."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:patterns",
+     "type": "K-047",
+     "title": "ABC-Muster",
+     "instruction": "Schau dir das Muster an. Kreise ein, was als Nächstes kommt.",
+     "core": "muster-fortsetzen-fruchte-k047",
+     "script": {
+      "say": "„In jeder Reihe wiederholt sich ein Muster aus drei Bildern. Am Ende fehlt ein Bild. Überlegt, was als Nächstes kommt, und kreist es ein.“",
+      "first": "Sprechen Sie die erste Reihe gemeinsam im Chor: Die Kinder zeigen auf jedes Bild und sagen seinen Namen oder seine Farbe. Am Fragezeichen halten alle an: „Was kommt jetzt?“ Kreisen Sie das Bild gemeinsam ein.",
+      "stuck": "Das Kind sagt das Muster halblaut auf und geht mit dem Finger mit. Nach drei Bildern fängt das Muster von vorne an; beim Sprechen hört es meist von selbst, wie es weitergeht."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-235",
+     "title": "Nach Kategorien sortieren",
+     "instruction": "Verbinde jedes Bild mit der Gruppe, zu der es gehört.",
+     "core": "wortschatz-mit-bildern-k235-4",
+     "script": {
+      "say": "„Oben seht ihr Bilder, unten stehen Gruppen. Jedes Bild gehört in eine Gruppe. Verbindet jedes Bild mit einer Linie mit seiner Gruppe.“",
+      "first": "Lesen Sie die Namen der Gruppen vor und zeigen Sie auf jedes Feld; die Kinder müssen sie noch nicht selbst lesen können. Benennen Sie danach alle Bilder gemeinsam. Machen Sie das erste Bild zusammen: „Was ist das? Zu welcher Gruppe gehört es?“ Ziehen Sie die Linie gemeinsam.",
+      "stuck": "Zeigen Sie auf ein Bild und lesen Sie die Gruppen nacheinander vor: „Ist das ein …?“ So lange, bis das Kind die Gruppe findet. Hilft das nicht, fragen Sie: „Was macht man damit? Wo findet man es?“"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-400",
+     "title": "Bildpaare: Finde den Unterschied",
+     "instruction": "Jede Reihe zeigt denselben Ausschnitt zweimal; kreise im rechten Bild die eine Stelle ein, die anders ist, und hake das Kästchen der Reihe ab.",
+     "core": "fehlersuchbilder-k400-5",
+     "hard": "fehlersuchbilder-schwer-k400-8",
+     "easy": "fehlersuchbilder-leicht-k400-3",
+     "script": {
+      "say": "„In jeder Reihe seht ihr denselben Ausschnitt zweimal. Im rechten Bild ist an einer Stelle etwas anders. Kreist diese Stelle im rechten Bild ein und hakt das Kästchen der Reihe ab.“",
+      "first": "Halten Sie das Blatt hoch und zeigen Sie die erste Reihe. Vergleichen Sie gemeinsam: oben links, oben rechts, unten links, unten rechts. Fragen Sie: „Was ist im rechten Bild anders: die Farbe, die Größe, oder fehlt etwas?“",
+      "stuck": "Das Kind vergleicht die beiden Bilder Teil für Teil, immer dieselbe Stelle links und rechts. Es legt dabei einen Finger auf das linke und einen auf das rechte Bild."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-26",
+   "slug": "vertretung-vorschule-woche-26",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 26",
+   "metaTitle": "Vertretung Vorschule, Woche 26: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 26 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-252",
+     "title": "Zahlen schreiben: 1 bis 10",
+     "instruction": "Spure jede Zahl nach. Beginne am orangen Punkt und folge den Pfeilen.",
+     "core": "zahlen-schreiben-lernen-k252",
+     "hard": "zahlen-schreiben-lernen-schwer-k252-3",
+     "easy": "zahlen-schreiben-lernen-leicht-k252-2",
+     "script": {
+      "say": "„Auf eurem Blatt stehen die Zahlen von 1 bis 10. Spurt jede Zahl nach. Beginnt am orangen Punkt und folgt den Pfeilen.“",
+      "first": "Zählen Sie mit der Gruppe laut bis 10. Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Stellen Sie sich mit dem Rücken zur Gruppe und malen Sie die erste Zahl groß mit dem Finger in die Luft, so wie die Pfeile auf dem Blatt zeigen; die Kinder machen mit. Dann spuren alle sie auf dem Blatt nach.",
+      "stuck": "Das Kind fährt die Zahl zuerst mit dem Finger nach, vom orangen Punkt entlang der Pfeile. Dann nimmt es den Stift. Langsam und genau ist wichtiger als schnell."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:listen-and-follow-directions",
+     "type": "K-933",
+     "title": "Mal-Diktat: Hör zu und male",
+     "instruction": "Hör genau zu: In jedem Auftrag stecken zwei Dinge. Male an, was du hörst.",
+     "core": "lese-mal-blaetter-k933",
+     "hard": "lese-mal-blaetter-schwer-k933-11",
+     "easy": "lese-mal-blaetter-leicht-k933-6",
+     "script": {
+      "say": "„Heute ist Mal-Diktat. Ich sage euch, was ihr malen sollt. Hört gut zu: In jedem Auftrag stecken zwei Dinge.“",
+      "first": "Legen Sie Buntstifte in allen Farben bereit. Die Aufträge zum Vorlesen stehen unten auf dem Blatt im Kasten „Für die Erwachsenen“. Lesen Sie jeden Auftrag einmal langsam vor und wiederholen Sie ihn höchstens einmal. Vergleichen Sie zum Schluss gemeinsam mit dem Diktat.",
+      "stuck": "Lesen Sie den Auftrag noch einmal vor. Das Kind sagt ihn mit eigenen Worten nach und zeigt an zwei Fingern: Was ist das erste Ding, was ist das zweite? Dann malt es eins nach dem anderen."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-076",
+     "title": "Nach Seiten sortieren",
+     "instruction": "Verbinde jede Form mit der Zahl ihrer Seiten.",
+     "core": "geometrie-k076",
+     "hard": "geometrie-schwer-k076",
+     "easy": "geometrie-leicht-k076",
+     "script": {
+      "say": "„Jede Form hat Seiten, das sind ihre geraden Kanten. Zählt die Seiten jeder Form. Verbindet die Form mit der Zahl ihrer Seiten.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Fahren Sie die erste Form mit dem Finger nach und zählen Sie laut bei jeder Seite. Ziehen Sie gemeinsam die Linie zur passenden Zahl.",
+      "stuck": "Das Kind setzt den Finger auf eine Ecke, fährt die Form einmal ganz herum und macht an jede Seite einen kleinen Strich. Dann zählt es die Striche und sucht die Zahl."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:arrow-code-paths",
+     "type": "K-958",
+     "title": "Pfeilwege für die Biene",
+     "instruction": "Kreuze den Pfeilweg an, der die Biene zur Blume bringt. Male deinen eigenen Pfeilweg in die Kästchen.",
+     "core": "logikraetsel-k958",
+     "hard": "logikraetsel-schwer-k958-7",
+     "easy": "logikraetsel-leicht-k958-2",
+     "script": {
+      "say": "„Die Biene geht bei jedem Pfeil ein Feld weiter, in die Richtung, in die der Pfeil zeigt. Welcher Pfeilweg bringt sie zur Blume? Kreuzt ihn an. Dann malt ihr euren eigenen Pfeilweg in die Kästchen.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgaben vor. Zeigen Sie mit dem Finger: Bei jedem Pfeil geht die Biene ein Feld weiter, nach oben, unten, links oder rechts. Fahren Sie den ersten Pfeilweg gemeinsam Feld für Feld nach: Kommt die Biene bei der Blume an? Die Lösung steht unten im Kasten „Für die Lehrkraft“. Beim eigenen Pfeilweg ist jeder Weg richtig, der bei der Blume ankommt.",
+      "stuck": "Das Kind legt einen Finger auf die Biene und tippt die Pfeile nacheinander an; bei jedem Pfeil rückt der Finger ein Feld weiter. Für den eigenen Weg geht es zuerst mit dem Finger zur Blume und malt dann für jeden Schritt einen Pfeil."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-27",
+   "slug": "vertretung-vorschule-woche-27",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 27",
+   "metaTitle": "Vertretung Vorschule, Woche 27: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 27 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294",
+     "title": "Von Punkt zu Punkt: 1 bis 10",
+     "instruction": "Beginne am orangen Punkt. Verbinde die Punkte von 1 bis 10. Die Zahlenreihe unten hilft dir.",
+     "core": "punkt-zu-punkt-k294-5",
+     "hard": "punkt-zu-punkt-schwer-k294-15",
+     "easy": "punkt-zu-punkt-leicht-k294-10",
+     "script": {
+      "say": "„Auf diesem Blatt versteckt sich ein Bild. Verbindet die Punkte der Reihe nach, von 1 bis 10. Los geht es am orangen Punkt.“",
+      "first": "Zählen Sie mit der Gruppe laut bis 10. Halten Sie das Blatt hoch, zeigen Sie den orangen Punkt und ziehen Sie gemeinsam mit dem Finger den ersten Strich zur 2. Wo unten eine Zahlenreihe steht, hilft sie beim Weiterzählen. Wer fertig ist, darf das Bild ausmalen.",
+      "stuck": "Das Kind sagt die Zahl, bei der es gerade ist, und fragt sich: „Welche Zahl kommt danach?“ Es sucht nur diese eine Zahl auf dem Blatt."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:number-bonds-k",
+     "type": "K-273",
+     "title": "Zahlzerlegung bis 5 mit Punkten",
+     "instruction": "Schau dir jede Zahlzerlegung an. Schreibe die fehlende Zahl in den gestrichelten Kreis.",
+     "core": "zahlzerlegung-k273",
+     "hard": "zahlzerlegung-schwer-k273-4",
+     "easy": "zahlzerlegung-leicht-k273-2",
+     "script": {
+      "say": "„Der Kreis oben ist das Ganze, die zwei Kreise darunter sind die Teile. Beide Teile zusammen sind so viel wie das Ganze. Eine Zahl fehlt: Findet sie und schreibt sie in den gestrichelten Kreis.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Lösen Sie die erste Zerlegung gemeinsam mit den Fingern: Zeigen Sie so viele Finger, wie das Ganze sagt. Klappen Sie so viele ein, wie der Teil sagt, der schon dasteht; die Finger, die noch stehen, sind der fehlende Teil. Schreiben Sie die Zahl gemeinsam in den gestrichelten Kreis.",
+      "stuck": "Das Kind zeigt das Ganze mit den Fingern und klappt so viele ein, wie der eine Teil sagt. Die Finger, die noch stehen, zählt es: Das ist der andere Teil. Fehlt das Ganze, zeigt es beide Teile mit den Fingern und zählt alle zusammen."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:new-word-in-a-story",
+     "type": "K-926",
+     "title": "Ein neues Wort aus dem Bilderbuch",
+     "instruction": "Hör den Satz. Kreise das Bild vom neuen Wort ein.",
+     "core": "wortschatz-mit-bildern-k926-2",
+     "hard": "wortschatz-mit-bildern-schwer-k926-12",
+     "easy": "wortschatz-mit-bildern-leicht-k926-7",
+     "script": {
+      "say": "„Ich lese euch Sätze aus einem Bilderbuch vor. In jedem Satz steckt ein neues Wort. Hört genau zu und kreist das Bild ein, das zu dem neuen Wort passt.“",
+      "first": "Die Sätze zum Vorlesen und die Lösungen stehen unten auf dem Blatt im Kasten „Für die Erwachsenen“. Lesen Sie den ersten Satz vor und betonen Sie das neue Wort. Fragen Sie: „Was kann das sein? Was hilft uns im Satz?“ Lösen Sie die erste Reihe gemeinsam, dann lesen Sie Satz für Satz vor.",
+      "stuck": "Lesen Sie den Satz noch einmal vor und fragen Sie: „Was macht man damit? Wo ist es?“ Das Kind schaut, welches Bild dazu passt. Danach sprechen Sie das neue Wort zusammen und klatschen seine Silben."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-400",
+     "title": "Bildpaare: Finde den Unterschied",
+     "instruction": "Jede Reihe zeigt denselben Ausschnitt zweimal; kreise im rechten Bild die eine Stelle ein, die anders ist, und hake das Kästchen der Reihe ab.",
+     "core": "fehlersuchbilder-k400-6",
+     "hard": "fehlersuchbilder-schwer-k400-9",
+     "script": {
+      "say": "„In jeder Reihe seht ihr denselben Ausschnitt zweimal. Im rechten Bild ist an einer Stelle etwas anders. Kreist diese Stelle im rechten Bild ein und hakt das Kästchen der Reihe ab.“",
+      "first": "Halten Sie das Blatt hoch und zeigen Sie die erste Reihe. Vergleichen Sie gemeinsam: oben links, oben rechts, unten links, unten rechts. Fragen Sie: „Was ist im rechten Bild anders: die Farbe, die Größe, oder fehlt etwas?“",
+      "stuck": "Das Kind vergleicht die beiden Bilder Teil für Teil, immer dieselbe Stelle links und rechts. Es legt dabei einen Finger auf das linke und einen auf das rechte Bild."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-28",
+   "slug": "vertretung-vorschule-woche-28",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 28",
+   "metaTitle": "Vertretung Vorschule, Woche 28: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 28 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-640",
+     "title": "Zählen und schreiben: 11 bis 20",
+     "instruction": "Zähle alle Bilder. Schreibe auf, wie viele es zusammen sind.",
+     "core": "bilder-zaehlen-tiere-sw-5-k640",
+     "hard": "bilder-zaehlen-schwer-insekten-und-kafer-k640",
+     "easy": "bilder-zaehlen-leicht-zootiere-k640",
+     "script": {
+      "say": "„In jedem Feld sind mehr als zehn Bilder. Zählt alle Bilder genau. Schreibt auf, wie viele es zusammen sind.“",
+      "first": "Zählen Sie mit der Gruppe laut von 10 bis 20. Halten Sie dann das Blatt hoch, lesen Sie die Aufgabe vor und zählen Sie das erste Feld gemeinsam; jedes gezählte Bild bekommt einen Punkt. Schreiben Sie die Zahlen von 11 bis 20 groß auf ein Blatt Papier, damit die Kinder nachschauen können.",
+      "stuck": "Das Kind macht auf jedes gezählte Bild einen kleinen Punkt. Bei 10 macht es eine kurze Pause und zählt dann weiter. Die Zahl schreibt es vom Zahlenblatt ab."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:segment-phonemes",
+     "type": "K-329",
+     "title": "Laute zählen: Wie viele Laute hörst du?",
+     "instruction": "Sprich das Bildwort langsam. Male für jeden Laut, den du hörst, einen Punkt in das lange Kästchen. Schreibe dann die Zahl in das kleine Kästchen.",
+     "core": "laute-hoeren-und-schreiben-rund-ums-haus-k329",
+     "hard": "laute-hoeren-und-schreiben-schwer-vogel-2-k329",
+     "easy": "laute-hoeren-und-schreiben-leicht-camping-k329",
+     "script": {
+      "say": "„Sprecht jedes Bildwort ganz langsam, wie in Zeitlupe. Für jeden Laut, den ihr hört, malt ihr einen Punkt. Dann schreibt ihr die Zahl dazu.“",
+      "first": "Benennen Sie zuerst alle Bilder gemeinsam, damit jedes Kind dasselbe Wort meint. Machen Sie es an einem Wort vor, das nicht auf dem Blatt steht, etwa „Mama“: M – a – m – a, vier Laute, bei jedem Laut ein Finger. Lösen Sie dann das erste Bild gemeinsam.",
+      "stuck": "Sprechen Sie das Wort langsam mit dem Kind und strecken Sie für jeden Laut einen Finger aus. Das Kind zählt die Finger und malt so viele Punkte. „sch“, „ch“, „ei“, „au“ und „eu“ sind jeweils nur ein Laut."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:mirror-image",
+     "type": "K-063",
+     "title": "Spieglein, Spieglein",
+     "instruction": "Kreise das Bild ein, das das Spiegelbild zeigt.",
+     "core": "visuelle-wahrnehmung-tiere-k063",
+     "script": {
+      "say": "„Neben jedem Bild seht ihr mehrere Bilder. Nur eines zeigt das Spiegelbild. Kreist es ein.“",
+      "first": "Halten Sie beide Hände nebeneinander hoch, die Handflächen zur Gruppe: Die Daumen zeigen zueinander, die eine Hand ist das Spiegelbild der anderen. Gibt es im Raum einen Spiegel, zeigen Sie es dort. Halten Sie dann das Blatt hoch, lesen Sie die Aufgabe vor und lösen Sie die erste Reihe gemeinsam. Fragen Sie: „Wohin schaut das Bild? Wohin müsste es im Spiegel schauen?“",
+      "stuck": "Das Kind sucht am Bild eine Stelle, die nur auf einer Seite ist, etwa einen Kopf oder einen Griff. Dann schaut es, auf welcher Seite diese Stelle beim Spiegelbild sein muss: auf der anderen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-408",
+     "title": "Hilf jedem Tierkind zu seiner Mutter",
+     "instruction": "Hilf jedem Tierkind, seine eigene Mutter zu finden. Zeichne von jedem Tierkind eine Linie zu seiner Mutter.",
+     "core": "labyrinth-raetsel-k408",
+     "easy": "labyrinth-raetsel-leicht-k408-2",
+     "script": {
+      "say": "„Jedes Tierkind sucht seine Mutter. Zeichnet von jedem Tierkind eine Linie zu seiner Mutter. Bleibt mit eurer Linie immer auf dem hellen Weg.“",
+      "first": "Zeigen Sie am hochgehaltenen Blatt mit dem Finger, wie man einen Weg sucht: vom Tierkind los, an jeder Gabelung überlegen. Lösen Sie den Anfang des ersten Weges gemeinsam.",
+      "stuck": "Das Kind fährt zuerst mit dem Finger, bevor es zeichnet. Kommt es in eine Sackgasse, geht es zurück zur letzten Abzweigung."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-29",
+   "slug": "vertretung-vorschule-woche-29",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 29",
+   "metaTitle": "Vertretung Vorschule, Woche 29: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 29 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-429",
+     "title": "Ein Morgen in der Stadt",
+     "instruction": "Spure die gepunkteten Linien sorgfältig nach, auch die kleinen Einzelheiten.",
+     "core": "bilder-nachspuren-g1429",
+     "hard": "bilder-nachspuren-schwer-g1429-12",
+     "easy": "bilder-nachspuren-leicht-g1429-2",
+     "script": {
+      "say": "„Auf diesem Blatt ist ein Bild aus lauter Pünktchen. Fahrt die gepunkteten Linien mit dem Stift nach, ganz ruhig und genau. Dann seht ihr, was alles auf dem Bild ist.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Überschrift vor; sie sagt, was das Bild zeigt. Lassen Sie die Kinder erzählen, was sie schon erkennen. Zeigen Sie dann, wie man eine Linie ohne Hast nachfährt, und sagen Sie: Erst das Große, dann die kleinen Einzelheiten.",
+      "stuck": "Das Kind sucht sich zuerst ein großes Ding auf dem Bild und fährt nur dieses nach. Kleine Einzelheiten kommen zum Schluss. Wer abrutscht, setzt an derselben Stelle wieder an."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:tally-marks",
+     "type": "K-014",
+     "title": "Strichliste machen",
+     "instruction": "Zähle die Bilder. Male Zählstriche in das Kästchen.",
+     "core": "strichlisten-fahrzeuge-k014",
+     "script": {
+      "say": "„Zählt die Bilder in jedem Kästchen. Für jedes Bild malt ihr einen Strich. Der fünfte Strich geht quer über die vier anderen.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Zeigen Sie die Zählstriche an einem Blatt Papier: vier Striche nebeneinander, der fünfte quer darüber. Lösen Sie das erste Kästchen gemeinsam: ein Bild antippen, einen Strich malen.",
+      "stuck": "Das Kind tippt ein Bild an, macht einen kleinen Punkt darauf und malt dann einen Strich. Erst dann kommt das nächste Bild. Zum Schluss zählt es die Striche nach."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:beginning-sounds",
+     "type": "K-535",
+     "title": "Gleicher Anlaut?",
+     "instruction": "Sag, wie die beiden Bilder heißen. Wenn sie mit dem gleichen Laut anfangen, kreise den Haken ein. Wenn nicht, kreise das Kreuz ein.",
+     "core": "anlaute-k535-2",
+     "hard": "anlaute-schwer-k535-12",
+     "easy": "anlaute-leicht-k535-7",
+     "script": {
+      "say": "„Sagt, wie die beiden Bilder heißen. Fangen beide Wörter mit demselben Laut an, kreist ihr den Haken ein. Wenn nicht, kreist ihr das Kreuz ein.“",
+      "first": "Benennen Sie zuerst alle Bilder gemeinsam, damit jedes Kind dasselbe Wort meint. Machen Sie es an zwei Wörtern vor, die nicht auf dem Blatt sind: „Mmmaus und Mmmond fangen gleich an. Mmmaus und Sssonne nicht.“ Lösen Sie dann das erste Paar gemeinsam: beide Wörter langsam sprechen, den ersten Laut lang ziehen, Haken oder Kreuz einkreisen.",
+      "stuck": "Sprechen Sie beide Wörter langsam und ziehen Sie den ersten Laut lang. Das Kind spricht nach und sagt nur den ersten Laut jedes Wortes. Klingen beide gleich, kreist es den Haken ein, sonst das Kreuz."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-080",
+     "title": "Welche Form passt nicht?",
+     "instruction": "Schau dir jede Reihe an. Kreise die Form ein, die nicht dazupasst.",
+     "core": "visuelle-wahrnehmung-k080",
+     "script": {
+      "say": "„In jeder Reihe gehören die Formen fast alle zusammen. Eine Form passt nicht dazu. Kreist sie ein.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Zeigen Sie die erste Reihe und fragen Sie: „Was haben die Formen gemeinsam? Welche ist anders?“ Lassen Sie die Kinder sagen, woran sie es sehen.",
+      "stuck": "Das Kind fährt jede Form der Reihe mit dem Finger nach und sagt dazu: rund oder eckig, wie viele Ecken, groß oder klein, welche Farbe? Die Form, die dabei anders ist als alle anderen, wird eingekreist."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-30",
+   "slug": "vertretung-vorschule-woche-30",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 30",
+   "metaTitle": "Vertretung Vorschule, Woche 30: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 30 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-019",
+     "title": "Fehlende Zahlen bis 10",
+     "instruction": "Zähle den Zahlenstreifen entlang. Schreibe jede fehlende Zahl auf.",
+     "core": "hundertertafel-fruchte-k019",
+     "hard": "hundertertafel-schwer-musik-k019-3",
+     "easy": "hundertertafel-leicht-mobel-sw-k019-2",
+     "script": {
+      "say": "„Auf jedem Zahlenstreifen fehlen Zahlen. Zählt den Streifen von vorne entlang und schreibt jede fehlende Zahl in ihr leeres Feld.“",
+      "first": "Zählen Sie mit den Kindern laut bis zu der Zahl, mit der die Streifen enden. Lesen Sie den ersten Streifen gemeinsam von vorne und halten Sie an der ersten Lücke an: „Welche Zahl kommt hier? Welche kommt davor, welche danach?“ Die Kinder schreiben sie in das leere Feld.",
+      "stuck": "Das Kind zählt laut von der ersten Zahl des Streifens an und tippt dabei jedes Feld an. Wo es auf ein leeres Feld tippt, schreibt es die Zahl hinein, die es gerade gesagt hat."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:real-life-word-connections",
+     "type": "K-936",
+     "title": "Leise und laute Dinge, weiche und harte Dinge",
+     "instruction": "Laut oder leise? Weich oder hart? Male den Punkt darunter an.",
+     "core": "gegenteile-k936",
+     "hard": "gegenteile-schwer-k936-11",
+     "easy": "gegenteile-leicht-k936-6",
+     "script": {
+      "say": "„Wir benennen zuerst die Bilder. Ich lese euch die Frage zu jeder Reihe vor, zum Beispiel: Ist es laut oder leise? Malt den Punkt unter der richtigen Antwort an.“",
+      "first": "Die Lösungen stehen unten auf dem Blatt im Kasten „Für die Erwachsenen“. Benennen Sie jedes Bild gemeinsam und lesen Sie die Fragen vor. Zeigen Sie es mit Ihrer Stimme: einmal laut, einmal flüsternd. Holen Sie, wenn möglich, ein weiches und ein hartes Ding aus dem Gruppenraum zum Anfassen.",
+      "stuck": "Das Kind stellt sich das Ding vor: „Wenn es da ist, höre ich es dann? Wie fühlt es sich in der Hand an?“ Es darf ein ähnliches Ding im Raum anfassen und vergleichen."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:patterns",
+     "type": "K-049",
+     "title": "Muster vervollständigen",
+     "instruction": "Ein Bild fehlt. Kreise ein, was in das leere Kästchen gehört.",
+     "core": "muster-fortsetzen-formen-k049",
+     "script": {
+      "say": "„In jeder Reihe wiederholt sich ein Muster, aber ein Bild fehlt, mitten im Muster. Überlegt, was in das leere Kästchen gehört, und kreist es ein.“",
+      "first": "Sprechen Sie die erste Reihe gemeinsam im Chor, Bild für Bild. Am leeren Kästchen sagen alle „hm“ und sprechen danach weiter. Fragen Sie: „Was hätte an der leeren Stelle gepasst?“ Kreisen Sie es gemeinsam ein.",
+      "stuck": "Das Kind sucht zuerst den Teil, der sich wiederholt, und spricht ihn laut. Dann spricht es die Reihe bis zur Lücke und sagt, was dort kommen müsste."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-408",
+     "title": "Hilf jedem Tierkind zu seiner Mutter",
+     "instruction": "Hilf jedem Tierkind, seine eigene Mutter zu finden. Zeichne von jedem Tierkind eine Linie zu seiner Mutter.",
+     "core": "labyrinth-raetsel-k408-3",
+     "script": {
+      "say": "„Jedes Tierkind sucht seine Mutter. Zeichnet von jedem Tierkind eine Linie zu seiner Mutter. Bleibt mit eurer Linie immer auf dem hellen Weg.“",
+      "first": "Zeigen Sie am hochgehaltenen Blatt mit dem Finger, wie man einen Weg sucht: vom Tierkind los, an jeder Gabelung überlegen. Lösen Sie den Anfang des ersten Weges gemeinsam.",
+      "stuck": "Das Kind fährt zuerst mit dem Finger, bevor es zeichnet. Kommt es in eine Sackgasse, geht es zurück zur letzten Abzweigung."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-31",
+   "slug": "vertretung-vorschule-woche-31",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 31",
+   "metaTitle": "Vertretung Vorschule, Woche 31: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 31 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-429",
+     "title": "Ein Morgen in der Stadt",
+     "instruction": "Spure die gepunkteten Linien sorgfältig nach, auch die kleinen Einzelheiten.",
+     "core": "bilder-nachspuren-g1429-7",
+     "hard": "bilder-nachspuren-schwer-g1429-13",
+     "easy": "bilder-nachspuren-leicht-g1429-3",
+     "script": {
+      "say": "„Auf diesem Blatt ist ein Bild aus lauter Pünktchen. Fahrt die gepunkteten Linien mit dem Stift nach, ganz ruhig und genau. Dann seht ihr, was alles auf dem Bild ist.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Überschrift vor; sie sagt, was das Bild zeigt. Lassen Sie die Kinder erzählen, was sie schon erkennen. Zeigen Sie dann, wie man eine Linie ohne Hast nachfährt, und sagen Sie: Erst das Große, dann die kleinen Einzelheiten.",
+      "stuck": "Das Kind sucht sich zuerst ein großes Ding auf dem Bild und fährt nur dieses nach. Kleine Einzelheiten kommen zum Schluss. Wer abrutscht, setzt an derselben Stelle wieder an."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:classify-count-kinds",
+     "type": "K-013",
+     "title": "Jede Sorte zählen",
+     "instruction": "Zähle jede Sorte. Schreibe auf, wie viele du findest.",
+     "core": "bilder-zaehlen-fruchte-k013",
+     "script": {
+      "say": "„Auf eurem Blatt sind verschiedene Sorten durcheinander. Zählt jede Sorte für sich. Schreibt auf, wie viele ihr von jeder Sorte findet.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Zeigen Sie, wo die Zahl für jede Sorte hinkommt. Zählen Sie die erste Sorte gemeinsam: Jedes gezählte Bild bekommt einen kleinen Strich.",
+      "stuck": "Das Kind sucht immer nur eine Sorte und macht an jedes gezählte Bild einen kleinen Strich. Erst wenn diese Sorte fertig ist, kommt die nächste. So zählt es kein Bild doppelt."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:long-and-short-words",
+     "type": "K-904",
+     "title": "Lange Wörter, kurze Wörter",
+     "instruction": "Sprich und klatsche beide Wörter. Kreise das längere Wort ein. Pass auf: Ein großes Ding kann ein kurzes Wort haben!",
+     "core": "silbenboegen-k904-2",
+     "hard": "silbenboegen-schwer-k904-12",
+     "easy": "silbenboegen-leicht-k904-7",
+     "script": {
+      "say": "„Wir sprechen die Wörter zu den Bildern und klatschen dabei. Welches Wort ist länger? Das hört ihr an den Klatschern, nicht an der Größe des Dings.“",
+      "first": "Die Bildwörter und die Lösungen stehen unten auf dem Blatt im Kasten „Für die Erwachsenen“. Sprechen Sie die Wörter der ersten Reihe vor und klatschen Sie die Silben; alle sprechen und klatschen mit. Lesen Sie dann die Aufgabe vor und lösen Sie die erste Reihe gemeinsam.",
+      "stuck": "Sprechen Sie das Wort noch einmal langsam und klatschen Sie mit dem Kind. Das Kind zählt die Klatscher an den Fingern. Mehr Klatscher heißt: das längere Wort."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-061",
+     "title": "Unterschiede entdecken",
+     "instruction": "Vergleiche die beiden Bilder. Kreise rechts ein, was sich verändert hat.",
+     "core": "visuelle-wahrnehmung-fahrzeuge-k061",
+     "script": {
+      "say": "„Ihr seht zwei Bilder, die fast gleich sind. Im rechten Bild hat sich etwas verändert. Kreist rechts ein, was anders ist.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Zeigen Sie, wie man vergleicht: links eine Stelle anschauen, dann dieselbe Stelle rechts. Finden Sie den ersten Unterschied gemeinsam.",
+      "stuck": "Das Kind legt je einen Finger auf dieselbe Stelle im linken und im rechten Bild und wandert mit beiden Fingern gleichzeitig weiter. Wo es etwas anderes sieht, kreist es rechts ein."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-32",
+   "slug": "vertretung-vorschule-woche-32",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 32",
+   "metaTitle": "Vertretung Vorschule, Woche 32: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 32 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-640",
+     "title": "Zählen und schreiben: 11 bis 20",
+     "instruction": "Zähle alle Bilder. Schreibe auf, wie viele es zusammen sind.",
+     "core": "bilder-zaehlen-gemuse-k640-2",
+     "hard": "bilder-zaehlen-schwer-sommer-k640-3",
+     "easy": "bilder-zaehlen-leicht-fruchte-sw-k640-2",
+     "script": {
+      "say": "„In jedem Feld sind mehr als zehn Bilder. Zählt alle Bilder genau. Schreibt auf, wie viele es zusammen sind.“",
+      "first": "Zählen Sie mit der Gruppe laut von 10 bis 20. Halten Sie dann das Blatt hoch, lesen Sie die Aufgabe vor und zählen Sie das erste Feld gemeinsam; jedes gezählte Bild bekommt einen Punkt. Schreiben Sie die Zahlen von 11 bis 20 groß auf ein Blatt Papier, damit die Kinder nachschauen können.",
+      "stuck": "Das Kind macht auf jedes gezählte Bild einen kleinen Punkt. Bei 10 macht es eine kurze Pause und zählt dann weiter. Die Zahl schreibt es vom Zahlenblatt ab."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:beginning-sounds",
+     "type": "K-535",
+     "title": "Gleicher Anlaut?",
+     "instruction": "Sag, wie die beiden Bilder heißen. Wenn sie mit dem gleichen Laut anfangen, kreise den Haken ein. Wenn nicht, kreise das Kreuz ein.",
+     "core": "anlaute-k535-3",
+     "hard": "anlaute-schwer-k535-13",
+     "easy": "anlaute-leicht-k535-8",
+     "script": {
+      "say": "„Sagt, wie die beiden Bilder heißen. Fangen beide Wörter mit demselben Laut an, kreist ihr den Haken ein. Wenn nicht, kreist ihr das Kreuz ein.“",
+      "first": "Benennen Sie zuerst alle Bilder gemeinsam, damit jedes Kind dasselbe Wort meint. Machen Sie es an zwei Wörtern vor, die nicht auf dem Blatt sind: „Mmmaus und Mmmond fangen gleich an. Mmmaus und Sssonne nicht.“ Lösen Sie dann das erste Paar gemeinsam: beide Wörter langsam sprechen, den ersten Laut lang ziehen, Haken oder Kreuz einkreisen.",
+      "stuck": "Sprechen Sie beide Wörter langsam und ziehen Sie den ersten Laut lang. Das Kind spricht nach und sagt nur den ersten Laut jedes Wortes. Klingen beide gleich, kreist es den Haken ein, sonst das Kreuz."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:tally-marks",
+     "type": "K-014",
+     "title": "Strichliste machen",
+     "instruction": "Zähle die Bilder. Male Zählstriche in das Kästchen.",
+     "core": "strichlisten-fruchte-k014",
+     "script": {
+      "say": "„Zählt die Bilder in jedem Kästchen. Für jedes Bild malt ihr einen Strich. Der fünfte Strich geht quer über die vier anderen.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Zeigen Sie die Zählstriche an einem Blatt Papier: vier Striche nebeneinander, der fünfte quer darüber. Lösen Sie das erste Kästchen gemeinsam: ein Bild antippen, einen Strich malen.",
+      "stuck": "Das Kind tippt ein Bild an, macht einen kleinen Punkt darauf und malt dann einen Strich. Erst dann kommt das nächste Bild. Zum Schluss zählt es die Striche nach."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "title": "Löse das Labyrinth und male den Strand aus",
+     "instruction": "Zeichne den Weg der Krabbe zur Sandburg und male den ganzen Weg aus. Male dann das Strandbild aus.",
+     "core": "labyrinth-raetsel-k413",
+     "hard": "labyrinth-raetsel-schwer-k413-13",
+     "easy": "labyrinth-raetsel-leicht-k413-2",
+     "script": {
+      "say": "„Zeichnet den Weg durch das Labyrinth und malt den ganzen Weg aus. Malt dann das Bild aus.“",
+      "first": "Lesen Sie die Aufgabe vor: Wer möchte wohin? Zeigen Sie am hochgehaltenen Blatt den Anfang des Weges. Die Kinder fahren zuerst mit dem Finger, dann mit dem Stift; erst danach malen sie das Bild aus.",
+      "stuck": "Das Kind fährt den Weg erst mit dem Finger. In einer Sackgasse geht es zurück zur letzten Abzweigung und probiert den anderen Weg."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-33",
+   "slug": "vertretung-vorschule-woche-33",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 33",
+   "metaTitle": "Vertretung Vorschule, Woche 33: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 33 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-429",
+     "title": "Ein Morgen in der Stadt",
+     "instruction": "Spure die gepunkteten Linien sorgfältig nach, auch die kleinen Einzelheiten.",
+     "core": "bilder-nachspuren-g1429-8",
+     "hard": "bilder-nachspuren-schwer-g1429-14",
+     "easy": "bilder-nachspuren-leicht-g1429-4",
+     "script": {
+      "say": "„Auf diesem Blatt ist ein Bild aus lauter Pünktchen. Fahrt die gepunkteten Linien mit dem Stift nach, ganz ruhig und genau. Dann seht ihr, was alles auf dem Bild ist.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Überschrift vor; sie sagt, was das Bild zeigt. Lassen Sie die Kinder erzählen, was sie schon erkennen. Zeigen Sie dann, wie man eine Linie ohne Hast nachfährt, und sagen Sie: Erst das Große, dann die kleinen Einzelheiten.",
+      "stuck": "Das Kind sucht sich zuerst ein großes Ding auf dem Bild und fährt nur dieses nach. Kleine Einzelheiten kommen zum Schluss. Wer abrutscht, setzt an derselben Stelle wieder an."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:take-away",
+     "type": "K-954",
+     "title": "Weg ist weg: Wie viele sind noch da?",
+     "instruction": "Hör die Bildgeschichte. Was durchgestrichen ist, ist weg. Zähle nur, was noch da ist, und kreise die Zahl ein.",
+     "core": "bilder-zaehlen-k954",
+     "hard": "bilder-zaehlen-schwer-k954-11",
+     "easy": "bilder-zaehlen-leicht-k954-6",
+     "script": {
+      "say": "„Ich lese euch zu jeder Reihe eine kleine Geschichte vor. Was durchgestrichen ist, ist weg. Zählt nur, was noch da ist, und kreist die Zahl ein.“",
+      "first": "Die Bildgeschichten zum Vorlesen und die Lösungen stehen im Kasten „Für die Lehrkraft“. Lesen Sie die erste Geschichte vor und zeigen Sie dabei auf die Reihe: Was durchgestrichen ist, ist weg. Zählen Sie gemeinsam nur die Bilder, die nicht durchgestrichen sind, und kreisen Sie die Zahl ein. Lesen Sie danach Geschichte für Geschichte vor und warten Sie, bis alle die Zahl eingekreist haben.",
+      "stuck": "Das Kind tippt nur die Bilder an, die nicht durchgestrichen sind, und zählt dabei laut. Zur Probe zählt es die durchgestrichenen dazu und kommt wieder auf alle."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-234",
+     "title": "Nach Silben sortieren",
+     "instruction": "Verbinde jedes Bild mit der Anzahl seiner Silben.",
+     "core": "laute-und-silben-k234",
+     "script": {
+      "say": "„Wir sprechen die Wörter zu den Bildern und klatschen dabei die Silben. Wie oft klatscht ihr bei jedem Wort? Verbindet das Bild mit dieser Zahl.“",
+      "first": "Benennen Sie zuerst alle Bilder gemeinsam, damit jedes Kind dasselbe Wort meint. Klatschen Sie zuerst zwei, drei Namen von Kindern der Gruppe vor: Jede Silbe ist ein Klatscher. Lösen Sie dann das erste Bild zusammen.",
+      "stuck": "Sprechen Sie das Wort langsam mit dem Kind und klatschen Sie gemeinsam. Das Kind zählt die Klatscher an den Fingern und sucht dann die Zahl."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-061",
+     "title": "Unterschiede entdecken",
+     "instruction": "Vergleiche die beiden Bilder. Kreise rechts ein, was sich verändert hat.",
+     "core": "visuelle-wahrnehmung-fruchte-k061",
+     "script": {
+      "say": "„Ihr seht zwei Bilder, die fast gleich sind. Im rechten Bild hat sich etwas verändert. Kreist rechts ein, was anders ist.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Zeigen Sie, wie man vergleicht: links eine Stelle anschauen, dann dieselbe Stelle rechts. Finden Sie den ersten Unterschied gemeinsam.",
+      "stuck": "Das Kind legt je einen Finger auf dieselbe Stelle im linken und im rechten Bild und wandert mit beiden Fingern gleichzeitig weiter. Wo es etwas anderes sieht, kreist es rechts ein."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-34",
+   "slug": "vertretung-vorschule-woche-34",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 34",
+   "metaTitle": "Vertretung Vorschule, Woche 34: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 34 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-640",
+     "title": "Zählen und schreiben: 11 bis 20",
+     "instruction": "Zähle alle Bilder. Schreibe auf, wie viele es zusammen sind.",
+     "core": "bilder-zaehlen-nachtisch-s-w-k640-3",
+     "hard": "bilder-zaehlen-schwer-tiere-sw-5-k640-4",
+     "easy": "bilder-zaehlen-leicht-camping-k640-3",
+     "script": {
+      "say": "„In jedem Feld sind mehr als zehn Bilder. Zählt alle Bilder genau. Schreibt auf, wie viele es zusammen sind.“",
+      "first": "Zählen Sie mit der Gruppe laut von 10 bis 20. Halten Sie dann das Blatt hoch, lesen Sie die Aufgabe vor und zählen Sie das erste Feld gemeinsam; jedes gezählte Bild bekommt einen Punkt. Schreiben Sie die Zahlen von 11 bis 20 groß auf ein Blatt Papier, damit die Kinder nachschauen können.",
+      "stuck": "Das Kind macht auf jedes gezählte Bild einen kleinen Punkt. Bei 10 macht es eine kurze Pause und zählt dann weiter. Die Zahl schreibt es vom Zahlenblatt ab."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:problem-and-solution",
+     "type": "K-942",
+     "title": "Was ist das Problem? Wie wird es gelöst?",
+     "instruction": "Hör die Geschichte. Was löst das Problem? Kreise es ein.",
+     "core": "bildergeschichten-k942",
+     "hard": "bildergeschichten-schwer-k942-11",
+     "easy": "bildergeschichten-leicht-k942-6",
+     "script": {
+      "say": "„Ich lese euch kleine Geschichten vor. In jeder Geschichte gibt es ein Problem. Kreist das Ding ein, mit dem das Problem gelöst wird.“",
+      "first": "Die Geschichten zum Vorlesen und die Lösungen stehen unten auf dem Blatt im Kasten „Für die Erwachsenen“. Lesen Sie die erste Geschichte vor und fragen Sie: „Was ist das Problem? Wie wird es gelöst?“ Lösen Sie die erste Reihe gemeinsam, dann lesen Sie Geschichte für Geschichte vor.",
+      "stuck": "Lesen Sie die Geschichte noch einmal vor. Fragen Sie: „Was hilft am Ende?“ Achtung: Auch andere Dinge aus der Reihe kommen manchmal vor, sie lösen das Problem aber nicht."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:scene-search",
+     "type": "K-371",
+     "title": "Geometrische Formen in der Umwelt",
+     "instruction": "Schau dir jedes Bild an und male die Form an, die es hat: den Kreis oder das Rechteck.",
+     "core": "geometrische-formen-k371",
+     "hard": "geometrische-formen-schwer-k371-8",
+     "easy": "geometrische-formen-leicht-k371-4",
+     "script": {
+      "say": "„Auf diesem Blatt seht ihr Dinge, die es überall gibt. Schaut, welche Form jedes Ding hat. Malt bei jedem Ding die passende Form an.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor; sie sagt, zwischen welchen Formen die Kinder wählen. Zeichnen Sie die Formen mit dem Finger in die Luft und sagen Sie ihre Namen. Lösen Sie das erste Bild gemeinsam: „Ist es rund oder hat es Ecken?“",
+      "stuck": "Das Kind fährt mit dem Finger am Rand des Dings entlang: Ist der Rand rund oder hat er Ecken? Dann fährt es die beiden Formen daneben nach und malt die an, die genauso aussieht."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shape-naming",
+     "type": "K-359",
+     "title": "Tangram: Dreiecke und Quadrate zählen",
+     "instruction": "Zähle die Dreiecke in jedem Bild und schreibe die Zahl ins erste Kästchen. Zähle dann die Quadrate fürs zweite.",
+     "core": "tangram-k359",
+     "script": {
+      "say": "„In jedem Bild sind Dreiecke und Quadrate versteckt. Zählt die Dreiecke und schreibt die Zahl in das erste Kästchen. Dann zählt ihr die Quadrate für das zweite Kästchen.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Zeigen Sie die kleinen Zeichen vor den Kästchen: ein Dreieck und ein Quadrat. Fahren Sie im ersten Bild ein Dreieck mit dem Finger nach und zählen Sie die Dreiecke gemeinsam. Ein Quadrat hat vier gleich lange Seiten und vier Ecken; andere Formen im Bild werden nicht gezählt.",
+      "stuck": "Das Kind macht in jedes gezählte Dreieck einen kleinen Punkt, damit es keines doppelt zählt. Danach macht es dasselbe mit den Quadraten, in einer anderen Farbe."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-35",
+   "slug": "vertretung-vorschule-woche-35",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 35",
+   "metaTitle": "Vertretung Vorschule, Woche 35: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 35 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "G1-430",
+     "title": "Bild und Wort",
+     "instruction": "Spure das Bild nach. Sag, wie es heißt. Spure dann das Wort darunter nach.",
+     "core": "bilder-nachspuren-g1430",
+     "hard": "bilder-nachspuren-schwer-g1430-12",
+     "easy": "bilder-nachspuren-leicht-g1430-2",
+     "script": {
+      "say": "„Auf diesem Blatt spurt ihr zuerst ein Bild nach. Sagt, wie es heißt. Dann spurt ihr das Wort darunter nach.“",
+      "first": "Halten Sie das Blatt hoch und lassen Sie die Kinder sagen, was das Bild zeigt. Spuren Sie gemeinsam ein Stück vom Bild nach, langsam und genau. Lesen Sie das Wort darunter vor, bevor es von links nach rechts nachgespurt wird.",
+      "stuck": "Das Kind fährt die Linie zuerst mit dem Finger nach, dann mit dem Stift. Beim Wort sprechen Sie das Wort langsam vor, während das Kind von links nach rechts spurt; es spricht leise mit."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:number-bonds-k",
+     "type": "K-243",
+     "title": "Zahlzerlegung bis 10",
+     "instruction": "Schau dir jede Zahlzerlegung an. Schreibe die fehlende Zahl in den gestrichelten Kreis.",
+     "core": "zahlzerlegung-k243",
+     "hard": "zahlzerlegung-schwer-k243-10",
+     "easy": "zahlzerlegung-leicht-k243-7",
+     "script": {
+      "say": "„Der Kreis oben ist das Ganze, die zwei Kreise darunter sind die Teile. Beide Teile zusammen sind so viel wie das Ganze. Eine Zahl fehlt: Findet sie und schreibt sie in den gestrichelten Kreis.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Lösen Sie die erste Zerlegung gemeinsam mit den Fingern: Zeigen Sie so viele Finger, wie das Ganze sagt. Klappen Sie so viele ein, wie der Teil sagt, der schon dasteht; die Finger, die noch stehen, sind der fehlende Teil. Schreiben Sie die Zahl gemeinsam in den gestrichelten Kreis.",
+      "stuck": "Das Kind zeigt das Ganze mit den Fingern und klappt so viele ein, wie der eine Teil sagt. Die Finger, die noch stehen, zählt es: Das ist der andere Teil. Fehlt das Ganze, zeigt es beide Teile mit den Fingern und zählt alle zusammen."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:story-sequencing",
+     "type": "K-379",
+     "title": "Bildergeschichte ordnen: Bilder nummerieren",
+     "instruction": "Schau genau, was sich verändert, und schreibe 1, 2, 3 und 4 in die Kästchen, damit jede Geschichte richtig geordnet ist.",
+     "core": "bildergeschichten-k379-4",
+     "hard": "bildergeschichten-schwer-k379-15",
+     "easy": "bildergeschichten-leicht-k379-10",
+     "script": {
+      "say": "„Auf diesem Blatt sind die Bilder einer Geschichte durcheinandergeraten. Schaut genau, was sich von Bild zu Bild verändert, und schreibt die Zahlen der Reihe nach in die Kästchen: 1 für das erste Bild, dann 2, 3 und so weiter.“",
+      "first": "Nehmen Sie die erste Geschichte gemeinsam. Fragen Sie: „Was passiert ganz am Anfang? Und was ist am Ende anders?“ Die Kinder schreiben zuerst die 1 in das Kästchen des Anfangsbildes und die letzte Zahl in das Kästchen des Schlussbildes, dann ordnen alle die Bilder dazwischen.",
+      "stuck": "Das Kind sucht zuerst das Bild, auf dem noch nichts passiert ist, und dann das Bild, auf dem alles fertig ist. Fragen Sie bei den übrigen Bildern: „Was muss vorher geschehen sein?“ Lassen Sie das Kind die Geschichte zum Schluss in der richtigen Reihenfolge erzählen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-078",
+     "title": "Formen-Zwillinge",
+     "instruction": "Jede Form hat einen Zwilling. Verbinde die Paare mit einer Linie.",
+     "core": "bilder-zuordnen-k078",
+     "script": {
+      "say": "„Jede Form hat auf dem Blatt einen Zwilling, der genauso aussieht. Sucht die beiden Zwillinge. Verbindet sie mit einer Linie.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Suchen Sie gemeinsam den Zwilling der ersten Form und ziehen Sie die Linie mit dem Finger am Blatt. Achten Sie auf Form, Größe und Farbe.",
+      "stuck": "Das Kind fährt die Form mit dem Finger nach: Ist sie rund oder hat sie Ecken, und wie viele? Dann sucht es eine Form, die genauso aussieht, in derselben Größe und Farbe. Formen, die schon verbunden sind, bekommen einen Haken."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-36",
+   "slug": "vertretung-vorschule-woche-36",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 36",
+   "metaTitle": "Vertretung Vorschule, Woche 36: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 36 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-429",
+     "title": "Ein Morgen in der Stadt",
+     "instruction": "Spure die gepunkteten Linien sorgfältig nach, auch die kleinen Einzelheiten.",
+     "core": "bilder-nachspuren-g1429-9",
+     "hard": "bilder-nachspuren-schwer-g1429-15",
+     "easy": "bilder-nachspuren-leicht-g1429-5",
+     "script": {
+      "say": "„Auf diesem Blatt ist ein Bild aus lauter Pünktchen. Fahrt die gepunkteten Linien mit dem Stift nach, ganz ruhig und genau. Dann seht ihr, was alles auf dem Bild ist.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Überschrift vor; sie sagt, was das Bild zeigt. Lassen Sie die Kinder erzählen, was sie schon erkennen. Zeigen Sie dann, wie man eine Linie ohne Hast nachfährt, und sagen Sie: Erst das Große, dann die kleinen Einzelheiten.",
+      "stuck": "Das Kind sucht sich zuerst ein großes Ding auf dem Bild und fährt nur dieses nach. Kleine Einzelheiten kommen zum Schluss. Wer abrutscht, setzt an derselben Stelle wieder an."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:spoken-written-words",
+     "type": "K-918",
+     "title": "Ein gesagtes Wort, ein geschriebenes Wort",
+     "instruction": "Kreise in jeder Reihe das Wort ein. Hör den Satz und male unter jedes Wort einen Punkt aus.",
+     "core": "buchstaben-erkennen-k918",
+     "hard": "buchstaben-erkennen-schwer-k918-11",
+     "easy": "buchstaben-erkennen-leicht-k918-6",
+     "script": {
+      "say": "„Oben steht in jeder Reihe ein Wort zwischen Buchstaben. Ein Wort hat mehrere Buchstaben: Kreist es ein. Unten lese ich Sätze vor, und ihr malt unter jedes Wort einen Punkt aus.“",
+      "first": "Die Sätze und die Lösungen stehen unten auf dem Blatt im Kasten „Für die Erwachsenen“. Zeigen Sie am hochgehaltenen Blatt die erste Reihe: einzelne Buchstaben und ein Wort aus mehreren Buchstaben. Lesen Sie unten den ersten Satz langsam vor und tippen Sie bei jedem Wort auf ein geschriebenes Wort; zwischen den Wörtern ist eine Lücke.",
+      "stuck": "Das Kind zählt die Zeichen in jedem Kästchen: ein Zeichen ist ein Buchstabe, mehrere zusammen sind ein Wort. Unten tippt es bei jedem Wort, das Sie sprechen, auf ein Wort im Satz. Ein langes Wort ist trotzdem nur ein Wort."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:scene-search",
+     "type": "K-371",
+     "title": "Geometrische Formen in der Umwelt",
+     "instruction": "Schau dir jedes Bild an und male die Form an, die es hat: den Kreis oder das Rechteck.",
+     "core": "geometrische-formen-k371-2",
+     "hard": "geometrische-formen-schwer-k371-9",
+     "easy": "geometrische-formen-leicht-k371-5",
+     "script": {
+      "say": "„Auf diesem Blatt seht ihr Dinge, die es überall gibt. Schaut, welche Form jedes Ding hat. Malt bei jedem Ding die passende Form an.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor; sie sagt, zwischen welchen Formen die Kinder wählen. Zeichnen Sie die Formen mit dem Finger in die Luft und sagen Sie ihre Namen. Lösen Sie das erste Bild gemeinsam: „Ist es rund oder hat es Ecken?“",
+      "stuck": "Das Kind fährt mit dem Finger am Rand des Dings entlang: Ist der Rand rund oder hat er Ecken? Dann fährt es die beiden Formen daneben nach und malt die an, die genauso aussieht."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "title": "Löse das Labyrinth und male die Wiese aus",
+     "instruction": "Zeichne den Weg der Krabbe zur Sandburg und male den ganzen Weg aus. Male dann das Strandbild aus.",
+     "core": "labyrinth-raetsel-k413-7",
+     "hard": "labyrinth-raetsel-schwer-k413-14",
+     "easy": "labyrinth-raetsel-leicht-k413-3",
+     "script": {
+      "say": "„Zeichnet den Weg durch das Labyrinth und malt den ganzen Weg aus. Malt dann das Bild aus.“",
+      "first": "Lesen Sie die Aufgabe vor: Wer möchte wohin? Zeigen Sie am hochgehaltenen Blatt den Anfang des Weges. Die Kinder fahren zuerst mit dem Finger, dann mit dem Stift; erst danach malen sie das Bild aus.",
+      "stuck": "Das Kind fährt den Weg erst mit dem Finger. In einer Sackgasse geht es zurück zur letzten Abzweigung und probiert den anderen Weg."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-37",
+   "slug": "vertretung-vorschule-woche-37",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 37",
+   "metaTitle": "Vertretung Vorschule, Woche 37: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 37 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "G1-430",
+     "title": "Bild und Wort",
+     "instruction": "Spure das Bild nach. Sag, wie es heißt. Spure dann das Wort darunter nach.",
+     "core": "bilder-nachspuren-g1430-7",
+     "hard": "bilder-nachspuren-schwer-g1430-13",
+     "easy": "bilder-nachspuren-leicht-g1430-3",
+     "script": {
+      "say": "„Auf diesem Blatt spurt ihr zuerst ein Bild nach. Sagt, wie es heißt. Dann spurt ihr das Wort darunter nach.“",
+      "first": "Halten Sie das Blatt hoch und lassen Sie die Kinder sagen, was das Bild zeigt. Spuren Sie gemeinsam ein Stück vom Bild nach, langsam und genau. Lesen Sie das Wort darunter vor, bevor es von links nach rechts nachgespurt wird.",
+      "stuck": "Das Kind fährt die Linie zuerst mit dem Finger nach, dann mit dem Stift. Beim Wort sprechen Sie das Wort langsam vor, während das Kind von links nach rechts spurt; es spricht leise mit."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:patterns",
+     "type": "K-050",
+     "title": "Groß-Klein-Muster",
+     "instruction": "Schau dir das Muster an. Kreise ein, was als Nächstes kommt.",
+     "core": "muster-fortsetzen-formen-k050",
+     "script": {
+      "say": "„In jeder Reihe wechseln sich große und kleine Bilder ab. Am Ende fehlt ein Bild. Überlegt, was als Nächstes kommt: welches Bild und welche Größe. Kreist es ein.“",
+      "first": "Sprechen Sie die erste Reihe im Chor: „groß, klein, groß, klein“ und dazu, was das Bild zeigt. Am Fragezeichen fragen Sie: „Was kommt jetzt, und groß oder klein?“ Achten Sie darauf, dass unten oft dasselbe Bild in zwei Größen steht.",
+      "stuck": "Das Kind sagt die Reihe auf und benennt dabei nur die Größe: „groß, klein, …“. Dann weiß es, welche Größe fehlt, und sucht das passende Bild in dieser Größe."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:beginning-sounds",
+     "type": "K-228",
+     "title": "Nach Anlaut sortieren",
+     "instruction": "Verbinde jedes Bild mit dem Buchstaben, mit dem es beginnt.",
+     "core": "anlaute-k228",
+     "script": {
+      "say": "„Oben sind Bilder, unten stehen Buchstaben. Sagt, wie jedes Bild heißt, und hört, mit welchem Laut es anfängt. Verbindet das Bild mit dem Buchstaben für diesen Laut.“",
+      "first": "Benennen Sie zuerst alle Bilder gemeinsam; gibt es für ein Bild zwei Wörter, nehmen Sie das, dessen Anfang unten steht. Zeigen Sie dann auf jeden Buchstaben unten und sprechen Sie seinen Laut so, wie man ihn im Wort hört, nicht den Buchstabennamen. Lösen Sie das erste Bild gemeinsam: Wort langsam sprechen, ersten Laut lang ziehen, Buchstaben suchen, Linie ziehen.",
+      "stuck": "Sprechen Sie das Wort langsam und ziehen Sie den ersten Laut lang. Sprechen Sie danach die Laute der Buchstaben unten nacheinander; das Kind sagt, welcher genauso klingt. Bilder, die schon verbunden sind, bekommen einen Haken."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-062",
+     "title": "Zwillinge suchen",
+     "instruction": "Zwei Bilder sind genau gleich. Finde sie und kreise beide ein.",
+     "core": "visuelle-wahrnehmung-fahrzeuge-k062",
+     "script": {
+      "say": "„In jedem Feld sehen sich die Bilder ähnlich. Aber nur zwei sind genau gleich. Findet die beiden und kreist sie ein.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Vergleichen Sie im ersten Feld gemeinsam zwei Bilder: „Ist alles gleich? Die Form, die Farbe, die kleinen Dinge?“ So lange, bis die beiden gleichen gefunden sind.",
+      "stuck": "Das Kind vergleicht immer nur zwei Bilder miteinander, Stück für Stück. Wenn es einen Unterschied findet, nimmt es das nächste Bild. Erst bei zwei ganz gleichen Bildern wird eingekreist."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-38",
+   "slug": "vertretung-vorschule-woche-38",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 38",
+   "metaTitle": "Vertretung Vorschule, Woche 38: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 38 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-019",
+     "title": "Fehlende Zahlen bis 10",
+     "instruction": "Zähle den Zahlenstreifen entlang. Schreibe jede fehlende Zahl auf.",
+     "core": "hundertertafel-sport-sw-2-k019-2",
+     "hard": "hundertertafel-schwer-kleidung-sw-k019-4",
+     "easy": "hundertertafel-leicht-tiere-k019-3",
+     "script": {
+      "say": "„Auf jedem Zahlenstreifen fehlen Zahlen. Zählt den Streifen von vorne entlang und schreibt jede fehlende Zahl in ihr leeres Feld.“",
+      "first": "Zählen Sie mit den Kindern laut bis zu der Zahl, mit der die Streifen enden. Lesen Sie den ersten Streifen gemeinsam von vorne und halten Sie an der ersten Lücke an: „Welche Zahl kommt hier? Welche kommt davor, welche danach?“ Die Kinder schreiben sie in das leere Feld.",
+      "stuck": "Das Kind zählt laut von der ersten Zahl des Streifens an und tippt dabei jedes Feld an. Wo es auf ein leeres Feld tippt, schreibt es die Zahl hinein, die es gerade gesagt hat."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:letter-identification",
+     "type": "K-229",
+     "title": "Finde den Buchstaben",
+     "instruction": "Kreise jeden Buchstaben ein, der zu dem im Kästchen passt.",
+     "core": "buchstaben-erkennen-k229",
+     "script": {
+      "say": "„Oben steht ein Buchstabe, einmal klein und einmal groß. Darunter sind viele Buchstaben. Sucht jeden, der derselbe Buchstabe ist, und kreist ihn ein.“",
+      "first": "Nennen Sie den Buchstaben oben auf dem Blatt und seinen Laut, und zeigen Sie ihn klein und groß. Gehen Sie die erste Reihe darunter gemeinsam durch: „Ist das derselbe Buchstabe?“ Achten Sie auf Buchstaben, die sich ähnlich sehen, wie b und d oder a und ä.",
+      "stuck": "Das Kind fährt den Buchstaben oben mit dem Finger nach und vergleicht dann jeden Buchstaben darunter einzeln damit, Reihe für Reihe. Ein Blatt Papier unter der Reihe hilft, in der Zeile zu bleiben."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:take-away",
+     "type": "K-954",
+     "title": "Weg ist weg: Wie viele sind noch da?",
+     "instruction": "Hör die Bildgeschichte. Was durchgestrichen ist, ist weg. Zähle nur, was noch da ist, und kreise die Zahl ein.",
+     "core": "bilder-zaehlen-k954-2",
+     "hard": "bilder-zaehlen-schwer-k954-12",
+     "easy": "bilder-zaehlen-leicht-k954-7",
+     "script": {
+      "say": "„Ich lese euch zu jeder Reihe eine kleine Geschichte vor. Was durchgestrichen ist, ist weg. Zählt nur, was noch da ist, und kreist die Zahl ein.“",
+      "first": "Die Bildgeschichten zum Vorlesen und die Lösungen stehen im Kasten „Für die Lehrkraft“. Lesen Sie die erste Geschichte vor und zeigen Sie dabei auf die Reihe: Was durchgestrichen ist, ist weg. Zählen Sie gemeinsam nur die Bilder, die nicht durchgestrichen sind, und kreisen Sie die Zahl ein. Lesen Sie danach Geschichte für Geschichte vor und warten Sie, bis alle die Zahl eingekreist haben.",
+      "stuck": "Das Kind tippt nur die Bilder an, die nicht durchgestrichen sind, und zählt dabei laut. Zur Probe zählt es die durchgestrichenen dazu und kommt wieder auf alle."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-242",
+     "title": "Durch das Labyrinth",
+     "instruction": "Starte oben. Zeichne einen Weg durch das Labyrinth bis zum Ziel unten.",
+     "core": "labyrinthe-fruchte-k242",
+     "script": {
+      "say": "„Das ist ein Labyrinth. Ihr startet oben und sucht einen Weg bis zum Ziel unten. Erst mit dem Finger, dann mit dem Stift.“",
+      "first": "Halten Sie das Blatt hoch und zeigen Sie den Start oben und das Ziel unten. Fahren Sie das erste Stück des Weges mit dem Finger vor. Sagen Sie: Der Stift geht nicht über die Wände; wer in eine Sackgasse kommt, geht zurück und probiert den anderen Weg.",
+      "stuck": "Das Kind sucht den Weg rückwärts: vom Ziel unten zurück nach oben. Erst wenn der Finger den ganzen Weg gefunden hat, wird gezeichnet. Ein falscher Strich darf durchgestrichen werden."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-39",
+   "slug": "vertretung-vorschule-woche-39",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 39,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 39",
+   "metaTitle": "Vertretung Vorschule, Woche 39: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 39 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-429",
+     "title": "Ein Morgen in der Stadt",
+     "instruction": "Spure die gepunkteten Linien sorgfältig nach, auch die kleinen Einzelheiten.",
+     "core": "bilder-nachspuren-g1429-10",
+     "hard": "bilder-nachspuren-schwer-g1429-16",
+     "easy": "bilder-nachspuren-leicht-g1429-6",
+     "script": {
+      "say": "„Auf diesem Blatt ist ein Bild aus lauter Pünktchen. Fahrt die gepunkteten Linien mit dem Stift nach, ganz ruhig und genau. Dann seht ihr, was alles auf dem Bild ist.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Überschrift vor; sie sagt, was das Bild zeigt. Lassen Sie die Kinder erzählen, was sie schon erkennen. Zeigen Sie dann, wie man eine Linie ohne Hast nachfährt, und sagen Sie: Erst das Große, dann die kleinen Einzelheiten.",
+      "stuck": "Das Kind sucht sich zuerst ein großes Ding auf dem Bild und fährt nur dieses nach. Kleine Einzelheiten kommen zum Schluss. Wer abrutscht, setzt an derselben Stelle wieder an."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:compare-size-extremes",
+     "type": "K-037",
+     "title": "Lang und kurz",
+     "instruction": "Kreise in jeder Reihe das LÄNGSTE Bild ein.",
+     "core": "groessen-vergleichen-formen-k037",
+     "script": {
+      "say": "„Schaut euch jede Reihe genau an. Welches Bild ist das längste? Kreist in jeder Reihe genau ein Bild ein.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Zeigen Sie mit zwei Stiften, was „länger“ heißt: Legen Sie sie nebeneinander, an einem Ende genau gleich. Vergleichen Sie dann in der ersten Reihe gemeinsam, bis das längste Bild gefunden ist.",
+      "stuck": "Das Kind vergleicht immer nur zwei Bilder: Es legt den Finger auf das längere und vergleicht es mit dem nächsten. Der Finger bleibt immer auf dem längeren, bis die Reihe zu Ende ist."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:listen-and-follow-directions",
+     "type": "K-933",
+     "title": "Mal-Diktat: Hör zu und male",
+     "instruction": "Hör genau zu: In jedem Auftrag stecken zwei Dinge. Male an, was du hörst.",
+     "core": "lese-mal-blaetter-k933-2",
+     "easy": "lese-mal-blaetter-leicht-k933-7",
+     "script": {
+      "say": "„Heute ist Mal-Diktat. Ich sage euch, was ihr malen sollt. Hört gut zu: In jedem Auftrag stecken zwei Dinge.“",
+      "first": "Legen Sie Buntstifte in allen Farben bereit. Die Aufträge zum Vorlesen stehen unten auf dem Blatt im Kasten „Für die Erwachsenen“. Lesen Sie jeden Auftrag einmal langsam vor und wiederholen Sie ihn höchstens einmal. Vergleichen Sie zum Schluss gemeinsam mit dem Diktat.",
+      "stuck": "Lesen Sie den Auftrag noch einmal vor. Das Kind sagt ihn mit eigenen Worten nach und zeigt an zwei Fingern: Was ist das erste Ding, was ist das zweite? Dann malt es eins nach dem anderen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-062",
+     "title": "Zwillinge suchen",
+     "instruction": "Zwei Bilder sind genau gleich. Finde sie und kreise beide ein.",
+     "core": "visuelle-wahrnehmung-spielzeug-k062",
+     "script": {
+      "say": "„In jedem Feld sehen sich die Bilder ähnlich. Aber nur zwei sind genau gleich. Findet die beiden und kreist sie ein.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Vergleichen Sie im ersten Feld gemeinsam zwei Bilder: „Ist alles gleich? Die Form, die Farbe, die kleinen Dinge?“ So lange, bis die beiden gleichen gefunden sind.",
+      "stuck": "Das Kind vergleicht immer nur zwei Bilder miteinander, Stück für Stück. Wenn es einen Unterschied findet, nimmt es das nächste Bild. Erst bei zwei ganz gleichen Bildern wird eingekreist."
+     }
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-40",
+   "slug": "vertretung-vorschule-woche-40",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 40,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 40",
+   "metaTitle": "Vertretung Vorschule, Woche 40: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 40 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "G1-430",
+     "title": "Bild und Wort",
+     "instruction": "Spure das Bild nach. Sag, wie es heißt. Spure dann das Wort darunter nach.",
+     "core": "bilder-nachspuren-g1430-8",
+     "hard": "bilder-nachspuren-schwer-g1430-14",
+     "easy": "bilder-nachspuren-leicht-g1430-4",
+     "script": {
+      "say": "„Auf diesem Blatt spurt ihr zuerst ein Bild nach. Sagt, wie es heißt. Dann spurt ihr das Wort darunter nach.“",
+      "first": "Halten Sie das Blatt hoch und lassen Sie die Kinder sagen, was das Bild zeigt. Spuren Sie gemeinsam ein Stück vom Bild nach, langsam und genau. Lesen Sie das Wort darunter vor, bevor es von links nach rechts nachgespurt wird.",
+      "stuck": "Das Kind fährt die Linie zuerst mit dem Finger nach, dann mit dem Stift. Beim Wort sprechen Sie das Wort langsam vor, während das Kind von links nach rechts spurt; es spricht leise mit."
+     }
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:pictures-and-text",
+     "type": "K-946",
+     "title": "Bilder, die etwas erklären: Blume und Baum",
+     "instruction": "Fahr den Pfeil mit dem Finger nach. Kreise die richtige Nummer ein.",
+     "core": "teile-der-pflanze-k946",
+     "hard": "teile-der-pflanze-schwer-k946-11",
+     "easy": "teile-der-pflanze-leicht-k946-6",
+     "script": {
+      "say": "„Euer Bild erklärt, woraus etwas besteht. Pfeile mit Nummern zeigen auf die Teile. Hört die Frage und sucht mit dem Finger am Pfeil den richtigen Teil.“",
+      "first": "Die Fragen zum Vorlesen und die Lösungen stehen unten auf dem Blatt im Kasten „Für die Erwachsenen“. Schauen Sie das Bild gemeinsam an und benennen Sie die Teile. Lesen Sie die Aufgabe auf dem Blatt vor; sie sagt, ob die Kinder die Nummer einkreisen oder den Teil anmalen. Lösen Sie die erste Frage gemeinsam und fahren Sie den Pfeil mit dem Finger nach.",
+      "stuck": "Das Kind zeigt zuerst auf den Teil, nach dem gefragt wird. Dann fährt es mit dem Finger rückwärts den Pfeil entlang bis zur Nummer."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:order-by-size",
+     "type": "K-034",
+     "title": "Vom Kleinsten zum Größten",
+     "instruction": "Nummeriere die Bilder von 1 (am kleinsten) bis 5 (am größten).",
+     "core": "groessen-vergleichen-fruchte-k034",
+     "script": {
+      "say": "„In jeder Reihe sind fünf Bilder durcheinander. Sucht zuerst das kleinste und schreibt eine 1 darunter. Dann kommt das nächstgrößere mit der 2, bis zum größten mit der 5.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Zählen Sie gemeinsam an den Fingern bis 5. Lösen Sie die erste Reihe zusammen: „Welches ist das kleinste? Das bekommt die 1.“ So geht es weiter bis zur 5.",
+      "stuck": "Das Kind sucht immer nur das kleinste Bild, das noch keine Zahl hat, und schreibt die nächste Zahl darunter. Bei zwei fast gleich großen Bildern legt es den Finger auf beide und vergleicht genau."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:compose-shapes",
+     "type": "K-358",
+     "title": "Einfache Tangram-Figuren aus 2 und 3 Teilen: Linien zeichnen",
+     "instruction": "Schau dir die Teile über jeder Form an. Zeichne die Linien in die Form, wo diese Teile aneinanderstoßen.",
+     "core": "tangram-k358",
+     "script": {
+      "say": "„Über jeder Form seht ihr die Teile, aus denen sie gelegt ist. Wo liegen die Teile in der Form? Zeichnet die Linien ein, wo zwei Teile aneinanderstoßen.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Zeigen Sie bei der ersten Form die Teile darüber und fragen Sie: „Wo könnte dieses Teil in der Form liegen?“ Fahren Sie die Kante, an der zwei Teile aneinanderstoßen, mit dem Finger vor; dann zeichnen alle diese Linie ein.",
+      "stuck": "Das Kind sucht zuerst das größte Teil und zeigt mit dem Finger, wo es in der Form liegt: Seine Ecken passen in Ecken der Form. Dann zeichnet es die Kante dieses Teils ein. Was übrig bleibt, ist das nächste Teil."
+     }
+    }
+   ]
   }
  ]
 }

@@ -41,7 +41,7 @@ const OUT = path.join(REPO, 'frontend', 'content', 'sub-plans', 'defs', 'de.json
 const PLAN_ONLY = process.argv.includes('--plan');
 const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 
-const SUBJECTS = { math: { id: 'm', word: 'Mathe', slug: 'mathe' }, literacy: { id: 'd', word: 'Deutsch', slug: 'deutsch' }, sachunterricht: { id: 's', word: 'Sachunterricht', slug: 'sachunterricht' } };
+const SUBJECTS = { math: { id: 'm', word: 'Mathe', slug: 'mathe' }, literacy: { id: 'd', word: 'Deutsch', slug: 'deutsch' }, sachunterricht: { id: 's', word: 'Sachunterricht', slug: 'sachunterricht' }, vorschule: { id: 'v', word: 'Vorschule', slug: 'vorschule' } };
 // [kinds the phase may take, main phase?, minutes]
 const SLOTS = {
   math: [['morning', false, 10], ['math', true, 15], ['numbers|problems', false, 10], ['closing', false, 10]],
@@ -49,6 +49,10 @@ const SLOTS = {
   // Sachunterricht (Stage F, 2026-12-08): the main page and the second page are one of nature and technology
   // (science) and one of people, living together, health and the way to school (social)
   sachunterricht: [['morning', false, 10], ['science|social', true, 15], ['social|science', false, 10], ['closing', false, 10]],
+  // Vorschule (2026-12-17): ONE lesson a week for the Vorschulgruppe of a Kita, Mathe and Sprache together (a Kita does not
+  // split its Vorschule work into subjects): a warm-up, the main page (Mathe in odd weeks, Sprache in even weeks), a page of
+  // the other area, a closing page; the circle and the movement between pages are in the script
+  vorschule: [['morning', false, 10], ['math|sprache', true, 15], ['sprache|math', false, 10], ['closing', false, 10]],
 };
 const POOLS = require('./de-weeks-pools.js');
 
@@ -126,7 +130,7 @@ const TYPES_TAKEN = new Set(), POINTS_TAKEN = new Set(), REUSE = Number((process
 // Mathe and Deutsch of every Klasse first, Sachunterricht after them (Stage F, 2026-12-08): the Sachunterricht lessons
 // stand at the end of the file, so the Mathe and Deutsch lessons get the same pages as before they existed; the pages
 // handed out and the phase counts stay one per Klasse across the three subjects
-const ORDER = [['1', 'math'], ['1', 'literacy'], ['2', 'math'], ['2', 'literacy'], ['3', 'math'], ['3', 'literacy'], ['1', 'sachunterricht'], ['2', 'sachunterricht'], ['3', 'sachunterricht']];
+const ORDER = [['1', 'math'], ['1', 'literacy'], ['2', 'math'], ['2', 'literacy'], ['3', 'math'], ['3', 'literacy'], ['1', 'sachunterricht'], ['2', 'sachunterricht'], ['3', 'sachunterricht'], ['K', 'vorschule']];
 const KLASSE = new Map();
 for (const [grade, subject] of ORDER) {
   if (!KLASSE.has(grade)) {
@@ -139,7 +143,9 @@ for (const [grade, subject] of ORDER) {
     const S = SUBJECTS[subject];
     // one lesson for every SCHOOL week: a German school year has at most 40 (2026-12-17: the Sachunterricht plans hold the
     // units of three Länder curricula, up to 110 weeks of lessons, from which a teacher chooses; a year has no week 41)
-    const N = Math.min(40, unitsFile.plans.find((p) => p.id === 'plan-' + grade + '-' + subject).weeks);
+    // Vorschule: the weeks of the longer of its two plans (Mathe, Sprache)
+    const planOfWeeks = (s) => unitsFile.plans.find((p) => p.id === 'plan-' + grade.toLowerCase() + '-' + s).weeks;
+    const N = Math.min(40, subject === 'vorschule' ? Math.max(planOfWeeks('math'), planOfWeeks('literacy')) : planOfWeeks(subject));
     const pool = parsePool(grade, subject);
     const R = (report[grade + ' ' + subject] = { days: 0, points: new Set(), types: new Set(), ranOut: new Set(), fresh: 0 });
     for (const e of pool) {
@@ -160,10 +166,10 @@ for (const [grade, subject] of ORDER) {
       const today = new Set(), todayTypes = [], todayKinds = new Set(), blocks = [];
       // a re-run keeps the type each slot had in the lessons already reviewed (defs/de.json before this run) wherever
       // that type is still allowed, so a pool change moves only the slots it touches (--fresh: choose every slot anew)
-      const was = (before.get(S.id + grade + '-woche-' + w) || { blocks: [] }).blocks;
+      const was = (before.get(S.id + grade.toLowerCase() + '-woche-' + w) || { blocks: [] }).blocks;
       for (const [kinds, main, minutes] of SLOTS[subject]) {
         const keep = KEEP ? (was[blocks.length] || {}).type : null;
-        const allowedKinds = kinds.split('|');
+        const allowedKinds = subject === 'vorschule' && main ? [w % 2 ? 'math' : 'sprache'] : kinds.split('|');
         let best = null;
         for (const e of pool) {
           if (!allowedKinds.includes(e.kind) || todayKinds.has(e.kind)) continue;
@@ -181,7 +187,7 @@ for (const [grade, subject] of ORDER) {
           const gap = lastUse.has(e.point) ? w - lastUse.get(e.point) : 99;
           // Sachunterricht: the school year in which a German plan teaches the point (a Kindergarten point of the US
           // catalogue that the Klasse 1 plan teaches is Klasse 1 content here)
-          const taughtIn = subject === 'sachunterricht' ? ((weeksOf.get(e.point) || {}).grade || points.get(e.point).grade) : points.get(e.point).grade;
+          const taughtIn = subject === 'sachunterricht' || subject === 'vorschule' ? ((weeksOf.get(e.point) || {}).grade || points.get(e.point).grade) : points.get(e.point).grade;
           const fresh = w - f <= 3 && taughtIn === grade && !(taughtIn === '1' && f === 1);
           // a type that already has its script (in any Klasse) comes before a new one: fewer scripts, each read from its pages
           const score = (main ? (fresh ? 200 : 0) : (fresh ? 8 : 0)) + Math.min(gap, 14) * 3 + (lastUse.has(e.point) ? 0 : 6) + ((TYPES_TAKEN.has(e.type) ? REUSE : 0) + (POINTS_TAKEN.has(e.point) ? REUSE : 0)) * (main ? 1 : 2) - e.order * 0.01 + (keep && keep === e.type ? 10000 : 0)
@@ -207,7 +213,17 @@ for (const [grade, subject] of ORDER) {
       }
       prev = today;
       R.days++;
-      const id = S.id + grade + '-woche-' + w;
+      const id = S.id + grade.toLowerCase() + '-woche-' + w;
+      if (subject === 'vorschule') {
+        weekPacks.push({
+          id, slug: 'vertretung-vorschule-woche-' + w, status: (before.get(id) || {}).status || 'pilot', grade, position: 'week', week: w, form: 'lesson', subject,
+          title: 'Vertretung in der Vorschulgruppe: Woche ' + w,
+          metaTitle: 'Vertretung Vorschule, Woche ' + w + ': Wiederholung',
+          metaDescription: 'Vertretung für die Vorschulgruppe in Woche ' + w + ' des Kita-Jahres: ' + blocks.length + ' Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.',
+          blocks,
+        });
+        continue;
+      }
       weekPacks.push({
         id, slug: 'vertretungsstunde-' + S.slug + '-klasse-' + grade + '-woche-' + w, status: (before.get(id) || {}).status || 'live', grade, position: 'week', week: w, form: 'lesson', subject,
         title: 'Vertretungsstunde ' + S.word + ' Klasse ' + grade + ': Woche ' + w,

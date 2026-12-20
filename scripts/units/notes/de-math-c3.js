@@ -274,7 +274,7 @@ module.exports = {
     },
     '3:two-step-word-problems#teach-two-step-word-problems': {
       title: 'Sachaufgaben mit zwei Schritten',
-      objective: 'Die Kinder lösen Sachaufgaben, die zwei Rechenschritte brauchen: plus und minus bis 1000 und Aufgaben mit Mal und Geteilt. Sie rechnen zuerst den ersten Schritt, dann den zweiten, und schreiben das Ergebnis.',
+      objective: 'Die Kinder lösen Sachaufgaben, die zwei Rechenschritte brauchen: plus und minus bis 1000 und Aufgaben mit Mal und Geteilt.',
       routine: 'Geschichte in zwei Bildern: Du erzählst: „Im Laden sind 480 Ballons. Ein Lastwagen bringt 310 dazu. Dann verkauft der Laden 200.“ Zwei Kinder malen an die Tafel je ein Bild: was zuerst passiert, was danach. Die Klasse schreibt unter jedes Bild eine Rechnung, das Ergebnis des ersten Bildes wandert als Startzahl ins zweite. Dann fragst du: „Was wissen wir nach dem ersten Schritt?“',
       note: {
         mistake: 'Die Kinder rechnen nur einen Schritt und schreiben dieses Zwischenergebnis als Antwort. Andere nehmen im zweiten Schritt wieder die Startzahl statt des Zwischenergebnisses. Bei Mal und Geteilt verwechseln sie die Reihenfolge: Sie teilen, bevor sie zusammengezählt haben.',
@@ -406,7 +406,7 @@ module.exports = {
     '1:measure-length-units#teach-measure-length-units': {
       title: 'Kästchen für Kästchen: Längen messen und ordnen',
       objective: 'Die Kinder messen die Länge eines Bildes mit den Kästchen, auf denen es liegt, sagen die Zahl und ordnen drei Dinge vom kürzesten zum längsten.',
-      routine: 'Mess-Straße auf dem Boden: Ihr legt mit gleich großen Teppichfliesen oder Bierdeckeln eine Reihe. Darauf legt ein Kind ein Spielzeugauto, einen Holzzug und ein Seil, jedes am Anfang der Reihe. Die Kinder zählen, wie viele Fliesen jedes Ding bedeckt. Dann stellen sich drei Kinder mit den Dingen der Länge nach auf: kurz, länger, am längsten.',
+      routine: 'Mess-Straße auf dem Boden: eine Reihe aus gleich großen Bierdeckeln. Darauf legt ein Kind ein Spielzeugauto, einen Holzzug und ein Seil, jedes am Anfang der Reihe. Die Kinder zählen, wie viele Fliesen jedes Ding bedeckt. Dann ordnen sie die drei Dinge: kurz, länger, am längsten.',
       note: {
         mistake: 'Die Kinder schauen, welches Ding im echten Leben größer ist (ein Flugzeug ist größer als ein Auto), statt die Kästchen auf dem Blatt zu zählen. Beim Ordnen geben sie dem längsten die 1. Manche zählen auch das Kästchen mit, in dem das Bild nur ein bisschen hineinragt.',
         words: 'Sag: „Wir messen das Bild, nicht das echte Ding.“ Frag: „Wie viele Kästchen liegen unter dem Bild? Tipp jedes einmal an.“ Beim Ordnen: „Die 1 bekommt das kürzeste, die 3 das längste.“ Du liest die Aufgabe vor.',

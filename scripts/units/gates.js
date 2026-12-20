@@ -62,9 +62,13 @@ const ONE_LANGUAGE_SUBJECT = { subject_sachunterricht: 'de' };
 const CHOICE_KEYS = ['hubChoicePlanLink', 'choicePlanEyebrow', 'choicePlanLead', 'choicePlanHonest', 'choicePlanTableTitle'];
 const NEEDED_KEYS = { planHonestOver: (plans) => plans.some((p) => !p.choice && p.subject !== 'theme' && p.weeks > 40) };
 for (const k of CHOICE_KEYS) NEEDED_KEYS[k] = (plans) => plans.some((p) => p.choice);
+// (2026-12-17) a language with a preschool THEME plan needs the theme strings (German had none: its guides stopped at
+// themeWeekDay and its theme pages would have shown empty strand labels)
+const THEME_KEYS = ['subject_theme', 'strand_literacy', 'strand_math', 'strand_science', 'strand_motor', 'weekdays', 'themeWeekTitle', 'themeWeekDay', 'pageOpen', 'noteCheck', 'themeUnitEnd', 'checklistBtn', 'guideChecklist', 'guideChecklistLead', 'themePlanLead', 'themePlanHonest', 'insidePagesTheme', 'themeTeacherLead'];
+for (const k of THEME_KEYS) NEEDED_KEYS[k] = (plans) => plans.some((p) => p.subject === 'theme');
 // the sub-plan strings of the week days and the sub binder pages (Part 5.4), which exist in English only so far
 // (2026-12-14: the versions of a day, ver…, and the preschool theme days, pk…, block_circle … position_theme)
-const SUB_ENGLISH_FIRST = /^(week[A-Z]|hubWeek|binder[A-Z]|block_social$|ver[A-Z]|pk[A-Z]|block_(circle|story|table|movement|art|calm)$|position_theme$)/;
+const SUB_ENGLISH_FIRST = /^(week[A-Z]|hubWeek|binder[A-Z]|block_(social|sprache)$|ver[A-Z]|pk[A-Z]|block_(circle|story|table|movement|art|calm)$|position_theme$)/;
 // words by which a plan would claim to fill the school year (a plan of ours fills some weeks of it)
 const WHOLE_YEAR = { en: /(?<!not a )\b(whole|full|entire|complete)[- ](school[- ])?year\b|\byear[- ]long\b|\b(36|40) weeks\b/i,
   de: /(?<!kein )(?<!keinem )\b(ganze[sn]?|gesamte[sn]?|komplette[sn]?|volle[sn]?) (Schul)?jahr\b|\bfürs ganze Jahr\b|\b(36|38|40) Wochen\b/i,
@@ -308,7 +312,7 @@ function run(d) {
       if (!ui) { if ((name === 'units/ui' ? L.units : L.packs).length) fail('P6', l + ': no ' + name + ' file'); continue; }
       if (name === 'units/ui') for (const [k, needed] of Object.entries(NEEDED_KEYS)) if (needed(L.plans || []) && !ui[k]) fail('P6', l + ' units/ui: its plans need "' + k + '"');
       for (const [k, v] of Object.entries(ui)) { if (typeof v !== 'string' || !v.trim()) fail('P6', l + ' ' + name + ': "' + k + '" is empty'); else if (FREE[l].test(v)) fail('P5', l + ' ' + name + ': "' + k + '" says free'); }
-      if (base && l !== 'en') { const keys = (o) => Object.keys(o).filter((k) => !ENGLISH_FIRST.has(k) && !(name === 'units/ui' && ONE_LANGUAGE_SUBJECT[k] === l) && !(name === 'units/ui' && NEEDED_KEYS[k]) && !(name === 'sub-plans/ui' && SUB_ENGLISH_FIRST.test(k))).sort().join('|'); const a = keys(base), b = keys(ui); if (a !== b) fail('P6', l + ' ' + name + ': its keys are not the keys of the English file'); }
+      if (base && l !== 'en') { const keys = (o) => Object.keys(o).filter((k) => !ENGLISH_FIRST.has(k) && !(name === 'units/ui' && ONE_LANGUAGE_SUBJECT[k] === l) && !(name === 'units/ui' && NEEDED_KEYS[k]) && !(name === 'units/ui' && /^(hubChoicePlanLink|choicePlan[A-Za-z]+|planHonestOver)_(P|K|[1-3])$/.test(k)) && !(name === 'sub-plans/ui' && /_K$/.test(k) && l === 'de') && !(name === 'sub-plans/ui' && SUB_ENGLISH_FIRST.test(k))).sort().join('|'); const a = keys(base), b = keys(ui); if (a !== b) fail('P6', l + ' ' + name + ': its keys are not the keys of the English file'); }
     }
   }
   return fails;

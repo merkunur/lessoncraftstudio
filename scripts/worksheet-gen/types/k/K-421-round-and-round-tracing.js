@@ -12,3 +12,5 @@ module.exports = {
   difficulty: { 1: D, 2: D, 3: D },
   i18n: { en: { title: "Tracing for Toddlers and Preschoolers: Round Pictures", instruction: "Start at each dot and trace round and round, like the letter o.", printTitle: "Round and Round" } },
 };
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-421'));

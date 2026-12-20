@@ -90,6 +90,7 @@
  "tpWrPointRef": "S{n}",
  "tpWrGridKey": "Schreibkriterien, je 0 bis 2 Punkte: {list}.",
  "yearCheckTitle": "{subject} {grade}, {time}",
+ "yearGrade_K": "Vorschule",
  "yearGrade_1": "Klasse 1",
  "yearGrade_2": "Klasse 2",
  "yearGrade_3": "Klasse 3",
@@ -122,9 +123,11 @@
  "yearHubTitle": "Lernstand im Schuljahr",
  "yearHubLead": "Für jede Klasse und jedes Fach eine Lernkontrolle für den Anfang, die Mitte und das Ende des Schuljahres, zusammengestellt aus den Stunden der Einheiten des Jahres.",
  "yearHubLink": "{subject} {grade}: Lernstand am Anfang, in der Mitte und am Ende des Schuljahres",
+ "yearMeta_K_math": "Lernstand Mathe Vorschule zum Ausdrucken, für Anfang, Mitte und Ende des Vorschuljahres: Mengen, Zählen bis 10, Formen und Lagewörter.",
  "yearMeta_1_math": "Lernstand Mathe Klasse 1 zum Ausdrucken, für Schuljahresanfang, -mitte und -ende: sortieren, zählen, Formen, Plus und Minus bis 20, Uhr und Längen.",
  "yearMeta_2_math": "Lernstand Mathe Klasse 2 zum Ausdrucken, für Schuljahresanfang, -mitte und -ende: Zahlen bis 100, Plus und Minus, Einmaleins, Teilen und Größen.",
  "yearMeta_3_math": "Lernstand Mathe Klasse 3 zum Ausdrucken, für Schuljahresanfang, -mitte und -ende: Zahlen bis 1000, schriftlich rechnen, Mal und Geteilt, Größen.",
+ "yearMeta_K_literacy": "Lernstand Deutsch Vorschule zum Ausdrucken, für Anfang, Mitte und Ende des Vorschuljahres: Reime, Silben, Anlaute und erste Buchstaben.",
  "yearMeta_1_literacy": "Lernstand Deutsch Klasse 1 zum Ausdrucken, für Schuljahresanfang, -mitte und -ende: Silben, Anlaute, Buchstaben, Merkwörter, Wörter und Sätze.",
  "yearMeta_2_literacy": "Lernstand Deutsch Klasse 2 zum Ausdrucken, für Schuljahresanfang, -mitte und -ende: Sprechen, Sätze, Verben, Wörter bilden, Rechtschreibung, Schreibschrift.",
  "yearMeta_3_literacy": "Lernstand Deutsch Klasse 3 zum Ausdrucken, für Schuljahresanfang, -mitte und -ende: Gespräche, Wortfelder, Satzglieder, Wörterbuch und Lesestrategien.",
@@ -210,5 +213,7 @@
  "tpPlaceForms": "Halte beide Fassungen bereit. Teile Fassung A aus; Fassung B enthält zu jedem Schritt mit nur einer Aufgabe die passende Aufgabe und dient später einem Kind, das gefehlt hat, oder einem zweiten Versuch, nachdem du etwas wiederholt hast.",
  "tpPlaceStartTitle": "Wo das Kind beginnt",
  "placeFormTitle": "{unit}: Fassung {form}",
- "tpPlaceNote_letters-sounds": "Lege die Anlauttabelle der Klasse vor das Kind, bevor du beginnst. Nenne das Wort zu jedem Bild, damit das Kind den Anlaut hört. Groß- und Kleinbuchstaben zählen beide."
+ "tpPlaceNote_letters-sounds": "Lege die Anlauttabelle der Klasse vor das Kind, bevor du beginnst. Nenne das Wort zu jedem Bild, damit das Kind den Anlaut hört. Groß- und Kleinbuchstaben zählen beide.",
+ "yearLeadEntry_K_math": "Eine Lernkontrolle zum Anfang des Vorschuljahres: Sie zeigt, was ein Kind aus der Kita schon mitbringt. Dazu gehören oben, unten, links und rechts, Dinge zählen und Größen vergleichen.",
+ "yearLeadEntry_K_literacy": "Eine Lernkontrolle zum Anfang des Vorschuljahres: Sie zeigt, was ein Kind aus der Kita schon mitbringt. Dazu gehören Grüßen und Zuhören, Geräusche erkennen, Reime finden und erste Linien."
 }

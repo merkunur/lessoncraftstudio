@@ -14513,6 +14513,1571 @@
      "type": "G2-655"
     }
    ]
+  },
+  {
+   "id": "vk-woche-1",
+   "slug": "vertretung-vorschule-woche-1",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 1",
+   "metaTitle": "Vertretung Vorschule, Woche 1: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 1 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-058"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:position-words",
+     "type": "K-065"
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:five-senses",
+     "type": "K-355"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-2",
+   "slug": "vertretung-vorschule-woche-2",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 2",
+   "metaTitle": "Vertretung Vorschule, Woche 2: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 2 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:turn-a-shape-into-a-picture",
+     "type": "K-770"
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:whole-body-listening",
+     "type": "K-924"
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:scene-search",
+     "type": "K-059"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-3",
+   "slug": "vertretung-vorschule-woche-3",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 3",
+   "metaTitle": "Vertretung Vorschule, Woche 3: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 3 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-058"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:position-words",
+     "type": "K-065"
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:five-senses",
+     "type": "K-355"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-4",
+   "slug": "vertretung-vorschule-woche-4",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 4",
+   "metaTitle": "Vertretung Vorschule, Woche 4: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 4 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:turn-a-shape-into-a-picture",
+     "type": "K-770"
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:say-it-right",
+     "type": "K-875"
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:scene-search",
+     "type": "K-059"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-5",
+   "slug": "vertretung-vorschule-woche-5",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 5",
+   "metaTitle": "Vertretung Vorschule, Woche 5: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 5 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-419"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:one-to-one",
+     "type": "K-012"
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:five-senses",
+     "type": "K-355"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Hilf dem Schwein zur Matschpfütze"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-6",
+   "slug": "vertretung-vorschule-woche-6",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 6",
+   "metaTitle": "Vertretung Vorschule, Woche 6: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 6 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:turn-a-shape-into-a-picture",
+     "type": "K-770"
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:say-it-right",
+     "type": "K-875"
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:position-words",
+     "type": "K-067"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-7",
+   "slug": "vertretung-vorschule-woche-7",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 7",
+   "metaTitle": "Vertretung Vorschule, Woche 7: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 7 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-421"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:subitize",
+     "type": "K-018"
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:five-senses",
+     "type": "K-355"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-8",
+   "slug": "vertretung-vorschule-woche-8",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 8",
+   "metaTitle": "Vertretung Vorschule, Woche 8: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 8 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:turn-a-shape-into-a-picture",
+     "type": "K-770"
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:rhyme-and-beat-in-poems",
+     "type": "K-910"
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:one-to-one",
+     "type": "K-012"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-9",
+   "slug": "vertretung-vorschule-woche-9",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 9",
+   "metaTitle": "Vertretung Vorschule, Woche 9: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 9 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-424"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:compare-size-extremes",
+     "type": "K-032"
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-235"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Hilf dem Jungen auf dem Rad zur Rutsche"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-10",
+   "slug": "vertretung-vorschule-woche-10",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 10",
+   "metaTitle": "Vertretung Vorschule, Woche 10: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 10 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-027"
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:rhyme-and-beat-in-poems",
+     "type": "K-910"
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:position-words",
+     "type": "K-064"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-11",
+   "slug": "vertretung-vorschule-woche-11",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 11",
+   "metaTitle": "Vertretung Vorschule, Woche 11: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 11 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-467"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:order-by-size",
+     "type": "K-033"
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:say-it-right",
+     "type": "K-875"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-12",
+   "slug": "vertretung-vorschule-woche-12",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 12",
+   "metaTitle": "Vertretung Vorschule, Woche 12: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 12 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-027"
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:category-sort",
+     "type": "K-235"
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:subitize",
+     "type": "K-018"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-13",
+   "slug": "vertretung-vorschule-woche-13",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 13",
+   "metaTitle": "Vertretung Vorschule, Woche 13: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 13 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-467"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:position-words",
+     "type": "K-066"
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:rhyme-and-beat-in-poems",
+     "type": "K-910"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-14",
+   "slug": "vertretung-vorschule-woche-14",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 14",
+   "metaTitle": "Vertretung Vorschule, Woche 14: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 14 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:subitize",
+     "type": "K-017"
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:story-sequencing",
+     "type": "K-379"
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:order-by-size",
+     "type": "K-033"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-15",
+   "slug": "vertretung-vorschule-woche-15",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 15",
+   "metaTitle": "Vertretung Vorschule, Woche 15: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 15 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-467"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:conservation",
+     "type": "K-445"
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:say-it-right",
+     "type": "K-875"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "title": "Hilf dem Kätzchen zur Milch"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-16",
+   "slug": "vertretung-vorschule-woche-16",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 16",
+   "metaTitle": "Vertretung Vorschule, Woche 16: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 16 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-027"
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:story-sequencing",
+     "type": "K-379"
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:draw-shapes",
+     "type": "K-372"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-17",
+   "slug": "vertretung-vorschule-woche-17",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 17",
+   "metaTitle": "Vertretung Vorschule, Woche 17: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 17 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-467"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:conservation",
+     "type": "K-445"
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-235"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-18",
+   "slug": "vertretung-vorschule-woche-18",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 18",
+   "metaTitle": "Vertretung Vorschule, Woche 18: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 18 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-027"
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:new-word-in-a-story",
+     "type": "K-926"
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:compare-groups",
+     "type": "K-008"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:position-words",
+     "type": "K-067"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-19",
+   "slug": "vertretung-vorschule-woche-19",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 19",
+   "metaTitle": "Vertretung Vorschule, Woche 19: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 19 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:combine-groups",
+     "type": "K-028"
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:rhyme-and-beat-in-poems",
+     "type": "K-910"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-20",
+   "slug": "vertretung-vorschule-woche-20",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 20",
+   "metaTitle": "Vertretung Vorschule, Woche 20: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 20 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-019"
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:long-and-short-words",
+     "type": "K-904"
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:conservation",
+     "type": "K-445"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-21",
+   "slug": "vertretung-vorschule-woche-21",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 21",
+   "metaTitle": "Vertretung Vorschule, Woche 21: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 21 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:shape-naming",
+     "type": "K-265"
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:say-it-right",
+     "type": "K-875"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-22",
+   "slug": "vertretung-vorschule-woche-22",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 22",
+   "metaTitle": "Vertretung Vorschule, Woche 22: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 22 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-027"
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:tell-an-experience",
+     "type": "K-927"
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:patterns",
+     "type": "K-047"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-23",
+   "slug": "vertretung-vorschule-woche-23",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 23",
+   "metaTitle": "Vertretung Vorschule, Woche 23: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 23 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:mirror-image",
+     "type": "K-063"
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:story-sequencing",
+     "type": "K-379"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-400"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-24",
+   "slug": "vertretung-vorschule-woche-24",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 24",
+   "metaTitle": "Vertretung Vorschule, Woche 24: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 24 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-431"
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:beginning-sounds",
+     "type": "K-535"
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:combine-groups",
+     "type": "K-028"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Paddle mit dem Kajak zur Hütte"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-25",
+   "slug": "vertretung-vorschule-woche-25",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 25",
+   "metaTitle": "Vertretung Vorschule, Woche 25: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 25 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:patterns",
+     "type": "K-047"
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-235"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-400"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-26",
+   "slug": "vertretung-vorschule-woche-26",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 26",
+   "metaTitle": "Vertretung Vorschule, Woche 26: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 26 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-252"
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:listen-and-follow-directions",
+     "type": "K-933"
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-076"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:arrow-code-paths",
+     "type": "K-958"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-27",
+   "slug": "vertretung-vorschule-woche-27",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 27",
+   "metaTitle": "Vertretung Vorschule, Woche 27: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 27 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:number-bonds-k",
+     "type": "K-273"
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:new-word-in-a-story",
+     "type": "K-926"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-400"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-28",
+   "slug": "vertretung-vorschule-woche-28",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 28",
+   "metaTitle": "Vertretung Vorschule, Woche 28: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 28 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-640"
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:segment-phonemes",
+     "type": "K-329"
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:mirror-image",
+     "type": "K-063"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-408"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-29",
+   "slug": "vertretung-vorschule-woche-29",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 29",
+   "metaTitle": "Vertretung Vorschule, Woche 29: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 29 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-429"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:tally-marks",
+     "type": "K-014"
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:beginning-sounds",
+     "type": "K-535"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-080"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-30",
+   "slug": "vertretung-vorschule-woche-30",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 30",
+   "metaTitle": "Vertretung Vorschule, Woche 30: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 30 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-019"
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:real-life-word-connections",
+     "type": "K-936"
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:patterns",
+     "type": "K-049"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-408"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-31",
+   "slug": "vertretung-vorschule-woche-31",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 31",
+   "metaTitle": "Vertretung Vorschule, Woche 31: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 31 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-429"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:classify-count-kinds",
+     "type": "K-013"
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:long-and-short-words",
+     "type": "K-904"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-061"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-32",
+   "slug": "vertretung-vorschule-woche-32",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 32",
+   "metaTitle": "Vertretung Vorschule, Woche 32: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 32 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-640"
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:beginning-sounds",
+     "type": "K-535"
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:tally-marks",
+     "type": "K-014"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-33",
+   "slug": "vertretung-vorschule-woche-33",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 33",
+   "metaTitle": "Vertretung Vorschule, Woche 33: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 33 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-429"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:take-away",
+     "type": "K-954"
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-234"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-061"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-34",
+   "slug": "vertretung-vorschule-woche-34",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 34",
+   "metaTitle": "Vertretung Vorschule, Woche 34: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 34 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-640"
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:problem-and-solution",
+     "type": "K-942"
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:scene-search",
+     "type": "K-371"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shape-naming",
+     "type": "K-359"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-35",
+   "slug": "vertretung-vorschule-woche-35",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 35",
+   "metaTitle": "Vertretung Vorschule, Woche 35: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 35 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "G1-430"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:number-bonds-k",
+     "type": "K-243"
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:story-sequencing",
+     "type": "K-379"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-078"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-36",
+   "slug": "vertretung-vorschule-woche-36",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 36",
+   "metaTitle": "Vertretung Vorschule, Woche 36: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 36 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-429"
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:spoken-written-words",
+     "type": "K-918"
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:scene-search",
+     "type": "K-371"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "title": "Löse das Labyrinth und male die Wiese aus"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-37",
+   "slug": "vertretung-vorschule-woche-37",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 37",
+   "metaTitle": "Vertretung Vorschule, Woche 37: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 37 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "G1-430"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:patterns",
+     "type": "K-050"
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:beginning-sounds",
+     "type": "K-228"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-062"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-38",
+   "slug": "vertretung-vorschule-woche-38",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 38",
+   "metaTitle": "Vertretung Vorschule, Woche 38: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 38 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-019"
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:letter-identification",
+     "type": "K-229"
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:take-away",
+     "type": "K-954"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-242"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-39",
+   "slug": "vertretung-vorschule-woche-39",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 39,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 39",
+   "metaTitle": "Vertretung Vorschule, Woche 39: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 39 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-429"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:compare-size-extremes",
+     "type": "K-037"
+    },
+    {
+     "key": "sprache",
+     "minutes": 10,
+     "point": "K:listen-and-follow-directions",
+     "type": "K-933"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-062"
+    }
+   ]
+  },
+  {
+   "id": "vk-woche-40",
+   "slug": "vertretung-vorschule-woche-40",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 40,
+   "form": "lesson",
+   "subject": "vorschule",
+   "title": "Vertretung in der Vorschulgruppe: Woche 40",
+   "metaTitle": "Vertretung Vorschule, Woche 40: Wiederholung",
+   "metaDescription": "Vertretung für die Vorschulgruppe in Woche 40 des Kita-Jahres: 4 Blätter, die nur Bekanntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "G1-430"
+    },
+    {
+     "key": "sprache",
+     "minutes": 15,
+     "point": "K:pictures-and-text",
+     "type": "K-946"
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:order-by-size",
+     "type": "K-034"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:compose-shapes",
+     "type": "K-358"
+    }
+   ]
   }
  ]
 }

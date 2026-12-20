@@ -37,7 +37,8 @@ function turn(part) {
 /** what a rule cannot turn: a capital "Sie" that does not open a sentence, and the possessives */
 function left(part) {
   const out = [];
-  for (const m of part.matchAll(/[a-zäöüß,;)] (Sie)\b[^.!?]{0,40}/g)) out.push(m[0].trim());
+  // «die Sie-Form» names the form (a letter-writing lesson teaches it, 2026-12-17): no address
+  for (const m of part.matchAll(/[a-zäöüß,;)] (Sie)\b(?!-Form)[^.!?]{0,40}/g)) out.push(m[0].trim());
   for (const m of part.matchAll(/\b(Ihre[rnms]?|Ihnen)\b[^.!?]{0,30}/g)) out.push(m[0].trim());
   return out;
 }

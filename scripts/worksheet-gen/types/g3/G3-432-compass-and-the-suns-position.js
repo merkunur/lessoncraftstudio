@@ -6,3 +6,5 @@ module.exports = makeSuDe3dType({
   id: "G3-432", slug: "compass-and-the-suns-position", mode: "kompass", exerciseType: "maps",
   i18n: { en: {"title":"Compass and the Position of the Sun (German)","instruction":"Write the directions on the compass rose. Check where the sun is."} },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G3-432'));

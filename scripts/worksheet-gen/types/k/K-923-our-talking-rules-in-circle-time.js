@@ -5,3 +5,5 @@ module.exports = makeVkDeLit2Type({
   id: "K-923", slug: "our-talking-rules-in-circle-time", mode: "regeln", exerciseType: "picture-word-cards",
   i18n: { en: { title: "Our Talking Rules in Circle Time (German)", instruction: "Look at the child on the right. Does it keep our rules? Color the thumb." } },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-923'));

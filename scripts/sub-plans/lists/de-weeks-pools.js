@@ -29,7 +29,7 @@ module.exports = {
         + '1:doubles-halves G1-287; 1:doubles-halves G1-288; 1:odd-even-pairs G1-351; 1:odd-even-pairs G1-370; 1:add-three-addends G1-445; 1:number-walls G1-266; 1:number-walls G1-246;'
         + '1:near-doubles G1-449; 1:fluency-within-20 G1-439 from22; 1:fluency-within-20 G1-561; 1:time-read G1-148; 1:time-read G1-149; 1:time-set-hands G1-233; 1:time-set-hands G1-234;'
         + '1:coins G1-228; 1:coins G1-232; 1:shape-attributes G1-382; 1:measure-length-units G1-139; 1:measure-length-units G1-140; 1:picture-graphs-sort-count G1-141; 1:bar-graphs G1-143',
-      numbers: 'K:compare-groups K-606 from12; K:conservation K-445; K:one-more-one-less K-443; K:count-on K-444 from6; K:take-away K-451 from6; K:shape-naming K-368 from23;'
+      numbers: 'K:compare-groups K-606 from12; K:conservation K-445 to24; K:one-more-one-less K-443; K:count-on K-444 from6; K:take-away K-451 from6; K:shape-naming K-368 from23;'
         + '1:skip-counting G1-123 from16; 1:skip-counting G1-124 from16; 1:number-words G1-223 from14; 1:days-months-seasons G1-321 from25; K:count-sides K-075',
       problems: '1:word-problems G1-213; 1:word-problems G1-238; 1:word-problems G1-239; 1:word-problems G1-241; 1:true-false-equations G1-443 from10; 1:bar-model G1-448 from10;'
         + '1:check-answers G1-447 from12',
@@ -131,7 +131,7 @@ module.exports[1].sachunterricht = {
   morning: 'K:living-nonliving K-201; K:day-night K-208; K:natural-made K-214; K:transport-flying K-206; K:transport-flying K-210; K:animal-groups-homes K-204; K:animal-groups-homes K-209;'
     + 'K:fruit-vegetable K-202; K:seasons K-207; K:healthy-food K-203; K:animal-babies K-205; 1:animal-classes-coverings G1-201; 1:animal-classes-coverings G1-205; 1:food-groups G1-207;'
     + 'K:human-body K-363; K:seasons K-340; 1:five-senses G1-359',
-  science: 'K:five-senses K-355; K:human-body K-354; K:human-body K-344 from10; K:human-body K-360; K:human-body K-362; 1:body-parts G1-356 from12; 1:five-senses G1-357; 1:five-senses G1-358;'
+  science: 'K:five-senses K-355 to12; K:human-body K-354; K:human-body K-344 from10; K:human-body K-360; K:human-body K-362; 1:body-parts G1-356 from12; 1:five-senses G1-357; 1:five-senses G1-358;'
     + '1:five-senses G1-360 from12; 1:five-senses G1-361 from23; K:seasons K-322; K:seasons K-338; K:seasons G1-753; K:fruit-vegetable G1-763; K:plant-needs K-376; K:animal-groups-homes K-383;'
     + '1:tree-parts G1-754; 1:tree-leaves-fruits G1-764; 1:spring-flowers G1-765; 1:plant-parts G1-376; 1:life-cycles G1-203; 1:life-cycles G1-377; 1:life-cycles G1-390; 1:sink-float G1-204;'
     + '1:sink-float G1-408; 1:mirrors-bounce-light G1-631; 1:dog-cat-body-language G1-768; 1:animal-products G1-751; 1:weather G1-362 from12; 1:weather G1-363 from20; 1:sun-earth-moon G1-378 from23;'
@@ -154,7 +154,7 @@ module.exports[2].sachunterricht = {
   science: '2:day-and-night G2-368; 2:day-and-night G2-688; 1:shadows-near-far G2-689; K:weather-ready G2-683; 2:water-is-liquid G2-690; 2:save-water-energy G2-694; 2:meadow-plants G2-696;'
     + '1:habitats-needs G2-697; 1:habitats-needs G1-398; 1:habitats-needs G1-407; 2:food-chains G2-698; 2:build-to-plan G2-702; 2:life-cycles G2-365; 2:life-cycles G2-366; 2:moon-phases G2-367;'
     + '2:sink-float G2-383; 1:life-cycles G1-377; 1:life-cycles G1-390; 1:plant-parts G1-376; 1:tree-parts G1-754; 1:tree-leaves-fruits G1-764; 1:spring-flowers G1-765; 1:five-senses G1-357;'
-    + '1:five-senses G1-358; 1:five-senses G1-360; 1:five-senses G1-361; 1:body-parts G1-356; K:five-senses K-355; K:human-body K-354; K:seasons G1-753; K:fruit-vegetable G1-763;'
+    + '1:five-senses G1-358; 1:five-senses G1-360; 1:five-senses G1-361; 1:body-parts G1-356; K:five-senses K-355 to12; K:human-body K-354; K:seasons G1-753; K:fruit-vegetable G1-763;'
     + '1:animal-products G1-751; 1:dog-cat-body-language G1-768; 1:mirrors-bounce-light G1-631; 1:sun-earth-moon G1-378; 1:sun-earth-moon G1-391; 1:weather G1-362; 1:weather G1-363;'
     + '1:materials-recycling G1-364',
   social: '1:family-generations G1-385; 1:family-generations G1-386; 2:pocket-money G2-676; 2:ad-detective G2-677; K:birds-eye-view G2-678; K:birds-eye-view K-377; 1:city-suburb-town G2-679;'
@@ -191,4 +191,33 @@ module.exports[3].sachunterricht = {
     + 'K:mazes K-413; 1:mazes G1-423; 1:mazes G1-424; 1:mazes G1-425; K:grid-copy K-286; K:grid-copy K-502; 3:flower-parts G3-392; 3:planets G3-394; 3:planets G3-395; 3:water-cycle G3-385;'
     + '2:moon-phases G2-367; 2:continents G2-370; 1:sun-earth-moon G1-391; K:mazes K-409; K:mazes K-410; K:mazes K-411; 1:mazes G1-422; 2:cardinal-directions G2-369; 2:cardinal-directions G2-371;'
     + '3:continents-oceans G3-396',
+};
+
+// Vorschule (grade K: the Vorschulkinder of a Kita, 5-6 years; 2026-12-20): ONE lesson per week, 45 minutes, for a
+// guest who does not know the group. Pages a child does alone at the table after one example shown, whose direction
+// the guest reads aloud: pictures, tracing, counting, colouring, matching, circling, mazes; no cutting, no gluing, no
+// reading by the child. Seasonal pages of the Kita-Themen (grade P) stand in the weeks of their season.
+// Kinds: morning (warm-up) · math | sprache (the main page: math in odd weeks, sprache in even weeks; the other kind
+// is the second page) · closing.
+module.exports.K = {
+  vorschule: {
+    morning: 'K:turn-a-shape-into-a-picture K-770 to8; K:same-different-visual K-058 to4; K:pre-writing-strokes K-419 once; K:pre-writing-strokes K-421 once; K:pre-writing-strokes K-424 once; K:pre-writing-strokes K-431 once;'
+      + 'K:pre-writing-strokes G1-429; K:count-how-many K-027; K:count-how-many K-640 from25; K:numeral-formation K-467; K:dot-to-dot-sequence K-294; K:numeral-formation K-252 from20;'
+      + 'K:word-sentence-tracing G1-430;'
+      + 'K:subitize K-017 from14 to14; K:count-forward-missing K-019 from20 to20; K:count-forward-missing K-019 from30 to30; K:count-forward-missing K-019 from38 to38',
+    math: 'K:position-words K-065; K:position-words K-067; K:scene-search K-059; K:scene-search K-371; K:one-to-one K-012; K:subitize K-018;'
+      + 'K:compare-size-extremes K-032; K:compare-size-extremes K-037; K:order-by-size K-033; K:order-by-size K-034; K:compare-groups K-008; K:conservation K-445 to24;'
+      + 'K:combine-groups K-028; K:mirror-image K-063; K:count-sides K-076 from21 to26; K:patterns K-047; K:patterns K-049; K:patterns K-050;'
+      + 'K:classify-count-kinds K-013; K:tally-marks K-014;'
+      + 'K:position-words K-064 from10 to10; K:position-words K-066 from13 to13; K:draw-shapes K-372 from16 to16; K:shape-naming K-265 from21 to21; K:number-bonds-k K-273 from27 to27;'
+      + 'K:take-away K-954 from33 to33; K:number-bonds-k K-243 from35 to35; K:take-away K-954 from38 to38',
+    sprache: 'K:say-it-right K-875; K:five-senses K-355 to12; K:whole-body-listening K-924; K:rhyme-and-beat-in-poems K-910; K:category-sort K-235; K:story-sequencing K-379;'
+      + 'K:new-word-in-a-story K-926; K:long-and-short-words K-904; K:count-syllables K-234; K:listen-and-follow-directions K-933; K:segment-phonemes K-329; K:real-life-word-connections K-936;'
+      + 'K:problem-and-solution K-942; K:spoken-written-words K-918; K:pictures-and-text K-946;'
+      + 'K:tell-an-experience K-927 from22 to22; K:beginning-sounds K-535 from24 to24; K:beginning-sounds K-535 from29 to29; K:beginning-sounds K-535 from32 to32; K:beginning-sounds K-228 from37 to37; K:letter-identification K-229 from38 to38',
+    closing: 'K:mazes K-405; K:mazes K-406; K:mazes K-407; K:mazes K-408; K:mazes K-413; K:mazes K-242;'
+      + 'K:same-different-visual K-039; K:same-different-visual K-044; K:same-different-visual K-080; K:same-different-visual K-078; K:same-different-visual K-062; K:spot-the-difference K-399;'
+      + 'K:spot-the-difference K-398; K:spot-the-difference K-400; K:spot-the-difference K-061; K:matrix-logic K-068;'
+      + 'K:position-words K-067 from18 to18; K:arrow-code-paths K-958 from26 to26; K:shape-naming K-359 from34 to34; K:compose-shapes K-358 from40 to40',
+  },
 };

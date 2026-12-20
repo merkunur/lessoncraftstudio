@@ -5,3 +5,5 @@ module.exports = makeVkDeLit2Type({
   id: "K-945", slug: "what-do-we-learn-from-the-fact-book", mode: "sachtext", exerciseType: "animal-fact-file",
   i18n: { en: { title: "What Do We Learn from the Fact Book? (German)", instruction: "Listen to the fact text. Circle the answer." } },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-945'));

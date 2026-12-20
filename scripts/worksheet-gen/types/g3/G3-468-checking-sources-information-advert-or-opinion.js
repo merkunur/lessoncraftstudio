@@ -5,3 +5,5 @@ module.exports = makeLitC2Type({
   id: "G3-468", slug: "checking-sources-information-advert-or-opinion", mode: "quellen", band: "G3", exerciseType: "reading-comprehension",
   i18n: { en: { title: "Checking Sources: Information, Advert or Opinion? (German)", instruction: "Tick: information, advert or opinion? Compare two sources." } },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G3-468'));

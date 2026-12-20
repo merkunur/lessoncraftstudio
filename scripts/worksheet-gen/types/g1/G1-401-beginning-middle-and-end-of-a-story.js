@@ -15,3 +15,5 @@ module.exports = {
   i18n: { en: { title: "Beginning, Middle and End of a Story", instruction: "Look at the beginning and the end of each story and draw what happens in the middle frame." } },
   gradeBand: "G1",
 };
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G1-401'));

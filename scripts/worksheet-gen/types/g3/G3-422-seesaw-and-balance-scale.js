@@ -6,3 +6,5 @@ module.exports = makeSuDe3dType({
   id: "G3-422", slug: "seesaw-and-balance-scale", mode: "gleichgewicht", exerciseType: "science-match",
   i18n: { en: {"title":"Seesaw and Balance Scale (German)","instruction":"Look at each seesaw. Check which side goes down."} },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G3-422'));

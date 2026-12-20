@@ -9,3 +9,5 @@ module.exports = germanK(makeG1Type({
   i18n: { en: { title: "Like Parents, Not Exactly", instruction: "Look at each parent and its baby. Circle each clue that is the same for both. Cross out each clue that is different." } },
 }));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-640'));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G1-640'));

@@ -5,3 +5,5 @@ module.exports = makeLitDeLitbType({
   id: "G3-978", slug: "fables-what-do-we-learn", mode: "fabeln", exerciseType: "reading-comprehension",
   i18n: { en: { title: "Fables: What Do We Learn? (German)", instruction: "Read the fable. Tick the lesson from three. Circle the traits." } },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G3-978'));

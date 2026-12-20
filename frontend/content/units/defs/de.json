@@ -16323,6 +16323,7 @@
    "slug": "jahresplan-sachthemen-vorschule",
    "grade": "K",
    "subject": "sachunterricht",
+   "choice": true,
    "title": "Sachthemen Vorschule: Themenplan zur Auswahl",
    "metaTitle": "Sachthemen Vorschule: Themenplan ({units} Einheiten)",
    "metaDescription": "{units} Einheiten mit Sachthemen für die Vorschule in sinnvoller Reihenfolge, mehr, als ein Kita-Jahr fasst: Wähl aus, was zu deiner Gruppe passt.",

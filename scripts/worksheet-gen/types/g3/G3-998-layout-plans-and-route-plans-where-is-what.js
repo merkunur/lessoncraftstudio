@@ -5,3 +5,5 @@ module.exports = makeMathC2Type({
   id: "G3-998", slug: "layout-plans-and-route-plans-where-is-what", mode: "lageplan", band: "G3", exerciseType: "maps",
   i18n: { en: { title: "Layout plans and route plans: where is what? (German)", instruction: "The child looks the way the arrow points. Circle what is in front, behind, left and right." } },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G3-998'));

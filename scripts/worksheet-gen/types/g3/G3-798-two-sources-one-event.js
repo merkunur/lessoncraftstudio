@@ -9,3 +9,5 @@ module.exports = germanK(makeT1Type({
   i18n: { en: { title: "Two Sources, One Event: Compare What They Say", instruction: "Read the diary and the newspaper. Circle which source says each thing." } },
 }));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-798'));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G3-798'));

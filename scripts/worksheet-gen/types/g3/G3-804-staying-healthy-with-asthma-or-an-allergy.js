@@ -9,3 +9,5 @@ module.exports = germanK(makeT1Type({
   i18n: { en: { title: "Staying Healthy With Asthma or a Food Allergy", instruction: "Read about the classmate. Circle if each action helps or does not help." } },
 }));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, "G3-804"));
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G3-804'));

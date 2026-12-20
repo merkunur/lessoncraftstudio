@@ -38,6 +38,10 @@
    ],
    "by": "authored"
   },
+  "K:arrow-code-paths": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:compare-size-extremes": {
    "rows": [
     {
@@ -86,6 +90,10 @@
      "grade": "K"
     }
    ],
+   "by": "authored"
+  },
+  "K:measure-fair": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:which-holds-more": {
@@ -158,6 +166,10 @@
    ],
    "by": "authored"
   },
+  "K:plan-count-measure": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:compare-numbers-to-20": {
    "rows": [
     {
@@ -201,6 +213,10 @@
      "grade": "P"
     }
    ],
+   "by": "authored"
+  },
+  "K:numbers-around-us": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:subitize": {
@@ -849,6 +865,30 @@
      "grade": "K"
     }
    ],
+   "by": "authored"
+  },
+  "P:harvest-table-count": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "P:lantern-patterns": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "P:advent-wreath-count": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "P:boot-pairs": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "P:carnival-mask-mirror": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "P:easter-egg-patterns": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "1:add-within-10-models": {
@@ -1765,6 +1805,14 @@
    ],
    "by": "authored"
   },
+  "2:lines-parallel-perpendicular": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:draw-shapes-on-grid": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:shapes-from-clues": {
    "rows": [
     {
@@ -1800,6 +1848,10 @@
    ],
    "by": "authored"
   },
+  "2:operative-packets": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:two-step-word-problems": {
    "rows": [
     {
@@ -1823,6 +1875,10 @@
      "grade": "2"
     }
    ],
+   "by": "authored"
+  },
+  "2:ask-and-write-story-problems": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:missing-number-anywhere": {
@@ -2080,6 +2136,14 @@
    ],
    "by": "authored"
   },
+  "2:views-of-objects": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:cube-buildings-plans": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:add-with-blocks": {
    "rows": [
     {
@@ -2155,6 +2219,10 @@
    ],
    "by": "authored"
   },
+  "2:math-vocabulary": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:shopping-money": {
    "rows": [
     {
@@ -2183,6 +2251,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "2:convert-money-time-units": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:saving-deposits-withdrawals": {
@@ -2320,6 +2392,10 @@
    ],
    "by": "authored"
   },
+  "2:benchmark-quantities": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:equal-groups-times": {
    "rows": [
     {
@@ -2373,6 +2449,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "2:times-table-strategies": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:scaled-pictograph": {
@@ -2509,6 +2589,10 @@
    ],
    "by": "authored"
   },
+  "2:routes-on-a-plan": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:tangram-orientation": {
    "rows": [
     {
@@ -2599,6 +2683,10 @@
    ],
    "by": "authored"
   },
+  "3:clever-calculating": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:column-regrouping": {
    "rows": [
     {
@@ -2637,6 +2725,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:choose-method-exact-or-estimate": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:magic-squares": {
@@ -2779,6 +2871,10 @@
    ],
    "by": "authored"
   },
+  "3:written-multiplication": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:scaled-graphs": {
    "rows": [
     {
@@ -2864,6 +2960,10 @@
    ],
    "by": "authored"
   },
+  "3:convert-and-order-quantities": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:old-body-measures": {
    "rows": [
     {
@@ -2944,6 +3044,10 @@
    ],
    "by": "authored"
   },
+  "3:divisibility-rules": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:muldiv-word-problems": {
    "rows": [
     {
@@ -2962,6 +3066,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:order-of-operations": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:work-income-credit": {
@@ -3042,6 +3150,14 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:information-in-word-problems": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:word-problems-with-sketch": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:input-output": {
@@ -3128,6 +3244,10 @@
    "none": "24-hour time is not in the Texas mathematics wording",
    "by": "authored"
   },
+  "3:timetables": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:unit-squares": {
    "rows": [
     {
@@ -3212,6 +3332,10 @@
    ],
    "by": "authored"
   },
+  "3:enlarge-reduce-grid": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:division-remainder": {
    "rows": [
     {
@@ -3272,6 +3396,10 @@
    ],
    "by": "authored"
   },
+  "3:cube-nets-and-tipping": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:symmetry": {
    "rows": [
     {
@@ -3280,6 +3408,14 @@
      "grade": "4"
     }
    ],
+   "by": "authored"
+  },
+  "3:frieze-patterns-tilings": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:plans-and-perspectives": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:circles-with-compass": {
@@ -3566,6 +3702,10 @@
    ],
    "by": "authored"
   },
+  "K:print-around-us": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:left-to-right": {
    "rows": [
     {
@@ -3656,6 +3796,10 @@
    ],
    "by": "authored"
   },
+  "K:listening-to-noises": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:rhyme": {
    "rows": [
     {
@@ -3694,6 +3838,10 @@
      "grade": "P"
     }
    ],
+   "by": "authored"
+  },
+  "K:long-and-short-words": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:category-sort": {
@@ -4275,6 +4423,10 @@
      "grade": "K"
     }
    ],
+   "by": "authored"
+  },
+  "K:dictate-a-story": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:describe-and-say-more": {
@@ -5136,6 +5288,14 @@
    ],
    "by": "authored"
   },
+  "P:saint-martin-story": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "P:carnival-word-cards": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:rhyming": {
    "rows": [
     {
@@ -5156,6 +5316,10 @@
    ],
    "by": "authored"
   },
+  "1:pictures-numbers-letters": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:letter-sound-intro": {
    "rows": [
     {
@@ -5174,6 +5338,10 @@
      "grade": "K"
     }
    ],
+   "by": "authored"
+  },
+  "1:sit-and-hold-the-pencil": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "1:handwriting-start-and-line": {
@@ -6892,6 +7060,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:unstressed-endings": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:spelling-rules": {
    "rows": [
     {
@@ -6920,6 +7092,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "2:hear-r-after-vowel": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:check-spelling-in-a-dictionary": {
@@ -7048,6 +7224,10 @@
    ],
    "by": "authored"
   },
+  "2:describe-precisely-with-adjectives": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:adjective-or-adverb": {
    "rows": [
     {
@@ -7081,6 +7261,10 @@
      "grade": "4"
     }
    ],
+   "by": "authored"
+  },
+  "2:expansion-test": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:pronouns": {
@@ -7524,6 +7708,10 @@
    ],
    "by": "authored"
   },
+  "2:read-a-kids-web-page": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:diagram-and-text": {
    "rows": [
     {
@@ -7892,6 +8080,10 @@
    ],
    "by": "authored"
   },
+  "2:play-a-character": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:two-versions-of-a-tale": {
    "rows": [
     {
@@ -8092,6 +8284,10 @@
    ],
    "by": "authored"
   },
+  "2:observe-guess-conclude": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:discussion-roles": {
    "rows": [
     {
@@ -8135,6 +8331,10 @@
      "grade": "2"
     }
    ],
+   "by": "authored"
+  },
+  "2:body-language-and-views": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:formal-and-informal-english": {
@@ -8281,6 +8481,10 @@
    ],
    "by": "authored"
   },
+  "3:hyphenate-at-line-end": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:suffixes-able-ment-ness-ful-less": {
    "rows": [
     {
@@ -8335,6 +8539,14 @@
    ],
    "by": "authored"
   },
+  "3:double-consonant-or-ie": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:derive-from-the-word-stem": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:adding-endings-spelling": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8352,6 +8564,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:practise-with-a-word-card-file": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:compound-contractions-abbreviations": {
@@ -8397,6 +8613,10 @@
      "grade": "2"
     }
    ],
+   "by": "authored"
+  },
+  "3:check-my-handwriting": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:word-fields": {
@@ -8472,6 +8692,10 @@
    ],
    "by": "authored"
   },
+  "3:prefix-stem-suffix": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:root-clue-to-new-word": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8534,6 +8758,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:noun-staircase": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:proofread-own-text": {
@@ -8619,6 +8847,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:choose-a-reading-strategy": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:central-message": {
@@ -8950,6 +9182,10 @@
    ],
    "by": "authored"
   },
+  "3:compare-languages": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:short-talk": {
    "rows": [
     {
@@ -8973,6 +9209,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:tell-with-a-story-card": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:feedback-on-a-talk": {
@@ -9038,6 +9278,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:check-statements-against-text": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:prior-knowledge": {
@@ -9125,6 +9369,10 @@
    ],
    "by": "authored"
   },
+  "3:media-and-what-they-are-for": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:domain-words-in-a-text": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9203,6 +9451,10 @@
    ],
    "by": "authored"
   },
+  "3:story-report-opinion": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:who-wrote-it-and-why": {
    "rows": [
     {
@@ -9266,6 +9518,10 @@
      "grade": "2"
     }
    ],
+   "by": "authored"
+  },
+  "3:check-sources": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:opinion-and-reasons": {
@@ -9473,6 +9729,10 @@
    ],
    "by": "authored"
   },
+  "3:endings-that-agree": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:take-notes-and-sort": {
    "rows": [
     {
@@ -9676,6 +9936,10 @@
    ],
    "by": "authored"
   },
+  "3:adjective-suffixes-ig-lich": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:prepositional-phrases": {
    "rows": [
     {
@@ -9823,6 +10087,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:collect-ideas-before-writing": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:story-opening": {
@@ -10174,6 +10442,10 @@
    ],
    "by": "authored"
   },
+  "3:elfchen": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:write-a-poem": {
    "rows": [
     {
@@ -10433,6 +10705,10 @@
    ],
    "by": "authored"
   },
+  "K:flashlight-shadows": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:safe-scientists": {
    "rows": [
     {
@@ -10498,6 +10774,10 @@
    ],
    "by": "authored"
   },
+  "K:harvest-festival": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:seasons": {
    "rows": [
     {
@@ -10531,6 +10811,10 @@
      "grade": "P"
     }
    ],
+   "by": "authored"
+  },
+  "K:our-tree-through-the-year": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:weather-temperature": {
@@ -10698,6 +10982,10 @@
    ],
    "by": "authored"
   },
+  "K:kita-garden": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:predict-and-observe": {
    "rows": [
     {
@@ -10803,6 +11091,18 @@
    ],
    "by": "authored"
   },
+  "K:animals-prepare-for-winter": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:caring-for-animals": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:garden-minibeasts": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:what-a-model-shows": {
    "rows": [
     {
@@ -10868,6 +11168,14 @@
    ],
    "by": "authored"
   },
+  "K:good-for-tomorrow": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:build-instruments": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:observe-rocks": {
    "rows": [
     {
@@ -10906,6 +11214,10 @@
      "grade": "K"
     }
    ],
+   "by": "authored"
+  },
+  "K:electricity-detectives": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:body-needs": {
@@ -11308,6 +11620,34 @@
    ],
    "by": "authored"
   },
+  "P:baking-steps": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "P:snow-tracks": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "P:dressing-order": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "P:fire-brigade-kit": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "P:caterpillar-to-butterfly": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "P:be-seen": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "P:forest-bingo": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:five-senses": {
    "rows": [
     {
@@ -11428,6 +11768,10 @@
    ],
    "by": "authored"
   },
+  "1:sow-and-plant": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:tree-parts": {
    "rows": [
     {
@@ -11458,6 +11802,10 @@
    ],
    "by": "authored"
   },
+  "1:conifers": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:spring-flowers": {
    "rows": [
     {
@@ -11486,6 +11834,10 @@
      "grade": "1"
     }
    ],
+   "by": "authored"
+  },
+  "1:migrating-birds": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "1:animal-parents": {
@@ -11846,6 +12198,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "1:winter-birds": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "1:design-a-raft": {
@@ -12438,6 +12794,10 @@
    ],
    "by": "authored"
   },
+  "2:thermometer-celsius": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:ice-melt-fastest": {
    "rows": [
     {
@@ -12626,6 +12986,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "2:clean-air": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:rolling-vehicles": {
@@ -13068,6 +13432,14 @@
    ],
    "by": "authored"
   },
+  "3:water-plants": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:animals-in-water": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:the-eye": {
    "rows": [
     {
@@ -13136,6 +13508,14 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:weather-in-german-cities": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:weather-forecast-online": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:seasons-weather": {
@@ -13232,6 +13612,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:bridge-types": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:paper-profiles": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:flower-parts": {
    "rows": [
     {
@@ -13270,6 +13658,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:potato": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:life-cycles-compare": {
@@ -13360,6 +13752,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:wolf-and-dog": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:camouflage": {
@@ -13480,6 +13876,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:balance-devices": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:plan-push-pull-test": {
@@ -13672,6 +14072,10 @@
    ],
    "by": "authored"
   },
+  "3:water-pollution": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:electric-circuit": {
    "rows": [
     {
@@ -13690,6 +14094,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:how-a-device-works": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:energy-sources": {
@@ -13805,6 +14213,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:fire-triangle": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:planets": {
@@ -13997,6 +14409,10 @@
    ],
    "by": "authored"
   },
+  "K:town-and-country": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:me-and-a-friend": {
    "rows": [
     {
@@ -14075,6 +14491,18 @@
      "grade": "P"
     }
    ],
+   "by": "authored"
+  },
+  "K:special-places-of-faith": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:festivals-of-the-world": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:food-from-around-the-world": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:long-ago-today": {
@@ -14272,6 +14700,14 @@
    ],
    "by": "authored"
   },
+  "K:children-conference": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:big-questions": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:transport-flying": {
    "rows": [
     {
@@ -14372,6 +14808,10 @@
    ],
    "by": "authored"
   },
+  "K:helping-others": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:hot-cold-places": {
    "rows": [
     {
@@ -14435,6 +14875,10 @@
      "grade": "P"
     }
    ],
+   "by": "authored"
+  },
+  "K:repair-not-throw-away": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:our-flag": {
@@ -14691,6 +15135,10 @@
    ],
    "by": "authored"
   },
+  "1:our-town-places": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:fourth-of-july": {
    "rows": [
     {
@@ -14871,6 +15319,10 @@
    ],
    "by": "authored"
   },
+  "1:media-in-my-day": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:my-timeline": {
    "rows": [
     {
@@ -14919,6 +15371,10 @@
      "grade": "2"
     }
    ],
+   "by": "authored"
+  },
+  "1:advent-nikolaus": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "1:rules-in-places": {
@@ -15568,6 +16024,10 @@
    ],
    "by": "authored"
   },
+  "2:german-holidays": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:landmarks": {
    "rows": [
     {
@@ -15576,6 +16036,10 @@
      "grade": "2"
     }
    ],
+   "by": "authored"
+  },
+  "2:famous-buildings": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:the-two-pledges": {
@@ -15741,6 +16205,10 @@
      "grade": "2"
     }
    ],
+   "by": "authored"
+  },
+  "2:class-flea-market": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:pocket-money": {
@@ -16027,6 +16495,10 @@
    ],
    "by": "authored"
   },
+  "3:compass-and-sun": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:map-scale": {
    "rows": [
     {
@@ -16060,6 +16532,18 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:our-district": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:regional-traffic-routes": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:compare-transport": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:where-people-live": {
@@ -16169,6 +16653,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:map-types": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:changing-laws": {
    "rows": [
     {
@@ -16252,6 +16740,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:museum-and-archive": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:history-in-media": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:three-sources-ask-answer": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -16273,6 +16769,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:local-history-timeline": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:then-and-now": {
@@ -16404,6 +16904,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:craft-to-factory": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:jobs-for-everyone": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:barter-or-money": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -16461,6 +16969,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:mayor-and-council": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:three-branches": {
@@ -16568,6 +17080,14 @@
    "by": "authored"
   },
   "3:benefits-and-costs": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:media-functions": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:sustainable-shopping": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -16725,6 +17245,10 @@
    ],
    "by": "authored"
   },
+  "3:washboard-to-machine": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:road-safety": {
    "rows": [
     {
@@ -16738,6 +17262,10 @@
      "grade": "2"
     }
    ],
+   "by": "authored"
+  },
+  "K:school-way-practice": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:safety-gear": {
@@ -16778,6 +17306,10 @@
      "grade": "P"
     }
    ],
+   "by": "authored"
+  },
+  "K:tooth-brushing": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:bug-bites-and-head-lice": {
@@ -16862,6 +17394,10 @@
      "grade": "K"
     }
    ],
+   "by": "authored"
+  },
+  "K:emergency-112": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:keep-away-from-harmful-things": {
@@ -17119,6 +17655,10 @@
    ],
    "by": "authored"
   },
+  "K:shared-meal": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:food-allergies-keep-friends-safe": {
    "rows": [
     {
@@ -17359,6 +17899,10 @@
    ],
    "by": "authored"
   },
+  "1:my-body-belongs-to-me": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:online-feels-wrong-get-help": {
    "rows": [
     {
@@ -17582,6 +18126,10 @@
      "grade": "1"
     }
    ],
+   "by": "authored"
+  },
+  "1:healthy-lunchbox": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "1:health-messages-in-media": {
@@ -17887,6 +18435,10 @@
      "grade": "1"
     }
    ],
+   "by": "authored"
+  },
+  "2:doctor-or-dentist": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:how-did-my-goal-go": {
@@ -18292,6 +18844,18 @@
    ],
    "by": "authored"
   },
+  "3:production-and-price": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:food-waste": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:regional-food": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:sleep-screens-play": {
    "rows": [
     {
@@ -18355,6 +18919,14 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:extinguish": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:fire-brigade": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:who-can-help": {
@@ -18425,6 +18997,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:first-aid-small-injuries": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:signs-of-poisoning": {
    "rows": [
     {
@@ -18447,6 +19023,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:beauty-ideals": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:where-to-get-health-information": {
@@ -18853,6 +19433,10 @@
    "none": "a picture matrix puzzle is not in the mathematics TEKS",
    "by": "authored"
   },
+  "K:picture-signs-for-order": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:grid-copy": {
    "none": "copying a picture on a grid is not in the mathematics TEKS",
    "by": "authored"
@@ -18919,6 +19503,16 @@
   },
   "3:latin-square-sudoku": {
    "none": "sudoku is not in the mathematics TEKS",
+   "by": "authored"
+  },
+  "K:put-materials-back": {
+   "rows": [
+    {
+     "id": "PK4.I.B.1.b",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "authored"
   },
   "K:feelings": {
@@ -19016,14 +19610,8 @@
    ],
    "by": "authored"
   },
-  "K:put-materials-back": {
-   "rows": [
-    {
-     "id": "PK4.I.B.1.b",
-     "rel": "teaches",
-     "grade": "P"
-    }
-   ],
+  "K:kita-group-rules": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   }
  }

@@ -5,3 +5,5 @@ module.exports = makeVkDeLitType({
   id: "K-909", slug: "one-word-two-pictures-teekesselchen", mode: "teekessel", exerciseType: "picture-vocabulary",
   i18n: { en: { title: "One Word, Two Pictures (German Teekesselchen)", instruction: "Listen to the word. Join the two pictures that have the same name." } },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'K-909'));

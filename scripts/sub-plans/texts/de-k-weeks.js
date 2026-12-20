@@ -8,7 +8,7 @@
  * frontend/content/sub-plans/scripts/de.json by scripts/sub-plans/apply-texts.js.
  */
 const maze = (start) => ({
-  say: '„Das ist ein Labyrinth. Die Überschrift oben sagt euch, wer wohin möchte. Sucht zuerst mit dem Finger den Weg und zeichnet ihn dann mit dem Stift ein. Der Stift bleibt auf dem Weg und geht nicht über die Wände.“',
+  say: '„Das ist ein Labyrinth. Ich lese euch vor, wer wohin möchte. Sucht zuerst mit dem Finger den Weg und zeichnet ihn dann mit dem Stift ein. Der Stift bleibt auf dem Weg und geht nicht über die Wände.“',
   first: 'Lesen Sie die Überschrift vor und zeigen Sie am hochgehaltenen Blatt, ' + start + ' Fahren Sie das erste Stück des Weges mit dem Finger vor. Sagen Sie: Wer in eine Sackgasse kommt, geht mit dem Finger zurück bis zur letzten Kreuzung und probiert den anderen Weg.',
   stuck: 'Das Kind sucht den Weg rückwärts: vom Ziel aus zurück zum Anfang. Erst wenn der Finger den ganzen Weg gefunden hat, wird gezeichnet. Ein falscher Strich darf durchgestrichen werden.',
 });
@@ -30,7 +30,7 @@ module.exports = {
     'K:category-sort': {
       say: '„Oben seht ihr Bilder, unten stehen Gruppen. Jedes Bild gehört in eine Gruppe. Verbindet jedes Bild mit einer Linie mit seiner Gruppe.“',
       first: 'Lesen Sie die Namen der Gruppen vor und zeigen Sie auf jedes Feld; die Kinder müssen sie noch nicht selbst lesen können. Benennen Sie danach alle Bilder gemeinsam. Machen Sie das erste Bild zusammen: „Was ist das? Zu welcher Gruppe gehört es?“ Ziehen Sie die Linie gemeinsam.',
-      stuck: 'Zeigen Sie auf ein Bild und fragen Sie für jede Gruppe: „Ist das ein Tier? Kann man das essen?“ So lange, bis das Kind die Gruppe findet. Lesen Sie die Gruppennamen ruhig noch einmal vor.',
+      stuck: 'Zeigen Sie auf ein Bild und lesen Sie die Gruppen nacheinander vor: „Ist das ein …?“ So lange, bis das Kind die Gruppe findet. Hilft das nicht, fragen Sie: „Was macht man damit? Wo findet man es?“',
     },
     'K:count-sides': {
       say: '„Jede Form hat Seiten, das sind ihre geraden Kanten. Zählt die Seiten jeder Form und schreibt die Zahl in das Kästchen darunter.“',
@@ -79,7 +79,7 @@ module.exports = {
       first: 'Zeigen Sie die Tabelle am hochgehaltenen Blatt. Gehen Sie mit dem Finger eine volle Reihe entlang und fragen Sie: „Was ist in dieser Reihe gleich?“ Dann gehen Sie die Spalte mit dem leeren Kästchen hinunter. Lassen Sie die Kinder sagen, was fehlt, bevor sie es einkreisen.',
       stuck: 'Das Kind legt einen Finger auf die Reihe des leeren Kästchens und einen auf seine Spalte. Fragen Sie: „Welches Bild gehört zu dieser Reihe und passt auch in diese Spalte?“ Bilder, die nicht passen, darf es durchstreichen.',
     },
-    'K:mazes': Object.assign(maze('wo das Tier startet und wo es hinmöchte.'), {
+    'K:mazes': Object.assign(maze('wo der Weg anfängt und wo er hinführt.'), {
       byType: {
         'K-411': {
           say: '„Dieses Labyrinth ist ein Zählweg. Die Überschrift sagt, wer wohin möchte. An jeder Gabelung geht ihr zu der Zahl, die beim Zählen als Nächstes kommt: 1, 2, 3 und weiter bis 20. Zeichnet den Weg ein.“',
@@ -107,6 +107,12 @@ module.exports = {
       say: '„In jeder Reihe sehen sich die Bilder sehr ähnlich. Aber eines ist anders. Schaut ganz genau hin und kreist das Bild ein, das anders ist.“',
       first: 'Halten Sie das Blatt hoch und zeigen Sie die erste Reihe. Fragen Sie: „Welches Bild ist anders? Woran seht ihr es?“ Lassen Sie die Kinder den Unterschied genau beschreiben, bevor eingekreist wird. Der Unterschied kann klein sein.',
       stuck: 'Das Kind vergleicht immer nur zwei Bilder nebeneinander: „Sind diese beiden gleich?“ Dann das nächste Paar. Ein Bild, das es schon geprüft hat, darf es mit einem kleinen Haken markieren.',
+      byType: {
+        'K-044': {
+          say: '„In jeder Reihe sind die Bilder fast gleich. Aber eines hat eine andere Größe: Es ist größer oder kleiner als die anderen. Schaut genau hin und kreist dieses Bild ein.“',
+          stuck: 'Das Kind vergleicht immer nur zwei Bilder nebeneinander: „Sind diese beiden gleich groß?“ Dann das nächste Paar. Ein Bild, das es schon geprüft hat, darf es mit einem kleinen Haken markieren.',
+        },
+      },
     },
     'K:shadow-closure': {
       say: '„Jedes Bild hat seinen Schatten. Ein Schatten ist ganz dunkel, man sieht nur den Umriss. Verbindet jedes Bild mit einer Linie mit seinem Schatten.“',
@@ -154,8 +160,8 @@ module.exports = {
       byType: {
         'G1-430': {
           say: '„Auf diesem Blatt spurt ihr zuerst ein Bild nach. Sagt, wie es heißt. Dann spurt ihr das Wort darunter nach.“',
-          first: 'Halten Sie das Blatt hoch und lassen Sie die Kinder sagen, was das Bild zeigt. Spuren Sie gemeinsam ein Stück vom Bild nach, langsam und ohne abzusetzen. Lesen Sie das Wort darunter vor, bevor es nachgespurt wird.',
-          stuck: 'Das Kind fährt die Linie zuerst mit dem Finger nach, dann mit dem Stift. Beim Wort spricht es jeden Laut mit, während es den Buchstaben spurt.',
+          first: 'Halten Sie das Blatt hoch und lassen Sie die Kinder sagen, was das Bild zeigt. Spuren Sie gemeinsam ein Stück vom Bild nach, langsam und genau. Lesen Sie das Wort darunter vor, bevor es von links nach rechts nachgespurt wird.',
+          stuck: 'Das Kind fährt die Linie zuerst mit dem Finger nach, dann mit dem Stift. Beim Wort sprechen Sie das Wort langsam vor, während das Kind von links nach rechts spurt; es spricht leise mit.',
         },
         'K-290': {
           say: '„Ihr spurt jedes Wort einmal nach und schreibt es dann zweimal selbst auf die leeren Linien.“',

@@ -28,6 +28,10 @@
    ],
    "by": "review"
   },
+  "K:arrow-code-paths": {
+   "none": "the point names no standard of these documents (\"DE BG 7.5.2\")",
+   "by": "code"
+  },
   "K:compare-size-extremes": {
    "rows": [
     {
@@ -67,6 +71,10 @@
      "grade": "K"
     }
    ],
+   "by": "code"
+  },
+  "K:measure-fair": {
+   "none": "the point names no standard of these documents (\"DE BG 7.2.4 / 7.2.8\")",
    "by": "code"
   },
   "K:which-holds-more": {
@@ -145,6 +153,10 @@
    ],
    "by": "review"
   },
+  "K:plan-count-measure": {
+   "none": "the point names no standard of these documents (\"DE BG 7.1.6 / 8.3.2 / 7.2.7\")",
+   "by": "code"
+  },
   "K:compare-numbers-to-20": {
    "rows": [
     {
@@ -186,6 +198,10 @@
     }
    ],
    "by": "review"
+  },
+  "K:numbers-around-us": {
+   "none": "the point names no standard of these documents (\"DE BG 7.1.3\")",
+   "by": "code"
   },
   "K:subitize": {
    "rows": [
@@ -669,6 +685,30 @@
      "grade": "1"
     }
    ],
+   "by": "code"
+  },
+  "P:harvest-table-count": {
+   "none": "the point names no standard of these documents (\"READINESS:harvest-table-count\")",
+   "by": "code"
+  },
+  "P:lantern-patterns": {
+   "none": "the point names no standard of these documents (\"READINESS:lantern-patterns\")",
+   "by": "code"
+  },
+  "P:advent-wreath-count": {
+   "none": "the point names no standard of these documents (\"READINESS:advent-wreath-count\")",
+   "by": "code"
+  },
+  "P:boot-pairs": {
+   "none": "the point names no standard of these documents (\"READINESS:boot-pairs\")",
+   "by": "code"
+  },
+  "P:carnival-mask-mirror": {
+   "none": "the point names no standard of these documents (\"READINESS:carnival-mask-mirror\")",
+   "by": "code"
+  },
+  "P:easter-egg-patterns": {
+   "none": "the point names no standard of these documents (\"READINESS:easter-egg-patterns\")",
    "by": "code"
   },
   "1:add-within-10-models": {
@@ -1363,6 +1403,14 @@
    ],
    "by": "code"
   },
+  "2:lines-parallel-perpendicular": {
+   "none": "the point names no standard of these documents (\"DE MA.1-2.1.3.1\")",
+   "by": "code"
+  },
+  "2:draw-shapes-on-grid": {
+   "none": "the point names no standard of these documents (\"DE MA.1-2.1.4.2\")",
+   "by": "code"
+  },
   "2:shapes-from-clues": {
    "rows": [
     {
@@ -1393,6 +1441,10 @@
    ],
    "by": "code"
   },
+  "2:operative-packets": {
+   "none": "the point names no standard of these documents (\"DE KMK M.P.2.2\")",
+   "by": "code"
+  },
   "2:two-step-word-problems": {
    "rows": [
     {
@@ -1401,6 +1453,10 @@
      "grade": "2"
     }
    ],
+   "by": "code"
+  },
+  "2:ask-and-write-story-problems": {
+   "none": "the point names no standard of these documents (\"DE MA.1-2.2.8.1\")",
    "by": "code"
   },
   "2:missing-number-anywhere": {
@@ -1597,6 +1653,14 @@
    ],
    "by": "code"
   },
+  "2:views-of-objects": {
+   "none": "the point names no standard of these documents (\"DE M1/2.2.1.3\")",
+   "by": "code"
+  },
+  "2:cube-buildings-plans": {
+   "none": "the point names no standard of these documents (\"DE M.2.3.s2\")",
+   "by": "code"
+  },
   "2:add-with-blocks": {
    "rows": [
     {
@@ -1672,6 +1736,10 @@
    ],
    "by": "code"
   },
+  "2:math-vocabulary": {
+   "none": "the point names no standard of these documents (\"DE M.1.2.s1\")",
+   "by": "code"
+  },
   "2:shopping-money": {
    "rows": [
     {
@@ -1680,6 +1748,10 @@
      "grade": "2"
     }
    ],
+   "by": "code"
+  },
+  "2:convert-money-time-units": {
+   "none": "the point names no standard of these documents (\"DE MA.1-2.3.1.4\")",
    "by": "code"
   },
   "2:saving-deposits-withdrawals": {
@@ -1777,6 +1849,10 @@
    ],
    "by": "review"
   },
+  "2:benchmark-quantities": {
+   "none": "the point names no standard of these documents (\"DE M1/2.3.3.3\")",
+   "by": "code"
+  },
   "2:equal-groups-times": {
    "rows": [
     {
@@ -1825,6 +1901,10 @@
      "grade": "3"
     }
    ],
+   "by": "code"
+  },
+  "2:times-table-strategies": {
+   "none": "the point names no standard of these documents (\"DE MA.1-2.2.6.3\")",
    "by": "code"
   },
   "2:scaled-pictograph": {
@@ -1936,6 +2016,10 @@
    ],
    "by": "code"
   },
+  "2:routes-on-a-plan": {
+   "none": "the point names no standard of these documents (\"DE M1/2.2.1.2\")",
+   "by": "code"
+  },
   "2:tangram-orientation": {
    "none": "The page compares the orientation of finished tangram figures with a shadow; nothing is composed, so 1.G.A.2 (compose shapes) does not describe it, and Common Core names no standard for orientation in these grades.",
    "by": "review"
@@ -1994,6 +2078,10 @@
    ],
    "by": "code"
   },
+  "3:clever-calculating": {
+   "none": "the point names no standard of these documents (\"DE M.P.2.3\")",
+   "by": "code"
+  },
   "3:column-regrouping": {
    "rows": [
     {
@@ -2023,6 +2111,10 @@
     }
    ],
    "by": "review"
+  },
+  "3:choose-method-exact-or-estimate": {
+   "none": "the point names no standard of these documents (\"DE M.1.7.k1\")",
+   "by": "code"
   },
   "3:magic-squares": {
    "rows": [
@@ -2139,6 +2231,10 @@
    ],
    "by": "code"
   },
+  "3:written-multiplication": {
+   "none": "the point names no standard of these documents (\"DE MA.3.2.10\")",
+   "by": "code"
+  },
   "3:scaled-graphs": {
    "rows": [
     {
@@ -2187,6 +2283,10 @@
      "grade": "4"
     }
    ],
+   "by": "code"
+  },
+  "3:convert-and-order-quantities": {
+   "none": "the point names no standard of these documents (\"DE M3/4.3.2.2\")",
    "by": "code"
   },
   "3:old-body-measures": {
@@ -2238,6 +2338,10 @@
    ],
    "by": "code"
   },
+  "3:divisibility-rules": {
+   "none": "the point names no standard of these documents (\"DE MA.3.2.7.4\")",
+   "by": "code"
+  },
   "3:muldiv-word-problems": {
    "rows": [
     {
@@ -2246,6 +2350,10 @@
      "grade": "3"
     }
    ],
+   "by": "code"
+  },
+  "3:order-of-operations": {
+   "none": "the point names no standard of these documents (\"DE MA.3.2.9.2\")",
    "by": "code"
   },
   "3:work-income-credit": {
@@ -2291,6 +2399,14 @@
      "grade": "3"
     }
    ],
+   "by": "code"
+  },
+  "3:information-in-word-problems": {
+   "none": "the point names no standard of these documents (\"DE M3/4.1.3.1\")",
+   "by": "code"
+  },
+  "3:word-problems-with-sketch": {
+   "none": "the point names no standard of these documents (\"DE M3/4.3.3.2\")",
    "by": "code"
   },
   "3:input-output": {
@@ -2356,6 +2472,10 @@
   "3:time-12-24": {
    "none": "24-hour time is not in the Common Core; 2.MD.C.7 and 3.MD.A.1 use the 12-hour clock with a.m. and p.m. only.",
    "by": "review"
+  },
+  "3:timetables": {
+   "none": "the point names no standard of these documents (\"DE M3/4.4.1.4\")",
+   "by": "code"
   },
   "3:unit-squares": {
    "rows": [
@@ -2432,6 +2552,10 @@
    ],
    "by": "code"
   },
+  "3:enlarge-reduce-grid": {
+   "none": "the point names no standard of these documents (\"DE M3/4.2.3.1\")",
+   "by": "code"
+  },
   "3:division-remainder": {
    "rows": [
     {
@@ -2472,6 +2596,10 @@
    ],
    "by": "review"
   },
+  "3:cube-nets-and-tipping": {
+   "none": "the point names no standard of these documents (\"DE M3/4.2.2.3\")",
+   "by": "code"
+  },
   "3:symmetry": {
    "rows": [
     {
@@ -2480,6 +2608,14 @@
      "grade": "4"
     }
    ],
+   "by": "code"
+  },
+  "3:frieze-patterns-tilings": {
+   "none": "the point names no standard of these documents (\"DE M3/4.2.4.1\")",
+   "by": "code"
+  },
+  "3:plans-and-perspectives": {
+   "none": "the point names no standard of these documents (\"DE M3/4.2.1.1\")",
    "by": "code"
   },
   "3:circles-with-compass": {
@@ -2688,6 +2824,10 @@
    "none": "The Common Core names no Kindergarten standard on what print, sound and screen texts use; SL.K.2 asks only to understand information presented through media.",
    "by": "review"
   },
+  "K:print-around-us": {
+   "none": "the point names no standard of these documents (\"READINESS:print-around-us\")",
+   "by": "code"
+  },
   "K:left-to-right": {
    "rows": [
     {
@@ -2752,6 +2892,10 @@
    ],
    "by": "code"
   },
+  "K:listening-to-noises": {
+   "none": "the point names no standard of these documents (\"READINESS:listening-to-noises\")",
+   "by": "code"
+  },
   "K:rhyme": {
    "rows": [
     {
@@ -2783,6 +2927,10 @@
     }
    ],
    "by": "review"
+  },
+  "K:long-and-short-words": {
+   "none": "the point names no standard of these documents (\"READINESS:long-and-short-words\")",
+   "by": "code"
   },
   "K:category-sort": {
    "rows": [
@@ -3231,6 +3379,10 @@
   },
   "K:tell-an-experience": {
    "none": "the point names no standard of these documents (\"READINESS:tell-an-experience\")",
+   "by": "code"
+  },
+  "K:dictate-a-story": {
+   "none": "the point names no standard of these documents (\"READINESS:dictate-a-story\")",
    "by": "code"
   },
   "K:describe-and-say-more": {
@@ -3898,6 +4050,14 @@
    ],
    "by": "review"
   },
+  "P:saint-martin-story": {
+   "none": "the point names no standard of these documents (\"READINESS:saint-martin-story\")",
+   "by": "code"
+  },
+  "P:carnival-word-cards": {
+   "none": "the point names no standard of these documents (\"READINESS:carnival-word-cards\")",
+   "by": "code"
+  },
   "1:rhyming": {
    "rows": [
     {
@@ -3908,6 +4068,10 @@
    ],
    "by": "code"
   },
+  "1:pictures-numbers-letters": {
+   "none": "the point names no standard of these documents (\"DE DE.1-2.3.1.2\")",
+   "by": "code"
+  },
   "1:letter-sound-intro": {
    "rows": [
     {
@@ -3916,6 +4080,10 @@
      "grade": "K"
     }
    ],
+   "by": "code"
+  },
+  "1:sit-and-hold-the-pencil": {
+   "none": "the point names no standard of these documents (\"DE D1/2.3.1.5 / D.2.1.s1 / DE.1-2.2.1.2\")",
    "by": "code"
   },
   "1:handwriting-start-and-line": {
@@ -5265,6 +5433,16 @@
    ],
    "by": "review"
   },
+  "2:unstressed-endings": {
+   "rows": [
+    {
+     "id": "L.2.2",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "code"
+  },
   "2:spelling-rules": {
    "rows": [
     {
@@ -5279,6 +5457,10 @@
     }
    ],
    "by": "review"
+  },
+  "2:hear-r-after-vowel": {
+   "none": "the point names no standard of these documents (\"DE D1/2.4.4.a.6\")",
+   "by": "code"
   },
   "2:check-spelling-in-a-dictionary": {
    "rows": [
@@ -5368,6 +5550,10 @@
    "none": "the point names no standard of these documents (\"READINESS:compare-with-adjectives\")",
    "by": "code"
   },
+  "2:describe-precisely-with-adjectives": {
+   "none": "the point names no standard of these documents (\"DE D1/2.4.3.6\")",
+   "by": "code"
+  },
   "2:adjective-or-adverb": {
    "rows": [
     {
@@ -5394,6 +5580,16 @@
      "id": "L.1.1.e",
      "rel": "teaches",
      "grade": "1"
+    }
+   ],
+   "by": "code"
+  },
+  "2:expansion-test": {
+   "rows": [
+    {
+     "id": "L.2.1",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "code"
@@ -5737,6 +5933,10 @@
    ],
    "by": "review"
   },
+  "2:read-a-kids-web-page": {
+   "none": "the point names no standard of these documents (\"DE D.3.3.s5 / s6 / D.3.3.3 / D.4.1.6\")",
+   "by": "code"
+  },
   "2:diagram-and-text": {
    "rows": [
     {
@@ -5924,6 +6124,10 @@
    ],
    "by": "code"
   },
+  "2:play-a-character": {
+   "none": "the point names no standard of these documents (\"DE D1/2.1.5.1 / .2 / .4\")",
+   "by": "code"
+  },
   "2:two-versions-of-a-tale": {
    "rows": [
     {
@@ -6018,6 +6222,10 @@
    "none": "the point names no standard of these documents (\"READINESS:listen-with-a-purpose\")",
    "by": "code"
   },
+  "2:observe-guess-conclude": {
+   "none": "the point names no standard of these documents (\"DE D1/2.1.4.1 / D3/4.1.4.1\")",
+   "by": "code"
+  },
   "2:discussion-roles": {
    "rows": [
     {
@@ -6034,6 +6242,10 @@
   },
   "2:polite-requests": {
    "none": "the point names no standard of these documents (\"READINESS:polite-requests\")",
+   "by": "code"
+  },
+  "2:body-language-and-views": {
+   "none": "the point names no standard of these documents (\"DE D.4.1.s1 / s2 / k1 / DE.3.5.2.1\")",
    "by": "code"
   },
   "2:formal-and-informal-english": {
@@ -6125,6 +6337,10 @@
    ],
    "by": "review"
   },
+  "3:hyphenate-at-line-end": {
+   "none": "the point names no standard of these documents (\"DE D3/4.4.4.a.1\")",
+   "by": "code"
+  },
   "3:suffixes-able-ment-ness-ful-less": {
    "rows": [
     {
@@ -6168,6 +6384,14 @@
    "none": "the point names no standard of these documents (\"READINESS:spell-common-words\")",
    "by": "code"
   },
+  "3:double-consonant-or-ie": {
+   "none": "the point names no standard of these documents (\"DE D3/4.4.4.a.2\")",
+   "by": "code"
+  },
+  "3:derive-from-the-word-stem": {
+   "none": "the point names no standard of these documents (\"DE D3/4.4.4.b.1\")",
+   "by": "code"
+  },
   "3:adding-endings-spelling": {
    "rows": [
     {
@@ -6193,6 +6417,10 @@
    ],
    "by": "review"
   },
+  "3:practise-with-a-word-card-file": {
+   "none": "the point names no standard of these documents (\"DE D3/4.4.4.1 / .4.4 / DE.3.2.5.1 / .5.2 / D3/4.4.4.5\")",
+   "by": "code"
+  },
   "3:compound-contractions-abbreviations": {
    "rows": [
     {
@@ -6215,6 +6443,10 @@
   "3:cursive-sentences": {
    "none": "A Grade 2 cursive lesson does not address a standard about printing letters, and Common Core has no cursive standard to go beyond.",
    "by": "review"
+  },
+  "3:check-my-handwriting": {
+   "none": "the point names no standard of these documents (\"DE D3/4.3.1.1 / DE.3.2.1.1 / .3 / D3/4.3.1.3 / D.2.1.k1 / D3/4.3.1.2\")",
+   "by": "code"
   },
   "3:word-fields": {
    "rows": [
@@ -6296,6 +6528,10 @@
    ],
    "by": "review"
   },
+  "3:prefix-stem-suffix": {
+   "none": "the point names no standard of these documents (\"DE D3/4.4.3.1\")",
+   "by": "code"
+  },
   "3:root-clue-to-new-word": {
    "rows": [
     {
@@ -6349,6 +6585,16 @@
    "none": "the point names no standard of these documents (\"READINESS:look-up-base-form\")",
    "by": "code"
   },
+  "3:noun-staircase": {
+   "rows": [
+    {
+     "id": "L.3.1",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "code"
+  },
   "3:proofread-own-text": {
    "none": "the point names no standard of these documents (\"READINESS:proofread-own-text\")",
    "by": "code"
@@ -6390,6 +6636,10 @@
     }
    ],
    "by": "review"
+  },
+  "3:choose-a-reading-strategy": {
+   "none": "the point names no standard of these documents (\"DE D.3.2.g4 / g5 / D3/4.1.1.5 / D1/2.2.3.9\")",
+   "by": "code"
   },
   "3:central-message": {
    "rows": [
@@ -6533,6 +6783,10 @@
    "none": "the point names no standard of these documents (\"READINESS:du-or-sie\")",
    "by": "code"
   },
+  "3:compare-languages": {
+   "none": "the point names no standard of these documents (\"DE:compare-languages\")",
+   "by": "code"
+  },
   "3:short-talk": {
    "rows": [
     {
@@ -6542,6 +6796,10 @@
     }
    ],
    "by": "review"
+  },
+  "3:tell-with-a-story-card": {
+   "none": "the point names no standard of these documents (\"DE DE.3.1.1.1 / D.1.2.g2\")",
+   "by": "code"
   },
   "3:feedback-on-a-talk": {
    "none": "the point names no standard of these documents (\"READINESS:feedback-on-a-talk\")",
@@ -6569,6 +6827,10 @@
      "grade": "3"
     }
    ],
+   "by": "code"
+  },
+  "3:check-statements-against-text": {
+   "none": "the point names no standard of these documents (\"DE DE.3.3.3.3\")",
    "by": "code"
   },
   "3:prior-knowledge": {
@@ -6608,6 +6870,10 @@
     }
    ],
    "by": "review"
+  },
+  "3:media-and-what-they-are-for": {
+   "none": "the point names no standard of these documents (\"DE D.5.1.4 / D3/4.2.1.6\")",
+   "by": "code"
   },
   "3:domain-words-in-a-text": {
    "rows": [
@@ -6667,6 +6933,10 @@
    "none": "the point names no standard of these documents (\"READINESS:text-purposes\")",
    "by": "code"
   },
+  "3:story-report-opinion": {
+   "none": "the point names no standard of these documents (\"DE D3/4.4.3.14\")",
+   "by": "code"
+  },
   "3:who-wrote-it-and-why": {
    "none": "the point names no standard of these documents (\"READINESS:who-wrote-it-and-why\")",
    "by": "code"
@@ -6693,6 +6963,10 @@
   },
   "3:information-sources": {
    "none": "the point names no standard of these documents (\"READINESS:information-sources\")",
+   "by": "code"
+  },
+  "3:check-sources": {
+   "none": "the point names no standard of these documents (\"DE D.4.2.4 / D.3.3.k9 / DE.3.4.5.1\")",
    "by": "code"
   },
   "3:opinion-and-reasons": {
@@ -6808,6 +7082,10 @@
      "grade": "3"
     }
    ],
+   "by": "code"
+  },
+  "3:endings-that-agree": {
+   "none": "the point names no standard of these documents (\"DE D3/4.4.4.c.3 / DE.3.5.5.3\")",
    "by": "code"
   },
   "3:take-notes-and-sort": {
@@ -6933,6 +7211,16 @@
    ],
    "by": "code"
   },
+  "3:adjective-suffixes-ig-lich": {
+   "rows": [
+    {
+     "id": "L.3.4",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "code"
+  },
   "3:prepositional-phrases": {
    "rows": [
     {
@@ -7027,6 +7315,10 @@
      "grade": "3"
     }
    ],
+   "by": "code"
+  },
+  "3:collect-ideas-before-writing": {
+   "none": "the point names no standard of these documents (\"DE D3/4.3.2.2 / DE.3.5.7.2 / D.2.2.g5\")",
    "by": "code"
   },
   "3:story-opening": {
@@ -7200,6 +7492,16 @@
    "none": "the point names no standard of these documents (\"READINESS:poem-rhyme-simile-repetition\")",
    "by": "code"
   },
+  "3:elfchen": {
+   "rows": [
+    {
+     "id": "L.3.3",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "code"
+  },
   "3:write-a-poem": {
    "none": "the point names no standard of these documents (\"READINESS:write-a-poem\")",
    "by": "code"
@@ -7359,6 +7661,10 @@
    ],
    "by": "review"
   },
+  "K:flashlight-shadows": {
+   "none": "the point names no standard of these documents (\"READINESS:flashlight-shadows\")",
+   "by": "code"
+  },
   "K:safe-scientists": {
    "none": "NGSS sets no performance expectation for classroom safety; safe practice is part of every investigation of its science practices.",
    "by": "review"
@@ -7412,6 +7718,10 @@
    ],
    "by": "review"
   },
+  "K:harvest-festival": {
+   "none": "the point names no standard of these documents (\"READINESS:harvest-festival\")",
+   "by": "code"
+  },
   "K:seasons": {
    "rows": [
     {
@@ -7443,6 +7753,10 @@
     }
    ],
    "by": "review"
+  },
+  "K:our-tree-through-the-year": {
+   "none": "the point names no standard of these documents (\"READINESS:our-tree-through-the-year\")",
+   "by": "code"
   },
   "K:weather-temperature": {
    "rows": [
@@ -7539,6 +7853,10 @@
    ],
    "by": "code"
   },
+  "K:kita-garden": {
+   "none": "the point names no standard of these documents (\"READINESS:kita-garden\")",
+   "by": "code"
+  },
   "K:predict-and-observe": {
    "rows": [
     {
@@ -7611,6 +7929,18 @@
    ],
    "by": "code"
   },
+  "K:animals-prepare-for-winter": {
+   "none": "the point names no standard of these documents (\"READINESS:animals-prepare-for-winter\")",
+   "by": "code"
+  },
+  "K:caring-for-animals": {
+   "none": "the point names no standard of these documents (\"READINESS:caring-for-animals\")",
+   "by": "code"
+  },
+  "K:garden-minibeasts": {
+   "none": "the point names no standard of these documents (\"READINESS:garden-minibeasts\")",
+   "by": "code"
+  },
   "K:what-a-model-shows": {
    "none": "NGSS names \"distinguish between a model and the actual object it represents\" as a K-2 practice, not as a performance expectation.",
    "by": "review"
@@ -7666,6 +7996,14 @@
    ],
    "by": "review"
   },
+  "K:good-for-tomorrow": {
+   "none": "the point names no standard of these documents (\"DE GR 3.2.7.4\")",
+   "by": "code"
+  },
+  "K:build-instruments": {
+   "none": "the point names no standard of these documents (\"DE BG 8.4.3\")",
+   "by": "code"
+  },
   "K:observe-rocks": {
    "none": "NGSS sets no Kindergarten performance expectation about rocks; describing materials by observable properties is 2-PS1-1, two grades up.",
    "by": "review"
@@ -7677,6 +8015,10 @@
   "K:inventions-and-scientists": {
    "none": "NGSS treats science as a human endeavor in its connections, with no performance expectation about named scientists or inventions.",
    "by": "review"
+  },
+  "K:electricity-detectives": {
+   "none": "the point names no standard of these documents (\"READINESS:electricity-detectives\")",
+   "by": "code"
   },
   "K:body-needs": {
    "rows": [
@@ -7882,6 +8224,34 @@
    ],
    "by": "code"
   },
+  "P:baking-steps": {
+   "none": "the point names no standard of these documents (\"READINESS:baking-steps\")",
+   "by": "code"
+  },
+  "P:snow-tracks": {
+   "none": "the point names no standard of these documents (\"READINESS:snow-tracks\")",
+   "by": "code"
+  },
+  "P:dressing-order": {
+   "none": "the point names no standard of these documents (\"READINESS:dressing-order\")",
+   "by": "code"
+  },
+  "P:fire-brigade-kit": {
+   "none": "the point names no standard of these documents (\"READINESS:fire-brigade-kit\")",
+   "by": "code"
+  },
+  "P:caterpillar-to-butterfly": {
+   "none": "the point names no standard of these documents (\"READINESS:caterpillar-to-butterfly\")",
+   "by": "code"
+  },
+  "P:be-seen": {
+   "none": "the point names no standard of these documents (\"READINESS:be-seen\")",
+   "by": "code"
+  },
+  "P:forest-bingo": {
+   "none": "the point names no standard of these documents (\"READINESS:forest-bingo\")",
+   "by": "code"
+  },
   "1:five-senses": {
    "rows": [
     {
@@ -7965,6 +8335,10 @@
    ],
    "by": "code"
   },
+  "1:sow-and-plant": {
+   "none": "the point names no standard of these documents (\"DE:sow-and-plant\")",
+   "by": "code"
+  },
   "1:tree-parts": {
    "none": "the point names no standard of these documents (\"READINESS:tree-parts\")",
    "by": "code"
@@ -7973,12 +8347,20 @@
    "none": "the point names no standard of these documents (\"READINESS:tree-leaves-fruits\")",
    "by": "code"
   },
+  "1:conifers": {
+   "none": "the point names no standard of these documents (\"DE:conifers\")",
+   "by": "code"
+  },
   "1:spring-flowers": {
    "none": "the point names no standard of these documents (\"READINESS:spring-flowers\")",
    "by": "code"
   },
   "1:mushrooms-look-never-taste": {
    "none": "the point names no standard of these documents (\"READINESS:mushrooms-look-never-taste\")",
+   "by": "code"
+  },
+  "1:migrating-birds": {
+   "none": "the point names no standard of these documents (\"DE:migrating-birds\")",
    "by": "code"
   },
   "1:animal-parents": {
@@ -8182,6 +8564,10 @@
   },
   "1:animal-tracks": {
    "none": "the point names no standard of these documents (\"READINESS:animal-tracks\")",
+   "by": "code"
+  },
+  "1:winter-birds": {
+   "none": "the point names no standard of these documents (\"DE:winter-birds\")",
    "by": "code"
   },
   "1:design-a-raft": {
@@ -8512,6 +8898,10 @@
    "none": "NGSS K-2 names no standard on natural and human-made resources.",
    "by": "review"
   },
+  "2:thermometer-celsius": {
+   "none": "the point names no standard of these documents (\"DE:thermometer-celsius\")",
+   "by": "code"
+  },
   "2:ice-melt-fastest": {
    "rows": [
     {
@@ -8590,6 +8980,10 @@
   },
   "2:save-water-energy": {
    "none": "the point names no standard of these documents (\"READINESS:save-water-energy\")",
+   "by": "code"
+  },
+  "2:clean-air": {
+   "none": "the point names no standard of these documents (\"DE:clean-air\")",
    "by": "code"
   },
   "2:rolling-vehicles": {
@@ -8774,6 +9168,14 @@
    "none": "the point names no standard of these documents (\"READINESS:compare-habitats\")",
    "by": "code"
   },
+  "3:water-plants": {
+   "none": "the point names no standard of these documents (\"DE:water-plants\")",
+   "by": "code"
+  },
+  "3:animals-in-water": {
+   "none": "the point names no standard of these documents (\"DE:animals-in-water\")",
+   "by": "code"
+  },
   "3:the-eye": {
    "none": "the point names no standard of these documents (\"READINESS:the-eye\")",
    "by": "code"
@@ -8812,6 +9214,14 @@
     }
    ],
    "by": "review"
+  },
+  "3:weather-in-german-cities": {
+   "none": "the point names no standard of these documents (\"DE:weather-in-german-cities\")",
+   "by": "code"
+  },
+  "3:weather-forecast-online": {
+   "none": "the point names no standard of these documents (\"DE:weather-forecast-online\")",
+   "by": "code"
   },
   "3:seasons-weather": {
    "rows": [
@@ -8863,6 +9273,14 @@
    ],
    "by": "review"
   },
+  "3:bridge-types": {
+   "none": "the point names no standard of these documents (\"DE:bridge-types\")",
+   "by": "code"
+  },
+  "3:paper-profiles": {
+   "none": "the point names no standard of these documents (\"DE:paper-profiles\")",
+   "by": "code"
+  },
   "3:flower-parts": {
    "rows": [
     {
@@ -8875,6 +9293,10 @@
   },
   "3:grain-types": {
    "none": "the point names no standard of these documents (\"READINESS:grain-types\")",
+   "by": "code"
+  },
+  "3:potato": {
+   "none": "the point names no standard of these documents (\"DE:potato\")",
    "by": "code"
   },
   "3:life-cycles-compare": {
@@ -8925,6 +9347,10 @@
      "grade": "3"
     }
    ],
+   "by": "code"
+  },
+  "3:wolf-and-dog": {
+   "none": "the point names no standard of these documents (\"DE:wolf-and-dog\")",
    "by": "code"
   },
   "3:camouflage": {
@@ -8998,6 +9424,10 @@
      "grade": "3"
     }
    ],
+   "by": "code"
+  },
+  "3:balance-devices": {
+   "none": "the point names no standard of these documents (\"DE:balance-devices\")",
    "by": "code"
   },
   "3:plan-push-pull-test": {
@@ -9098,8 +9528,16 @@
    "none": "the point names no standard of these documents (\"READINESS:save-water\")",
    "by": "code"
   },
+  "3:water-pollution": {
+   "none": "the point names no standard of these documents (\"DE:water-pollution\")",
+   "by": "code"
+  },
   "3:electric-circuit": {
    "none": "the point names no standard of these documents (\"READINESS:electric-circuit\")",
+   "by": "code"
+  },
+  "3:how-a-device-works": {
+   "none": "the point names no standard of these documents (\"DE:how-a-device-works\")",
    "by": "code"
   },
   "3:energy-sources": {
@@ -9167,6 +9605,10 @@
   "3:safety-equipment": {
    "none": "NGSS sets no performance expectation for classroom safety; safe practice is part of every investigation of its science practices.",
    "by": "review"
+  },
+  "3:fire-triangle": {
+   "none": "the point names no standard of these documents (\"DE:fire-triangle\")",
+   "by": "code"
   },
   "3:planets": {
    "none": "No K-5 NGSS performance expectation asks for the order or kinds of planets; the solar system is a middle-school topic, and grade 5 Earth-and-space standards are about star brightness and shadow/day-night patterns.",
@@ -9301,6 +9743,10 @@
    ],
    "by": "review"
   },
+  "K:town-and-country": {
+   "none": "the point names no standard of these documents (\"DE BG 9.4.1\")",
+   "by": "code"
+  },
   "K:me-and-a-friend": {
    "rows": [
     {
@@ -9344,6 +9790,18 @@
     }
    ],
    "by": "review"
+  },
+  "K:special-places-of-faith": {
+   "none": "the point names no standard of these documents (\"DE BG 6.6.1 / 6.2.2\")",
+   "by": "code"
+  },
+  "K:festivals-of-the-world": {
+   "none": "the point names no standard of these documents (\"READINESS:festivals-of-the-world\")",
+   "by": "code"
+  },
+  "K:food-from-around-the-world": {
+   "none": "the point names no standard of these documents (\"DE BG 3.6.5\")",
+   "by": "code"
   },
   "K:long-ago-today": {
    "rows": [
@@ -9464,6 +9922,14 @@
    ],
    "by": "review"
   },
+  "K:children-conference": {
+   "none": "the point names no standard of these documents (\"READINESS:children-conference\")",
+   "by": "code"
+  },
+  "K:big-questions": {
+   "none": "the point names no standard of these documents (\"DE BG 6.1.2 / 6.1.3 / 6.5.2\")",
+   "by": "code"
+  },
   "K:transport-flying": {
    "rows": [
     {
@@ -9545,6 +10011,10 @@
    ],
    "by": "review"
   },
+  "K:helping-others": {
+   "none": "the point names no standard of these documents (\"DE BG 4.2.1 / 6.4.4\")",
+   "by": "code"
+  },
   "K:hot-cold-places": {
    "rows": [
     {
@@ -9592,6 +10062,10 @@
     }
    ],
    "by": "review"
+  },
+  "K:repair-not-throw-away": {
+   "none": "the point names no standard of these documents (\"READINESS:repair-not-throw-away\")",
+   "by": "code"
   },
   "K:our-flag": {
    "rows": [
@@ -9747,6 +10221,10 @@
    "none": "the point names no standard of these documents (\"READINESS:explore-the-neighbourhood\")",
    "by": "code"
   },
+  "1:our-town-places": {
+   "none": "the point names no standard of these documents (\"DE:our-town-places\")",
+   "by": "code"
+  },
   "1:fourth-of-july": {
    "rows": [
     {
@@ -9840,6 +10318,10 @@
    "none": "the point names no standard of these documents (\"READINESS:my-day\")",
    "by": "code"
   },
+  "1:media-in-my-day": {
+   "none": "the point names no standard of these documents (\"DE:media-in-my-day\")",
+   "by": "code"
+  },
   "1:my-timeline": {
    "rows": [
     {
@@ -9856,6 +10338,10 @@
   },
   "1:advent-lucia-christmas": {
    "none": "the point names no standard of these documents (\"READINESS:advent-lucia-christmas\")",
+   "by": "code"
+  },
+  "1:advent-nikolaus": {
+   "none": "the point names no standard of these documents (\"DE:advent-nikolaus\")",
    "by": "code"
   },
   "1:rules-in-places": {
@@ -10258,6 +10744,10 @@
    ],
    "by": "review"
   },
+  "2:german-holidays": {
+   "none": "the point names no standard of these documents (\"DE:german-holidays\")",
+   "by": "code"
+  },
   "2:landmarks": {
    "rows": [
     {
@@ -10272,6 +10762,10 @@
     }
    ],
    "by": "review"
+  },
+  "2:famous-buildings": {
+   "none": "the point names no standard of these documents (\"DE:famous-buildings\")",
+   "by": "code"
   },
   "2:the-two-pledges": {
    "rows": [
@@ -10365,6 +10859,10 @@
     }
    ],
    "by": "review"
+  },
+  "2:class-flea-market": {
+   "none": "the point names no standard of these documents (\"DE:class-flea-market\")",
+   "by": "code"
   },
   "2:pocket-money": {
    "none": "the point names no standard of these documents (\"READINESS:pocket-money\")",
@@ -10492,6 +10990,10 @@
    ],
    "by": "review"
   },
+  "3:compass-and-sun": {
+   "none": "the point names no standard of these documents (\"DE:compass-and-sun\")",
+   "by": "code"
+  },
   "3:map-scale": {
    "rows": [
     {
@@ -10511,6 +11013,18 @@
     }
    ],
    "by": "review"
+  },
+  "3:our-district": {
+   "none": "the point names no standard of these documents (\"DE:our-district\")",
+   "by": "code"
+  },
+  "3:regional-traffic-routes": {
+   "none": "the point names no standard of these documents (\"DE:regional-traffic-routes\")",
+   "by": "code"
+  },
+  "3:compare-transport": {
+   "none": "the point names no standard of these documents (\"DE:compare-transport\")",
+   "by": "code"
   },
   "3:where-people-live": {
    "rows": [
@@ -10607,6 +11121,10 @@
    ],
    "by": "review"
   },
+  "3:map-types": {
+   "none": "the point names no standard of these documents (\"DE:map-types\")",
+   "by": "code"
+  },
   "3:changing-laws": {
    "rows": [
     {
@@ -10682,6 +11200,14 @@
    ],
    "by": "review"
   },
+  "3:museum-and-archive": {
+   "none": "the point names no standard of these documents (\"DE:museum-and-archive\")",
+   "by": "code"
+  },
+  "3:history-in-media": {
+   "none": "the point names no standard of these documents (\"DE:history-in-media\")",
+   "by": "code"
+  },
   "3:three-sources-ask-answer": {
    "rows": [
     {
@@ -10711,6 +11237,10 @@
     }
    ],
    "by": "review"
+  },
+  "3:local-history-timeline": {
+   "none": "the point names no standard of these documents (\"DE:local-history-timeline\")",
+   "by": "code"
   },
   "3:then-and-now": {
    "rows": [
@@ -10811,6 +11341,14 @@
    ],
    "by": "review"
   },
+  "3:craft-to-factory": {
+   "none": "the point names no standard of these documents (\"DE:craft-to-factory\")",
+   "by": "code"
+  },
+  "3:jobs-for-everyone": {
+   "none": "the point names no standard of these documents (\"DE:jobs-for-everyone\")",
+   "by": "code"
+  },
   "3:barter-or-money": {
    "rows": [
     {
@@ -10854,6 +11392,10 @@
     }
    ],
    "by": "review"
+  },
+  "3:mayor-and-council": {
+   "none": "the point names no standard of these documents (\"DE:mayor-and-council\")",
+   "by": "code"
   },
   "3:three-branches": {
    "rows": [
@@ -10929,6 +11471,14 @@
    ],
    "by": "review"
   },
+  "3:media-functions": {
+   "none": "the point names no standard of these documents (\"DE:media-functions\")",
+   "by": "code"
+  },
+  "3:sustainable-shopping": {
+   "none": "the point names no standard of these documents (\"DE:sustainable-shopping\")",
+   "by": "code"
+  },
   "3:supply-demand-scarcity": {
    "none": "C3 3-5 names no standard for supply, demand and price; scarcity is D2.Eco.1.K-2, a band below.",
    "by": "review"
@@ -10997,6 +11547,10 @@
    "none": "the point names no standard of these documents (\"READINESS:inventions\")",
    "by": "code"
   },
+  "3:washboard-to-machine": {
+   "none": "the point names no standard of these documents (\"DE:washboard-to-machine\")",
+   "by": "code"
+  },
   "K:road-safety": {
    "rows": [
     {
@@ -11016,6 +11570,10 @@
     }
    ],
    "by": "review"
+  },
+  "K:school-way-practice": {
+   "none": "the point names no standard of these documents (\"READINESS:school-way-practice\")",
+   "by": "code"
   },
   "K:safety-gear": {
    "rows": [
@@ -11057,6 +11615,10 @@
     }
    ],
    "by": "review"
+  },
+  "K:tooth-brushing": {
+   "none": "the point names no standard of these documents (\"READINESS:tooth-brushing\")",
+   "by": "code"
   },
   "K:bug-bites-and-head-lice": {
    "rows": [
@@ -11137,6 +11699,10 @@
     }
    ],
    "by": "review"
+  },
+  "K:emergency-112": {
+   "none": "the point names no standard of these documents (\"READINESS:emergency-112\")",
+   "by": "code"
   },
   "K:keep-away-from-harmful-things": {
    "rows": [
@@ -11308,6 +11874,10 @@
    ],
    "by": "review"
   },
+  "K:shared-meal": {
+   "none": "the point names no standard of these documents (\"READINESS:shared-meal\")",
+   "by": "code"
+  },
   "K:food-allergies-keep-friends-safe": {
    "rows": [
     {
@@ -11462,6 +12032,10 @@
    ],
    "by": "review"
   },
+  "1:my-body-belongs-to-me": {
+   "none": "the point names no standard of these documents (\"DE:my-body-belongs-to-me\")",
+   "by": "code"
+  },
   "1:online-feels-wrong-get-help": {
    "rows": [
     {
@@ -11604,6 +12178,10 @@
     }
    ],
    "by": "review"
+  },
+  "1:healthy-lunchbox": {
+   "none": "the point names no standard of these documents (\"DE:healthy-lunchbox\")",
+   "by": "code"
   },
   "1:health-messages-in-media": {
    "rows": [
@@ -11803,6 +12381,10 @@
     }
    ],
    "by": "review"
+  },
+  "2:doctor-or-dentist": {
+   "none": "the point names no standard of these documents (\"DE:doctor-or-dentist\")",
+   "by": "code"
   },
   "2:how-did-my-goal-go": {
    "rows": [
@@ -12060,6 +12642,18 @@
    ],
    "by": "review"
   },
+  "3:production-and-price": {
+   "none": "the point names no standard of these documents (\"DE:production-and-price\")",
+   "by": "code"
+  },
+  "3:food-waste": {
+   "none": "the point names no standard of these documents (\"DE:food-waste\")",
+   "by": "code"
+  },
+  "3:regional-food": {
+   "none": "the point names no standard of these documents (\"DE:regional-food\")",
+   "by": "code"
+  },
   "3:sleep-screens-play": {
    "rows": [
     {
@@ -12124,6 +12718,14 @@
     }
    ],
    "by": "review"
+  },
+  "3:extinguish": {
+   "none": "the point names no standard of these documents (\"DE:extinguish\")",
+   "by": "code"
+  },
+  "3:fire-brigade": {
+   "none": "the point names no standard of these documents (\"DE:fire-brigade\")",
+   "by": "code"
   },
   "3:who-can-help": {
    "rows": [
@@ -12190,6 +12792,10 @@
    ],
    "by": "review"
   },
+  "3:first-aid-small-injuries": {
+   "none": "the point names no standard of these documents (\"DE:first-aid-small-injuries\")",
+   "by": "code"
+  },
   "3:signs-of-poisoning": {
    "rows": [
     {
@@ -12219,6 +12825,10 @@
     }
    ],
    "by": "review"
+  },
+  "3:beauty-ideals": {
+   "none": "the point names no standard of these documents (\"DE:beauty-ideals\")",
+   "by": "code"
   },
   "3:where-to-get-health-information": {
    "rows": [
@@ -12649,6 +13259,10 @@
    "none": "the point names no standard of these documents (\"readiness: visual logic\")",
    "by": "code"
   },
+  "K:picture-signs-for-order": {
+   "none": "the point names no standard of these documents (\"DE BG 7.5.6\")",
+   "by": "code"
+  },
   "K:grid-copy": {
    "none": "Grid copying is a visual-spatial readiness skill; \"K.G\" is a mathematics strand and no ELA or NGSS standard asks for it.",
    "by": "review"
@@ -12715,6 +13329,18 @@
   "3:latin-square-sudoku": {
    "none": "the point names no standard of these documents (\"LOGIC\")",
    "by": "code"
+  },
+  "K:put-materials-back": {
+   "rows": [
+    {
+     "id": "P-ATL 3",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "Caring for classroom materials is a goal of the Head Start ELOF (P-ATL 3); no Kindergarten standard of the Common Core or the national health standards names it."
   },
   "K:feelings": {
    "rows": [
@@ -12798,17 +13424,9 @@
    "by": "review",
    "noneSchool": "Solving a conflict with another child is a goal of the Head Start ELOF (P-SE 5); no Kindergarten standard of the Common Core or C3 names it."
   },
-  "K:put-materials-back": {
-   "rows": [
-    {
-     "id": "P-ATL 3",
-     "rel": "teaches",
-     "grade": "P",
-     "by": "authored"
-    }
-   ],
-   "by": "review",
-   "noneSchool": "Caring for classroom materials is a goal of the Head Start ELOF (P-ATL 3); no Kindergarten standard of the Common Core or the national health standards names it."
+  "K:kita-group-rules": {
+   "none": "the point names no standard of these documents (\"READINESS:kita-group-rules\")",
+   "by": "code"
   }
  }
 }

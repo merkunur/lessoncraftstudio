@@ -14,3 +14,5 @@ module.exports = {
   difficulty: { 1: { ...D, rows: 6, bankKinds: ['who', 'what', 'where'], kinds: { who: 2, what: 2, where: 2 } }, 2: D, 3: { ...D, rows: 7, bank: false } },
   i18n: { en: { title: "Fill In the Question Word", instruction: "Read the answer and find the highlighted words. Write the question word from the bank in the box." } },
 };
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G1-374'));

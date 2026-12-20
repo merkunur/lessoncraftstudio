@@ -6,3 +6,5 @@ module.exports = makeSuDe3dType({
   id: "G3-426", slug: "from-washboard-to-washing-machine", mode: "waschen", exerciseType: "story-sequencing",
   i18n: { en: {"title":"From Washboard to Washing Machine (German)","instruction":"Number how people washed clothes, from long ago to today."} },
 });
+// its German check cards (Stage G5, 2026-12-20): scripts/worksheet-gen/types/_shared/de-checks-g5.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G3-426'));

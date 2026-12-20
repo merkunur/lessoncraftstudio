@@ -113,7 +113,7 @@
     {
      "unit": "de1-aufgabenfamilien-rechengeschichten",
      "lesson": "1:missing-number-equations",
-     "n": 2,
+     "n": 3,
      "title": "Platzhalteraufgaben: Welche Zahl fehlt?",
      "type": "G1-218",
      "grade": "1"
@@ -323,7 +323,7 @@
     {
      "unit": "de1-ankommen",
      "lesson": "K:beginning-sounds",
-     "n": 7,
+     "n": 11,
      "title": "Anlaute hören: die Anlauttabelle",
      "type": "K-221",
      "grade": "1"
@@ -338,7 +338,7 @@
      "alts": [
       {
        "lesson": "1:letter-sound-intro#o-und-s",
-       "n": 4,
+       "n": 5,
        "title": "Die Buchstaben O o und S s",
        "type": "G1-684"
       }
@@ -354,7 +354,7 @@
      "alts": [
       {
        "lesson": "1:letter-sound-intro#o-und-s",
-       "n": 4,
+       "n": 5,
        "title": "Die Buchstaben O o und S s",
        "type": "G1-684"
       }
@@ -363,14 +363,14 @@
     {
      "unit": "de1-erste-buchstaben",
      "lesson": "1:letter-sound-intro#e-und-r",
-     "n": 6,
+     "n": 8,
      "title": "Die Buchstaben E e und R r",
      "type": "G1-686",
      "grade": "1",
      "alts": [
       {
        "lesson": "1:letter-sound-intro#o-und-s",
-       "n": 4,
+       "n": 5,
        "title": "Die Buchstaben O o und S s",
        "type": "G1-684"
       }
@@ -387,7 +387,7 @@
     {
      "unit": "de1-buchstaben-bis-weihnachten",
      "lesson": "1:letter-sound-intro#t-und-ei",
-     "n": 3,
+     "n": 4,
      "title": "Die Buchstaben T t und Ei ei",
      "type": "G1-690",
      "grade": "1"
@@ -395,7 +395,7 @@
     {
      "unit": "de1-buchstaben-bis-weihnachten",
      "lesson": "1:letter-sound-intro#f-und-h",
-     "n": 5,
+     "n": 6,
      "title": "Die Buchstaben F f und H h",
      "type": "G1-691",
      "grade": "1"
@@ -454,7 +454,7 @@
       },
       {
        "lesson": "1:letter-sound-intro#pf-und-ck",
-       "n": 5,
+       "n": 6,
        "title": "Pf pf und ck",
        "type": "G1-705"
       }
@@ -482,7 +482,7 @@
       },
       {
        "lesson": "1:letter-sound-intro#pf-und-ck",
-       "n": 5,
+       "n": 6,
        "title": "Pf pf und ck",
        "type": "G1-705"
       }
@@ -491,7 +491,7 @@
     {
      "unit": "de1-umlaute-und-seltene-buchstaben",
      "lesson": "1:letter-sound-intro#ss-ng-und-nk",
-     "n": 6,
+     "n": 7,
      "title": "ß, ng und nk",
      "type": "G1-706",
      "grade": "1",
@@ -510,7 +510,7 @@
       },
       {
        "lesson": "1:letter-sound-intro#pf-und-ck",
-       "n": 5,
+       "n": 6,
        "title": "Pf pf und ck",
        "type": "G1-705"
       }
@@ -533,7 +533,7 @@
     {
      "unit": "de1-ankommen",
      "lesson": "K:count-syllables",
-     "n": 6,
+     "n": 10,
      "title": "Silben klatschen und zählen",
      "type": "K-233",
      "grade": "1"
@@ -585,7 +585,7 @@
     {
      "unit": "de1-erste-buchstaben",
      "lesson": "K:sight-words-reading",
-     "n": 7,
+     "n": 9,
      "title": "Die ersten Merkwörter: ist, und, der, die, das",
      "type": "K-389",
      "grade": "1"
@@ -670,7 +670,7 @@
     {
      "unit": "de3-woerterbuch-und-rechtschreibung",
      "lesson": "3:prefixes-ver-vor",
-     "n": 5,
+     "n": 7,
      "title": "Wörter mit ver- und vor-",
      "type": "G3-669",
      "grade": "3"
@@ -679,8 +679,8 @@
    "ruledOut": [
     {
      "unit": "g1-sounds-spelling-syllables",
-     "lesson": "1:spell-picture-words",
-     "reason": "(F-5 review, German reader) Bilder beschriften has no box left once the unit check and the checks of the year have taken theirs, so the check had no Klasse 1 step while its title said Klasse 1-3. German Rechtschreibstrategien (verlängern, ableiten, ie, ß) begin in Klasse 2: the check is a Klasse 2-3 check, and a child of Klasse 1 who writes lautgetreu is placed with the Buchstaben und Laute and Lesen checks."
+     "lesson": "1:spell-picture-words#mit-kaestchen-beschriften",
+     "reason": "(F-5 review, German reader) Bilder beschriften has no box left once the unit check and the checks of the year have taken theirs, so the check had no Klasse 1 step while its title said Klasse 1-3. German Rechtschreibstrategien (verlängern, ableiten, ie, ß) begin in Klasse 2: the check is a Klasse 2-3 check, and a child of Klasse 1 who writes lautgetreu is placed with the Buchstaben und Laute and Lesen checks. (2026-12-20: the unit now cuts its Bilder-beschriften part from the lesson with Kästchen und Anfangsbuchstaben; the same step is dropped.)"
     }
    ]
   },
@@ -710,7 +710,21 @@
      "n": 1,
      "title": "Satzanfang, Nomen und Satzzeichen",
      "type": "G2-274",
-     "grade": "2"
+     "grade": "2",
+     "alts": [
+      {
+       "lesson": "2:sentence-boundaries#punkt-oder-fragezeichen",
+       "n": 2,
+       "title": "Punkt oder Fragezeichen?",
+       "type": "G2-282"
+      },
+      {
+       "lesson": "2:sentence-boundaries#saetze-berichtigen",
+       "n": 3,
+       "title": "Sätze berichtigen: Satzanfang und Satzzeichen",
+       "type": "G2-281"
+      }
+     ]
     },
     {
      "unit": "de3-saetze-untersuchen",
@@ -723,7 +737,7 @@
     {
      "unit": "de3-saetze-untersuchen",
      "lesson": "3:commas-in-lists",
-     "n": 4,
+     "n": 6,
      "title": "Das Komma bei Aufzählungen",
      "type": "G3-662",
      "grade": "3"
@@ -731,7 +745,7 @@
     {
      "unit": "de3-saetze-untersuchen",
      "lesson": "3:dialogue-and-description",
-     "n": 5,
+     "n": 8,
      "title": "Wörtliche Rede: Redezeichen setzen",
      "type": "G3-663",
      "grade": "3"
@@ -744,8 +758,8 @@
    "drop": [
     {
      "unit": "g1-sounds-spelling-syllables",
-     "lesson": "1:spell-picture-words",
-     "reason": "(F-5 review, German reader) Bilder beschriften has no box left once the unit check and the checks of the year have taken theirs, so the check had no Klasse 1 step while its title said Klasse 1-3. German Rechtschreibstrategien (verlängern, ableiten, ie, ß) begin in Klasse 2: the check is a Klasse 2-3 check, and a child of Klasse 1 who writes lautgetreu is placed with the Buchstaben und Laute and Lesen checks."
+     "lesson": "1:spell-picture-words#mit-kaestchen-beschriften",
+     "reason": "(F-5 review, German reader) Bilder beschriften has no box left once the unit check and the checks of the year have taken theirs, so the check had no Klasse 1 step while its title said Klasse 1-3. German Rechtschreibstrategien (verlängern, ableiten, ie, ß) begin in Klasse 2: the check is a Klasse 2-3 check, and a child of Klasse 1 who writes lautgetreu is placed with the Buchstaben und Laute and Lesen checks. (2026-12-20: the unit now cuts its Bilder-beschriften part from the lesson with Kästchen und Anfangsbuchstaben; the same step is dropped.)"
     }
    ]
   },

@@ -1684,10 +1684,14 @@
     {
      "id": "M.P.4.2",
      "rel": "teaches"
+    },
+    {
+     "id": "M.3.2.3",
+     "rel": "teaches"
     }
    ],
-   "why": "'wenden bei Sachaufgaben Rechenoperationen an' and translate the situation (share or make groups) into mathematics.",
-   "review": "author-all"
+   "why": "'wenden bei Sachaufgaben Rechenoperationen an' and translate the situation (share or make groups) into mathematics. M.3.2.3: Children continue and use quantity-price tables ('je mehr, desto teurer') to solve word problems: a proportional relationship in a Sachaufgabe.",
+   "review": "de-g6 2026-12-21"
   },
   "3:input-output": {
    "rows": [
@@ -2718,10 +2722,14 @@
     {
      "id": "D.2.3.2",
      "rel": "teaches"
+    },
+    {
+     "id": "D.1.1.2",
+     "rel": "teaches"
     }
    ],
-   "why": "Same skill as 2:synonyms (the moved part): vocabulary and Wortfelder.",
-   "review": "author-all"
+   "why": "Same skill as 2:synonyms (the moved part): vocabulary and Wortfelder. D.1.1.2: Children build and use precise vocabulary: word fields 'gehen/sehen' (Kl. 3), the word field 'sagen' (Kl. 2), and choosing everyday vs. school language when speaking.",
+   "review": "de-g6 2026-12-21"
   },
   "2:verb-forms": {
    "rows": [
@@ -2874,10 +2882,14 @@
     {
      "id": "D.5.4.2",
      "rel": "teaches"
+    },
+    {
+     "id": "D.1.1.2",
+     "rel": "teaches"
     }
    ],
-   "why": "The wording names 'Wortfelder'; telling close verbs apart (gehen: schlendern / rennen) is exact vocabulary work.",
-   "review": "author-all"
+   "why": "The wording names 'Wortfelder'; telling close verbs apart (gehen: schlendern / rennen) is exact vocabulary work. D.1.1.2: Children build and use precise vocabulary: word fields 'gehen/sehen' (Kl. 3), the word field 'sagen' (Kl. 2), and choosing everyday vs. school language when speaking.",
+   "review": "de-g6 2026-12-21"
   },
   "3:person-words": {
    "rows": [
@@ -9904,10 +9916,14 @@
     {
      "id": "M.3.2.1",
      "rel": "teaches"
+    },
+    {
+     "id": "M.3.2.3",
+     "rel": "teaches"
     }
    ],
-   "why": "The German C4 lesson \"Menge und Preis: Preistabellen fortsetzen und nutzen\" was written for this line and teaches it.",
-   "review": "de-c4 2026-12-17"
+   "why": "The German C4 lesson \"Menge und Preis: Preistabellen fortsetzen und nutzen\" was written for this line and teaches it. M.3.2.3: Children continue and use quantity-price tables ('je mehr, desto teurer') to solve word problems: a proportional relationship in a Sachaufgabe.",
+   "review": "de-g6 2026-12-21"
   },
   "3:does-the-result-fit": {
    "none": "not yet read against this curriculum",
@@ -10030,9 +10046,14 @@
    "review": "de-c4 2026-12-17"
   },
   "2:everyday-and-school-language": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "Children build and use precise vocabulary: word fields 'gehen/sehen' (Kl. 3), the word field 'sagen' (Kl. 2), and choosing everyday vs. school language when speaking. D.1.1.2: Children build and use precise vocabulary: word fields 'gehen/sehen' (Kl. 3), the word field 'sagen' (Kl. 2), and choosing everyday vs. school language when speaking.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "D.1.1.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:talk-about-my-learning": {
    "none": "not yet read against this curriculum",

@@ -3935,10 +3935,14 @@
     {
      "id": "HSU1/2.5.1.4",
      "rel": "extends"
+    },
+    {
+     "id": "HSU1/2.5.1.3",
+     "rel": "teaches"
     }
    ],
-   "why": "The map key is named in 3/4: 'lesen Karten und berücksichtigen dabei zentrale Kartenmerkmale (z. B. … Kartenzeichen und Legende …)'. The 1/2 line asks only for 'einfache Pläne (z. B. Skizzen und Grundrisse) von vertrauten Räumen', which a map with a key goes beyond.",
-   "review": "author-rest"
+   "why": "The map key is named in 3/4: 'lesen Karten und berücksichtigen dabei zentrale Kartenmerkmale (z. B. … Kartenzeichen und Legende …)'. The 1/2 line asks only for 'einfache Pläne (z. B. Skizzen und Grundrisse) von vertrauten Räumen', which a map with a key goes beyond. HSU1/2.5.1.3: Children locate things in their classroom with position words, follow and describe routes on a grid plan, and sketch their way to school.",
+   "review": "de-g6 2026-12-21"
   },
   "1:family-generations": {
    "rows": [
@@ -3997,10 +4001,14 @@
     {
      "id": "HSU3/4.5.1.4",
      "rel": "prepares"
+    },
+    {
+     "id": "HSU1/2.5.1.i2",
+     "rel": "teaches"
     }
    ],
-   "why": "Continents appear only in 3/4, as an example of the 'geographischen (z. B. Gebirge, Gewässer, Kontinente) Gliederung', when children 'setzen den Heimatort in Beziehung zu größeren räumlichen Einheiten'.",
-   "review": "author-rest"
+   "why": "Continents appear only in 3/4, as an example of the 'geographischen (z. B. Gebirge, Gewässer, Kontinente) Gliederung', when children 'setzen den Heimatort in Beziehung zu größeren räumlichen Einheiten'. HSU1/2.5.1.i2: Near: the places of their own town; far: the continents and oceans on the world map and globe.",
+   "review": "de-g6 2026-12-21"
   },
   "2:family-relationships": {
    "rows": [
@@ -4157,10 +4165,18 @@
     {
      "id": "HSU1/2.5.3.i2",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.5.1.i1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.5.3.i3",
+     "rel": "teaches"
     }
    ],
-   "why": "'berücksichtigen wichtige Verkehrsregeln und Verkehrszeichen': the sheets teach the knowledge half (what each sign means). Acting on it in traffic is practised outside. The signs must be the German ones.",
-   "review": "author-rest"
+   "why": "'berücksichtigen wichtige Verkehrsregeln und Verkehrszeichen': the sheets teach the knowledge half (what each sign means). Acting on it in traffic is practised outside. The signs must be the German ones. HSU1/2.5.1.i1: Classroom plan, the way to school with its danger points, and the school's surroundings explored on foot. HSU1/2.5.3.i3: Children mark the dangerous spots on their way to school, learn to be seen, and ride a scooter course (slalom, braking, shoulder check, hand signals) in a safe space.",
+   "review": "de-g6 2026-12-21"
   },
   "2:healthy-habits-why": {
    "rows": [
@@ -5526,9 +5542,14 @@
    "review": "batch-k 2026-11-23"
   },
   "K:sleep-play": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "Children set a two-week goal such as playing outdoors every day, and (Klasse 1 lesson) sort whole-body active games from quiet pastimes. HSU1/2.2.2.i2: Children set a two-week goal such as playing outdoors every day, and (Klasse 1 lesson) sort whole-body active games from quiet pastimes.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU1/2.2.2.i2",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:trusted-adults": {
    "none": "not yet read against this curriculum",
@@ -5596,14 +5617,24 @@
    "review": "batch-k 2026-11-23"
   },
   "1:shadow-through-day": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 1 science and health pages of the English year (Stage D-5 batch 1); no unit teaches it yet. Read it against the wording when the Grade 1 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "Children chart daylight hours month by month, observe the moon over a month and the shadow over a day, linking natural rhythms to day, month and year. HSU1/2.4.1.2: Children chart daylight hours month by month, observe the moon over a month and the shadow over a day, linking natural rhythms to day, month and year.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:moon-journal": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 1 science and health pages of the English year (Stage D-5 batch 1); no unit teaches it yet. Read it against the wording when the Grade 1 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "Children chart daylight hours month by month, observe the moon over a month and the shadow over a day, linking natural rhythms to day, month and year. HSU1/2.4.1.2: Children chart daylight hours month by month, observe the moon over a month and the shadow over a day, linking natural rhythms to day, month and year.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:day-night-sky": {
    "none": "not yet read against this curriculum",
@@ -5611,9 +5642,14 @@
    "review": "batch-k 2026-11-23"
   },
   "1:daylight-hours": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 1 science and health pages of the English year (Stage D-5 batch 1); no unit teaches it yet. Read it against the wording when the Grade 1 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "Children chart daylight hours month by month, observe the moon over a month and the shadow over a day, linking natural rhythms to day, month and year. HSU1/2.4.1.2: Children chart daylight hours month by month, observe the moon over a month and the shadow over a day, linking natural rhythms to day, month and year.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:animal-parents": {
    "none": "not yet read against this curriculum",
@@ -5711,9 +5747,18 @@
    "review": "batch-k 2026-11-23"
   },
   "2:landform-model": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "Children build a landscape model and draw it from above, draw their way to school as a map, and draw their own map with a legend. HSU1/2.5.1.5: Children build a landscape model and draw it from above, draw their way to school as a map, and draw their own map with a legend. HSU1/2.5.1.i3: Children read a classroom plan from above and draw their own model from the side and from above, seeing the plan as a picture of reality.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU1/2.5.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.5.1.i3",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:water-on-earth": {
    "none": "not yet read against this curriculum",
@@ -5805,9 +5850,14 @@
    "review": "batch-k 2026-11-23"
   },
   "2:three-ways-healthy": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "Children sort healthy actions into body (sleep, eat, move), feelings and friendships and explain how each keeps them healthy and well. HSU1/2.2.2.3: Children sort healthy actions into body (sleep, eat, move), feelings and friendships and explain how each keeps them healthy and well.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU1/2.2.2.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:who-helps-me-choose": {
    "none": "not yet read against this curriculum",
@@ -5815,14 +5865,24 @@
    "review": "batch-k 2026-11-23"
   },
   "2:ad-detective": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "Children sort the media of their day (listening, paper, screen), note how long they used them, and look at advertising in their media. HSU1/2.1.2.i1: Children sort the media of their day (listening, paper, screen), note how long they used them, and look at advertising in their media.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU1/2.1.2.i1",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:health-goal": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "Children set a two-week goal such as playing outdoors every day, and (Klasse 1 lesson) sort whole-body active games from quiet pastimes. HSU1/2.2.2.i2: Children set a two-week goal such as playing outdoors every day, and (Klasse 1 lesson) sort whole-body active games from quiet pastimes.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU1/2.2.2.i2",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:nurse-doctor-dentist": {
    "none": "not yet read against this curriculum",
@@ -5900,9 +5960,14 @@
    "review": "batch-k 2026-11-23"
   },
   "3:climates-of-the-world": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 3 science and health pages of the English year (Stage D-5 batch 3); no unit teaches it yet. Read it against the wording when the Grade 3 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "Ways of life in desert, mountains, coast and plain and in the climate zones of the earth. HSU3/4.5.2.i1: Ways of life in desert, mountains, coast and plain and in the climate zones of the earth.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU3/4.5.2.i1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:weather-problem": {
    "none": "not yet read against this curriculum",
@@ -5915,9 +5980,14 @@
    "review": "batch-k 2026-11-23"
   },
   "3:mealworm-life-cycle": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 3 science and health pages of the English year (Stage D-5 batch 3); no unit teaches it yet. Read it against the wording when the Grade 3 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "Children keep mealworms for several weeks, draw and measure them with dates and record the stages. HSU3/4.3.1.1: Children keep mealworms for several weeks, draw and measure them with dates and record the stages.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU3/4.3.1.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:traits-from-parents": {
    "none": "not yet read against this curriculum",
@@ -5950,9 +6020,22 @@
    "review": "batch-k 2026-11-23"
   },
   "3:habitat-change": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 3 science and health pages of the English year (Stage D-5 batch 3); no unit teaches it yet. Read it against the wording when the Grade 3 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "Children see how residents' different interests shape a decision about a dog park or skate park, and how a new motorway reshapes a forest. HSU3/4.5.2.2: Children see how residents' different interests shape a decision about a dog park or skate park, and how a new motorway reshapes a forest. HSU3/4.5.2.4: Children judge two solutions (green bridge, tunnel) for a forest split by a motorway and propose a solution to a local problem in a letter to the council. HSU3/4.5.2.i2: Protecting nature (green bridge for a split forest) and culture (museum and archive preserve heritage).",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU3/4.5.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.5.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.5.2.i2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:how-germs-spread": {
    "none": "not yet read against this curriculum",
@@ -5965,14 +6048,28 @@
    "review": "batch-k 2026-11-23"
   },
   "3:sleep-screens-play": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 3 science and health pages of the English year (Stage D-5 batch 3); no unit teaches it yet. Read it against the wording when the Grade 3 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "Children chart a day's sleep, screen and movement time against what children need and set themselves a goal for more active time. HSU3/4.2.2.i3: Children chart a day's sleep, screen and movement time against what children need and set themselves a goal for more active time.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU3/4.2.2.i3",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:what-sways-my-choices": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 3 science and health pages of the English year (Stage D-5 batch 3); no unit teaches it yet. Read it against the wording when the Grade 3 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "Children see how advertising, online videos, family and friends steer their choices and unmask what was changed in an advertising photo. HSU3/4.1.2.3: Children see how advertising, online videos, family and friends steer their choices and unmask what was changed in an advertising photo. HSU3/4.1.2.i2: Advertising as the instrument that steers buying and leisure: children analyse its influence and the retouching in ad photos.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU3/4.1.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.1.2.i2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:goal-plan-track": {
    "none": "not yet read against this curriculum",
@@ -5990,14 +6087,24 @@
    "review": "batch-k 2026-11-23"
   },
   "3:big-feelings": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 3 science and health pages of the English year (Stage D-5 batch 3); no unit teaches it yet. Read it against the wording when the Grade 3 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "Children name a feeling, rate its strength, choose a way to calm down and say what they need - attending to their own feelings for wellbeing. HSU3/4.2.2.1: Children name a feeling, rate its strength, choose a way to calm down and say what they need - attending to their own feelings for wellbeing.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU3/4.2.2.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:solve-a-conflict": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 3 science and health pages of the English year (Stage D-5 batch 3); no unit teaches it yet. Read it against the wording when the Grade 3 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "Children practise the five mediation steps, reach 'a solution everyone can live with' as a class, and give criticism constructively (praise first, then a tip). HSU3/4.1.1.1: Children practise the five mediation steps, reach 'a solution everyone can live with' as a class, and give criticism constructively (praise first, then a tip).",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU3/4.1.1.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:say-no-walk-away": {
    "none": "not yet read against this curriculum",
@@ -6080,19 +6187,38 @@
    "review": "batch-sk 2026-11-24"
   },
   "1:rules-in-places": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "why": "Children hold a first Klassenrat, decide by tally how class duties rotate, and explain why different places need different rules. HSU1/2.1.1.3: Children hold a first Klassenrat, decide by tally how class duties rotate, and explain why different places need different rules.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU1/2.1.1.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:class-meeting": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "why": "Children hold a first Klassenrat, decide by tally how class duties rotate, and explain why different places need different rules. HSU1/2.1.1.3: Children hold a first Klassenrat, decide by tally how class duties rotate, and explain why different places need different rules. HSU1/2.1.1.i1: Class community: Klassenrat with talk rules and duties, values of living together, and a class vote counted on a tally.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU1/2.1.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.1.1.i1",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:good-citizen": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "why": "Class community: Klassenrat with talk rules and duties, values of living together, and a class vote counted on a tally. HSU1/2.1.1.i1: Class community: Klassenrat with talk rules and duties, values of living together, and a class vote counted on a tally.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU1/2.1.1.i1",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:leaders-jobs": {
    "none": "not yet read against this curriculum",
@@ -6100,14 +6226,24 @@
    "review": "batch-s1 2026-11-24"
   },
   "1:old-postcard-clues": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "why": "Children read clues from an old postcard and photo, ask questions of them, and compare two accounts of one day to see what only one source tells - so the past can't be fully known. HSU1/2.4.2.2: Children read clues from an old postcard and photo, ask questions of them, and compare two accounts of one day to see what only one source tells - so the past can't be fully known.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU1/2.4.2.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:ask-someone-older": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "why": "Children build their own life timeline from birth and interview an older person as a source. HSU1/2.4.2.i1: Children build their own life timeline from birth and interview an older person as a source.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU1/2.4.2.i1",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:school-play-long-ago": {
    "none": "not yet read against this curriculum",
@@ -6124,10 +6260,13 @@
    }
   },
   "1:city-suburb-town": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages. [pages-review de.review-new-2026-12-09.json, HSU1/2.5.1.2 teaches] Add: „Unser Wohnort: Stadt oder Land?“ is „vergleichen verschiedene räumliche Situationen (z. B. … ländlich oder städtisch)“.",
-   "review": "batch-s1 2026-11-24",
+   "why": "On a walk round the school children record what they notice and draw what matters most to them, and describe their own place. HSU1/2.5.1.1: On a walk round the school children record what they notice and draw what matters most to them, and describe their own place.",
+   "review": "de-g6 2026-12-21",
    "rows": [
+    {
+     "id": "HSU1/2.5.1.1",
+     "rel": "teaches"
+    },
     {
      "id": "HSU1/2.5.1.2",
      "rel": "teaches"
@@ -6143,9 +6282,14 @@
    "review": "batch-s1 2026-11-24"
   },
   "1:caring-for-places": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "why": "Children decide what protects or harms the schoolyard and write a proposal; they pack a waste-free break and collect reuse ideas. HSU1/2.5.2.i2: Children decide what protects or harms the schoolyard and write a proposal; they pack a waste-free break and collect reuse ideas.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU1/2.5.2.i2",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:us-symbols": {
    "none": "not yet read against this curriculum",
@@ -6188,9 +6332,22 @@
    "review": "batch-s1 2026-11-24"
   },
   "2:class-agreement": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 2 social studies pages of the English year (Stage D-5 batch S2); no unit teaches it yet. Read it against the wording when the Grade 2 social studies units are placed and this language gets its pages.",
-   "review": "batch-s2 2026-11-25"
+   "why": "Children choose a fair way to settle a dispute, and compare their own and a partner's opinion to write one shared class sentence - a compromise. HSU1/2.1.1.1: Children choose a fair way to settle a dispute, and compare their own and a partner's opinion to write one shared class sentence - a compromise. HSU1/2.1.1.2: Children read another person's feelings from face, body and voice and put themselves in the other's place; they hear and compare a partner's view on a class rule. HSU1/2.1.1.4: Children say what they feel and need with an I-message and take a partner's different wish into account in a class agreement.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU1/2.1.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.1.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.1.1.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:community-laws": {
    "none": "not yet read against this curriculum",
@@ -6208,9 +6365,14 @@
    "review": "batch-s2 2026-11-25"
   },
   "2:places-change": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 2 social studies pages of the English year (Stage D-5 batch S2); no unit teaches it yet. Read it against the wording when the Grade 2 social studies units are placed and this language gets its pages.",
-   "review": "batch-s2 2026-11-25"
+   "why": "Children compare a place before and after, say whether nature or people changed it, describe a changed place near school and why a town grew. HSU1/2.4.2.3: Children compare a place before and after, say whether nature or people changed it, describe a changed place near school and why a town grew.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU1/2.4.2.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:disaster-ready": {
    "none": "not yet read against this curriculum",
@@ -6247,19 +6409,34 @@
    "review": "batch-s2 2026-11-25"
   },
   "2:two-accounts": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 2 social studies pages of the English year (Stage D-5 batch S2); no unit teaches it yet. Read it against the wording when the Grade 2 social studies units are placed and this language gets its pages.",
-   "review": "batch-s2 2026-11-25"
+   "why": "Children read clues from an old postcard and photo, ask questions of them, and compare two accounts of one day to see what only one source tells - so the past can't be fully known. HSU1/2.4.2.2: Children read clues from an old postcard and photo, ask questions of them, and compare two accounts of one day to see what only one source tells - so the past can't be fully known.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU1/2.4.2.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:old-photo-questions": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 2 social studies pages of the English year (Stage D-5 batch S2); no unit teaches it yet. Read it against the wording when the Grade 2 social studies units are placed and this language gets its pages.",
-   "review": "batch-s2 2026-11-25"
+   "why": "Children read clues from an old postcard and photo, ask questions of them, and compare two accounts of one day to see what only one source tells - so the past can't be fully known. HSU1/2.4.2.2: Children read clues from an old postcard and photo, ask questions of them, and compare two accounts of one day to see what only one source tells - so the past can't be fully known.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU1/2.4.2.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:why-town-changed": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 2 social studies pages of the English year (Stage D-5 batch S2); no unit teaches it yet. Read it against the wording when the Grade 2 social studies units are placed and this language gets its pages.",
-   "review": "batch-s2 2026-11-25"
+   "why": "Children compare a place before and after, say whether nature or people changed it, describe a changed place near school and why a town grew. HSU1/2.4.2.3: Children compare a place before and after, say whether nature or people changed it, describe a changed place near school and why a town grew.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU1/2.4.2.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:tools-and-skills": {
    "none": "not yet read against this curriculum",
@@ -6319,9 +6496,14 @@
    "review": "batch-s3 2026-11-25"
   },
   "3:where-people-live": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages.",
-   "review": "batch-s3 2026-11-25"
+   "why": "Children explain why people settle in German regions (Alps, Ruhrgebiet, Rhein-Main) and how rivers, coasts and flat land shape transport and trade. HSU3/4.5.2.3: Children explain why people settle in German regions (Alps, Ruhrgebiet, Rhein-Main) and how rivers, coasts and flat land shape transport and trade.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU3/4.5.2.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:towns-near-resources": {
    "none": "not yet read against this curriculum",
@@ -6344,10 +6526,13 @@
    "review": "batch-s3 2026-11-25"
   },
   "3:ways-to-decide": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages. [pages-review de.review-new-2026-12-09.json, HSU3/4.1.1.3 teaches] Add: L412 runs „eine geheime Klassensprecherwahl“ — the objective's own example „demokratische Prinzipien … (z. B. bei der Klassensprecherwahl)“. [pages-review de.review-new-2026-12-09.json, HSU3/4.1.1.i3 teaches] Add: „in der Gemeinde der Gemeinderat entscheidet und die Bürgermeisterin … sie leitet“ = „Ämter (z. B. Bürgermeister, Gemeinderat/Stadtrat)“.",
-   "review": "batch-s3 2026-11-25",
+   "why": "Children run a secret class-speaker election (candidates, ballot, urn, public count) and read a vote to see that the majority decides. HSU3/4.1.1.i1: Children run a secret class-speaker election (candidates, ballot, urn, public count) and read a vote to see that the majority decides.",
+   "review": "de-g6 2026-12-21",
    "rows": [
+    {
+     "id": "HSU3/4.1.1.i1",
+     "rel": "teaches"
+    },
     {
      "id": "HSU3/4.1.1.3",
      "rel": "teaches"
@@ -6362,15 +6547,31 @@
    }
   },
   "3:community-problem": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages.",
-   "review": "batch-s3 2026-11-25"
+   "why": "Children link people's different views on a dog park or skate park to their interests, then weigh costs and benefits to solve a problem for the whole community. HSU3/4.1.1.i2: Children link people's different views on a dog park or skate park to their interests, then weigh costs and benefits to solve a problem for the whole community. HSU3/4.5.2.4: Children judge two solutions (green bridge, tunnel) for a forest split by a motorway and propose a solution to a local problem in a letter to the council.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU3/4.1.1.i2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.5.2.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:primary-secondary": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages. [pages-review de.review-new-2026-12-09.json, HSU3/4.4.2.i2 teaches] Add: L442 sorts „Schriftquelle, Bildquelle, Sachquelle und mündliche Quelle“ = „Quellen als Grundlage historischen Wissens (… Text-, Bild- und Sachquellen sowie Zeitzeugen)“. [pages-review de.review-new-2026-12-09.json, HSU3/4.4.3.i2 teaches] Add: „unterscheiden Sagen, die erfunden sind, von Quellen“ = „Darstellungen von Geschichte (z. B. in Sagen, Legenden …)“.",
-   "review": "batch-s3 2026-11-25",
+   "why": "Children compare life around 1900 with today, place local and national events on a double timeline adding events from their own place, and look for sources in their town. HSU3/4.4.2.3: Children compare life around 1900 with today, place local and national events on a double timeline adding events from their own place, and look for sources in their town. HSU3/4.4.2.i1: Traces of the past in their own place, causes and effects in a town's history, and own-place events on a timeline.",
+   "review": "de-g6 2026-12-21",
    "rows": [
+    {
+     "id": "HSU3/4.4.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.4.2.i1",
+     "rel": "teaches"
+    },
     {
      "id": "HSU3/4.4.2.i2",
      "rel": "teaches"
@@ -6385,14 +6586,28 @@
    }
   },
   "3:double-timeline": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages.",
-   "review": "batch-s3 2026-11-25"
+   "why": "Children compare life around 1900 with today, place local and national events on a double timeline adding events from their own place, and look for sources in their town. HSU3/4.4.2.3: Children compare life around 1900 with today, place local and national events on a double timeline adding events from their own place, and look for sources in their town. HSU3/4.4.2.i1: Traces of the past in their own place, causes and effects in a town's history, and own-place events on a timeline.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU3/4.4.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.4.2.i1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:then-and-now": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages.",
-   "review": "batch-s3 2026-11-25"
+   "why": "Children compare life around 1900 with today, place local and national events on a double timeline adding events from their own place, and look for sources in their town. HSU3/4.4.2.3: Children compare life around 1900 with today, place local and national events on a double timeline adding events from their own place, and look for sources in their town.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU3/4.4.2.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:economic-resources": {
    "none": "not yet read against this curriculum",
@@ -6400,14 +6615,24 @@
    "review": "batch-s3 2026-11-25"
   },
   "3:cause-effect-history": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages.",
-   "review": "batch-s3 2026-11-25"
+   "why": "Traces of the past in their own place, causes and effects in a town's history, and own-place events on a timeline. HSU3/4.4.2.i1: Traces of the past in their own place, causes and effects in a town's history, and own-place events on a timeline.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU3/4.4.2.i1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:deciding-together": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages.",
-   "review": "batch-s3 2026-11-25"
+   "why": "Children practise the five mediation steps, reach 'a solution everyone can live with' as a class, and give criticism constructively (praise first, then a tip). HSU3/4.1.1.1: Children practise the five mediation steps, reach 'a solution everyone can live with' as a class, and give criticism constructively (praise first, then a tip).",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU3/4.1.1.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:act-out-verbs": {
    "none": "not yet read against this curriculum",
@@ -7197,10 +7422,14 @@
     {
      "id": "D3/4.1.2.6",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.1.1.1",
+     "rel": "teaches"
     }
    ],
-   "why": "Listening to a talk and giving feedback orally, praise first then a friendly tip (harder sheet: where and why it helps): exactly 'erbitten und geben wertschätzende Rückmeldung zu Redebeiträgen'.",
-   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
+   "why": "Listening to a talk and giving feedback orally, praise first then a friendly tip (harder sheet: where and why it helps): exactly 'erbitten und geben wertschätzende Rückmeldung zu Redebeiträgen'. HSU3/4.1.1.1: Children practise the five mediation steps, reach 'a solution everyone can live with' as a class, and give criticism constructively (praise first, then a tip).",
+   "review": "de-g6 2026-12-21"
   },
   "3:interview": {
    "rows": [
@@ -7566,10 +7795,14 @@
     {
      "id": "D3/4.2.5.1",
      "rel": "teaches"
+    },
+    {
+     "id": "D3/4.1.2.3",
+     "rel": "teaches"
     }
    ],
-   "why": "Planning a book presentation on six cards and practising with a checklist: preparing 'je nach Sprechabsicht (z. B. ... Buchvorstellung) ..., indem sie sich Notizen machen' and practise; Buchvorstellung is named in D3/4.2.1.4 and D3/4.2.5.1.",
-   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
+   "why": "Planning a book presentation on six cards and practising with a checklist: preparing 'je nach Sprechabsicht (z. B. ... Buchvorstellung) ..., indem sie sich Notizen machen' and practise; Buchvorstellung is named in D3/4.2.1.4 and D3/4.2.5.1. D3/4.1.2.3: 'Vortrag vorbereiten: Mittel, Pausen und Haltung': children practise a breathing exercise, pauses at sentence ends and posture for a talk.",
+   "review": "de-g6 2026-12-21"
   },
   "3:audiobook-log": {
    "rows": [
@@ -7674,10 +7907,18 @@
     {
      "id": "D3/4.2.4.8",
      "rel": "teaches"
+    },
+    {
+     "id": "D3/4.1.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.1.5.4",
+     "rel": "teaches"
     }
    ],
-   "why": "Casting, marking lines, planning props and rehearsals and performing 'Der Löwe und die Maus' (harder sheet: an own final scene): interpreting roles through voice, gesture and posture and turning a text into a scenic performance.",
-   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
+   "why": "Casting, marking lines, planning props and rehearsals and performing 'Der Löwe und die Maus' (harder sheet: an own final scene): interpreting roles through voice, gesture and posture and turning a text into a scenic performance. D3/4.1.5.1: Children read a Rollenbiografie (who the figure is, what it wants, what it fears) and work out how to play the figure as distinct from themselves. D3/4.1.5.4: Children read and make a Geräuschepartitur for a scene and describe what effect the sounds have.",
+   "review": "de-g6 2026-12-21"
   },
   "3:reflect-on-learning": {
    "rows": [
@@ -7696,20 +7937,32 @@
     {
      "id": "D3/4.1.4.7",
      "rel": "teaches"
+    },
+    {
+     "id": "D3/4.1.4.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.1.4.6",
+     "rel": "teaches"
     }
    ],
-   "why": "On a learning map of six islands children rate themselves and write what they are proud of, what helped and what they still want to practise: 'bewerten ... ihren eigenen Lernstand, setzen sich aufgrund dieser Einschätzung selbst ... Ziele' and 'beschreiben Lernerfahrungen und Lernfortschritte'. D1/2.1.4.7: The learning map has the child mark what it can do well and what it still practises and tell others about it: judging its learning and naming its progress. D3/4.1.4.7: The child looks back on the year with a learning map against what it set out to learn and judges its success. D1/2.1.4.7 belongs to a lower grade band than this grade-3 page, which goes beyond it, so the row extends it.",
-   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
+   "why": "On a learning map of six islands children rate themselves and write what they are proud of, what helped and what they still want to practise: 'bewerten ... ihren eigenen Lernstand, setzen sich aufgrund dieser Einschätzung selbst ... Ziele' and 'beschreiben Lernerfahrungen und Lernfortschritte'. D1/2.1.4.7: The learning map has the child mark what it can do well and what it still practises and tell others about it: judging its learning and naming its progress. D3/4.1.4.7: The child looks back on the year with a learning map against what it set out to learn and judges its success. D1/2.1.4.7 belongs to a lower grade band than this grade-3 page, which goes beyond it, so the row extends it. D3/4.1.4.4: In the Lernberatung lessons children assess their learning map, take tips from a learning conversation and fix with the teacher what to practise next. D3/4.1.4.6: Children choose the right help for a learning goal and keep a one-week practice plan; the Lautlese-Tandem is the daily reading-tandem method named in the line.",
+   "review": "de-g6 2026-12-21"
   },
   "1:be-seen-in-the-dark": {
    "rows": [
     {
      "id": "HSU1/2.5.3.3",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.5.3.i3",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Sehen und gesehen werden\" on HSU1/2.5.3.3.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Sehen und gesehen werden\" on HSU1/2.5.3.3. HSU1/2.5.3.i3: Children mark the dangerous spots on their way to school, learn to be seen, and ride a scooter course (slalom, braking, shoulder check, hand signals) in a safe space.",
+   "review": "de-g6 2026-12-21"
   },
   "1:tree-parts": {
    "none": "the year design names no line of this Land for the lesson",
@@ -7751,10 +8004,14 @@
     {
      "id": "HSU1/2.4.2.1",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.4.2.i1",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Meine Zeitleiste: von der Geburt bis heute\" on HSU1/2.4.2.1.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Meine Zeitleiste: von der Geburt bis heute\" on HSU1/2.4.2.1. HSU1/2.4.2.i1: Children build their own life timeline from birth and interview an older person as a source.",
+   "review": "de-g6 2026-12-21"
   },
   "1:fact-or-fiction": {
    "rows": [
@@ -7765,10 +8022,14 @@
     {
      "id": "HSU1/2.4.3.2",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.4.3.i1",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Wahr oder erfunden? Sachbuch und Märchen\" on HSU1/2.4.3.1 and HSU1/2.4.3.2.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Wahr oder erfunden? Sachbuch und Märchen\" on HSU1/2.4.3.1 and HSU1/2.4.3.2. HSU1/2.4.3.i1: Children tell real past events from invented ones (Sachbuch vs. Märchen) and read the Rattenfänger legend as a story with a history behind it.",
+   "review": "de-g6 2026-12-21"
   },
   "1:spring-flowers": {
    "rows": [
@@ -7789,10 +8050,14 @@
     {
      "id": "HSU1/2.3.1.8",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.3.1.i4",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Haustiere richtig pflegen\" on HSU1/2.3.1.8.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Haustiere richtig pflegen\" on HSU1/2.3.1.8. HSU1/2.3.1.i4: Children learn what pets need with a weekly care plan, and what farm animals give us (milk, eggs, wool, honey) from animal to plate.",
+   "review": "de-g6 2026-12-21"
   },
   "1:dog-cat-body-language": {
    "rows": [
@@ -7809,10 +8074,14 @@
     {
      "id": "HSU1/2.3.1.7",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.3.1.i4",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Was uns die Tiere geben\" on HSU1/2.3.1.7.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Was uns die Tiere geben\" on HSU1/2.3.1.7. HSU1/2.3.1.i4: Children learn what pets need with a weekly care plan, and what farm animals give us (milk, eggs, wool, honey) from animal to plate.",
+   "review": "de-g6 2026-12-21"
   },
   "1:nutrition-circle": {
    "rows": [
@@ -7855,20 +8124,28 @@
     {
      "id": "HSU1/2.5.3.2",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.5.3.i1",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Unterwegs zu Fuß, mit Bus und Bahn\" on HSU1/2.5.3.1 and HSU1/2.5.3.2.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Unterwegs zu Fuß, mit Bus und Bahn\" on HSU1/2.5.3.1 and HSU1/2.5.3.2. HSU1/2.5.3.i1: Children learn to travel on foot, by bus and by train safely (stop sign, boarding, crossing after the bus leaves).",
+   "review": "de-g6 2026-12-21"
   },
   "2:scooter-course": {
    "rows": [
     {
      "id": "HSU1/2.5.3.4",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.5.3.i3",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Mit dem Roller durch den Parcours\" on HSU1/2.5.3.4.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Mit dem Roller durch den Parcours\" on HSU1/2.5.3.4. HSU1/2.5.3.i3: Children mark the dangerous spots on their way to school, learn to be seen, and ride a scooter course (slalom, braking, shoulder check, hand signals) in a safe space.",
+   "review": "de-g6 2026-12-21"
   },
   "2:air-takes-space": {
    "rows": [
@@ -7907,10 +8184,18 @@
     {
      "id": "HSU1/2.3.2.3",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.3.2.i2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.3.2.i3",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Brandschutz in unserer Schule\" on HSU1/2.3.2.3.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Brandschutz in unserer Schule\" on HSU1/2.3.2.3. HSU1/2.3.2.i2: Children find smoke detectors, extinguishers, green exit signs and the assembly point in their own school. HSU1/2.3.2.i3: Children learn the fire-drill procedure (leave everything, calm line, follow the green sign out, assembly point).",
+   "review": "de-g6 2026-12-21"
   },
   "2:emergency-call": {
    "rows": [
@@ -7955,10 +8240,14 @@
     {
      "id": "HSU1/2.5.2.2",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.5.2.i2",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Müll vermeiden und wiederverwenden\" on HSU1/2.3.2.2 and HSU1/2.5.2.2.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Müll vermeiden und wiederverwenden\" on HSU1/2.3.2.2 and HSU1/2.5.2.2. HSU1/2.5.2.i2: Children decide what protects or harms the schoolyard and write a proposal; they pack a waste-free break and collect reuse ideas.",
+   "review": "de-g6 2026-12-21"
   },
   "2:save-water-energy": {
    "none": "the year design names no line of this Land for the lesson",
@@ -7984,10 +8273,14 @@
     {
      "id": "HSU1/2.3.1.4",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.3.1.i3",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Wer frisst wen? Nahrungsketten\" on HSU1/2.3.1.4.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Wer frisst wen? Nahrungsketten\" on HSU1/2.3.1.4. HSU1/2.3.1.i3: 'Pflanze, Schnecke, Amsel': children lay meadow and hedge food chains starting with a plant and read the arrow as 'wird gefressen von'.",
+   "review": "de-g6 2026-12-21"
   },
   "2:tool-safety": {
    "rows": [
@@ -7998,30 +8291,42 @@
     {
      "id": "HSU1/2.6.1.2",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.6.1.i1",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Werkzeuge sicher benutzen\" on HSU1/2.6.1.1 and HSU1/2.6.1.2.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Werkzeuge sicher benutzen\" on HSU1/2.6.1.1 and HSU1/2.6.1.2. HSU1/2.6.1.i1: Children name tools and their purpose (saw, hammer, screwdriver, scissors, tape, level) and practise safe handling.",
+   "review": "de-g6 2026-12-21"
   },
   "2:stable-tower": {
    "rows": [
     {
      "id": "HSU1/2.6.2.1",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.6.2.i1",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Ein Turm, der stehen bleibt\" on HSU1/2.6.2.1.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Ein Turm, der stehen bleibt\" on HSU1/2.6.2.1. HSU1/2.6.2.i1: Children test towers for what makes them stable (wide base, offset bricks, heavy at the bottom) and record two trials.",
+   "review": "de-g6 2026-12-21"
   },
   "2:rolling-vehicles": {
    "rows": [
     {
      "id": "HSU1/2.6.2.2",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.6.2.i2",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Fahrzeuge bauen, die rollen\" on HSU1/2.6.2.2.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Fahrzeuge bauen, die rollen\" on HSU1/2.6.2.2. HSU1/2.6.2.i2: Children build a vehicle with round wheels, roll it down a ramp, measure the distance and change one thing per fair test.",
+   "review": "de-g6 2026-12-21"
   },
   "2:build-to-plan": {
    "rows": [
@@ -8032,10 +8337,14 @@
     {
      "id": "HSU1/2.6.2.4",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.6.2.i3",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Nach Plan bauen: Modellzeichnung und Bauwerke\" on HSU1/2.6.2.3 and HSU1/2.6.2.4.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Nach Plan bauen: Modellzeichnung und Bauwerke\" on HSU1/2.6.2.3 and HSU1/2.6.2.4. HSU1/2.6.2.i3: Children order the steps of a building instruction, build the model and draw it from the front or on a grid.",
+   "review": "de-g6 2026-12-21"
   },
   "3:childrens-rights": {
    "rows": [
@@ -8046,20 +8355,28 @@
     {
      "id": "HSU3/4.1.1.2",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.1.1.i4",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Kinder haben Rechte\" on HSU3/4.1.1.6 and HSU3/4.1.1.2.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Kinder haben Rechte\" on HSU3/4.1.1.6 and HSU3/4.1.1.2. HSU3/4.1.1.i4: 'Kinder haben Rechte': children learn the UN children's rights and apply them to situations.",
+   "review": "de-g6 2026-12-21"
   },
   "3:festivals-religions": {
    "rows": [
     {
      "id": "HSU3/4.1.1.8",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.1.1.i5",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Feste und Bräuche verschiedener Kulturen\" on HSU3/4.1.1.8.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Feste und Bräuche verschiedener Kulturen\" on HSU3/4.1.1.8. HSU3/4.1.1.i5: Children match customs to festivals of Christianity, Islam, Judaism and Hinduism, and compare housing, food and festivals in three places of the world.",
+   "review": "de-g6 2026-12-21"
   },
   "3:media-safety": {
    "rows": [
@@ -8092,10 +8409,14 @@
     {
      "id": "HSU3/4.3.1.i5",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.3.1.i1",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Nahrungsnetz im Wald und der Mensch\" on HSU3/4.3.1.4. [pages-review de.review-new-2026-12-09.json, HSU3/4.3.1.i5 teaches] Add: „Nahrungsnetz im Wald und der Mensch“ — „unterscheiden, was den Wald schützt und was ihm schadet“ is „Einfluss des Menschen auf die Lebensräume Wald und Gewässer“.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit",
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Nahrungsnetz im Wald und der Mensch\" on HSU3/4.3.1.4. [pages-review de.review-new-2026-12-09.json, HSU3/4.3.1.i5 teaches] Add: „Nahrungsnetz im Wald und der Mensch“ — „unterscheiden, was den Wald schützt und was ihm schadet“ is „Einfluss des Menschen auf die Lebensräume Wald und Gewässer“. HSU3/4.3.1.i1: Species of the forest food web and of pond and stream (water and marsh plants; fish, frogs, dragonflies).",
+   "review": "de-g6 2026-12-21",
    "was": {
     "rows": [
      {
@@ -8188,10 +8509,14 @@
     {
      "id": "HSU3/4.3.2.3",
      "rel": "prepares"
+    },
+    {
+     "id": "HSU3/4.3.2.i1",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Ein Stromkreis: Leiter und Nichtleiter\" on HSU3/4.3.2.1 and HSU3/4.3.2.2 and HSU3/4.3.2.3. [pages-review de.review-new-2026-12-09.json, HSU3/4.3.2.3 prepares] „Ein Stromkreis: Leiter und Nichtleiter“ only shows the lamp lights; objective 3 asks to „erproben und beschreiben Wirkungen der elektrischen Energie und erklären ihre Bedeutung für den Menschen“.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit",
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Ein Stromkreis: Leiter und Nichtleiter\" on HSU3/4.3.2.1 and HSU3/4.3.2.2 and HSU3/4.3.2.3. [pages-review de.review-new-2026-12-09.json, HSU3/4.3.2.3 prepares] „Ein Stromkreis: Leiter und Nichtleiter“ only shows the lamp lights; objective 3 asks to „erproben und beschreiben Wirkungen der elektrischen Energie und erklären ihre Bedeutung für den Menschen“. HSU3/4.3.2.i1: Children build a closed circuit with switch, test conductors and insulators, and learn how electricity is generated (renewable vs. finite).",
+   "review": "de-g6 2026-12-21",
    "was": {
     "rows": [
      {
@@ -8228,20 +8553,36 @@
     {
      "id": "HSU3/4.3.2.6",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.3.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.3.2.i1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.3.2.i2",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Strom erzeugen und Energie sparen\" on HSU3/4.3.2.5 and HSU3/4.3.2.6.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Strom erzeugen und Energie sparen\" on HSU3/4.3.2.5 and HSU3/4.3.2.6. HSU3/4.3.2.3: Children follow what happens inside a torch when switched on and how a wind turbine makes electricity, and why we depend on it and should save it. HSU3/4.3.2.i1: Children build a closed circuit with switch, test conductors and insulators, and learn how electricity is generated (renewable vs. finite). HSU3/4.3.2.i2: Children compare renewable and finite energy sources and find ways to save energy.",
+   "review": "de-g6 2026-12-21"
   },
   "3:the-eye": {
    "rows": [
     {
      "id": "HSU3/4.2.1.2",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.2.1.i2",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Das Auge\" on HSU3/4.2.1.2.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Das Auge\" on HSU3/4.2.1.2. HSU3/4.2.1.i2: Children name the parts of the eye, observe the pupil in light and dark, and learn rules to protect the eyes.",
+   "review": "de-g6 2026-12-21"
   },
   "3:good-and-bad-secrets": {
    "rows": [
@@ -8256,10 +8597,18 @@
     {
      "id": "HSU3/4.2.2.2",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.2.1.i1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.2.2.i1",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Mein Körper gehört mir: Gefühle und Grenzen\" on HSU3/4.2.1.1 and HSU3/4.2.2.1 and HSU3/4.2.2.2. [pages-review de.review-new-2026-12-09.json, HSU3/4.2.2.1 prepares] „Mein Körper gehört mir: Gefühle und Grenzen“ is about good and bad secrets and Vertrauenspersonen; „Achtsamkeit gegenüber eigenen Gefühlen für Gesundheit und Wohlbefinden“ is only touched (objective 2 is the real fit).",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit",
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Mein Körper gehört mir: Gefühle und Grenzen\" on HSU3/4.2.1.1 and HSU3/4.2.2.1 and HSU3/4.2.2.2. [pages-review de.review-new-2026-12-09.json, HSU3/4.2.2.1 prepares] „Mein Körper gehört mir: Gefühle und Grenzen“ is about good and bad secrets and Vertrauenspersonen; „Achtsamkeit gegenüber eigenen Gefühlen für Gesundheit und Wohlbefinden“ is only touched (objective 2 is the real fit). HSU3/4.2.1.i1: Children learn 'Mein Körper gehört mir', good vs. bad secrets, setting and respecting boundaries and that every child has a right to protection and help. HSU3/4.2.2.i1: Protection from abuse: body ownership, bad secrets are told, boundaries, and which adults and services help.",
+   "review": "de-g6 2026-12-21",
    "was": {
     "rows": [
      {
@@ -8282,10 +8631,14 @@
     {
      "id": "HSU3/4.5.3.4",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.5.3.i1",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Das verkehrssichere Fahrrad\" on HSU3/4.5.3.4.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Das verkehrssichere Fahrrad\" on HSU3/4.5.3.4. HSU3/4.5.3.i1: The roadworthy bicycle per StVZO, and anticipating dangers such as a turning lorry's blind spot or a reversing car.",
+   "review": "de-g6 2026-12-21"
   },
   "3:anticipate-traffic-dangers": {
    "rows": [
@@ -8296,10 +8649,14 @@
     {
      "id": "HSU3/4.5.3.5",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.5.3.i1",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Gefahren im Verkehr vorausdenken\" on HSU3/4.5.3.3 and HSU3/4.5.3.5 and HSU3/4.5.3.6. [pages-review de.review-new-2026-12-09.json, HSU3/4.5.3.6 removed] „Gefahren im Verkehr vorausdenken“ (toter Winkel, rollender Ball) has no comparison of transport; objective 6 is „bewerten Vor- und Nachteile unterschiedlicher Fortbewegungsarten … (Umweltfreundlichkeit)“.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit",
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Gefahren im Verkehr vorausdenken\" on HSU3/4.5.3.3 and HSU3/4.5.3.5 and HSU3/4.5.3.6. [pages-review de.review-new-2026-12-09.json, HSU3/4.5.3.6 removed] „Gefahren im Verkehr vorausdenken“ (toter Winkel, rollender Ball) has no comparison of transport; objective 6 is „bewerten Vor- und Nachteile unterschiedlicher Fortbewegungsarten … (Umweltfreundlichkeit)“. HSU3/4.5.3.i1: The roadworthy bicycle per StVZO, and anticipating dangers such as a turning lorry's blind spot or a reversing car.",
+   "review": "de-g6 2026-12-21",
    "was": {
     "rows": [
      {
@@ -8322,15 +8679,24 @@
     {
      "id": "HSU3/4.4.1.1",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.4.1.i1",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Zeitleiste: Jahr, Jahrzehnt, Jahrhundert\" on HSU3/4.4.1.1.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Zeitleiste: Jahr, Jahrzehnt, Jahrhundert\" on HSU3/4.4.1.1. HSU3/4.4.1.i1: Children place events on a timeline by year, decade and century and compare the Stone Age epoch with today.",
+   "review": "de-g6 2026-12-21"
   },
   "3:stone-age": {
-   "none": "the year design names no line of this Land for the lesson",
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Leben in der Steinzeit\" and cites the curricula of the other Länder for it; read this Land's Lehrplan again with the unit.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "Children place events on a timeline by year, decade and century and compare the Stone Age epoch with today. HSU3/4.4.1.i1: Children place events on a timeline by year, decade and century and compare the Stone Age epoch with today.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU3/4.4.1.i1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:inventions": {
    "rows": [
@@ -8370,14 +8736,24 @@
    "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
   },
   "2:predict-and-check": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-09 for the Swedish literacy year design (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+   "why": "Before reading, children use heading, picture and text form (story, Sachtext, table) to say what the text will be about, then check. D1/2.2.3.2: Before reading, children use heading, picture and text form (story, Sachtext, table) to say what the text will be about, then check.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "D1/2.2.3.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:hard-words-detective": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-09 for the Swedish literacy year design (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+   "why": "Children clarify unknown words three ways (from the sentence, from the picture, by asking) and choose the way that helps. D1/2.2.3.5: Children clarify unknown words three ways (from the sentence, from the picture, by asking) and choose the way that helps.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "D1/2.2.3.5",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:pictures-in-the-head": {
    "none": "not yet read against this curriculum",
@@ -8525,9 +8901,14 @@
    "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
   },
   "3:comics-and-picture-books": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-09 for the Swedish literacy year design (Stage F-3, batch SV-3a); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+   "why": "Children retell a fable as a comic (pictures, speech and thought bubbles) and consider what a comic shows that the text tells differently. D3/4.2.4.6: Children retell a fable as a comic (pictures, speech and thought bubbles) and consider what a comic shows that the text tells differently.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "D3/4.2.4.6",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:och-or-att": {
    "none": "not yet read against this curriculum",
@@ -8665,14 +9046,28 @@
    "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
   },
   "1:my-way-to-school-map": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-10 for the Swedish NO/SO year design (batch NOSO-1); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "Children build a landscape model and draw it from above, draw their way to school as a map, and draw their own map with a legend. HSU1/2.5.1.5: Children build a landscape model and draw it from above, draw their way to school as a map, and draw their own map with a legend.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU1/2.5.1.5",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:explore-the-neighbourhood": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-10 for the Swedish NO/SO year design (batch NOSO-1); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "On a walk round the school children record what they notice and draw what matters most to them, and describe their own place. HSU1/2.5.1.1: On a walk round the school children record what they notice and draw what matters most to them, and describe their own place. HSU1/2.5.1.i1: Classroom plan, the way to school with its danger points, and the school's surroundings explored on foot.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU1/2.5.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.5.1.i1",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:forest-species-hunt": {
    "none": "not yet read against this curriculum",
@@ -8700,9 +9095,14 @@
    "review": "Swedish NO/SO åk 2, 2026-12-13: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
   },
   "2:majority-decides-vote": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-13 for the Swedish NO/SO year design (batch NOSO-2); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO åk 2, 2026-12-13: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "Children run a secret class-speaker election (candidates, ballot, urn, public count) and read a vote to see that the majority decides. HSU3/4.1.1.i1: Children run a secret class-speaker election (candidates, ballot, urn, public count) and read a vote to see that the majority decides.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU3/4.1.1.i1",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:equal-worth": {
    "none": "not yet read against this curriculum",
@@ -8730,9 +9130,14 @@
    "review": "Swedish NO/SO åk 2, 2026-12-13: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
   },
   "2:natural-cultural-landscape": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-13 for the Swedish NO/SO year design (batch NOSO-2); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO åk 2, 2026-12-13: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "Children tell what nature made from what people built and find both around their school. HSU1/2.5.2.i1: Children tell what nature made from what people built and find both around their school.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "HSU1/2.5.2.i1",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:money-then-now": {
    "none": "not yet read against this curriculum",
@@ -8745,9 +9150,14 @@
    "review": "Swedish NO/SO åk 2, 2026-12-13: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
   },
   "3:class-survey": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-13 for the English literacy of Grade 3 (Stage E-5: a lesson the teacher leads, with a routine and a tool); no unit of this language teaches it yet. Read it against the wording when one does.",
-   "review": "Stage E-5 2026-12-13"
+   "why": "Children survey and compare the reading interests of the class and write/receive book tips matched to another child's interests. D3/4.2.1.3: Children survey and compare the reading interests of the class and write/receive book tips matched to another child's interests.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "D3/4.2.1.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:record-your-story": {
    "none": "not yet read against this curriculum",
@@ -8784,12 +9194,28 @@
    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
   },
   "3:see-a-question-differently": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   "why": "Children link people's different views on a dog park or skate park to their interests, then weigh costs and benefits to solve a problem for the whole community. HSU3/4.1.1.i2: Children link people's different views on a dog park or skate park to their interests, then weigh costs and benefits to solve a problem for the whole community. HSU3/4.5.2.2: Children see how residents' different interests shape a decision about a dog park or skate park, and how a new motorway reshapes a forest.",
+   "rows": [
+    {
+     "id": "HSU3/4.1.1.i2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.5.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "3:benefits-and-costs": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   "why": "Children as consumers: weighing benefit and cost of spending pocket money and choosing environment-friendly products and labels. HSU3/4.1.2.i3: Children as consumers: weighing benefit and cost of spending pocket money and choosing environment-friendly products and labels.",
+   "rows": [
+    {
+     "id": "HSU3/4.1.2.i3",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "3:incentives": {
    "none": "not yet read against this curriculum",
@@ -8880,8 +9306,18 @@
    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
   },
   "3:boundaries": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   "why": "Children learn 'Mein Körper gehört mir', good vs. bad secrets, setting and respecting boundaries and that every child has a right to protection and help. HSU3/4.2.1.i1: Children learn 'Mein Körper gehört mir', good vs. bad secrets, setting and respecting boundaries and that every child has a right to protection and help. HSU3/4.2.2.i1: Protection from abuse: body ownership, bad secrets are told, boundaries, and which adults and services help.",
+   "rows": [
+    {
+     "id": "HSU3/4.2.1.i1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.2.2.i1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "3:kind-words-online": {
    "none": "not yet read against this curriculum",
@@ -9231,16 +9667,28 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T4); read it against this curriculum when its language gets the page."
   },
   "2:places-and-ways-of-life": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T4); read it against this curriculum when its language gets the page."
+   "why": "Children match customs to festivals of Christianity, Islam, Judaism and Hinduism, and compare housing, food and festivals in three places of the world. HSU3/4.1.1.i5: Children match customs to festivals of Christianity, Islam, Judaism and Hinduism, and compare housing, food and festivals in three places of the world.",
+   "rows": [
+    {
+     "id": "HSU3/4.1.1.i5",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "2:how-things-move": {
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T4); read it against this curriculum when its language gets the page."
   },
   "3:fair-test-a-model": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T4); read it against this curriculum when its language gets the page."
+   "why": "Children compare paper-bridge shapes by load carried with the same material, and test model houses fairly in wind, then choose an improvement. HSU3/4.6.2.6: Children compare paper-bridge shapes by load carried with the same material, and test model houses fairly in wind, then choose an improvement.",
+   "rows": [
+    {
+     "id": "HSU3/4.6.2.6",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "3:map-and-photos": {
    "none": "not yet read against this curriculum",
@@ -9303,12 +9751,24 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
   },
   "1:big-feelings-and-stress": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "why": "Children practise calming a big feeling before acting (stop, breathe slowly, count to five, then think). HSU1/2.2.2.2: Children practise calming a big feeling before acting (stop, breathe slowly, count to five, then think).",
+   "rows": [
+    {
+     "id": "HSU1/2.2.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "1:make-friends-solve-conflicts": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "why": "Children choose a fair way to settle a dispute, and compare their own and a partner's opinion to write one shared class sentence - a compromise. HSU1/2.1.1.1: Children choose a fair way to settle a dispute, and compare their own and a partner's opinion to write one shared class sentence - a compromise.",
+   "rows": [
+    {
+     "id": "HSU1/2.1.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "1:different-ways-to-learn": {
    "none": "not yet read against this curriculum",
@@ -9343,8 +9803,14 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
   },
   "2:nutrients-and-healthier-choices": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "why": "Children check a lunchbox for a long school morning against the Ernährungskreis and learn what nutrients give the body, choosing the healthier option. HSU1/2.2.1.5: Children check a lunchbox for a long school morning against the Ernährungskreis and learn what nutrients give the body, choosing the healthier option.",
+   "rows": [
+    {
+     "id": "HSU1/2.2.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "2:portions-of-each-food-group": {
    "none": "not yet read against this curriculum",
@@ -9363,12 +9829,28 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
   },
   "2:thoughts-feelings-i-message": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "why": "Children say what they feel and need with an I-message and take a partner's different wish into account in a class agreement. HSU1/2.1.1.4: Children say what they feel and need with an I-message and take a partner's different wish into account in a class agreement.",
+   "rows": [
+    {
+     "id": "HSU1/2.1.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "2:reading-feelings-clues": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "why": "Children read another person's feelings from face, body and voice and put themselves in the other's place; they hear and compare a partner's view on a class rule. HSU1/2.1.1.2: Children read another person's feelings from face, body and voice and put themselves in the other's place; they hear and compare a partner's view on a class rule. HSU1/2.2.2.i1: Children name their own feelings with reasons and recognise feelings in face, body and voice.",
+   "rows": [
+    {
+     "id": "HSU1/2.1.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.2.2.i1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "2:good-friends-fix-a-friendship": {
    "none": "not yet read against this curriculum",
@@ -9447,8 +9929,18 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
   },
   "3:every-child-deserves-care": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "why": "Children learn 'Mein Körper gehört mir', good vs. bad secrets, setting and respecting boundaries and that every child has a right to protection and help. HSU3/4.2.1.i1: Children learn 'Mein Körper gehört mir', good vs. bad secrets, setting and respecting boundaries and that every child has a right to protection and help. HSU3/4.2.2.i1: Protection from abuse: body ownership, bad secrets are told, boundaries, and which adults and services help.",
+   "rows": [
+    {
+     "id": "HSU3/4.2.1.i1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.2.2.i1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "3:nutrients-and-fats": {
    "none": "not yet read against this curriculum",
@@ -9483,12 +9975,24 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
   },
   "1:family-celebrations-traditions": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "why": "Children see how families care for food, clothing and home in different ways, compare two families' traditions and why each family's way and language matter. HSU1/2.1.1.5: Children see how families care for food, clothing and home in different ways, compare two families' traditions and why each family's way and language matter.",
+   "rows": [
+    {
+     "id": "HSU1/2.1.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "1:how-families-meet-needs": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "why": "Children see how families care for food, clothing and home in different ways, compare two families' traditions and why each family's way and language matter. HSU1/2.1.1.5: Children see how families care for food, clothing and home in different ways, compare two families' traditions and why each family's way and language matter.",
+   "rows": [
+    {
+     "id": "HSU1/2.1.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "1:inventions-changed-family-life": {
    "none": "not yet read against this curriculum",
@@ -9507,12 +10011,32 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
   },
   "1:folktales-and-legends": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "why": "Children tell real past events from invented ones (Sachbuch vs. Märchen) and read the Rattenfänger legend as a story with a history behind it. HSU1/2.4.3.i1: Children tell real past events from invented ones (Sachbuch vs. Märchen) and read the Rattenfänger legend as a story with a history behind it.",
+   "rows": [
+    {
+     "id": "HSU1/2.4.3.i1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "1:where-in-the-classroom": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "why": "Children locate things in their classroom with position words, follow and describe routes on a grid plan, and sketch their way to school. HSU1/2.5.1.3: Children locate things in their classroom with position words, follow and describe routes on a grid plan, and sketch their way to school. HSU1/2.5.1.i1: Classroom plan, the way to school with its danger points, and the school's surroundings explored on foot. HSU1/2.5.1.i3: Children read a classroom plan from above and draw their own model from the side and from above, seeing the plan as a picture of reality.",
+   "rows": [
+    {
+     "id": "HSU1/2.5.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.5.1.i1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.5.1.i3",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "1:texas-us-map-globe": {
    "none": "not yet read against this curriculum",
@@ -9527,8 +10051,14 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
   },
   "2:class-vote-tally": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "why": "Class community: Klassenrat with talk rules and duties, values of living together, and a class vote counted on a tally. HSU1/2.1.1.i1: Class community: Klassenrat with talk rules and duties, values of living together, and a class vote counted on a tally.",
+   "rows": [
+    {
+     "id": "HSU1/2.1.1.i1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "2:mayor-governor-president": {
    "none": "not yet read against this curriculum",
@@ -9579,8 +10109,14 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
   },
   "2:map-key-route": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "why": "Children build a landscape model and draw it from above, draw their way to school as a map, and draw their own map with a legend. HSU1/2.5.1.5: Children build a landscape model and draw it from above, draw their way to school as a map, and draw their own map with a legend.",
+   "rows": [
+    {
+     "id": "HSU1/2.5.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "2:capitals-and-neighbors": {
    "none": "not yet read against this curriculum",
@@ -10040,8 +10576,14 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
   },
   "1:meet-tell-share-feelings": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "why": "Children name their own feelings with reasons and recognise feelings in face, body and voice. HSU1/2.2.2.i1: Children name their own feelings with reasons and recognise feelings in face, body and voice.",
+   "rows": [
+    {
+     "id": "HSU1/2.2.2.i1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "1:time-words": {
    "none": "not yet read against this curriculum",
@@ -10449,16 +10991,36 @@
    "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
   },
   "3:adapt-or-modify": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
+   "why": "Children match ways of life to desert, mountains, coast and plain, and compare an Alpine village with their own life. HSU3/4.5.2.1: Children match ways of life to desert, mountains, coast and plain, and compare an Alpine village with their own life. HSU3/4.5.2.i1: Ways of life in desert, mountains, coast and plain and in the climate zones of the earth.",
+   "rows": [
+    {
+     "id": "HSU3/4.5.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.5.2.i1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "3:why-communities-formed": {
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
   },
   "3:people-goods-ideas-move": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
+   "why": "Children explain why people settle in German regions (Alps, Ruhrgebiet, Rhein-Main) and how rivers, coasts and flat land shape transport and trade. HSU3/4.5.2.3: Children explain why people settle in German regions (Alps, Ruhrgebiet, Rhein-Main) and how rivers, coasts and flat land shape transport and trade. HSU3/4.5.3.1: Children choose a means of transport by the purpose of a trip (shopping, moving furniture, ferry to an island) and tell why people, goods and ideas travel.",
+   "rows": [
+    {
+     "id": "HSU3/4.5.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.5.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "3:say-no-to-unhealthy-eating": {
    "none": "not yet read against this curriculum",
@@ -10518,18 +11080,28 @@
     {
      "id": "HSU1/2.2.1.4",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.2.1.5",
+     "rel": "teaches"
     }
    ],
-   "why": "HSU1/2.2.1.4: The child sorts food into the food groups and packs a healthy snack box: food judged by its part in a balanced diet and the Pausenbrot put together accordingly."
+   "why": "HSU1/2.2.1.4: The child sorts food into the food groups and packs a healthy snack box: food judged by its part in a balanced diet and the Pausenbrot put together accordingly. HSU1/2.2.1.5: Children check a lunchbox for a long school morning against the Ernährungskreis and learn what nutrients give the body, choosing the healthier option.",
+   "review": "de-g6 2026-12-21"
   },
   "1:media-in-my-day": {
    "rows": [
     {
      "id": "HSU1/2.1.2.1",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.1.2.i1",
+     "rel": "teaches"
     }
    ],
-   "why": "HSU1/2.1.2.1: The child sorts the media of its day into listening, reading on paper and screen and keeps a media diary: telling media apart and describing how it uses them."
+   "why": "HSU1/2.1.2.1: The child sorts the media of its day into listening, reading on paper and screen and keeps a media diary: telling media apart and describing how it uses them. HSU1/2.1.2.i1: Children sort the media of their day (listening, paper, screen), note how long they used them, and look at advertising in their media.",
+   "review": "de-g6 2026-12-21"
   },
   "1:migrating-birds": {
    "rows": [
@@ -10562,9 +11134,14 @@
     {
      "id": "HSU1/2.5.2.1",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.5.1.i2",
+     "rel": "teaches"
     }
    ],
-   "why": "HSU1/2.5.2.1: The child matches the places of its town to what people do there and ticks which ones its own town has: how people use a familiar space."
+   "why": "HSU1/2.5.2.1: The child matches the places of its town to what people do there and ticks which ones its own town has: how people use a familiar space. HSU1/2.5.1.i2: Near: the places of their own town; far: the continents and oceans on the world map and globe.",
+   "review": "de-g6 2026-12-21"
   },
   "1:sow-and-plant": {
    "rows": [
@@ -11216,9 +11793,14 @@
     {
      "id": "M1/2.2.1.2",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.5.1.3",
+     "rel": "teaches"
     }
    ],
-   "why": "M1/2.2.1.2: the child follows a route by an instruction (2 nach rechts, 3 nach oben) and describes a route with direction and number of squares: 'beschreiben nachvollziehbar den Verlauf von Wegen ... und verfolgen Wege nach Anweisung ... in ihrer Vorstellung'."
+   "why": "M1/2.2.1.2: the child follows a route by an instruction (2 nach rechts, 3 nach oben) and describes a route with direction and number of squares: 'beschreiben nachvollziehbar den Verlauf von Wegen ... und verfolgen Wege nach Anweisung ... in ihrer Vorstellung'. HSU1/2.5.1.3: Children locate things in their classroom with position words, follow and describe routes on a grid plan, and sketch their way to school.",
+   "review": "de-g6 2026-12-21"
   },
   "2:thermometer-celsius": {
    "rows": [
@@ -11264,9 +11846,14 @@
     {
      "id": "HSU3/4.3.1.2",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.3.1.i1",
+     "rel": "teaches"
     }
    ],
-   "why": "HSU3/4.3.1.i2, HSU3/4.3.1.5 and HSU3/4.3.1.2: gills, lungs, first gills then lungs, where eggs are laid, and the dragonfly's life in order: 'typische Merkmale ... aus den Lebensräumen ... Gewässer (z. B. Atmungsorgane, Fortpflanzung)', 'beschreiben die Entwicklung einer ausgewählten Tierart über verschiedene Stadien'."
+   "why": "HSU3/4.3.1.i2, HSU3/4.3.1.5 and HSU3/4.3.1.2: gills, lungs, first gills then lungs, where eggs are laid, and the dragonfly's life in order: 'typische Merkmale ... aus den Lebensräumen ... Gewässer (z. B. Atmungsorgane, Fortpflanzung)', 'beschreiben die Entwicklung einer ausgewählten Tierart über verschiedene Stadien'. HSU3/4.3.1.i1: Species of the forest food web and of pond and stream (water and marsh plants; fish, frogs, dragonflies).",
+   "review": "de-g6 2026-12-21"
   },
   "3:bridge-types": {
    "rows": [
@@ -11543,9 +12130,14 @@
     {
      "id": "HSU3/4.6.2.1",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.6.2.6",
+     "rel": "teaches"
     }
    ],
-   "why": "HSU3/4.6.2.i2 and HSU3/4.6.2.1: flat, fold, U, roll and zigzag compared by how many coins they carry, and why folding makes paper stiff: 'Umformungen aus Papier ... (z. B. Winkel-, Zickzack-, U- und Rundprofile)', 'überprüfen und begründen die Stabilität ... und beschreiben die Merkmale stabiler ... Bauweisen'."
+   "why": "HSU3/4.6.2.i2 and HSU3/4.6.2.1: flat, fold, U, roll and zigzag compared by how many coins they carry, and why folding makes paper stiff: 'Umformungen aus Papier ... (z. B. Winkel-, Zickzack-, U- und Rundprofile)', 'überprüfen und begründen die Stabilität ... und beschreiben die Merkmale stabiler ... Bauweisen'. HSU3/4.6.2.6: Children compare paper-bridge shapes by load carried with the same material, and test model houses fairly in wind, then choose an improvement.",
+   "review": "de-g6 2026-12-21"
   },
   "3:plans-and-perspectives": {
    "rows": [
@@ -11646,9 +12238,14 @@
     {
      "id": "HSU3/4.3.1.2",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.3.1.i1",
+     "rel": "teaches"
     }
    ],
-   "why": "HSU3/4.3.1.i3 and HSU3/4.3.1.2: reed bed, floating leaves and free-floating plants, kept up by air in leaf and stem: content 'Sumpf- und Wasserpflanzen (z. B. Schwimmfähigkeit von Pflanzenteilen)', 'beschreiben das Prinzip der Angepasstheit von ... Pflanzenarten an ihren Lebensraum'."
+   "why": "HSU3/4.3.1.i3 and HSU3/4.3.1.2: reed bed, floating leaves and free-floating plants, kept up by air in leaf and stem: content 'Sumpf- und Wasserpflanzen (z. B. Schwimmfähigkeit von Pflanzenteilen)', 'beschreiben das Prinzip der Angepasstheit von ... Pflanzenarten an ihren Lebensraum'. HSU3/4.3.1.i1: Species of the forest food web and of pond and stream (water and marsh plants; fish, frogs, dragonflies).",
+   "review": "de-g6 2026-12-21"
   },
   "3:weather-forecast-online": {
    "rows": [
@@ -11845,9 +12442,18 @@
     {
      "id": "HSU3/4.2.2.i2",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.1.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.1.2.i2",
+     "rel": "teaches"
     }
    ],
-   "why": "HSU3/4.2.2.3 with its content HSU3/4.2.2.i2 'Schönheitsideale (z. B. in Medien und Werbung)': a real and an edited photo compared, a true statement told from an advertising promise, and something one likes about oneself: 'hinterfragen Schönheitsideale und Körperbilder und reflektieren den Unterschied zwischen Selbst- und Fremdwahrnehmung'."
+   "why": "HSU3/4.2.2.3 with its content HSU3/4.2.2.i2 'Schönheitsideale (z. B. in Medien und Werbung)': a real and an edited photo compared, a true statement told from an advertising promise, and something one likes about oneself: 'hinterfragen Schönheitsideale und Körperbilder und reflektieren den Unterschied zwischen Selbst- und Fremdwahrnehmung'. HSU3/4.1.2.3: Children see how advertising, online videos, family and friends steer their choices and unmask what was changed in an advertising photo. HSU3/4.1.2.i2: Advertising as the instrument that steers buying and leisure: children analyse its influence and the retouching in ad photos.",
+   "review": "de-g6 2026-12-21"
   },
   "3:compare-transport": {
    "rows": [
@@ -11858,9 +12464,14 @@
     {
      "id": "M3/4.4.1.2",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.5.3.1",
+     "rel": "teaches"
     }
    ],
-   "why": "HSU3/4.5.3.6 and M3/4.4.1.2: walking, cycling, bus, train and car compared by time and exhaust, and the bus timetable read: 'bewerten Vor- und Nachteile unterschiedlicher Fortbewegungsarten und Verkehrsmittel (z. B. im Hinblick auf ihre Umweltfreundlichkeit ...)' and 'entnehmen relevante Daten und Informationen aus verschiedenen Quellen (z. B. Fahrpläne ...)'."
+   "why": "HSU3/4.5.3.6 and M3/4.4.1.2: walking, cycling, bus, train and car compared by time and exhaust, and the bus timetable read: 'bewerten Vor- und Nachteile unterschiedlicher Fortbewegungsarten und Verkehrsmittel (z. B. im Hinblick auf ihre Umweltfreundlichkeit ...)' and 'entnehmen relevante Daten und Informationen aus verschiedenen Quellen (z. B. Fahrpläne ...)'. HSU3/4.5.3.1: Children choose a means of transport by the purpose of a trip (shopping, moving furniture, ferry to an island) and tell why people, goods and ideas travel.",
+   "review": "de-g6 2026-12-21"
   },
   "3:compass-and-sun": {
    "rows": [
@@ -11975,9 +12586,14 @@
     {
      "id": "HSU3/4.3.2.2",
      "rel": "prepares"
+    },
+    {
+     "id": "HSU3/4.3.2.3",
+     "rel": "teaches"
     }
    ],
-   "why": "HSU3/4.6.1.1: lever, gear, spring and clappers of the bell, battery, switch and mirror of the torch, and what happens in order: 'erklären anhand von Beispielen, welche Prinzipien bei einfachen technischen Erfindungen zu einer Arbeitserleichterung führen'. The torch's battery, switch and bulb prepare HSU3/4.3.2.2 (simple circuits)."
+   "why": "HSU3/4.6.1.1: lever, gear, spring and clappers of the bell, battery, switch and mirror of the torch, and what happens in order: 'erklären anhand von Beispielen, welche Prinzipien bei einfachen technischen Erfindungen zu einer Arbeitserleichterung führen'. The torch's battery, switch and bulb prepare HSU3/4.3.2.2 (simple circuits). HSU3/4.3.2.3: Children follow what happens inside a torch when switched on and how a wind turbine makes electricity, and why we depend on it and should save it.",
+   "review": "de-g6 2026-12-21"
   },
   "3:jobs-for-everyone": {
    "rows": [
@@ -12065,9 +12681,14 @@
     {
      "id": "HSU3/4.4.3.i1",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.5.2.i2",
+     "rel": "teaches"
     }
    ],
-   "why": "HSU3/4.4.2.2, HSU3/4.4.2.1 and the content HSU3/4.4.3.i1 'Heimat- und Stadtmuseen': objects to the museum, documents to the archive, what a source is and why it is protected, and questions for a visit: 'reflektieren die Bedeutung von Museen und Archiven für die Erhaltung von Quellen' and 'begründen den Wert der Erhaltung von Quellen'."
+   "why": "HSU3/4.4.2.2, HSU3/4.4.2.1 and the content HSU3/4.4.3.i1 'Heimat- und Stadtmuseen': objects to the museum, documents to the archive, what a source is and why it is protected, and questions for a visit: 'reflektieren die Bedeutung von Museen und Archiven für die Erhaltung von Quellen' and 'begründen den Wert der Erhaltung von Quellen'. HSU3/4.5.2.i2: Protecting nature (green bridge for a split forest) and culture (museum and archive preserve heritage).",
+   "review": "de-g6 2026-12-21"
   },
   "3:our-district": {
    "rows": [
@@ -12143,9 +12764,14 @@
     {
      "id": "HSU3/4.1.2.4",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.1.2.i3",
+     "rel": "teaches"
     }
    ],
-   "why": "HSU3/4.1.2.5 and HSU3/4.1.2.4: returnable bottle, regional apples, cloth bag and loose vegetables chosen, and the three labels matched to their meaning: 'erklären die Bedeutung eines bewussten Handelns als Verbraucher für Umweltschutz und Nachhaltigkeit' and 'bewerten Gründe und Kriterien für Konsumentscheidungen'."
+   "why": "HSU3/4.1.2.5 and HSU3/4.1.2.4: returnable bottle, regional apples, cloth bag and loose vegetables chosen, and the three labels matched to their meaning: 'erklären die Bedeutung eines bewussten Handelns als Verbraucher für Umweltschutz und Nachhaltigkeit' and 'bewerten Gründe und Kriterien für Konsumentscheidungen'. HSU3/4.1.2.i3: Children as consumers: weighing benefit and cost of spending pocket money and choosing environment-friendly products and labels.",
+   "review": "de-g6 2026-12-21"
   },
   "3:washboard-to-machine": {
    "rows": [
@@ -12750,9 +13376,14 @@
    "review": "de-c4 2026-12-17"
   },
   "3:read-aloud-in-tandem": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "Children choose the right help for a learning goal and keep a one-week practice plan; the Lautlese-Tandem is the daily reading-tandem method named in the line. D3/4.1.4.6: Children choose the right help for a learning goal and keep a one-week practice plan; the Lautlese-Tandem is the daily reading-tandem method named in the line.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "D3/4.1.4.6",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:measure-reading-fluency": {
    "rows": [

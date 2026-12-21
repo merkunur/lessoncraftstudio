@@ -633,9 +633,14 @@
     {
      "id": "BG.4.3.2",
      "rel": "teaches"
+    },
+    {
+     "id": "BG.1.6.2",
+     "rel": "teaches"
     }
    ],
-   "why": "Asking, answering and asking again for three turns is the dialogue in which children speak and listen to others."
+   "why": "Asking, answering and asking again for three turns is the dialogue in which children speak and listen to others. BG.1.6.2: Every child's answer is heard and taken up in a group talk, and a partner asks a follow-up question so the child's story is carried further.",
+   "review": "de-g6 2026-12-21"
   },
   "K:whole-body-listening": {
    "rows": [
@@ -2277,9 +2282,48 @@
     {
      "id": "BG.6.2.2",
      "rel": "teaches"
+    },
+    {
+     "id": "BG.6.5.2",
+     "rel": "teaches"
     }
    ],
-   "why": "The German C4 lesson \"Eine große Frage, viele Antworten\" was written for this line and teaches it."
+   "why": "The German C4 lesson \"Eine große Frage, viele Antworten\" was written for this line and teaches it. BG.6.5.2: Children look at the sky and say and paint what they think of (stars, God, a grandparent, a dream) and hear Jewish, Muslim, Christian and non-religious answers to a big question.",
+   "review": "de-g6 2026-12-21"
+  },
+  "P:pictures-of-the-great": {
+   "rows": [
+    {
+     "id": "BG.1.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "BG.6.5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Every child's answer is heard and taken up in a group talk, and a partner asks a follow-up question so the child's story is carried further. BG.1.6.2: Every child's answer is heard and taken up in a group talk, and a partner asks a follow-up question so the child's story is carried further. BG.6.5.2: Children look at the sky and say and paint what they think of (stars, God, a grandparent, a dream) and hear Jewish, Muslim, Christian and non-religious answers to a big question.",
+   "review": "de-g6 2026-12-21"
+  },
+  "P:kitchen-lab": {
+   "rows": [
+    {
+     "id": "BG.8.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "'Küche als Labor': children read a picture recipe, measure with cup and spoon during real baking and weigh on a balance. BG.8.3.2: 'Küche als Labor': children read a picture recipe, measure with cup and spoon during real baking and weigh on a balance.",
+   "review": "de-g6 2026-12-21"
+  },
+  "K:what-to-share-online": {
+   "rows": [
+    {
+     "id": "BG.10.2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "'Foto, Name, Tonaufnahme: Darf man das zeigen?' - children decide whether photos, names or recordings may be shown or passed on: ask first, and a no counts. BG.10.2.6: 'Foto, Name, Tonaufnahme: Darf man das zeigen?' - children decide whether photos, names or recordings may be shown or passed on: ask first, and a no counts.",
+   "review": "de-g6 2026-12-21"
   }
  }
 }

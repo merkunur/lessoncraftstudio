@@ -2726,6 +2726,11 @@
      "id": "M.3.2.1",
      "rel": "teaches",
      "grade": "1-4"
+    },
+    {
+     "id": "M.3.2.3",
+     "rel": "teaches",
+     "grade": "1-4"
     }
    ],
    "by": "authored"
@@ -2817,6 +2822,11 @@
     },
     {
      "id": "M.P.4.2",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "M.3.2.3",
      "rel": "teaches",
      "grade": "1-4"
     }
@@ -5968,6 +5978,11 @@
      "id": "D.2.3.2",
      "rel": "teaches",
      "grade": "1-4"
+    },
+    {
+     "id": "D.1.1.2",
+     "rel": "teaches",
+     "grade": "1-4"
     }
    ],
    "by": "authored"
@@ -6378,7 +6393,13 @@
    "by": "authored"
   },
   "2:everyday-and-school-language": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "D.1.1.2",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
    "by": "authored"
   },
   "2:plan-informative-piece": {
@@ -6807,6 +6828,11 @@
     },
     {
      "id": "D.5.4.2",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "D.1.1.2",
      "rel": "teaches",
      "grade": "1-4"
     }

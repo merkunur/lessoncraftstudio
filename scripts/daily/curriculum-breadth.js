@@ -74,11 +74,12 @@ function measure(loc, enUnits) {
       // and not a parent of other objectives
       const leaves = f.nodes.filter((n) => n.f === fw.key && !parents.has(n.id) && !HEADINGS.has(n.kind) && inScope(n.grade));
       const taught = leaves.filter((n) => rel.get(n.id) === 'teaches');
-      const near = leaves.filter((n) => rel.has(n.id) && rel.get(n.id) !== 'teaches');
       // a line ruled out with a reason (docs/daily-teaching-system/curriculum-rulings/<registry>.json: { "<node id>":
-      // "<why the site does not teach it, ≥ 40 characters>" }) is done; a ruling on a line a lesson teaches is ignored
+      // "<why the site does not teach it, ≥ 40 characters>" }) is done; a ruling on a line a lesson teaches is ignored.
+      // A line a lesson only prepares or extends (near) may be ruled out, e.g. Klasse 4 content the Klasse 3 units prepare.
       const rf = read(path.join(ROOT, 'docs', 'daily-teaching-system', 'curriculum-rulings', r + '.json')) || {};
-      const ruled = leaves.filter((n) => !rel.has(n.id) && typeof rf[n.id] === 'string' && rf[n.id].trim().length >= 40);
+      const ruled = leaves.filter((n) => rel.get(n.id) !== 'teaches' && typeof rf[n.id] === 'string' && rf[n.id].trim().length >= 40);
+      const near = leaves.filter((n) => rel.has(n.id) && rel.get(n.id) !== 'teaches' && !ruled.includes(n));
       const open = leaves.filter((n) => !rel.has(n.id) && !ruled.includes(n));
       const mapped = leaves.filter((n) => cwHas.has(n.id)).length;
       const subj = fw.subject;

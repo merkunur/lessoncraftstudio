@@ -22,7 +22,7 @@
    "metaDescription": "Die Kompetenzbereiche der KMK-Bildungsstandards Mathematik für die Grundschule, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern dazu und mit dem, was noch fehlt.",
    "counts": {
     "objectives": 65,
-    "taught": 62,
+    "taught": 63,
     "near": 0,
     "open": 0,
     "lessons": 250,
@@ -1988,7 +1988,7 @@
        "state": "taught",
        "counts": {
         "objectives": 3,
-        "taught": 2
+        "taught": 3
        },
        "units": [
         {
@@ -1996,6 +1996,10 @@
          "unitTitle": "Malnehmen und Teilen, Gleichungen und Zahlenfolgen",
          "unitGrade": "3",
          "lessons": [
+          {
+           "n": 2,
+           "title": "Sachaufgaben zum Malnehmen und Teilen"
+          },
           {
            "n": 11,
            "title": "Zahlenmaschinen"
@@ -2007,6 +2011,14 @@
          "unitTitle": "Längen und Geld: Millimeter, Kilometer und Kommaschreibweise",
          "unitGrade": "3",
          "lessons": [
+          {
+           "n": 5,
+           "title": "Preistabellen: je mehr, desto teurer"
+          },
+          {
+           "n": 6,
+           "title": "Sachaufgaben mit Tabellen lösen"
+          },
           {
            "n": 9,
            "title": "Menge und Preis: Preistabellen fortsetzen und nutzen"
@@ -2585,10 +2597,10 @@
    "metaDescription": "Die Kompetenzbereiche der KMK-Bildungsstandards Deutsch für die Grundschule, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern dazu und mit dem, was noch fehlt.",
    "counts": {
     "objectives": 114,
-    "taught": 108,
+    "taught": 109,
     "near": 0,
     "open": 0,
-    "lessons": 281,
+    "lessons": 282,
     "parts": 26,
     "partsTaught": 26
    },
@@ -2603,7 +2615,7 @@
        "state": "taught",
        "counts": {
         "objectives": 8,
-        "taught": 6
+        "taught": 7
        },
        "units": [
         {
@@ -2629,6 +2641,21 @@
           {
            "n": 11,
            "title": "Erzählkarte: Anfang, Höhepunkt, Schluss"
+          }
+         ]
+        },
+        {
+         "unit": "wortschatz-gleiche-bedeutung-und-wortfelder-klasse-2",
+         "unitTitle": "Wortschatz: gleiche Bedeutung und Wortfelder",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Wortfeld „sagen“: genauere Wörter"
+          },
+          {
+           "n": 9,
+           "title": "Alltagssprache und Schulsprache"
           }
          ]
         },
@@ -2667,6 +2694,17 @@
           {
            "n": 12,
            "title": "„Du“ oder „Sie“? So spreche ich mit wem"
+          }
+         ]
+        },
+        {
+         "unit": "wortfelder-wortfamilien-und-pronomen-klasse-3",
+         "unitTitle": "Wortfelder, Wortfamilien und Pronomen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Wortfelder: gehen und sehen"
           }
          ]
         },
@@ -7547,10 +7585,10 @@
    "metaDescription": "Die Lernbereiche des LehrplanPLUS Deutsch für die Jahrgangsstufen 1 und 2 in Bayern, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern und mit dem, was noch fehlt.",
    "counts": {
     "objectives": 112,
-    "taught": 107,
+    "taught": 109,
     "near": 0,
     "open": 0,
-    "lessons": 158,
+    "lessons": 160,
     "parts": 20,
     "partsTaught": 20
    },
@@ -8165,7 +8203,7 @@
        "state": "taught",
        "counts": {
         "objectives": 11,
-        "taught": 8
+        "taught": 10
        },
        "units": [
         {
@@ -8260,6 +8298,14 @@
          "unitTitle": "Lesestrategien: vorhersagen, klären, nachschlagen",
          "unitGrade": "2",
          "lessons": [
+          {
+           "n": 1,
+           "title": "Vor dem Lesen: Überschrift, Bild und Textform"
+          },
+          {
+           "n": 2,
+           "title": "Unklare Wörter klären: Satz, Bild oder Nachfragen"
+          },
           {
            "n": 3,
            "title": "Was weiß ich jetzt Neues? Vorher und nachher"
@@ -9557,10 +9603,10 @@
    "metaDescription": "Die Bereiche und Schwerpunkte des Lehrplans Mathematik für die Primarstufe in NRW, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern dazu und mit dem, was noch fehlt.",
    "counts": {
     "objectives": 91,
-    "taught": 86,
+    "taught": 88,
     "near": 0,
     "open": 0,
-    "lessons": 194,
+    "lessons": 198,
     "parts": 16,
     "partsTaught": 16
    },
@@ -10720,7 +10766,7 @@
        "state": "taught",
        "counts": {
         "objectives": 6,
-        "taught": 5
+        "taught": 6
        },
        "units": [
         {
@@ -10784,6 +10830,10 @@
           {
            "n": 2,
            "title": "Würfelnetze und Würfel kippen"
+          },
+          {
+           "n": 5,
+           "title": "Körper sortieren: Ecken, Kanten, Flächen und Kantenmodell"
           }
          ]
         }
@@ -10796,7 +10846,7 @@
        "state": "taught",
        "counts": {
         "objectives": 2,
-        "taught": 1
+        "taught": 2
        },
        "units": [
         {
@@ -10811,6 +10861,32 @@
           {
            "n": 6,
            "title": "Die andere Hälfte ergänzen"
+          }
+         ]
+        },
+        {
+         "unit": "rechte-winkel-vierecke-symmetrie-und-diagramme-klasse-3",
+         "unitTitle": "Rechte Winkel, Vierecke, Symmetrie und Diagramme",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Wie viele Spiegelachsen?"
+          },
+          {
+           "n": 10,
+           "title": "Spiegelbild zeichnen: auch mit Abstand zur Achse"
+          }
+         ]
+        },
+        {
+         "unit": "raum-und-form-netze-ansichten-plaene-klasse-3",
+         "unitTitle": "Raum und Form: Netze, Muster und Pläne",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Spiegelbilder auf Karopapier zeichnen und prüfen"
           }
          ]
         }
@@ -11433,10 +11509,10 @@
    "metaDescription": "Die Bereiche und Schwerpunkte des Lehrplans Deutsch für die Primarstufe in NRW, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern dazu und mit dem, was noch fehlt.",
    "counts": {
     "objectives": 117,
-    "taught": 110,
+    "taught": 114,
     "near": 0,
     "open": 0,
-    "lessons": 261,
+    "lessons": 263,
     "parts": 14,
     "partsTaught": 14
    },
@@ -11715,7 +11791,7 @@
        "state": "taught",
        "counts": {
         "objectives": 9,
-        "taught": 8
+        "taught": 9
        },
        "units": [
         {
@@ -12786,7 +12862,7 @@
        "state": "taught",
        "counts": {
         "objectives": 18,
-        "taught": 16
+        "taught": 18
        },
        "units": [
         {
@@ -12874,12 +12950,24 @@
          "unitGrade": "3",
          "lessons": [
           {
+           "n": 2,
+           "title": "Eine Buchvorstellung"
+          },
+          {
            "n": 3,
            "title": "Das literarische Gespräch"
           },
           {
            "n": 4,
            "title": "Wie fühlt sich die Figur? Ein Brief an eine Figur"
+          },
+          {
+           "n": 6,
+           "title": "Ein Kurzreferat planen und halten"
+          },
+          {
+           "n": 9,
+           "title": "Vortrag vorbereiten: Mittel, Pausen und Haltung"
           }
          ]
         },
@@ -12956,8 +13044,16 @@
            "title": "Eine Kinder-Webseite lesen und sicher nutzen"
           },
           {
+           "n": 2,
+           "title": "Kindersuchmaschine: Suchwörter und Treffer"
+          },
+          {
            "n": 3,
            "title": "Quellen prüfen: Information, Werbung oder Meinung?"
+          },
+          {
+           "n": 6,
+           "title": "Mit der Kindersuchmaschine suchen und notieren"
           }
          ]
         }
@@ -13091,7 +13187,7 @@
        "state": "taught",
        "counts": {
         "objectives": 2,
-        "taught": 1
+        "taught": 2
        },
        "units": [
         {
@@ -13102,6 +13198,21 @@
           {
            "n": 12,
            "title": "Ein Tierplakat gestalten"
+          }
+         ]
+        },
+        {
+         "unit": "buecher-lesen-vorstellen-und-praesentieren-klasse-3",
+         "unitTitle": "Bücher lesen, vorstellen und präsentieren",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Eine Buchvorstellung"
+          },
+          {
+           "n": 9,
+           "title": "Vortrag vorbereiten: Mittel, Pausen und Haltung"
           }
          ]
         }
@@ -13877,10 +13988,10 @@
    "metaDescription": "Die Lernbereiche des sächsischen Lehrplans Mathematik für die Klassenstufen 1 und 2, jeweils mit unseren Unterrichtsstunden und der Zahl der Lernziele und Inhalte mit Stunden.",
    "counts": {
     "objectives": 85,
-    "taught": 79,
+    "taught": 85,
     "near": 0,
     "open": 0,
-    "lessons": 131,
+    "lessons": 137,
     "parts": 4,
     "partsTaught": 4
    },
@@ -13895,7 +14006,7 @@
        "state": "taught",
        "counts": {
         "objectives": 22,
-        "taught": 20
+        "taught": 22
        },
        "units": [
         {
@@ -13914,6 +14025,10 @@
           {
            "n": 8,
            "title": "Muster: Zwei Bilder fehlen"
+          },
+          {
+           "n": 10,
+           "title": "Wo ist was? Lagewörter im Bild"
           }
          ]
         },
@@ -13999,6 +14114,17 @@
           {
            "n": 4,
            "title": "Kugel, Würfel, Zylinder, Kegel"
+          }
+         ]
+        },
+        {
+         "unit": "schule-und-umgebung-erkunden-sachunterricht-klasse-1",
+         "unitTitle": "Schule und Umgebung erkunden",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Wo ist was in unserem Klassenzimmer?"
           }
          ]
         }
@@ -14473,7 +14599,7 @@
        "state": "taught",
        "counts": {
         "objectives": 22,
-        "taught": 21
+        "taught": 22
        },
        "units": [
         {
@@ -14508,6 +14634,10 @@
           {
            "n": 7,
            "title": "Geld wechseln: gleicher Betrag, andere Münzen"
+          },
+          {
+           "n": 8,
+           "title": "Ein Betrag, viele Wege: Geld legen und wechseln"
           }
          ]
         },
@@ -14626,7 +14756,7 @@
        "state": "taught",
        "counts": {
         "objectives": 12,
-        "taught": 9
+        "taught": 12
        },
        "units": [
         {
@@ -14664,6 +14794,10 @@
           {
            "n": 10,
            "title": "Sicher, möglich, unmöglich"
+          },
+          {
+           "n": 11,
+           "title": "Tabelle und Säulendiagramm: Fachwörter, Fragen, Umfrage"
           }
          ]
         },
@@ -14683,6 +14817,14 @@
          "unitTitle": "Daten und Kombinationen: Diagramme, Umfrage, alle Möglichkeiten",
          "unitGrade": "2",
          "lessons": [
+          {
+           "n": 1,
+           "title": "Tabelle und Diagramm: Fachwörter und eigene Fragen"
+          },
+          {
+           "n": 3,
+           "title": "Hosen, T-Shirts, Eisbecher: alle Kombinationen finden"
+          },
           {
            "n": 4,
            "title": "Kombinationen: der Reihe nach suchen und prüfen"
@@ -14715,10 +14857,10 @@
    "metaDescription": "Die Lernbereiche des sächsischen Lehrplans Mathematik für die Klassenstufe 3, jeweils mit unseren Unterrichtsstunden und der Zahl der Lernziele und Inhalte mit Stunden.",
    "counts": {
     "objectives": 79,
-    "taught": 68,
+    "taught": 79,
     "near": 0,
     "open": 0,
-    "lessons": 88,
+    "lessons": 95,
     "parts": 4,
     "partsTaught": 4
    },
@@ -14733,7 +14875,7 @@
        "state": "taught",
        "counts": {
         "objectives": 18,
-        "taught": 15
+        "taught": 18
        },
        "units": [
         {
@@ -14775,6 +14917,10 @@
           {
            "n": 4,
            "title": "Gleicher Umfang, anderer Flächeninhalt"
+          },
+          {
+           "n": 6,
+           "title": "Würfelgebäude: Bauplan schreiben und zum Quader ergänzen"
           }
          ]
         },
@@ -14829,6 +14975,14 @@
            "title": "Lageplan und Wegeplan: Wo liegt was?"
           },
           {
+           "n": 5,
+           "title": "Körper sortieren: Ecken, Kanten, Flächen und Kantenmodell"
+          },
+          {
+           "n": 6,
+           "title": "Würfelnetz oder Quadernetz? Netze erkennen und zeichnen"
+          },
+          {
            "n": 8,
            "title": "Ansichten: Körper von vorne, von oben, von der Seite"
           },
@@ -14847,7 +15001,7 @@
        "state": "taught",
        "counts": {
         "objectives": 28,
-        "taught": 25
+        "taught": 28
        },
        "units": [
         {
@@ -14934,6 +15088,10 @@
           {
            "n": 6,
            "title": "Zahlen bis 1000: bündeln, lesen und schreiben"
+          },
+          {
+           "n": 8,
+           "title": "Tausend: 10 Hunderter, 100 Zehner, 1000 Einer"
           },
           {
            "n": 9,
@@ -15125,7 +15283,7 @@
        "state": "taught",
        "counts": {
         "objectives": 21,
-        "taught": 18
+        "taught": 21
        },
        "units": [
         {
@@ -15178,6 +15336,10 @@
           {
            "n": 8,
            "title": "Sachaufgaben mit Skizze lösen"
+          },
+          {
+           "n": 9,
+           "title": "Menge und Preis: Preistabellen fortsetzen und nutzen"
           }
          ]
         },
@@ -15255,7 +15417,7 @@
        "state": "taught",
        "counts": {
         "objectives": 12,
-        "taught": 10
+        "taught": 12
        },
        "units": [
         {
@@ -15314,6 +15476,14 @@
            "title": "Alle Spielpaarungen, alle Codes"
           },
           {
+           "n": 14,
+           "title": "Fragen an Stundenplan, Fahrplan und Diagramm"
+          },
+          {
+           "n": 15,
+           "title": "Ziehen aus dem Säckchen: vermuten, ziehen, vergleichen"
+          },
+          {
            "n": 16,
            "title": "Spielpaarungen und Zahlenschlösser systematisch zählen"
           }
@@ -15356,10 +15526,10 @@
    "metaDescription": "Die Lernbereiche des sächsischen Lehrplans Deutsch für die Klassenstufen 1 und 2, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern dazu und mit dem, was noch fehlt.",
    "counts": {
     "objectives": 97,
-    "taught": 90,
+    "taught": 93,
     "near": 0,
     "open": 0,
-    "lessons": 167,
+    "lessons": 171,
     "parts": 5,
     "partsTaught": 5
    },
@@ -15374,7 +15544,7 @@
        "state": "taught",
        "counts": {
         "objectives": 17,
-        "taught": 14
+        "taught": 15
        },
        "units": [
         {
@@ -15453,6 +15623,14 @@
           {
            "n": 8,
            "title": "Höflich bitten: Wie wirkt mein Satz?"
+          },
+          {
+           "n": 9,
+           "title": "Erklären: zuerst, dann, zum Schluss"
+          },
+          {
+           "n": 13,
+           "title": "Erklären mit Bildkarten: zuerst, dann, zum Schluss"
           },
           {
            "n": 14,
@@ -15550,7 +15728,7 @@
        "state": "taught",
        "counts": {
         "objectives": 32,
-        "taught": 30
+        "taught": 31
        },
        "units": [
         {
@@ -15561,6 +15739,10 @@
           {
            "n": 6,
            "title": "So sitze ich, so halte ich den Stift"
+          },
+          {
+           "n": 13,
+           "title": "Schrift sagt etwas: Schilder und Zettel"
           }
          ]
         },
@@ -16059,7 +16241,7 @@
        "state": "taught",
        "counts": {
         "objectives": 12,
-        "taught": 11
+        "taught": 12
        },
        "units": [
         {
@@ -16428,6 +16610,17 @@
            "title": "Bildergeschichte: Was passiert in der Mitte?"
           }
          ]
+        },
+        {
+         "unit": "lesestrategien-klasse-2",
+         "unitTitle": "Lesestrategien: vorhersagen, klären, nachschlagen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vor dem Lesen: Überschrift, Bild und Textform"
+          }
+         ]
         }
        ]
       },
@@ -16630,6 +16823,17 @@
           {
            "n": 3,
            "title": "Einen Vortrag vorbereiten: Haltung und Stichwörter"
+          }
+         ]
+        },
+        {
+         "unit": "lesestrategien-klasse-2",
+         "unitTitle": "Lesestrategien: vorhersagen, klären, nachschlagen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Wo finde ich das? Lexikon, Sachbuch, Kinderseite, Plakat"
           }
          ]
         }
@@ -16957,10 +17161,10 @@
    "metaDescription": "Lernbereiche des LehrplanPLUS Deutsch 3/4 in Bayern mit unseren Unterrichtsstunden und Arbeitsblättern für Klasse 3; für Klasse 4 gibt es noch keine Stunden.",
    "counts": {
     "objectives": 116,
-    "taught": 105,
+    "taught": 112,
     "near": 0,
     "open": 0,
-    "lessons": 114,
+    "lessons": 118,
     "parts": 21,
     "partsTaught": 21
    },
@@ -17061,7 +17265,7 @@
        "state": "taught",
        "counts": {
         "objectives": 6,
-        "taught": 5
+        "taught": 6
        },
        "units": [
         {
@@ -17257,7 +17461,7 @@
        "state": "taught",
        "counts": {
         "objectives": 7,
-        "taught": 5
+        "taught": 7
        },
        "units": [
         {
@@ -17301,6 +17505,10 @@
           {
            "n": 9,
            "title": "Über das Lernen sprechen: Das kann ich jetzt"
+          },
+          {
+           "n": 12,
+           "title": "Lautlese-Tandem: Chor, Echo, Partner"
           }
          ]
         },
@@ -17336,7 +17544,7 @@
        "state": "taught",
        "counts": {
         "objectives": 4,
-        "taught": 2
+        "taught": 4
        },
        "units": [
         {
@@ -17387,7 +17595,7 @@
        "state": "taught",
        "counts": {
         "objectives": 10,
-        "taught": 8
+        "taught": 9
        },
        "units": [
         {
@@ -17477,6 +17685,21 @@
           {
            "n": 4,
            "title": "Medien als Werkzeug: Was nutze ich wofür?"
+          }
+         ]
+        },
+        {
+         "unit": "lernen-und-praesentieren-klasse-3",
+         "unitTitle": "Über das Lernen sprechen und präsentieren",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Leseinteressen: eine Umfrage mit Strichliste"
+          },
+          {
+           "n": 8,
+           "title": "Was liest du gern? Umfrage und Buchtipp"
           }
          ]
         }
@@ -17630,7 +17853,7 @@
        "state": "taught",
        "counts": {
         "objectives": 8,
-        "taught": 7
+        "taught": 8
        },
        "units": [
         {
@@ -17702,6 +17925,10 @@
          "unitTitle": "Märchen, Fabeln und Sagen",
          "unitGrade": "3",
          "lessons": [
+          {
+           "n": 3,
+           "title": "Eine Fabel als Comic erzählen"
+          },
           {
            "n": 4,
            "title": "Orte in Geschichten: Wald, Schloss, Höhle, Berg und Meer"
@@ -18536,10 +18763,10 @@
    "metaDescription": "Lernbereiche des sächsischen Lehrplans Deutsch für Klasse 3, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern: Sprechen, Schreiben, Lesen, Sprache.",
    "counts": {
     "objectives": 94,
-    "taught": 84,
+    "taught": 88,
     "near": 0,
     "open": 0,
-    "lessons": 119,
+    "lessons": 124,
     "parts": 5,
     "partsTaught": 5
    },
@@ -18740,7 +18967,7 @@
        "state": "taught",
        "counts": {
         "objectives": 28,
-        "taught": 24
+        "taught": 25
        },
        "units": [
         {
@@ -18932,6 +19159,10 @@
            "title": "Für wen schreibe ich? Leser bedenken"
           },
           {
+           "n": 4,
+           "title": "Ein Bittbrief an die Schulleitung"
+          },
+          {
            "n": 5,
            "title": "Einen Gegenstand beschreiben: die Fundsache"
           },
@@ -18942,6 +19173,10 @@
           {
            "n": 7,
            "title": "Eine Vorgangsbeschreibung: Schritt für Schritt"
+          },
+          {
+           "n": 9,
+           "title": "Eine Bitte an die Schulleitung schreiben"
           }
          ]
         },
@@ -19129,7 +19364,7 @@
        "state": "taught",
        "counts": {
         "objectives": 18,
-        "taught": 16
+        "taught": 17
        },
        "units": [
         {
@@ -19311,6 +19546,10 @@
          "unitGrade": "3",
          "lessons": [
           {
+           "n": 2,
+           "title": "Kindersuchmaschine: Suchwörter und Treffer"
+          },
+          {
            "n": 3,
            "title": "Quellen prüfen: Information, Werbung oder Meinung?"
           },
@@ -19321,6 +19560,10 @@
           {
            "n": 5,
            "title": "Schlafen, Bildschirm und Bewegung"
+          },
+          {
+           "n": 6,
+           "title": "Mit der Kindersuchmaschine suchen und notieren"
           }
          ]
         }
@@ -19333,7 +19576,7 @@
        "state": "taught",
        "counts": {
         "objectives": 25,
-        "taught": 23
+        "taught": 25
        },
        "units": [
         {
@@ -19449,6 +19692,10 @@
           {
            "n": 7,
            "title": "Nomen, die man nicht anfassen kann"
+          },
+          {
+           "n": 8,
+           "title": "Quatschwörter: Welche Wortart ist das?"
           },
           {
            "n": 9,
@@ -19614,10 +19861,10 @@
    "metaDescription": "Die Lernbereiche des LehrplanPLUS Heimat- und Sachunterricht 1/2 in Bayern, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern dazu.",
    "counts": {
     "objectives": 101,
-    "taught": 91,
+    "taught": 101,
     "near": 0,
     "open": 0,
-    "lessons": 191,
+    "lessons": 194,
     "parts": 15,
     "partsTaught": 15
    },
@@ -19689,6 +19936,14 @@
           {
            "n": 5,
            "title": "Verwandtschaft in der Familie: Oma, Onkel, Cousine"
+          },
+          {
+           "n": 6,
+           "title": "Wie Familien Silvester feiern: Bräuche vergleichen"
+          },
+          {
+           "n": 7,
+           "title": "Was eine Familie zum Leben braucht"
           }
          ]
         },
@@ -19731,6 +19986,14 @@
          "unitTitle": "Gefühle, Freundschaft und Schutz",
          "unitGrade": "2",
          "lessons": [
+          {
+           "n": 1,
+           "title": "Gedanken, Gefühle und sagen, was ich brauche"
+          },
+          {
+           "n": 2,
+           "title": "Gefühle erkennen: Gesicht, Körper, Worte"
+          },
           {
            "n": 3,
            "title": "Gute Freunde und eine Freundschaft wieder heilen"
@@ -20029,7 +20292,7 @@
        "state": "taught",
        "counts": {
         "objectives": 6,
-        "taught": 5
+        "taught": 6
        },
        "units": [
         {
@@ -20040,6 +20303,10 @@
           {
            "n": 2,
            "title": "Gefühle erkennen und zeigen"
+          },
+          {
+           "n": 9,
+           "title": "Gefühle zeigen: Wie fühle ich mich heute?"
           }
          ]
         },
@@ -20095,6 +20362,10 @@
           {
            "n": 1,
            "title": "Gesund an Körper, Gefühlen und mit Freunden"
+          },
+          {
+           "n": 2,
+           "title": "Mein Gesundheitsziel und wer mir hilft"
           }
          ]
         },
@@ -20127,7 +20398,7 @@
        "state": "taught",
        "counts": {
         "objectives": 13,
-        "taught": 12
+        "taught": 13
        },
        "units": [
         {
@@ -20311,7 +20582,7 @@
        "state": "taught",
        "counts": {
         "objectives": 7,
-        "taught": 5
+        "taught": 7
        },
        "units": [
         {
@@ -20843,9 +21114,31 @@
        "state": "taught",
        "counts": {
         "objectives": 8,
-        "taught": 7
+        "taught": 8
        },
        "units": [
+        {
+         "unit": "formen-messen-und-diagramme-klasse-1",
+         "unitTitle": "Formen, Messen und Diagramme",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Rechts, links, oben, unten: Wege auf dem Gitterplan"
+          }
+         ]
+        },
+        {
+         "unit": "formen-koerper-und-symmetrie-klasse-2",
+         "unitTitle": "Formen, Körper, Symmetrie und Planquadrate",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 9,
+           "title": "Wege im Plan: gehen und beschreiben"
+          }
+         ]
+        },
         {
          "unit": "sicher-auf-dem-schulweg-sachunterricht-klasse-1",
          "unitTitle": "Sicher auf dem Schulweg",
@@ -20919,6 +21212,10 @@
           {
            "n": 3,
            "title": "Erkundung rund um die Schule"
+          },
+          {
+           "n": 4,
+           "title": "Was es in unserem Ort gibt"
           },
           {
            "n": 6,
@@ -21034,7 +21331,7 @@
        "state": "taught",
        "counts": {
         "objectives": 7,
-        "taught": 6
+        "taught": 7
        },
        "units": [
         {
@@ -21093,7 +21390,7 @@
        "state": "taught",
        "counts": {
         "objectives": 5,
-        "taught": 4
+        "taught": 5
        },
        "units": [
         {
@@ -21157,7 +21454,7 @@
        "state": "taught",
        "counts": {
         "objectives": 8,
-        "taught": 5
+        "taught": 8
        },
        "units": [
         {
@@ -21213,10 +21510,10 @@
    "metaDescription": "Die Lernbereiche des LehrplanPLUS Heimat- und Sachunterricht 3/4 in Bayern mit unseren Stunden für Klasse 3 und dem, was noch fehlt.",
    "counts": {
     "objectives": 124,
-    "taught": 115,
+    "taught": 120,
     "near": 0,
     "open": 0,
-    "lessons": 111,
+    "lessons": 120,
     "parts": 15,
     "partsTaught": 15
    },
@@ -21231,9 +21528,53 @@
        "state": "taught",
        "counts": {
         "objectives": 13,
-        "taught": 12
+        "taught": 13
        },
        "units": [
+        {
+         "unit": "miteinander-sprechen-und-zuhoeren-klasse-2",
+         "unitTitle": "Miteinander sprechen und zuhören",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 10,
+           "title": "Rückmeldung geben: erst Lob, dann Tipp"
+          }
+         ]
+        },
+        {
+         "unit": "erzaehlen-einladen-und-briefe-schreiben-klasse-2",
+         "unitTitle": "Erzählen, einladen und Briefe schreiben",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Rückmeldung zum Text: mein nächstes Schreibziel"
+          }
+         ]
+        },
+        {
+         "unit": "gespraeche-fuehren-klassenrat-meinung-und-diskussion-klasse-3",
+         "unitTitle": "Gespräche führen: Klassenrat, Meinung und Diskussion",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Gemeinsam entscheiden"
+          }
+         ]
+        },
+        {
+         "unit": "buecher-lesen-vorstellen-und-praesentieren-klasse-3",
+         "unitTitle": "Bücher lesen, vorstellen und präsentieren",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Rückmeldung zum Vortrag geben"
+          }
+         ]
+        },
         {
          "unit": "kinderrechte-mitbestimmung-und-medien-klasse-3",
          "unitTitle": "Kinderrechte, Mitbestimmung und Medien",
@@ -21343,6 +21684,17 @@
            "title": "Orte auf der Welt und wie Menschen dort leben"
           }
          ]
+        },
+        {
+         "unit": "lernen-und-praesentieren-klasse-3",
+         "unitTitle": "Über das Lernen sprechen und präsentieren",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Feedback im Team: erst Lob, dann Tipp"
+          }
+         ]
         }
        ]
       },
@@ -21404,6 +21756,10 @@
            "title": "Nachhaltig einkaufen: besser für die Umwelt"
           },
           {
+           "n": 5,
+           "title": "Schön wie in der Werbung? Werbefotos hinterfragen"
+          },
+          {
            "n": 6,
            "title": "Sicher im Internet: persönliche Daten schützen"
           }
@@ -21434,7 +21790,7 @@
        "state": "taught",
        "counts": {
         "objectives": 9,
-        "taught": 5
+        "taught": 6
        },
        "units": [
         {
@@ -21544,6 +21900,17 @@
           {
            "n": 4,
            "title": "Grenzen setzen und achten"
+          }
+         ]
+        },
+        {
+         "unit": "medien-und-quellen-pruefen-klasse-3",
+         "unitTitle": "Medien nutzen und Quellen prüfen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Schlafen, Bildschirm und Bewegung"
           }
          ]
         }
@@ -21718,7 +22085,7 @@
        "state": "taught",
        "counts": {
         "objectives": 10,
-        "taught": 8
+        "taught": 10
        },
        "units": [
         {
@@ -21775,6 +22142,17 @@
           {
            "n": 4,
            "title": "Die Feuerwehr: Aufgaben und Ausrüstung"
+          }
+         ]
+        },
+        {
+         "unit": "arbeit-und-technik-sachunterricht-klasse-3",
+         "unitTitle": "Arbeit und Technik: vom Werkzeug zur Maschine",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Fahrradklingel und Taschenlampe: Wie funktioniert das?"
           }
          ]
         }
@@ -21855,6 +22233,10 @@
            "title": "Zeitleiste: Jahr, Jahrzehnt, Jahrhundert"
           },
           {
+           "n": 2,
+           "title": "Leben in der Steinzeit"
+          },
+          {
            "n": 3,
            "title": "Spuren der Vergangenheit in unserem Ort"
           },
@@ -21899,6 +22281,14 @@
           {
            "n": 4,
            "title": "Erfindungen verändern den Alltag"
+          },
+          {
+           "n": 5,
+           "title": "Eine doppelte Zeitleiste: unser Ort und Deutschland"
+          },
+          {
+           "n": 6,
+           "title": "Leben früher und heute: um 1900"
           }
          ]
         },
@@ -22068,6 +22458,17 @@
        },
        "units": [
         {
+         "unit": "wie-tiere-ueberleben-sachunterricht-klasse-3",
+         "unitTitle": "Wie Tiere überleben",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Wenn sich ein Lebensraum verändert"
+          }
+         ]
+        },
+        {
          "unit": "unser-landkreis-und-bundesland-sachunterricht-klasse-3",
          "unitTitle": "Unser Landkreis und Deutschland",
          "unitGrade": "3",
@@ -22091,6 +22492,32 @@
          ]
         },
         {
+         "unit": "unsere-gemeinde-mitreden-sachunterricht-klasse-3",
+         "unitTitle": "Unsere Gemeinde: mitreden und mitgestalten",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Ein Problem in unserer Gemeinde lösen"
+          },
+          {
+           "n": 3,
+           "title": "Warum Menschen im Ort verschieden denken"
+          }
+         ]
+        },
+        {
+         "unit": "spuren-der-vergangenheit-sachunterricht-klasse-3",
+         "unitTitle": "Spuren der Vergangenheit",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Museum und Archiv: Quellen bewahren"
+          }
+         ]
+        },
+        {
          "unit": "menschen-und-waren-in-der-welt-sachunterricht-klasse-3",
          "unitTitle": "Menschen und Waren in der Welt",
          "unitGrade": "3",
@@ -22102,6 +22529,10 @@
           {
            "n": 2,
            "title": "Klimazonen der Erde: heiß, kalt, nass, trocken"
+          },
+          {
+           "n": 4,
+           "title": "Menschen, Waren und Ideen unterwegs"
           }
          ]
         }
@@ -22114,7 +22545,7 @@
        "state": "taught",
        "counts": {
         "objectives": 10,
-        "taught": 8
+        "taught": 9
        },
        "units": [
         {
@@ -22263,6 +22694,17 @@
        },
        "units": [
         {
+         "unit": "wetter-beobachten-und-vorhersagen-sachunterricht-klasse-3",
+         "unitTitle": "Wetter beobachten und vorhersagen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Ein fairer Versuch: Modellhaus im Wind"
+          }
+         ]
+        },
+        {
          "unit": "kraefte-und-bewegung-sachunterricht-klasse-3",
          "unitTitle": "Kräfte und Bewegung",
          "unitGrade": "3",
@@ -22325,7 +22767,7 @@
     "taught": 91,
     "near": 0,
     "open": 0,
-    "lessons": 259,
+    "lessons": 263,
     "parts": 17,
     "partsTaught": 17
    },
@@ -22343,6 +22785,21 @@
         "taught": 9
        },
        "units": [
+        {
+         "unit": "gespraeche-fuehren-klassenrat-meinung-und-diskussion-klasse-3",
+         "unitTitle": "Gespräche führen: Klassenrat, Meinung und Diskussion",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Der Klassenrat: ein Anliegen vorbereiten"
+          },
+          {
+           "n": 6,
+           "title": "Gemeinsam entscheiden"
+          }
+         ]
+        },
         {
          "unit": "wir-sind-eine-klasse-sachunterricht-klasse-1",
          "unitTitle": "Wir sind eine Klasse",
@@ -22367,6 +22824,10 @@
           {
            "n": 6,
            "title": "Klassenrat: Gesprächsregeln und Klassendienste"
+          },
+          {
+           "n": 9,
+           "title": "Gefühle zeigen: Wie fühle ich mich heute?"
           }
          ]
         },
@@ -23845,6 +24306,17 @@
          ]
         },
         {
+         "unit": "wie-tiere-ueberleben-sachunterricht-klasse-3",
+         "unitTitle": "Wie Tiere überleben",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Wenn sich ein Lebensraum verändert"
+          }
+         ]
+        },
+        {
          "unit": "unser-landkreis-und-bundesland-sachunterricht-klasse-3",
          "unitTitle": "Unser Landkreis und Deutschland",
          "unitGrade": "3",
@@ -23856,6 +24328,17 @@
           {
            "n": 5,
            "title": "Straßen, Schienen, Flüsse: Verkehrswege in der Region"
+          }
+         ]
+        },
+        {
+         "unit": "unsere-gemeinde-mitreden-sachunterricht-klasse-3",
+         "unitTitle": "Unsere Gemeinde: mitreden und mitgestalten",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Ein Problem in unserer Gemeinde lösen"
           }
          ]
         },
@@ -24009,6 +24492,17 @@
           {
            "n": 5,
            "title": "Zerlegen und etwas Neues bauen"
+          }
+         ]
+        },
+        {
+         "unit": "wetter-beobachten-und-vorhersagen-sachunterricht-klasse-3",
+         "unitTitle": "Wetter beobachten und vorhersagen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Ein fairer Versuch: Modellhaus im Wind"
           }
          ]
         },
@@ -24330,6 +24824,10 @@
           {
            "n": 4,
            "title": "Die Geschichte eines Ortes auf einer Zeitleiste"
+          },
+          {
+           "n": 6,
+           "title": "Ritter im Film: Wie war es wirklich?"
           }
          ]
         }
@@ -24487,7 +24985,7 @@
     "taught": 58,
     "near": 0,
     "open": 0,
-    "lessons": 105,
+    "lessons": 111,
     "parts": 6,
     "partsTaught": 6
    },
@@ -24517,6 +25015,10 @@
           {
            "n": 3,
            "title": "Unsere Klassenregeln"
+          },
+          {
+           "n": 5,
+           "title": "Regeln an verschiedenen Orten"
           },
           {
            "n": 6,
@@ -24562,6 +25064,17 @@
           {
            "n": 8,
            "title": "Buch, Hörspiel, Tablet: Medien sortieren und wählen"
+          }
+         ]
+        },
+        {
+         "unit": "lesestrategien-klasse-2",
+         "unitTitle": "Lesestrategien: vorhersagen, klären, nachschlagen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Wo finde ich das? Lexikon, Sachbuch, Kinderseite, Plakat"
           }
          ]
         }
@@ -25063,6 +25576,10 @@
           {
            "n": 1,
            "title": "Wetterzeichen: kalt, warm, sonnig, nass"
+          },
+          {
+           "n": 3,
+           "title": "Gut angezogen bei jedem Wetter"
           }
          ]
         },
@@ -25222,6 +25739,21 @@
          ]
         },
         {
+         "unit": "zeit-tag-jahr-frueher-und-heute-klasse-1",
+         "unitTitle": "Zeit: Tag, Jahr, früher und heute",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mein Tag: morgens, mittags, abends"
+          },
+          {
+           "n": 4,
+           "title": "Feste im Jahreslauf"
+          }
+         ]
+        },
+        {
          "unit": "unser-ort-plaene-und-wege-klasse-2",
          "unitTitle": "Unser Ort: Pläne und Wege",
          "unitGrade": "2",
@@ -25237,6 +25769,28 @@
           {
            "n": 3,
            "title": "Unterwegs zu Fuß, mit Bus und Bahn"
+          }
+         ]
+        },
+        {
+         "unit": "feuer-notruf-112-und-berufe-klasse-2",
+         "unitTitle": "Feuer, Notruf 112 und Berufe",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Brandschutz in unserer Schule"
+          }
+         ]
+        },
+        {
+         "unit": "achtsam-mit-der-umwelt-muell-wasser-energie-klasse-2",
+         "unitTitle": "Achtsam mit der Umwelt: Müll, Wasser, Energie",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Unser Schulhof: nutzen und schützen"
           }
          ]
         },
@@ -25355,7 +25909,7 @@
     "taught": 34,
     "near": 0,
     "open": 0,
-    "lessons": 46,
+    "lessons": 47,
     "parts": 6,
     "partsTaught": 6
    },
@@ -25415,6 +25969,17 @@
           {
            "n": 6,
            "title": "Sicher im Internet: persönliche Daten schützen"
+          }
+         ]
+        },
+        {
+         "unit": "arbeit-und-technik-sachunterricht-klasse-3",
+         "unitTitle": "Arbeit und Technik: vom Werkzeug zur Maschine",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Vom Waschbrett zur Waschmaschine"
           }
          ]
         },

@@ -948,10 +948,14 @@
     {
      "id": "MA.1-2.3.1.1",
      "rel": "teaches"
+    },
+    {
+     "id": "MA.1-2.3.1.3",
+     "rel": "teaches"
     }
    ],
-   "why": "'Erfassen, Vergleichen, Ordnen und Darstellen von Geldbeträgen · Euro und Cent': counting a purse and comparing two purses.",
-   "review": "author-math"
+   "why": "'Erfassen, Vergleichen, Ordnen und Darstellen von Geldbeträgen · Euro und Cent': counting a purse and comparing two purses. MA.1-2.3.1.3: 'Geld wechseln: gleicher Betrag, andere Münzen' and laying one amount in many ways.",
+   "review": "de-g6 2026-12-21"
   },
   "1:open-number-line": {
    "rows": [
@@ -3499,10 +3503,14 @@
     {
      "id": "SU.1-2.3.5",
      "rel": "teaches"
+    },
+    {
+     "id": "SU.1-2.3.5.2",
+     "rel": "teaches"
     }
    ],
-   "why": "Where animals live and what they need is 'Kennen von Tieren in ihren unterschiedlichen Lebensräumen'; food and a home also touch its dash line 'Pflege von Heimtieren · Fütterung'.",
-   "review": "author-rest"
+   "why": "Where animals live and what they need is 'Kennen von Tieren in ihren unterschiedlichen Lebensräumen'; food and a home also touch its dash line 'Pflege von Heimtieren · Fütterung'. SU.1-2.3.5.2: Children catch and study meadow small animals with a bug viewer and identify animals of meadow and hedge.",
+   "review": "de-g6 2026-12-21"
   },
   "1:life-cycles": {
    "rows": [
@@ -3637,10 +3645,14 @@
     {
      "id": "SU.1-2.4.1.2",
      "rel": "teaches"
+    },
+    {
+     "id": "SU.1-2.4.1.1",
+     "rel": "teaches"
     }
    ],
-   "why": "The plan has no astronomy goal. The nearest line of learning is 'Beziehungen zwischen Lichtquelle, Gegenstand und Schatten': day and night apply it to Sun and Earth, which goes beyond what Klasse 1/2 asks. [pages-review de.review-new-2026-12-09.json, SU.1-2.4.1.3 prepares] „Die Sonne: Licht, Wärme, Tag und Nacht“ sorts light sources from reflecting things, but has no „Untersuchungen mit Licht“ (that is L392/L393); the Tag-und-Nacht part is beyond LB 4. „extends“ overstates it. [pages-review de.review-new-2026-12-09.json, SU.1-2.4.1.2 teaches] Add: Kerze, Lagerfeuer, Taschenlampe as Lichtquellen = „Bedeutung künstlicher Lichtquellen“.",
-   "review": "author-rest",
+   "why": "The plan has no astronomy goal. The nearest line of learning is 'Beziehungen zwischen Lichtquelle, Gegenstand und Schatten': day and night apply it to Sun and Earth, which goes beyond what Klasse 1/2 asks. [pages-review de.review-new-2026-12-09.json, SU.1-2.4.1.3 prepares] „Die Sonne: Licht, Wärme, Tag und Nacht“ sorts light sources from reflecting things, but has no „Untersuchungen mit Licht“ (that is L392/L393); the Tag-und-Nacht part is beyond LB 4. „extends“ overstates it. [pages-review de.review-new-2026-12-09.json, SU.1-2.4.1.2 teaches] Add: Kerze, Lagerfeuer, Taschenlampe as Lichtquellen = „Bedeutung künstlicher Lichtquellen“. SU.1-2.4.1.1: Children learn the sun gives light and warmth and causes day and night, and how to protect themselves from strong sun.",
+   "review": "de-g6 2026-12-21",
    "was": {
     "rows": [
      {
@@ -3738,10 +3750,22 @@
     {
      "id": "SU.3.4.4",
      "rel": "teaches"
+    },
+    {
+     "id": "SU.3.4.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.3.4.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.3.6.1.3",
+     "rel": "teaches"
     }
    ],
-   "why": "Predict, test, record and conclude is the Klassenstufe 3 Lernbereich 'Durch Experimentieren gezielt untersuchen' ('gezielte Vorgehensweise', 'Ableiten von Erkenntnissen'), here on the Klassenstufe 3 content 'Schwimmen und Sinken'; the sheet is the record of the experiment.",
-   "review": "author-rest"
+   "why": "Predict, test, record and conclude is the Klassenstufe 3 Lernbereich 'Durch Experimentieren gezielt untersuchen' ('gezielte Vorgehensweise', 'Ableiten von Erkenntnissen'), here on the Klassenstufe 3 content 'Schwimmen und Sinken'; the sheet is the record of the experiment. SU.3.4.4.1: Children plan and run their own sink-or-float experiment with different objects, writing a hypothesis first. SU.3.4.4.2: Children test how many cubes a modelling-clay boat carries and whether an orange floats with and without peel - floating depends on shape and weight. SU.3.6.1.3: Children plan, run and then look back on their experiment, comparing result with hypothesis and naming what to change.",
+   "review": "de-g6 2026-12-21"
   },
   "K:birds-eye-view": {
    "rows": [
@@ -3940,10 +3964,14 @@
     {
      "id": "SU.3.5.4.1",
      "rel": "prepares"
+    },
+    {
+     "id": "SU.1-2.5.1.6",
+     "rel": "teaches"
     }
    ],
-   "why": "The Klasse 1/2 goal is about applying rules on the way to school and its dash lines do not name signs; 'Vorschriften, Zeichen, Regeln' is a Klassenstufe 3 line. The sheet prepares both.",
-   "review": "author-rest"
+   "why": "The Klasse 1/2 goal is about applying rules on the way to school and its dash lines do not name signs; 'Vorschriften, Zeichen, Regeln' is a Klassenstufe 3 line. The sheet prepares both. SU.1-2.5.1.6: Children map their way to school with its roads, crossings and danger points.",
+   "review": "de-g6 2026-12-21"
   },
   "2:healthy-habits-why": {
    "rows": [
@@ -3958,10 +3986,14 @@
     {
      "id": "SU.3.2.2.2",
      "rel": "teaches"
+    },
+    {
+     "id": "SU.3.2.2.1",
+     "rel": "teaches"
     }
    ],
-   "why": "Why a habit protects us is the 'Zusammenhang' the two dash lines ask for: 'zwischen Körperhygiene und Gesundheit' and 'zwischen Ernährung, Bewegung und Gesundheit'. [pages-review de.review-new-2026-12-09.json, SU.3.2.2.2 teaches] Add: „Den Körper schützen: Lärm, Sonne, Drogen“ = „Gefährdung durch Drogen“.",
-   "review": "author-rest",
+   "why": "Why a habit protects us is the 'Zusammenhang' the two dash lines ask for: 'zwischen Körperhygiene und Gesundheit' and 'zwischen Ernährung, Bewegung und Gesundheit'. [pages-review de.review-new-2026-12-09.json, SU.3.2.2.2 teaches] Add: „Den Körper schützen: Lärm, Sonne, Drogen“ = „Gefährdung durch Drogen“. SU.3.2.2.1: Children protect ears, skin and eyes from noise and sun and know rules to protect their eyes.",
+   "review": "de-g6 2026-12-21",
    "was": {
     "rows": [
      {
@@ -4778,9 +4810,14 @@
    "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:parts-of-speech": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English grammar of Grade 3 (Part 12.3: the parts of speech, regular and irregular plurals, the past tense of regular and irregular verbs, subject-verb agreement); these are conventions of English, and another language teaches its own. Read it against the wording when the grammar units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "why": "'Quatschwörter': children identify the word class of nonsense words from their signals in the sentence (article and capital, verb ending, comparison form). DE.3.5.4: 'Quatschwörter': children identify the word class of nonsense words from their signals in the sentence (article and capital, verb ending, comparison form).",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "DE.3.5.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:plural-nouns": {
    "none": "not yet read against this curriculum",
@@ -4796,10 +4833,14 @@
     {
      "id": "DE.3.5.8.5",
      "rel": "teaches"
+    },
+    {
+     "id": "DE.3.5.5.6",
+     "rel": "teaches"
     }
    ],
-   "why": "Present and Präteritum of regular and irregular verbs: exactly 'Verb · Präsens und Präteritum' with the terms 'Präsens, Präteritum, Zeitform'.",
-   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
+   "why": "Present and Präteritum of regular and irregular verbs: exactly 'Verb · Präsens und Präteritum' with the terms 'Präsens, Präteritum, Zeitform'. DE.3.5.5.6: 'Zeitstufen: gestern, früher, jetzt, morgen': children use time words and verb forms to mark past and present.",
+   "review": "de-g6 2026-12-21"
   },
   "3:subject-verb-agreement": {
    "none": "not yet read against this curriculum",
@@ -5189,9 +5230,14 @@
    "review": "batch-k 2026-11-23"
   },
   "K:wind-watch": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In the Klasse 2 unit 'Luft, Wind und Wetter' children watch a wind vane for a week and learn wind is moving air. SU.1-2.4.2.4: In the Klasse 2 unit 'Luft, Wind und Wetter' children watch a wind vane for a week and learn wind is moving air.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "SU.1-2.4.2.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:rain-gauge": {
    "none": "not yet read against this curriculum",
@@ -5199,9 +5245,14 @@
    "review": "batch-k 2026-11-23"
   },
   "K:weather-ready": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In the Klasse 2 weather unit children learn what to do in thunderstorms, heat and ice and what protects them in sun and cold. SU.1-2.4.4: In the Klasse 2 weather unit children learn what to do in thunderstorms, heat and ice and what protects them in sun and cold.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "SU.1-2.4.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:animal-food": {
    "none": "not yet read against this curriculum",
@@ -5408,9 +5459,14 @@
    "review": "batch-k 2026-11-23"
   },
   "1:ask-a-grown-up": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 1 science and health pages of the English year (Stage D-5 batch 1); no unit teaches it yet. Read it against the wording when the Grade 1 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "Children tell drinks from dangerous liquids (cleaners, spirit, pesticide) and know the hazard symbols. SU.1-2.4.6: Children tell drinks from dangerous liquids (cleaners, spirit, pesticide) and know the hazard symbols.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "SU.1-2.4.6",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:myplate-groups": {
    "none": "not yet read against this curriculum",
@@ -5528,9 +5584,14 @@
    "review": "batch-k 2026-11-23"
   },
   "2:plants-light-water": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "Children sow and plant step by step and test with cress that plants need light and water. SU.1-2.3.4.2: Children sow and plant step by step and test with cress that plants need light and water.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "SU.1-2.3.4.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:seeds-on-the-move": {
    "none": "not yet read against this curriculum",
@@ -5588,14 +5649,28 @@
    "review": "batch-k 2026-11-23"
   },
   "2:stop-think-choose": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "Children tell safe from dangerous places (deep water, boiling pot, loose tablets) and use stop-think-decide for cycling and water safety. SU.1-2.2.5.1: Children tell safe from dangerous places (deep water, boiling pot, loose tablets) and use stop-think-decide for cycling and water safety.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "SU.1-2.2.5.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:sun-heat-cold": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "Children learn the sun gives light and warmth and causes day and night, and how to protect themselves from strong sun. SU.1-2.4.1.1: Children learn the sun gives light and warmth and causes day and night, and how to protect themselves from strong sun. SU.1-2.4.4: In the Klasse 2 weather unit children learn what to do in thunderstorms, heat and ice and what protects them in sun and cold.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "SU.1-2.4.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.1-2.4.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:health-poster": {
    "none": "not yet read against this curriculum",
@@ -5838,14 +5913,24 @@
    "review": "batch-sk 2026-11-24"
   },
   "1:rules-in-places": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "why": "Children decide class duties and talk rules in the Klassenrat and explain rights and duties at different places. SU.1-2.1.1.3: Children decide class duties and talk rules in the Klassenrat and explain rights and duties at different places.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "SU.1-2.1.1.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:class-meeting": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "why": "Children decide class duties and talk rules in the Klassenrat and explain rights and duties at different places. SU.1-2.1.1.3: Children decide class duties and talk rules in the Klassenrat and explain rights and duties at different places.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "SU.1-2.1.1.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:good-citizen": {
    "none": "not yet read against this curriculum",
@@ -5873,9 +5958,14 @@
    "review": "batch-s1 2026-11-24"
   },
   "1:city-suburb-town": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "why": "Children describe their own place (town or village) and write a proposal about what protects or harms their schoolyard. SU.1-2.5.2: Children describe their own place (town or village) and write a proposal about what protects or harms their schoolyard.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "SU.1-2.5.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:work-fits-land": {
    "none": "not yet read against this curriculum",
@@ -5883,9 +5973,18 @@
    "review": "batch-s1 2026-11-24"
   },
   "1:caring-for-places": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "why": "Children orient on the classroom plan, find exits and the assembly point in the school, and read the schoolyard plan. SU.1-2.5.1.1: Children orient on the classroom plan, find exits and the assembly point in the school, and read the schoolyard plan. SU.1-2.5.2: Children describe their own place (town or village) and write a proposal about what protects or harms their schoolyard.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "SU.1-2.5.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.1-2.5.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:us-symbols": {
    "none": "not yet read against this curriculum",
@@ -6092,9 +6191,14 @@
    "review": "batch-s3 2026-11-25"
   },
   "3:then-and-now": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages.",
-   "review": "batch-s3 2026-11-25"
+   "why": "Children compare everyday life around 1900 with today (travel, light, messages, school, washing). SU.3.1.2: Children compare everyday life around 1900 with today (travel, light, messages, school, washing).",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "SU.3.1.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:economic-resources": {
    "none": "not yet read against this curriculum",
@@ -6797,10 +6901,14 @@
     {
      "id": "DE.1-2.2.13.3",
      "rel": "teaches"
+    },
+    {
+     "id": "DE.1-2.2.12.1",
+     "rel": "teaches"
     }
    ],
-   "why": "A real invitation with all five details, greeting and closing: an authentic occasion with 'adressatengerechtes Schreiben', and 'Appellieren' (asking guests to come).",
-   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
+   "why": "A real invitation with all five details, greeting and closing: an authentic occasion with 'adressatengerechtes Schreiben', and 'Appellieren' (asking guests to come). DE.1-2.2.12.1: Children learn that writing serves a purpose (a sign forbids, a note reminds, an invitation invites) and write an invitation for a real occasion.",
+   "review": "de-g6 2026-12-21"
   },
   "3:class-council": {
    "rows": [
@@ -7469,10 +7577,18 @@
     {
      "id": "SU.1-2.3.2.1",
      "rel": "teaches"
+    },
+    {
+     "id": "SU.1-2.3.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.1-2.3.2.4",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Laubbäume an ihren Blättern erkennen\" on SU.1-2.3.2. [pages-review de.review-new-2026-12-09.json, SU.1-2.3.2.1 teaches] Add: Eiche, Kastanie, Ahorn, Buche und Linde are exactly „Unterscheiden von fünf Vertretern der Laubbäume“.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit",
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Laubbäume an ihren Blättern erkennen\" on SU.1-2.3.2. [pages-review de.review-new-2026-12-09.json, SU.1-2.3.2.1 teaches] Add: Eiche, Kastanie, Ahorn, Buche und Linde are exactly „Unterscheiden von fünf Vertretern der Laubbäume“. SU.1-2.3.1.1: Seasonal observation units: autumn leaves and fruits, winter birds at the feeder, spring's early bloomers. SU.1-2.3.2.4: Children identify broadleaf trees by their leaves and conifers (spruce, pine, fir) by their needles.",
+   "review": "de-g6 2026-12-21",
    "was": {
     "rows": [
      {
@@ -7487,15 +7603,28 @@
     {
      "id": "SU.1-2.1.1",
      "rel": "teaches"
+    },
+    {
+     "id": "SU.1-2.1.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.1-2.5.1.2",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Mein Tag: morgens, mittags, abends\" on SU.1-2.1.1.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Mein Tag: morgens, mittags, abends\" on SU.1-2.1.1. SU.1-2.1.1.1: Children order their day into morning, midday and evening routines. SU.1-2.5.1.2: Children orient by the structure of their day: morning, midday, evening.",
+   "review": "de-g6 2026-12-21"
   },
   "1:festivals-of-the-year": {
-   "none": "the year design names no line of this Land for the lesson",
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Feste im Jahreslauf\" and cites the curricula of the other Länder for it; read this Land's Lehrplan again with the unit.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "Children place the festivals of the year (Fasching, Ostern, Sankt Martin, Advent, Weihnachten) in the calendar. SU.1-2.5.1.4: Children place the festivals of the year (Fasching, Ostern, Sankt Martin, Advent, Weihnachten) in the calendar.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "SU.1-2.5.1.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:my-timeline": {
    "rows": [
@@ -7521,10 +7650,14 @@
     {
      "id": "SU.1-2.3.3.1",
      "rel": "teaches"
+    },
+    {
+     "id": "SU.1-2.3.1.1",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Frühblüher erkennen\" on SU.1-2.3.3. [pages-review de.review-new-2026-12-09.json, SU.1-2.3.3.1 teaches] Add: Schneeglöckchen, Krokus, Osterglocke, Tulpe = „Unterscheiden von vier Vertretern der Frühblüher“.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit",
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Frühblüher erkennen\" on SU.1-2.3.3. [pages-review de.review-new-2026-12-09.json, SU.1-2.3.3.1 teaches] Add: Schneeglöckchen, Krokus, Osterglocke, Tulpe = „Unterscheiden von vier Vertretern der Frühblüher“. SU.1-2.3.1.1: Seasonal observation units: autumn leaves and fruits, winter birds at the feeder, spring's early bloomers.",
+   "review": "de-g6 2026-12-21",
    "was": {
     "rows": [
      {
@@ -7539,30 +7672,50 @@
     {
      "id": "SU.1-2.3.5",
      "rel": "teaches"
+    },
+    {
+     "id": "SU.1-2.3.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.1-2.3.5.4",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Haustiere richtig pflegen\" on SU.1-2.3.5.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Haustiere richtig pflegen\" on SU.1-2.3.5. SU.1-2.3.5.3: Children learn what pets need incl. feeding with a weekly care plan and read dog and cat body language. SU.1-2.3.5.4: Children learn the needs of dog, cat, rabbit and goldfish and keep a care plan for a week.",
+   "review": "de-g6 2026-12-21"
   },
   "1:dog-cat-body-language": {
    "rows": [
     {
      "id": "SU.1-2.3.5",
      "rel": "teaches"
+    },
+    {
+     "id": "SU.1-2.3.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.1-2.3.5.5",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Hund und Katze verstehen\" on SU.1-2.3.5.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Hund und Katze verstehen\" on SU.1-2.3.5. SU.1-2.3.5.3: Children learn what pets need incl. feeding with a weekly care plan and read dog and cat body language. SU.1-2.3.5.5: Children distinguish dog and cat by their body language and how to behave with each.",
+   "review": "de-g6 2026-12-21"
   },
   "1:animal-products": {
    "rows": [
     {
      "id": "SU.1-2.3.5",
      "rel": "teaches"
+    },
+    {
+     "id": "SU.1-2.3.5.6",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Was uns die Tiere geben\" on SU.1-2.3.5.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Was uns die Tiere geben\" on SU.1-2.3.5. SU.1-2.3.5.6: Children match milk, butter, eggs, wool, honey and ham to the animal and follow the chain from animal to plate.",
+   "review": "de-g6 2026-12-21"
   },
   "1:nutrition-circle": {
    "rows": [
@@ -7611,10 +7764,18 @@
     {
      "id": "SU.1-2.4.2",
      "rel": "teaches"
+    },
+    {
+     "id": "SU.1-2.4.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.1-2.4.2.2",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Luft ist nicht nichts\" on SU.1-2.4.2.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Luft ist nicht nichts\" on SU.1-2.4.2. SU.1-2.4.2.1: Experiments show air takes up space and rises as bubbles in water - air is a substance. SU.1-2.4.2.2: Children write a guess first, then run the air experiments and compare the result with the guess.",
+   "review": "de-g6 2026-12-21"
   },
   "2:fire-useful-dangerous": {
    "rows": [
@@ -7627,9 +7788,14 @@
    "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
   },
   "2:fire-protection-school": {
-   "none": "the year design names no line of this Land for the lesson",
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Brandschutz in unserer Schule\" and cites the curricula of the other Länder for it; read this Land's Lehrplan again with the unit.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "Children orient on the classroom plan, find exits and the assembly point in the school, and read the schoolyard plan. SU.1-2.5.1.1: Children orient on the classroom plan, find exits and the assembly point in the school, and read the schoolyard plan.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "SU.1-2.5.1.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:emergency-call": {
    "rows": [
@@ -7650,20 +7816,28 @@
     {
      "id": "SU.1-2.4.5",
      "rel": "teaches"
+    },
+    {
+     "id": "SU.1-2.4.5.1",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Wasser ist flüssig\" on SU.1-2.4.5.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Wasser ist flüssig\" on SU.1-2.4.5. SU.1-2.4.5.1: Children show water flows, can be poured and takes the shape of its container.",
+   "review": "de-g6 2026-12-21"
   },
   "2:dissolving": {
    "rows": [
     {
      "id": "SU.1-2.4.5",
      "rel": "teaches"
+    },
+    {
+     "id": "SU.1-2.4.5.2",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Was löst sich in Wasser?\" on SU.1-2.4.5.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Was löst sich in Wasser?\" on SU.1-2.4.5. SU.1-2.4.5.2: Children test salt, sugar, sand, rice, stones and oil in water and sort soluble from insoluble.",
+   "review": "de-g6 2026-12-21"
   },
   "2:avoid-waste": {
    "none": "the year design names no line of this Land for the lesson",
@@ -7720,10 +7894,14 @@
     {
      "id": "SU.3.1.1",
      "rel": "teaches"
+    },
+    {
+     "id": "SU.3.1.1.1",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Feste und Bräuche verschiedener Kulturen\" on SU.3.1.1.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Feste und Bräuche verschiedener Kulturen\" on SU.3.1.1. SU.3.1.1.1: Children meet festivals and customs of Christianity, Islam, Judaism and Hinduism and the cultures behind them.",
+   "review": "de-g6 2026-12-21"
   },
   "3:media-safety": {
    "rows": [
@@ -7749,10 +7927,14 @@
     {
      "id": "SU.3.3.3",
      "rel": "teaches"
+    },
+    {
+     "id": "SU.3.3.3.1",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Lebensräume vergleichen: Wald, Wiese und Teich\" on SU.3.3.3.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Lebensräume vergleichen: Wald, Wiese und Teich\" on SU.3.3.3. SU.3.3.3.1: Children observe small animals in forest, meadow and pond with a bug viewer and put them back.",
+   "review": "de-g6 2026-12-21"
   },
   "3:grain-types": {
    "rows": [
@@ -7781,20 +7963,28 @@
     {
      "id": "SU.3.3.1",
      "rel": "teaches"
+    },
+    {
+     "id": "SU.3.3.1.2",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Vom Korn zum Brot\" on SU.3.3.1.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Vom Korn zum Brot\" on SU.3.3.1. SU.3.3.1.2: Children order the way from grain to bread (harvest, mill, dough, bake), compare bakery and bread factory and grind or bake themselves.",
+   "review": "de-g6 2026-12-21"
   },
   "3:changes-of-state": {
    "rows": [
     {
      "id": "SU.3.4.2",
      "rel": "teaches"
+    },
+    {
+     "id": "SU.3.4.2.1",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Eis, Wasser, Wasserdampf\" on SU.3.4.2.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Eis, Wasser, Wasserdampf\" on SU.3.4.2. SU.3.4.2.1: Children observe ice melting, water evaporating and vapour condensing and name solid, liquid, gaseous.",
+   "review": "de-g6 2026-12-21"
   },
   "3:save-water": {
    "none": "the year design names no line of this Land for the lesson",
@@ -7826,10 +8016,18 @@
     {
      "id": "SU.3.2.1",
      "rel": "teaches"
+    },
+    {
+     "id": "SU.3.2.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.3.2.2.1",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Das Auge\" on SU.3.2.1.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Das Auge\" on SU.3.2.1. SU.3.2.1.2: Children name the parts of the eye and observe how the pupil reacts to light and lets light in. SU.3.2.2.1: Children protect ears, skin and eyes from noise and sun and know rules to protect their eyes.",
+   "review": "de-g6 2026-12-21"
   },
   "3:good-and-bad-secrets": {
    "none": "the year design names no line of this Land for the lesson",
@@ -7894,9 +8092,14 @@
    "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
   },
   "2:predict-and-check": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-09 for the Swedish literacy year design (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+   "why": "Before reading children use heading, picture and text form to build expectations and check them after reading. DE.1-2.3.4.1: Before reading children use heading, picture and text form to build expectations and check them after reading.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "DE.1-2.3.4.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:hard-words-detective": {
    "none": "not yet read against this curriculum",
@@ -7964,9 +8167,14 @@
    "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
   },
   "2:give-oral-instructions": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-09 for the Swedish literacy year design (Stage F-3, batch SV-2b); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+   "why": "Children explain a process orally and in writing with zuerst, dann, zum Schluss so that a partner can follow it. DE.1-2.1.1.3: Children explain a process orally and in writing with zuerst, dann, zum Schluss so that a partner can follow it.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "DE.1-2.1.1.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:spoken-and-written-language": {
    "none": "not yet read against this curriculum",
@@ -8079,9 +8287,14 @@
    "review": "Stage F-3, 2026-12-10: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
   },
   "3:search-words": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-10 for the Swedish literacy year design (Stage F-3, batch SV-3b); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-3, 2026-12-10: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+   "why": "Children search with a children's search engine, choose search words and judge the hits. DE.3.4.5.2: Children search with a children's search engine, choose search words and judge the hits.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "DE.3.4.5.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:who-wrote-it-and-why": {
    "none": "not yet read against this curriculum",
@@ -8109,9 +8322,14 @@
    "review": "Stage F-3, 2026-12-10: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
   },
   "3:write-a-letter-or-invitation": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-10 for the Swedish literacy year design (Stage F-3, batch SV-3b); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-3, 2026-12-10: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+   "why": "Children write a Bittbrief to the head teacher with salutation, request, reason and greeting in the polite Sie-form. DE.3.2.11.3: Children write a Bittbrief to the head teacher with salutation, request, reason and greeting in the polite Sie-form.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "DE.3.2.11.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:book-review": {
    "none": "not yet read against this curriculum",
@@ -8189,9 +8407,14 @@
    "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
   },
   "1:my-way-to-school-map": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-10 for the Swedish NO/SO year design (batch NOSO-1); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "Children map their way to school with its roads, crossings and danger points. SU.1-2.5.1.6: Children map their way to school with its roads, crossings and danger points.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "SU.1-2.5.1.6",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:explore-the-neighbourhood": {
    "none": "not yet read against this curriculum",
@@ -8204,9 +8427,14 @@
    "review": "Swedish NO/SO åk 2, 2026-12-13: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
   },
   "2:small-animals-in-the-grass": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-13 for the Swedish NO/SO year design (batch NOSO-2); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO åk 2, 2026-12-13: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "Children catch and study meadow small animals with a bug viewer and identify animals of meadow and hedge. SU.1-2.3.5.2: Children catch and study meadow small animals with a bug viewer and identify animals of meadow and hedge.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "SU.1-2.3.5.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:evaporation-diary": {
    "none": "not yet read against this curriculum",
@@ -8766,8 +8994,14 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T4); read it against this curriculum when its language gets the page."
   },
   "3:fair-test-a-model": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T4); read it against this curriculum when its language gets the page."
+   "why": "Children plan, run and then look back on their experiment, comparing result with hypothesis and naming what to change. SU.3.6.1.3: Children plan, run and then look back on their experiment, comparing result with hypothesis and naming what to change.",
+   "rows": [
+    {
+     "id": "SU.3.6.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "3:map-and-photos": {
    "none": "not yet read against this curriculum",
@@ -8838,8 +9072,14 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
   },
   "1:different-ways-to-learn": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "why": "'Voneinander lernen, aus Fehlern lernen': children learn that people learn differently, help each other and learn from mistakes. SU.1-2.1.1.2: 'Voneinander lernen, aus Fehlern lernen': children learn that people learn differently, help each other and learn from mistakes.",
+   "rows": [
+    {
+     "id": "SU.1-2.1.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "1:teasing-or-bullying": {
    "none": "not yet read against this curriculum",
@@ -8850,8 +9090,14 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
   },
   "1:safe-or-unsafe-stay-away": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "why": "Children tell safe from dangerous places (deep water, boiling pot, loose tablets) and use stop-think-decide for cycling and water safety. SU.1-2.2.5.1: Children tell safe from dangerous places (deep water, boiling pot, loose tablets) and use stop-think-decide for cycling and water safety.",
+   "rows": [
+    {
+     "id": "SU.1-2.2.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "1:medicine-safety": {
    "none": "not yet read against this curriculum",
@@ -9038,8 +9284,18 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
   },
   "1:where-in-the-classroom": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "why": "Children describe where things are relative to other objects on a shelf and describe their own seat in the classroom plan. MA.1-2.1.1.1: Children describe where things are relative to other objects on a shelf and describe their own seat in the classroom plan. SU.1-2.5.1.1: Children orient on the classroom plan, find exits and the assembly point in the school, and read the schoolyard plan.",
+   "rows": [
+    {
+     "id": "MA.1-2.1.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.1-2.5.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "1:texas-us-map-globe": {
    "none": "not yet read against this curriculum",
@@ -9302,8 +9558,14 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
   },
   "2:what-the-graph-tells": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "why": "Children name the parts of a table (Kopfzeile, Zeile, Spalte, Zelle) and a diagram (Achse, Säule) and use the terms. MA.1-2.4.1.4: Children name the parts of a table (Kopfzeile, Zeile, Spalte, Zelle) and a diagram (Achse, Säule) and use the terms.",
+   "rows": [
+    {
+     "id": "MA.1-2.4.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "2:saving-deposits-withdrawals": {
    "none": "not yet read against this curriculum",
@@ -9626,8 +9888,18 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
   },
   "2:research-questions-and-sources": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "why": "Children decide where to find an answer (children's lexicon, Sachbuch, children's website, timetable, poster) and look it up. DE.1-2.4.2.2: Children decide where to find an answer (children's lexicon, Sachbuch, children's website, timetable, poster) and look it up. SU.1-2.1.2: Children use print and digital sources (lexicon, Sachbuch, children's website, poster) to find information.",
+   "rows": [
+    {
+     "id": "DE.1-2.4.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.1-2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "3:syllable-types-split-and-spell": {
    "none": "not yet read against this curriculum",
@@ -10035,9 +10307,14 @@
     {
      "id": "SU.1-2.3.2",
      "rel": "teaches"
+    },
+    {
+     "id": "SU.1-2.3.2.4",
+     "rel": "teaches"
     }
    ],
-   "why": "SU.1-2.3.2.3: The child tells spruce, pine and fir apart by needles, cones and trunk: three conifers distinguished, as the plan asks."
+   "why": "SU.1-2.3.2.3: The child tells spruce, pine and fir apart by needles, cones and trunk: three conifers distinguished, as the plan asks. SU.1-2.3.2.4: Children identify broadleaf trees by their leaves and conifers (spruce, pine, fir) by their needles.",
+   "review": "de-g6 2026-12-21"
   },
   "1:healthy-lunchbox": {
    "rows": [
@@ -10113,9 +10390,14 @@
     {
      "id": "SU.1-2.3.4.3",
      "rel": "teaches"
+    },
+    {
+     "id": "SU.1-2.3.4.2",
+     "rel": "teaches"
     }
    ],
-   "why": "SU.1-2.3.4.1 / SU.1-2.3.4.3: The child puts the steps of sowing radishes in order and names the garden tools, what each does and the rake rule: sowing and using suitable tools."
+   "why": "SU.1-2.3.4.1 / SU.1-2.3.4.3: The child puts the steps of sowing radishes in order and names the garden tools, what each does and the rake rule: sowing and using suitable tools. SU.1-2.3.4.2: Children sow and plant step by step and test with cress that plants need light and water.",
+   "review": "de-g6 2026-12-21"
   },
   "1:winter-birds": {
    "rows": [
@@ -10126,9 +10408,14 @@
     {
      "id": "SU.1-2.3.5.1",
      "rel": "teaches"
+    },
+    {
+     "id": "SU.1-2.3.1.1",
+     "rel": "teaches"
     }
    ],
-   "why": "SU.1-2.3.1.2 / SU.1-2.3.5.1: The child names blackbird, blue tit, sparrow and robin at the winter feeder and tells good winter food from bad: birds told apart and their life in winter."
+   "why": "SU.1-2.3.1.2 / SU.1-2.3.5.1: The child names blackbird, blue tit, sparrow and robin at the winter feeder and tells good winter food from bad: birds told apart and their life in winter. SU.1-2.3.1.1: Seasonal observation units: autumn leaves and fruits, winter birds at the feeder, spring's early bloomers.",
+   "review": "de-g6 2026-12-21"
   },
   "2:unstressed-endings": {
    "rows": [
@@ -11531,10 +11818,11 @@
    "rows": [
     {
      "id": "SU.3.1.2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "SU.3.1.2: the washing day long ago and today prepares 'Einblick gewinnen in Lebensgewohnheiten der Region auf dem Land früher und heute'."
+   "why": "SU.3.1.2: the washing day long ago and today prepares 'Einblick gewinnen in Lebensgewohnheiten der Region auf dem Land früher und heute'.",
+   "review": "de-g6 2026-12-21"
   },
   "3:water-pollution": {
    "rows": [
@@ -11652,14 +11940,28 @@
    "review": "de-c4 2026-12-17"
   },
   "1:position-words-in-pictures": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "Children describe where things are relative to other objects on a shelf and describe their own seat in the classroom plan. MA.1-2.1.1.1: Children describe where things are relative to other objects on a shelf and describe their own seat in the classroom plan. MA.1-2.1.1.3: Children use über, unter, links/rechts neben, zwischen, vor, hinter to describe and draw positions.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "MA.1-2.1.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "MA.1-2.1.1.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:change-money": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "'Geld wechseln: gleicher Betrag, andere Münzen' and laying one amount in many ways. MA.1-2.3.1.3: 'Geld wechseln: gleicher Betrag, andere Münzen' and laying one amount in many ways.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "MA.1-2.3.1.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:body-measures-and-centimetres": {
    "none": "not yet read against this curriculum",
@@ -11677,9 +11979,14 @@
    "review": "de-c4 2026-12-17"
   },
   "2:chart-words-and-own-questions": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "Children name the parts of a table (Kopfzeile, Zeile, Spalte, Zelle) and a diagram (Achse, Säule) and use the terms. MA.1-2.4.1.4: Children name the parts of a table (Kopfzeile, Zeile, Spalte, Zelle) and a diagram (Achse, Säule) and use the terms.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "MA.1-2.4.1.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:pocket-money-survey": {
    "none": "not yet read against this curriculum",
@@ -11687,34 +11994,56 @@
    "review": "de-c4 2026-12-17"
   },
   "2:find-all-combinations": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "Children find and show all combinations of trousers and T-shirts or ice-cream scoops. MA.1-2.4.3.1: Children find and show all combinations of trousers and T-shirts or ice-cream scoops.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "MA.1-2.4.3.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:combinations-system-and-word": {
    "rows": [
     {
      "id": "MA.1-2.4.3.2",
      "rel": "teaches"
+    },
+    {
+     "id": "MA.1-2.4.3.3",
+     "rel": "teaches"
     }
    ],
-   "why": "The German C4 lesson \"Kombinationen: der Reihe nach suchen und prüfen\" was written for this line and teaches it.",
-   "review": "de-c4 2026-12-17"
+   "why": "The German C4 lesson \"Kombinationen: der Reihe nach suchen und prüfen\" was written for this line and teaches it. MA.1-2.4.3.3: Children name each 'Kombination', check lists for completeness and use the term.",
+   "review": "de-g6 2026-12-21"
   },
   "3:thousand-bundled": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "Children link 1000 as 10 hundreds, 100 tens, 1000 ones and read numbers from the place-value table and other representations. MA.3.2.3.2: Children link 1000 as 10 hundreds, 100 tens, 1000 ones and read numbers from the place-value table and other representations.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "MA.3.2.3.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:represent-numbers-to-1000": {
    "rows": [
     {
      "id": "MA.3.2.1.1",
      "rel": "teaches"
+    },
+    {
+     "id": "MA.3.2.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MA.3.2.3.2",
+     "rel": "teaches"
     }
    ],
-   "why": "The German C4 lesson \"Zahlen bis 1000: lesen, schreiben und darstellen\" was written for this line and teaches it.",
-   "review": "de-c4 2026-12-17"
+   "why": "The German C4 lesson \"Zahlen bis 1000: lesen, schreiben und darstellen\" was written for this line and teaches it. MA.3.2.2.2: Children move between place-value table, base-ten pictures, number words and the number line for numbers to 1000. MA.3.2.3.2: Children link 1000 as 10 hundreds, 100 tens, 1000 ones and read numbers from the place-value table and other representations.",
+   "review": "de-g6 2026-12-21"
   },
   "3:explain-written-addition": {
    "none": "not yet read against this curriculum",
@@ -11726,10 +12055,14 @@
     {
      "id": "MA.3.2.4.3",
      "rel": "teaches"
+    },
+    {
+     "id": "MA.3.2.11.2",
+     "rel": "teaches"
     }
    ],
-   "why": "The German C4 lesson \"Probe: mit Umkehraufgabe und Überschlag prüfen\" was written for this line and teaches it.",
-   "review": "de-c4 2026-12-17"
+   "why": "The German C4 lesson \"Probe: mit Umkehraufgabe und Überschlag prüfen\" was written for this line and teaches it. MA.3.2.11.2: Children check written subtraction results with the inverse operation (Probe mit Umkehraufgabe).",
+   "review": "de-g6 2026-12-21"
   },
   "3:operation-words": {
    "none": "not yet read against this curriculum",
@@ -11746,10 +12079,18 @@
     {
      "id": "MA.3.3.4.3",
      "rel": "teaches"
+    },
+    {
+     "id": "MA.3.3.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MA.3.3.4.4",
+     "rel": "teaches"
     }
    ],
-   "why": "The German C4 lesson \"Wie schwer ungefähr? Stützpunkte, schätzen, wiegen\" was written for this line and teaches it.",
-   "review": "de-c4 2026-12-17"
+   "why": "The German C4 lesson \"Wie schwer ungefähr? Stützpunkte, schätzen, wiegen\" was written for this line and teaches it. MA.3.3.4.2: Children read scales in grams and weigh everyday objects. MA.3.3.4.4: Children estimate masses with benchmarks (paper clip 1 g, chocolate bar 100 g, flour 1 kg) before weighing.",
+   "review": "de-g6 2026-12-21"
   },
   "3:weight-word-problems": {
    "rows": [
@@ -11762,9 +12103,14 @@
    "review": "de-c4 2026-12-17"
   },
   "3:quantity-and-price": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "Children continue and use price tables (Menge und Preis) to answer shopping questions. MA.3.3.1.2: Children continue and use price tables (Menge und Preis) to answer shopping questions.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "MA.3.3.1.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:does-the-result-fit": {
    "rows": [
@@ -11782,9 +12128,14 @@
    "review": "de-c4 2026-12-17"
   },
   "3:questions-about-data": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "Children answer questions with a timetable, bus schedule and bar chart and justify with the data. MA.3.4.2.1: Children answer questions with a timetable, bus schedule and bar chart and justify with the data.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "MA.3.4.2.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:geodreieck-parallel-perpendicular": {
    "rows": [
@@ -11797,9 +12148,14 @@
    "review": "de-c4 2026-12-17"
   },
   "3:sort-solids-and-models": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "Children name pyramid, cone, cylinder and sort solids by whether they have an apex (Spitze). MA.3.1.5.4: Children name pyramid, cone, cylinder and sort solids by whether they have an apex (Spitze).",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "MA.3.1.5.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:views-of-solids": {
    "rows": [
@@ -11812,14 +12168,24 @@
    "review": "de-c4 2026-12-17"
   },
   "3:cube-and-cuboid-nets": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "'Würfelnetz oder Quadernetz?': children recognise and draw both nets and use the terms. MA.3.1.6.3: 'Würfelnetz oder Quadernetz?': children recognise and draw both nets and use the terms.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "MA.3.1.6.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:cube-buildings-plans": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "Children write building plans for cube buildings, count the cubes and complete the building to a cuboid. MA.3.1.1.3: Children write building plans for cube buildings, count the cubes and complete the building to a cuboid.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "MA.3.1.1.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:draw-mirror-images": {
    "none": "not yet read against this curriculum",
@@ -11837,9 +12203,14 @@
    "review": "de-c4 2026-12-17"
   },
   "3:chance-experiments": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "Children guess which colour will be drawn more often, then draw from the bag and compare the tally with their guess. MA.3.4.4.2: Children guess which colour will be drawn more often, then draw from the bag and compare the tally with their guess.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "MA.3.4.4.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:my-favourite-media": {
    "none": "not yet read against this curriculum",
@@ -11876,10 +12247,14 @@
     {
      "id": "DE.1-2.3.1.1",
      "rel": "teaches"
+    },
+    {
+     "id": "DE.1-2.2.12.1",
+     "rel": "teaches"
     }
    ],
-   "why": "The German C4 lesson \"Schrift sagt etwas: Schilder und Zettel\" was written for this line and teaches it.",
-   "review": "de-c4 2026-12-17"
+   "why": "The German C4 lesson \"Schrift sagt etwas: Schilder und Zettel\" was written for this line and teaches it. DE.1-2.2.12.1: Children learn that writing serves a purpose (a sign forbids, a note reminds, an invitation invites) and write an invitation for a real occasion.",
+   "review": "de-g6 2026-12-21"
   },
   "2:word-groups": {
    "rows": [

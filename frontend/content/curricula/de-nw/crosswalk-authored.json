@@ -2021,11 +2021,11 @@
     },
     {
      "id": "M.2.4.k1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Finding all mirror lines goes beyond the s-expectation's 'einfache ebene Figuren'; the Klasse 4 expectation asks for making symmetric figures, for which this is the groundwork.",
-   "review": "author-all"
+   "why": "Finding all mirror lines goes beyond the s-expectation's 'einfache ebene Figuren'; the Klasse 4 expectation asks for making symmetric figures, for which this is the groundwork. M.2.4.k1: Children draw mirror images on squared paper by counting squares to the axis, also at a distance from the axis, and check them.",
+   "review": "de-g6 2026-12-21"
   },
   "3:partition-equal-areas": {
    "rows": [
@@ -3887,10 +3887,14 @@
     {
      "id": "SU.2.1.k2",
      "rel": "teaches"
+    },
+    {
+     "id": "SU.2.1.k1",
+     "rel": "teaches"
     }
    ],
-   "why": "Giving the reason for each habit is describing the 'Grundsätze' and judging the own influence on health. [pages-review de.review-new-2026-12-09.json, SU.2.1.k2 teaches] Add: L432 states „dass Rauchen und Alkohol für Kinder besonders schädlich sind“ = „beschreiben die Auswirkungen von Drogenkonsum auf die Gesundheit“.",
-   "review": "author-all",
+   "why": "Giving the reason for each habit is describing the 'Grundsätze' and judging the own influence on health. [pages-review de.review-new-2026-12-09.json, SU.2.1.k2 teaches] Add: L432 states „dass Rauchen und Alkohol für Kinder besonders schädlich sind“ = „beschreiben die Auswirkungen von Drogenkonsum auf die Gesundheit“. SU.2.1.k1: Children judge how noise and strong sun affect ears, skin and eyes and how to protect themselves (Klasse 3 unit lesson).",
+   "review": "de-g6 2026-12-21",
    "was": {
     "rows": [
      {
@@ -5559,9 +5563,14 @@
    "review": "batch-k 2026-11-23"
   },
   "3:habitat-change": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 3 science and health pages of the English year (Stage D-5 batch 3); no unit teaches it yet. Read it against the wording when the Grade 3 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "Children judge a green bridge or tunnel for a forest split by a motorway and write a proposal to the council to solve a local problem. SU.4.2.k3: Children judge a green bridge or tunnel for a forest split by a motorway and write a proposal to the council to solve a local problem.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "SU.4.2.k3",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:how-germs-spread": {
    "none": "not yet read against this curriculum",
@@ -5579,9 +5588,14 @@
    "review": "batch-k 2026-11-23"
   },
   "3:what-sways-my-choices": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 3 science and health pages of the English year (Stage D-5 batch 3); no unit teaches it yet. Read it against the wording when the Grade 3 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "Children identify how family, friends, advertising and online videos influence their choices and reflect on what they can decide themselves. SU.1.2.k2: Children identify how family, friends, advertising and online videos influence their choices and reflect on what they can decide themselves.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "SU.1.2.k2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:goal-plan-track": {
    "none": "not yet read against this curriculum",
@@ -5604,9 +5618,14 @@
    "review": "batch-k 2026-11-23"
   },
   "3:solve-a-conflict": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 3 science and health pages of the English year (Stage D-5 batch 3); no unit teaches it yet. Read it against the wording when the Grade 3 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "Children mediate a conflict in five steps, weigh reasons for and against to reach a solution all can live with, and bring concerns to the Klassenrat. SU.1.1.k1: Children mediate a conflict in five steps, weigh reasons for and against to reach a solution all can live with, and bring concerns to the Klassenrat.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "SU.1.1.k1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:say-no-walk-away": {
    "none": "not yet read against this curriculum",
@@ -5809,9 +5828,14 @@
    "review": "batch-s1 2026-11-24"
   },
   "1:jobs-earning-money": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "why": "Children explore what people in known jobs use and must know, and which jobs earn money with what work. SU.5.3.s1: Children explore what people in known jobs use and must know, and which jobs earn money with what work.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "SU.5.3.s1",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:prices-market": {
    "none": "not yet read against this curriculum",
@@ -5889,9 +5913,14 @@
    "review": "batch-s2 2026-11-25"
   },
   "2:tools-and-skills": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 2 social studies pages of the English year (Stage D-5 batch S2); no unit teaches it yet. Read it against the wording when the Grade 2 social studies units are placed and this language gets its pages.",
-   "review": "batch-s2 2026-11-25"
+   "why": "Children explore what people in known jobs use and must know, and which jobs earn money with what work. SU.5.3.s1: Children explore what people in known jobs use and must know, and which jobs earn money with what work.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "SU.5.3.s1",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:cost-to-make": {
    "none": "not yet read against this curriculum",
@@ -5959,14 +5988,24 @@
    "review": "batch-s3 2026-11-25"
   },
   "3:ways-to-decide": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages.",
-   "review": "batch-s3 2026-11-25"
+   "why": "Children run a secret election (candidates, ballot, urn, public count) and learn that the elected Gemeinderat decides for the municipality. SU.1.1.k3: Children run a secret election (candidates, ballot, urn, public count) and learn that the elected Gemeinderat decides for the municipality.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "SU.1.1.k3",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:community-problem": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages.",
-   "review": "batch-s3 2026-11-25"
+   "why": "Children judge a green bridge or tunnel for a forest split by a motorway and write a proposal to the council to solve a local problem. SU.4.2.k3: Children judge a green bridge or tunnel for a forest split by a motorway and write a proposal to the council to solve a local problem.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "SU.4.2.k3",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:primary-secondary": {
    "none": "not yet read against this curriculum",
@@ -6003,11 +6042,15 @@
    "review": "batch-s3 2026-11-25"
   },
   "3:deciding-together": {
-   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages. D.4.1.k2: The child lists the reasons on each side of a class question and listens to every side before deciding: taking and weighing different views.",
-   "review": "batch-s3 2026-11-25",
+   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages. D.4.1.k2: The child lists the reasons on each side of a class question and listens to every side before deciding: taking and weighing different views. SU.1.1.k1: Children mediate a conflict in five steps, weigh reasons for and against to reach a solution all can live with, and bring concerns to the Klassenrat.",
+   "review": "de-g6 2026-12-21",
    "rows": [
     {
      "id": "D.4.1.k2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.1.1.k1",
      "rel": "teaches"
     }
    ]
@@ -6448,10 +6491,14 @@
     {
      "id": "D.1.3.g4",
      "rel": "teaches"
+    },
+    {
+     "id": "D.1.3.g2",
+     "rel": "teaches"
     }
    ],
-   "why": "Reading the Hörauftrag first, hearing the hedgehog text twice and circling/noting the facts is word for word D.1.3.g5 ('den Hörauftrag beachten, ... Notizen machen, ... wiederholtes Hören') and picks out single pieces of information (g1); ticking what helped is the step before justifying the choice of listening strategies (g8). D.1.3.g4: The child reads the listening task first and listens with it in mind: building a listening expectation by strategy. D.1.3.g8: After listening the child tells what helped it listen (the task read first, listening twice): giving reasons for its listening strategy.",
-   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
+   "why": "Reading the Hörauftrag first, hearing the hedgehog text twice and circling/noting the facts is word for word D.1.3.g5 ('den Hörauftrag beachten, ... Notizen machen, ... wiederholtes Hören') and picks out single pieces of information (g1); ticking what helped is the step before justifying the choice of listening strategies (g8). D.1.3.g4: The child reads the listening task first and listens with it in mind: building a listening expectation by strategy. D.1.3.g8: After listening the child tells what helped it listen (the task read first, listening twice): giving reasons for its listening strategy. D.1.3.g2: 'Zuhören und verbinden': children listen to a story over three days and connect who did what on which day in which weather.",
+   "review": "de-g6 2026-12-21"
   },
   "2:discussion-roles": {
    "rows": [
@@ -6616,10 +6663,14 @@
     {
      "id": "D.1.2.g3",
      "rel": "teaches"
+    },
+    {
+     "id": "SU.1.1.k1",
+     "rel": "teaches"
     }
    ],
-   "why": "Learning the Klassenrat procedure and offices, sorting concerns and preparing one's own (with two proposed solutions on the harder sheet): a result-oriented talk format (D.1.1.k2) and 'tragen Anliegen ... angemessen vor und begründen diese' (D.1.2.g3).",
-   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
+   "why": "Learning the Klassenrat procedure and offices, sorting concerns and preparing one's own (with two proposed solutions on the harder sheet): a result-oriented talk format (D.1.1.k2) and 'tragen Anliegen ... angemessen vor und begründen diese' (D.1.2.g3). SU.1.1.k1: Children mediate a conflict in five steps, weigh reasons for and against to reach a solution all can live with, and bring concerns to the Klassenrat.",
+   "review": "de-g6 2026-12-21"
   },
   "3:i-messages": {
    "rows": [
@@ -6698,10 +6749,14 @@
     {
      "id": "D.1.2.g6",
      "rel": "teaches"
+    },
+    {
+     "id": "D.3.3.k10",
+     "rel": "teaches"
     }
    ],
-   "why": "A Kurzreferat prepared in four steps with cue cards and practised: 'Notizen zur Vorbereitung' and 'präsentieren Lernergebnisse und verwenden dabei Fachbegriffe'.",
-   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
+   "why": "A Kurzreferat prepared in four steps with cue cards and practised: 'Notizen zur Vorbereitung' and 'präsentieren Lernergebnisse und verwenden dabei Fachbegriffe'. D.3.3.k10: Children organise a short talk in four checked-off steps with cue cards and choose the medium (chart, object, map) to present their results.",
+   "review": "de-g6 2026-12-21"
   },
   "3:feedback-on-a-talk": {
    "rows": [
@@ -7038,10 +7093,18 @@
     {
      "id": "D.1.2.g4",
      "rel": "teaches"
+    },
+    {
+     "id": "D.3.3.k10",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.3.5.k1",
+     "rel": "teaches"
     }
    ],
-   "why": "Planning a book presentation on six cards and practising with a checklist: D.3.4.g3 names the 'Buchvorstellung'; preparing with notes per D.1.2.g4.",
-   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
+   "why": "Planning a book presentation on six cards and practising with a checklist: D.3.4.g3 names the 'Buchvorstellung'; preparing with notes per D.1.2.g4. D.3.3.k10: Children organise a short talk in four checked-off steps with cue cards and choose the medium (chart, object, map) to present their results. D.3.5.k1: Children choose the fitting presentation medium (diagram, object, cue card, map) for a talk and say why.",
+   "review": "de-g6 2026-12-21"
   },
   "3:audiobook-log": {
    "rows": [
@@ -7642,10 +7705,14 @@
     {
      "id": "SU.6.2.k2",
      "rel": "teaches"
+    },
+    {
+     "id": "SU.6.1.k2",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Leben in der Steinzeit\" on SU.6.2.k1 and SU.6.1.k4 and SU.6.2.k2.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Leben in der Steinzeit\" on SU.6.2.k1 and SU.6.1.k4 and SU.6.2.k2. SU.6.1.k2: Children place Stone Age life and the knights' era in context (living conditions, most people were peasants) and separate fact from film fiction.",
+   "review": "de-g6 2026-12-21"
   },
   "3:inventions": {
    "rows": [
@@ -7863,9 +7930,14 @@
    "review": "Stage F-3, 2026-12-10: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
   },
   "3:search-words": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-10 for the Swedish literacy year design (Stage F-3, batch SV-3b); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-3, 2026-12-10: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+   "why": "Children turn a question into search words, choose the right hit in a children's search engine and note the answer with its source for their own work. D.3.3.k6: Children turn a question into search words, choose the right hit in a children's search engine and note the answer with its source for their own work.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "D.3.3.k6",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:who-wrote-it-and-why": {
    "none": "not yet read against this curriculum",
@@ -7973,9 +8045,14 @@
    "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
   },
   "1:my-way-to-school-map": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-10 for the Swedish NO/SO year design (batch NOSO-1); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "Children draw their own way to school from above as a personal map, marking a dangerous and a safe spot. SU.4.1.s1: Children draw their own way to school from above as a personal map, marking a dangerous and a safe spot.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "SU.4.1.s1",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:explore-the-neighbourhood": {
    "none": "not yet read against this curriculum",
@@ -8530,16 +8607,28 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T4); read it against this curriculum when its language gets the page."
   },
   "2:places-and-ways-of-life": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T4); read it against this curriculum when its language gets the page."
+   "why": "Children compare their own life with life in desert, mountains, coast and plain and in three places of the world (housing, food, festivals). SU.4.2.k1: Children compare their own life with life in desert, mountains, coast and plain and in three places of the world (housing, food, festivals).",
+   "rows": [
+    {
+     "id": "SU.4.2.k1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "2:how-things-move": {
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T4); read it against this curriculum when its language gets the page."
   },
   "3:fair-test-a-model": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T4); read it against this curriculum when its language gets the page."
+   "why": "Children test model houses in a fair wind test and choose an improvement, and find which paper profile carries most with the same material. SU.5.1.k2: Children test model houses in a fair wind test and choose an improvement, and find which paper profile carries most with the same material.",
+   "rows": [
+    {
+     "id": "SU.5.1.k2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "3:map-and-photos": {
    "none": "not yet read against this curriculum",
@@ -8662,8 +8751,14 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
   },
   "2:thoughts-feelings-i-message": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "why": "Children name their feelings and needs with I-messages and recognise and respond to others' feelings in class. SU.1.1.s1: Children name their feelings and needs with I-messages and recognise and respond to others' feelings in class.",
+   "rows": [
+    {
+     "id": "SU.1.1.s1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "2:reading-feelings-clues": {
    "none": "not yet read against this curriculum",
@@ -9334,8 +9429,18 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
   },
   "1:meet-tell-share-feelings": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "why": "Children recognise feelings on face symbols and say or write how they feel today and why. D.1.1.s3: Children recognise feelings on face symbols and say or write how they feel today and why. SU.1.1.s1: Children name their feelings and needs with I-messages and recognise and respond to others' feelings in class.",
+   "rows": [
+    {
+     "id": "D.1.1.s3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.1.1.s1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "1:time-words": {
    "none": "not yet read against this curriculum",
@@ -9534,8 +9639,14 @@
    "why": "The point was added on 2026-12-16 for a new English-only page (Texas batch TX5); read it against this curriculum when its language gets the page."
   },
   "3:four-body-systems": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only page (Texas batch TX5); read it against this curriculum when its language gets the page."
+   "why": "Children name the main parts of skeleton, muscles, circulation and breathing, where they are and what each does. SU.2.2.k1: Children name the main parts of skeleton, muscles, circulation and breathing, where they are and what each does.",
+   "rows": [
+    {
+     "id": "SU.2.2.k1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "3:harm-to-mental-social-health": {
    "none": "not yet read against this curriculum",
@@ -9738,8 +9849,14 @@
    "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
   },
   "3:adapt-or-modify": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
+   "why": "Children compare their own life with life in desert, mountains, coast and plain and in three places of the world (housing, food, festivals). SU.4.2.k1: Children compare their own life with life in desert, mountains, coast and plain and in three places of the world (housing, food, festivals).",
+   "rows": [
+    {
+     "id": "SU.4.2.k1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "de-g6 2026-12-21"
   },
   "3:why-communities-formed": {
    "none": "not yet read against this curriculum",
@@ -10750,9 +10867,14 @@
     {
      "id": "M.4.1.k1",
      "rel": "teaches"
+    },
+    {
+     "id": "SU.5.1.k2",
+     "rel": "teaches"
     }
    ],
-   "why": "SU.5.1.k1 and M.4.1.k1: paper bridges tested for stability and the result drawn as a column chart: 'überprüfen die Stabilität ... und beschreiben die Merkmale stabiler Bauweisen (Materialumformungen ...)', 'stellen Daten ... in Diagrammen ... dar'."
+   "why": "SU.5.1.k1 and M.4.1.k1: paper bridges tested for stability and the result drawn as a column chart: 'überprüfen die Stabilität ... und beschreiben die Merkmale stabiler Bauweisen (Materialumformungen ...)', 'stellen Daten ... in Diagrammen ... dar'. SU.5.1.k2: Children test model houses in a fair wind test and choose an improvement, and find which paper profile carries most with the same material.",
+   "review": "de-g6 2026-12-21"
   },
   "3:plans-and-perspectives": {
    "rows": [
@@ -11053,9 +11175,14 @@
     {
      "id": "SU.3.2.k4",
      "rel": "teaches"
+    },
+    {
+     "id": "SU.3.2.k3",
+     "rel": "teaches"
     }
    ],
-   "why": "SU.3.2.k4: matching each fire to its way of putting out and saying what it takes away: 'beschreiben Voraussetzungen für den Verbrennungsvorgang und begründen daraus Löschmethoden'."
+   "why": "SU.3.2.k4: matching each fire to its way of putting out and saying what it takes away: 'beschreiben Voraussetzungen für den Verbrennungsvorgang und begründen daraus Löschmethoden'. SU.3.2.k3: Children match each fire to the right way to put it out (fat fire: lid, never water; electrical device: no water) - the danger and use of material properties in everyday life.",
+   "review": "de-g6 2026-12-21"
   },
   "3:fire-brigade": {
    "rows": [
@@ -11097,9 +11224,14 @@
     {
      "id": "SU.6.3.k2",
      "rel": "teaches"
+    },
+    {
+     "id": "SU.6.1.k2",
+     "rel": "teaches"
     }
    ],
-   "why": "SU.6.3.k2 names this page: 'unterscheiden in der Auseinandersetzung mit medialen Geschichtsdarstellungen zwischen Realität und Fiktion (u. a. Computerspiele, filmische Darstellungen)'."
+   "why": "SU.6.3.k2 names this page: 'unterscheiden in der Auseinandersetzung mit medialen Geschichtsdarstellungen zwischen Realität und Fiktion (u. a. Computerspiele, filmische Darstellungen)'. SU.6.1.k2: Children place Stone Age life and the knights' era in context (living conditions, most people were peasants) and separate fact from film fiction.",
+   "review": "de-g6 2026-12-21"
   },
   "3:how-a-device-works": {
    "rows": [
@@ -11510,9 +11642,14 @@
    "review": "de-c4 2026-12-17"
   },
   "3:sort-solids-and-models": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "Children name cube, cuboid, pyramid, cylinder, cone and sphere, sort them by apex and rolling, count corners, edges and faces and build an edge model. M.2.3.k1: Children name cube, cuboid, pyramid, cylinder, cone and sphere, sort them by apex and rolling, count corners, edges and faces and build an edge model.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "M.2.3.k1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:views-of-solids": {
    "none": "not yet read against this curriculum",
@@ -11535,9 +11672,14 @@
    "review": "de-c4 2026-12-17"
   },
   "3:draw-mirror-images": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "Children draw mirror images on squared paper by counting squares to the axis, also at a distance from the axis, and check them. M.2.4.k1: Children draw mirror images on squared paper by counting squares to the axis, also at a distance from the axis, and check them.",
+   "review": "de-g6 2026-12-21",
+   "rows": [
+    {
+     "id": "M.2.4.k1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:pairings-and-codes": {
    "none": "not yet read against this curriculum",

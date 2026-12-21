@@ -1,6 +1,6 @@
 # Daily Teaching System: handoff (rewritten 2026-12-13 for cost; history in LOG.md, traps in TRAPS.md)
 
-## START HERE (2026-12-21, German complete) — replace this section at the end of every step; never stack notes
+## START HERE (2026-12-21, Swedish NOSO-2 live) — replace this section at the end of every step; never stack notes
 
 1. **Measure:** `node scripts/daily/status.js` → `STATUS.md` (measured rows per language + the document index). The
    measurement wins over any prose.
@@ -44,49 +44,21 @@
    check changes). Open for the owner: the live walk with his own account (PART-9 §9 step 5). Numbers-only.
    **SEO of every new page (standing rule):** hubs indexable with unique titles; single books noindex under their hubs;
    new unit descriptions final at first publish; `scripts/daily/gate-visible.js` per product × language.
-   **SWEDISH items, in this order (NEXT = b+c; a is done):**
+   **SWEDISH items, in this order (NEXT = d; a, b, c are done):**
    - (a) DONE 2026-12-13 (`d7a0d736e`, live): vikarielektioner svenska åk 3, 32 lessons, 14 units against a 25 budget.
      Reusable for any language: `byPack` (one lesson's own script text) and `scripts/sub-plans/skip-pages-lessons.json`
      (pages one year's lessons skip while their defect waits in DEFECT-QUEUE).
-   - (b+c) **NEXT — NOSO-2 (åk 2 NO/SO): apply the review + make its drawings + publish as Level Set yfu.** BUILT and
-     committed `d34f09215`, teaching points done; config `tools/level-set/year-noso-sv2.config.js` + `check-zips-yfu.js`
-     ready; gate `qa/verify-noso-sv-2.js` (its OWN fact tables: change them with the bank). Review
-     `lcs-stage-d\stage-f\noso-sv\REVIEW-NOSO2-sv.tsv` (64 rows: 15 must, 48 should, 7 slot lines; verdict "not ready").
-     Read 2026-12-21 (analysis done, nothing changed yet). Sources: `data/noso/noso-sv-2.js` (bank; figures
-     `P(pic)` library, `A(art)` page drawing, `Y(sym)` code drawing in `types/_shared/noso-sv-2-kit.js`, `D(slot)` to draw),
-     `data/noso/noso-sv-2-swedish.js` (Swedish labels of the 7 made-Swedish English types G1-626/630/667/668?, G2-600/601/
-     618/625), `types/_shared/noso-sv-2-modes.js` (instructions, teacher pages, layouts; leg task line ~133).
-     1. **Text rows (me, no agent):** apply every wording/number/order row at its source (bank, swedish.js, modes) and the
-        gate's tables in the same edit. Decided: G2-747 votes → winner > half (copy 1 3/4/10 key 7; copy 2 12/4/5 key 9) +
-        teacher note on plurality; G2-751 copy 2 r3 Koranen → bönematta; G2-752 every förr/i dag item in the present;
-        G1-667 „Vad kan en familj betala med sin lön?“ + „hyran“, „köra buss“, „laga tänder“, add the skatt item; G2-689
-        drawing „när lampan lyser på dig“; G2-743 sort „insekt | spindel | annat smådjur“; G3-585 cols „dras till
-        magneten | dras inte till magneten“; G2-698 two chains labelled „Kedja 1/2“ with a line between, „vissna löv“.
-     2. **Pictures (ONE art batch, 2 artist agents in parallel, own folders `noso-sv\art\batch-2a|2b`, theme
-        `sachunterricht`, model brief = `vorschule-de\g6\BRIEF-ART-G6.md` + `noso-sv\BRIEF-ART-NOSO1.md`; the review's
-        `# slot` lines are binding):**
-        - 2a SO slots (~37): bibel_skapelsen/noa/sonen cards 1-4 (confirm card slot names in the modes), minaret,
-          koranen, bonematta, synagoga (davidsstjärna, no cross), toran, kippa, dopfunt (stone), predikstol (on a pillar),
-          kyrkklocka (in the tower), gravsten, byteshandel (fish for eggs), silvermynt (old hand-struck), flyttblock,
-          as_rullstensas, israffla, istiden_serie_1-4 (panels 2 and 3 differ), skottkarra; judge the existing ramp
-          (must roll up to a door), kapsylopnare (opening a bottle), spett (prying a stone over a stödpunkt).
-        - 2b NO + fixes (~22): skog_genom (four clearly separated layers), en, hassel; REDRAW `bjork` (full tree, white
-          trunk, black marks — also on live NOSO-1 G1-754 pages → republish those in place) and `tall` (orange-red upper
-          trunk); new Swedish-bank drawings instead of library pictures that read wrong: radjur (adult), humla, spindel
-          (8 legs), snigel, and the leg-count animals SEEN FROM ABOVE with every leg countable at the row size (myra,
-          nyckelpiga, fjäril, trollslända; label „snäcka (snigel med skal)“), hav (with a horizon), bult (grey steel),
-          smasten (a few pebbles), blabar-kvist (small berries on a twig); REDRAW `alufolie` (a shiny roll) — it is also on
-          live German pages (su-de-2/3) → DEFECT-QUEUE; an ear diagram for G3-726 L2-3 (ytterörat, hörselgången,
-          örsnibben; artist gives the part coordinates, labels in code like the eye); busschauffor beside the bus and the
-          beach „efter“ with clearly less sand — both are ENGLISH bank pictures (G1-667, G2-618 via dk-social-2) → fix
-          there, English live pages → DEFECT-QUEUE.
-        - In code myself: `n2-manskara` (clear crescent + five-pointed star), `n2-sedel100` blue, empty-dish outline
-          (`n2-fat-tom`) in every kranvatten/saltvatten cell of G2-744 L2.
-     3. Install (colour-art.js source … --theme=sachunterricht, art-guard --set=colour --lock, colour-art.js install
-        --only=…), gate `verify-noso-sv-2.js` (+ poisons), contact sheets read by me, ONE native reviewer re-read of the
-        changed rows only, then Level Set **yfu** publish (item 6 recipe) + `after-publish.sh yfu <codes>`, units/notes of
-        the NOSO-2 lessons, commit (`git add -f` the data banks FIRST), deploy, verify. Budget ≈ 40 units + art ≈ 25.
-   - (d) **NOSO-3** (åk 3): map the åk 3 lessons of `YEAR-DESIGN.sv.noso.md` / `match.sv.{no,so}.json` to existing
+   - (b+c) DONE 2026-12-21 (`1a03f2bed`, live): NOSO-2, 33 types (14 new G2-742…755, 12 with a Swedish mode, 7 English
+     types made Swedish), 239 noindex pages, Level Set **yfu**, 48 drawings locked on the PC. The lessons are NOT placed yet:
+     no NO/SO unit exists for any grade; item (e) places all grades at once.
+     Reusable: `data/noso/noso-sv-2-swedish.js` (an English type made Swedish) and the mode pattern in
+     `types/_shared/noso-sv-2-modes.js`. Traps: 8 German types build from the Swedish bank and translate by the EXACT
+     Swedish sentence (`data/sach/su-de-2c-dk.js`, `su-de-3d-tx.js`): a reworded Swedish sentence needs its German key; the
+     gate's part A builds both. `build-waves.js` takes the config NAME (`year-noso-sv2`), not its path.
+     Open: the server's second copy of the colour drawings (`upload-colour-art.sh`) refuses since 8 Dec: three masters
+     there (muell-am-bach, bjork, tall) are older versions, and unlocking them needs the owner's yes. The PC copy + backup
+     are complete; nothing on the site is served from that store.
+   - (d) **NEXT — NOSO-3** (åk 3): map the åk 3 lessons of `YEAR-DESIGN.sv.noso.md` / `match.sv.{no,so}.json` to existing
      English science/social/health types made Swedish (`noso-sv-2-swedish.js` pattern); new types only for NEEDS rows.
    - (e) **NO/SO units F–3** (`design.sv.{no,so}.json`: 42 units, 157 lessons), then their sub plans, unit checks, checks
      of the year, checklist pages (the Sachunterricht order).
@@ -101,13 +73,13 @@
    `bash scripts/units/year/after-publish.sh <prefix> <codes>` → on a screen-rule FAIL add the codes to
    `LEVEL_SET_PRINT_ONLY_VARIATIONS` (`frontend/config/interactive-level-set-types.ts`),
    `node scripts/teaching-graph/build-assets.js`, check `out/teaching-graph/screen-rule.txt` has 0 lines for the batch.
-   Prefixes used: yfa…yft; next free **yfu**. Long jobs (generate, publish) run in the background from the main session.
+   Prefixes used: yfa…yfu; next free **yfv**. Long jobs (generate, publish) run in the background from the main session.
 7. **Rules:** CLAUDE.md + MEMORY.md + PLAN §0. At most 2 opus agents at a time, each with its own files and a PRIMER;
    decide, do not flag; best SEO always; no tests of self-evident things; worksheet landings ↔ lesson plans are linked at
    render; in-place republish → TRAPS.md "Republish" chain, then `inject-deck-ladder.js --locale=<l> --check` must say
    missing 0 · stale 0; delete leftovers. Local deploy gates:
    `grep -o "^node /opt/lessoncraftstudio/scripts/[^|]*|| {[^}]*exit 1" deploy.sh` — on the PC only check-looks-served,
-   readers gate-hubs and check-payment-env fail (they need server files). Write patch scripts with the Write tool (bash
+   readers gate-hubs, check-payment-env and check-homepage-pictures fail (they need the server). Write patch scripts with the Write tool (bash
    heredocs strip backslashes). Never stage `docs/audit-results/mobile/*` or `scripts/worksheet-gen/i18n/.draft-*`. Unit
    checks show on the unit page (`/<loc>/units/<slug>`); year checks at `/<loc>/assessments/<slug>`, placement at
    `/<loc>/assessments/placement/<slug>`. A language that gets units also gets my-teaching + teacher-gate strings + looks

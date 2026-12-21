@@ -74,6 +74,9 @@ function lang(loc) {
   const covMd = path.join(ROOT, 'docs', 'daily-teaching-system', 'units', `COVERAGE.${loc}.md`);
   const covLine = exists(covMd) ? ((/^(\d+) gaps?[^\n]*/m.exec(fs.readFileSync(covMd, 'utf8')) || [])[0] || '') : '';
   const covGaps = covLine ? Number(covLine.split(' ')[0]) : null;
+  // the books ONLINE (on the hubs), not the books written (2026-12-21: parts in work made Swedish look finished)
+  const hubJson = readersHub ? JSON.parse(fs.readFileSync(path.join(C, 'readers', `hubs.${loc}.json`), 'utf8')) : { sets: [], levels: [] };
+  const online = new Set([...hubJson.sets, ...hubJson.levels].flatMap((g) => g.books.map((b) => b.id))).size;
   const scope = exists(path.join(ROOT, 'scripts', 'readers', `scope.${loc}.js`));
   const ui118 = ['units', 'assessments', 'sub-plans', 'curriculum-pages'].filter((d) => exists(path.join(C, d, `ui.${loc}.json`)));
   const prepared = exists(path.join(STAGE, 'stage-f')) ? fs.readdirSync(path.join(STAGE, 'stage-f')).filter((n) => new RegExp(`(^|[-_.])${loc}([-_.]|$)`, 'i').test(n)) : [];
@@ -112,7 +115,7 @@ function lang(loc) {
     ['Sub plans (Vertretung etc.)', packs.some((p) => p.subject) ? fmt(count(packs, 'subject')) : 'whole days by grade: ' + fmt(count(packs, 'grade')), packs.length > 0],
     ['Checklist / curriculum pages', `${cpages.length} live; owed by the taught subjects: ${owed.filter((o) => !o.has && o.owed).map((o) => `${o.reg}/${o.key}`).join(', ') || 'none'}${owed.some((o) => !o.has && !o.owed) ? ` (too few taught for a page: ${owed.filter((o) => !o.has && !o.owed).map((o) => `${o.reg}/${o.key}`).join(', ')})` : ''}`, cpages.length > 0 && owed.every((o) => o.has || !o.owed)],
     ['Year coverage (coverage.js: no empty week, every check, every sub day, placement)', covGaps === null ? 'not measured (no COVERAGE.' + loc + '.md)' : covLine, covGaps === 0],
-    ['Readers (Part 8): 300 books', `${books} of 300 books${readersHub ? ', hubs live' : ''}${!books ? (scope ? ' — reading scope exists (scripts/readers/scope.' + loc + '.js)' : ' — no reading scope yet') : ''}`, readersHub && books >= 300],
+    ['Readers (Part 8): 300 books', `${online} of 300 books online${readersHub ? ', hubs live' : ''}${books > online ? ` (${books} written)` : ''}${!books ? (scope ? ' — reading scope exists (scripts/readers/scope.' + loc + '.js)' : ' — no reading scope yet') : ''}`, readersHub && online >= 300],
     ['11.8 product-page strings (ui files)', ui118.join(', ') || 'none', ui118.length === 4],
   ];
   // the readers stand first (operator 2026-12-21: "sometimes you forget about the readers as if it is not a part of the transformation")

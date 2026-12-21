@@ -2943,3 +2943,12 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - `lcs-stage-d/stage-p/`: RESERVED.md (type numbers measured free and Level Set prefixes per language), PRIMER-COMMON.md.
 - Measured from the transcripts: two agents did about 745 units in 29 h on German; four languages are estimated at 3,000-3,700 units.
 - Next: HANDOFF START HERE item 0, on the operator's own prompt.
+
+**2026-12-21 (night, 4) — PARALLEL ROUND 1: READERS LIVE in Swedish 60 → 177, Dutch 0 → 60, Norwegian 0 → 60 (`4c2021868`).** French 60 written and reviewed, in their fix round.
+- 635 reader pages live in the three languages (sv 377, nl 133, no 125); 337 units so far this session; hubs, homepage shelf, menu and sitemap for nl and no. Every batch: one native + pedagogical review, one fix round (sv 26 + 34, nl 36, no 75, fr 38 findings).
+- Own reading order, word rules and gate per language (`gate.{nl,no,fr}.js`); later batches are parts (`scripts/readers/parts/`), the live books frozen.
+- Years planned to the full bar: sv (literacy, maths K, NO/SO/idrott), fr (literacy, world), nl (literacy, world), no (norsk, world); curricula of fr, nl, no and Lpfö 18 registered. Only the preschool themes are missing.
+- Checks, sub lessons and checklist programs opened for fr, nl, no (`lcs-stage-d/stage-p/platform/HOWTO.md`). A new `lib/native-pages.js`: a language's version of a page lives in its own file, no type file is edited.
+- 35 drawings (Nordic and French things) locked and stored; usable in readers as theme `sachunterricht`.
+- Traps: `build-hubs.js` without `--locale` emptied the English hubs on the PC (now refused); the server needs the taxonomy names of a new language BEFORE the first publish (dry-run log: "missing nl slug").
+- Next: HANDOFF item 0.

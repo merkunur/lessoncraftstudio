@@ -5,9 +5,14 @@
 0. **THE 2x USAGE PERIOD IS ON (operator 2026-12-21): PLAN §0.0 first.** Swedish, French, Norwegian and Dutch in parallel, up to
    12 Opus agents (5 rendering). Where a line below says "2 agents" or "Swedish only / next language after", §0.0 wins.
    Ready: `scripts/daily/shared-put.js` (tested), `lcs-stage-d/stage-p/` (RESERVED.md, PRIMER-COMMON.md, folders per language).
-   **First to do:** give out numbers in RESERVED.md, write the briefs, then start together: readers sv (two writers: decodable,
-   picture books), readers fr / nl / no (reading order, word list and gate first), Swedish NO/SO checks and sub days (e2), curriculum
-   registration and sorting fr / nl / no, mathematics checks fr / nl / no. No agent has been started yet.
+   **State after round 1 (LOG 2026-12-21, night 4).** Register of every batch, its agent, numbers and state: `lcs-stage-d/stage-p/RESERVED.md`
+   (read it first); briefs `stage-p/briefs/`, progress `stage-p/progress/<batch>.md`, review findings `stage-p/<loc>/<batch>/REVIEW*.tsv`.
+   - **Readers:** live sv 177, nl 60, no 60, fr 0 (60 in the fix round). Written or being written: sv 2b (60, fixes) + 1b (63) = 300; nl 2a (65), 1b (57); no 2a, 1b;
+     then nl 2b/2c, no 2b/2c, fr 1b/2a/2b/2c (`RDR-NEXT.md`, titles in `stage-p/<loc>/PLAN-300.md`).
+     Publish: `stage-p/publish/pub.sh <name> <loc> <READY-ids> <zips> dry|go` → `after-publish.sh rdr k628,k629,k630,k631` → `live-list.sh` → `build-hubs.js … --locale=` → `gate-hubs.js` → deploy.
+   - **Pages:** sv svenska + maths förskoleklass (35 types, in review), svenska/thinking åk 1-3 and fr CP français being built, sv NO/SO förskoleklass being built; then sv world åk 1, 2, 3; fr GS/CE1/CE2; nl; no (lists `frontend/content/units/lists/`, plans `year/YEAR-ADAPT.<loc>.*`).
+   - **Then:** units with notes and guides, checks, sub lessons, checklist pages per subject (HOWTO.md), native review of `stage-p/platform/STRINGS.{fr,nl,no}.md`, preschool themes ×4, defects per language, the one maker release, the Finnish prompt.
+   - A commit during parallel work: a clean worktree with only the finished files (`stage-p/publish/wt-files.sh` is the example), gates there, commit, `git reset --mixed <sha>` in the main folder, push.
 1. **Measure:** `node scripts/daily/status.js` → `STATUS.md` (measured rows per language + the document index). The
    measurement wins over any prose.
 2. **Read PLAN.md §0 first** (cost discipline, the per-language recipe and budgets), then §13 and only the Part section of

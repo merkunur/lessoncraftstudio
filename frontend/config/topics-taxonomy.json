@@ -4887,12 +4887,18 @@
         "slug": {
           "en": "readers",
           "de": "lesehefte",
-          "sv": "smabocker"
+          "sv": "smabocker",
+          "nl": "leesboekjes",
+          "fr": "petits-livres",
+          "no": "smaboker"
         },
         "name": {
           "en": "Readers",
           "de": "Lesehefte",
-          "sv": "Småböcker"
+          "sv": "Småböcker",
+          "nl": "Leesboekjes",
+          "fr": "Petits livres",
+          "no": "Småbøker"
         }
       }
     },

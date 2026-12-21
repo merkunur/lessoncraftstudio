@@ -1,0 +1,570 @@
+{
+ "$comment": "2. trinn, Samfunnsfag og KRLE: the Norwegian year authored 2026-12-21 from the Swedish, German and English pages. See docs/daily-teaching-system/year/YEAR-ADAPT.no.social.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Norwegian page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "no2-sam-demokrati",
+   "slug": "vi-bestemmer-sammen-2-trinn",
+   "title": "Vi bestemmer sammen",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Samfunnsfag 2. trinn: Vi bestemmer sammen | Opplegg",
+   "metaDescription": "Samfunnsfag 2. trinn: {L} økter over {W} uker der elevene lager klasseavtale, leser en avstemning, lærer om rettigheter og om hvor de får hjelp.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:class-agreement",
+     "types": [
+      "G2-614"
+     ],
+     "title": "Min mening, din mening: klasseavtalen",
+     "line": "KM14721 KM14725"
+    },
+    {
+     "point": "2:majority-decides-vote",
+     "types": [
+      "G2-747"
+     ],
+     "title": "Flertallet bestemmer. Og de andre?",
+     "line": "KM14725"
+    },
+    {
+     "point": "2:when-a-right-is-broken",
+     "needs": "no-social-21",
+     "title": "Når en rettighet blir brutt: Hvem sier jeg fra til?",
+     "line": "KM14724"
+    },
+    {
+     "point": "2:community-laws",
+     "types": [
+      "G2-615"
+     ],
+     "title": "Lover vi alle følger",
+     "line": "KM14721"
+    },
+    {
+     "point": "2:who-does-what-in-town",
+     "types": [
+      "G2-757"
+     ],
+     "title": "Korpsets loppemarked: Hvem gjør hva?",
+     "line": "KM14725"
+    }
+   ]
+  },
+  {
+   "id": "no2-sam-venner",
+   "slug": "venner-og-nettvett-2-trinn",
+   "title": "Venner og nettvett",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Samfunnsfag 2. trinn: Vennskap og nettvett | Opplegg",
+   "metaDescription": "Samfunnsfag 2. trinn: {L} økter over {W} uker om å være en god venn, si hva du trenger, sladre eller si fra, kroppen og nettvett i spill og chat.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:good-friends-fix-a-friendship",
+     "types": [
+      "G2-810"
+     ],
+     "title": "En god venn, og bli venner igjen",
+     "line": "KM14722"
+    },
+    {
+     "point": "2:thoughts-feelings-i-message",
+     "types": [
+      "G2-808"
+     ],
+     "title": "Jeg-budskap: Si hva du trenger",
+     "line": "KM14727 KM14592"
+    },
+    {
+     "point": "2:reporting-or-tattling",
+     "types": [
+      "G2-817"
+     ],
+     "title": "Sladre eller si fra?",
+     "line": "KM14722 KM14726"
+    },
+    {
+     "point": "2:stop-think-choose",
+     "types": [
+      "G2-611"
+     ],
+     "title": "Stopp, tenk, velg",
+     "line": "KM14727 KM14721"
+    },
+    {
+     "point": "2:online-safety-requests",
+     "types": [
+      "G2-816"
+     ],
+     "title": "Nettvett: Hva svarer jeg?",
+     "line": "KM14726"
+    },
+    {
+     "point": "2:my-free-time-week",
+     "types": [
+      "G2-413"
+     ],
+     "title": "Fritida mi: Hva gjør jeg i løpet av uka?",
+     "line": "KM14721 KM14726"
+    },
+    {
+     "point": "2:my-two-trusted-adults",
+     "types": [
+      "G2-815"
+     ],
+     "title": "To voksne jeg kan snakke med",
+     "line": "KM14727 KM14724"
+    }
+   ]
+  },
+  {
+   "id": "no2-sam-trygg",
+   "slug": "trafikk-brann-og-forstehjelp-2-trinn",
+   "title": "Trafikk, brann og førstehjelp",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Trafikk og brannvern 2. trinn | Undervisningsopplegg",
+   "metaDescription": "Samfunnsfag 2. trinn: {L} økter over {W} uker om trafikkskilt, skolebuss, brannvern på skolen, nødnumrene 110, 112 og 113 og enkel førstehjelp.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:road-signs",
+     "types": [
+      "G2-360",
+      "G2-361"
+     ],
+     "title": "Skiltene i trafikken",
+     "line": "KRO01-05 (2. trinn, trygg ferdsel i trafikken) KM14718"
+    },
+    {
+     "point": "2:safe-by-bus",
+     "types": [
+      "G2-680"
+     ],
+     "title": "Trygt med buss",
+     "line": "KRO01-05 (2. trinn, trygg ferdsel i trafikken) KM14721"
+    },
+    {
+     "point": "2:fire-useful-dangerous",
+     "types": [
+      "G2-684"
+     ],
+     "title": "Ild: nyttig og farlig",
+     "line": "KM14678 KM14721"
+    },
+    {
+     "point": "2:fire-protection-school",
+     "types": [
+      "G2-685"
+     ],
+     "title": "Brannøvelse på skolen",
+     "line": "KM14678"
+    },
+    {
+     "point": "2:emergency-call",
+     "types": [
+      "G2-686"
+     ],
+     "title": "110, 112 eller 113? Når du ringer",
+     "line": "KM14678"
+    }
+   ]
+  },
+  {
+   "id": "no2-sam-for",
+   "slug": "da-besteforeldrene-var-barn-2-trinn",
+   "title": "Da besteforeldrene var barn",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Samfunnsfag 2. trinn: Da besteforeldrene var barn | Opplegg",
+   "metaDescription": "Samfunnsfag 2. trinn: {L} økter over {W} uker der elevene bruker bilder, ting og fortellinger som kilder og sammenligner barndom, hjem og penger før og nå.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "2:home-in-the-1960s",
+     "needs": "no-social-22",
+     "title": "Hjemme på 1960-tallet",
+     "line": "KM14720"
+    },
+    {
+     "point": "2:old-photo-questions",
+     "types": [
+      "G2-625"
+     ],
+     "title": "Spørsmål til et gammelt bilde",
+     "line": "KM14718 KM14720 KM14717"
+    },
+    {
+     "point": "2:past-present-future",
+     "types": [
+      "G2-911"
+     ],
+     "title": "Fortid, nåtid og framtid",
+     "line": "KM14720"
+    },
+    {
+     "point": "2:make-a-timeline",
+     "types": [
+      "G2-912"
+     ],
+     "title": "Vi lager en tidslinje",
+     "line": "KM14720"
+    },
+    {
+     "point": "2:family-relationships",
+     "types": [
+      "G2-362"
+     ],
+     "title": "Slektsgåter: tante, onkel og søskenbarn",
+     "line": "KM14728"
+    },
+    {
+     "point": "2:technology-then-now",
+     "types": [
+      "G2-830"
+     ],
+     "title": "Teknologi før og nå",
+     "line": "KM14720"
+    },
+    {
+     "point": "2:money-then-now",
+     "types": [
+      "G2-754"
+     ],
+     "title": "Penger før og nå: fra bytte til mobil",
+     "line": "KM14720 KM14721"
+    },
+    {
+     "point": "2:places-change",
+     "types": [
+      "G2-618"
+     ],
+     "title": "Stedet forandrer seg",
+     "line": "KM14719 KM14723"
+    },
+    {
+     "point": "3:inventions",
+     "types": [
+      "G3-736"
+     ],
+     "title": "Oppfinnelser som forandret hverdagen",
+     "line": "KM14720 KM13808"
+    }
+   ]
+  },
+  {
+   "id": "no2-sam-mange-folk",
+   "slug": "sapmi-og-mange-folk-2-trinn",
+   "title": "Sápmi og mange folk i Norge",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Samfunnsfag 2. trinn: Samene og mangfold i Norge | Opplegg",
+   "metaDescription": "Samfunnsfag 2. trinn: {L} økter over {W} uker der elevene finner Sápmi på kartet, møter samiske språk, joik og duodji og de fem nasjonale minoritetene.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:sapmi-map-languages",
+     "needs": "no-social-23",
+     "title": "Sápmi på kartet og de samiske språkene",
+     "line": "KM14728 KM14718"
+    },
+    {
+     "point": "2:duodji-and-joik",
+     "needs": "no-social-24",
+     "title": "Duodji og joik: gammelt håndverk, ny kunst",
+     "line": "KM14728 KM14588"
+    },
+    {
+     "point": "2:five-national-minorities",
+     "needs": "no-social-25",
+     "title": "De fem nasjonale minoritetene",
+     "line": "KM14728"
+    },
+    {
+     "point": "2:places-and-ways-of-life",
+     "types": [
+      "G2-777"
+     ],
+     "title": "Å vokse opp på ulike steder i verden",
+     "line": "KM14729 KM14721"
+    },
+    {
+     "point": "2:goods-on-a-journey",
+     "needs": "no-social-26",
+     "title": "Bananen og T-skjorta på reise",
+     "line": "KM14729"
+    }
+   ]
+  },
+  {
+   "id": "no2-sam-kart",
+   "slug": "kart-over-norge-og-verden-2-trinn",
+   "title": "Kart over Norge og verden",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Samfunnsfag 2. trinn: Kart over Norge og verden | Opplegg",
+   "metaDescription": "Samfunnsfag 2. trinn: {L} økter over {W} uker der elevene bruker himmelretninger og tegnforklaring, finner Norge og Norden og skriver navn på verdensdelene.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "2:cardinal-directions",
+     "types": [
+      "G2-369",
+      "G2-371"
+     ],
+     "title": "Himmelretningene",
+     "line": "KM14718"
+    },
+    {
+     "point": "2:map-key-route",
+     "types": [
+      "G2-833"
+     ],
+     "title": "En rute på kartet",
+     "line": "KM14718"
+    },
+    {
+     "point": "2:landform-model",
+     "types": [
+      "G2-588"
+     ],
+     "title": "Landskapet som modell",
+     "line": "KM14719 KM14718"
+    },
+    {
+     "point": "2:norway-nordic-map",
+     "needs": "no-social-27",
+     "title": "Norge og Norden på kartet",
+     "line": "KM14718"
+    },
+    {
+     "point": "2:continents",
+     "types": [
+      "G2-370"
+     ],
+     "title": "Verdensdelene",
+     "line": "KM14718"
+    },
+    {
+     "point": "2:natural-cultural-landscape",
+     "types": [
+      "G2-753"
+     ],
+     "title": "Naturlandskap og kulturlandskap",
+     "line": "KM14719"
+    },
+    {
+     "point": "1:caring-for-places",
+     "id": "skolegarden-bruke-den-og-ta-vare",
+     "types": [
+      "G2-695"
+     ],
+     "title": "Skolegården: Bruke den og ta vare på den",
+     "line": "KM14719 KM14723"
+    }
+   ]
+  },
+  {
+   "id": "no2-sam-penger-miljo",
+   "slug": "penger-forbruk-og-miljo-2-trinn",
+   "title": "Penger, forbruk og miljø",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Samfunnsfag 2. trinn: Penger, forbruk og miljø | Opplegg",
+   "metaDescription": "Samfunnsfag 2. trinn: {L} økter over {W} uker der elevene bruker ukepenger, gjennomskuer reklame, bytter på loppemarked og finner spor av mennesker i naturen.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "2:pocket-money",
+     "types": [
+      "G2-676"
+     ],
+     "title": "Ukepengene: Har jeg nok?",
+     "line": "KM14721"
+    },
+    {
+     "point": "2:producers-consumers",
+     "types": [
+      "G2-835"
+     ],
+     "title": "Lage, selge og kjøpe",
+     "line": "KM14721 KM14729"
+    },
+    {
+     "point": "2:ad-detective",
+     "types": [
+      "G2-677"
+     ],
+     "title": "Reklamedetektiven",
+     "line": "KM14718 KM14726"
+    },
+    {
+     "point": "2:class-flea-market",
+     "types": [
+      "G2-906"
+     ],
+     "title": "Byttedag og loppemarked i klassen",
+     "line": "KM14723 KM13815"
+    },
+    {
+     "point": "2:traces-of-people",
+     "needs": "no-social-28",
+     "title": "Spor av mennesker i nærmiljøet",
+     "line": "KM14723 KM14717"
+    },
+    {
+     "point": "2:reduce-reuse-recycle-replant",
+     "types": [
+      "G2-885"
+     ],
+     "title": "Bruke mindre, bruke om igjen, sortere",
+     "line": "KM14723 KM13815"
+    },
+    {
+     "point": "2:clean-air",
+     "types": [
+      "G2-900"
+     ],
+     "title": "Ren luft: Hva gjør lufta skitten?",
+     "line": "KM14723 KM13815"
+    }
+   ]
+  },
+  {
+   "id": "no2-krle-bygg",
+   "slug": "tegn-og-hellige-steder-krle-2-trinn",
+   "title": "Tegn og hellige steder",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "KRLE 2. trinn: Kirke, moské, synagoge og tempel | Opplegg",
+   "metaDescription": "KRLE 2. trinn: {L} økter over {W} uker der elevene lærer navn på hellige bygg, bøker og tegn i fem religioner og tegner mønstre fra moské og stavkirke.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:religions-symbols-places",
+     "types": [
+      "G2-751"
+     ],
+     "title": "Kristendom, jødedom og islam: bygg, bok og tegn",
+     "line": "KM14596 KM14586 KM14598"
+    },
+    {
+     "point": "2:temples-hindu-buddhist",
+     "needs": "no-social-29",
+     "title": "Hinduisme og buddhisme: templet",
+     "line": "KM14596 KM14598"
+    },
+    {
+     "point": "2:local-church-long-ago",
+     "types": [
+      "G2-752"
+     ],
+     "title": "Kirka på stedet vårt",
+     "line": "KM14586 KM14588"
+    },
+    {
+     "point": "2:patterns-in-holy-buildings",
+     "needs": "no-social-30",
+     "title": "Mønstre i moskeen og stavkirken",
+     "line": "KM14588"
+    }
+   ]
+  },
+  {
+   "id": "no2-krle-hoytider",
+   "slug": "lys-frihet-og-paske-krle-2-trinn",
+   "title": "Lys, frihet og påske",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "KRLE 2. trinn: Divali, pesach og påske | Opplegg",
+   "metaDescription": "KRLE 2. trinn: {L} økter over {W} uker der elevene ser hvordan folk tenner lys i mørketida, og hører fortellingene bak divali, pesach og påske.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:winter-traditions",
+     "types": [
+      "G2-620"
+     ],
+     "title": "Lys i mørket: vinterfester",
+     "line": "KM14587 KM13811"
+    },
+    {
+     "point": "2:diwali-rama-sita",
+     "needs": "no-social-31",
+     "title": "Divali: Rama og Sita",
+     "line": "KM14598 KM14587"
+    },
+    {
+     "point": "2:moses-and-pesach",
+     "needs": "no-social-32",
+     "title": "Moses og pesach",
+     "line": "KM14598 KM14597 KM14587"
+    },
+    {
+     "point": "2:easter-story",
+     "needs": "no-social-33",
+     "title": "Påskefortellingen",
+     "line": "KM14597 KM14587"
+    }
+   ]
+  },
+  {
+   "id": "no2-krle-rett-galt",
+   "slug": "den-gylne-regel-krle-2-trinn",
+   "title": "Den gylne regel",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "KRLE 2. trinn: Den gylne regel og etikk | Opplegg",
+   "metaDescription": "KRLE 2. trinn: {L} økter over {W} uker der elevene finner den gylne regel i flere livssyn, øver på å være uenige, og hører fortellinger fra Bibelen.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:golden-rule",
+     "needs": "no-social-34",
+     "title": "Den gylne regel",
+     "line": "KM14595 KM14591 KM14596"
+    },
+    {
+     "point": "2:body-language-and-views",
+     "types": [
+      "G2-979"
+     ],
+     "title": "Mening med grunn: Vi hører på hverandre",
+     "line": "KM14590 KM14721"
+    },
+    {
+     "point": "2:equal-worth",
+     "types": [
+      "G2-748"
+     ],
+     "title": "Alle er like mye verdt",
+     "line": "KM14595 KM14728"
+    },
+    {
+     "point": "2:bible-stories-order",
+     "types": [
+      "G2-750"
+     ],
+     "title": "Fortellinger fra Bibelen",
+     "line": "KM14597"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "2": [
+   "no2-sam-demokrati",
+   "no2-sam-venner",
+   "no2-sam-trygg",
+   "no2-sam-for",
+   "no2-sam-mange-folk",
+   "no2-sam-kart",
+   "no2-sam-penger-miljo",
+   "no2-krle-bygg",
+   "no2-krle-hoytider",
+   "no2-krle-rett-galt"
+  ]
+ }
+}

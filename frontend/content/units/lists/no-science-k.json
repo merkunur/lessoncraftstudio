@@ -1,0 +1,558 @@
+{
+ "$comment": "Barnehagens siste år, Naturfag (med mat og helse): the Norwegian year authored 2026-12-21 from the Swedish, German and English pages. See docs/daily-teaching-system/year/YEAR-ADAPT.no.science.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Norwegian page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "nok-nat-host-ute",
+   "slug": "host-ute-skolestart",
+   "title": "Høst ute: trær, blader og dyr",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Skolestart: Høst i naturen for førskolegruppa | Opplegg",
+   "metaDescription": "Høst i naturen for førskolegruppa: {L} økter over {W} uker der barna samler og sorterer funn, følger et tre, ser på dyrene og lærer allemannsretten.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:autumn-finds-sort",
+     "types": [
+      "K-745"
+     ],
+     "title": "Høsttur: Vi samler og sorterer",
+     "line": "RP.1.5.4 RP.9.4.1 RP.9.4.2 RP.9.5.8"
+    },
+    {
+     "point": "K:our-tree-through-the-year",
+     "types": [
+      "K-962"
+     ],
+     "title": "Treet vårt gjennom året",
+     "line": "RP.1.5.4 RP.9.4.1 RP.9.4.2 RP.9.4.8"
+    },
+    {
+     "point": "K:seasons",
+     "types": [
+      "K-322",
+      "K-341"
+     ],
+     "title": "De fire årstidene",
+     "line": "RP.9.4.4"
+    },
+    {
+     "point": "K:animals-prepare-for-winter",
+     "types": [
+      "K-963"
+     ],
+     "title": "Dyrene gjør seg klare for vinteren",
+     "line": "RP.9.4.5"
+    },
+    {
+     "point": "K:right-of-public-access",
+     "types": [
+      "K-746"
+     ],
+     "title": "Allemannsretten: Hva får jeg gjøre i naturen?",
+     "line": "RP.9.4.4 RP.9.4.8 RP.1.5.1"
+    },
+    {
+     "point": "K:living-nonliving",
+     "types": [
+      "K-201"
+     ],
+     "title": "Levende eller ikke levende?",
+     "line": "RP.9.4.4"
+    }
+   ]
+  },
+  {
+   "id": "nok-nat-mat",
+   "slug": "mat-fra-jord-og-fjord-skolestart",
+   "title": "Mat fra jord, skog og fjord",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Skolestart: Mat fra jord og fjord | Undervisningsopplegg",
+   "metaDescription": "Mat i førskolegruppa: {L} økter over {W} uker der barna finner ut hvor maten vokser, følger fisken til bordet, dekker på og passer på venner med allergi.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:harvest-festival",
+     "types": [
+      "K-964"
+     ],
+     "title": "Vi høster: Hvor vokste maten?",
+     "line": "RP.9.2.7"
+    },
+    {
+     "point": "K:fruit-vegetable",
+     "types": [
+      "K-202"
+     ],
+     "title": "Frukt og grønnsaker",
+     "line": "RP.9.2.7"
+    },
+    {
+     "point": "K:fish-to-table",
+     "needs": "no-science-1",
+     "title": "Fra fjorden til middagsbordet",
+     "line": "RP.9.2.7 RP.9.2.9"
+    },
+    {
+     "point": "K:healthy-food",
+     "types": [
+      "K-203"
+     ],
+     "title": "Mat vi spiser ofte, og mat vi spiser av og til",
+     "line": "RP.9.2.2 RP.9.2.9"
+    },
+    {
+     "point": "K:shared-meal",
+     "types": [
+      "K-969"
+     ],
+     "title": "Vi dekker bordet og smører brødskiver",
+     "line": "RP.1.6.2 RP.9.2.7"
+    },
+    {
+     "point": "K:food-allergies-keep-friends-safe",
+     "types": [
+      "K-802"
+     ],
+     "title": "Matallergi: Vi passer på hverandre",
+     "line": "RP.9.2.2 RP.1.5.1"
+    },
+    {
+     "point": "K:food-from-around-the-world",
+     "types": [
+      "K-779"
+     ],
+     "title": "Skje, pinner eller fingre? Mat fra hele verden",
+     "line": "RP.1.3.1 RP.9.6.4 RP.9.7.5"
+    }
+   ]
+  },
+  {
+   "id": "nok-nat-kroppen",
+   "slug": "kroppen-min-og-sansene-skolestart",
+   "title": "Kroppen min og sansene",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Skolestart: Kroppen og sansene | Undervisningsopplegg",
+   "metaDescription": "Kroppen og sansene i førskolegruppa: {L} økter over {W} uker om kroppsdeler, sanser, håndvask, tannpuss, søvn og livet fra baby til gammel.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:human-body",
+     "types": [
+      "K-354",
+      "K-363"
+     ],
+     "title": "Kroppen min",
+     "line": "RP.9.2.2 RP.9.2.8"
+    },
+    {
+     "point": "K:five-senses",
+     "types": [
+      "K-355"
+     ],
+     "title": "Sansene mine",
+     "line": "RP.9.2.2 RP.9.2.8"
+    },
+    {
+     "point": "K:body-needs",
+     "types": [
+      "K-687"
+     ],
+     "title": "Hva trenger kroppen min?",
+     "line": "RP.9.2.2"
+    },
+    {
+     "point": "K:hygiene-habits",
+     "types": [
+      "K-382",
+      "K-380"
+     ],
+     "title": "Vi vasker hendene",
+     "line": "RP.9.2.2"
+    },
+    {
+     "point": "K:germs-spread-vaccines-help",
+     "types": [
+      "K-901"
+     ],
+     "title": "Hvordan smitter forkjølelse?",
+     "line": "RP.9.2.2"
+    },
+    {
+     "point": "K:tooth-brushing",
+     "types": [
+      "K-968"
+     ],
+     "title": "Tannpuss morgen og kveld",
+     "line": "RP.9.2.2"
+    },
+    {
+     "point": "K:sleep-play",
+     "types": [
+      "K-706"
+     ],
+     "title": "Søvn og lek",
+     "line": "RP.9.2.2"
+    },
+    {
+     "point": "K:human-life-cycle",
+     "needs": "no-science-2",
+     "title": "Fra baby til gammel: et menneskeliv",
+     "line": "RP.9.4.7"
+    }
+   ]
+  },
+  {
+   "id": "nok-nat-vinter",
+   "slug": "vinter-vaer-og-lys-skolestart",
+   "title": "Vinter: vær, snø og lys",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Skolestart: Vinter, vær og snø | Undervisningsopplegg",
+   "metaDescription": "Vinter med førskolegruppa: {L} økter over {W} uker der barna fører værdagbok, kler seg etter været, smelter snø og utforsker lys og skygge.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:weather-temperature",
+     "types": [
+      "K-356",
+      "K-364"
+     ],
+     "title": "Værtegn og værdagbok",
+     "line": "RP.9.4.3"
+    },
+    {
+     "point": "K:weather-temperature",
+     "id": "kaldt-varmt-eller-hett",
+     "types": [
+      "K-211",
+      "K-365"
+     ],
+     "title": "Kaldt, varmt eller hett?",
+     "line": "RP.9.4.3"
+    },
+    {
+     "point": "K:weather-ready",
+     "types": [
+      "K-690"
+     ],
+     "title": "Kle på seg etter været",
+     "line": "RP.9.4.8"
+    },
+    {
+     "point": "K:wind-watch",
+     "types": [
+      "K-688"
+     ],
+     "title": "Vindvakta: Hvor mye blåser det?",
+     "line": "RP.9.4.3"
+    },
+    {
+     "point": "K:snow-ice-melt",
+     "types": [
+      "K-747"
+     ],
+     "title": "Hvor smelter snøen først?",
+     "line": "RP.3.4.1 RP.9.4.3"
+    },
+    {
+     "point": "K:day-night",
+     "types": [
+      "K-208"
+     ],
+     "title": "Dag og natt",
+     "line": "RP.9.4.3"
+    },
+    {
+     "point": "K:light-helps-us-see",
+     "types": [
+      "K-898"
+     ],
+     "title": "Lyst, skumring og mørkt: Lys hjelper oss å se",
+     "line": "RP.9.4.3"
+    },
+    {
+     "point": "K:flashlight-shadows",
+     "types": [
+      "K-967"
+     ],
+     "title": "Skyggelek med lommelykt",
+     "line": "RP.3.4.1 RP.9.4.3"
+    }
+   ]
+  },
+  {
+   "id": "nok-nat-krefter",
+   "slug": "vi-forsker-dytte-dra-rulle-skolestart",
+   "title": "Vi forsker: dytte, dra og rulle",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Skolestart: Små forskere, dytte og dra | Opplegg",
+   "metaDescription": "Små forskere i førskolegruppa: {L} økter over {W} uker der barna dytter og drar, ruller baller i rampe, prøver magneter og bruker forskerverktøy.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:scientist-tools",
+     "types": [
+      "K-896"
+     ],
+     "title": "Forskerverktøy: lupe, vekt, linjal og målebeger",
+     "line": "RP.9.4.6 RP.9.4.9"
+    },
+    {
+     "point": "K:push-pull",
+     "types": [
+      "K-694"
+     ],
+     "title": "Dytte eller dra?",
+     "line": "RP.9.4.3"
+    },
+    {
+     "point": "K:push-strength",
+     "types": [
+      "K-695"
+     ],
+     "title": "Dytt litt, dytt hardt: Hvor langt ruller ballen?",
+     "line": "RP.9.4.3 RP.9.4.9"
+    },
+    {
+     "point": "K:ramp-to-target",
+     "types": [
+      "K-697"
+     ],
+     "title": "Rampa: Treff koppen!",
+     "line": "RP.9.4.3 RP.9.4.6"
+    },
+    {
+     "point": "K:magnets-push-and-pull",
+     "types": [
+      "K-897"
+     ],
+     "title": "Hva drar magneten til seg?",
+     "line": "RP.9.4.3 RP.9.4.9"
+    }
+   ]
+  },
+  {
+   "id": "nok-nat-vann-og-bygg",
+   "slug": "vann-bater-og-byggverk-skolestart",
+   "title": "Vann, båter og byggverk",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Skolestart: Vi bygger båter, tårn og broer | Opplegg",
+   "metaDescription": "Bygging og vann i førskolegruppa: {L} økter over {W} uker der barna prøver hva som flyter, bygger båter, tårn og broer og ser hva redskaper er til.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:sink-float",
+     "types": [
+      "K-384"
+     ],
+     "title": "Flyter eller synker?",
+     "line": "RP.9.4.3"
+    },
+    {
+     "point": "K:boat-test",
+     "types": [
+      "K-700"
+     ],
+     "title": "Vi prøver båtene våre",
+     "line": "RP.9.4.6 RP.9.4.3"
+    },
+    {
+     "point": "K:boat-compare",
+     "types": [
+      "K-974"
+     ],
+     "title": "Hvilken båt bærer mest?",
+     "line": "RP.9.4.3"
+    },
+    {
+     "point": "K:build-towers-bridges",
+     "types": [
+      "K-749"
+     ],
+     "title": "Vi bygger tårn og broer",
+     "line": "RP.9.4.6 RP.9.4.3"
+    },
+    {
+     "point": "K:what-things-are-for",
+     "types": [
+      "K-748"
+     ],
+     "title": "Hva bruker vi det til?",
+     "line": "RP.9.4.6 RP.9.1.3"
+    },
+    {
+     "point": "K:electricity-detectives",
+     "types": [
+      "K-975"
+     ],
+     "title": "Strømdetektivene",
+     "line": "RP.9.4.6"
+    },
+    {
+     "point": "K:build-instruments",
+     "types": [
+      "K-784"
+     ],
+     "title": "Vi lager instrumenter",
+     "line": "RP.9.4.6 RP.9.3.5"
+    }
+   ]
+  },
+  {
+   "id": "nok-nat-var",
+   "slug": "var-spirer-og-smakryp-skolestart",
+   "title": "Vår: spirer, småkryp og dyreunger",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Skolestart: Vår, spirer og småkryp | Undervisningsopplegg",
+   "metaDescription": "Vår med førskolegruppa: {L} økter over {W} uker der barna sår, fører spiredagbok, leter etter småkryp og blir kjent med dyreunger og dyrs hjem.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:plant-needs",
+     "types": [
+      "K-376"
+     ],
+     "title": "Hva trenger en plante?",
+     "line": "RP.9.4.4"
+    },
+    {
+     "point": "K:seed-journal",
+     "types": [
+      "K-702"
+     ],
+     "title": "Spiredagboka mi",
+     "line": "RP.3.4.1 RP.9.4.4 RP.9.4.9"
+    },
+    {
+     "point": "K:kita-garden",
+     "types": [
+      "K-972"
+     ],
+     "title": "Så, vanne og høste i pallekarmen",
+     "line": "RP.1.5.3 RP.9.4.4"
+    },
+    {
+     "point": "K:garden-minibeasts",
+     "types": [
+      "K-973"
+     ],
+     "title": "Småkryp: meitemark, snegl, marihøne og maur",
+     "line": "RP.1.5.4 RP.9.4.1 RP.9.4.5"
+    },
+    {
+     "point": "K:caring-for-animals",
+     "types": [
+      "K-971"
+     ],
+     "title": "Vi er forsiktige med dyrene",
+     "line": "RP.1.5.1 RP.1.5.3 RP.9.4.4"
+    },
+    {
+     "point": "K:animal-babies",
+     "types": [
+      "K-205"
+     ],
+     "title": "Dyreunger om våren",
+     "line": "RP.9.4.5"
+    },
+    {
+     "point": "K:animal-groups-homes",
+     "types": [
+      "K-204",
+      "K-209"
+     ],
+     "title": "Kjæledyr, husdyr og ville dyr",
+     "line": "RP.9.4.5"
+    },
+    {
+     "point": "K:animal-groups-homes",
+     "id": "hvor-bor-dyrene",
+     "types": [
+      "K-383"
+     ],
+     "title": "Hvor bor dyrene?",
+     "line": "RP.9.4.5"
+    },
+    {
+     "point": "K:animal-food",
+     "types": [
+      "K-691"
+     ],
+     "title": "Hva spiser dyrene?",
+     "line": "RP.9.4.5"
+    }
+   ]
+  },
+  {
+   "id": "nok-nat-ta-vare",
+   "slug": "vi-tar-vare-pa-naturen-skolestart",
+   "title": "Vi tar vare på naturen",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Skolestart: Vi tar vare på naturen | Undervisningsopplegg",
+   "metaDescription": "Miljø i førskolegruppa: {L} økter over {W} uker der barna kildesorterer og reparerer, finner ut hva naturen har laget, og ser nøye på steiner fra fjæra.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:recycling",
+     "types": [
+      "K-357",
+      "K-366"
+     ],
+     "title": "Vi kildesorterer",
+     "line": "RP.9.4.4"
+    },
+    {
+     "point": "K:repair-not-throw-away",
+     "types": [
+      "K-976"
+     ],
+     "title": "Reparere i stedet for å kaste",
+     "line": "RP.1.5.2"
+    },
+    {
+     "point": "K:good-for-tomorrow",
+     "types": [
+      "K-778"
+     ],
+     "title": "Bra for jorda i morgen",
+     "line": "RP.1.5.2 RP.9.4.4"
+    },
+    {
+     "point": "K:natural-made",
+     "types": [
+      "K-214"
+     ],
+     "title": "Laget av naturen eller av mennesker?",
+     "line": "RP.9.4.1 RP.9.4.6"
+    },
+    {
+     "point": "K:observe-rocks",
+     "types": [
+      "K-829"
+     ],
+     "title": "Vi ser nøye på steiner",
+     "line": "RP.9.4.1"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "nok-nat-host-ute",
+   "nok-nat-mat",
+   "nok-nat-kroppen",
+   "nok-nat-vinter",
+   "nok-nat-krefter",
+   "nok-nat-vann-og-bygg",
+   "nok-nat-var",
+   "nok-nat-ta-vare"
+  ]
+ }
+}

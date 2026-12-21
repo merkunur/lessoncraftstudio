@@ -1,0 +1,509 @@
+{
+ "$comment": "2. trinn, Naturfag (med mat og helse): the Norwegian year authored 2026-12-21 from the Swedish, German and English pages. See docs/daily-teaching-system/year/YEAR-ADAPT.no.science.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Norwegian page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "no2-nat-skogen",
+   "slug": "skogen-2-trinn",
+   "title": "Skogen",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Naturfag 2. trinn: Skogen | Undervisningsopplegg",
+   "metaDescription": "Naturfag 2. trinn: {L} økter over {W} uker der elevene tegner skogens etasjer, finner arter med bildenøkkel, bygger næringskjeder og ser hvordan dyr er tilpasset.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "2:habitats-adaptations",
+     "types": [
+      "G3-712"
+     ],
+     "title": "Skogens etasjer",
+     "line": "KM13810"
+    },
+    {
+     "point": "1:conifers",
+     "types": [
+      "G1-951"
+     ],
+     "title": "Gran, furu og einer",
+     "line": "KM13810 KM13809"
+    },
+    {
+     "point": "2:forest-species-hunt",
+     "types": [
+      "G2-742"
+     ],
+     "title": "Feltarbeid: Artsjakt i skogen",
+     "line": "KM13810 KM13807"
+    },
+    {
+     "point": "2:habitats-adaptations",
+     "id": "hvordan-er-dyrene-tilpasset",
+     "types": [
+      "G2-380",
+      "G2-381"
+     ],
+     "title": "Hvordan er dyrene tilpasset?",
+     "line": "KM13810"
+    },
+    {
+     "point": "1:habitats-needs",
+     "id": "hvem-bor-her-og-hva-trenger",
+     "types": [
+      "G1-406",
+      "G1-407"
+     ],
+     "title": "Hvem bor her, og hva trenger dyret?",
+     "line": "KM13810"
+    },
+    {
+     "point": "2:food-chains",
+     "types": [
+      "G2-698"
+     ],
+     "title": "Hvem spiser hvem? Næringskjeder",
+     "line": "KM13810"
+    },
+    {
+     "point": "2:schoolyard-survey",
+     "types": [
+      "G2-602"
+     ],
+     "title": "Hvor mange arter finner vi ved skolen?",
+     "line": "KM13810 KM13807"
+    }
+   ]
+  },
+  {
+   "id": "no2-nat-kroppen",
+   "slug": "kroppen-og-sykdom-2-trinn",
+   "title": "Kroppen, helse og sykdom",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Naturfag 2. trinn: Kroppen og vanlige sykdommer | Opplegg",
+   "metaDescription": "Naturfag 2. trinn: {L} økter over {W} uker om vanlige sykdommer, smitte og vaksiner, gode vaner, beskyttelse av sansene og hvem som hjelper deg.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:common-illnesses",
+     "needs": "no-science-8",
+     "title": "Forkjølet, omgangssyk eller vannkopper?",
+     "line": "KM13814"
+    },
+    {
+     "point": "2:germs-and-vaccines",
+     "types": [
+      "G2-800"
+     ],
+     "title": "Smitte og vaksiner",
+     "line": "KM13814"
+    },
+    {
+     "point": "2:healthy-habits-why",
+     "types": [
+      "G2-379"
+     ],
+     "title": "Gode vaner: Hvorfor gjør vi det?",
+     "line": "KM13814"
+    },
+    {
+     "point": "2:protect-five-senses",
+     "types": [
+      "G2-884"
+     ],
+     "title": "Ta vare på sansene",
+     "line": "KM13813"
+    },
+    {
+     "point": "2:doctor-or-dentist",
+     "types": [
+      "G2-904"
+     ],
+     "title": "Lege, legevakt, tannlege eller helsesykepleier?",
+     "line": "KM13814 KM13832"
+    },
+    {
+     "point": "2:reading-feelings-clues",
+     "types": [
+      "G2-809"
+     ],
+     "title": "Hvordan har den andre det?",
+     "line": "KM14592 KM14722"
+    }
+   ]
+  },
+  {
+   "id": "no2-nat-kjokken",
+   "slug": "fra-ravare-til-maltid-2-trinn",
+   "title": "Fra råvare til måltid",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Mat og helse 2. trinn: Fra råvare til måltid | Opplegg",
+   "metaDescription": "Mat og helse 2. trinn: {L} økter over {W} uker der elevene følger korn til brød og melk til ost, leser sesongkalender, lager suppe og sorterer avfallet.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:where-it-comes-from",
+     "types": [
+      "G3-718"
+     ],
+     "title": "Hva er i sesong? Norsk mat gjennom året",
+     "line": "KM13617"
+    },
+    {
+     "point": "3:grain-to-bread",
+     "types": [
+      "G3-716"
+     ],
+     "title": "Fra korn til brød",
+     "line": "KM13617"
+    },
+    {
+     "point": "2:milk-to-cheese",
+     "needs": "no-science-9",
+     "title": "Fra ku til melk, ost og brunost",
+     "line": "KM13617"
+    },
+    {
+     "point": "2:vegetable-soup",
+     "needs": "no-science-10",
+     "title": "Vi lager grønnsakssuppe",
+     "line": "KM13619 KM13616 KM13621"
+    },
+    {
+     "point": "2:plant-parts",
+     "types": [
+      "G2-363"
+     ],
+     "title": "Hvilke deler av planten spiser vi?",
+     "line": "KM13617 KM13623"
+    },
+    {
+     "point": "2:avoid-waste",
+     "types": [
+      "G2-693"
+     ],
+     "title": "Mindre søppel i matpausen",
+     "line": "KM13618 KM13815"
+    },
+    {
+     "point": "2:materials",
+     "types": [
+      "G2-348"
+     ],
+     "title": "Kildesortering: Finn den som ikke passer",
+     "line": "KM13618 KM13809"
+    }
+   ]
+  },
+  {
+   "id": "no2-nat-vann-luft",
+   "slug": "vann-is-og-luft-2-trinn",
+   "title": "Vann, is og luft",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Naturfag 2. trinn: Vann, is og luft | Undervisningsopplegg",
+   "metaDescription": "Naturfag 2. trinn: {L} økter over {W} uker der elevene undersøker is, vann og damp, filtrerer vann, løser stoffer og finner ut at luft tar plass.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "3:changes-of-state",
+     "types": [
+      "G3-719"
+     ],
+     "title": "Is, vann og vanndamp",
+     "line": "KM13809"
+    },
+    {
+     "point": "2:melt-freeze-back",
+     "types": [
+      "G2-596"
+     ],
+     "title": "Smelte og fryse tilbake",
+     "line": "KM13809 KM13807"
+    },
+    {
+     "point": "2:evaporation-diary",
+     "types": [
+      "G2-744"
+     ],
+     "title": "Hvor blir vannet av?",
+     "line": "KM13812 KM13807"
+    },
+    {
+     "point": "2:filter-water",
+     "types": [
+      "G2-745"
+     ],
+     "title": "Vi renser vann",
+     "line": "KM13806 KM13808"
+    },
+    {
+     "point": "2:dissolving",
+     "types": [
+      "G2-691"
+     ],
+     "title": "Hva løser seg i vann?",
+     "line": "KM13809 KM13806"
+    },
+    {
+     "point": "2:air-takes-space",
+     "types": [
+      "G2-682"
+     ],
+     "title": "Luft er ikke ingenting",
+     "line": "KM13809 KM13806"
+    },
+    {
+     "point": "1:puddle-to-ocean",
+     "types": [
+      "G1-899"
+     ],
+     "title": "Fra dam til hav",
+     "line": "KM14719 KM13810"
+    }
+   ]
+  },
+  {
+   "id": "no2-nat-himmel-aar",
+   "slug": "himmelen-og-aaret-2-trinn",
+   "title": "Himmelen og året",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Naturfag 2. trinn: Årstider, himmel og værtegn | Opplegg",
+   "metaDescription": "Naturfag 2. trinn: {L} økter over {W} uker om dag og natt, mørketid og midnattssol, åtte samiske årstider, primstaven, månen, temperatur og værtegn.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "2:day-and-night",
+     "types": [
+      "G2-368"
+     ],
+     "title": "Hvorfor har vi dag og natt?",
+     "line": "KM13812"
+    },
+    {
+     "point": "2:polar-night-midnight-sun",
+     "needs": "no-science-11",
+     "title": "Mørketid og midnattssol",
+     "line": "KM13812 KM13811"
+    },
+    {
+     "point": "2:eight-sami-seasons",
+     "needs": "no-science-12",
+     "title": "Åtte årstider: det samiske året",
+     "line": "KM13811 KM14728"
+    },
+    {
+     "point": "2:primstav",
+     "needs": "no-science-13",
+     "title": "Primstaven: sommerside og vinterside",
+     "line": "KM13811 KM14720"
+    },
+    {
+     "point": "2:moon-phases",
+     "types": [
+      "G2-367"
+     ],
+     "title": "Månen forandrer seg",
+     "line": "KM13812"
+    },
+    {
+     "point": "2:thermometer-celsius",
+     "types": [
+      "G2-902"
+     ],
+     "title": "Vi leser av termometeret",
+     "line": "KM13812"
+    },
+    {
+     "point": "2:weather-signs",
+     "needs": "no-science-14",
+     "title": "Værtegn: Stemmer det?",
+     "line": "KM13812 KM13807"
+    }
+   ]
+  },
+  {
+   "id": "no2-nat-teknologi",
+   "slug": "teknologi-og-bygging-2-trinn",
+   "title": "Teknologi og bygging",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Naturfag 2. trinn: Teknologi og bygging | Opplegg",
+   "metaDescription": "Naturfag 2. trinn: {L} økter over {W} uker der elevene tester materialer, bygger tårn og biler, finner enkle maskiner og bygger noe nytt av noe gammelt.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "2:describe-materials",
+     "types": [
+      "G2-584"
+     ],
+     "title": "Vi beskriver materialer",
+     "line": "KM13809"
+    },
+    {
+     "point": "2:best-material",
+     "types": [
+      "G2-585"
+     ],
+     "title": "Hvilket stoff holder deg tørr?",
+     "line": "KM13809 KM13806 KM13808"
+    },
+    {
+     "point": "2:tool-safety",
+     "types": [
+      "G2-699"
+     ],
+     "title": "Trygg med verktøy",
+     "line": "KM13808"
+    },
+    {
+     "point": "2:simple-machines",
+     "types": [
+      "G2-746"
+     ],
+     "title": "Enkle maskiner: vektstang, hjul og skråplan",
+     "line": "KM13808 KM13809"
+    },
+    {
+     "point": "2:rolling-vehicles",
+     "types": [
+      "G2-701"
+     ],
+     "title": "Vi bygger en bil som ruller",
+     "line": "KM13808 KM13807"
+    },
+    {
+     "point": "2:stable-tower",
+     "types": [
+      "G2-700"
+     ],
+     "title": "Tårnet som blir stående",
+     "line": "KM13808 KM13807"
+    },
+    {
+     "point": "2:take-apart-build",
+     "types": [
+      "G2-586"
+     ],
+     "title": "Ta fra hverandre og bygg nytt",
+     "line": "KM13808 KM13815"
+    },
+    {
+     "point": "2:save-water-energy",
+     "types": [
+      "G2-694"
+     ],
+     "title": "Spare strøm og vann",
+     "line": "KM13815 KM14723"
+    }
+   ]
+  },
+  {
+   "id": "no2-nat-var",
+   "slug": "spirer-insekter-og-fjaera-2-trinn",
+   "title": "Spirer, insekter og fjæra",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Naturfag 2. trinn: Spirer, insekter og fjæra | Opplegg",
+   "metaDescription": "Naturfag 2. trinn: {L} økter over {W} uker der elevene dyrker karse, følger frø og sommerfugler, fanger småkryp med håv og utforsker livet i fjæra.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "2:plant-parts",
+     "id": "plantedelene-og-jobben-deres",
+     "types": [
+      "G2-364"
+     ],
+     "title": "Plantedelene og jobben deres",
+     "line": "KM13810"
+    },
+    {
+     "point": "2:plants-light-water",
+     "types": [
+      "G2-903"
+     ],
+     "title": "Karseforsøket: Trenger planter lys og vann?",
+     "line": "KM13806 KM13807"
+    },
+    {
+     "point": "2:seeds-on-the-move",
+     "types": [
+      "G2-600"
+     ],
+     "title": "Frø på reise",
+     "line": "KM13810"
+    },
+    {
+     "point": "2:be-a-pollinator",
+     "types": [
+      "G2-601"
+     ],
+     "title": "Humla og blomsten: pollinering",
+     "line": "KM13810"
+    },
+    {
+     "point": "2:life-cycles",
+     "types": [
+      "G2-365",
+      "G2-366"
+     ],
+     "title": "Sommerfuglens liv",
+     "line": "KM13811 KM13810"
+    },
+    {
+     "point": "1:life-cycles",
+     "id": "fra-egg-til-frosk",
+     "types": [
+      "G1-389",
+      "G1-390"
+     ],
+     "title": "Fra egg til frosk",
+     "line": "KM13811 KM13810"
+    },
+    {
+     "point": "2:small-animals-in-the-grass",
+     "types": [
+      "G2-743"
+     ],
+     "title": "Småkryp i graset: håv og lupe",
+     "line": "KM13810 KM13807"
+    },
+    {
+     "point": "2:meadow-plants",
+     "types": [
+      "G2-696"
+     ],
+     "title": "Planter i enga",
+     "line": "KM13810"
+    },
+    {
+     "point": "2:rocky-shore",
+     "needs": "no-science-15",
+     "title": "Livet i fjæra",
+     "line": "KM13810 KM13807"
+    },
+    {
+     "point": "2:sink-float",
+     "types": [
+      "G2-382",
+      "G2-383"
+     ],
+     "title": "Leirbåten: Fasong hjelper",
+     "line": "KM13808 KM13809"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "2": [
+   "no2-nat-skogen",
+   "no2-nat-kroppen",
+   "no2-nat-kjokken",
+   "no2-nat-vann-luft",
+   "no2-nat-himmel-aar",
+   "no2-nat-teknologi",
+   "no2-nat-var"
+  ]
+ }
+}

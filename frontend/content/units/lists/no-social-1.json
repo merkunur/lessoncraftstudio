@@ -1,0 +1,487 @@
+{
+ "$comment": "1. trinn, Samfunnsfag og KRLE: the Norwegian year authored 2026-12-21 from the Swedish, German and English pages. See docs/daily-teaching-system/year/YEAR-ADAPT.no.social.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Norwegian page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "no1-sam-klassen",
+   "slug": "klassen-var-1-trinn",
+   "title": "Klassen vår",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Samfunnsfag 1. trinn: Klassen vår og regler | Opplegg",
+   "metaDescription": "Samfunnsfag 1. trinn: {L} økter over {W} uker der elevene lager klasseregler, stemmer i klassemøtet, øver på vennskap og ser at vi lærer på ulike måter.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:class-rules",
+     "types": [
+      "K-712"
+     ],
+     "title": "Klassereglene våre",
+     "line": "KM14725 KM14722"
+    },
+    {
+     "point": "1:rules-in-places",
+     "types": [
+      "G1-653"
+     ],
+     "title": "Regler på ulike steder",
+     "line": "KM14721"
+    },
+    {
+     "point": "1:make-friends-solve-conflicts",
+     "types": [
+      "G1-836"
+     ],
+     "title": "Å få venner og bli venner igjen",
+     "line": "KM14722"
+    },
+    {
+     "point": "1:teasing-or-bullying",
+     "types": [
+      "G1-838"
+     ],
+     "title": "Lek, erting eller mobbing?",
+     "line": "KM14722 KM14727"
+    },
+    {
+     "point": "1:different-ways-to-learn",
+     "types": [
+      "G1-837"
+     ],
+     "title": "Vi lærer på ulike måter",
+     "line": "KM14721 KM14595"
+    },
+    {
+     "point": "1:class-meeting",
+     "types": [
+      "G1-773"
+     ],
+     "title": "Klassemøte: forslag og avstemning",
+     "line": "KM14725"
+    }
+   ]
+  },
+  {
+   "id": "no1-sam-skoleveien",
+   "slug": "trygg-pa-skoleveien-1-trinn",
+   "title": "Trygg på skoleveien",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Trafikk 1. trinn: Trygg på skoleveien | Undervisningsopplegg",
+   "metaDescription": "Trafikk og samfunnsfag 1. trinn: {L} økter over {W} uker om trafikkskilt, trygge steder å krysse, kart over skoleveien, refleks og hvem du kan ringe.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:road-safety",
+     "id": "hvor-er-det-trygt-a-krysse",
+     "types": [
+      "G1-767"
+     ],
+     "title": "Hvor er det trygt å krysse?",
+     "line": "KRO01-05 (2. trinn, trygg ferdsel i trafikken) KM14719"
+    },
+    {
+     "point": "1:road-signs",
+     "types": [
+      "G1-384"
+     ],
+     "title": "Trafikkskilt på skoleveien",
+     "line": "KRO01-05 (2. trinn, trygg ferdsel i trafikken) KM14718"
+    },
+    {
+     "point": "1:my-way-to-school-map",
+     "types": [
+      "G1-777"
+     ],
+     "title": "Skoleveien min: et kart",
+     "line": "KM14718 KM14719 KRO01-05 (2. trinn, trygg ferdsel i trafikken)"
+    },
+    {
+     "point": "1:be-seen-in-the-dark",
+     "types": [
+      "G1-758"
+     ],
+     "title": "Refleks: Blir du sett i mørket?",
+     "line": "KRO01-05 (2. trinn, trygg ferdsel i trafikken)"
+    },
+    {
+     "point": "1:grown-ups-phone-number",
+     "types": [
+      "G1-950"
+     ],
+     "title": "Nødkortet mitt",
+     "line": "KM14678"
+    }
+   ]
+  },
+  {
+   "id": "no1-sam-familien",
+   "slug": "familien-min-for-og-na-1-trinn",
+   "title": "Familien min før og nå",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Samfunnsfag 1. trinn: Familien min før og nå | Opplegg",
+   "metaDescription": "Samfunnsfag 1. trinn: {L} økter over {W} uker der elevene ordner generasjoner, tegner familien, lager tidslinje og intervjuer en voksen om barndommen.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "1:family-generations",
+     "types": [
+      "G1-385",
+      "G1-386"
+     ],
+     "title": "Barn, foreldre og besteforeldre",
+     "line": "KM14728 KM14720"
+    },
+    {
+     "point": "1:family-generations",
+     "id": "familien-min-slik-den-er",
+     "types": [
+      "G1-387"
+     ],
+     "title": "Familien min, slik den er",
+     "line": "KM14728 KM14594"
+    },
+    {
+     "point": "1:my-timeline",
+     "types": [
+      "G1-756"
+     ],
+     "title": "Tidslinja mi: fra baby til i dag",
+     "line": "KM14720"
+    },
+    {
+     "point": "1:ask-someone-older",
+     "types": [
+      "G1-657"
+     ],
+     "title": "Vi intervjuer en voksen om barndommen",
+     "line": "KM14720 KM14717"
+    },
+    {
+     "point": "1:school-play-long-ago",
+     "types": [
+      "G1-658"
+     ],
+     "title": "Skole og lek før og nå",
+     "line": "KM14720"
+    },
+    {
+     "point": "1:old-postcard-clues",
+     "types": [
+      "G1-656"
+     ],
+     "title": "Hva forteller et gammelt postkort?",
+     "line": "KM14718 KM14720"
+    }
+   ]
+  },
+  {
+   "id": "no1-sam-kropp-og-folelser",
+   "slug": "folelser-kropp-og-grenser-1-trinn",
+   "title": "Følelser, kropp og grenser",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Samfunnsfag 1. trinn: Følelser, kropp og grenser | Opplegg",
+   "metaDescription": "Samfunnsfag 1. trinn: {L} økter over {W} uker der elevene setter ord på følelser, kan navn på hele kroppen, sier nei og vet hvem de kan snakke med.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:meet-tell-share-feelings",
+     "types": [
+      "G1-969"
+     ],
+     "title": "Hvordan har jeg det i dag?",
+     "line": "KM14727 KM14592"
+    },
+    {
+     "point": "1:big-feelings-and-stress",
+     "types": [
+      "G1-835"
+     ],
+     "title": "Store følelser i magen",
+     "line": "KM14727 KM13832"
+    },
+    {
+     "point": "1:my-body-belongs-to-me",
+     "types": [
+      "G1-953"
+     ],
+     "title": "Kroppen min er min: ord for hele kroppen",
+     "line": "KM14727"
+    },
+    {
+     "point": "1:say-no-go-tell",
+     "types": [
+      "G1-651"
+     ],
+     "title": "Si nei, gå, si fra",
+     "line": "KM14727 KM14724"
+    },
+    {
+     "point": "1:online-feels-wrong-get-help",
+     "types": [
+      "G1-896"
+     ],
+     "title": "Noe på nettet kjennes feil",
+     "line": "KM14726"
+    },
+    {
+     "point": "1:media-in-my-day",
+     "types": [
+      "G1-958"
+     ],
+     "title": "Skjerm, bok og lydbok i løpet av dagen",
+     "line": "KM14726"
+    }
+   ]
+  },
+  {
+   "id": "no1-sam-samisk-uke",
+   "slug": "samefolkets-dag-og-mangfold-1-trinn",
+   "title": "Samefolkets dag og mangfold",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Samefolkets dag 6. februar, 1. trinn | Undervisningsopplegg",
+   "metaDescription": "Samefolkets dag på 1. trinn: {L} økter over {W} uker der elevene hilser og teller på samisk, møter samiske barn i dag og ser på språk og familier i klassen.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:sami-greetings-and-numbers",
+     "needs": "no-social-10",
+     "title": "Hils og tell på samisk",
+     "line": "KM14728"
+    },
+    {
+     "point": "1:sami-children-today",
+     "needs": "no-social-11",
+     "title": "Fire samiske barn i dag",
+     "line": "KM14728"
+    },
+    {
+     "point": "1:ask-someone-older",
+     "id": "spor-en-i-familien-hvilke-sprak",
+     "types": [
+      "G1-774"
+     ],
+     "title": "Spør en i familien: Hvilke språk snakker vi?",
+     "line": "KM14728 KM14717"
+    },
+    {
+     "point": "1:how-families-meet-needs",
+     "types": [
+      "G1-846"
+     ],
+     "title": "Familier gjør det på ulike måter",
+     "line": "KM14728 KM14594 KM14721"
+    }
+   ]
+  },
+  {
+   "id": "no1-sam-stedet",
+   "slug": "stedet-der-vi-bor-og-17-mai-1-trinn",
+   "title": "Stedet der vi bor og 17. mai",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Samfunnsfag 1. trinn: Nærmiljøet og 17. mai | Opplegg",
+   "metaDescription": "Samfunnsfag 1. trinn: {L} økter over {W} uker der elevene leser kart, går oppdagelsestur, kjenner igjen yrker og finner ut hva vi feirer 17. mai.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "1:map-key",
+     "types": [
+      "G1-379"
+     ],
+     "title": "Kart og tegnforklaring",
+     "line": "KM14718"
+    },
+    {
+     "point": "1:map-key",
+     "id": "skattejakt-folg-veien-pa-kartet",
+     "types": [
+      "G1-528",
+      "G1-529"
+     ],
+     "title": "Skattejakt: Følg veien på kartet",
+     "line": "KM14718"
+    },
+    {
+     "point": "1:explore-the-neighbourhood",
+     "types": [
+      "G1-778"
+     ],
+     "title": "Oppdagelsestur i nærmiljøet",
+     "line": "KM14719 KM14717"
+    },
+    {
+     "point": "1:our-town-places",
+     "types": [
+      "G1-959"
+     ],
+     "title": "Steder der vi bor",
+     "line": "KM14719"
+    },
+    {
+     "point": "K:community-helpers",
+     "id": "yrker-der-vi-bor",
+     "types": [
+      "G2-687"
+     ],
+     "title": "Yrker der vi bor",
+     "line": "KM14719 KM14718"
+    },
+    {
+     "point": "1:caring-for-places",
+     "types": [
+      "G1-661"
+     ],
+     "title": "Vi tar vare på stedet vårt",
+     "line": "KM14723 KM13815"
+    },
+    {
+     "point": "1:why-17-may",
+     "needs": "no-social-12",
+     "title": "17. mai: Hva er det vi feirer?",
+     "line": "KM14719 KM14721"
+    },
+    {
+     "point": "1:symbols-of-norway",
+     "needs": "no-social-13",
+     "title": "Flagget, kongen og riksvåpenet",
+     "line": "KM14719"
+    }
+   ]
+  },
+  {
+   "id": "no1-krle-hoytider",
+   "slug": "hoytider-gjennom-aret-krle-1-trinn",
+   "title": "Høytider gjennom året",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "KRLE 1. trinn: Høytider, advent og jul | Opplegg",
+   "metaDescription": "KRLE 1. trinn: {L} økter over {W} uker der elevene legger høytidene på årshjulet, hører julefortellingen og sammenligner hvordan ulike familier feirer.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:festivals-of-the-year",
+     "types": [
+      "G1-766"
+     ],
+     "title": "Høytidene på årshjulet",
+     "line": "KM14587 KM14596"
+    },
+    {
+     "point": "1:advent-lucia-christmas",
+     "types": [
+      "G1-775"
+     ],
+     "title": "Advent, lucia og jul",
+     "line": "KM14587"
+    },
+    {
+     "point": "1:christmas-story",
+     "types": [
+      "G1-776"
+     ],
+     "title": "Julefortellingen",
+     "line": "KM14597"
+    },
+    {
+     "point": "1:family-celebrations-traditions",
+     "types": [
+      "G2-910"
+     ],
+     "title": "To familier feirer: id og jul",
+     "line": "KM14587 KM14594"
+    }
+   ]
+  },
+  {
+   "id": "no1-krle-undre-seg",
+   "slug": "vi-undrer-oss-krle-1-trinn",
+   "title": "Vi undrer oss sammen",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "KRLE 1. trinn: Undring, venner og rett og galt | Opplegg",
+   "metaDescription": "KRLE 1. trinn: {L} økter over {W} uker der elevene har filosofisk samtale, tenker over rett og galt, setter seg inn i andres følelser og lærer om familier.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:philosophical-circle",
+     "needs": "no-social-14",
+     "title": "Samtalesirkelen: Hva er en venn?",
+     "line": "KM14590 KM14592"
+    },
+    {
+     "point": "1:what-is-right",
+     "needs": "no-social-15",
+     "title": "Hva er rett å gjøre?",
+     "line": "KM14591 KM14592"
+    },
+    {
+     "point": "1:good-citizen",
+     "types": [
+      "G1-654"
+     ],
+     "title": "Ærlig, hjelpsom og rettferdig",
+     "line": "KM14591 KM14722"
+    },
+    {
+     "point": "1:how-the-world-began",
+     "needs": "no-social-16",
+     "title": "Hvordan ble verden til? Mange svar",
+     "line": "KM14598 KM14590 KM14597"
+    }
+   ]
+  },
+  {
+   "id": "no1-krle-fortellinger",
+   "slug": "fortellinger-fra-religionene-krle-1-trinn",
+   "title": "Fortellinger fra religionene",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "KRLE 1. trinn: Fortellinger fra religionene | Opplegg",
+   "metaDescription": "KRLE 1. trinn: {L} økter over {W} uker med fortellinger fra jødedom, kristendom, islam og buddhisme som elevene ordner, gjenforteller og samtaler om.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:noah-story",
+     "needs": "no-social-17",
+     "title": "Noa og arken",
+     "line": "KM14597 KM14598"
+    },
+    {
+     "point": "1:lost-sheep",
+     "needs": "no-social-18",
+     "title": "Sauen som ble borte",
+     "line": "KM14597"
+    },
+    {
+     "point": "1:the-crying-camel",
+     "needs": "no-social-19",
+     "title": "Muhammad og kamelen som gråt",
+     "line": "KM14598"
+    },
+    {
+     "point": "1:siddhartha-and-the-swan",
+     "needs": "no-social-20",
+     "title": "Siddharta og svanen",
+     "line": "KM14598"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "no1-sam-klassen",
+   "no1-sam-skoleveien",
+   "no1-sam-familien",
+   "no1-sam-kropp-og-folelser",
+   "no1-sam-samisk-uke",
+   "no1-sam-stedet",
+   "no1-krle-hoytider",
+   "no1-krle-undre-seg",
+   "no1-krle-fortellinger"
+  ]
+ }
+}

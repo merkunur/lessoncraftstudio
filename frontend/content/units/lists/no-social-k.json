@@ -1,0 +1,507 @@
+{
+ "$comment": "Barnehagens siste år, Samfunnsfag og KRLE: the Norwegian year authored 2026-12-21 from the Swedish, German and English pages. See docs/daily-teaching-system/year/YEAR-ADAPT.no.social.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Norwegian page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "nok-sam-gruppa",
+   "slug": "vi-er-en-gruppe-skolestart",
+   "title": "Vi er en gruppe: følelser og vennskap",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Skolestart: Følelser og vennskap | Undervisningsopplegg",
+   "metaDescription": "Følelser og vennskap i førskolegruppa: {L} økter over {W} uker der barna setter ord på følelser, lager gruppas regler, deler og blir kjent med nye venner.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:me-and-a-friend",
+     "types": [
+      "K-750",
+      "K-887"
+     ],
+     "title": "Dette er meg og vennen min",
+     "line": "RP.9.6.5"
+    },
+    {
+     "point": "K:feelings",
+     "types": [
+      "K-334",
+      "K-332"
+     ],
+     "title": "Hvordan har jeg det?",
+     "line": "RP.1.6.1 RP.9.2.5"
+    },
+    {
+     "point": "K:calm-down",
+     "types": [
+      "K-708"
+     ],
+     "title": "Når følelsene blir store",
+     "line": "RP.1.6.1"
+    },
+    {
+     "point": "K:kita-group-rules",
+     "types": [
+      "K-960"
+     ],
+     "title": "Reglene i gruppa vår",
+     "line": "RP.3.3.1 RP.9.6.3 RP.9.7.1"
+    },
+    {
+     "point": "K:take-turns-share",
+     "types": [
+      "K-713"
+     ],
+     "title": "Bytte på og dele",
+     "line": "RP.3.3.1 RP.3.5.1 RP.9.6.3"
+    },
+    {
+     "point": "K:kind-words",
+     "types": [
+      "K-709"
+     ],
+     "title": "Snille ord og snille hender",
+     "line": "RP.9.1.2 RP.9.6.3 RP.1.1.2"
+    },
+    {
+     "point": "K:making-a-new-friend",
+     "types": [
+      "K-807"
+     ],
+     "title": "Å bli kjent med en ny venn",
+     "line": "RP.9.1.2"
+    },
+    {
+     "point": "K:everyone-learns-their-way",
+     "types": [
+      "K-852"
+     ],
+     "title": "Vi lærer på hver vår måte",
+     "line": "RP.9.6.5 RP.9.7.2"
+    }
+   ]
+  },
+  {
+   "id": "nok-sam-familie",
+   "slug": "familien-min-for-og-na-skolestart",
+   "title": "Familien min og livet før",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Skolestart: Familien min og livet før | Opplegg",
+   "metaDescription": "Familien i førskolegruppa: {L} økter over {W} uker om hvem som hører til, ulike familier og tradisjoner, og hvordan det var her da besteforeldrene var små.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:family",
+     "types": [
+      "K-370",
+      "K-375"
+     ],
+     "title": "Hvem er med i familien min?",
+     "line": "RP.9.1.3 RP.9.7.5"
+    },
+    {
+     "point": "K:many-kinds-of-families",
+     "types": [
+      "K-714"
+     ],
+     "title": "Familier er forskjellige",
+     "line": "RP.1.3.1 RP.9.6.4 RP.9.7.5"
+    },
+    {
+     "point": "K:family-traditions",
+     "types": [
+      "K-978"
+     ],
+     "title": "Det gjør vi i familien vår",
+     "line": "RP.1.3.1 RP.9.6.6 RP.9.7.5"
+    },
+    {
+     "point": "K:long-ago-today",
+     "types": [
+      "K-716"
+     ],
+     "title": "Før og nå",
+     "line": "RP.9.7.4 RP.9.7.8"
+    },
+    {
+     "point": "K:our-place-long-ago",
+     "needs": "no-social-1",
+     "title": "Stedet vårt da besteforeldrene var små",
+     "line": "RP.9.7.4 RP.9.7.9"
+    }
+   ]
+  },
+  {
+   "id": "nok-sam-hoytider",
+   "slug": "hoytider-og-store-sporsmal-skolestart",
+   "title": "Høytider og store spørsmål",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Skolestart: Høytider og store spørsmål | Opplegg",
+   "metaDescription": "Høytider og undring i førskolegruppa: {L} økter over {W} uker der barna møter høytider i ulike religioner, ser hellige bygg og filosoferer sammen.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:festivals-of-the-world",
+     "types": [
+      "K-965"
+     ],
+     "title": "Høytider i familiene våre",
+     "line": "RP.9.6.1 RP.9.6.6 RP.9.7.5 RP.1.3.1"
+    },
+    {
+     "point": "K:special-places-of-faith",
+     "types": [
+      "K-780"
+     ],
+     "title": "Kirke, moské, synagoge og tempel",
+     "line": "RP.9.6.1 RP.9.6.7"
+    },
+    {
+     "point": "K:big-questions",
+     "types": [
+      "K-785"
+     ],
+     "title": "Store spørsmål: Hva tenker du?",
+     "line": "RP.9.6.2 RP.9.6.8 RP.3.3.2"
+    },
+    {
+     "point": "K:many-answers-to-big-questions",
+     "types": [
+      "K-790"
+     ],
+     "title": "Ett spørsmål, mange svar",
+     "line": "RP.9.6.1 RP.9.6.2 RP.9.6.4 RP.9.6.8"
+    },
+    {
+     "point": "K:helping-others",
+     "types": [
+      "K-786"
+     ],
+     "title": "Å hjelpe: Hvem trenger hva?",
+     "line": "RP.1.5.1 RP.1.5.3"
+    }
+   ]
+  },
+  {
+   "id": "nok-sam-medvirkning",
+   "slug": "rettferdig-og-med-pa-a-bestemme-skolestart",
+   "title": "Rettferdig, og med på å bestemme",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Skolestart: Barns rettigheter og medvirkning | Opplegg",
+   "metaDescription": "Medvirkning i førskolegruppa: {L} økter over {W} uker der barna lærer om rettigheter, sier hva som er rettferdig, holder barnemøte og løser en krangel.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:rights-of-every-child",
+     "types": [
+      "K-751"
+     ],
+     "title": "Alle barn har rettigheter",
+     "line": "RP.9.7.10 RP.1.2.2"
+    },
+    {
+     "point": "K:fair-for-everyone",
+     "types": [
+      "K-721"
+     ],
+     "title": "Hva er rettferdig?",
+     "line": "RP.3.3.3 RP.9.6.3 RP.1.4.1"
+    },
+    {
+     "point": "K:children-conference",
+     "types": [
+      "K-966"
+     ],
+     "title": "Barnemøte: Vi stemmer",
+     "line": "RP.1.2.2 RP.9.7.1 RP.9.7.10 RP.3.6.1 RP.1.2.1 RP.3.3.2"
+    },
+    {
+     "point": "K:solve-it-in-six-steps",
+     "types": [
+      "K-900"
+     ],
+     "title": "Vi løser en krangel",
+     "line": "RP.3.3.3 RP.9.7.10"
+    },
+    {
+     "point": "K:space-bubble",
+     "types": [
+      "K-710"
+     ],
+     "title": "Jeg spør først: kroppen min bestemmer jeg over",
+     "line": "RP.9.2.6 RP.9.2.8"
+    },
+    {
+     "point": "K:wants-needs",
+     "types": [
+      "K-212"
+     ],
+     "title": "Trenger jeg det, eller ønsker jeg meg det?",
+     "line": "RP.3.5.1 RP.9.6.3"
+    }
+   ]
+  },
+  {
+   "id": "nok-sam-mange-folk",
+   "slug": "samisk-uke-og-mange-folk-skolestart",
+   "title": "Samisk uke og mange folk i Norge",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Skolestart: Samefolkets dag og mangfold i Norge | Opplegg",
+   "metaDescription": "Samefolkets dag 6. februar i førskolegruppa: {L} økter over {W} uker om samisk flagg, språk og hverdag, nasjonale minoriteter og sanger på mange språk.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:sami-national-day",
+     "needs": "no-social-2",
+     "title": "6. februar: Samefolkets dag",
+     "line": "RP.9.7.6 RP.1.3.2"
+    },
+    {
+     "point": "K:sami-everyday-life",
+     "needs": "no-social-3",
+     "title": "Hei på samisk: barn i Sápmi i dag",
+     "line": "RP.9.7.6 RP.1.3.2 RP.9.1.9"
+    },
+    {
+     "point": "K:national-minorities",
+     "needs": "no-social-4",
+     "title": "Mange folk i Norge",
+     "line": "RP.9.7.7 RP.9.6.7"
+    },
+    {
+     "point": "K:songs-from-around-the-world",
+     "types": [
+      "K-791"
+     ],
+     "title": "Sanger fra hele verden: sangkortet vårt",
+     "line": "RP.9.1.6 RP.9.1.9"
+    }
+   ]
+  },
+  {
+   "id": "nok-sam-trygg",
+   "slug": "trygg-ute-hjemme-og-pa-nett-skolestart",
+   "title": "Trygg ute, hjemme og på nett",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Skolestart: Trygg i trafikken og hjemme | Opplegg",
+   "metaDescription": "Trygghet i førskolegruppa: {L} økter over {W} uker om å krysse veien, bilbelte og hjelm, nødnumrene 110, 112 og 113, trygge voksne og skjermbruk.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:road-safety",
+     "types": [
+      "K-369",
+      "K-374"
+     ],
+     "title": "Stopp, se og lytt: Vi krysser veien",
+     "line": "RP.9.7.3"
+    },
+    {
+     "point": "K:safety-gear",
+     "types": [
+      "K-803"
+     ],
+     "title": "Belte, barnesete og hjelm",
+     "line": "RP.9.7.3"
+    },
+    {
+     "point": "K:safe-places-to-play",
+     "types": [
+      "K-804"
+     ],
+     "title": "Hvor er det trygt å leke?",
+     "line": "RP.9.7.3"
+    },
+    {
+     "point": "K:emergency-numbers",
+     "needs": "no-social-5",
+     "title": "110, 112 og 113: Vi ringer etter hjelp",
+     "line": "RP.9.7.9 RP.9.7.3"
+    },
+    {
+     "point": "K:my-home-address",
+     "types": [
+      "K-983"
+     ],
+     "title": "Adressen min kan jeg",
+     "line": "RP.9.7.3"
+    },
+    {
+     "point": "K:trusted-adults",
+     "types": [
+      "K-707"
+     ],
+     "title": "Trygge voksne",
+     "line": "RP.3.1.1 RP.9.2.6"
+    },
+    {
+     "point": "K:bullying-say-stop-help-tell",
+     "types": [
+      "K-808"
+     ],
+     "title": "Stopp! Hjelp og si ifra",
+     "line": "RP.3.3.3"
+    },
+    {
+     "point": "K:screen-feels-bad-get-help",
+     "types": [
+      "K-854"
+     ],
+     "title": "Noe ekkelt på skjermen? Vis en voksen",
+     "line": "RP.8.2.1"
+    }
+   ]
+  },
+  {
+   "id": "nok-sam-stedet-vart",
+   "slug": "stedet-vart-og-17-mai-skolestart",
+   "title": "Stedet vårt og 17. mai",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Skolestart: Nærmiljøet og 17. mai | Undervisningsopplegg",
+   "metaDescription": "Nærmiljøet i førskolegruppa: {L} økter over {W} uker om yrker, kart, by og bygd, reiser, land og hav, og hva vi feirer og ser i barnetoget 17. mai.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:community-helpers",
+     "types": [
+      "K-213"
+     ],
+     "title": "Hvem jobber der vi bor?",
+     "line": "RP.9.7.8 RP.9.7.9"
+    },
+    {
+     "point": "K:birds-eye-view",
+     "types": [
+      "K-377"
+     ],
+     "title": "Ting sett ovenfra",
+     "line": "RP.9.7.3 RP.9.5.8"
+    },
+    {
+     "point": "K:neighborhood-map",
+     "types": [
+      "K-723"
+     ],
+     "title": "Et kart over nabolaget",
+     "line": "RP.9.7.3 RP.9.7.8"
+    },
+    {
+     "point": "K:town-and-country",
+     "types": [
+      "K-777"
+     ],
+     "title": "By eller bygd?",
+     "line": "RP.9.7.3 RP.9.7.8"
+    },
+    {
+     "point": "K:transport-flying",
+     "types": [
+      "K-210"
+     ],
+     "title": "På land, på vann og i lufta",
+     "line": "RP.9.7.8"
+    },
+    {
+     "point": "K:land-and-water",
+     "types": [
+      "K-980"
+     ],
+     "title": "Land og hav på globusen",
+     "line": "RP.9.7.8"
+    },
+    {
+     "point": "K:pretend-bakery",
+     "types": [
+      "K-888"
+     ],
+     "title": "Vi leker bakeri",
+     "line": "RP.9.1.2"
+    },
+    {
+     "point": "K:constitution-day",
+     "needs": "no-social-6",
+     "title": "17. mai: Vi går i barnetog",
+     "line": "RP.9.7.4 RP.9.7.9 RP.9.7.5"
+    }
+   ]
+  },
+  {
+   "id": "nok-sam-skolestart",
+   "slug": "snart-skolebarn-skolestart",
+   "title": "Snart skolebarn",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Snart skolebarn: Overgang fra barnehage til skole | Opplegg",
+   "metaDescription": "Overgangen fra barnehage til skole: {L} økter over {W} uker om skoledagen, SFO, skoleveien, det barna kan og gleder seg til, og et godt farvel.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:school-day-and-sfo",
+     "needs": "no-social-7",
+     "title": "Hva skjer på skolen, og hva skjer på SFO?",
+     "line": "RP.6.3.4 RP.6.3.1"
+    },
+    {
+     "point": "K:places-on-the-school-map",
+     "types": [
+      "K-812"
+     ],
+     "title": "Rommene på skolen",
+     "line": "RP.6.3.4 RP.9.7.3"
+    },
+    {
+     "point": "K:school-helpers",
+     "types": [
+      "K-725"
+     ],
+     "title": "Hvem møter jeg på skolen?",
+     "line": "RP.6.3.4 RP.9.7.9"
+    },
+    {
+     "point": "K:school-way-practice",
+     "types": [
+      "K-977"
+     ],
+     "title": "Vi øver på skoleveien",
+     "line": "RP.6.3.2 RP.9.7.3 RP.6.3.4"
+    },
+    {
+     "point": "K:i-can",
+     "types": [
+      "K-705"
+     ],
+     "title": "Dette kan jeg!",
+     "line": "RP.1.1.1 RP.9.2.5 RP.6.3.3"
+    },
+    {
+     "point": "K:looking-forward-to-school",
+     "needs": "no-social-8",
+     "title": "Jeg gleder meg, og jeg lurer på",
+     "line": "RP.6.3.1 RP.6.3.3 RP.9.1.1"
+    },
+    {
+     "point": "K:goodbye-kindergarten",
+     "needs": "no-social-9",
+     "title": "Takk for barnehagetida",
+     "line": "RP.6.3.3 RP.9.1.1"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "nok-sam-gruppa",
+   "nok-sam-familie",
+   "nok-sam-hoytider",
+   "nok-sam-medvirkning",
+   "nok-sam-mange-folk",
+   "nok-sam-trygg",
+   "nok-sam-stedet-vart",
+   "nok-sam-skolestart"
+  ]
+ }
+}

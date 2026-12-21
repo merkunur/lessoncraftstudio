@@ -1,0 +1,498 @@
+{
+ "$comment": "1. trinn, Naturfag (med mat og helse): the Norwegian year authored 2026-12-21 from the Swedish, German and English pages. See docs/daily-teaching-system/year/YEAR-ADAPT.no.science.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Norwegian page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "no1-nat-host",
+   "slug": "host-i-naturen-1-trinn",
+   "title": "Høst i naturen",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Naturfag 1. trinn: Høst i naturen | Undervisningsopplegg",
+   "metaDescription": "Naturfag 1. trinn: {L} økter over {W} uker der elevene stiller forskerspørsmål, kjenner igjen trær, ser på sopp og følger fugler og dyr mot vinteren.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "1:i-wonder-i-find-out",
+     "needs": "no-science-3",
+     "title": "Jeg undrer meg, jeg prøver, jeg forteller",
+     "line": "KM13806 KM13807"
+    },
+    {
+     "point": "K:seasons",
+     "id": "arstidene-skifter",
+     "types": [
+      "K-338",
+      "K-339"
+     ],
+     "title": "Årstidene skifter",
+     "line": "KM13811"
+    },
+    {
+     "point": "1:tree-parts",
+     "types": [
+      "G1-754"
+     ],
+     "title": "Løvtre og bartre",
+     "line": "KM13810"
+    },
+    {
+     "point": "1:tree-leaves-fruits",
+     "types": [
+      "G1-764"
+     ],
+     "title": "Hvilket tre er det? Blader, frø og kongler",
+     "line": "KM13810 KM13809"
+    },
+    {
+     "point": "1:mushrooms-look-never-taste",
+     "types": [
+      "G1-769"
+     ],
+     "title": "Sopp: Vi ser, men smaker ikke",
+     "line": "KM13810"
+    },
+    {
+     "point": "K:seasons",
+     "id": "dyrene-om-vinteren",
+     "types": [
+      "G1-753"
+     ],
+     "title": "Dyrene om vinteren",
+     "line": "KM13810 KM13811"
+    },
+    {
+     "point": "1:migrating-birds",
+     "types": [
+      "G1-952"
+     ],
+     "title": "Trekkfugler og fugler som blir her",
+     "line": "KM13811 KM13810"
+    }
+   ]
+  },
+  {
+   "id": "no1-nat-kroppen",
+   "slug": "kroppen-og-sansene-1-trinn",
+   "title": "Kroppen og sansene",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Naturfag 1. trinn: Kroppen og sansene | Undervisningsopplegg",
+   "metaDescription": "Naturfag 1. trinn: {L} økter over {W} uker der elevene skriver kroppsord, utforsker sansene på stasjoner, pusser tenner og hindrer at sykdom smitter.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:body-parts",
+     "types": [
+      "G1-356"
+     ],
+     "title": "Kroppsdelene: Skriv ordet",
+     "line": "KM14727 KM13813"
+    },
+    {
+     "point": "1:five-senses",
+     "types": [
+      "G1-357",
+      "G1-358"
+     ],
+     "title": "De fem sansene",
+     "line": "KM13813"
+    },
+    {
+     "point": "1:five-senses",
+     "id": "sansestasjoner-lukte-smake-kjenne-og-lytte",
+     "types": [
+      "G1-770"
+     ],
+     "title": "Sansestasjoner: lukte, smake, kjenne og lytte",
+     "line": "KM13813 KM13807"
+    },
+    {
+     "point": "1:five-senses",
+     "id": "ute-med-sansene-jeg-horer-jeg",
+     "types": [
+      "G1-361"
+     ],
+     "title": "Ute med sansene: Jeg hører, jeg ser, jeg kjenner",
+     "line": "KM13813"
+    },
+    {
+     "point": "1:healthy-habits",
+     "types": [
+      "G1-403",
+      "G1-404"
+     ],
+     "title": "Tannpuss og rene hender",
+     "line": "KM13814"
+    },
+    {
+     "point": "1:healthy-habits",
+     "id": "min-uke-med-gode-vaner",
+     "types": [
+      "G1-405"
+     ],
+     "title": "Min uke med gode vaner",
+     "line": "KM13814 KM13623"
+    }
+   ]
+  },
+  {
+   "id": "no1-nat-mat",
+   "slug": "matpakka-og-skolemaltidet-1-trinn",
+   "title": "Matpakka og skolemåltidet",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Mat og helse 1. trinn: Matpakka og måltidet | Opplegg",
+   "metaDescription": "Mat og helse 1. trinn: {L} økter over {W} uker om matpakka, tallerkenen, smakene, allergi, rent kjøkken og hva som gjør skolemåltidet til en god stund.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:food-groups",
+     "types": [
+      "G1-207"
+     ],
+     "title": "Vi sorterer maten i grupper",
+     "line": "KM13623"
+    },
+    {
+     "point": "1:healthy-lunchbox",
+     "types": [
+      "G1-954"
+     ],
+     "title": "Matpakka mi",
+     "line": "KM13623 KM13620"
+    },
+    {
+     "point": "1:plate-model-lunch",
+     "types": [
+      "G1-771"
+     ],
+     "title": "Tallerkenen: Halvparten grønt",
+     "line": "KM13623"
+    },
+    {
+     "point": "1:taste-tests",
+     "needs": "no-science-4",
+     "title": "Søtt, salt, surt eller bittert? Smaksprøver",
+     "line": "KM13622"
+    },
+    {
+     "point": "1:school-meal",
+     "needs": "no-science-5",
+     "title": "Skolemåltidet vårt",
+     "line": "KM13620 KM13619"
+    },
+    {
+     "point": "1:common-food-allergies",
+     "types": [
+      "G1-834"
+     ],
+     "title": "Matallergi: Ta hensyn til hverandre",
+     "line": "KM13814 KM13620"
+    },
+    {
+     "point": "1:clean-kitchen",
+     "needs": "no-science-6",
+     "title": "Rent kjøkken: før vi lager mat",
+     "line": "KM13616"
+    },
+    {
+     "point": "1:animal-products",
+     "types": [
+      "G1-751"
+     ],
+     "title": "Hva får vi fra dyrene?",
+     "line": "KM13617"
+    }
+   ]
+  },
+  {
+   "id": "no1-nat-vinter",
+   "slug": "vaer-vinter-og-himmel-1-trinn",
+   "title": "Vær, vinter og himmel",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Naturfag 1. trinn: Vær, vinter og himmel | Opplegg",
+   "metaDescription": "Naturfag 1. trinn: {L} økter over {W} uker der elevene leser værmeldingen, undersøker is, følger spor og fugler og måler hvor lang dagen er.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "1:weather",
+     "types": [
+      "G1-362",
+      "G1-363"
+     ],
+     "title": "Værord og værmeldingen for uka",
+     "line": "KM13812"
+    },
+    {
+     "point": "1:weather-through-the-seasons",
+     "types": [
+      "G1-162"
+     ],
+     "title": "Været gjennom året",
+     "line": "KM13812 KM13811"
+    },
+    {
+     "point": "2:ice-melt-fastest",
+     "types": [
+      "G2-595"
+     ],
+     "title": "Hvor smelter isbiten raskest?",
+     "line": "KM13809 KM13806"
+    },
+    {
+     "point": "1:animal-tracks",
+     "types": [
+      "G1-772"
+     ],
+     "title": "Spor i snøen: Hvem har gått her?",
+     "line": "KM13810 KM13807"
+    },
+    {
+     "point": "1:winter-birds",
+     "types": [
+      "G1-957"
+     ],
+     "title": "Fuglene på fuglebrettet",
+     "line": "KM13810 KM13811"
+    },
+    {
+     "point": "1:sun-earth-moon",
+     "types": [
+      "G1-378"
+     ],
+     "title": "Sola, jorda og månen",
+     "line": "KM13812"
+    },
+    {
+     "point": "1:day-night-sky",
+     "types": [
+      "G1-636"
+     ],
+     "title": "Himmelen om dagen og om natta",
+     "line": "KM13812"
+    },
+    {
+     "point": "1:daylight-hours",
+     "types": [
+      "G1-637"
+     ],
+     "title": "Hvor lang er dagen?",
+     "line": "KM13812 KM13811"
+    }
+   ]
+  },
+  {
+   "id": "no1-nat-lys-lyd",
+   "slug": "lys-og-lyd-1-trinn",
+   "title": "Lys og lyd",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Naturfag 1. trinn: Lys og lyd | Undervisningsopplegg",
+   "metaDescription": "Naturfag 1. trinn: {L} økter over {W} uker der elevene prøver hva lys går gjennom, lager skygger, kjenner at lyd er vibrasjoner og bygger boksetelefon.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:light-through-materials",
+     "types": [
+      "G1-630"
+     ],
+     "title": "Går lyset gjennom?",
+     "line": "KM13809 KM13806"
+    },
+    {
+     "point": "1:shadows-near-far",
+     "types": [
+      "G2-689"
+     ],
+     "title": "Slik blir en skygge til",
+     "line": "KM13806 KM13812"
+    },
+    {
+     "point": "1:vibrations-make-sound",
+     "types": [
+      "G1-626"
+     ],
+     "title": "Lydstasjoner: Kjenn at det dirrer",
+     "line": "KM13809 KM13807"
+    },
+    {
+     "point": "1:sounds-from-moving-air",
+     "types": [
+      "G1-161"
+     ],
+     "title": "Lyd fra luft: blåse, plystre, pipe",
+     "line": "KM13806"
+    },
+    {
+     "point": "1:cup-telephone",
+     "types": [
+      "G1-628"
+     ],
+     "title": "Boksetelefonen",
+     "line": "KM13808 KM13806"
+    }
+   ]
+  },
+  {
+   "id": "no1-nat-ting-og-stoffer",
+   "slug": "ting-stoffer-og-oppfinnelser-1-trinn",
+   "title": "Ting, stoffer og oppfinnelser",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Naturfag 1. trinn: Stoffer og oppfinnelser | Opplegg",
+   "metaDescription": "Naturfag 1. trinn: {L} økter over {W} uker der elevene sorterer ting etter egenskaper, tester hva som flyter, bygger flåte og finner på en oppfinnelse.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:sort-by-property",
+     "types": [
+      "G1-898"
+     ],
+     "title": "Sorter etter egenskap: myk, hard, glatt, ru",
+     "line": "KM13809"
+    },
+    {
+     "point": "1:materials-recycling",
+     "types": [
+      "G1-364",
+      "G1-365"
+     ],
+     "title": "Hva er det laget av? Vi kildesorterer",
+     "line": "KM13809 KM13815"
+    },
+    {
+     "point": "1:sink-float",
+     "types": [
+      "G1-204",
+      "G1-399"
+     ],
+     "title": "Flyter eller synker? Gjett og test",
+     "line": "KM13809 KM13806"
+    },
+    {
+     "point": "1:sink-float",
+     "id": "tung-eller-lett-synker-alltid-det",
+     "types": [
+      "G1-408"
+     ],
+     "title": "Tung eller lett: Synker alltid det tunge?",
+     "line": "KM13809"
+    },
+    {
+     "point": "1:design-a-raft",
+     "types": [
+      "G1-642"
+     ],
+     "title": "Vi bygger en flåte",
+     "line": "KM13808"
+    },
+    {
+     "point": "1:my-invention",
+     "needs": "no-science-7",
+     "title": "Min oppfinnelse",
+     "line": "KM13808"
+    }
+   ]
+  },
+  {
+   "id": "no1-nat-var-og-dyr",
+   "slug": "var-blomster-og-dyr-1-trinn",
+   "title": "Vår, blomster og dyr",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Naturfag 1. trinn: Vår, blomster og dyr | Opplegg",
+   "metaDescription": "Naturfag 1. trinn: {L} økter over {W} uker der elevene finner vårtegn, sår frø, følger livssykluser og sorterer dyr etter hva de er dekket av og hvor de bor.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "1:spring-flowers",
+     "types": [
+      "G1-765"
+     ],
+     "title": "Vårtegn: hestehov, blåveis og hvitveis",
+     "line": "KM13811 KM13810"
+    },
+    {
+     "point": "1:plant-parts",
+     "types": [
+      "G1-376"
+     ],
+     "title": "Delene av en plante",
+     "line": "KM13810"
+    },
+    {
+     "point": "1:sow-and-plant",
+     "types": [
+      "G1-955"
+     ],
+     "title": "Så og plante: Hva gjør vi først?",
+     "line": "KM13811 KM13806"
+    },
+    {
+     "point": "1:life-cycles",
+     "types": [
+      "G1-388"
+     ],
+     "title": "Fra frø til plante",
+     "line": "KM13811"
+    },
+    {
+     "point": "1:life-cycles",
+     "id": "fra-egg-til-kylling-og-sommerfugl",
+     "types": [
+      "G1-203",
+      "G1-377"
+     ],
+     "title": "Fra egg til kylling og sommerfugl",
+     "line": "KM13811"
+    },
+    {
+     "point": "1:like-parents",
+     "types": [
+      "G1-640"
+     ],
+     "title": "Ungen ligner, men er ikke helt lik",
+     "line": "KM13810"
+    },
+    {
+     "point": "1:animal-classes-coverings",
+     "types": [
+      "G1-201",
+      "G1-205"
+     ],
+     "title": "Pels, fjær eller skjell?",
+     "line": "KM13810 KM13809"
+    },
+    {
+     "point": "1:habitats-needs",
+     "types": [
+      "G1-202",
+      "G1-206"
+     ],
+     "title": "Hvor bor dyrene, og hva spiser de?",
+     "line": "KM13810"
+    },
+    {
+     "point": "1:pet-care",
+     "types": [
+      "G1-761"
+     ],
+     "title": "Stellet av kjæledyret",
+     "line": "KM13810"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "no1-nat-host",
+   "no1-nat-kroppen",
+   "no1-nat-mat",
+   "no1-nat-vinter",
+   "no1-nat-lys-lyd",
+   "no1-nat-ting-og-stoffer",
+   "no1-nat-var-og-dyr"
+  ]
+ }
+}

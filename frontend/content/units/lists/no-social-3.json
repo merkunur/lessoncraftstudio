@@ -1,0 +1,686 @@
+{
+ "$comment": "3. trinn, Samfunnsfag og KRLE: the Norwegian year authored 2026-12-21 from the Swedish, German and English pages. See docs/daily-teaching-system/year/YEAR-ADAPT.no.social.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Norwegian page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "no3-sam-fellesskap",
+   "slug": "fellesskap-og-konflikter-3-trinn",
+   "title": "Fellesskap og konflikter",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Samfunnsfag 3. trinn: Fellesskap og konflikter | Opplegg",
+   "metaDescription": "Samfunnsfag 3. trinn: {L} økter over {W} uker der elevene løser konflikter, ser hvordan det er å stå utenfor, kjenner rettighetene sine og setter grenser.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "3:solve-a-conflict",
+     "types": [
+      "G3-610"
+     ],
+     "title": "Vi løser en konflikt",
+     "line": "KM14674"
+    },
+    {
+     "point": "3:being-left-out",
+     "needs": "no-social-35",
+     "title": "Å stå utenfor, og å bli tatt med",
+     "line": "KM14668 KM14674"
+    },
+    {
+     "point": "3:respond-to-bullying",
+     "types": [
+      "G3-969"
+     ],
+     "title": "Mobbing og nettmobbing: Hva gjør vi?",
+     "line": "KM14674 KM14675"
+    },
+    {
+     "point": "3:childrens-rights",
+     "types": [
+      "G3-708"
+     ],
+     "title": "Barn har rettigheter",
+     "line": "KM14670"
+    },
+    {
+     "point": "3:human-rights-why",
+     "needs": "no-social-36",
+     "title": "Hvorfor har vi menneskerettigheter?",
+     "line": "KM14670 KM14595"
+    },
+    {
+     "point": "3:good-and-bad-secrets",
+     "types": [
+      "G3-728"
+     ],
+     "title": "Gode og vonde hemmeligheter",
+     "line": "KM14676"
+    },
+    {
+     "point": "3:boundaries",
+     "types": [
+      "G3-815"
+     ],
+     "title": "Mine grenser og dine",
+     "line": "KM14676"
+    },
+    {
+     "point": "3:when-somebody-hurts-you",
+     "needs": "no-social-37",
+     "title": "Vold og overgrep er aldri barnets skyld",
+     "line": "KM14676"
+    }
+   ]
+  },
+  {
+   "id": "no3-sam-forhistorie",
+   "slug": "fra-istid-til-vikingtid-3-trinn",
+   "title": "Fra istid til vikingtid",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Samfunnsfag 3. trinn: Steinalder til vikingtid | Opplegg",
+   "metaDescription": "Samfunnsfag 3. trinn: {L} økter over {W} uker der elevene følger menneskene til Norge etter istiden, leser helleristninger og skiller funn fra vikingmyter.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "3:first-humans",
+     "types": [
+      "G3-230"
+     ],
+     "title": "De første menneskene",
+     "line": "KM14669"
+    },
+    {
+     "point": "3:ice-melts-first-people-north",
+     "types": [
+      "G3-231"
+     ],
+     "title": "Isen smelter: De første menneskene i Norge",
+     "line": "KM14669 KM14672"
+    },
+    {
+     "point": "3:stone-age",
+     "types": [
+      "G3-734"
+     ],
+     "title": "Livet i steinalderen",
+     "line": "KM14669"
+    },
+    {
+     "point": "3:timeline-thousands-of-years",
+     "types": [
+      "G3-232"
+     ],
+     "title": "Tidslinja: før og etter vår tidsregning",
+     "line": "KM14669"
+    },
+    {
+     "point": "3:bronze-age-rock-carvings",
+     "types": [
+      "G3-233"
+     ],
+     "title": "Helleristninger: Vi leser bilder i stein",
+     "line": "KM14669 KM14673"
+    },
+    {
+     "point": "3:runes-younger-futhark",
+     "types": [
+      "G3-234"
+     ],
+     "title": "Runer og jernaldergården",
+     "line": "KM14669"
+    },
+    {
+     "point": "3:vikings-journeys-and-myths",
+     "types": [
+      "G3-235"
+     ],
+     "title": "Vikingene: reiser, funn og myter",
+     "line": "KM14669 KM14673"
+    },
+    {
+     "point": "3:norse-and-greek-gods",
+     "types": [
+      "G3-236"
+     ],
+     "title": "Norrøne guder: Odin, Tor og Frøya",
+     "line": "KM14669 KM14598"
+    }
+   ]
+  },
+  {
+   "id": "no3-sam-kilder",
+   "slug": "kulturminner-og-kilder-3-trinn",
+   "title": "Kulturminner og kilder",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Samfunnsfag 3. trinn: Kulturminner og kilder | Opplegg",
+   "metaDescription": "Samfunnsfag 3. trinn: {L} økter over {W} uker der elevene skiller levning og beretning, kjenner igjen norske kulturminner og lager stedets tidslinje.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:primary-secondary",
+     "types": [
+      "G3-735"
+     ],
+     "title": "Levning eller fortelling? Spor fra fortida",
+     "line": "KM14673 KM14669"
+    },
+    {
+     "point": "3:cultural-heritage-norway",
+     "needs": "no-social-38",
+     "title": "Kulturminner i Norge",
+     "line": "KM14669 KM14672"
+    },
+    {
+     "point": "3:museum-and-archive",
+     "types": [
+      "G3-417"
+     ],
+     "title": "Museum og arkiv",
+     "line": "KM14673"
+    },
+    {
+     "point": "3:what-our-place-remembers",
+     "types": [
+      "G3-201"
+     ],
+     "title": "Hva husker stedet vårt? Bauta, skilt og gatenavn",
+     "line": "KM14669 KM14672"
+    },
+    {
+     "point": "3:local-history-timeline",
+     "types": [
+      "G3-416"
+     ],
+     "title": "Historien til et sted på tidslinja",
+     "line": "KM14669"
+    },
+    {
+     "point": "3:then-and-now",
+     "types": [
+      "G3-626"
+     ],
+     "title": "Livet for hundre år siden",
+     "line": "KM14669"
+    }
+   ]
+  },
+  {
+   "id": "no3-sam-samene",
+   "slug": "samene-norges-urfolk-3-trinn",
+   "title": "Samene: Norges urfolk",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Samfunnsfag 3. trinn: Samene, Norges urfolk | Opplegg",
+   "metaDescription": "Samfunnsfag 3. trinn: {L} økter over {W} uker om hvorfor samene er urfolk, samisk liv før og nå, da skolen forbød språket, og fortellinger og tro.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:indigenous-people-status",
+     "needs": "no-social-39",
+     "title": "Hvorfor er samene et urfolk?",
+     "line": "KM14671 KM14728"
+    },
+    {
+     "point": "3:sami-livelihoods-then-now",
+     "needs": "no-social-40",
+     "title": "Samisk liv før og nå",
+     "line": "KM14671 KM14679"
+    },
+    {
+     "point": "3:norwegianization",
+     "needs": "no-social-41",
+     "title": "Da samisk var forbudt på skolen",
+     "line": "KM14671 KM14670"
+    },
+    {
+     "point": "3:sami-stories-and-beliefs",
+     "types": [
+      "G3-237"
+     ],
+     "title": "Samiske fortellinger og tro",
+     "line": "KM14671 KM14598 KM14588"
+    }
+   ]
+  },
+  {
+   "id": "no3-sam-norge",
+   "slug": "norge-pa-kartet-3-trinn",
+   "title": "Norge på kartet",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Samfunnsfag 3. trinn: Norge på kartet | Opplegg",
+   "metaDescription": "Samfunnsfag 3. trinn: {L} økter over {W} uker der elevene finner fylkene, leser målestokk og kompass og ser hvorfor folk bor og arbeider der de gjør.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "3:counties-of-norway",
+     "needs": "no-social-42",
+     "title": "Fylkene i Norge",
+     "line": "KM14672"
+    },
+    {
+     "point": "3:landscapes-of-norway",
+     "needs": "no-social-43",
+     "title": "Fjord, vidde, skog og kyst: landskap i Norge",
+     "line": "KM14672"
+    },
+    {
+     "point": "3:map-scale",
+     "types": [
+      "G3-729"
+     ],
+     "title": "Målestokk: fra modell til kart",
+     "line": "KM14672"
+    },
+    {
+     "point": "3:map-types",
+     "types": [
+      "G3-888"
+     ],
+     "title": "Hvilket kart hjelper meg?",
+     "line": "KM14673 KM14672"
+    },
+    {
+     "point": "3:compass-and-sun",
+     "types": [
+      "G3-432"
+     ],
+     "title": "Kompass og sola",
+     "line": "KM14672"
+    },
+    {
+     "point": "3:continents-oceans",
+     "types": [
+      "G3-396"
+     ],
+     "title": "Verdensdeler og hav",
+     "line": "KM14673"
+    },
+    {
+     "point": "3:where-people-live-norway",
+     "needs": "no-social-44",
+     "title": "Hvor bor folk i Norge, og hvorfor?",
+     "line": "KM14672"
+    },
+    {
+     "point": "3:what-norway-lives-off",
+     "needs": "no-social-45",
+     "title": "Hva lever vi av i Norge?",
+     "line": "KM14672 KM14679"
+    },
+    {
+     "point": "3:why-people-move",
+     "types": [
+      "G3-239"
+     ],
+     "title": "Hvorfor flytter folk?",
+     "line": "KM14668 KM14672"
+    }
+   ]
+  },
+  {
+   "id": "no3-sam-demokrati",
+   "slug": "hvem-bestemmer-i-norge-3-trinn",
+   "title": "Hvem bestemmer i Norge?",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Samfunnsfag 3. trinn: Hvem bestemmer i Norge? | Opplegg",
+   "metaDescription": "Samfunnsfag 3. trinn: {L} økter over {W} uker der elevene lærer om 1814, Stortinget og kommunestyret, viktige institusjoner, skatt, dugnad og barns påvirkning.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "3:eidsvoll-1814",
+     "needs": "no-social-46",
+     "title": "1814: Grunnloven blir til på Eidsvoll",
+     "line": "KM14677 KM14669"
+    },
+    {
+     "point": "3:storting-government-king",
+     "needs": "no-social-47",
+     "title": "Stortinget, regjeringen og kongen",
+     "line": "KM14677 KM14678"
+    },
+    {
+     "point": "3:municipal-council",
+     "needs": "no-social-48",
+     "title": "Kommunestyret og ordføreren",
+     "line": "KM14677 KM14725"
+    },
+    {
+     "point": "3:ways-to-decide",
+     "types": [
+      "G3-709"
+     ],
+     "title": "Vi stemmer og teller",
+     "line": "KM14677"
+    },
+    {
+     "point": "3:community-role-play",
+     "types": [
+      "G3-211"
+     ],
+     "title": "Rollespill: Skal skogen bli skatepark?",
+     "line": "KM14677 KM14674"
+    },
+    {
+     "point": "3:who-helps-in-society",
+     "types": [
+      "G3-238"
+     ],
+     "title": "Hvem hjelper i samfunnet?",
+     "line": "KM14678"
+    },
+    {
+     "point": "3:taxes-pay-together",
+     "needs": "no-social-49",
+     "title": "Skatt: Vi spleiser på det vi trenger",
+     "line": "KM14678 KM14680"
+    },
+    {
+     "point": "3:nonprofits-civic-groups",
+     "types": [
+      "G3-898"
+     ],
+     "title": "Dugnad og frivillig arbeid",
+     "line": "KM14678 KM14668"
+    },
+    {
+     "point": "3:news-five-questions",
+     "types": [
+      "G3-241"
+     ],
+     "title": "Nyheter for barn: hvem, hva, hvor, når, hvorfor",
+     "line": "KM14673"
+    }
+   ]
+  },
+  {
+   "id": "no3-sam-nett-trafikk",
+   "slug": "nett-kilder-og-sykkel-3-trinn",
+   "title": "Trygg på nett og sykkel",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Samfunnsfag 3. trinn: Nettvett, kilder og sykkel | Opplegg",
+   "metaDescription": "Samfunnsfag 3. trinn: {L} økter over {W} uker om personvern, deling av bilder, kildekritikk, retusjerte reklamebilder, trygg sykkel og farer i trafikken.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:media-safety",
+     "types": [
+      "G3-882",
+      "G3-711"
+     ],
+     "title": "Personvern: Hva deler jeg, og hva holder jeg for meg selv?",
+     "line": "KM14675"
+    },
+    {
+     "point": "3:check-sources",
+     "types": [
+      "G3-468"
+     ],
+     "title": "Kan vi stole på det? Fakta, reklame eller mening",
+     "line": "KM14673 KM14675"
+    },
+    {
+     "point": "3:beauty-ideals",
+     "types": [
+      "G3-902"
+     ],
+     "title": "Retusjert? Bilder i reklamen",
+     "line": "KM14675"
+    },
+    {
+     "point": "3:safe-bicycle",
+     "types": [
+      "G3-731"
+     ],
+     "title": "Den trygge sykkelen",
+     "line": "KRO01-05 (4. trinn, regler i trafikken)"
+    },
+    {
+     "point": "3:anticipate-traffic-dangers",
+     "types": [
+      "G3-732"
+     ],
+     "title": "Farer i trafikken: Blindsonen",
+     "line": "KRO01-05 (4. trinn, regler i trafikken)"
+    }
+   ]
+  },
+  {
+   "id": "no3-sam-forbruk",
+   "slug": "penger-og-barekraft-3-trinn",
+   "title": "Penger og bærekraft",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Samfunnsfag 3. trinn: Penger, forbruk og bærekraft | Opplegg",
+   "metaDescription": "Samfunnsfag 3. trinn: {L} økter over {W} uker der elevene lager et lite budsjett, måler matsvinn, følger en T-skjorte og lager klassens miljøplan.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:my-little-budget",
+     "needs": "no-social-50",
+     "title": "Ukepenger, sparing og et lite budsjett",
+     "line": "KM14680"
+    },
+    {
+     "point": "3:sustainable-shopping",
+     "types": [
+      "G3-901"
+     ],
+     "title": "Handle bærekraftig",
+     "line": "KM14679 KM14593"
+    },
+    {
+     "point": "3:mass-production-and-resources",
+     "types": [
+      "G3-202"
+     ],
+     "title": "En T-skjorte: Hva koster den jorda?",
+     "line": "KM14679 KM14593"
+    },
+    {
+     "point": "3:food-waste",
+     "types": [
+      "G3-868"
+     ],
+     "title": "Lukt og smak: Best før, ikke dårlig etter",
+     "line": "KM14679 KM14593 KM13618"
+    },
+    {
+     "point": "3:weigh-food-waste",
+     "types": [
+      "G3-227"
+     ],
+     "title": "Vi veier matsvinnet",
+     "line": "KM14679 KM13618"
+    },
+    {
+     "point": "3:regional-food",
+     "types": [
+      "G3-431"
+     ],
+     "title": "Kortreist eller langreist?",
+     "line": "KM14679 KM13617"
+    },
+    {
+     "point": "3:class-environment-plan",
+     "types": [
+      "G3-228"
+     ],
+     "title": "Klassens miljøplan",
+     "line": "KM14679 KM14677"
+    }
+   ]
+  },
+  {
+   "id": "no3-krle-livssyn",
+   "slug": "tro-og-livssyn-der-vi-bor-krle-3-trinn",
+   "title": "Tro og livssyn der vi bor",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "KRLE 3. trinn: Tro og livssyn der vi bor | Opplegg",
+   "metaDescription": "KRLE 3. trinn: {L} økter over {W} uker der elevene leter etter religion og livssyn i nærmiljøet, lærer fagord, møter humanismen og vurderer kilder om religion.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:faith-in-our-place",
+     "needs": "no-social-51",
+     "title": "Feltark: Religion og livssyn der vi bor",
+     "line": "KM14586 KM14596"
+    },
+    {
+     "point": "3:words-of-religions",
+     "needs": "no-social-52",
+     "title": "Fagord: Hvilken religion hører ordet til?",
+     "line": "KM14596"
+    },
+    {
+     "point": "3:humanism",
+     "needs": "no-social-53",
+     "title": "Humanismen: et livssyn uten gud",
+     "line": "KM14596 KM14586 KM14595"
+    },
+    {
+     "point": "3:sources-about-religion",
+     "needs": "no-social-54",
+     "title": "Hvor vet vi det fra? Kilder om religion",
+     "line": "KM14589 KM14596"
+    }
+   ]
+  },
+  {
+   "id": "no3-krle-kunst-hoytid",
+   "slug": "hoytider-navnefester-og-kunst-krle-3-trinn",
+   "title": "Høytider, navnefester og kunst",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "KRLE 3. trinn: Høytider, dåp og kunst | Undervisningsopplegg",
+   "metaDescription": "KRLE 3. trinn: {L} økter over {W} uker der elevene undersøker en høytid, sammenligner hvordan barn får navn, og ser på ikon, kalligrafi og mandala.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:research-customs-and-food",
+     "types": [
+      "G3-207"
+     ],
+     "title": "Vi undersøker en høytid og presenterer",
+     "line": "KM14587 KM14589"
+    },
+    {
+     "point": "3:festivals-religions",
+     "types": [
+      "G3-710"
+     ],
+     "title": "Høytider i fem religioner",
+     "line": "KM14587 KM14596"
+    },
+    {
+     "point": "3:birth-and-name",
+     "needs": "no-social-55",
+     "title": "Når et barn får navn",
+     "line": "KM14594 KM14587"
+    },
+    {
+     "point": "3:art-in-religions",
+     "needs": "no-social-56",
+     "title": "Ikon, kalligrafi, mandala og stavkirke",
+     "line": "KM14588"
+    }
+   ]
+  },
+  {
+   "id": "no3-krle-fortellinger",
+   "slug": "fortellinger-og-tro-krle-3-trinn",
+   "title": "Fortellinger og tro",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "KRLE 3. trinn: Fortellinger fra religionene | Opplegg",
+   "metaDescription": "KRLE 3. trinn: {L} økter over {W} uker der elevene ordner og tolker fortellinger om Den bortkomne sønnen, Olav den hellige, Muhammad og Siddharta.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:prodigal-son",
+     "needs": "no-social-57",
+     "title": "Den bortkomne sønnen",
+     "line": "KM14597"
+    },
+    {
+     "point": "3:olav-and-stiklestad",
+     "needs": "no-social-58",
+     "title": "Olav den hellige og kristendommen i Norge",
+     "line": "KM14597 KM14586 KM14669"
+    },
+    {
+     "point": "3:muhammad-and-the-quran",
+     "needs": "no-social-59",
+     "title": "Muhammad og Koranen",
+     "line": "KM14598 KM14596"
+    },
+    {
+     "point": "3:siddhartha-four-sights",
+     "needs": "no-social-60",
+     "title": "Siddharta blir Buddha",
+     "line": "KM14598"
+    }
+   ]
+  },
+  {
+   "id": "no3-krle-etikk",
+   "slug": "rett-galt-og-menneskeverd-krle-3-trinn",
+   "title": "Rett, galt og menneskeverd",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "KRLE 3. trinn: Etikk, menneskeverd og respekt | Opplegg",
+   "metaDescription": "KRLE 3. trinn: {L} økter over {W} uker med dilemmaer, filosofisk samtale og menneskeverd, der elevene begrunner og setter seg inn i andres syn.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:civic-virtues",
+     "types": [
+      "G3-612"
+     ],
+     "title": "Ærlig, modig, rettferdig: Hva krever situasjonen?",
+     "line": "KM14591"
+    },
+    {
+     "point": "3:dilemma-cards",
+     "needs": "no-social-61",
+     "title": "Dilemma: Hva ville du gjort?",
+     "line": "KM14591 KM14590 KM14592"
+    },
+    {
+     "point": "3:human-dignity",
+     "needs": "no-social-62",
+     "title": "Menneskeverd, respekt og toleranse",
+     "line": "KM14595 KM14591"
+    },
+    {
+     "point": "3:see-a-question-differently",
+     "types": [
+      "G3-789"
+     ],
+     "title": "To syn på samme sak",
+     "line": "KM14592 KM14721 KM14674"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "3": [
+   "no3-sam-fellesskap",
+   "no3-sam-forhistorie",
+   "no3-sam-kilder",
+   "no3-sam-samene",
+   "no3-sam-norge",
+   "no3-sam-demokrati",
+   "no3-sam-nett-trafikk",
+   "no3-sam-forbruk",
+   "no3-krle-livssyn",
+   "no3-krle-kunst-hoytid",
+   "no3-krle-fortellinger",
+   "no3-krle-etikk"
+  ]
+ }
+}

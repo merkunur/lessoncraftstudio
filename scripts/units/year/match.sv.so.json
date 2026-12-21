@@ -17,7 +17,11 @@
         "K-705": "en-only"
       },
       "newType": "Det här är jag och min grupp",
-      "published": "sv yes"
+      "published": "sv yes",
+      "final": [
+        "K-750",
+        "K-344"
+      ]
     },
     {
       "key": "sv-so-k-002",
@@ -40,7 +44,12 @@
         "K-708": "en-only",
         "K-709": "en-only"
       },
-      "published": "sv yes"
+      "published": "sv yes",
+      "final": [
+        "K-319",
+        "K-331",
+        "K-333"
+      ]
     },
     {
       "key": "sv-so-k-003",
@@ -57,7 +66,10 @@
         "K-713": "en-only",
         "K-709": "en-only"
       },
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "K-713"
+      ]
     },
     {
       "key": "sv-so-k-004",
@@ -74,7 +86,10 @@
         "K-712": "en-only",
         "G1-653": "en-only"
       },
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "K-712"
+      ]
     },
     {
       "key": "sv-so-k-005",
@@ -90,7 +105,10 @@
         "G3-708": "en-only"
       },
       "newType": "Barnkonventionen: rättigheter för alla barn",
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "K-751"
+      ]
     },
     {
       "key": "sv-so-k-006",
@@ -107,7 +125,10 @@
         "K-726": "en-only",
         "K-721": "en-only"
       },
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "K-726"
+      ]
     },
     {
       "key": "sv-so-k-007",
@@ -126,7 +147,11 @@
         "K-375": "sv",
         "K-714": "en-only"
       },
-      "published": "sv yes"
+      "published": "sv yes",
+      "final": [
+        "K-370",
+        "K-375"
+      ]
     },
     {
       "key": "sv-so-k-008",
@@ -143,7 +168,11 @@
         "K-716": "en-only",
         "G1-658": "en-only"
       },
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "K-716",
+        "G1-658"
+      ]
     },
     {
       "key": "sv-so-k-009",
@@ -162,7 +191,11 @@
         "K-725": "en-only",
         "G2-687": "en-only"
       },
-      "published": "sv yes"
+      "published": "sv yes",
+      "final": [
+        "K-213",
+        "G2-687"
+      ]
     },
     {
       "key": "sv-so-k-010",
@@ -179,7 +212,11 @@
         "K-210": "sv",
         "K-206": "sv"
       },
-      "published": "sv yes"
+      "published": "sv yes",
+      "final": [
+        "K-210",
+        "K-206"
+      ]
     },
     {
       "key": "sv-so-k-011",
@@ -198,7 +235,10 @@
         "K-563": "sv-strings",
         "G2-678": "en-only"
       },
-      "published": "sv yes"
+      "published": "sv yes",
+      "final": [
+        "K-377"
+      ]
     },
     {
       "key": "sv-so-k-012",
@@ -215,7 +255,10 @@
         "K-212": "sv",
         "K-717": "en-only"
       },
-      "published": "sv yes"
+      "published": "sv yes",
+      "final": [
+        "K-212"
+      ]
     },
     {
       "key": "sv-so-1-013",
@@ -248,7 +291,10 @@
         "K-712": "en-only",
         "G1-653": "en-only"
       },
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "K-712"
+      ]
     },
     {
       "key": "sv-so-1-015",
@@ -266,7 +312,10 @@
         "K-726": "en-only"
       },
       "newType": "Klassrådsprotokoll",
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "K-726"
+      ]
     },
     {
       "key": "sv-so-1-016",
@@ -281,7 +330,10 @@
       "typeStatus": {
         "G3-610": "en-only"
       },
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G3-610"
+      ]
     },
     {
       "key": "sv-so-1-017",
@@ -302,7 +354,10 @@
         "K-710": "en-only",
         "K-707": "en-only"
       },
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G3-728"
+      ]
     },
     {
       "key": "sv-so-1-018",
@@ -335,7 +390,10 @@
         "G3-710": "en-only",
         "G2-620": "en-only"
       },
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G3-710"
+      ]
     },
     {
       "key": "sv-so-1-020",
@@ -351,7 +409,10 @@
         "G1-766": "en-only"
       },
       "newType": "Högtider under året: symboler och berättelser",
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G1-775"
+      ]
     },
     {
       "key": "sv-so-1-021",
@@ -363,7 +424,10 @@
       "types": [],
       "typeStatus": {},
       "newType": "Berättelser ur religionerna: ordna bilderna",
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G1-776"
+      ]
     },
     {
       "key": "sv-so-1-022",
@@ -384,7 +448,12 @@
         "K-374": "sv",
         "G1-767": "en-only"
       },
-      "published": "sv yes"
+      "published": "sv yes",
+      "final": [
+        "K-369",
+        "K-373",
+        "K-374"
+      ]
     },
     {
       "key": "sv-so-1-023",
@@ -401,7 +470,10 @@
         "G1-384": "sv",
         "G1-759": "en-only"
       },
-      "published": "sv yes"
+      "published": "sv yes",
+      "final": [
+        "G1-384"
+      ]
     },
     {
       "key": "sv-so-1-024",
@@ -419,7 +491,11 @@
         "K-377": "sv"
       },
       "newType": "Mental karta: min väg",
-      "published": "sv yes"
+      "published": "sv yes",
+      "final": [
+        "G1-777",
+        "K-377"
+      ]
     },
     {
       "key": "sv-so-1-025",
@@ -434,7 +510,10 @@
       "typeStatus": {
         "G1-758": "en-only"
       },
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G1-758"
+      ]
     },
     {
       "key": "sv-so-1-026",
@@ -453,7 +532,12 @@
         "G1-386": "sv",
         "G1-387": "sv"
       },
-      "published": "sv yes"
+      "published": "sv yes",
+      "final": [
+        "G1-385",
+        "G1-386",
+        "G1-387"
+      ]
     },
     {
       "key": "sv-so-1-027",
@@ -470,7 +554,10 @@
         "K-714": "en-only",
         "K-370": "sv"
       },
-      "published": "sv yes"
+      "published": "sv yes",
+      "final": [
+        "K-370"
+      ]
     },
     {
       "key": "sv-so-1-028",
@@ -503,7 +590,10 @@
         "G1-658": "en-only",
         "G3-626": "en-only"
       },
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G1-658"
+      ]
     },
     {
       "key": "sv-so-1-030",
@@ -518,7 +608,10 @@
       "typeStatus": {
         "G1-756": "en-only"
       },
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G1-756"
+      ]
     },
     {
       "key": "sv-so-1-031",
@@ -535,7 +628,10 @@
         "G1-379": "sv",
         "G2-678": "en-only"
       },
-      "published": "sv yes"
+      "published": "sv yes",
+      "final": [
+        "G1-379"
+      ]
     },
     {
       "key": "sv-so-1-032",
@@ -553,7 +649,10 @@
         "G2-679": "en-only"
       },
       "newType": "Fältblad: upptäcktsfärd i närområdet",
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G1-778"
+      ]
     },
     {
       "key": "sv-so-1-033",
@@ -570,7 +669,10 @@
         "G2-687": "en-only",
         "G2-627": "en-only"
       },
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G2-687"
+      ]
     },
     {
       "key": "sv-so-1-034",
@@ -589,7 +691,10 @@
         "G2-693": "en-only",
         "G1-661": "en-only"
       },
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G2-695"
+      ]
     },
     {
       "key": "sv-so-2-035",
@@ -625,7 +730,10 @@
         "G3-629": "en-only"
       },
       "newType": "Majoriteten bestämmer: läs omröstningen",
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G2-747"
+      ]
     },
     {
       "key": "sv-so-2-037",
@@ -659,7 +767,10 @@
         "G1-665": "unfit"
       },
       "newType": "Lika värde: vad gör vi när någon blir illa behandlad?",
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G2-748"
+      ]
     },
     {
       "key": "sv-so-2-039",
@@ -676,7 +787,11 @@
         "G2-369": "sv",
         "G2-371": "sv"
       },
-      "published": "sv yes"
+      "published": "sv yes",
+      "final": [
+        "G2-369",
+        "G2-371"
+      ]
     },
     {
       "key": "sv-so-2-040",
@@ -695,7 +810,10 @@
         "G3-729": "en-only",
         "G3-615": "en-only"
       },
-      "published": "sv yes"
+      "published": "sv yes",
+      "final": [
+        "G1-379"
+      ]
     },
     {
       "key": "sv-so-2-041",
@@ -711,7 +829,10 @@
         "G3-730": "en-only"
       },
       "newType": "Sverige och Norden på kartan",
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G2-749"
+      ]
     },
     {
       "key": "sv-so-2-042",
@@ -728,7 +849,10 @@
         "G2-370": "sv",
         "G2-590": "en-only"
       },
-      "published": "sv yes"
+      "published": "sv yes",
+      "final": [
+        "G2-370"
+      ]
     },
     {
       "key": "sv-so-2-043",
@@ -740,7 +864,10 @@
       "types": [],
       "typeStatus": {},
       "newType": "Berättelser ur religionerna: ordna bilderna",
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G2-750"
+      ]
     },
     {
       "key": "sv-so-2-044",
@@ -756,7 +883,11 @@
         "G3-710": "en-only"
       },
       "newType": "Religionernas symboler och platser",
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G2-751",
+        "G3-710"
+      ]
     },
     {
       "key": "sv-so-2-045",
@@ -772,7 +903,10 @@
         "G3-710": "en-only"
       },
       "newType": "Religionernas symboler och platser",
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G3-710"
+      ]
     },
     {
       "key": "sv-so-2-046",
@@ -788,7 +922,10 @@
         "G3-735": "en-only"
       },
       "newType": "Fältblad: upptäcktsfärd i närområdet",
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G2-752"
+      ]
     },
     {
       "key": "sv-so-2-047",
@@ -805,7 +942,10 @@
         "G2-618": "en-only",
         "G2-626": "en-only"
       },
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G2-618"
+      ]
     },
     {
       "key": "sv-so-2-048",
@@ -822,7 +962,10 @@
         "G3-736": "en-only",
         "G1-656": "en-only"
       },
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G3-736"
+      ]
     },
     {
       "key": "sv-so-2-049",
@@ -839,7 +982,10 @@
         "G2-625": "en-only",
         "G3-624": "en-only"
       },
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G2-625"
+      ]
     },
     {
       "key": "sv-so-2-050",
@@ -856,7 +1002,11 @@
         "G2-362": "sv",
         "G1-387": "sv"
       },
-      "published": "sv yes"
+      "published": "sv yes",
+      "final": [
+        "G2-362",
+        "G1-387"
+      ]
     },
     {
       "key": "sv-so-2-051",
@@ -868,7 +1018,10 @@
       "types": [],
       "typeStatus": {},
       "newType": "Pengar förr och nu: byteshandel till mobilen",
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G2-754"
+      ]
     },
     {
       "key": "sv-so-2-052",
@@ -887,7 +1040,10 @@
         "G2-630": "en-only",
         "G2-676": "en-only"
       },
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G1-670"
+      ]
     },
     {
       "key": "sv-so-2-053",
@@ -904,7 +1060,10 @@
         "G1-667": "en-only",
         "G3-621": "en-only"
       },
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G1-667"
+      ]
     },
     {
       "key": "sv-so-2-054",
@@ -919,7 +1078,10 @@
       "typeStatus": {
         "G1-668": "en-only"
       },
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G1-668"
+      ]
     },
     {
       "key": "sv-so-2-055",
@@ -949,7 +1111,10 @@
         "G2-587": "en-only"
       },
       "newType": "Fältblad: upptäcktsfärd i närområdet",
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G2-753"
+      ]
     },
     {
       "key": "sv-so-2-057",
@@ -965,7 +1130,10 @@
         "G2-591": "en-only"
       },
       "newType": "Spår av istiden",
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G2-755"
+      ]
     },
     {
       "key": "sv-so-2-058",
@@ -982,7 +1150,10 @@
         "G3-718": "en-only",
         "G2-621": "en-only"
       },
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G3-718"
+      ]
     },
     {
       "key": "sv-so-3-059",
@@ -998,7 +1169,10 @@
         "G3-734": "en-only"
       },
       "newType": "Forntiden i Norden: så levde de",
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G3-230"
+      ]
     },
     {
       "key": "sv-so-3-060",
@@ -1010,7 +1184,10 @@
       "types": [],
       "typeStatus": {},
       "newType": "Forntiden i Norden: så levde de",
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G3-231"
+      ]
     },
     {
       "key": "sv-so-3-061",
@@ -1026,7 +1203,10 @@
         "G3-734": "en-only"
       },
       "newType": "Forntiden i Norden: så levde de",
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G3-734"
+      ]
     },
     {
       "key": "sv-so-3-062",
@@ -1043,7 +1223,10 @@
         "G3-733": "en-only",
         "G3-625": "en-only"
       },
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G3-232"
+      ]
     },
     {
       "key": "sv-so-3-063",
@@ -1055,7 +1238,10 @@
       "types": [],
       "typeStatus": {},
       "newType": "Forntiden i Norden: så levde de",
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G3-233"
+      ]
     },
     {
       "key": "sv-so-3-064",
@@ -1067,7 +1253,10 @@
       "types": [],
       "typeStatus": {},
       "newType": "Runor: skriv med futharken",
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G3-234"
+      ]
     },
     {
       "key": "sv-so-3-065",
@@ -1083,7 +1272,10 @@
         "G1-757": "en-only"
       },
       "newType": "Forntiden i Norden: så levde de",
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G3-235"
+      ]
     },
     {
       "key": "sv-so-3-066",
@@ -1095,7 +1287,10 @@
       "types": [],
       "typeStatus": {},
       "newType": "Berättelser ur religionerna: ordna bilderna",
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G3-236"
+      ]
     },
     {
       "key": "sv-so-3-067",
@@ -1107,7 +1302,10 @@
       "types": [],
       "typeStatus": {},
       "newType": "Religionernas symboler och platser",
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G3-237"
+      ]
     },
     {
       "key": "sv-so-3-068",
@@ -1126,7 +1324,10 @@
         "G2-609": "en-only",
         "G3-608": "en-only"
       },
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G3-238"
+      ]
     },
     {
       "key": "sv-so-3-069",
@@ -1141,7 +1342,10 @@
       "typeStatus": {
         "G2-686": "en-only"
       },
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G2-686"
+      ]
     },
     {
       "key": "sv-so-3-070",
@@ -1160,7 +1364,10 @@
         "G2-684": "en-only",
         "G2-685": "en-only"
       },
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G3-607"
+      ]
     },
     {
       "key": "sv-so-3-071",
@@ -1175,7 +1382,10 @@
       "typeStatus": {
         "G3-711": "en-only"
       },
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G3-882"
+      ]
     },
     {
       "key": "sv-so-3-072",
@@ -1195,7 +1405,10 @@
         "G2-677": "en-only"
       },
       "newType": "Källkritik: kan man lita på det?",
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G3-468"
+      ]
     },
     {
       "key": "sv-so-3-073",
@@ -1212,7 +1425,10 @@
         "G3-396": "sv",
         "G3-730": "en-only"
       },
-      "published": "sv yes"
+      "published": "sv yes",
+      "final": [
+        "G3-396"
+      ]
     },
     {
       "key": "sv-so-3-074",
@@ -1224,7 +1440,10 @@
       "types": [],
       "typeStatus": {},
       "newType": "Människor flyttar: orsaker och följder",
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G3-239"
+      ]
     },
     {
       "key": "sv-so-3-075",
@@ -1241,7 +1460,10 @@
         "G3-617": "en-only",
         "G3-618": "en-only"
       },
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G3-240"
+      ]
     },
     {
       "key": "sv-so-3-076",
@@ -1253,7 +1475,10 @@
       "types": [],
       "typeStatus": {},
       "newType": "Nyhetsblad: vad, var, när, vem och varför",
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G3-241"
+      ]
     },
     {
       "key": "sv-so-3-077",
@@ -1270,7 +1495,10 @@
         "G2-694": "en-only",
         "G3-725": "en-only"
       },
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G3-725"
+      ]
     },
     {
       "key": "sv-so-3-078",
@@ -1288,7 +1516,10 @@
         "G3-718": "en-only"
       },
       "newType": "Mätdagbok: något som förändras över flera dagar",
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G3-227"
+      ]
     },
     {
       "key": "sv-so-3-079",
@@ -1305,7 +1536,10 @@
         "G3-731": "en-only",
         "G3-732": "en-only"
       },
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G3-731"
+      ]
     },
     {
       "key": "sv-so-3-080",
@@ -1322,7 +1556,10 @@
         "G2-693": "en-only",
         "G3-623": "en-only"
       },
-      "published": "sv no"
+      "published": "sv no",
+      "final": [
+        "G3-228"
+      ]
     }
   ]
 }

@@ -2918,3 +2918,11 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Found by the pathway gate: 10 page families (mostly German) had no previous/next set → placed in `level-set-pathways/sequence.json`.
 - DEFECT-QUEUE: 8 German types + en G1-667 / G2-618 + sv G1-754 to republish (better pictures/wording; nothing false).
 - Next: SWEDISH (d) NOSO-3.
+
+**2026-12-21 (late) — Swedish NOSO-3 LIVE (`03ca7aaf2`), åk 3 NO/SO worksheets.** 33 units against 60 (main 8, two builders 17, review 5, art 2.5).
+- 43 lessons mapped again: 8 already Swedish, 10 types made Swedish, 26 new types (G3-215…228, 230…241), 15 drawings (server copy 632 of 632).
+- One review (60 findings, 13 must: two right answers in 5 types, a timeline without names, a Sweden map without Gotland and Öland, the authority's new name) — all applied in one round; gate 21,600 built + 216 rendered pages 0 failures; DE/EN pages of the hooked types byte-identical.
+- Level Set yfv: 449 noindex pages + 449 PDFs answer 200 live; 26 teaching points; all deploy gates passed, identity unchanged.
+- `match.sv.{no,so}.json` now holds `final` (the live Swedish types) for 151 of the 157 NO/SO lessons F–3; six named in HANDOFF (e).
+- DEFECT-QUEUE: sv G2-749 (same map, islands missing on the live pages).
+- Next: SWEDISH (e) NO/SO units F–3, ≤ 80 units; then (e2) sub plans, checks, checklist pages.

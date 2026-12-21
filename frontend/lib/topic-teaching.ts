@@ -82,6 +82,16 @@ export async function teachingForTopic(locale: string, axis: string, axisKey: st
   // the default pictures (a hub, the homepage) are the first K-3 grade's: preschool (Stage D-4) shows its own only on its
   // own grade page, so the preschool theme units do not change the pictures every other page shows
   const lookFor = (grade: string | undefined) => (looks && ((grade && looks[grade]) || looks[mine.grades.find((g) => g.grade !== 'P' && looks[g.grade])?.grade ?? ''])) || null;
+  // a page of the whole language (a hub, the homepage) hangs one picture per product. A grade need not have every product
+  // (German Kindergarten has no unit checks), so each picture comes from the first grade that HAS it: taking all of them
+  // from one grade left the check card of the German homepage empty (2026-12-21; gate: scripts/homepage/check-homepage-pictures.js)
+  const lookOfLanguage = (): TeachingLookSet | null => {
+    if (!looks) return null;
+    const order = [...mine.grades.filter((g) => g.grade !== 'P'), ...mine.grades.filter((g) => g.grade === 'P')].map((g) => looks[g.grade]).filter(Boolean);
+    const out: TeachingLookSet = {};
+    for (const set of order) for (const k of Object.keys(set) as (keyof TeachingLookSet)[]) if (!out[k]) out[k] = set[k];
+    return Object.keys(out).length ? out : null;
+  };
   const levels = (taxonomy as unknown as { axes: Axes }).axes['educational-level'];
   const levelSlug = axis === 'educational-level' ? levels[axisKey]?.slug?.[locale] : null;
   const base = { unitUi, myUi: mine.ui, gate, plan: tTier('name'), downloadsPerMonth: mine.downloadsPerMonth, teachHref: null as string | null,
@@ -93,7 +103,7 @@ export async function teachingForTopic(locale: string, axis: string, axisKey: st
   }
   // the numbers of the whole language for the two short forms
   const all = { subjects: [], subPlans: gate?.facts.subPlans ?? 0, checks: gate?.facts.checks ?? 0, hasStandards: mine.hasStandards };
-  const hub: TopicTeaching = { ...base, ...all, kind: 'hub', lessons: [], lessonsTotal: 0, look: lookFor(undefined) };
+  const hub: TopicTeaching = { ...base, ...all, kind: 'hub', lessons: [], lessonsTotal: 0, look: lookOfLanguage() };
   if (axis !== 'exercise-type') return hub;
 
   const lessons: TeachingLessonRef[] = [];

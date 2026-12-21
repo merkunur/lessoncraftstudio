@@ -728,6 +728,13 @@ done
 for old in $(ls -1dt "$ARCHIVE"/*/ 2>/dev/null | tail -n +$((KEEP+1))); do rm -rf "${old%/}"; done
 echo "   ✅ staged static = current + ${RETAINED} previous build(s)"
 
+# 5a. Homepage pictures (operator 2026-12-21: the check card of the German homepage hung an empty frame, not for the
+#     first time): the NEW release is started on 127.0.0.1:3098 and every card of the homepage in all 11 languages must
+#     hold a picture that answers. A failure means the switch does NOT happen.
+echo ""
+echo "🖼️  Homepage pictures on the new release..."
+node /opt/lessoncraftstudio/scripts/homepage/check-homepage-pictures.js --release="$(cd "$RELEASE_DIR" && pwd)" --poison 9>&- || { echo "⛔ FATAL: a homepage card has no picture — NOT switched. The live site keeps the previous release. (German/other look pictures: scripts/units/build-looks.js, scripts/units/upload-looks.sh)"; exit 1; }
+
 # 5b. Pre-switch payment gate (2026-12-03 payment review): the NEW release is started on 127.0.0.1:3099 and the full
 #     payment canary + a live checkout probe run against it. A failure means the switch does NOT happen: the live site
 #     keeps the old code, and the operator is e-mailed. A genuine emergency during a Stripe outage (checkout cannot

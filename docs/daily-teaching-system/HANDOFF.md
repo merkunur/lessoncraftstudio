@@ -2,6 +2,12 @@
 
 ## START HERE (2026-12-21, Swedish NO/SO units live) — replace this section at the end of every step; never stack notes
 
+0. **THE 2x USAGE PERIOD IS ON (operator 2026-12-21): PLAN §0.0 first.** Swedish, French, Norwegian and Dutch in parallel, up to
+   12 Opus agents (5 rendering). Where a line below says "2 agents" or "Swedish only / next language after", §0.0 wins.
+   Ready: `scripts/daily/shared-put.js` (tested), `lcs-stage-d/stage-p/` (RESERVED.md, PRIMER-COMMON.md, folders per language).
+   **First to do:** give out numbers in RESERVED.md, write the briefs, then start together: readers sv (two writers: decodable,
+   picture books), readers fr / nl / no (reading order, word list and gate first), Swedish NO/SO checks and sub days (e2), curriculum
+   registration and sorting fr / nl / no, mathematics checks fr / nl / no. No agent has been started yet.
 1. **Measure:** `node scripts/daily/status.js` → `STATUS.md` (measured rows per language + the document index). The
    measurement wins over any prose.
 2. **Read PLAN.md §0 first** (cost discipline, the per-language recipe and budgets), then §13 and only the Part section of
@@ -111,7 +117,7 @@
    `LEVEL_SET_PRINT_ONLY_VARIATIONS` (`frontend/config/interactive-level-set-types.ts`),
    `node scripts/teaching-graph/build-assets.js`, check `out/teaching-graph/screen-rule.txt` has 0 lines for the batch.
    Prefixes used: yfa…yfv; next free **yfw**. Long jobs (generate, publish) run in the background from the main session.
-7. **Rules:** CLAUDE.md + MEMORY.md + PLAN §0. At most 2 opus agents at a time, each with its own files and a PRIMER;
+7. **Rules:** CLAUDE.md + MEMORY.md + PLAN §0. Agents: §0.0 (2x period: up to 12; otherwise 2), each with its own files and a PRIMER;
    decide, do not flag; best SEO always; no tests of self-evident things; worksheet landings ↔ lesson plans are linked at
    render; in-place republish → TRAPS.md "Republish" chain, then `inject-deck-ladder.js --locale=<l> --check` must say
    missing 0 · stale 0; delete leftovers. Local deploy gates:
@@ -122,19 +128,21 @@
    `/<loc>/assessments/placement/<slug>`. A language that gets units also gets my-teaching + teacher-gate strings + looks
    (build-looks + upload-looks) in the same deploy.
 
-## The prompt for the next session (operator 2026-12-21: written at the end of EVERY session, and given to him in the last message)
+## The prompt for the next session
+
+**The operator writes this one himself (2026-12-21).** His prompt decides the goal. If he only writes "continue", run this:
 
 ```
-/goal Complete the WHOLE "indispensable daily teaching system" transformation for SWEDISH before this session ends: every STATUS.md row of Swedish is done, live and verified, INCLUDING THE 300 READERS (60 today), and the prompt for the next language (French) is written. Quality and completeness always come before cost. One finished step is not the goal; the finished language is.
+/goal Complete the WHOLE "indispensable daily teaching system" transformation for SWEDISH, FRENCH, NORWEGIAN and DUTCH, in parallel, under the 2x usage period rules: every STATUS.md row of the four languages done, live and verified, INCLUDING THE 300 READERS of each (Swedish has 60, the others none). Quality, completeness and speed come before cost.
 
-1. Start: run `node scripts/daily/status.js`. Read docs/daily-teaching-system/STATUS.md (Swedish), PLAN.md §0, HANDOFF.md START HERE and the last LOG.md entry. Where they disagree, the measurement wins. Do not re-plan and do not redo what exists.
-2. Work in two lanes from the first hour. Lane 1, THE READERS: from 60 to 300 books, in batches, beside everything else until all 300 are live on their hubs and the homepage. They are a core part of the transformation, never an extra. Lane 2, all other open Swedish items of HANDOFF START HERE in their order, (e2) to (m): the NO/SO checks, sub days and checklist pages; thinking and the open Lgr22 lines; förskoleklass to the bar; svenska åk 1-3 to the bar; NO, SO, teknik and idrott och hälsa to the bar; the preschool themes for förskola; the native audit of the product pages; the Swedish page defects. Each item is a milestone: reviewed, deployed, checked live, logged, HANDOFF current. Then go straight on to the next without stopping.
-3. The goal is met only when: 300 Swedish readers are live, and every other Swedish STATUS row is ✅ (units, breadth like English, every curriculum line taught or ruled out with a reason, all checks, sub plans, checklist pages, year coverage 0 gaps, product pages), everything is visible on the Swedish homepage, hubs, menu and related pages, and no known mistake is left on a live Swedish page (only what needs the maker release waits for the long build after Dutch).
-4. Quality first: native-speaker check and pedagogical check before every publish, one right answer, no answer tells, the picture shows what the word says, every gate run, sample pages read by you. Never cut, thin or postpone anything because of cost. No padding either: every lesson teaches something the Swedish curriculum asks for.
-5. Cost: no limit that stops the work. Avoid waste that adds no quality: reuse before building new, at most 2 opus agents at a time, each with its own files and a PRIMER, no fan-outs. Measure with `node scripts/daily/session-cost.js` at each milestone and write it in the log.
-6. All rules of CLAUDE.md, MEMORY.md and PLAN §0 apply. Decide technical things yourself and report in plain words. Ask me first only for what the rules reserve for me (unlocking protected files, removing live content, sign-in or e-mail code); go on with the other items while you wait.
-7. If the session is interrupted, continue with the same language from HANDOFF START HERE; never start another language before Swedish is complete.
-8. At the end: LOG.md, HANDOFF START HERE, STATUS.md, DEFECT-QUEUE.md and the memory notes updated; everything committed, pushed, deployed and checked live; your own leftovers deleted. Then write me the prompt for the next session in the same form as this one, for the whole of FRENCH (its 300 readers named first), and tell me plainly what is done and what is left.
+1. Start: run `node scripts/daily/status.js`. Read STATUS.md (sv, fr, no, nl), PLAN.md §0 (§0.0 first), HANDOFF.md START HERE and the last LOG.md entry. The measurement wins. Do not re-plan and do not redo what exists.
+2. Up to 12 Opus agents at a time, at most 5 rendering, each with its own files, reserved numbers and a brief that opens with PRIMER-COMMON.md. Shared files only through scripts/daily/shared-put.js.
+3. The readers of all four languages start in the first hour and run until 300 are live in each. Beside them: curriculum, years, pages, units, checks, sub plans and checklist pages. Norwegian literacy and NO/SO follow the finished Swedish subjects.
+4. Quality first: native-speaker check and pedagogical check before every publish, one right answer, no answer tells, the picture shows what the word says, every gate run, sample pages read by you. No padding, no duplicate work, one review and one fix round per batch.
+5. Each finished subject goes live at once. A language is complete only at the full bar of PLAN §0 rules 9b and 9c: every row ✅, visible everywhere, no known mistake on a live page.
+6. All rules of CLAUDE.md, MEMORY.md and PLAN §0 apply. Decide technical things yourself and report in plain words; ask me only for what the rules reserve for me, and go on with the rest while you wait.
+7. After every round: LOG.md, HANDOFF, STATUS, DEFECT-QUEUE and memory updated, committed, pushed, deployed, checked live, leftovers deleted. If usage stops, continue exactly where HANDOFF stands.
+8. When all four are complete: the one long maker release, then the normal rules return. Write me the prompt for FINNISH (its 300 readers named first) and tell me plainly what is done and what is left.
 ```
 
 ## Not without the owner

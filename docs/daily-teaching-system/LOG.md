@@ -2936,3 +2936,10 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Trap: a new plan subject makes the assessments gate ask for its year-check texts (`ui.<l>.json` yearMeta_*, yearLeadEntry_*) at once.
 - Next session: the WHOLE rest of Swedish: readers 60 → 300 beside HANDOFF items (e2) to (m).
 - **Operator rules from this evening (standing):** one session = one WHOLE language, quality and completeness before cost, figures are estimates only; the 300 readers are a core part, started first and named in every goal (PLAN §0 rules 6, 7, 9, 10). STATUS.md now shows the readers first and says per language what is open.
+
+**2026-12-21 (night, 3) — THE 2x USAGE PERIOD: rules changed and protection built; no agent started, nothing published.**
+- Operator: doubled usage and a free reset, as many agents as needed, quality + completeness + speed; Swedish, French, Norwegian and Dutch in parallel. Rules in PLAN §0.0, CLAUDE.md #1 (exception), HANDOFF item 0, memory.
+- `scripts/daily/shared-put.js` + test: one lock, own entries only, another batch's entry refused, 12 writers at once lose nothing, the 19 real shared files keep their exact form.
+- `lcs-stage-d/stage-p/`: RESERVED.md (type numbers measured free and Level Set prefixes per language), PRIMER-COMMON.md.
+- Measured from the transcripts: two agents did about 745 units in 29 h on German; four languages are estimated at 3,000-3,700 units.
+- Next: HANDOFF START HERE item 0, on the operator's own prompt.

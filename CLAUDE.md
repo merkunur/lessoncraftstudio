@@ -3,6 +3,7 @@
 ## 🛑🛑🛑🛑 [#1 RULE — 2026-09-30, STANDING, ABOVE EVERY OTHER RULE] NEVER WASTE THE OPERATOR'S USAGE
 
 A single Rhyming Words task burned HALF the operator's weekly usage on ~40 heavy subagents (content panels, fix rounds, render audits, all in parallel). This must never happen again.
+- **⏳ EXCEPTION, THE 2x USAGE PERIOD (operator 2026-12-21, Daily Teaching System only):** he got doubled usage and a free reset: *"launching as many agents as needed. You shouldn't try to economize but focus on the quality, completeness and speed"*, and *"you can transform Swedish, French, Norwegian and Dutch in parallel"*. Until he ends it or those four languages are complete: up to **12** Opus agents at a time (5 of them rendering), four languages in parallel, `docs/daily-teaching-system/PLAN.md` §0.0. It replaces the agent and one-language limits in this file, not the ban on waste: no duplicate work, no extra review rounds. Afterwards the rules below hold again.
 - **No agent fan-outs.** At most 1–2 subagents per task, only when a task truly cannot be done otherwise. Never several in parallel.
 - **Do the work myself** wherever I can; agents only where I truly cannot.
 - **Estimate the cost first** and state it in one line before any large piece of work; pick the cheapest path that gives a correct result.
@@ -57,7 +58,7 @@ Operator ruling, verbatim: *"Lesson plans should be built. Progress tracking sho
 
 - **Lesson plans are rebuilt** inside curriculum units. The "STOP and ask" instruction of the 2026-05-17 amendment below does not apply to this programme. The bar from 2026-10-28 holds: a plan is assembled from the real content it links to; no generic filler.
 - **Progress tracking is built**: optional, a paid account creates a session link, children's results on interactive sheets go to a teacher dashboard. This supersedes "NO progress tracking" / "no session tracking" in §3.4, §4.4, §11 and the historical games text. Still in force: no student accounts, and no score, streak, timer or ranking on the child's screen.
-- **One session = one whole language (operator 2026-12-21, standing):** the goal of every session is to complete the whole transformation for ONE language (sv → fr → no → nl → fi → da → it → es-MX → pt-BR) before the session ends. **The 300 readers per language are a core part of it, started first, never forgotten.** Quality and completeness always come before cost: unit figures are estimates, never a reason to stop, cut or postpone. Rule #1 still forbids waste (no agent fan-outs, at most 2 agents at a time). PLAN.md §0 rules 6 + 10.
+- **One session = one whole language (operator 2026-12-21, standing; during the 2x usage period sv + fr + no + nl run together, see rule #1):** the goal of every session is to complete the whole transformation for ONE language (sv → fr → no → nl → fi → da → it → es-MX → pt-BR) before the session ends. **The 300 readers per language are a core part of it, started first, never forgotten.** Quality and completeness always come before cost: unit figures are estimates, never a reason to stop, cut or postpone. Rule #1 still forbids waste (no agent fan-outs, at most 2 agents at a time). PLAN.md §0 rules 6 + 10.
 - **Master plan + trigger:** `docs/daily-teaching-system/PLAN.md`; "implement Part N" starts a part. PLANNED ONLY as of 2026-11-11; the remaining activities are built last.
 
 ---

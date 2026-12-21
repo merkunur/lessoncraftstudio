@@ -197,6 +197,21 @@
      ]
     },
     {
+     "point": "P:real-and-made-up-bodies",
+     "types": [
+      "K-184"
+     ],
+     "strand": "science",
+     "hint": "Körperbild: echte Körper und ausgedachte Figuren (G6, 2026-12-21)",
+     "id": "kita-ich-bin-ich",
+     "pages": [
+      "das-bin-ich-k184"
+     ],
+     "titles": {
+      "das-bin-ich-k184": "Echte Körper, gemalte Körper"
+     }
+    },
+    {
      "point": "K:turn-a-shape-into-a-picture",
      "types": [
       "K-770"

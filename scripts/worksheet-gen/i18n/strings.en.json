@@ -11581,5 +11581,105 @@
   "G3-299": {
     "title": "With the set square: drawing parallel and perpendicular lines (German)",
     "instruction": "Check lines, draw a perpendicular and a parallel and count right angles."
+  },
+  "K-183": {
+    "title": "My Treasure Map for You (German)",
+    "instruction": "Tick the map your friend can find the treasure with and the thing with the treasure. Draw your plan."
+  },
+  "K-184": {
+    "title": "Real Bodies, Drawn Bodies (German)",
+    "instruction": "Which figure is not a real person? Tick it. Draw what your body is good at."
+  },
+  "G1-161": {
+    "title": "Sounds from Air: Blowing, Whistling, Squeaking (German)",
+    "instruction": "Tick how the sound is made. Try with bottles and straws and tick."
+  },
+  "G1-162": {
+    "title": "Weather Through the Year (German)",
+    "instruction": "Count in the weather calendar and tick. Which thermometer fits?"
+  },
+  "G2-412": {
+    "title": "Describing a Character: Looks and Traits (German)",
+    "instruction": "Read the story. Tick looks or trait and the sentence that shows it."
+  },
+  "G2-413": {
+    "title": "My Free-Time Week: What Do I Do in the Afternoon? (German)",
+    "instruction": "Count in the table. Read the table and tick."
+  },
+  "G2-414": {
+    "title": "Adapted: Animals and Plants of Meadow and Hedge (German)",
+    "instruction": "Connect. Then tick what the feature helps with."
+  },
+  "G2-415": {
+    "title": "Monument, Festival and Anniversary: Why Do Visitors Come? (German)",
+    "instruction": "Tick what it is. Tick why visitors come."
+  },
+  "G2-416": {
+    "title": "Tripping Hazard Check: Removing Accident Sources (German)",
+    "instruction": "Connect. Tick who removes the accident source."
+  },
+  "G2-417": {
+    "title": "My School Memory Book (German)",
+    "instruction": "Number by date, colour stars for the highlights and write about an animal or a plant."
+  },
+  "G3-200": {
+    "title": "Free Time Around Us: Finding Activities (German)",
+    "instruction": "Read the table of offers and tick."
+  },
+  "G3-201": {
+    "title": "What Does Our Town Remember? Monument, Plaque, Street Name (German)",
+    "instruction": "Connect, tick what the name remembers, and true or false."
+  },
+  "G3-202": {
+    "title": "A T-Shirt from the Factory: What Does It Take? (German)",
+    "instruction": "Number the path of the T-shirt and tick what helps the environment."
+  },
+  "G3-203": {
+    "title": "Levers, Centrifugal Force and Gears at Home (German)",
+    "instruction": "Tick which principle is in the device. Read the teeth of the gears and tick."
+  },
+  "G3-204": {
+    "title": "Building Instructions for My Model (German)",
+    "instruction": "Read the instructions and tick which step is missing. Draw your model and label it."
+  },
+  "G3-205": {
+    "title": "Buildings of Our Region: Nature, Technology, Culture (German)",
+    "instruction": "Connect and tick what you know about the buildings."
+  },
+  "G3-206": {
+    "title": "Code or Secret Writing? Protecting Data (German)",
+    "instruction": "Tick. Decrypt with the secret key. Tick how you protect your data."
+  },
+  "G3-207": {
+    "title": "Festivals and Food: We Research and Present (German)",
+    "instruction": "Read the research card and tick true or false. Connect each question with a good source."
+  },
+  "G3-208": {
+    "title": "Our Classroom as a Model (German)",
+    "instruction": "Tick true or false. Work out the sizes for the model."
+  },
+  "G3-209": {
+    "title": "Input, Processing, Output: How a Machine Works (German)",
+    "instruction": "Tick and work out what the drinks machine gives out."
+  },
+  "G3-210": {
+    "title": "We Program: Commands for the Robot (German)",
+    "instruction": "Follow the programs. Tick where the robot arrives and which program leads to the star."
+  },
+  "G3-211": {
+    "title": "Our Town in 2040: Council Role Play (German)",
+    "instruction": "Tick the reasons for and against. Read the vote."
+  },
+  "G3-212": {
+    "title": "What We Need Our Senses For (German)",
+    "instruction": "Tick what the sense helps with and what helps when a sense is missing."
+  },
+  "G3-213": {
+    "title": "Identifying Meadow Plants (German)",
+    "instruction": "Identify three plants step by step with the key and tick."
+  },
+  "G3-214": {
+    "title": "Traffic Signs and Rules for Cyclists (German)",
+    "instruction": "Tick what the sign means and who goes first at the crossing."
   }
 }

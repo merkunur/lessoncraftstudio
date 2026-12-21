@@ -1,0 +1,306 @@
+{
+ "$comment": "Sachunterricht, Deutsch and Kita/Vorschule (Batch DE-G6, 2026-12-21): lessons added to existing German units for the 28 lines of NEEDS-g6.md, and the Kita-Themen page K-184 (kitaThemen: the caller places it in dep-ich-bin-ich). Written by lcs-stage-d/stage-f/vorschule-de/g6/make-list.js from NEEDS-g6.md and reg.js. No line ruled out.",
+ "add": [
+  {
+   "unit": "dek-oben-unten-links-rechts",
+   "after": "K:scene-search",
+   "point": "K:treasure-map-for-a-friend",
+   "id": "meine-schatzkarte-fuer-dich",
+   "types": [
+    "K-183"
+   ],
+   "title": "Meine Schatzkarte für dich",
+   "line": "BG.7.3.5",
+   "why": "Die Kinder prüfen, mit welcher Karte ein anderes Kind den Schatz findet, und zeichnen selbst eine Schatzkarte, die ein Freund lesen kann."
+  },
+  {
+   "unit": "de1-su-hoeren-und-schall",
+   "after": "2:quiet-loud-sounds",
+   "point": "1:sounds-from-moving-air",
+   "id": "toene-aus-luft",
+   "types": [
+    "G1-161"
+   ],
+   "title": "Töne aus Luft: blasen, pfeifen, quietschen",
+   "line": "SU.1-2.4.2.3",
+   "why": "Die Kinder erzeugen Töne mit bewegter Luft, ordnen Instrumente zu und finden heraus, welche Flasche und welcher Strohhalm am höchsten klingt."
+  },
+  {
+   "unit": "su1-zeit-tag-jahr-frueher-heute",
+   "after": "1:ask-someone-older",
+   "point": "1:weather-through-the-seasons",
+   "id": "wetter-im-jahreslauf",
+   "types": [
+    "G1-162"
+   ],
+   "title": "Wetter im Jahreslauf",
+   "line": "SU.1-2.4.3.1",
+   "why": "Die Kinder ordnen typisches Wetter den vier Jahreszeiten zu, lesen einen Wetterkalender mit Bildsymbolen aus und vergleichen die Jahreszeiten."
+  },
+  {
+   "unit": "de2-buecher-und-maerchen",
+   "after": "1:opinion-and-reason",
+   "point": "2:describe-a-character",
+   "id": "eine-figur",
+   "types": [
+    "G2-412"
+   ],
+   "title": "Eine Figur: Aussehen und Eigenschaften",
+   "line": "D1/2.2.4.4",
+   "why": "Die Kinder beschreiben eine Figur aus einer Geschichte nach Aussehen und Eigenschaften und belegen eine Eigenschaft mit einem Satz aus dem Text."
+  },
+  {
+   "unit": "de2-su-gesund-bleiben",
+   "after": "2:signs-after-a-bite",
+   "point": "2:my-free-time-week",
+   "id": "meine-freizeitwoche",
+   "types": [
+    "G2-413"
+   ],
+   "title": "Meine Freizeitwoche: Was mache ich am Nachmittag?",
+   "line": "HSU1/2.2.2.4",
+   "why": "Die Kinder ordnen Freizeitbeschäftigungen, werten eine Freizeitwoche in einer Tabelle aus und planen eine abwechslungsreichere eigene Woche."
+  },
+  {
+   "unit": "su2-wiese-und-hecke",
+   "after": "2:food-chains#pflanze-schnecke-amsel-eine",
+   "point": "2:meadow-and-hedge-adaptations",
+   "id": "angepasst",
+   "types": [
+    "G2-414"
+   ],
+   "title": "Angepasst: Tiere und Pflanzen in Wiese und Hecke",
+   "line": "HSU1/2.3.1.3",
+   "why": "Die Kinder beschreiben, wie heimische Tiere und Pflanzen von Wiese und Hecke mit ihren Körpermerkmalen an ihren Lebensraum angepasst sind."
+  },
+  {
+   "unit": "de2-su-frueher-heute-morgen",
+   "after": "2:german-holidays",
+   "point": "2:history-brings-visitors",
+   "id": "denkmal-fest-und-jubilaeum",
+   "types": [
+    "G2-415"
+   ],
+   "title": "Denkmal, Fest und Jubiläum: Warum kommen Besucher?",
+   "line": "HSU1/2.4.1.i3",
+   "why": "Die Kinder unterscheiden Baudenkmäler, historische Feste und Ausstellungen und erklären, warum sie Besucher in den Ort bringen."
+  },
+  {
+   "unit": "de2-su-frueher-heute-morgen",
+   "after": "2:history-brings-visitors#denkmal-fest-und-jubilaeum",
+   "point": "2:my-school-memory-book",
+   "id": "mein-schulerinnerungsbuch",
+   "types": [
+    "G2-417"
+   ],
+   "title": "Mein Schulerinnerungsbuch",
+   "line": "SU.1-2.6.1.1, SU.1-2.6.1.2, SU.1-2.6.1.3",
+   "why": "Die Kinder halten Erinnerungen an die ersten Schuljahre fest, bewerten gemeinsame und eigene Höhepunkte und sammeln Tiere und Pflanzen, die ihnen wichtig waren."
+  },
+  {
+   "unit": "su2-feuer-notruf-berufe",
+   "after": "2:stop-think-choose",
+   "point": "2:remove-accident-sources",
+   "id": "stolperfallen-check",
+   "types": [
+    "G2-416"
+   ],
+   "title": "Stolperfallen-Check: Unfallquellen beseitigen",
+   "line": "SU.1-2.2.5.2",
+   "why": "Die Kinder finden Stolperfallen und andere Unfallquellen in Klassenzimmer und Wohnung und beseitigen sie selbst oder holen einen Erwachsenen."
+  },
+  {
+   "unit": "su3-gesund-bleiben",
+   "after": "3:every-child-deserves-care",
+   "point": "3:active-leisure-nearby",
+   "id": "freizeit-in-unserer-umgebung",
+   "types": [
+    "G3-200"
+   ],
+   "title": "Freizeit in unserer Umgebung: Angebote finden",
+   "line": "HSU3/4.2.2.4",
+   "why": "Die Kinder lernen Freizeitangebote ihrer Umgebung kennen, lesen einen Angebotsplan aus und planen, eines auszuprobieren."
+  },
+  {
+   "unit": "su3-gesund-bleiben",
+   "after": "3:active-leisure-nearby#freizeit-in-unserer-umgebung",
+   "point": "3:what-our-senses-do",
+   "id": "wozu-wir-unsere-sinne-brauchen",
+   "types": [
+    "G3-212"
+   ],
+   "title": "Wozu wir unsere Sinne brauchen",
+   "line": "SU.3.2.1.1",
+   "why": "Die Kinder erklären, wozu die Sinnesorgane dienen (warnen, sich orientieren, sich verständigen) und was sich ändert, wenn ein Sinn ausfällt."
+  },
+  {
+   "unit": "de3-su-spuren-der-vergangenheit",
+   "after": "3:history-in-media",
+   "point": "3:what-our-place-remembers",
+   "id": "woran-erinnert-unser-ort-denkmal-tafel-strassenname",
+   "types": [
+    "G3-201"
+   ],
+   "title": "Woran erinnert unser Ort? Denkmal, Tafel, Straßenname",
+   "line": "HSU3/4.4.3.2",
+   "why": "Die Kinder lernen Formen der Erinnerung in ihrer Region kennen (Denkmal, Gedenktafel, Stolperstein, Straßenname) und sprechen über ihre Bedeutung."
+  },
+  {
+   "unit": "de3-su-arbeit-und-technik",
+   "after": "3:jobs-for-everyone",
+   "point": "3:mass-production-and-resources",
+   "id": "ein-t-shirt-aus-der-fabrik",
+   "types": [
+    "G3-202"
+   ],
+   "title": "Ein T-Shirt aus der Fabrik: Was braucht es?",
+   "line": "HSU3/4.6.1.4",
+   "why": "Die Kinder verfolgen den Weg eines T-Shirts aus der Massenproduktion, erkennen den Verbrauch von Wasser, Energie und Rohstoffen und bewerten, was der Umwelt hilft."
+  },
+  {
+   "unit": "de3-su-arbeit-und-technik",
+   "after": "3:mass-production-and-resources#ein-t-shirt-aus-der-fabrik",
+   "point": "3:levers-spin-and-gears",
+   "id": "hebel-fliehkraft-und-zahnraeder-im-haushalt",
+   "types": [
+    "G3-203"
+   ],
+   "title": "Hebel, Fliehkraft und Zahnräder im Haushalt",
+   "line": "HSU3/4.6.1.i1",
+   "why": "Die Kinder erkennen Hebel, Fliehkraft und Zahnradgetriebe in Haushaltsgeräten und erklären, wie sie die Arbeit erleichtern."
+  },
+  {
+   "unit": "de3-su-arbeit-und-technik",
+   "after": "3:levers-spin-and-gears#hebel-fliehkraft-und-zahnraeder-im-haushalt",
+   "point": "3:input-processing-output",
+   "id": "eingabe-verarbeitung-ausgabe",
+   "types": [
+    "G3-209"
+   ],
+   "title": "Eingabe, Verarbeitung, Ausgabe: So arbeitet ein Automat",
+   "line": "SU.5.1.k3",
+   "why": "Die Kinder spielen einen Getränkeautomaten nach und ordnen die Schritte von Geräten nach dem EVA-Prinzip (Eingabe, Verarbeitung, Ausgabe)."
+  },
+  {
+   "unit": "de3-su-bruecken-und-balance",
+   "after": "3:combine-materials",
+   "point": "3:write-building-instructions",
+   "id": "bauanleitung-fuer-mein-modell",
+   "types": [
+    "G3-204"
+   ],
+   "title": "Bauanleitung für mein Modell",
+   "line": "HSU3/4.6.2.2",
+   "why": "Die Kinder ordnen Bauschritte, prüfen eine Bauanleitung auf Lücken und zeichnen und beschreiben ihr eigenes Modell so, dass ein anderes Kind es nachbauen kann."
+  },
+  {
+   "unit": "de3-su-bruecken-und-balance",
+   "after": "3:write-building-instructions#bauanleitung-fuer-mein-modell",
+   "point": "3:landmarks-nature-and-technique",
+   "id": "bauwerke-unserer-region",
+   "types": [
+    "G3-205"
+   ],
+   "title": "Bauwerke unserer Region: Natur, Technik, Kultur",
+   "line": "HSU3/4.6.2.4, HSU3/4.6.2.i3",
+   "why": "Die Kinder erklären an Beispielen, wie Lage und Baustoffe der Region, Bautechnik und Bedeutung bekannter Brücken, Burgen und Kirchen zusammenhängen."
+  },
+  {
+   "unit": "de3-su-medien-und-konsum",
+   "after": "3:media-safety#persoenliche-daten-online-schuetzen",
+   "point": "3:code-or-encryption",
+   "id": "code-oder-geheimschrift-daten-schuetzen",
+   "types": [
+    "G3-206"
+   ],
+   "title": "Code oder Geheimschrift? Daten schützen",
+   "line": "SU.1.1.k6",
+   "why": "Die Kinder unterscheiden eine offene Codierung von einer Verschlüsselung mit geheimem Schlüssel und lernen, wie man persönliche Daten schützt."
+  },
+  {
+   "unit": "su3-kinderrechte-mitbestimmung-medien",
+   "after": "2:equal-worth",
+   "point": "3:research-customs-and-food",
+   "id": "feste-und-essen",
+   "types": [
+    "G3-207"
+   ],
+   "title": "Feste und Essen: Wir recherchieren und präsentieren",
+   "line": "SU.1.3.k1",
+   "why": "Die Kinder recherchieren Feste, Bräuche und Essen einer Kultur aus ihrem Alltag mit Interview, Buch und Kindersuchmaschine und präsentieren sie."
+  },
+  {
+   "unit": "su3-orientierung",
+   "after": "3:map-types",
+   "point": "3:model-and-reality",
+   "id": "unser-klassenzimmer-als-modell",
+   "types": [
+    "G3-208"
+   ],
+   "title": "Unser Klassenzimmer als Modell",
+   "line": "SU.4.1.k2",
+   "why": "Die Kinder bauen ein einfaches Modell ihres Klassenzimmers und beschreiben, wie Modell und Wirklichkeit zusammenhängen (verkleinert, vereinfacht, von oben)."
+  },
+  {
+   "unit": "su3-orientierung",
+   "after": "3:model-and-reality#unser-klassenzimmer-als-modell",
+   "point": "3:cycling-signs-and-rules",
+   "id": "verkehrszeichen-und-regeln-fuer-radfahrer",
+   "types": [
+    "G3-214"
+   ],
+   "title": "Verkehrszeichen und Regeln für Radfahrer",
+   "line": "SU.3.5.4.1",
+   "why": "Die Kinder lernen Verkehrszeichen, Vorfahrtsregeln und Handzeichen für Radfahrer kennen und wenden sie an Kreuzungen an."
+  },
+  {
+   "unit": "de3-logik-werkstatt",
+   "after": "3:logic-grids#zwei-merkmale",
+   "point": "3:program-a-sequence",
+   "id": "wir-programmieren",
+   "types": [
+    "G3-210"
+   ],
+   "title": "Wir programmieren: Befehle für den Roboter",
+   "line": "SU.5.1.k4",
+   "why": "Die Kinder lesen und schreiben Pfeilprogramme für einen Roboter auf einem Feld, führen sie aus und finden einen falschen Befehl."
+  },
+  {
+   "unit": "de3-su-unsere-gemeinde",
+   "after": "3:nonprofits-civic-groups",
+   "point": "3:community-role-play",
+   "id": "unser-ort-im-jahr-2040",
+   "types": [
+    "G3-211"
+   ],
+   "title": "Unser Ort im Jahr 2040: Rollenspiel Gemeinderat",
+   "line": "SU.6.2.k3",
+   "why": "Die Kinder spielen eine Gemeinderatssitzung über die Zukunft ihres Ortes, vertreten eine Rolle mit Gründen und werten eine Abstimmung aus."
+  },
+  {
+   "unit": "su3-der-wald",
+   "after": "2:forest-species-hunt",
+   "point": "3:identify-meadow-plants",
+   "id": "wiesenpflanzen-bestimmen",
+   "types": [
+    "G3-213"
+   ],
+   "title": "Wiesenpflanzen bestimmen",
+   "line": "SU.3.3.3.2",
+   "why": "Die Kinder bestimmen häufige Wiesenpflanzen wie Löwenzahn, Margerite und Rotklee mit einem Bestimmungsschlüssel nach Blütenfarbe, Blütenform und Höhe."
+  }
+ ],
+ "kitaThemen": [
+  {
+   "unit": "dep-ich-bin-ich",
+   "point": "P:real-and-made-up-bodies",
+   "id": "echte-koerper-gemalte-koerper",
+   "types": [
+    "K-184"
+   ],
+   "title": "Echte Körper, gemalte Körper",
+   "line": "BG.3.7.5",
+   "why": "Die Kinder unterscheiden echte Menschen in vielen Körperformen von ausgedachten Spiel- und Comicfiguren und malen, was ihr eigener Körper kann."
+  }
+ ]
+}

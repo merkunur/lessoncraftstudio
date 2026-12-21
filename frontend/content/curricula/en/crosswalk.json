@@ -8547,6 +8547,10 @@
    ],
    "by": "code"
   },
+  "1:weather-through-the-seasons": {
+   "none": "the point names no standard of these documents (\"DE SU.1-2.4.3.1\")",
+   "by": "code"
+  },
   "1:life-cycles": {
    "rows": [
     {
@@ -8726,6 +8730,10 @@
      "grade": "1"
     }
    ],
+   "by": "code"
+  },
+  "1:sounds-from-moving-air": {
+   "none": "the point names no standard of these documents (\"DE SU.1-2.4.2.3\")",
    "by": "code"
   },
   "1:predict-test-pushes-pulls": {
@@ -9071,6 +9079,10 @@
     }
    ],
    "by": "review"
+  },
+  "2:meadow-and-hedge-adaptations": {
+   "none": "the point names no standard of these documents (\"DE HSU1/2.3.1.3\")",
+   "by": "code"
   },
   "2:body-parts-food-water-air": {
    "none": "NGSS ties external parts to survival in 1-LS1-1 as a design task and in 4-LS1-1 (grade 4); none fits this page.",
@@ -9436,6 +9448,10 @@
    "none": "the point names no standard of these documents (\"READINESS:the-eye\")",
    "by": "code"
   },
+  "3:what-our-senses-do": {
+   "none": "the point names no standard of these documents (\"DE SU.3.2.1.1\")",
+   "by": "code"
+  },
   "3:water-cycle": {
    "rows": [
     {
@@ -9537,6 +9553,10 @@
    "none": "the point names no standard of these documents (\"DE:paper-profiles\")",
    "by": "code"
   },
+  "3:write-building-instructions": {
+   "none": "the point names no standard of these documents (\"DE HSU3/4.6.2.2\")",
+   "by": "code"
+  },
   "3:flower-parts": {
    "rows": [
     {
@@ -9545,6 +9565,10 @@
      "grade": "4"
     }
    ],
+   "by": "code"
+  },
+  "3:identify-meadow-plants": {
+   "none": "the point names no standard of these documents (\"DE SU.3.3.3.2\")",
    "by": "code"
   },
   "3:grain-types": {
@@ -9686,6 +9710,10 @@
    "none": "the point names no standard of these documents (\"DE:balance-devices\")",
    "by": "code"
   },
+  "3:levers-spin-and-gears": {
+   "none": "the point names no standard of these documents (\"DE HSU3/4.6.1.i1\")",
+   "by": "code"
+  },
   "3:plan-push-pull-test": {
    "rows": [
     {
@@ -9794,6 +9822,10 @@
   },
   "3:how-a-device-works": {
    "none": "the point names no standard of these documents (\"DE:how-a-device-works\")",
+   "by": "code"
+  },
+  "3:input-processing-output": {
+   "none": "the point names no standard of these documents (\"DE SU.5.1.k3\")",
    "by": "code"
   },
   "3:energy-sources": {
@@ -9947,6 +9979,10 @@
     }
    ],
    "by": "review"
+  },
+  "K:treasure-map-for-a-friend": {
+   "none": "the point names no standard of these documents (\"DE BG 7.3.5\")",
+   "by": "code"
   },
   "K:places-on-the-school-map": {
    "rows": [
@@ -10958,6 +10994,10 @@
    ],
    "by": "review"
   },
+  "2:my-school-memory-book": {
+   "none": "the point names no standard of these documents (\"DE SU.1-2.6.1.1 / SU.1-2.6.1.2 / SU.1-2.6.1.3\")",
+   "by": "code"
+  },
   "2:technology-then-now": {
    "rows": [
     {
@@ -11033,6 +11073,10 @@
   },
   "2:famous-buildings": {
    "none": "the point names no standard of these documents (\"DE:famous-buildings\")",
+   "by": "code"
+  },
+  "2:history-brings-visitors": {
+   "none": "the point names no standard of these documents (\"DE HSU1/2.4.1.i3\")",
    "by": "code"
   },
   "2:the-two-pledges": {
@@ -11272,6 +11316,10 @@
    ],
    "by": "review"
   },
+  "3:model-and-reality": {
+   "none": "the point names no standard of these documents (\"DE SU.4.1.k2\")",
+   "by": "code"
+  },
   "3:grid-map": {
    "rows": [
     {
@@ -11338,6 +11386,10 @@
     }
    ],
    "by": "review"
+  },
+  "3:landmarks-nature-and-technique": {
+   "none": "the point names no standard of these documents (\"DE HSU3/4.6.2.4 / HSU3/4.6.2.i3\")",
+   "by": "code"
   },
   "3:community-problem": {
    "rows": [
@@ -11510,6 +11562,10 @@
    "none": "the point names no standard of these documents (\"DE:local-history-timeline\")",
    "by": "code"
   },
+  "3:what-our-place-remembers": {
+   "none": "the point names no standard of these documents (\"DE HSU3/4.4.3.2\")",
+   "by": "code"
+  },
   "3:then-and-now": {
    "rows": [
     {
@@ -11613,6 +11669,10 @@
    "none": "the point names no standard of these documents (\"DE:craft-to-factory\")",
    "by": "code"
   },
+  "3:mass-production-and-resources": {
+   "none": "the point names no standard of these documents (\"DE HSU3/4.6.1.4\")",
+   "by": "code"
+  },
   "3:jobs-for-everyone": {
    "none": "the point names no standard of these documents (\"DE:jobs-for-everyone\")",
    "by": "code"
@@ -11663,6 +11723,10 @@
   },
   "3:mayor-and-council": {
    "none": "the point names no standard of these documents (\"DE:mayor-and-council\")",
+   "by": "code"
+  },
+  "3:community-role-play": {
+   "none": "the point names no standard of these documents (\"DE SU.6.2.k3\")",
    "by": "code"
   },
   "3:three-branches": {
@@ -11772,6 +11836,10 @@
   "3:cultural-celebrations": {
    "none": "C3 3-5 names no standard for cultural or ethnic celebrations.",
    "by": "review"
+  },
+  "3:research-customs-and-food": {
+   "none": "the point names no standard of these documents (\"DE SU.1.3.k1\")",
+   "by": "code"
   },
   "3:writers-artists-heritage": {
    "none": "C3 names no 3-5 standard on writers and artists who keep a community's heritage; D2.Geo.6.3-5 asks how culture shapes a place.",
@@ -12001,6 +12069,10 @@
     }
    ],
    "by": "review"
+  },
+  "P:real-and-made-up-bodies": {
+   "none": "the point names no standard of these documents (\"READINESS:real-and-made-up-bodies\")",
+   "by": "code"
   },
   "K:calm-down": {
    "rows": [
@@ -12510,6 +12582,10 @@
    "none": "the point names no standard of these documents (\"READINESS:tool-safety\")",
    "by": "code"
   },
+  "2:remove-accident-sources": {
+   "none": "the point names no standard of these documents (\"DE SU.1-2.2.5.2\")",
+   "by": "code"
+  },
   "2:healthy-habits-why": {
    "rows": [
     {
@@ -12604,6 +12680,10 @@
     }
    ],
    "by": "review"
+  },
+  "2:my-free-time-week": {
+   "none": "the point names no standard of these documents (\"DE HSU1/2.2.2.4\")",
+   "by": "code"
   },
   "2:who-helps-me-choose": {
    "rows": [
@@ -12848,6 +12928,10 @@
    "none": "the point names no standard of these documents (\"READINESS:safe-bicycle\")",
    "by": "code"
   },
+  "3:cycling-signs-and-rules": {
+   "none": "the point names no standard of these documents (\"DE SU.3.5.4.1\")",
+   "by": "code"
+  },
   "3:anticipate-traffic-dangers": {
    "none": "the point names no standard of these documents (\"READINESS:anticipate-traffic-dangers\")",
    "by": "code"
@@ -12931,6 +13015,10 @@
     }
    ],
    "by": "review"
+  },
+  "3:active-leisure-nearby": {
+   "none": "the point names no standard of these documents (\"DE HSU3/4.2.2.4\")",
+   "by": "code"
   },
   "3:what-sways-my-choices": {
    "rows": [
@@ -13594,8 +13682,16 @@
    "none": "the point names no standard of these documents (\"LOGIC\")",
    "by": "code"
   },
+  "3:code-or-encryption": {
+   "none": "the point names no standard of these documents (\"DE SU.1.1.k6\")",
+   "by": "code"
+  },
   "3:latin-square-sudoku": {
    "none": "the point names no standard of these documents (\"LOGIC\")",
+   "by": "code"
+  },
+  "3:program-a-sequence": {
+   "none": "the point names no standard of these documents (\"DE SU.5.1.k4\")",
    "by": "code"
   },
   "K:put-materials-back": {

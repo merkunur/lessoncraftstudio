@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings (redrawn and new library pictures, r10/INTEGRATION.md) the owner accepted, locked like the image library (tools/art-guard.js --set=colour). Keys are \"<theme>/<noun>\" (art-src/colour/<theme>/<noun>.svg). Never delete, move or overwrite one; a deliberate fix goes --set=colour --unlock=<theme>/<noun> → change → --lock.",
  "set": "colour",
- "count": 532,
+ "count": 550,
  "files": {
   "4th of July/balloon": "8e1df030c5ceb76557945a5904582b661b9bf6cf",
   "4th of July/drum": "c18e00eed7e07e7c49e7a59392eae0d52184ec94",
@@ -220,6 +220,7 @@
   "post office/truck": "e29b3bb9e15de988c792a5430f825ad96a9b9e0b",
   "reptiles and Amphibians/cobra": "ff4ed7305d1d8c8a18c2a3f0a79c7eaa508a4233",
   "sachunterricht/ackerbau": "613318f9538e8fe3c3a0566d1433327843d23b07",
+  "sachunterricht/actionfigur": "599bc4b3ef74b93c7a1cc743058a8b06ac7696e0",
   "sachunterricht/adventsstjarna": "44800573aaf16ff2c4bc3f103c1e65330460a8b9",
   "sachunterricht/ahornfrucht": "9187c42359c9b79817f6f43e2cd602525266aa53",
   "sachunterricht/altoel-gully": "cf60bb12a92d8a588bc27bb3eb09762a990a2812",
@@ -249,6 +250,7 @@
   "sachunterricht/bueroklammer": "80eaff45e8fe4e28085d8dca84b58521da1aaa40",
   "sachunterricht/burg": "4706ca35bad401e067f351050fe1fbb82329058d",
   "sachunterricht/chanukkia": "aff32a7a46e9185872038878b8aa5b012820315a",
+  "sachunterricht/comic-heldin": "55538547c93d3d84b6252e20f0f058deb87d7667",
   "sachunterricht/dorf": "f6c65a1e0d5cbc4894bf9a5d9c17bfc98d4c0257",
   "sachunterricht/dreidel": "7a1783df38c5ad3e1706073c77af71cd691aea75",
   "sachunterricht/dusche": "e4b3fc79e22e9dac1aac0151999c37e970b673ab",
@@ -271,6 +273,8 @@
   "sachunterricht/fingerhut": "b8c23d07f9dc4f3082d7eef2bf1d75912529d2d3",
   "sachunterricht/fjallskivling": "fef18f2216e9a959ca4454985cafd8d44a1fe300",
   "sachunterricht/foto-verschicken": "6f02a6549df63a549f2daa79205f187b21bb7c28",
+  "sachunterricht/frau-kraeftig": "8b6e29650c0e2a1ad2d9ecd56221ac67ce7a6679",
+  "sachunterricht/frau-rund": "2cba63389576bcdf4d6f8e02360081c6e70419a3",
   "sachunterricht/frost-ruta": "10a761633e0864f7a499678cb814d695abe7b22f",
   "sachunterricht/fuesse-baumeln": "5cdc03a02bca14c2b4a16fa2ac606a98f7cac0ea",
   "sachunterricht/fuesse-gut": "fcaa1cf8d2679d7f500ded7b60bd8f6b45bb15bc",
@@ -315,6 +319,7 @@
   "sachunterricht/jul-resan": "f6627a346e721742d40744075c3d5a755f112902",
   "sachunterricht/jul-stall": "3492b1251559b8d90e6179d1901d02e5995f53fe",
   "sachunterricht/jul-visemannen": "e00c16418ddf7130da13c07ee5dc094ec933aa90",
+  "sachunterricht/junge-brille": "8e08238d9cf0273d5e52d6f885763f470e9a0b25",
   "sachunterricht/kakaopulver": "7261d7647cb169153d070ea9724fe8e4a9432612",
   "sachunterricht/kantarell": "7359e4777304c020f7bee971a227ce022558a293",
   "sachunterricht/kapsylopnare": "f0b9a80e552193afa946641fd75428406713d937",
@@ -352,7 +357,9 @@
   "sachunterricht/lonn": "416032aab9ebae1f33a0070551246862353e2995",
   "sachunterricht/luciakrona": "ab59e05c77085b5307c254fe89ea4229308a8e18",
   "sachunterricht/lussekatt": "029fda5a0b6f0542d17fdafcbeeb40efbd9de976",
+  "sachunterricht/maedchen-rollstuhl": "348ebc086acee8d3863890cc8f8300d80af7f02d",
   "sachunterricht/maehdrescher": "18e65053db0ca03e972803e66e6f0566eccc5e34",
+  "sachunterricht/mann-lang": "f6e8bba2be88b07f7ad44300e3a303aa70d45b01",
   "sachunterricht/martin-reitet": "b9b9d7b45100c4c1afe75fdaaed73dbb742e40ff",
   "sachunterricht/martin-sieht-bettler": "132946d163439d8c3ac7d206e568b862cb7d760a",
   "sachunterricht/martin-teilt-mantel": "262bb3843c5d6a43b306f30424b33907ac090384",
@@ -361,6 +368,7 @@
   "sachunterricht/medikamente-toilette": "ccefead79db9e5896462ff115365261bb208ceb2",
   "sachunterricht/meise": "8dca9fd908293857f438f04de9f29d3494c5f8a9",
   "sachunterricht/minarett": "ffdd10c6de717fe7a6faa68294f1d333d079e43a",
+  "sachunterricht/modepuppe": "d93c1c2c78e481aa1759ffb3580650a99ffd69eb",
   "sachunterricht/moske": "3b8d735d29b17a172bfca4a1037706b582a5a0d2",
   "sachunterricht/mossa": "3717800ef238bd7703ee9783b9b4b86646826aaa",
   "sachunterricht/muehle": "b1054c4b0a42c49b040e116e3ac9afff950ce502",
@@ -371,7 +379,17 @@
   "sachunterricht/nikolaus": "7ae1fe11b80b047543b888443a4a241efe61e38e",
   "sachunterricht/oel-in-den-abfluss": "fa87c99e37c785538152068516ce6f3738bd8e76",
   "sachunterricht/ohrstoepsel-konzert": "053e6e60f9fcede67d2ba3edbd4430f49377cbac",
+  "sachunterricht/opa-bauch": "540682c47389f030a47819eda780e28f3582dee2",
   "sachunterricht/pessach": "83b028200db5811974b684fcee721790ae13214b",
+  "sachunterricht/pflanze-gaensebluemchen": "9ef05f5e2d0edcb6587b46fdee4a439739b8e89d",
+  "sachunterricht/pflanze-hahnenfuss": "44490cf43283b2c9a10ec0308a62b0552400f4c9",
+  "sachunterricht/pflanze-loewenzahn": "aaf2cdb005a91deddcdb1a5d0ec58e8c896f36e1",
+  "sachunterricht/pflanze-margerite": "34292dd5692165ebfb35ac70dd063cf9579045c1",
+  "sachunterricht/pflanze-rotklee": "3debf4d261b715be3276319902f8d826eba6a636",
+  "sachunterricht/pflanze-schafgarbe": "a7c6b1b84d5497681661c9299ab21cfffc254c98",
+  "sachunterricht/pflanze-spitzwegerich": "1f8d140fb14f49f322b5ea7ee1c9bfa3ed8b812e",
+  "sachunterricht/pflanze-weissklee": "2fe824942de53f9b9948e3dba7446fc8fe89d491",
+  "sachunterricht/pflanze-wiesenglockenblume": "4cdf93ca45c71fc186525b554912c12c425c5d7c",
   "sachunterricht/pflanzkelle": "8fa9fef5e33b2600c79c387f1adc9cbbce90ef7f",
   "sachunterricht/pflaster": "15c66c9212425db21e23cee8fd602862f25d7268",
   "sachunterricht/plastikbeutel": "18bcd6935a4686e30cf3972efba682044721849d",
@@ -1840,6 +1858,13 @@
    "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/actionfigur": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/adventsstjarna": {
    "kind": "new",
    "vocabKey": null,
@@ -2043,6 +2068,13 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/comic-heldin": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/dorf": {
    "kind": "new",
    "vocabKey": null,
@@ -2196,6 +2228,20 @@
    "page": true,
    "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
    "accepted": "2026-12-17"
+  },
+  "sachunterricht/frau-kraeftig": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/frau-rund": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/frost-ruta": {
    "kind": "new",
@@ -2505,6 +2551,13 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/junge-brille": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/kakaopulver": {
    "kind": "new",
    "vocabKey": null,
@@ -2764,12 +2817,26 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/maedchen-rollstuhl": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/maehdrescher": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/mann-lang": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/martin-reitet": {
    "kind": "new",
@@ -2826,6 +2893,13 @@
    "page": true,
    "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
    "accepted": "2026-12-17"
+  },
+  "sachunterricht/modepuppe": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/moske": {
    "kind": "new",
@@ -2897,12 +2971,82 @@
    "row": "German Sachunterricht Klasse 3 page drawings, batch F (Klasse-3 teacher review 2026-12-09)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/opa-bauch": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/pessach": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/pflanze-gaensebluemchen": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/pflanze-hahnenfuss": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/pflanze-loewenzahn": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/pflanze-margerite": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/pflanze-rotklee": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/pflanze-schafgarbe": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/pflanze-spitzwegerich": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/pflanze-weissklee": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/pflanze-wiesenglockenblume": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/pflanzkelle": {
    "kind": "new",

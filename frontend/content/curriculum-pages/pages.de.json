@@ -7585,10 +7585,10 @@
    "metaDescription": "Die Lernbereiche des LehrplanPLUS Deutsch für die Jahrgangsstufen 1 und 2 in Bayern, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern und mit dem, was noch fehlt.",
    "counts": {
     "objectives": 112,
-    "taught": 109,
+    "taught": 110,
     "near": 0,
     "open": 0,
-    "lessons": 160,
+    "lessons": 161,
     "parts": 20,
     "partsTaught": 20
    },
@@ -8321,7 +8321,7 @@
        "state": "taught",
        "counts": {
         "objectives": 8,
-        "taught": 7
+        "taught": 8
        },
        "units": [
         {
@@ -8358,6 +8358,10 @@
           {
            "n": 8,
            "title": "Eine Figur spielen: Stimme und Bewegung"
+          },
+          {
+           "n": 13,
+           "title": "Eine Figur: Aussehen und Eigenschaften"
           }
          ]
         },
@@ -19864,7 +19868,7 @@
     "taught": 101,
     "near": 0,
     "open": 0,
-    "lessons": 194,
+    "lessons": 197,
     "parts": 15,
     "partsTaught": 15
    },
@@ -20366,6 +20370,10 @@
           {
            "n": 2,
            "title": "Mein Gesundheitsziel und wer mir hilft"
+          },
+          {
+           "n": 6,
+           "title": "Meine Freizeitwoche: Was mache ich am Nachmittag?"
           }
          ]
         },
@@ -20510,6 +20518,10 @@
           {
            "n": 7,
            "title": "Pflanze, Schnecke, Amsel: eine Nahrungskette"
+          },
+          {
+           "n": 8,
+           "title": "Angepasst: Tiere und Pflanzen in Wiese und Hecke"
           }
          ]
         },
@@ -20990,6 +21002,10 @@
           {
            "n": 8,
            "title": "Feiertage in Deutschland: wann und warum"
+          },
+          {
+           "n": 9,
+           "title": "Denkmal, Fest und Jubiläum: Warum kommen Besucher?"
           }
          ]
         }
@@ -21513,7 +21529,7 @@
     "taught": 120,
     "near": 0,
     "open": 0,
-    "lessons": 120,
+    "lessons": 126,
     "parts": 15,
     "partsTaught": 15
    },
@@ -21874,6 +21890,10 @@
           {
            "n": 8,
            "title": "Jedes Kind hat ein Recht auf Schutz"
+          },
+          {
+           "n": 9,
+           "title": "Freizeit in unserer Umgebung: Angebote finden"
           }
          ]
         },
@@ -22365,6 +22385,10 @@
           {
            "n": 6,
            "title": "Ritter im Film: Wie war es wirklich?"
+          },
+          {
+           "n": 7,
+           "title": "Woran erinnert unser Ort? Denkmal, Tafel, Straßenname"
           }
          ]
         }
@@ -22678,6 +22702,14 @@
           {
            "n": 4,
            "title": "Fahrradklingel und Taschenlampe: Wie funktioniert das?"
+          },
+          {
+           "n": 6,
+           "title": "Ein T-Shirt aus der Fabrik: Was braucht es?"
+          },
+          {
+           "n": 7,
+           "title": "Hebel, Fliehkraft und Zahnräder im Haushalt"
           }
          ]
         }
@@ -22735,6 +22767,14 @@
           {
            "n": 4,
            "title": "Materialien verbinden: Dinge bauen"
+          },
+          {
+           "n": 5,
+           "title": "Bauanleitung für mein Modell"
+          },
+          {
+           "n": 6,
+           "title": "Bauwerke unserer Region: Natur, Technik, Kultur"
           }
          ]
         }
@@ -22764,10 +22804,10 @@
    "metaDescription": "Die Bereiche und Schwerpunkte des Lehrplans Sachunterricht NRW für die Grundschule, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern.",
    "counts": {
     "objectives": 98,
-    "taught": 91,
+    "taught": 94,
     "near": 0,
     "open": 0,
-    "lessons": 263,
+    "lessons": 269,
     "parts": 17,
     "partsTaught": 17
    },
@@ -22931,6 +22971,10 @@
           {
            "n": 6,
            "title": "Sicher im Internet: persönliche Daten schützen"
+          },
+          {
+           "n": 7,
+           "title": "Code oder Geheimschrift? Daten schützen"
           }
          ]
         },
@@ -23133,6 +23177,10 @@
           {
            "n": 8,
            "title": "Gleich viel wert: Wenn jemand schlecht behandelt wird"
+          },
+          {
+           "n": 9,
+           "title": "Feste und Essen: Wir recherchieren und präsentieren"
           }
          ]
         },
@@ -24162,6 +24210,10 @@
           {
            "n": 7,
            "title": "Stadtplan, Wanderkarte, Wetterkarte: Welche Karte hilft?"
+          },
+          {
+           "n": 8,
+           "title": "Unser Klassenzimmer als Modell"
           }
          ]
         },
@@ -24443,7 +24495,7 @@
        "state": "taught",
        "counts": {
         "objectives": 7,
-        "taught": 5
+        "taught": 7
        },
        "units": [
         {
@@ -24466,6 +24518,17 @@
           {
            "n": 5,
            "title": "Drücken und Stoßen: Form und Bewegung ändern"
+          }
+         ]
+        },
+        {
+         "unit": "logik-werkstatt-klasse-3",
+         "unitTitle": "Logik-Werkstatt",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Wir programmieren: Befehle für den Roboter"
           }
          ]
         },
@@ -24537,6 +24600,17 @@
           {
            "n": 4,
            "title": "Materialien verbinden: Dinge bauen"
+          }
+         ]
+        },
+        {
+         "unit": "arbeit-und-technik-sachunterricht-klasse-3",
+         "unitTitle": "Arbeit und Technik: vom Werkzeug zur Maschine",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Eingabe, Verarbeitung, Ausgabe: So arbeitet ein Automat"
           }
          ]
         }
@@ -24840,7 +24914,7 @@
        "state": "taught",
        "counts": {
         "objectives": 4,
-        "taught": 3
+        "taught": 4
        },
        "units": [
         {
@@ -24885,6 +24959,17 @@
           {
            "n": 6,
            "title": "Technik früher und heute"
+          }
+         ]
+        },
+        {
+         "unit": "unsere-gemeinde-mitreden-sachunterricht-klasse-3",
+         "unitTitle": "Unsere Gemeinde: mitreden und mitgestalten",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Unser Ort im Jahr 2040: Rollenspiel Gemeinderat"
           }
          ]
         }
@@ -24985,7 +25070,7 @@
     "taught": 58,
     "near": 0,
     "open": 0,
-    "lessons": 111,
+    "lessons": 115,
     "parts": 6,
     "partsTaught": 6
    },
@@ -25178,6 +25263,10 @@
           {
            "n": 7,
            "title": "Stopp, nachdenken, entscheiden: Helm und Schwimmweste"
+          },
+          {
+           "n": 8,
+           "title": "Stolperfallen-Check: Unfallquellen beseitigen"
           }
          ]
         },
@@ -25489,6 +25578,17 @@
        },
        "units": [
         {
+         "unit": "zeit-tag-jahr-frueher-und-heute-klasse-1",
+         "unitTitle": "Zeit: Tag, Jahr, früher und heute",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 10,
+           "title": "Wetter im Jahreslauf"
+          }
+         ]
+        },
+        {
          "unit": "luft-wind-und-wetter-klasse-2",
          "unitTitle": "Luft, Wind und Wetter",
          "unitGrade": "2",
@@ -25599,6 +25699,10 @@
           {
            "n": 5,
            "title": "Laute und leise Töne"
+          },
+          {
+           "n": 6,
+           "title": "Töne aus Luft: blasen, pfeifen, quietschen"
           }
          ]
         },
@@ -25879,6 +25983,17 @@
            "title": "Meine Zeitleiste: von der Geburt bis heute"
           }
          ]
+        },
+        {
+         "unit": "frueher-heute-morgen-sachunterricht-klasse-2",
+         "unitTitle": "Früher, heute, morgen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 10,
+           "title": "Mein Schulerinnerungsbuch"
+          }
+         ]
         }
        ]
       }
@@ -25909,7 +26024,7 @@
     "taught": 34,
     "near": 0,
     "open": 0,
-    "lessons": 47,
+    "lessons": 50,
     "parts": 6,
     "partsTaught": 6
    },
@@ -26018,6 +26133,10 @@
           {
            "n": 2,
            "title": "Den Körper schützen: Lärm, Sonne, Drogen"
+          },
+          {
+           "n": 10,
+           "title": "Wozu wir unsere Sinne brauchen"
           }
          ]
         },
@@ -26056,6 +26175,10 @@
           {
            "n": 3,
            "title": "Lebensräume vergleichen: Wald, Wiese und Teich"
+          },
+          {
+           "n": 6,
+           "title": "Wiesenpflanzen bestimmen"
           }
          ]
         },
@@ -26207,6 +26330,10 @@
           {
            "n": 7,
            "title": "Stadtplan, Wanderkarte, Wetterkarte: Welche Karte hilft?"
+          },
+          {
+           "n": 9,
+           "title": "Verkehrszeichen und Regeln für Radfahrer"
           }
          ]
         },

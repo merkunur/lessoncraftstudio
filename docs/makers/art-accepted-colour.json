@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings the owner accepted (round 10; tools/colour-art.js source): the redrawn and new library pictures, by library key \"<theme>/<noun>\". Lock them with tools/art-guard.js --set=colour --lock.",
  "set": "colour",
- "count": 532,
+ "count": 550,
  "files": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -1306,6 +1306,13 @@
    "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/actionfigur": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/adventsstjarna": {
    "kind": "new",
    "vocabKey": null,
@@ -1509,6 +1516,13 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/comic-heldin": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/dorf": {
    "kind": "new",
    "vocabKey": null,
@@ -1662,6 +1676,20 @@
    "page": true,
    "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
    "accepted": "2026-12-17"
+  },
+  "sachunterricht/frau-kraeftig": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/frau-rund": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/frost-ruta": {
    "kind": "new",
@@ -1971,6 +1999,13 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/junge-brille": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/kakaopulver": {
    "kind": "new",
    "vocabKey": null,
@@ -2230,12 +2265,26 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/maedchen-rollstuhl": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/maehdrescher": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/mann-lang": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/martin-reitet": {
    "kind": "new",
@@ -2292,6 +2341,13 @@
    "page": true,
    "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
    "accepted": "2026-12-17"
+  },
+  "sachunterricht/modepuppe": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/moske": {
    "kind": "new",
@@ -2363,12 +2419,82 @@
    "row": "German Sachunterricht Klasse 3 page drawings, batch F (Klasse-3 teacher review 2026-12-09)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/opa-bauch": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/pessach": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/pflanze-gaensebluemchen": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/pflanze-hahnenfuss": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/pflanze-loewenzahn": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/pflanze-margerite": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/pflanze-rotklee": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/pflanze-schafgarbe": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/pflanze-spitzwegerich": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/pflanze-weissklee": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/pflanze-wiesenglockenblume": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/pflanzkelle": {
    "kind": "new",

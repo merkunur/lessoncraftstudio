@@ -439,6 +439,13 @@ module.exports = {
       say: '„Wir können unseren Körper schützen: vor Lärm, vor zu viel Sonne und vor Rauch. Kreuzt an, ob etwas euch schützt oder schadet. Kreuzt dann an, ob die Sätze stimmen, und was das Schild bedeutet.“',
       first: 'Lesen Sie die ersten zwei Zeilen gemeinsam und lassen Sie die Kinder begründen: Warum schützt das, warum schadet das? Erklären Sie ruhig und sachlich: Rauch und Nikotin schaden dem Körper, auch dem von Menschen, die daneben sitzen.',
       stuck: 'Das Kind stellt sich vor, es würde das jeden Tag tun: Hätte es danach Kopfweh, einen Sonnenbrand oder Ohrenschmerzen? Dann schadet es. Bei den Sätzen hilft es, sie langsam zweimal zu lesen.',
+      byType: {   // G6 (2026-12-21): the week packs now hand out this page, whose task differs (a habit and its reason)
+        'G2-379@w': {
+          say: '„Wir tun jeden Tag Dinge, die uns gesund halten. Lest jede Gewohnheit und verbindet sie mit dem Satz, der sagt, warum wir das tun.“',
+          first: 'Fragen Sie die Kinder: „Was macht ihr jeden Tag, damit ihr gesund bleibt?“ Sammeln Sie zwei oder drei Antworten und fragen Sie bei jeder: „Warum machen wir das?“ Lesen Sie dann die Sätze auf dem Blatt vor und verbinden Sie die erste Gewohnheit gemeinsam.',
+          stuck: 'Das Kind liest die Gewohnheit und fragt sich: „Was tut mir das Gute? Was würde passieren, wenn ich das nie mache?“ Dann sucht es den Satz, der genau dazu passt. Jeden verbundenen Satz hakt es ab; so bleiben am Ende immer weniger Sätze übrig.',
+        },
+      },
     },
     'K:healthy-food': sort('Lebensmittel danach, ob man sie oft oder lieber selten isst', ['Gesund', 'Ungesund'], 'Was esst ihr, damit ihr stark und gesund bleibt? Was ist eher etwas für besondere Tage?',
       'Fragen Sie: „Ist da viel Zucker oder viel Fett drin? Kommt es direkt vom Feld, vom Baum oder vom Tier?“ Sagen Sie dazu: Ungesundes darf man ab und zu essen, aber nicht jeden Tag.'),

@@ -8394,5 +8394,105 @@
   "G3-299": {
     "title": "Mit dem Geodreieck: parallel und senkrecht zeichnen",
     "instruction": "Prüfe Linien, zeichne eine Senkrechte und eine Parallele und zähle rechte Winkel."
+  },
+  "K-183": {
+    "title": "Meine Schatzkarte für dich",
+    "instruction": "Kreuze die Karte an, mit der dein Freund den Schatz findet, und das Ding mit dem Schatz. Male deinen Plan."
+  },
+  "K-184": {
+    "title": "Echte Körper, gemalte Körper",
+    "instruction": "Welche Figur ist kein echter Mensch? Kreuze an. Male, was dein Körper gut kann."
+  },
+  "G1-161": {
+    "title": "Töne aus Luft: blasen, pfeifen, quietschen",
+    "instruction": "Kreuze an, wie der Ton entsteht. Probiere mit Flaschen und Strohhalmen und kreuze an."
+  },
+  "G1-162": {
+    "title": "Wetter im Jahreslauf",
+    "instruction": "Zähle im Wetterkalender und kreuze an. Welches Thermometer passt?"
+  },
+  "G2-412": {
+    "title": "Eine Figur: Aussehen und Eigenschaften",
+    "instruction": "Lies die Geschichte. Kreuze Aussehen oder Eigenschaft an und den Satz, der es zeigt."
+  },
+  "G2-413": {
+    "title": "Meine Freizeitwoche: Was mache ich am Nachmittag?",
+    "instruction": "Zähle in der Tabelle. Lies die Tabelle und kreuze an."
+  },
+  "G2-414": {
+    "title": "Angepasst: Tiere und Pflanzen in Wiese und Hecke",
+    "instruction": "Verbinde. Kreuze dann an, wozu das Merkmal hilft."
+  },
+  "G2-415": {
+    "title": "Denkmal, Fest und Jubiläum: Warum kommen Besucher?",
+    "instruction": "Kreuze an, was das ist. Kreuze an, warum Besucher kommen."
+  },
+  "G2-416": {
+    "title": "Stolperfallen-Check: Unfallquellen beseitigen",
+    "instruction": "Verbinde. Kreuze an, wer die Unfallquelle beseitigt."
+  },
+  "G2-417": {
+    "title": "Mein Schulerinnerungsbuch",
+    "instruction": "Nummeriere nach dem Datum, male Sterne für die Höhepunkte und schreibe über ein Tier oder eine Pflanze."
+  },
+  "G3-200": {
+    "title": "Freizeit in unserer Umgebung: Angebote finden",
+    "instruction": "Lies die Tabelle mit den Angeboten und kreuze an."
+  },
+  "G3-201": {
+    "title": "Woran erinnert unser Ort? Denkmal, Tafel, Straßenname",
+    "instruction": "Verbinde, kreuze an, woran der Name erinnert, und richtig oder falsch."
+  },
+  "G3-202": {
+    "title": "Ein T-Shirt aus der Fabrik: Was braucht es?",
+    "instruction": "Nummeriere den Weg des T-Shirts und kreuze an, was der Umwelt hilft."
+  },
+  "G3-203": {
+    "title": "Hebel, Fliehkraft und Zahnräder im Haushalt",
+    "instruction": "Kreuze an, welches Prinzip im Gerät steckt. Lies die Zähne der Zahnräder ab und kreuze an."
+  },
+  "G3-204": {
+    "title": "Bauanleitung für mein Modell",
+    "instruction": "Lies die Anleitung und kreuze an, welcher Schritt fehlt. Zeichne dein Modell und beschrifte es."
+  },
+  "G3-205": {
+    "title": "Bauwerke unserer Region: Natur, Technik, Kultur",
+    "instruction": "Verbinde und kreuze an, was du über die Bauwerke weißt."
+  },
+  "G3-206": {
+    "title": "Code oder Geheimschrift? Daten schützen",
+    "instruction": "Kreuze an. Entschlüssele mit dem geheimen Schlüssel. Kreuze an, wie du deine Daten schützt."
+  },
+  "G3-207": {
+    "title": "Feste und Essen: Wir recherchieren und präsentieren",
+    "instruction": "Lies die Recherchekarte und kreuze richtig oder falsch an. Verbinde jede Frage mit einer guten Quelle."
+  },
+  "G3-208": {
+    "title": "Unser Klassenzimmer als Modell",
+    "instruction": "Kreuze richtig oder falsch an. Rechne die Maße für das Modell."
+  },
+  "G3-209": {
+    "title": "Eingabe, Verarbeitung, Ausgabe: So arbeitet ein Automat",
+    "instruction": "Kreuze an und rechne, was der Getränkeautomat ausgibt."
+  },
+  "G3-210": {
+    "title": "Wir programmieren: Befehle für den Roboter",
+    "instruction": "Folge den Programmen. Kreuze an, wo der Roboter ankommt und welches Programm zum Stern führt."
+  },
+  "G3-211": {
+    "title": "Unser Ort im Jahr 2040: Rollenspiel Gemeinderat",
+    "instruction": "Kreuze die Gründe dafür und dagegen an. Lies die Abstimmung."
+  },
+  "G3-212": {
+    "title": "Wozu wir unsere Sinne brauchen",
+    "instruction": "Kreuze an, wozu der Sinn hilft und was hilft, wenn ein Sinn fehlt."
+  },
+  "G3-213": {
+    "title": "Wiesenpflanzen bestimmen",
+    "instruction": "Bestimme drei Pflanzen Schritt für Schritt mit dem Schlüssel und kreuze an."
+  },
+  "G3-214": {
+    "title": "Verkehrszeichen und Regeln für Radfahrer",
+    "instruction": "Kreuze an, was das Zeichen bedeutet und wer an der Kreuzung zuerst fährt."
   }
 }

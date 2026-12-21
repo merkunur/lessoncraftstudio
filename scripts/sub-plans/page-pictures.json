@@ -3555,21 +3555,6 @@
     "tragen"
    ]
   },
-  "der-koerper-g3727-3": {
-   "pictures": [],
-   "words": [
-    "augen",
-    "hut",
-    "lautsprecher",
-    "ohren",
-    "sitzen",
-    "sonne",
-    "sonnenbrille",
-    "sonnencreme",
-    "sonnenhut",
-    "tragen"
-   ]
-  },
   "der-koerper-k354": {
    "pictures": [],
    "words": [
@@ -3898,24 +3883,6 @@
     "telephone",
     "tongue",
     "violin"
-   ],
-   "words": []
-  },
-  "die-fuenf-sinne-g1358-4": {
-   "pictures": [
-    "cupcake",
-    "ear",
-    "eye",
-    "feather",
-    "flower",
-    "guitar",
-    "hand",
-    "honey",
-    "nose",
-    "rainbow",
-    "rock",
-    "telescope",
-    "tongue"
    ],
    "words": []
   },
@@ -4784,15 +4751,6 @@
    "words": [
     "computer",
     "feder",
-    "tablet"
-   ]
-  },
-  "familie-und-verwandtschaft-g1658-3": {
-   "pictures": [],
-   "words": [
-    "computer",
-    "feder",
-    "ofen",
     "tablet"
    ]
   },
@@ -7687,6 +7645,10 @@
     "tragen"
    ]
   },
+  "hygiene-und-koerperpflege-g2379": {
+   "pictures": [],
+   "words": []
+  },
   "hygiene-und-koerperpflege-g2612": {
    "pictures": [
     "beach",
@@ -7737,6 +7699,31 @@
    ]
   },
   "hygiene-und-koerperpflege-g3882-2": {
+   "pictures": [
+    "tablet"
+   ],
+   "words": [
+    "netz"
+   ]
+  },
+  "hygiene-und-koerperpflege-g3882-3": {
+   "pictures": [
+    "tablet"
+   ],
+   "words": [
+    "fußball",
+    "netz"
+   ]
+  },
+  "hygiene-und-koerperpflege-g3882-4": {
+   "pictures": [
+    "tablet"
+   ],
+   "words": [
+    "netz"
+   ]
+  },
+  "hygiene-und-koerperpflege-g3882-5": {
    "pictures": [
     "tablet"
    ],
@@ -7985,22 +7972,6 @@
    "pictures": [],
    "words": []
   },
-  "karten-und-himmelsrichtungen-g2371": {
-   "pictures": [],
-   "words": [
-    "bank",
-    "westen",
-    "zelt"
-   ]
-  },
-  "karten-und-himmelsrichtungen-g2371-2": {
-   "pictures": [],
-   "words": [
-    "bank",
-    "westen",
-    "zelt"
-   ]
-  },
   "karten-und-himmelsrichtungen-g2618": {
    "pictures": [],
    "words": [
@@ -8015,6 +7986,10 @@
     "strand",
     "wellen"
    ]
+  },
+  "karten-und-himmelsrichtungen-g2618-3": {
+   "pictures": [],
+   "words": []
   },
   "karten-und-himmelsrichtungen-g2678": {
    "pictures": [],
@@ -8051,10 +8026,6 @@
     "sandburg",
     "sandkasten"
    ]
-  },
-  "karten-und-himmelsrichtungen-g3396": {
-   "pictures": [],
-   "words": []
   },
   "karten-und-himmelsrichtungen-g3729": {
    "pictures": [],
@@ -18513,6 +18484,16 @@
     "lagerfeuer"
    ]
   },
+  "sachunterricht-sortieren-g2684-2": {
+   "pictures": [],
+   "words": [
+    "glas",
+    "hand",
+    "kamin",
+    "suppe",
+    "vorhang"
+   ]
+  },
   "sachunterricht-sortieren-g2687": {
    "pictures": [
     "carpenter",
@@ -18549,19 +18530,6 @@
     "taschentuch",
     "teller",
     "tropfen"
-   ]
-  },
-  "sachunterricht-sortieren-g2692": {
-   "pictures": [
-    "milk"
-   ],
-   "words": [
-    "finger",
-    "flasche",
-    "milch",
-    "saft",
-    "tragen",
-    "trinken"
    ]
   },
   "sachunterricht-sortieren-g2694": {
@@ -18647,27 +18615,6 @@
     "schlafen"
    ]
   },
-  "sachunterricht-sortieren-g3718": {
-   "pictures": [
-    "apple",
-    "banana",
-    "orange"
-   ],
-   "words": [
-    "ananas",
-    "apfel",
-    "banane",
-    "bananen",
-    "birnen",
-    "erdbeeren",
-    "kirschen",
-    "kürbisse",
-    "lager",
-    "pflaumen",
-    "schiff",
-    "äpfel"
-   ]
-  },
   "sachunterricht-sortieren-g3721": {
    "pictures": [],
    "words": [
@@ -18707,19 +18654,6 @@
     "wolken"
    ]
   },
-  "sachunterricht-sortieren-g3725-2": {
-   "pictures": [],
-   "words": [
-    "auto",
-    "fahrrad",
-    "fenster",
-    "fernseher",
-    "kühlschrank",
-    "sonne",
-    "steckdosen",
-    "wolken"
-   ]
-  },
   "sachunterricht-sortieren-g3919": {
    "pictures": [],
    "words": [
@@ -18742,6 +18676,36 @@
     "schokolade",
     "teller",
     "tropfen"
+   ]
+  },
+  "sachunterricht-sortieren-g3920": {
+   "pictures": [],
+   "words": [
+    "ball",
+    "brot",
+    "fußball",
+    "glühwürmchen",
+    "heizung",
+    "lampe",
+    "sonne",
+    "taschenlampe",
+    "toaster",
+    "zelt"
+   ]
+  },
+  "sachunterricht-sortieren-g3920-2": {
+   "pictures": [],
+   "words": [
+    "ball",
+    "fahrrad",
+    "glühwürmchen",
+    "heizung",
+    "hände",
+    "lagerfeuer",
+    "lampe",
+    "sonne",
+    "taschenlampe",
+    "zelt"
    ]
   },
   "sachunterricht-sortieren-k201": {
@@ -19127,6 +19091,17 @@
     "popsicle",
     "snowflake",
     "toaster"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-k211-4": {
+   "pictures": [
+    "barbecue",
+    "campfire",
+    "fireplace",
+    "icicle",
+    "igloo",
+    "snowman"
    ],
    "words": []
   },
@@ -23156,6 +23131,19 @@
    ],
    "words": []
   },
+  "teile-der-pflanze-g2363-3": {
+   "pictures": [
+    "cabbage",
+    "carrot",
+    "cauliflower",
+    "corn",
+    "cucumber",
+    "parsnip",
+    "spinach",
+    "tomato"
+   ],
+   "words": []
+  },
   "teile-der-pflanze-g2364": {
    "pictures": [],
    "words": [
@@ -24015,6 +24003,16 @@
     "springen"
    ]
   },
+  "verbformen-g2317-5": {
+   "pictures": [
+    "artist"
+   ],
+   "words": [
+    "garten",
+    "pfütze",
+    "springen"
+   ]
+  },
   "verbformen-g2337": {
    "pictures": [
     "artist",
@@ -24244,21 +24242,6 @@
     "helm",
     "roller",
     "schulter"
-   ]
-  },
-  "verkehrserziehung-g3731": {
-   "pictures": [],
-   "words": [
-    "fahrrad"
-   ]
-  },
-  "verkehrserziehung-g3732": {
-   "pictures": [],
-   "words": [
-    "auto",
-    "autos",
-    "ball",
-    "fahrrad"
    ]
   },
   "verkehrserziehung-k369": {

@@ -299,6 +299,12 @@ module.exports = {
       first: 'Zeigen Sie etwas Festes, zum Beispiel einen Radiergummi, und, wenn eines da ist, ein Glas Wasser, und fragen Sie: „Was behält seine Form? Was nimmt die Form des Glases an? Und was ist in einem aufgeblasenen Ballon?“ Erinnern Sie: Wärme lässt manches Feste schmelzen, Kälte macht Flüssiges wieder fest, und an etwas Kaltem wird Wasserdampf aus der Luft zu Tropfen. Lösen Sie die erste Karte gemeinsam.',
       stuck: 'Das Kind fragt bei jedem Stoff: „Kann ich ihn in die Hand nehmen, und er behält seine Form? Fließt er? Oder sieht man ihn kaum, und er füllt alles aus?“ Bei den Aufgaben unten fragt es: „Wird es hier wärmer oder kälter?“',
     },
+    // G6 (2026-12-21): the week packs of Klasse 3 Sachunterricht draw this point since the G6 lessons moved the plan
+    '3:energy-all-around': {
+      say: '„Energie begegnet uns überall: Licht lässt uns sehen, Schall hören wir, wenn etwas schwingt, Wärme macht Dinge warm, und alles, was sich bewegt, hat Bewegungsenergie. Lest jede Karte und kreist die Energieform ein. Wo Fragen auf dem Blatt stehen, kreuzt ihr die beste Antwort an.“',
+      first: 'Schreiben Sie die vier Wörter Licht, Schall, Wärme und Bewegung an die Tafel. Zeigen Sie im Raum auf die Deckenlampe, klopfen Sie leise auf den Tisch, zeigen Sie auf die Heizung und rollen Sie einen Stift über den Tisch; die Kinder nennen jedes Mal das passende Wort. Lesen Sie den Kasten oben auf dem Blatt vor, falls es einen gibt, und lösen Sie die erste Karte gemeinsam.',
+      stuck: 'Das Kind fragt bei jeder Karte: „Sehe ich etwas, höre ich etwas, wird etwas warm, oder bewegt sich etwas?“ Passen zwei Wörter, nimmt es das, worum es auf der Karte vor allem geht; fragt eine Frage nach zwei Energieformen, kreuzt es die Antwort mit beiden an. Beim Schreiben geht es in Gedanken durch sein Zuhause und schreibt zwei Dinge mit ihrer Energieform auf.',
+    },
     '2:discussion-roles': {
       say: '„In einer Gesprächsrunde hat jedes Kind eine Rolle: Gesprächsleitung, Zeitwächter, Regelwächter und Zuhörprofi. Jeder sagt die Sätze von seiner Karte. Der Regelwächter macht einen Strich, wenn ein Kind eine Regel einhält.“',
       first: 'Lesen Sie die vier Rollenkarten gemeinsam vor. Bilden Sie Gruppen mit vier Kindern; jedes Kind bekommt eine Rolle. Ist genug Zeit, werden die Karten ausgeschnitten, sonst zeigen die Kinder auf ihre Karte. Geben Sie ein leichtes Thema vor, zum Beispiel „Was spielen wir am liebsten in der Pause?“, und achten Sie auf die Zeit.',

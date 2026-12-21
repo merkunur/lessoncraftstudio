@@ -6694,16 +6694,16 @@
      "type": "G1-262"
     },
     {
-     "key": "writing",
-     "minutes": 15,
-     "point": "2:copy-correctly",
-     "type": "G2-642"
-    },
-    {
      "key": "phonics",
-     "minutes": 10,
+     "minutes": 15,
      "point": "2:synonyms~doing-stage",
      "type": "G2-374"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:retell-with-starters",
+     "type": "G2-378"
     },
     {
      "key": "closing",
@@ -6733,16 +6733,16 @@
      "type": "G1-302"
     },
     {
-     "key": "phonics",
+     "key": "writing",
      "minutes": 15,
-     "point": "2:lengthen-to-spell",
-     "type": "G2-643"
+     "point": "2:copy-correctly",
+     "type": "G2-642"
     },
     {
-     "key": "writing",
+     "key": "phonics",
      "minutes": 10,
-     "point": "2:retell-with-starters",
-     "type": "G2-378"
+     "point": "2:verb-forms",
+     "type": "G2-317"
     },
     {
      "key": "closing",
@@ -12380,16 +12380,16 @@
      "type": "K-212"
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 15,
-     "point": "2:day-and-night",
-     "type": "G2-368"
+     "point": "1:healthy-habits",
+     "type": "G1-403"
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 10,
-     "point": "1:school-play-long-ago",
-     "type": "G1-658"
+     "point": "K:weather-ready",
+     "type": "G2-683"
     },
     {
      "key": "closing",
@@ -12419,16 +12419,16 @@
      "type": "G1-206"
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 15,
-     "point": "1:healthy-habits",
-     "type": "G1-403"
+     "point": "2:day-and-night",
+     "type": "G2-368"
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 10,
-     "point": "1:five-senses",
-     "type": "G1-358"
+     "point": "K:class-rules",
+     "type": "K-712"
     },
     {
      "key": "closing",
@@ -13005,20 +13005,20 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:recycling",
-     "type": "K-366"
+     "point": "K:weather-temperature",
+     "type": "K-211"
     },
     {
      "key": "social",
      "minutes": 15,
-     "point": "1:ask-a-grown-up",
-     "type": "G2-692"
+     "point": "2:road-signs",
+     "type": "G2-361"
     },
     {
      "key": "science",
      "minutes": 10,
-     "point": "K:weather-ready",
-     "type": "G2-683"
+     "point": "1:shadows-near-far",
+     "type": "G2-689"
     },
     {
      "key": "closing",
@@ -13285,8 +13285,8 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "2:habitats-adaptations",
-     "type": "G2-380"
+     "point": "2:water-is-liquid",
+     "type": "G2-690"
     },
     {
      "key": "social",
@@ -13324,8 +13324,8 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:forest-food-web",
-     "type": "G3-713"
+     "point": "2:habitats-adaptations",
+     "type": "G2-380"
     },
     {
      "key": "social",
@@ -13480,8 +13480,8 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:grain-types",
-     "type": "G3-715"
+     "point": "3:forest-food-web",
+     "type": "G3-713"
     },
     {
      "key": "social",
@@ -13518,16 +13518,16 @@
      "type": "G1-206"
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 15,
-     "point": "3:grain-to-bread",
-     "type": "G3-716"
+     "point": "3:grain-types",
+     "type": "G3-715"
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 10,
-     "point": "1:shadows-near-far",
-     "type": "G2-689"
+     "point": "1:family-generations",
+     "type": "G1-386"
     },
     {
      "key": "closing",
@@ -13559,8 +13559,8 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:where-it-comes-from",
-     "type": "G3-718"
+     "point": "3:grain-to-bread",
+     "type": "G3-716"
     },
     {
      "key": "science",
@@ -13637,8 +13637,8 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:potato",
-     "type": "G3-869"
+     "point": "2:plant-parts",
+     "type": "G3-717"
     },
     {
      "key": "social",
@@ -13754,8 +13754,8 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:changes-of-state",
-     "type": "G3-719"
+     "point": "3:potato",
+     "type": "G3-869"
     },
     {
      "key": "social",
@@ -13794,14 +13794,14 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:water-cycle",
-     "type": "G3-720"
+     "point": "3:changes-of-state",
+     "type": "G3-719"
     },
     {
      "key": "social",
      "minutes": 10,
-     "point": "2:tool-safety",
-     "type": "G2-699"
+     "point": "K:community-helpers",
+     "type": "G2-687"
     },
     {
      "key": "closing",
@@ -13833,8 +13833,8 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:save-water",
-     "type": "G3-721"
+     "point": "3:water-cycle",
+     "type": "G3-720"
     },
     {
      "key": "social",
@@ -13879,14 +13879,14 @@
     {
      "key": "social",
      "minutes": 10,
-     "point": "K:community-helpers",
-     "type": "G2-687"
+     "point": "3:media-safety",
+     "type": "G3-882"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "3:water-cycle",
-     "type": "G3-385"
+     "point": "2:scaled-pictograph",
+     "type": "G2-238"
     }
    ]
   },
@@ -13924,8 +13924,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "2:scaled-pictograph",
-     "type": "G2-238"
+     "point": "2:voice-and-effect",
+     "type": "G2-658"
     }
    ]
   },
@@ -13951,14 +13951,14 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:magnet-poles",
-     "type": "G3-722"
+     "point": "3:save-water",
+     "type": "G3-721"
     },
     {
      "key": "social",
      "minutes": 10,
-     "point": "1:ask-a-grown-up",
-     "type": "G2-692"
+     "point": "2:emergency-call",
+     "type": "G2-686"
     },
     {
      "key": "closing",
@@ -13990,20 +13990,20 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:electric-circuit",
-     "type": "G3-723"
+     "point": "3:magnet-poles",
+     "type": "G3-722"
     },
     {
      "key": "social",
      "minutes": 10,
-     "point": "2:emergency-call",
-     "type": "G2-686"
+     "point": "2:ad-detective",
+     "type": "G2-677"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "2:voice-and-effect",
-     "type": "G2-658"
+     "point": "2:polite-requests",
+     "type": "G2-659"
     }
    ]
   },
@@ -14029,14 +14029,14 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:energy-sources",
-     "type": "G3-725"
+     "point": "3:electric-circuit",
+     "type": "G3-723"
     },
     {
      "key": "social",
      "minutes": 10,
-     "point": "1:family-generations",
-     "type": "G1-386"
+     "point": "3:media-safety",
+     "type": "G3-882"
     },
     {
      "key": "closing",
@@ -14080,8 +14080,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "2:polite-requests",
-     "type": "G2-659"
+     "point": "2:bar-graphs",
+     "type": "G2-237"
     }
    ]
   },
@@ -14158,8 +14158,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "2:bar-graphs",
-     "type": "G2-237"
+     "point": "3:water-cycle",
+     "type": "G3-385"
     }
    ]
   },
@@ -14185,14 +14185,14 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:the-eye",
-     "type": "G3-726"
+     "point": "3:energy-sources",
+     "type": "G3-725"
     },
     {
      "key": "social",
      "minutes": 10,
-     "point": "2:ad-detective",
-     "type": "G2-677"
+     "point": "3:electricity-safety",
+     "type": "G3-724"
     },
     {
      "key": "closing",
@@ -14222,16 +14222,16 @@
      "type": "G2-618"
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 15,
-     "point": "2:healthy-habits-why",
-     "type": "G3-727"
+     "point": "3:the-eye",
+     "type": "G3-726"
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 10,
-     "point": "3:life-cycles-compare",
-     "type": "G3-393"
+     "point": "2:fire-useful-dangerous",
+     "type": "G2-684"
     },
     {
      "key": "closing",
@@ -14269,8 +14269,8 @@
     {
      "key": "social",
      "minutes": 10,
-     "point": "3:electricity-safety",
-     "type": "G3-724"
+     "point": "2:tool-safety",
+     "type": "G2-699"
     },
     {
      "key": "closing",
@@ -14314,8 +14314,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "3:big-feelings",
-     "type": "G3-609"
+     "point": "2:body-language-and-views",
+     "type": "G2-979"
     }
    ]
   },
@@ -14341,14 +14341,14 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "2:plant-parts",
-     "type": "G3-717"
+     "point": "1:shadows-near-far",
+     "type": "G2-689"
     },
     {
      "key": "social",
      "minutes": 10,
-     "point": "3:childrens-rights",
-     "type": "G3-708"
+     "point": "2:places-change",
+     "type": "G2-618"
     },
     {
      "key": "closing",
@@ -14378,22 +14378,22 @@
      "type": "G2-612"
     },
     {
-     "key": "science",
-     "minutes": 15,
-     "point": "2:water-is-liquid",
-     "type": "G2-690"
-    },
-    {
      "key": "social",
-     "minutes": 10,
+     "minutes": 15,
      "point": "2:healthy-habits-why",
      "type": "G3-727"
     },
     {
+     "key": "science",
+     "minutes": 10,
+     "point": "3:save-water",
+     "type": "G3-721"
+    },
+    {
      "key": "closing",
      "minutes": 10,
-     "point": "2:body-language-and-views",
-     "type": "G2-979"
+     "point": "3:big-feelings",
+     "type": "G3-609"
     }
    ]
   },
@@ -14417,16 +14417,16 @@
      "type": "G2-900"
     },
     {
-     "key": "social",
-     "minutes": 15,
-     "point": "2:cardinal-directions",
-     "type": "G2-369"
-    },
-    {
      "key": "science",
-     "minutes": 10,
+     "minutes": 15,
      "point": "2:habitats-adaptations",
      "type": "G2-380"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "3:childrens-rights",
+     "type": "G3-708"
     },
     {
      "key": "closing",
@@ -14458,8 +14458,8 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "3:map-scale",
-     "type": "G3-729"
+     "point": "2:healthy-habits-why",
+     "type": "G2-379"
     },
     {
      "key": "science",
@@ -14491,20 +14491,20 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:cardinal-directions",
-     "type": "G2-371"
-    },
-    {
-     "key": "social",
-     "minutes": 15,
-     "point": "3:safe-bicycle",
-     "type": "G3-731"
+     "point": "3:energy-all-around",
+     "type": "G3-920"
     },
     {
      "key": "science",
+     "minutes": 15,
+     "point": "2:habitats-adaptations",
+     "type": "G3-712"
+    },
+    {
+     "key": "social",
      "minutes": 10,
-     "point": "3:save-water",
-     "type": "G3-721"
+     "point": "3:media-safety",
+     "type": "G3-882"
     },
     {
      "key": "closing",
@@ -14536,14 +14536,14 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "3:continents-oceans",
-     "type": "G3-396"
+     "point": "2:cardinal-directions",
+     "type": "G2-369"
     },
     {
      "key": "science",
      "minutes": 10,
-     "point": "2:habitats-adaptations",
-     "type": "G3-712"
+     "point": "3:life-cycles-compare",
+     "type": "G3-393"
     },
     {
      "key": "closing",
@@ -14569,20 +14569,20 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:cardinal-directions",
-     "type": "G2-371"
+     "point": "3:energy-all-around",
+     "type": "G3-920"
     },
     {
      "key": "social",
      "minutes": 15,
-     "point": "3:anticipate-traffic-dangers",
-     "type": "G3-732"
+     "point": "3:map-scale",
+     "type": "G3-729"
     },
     {
      "key": "science",
      "minutes": 10,
-     "point": "3:energy-sources",
-     "type": "G3-725"
+     "point": "2:plant-parts",
+     "type": "G2-363"
     },
     {
      "key": "closing",

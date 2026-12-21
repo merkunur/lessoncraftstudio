@@ -13402,24 +13402,8 @@
      }
     },
     {
-     "key": "writing",
-     "minutes": 15,
-     "point": "2:copy-correctly",
-     "type": "G2-642",
-     "title": "Richtig abschreiben in fünf Schritten",
-     "instruction": "Schreibe jede Wortgruppe in fünf Schritten ab: lesen, merken, abdecken, aufschreiben, vergleichen. Findest du einen Fehler, streiche das Wort durch und schreibe es richtig daneben. Hake jede Wortgruppe ab, die ohne Fehler ist. Zähle zum Schluss.",
-     "core": "woerter-bauen-g2642",
-     "hard": "woerter-bauen-schwer-g2642-9",
-     "easy": "woerter-bauen-leicht-g2642-5",
-     "script": {
-      "say": "„Heute schreibt ihr richtig ab, in fünf Schritten: lesen, merken, abdecken, aufschreiben, vergleichen. Findet ihr einen Fehler, streicht ihr das Wort durch und schreibt es richtig daneben. Hakt jede Wortgruppe ab, die ohne Fehler ist.“",
-      "first": "Schreiben Sie die fünf Schritte an die Tafel. Machen Sie die erste Wortgruppe vor: laut lesen, Augen zu und merken, die Vorlage abdecken oder das Blatt an der Linie knicken, aufschreiben, dann aufdecken und Buchstabe für Buchstabe vergleichen. Am Ende zählen die Kinder ihre Haken.",
-      "stuck": "Das Kind merkt sich eine kürzere Wortgruppe, notfalls nur ein Wort. Beim Vergleichen zeigt es mit dem Finger Buchstabe für Buchstabe auf Vorlage und eigenes Wort. Ein gefundener Fehler ist ein Erfolg, kein Misserfolg."
-     }
-    },
-    {
      "key": "phonics",
-     "minutes": 10,
+     "minutes": 15,
      "point": "2:synonyms~doing-stage",
      "type": "G2-374",
      "title": "Wortfeld „sagen“: das passende Verb einsetzen",
@@ -13431,6 +13415,22 @@
       "say": "„Wer gut schreibt, schreibt nicht immer nur sagt. Es gibt Wörter, die verraten, wie jemand etwas sagt. Lest jeden Satz. Sucht in der Sprechblase das Wort, das am besten passt, und schreibt es in das Kästchen.“",
       "first": "Lesen Sie die Wörter in der Sprechblase gemeinsam. Lassen Sie die Klasse einen Satz einmal rufen und einmal flüstern. Lösen Sie den ersten Satz zusammen: Probieren Sie zwei oder drei Wörter aus und fragen Sie, welches zur Situation passt. Jedes Wort wird nur einmal gebraucht und danach durchgestrichen.",
       "stuck": "Lesen Sie dem Kind den Satz vor und fragen Sie, wie die Person das wohl sagt: laut, leise, als Frage, als Antwort? Dann lesen Sie die Wörter vor, die noch übrig sind."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:retell-with-starters",
+     "type": "G2-378",
+     "title": "Bildergeschichte schreiben mit Worthilfen",
+     "instruction": "Schreibe zu jedem Bild auf die Linien, was passiert, und fang mit dem Wort an, das schon auf der ersten Linie steht.",
+     "core": "bildergeschichten-g2378-2",
+     "hard": "bildergeschichten-schwer-g2378-13",
+     "easy": "bildergeschichten-leicht-g2378-8",
+     "script": {
+      "say": "„Die Bilder erzählen eine Geschichte. Schreibt zu jedem Bild auf die Linien, was passiert. Fangt mit dem Wort an, das schon auf der ersten Linie steht. Die Worthilfen oben helfen euch.“",
+      "first": "Sehen Sie sich die Bilder gemeinsam an und lassen Sie die Geschichte mündlich erzählen, Bild für Bild. Lesen Sie die Worthilfen oben vor. Formulieren Sie den Satz zum ersten Bild gemeinsam mit dem Wort, das auf der Linie steht, und schreiben Sie ihn an die Tafel.",
+      "stuck": "Das Kind erzählt Ihnen zuerst mündlich, was auf dem Bild passiert. Dann schreibt es genau diesen Satz auf und beginnt mit dem vorgegebenen Wort. Ein Satz pro Bild reicht."
      }
     },
     {
@@ -13482,35 +13482,35 @@
      }
     },
     {
-     "key": "phonics",
+     "key": "writing",
      "minutes": 15,
-     "point": "2:lengthen-to-spell",
-     "type": "G2-643",
-     "title": "Verlängern: Hund oder Hunt?",
-     "instruction": "Mach jedes Wort länger und sprich es in Silben. Was hörst du: d oder t, b oder p, g oder k? Schreibe den Buchstaben in die Lücke und das lange Wort auf die Linie.",
-     "core": "rechtschreibregeln-g2643",
-     "hard": "rechtschreibregeln-schwer-g2643-8",
-     "easy": "rechtschreibregeln-leicht-g2643-6",
+     "point": "2:copy-correctly",
+     "type": "G2-642",
+     "title": "Richtig abschreiben in fünf Schritten",
+     "instruction": "Schreibe jede Wortgruppe in fünf Schritten ab: lesen, merken, abdecken, aufschreiben, vergleichen. Findest du einen Fehler, streiche das Wort durch und schreibe es richtig daneben. Hake jede Wortgruppe ab, die ohne Fehler ist. Zähle zum Schluss.",
+     "core": "woerter-bauen-g2642",
+     "hard": "woerter-bauen-schwer-g2642-9",
+     "easy": "woerter-bauen-leicht-g2642-5",
      "script": {
-      "say": "„Am Wortende hört man d und t, b und p, g und k fast gleich. Macht jedes Wort länger und sprecht es in Silben: Dann hört ihr es. Schreibt den Buchstaben in die Lücke und das lange Wort auf die Linie.“",
-      "first": "Schreiben Sie „Hun?“ an die Tafel. Sprechen Sie: „Ein Hund, zwei Hun-de.“ Im langen Wort hört man das d deutlich. Zeigen Sie die Wege zum Verlängern: die Mehrzahl bilden, bei Verben „wir …“, bei Adjektiven ein Nomen dahinter.",
-      "stuck": "Das Kind bildet die Mehrzahl oder setzt „wir“ davor und schwingt das lange Wort in Silben. Am Anfang der zweiten Silbe hört es den Buchstaben deutlich."
+      "say": "„Heute schreibt ihr richtig ab, in fünf Schritten: lesen, merken, abdecken, aufschreiben, vergleichen. Findet ihr einen Fehler, streicht ihr das Wort durch und schreibt es richtig daneben. Hakt jede Wortgruppe ab, die ohne Fehler ist.“",
+      "first": "Schreiben Sie die fünf Schritte an die Tafel. Machen Sie die erste Wortgruppe vor: laut lesen, Augen zu und merken, die Vorlage abdecken oder das Blatt an der Linie knicken, aufschreiben, dann aufdecken und Buchstabe für Buchstabe vergleichen. Am Ende zählen die Kinder ihre Haken.",
+      "stuck": "Das Kind merkt sich eine kürzere Wortgruppe, notfalls nur ein Wort. Beim Vergleichen zeigt es mit dem Finger Buchstabe für Buchstabe auf Vorlage und eigenes Wort. Ein gefundener Fehler ist ein Erfolg, kein Misserfolg."
      }
     },
     {
-     "key": "writing",
+     "key": "phonics",
      "minutes": 10,
-     "point": "2:retell-with-starters",
-     "type": "G2-378",
-     "title": "Bildergeschichte schreiben mit Worthilfen",
-     "instruction": "Schreibe zu jedem Bild auf die Linien, was passiert, und fang mit dem Wort an, das schon auf der ersten Linie steht.",
-     "core": "bildergeschichten-g2378-2",
-     "hard": "bildergeschichten-schwer-g2378-13",
-     "easy": "bildergeschichten-leicht-g2378-8",
+     "point": "2:verb-forms",
+     "type": "G2-317",
+     "title": "Verbformen: ich, du, er, wir, ihr, sie",
+     "instruction": "Schau das Bild an und lies das Verb. Schreibe seine Personalformen in die gestrichelten Kästchen und vervollständige dann die Sätze.",
+     "core": "verbformen-g2317-5",
+     "hard": "verbformen-schwer-g2317-15",
+     "easy": "verbformen-leicht-g2317-9",
      "script": {
-      "say": "„Die Bilder erzählen eine Geschichte. Schreibt zu jedem Bild auf die Linien, was passiert. Fangt mit dem Wort an, das schon auf der ersten Linie steht. Die Worthilfen oben helfen euch.“",
-      "first": "Sehen Sie sich die Bilder gemeinsam an und lassen Sie die Geschichte mündlich erzählen, Bild für Bild. Lesen Sie die Worthilfen oben vor. Formulieren Sie den Satz zum ersten Bild gemeinsam mit dem Wort, das auf der Linie steht, und schreiben Sie ihn an die Tafel.",
-      "stuck": "Das Kind erzählt Ihnen zuerst mündlich, was auf dem Bild passiert. Dann schreibt es genau diesen Satz auf und beginnt mit dem vorgegebenen Wort. Ein Satz pro Bild reicht."
+      "say": "„Lest den Satz. Darunter stehen drei Formen eines Verbs. Kreist die Form ein, die zu der Person im Satz passt.“",
+      "first": "Schreiben Sie an die Tafel: ich male, du malst, er malt, wir malen, ihr malt, sie malen. Lesen Sie den ersten Satz auf dem Blatt vor, setzen Sie jede der drei Formen ein und fragen Sie, was richtig klingt. Zeigen Sie: Das Wort vor der Lücke sagt, welche Form passt.",
+      "stuck": "Das Kind sucht im Satz, wer etwas tut: ich, du, ein Name, ihr? Dann liest es den Satz mit jeder Form laut. Die Tabelle an der Tafel hilft."
      }
     },
     {
@@ -24814,33 +24814,33 @@
      }
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 15,
-     "point": "2:day-and-night",
-     "type": "G2-368",
-     "title": "Warum gibt es Tag und Nacht?",
-     "instruction": "Schau, wo die Sonne ist, und kreise in der Tabelle für jeden Punkt mit Zahl ein, ob dort Tag oder Nacht ist.",
-     "core": "sonne-mond-und-planeten-g2368",
+     "point": "1:healthy-habits",
+     "type": "G1-403",
+     "title": "Zähneputzen: vorher, beim Putzen oder danach?",
+     "instruction": "Kreise bei jedem Bild ein: vorher, beim Putzen oder danach.",
+     "core": "hygiene-und-koerperpflege-g1403",
      "script": {
-      "say": "„Die Erde dreht sich, und nur die Seite, die zur Sonne zeigt, ist hell. Schaut, wo die Sonne ist, und kreist für jeden Punkt mit einer Zahl ein, ob dort gerade Tag oder Nacht ist.“",
-      "first": "Halten Sie Ihre Faust hoch, sie ist die Erde, und stellen Sie sich vor, die Tafel sei die Sonne. Zeigen Sie: Die Seite zur Tafel ist hell, die andere dunkel. Lösen Sie den ersten Punkt auf dem Blatt gemeinsam: Zeigt er zur Sonne oder von ihr weg?",
-      "stuck": "Das Kind legt den Finger auf die Sonne und schaut, ob der Punkt auf der Seite der Erde liegt, die zur Sonne zeigt. Dort ist Tag, auf der anderen Seite Nacht."
+      "say": "„Beim Zähneputzen gibt es ein Vorher, ein Beim Putzen und ein Danach. Kreist bei jedem Bild ein, wann das passiert.“",
+      "first": "Machen Sie das Zähneputzen in der Luft vor und sprechen Sie dazu: vorbereiten, putzen, ausspülen, aufräumen. Lösen Sie das erste Bild gemeinsam.",
+      "stuck": "Das Kind spielt das Zähneputzen von Anfang an nach und hält an, wenn es zu dem Schritt auf dem Bild kommt: Ist das vor dem Putzen, dabei oder danach?"
      }
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 10,
-     "point": "1:school-play-long-ago",
-     "type": "G1-658",
-     "title": "Schule und Spielen früher und heute",
-     "instruction": "Kreise bei jedem Bild und bei jedem Satz ein: früher oder heute?",
-     "core": "familie-und-verwandtschaft-g1658-2",
-     "hard": "familie-und-verwandtschaft-schwer-g1658-8",
-     "easy": "familie-und-verwandtschaft-leicht-g1658-5",
+     "point": "K:weather-ready",
+     "type": "G2-683",
+     "title": "Bei Gewitter, Hitze und Glätte richtig handeln",
+     "instruction": "Welche Regel gehört zu welchem Wetter? Kreuze an. Kreuze dann an, wo du bei Gewitter am sichersten bist.",
+     "core": "wettersymbole-g2683-2",
+     "hard": "wettersymbole-schwer-g2683-10",
+     "easy": "wettersymbole-leicht-g2683-5",
      "script": {
-      "say": "„Wie war Schule früher, wie ist sie heute? Kreist bei jedem Bild und bei jedem Satz ein: früher oder heute.“",
-      "first": "Erzählen Sie kurz, wie Schule früher war: eine Klasse mit Kindern aller Altersstufen, Schiefertafeln statt Heften, strenge Regeln. Lösen Sie das erste Bild gemeinsam und lesen Sie die Sätze vor.",
-      "stuck": "Das Kind fragt sich: „Gibt es das in meiner Schule? Hat mein Opa oder meine Oma das als Kind so gehabt?“ Lesen Sie die Sätze mit ihm noch einmal."
+      "say": "„Bei Gewitter, Hitze und Glätte gelten Regeln, die uns schützen. Kreuzt an, welche Regel zu welchem Wetter gehört. Kreuzt dann an, wo ihr bei Gewitter am sichersten seid.“",
+      "first": "Lesen Sie die drei Wörter vor: Gewitter, Hitze, Glätte. Lassen Sie die Kinder sagen, was sie dabei erleben. Lesen Sie die erste Regel vor und fragen Sie: „Bei welchem Wetter hilft das?“",
+      "stuck": "Das Kind stellt sich das Wetter vor: ein Gewitter, große Hitze oder Eis auf dem Weg. Dann liest es die Regel noch einmal und fragt: „Wogegen schützt mich das?“"
      }
     },
     {
@@ -24892,31 +24892,33 @@
      }
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 15,
-     "point": "1:healthy-habits",
-     "type": "G1-403",
-     "title": "Zähneputzen: vorher, beim Putzen oder danach?",
-     "instruction": "Kreise bei jedem Bild ein: vorher, beim Putzen oder danach.",
-     "core": "hygiene-und-koerperpflege-g1403",
+     "point": "2:day-and-night",
+     "type": "G2-368",
+     "title": "Warum gibt es Tag und Nacht?",
+     "instruction": "Schau, wo die Sonne ist, und kreise in der Tabelle für jeden Punkt mit Zahl ein, ob dort Tag oder Nacht ist.",
+     "core": "sonne-mond-und-planeten-g2368",
      "script": {
-      "say": "„Beim Zähneputzen gibt es ein Vorher, ein Beim Putzen und ein Danach. Kreist bei jedem Bild ein, wann das passiert.“",
-      "first": "Machen Sie das Zähneputzen in der Luft vor und sprechen Sie dazu: vorbereiten, putzen, ausspülen, aufräumen. Lösen Sie das erste Bild gemeinsam.",
-      "stuck": "Das Kind spielt das Zähneputzen von Anfang an nach und hält an, wenn es zu dem Schritt auf dem Bild kommt: Ist das vor dem Putzen, dabei oder danach?"
+      "say": "„Die Erde dreht sich, und nur die Seite, die zur Sonne zeigt, ist hell. Schaut, wo die Sonne ist, und kreist für jeden Punkt mit einer Zahl ein, ob dort gerade Tag oder Nacht ist.“",
+      "first": "Halten Sie Ihre Faust hoch, sie ist die Erde, und stellen Sie sich vor, die Tafel sei die Sonne. Zeigen Sie: Die Seite zur Tafel ist hell, die andere dunkel. Lösen Sie den ersten Punkt auf dem Blatt gemeinsam: Zeigt er zur Sonne oder von ihr weg?",
+      "stuck": "Das Kind legt den Finger auf die Sonne und schaut, ob der Punkt auf der Seite der Erde liegt, die zur Sonne zeigt. Dort ist Tag, auf der anderen Seite Nacht."
      }
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 10,
-     "point": "1:five-senses",
-     "type": "G1-358",
-     "title": "Die fünf Sinne: Welcher Sinn?",
-     "instruction": "Welchen Sinn brauchst du für jedes Bild? Kreise den passenden Körperteil ein.",
-     "core": "die-fuenf-sinne-g1358-3",
+     "point": "K:class-rules",
+     "type": "K-712",
+     "title": "Unsere Klassenregeln",
+     "instruction": "Schau dir die zwei Bilder in jeder Reihe an. Kreise das Bild ein, auf dem das Kind eine Klassenregel einhält. Streiche das andere Bild durch.",
+     "core": "gefuehle-erkennen-k712",
+     "hard": "gefuehle-erkennen-schwer-k712-11",
+     "easy": "gefuehle-erkennen-leicht-k712-6",
      "script": {
-      "say": "„Welchen Sinn braucht ihr für jedes Bild? Kreist den passenden Körperteil ein.“",
-      "first": "Zeigen Sie auf Augen, Ohren, Nase, Mund und Hände und lassen Sie die Kinder den Sinn dazu sagen. Lösen Sie die erste Reihe gemeinsam: Was zeigt das Bild? Mit welchem Körperteil merkt man das?",
-      "stuck": "Das Kind stellt sich das Ding vor und fragt: „Sehe, höre, rieche, schmecke oder fühle ich es?“ Dann kreist es den Körperteil ein, der das kann."
+      "say": "„Regeln helfen uns, gut zusammen zu lernen. In jeder Reihe seht ihr zwei Bilder. Kreist das Bild ein, auf dem das Kind eine Klassenregel einhält, und streicht das andere durch.“",
+      "first": "Fragen Sie: „Welche Regeln habt ihr in eurer Klasse?“ Sammeln Sie zwei oder drei. Lösen Sie die erste Reihe gemeinsam: Was macht das Kind auf jedem Bild? Welches hält sich an die Regel?",
+      "stuck": "Das Kind beschreibt, was das Kind auf jedem Bild tut, und fragt: „Ist das gut für die Klasse? Stört es jemanden?“ Das freundliche Bild wird eingekreist."
      }
     },
     {
@@ -25210,7 +25212,7 @@
      "type": "G1-358",
      "title": "Die fünf Sinne: Welcher Sinn?",
      "instruction": "Welchen Sinn brauchst du für jedes Bild? Kreise den passenden Körperteil ein.",
-     "core": "die-fuenf-sinne-g1358-4",
+     "core": "die-fuenf-sinne-g1358-3",
      "script": {
       "say": "„Welchen Sinn braucht ihr für jedes Bild? Kreist den passenden Körperteil ein.“",
       "first": "Zeigen Sie auf Augen, Ohren, Nase, Mund und Hände und lassen Sie die Kinder den Sinn dazu sagen. Lösen Sie die erste Reihe gemeinsam: Was zeigt das Bild? Mit welchem Körperteil merkt man das?",
@@ -25303,9 +25305,9 @@
      "type": "K-712",
      "title": "Unsere Klassenregeln",
      "instruction": "Schau dir die zwei Bilder in jeder Reihe an. Kreise das Bild ein, auf dem das Kind eine Klassenregel einhält. Streiche das andere Bild durch.",
-     "core": "gefuehle-erkennen-k712",
-     "hard": "gefuehle-erkennen-schwer-k712-11",
-     "easy": "gefuehle-erkennen-leicht-k712-6",
+     "core": "gefuehle-erkennen-k712-2",
+     "hard": "gefuehle-erkennen-schwer-k712-12",
+     "easy": "gefuehle-erkennen-leicht-k712-7",
      "script": {
       "say": "„Regeln helfen uns, gut zusammen zu lernen. In jeder Reihe seht ihr zwei Bilder. Kreist das Bild ein, auf dem das Kind eine Klassenregel einhält, und streicht das andere durch.“",
       "first": "Fragen Sie: „Welche Regeln habt ihr in eurer Klasse?“ Sammeln Sie zwei oder drei. Lösen Sie die erste Reihe gemeinsam: Was macht das Kind auf jedem Bild? Welches hält sich an die Regel?",
@@ -25382,8 +25384,9 @@
      "type": "G1-658",
      "title": "Schule und Spielen früher und heute",
      "instruction": "Kreise bei jedem Bild und bei jedem Satz ein: früher oder heute?",
-     "core": "familie-und-verwandtschaft-g1658-3",
-     "easy": "familie-und-verwandtschaft-leicht-g1658-6",
+     "core": "familie-und-verwandtschaft-g1658-2",
+     "hard": "familie-und-verwandtschaft-schwer-g1658-8",
+     "easy": "familie-und-verwandtschaft-leicht-g1658-5",
      "script": {
       "say": "„Wie war Schule früher, wie ist sie heute? Kreist bei jedem Bild und bei jedem Satz ein: früher oder heute.“",
       "first": "Erzählen Sie kurz, wie Schule früher war: eine Klasse mit Kindern aller Altersstufen, Schiefertafeln statt Heften, strenge Regeln. Lösen Sie das erste Bild gemeinsam und lesen Sie die Sätze vor.",
@@ -25521,9 +25524,9 @@
      "type": "K-712",
      "title": "Unsere Klassenregeln",
      "instruction": "Schau dir die zwei Bilder in jeder Reihe an. Kreise das Bild ein, auf dem das Kind eine Klassenregel einhält. Streiche das andere Bild durch.",
-     "core": "gefuehle-erkennen-k712-2",
-     "hard": "gefuehle-erkennen-schwer-k712-12",
-     "easy": "gefuehle-erkennen-leicht-k712-7",
+     "core": "gefuehle-erkennen-k712-3",
+     "hard": "gefuehle-erkennen-schwer-k712-13",
+     "easy": "gefuehle-erkennen-leicht-k712-8",
      "script": {
       "say": "„Regeln helfen uns, gut zusammen zu lernen. In jeder Reihe seht ihr zwei Bilder. Kreist das Bild ein, auf dem das Kind eine Klassenregel einhält, und streicht das andere durch.“",
       "first": "Fragen Sie: „Welche Regeln habt ihr in eurer Klasse?“ Sammeln Sie zwei oder drei. Lösen Sie die erste Reihe gemeinsam: Was macht das Kind auf jedem Bild? Welches hält sich an die Regel?",
@@ -25925,9 +25928,9 @@
      "type": "G2-683",
      "title": "Bei Gewitter, Hitze und Glätte richtig handeln",
      "instruction": "Welche Regel gehört zu welchem Wetter? Kreuze an. Kreuze dann an, wo du bei Gewitter am sichersten bist.",
-     "core": "wettersymbole-g2683-2",
-     "hard": "wettersymbole-schwer-g2683-10",
-     "easy": "wettersymbole-leicht-g2683-5",
+     "core": "wettersymbole-g2683-3",
+     "hard": "wettersymbole-schwer-g2683-11",
+     "easy": "wettersymbole-leicht-g2683-6",
      "script": {
       "say": "„Bei Gewitter, Hitze und Glätte gelten Regeln, die uns schützen. Kreuzt an, welche Regel zu welchem Wetter gehört. Kreuzt dann an, wo ihr bei Gewitter am sichersten seid.“",
       "first": "Lesen Sie die drei Wörter vor: Gewitter, Hitze, Glätte. Lassen Sie die Kinder sagen, was sie dabei erleben. Lesen Sie die erste Regel vor und fragen Sie: „Bei welchem Wetter hilft das?“",
@@ -26045,47 +26048,45 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:recycling",
-     "type": "K-366",
-     "title": "Mülltrennung: Welche Tonne?",
-     "instruction": "Schau dir jedes Ding an und kreise die Tonne ein, in die es gehört, wenn es leer oder aufgebraucht ist.",
-     "core": "muelltrennung-k366",
+     "point": "K:weather-temperature",
+     "type": "K-211",
+     "title": "Heiß und kalt",
+     "instruction": "Verbinde jedes Bild mit der Gruppe, zu der es gehört.",
+     "core": "sachunterricht-sortieren-k211-4",
+     "hard": "sachunterricht-sortieren-schwer-k211-10",
+     "easy": "sachunterricht-sortieren-leicht-k211-5",
      "script": {
-      "say": "„Jedes Ding ist leer oder aufgebraucht. Kreist die Tonne ein, in die es gehört.“",
-      "first": "Lesen Sie die Namen der Tonnen vor. Lösen Sie das erste Ding gemeinsam.",
-      "stuck": "Das Kind fragt: „Woraus ist das Ding? Papier, Glas, Verpackung oder Essensreste?“ Dann kreist es die Tonne ein."
+      "say": "„Auf diesem Blatt sortiert ihr Dinge danach, ob sie heiß oder kalt sind. Es gibt zwei Gruppen: Heiß und Kalt. Schaut jedes Bild genau an und zieht eine Linie zu der Gruppe, zu der es gehört.“",
+      "first": "Lesen Sie die Namen der Gruppen vor und zeigen Sie dabei auf die Kästen. Fragen Sie: „Was ist heiß, was ist kalt? Was darf man nicht anfassen?“ Nehmen Sie das erste Bild gemeinsam: Ein Kind sagt, was es sieht, die Klasse zeigt auf die passende Gruppe, dann ziehen alle die Linie.",
+      "stuck": "Fragen Sie: „Würdest du das anfassen, und wie würde es sich anfühlen?“ Das Kind überlegt: Könnte man sich daran verbrennen, oder bekommt man davon kalte Finger? Anfassen wird heute nichts."
      }
     },
     {
      "key": "social",
      "minutes": 15,
-     "point": "1:ask-a-grown-up",
-     "type": "G2-692",
-     "title": "Vorsicht: gefährliche Flüssigkeiten",
-     "instruction": "Darfst du das trinken? Kreuze an. Verbinde dann jedes Gefahrenzeichen mit dem, was es sagt.",
-     "core": "sachunterricht-sortieren-g2692",
-     "hard": "sachunterricht-sortieren-schwer-g2692-3",
-     "easy": "sachunterricht-sortieren-leicht-g2692-2",
+     "point": "2:road-signs",
+     "type": "G2-361",
+     "title": "Verkehrszeichen-Quiz für die Grundschule",
+     "instruction": "Lies jeden Satz und kreise das eine Verkehrszeichen ein, das dazu passt.",
+     "core": "verkehrserziehung-g2361",
      "script": {
-      "say": "„Manche Flüssigkeiten sind gefährlich. Kreuzt an, ob ihr das trinken dürft oder ob ihr die Finger davon lasst und einen Erwachsenen fragt. Verbindet dann jedes Gefahrenzeichen mit dem, was es sagt.“",
-      "first": "Fragen Sie: „Was steht bei euch zu Hause, das man nicht trinken darf?“ Lesen Sie die erste Zeile gemeinsam. Sagen Sie klar: Nie aus einer Flasche trinken, die man nicht kennt.",
-      "stuck": "Das Kind fragt: „Ist das ein Getränk, das ich kenne?“ Wenn nicht, gilt: Finger weg, Erwachsene fragen. Bei den Zeichen schaut es auf das Bild im Zeichen."
+      "say": "„Lest jeden Satz und kreist das eine Verkehrszeichen ein, das dazu passt.“",
+      "first": "Lesen Sie den ersten Satz vor und schauen Sie gemeinsam die Zeichen an: Was ist darauf zu sehen? Welches passt zum Satz?",
+      "stuck": "Das Kind sucht im Satz das wichtigste Wort, zum Beispiel Radweg oder Kinder, und schaut, welches Zeichen das zeigt."
      }
     },
     {
      "key": "science",
      "minutes": 10,
-     "point": "K:weather-ready",
-     "type": "G2-683",
-     "title": "Bei Gewitter, Hitze und Glätte richtig handeln",
-     "instruction": "Welche Regel gehört zu welchem Wetter? Kreuze an. Kreuze dann an, wo du bei Gewitter am sichersten bist.",
-     "core": "wettersymbole-g2683-3",
-     "hard": "wettersymbole-schwer-g2683-11",
-     "easy": "wettersymbole-leicht-g2683-6",
+     "point": "1:shadows-near-far",
+     "type": "G2-689",
+     "title": "Wie ein Schatten entsteht",
+     "instruction": "Wo liegt der Schatten richtig? Kreuze an. Kreuze dann an, wo der Schatten an der Wand größer ist und ob der Satz stimmt.",
+     "core": "sachunterricht-zuordnen-g2689-2",
      "script": {
-      "say": "„Bei Gewitter, Hitze und Glätte gelten Regeln, die uns schützen. Kreuzt an, welche Regel zu welchem Wetter gehört. Kreuzt dann an, wo ihr bei Gewitter am sichersten seid.“",
-      "first": "Lesen Sie die drei Wörter vor: Gewitter, Hitze, Glätte. Lassen Sie die Kinder sagen, was sie dabei erleben. Lesen Sie die erste Regel vor und fragen Sie: „Bei welchem Wetter hilft das?“",
-      "stuck": "Das Kind stellt sich das Wetter vor: ein Gewitter, große Hitze oder Eis auf dem Weg. Dann liest es die Regel noch einmal und fragt: „Wogegen schützt mich das?“"
+      "say": "„Ein Schatten entsteht, wenn etwas das Licht abhält. Kreuzt an, wo der Schatten richtig liegt und wo er größer ist. Kreuzt dann an, ob die Sätze stimmen.“",
+      "first": "Halten Sie Ihre Hand in das Licht des Fensters oder einer Deckenlampe und zeigen Sie den Schatten auf dem Tisch. Fragen Sie: „Auf welcher Seite der Hand liegt er?“ Er liegt immer auf der Seite, die von der Lampe weg zeigt. Lösen Sie das erste Bild gemeinsam.",
+      "stuck": "Das Kind zieht mit dem Finger eine Linie von der Lampe durch das Ding: Der Schatten liegt dahinter. Bei der Größe hilft der Satz: Je näher ein Ding an der Lampe ist, desto größer ist sein Schatten."
      }
     },
     {
@@ -26608,15 +26609,17 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "2:habitats-adaptations",
-     "type": "G2-380",
-     "title": "Angepasst an den Lebensraum: Welches Tier ist es?",
-     "instruction": "Schreibe in jedes Kästchen den Buchstaben des Tieres, von dem der Satz erzählt; ein Tier bleibt übrig.",
-     "core": "lebensraeume-der-tiere-g2380",
+     "point": "2:water-is-liquid",
+     "type": "G2-690",
+     "title": "Wasser ist flüssig",
+     "instruction": "Saugt es Wasser auf? Kreuze an. Kreuze dann an, was mit dem Tropfen passiert und ob der Satz stimmt.",
+     "core": "sachunterricht-sortieren-g2690",
+     "hard": "sachunterricht-sortieren-schwer-g2690-4",
+     "easy": "sachunterricht-sortieren-leicht-g2690-2",
      "script": {
-      "say": "„Jedes Tier ist an seinen Lebensraum angepasst: Sein Körper hilft ihm, Futter zu finden und zu überleben. Lest jeden Satz und schreibt den Buchstaben des Tieres in das Kästchen, von dem er erzählt. Ein Tier bleibt übrig.“",
-      "first": "Lassen Sie die Kinder die Tiere auf dem Blatt benennen und sagen, wo sie leben. Lesen Sie den ersten Satz vor und unterstreichen Sie das Merkmal, um das es geht. Fragen Sie: „Welches Tier braucht genau das?“",
-      "stuck": "Das Kind sucht im Satz den Körperteil, um den es geht, und schaut, welches Tier auf dem Blatt genau diesen Körperteil hat. Passen zwei Tiere, liest es den Satz noch einmal: Was macht das Tier damit?"
+      "say": "„Wasser ist flüssig: Es fließt, und manche Dinge saugen es auf, andere nicht. Kreuzt an, ob etwas Wasser aufsaugt. Kreuzt dann an, was mit dem Tropfen passiert und ob die Sätze stimmen.“",
+      "first": "Fragen Sie: „Was passiert, wenn ein Tropfen Wasser auf euer Heft fällt? Und auf den Tisch?“ Lösen Sie das erste Ding gemeinsam. Heute wird nichts ausprobiert, wir denken nur nach.",
+      "stuck": "Das Kind stellt sich vor, es gießt einen Schluck Wasser auf das Ding: Wird es nass und schwer, oder perlt das Wasser ab? Bei den Sätzen fragt es sich: „Habe ich das schon einmal erlebt?“"
      }
     },
     {
@@ -26686,17 +26689,15 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:forest-food-web",
-     "type": "G3-713",
-     "title": "Nahrungsnetz im Wald und der Mensch",
-     "instruction": "Ordne die Nahrungskette. Kreuze an, was passiert. Kreuze dann an, ob das den Wald schützt oder ihm schadet.",
-     "core": "lebensraeume-der-tiere-g3713",
-     "hard": "lebensraeume-der-tiere-schwer-g3713-4",
-     "easy": "lebensraeume-der-tiere-leicht-g3713-2",
+     "point": "2:habitats-adaptations",
+     "type": "G2-380",
+     "title": "Angepasst an den Lebensraum: Welches Tier ist es?",
+     "instruction": "Schreibe in jedes Kästchen den Buchstaben des Tieres, von dem der Satz erzählt; ein Tier bleibt übrig.",
+     "core": "lebensraeume-der-tiere-g2380",
      "script": {
-      "say": "„Im Wald hängen Pflanzen, Tiere und Menschen zusammen. Ordnet zuerst die Nahrungskette: Die Pflanze bekommt die 1. Kreuzt dann an, was passiert, und ob etwas den Wald schützt oder ihm schadet.“",
-      "first": "Wiederholen Sie: Eine Nahrungskette beginnt immer mit einer Pflanze; der Pfeil heißt „wird gefressen von“. Lösen Sie die Kette gemeinsam an der Tafel. Lesen Sie dann die Frage zu Aufgabe 1 vor und lassen Sie zwei Kinder ihre Antwort begründen.",
-      "stuck": "Bei der Kette fragt das Kind: „Wer frisst die Pflanze? Und wer frisst dieses Tier?“ Bei „schützen oder schaden“ stellt es sich vor, alle Menschen würden das tun: Ginge es dem Wald dann besser oder schlechter?"
+      "say": "„Jedes Tier ist an seinen Lebensraum angepasst: Sein Körper hilft ihm, Futter zu finden und zu überleben. Lest jeden Satz und schreibt den Buchstaben des Tieres in das Kästchen, von dem er erzählt. Ein Tier bleibt übrig.“",
+      "first": "Lassen Sie die Kinder die Tiere auf dem Blatt benennen und sagen, wo sie leben. Lesen Sie den ersten Satz vor und unterstreichen Sie das Merkmal, um das es geht. Fragen Sie: „Welches Tier braucht genau das?“",
+      "stuck": "Das Kind sucht im Satz den Körperteil, um den es geht, und schaut, welches Tier auf dem Blatt genau diesen Körperteil hat. Passen zwei Tiere, liest es den Satz noch einmal: Was macht das Tier damit?"
      }
     },
     {
@@ -27000,17 +27001,17 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:grain-types",
-     "type": "G3-715",
-     "title": "Getreidearten erkennen",
-     "instruction": "Beschrifte die Getreidepflanze mit den Nummern. Verbinde dann jede Ähre mit ihrem Namen.",
-     "core": "teile-der-pflanze-g3715",
-     "hard": "teile-der-pflanze-schwer-g3715-4",
-     "easy": "teile-der-pflanze-leicht-g3715-2",
+     "point": "3:forest-food-web",
+     "type": "G3-713",
+     "title": "Nahrungsnetz im Wald und der Mensch",
+     "instruction": "Ordne die Nahrungskette. Kreuze an, was passiert. Kreuze dann an, ob das den Wald schützt oder ihm schadet.",
+     "core": "lebensraeume-der-tiere-g3713",
+     "hard": "lebensraeume-der-tiere-schwer-g3713-4",
+     "easy": "lebensraeume-der-tiere-leicht-g3713-2",
      "script": {
-      "say": "„Aus Getreide wird Mehl gemacht. Beschriftet die Getreidepflanze mit den Nummern. Verbindet dann jede Ähre mit dem Namen ihrer Getreideart.“",
-      "first": "Fragen Sie, welche Getreidearten die Klasse kennt. Benennen Sie an einer Skizze an der Tafel die Teile einer Getreidepflanze: Wurzel, Halm, Knoten, Blatt, Ähre, Korn. Lösen Sie die erste Nummer gemeinsam.",
-      "stuck": "Beim Beschriften fährt das Kind von unten nach oben. Bei den Ähren schaut es auf die Form: lange Borsten (Grannen) oder keine, dicht oder locker, ein dicker Kolben. Die Wörter am Rand helfen ihm."
+      "say": "„Im Wald hängen Pflanzen, Tiere und Menschen zusammen. Ordnet zuerst die Nahrungskette: Die Pflanze bekommt die 1. Kreuzt dann an, was passiert, und ob etwas den Wald schützt oder ihm schadet.“",
+      "first": "Wiederholen Sie: Eine Nahrungskette beginnt immer mit einer Pflanze; der Pfeil heißt „wird gefressen von“. Lösen Sie die Kette gemeinsam an der Tafel. Lesen Sie dann die Frage zu Aufgabe 1 vor und lassen Sie zwei Kinder ihre Antwort begründen.",
+      "stuck": "Bei der Kette fragt das Kind: „Wer frisst die Pflanze? Und wer frisst dieses Tier?“ Bei „schützen oder schaden“ stellt es sich vor, alle Menschen würden das tun: Ginge es dem Wald dann besser oder schlechter?"
      }
     },
     {
@@ -27078,33 +27079,35 @@
      }
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 15,
-     "point": "3:grain-to-bread",
-     "type": "G3-716",
-     "title": "Vom Korn zum Brot",
-     "instruction": "Schreibe 1 bis 6: Vom Korn zum Brot. Kreuze dann an, ob das Brot in der Bäckerei oder in der Brotfabrik gemacht wird.",
-     "core": "reihenfolge-und-lebenszyklen-g3716",
-     "hard": "reihenfolge-und-lebenszyklen-schwer-g3716-3",
-     "easy": "reihenfolge-und-lebenszyklen-leicht-g3716-2",
+     "point": "3:grain-types",
+     "type": "G3-715",
+     "title": "Getreidearten erkennen",
+     "instruction": "Beschrifte die Getreidepflanze mit den Nummern. Verbinde dann jede Ähre mit ihrem Namen.",
+     "core": "teile-der-pflanze-g3715",
+     "hard": "teile-der-pflanze-schwer-g3715-4",
+     "easy": "teile-der-pflanze-leicht-g3715-2",
      "script": {
-      "say": "„Bis aus einem Korn ein Brot wird, passiert vieles: auf dem Feld, in der Mühle und beim Backen. Schreibt 1 bis 6 in der richtigen Reihenfolge. Dann kreuzt ihr an, ob das Brot in der Bäckerei oder in der Brotfabrik gemacht wird.“",
-      "first": "Fragen Sie: „Was braucht man für ein Brot? Woher kommt das Mehl?“ Zeichnen Sie an der Tafel drei Stationen: Feld, Mühle, Backstube. Lesen Sie die Sätze des Blattes vor; die Kinder suchen zuerst, was ganz am Anfang auf dem Feld passiert.",
-      "stuck": "Das Kind ordnet jeden Satz zuerst einer Station an der Tafel zu: Feld, Mühle oder Backen. Dann fragt es sich bei jeder Station: „Was muss zuerst passieren?“ Bei Bäckerei oder Brotfabrik helfen zwei Fragen: „Machen das Menschen mit den Händen oder viele Maschinen auf einmal?“ und „Ist das Brot für den eigenen Laden oder für viele Supermärkte?“"
+      "say": "„Aus Getreide wird Mehl gemacht. Beschriftet die Getreidepflanze mit den Nummern. Verbindet dann jede Ähre mit dem Namen ihrer Getreideart.“",
+      "first": "Fragen Sie, welche Getreidearten die Klasse kennt. Benennen Sie an einer Skizze an der Tafel die Teile einer Getreidepflanze: Wurzel, Halm, Knoten, Blatt, Ähre, Korn. Lösen Sie die erste Nummer gemeinsam.",
+      "stuck": "Beim Beschriften fährt das Kind von unten nach oben. Bei den Ähren schaut es auf die Form: lange Borsten (Grannen) oder keine, dicht oder locker, ein dicker Kolben. Die Wörter am Rand helfen ihm."
      }
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 10,
-     "point": "1:shadows-near-far",
-     "type": "G2-689",
-     "title": "Wie ein Schatten entsteht",
-     "instruction": "Wo liegt der Schatten richtig? Kreuze an. Kreuze dann an, wo der Schatten an der Wand größer ist und ob der Satz stimmt.",
-     "core": "sachunterricht-zuordnen-g2689-2",
+     "point": "1:family-generations",
+     "type": "G1-386",
+     "title": "Stammbaum ausfüllen: Namen mit Hinweisen eintragen",
+     "instruction": "Lies die Hinweise und schreibe jeden Namen in das richtige Namensfeld im Stammbaum.",
+     "core": "familie-und-verwandtschaft-g1386",
+     "hard": "familie-und-verwandtschaft-schwer-g1386-12",
+     "easy": "familie-und-verwandtschaft-leicht-g1386-7",
      "script": {
-      "say": "„Ein Schatten entsteht, wenn etwas das Licht abhält. Kreuzt an, wo der Schatten richtig liegt und wo er größer ist. Kreuzt dann an, ob die Sätze stimmen.“",
-      "first": "Halten Sie Ihre Hand in das Licht des Fensters oder einer Deckenlampe und zeigen Sie den Schatten auf dem Tisch. Fragen Sie: „Auf welcher Seite der Hand liegt er?“ Er liegt immer auf der Seite, die von der Lampe weg zeigt. Lösen Sie das erste Bild gemeinsam.",
-      "stuck": "Das Kind zieht mit dem Finger eine Linie von der Lampe durch das Ding: Der Schatten liegt dahinter. Bei der Größe hilft der Satz: Je näher ein Ding an der Lampe ist, desto größer ist sein Schatten."
+      "say": "„In einer Familie leben oft mehrere Generationen: Großeltern, Eltern und Kinder. Lest die Hinweise und schreibt jeden Namen in das richtige Namensfeld im Stammbaum.“",
+      "first": "Zeichnen Sie einen Stammbaum mit drei Ebenen an die Tafel: Großeltern, Eltern, Kinder. Lesen Sie den ersten Hinweis gemeinsam und schreiben Sie den Namen in sein Feld. Die Kinder streichen jeden Hinweis durch, den sie benutzt haben.",
+      "stuck": "Das Kind liest einen Hinweis langsam und fragt: „Ist diese Person alt, erwachsen oder ein Kind? Zu wem gehört sie?“ So findet es die Ebene und das Feld."
      }
     },
     {
@@ -27156,17 +27159,17 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:where-it-comes-from",
-     "type": "G3-718",
-     "title": "Woher unsere Lebensmittel kommen",
-     "instruction": "Lies den Erntekalender ohne Bilder und kreuze bei jeder Frage ja oder nein an. Kreuze dann an, ob das bei uns wächst oder von weit her kommt.",
-     "core": "sachunterricht-sortieren-g3718",
-     "hard": "sachunterricht-sortieren-schwer-g3718-11",
-     "easy": "sachunterricht-sortieren-leicht-g3718-6",
+     "point": "3:grain-to-bread",
+     "type": "G3-716",
+     "title": "Vom Korn zum Brot",
+     "instruction": "Schreibe 1 bis 6: Vom Korn zum Brot. Kreuze dann an, ob das Brot in der Bäckerei oder in der Brotfabrik gemacht wird.",
+     "core": "reihenfolge-und-lebenszyklen-g3716",
+     "hard": "reihenfolge-und-lebenszyklen-schwer-g3716-3",
+     "easy": "reihenfolge-und-lebenszyklen-leicht-g3716-2",
      "script": {
-      "say": "„Viele Früchte werden bei uns nur zu bestimmten Zeiten geerntet. Lest im Erntekalender ab, in welchen Monaten geerntet wird, und kreuzt bei jeder Frage ja oder nein an. Dann kreuzt ihr an, was bei uns wächst und was von weit her kommt.“",
-      "first": "Lesen Sie die Monate im Kalender gemeinsam vor und erklären Sie: Grün heißt, jetzt wird geerntet. Lesen Sie die erste Frage vor und zeigen Sie, wie man liest: in der Zeile der Frucht entlang bis zur Spalte des Monats. Ist das Feld grün, heißt die Antwort ja.",
-      "stuck": "Das Kind legt einen Finger auf die Zeile der Frucht und einen auf die Spalte des Monats und führt beide zusammen. Beim zweiten Teil fragt es sich: „Kann das bei uns draußen wachsen? Oder braucht es das ganze Jahr Wärme?“"
+      "say": "„Bis aus einem Korn ein Brot wird, passiert vieles: auf dem Feld, in der Mühle und beim Backen. Schreibt 1 bis 6 in der richtigen Reihenfolge. Dann kreuzt ihr an, ob das Brot in der Bäckerei oder in der Brotfabrik gemacht wird.“",
+      "first": "Fragen Sie: „Was braucht man für ein Brot? Woher kommt das Mehl?“ Zeichnen Sie an der Tafel drei Stationen: Feld, Mühle, Backstube. Lesen Sie die Sätze des Blattes vor; die Kinder suchen zuerst, was ganz am Anfang auf dem Feld passiert.",
+      "stuck": "Das Kind ordnet jeden Satz zuerst einer Station an der Tafel zu: Feld, Mühle oder Backen. Dann fragt es sich bei jeder Station: „Was muss zuerst passieren?“ Bei Bäckerei oder Brotfabrik helfen zwei Fragen: „Machen das Menschen mit den Händen oder viele Maschinen auf einmal?“ und „Ist das Brot für den eigenen Laden oder für viele Supermärkte?“"
      }
     },
     {
@@ -27312,17 +27315,17 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:potato",
-     "type": "G3-869",
-     "title": "Die Kartoffel: Pflanze, Knolle und Anbau",
-     "instruction": "Verbinde die Teile der Kartoffelpflanze. Nummeriere das Jahr auf dem Feld.",
-     "core": "teile-der-pflanze-g3869",
-     "hard": "teile-der-pflanze-schwer-g3869-3",
-     "easy": "teile-der-pflanze-leicht-g3869-2",
+     "point": "2:plant-parts",
+     "type": "G3-717",
+     "title": "Die Kartoffel: Anbau und Verwendung",
+     "instruction": "Beschrifte die ganze Kartoffelpflanze mit den Nummern. Kreuze dann an, ob man das essen kann.",
+     "core": "teile-der-pflanze-g3717",
+     "hard": "teile-der-pflanze-schwer-g3717-4",
+     "easy": "teile-der-pflanze-leicht-g3717-2",
      "script": {
-      "say": "„Die Kartoffel ist eine Pflanze mit vielen Teilen, über und unter der Erde. Verbindet jeden Teil mit dem Satz, der ihn beschreibt. Dann nummeriert ihr, was im Jahr auf dem Kartoffelfeld passiert.“",
-      "first": "Zeichnen Sie an die Tafel eine Linie für den Boden und fragen Sie: „Welche Teile der Kartoffelpflanze sind über der Erde, welche darunter?“ Lesen Sie die Teile und die Sätze des Blattes vor und lösen Sie den ersten Teil gemeinsam.",
-      "stuck": "Das Kind fragt bei jedem Satz: „Ist das über oder unter der Erde? Ist es grün, bunt oder braun?“ Beim Jahr auf dem Feld sucht es zuerst, was ganz am Anfang passiert, wenn noch nichts wächst, und was ganz am Ende passiert, wenn geerntet wird."
+      "say": "„Die Kartoffel ist eine wichtige Pflanze auf unseren Feldern. Beschriftet die ganze Kartoffelpflanze mit den Nummern. Kreuzt dann an, was man essen kann und was giftig ist.“",
+      "first": "Sprechen Sie mit der Klasse: Was wächst bei der Kartoffel über der Erde, was darunter? Die Knolle, die wir essen, wächst unter der Erde. Lösen Sie die erste Nummer gemeinsam. Lesen Sie dann Aufgabe 2 vor, essen und probieren dürfen die Kinder hier nichts.",
+      "stuck": "Das Kind fährt an der Pflanze von unten nach oben: Wurzel, Knolle, Stängel, Blatt, Blüte, Frucht. Bei Aufgabe 2 hilft der Satz: Von der Kartoffel essen wir nur die gekochte Knolle; alles Grüne ist giftig."
      }
     },
     {
@@ -27332,9 +27335,9 @@
      "type": "G1-386",
      "title": "Stammbaum ausfüllen: Namen mit Hinweisen eintragen",
      "instruction": "Lies die Hinweise und schreibe jeden Namen in das richtige Namensfeld im Stammbaum.",
-     "core": "familie-und-verwandtschaft-g1386",
-     "hard": "familie-und-verwandtschaft-schwer-g1386-12",
-     "easy": "familie-und-verwandtschaft-leicht-g1386-7",
+     "core": "familie-und-verwandtschaft-g1386-2",
+     "hard": "familie-und-verwandtschaft-schwer-g1386-13",
+     "easy": "familie-und-verwandtschaft-leicht-g1386-8",
      "script": {
       "say": "„In einer Familie leben oft mehrere Generationen: Großeltern, Eltern und Kinder. Lest die Hinweise und schreibt jeden Namen in das richtige Namensfeld im Stammbaum.“",
       "first": "Zeichnen Sie einen Stammbaum mit drei Ebenen an die Tafel: Großeltern, Eltern, Kinder. Lesen Sie den ersten Hinweis gemeinsam und schreiben Sie den Namen in sein Feld. Die Kinder streichen jeden Hinweis durch, den sie benutzt haben.",
@@ -27548,17 +27551,17 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:changes-of-state",
-     "type": "G3-719",
-     "title": "Eis, Wasser, Wasserdampf",
-     "instruction": "Welches Fachwort passt zu dem, was passiert? Kreuze an. Kreuze dann an, ob der Satz stimmt.",
-     "core": "sachunterricht-zuordnen-g3719",
-     "hard": "sachunterricht-zuordnen-schwer-g3719-4",
-     "easy": "sachunterricht-zuordnen-leicht-g3719-3",
+     "point": "3:potato",
+     "type": "G3-869",
+     "title": "Die Kartoffel: Pflanze, Knolle und Anbau",
+     "instruction": "Verbinde die Teile der Kartoffelpflanze. Nummeriere das Jahr auf dem Feld.",
+     "core": "teile-der-pflanze-g3869",
+     "hard": "teile-der-pflanze-schwer-g3869-3",
+     "easy": "teile-der-pflanze-leicht-g3869-2",
      "script": {
-      "say": "„Wasser kann fest, flüssig oder gasförmig sein. Kreuzt bei jedem Satz das Fachwort an, das passt: schmelzen, gefrieren, verdunsten oder kondensieren. Kreuzt dann an, ob die Sätze stimmen.“",
-      "first": "Schreiben Sie die vier Fachwörter an die Tafel und klären Sie sie mit der Klasse: Eis wird zu Wasser (schmelzen), Wasser wird zu Eis (gefrieren), Wasser wird zu Dampf (verdunsten), Dampf wird zu Tropfen (kondensieren). Lösen Sie den ersten Satz gemeinsam.",
-      "stuck": "Das Kind fragt sich: „Womit fängt es an, und was wird daraus?“ Es sucht an der Tafel die Zeile mit diesem Paar. Warm macht Eis flüssig und Wasser zu Dampf, Kälte macht Wasser zu Eis und Dampf zu Tropfen."
+      "say": "„Die Kartoffel ist eine Pflanze mit vielen Teilen, über und unter der Erde. Verbindet jeden Teil mit dem Satz, der ihn beschreibt. Dann nummeriert ihr, was im Jahr auf dem Kartoffelfeld passiert.“",
+      "first": "Zeichnen Sie an die Tafel eine Linie für den Boden und fragen Sie: „Welche Teile der Kartoffelpflanze sind über der Erde, welche darunter?“ Lesen Sie die Teile und die Sätze des Blattes vor und lösen Sie den ersten Teil gemeinsam.",
+      "stuck": "Das Kind fragt bei jedem Satz: „Ist das über oder unter der Erde? Ist es grün, bunt oder braun?“ Beim Jahr auf dem Feld sucht es zuerst, was ganz am Anfang passiert, wenn noch nichts wächst, und was ganz am Ende passiert, wenn geerntet wird."
      }
     },
     {
@@ -27626,33 +27629,33 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:water-cycle",
-     "type": "G3-720",
-     "title": "Der Wasserkreislauf und das Wetter",
-     "instruction": "Lies die Wettervorhersage für fünf Tage. Kreuze an, schreibe die Temperatur und rechne. Verbinde dann die Fachwörter des Wasserkreislaufs.",
-     "core": "wettersymbole-g3720",
-     "hard": "wettersymbole-schwer-g3720-6",
-     "easy": "wettersymbole-leicht-g3720-2",
+     "point": "3:changes-of-state",
+     "type": "G3-719",
+     "title": "Eis, Wasser, Wasserdampf",
+     "instruction": "Welches Fachwort passt zu dem, was passiert? Kreuze an. Kreuze dann an, ob der Satz stimmt.",
+     "core": "sachunterricht-zuordnen-g3719",
+     "hard": "sachunterricht-zuordnen-schwer-g3719-4",
+     "easy": "sachunterricht-zuordnen-leicht-g3719-3",
      "script": {
-      "say": "„Das Wasser auf der Erde ist immer unterwegs: im Wasserkreislauf. Lest die Wettervorhersage und beantwortet die Fragen. Verbindet dann jedes Fachwort mit seiner Bedeutung.“",
-      "first": "Zeichnen Sie den Wasserkreislauf an die Tafel: Sonne wärmt das Meer, Wasser verdunstet, Wolken entstehen, es regnet, das Wasser fließt zurück. Lesen Sie danach die Vorhersage auf dem Blatt gemeinsam: Wo steht der Tag, wo die Temperatur?",
-      "stuck": "Bei der Vorhersage legt das Kind den Finger auf den Tag und geht nach unten zum Symbol und zur Zahl. Bei den Fachwörtern hilft die Zeichnung an der Tafel: Was passiert an dieser Stelle des Kreislaufs?"
+      "say": "„Wasser kann fest, flüssig oder gasförmig sein. Kreuzt bei jedem Satz das Fachwort an, das passt: schmelzen, gefrieren, verdunsten oder kondensieren. Kreuzt dann an, ob die Sätze stimmen.“",
+      "first": "Schreiben Sie die vier Fachwörter an die Tafel und klären Sie sie mit der Klasse: Eis wird zu Wasser (schmelzen), Wasser wird zu Eis (gefrieren), Wasser wird zu Dampf (verdunsten), Dampf wird zu Tropfen (kondensieren). Lösen Sie den ersten Satz gemeinsam.",
+      "stuck": "Das Kind fragt sich: „Womit fängt es an, und was wird daraus?“ Es sucht an der Tafel die Zeile mit diesem Paar. Warm macht Eis flüssig und Wasser zu Dampf, Kälte macht Wasser zu Eis und Dampf zu Tropfen."
      }
     },
     {
      "key": "social",
      "minutes": 10,
-     "point": "2:tool-safety",
-     "type": "G2-699",
-     "title": "Werkzeuge sicher benutzen",
-     "instruction": "Wozu braucht man das Werkzeug? Verbinde. Lies dann die Frage und kreuze an.",
-     "core": "sachunterricht-zuordnen-g2699",
-     "hard": "sachunterricht-zuordnen-schwer-g2699-9",
-     "easy": "sachunterricht-zuordnen-leicht-g2699-6",
+     "point": "K:community-helpers",
+     "type": "G2-687",
+     "title": "Berufe in unserem Ort",
+     "instruction": "Zu welchem Bereich gehört der Beruf: Handwerk, Landwirtschaft oder Dienstleistung? Kreuze an. Kreuze dann an, was eine Dienstleistung ist.",
+     "core": "sachunterricht-sortieren-g2687",
+     "hard": "sachunterricht-sortieren-schwer-g2687-7",
+     "easy": "sachunterricht-sortieren-leicht-g2687-2",
      "script": {
-      "say": "„Werkzeuge helfen uns, wenn wir sie richtig benutzen. Verbindet jedes Werkzeug mit dem, wozu man es braucht. Lest dann die Frage und kreuzt an.“",
-      "first": "Lesen Sie die Namen der Werkzeuge vor. Fragen Sie: „Wer hat schon einmal mit einem Hammer gearbeitet?“ Lösen Sie das erste Werkzeug gemeinsam. Heute wird nur auf dem Papier gearbeitet.",
-      "stuck": "Das Kind stellt sich vor, wie das Werkzeug benutzt wird: Wird geschlagen, gesägt, gedreht, gemessen? Dann sucht es den passenden Satz."
+      "say": "„In unserem Ort gibt es viele Berufe. Kreuzt an, zu welchem Bereich jeder Beruf gehört: Handwerk, Landwirtschaft oder Dienstleistung. Kreuzt dann an, was eine Dienstleistung ist.“",
+      "first": "Erklären Sie: Im Handwerk stellt man mit Werkzeug etwas her oder repariert es; in der Landwirtschaft baut man Pflanzen an und hält Tiere; bei einer Dienstleistung hilft man anderen. Lösen Sie den ersten Beruf gemeinsam.",
+      "stuck": "Das Kind fragt: „Macht diese Person etwas mit den Händen und Werkzeug? Arbeitet sie auf dem Feld oder im Stall? Oder hilft sie Menschen?“"
      }
     },
     {
@@ -27706,17 +27709,17 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:save-water",
-     "type": "G3-721",
-     "title": "Wasser ist kostbar: schützen und sparen",
-     "instruction": "Kreuze an: Wird hier Wasser gespart oder verschwendet? Rechne dann mit Litern.",
-     "core": "sachunterricht-sortieren-g3721",
-     "hard": "sachunterricht-sortieren-schwer-g3721-11",
-     "easy": "sachunterricht-sortieren-leicht-g3721-6",
+     "point": "3:water-cycle",
+     "type": "G3-720",
+     "title": "Der Wasserkreislauf und das Wetter",
+     "instruction": "Lies die Wettervorhersage für fünf Tage. Kreuze an, schreibe die Temperatur und rechne. Verbinde dann die Fachwörter des Wasserkreislaufs.",
+     "core": "wettersymbole-g3720",
+     "hard": "wettersymbole-schwer-g3720-6",
+     "easy": "wettersymbole-leicht-g3720-2",
      "script": {
-      "say": "„Sauberes Wasser ist kostbar. Kreuzt an, ob etwas Wasser spart oder verschwendet. Rechnet dann mit Litern.“",
-      "first": "Fragen Sie: „Wofür braucht ihr jeden Tag Wasser?“ Sammeln Sie kurz an der Tafel. Lösen Sie die erste Zeile gemeinsam. Lesen Sie bei den Rechenaufgaben jeden Satz zweimal vor und lassen Sie die Kinder die wichtigen Zahlen unterstreichen.",
-      "stuck": "Das Kind fragt sich: „Läuft das Wasser hier, ohne dass jemand es braucht?“ Dann wird es verschwendet. Bei den Rechenaufgaben schreibt es zuerst die Zahlen heraus und überlegt, ob mal, plus oder minus gerechnet wird."
+      "say": "„Das Wasser auf der Erde ist immer unterwegs: im Wasserkreislauf. Lest die Wettervorhersage und beantwortet die Fragen. Verbindet dann jedes Fachwort mit seiner Bedeutung.“",
+      "first": "Zeichnen Sie den Wasserkreislauf an die Tafel: Sonne wärmt das Meer, Wasser verdunstet, Wolken entstehen, es regnet, das Wasser fließt zurück. Lesen Sie danach die Vorhersage auf dem Blatt gemeinsam: Wo steht der Tag, wo die Temperatur?",
+      "stuck": "Bei der Vorhersage legt das Kind den Finger auf den Tag und geht nach unten zum Symbol und zur Zahl. Bei den Fachwörtern hilft die Zeichnung an der Tafel: Was passiert an dieser Stelle des Kreislaufs?"
      }
     },
     {
@@ -27799,31 +27802,33 @@
     {
      "key": "social",
      "minutes": 10,
-     "point": "K:community-helpers",
-     "type": "G2-687",
-     "title": "Berufe in unserem Ort",
-     "instruction": "Zu welchem Bereich gehört der Beruf: Handwerk, Landwirtschaft oder Dienstleistung? Kreuze an. Kreuze dann an, was eine Dienstleistung ist.",
-     "core": "sachunterricht-sortieren-g2687",
-     "hard": "sachunterricht-sortieren-schwer-g2687-7",
-     "easy": "sachunterricht-sortieren-leicht-g2687-2",
+     "point": "3:media-safety",
+     "type": "G3-882",
+     "title": "Sicher im Internet: persönliche Daten schützen",
+     "instruction": "Lies jede Karte und kreise ein. Kreuze die beste Antwort an.",
+     "core": "hygiene-und-koerperpflege-g3882",
+     "hard": "hygiene-und-koerperpflege-schwer-g3882-11",
+     "easy": "hygiene-und-koerperpflege-leicht-g3882-6",
      "script": {
-      "say": "„In unserem Ort gibt es viele Berufe. Kreuzt an, zu welchem Bereich jeder Beruf gehört: Handwerk, Landwirtschaft oder Dienstleistung. Kreuzt dann an, was eine Dienstleistung ist.“",
-      "first": "Erklären Sie: Im Handwerk stellt man mit Werkzeug etwas her oder repariert es; in der Landwirtschaft baut man Pflanzen an und hält Tiere; bei einer Dienstleistung hilft man anderen. Lösen Sie den ersten Beruf gemeinsam.",
-      "stuck": "Das Kind fragt: „Macht diese Person etwas mit den Händen und Werkzeug? Arbeitet sie auf dem Feld oder im Stall? Oder hilft sie Menschen?“"
+      "say": "„Im Internet schützen wir uns. Kreuzt an, was ihr im Internet verraten dürft und was geheim bleibt. Kreuzt dann an, was richtig ist, wenn euch jemand im Netz beleidigt.“",
+      "first": "Fragen Sie: „Was weiß ein Fremder über euch, wenn ihr eure Adresse sagt?“ Lösen Sie die erste Zeile gemeinsam. Sagen Sie deutlich: Wer im Netz beleidigt wird, erzählt es einem Erwachsenen.",
+      "stuck": "Das Kind fragt: „Könnte jemand, den ich nicht kenne, mich damit finden oder etwas Schlechtes damit machen?“ Dann bleibt es geheim."
      }
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "3:water-cycle",
-     "type": "G3-385",
-     "title": "Wasserkreislauf beschriften",
-     "instruction": "Lies die vier Wörter im Kasten und schreibe jedes auf die Linie mit derselben Nummer wie in der Abbildung.",
-     "core": "wettersymbole-g3385",
+     "point": "2:scaled-pictograph",
+     "type": "G2-238",
+     "title": "Jedes Bild zählt doppelt",
+     "instruction": "Jedes Bild steht für 2! Schreibe die echte Anzahl für jede Reihe auf.",
+     "core": "diagramme-fahrzeuge-g2238",
+     "hard": "diagramme-schwer-kuchenwerkzeuge-g2238",
+     "easy": "diagramme-leicht-haustiere-g2238-2",
      "script": {
-      "say": "„Im Bild seht ihr den Wasserkreislauf. Lest die vier Wörter im Kasten und schreibt jedes auf die Linie mit derselben Nummer wie in der Abbildung.“",
-      "first": "Lesen Sie die vier Wörter vor und sprechen Sie den Kreislauf gemeinsam: Das Wasser verdunstet, es bilden sich Wolken, es fällt als Regen oder Schnee, es sammelt sich wieder im Meer. Lösen Sie die erste Nummer gemeinsam.",
-      "stuck": "Das Kind schaut, wo die Nummer im Bild steht: beim Wasser, das aufsteigt, bei der Wolke, beim Regen oder beim gesammelten Wasser. Dann sucht es das Wort, das genau das beschreibt."
+      "say": "„Achtung: In diesem Bilddiagramm zählt jedes Bild doppelt, es steht für 2. Schreibt für jede Reihe die echte Anzahl auf.“",
+      "first": "Zeigen Sie am hochgehaltenen Blatt die Erklärung, dass ein Bild für 2 steht. Zählen Sie die erste Reihe gemeinsam in Zweierschritten: 2, 4, 6. Wenn es halbe Bilder gibt, steht ein halbes Bild für 1.",
+      "stuck": "Das Kind tippt jedes Bild an und zählt dabei in Zweierschritten. Wer sich unsicher ist, schreibt unter jedes Bild eine 2 und rechnet zusammen."
      }
     }
    ]
@@ -27892,17 +27897,17 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "2:scaled-pictograph",
-     "type": "G2-238",
-     "title": "Jedes Bild zählt doppelt",
-     "instruction": "Jedes Bild steht für 2! Schreibe die echte Anzahl für jede Reihe auf.",
-     "core": "diagramme-fahrzeuge-g2238",
-     "hard": "diagramme-schwer-kuchenwerkzeuge-g2238",
-     "easy": "diagramme-leicht-haustiere-g2238-2",
+     "point": "2:voice-and-effect",
+     "type": "G2-658",
+     "title": "So klingt meine Stimme: laut, leise, schnell, langsam",
+     "instruction": "Lies jeden Satz. Wie sprichst du ihn? Kreise bei jedem Satz die passenden Zeichen ein. Sprich den Satz dann so vor.",
+     "core": "gefuehle-erkennen-g2658-2",
+     "hard": "gefuehle-erkennen-schwer-g2658-11",
+     "easy": "gefuehle-erkennen-leicht-g2658-7",
      "script": {
-      "say": "„Achtung: In diesem Bilddiagramm zählt jedes Bild doppelt, es steht für 2. Schreibt für jede Reihe die echte Anzahl auf.“",
-      "first": "Zeigen Sie am hochgehaltenen Blatt die Erklärung, dass ein Bild für 2 steht. Zählen Sie die erste Reihe gemeinsam in Zweierschritten: 2, 4, 6. Wenn es halbe Bilder gibt, steht ein halbes Bild für 1.",
-      "stuck": "Das Kind tippt jedes Bild an und zählt dabei in Zweierschritten. Wer sich unsicher ist, schreibt unter jedes Bild eine 2 und rechnet zusammen."
+      "say": "„Wie man einen Satz spricht, verändert, was er sagt. Lest jeden Satz. Überlegt, wie ihr ihn sprecht: fröhlich, traurig oder ängstlich, laut oder leise, schnell oder langsam. Kreist die passenden Zeichen ein und sprecht den Satz dann so vor.“",
+      "first": "Sprechen Sie einen Satz zweimal: einmal fröhlich und laut, einmal leise und ängstlich. Die Klasse sagt, wie Sie geklungen haben. Lesen Sie den ersten Satz auf dem Blatt vor und lassen Sie zwei Kinder ihn so sprechen, wie es passt.",
+      "stuck": "Lesen Sie dem Kind den Satz vor und fragen Sie: „Wer könnte das sagen, und wann? Wie fühlt sich die Person?“ Das Satzzeichen am Ende verrät oft etwas."
      }
     }
    ]
@@ -27938,33 +27943,31 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:magnet-poles",
-     "type": "G3-722",
-     "title": "Magnete: Pole und Kraft",
-     "instruction": "Kreuze an: Ziehen sich die Magnete an, oder stoßen sie sich ab? Lies dann die Messung und kreuze den stärksten Magneten an.",
-     "core": "sachunterricht-zuordnen-g3722",
-     "hard": "sachunterricht-zuordnen-schwer-g3722-5",
-     "easy": "sachunterricht-zuordnen-leicht-g3722-2",
+     "point": "3:save-water",
+     "type": "G3-721",
+     "title": "Wasser ist kostbar: schützen und sparen",
+     "instruction": "Kreuze an: Wird hier Wasser gespart oder verschwendet? Rechne dann mit Litern.",
+     "core": "sachunterricht-sortieren-g3721",
+     "hard": "sachunterricht-sortieren-schwer-g3721-11",
+     "easy": "sachunterricht-sortieren-leicht-g3721-6",
      "script": {
-      "say": "„Ein Magnet hat einen Nordpol und einen Südpol. Kreuzt an, ob sich die Magnete anziehen oder abstoßen. Lest dann die Messung und kreuzt den stärksten Magneten an.“",
-      "first": "Schreiben Sie die Regel an die Tafel: Gleiche Pole stoßen sich ab, verschiedene Pole ziehen sich an. Zeigen Sie es mit zwei Händen. Lösen Sie das erste Paar gemeinsam: Welche Pole stehen sich gegenüber?",
-      "stuck": "Das Kind schaut nur auf die zwei Buchstaben, die sich in der Mitte berühren. Sind es zwei gleiche (N und N oder S und S), stoßen sie sich ab; sind sie verschieden, ziehen sie sich an."
+      "say": "„Sauberes Wasser ist kostbar. Kreuzt an, ob etwas Wasser spart oder verschwendet. Rechnet dann mit Litern.“",
+      "first": "Fragen Sie: „Wofür braucht ihr jeden Tag Wasser?“ Sammeln Sie kurz an der Tafel. Lösen Sie die erste Zeile gemeinsam. Lesen Sie bei den Rechenaufgaben jeden Satz zweimal vor und lassen Sie die Kinder die wichtigen Zahlen unterstreichen.",
+      "stuck": "Das Kind fragt sich: „Läuft das Wasser hier, ohne dass jemand es braucht?“ Dann wird es verschwendet. Bei den Rechenaufgaben schreibt es zuerst die Zahlen heraus und überlegt, ob mal, plus oder minus gerechnet wird."
      }
     },
     {
      "key": "social",
      "minutes": 10,
-     "point": "1:ask-a-grown-up",
-     "type": "G2-692",
-     "title": "Vorsicht: gefährliche Flüssigkeiten",
-     "instruction": "Darfst du das trinken? Kreuze an. Verbinde dann jedes Gefahrenzeichen mit dem, was es sagt.",
-     "core": "sachunterricht-sortieren-g2692",
-     "hard": "sachunterricht-sortieren-schwer-g2692-3",
-     "easy": "sachunterricht-sortieren-leicht-g2692-2",
+     "point": "2:emergency-call",
+     "type": "G2-686",
+     "title": "Notruf 112 und erste Hilfe",
+     "instruction": "Was passt zu den W-Fragen beim Notruf? Verbinde. Kreuze dann an, welche Nummer du wählst.",
+     "core": "sachunterricht-zuordnen-g2686-2",
      "script": {
-      "say": "„Manche Flüssigkeiten sind gefährlich. Kreuzt an, ob ihr das trinken dürft oder ob ihr die Finger davon lasst und einen Erwachsenen fragt. Verbindet dann jedes Gefahrenzeichen mit dem, was es sagt.“",
-      "first": "Fragen Sie: „Was steht bei euch zu Hause, das man nicht trinken darf?“ Lesen Sie die erste Zeile gemeinsam. Sagen Sie klar: Nie aus einer Flasche trinken, die man nicht kennt.",
-      "stuck": "Das Kind fragt: „Ist das ein Getränk, das ich kenne?“ Wenn nicht, gilt: Finger weg, Erwachsene fragen. Bei den Zeichen schaut es auf das Bild im Zeichen."
+      "say": "„Im Notfall wählt man 112. Verbindet die W-Fragen mit den Antworten. Kreuzt dann an, welche Nummer ihr wählt.“",
+      "first": "Schreiben Sie 112 an die Tafel. Lesen Sie die W-Fragen vor und lösen Sie die erste gemeinsam. Sagen Sie: Nicht auflegen, bis man es euch sagt.",
+      "stuck": "Das Kind liest eine W-Frage und sucht die Antwort, die genau darauf antwortet: Wo heißt ein Ort, Was heißt was passiert ist, Wie viele heißt eine Zahl."
      }
     },
     {
@@ -28018,47 +28021,47 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:electric-circuit",
-     "type": "G3-723",
-     "title": "Ein Stromkreis: Leiter und Nichtleiter",
-     "instruction": "Kreuze an, ob das Lämpchen leuchtet. Verbinde dann jedes Schaltzeichen mit seinem Namen.",
-     "core": "sachunterricht-sortieren-g3723",
-     "hard": "sachunterricht-sortieren-schwer-g3723-4",
-     "easy": "sachunterricht-sortieren-leicht-g3723-2",
+     "point": "3:magnet-poles",
+     "type": "G3-722",
+     "title": "Magnete: Pole und Kraft",
+     "instruction": "Kreuze an: Ziehen sich die Magnete an, oder stoßen sie sich ab? Lies dann die Messung und kreuze den stärksten Magneten an.",
+     "core": "sachunterricht-zuordnen-g3722",
+     "hard": "sachunterricht-zuordnen-schwer-g3722-5",
+     "easy": "sachunterricht-zuordnen-leicht-g3722-2",
      "script": {
-      "say": "„Ein Lämpchen leuchtet nur, wenn der Stromkreis geschlossen ist. Schaut euch jeden Stromkreis an und kreuzt an, ob das Lämpchen leuchtet. Verbindet dann jedes Schaltzeichen mit seinem Namen.“",
-      "first": "Zeichnen Sie einen Kreis aus Batterie, Draht und Lämpchen an die Tafel und fahren Sie ihn mit dem Finger ab: Der Strom muss einmal ganz herum fließen können. Zeichnen Sie eine Lücke ein: Jetzt leuchtet nichts. Ist ein Ding in den Kreis eingebaut, leitet es den Strom nur, wenn es aus Metall ist. Heute wird nur gezeichnet, nichts angeschlossen.",
-      "stuck": "Das Kind fährt mit dem Finger von der Batterie aus den Draht entlang. Kommt es ohne Lücke und ohne offenen Schalter zurück zur Batterie, leuchtet das Lämpchen. Ist ein Ding eingebaut, fragt es: „Ist das aus Metall?“ Holz, Kunststoff und Gummi leiten den Strom nicht."
+      "say": "„Ein Magnet hat einen Nordpol und einen Südpol. Kreuzt an, ob sich die Magnete anziehen oder abstoßen. Lest dann die Messung und kreuzt den stärksten Magneten an.“",
+      "first": "Schreiben Sie die Regel an die Tafel: Gleiche Pole stoßen sich ab, verschiedene Pole ziehen sich an. Zeigen Sie es mit zwei Händen. Lösen Sie das erste Paar gemeinsam: Welche Pole stehen sich gegenüber?",
+      "stuck": "Das Kind schaut nur auf die zwei Buchstaben, die sich in der Mitte berühren. Sind es zwei gleiche (N und N oder S und S), stoßen sie sich ab; sind sie verschieden, ziehen sie sich an."
      }
     },
     {
      "key": "social",
      "minutes": 10,
-     "point": "2:emergency-call",
-     "type": "G2-686",
-     "title": "Notruf 112 und erste Hilfe",
-     "instruction": "Was passt zu den W-Fragen beim Notruf? Verbinde. Kreuze dann an, welche Nummer du wählst.",
-     "core": "sachunterricht-zuordnen-g2686-2",
+     "point": "2:ad-detective",
+     "type": "G2-677",
+     "title": "Werbung und Medien in meinem Alltag",
+     "instruction": "Werbedetektiv: Kann das Versprechen stimmen? Kreuze an. Kreuze dann an, ob der Satz stimmt, und male dein Lieblingsmedium.",
+     "core": "sachunterricht-sortieren-g2677-2",
      "script": {
-      "say": "„Im Notfall wählt man 112. Verbindet die W-Fragen mit den Antworten. Kreuzt dann an, welche Nummer ihr wählt.“",
-      "first": "Schreiben Sie 112 an die Tafel. Lesen Sie die W-Fragen vor und lösen Sie die erste gemeinsam. Sagen Sie: Nicht auflegen, bis man es euch sagt.",
-      "stuck": "Das Kind liest eine W-Frage und sucht die Antwort, die genau darauf antwortet: Wo heißt ein Ort, Was heißt was passiert ist, Wie viele heißt eine Zahl."
+      "say": "„Werbung will, dass wir etwas kaufen. Seid Werbedetektive: Kreuzt an, ob das Versprechen stimmen kann. Kreuzt dann an, ob die Sätze stimmen.“",
+      "first": "Fragen Sie: „Wo seht ihr Werbung?“ Lesen Sie das erste Versprechen vor und fragen Sie: „Kann das wirklich passieren?“ Lassen Sie zwei Kinder begründen.",
+      "stuck": "Das Kind liest das Versprechen und fragt: „Würde das wirklich passieren, wenn ich das kaufe?“ Klingt es zu toll, um wahr zu sein, stimmt es wahrscheinlich nicht."
      }
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "2:voice-and-effect",
-     "type": "G2-658",
-     "title": "So klingt meine Stimme: laut, leise, schnell, langsam",
-     "instruction": "Lies jeden Satz. Wie sprichst du ihn? Kreise bei jedem Satz die passenden Zeichen ein. Sprich den Satz dann so vor.",
-     "core": "gefuehle-erkennen-g2658-2",
-     "hard": "gefuehle-erkennen-schwer-g2658-11",
-     "easy": "gefuehle-erkennen-leicht-g2658-7",
+     "point": "2:polite-requests",
+     "type": "G2-659",
+     "title": "Höflich bitten: Wie wirkt mein Satz?",
+     "instruction": "Lies beide Sätze zu jedem Bild. Male neben die höfliche Bitte ein freundliches Gesicht und neben den Befehl ein ärgerliches Gesicht. Schreibe unten eine Bitte ab.",
+     "core": "gefuehle-erkennen-g2659-2",
+     "hard": "gefuehle-erkennen-schwer-g2659-10",
+     "easy": "gefuehle-erkennen-leicht-g2659-7",
      "script": {
-      "say": "„Wie man einen Satz spricht, verändert, was er sagt. Lest jeden Satz. Überlegt, wie ihr ihn sprecht: fröhlich, traurig oder ängstlich, laut oder leise, schnell oder langsam. Kreist die passenden Zeichen ein und sprecht den Satz dann so vor.“",
-      "first": "Sprechen Sie einen Satz zweimal: einmal fröhlich und laut, einmal leise und ängstlich. Die Klasse sagt, wie Sie geklungen haben. Lesen Sie den ersten Satz auf dem Blatt vor und lassen Sie zwei Kinder ihn so sprechen, wie es passt.",
-      "stuck": "Lesen Sie dem Kind den Satz vor und fragen Sie: „Wer könnte das sagen, und wann? Wie fühlt sich die Person?“ Das Satzzeichen am Ende verrät oft etwas."
+      "say": "„Zu jedem Bild gibt es zwei Sätze: eine höfliche Bitte und einen Befehl. Lest beide. Malt neben die höfliche Bitte ein freundliches Gesicht und neben den Befehl ein ärgerliches Gesicht. Schreibt unten eine Bitte ab.“",
+      "first": "Sagen Sie zwei Sätze vor, einmal „Gib mir die Schere!“ und einmal „Gibst du mir bitte die Schere?“ Fragen Sie: „Wie fühlt sich das an, wenn jemand so mit euch spricht?“ Sammeln Sie, was eine Bitte höflich macht: bitte, eine Frage, ein freundlicher Ton. Lösen Sie das erste Bild gemeinsam.",
+      "stuck": "Lesen Sie dem Kind beide Sätze einmal freundlich und einmal streng vor. Fragen Sie: „Bei welchem würdest du gern helfen?“ Wörter wie „bitte“ und eine Frage statt eines Befehls zeigen die höfliche Bitte."
      }
     }
    ]
@@ -28094,33 +28097,33 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:energy-sources",
-     "type": "G3-725",
-     "title": "Strom erzeugen und Energie sparen",
-     "instruction": "Kreuze bei jedem an: Ist das erneuerbar, oder geht es einmal zu Ende? Beantworte die Frage und kreuze an, ob das Energie spart oder verschwendet.",
-     "core": "sachunterricht-sortieren-g3725",
-     "hard": "sachunterricht-sortieren-schwer-g3725-6",
-     "easy": "sachunterricht-sortieren-leicht-g3725-3",
+     "point": "3:electric-circuit",
+     "type": "G3-723",
+     "title": "Ein Stromkreis: Leiter und Nichtleiter",
+     "instruction": "Kreuze an, ob das Lämpchen leuchtet. Verbinde dann jedes Schaltzeichen mit seinem Namen.",
+     "core": "sachunterricht-sortieren-g3723",
+     "hard": "sachunterricht-sortieren-schwer-g3723-4",
+     "easy": "sachunterricht-sortieren-leicht-g3723-2",
      "script": {
-      "say": "„Strom wird aus verschiedenen Quellen gemacht. Kreuzt an, ob eine Quelle erneuerbar ist oder einmal zu Ende geht. Beantwortet die Frage und kreuzt an, ob etwas Energie spart oder verschwendet.“",
-      "first": "Erklären Sie: Erneuerbar heißt, es kommt immer wieder, wie Wind, Sonne und fließendes Wasser. Kohle, Erdöl und Erdgas liegen tief im Boden und gehen einmal zu Ende. Lösen Sie die erste Zeile gemeinsam.",
-      "stuck": "Das Kind fragt sich: „Kommt das morgen wieder, auch wenn wir es heute benutzen?“ Wenn ja, ist es erneuerbar. Bei Energie sparen fragt es: „Wird hier Strom oder Wärme gebraucht, obwohl es niemand braucht?“"
+      "say": "„Ein Lämpchen leuchtet nur, wenn der Stromkreis geschlossen ist. Schaut euch jeden Stromkreis an und kreuzt an, ob das Lämpchen leuchtet. Verbindet dann jedes Schaltzeichen mit seinem Namen.“",
+      "first": "Zeichnen Sie einen Kreis aus Batterie, Draht und Lämpchen an die Tafel und fahren Sie ihn mit dem Finger ab: Der Strom muss einmal ganz herum fließen können. Zeichnen Sie eine Lücke ein: Jetzt leuchtet nichts. Ist ein Ding in den Kreis eingebaut, leitet es den Strom nur, wenn es aus Metall ist. Heute wird nur gezeichnet, nichts angeschlossen.",
+      "stuck": "Das Kind fährt mit dem Finger von der Batterie aus den Draht entlang. Kommt es ohne Lücke und ohne offenen Schalter zurück zur Batterie, leuchtet das Lämpchen. Ist ein Ding eingebaut, fragt es: „Ist das aus Metall?“ Holz, Kunststoff und Gummi leiten den Strom nicht."
      }
     },
     {
      "key": "social",
      "minutes": 10,
-     "point": "1:family-generations",
-     "type": "G1-386",
-     "title": "Stammbaum ausfüllen: Namen mit Hinweisen eintragen",
-     "instruction": "Lies die Hinweise und schreibe jeden Namen in das richtige Namensfeld im Stammbaum.",
-     "core": "familie-und-verwandtschaft-g1386-2",
-     "hard": "familie-und-verwandtschaft-schwer-g1386-13",
-     "easy": "familie-und-verwandtschaft-leicht-g1386-8",
+     "point": "3:media-safety",
+     "type": "G3-882",
+     "title": "Sicher im Internet: persönliche Daten schützen",
+     "instruction": "Lies jede Karte und kreise ein. Kreuze die beste Antwort an.",
+     "core": "hygiene-und-koerperpflege-g3882-2",
+     "hard": "hygiene-und-koerperpflege-schwer-g3882-12",
+     "easy": "hygiene-und-koerperpflege-leicht-g3882-7",
      "script": {
-      "say": "„In einer Familie leben oft mehrere Generationen: Großeltern, Eltern und Kinder. Lest die Hinweise und schreibt jeden Namen in das richtige Namensfeld im Stammbaum.“",
-      "first": "Zeichnen Sie einen Stammbaum mit drei Ebenen an die Tafel: Großeltern, Eltern, Kinder. Lesen Sie den ersten Hinweis gemeinsam und schreiben Sie den Namen in sein Feld. Die Kinder streichen jeden Hinweis durch, den sie benutzt haben.",
-      "stuck": "Das Kind liest einen Hinweis langsam und fragt: „Ist diese Person alt, erwachsen oder ein Kind? Zu wem gehört sie?“ So findet es die Ebene und das Feld."
+      "say": "„Im Internet schützen wir uns. Kreuzt an, was ihr im Internet verraten dürft und was geheim bleibt. Kreuzt dann an, was richtig ist, wenn euch jemand im Netz beleidigt.“",
+      "first": "Fragen Sie: „Was weiß ein Fremder über euch, wenn ihr eure Adresse sagt?“ Lösen Sie die erste Zeile gemeinsam. Sagen Sie deutlich: Wer im Netz beleidigt wird, erzählt es einem Erwachsenen.",
+      "stuck": "Das Kind fragt: „Könnte jemand, den ich nicht kenne, mich damit finden oder etwas Schlechtes damit machen?“ Dann bleibt es geheim."
      }
     },
     {
@@ -28204,17 +28207,17 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "2:polite-requests",
-     "type": "G2-659",
-     "title": "Höflich bitten: Wie wirkt mein Satz?",
-     "instruction": "Lies beide Sätze zu jedem Bild. Male neben die höfliche Bitte ein freundliches Gesicht und neben den Befehl ein ärgerliches Gesicht. Schreibe unten eine Bitte ab.",
-     "core": "gefuehle-erkennen-g2659-2",
-     "hard": "gefuehle-erkennen-schwer-g2659-10",
-     "easy": "gefuehle-erkennen-leicht-g2659-7",
+     "point": "2:bar-graphs",
+     "type": "G2-237",
+     "title": "Diagramm-Detektiv",
+     "instruction": "Nutze das Diagramm und löse beide Bildaufgaben.",
+     "core": "diagramme-tiere-g2237",
+     "hard": "diagramme-schwer-strand-g2237-2",
+     "easy": "diagramme-leicht-spielzeug-g2237-2",
      "script": {
-      "say": "„Zu jedem Bild gibt es zwei Sätze: eine höfliche Bitte und einen Befehl. Lest beide. Malt neben die höfliche Bitte ein freundliches Gesicht und neben den Befehl ein ärgerliches Gesicht. Schreibt unten eine Bitte ab.“",
-      "first": "Sagen Sie zwei Sätze vor, einmal „Gib mir die Schere!“ und einmal „Gibst du mir bitte die Schere?“ Fragen Sie: „Wie fühlt sich das an, wenn jemand so mit euch spricht?“ Sammeln Sie, was eine Bitte höflich macht: bitte, eine Frage, ein freundlicher Ton. Lösen Sie das erste Bild gemeinsam.",
-      "stuck": "Lesen Sie dem Kind beide Sätze einmal freundlich und einmal streng vor. Fragen Sie: „Bei welchem würdest du gern helfen?“ Wörter wie „bitte“ und eine Frage statt eines Befehls zeigen die höfliche Bitte."
+      "say": "„Das Diagramm zeigt, wie viele es von jeder Sorte gibt. Lest das Diagramm genau ab. Löst dann die beiden Aufgaben unten mit den Zahlen aus dem Diagramm.“",
+      "first": "Halten Sie das Blatt hoch und zeigen Sie eine Säule. Fahren Sie mit dem Finger von ihrem oberen Ende waagerecht zur Zahlenleiste und lesen Sie die Zahl ab. Lesen Sie dann die erste Aufgabe unten vor und fragen Sie: „Welche Säulen brauchen wir dafür? Plus oder minus?“",
+      "stuck": "Das Kind legt ein Lineal waagerecht an das obere Ende der Säule und liest die Zahl an der Leiste ab. Es schreibt die Zahl klein über jede Säule, bevor es rechnet."
      }
     }
    ]
@@ -28272,8 +28275,9 @@
      "type": "G2-699",
      "title": "Werkzeuge sicher benutzen",
      "instruction": "Wozu braucht man das Werkzeug? Verbinde. Lies dann die Frage und kreuze an.",
-     "core": "sachunterricht-zuordnen-g2699-2",
-     "easy": "sachunterricht-zuordnen-leicht-g2699-7",
+     "core": "sachunterricht-zuordnen-g2699",
+     "hard": "sachunterricht-zuordnen-schwer-g2699-9",
+     "easy": "sachunterricht-zuordnen-leicht-g2699-6",
      "script": {
       "say": "„Werkzeuge helfen uns, wenn wir sie richtig benutzen. Verbindet jedes Werkzeug mit dem, wozu man es braucht. Lest dann die Frage und kreuzt an.“",
       "first": "Lesen Sie die Namen der Werkzeuge vor. Fragen Sie: „Wer hat schon einmal mit einem Hammer gearbeitet?“ Lösen Sie das erste Werkzeug gemeinsam. Heute wird nur auf dem Papier gearbeitet.",
@@ -28287,9 +28291,9 @@
      "type": "G3-882",
      "title": "Sicher im Internet: persönliche Daten schützen",
      "instruction": "Lies jede Karte und kreise ein. Kreuze die beste Antwort an.",
-     "core": "hygiene-und-koerperpflege-g3882",
-     "hard": "hygiene-und-koerperpflege-schwer-g3882-11",
-     "easy": "hygiene-und-koerperpflege-leicht-g3882-6",
+     "core": "hygiene-und-koerperpflege-g3882-3",
+     "hard": "hygiene-und-koerperpflege-schwer-g3882-13",
+     "easy": "hygiene-und-koerperpflege-leicht-g3882-8",
      "script": {
       "say": "„Im Internet schützen wir uns. Kreuzt an, was ihr im Internet verraten dürft und was geheim bleibt. Kreuzt dann an, was richtig ist, wenn euch jemand im Netz beleidigt.“",
       "first": "Fragen Sie: „Was weiß ein Fremder über euch, wenn ihr eure Adresse sagt?“ Lösen Sie die erste Zeile gemeinsam. Sagen Sie deutlich: Wer im Netz beleidigt wird, erzählt es einem Erwachsenen.",
@@ -28361,17 +28365,15 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "2:bar-graphs",
-     "type": "G2-237",
-     "title": "Diagramm-Detektiv",
-     "instruction": "Nutze das Diagramm und löse beide Bildaufgaben.",
-     "core": "diagramme-tiere-g2237",
-     "hard": "diagramme-schwer-strand-g2237-2",
-     "easy": "diagramme-leicht-spielzeug-g2237-2",
+     "point": "3:water-cycle",
+     "type": "G3-385",
+     "title": "Wasserkreislauf beschriften",
+     "instruction": "Lies die vier Wörter im Kasten und schreibe jedes auf die Linie mit derselben Nummer wie in der Abbildung.",
+     "core": "wettersymbole-g3385",
      "script": {
-      "say": "„Das Diagramm zeigt, wie viele es von jeder Sorte gibt. Lest das Diagramm genau ab. Löst dann die beiden Aufgaben unten mit den Zahlen aus dem Diagramm.“",
-      "first": "Halten Sie das Blatt hoch und zeigen Sie eine Säule. Fahren Sie mit dem Finger von ihrem oberen Ende waagerecht zur Zahlenleiste und lesen Sie die Zahl ab. Lesen Sie dann die erste Aufgabe unten vor und fragen Sie: „Welche Säulen brauchen wir dafür? Plus oder minus?“",
-      "stuck": "Das Kind legt ein Lineal waagerecht an das obere Ende der Säule und liest die Zahl an der Leiste ab. Es schreibt die Zahl klein über jede Säule, bevor es rechnet."
+      "say": "„Im Bild seht ihr den Wasserkreislauf. Lest die vier Wörter im Kasten und schreibt jedes auf die Linie mit derselben Nummer wie in der Abbildung.“",
+      "first": "Lesen Sie die vier Wörter vor und sprechen Sie den Kreislauf gemeinsam: Das Wasser verdunstet, es bilden sich Wolken, es fällt als Regen oder Schnee, es sammelt sich wieder im Meer. Lösen Sie die erste Nummer gemeinsam.",
+      "stuck": "Das Kind schaut, wo die Nummer im Bild steht: beim Wasser, das aufsteigt, bei der Wolke, beim Regen oder beim gesammelten Wasser. Dann sucht es das Wort, das genau das beschreibt."
      }
     }
    ]
@@ -28409,31 +28411,33 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:the-eye",
-     "type": "G3-726",
-     "title": "Das Auge",
-     "instruction": "Beschrifte das ganze Auge mit den Nummern. Kreuze dann das passende Auge an und beantworte die Frage.",
-     "core": "der-koerper-g3726",
-     "hard": "der-koerper-schwer-g3726-7",
-     "easy": "der-koerper-leicht-g3726-2",
+     "point": "3:energy-sources",
+     "type": "G3-725",
+     "title": "Strom erzeugen und Energie sparen",
+     "instruction": "Kreuze bei jedem an: Ist das erneuerbar, oder geht es einmal zu Ende? Beantworte die Frage und kreuze an, ob das Energie spart oder verschwendet.",
+     "core": "sachunterricht-sortieren-g3725",
+     "hard": "sachunterricht-sortieren-schwer-g3725-6",
+     "easy": "sachunterricht-sortieren-leicht-g3725-3",
      "script": {
-      "say": "„Mit den Augen sehen wir. Beschriftet das Auge mit den Nummern. Kreuzt dann an, welches Auge gerade im Dunkeln ist, und beantwortet die Frage.“",
-      "first": "Lassen Sie die Kinder sich zu zweit kurz in die Augen schauen: Was seht ihr? Zeigen Sie an einer Skizze an der Tafel: Augenbraue, Lid, Wimpern, Iris (der farbige Ring), Pupille (der schwarze Punkt in der Mitte). Lösen Sie die erste Nummer gemeinsam.",
-      "stuck": "Das Kind fährt am Auge von außen nach innen: zuerst Augenbraue, dann Lid und Wimpern, dann der farbige Ring, dann der schwarze Punkt. Bei der Pupille hilft der Satz: Im Dunkeln wird sie groß, damit mehr Licht hineinkommt."
+      "say": "„Strom wird aus verschiedenen Quellen gemacht. Kreuzt an, ob eine Quelle erneuerbar ist oder einmal zu Ende geht. Beantwortet die Frage und kreuzt an, ob etwas Energie spart oder verschwendet.“",
+      "first": "Erklären Sie: Erneuerbar heißt, es kommt immer wieder, wie Wind, Sonne und fließendes Wasser. Kohle, Erdöl und Erdgas liegen tief im Boden und gehen einmal zu Ende. Lösen Sie die erste Zeile gemeinsam.",
+      "stuck": "Das Kind fragt sich: „Kommt das morgen wieder, auch wenn wir es heute benutzen?“ Wenn ja, ist es erneuerbar. Bei Energie sparen fragt es: „Wird hier Strom oder Wärme gebraucht, obwohl es niemand braucht?“"
      }
     },
     {
      "key": "social",
      "minutes": 10,
-     "point": "2:ad-detective",
-     "type": "G2-677",
-     "title": "Werbung und Medien in meinem Alltag",
-     "instruction": "Werbedetektiv: Kann das Versprechen stimmen? Kreuze an. Kreuze dann an, ob der Satz stimmt, und male dein Lieblingsmedium.",
-     "core": "sachunterricht-sortieren-g2677-2",
+     "point": "3:electricity-safety",
+     "type": "G3-724",
+     "title": "Sicher mit Strom umgehen",
+     "instruction": "Suche die vier Gefahren im Bild und kreise sie ein. Verbinde jede Gefahr mit ihrer Regel und kreuze an, ob der Satz stimmt.",
+     "core": "sachunterricht-zuordnen-g3724-2",
+     "hard": "sachunterricht-zuordnen-schwer-g3724-6",
+     "easy": "sachunterricht-zuordnen-leicht-g3724-4",
      "script": {
-      "say": "„Werbung will, dass wir etwas kaufen. Seid Werbedetektive: Kreuzt an, ob das Versprechen stimmen kann. Kreuzt dann an, ob die Sätze stimmen.“",
-      "first": "Fragen Sie: „Wo seht ihr Werbung?“ Lesen Sie das erste Versprechen vor und fragen Sie: „Kann das wirklich passieren?“ Lassen Sie zwei Kinder begründen.",
-      "stuck": "Das Kind liest das Versprechen und fragt: „Würde das wirklich passieren, wenn ich das kaufe?“ Klingt es zu toll, um wahr zu sein, stimmt es wahrscheinlich nicht."
+      "say": "„Strom ist nützlich, aber auch gefährlich. Sucht die vier Gefahren im Bild und kreist sie ein. Verbindet jede Gefahr mit ihrer Regel und kreuzt an, ob die Sätze stimmen.“",
+      "first": "Fragen Sie: „Wo gibt es bei euch zu Hause Strom?“ Suchen Sie die erste Gefahr im Bild gemeinsam. Heute wird nichts angefasst und nichts ausprobiert.",
+      "stuck": "Das Kind fragt: „Kommt hier Strom mit Wasser zusammen? Ist jemand nah an einer Leitung?“ Dort ist Gefahr."
      }
     },
     {
@@ -28485,33 +28489,34 @@
      }
     },
     {
-     "key": "social",
+     "key": "science",
      "minutes": 15,
-     "point": "2:healthy-habits-why",
-     "type": "G3-727",
-     "title": "Den Körper schützen: Lärm, Sonne, Drogen",
-     "instruction": "Kreuze an, ob dich das schützt oder dir schadet und ob der Satz stimmt. Kreuze dann an, was das Schild bedeutet.",
-     "core": "der-koerper-g3727",
-     "hard": "der-koerper-schwer-g3727-9",
-     "easy": "der-koerper-leicht-g3727-4",
+     "point": "3:the-eye",
+     "type": "G3-726",
+     "title": "Das Auge",
+     "instruction": "Beschrifte das ganze Auge mit den Nummern. Kreuze dann das passende Auge an und beantworte die Frage.",
+     "core": "der-koerper-g3726",
+     "hard": "der-koerper-schwer-g3726-7",
+     "easy": "der-koerper-leicht-g3726-2",
      "script": {
-      "say": "„Wir können unseren Körper schützen: vor Lärm, vor zu viel Sonne und vor Rauch. Kreuzt an, ob etwas euch schützt oder schadet. Kreuzt dann an, ob die Sätze stimmen, und was das Schild bedeutet.“",
-      "first": "Lesen Sie die ersten zwei Zeilen gemeinsam und lassen Sie die Kinder begründen: Warum schützt das, warum schadet das? Erklären Sie ruhig und sachlich: Rauch und Nikotin schaden dem Körper, auch dem von Menschen, die daneben sitzen.",
-      "stuck": "Das Kind stellt sich vor, es würde das jeden Tag tun: Hätte es danach Kopfweh, einen Sonnenbrand oder Ohrenschmerzen? Dann schadet es. Bei den Sätzen hilft es, sie langsam zweimal zu lesen."
+      "say": "„Mit den Augen sehen wir. Beschriftet das Auge mit den Nummern. Kreuzt dann an, welches Auge gerade im Dunkeln ist, und beantwortet die Frage.“",
+      "first": "Lassen Sie die Kinder sich zu zweit kurz in die Augen schauen: Was seht ihr? Zeigen Sie an einer Skizze an der Tafel: Augenbraue, Lid, Wimpern, Iris (der farbige Ring), Pupille (der schwarze Punkt in der Mitte). Lösen Sie die erste Nummer gemeinsam.",
+      "stuck": "Das Kind fährt am Auge von außen nach innen: zuerst Augenbraue, dann Lid und Wimpern, dann der farbige Ring, dann der schwarze Punkt. Bei der Pupille hilft der Satz: Im Dunkeln wird sie groß, damit mehr Licht hineinkommt."
      }
     },
     {
-     "key": "science",
+     "key": "social",
      "minutes": 10,
-     "point": "3:life-cycles-compare",
-     "type": "G3-393",
-     "title": "Schmetterling und Frosch: Entwicklung im Vergleich",
-     "instruction": "Lies jeden Satz und kreuze den Schmetterling, den Frosch oder beide an, wenn der Satz für das Tier stimmt.",
-     "core": "entwicklung-von-tieren-g3393-3",
+     "point": "2:fire-useful-dangerous",
+     "type": "G2-684",
+     "title": "Feuer: nützlich und gefährlich",
+     "instruction": "Hilft das Feuer uns, oder ist es gefährlich? Kreuze an. Kreuze dann an, ob die Regel stimmt.",
+     "core": "sachunterricht-sortieren-g2684-2",
+     "easy": "sachunterricht-sortieren-leicht-g2684-4",
      "script": {
-      "say": "„Schmetterling und Frosch entwickeln sich beide aus einem Ei, aber auf verschiedenen Wegen. Lest jeden Satz und kreuzt an, ob er für den Schmetterling, für den Frosch oder für beide stimmt.“",
-      "first": "Schreiben Sie an die Tafel zwei Reihen: Ei, Raupe, Puppe, Schmetterling und Laich, Kaulquappe, Frosch. Lesen Sie den ersten Satz vor und prüfen Sie ihn mit der Klasse an beiden Reihen: Stimmt er für eines der Tiere oder für beide?",
-      "stuck": "Das Kind prüft jeden Satz zweimal: zuerst nur für den Schmetterling, dann nur für den Frosch. Stimmt er bei beiden, kreuzt es beide an. Die Reihen an der Tafel helfen dabei."
+      "say": "„Feuer kann uns helfen, es kann aber auch gefährlich sein. Kreuzt an, ob das Feuer hilft oder gefährlich ist. Kreuzt dann an, ob die Regeln stimmen.“",
+      "first": "Fragen Sie: „Wobei hilft uns Feuer?“ Lesen Sie den ersten Satz vor und entscheiden Sie gemeinsam. Sagen Sie klar: Streichhölzer und Feuerzeuge sind kein Spielzeug. Heute wird nur gelesen und gesprochen.",
+      "stuck": "Das Kind fragt: „Ist ein Erwachsener dabei, und ist das Feuer an einem sicheren Ort?“ Wenn nicht, ist es gefährlich."
      }
     },
     {
@@ -28521,9 +28526,9 @@
      "type": "G3-882",
      "title": "Sicher im Internet: persönliche Daten schützen",
      "instruction": "Lies jede Karte und kreise ein. Kreuze die beste Antwort an.",
-     "core": "hygiene-und-koerperpflege-g3882-2",
-     "hard": "hygiene-und-koerperpflege-schwer-g3882-12",
-     "easy": "hygiene-und-koerperpflege-leicht-g3882-7",
+     "core": "hygiene-und-koerperpflege-g3882-4",
+     "hard": "hygiene-und-koerperpflege-schwer-g3882-14",
+     "easy": "hygiene-und-koerperpflege-leicht-g3882-9",
      "script": {
       "say": "„Im Internet schützen wir uns. Kreuzt an, was ihr im Internet verraten dürft und was geheim bleibt. Kreuzt dann an, was richtig ist, wenn euch jemand im Netz beleidigt.“",
       "first": "Fragen Sie: „Was weiß ein Fremder über euch, wenn ihr eure Adresse sagt?“ Lösen Sie die erste Zeile gemeinsam. Sagen Sie deutlich: Wer im Netz beleidigt wird, erzählt es einem Erwachsenen.",
@@ -28579,17 +28584,16 @@
     {
      "key": "social",
      "minutes": 10,
-     "point": "3:electricity-safety",
-     "type": "G3-724",
-     "title": "Sicher mit Strom umgehen",
-     "instruction": "Suche die vier Gefahren im Bild und kreise sie ein. Verbinde jede Gefahr mit ihrer Regel und kreuze an, ob der Satz stimmt.",
-     "core": "sachunterricht-zuordnen-g3724-2",
-     "hard": "sachunterricht-zuordnen-schwer-g3724-6",
-     "easy": "sachunterricht-zuordnen-leicht-g3724-4",
+     "point": "2:tool-safety",
+     "type": "G2-699",
+     "title": "Werkzeuge sicher benutzen",
+     "instruction": "Wozu braucht man das Werkzeug? Verbinde. Lies dann die Frage und kreuze an.",
+     "core": "sachunterricht-zuordnen-g2699-2",
+     "easy": "sachunterricht-zuordnen-leicht-g2699-7",
      "script": {
-      "say": "„Strom ist nützlich, aber auch gefährlich. Sucht die vier Gefahren im Bild und kreist sie ein. Verbindet jede Gefahr mit ihrer Regel und kreuzt an, ob die Sätze stimmen.“",
-      "first": "Fragen Sie: „Wo gibt es bei euch zu Hause Strom?“ Suchen Sie die erste Gefahr im Bild gemeinsam. Heute wird nichts angefasst und nichts ausprobiert.",
-      "stuck": "Das Kind fragt: „Kommt hier Strom mit Wasser zusammen? Ist jemand nah an einer Leitung?“ Dort ist Gefahr."
+      "say": "„Werkzeuge helfen uns, wenn wir sie richtig benutzen. Verbindet jedes Werkzeug mit dem, wozu man es braucht. Lest dann die Frage und kreuzt an.“",
+      "first": "Lesen Sie die Namen der Werkzeuge vor. Fragen Sie: „Wer hat schon einmal mit einem Hammer gearbeitet?“ Lösen Sie das erste Werkzeug gemeinsam. Heute wird nur auf dem Papier gearbeitet.",
+      "stuck": "Das Kind stellt sich vor, wie das Werkzeug benutzt wird: Wird geschlagen, gesägt, gedreht, gemessen? Dann sucht es den passenden Satz."
      }
     },
     {
@@ -28647,9 +28651,9 @@
      "type": "G3-727",
      "title": "Den Körper schützen: Lärm, Sonne, Drogen",
      "instruction": "Kreuze an, ob dich das schützt oder dir schadet und ob der Satz stimmt. Kreuze dann an, was das Schild bedeutet.",
-     "core": "der-koerper-g3727-2",
-     "hard": "der-koerper-schwer-g3727-10",
-     "easy": "der-koerper-leicht-g3727-5",
+     "core": "der-koerper-g3727",
+     "hard": "der-koerper-schwer-g3727-9",
+     "easy": "der-koerper-leicht-g3727-4",
      "script": {
       "say": "„Wir können unseren Körper schützen: vor Lärm, vor zu viel Sonne und vor Rauch. Kreuzt an, ob etwas euch schützt oder schadet. Kreuzt dann an, ob die Sätze stimmen, und was das Schild bedeutet.“",
       "first": "Lesen Sie die ersten zwei Zeilen gemeinsam und lassen Sie die Kinder begründen: Warum schützt das, warum schadet das? Erklären Sie ruhig und sachlich: Rauch und Nikotin schaden dem Körper, auch dem von Menschen, die daneben sitzen.",
@@ -28674,17 +28678,17 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "3:big-feelings",
-     "type": "G3-609",
-     "title": "Starke Gefühle: benennen und beruhigen",
-     "instruction": "Benenne jedes Gefühl, zeige, wie stark es ist, und wähle aus, wie du dich beruhigen kannst. Schreibe dann eine Ich-Botschaft.",
-     "core": "gefuehle-erkennen-g3609",
-     "hard": "gefuehle-erkennen-schwer-g3609-11",
-     "easy": "gefuehle-erkennen-leicht-g3609-6",
+     "point": "2:body-language-and-views",
+     "type": "G2-979",
+     "title": "Mimik, Gestik und Meinungen",
+     "instruction": "Kreise ein, was die Geste sagt. Kreuze an: Meinung mit Grund oder ohne Grund?",
+     "core": "gefuehle-erkennen-g2979",
+     "hard": "gefuehle-erkennen-schwer-g2979-7",
+     "easy": "gefuehle-erkennen-leicht-g2979-2",
      "script": {
-      "say": "„Starke Gefühle sind in Ordnung. Was wir damit machen, entscheiden wir selbst. Benennt das Gefühl, zeigt, wie stark es ist, und wählt aus, wie ihr euch beruhigen könnt. Schreibt dann eine Ich-Botschaft.“",
-      "first": "Schreiben Sie an die Tafel: „Ich fühle mich …, wenn … Ich brauche …“ Sprechen Sie ein Beispiel vor: „Ich fühle mich wütend, wenn sich jemand vordrängelt. Ich brauche einen Moment Ruhe.“ Niemand muss sein Blatt zeigen.",
-      "stuck": "Fragen Sie das Kind: „Wie würdest du dich fühlen?“ Es sagt das Gefühl zuerst laut. Für die Ich-Botschaft hilft der Satz an der Tafel."
+      "say": "„Mit Gesten und dem Gesicht sagen wir etwas, auch ohne Worte. Lest jede Aufgabe auf eurem Blatt und kreist ein oder kreuzt an, was gemeint ist. Werdet ihr nach einer Meinung gefragt, prüft ihr, ob sie einen Grund hat. Eure eigene Meinung schreibt ihr immer mit Grund: Ich finde …, weil …“",
+      "first": "Machen Sie eine Geste vor, zum Beispiel den Daumen nach oben, und lassen Sie die Kinder sagen, was sie bedeutet. Schreiben Sie an die Tafel: „Ich finde, …, weil …“ Zeigen Sie: Eine Meinung mit Grund hat ein „weil“ oder ein „denn“.",
+      "stuck": "Das Kind macht die Geste oder das Gesicht selbst nach und fragt sich, was es damit sagen will. Passen Worte und Gesicht nicht zusammen, fragt es: „Was zeigt das Gesicht wirklich?“ Bei den Meinungen sucht es das Wort „weil“ oder „denn“. Für die eigene Meinung sagt es zuerst laut den Satz mit „Ich finde“ und hängt dann „weil“ an."
      }
     }
    ]
@@ -28722,33 +28726,31 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "2:plant-parts",
-     "type": "G3-717",
-     "title": "Die Kartoffel: Anbau und Verwendung",
-     "instruction": "Beschrifte die ganze Kartoffelpflanze mit den Nummern. Kreuze dann an, ob man das essen kann.",
-     "core": "teile-der-pflanze-g3717",
-     "hard": "teile-der-pflanze-schwer-g3717-4",
-     "easy": "teile-der-pflanze-leicht-g3717-2",
+     "point": "1:shadows-near-far",
+     "type": "G2-689",
+     "title": "Wie ein Schatten entsteht",
+     "instruction": "Wo liegt der Schatten richtig? Kreuze an. Kreuze dann an, wo der Schatten an der Wand größer ist und ob der Satz stimmt.",
+     "core": "sachunterricht-zuordnen-g2689-2",
      "script": {
-      "say": "„Die Kartoffel ist eine wichtige Pflanze auf unseren Feldern. Beschriftet die ganze Kartoffelpflanze mit den Nummern. Kreuzt dann an, was man essen kann und was giftig ist.“",
-      "first": "Sprechen Sie mit der Klasse: Was wächst bei der Kartoffel über der Erde, was darunter? Die Knolle, die wir essen, wächst unter der Erde. Lösen Sie die erste Nummer gemeinsam. Lesen Sie dann Aufgabe 2 vor, essen und probieren dürfen die Kinder hier nichts.",
-      "stuck": "Das Kind fährt an der Pflanze von unten nach oben: Wurzel, Knolle, Stängel, Blatt, Blüte, Frucht. Bei Aufgabe 2 hilft der Satz: Von der Kartoffel essen wir nur die gekochte Knolle; alles Grüne ist giftig."
+      "say": "„Ein Schatten entsteht, wenn etwas das Licht abhält. Kreuzt an, wo der Schatten richtig liegt und wo er größer ist. Kreuzt dann an, ob die Sätze stimmen.“",
+      "first": "Halten Sie Ihre Hand in das Licht des Fensters oder einer Deckenlampe und zeigen Sie den Schatten auf dem Tisch. Fragen Sie: „Auf welcher Seite der Hand liegt er?“ Er liegt immer auf der Seite, die von der Lampe weg zeigt. Lösen Sie das erste Bild gemeinsam.",
+      "stuck": "Das Kind zieht mit dem Finger eine Linie von der Lampe durch das Ding: Der Schatten liegt dahinter. Bei der Größe hilft der Satz: Je näher ein Ding an der Lampe ist, desto größer ist sein Schatten."
      }
     },
     {
      "key": "social",
      "minutes": 10,
-     "point": "3:childrens-rights",
-     "type": "G3-708",
-     "title": "Kinder haben Rechte",
-     "instruction": "Welches Kinderrecht passt zu dem Beispiel? Verbinde. Kreuze dann an: Ist das ein Recht für alle Kinder oder ein Wunsch?",
-     "core": "sachunterricht-zuordnen-g3708-3",
-     "hard": "sachunterricht-zuordnen-schwer-g3708-11",
-     "easy": "sachunterricht-zuordnen-leicht-g3708-6",
+     "point": "2:places-change",
+     "type": "G2-618",
+     "title": "Wie sich ein Ort verändert",
+     "instruction": "Kreise ein, wer den Ort verändert hat: die Natur oder Menschen. Schreibe dann, warum.",
+     "core": "karten-und-himmelsrichtungen-g2618-3",
+     "hard": "karten-und-himmelsrichtungen-schwer-g2618-12",
+     "easy": "karten-und-himmelsrichtungen-leicht-g2618-7",
      "script": {
-      "say": "„Alle Kinder auf der Welt haben Rechte. Verbindet jedes Beispiel mit dem Kinderrecht, das dazu passt. Kreuzt dann an, ob etwas ein Recht für alle Kinder ist oder ein Wunsch.“",
-      "first": "Lesen Sie die Kinderrechte auf dem Blatt vor. Fragen Sie: „Was brauchen Kinder, damit es ihnen gut geht?“ Lösen Sie das erste Beispiel gemeinsam.",
-      "stuck": "Das Kind fragt: „Worum geht es in dem Beispiel: um Gesundheit, Spielen, Gleichbehandlung oder Privatsphäre?“ Bei Recht oder Wunsch: Braucht das jedes Kind, oder wäre es nur schön?"
+      "say": "„Orte verändern sich mit der Zeit. Manchmal verändert sie die Natur, manchmal verändern sie Menschen. Kreist ein, wer den Ort verändert hat, und schreibt auf, warum.“",
+      "first": "Fragen Sie: „Was verändert die Natur, zum Beispiel im Lauf des Jahres? Was verändern Menschen?“ Sammeln Sie Beispiele an der Tafel in zwei Spalten. Nehmen Sie das erste Bilderpaar gemeinsam: vorher und nachher vergleichen, einkreisen, dann den Satz mit „weil“ gemeinsam sagen.",
+      "stuck": "Das Kind vergleicht vorher und nachher und sagt, was anders ist. Fragen Sie: „Hat das jemand gebaut, gepflanzt oder angelegt? Oder ist es von allein passiert, durch Wetter, Wasser oder die Jahreszeit?“ Den Grund sagt es zuerst laut und schreibt ihn dann auf."
      }
     },
     {
@@ -28800,31 +28802,15 @@
      }
     },
     {
-     "key": "science",
-     "minutes": 15,
-     "point": "2:water-is-liquid",
-     "type": "G2-690",
-     "title": "Wasser ist flüssig",
-     "instruction": "Saugt es Wasser auf? Kreuze an. Kreuze dann an, was mit dem Tropfen passiert und ob der Satz stimmt.",
-     "core": "sachunterricht-sortieren-g2690",
-     "hard": "sachunterricht-sortieren-schwer-g2690-4",
-     "easy": "sachunterricht-sortieren-leicht-g2690-2",
-     "script": {
-      "say": "„Wasser ist flüssig: Es fließt, und manche Dinge saugen es auf, andere nicht. Kreuzt an, ob etwas Wasser aufsaugt. Kreuzt dann an, was mit dem Tropfen passiert und ob die Sätze stimmen.“",
-      "first": "Fragen Sie: „Was passiert, wenn ein Tropfen Wasser auf euer Heft fällt? Und auf den Tisch?“ Lösen Sie das erste Ding gemeinsam. Heute wird nichts ausprobiert, wir denken nur nach.",
-      "stuck": "Das Kind stellt sich vor, es gießt einen Schluck Wasser auf das Ding: Wird es nass und schwer, oder perlt das Wasser ab? Bei den Sätzen fragt es sich: „Habe ich das schon einmal erlebt?“"
-     }
-    },
-    {
      "key": "social",
-     "minutes": 10,
+     "minutes": 15,
      "point": "2:healthy-habits-why",
      "type": "G3-727",
      "title": "Den Körper schützen: Lärm, Sonne, Drogen",
      "instruction": "Kreuze an, ob dich das schützt oder dir schadet und ob der Satz stimmt. Kreuze dann an, was das Schild bedeutet.",
-     "core": "der-koerper-g3727-3",
-     "hard": "der-koerper-schwer-g3727-11",
-     "easy": "der-koerper-leicht-g3727-6",
+     "core": "der-koerper-g3727-2",
+     "hard": "der-koerper-schwer-g3727-10",
+     "easy": "der-koerper-leicht-g3727-5",
      "script": {
       "say": "„Wir können unseren Körper schützen: vor Lärm, vor zu viel Sonne und vor Rauch. Kreuzt an, ob etwas euch schützt oder schadet. Kreuzt dann an, ob die Sätze stimmen, und was das Schild bedeutet.“",
       "first": "Lesen Sie die ersten zwei Zeilen gemeinsam und lassen Sie die Kinder begründen: Warum schützt das, warum schadet das? Erklären Sie ruhig und sachlich: Rauch und Nikotin schaden dem Körper, auch dem von Menschen, die daneben sitzen.",
@@ -28832,19 +28818,35 @@
      }
     },
     {
+     "key": "science",
+     "minutes": 10,
+     "point": "3:save-water",
+     "type": "G3-721",
+     "title": "Wasser ist kostbar: schützen und sparen",
+     "instruction": "Kreuze an: Wird hier Wasser gespart oder verschwendet? Rechne dann mit Litern.",
+     "core": "sachunterricht-sortieren-g3721-2",
+     "hard": "sachunterricht-sortieren-schwer-g3721-12",
+     "easy": "sachunterricht-sortieren-leicht-g3721-7",
+     "script": {
+      "say": "„Sauberes Wasser ist kostbar. Kreuzt an, ob etwas Wasser spart oder verschwendet. Rechnet dann mit Litern.“",
+      "first": "Fragen Sie: „Wofür braucht ihr jeden Tag Wasser?“ Sammeln Sie kurz an der Tafel. Lösen Sie die erste Zeile gemeinsam. Lesen Sie bei den Rechenaufgaben jeden Satz zweimal vor und lassen Sie die Kinder die wichtigen Zahlen unterstreichen.",
+      "stuck": "Das Kind fragt sich: „Läuft das Wasser hier, ohne dass jemand es braucht?“ Dann wird es verschwendet. Bei den Rechenaufgaben schreibt es zuerst die Zahlen heraus und überlegt, ob mal, plus oder minus gerechnet wird."
+     }
+    },
+    {
      "key": "closing",
      "minutes": 10,
-     "point": "2:body-language-and-views",
-     "type": "G2-979",
-     "title": "Mimik, Gestik und Meinungen",
-     "instruction": "Kreise ein, was die Geste sagt. Kreuze an: Meinung mit Grund oder ohne Grund?",
-     "core": "gefuehle-erkennen-g2979",
-     "hard": "gefuehle-erkennen-schwer-g2979-7",
-     "easy": "gefuehle-erkennen-leicht-g2979-2",
+     "point": "3:big-feelings",
+     "type": "G3-609",
+     "title": "Starke Gefühle: benennen und beruhigen",
+     "instruction": "Benenne jedes Gefühl, zeige, wie stark es ist, und wähle aus, wie du dich beruhigen kannst. Schreibe dann eine Ich-Botschaft.",
+     "core": "gefuehle-erkennen-g3609",
+     "hard": "gefuehle-erkennen-schwer-g3609-11",
+     "easy": "gefuehle-erkennen-leicht-g3609-6",
      "script": {
-      "say": "„Mit Gesten und dem Gesicht sagen wir etwas, auch ohne Worte. Lest jede Aufgabe auf eurem Blatt und kreist ein oder kreuzt an, was gemeint ist. Werdet ihr nach einer Meinung gefragt, prüft ihr, ob sie einen Grund hat. Eure eigene Meinung schreibt ihr immer mit Grund: Ich finde …, weil …“",
-      "first": "Machen Sie eine Geste vor, zum Beispiel den Daumen nach oben, und lassen Sie die Kinder sagen, was sie bedeutet. Schreiben Sie an die Tafel: „Ich finde, …, weil …“ Zeigen Sie: Eine Meinung mit Grund hat ein „weil“ oder ein „denn“.",
-      "stuck": "Das Kind macht die Geste oder das Gesicht selbst nach und fragt sich, was es damit sagen will. Passen Worte und Gesicht nicht zusammen, fragt es: „Was zeigt das Gesicht wirklich?“ Bei den Meinungen sucht es das Wort „weil“ oder „denn“. Für die eigene Meinung sagt es zuerst laut den Satz mit „Ich finde“ und hängt dann „weil“ an."
+      "say": "„Starke Gefühle sind in Ordnung. Was wir damit machen, entscheiden wir selbst. Benennt das Gefühl, zeigt, wie stark es ist, und wählt aus, wie ihr euch beruhigen könnt. Schreibt dann eine Ich-Botschaft.“",
+      "first": "Schreiben Sie an die Tafel: „Ich fühle mich …, wenn … Ich brauche …“ Sprechen Sie ein Beispiel vor: „Ich fühle mich wütend, wenn sich jemand vordrängelt. Ich brauche einen Moment Ruhe.“ Niemand muss sein Blatt zeigen.",
+      "stuck": "Fragen Sie das Kind: „Wie würdest du dich fühlen?“ Es sagt das Gefühl zuerst laut. Für die Ich-Botschaft hilft der Satz an der Tafel."
      }
     }
    ]
@@ -28880,24 +28882,8 @@
      }
     },
     {
-     "key": "social",
-     "minutes": 15,
-     "point": "2:cardinal-directions",
-     "type": "G2-369",
-     "title": "Himmelsrichtungen: die Windrose ergänzen",
-     "instruction": "Die orange Spitze zeigt immer nach Norden: Schreibe in jede Windrose die drei fehlenden Buchstaben in die leeren Kästchen.",
-     "core": "karten-und-himmelsrichtungen-g2369",
-     "hard": "karten-und-himmelsrichtungen-schwer-g2369-10",
-     "easy": "karten-und-himmelsrichtungen-leicht-g2369-7",
-     "script": {
-      "say": "„Die Himmelsrichtungen sind Norden, Osten, Süden und Westen. Die orange Spitze zeigt immer nach Norden. Schreibt in jede Windrose die drei fehlenden Buchstaben.“",
-      "first": "Zeichnen Sie eine Windrose an die Tafel und schreiben Sie N oben hin. Gehen Sie im Uhrzeigersinn: N, O, S, W. Merkspruch: Nie Ohne Seife Waschen. Lösen Sie die erste Windrose gemeinsam.",
-      "stuck": "Das Kind sucht die orange Spitze, schreibt dort gedanklich N hin und geht dann im Uhrzeigersinn weiter: O, S, W."
-     }
-    },
-    {
      "key": "science",
-     "minutes": 10,
+     "minutes": 15,
      "point": "2:habitats-adaptations",
      "type": "G2-380",
      "title": "Angepasst an den Lebensraum: Welches Tier ist es?",
@@ -28907,6 +28893,22 @@
       "say": "„Jedes Tier ist an seinen Lebensraum angepasst: Sein Körper hilft ihm, Futter zu finden und zu überleben. Lest jeden Satz und schreibt den Buchstaben des Tieres in das Kästchen, von dem er erzählt. Ein Tier bleibt übrig.“",
       "first": "Lassen Sie die Kinder die Tiere auf dem Blatt benennen und sagen, wo sie leben. Lesen Sie den ersten Satz vor und unterstreichen Sie das Merkmal, um das es geht. Fragen Sie: „Welches Tier braucht genau das?“",
       "stuck": "Das Kind sucht im Satz den Körperteil, um den es geht, und schaut, welches Tier auf dem Blatt genau diesen Körperteil hat. Passen zwei Tiere, liest es den Satz noch einmal: Was macht das Tier damit?"
+     }
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "3:childrens-rights",
+     "type": "G3-708",
+     "title": "Kinder haben Rechte",
+     "instruction": "Welches Kinderrecht passt zu dem Beispiel? Verbinde. Kreuze dann an: Ist das ein Recht für alle Kinder oder ein Wunsch?",
+     "core": "sachunterricht-zuordnen-g3708-3",
+     "hard": "sachunterricht-zuordnen-schwer-g3708-11",
+     "easy": "sachunterricht-zuordnen-leicht-g3708-6",
+     "script": {
+      "say": "„Alle Kinder auf der Welt haben Rechte. Verbindet jedes Beispiel mit dem Kinderrecht, das dazu passt. Kreuzt dann an, ob etwas ein Recht für alle Kinder ist oder ein Wunsch.“",
+      "first": "Lesen Sie die Kinderrechte auf dem Blatt vor. Fragen Sie: „Was brauchen Kinder, damit es ihnen gut geht?“ Lösen Sie das erste Beispiel gemeinsam.",
+      "stuck": "Das Kind fragt: „Worum geht es in dem Beispiel: um Gesundheit, Spielen, Gleichbehandlung oder Privatsphäre?“ Bei Recht oder Wunsch: Braucht das jedes Kind, oder wäre es nur schön?"
      }
     },
     {
@@ -28960,17 +28962,15 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "3:map-scale",
-     "type": "G3-729",
-     "title": "Vom Modell zur Karte: Legende und Maßstab",
-     "instruction": "Schau dir die Karte an. Miss mit dem Maßstab, schreibe die Entfernungen auf und kreuze die Himmelsrichtung an.",
-     "core": "karten-und-himmelsrichtungen-g3729",
-     "hard": "karten-und-himmelsrichtungen-schwer-g3729-11",
-     "easy": "karten-und-himmelsrichtungen-leicht-g3729-6",
+     "point": "2:healthy-habits-why",
+     "type": "G2-379",
+     "title": "Hygiene und Gesundheit: Warum machen wir das?",
+     "instruction": "Verbinde jede Gewohnheit mit dem Satz, der sagt, warum wir das tun.",
+     "core": "hygiene-und-koerperpflege-g2379",
      "script": {
-      "say": "„Eine Karte hat eine Legende und einen Maßstab. Ein Kästchen sind 100 Meter. Messt mit dem Maßstab, schreibt die Entfernungen auf und kreuzt die Himmelsrichtung an.“",
-      "first": "Wiederholen Sie die Himmelsrichtungen. Zeigen Sie, wie man Kästchen zählt und mal 100 rechnet. Lösen Sie die erste Entfernung gemeinsam.",
-      "stuck": "Das Kind zählt die Kästchen zwischen den zwei Orten und rechnet mal 100. Bei der Himmelsrichtung legt es den Finger auf den ersten Ort und schaut, wohin es gehen muss."
+      "say": "„Wir tun jeden Tag Dinge, die uns gesund halten. Lest jede Gewohnheit und verbindet sie mit dem Satz, der sagt, warum wir das tun.“",
+      "first": "Fragen Sie die Kinder: „Was macht ihr jeden Tag, damit ihr gesund bleibt?“ Sammeln Sie zwei oder drei Antworten und fragen Sie bei jeder: „Warum machen wir das?“ Lesen Sie dann die Sätze auf dem Blatt vor und verbinden Sie die erste Gewohnheit gemeinsam.",
+      "stuck": "Das Kind liest die Gewohnheit und fragt sich: „Was tut mir das Gute? Was würde passieren, wenn ich das nie mache?“ Dann sucht es den Satz, der genau dazu passt. Jeden verbundenen Satz hakt es ab; so bleiben am Ende immer weniger Sätze übrig."
      }
     },
     {
@@ -29022,49 +29022,49 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:cardinal-directions",
-     "type": "G2-371",
-     "title": "Himmelsrichtungen auf der Karte",
-     "instruction": "Finde das erste Bild auf der Karte, schau in die Richtung, die das Wort nennt, und kreise von den drei Bildern das ein, das dort liegt.",
-     "core": "karten-und-himmelsrichtungen-g2371",
-     "hard": "karten-und-himmelsrichtungen-schwer-g2371-12",
-     "easy": "karten-und-himmelsrichtungen-leicht-g2371-7",
+     "point": "3:energy-all-around",
+     "type": "G3-920",
+     "title": "Energie um uns herum: Licht, Schall, Wärme, Bewegung",
+     "instruction": "Kreise die Energieform ein. Kreuze die beste Antwort an.",
+     "core": "sachunterricht-sortieren-g3920",
+     "hard": "sachunterricht-sortieren-schwer-g3920-11",
+     "easy": "sachunterricht-sortieren-leicht-g3920-6",
      "script": {
-      "say": "„Findet das erste Bild auf der Karte, schaut in die Richtung, die das Wort nennt, und kreist das Bild ein, das dort liegt.“",
-      "first": "Zeichnen Sie eine Windrose an die Tafel. Lösen Sie die erste Aufgabe gemeinsam: Wo ist das erste Bild? In welche Richtung schauen wir? Was liegt dort?",
-      "stuck": "Das Kind legt den Finger auf das erste Bild und schiebt ihn in die genannte Richtung, wie auf der Windrose. Das Bild, auf das es trifft, kreist es ein."
-     }
-    },
-    {
-     "key": "social",
-     "minutes": 15,
-     "point": "3:safe-bicycle",
-     "type": "G3-731",
-     "title": "Das verkehrssichere Fahrrad",
-     "instruction": "Beschrifte das ganze Fahrrad mit den Nummern. Beantworte die Frage und kreuze an, ob der Satz stimmt.",
-     "core": "verkehrserziehung-g3731",
-     "hard": "verkehrserziehung-schwer-g3731-4",
-     "easy": "verkehrserziehung-leicht-g3731-2",
-     "script": {
-      "say": "„Ein Fahrrad muss verkehrssicher sein. Beschriftet das ganze Fahrrad mit den Nummern. Beantwortet die Frage und kreuzt an, ob die Sätze stimmen.“",
-      "first": "Fragen Sie: „Was braucht ein Fahrrad, damit man sicher fährt?“ Sammeln Sie: Licht, Klingel, Bremsen, Rückstrahler. Lösen Sie die erste Nummer gemeinsam.",
-      "stuck": "Das Kind fährt am Fahrrad von vorn nach hinten und sucht jedes Teil: Was ist vorn, was hinten, was an den Pedalen, was an den Rädern?"
+      "say": "„Energie begegnet uns überall: Licht lässt uns sehen, Schall hören wir, wenn etwas schwingt, Wärme macht Dinge warm, und alles, was sich bewegt, hat Bewegungsenergie. Lest jede Karte und kreist die Energieform ein. Wo Fragen auf dem Blatt stehen, kreuzt ihr die beste Antwort an.“",
+      "first": "Schreiben Sie die vier Wörter Licht, Schall, Wärme und Bewegung an die Tafel. Zeigen Sie im Raum auf die Deckenlampe, klopfen Sie leise auf den Tisch, zeigen Sie auf die Heizung und rollen Sie einen Stift über den Tisch; die Kinder nennen jedes Mal das passende Wort. Lesen Sie den Kasten oben auf dem Blatt vor, falls es einen gibt, und lösen Sie die erste Karte gemeinsam.",
+      "stuck": "Das Kind fragt bei jeder Karte: „Sehe ich etwas, höre ich etwas, wird etwas warm, oder bewegt sich etwas?“ Passen zwei Wörter, nimmt es das, worum es auf der Karte vor allem geht; fragt eine Frage nach zwei Energieformen, kreuzt es die Antwort mit beiden an. Beim Schreiben geht es in Gedanken durch sein Zuhause und schreibt zwei Dinge mit ihrer Energieform auf."
      }
     },
     {
      "key": "science",
-     "minutes": 10,
-     "point": "3:save-water",
-     "type": "G3-721",
-     "title": "Wasser ist kostbar: schützen und sparen",
-     "instruction": "Kreuze an: Wird hier Wasser gespart oder verschwendet? Rechne dann mit Litern.",
-     "core": "sachunterricht-sortieren-g3721-2",
-     "hard": "sachunterricht-sortieren-schwer-g3721-12",
-     "easy": "sachunterricht-sortieren-leicht-g3721-7",
+     "minutes": 15,
+     "point": "2:habitats-adaptations",
+     "type": "G3-712",
+     "title": "Die Stockwerke des Waldes",
+     "instruction": "Schreibe zu jedem Stockwerk den Buchstaben aus dem Bild. Schreibe dann auf, in welchem Stockwerk die Dinge sind.",
+     "core": "lebensraeume-der-tiere-g3712-2",
+     "hard": "lebensraeume-der-tiere-schwer-g3712-9",
+     "easy": "lebensraeume-der-tiere-leicht-g3712-7",
      "script": {
-      "say": "„Sauberes Wasser ist kostbar. Kreuzt an, ob etwas Wasser spart oder verschwendet. Rechnet dann mit Litern.“",
-      "first": "Fragen Sie: „Wofür braucht ihr jeden Tag Wasser?“ Sammeln Sie kurz an der Tafel. Lösen Sie die erste Zeile gemeinsam. Lesen Sie bei den Rechenaufgaben jeden Satz zweimal vor und lassen Sie die Kinder die wichtigen Zahlen unterstreichen.",
-      "stuck": "Das Kind fragt sich: „Läuft das Wasser hier, ohne dass jemand es braucht?“ Dann wird es verschwendet. Bei den Rechenaufgaben schreibt es zuerst die Zahlen heraus und überlegt, ob mal, plus oder minus gerechnet wird."
+      "say": "„Der Wald hat Stockwerke wie ein Haus, von den Wurzeln unten bis zu den Baumkronen oben. Schreibt zu jedem Stockwerk seinen Buchstaben aus dem Bild. Schreibt dann auf, in welchem Stockwerk die Dinge zu finden sind.“",
+      "first": "Zeichnen Sie an der Tafel einen Baum mit fünf Höhen. Nennen Sie die Stockwerke von unten nach oben: Wurzelschicht, Moosschicht, Krautschicht, Strauchschicht, Baumschicht. Die Kinder suchen sie auf dem Bild und schreiben den ersten Buchstaben gemeinsam.",
+      "stuck": "Das Kind fragt sich: „Wie hoch wächst das? Liegt es auf dem Boden, reicht es mir bis zum Knie, bis über den Kopf oder hoch über das Schuldach?“ So findet es das Stockwerk."
+     }
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "3:media-safety",
+     "type": "G3-882",
+     "title": "Sicher im Internet: persönliche Daten schützen",
+     "instruction": "Lies jede Karte und kreise ein. Kreuze die beste Antwort an.",
+     "core": "hygiene-und-koerperpflege-g3882-5",
+     "hard": "hygiene-und-koerperpflege-schwer-g3882-15",
+     "easy": "hygiene-und-koerperpflege-leicht-g3882-10",
+     "script": {
+      "say": "„Im Internet schützen wir uns. Kreuzt an, was ihr im Internet verraten dürft und was geheim bleibt. Kreuzt dann an, was richtig ist, wenn euch jemand im Netz beleidigt.“",
+      "first": "Fragen Sie: „Was weiß ein Fremder über euch, wenn ihr eure Adresse sagt?“ Lösen Sie die erste Zeile gemeinsam. Sagen Sie deutlich: Wer im Netz beleidigt wird, erzählt es einem Erwachsenen.",
+      "stuck": "Das Kind fragt: „Könnte jemand, den ich nicht kenne, mich damit finden oder etwas Schlechtes damit machen?“ Dann bleibt es geheim."
      }
     },
     {
@@ -29117,33 +29117,31 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "3:continents-oceans",
-     "type": "G3-396",
-     "title": "Kontinente und Ozeane",
-     "instruction": "Finde jeden Kontinent und jeden Ozean auf der Karte und schreibe seine Zahl in das Kästchen neben seinem Namen.",
-     "core": "karten-und-himmelsrichtungen-g3396",
-     "hard": "karten-und-himmelsrichtungen-schwer-g3396-8",
-     "easy": "karten-und-himmelsrichtungen-leicht-g3396-5",
+     "point": "2:cardinal-directions",
+     "type": "G2-369",
+     "title": "Himmelsrichtungen: die Windrose ergänzen",
+     "instruction": "Die orange Spitze zeigt immer nach Norden: Schreibe in jede Windrose die drei fehlenden Buchstaben in die leeren Kästchen.",
+     "core": "karten-und-himmelsrichtungen-g2369",
+     "hard": "karten-und-himmelsrichtungen-schwer-g2369-10",
+     "easy": "karten-und-himmelsrichtungen-leicht-g2369-7",
      "script": {
-      "say": "„Auf der Weltkarte seht ihr Kontinente und Ozeane. Findet jeden Kontinent und jeden Ozean auf der Karte und schreibt seine Zahl in das Kästchen neben seinem Namen.“",
-      "first": "Lesen Sie die Namen vor und klären Sie: Kontinente sind Land, Ozeane sind Wasser. Suchen Sie Europa gemeinsam.",
-      "stuck": "Das Kind beginnt mit Europa und Afrika, die es kennt, und streicht die Namen durch. Ozeane liegen zwischen den Kontinenten."
+      "say": "„Die Himmelsrichtungen sind Norden, Osten, Süden und Westen. Die orange Spitze zeigt immer nach Norden. Schreibt in jede Windrose die drei fehlenden Buchstaben.“",
+      "first": "Zeichnen Sie eine Windrose an die Tafel und schreiben Sie N oben hin. Gehen Sie im Uhrzeigersinn: N, O, S, W. Merkspruch: Nie Ohne Seife Waschen. Lösen Sie die erste Windrose gemeinsam.",
+      "stuck": "Das Kind sucht die orange Spitze, schreibt dort gedanklich N hin und geht dann im Uhrzeigersinn weiter: O, S, W."
      }
     },
     {
      "key": "science",
      "minutes": 10,
-     "point": "2:habitats-adaptations",
-     "type": "G3-712",
-     "title": "Die Stockwerke des Waldes",
-     "instruction": "Schreibe zu jedem Stockwerk den Buchstaben aus dem Bild. Schreibe dann auf, in welchem Stockwerk die Dinge sind.",
-     "core": "lebensraeume-der-tiere-g3712-2",
-     "hard": "lebensraeume-der-tiere-schwer-g3712-9",
-     "easy": "lebensraeume-der-tiere-leicht-g3712-7",
+     "point": "3:life-cycles-compare",
+     "type": "G3-393",
+     "title": "Schmetterling und Frosch: Entwicklung im Vergleich",
+     "instruction": "Lies jeden Satz und kreuze den Schmetterling, den Frosch oder beide an, wenn der Satz für das Tier stimmt.",
+     "core": "entwicklung-von-tieren-g3393-3",
      "script": {
-      "say": "„Der Wald hat Stockwerke wie ein Haus, von den Wurzeln unten bis zu den Baumkronen oben. Schreibt zu jedem Stockwerk seinen Buchstaben aus dem Bild. Schreibt dann auf, in welchem Stockwerk die Dinge zu finden sind.“",
-      "first": "Zeichnen Sie an der Tafel einen Baum mit fünf Höhen. Nennen Sie die Stockwerke von unten nach oben: Wurzelschicht, Moosschicht, Krautschicht, Strauchschicht, Baumschicht. Die Kinder suchen sie auf dem Bild und schreiben den ersten Buchstaben gemeinsam.",
-      "stuck": "Das Kind fragt sich: „Wie hoch wächst das? Liegt es auf dem Boden, reicht es mir bis zum Knie, bis über den Kopf oder hoch über das Schuldach?“ So findet es das Stockwerk."
+      "say": "„Schmetterling und Frosch entwickeln sich beide aus einem Ei, aber auf verschiedenen Wegen. Lest jeden Satz und kreuzt an, ob er für den Schmetterling, für den Frosch oder für beide stimmt.“",
+      "first": "Schreiben Sie an die Tafel zwei Reihen: Ei, Raupe, Puppe, Schmetterling und Laich, Kaulquappe, Frosch. Lesen Sie den ersten Satz vor und prüfen Sie ihn mit der Klasse an beiden Reihen: Stimmt er für eines der Tiere oder für beide?",
+      "stuck": "Das Kind prüft jeden Satz zweimal: zuerst nur für den Schmetterling, dann nur für den Frosch. Stimmt er bei beiden, kreuzt es beide an. Die Reihen an der Tafel helfen dabei."
      }
     },
     {
@@ -29181,49 +29179,47 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:cardinal-directions",
-     "type": "G2-371",
-     "title": "Himmelsrichtungen auf der Karte",
-     "instruction": "Finde das erste Bild auf der Karte, schau in die Richtung, die das Wort nennt, und kreise von den drei Bildern das ein, das dort liegt.",
-     "core": "karten-und-himmelsrichtungen-g2371-2",
-     "hard": "karten-und-himmelsrichtungen-schwer-g2371-13",
-     "easy": "karten-und-himmelsrichtungen-leicht-g2371-8",
+     "point": "3:energy-all-around",
+     "type": "G3-920",
+     "title": "Energie um uns herum: Licht, Schall, Wärme, Bewegung",
+     "instruction": "Kreise die Energieform ein. Kreuze die beste Antwort an.",
+     "core": "sachunterricht-sortieren-g3920-2",
+     "hard": "sachunterricht-sortieren-schwer-g3920-12",
+     "easy": "sachunterricht-sortieren-leicht-g3920-7",
      "script": {
-      "say": "„Findet das erste Bild auf der Karte, schaut in die Richtung, die das Wort nennt, und kreist das Bild ein, das dort liegt.“",
-      "first": "Zeichnen Sie eine Windrose an die Tafel. Lösen Sie die erste Aufgabe gemeinsam: Wo ist das erste Bild? In welche Richtung schauen wir? Was liegt dort?",
-      "stuck": "Das Kind legt den Finger auf das erste Bild und schiebt ihn in die genannte Richtung, wie auf der Windrose. Das Bild, auf das es trifft, kreist es ein."
+      "say": "„Energie begegnet uns überall: Licht lässt uns sehen, Schall hören wir, wenn etwas schwingt, Wärme macht Dinge warm, und alles, was sich bewegt, hat Bewegungsenergie. Lest jede Karte und kreist die Energieform ein. Wo Fragen auf dem Blatt stehen, kreuzt ihr die beste Antwort an.“",
+      "first": "Schreiben Sie die vier Wörter Licht, Schall, Wärme und Bewegung an die Tafel. Zeigen Sie im Raum auf die Deckenlampe, klopfen Sie leise auf den Tisch, zeigen Sie auf die Heizung und rollen Sie einen Stift über den Tisch; die Kinder nennen jedes Mal das passende Wort. Lesen Sie den Kasten oben auf dem Blatt vor, falls es einen gibt, und lösen Sie die erste Karte gemeinsam.",
+      "stuck": "Das Kind fragt bei jeder Karte: „Sehe ich etwas, höre ich etwas, wird etwas warm, oder bewegt sich etwas?“ Passen zwei Wörter, nimmt es das, worum es auf der Karte vor allem geht; fragt eine Frage nach zwei Energieformen, kreuzt es die Antwort mit beiden an. Beim Schreiben geht es in Gedanken durch sein Zuhause und schreibt zwei Dinge mit ihrer Energieform auf."
      }
     },
     {
      "key": "social",
      "minutes": 15,
-     "point": "3:anticipate-traffic-dangers",
-     "type": "G3-732",
-     "title": "Gefahren im Verkehr vorausdenken",
-     "instruction": "Kreuze das Kind im toten Winkel an und wo du wartest. Verbinde dann jede Situation mit dem, was gleich passieren könnte.",
-     "core": "verkehrserziehung-g3732",
-     "hard": "verkehrserziehung-schwer-g3732-3",
-     "easy": "verkehrserziehung-leicht-g3732-2",
+     "point": "3:map-scale",
+     "type": "G3-729",
+     "title": "Vom Modell zur Karte: Legende und Maßstab",
+     "instruction": "Schau dir die Karte an. Miss mit dem Maßstab, schreibe die Entfernungen auf und kreuze die Himmelsrichtung an.",
+     "core": "karten-und-himmelsrichtungen-g3729",
+     "hard": "karten-und-himmelsrichtungen-schwer-g3729-11",
+     "easy": "karten-und-himmelsrichtungen-leicht-g3729-6",
      "script": {
-      "say": "„Im Verkehr hilft es, Gefahren vorauszudenken. Kreuzt das Kind im toten Winkel an und wo ihr wartet. Verbindet dann jede Situation mit dem, was gleich passieren könnte.“",
-      "first": "Erklären Sie den toten Winkel: Neben großen Fahrzeugen gibt es Stellen, die der Fahrer nicht sehen kann. Lösen Sie die erste Frage gemeinsam am Bild.",
-      "stuck": "Das Kind stellt sich vor, es sitzt selbst im Fahrerhaus: Was kann es durch die Fenster und Spiegel sehen? Bei den Situationen fragt es: „Was passiert gleich?“"
+      "say": "„Eine Karte hat eine Legende und einen Maßstab. Ein Kästchen sind 100 Meter. Messt mit dem Maßstab, schreibt die Entfernungen auf und kreuzt die Himmelsrichtung an.“",
+      "first": "Wiederholen Sie die Himmelsrichtungen. Zeigen Sie, wie man Kästchen zählt und mal 100 rechnet. Lösen Sie die erste Entfernung gemeinsam.",
+      "stuck": "Das Kind zählt die Kästchen zwischen den zwei Orten und rechnet mal 100. Bei der Himmelsrichtung legt es den Finger auf den ersten Ort und schaut, wohin es gehen muss."
      }
     },
     {
      "key": "science",
      "minutes": 10,
-     "point": "3:energy-sources",
-     "type": "G3-725",
-     "title": "Strom erzeugen und Energie sparen",
-     "instruction": "Kreuze bei jedem an: Ist das erneuerbar, oder geht es einmal zu Ende? Beantworte die Frage und kreuze an, ob das Energie spart oder verschwendet.",
-     "core": "sachunterricht-sortieren-g3725-2",
-     "hard": "sachunterricht-sortieren-schwer-g3725-7",
-     "easy": "sachunterricht-sortieren-leicht-g3725-4",
+     "point": "2:plant-parts",
+     "type": "G2-363",
+     "title": "Welche Teile der Pflanze essen wir?",
+     "instruction": "Schau dir jedes Lebensmittel an und kreise den Teil der Pflanze ein, den wir davon essen.",
+     "core": "teile-der-pflanze-g2363-3",
      "script": {
-      "say": "„Strom wird aus verschiedenen Quellen gemacht. Kreuzt an, ob eine Quelle erneuerbar ist oder einmal zu Ende geht. Beantwortet die Frage und kreuzt an, ob etwas Energie spart oder verschwendet.“",
-      "first": "Erklären Sie: Erneuerbar heißt, es kommt immer wieder, wie Wind, Sonne und fließendes Wasser. Kohle, Erdöl und Erdgas liegen tief im Boden und gehen einmal zu Ende. Lösen Sie die erste Zeile gemeinsam.",
-      "stuck": "Das Kind fragt sich: „Kommt das morgen wieder, auch wenn wir es heute benutzen?“ Wenn ja, ist es erneuerbar. Bei Energie sparen fragt es: „Wird hier Strom oder Wärme gebraucht, obwohl es niemand braucht?“"
+      "say": "„Wir essen viele Teile von Pflanzen: Wurzeln, Blätter, Stängel, Blüten, Früchte und Samen. Schaut euch jedes Lebensmittel an und kreist den Teil der Pflanze ein, den wir davon essen.“",
+      "first": "Nennen Sie die Teile einer Pflanze von unten nach oben. Fragen Sie: „Von welchen Pflanzen essen wir die Wurzel, die im Boden wächst?“ Lösen Sie das erste Lebensmittel auf dem Blatt gemeinsam.",
+      "stuck": "Das Kind stellt sich vor, wie das Lebensmittel wächst: im Boden, als Blatt, als Frucht am Strauch? Fragen Sie: „Hast du das schon einmal auf dem Feld oder im Beet gesehen?“"
      }
     },
     {

@@ -2960,8 +2960,8 @@
    "subject": "literacy",
    "title": "Bücher, Bücherei und Märchen",
    "metaTitle": "Deutsch Klasse 2: Bücher, Bücherei und Märchen",
-   "metaDescription": "Fünf Wochen Deutsch Klasse 2: 8 Stunden zur Bücherei, zum Lesetagebuch, zu Märchenmerkmalen, zwei Märchenfassungen, Geschichte oder Sachtext.",
-   "weeks": 5,
+   "metaDescription": "Sechs Wochen Deutsch Klasse 2: 13 Stunden zu Bücherei und Lesetagebuch, zu Märchenmerkmalen und Märchenfassungen und zu Figuren und ihren Eigenschaften.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "2:library-visit",
@@ -3051,6 +3051,13 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "2:describe-a-character",
+     "id": "2:describe-a-character#eine-figur",
+     "types": [
+      "G2-412"
+     ]
     }
    ]
   },
@@ -5212,8 +5219,8 @@
    "subject": "sachunterricht",
    "title": "Zeit: Tag, Jahr, früher und heute",
    "metaTitle": "Zeit: Tag, Jahr, früher und heute – Sachunterricht Klasse 1",
-   "metaDescription": "Sieben Wochen Sachunterricht Klasse 1: 6 Stunden zum Tagesablauf, zum Jahreskreis, zu Festen, zur Zeitleiste, zu Spielzeug früher und zu Sachbuch und Märchen.",
-   "weeks": 7,
+   "metaDescription": "Acht Wochen Sachunterricht Klasse 1: 10 Stunden zum Tagesablauf, zum Jahreskreis und Wetter, zu Festen, zur Zeitleiste und zu Spielzeug früher und heute.",
+   "weeks": 8,
    "lessons": [
     {
      "point": "1:my-day",
@@ -5353,6 +5360,18 @@
       ],
       "nw": [
        "SU.6.2.s1"
+      ]
+     }
+    },
+    {
+     "point": "1:weather-through-the-seasons",
+     "id": "1:weather-through-the-seasons#wetter-im-jahreslauf",
+     "types": [
+      "G1-162"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.4.3.1"
       ]
      }
     }
@@ -6074,6 +6093,18 @@
        "SU.1-2.2.5.2"
       ]
      }
+    },
+    {
+     "point": "2:remove-accident-sources",
+     "id": "2:remove-accident-sources#stolperfallen-check",
+     "types": [
+      "G2-416"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.2.5.2"
+      ]
+     }
     }
    ]
   },
@@ -6491,6 +6522,18 @@
        "HSU1/2.3.1.4"
       ]
      }
+    },
+    {
+     "point": "2:meadow-and-hedge-adaptations",
+     "id": "2:meadow-and-hedge-adaptations#angepasst",
+     "types": [
+      "G2-414"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.3.1.3"
+      ]
+     }
     }
    ]
   },
@@ -6609,8 +6652,8 @@
    "subject": "sachunterricht",
    "title": "Kinderrechte, Mitbestimmung und Medien",
    "metaTitle": "Kinderrechte und Mitbestimmung – Sachunterricht Klasse 3",
-   "metaDescription": "Sechs Wochen Sachunterricht Klasse 3: 4 Stunden zu Kinderrechten, zu Wahlen in Klasse und Gemeinde, zu Festen verschiedener Religionen und zu sicheren Medien.",
-   "weeks": 6,
+   "metaDescription": "Sieben Wochen Sachunterricht Klasse 3: 9 Stunden zu Kinderrechten, zu Wahlen, zu Festen und Essen verschiedener Kulturen und zu sicheren Medien.",
+   "weeks": 7,
    "lessons": [
     {
      "point": "3:childrens-rights",
@@ -6746,6 +6789,18 @@
        "HSU3/4.1.1.8"
       ]
      }
+    },
+    {
+     "point": "3:research-customs-and-food",
+     "id": "3:research-customs-and-food#feste-und-essen",
+     "types": [
+      "G3-207"
+     ],
+     "cites": {
+      "nw": [
+       "SU.1.3.k1"
+      ]
+     }
     }
    ]
   },
@@ -6757,8 +6812,8 @@
    "subject": "sachunterricht",
    "title": "Der Wald",
    "metaTitle": "Der Wald – Sachunterricht Klasse 3 | Unterrichtseinheit",
-   "metaDescription": "Vier Wochen Sachunterricht Klasse 3: 4 Stunden zu den Stockwerken des Waldes, zum Nahrungsnetz, zu Wald, Wiese und Teich und zur Entwicklung des Frosches.",
-   "weeks": 4,
+   "metaDescription": "Fünf Wochen Sachunterricht Klasse 3: 6 Stunden zu den Stockwerken des Waldes, zum Nahrungsnetz, zu Wald, Wiese und Teich und zum Bestimmen von Wiesenpflanzen.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "2:habitats-adaptations",
@@ -6833,6 +6888,18 @@
       "by": [
        "HSU3/4.3.1.1",
        "HSU3/4.3.1.i1"
+      ]
+     }
+    },
+    {
+     "point": "3:identify-meadow-plants",
+     "id": "3:identify-meadow-plants#wiesenpflanzen-bestimmen",
+     "types": [
+      "G3-213"
+     ],
+     "cites": {
+      "sn": [
+       "SU.3.3.3.2"
       ]
      }
     }
@@ -7207,8 +7274,8 @@
    "subject": "sachunterricht",
    "title": "Gesund bleiben: Sinne, Erste Hilfe, Grenzen",
    "metaTitle": "Gesund bleiben und Erste Hilfe – Sachunterricht Klasse 3",
-   "metaDescription": "Sechs Wochen Sachunterricht Klasse 3: 4 Stunden zum Auge, zum Schutz vor Lärm, Sonne und Drogen, zur ersten Hilfe und zu guten und schlechten Geheimnissen.",
-   "weeks": 6,
+   "metaDescription": "Acht Wochen Sachunterricht Klasse 3: 10 Stunden zu Sinnen und Auge, zum Schutz vor Lärm, Sonne und Drogen, zur ersten Hilfe und zu aktiver Freizeit.",
+   "weeks": 8,
    "lessons": [
     {
      "point": "3:the-eye",
@@ -7333,6 +7400,30 @@
        "SU.2.2.k5"
       ]
      }
+    },
+    {
+     "point": "3:active-leisure-nearby",
+     "id": "3:active-leisure-nearby#freizeit-in-unserer-umgebung",
+     "types": [
+      "G3-200"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.2.2.4"
+      ]
+     }
+    },
+    {
+     "point": "3:what-our-senses-do",
+     "id": "3:what-our-senses-do#wozu-wir-unsere-sinne-brauchen",
+     "types": [
+      "G3-212"
+     ],
+     "cites": {
+      "sn": [
+       "SU.3.2.1.1"
+      ]
+     }
     }
    ]
   },
@@ -7344,8 +7435,8 @@
    "subject": "sachunterricht",
    "title": "Orientierung: Himmelsrichtungen, Karten und Verkehr",
    "metaTitle": "Himmelsrichtungen und Karten – Sachunterricht Klasse 3",
-   "metaDescription": "Sechs Wochen Sachunterricht Klasse 3: 5 Stunden zu Kompass und Himmelsrichtungen, zu Legende und Maßstab, zu Ort, Land und Europa und zum Fahrrad im Verkehr.",
-   "weeks": 6,
+   "metaDescription": "Sieben Wochen Sachunterricht Klasse 3: 9 Stunden zu Kompass, Legende und Maßstab, zum Modell, zu Ort, Land und Europa und zum Fahrrad im Verkehr.",
+   "weeks": 7,
    "lessons": [
     {
      "point": "2:cardinal-directions",
@@ -7470,6 +7561,30 @@
       ],
       "sn": [
        "SU.3.5.2"
+      ]
+     }
+    },
+    {
+     "point": "3:model-and-reality",
+     "id": "3:model-and-reality#unser-klassenzimmer-als-modell",
+     "types": [
+      "G3-208"
+     ],
+     "cites": {
+      "nw": [
+       "SU.4.1.k2"
+      ]
+     }
+    },
+    {
+     "point": "3:cycling-signs-and-rules",
+     "id": "3:cycling-signs-and-rules#verkehrszeichen-und-regeln-fuer-radfahrer",
+     "types": [
+      "G3-214"
+     ],
+     "cites": {
+      "sn": [
+       "SU.3.5.4.1"
       ]
      }
     }
@@ -7635,6 +7750,13 @@
      "types": [
       "K-059",
       "K-070"
+     ]
+    },
+    {
+     "point": "K:treasure-map-for-a-friend",
+     "id": "K:treasure-map-for-a-friend#meine-schatzkarte-fuer-dich",
+     "types": [
+      "K-183"
      ]
     }
    ]
@@ -8210,7 +8332,7 @@
    "title": "Logik-Werkstatt",
    "metaTitle": "Logisches Denken Klasse 3: Logik-Werkstatt",
    "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder sortieren mit zwei Kreisen und lösen Logicals mit Entweder-oder-Hinweisen, mit sechs Hinweisen und mit zwei Merkmalen.",
-   "weeks": 2,
+   "weeks": 3,
    "lessons": [
     {
      "point": "3:two-attribute-sort",
@@ -8236,6 +8358,13 @@
      "id": "3:logic-grids#zwei-merkmale",
      "types": [
       "G3-379"
+     ]
+    },
+    {
+     "point": "3:program-a-sequence",
+     "id": "3:program-a-sequence#wir-programmieren",
+     "types": [
+      "G3-210"
      ]
     }
    ]
@@ -11218,7 +11347,7 @@
    "title": "Hören und Schall",
    "metaTitle": "Hören und Schall – Sachunterricht Klasse 1",
    "metaDescription": "{L} Stunden für Klasse 1: sicher forschen, Schall als Schwingung erleben, ein Becher-Telefon bauen und laute und leise Töne vergleichen.",
-   "weeks": 4,
+   "weeks": 5,
    "lessons": [
     {
      "point": "1:safe-sound-tests",
@@ -11283,6 +11412,18 @@
       ],
       "by": [
        "HSU1/2.2.1.2"
+      ]
+     }
+    },
+    {
+     "point": "1:sounds-from-moving-air",
+     "id": "1:sounds-from-moving-air#toene-aus-luft",
+     "types": [
+      "G1-161"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.4.2.3"
       ]
      }
     }
@@ -12352,7 +12493,7 @@
    "title": "Gesund bleiben: Ziele, Ärzte und Keime",
    "metaTitle": "Gesund bleiben – Sachunterricht Klasse 2",
    "metaDescription": "{L} Stunden für Klasse 2: gesund an Körper und Seele, ein eigenes Gesundheitsziel, wann zum Kinderarzt oder Zahnarzt, Keime und Impfen und Zecken.",
-   "weeks": 4,
+   "weeks": 5,
    "lessons": [
     {
      "point": "2:three-ways-healthy",
@@ -12422,6 +12563,18 @@
       ],
       "nw": [
        "SU.2.1.s1"
+      ]
+     }
+    },
+    {
+     "point": "2:my-free-time-week",
+     "id": "2:my-free-time-week#meine-freizeitwoche",
+     "types": [
+      "G2-413"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.2.2.4"
       ]
      }
     }
@@ -12678,7 +12831,7 @@
    "title": "Früher, heute, morgen",
    "metaTitle": "Früher, heute, morgen – Sachunterricht Klasse 2",
    "metaDescription": "{L} Stunden für Klasse 2: Vergangenheit, Gegenwart und Zukunft, eine Zeitleiste, alte Fotos befragen, warum sich der Ort verändert, Sagen und Feiertage.",
-   "weeks": 6,
+   "weeks": 8,
    "lessons": [
     {
      "point": "2:past-present-future",
@@ -12785,6 +12938,32 @@
        "HSU1/2.4.1.3"
       ]
      }
+    },
+    {
+     "point": "2:history-brings-visitors",
+     "id": "2:history-brings-visitors#denkmal-fest-und-jubilaeum",
+     "types": [
+      "G2-415"
+     ],
+     "cites": {
+      "by": [
+       "HSU1/2.4.1.i3"
+      ]
+     }
+    },
+    {
+     "point": "2:my-school-memory-book",
+     "id": "2:my-school-memory-book#mein-schulerinnerungsbuch",
+     "types": [
+      "G2-417"
+     ],
+     "cites": {
+      "sn": [
+       "SU.1-2.6.1.1",
+       "SU.1-2.6.1.2",
+       "SU.1-2.6.1.3"
+      ]
+     }
     }
    ]
   },
@@ -12797,7 +12976,7 @@
    "title": "Medien, Werbung und Konsum",
    "metaTitle": "Medien, Werbung und Konsum – Sachunterricht Klasse 3",
    "metaDescription": "{L} Stunden für Klasse 3: wozu wir Medien nutzen, wie Werbung wirkt, Kosten und Nutzen einer Wahl, nachhaltig einkaufen und eigene Daten schützen.",
-   "weeks": 5,
+   "weeks": 6,
    "lessons": [
     {
      "point": "3:media-functions",
@@ -12880,6 +13059,18 @@
       "nw": [
        "SU.1.1.k6",
        "SU.1.1.k5"
+      ]
+     }
+    },
+    {
+     "point": "3:code-or-encryption",
+     "id": "3:code-or-encryption#code-oder-geheimschrift-daten-schuetzen",
+     "types": [
+      "G3-206"
+     ],
+     "cites": {
+      "nw": [
+       "SU.1.1.k6"
       ]
      }
     }
@@ -13359,6 +13550,18 @@
        "HSU3/4.1.1.i2"
       ]
      }
+    },
+    {
+     "point": "3:community-role-play",
+     "id": "3:community-role-play#unser-ort-im-jahr-2040",
+     "types": [
+      "G3-211"
+     ],
+     "cites": {
+      "nw": [
+       "SU.6.2.k3"
+      ]
+     }
     }
    ]
   },
@@ -13371,7 +13574,7 @@
    "title": "Spuren der Vergangenheit",
    "metaTitle": "Spuren der Vergangenheit – Sachunterricht Klasse 3",
    "metaDescription": "{L} Stunden für Klasse 3: Quellen vergleichen, Ursachen und Folgen finden, eine Zeitleiste des Ortes, Museum und Archiv und Geschichte im Film prüfen.",
-   "weeks": 5,
+   "weeks": 6,
    "lessons": [
     {
      "point": "3:two-sources-one-event",
@@ -13453,6 +13656,18 @@
       ],
       "nw": [
        "SU.6.3.k2"
+      ]
+     }
+    },
+    {
+     "point": "3:what-our-place-remembers",
+     "id": "3:what-our-place-remembers#woran-erinnert-unser-ort-denkmal-tafel-strassenname",
+     "types": [
+      "G3-201"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.4.3.2"
       ]
      }
     }
@@ -13707,7 +13922,7 @@
    "title": "Brücken und Balance: stabil bauen",
    "metaTitle": "Brücken und Balance – Sachunterricht Klasse 3",
    "metaDescription": "{L} Stunden für Klasse 3: Balken-, Bogen-, Fachwerk- und Hängebrücken, Papier stabil falten, eine Wippe ins Gleichgewicht bringen, Materialien verbinden.",
-   "weeks": 4,
+   "weeks": 5,
    "lessons": [
     {
      "point": "3:bridge-types",
@@ -13762,6 +13977,31 @@
       ],
       "nw": [
        "SU.5.1.k2"
+      ]
+     }
+    },
+    {
+     "point": "3:write-building-instructions",
+     "id": "3:write-building-instructions#bauanleitung-fuer-mein-modell",
+     "types": [
+      "G3-204"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.6.2.2"
+      ]
+     }
+    },
+    {
+     "point": "3:landmarks-nature-and-technique",
+     "id": "3:landmarks-nature-and-technique#bauwerke-unserer-region",
+     "types": [
+      "G3-205"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.6.2.4",
+       "HSU3/4.6.2.i3"
       ]
      }
     }
@@ -13847,7 +14087,7 @@
    "title": "Arbeit und Technik: vom Werkzeug zur Maschine",
    "metaTitle": "Arbeit und Technik – Sachunterricht Klasse 3",
    "metaDescription": "{L} Stunden für Klasse 3: Hebel, Rad und schiefe Ebene, vom Waschbrett zur Waschmaschine, Handwerk und Fabrik, wie ein Gerät funktioniert und Berufe für alle.",
-   "weeks": 4,
+   "weeks": 6,
    "lessons": [
     {
      "point": "2:simple-machines",
@@ -13917,6 +14157,42 @@
       ],
       "by": [
        "HSU3/4.1.1.7"
+      ]
+     }
+    },
+    {
+     "point": "3:mass-production-and-resources",
+     "id": "3:mass-production-and-resources#ein-t-shirt-aus-der-fabrik",
+     "types": [
+      "G3-202"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.6.1.4"
+      ]
+     }
+    },
+    {
+     "point": "3:levers-spin-and-gears",
+     "id": "3:levers-spin-and-gears#hebel-fliehkraft-und-zahnraeder-im-haushalt",
+     "types": [
+      "G3-203"
+     ],
+     "cites": {
+      "by": [
+       "HSU3/4.6.1.i1"
+      ]
+     }
+    },
+    {
+     "point": "3:input-processing-output",
+     "id": "3:input-processing-output#eingabe-verarbeitung-ausgabe",
+     "types": [
+      "G3-209"
+     ],
+     "cites": {
+      "nw": [
+       "SU.5.1.k3"
       ]
      }
     }
@@ -14497,6 +14773,17 @@
       "der-koerper-leicht-k354-7",
       "der-koerper-k361"
      ]
+    },
+    {
+     "strand": "science",
+     "point": "P:real-and-made-up-bodies",
+     "id": "P:real-and-made-up-bodies#kita-ich-bin-ich",
+     "pages": [
+      "das-bin-ich-k184"
+     ],
+     "titles": {
+      "das-bin-ich-k184": "Echte Körper, gemalte Körper"
+     }
     },
     {
      "strand": "motor",

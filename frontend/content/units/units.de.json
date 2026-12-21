@@ -7914,6 +7914,12 @@
        "framework": "Bildungsstandards (KMK)",
        "code": null,
        "title": "Mathematisch modellieren"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Funktionale Beziehungen erkennen, beschreiben und darstellen"
       }
      ],
      "paper": [
@@ -8734,6 +8740,12 @@
        "framework": "Bildungsstandards (KMK)",
        "code": null,
        "title": "Mathematisch modellieren"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Funktionale Beziehungen erkennen, beschreiben und darstellen"
       }
      ],
      "paper": [
@@ -8775,6 +8787,12 @@
        "framework": "Bildungsstandards (KMK)",
        "code": null,
        "title": "Mathematisch modellieren"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Funktionale Beziehungen erkennen, beschreiben und darstellen"
       }
      ],
      "paper": [
@@ -8878,7 +8896,14 @@
      "point": "3:quantity-and-price",
      "title": "Menge und Preis: Preistabellen fortsetzen und nutzen",
      "objective": "Die Kinder setzen Preistabellen in Euro mit Komma fort, erkennen, dass dreimal so viele dreimal so viel kosten, und rechnen den Preis für doppelt so viele im Kopf. Ab dem Blatt für alle rechnen sie über den Preis für 1 Stück; beim Einkaufen lesen sie Preise aus zwei Tabellen ab, und auf dem schwereren Blatt prüfen sie, ob eine 6er-Packung wirklich günstiger ist.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Funktionale Beziehungen erkennen, beschreiben und darstellen"
+      }
+     ],
      "paper": [
       {
        "type": "G3-280",
@@ -10249,7 +10274,14 @@
      "point": "3:misleading-charts",
      "title": "Diagramme kritisch lesen: Welches führt in die Irre?",
      "objective": "Die Kinder vergleichen zwei Säulendiagramme mit denselben Zahlen einer Sport-Umfrage, finden das irreführende und den Grund: Die Achse fängt nicht bei 0 an. Sie rechnen mit den Zahlen statt mit den Säulenhöhen, prüfen ab dem Blatt für alle, ob eine Säule wirklich mehr als doppelt so viele zeigt, und erklären auf dem schwereren Blatt in einem Satz, warum eine abgeschnittene Achse täuscht.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Mit Daten umgehen"
+      }
+     ],
      "paper": [
       {
        "type": "G3-281",
@@ -15117,9 +15149,9 @@
    "subject": "literacy",
    "title": "Bücher, Bücherei und Märchen",
    "metaTitle": "Deutsch Klasse 2: Bücher, Bücherei und Märchen",
-   "metaDescription": "Fünf Wochen Deutsch Klasse 2: 8 Stunden zur Bücherei, zum Lesetagebuch, zu Märchenmerkmalen, zwei Märchenfassungen, Geschichte oder Sachtext.",
-   "days": 27,
-   "weeks": 5,
+   "metaDescription": "Sechs Wochen Deutsch Klasse 2: 13 Stunden zu Bücherei und Lesetagebuch, zu Märchenmerkmalen und Märchenfassungen und zu Figuren und ihren Eigenschaften.",
+   "days": 29,
+   "weeks": 6,
    "lessons": [
     {
      "n": 1,
@@ -15518,6 +15550,34 @@
       "mistake": "Die Kinder geben fünf Sterne, weil sie glauben, dass man eine Geschichte loben muss, und schreiben als Grund nur „weil sie schön ist“. Viele erzählen nach „weil“ die Geschichte nach, statt zu sagen, was ihnen gefallen hat. Nach „weil“ stellen sie das Verb nach vorn: „weil sie ist lustig“.",
       "words": "Sag: „Deine Meinung darf anders sein als meine. Wichtig ist, dass du sagst, warum.“ Frage: „Was genau war spannend? Welche Stelle?“ Zum Satzbau: „Nach weil kommt das Tunwort ans Ende: weil der Fuchs so schlau war.“ Für das schwerere Blatt: „Wem würde die Geschichte gefallen, und warum?“",
       "watch": "Auf dem leichteren Blatt malen die Kinder Sterne an, kreisen ein Wort ein (spannend, lustig, traurig, gruselig, schön erzählt, zu lang) und malen ihre Lieblingsstelle. Auf dem Blatt für alle kreuzen sie einen Satzanfang an und schreiben mit „weil“ weiter. Das schwerere fragt, was gut und was nicht so gut war und wem man die Geschichte empfiehlt."
+     },
+     "days": 2
+    },
+    {
+     "n": 13,
+     "point": "2:describe-a-character",
+     "title": "Eine Figur: Aussehen und Eigenschaften",
+     "objective": "Die Kinder lesen eine kurze Geschichte, trennen Sätze zum Aussehen einer Figur von Sätzen zu ihren Eigenschaften und belegen eine Eigenschaft mit dem passenden Satz aus dem Text.",
+     "standards": [],
+     "paper": [
+      {
+       "type": "G2-412",
+       "title": "Eine Figur: Aussehen und Eigenschaften",
+       "core": "leseverstaendnis-g2412",
+       "easy": "leseverstaendnis-leicht-g2412-6",
+       "hard": "leseverstaendnis-schwer-g2412-9"
+      }
+     ],
+     "id": "2:describe-a-character#eine-figur",
+     "routine": "Figur raten im Stuhlkreis: Du beschreibst eine Märchenfigur erst nur nach dem Aussehen („Sie trägt eine rote Kappe und einen Korb.“), dann nach dem, was sie tut. An der Tafel hängen zwei Plakate: „So sieht sie aus“ und „So ist sie“. Zu Rotkäppchen und zum Wolf legen die Kinder Karten und zu jeder Eigenschaft eine Tat: „Der Wolf ist listig: Er verkleidet sich als Großmutter.“",
+     "exit": {
+      "slug": "leseverstaendnis-g2412-2",
+      "title": "Eine Figur: Aussehen und Eigenschaften"
+     },
+     "note": {
+      "mistake": "Die Kinder halten „Emma ist groß“ für eine Eigenschaft, weil es mit „ist“ gebaut ist. Als Beweis wählen sie einen Aussehen-Satz („Noah hat kurze, schwarze Haare“) statt einer Tat. „Ausdauernd“ ist für viele ein neues Wort.",
+      "words": "Frag: „Kann man das sehen, wenn die Figur still dasteht? Dann ist es Aussehen.“ „Woran merkst du, dass sie so ist? Was tut sie?“ Erklär: „Ausdauernd heißt: Sie gibt nicht auf, auch wenn es schwer ist.“ Lass Aussehen und Taten in zwei Farben unterstreichen.",
+      "watch": "Das leichtere Blatt hat „Emma spielt Fußball“ und vier Sätze: Aussehen oder Eigenschaft. Das Blatt für alle hat Fritz, den Igel, oder Lotta und den Drachen, drei Sätze zum Sortieren und den Satz, der eine Eigenschaft zeigt. Das schwerere Blatt lässt zwei Eigenschaften belegen (etwa mutig, hilfsbereit) und einen Steckbrief zu einer Figur aus dem eigenen Buch oder einer Kinderserie schreiben."
      },
      "days": 2
     }
@@ -16339,6 +16399,12 @@
        "framework": "Bildungsstandards (KMK)",
        "code": null,
        "title": "Texte verfassen — Texte planen und strukturieren"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Zu anderen sprechen"
       }
      ],
      "paper": [
@@ -16528,7 +16594,14 @@
      "point": "2:everyday-and-school-language",
      "title": "Alltagssprache und Schulsprache",
      "objective": "Die Kinder unterscheiden, wie man auf dem Schulhof spricht und wie man in der Schule genau erzählt oder schreibt. Sie ersetzen ungenaue Wörter wie „das Ding da“ durch genaue Namen und machen aus gesprochenen Sätzen geschriebene.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Zu anderen sprechen"
+      }
+     ],
      "paper": [
       {
        "type": "G2-926",
@@ -18490,6 +18563,12 @@
        "framework": "Bildungsstandards (KMK)",
        "code": null,
        "title": "Sprachliche Strukturen untersuchen und nutzen — Wörter und Sätze"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Zu anderen sprechen"
       }
      ],
      "paper": [
@@ -23237,9 +23316,9 @@
    "subject": "sachunterricht",
    "title": "Zeit: Tag, Jahr, früher und heute",
    "metaTitle": "Zeit: Tag, Jahr, früher und heute – Sachunterricht Klasse 1",
-   "metaDescription": "Sieben Wochen Sachunterricht Klasse 1: 6 Stunden zum Tagesablauf, zum Jahreskreis, zu Festen, zur Zeitleiste, zu Spielzeug früher und zu Sachbuch und Märchen.",
-   "days": 21,
-   "weeks": 7,
+   "metaDescription": "Acht Wochen Sachunterricht Klasse 1: 10 Stunden zum Tagesablauf, zum Jahreskreis und Wetter, zu Festen, zur Zeitleiste und zu Spielzeug früher und heute.",
+   "days": 23,
+   "weeks": 8,
    "lessons": [
     {
      "n": 1,
@@ -23581,6 +23660,41 @@
       "mistake": "Kinder stellen Fragen, die man mit Ja oder Nein beantwortet, oder hören nicht auf die Antwort, weil sie schon die nächste Frage stellen. Manche halten „früher“ für die Zeit der Ritter.",
       "words": "Sag: „Ein guter Interviewer fragt und hört dann gut zu.“ Frag nach dem Interview: „Was war früher anders als heute? Was ist gleich geblieben?“",
       "watch": "Auf dem leichteren Blatt malen die Kinder die Antworten auf zwei Fragen (Mittagessen, Schulweg), auf dem Blatt für alle schreiben sie die Antworten auf drei Fragen, auf dem schwereren kommen eine eigene Frage und „Ich weiß jetzt:“ dazu. Nicht jedes Kind hat Großeltern in der Nähe: Jeder ältere Mensch zählt, auch eine Nachbarin oder ein Anruf. Für die Antworten darf ein Erwachsener beim Schreiben helfen."
+     },
+     "days": 2
+    },
+    {
+     "n": 10,
+     "point": "1:weather-through-the-seasons",
+     "title": "Wetter im Jahreslauf",
+     "objective": "Die Kinder ordnen typisches Wetter den vier Jahreszeiten zu, zählen im Wetterkalender mit Bildsymbolen und vergleichen, wann die Sonne am meisten schien oder es am häufigsten regnete.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lehrplan Sachsen",
+       "code": "Kl. 1/2, LB 4",
+       "title": "Begegnung mit Phänomenen der unbelebten Natur"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G1-162",
+       "title": "Wetter im Jahreslauf",
+       "core": "wettersymbole-g1162",
+       "easy": "wettersymbole-leicht-g1162-6",
+       "hard": "wettersymbole-schwer-g1162-10"
+      }
+     ],
+     "id": "1:weather-through-the-seasons#wetter-im-jahreslauf",
+     "routine": "Vier Jahreszeiten-Reifen: Auf dem Boden liegen vier Reifen mit den Schildern Frühling, Sommer, Herbst und Winter. Die Kinder legen Dinge und Bildkarten hinein: Handschuhe, Badehose, ein buntes Blatt, eine Schneeflocke aus Papier, ein Gänseblümchen, einen Schal. Dann schaut ein Wetterkind aus dem Fenster und klebt das heutige Symbol in den Klassen-Wetterkalender. Zum Schluss zählt ihr: Wie oft gab es diese Woche Sonne?",
+     "exit": {
+      "slug": "wettersymbole-g1162-2",
+      "title": "Wetter im Jahreslauf"
+     },
+     "note": {
+      "mistake": "Die Kinder ordnen nach einem Wort statt nach dem ganzen Satz: „kühl“ heißt für sie Winter, „Regen“ Herbst. Beim Zählen tippen sie in die falsche Reihe. Bei „mehr als“ nennen sie nur eine der beiden Zahlen. Am Thermometer meinen manche, die lange Säule heiße kalt.",
+      "words": "Sag: „Lies beide Sätze. Welche Jahreszeit passt zu allem, was da steht?“ Bei „kühl und neblig“: „Und die bunten Blätter? Wann werden sie bunt?“ Beim Zählen: „Finger auf die Reihe Frühling. Zähl nur die Regenbilder.“ Bei „mehr als“: „Zähl beide Reihen. Leg die Bilder paarweise nebeneinander: Wie viele bleiben übrig?“ Am Thermometer: „Je wärmer es ist, desto höher steigt die rote Säule.“ Lies Kindern, die noch nicht lesen, die Sätze vor.",
+      "watch": "Das leichtere Blatt hat vier Wettersätze zur Jahreszeit und eine Zählfrage im Wetterkalender (etwa: Wie viele Regentage im Frühling?). Das Blatt für alle fragt dazu, wann die Sonne am meisten schien oder es am meisten regnete, und welches Thermometer zum Winter oder Sommer passt. Das schwerere Blatt vergleicht zwei Jahreszeiten (Wie viele Regentage mehr?) und lässt das Wetter der Lieblingsjahreszeit malen."
      },
      "days": 2
     }
@@ -25043,7 +25157,7 @@
    "title": "Feuer, Notruf 112 und Berufe",
    "metaTitle": "Feuer, Notruf 112 und Berufe – Sachunterricht Klasse 2",
    "metaDescription": "Sechs Wochen Sachunterricht Klasse 2: 4 Stunden zu Nutzen und Gefahr des Feuers, zum Brandschutz in der Schule, zum Notruf 112 und zu Berufen in unserem Ort.",
-   "days": 17,
+   "days": 19,
    "weeks": 6,
    "lessons": [
     {
@@ -25302,6 +25416,41 @@
       "mistake": "Kinder meinen, der Helm am Lenker reiche, oder sie tragen ihn mit offenem Kinnriemen weit hinten auf dem Kopf. Am Wasser fühlen sie sich sicher, weil sie schwimmen können. Auf dem Gehweg vergessen sie Ausfahrten.",
       "words": "Sag: „Stopp: Ich halte an. Nachdenken: Was könnte passieren? Entscheiden: Ich wähle, was sicher ist.“ Frag: „Was könnte passieren, wenn der Helm am Fahrrad hängt?“",
       "watch": "Auf dem leichteren Blatt kreisen die Kinder in zwei Paaren ein, was sicher ist. Auf dem Blatt für alle schreiben sie dazu, was passieren könnte. Auf dem schwereren sind es vier Paare (Gehweg, ein Erwachsener passt auf, Helm auf dem Kopf, mit Schwimmweste) und die Helmregel mit den Wörtern tief, fest, geschlossen. Es zählt jede echte Gefahr, zum Beispiel „Ich kann untergehen.“ Kinder schwimmen nur, wenn ein Erwachsener zuschaut."
+     },
+     "days": 2
+    },
+    {
+     "n": 8,
+     "point": "2:remove-accident-sources",
+     "title": "Stolperfallen-Check: Unfallquellen beseitigen",
+     "objective": "Die Kinder finden Stolperfallen und andere Unfallquellen in Klassenzimmer und Wohnung, sagen, wie man sie beseitigt, und unterscheiden, was sie selbst tun und wofür sie einen Erwachsenen holen.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lehrplan Sachsen",
+       "code": "Kl. 1/2, LB 2",
+       "title": "Mein Körper und meine Gesundheit"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-416",
+       "title": "Stolperfallen-Check: Unfallquellen beseitigen",
+       "core": "hygiene-und-koerperpflege-g2416",
+       "easy": "hygiene-und-koerperpflege-leicht-g2416-6",
+       "hard": "hygiene-und-koerperpflege-schwer-g2416-10"
+      }
+     ],
+     "id": "2:remove-accident-sources#stolperfallen-check",
+     "routine": "Der Detektiv-Rundgang: Vor der Stunde baust du fünf Fallen auf: ein Ranzen in der Tür, ein Springseil quer im Gang, eine offene Schublade, eine hochstehende Teppichecke, ein Stuhl mitten im Weg. Die Kinder gehen langsam herum, zeigen die Fallen und räumen sie weg. Dann zeigst du Bildkarten: Scherben, eine kaputte Steckdose, ein wackelndes Regal. Hier fasst niemand an: Strom und Glasscherben sind immer Sache eines Erwachsenen.",
+     "exit": {
+      "slug": "hygiene-und-koerperpflege-g2416-2",
+      "title": "Stolperfallen-Check: Unfallquellen beseitigen"
+     },
+     "note": {
+      "mistake": "Die Kinder wollen alles selbst richten, auch Scherben oder das wackelnde Regal, weil sie helfen möchten. Andere kreuzen die Jacke an der Garderobe an, weil sie zu Hause oft herumliegt. Beim Kabel quer über dem Weg wollen manche einfach am Kabel ziehen.",
+      "words": "Frag bei jeder Falle: „Kann ich das ohne Gefahr selbst wegräumen?“ Sag: „Scherben, Strom und Messer fasse ich nicht an. Ich hole einen Erwachsenen.“ „Was an seinem Platz ist, ist keine Falle.“ Lob, wenn ein Kind einen Erwachsenen holt: Das ist klug.",
+      "watch": "Das leichtere Blatt verbindet vier Fallen mit dem, was man tut (etwa zuschieben, aufrollen, an den Haken hängen), und lässt alle Unfallquellen ankreuzen. Das Blatt für alle fragt bei vier Fällen: „Das mache ich“ oder „Ich hole einen Erwachsenen“ (etwa kaputte Lampe, wackelndes Regal, Scherben). Das schwerere Blatt hat vier Dinge zum Ankreuzen, vier Fälle, darunter eine kaputte Steckdose, und den Check zu Hause; sag den Eltern vorher Bescheid."
      },
      "days": 2
     }
@@ -25972,7 +26121,7 @@
    "title": "Wiese und Hecke: Pflanzen und Tiere",
    "metaTitle": "Wiese und Hecke – Sachunterricht Klasse 2",
    "metaDescription": "Sechs Wochen Sachunterricht Klasse 2: 4 Stunden zu Wiesen- und Giftpflanzen, zu Tieren in Wiese und Hecke, zu Nahrungsketten und zur Ausbreitung von Samen.",
-   "days": 17,
+   "days": 19,
    "weeks": 6,
    "lessons": [
     {
@@ -26245,6 +26394,41 @@
       "watch": "Lies den Kasten vor. Auf dem leichteren Blatt kreisen die Kinder bei sechs Karten Erzeuger oder Verbraucher ein (nur eine Pflanze ist dabei). Auf dem Blatt für alle sortieren sie vier Karten und ordnen eine Kette mit drei Gliedern. Auf dem schwereren ordnen sie Gras, Heuschrecke, Frosch, kreuzen an, wer bei Klee, Kaninchen, Fuchs Verbraucher ist (Kaninchen und Fuchs), und malen eine Kette mit einem Erzeuger und zwei Verbrauchern. Jede richtige eigene Kette zählt."
      },
      "days": 2
+    },
+    {
+     "n": 8,
+     "point": "2:meadow-and-hedge-adaptations",
+     "title": "Angepasst: Tiere und Pflanzen in Wiese und Hecke",
+     "objective": "Die Kinder ordnen Tieren und Pflanzen von Wiese und Hecke ein Körpermerkmal zu und erklären, wie es ihnen dort hilft: graben, springen, Nektar saugen, Blütenstaub sammeln, klettern, Samen verbreiten.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "LehrplanPLUS",
+       "code": "HSU1/2 3.1",
+       "title": "Tiere, Pflanzen, Lebensräume"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-414",
+       "title": "Angepasst: Tiere und Pflanzen in Wiese und Hecke",
+       "core": "lebensraeume-der-tiere-g2414",
+       "easy": "lebensraeume-der-tiere-leicht-g2414-6",
+       "hard": "lebensraeume-der-tiere-schwer-g2414-11"
+      }
+     ],
+     "id": "2:meadow-and-hedge-adaptations#angepasst",
+     "routine": "Unterrichtsgang an Wiese oder Hecke: Die Kinder suchen mit Becherlupen Tiere und Pflanzen, schauen ein Merkmal genau an und sagen, wozu es hilft: die Klette am Pulli, die Pusteblume, die Stacheln der Heckenrose. Tiere werden nur kurz beobachtet und zurückgesetzt, niemand nimmt etwas in den Mund, alle bleiben in Sichtweite und waschen danach die Hände. Ohne Wiese bringst du Klette, Pusteblume und Efeuzweig mit.",
+     "exit": {
+      "slug": "lebensraeume-der-tiere-g2414-2",
+      "title": "Angepasst: Tiere und Pflanzen in Wiese und Hecke"
+     },
+     "note": {
+      "mistake": "Die Kinder nennen das Merkmal, aber nicht, wozu es hilft: „Der Grashüpfer hat lange Beine.“ Bei Igel und Klette geben manche der Klette die Stacheln, weil ihre Früchte stachelig aussehen, und dem Igel die Haken. Viele glauben, nur Tiere seien angepasst, Pflanzen nicht.",
+      "words": "Frag immer: „Wozu hilft ihm das, gerade auf der Wiese oder in der Hecke?“ Gib den Satz vor: „Der … hat …, damit er …“ Zeig an der Klette am Ärmel: „So nimmt ein Tier die Frucht mit, und die Pflanze kommt weiter.“",
+      "watch": "Das leichtere Blatt verbindet fünf Tiere und Pflanzen mit ihrem Merkmal (etwa Schmetterling und Rollrüssel, Efeu und Haftwurzeln) und lässt ein Tier malen mit dem, was ihm hilft. Das Blatt für alle hat vier Paare und fragt: „Wozu hilft das?“ Das schwerere Blatt hat zwei Wozu-Fragen und lässt zu einem Tier oder einer Pflanze schreiben: „Der Igel hat Stacheln. Sie schützen ihn vor dem Fuchs.“"
+     },
+     "days": 2
     }
    ]
   },
@@ -26496,9 +26680,9 @@
    "subject": "sachunterricht",
    "title": "Kinderrechte, Mitbestimmung und Medien",
    "metaTitle": "Kinderrechte und Mitbestimmung – Sachunterricht Klasse 3",
-   "metaDescription": "Sechs Wochen Sachunterricht Klasse 3: 4 Stunden zu Kinderrechten, zu Wahlen in Klasse und Gemeinde, zu Festen verschiedener Religionen und zu sicheren Medien.",
-   "days": 19,
-   "weeks": 6,
+   "metaDescription": "Sieben Wochen Sachunterricht Klasse 3: 9 Stunden zu Kinderrechten, zu Wahlen, zu Festen und Essen verschiedener Kulturen und zu sicheren Medien.",
+   "days": 21,
+   "weeks": 7,
    "lessons": [
     {
      "n": 1,
@@ -26813,6 +26997,41 @@
       "watch": "Auf dem leichteren Blatt kreuzen die Kinder bei vier Sätzen richtig oder falsch an (nur einer ist richtig: Du kannst Stopp sagen) und malen, wie sie helfen. Auf dem Blatt für alle kommen Sätze zu Mädchen und Jungen und die beste Handlung dazu (Stopp, Ali soll mitspielen). Auf dem schwereren wählen sie bei Ella und Noor die beste Handlung und schreiben einen eigenen Satz, zum Beispiel „Lass sie in Ruhe!“. Erlebt ein Kind der Klasse gerade so etwas, sprich allein mit ihm."
      },
      "days": 2
+    },
+    {
+     "n": 9,
+     "point": "3:research-customs-and-food",
+     "title": "Feste und Essen: Wir recherchieren und präsentieren",
+     "objective": "Die Kinder lesen Recherchekarten zu Festen (Zuckerfest, Weihnachten, Diwali, Sankt Martin), ordnen die Schritte einer Recherche, wählen zu jeder Frage eine passende Quelle und wissen, was auf ein gutes Plakat gehört.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lehrplan NRW",
+       "code": null,
+       "title": "Leben in Vielfalt"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-207",
+       "title": "Feste und Essen: Wir recherchieren und präsentieren",
+       "core": "leseauftraege-g3207",
+       "easy": "leseauftraege-leicht-g3207-5",
+       "hard": "leseauftraege-schwer-g3207-10"
+      }
+     ],
+     "id": "3:research-customs-and-food#feste-und-essen",
+     "routine": "Das Interview: Eine Mutter, ein Vater oder eine Kollegin erzählt von einem Fest der eigenen Familie und bringt etwas mit, etwa eine Lampe oder ein Gebäck. Vorher schreibt ihr Fragen auf Karten: Wann feiert ihr? Was esst ihr? Was machen die Kinder? Zwei Kinder notieren Stichworte an der Tafel. Probieren darf nur, wer keine Allergie dagegen hat; das klärst du vorher mit den Eltern. Danach prüft ihr eine Antwort mit fragFINN oder einem Sachbuch.",
+     "exit": {
+      "slug": "leseauftraege-g3207-2",
+      "title": "Feste und Essen: Wir recherchieren und präsentieren"
+     },
+     "note": {
+      "mistake": "Die Kinder schreiben ganze Sätze ab statt Stichworte. Sie suchen alles im Internet, auch was nur die Familie weiß, etwa wie Elif das Zuckerfest feiert. Viele bunte Bilder und Schriften halten sie für eine gute Folie. Manche bewerten ein fremdes Fest: „Das ist komisch.“",
+      "words": "Frag: „Wer weiß das am besten? Ein Mensch, ein Buch, ein Kalender oder die Kindersuchmaschine?“ Sag: „Stichworte sind wenige Wörter mit dem Wichtigsten.“ „Auf die Folie: große Überschrift, wenige Stichworte, ein Bild, die Quelle.“ Bei Abwertung: „Wir finden heraus, wir bewerten nicht.“",
+      "watch": "Das leichtere Blatt hat eine Recherchekarte (Zuckerfest oder Weihnachten) mit zwei Sätzen richtig oder falsch und vier Schritte der Recherche zum Nummerieren. Das Blatt für alle hat Diwali oder Sankt Martin und verbindet drei Fragen mit einer guten Quelle. Das schwerere Blatt fragt, was auf eine gute Folie gehört, und lässt eine eigene Recherchekarte schreiben: Fest oder Essen, zwei Fragen, zwei Quellen. Jedes Kind erzählt nur, was es erzählen mag."
+     },
+     "days": 2
     }
    ]
   },
@@ -26824,9 +27043,9 @@
    "subject": "sachunterricht",
    "title": "Der Wald",
    "metaTitle": "Der Wald – Sachunterricht Klasse 3 | Unterrichtseinheit",
-   "metaDescription": "Vier Wochen Sachunterricht Klasse 3: 4 Stunden zu den Stockwerken des Waldes, zum Nahrungsnetz, zu Wald, Wiese und Teich und zur Entwicklung des Frosches.",
-   "days": 13,
-   "weeks": 4,
+   "metaDescription": "Fünf Wochen Sachunterricht Klasse 3: 6 Stunden zu den Stockwerken des Waldes, zum Nahrungsnetz, zu Wald, Wiese und Teich und zum Bestimmen von Wiesenpflanzen.",
+   "days": 15,
+   "weeks": 5,
    "lessons": [
     {
      "n": 1,
@@ -27014,6 +27233,41 @@
       "mistake": "Kinder ordnen Moos und Pilze als Bäume oder alle Pilze als Pflanzen ein. Den Specht hören sie nur, sehen ihn aber nicht, und haken ihn deshalb nicht ab. Ein Eichhörnchen und ein Reh sind schnell weg, und die Kinder vergessen, dass auch Spuren zählen.",
       "words": "Sag: „Ein Pilz ist keine Pflanze. Moos ist eine Pflanze, aber kein Baum.“ Frag: „Wo hast du es gefunden? Ist es ein Baum, eine andere Pflanze, ein Tier oder ein Pilz?“",
       "watch": "Auf dem leichteren Blatt haken die Kinder acht Arten im Bildschlüssel ab (Kiefer, Specht, Marienkäfer, Ameise, Eichhörnchen, Reh, Amsel, Moos) und malen ihre Lieblingsart. Auf dem Blatt für alle ordnen sie sechs Arten ein und schreiben eine gefundene Art. Auf dem schwereren ordnen sie Moos, Amsel, Pfifferling und Fichte ein, prüfen drei Sätze (das Reh ist kein Vogel, ein Pilz keine Pflanze) und schreiben, wovon sie am meisten gefunden haben. Ein Tier, dessen Spur oder Stimme man sicher erkennt, darf zählen."
+     },
+     "days": 2
+    },
+    {
+     "n": 6,
+     "point": "3:identify-meadow-plants",
+     "title": "Wiesenpflanzen bestimmen",
+     "objective": "Die Kinder bestimmen häufige Wiesenpflanzen wie Löwenzahn, Gänseblümchen, Margerite und Rotklee mit einem Bestimmungsschlüssel Schritt für Schritt nach Blütenfarbe, Blütenform und Höhe.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lehrplan Sachsen",
+       "code": "Kl. 3, LB 3",
+       "title": "Begegnungen mit Pflanzen und Tieren"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-213",
+       "title": "Wiesenpflanzen bestimmen",
+       "core": "teile-der-pflanze-g3213",
+       "easy": "teile-der-pflanze-leicht-g3213-6",
+       "hard": "teile-der-pflanze-schwer-g3213-11"
+      }
+     ],
+     "id": "3:identify-meadow-plants#wiesenpflanzen-bestimmen",
+     "routine": "Der Schlüssel zum Gehen: In der Turnhalle oder auf dem Schulhof liegen die Schritte des Schlüssels als Karten auf dem Boden, Schritt 1 mit Pfeilen zu gelb, weiß, rosarot oder blau. Ein Kind bekommt ein Pflanzenfoto, geht von Karte zu Karte und sagt laut, welches Merkmal passt, bis es beim Namen ankommt. Danach bestimmt ihr auf der Wiese mit Lupe, ohne auszureißen. Niemand nimmt Pflanzen in den Mund, der Scharfe Hahnenfuß ist giftig; danach Hände waschen.",
+     "exit": {
+      "slug": "teile-der-pflanze-g3213-2",
+      "title": "Wiesenpflanzen bestimmen"
+     },
+     "note": {
+      "mistake": "Die Kinder lesen den ganzen Schlüssel auf einmal und springen zu einem Namen, den sie kennen. Bei Weiß mit gelber Mitte entscheiden sie nach dem Bild statt nach der Höhe und verwechseln Gänseblümchen und Margerite. Löwenzahn und Hahnenfuß sind für viele dasselbe, weil beide gelb sind.",
+      "words": "Sag: „Lies nur die Zeilen des Schritts, bei dem du bist. Dann folg dem Pfeil.“ Frag: „Welche Farbe hat die Blüte? Wie viele Blütenblätter? Wie hoch ist die Pflanze?“ Zeig am Zollstock, wie hoch 15 cm sind und wie hoch 50 cm, und lass die Kinder die Höhe an ihrem Bein abmessen.",
+      "watch": "Das leichtere Blatt hat den Schlüssel mit Bildern der neun Pflanzen und zwei Beschreibungen zum Bestimmen (etwa Schafgarbe und Rotklee). Das Blatt für alle hat drei Beschreibungen, oft Margerite und Gänseblümchen, die sich nur in Höhe und Blättern unterscheiden. Das schwerere Blatt hat zwei Beschreibungen und fragt, welche Pflanzen das Kind gefunden hat und woran es sie erkennt. Kinder mit Insektenstich-Allergie haben ihr Notfallset dabei."
      },
      "days": 2
     }
@@ -27844,9 +28098,9 @@
    "subject": "sachunterricht",
    "title": "Gesund bleiben: Sinne, Erste Hilfe, Grenzen",
    "metaTitle": "Gesund bleiben und Erste Hilfe – Sachunterricht Klasse 3",
-   "metaDescription": "Sechs Wochen Sachunterricht Klasse 3: 4 Stunden zum Auge, zum Schutz vor Lärm, Sonne und Drogen, zur ersten Hilfe und zu guten und schlechten Geheimnissen.",
-   "days": 19,
-   "weeks": 6,
+   "metaDescription": "Acht Wochen Sachunterricht Klasse 3: 10 Stunden zu Sinnen und Auge, zum Schutz vor Lärm, Sonne und Drogen, zur ersten Hilfe und zu aktiver Freizeit.",
+   "days": 23,
+   "weeks": 8,
    "lessons": [
     {
      "n": 1,
@@ -28130,6 +28384,76 @@
       "watch": "Lies den Kasten vor. Auf dem leichteren Blatt kreisen die Kinder bei vier Karten ein, ob es jedes Kind braucht. Auf dem Blatt für alle kommen zwei Fragen dazu (weiter erzählen, bis jemand hilft; schuld ist nie das Kind). Auf dem schwereren geht es um Arzt, Marken-Turnschuhe und Schule und um einen Freund, der kein Spielzeug bekommen hat: Das ist ein Wunsch, keine Vernachlässigung. Erzählt ein Kind etwas, das dich sorgt, handle nach dem Schutzkonzept deiner Schule und frag nicht vor der Klasse nach."
      },
      "days": 2
+    },
+    {
+     "n": 9,
+     "point": "3:active-leisure-nearby",
+     "title": "Freizeit in unserer Umgebung: Angebote finden",
+     "objective": "Die Kinder lernen Freizeitangebote ihrer Umgebung kennen, lesen einen Freizeitplan mit Tag, Uhrzeit und Kosten aus, rechnen Dauer und Kosten und planen, ein Angebot auszuprobieren.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "LehrplanPLUS",
+       "code": "HSU3/4 2.2",
+       "title": "Gefühle und Wohlbefinden"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-200",
+       "title": "Freizeit in unserer Umgebung: Angebote finden",
+       "core": "leseauftraege-g3200",
+       "easy": "leseauftraege-leicht-g3200-6",
+       "hard": "leseauftraege-schwer-g3200-11"
+      }
+     ],
+     "id": "3:active-leisure-nearby#freizeit-in-unserer-umgebung",
+     "routine": "Die Angebotsbörse: Du bringst Flyer, das Gemeindeblatt und Programmhefte von Sportverein, Bücherei, Musikschule und Jugendhaus mit. Jede Gruppe sucht ein Angebot heraus und schreibt Tag, Uhrzeit, Kosten und Weg auf eine Karte. Die Karten hängen an einem Wochenplan an der Tafel. Dann fragst du: „Wer hat am Dienstag Zeit? Was passt?“ Kinder, die schon in einem Verein sind, erzählen, wenn sie mögen.",
+     "exit": {
+      "slug": "leseauftraege-g3200-2",
+      "title": "Freizeit in unserer Umgebung: Angebote finden"
+     },
+     "note": {
+      "mistake": "Die Kinder lesen nur die Zeile ihres Lieblingsangebots und übersehen den Tag. Bei der Dauer rechnen sie 15.00 bis 16.30 Uhr wie Zahlen (130 statt 90 Minuten). Bei zwei Bedingungen prüfen sie nur eine. „Höchstens 11 €“ lesen manche als „mindestens“.",
+      "words": "Sag: „Lies zuerst die Frage, dann fahr mit dem Finger die Spalte entlang.“ Bei der Dauer: „Erst bis zur vollen Stunde, dann den Rest.“ „Höchstens 11 € heißt: 11 € oder weniger.“ Sprich nicht darüber, was sich eine Familie leisten kann; Bücherei und Jugendhaus zählen genauso.",
+      "watch": "Das leichtere Blatt verbindet drei Angebote mit dem, was man dort macht (etwa Pfadfinder, Bücherei), und hat eine Frage zum Plan. Das Blatt für alle fragt nach dem passenden Tag und dem teuersten Angebot und lässt eine Dauer in Minuten rechnen. Das schwerere Blatt hat zwei Bedingungen auf einmal, rechnet die Kosten für drei Monate und lässt ein echtes Angebot planen: wann, und wie das Kind sicher hinkommt."
+     },
+     "days": 2
+    },
+    {
+     "n": 10,
+     "point": "3:what-our-senses-do",
+     "title": "Wozu wir unsere Sinne brauchen",
+     "objective": "Die Kinder ordnen Situationen dem Sinnesorgan zu, erklären, ob der Sinn warnt, beim Zurechtfinden oder beim Verständigen hilft, und wissen, was hilft, wenn ein Sinn fehlt: Brille, Lupe, Hörgerät, Blindenstock, Blindenschrift, Gebärdensprache.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lehrplan Sachsen",
+       "code": "Kl. 3, LB 2",
+       "title": "Mein Körper und meine Gesundheit"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-212",
+       "title": "Wozu wir unsere Sinne brauchen",
+       "core": "die-fuenf-sinne-g3212",
+       "easy": "die-fuenf-sinne-leicht-g3212-6",
+       "hard": "die-fuenf-sinne-schwer-g3212-9"
+      }
+     ],
+     "id": "3:what-our-senses-do#wozu-wir-unsere-sinne-brauchen",
+     "routine": "Sinnesstationen: Fühlsäckchen, Geräusche-Memory, Riechdosen und eine Glocke. An der Glocke findet ein Kind mit locker angelegter Augenbinde den Weg zum Klang, ein Partner passt auf; niemand wird gegen seinen Willen verbunden. An den Riechdosen wird nur gefächelt. Nach jeder Station legen die Kinder eine Karte dazu: warnen, zurechtfinden oder verständigen.",
+     "exit": {
+      "slug": "die-fuenf-sinne-g3212-2",
+      "title": "Wozu wir unsere Sinne brauchen"
+     },
+     "note": {
+      "mistake": "Die Kinder ordnen nach dem Organ statt nach dem Zweck: Alles mit den Augen heißt für sie zurechtfinden, auch der Brief von Oma oder das Winken. Die Haut vergessen viele als Sinnesorgan. Bei Mara, die gehörlos ist, wählen manche die Blindenschrift.",
+      "words": "Frag: „Was tut der Sinn hier für dich? Schützt er dich, zeigt er dir den Weg, oder bekommst du eine Nachricht?“ Sag: „Wer gehörlos ist, hört nicht; wer blind ist, sieht nicht.“ Kinder mit Brille oder Hörgerät sind Fachleute, wenn sie erzählen mögen.",
+      "watch": "Das leichtere Blatt verbindet vier Situationen mit Nase, Ohren, Augen, Haut oder Zunge und fragt bei drei Sätzen: warnen, zurechtfinden oder verständigen. Das Blatt für alle hat vier solche Sätze und zwei Fälle, in denen ein Sinn fehlt (etwa: Opa hört schlecht). Das schwerere Blatt hat drei Fälle und lässt schreiben, welcher Sinn dem Kind am wichtigsten ist, mit Grund und Beispiel; jede begründete Wahl zählt."
+     },
+     "days": 2
     }
    ]
   },
@@ -28141,9 +28465,9 @@
    "subject": "sachunterricht",
    "title": "Orientierung: Himmelsrichtungen, Karten und Verkehr",
    "metaTitle": "Himmelsrichtungen und Karten – Sachunterricht Klasse 3",
-   "metaDescription": "Sechs Wochen Sachunterricht Klasse 3: 5 Stunden zu Kompass und Himmelsrichtungen, zu Legende und Maßstab, zu Ort, Land und Europa und zum Fahrrad im Verkehr.",
-   "days": 17,
-   "weeks": 6,
+   "metaDescription": "Sieben Wochen Sachunterricht Klasse 3: 9 Stunden zu Kompass, Legende und Maßstab, zum Modell, zu Ort, Land und Europa und zum Fahrrad im Verkehr.",
+   "days": 21,
+   "weeks": 7,
    "lessons": [
     {
      "n": 1,
@@ -28451,6 +28775,76 @@
       "watch": "Auf dem leichteren Blatt verbinden die Kinder drei Fragen mit Liniennetzplan, Wetterkarte und Wanderkarte und prüfen drei Sätze. Auf dem Blatt für alle verbinden sie vier Fragen und vier Zeichen mit der Karte. Auf dem schwereren kommen Stadtplan und Europakarte dazu, Zeichen (Höhenlinien gehören zur Wanderkarte) und ein Satz, was ein Foto zeigt, aber keine Karte, zum Beispiel Menschen, Autos oder das Wetter von heute. Es zählt jede richtige Begründung."
      },
      "days": 2
+    },
+    {
+     "n": 8,
+     "point": "3:model-and-reality",
+     "title": "Unser Klassenzimmer als Modell",
+     "objective": "Die Kinder unterscheiden Modell, Plan und Foto, rechnen Maße im Maßstab 1 : 20 um und begründen, warum ein Modell Kleinigkeiten weglässt: Es ist vereinfacht, aber überall gleich stark verkleinert.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lehrplan NRW",
+       "code": null,
+       "title": "Orientierung in Räumen"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-208",
+       "title": "Unser Klassenzimmer als Modell",
+       "core": "karten-und-himmelsrichtungen-g3208",
+       "easy": "karten-und-himmelsrichtungen-leicht-g3208-6",
+       "hard": "karten-und-himmelsrichtungen-schwer-g3208-7"
+      }
+     ],
+     "id": "3:model-and-reality#unser-klassenzimmer-als-modell",
+     "routine": "Wir bauen das Klassenzimmer: Paare messen mit dem Zollstock Tafel, Schrank, Tisch und Stuhl und teilen die Maße durch 20. Aus Schachteln und Pappe entsteht das Modell auf einer Grundplatte, die du im Maßstab vorbereitet hast (8 m Länge sind 40 cm). Den Cutter benutzt nur du, die Kinder schneiden mit der Schere. Dann legt ihr ein Foto und einen Plan von oben daneben: Was zeigt was?",
+     "exit": {
+      "slug": "karten-und-himmelsrichtungen-g3208-2",
+      "title": "Unser Klassenzimmer als Modell"
+     },
+     "note": {
+      "mistake": "Die Kinder bauen Lieblingsdinge zu groß, den Stuhl so hoch wie den Schrank. Beim Umrechnen teilen sie durch 10 oder ziehen 20 ab. Bei der Rückrechnung (7 cm im Modell) teilen sie wieder, statt mal 20 zu rechnen. Plan und Foto verwechseln manche, weil beide flach sind.",
+      "words": "Sag: „Alles wird gleich stark kleiner: 20 cm im Raum sind 1 cm im Modell.“ Frag: „Wird es kleiner oder größer? Also teilen oder malnehmen?“ „Von wo schaust du beim Plan? Von oben. Und beim Foto?“",
+      "watch": "Das leichtere Blatt verbindet Modell, Plan, Foto und echten Raum mit dem, was sie zeigen, und hat drei Sätze richtig oder falsch. Das Blatt für alle hat dazu zwei Maße zum Umrechnen (etwa Stuhl 80 cm, Regal 160 cm). Das schwerere Blatt hat drei Rechnungen, eine davon vom Modell zurück zur Wirklichkeit, und fragt, was das Kind in seinem Modell weglässt und warum."
+     },
+     "days": 2
+    },
+    {
+     "n": 9,
+     "point": "3:cycling-signs-and-rules",
+     "title": "Verkehrszeichen und Regeln für Radfahrer",
+     "objective": "Die Kinder kennen Verkehrszeichen für Radfahrer (Radweg, Geh- und Radweg, Vorfahrtstraße, Einfahrt verboten, Kreuzung mit rechts vor links), wenden rechts vor links an einer Kreuzung an und zeigen das Abbiegen mit dem Arm an.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lehrplan Sachsen",
+       "code": "Kl. 3, LB 5",
+       "title": "Begegnung mit Raum und Zeit"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-214",
+       "title": "Verkehrszeichen und Regeln für Radfahrer",
+       "core": "verkehrserziehung-g3214",
+       "easy": "verkehrserziehung-leicht-g3214-3",
+       "hard": "verkehrserziehung-schwer-g3214-6"
+      }
+     ],
+     "id": "3:cycling-signs-and-rules#verkehrszeichen-und-regeln-fuer-radfahrer",
+     "routine": "Die Kreuzung auf dem Schulhof: Mit Kreide malt ihr eine Kreuzung ohne Zeichen. Kinder mit Pappschildern stellen Verkehrszeichen auf, andere sind Radfahrer und Autos. Du rufst: „Auto von rechts!“ Die Kinder entscheiden, wer fährt, und strecken vor dem Abbiegen den Arm aus. Wer mit dem eigenen Rad übt, trägt einen Helm, und ihr bleibt auf dem Schulhof. Die Radfahrausbildung mit Prüfung kommt in Klasse 4.",
+     "exit": {
+      "slug": "verkehrserziehung-g3214-2",
+      "title": "Verkehrszeichen und Regeln für Radfahrer"
+     },
+     "note": {
+      "mistake": "Die Kinder meinen, wer schneller oder größer ist, darf zuerst. Rechts und links verwechseln sie, wenn sie sich in den Radfahrer auf dem Plan hineinversetzen. Bei Rot halten manche das Fahren für erlaubt, wenn kein Auto kommt. Radweg und Geh- und Radweg sehen für viele gleich aus.",
+      "words": "Sag: „Ohne Zeichen und Ampel gilt rechts vor links: Wer von rechts kommt, fährt zuerst.“ Lass die Kinder sich in Fahrtrichtung drehen und die rechte Hand heben. Sag: „Blau und rund heißt: Das musst du tun. Rund mit rotem Rand oder ganz rot heißt: Das ist verboten. Ein Dreieck mit rotem Rand heißt: Pass auf! Steht es auf der Spitze, lässt du die anderen zuerst fahren.“",
+      "watch": "Das leichtere Blatt fragt bei zwei Zeichen, was sie bedeuten, und hat zwei Regeln richtig oder falsch. Das Blatt für alle hat ein Zeichen, eine gezeichnete Kreuzung (Wer fährt zuerst?) und das Handzeichen fürs Linksabbiegen. Das schwerere Blatt hat die Kreuzung und drei Regeln, etwa „Kinder unter 10 Jahren dürfen auf dem Gehweg fahren“, und lässt eine gefährliche Stelle des eigenen Schulwegs beschreiben."
+     },
+     "days": 2
     }
    ]
   },
@@ -28705,7 +29099,7 @@
    "title": "Oben, unten, links und rechts",
    "metaTitle": "Mathe Vorschule: Oben, unten, links und rechts | Einheit",
    "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder üben auf, unter, neben, oben, Mitte, unten, innen, außen, links und rechts und suchen Gleiches in einem Bild.",
-   "days": 13,
+   "days": 15,
    "weeks": 3,
    "lessons": [
     {
@@ -28951,6 +29345,30 @@
       "mistake": "Die Kinder kreisen zwei oder drei ein und hören auf. Oder sie kreisen ein Bild ein, das nur ähnlich ist; bei der Formenjagd halten manche jede Form mit vielen Ecken für dieselbe.",
       "words": "Frage: „Sieht es GENAU so aus wie das im Kasten? Hast du alle gefunden? Wie weißt du das?“ Gib einen Suchweg vor: „Fang oben links an und geh Reihe für Reihe, wie beim Lesen.“ Die Formen brauchen hier keinen Namen; es reicht: „Hat sie auch so viele Ecken? Ist sie auch so rund?“",
       "watch": "Auf dem leichteren Blatt sind zwei Sorten gemischt, auf dem Blatt für alle drei, auf dem schwereren vier, und es gibt mehr Bilder. Achte darauf, wer der Reihe nach sucht und wer kreuz und quer springt. Wer springt, übersieht Bilder; gib ihm einen Papierstreifen, den es Reihe für Reihe nach unten schiebt."
+     },
+     "days": 2
+    },
+    {
+     "n": 6,
+     "point": "K:treasure-map-for-a-friend",
+     "title": "Meine Schatzkarte für dich",
+     "objective": "Die Kinder prüfen, mit welcher Karte ein anderes Kind den Schatz findet (die Dinge des Raumes an ihrem Platz und ein Kreuz), und malen selbst eine Schatzkarte, mit der ein Freund den Schatz findet.",
+     "standards": [],
+     "paper": [
+      {
+       "type": "K-183",
+       "title": "Meine Schatzkarte für dich",
+       "core": "karten-und-himmelsrichtungen-k183",
+       "easy": "karten-und-himmelsrichtungen-leicht-k183-2",
+       "hard": "karten-und-himmelsrichtungen-schwer-k183-3"
+      }
+     ],
+     "id": "K:treasure-map-for-a-friend#meine-schatzkarte-fuer-dich",
+     "routine": "Schatzsuche im Gruppenraum: Du hast einen Plan des Raumes von oben auf ein großes Blatt gemalt: Tisch, Teppich, Regal, die Puppenecke. Ein Kind versteckt ein Kuscheltier unter einem Ding und malt ein rotes Kreuz an diese Stelle im Plan. Ein anderes Kind schaut auf die Karte und sucht. Dann probiert ihr eine Karte ohne Kreuz und eine mit zwei Kreuzen: Findet das Kind den Schatz jetzt? Was hat gefehlt?",
+     "note": {
+      "mistake": "Die Kinder wählen die Karte mit den meisten oder schönsten Dingen, nicht die mit dem Kreuz. Bei zwei Kreuzen merken sie nicht, dass der Freund nicht weiß, wo er suchen soll. Auf der eigenen Karte malen manche nur den Schatz, ohne die Dinge des Raumes.",
+      "words": "Frag bei jeder Karte: „Findet dein Freund damit den Schatz? Wo soll er suchen?“ Sag: „Eine Schatzkarte braucht die Sachen im Raum und ein Kreuz für den Schatz.“ Lass ein Kind mit der eigenen Karte suchen und frag: „Was hat noch gefehlt?“",
+      "watch": "Das leichtere Blatt hat zwei Pläne (mit Kreuz, ohne Kreuz) und einen Plan, auf dem das Kind ein rotes Kreuz auf ein Ding malt, dazu den eigenen Schatz. Das Blatt für alle hat drei Pläne (einer zeigt nur das Kreuz, ohne Dinge), fragt, unter welchem Ding der Schatz liegt, und lässt eine Schatzkarte vom eigenen Zimmer oder vom Gruppenraum malen. Das schwerere Blatt hat drei Karten (eine mit zwei Kreuzen, eine ohne Kreuz), eine Karte, auf der etwas fehlt („Was braucht dein Freund?“), und eine eigene Karte, die ein Freund testet. Du liest jede Aufgabe vor."
      },
      "days": 2
     }
@@ -32022,8 +32440,8 @@
    "title": "Logik-Werkstatt",
    "metaTitle": "Logisches Denken Klasse 3: Logik-Werkstatt",
    "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder sortieren mit zwei Kreisen und lösen Logicals mit Entweder-oder-Hinweisen, mit sechs Hinweisen und mit zwei Merkmalen.",
-   "days": 12,
-   "weeks": 2,
+   "days": 14,
+   "weeks": 3,
    "lessons": [
     {
      "n": 1,
@@ -32228,6 +32646,30 @@
       "mistake": "Die Kinder füllen eine Tabelle und vergessen die anderen. Ein Verbindungshinweis („Wer den Apfel hat, hat auch die Schildkröte“) wird nur in einer Tabelle eingetragen, obwohl er in der Tabelle der beiden Bildgruppen einen Haken setzt.",
       "words": "Sag: „Es gibt drei Tabellen: Kinder und erste Gruppe, Kinder und zweite Gruppe, erste und zweite Gruppe.“ „Ein Verbindungshinweis gehört in die Tabelle der zwei Bilder.“ „Weißt du, wer den Apfel hat, und dass der Apfel zur Schildkröte gehört? Dann hat dieses Kind auch die Schildkröte.“",
       "watch": "Jedes Blatt hat ein Rätsel. Das leichtere hat 4 bis 5 Hinweise, darunter Ja, Nein und einen Verbindungshinweis, das Blatt für alle bis zu 6, das schwerere 5 bis 6 mit Entweder-oder und mindestens zwei Verbindungen. Richtig ist ein Haken in jeder Zeile und Spalte aller drei Tabellen, und die Antworten passen zueinander."
+     },
+     "days": 2
+    },
+    {
+     "n": 5,
+     "point": "3:program-a-sequence",
+     "title": "Wir programmieren: Befehle für den Roboter",
+     "objective": "Die Kinder lesen Pfeilprogramme für einen Roboter auf einem Feld, führen sie Schritt für Schritt aus, vergleichen Programme, finden einen falschen Befehl und schreiben ein eigenes Programm.",
+     "standards": [],
+     "paper": [
+      {
+       "type": "G3-210",
+       "title": "Wir programmieren: Befehle für den Roboter",
+       "core": "logicals-g3210",
+       "easy": "logicals-leicht-g3210-2",
+       "hard": "logicals-schwer-g3210-7"
+      }
+     ],
+     "id": "3:program-a-sequence#wir-programmieren",
+     "routine": "Der Mensch-Roboter: Mit Klebeband klebst du ein Raster aus 5 mal 5 Feldern auf den Boden, legst Apfel, Ball und Stern hinein und stellst Hütchen als Bäume auf. Ein Kind ist der Roboter, ein anderes legt Pfeilkarten zu einem Programm und liest es vor. Der Roboter macht nur genau, was dasteht: ein Feld pro Pfeil, und er dreht sich nie, oben ist immer die Tafel. Geht etwas schief, sucht die Klasse den falschen Befehl.",
+     "note": {
+      "mistake": "Die Kinder drehen sich mit dem Roboter und verwechseln dann links und rechts. Sie zählen das Startfeld mit oder gehen bei einem Pfeil zwei Felder. Beim Vergleichen prüfen sie nur das Ziel und übersehen, dass ein Programm unterwegs gegen einen Baum fährt.",
+      "words": "Sag: „Ein Pfeil, ein Feld. Der Finger bleibt stehen, bevor du den nächsten Pfeil liest.“ „Oben heißt zum oberen Rand des Blattes.“ Beim Fehlersuchen: „Geh Befehl für Befehl. Wo kommt der Roboter vom Weg ab?“ Jeder Schritt bekommt einen Strich ins Feld.",
+      "watch": "Das leichtere Blatt hat zwei Programme mit Raster: Kommt der Roboter beim Apfel, beim Stern oder beim Ball an? Das Blatt für alle hat ein Programm und drei Programme zum Vergleichen: Welches führt zum Stern, ohne gegen einen Baum zu fahren? Das schwerere Blatt hat sechs Befehle, von denen einer falsch ist, und lässt ein eigenes Programm zum Ball malen; jedes zählt, das ohne Baum und im Feld ankommt."
      },
      "days": 2
     }
@@ -42259,8 +42701,8 @@
    "title": "Hören und Schall",
    "metaTitle": "Hören und Schall – Sachunterricht Klasse 1",
    "metaDescription": "{L} Stunden für Klasse 1: sicher forschen, Schall als Schwingung erleben, ein Becher-Telefon bauen und laute und leise Töne vergleichen.",
-   "days": 13,
-   "weeks": 4,
+   "days": 15,
+   "weeks": 5,
    "lessons": [
     {
      "n": 1,
@@ -42435,6 +42877,41 @@
       "mistake": "Kinder halten laute Geräusche für schlecht und leise für gut. Dass ein Feueralarm laut sein muss, damit alle ihn hören, sagen sie erst nach dem Nachdenken. Die Schulklingel halten manche für leise, weil sie sie gewohnt sind.",
       "words": "Sag: „Leise sind wir, damit wir andere nicht stören. Laut ist ein Geräusch, damit es alle hören, auch bei Gefahr.“ Frag: „Warum ist der Feueralarm so laut? Warum flüsterst du in der Bücherei?“",
       "watch": "Lies den Kasten und die Karten vor. Auf dem leichteren Blatt kreisen die Kinder bei sechs Karten „leises Geräusch“ oder „lautes Geräusch“ ein. Auf dem Blatt für alle sind es vier Karten und zwei Fragen (das Schlaflied, damit das Baby einschläft). Auf dem schwereren sind es drei Karten, zwei Fragen und ein Satz, wann wir laut und wann leise sind. Spiel echte Sirenen und Alarme nur leise ab; manche Kinder erschrecken leicht."
+     },
+     "days": 2
+    },
+    {
+     "n": 6,
+     "point": "1:sounds-from-moving-air",
+     "title": "Töne aus Luft: blasen, pfeifen, quietschen",
+     "objective": "Die Kinder erzeugen Töne mit bewegter Luft, trennen Instrumente zum Blasen von solchen zum Schlagen oder Zupfen und finden heraus: Die Flasche mit viel Wasser und der kurze Strohhalm klingen am höchsten.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lehrplan Sachsen",
+       "code": "Kl. 1/2, LB 4",
+       "title": "Begegnung mit Phänomenen der unbelebten Natur"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G1-161",
+       "title": "Töne aus Luft: blasen, pfeifen, quietschen",
+       "core": "sachunterricht-sortieren-g1161",
+       "easy": "sachunterricht-sortieren-leicht-g1161-5",
+       "hard": "sachunterricht-sortieren-schwer-g1161-9"
+      }
+     ],
+     "id": "1:sounds-from-moving-air#toene-aus-luft",
+     "routine": "Die Luft-Werkstatt: Drei gleiche Glasflaschen mit wenig, etwas und viel gefärbtem Wasser stehen fest auf dem Tisch. Die Kinder pusten über den Flaschenhals und hören. Jedes Kind bekommt einen Strohhalm, du schneidest das Ende spitz zu, das Kind drückt es flach und pustet. Dann kürzt du ihn: Wie klingt er jetzt? Zum Schluss quietscht ein Luftballon. Jedes Kind pustet nur in seinen Halm und über seine Flasche; Scherben räumst nur du weg.",
+     "exit": {
+      "slug": "sachunterricht-sortieren-g1161-2",
+      "title": "Töne aus Luft: blasen, pfeifen, quietschen"
+     },
+     "note": {
+      "mistake": "Die Kinder meinen, die volle Flasche klinge tief, weil sie schwer ist, und der lange Strohhalm pfeife höher, weil er größer ist. Beim Sortieren gehen sie nach der Form des Instruments statt danach, wie der Ton entsteht. „Am höchsten“ und „am tiefsten“ überlesen sie.",
+      "words": "Frag: „Was machst du mit dem Instrument? Blasen, schlagen oder zupfen?“ Lass die Kinder die Hand vor den Mund halten: „Spürst du die Luft? Sie macht den Ton.“ An den Flaschen: „Viel Wasser, wenig Luft: hoher Ton.“ Beim Strohhalm: „Kurz pfeift hoch, lang pfeift tief.“",
+      "watch": "Das leichtere Blatt hat fünf Instrumente (mit Luft oder schlagen, zupfen) und eine Flaschenfrage. Das Blatt für alle hat vier Instrumente, etwa die Trillerpfeife, und fragt nach Flaschen und Strohhalmen. Das schwerere Blatt hat nur die Flaschen- und die Strohhalmfrage, dazu drei Sätze richtig oder falsch (etwa zum quietschenden Luftballon), und lässt ein Instrument malen, das mit Luft klingt. Mach den Versuch vor dem Blatt und lies die Sätze vor."
      },
      "days": 2
     }
@@ -45070,8 +45547,8 @@
    "title": "Gesund bleiben: Ziele, Ärzte und Keime",
    "metaTitle": "Gesund bleiben – Sachunterricht Klasse 2",
    "metaDescription": "{L} Stunden für Klasse 2: gesund an Körper und Seele, ein eigenes Gesundheitsziel, wann zum Kinderarzt oder Zahnarzt, Keime und Impfen und Zecken.",
-   "days": 13,
-   "weeks": 4,
+   "days": 15,
+   "weeks": 5,
    "lessons": [
     {
      "n": 1,
@@ -45262,6 +45739,41 @@
       "mistake": "Kinder halten jeden Stich für gefährlich oder keinen. Den roten Ring halten sie für einen normalen Mückenstich, weil er nicht juckt. Sie meinen, eine Zecke springe von Bäumen.",
       "words": "Sag: „Zecken sitzen im hohen Gras und an Büschen und krabbeln an warme Stellen. Die meisten Stiche jucken nur. Ein roter Ring, der größer wird, ist ein Warnzeichen. Eine Zecke ziehst du nicht selbst heraus: Das macht ein Erwachsener.“ Frag: „Wo suchst du nach dem Spielen? Wem sagst du es?“",
       "watch": "Lies den Kasten vor. Auf dem leichteren Blatt kreisen die Kinder bei vier Karten „Warnzeichen“ oder „normaler Stich“ ein. Auf dem Blatt für alle sind es drei Karten und zwei Aufgaben (einem Erwachsenen vom Zeckenstich erzählen; den Körper absuchen). Auf dem schwereren sind es drei Karten, zwei Aufgaben (abends den ganzen Körper absuchen, nicht nur die Schuhe) und ein eigener Satz. Zecken können in ganz Deutschland Borreliose übertragen, vor allem im Süden auch FSME."
+     },
+     "days": 2
+    },
+    {
+     "n": 6,
+     "point": "2:my-free-time-week",
+     "title": "Meine Freizeitwoche: Was mache ich am Nachmittag?",
+     "objective": "Die Kinder ordnen Freizeitbeschäftigungen nach Bildschirm, Bewegung und ruhigem Spiel, werten eine Freizeitwoche in einer Tabelle aus und wählen den Tipp, der die Woche abwechslungsreicher macht.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "LehrplanPLUS",
+       "code": "HSU1/2 2.2",
+       "title": "Gefühle und Wohlbefinden"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-413",
+       "title": "Meine Freizeitwoche: Was mache ich am Nachmittag?",
+       "core": "hygiene-und-koerperpflege-g2413",
+       "easy": "hygiene-und-koerperpflege-leicht-g2413-6",
+       "hard": "hygiene-und-koerperpflege-schwer-g2413-11"
+      }
+     ],
+     "id": "2:my-free-time-week#meine-freizeitwoche",
+     "routine": "Die Freizeit-Ecken: In drei Ecken hängen Schilder: Bildschirm, Bewegung, ruhig spielen. Du nennst Tätigkeiten (Fußball spielen, Puzzle legen, fernsehen, auf Bäume klettern, basteln, am Tablet spielen), und die Kinder laufen in die passende Ecke. Dann zeigst du an der Tafel eine Woche mit fünf Nachmittagen, vier davon am Bildschirm, und fragst: „Was fehlt hier?“ Kein Kind muss seine eigene Woche vorstellen.",
+     "exit": {
+      "slug": "hygiene-und-koerperpflege-g2413-2",
+      "title": "Meine Freizeitwoche: Was mache ich am Nachmittag?"
+     },
+     "note": {
+      "mistake": "Die Kinder halten den Bildschirm für verboten und wollen ihn ganz streichen; manche verschweigen ihr Tablet. Andere ordnen ein Fußballspiel am Tablet zur Bewegung. Beim Tipp nehmen sie den mit der Lieblingssache statt den, der das Fehlende bringt.",
+      "words": "Sag: „Keine Freizeit ist schlecht. Gut ist eine gemischte Woche.“ Frag: „Bewegst du dich dabei, ist es ruhig, oder schaust du auf einen Bildschirm?“ Beim Tipp: „Was fehlt in der Woche? Welcher Tipp bringt genau das?“ Bewerte keine Familie.",
+      "watch": "Das leichtere Blatt ordnet vier Tätigkeiten und lässt in Pauls oder Ellas Woche zählen, wie oft das Kind am Bildschirm war. Das Blatt für alle fragt dazu in Mias oder Pauls Woche, was fehlt und welcher Tipp sie abwechslungsreicher macht. Das schwerere Blatt hat dieselben Fragen und lässt schreiben, was das Kind gern am Nachmittag macht und was es nächste Woche Neues ausprobiert."
      },
      "days": 2
     }
@@ -45899,8 +46411,8 @@
    "title": "Früher, heute, morgen",
    "metaTitle": "Früher, heute, morgen – Sachunterricht Klasse 2",
    "metaDescription": "{L} Stunden für Klasse 2: Vergangenheit, Gegenwart und Zukunft, eine Zeitleiste, alte Fotos befragen, warum sich der Ort verändert, Sagen und Feiertage.",
-   "days": 19,
-   "weeks": 6,
+   "days": 23,
+   "weeks": 8,
    "lessons": [
     {
      "n": 1,
@@ -46199,6 +46711,76 @@
       "watch": "Auf dem leichteren Blatt verbinden die Kinder vier Feiertage mit dem Datum, nummerieren sie im Jahr und malen einen Feiertag. Auf dem Blatt für alle nummerieren sie sechs Feiertage (Neujahr, Ostern, Tag der Arbeit, Pfingsten, Tag der Deutschen Einheit, Weihnachten) und verbinden, warum gefeiert wird. Auf dem schwereren schreiben sie dazu einen Feiertag ihres Bundeslands auf, zum Beispiel Fronleichnam oder den Reformationstag. Feste anderer Religionen haben in der Klasse den gleichen Platz."
      },
      "days": 2
+    },
+    {
+     "n": 9,
+     "point": "2:history-brings-visitors",
+     "title": "Denkmal, Fest und Jubiläum: Warum kommen Besucher?",
+     "objective": "Die Kinder unterscheiden Baudenkmal, Fest wie früher, Ausstellung, Jubiläum und Gedenktag und erklären, warum sie Besucher in den Ort bringen und Menschen im Ort dadurch Arbeit haben.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "LehrplanPLUS",
+       "code": "HSU1/2 4.1",
+       "title": "Zeitbewusstsein und Orientierung in der Zeit"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-415",
+       "title": "Denkmal, Fest und Jubiläum: Warum kommen Besucher?",
+       "core": "sortieren-und-ordnen-g2415",
+       "easy": "sortieren-und-ordnen-leicht-g2415-6",
+       "hard": "sortieren-und-ordnen-schwer-g2415-11"
+      }
+     ],
+     "id": "2:history-brings-visitors#denkmal-fest-und-jubilaeum",
+     "routine": "Unser Ort im Prospekt: Du bringst Prospekte der Gemeinde, Fotos und Plakate mit: die Kirche, eine Burg oder Mühle, das Stadtfest, das Heimatmuseum. Gruppen sortieren sie auf ein Lernplakat: Baudenkmal, Fest wie früher, Ausstellung, Jubiläum. Dann spielt ihr: Ein Kind kommt als Tourist an. Die anderen sind Stadtführerin, Bäcker, Hotelchefin. Was braucht der Besucher, und wer hat durch ihn Arbeit?",
+     "exit": {
+      "slug": "sortieren-und-ordnen-g2415-2",
+      "title": "Denkmal, Fest und Jubiläum: Warum kommen Besucher?"
+     },
+     "note": {
+      "mistake": "Die Kinder halten alles Alte für ein Baudenkmal, auch den Mittelaltermarkt. Jubiläum und Gedenktag verwechseln sie, weil beide an einem bestimmten Tag sind. Bei „Warum kommen Besucher?“ wählen manche das Einkaufen, weil sie es von Ausflügen kennen.",
+      "words": "Frag: „Ist es ein Gebäude, ein Fest oder eine Schau im Museum?“ Sag: „Ein Jubiläum ist ein runder Geburtstag, etwa 800 Jahre Stadt. Ein Gedenktag erinnert an etwas, das passiert ist, etwa an ein Hochwasser.“ Frag: „Wer im Ort freut sich über Besucher, und warum?“",
+      "watch": "Das leichtere Blatt ordnet vier Dinge (Baudenkmal, Fest wie früher, Ausstellung) und hat zwei Sätze richtig oder falsch, etwa ob man ein Baudenkmal einfach abreißen darf. Das Blatt für alle nimmt das Jubiläum dazu und fragt, warum Besucher zum Ritterfest oder zur Burg kommen. Das schwerere Blatt hat den Gedenktag und lässt über ein Denkmal, Fest oder Jubiläum des eigenen Ortes schreiben; eines aus der Umgebung zählt auch."
+     },
+     "days": 2
+    },
+    {
+     "n": 10,
+     "point": "2:my-school-memory-book",
+     "title": "Mein Schulerinnerungsbuch",
+     "objective": "Die Kinder ordnen Erinnerungen nach dem Datum, unterscheiden gemeinsame Höhepunkte der Klasse von eigenen, bewerten sie mit Sternen und halten fest, welche Tiere und Pflanzen ihnen in Klasse 1 und 2 wichtig waren.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lehrplan Sachsen",
+       "code": "Kl. 1/2, LB 6",
+       "title": "Durch unsere ersten Schuljahre"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-417",
+       "title": "Mein Schulerinnerungsbuch",
+       "core": "das-bin-ich-g2417",
+       "easy": "das-bin-ich-leicht-g2417-6",
+       "hard": "das-bin-ich-schwer-g2417-11"
+      }
+     ],
+     "id": "2:my-school-memory-book#mein-schulerinnerungsbuch",
+     "routine": "Die Erinnerungsleine: Quer durch den Raum hängt eine Wäscheleine, am Anfang die Karte „Erster Schultag“. Du bringst Klassenfotos von Ausflug, Sankt Martin und Sommerfest mit, die Kinder freiwillig eigene Fotos oder Erinnerungsstücke. Gemeinsam hängt ihr alles nach dem Datum auf. Dann klebt jedes Kind einen Punkt an das Ereignis, das ihm am meisten bedeutet. Wer mag, erzählt, warum.",
+     "exit": {
+      "slug": "das-bin-ich-g2417-2",
+      "title": "Mein Schulerinnerungsbuch"
+     },
+     "note": {
+      "mistake": "Die Kinder ordnen nach Tag oder Monat und übersehen das Jahr: Der 14. Juni 2026 kommt nach dem 4. Juli 2025. Bei „mit der Klasse oder nur ich“ halten sie Eigenes für gemeinsam, wenn es in der Schule war. Bei den Sternen schauen sie zum Nachbarn.",
+      "words": "Sag: „Schau zuerst auf das Jahr, dann auf den Monat, dann auf den Tag.“ Frag: „Haben das alle zusammen erlebt, oder hast nur du das geschafft?“ Sag: „Bei den Sternen gibt es kein Richtig. Es zählt, wie schön es für dich war.“ Neue Kinder erzählen von ihrer alten Schule.",
+      "watch": "Das leichtere Blatt hat drei Erinnerungen zum Nummerieren, vier Höhepunkte (mit der Klasse oder nur ich) und ein Feld für den ersten Schultag. Das Blatt für alle hat vier Erinnerungen, Sterne für zwei Höhepunkte und fragt nach einem Tier oder einer Pflanze aus Klasse 1 und 2. Das schwerere Blatt lässt dazu einen gemeinsamen und einen eigenen Höhepunkt mit Grund schreiben und eine Erinnerung an den ersten Schultag oder das erste Zeugnis malen."
+     },
+     "days": 2
     }
    ]
   },
@@ -46211,8 +46793,8 @@
    "title": "Medien, Werbung und Konsum",
    "metaTitle": "Medien, Werbung und Konsum – Sachunterricht Klasse 3",
    "metaDescription": "{L} Stunden für Klasse 3: wozu wir Medien nutzen, wie Werbung wirkt, Kosten und Nutzen einer Wahl, nachhaltig einkaufen und eigene Daten schützen.",
-   "days": 15,
-   "weeks": 5,
+   "days": 17,
+   "weeks": 6,
    "lessons": [
     {
      "n": 1,
@@ -46428,6 +47010,41 @@
       "mistake": "Kinder meinen, im Spiel-Chat seien alle Kinder. Den Vornamen halten sie für harmlos, geben ihn aber mit dem Nachnamen und der Schule an. Sie wissen nicht, dass ein Foto zeigen kann, wo man wohnt.",
       "words": "Sag: „Was du ins Internet schreibst, bleibt. Persönliche Daten bleiben bei dir.“ Frag: „Kann jemand damit herausfinden, wer du bist oder wo du bist? Wem erzählst du es, wenn dir etwas komisch vorkommt?“",
       "watch": "Lies den Kasten vor. Auf dem leichteren Blatt kreisen die Kinder bei vier Karten „darf ich sagen“ oder „behalte ich für mich“ ein. Auf dem Blatt für alle sind es drei Karten und zwei Probleme (kein Foto schicken und es einem Erwachsenen erzählen). Auf dem schwereren sind es drei Karten (wo du gerade bist: für dich behalten), zwei Probleme und ein eigener Satz. Erzählt ein Kind von einem echten Fall, hör ruhig zu, mach ihm keine Vorwürfe und sprich danach mit der Schulleitung; ihr entscheidet nach dem Schutzkonzept, wie ihr die Eltern einbezieht."
+     },
+     "days": 2
+    },
+    {
+     "n": 7,
+     "point": "3:code-or-encryption",
+     "title": "Code oder Geheimschrift? Daten schützen",
+     "objective": "Die Kinder unterscheiden eine Codierung, deren Regel alle kennen dürfen (Zahlenschrift, Strichcode, Blindenschrift), von einer Verschlüsselung mit geheimem Schlüssel, ver- und entschlüsseln mit der Caesar-Verschiebung und wissen, wie man ein Passwort schützt.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lehrplan NRW",
+       "code": null,
+       "title": "Zusammenleben in der Klasse, in der Schule und in der Gesellschaft"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-206",
+       "title": "Code oder Geheimschrift? Daten schützen",
+       "core": "kryptogramm-g3206",
+       "easy": "kryptogramm-leicht-g3206-6",
+       "hard": "kryptogramm-schwer-g3206-11"
+      }
+     ],
+     "id": "3:code-or-encryption#code-oder-geheimschrift-daten-schuetzen",
+     "routine": "Die Geheimbotschaft: Du schreibst „13 – 1 – 21 – 19“ an die Tafel, die Kinder lesen mit der Reihe A = 1 das Wort MAUS. „Das kann jeder lesen, die Regel ist bekannt.“ Dann basteln Paare eine Caesar-Scheibe aus zwei Pappkreisen und vereinbaren heimlich eine Verschiebung. Ein Kind verschlüsselt ein Wort, das andere entschlüsselt. Eine Gruppe ohne Schlüssel versucht es auch: Wie schwer ist es? So wird klar, warum ein Passwort geheim bleibt.",
+     "exit": {
+      "slug": "kryptogramm-g3206-2",
+      "title": "Code oder Geheimschrift? Daten schützen"
+     },
+     "note": {
+      "mistake": "Die Kinder halten jede fremde Schrift für geheim, auch Strichcode und Blindenschrift. Beim Entschlüsseln rücken sie vorwärts statt rückwärts. Am Ende des Alphabets kommen sie nicht weiter: Bei zwei Plätzen wird Y zu A. „Mein Passwort ist mein Vorname“ kreuzen manche an, weil man es sich gut merkt.",
+      "words": "Frag: „Darf jeder die Regel kennen? Dann ist es eine Codierung. Braucht man einen geheimen Schlüssel? Dann ist es eine Verschlüsselung.“ Sag: „Verschlüsseln heißt vorwärts rücken, entschlüsseln rückwärts.“ „Dein Passwort verrätst du keinem Freund und keinem Fremden, nur deinen Eltern.“",
+      "watch": "Das leichtere Blatt erklärt Codierung und Verschlüsselung, lässt drei Beispiele ankreuzen und ein Wort mit der Zahlenschrift lesen (etwa FISCH). Das Blatt für alle hat einen geheimen Schlüssel (2 oder 4 Plätze weiter), ein Wort zum Entschlüsseln und vier Sätze zum Datenschutz. Das schwerere Blatt lässt ein Wort entschlüsseln und eines verschlüsseln und hat sechs Sätze zum Datenschutz."
      },
      "days": 2
     }
@@ -47425,7 +48042,7 @@
    "title": "Unsere Gemeinde: mitreden und mitgestalten",
    "metaTitle": "Unsere Gemeinde: mitreden – Sachunterricht Klasse 3",
    "metaDescription": "{L} Stunden für Klasse 3: Bürgermeister und Gemeinderat, ein Problem im Ort lösen, eine Frage aus verschiedenen Blickwinkeln sehen und Vereine, die mithelfen.",
-   "days": 11,
+   "days": 13,
    "weeks": 4,
    "lessons": [
     {
@@ -47587,6 +48204,41 @@
       "watch": "Auf dem leichteren Blatt kreuzen die Kinder an, wie vier Gruppen helfen (das Tierheim kümmert sich um Tiere ohne Zuhause; der Förderverein sammelt Geld für die Schule). Auf dem Blatt für alle kreisen sie ein, ob eine Gruppe allen hilft oder eine Firma ist, und kreuzen die beste Antwort an. Auf dem schwereren sind es drei Fragen (das Rote Kreuz hilft nach Hochwasser, Bränden und Stürmen) und ein Text über eine Gruppe, die allen hilft. Bei der Tafel sprichst du so, dass sich keine Familie bloßgestellt fühlt."
      },
      "days": 2
+    },
+    {
+     "n": 5,
+     "point": "3:community-role-play",
+     "title": "Unser Ort im Jahr 2040: Rollenspiel Gemeinderat",
+     "objective": "Die Kinder spielen eine Gemeinderatssitzung über die freie Wiese am Ortsrand, vertreten eine Rolle mit Gründen dafür und dagegen, werten eine Abstimmung aus und sagen, wie es war, für eine andere Meinung zu sprechen.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lehrplan NRW",
+       "code": null,
+       "title": "Früher, heute und morgen"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-211",
+       "title": "Unser Ort im Jahr 2040: Rollenspiel Gemeinderat",
+       "core": "leseauftraege-g3211",
+       "easy": "leseauftraege-leicht-g3211-5",
+       "hard": "leseauftraege-schwer-g3211-6"
+      }
+     ],
+     "id": "3:community-role-play#unser-ort-im-jahr-2040",
+     "routine": "Die Sitzung: Tische stehen im Halbkreis, vorn sitzt die Bürgermeisterin, ein Kind mit Glocke. Gruppen ziehen Rollenkarten: Kinder, ältere Menschen, Naturschutzverein, Feuerwehr, Ladenbesitzerin. Jede Gruppe überlegt, was sie sich für die Wiese wünscht und warum. Die Bürgermeisterin eröffnet, jede Gruppe stellt ihren Vorschlag vor, alle nennen Gründe dafür und dagegen, dann stimmt ihr per Handzeichen ab. Ein Kind schreibt das Ergebnis an die Tafel.",
+     "exit": {
+      "slug": "leseauftraege-g3211-2",
+      "title": "Unser Ort im Jahr 2040: Rollenspiel Gemeinderat"
+     },
+     "note": {
+      "mistake": "Die Kinder sprechen für sich statt für ihre Rolle: Wer die älteren Menschen spielt, wünscht sich den Kletterturm. Gründe dafür und dagegen verwechseln sie, wenn ein Grund für die einen gut, für die anderen schlecht ist. Bei der Auswertung lesen sie nur die höchste Zahl.",
+      "words": "Frag: „Was würde sich ein älterer Mensch wünschen? Warum?“ Sag: „Ein Grund dafür spricht für den Vorschlag, ein Grund dagegen spricht gegen ihn.“ Bei der Abstimmung: „Zähl alle Stimmen zusammen.“ Erklär: „Im echten Gemeinderat stimmen die gewählten Gemeinderätinnen und Gemeinderäte ab. Vorher hören sie, was sich die Menschen im Ort wünschen.“ Danach: „Wie war es, für etwas zu sprechen, das du selbst nicht willst?“",
+      "watch": "Das leichtere Blatt hat den Ablauf der Sitzung zum Nummerieren und drei Rollen, die mit ihrem Wunsch verbunden werden. Das Blatt für alle hat Gründe für und gegen einen Spielplatz auf der Wiese und eine Abstimmung: Welcher Vorschlag hat gewonnen? Das schwerere Blatt lässt die Abstimmung auswerten (wie viele Kinder, wie viele Stimmen Vorsprung) und eine eigene Rolle mit Wunsch und Grund schreiben, dazu einen Satz zum Rollenspiel."
+     },
+     "days": 2
     }
    ]
   },
@@ -47599,8 +48251,8 @@
    "title": "Spuren der Vergangenheit",
    "metaTitle": "Spuren der Vergangenheit – Sachunterricht Klasse 3",
    "metaDescription": "{L} Stunden für Klasse 3: Quellen vergleichen, Ursachen und Folgen finden, eine Zeitleiste des Ortes, Museum und Archiv und Geschichte im Film prüfen.",
-   "days": 15,
-   "weeks": 5,
+   "days": 17,
+   "weeks": 6,
    "lessons": [
     {
      "n": 1,
@@ -47815,6 +48467,41 @@
       "mistake": "Kinder halten alles für erfunden, was ungewöhnlich klingt (der Weg vom Pagen zum Knappen zum Ritter). Was gut aussieht, halten sie für wahr. Sie meinen, die meisten Menschen im Mittelalter waren Ritter.",
       "words": "Sag: „Filme erzählen Geschichten. Manches ist echt, manches ist für die Spannung erfunden.“ Frag: „Wie kannst du herausfinden, ob es wirklich so war? In welchem Buch, bei wem?“",
       "watch": "Auf dem leichteren Blatt kreuzen die Kinder bei sechs Sätzen an: wirklich oder erfunden, und prüfen zwei Sätze (was im Film zu sehen ist, war nicht immer so). Auf dem Blatt für alle sind es acht Sätze, auch über Page, Knappe und Ritter. Auf dem schwereren sind es sechs Sätze (über die Burgmauer springen: erfunden) und zwei Wege zum Nachprüfen, zum Beispiel im Sachbuch nachlesen oder im Museum fragen."
+     },
+     "days": 2
+    },
+    {
+     "n": 7,
+     "point": "3:what-our-place-remembers",
+     "title": "Woran erinnert unser Ort? Denkmal, Tafel, Straßenname",
+     "objective": "Die Kinder lernen Formen der Erinnerung in ihrem Ort kennen (Denkmal, Gedenktafel, Stolperstein, Straßenname, Heimatmuseum, Gedenktag), finden heraus, woran ein Straßenname erinnert, und sagen, warum Erinnern wichtig ist.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "LehrplanPLUS",
+       "code": "HSU3/4 4.3",
+       "title": "Fakten und Fiktion"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-201",
+       "title": "Woran erinnert unser Ort? Denkmal, Tafel, Straßenname",
+       "core": "zuordnung-g3201",
+       "easy": "zuordnung-leicht-g3201-6",
+       "hard": "zuordnung-schwer-g3201-11"
+      }
+     ],
+     "id": "3:what-our-place-remembers#woran-erinnert-unser-ort-denkmal-tafel-strassenname",
+     "routine": "Erinnerungsgang durch den Ort: Mit einer zweiten Begleitperson geht ihr los, über die Straße nur an Ampel oder Zebrastreifen. Ihr sammelt Straßennamen, Gedenktafeln und Denkmäler mit Foto und Notiz und lest die Tafeln gemeinsam. Bei einem Stolperstein sagst du ruhig: „Hier hat ein Mensch gewohnt, dem die Nationalsozialisten großes Unrecht getan haben. Der Stein erinnert an ihn.“ Zurück in der Klasse ordnet ihr die Namen auf einem Lernplakat.",
+     "exit": {
+      "slug": "zuordnung-g3201-2",
+      "title": "Woran erinnert unser Ort? Denkmal, Tafel, Straßenname"
+     },
+     "note": {
+      "mistake": "Die Kinder meinen, Straßennamen seien zufällig ausgedacht. Bei „Schmiedgasse“ wählen sie „einen Menschen“, weil Schmied auch ein Nachname ist; beim „Mühlenweg“ denken sie an den Beruf statt an das Bauwerk. Denkmal und Gedenktafel verwechseln viele.",
+      "words": "Frag: „Was steckt im Namen? Ein Mensch, ein Bauwerk, ein Beruf, eine Pflanze?“ Erklär: „Ein Färber hat Stoffe gefärbt, ein Schmied Eisen geformt.“ Sag: „Wir erinnern uns, damit niemand vergisst, was geschah.“ Beantworte Fragen zu Stolpersteinen ehrlich und kurz, ohne Einzelheiten.",
+      "watch": "Das leichtere Blatt verbindet vier Formen der Erinnerung mit ihrer Beschreibung und fragt bei zwei Straßennamen, woran sie erinnern (etwa Beethovenstraße). Das Blatt für alle hat drei Formen, einen Straßennamen und zwei Sätze richtig oder falsch, etwa ob man ein Denkmal bemalen darf. Das schwerere Blatt hat zwei Straßennamen, zwei Sätze und lässt über ein echtes Erinnerungszeichen des eigenen Ortes schreiben: woran es erinnert, warum das wichtig ist."
      },
      "days": 2
     }
@@ -48431,8 +49118,8 @@
    "title": "Brücken und Balance: stabil bauen",
    "metaTitle": "Brücken und Balance – Sachunterricht Klasse 3",
    "metaDescription": "{L} Stunden für Klasse 3: Balken-, Bogen-, Fachwerk- und Hängebrücken, Papier stabil falten, eine Wippe ins Gleichgewicht bringen, Materialien verbinden.",
-   "days": 11,
-   "weeks": 4,
+   "days": 15,
+   "weeks": 5,
    "lessons": [
     {
      "n": 1,
@@ -48575,6 +49262,76 @@
       "mistake": "Kinder wählen das stärkste Material für alles, auch den Eisenklotz für ein Boot. Sie meinen, ein Material habe nur eine Eigenschaft. Dass Ton den Sand zusammenhält, verwechseln sie mit Kleben.",
       "words": "Sag: „Wir wählen Materialien nach ihren Eigenschaften: schwimmt es, ist es wasserdicht, ist es fest? Verbundene Materialien können etwas fester machen.“ Frag: „Welche Eigenschaft brauchst du hier? Welches Material hat sie?“",
       "watch": "Lies den Kasten vor. Auf dem leichteren Blatt kreuzen die Kinder bei drei Fragen das beste Material an (Kork für den Rumpf; Papier im Zickzack falten; Ton für den Ziegel). Auf dem Blatt für alle kreisen sie dazu ein, wofür Materialien passen (Gummi für Schuhsohlen, Plastik für einen Eimer). Auf dem schwereren wählen sie Frischhaltefolie für den Regenmantel und gebrannten Ton für den Topf, ordnen Materialien zu und planen einen Turm."
+     },
+     "days": 2
+    },
+    {
+     "n": 5,
+     "point": "3:write-building-instructions",
+     "title": "Bauanleitung für mein Modell",
+     "objective": "Die Kinder ordnen Bauschritte, wissen, was eine gute Bauanleitung hat (Material, nummerierte genaue Schritte, Maße, Zeichnung), finden einen fehlenden Schritt und schreiben eine Anleitung, mit der ein anderes Kind ihr Modell nachbaut.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "LehrplanPLUS",
+       "code": "HSU3/4 6.2",
+       "title": "Bauen und Konstruieren"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-204",
+       "title": "Bauanleitung für mein Modell",
+       "core": "reihenfolge-und-lebenszyklen-g3204",
+       "easy": "reihenfolge-und-lebenszyklen-leicht-g3204-6",
+       "hard": "reihenfolge-und-lebenszyklen-schwer-g3204-9"
+      }
+     ],
+     "id": "3:write-building-instructions#bauanleitung-fuer-mein-modell",
+     "routine": "Der Nachbau-Test: Hinter einem Sichtschutz baust du einen Turm aus sechs gerollten Zeitungsröhren und Klebeband. Dann beschreibst du ihn absichtlich ungenau: „Mach Röhren und kleb sie zusammen.“ Paare bauen nach und vergleichen mit deinem Turm: Was ging schief? Gemeinsam schreibt ihr die Anleitung neu, Material zuerst, dann nummerierte Schritte, und ein anderes Paar baut damit nach. Geschnitten wird nur mit der Kinderschere.",
+     "exit": {
+      "slug": "reihenfolge-und-lebenszyklen-g3204-2",
+      "title": "Bauanleitung für mein Modell"
+     },
+     "note": {
+      "mistake": "Die Kinder schreiben „Dann kleben“, ohne zu sagen, was woran. Sie vergessen das Material oder einen Schritt, der für sie selbstverständlich ist, etwa das Zukleben der Röhren. Beim fehlenden Schritt wählen manche einen Satz, der gut klingt, aber das Material nicht nutzt.",
+      "words": "Frag: „Könnte jemand, der dein Modell nie gesehen hat, es damit bauen?“ Sag: „Ein Schritt, ein Satz, ein Tunwort vorn: Rolle, Klebe, Stelle.“ Beim fehlenden Schritt: „Lies das Material. Wird alles benutzt? Wo springt die Anleitung?“",
+      "watch": "Das leichtere Blatt hat vier Schritte des Zeitungsturms zum Nummerieren und lässt ankreuzen, was eine gute Anleitung hat. Das Blatt für alle hat eine Anleitung (Brücke aus Papier oder Waage aus einem Kleiderbügel), fragt nach dem fehlenden Schritt und lässt das eigene Modell zeichnen und beschriften. Das schwerere Blatt hat den Zeitungsturm mit einer Lücke und lässt eine eigene Anleitung schreiben: Material und mindestens drei nummerierte Schritte."
+     },
+     "days": 2
+    },
+    {
+     "n": 6,
+     "point": "3:landmarks-nature-and-technique",
+     "title": "Bauwerke unserer Region: Natur, Technik, Kultur",
+     "objective": "Die Kinder erklären an Beispielen, wie Lage und Baustoffe einer Gegend mit einem Bauwerk zusammenhängen (Burg auf dem Berg, Mühle am Bach, Ziegel aus Lehm), und kennen bedeutende Bauwerke wie die Göltzschtalbrücke, die Steinerne Brücke in Regensburg und den Kölner Dom.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "LehrplanPLUS",
+       "code": "HSU3/4 6.2",
+       "title": "Bauen und Konstruieren"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-205",
+       "title": "Bauwerke unserer Region: Natur, Technik, Kultur",
+       "core": "sachunterricht-zuordnen-g3205",
+       "easy": "sachunterricht-zuordnen-leicht-g3205-6",
+       "hard": "sachunterricht-zuordnen-schwer-g3205-8"
+      }
+     ],
+     "id": "3:landmarks-nature-and-technique#bauwerke-unserer-region",
+     "routine": "Die Bauwerke-Karte: An der Tafel hängen eine Deutschlandkarte und eine Karte eurer Region. Die Kinder heften Fotos an ihren Ort: Göltzschtalbrücke, Steinerne Brücke, Kölner Dom, Frauenkirche Dresden und Bauwerke aus eurer Gegend. Auf dem Tisch liegen Baustoffe zum Anfassen: ein Ziegel, ein Stück Sandstein, Holz, ein Klumpen Lehm. Bei jedem Bauwerk fragst du: „Warum steht es gerade hier? Woraus ist es gebaut, und warum?“",
+     "exit": {
+      "slug": "sachunterricht-zuordnen-g3205-2",
+      "title": "Bauwerke unserer Region: Natur, Technik, Kultur"
+     },
+     "note": {
+      "mistake": "Die Kinder glauben, Bauwerke stehen zufällig, wo sie stehen. Den Baustoff verbinden sie nicht mit der Gegend: Bei „viel Lehm, wenig Stein“ wählen sie Häuser aus Holz, statt an Ziegel aus gebranntem Lehm zu denken. Eine Bauzeit von über 600 Jahren wie beim Kölner Dom halten viele für einen Fehler.",
+      "words": "Frag: „Was gab es in der Gegend? Wald, Stein, Lehm, einen Bach, einen Berg?“ Sag: „Früher holte man den Baustoff aus der Nähe, weil der Transport mühsam war.“ Mach die Bauzeit greifbar: „Am Dom haben viele Generationen gebaut, Urgroßeltern, Großeltern, Eltern, Kinder und noch viel mehr. Dazwischen lag eine Pause von fast 300 Jahren. Erst 1880 war er fertig.“",
+      "watch": "Das leichtere Blatt verbindet vier Lagen mit dem passenden Bauwerk (tiefes Tal und hohe Bogenbrücke, Lehm und Ziegel) und fragt, warum eine Burg oder Mühle dort steht. Das Blatt für alle hat drei Lagen und drei Sätze richtig oder falsch zu Göltzschtalbrücke, Kölner Dom oder Frauenkirche. Das schwerere Blatt hat drei Sätze, eine Warum-Frage und lässt über ein Bauwerk der eigenen Region schreiben: was die Natur damit zu tun hat, was die Technik."
      },
      "days": 2
     }
@@ -48755,8 +49512,8 @@
    "title": "Arbeit und Technik: vom Werkzeug zur Maschine",
    "metaTitle": "Arbeit und Technik – Sachunterricht Klasse 3",
    "metaDescription": "{L} Stunden für Klasse 3: Hebel, Rad und schiefe Ebene, vom Waschbrett zur Waschmaschine, Handwerk und Fabrik, wie ein Gerät funktioniert und Berufe für alle.",
-   "days": 13,
-   "weeks": 4,
+   "days": 19,
+   "weeks": 6,
    "lessons": [
     {
      "n": 1,
@@ -48923,6 +49680,107 @@
       "mistake": "Kinder ordnen Berufe nach dem Geschlecht und halten „Krankenpfleger“ oder „Pilotin“ für Fehler. Sie verbinden nach dem Bild statt nach dem Wort. Beim eigenen Berufswunsch fehlt ein Grund, der zur Arbeit passt.",
       "words": "Sag: „Jeder Beruf ist für Mädchen und Jungen offen. Es zählt, was du gern machst und gut kannst.“ Frag: „Was macht man in diesem Beruf? Warum möchtest du das werden?“",
       "watch": "Auf dem leichteren Blatt verbinden die Kinder vier Berufe mit ihrer Arbeit und prüfen drei Sätze (Jungen können Krankenpfleger werden: richtig; Autos reparieren ist nur etwas für Jungen: falsch). Auf dem Blatt für alle sind es fünf Berufe und vier Sätze. Auf dem schwereren sind es vier Berufe, zwei Sätze und ein eigener Berufswunsch mit „weil“. Jeder Beruf zählt, wenn der Grund zur Arbeit passt, zum Beispiel „Tierärztin, weil ich Tieren helfen möchte“."
+     },
+     "days": 2
+    },
+    {
+     "n": 6,
+     "point": "3:mass-production-and-resources",
+     "title": "Ein T-Shirt aus der Fabrik: Was braucht es?",
+     "objective": "Die Kinder verfolgen den Weg eines Baumwoll-T-Shirts vom Feld über Spinnerei, Stricken, Färben und Nähen bis ins Geschäft, erkennen, wie viel Wasser, Energie und Rohstoffe es braucht, und bewerten, was der Umwelt hilft.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "LehrplanPLUS",
+       "code": "HSU3/4 6.1",
+       "title": "Arbeit, technische und kulturelle Entwicklung"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-202",
+       "title": "Ein T-Shirt aus der Fabrik: Was braucht es?",
+       "core": "reihenfolge-und-lebenszyklen-g3202",
+       "easy": "reihenfolge-und-lebenszyklen-leicht-g3202-2",
+       "hard": "reihenfolge-und-lebenszyklen-schwer-g3202-4"
+      }
+     ],
+     "id": "3:mass-production-and-resources#ein-t-shirt-aus-der-fabrik",
+     "routine": "Die T-Shirt-Reise: Die Kinder lesen die Etiketten ihrer Kleidung, Material und Herstellungsland, und stecken Fähnchen auf eine Weltkarte. Dann stellst du einen 10-Liter-Eimer hin: „Für ein Baumwoll-T-Shirt braucht man etwa 2.700 Liter Wasser. Wie viele Eimer sind das?“ Die Kinder rechnen: 270. Zum Schluss legt ihr Bildkarten der Schritte in eine Reihe: Feld, Spinnerei, Strickmaschine, Färberei, Nähen, Schiff.",
+     "note": {
+      "mistake": "Die Kinder glauben, das T-Shirt entstehe in einem Schritt in der Fabrik, und vergessen Feld und Schiff. Beim Ordnen setzen sie das Färben vor das Stricken. Bei „Was hilft der Umwelt?“ kreuzen manche das billigste T-Shirt an, weil man dann mehr kaufen kann.",
+      "words": "Frag: „Was braucht dieser Schritt? Wasser, Strom, Farbe, Treibstoff?“ Beim Ordnen: „Lies genau: Was wird gefärbt? Der Stoff. Den gibt es erst nach dem Stricken.“ Sag: „Wer ein T-Shirt lange trägt, flickt, tauscht oder gebraucht kauft, spart all das.“ Beim T-Shirt für 3 Euro: „Wer bekommt wohl wie viel davon?“ Jede begründete Meinung zählt. Kein Kind wird nach seiner Kleidung bewertet.",
+      "watch": "Das leichtere Blatt hat vier Schritte des T-Shirts zum Nummerieren und verbindet drei Schritte mit dem, was sie brauchen (etwa Baumwolle anbauen: Felder und viel Wasser). Das Blatt für alle hat die Schritte von der Spinnerei bis zum Nähen und lässt alles ankreuzen, was der Umwelt hilft. Das schwerere Blatt verbindet vier Schritte, fragt nach der Umwelt und lässt zum T-Shirt für 3 Euro eine Meinung mit zwei Gründen schreiben."
+     },
+     "days": 2
+    },
+    {
+     "n": 7,
+     "point": "3:levers-spin-and-gears",
+     "title": "Hebel, Fliehkraft und Zahnräder im Haushalt",
+     "objective": "Die Kinder erkennen Hebel, Fliehkraft und Zahnräder in Geräten aus Haushalt und Alltag, finden die Stelle, an der ein Hebel am leichtesten geht, rechnen Umdrehungen von Zahnrädern aus und erklären, wie die Geräte die Arbeit erleichtern.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "LehrplanPLUS",
+       "code": "HSU3/4 6.1",
+       "title": "Arbeit, technische und kulturelle Entwicklung"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-203",
+       "title": "Hebel, Fliehkraft und Zahnräder im Haushalt",
+       "core": "sachunterricht-sortieren-g3203",
+       "easy": "sachunterricht-sortieren-leicht-g3203-4",
+       "hard": "sachunterricht-sortieren-schwer-g3203-8"
+      }
+     ],
+     "id": "3:levers-spin-and-gears#hebel-fliehkraft-und-zahnraeder-im-haushalt",
+     "routine": "Die Geräte-Werkstatt: An Stationen liegen Nussknacker, Locher, Flaschenöffner, Salatschleuder und ein umgedrehtes Fahrrad mit Gangschaltung. Am Nussknacker drücken die Kinder einmal nah am Gelenk, einmal am Griffende: Wo geht es leichter? Am Fahrrad markieren sie einen Zahn mit Kreide und zählen die Umdrehungen; die Kurbel drehst nur du, die Finger bleiben weg von Kette und Zahnrädern. Nüsse knacken nur Kinder ohne Nussallergie.",
+     "exit": {
+      "slug": "sachunterricht-sortieren-g3203-2",
+      "title": "Hebel, Fliehkraft und Zahnräder im Haushalt"
+     },
+     "note": {
+      "mistake": "Die Kinder drücken den Hebel nah am Drehpunkt, weil es dort fester aussieht. Sie meinen, das kleine Zahnrad drehe sich seltener, weil es klein ist. Bei zwei Umdrehungen des großen Rades vergessen sie zu verdoppeln. Fliehkraft verwechseln sie mit Wind oder Wärme.",
+      "words": "Sag: „Je weiter vom Drehpunkt du drückst, desto weniger Kraft brauchst du.“ Beim Zahnrad: „Teil die Zähne des großen Rades durch die des kleinen: 28 durch 14 sind 2.“ „Zwei Umdrehungen: das Doppelte.“ An der Salatschleuder: „Wohin fliegt das Wasser? Nach außen.“",
+      "watch": "Das leichtere Blatt ordnet fünf Geräte (etwa Kettenkarussell, Locher, Uhrwerk) Hebel, Fliehkraft oder Zahnrädern zu und fragt am Hebel mit Kiste, wo man mit der wenigsten Kraft drückt. Das Blatt für alle hat vier Geräte und zwei Zahnräder, deren Zähne man abliest. Das schwerere Blatt hat zwei Umdrehungen des großen Rades, eine Warum-Frage (Salatschleuder oder Nussknacker) und lässt ein Gerät aus der Küche beschreiben."
+     },
+     "days": 2
+    },
+    {
+     "n": 8,
+     "point": "3:input-processing-output",
+     "title": "Eingabe, Verarbeitung, Ausgabe: So arbeitet ein Automat",
+     "objective": "Die Kinder spielen einen Getränkeautomaten nach, ordnen die Schritte von Geräten nach dem EVA-Prinzip (Eingabe, Verarbeitung, Ausgabe), rechnen das Wechselgeld aus und beschreiben ein eigenes Gerät mit allen drei Schritten.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lehrplan NRW",
+       "code": null,
+       "title": "Bauen und Konstruieren"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-209",
+       "title": "Eingabe, Verarbeitung, Ausgabe: So arbeitet ein Automat",
+       "core": "sachunterricht-sortieren-g3209",
+       "easy": "sachunterricht-sortieren-leicht-g3209-6",
+       "hard": "sachunterricht-sortieren-schwer-g3209-11"
+      }
+     ],
+     "id": "3:input-processing-output#eingabe-verarbeitung-ausgabe",
+     "routine": "Der Klassen-Automat: Ein großer Karton mit Schlitz und Klappe ist der Getränkeautomat, ein Kind sitzt dahinter. Vorn kleben Preise: Wasser 1,50 €, Kakao 1,70 €. Ein Kunde wirft Spielgeld ein und drückt eine Taste. Der Automat prüft das Geld, rechnet laut das Wechselgeld und gibt eine leere Flasche und die Münzen aus. Drei Kinder halten die Karten Eingabe, Verarbeitung und Ausgabe hoch, sobald ihr Schritt dran ist.",
+     "exit": {
+      "slug": "sachunterricht-sortieren-g3209-2",
+      "title": "Eingabe, Verarbeitung, Ausgabe: So arbeitet ein Automat"
+     },
+     "note": {
+      "mistake": "Die Kinder halten den Tastendruck für die Verarbeitung, weil dann etwas passiert. Was im Gerät geschieht, sehen sie nicht und lassen es weg. Beim Wechselgeld ergänzen sie nicht bis 2 € oder schreiben 70 € statt 0,70 €.",
+      "words": "Frag: „Was tue ich? Das ist die Eingabe. Was tut das Gerät innen? Die Verarbeitung. Was kommt heraus? Die Ausgabe.“ Beim Wechselgeld: „Wie viel fehlt von 1,30 € bis 2 €?“ Lass die Kinder mit Spielgeld nachlegen.",
+      "watch": "Das leichtere Blatt hat vier Schritte zum Ankreuzen (etwa Geld einwerfen, Fahrkarte kommt heraus) und eine Wechselgeld-Aufgabe. Das Blatt für alle hat drei Schritte (Fußgängerampel, Fahrkartenautomat, Taschenrechner) und zwei Wechselgeld-Aufgaben. Das schwerere Blatt fragt nach der Verarbeitung beim Taschenrechner und der Ausgabe am Fahrkartenautomaten und lässt ein eigenes Gerät beschreiben, etwa die Mikrowelle: Zeit einstellen, erwärmen, piepen."
      },
      "days": 2
     }
@@ -50881,6 +51739,37 @@
     },
     {
      "n": 7,
+     "point": "P:real-and-made-up-bodies",
+     "id": "P:real-and-made-up-bodies#kita-ich-bin-ich",
+     "strand": "science",
+     "title": "Echte Körper, gemalte Körper",
+     "objective": "Die Kinder unterscheiden echte Menschen, die ganz verschieden aussehen, von ausgedachten Figuren wie Puppe, Actionfigur und Comic-Heldin und malen, was ihr Körper kann und was sie an sich mögen.",
+     "standards": [],
+     "paper": [
+      {
+       "type": "K-184",
+       "title": "Echte Körper, gemalte Körper",
+       "core": "das-bin-ich-k184"
+      }
+     ],
+     "routine": "Echt oder ausgedacht? Im Stuhlkreis liegen Fotos echter Menschen (groß, klein, rund, dünn, alt, im Rollstuhl), dazu eine Modepuppe, eine Actionfigur und ein Comic-Heft. Die Kinder legen alles auf zwei Tücher: echt und ausgedacht. Du fragst: „Woran erkennst du, dass die Puppe ausgedacht ist?“ Dann zeigt, wer mag, was sein Körper gut kann, und alle machen mit.",
+     "note": {
+      "mistake": "Die Kinder halten die schlanke Puppe oder den Helden mit Muskeln für das Ziel. Manche zeigen auf den Opa mit Stock oder das Mädchen im Rollstuhl, weil sie anders aussehen. Andere vergleichen sich.",
+      "words": "Sag: „Echte Menschen sehen alle verschieden aus, und alle sind gut so. Puppen und Comic-Helden sind ausgedacht, niemand muss so aussehen.“ Frag: „Kann ein echter Mensch fliegen?“ Sag zu jedem Beitrag „Danke“. Sprich nie über den Körper eines Kindes.",
+      "watch": "Das leichtere Blatt hat zwei Reihen mit drei Figuren: Das Kind kreuzt die ausgedachte an (Comic-Heldin, Actionfigur) und malt sich. Das Blatt für alle hat drei Reihen mit der Modepuppe und ein Feld für das, was der Körper kann. Das schwerere Blatt hat Milas Geschichte (du liest vor) mit zwei Sätzen für Ja oder Nein. Jedes Bild zählt. Sagt ein Kind Belastendes über seinen Körper, sprich mit der Familie."
+     },
+     "week": [
+      "Echt oder ausgedacht? Fotos, Puppe und Comic auf zwei Tücher legen.",
+      "Arbeitsblatt (das leichtere): die ausgedachte Figur ankreuzen, sich malen.",
+      "Bewegungsrunde: Wer mag, zeigt, was sein Körper kann, alle machen mit.",
+      "Arbeitsblatt (für alle): drei Reihen, malen, was der Körper kann.",
+      "Milas Geschichte vorlesen, Bilderausstellung: Das kann ich."
+     ],
+     "check": "Zeigt, welche Figur ausgedacht ist, und erzählt, was der eigene Körper kann",
+     "days": 5
+    },
+    {
+     "n": 8,
      "point": "K:turn-a-shape-into-a-picture",
      "id": "K:turn-a-shape-into-a-picture#kita-ich-bin-ich",
      "strand": "motor",
@@ -50919,7 +51808,7 @@
      "days": 5
     },
     {
-     "n": 8,
+     "n": 9,
      "point": "K:pre-writing-strokes",
      "id": "K:pre-writing-strokes#kita-ich-bin-ich",
      "strand": "motor",
@@ -53830,7 +54719,20 @@
      "strand": "math",
      "title": "Küche als Labor: unser Bildrezept",
      "objective": "Die Kinder lesen ein Bildrezept, zählen die Zutaten und finden die passende Punktekarte. Beim echten Backen messen sie mit Becher und Löffel und sehen an der Balkenwaage, was schwerer ist.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Gemeinsamer Rahmen (JFMK/KMK)",
+       "code": null,
+       "title": "Erfahrungsfeld Lebenspraxis"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Gemeinsamer Rahmen (JFMK/KMK)",
+       "code": null,
+       "title": "MINT – Mathematik, Informatik, Naturwissenschaft und Technik"
+      }
+     ],
      "paper": [
       {
        "type": "K-796",
@@ -55450,7 +56352,20 @@
      "strand": "literacy",
      "title": "Himmel und Herz: Woran ich denke, was mir kostbar ist",
      "objective": "Die Kinder schauen in den Himmel und sagen und malen, woran sie denken. Sie erzählen, was ihnen kostbar ist. Jede Antwort wird gehört: Sterne, Gott, die Oma oder ein Traum.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Gemeinsamer Rahmen (JFMK/KMK)",
+       "code": null,
+       "title": "Ästhetische Bildung"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Gemeinsamer Rahmen (JFMK/KMK)",
+       "code": null,
+       "title": "Personale und sozial-emotionale Entwicklung, Werteorientierung und Religiösität, kultursensitive Kompetenzen"
+      }
+     ],
      "paper": [
       {
        "type": "K-795",
@@ -61067,6 +61982,7 @@
       "Hand und Fuß: Welcher Schatten passt?",
       "Meine fünf Sinne",
       "Mein Körper: Kopf, Arme, Beine",
+      "Echte Körper, gemalte Körper",
       "Was könnte das sein? Aus einer Form wird ein Bild",
       "Schwungübungen: Kreise, Quadrate und Dreiecke"
      ],
@@ -61713,7 +62629,8 @@
       "Oben, Mitte, unten",
       "Innen und außen",
       "Links und rechts",
-      "Suchen und Einkreisen, Formenjagd"
+      "Suchen und Einkreisen, Formenjagd",
+      "Meine Schatzkarte für dich"
      ],
      "standards": []
     },
@@ -63261,7 +64178,7 @@
    "title": "Deutsch Klasse 2: Stoffverteilungsplan zur Auswahl",
    "metaTitle": "Stoffverteilungsplan Deutsch Klasse 2 (13 Einheiten)",
    "metaDescription": "13 Einheiten Deutsch Klasse 2 in Unterrichtsreihenfolge, mehr, als ein Schuljahr fasst: Wähl aus, was der Lehrplan deines Bundeslandes verlangt.",
-   "weeks": 57,
+   "weeks": 58,
    "framework": null,
    "units": [
     {
@@ -63413,9 +64330,9 @@
      "id": "de2-buecher-und-maerchen",
      "slug": "buecher-buecherei-und-maerchen-klasse-2",
      "title": "Bücher, Bücherei und Märchen",
-     "weeks": 5,
+     "weeks": 6,
      "from": 32,
-     "to": 36,
+     "to": 37,
      "lessons": [
       "Wir besuchen die Bücherei",
       "Bücher aus der Klassenbücherei: Titel, Autorin und Figuren",
@@ -63428,7 +64345,8 @@
       "Standbilder bauen",
       "Ein Märchen nacherzählen",
       "Erzählkarte: Anfang, Höhepunkt, Schluss",
-      "Wie hat dir die Geschichte gefallen? Meine Meinung"
+      "Wie hat dir die Geschichte gefallen? Meine Meinung",
+      "Eine Figur: Aussehen und Eigenschaften"
      ],
      "standards": []
     },
@@ -63437,8 +64355,8 @@
      "slug": "schreibschrift-buchstaben-woerter-und-saetze-klasse-2",
      "title": "Die Schreibschrift: Buchstaben, Wörter und Sätze verbunden schreiben",
      "weeks": 3,
-     "from": 37,
-     "to": 39,
+     "from": 38,
+     "to": 40,
      "lessons": [
       "Schreibschrift: die kleinen Buchstaben",
       "Schreibschrift: die großen Buchstaben",
@@ -63455,8 +64373,8 @@
      "slug": "rechtschreibstrategien-nachdenken-und-merken-klasse-2",
      "title": "Rechtschreibstrategien: nachdenken und merken",
      "weeks": 5,
-     "from": 40,
-     "to": 44,
+     "from": 41,
+     "to": 45,
      "lessons": [
       "Verlängern: Hund oder Hunt?",
       "Ableiten: Bäume kommt von Baum",
@@ -63476,8 +64394,8 @@
      "slug": "richtig-schreiben-lang-oder-kurz-endungen-woerterbuch-klasse-2",
      "title": "Richtig schreiben: lang oder kurz, Endungen und Wörterbuch",
      "weeks": 3,
-     "from": 45,
-     "to": 47,
+     "from": 46,
+     "to": 48,
      "lessons": [
       "Lang oder kurz? Selbstlaute genau hören",
       "Wörter mit -el, -er und -en am Ende",
@@ -63494,8 +64412,8 @@
      "slug": "erzaehlen-einladen-und-briefe-schreiben-klasse-2",
      "title": "Erzählen, einladen und Briefe schreiben",
      "weeks": 5,
-     "from": 48,
-     "to": 52,
+     "from": 49,
+     "to": 53,
      "lessons": [
       "Ein Erlebnis erzählen und aufschreiben",
       "Wie eine Geschichte anfängt und endet",
@@ -63516,8 +64434,8 @@
      "slug": "gedichte-und-fluessig-lesen-klasse-2",
      "title": "Gedichte und flüssig lesen",
      "weeks": 5,
-     "from": 53,
-     "to": 57,
+     "from": 54,
+     "to": 58,
      "lessons": [
       "Ein Gedicht: Strophe, Vers und Reim",
       "Ein Gedicht auswendig lernen",
@@ -63983,9 +64901,9 @@
      "id": "su1-zeit-tag-jahr-frueher-heute",
      "slug": "zeit-tag-jahr-frueher-und-heute-klasse-1",
      "title": "Zeit: Tag, Jahr, früher und heute",
-     "weeks": 7,
+     "weeks": 8,
      "from": 34,
-     "to": 41,
+     "to": 42,
      "lessons": [
       "Mein Tag: morgens, mittags, abends",
       "Medien in meinem Alltag",
@@ -63995,7 +64913,8 @@
       "Spielzeug früher und heute",
       "Wahr oder erfunden? Sachbuch und Märchen",
       "Spuren auf einer alten Postkarte",
-      "Frag einen älteren Menschen: ein Interview"
+      "Frag einen älteren Menschen: ein Interview",
+      "Wetter im Jahreslauf"
      ],
      "standards": [
       "HSU1/2 1.2",
@@ -64004,6 +64923,7 @@
       "HSU1/2 4.3",
       "Kl. 1/2",
       "Kl. 1/2, LB 1",
+      "Kl. 1/2, LB 4",
       "Kl. 1/2, LB 6"
      ]
     },
@@ -64012,7 +64932,7 @@
      "slug": "tiere-um-uns-haustiere-und-bauernhof-klasse-1",
      "title": "Tiere um uns: Haustiere und Bauernhof",
      "weeks": 6,
-     "from": 41,
+     "from": 42,
      "to": 47,
      "lessons": [
       "Haustiere richtig pflegen",
@@ -64039,7 +64959,7 @@
    "title": "Sachunterricht Klasse 1: weitere Themen zur Auswahl",
    "metaTitle": "Sachunterricht Klasse 1: weitere Themen (8 Einheiten)",
    "metaDescription": "8 weitere Einheiten Sachunterricht Klasse 1 zu den Lehrplänen von Bayern, NRW und Sachsen: Wähl aus, was der Lehrplan deines Landes verlangt.",
-   "weeks": 38,
+   "weeks": 39,
    "framework": "LehrplanPLUS",
    "choice": true,
    "units": [
@@ -64095,15 +65015,16 @@
      "id": "de1-su-hoeren-und-schall",
      "slug": "hoeren-und-schall-sachunterricht-klasse-1",
      "title": "Hören und Schall",
-     "weeks": 4,
+     "weeks": 5,
      "from": 13,
-     "to": 17,
+     "to": 18,
      "lessons": [
       "Sicher forschen mit Schall: unsere Forscherregeln",
       "Schall-Stationen: Was zittert?",
       "Schall bringt Dinge in Bewegung",
       "Versuche mit dem Bechertelefon",
-      "Laute und leise Töne"
+      "Laute und leise Töne",
+      "Töne aus Luft: blasen, pfeifen, quietschen"
      ],
      "standards": [
       "HSU1/2 2.1",
@@ -64116,8 +65037,8 @@
      "slug": "licht-schatten-spiegel-sachunterricht-klasse-1",
      "title": "Licht, Schatten und Spiegel",
      "weeks": 4,
-     "from": 17,
-     "to": 21,
+     "from": 18,
+     "to": 22,
      "lessons": [
       "Guckkasten: Kann ich es sehen?",
       "Spiegel lenken das Licht um",
@@ -64136,7 +65057,7 @@
      "title": "Winterzeit: Advent, Vögel, Spuren und Wetter",
      "weeks": 4,
      "from": 22,
-     "to": 25,
+     "to": 26,
      "lessons": [
       "Advent, Nikolaus und Weihnachten",
       "Vögel am Futterhaus",
@@ -64157,8 +65078,8 @@
      "slug": "sonne-mond-und-sterne-sachunterricht-klasse-1",
      "title": "Sonne, Mond und Sterne",
      "weeks": 4,
-     "from": 25,
-     "to": 29,
+     "from": 26,
+     "to": 30,
      "lessons": [
       "Sonne, Erde und Mond",
       "Himmel am Tag und in der Nacht",
@@ -64176,7 +65097,7 @@
      "title": "Stoffe untersuchen: Boden, Steine, Wasser",
      "weeks": 4,
      "from": 30,
-     "to": 33,
+     "to": 34,
      "lessons": [
       "Sortieren nach Form, Farbe, Oberfläche, Größe und Gewicht",
       "Boden-Detektive",
@@ -64193,8 +65114,8 @@
      "slug": "tiere-und-pflanzen-wachsen-sachunterricht-klasse-1",
      "title": "Tiere und Pflanzen wachsen",
      "weeks": 5,
-     "from": 33,
-     "to": 38,
+     "from": 34,
+     "to": 39,
      "lessons": [
       "Huhn und Schmetterling: wie Tiere wachsen",
       "Ausschneiden und kleben: vom Samen zur Bohne, vom Laich zum Frosch",
@@ -64220,7 +65141,7 @@
    "title": "Sachunterricht Klasse 2: Stoffverteilungsplan",
    "metaTitle": "Stoffverteilungsplan Sachunterricht Klasse 2 (9 Einheiten)",
    "metaDescription": "9 Unterrichtseinheiten Sachunterricht Klasse 2 im Jahreslauf, jede mit ihren Stunden und Arbeitsblättern, dazu weitere Themen zur Auswahl.",
-   "weeks": 48,
+   "weeks": 49,
    "framework": "LehrplanPLUS",
    "units": [
     {
@@ -64305,7 +65226,8 @@
       "Berufe in unserem Ort",
       "Werkzeuge und Können im Beruf",
       "Arbeiten und Geld verdienen",
-      "Stopp, nachdenken, entscheiden: Helm und Schwimmweste"
+      "Stopp, nachdenken, entscheiden: Helm und Schwimmweste",
+      "Stolperfallen-Check: Unfallquellen beseitigen"
      ],
      "standards": [
       "HSU1/2 3.2",
@@ -64318,8 +65240,8 @@
      "slug": "licht-schatten-und-magnete-klasse-2",
      "title": "Licht, Schatten und Magnete",
      "weeks": 4,
-     "from": 24,
-     "to": 28,
+     "from": 25,
+     "to": 29,
      "lessons": [
       "Die Sonne: Licht, Wärme, Tag und Nacht",
       "Licht geht durch – oder nicht",
@@ -64338,8 +65260,8 @@
      "slug": "wiese-und-hecke-pflanzen-und-tiere-klasse-2",
      "title": "Wiese und Hecke: Pflanzen und Tiere",
      "weeks": 6,
-     "from": 28,
-     "to": 34,
+     "from": 29,
+     "to": 35,
      "lessons": [
       "Pflanzen der Wiese bestimmen",
       "Tiere in Wiese und Hecke",
@@ -64347,7 +65269,8 @@
       "Wie Pflanzen sich ausbreiten",
       "Kleintiere im Gras: mit Becherlupe und Kescher",
       "Tiere und Pflanzen zählen: Rasen und Garten",
-      "Pflanze, Schnecke, Amsel: eine Nahrungskette"
+      "Pflanze, Schnecke, Amsel: eine Nahrungskette",
+      "Angepasst: Tiere und Pflanzen in Wiese und Hecke"
      ],
      "standards": [
       "HSU1/2 3.1",
@@ -64359,8 +65282,8 @@
      "slug": "wasser-und-andere-stoffe-untersuchen-klasse-2",
      "title": "Wasser und andere Stoffe untersuchen",
      "weeks": 5,
-     "from": 34,
-     "to": 39,
+     "from": 35,
+     "to": 40,
      "lessons": [
       "Wasser ist flüssig",
       "Was löst sich in Wasser?",
@@ -64379,8 +65302,8 @@
      "slug": "achtsam-mit-der-umwelt-muell-wasser-energie-klasse-2",
      "title": "Achtsam mit der Umwelt: Müll, Wasser, Energie",
      "weeks": 4,
-     "from": 39,
-     "to": 43,
+     "from": 40,
+     "to": 44,
      "lessons": [
       "Müll trennen: Welche Tonne?",
       "Müll vermeiden und wiederverwenden",
@@ -64399,8 +65322,8 @@
      "slug": "werkzeuge-tuerme-und-fahrzeuge-klasse-2",
      "title": "Werkzeuge, Türme und Fahrzeuge",
      "weeks": 5,
-     "from": 43,
-     "to": 48,
+     "from": 45,
+     "to": 49,
      "lessons": [
       "Werkzeuge sicher benutzen",
       "Ein Turm, der stehen bleibt",
@@ -64425,7 +65348,7 @@
    "title": "Sachunterricht Klasse 2: weitere Themen zur Auswahl",
    "metaTitle": "Sachunterricht Klasse 2: weitere Themen (11 Einheiten)",
    "metaDescription": "11 weitere Einheiten Sachunterricht Klasse 2 zu den Lehrplänen von Bayern, NRW und Sachsen: Wähl aus, was der Lehrplan deines Landes verlangt.",
-   "weeks": 51,
+   "weeks": 53,
    "framework": "LehrplanPLUS",
    "choice": true,
    "units": [
@@ -64515,7 +65438,7 @@
      "id": "de2-su-gesund-bleiben",
      "slug": "gesund-bleiben-ziele-aerzte-keime-sachunterricht-klasse-2",
      "title": "Gesund bleiben: Ziele, Ärzte und Keime",
-     "weeks": 4,
+     "weeks": 5,
      "from": 19,
      "to": 23,
      "lessons": [
@@ -64523,7 +65446,8 @@
       "Mein Gesundheitsziel und wer mir hilft",
       "Zum Kinderarzt oder zum Zahnarzt?",
       "Wie Keime sich verbreiten und wie Impfen hilft",
-      "Zeckenstich: absuchen und Bescheid sagen"
+      "Zeckenstich: absuchen und Bescheid sagen",
+      "Meine Freizeitwoche: Was mache ich am Nachmittag?"
      ],
      "standards": [
       "HSU1/2 2.1",
@@ -64536,8 +65460,8 @@
      "slug": "was-in-unserem-essen-steckt-sachunterricht-klasse-2",
      "title": "Was in unserem Essen steckt",
      "weeks": 4,
-     "from": 23,
-     "to": 26,
+     "from": 24,
+     "to": 27,
      "lessons": [
       "Vitamine und Mineralstoffe im Essen",
       "Wie groß ist eine Portion? Die Hand als Maß",
@@ -64553,9 +65477,9 @@
      "id": "de2-su-frueher-heute-morgen",
      "slug": "frueher-heute-morgen-sachunterricht-klasse-2",
      "title": "Früher, heute, morgen",
-     "weeks": 6,
+     "weeks": 8,
      "from": 27,
-     "to": 33,
+     "to": 35,
      "lessons": [
       "Früher, heute und morgen",
       "Eine Zeitleiste lesen und anlegen",
@@ -64564,13 +65488,16 @@
       "Warum ist der Ort gewachsen?",
       "Technik früher und heute",
       "Der Rattenfänger von Hameln: eine Sage",
-      "Feiertage in Deutschland: wann und warum"
+      "Feiertage in Deutschland: wann und warum",
+      "Denkmal, Fest und Jubiläum: Warum kommen Besucher?",
+      "Mein Schulerinnerungsbuch"
      ],
      "standards": [
       "HSU1/2 4.1",
       "HSU1/2 4.2",
       "HSU1/2 4.3",
-      "Kl. 1/2, LB 5"
+      "Kl. 1/2, LB 5",
+      "Kl. 1/2, LB 6"
      ]
     },
     {
@@ -64578,8 +65505,8 @@
      "slug": "materialien-pruefen-und-nutzen-sachunterricht-klasse-2",
      "title": "Materialien prüfen und nutzen",
      "weeks": 4,
-     "from": 33,
-     "to": 37,
+     "from": 35,
+     "to": 39,
      "lessons": [
       "Aus welchem Material? Was passt nicht dazu?",
       "Materialien sicher testen",
@@ -64597,8 +65524,8 @@
      "slug": "schwimmen-und-sinken-sachunterricht-klasse-2",
      "title": "Schwimmen und Sinken",
      "weeks": 4,
-     "from": 37,
-     "to": 41,
+     "from": 39,
+     "to": 43,
      "lessons": [
       "Schwimmt es oder sinkt es? Vermuten und prüfen",
       "Schwer oder leicht? Schwimmen und Sinken an der Balkenwaage",
@@ -64616,8 +65543,8 @@
      "slug": "kaufen-verkaufen-sparen-sachunterricht-klasse-2",
      "title": "Kaufen, verkaufen und entscheiden",
      "weeks": 4,
-     "from": 42,
-     "to": 46,
+     "from": 44,
+     "to": 48,
      "lessons": [
       "Waren und Dienstleistungen",
       "Wer stellt her, wer kauft?",
@@ -64634,8 +65561,8 @@
      "slug": "pflanzen-und-tiere-wachsen-sachunterricht-klasse-2",
      "title": "Pflanzen und Tiere: wachsen, blühen, sich verwandeln",
      "weeks": 5,
-     "from": 46,
-     "to": 51,
+     "from": 48,
+     "to": 53,
      "lessons": [
       "Teile der Pflanze und ihre Aufgaben",
       "Aufbau der Blüte",
@@ -64661,14 +65588,14 @@
    "title": "Sachunterricht Klasse 3: Stoffverteilungsplan",
    "metaTitle": "Stoffverteilungsplan Sachunterricht Klasse 3 (8 Einheiten)",
    "metaDescription": "8 Unterrichtseinheiten Sachunterricht Klasse 3 im Jahreslauf, jede mit ihren Stunden und Arbeitsblättern, dazu weitere Themen zur Auswahl.",
-   "weeks": 46,
+   "weeks": 50,
    "framework": "LehrplanPLUS",
    "units": [
     {
      "id": "su3-kinderrechte-mitbestimmung-medien",
      "slug": "kinderrechte-mitbestimmung-und-medien-klasse-3",
      "title": "Kinderrechte, Mitbestimmung und Medien",
-     "weeks": 6,
+     "weeks": 7,
      "from": 1,
      "to": 7,
      "lessons": [
@@ -64679,7 +65606,8 @@
       "Gemeinsam entscheiden",
       "Die Mehrheit entscheidet: eine Abstimmung lesen",
       "Werte im Schulalltag",
-      "Gleich viel wert: Wenn jemand schlecht behandelt wird"
+      "Gleich viel wert: Wenn jemand schlecht behandelt wird",
+      "Feste und Essen: Wir recherchieren und präsentieren"
      ],
      "standards": [
       "HSU3/4 1.1",
@@ -64691,15 +65619,16 @@
      "id": "su3-der-wald",
      "slug": "der-wald-sachunterricht-klasse-3",
      "title": "Der Wald",
-     "weeks": 4,
-     "from": 7,
-     "to": 11,
+     "weeks": 5,
+     "from": 8,
+     "to": 12,
      "lessons": [
       "Die Stockwerke des Waldes",
       "Nahrungsnetz im Wald und der Mensch",
       "Lebensräume vergleichen: Wald, Wiese und Teich",
       "Vom Laich zum Frosch",
-      "Artensuche im Wald: Feldblatt mit Bildschlüssel"
+      "Artensuche im Wald: Feldblatt mit Bildschlüssel",
+      "Wiesenpflanzen bestimmen"
      ],
      "standards": [
       "HSU3/4 3.1",
@@ -64711,8 +65640,8 @@
      "slug": "vom-korn-zum-brot-getreide-und-kartoffel-klasse-3",
      "title": "Vom Korn zum Brot: Getreide und Kartoffel",
      "weeks": 6,
-     "from": 11,
-     "to": 17,
+     "from": 13,
+     "to": 19,
      "lessons": [
       "Getreidearten erkennen",
       "Vom Korn zum Brot",
@@ -64734,8 +65663,8 @@
      "slug": "wasser-fest-fluessig-gasfoermig-klasse-3",
      "title": "Wasser: fest, flüssig, gasförmig",
      "weeks": 5,
-     "from": 18,
-     "to": 23,
+     "from": 19,
+     "to": 24,
      "lessons": [
       "Eis, Wasser, Wasserdampf",
       "Der Wasserkreislauf und das Wetter",
@@ -64754,8 +65683,8 @@
      "slug": "magnete-und-elektrischer-strom-klasse-3",
      "title": "Magnete und elektrischer Strom",
      "weeks": 6,
-     "from": 23,
-     "to": 29,
+     "from": 24,
+     "to": 30,
      "lessons": [
       "Magnete: Pole und Kraft",
       "Ein Stromkreis: Leiter und Nichtleiter",
@@ -64773,9 +65702,9 @@
      "id": "su3-gesund-bleiben",
      "slug": "gesund-bleiben-sinne-erste-hilfe-grenzen-klasse-3",
      "title": "Gesund bleiben: Sinne, Erste Hilfe, Grenzen",
-     "weeks": 6,
-     "from": 29,
-     "to": 35,
+     "weeks": 8,
+     "from": 30,
+     "to": 38,
      "lessons": [
       "Das Auge",
       "Den Körper schützen: Lärm, Sonne, Drogen",
@@ -64784,7 +65713,9 @@
       "Schlafen, Bildschirm, Bewegung: mein Tag in Farben",
       "Starke Gefühle: benennen und beruhigen",
       "Kleine Verletzungen versorgen und die stabile Seitenlage",
-      "Jedes Kind hat ein Recht auf Schutz"
+      "Jedes Kind hat ein Recht auf Schutz",
+      "Freizeit in unserer Umgebung: Angebote finden",
+      "Wozu wir unsere Sinne brauchen"
      ],
      "standards": [
       "HSU3/4 2.1",
@@ -64796,9 +65727,9 @@
      "id": "su3-orientierung",
      "slug": "orientierung-himmelsrichtungen-karten-verkehr-klasse-3",
      "title": "Orientierung: Himmelsrichtungen, Karten und Verkehr",
-     "weeks": 6,
-     "from": 35,
-     "to": 41,
+     "weeks": 7,
+     "from": 38,
+     "to": 45,
      "lessons": [
       "Himmelsrichtungen und Kompass",
       "Vom Modell zur Karte: Legende und Maßstab",
@@ -64806,7 +65737,9 @@
       "Das verkehrssichere Fahrrad",
       "Gefahren im Verkehr vorausdenken",
       "Eine Gitterkarte von unserem Ort",
-      "Stadtplan, Wanderkarte, Wetterkarte: Welche Karte hilft?"
+      "Stadtplan, Wanderkarte, Wetterkarte: Welche Karte hilft?",
+      "Unser Klassenzimmer als Modell",
+      "Verkehrszeichen und Regeln für Radfahrer"
      ],
      "standards": [
       "HSU3/4 5.1",
@@ -64819,8 +65752,8 @@
      "slug": "frueher-und-heute-zeit-und-geschichte-klasse-3",
      "title": "Früher und heute: Zeit und Geschichte",
      "weeks": 5,
-     "from": 41,
-     "to": 46,
+     "from": 45,
+     "to": 50,
      "lessons": [
       "Zeitleiste: Jahr, Jahrzehnt, Jahrhundert",
       "Leben in der Steinzeit",
@@ -64846,7 +65779,7 @@
    "title": "Sachunterricht Klasse 3: weitere Themen zur Auswahl",
    "metaTitle": "Sachunterricht Klasse 3: weitere Themen (15 Einheiten)",
    "metaDescription": "15 weitere Einheiten Sachunterricht Klasse 3 zu den Lehrplänen von Bayern, NRW und Sachsen: Wähl aus, was der Lehrplan deines Landes verlangt.",
-   "weeks": 65,
+   "weeks": 70,
    "framework": "LehrplanPLUS",
    "choice": true,
    "units": [
@@ -64877,16 +65810,17 @@
      "id": "de3-su-medien-und-konsum",
      "slug": "medien-werbung-konsum-sachunterricht-klasse-3",
      "title": "Medien, Werbung und Konsum",
-     "weeks": 5,
+     "weeks": 6,
      "from": 6,
-     "to": 11,
+     "to": 12,
      "lessons": [
       "Wozu nutze ich Medien? Unterhaltung, Information, Kontakt",
       "Was beeinflusst meine Entscheidungen?",
       "Nutzen und Kosten einer Entscheidung",
       "Nachhaltig einkaufen: besser für die Umwelt",
       "Schön wie in der Werbung? Werbefotos hinterfragen",
-      "Sicher im Internet: persönliche Daten schützen"
+      "Sicher im Internet: persönliche Daten schützen",
+      "Code oder Geheimschrift? Daten schützen"
      ],
      "standards": [
       "HSU3/4 1.2",
@@ -64899,8 +65833,8 @@
      "slug": "wie-tiere-ueberleben-sachunterricht-klasse-3",
      "title": "Wie Tiere überleben",
      "weeks": 5,
-     "from": 11,
-     "to": 16,
+     "from": 12,
+     "to": 17,
      "lessons": [
       "Tarnen und Überleben",
       "Wie Tiere und Pflanzen den Winter überstehen",
@@ -64918,8 +65852,8 @@
      "slug": "menschen-und-waren-in-der-welt-sachunterricht-klasse-3",
      "title": "Menschen und Waren in der Welt",
      "weeks": 5,
-     "from": 16,
-     "to": 21,
+     "from": 17,
+     "to": 22,
      "lessons": [
       "Orte auf der Welt und wie Menschen dort leben",
       "Klimazonen der Erde: heiß, kalt, nass, trocken",
@@ -64940,8 +65874,8 @@
      "slug": "wetter-beobachten-und-vorhersagen-sachunterricht-klasse-3",
      "title": "Wetter beobachten und vorhersagen",
      "weeks": 4,
-     "from": 21,
-     "to": 25,
+     "from": 22,
+     "to": 26,
      "lessons": [
       "Unsere Wetterdaten: Tabelle und Säulendiagramm in °C",
       "Das Wetter in vier deutschen Städten",
@@ -64962,7 +65896,7 @@
      "title": "Feuer: verbrennen und löschen",
      "weeks": 4,
      "from": 26,
-     "to": 29,
+     "to": 30,
      "lessons": [
       "Was ein Feuer zum Brennen braucht: das Verbrennungsdreieck",
       "Richtig löschen: Wasser, Deckel, Decke",
@@ -64978,7 +65912,7 @@
      "slug": "kraefte-und-bewegung-sachunterricht-klasse-3",
      "title": "Kräfte und Bewegung",
      "weeks": 4,
-     "from": 29,
+     "from": 30,
      "to": 33,
      "lessons": [
       "Kräfte im Gleichgewicht oder nicht?",
@@ -64997,14 +65931,16 @@
      "id": "de3-su-bruecken-und-balance",
      "slug": "bruecken-und-balance-sachunterricht-klasse-3",
      "title": "Brücken und Balance: stabil bauen",
-     "weeks": 4,
-     "from": 33,
-     "to": 36,
+     "weeks": 5,
+     "from": 34,
+     "to": 38,
      "lessons": [
       "Balken, Bogen, Fachwerk, Hängebrücke: Brücken bauen",
       "Papier wird stabil: Knick, Zickzack, Rolle",
       "Wippe und Balkenwaage: ins Gleichgewicht bringen",
-      "Materialien verbinden: Dinge bauen"
+      "Materialien verbinden: Dinge bauen",
+      "Bauanleitung für mein Modell",
+      "Bauwerke unserer Region: Natur, Technik, Kultur"
      ],
      "standards": [
       "HSU3/4 6.2"
@@ -65014,15 +65950,18 @@
      "id": "de3-su-arbeit-und-technik",
      "slug": "arbeit-und-technik-sachunterricht-klasse-3",
      "title": "Arbeit und Technik: vom Werkzeug zur Maschine",
-     "weeks": 4,
-     "from": 37,
-     "to": 41,
+     "weeks": 6,
+     "from": 39,
+     "to": 45,
      "lessons": [
       "Einfache Maschinen: Hebel, Rad und Achse, schiefe Ebene",
       "Vom Waschbrett zur Waschmaschine",
       "Handwerk und Fabrik: Wie Kleidung entsteht",
       "Fahrradklingel und Taschenlampe: Wie funktioniert das?",
-      "Berufe für alle: Mädchen und Jungen können alles"
+      "Berufe für alle: Mädchen und Jungen können alles",
+      "Ein T-Shirt aus der Fabrik: Was braucht es?",
+      "Hebel, Fliehkraft und Zahnräder im Haushalt",
+      "Eingabe, Verarbeitung, Ausgabe: So arbeitet ein Automat"
      ],
      "standards": [
       "HSU3/4 1.1",
@@ -65034,8 +65973,8 @@
      "slug": "unser-koerper-knochen-muskeln-herz-lunge-sachunterricht-klasse-3",
      "title": "Unser Körper: Knochen, Muskeln, Herz und Lunge",
      "weeks": 4,
-     "from": 41,
-     "to": 44,
+     "from": 45,
+     "to": 48,
      "lessons": [
       "Vier Körpersysteme: Skelett, Muskeln, Blutkreislauf, Atmung",
       "Nährstoffe und Fette: Was sie im Körper tun",
@@ -65051,8 +65990,8 @@
      "slug": "unser-landkreis-und-bundesland-sachunterricht-klasse-3",
      "title": "Unser Landkreis und Deutschland",
      "weeks": 4,
-     "from": 45,
-     "to": 49,
+     "from": 49,
+     "to": 53,
      "lessons": [
       "Unser Landkreis: Städte, Flüsse und Berge auf der Karte",
       "Wo Menschen in Deutschland wohnen und warum",
@@ -65072,13 +66011,14 @@
      "slug": "unsere-gemeinde-mitreden-sachunterricht-klasse-3",
      "title": "Unsere Gemeinde: mitreden und mitgestalten",
      "weeks": 4,
-     "from": 49,
-     "to": 52,
+     "from": 53,
+     "to": 57,
      "lessons": [
       "Bürgermeister und Gemeinderat: Wer entscheidet im Ort?",
       "Ein Problem in unserer Gemeinde lösen",
       "Warum Menschen im Ort verschieden denken",
-      "Vereine und Hilfsorganisationen helfen allen"
+      "Vereine und Hilfsorganisationen helfen allen",
+      "Unser Ort im Jahr 2040: Rollenspiel Gemeinderat"
      ],
      "standards": [
       "HSU3/4 1.1",
@@ -65089,16 +66029,17 @@
      "id": "de3-su-spuren-der-vergangenheit",
      "slug": "spuren-der-vergangenheit-sachunterricht-klasse-3",
      "title": "Spuren der Vergangenheit",
-     "weeks": 5,
-     "from": 53,
-     "to": 57,
+     "weeks": 6,
+     "from": 57,
+     "to": 63,
      "lessons": [
       "Zwei Quellen, ein Ereignis: Was sagen sie?",
       "Alte Quellen: Für wen und wozu gemacht?",
       "Ursachen und Folgen in der Geschichte eines Ortes",
       "Die Geschichte eines Ortes auf einer Zeitleiste",
       "Museum und Archiv: Quellen bewahren",
-      "Ritter im Film: Wie war es wirklich?"
+      "Ritter im Film: Wie war es wirklich?",
+      "Woran erinnert unser Ort? Denkmal, Tafel, Straßenname"
      ],
      "standards": [
       "HSU3/4 4.1",
@@ -65111,8 +66052,8 @@
      "slug": "sonne-erde-mond-planeten-sachunterricht-klasse-3",
      "title": "Sonne, Erde, Mond und Planeten",
      "weeks": 4,
-     "from": 58,
-     "to": 61,
+     "from": 63,
+     "to": 66,
      "lessons": [
       "Die Planeten: Reihenfolge, Riesen und Gesteinsplaneten",
       "Modelle von Sonne, Erde und Mond",
@@ -65129,8 +66070,8 @@
      "slug": "lebensraum-teich-und-bach-sachunterricht-klasse-3",
      "title": "Lebensraum Teich und Bach",
      "weeks": 4,
-     "from": 61,
-     "to": 65,
+     "from": 67,
+     "to": 70,
      "lessons": [
       "Forscherblatt: Lebensraum Teich",
       "Wasser- und Sumpfpflanzen im Teich",

@@ -28,8 +28,8 @@ Prepared work in lcs-stage-d/stage-f: cb-en.md, checks-en, curr-en, readers-en, 
 | Content type | Measured | |
 |---|---|---|
 | Units (live, by subject) | math 36, literacy 51, sachunterricht 75, thinking 4, theme 36 | ✅ |
-| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 202 of 203 units, 1433 of 1327 lessons | ✅ |
-| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 1456 of 1657 objectives taught or ruled out in 14 frameworks | ❌ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 202 of 203 units, 1458 of 1327 lessons | ✅ |
+| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 1657 of 1657 objectives taught or ruled out in 14 frameworks | ✅ |
 | Unit checks (live units with a check; preschool themes: observation checklist) | 166 of 166 | ✅ |
 | Checks of the year | math 12, literacy 12, sachunterricht 9 | ✅ |
 | Placement checks | 9 | ✅ |

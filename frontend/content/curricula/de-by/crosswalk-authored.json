@@ -8827,8 +8827,14 @@
   },
   "2:describe-a-character": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-09 for the Swedish literacy year design (Stage F-3, batch SV-2b); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+   "why": "The point was added on 2026-12-09 for the Swedish literacy year design (Stage F-3, batch SV-2b); no unit of this language teaches it yet. Read it again when one does. D1/2.2.4.4: taught by 'Eine Figur: Aussehen und Eigenschaften': Die Kinder beschreiben eine Figur aus einer Geschichte nach Aussehen und Eigenschaften und belegen eine Eigenschaft mit einem Satz aus dem Text.",
+   "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit",
+   "rows": [
+    {
+     "id": "D1/2.2.4.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:plan-story-map": {
    "none": "not yet read against this curriculum",
@@ -13413,6 +13419,175 @@
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
    "review": "de-c4 2026-12-17"
+  },
+  "K:treasure-map-for-a-friend": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-g6 2026-12-21"
+  },
+  "1:sounds-from-moving-air": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-g6 2026-12-21"
+  },
+  "1:weather-through-the-seasons": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-g6 2026-12-21"
+  },
+  "2:my-free-time-week": {
+   "rows": [
+    {
+     "id": "HSU1/2.2.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "'Meine Freizeitwoche: Was mache ich am Nachmittag?': Die Kinder ordnen Freizeitbeschäftigungen, werten eine Freizeitwoche in einer Tabelle aus und planen eine abwechslungsreichere eigene Woche. HSU1/2.2.2.4: taught by this lesson.",
+   "review": "de-g6 2026-12-21"
+  },
+  "2:meadow-and-hedge-adaptations": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "'Angepasst: Tiere und Pflanzen in Wiese und Hecke': Die Kinder beschreiben, wie heimische Tiere und Pflanzen von Wiese und Hecke mit ihren Körpermerkmalen an ihren Lebensraum angepasst sind. HSU1/2.3.1.3: taught by this lesson.",
+   "review": "de-g6 2026-12-21"
+  },
+  "2:history-brings-visitors": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.i3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "'Denkmal, Fest und Jubiläum: Warum kommen Besucher?': Die Kinder unterscheiden Baudenkmäler, historische Feste und Ausstellungen und erklären, warum sie Besucher in den Ort bringen. HSU1/2.4.1.i3: taught by this lesson.",
+   "review": "de-g6 2026-12-21"
+  },
+  "2:my-school-memory-book": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-g6 2026-12-21"
+  },
+  "2:remove-accident-sources": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-g6 2026-12-21"
+  },
+  "3:active-leisure-nearby": {
+   "rows": [
+    {
+     "id": "HSU3/4.2.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "'Freizeit in unserer Umgebung: Angebote finden': Die Kinder lernen Freizeitangebote ihrer Umgebung kennen, lesen einen Angebotsplan aus und planen, eines auszuprobieren. HSU3/4.2.2.4: taught by this lesson.",
+   "review": "de-g6 2026-12-21"
+  },
+  "3:what-our-senses-do": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-g6 2026-12-21"
+  },
+  "3:what-our-place-remembers": {
+   "rows": [
+    {
+     "id": "HSU3/4.4.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "'Woran erinnert unser Ort? Denkmal, Tafel, Straßenname': Die Kinder lernen Formen der Erinnerung in ihrer Region kennen (Denkmal, Gedenktafel, Stolperstein, Straßenname) und sprechen über ihre Bedeutung. HSU3/4.4.3.2: taught by this lesson.",
+   "review": "de-g6 2026-12-21"
+  },
+  "3:mass-production-and-resources": {
+   "rows": [
+    {
+     "id": "HSU3/4.6.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "'Ein T-Shirt aus der Fabrik: Was braucht es?': Die Kinder verfolgen den Weg eines T-Shirts aus der Massenproduktion, erkennen den Verbrauch von Wasser, Energie und Rohstoffen und bewerten, was der Umwelt hilft. HSU3/4.6.1.4: taught by this lesson.",
+   "review": "de-g6 2026-12-21"
+  },
+  "3:levers-spin-and-gears": {
+   "rows": [
+    {
+     "id": "HSU3/4.6.1.i1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "'Hebel, Fliehkraft und Zahnräder im Haushalt': Die Kinder erkennen Hebel, Fliehkraft und Zahnradgetriebe in Haushaltsgeräten und erklären, wie sie die Arbeit erleichtern. HSU3/4.6.1.i1: taught by this lesson.",
+   "review": "de-g6 2026-12-21"
+  },
+  "3:input-processing-output": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-g6 2026-12-21"
+  },
+  "3:write-building-instructions": {
+   "rows": [
+    {
+     "id": "HSU3/4.6.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "'Bauanleitung für mein Modell': Die Kinder ordnen Bauschritte, prüfen eine Bauanleitung auf Lücken und zeichnen und beschreiben ihr eigenes Modell so, dass ein anderes Kind es nachbauen kann. HSU3/4.6.2.2: taught by this lesson.",
+   "review": "de-g6 2026-12-21"
+  },
+  "3:landmarks-nature-and-technique": {
+   "rows": [
+    {
+     "id": "HSU3/4.6.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.6.2.i3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "'Bauwerke unserer Region: Natur, Technik, Kultur': Die Kinder erklären an Beispielen, wie Lage und Baustoffe der Region, Bautechnik und Bedeutung bekannter Brücken, Burgen und Kirchen zusammenhängen. HSU3/4.6.2.4, HSU3/4.6.2.i3: taught by this lesson.",
+   "review": "de-g6 2026-12-21"
+  },
+  "3:code-or-encryption": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-g6 2026-12-21"
+  },
+  "3:research-customs-and-food": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-g6 2026-12-21"
+  },
+  "3:model-and-reality": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-g6 2026-12-21"
+  },
+  "3:cycling-signs-and-rules": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-g6 2026-12-21"
+  },
+  "3:program-a-sequence": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-g6 2026-12-21"
+  },
+  "3:community-role-play": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-g6 2026-12-21"
+  },
+  "3:identify-meadow-plants": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-g6 2026-12-21"
+  },
+  "P:real-and-made-up-bodies": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-g6 2026-12-21"
   }
  }
 }

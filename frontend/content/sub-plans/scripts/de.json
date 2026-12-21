@@ -2300,7 +2300,14 @@
   "2:healthy-habits-why": {
    "say": "„Wir können unseren Körper schützen: vor Lärm, vor zu viel Sonne und vor Rauch. Kreuzt an, ob etwas euch schützt oder schadet. Kreuzt dann an, ob die Sätze stimmen, und was das Schild bedeutet.“",
    "first": "Lesen Sie die ersten zwei Zeilen gemeinsam und lassen Sie die Kinder begründen: Warum schützt das, warum schadet das? Erklären Sie ruhig und sachlich: Rauch und Nikotin schaden dem Körper, auch dem von Menschen, die daneben sitzen.",
-   "stuck": "Das Kind stellt sich vor, es würde das jeden Tag tun: Hätte es danach Kopfweh, einen Sonnenbrand oder Ohrenschmerzen? Dann schadet es. Bei den Sätzen hilft es, sie langsam zweimal zu lesen."
+   "stuck": "Das Kind stellt sich vor, es würde das jeden Tag tun: Hätte es danach Kopfweh, einen Sonnenbrand oder Ohrenschmerzen? Dann schadet es. Bei den Sätzen hilft es, sie langsam zweimal zu lesen.",
+   "byType": {
+    "G2-379@w": {
+     "say": "„Wir tun jeden Tag Dinge, die uns gesund halten. Lest jede Gewohnheit und verbindet sie mit dem Satz, der sagt, warum wir das tun.“",
+     "first": "Fragen Sie die Kinder: „Was macht ihr jeden Tag, damit ihr gesund bleibt?“ Sammeln Sie zwei oder drei Antworten und fragen Sie bei jeder: „Warum machen wir das?“ Lesen Sie dann die Sätze auf dem Blatt vor und verbinden Sie die erste Gewohnheit gemeinsam.",
+     "stuck": "Das Kind liest die Gewohnheit und fragt sich: „Was tut mir das Gute? Was würde passieren, wenn ich das nie mache?“ Dann sucht es den Satz, der genau dazu passt. Jeden verbundenen Satz hakt es ab; so bleiben am Ende immer weniger Sätze übrig."
+    }
+   }
   },
   "K:healthy-food": {
    "say": "„Auf diesem Blatt sortiert ihr Lebensmittel danach, ob man sie oft oder lieber selten isst. Es gibt zwei Gruppen: Gesund und Ungesund. Schaut jedes Bild genau an und zieht eine Linie zu der Gruppe, zu der es gehört.“",
@@ -3195,6 +3202,11 @@
    "say": "„Baut die Wörter aus ver- oder vor- und dem Verb und schreibt sie auf. Wo Sätze mit einer Lücke stehen, lest ihr jeden Satz und setzt ver oder vor ein.“",
    "first": "Schreiben Sie „ver + packen“ und „vor + lesen“ an die Tafel und setzen Sie die beiden Wörter gemeinsam zusammen: verpacken, vorlesen. Zeigen Sie: ver- und vor- schreibt man immer mit v. Dann löst jedes Kind die erste Aufgabe des Blattes allein.",
    "stuck": "Das Kind setzt beide Bausteine ein und spricht beide Wörter laut, zum Beispiel „verpacken, vorpacken“. Fragen Sie: „Welches Wort passt zum Sinn des Satzes?“ Oft gibt es beide Wörter, aber sie bedeuten etwas anderes (vorlesen: jemandem laut lesen; sich verlesen: falsch lesen). Ist es unsicher, sieht es im Wörterbuch nach, was das Wort bedeutet."
+  },
+  "3:energy-all-around": {
+   "say": "„Energie begegnet uns überall: Licht lässt uns sehen, Schall hören wir, wenn etwas schwingt, Wärme macht Dinge warm, und alles, was sich bewegt, hat Bewegungsenergie. Lest jede Karte und kreist die Energieform ein. Wo Fragen auf dem Blatt stehen, kreuzt ihr die beste Antwort an.“",
+   "first": "Schreiben Sie die vier Wörter Licht, Schall, Wärme und Bewegung an die Tafel. Zeigen Sie im Raum auf die Deckenlampe, klopfen Sie leise auf den Tisch, zeigen Sie auf die Heizung und rollen Sie einen Stift über den Tisch; die Kinder nennen jedes Mal das passende Wort. Lesen Sie den Kasten oben auf dem Blatt vor, falls es einen gibt, und lösen Sie die erste Karte gemeinsam.",
+   "stuck": "Das Kind fragt bei jeder Karte: „Sehe ich etwas, höre ich etwas, wird etwas warm, oder bewegt sich etwas?“ Passen zwei Wörter, nimmt es das, worum es auf der Karte vor allem geht; fragt eine Frage nach zwei Energieformen, kreuzt es die Antwort mit beiden an. Beim Schreiben geht es in Gedanken durch sein Zuhause und schreibt zwei Dinge mit ihrer Energieform auf."
   }
  }
 }

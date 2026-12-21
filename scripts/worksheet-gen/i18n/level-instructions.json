@@ -25940,5 +25940,355 @@
       "en": "Find the perpendicular, count right angles and draw a rectangle with the set square.",
       "de": "Finde die Senkrechte, zähle rechte Winkel und zeichne mit dem Geodreieck ein Rechteck."
     }
+  },
+  "K-183": {
+    "1": {
+      "en": "With which map does your friend find the treasure? Tick it. Draw a cross in the plan and your treasure.",
+      "de": "Mit welcher Karte findet dein Freund den Schatz? Kreuze an. Male ein Kreuz in den Plan und deinen Schatz."
+    },
+    "2": {
+      "en": "Tick the map your friend can find the treasure with and the thing with the treasure. Draw your plan.",
+      "de": "Kreuze die Karte an, mit der dein Freund den Schatz findet, und das Ding mit dem Schatz. Male deinen Plan."
+    },
+    "3": {
+      "en": "Tick the good map and what is missing on the map. Draw your treasure map and test it with a friend.",
+      "de": "Kreuze die gute Karte an und was auf der Karte fehlt. Male deine Schatzkarte und teste sie mit einem Freund."
+    }
+  },
+  "K-184": {
+    "1": {
+      "en": "Which figure is not a real person? Tick it. Draw yourself as you are.",
+      "de": "Welche Figur ist kein echter Mensch? Kreuze an. Male dich, so wie du bist."
+    },
+    "2": {
+      "en": "Which figure is not a real person? Tick it. Draw what your body is good at.",
+      "de": "Welche Figur ist kein echter Mensch? Kreuze an. Male, was dein Körper gut kann."
+    },
+    "3": {
+      "en": "Tick the figures that are not real people. Listen to the story and draw what you like about yourself.",
+      "de": "Kreuze die Figuren an, die keine echten Menschen sind. Hör die Geschichte und male, was du an dir magst."
+    }
+  },
+  "G1-161": {
+    "1": {
+      "en": "Tick how the sound is made. Try with the bottles and tick.",
+      "de": "Kreuze an, wie der Ton entsteht. Probiere mit den Flaschen und kreuze an."
+    },
+    "2": {
+      "en": "Tick how the sound is made. Try with bottles and straws and tick.",
+      "de": "Kreuze an, wie der Ton entsteht. Probiere mit Flaschen und Strohhalmen und kreuze an."
+    },
+    "3": {
+      "en": "Try with bottles and straws. Tick true or false. Draw an instrument.",
+      "de": "Probiere mit Flaschen und Strohhalmen. Kreuze richtig oder falsch an. Male ein Instrument."
+    }
+  },
+  "G1-162": {
+    "1": {
+      "en": "Tick the season. Count in the weather calendar.",
+      "de": "Kreuze die Jahreszeit an. Zähle im Wetterkalender."
+    },
+    "2": {
+      "en": "Count in the weather calendar and tick. Which thermometer fits?",
+      "de": "Zähle im Wetterkalender und kreuze an. Welches Thermometer passt?"
+    },
+    "3": {
+      "en": "Read the weather calendar, tick and compare two seasons. Draw the weather of your favourite season.",
+      "de": "Lies den Wetterkalender, kreuze an und vergleiche zwei Jahreszeiten. Male das Wetter deiner Lieblingsjahreszeit."
+    }
+  },
+  "G2-412": {
+    "1": {
+      "en": "Read the story. Tick: looks or trait?",
+      "de": "Lies die Geschichte. Kreuze an: Aussehen oder Eigenschaft?"
+    },
+    "2": {
+      "en": "Read the story. Tick looks or trait and the sentence that shows it.",
+      "de": "Lies die Geschichte. Kreuze Aussehen oder Eigenschaft an und den Satz, der es zeigt."
+    },
+    "3": {
+      "en": "Read, tick and write a profile of a character from your book or children’s series.",
+      "de": "Lies, kreuze an und schreibe einen Steckbrief zu einer Figur aus deinem Buch oder deiner Kinderserie."
+    }
+  },
+  "G2-413": {
+    "1": {
+      "en": "Tick what kind of free time it is. Count in the table.",
+      "de": "Kreuze an, was für eine Freizeit das ist. Zähle in der Tabelle."
+    },
+    "2": {
+      "en": "Count in the table. Read the table and tick.",
+      "de": "Zähle in der Tabelle. Lies die Tabelle und kreuze an."
+    },
+    "3": {
+      "en": "Read the table and tick. Write about your week.",
+      "de": "Lies die Tabelle und kreuze an. Schreibe über deine Woche."
+    }
+  },
+  "G2-414": {
+    "1": {
+      "en": "Connect each animal and plant with what helps it. Draw an animal.",
+      "de": "Verbinde jedes Tier und jede Pflanze mit dem, was ihm hilft. Male ein Tier."
+    },
+    "2": {
+      "en": "Connect. Then tick what the feature helps with.",
+      "de": "Verbinde. Kreuze dann an, wozu das Merkmal hilft."
+    },
+    "3": {
+      "en": "Tick what the feature helps with. Write about one animal or plant.",
+      "de": "Kreuze an, wozu das Merkmal hilft. Schreibe zu einem Tier oder einer Pflanze."
+    }
+  },
+  "G2-415": {
+    "1": {
+      "en": "Tick what it is. Tick true or false.",
+      "de": "Kreuze an, was das ist. Kreuze richtig oder falsch an."
+    },
+    "2": {
+      "en": "Tick what it is. Tick why visitors come.",
+      "de": "Kreuze an, was das ist. Kreuze an, warum Besucher kommen."
+    },
+    "3": {
+      "en": "Tick what it is, and true or false. Write about a monument, festival or anniversary of your town.",
+      "de": "Kreuze an, was das ist, und richtig oder falsch. Schreibe über ein Denkmal, ein Fest oder ein Jubiläum deines Ortes."
+    }
+  },
+  "G2-416": {
+    "1": {
+      "en": "Connect each hazard with what you do. Tick all accident sources.",
+      "de": "Verbinde jede Stolperfalle mit dem, was du tust. Kreuze alle Unfallquellen an."
+    },
+    "2": {
+      "en": "Connect. Tick who removes the accident source.",
+      "de": "Verbinde. Kreuze an, wer die Unfallquelle beseitigt."
+    },
+    "3": {
+      "en": "Tick the accident sources and who removes them. Do the check at home.",
+      "de": "Kreuze die Unfallquellen an und wer sie beseitigt. Mache den Check zu Hause."
+    }
+  },
+  "G2-417": {
+    "1": {
+      "en": "Number the memories by date. Tick. Draw your first school day.",
+      "de": "Nummeriere die Erinnerungen nach dem Datum. Kreuze an. Male deinen ersten Schultag."
+    },
+    "2": {
+      "en": "Number by date, colour stars for the highlights and write about an animal or a plant.",
+      "de": "Nummeriere nach dem Datum, male Sterne für die Höhepunkte und schreibe über ein Tier oder eine Pflanze."
+    },
+    "3": {
+      "en": "Number by date. Colour stars for the highlights, write what was best and draw a memory.",
+      "de": "Nummeriere nach dem Datum. Male Sterne für die Höhepunkte, schreibe, was am schönsten war, und male eine Erinnerung."
+    }
+  },
+  "G3-200": {
+    "1": {
+      "en": "Connect each offer with what you do there. Read the table and tick.",
+      "de": "Verbinde jedes Angebot mit dem, was du dort machst. Lies die Tabelle und kreuze an."
+    },
+    "2": {
+      "en": "Read the table of offers and tick.",
+      "de": "Lies die Tabelle mit den Angeboten und kreuze an."
+    },
+    "3": {
+      "en": "Read the table and tick. Plan which offer you will try.",
+      "de": "Lies die Tabelle und kreuze an. Plane, welches Angebot du ausprobierst."
+    }
+  },
+  "G3-201": {
+    "1": {
+      "en": "Connect each kind of memory with its description. Tick what the street name remembers.",
+      "de": "Verbinde jede Form der Erinnerung mit ihrer Beschreibung. Kreuze an, woran der Straßenname erinnert."
+    },
+    "2": {
+      "en": "Connect, tick what the name remembers, and true or false.",
+      "de": "Verbinde, kreuze an, woran der Name erinnert, und richtig oder falsch."
+    },
+    "3": {
+      "en": "Tick. Write what a monument, plaque or name in your town remembers.",
+      "de": "Kreuze an. Schreibe, woran ein Denkmal, eine Tafel oder ein Name in deinem Ort erinnert."
+    }
+  },
+  "G3-202": {
+    "1": {
+      "en": "Number the path of the T-shirt. Connect each step with what it uses.",
+      "de": "Nummeriere den Weg des T-Shirts. Verbinde jeden Schritt mit dem, was er braucht."
+    },
+    "2": {
+      "en": "Number the path of the T-shirt and tick what helps the environment.",
+      "de": "Nummeriere den Weg des T-Shirts und kreuze an, was der Umwelt hilft."
+    },
+    "3": {
+      "en": "Connect and tick what helps the environment. Judge a 3-euro T-shirt.",
+      "de": "Verbinde und kreuze an, was der Umwelt hilft. Bewerte ein T-Shirt für 3 Euro."
+    }
+  },
+  "G3-203": {
+    "1": {
+      "en": "Tick which principle is in the device. Tick where the lever is easy.",
+      "de": "Kreuze an, welches Prinzip im Gerät steckt. Kreuze an, wo der Hebel leicht geht."
+    },
+    "2": {
+      "en": "Tick which principle is in the device. Read the teeth of the gears and tick.",
+      "de": "Kreuze an, welches Prinzip im Gerät steckt. Lies die Zähne der Zahnräder ab und kreuze an."
+    },
+    "3": {
+      "en": "Read the teeth of the gears and tick. Tick why the device works this way. Write about a device.",
+      "de": "Lies die Zähne der Zahnräder ab und kreuze an. Kreuze an, warum das Gerät so funktioniert. Schreibe über ein Gerät."
+    }
+  },
+  "G3-204": {
+    "1": {
+      "en": "Number the steps of the instructions. Tick what good instructions have.",
+      "de": "Nummeriere die Schritte der Bauanleitung. Kreuze an, was eine gute Anleitung hat."
+    },
+    "2": {
+      "en": "Read the instructions and tick which step is missing. Draw your model and label it.",
+      "de": "Lies die Anleitung und kreuze an, welcher Schritt fehlt. Zeichne dein Modell und beschrifte es."
+    },
+    "3": {
+      "en": "Read the instructions and tick which step is missing. Write the building instructions for your own model.",
+      "de": "Lies die Anleitung und kreuze an, welcher Schritt fehlt. Schreibe die Bauanleitung für dein eigenes Modell."
+    }
+  },
+  "G3-205": {
+    "1": {
+      "en": "Connect each place with the building that fits. Tick.",
+      "de": "Verbinde jede Lage mit dem passenden Bauwerk. Kreuze an."
+    },
+    "2": {
+      "en": "Connect and tick what you know about the buildings.",
+      "de": "Verbinde und kreuze an, was du über die Bauwerke weißt."
+    },
+    "3": {
+      "en": "Tick. Write about an important building of your region.",
+      "de": "Kreuze an. Schreibe über ein bedeutendes Bauwerk deiner Region."
+    }
+  },
+  "G3-206": {
+    "1": {
+      "en": "Tick: coding or encryption? Read the word with the number code.",
+      "de": "Kreuze an: Codierung oder Verschlüsselung? Lies das Wort mit der Zahlenschrift."
+    },
+    "2": {
+      "en": "Tick. Decrypt with the secret key. Tick how you protect your data.",
+      "de": "Kreuze an. Entschlüssele mit dem geheimen Schlüssel. Kreuze an, wie du deine Daten schützt."
+    },
+    "3": {
+      "en": "Encrypt and decrypt with the key. Tick how you protect your data.",
+      "de": "Ver- und entschlüssele mit dem Schlüssel. Kreuze an, wie du deine Daten schützt."
+    }
+  },
+  "G3-207": {
+    "1": {
+      "en": "Read the research card and tick true or false. Number the steps of the research.",
+      "de": "Lies die Recherchekarte und kreuze richtig oder falsch an. Nummeriere die Schritte der Recherche."
+    },
+    "2": {
+      "en": "Read the research card and tick true or false. Connect each question with a good source.",
+      "de": "Lies die Recherchekarte und kreuze richtig oder falsch an. Verbinde jede Frage mit einer guten Quelle."
+    },
+    "3": {
+      "en": "Read the card and tick. Tick what belongs on a good slide. Write your research card.",
+      "de": "Lies die Karte und kreuze an. Kreuze an, was auf eine gute Folie gehört. Schreibe deine Recherchekarte."
+    }
+  },
+  "G3-208": {
+    "1": {
+      "en": "Connect model, plan and photo with what they show. Tick true or false.",
+      "de": "Verbinde Modell, Plan und Foto mit dem, was sie zeigen. Kreuze richtig oder falsch an."
+    },
+    "2": {
+      "en": "Tick true or false. Work out the sizes for the model.",
+      "de": "Kreuze richtig oder falsch an. Rechne die Maße für das Modell."
+    },
+    "3": {
+      "en": "Work out the sizes for the model. Write what you leave out and why.",
+      "de": "Rechne die Maße für das Modell. Schreibe, was du weglässt und warum."
+    }
+  },
+  "G3-209": {
+    "1": {
+      "en": "Tick: input, processing or output? Work out what the machine gives out.",
+      "de": "Kreuze an: Eingabe, Verarbeitung oder Ausgabe? Rechne, was der Automat ausgibt."
+    },
+    "2": {
+      "en": "Tick and work out what the drinks machine gives out.",
+      "de": "Kreuze an und rechne, was der Getränkeautomat ausgibt."
+    },
+    "3": {
+      "en": "Work out what the machine gives out. Describe a device with input, processing and output.",
+      "de": "Rechne, was der Automat ausgibt. Beschreibe ein Gerät mit Eingabe, Verarbeitung und Ausgabe."
+    }
+  },
+  "G3-210": {
+    "1": {
+      "en": "Follow the program. Tick where the robot arrives.",
+      "de": "Folge dem Programm. Kreuze an, wo der Roboter ankommt."
+    },
+    "2": {
+      "en": "Follow the programs. Tick where the robot arrives and which program leads to the star.",
+      "de": "Folge den Programmen. Kreuze an, wo der Roboter ankommt und welches Programm zum Stern führt."
+    },
+    "3": {
+      "en": "Find the wrong command. Draw your own program to the ball.",
+      "de": "Finde den falschen Befehl. Male ein eigenes Programm zum Ball."
+    }
+  },
+  "G3-211": {
+    "1": {
+      "en": "Number the order of the meeting. Connect each role with its wish.",
+      "de": "Nummeriere den Ablauf der Sitzung. Verbinde jede Rolle mit ihrem Wunsch."
+    },
+    "2": {
+      "en": "Tick the reasons for and against. Read the vote.",
+      "de": "Kreuze die Gründe dafür und dagegen an. Lies die Abstimmung."
+    },
+    "3": {
+      "en": "Count the vote. Prepare your role and write how it went.",
+      "de": "Werte die Abstimmung aus. Bereite deine Rolle vor und schreibe, wie es war."
+    }
+  },
+  "G3-212": {
+    "1": {
+      "en": "Connect each situation with the sense organ. Tick what the sense helps with.",
+      "de": "Verbinde jede Lage mit dem Sinnesorgan. Kreuze an, wozu der Sinn hilft."
+    },
+    "2": {
+      "en": "Tick what the sense helps with and what helps when a sense is missing.",
+      "de": "Kreuze an, wozu der Sinn hilft und was hilft, wenn ein Sinn fehlt."
+    },
+    "3": {
+      "en": "Tick what helps when a sense is missing. Write which sense matters most to you.",
+      "de": "Kreuze an, was hilft, wenn ein Sinn fehlt. Schreibe, welcher Sinn dir am wichtigsten ist."
+    }
+  },
+  "G3-213": {
+    "1": {
+      "en": "Identify the plants with the key. Tick.",
+      "de": "Bestimme die Pflanzen mit dem Bestimmungsschlüssel. Kreuze an."
+    },
+    "2": {
+      "en": "Identify three plants step by step with the key and tick.",
+      "de": "Bestimme drei Pflanzen Schritt für Schritt mit dem Schlüssel und kreuze an."
+    },
+    "3": {
+      "en": "Identify the plants with the key. Write which plants you found in the meadow.",
+      "de": "Bestimme die Pflanzen mit dem Schlüssel. Schreibe, welche Pflanzen du auf der Wiese gefunden hast."
+    }
+  },
+  "G3-214": {
+    "1": {
+      "en": "Tick what the traffic sign means. Tick true or false.",
+      "de": "Kreuze an, was das Verkehrszeichen bedeutet. Kreuze richtig oder falsch an."
+    },
+    "2": {
+      "en": "Tick what the sign means and who goes first at the crossing.",
+      "de": "Kreuze an, was das Zeichen bedeutet und wer an der Kreuzung zuerst fährt."
+    },
+    "3": {
+      "en": "Tick who goes first and which rule is right. Describe a dangerous spot on your way.",
+      "de": "Kreuze an, wer zuerst fährt und welche Regel stimmt. Beschreibe eine gefährliche Stelle deines Weges."
+    }
   }
 }

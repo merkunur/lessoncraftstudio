@@ -1,6 +1,6 @@
 {
  "note": "Round 10 overlay (lib/colour-art.js, tools/colour-art.js install; livefix-1130/r10/INTEGRATION.md): the redrawn and new library drawings. `review` = where the native read passed the NEW drawing ({ lang: [role | \"*\"] }); empty = no rule is lifted and no new drawing appears. Never write a review here by hand without the read.",
- "count": 553,
+ "count": 571,
  "entries": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -10245,6 +10245,46 @@
    "review": {},
    "since": "2026-12-08"
   },
+  "sachunterricht/actionfigur": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "actionfigur@3x.webp",
+   "page": true,
+   "svgSha1": "599bc4b3ef74b93c7a1cc743058a8b06ac7696e0",
+   "render": {
+    "512": "3bc59afaf5c3d89f8639ce1562b8bae31d2f8835",
+    "3x": "7bc2306a91f3b0f47a9a09443dc2a1efbe22da0d"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.5071614583333334,
+     0.24609375,
+     0.9518229166666666,
+     0.02734375
+    ],
+    "masks": {
+     "a": "003c00003c0003ffc003ffc003ffc003ffc003ffc003ffc003ffc003ffc003ffc003ffc003ffc003ffc003ffc003ffc003ffc003ffc003ffc003ffc003ffc003ffc003ffc003ffc0",
+     "i": "00ff007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.246,
+     "t": 0.027,
+     "w": 0.507,
+     "h": 0.952,
+     "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-21"
+  },
   "sachunterricht/adventsstjarna": {
    "kind": "new",
    "vocabKey": null,
@@ -11405,6 +11445,46 @@
    "review": {},
    "since": "2026-12-10"
   },
+  "sachunterricht/comic-heldin": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "comic-heldin@3x.webp",
+   "page": true,
+   "svgSha1": "55538547c93d3d84b6252e20f0f058deb87d7667",
+   "render": {
+    "512": "53fa02ec3d4904f5a0ece225f3610f135e379169",
+    "3x": "81b165a4eba3a188c5762b574cd478a46ce2b20d"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9524739583333334,
+     0.024088541666666668,
+     0.5162760416666666,
+     0.24544270833333334
+    ],
+    "masks": {
+     "a": "000000000000000000000000000000000000001f80003fc0007fc0003fc0001f300000f83007f807ffff6ffffe07ffe007ffc067ff80020000000000000000000000000000000000",
+     "i": "000f00001f80003fc0003fc0007fc0007fc0007fc0003fc0001fb00001b80000780000f80003fc7007f807fffb0fffffeffffe07fff807ffe06fffe00fffe007ffc0e7ff00070000"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.245,
+     "w": 0.952,
+     "h": 0.516,
+     "foot": 0.412
+    }
+   },
+   "review": {},
+   "since": "2026-12-21"
+  },
   "sachunterricht/dorf": {
    "kind": "new",
    "vocabKey": null,
@@ -12284,6 +12364,86 @@
    },
    "review": {},
    "since": "2026-12-17"
+  },
+  "sachunterricht/frau-kraeftig": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "frau-kraeftig@3x.webp",
+   "page": true,
+   "svgSha1": "8b6e29650c0e2a1ad2d9ecd56221ac67ce7a6679",
+   "render": {
+    "512": "84f373a7600f9b5761987fb2ec044c0f3f1a45c5",
+    "3x": "3ed847117a29fa5a7004fc973fa40a04c4eda43e"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.4993489583333333,
+     0.2506510416666667,
+     0.9518229166666666,
+     0.02734375
+    ],
+    "masks": {
+     "a": "000000003c00007e00007e00007e00003c00007e0001ff8003ffc003ffc003ffc003ffc001ff8000ff00007e00007e00003c00003c00003c00003c00003c00003c00007e00007e00",
+     "i": "007f0003ff8003ffc003ffc001ff80007e001ffff03ffffc7ffffefffffff7ffefffffff3ffffc0ffff003ffc001ff8001ff8001ff8001e78001e78001e78001e78001e78007ffe0"
+    },
+    "ink": {
+     "l": 0.251,
+     "t": 0.027,
+     "w": 0.499,
+     "h": 0.952,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-21"
+  },
+  "sachunterricht/frau-rund": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "frau-rund@3x.webp",
+   "page": true,
+   "svgSha1": "2cba63389576bcdf4d6f8e02360081c6e70419a3",
+   "render": {
+    "512": "2c4bdc9a87ba15934edc22ed25d384c27cd21007",
+    "3x": "fb574d65585c8074ab3b7091f41a38e6ac5464fe"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.4485677083333333,
+     0.275390625,
+     0.9524739583333334,
+     0.02734375
+    ],
+    "masks": {
+     "a": "000000003c00003c00007e00007e00007e00003c00003c00007e0000ff0001ff8001ff8001ff8003ffc001ff8000ff00007e00007e00007e00003e00003c00003c00007e00007e00",
+     "i": "007e00007e0001ff8003ffc003ffc003ffc000ff0003ffc00ffff03ffffc7ffffe7ffffeffffffffffffffffff1ffff803ffc003ffc001ffc001e78001e78001e78001e7800ffff0"
+    },
+    "ink": {
+     "l": 0.275,
+     "t": 0.027,
+     "w": 0.449,
+     "h": 0.952,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-21"
   },
   "sachunterricht/frost-ruta": {
    "kind": "new",
@@ -14045,6 +14205,46 @@
    "review": {},
    "since": "2026-12-10"
   },
+  "sachunterricht/junge-brille": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "junge-brille@3x.webp",
+   "page": true,
+   "svgSha1": "8e08238d9cf0273d5e52d6f885763f470e9a0b25",
+   "render": {
+    "512": "21d0ddcf50316c8b382e18a16176b7ffad1152b4",
+    "3x": "e90f8622fd323ee483b79499833a95631994818f"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.4733072916666667,
+     0.2630208333333333,
+     0.951171875,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "00100000780000fcc000fcc000fc8000fd80007b8001ff0001fc0001fc0003fc0003fc0003fe0003fe0003fc0000fc0000fc0000780000780000780000780000780001fe0001fe00",
+     "i": "03fc000ffe071fff0f1fff0e1fff1e07fe3c03f9f83fffe07fff807fff807fff80ffff80ffff80ffff80ffff000ffe000ffe0007fc0007bc0007bc0007bc0007bc003fff807fffc0"
+    },
+    "ink": {
+     "l": 0.263,
+     "t": 0.028,
+     "w": 0.473,
+     "h": 0.951,
+     "foot": 0.454
+    }
+   },
+   "review": {},
+   "since": "2026-12-21"
+  },
   "sachunterricht/kakaopulver": {
    "kind": "new",
    "vocabKey": null,
@@ -15525,6 +15725,46 @@
    "review": {},
    "since": "2026-12-10"
   },
+  "sachunterricht/maedchen-rollstuhl": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "maedchen-rollstuhl@3x.webp",
+   "page": true,
+   "svgSha1": "348ebc086acee8d3863890cc8f8300d80af7f02d",
+   "render": {
+    "512": "a75802601ba5de21a8b4a6707dc943e0705a3d52",
+    "3x": "0c40e33e5ecc7278e21dcbd0352eb23f41e4c673"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.7610677083333334,
+     0.119140625,
+     0.9524739583333334,
+     0.02734375
+    ],
+    "masks": {
+     "a": "00400007fc000ffc001ff80007f00007e00007e00007e00007e00007f00007fe0007ff800fffc00fffc01c03c01861e01871e01863e01c03f00c07f80e07f807ff3003fe3000f030",
+     "i": "1ffc003ffc00fffc00fff8001ff0001fe0001fe0001fe0001fe0001ff8001fff001fffc03ffff07ffff07401f0e0e1f8e1e0f8e0e1f8f001fc7203fe7c83ff3e9f8e0fff1e07fc0e"
+    },
+    "ink": {
+     "l": 0.119,
+     "t": 0.028,
+     "w": 0.761,
+     "h": 0.951,
+     "foot": 0.565
+    }
+   },
+   "review": {},
+   "since": "2026-12-21"
+  },
   "sachunterricht/maehdrescher": {
    "kind": "new",
    "vocabKey": null,
@@ -15564,6 +15804,46 @@
    },
    "review": {},
    "since": "2026-12-08"
+  },
+  "sachunterricht/mann-lang": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "mann-lang@3x.webp",
+   "page": true,
+   "svgSha1": "f6e8bba2be88b07f7ad44300e3a303aa70d45b01",
+   "render": {
+    "512": "d2a07988a7cd1228c1888928e56c39faf30df579",
+    "3x": "a19af1ed048738ab2689176cd6dcc7c3036fe289"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.23958333333333334,
+     0.3802083333333333,
+     0.951171875,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "000800003c00003c00003c00003c00001800003c00007e00007e00007e00007e00007e00007e00007e00003c00003c00003c00003c00003c00003c00003c00003c00003c00003c00",
+     "i": "03ffe00ffff01ffff81ffff801ff800ffff03ffffc3ffffe7ffffe7fffffffffffffffffffffffffffef07ffe003ffc003f7c003f7c003e7c003e7c003e7c003e7c003e7c03ffffe"
+    },
+    "ink": {
+     "l": 0.38,
+     "t": 0.028,
+     "w": 0.24,
+     "h": 0.951,
+     "foot": 0.501
+    }
+   },
+   "review": {},
+   "since": "2026-12-21"
   },
   "sachunterricht/martin-reitet": {
    "kind": "new",
@@ -15884,6 +16164,46 @@
    },
    "review": {},
    "since": "2026-12-17"
+  },
+  "sachunterricht/modepuppe": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "modepuppe@3x.webp",
+   "page": true,
+   "svgSha1": "d93c1c2c78e481aa1759ffb3580650a99ffd69eb",
+   "render": {
+    "512": "1834acf4c99b958b6cb80dfbd6820ac9e587d0de",
+    "3x": "2da13b7ad54a634f28eba5bf13484a98fa318742"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.384765625,
+     0.3072916666666667,
+     0.9518229166666666,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "000000003c00003c00003c00003c00003c00003c00003c00007c00007e00007e00007e00007e00007e00001800001800001800001800001800001800003c0001ff8001ff80007e00",
+     "i": "00ff0001ff8003ffc003ffc003ffc003ffc003ffc003ffc003ffc006ff6007ffe007ffe007ffe007ffe0007e00007e00007e00007e00007e00007e0000ff00ffffffffffff7ffffe"
+    },
+    "ink": {
+     "l": 0.307,
+     "t": 0.028,
+     "w": 0.385,
+     "h": 0.951,
+     "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-21"
   },
   "sachunterricht/moske": {
    "kind": "new",
@@ -16285,6 +16605,46 @@
    "review": {},
    "since": "2026-12-08"
   },
+  "sachunterricht/opa-bauch": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "opa-bauch@3x.webp",
+   "page": true,
+   "svgSha1": "540682c47389f030a47819eda780e28f3582dee2",
+   "render": {
+    "512": "4dff81944f5fac06dbe3a1c3f1a1a478d645f129",
+    "3x": "c2744b1ea405a1985794b68238d46cc3451d7a25"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.4251302083333333,
+     0.287109375,
+     0.9524739583333334,
+     0.02734375
+    ],
+    "masks": {
+     "a": "000800003e00003e00007e00003e00001c0000ff0000ff0000ff8001ff8001ff8001ff8001ff8001ff80017e00013e00013e00013e00013c00013c00013c00013c00017f00007f00",
+     "i": "00ffc001ffe003ffe001ffe000ff8001ffe00ffffc1ffffe3ffffe7fffff7fffff7fffff7fffff6fffff43fff040ffc040ffc0c0f7c0c0f7c0c0f7c0c0f780c0f780c1f7c0c7fff8"
+    },
+    "ink": {
+     "l": 0.287,
+     "t": 0.028,
+     "w": 0.425,
+     "h": 0.952,
+     "foot": 0.471
+    }
+   },
+   "review": {},
+   "since": "2026-12-21"
+  },
   "sachunterricht/pessach": {
    "kind": "new",
    "vocabKey": null,
@@ -16324,6 +16684,366 @@
    },
    "review": {},
    "since": "2026-12-08"
+  },
+  "sachunterricht/pflanze-gaensebluemchen": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "pflanze-gaensebluemchen@3x.webp",
+   "page": true,
+   "svgSha1": "9ef05f5e2d0edcb6587b46fdee4a439739b8e89d",
+   "render": {
+    "512": "a8bfa5b90ff6081f55ec4cb13125259c3c8d0e3d",
+    "3x": "4ff6f0e8708b69f35bd33302161573fbe45b07f4"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.951171875,
+     0.024088541666666668,
+     0.666015625,
+     0.17057291666666666
+    ],
+    "masks": {
+     "a": "000000000000000000000000001e00007f80007f8000ff8002ffe00ffff03ffff03ffff03f9e603fff801ffff83ffffc7ffffeffffffffffff78001e000000000000000000000000",
+     "i": "001e00003f00007f80007f80007fc000ffc000ffe00ffff01ffff03ffff07ffff07fbff07f3f707f3cc03fff801ffff83ffffc7ffffe7ffffefffffffffffffffffffc003f70000e"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.171,
+     "w": 0.951,
+     "h": 0.666,
+     "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-21"
+  },
+  "sachunterricht/pflanze-hahnenfuss": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "pflanze-hahnenfuss@3x.webp",
+   "page": true,
+   "svgSha1": "44490cf43283b2c9a10ec0308a62b0552400f4c9",
+   "render": {
+    "512": "2e231df16e09786264a08a6677dcff3fc0390889",
+    "3x": "e389b6135554f7e0196e460fa8f23160aff98f88"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.7415364583333334,
+     0.12955729166666666,
+     0.951171875,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "000000001980011f8003ff801ffff01ffff01ffbf80feaf81fcd000fee0005dc00003c00003e00001c00003e0000080006c88007e8f007fbf00febf00789f8034970031e60000820",
+     "i": "000060001fe00f7fe07ffff8fffffefff9ffffe93f7fea5cffcf807fee0017be00007f00007f00003e00003e00000c001b8c001fec661ffdfe3feffc7f0dff0e8c5f1e6d1c081c0c"
+    },
+    "ink": {
+     "l": 0.13,
+     "t": 0.028,
+     "w": 0.742,
+     "h": 0.951,
+     "foot": 0.526
+    }
+   },
+   "review": {},
+   "since": "2026-12-21"
+  },
+  "sachunterricht/pflanze-loewenzahn": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "pflanze-loewenzahn@3x.webp",
+   "page": true,
+   "svgSha1": "aaf2cdb005a91deddcdb1a5d0ec58e8c896f36e1",
+   "render": {
+    "512": "1aba6829480e5dfa83bf936fef03df832b20244f",
+    "3x": "7cce9a66a8f44ba8fe7e95cbd67189a65ca25be7"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.951171875,
+     0.024088541666666668,
+     0.943359375,
+     0.031901041666666664
+    ],
+    "masks": {
+     "a": "000000007e0000ff0000ff0001ff8001ff8001ff8001ff8000ff00007e000019000011800013800013800013900c12380e1cf0031cc023dfc67dfffe7ffff01ffff803e7c0000000",
+     "i": "003c0000ff0000ff8001ff8001ff8001ff8001ff8001ff8000ff00007e00001900001180001380001b80001b801c1a381c1a78071ce003dfe6eddfbffffffe3ffff83ffffc01a000"
+    },
+    "ink": {
+     "l": 0.023,
+     "t": 0.032,
+     "w": 0.952,
+     "h": 0.944,
+     "foot": 0.502
+    }
+   },
+   "review": {},
+   "since": "2026-12-21"
+  },
+  "sachunterricht/pflanze-margerite": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "pflanze-margerite@3x.webp",
+   "page": true,
+   "svgSha1": "34292dd5692165ebfb35ac70dd063cf9579045c1",
+   "render": {
+    "512": "c6c5083faaa4e444da44758b4775d6911c9fc57d",
+    "3x": "c86aab9b151305a728480a147d3be474ddc0fb6e"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.3828125,
+     0.30859375,
+     0.9518229166666666,
+     0.02734375
+    ],
+    "masks": {
+     "a": "000000007e0000ff0000ff0000ff8001ff0000ff0000fe00003c00001c00001000005000007000001000001600001c0000180000100000f00000700000100000540000fe00007800",
+     "i": "07ffc01ffff87ffffefffffeffffff7ffffe3ffffc0ffff001ff80003f000030000e30000fe0000060000061e0007fc0007e000060007fe0001fe0000060000460807ffff03fffe0"
+    },
+    "ink": {
+     "l": 0.309,
+     "t": 0.027,
+     "w": 0.383,
+     "h": 0.952,
+     "foot": 0.483
+    }
+   },
+   "review": {},
+   "since": "2026-12-21"
+  },
+  "sachunterricht/pflanze-rotklee": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "pflanze-rotklee@3x.webp",
+   "page": true,
+   "svgSha1": "3debf4d261b715be3276319902f8d826eba6a636",
+   "render": {
+    "512": "a945b6314afbf94e81c149de04a7e03f6fde36c0",
+    "3x": "1f59ba580dd7e6ded5fa9171e13e72755044f60d"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.6022135416666666,
+     0.19921875,
+     0.9524739583333334,
+     0.02734375
+    ],
+    "masks": {
+     "a": "000000001e00003f00003f00003f8000ffc000ffe000ffc000ffc001cee00188e003882001880003f80007f800076800001800000800000800000800000800000800000800000000",
+     "i": "001f00007fc000ffe000ffe007fffc07fffe07fffe03fffc0ffffc1f059f1e040f1e0c021e0c003fec00fffc00f9e800003800000800000800000c00000c00000c00000c00000400"
+    },
+    "ink": {
+     "l": 0.199,
+     "t": 0.027,
+     "w": 0.602,
+     "h": 0.952,
+     "foot": 0.533
+    }
+   },
+   "review": {},
+   "since": "2026-12-21"
+  },
+  "sachunterricht/pflanze-schafgarbe": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "pflanze-schafgarbe@3x.webp",
+   "page": true,
+   "svgSha1": "a7c6b1b84d5497681661c9299ab21cfffc254c98",
+   "render": {
+    "512": "48ccade03fca0cd674cbcfdf366f3904f2fd4f23",
+    "3x": "45d2233fb5637ef4375fbc2055709cd07c84855b"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.7415364583333334,
+     0.12955729166666666,
+     0.951171875,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "00100003ffc007fff01ffff81ffff80ffff800d9a000fe0000f8000019c0000bc0000f80070e0007c80003e80000f8700009f00f0bf007cfc003e80001f800003800000800000000",
+     "i": "03ffc01ffff87ffffeffffff7fffff1f9c7c03d98003fe0001f8000018f0001bf0001fe01e1f001f98000fd80003f81e0018ff7e09fc3f9ff81fdfc00ff80001f800001800001800"
+    },
+    "ink": {
+     "l": 0.13,
+     "t": 0.028,
+     "w": 0.742,
+     "h": 0.951,
+     "foot": 0.505
+    }
+   },
+   "review": {},
+   "since": "2026-12-21"
+  },
+  "sachunterricht/pflanze-spitzwegerich": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "pflanze-spitzwegerich@3x.webp",
+   "page": true,
+   "svgSha1": "1f8d140fb14f49f322b5ea7ee1c9bfa3ed8b812e",
+   "render": {
+    "512": "491ee607454c288696f93bc56d1c1d9dbbc73ff4",
+    "3x": "4c497a9adf1b7a5a3e8d970432d6fac47a113a68"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.8430989583333334,
+     0.078125,
+     0.951171875,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "000000001800001800007c0000180000000000c00000c100004100004900004900004a00004a00000a00002a00012c8001ad800cef3007ffe003ffc01ffff80ffff00ffff001e780",
+     "i": "001800001800007e00007e0000180000800001c88000c98000c980008980004900004900004900004a00004a00022a40032cc031af8c1fffb80ffff007ffe07ffffe1ffff80ffff0"
+    },
+    "ink": {
+     "l": 0.078,
+     "t": 0.028,
+     "w": 0.843,
+     "h": 0.951,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-21"
+  },
+  "sachunterricht/pflanze-weissklee": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "pflanze-weissklee@3x.webp",
+   "page": true,
+   "svgSha1": "2fe824942de53f9b9948e3dba7446fc8fe89d491",
+   "render": {
+    "512": "d01da5dd961324d1a7a1302b45eb15cb82581cfe",
+    "3x": "6fe0c8975ae8032f22a7e3dc095d818fd9b6693a"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.734375,
+     0.1328125,
+     0.9518229166666666,
+     0.02734375
+    ],
+    "masks": {
+     "a": "000000003c0000fe0000ff0000ff0000ff0000ff0000fe00001b800017c00017e00017e00717e00713c00f91f01f91601f91f80b13f80212f002124002124000104007fef00c0f80",
+     "i": "005c0001ff0001ff0003ff8003ff8003ff8001ff8000fe000039f00013f80017f80017f83c13f83c11f07e10bcff10bcff11ff6e11ff08117f0811100833100c22100422307ffffe"
+    },
+    "ink": {
+     "l": 0.133,
+     "t": 0.027,
+     "w": 0.734,
+     "h": 0.952,
+     "foot": 0.495
+    }
+   },
+   "review": {},
+   "since": "2026-12-21"
+  },
+  "sachunterricht/pflanze-wiesenglockenblume": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "pflanze-wiesenglockenblume@3x.webp",
+   "page": true,
+   "svgSha1": "4cdf93ca45c71fc186525b554912c12c425c5d7c",
+   "render": {
+    "512": "1fdd090a67a31089d90500b94452092a5b142a08",
+    "3x": "c9487b60435da15bd367b9a450f716fadacbc3fa"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.5768229166666666,
+     0.21158854166666666,
+     0.9524739583333334,
+     0.02734375
+    ],
+    "masks": {
+     "a": "000000000600000700000e00000c0000080003180003980007880001c800004c400008c00011e00033e000140003180003d000021600005c00003000001000001000007e00003c00",
+     "i": "0007800007c00007e0000f00000e00000c003c18007c18007e08000f0800031e0c00dc1e00307e00f0ff0072003818007f10007f3300001f0001f80000700000100001ff8001ff80"
+    },
+    "ink": {
+     "l": 0.212,
+     "t": 0.027,
+     "w": 0.577,
+     "h": 0.952,
+     "foot": 0.497
+    }
+   },
+   "review": {},
+   "since": "2026-12-21"
   },
   "sachunterricht/pflanzkelle": {
    "kind": "new",

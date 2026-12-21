@@ -20,7 +20,9 @@ const loc = arg('loc'), subject = arg('subject', 'math');
 if (!loc || loc === 'en') throw new Error('--loc=<a language other than en>');
 const C = path.join(REPO, 'frontend', 'content');
 const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
-const en = readJson(path.join(C, 'units', 'units.en.json'));
+// --from=de / --from=sv: the sibling's year instead of the English one (nl <- de, no <- sv)
+const FROM = arg('from', 'en');
+const en = readJson(path.join(C, 'units', 'units.' + FROM + '.json'));
 const assets = readJson(path.join(C, 'teaching-graph', 'assets', loc + '.json'));
 const pts = readJson(path.join(C, 'teaching-graph', 'points.json'));
 const pointList = Array.isArray(pts) ? pts : (pts.points || Object.values(pts));
@@ -33,7 +35,7 @@ const isSubject = (p) => (subject === 'math' ? p.subject === 'math' : p.subject 
 const pub = (t) => { const a = assets.types && assets.types[t]; return a && a.p.some(Boolean) ? ['easy', 'core', 'hard'].filter((x, i) => a.p[i] > 0).join('/') + (a.s && a.s.some(Boolean) ? ', screen' : '') : 'NOT published in ' + loc; };
 const rowsOf = (pid) => ((cw[pid] && cw[pid].rows) || []).map((r) => { const n = nodeById.get(r.id); return r.id + ' ' + r.rel + (n ? ' [' + n.grade + '] «' + String(n.text).slice(0, 110) + '»' : ''); });
 const taughtLines = new Set();
-const L = ['# Adapting the English ' + subject + ' year to ' + loc, '',
+const L = ['# Adapting the ' + (FROM === 'en' ? 'English ' : FROM + ' ') + subject + ' year to ' + loc, '',
   'Every English unit and lesson below is LIVE. Each worksheet type is shown with its title in ' + loc + ' and whether it has published pages in ' + loc + '. "maps to" = the lines of the ' + loc + ' curriculum the lesson\'s teaching point is tied to (crosswalk).', ''];
 const enLive = en.units.filter((u) => u.status === 'live' && u.subject === subject);
 for (const g of ['P', 'K', '1', '2', '3']) {
@@ -41,7 +43,7 @@ for (const g of ['P', 'K', '1', '2', '3']) {
   const order = plan ? plan.units.map((r) => r.id) : [];
   const mine = enLive.filter((u) => String(u.grade) === g).sort((a, b) => (order.indexOf(a.id) < 0 ? 99 : order.indexOf(a.id)) - (order.indexOf(b.id) < 0 ? 99 : order.indexOf(b.id)));
   if (!mine.length) continue;
-  L.push('# English grade ' + g + ': ' + mine.length + ' units, ' + mine.reduce((n, u) => n + u.lessons.length, 0) + ' lessons, ' + mine.reduce((n, u) => n + u.days, 0) + ' class days', '');
+  L.push('# ' + (FROM === 'en' ? 'English' : FROM) + ' grade ' + g + ': ' + mine.length + ' units, ' + mine.reduce((n, u) => n + u.lessons.length, 0) + ' lessons, ' + mine.reduce((n, u) => n + u.days, 0) + ' class days', '');
   for (const u of mine) {
     L.push('## ' + u.id + ' · "' + u.title + '" · ' + u.lessons.length + ' lessons, ' + u.days + ' days');
     for (const l of u.lessons) {
@@ -76,7 +78,7 @@ for (const p of pointList.filter((p) => isSubject(p) && !used.has(p.id))) {
   if (!ts.length) continue;
   L.push('- ' + p.id + ' [grade ' + p.grade + '] ' + p.skill + ': ' + ts.map((t) => t + ' «' + ((strings[t] || {}).title || '?') + '» (' + pub(t) + ')').join('; '));
 }
-const out = path.join(REPO, 'out', 'year', loc + '.' + subject + '.adapt-dump.md');
+const out = path.join(REPO, 'out', 'year', loc + '.' + subject + (FROM === 'en' ? '' : '.from-' + FROM) + '.adapt-dump.md');
 fs.mkdirSync(path.dirname(out), { recursive: true });
 fs.writeFileSync(out, L.join('\n') + '\n');
 console.log('wrote ' + path.relative(REPO, out) + ' (' + L.length + ' lines; ' + enLive.length + ' English units; ' + open.length + ' curriculum lines no English lesson teaches)');

@@ -109,4 +109,4 @@ const STRESS = { kanin: 2, kaninen: 2, kaniner: 2, kalas: 2, tomat: 2, tomater: 
   emot: 2, iväg: 2, ibland: 2, tillbaka: 2, ändå: 2 };
 const RARE = ['äventyr', 'mil', 'rimar', 'tent', 'stam', 'mule', 'rå', 'åra', 'vakar', 'trast', 'mos', 'sal'];
 const CARE = ['pias'];
-module.exports = { WORDS, NAMES, PARSES, STRESS, RARE, CARE };
+module.exports = require('./parts.js').withWords('sv', { WORDS, NAMES, PARSES, STRESS, RARE, CARE });   // + parts/words.sv.*.js

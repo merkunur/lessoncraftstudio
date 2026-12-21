@@ -17,7 +17,7 @@
  * Checked by `node scripts/readers/gate.sv.js`: a book with a word its stage has not taught does not build.
  */
 const pic = (theme, noun, ...words) => ({ theme, noun, words });
-module.exports = [
+module.exports = require('./parts.js').withBooks('sv', [
   // ── Ljudenliga småböcker ──
   { id: 'leo-ritar', series: 'first', stage: 3, title: 'Leo ritar',
     pages: ['Leo ritar solen. | Solen är stor.', 'Leo ritar tre rosor. | Rosorna är lila.', 'Leo ritar mormor. | Mormor ler!'],
@@ -320,4 +320,4 @@ module.exports = [
     pages: ['I dag har jag kalas! | Titta, en ballong!', 'Vi äter tårta. Mums!', 'Och vad finns | i paketet?'],
     talk: ['Vad är det i dag?', 'Vad äter de på kalaset?'],
     note: 'Benämn bilderna tillsammans före läsningen: en ballong, en bit tårta, ett paket. Sista sidan ställer en fråga: låt barnet gissa vad som finns i paketet.' },
-];
+]);   // + the batches of parts/books.sv.*.js

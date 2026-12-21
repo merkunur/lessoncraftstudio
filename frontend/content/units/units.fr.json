@@ -2957,13 +2957,13 @@
        "title": "Découvrir les nombres › Exprimer un rang ou une position par un nombre"
       },
       {
-       "rel": "ahead",
+       "rel": "teaches",
        "framework": "Programmes",
        "code": null,
-       "title": "Nombres, calcul et résolution de problèmes › Les nombres entiers"
+       "title": "Faire l’expérience de l’espace"
       },
       {
-       "rel": "prepares",
+       "rel": "ahead",
        "framework": "Programmes",
        "code": null,
        "title": "Nombres, calcul et résolution de problèmes › Les nombres entiers"
@@ -3016,13 +3016,13 @@
        "title": "Découvrir les nombres › Exprimer un rang ou une position par un nombre"
       },
       {
-       "rel": "ahead",
+       "rel": "teaches",
        "framework": "Programmes",
        "code": null,
-       "title": "Nombres, calcul et résolution de problèmes › Les nombres entiers"
+       "title": "Faire l’expérience de l’espace"
       },
       {
-       "rel": "prepares",
+       "rel": "ahead",
        "framework": "Programmes",
        "code": null,
        "title": "Nombres, calcul et résolution de problèmes › Les nombres entiers"
@@ -3761,6 +3761,12 @@
        "framework": "Programmes",
        "code": null,
        "title": "Explorer les solides et les formes planes"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Programmes",
+       "code": null,
+       "title": "Faire l’expérience de l’espace"
       }
      ],
      "paper": [
@@ -3801,6 +3807,12 @@
        "framework": "Programmes",
        "code": null,
        "title": "Explorer les solides et les formes planes"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Programmes",
+       "code": null,
+       "title": "Faire l’expérience de l’espace"
       }
      ],
      "paper": [
@@ -10989,6 +11001,12 @@
        "framework": "Programmes",
        "code": null,
        "title": "Grandeurs et mesures › Les masses"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Programmes",
+       "code": null,
+       "title": "La matière, les mesures, l’électricité › Masse et volumes"
       }
      ],
      "paper": [
@@ -13935,6 +13953,12 @@
        "framework": "Programmes",
        "code": null,
        "title": "Grandeurs et mesures › Les masses"
+      },
+      {
+       "rel": "reviews",
+       "framework": "Programmes",
+       "code": null,
+       "title": "La matière, les mesures, l’électricité › Masse et volumes"
       }
      ],
      "paper": [
@@ -15747,12 +15771,6 @@
      "exit": {
       "slug": "logigrammes-animaux-de-la-ferme-g3379-2",
       "title": "Logigrammes à deux critères"
-     },
-     "maker": {
-      "id": "logic-puzzles",
-      "name": "Énigmes logiques",
-      "slug": "creer-des-fiches-de-jeux-de-logique",
-      "template": "G3-379"
      },
      "note": {
       "mistake": "Les élèves remplissent une seule grille, celle des enfants, et oublient qu'un indice de liaison (« Qui a la pomme a aussi la tortue. ») se marque aussi dans la grille qui croise les deux séries d'images. Leurs réponses finissent par se contredire d'une grille à l'autre.",

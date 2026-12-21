@@ -82,6 +82,36 @@
       "color": null,
       "talk": "smaboker-k631-siririr"
      }
+    },
+    {
+     "id": "siri-er-mor",
+     "title": "Siri er mor",
+     "line": "Nytt på steg 2: e, r og m («mor», «ler», «ris»).",
+     "pages": {
+      "book": "smaboker-k628-siriermor",
+      "color": null,
+      "talk": "smaboker-k631-siriermor"
+     }
+    },
+    {
+     "id": "ole-limer",
+     "title": "Ole limer",
+     "line": "Nytt på steg 2: e, r og m («limer», «rose», «mer»).",
+     "pages": {
+      "book": "smaboker-k628-olelimer",
+      "color": null,
+      "talk": "smaboker-k631-olelimer"
+     }
+    },
+    {
+     "id": "emil-rimer",
+     "title": "Emil rimer",
+     "line": "Nytt på steg 2: e, r og m («rose», «mor», «ror», «rimer»).",
+     "pages": {
+      "book": "smaboker-k628-emilrimer",
+      "color": null,
+      "talk": "smaboker-k631-emilrimer"
+     }
     }
    ]
   },
@@ -175,6 +205,36 @@
       "book": "smaboker-k628-selmaoglamaen",
       "color": null,
       "talk": "smaboker-k631-selmaoglamaen"
+     }
+    },
+    {
+     "id": "mor-leter",
+     "title": "Mor leter",
+     "line": "Nytt på steg 3: a, t og n («Sara», «leter», «maten», «nesa»).",
+     "pages": {
+      "book": "smaboker-k628-morleter",
+      "color": null,
+      "talk": "smaboker-k631-morleter"
+     }
+    },
+    {
+     "id": "elias-er-sint",
+     "title": "Elias er sint",
+     "line": "Nytt på steg 3: a, t og n («Elias», «sint», «rar»).",
+     "pages": {
+      "book": "smaboker-k628-eliasersint",
+      "color": null,
+      "talk": "smaboker-k631-eliasersint"
+     }
+    },
+    {
+     "id": "nina-trener",
+     "title": "Nina trener",
+     "line": "Nytt på steg 3: a, t og n («Nina», «tante», «tar»), og to konsonanter sammen: tr i «trener», sl i «sliten» og st i «stol».",
+     "pages": {
+      "book": "smaboker-k628-ninatrener",
+      "color": null,
+      "talk": "smaboker-k631-ninatrener"
      }
     }
    ]
@@ -282,6 +342,36 @@
       "book": "smaboker-k628-bamsenbo",
       "color": null,
       "talk": "smaboker-k631-bamsenbo"
+     }
+    },
+    {
+     "id": "manen-er-borte",
+     "title": "Månen er borte",
+     "line": "Nytt på steg 4: å, v og b («månen», «Eva», «borte»).",
+     "pages": {
+      "book": "smaboker-k628-manenerborte",
+      "color": null,
+      "talk": "smaboker-k631-manenerborte"
+     }
+    },
+    {
+     "id": "to-brev",
+     "title": "To brev",
+     "line": "Nytt på steg 4: å, v og b («båten», «Iver», «brev», «bilen»).",
+     "pages": {
+      "book": "smaboker-k628-tobrev",
+      "color": null,
+      "talk": "smaboker-k631-tobrev"
+     }
+    },
+    {
+     "id": "varen-er-her",
+     "title": "Våren er her",
+     "line": "Nytt på steg 4: å, v og b («våren», «Vera», «bie», «blir»).",
+     "pages": {
+      "book": "smaboker-k628-varenerher",
+      "color": null,
+      "talk": "smaboker-k631-varenerher"
      }
     }
    ]
@@ -404,6 +494,36 @@
       "book": "smaboker-k628-skoenetilmia",
       "color": null,
       "talk": "smaboker-k631-skoenetilmia"
+     }
+    },
+    {
+     "id": "kua-pa-skolen",
+     "title": "Kua på skolen",
+     "line": "Nytt på steg 5: u og k («kua», «skolen», «bok», «mu»).",
+     "pages": {
+      "book": "smaboker-k628-kuapaskolen",
+      "color": null,
+      "talk": "smaboker-k631-kuapaskolen"
+     }
+    },
+    {
+     "id": "ulven-og-lua",
+     "title": "Ulven og lua",
+     "line": "Nytt på steg 5: u og f («ulven», «lua», «ute», «fire»).",
+     "pages": {
+      "book": "smaboker-k628-ulvenoglua",
+      "color": null,
+      "talk": "smaboker-k631-ulvenoglua"
+     }
+    },
+    {
+     "id": "flua",
+     "title": "Flua",
+     "line": "Nytt på steg 5: u, f og k («flua», «stua», «suser», «kluten»).",
+     "pages": {
+      "book": "smaboker-k628-flua",
+      "color": null,
+      "talk": "smaboker-k631-flua"
      }
     }
    ]
@@ -540,6 +660,36 @@
       "book": "smaboker-k628-endrageigata",
       "color": null,
       "talk": "smaboker-k631-endrageigata"
+     }
+    },
+    {
+     "id": "tre-dorer",
+     "title": "Tre dører",
+     "line": "Nytt på steg 6: d, g og ø («dør», «drage», «gul», «løve»).",
+     "pages": {
+      "book": "smaboker-k628-tredorer",
+      "color": null,
+      "talk": "smaboker-k631-tredorer"
+     }
+    },
+    {
+     "id": "loven-er-sulten",
+     "title": "Løven er sulten",
+     "line": "Nytt på steg 6: d, g og ø («løven», «gris», «gave», «deler»).",
+     "pages": {
+      "book": "smaboker-k628-lovenersulten",
+      "color": null,
+      "talk": "smaboker-k631-lovenersulten"
+     }
+    },
+    {
+     "id": "gustav-graver",
+     "title": "Gustav graver",
+     "line": "Nytt på steg 6: d, g og ø («Gustav», «Frida», «graver», «snøen»).",
+     "pages": {
+      "book": "smaboker-k628-gustavgraver",
+      "color": null,
+      "talk": "smaboker-k631-gustavgraver"
      }
     }
    ]
@@ -690,6 +840,36 @@
       "book": "smaboker-k628-harenoghona",
       "color": null,
       "talk": "smaboker-k631-harenoghona"
+     }
+    },
+    {
+     "id": "polsa-til-pia",
+     "title": "Pølsa til Pia",
+     "line": "Nytt på steg 7: p og h («Pia», «pølse», «valpen», «roper», «har»).",
+     "pages": {
+      "book": "smaboker-k628-polsatilpia",
+      "color": null,
+      "talk": "smaboker-k631-polsatilpia"
+     }
+    },
+    {
+     "id": "hula-til-jonas",
+     "title": "Hula til Jonas",
+     "line": "Nytt på steg 7: h, j og p («hule», «henter», «Jonas», «puter»).",
+     "pages": {
+      "book": "smaboker-k628-hulatiljonas",
+      "color": null,
+      "talk": "smaboker-k631-hulatiljonas"
+     }
+    },
+    {
+     "id": "et-stort-juletre",
+     "title": "Et stort juletre",
+     "line": "Nytt på steg 7: h, j og p («henter», «hagen», «juletre», «prøver»).",
+     "pages": {
+      "book": "smaboker-k628-etstortjuletre",
+      "color": null,
+      "talk": "smaboker-k631-etstortjuletre"
      }
     }
    ]
@@ -851,6 +1031,36 @@
       "book": "smaboker-k628-tyraerny",
       "color": null,
       "talk": "smaboker-k631-tyraerny"
+     }
+    },
+    {
+     "id": "tyra-sykler",
+     "title": "Tyra sykler",
+     "line": "Nytt på steg 8: y og æ («Tyra», «sykle», «lære»).",
+     "pages": {
+      "book": "smaboker-k628-tyrasykler",
+      "color": null,
+      "talk": "smaboker-k631-tyrasykler"
+     }
+    },
+    {
+     "id": "ylva-har-en-lykt",
+     "title": "Ylva har en lykt",
+     "line": "Nytt på steg 8: y («Ylva», «lykt», «Lydia», «lyser»).",
+     "pages": {
+      "book": "smaboker-k628-ylvaharenlykt",
+      "color": null,
+      "talk": "smaboker-k631-ylvaharenlykt"
+     }
+    },
+    {
+     "id": "vate-klar",
+     "title": "Våte klær",
+     "line": "Nytt på steg 8: æ («klær»).",
+     "pages": {
+      "book": "smaboker-k628-vateklar",
+      "color": null,
+      "talk": "smaboker-k631-vateklar"
      }
     }
    ]
@@ -1037,6 +1247,36 @@
       "book": "smaboker-k628-xylofonen",
       "color": null,
       "talk": "smaboker-k631-xylofonen"
+     }
+    },
+    {
+     "id": "zara-tar-taxi",
+     "title": "Zara tar taxi",
+     "line": "Nytt på steg 9: z og x («Zara», «zebraen», «taxi»).",
+     "pages": {
+      "book": "smaboker-k628-zaratartaxi",
+      "color": null,
+      "talk": "smaboker-k631-zaratartaxi"
+     }
+    },
+    {
+     "id": "max-maler-alt",
+     "title": "Max måler alt",
+     "line": "Nytt på steg 9: x, w og c («Max», «kiwi», «centimeter», «cirka»).",
+     "pages": {
+      "book": "smaboker-k628-maxmaleralt",
+      "color": null,
+      "talk": "smaboker-k631-maxmaleralt"
+     }
+    },
+    {
+     "id": "hei-wilma",
+     "title": "Hei, Wilma!",
+     "line": "Nytt på steg 9: w og z («Wilma», «Hamza»).",
+     "pages": {
+      "book": "smaboker-k628-heiwilma",
+      "color": null,
+      "talk": "smaboker-k631-heiwilma"
      }
     }
    ]
@@ -1279,6 +1519,36 @@
       "book": "smaboker-k628-femblomster",
       "color": null,
       "talk": "smaboker-k631-femblomster"
+     }
+    },
+    {
+     "id": "tomt-for-melk",
+     "title": "Tomt for melk",
+     "line": "Nytt på steg 10: o som sies som å («tomt», «for», «blomst»), og kort vokal før én konsonant («fem», «han»).",
+     "pages": {
+      "book": "smaboker-k628-tomtformelk",
+      "color": null,
+      "talk": "smaboker-k631-tomtformelk"
+     }
+    },
+    {
+     "id": "fem-pa-tur",
+     "title": "Fem på tur",
+     "line": "Nytt på steg 10: kort vokal før én konsonant («fem», «en», «men», «hun»).",
+     "pages": {
+      "book": "smaboker-k628-fempatur",
+      "color": null,
+      "talk": "smaboker-k631-fempatur"
+     }
+    },
+    {
+     "id": "ada-og-stormen",
+     "title": "Ada og stormen",
+     "line": "Nytt på steg 10: o som sies som å («storm»), og kort vokal før én konsonant («den», «et»).",
+     "pages": {
+      "book": "smaboker-k628-adaogstormen",
+      "color": null,
+      "talk": "smaboker-k631-adaogstormen"
      }
     }
    ]
@@ -1562,6 +1832,36 @@
       "book": "smaboker-k628-erdetettroll",
       "color": null,
       "talk": "smaboker-k631-erdetettroll"
+     }
+    },
+    {
+     "id": "mamma-hopper-paradis",
+     "title": "Mamma hopper paradis",
+     "line": "Nytt på steg 11: dobbel konsonant gjør vokalen kort («hopper», «mamma», «ett», «rygg»).",
+     "pages": {
+      "book": "smaboker-k628-mammahopperparadis",
+      "color": null,
+      "talk": "smaboker-k631-mammahopperparadis"
+     }
+    },
+    {
+     "id": "katten-i-kassa",
+     "title": "Katten i kassa",
+     "line": "Nytt på steg 11: dobbel konsonant («katten», «kassa», «pappa», «hopper»).",
+     "pages": {
+      "book": "smaboker-k628-kattenikassa",
+      "color": null,
+      "talk": "smaboker-k631-kattenikassa"
+     }
+    },
+    {
+     "id": "bussen-er-full",
+     "title": "Bussen er full",
+     "line": "Nytt på steg 11: dobbel konsonant («bussen», «full», «gammel», «mannen», «takk»).",
+     "pages": {
+      "book": "smaboker-k628-bussenerfull",
+      "color": null,
+      "talk": "smaboker-k631-bussenerfull"
      }
     }
    ]
@@ -1864,6 +2164,36 @@
       "book": "smaboker-k628-skattenpaoya",
       "color": null,
       "talk": "smaboker-k631-skattenpaoya"
+     }
+    },
+    {
+     "id": "hoyt-oppe",
+     "title": "Høyt oppe",
+     "line": "Nytt på steg 12: øy og ei («høyt», «gøy», «beina»).",
+     "pages": {
+      "book": "smaboker-k628-hoytoppe",
+      "color": null,
+      "talk": "smaboker-k631-hoytoppe"
+     }
+    },
+    {
+     "id": "heidi-og-kalven",
+     "title": "Heidi og kalven",
+     "line": "Nytt på steg 12: ei og au («Heidi», «tau», «pause»).",
+     "pages": {
+      "book": "smaboker-k628-heidiogkalven",
+      "color": null,
+      "talk": "smaboker-k631-heidiogkalven"
+     }
+    },
+    {
+     "id": "nei-nei-nei",
+     "title": "Nei, nei, nei!",
+     "line": "Nytt på steg 12: ei («nei», «Eirik»).",
+     "pages": {
+      "book": "smaboker-k628-neineinei",
+      "color": null,
+      "talk": "smaboker-k631-neineinei"
      }
     }
    ]
@@ -2180,6 +2510,36 @@
       "book": "smaboker-k628-vennebenken",
       "color": null,
       "talk": "smaboker-k631-vennebenken"
+     }
+    },
+    {
+     "id": "hva-kan-slangen",
+     "title": "Hva kan slangen?",
+     "line": "Nytt på steg 13: ng («slangen», «ingen», «synge») og nk («hinke», «vinke»).",
+     "pages": {
+      "book": "smaboker-k628-hvakanslangen",
+      "color": null,
+      "talk": "smaboker-k631-hvakanslangen"
+     }
+    },
+    {
+     "id": "onkel-og-vogna",
+     "title": "Onkel og vogna",
+     "line": "Nytt på steg 13: nk og ng («onkel», «lang»).",
+     "pages": {
+      "book": "smaboker-k628-onkelogvogna",
+      "color": null,
+      "talk": "smaboker-k631-onkelogvogna"
+     }
+    },
+    {
+     "id": "det-ringer-pa",
+     "title": "Det ringer på",
+     "line": "Nytt på steg 13: ng («ringer», «ingen», «henger», «synger»).",
+     "pages": {
+      "book": "smaboker-k628-detringerpa",
+      "color": null,
+      "talk": "smaboker-k631-detringerpa"
      }
     }
    ]
@@ -2509,6 +2869,1243 @@
       "color": null,
       "talk": "smaboker-k631-jonasogtirilserskyer"
      }
+    },
+    {
+     "id": "sjakkmatt",
+     "title": "Sjakkmatt!",
+     "line": "Nytt på steg 14: sj og skj («sjakk», «skjuler»).",
+     "pages": {
+      "book": "smaboker-k628-sjakkmatt",
+      "color": null,
+      "talk": "smaboker-k631-sjakkmatt"
+     }
+    },
+    {
+     "id": "sjorover-skjegg",
+     "title": "Sjørøver Skjegg",
+     "line": "Nytt på steg 14: sj-lyden skrevet på tre måter: sj («sjørøver», «dusje»), skj («Skjegg») og sk foran i («skitten»).",
+     "pages": {
+      "book": "smaboker-k628-sjoroverskjegg",
+      "color": null,
+      "talk": "smaboker-k631-sjoroverskjegg"
+     }
+    },
+    {
+     "id": "for-sma-skoyter",
+     "title": "For små skøyter",
+     "line": "Nytt på steg 14: sk foran øy sies som sj («skøyter», «skøytene»).",
+     "pages": {
+      "book": "smaboker-k628-forsmaskoyter",
+      "color": null,
+      "talk": "smaboker-k631-forsmaskoyter"
+     }
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "slug": "steg-15",
+   "hasPage": true,
+   "skill": "kj, tj og k",
+   "sounds": [
+    {
+     "spelling": "kj"
+    },
+    {
+     "spelling": "tj"
+    },
+    {
+     "spelling": "k",
+     "example": "kino"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "grades": [
+    2,
+    2
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "m"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "n"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "å"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "b"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "k"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "ø"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "h"
+      },
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "æ"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "c"
+      },
+      {
+       "spelling": "q"
+      },
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "x",
+       "example": "taxi"
+      },
+      {
+       "spelling": "x",
+       "example": "xylofon"
+      },
+      {
+       "spelling": "z"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "a",
+       "example": "katt"
+      },
+      {
+       "spelling": "e",
+       "example": "hest"
+      },
+      {
+       "spelling": "i",
+       "example": "fisk"
+      },
+      {
+       "spelling": "o",
+       "example": "ost"
+      },
+      {
+       "spelling": "u",
+       "example": "buss"
+      },
+      {
+       "spelling": "y",
+       "example": "sykkel"
+      },
+      {
+       "spelling": "æ",
+       "example": "færre"
+      },
+      {
+       "spelling": "ø",
+       "example": "søppel"
+      },
+      {
+       "spelling": "å",
+       "example": "måtte"
+      },
+      {
+       "spelling": "o",
+       "example": "hopp"
+      },
+      {
+       "spelling": "o",
+       "example": "sove"
+      },
+      {
+       "spelling": "e",
+       "example": "verden"
+      },
+      {
+       "spelling": "e",
+       "example": "her"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "bb"
+      },
+      {
+       "spelling": "dd"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "gg"
+      },
+      {
+       "spelling": "kk"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "nn"
+      },
+      {
+       "spelling": "pp"
+      },
+      {
+       "spelling": "rr"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "tt"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "ei"
+      },
+      {
+       "spelling": "øy"
+      },
+      {
+       "spelling": "au"
+      },
+      {
+       "spelling": "ai"
+      },
+      {
+       "spelling": "oi"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "ng"
+      },
+      {
+       "spelling": "nk"
+      },
+      {
+       "spelling": "gn"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "sounds": [
+      {
+       "spelling": "sj"
+      },
+      {
+       "spelling": "skj"
+      },
+      {
+       "spelling": "sk"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Småbøker for 2. trinn, steg 15: kj, tj og k",
+   "metaDescription": "Småbøker til utskrift for 2. trinn, steg 15: kj, tj og k. Hver bok brettes av ett ark og har spørsmål å snakke om etter lesingen.",
+   "books": [
+    {
+     "id": "kylling-pa-kino",
+     "title": "Kylling på kino",
+     "line": "Nytt på steg 15: kj-lyden, skrevet med k foran i og y («kino», «kylling») og med kj («kjeks»).",
+     "pages": {
+      "book": "smaboker-k628-kyllingpakino",
+      "color": null,
+      "talk": "smaboker-k631-kyllingpakino"
+     }
+    },
+    {
+     "id": "kjolen-til-farmor",
+     "title": "Kjolen til farmor",
+     "line": "Nytt på steg 15: kj-lyden skrevet med kj («kjolen», «kjære»).",
+     "pages": {
+      "book": "smaboker-k628-kjolentilfarmor",
+      "color": null,
+      "talk": "smaboker-k631-kjolentilfarmor"
+     }
+    },
+    {
+     "id": "tjue-kjeks",
+     "title": "Tjue kjeks",
+     "line": "Nytt på steg 15: kj-lyden skrevet med tj («tjue») og kj («kjeks»).",
+     "pages": {
+      "book": "smaboker-k628-tjuekjeks",
+      "color": null,
+      "talk": "smaboker-k631-tjuekjeks"
+     }
+    },
+    {
+     "id": "et-rotete-kjokken",
+     "title": "Et rotete kjøkken",
+     "line": "Nytt på steg 15: kj-lyden skrevet med kj («kjøkken»).",
+     "pages": {
+      "book": "smaboker-k628-etrotetekjokken",
+      "color": null,
+      "talk": "smaboker-k631-etrotetekjokken"
+     }
+    },
+    {
+     "id": "et-kyss-fra-bestemor",
+     "title": "Et kyss fra bestemor",
+     "line": "Nytt på steg 15: kj-lyden skrevet med k foran y («kyss») og med kj («kjempeklem»).",
+     "pages": {
+      "book": "smaboker-k628-etkyssfrabestemor",
+      "color": null,
+      "talk": "smaboker-k631-etkyssfrabestemor"
+     }
+    },
+    {
+     "id": "kirsten-kjorer-traktor",
+     "title": "Kirsten kjører traktor",
+     "line": "Nytt på steg 15: kj-lyden skrevet med k foran i («Kirsten») og med kj («kjører»).",
+     "pages": {
+      "book": "smaboker-k628-kirstenkjorertraktor",
+      "color": null,
+      "talk": "smaboker-k631-kirstenkjorertraktor"
+     }
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "slug": "steg-16",
+   "hasPage": true,
+   "skill": "gj, hj, g og hv",
+   "sounds": [
+    {
+     "spelling": "gj"
+    },
+    {
+     "spelling": "hj"
+    },
+    {
+     "spelling": "lj"
+    },
+    {
+     "spelling": "dj"
+    },
+    {
+     "spelling": "g",
+     "example": "geit"
+    },
+    {
+     "spelling": "hv"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "grades": [
+    2,
+    2
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "m"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "n"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "å"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "b"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "k"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "ø"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "h"
+      },
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "æ"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "c"
+      },
+      {
+       "spelling": "q"
+      },
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "x",
+       "example": "taxi"
+      },
+      {
+       "spelling": "x",
+       "example": "xylofon"
+      },
+      {
+       "spelling": "z"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "a",
+       "example": "katt"
+      },
+      {
+       "spelling": "e",
+       "example": "hest"
+      },
+      {
+       "spelling": "i",
+       "example": "fisk"
+      },
+      {
+       "spelling": "o",
+       "example": "ost"
+      },
+      {
+       "spelling": "u",
+       "example": "buss"
+      },
+      {
+       "spelling": "y",
+       "example": "sykkel"
+      },
+      {
+       "spelling": "æ",
+       "example": "færre"
+      },
+      {
+       "spelling": "ø",
+       "example": "søppel"
+      },
+      {
+       "spelling": "å",
+       "example": "måtte"
+      },
+      {
+       "spelling": "o",
+       "example": "hopp"
+      },
+      {
+       "spelling": "o",
+       "example": "sove"
+      },
+      {
+       "spelling": "e",
+       "example": "verden"
+      },
+      {
+       "spelling": "e",
+       "example": "her"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "bb"
+      },
+      {
+       "spelling": "dd"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "gg"
+      },
+      {
+       "spelling": "kk"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "nn"
+      },
+      {
+       "spelling": "pp"
+      },
+      {
+       "spelling": "rr"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "tt"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "ei"
+      },
+      {
+       "spelling": "øy"
+      },
+      {
+       "spelling": "au"
+      },
+      {
+       "spelling": "ai"
+      },
+      {
+       "spelling": "oi"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "ng"
+      },
+      {
+       "spelling": "nk"
+      },
+      {
+       "spelling": "gn"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "sounds": [
+      {
+       "spelling": "sj"
+      },
+      {
+       "spelling": "skj"
+      },
+      {
+       "spelling": "sk"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "sounds": [
+      {
+       "spelling": "kj"
+      },
+      {
+       "spelling": "tj"
+      },
+      {
+       "spelling": "k",
+       "example": "kino"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Småbøker for 2. trinn, steg 16: gj, hj, g og hv",
+   "metaDescription": "Småbøker til utskrift for 2. trinn, steg 16: gj, hj, g og hv. Hver bok brettes av ett ark og har spørsmål å snakke om etter lesingen.",
+   "books": [
+    {
+     "id": "hvem-har-gjemt-seg",
+     "title": "Hvem har gjemt seg?",
+     "line": "Nytt på steg 16: v-lyden skrevet med hv («hvem», «hvor») og j-lyden skrevet med gj («gjemt») og med g foran i («gir»).",
+     "pages": {
+      "book": "smaboker-k628-hvemhargjemtseg",
+      "color": null,
+      "talk": "smaboker-k631-hvemhargjemtseg"
+     }
+    },
+    {
+     "id": "et-flatt-hjul",
+     "title": "Et flatt hjul",
+     "line": "Nytt på steg 16: j-lyden skrevet med hj («hjul», «hjem», «hjelpe») og v-lyden skrevet med hv («hva»).",
+     "pages": {
+      "book": "smaboker-k628-etflatthjul",
+      "color": null,
+      "talk": "smaboker-k631-etflatthjul"
+     }
+    },
+    {
+     "id": "geita-vil-ikke-hjem",
+     "title": "Geita vil ikke hjem",
+     "line": "Nytt på steg 16: j-lyden skrevet med g foran ei («geit») og med hj («hjem»), og v-lyden skrevet med hv («hvit», «hvem»).",
+     "pages": {
+      "book": "smaboker-k628-geitavilikkehjem",
+      "color": null,
+      "talk": "smaboker-k631-geitavilikkehjem"
+     }
+    },
+    {
+     "id": "hvalen-og-den-hvite-baten",
+     "title": "Hvalen og den hvite båten",
+     "line": "Nytt på steg 16: v-lyden skrevet med hv («hvalen», «hvite», «hva»).",
+     "pages": {
+      "book": "smaboker-k628-hvalenogdenhvitebaten",
+      "color": null,
+      "talk": "smaboker-k631-hvalenogdenhvitebaten"
+     }
+    },
+    {
+     "id": "kan-du-hjelpe",
+     "title": "Kan du hjelpe?",
+     "line": "Nytt på steg 16: j-lyden skrevet med gj («gjær»), hj («hjelpe») og med g foran i («gir»).",
+     "pages": {
+      "book": "smaboker-k628-kanduhjelpe",
+      "color": null,
+      "talk": "smaboker-k631-kanduhjelpe"
+     }
+    },
+    {
+     "id": "gjett-hva-jeg-har",
+     "title": "Gjett hva jeg har!",
+     "line": "Nytt på steg 16: j-lyden skrevet med gj («gjett», «igjen») og v-lyden skrevet med hv («hva», «hvit»).",
+     "pages": {
+      "book": "smaboker-k628-gjetthvajeghar",
+      "color": null,
+      "talk": "smaboker-k631-gjetthvajeghar"
+     }
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "slug": "steg-17",
+   "hasPage": true,
+   "skill": "stum d, g og t",
+   "sounds": [
+    {
+     "spelling": "nd"
+    },
+    {
+     "spelling": "ld"
+    },
+    {
+     "spelling": "rd"
+    },
+    {
+     "spelling": "d",
+     "example": "glad"
+    },
+    {
+     "spelling": "t",
+     "example": "huset"
+    },
+    {
+     "spelling": "ig"
+    },
+    {
+     "spelling": "gl"
+    },
+    {
+     "spelling": "lv"
+    },
+    {
+     "spelling": "dt"
+    },
+    {
+     "spelling": "eg"
+    },
+    {
+     "spelling": "øg"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "grades": [
+    2,
+    2
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "m"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "n"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "å"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "b"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "k"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "ø"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "h"
+      },
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "æ"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "c"
+      },
+      {
+       "spelling": "q"
+      },
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "x",
+       "example": "taxi"
+      },
+      {
+       "spelling": "x",
+       "example": "xylofon"
+      },
+      {
+       "spelling": "z"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "a",
+       "example": "katt"
+      },
+      {
+       "spelling": "e",
+       "example": "hest"
+      },
+      {
+       "spelling": "i",
+       "example": "fisk"
+      },
+      {
+       "spelling": "o",
+       "example": "ost"
+      },
+      {
+       "spelling": "u",
+       "example": "buss"
+      },
+      {
+       "spelling": "y",
+       "example": "sykkel"
+      },
+      {
+       "spelling": "æ",
+       "example": "færre"
+      },
+      {
+       "spelling": "ø",
+       "example": "søppel"
+      },
+      {
+       "spelling": "å",
+       "example": "måtte"
+      },
+      {
+       "spelling": "o",
+       "example": "hopp"
+      },
+      {
+       "spelling": "o",
+       "example": "sove"
+      },
+      {
+       "spelling": "e",
+       "example": "verden"
+      },
+      {
+       "spelling": "e",
+       "example": "her"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "bb"
+      },
+      {
+       "spelling": "dd"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "gg"
+      },
+      {
+       "spelling": "kk"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "nn"
+      },
+      {
+       "spelling": "pp"
+      },
+      {
+       "spelling": "rr"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "tt"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "ei"
+      },
+      {
+       "spelling": "øy"
+      },
+      {
+       "spelling": "au"
+      },
+      {
+       "spelling": "ai"
+      },
+      {
+       "spelling": "oi"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "ng"
+      },
+      {
+       "spelling": "nk"
+      },
+      {
+       "spelling": "gn"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "sounds": [
+      {
+       "spelling": "sj"
+      },
+      {
+       "spelling": "skj"
+      },
+      {
+       "spelling": "sk"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "sounds": [
+      {
+       "spelling": "kj"
+      },
+      {
+       "spelling": "tj"
+      },
+      {
+       "spelling": "k",
+       "example": "kino"
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "sounds": [
+      {
+       "spelling": "gj"
+      },
+      {
+       "spelling": "hj"
+      },
+      {
+       "spelling": "lj"
+      },
+      {
+       "spelling": "dj"
+      },
+      {
+       "spelling": "g",
+       "example": "geit"
+      },
+      {
+       "spelling": "hv"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Småbøker for 2. trinn, steg 17: stum d, g og t",
+   "metaDescription": "Småbøker til utskrift for 2. trinn, steg 17: stum d, g og t. Hver bok brettes av ett ark og har spørsmål å snakke om etter lesingen.",
+   "books": [
+    {
+     "id": "hunden-pa-bordet",
+     "title": "Hunden på bordet",
+     "line": "Nytt på steg 17: bokstaver som skrives, men ikke høres: d-en i «hunden» og «bordet», og t-en til slutt i «bordet» og «gulvet».",
+     "pages": {
+      "book": "smaboker-k628-hundenpabordet",
+      "color": null,
+      "talk": "smaboker-k631-hundenpabordet"
+     }
+    },
+    {
+     "id": "regn-pa-garden",
+     "title": "Regn på gården",
+     "line": "Nytt på steg 17: «regn» og «regner» sies «rein» og «reiner», d-en i «gården» høres ikke, og t-en i «fjøset» høres ikke.",
+     "pages": {
+      "book": "smaboker-k628-regnpagarden",
+      "color": null,
+      "talk": "smaboker-k631-regnpagarden"
+     }
+    },
+    {
+     "id": "en-fugl-ved-vinduet",
+     "title": "En fugl ved vinduet",
+     "line": "Nytt på steg 17: g-en i «fugl», d-en i «ved» og t-en i «vinduet» og «treet» høres ikke.",
+     "pages": {
+      "book": "smaboker-k628-enfuglvedvinduet",
+      "color": null,
+      "talk": "smaboker-k631-enfuglvedvinduet"
+     }
+    },
+    {
+     "id": "det-rode-huset",
+     "title": "Det røde huset",
+     "line": "Nytt på steg 17: t-en til slutt i «huset» og «vinduet» høres ikke, og d-en i «kveld» høres ikke.",
+     "pages": {
+      "book": "smaboker-k628-detrodehuset",
+      "color": null,
+      "talk": "smaboker-k631-detrodehuset"
+     }
+    },
+    {
+     "id": "god-kveld-bjorn",
+     "title": "God kveld, bjørn!",
+     "line": "Nytt på steg 17: d-en i «god», «godt» og «kveld» høres ikke.",
+     "pages": {
+      "book": "smaboker-k628-godkveldbjorn",
+      "color": null,
+      "talk": "smaboker-k631-godkveldbjorn"
+     }
+    },
+    {
+     "id": "bondens-lengste-dag",
+     "title": "Bondens lengste dag",
+     "line": "Nytt på steg 17: d-en i «bonden» og «kvelden» og t-en i «fjøset» høres ikke.",
+     "pages": {
+      "book": "smaboker-k628-bondenslengstedag",
+      "color": null,
+      "talk": "smaboker-k631-bondenslengstedag"
+     }
     }
    ]
   }
@@ -2668,6 +4265,110 @@
      "cover": {
       "theme": "birds 2",
       "noun": "magpie"
+     }
+    },
+    {
+     "id": "rommet-mitt",
+     "title": "Rommet mitt",
+     "pictureWords": [
+      "senga",
+      "lampa",
+      "katten"
+     ],
+     "newWords": [
+      "rommet"
+     ],
+     "pages": {
+      "book": "smaboker-k629-rommetmitt",
+      "color": "smaboker-k630-rommetmitt",
+      "talk": "smaboker-k631-rommetmitt"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "lamp"
+     }
+    },
+    {
+     "id": "pa-badet",
+     "title": "På badet",
+     "pictureWords": [
+      "tannbørsten",
+      "kammen",
+      "badekaret"
+     ],
+     "newWords": [
+      "badet"
+     ],
+     "pages": {
+      "book": "smaboker-k629-pabadet",
+      "color": "smaboker-k630-pabadet",
+      "talk": "smaboker-k631-pabadet"
+     },
+     "cover": {
+      "theme": "At the Supermarket",
+      "noun": "toothbrush"
+     }
+    },
+    {
+     "id": "liten-og-stor",
+     "title": "Liten og stor",
+     "pictureWords": [
+      "bilen",
+      "bussen",
+      "toget"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-litenogstor",
+      "color": "smaboker-k630-litenogstor",
+      "talk": "smaboker-k631-litenogstor"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "car"
+     }
+    },
+    {
+     "id": "lekekassa",
+     "title": "Lekekassa",
+     "pictureWords": [
+      "robot",
+      "dukke",
+      "hamster"
+     ],
+     "newWords": [
+      "lekekassa",
+      "kassa"
+     ],
+     "pages": {
+      "book": "smaboker-k629-lekekassa",
+      "color": "smaboker-k630-lekekassa",
+      "talk": "smaboker-k631-lekekassa"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "robot"
+     }
+    },
+    {
+     "id": "i-hagen",
+     "title": "I hagen",
+     "pictureWords": [
+      "tulipan",
+      "sommerfugl",
+      "meitemark"
+     ],
+     "newWords": [
+      "hagen"
+     ],
+     "pages": {
+      "book": "smaboker-k629-ihagen",
+      "color": "smaboker-k630-ihagen",
+      "talk": "smaboker-k631-ihagen"
+     },
+     "cover": {
+      "theme": "spring",
+      "noun": "tulip"
      }
     }
    ]
@@ -2833,6 +4534,115 @@
       "theme": "insects and bugs",
       "noun": "snail"
      }
+    },
+    {
+     "id": "i-svommehallen",
+     "title": "I svømmehallen",
+     "pictureWords": [
+      "badedrakt",
+      "svømmebriller",
+      "svømme"
+     ],
+     "newWords": [
+      "svømmehallen"
+     ],
+     "pages": {
+      "book": "smaboker-k629-isvommehallen",
+      "color": null,
+      "talk": "smaboker-k631-isvommehallen"
+     },
+     "cover": {
+      "theme": "accessories",
+      "noun": "goggles"
+     }
+    },
+    {
+     "id": "kveldsstell",
+     "title": "Kveldsstell",
+     "pictureWords": [
+      "pysj",
+      "tannbørsten",
+      "månen"
+     ],
+     "newWords": [
+      "kveldsstell",
+      "pusser",
+      "meg"
+     ],
+     "pages": {
+      "book": "smaboker-k629-kveldsstell",
+      "color": null,
+      "talk": "smaboker-k631-kveldsstell"
+     },
+     "cover": {
+      "theme": "clothing",
+      "noun": "pajamas"
+     }
+    },
+    {
+     "id": "hva-er-i-skolesekken",
+     "title": "Hva er i skolesekken?",
+     "pictureWords": [
+      "sekken",
+      "bok",
+      "sokk"
+     ],
+     "newWords": [
+      "skolesekken"
+     ],
+     "pages": {
+      "book": "smaboker-k629-hvaeriskolesekken",
+      "color": "smaboker-k630-hvaeriskolesekken",
+      "talk": "smaboker-k631-hvaeriskolesekken"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "backpack"
+     }
+    },
+    {
+     "id": "vi-vasker-opp",
+     "title": "Vi vasker opp",
+     "pictureWords": [
+      "skjea",
+      "glasset",
+      "gryta"
+     ],
+     "newWords": [
+      "vasker",
+      "opp"
+     ],
+     "pages": {
+      "book": "smaboker-k629-vivaskeropp",
+      "color": "smaboker-k630-vivaskeropp",
+      "talk": "smaboker-k631-vivaskeropp"
+     },
+     "cover": {
+      "theme": "kitchen tools",
+      "noun": "glass"
+     }
+    },
+    {
+     "id": "kosedyr",
+     "title": "Kosedyr",
+     "pictureWords": [
+      "elefanten",
+      "pandaen",
+      "bamsen"
+     ],
+     "newWords": [
+      "kosedyr",
+      "få"
+     ],
+     "pages": {
+      "book": "smaboker-k629-kosedyr",
+      "color": "smaboker-k630-kosedyr",
+      "talk": "smaboker-k631-kosedyr"
+     },
+     "cover": {
+      "theme": "animals",
+      "noun": "panda"
+     }
     }
    ]
   },
@@ -2993,6 +4803,1064 @@
      "cover": {
       "theme": "camping",
       "noun": "fish"
+     }
+    },
+    {
+     "id": "vi-sar-solsikker",
+     "title": "Vi sår solsikker",
+     "pictureWords": [
+      "spade",
+      "kanna",
+      "solsikka"
+     ],
+     "newWords": [
+      "solsikker"
+     ],
+     "pages": {
+      "book": "smaboker-k629-visarsolsikker",
+      "color": null,
+      "talk": "smaboker-k631-visarsolsikker"
+     },
+     "cover": {
+      "theme": "flowers",
+      "noun": "sunflower"
+     }
+    },
+    {
+     "id": "hos-tannlegen",
+     "title": "Hos tannlegen",
+     "pictureWords": [
+      "tann",
+      "munnen",
+      "tannbørste"
+     ],
+     "newWords": [
+      "tannlegen"
+     ],
+     "pages": {
+      "book": "smaboker-k629-hostannlegen",
+      "color": null,
+      "talk": "smaboker-k631-hostannlegen"
+     },
+     "cover": null
+    },
+    {
+     "id": "fra-ull-til-votter",
+     "title": "Fra ull til votter",
+     "pictureWords": [
+      "sauen",
+      "garn",
+      "votter"
+     ],
+     "newWords": [
+      "ulla",
+      "strikker"
+     ],
+     "pages": {
+      "book": "smaboker-k629-fraulltilvotter",
+      "color": null,
+      "talk": "smaboker-k631-fraulltilvotter"
+     },
+     "cover": {
+      "theme": "activities",
+      "noun": "knitting"
+     }
+    },
+    {
+     "id": "pa-lekeplassen",
+     "title": "På lekeplassen",
+     "pictureWords": [
+      "sandkassa",
+      "sklia",
+      "huska"
+     ],
+     "newWords": [
+      "lekeplassen",
+      "ned"
+     ],
+     "pages": {
+      "book": "smaboker-k629-palekeplassen",
+      "color": null,
+      "talk": "smaboker-k631-palekeplassen"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "slide"
+     }
+    },
+    {
+     "id": "fuglene-far-mat",
+     "title": "Fuglene får mat",
+     "pictureWords": [
+      "frø",
+      "blåmeisen",
+      "ekornet"
+     ],
+     "newWords": [
+      "fuglene",
+      "kongle"
+     ],
+     "pages": {
+      "book": "smaboker-k629-fuglenefarmat",
+      "color": null,
+      "talk": "smaboker-k631-fuglenefarmat"
+     },
+     "cover": null
+    }
+   ]
+  },
+  {
+   "level": "D",
+   "slug": "niva-d",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Småbøker med bilder til utskrift, nivå D | 1. trinn",
+   "metaDescription": "Småbøker med bilder til utskrift, nivå D: fortellinger og faktabøker med to setninger på siden og mindre hjelp fra bildet. For lesetrening på 1. trinn.",
+   "books": [
+    {
+     "id": "hostferie",
+     "title": "Høstferie",
+     "pictureWords": [
+      "kantareller",
+      "elg",
+      "bålet"
+     ],
+     "newWords": [
+      "høstferie",
+      "steker"
+     ],
+     "pages": {
+      "book": "smaboker-k629-hostferie",
+      "color": null,
+      "talk": "smaboker-k631-hostferie"
+     },
+     "cover": null
+    },
+    {
+     "id": "bussen-til-skolen",
+     "title": "Bussen til skolen",
+     "pictureWords": [
+      "venter",
+      "bussen",
+      "matpakka"
+     ],
+     "newWords": [
+      "matpakka"
+     ],
+     "pages": {
+      "book": "smaboker-k629-bussentilskolen",
+      "color": null,
+      "talk": "smaboker-k631-bussentilskolen"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "bus"
+     }
+    },
+    {
+     "id": "vi-baker-boller",
+     "title": "Vi baker boller",
+     "pictureWords": [
+      "deigen",
+      "kjevle",
+      "bollen"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-vibakerboller",
+      "color": null,
+      "talk": "smaboker-k631-vibakerboller"
+     },
+     "cover": {
+      "theme": "desserts and sweets",
+      "noun": "cinnamon_roll"
+     }
+    },
+    {
+     "id": "hostblader",
+     "title": "Høstblader",
+     "pictureWords": [
+      "treet",
+      "haug",
+      "blad"
+     ],
+     "newWords": [
+      "høstblader",
+      "bladene",
+      "håret"
+     ],
+     "pages": {
+      "book": "smaboker-k629-hostblader",
+      "color": null,
+      "talk": "smaboker-k631-hostblader"
+     },
+     "cover": {
+      "theme": "miscellaneous",
+      "noun": "leaf"
+     }
+    },
+    {
+     "id": "ser-du-meg-na",
+     "title": "Ser du meg nå?",
+     "pictureWords": [
+      "mørkt",
+      "refleks",
+      "refleksen"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-serdumegna",
+      "color": null,
+      "talk": "smaboker-k631-serdumegna"
+     },
+     "cover": null
+    },
+    {
+     "id": "vi-lager-snomann",
+     "title": "Vi lager snømann",
+     "pictureWords": [
+      "snømannen",
+      "gulrot",
+      "kaninen"
+     ],
+     "newWords": [
+      "snømann"
+     ],
+     "pages": {
+      "book": "smaboker-k629-vilagersnomann",
+      "color": "smaboker-k630-vilagersnomann",
+      "talk": "smaboker-k631-vilagersnomann"
+     },
+     "cover": {
+      "theme": "winter",
+      "noun": "snowman"
+     }
+    },
+    {
+     "id": "lovetannen",
+     "title": "Løvetannen",
+     "pictureWords": [
+      "løvetannen",
+      "bia",
+      "frøene"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-lovetannen",
+      "color": null,
+      "talk": "smaboker-k631-lovetannen"
+     },
+     "cover": null
+    },
+    {
+     "id": "under-sofaen",
+     "title": "Under sofaen",
+     "pictureWords": [
+      "sofaen",
+      "ball",
+      "kattungen"
+     ],
+     "newWords": [
+      "kattunge"
+     ],
+     "pages": {
+      "book": "smaboker-k629-undersofaen",
+      "color": "smaboker-k630-undersofaen",
+      "talk": "smaboker-k631-undersofaen"
+     },
+     "cover": {
+      "theme": "furniture",
+      "noun": "sofa"
+     }
+    },
+    {
+     "id": "pa-markedet",
+     "title": "På markedet",
+     "pictureWords": [
+      "honning",
+      "brunost",
+      "gulrot"
+     ],
+     "newWords": [
+      "markedet"
+     ],
+     "pages": {
+      "book": "smaboker-k629-pamarkedet",
+      "color": null,
+      "talk": "smaboker-k631-pamarkedet"
+     },
+     "cover": {
+      "theme": "breakfast",
+      "noun": "honey"
+     }
+    },
+    {
+     "id": "traktoren-kommer",
+     "title": "Traktoren kommer",
+     "pictureWords": [
+      "spade",
+      "traktoren",
+      "bussen"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-traktorenkommer",
+      "color": "smaboker-k630-traktorenkommer",
+      "talk": "smaboker-k631-traktorenkommer"
+     },
+     "cover": null
+    },
+    {
+     "id": "lekse-i-sola",
+     "title": "Lekse i sola",
+     "pictureWords": [
+      "boka",
+      "marihøne",
+      "blyant"
+     ],
+     "newWords": [
+      "marihøne"
+     ],
+     "pages": {
+      "book": "smaboker-k629-lekseisola",
+      "color": "smaboker-k630-lekseisola",
+      "talk": "smaboker-k631-lekseisola"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "book"
+     }
+    },
+    {
+     "id": "punktert",
+     "title": "Punktert!",
+     "pictureWords": [
+      "sykkelen",
+      "slangen",
+      "bobler",
+      "nøkkelen"
+     ],
+     "newWords": [
+      "punktert",
+      "hullet",
+      "hjulet"
+     ],
+     "pages": {
+      "book": "smaboker-k629-punktert",
+      "color": null,
+      "talk": "smaboker-k631-punktert"
+     },
+     "cover": null
+    },
+    {
+     "id": "hos-frisoren",
+     "title": "Hos frisøren",
+     "pictureWords": [
+      "frisøren",
+      "saksa",
+      "speilet"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-hosfrisoren",
+      "color": null,
+      "talk": "smaboker-k631-hosfrisoren"
+     },
+     "cover": {
+      "theme": "occupations",
+      "noun": "barber"
+     }
+    },
+    {
+     "id": "vi-maler",
+     "title": "Vi maler",
+     "pictureWords": [
+      "jordbær",
+      "sitron",
+      "appelsin"
+     ],
+     "newWords": [
+      "blander"
+     ],
+     "pages": {
+      "book": "smaboker-k629-vimaler",
+      "color": "smaboker-k630-vimaler",
+      "talk": "smaboker-k631-vimaler"
+     },
+     "cover": {
+      "theme": "fruits",
+      "noun": "strawberry"
+     }
+    },
+    {
+     "id": "larven",
+     "title": "Larven",
+     "pictureWords": [
+      "larven",
+      "blad",
+      "sommerfugl"
+     ],
+     "newWords": [
+      "skjer"
+     ],
+     "pages": {
+      "book": "smaboker-k629-larven",
+      "color": "smaboker-k630-larven",
+      "talk": "smaboker-k631-larven"
+     },
+     "cover": {
+      "theme": "spring",
+      "noun": "caterpillar"
+     }
+    },
+    {
+     "id": "ballen-hos-naboen",
+     "title": "Ballen hos naboen",
+     "pictureWords": [
+      "ballen",
+      "gjerdet",
+      "hunden"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-ballenhosnaboen",
+      "color": null,
+      "talk": "smaboker-k631-ballenhosnaboen"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "ball"
+     }
+    },
+    {
+     "id": "frokost-pa-senga",
+     "title": "Frokost på senga",
+     "pictureWords": [
+      "skive",
+      "melk",
+      "senga"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-frokostpasenga",
+      "color": null,
+      "talk": "smaboker-k631-frokostpasenga"
+     },
+     "cover": {
+      "theme": "furniture",
+      "noun": "bed"
+     }
+    },
+    {
+     "id": "pa-loftet",
+     "title": "På loftet",
+     "pictureWords": [
+      "lykt",
+      "hatt",
+      "toget"
+     ],
+     "newWords": [
+      "loftet"
+     ],
+     "pages": {
+      "book": "smaboker-k629-paloftet",
+      "color": null,
+      "talk": "smaboker-k631-paloftet"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "train"
+     }
+    },
+    {
+     "id": "regn-og-sol",
+     "title": "Regn og sol",
+     "pictureWords": [
+      "paraply",
+      "sola",
+      "regnbue"
+     ],
+     "newWords": [
+      "regn",
+      "regner"
+     ],
+     "pages": {
+      "book": "smaboker-k629-regnogsol",
+      "color": "smaboker-k630-regnogsol",
+      "talk": "smaboker-k631-regnogsol"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "umbrella"
+     }
+    },
+    {
+     "id": "en-tur-med-trikken",
+     "title": "En tur med trikken",
+     "pictureWords": [
+      "sekken",
+      "trikken",
+      "skogen"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-enturmedtrikken",
+      "color": null,
+      "talk": "smaboker-k631-enturmedtrikken"
+     },
+     "cover": null
+    },
+    {
+     "id": "nettet-til-edderkoppen",
+     "title": "Nettet til edderkoppen",
+     "pictureWords": [
+      "edderkoppen",
+      "nett",
+      "mygg",
+      "dråper"
+     ],
+     "newWords": [
+      "nettet",
+      "regner"
+     ],
+     "pages": {
+      "book": "smaboker-k629-nettettiledderkoppen",
+      "color": null,
+      "talk": "smaboker-k631-nettettiledderkoppen"
+     },
+     "cover": null
+    },
+    {
+     "id": "bom-bom",
+     "title": "Bom, bom!",
+     "pictureWords": [
+      "tromme",
+      "døra",
+      "fela"
+     ],
+     "newWords": [
+      "banker"
+     ],
+     "pages": {
+      "book": "smaboker-k629-bombom",
+      "color": null,
+      "talk": "smaboker-k631-bombom"
+     },
+     "cover": {
+      "theme": "music",
+      "noun": "drum"
+     }
+    },
+    {
+     "id": "pa-hytta",
+     "title": "På hytta",
+     "pictureWords": [
+      "hytta",
+      "kjelen",
+      "lykta"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-pahytta",
+      "color": null,
+      "talk": "smaboker-k631-pahytta"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "cabin"
+     }
+    },
+    {
+     "id": "pannekaker",
+     "title": "Pannekaker",
+     "pictureWords": [
+      "egg",
+      "pannekaka",
+      "panna",
+      "hatt"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-pannekaker",
+      "color": "smaboker-k630-pannekaker",
+      "talk": "smaboker-k631-pannekaker"
+     },
+     "cover": null
+    },
+    {
+     "id": "i-morket",
+     "title": "I mørket",
+     "pictureWords": [
+      "lykta",
+      "stjerne",
+      "månen"
+     ],
+     "newWords": [
+      "mørket"
+     ],
+     "pages": {
+      "book": "smaboker-k629-imorket",
+      "color": null,
+      "talk": "smaboker-k631-imorket"
+     },
+     "cover": {
+      "theme": "tools",
+      "noun": "flashlight"
+     }
+    }
+   ]
+  },
+  {
+   "level": "E",
+   "slug": "niva-e",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Småbøker med bilder til utskrift, nivå E | 1. trinn",
+   "metaDescription": "Småbøker med bilder til utskrift, nivå E: fortellinger og faktabøker med to setninger og opptil tolv ord på siden. For lesetrening på 1. trinn.",
+   "books": [
+    {
+     "id": "fastelavn",
+     "title": "Fastelavn",
+     "pictureWords": [
+      "krone",
+      "kanin",
+      "boller"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-fastelavn",
+      "color": null,
+      "talk": "smaboker-k631-fastelavn"
+     },
+     "cover": {
+      "theme": "accessories",
+      "noun": "crown"
+     }
+    },
+    {
+     "id": "egget-i-snoen",
+     "title": "Egget i snøen",
+     "pictureWords": [
+      "hytta",
+      "spade",
+      "egget"
+     ],
+     "newWords": [
+      "gjemmer"
+     ],
+     "pages": {
+      "book": "smaboker-k629-eggetisnoen",
+      "color": "smaboker-k630-eggetisnoen",
+      "talk": "smaboker-k631-eggetisnoen"
+     },
+     "cover": {
+      "theme": "easter",
+      "noun": "egg"
+     }
+    },
+    {
+     "id": "en-drape-honning",
+     "title": "En dråpe honning",
+     "pictureWords": [
+      "bia",
+      "bikuben",
+      "honning"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-endrapehonning",
+      "color": null,
+      "talk": "smaboker-k631-endrapehonning"
+     },
+     "cover": {
+      "theme": "breakfast",
+      "noun": "honey"
+     }
+    },
+    {
+     "id": "slik-vokser-en-frosk",
+     "title": "Slik vokser en frosk",
+     "pictureWords": [
+      "frosken",
+      "rumpetroll",
+      "frosk"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-slikvokserenfrosk",
+      "color": null,
+      "talk": "smaboker-k631-slikvokserenfrosk"
+     },
+     "cover": null
+    },
+    {
+     "id": "lucia",
+     "title": "Lucia",
+     "pictureWords": [
+      "Lucia",
+      "stjerne",
+      "lussekatt"
+     ],
+     "newWords": [
+      "håret"
+     ],
+     "pages": {
+      "book": "smaboker-k629-lucia",
+      "color": null,
+      "talk": "smaboker-k631-lucia"
+     },
+     "cover": null
+    },
+    {
+     "id": "pepperkakemannen",
+     "title": "Pepperkakemannen",
+     "pictureWords": [
+      "kjevle",
+      "pepperkakemann",
+      "nesa"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-pepperkakemannen",
+      "color": null,
+      "talk": "smaboker-k631-pepperkakemannen"
+     },
+     "cover": {
+      "theme": "christmas",
+      "noun": "gingerbread"
+     }
+    },
+    {
+     "id": "vondt-i-oret",
+     "title": "Vondt i øret",
+     "pictureWords": [
+      "øret",
+      "legen",
+      "bamsen"
+     ],
+     "newWords": [
+      "vondt",
+      "øret"
+     ],
+     "pages": {
+      "book": "smaboker-k629-vondtioret",
+      "color": null,
+      "talk": "smaboker-k631-vondtioret"
+     },
+     "cover": {
+      "theme": "body parts",
+      "noun": "ear"
+     }
+    },
+    {
+     "id": "hva-blir-det-til",
+     "title": "Hva blir det til?",
+     "pictureWords": [
+      "papir",
+      "boks",
+      "bussen"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-hvablirdettil",
+      "color": null,
+      "talk": "smaboker-k631-hvablirdettil"
+     },
+     "cover": {
+      "theme": "At the Supermarket",
+      "noun": "can"
+     }
+    },
+    {
+     "id": "mamma-er-fisker",
+     "title": "Mamma er fisker",
+     "pictureWords": [
+      "båten",
+      "måke",
+      "fisk"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-mammaerfisker",
+      "color": null,
+      "talk": "smaboker-k631-mammaerfisker"
+     },
+     "cover": null
+    },
+    {
+     "id": "sauene-skal-hjem",
+     "title": "Sauene skal hjem",
+     "pictureWords": [
+      "fjellet",
+      "bjelle",
+      "sauene"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-saueneskalhjem",
+      "color": "smaboker-k630-saueneskalhjem",
+      "talk": "smaboker-k631-saueneskalhjem"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "sheep"
+     }
+    },
+    {
+     "id": "storesoster-over",
+     "title": "Storesøster øver",
+     "pictureWords": [
+      "trompet",
+      "ku",
+      "scenen"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-storesosterover",
+      "color": null,
+      "talk": "smaboker-k631-storesosterover"
+     },
+     "cover": {
+      "theme": "music",
+      "noun": "trumpet"
+     }
+    },
+    {
+     "id": "hvor-er-ringen",
+     "title": "Hvor er ringen?",
+     "pictureWords": [
+      "ringen",
+      "buksa",
+      "skoen"
+     ],
+     "newWords": [
+      "gifter"
+     ],
+     "pages": {
+      "book": "smaboker-k629-hvorerringen",
+      "color": null,
+      "talk": "smaboker-k631-hvorerringen"
+     },
+     "cover": {
+      "theme": "accessories",
+      "noun": "ring"
+     }
+    },
+    {
+     "id": "id-hos-fatima",
+     "title": "Id hos Fatima",
+     "pictureWords": [
+      "kjole",
+      "godteri",
+      "telefonen",
+      "bilde"
+     ],
+     "newWords": [
+      "mubarak"
+     ],
+     "pages": {
+      "book": "smaboker-k629-idhosfatima",
+      "color": null,
+      "talk": "smaboker-k631-idhosfatima"
+     },
+     "cover": {
+      "theme": "clothing",
+      "noun": "dress"
+     }
+    },
+    {
+     "id": "et-brev-til-tannfeen",
+     "title": "Et brev til tannfeen",
+     "pictureWords": [
+      "tann",
+      "skive",
+      "brev"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-etbrevtiltannfeen",
+      "color": null,
+      "talk": "smaboker-k631-etbrevtiltannfeen"
+     },
+     "cover": {
+      "theme": "post office",
+      "noun": "letter"
+     }
+    },
+    {
+     "id": "alarmen-uler",
+     "title": "Alarmen uler",
+     "pictureWords": [
+      "døra",
+      "bjørka",
+      "læreren"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-alarmenuler",
+      "color": null,
+      "talk": "smaboker-k631-alarmenuler"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "door"
+     }
+    },
+    {
+     "id": "kampen-er-i-gang",
+     "title": "Kampen er i gang",
+     "pictureWords": [
+      "fløyta",
+      "ballen",
+      "medalje"
+     ],
+     "newWords": [
+      "skyter"
+     ],
+     "pages": {
+      "book": "smaboker-k629-kampenerigang",
+      "color": null,
+      "talk": "smaboker-k631-kampenerigang"
+     },
+     "cover": {
+      "theme": "activities",
+      "noun": "soccer"
+     }
+    },
+    {
+     "id": "lyn-og-torden",
+     "title": "Lyn og torden",
+     "pictureWords": [
+      "lyn",
+      "vinduet",
+      "sola"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-lynogtorden",
+      "color": null,
+      "talk": "smaboker-k631-lynogtorden"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "lightning"
+     }
+    },
+    {
+     "id": "det-rykker-i-snora",
+     "title": "Det rykker i snora",
+     "pictureWords": [
+      "redningsvest",
+      "blåskjell",
+      "krabbe"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-detrykkerisnora",
+      "color": null,
+      "talk": "smaboker-k631-detrykkerisnora"
+     },
+     "cover": null
+    },
+    {
+     "id": "en-potet-blir-til-ti",
+     "title": "En potet blir til ti",
+     "pictureWords": [
+      "potet",
+      "kanna",
+      "spaden"
+     ],
+     "newWords": [
+      "jorda"
+     ],
+     "pages": {
+      "book": "smaboker-k629-enpotetblirtilti",
+      "color": "smaboker-k630-enpotetblirtilti",
+      "talk": "smaboker-k631-enpotetblirtilti"
+     },
+     "cover": {
+      "theme": "vegetables",
+      "noun": "potato"
+     }
+    },
+    {
+     "id": "pakken-fra-farmor",
+     "title": "Pakken fra farmor",
+     "pictureWords": [
+      "pakke",
+      "genser",
+      "rakett"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-pakkenfrafarmor",
+      "color": null,
+      "talk": "smaboker-k631-pakkenfrafarmor"
+     },
+     "cover": {
+      "theme": "post office",
+      "noun": "package"
+     }
+    },
+    {
+     "id": "vi-flytter",
+     "title": "Vi flytter",
+     "pictureWords": [
+      "bilen",
+      "nøkkelen",
+      "ball"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-viflytter",
+      "color": null,
+      "talk": "smaboker-k631-viflytter"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "van"
+     }
+    },
+    {
+     "id": "hoyt-over-byen",
+     "title": "Høyt over byen",
+     "pictureWords": [
+      "blokka",
+      "vinduet",
+      "byen",
+      "bussen"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-hoytoverbyen",
+      "color": null,
+      "talk": "smaboker-k631-hoytoverbyen"
+     },
+     "cover": null
+    },
+    {
+     "id": "den-glemte-notta",
+     "title": "Den glemte nøtta",
+     "pictureWords": [
+      "ekornet",
+      "nøtt",
+      "tre"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-denglemtenotta",
+      "color": null,
+      "talk": "smaboker-k631-denglemtenotta"
+     },
+     "cover": {
+      "theme": "miscellaneous",
+      "noun": "acorn"
      }
     }
    ]

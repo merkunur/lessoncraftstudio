@@ -5,14 +5,16 @@
 0. **THE 2x USAGE PERIOD IS ON (operator 2026-12-21): PLAN §0.0 first.** Swedish, French, Norwegian and Dutch in parallel, up to
    12 Opus agents (5 rendering). Where a line below says "2 agents" or "Swedish only / next language after", §0.0 wins.
    Ready: `scripts/daily/shared-put.js` (tested), `lcs-stage-d/stage-p/` (RESERVED.md, PRIMER-COMMON.md, folders per language).
-   **State after round 1 (LOG 2026-12-21, night 4).** Register of every batch, its agent, numbers and state: `lcs-stage-d/stage-p/RESERVED.md`
-   (read it first); briefs `stage-p/briefs/`, progress `stage-p/progress/<batch>.md`, review findings `stage-p/<loc>/<batch>/REVIEW*.tsv`.
-   - **Readers:** live sv 177, nl 60, no 60, fr 0 (60 in the fix round). Written or being written: sv 2b (60, fixes) + 1b (63) = 300; nl 2a (65), 1b (57); no 2a, 1b;
-     then nl 2b/2c, no 2b/2c, fr 1b/2a/2b/2c (`RDR-NEXT.md`, titles in `stage-p/<loc>/PLAN-300.md`).
-     Publish: `stage-p/publish/pub.sh <name> <loc> <READY-ids> <zips> dry|go` → `after-publish.sh rdr k628,k629,k630,k631` → `live-list.sh` → `build-hubs.js … --locale=` → `gate-hubs.js` → deploy.
+   **State after round 2 (LOG 2026-12-22).** Register of every batch, its agent, numbers and state: `lcs-stage-d/stage-p/RESERVED.md`
+   (read it first, also its last section "Owed"); briefs `stage-p/briefs/`, progress `stage-p/progress/<batch>.md`, review findings `stage-p/<loc>/<batch>/REVIEW*.tsv`.
+   - **Readers:** live sv 237, nl 182, no 180, fr 60. In work: sv 1b (the last 63); nl 2b (55), then 2c (63); no 2b (60), then 2c (60);
+     fr 1b (60, in review), 2a (60), 2b (60), then 2c (60) (`RDR-NEXT.md`, titles in `stage-p/<loc>/PLAN-300.md`).
+     Publish: `stage-p/publish/pubq.sh "<name> <loc> <READY-ids> <zip folder>"` (trial, then live only when the trial is clean; in place: `pub-upd.sh` + `updman.js`) → in the clean copy
+     `after-publish.sh rdr k628,k629,k630,k631` → `live-list.sh <loc>` → `build-hubs.js <live> --locale=` → `gate-hubs.js --live= --locale=` → deploy.
    - **Pages:** sv svenska + maths förskoleklass (35 types, in review), svenska/thinking åk 1-3 and fr CP français being built, sv NO/SO förskoleklass being built; then sv world åk 1, 2, 3; fr GS/CE1/CE2; nl; no (lists `frontend/content/units/lists/`, plans `year/YEAR-ADAPT.<loc>.*`).
    - **Then:** units with notes and guides, checks, sub lessons, checklist pages per subject (HOWTO.md), native review of `stage-p/platform/STRINGS.{fr,nl,no}.md`, preschool themes ×4, defects per language, the one maker release, the Finnish prompt.
-   - A commit during parallel work: a clean worktree with only the finished files (`stage-p/publish/wt-files.sh` is the example), gates there, commit, `git reset --mixed <sha>` in the main folder, push.
+   - A commit during parallel work: a clean worktree with only the finished files (`stage-p/publish/wt-files.sh` is the example), gates there, commit, `git reset --mixed <sha>` in the main folder, push. The copy needs
+     `out/teaching-graph/decks.tsv`, `out/curricula/<l>` and, of `out/makers`, `versions.json` + each maker's current `templates.json`: without them `build-assets.js` gives hundreds of lessons a wrong maker link.
 1. **Measure:** `node scripts/daily/status.js` → `STATUS.md` (measured rows per language + the document index). The
    measurement wins over any prose.
 2. **Read PLAN.md §0 first** (cost discipline, the per-language recipe and budgets), then §13 and only the Part section of

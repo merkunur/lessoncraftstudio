@@ -73,6 +73,9 @@ const levelsOfLoc = () => { const own = path.join(__dirname, `gate.${LOC}.js`); 
 const SAYS_FREE = /\bfree\b|\bkostenlos|\bgratis\b|\bumsonst\b|(?<!\p{L})(?:avgiftsfri|gratuit|kosteloos|kosteloze|kostnadsfri|vederlagsfri)\p{L}*/iu;
 /** nothing asks the child to guess from the picture */
 const GUESS_WORDS = /\bguess|\berrat|\bratet\b|\braten\b|(?<!\p{L})giss\p{L}*/iu;
+/** a book's own title («Gjett hva jeg har!», a guessing game) and ONE quoted example word of a new sound (gj «gjett») are not
+ *  advice to guess (2026-12-22); every other text is read whole */
+const adviceIn = (v) => (/\/[^/]+\.title$/.test(v.where) ? '' : v.text.replace(/«[^»\s]+»/gu, '«»'));
 const SAYS_GUESS = { test: (t) => GUESS_WORDS.test(t) || !!(L().guess && L().guess.test(t)) };
 const unitOf = (id) => id.replace(/-/g, '');
 const norm = (s) => String(s || '').toLowerCase().replace(/\s+/g, ' ').trim();
@@ -222,7 +225,7 @@ function check({ hubs, ui, books, live, existing, uiUse }) {
   // H7: visible text
   for (const v of visibleTexts(hubs, ui)) {
     if (SAYS_FREE.test(v.text)) fail('H7', `${v.where} says "free" on the page: "${v.text}"`);
-    if (SAYS_GUESS.test(v.text)) fail('H7', `${v.where} speaks of guessing: "${v.text}"`);
+    if (SAYS_GUESS.test(adviceIn(v))) fail('H7', `${v.where} speaks of guessing: "${v.text}"`);
     if (!LEVEL_ANY_KEYS.has(v.key)) { const bare = levelNamedBare(v.text); if (bare) fail('H7', `${v.where} names "${bare}" without "about": "${v.text}"`); }
   }
   // H8: strings used and existing
@@ -351,6 +354,7 @@ function poison(base) {
     ]),
     ...(L().poison ? [
     ['H7', `${LOC}: a word for free in a visible string`, (c) => { c.ui.indexLead = L().poison[0]; }],
+    ['H7', `${LOC}: guessing advice in the line of a book`, (c) => { c.hubs.levels[0].books[0].line = L().poison[1]; }],
     ['H7', `${LOC}: guessing from the picture`, (c) => { c.ui.howPicture2 = L().poison[1]; }],
     ] : []),
     ['H8', 'a string no page uses', (c) => { c.ui.orphan = 'A sentence nobody reads.'; }],

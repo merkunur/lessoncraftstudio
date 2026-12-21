@@ -2952,3 +2952,10 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - 35 drawings (Nordic and French things) locked and stored; usable in readers as theme `sachunterricht`.
 - Traps: `build-hubs.js` without `--locale` emptied the English hubs on the PC (now refused); the server needs the taxonomy names of a new language BEFORE the first publish (dry-run log: "missing nl slug").
 - Next: HANDOFF item 0.
+
+**2026-12-22 (1) — PARALLEL ROUND 2: READERS LIVE sv 237, nl 182, no 180, fr 60 (first French books on the site).**
+- 641 more reader pages; Swedish 300 books written, the last 63 in review; French 1b in its fix round, 2a, 2b and nl 2b, no 2b in writing. Every batch: one native + pedagogical review, one fix round.
+- French programme "Sciences et technologie" cycle 2 (2026) registered (`scripts/curricula/sciences-fr.js`, 77 goals); the CE2 lesson for gram and kilogram is owed (RESERVED.md "Owed").
+- 58 drawings more, locked and stored; 9 for French books on the PC, uploaded with the next ones.
+- Traps: `build-assets.js` in a clean copy needs `out/makers` data (else hundreds of wrong maker links); every reader batch lists ALL its own words; the guessing rule of `gate-hubs.js` allows a book's title and one quoted example word.
+- Next: HANDOFF item 0.

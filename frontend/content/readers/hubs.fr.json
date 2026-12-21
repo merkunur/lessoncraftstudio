@@ -1,0 +1,4111 @@
+{
+ "locale": "fr",
+ "minBooks": 3,
+ "index": {
+  "metaTitle": "Petits livres à imprimer pour la lecture au CP",
+  "metaDescription": "Petits livres pour apprendre à lire au CP : des livres déchiffrables, étape par étape, et des livres illustrés par niveau. À imprimer et à plier."
+ },
+ "sets": [
+  {
+   "n": 2,
+   "slug": "etape-2",
+   "hasPage": true,
+   "skill": "s, m, f et e",
+   "sounds": [
+    {
+     "spelling": "s"
+    },
+    {
+     "spelling": "ss"
+    },
+    {
+     "spelling": "m"
+    },
+    {
+     "spelling": "mm"
+    },
+    {
+     "spelling": "f"
+    },
+    {
+     "spelling": "ff"
+    },
+    {
+     "spelling": "e",
+     "example": "le"
+    },
+    {
+     "spelling": "e",
+     "example": "rame"
+    }
+   ],
+   "heart": [
+    "un",
+    "une"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "à"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "é"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "rr"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Petits livres déchiffrables CP, étape 2 : s, m, f et e",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 2 : s, m, f et e. Mots-outils : un, une. Une feuille à plier par livre, avec des questions.",
+   "books": [
+    {
+     "id": "la-rame",
+     "title": "La rame",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-larame",
+      "color": null,
+      "talk": "petits-livres-k631-larame"
+     }
+    },
+    {
+     "id": "sami-mime",
+     "title": "Sami mime",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-samimime",
+      "color": null,
+      "talk": "petits-livres-k631-samimime"
+     }
+    },
+    {
+     "id": "le-sofa",
+     "title": "Le sofa",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-lesofa",
+      "color": null,
+      "talk": "petits-livres-k631-lesofa"
+     }
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "slug": "etape-3",
+   "hasPage": true,
+   "skill": "ch, ou, v et j",
+   "sounds": [
+    {
+     "spelling": "ch"
+    },
+    {
+     "spelling": "ou"
+    },
+    {
+     "spelling": "où"
+    },
+    {
+     "spelling": "v"
+    },
+    {
+     "spelling": "j"
+    }
+   ],
+   "heart": [
+    "les"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "à"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "é"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "rr"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "e",
+       "example": "le"
+      },
+      {
+       "spelling": "e",
+       "example": "rame"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Petits livres déchiffrables CP, étape 3 : ch, ou, v et j",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 3 : ch, ou, v et j. Mot-outil : les. Une feuille à plier par livre et une fiche pour parler du texte.",
+   "books": [
+    {
+     "id": "la-mouche",
+     "title": "La mouche",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-lamouche",
+      "color": null,
+      "talk": "petits-livres-k631-lamouche"
+     }
+    },
+    {
+     "id": "le-velo-sale",
+     "title": "Le vélo sale",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-levelosale",
+      "color": null,
+      "talk": "petits-livres-k631-levelosale"
+     }
+    },
+    {
+     "id": "le-chou",
+     "title": "Le chou",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-lechou",
+      "color": null,
+      "talk": "petits-livres-k631-lechou"
+     }
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "slug": "etape-4",
+   "hasPage": true,
+   "skill": "n, p et t",
+   "sounds": [
+    {
+     "spelling": "n"
+    },
+    {
+     "spelling": "nn"
+    },
+    {
+     "spelling": "p"
+    },
+    {
+     "spelling": "pp"
+    },
+    {
+     "spelling": "t"
+    },
+    {
+     "spelling": "tt"
+    }
+   ],
+   "heart": [
+    "des"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "à"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "é"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "rr"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "e",
+       "example": "le"
+      },
+      {
+       "spelling": "e",
+       "example": "rame"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "ch"
+      },
+      {
+       "spelling": "ou"
+      },
+      {
+       "spelling": "où"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "j"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Petits livres déchiffrables CP, étape 4 : n, p et t",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 4 : n, p et t. Mot-outil : des. Une feuille à plier par livre et une fiche pour parler du texte.",
+   "books": [
+    {
+     "id": "vive-la-soupe",
+     "title": "Vive la soupe !",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-vivelasoupe",
+      "color": null,
+      "talk": "petits-livres-k631-vivelasoupe"
+     }
+    },
+    {
+     "id": "nour-et-la-lune",
+     "title": "Nour et la lune",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-nouretlalune",
+      "color": null,
+      "talk": "petits-livres-k631-nouretlalune"
+     }
+    },
+    {
+     "id": "le-piano",
+     "title": "Le piano",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-lepiano",
+      "color": null,
+      "talk": "petits-livres-k631-lepiano"
+     }
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "slug": "etape-5",
+   "hasPage": true,
+   "skill": "d et lettres muettes",
+   "sounds": [
+    {
+     "spelling": "d"
+    },
+    {
+     "spelling": "dd"
+    },
+    {
+     "spelling": "s",
+     "example": "souris"
+    },
+    {
+     "spelling": "x",
+     "example": "deux"
+    },
+    {
+     "spelling": "t",
+     "example": "petit"
+    },
+    {
+     "spelling": "d",
+     "example": "grand"
+    },
+    {
+     "spelling": "p",
+     "example": "loup"
+    },
+    {
+     "spelling": "z",
+     "example": "riz"
+    },
+    {
+     "spelling": "c",
+     "example": "blanc"
+    },
+    {
+     "spelling": "g",
+     "example": "long"
+    },
+    {
+     "spelling": "b",
+     "example": "plomb"
+    },
+    {
+     "spelling": "l",
+     "example": "outil"
+    }
+   ],
+   "heart": [
+    "c’",
+    "mes",
+    "dans"
+   ],
+   "blends": true,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "à"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "é"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "rr"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "e",
+       "example": "le"
+      },
+      {
+       "spelling": "e",
+       "example": "rame"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "ch"
+      },
+      {
+       "spelling": "ou"
+      },
+      {
+       "spelling": "où"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "j"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "nn"
+      },
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "pp"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "tt"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Petits livres CP, étape 5 : d et lettres muettes",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 5 : d et lettres muettes. Une feuille à plier par livre et une fiche pour parler du texte.",
+   "books": [
+    {
+     "id": "ou-dort-le-chat",
+     "title": "Où dort le chat ?",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-oudortlechat",
+      "color": null,
+      "talk": "petits-livres-k631-oudortlechat"
+     }
+    },
+    {
+     "id": "la-pluie",
+     "title": "La pluie",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-lapluie",
+      "color": null,
+      "talk": "petits-livres-k631-lapluie"
+     }
+    },
+    {
+     "id": "la-moto-de-noe",
+     "title": "La moto de Noé",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-lamotodenoe",
+      "color": null,
+      "talk": "petits-livres-k631-lamotodenoe"
+     }
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "slug": "etape-6",
+   "hasPage": true,
+   "skill": "b, on et an",
+   "sounds": [
+    {
+     "spelling": "b"
+    },
+    {
+     "spelling": "bb"
+    },
+    {
+     "spelling": "on"
+    },
+    {
+     "spelling": "om"
+    },
+    {
+     "spelling": "an"
+    },
+    {
+     "spelling": "am"
+    }
+   ],
+   "heart": [
+    "y",
+    "ses"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "à"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "é"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "rr"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "e",
+       "example": "le"
+      },
+      {
+       "spelling": "e",
+       "example": "rame"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "ch"
+      },
+      {
+       "spelling": "ou"
+      },
+      {
+       "spelling": "où"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "j"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "nn"
+      },
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "pp"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "tt"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "dd"
+      },
+      {
+       "spelling": "s",
+       "example": "souris"
+      },
+      {
+       "spelling": "x",
+       "example": "deux"
+      },
+      {
+       "spelling": "t",
+       "example": "petit"
+      },
+      {
+       "spelling": "d",
+       "example": "grand"
+      },
+      {
+       "spelling": "p",
+       "example": "loup"
+      },
+      {
+       "spelling": "z",
+       "example": "riz"
+      },
+      {
+       "spelling": "c",
+       "example": "blanc"
+      },
+      {
+       "spelling": "g",
+       "example": "long"
+      },
+      {
+       "spelling": "b",
+       "example": "plomb"
+      },
+      {
+       "spelling": "l",
+       "example": "outil"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Petits livres déchiffrables CP, étape 6 : b, on et an",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 6 : b, on et an. Mots-outils : y, ses. Une feuille à plier par livre et une fiche pour parler du texte.",
+   "books": [
+    {
+     "id": "le-mouton-et-le-lion",
+     "title": "Le mouton et le lion",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-lemoutonetlelion",
+      "color": null,
+      "talk": "petits-livres-k631-lemoutonetlelion"
+     }
+    },
+    {
+     "id": "le-ballon-de-nina",
+     "title": "Le ballon de Nina",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-leballondenina",
+      "color": null,
+      "talk": "petits-livres-k631-leballondenina"
+     }
+    },
+    {
+     "id": "bonjour-maman",
+     "title": "Bonjour, maman !",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-bonjourmaman",
+      "color": null,
+      "talk": "petits-livres-k631-bonjourmaman"
+     }
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "slug": "etape-7",
+   "hasPage": true,
+   "skill": "c, k, qu et g",
+   "sounds": [
+    {
+     "spelling": "c"
+    },
+    {
+     "spelling": "cc"
+    },
+    {
+     "spelling": "k"
+    },
+    {
+     "spelling": "ck"
+    },
+    {
+     "spelling": "qu"
+    },
+    {
+     "spelling": "q"
+    },
+    {
+     "spelling": "g"
+    },
+    {
+     "spelling": "gg"
+    },
+    {
+     "spelling": "gu"
+    }
+   ],
+   "heart": [
+    "tes",
+    "avec"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "à"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "é"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "rr"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "e",
+       "example": "le"
+      },
+      {
+       "spelling": "e",
+       "example": "rame"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "ch"
+      },
+      {
+       "spelling": "ou"
+      },
+      {
+       "spelling": "où"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "j"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "nn"
+      },
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "pp"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "tt"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "dd"
+      },
+      {
+       "spelling": "s",
+       "example": "souris"
+      },
+      {
+       "spelling": "x",
+       "example": "deux"
+      },
+      {
+       "spelling": "t",
+       "example": "petit"
+      },
+      {
+       "spelling": "d",
+       "example": "grand"
+      },
+      {
+       "spelling": "p",
+       "example": "loup"
+      },
+      {
+       "spelling": "z",
+       "example": "riz"
+      },
+      {
+       "spelling": "c",
+       "example": "blanc"
+      },
+      {
+       "spelling": "g",
+       "example": "long"
+      },
+      {
+       "spelling": "b",
+       "example": "plomb"
+      },
+      {
+       "spelling": "l",
+       "example": "outil"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "bb"
+      },
+      {
+       "spelling": "on"
+      },
+      {
+       "spelling": "om"
+      },
+      {
+       "spelling": "an"
+      },
+      {
+       "spelling": "am"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Petits livres déchiffrables CP, étape 7 : c, k, qu et g",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 7 : c, k, qu et g. Mots-outils : tes, avec. Une feuille à plier par livre, avec des questions.",
+   "books": [
+    {
+     "id": "le-sac-de-clara",
+     "title": "Le sac de Clara",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-lesacdeclara",
+      "color": null,
+      "talk": "petits-livres-k631-lesacdeclara"
+     }
+    },
+    {
+     "id": "cocorico",
+     "title": "Cocorico !",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-cocorico",
+      "color": null,
+      "talk": "petits-livres-k631-cocorico"
+     }
+    },
+    {
+     "id": "la-cabane",
+     "title": "La cabane",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-lacabane",
+      "color": null,
+      "talk": "petits-livres-k631-lacabane"
+     }
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "slug": "etape-8",
+   "hasPage": true,
+   "skill": "è, ê et e (mer)",
+   "sounds": [
+    {
+     "spelling": "è"
+    },
+    {
+     "spelling": "ê"
+    },
+    {
+     "spelling": "ë"
+    },
+    {
+     "spelling": "e",
+     "example": "mer"
+    },
+    {
+     "spelling": "â"
+    },
+    {
+     "spelling": "î"
+    },
+    {
+     "spelling": "ô"
+    },
+    {
+     "spelling": "û"
+    },
+    {
+     "spelling": "ù"
+    }
+   ],
+   "heart": [
+    "deux"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "à"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "é"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "rr"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "e",
+       "example": "le"
+      },
+      {
+       "spelling": "e",
+       "example": "rame"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "ch"
+      },
+      {
+       "spelling": "ou"
+      },
+      {
+       "spelling": "où"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "j"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "nn"
+      },
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "pp"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "tt"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "dd"
+      },
+      {
+       "spelling": "s",
+       "example": "souris"
+      },
+      {
+       "spelling": "x",
+       "example": "deux"
+      },
+      {
+       "spelling": "t",
+       "example": "petit"
+      },
+      {
+       "spelling": "d",
+       "example": "grand"
+      },
+      {
+       "spelling": "p",
+       "example": "loup"
+      },
+      {
+       "spelling": "z",
+       "example": "riz"
+      },
+      {
+       "spelling": "c",
+       "example": "blanc"
+      },
+      {
+       "spelling": "g",
+       "example": "long"
+      },
+      {
+       "spelling": "b",
+       "example": "plomb"
+      },
+      {
+       "spelling": "l",
+       "example": "outil"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "bb"
+      },
+      {
+       "spelling": "on"
+      },
+      {
+       "spelling": "om"
+      },
+      {
+       "spelling": "an"
+      },
+      {
+       "spelling": "am"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "c"
+      },
+      {
+       "spelling": "cc"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "ck"
+      },
+      {
+       "spelling": "qu"
+      },
+      {
+       "spelling": "q"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "gg"
+      },
+      {
+       "spelling": "gu"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Petits livres déchiffrables CP, étape 8 : è, ê et e (mer)",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 8 : è, ê et e (mer). Mot-outil : deux. Une feuille à plier par livre et une fiche pour parler du texte.",
+   "books": [
+    {
+     "id": "l-escargot-et-la-salade",
+     "title": "L’escargot et la salade",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-lescargotetlasalade",
+      "color": null,
+      "talk": "petits-livres-k631-lescargotetlasalade"
+     }
+    },
+    {
+     "id": "la-crepe",
+     "title": "La crêpe",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-lacrepe",
+      "color": null,
+      "talk": "petits-livres-k631-lacrepe"
+     }
+    },
+    {
+     "id": "la-trompette-d-adele",
+     "title": "La trompette d’Adèle",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-latrompettedadele",
+      "color": null,
+      "talk": "petits-livres-k631-latrompettedadele"
+     }
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "slug": "etape-9",
+   "hasPage": true,
+   "skill": "oi, eu et œu",
+   "sounds": [
+    {
+     "spelling": "oi"
+    },
+    {
+     "spelling": "oî"
+    },
+    {
+     "spelling": "eu"
+    },
+    {
+     "spelling": "œu"
+    }
+   ],
+   "heart": [
+    "chez"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "à"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "é"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "rr"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "e",
+       "example": "le"
+      },
+      {
+       "spelling": "e",
+       "example": "rame"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "ch"
+      },
+      {
+       "spelling": "ou"
+      },
+      {
+       "spelling": "où"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "j"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "nn"
+      },
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "pp"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "tt"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "dd"
+      },
+      {
+       "spelling": "s",
+       "example": "souris"
+      },
+      {
+       "spelling": "x",
+       "example": "deux"
+      },
+      {
+       "spelling": "t",
+       "example": "petit"
+      },
+      {
+       "spelling": "d",
+       "example": "grand"
+      },
+      {
+       "spelling": "p",
+       "example": "loup"
+      },
+      {
+       "spelling": "z",
+       "example": "riz"
+      },
+      {
+       "spelling": "c",
+       "example": "blanc"
+      },
+      {
+       "spelling": "g",
+       "example": "long"
+      },
+      {
+       "spelling": "b",
+       "example": "plomb"
+      },
+      {
+       "spelling": "l",
+       "example": "outil"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "bb"
+      },
+      {
+       "spelling": "on"
+      },
+      {
+       "spelling": "om"
+      },
+      {
+       "spelling": "an"
+      },
+      {
+       "spelling": "am"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "c"
+      },
+      {
+       "spelling": "cc"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "ck"
+      },
+      {
+       "spelling": "qu"
+      },
+      {
+       "spelling": "q"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "gg"
+      },
+      {
+       "spelling": "gu"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "è"
+      },
+      {
+       "spelling": "ê"
+      },
+      {
+       "spelling": "ë"
+      },
+      {
+       "spelling": "e",
+       "example": "mer"
+      },
+      {
+       "spelling": "â"
+      },
+      {
+       "spelling": "î"
+      },
+      {
+       "spelling": "ô"
+      },
+      {
+       "spelling": "û"
+      },
+      {
+       "spelling": "ù"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Petits livres déchiffrables CP, étape 9 : oi, eu et œu",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 9 : oi, eu et œu. Mot-outil : chez. Une feuille à plier par livre et une fiche pour parler du texte.",
+   "books": [
+    {
+     "id": "l-etoile-bleue",
+     "title": "L’étoile bleue",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-letoilebleue",
+      "color": null,
+      "talk": "petits-livres-k631-letoilebleue"
+     }
+    },
+    {
+     "id": "le-roi-a-froid",
+     "title": "Le roi a froid",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-leroiafroid",
+      "color": null,
+      "talk": "petits-livres-k631-leroiafroid"
+     }
+    },
+    {
+     "id": "trois-poissons",
+     "title": "Trois poissons",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-troispoissons",
+      "color": null,
+      "talk": "petits-livres-k631-troispoissons"
+     }
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "slug": "etape-10",
+   "hasPage": true,
+   "skill": "z, s (rose) et y",
+   "sounds": [
+    {
+     "spelling": "z"
+    },
+    {
+     "spelling": "s",
+     "example": "rose"
+    },
+    {
+     "spelling": "x",
+     "example": "deuxième"
+    },
+    {
+     "spelling": "y"
+    }
+   ],
+   "heart": [
+    "aussi"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "à"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "é"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "rr"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "e",
+       "example": "le"
+      },
+      {
+       "spelling": "e",
+       "example": "rame"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "ch"
+      },
+      {
+       "spelling": "ou"
+      },
+      {
+       "spelling": "où"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "j"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "nn"
+      },
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "pp"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "tt"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "dd"
+      },
+      {
+       "spelling": "s",
+       "example": "souris"
+      },
+      {
+       "spelling": "x",
+       "example": "deux"
+      },
+      {
+       "spelling": "t",
+       "example": "petit"
+      },
+      {
+       "spelling": "d",
+       "example": "grand"
+      },
+      {
+       "spelling": "p",
+       "example": "loup"
+      },
+      {
+       "spelling": "z",
+       "example": "riz"
+      },
+      {
+       "spelling": "c",
+       "example": "blanc"
+      },
+      {
+       "spelling": "g",
+       "example": "long"
+      },
+      {
+       "spelling": "b",
+       "example": "plomb"
+      },
+      {
+       "spelling": "l",
+       "example": "outil"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "bb"
+      },
+      {
+       "spelling": "on"
+      },
+      {
+       "spelling": "om"
+      },
+      {
+       "spelling": "an"
+      },
+      {
+       "spelling": "am"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "c"
+      },
+      {
+       "spelling": "cc"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "ck"
+      },
+      {
+       "spelling": "qu"
+      },
+      {
+       "spelling": "q"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "gg"
+      },
+      {
+       "spelling": "gu"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "è"
+      },
+      {
+       "spelling": "ê"
+      },
+      {
+       "spelling": "ë"
+      },
+      {
+       "spelling": "e",
+       "example": "mer"
+      },
+      {
+       "spelling": "â"
+      },
+      {
+       "spelling": "î"
+      },
+      {
+       "spelling": "ô"
+      },
+      {
+       "spelling": "û"
+      },
+      {
+       "spelling": "ù"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "oi"
+      },
+      {
+       "spelling": "oî"
+      },
+      {
+       "spelling": "eu"
+      },
+      {
+       "spelling": "œu"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Petits livres déchiffrables CP, étape 10 : z, s (rose) et y",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 10 : z, s (rose) et y. Mot-outil : aussi. Une feuille à plier par livre, avec des questions.",
+   "books": [
+    {
+     "id": "la-valise-de-zoe",
+     "title": "La valise de Zoé",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-lavalisedezoe",
+      "color": null,
+      "talk": "petits-livres-k631-lavalisedezoe"
+     }
+    },
+    {
+     "id": "la-fusee-de-louise",
+     "title": "La fusée de Louise",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-lafuseedelouise",
+      "color": null,
+      "talk": "petits-livres-k631-lafuseedelouise"
+     }
+    },
+    {
+     "id": "le-lezard",
+     "title": "Le lézard",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-lelezard",
+      "color": null,
+      "talk": "petits-livres-k631-lelezard"
+     }
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "slug": "etape-11",
+   "hasPage": true,
+   "skill": "in, ain, ein et un",
+   "sounds": [
+    {
+     "spelling": "in"
+    },
+    {
+     "spelling": "im"
+    },
+    {
+     "spelling": "yn"
+    },
+    {
+     "spelling": "ym"
+    },
+    {
+     "spelling": "ain"
+    },
+    {
+     "spelling": "aim"
+    },
+    {
+     "spelling": "ein"
+    },
+    {
+     "spelling": "un"
+    },
+    {
+     "spelling": "um"
+    }
+   ],
+   "heart": [
+    "fait"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "à"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "é"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "rr"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "e",
+       "example": "le"
+      },
+      {
+       "spelling": "e",
+       "example": "rame"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "ch"
+      },
+      {
+       "spelling": "ou"
+      },
+      {
+       "spelling": "où"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "j"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "nn"
+      },
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "pp"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "tt"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "dd"
+      },
+      {
+       "spelling": "s",
+       "example": "souris"
+      },
+      {
+       "spelling": "x",
+       "example": "deux"
+      },
+      {
+       "spelling": "t",
+       "example": "petit"
+      },
+      {
+       "spelling": "d",
+       "example": "grand"
+      },
+      {
+       "spelling": "p",
+       "example": "loup"
+      },
+      {
+       "spelling": "z",
+       "example": "riz"
+      },
+      {
+       "spelling": "c",
+       "example": "blanc"
+      },
+      {
+       "spelling": "g",
+       "example": "long"
+      },
+      {
+       "spelling": "b",
+       "example": "plomb"
+      },
+      {
+       "spelling": "l",
+       "example": "outil"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "bb"
+      },
+      {
+       "spelling": "on"
+      },
+      {
+       "spelling": "om"
+      },
+      {
+       "spelling": "an"
+      },
+      {
+       "spelling": "am"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "c"
+      },
+      {
+       "spelling": "cc"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "ck"
+      },
+      {
+       "spelling": "qu"
+      },
+      {
+       "spelling": "q"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "gg"
+      },
+      {
+       "spelling": "gu"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "è"
+      },
+      {
+       "spelling": "ê"
+      },
+      {
+       "spelling": "ë"
+      },
+      {
+       "spelling": "e",
+       "example": "mer"
+      },
+      {
+       "spelling": "â"
+      },
+      {
+       "spelling": "î"
+      },
+      {
+       "spelling": "ô"
+      },
+      {
+       "spelling": "û"
+      },
+      {
+       "spelling": "ù"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "oi"
+      },
+      {
+       "spelling": "oî"
+      },
+      {
+       "spelling": "eu"
+      },
+      {
+       "spelling": "œu"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "z"
+      },
+      {
+       "spelling": "s",
+       "example": "rose"
+      },
+      {
+       "spelling": "x",
+       "example": "deuxième"
+      },
+      {
+       "spelling": "y"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Petits livres CP, étape 11 : in, ain, ein et un",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 11 : in, ain, ein et un. Mot-outil : fait. Une feuille à plier par livre, avec des questions.",
+   "books": [
+    {
+     "id": "le-lapin-de-robin",
+     "title": "Le lapin de Robin",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-lelapinderobin",
+      "color": null,
+      "talk": "petits-livres-k631-lelapinderobin"
+     }
+    },
+    {
+     "id": "le-train-de-martin",
+     "title": "Le train de Martin",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-letraindemartin",
+      "color": null,
+      "talk": "petits-livres-k631-letraindemartin"
+     }
+    },
+    {
+     "id": "les-copains",
+     "title": "Les copains",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-lescopains",
+      "color": null,
+      "talk": "petits-livres-k631-lescopains"
+     }
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "slug": "etape-12",
+   "hasPage": true,
+   "skill": "au, eau et en",
+   "sounds": [
+    {
+     "spelling": "au"
+    },
+    {
+     "spelling": "eau"
+    },
+    {
+     "spelling": "en"
+    },
+    {
+     "spelling": "em"
+    }
+   ],
+   "heart": [
+    "ces",
+    "ce"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "à"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "é"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "rr"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "e",
+       "example": "le"
+      },
+      {
+       "spelling": "e",
+       "example": "rame"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "ch"
+      },
+      {
+       "spelling": "ou"
+      },
+      {
+       "spelling": "où"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "j"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "nn"
+      },
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "pp"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "tt"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "dd"
+      },
+      {
+       "spelling": "s",
+       "example": "souris"
+      },
+      {
+       "spelling": "x",
+       "example": "deux"
+      },
+      {
+       "spelling": "t",
+       "example": "petit"
+      },
+      {
+       "spelling": "d",
+       "example": "grand"
+      },
+      {
+       "spelling": "p",
+       "example": "loup"
+      },
+      {
+       "spelling": "z",
+       "example": "riz"
+      },
+      {
+       "spelling": "c",
+       "example": "blanc"
+      },
+      {
+       "spelling": "g",
+       "example": "long"
+      },
+      {
+       "spelling": "b",
+       "example": "plomb"
+      },
+      {
+       "spelling": "l",
+       "example": "outil"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "bb"
+      },
+      {
+       "spelling": "on"
+      },
+      {
+       "spelling": "om"
+      },
+      {
+       "spelling": "an"
+      },
+      {
+       "spelling": "am"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "c"
+      },
+      {
+       "spelling": "cc"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "ck"
+      },
+      {
+       "spelling": "qu"
+      },
+      {
+       "spelling": "q"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "gg"
+      },
+      {
+       "spelling": "gu"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "è"
+      },
+      {
+       "spelling": "ê"
+      },
+      {
+       "spelling": "ë"
+      },
+      {
+       "spelling": "e",
+       "example": "mer"
+      },
+      {
+       "spelling": "â"
+      },
+      {
+       "spelling": "î"
+      },
+      {
+       "spelling": "ô"
+      },
+      {
+       "spelling": "û"
+      },
+      {
+       "spelling": "ù"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "oi"
+      },
+      {
+       "spelling": "oî"
+      },
+      {
+       "spelling": "eu"
+      },
+      {
+       "spelling": "œu"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "z"
+      },
+      {
+       "spelling": "s",
+       "example": "rose"
+      },
+      {
+       "spelling": "x",
+       "example": "deuxième"
+      },
+      {
+       "spelling": "y"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "in"
+      },
+      {
+       "spelling": "im"
+      },
+      {
+       "spelling": "yn"
+      },
+      {
+       "spelling": "ym"
+      },
+      {
+       "spelling": "ain"
+      },
+      {
+       "spelling": "aim"
+      },
+      {
+       "spelling": "ein"
+      },
+      {
+       "spelling": "un"
+      },
+      {
+       "spelling": "um"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Petits livres déchiffrables CP, étape 12 : au, eau et en",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 12 : au, eau et en. Mots-outils : ces, ce. Une feuille à plier par livre, avec des questions.",
+   "books": [
+    {
+     "id": "le-bateau-de-paul",
+     "title": "Le bateau de Paul",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-lebateaudepaul",
+      "color": null,
+      "talk": "petits-livres-k631-lebateaudepaul"
+     }
+    },
+    {
+     "id": "le-gateau",
+     "title": "Le gâteau",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-legateau",
+      "color": null,
+      "talk": "petits-livres-k631-legateau"
+     }
+    },
+    {
+     "id": "la-dent-de-lila",
+     "title": "La dent de Lila",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-ladentdelila",
+      "color": null,
+      "talk": "petits-livres-k631-ladentdelila"
+     }
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "slug": "etape-13",
+   "hasPage": true,
+   "skill": "ai, ei et h",
+   "sounds": [
+    {
+     "spelling": "ai"
+    },
+    {
+     "spelling": "aî"
+    },
+    {
+     "spelling": "ei"
+    },
+    {
+     "spelling": "h",
+     "example": "hibou"
+    },
+    {
+     "spelling": "th"
+    }
+   ],
+   "heart": [
+    "pied",
+    "cet",
+    "cette"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "à"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "é"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "rr"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "e",
+       "example": "le"
+      },
+      {
+       "spelling": "e",
+       "example": "rame"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "ch"
+      },
+      {
+       "spelling": "ou"
+      },
+      {
+       "spelling": "où"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "j"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "nn"
+      },
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "pp"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "tt"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "dd"
+      },
+      {
+       "spelling": "s",
+       "example": "souris"
+      },
+      {
+       "spelling": "x",
+       "example": "deux"
+      },
+      {
+       "spelling": "t",
+       "example": "petit"
+      },
+      {
+       "spelling": "d",
+       "example": "grand"
+      },
+      {
+       "spelling": "p",
+       "example": "loup"
+      },
+      {
+       "spelling": "z",
+       "example": "riz"
+      },
+      {
+       "spelling": "c",
+       "example": "blanc"
+      },
+      {
+       "spelling": "g",
+       "example": "long"
+      },
+      {
+       "spelling": "b",
+       "example": "plomb"
+      },
+      {
+       "spelling": "l",
+       "example": "outil"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "bb"
+      },
+      {
+       "spelling": "on"
+      },
+      {
+       "spelling": "om"
+      },
+      {
+       "spelling": "an"
+      },
+      {
+       "spelling": "am"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "c"
+      },
+      {
+       "spelling": "cc"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "ck"
+      },
+      {
+       "spelling": "qu"
+      },
+      {
+       "spelling": "q"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "gg"
+      },
+      {
+       "spelling": "gu"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "è"
+      },
+      {
+       "spelling": "ê"
+      },
+      {
+       "spelling": "ë"
+      },
+      {
+       "spelling": "e",
+       "example": "mer"
+      },
+      {
+       "spelling": "â"
+      },
+      {
+       "spelling": "î"
+      },
+      {
+       "spelling": "ô"
+      },
+      {
+       "spelling": "û"
+      },
+      {
+       "spelling": "ù"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "oi"
+      },
+      {
+       "spelling": "oî"
+      },
+      {
+       "spelling": "eu"
+      },
+      {
+       "spelling": "œu"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "z"
+      },
+      {
+       "spelling": "s",
+       "example": "rose"
+      },
+      {
+       "spelling": "x",
+       "example": "deuxième"
+      },
+      {
+       "spelling": "y"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "in"
+      },
+      {
+       "spelling": "im"
+      },
+      {
+       "spelling": "yn"
+      },
+      {
+       "spelling": "ym"
+      },
+      {
+       "spelling": "ain"
+      },
+      {
+       "spelling": "aim"
+      },
+      {
+       "spelling": "ein"
+      },
+      {
+       "spelling": "un"
+      },
+      {
+       "spelling": "um"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "au"
+      },
+      {
+       "spelling": "eau"
+      },
+      {
+       "spelling": "en"
+      },
+      {
+       "spelling": "em"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Petits livres déchiffrables CP, étape 13 : ai, ei et h",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 13 : ai, ei et h. Mots-outils : pied, cet, cette. Une feuille à plier par livre, avec des questions.",
+   "books": [
+    {
+     "id": "une-maison-pour-l-hiver",
+     "title": "Une maison pour l’hiver",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-unemaisonpourlhiver",
+      "color": null,
+      "talk": "petits-livres-k631-unemaisonpourlhiver"
+     }
+    },
+    {
+     "id": "la-chaussure",
+     "title": "La chaussure",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-lachaussure",
+      "color": null,
+      "talk": "petits-livres-k631-lachaussure"
+     }
+    },
+    {
+     "id": "le-haricot",
+     "title": "Le haricot",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-leharicot",
+      "color": null,
+      "talk": "petits-livres-k631-leharicot"
+     }
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "slug": "etape-14",
+   "hasPage": true,
+   "skill": "c (cinéma), ç et g (girafe)",
+   "sounds": [
+    {
+     "spelling": "c",
+     "example": "cinéma"
+    },
+    {
+     "spelling": "ç"
+    },
+    {
+     "spelling": "g",
+     "example": "girafe"
+    },
+    {
+     "spelling": "ge"
+    },
+    {
+     "spelling": "x",
+     "example": "six"
+    }
+   ],
+   "heart": [
+    "monsieur",
+    "aujourd’hui"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "à"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "é"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "rr"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "e",
+       "example": "le"
+      },
+      {
+       "spelling": "e",
+       "example": "rame"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "ch"
+      },
+      {
+       "spelling": "ou"
+      },
+      {
+       "spelling": "où"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "j"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "nn"
+      },
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "pp"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "tt"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "dd"
+      },
+      {
+       "spelling": "s",
+       "example": "souris"
+      },
+      {
+       "spelling": "x",
+       "example": "deux"
+      },
+      {
+       "spelling": "t",
+       "example": "petit"
+      },
+      {
+       "spelling": "d",
+       "example": "grand"
+      },
+      {
+       "spelling": "p",
+       "example": "loup"
+      },
+      {
+       "spelling": "z",
+       "example": "riz"
+      },
+      {
+       "spelling": "c",
+       "example": "blanc"
+      },
+      {
+       "spelling": "g",
+       "example": "long"
+      },
+      {
+       "spelling": "b",
+       "example": "plomb"
+      },
+      {
+       "spelling": "l",
+       "example": "outil"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "bb"
+      },
+      {
+       "spelling": "on"
+      },
+      {
+       "spelling": "om"
+      },
+      {
+       "spelling": "an"
+      },
+      {
+       "spelling": "am"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "c"
+      },
+      {
+       "spelling": "cc"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "ck"
+      },
+      {
+       "spelling": "qu"
+      },
+      {
+       "spelling": "q"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "gg"
+      },
+      {
+       "spelling": "gu"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "è"
+      },
+      {
+       "spelling": "ê"
+      },
+      {
+       "spelling": "ë"
+      },
+      {
+       "spelling": "e",
+       "example": "mer"
+      },
+      {
+       "spelling": "â"
+      },
+      {
+       "spelling": "î"
+      },
+      {
+       "spelling": "ô"
+      },
+      {
+       "spelling": "û"
+      },
+      {
+       "spelling": "ù"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "oi"
+      },
+      {
+       "spelling": "oî"
+      },
+      {
+       "spelling": "eu"
+      },
+      {
+       "spelling": "œu"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "z"
+      },
+      {
+       "spelling": "s",
+       "example": "rose"
+      },
+      {
+       "spelling": "x",
+       "example": "deuxième"
+      },
+      {
+       "spelling": "y"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "in"
+      },
+      {
+       "spelling": "im"
+      },
+      {
+       "spelling": "yn"
+      },
+      {
+       "spelling": "ym"
+      },
+      {
+       "spelling": "ain"
+      },
+      {
+       "spelling": "aim"
+      },
+      {
+       "spelling": "ein"
+      },
+      {
+       "spelling": "un"
+      },
+      {
+       "spelling": "um"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "au"
+      },
+      {
+       "spelling": "eau"
+      },
+      {
+       "spelling": "en"
+      },
+      {
+       "spelling": "em"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "ai"
+      },
+      {
+       "spelling": "aî"
+      },
+      {
+       "spelling": "ei"
+      },
+      {
+       "spelling": "h",
+       "example": "hibou"
+      },
+      {
+       "spelling": "th"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Petits livres CP, étape 14 : c (cinéma), ç et g (girafe)",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 14 : c (cinéma), ç et g (girafe). Une feuille à plier par livre et une fiche pour parler du texte.",
+   "books": [
+    {
+     "id": "le-geant-de-neige",
+     "title": "Le géant de neige",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-legeantdeneige",
+      "color": null,
+      "talk": "petits-livres-k631-legeantdeneige"
+     }
+    },
+    {
+     "id": "la-glace-d-alice",
+     "title": "La glace d’Alice",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-laglacedalice",
+      "color": null,
+      "talk": "petits-livres-k631-laglacedalice"
+     }
+    },
+    {
+     "id": "cinq-bougies",
+     "title": "Cinq bougies",
+     "line": null,
+     "pages": {
+      "book": "petits-livres-k628-cinqbougies",
+      "color": null,
+      "talk": "petits-livres-k631-cinqbougies"
+     }
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "level": "A",
+   "slug": "niveau-a",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Petits livres illustrés CP à imprimer, niveau A",
+   "metaDescription": "Petits livres illustrés à imprimer, niveau A : une phrase courte par page, une structure qui se répète et une image claire. Lecture pour le CP.",
+   "books": [
+    {
+     "id": "mon-cartable",
+     "title": "Mon cartable",
+     "pictureWords": [
+      "cartable",
+      "cahier",
+      "règle"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-moncartable",
+      "color": "petits-livres-k630-moncartable",
+      "talk": "petits-livres-k631-moncartable"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "backpack"
+     }
+    },
+    {
+     "id": "a-la-ferme",
+     "title": "À la ferme",
+     "pictureWords": [
+      "vache",
+      "poule",
+      "cochon"
+     ],
+     "newWords": [
+      "ferme"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-alaferme",
+      "color": "petits-livres-k630-alaferme",
+      "talk": "petits-livres-k631-alaferme"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "cow"
+     }
+    },
+    {
+     "id": "a-la-plage",
+     "title": "À la plage",
+     "pictureWords": [
+      "crabe",
+      "coquillage",
+      "étoile de mer"
+     ],
+     "newWords": [
+      "plage"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-alaplage",
+      "color": "petits-livres-k630-alaplage",
+      "talk": "petits-livres-k631-alaplage"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "starfish"
+     }
+    },
+    {
+     "id": "j-ai-froid",
+     "title": "J’ai froid !",
+     "pictureWords": [
+      "bonnet",
+      "manteau",
+      "moufles"
+     ],
+     "newWords": [
+      "froid",
+      "mets",
+      "chaud"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-jaifroid",
+      "color": null,
+      "talk": "petits-livres-k631-jaifroid"
+     },
+     "cover": {
+      "theme": "winter",
+      "noun": "hat"
+     }
+    },
+    {
+     "id": "pour-la-soupe",
+     "title": "Pour la soupe",
+     "pictureWords": [
+      "poireau",
+      "carotte",
+      "pomme de terre"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-pourlasoupe",
+      "color": null,
+      "talk": "petits-livres-k631-pourlasoupe"
+     },
+     "cover": {
+      "theme": "vegetables",
+      "noun": "leek"
+     }
+    },
+    {
+     "id": "au-square",
+     "title": "Au square",
+     "pictureWords": [
+      "ballon",
+      "toboggan",
+      "bac à sable"
+     ],
+     "newWords": [
+      "square"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-ausquare",
+      "color": null,
+      "talk": "petits-livres-k631-ausquare"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "slide"
+     }
+    },
+    {
+     "id": "mon-petit-dejeuner",
+     "title": "Mon petit déjeuner",
+     "pictureWords": [
+      "croissant",
+      "confiture",
+      "lait"
+     ],
+     "newWords": [
+      "déjeuner",
+      "mange",
+      "bois"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-monpetitdejeuner",
+      "color": null,
+      "talk": "petits-livres-k631-monpetitdejeuner"
+     },
+     "cover": {
+      "theme": "breakfast",
+      "noun": "croissant"
+     }
+    }
+   ]
+  },
+  {
+   "level": "B",
+   "slug": "niveau-b",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Petits livres illustrés CP à imprimer, niveau B",
+   "metaDescription": "Petits livres illustrés à imprimer, niveau B : des phrases courtes et une structure qui change, souvent à la dernière page. Lecture pour le CP.",
+   "books": [
+    {
+     "id": "qui-vole",
+     "title": "Qui vole ?",
+     "pictureWords": [
+      "coccinelle",
+      "mouette",
+      "manchot"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-quivole",
+      "color": null,
+      "talk": "petits-livres-k631-quivole"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "ladybug"
+     }
+    },
+    {
+     "id": "en-route",
+     "title": "En route !",
+     "pictureWords": [
+      "bus",
+      "vélo",
+      "trottinette"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-enroute",
+      "color": null,
+      "talk": "petits-livres-k631-enroute"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "scooter"
+     }
+    },
+    {
+     "id": "les-petits-de-la-ferme",
+     "title": "Les petits de la ferme",
+     "pictureWords": [
+      "veau",
+      "agneau",
+      "poulain"
+     ],
+     "newWords": [
+      "brebis",
+      "jument"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-lespetitsdelaferme",
+      "color": null,
+      "talk": "petits-livres-k631-lespetitsdelaferme"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "foal"
+     }
+    },
+    {
+     "id": "en-musique",
+     "title": "En musique",
+     "pictureWords": [
+      "tambour",
+      "flûte",
+      "piano"
+     ],
+     "newWords": [
+      "musique"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-enmusique",
+      "color": "petits-livres-k630-enmusique",
+      "talk": "petits-livres-k631-enmusique"
+     },
+     "cover": {
+      "theme": "music",
+      "noun": "drum"
+     }
+    },
+    {
+     "id": "dans-la-foret",
+     "title": "Dans la forêt",
+     "pictureWords": [
+      "écureuil",
+      "faon",
+      "renard"
+     ],
+     "newWords": [
+      "chut",
+      "regarde"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-danslaforet",
+      "color": null,
+      "talk": "petits-livres-k631-danslaforet"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "fox"
+     }
+    },
+    {
+     "id": "apres-la-pluie",
+     "title": "Après la pluie",
+     "pictureWords": [
+      "pluie",
+      "pleut",
+      "soleil",
+      "arc-en-ciel"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-apreslapluie",
+      "color": null,
+      "talk": "petits-livres-k631-apreslapluie"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "rainbow"
+     }
+    },
+    {
+     "id": "triste-ou-content",
+     "title": "Triste ou content ?",
+     "pictureWords": [
+      "triste",
+      "en colère",
+      "colère",
+      "content"
+     ],
+     "newWords": [
+      "jouet",
+      "cassé"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-tristeoucontent",
+      "color": null,
+      "talk": "petits-livres-k631-tristeoucontent"
+     },
+     "cover": {
+      "theme": "emotions",
+      "noun": "happy"
+     }
+    }
+   ]
+  },
+  {
+   "level": "C",
+   "slug": "niveau-c",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Petits livres illustrés CP à imprimer, niveau C",
+   "metaDescription": "Petits livres illustrés à imprimer, niveau C : de petites histoires et de petits documentaires, une ou deux phrases par page. Lecture pour le CP.",
+   "books": [
+    {
+     "id": "ils-travaillent-la-nuit",
+     "title": "Ils travaillent la nuit",
+     "pictureWords": [
+      "boulanger",
+      "pompier",
+      "médecin"
+     ],
+     "newWords": [
+      "travaillent",
+      "aide",
+      "soigne"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-ilstravaillentlanuit",
+      "color": null,
+      "talk": "petits-livres-k631-ilstravaillentlanuit"
+     },
+     "cover": {
+      "theme": "occupations",
+      "noun": "baker"
+     }
+    },
+    {
+     "id": "a-la-piscine",
+     "title": "À la piscine",
+     "pictureWords": [
+      "piscine",
+      "nage",
+      "lunettes"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-alapiscine",
+      "color": null,
+      "talk": "petits-livres-k631-alapiscine"
+     },
+     "cover": {
+      "theme": "summer",
+      "noun": "pool"
+     }
+    },
+    {
+     "id": "dans-l-espace",
+     "title": "Dans l’espace",
+     "pictureWords": [
+      "Terre",
+      "planète",
+      "Lune",
+      "fusée"
+     ],
+     "newWords": [
+      "espace"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-danslespace",
+      "color": null,
+      "talk": "petits-livres-k631-danslespace"
+     },
+     "cover": {
+      "theme": "space",
+      "noun": "rocket"
+     }
+    },
+    {
+     "id": "qui-a-trois-cornes",
+     "title": "Qui a trois cornes ?",
+     "pictureWords": [
+      "diplodocus",
+      "stégosaure",
+      "tricératops"
+     ],
+     "newWords": [
+      "cornes",
+      "plaques"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-quiatroiscornes",
+      "color": "petits-livres-k630-quiatroiscornes",
+      "talk": "petits-livres-k631-quiatroiscornes"
+     },
+     "cover": {
+      "theme": "dinosaurs",
+      "noun": "triceratops"
+     }
+    },
+    {
+     "id": "mon-potager",
+     "title": "Mon potager",
+     "pictureWords": [
+      "arrosoir",
+      "escargot",
+      "ver de terre"
+     ],
+     "newWords": [
+      "potager",
+      "creuse"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-monpotager",
+      "color": null,
+      "talk": "petits-livres-k631-monpotager"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "watering_can"
+     }
+    },
+    {
+     "id": "le-miel",
+     "title": "Le miel",
+     "pictureWords": [
+      "abeille",
+      "tournesol",
+      "miel"
+     ],
+     "newWords": [
+      "abeille",
+      "ruche"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-lemiel",
+      "color": null,
+      "talk": "petits-livres-k631-lemiel"
+     },
+     "cover": {
+      "theme": "breakfast",
+      "noun": "honey"
+     }
+    },
+    {
+     "id": "quand-tu-dors",
+     "title": "Quand tu dors",
+     "pictureWords": [
+      "chauve-souris",
+      "hibou",
+      "hérisson"
+     ],
+     "newWords": [
+      "promène"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-quandtudors",
+      "color": null,
+      "talk": "petits-livres-k631-quandtudors"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "owl"
+     }
+    }
+   ]
+  }
+ ]
+}

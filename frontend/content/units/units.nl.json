@@ -25,6 +25,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 14",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Oriënteren in de ruimte"
       }
      ],
      "paper": [
@@ -73,6 +79,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 14",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Oriënteren in de ruimte"
       }
      ],
      "paper": [
@@ -117,6 +129,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 14",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Oriënteren in de ruimte"
       }
      ],
      "paper": [
@@ -161,6 +179,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 14",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Opereren met vormen en figuren"
       }
      ],
      "paper": [
@@ -217,6 +241,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Hoeveelheden (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -265,6 +295,18 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Hoeveelheden (tot tenminste 20)"
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Relaties tussen telrij, hoeveelheden en getallen (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -314,10 +356,22 @@
      "objective": "De leerlingen zien kleine hoeveelheden in vaste en losse plaatsingen in één oogopslag, zonder te tellen, en omcirkelen hoeveel het zijn.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Hoeveelheden (tot tenminste 20)"
+      },
+      {
        "rel": "prepares",
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Hoeveelheden (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -371,6 +425,18 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Hoeveelheden (tot tenminste 20)"
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Relaties tussen telrij, hoeveelheden en getallen (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -425,6 +491,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Hoeveelheden (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -488,10 +560,10 @@
      "objective": "De leerlingen vergelijken plaatjes in een rij en omcirkelen het grootste, het hoogste of het langste.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "Kerndoelen",
-       "code": "kerndoel 11",
-       "title": null
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Lengte en omtrek"
       }
      ],
      "paper": [
@@ -540,6 +612,12 @@
      "title": "Op volgorde: van klein naar groot en van laag naar hoog",
      "objective": "De leerlingen nummeren drie tot vijf plaatjes op volgorde van grootte of hoogte, van 1 (kleinste of laagste) tot 3, 4 of 5.",
      "standards": [
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Lengte en omtrek"
+      },
       {
        "rel": "prepares",
        "framework": "Kerndoelen",
@@ -594,10 +672,10 @@
      "objective": "De leerlingen denken aan echte voorwerpen en omcirkelen in elke rij het zwaarste.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "Kerndoelen",
-       "code": "kerndoel 11",
-       "title": null
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Gewicht"
       }
      ],
      "paper": [
@@ -643,6 +721,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 11",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Lengte en omtrek"
       }
      ],
      "paper": [
@@ -707,6 +791,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Hoeveelheden (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -756,6 +846,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Hoeveelheden (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -806,6 +902,12 @@
      "objective": "De leerlingen tellen twee groepen, schrijven hoeveel het er zijn en omcirkelen ✓ als ze evenveel zijn en ✗ als dat niet zo is.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Hoeveelheden (tot tenminste 20)"
+      },
+      {
        "rel": "prepares",
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
@@ -854,6 +956,18 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Optellen en aftrekken met hele getallen (tot tenminste 20)"
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Getallen (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -912,6 +1026,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 14",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Opereren met vormen en figuren"
       }
      ],
      "paper": [
@@ -957,6 +1077,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 14",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Opereren met vormen en figuren"
       }
      ],
      "paper": [
@@ -1003,6 +1129,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 14",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Opereren met vormen en figuren"
       }
      ],
      "paper": [
@@ -1056,6 +1188,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 14",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Opereren met vormen en figuren"
       }
      ],
      "paper": [
@@ -1095,6 +1233,18 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 14",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Opereren met vormen en figuren"
+      },
+      {
+       "rel": "prepares",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Construeren"
       }
      ],
      "paper": [
@@ -1141,6 +1291,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 14",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Opereren met vormen en figuren"
       }
      ],
      "paper": [
@@ -1197,6 +1353,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 16",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Getallen (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -1253,6 +1415,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 16",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Getallen (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -1309,6 +1477,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 16",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Getallen (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -1367,6 +1541,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 16",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Getallen (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -1432,6 +1612,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Getallen (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -1486,6 +1672,18 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Getallen (tot tenminste 20)"
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Telrij (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -1536,6 +1734,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Telrij (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -1593,6 +1797,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Telrij (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -1651,6 +1861,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Telrij (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -1712,6 +1928,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 13",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Construeren"
       }
      ],
      "paper": [
@@ -1759,6 +1981,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 13",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Construeren"
       }
      ],
      "paper": [
@@ -1807,6 +2035,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 13",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Construeren"
       }
      ],
      "paper": [
@@ -1913,10 +2147,16 @@
        "title": null
       },
       {
-       "rel": "prepares",
-       "framework": "Kerndoelen",
-       "code": "kerndoel 12",
-       "title": null
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Hoeveelheden (tot tenminste 20)"
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Opereren met vormen en figuren"
       }
      ],
      "paper": [
@@ -2067,10 +2307,10 @@
        "title": null
       },
       {
-       "rel": "prepares",
-       "framework": "Kerndoelen",
-       "code": "kerndoel 12",
-       "title": null
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Hoeveelheden (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -2123,6 +2363,12 @@
      "objective": "De leerlingen tellen twee groepen samen en schrijven op hoeveel het er in totaal zijn, tot 10.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Optellen en aftrekken met hele getallen (tot tenminste 20)"
+      },
+      {
        "rel": "prepares",
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
@@ -2165,6 +2411,12 @@
      "title": "Weghalen in het tienraam",
      "objective": "De leerlingen tellen de stippen in het tienraam, zien dat de doorgestreepte stippen weg zijn en schrijven hoeveel er over zijn.",
      "standards": [
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Optellen en aftrekken met hele getallen (tot tenminste 20)"
+      },
       {
        "rel": "prepares",
        "framework": "Kerndoelen",
@@ -2220,6 +2472,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 15",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Optellen en aftrekken met hele getallen (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -2329,6 +2587,18 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Relaties tussen telrij, hoeveelheden en getallen (tot tenminste 20)"
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Hoeveelheden (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -2374,6 +2644,18 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Relaties tussen telrij, hoeveelheden en getallen (tot tenminste 20)"
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Hoeveelheden (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -2420,6 +2702,18 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Hoeveelheden (tot tenminste 20)"
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Relaties tussen telrij, hoeveelheden en getallen (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -2465,6 +2759,18 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Getallen (tot tenminste 20)"
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Telrij (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -2511,6 +2817,18 @@
      "title": "Doortellen vanaf de doos",
      "objective": "De leerlingen beginnen bij het getal op de doos, tellen de losse plaatjes erbij en schrijven op hoeveel het er samen zijn.",
      "standards": [
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Telrij (tot tenminste 20)"
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Hoeveelheden (tot tenminste 20)"
+      },
       {
        "rel": "prepares",
        "framework": "Kerndoelen",
@@ -2574,6 +2892,18 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Hoeveelheden (tot tenminste 20)"
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Optellen en aftrekken met hele getallen (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -2628,6 +2958,18 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Hoeveelheden (tot tenminste 20)"
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Optellen en aftrekken met hele getallen (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -2688,6 +3030,18 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Hoeveelheden (tot tenminste 20)"
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Optellen en aftrekken met hele getallen (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -2748,6 +3102,18 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Hoeveelheden (tot tenminste 20)"
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Optellen en aftrekken met hele getallen (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -2808,6 +3174,18 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Hoeveelheden (tot tenminste 20)"
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Optellen en aftrekken met hele getallen (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -2853,6 +3231,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Hoeveelheden (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -2917,6 +3301,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 16",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Getallen (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -3726,6 +4116,18 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Hoeveelheden (tot tenminste 20)"
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Optellen en aftrekken met hele getallen (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -3778,6 +4180,18 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Hoeveelheden (tot tenminste 20)"
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Optellen en aftrekken met hele getallen (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -3836,6 +4250,18 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Hoeveelheden (tot tenminste 20)"
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Optellen en aftrekken met hele getallen (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -3888,6 +4314,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Hoeveelheden (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -4491,6 +4923,18 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Getallen (tot tenminste 20)"
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Telrij (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -4542,6 +4986,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 13",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Getallen (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -4586,6 +5036,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 13",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Getallen (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -4642,6 +5098,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 13",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Getallen (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -4707,6 +5169,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 13",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Getallen (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -4814,6 +5282,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 13",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Telrij (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -4870,6 +5344,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 13",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Telrij (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -5238,6 +5718,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Hoeveelheden (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -5521,6 +6007,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 15",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Optellen en aftrekken met hele getallen (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -5587,6 +6079,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 15",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Optellen en aftrekken met hele getallen (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -5638,6 +6136,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 15",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Optellen en aftrekken met hele getallen (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -5689,6 +6193,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 15",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Optellen en aftrekken met hele getallen (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -5740,6 +6250,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 15",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Optellen en aftrekken met hele getallen (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -5894,6 +6410,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 15",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Optellen en aftrekken met hele getallen (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -6512,6 +7034,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 11",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Lengte en omtrek"
       }
      ],
      "paper": [
@@ -6564,6 +7092,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 11",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Lengte en omtrek"
       }
      ],
      "paper": [
@@ -7643,6 +8177,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 13",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Telrij (tot tenminste 20)"
       }
      ],
      "paper": [
@@ -9471,6 +10011,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 11",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Lengte en omtrek"
       }
      ],
      "paper": [
@@ -15227,7 +15773,14 @@
      "point": "K:mazes",
      "title": "Doolhof: help de egel naar de appelboom",
      "objective": "De leerlingen bekijken eerst het hele doolhof en tekenen dan één doorlopende lijn over de weg van de egel naar de appelboom; loopt de weg dood, dan gaan ze terug.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "prepares",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Oriënteren in de ruimte"
+      }
+     ],
      "paper": [
       {
        "type": "K-405",
@@ -15852,12 +16405,6 @@
      "exit": {
       "slug": "logigrammen-boerderijdieren-g3379-2",
       "title": "Logigram met twee kenmerken: twee plaatjes per kind"
-     },
-     "maker": {
-      "id": "logic-puzzles",
-      "name": "Logische puzzels",
-      "slug": "werkbladen-logicapuzzels-maken",
-      "template": "G3-379"
      },
      "note": {
       "mistake": "Leerlingen vullen één rooster in en vergeten dat een verbindende aanwijzing als “Het kind met … heeft ook …” een vinkje geeft in het onderste rooster, waar de twee sets elkaar kruisen. Anderen weten welk kind een plaatje uit de eerste set heeft, maar zetten dat niet door naar het rooster van de tweede set.",

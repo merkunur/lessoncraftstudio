@@ -4407,6 +4407,10 @@
   "parse": "k:k r:r o:å pp:p e:e n:n",
   "stage": 11
  },
+ "nyckel": {
+  "parse": "n:n y:y ck:k e:e l:l",
+  "stage": 11
+ },
  "jobbar": {
   "parse": "j:j o:å bb:b a:a r:r",
   "stage": 11
@@ -4414,6 +4418,1874 @@
  "fångar": {
   "parse": "f:f å:å ng:ng a:a r:r",
   "stage": 12
+ },
+ "farmors": {
+  "parse": "f:f a:a r:r m:m o:o r:r s:s",
+  "stage": 4
+ },
+ "mal": {
+  "parse": "m:m a:aa l:l",
+  "stage": 2
+ },
+ "meter": {
+  "parse": "m:m e:ee t:t e:e r:r",
+  "stage": 3
+ },
+ "lera": {
+  "parse": "l:l e:ee r:r a:a",
+  "stage": 3
+ },
+ "tonen": {
+  "parse": "t:t o:oo n:n e:e n:n",
+  "stage": 3
+ },
+ "saltet": {
+  "parse": "s:s a:a l:l t:t e:e t:t",
+  "stage": 3
+ },
+ "armar": {
+  "parse": "a:a r:r m:m a:a r:r",
+  "stage": 3
+ },
+ "toa": {
+  "parse": "t:t o:oo a:a",
+  "stage": 3
+ },
+ "toan": {
+  "parse": "t:t o:oo a:a n:n",
+  "stage": 3
+ },
+ "rent": {
+  "parse": "r:r e:e n:n t:t",
+  "stage": 3
+ },
+ "larmet": {
+  "parse": "l:l a:a r:r m:m e:e t:t",
+  "stage": 3
+ },
+ "samlas": {
+  "parse": "s:s a:a m:m l:l a:a s:s",
+  "stage": 3
+ },
+ "ena": {
+  "parse": "e:ee n:n a:a",
+  "stage": 3
+ },
+ "stormar": {
+  "parse": "s:s t:t o:å r:r m:m a:a r:r",
+  "stage": 10
+ },
+ "somna": {
+  "parse": "s:s o:å m:m n:n a:a",
+  "stage": 10
+ },
+ "listan": {
+  "parse": "l:l i:i s:s t:t a:a n:n",
+  "stage": 3
+ },
+ "lista": {
+  "parse": "l:l i:i s:s t:t a:a",
+  "stage": 3
+ },
+ "riset": {
+  "parse": "r:r i:ii s:s e:e t:t",
+  "stage": 3
+ },
+ "ens": {
+  "parse": "e:e n:n s:s",
+  "stage": 3
+ },
+ "ni": {
+  "parse": "n:n i:ii",
+  "stage": 3
+ },
+ "ensam": {
+  "parse": "e:e n:n s:s a:a m:m",
+  "stage": 3
+ },
+ "resa": {
+  "parse": "r:r e:ee s:s a:a",
+  "stage": 3
+ },
+ "tarmen": {
+  "parse": "t:t a:a r:r m:m e:e n:n",
+  "stage": 3
+ },
+ "rost": {
+  "parse": "r:r o:å s:s t:t",
+  "stage": 10
+ },
+ "trist": {
+  "parse": "t:t r:r i:i s:s t:t",
+  "stage": 3
+ },
+ "tusentals": {
+  "parse": "t:t u:uu s:s e:e n:n t:t a:a l:l s:s",
+  "stage": 4
+ },
+ "sånt": {
+  "parse": "s:s å:å n:n t:t",
+  "stage": 4
+ },
+ "fruset": {
+  "parse": "f:f r:r u:uu s:s e:e t:t",
+  "stage": 4
+ },
+ "flesta": {
+  "parse": "f:f l:l e:e s:s t:t a:a",
+  "stage": 4
+ },
+ "femte": {
+  "parse": "f:f e:e m:m t:t e:e",
+  "stage": 4
+ },
+ "minut": {
+  "parse": "m:m i:i n:n ˈu:uu t:t",
+  "stage": 4
+ },
+ "ifrån": {
+  "parse": "i:i f:f r:r ˈå:åå n:n",
+  "stage": 4
+ },
+ "slutar": {
+  "parse": "s:s l:l u:uu t:t a:a r:r",
+  "stage": 4
+ },
+ "lutar": {
+  "parse": "l:l u:uu t:t a:a r:r",
+  "stage": 4
+ },
+ "ofta": {
+  "parse": "o:å f:f t:t a:a",
+  "stage": 10
+ },
+ "gammalt": {
+  "parse": "g:g a:a mm:m a:a l:l t:t",
+  "stage": 11
+ },
+ "kvart": {
+  "parse": "k:k v:v a:a r:r t:t",
+  "stage": 5
+ },
+ "vanten": {
+  "parse": "v:v a:a n:n t:t e:e n:n",
+  "stage": 5
+ },
+ "skakar": {
+  "parse": "s:s k:k a:aa k:k a:a r:r",
+  "stage": 5
+ },
+ "vante": {
+  "parse": "v:v a:a n:n t:t e:e",
+  "stage": 5
+ },
+ "kliver": {
+  "parse": "k:k l:l i:ii v:v e:e r:r",
+  "stage": 5
+ },
+ "verkar": {
+  "parse": "v:v e:e r:r k:k a:a r:r",
+  "stage": 5
+ },
+ "van": {
+  "parse": "v:v a:aa n:n",
+  "stage": 5
+ },
+ "våra": {
+  "parse": "v:v å:åå r:r a:a",
+  "stage": 5
+ },
+ "frukost": {
+  "parse": "f:f r:r u:uu k:k o:å s:s t:t",
+  "stage": 10
+ },
+ "viftar": {
+  "parse": "v:v i:i f:f t:t a:a r:r",
+  "stage": 5
+ },
+ "visar": {
+  "parse": "v:v i:ii s:s a:a r:r",
+  "stage": 5
+ },
+ "klär": {
+  "parse": "k:k l:l ä:ää r:r",
+  "stage": 5
+ },
+ "klarar": {
+  "parse": "k:k l:l a:aa r:r a:a r:r",
+  "stage": 5
+ },
+ "läs": {
+  "parse": "l:l ä:ää s:s",
+  "stage": 5
+ },
+ "saknar": {
+  "parse": "s:s a:a k:k n:n a:a r:r",
+  "stage": 5
+ },
+ "vet": {
+  "parse": "v:v e:ee t:t",
+  "stage": 5
+ },
+ "akta": {
+  "parse": "a:a k:k t:t a:a",
+  "stage": 5
+ },
+ "räkna": {
+  "parse": "r:r ä:ä k:k n:n a:a",
+  "stage": 5
+ },
+ "varken": {
+  "parse": "v:v a:a r:r k:k e:e n:n",
+  "stage": 5
+ },
+ "skalet": {
+  "parse": "s:s k:k a:aa l:l e:e t:t",
+  "stage": 5
+ },
+ "stark": {
+  "parse": "s:s t:t a:a r:r k:k",
+  "stage": 5
+ },
+ "vikt": {
+  "parse": "v:v i:i k:k t:t",
+  "stage": 5
+ },
+ "svävar": {
+  "parse": "s:s v:v ä:ää v:v a:a r:r",
+  "stage": 5
+ },
+ "våta": {
+  "parse": "v:v å:åå t:t a:a",
+  "stage": 5
+ },
+ "torkar": {
+  "parse": "t:t o:å r:r k:k a:a r:r",
+  "stage": 10
+ },
+ "knä": {
+  "parse": "k:k n:n ä:ää",
+  "stage": 5
+ },
+ "läraren": {
+  "parse": "l:l ä:ää r:r a:a r:r e:e n:n",
+  "stage": 5
+ },
+ "sval": {
+  "parse": "s:s v:v a:aa l:l",
+  "stage": 5
+ },
+ "fäster": {
+  "parse": "f:f ä:ä s:s t:t e:e r:r",
+  "stage": 5
+ },
+ "kalvens": {
+  "parse": "k:k a:a l:l v:v e:e n:n s:s",
+  "stage": 5
+ },
+ "veterinären": {
+  "parse": "v:v e:e t:t e:e r:r i:i n:n ˈä:ää r:r e:e n:n",
+  "stage": 5
+ },
+ "simskola": {
+  "parse": "s:s i:i m:m s:s k:k o:o l:l a:a",
+  "stage": 5
+ },
+ "ansiktet": {
+  "parse": "a:a n:n s:s i:i k:k t:t e:e t:t",
+  "stage": 5
+ },
+ "lärare": {
+  "parse": "l:l ä:ää r:r a:a r:r e:e",
+  "stage": 5
+ },
+ "rälsen": {
+  "parse": "r:r ä:ä l:l s:s e:e n:n",
+  "stage": 5
+ },
+ "fuskar": {
+  "parse": "f:f u:u s:s k:k a:a r:r",
+  "stage": 5
+ },
+ "skriv": {
+  "parse": "s:s k:k r:r i:ii v:v",
+  "stage": 5
+ },
+ "flaska": {
+  "parse": "f:f l:l a:a s:s k:k a:a",
+  "stage": 5
+ },
+ "fisk": {
+  "parse": "f:f i:i s:s k:k",
+  "stage": 5
+ },
+ "svenska": {
+  "parse": "s:s v:v e:e n:n s:s k:k a:a",
+  "stage": 5
+ },
+ "eken": {
+  "parse": "e:ee k:k e:e n:n",
+  "stage": 5
+ },
+ "rektor": {
+  "parse": "r:r e:e k:k t:t o:å r:r",
+  "stage": 10
+ },
+ "rektorn": {
+  "parse": "r:r e:e k:k t:t o:å r:r n:n",
+  "stage": 10
+ },
+ "vaktmästaren": {
+  "parse": "v:v a:a k:k t:t m:m ä:ä s:s t:t a:a r:r e:e n:n",
+  "stage": 5
+ },
+ "rektorns": {
+  "parse": "r:r e:e k:k t:t o:å r:r n:n s:s",
+  "stage": 10
+ },
+ "tvåan": {
+  "parse": "t:t v:v å:åå a:a n:n",
+  "stage": 5
+ },
+ "märken": {
+  "parse": "m:m ä:ä r:r k:k e:e n:n",
+  "stage": 5
+ },
+ "vakt": {
+  "parse": "v:v a:a k:k t:t",
+  "stage": 5
+ },
+ "svans": {
+  "parse": "s:s v:v a:a n:n s:s",
+  "stage": 5
+ },
+ "sko": {
+  "parse": "s:s k:k o:oo",
+  "stage": 5
+ },
+ "kokar": {
+  "parse": "k:k o:oo k:k a:a r:r",
+  "stage": 5
+ },
+ "kras": {
+  "parse": "k:k r:r a:aa s:s",
+  "stage": 5
+ },
+ "vilket": {
+  "parse": "v:v i:i l:l k:k e:e t:t",
+  "stage": 5
+ },
+ "skolans": {
+  "parse": "s:s k:k o:oo l:l a:a n:n s:s",
+  "stage": 5
+ },
+ "kroken": {
+  "parse": "k:k r:r o:oo k:k e:e n:n",
+  "stage": 5
+ },
+ "vakna": {
+  "parse": "v:v a:a k:k n:n a:a",
+  "stage": 5
+ },
+ "åska": {
+  "parse": "å:å s:s k:k a:a",
+  "stage": 5
+ },
+ "fält": {
+  "parse": "f:f ä:ä l:l t:t",
+  "stage": 5
+ },
+ "ekar": {
+  "parse": "e:ee k:k a:a r:r",
+  "stage": 5
+ },
+ "vaken": {
+  "parse": "v:v a:aa k:k e:e n:n",
+  "stage": 5
+ },
+ "nästan": {
+  "parse": "n:n ä:ä s:s t:t a:a n:n",
+  "stage": 5
+ },
+ "varmast": {
+  "parse": "v:v a:a r:r m:m a:a s:s t:t",
+  "stage": 5
+ },
+ "kanaler": {
+  "parse": "k:k a:a n:n ˈa:aa l:l e:e r:r",
+  "stage": 5
+ },
+ "skrev": {
+  "parse": "s:s k:k r:r e:ee v:v",
+  "stage": 5
+ },
+ "musklerna": {
+  "parse": "m:m u:u s:s k:k l:l e:e r:r n:n a:a",
+  "stage": 5
+ },
+ "lärt": {
+  "parse": "l:l ä:ä r:r t:t",
+  "stage": 5
+ },
+ "vaktar": {
+  "parse": "v:v a:a k:k t:t a:a r:r",
+  "stage": 5
+ },
+ "korta": {
+  "parse": "k:k o:å r:r t:t a:a",
+  "stage": 10
+ },
+ "vems": {
+  "parse": "v:v e:e m:m s:s",
+  "stage": 5
+ },
+ "hemskt": {
+  "parse": "h:h e:e m:m s:s k:k t:t",
+  "stage": 6
+ },
+ "duva": {
+  "parse": "d:d u:uu v:v a:a",
+  "stage": 6
+ },
+ "duvan": {
+  "parse": "d:d u:uu v:v a:a n:n",
+  "stage": 6
+ },
+ "dela": {
+  "parse": "d:d e:ee l:l a:a",
+  "stage": 6
+ },
+ "andan": {
+  "parse": "a:a n:n d:d a:a n:n",
+  "stage": 6
+ },
+ "haft": {
+  "parse": "h:h a:a f:f t:t",
+  "stage": 6
+ },
+ "väljer": {
+  "parse": "v:v ä:ä l:l j:j e:e r:r",
+  "stage": 6
+ },
+ "hålet": {
+  "parse": "h:h å:åå l:l e:e t:t",
+  "stage": 6
+ },
+ "studsar": {
+  "parse": "s:s t:t u:u d:d s:s a:a r:r",
+  "stage": 6
+ },
+ "floden": {
+  "parse": "f:f l:l o:oo d:d e:e n:n",
+  "stage": 6
+ },
+ "fred": {
+  "parse": "f:f r:r e:ee d:d",
+  "stage": 6
+ },
+ "hålen": {
+  "parse": "h:h å:åå l:l e:e n:n",
+  "stage": 6
+ },
+ "kunde": {
+  "parse": "k:k u:u n:n d:d e:e",
+  "stage": 6
+ },
+ "kastade": {
+  "parse": "k:k a:a s:s t:t a:a d:d e:e",
+  "stage": 6
+ },
+ "landet": {
+  "parse": "l:l a:a n:n d:d e:e t:t",
+  "stage": 6
+ },
+ "led": {
+  "parse": "l:l e:ee d:d",
+  "stage": 6
+ },
+ "ledet": {
+  "parse": "l:l e:ee d:d e:e t:t",
+  "stage": 6
+ },
+ "dina": {
+  "parse": "d:d i:ii n:n a:a",
+  "stage": 6
+ },
+ "andas": {
+  "parse": "a:a n:n d:d a:a s:s",
+  "stage": 6
+ },
+ "halmen": {
+  "parse": "h:h a:a l:l m:m e:e n:n",
+  "stage": 6
+ },
+ "helt": {
+  "parse": "h:h e:e l:l t:t",
+  "stage": 6
+ },
+ "heta": {
+  "parse": "h:h e:ee t:t a:a",
+  "stage": 6
+ },
+ "deras": {
+  "parse": "d:d e:ee r:r a:a s:s",
+  "stage": 6
+ },
+ "stod": {
+  "parse": "s:s t:t o:oo d:d",
+  "stage": 6
+ },
+ "damer": {
+  "parse": "d:d a:aa m:m e:e r:r",
+  "stage": 6
+ },
+ "tid": {
+  "parse": "t:t i:ii d:d",
+  "stage": 6
+ },
+ "luktade": {
+  "parse": "l:l u:u k:k t:t a:a d:d e:e",
+  "stage": 6
+ },
+ "orden": {
+  "parse": "o:o r:r d:d e:e n:n",
+  "stage": 6
+ },
+ "ordet": {
+  "parse": "o:o r:r d:d e:e t:t",
+  "stage": 6
+ },
+ "hämta": {
+  "parse": "h:h ä:ä m:m t:t a:a",
+  "stage": 6
+ },
+ "halsen": {
+  "parse": "h:h a:a l:l s:s e:e n:n",
+  "stage": 6
+ },
+ "halv": {
+  "parse": "h:h a:a l:l v:v",
+  "stage": 6
+ },
+ "likadana": {
+  "parse": "l:l i:ii k:k a:a d:d a:a n:n a:a",
+  "stage": 6
+ },
+ "land": {
+  "parse": "l:l a:a n:n d:d",
+  "stage": 6
+ },
+ "aha": {
+  "parse": "a:a h:h ˈa:aa",
+  "stage": 6
+ },
+ "domaren": {
+  "parse": "d:d o:oo m:m a:a r:r e:e n:n",
+  "stage": 6
+ },
+ "linjen": {
+  "parse": "l:l i:i n:n j:j e:e n:n",
+  "stage": 6
+ },
+ "hundar": {
+  "parse": "h:h u:u n:n d:d a:a r:r",
+  "stage": 6
+ },
+ "sida": {
+  "parse": "s:s i:ii d:d a:a",
+  "stage": 6
+ },
+ "ord": {
+  "parse": "o:o r:r d:d",
+  "stage": 6
+ },
+ "hala": {
+  "parse": "h:h a:aa l:l a:a",
+  "stage": 6
+ },
+ "sväljer": {
+  "parse": "s:s v:v ä:ä l:l j:j e:e r:r",
+  "stage": 6
+ },
+ "sekunder": {
+  "parse": "s:s e:e k:k ˈu:u n:n d:d e:e r:r",
+  "stage": 6
+ },
+ "knådar": {
+  "parse": "k:k n:n å:åå d:d a:a r:r",
+  "stage": 6
+ },
+ "månader": {
+  "parse": "m:m å:åå n:n a:a d:d e:e r:r",
+  "stage": 6
+ },
+ "hundra": {
+  "parse": "h:h u:u n:n d:d r:r a:a",
+  "stage": 6
+ },
+ "dräkt": {
+  "parse": "d:d r:r ä:ä k:k t:t",
+  "stage": 6
+ },
+ "odla": {
+  "parse": "o:o d:d l:l a:a",
+  "stage": 6
+ },
+ "huden": {
+  "parse": "h:h u:uu d:d e:e n:n",
+  "stage": 6
+ },
+ "nafsade": {
+  "parse": "n:n a:a f:f s:s a:a d:d e:e",
+  "stage": 6
+ },
+ "träd": {
+  "parse": "t:t r:r ä:ää d:d",
+  "stage": 6
+ },
+ "varandra": {
+  "parse": "v:v a:a r:r ˈa:a n:n d:d r:r a:a",
+  "stage": 6
+ },
+ "väntade": {
+  "parse": "v:v ä:ä n:n t:t a:a d:d e:e",
+  "stage": 6
+ },
+ "vänta": {
+  "parse": "v:v ä:ä n:n t:t a:a",
+  "stage": 5
+ },
+ "hända": {
+  "parse": "h:h ä:ä n:n d:d a:a",
+  "stage": 6
+ },
+ "medan": {
+  "parse": "m:m e:ee d:d a:a n:n",
+  "stage": 6
+ },
+ "stunder": {
+  "parse": "s:s t:t u:u n:n d:d e:e r:r",
+  "stage": 6
+ },
+ "stående": {
+  "parse": "s:s t:t å:åå e:e n:n d:d e:e",
+  "stage": 6
+ },
+ "hemliga": {
+  "parse": "h:h e:e m:m l:l i:i g:g a:a",
+  "stage": 7
+ },
+ "valt": {
+  "parse": "v:v a:a l:l t:t",
+  "stage": 5
+ },
+ "burk": {
+  "parse": "b:b u:u r:r k:k",
+  "stage": 8
+ },
+ "tog": {
+  "parse": "t:t o:oo g:g",
+  "stage": 7
+ },
+ "sparat": {
+  "parse": "s:s p:p a:aa r:r a:a t:t",
+  "stage": 7
+ },
+ "spindel": {
+  "parse": "s:s p:p i:i n:n d:d e:e l:l",
+  "stage": 7
+ },
+ "spindeln": {
+  "parse": "s:s p:p i:i n:n d:d e:e l:l n:n",
+  "stage": 7
+ },
+ "lyfter": {
+  "parse": "l:l y:y f:f t:t e:e r:r",
+  "stage": 7
+ },
+ "glaset": {
+  "parse": "g:g l:l a:aa s:s e:e t:t",
+  "stage": 7
+ },
+ "lyder": {
+  "parse": "l:l y:yy d:d e:e r:r",
+  "stage": 7
+ },
+ "vägen": {
+  "parse": "v:v ä:ää g:g e:e n:n",
+  "stage": 7
+ },
+ "golvet": {
+  "parse": "g:g o:å l:l v:v e:e t:t",
+  "stage": 10
+ },
+ "spela": {
+  "parse": "s:s p:p e:ee l:l a:a",
+  "stage": 7
+ },
+ "frågar": {
+  "parse": "f:f r:r å:åå g:g a:a r:r",
+  "stage": 7
+ },
+ "smyger": {
+  "parse": "s:s m:m y:yy g:g e:e r:r",
+  "stage": 7
+ },
+ "glänt": {
+  "parse": "g:g l:l ä:ä n:n t:t",
+  "stage": 7
+ },
+ "ropet": {
+  "parse": "r:r o:oo p:p e:e t:t",
+  "stage": 7
+ },
+ "haps": {
+  "parse": "h:h a:a p:p s:s",
+  "stage": 7
+ },
+ "stiger": {
+  "parse": "s:s t:t i:ii g:g e:e r:r",
+  "stage": 7
+ },
+ "fyrahundra": {
+  "parse": "f:f y:yy r:r a:a h:h u:u n:n d:d r:r a:a",
+  "stage": 7
+ },
+ "piper": {
+  "parse": "p:p i:ii p:p e:e r:r",
+  "stage": 7
+ },
+ "lyfta": {
+  "parse": "l:l y:y f:f t:t a:a",
+  "stage": 7
+ },
+ "myror": {
+  "parse": "m:m y:yy r:r o:o r:r",
+  "stage": 7
+ },
+ "rymden": {
+  "parse": "r:r y:y m:m d:d e:e n:n",
+  "stage": 7
+ },
+ "suger": {
+  "parse": "s:s u:uu g:g e:e r:r",
+  "stage": 7
+ },
+ "låg": {
+  "parse": "l:l å:åå g:g",
+  "stage": 7
+ },
+ "dagarna": {
+  "parse": "d:d a:aa g:g a:a r:r n:n a:a",
+  "stage": 7
+ },
+ "jagar": {
+  "parse": "j:j a:aa g:g a:a r:r",
+  "stage": 7
+ },
+ "skakiga": {
+  "parse": "s:s k:k a:aa k:k i:i g:g a:a",
+  "stage": 7
+ },
+ "sparka": {
+  "parse": "s:s p:p a:a r:r k:k a:a",
+  "stage": 7
+ },
+ "flyt": {
+  "parse": "f:f l:l y:yy t:t",
+  "stage": 7
+ },
+ "provar": {
+  "parse": "p:p r:r o:oo v:v a:a r:r",
+  "stage": 7
+ },
+ "tag": {
+  "parse": "t:t a:aa g:g",
+  "stage": 7
+ },
+ "flaskposten": {
+  "parse": "f:f l:l a:a s:s k:k p:p o:å s:s t:t e:e n:n",
+  "stage": 10
+ },
+ "lagt": {
+  "parse": "l:l a:a g:g t:t",
+  "stage": 7
+ },
+ "äntligen": {
+  "parse": "ä:ä n:n t:t l:l i:i g:g e:e n:n",
+  "stage": 7
+ },
+ "riktiga": {
+  "parse": "r:r i:i k:k t:t i:i g:g a:a",
+  "stage": 7
+ },
+ "spel": {
+  "parse": "s:s p:p e:ee l:l",
+  "stage": 7
+ },
+ "måndagen": {
+  "parse": "m:m å:å n:n d:d a:a g:g e:e n:n",
+  "stage": 7
+ },
+ "tisdagen": {
+  "parse": "t:t i:i s:s d:d a:a g:g e:e n:n",
+  "stage": 7
+ },
+ "sylt": {
+  "parse": "s:s y:y l:l t:t",
+  "stage": 7
+ },
+ "vågar": {
+  "parse": "v:v å:åå g:g a:a r:r",
+  "stage": 7
+ },
+ "plan": {
+  "parse": "p:p l:l a:aa n:n",
+  "stage": 7
+ },
+ "knyter": {
+  "parse": "k:k n:n y:yy t:t e:e r:r",
+  "stage": 7
+ },
+ "storasyster": {
+  "parse": "s:s t:t o:oo r:r a:a s:s y:y s:s t:t e:e r:r",
+  "stage": 7
+ },
+ "par": {
+  "parse": "p:p a:aa r:r",
+  "stage": 7
+ },
+ "tagit": {
+  "parse": "t:t a:aa g:g i:i t:t",
+  "stage": 7
+ },
+ "språk": {
+  "parse": "s:s p:p r:r å:åå k:k",
+  "stage": 7
+ },
+ "planen": {
+  "parse": "p:p l:l a:aa n:n e:e n:n",
+  "stage": 7
+ },
+ "spruta": {
+  "parse": "s:s p:p r:r u:uu t:t a:a",
+  "stage": 7
+ },
+ "eget": {
+  "parse": "e:ee g:g e:e t:t",
+  "stage": 7
+ },
+ "äger": {
+  "parse": "ä:ää g:g e:e r:r",
+  "stage": 7
+ },
+ "suddar": {
+  "parse": "s:s u:u dd:d a:a r:r",
+  "stage": 11
+ },
+ "hamnar": {
+  "parse": "h:h a:a m:m n:n a:a r:r",
+  "stage": 6
+ },
+ "formgivare": {
+  "parse": "f:f o:å r:r m:m g:j i:ii v:v a:a r:r e:e",
+  "stage": 15
+ },
+ "pumpar": {
+  "parse": "p:p u:u m:m p:p a:a r:r",
+  "stage": 7
+ },
+ "planet": {
+  "parse": "p:p l:l a:a n:n ˈe:ee t:t",
+  "stage": 7
+ },
+ "grodan": {
+  "parse": "g:g r:r o:oo d:d a:a n:n",
+  "stage": 7
+ },
+ "såg": {
+  "parse": "s:s å:åå g:g",
+  "stage": 7
+ },
+ "plantan": {
+  "parse": "p:p l:l a:a n:n t:t a:a n:n",
+  "stage": 7
+ },
+ "ihålig": {
+  "parse": "i:ii h:h å:å l:l i:i g:g",
+  "stage": 7
+ },
+ "sparar": {
+  "parse": "s:s p:p a:aa r:r a:a r:r",
+  "stage": 7
+ },
+ "skogens": {
+  "parse": "s:s k:k o:oo g:g e:e n:n s:s",
+  "stage": 7
+ },
+ "verktyg": {
+  "parse": "v:v e:e r:r k:k t:t y:y g:g",
+  "stage": 7
+ },
+ "taget": {
+  "parse": "t:t a:aa g:g e:e t:t",
+  "stage": 7
+ },
+ "grodor": {
+  "parse": "g:g r:r o:oo d:d o:o r:r",
+  "stage": 7
+ },
+ "varför": {
+  "parse": "v:v a:a r:r f:f ö:ö r:r",
+  "stage": 8
+ },
+ "badkaret": {
+  "parse": "b:b a:a d:d k:k a:a r:r e:e t:t",
+  "stage": 8
+ },
+ "lövet": {
+  "parse": "l:l ö:öö v:v e:e t:t",
+  "stage": 8
+ },
+ "bada": {
+  "parse": "b:b a:aa d:d a:a",
+  "stage": 8
+ },
+ "roboten": {
+  "parse": "r:r o:å b:b o:å t:t e:e n:n",
+  "stage": 10
+ },
+ "bit": {
+  "parse": "b:b i:ii t:t",
+  "stage": 8
+ },
+ "betalar": {
+  "parse": "b:b e:e t:t ˈa:aa l:l a:a r:r",
+  "stage": 8
+ },
+ "bitar": {
+  "parse": "b:b i:ii t:t a:a r:r",
+  "stage": 8
+ },
+ "bitarna": {
+  "parse": "b:b i:ii t:t a:a r:r n:n a:a",
+  "stage": 8
+ },
+ "bli": {
+  "parse": "b:b l:l i:ii",
+  "stage": 8
+ },
+ "buske": {
+  "parse": "b:b u:u s:s k:k e:e",
+  "stage": 8
+ },
+ "publiken": {
+  "parse": "p:p u:u b:b l:l ˈi:ii k:k e:e n:n",
+  "stage": 8
+ },
+ "spöket": {
+  "parse": "s:s p:p ö:öö k:k e:e t:t",
+  "stage": 8
+ },
+ "hög": {
+  "parse": "h:h ö:öö g:g",
+  "stage": 8
+ },
+ "röra": {
+  "parse": "r:r ö:öö r:r a:a",
+  "stage": 8
+ },
+ "benen": {
+  "parse": "b:b e:ee n:n e:e n:n",
+  "stage": 8
+ },
+ "bilden": {
+  "parse": "b:b i:i l:l d:d e:e n:n",
+  "stage": 8
+ },
+ "därför": {
+  "parse": "d:d ä:ä r:r f:f ö:ö r:r",
+  "stage": 8
+ },
+ "början": {
+  "parse": "b:b ö:ö r:r j:j a:a n:n",
+  "stage": 8
+ },
+ "bildas": {
+  "parse": "b:b i:i l:l d:d a:a s:s",
+  "stage": 8
+ },
+ "blod": {
+  "parse": "b:b l:l o:oo d:d",
+  "stage": 8
+ },
+ "bajs": {
+  "parse": "b:b a:a j:j s:s",
+  "stage": 8
+ },
+ "bar": {
+  "parse": "b:b a:aa r:r",
+  "stage": 8
+ },
+ "utanför": {
+  "parse": "u:uu t:t a:a n:n f:f ö:ö r:r",
+  "stage": 8
+ },
+ "blås": {
+  "parse": "b:b l:l å:åå s:s",
+  "stage": 8
+ },
+ "bjuder": {
+  "parse": "b:b j:j u:uu d:d e:e r:r",
+  "stage": 8
+ },
+ "farbror": {
+  "parse": "f:f a:a r:r b:b r:r o:o r:r",
+  "stage": 8
+ },
+ "burken": {
+  "parse": "b:b u:u r:r k:k e:e n:n",
+  "stage": 8
+ },
+ "bråkar": {
+  "parse": "b:b r:r å:åå k:k a:a r:r",
+  "stage": 8
+ },
+ "byt": {
+  "parse": "b:b y:yy t:t",
+  "stage": 8
+ },
+ "jublar": {
+  "parse": "j:j u:u b:b l:l a:a r:r",
+  "stage": 8
+ },
+ "båda": {
+  "parse": "b:b å:åå d:d a:a",
+  "stage": 8
+ },
+ "mjölken": {
+  "parse": "m:m j:j ö:ö l:l k:k e:e n:n",
+  "stage": 8
+ },
+ "mjölet": {
+  "parse": "m:m j:j ö:öö l:l e:e t:t",
+  "stage": 8
+ },
+ "möte": {
+  "parse": "m:m ö:öö t:t e:e",
+  "stage": 8
+ },
+ "buren": {
+  "parse": "b:b u:uu r:r e:e n:n",
+  "stage": 8
+ },
+ "mörkret": {
+  "parse": "m:m ö:ö r:r k:k r:r e:e t:t",
+  "stage": 8
+ },
+ "framför": {
+  "parse": "f:f r:r a:a m:m f:f ö:ö r:r",
+  "stage": 8
+ },
+ "bakifrån": {
+  "parse": "b:b a:aa k:k i:i f:f r:r å:å n:n",
+  "stage": 8
+ },
+ "möter": {
+  "parse": "m:m ö:öö t:t e:e r:r",
+  "stage": 8
+ },
+ "bokstäver": {
+  "parse": "b:b o:o k:k s:s t:t ä:ä v:v e:e r:r",
+  "stage": 8
+ },
+ "mörka": {
+  "parse": "m:m ö:ö r:r k:k a:a",
+  "stage": 8
+ },
+ "bort": {
+  "parse": "b:b o:å r:r t:t",
+  "stage": 10
+ },
+ "bilderna": {
+  "parse": "b:b i:i l:l d:d e:e r:r n:n a:a",
+  "stage": 8
+ },
+ "bild": {
+  "parse": "b:b i:i l:l d:d",
+  "stage": 8
+ },
+ "blodet": {
+  "parse": "b:b l:l o:oo d:d e:e t:t",
+  "stage": 8
+ },
+ "behövs": {
+  "parse": "b:b e:e h:h ˈö:ö v:v s:s",
+  "stage": 8
+ },
+ "barken": {
+  "parse": "b:b a:a r:r k:k e:e n:n",
+  "stage": 8
+ },
+ "hörde": {
+  "parse": "h:h ö:ö r:r d:d e:e",
+  "stage": 8
+ },
+ "sög": {
+  "parse": "s:s ö:öö g:g",
+  "stage": 8
+ },
+ "blundar": {
+  "parse": "b:b l:l u:u n:n d:d a:a r:r",
+  "stage": 8
+ },
+ "sömn": {
+  "parse": "s:s ö:ö m:m n:n",
+  "stage": 8
+ },
+ "förråd": {
+  "parse": "f:f ö:ö rr:r å:å d:d",
+  "stage": 11
+ },
+ "öron": {
+  "parse": "ö:öö r:r o:å n:n",
+  "stage": 10
+ },
+ "lyssnar": {
+  "parse": "l:l y:y ss:s n:n a:a r:r",
+  "stage": 11
+ },
+ "växterna": {
+  "parse": "v:v ä:ä x:ks t:t e:e r:r n:n a:a",
+  "stage": 9
+ },
+ "exakt": {
+  "parse": "e:e x:ks ˈa:a k:k t:t",
+  "stage": 9
+ },
+ "precis": {
+  "parse": "p:p r:r e:e c:s ˈi:ii s:s",
+  "stage": 9
+ },
+ "växthus": {
+  "parse": "v:v ä:ä x:ks t:t h:h u:u s:s",
+  "stage": 9
+ },
+ "vuxen": {
+  "parse": "v:v u:u x:ks e:e n:n",
+  "stage": 9
+ },
+ "växte": {
+  "parse": "v:v ä:ä x:ks t:t e:e",
+  "stage": 9
+ },
+ "ström": {
+  "parse": "s:s t:t r:r ö:ö m:m",
+  "stage": 10
+ },
+ "grädde": {
+  "parse": "g:g r:r ä:ä dd:d e:e",
+  "stage": 11
+ },
+ "alltid": {
+  "parse": "a:a ll:l t:t i:i d:d",
+  "stage": 11
+ },
+ "middag": {
+  "parse": "m:m i:i dd:d a:a g:g",
+  "stage": 11
+ },
+ "ryggen": {
+  "parse": "r:r y:y gg:g e:e n:n",
+  "stage": 11
+ },
+ "sätter": {
+  "parse": "s:s ä:ä tt:t e:e r:r",
+  "stage": 11
+ },
+ "nyss": {
+  "parse": "n:n y:y ss:s",
+  "stage": 11
+ },
+ "stickat": {
+  "parse": "s:s t:t i:i ck:k a:a t:t",
+  "stage": 11
+ },
+ "rullat": {
+  "parse": "r:r u:u ll:l a:a t:t",
+  "stage": 11
+ },
+ "topp": {
+  "parse": "t:t o:å pp:p",
+  "stage": 11
+ },
+ "rymmen": {
+  "parse": "r:r y:y mm:m e:e n:n",
+  "stage": 11
+ },
+ "stopp": {
+  "parse": "s:s t:t o:å pp:p",
+  "stage": 11
+ },
+ "räddare": {
+  "parse": "r:r ä:ä dd:d a:a r:r e:e",
+  "stage": 11
+ },
+ "dörrarna": {
+  "parse": "d:d ö:ö rr:r a:a r:r n:n a:a",
+  "stage": 11
+ },
+ "öppnas": {
+  "parse": "ö:ö pp:p n:n a:a s:s",
+  "stage": 11
+ },
+ "mellan": {
+  "parse": "m:m e:e ll:l a:a n:n",
+  "stage": 11
+ },
+ "fötter": {
+  "parse": "f:f ö:ö tt:t e:e r:r",
+  "stage": 11
+ },
+ "noll": {
+  "parse": "n:n o:å ll:l",
+  "stage": 11
+ },
+ "granne": {
+  "parse": "g:g r:r a:a nn:n e:e",
+  "stage": 11
+ },
+ "gnisslar": {
+  "parse": "g:g n:n i:i ss:s l:l a:a r:r",
+  "stage": 11
+ },
+ "trollkonsten": {
+  "parse": "t:t r:r o:å ll:l k:k o:å n:n s:s t:t e:e n:n",
+  "stage": 11
+ },
+ "trollkarl": {
+  "parse": "t:t r:r o:å ll:l k:k a:a r:r l:l",
+  "stage": 11
+ },
+ "hatten": {
+  "parse": "h:h a:a tt:t e:e n:n",
+  "stage": 11
+ },
+ "ull": {
+  "parse": "u:u ll:l",
+  "stage": 11
+ },
+ "lägger": {
+  "parse": "l:l ä:ä gg:g e:e r:r",
+  "stage": 11
+ },
+ "knarrar": {
+  "parse": "k:k n:n a:a rr:r a:a r:r",
+  "stage": 11
+ },
+ "sugga": {
+  "parse": "s:s u:u gg:g a:a",
+  "stage": 11
+ },
+ "fått": {
+  "parse": "f:f å:å tt:t",
+  "stage": 11
+ },
+ "bubblar": {
+  "parse": "b:b u:u bb:b l:l a:a r:r",
+  "stage": 11
+ },
+ "ditt": {
+  "parse": "d:d i:i tt:t",
+  "stage": 11
+ },
+ "fladdermusen": {
+  "parse": "f:f l:l a:a dd:d e:e r:r m:m u:u s:s e:e n:n",
+  "stage": 11
+ },
+ "myggan": {
+  "parse": "m:m y:y gg:g a:a n:n",
+  "stage": 11
+ },
+ "rinner": {
+  "parse": "r:r i:i nn:n e:e r:r",
+  "stage": 11
+ },
+ "alltså": {
+  "parse": "a:a ll:l t:t s:s å:å",
+  "stage": 11
+ },
+ "hett": {
+  "parse": "h:h e:e tt:t",
+  "stage": 11
+ },
+ "plocka": {
+  "parse": "p:p l:l o:å ck:k a:a",
+  "stage": 11
+ },
+ "sätta": {
+  "parse": "s:s ä:ä tt:t a:a",
+  "stage": 11
+ },
+ "åtta": {
+  "parse": "å:å tt:t a:a",
+  "stage": 11
+ },
+ "färre": {
+  "parse": "f:f ä:ä rr:r e:e",
+  "stage": 11
+ },
+ "fanns": {
+  "parse": "f:f a:a nn:n s:s",
+  "stage": 11
+ },
+ "bubblor": {
+  "parse": "b:b u:u bb:b l:l o:o r:r",
+  "stage": 11
+ },
+ "eller": {
+  "parse": "e:e ll:l e:e r:r",
+  "stage": 11
+ },
+ "stack": {
+  "parse": "s:s t:t a:a ck:k",
+  "stage": 11
+ },
+ "jättens": {
+  "parse": "j:j ä:ä tt:t e:e n:n s:s",
+  "stage": 11
+ },
+ "jättestor": {
+  "parse": "j:j ä:ä tt:t e:e s:s t:t o:o r:r",
+  "stage": 11
+ },
+ "förr": {
+  "parse": "f:f ö:ö rr:r",
+  "stage": 11
+ },
+ "jätte": {
+  "parse": "j:j ä:ä tt:t e:e",
+  "stage": 11
+ },
+ "affären": {
+  "parse": "a:a ff:f ˈä:ää r:r e:e n:n",
+  "stage": 11
+ },
+ "ligga": {
+  "parse": "l:l i:i gg:g a:a",
+  "stage": 11
+ },
+ "kollar": {
+  "parse": "k:k o:å ll:l a:a r:r",
+  "stage": 11
+ },
+ "visst": {
+  "parse": "v:v i:i ss:s t:t",
+  "stage": 11
+ },
+ "väcker": {
+  "parse": "v:v ä:ä ck:k e:e r:r",
+  "stage": 11
+ },
+ "stilla": {
+  "parse": "s:s t:t i:i ll:l a:a",
+  "stage": 11
+ },
+ "torr": {
+  "parse": "t:t o:å rr:r",
+  "stage": 11
+ },
+ "doppar": {
+  "parse": "d:d o:å pp:p a:a r:r",
+  "stage": 11
+ },
+ "bubbel": {
+  "parse": "b:b u:u bb:b e:e l:l",
+  "stage": 11
+ },
+ "alldeles": {
+  "parse": "a:a ll:l d:d e:e l:l e:e s:s",
+  "stage": 11
+ },
+ "timme": {
+  "parse": "t:t i:i mm:m e:e",
+  "stage": 11
+ },
+ "guppar": {
+  "parse": "g:g u:u pp:p a:a r:r",
+  "stage": 11
+ },
+ "sommar": {
+  "parse": "s:s o:å mm:m a:a r:r",
+  "stage": 11
+ },
+ "trettio": {
+  "parse": "t:t r:r e:e tt:t i:i o:o",
+  "stage": 11
+ },
+ "läcker": {
+  "parse": "l:l ä:ä ck:k e:e r:r",
+  "stage": 11
+ },
+ "kocken": {
+  "parse": "k:k o:å ck:k e:e n:n",
+  "stage": 11
+ },
+ "fisksoppa": {
+  "parse": "f:f i:i s:s k:k s:s o:å pp:p a:a",
+  "stage": 11
+ },
+ "bestämmer": {
+  "parse": "b:b e:e s:s t:t ˈä:ä mm:m e:e r:r",
+  "stage": 11
+ },
+ "slocknar": {
+  "parse": "s:s l:l o:å ck:k n:n a:a r:r",
+  "stage": 11
+ },
+ "batteriet": {
+  "parse": "b:b a:a tt:t e:e r:r ˈi:ii e:e t:t",
+  "stage": 11
+ },
+ "skugga": {
+  "parse": "s:s k:k u:u gg:g a:a",
+  "stage": 11
+ },
+ "väggen": {
+  "parse": "v:v ä:ä gg:g e:e n:n",
+  "stage": 11
+ },
+ "släcker": {
+  "parse": "s:s l:l ä:ä ck:k e:e r:r",
+  "stage": 11
+ },
+ "jobbet": {
+  "parse": "j:j o:å bb:b e:e t:t",
+  "stage": 11
+ },
+ "toffel": {
+  "parse": "t:t o:å ff:f e:e l:l",
+  "stage": 11
+ },
+ "russin": {
+  "parse": "r:r u:u ss:s i:i n:n",
+  "stage": 11
+ },
+ "behåll": {
+  "parse": "b:b e:e h:h ˈå:å ll:l",
+  "stage": 11
+ },
+ "runnit": {
+  "parse": "r:r u:u nn:n i:i t:t",
+  "stage": 11
+ },
+ "lätt": {
+  "parse": "l:l ä:ä tt:t",
+  "stage": 11
+ },
+ "allra": {
+  "parse": "a:a ll:l r:r a:a",
+  "stage": 11
+ },
+ "äggen": {
+  "parse": "ä:ä gg:g e:e n:n",
+  "stage": 11
+ },
+ "mössen": {
+  "parse": "m:m ö:ö ss:s e:e n:n",
+  "stage": 11
+ },
+ "vacker": {
+  "parse": "v:v a:a ck:k e:e r:r",
+  "stage": 11
+ },
+ "damm": {
+  "parse": "d:d a:a mm:m",
+  "stage": 11
+ },
+ "hallen": {
+  "parse": "h:h a:a ll:l e:e n:n",
+  "stage": 11
+ },
+ "bäddat": {
+  "parse": "b:b ä:ä dd:d a:a t:t",
+  "stage": 11
+ },
+ "ryggsäck": {
+  "parse": "r:r y:y gg:g s:s ä:ä ck:k",
+  "stage": 11
+ },
+ "matteboken": {
+  "parse": "m:m a:a tt:t e:e b:b o:o k:k e:e n:n",
+  "stage": 11
+ },
+ "värre": {
+  "parse": "v:v ä:ä rr:r e:e",
+  "stage": 11
+ },
+ "fnissar": {
+  "parse": "f:f n:n i:i ss:s a:a r:r",
+  "stage": 11
+ },
+ "stammen": {
+  "parse": "s:s t:t a:a mm:m e:e n:n",
+  "stage": 11
+ },
+ "grattis": {
+  "parse": "g:g r:r a:a tt:t i:i s:s",
+  "stage": 11
+ },
+ "straff": {
+  "parse": "s:s t:t r:r a:a ff:f",
+  "stage": 11
+ },
+ "bläddrar": {
+  "parse": "b:b l:l ä:ä dd:d r:r a:a r:r",
+  "stage": 11
+ },
+ "napp": {
+  "parse": "n:n a:a pp:p",
+  "stage": 11
+ },
+ "pytteliten": {
+  "parse": "p:p y:y tt:t e:e l:l i:i t:t e:e n:n",
+  "stage": 11
+ },
+ "fick": {
+  "parse": "f:f i:i ck:k",
+  "stage": 11
+ },
+ "mullrar": {
+  "parse": "m:m u:u ll:l r:r a:a r:r",
+  "stage": 11
+ },
+ "puttrar": {
+  "parse": "p:p u:u tt:t r:r a:a r:r",
+  "stage": 11
+ },
+ "ännu": {
+  "parse": "ä:ä nn:n u:u",
+  "stage": 11
+ },
+ "hick": {
+  "parse": "h:h i:i ck:k",
+  "stage": 11
+ },
+ "träffar": {
+  "parse": "t:t r:r ä:ä ff:f a:a r:r",
+  "stage": 11
+ },
+ "flicka": {
+  "parse": "f:f l:l i:i ck:k a:a",
+  "stage": 11
+ },
+ "täcker": {
+  "parse": "t:t ä:ä ck:k e:e r:r",
+  "stage": 11
+ },
+ "hann": {
+  "parse": "h:h a:a nn:n",
+  "stage": 11
+ },
+ "midnattssolen": {
+  "parse": "m:m i:i d:d n:n a:a tt:t ss:s o:o l:l e:e n:n",
+  "stage": 11
+ },
+ "pannlampa": {
+  "parse": "p:p a:a nn:n l:l a:a m:m p:p a:a",
+  "stage": 11
+ },
+ "samma": {
+  "parse": "s:s a:a mm:m a:a",
+  "stage": 11
+ },
+ "tecknare": {
+  "parse": "t:t e:e ck:k n:n a:a r:r e:e",
+  "stage": 11
+ },
+ "passa": {
+  "parse": "p:p a:a ss:s a:a",
+  "stage": 11
+ },
+ "tryck": {
+  "parse": "t:t r:r y:y ck:k",
+  "stage": 11
+ },
+ "affärer": {
+  "parse": "a:a ff:f ˈä:ää r:r e:e r:r",
+  "stage": 11
+ },
+ "äpplets": {
+  "parse": "ä:ä pp:p l:l e:e t:t s:s",
+  "stage": 11
+ },
+ "tugga": {
+  "parse": "t:t u:u gg:g a:a",
+  "stage": 11
+ },
+ "äpplet": {
+  "parse": "ä:ä pp:p l:l e:e t:t",
+  "stage": 11
+ },
+ "spott": {
+  "parse": "s:s p:p o:å tt:t",
+  "stage": 11
+ },
+ "tunn": {
+  "parse": "t:t u:u nn:n",
+  "stage": 11
+ },
+ "prick": {
+  "parse": "p:p r:r i:i ck:k",
+  "stage": 11
+ },
+ "kommit": {
+  "parse": "k:k o:å mm:m i:i t:t",
+  "stage": 11
+ },
+ "botten": {
+  "parse": "b:b o:å tt:t e:e n:n",
+  "stage": 11
+ },
+ "strömmar": {
+  "parse": "s:s t:t r:r ö:ö mm:m a:a r:r",
+  "stage": 11
+ },
+ "spricker": {
+  "parse": "s:s p:p r:r i:i ck:k e:e r:r",
+  "stage": 11
+ },
+ "föll": {
+  "parse": "f:f ö:ö ll:l",
+  "stage": 11
+ },
+ "drömmer": {
+  "parse": "d:d r:r ö:ö mm:m e:e r:r",
+  "stage": 11
+ },
+ "drömmen": {
+  "parse": "d:d r:r ö:ö mm:m e:e n:n",
+  "stage": 11
+ },
+ "ögonlock": {
+  "parse": "ö:öö g:g o:å n:n l:l o:å ck:k",
+  "stage": 11
+ },
+ "timmars": {
+  "parse": "t:t i:i mm:m a:a r:r s:s",
+  "stage": 11
+ },
+ "slickar": {
+  "parse": "s:s l:l i:i ck:k a:a r:r",
+  "stage": 11
+ },
+ "tass": {
+  "parse": "t:t a:a ss:s",
+  "stage": 11
+ },
+ "alls": {
+  "parse": "a:a ll:l s:s",
+  "stage": 11
+ },
+ "stirrar": {
+  "parse": "s:s t:t i:i rr:r a:a r:r",
+  "stage": 11
+ },
+ "ugglor": {
+  "parse": "u:u gg:g l:l o:o r:r",
+  "stage": 11
+ },
+ "nattvakt": {
+  "parse": "n:n a:a tt:t v:v a:a k:k t:t",
+  "stage": 11
+ },
+ "byggare": {
+  "parse": "b:b y:y gg:g a:a r:r e:e",
+  "stage": 11
+ },
+ "vassa": {
+  "parse": "v:v a:a ss:s a:a",
+  "stage": 11
+ },
+ "fäller": {
+  "parse": "f:f ä:ä ll:l e:e r:r",
+  "stage": 11
+ },
+ "dammen": {
+  "parse": "d:d a:a mm:m e:e n:n",
+  "stage": 11
+ },
+ "stoppar": {
+  "parse": "s:s t:t o:å pp:p a:a r:r",
+  "stage": 11
+ },
+ "hydda": {
+  "parse": "h:h y:y dd:d a:a",
+  "stage": 11
+ },
+ "suckar": {
+  "parse": "s:s u:u ck:k a:a r:r",
+  "stage": 11
+ },
+ "långsam": {
+  "parse": "l:l å:å ng:ng s:s a:a m:m",
+  "stage": 12
+ },
+ "gångar": {
+  "parse": "g:g å:å ng:ng a:a r:r",
+  "stage": 12
+ },
+ "ringer": {
+  "parse": "r:r i:i ng:ng e:e r:r",
+  "stage": 12
+ },
+ "svänger": {
+  "parse": "s:s v:v ä:ä ng:ng e:e r:r",
+  "stage": 12
+ },
+ "gången": {
+  "parse": "g:g å:å ng:ng e:e n:n",
+  "stage": 12
+ },
+ "kulting": {
+  "parse": "k:k u:u l:l t:t i:i ng:ng",
+  "stage": 12
+ },
+ "punka": {
+  "parse": "p:p u:u nk:ngk a:a",
+  "stage": 12
+ },
+ "slangen": {
+  "parse": "s:s l:l a:a ng:ng e:e n:n",
+  "stage": 12
+ },
+ "ånga": {
+  "parse": "å:å ng:ng a:a",
+  "stage": 12
+ },
+ "mognar": {
+  "parse": "m:m o:oo g:g n:n a:a r:r",
+  "stage": 7
+ },
+ "gånger": {
+  "parse": "g:g å:å ng:ng e:e r:r",
+  "stage": 12
+ },
+ "kattungen": {
+  "parse": "k:k a:a tt:t u:u ng:ng e:e n:n",
+  "stage": 12
+ },
+ "kattunge": {
+  "parse": "k:k a:a tt:t u:u ng:ng e:e",
+  "stage": 12
+ },
+ "lugnt": {
+  "parse": "l:l u:u gn:ngn t:t",
+  "stage": 12
+ },
+ "tungt": {
+  "parse": "t:t u:u ng:ng t:t",
+  "stage": 12
+ },
+ "klonk": {
+  "parse": "k:k l:l o:å nk:ngk",
+  "stage": 12
+ },
+ "pling": {
+  "parse": "p:p l:l i:i ng:ng",
+  "stage": 12
+ },
+ "längst": {
+  "parse": "l:l ä:ä ng:ng s:s t:t",
+  "stage": 12
+ },
+ "pang": {
+  "parse": "p:p a:a ng:ng",
+  "stage": 12
+ },
+ "dunk": {
+  "parse": "d:d u:u nk:ngk",
+  "stage": 12
+ },
+ "våning": {
+  "parse": "v:v å:åå n:n i:i ng:ng",
+  "stage": 12
+ },
+ "bankar": {
+  "parse": "b:b a:a nk:ngk a:a r:r",
+  "stage": 12
+ },
+ "långsamt": {
+  "parse": "l:l å:å ng:ng s:s a:a m:m t:t",
+  "stage": 12
+ },
+ "längre": {
+  "parse": "l:l ä:ä ng:ng r:r e:e",
+  "stage": 12
+ },
+ "skjuter": {
+  "parse": "skj:sj u:uu t:t e:e r:r",
+  "stage": 13
+ },
+ "tjuven": {
+  "parse": "tj:tj u:uu v:v e:e n:n",
+  "stage": 14
+ },
+ "kyrkans": {
+  "parse": "k:tj y:y r:r k:k a:a n:n s:s",
+  "stage": 14
+ },
+ "köld": {
+  "parse": "k:tj ö:ö l:l d:d",
+  "stage": 14
+ },
+ "kylskåpet": {
+  "parse": "k:tj y:y l:l s:s k:k å:å p:p e:e t:t",
+  "stage": 14
+ },
+ "skotjuven": {
+  "parse": "s:s k:k o:o tj:tj u:u v:v e:e n:n",
+  "stage": 14
+ },
+ "tjugotvå": {
+  "parse": "tj:tj u:uu g:g o:o t:t v:v å:å",
+  "stage": 14
+ },
+ "hjärtan": {
+  "parse": "hj:j ä:ä r:r t:t a:a n:n",
+  "stage": 15
+ },
+ "hjulet": {
+  "parse": "hj:j u:uu l:l e:e t:t",
+  "stage": 15
+ },
+ "görs": {
+  "parse": "g:j ö:ö r:r s:s",
+  "stage": 15
+ },
+ "skolgården": {
+  "parse": "s:s k:k o:oo l:l g:g å:å r:r d:d e:e n:n",
+  "stage": 7
+ },
+ "smörgås": {
+  "parse": "s:s m:m ö:ö r:r g:g å:å s:s",
+  "stage": 8
+ },
+ "ljust": {
+  "parse": "lj:j u:u s:s t:t",
+  "stage": 15
+ },
+ "djurparken": {
+  "parse": "dj:j u:u r:r p:p a:a r:r k:k e:e n:n",
+  "stage": 15
+ },
+ "gömd": {
+  "parse": "g:j ö:ö m:m d:d",
+  "stage": 15
+ },
+ "tionde": {
+  "parse": "t:t i:ii o:å n:n d:d e:e",
+  "stage": 10
  },
  "leo": {
   "parse": "l:l e:ee o:o",
@@ -4879,5 +6751,70 @@
   "parse": "b:b o:å ss:s e:e",
   "stage": 11,
   "name": "Bosse"
+ },
+ "samira": {
+  "parse": "s:s a:a m:m ˈi:ii r:r a:a",
+  "stage": 2,
+  "name": "Samira"
+ },
+ "amirs": {
+  "parse": "a:a m:m ˈi:i r:r s:s",
+  "stage": 3,
+  "name": "Amirs"
+ },
+ "elsa": {
+  "parse": "e:e l:l s:s a:a",
+  "stage": 3,
+  "name": "Elsa"
+ },
+ "stina": {
+  "parse": "s:s t:t i:ii n:n a:a",
+  "stage": 3,
+  "name": "Stina"
+ },
+ "finland": {
+  "parse": "f:f i:i n:n l:l a:a n:n d:d",
+  "stage": 6,
+  "name": "Finland"
+ },
+ "siv": {
+  "parse": "s:s i:ii v:v",
+  "stage": 5,
+  "name": "Siv"
+ },
+ "disa": {
+  "parse": "d:d i:ii s:s a:a",
+  "stage": 6,
+  "name": "Disa"
+ },
+ "kotten": {
+  "parse": "k:k o:å tt:t e:e n:n",
+  "stage": 11,
+  "name": "Kotten"
+ },
+ "gnista": {
+  "parse": "g:g n:n i:i s:s t:t a:a",
+  "stage": 7,
+  "name": "Gnista"
+ },
+ "pip": {
+  "parse": "p:p i:ii p:p",
+  "stage": 7,
+  "name": "Pip"
+ },
+ "janne": {
+  "parse": "j:j a:a nn:n e:e",
+  "stage": 11,
+  "name": "Janne"
+ },
+ "smulan": {
+  "parse": "s:s m:m u:uu l:l a:a n:n",
+  "stage": 4,
+  "name": "Smulan"
+ },
+ "mars": {
+  "parse": "m:m a:a r:r s:s",
+  "stage": 3,
+  "name": "Mars"
  }
 }

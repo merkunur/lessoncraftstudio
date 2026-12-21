@@ -78,7 +78,7 @@ const PARSES = {
   ost: 'o:o s:s t:t', osten: 'o:o s:s t:t e:e n:n', stort: 's:s t:t o:oo r:r t:t', fort: 'f:f o:o r:r t:t', bort: 'b:b o:o r:r t:t', borte: 'b:b o:o r:r t:t e:e',
   mormor: 'm:m o:o r:r m:m o:o r:r', morfar: 'm:m o:o r:r f:f a:a r:r', onkel: 'o:o nk:ngk e:e l:l', tromme: 't:t r:r o:o mm:m e:e', skjorte: 'skj:sj o:o r:r t:t e:e', skjorta: 'skj:sj o:o r:r t:t a:a', fotball: 'f:f o:oo t:t b:b a:a ll:l',
   // a d that is heard
-  bad: 'b:b a:aa d:d', panda: 'p:p a:a n:n d:d a:a', vindu: 'v:v i:i n:n d:d u:u', vinduet: 'v:v i:i n:n d:d u:u e:e t:-', bonde: 'b:b o:o n:n d:d e:e', bonden: 'b:b o:o n:n d:d e:e n:n',
+  bad: 'b:b a:aa d:d', panda: 'p:p a:a n:n d:d a:a', vindu: 'v:v i:i n:n d:d u:u', vinduet: 'v:v i:i n:n d:d u:u e:e t:-', bonde: 'b:b o:o nd:n e:e', bonden: 'b:b o:o nd:n e:e n:n',
   // a vowel that stays LONG before two consonants: the t of a long adjective, r and d or n, the first half of a compound
   helt: 'h:h e:ee l:l t:t', fint: 'f:f i:ii n:n t:t', snart: 's:s n:n a:aa r:r t:t', bjørn: 'b:b j:j ø:øø r:r n:n', bjørnen: 'b:b j:j ø:øø r:r n:n e:e n:n',
   bord: 'b:b o:oo rd:r', jord: 'j:j o:oo rd:r', gård: 'g:g å:åå rd:r', gulrot: 'g:g u:uu l:l r:r o:o t:t', dyrlege: 'd:d y:yy r:r l:l e:e g:g e:e', dyrlegen: 'd:d y:yy r:r l:l e:e g:g e:e n:n',

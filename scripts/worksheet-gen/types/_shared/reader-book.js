@@ -50,8 +50,10 @@ const INK = tokens.color.ink, TEAL = tokens.color.teal, SOFT = tokens.color.inkS
 const DISPLAY = `'Baloo 2',cursive`, BODY = `'Nunito',sans-serif`;
 const MAX_LINE = 22;   // letters and spaces a printed line of a page may hold at 22 px or more in a 300 px column
 const linesOf = (text) => text.split('|').map((x) => x.trim());
-// a book may name the line-art drawing itself (`bw`: a theme), where the twin of the colour picture is not the clearer one
-const twin = (p) => { const th = manifest().themes; if (p.bw) return th[p.bw] && th[p.bw].nouns[p.noun] ? p.bw : undefined; return Object.keys(th).find((t) => t.toLowerCase() === (p.theme + ' bw').toLowerCase() && th[t].nouns[p.noun]); };
+// a book may name the line-art drawing itself (`bw`: a theme, or 'theme/noun' where the colour picture is a drawing of our
+// own that the library has under another name), where the twin of the colour picture is not the clearer one
+const bwNoun = (p) => (p.bw && p.bw.includes('/') ? p.bw.split('/')[1] : p.noun);
+const twin = (p) => { const th = manifest().themes; if (p.bw) { const t = p.bw.split('/')[0]; return th[t] && th[t].nouns[bwNoun(p)] ? t : undefined; } return Object.keys(th).find((t) => t.toLowerCase() === (p.theme + ' bw').toLowerCase() && th[t].nouns[p.noun]); };
 
 /** SILENT LETTERS (2026-12-21, French): a gate with `mute(book, lex)` names the letters of each word that are not heard
  *  ({ word: [positions] }); they print grey, on paper and on screen (interactive-page-turn.js), as French CP books print
@@ -65,12 +67,12 @@ const sheetTitle = (t, title) => (/[?!.…]$/.test(title) ? title + ' ' + t.repl
 /** the picture a page prints: the colour drawing, or its line-art twin (theme "<name> bw") for the version to colour */
 function pictureOf(p, bw, id) {
   const themes = manifest().themes;
-  const theme = bw ? twin(p) : p.theme;
+  const theme = bw ? twin(p) : p.theme, noun = bw ? bwNoun(p) : p.noun;
   if (bw && !theme) throw new Error(`${id}: no line-art drawing of ${p.theme}/${p.noun} — the book is refused in the version to colour`);
   // (2026-12-21) a page drawing of our own (theme sachunterricht: helmet on the ice, Nordic post and fire service …) is no library file
   if (!bw && ownArt(p.theme, p.noun)) return { theme: p.theme, noun: p.noun };
-  if (!themes[theme] || !themes[theme].nouns[p.noun]) throw new Error(`${id}: no picture ${theme}/${p.noun} in the library — refused`);
-  return { theme, noun: p.noun };
+  if (!themes[theme] || !themes[theme].nouns[noun]) throw new Error(`${id}: no picture ${theme}/${noun} in the library — refused`);
+  return { theme, noun };
 }
 const img = (pic, px, word) => `<img class="ws-icon" src="${uriOf(pic)}" alt="" data-lcs-pic="${esc(word || pic.noun)}" style="width:${px}px;height:${px}px;object-fit:contain">`;
 
@@ -235,7 +237,7 @@ function makeReaderBook(cfg) {
         const wordy = !!(st && (st.endings || st.syllables || st.contractions || st.prefixes || st.suffixes));
         // Swedish (2026-12-21), the ljudenliga books after the first 60 (they name their own warm-up): "Hjärtord", the school term;
         // from steg 10 on the step is named in words, so "Nytt i steg 13" stands over it, not "Nya bokstäver"
-        const svNew = loc === 'sv' && b.series === 'first' && !!b.warm; const svNamed = svNew && b.stage >= 10;
+        const svNew = loc === 'sv' && b.series === 'first' && !!b.warm; const svNamed = loc === 'sv' && b.series === 'first' && b.stage >= 10;
         const warm = gate.warmUp(b, lex).slice(0, wordy ? 4 : 6);
         // German from stage 15 and Lesestufe D on (G2a, 2026-12-14): longer words and more of them; the page prints its word
         // chips, its new sounds and its text a size smaller so it stays above the attribution band (every other book: as before)
@@ -245,6 +247,8 @@ function makeReaderBook(cfg) {
           // Dutch (2026-12-21): niveau D on, and the leesboekjes from stap 15 on (long words)
           (loc === 'nl' && (b.series === 'first' ? b.stage >= 15 : !['A', 'B', 'C'].includes(b.level))) ||
           // French (2026-12-21): niveau D on, and the decodable books with more text than 130 characters or of étape 15 on
+          // Norwegian (2026-12-21): nivå D on, and the småbøker of steg 15 to 17
+          (loc === 'no' && (b.series === 'first' ? b.stage >= 15 : !['A', 'B', 'C'].includes(b.level))) ||
           (loc === 'fr' && (b.series === 'first' ? b.stage >= 15 || b.pages.join('').length > 130 : !['A', 'B', 'C'].includes(b.level)));
         const kinds = b.series === 'first' ? [['decodable', S('wSound')], ['heart', svNew ? 'Hjärtord' : S('wHeart')]] : [['new', (w.new && w.new.length === 1 && (cfg.i18n[loc] || {}).wNew1) || S('wNew')], ['picture', S('wPicture')], ['sight', S('wSight')], ['decodable', S('wSound')]];
         // French niveau F (three pages of five lines, some forty different words on one sheet): the smallest chips
@@ -260,7 +264,7 @@ function makeReaderBook(cfg) {
         const boxes = `<span style="display:inline-flex;align-items:center;gap:8px;font:700 16px ${BODY};color:${INK}" data-lcs-read-boxes>${esc(S('readIt'))}${[1, 2, 3].map(() => `<span style="display:inline-block;width:22px;height:22px;border:2.5px solid ${TEAL};border-radius:6px;background:#FFFFFF"></span>`).join('')}</span>`;
         const first = b.series === 'first'
           ? `<div class="ws-card" style="padding:12px 22px;display:grid;grid-template-columns:auto 1fr;gap:4px 26px;align-items:center" data-lcs-warm>` +
-            `<div>${head(svNamed ? 'Nytt i steg ' + b.stage : S('wNewSounds'))}<div style="${wordy || svNamed ?`font:800 22px/1.15 ${BODY};max-width:190px` : `font:800 28px ${BODY};letter-spacing:0.1em`};color:${CORAL}" data-lcs-new-sounds>${gate.stageLines ? (dense ? gate.stageLines(b.stage).reduce((a, x, i) => (i % 2 ? (a[a.length - 1] += '\u2003' + esc(x), a) : [...a, esc(x)]), []).join('<br>') : gate.stageLines(b.stage).map(esc).join("<br>")) : (wordy ? esc(gate.stageName(b.stage)).replace(/-/g, '\u2011') : esc(gate.stageName(b.stage)))}</div></div>` +
+            `<div>${head(svNamed ? 'Nytt i steg ' + b.stage : S('wNewSounds'))}<div style="${wordy || svNamed ?`font:800 22px/1.15 ${BODY};max-width:190px` : `font:800 28px ${BODY};letter-spacing:0.1em`};color:${CORAL}" data-lcs-new-sounds>${gate.stageLines ? (dense ? gate.stageLines(b.stage).reduce((a, x, i) => (i % 2 ? (a[a.length - 1] += '\u2003' + esc(x), a) : [...a, esc(x)]), []).join('<br>').replace(/-/g, '\u2011') : gate.stageLines(b.stage).map(esc).join("<br>")) : (wordy ? esc(gate.stageName(b.stage)).replace(/-/g, '\u2011') : esc(gate.stageName(b.stage)))}</div></div>` +
             `<div>${head(S('warm'))}<div>${warm.map((x) => chip(x, 'warm')).join('')}</div></div></div>` : '';
         const present = kinds.filter(([k]) => w[k].length);
         const story = `<div class="ws-card" style="padding:12px 22px" data-lcs-story><div style="display:flex;justify-content:space-between;align-items:baseline">${head(b.title)}<span style="font:700 13px ${BODY};color:${SOFT}">${esc(tag)}</span></div>${lines}</div>`;

@@ -448,6 +448,12 @@
      "objective": "Elevene teller opptil 10 bilder, sier det siste tallet som antallet og setter ring rundt eller trekker strek til riktig tall.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
+       "code": null,
+       "title": "Overgangen mellom barnehage og skole"
+      },
+      {
        "rel": "prepares",
        "framework": "LK20",
        "code": null,
@@ -553,6 +559,12 @@
      "title": "Tell og skriv antallet",
      "objective": "Elevene teller opptil 10 bilder, også når de står i en tierrute, og skriver tallet.",
      "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
+       "code": null,
+       "title": "Overgangen mellom barnehage og skole"
+      },
       {
        "rel": "prepares",
        "framework": "LK20",
@@ -660,6 +672,12 @@
      "title": "Tierruta: tell i rader",
      "objective": "Elevene kobler tall til tierruter og teller bilder som står i rader, og bruker at en full rad i tierruta er fem og en full tierrute er ti.",
      "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
+       "code": null,
+       "title": "Overgangen mellom barnehage og skole"
+      },
       {
        "rel": "prepares",
        "framework": "LK20",
@@ -2148,6 +2166,12 @@
      "title": "Tell og skriv: 11 til 20",
      "objective": "Elevene teller mellom 11 og 20 bilder og skriver hvor mange det er til sammen.",
      "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
+       "code": null,
+       "title": "Overgangen mellom barnehage og skole"
+      },
       {
        "rel": "prepares",
        "framework": "LK20",
@@ -14511,12 +14535,6 @@
      "exit": {
       "slug": "logikkoppgaver-frukter-g3379-2",
       "title": "Logikkoppgaver med to kjennetegn"
-     },
-     "maker": {
-      "id": "logic-puzzles",
-      "name": "Logikkoppgaver",
-      "slug": "lag-logikkoppgaver",
-      "template": "G3-379"
      },
      "note": {
       "mistake": "Elevene fyller ut den ene tabellen og glemmer at en koblingsledetråd som «Barnet med … har også …» skal gi en hake i tabellen nederst, der de to bildegruppene møtes. Andre finner hvilket barn som har bildet fra den første gruppen, men overfører det ikke til den andre.",

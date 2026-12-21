@@ -19,9 +19,9 @@ Most lessons have one page and no French tool or activity: each gets a hands-on 
 
 ## 2. Rulings and choices
 
-**Which programme.** The registry (`scripts/curricula/build-fr.js`) holds the 2020 cycle 2 text (QM.*). A new programme, *Sciences et technologie, cycle 2*, was published in 2026: in force in CP since September 2026, in CE1 and CE2 from September 2027. `build-fr.js` calls it an unreadable scan; the July version has a text layer: https://bulletin-officiel-dsfr.education.gouv.fr/sites/default/files/2026-07/ensel650_annexe1ok.pdf. The year is planned on the new text, so it stays right next year, and it keeps every line of the 2020 text. `ST.*` in a list is a provisional id for a goal of the new text (section 9). **The lead should register it**, then the ST notes become lines.
+**Which programme.** The registry (`scripts/curricula/build-fr.js`) holds the 2020 cycle 2 text (QM.*). A new programme, *Sciences et technologie, cycle 2*, was published in 2026: in force in CP since September 2026, in CE1 and CE2 from September 2027. The first file was a scan; the July version has its text: https://bulletin-officiel-dsfr.education.gouv.fr/sites/default/files/2026-07/ensel650_annexe1ok.pdf. The year is planned on the new text, so it stays right next year, and it keeps every line of the 2020 text. `ST.*` in a list is the id of a goal of the new text (section 9). **Registered 2026-12-22** (`scripts/curricula/sciences-fr.js`): 77 goals, same ids, linked to the lessons through these lists.
 
-**Kept from the 2020 text only, in CE2:** evaporation, condensation, water vapour, the water cycle. **Taught by live maths units:** ST.CE1.M1 and ST.CE2.M1 (weighing, converting g and kg: fr2-longueurs-masses, fr3-grandeurs-monnaie).
+**Kept from the 2020 text only, in CE2:** evaporation, condensation, water vapour, the water cycle. **In the maths year:** ST.CE1.M1 (weighing) is taught by the live unit fr2-longueurs-masses. ST.CE2.M1 (converting g and kg) is NOT taught yet: fr3-grandeurs-monnaie only reads scales; it needs a lesson with point `3:weights-benchmarks-weighing` (pages exist in German) in that unit.
 
 **Rulings for registered lines: none.** Every line of C1.6 (5 ans), QM.1, QM.2 and QM.3 has at least one lesson.
 
@@ -910,7 +910,7 @@ Each registered line with the number of lessons that serve it, both subjects cou
 - Le vivant (QM.2): QM.2.A1 (18), QM.2.A2 (11), QM.2.C1 (10), QM.2.C2 (14), QM.2.C3 (6), QM.2.C4 (4), QM.2.C5 (2), QM.2.C6 (19), QM.2.C7 (13), QM.2.C8 (5), QM.2.C9 (3), QM.2.C10 (14), QM.2.C11 (5), QM.2.C12 (1), QM.2.C13 (2), QM.2.C14 (2), QM.2.C15 (8), QM.2.C16 (7), QM.2.C17 (2), QM.2.C18 (3), QM.2.C19 (4), QM.2.C20 (4)
 - Les objets (QM.3): QM.3.A1 (11), QM.3.A2 (2), QM.3.A3 (8), QM.3.C1 (8), QM.3.C2 (4), QM.3.C3 (7), QM.3.C4 (1), QM.3.C5 (1), QM.3.C6 (2), QM.3.C7 (1), QM.3.C8 (1), QM.3.C9 (3), QM.3.C10 (1), QM.3.C11 (1)
 
-## 9. Goals of Sciences et technologie (2026), provisional ids
+## 9. Goals of Sciences et technologie (2026)
 
 | id | goal | lessons |
 |---|---|---|
@@ -961,7 +961,7 @@ Each registered line with the number of lessons that serve it, both subjects cou
 | ST.CE1.O2 | Différencier les objets selon qu'ils utilisent ou non une source d'énergie électrique ; intérêt de cette énergie. | 2/avec-ou-sans-electricite, 2/pile-ou-prise, 2/les-dangers-de-l-electricite |
 | ST.CE1.O3 | Réaliser une maquette simple avec un circuit électrique ; composants et fonctions. | 2/le-lampadaire-de-la-maquette, 2/suivre-un-schema-de-montage |
 | ST.CE1.O4 | Commander un robot avec des consignes simples en programmant un déplacement. | 2/avance-pivote, 2/le-programme-a-corriger |
-| ST.CE2.M1 | Convertir des unités de masse. | live maths unit |
+| ST.CE2.M1 | Convertir des unités de masse. | to add: maths unit fr3-grandeurs-monnaie, `3:weights-benchmarks-weighing` |
 | ST.CE2.M2 | Comparer les contenances de différents objets. | 3/meme-volume-autre-forme |
 | ST.CE2.M3 | Comparer des volumes de liquide avec un verre gradué ou un récipient de contenance connue. | 3/meme-volume-autre-forme |
 | ST.CE2.M4 | Comparer, estimer, mesurer des durées. | 3/fabriquer-un-sablier |

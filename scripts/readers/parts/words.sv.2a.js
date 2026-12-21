@@ -26,7 +26,7 @@ module.exports = {
     'klättrar', 'satt', 'glömmer', 'räcker', 'vickar', 'natt', 'våffeldagen', 'rädd', 'tätt', 'hoppsan', 'passar', 'grannens', 'håller', 'släpper',
     'tecknar', 'berätta', 'sommaren', 'nallen', 'nalle', 'flickan', 'kväll', 'klassen', 'lapp', 'lappen', 'sitt', 'norr', 'veckor', 'fyller', 'rött',
     'flyttar', 'stannar', 'surrar', 'klassens', 'klappar', 'vattnar', 'vecka', 'blomman', 'blommans', 'lilla', 'klippa', 'kvällen', 'hittar',
-    'prasslar', 'kroppen', 'att', 'jobbar',
+    'prasslar', 'kroppen', 'nyckel', 'att', 'jobbar',
     // steg 12
     'unge', 'fångar', 'blinkar', 'långt', 'ingen',
   ],

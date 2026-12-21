@@ -1,0 +1,1940 @@
+{
+ "$comment": "Årskurs 1-3, SO: lessons added to live units, new units, the plan order per grade and the new week counts of the live units (2026-12-21). See docs/daily-teaching-system/year/YEAR-ADAPT.sv.social.md. \"after\" names the lesson the new one follows (a null means first in the unit; an after that is itself new is added first). A lesson with \"needs\" waits for the page in the NEEDS table; one whose types have no Swedish page yet waits for the sibling. \"sessions\": 2 = two class sessions.",
+ "add": [
+  {
+   "unit": "sv-1-so-vi-i-klassen",
+   "after": "K:class-rules#vara-klassregler",
+   "point": "1:rules-in-places",
+   "types": [
+    "G1-653"
+   ],
+   "title": "Regler hemma, i skolan och i badhuset",
+   "line": "SO.1-3.1.4",
+   "why": "SO.1-3.1.4: Samtal om och reflektion över normer och regler i elevens livsmiljöer, däribland i skolan och i digitala miljöer. Sidan: badhuset (duscha först, gå, spring inte), bussen, biblioteket; ingen amerikansk skolbuss."
+  },
+  {
+   "unit": "sv-1-so-vi-i-klassen",
+   "after": "3:solve-a-conflict",
+   "point": "1:teasing-or-bullying",
+   "types": [
+    "G1-838"
+   ],
+   "title": "Lek, retas eller mobbning?",
+   "line": "SO.1-3.1.3 SO.1-3.1.4",
+   "why": "SO.1-3.1.3: Samtal om och reflektion över moraliska frågor och livsfrågor med betydelse för eleven, till exempel kamratskap, könsroller och döden. Sidan: ordet «kränkning» sägs av läraren; skolan är skyldig att hjälpa."
+  },
+  {
+   "unit": "sv-1-so-trafiken-och-skolvagen",
+   "after": "K:road-safety",
+   "point": "K:road-safety",
+   "id": "har-ar-det-sakert-att",
+   "types": [
+    "G1-767"
+   ],
+   "title": "Här är det säkert att gå över",
+   "line": "SO.1-3.1.5",
+   "why": "SO.1-3.1.5: Trafikregler och hur man beter sig i trafiken på ett säkert sätt. Sidan: övergångsställe, trafikljus, mellan parkerade bilar, skymd kurva, lastbil som backar."
+  },
+  {
+   "unit": "sv-1-so-trafiken-och-skolvagen",
+   "after": "1:my-way-to-school-map",
+   "point": "1:grown-ups-phone-number",
+   "types": [
+    "G1-950"
+   ],
+   "title": "Mitt nödkort: 112 och en vuxens nummer",
+   "line": "SO.1-3.2.4",
+   "why": "SO.1-3.2.4: Centrala samhällsfunktioner, till exempel sjukvård, räddningstjänst och skola. Sidan: ett svenskt mobilnummer av formen 070-, påhittat ur PTS serie för böcker och film; fylls i hemma."
+  },
+  {
+   "unit": "sv-1-so-hogtider-och-traditioner",
+   "after": null,
+   "point": "1:festivals-of-the-year",
+   "types": [
+    "G1-766"
+   ],
+   "title": "Årets högtider i rätt ordning",
+   "line": "SO.1-3.3.7 SO.1-3.4.4",
+   "why": "SO.1-3.3.7: Några högtider, symboler och berättelser inom kristendom, islam och judendom. Några berättelser ur Bibeln och deras innebörder. Sidan: läsåret: alla helgons dag, lucia, jul, påsk, valborg, nationaldagen, midsommar; id och chanukka flyttar sig och ligger därför utanför ordningen."
+  },
+  {
+   "unit": "sv-1-so-hogtider-och-traditioner",
+   "after": "1:christmas-story",
+   "point": "1:family-celebrations-traditions",
+   "types": [
+    "G2-910"
+   ],
+   "title": "Så firar två familjer nyår",
+   "line": "SO.1-3.3.7 SO.1-3.1.2",
+   "why": "SO.1-3.3.7: Några högtider, symboler och berättelser inom kristendom, islam och judendom. Några berättelser ur Bibeln och deras innebörder. Sidan: nyårsafton den 31 december med raketer på håll och tolvslaget, och nouruz den 20 eller 21 mars med dukat bord; två familjer i samma trapphus."
+  },
+  {
+   "unit": "sv-1-so-familj-forr-och-nu",
+   "after": "1:school-play-long-ago",
+   "point": "1:home-hundred-years-ago",
+   "needs": "sv-social-6",
+   "title": "Hemma för hundra år sedan",
+   "line": "SO.1-3.1.2 SO.1-3.2.2",
+   "why": "SO.1-3.1.2: Skildringar av människors levnadsvillkor förr i tiden, till exempel i barnlitteratur, sånger och filmer. Minnen berättade av människor som lever nu."
+  },
+  {
+   "unit": "sv-1-so-familj-forr-och-nu",
+   "after": "1:home-hundred-years-ago",
+   "point": "1:fact-or-fiction",
+   "types": [
+    "G1-757"
+   ],
+   "title": "Sant eller påhittat? En berättelse om förr",
+   "line": "SO.1-3.4.1",
+   "why": "SO.1-3.4.1: Metoder för att söka information, till exempel textläsning, intervjuer och observationer. Samtal om olika källors användbarhet och tillförlitlighet. Sidan: a Swedish legend beside true sentences: tomten på gården, vättar; slott och riddare byts mot en gård."
+  },
+  {
+   "unit": "sv-1-so-naromradet-och-yrken",
+   "after": "1:map-key#naromradet-och-yrken",
+   "point": "1:where-in-the-classroom",
+   "types": [
+    "G1-852"
+   ],
+   "title": "Till vänster, till höger, bredvid: klassrummets karta",
+   "line": "SO.1-3.4.2 IDH.1-3.2.1",
+   "why": "SO.1-3.4.2: Jordgloben, analoga och digitala kartor samt storleksrelationer och väderstreck."
+  },
+  {
+   "unit": "sv-1-so-naromradet-och-yrken",
+   "after": "1:explore-the-neighbourhood",
+   "point": "1:our-town-places",
+   "types": [
+    "G1-959"
+   ],
+   "title": "Platser på vår ort och vad man gör där",
+   "line": "SO.1-3.2.4 SO.1-3.2.2",
+   "why": "SO.1-3.2.4: Centrala samhällsfunktioner, till exempel sjukvård, räddningstjänst och skola. Sidan: vårdcentral, bibliotek, brandstation, badhus, återvinningsstation, kyrka, idrottsplats."
+  },
+  {
+   "unit": "sv-1-so-naromradet-och-yrken",
+   "after": "K:community-helpers#yrken-i-naromradet",
+   "point": "1:goods-services-near-far",
+   "types": [
+    "G1-666"
+   ],
+   "title": "Gör en vara eller en tjänst?",
+   "line": "SO.1-3.2.5 SO.1-3.3.10",
+   "why": "SO.1-3.2.5: Yrken och verksamheter i närområdet. Sidan: bagare, frisör, snickare, busschaufför."
+  },
+  {
+   "unit": "sv-1-so-naromradet-och-yrken",
+   "after": "1:goods-services-near-far",
+   "point": "1:puddle-to-ocean",
+   "types": [
+    "G1-899"
+   ],
+   "title": "Från vattenpöl till hav",
+   "line": "SO.1-3.2.1 SO.1-3.3.3",
+   "why": "SO.1-3.2.1: Några utmärkande drag i närområdets natur- och kulturlandskap. Spår av den senaste istiden. Sidan: vattenpöl, bäck, å, älv, sjö, hav: Vänern är Sveriges största sjö."
+  },
+  {
+   "unit": "sv-2-so-demokrati-barnkonventionen",
+   "after": "1:class-meeting",
+   "point": "2:class-agreement",
+   "types": [
+    "G2-614"
+   ],
+   "title": "Min åsikt, din åsikt: vi skriver en klassöverenskommelse",
+   "line": "SO.1-3.1.4 SO.1-3.3.9",
+   "why": "SO.1-3.1.4: Samtal om och reflektion över normer och regler i elevens livsmiljöer, däribland i skolan och i digitala miljöer."
+  },
+  {
+   "unit": "sv-2-so-demokrati-barnkonventionen",
+   "after": "2:equal-worth",
+   "point": "2:community-laws",
+   "types": [
+    "G2-615"
+   ],
+   "title": "Lagar som gäller alla",
+   "line": "SO.1-3.1.4 SO.1-3.3.9",
+   "why": "SO.1-3.1.4: Samtal om och reflektion över normer och regler i elevens livsmiljöer, däribland i skolan och i digitala miljöer. Sidan: svenska lagar: bilbälte, skolplikt, förbud mot att slå barn (sedan 1979), cykelhjälm under 15 år, inte kasta skräp."
+  },
+  {
+   "unit": "sv-2-so-sverige-pa-kartan",
+   "after": "1:map-key#karttecken",
+   "point": "2:landform-model",
+   "types": [
+    "G2-588"
+   ],
+   "title": "Landskapet som modell i sandlådan",
+   "line": "SO.1-3.2.1 SO.1-3.4.2",
+   "why": "SO.1-3.2.1: Några utmärkande drag i närområdets natur- och kulturlandskap. Spår av den senaste istiden. Sidan: fjäll, dal, sjö, ö, ås."
+  },
+  {
+   "unit": "sv-2-so-sverige-pa-kartan",
+   "after": "2:sweden-nordic-map",
+   "point": "2:nordic-neighbours",
+   "needs": "sv-social-15",
+   "title": "Nordens länder: huvudstad, språk och flagga",
+   "line": "SO.1-3.3.3",
+   "sessions": 2,
+   "why": "SO.1-3.3.3: Namn och läge på världsdelarna och världshaven samt på länder och platser som är betydelsefulla för eleven."
+  },
+  {
+   "unit": "sv-2-so-sverige-pa-kartan",
+   "after": "2:nordic-neighbours",
+   "point": "2:landscapes-and-animals",
+   "needs": "sv-social-16",
+   "title": "Landskapen och landskapsdjuren",
+   "line": "SO.1-3.3.3 NO.1-3.1.2",
+   "why": "SO.1-3.3.3: Namn och läge på världsdelarna och världshaven samt på länder och platser som är betydelsefulla för eleven."
+  },
+  {
+   "unit": "sv-2-so-religionernas-berattelser",
+   "after": "2:bible-stories-order",
+   "point": "2:abraham-three-religions",
+   "needs": "sv-social-17",
+   "title": "Abraham: en berättelse, tre religioner",
+   "line": "SO.1-3.3.7",
+   "why": "SO.1-3.3.7: Några högtider, symboler och berättelser inom kristendom, islam och judendom. Några berättelser ur Bibeln och deras innebörder."
+  },
+  {
+   "unit": "sv-2-so-religionernas-berattelser",
+   "after": "2:religions-symbols-places",
+   "point": "3:muhammad-and-the-quran",
+   "needs": "sv-social-18",
+   "title": "Muhammad och Koranen",
+   "line": "SO.1-3.3.7",
+   "why": "SO.1-3.3.7: Några högtider, symboler och berättelser inom kristendom, islam och judendom. Några berättelser ur Bibeln och deras innebörder."
+  },
+  {
+   "unit": "sv-2-so-religionernas-berattelser",
+   "after": "2:religions-symbols-places#judendomen",
+   "point": "2:golden-rule",
+   "needs": "sv-social-19",
+   "title": "Den gyllene regeln",
+   "line": "SO.1-3.1.3 SO.1-3.3.7",
+   "why": "SO.1-3.1.3: Samtal om och reflektion över moraliska frågor och livsfrågor med betydelse för eleven, till exempel kamratskap, könsroller och döden."
+  },
+  {
+   "unit": "sv-2-so-hemortens-historia",
+   "after": "3:inventions#gamla-foremal",
+   "point": "2:past-present-future",
+   "types": [
+    "G2-911"
+   ],
+   "title": "Dåtid, nutid och framtid",
+   "line": "SO.1-3.4.4",
+   "why": "SO.1-3.4.4: Tidslinjer och tidsbegreppen dåtid, nutid och framtid."
+  },
+  {
+   "unit": "sv-2-so-hemortens-historia",
+   "after": "2:old-photo-questions",
+   "point": "2:school-hundred-years-ago",
+   "needs": "sv-social-20",
+   "title": "Skolan för hundra år sedan",
+   "line": "SO.1-3.2.3 SO.1-3.1.2",
+   "sessions": 2,
+   "why": "SO.1-3.2.3: Kristendomens roll i skolan och på hemorten förr i tiden."
+  },
+  {
+   "unit": "sv-2-so-hemortens-historia",
+   "after": "2:school-hundred-years-ago",
+   "point": "2:technology-then-now",
+   "types": [
+    "G2-830"
+   ],
+   "title": "Teknik förr och nu: prata, resa, leka",
+   "line": "SO.1-3.4.4 TK.1-3.1.1",
+   "why": "SO.1-3.4.4: Tidslinjer och tidsbegreppen dåtid, nutid och framtid. Sidan: brev och sms, ångtåg och eltåg, kassettband och strömning."
+  },
+  {
+   "unit": "sv-2-so-hemortens-historia",
+   "after": "2:technology-then-now",
+   "point": "2:make-a-timeline",
+   "types": [
+    "G2-912"
+   ],
+   "title": "Vi gör en tidslinje: mormors liv",
+   "line": "SO.1-3.4.4 SO.1-3.1.2",
+   "sessions": 2,
+   "why": "SO.1-3.4.4: Tidslinjer och tidsbegreppen dåtid, nutid och framtid. Sidan: född 1956, börjar skolan 1963 (vid sju år), högertrafiken 3 september 1967, färg-tv på 1970-talet, mobiltelefon, barnbarn."
+  },
+  {
+   "unit": "sv-2-so-pengar-och-arbete",
+   "after": "2:money-then-now",
+   "point": "2:pocket-money",
+   "types": [
+    "G2-676"
+   ],
+   "title": "Veckopengen: räcker pengarna?",
+   "line": "SO.1-3.3.10",
+   "why": "SO.1-3.3.10: Pengars användning och värde. Olika exempel på betalningsformer och vad några vanliga varor och tjänster kan kosta. Sidan: 50 kronor i börsen, priser i hela kronor."
+  },
+  {
+   "unit": "sv-2-so-pengar-och-arbete",
+   "after": "1:saving-goal",
+   "point": "2:producers-consumers",
+   "types": [
+    "G2-835"
+   ],
+   "title": "Göra, sälja och köpa",
+   "line": "SO.1-3.3.10 SO.1-3.2.5",
+   "why": "SO.1-3.3.10: Pengars användning och värde. Olika exempel på betalningsformer och vad några vanliga varor och tjänster kan kosta. Sidan: bonde, fiskare, bagare, kund."
+  },
+  {
+   "unit": "sv-2-so-pengar-och-arbete",
+   "after": "2:producers-consumers",
+   "point": "2:ad-detective",
+   "types": [
+    "G2-677"
+   ],
+   "title": "Reklamdetektiven",
+   "line": "SO.1-3.4.1 SO.1-3.3.10",
+   "why": "SO.1-3.4.1: Metoder för att söka information, till exempel textläsning, intervjuer och observationer. Samtal om olika källors användbarhet och tillförlitlighet. Sidan: svensk regel: tv-reklam får inte rikta sig till barn under tolv år; ordet «reklam» eller «annons» ska synas i sociala medier."
+  },
+  {
+   "unit": "sv-2-so-pengar-och-arbete",
+   "after": "2:ad-detective",
+   "point": "2:class-flea-market",
+   "types": [
+    "G2-906"
+   ],
+   "title": "Loppis i klassen",
+   "line": "SO.1-3.3.10 SO.1-3.3.1",
+   "sessions": 2,
+   "why": "SO.1-3.3.10: Pengars användning och värde. Olika exempel på betalningsformer och vad några vanliga varor och tjänster kan kosta. Sidan: kronor, växel, plastmynt; pengarna går till något klassen röstat fram."
+  },
+  {
+   "unit": "sv-2-so-allemansratten-och-landskapet",
+   "after": "2:natural-cultural-landscape",
+   "point": "2:my-mental-map",
+   "needs": "sv-social-21",
+   "title": "Min karta i huvudet",
+   "line": "SO.1-3.4.3 SO.1-3.4.2",
+   "sessions": 2,
+   "why": "SO.1-3.4.3: Mentala kartor, till exempel över närområdet, skolvägar eller andra platser som är betydelsefulla för eleven."
+  },
+  {
+   "unit": "sv-2-so-allemansratten-och-landskapet",
+   "after": "2:ice-age-traces",
+   "point": "2:land-that-rises",
+   "needs": "sv-social-22",
+   "title": "Landet som reser sig: båtringar mitt i skogen",
+   "line": "SO.1-3.2.1",
+   "why": "SO.1-3.2.1: Några utmärkande drag i närområdets natur- och kulturlandskap. Spår av den senaste istiden."
+  },
+  {
+   "unit": "sv-3-so-stenaldern",
+   "after": null,
+   "point": "3:primary-secondary",
+   "types": [
+    "G3-735"
+   ],
+   "title": "Källor: spår, ting och berättelser från förr",
+   "line": "SO.1-3.4.1 SO.1-3.2.2",
+   "why": "SO.1-3.4.1: Metoder för att söka information, till exempel textläsning, intervjuer och observationer. Samtal om olika källors användbarhet och tillförlitlighet. Sidan: sägen eller belägg; en svensk sägen om en jätte som kastade stenen mot kyrkan bredvid istidens förklaring."
+  },
+  {
+   "unit": "sv-3-so-stenaldern",
+   "after": "3:stone-age",
+   "point": "3:megalith-graves",
+   "needs": "sv-social-23",
+   "title": "Dösar och gånggrifter: stora stenar som minns",
+   "line": "SO.1-3.3.5 SO.1-3.2.2 SO.1-3.4.1",
+   "why": "SO.1-3.3.5: Norden befolkas. Människors levnadsvillkor under nordisk stenålder, bronsålder och järnålder."
+  },
+  {
+   "unit": "sv-3-so-stenaldern",
+   "after": "3:megalith-graves",
+   "point": "3:timeline-decades",
+   "types": [
+    "G3-733"
+   ],
+   "title": "År, årtionde, århundrade",
+   "line": "SO.1-3.4.4",
+   "why": "SO.1-3.4.4: Tidslinjer och tidsbegreppen dåtid, nutid och framtid. Sidan: svenska händelser: högertrafik 1967, första mobiltelefonerna, kvinnlig rösträtt i riksdagsval 1921."
+  },
+  {
+   "unit": "sv-3-so-bronsalder-jarnalder-vikingar",
+   "after": "3:vikings-journeys-and-myths",
+   "point": "3:creation-myths-norse-greek",
+   "needs": "sv-social-24",
+   "title": "Så skapades världen: Ask och Embla, Gaia och Uranos",
+   "line": "SO.1-3.3.6",
+   "why": "SO.1-3.3.6: Berättelser i antik och nordisk mytologi samt i samisk religion."
+  },
+  {
+   "unit": "sv-3-so-bronsalder-jarnalder-vikingar",
+   "after": "3:creation-myths-norse-greek",
+   "point": "3:thor-gets-his-hammer-back",
+   "needs": "sv-social-25",
+   "title": "När Tor blev av med sin hammare",
+   "line": "SO.1-3.3.6",
+   "why": "SO.1-3.3.6: Berättelser i antik och nordisk mytologi samt i samisk religion."
+  },
+  {
+   "unit": "sv-3-so-bronsalder-jarnalder-vikingar",
+   "after": "3:norse-and-greek-gods",
+   "point": "3:greek-myth-icarus",
+   "needs": "sv-social-26",
+   "title": "Ikaros flyger för nära solen",
+   "line": "SO.1-3.3.6",
+   "why": "SO.1-3.3.6: Berättelser i antik och nordisk mytologi samt i samisk religion."
+  },
+  {
+   "unit": "sv-3-so-trygghet-i-samhallet",
+   "after": "3:fire-escape-plan",
+   "point": "3:cycling-signs-and-rules",
+   "types": [
+    "G3-214"
+   ],
+   "title": "Cykla: skyltar och regler",
+   "line": "SO.1-3.1.5",
+   "why": "SO.1-3.1.5: Trafikregler och hur man beter sig i trafiken på ett säkert sätt. Sidan: cykelbana, cykelöverfart, väjningsplikt, högerregeln; barn får cykla på gångbanan till och med det år de fyller åtta om cykelbana saknas; hjälm är lag under 15 år."
+  },
+  {
+   "unit": "sv-3-so-trygghet-i-samhallet",
+   "after": "3:cycling-signs-and-rules",
+   "point": "3:anticipate-traffic-dangers",
+   "types": [
+    "G3-732"
+   ],
+   "title": "Döda vinkeln: tänk före i trafiken",
+   "line": "SO.1-3.1.5",
+   "why": "SO.1-3.1.5: Trafikregler och hur man beter sig i trafiken på ett säkert sätt. Sidan: lastbil och buss som svänger höger, garageutfart, parkerade bilar."
+  },
+  {
+   "unit": "sv-3-so-trygghet-i-samhallet",
+   "after": "3:anticipate-traffic-dangers",
+   "point": "3:respond-to-bullying",
+   "types": [
+    "G3-969"
+   ],
+   "title": "Mobbning och nätmobbning: vad gör vi?",
+   "line": "SO.1-3.1.4 SO.1-3.1.3",
+   "why": "SO.1-3.1.4: Samtal om och reflektion över normer och regler i elevens livsmiljöer, däribland i skolan och i digitala miljöer. Sidan: skolan är skyldig att utreda kränkningar; Bris 116 111, Barn- och elevombudet på lärarens sida."
+  },
+  {
+   "unit": "sv-3-so-varlden-och-flytten",
+   "after": "3:continents-oceans",
+   "point": "3:map-scale",
+   "types": [
+    "G3-729"
+   ],
+   "title": "Skala: från modell till karta",
+   "line": "SO.1-3.4.2 IDH.1-3.2.1",
+   "why": "SO.1-3.4.2: Jordgloben, analoga och digitala kartor samt storleksrelationer och väderstreck. Sidan: 1 cm på kartan är 1 km."
+  },
+  {
+   "unit": "sv-3-so-varlden-och-flytten",
+   "after": "3:map-scale",
+   "point": "3:climates-of-the-world",
+   "types": [
+    "G3-865"
+   ],
+   "title": "Varmt, kallt, torrt, blött: klimat i världen",
+   "line": "SO.1-3.3.2 SO.1-3.3.3",
+   "why": "SO.1-3.3.2: Rumsliga förutsättningar i natur och miljö för befolkning och bebyggelse, till exempel mark, vatten och klimat. Sidan: Kiruna, Stockholm, Nairobi, Kairo, Singapore; medeltemperatur i °C, nederbörd i mm från SMHI och WMO."
+  },
+  {
+   "unit": "sv-3-so-varlden-och-flytten",
+   "after": "3:why-people-move",
+   "point": "3:emigration-to-america",
+   "needs": "sv-social-32",
+   "title": "När svenskarna flyttade till Amerika",
+   "line": "SO.1-3.1.1 SO.1-3.1.2",
+   "sessions": 2,
+   "why": "SO.1-3.1.1: Migration inom ett land och mellan länder. Vad detta kan ha för orsaker och få för konsekvenser."
+  },
+  {
+   "unit": "sv-3-so-varlden-och-flytten",
+   "after": "3:emigration-to-america",
+   "point": "3:landscape-types-of-sweden",
+   "needs": "sv-social-33",
+   "title": "Fjäll, skog, slätt och kust: Sveriges natur",
+   "line": "SO.1-3.3.2 SO.1-3.2.1",
+   "sessions": 2,
+   "why": "SO.1-3.3.2: Rumsliga förutsättningar i natur och miljö för befolkning och bebyggelse, till exempel mark, vatten och klimat."
+  },
+  {
+   "unit": "sv-3-so-hallbar-framtid",
+   "after": "3:energy-sources",
+   "point": "3:compare-transport",
+   "types": [
+    "G3-430"
+   ],
+   "title": "Cykel, buss, tåg eller bil: jämför resan",
+   "line": "SO.1-3.3.1 SO.1-3.1.5",
+   "why": "SO.1-3.3.1: Miljöfrågor utifrån elevens vardag, till exempel frågor om trafik, energi och livsmedel. Sidan: en resa på fem kilometer och en från Göteborg till Stockholm; tid, pris i kronor, utsläpp."
+  },
+  {
+   "unit": "sv-3-so-hallbar-framtid",
+   "after": "3:weigh-food-waste",
+   "point": "3:mass-production-and-resources",
+   "types": [
+    "G3-202"
+   ],
+   "title": "T-shirtens resa: vad kostar den jorden?",
+   "line": "SO.1-3.3.1 SO.1-3.3.10",
+   "why": "SO.1-3.3.1: Miljöfrågor utifrån elevens vardag, till exempel frågor om trafik, energi och livsmedel. Sidan: bomull, tyg, sömnad, båt, butik, second hand."
+  },
+  {
+   "unit": "sv-3-so-hallbar-framtid",
+   "after": "3:mass-production-and-resources",
+   "point": "3:regional-food",
+   "types": [
+    "G3-431"
+   ],
+   "title": "Närodlat eller långväga?",
+   "line": "SO.1-3.3.1 SO.1-3.2.5",
+   "why": "SO.1-3.3.1: Miljöfrågor utifrån elevens vardag, till exempel frågor om trafik, energi och livsmedel. Sidan: jordgubbar i juni och i januari, potatis, bananer, tomat ur växthus."
+  }
+ ],
+ "units": [
+  {
+   "id": "sv-1-so-kanslor-kropp-och-skarm",
+   "slug": "kanslor-kropp-och-skarm-ak-1",
+   "title": "Känslor, min kropp och skärmen",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Känslor, kompisar och min kropp: planering SO åk 1",
+   "metaDescription": "SO åk 1 om livsfrågor: starka känslor, kompissamtal, flickor och pojkar, orden för kroppens delar och skärmen i vardagen. 7 lektioner på 4 veckor.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:big-feelings-and-stress",
+     "types": [
+      "G1-835"
+     ],
+     "title": "Pirr i magen: bra stress och jobbig stress",
+     "line": "SO.1-3.1.3 NO.1-3.2.3"
+    },
+    {
+     "point": "1:philosophical-circle",
+     "needs": "sv-social-4",
+     "title": "Kompissamtal: vad är en riktig kompis?",
+     "line": "SO.1-3.1.3"
+    },
+    {
+     "point": "1:everyone-can",
+     "needs": "sv-social-5",
+     "title": "Vem får? Alla får! Flickor och pojkar",
+     "line": "SO.1-3.1.3 SO.1-3.3.8"
+    },
+    {
+     "point": "1:different-ways-to-learn",
+     "types": [
+      "G1-837"
+     ],
+     "title": "Vi lär oss på olika sätt",
+     "line": "SO.1-3.1.3 SO.1-3.1.4"
+    },
+    {
+     "point": "1:my-body-belongs-to-me",
+     "types": [
+      "G1-953"
+     ],
+     "title": "Min kropp: orden för kroppens delar",
+     "line": "SO.1-3.1.3 NO.1-3.2.1"
+    },
+    {
+     "point": "1:media-in-my-day",
+     "types": [
+      "G1-958"
+     ],
+     "title": "Böcker, ljudböcker och skärm: min dag med medier",
+     "line": "SO.1-3.1.4"
+    },
+    {
+     "point": "1:online-feels-wrong-get-help",
+     "types": [
+      "G1-896"
+     ],
+     "title": "Något konstigt på nätet: så får jag hjälp",
+     "line": "SO.1-3.1.4 TK.1-3.1.2"
+    }
+   ]
+  },
+  {
+   "id": "sv-1-so-varens-hogtider",
+   "slug": "varens-hogtider-ak-1",
+   "title": "Vårens högtider",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Påsk, ramadan och valborg: lektionsplanering SO åk 1",
+   "metaDescription": "SO åk 1 om vårens högtider: ramadan och id al-fitr, påskens berättelse och bruk, pesach med Mose, valborg och midsommar. 4 lektioner på 3 veckor.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:ramadan-and-eid",
+     "needs": "sv-social-7",
+     "title": "Ramadan och id al-fitr",
+     "line": "SO.1-3.3.7"
+    },
+    {
+     "point": "1:easter-story-and-customs",
+     "needs": "sv-social-8",
+     "title": "Påsk: berättelsen och påskkärringarna",
+     "line": "SO.1-3.3.7"
+    },
+    {
+     "point": "2:moses-and-pesach",
+     "needs": "sv-social-9",
+     "title": "Mose och pesach",
+     "line": "SO.1-3.3.7"
+    },
+    {
+     "point": "1:valborg-to-midsummer",
+     "needs": "sv-social-10",
+     "title": "Valborg, första maj, nationaldagen och midsommar",
+     "line": "SO.1-3.3.7 SO.1-3.1.2"
+    }
+   ]
+  },
+  {
+   "id": "sv-1-so-sverige-och-vara-platser",
+   "slug": "sverige-och-vara-platser-ak-1",
+   "title": "Sverige och våra platser",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Sverige, flaggan och kartan: lektionsplanering SO åk 1",
+   "metaDescription": "SO åk 1 om landet vi bor i: Sverige på kartan, flaggan och tre kronor, ord för natur och väder och platser som betyder något. 4 lektioner på 3 veckor.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:sweden-first-map",
+     "needs": "sv-social-11",
+     "title": "Sverige på kartan: långt och smalt",
+     "line": "SO.1-3.3.3 SO.1-3.4.2"
+    },
+    {
+     "point": "1:flag-and-national-symbols",
+     "needs": "sv-social-12",
+     "title": "Flaggan, kungen och tre kronor",
+     "line": "SO.1-3.3.3"
+    },
+    {
+     "point": "1:landforms-water-weather",
+     "types": [
+      "G1-854"
+     ],
+     "title": "Fjäll, sjö, skog och storm: ord för landskap och väder",
+     "line": "SO.1-3.2.1 SO.1-3.3.2"
+    },
+    {
+     "point": "1:places-that-matter",
+     "needs": "sv-social-13",
+     "title": "Platser som betyder något för oss",
+     "line": "SO.1-3.3.3 SO.1-3.1.1",
+     "sessions": 2
+    }
+   ]
+  },
+  {
+   "id": "sv-2-so-vanner-kanslor-och-natet",
+   "slug": "vanner-kanslor-och-natet-ak-2",
+   "title": "Vänner, känslor och nätet",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Kamratskap och livsfrågor: lektionsplanering SO åk 2",
+   "metaDescription": "SO åk 2 om kamratskap och livsfrågor: laga en vänskap, säga vad jag behöver, skvallra eller berätta, nätvett och samtal när någon dött. 5 lektioner på 4 veckor.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:good-friends-fix-a-friendship",
+     "types": [
+      "G2-810"
+     ],
+     "title": "En bra vän, och hur man lagar en vänskap",
+     "line": "SO.1-3.1.3"
+    },
+    {
+     "point": "2:thoughts-feelings-i-message",
+     "types": [
+      "G2-808"
+     ],
+     "title": "Jag-budskap: säg vad du behöver",
+     "line": "SO.1-3.1.3"
+    },
+    {
+     "point": "2:reporting-or-tattling",
+     "types": [
+      "G2-817"
+     ],
+     "title": "Skvallra eller berätta?",
+     "line": "SO.1-3.1.3 SO.1-3.1.4"
+    },
+    {
+     "point": "2:online-safety-requests",
+     "types": [
+      "G2-816"
+     ],
+     "title": "Nätvett: vad svarar jag?",
+     "line": "SO.1-3.1.4 TK.1-3.1.2"
+    },
+    {
+     "point": "2:when-someone-has-died",
+     "needs": "sv-social-14",
+     "title": "När någon har dött: sorg och minnen",
+     "line": "SO.1-3.1.3 SO.1-3.3.7"
+    }
+   ]
+  },
+  {
+   "id": "sv-2-so-trafik-brand-och-hjalp",
+   "slug": "trafik-brand-och-hjalp-ak-2",
+   "title": "Trafik, brand och hjälp",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Trafikregler och brandsäkerhet: planering SO åk 2",
+   "metaDescription": "SO åk 2 om trygghet: vägmärken, åka buss, elden som hjälper och skadar, utrymning av skolan och vart man går när man är sjuk. 5 lektioner på 3 veckor.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:road-signs",
+     "types": [
+      "G2-360",
+      "G2-361"
+     ],
+     "title": "Vägmärken: varning, förbud, anvisning",
+     "line": "SO.1-3.1.5"
+    },
+    {
+     "point": "2:safe-by-bus",
+     "types": [
+      "G2-680"
+     ],
+     "title": "Säker på skolbussen",
+     "line": "SO.1-3.1.5"
+    },
+    {
+     "point": "2:fire-useful-dangerous",
+     "types": [
+      "G2-684"
+     ],
+     "title": "Eld: till nytta och till fara",
+     "line": "SO.1-3.2.4"
+    },
+    {
+     "point": "2:fire-protection-school",
+     "types": [
+      "G2-685"
+     ],
+     "title": "Utrymning: när larmet går i skolan",
+     "line": "SO.1-3.2.4"
+    },
+    {
+     "point": "2:doctor-or-dentist",
+     "types": [
+      "G2-904"
+     ],
+     "title": "Vårdcentral, tandläkare eller skolsköterska?",
+     "line": "SO.1-3.2.4 NO.1-3.2.3"
+    }
+   ]
+  },
+  {
+   "id": "sv-3-so-sa-styrs-sverige",
+   "slug": "sa-styrs-sverige-ak-3",
+   "title": "Så styrs Sverige: demokrati och rättigheter",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Så styrs Sverige, demokrati: planering SO åk 3",
+   "metaDescription": "SO åk 3 om demokrati: riksdag och kommun, skatten vi delar på, yttrandefrihet, barns och människors rättigheter och minoriteterna. 8 lektioner på 4 veckor.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:childrens-rights",
+     "types": [
+      "G3-708"
+     ],
+     "title": "Barnkonventionen är svensk lag",
+     "line": "SO.1-3.3.8"
+    },
+    {
+     "point": "3:human-rights-why",
+     "needs": "sv-social-27",
+     "title": "Varför har vi mänskliga rättigheter?",
+     "line": "SO.1-3.3.8 SO.1-3.1.3"
+    },
+    {
+     "point": "3:riksdag-government-king",
+     "needs": "sv-social-28",
+     "title": "Riksdagen, regeringen och kungen",
+     "line": "SO.1-3.3.9 SO.1-3.2.4"
+    },
+    {
+     "point": "3:mayor-and-council",
+     "types": [
+      "G3-415"
+     ],
+     "title": "Kommunen bestämmer: skolor, lekplatser och bibliotek",
+     "line": "SO.1-3.3.9 SO.1-3.2.4"
+    },
+    {
+     "point": "3:taxes-pay-together",
+     "needs": "sv-social-29",
+     "title": "Skatt: vi delar på det vi behöver",
+     "line": "SO.1-3.3.10 SO.1-3.2.4"
+    },
+    {
+     "point": "3:freedom-of-opinion",
+     "needs": "sv-social-30",
+     "title": "Tycka och tala fritt, men inte vad som helst",
+     "line": "SO.1-3.3.9 SO.1-3.1.4"
+    },
+    {
+     "point": "2:five-national-minorities",
+     "needs": "sv-social-31",
+     "title": "Sveriges fem nationella minoriteter",
+     "line": "SO.1-3.3.8 SO.1-3.1.1 SO.1-3.3.3",
+     "sessions": 2
+    },
+    {
+     "point": "3:nonprofits-civic-groups",
+     "types": [
+      "G3-898"
+     ],
+     "title": "Föreningar: vi gör det tillsammans",
+     "line": "SO.1-3.2.4 SO.1-3.2.5"
+    }
+   ]
+  },
+  {
+   "id": "sv-3-so-livsfragor-och-berattelser",
+   "slug": "livsfragor-och-religion-ak-3",
+   "title": "Livsfrågor och berättelser",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Livsfrågor och religion: lektionsplanering SO åk 3",
+   "metaDescription": "SO åk 3 om livsfrågor och religion: Den barmhjärtige samariern, dilemman, ideal i reklamen, starka känslor och att undersöka en högtid. 5 lektioner på 3 veckor.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:good-samaritan",
+     "needs": "sv-social-34",
+     "title": "Den barmhjärtige samariern",
+     "line": "SO.1-3.3.7 SO.1-3.1.3"
+    },
+    {
+     "point": "3:dilemma-cards",
+     "needs": "sv-social-35",
+     "title": "Dilemma: vad skulle du göra?",
+     "line": "SO.1-3.1.3"
+    },
+    {
+     "point": "3:beauty-ideals",
+     "types": [
+      "G3-902"
+     ],
+     "title": "Snygg som i reklamen?",
+     "line": "SO.1-3.1.3"
+    },
+    {
+     "point": "3:big-feelings",
+     "types": [
+      "G3-609"
+     ],
+     "title": "Starka känslor: sätt ord och lugna ner",
+     "line": "SO.1-3.1.3 NO.1-3.2.3"
+    },
+    {
+     "point": "3:research-customs-and-food",
+     "types": [
+      "G3-207"
+     ],
+     "title": "Vi undersöker en högtid och berättar",
+     "line": "SO.1-3.3.7 SO.1-3.4.1",
+     "sessions": 2
+    }
+   ]
+  }
+ ],
+ "liveUnits": [
+  {
+   "unit": "sv-1-so-vi-i-klassen",
+   "weeks": 5,
+   "weeksToday": 7,
+   "metaDescription": "SO åk 1: lektionsplanering om vilka vi är, klassregler, klassråd med omröstning, att bli sams igen och att min kropp är min. 7 lektioner med arbetsblad."
+  },
+  {
+   "unit": "sv-1-so-trafiken-och-skolvagen",
+   "weeks": 4,
+   "weeksToday": 6,
+   "metaDescription": "SO åk 1: lektionsplanering om trafikljus och övergångsställe, trafikmärken, en karta över skolvägen och reflexen i mörkret. 6 lektioner med arbetsblad."
+  },
+  {
+   "unit": "sv-1-so-hogtider-och-traditioner",
+   "weeks": 4,
+   "weeksToday": 6,
+   "metaDescription": "SO åk 1: lektionsplanering om familjernas högtider, id och chanukka, advent och lucia och berättelsen om Jesus födelse. 6 lektioner med arbetsblad."
+  },
+  {
+   "unit": "sv-1-so-familj-forr-och-nu",
+   "weeks": 5,
+   "weeksToday": 7,
+   "metaDescription": "SO åk 1: lektionsplanering om släktträdet, olika familjer, att intervjua någon äldre, barns liv förr och min tidslinje. 7 lektioner med arbetsblad."
+  },
+  {
+   "unit": "sv-1-so-naromradet-och-yrken",
+   "weeks": 5,
+   "weeksToday": 6,
+   "metaDescription": "SO åk 1: lektionsplanering om kartan, en upptäcktsfärd i närområdet, yrken nära skolan och hur vi är rädda om vår plats. 8 lektioner med arbetsblad."
+  },
+  {
+   "unit": "sv-2-so-demokrati-barnkonventionen",
+   "weeks": 4,
+   "weeksToday": 6,
+   "metaDescription": "SO åk 2: lektionsplanering om klassråd, majoritet och minoritet, barnkonventionen och alla människors lika värde. 6 lektioner med lärarkommentar och arbetsblad."
+  },
+  {
+   "unit": "sv-2-so-sverige-pa-kartan",
+   "weeks": 4,
+   "weeksToday": 6,
+   "metaDescription": "SO åk 2: lektionsplanering om väderstrecken, kartans tecken, Sverige och Norden på kartan och jordens världsdelar. 7 lektioner med arbetsblad."
+  },
+  {
+   "unit": "sv-2-so-religionernas-berattelser",
+   "weeks": 4,
+   "weeksToday": 6,
+   "metaDescription": "SO åk 2: lektionsplanering om berättelser ur Bibeln, islam och moskén, judendomen och synagogan och kyrkan förr i tiden. 7 lektioner med arbetsblad."
+  },
+  {
+   "unit": "sv-2-so-hemortens-historia",
+   "weeks": 5,
+   "weeksToday": 6,
+   "metaDescription": "SO åk 2: lektionsplanering om hur platser förändras, vad gamla föremål berättar, gamla bilder som källa och släkten. 8 lektioner med arbetsblad."
+  },
+  {
+   "unit": "sv-2-so-pengar-och-arbete",
+   "weeks": 4,
+   "weeksToday": 6,
+   "metaDescription": "SO åk 2: lektionsplanering om pengar förr och nu, vad saker kostar, arbete och lön och att spara till något. 8 lektioner med lärarkommentar och arbetsblad."
+  },
+  {
+   "unit": "sv-2-so-allemansratten-och-landskapet",
+   "weeks": 5,
+   "weeksToday": 6,
+   "metaDescription": "SO åk 2: lektionsplanering om allemansrätten, natur- och kulturlandskap, spår av istiden och varifrån maten kommer. 6 lektioner med arbetsblad."
+  },
+  {
+   "unit": "sv-3-so-stenaldern",
+   "weeks": 5,
+   "weeksToday": 6,
+   "metaDescription": "SO åk 3: lektionsplanering om de första människorna, hur Norden befolkades, från jägare till bönder och tidslinjen. 7 lektioner med arbetsblad."
+  },
+  {
+   "unit": "sv-3-so-bronsalder-jarnalder-vikingar",
+   "weeks": 5,
+   "weeksToday": 7,
+   "metaDescription": "SO åk 3: lektionsplanering om hällristningar, runor, vikingar, nordiska och grekiska gudar och samiska berättelser. 8 lektioner med arbetsblad."
+  },
+  {
+   "unit": "sv-3-so-trygghet-i-samhallet",
+   "weeks": 5,
+   "weeksToday": 7,
+   "metaDescription": "SO åk 3: lektionsplanering om samhällets viktiga funktioner, att ringa 112, utrymning vid brand, trygghet på nätet och källkritik. 8 lektioner med arbetsblad."
+  },
+  {
+   "unit": "sv-3-so-varlden-och-flytten",
+   "weeks": 5,
+   "weeksToday": 6,
+   "metaDescription": "SO åk 3: lektionsplanering om världsdelar och världshav, varför människor flyttar, var i Sverige vi bor och nyheter för barn. 8 lektioner med arbetsblad."
+  },
+  {
+   "unit": "sv-3-so-hallbar-framtid",
+   "weeks": 4,
+   "weeksToday": 6,
+   "metaDescription": "SO åk 3: lektionsplanering om energi i skolan, matsvinn, att cykla säkert och en miljöplan för klassen. 7 lektioner med lärarkommentar och arbetsblad."
+  }
+ ],
+ "plans": {
+  "1": [
+   "sv-1-so-vi-i-klassen",
+   "sv-1-so-trafiken-och-skolvagen",
+   "sv-1-so-hogtider-och-traditioner",
+   "sv-1-so-kanslor-kropp-och-skarm",
+   "sv-1-so-familj-forr-och-nu",
+   "sv-1-so-naromradet-och-yrken",
+   "sv-1-so-varens-hogtider",
+   "sv-1-so-sverige-och-vara-platser"
+  ],
+  "2": [
+   "sv-2-so-demokrati-barnkonventionen",
+   "sv-2-so-vanner-kanslor-och-natet",
+   "sv-2-so-sverige-pa-kartan",
+   "sv-2-so-religionernas-berattelser",
+   "sv-2-so-hemortens-historia",
+   "sv-2-so-pengar-och-arbete",
+   "sv-2-so-trafik-brand-och-hjalp",
+   "sv-2-so-allemansratten-och-landskapet"
+  ],
+  "3": [
+   "sv-3-so-stenaldern",
+   "sv-3-so-bronsalder-jarnalder-vikingar",
+   "sv-3-so-sa-styrs-sverige",
+   "sv-3-so-trygghet-i-samhallet",
+   "sv-3-so-varlden-och-flytten",
+   "sv-3-so-hallbar-framtid",
+   "sv-3-so-livsfragor-och-berattelser"
+  ]
+ },
+ "crosswalk": [
+  {
+   "point": "1:rules-in-places",
+   "line": "SO.1-3.1.4",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Regler hemma, i skolan och i badhuset»: Samtal om och reflektion över normer och regler i elevens livsmiljöer, däribland i skolan och i digitala …"
+  },
+  {
+   "point": "1:teasing-or-bullying",
+   "line": "SO.1-3.1.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Lek, retas eller mobbning?»: Samtal om och reflektion över moraliska frågor och livsfrågor med betydelse för eleven, till exempel …"
+  },
+  {
+   "point": "1:teasing-or-bullying",
+   "line": "SO.1-3.1.4",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Lek, retas eller mobbning?»: Samtal om och reflektion över normer och regler i elevens livsmiljöer, däribland i skolan och i digitala …"
+  },
+  {
+   "point": "1:grown-ups-phone-number",
+   "line": "SO.1-3.2.4",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Mitt nödkort: 112 och en vuxens nummer»: Centrala samhällsfunktioner, till exempel sjukvård, räddningstjänst och …"
+  },
+  {
+   "point": "1:festivals-of-the-year",
+   "line": "SO.1-3.3.7",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Årets högtider i rätt ordning»: Några högtider, symboler och berättelser inom kristendom, islam och judendom. Några berättelser ur Bibeln och …"
+  },
+  {
+   "point": "1:festivals-of-the-year",
+   "line": "SO.1-3.4.4",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Årets högtider i rätt ordning»: Tidslinjer och tidsbegreppen dåtid, nutid och …"
+  },
+  {
+   "point": "1:family-celebrations-traditions",
+   "line": "SO.1-3.3.7",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Så firar två familjer nyår»: Några högtider, symboler och berättelser inom kristendom, islam och judendom. Några berättelser ur Bibeln och …"
+  },
+  {
+   "point": "1:family-celebrations-traditions",
+   "line": "SO.1-3.1.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Så firar två familjer nyår»: Skildringar av människors levnadsvillkor förr i tiden, till exempel i barnlitteratur, sånger och filmer. …"
+  },
+  {
+   "point": "1:big-feelings-and-stress",
+   "line": "SO.1-3.1.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Pirr i magen: bra stress och jobbig stress»: Samtal om och reflektion över moraliska frågor och livsfrågor med betydelse för eleven, till exempel …"
+  },
+  {
+   "point": "1:big-feelings-and-stress",
+   "line": "NO.1-3.2.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Pirr i magen: bra stress och jobbig stress»: Betydelsen av kost, sömn, hygien, motion och sociala relationer för att må …"
+  },
+  {
+   "point": "1:philosophical-circle",
+   "line": "SO.1-3.1.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Kompissamtal: vad är en riktig kompis?»: Samtal om och reflektion över moraliska frågor och livsfrågor med betydelse för eleven, till exempel …"
+  },
+  {
+   "point": "1:everyone-can",
+   "line": "SO.1-3.1.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vem får? Alla får! Flickor och pojkar»: Samtal om och reflektion över moraliska frågor och livsfrågor med betydelse för eleven, till exempel …"
+  },
+  {
+   "point": "1:everyone-can",
+   "line": "SO.1-3.3.8",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vem får? Alla får! Flickor och pojkar»: Mänskliga rättigheter inklusive alla människors lika värde och barnets rättigheter i enlighet med FN:s …"
+  },
+  {
+   "point": "1:different-ways-to-learn",
+   "line": "SO.1-3.1.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vi lär oss på olika sätt»: Samtal om och reflektion över moraliska frågor och livsfrågor med betydelse för eleven, till exempel …"
+  },
+  {
+   "point": "1:different-ways-to-learn",
+   "line": "SO.1-3.1.4",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vi lär oss på olika sätt»: Samtal om och reflektion över normer och regler i elevens livsmiljöer, däribland i skolan och i digitala …"
+  },
+  {
+   "point": "1:my-body-belongs-to-me",
+   "line": "SO.1-3.1.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Min kropp: orden för kroppens delar»: Samtal om och reflektion över moraliska frågor och livsfrågor med betydelse för eleven, till exempel …"
+  },
+  {
+   "point": "1:my-body-belongs-to-me",
+   "line": "NO.1-3.2.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Min kropp: orden för kroppens delar»: Några av människans organ, deras namn och översiktliga …"
+  },
+  {
+   "point": "1:media-in-my-day",
+   "line": "SO.1-3.1.4",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Böcker, ljudböcker och skärm: min dag med medier»: Samtal om och reflektion över normer och regler i elevens livsmiljöer, däribland i skolan och i digitala …"
+  },
+  {
+   "point": "1:online-feels-wrong-get-help",
+   "line": "SO.1-3.1.4",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Något konstigt på nätet: så får jag hjälp»: Samtal om och reflektion över normer och regler i elevens livsmiljöer, däribland i skolan och i digitala …"
+  },
+  {
+   "point": "1:online-feels-wrong-get-help",
+   "line": "TK.1-3.1.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Något konstigt på nätet: så får jag hjälp»: Säkerhet vid elevernas användning av teknik, till exempel elektricitet och olika tjänster via …"
+  },
+  {
+   "point": "1:home-hundred-years-ago",
+   "line": "SO.1-3.1.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Hemma för hundra år sedan»: Skildringar av människors levnadsvillkor förr i tiden, till exempel i barnlitteratur, sånger och filmer. …"
+  },
+  {
+   "point": "1:home-hundred-years-ago",
+   "line": "SO.1-3.2.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Hemma för hundra år sedan»: Hemortens historia och vad närområdets platser, byggnader och vardagliga föremål kan berätta om livet där …"
+  },
+  {
+   "point": "1:fact-or-fiction",
+   "line": "SO.1-3.4.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Sant eller påhittat? En berättelse om förr»: Metoder för att söka information, till exempel textläsning, intervjuer och observationer. Samtal om olika …"
+  },
+  {
+   "point": "1:where-in-the-classroom",
+   "line": "SO.1-3.4.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Till vänster, till höger, bredvid: klassrummets karta»: Jordgloben, analoga och digitala kartor samt storleksrelationer och …"
+  },
+  {
+   "point": "1:where-in-the-classroom",
+   "line": "IDH.1-3.2.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Till vänster, till höger, bredvid: klassrummets karta»: Att orientera sig i närmiljön och enkla kartors uppbyggnad. Begrepp som beskriver läge, avstånd och …"
+  },
+  {
+   "point": "1:our-town-places",
+   "line": "SO.1-3.2.4",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Platser på vår ort och vad man gör där»: Centrala samhällsfunktioner, till exempel sjukvård, räddningstjänst och …"
+  },
+  {
+   "point": "1:our-town-places",
+   "line": "SO.1-3.2.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Platser på vår ort och vad man gör där»: Hemortens historia och vad närområdets platser, byggnader och vardagliga föremål kan berätta om livet där …"
+  },
+  {
+   "point": "1:goods-services-near-far",
+   "line": "SO.1-3.2.5",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Gör en vara eller en tjänst?»: Yrken och verksamheter i …"
+  },
+  {
+   "point": "1:goods-services-near-far",
+   "line": "SO.1-3.3.10",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Gör en vara eller en tjänst?»: Pengars användning och värde. Olika exempel på betalningsformer och vad några vanliga varor och tjänster kan …"
+  },
+  {
+   "point": "1:puddle-to-ocean",
+   "line": "SO.1-3.2.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Från vattenpöl till hav»: Några utmärkande drag i närområdets natur- och kulturlandskap. Spår av den senaste …"
+  },
+  {
+   "point": "1:puddle-to-ocean",
+   "line": "SO.1-3.3.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Från vattenpöl till hav»: Namn och läge på världsdelarna och världshaven samt på länder och platser som är betydelsefulla för …"
+  },
+  {
+   "point": "1:ramadan-and-eid",
+   "line": "SO.1-3.3.7",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Ramadan och id al-fitr»: Några högtider, symboler och berättelser inom kristendom, islam och judendom. Några berättelser ur Bibeln och …"
+  },
+  {
+   "point": "1:easter-story-and-customs",
+   "line": "SO.1-3.3.7",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Påsk: berättelsen och påskkärringarna»: Några högtider, symboler och berättelser inom kristendom, islam och judendom. Några berättelser ur Bibeln och …"
+  },
+  {
+   "point": "2:moses-and-pesach",
+   "line": "SO.1-3.3.7",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Mose och pesach»: Några högtider, symboler och berättelser inom kristendom, islam och judendom. Några berättelser ur Bibeln och …"
+  },
+  {
+   "point": "1:valborg-to-midsummer",
+   "line": "SO.1-3.3.7",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Valborg, första maj, nationaldagen och midsommar»: Några högtider, symboler och berättelser inom kristendom, islam och judendom. Några berättelser ur Bibeln och …"
+  },
+  {
+   "point": "1:valborg-to-midsummer",
+   "line": "SO.1-3.1.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Valborg, första maj, nationaldagen och midsommar»: Skildringar av människors levnadsvillkor förr i tiden, till exempel i barnlitteratur, sånger och filmer. …"
+  },
+  {
+   "point": "1:sweden-first-map",
+   "line": "SO.1-3.3.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Sverige på kartan: långt och smalt»: Namn och läge på världsdelarna och världshaven samt på länder och platser som är betydelsefulla för …"
+  },
+  {
+   "point": "1:sweden-first-map",
+   "line": "SO.1-3.4.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Sverige på kartan: långt och smalt»: Jordgloben, analoga och digitala kartor samt storleksrelationer och …"
+  },
+  {
+   "point": "1:flag-and-national-symbols",
+   "line": "SO.1-3.3.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Flaggan, kungen och tre kronor»: Namn och läge på världsdelarna och världshaven samt på länder och platser som är betydelsefulla för …"
+  },
+  {
+   "point": "1:landforms-water-weather",
+   "line": "SO.1-3.2.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Fjäll, sjö, skog och storm: ord för landskap och väder»: Några utmärkande drag i närområdets natur- och kulturlandskap. Spår av den senaste …"
+  },
+  {
+   "point": "1:landforms-water-weather",
+   "line": "SO.1-3.3.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Fjäll, sjö, skog och storm: ord för landskap och väder»: Rumsliga förutsättningar i natur och miljö för befolkning och bebyggelse, till exempel mark, vatten och …"
+  },
+  {
+   "point": "1:places-that-matter",
+   "line": "SO.1-3.3.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Platser som betyder något för oss»: Namn och läge på världsdelarna och världshaven samt på länder och platser som är betydelsefulla för …"
+  },
+  {
+   "point": "1:places-that-matter",
+   "line": "SO.1-3.1.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Platser som betyder något för oss»: Migration inom ett land och mellan länder. Vad detta kan ha för orsaker och få för …"
+  },
+  {
+   "point": "2:class-agreement",
+   "line": "SO.1-3.1.4",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Min åsikt, din åsikt: vi skriver en klassöverenskommelse»: Samtal om och reflektion över normer och regler i elevens livsmiljöer, däribland i skolan och i digitala …"
+  },
+  {
+   "point": "2:class-agreement",
+   "line": "SO.1-3.3.9",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Min åsikt, din åsikt: vi skriver en klassöverenskommelse»: Grundläggande demokratiska principer. Vad åsikts- och yttrandefrihet samt majoritetsprincipen kan innebära i …"
+  },
+  {
+   "point": "2:community-laws",
+   "line": "SO.1-3.1.4",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Lagar som gäller alla»: Samtal om och reflektion över normer och regler i elevens livsmiljöer, däribland i skolan och i digitala …"
+  },
+  {
+   "point": "2:community-laws",
+   "line": "SO.1-3.3.9",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Lagar som gäller alla»: Grundläggande demokratiska principer. Vad åsikts- och yttrandefrihet samt majoritetsprincipen kan innebära i …"
+  },
+  {
+   "point": "2:good-friends-fix-a-friendship",
+   "line": "SO.1-3.1.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«En bra vän, och hur man lagar en vänskap»: Samtal om och reflektion över moraliska frågor och livsfrågor med betydelse för eleven, till exempel …"
+  },
+  {
+   "point": "2:thoughts-feelings-i-message",
+   "line": "SO.1-3.1.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Jag-budskap: säg vad du behöver»: Samtal om och reflektion över moraliska frågor och livsfrågor med betydelse för eleven, till exempel …"
+  },
+  {
+   "point": "2:reporting-or-tattling",
+   "line": "SO.1-3.1.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Skvallra eller berätta?»: Samtal om och reflektion över moraliska frågor och livsfrågor med betydelse för eleven, till exempel …"
+  },
+  {
+   "point": "2:reporting-or-tattling",
+   "line": "SO.1-3.1.4",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Skvallra eller berätta?»: Samtal om och reflektion över normer och regler i elevens livsmiljöer, däribland i skolan och i digitala …"
+  },
+  {
+   "point": "2:online-safety-requests",
+   "line": "SO.1-3.1.4",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Nätvett: vad svarar jag?»: Samtal om och reflektion över normer och regler i elevens livsmiljöer, däribland i skolan och i digitala …"
+  },
+  {
+   "point": "2:online-safety-requests",
+   "line": "TK.1-3.1.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Nätvett: vad svarar jag?»: Säkerhet vid elevernas användning av teknik, till exempel elektricitet och olika tjänster via …"
+  },
+  {
+   "point": "2:when-someone-has-died",
+   "line": "SO.1-3.1.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«När någon har dött: sorg och minnen»: Samtal om och reflektion över moraliska frågor och livsfrågor med betydelse för eleven, till exempel …"
+  },
+  {
+   "point": "2:when-someone-has-died",
+   "line": "SO.1-3.3.7",
+   "rel": "teaches",
+   "main": false,
+   "why": "«När någon har dött: sorg och minnen»: Några högtider, symboler och berättelser inom kristendom, islam och judendom. Några berättelser ur Bibeln och …"
+  },
+  {
+   "point": "2:landform-model",
+   "line": "SO.1-3.2.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Landskapet som modell i sandlådan»: Några utmärkande drag i närområdets natur- och kulturlandskap. Spår av den senaste …"
+  },
+  {
+   "point": "2:landform-model",
+   "line": "SO.1-3.4.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Landskapet som modell i sandlådan»: Jordgloben, analoga och digitala kartor samt storleksrelationer och …"
+  },
+  {
+   "point": "2:nordic-neighbours",
+   "line": "SO.1-3.3.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Nordens länder: huvudstad, språk och flagga»: Namn och läge på världsdelarna och världshaven samt på länder och platser som är betydelsefulla för …"
+  },
+  {
+   "point": "2:landscapes-and-animals",
+   "line": "SO.1-3.3.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Landskapen och landskapsdjuren»: Namn och läge på världsdelarna och världshaven samt på länder och platser som är betydelsefulla för …"
+  },
+  {
+   "point": "2:landscapes-and-animals",
+   "line": "NO.1-3.1.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Landskapen och landskapsdjuren»: Djur, växter och svampar i närmiljön, hur de kan grupperas samt namn på några vanligt förekommande …"
+  },
+  {
+   "point": "2:abraham-three-religions",
+   "line": "SO.1-3.3.7",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Abraham: en berättelse, tre religioner»: Några högtider, symboler och berättelser inom kristendom, islam och judendom. Några berättelser ur Bibeln och …"
+  },
+  {
+   "point": "3:muhammad-and-the-quran",
+   "line": "SO.1-3.3.7",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Muhammad och Koranen»: Några högtider, symboler och berättelser inom kristendom, islam och judendom. Några berättelser ur Bibeln och …"
+  },
+  {
+   "point": "2:golden-rule",
+   "line": "SO.1-3.1.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Den gyllene regeln»: Samtal om och reflektion över moraliska frågor och livsfrågor med betydelse för eleven, till exempel …"
+  },
+  {
+   "point": "2:golden-rule",
+   "line": "SO.1-3.3.7",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Den gyllene regeln»: Några högtider, symboler och berättelser inom kristendom, islam och judendom. Några berättelser ur Bibeln och …"
+  },
+  {
+   "point": "2:past-present-future",
+   "line": "SO.1-3.4.4",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Dåtid, nutid och framtid»: Tidslinjer och tidsbegreppen dåtid, nutid och …"
+  },
+  {
+   "point": "2:school-hundred-years-ago",
+   "line": "SO.1-3.2.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Skolan för hundra år sedan»: Kristendomens roll i skolan och på hemorten förr i …"
+  },
+  {
+   "point": "2:school-hundred-years-ago",
+   "line": "SO.1-3.1.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Skolan för hundra år sedan»: Skildringar av människors levnadsvillkor förr i tiden, till exempel i barnlitteratur, sånger och filmer. …"
+  },
+  {
+   "point": "2:technology-then-now",
+   "line": "SO.1-3.4.4",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Teknik förr och nu: prata, resa, leka»: Tidslinjer och tidsbegreppen dåtid, nutid och …"
+  },
+  {
+   "point": "2:technology-then-now",
+   "line": "TK.1-3.1.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Teknik förr och nu: prata, resa, leka»: Några föremål och något tekniskt system i elevernas vardag, hur de är anpassade efter människans behov samt …"
+  },
+  {
+   "point": "2:make-a-timeline",
+   "line": "SO.1-3.4.4",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vi gör en tidslinje: mormors liv»: Tidslinjer och tidsbegreppen dåtid, nutid och …"
+  },
+  {
+   "point": "2:make-a-timeline",
+   "line": "SO.1-3.1.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vi gör en tidslinje: mormors liv»: Skildringar av människors levnadsvillkor förr i tiden, till exempel i barnlitteratur, sånger och filmer. …"
+  },
+  {
+   "point": "2:pocket-money",
+   "line": "SO.1-3.3.10",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Veckopengen: räcker pengarna?»: Pengars användning och värde. Olika exempel på betalningsformer och vad några vanliga varor och tjänster kan …"
+  },
+  {
+   "point": "2:producers-consumers",
+   "line": "SO.1-3.3.10",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Göra, sälja och köpa»: Pengars användning och värde. Olika exempel på betalningsformer och vad några vanliga varor och tjänster kan …"
+  },
+  {
+   "point": "2:producers-consumers",
+   "line": "SO.1-3.2.5",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Göra, sälja och köpa»: Yrken och verksamheter i …"
+  },
+  {
+   "point": "2:ad-detective",
+   "line": "SO.1-3.4.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Reklamdetektiven»: Metoder för att söka information, till exempel textläsning, intervjuer och observationer. Samtal om olika …"
+  },
+  {
+   "point": "2:ad-detective",
+   "line": "SO.1-3.3.10",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Reklamdetektiven»: Pengars användning och värde. Olika exempel på betalningsformer och vad några vanliga varor och tjänster kan …"
+  },
+  {
+   "point": "2:class-flea-market",
+   "line": "SO.1-3.3.10",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Loppis i klassen»: Pengars användning och värde. Olika exempel på betalningsformer och vad några vanliga varor och tjänster kan …"
+  },
+  {
+   "point": "2:class-flea-market",
+   "line": "SO.1-3.3.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Loppis i klassen»: Miljöfrågor utifrån elevens vardag, till exempel frågor om trafik, energi och …"
+  },
+  {
+   "point": "2:safe-by-bus",
+   "line": "SO.1-3.1.5",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Säker på skolbussen»: Trafikregler och hur man beter sig i trafiken på ett säkert …"
+  },
+  {
+   "point": "2:fire-useful-dangerous",
+   "line": "SO.1-3.2.4",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Eld: till nytta och till fara»: Centrala samhällsfunktioner, till exempel sjukvård, räddningstjänst och …"
+  },
+  {
+   "point": "2:fire-protection-school",
+   "line": "SO.1-3.2.4",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Utrymning: när larmet går i skolan»: Centrala samhällsfunktioner, till exempel sjukvård, räddningstjänst och …"
+  },
+  {
+   "point": "2:doctor-or-dentist",
+   "line": "SO.1-3.2.4",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vårdcentral, tandläkare eller skolsköterska?»: Centrala samhällsfunktioner, till exempel sjukvård, räddningstjänst och …"
+  },
+  {
+   "point": "2:doctor-or-dentist",
+   "line": "NO.1-3.2.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vårdcentral, tandläkare eller skolsköterska?»: Betydelsen av kost, sömn, hygien, motion och sociala relationer för att må …"
+  },
+  {
+   "point": "2:my-mental-map",
+   "line": "SO.1-3.4.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Min karta i huvudet»: Mentala kartor, till exempel över närområdet, skolvägar eller andra platser som är betydelsefulla för …"
+  },
+  {
+   "point": "2:my-mental-map",
+   "line": "SO.1-3.4.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Min karta i huvudet»: Jordgloben, analoga och digitala kartor samt storleksrelationer och …"
+  },
+  {
+   "point": "2:land-that-rises",
+   "line": "SO.1-3.2.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Landet som reser sig: båtringar mitt i skogen»: Några utmärkande drag i närområdets natur- och kulturlandskap. Spår av den senaste …"
+  },
+  {
+   "point": "3:primary-secondary",
+   "line": "SO.1-3.4.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Källor: spår, ting och berättelser från förr»: Metoder för att söka information, till exempel textläsning, intervjuer och observationer. Samtal om olika …"
+  },
+  {
+   "point": "3:primary-secondary",
+   "line": "SO.1-3.2.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Källor: spår, ting och berättelser från förr»: Hemortens historia och vad närområdets platser, byggnader och vardagliga föremål kan berätta om livet där …"
+  },
+  {
+   "point": "3:megalith-graves",
+   "line": "SO.1-3.3.5",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Dösar och gånggrifter: stora stenar som minns»: Norden befolkas. Människors levnadsvillkor under nordisk stenålder, bronsålder och …"
+  },
+  {
+   "point": "3:megalith-graves",
+   "line": "SO.1-3.2.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Dösar och gånggrifter: stora stenar som minns»: Hemortens historia och vad närområdets platser, byggnader och vardagliga föremål kan berätta om livet där …"
+  },
+  {
+   "point": "3:megalith-graves",
+   "line": "SO.1-3.4.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Dösar och gånggrifter: stora stenar som minns»: Metoder för att söka information, till exempel textläsning, intervjuer och observationer. Samtal om olika …"
+  },
+  {
+   "point": "3:timeline-decades",
+   "line": "SO.1-3.4.4",
+   "rel": "teaches",
+   "main": true,
+   "why": "«År, årtionde, århundrade»: Tidslinjer och tidsbegreppen dåtid, nutid och …"
+  },
+  {
+   "point": "3:creation-myths-norse-greek",
+   "line": "SO.1-3.3.6",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Så skapades världen: Ask och Embla, Gaia och Uranos»: Berättelser i antik och nordisk mytologi samt i samisk …"
+  },
+  {
+   "point": "3:thor-gets-his-hammer-back",
+   "line": "SO.1-3.3.6",
+   "rel": "teaches",
+   "main": true,
+   "why": "«När Tor blev av med sin hammare»: Berättelser i antik och nordisk mytologi samt i samisk …"
+  },
+  {
+   "point": "3:greek-myth-icarus",
+   "line": "SO.1-3.3.6",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Ikaros flyger för nära solen»: Berättelser i antik och nordisk mytologi samt i samisk …"
+  },
+  {
+   "point": "3:childrens-rights",
+   "line": "SO.1-3.3.8",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Barnkonventionen är svensk lag»: Mänskliga rättigheter inklusive alla människors lika värde och barnets rättigheter i enlighet med FN:s …"
+  },
+  {
+   "point": "3:human-rights-why",
+   "line": "SO.1-3.3.8",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Varför har vi mänskliga rättigheter?»: Mänskliga rättigheter inklusive alla människors lika värde och barnets rättigheter i enlighet med FN:s …"
+  },
+  {
+   "point": "3:human-rights-why",
+   "line": "SO.1-3.1.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Varför har vi mänskliga rättigheter?»: Samtal om och reflektion över moraliska frågor och livsfrågor med betydelse för eleven, till exempel …"
+  },
+  {
+   "point": "3:riksdag-government-king",
+   "line": "SO.1-3.3.9",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Riksdagen, regeringen och kungen»: Grundläggande demokratiska principer. Vad åsikts- och yttrandefrihet samt majoritetsprincipen kan innebära i …"
+  },
+  {
+   "point": "3:riksdag-government-king",
+   "line": "SO.1-3.2.4",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Riksdagen, regeringen och kungen»: Centrala samhällsfunktioner, till exempel sjukvård, räddningstjänst och …"
+  },
+  {
+   "point": "3:mayor-and-council",
+   "line": "SO.1-3.3.9",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Kommunen bestämmer: skolor, lekplatser och bibliotek»: Grundläggande demokratiska principer. Vad åsikts- och yttrandefrihet samt majoritetsprincipen kan innebära i …"
+  },
+  {
+   "point": "3:mayor-and-council",
+   "line": "SO.1-3.2.4",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Kommunen bestämmer: skolor, lekplatser och bibliotek»: Centrala samhällsfunktioner, till exempel sjukvård, räddningstjänst och …"
+  },
+  {
+   "point": "3:taxes-pay-together",
+   "line": "SO.1-3.3.10",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Skatt: vi delar på det vi behöver»: Pengars användning och värde. Olika exempel på betalningsformer och vad några vanliga varor och tjänster kan …"
+  },
+  {
+   "point": "3:taxes-pay-together",
+   "line": "SO.1-3.2.4",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Skatt: vi delar på det vi behöver»: Centrala samhällsfunktioner, till exempel sjukvård, räddningstjänst och …"
+  },
+  {
+   "point": "3:freedom-of-opinion",
+   "line": "SO.1-3.3.9",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Tycka och tala fritt, men inte vad som helst»: Grundläggande demokratiska principer. Vad åsikts- och yttrandefrihet samt majoritetsprincipen kan innebära i …"
+  },
+  {
+   "point": "3:freedom-of-opinion",
+   "line": "SO.1-3.1.4",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Tycka och tala fritt, men inte vad som helst»: Samtal om och reflektion över normer och regler i elevens livsmiljöer, däribland i skolan och i digitala …"
+  },
+  {
+   "point": "2:five-national-minorities",
+   "line": "SO.1-3.3.8",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Sveriges fem nationella minoriteter»: Mänskliga rättigheter inklusive alla människors lika värde och barnets rättigheter i enlighet med FN:s …"
+  },
+  {
+   "point": "2:five-national-minorities",
+   "line": "SO.1-3.1.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Sveriges fem nationella minoriteter»: Migration inom ett land och mellan länder. Vad detta kan ha för orsaker och få för …"
+  },
+  {
+   "point": "2:five-national-minorities",
+   "line": "SO.1-3.3.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Sveriges fem nationella minoriteter»: Namn och läge på världsdelarna och världshaven samt på länder och platser som är betydelsefulla för …"
+  },
+  {
+   "point": "3:nonprofits-civic-groups",
+   "line": "SO.1-3.2.4",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Föreningar: vi gör det tillsammans»: Centrala samhällsfunktioner, till exempel sjukvård, räddningstjänst och …"
+  },
+  {
+   "point": "3:nonprofits-civic-groups",
+   "line": "SO.1-3.2.5",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Föreningar: vi gör det tillsammans»: Yrken och verksamheter i …"
+  },
+  {
+   "point": "3:cycling-signs-and-rules",
+   "line": "SO.1-3.1.5",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Cykla: skyltar och regler»: Trafikregler och hur man beter sig i trafiken på ett säkert …"
+  },
+  {
+   "point": "3:anticipate-traffic-dangers",
+   "line": "SO.1-3.1.5",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Döda vinkeln: tänk före i trafiken»: Trafikregler och hur man beter sig i trafiken på ett säkert …"
+  },
+  {
+   "point": "3:respond-to-bullying",
+   "line": "SO.1-3.1.4",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Mobbning och nätmobbning: vad gör vi?»: Samtal om och reflektion över normer och regler i elevens livsmiljöer, däribland i skolan och i digitala …"
+  },
+  {
+   "point": "3:respond-to-bullying",
+   "line": "SO.1-3.1.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Mobbning och nätmobbning: vad gör vi?»: Samtal om och reflektion över moraliska frågor och livsfrågor med betydelse för eleven, till exempel …"
+  },
+  {
+   "point": "3:map-scale",
+   "line": "SO.1-3.4.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Skala: från modell till karta»: Jordgloben, analoga och digitala kartor samt storleksrelationer och …"
+  },
+  {
+   "point": "3:map-scale",
+   "line": "IDH.1-3.2.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Skala: från modell till karta»: Att orientera sig i närmiljön och enkla kartors uppbyggnad. Begrepp som beskriver läge, avstånd och …"
+  },
+  {
+   "point": "3:climates-of-the-world",
+   "line": "SO.1-3.3.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Varmt, kallt, torrt, blött: klimat i världen»: Rumsliga förutsättningar i natur och miljö för befolkning och bebyggelse, till exempel mark, vatten och …"
+  },
+  {
+   "point": "3:climates-of-the-world",
+   "line": "SO.1-3.3.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Varmt, kallt, torrt, blött: klimat i världen»: Namn och läge på världsdelarna och världshaven samt på länder och platser som är betydelsefulla för …"
+  },
+  {
+   "point": "3:emigration-to-america",
+   "line": "SO.1-3.1.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«När svenskarna flyttade till Amerika»: Migration inom ett land och mellan länder. Vad detta kan ha för orsaker och få för …"
+  },
+  {
+   "point": "3:emigration-to-america",
+   "line": "SO.1-3.1.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«När svenskarna flyttade till Amerika»: Skildringar av människors levnadsvillkor förr i tiden, till exempel i barnlitteratur, sånger och filmer. …"
+  },
+  {
+   "point": "3:landscape-types-of-sweden",
+   "line": "SO.1-3.3.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Fjäll, skog, slätt och kust: Sveriges natur»: Rumsliga förutsättningar i natur och miljö för befolkning och bebyggelse, till exempel mark, vatten och …"
+  },
+  {
+   "point": "3:landscape-types-of-sweden",
+   "line": "SO.1-3.2.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Fjäll, skog, slätt och kust: Sveriges natur»: Några utmärkande drag i närområdets natur- och kulturlandskap. Spår av den senaste …"
+  },
+  {
+   "point": "3:compare-transport",
+   "line": "SO.1-3.3.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Cykel, buss, tåg eller bil: jämför resan»: Miljöfrågor utifrån elevens vardag, till exempel frågor om trafik, energi och …"
+  },
+  {
+   "point": "3:compare-transport",
+   "line": "SO.1-3.1.5",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Cykel, buss, tåg eller bil: jämför resan»: Trafikregler och hur man beter sig i trafiken på ett säkert …"
+  },
+  {
+   "point": "3:mass-production-and-resources",
+   "line": "SO.1-3.3.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«T-shirtens resa: vad kostar den jorden?»: Miljöfrågor utifrån elevens vardag, till exempel frågor om trafik, energi och …"
+  },
+  {
+   "point": "3:mass-production-and-resources",
+   "line": "SO.1-3.3.10",
+   "rel": "teaches",
+   "main": false,
+   "why": "«T-shirtens resa: vad kostar den jorden?»: Pengars användning och värde. Olika exempel på betalningsformer och vad några vanliga varor och tjänster kan …"
+  },
+  {
+   "point": "3:regional-food",
+   "line": "SO.1-3.3.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Närodlat eller långväga?»: Miljöfrågor utifrån elevens vardag, till exempel frågor om trafik, energi och …"
+  },
+  {
+   "point": "3:regional-food",
+   "line": "SO.1-3.2.5",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Närodlat eller långväga?»: Yrken och verksamheter i …"
+  },
+  {
+   "point": "3:good-samaritan",
+   "line": "SO.1-3.3.7",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Den barmhjärtige samariern»: Några högtider, symboler och berättelser inom kristendom, islam och judendom. Några berättelser ur Bibeln och …"
+  },
+  {
+   "point": "3:good-samaritan",
+   "line": "SO.1-3.1.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Den barmhjärtige samariern»: Samtal om och reflektion över moraliska frågor och livsfrågor med betydelse för eleven, till exempel …"
+  },
+  {
+   "point": "3:dilemma-cards",
+   "line": "SO.1-3.1.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Dilemma: vad skulle du göra?»: Samtal om och reflektion över moraliska frågor och livsfrågor med betydelse för eleven, till exempel …"
+  },
+  {
+   "point": "3:beauty-ideals",
+   "line": "SO.1-3.1.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Snygg som i reklamen?»: Samtal om och reflektion över moraliska frågor och livsfrågor med betydelse för eleven, till exempel …"
+  },
+  {
+   "point": "3:big-feelings",
+   "line": "SO.1-3.1.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Starka känslor: sätt ord och lugna ner»: Samtal om och reflektion över moraliska frågor och livsfrågor med betydelse för eleven, till exempel …"
+  },
+  {
+   "point": "3:big-feelings",
+   "line": "NO.1-3.2.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Starka känslor: sätt ord och lugna ner»: Betydelsen av kost, sömn, hygien, motion och sociala relationer för att må …"
+  },
+  {
+   "point": "3:research-customs-and-food",
+   "line": "SO.1-3.3.7",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vi undersöker en högtid och berättar»: Några högtider, symboler och berättelser inom kristendom, islam och judendom. Några berättelser ur Bibeln och …"
+  },
+  {
+   "point": "3:research-customs-and-food",
+   "line": "SO.1-3.4.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vi undersöker en högtid och berättar»: Metoder för att söka information, till exempel textläsning, intervjuer och observationer. Samtal om olika …"
+  }
+ ],
+ "rulings": []
+}

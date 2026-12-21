@@ -1,0 +1,766 @@
+{
+ "$comment": "Förskoleklass, NO och teknik: lessons added to live units, new units, the plan order per grade and the new week counts of the live units (2026-12-21). See docs/daily-teaching-system/year/YEAR-ADAPT.sv.science.md. \"after\" names the lesson the new one follows (a null means first in the unit; an after that is itself new is added first). A lesson with \"needs\" waits for the page in the NEEDS table; one whose types have no Swedish page yet waits for the sibling. \"sessions\": 2 = two class sessions.",
+ "add": [
+  {
+   "unit": "sv-f-no-naturen-runt-oss",
+   "after": "K:autumn-finds-sort",
+   "point": "K:our-tree-through-the-year",
+   "types": [
+    "K-962"
+   ],
+   "title": "Vårt träd genom året",
+   "line": "F.4.7 F.4.1",
+   "why": "F.4.7: Sortering och gruppering av växter och djur samt namn på några vanligt förekommande arter. Sidan: björk eller rönn på skolgården; fyra besök: höst, vinter, vår, sommar; snö på vinterbilden, inget kastanjeträd som enda val."
+  },
+  {
+   "unit": "sv-f-no-naturen-runt-oss",
+   "after": "K:animal-groups-homes",
+   "point": "K:animal-groups-homes",
+   "id": "var-bor-djuren",
+   "types": [
+    "K-383"
+   ],
+   "title": "Var bor djuren?",
+   "line": "F.4.7",
+   "why": "F.4.7: Sortering och gruppering av växter och djur samt namn på några vanligt förekommande arter."
+  },
+  {
+   "unit": "sv-f-no-naturen-runt-oss",
+   "after": "K:animal-groups-homes#var-bor-djuren",
+   "point": "K:animal-food",
+   "types": [
+    "K-691"
+   ],
+   "title": "Vad äter djuren?",
+   "line": "F.4.7 F.4.1",
+   "why": "F.4.7: Sortering och gruppering av växter och djur samt namn på några vanligt förekommande arter. Sidan: älg (kvistar och blåbärsris), ekorre (kottar), räv (sork), björn (både bär och kött), ko (gräs); ordet «allätare» sägs av läraren, står inte på bladet."
+  },
+  {
+   "unit": "sv-f-no-naturen-runt-oss",
+   "after": "K:animal-food",
+   "point": "K:animals-prepare-for-winter",
+   "types": [
+    "K-963"
+   ],
+   "title": "Djuren gör sig redo för vintern",
+   "line": "F.4.7",
+   "why": "F.4.7: Sortering och gruppering av växter och djur samt namn på några vanligt förekommande arter. Sidan: igelkott sover i lövhögen, ekorre hämtar i sitt förråd, sädesärla flyger bort, räv är ute hela vintern; björnen «ligger i ide»."
+  },
+  {
+   "unit": "sv-f-no-kroppen-och-vintern",
+   "after": "K:human-body",
+   "point": "K:five-senses",
+   "types": [
+    "K-355"
+   ],
+   "title": "Mina fem sinnen",
+   "line": "F.4.1",
+   "why": "F.4.1: Olika sätt att utforska företeelser och samband i natur, teknik och samhälle, till exempel genom observationer, mätningar och samtal om …"
+  },
+  {
+   "unit": "sv-f-no-kroppen-och-vintern",
+   "after": "K:healthy-food",
+   "point": "K:weather-temperature",
+   "types": [
+    "K-356",
+    "K-364"
+   ],
+   "title": "Väderdagboken: måndag till söndag",
+   "line": "F.4.1",
+   "why": "F.4.1: Olika sätt att utforska företeelser och samband i natur, teknik och samhälle, till exempel genom observationer, mätningar och samtal om …"
+  },
+  {
+   "unit": "sv-f-no-kroppen-och-vintern",
+   "after": "K:weather-temperature",
+   "point": "K:weather-ready",
+   "types": [
+    "K-690"
+   ],
+   "title": "Klä dig efter vädret",
+   "line": "F.5.2 F.4.1",
+   "why": "F.5.2: Fysiska aktiviteter inomhus och utomhus under olika årstider och i olika väder. Sidan: regnställ, galonbyxor, overall, vantar, mössa, solhatt; lager på lager; ordspråket «Det finns inget dåligt väder, bara dåliga kläder» till samtalet."
+  },
+  {
+   "unit": "sv-f-no-kroppen-och-vintern",
+   "after": "K:snow-ice-melt",
+   "point": "K:weather-temperature",
+   "id": "kallt-varmt-eller-hett",
+   "types": [
+    "K-211",
+    "K-365"
+   ],
+   "title": "Kallt, varmt eller hett?",
+   "line": "F.4.1 F.4.8",
+   "why": "F.4.1: Olika sätt att utforska företeelser och samband i natur, teknik och samhälle, till exempel genom observationer, mätningar och samtal om …"
+  },
+  {
+   "unit": "sv-f-no-teknik-och-var",
+   "after": "K:what-things-are-for",
+   "point": "K:electricity-detectives",
+   "types": [
+    "K-975"
+   ],
+   "title": "Eldetektiverna: vad behöver el?",
+   "line": "F.4.9 F.4.11",
+   "why": "F.4.9: Några vanliga tekniska lösningar i elevernas vardag, hur de är uppbyggda, fungerar och skulle kunna förbättras. Sidan: vägguttag eller batteri; vi släcker när vi går; aldrig fingrar eller saker i uttaget."
+  },
+  {
+   "unit": "sv-f-no-teknik-och-var",
+   "after": "K:build-towers-bridges",
+   "point": "K:repair-not-throw-away",
+   "types": [
+    "K-976"
+   ],
+   "title": "Laga i stället för att slänga",
+   "line": "F.4.11 F.4.9",
+   "why": "F.4.11: Hur människors olika val i vardagen kan bidra till en hållbar utveckling. Sidan: lappa byxan, laga boken med tejp, pumpa bollen, byta batteri."
+  },
+  {
+   "unit": "sv-f-no-teknik-och-var",
+   "after": "K:plant-needs",
+   "point": "K:seed-journal",
+   "types": [
+    "K-702"
+   ],
+   "title": "Min frödagbok",
+   "line": "F.4.7 F.4.1",
+   "why": "F.4.7: Sortering och gruppering av växter och djur samt namn på några vanligt förekommande arter. Sidan: ärta eller solros i en mjölkkartong på fönsterbrädan."
+  },
+  {
+   "unit": "sv-f-no-teknik-och-var",
+   "after": "K:seed-journal",
+   "point": "K:garden-minibeasts",
+   "types": [
+    "K-973"
+   ],
+   "title": "Småkryp på skolgården",
+   "line": "F.4.7 F.4.1",
+   "why": "F.4.7: Sortering och gruppering av växter och djur samt namn på några vanligt förekommande arter. Sidan: daggmask, snigel, nyckelpiga, myra; ben 0, 0, 6, 6; gråsuggan bara på det svåra bladet."
+  }
+ ],
+ "units": [
+  {
+   "id": "sv-f-no-mat-och-halsa",
+   "slug": "mat-och-halsa-forskoleklass",
+   "title": "Mat, sömn och rena händer",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Mat, sömn och hygien: lektionsplanering förskoleklass",
+   "metaDescription": "Tema mat och hälsa i förskoleklass: barnen tar reda på var maten växer, dukar bordet, tvättar händerna och samtalar om sömn. 7 lektioner, 5 veckor.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "K:harvest-festival",
+     "types": [
+      "K-964"
+     ],
+     "title": "Vi skördar: var växte maten?",
+     "line": "F.4.7 F.4.6"
+    },
+    {
+     "point": "K:shared-meal",
+     "types": [
+      "K-969"
+     ],
+     "title": "Vi dukar: tallrik, glas, kniv och gaffel",
+     "line": "F.5.4 F.4.2"
+    },
+    {
+     "point": "K:food-allergies-keep-friends-safe",
+     "types": [
+      "K-802"
+     ],
+     "title": "Matallergi: vi är rädda om varandra",
+     "line": "F.5.4 F.4.5"
+    },
+    {
+     "point": "K:hygiene-habits",
+     "types": [
+      "K-382",
+      "K-380"
+     ],
+     "title": "Så tvättar vi händerna",
+     "line": "F.5.4"
+    },
+    {
+     "point": "K:germs-spread-vaccines-help",
+     "types": [
+      "K-901"
+     ],
+     "title": "Förkylning: hur smittar den?",
+     "line": "F.5.4"
+    },
+    {
+     "point": "K:tooth-brushing",
+     "types": [
+      "K-968"
+     ],
+     "title": "Borsta tänderna morgon och kväll",
+     "line": "F.5.4"
+    },
+    {
+     "point": "K:sleep-play",
+     "types": [
+      "K-706"
+     ],
+     "title": "Sova och leka så att kroppen orkar",
+     "line": "F.5.4"
+    }
+   ]
+  },
+  {
+   "id": "sv-f-no-rymden-och-ljuset",
+   "slug": "rymden-och-ljuset-forskoleklass",
+   "title": "Rymden, ljus och skugga",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Tema rymden: lektionsplanering förskoleklass",
+   "metaDescription": "Tema rymden i förskoleklass: ljus och mörker, skuggteater med ficklampa, solen, jorden och månen, och en dagbok om månen. 4 lektioner, 3 veckor.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:light-helps-us-see",
+     "types": [
+      "K-898"
+     ],
+     "title": "Ljust, skymning, mörkt: ljuset hjälper oss att se",
+     "line": "F.4.8"
+    },
+    {
+     "point": "K:flashlight-shadows",
+     "types": [
+      "K-967"
+     ],
+     "title": "Skuggteater med ficklampa",
+     "line": "F.4.8 F.4.1"
+    },
+    {
+     "point": "K:sky-objects",
+     "needs": "sv-science-1",
+     "title": "Rymden: solen, jorden, månen och stjärnorna",
+     "line": "F.4.8"
+    },
+    {
+     "point": "K:moon-watch",
+     "needs": "sv-science-2",
+     "title": "Dagbok om månen: hur ser den ut i kväll?",
+     "line": "F.4.8 F.4.1"
+    }
+   ]
+  },
+  {
+   "id": "sv-f-no-sma-forskare",
+   "slug": "sma-forskare-forskoleklass",
+   "title": "Små forskare: knuffa, dra och flyta",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Små forskare, enkla experiment: planering förskoleklass",
+   "metaDescription": "Enkla experiment i förskoleklass: barnen knuffar och drar, känner friktion, prövar magneter och ser vad som flyter eller sjunker. 6 lektioner, 4 veckor.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:scientist-tools",
+     "types": [
+      "K-896"
+     ],
+     "title": "Forskarens verktyg: lupp, våg, linjal och mått",
+     "line": "F.4.1 F.4.9"
+    },
+    {
+     "point": "K:push-pull",
+     "types": [
+      "K-694"
+     ],
+     "title": "Knuffa eller dra?",
+     "line": "F.4.8 F.4.9"
+    },
+    {
+     "point": "K:slippery-or-rough",
+     "needs": "sv-science-3",
+     "title": "Halt eller strävt? Vi undersöker friktion",
+     "line": "F.4.8 F.4.1"
+    },
+    {
+     "point": "K:magnets-push-and-pull",
+     "types": [
+      "K-897"
+     ],
+     "title": "Vad drar magneten till sig?",
+     "line": "F.4.8 F.4.1"
+    },
+    {
+     "point": "K:sink-float",
+     "types": [
+      "K-384"
+     ],
+     "title": "Flyter det eller sjunker det?",
+     "line": "F.4.8 F.4.1"
+    },
+    {
+     "point": "K:boat-compare",
+     "types": [
+      "K-974"
+     ],
+     "title": "Vilken båt bär mest?",
+     "line": "F.4.10 F.4.1"
+    }
+   ]
+  },
+  {
+   "id": "sv-f-no-leka-och-rora-sig-ute",
+   "slug": "leka-och-rora-sig-ute-forskoleklass",
+   "title": "Leka och röra sig ute",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Lek och rörelse ute: lektionsplanering förskoleklass",
+   "metaDescription": "Uteaktiviteter i förskoleklass: barnen hittar på en lek, rör sig i alla väder, lär sig vara trygga i skogen och tar hand om naturen. 7 lektioner, 4 veckor.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:invent-a-game",
+     "needs": "sv-science-4",
+     "title": "Vi hittar på en lek",
+     "line": "F.5.1 F.4.2",
+     "sessions": 2
+    },
+    {
+     "point": "K:move-in-all-weathers",
+     "needs": "sv-science-5",
+     "title": "Rörelsekort: ute i sol, regn, blåst och snö",
+     "line": "F.5.2",
+     "sessions": 2
+    },
+    {
+     "point": "K:lost-in-the-forest",
+     "needs": "sv-science-6",
+     "title": "Om jag går vilse: stanna vid ett träd",
+     "line": "F.5.3"
+    },
+    {
+     "point": "K:safe-places-to-play",
+     "types": [
+      "K-804"
+     ],
+     "title": "Här kan vi leka tryggt",
+     "line": "F.5.3 F.4.2"
+    },
+    {
+     "point": "K:caring-for-animals",
+     "types": [
+      "K-971"
+     ],
+     "title": "Försiktig med djuren",
+     "line": "F.5.3 F.4.7"
+    },
+    {
+     "point": "K:recycling",
+     "types": [
+      "K-357",
+      "K-366"
+     ],
+     "title": "Vi sorterar skräpet",
+     "line": "F.4.11"
+    },
+    {
+     "point": "K:good-for-tomorrow",
+     "types": [
+      "K-778"
+     ],
+     "title": "Bra för jorden i morgon",
+     "line": "F.4.11"
+    }
+   ]
+  }
+ ],
+ "liveUnits": [
+  {
+   "unit": "sv-f-no-naturen-runt-oss",
+   "weeks": 6,
+   "weeksToday": 10,
+   "metaDescription": "Förskoleklass: lektionsplanering om höstpromenaden, frukt och grönsaker, djur i skogen och på gården och levande och inte levande. 8 lektioner med arbetsblad."
+  },
+  {
+   "unit": "sv-f-no-kroppen-och-vintern",
+   "weeks": 6,
+   "weeksToday": 10,
+   "metaDescription": "Förskoleklass: lektionsplanering om dag och natt, kroppen och sinnena, mat, sömn och rörelse och var snön smälter. 8 lektioner med arbetsblad."
+  },
+  {
+   "unit": "sv-f-no-teknik-och-var",
+   "weeks": 5,
+   "weeksToday": 10,
+   "metaDescription": "Förskoleklass: lektionsplanering om vad saker är till för, torn och broar, hur vi är rädda om naturen och frön som gror. 8 lektioner med arbetsblad."
+  }
+ ],
+ "plans": {
+  "K": [
+   "sv-f-no-naturen-runt-oss",
+   "sv-f-no-mat-och-halsa",
+   "sv-f-no-kroppen-och-vintern",
+   "sv-f-no-rymden-och-ljuset",
+   "sv-f-no-sma-forskare",
+   "sv-f-no-teknik-och-var",
+   "sv-f-no-leka-och-rora-sig-ute"
+  ]
+ },
+ "crosswalk": [
+  {
+   "point": "K:our-tree-through-the-year",
+   "line": "F.4.7",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vårt träd genom året»: Sortering och gruppering av växter och djur samt namn på några vanligt förekommande …"
+  },
+  {
+   "point": "K:our-tree-through-the-year",
+   "line": "F.4.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vårt träd genom året»: Olika sätt att utforska företeelser och samband i natur, teknik och samhälle, till exempel genom …"
+  },
+  {
+   "point": "K:animal-food",
+   "line": "F.4.7",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vad äter djuren?»: Sortering och gruppering av växter och djur samt namn på några vanligt förekommande …"
+  },
+  {
+   "point": "K:animal-food",
+   "line": "F.4.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vad äter djuren?»: Olika sätt att utforska företeelser och samband i natur, teknik och samhälle, till exempel genom …"
+  },
+  {
+   "point": "K:animals-prepare-for-winter",
+   "line": "F.4.7",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Djuren gör sig redo för vintern»: Sortering och gruppering av växter och djur samt namn på några vanligt förekommande …"
+  },
+  {
+   "point": "K:harvest-festival",
+   "line": "F.4.7",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vi skördar: var växte maten?»: Sortering och gruppering av växter och djur samt namn på några vanligt förekommande …"
+  },
+  {
+   "point": "K:harvest-festival",
+   "line": "F.4.6",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vi skördar: var växte maten?»: Naturen och människors levnadsvillkor på hemorten och andra platser under olika tider, utifrån elevernas …"
+  },
+  {
+   "point": "K:shared-meal",
+   "line": "F.5.4",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vi dukar: tallrik, glas, kniv och gaffel»: Kost, sömn och fysisk aktivitet och hur de påverkar hälsa och …"
+  },
+  {
+   "point": "K:shared-meal",
+   "line": "F.4.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vi dukar: tallrik, glas, kniv och gaffel»: Normer och regler i elevernas vardag, till exempel i lekar och spel, och varför regler kan …"
+  },
+  {
+   "point": "K:food-allergies-keep-friends-safe",
+   "line": "F.5.4",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Matallergi: vi är rädda om varandra»: Kost, sömn och fysisk aktivitet och hur de påverkar hälsa och …"
+  },
+  {
+   "point": "K:food-allergies-keep-friends-safe",
+   "line": "F.4.5",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Matallergi: vi är rädda om varandra»: Livsfrågor med betydelse för eleven, till exempel kamratskap, rättvisa och …"
+  },
+  {
+   "point": "K:hygiene-habits",
+   "line": "F.5.4",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Så tvättar vi händerna»: Kost, sömn och fysisk aktivitet och hur de påverkar hälsa och …"
+  },
+  {
+   "point": "K:germs-spread-vaccines-help",
+   "line": "F.5.4",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Förkylning: hur smittar den?»: Kost, sömn och fysisk aktivitet och hur de påverkar hälsa och …"
+  },
+  {
+   "point": "K:tooth-brushing",
+   "line": "F.5.4",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Borsta tänderna morgon och kväll»: Kost, sömn och fysisk aktivitet och hur de påverkar hälsa och …"
+  },
+  {
+   "point": "K:sleep-play",
+   "line": "F.5.4",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Sova och leka så att kroppen orkar»: Kost, sömn och fysisk aktivitet och hur de påverkar hälsa och …"
+  },
+  {
+   "point": "K:weather-ready",
+   "line": "F.5.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Klä dig efter vädret»: Fysiska aktiviteter inomhus och utomhus under olika årstider och i olika …"
+  },
+  {
+   "point": "K:weather-ready",
+   "line": "F.4.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Klä dig efter vädret»: Olika sätt att utforska företeelser och samband i natur, teknik och samhälle, till exempel genom …"
+  },
+  {
+   "point": "K:light-helps-us-see",
+   "line": "F.4.8",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Ljust, skymning, mörkt: ljuset hjälper oss att se»: Kemiska och fysikaliska fenomen som är bekanta för eleverna, till exempel övergång från is till vatten, …"
+  },
+  {
+   "point": "K:flashlight-shadows",
+   "line": "F.4.8",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Skuggteater med ficklampa»: Kemiska och fysikaliska fenomen som är bekanta för eleverna, till exempel övergång från is till vatten, …"
+  },
+  {
+   "point": "K:flashlight-shadows",
+   "line": "F.4.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Skuggteater med ficklampa»: Olika sätt att utforska företeelser och samband i natur, teknik och samhälle, till exempel genom …"
+  },
+  {
+   "point": "K:sky-objects",
+   "line": "F.4.8",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Rymden: solen, jorden, månen och stjärnorna»: Kemiska och fysikaliska fenomen som är bekanta för eleverna, till exempel övergång från is till vatten, …"
+  },
+  {
+   "point": "K:moon-watch",
+   "line": "F.4.8",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Dagbok om månen: hur ser den ut i kväll?»: Kemiska och fysikaliska fenomen som är bekanta för eleverna, till exempel övergång från is till vatten, …"
+  },
+  {
+   "point": "K:moon-watch",
+   "line": "F.4.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Dagbok om månen: hur ser den ut i kväll?»: Olika sätt att utforska företeelser och samband i natur, teknik och samhälle, till exempel genom …"
+  },
+  {
+   "point": "K:scientist-tools",
+   "line": "F.4.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Forskarens verktyg: lupp, våg, linjal och mått»: Olika sätt att utforska företeelser och samband i natur, teknik och samhälle, till exempel genom …"
+  },
+  {
+   "point": "K:scientist-tools",
+   "line": "F.4.9",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Forskarens verktyg: lupp, våg, linjal och mått»: Några vanliga tekniska lösningar i elevernas vardag, hur de är uppbyggda, fungerar och skulle kunna …"
+  },
+  {
+   "point": "K:push-pull",
+   "line": "F.4.8",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Knuffa eller dra?»: Kemiska och fysikaliska fenomen som är bekanta för eleverna, till exempel övergång från is till vatten, …"
+  },
+  {
+   "point": "K:push-pull",
+   "line": "F.4.9",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Knuffa eller dra?»: Några vanliga tekniska lösningar i elevernas vardag, hur de är uppbyggda, fungerar och skulle kunna …"
+  },
+  {
+   "point": "K:slippery-or-rough",
+   "line": "F.4.8",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Halt eller strävt? Vi undersöker friktion»: Kemiska och fysikaliska fenomen som är bekanta för eleverna, till exempel övergång från is till vatten, …"
+  },
+  {
+   "point": "K:slippery-or-rough",
+   "line": "F.4.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Halt eller strävt? Vi undersöker friktion»: Olika sätt att utforska företeelser och samband i natur, teknik och samhälle, till exempel genom …"
+  },
+  {
+   "point": "K:magnets-push-and-pull",
+   "line": "F.4.8",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vad drar magneten till sig?»: Kemiska och fysikaliska fenomen som är bekanta för eleverna, till exempel övergång från is till vatten, …"
+  },
+  {
+   "point": "K:magnets-push-and-pull",
+   "line": "F.4.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vad drar magneten till sig?»: Olika sätt att utforska företeelser och samband i natur, teknik och samhälle, till exempel genom …"
+  },
+  {
+   "point": "K:sink-float",
+   "line": "F.4.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Flyter det eller sjunker det?»: Olika sätt att utforska företeelser och samband i natur, teknik och samhälle, till exempel genom …"
+  },
+  {
+   "point": "K:boat-compare",
+   "line": "F.4.10",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vilken båt bär mest?»: Byggande och konstruktion med hjälp av olika material, redskap och …"
+  },
+  {
+   "point": "K:boat-compare",
+   "line": "F.4.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vilken båt bär mest?»: Olika sätt att utforska företeelser och samband i natur, teknik och samhälle, till exempel genom …"
+  },
+  {
+   "point": "K:electricity-detectives",
+   "line": "F.4.9",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Eldetektiverna: vad behöver el?»: Några vanliga tekniska lösningar i elevernas vardag, hur de är uppbyggda, fungerar och skulle kunna …"
+  },
+  {
+   "point": "K:electricity-detectives",
+   "line": "F.4.11",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Eldetektiverna: vad behöver el?»: Hur människors olika val i vardagen kan bidra till en hållbar …"
+  },
+  {
+   "point": "K:repair-not-throw-away",
+   "line": "F.4.11",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Laga i stället för att slänga»: Hur människors olika val i vardagen kan bidra till en hållbar …"
+  },
+  {
+   "point": "K:repair-not-throw-away",
+   "line": "F.4.9",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Laga i stället för att slänga»: Några vanliga tekniska lösningar i elevernas vardag, hur de är uppbyggda, fungerar och skulle kunna …"
+  },
+  {
+   "point": "K:seed-journal",
+   "line": "F.4.7",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Min frödagbok»: Sortering och gruppering av växter och djur samt namn på några vanligt förekommande …"
+  },
+  {
+   "point": "K:seed-journal",
+   "line": "F.4.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Min frödagbok»: Olika sätt att utforska företeelser och samband i natur, teknik och samhälle, till exempel genom …"
+  },
+  {
+   "point": "K:garden-minibeasts",
+   "line": "F.4.7",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Småkryp på skolgården»: Sortering och gruppering av växter och djur samt namn på några vanligt förekommande …"
+  },
+  {
+   "point": "K:garden-minibeasts",
+   "line": "F.4.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Småkryp på skolgården»: Olika sätt att utforska företeelser och samband i natur, teknik och samhälle, till exempel genom …"
+  },
+  {
+   "point": "K:invent-a-game",
+   "line": "F.5.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vi hittar på en lek»: Initiera, organisera och delta i lekar av olika …"
+  },
+  {
+   "point": "K:invent-a-game",
+   "line": "F.4.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vi hittar på en lek»: Normer och regler i elevernas vardag, till exempel i lekar och spel, och varför regler kan …"
+  },
+  {
+   "point": "K:move-in-all-weathers",
+   "line": "F.5.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Rörelsekort: ute i sol, regn, blåst och snö»: Fysiska aktiviteter inomhus och utomhus under olika årstider och i olika …"
+  },
+  {
+   "point": "K:lost-in-the-forest",
+   "line": "F.5.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Om jag går vilse: stanna vid ett träd»: Säkerhet och hänsyn till miljö och andra människor vid vistelse i olika …"
+  },
+  {
+   "point": "K:safe-places-to-play",
+   "line": "F.5.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Här kan vi leka tryggt»: Säkerhet och hänsyn till miljö och andra människor vid vistelse i olika …"
+  },
+  {
+   "point": "K:safe-places-to-play",
+   "line": "F.4.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Här kan vi leka tryggt»: Normer och regler i elevernas vardag, till exempel i lekar och spel, och varför regler kan …"
+  },
+  {
+   "point": "K:caring-for-animals",
+   "line": "F.5.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Försiktig med djuren»: Säkerhet och hänsyn till miljö och andra människor vid vistelse i olika …"
+  },
+  {
+   "point": "K:caring-for-animals",
+   "line": "F.4.7",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Försiktig med djuren»: Sortering och gruppering av växter och djur samt namn på några vanligt förekommande …"
+  },
+  {
+   "point": "K:good-for-tomorrow",
+   "line": "F.4.11",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Bra för jorden i morgon»: Hur människors olika val i vardagen kan bidra till en hållbar …"
+  }
+ ],
+ "rulings": []
+}

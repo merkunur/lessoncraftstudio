@@ -1,0 +1,672 @@
+{
+ "$comment": "Förskoleklass, SO: lessons added to live units, new units, the plan order per grade and the new week counts of the live units (2026-12-21). See docs/daily-teaching-system/year/YEAR-ADAPT.sv.social.md. \"after\" names the lesson the new one follows (a null means first in the unit; an after that is itself new is added first). A lesson with \"needs\" waits for the page in the NEEDS table; one whose types have no Swedish page yet waits for the sibling. \"sessions\": 2 = two class sessions.",
+ "add": [
+  {
+   "unit": "sv-f-so-jag-du-och-vi",
+   "after": "K:me-and-a-friend",
+   "point": "K:making-a-new-friend",
+   "types": [
+    "K-807"
+   ],
+   "title": "Vill du vara med? Att få en ny kompis",
+   "line": "F.4.5 F.4.3",
+   "why": "F.4.5: Livsfrågor med betydelse för eleven, till exempel kamratskap, rättvisa och könsroller. Sidan: «Vad heter du?», «Får jag vara med?», «Vi kan väl leka tillsammans»."
+  },
+  {
+   "unit": "sv-f-so-jag-du-och-vi",
+   "after": "K:feelings#jag-du-och-vi",
+   "point": "K:calm-down",
+   "types": [
+    "K-708"
+   ],
+   "title": "När känslan blir stor",
+   "line": "F.4.5 F.4.3",
+   "why": "F.4.5: Livsfrågor med betydelse för eleven, till exempel kamratskap, rättvisa och könsroller. Sidan: andas lugnt, räkna till fem, sitta i soffan i läshörnan, en kram om man vill; «Kan du hjälpa mig?»."
+  },
+  {
+   "unit": "sv-f-so-jag-du-och-vi",
+   "after": "K:take-turns-share",
+   "point": "K:kind-words",
+   "types": [
+    "K-709"
+   ],
+   "title": "Snälla ord och snälla händer",
+   "line": "F.4.5 F.4.3",
+   "why": "F.4.5: Livsfrågor med betydelse för eleven, till exempel kamratskap, rättvisa och könsroller. Sidan: «Hur är det?», «Förlåt», «Vill du ha hjälp?»."
+  },
+  {
+   "unit": "sv-f-so-jag-du-och-vi",
+   "after": "K:class-rules",
+   "point": "K:solve-it-in-six-steps",
+   "types": [
+    "K-900"
+   ],
+   "title": "Vi löser ett bråk steg för steg",
+   "line": "F.4.3",
+   "why": "F.4.3: Demokratiska värderingar och principer, i sammanhang som är bekanta för eleverna. Hur gemensamma beslut kan fattas och hur konflikter kan hanteras … Sidan: två vill ha samma gunga; steg: stopp, säg, lyssna, hitta på två idéer, välj, pröva."
+  },
+  {
+   "unit": "sv-f-so-rattigheter-och-familj",
+   "after": "K:rights-of-every-child",
+   "point": "K:space-bubble",
+   "types": [
+    "K-710"
+   ],
+   "title": "Min kropp är min: fråga först",
+   "line": "F.4.4 F.4.5",
+   "why": "F.4.4: Barnets rättigheter i enlighet med konventionen om barnets rättigheter (barnkonventionen). Sidan: vinka, high five eller kram; «Stopp, min kropp!» gäller alltid och för alla."
+  },
+  {
+   "unit": "sv-f-so-rattigheter-och-familj",
+   "after": "K:family",
+   "point": "K:many-kinds-of-families",
+   "types": [
+    "K-714"
+   ],
+   "title": "Alla slags familjer",
+   "line": "F.4.5 F.4.6",
+   "why": "F.4.5: Livsfrågor med betydelse för eleven, till exempel kamratskap, rättvisa och könsroller. Sidan: två hem, en förälder, två mammor, två pappor, familjehem, mormor i samma hus, många syskon; ingen familj är vanligast på bladet."
+  },
+  {
+   "unit": "sv-f-so-rattigheter-och-familj",
+   "after": "K:many-kinds-of-families",
+   "point": "K:family-traditions",
+   "types": [
+    "K-978"
+   ],
+   "title": "Så gör vi hemma hos oss",
+   "line": "F.4.6 F.4.5",
+   "why": "F.4.6: Naturen och människors levnadsvillkor på hemorten och andra platser under olika tider, utifrån elevernas erfarenheter och intressen. Sidan: fredagsmys, söndagspromenad, pannkakor på torsdag, födelsedag på sängen, släkt i ett annat land i telefonen."
+  },
+  {
+   "unit": "sv-f-so-var-hemort",
+   "after": "K:community-helpers",
+   "point": "K:pretend-bakery",
+   "types": [
+    "K-888"
+   ],
+   "title": "Vi leker affär: bageriet",
+   "line": "F.4.6 F.5.1",
+   "why": "F.4.6: Naturen och människors levnadsvillkor på hemorten och andra platser under olika tider, utifrån elevernas erfarenheter och intressen. Sidan: bullar, kringla, limpa; kronor, en enkrona för varje prick."
+  },
+  {
+   "unit": "sv-f-so-var-hemort",
+   "after": "K:transport-flying",
+   "point": "K:town-and-country",
+   "types": [
+    "K-777"
+   ],
+   "title": "Stad eller landsbygd?",
+   "line": "F.4.6",
+   "why": "F.4.6: Naturen och människors levnadsvillkor på hemorten och andra platser under olika tider, utifrån elevernas erfarenheter och intressen. Sidan: spårvagn, höghus, ladugård, traktor, brygga; båda är bra att bo i."
+  },
+  {
+   "unit": "sv-f-so-var-hemort",
+   "after": "K:birds-eye-view",
+   "point": "K:places-on-the-school-map",
+   "types": [
+    "K-981"
+   ],
+   "title": "Vår skola uppifrån",
+   "line": "F.4.6 F.3.3",
+   "why": "F.4.6: Naturen och människors levnadsvillkor på hemorten och andra platser under olika tider, utifrån elevernas erfarenheter och intressen. Sidan: matsal, gymnastiksal, bibliotek, fritids, kapprum, skolgård; ingen Kita, ingen nurse's office."
+  },
+  {
+   "unit": "sv-f-so-var-hemort",
+   "after": "K:places-on-the-school-map",
+   "point": "K:neighborhood-map",
+   "types": [
+    "K-723"
+   ],
+   "title": "En karta över kvarteret",
+   "line": "F.4.6 F.3.3",
+   "why": "F.4.6: Naturen och människors levnadsvillkor på hemorten och andra platser under olika tider, utifrån elevernas erfarenheter och intressen. Sidan: skola, affär, lekplats, busshållplats, park; krokiga vägar, inget amerikanskt rutnät."
+  }
+ ],
+ "units": [
+  {
+   "id": "sv-f-so-hogtider-och-livsfragor",
+   "slug": "hogtider-och-livsfragor-forskoleklass",
+   "title": "Högtider och stora frågor",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Högtider och stora frågor: planering förskoleklass",
+   "metaDescription": "Högtider och livsfrågor i förskoleklass: familjernas fester, samtal om stora frågor, leksaker och kläder för alla och att hjälpa. 5 lektioner, 4 veckor.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:festivals-of-the-world",
+     "types": [
+      "K-965"
+     ],
+     "title": "Högtider i våra familjer",
+     "line": "F.4.6 F.4.5"
+    },
+    {
+     "point": "K:big-questions",
+     "types": [
+      "K-785"
+     ],
+     "title": "Stora frågor: vad tänker du?",
+     "line": "F.4.5"
+    },
+    {
+     "point": "K:many-answers-to-big-questions",
+     "types": [
+      "K-790"
+     ],
+     "title": "En fråga, många svar",
+     "line": "F.4.5"
+    },
+    {
+     "point": "K:things-for-everyone",
+     "needs": "sv-social-1",
+     "title": "Leksaker, färger och kläder är för alla",
+     "line": "F.4.5"
+    },
+    {
+     "point": "K:helping-others",
+     "types": [
+      "K-786"
+     ],
+     "title": "Att hjälpa: vem behöver vad?",
+     "line": "F.4.5 F.4.3"
+    }
+   ]
+  },
+  {
+   "id": "sv-f-so-trygg-ute-och-hemma",
+   "slug": "trygg-ute-och-hemma-forskoleklass",
+   "title": "Trygg ute, hemma och på nätet",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Trafik, 112 och trygghet: planering förskoleklass",
+   "metaDescription": "Trygghet i förskoleklass: trafikljus och övergångsställe, bilbälte och hjälm, larmnumret 112, min adress och vuxna jag litar på. 8 lektioner, 6 veckor.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "K:road-safety",
+     "id": "trafikljuset-rod-gul-gron",
+     "types": [
+      "K-373"
+     ],
+     "title": "Trafikljuset: röd, gul, grön",
+     "line": "F.4.2"
+    },
+    {
+     "point": "K:school-way-practice",
+     "types": [
+      "K-977"
+     ],
+     "title": "Vi övar på skolvägen",
+     "line": "F.4.2 F.4.6"
+    },
+    {
+     "point": "K:safety-gear",
+     "types": [
+      "K-803"
+     ],
+     "title": "Bälte, bilkudde och hjälm",
+     "line": "F.4.2"
+    },
+    {
+     "point": "K:emergency-112",
+     "types": [
+      "K-970"
+     ],
+     "title": "Vi ringer 112 när det är bråttom",
+     "line": "F.4.6 F.4.2"
+    },
+    {
+     "point": "K:my-home-address",
+     "types": [
+      "K-983"
+     ],
+     "title": "Min adress kan jag",
+     "line": "F.4.6"
+    },
+    {
+     "point": "K:trusted-adults",
+     "types": [
+      "K-707"
+     ],
+     "title": "Vuxna jag litar på",
+     "line": "F.4.4 F.4.5"
+    },
+    {
+     "point": "K:bullying-say-stop-help-tell",
+     "types": [
+      "K-808"
+     ],
+     "title": "Säg stopp, hjälp till, berätta",
+     "line": "F.4.3 F.4.5"
+    },
+    {
+     "point": "K:screen-feels-bad-get-help",
+     "types": [
+      "K-854"
+     ],
+     "title": "Något otäckt på skärmen? Visa en vuxen",
+     "line": "F.1.7 F.4.5"
+    }
+   ]
+  },
+  {
+   "id": "sv-f-so-nara-och-langt-borta",
+   "slug": "nara-och-langt-borta-forskoleklass",
+   "title": "Nära och långt borta",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Samernas dag, jordgloben och hemorten: förskoleklass",
+   "metaDescription": "Tema nära och långt borta i förskoleklass: samernas nationaldag, land och hav på jordgloben, varma och kalla platser och hemorten förr. 5 lektioner, 4 veckor.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:sami-national-day",
+     "needs": "sv-social-2",
+     "title": "6 februari: samernas nationaldag",
+     "line": "F.4.6 F.4.4"
+    },
+    {
+     "point": "K:land-and-water",
+     "types": [
+      "K-980"
+     ],
+     "title": "Land och hav på jordgloben",
+     "line": "F.4.6 F.4.1"
+    },
+    {
+     "point": "K:hot-cold-places",
+     "types": [
+      "K-724"
+     ],
+     "title": "Varma platser, kalla platser",
+     "line": "F.4.6"
+    },
+    {
+     "point": "K:food-from-around-the-world",
+     "types": [
+      "K-779"
+     ],
+     "title": "Sked, pinnar eller fingrar? Mat i våra familjer",
+     "line": "F.4.6 F.4.5"
+    },
+    {
+     "point": "K:our-place-long-ago",
+     "needs": "sv-social-3",
+     "title": "Vår ort när mormor var liten",
+     "line": "F.4.6 F.4.1"
+    }
+   ]
+  }
+ ],
+ "liveUnits": [
+  {
+   "unit": "sv-f-so-jag-du-och-vi",
+   "weeks": 6,
+   "weeksToday": 10,
+   "metaDescription": "Förskoleklass: lektionsplanering om vem jag är, känslor och kompisar, att turas om och dela och regler i leken. 8 lektioner med lärarkommentar och arbetsblad."
+  },
+  {
+   "unit": "sv-f-so-rattigheter-och-familj",
+   "weeks": 5,
+   "weeksToday": 10,
+   "metaDescription": "Förskoleklass: lektionsplanering om alla barns rättigheter, att rösta tillsammans, min familj och när mormor var liten. 7 lektioner med arbetsblad."
+  },
+  {
+   "unit": "sv-f-so-var-hemort",
+   "weeks": 6,
+   "weeksToday": 10,
+   "metaDescription": "Förskoleklass: lektionsplanering om yrken på hemorten, buss, båt och flyg, saker sedda uppifrån och behov och önskningar. 8 lektioner med arbetsblad."
+  }
+ ],
+ "plans": {
+  "K": [
+   "sv-f-so-jag-du-och-vi",
+   "sv-f-so-rattigheter-och-familj",
+   "sv-f-so-hogtider-och-livsfragor",
+   "sv-f-so-trygg-ute-och-hemma",
+   "sv-f-so-nara-och-langt-borta",
+   "sv-f-so-var-hemort"
+  ]
+ },
+ "crosswalk": [
+  {
+   "point": "K:making-a-new-friend",
+   "line": "F.4.5",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vill du vara med? Att få en ny kompis»: Livsfrågor med betydelse för eleven, till exempel kamratskap, rättvisa och …"
+  },
+  {
+   "point": "K:making-a-new-friend",
+   "line": "F.4.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vill du vara med? Att få en ny kompis»: Demokratiska värderingar och principer, i sammanhang som är bekanta för eleverna. Hur gemensamma beslut kan …"
+  },
+  {
+   "point": "K:calm-down",
+   "line": "F.4.5",
+   "rel": "teaches",
+   "main": true,
+   "why": "«När känslan blir stor»: Livsfrågor med betydelse för eleven, till exempel kamratskap, rättvisa och …"
+  },
+  {
+   "point": "K:calm-down",
+   "line": "F.4.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«När känslan blir stor»: Demokratiska värderingar och principer, i sammanhang som är bekanta för eleverna. Hur gemensamma beslut kan …"
+  },
+  {
+   "point": "K:kind-words",
+   "line": "F.4.5",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Snälla ord och snälla händer»: Livsfrågor med betydelse för eleven, till exempel kamratskap, rättvisa och …"
+  },
+  {
+   "point": "K:kind-words",
+   "line": "F.4.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Snälla ord och snälla händer»: Demokratiska värderingar och principer, i sammanhang som är bekanta för eleverna. Hur gemensamma beslut kan …"
+  },
+  {
+   "point": "K:solve-it-in-six-steps",
+   "line": "F.4.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vi löser ett bråk steg för steg»: Demokratiska värderingar och principer, i sammanhang som är bekanta för eleverna. Hur gemensamma beslut kan …"
+  },
+  {
+   "point": "K:space-bubble",
+   "line": "F.4.4",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Min kropp är min: fråga först»: Barnets rättigheter i enlighet med konventionen om barnets rättigheter …"
+  },
+  {
+   "point": "K:space-bubble",
+   "line": "F.4.5",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Min kropp är min: fråga först»: Livsfrågor med betydelse för eleven, till exempel kamratskap, rättvisa och …"
+  },
+  {
+   "point": "K:many-kinds-of-families",
+   "line": "F.4.5",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Alla slags familjer»: Livsfrågor med betydelse för eleven, till exempel kamratskap, rättvisa och …"
+  },
+  {
+   "point": "K:many-kinds-of-families",
+   "line": "F.4.6",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Alla slags familjer»: Naturen och människors levnadsvillkor på hemorten och andra platser under olika tider, utifrån elevernas …"
+  },
+  {
+   "point": "K:family-traditions",
+   "line": "F.4.6",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Så gör vi hemma hos oss»: Naturen och människors levnadsvillkor på hemorten och andra platser under olika tider, utifrån elevernas …"
+  },
+  {
+   "point": "K:family-traditions",
+   "line": "F.4.5",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Så gör vi hemma hos oss»: Livsfrågor med betydelse för eleven, till exempel kamratskap, rättvisa och …"
+  },
+  {
+   "point": "K:festivals-of-the-world",
+   "line": "F.4.6",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Högtider i våra familjer»: Naturen och människors levnadsvillkor på hemorten och andra platser under olika tider, utifrån elevernas …"
+  },
+  {
+   "point": "K:festivals-of-the-world",
+   "line": "F.4.5",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Högtider i våra familjer»: Livsfrågor med betydelse för eleven, till exempel kamratskap, rättvisa och …"
+  },
+  {
+   "point": "K:big-questions",
+   "line": "F.4.5",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Stora frågor: vad tänker du?»: Livsfrågor med betydelse för eleven, till exempel kamratskap, rättvisa och …"
+  },
+  {
+   "point": "K:many-answers-to-big-questions",
+   "line": "F.4.5",
+   "rel": "teaches",
+   "main": true,
+   "why": "«En fråga, många svar»: Livsfrågor med betydelse för eleven, till exempel kamratskap, rättvisa och …"
+  },
+  {
+   "point": "K:things-for-everyone",
+   "line": "F.4.5",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Leksaker, färger och kläder är för alla»: Livsfrågor med betydelse för eleven, till exempel kamratskap, rättvisa och …"
+  },
+  {
+   "point": "K:helping-others",
+   "line": "F.4.5",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Att hjälpa: vem behöver vad?»: Livsfrågor med betydelse för eleven, till exempel kamratskap, rättvisa och …"
+  },
+  {
+   "point": "K:helping-others",
+   "line": "F.4.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Att hjälpa: vem behöver vad?»: Demokratiska värderingar och principer, i sammanhang som är bekanta för eleverna. Hur gemensamma beslut kan …"
+  },
+  {
+   "point": "K:school-way-practice",
+   "line": "F.4.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vi övar på skolvägen»: Normer och regler i elevernas vardag, till exempel i lekar och spel, och varför regler kan …"
+  },
+  {
+   "point": "K:school-way-practice",
+   "line": "F.4.6",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vi övar på skolvägen»: Naturen och människors levnadsvillkor på hemorten och andra platser under olika tider, utifrån elevernas …"
+  },
+  {
+   "point": "K:safety-gear",
+   "line": "F.4.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Bälte, bilkudde och hjälm»: Normer och regler i elevernas vardag, till exempel i lekar och spel, och varför regler kan …"
+  },
+  {
+   "point": "K:emergency-112",
+   "line": "F.4.6",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vi ringer 112 när det är bråttom»: Naturen och människors levnadsvillkor på hemorten och andra platser under olika tider, utifrån elevernas …"
+  },
+  {
+   "point": "K:emergency-112",
+   "line": "F.4.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vi ringer 112 när det är bråttom»: Normer och regler i elevernas vardag, till exempel i lekar och spel, och varför regler kan …"
+  },
+  {
+   "point": "K:my-home-address",
+   "line": "F.4.6",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Min adress kan jag»: Naturen och människors levnadsvillkor på hemorten och andra platser under olika tider, utifrån elevernas …"
+  },
+  {
+   "point": "K:trusted-adults",
+   "line": "F.4.4",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vuxna jag litar på»: Barnets rättigheter i enlighet med konventionen om barnets rättigheter …"
+  },
+  {
+   "point": "K:trusted-adults",
+   "line": "F.4.5",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vuxna jag litar på»: Livsfrågor med betydelse för eleven, till exempel kamratskap, rättvisa och …"
+  },
+  {
+   "point": "K:bullying-say-stop-help-tell",
+   "line": "F.4.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Säg stopp, hjälp till, berätta»: Demokratiska värderingar och principer, i sammanhang som är bekanta för eleverna. Hur gemensamma beslut kan …"
+  },
+  {
+   "point": "K:bullying-say-stop-help-tell",
+   "line": "F.4.5",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Säg stopp, hjälp till, berätta»: Livsfrågor med betydelse för eleven, till exempel kamratskap, rättvisa och …"
+  },
+  {
+   "point": "K:screen-feels-bad-get-help",
+   "line": "F.1.7",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Något otäckt på skärmen? Visa en vuxen»: Säker och ansvarsfull kommunikation, även i digitala …"
+  },
+  {
+   "point": "K:screen-feels-bad-get-help",
+   "line": "F.4.5",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Något otäckt på skärmen? Visa en vuxen»: Livsfrågor med betydelse för eleven, till exempel kamratskap, rättvisa och …"
+  },
+  {
+   "point": "K:sami-national-day",
+   "line": "F.4.6",
+   "rel": "teaches",
+   "main": true,
+   "why": "«6 februari: samernas nationaldag»: Naturen och människors levnadsvillkor på hemorten och andra platser under olika tider, utifrån elevernas …"
+  },
+  {
+   "point": "K:sami-national-day",
+   "line": "F.4.4",
+   "rel": "teaches",
+   "main": false,
+   "why": "«6 februari: samernas nationaldag»: Barnets rättigheter i enlighet med konventionen om barnets rättigheter …"
+  },
+  {
+   "point": "K:land-and-water",
+   "line": "F.4.6",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Land och hav på jordgloben»: Naturen och människors levnadsvillkor på hemorten och andra platser under olika tider, utifrån elevernas …"
+  },
+  {
+   "point": "K:land-and-water",
+   "line": "F.4.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Land och hav på jordgloben»: Olika sätt att utforska företeelser och samband i natur, teknik och samhälle, till exempel genom …"
+  },
+  {
+   "point": "K:hot-cold-places",
+   "line": "F.4.6",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Varma platser, kalla platser»: Naturen och människors levnadsvillkor på hemorten och andra platser under olika tider, utifrån elevernas …"
+  },
+  {
+   "point": "K:food-from-around-the-world",
+   "line": "F.4.6",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Sked, pinnar eller fingrar? Mat i våra familjer»: Naturen och människors levnadsvillkor på hemorten och andra platser under olika tider, utifrån elevernas …"
+  },
+  {
+   "point": "K:food-from-around-the-world",
+   "line": "F.4.5",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Sked, pinnar eller fingrar? Mat i våra familjer»: Livsfrågor med betydelse för eleven, till exempel kamratskap, rättvisa och …"
+  },
+  {
+   "point": "K:our-place-long-ago",
+   "line": "F.4.6",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vår ort när mormor var liten»: Naturen och människors levnadsvillkor på hemorten och andra platser under olika tider, utifrån elevernas …"
+  },
+  {
+   "point": "K:our-place-long-ago",
+   "line": "F.4.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vår ort när mormor var liten»: Olika sätt att utforska företeelser och samband i natur, teknik och samhälle, till exempel genom …"
+  },
+  {
+   "point": "K:pretend-bakery",
+   "line": "F.4.6",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vi leker affär: bageriet»: Naturen och människors levnadsvillkor på hemorten och andra platser under olika tider, utifrån elevernas …"
+  },
+  {
+   "point": "K:pretend-bakery",
+   "line": "F.5.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vi leker affär: bageriet»: Initiera, organisera och delta i lekar av olika …"
+  },
+  {
+   "point": "K:town-and-country",
+   "line": "F.4.6",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Stad eller landsbygd?»: Naturen och människors levnadsvillkor på hemorten och andra platser under olika tider, utifrån elevernas …"
+  },
+  {
+   "point": "K:places-on-the-school-map",
+   "line": "F.4.6",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vår skola uppifrån»: Naturen och människors levnadsvillkor på hemorten och andra platser under olika tider, utifrån elevernas …"
+  },
+  {
+   "point": "K:places-on-the-school-map",
+   "line": "F.3.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vår skola uppifrån»: Matematiska begrepp och olika uttrycksformer för att utforska och beskriva rum, läge, form, riktning, …"
+  },
+  {
+   "point": "K:neighborhood-map",
+   "line": "F.4.6",
+   "rel": "teaches",
+   "main": true,
+   "why": "«En karta över kvarteret»: Naturen och människors levnadsvillkor på hemorten och andra platser under olika tider, utifrån elevernas …"
+  },
+  {
+   "point": "K:neighborhood-map",
+   "line": "F.3.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«En karta över kvarteret»: Matematiska begrepp och olika uttrycksformer för att utforska och beskriva rum, läge, form, riktning, …"
+  }
+ ],
+ "rulings": []
+}

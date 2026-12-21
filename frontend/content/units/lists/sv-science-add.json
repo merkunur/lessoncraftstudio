@@ -1,0 +1,2276 @@
+{
+ "$comment": "Årskurs 1-3, NO och teknik: lessons added to live units, new units, the plan order per grade and the new week counts of the live units (2026-12-21). See docs/daily-teaching-system/year/YEAR-ADAPT.sv.science.md. \"after\" names the lesson the new one follows (a null means first in the unit; an after that is itself new is added first). A lesson with \"needs\" waits for the page in the NEEDS table; one whose types have no Swedish page yet waits for the sibling. \"sessions\": 2 = two class sessions.",
+ "add": [
+  {
+   "unit": "sv-1-no-hosten-i-naturen",
+   "after": null,
+   "point": "1:same-spot-four-seasons",
+   "needs": "sv-science-7",
+   "title": "Vår ruta i naturen: samma plats fyra gånger",
+   "line": "NO.1-3.1.1 NO.1-3.5.1",
+   "sessions": 2,
+   "why": "NO.1-3.1.1: Årstidsväxlingar i naturen. Några djurs och växters livscykler och anpassningar till olika livsmiljöer och årstider."
+  },
+  {
+   "unit": "sv-1-no-hosten-i-naturen",
+   "after": "1:tree-parts",
+   "point": "1:conifers",
+   "types": [
+    "G1-951"
+   ],
+   "title": "Gran, tall och en",
+   "line": "NO.1-3.1.2",
+   "why": "NO.1-3.1.2: Djur, växter och svampar i närmiljön, hur de kan grupperas samt namn på några vanligt förekommande arter. Sidan: en i stället för den tyska silvergranen; barr och kottar, enens blå bär är kottar men kallas enbär."
+  },
+  {
+   "unit": "sv-1-no-hosten-i-naturen",
+   "after": "K:seasons#djuren-pa-vintern",
+   "point": "1:migrating-birds",
+   "types": [
+    "G1-952"
+   ],
+   "title": "Flyttfåglar och stannfåglar",
+   "line": "NO.1-3.1.1 NO.1-3.1.2",
+   "why": "NO.1-3.1.1: Årstidsväxlingar i naturen. Några djurs och växters livscykler och anpassningar till olika livsmiljöer och årstider. Sidan: flyttar: ladusvala, tofsvipa, trana, sädesärla; stannar: talgoxe, skata, gråsparv, domherre."
+  },
+  {
+   "unit": "sv-1-no-kroppen-och-sinnena",
+   "after": "1:five-senses",
+   "point": "1:five-senses",
+   "id": "ute-med-sinnena-jag-hor",
+   "types": [
+    "G1-361",
+    "G1-360"
+   ],
+   "title": "Ute med sinnena: jag hör, jag ser, jag känner",
+   "line": "NO.1-3.2.2 NO.1-3.5.1",
+   "why": "NO.1-3.2.2: Människans upplevelser av ljus, ljud, värme, smak och doft med hjälp av olika sinnen."
+  },
+  {
+   "unit": "sv-1-no-kroppen-och-sinnena",
+   "after": "1:healthy-habits",
+   "point": "1:healthy-habits",
+   "id": "min-vecka-med-goda-vanor",
+   "types": [
+    "G1-405"
+   ],
+   "title": "Min vecka med goda vanor",
+   "line": "NO.1-3.2.3",
+   "why": "NO.1-3.2.3: Betydelsen av kost, sömn, hygien, motion och sociala relationer för att må bra."
+  },
+  {
+   "unit": "sv-1-no-kroppen-och-sinnena",
+   "after": "1:healthy-habits#min-vecka-med-goda-vanor",
+   "point": "1:food-groups",
+   "types": [
+    "G1-207"
+   ],
+   "title": "Vi sorterar maten i grupper",
+   "line": "NO.1-3.2.3",
+   "why": "NO.1-3.2.3: Betydelsen av kost, sömn, hygien, motion och sociala relationer för att må bra."
+  },
+  {
+   "unit": "sv-1-no-is-sno-och-vatten",
+   "after": "2:ice-melt-fastest",
+   "point": "1:weather",
+   "types": [
+    "G1-362",
+    "G1-363"
+   ],
+   "title": "Vädret i dag och i veckan",
+   "line": "NO.1-3.1.1 NO.1-3.5.1",
+   "why": "NO.1-3.1.1: Årstidsväxlingar i naturen. Några djurs och växters livscykler och anpassningar till olika livsmiljöer och årstider."
+  },
+  {
+   "unit": "sv-1-no-is-sno-och-vatten",
+   "after": "1:animal-tracks",
+   "point": "1:winter-birds",
+   "types": [
+    "G1-957"
+   ],
+   "title": "Fåglar vid fågelbordet",
+   "line": "NO.1-3.1.2 NO.1-3.5.1",
+   "sessions": 2,
+   "why": "NO.1-3.1.2: Djur, växter och svampar i närmiljön, hur de kan grupperas samt namn på några vanligt förekommande arter. Sidan: talgoxe, blåmes, domherre, koltrast, gråsparv, nötväcka; räkna under tio minuter, som i vinterfågelräkningen sista helgen i januari; solrosfrön och havre, inget salt eller mögligt bröd."
+  },
+  {
+   "unit": "sv-1-no-is-sno-och-vatten",
+   "after": "1:sink-float",
+   "point": "1:design-a-raft",
+   "types": [
+    "G1-642"
+   ],
+   "title": "Vi bygger en flotte",
+   "line": "NO.1-3.4.1 TK.1-3.3.2 TK.1-3.3.4",
+   "sessions": 2,
+   "why": "NO.1-3.4.1: Hur material kan sorteras efter några egenskaper, till exempel utseende, om de är magnetiska och om de flyter eller sjunker i vatten. Hur … Sidan: pinnar, kork, mjölkkartong, snöre; delarnas namn på ritningen."
+  },
+  {
+   "unit": "sv-1-no-teknik-i-vardagen",
+   "after": "K:what-things-are-for#uppfinn-battre",
+   "point": "1:sort-by-property",
+   "types": [
+    "G1-898"
+   ],
+   "title": "Samma form, samma färg: vi sorterar efter egenskap",
+   "line": "NO.1-3.4.1",
+   "why": "NO.1-3.4.1: Hur material kan sorteras efter några egenskaper, till exempel utseende, om de är magnetiska och om de flyter eller sjunker i vatten. Hur …"
+  },
+  {
+   "unit": "sv-1-no-teknik-i-vardagen",
+   "after": "1:materials-recycling",
+   "point": "1:deposit-return",
+   "needs": "sv-science-8",
+   "title": "Panta! Burkens och flaskans resa",
+   "line": "NO.1-3.4.1 SO.1-3.3.1",
+   "why": "NO.1-3.4.1: Hur material kan sorteras efter några egenskaper, till exempel utseende, om de är magnetiska och om de flyter eller sjunker i vatten. Hur …"
+  },
+  {
+   "unit": "sv-1-no-teknik-i-vardagen",
+   "after": "3:inventions",
+   "point": "1:hinge-lock-zipper",
+   "needs": "sv-science-9",
+   "title": "Hur öppnas den? Gångjärn, lås och dragkedja",
+   "line": "TK.1-3.2.1 TK.1-3.3.1",
+   "why": "TK.1-3.2.1: Hur några föremål i elevernas vardag används och fungerar. Enkla mekanismer, till exempel i verktyg och leksaker av olika slag. Begrepp som …"
+  },
+  {
+   "unit": "sv-1-no-varen-i-naturen",
+   "after": "1:plant-parts",
+   "point": "1:sow-and-plant",
+   "types": [
+    "G1-955"
+   ],
+   "title": "Så och plantera: rädisor och ringblommor",
+   "line": "NO.1-3.1.1 NO.1-3.5.1",
+   "sessions": 2,
+   "why": "NO.1-3.1.1: Årstidsväxlingar i naturen. Några djurs och växters livscykler och anpassningar till olika livsmiljöer och årstider. Sidan: spade, kratta, vattenkanna, planteringspinne; pallkrage eller kruka; i norra Sverige sår man i juni."
+  },
+  {
+   "unit": "sv-1-no-varen-i-naturen",
+   "after": "1:life-cycles",
+   "point": "1:life-cycles",
+   "id": "fran-romklump-till-groda",
+   "types": [
+    "G1-389",
+    "G1-390"
+   ],
+   "title": "Från romklump till groda",
+   "line": "NO.1-3.1.1",
+   "why": "NO.1-3.1.1: Årstidsväxlingar i naturen. Några djurs och växters livscykler och anpassningar till olika livsmiljöer och årstider. Sidan: alla grodor är fridlysta: titta vid dammen och låt dem vara; läraren läser artskyddsreglerna innan något romkorn tas in i klassrummet."
+  },
+  {
+   "unit": "sv-1-no-varen-i-naturen",
+   "after": "1:life-cycles#fran-romklump-till-groda",
+   "point": "1:life-cycles",
+   "id": "fran-agg-till-hona",
+   "types": [
+    "G1-203"
+   ],
+   "title": "Från ägg till höna",
+   "line": "NO.1-3.1.1",
+   "why": "NO.1-3.1.1: Årstidsväxlingar i naturen. Några djurs och växters livscykler och anpassningar till olika livsmiljöer och årstider."
+  },
+  {
+   "unit": "sv-2-no-skogen",
+   "after": "1:animal-classes-coverings",
+   "point": "2:habitats-adaptations",
+   "id": "anpassad-till-sin-plats-fotter",
+   "types": [
+    "G2-380",
+    "G2-381"
+   ],
+   "title": "Anpassad till sin plats: fötter, päls och näbb",
+   "line": "NO.1-3.1.1",
+   "why": "NO.1-3.1.1: Årstidsväxlingar i naturen. Några djurs och växters livscykler och anpassningar till olika livsmiljöer och årstider."
+  },
+  {
+   "unit": "sv-2-no-skogen",
+   "after": "2:habitats-adaptations#anpassad-till-sin-plats-fotter",
+   "point": "2:forest-berries",
+   "needs": "sv-science-16",
+   "title": "Skogens bär: blåbär, lingon, hjortron – och de vi låter vara",
+   "line": "NO.1-3.1.2 NO.1-3.5.1",
+   "why": "NO.1-3.1.2: Djur, växter och svampar i närmiljön, hur de kan grupperas samt namn på några vanligt förekommande arter."
+  },
+  {
+   "unit": "sv-2-no-skogen",
+   "after": "2:forest-species-hunt",
+   "point": "2:animal-signs-in-the-forest",
+   "needs": "sv-science-17",
+   "title": "Vem har varit här? Gnagda kottar och andra spår",
+   "line": "NO.1-3.1.2 NO.1-3.5.1",
+   "sessions": 2,
+   "why": "NO.1-3.1.2: Djur, växter och svampar i närmiljön, hur de kan grupperas samt namn på några vanligt förekommande arter."
+  },
+  {
+   "unit": "sv-2-no-vatten-och-luft",
+   "after": "3:changes-of-state#vattnet-byter-form",
+   "point": "2:melt-freeze-back",
+   "types": [
+    "G2-596"
+   ],
+   "title": "Smälta och stelna igen",
+   "line": "NO.1-3.4.3 NO.1-3.5.1",
+   "why": "NO.1-3.4.3: Vattnets olika former: fast, flytande och gas. Avdunstning, kokning, kondensering, smältning och stelning. Sidan: smör, is, choklad, stearin; en vuxen värmer."
+  },
+  {
+   "unit": "sv-2-no-vatten-och-luft",
+   "after": "2:evaporation-diary",
+   "point": "2:thermometer-celsius",
+   "types": [
+    "G2-902"
+   ],
+   "title": "Läs av termometern: plusgrader och minusgrader",
+   "line": "NO.1-3.5.1 NO.1-3.4.3",
+   "why": "NO.1-3.5.1: Enkla fältstudier, observationer och experiment. Utförande och dokumentation av undersökningarna med ord, bilder och digitala verktyg. Sidan: minusgrader från början: −12 °C, 0 °C, 18 °C; Celsius var svensk, en mening till läraren."
+  },
+  {
+   "unit": "sv-2-no-ljus-och-ljud",
+   "after": "1:light-through-materials",
+   "point": "1:mirrors-bounce-light",
+   "types": [
+    "G1-631"
+   ],
+   "title": "Spegeln studsar ljuset",
+   "line": "NO.1-3.2.2 NO.1-3.5.1",
+   "why": "NO.1-3.2.2: Människans upplevelser av ljus, ljud, värme, smak och doft med hjälp av olika sinnen."
+  },
+  {
+   "unit": "sv-2-no-ljus-och-ljud",
+   "after": "1:vibrations-make-sound",
+   "point": "1:cup-telephone",
+   "types": [
+    "G1-628"
+   ],
+   "title": "Burktelefonen: hör du mig?",
+   "line": "NO.1-3.2.2 TK.1-3.3.2 TK.1-3.3.4",
+   "sessions": 2,
+   "why": "NO.1-3.2.2: Människans upplevelser av ljus, ljud, värme, smak och doft med hjälp av olika sinnen. Sidan: pappmugg och snöre, sträckt eller slakt; längden i meter."
+  },
+  {
+   "unit": "sv-2-no-ljus-och-ljud",
+   "after": "1:cup-telephone",
+   "point": "2:quiet-loud-sounds",
+   "types": [
+    "G2-859"
+   ],
+   "title": "Tysta och starka ljud",
+   "line": "NO.1-3.2.2",
+   "why": "NO.1-3.2.2: Människans upplevelser av ljus, ljud, värme, smak och doft med hjälp av olika sinnen. Sidan: viskning, fågelsång, hårtork, borrmaskin; öronen behöver vila."
+  },
+  {
+   "unit": "sv-2-no-ljus-och-ljud",
+   "after": "2:quiet-loud-sounds",
+   "point": "1:sounds-from-moving-air",
+   "types": [
+    "G1-161"
+   ],
+   "title": "Ljud av luft: blåsa, vissla, tuta",
+   "line": "NO.1-3.2.2 TK.1-3.3.2",
+   "why": "NO.1-3.2.2: Människans upplevelser av ljus, ljud, värme, smak och doft med hjälp av olika sinnen. Sidan: flaska med vatten, sugrör, grässtrå, blockflöjt."
+  },
+  {
+   "unit": "sv-2-no-magneter-och-mekanismer",
+   "after": "2:simple-machines",
+   "point": "2:moving-picture-card",
+   "needs": "sv-science-20",
+   "title": "En bild som rör sig: hävarm och påsnit",
+   "line": "TK.1-3.3.2 TK.1-3.2.1 TK.1-3.3.4",
+   "sessions": 2,
+   "why": "TK.1-3.3.2: Egna konstruktioner där man använder enkla mekanismer."
+  },
+  {
+   "unit": "sv-2-no-magneter-och-mekanismer",
+   "after": "2:rolling-vehicles",
+   "point": "2:dance-program",
+   "needs": "sv-science-21",
+   "title": "Dansprogrammet: upprepa och felsök",
+   "line": "TK.1-3.3.3 IDH.1-3.1.3",
+   "why": "TK.1-3.3.3: Styrning av föremål med programmering."
+  },
+  {
+   "unit": "sv-2-no-smadjur-och-blommor",
+   "after": null,
+   "point": "2:plants-light-water",
+   "types": [
+    "G2-903"
+   ],
+   "title": "Krasseförsöket: behöver växter ljus och vatten?",
+   "line": "NO.1-3.1.1 NO.1-3.5.1",
+   "sessions": 2,
+   "why": "NO.1-3.1.1: Årstidsväxlingar i naturen. Några djurs och växters livscykler och anpassningar till olika livsmiljöer och årstider."
+  },
+  {
+   "unit": "sv-2-no-smadjur-och-blommor",
+   "after": "2:plants-light-water",
+   "point": "2:plant-parts",
+   "id": "rot-stjalk-blad-och-blomma",
+   "types": [
+    "G2-364"
+   ],
+   "title": "Rot, stjälk, blad och blomma: växtens delar och deras jobb",
+   "line": "NO.1-3.1.1 NO.1-3.1.2",
+   "why": "NO.1-3.1.1: Årstidsväxlingar i naturen. Några djurs och växters livscykler och anpassningar till olika livsmiljöer och årstider."
+  },
+  {
+   "unit": "sv-2-no-smadjur-och-blommor",
+   "after": "2:small-animals-in-the-grass",
+   "point": "2:meadow-plants",
+   "types": [
+    "G2-696"
+   ],
+   "title": "Ängens blommor",
+   "line": "NO.1-3.1.2 NO.1-3.5.1",
+   "why": "NO.1-3.1.2: Djur, växter och svampar i närmiljön, hur de kan grupperas samt namn på några vanligt förekommande arter. Sidan: smörblomma, rödklöver, prästkrage, blåklocka, midsommarblomster, maskros; fridlysta blommor plockas inte: gullviva är fridlyst i delar av landet."
+  },
+  {
+   "unit": "sv-2-no-smadjur-och-blommor",
+   "after": "2:seeds-on-the-move",
+   "point": "2:what-rots",
+   "needs": "sv-science-23",
+   "title": "Vad förmultnar? Vi gräver ner och gräver upp",
+   "line": "NO.1-3.1.3 NO.1-3.4.1 NO.1-3.5.1",
+   "sessions": 2,
+   "why": "NO.1-3.1.3: Enkla näringskedjor som beskriver samband mellan organismer i ekosystem."
+  },
+  {
+   "unit": "sv-3-no-kroppens-organ",
+   "after": "3:measure-pulse",
+   "point": "3:lungs-and-breathing",
+   "needs": "sv-science-29",
+   "title": "Lungorna: vad händer när vi andas?",
+   "line": "NO.1-3.2.1 NO.1-3.5.1",
+   "why": "NO.1-3.2.1: Några av människans organ, deras namn och översiktliga funktion."
+  },
+  {
+   "unit": "sv-3-no-kroppens-organ",
+   "after": "3:way-of-the-food",
+   "point": "3:sleep-screens-play",
+   "types": [
+    "G3-604"
+   ],
+   "title": "Sömn, skärm och rörelse: ett dygn i färg",
+   "line": "NO.1-3.2.3 IDH.1-3.3.2",
+   "why": "NO.1-3.2.3: Betydelsen av kost, sömn, hygien, motion och sociala relationer för att må bra. Sidan: nio till elva timmars sömn och en timmes rörelse om dagen är råden för åldern; ingen visar sitt dygn för klassen."
+  },
+  {
+   "unit": "sv-3-no-kroppens-organ",
+   "after": "2:healthy-habits-why",
+   "point": "3:first-aid-small-injuries",
+   "types": [
+    "G3-887"
+   ],
+   "title": "Första hjälpen vid små skador",
+   "line": "NO.1-3.2.3 IDH.1-3.3.3",
+   "why": "NO.1-3.2.3: Betydelsen av kost, sömn, hygien, motion och sociala relationer för att må bra. Sidan: skrubbsår, näsblod (luta huvudet framåt), getingstick, brännskada: skölj med svalt eller ljummet vatten; råden kontrolleras på 1177."
+  },
+  {
+   "unit": "sv-3-no-kraft-och-rorelse",
+   "after": "3:balance-devices",
+   "point": "3:balanced-forces",
+   "types": [
+    "G3-581"
+   ],
+   "title": "Dragkamp: när krafterna är lika stora",
+   "line": "NO.1-3.3.1",
+   "why": "NO.1-3.3.1: Tyngdkraft, tyngdpunkt, jämvikt, balans och friktion som kan upplevas och observeras vid lek och rörelse."
+  },
+  {
+   "unit": "sv-3-no-kraft-och-rorelse",
+   "after": "3:friction",
+   "point": "3:predict-the-swing",
+   "types": [
+    "G3-582"
+   ],
+   "title": "Gungan: hur ofta svänger den?",
+   "line": "NO.1-3.3.1 NO.1-3.5.1",
+   "sessions": 2,
+   "why": "NO.1-3.3.1: Tyngdkraft, tyngdpunkt, jämvikt, balans och friktion som kan upplevas och observeras vid lek och rörelse. Sidan: snören 20, 40 och 60 centimeter i stället för tum."
+  },
+  {
+   "unit": "sv-3-no-rymden",
+   "after": "2:day-and-night",
+   "point": "2:polar-night-midnight-sun",
+   "needs": "sv-science-32",
+   "title": "Midnattssol i Kiruna, korta dagar i Malmö",
+   "line": "NO.1-3.1.1 NO.1-3.3.2",
+   "why": "NO.1-3.1.1: Årstidsväxlingar i naturen. Några djurs och växters livscykler och anpassningar till olika livsmiljöer och årstider."
+  },
+  {
+   "unit": "sv-3-no-rymden",
+   "after": "2:moon-phases",
+   "point": "3:models-sun-earth-moon",
+   "types": [
+    "G3-916"
+   ],
+   "title": "Vad går runt vad? Modell av solen, jorden och månen",
+   "line": "NO.1-3.3.2",
+   "why": "NO.1-3.3.2: Solsystemets himlakroppar och deras rörelser. Människan i rymden. Sidan: ett år, ett dygn, ungefär en månad."
+  },
+  {
+   "unit": "sv-3-no-programmering-och-teknik",
+   "after": "3:controlled-by-a-program",
+   "point": "3:input-processing-output",
+   "types": [
+    "G3-209"
+   ],
+   "title": "In, bearbeta, ut: pantautomaten",
+   "line": "TK.1-3.2.2 TK.1-3.1.1",
+   "why": "TK.1-3.2.2: Vad datorer används till och deras delar för inmatning, utmatning och lagring av information. Föremål i elevernas vardag som styrs med hjälp av … Sidan: den svenska pantautomaten i stället för dryckesautomaten; flaska och burk in, kvitto ut; pant 2 och 3 kronor sedan 1 september 2025."
+  },
+  {
+   "unit": "sv-3-no-programmering-och-teknik",
+   "after": "3:program-a-traffic-light",
+   "point": "3:electric-circuit",
+   "types": [
+    "G3-723"
+   ],
+   "title": "En sluten krets: när lyser lampan?",
+   "line": "TK.1-3.2.1 NO.1-3.4.1",
+   "why": "TK.1-3.2.1: Hur några föremål i elevernas vardag används och fungerar. Enkla mekanismer, till exempel i verktyg och leksaker av olika slag. Begrepp som … Sidan: batteri, sladd, glödlampa; ledare och isolator."
+  },
+  {
+   "unit": "sv-3-no-sjon-och-havet",
+   "after": "3:life-in-a-lake",
+   "point": "3:animals-in-water",
+   "types": [
+    "G3-412"
+   ],
+   "title": "Gädda, groda, trollslända: andas under vattnet",
+   "line": "NO.1-3.1.1 NO.1-3.1.2",
+   "why": "NO.1-3.1.1: Årstidsväxlingar i naturen. Några djurs och växters livscykler och anpassningar till olika livsmiljöer och årstider. Sidan: gädda och abborre, vanlig groda, trollslända; gälar, lungor, snorkel."
+  },
+  {
+   "unit": "sv-3-no-sjon-och-havet",
+   "after": "3:flower-parts",
+   "point": "3:linnaeus",
+   "needs": "sv-science-34",
+   "title": "Carl von Linné gav växter och djur namn",
+   "line": "NO.1-3.5.2 NO.1-3.1.2",
+   "why": "NO.1-3.5.2: Några berättelser om hur naturvetenskaplig kunskap vuxit fram."
+  }
+ ],
+ "units": [
+  {
+   "id": "sv-1-no-ljus-skugga-och-himmel",
+   "slug": "ljus-skugga-och-himmel-ak-1",
+   "title": "Ljus, skugga och himmel",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Ljus, skugga och månen: lektionsplanering NO åk 1",
+   "metaDescription": "NO åk 1 när dagarna är som kortast: eleverna mäter dagens längd, ritar himlen, följer månen och jämför solen, jorden och månen. 6 lektioner på 4 veckor.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:see-with-light",
+     "types": [
+      "G1-629"
+     ],
+     "title": "Titthålet: kan man se i mörker?",
+     "line": "NO.1-3.2.2 NO.1-3.5.1"
+    },
+    {
+     "point": "1:day-night-sky",
+     "types": [
+      "G1-636"
+     ],
+     "title": "Himlen på dagen och på natten",
+     "line": "NO.1-3.3.2"
+    },
+    {
+     "point": "1:daylight-hours",
+     "types": [
+      "G1-637"
+     ],
+     "title": "Hur lång är dagen?",
+     "line": "NO.1-3.1.1 NO.1-3.5.1"
+    },
+    {
+     "point": "1:moon-journal",
+     "types": [
+      "G1-635"
+     ],
+     "title": "Min dagbok om månen",
+     "line": "NO.1-3.3.2 NO.1-3.5.1"
+    },
+    {
+     "point": "1:sun-earth-moon",
+     "types": [
+      "G1-378"
+     ],
+     "title": "Solen, jorden och månen",
+     "line": "NO.1-3.3.2"
+    },
+    {
+     "point": "1:sun-earth-moon",
+     "id": "manen-vaxer-och-avtar",
+     "types": [
+      "G1-391"
+     ],
+     "title": "Månen växer och avtar",
+     "line": "NO.1-3.3.2"
+    }
+   ]
+  },
+  {
+   "id": "sv-1-no-djuren-hos-oss",
+   "slug": "husdjur-och-djur-pa-garden-ak-1",
+   "title": "Husdjur och djur på gården",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Husdjur och bondgårdens djur: lektionsplanering NO åk 1",
+   "metaDescription": "NO åk 1 om djuren nära oss: vad hunden och katten visar, att sköta ett husdjur, gårdens djurfamiljer och vad djuren ger oss. 5 lektioner på 4 veckor.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:dog-cat-body-language",
+     "types": [
+      "G1-768"
+     ],
+     "title": "Vad visar hunden och katten?",
+     "line": "NO.1-3.1.2"
+    },
+    {
+     "point": "1:pet-care",
+     "types": [
+      "G1-761"
+     ],
+     "title": "Så sköter vi ett husdjur",
+     "line": "NO.1-3.1.2"
+    },
+    {
+     "point": "1:farm-animal-families",
+     "needs": "sv-science-10",
+     "title": "Tupp, höna och kyckling: djurfamiljer på gården",
+     "line": "NO.1-3.1.2"
+    },
+    {
+     "point": "1:animal-products",
+     "types": [
+      "G1-751"
+     ],
+     "title": "Vad får vi från djuren?",
+     "line": "NO.1-3.1.2 SO.1-3.3.1"
+    },
+    {
+     "point": "1:animal-parents",
+     "types": [
+      "G1-638"
+     ],
+     "title": "Hur tar djuren hand om sina ungar?",
+     "line": "NO.1-3.1.1 NO.1-3.1.2"
+    }
+   ]
+  },
+  {
+   "id": "sv-1-no-rorelse-lek-och-friluftsliv",
+   "slug": "rorelse-lek-och-friluftsliv-ak-1",
+   "title": "Rörelse, lek och friluftsliv",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Idrott och hälsa åk 1: lektionsplanering med rörelsekort",
+   "metaDescription": "Idrott och hälsa åk 1: hinderbana med grundformer, takt och rytm, trygg i idrottssalen, packa för utflykten, fästingkoll och regler för isen. 6 lektioner.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:movement-course",
+     "needs": "sv-science-11",
+     "title": "Hinderbanan: springa, hoppa, rulla, balansera",
+     "line": "IDH.1-3.1.1"
+    },
+    {
+     "point": "1:rhythm-cards",
+     "needs": "sv-science-12",
+     "title": "Klappa, stampa, snurra: takt och rytm",
+     "line": "IDH.1-3.1.3"
+    },
+    {
+     "point": "1:safe-in-the-gym",
+     "needs": "sv-science-13",
+     "title": "Trygg i idrottssalen: jag tänker på mig och andra",
+     "line": "IDH.1-3.3.3"
+    },
+    {
+     "point": "1:pack-for-a-trip",
+     "needs": "sv-science-14",
+     "title": "Packa för utflykten: kläder efter väder",
+     "line": "IDH.1-3.2.2 IDH.1-3.3.3"
+    },
+    {
+     "point": "3:tick-check",
+     "types": [
+      "G3-872"
+     ],
+     "title": "Fästingkoll efter skogsturen",
+     "line": "IDH.1-3.3.3 NO.1-3.2.3"
+    },
+    {
+     "point": "1:ice-on-the-lake",
+     "needs": "sv-science-15",
+     "title": "Isen på sjön: aldrig utan en vuxen",
+     "line": "IDH.1-3.3.3 NO.1-3.4.3"
+    }
+   ]
+  },
+  {
+   "id": "sv-2-no-kroppen-inuti-och-halsan",
+   "slug": "kroppen-och-halsan-ak-2",
+   "title": "Kroppen inuti och hur vi mår",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Kroppen, sömn och hälsa: lektionsplanering NO åk 2",
+   "metaDescription": "NO åk 2 om kroppen och hälsan: var organen sitter, hur förkylningar smittar, sinnen att vara rädd om, sömn och mat som ger ork. 7 lektioner på 5 veckor.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "2:organs-in-my-body",
+     "needs": "sv-science-18",
+     "title": "Hjärna, hjärta, lungor och mage: var sitter de?",
+     "line": "NO.1-3.2.1"
+    },
+    {
+     "point": "2:germs-and-vaccines",
+     "types": [
+      "G2-800"
+     ],
+     "title": "Bakterier, virus och vaccin",
+     "line": "NO.1-3.2.3"
+    },
+    {
+     "point": "2:protect-five-senses",
+     "types": [
+      "G2-884"
+     ],
+     "title": "Var rädd om dina sinnen",
+     "line": "NO.1-3.2.2 NO.1-3.2.3"
+    },
+    {
+     "point": "2:why-we-sleep",
+     "needs": "sv-science-19",
+     "title": "Därför sover vi: min sömn i en vecka",
+     "line": "NO.1-3.2.3 NO.1-3.5.1"
+    },
+    {
+     "point": "2:three-ways-healthy",
+     "types": [
+      "G2-605"
+     ],
+     "title": "Må bra på tre sätt: kroppen, tankarna, kompisarna",
+     "line": "NO.1-3.2.3"
+    },
+    {
+     "point": "2:nutrients-and-healthier-choices",
+     "types": [
+      "G2-803"
+     ],
+     "title": "Vad ger maten oss?",
+     "line": "NO.1-3.2.3"
+    },
+    {
+     "point": "2:plant-parts",
+     "types": [
+      "G2-363"
+     ],
+     "title": "Vilken del av växten äter vi?",
+     "line": "NO.1-3.1.2 NO.1-3.2.3"
+    }
+   ]
+  },
+  {
+   "id": "sv-2-no-material-och-konstruktion",
+   "slug": "material-och-konstruktion-ak-2",
+   "title": "Material och konstruktion",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Material och konstruktion: lektionsplanering teknik åk 2",
+   "metaDescription": "Teknik åk 2: eleverna undersöker material, prövar vad som håller vatten ute, sätter ihop delar och bygger en båt av lera. 6 lektioner på 4 veckor.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:describe-materials",
+     "types": [
+      "G2-584"
+     ],
+     "title": "Vi beskriver material",
+     "line": "NO.1-3.4.1 TK.1-3.2.3"
+    },
+    {
+     "point": "2:best-material",
+     "types": [
+      "G2-585"
+     ],
+     "title": "Vilket tyg håller dig torr?",
+     "line": "NO.1-3.4.1 TK.1-3.2.3 NO.1-3.5.1",
+     "sessions": 2
+    },
+    {
+     "point": "2:tool-safety",
+     "types": [
+      "G2-699"
+     ],
+     "title": "Hammare, såg och kniv: så använder vi verktyg",
+     "line": "TK.1-3.2.1 TK.1-3.1.2"
+    },
+    {
+     "point": "2:joining-materials",
+     "needs": "sv-science-22",
+     "title": "Limma, sy, spika, knyta: så sätter vi ihop material",
+     "line": "TK.1-3.2.3 TK.1-3.3.2",
+     "sessions": 2
+    },
+    {
+     "point": "2:take-apart-build",
+     "types": [
+      "G2-586"
+     ],
+     "title": "Ta isär och bygg nytt",
+     "line": "TK.1-3.2.3 TK.1-3.3.2"
+    },
+    {
+     "point": "2:sink-float",
+     "types": [
+      "G2-382",
+      "G2-383"
+     ],
+     "title": "Lerbåten: formen avgör",
+     "line": "NO.1-3.4.1 TK.1-3.3.4"
+    }
+   ]
+  },
+  {
+   "id": "sv-2-no-lek-vatten-och-karta",
+   "slug": "lek-vattenvana-och-karta-ak-2",
+   "title": "Lek, vattenvana och karta",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Idrott och hälsa åk 2: lektionsplanering lek och simning",
+   "metaDescription": "Idrott och hälsa åk 2: lekar på rasten med egna regler, vattenvana och simning steg för steg, sparkcykelbana och en första orientering. 5 lektioner.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:playground-games",
+     "needs": "sv-science-24",
+     "title": "Lekbanken: beskriv en rastlek så att andra kan leka den",
+     "line": "IDH.1-3.1.2"
+    },
+    {
+     "point": "2:water-skills",
+     "needs": "sv-science-25",
+     "title": "Vattenvana: doppa, flyta, glida, simma",
+     "line": "IDH.1-3.1.4 IDH.1-3.3.3"
+    },
+    {
+     "point": "2:how-did-it-feel",
+     "needs": "sv-science-26",
+     "title": "Så kändes det: samtal om fem aktiviteter",
+     "line": "IDH.1-3.3.1 NO.1-3.2.3"
+    },
+    {
+     "point": "2:scooter-course",
+     "types": [
+      "G2-681"
+     ],
+     "title": "Banan med kickbike: hjälm, bromsa, sväng",
+     "line": "IDH.1-3.1.1 IDH.1-3.3.3 SO.1-3.1.5"
+    },
+    {
+     "point": "2:map-key-route",
+     "types": [
+      "G2-833"
+     ],
+     "title": "Orientering: hitta vägen med karta",
+     "line": "IDH.1-3.2.1 SO.1-3.4.2"
+    }
+   ]
+  },
+  {
+   "id": "sv-3-no-djur-i-sverige",
+   "slug": "djur-i-sverige-ak-3",
+   "title": "Djur i Sverige: jaga, gömma sig, överleva",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Sveriges rovdjur och näringskedjor: planering NO åk 3",
+   "metaDescription": "NO åk 3 om djuren i Sverige: de fem stora rovdjuren, näringsväven i skogen, kamouflage, vinterdvala och arter som kom tillbaka. 6 lektioner på 4 veckor.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:five-large-predators",
+     "needs": "sv-science-27",
+     "title": "De fem stora: björn, varg, lodjur, järv och kungsörn",
+     "line": "NO.1-3.1.2 NO.1-3.1.3"
+    },
+    {
+     "point": "3:forest-food-web",
+     "types": [
+      "G3-713"
+     ],
+     "title": "Näringsväven i skogen",
+     "line": "NO.1-3.1.3"
+    },
+    {
+     "point": "3:camouflage",
+     "types": [
+      "G3-598"
+     ],
+     "title": "Kamouflage: gömma sig och överleva",
+     "line": "NO.1-3.1.1 NO.1-3.5.1"
+    },
+    {
+     "point": "3:migration-hibernation-dormancy",
+     "types": [
+      "G3-924"
+     ],
+     "title": "Flytta, sova eller vara vaken: tre sätt att klara vintern",
+     "line": "NO.1-3.1.1"
+    },
+    {
+     "point": "3:species-that-came-back",
+     "needs": "sv-science-28",
+     "title": "Havsörnen och uttern kom tillbaka",
+     "line": "NO.1-3.1.1 NO.1-3.5.2 SO.1-3.3.1"
+    },
+    {
+     "point": "3:wolf-and-dog",
+     "types": [
+      "G3-928"
+     ],
+     "title": "Varg och hund: släkt men olika",
+     "line": "NO.1-3.1.2"
+    }
+   ]
+  },
+  {
+   "id": "sv-3-no-amnen-och-blandningar",
+   "slug": "amnen-och-blandningar-ak-3",
+   "title": "Ämnen och blandningar",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Blandningar och kemi: lektionsplanering NO åk 3",
+   "metaDescription": "Kemi åk 3: fast, flytande och gas, blanda och dela upp ämnen med magnet, vatten och filter, bubblor och en egen labbrapport. 5 lektioner på 3 veckor.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:states-of-matter-changes",
+     "types": [
+      "G3-919"
+     ],
+     "title": "Fast, flytande eller gas?",
+     "line": "NO.1-3.4.3"
+    },
+    {
+     "point": "3:mixing-substances",
+     "needs": "sv-science-30",
+     "title": "Bubblor eller lager? Vi blandar fyra ämnen",
+     "line": "NO.1-3.4.2 NO.1-3.5.1"
+    },
+    {
+     "point": "3:separate-a-mixture",
+     "needs": "sv-science-31",
+     "title": "Dela upp blandningen: gem, sand och salt",
+     "line": "NO.1-3.4.2 NO.1-3.4.1",
+     "sessions": 2
+    },
+    {
+     "point": "3:investigation",
+     "types": [
+      "G3-400"
+     ],
+     "title": "Min labbrapport: fråga, gissa, pröva, berätta",
+     "line": "NO.1-3.5.1",
+     "sessions": 2
+    },
+    {
+     "point": "3:water-pollution",
+     "types": [
+      "G3-886"
+     ],
+     "title": "Vad får inte hamna i avloppet?",
+     "line": "NO.1-3.4.1 SO.1-3.3.1"
+    }
+   ]
+  },
+  {
+   "id": "sv-3-no-vi-konstruerar",
+   "slug": "vi-konstruerar-broar-ak-3",
+   "title": "Vi konstruerar: broar, papper och bättre saker",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Broar och konstruktion: lektionsplanering teknik åk 3",
+   "metaDescription": "Teknik åk 3: brotyper, papper som bär, en cykelklockas delar, tvätten förr och nu och en egen förbättring av skolväskan. 5 lektioner på 3 veckor.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:bridge-types",
+     "types": [
+      "G3-420"
+     ],
+     "title": "Balkbro, bågbro, fackverksbro, hängbro",
+     "line": "TK.1-3.2.3 TK.1-3.3.4"
+    },
+    {
+     "point": "3:paper-profiles",
+     "types": [
+      "G3-421"
+     ],
+     "title": "Papper blir starkt: vik, rulla, vecka",
+     "line": "TK.1-3.2.3 TK.1-3.3.4"
+    },
+    {
+     "point": "3:how-a-device-works",
+     "types": [
+      "G3-428"
+     ],
+     "title": "Ringklockan och ficklampan: så fungerar de",
+     "line": "TK.1-3.2.1 TK.1-3.3.1"
+    },
+    {
+     "point": "3:washboard-to-machine",
+     "types": [
+      "G3-426"
+     ],
+     "title": "Från tvättbräda till tvättmaskin",
+     "line": "TK.1-3.1.1 SO.1-3.1.2"
+    },
+    {
+     "point": "3:improve-the-school-bag",
+     "needs": "sv-science-33",
+     "title": "En bättre skolväska",
+     "line": "TK.1-3.3.1 TK.1-3.3.4 TK.1-3.1.1",
+     "sessions": 2
+    }
+   ]
+  },
+  {
+   "id": "sv-3-no-friluftsliv-och-karta",
+   "slug": "friluftsliv-och-orientering-ak-3",
+   "title": "Friluftsliv och orientering",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Orientering och friluftsliv: lektionsplanering idrott åk 3",
+   "metaDescription": "Idrott och hälsa åk 3: kompass och väderstreck, orientering på skolgården, planera en friluftsdag, röra sig nära hemma och vattensäkerhet. 6 lektioner.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:compass-and-sun",
+     "types": [
+      "G3-432"
+     ],
+     "title": "Kompassen och solen: var är norr?",
+     "line": "IDH.1-3.2.1 SO.1-3.4.2"
+    },
+    {
+     "point": "3:orienteering-schoolyard",
+     "needs": "sv-science-35",
+     "title": "Orientering på skolgården: passa kartan",
+     "line": "IDH.1-3.2.1 IDH.1-3.1.2"
+    },
+    {
+     "point": "3:map-types",
+     "types": [
+      "G3-888"
+     ],
+     "title": "Vilken karta hjälper mig?",
+     "line": "SO.1-3.4.2"
+    },
+    {
+     "point": "3:plan-an-outing",
+     "needs": "sv-science-36",
+     "title": "Vi planerar friluftsdagen",
+     "line": "IDH.1-3.2.2 IDH.1-3.2.3 IDH.1-3.3.3",
+     "sessions": 2
+    },
+    {
+     "point": "3:active-leisure-nearby",
+     "types": [
+      "G3-200"
+     ],
+     "title": "Röra på sig nära hemma: vad finns här?",
+     "line": "IDH.1-3.3.2 IDH.1-3.2.2"
+    },
+    {
+     "point": "3:emergency-at-the-water",
+     "needs": "sv-science-37",
+     "title": "Hjälp vid vattnet: förläng armen",
+     "line": "IDH.1-3.3.3 IDH.1-3.1.4 SO.1-3.2.4"
+    }
+   ]
+  }
+ ],
+ "liveUnits": [
+  {
+   "unit": "sv-1-no-hosten-i-naturen",
+   "weeks": 5,
+   "weeksToday": 7,
+   "metaDescription": "NO åk 1: lektionsplanering om årstiderna, trädets delar, löv och kottar, svampar i skogen och hur djuren gör sig redo för vintern. 8 lektioner med arbetsblad."
+  },
+  {
+   "unit": "sv-1-no-kroppen-och-sinnena",
+   "weeks": 5,
+   "weeksToday": 7,
+   "metaDescription": "NO åk 1: lektionsplanering om kroppens delar, våra fem sinnen, sinnesstationer, handtvätt och tänder, mat och sömn. 8 lektioner med arbetsblad."
+  },
+  {
+   "unit": "sv-1-no-is-sno-och-vatten",
+   "weeks": 5,
+   "weeksToday": 6,
+   "metaDescription": "NO åk 1: lektionsplanering om is, vatten och ånga, var isen smälter fortast, djurspår i snön och vad som flyter eller sjunker. 7 lektioner med arbetsblad."
+  },
+  {
+   "unit": "sv-1-no-teknik-i-vardagen",
+   "weeks": 5,
+   "weeksToday": 6,
+   "metaDescription": "Teknik åk 1: lektionsplanering om vad saker är till för, trä, metall och plast, telefonen förr och nu och torn som står. 7 lektioner med arbetsblad."
+  },
+  {
+   "unit": "sv-1-no-varen-i-naturen",
+   "weeks": 5,
+   "weeksToday": 6,
+   "metaDescription": "NO åk 1: lektionsplanering om vårtecken som tussilago och blåsippa, växtens delar, från frö till planta och djurens ungar. 7 lektioner med arbetsblad."
+  },
+  {
+   "unit": "sv-2-no-skogen",
+   "weeks": 5,
+   "weeksToday": 7,
+   "metaDescription": "NO åk 2: lektionsplanering om skogens våningar, djurens livsmiljöer, djurgrupper, näringskedjor och en fältstudie i skogen. 8 lektioner med arbetsblad."
+  },
+  {
+   "unit": "sv-2-no-vatten-och-luft",
+   "weeks": 5,
+   "weeksToday": 8,
+   "metaDescription": "NO åk 2: lektionsplanering om luft som tar plats, is, vatten och ånga, avdunstning, att filtrera vatten och vad som löser sig. 7 lektioner med arbetsblad."
+  },
+  {
+   "unit": "sv-2-no-ljus-och-ljud",
+   "weeks": 5,
+   "weeksToday": 6,
+   "metaDescription": "NO åk 2: lektionsplanering om skuggor, material som släpper igenom ljus, vad som darrar när det låter och ögat och örat. 8 lektioner med arbetsblad."
+  },
+  {
+   "unit": "sv-2-no-magneter-och-mekanismer",
+   "weeks": 4,
+   "weeksToday": 7,
+   "metaDescription": "NO och teknik åk 2: lektionsplanering om vad magneten drar till sig, magnetens poler, hävstång och hjul och fordon som rullar. 6 lektioner med arbetsblad."
+  },
+  {
+   "unit": "sv-2-no-smadjur-och-blommor",
+   "weeks": 5,
+   "weeksToday": 6,
+   "metaDescription": "NO åk 2: lektionsplanering om fjärilens livscykel, smådjur i gräset med håv och lupp, pollinering och hur frön sprids. 8 lektioner med arbetsblad."
+  },
+  {
+   "unit": "sv-3-no-kroppens-organ",
+   "weeks": 4,
+   "weeksToday": 6,
+   "metaDescription": "NO åk 3: lektionsplanering om skelett och muskler, hjärta och puls, matens väg genom kroppen och goda vanor. 7 lektioner med lärarkommentar och arbetsblad."
+  },
+  {
+   "unit": "sv-3-no-kraft-och-rorelse",
+   "weeks": 4,
+   "weeksToday": 6,
+   "metaDescription": "NO åk 3: lektionsplanering om tyngdkraft, balans och tyngdpunkt, friktion och ett rättvist test med en ramp. 6 lektioner med lärarkommentar och arbetsblad."
+  },
+  {
+   "unit": "sv-3-no-rymden",
+   "weeks": 4,
+   "weeksToday": 6,
+   "metaDescription": "NO åk 3: lektionsplanering om dag och natt, månens faser, planeterna i solsystemet och människan i rymden. 6 lektioner med lärarkommentar och arbetsblad."
+  },
+  {
+   "unit": "sv-3-no-programmering-och-teknik",
+   "weeks": 4,
+   "weeksToday": 6,
+   "metaDescription": "Teknik åk 3: lektionsplanering om datorns delar, saker som styrs av program, att programmera ett trafikljus och säkerhet med el. 6 lektioner med arbetsblad."
+  },
+  {
+   "unit": "sv-3-no-sjon-och-havet",
+   "weeks": 6,
+   "weeksToday": 8,
+   "metaDescription": "NO åk 3: lektionsplanering om vattnets kretslopp, livet i sjön och vid havet, livscykler, blommans delar och håvning. 8 lektioner med arbetsblad."
+  }
+ ],
+ "plans": {
+  "1": [
+   "sv-1-no-hosten-i-naturen",
+   "sv-1-no-kroppen-och-sinnena",
+   "sv-1-no-ljus-skugga-och-himmel",
+   "sv-1-no-is-sno-och-vatten",
+   "sv-1-no-teknik-i-vardagen",
+   "sv-1-no-djuren-hos-oss",
+   "sv-1-no-varen-i-naturen",
+   "sv-1-no-rorelse-lek-och-friluftsliv"
+  ],
+  "2": [
+   "sv-2-no-skogen",
+   "sv-2-no-kroppen-inuti-och-halsan",
+   "sv-2-no-vatten-och-luft",
+   "sv-2-no-ljus-och-ljud",
+   "sv-2-no-magneter-och-mekanismer",
+   "sv-2-no-material-och-konstruktion",
+   "sv-2-no-smadjur-och-blommor",
+   "sv-2-no-lek-vatten-och-karta"
+  ],
+  "3": [
+   "sv-3-no-djur-i-sverige",
+   "sv-3-no-kroppens-organ",
+   "sv-3-no-amnen-och-blandningar",
+   "sv-3-no-kraft-och-rorelse",
+   "sv-3-no-rymden",
+   "sv-3-no-programmering-och-teknik",
+   "sv-3-no-vi-konstruerar",
+   "sv-3-no-sjon-och-havet",
+   "sv-3-no-friluftsliv-och-karta"
+  ]
+ },
+ "crosswalk": [
+  {
+   "point": "1:same-spot-four-seasons",
+   "line": "NO.1-3.1.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vår ruta i naturen: samma plats fyra gånger»: Årstidsväxlingar i naturen. Några djurs och växters livscykler och anpassningar till olika livsmiljöer och …"
+  },
+  {
+   "point": "1:same-spot-four-seasons",
+   "line": "NO.1-3.5.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vår ruta i naturen: samma plats fyra gånger»: Enkla fältstudier, observationer och experiment. Utförande och dokumentation av undersökningarna med ord, …"
+  },
+  {
+   "point": "1:conifers",
+   "line": "NO.1-3.1.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Gran, tall och en»: Djur, växter och svampar i närmiljön, hur de kan grupperas samt namn på några vanligt förekommande …"
+  },
+  {
+   "point": "1:migrating-birds",
+   "line": "NO.1-3.1.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Flyttfåglar och stannfåglar»: Årstidsväxlingar i naturen. Några djurs och växters livscykler och anpassningar till olika livsmiljöer och …"
+  },
+  {
+   "point": "1:migrating-birds",
+   "line": "NO.1-3.1.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Flyttfåglar och stannfåglar»: Djur, växter och svampar i närmiljön, hur de kan grupperas samt namn på några vanligt förekommande …"
+  },
+  {
+   "point": "1:see-with-light",
+   "line": "NO.1-3.2.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Titthålet: kan man se i mörker?»: Människans upplevelser av ljus, ljud, värme, smak och doft med hjälp av olika …"
+  },
+  {
+   "point": "1:see-with-light",
+   "line": "NO.1-3.5.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Titthålet: kan man se i mörker?»: Enkla fältstudier, observationer och experiment. Utförande och dokumentation av undersökningarna med ord, …"
+  },
+  {
+   "point": "1:day-night-sky",
+   "line": "NO.1-3.3.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Himlen på dagen och på natten»: Solsystemets himlakroppar och deras rörelser. Människan i …"
+  },
+  {
+   "point": "1:daylight-hours",
+   "line": "NO.1-3.1.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Hur lång är dagen?»: Årstidsväxlingar i naturen. Några djurs och växters livscykler och anpassningar till olika livsmiljöer och …"
+  },
+  {
+   "point": "1:daylight-hours",
+   "line": "NO.1-3.5.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Hur lång är dagen?»: Enkla fältstudier, observationer och experiment. Utförande och dokumentation av undersökningarna med ord, …"
+  },
+  {
+   "point": "1:moon-journal",
+   "line": "NO.1-3.3.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Min dagbok om månen»: Solsystemets himlakroppar och deras rörelser. Människan i …"
+  },
+  {
+   "point": "1:moon-journal",
+   "line": "NO.1-3.5.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Min dagbok om månen»: Enkla fältstudier, observationer och experiment. Utförande och dokumentation av undersökningarna med ord, …"
+  },
+  {
+   "point": "1:weather",
+   "line": "NO.1-3.1.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vädret i dag och i veckan»: Årstidsväxlingar i naturen. Några djurs och växters livscykler och anpassningar till olika livsmiljöer och …"
+  },
+  {
+   "point": "1:weather",
+   "line": "NO.1-3.5.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vädret i dag och i veckan»: Enkla fältstudier, observationer och experiment. Utförande och dokumentation av undersökningarna med ord, …"
+  },
+  {
+   "point": "1:winter-birds",
+   "line": "NO.1-3.1.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Fåglar vid fågelbordet»: Djur, växter och svampar i närmiljön, hur de kan grupperas samt namn på några vanligt förekommande …"
+  },
+  {
+   "point": "1:winter-birds",
+   "line": "NO.1-3.5.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Fåglar vid fågelbordet»: Enkla fältstudier, observationer och experiment. Utförande och dokumentation av undersökningarna med ord, …"
+  },
+  {
+   "point": "1:design-a-raft",
+   "line": "NO.1-3.4.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vi bygger en flotte»: Hur material kan sorteras efter några egenskaper, till exempel utseende, om de är magnetiska och om de flyter …"
+  },
+  {
+   "point": "1:design-a-raft",
+   "line": "TK.1-3.3.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vi bygger en flotte»: Egna konstruktioner där man använder enkla …"
+  },
+  {
+   "point": "1:design-a-raft",
+   "line": "TK.1-3.3.4",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vi bygger en flotte»: Dokumentation av tekniska lösningar: skisser, bilder, ord samt enkla fysiska och digitala …"
+  },
+  {
+   "point": "1:sort-by-property",
+   "line": "NO.1-3.4.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Samma form, samma färg: vi sorterar efter egenskap»: Hur material kan sorteras efter några egenskaper, till exempel utseende, om de är magnetiska och om de flyter …"
+  },
+  {
+   "point": "1:deposit-return",
+   "line": "NO.1-3.4.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Panta! Burkens och flaskans resa»: Hur material kan sorteras efter några egenskaper, till exempel utseende, om de är magnetiska och om de flyter …"
+  },
+  {
+   "point": "1:deposit-return",
+   "line": "SO.1-3.3.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Panta! Burkens och flaskans resa»: Miljöfrågor utifrån elevens vardag, till exempel frågor om trafik, energi och …"
+  },
+  {
+   "point": "1:hinge-lock-zipper",
+   "line": "TK.1-3.2.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Hur öppnas den? Gångjärn, lås och dragkedja»: Hur några föremål i elevernas vardag används och fungerar. Enkla mekanismer, till exempel i verktyg och …"
+  },
+  {
+   "point": "1:hinge-lock-zipper",
+   "line": "TK.1-3.3.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Hur öppnas den? Gångjärn, lås och dragkedja»: Undersökande av hur några föremål i elevernas vardag är utformade och hur deras funktion kan …"
+  },
+  {
+   "point": "1:dog-cat-body-language",
+   "line": "NO.1-3.1.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vad visar hunden och katten?»: Djur, växter och svampar i närmiljön, hur de kan grupperas samt namn på några vanligt förekommande …"
+  },
+  {
+   "point": "1:pet-care",
+   "line": "NO.1-3.1.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Så sköter vi ett husdjur»: Djur, växter och svampar i närmiljön, hur de kan grupperas samt namn på några vanligt förekommande …"
+  },
+  {
+   "point": "1:farm-animal-families",
+   "line": "NO.1-3.1.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Tupp, höna och kyckling: djurfamiljer på gården»: Djur, växter och svampar i närmiljön, hur de kan grupperas samt namn på några vanligt förekommande …"
+  },
+  {
+   "point": "1:animal-products",
+   "line": "NO.1-3.1.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vad får vi från djuren?»: Djur, växter och svampar i närmiljön, hur de kan grupperas samt namn på några vanligt förekommande …"
+  },
+  {
+   "point": "1:animal-products",
+   "line": "SO.1-3.3.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vad får vi från djuren?»: Miljöfrågor utifrån elevens vardag, till exempel frågor om trafik, energi och …"
+  },
+  {
+   "point": "1:animal-parents",
+   "line": "NO.1-3.1.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Hur tar djuren hand om sina ungar?»: Årstidsväxlingar i naturen. Några djurs och växters livscykler och anpassningar till olika livsmiljöer och …"
+  },
+  {
+   "point": "1:animal-parents",
+   "line": "NO.1-3.1.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Hur tar djuren hand om sina ungar?»: Djur, växter och svampar i närmiljön, hur de kan grupperas samt namn på några vanligt förekommande …"
+  },
+  {
+   "point": "1:sow-and-plant",
+   "line": "NO.1-3.1.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Så och plantera: rädisor och ringblommor»: Årstidsväxlingar i naturen. Några djurs och växters livscykler och anpassningar till olika livsmiljöer och …"
+  },
+  {
+   "point": "1:sow-and-plant",
+   "line": "NO.1-3.5.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Så och plantera: rädisor och ringblommor»: Enkla fältstudier, observationer och experiment. Utförande och dokumentation av undersökningarna med ord, …"
+  },
+  {
+   "point": "1:movement-course",
+   "line": "IDH.1-3.1.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Hinderbanan: springa, hoppa, rulla, balansera»: Motoriska grundformer med och utan olika redskap. Deras sammansatta …"
+  },
+  {
+   "point": "1:rhythm-cards",
+   "line": "IDH.1-3.1.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Klappa, stampa, snurra: takt och rytm»: Takt och rytm i enkla danser och rörelser till …"
+  },
+  {
+   "point": "1:safe-in-the-gym",
+   "line": "IDH.1-3.3.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Trygg i idrottssalen: jag tänker på mig och andra»: Säkerhet och hänsynstagande i samband med …"
+  },
+  {
+   "point": "1:pack-for-a-trip",
+   "line": "IDH.1-3.2.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Packa för utflykten: kläder efter väder»: Utforskande av möjligheter till och genomförande av vistelse, lekar och rörelser i natur- och …"
+  },
+  {
+   "point": "1:pack-for-a-trip",
+   "line": "IDH.1-3.3.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Packa för utflykten: kläder efter väder»: Säkerhet och hänsynstagande i samband med …"
+  },
+  {
+   "point": "3:tick-check",
+   "line": "IDH.1-3.3.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Fästingkoll efter skogsturen»: Säkerhet och hänsynstagande i samband med …"
+  },
+  {
+   "point": "3:tick-check",
+   "line": "NO.1-3.2.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Fästingkoll efter skogsturen»: Betydelsen av kost, sömn, hygien, motion och sociala relationer för att må …"
+  },
+  {
+   "point": "1:ice-on-the-lake",
+   "line": "IDH.1-3.3.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Isen på sjön: aldrig utan en vuxen»: Säkerhet och hänsynstagande i samband med …"
+  },
+  {
+   "point": "1:ice-on-the-lake",
+   "line": "NO.1-3.4.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Isen på sjön: aldrig utan en vuxen»: Vattnets olika former: fast, flytande och gas. Avdunstning, kokning, kondensering, smältning och …"
+  },
+  {
+   "point": "2:forest-berries",
+   "line": "NO.1-3.1.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Skogens bär: blåbär, lingon, hjortron – och de vi låter vara»: Djur, växter och svampar i närmiljön, hur de kan grupperas samt namn på några vanligt förekommande …"
+  },
+  {
+   "point": "2:forest-berries",
+   "line": "NO.1-3.5.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Skogens bär: blåbär, lingon, hjortron – och de vi låter vara»: Enkla fältstudier, observationer och experiment. Utförande och dokumentation av undersökningarna med ord, …"
+  },
+  {
+   "point": "2:animal-signs-in-the-forest",
+   "line": "NO.1-3.1.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vem har varit här? Gnagda kottar och andra spår»: Djur, växter och svampar i närmiljön, hur de kan grupperas samt namn på några vanligt förekommande …"
+  },
+  {
+   "point": "2:animal-signs-in-the-forest",
+   "line": "NO.1-3.5.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vem har varit här? Gnagda kottar och andra spår»: Enkla fältstudier, observationer och experiment. Utförande och dokumentation av undersökningarna med ord, …"
+  },
+  {
+   "point": "2:organs-in-my-body",
+   "line": "NO.1-3.2.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Hjärna, hjärta, lungor och mage: var sitter de?»: Några av människans organ, deras namn och översiktliga …"
+  },
+  {
+   "point": "2:germs-and-vaccines",
+   "line": "NO.1-3.2.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Bakterier, virus och vaccin»: Betydelsen av kost, sömn, hygien, motion och sociala relationer för att må …"
+  },
+  {
+   "point": "2:protect-five-senses",
+   "line": "NO.1-3.2.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Var rädd om dina sinnen»: Människans upplevelser av ljus, ljud, värme, smak och doft med hjälp av olika …"
+  },
+  {
+   "point": "2:protect-five-senses",
+   "line": "NO.1-3.2.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Var rädd om dina sinnen»: Betydelsen av kost, sömn, hygien, motion och sociala relationer för att må …"
+  },
+  {
+   "point": "2:why-we-sleep",
+   "line": "NO.1-3.2.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Därför sover vi: min sömn i en vecka»: Betydelsen av kost, sömn, hygien, motion och sociala relationer för att må …"
+  },
+  {
+   "point": "2:why-we-sleep",
+   "line": "NO.1-3.5.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Därför sover vi: min sömn i en vecka»: Enkla fältstudier, observationer och experiment. Utförande och dokumentation av undersökningarna med ord, …"
+  },
+  {
+   "point": "2:three-ways-healthy",
+   "line": "NO.1-3.2.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Må bra på tre sätt: kroppen, tankarna, kompisarna»: Betydelsen av kost, sömn, hygien, motion och sociala relationer för att må …"
+  },
+  {
+   "point": "2:nutrients-and-healthier-choices",
+   "line": "NO.1-3.2.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vad ger maten oss?»: Betydelsen av kost, sömn, hygien, motion och sociala relationer för att må …"
+  },
+  {
+   "point": "2:plant-parts",
+   "line": "NO.1-3.1.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vilken del av växten äter vi?»: Djur, växter och svampar i närmiljön, hur de kan grupperas samt namn på några vanligt förekommande …"
+  },
+  {
+   "point": "2:plant-parts",
+   "line": "NO.1-3.2.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vilken del av växten äter vi?»: Betydelsen av kost, sömn, hygien, motion och sociala relationer för att må …"
+  },
+  {
+   "point": "2:melt-freeze-back",
+   "line": "NO.1-3.4.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Smälta och stelna igen»: Vattnets olika former: fast, flytande och gas. Avdunstning, kokning, kondensering, smältning och …"
+  },
+  {
+   "point": "2:melt-freeze-back",
+   "line": "NO.1-3.5.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Smälta och stelna igen»: Enkla fältstudier, observationer och experiment. Utförande och dokumentation av undersökningarna med ord, …"
+  },
+  {
+   "point": "2:thermometer-celsius",
+   "line": "NO.1-3.5.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Läs av termometern: plusgrader och minusgrader»: Enkla fältstudier, observationer och experiment. Utförande och dokumentation av undersökningarna med ord, …"
+  },
+  {
+   "point": "2:thermometer-celsius",
+   "line": "NO.1-3.4.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Läs av termometern: plusgrader och minusgrader»: Vattnets olika former: fast, flytande och gas. Avdunstning, kokning, kondensering, smältning och …"
+  },
+  {
+   "point": "1:mirrors-bounce-light",
+   "line": "NO.1-3.2.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Spegeln studsar ljuset»: Människans upplevelser av ljus, ljud, värme, smak och doft med hjälp av olika …"
+  },
+  {
+   "point": "1:mirrors-bounce-light",
+   "line": "NO.1-3.5.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Spegeln studsar ljuset»: Enkla fältstudier, observationer och experiment. Utförande och dokumentation av undersökningarna med ord, …"
+  },
+  {
+   "point": "1:cup-telephone",
+   "line": "NO.1-3.2.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Burktelefonen: hör du mig?»: Människans upplevelser av ljus, ljud, värme, smak och doft med hjälp av olika …"
+  },
+  {
+   "point": "1:cup-telephone",
+   "line": "TK.1-3.3.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Burktelefonen: hör du mig?»: Egna konstruktioner där man använder enkla …"
+  },
+  {
+   "point": "1:cup-telephone",
+   "line": "TK.1-3.3.4",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Burktelefonen: hör du mig?»: Dokumentation av tekniska lösningar: skisser, bilder, ord samt enkla fysiska och digitala …"
+  },
+  {
+   "point": "2:quiet-loud-sounds",
+   "line": "NO.1-3.2.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Tysta och starka ljud»: Människans upplevelser av ljus, ljud, värme, smak och doft med hjälp av olika …"
+  },
+  {
+   "point": "1:sounds-from-moving-air",
+   "line": "NO.1-3.2.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Ljud av luft: blåsa, vissla, tuta»: Människans upplevelser av ljus, ljud, värme, smak och doft med hjälp av olika …"
+  },
+  {
+   "point": "1:sounds-from-moving-air",
+   "line": "TK.1-3.3.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Ljud av luft: blåsa, vissla, tuta»: Egna konstruktioner där man använder enkla …"
+  },
+  {
+   "point": "2:moving-picture-card",
+   "line": "TK.1-3.3.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«En bild som rör sig: hävarm och påsnit»: Egna konstruktioner där man använder enkla …"
+  },
+  {
+   "point": "2:moving-picture-card",
+   "line": "TK.1-3.2.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«En bild som rör sig: hävarm och påsnit»: Hur några föremål i elevernas vardag används och fungerar. Enkla mekanismer, till exempel i verktyg och …"
+  },
+  {
+   "point": "2:moving-picture-card",
+   "line": "TK.1-3.3.4",
+   "rel": "teaches",
+   "main": false,
+   "why": "«En bild som rör sig: hävarm och påsnit»: Dokumentation av tekniska lösningar: skisser, bilder, ord samt enkla fysiska och digitala …"
+  },
+  {
+   "point": "2:dance-program",
+   "line": "TK.1-3.3.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Dansprogrammet: upprepa och felsök»: Styrning av föremål med …"
+  },
+  {
+   "point": "2:dance-program",
+   "line": "IDH.1-3.1.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Dansprogrammet: upprepa och felsök»: Takt och rytm i enkla danser och rörelser till …"
+  },
+  {
+   "point": "2:describe-materials",
+   "line": "NO.1-3.4.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vi beskriver material»: Hur material kan sorteras efter några egenskaper, till exempel utseende, om de är magnetiska och om de flyter …"
+  },
+  {
+   "point": "2:describe-materials",
+   "line": "TK.1-3.2.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vi beskriver material»: Material för konstruktionsarbete. Materialens egenskaper och hur materialen benämns och kan …"
+  },
+  {
+   "point": "2:best-material",
+   "line": "NO.1-3.4.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vilket tyg håller dig torr?»: Hur material kan sorteras efter några egenskaper, till exempel utseende, om de är magnetiska och om de flyter …"
+  },
+  {
+   "point": "2:best-material",
+   "line": "TK.1-3.2.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vilket tyg håller dig torr?»: Material för konstruktionsarbete. Materialens egenskaper och hur materialen benämns och kan …"
+  },
+  {
+   "point": "2:best-material",
+   "line": "NO.1-3.5.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vilket tyg håller dig torr?»: Enkla fältstudier, observationer och experiment. Utförande och dokumentation av undersökningarna med ord, …"
+  },
+  {
+   "point": "2:tool-safety",
+   "line": "TK.1-3.2.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Hammare, såg och kniv: så använder vi verktyg»: Hur några föremål i elevernas vardag används och fungerar. Enkla mekanismer, till exempel i verktyg och …"
+  },
+  {
+   "point": "2:tool-safety",
+   "line": "TK.1-3.1.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Hammare, såg och kniv: så använder vi verktyg»: Säkerhet vid elevernas användning av teknik, till exempel elektricitet och olika tjänster via …"
+  },
+  {
+   "point": "2:joining-materials",
+   "line": "TK.1-3.2.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Limma, sy, spika, knyta: så sätter vi ihop material»: Material för konstruktionsarbete. Materialens egenskaper och hur materialen benämns och kan …"
+  },
+  {
+   "point": "2:joining-materials",
+   "line": "TK.1-3.3.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Limma, sy, spika, knyta: så sätter vi ihop material»: Egna konstruktioner där man använder enkla …"
+  },
+  {
+   "point": "2:take-apart-build",
+   "line": "TK.1-3.2.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Ta isär och bygg nytt»: Material för konstruktionsarbete. Materialens egenskaper och hur materialen benämns och kan …"
+  },
+  {
+   "point": "2:take-apart-build",
+   "line": "TK.1-3.3.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Ta isär och bygg nytt»: Egna konstruktioner där man använder enkla …"
+  },
+  {
+   "point": "2:sink-float",
+   "line": "TK.1-3.3.4",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Lerbåten: formen avgör»: Dokumentation av tekniska lösningar: skisser, bilder, ord samt enkla fysiska och digitala …"
+  },
+  {
+   "point": "2:plants-light-water",
+   "line": "NO.1-3.1.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Krasseförsöket: behöver växter ljus och vatten?»: Årstidsväxlingar i naturen. Några djurs och växters livscykler och anpassningar till olika livsmiljöer och …"
+  },
+  {
+   "point": "2:plants-light-water",
+   "line": "NO.1-3.5.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Krasseförsöket: behöver växter ljus och vatten?»: Enkla fältstudier, observationer och experiment. Utförande och dokumentation av undersökningarna med ord, …"
+  },
+  {
+   "point": "2:plant-parts",
+   "line": "NO.1-3.1.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Rot, stjälk, blad och blomma: växtens delar och deras jobb»: Årstidsväxlingar i naturen. Några djurs och växters livscykler och anpassningar till olika livsmiljöer och …"
+  },
+  {
+   "point": "2:meadow-plants",
+   "line": "NO.1-3.1.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Ängens blommor»: Djur, växter och svampar i närmiljön, hur de kan grupperas samt namn på några vanligt förekommande …"
+  },
+  {
+   "point": "2:meadow-plants",
+   "line": "NO.1-3.5.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Ängens blommor»: Enkla fältstudier, observationer och experiment. Utförande och dokumentation av undersökningarna med ord, …"
+  },
+  {
+   "point": "2:what-rots",
+   "line": "NO.1-3.1.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vad förmultnar? Vi gräver ner och gräver upp»: Enkla näringskedjor som beskriver samband mellan organismer i …"
+  },
+  {
+   "point": "2:what-rots",
+   "line": "NO.1-3.4.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vad förmultnar? Vi gräver ner och gräver upp»: Hur material kan sorteras efter några egenskaper, till exempel utseende, om de är magnetiska och om de flyter …"
+  },
+  {
+   "point": "2:what-rots",
+   "line": "NO.1-3.5.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vad förmultnar? Vi gräver ner och gräver upp»: Enkla fältstudier, observationer och experiment. Utförande och dokumentation av undersökningarna med ord, …"
+  },
+  {
+   "point": "2:playground-games",
+   "line": "IDH.1-3.1.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Lekbanken: beskriv en rastlek så att andra kan leka den»: Lekar och andra enkla rörelseaktiviteter, inomhus och …"
+  },
+  {
+   "point": "2:water-skills",
+   "line": "IDH.1-3.1.4",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vattenvana: doppa, flyta, glida, simma»: Rörelser i vatten och vattenvana. Att balansera, flyta och simma i mag- och …"
+  },
+  {
+   "point": "2:water-skills",
+   "line": "IDH.1-3.3.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vattenvana: doppa, flyta, glida, simma»: Säkerhet och hänsynstagande i samband med …"
+  },
+  {
+   "point": "2:how-did-it-feel",
+   "line": "IDH.1-3.3.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Så kändes det: samtal om fem aktiviteter»: Samtal om upplevelser av olika …"
+  },
+  {
+   "point": "2:how-did-it-feel",
+   "line": "NO.1-3.2.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Så kändes det: samtal om fem aktiviteter»: Betydelsen av kost, sömn, hygien, motion och sociala relationer för att må …"
+  },
+  {
+   "point": "2:scooter-course",
+   "line": "IDH.1-3.1.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Banan med kickbike: hjälm, bromsa, sväng»: Motoriska grundformer med och utan olika redskap. Deras sammansatta …"
+  },
+  {
+   "point": "2:scooter-course",
+   "line": "IDH.1-3.3.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Banan med kickbike: hjälm, bromsa, sväng»: Säkerhet och hänsynstagande i samband med …"
+  },
+  {
+   "point": "2:scooter-course",
+   "line": "SO.1-3.1.5",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Banan med kickbike: hjälm, bromsa, sväng»: Trafikregler och hur man beter sig i trafiken på ett säkert …"
+  },
+  {
+   "point": "2:map-key-route",
+   "line": "IDH.1-3.2.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Orientering: hitta vägen med karta»: Att orientera sig i närmiljön och enkla kartors uppbyggnad. Begrepp som beskriver läge, avstånd och …"
+  },
+  {
+   "point": "2:map-key-route",
+   "line": "SO.1-3.4.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Orientering: hitta vägen med karta»: Jordgloben, analoga och digitala kartor samt storleksrelationer och …"
+  },
+  {
+   "point": "3:five-large-predators",
+   "line": "NO.1-3.1.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«De fem stora: björn, varg, lodjur, järv och kungsörn»: Djur, växter och svampar i närmiljön, hur de kan grupperas samt namn på några vanligt förekommande …"
+  },
+  {
+   "point": "3:five-large-predators",
+   "line": "NO.1-3.1.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«De fem stora: björn, varg, lodjur, järv och kungsörn»: Enkla näringskedjor som beskriver samband mellan organismer i …"
+  },
+  {
+   "point": "3:forest-food-web",
+   "line": "NO.1-3.1.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Näringsväven i skogen»: Enkla näringskedjor som beskriver samband mellan organismer i …"
+  },
+  {
+   "point": "3:camouflage",
+   "line": "NO.1-3.1.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Kamouflage: gömma sig och överleva»: Årstidsväxlingar i naturen. Några djurs och växters livscykler och anpassningar till olika livsmiljöer och …"
+  },
+  {
+   "point": "3:camouflage",
+   "line": "NO.1-3.5.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Kamouflage: gömma sig och överleva»: Enkla fältstudier, observationer och experiment. Utförande och dokumentation av undersökningarna med ord, …"
+  },
+  {
+   "point": "3:migration-hibernation-dormancy",
+   "line": "NO.1-3.1.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Flytta, sova eller vara vaken: tre sätt att klara vintern»: Årstidsväxlingar i naturen. Några djurs och växters livscykler och anpassningar till olika livsmiljöer och …"
+  },
+  {
+   "point": "3:species-that-came-back",
+   "line": "NO.1-3.1.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Havsörnen och uttern kom tillbaka»: Årstidsväxlingar i naturen. Några djurs och växters livscykler och anpassningar till olika livsmiljöer och …"
+  },
+  {
+   "point": "3:species-that-came-back",
+   "line": "NO.1-3.5.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Havsörnen och uttern kom tillbaka»: Några berättelser om hur naturvetenskaplig kunskap vuxit …"
+  },
+  {
+   "point": "3:species-that-came-back",
+   "line": "SO.1-3.3.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Havsörnen och uttern kom tillbaka»: Miljöfrågor utifrån elevens vardag, till exempel frågor om trafik, energi och …"
+  },
+  {
+   "point": "3:wolf-and-dog",
+   "line": "NO.1-3.1.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Varg och hund: släkt men olika»: Djur, växter och svampar i närmiljön, hur de kan grupperas samt namn på några vanligt förekommande …"
+  },
+  {
+   "point": "3:lungs-and-breathing",
+   "line": "NO.1-3.2.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Lungorna: vad händer när vi andas?»: Några av människans organ, deras namn och översiktliga …"
+  },
+  {
+   "point": "3:lungs-and-breathing",
+   "line": "NO.1-3.5.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Lungorna: vad händer när vi andas?»: Enkla fältstudier, observationer och experiment. Utförande och dokumentation av undersökningarna med ord, …"
+  },
+  {
+   "point": "3:sleep-screens-play",
+   "line": "NO.1-3.2.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Sömn, skärm och rörelse: ett dygn i färg»: Betydelsen av kost, sömn, hygien, motion och sociala relationer för att må …"
+  },
+  {
+   "point": "3:sleep-screens-play",
+   "line": "IDH.1-3.3.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Sömn, skärm och rörelse: ett dygn i färg»: Undersökande av möjligheter till daglig rörelse i …"
+  },
+  {
+   "point": "3:first-aid-small-injuries",
+   "line": "NO.1-3.2.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Första hjälpen vid små skador»: Betydelsen av kost, sömn, hygien, motion och sociala relationer för att må …"
+  },
+  {
+   "point": "3:first-aid-small-injuries",
+   "line": "IDH.1-3.3.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Första hjälpen vid små skador»: Säkerhet och hänsynstagande i samband med …"
+  },
+  {
+   "point": "3:states-of-matter-changes",
+   "line": "NO.1-3.4.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Fast, flytande eller gas?»: Vattnets olika former: fast, flytande och gas. Avdunstning, kokning, kondensering, smältning och …"
+  },
+  {
+   "point": "3:mixing-substances",
+   "line": "NO.1-3.4.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Bubblor eller lager? Vi blandar fyra ämnen»: Några blandningar och hur de kan delas upp i sina olika beståndsdelar, till exempel genom avdunstning och …"
+  },
+  {
+   "point": "3:mixing-substances",
+   "line": "NO.1-3.5.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Bubblor eller lager? Vi blandar fyra ämnen»: Enkla fältstudier, observationer och experiment. Utförande och dokumentation av undersökningarna med ord, …"
+  },
+  {
+   "point": "3:separate-a-mixture",
+   "line": "NO.1-3.4.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Dela upp blandningen: gem, sand och salt»: Några blandningar och hur de kan delas upp i sina olika beståndsdelar, till exempel genom avdunstning och …"
+  },
+  {
+   "point": "3:separate-a-mixture",
+   "line": "NO.1-3.4.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Dela upp blandningen: gem, sand och salt»: Hur material kan sorteras efter några egenskaper, till exempel utseende, om de är magnetiska och om de flyter …"
+  },
+  {
+   "point": "3:water-pollution",
+   "line": "NO.1-3.4.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vad får inte hamna i avloppet?»: Hur material kan sorteras efter några egenskaper, till exempel utseende, om de är magnetiska och om de flyter …"
+  },
+  {
+   "point": "3:water-pollution",
+   "line": "SO.1-3.3.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vad får inte hamna i avloppet?»: Miljöfrågor utifrån elevens vardag, till exempel frågor om trafik, energi och …"
+  },
+  {
+   "point": "3:balanced-forces",
+   "line": "NO.1-3.3.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Dragkamp: när krafterna är lika stora»: Tyngdkraft, tyngdpunkt, jämvikt, balans och friktion som kan upplevas och observeras vid lek och …"
+  },
+  {
+   "point": "3:predict-the-swing",
+   "line": "NO.1-3.3.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Gungan: hur ofta svänger den?»: Tyngdkraft, tyngdpunkt, jämvikt, balans och friktion som kan upplevas och observeras vid lek och …"
+  },
+  {
+   "point": "3:predict-the-swing",
+   "line": "NO.1-3.5.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Gungan: hur ofta svänger den?»: Enkla fältstudier, observationer och experiment. Utförande och dokumentation av undersökningarna med ord, …"
+  },
+  {
+   "point": "2:polar-night-midnight-sun",
+   "line": "NO.1-3.1.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Midnattssol i Kiruna, korta dagar i Malmö»: Årstidsväxlingar i naturen. Några djurs och växters livscykler och anpassningar till olika livsmiljöer och …"
+  },
+  {
+   "point": "2:polar-night-midnight-sun",
+   "line": "NO.1-3.3.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Midnattssol i Kiruna, korta dagar i Malmö»: Solsystemets himlakroppar och deras rörelser. Människan i …"
+  },
+  {
+   "point": "3:models-sun-earth-moon",
+   "line": "NO.1-3.3.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vad går runt vad? Modell av solen, jorden och månen»: Solsystemets himlakroppar och deras rörelser. Människan i …"
+  },
+  {
+   "point": "3:input-processing-output",
+   "line": "TK.1-3.2.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«In, bearbeta, ut: pantautomaten»: Vad datorer används till och deras delar för inmatning, utmatning och lagring av information. Föremål i …"
+  },
+  {
+   "point": "3:input-processing-output",
+   "line": "TK.1-3.1.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«In, bearbeta, ut: pantautomaten»: Några föremål och något tekniskt system i elevernas vardag, hur de är anpassade efter människans behov samt …"
+  },
+  {
+   "point": "3:electric-circuit",
+   "line": "TK.1-3.2.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«En sluten krets: när lyser lampan?»: Hur några föremål i elevernas vardag används och fungerar. Enkla mekanismer, till exempel i verktyg och …"
+  },
+  {
+   "point": "3:electric-circuit",
+   "line": "NO.1-3.4.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«En sluten krets: när lyser lampan?»: Hur material kan sorteras efter några egenskaper, till exempel utseende, om de är magnetiska och om de flyter …"
+  },
+  {
+   "point": "3:bridge-types",
+   "line": "TK.1-3.2.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Balkbro, bågbro, fackverksbro, hängbro»: Material för konstruktionsarbete. Materialens egenskaper och hur materialen benämns och kan …"
+  },
+  {
+   "point": "3:bridge-types",
+   "line": "TK.1-3.3.4",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Balkbro, bågbro, fackverksbro, hängbro»: Dokumentation av tekniska lösningar: skisser, bilder, ord samt enkla fysiska och digitala …"
+  },
+  {
+   "point": "3:paper-profiles",
+   "line": "TK.1-3.2.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Papper blir starkt: vik, rulla, vecka»: Material för konstruktionsarbete. Materialens egenskaper och hur materialen benämns och kan …"
+  },
+  {
+   "point": "3:paper-profiles",
+   "line": "TK.1-3.3.4",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Papper blir starkt: vik, rulla, vecka»: Dokumentation av tekniska lösningar: skisser, bilder, ord samt enkla fysiska och digitala …"
+  },
+  {
+   "point": "3:how-a-device-works",
+   "line": "TK.1-3.2.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Ringklockan och ficklampan: så fungerar de»: Hur några föremål i elevernas vardag används och fungerar. Enkla mekanismer, till exempel i verktyg och …"
+  },
+  {
+   "point": "3:how-a-device-works",
+   "line": "TK.1-3.3.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Ringklockan och ficklampan: så fungerar de»: Undersökande av hur några föremål i elevernas vardag är utformade och hur deras funktion kan …"
+  },
+  {
+   "point": "3:washboard-to-machine",
+   "line": "TK.1-3.1.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Från tvättbräda till tvättmaskin»: Några föremål och något tekniskt system i elevernas vardag, hur de är anpassade efter människans behov samt …"
+  },
+  {
+   "point": "3:washboard-to-machine",
+   "line": "SO.1-3.1.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Från tvättbräda till tvättmaskin»: Skildringar av människors levnadsvillkor förr i tiden, till exempel i barnlitteratur, sånger och filmer. …"
+  },
+  {
+   "point": "3:improve-the-school-bag",
+   "line": "TK.1-3.3.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«En bättre skolväska»: Undersökande av hur några föremål i elevernas vardag är utformade och hur deras funktion kan …"
+  },
+  {
+   "point": "3:improve-the-school-bag",
+   "line": "TK.1-3.3.4",
+   "rel": "teaches",
+   "main": false,
+   "why": "«En bättre skolväska»: Dokumentation av tekniska lösningar: skisser, bilder, ord samt enkla fysiska och digitala …"
+  },
+  {
+   "point": "3:improve-the-school-bag",
+   "line": "TK.1-3.1.1",
+   "rel": "teaches",
+   "main": false,
+   "why": "«En bättre skolväska»: Några föremål och något tekniskt system i elevernas vardag, hur de är anpassade efter människans behov samt …"
+  },
+  {
+   "point": "3:animals-in-water",
+   "line": "NO.1-3.1.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Gädda, groda, trollslända: andas under vattnet»: Årstidsväxlingar i naturen. Några djurs och växters livscykler och anpassningar till olika livsmiljöer och …"
+  },
+  {
+   "point": "3:animals-in-water",
+   "line": "NO.1-3.1.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Gädda, groda, trollslända: andas under vattnet»: Djur, växter och svampar i närmiljön, hur de kan grupperas samt namn på några vanligt förekommande …"
+  },
+  {
+   "point": "3:linnaeus",
+   "line": "NO.1-3.5.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Carl von Linné gav växter och djur namn»: Några berättelser om hur naturvetenskaplig kunskap vuxit …"
+  },
+  {
+   "point": "3:linnaeus",
+   "line": "NO.1-3.1.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Carl von Linné gav växter och djur namn»: Djur, växter och svampar i närmiljön, hur de kan grupperas samt namn på några vanligt förekommande …"
+  },
+  {
+   "point": "3:compass-and-sun",
+   "line": "IDH.1-3.2.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Kompassen och solen: var är norr?»: Att orientera sig i närmiljön och enkla kartors uppbyggnad. Begrepp som beskriver läge, avstånd och …"
+  },
+  {
+   "point": "3:compass-and-sun",
+   "line": "SO.1-3.4.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Kompassen och solen: var är norr?»: Jordgloben, analoga och digitala kartor samt storleksrelationer och …"
+  },
+  {
+   "point": "3:orienteering-schoolyard",
+   "line": "IDH.1-3.2.1",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Orientering på skolgården: passa kartan»: Att orientera sig i närmiljön och enkla kartors uppbyggnad. Begrepp som beskriver läge, avstånd och …"
+  },
+  {
+   "point": "3:orienteering-schoolyard",
+   "line": "IDH.1-3.1.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Orientering på skolgården: passa kartan»: Lekar och andra enkla rörelseaktiviteter, inomhus och …"
+  },
+  {
+   "point": "3:map-types",
+   "line": "SO.1-3.4.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vilken karta hjälper mig?»: Jordgloben, analoga och digitala kartor samt storleksrelationer och …"
+  },
+  {
+   "point": "3:plan-an-outing",
+   "line": "IDH.1-3.2.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Vi planerar friluftsdagen»: Utforskande av möjligheter till och genomförande av vistelse, lekar och rörelser i natur- och …"
+  },
+  {
+   "point": "3:plan-an-outing",
+   "line": "IDH.1-3.2.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vi planerar friluftsdagen»: Allemansrättens …"
+  },
+  {
+   "point": "3:plan-an-outing",
+   "line": "IDH.1-3.3.3",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Vi planerar friluftsdagen»: Säkerhet och hänsynstagande i samband med …"
+  },
+  {
+   "point": "3:active-leisure-nearby",
+   "line": "IDH.1-3.3.2",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Röra på sig nära hemma: vad finns här?»: Undersökande av möjligheter till daglig rörelse i …"
+  },
+  {
+   "point": "3:active-leisure-nearby",
+   "line": "IDH.1-3.2.2",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Röra på sig nära hemma: vad finns här?»: Utforskande av möjligheter till och genomförande av vistelse, lekar och rörelser i natur- och …"
+  },
+  {
+   "point": "3:emergency-at-the-water",
+   "line": "IDH.1-3.3.3",
+   "rel": "teaches",
+   "main": true,
+   "why": "«Hjälp vid vattnet: förläng armen»: Säkerhet och hänsynstagande i samband med …"
+  },
+  {
+   "point": "3:emergency-at-the-water",
+   "line": "IDH.1-3.1.4",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Hjälp vid vattnet: förläng armen»: Rörelser i vatten och vattenvana. Att balansera, flyta och simma i mag- och …"
+  },
+  {
+   "point": "3:emergency-at-the-water",
+   "line": "SO.1-3.2.4",
+   "rel": "teaches",
+   "main": false,
+   "why": "«Hjälp vid vattnet: förläng armen»: Centrala samhällsfunktioner, till exempel sjukvård, räddningstjänst och …"
+  }
+ ],
+ "rulings": []
+}

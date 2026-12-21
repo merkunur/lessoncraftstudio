@@ -1,0 +1,1739 @@
+{
+ "units": [
+  {
+   "id": "nl3-taal-samen-overleggen",
+   "slug": "gesprekken-overleg-en-ruzie-oplossen-groep-5",
+   "title": "Samen overleggen: gesprekken in groep 5",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Spreken en luisteren groep 5: overleggen | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken gesprekken voeren: bij het onderwerp blijven, samenvatten en doorvragen, een ik-boodschap, de klassenvergadering, je of u en misverstanden.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:discussion-stay-on-topic",
+     "id": "bij-het-onderwerp-blijven",
+     "title": "Bij het onderwerp blijven",
+     "line": "K4.A",
+     "slo": "M1",
+     "kind": "sibling",
+     "types": [
+      "G3-693"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:ask-and-summarize",
+     "id": "samenvatten-en-doorvragen",
+     "title": "Samenvatten en doorvragen",
+     "line": "K4.B",
+     "slo": "M1 M2",
+     "kind": "sibling",
+     "types": [
+      "G3-695"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:i-messages",
+     "id": "ruzie-zeg-het-met-een-ik-boodschap",
+     "title": "Ruzie? Zeg het met een ik-boodschap",
+     "line": "K4.A",
+     "slo": "M1",
+     "kind": "sibling",
+     "types": [
+      "G3-692"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:class-council",
+     "id": "de-klassenvergadering-jouw-punt-op-de-agenda",
+     "title": "De klassenvergadering: jouw punt op de agenda",
+     "line": "K4.A",
+     "slo": "M1",
+     "kind": "sibling",
+     "types": [
+      "G3-691"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:du-or-sie",
+     "id": "je-of-u-zo-spreek-je-iemand",
+     "title": "Je of u? Zo spreek je iemand aan",
+     "line": "K3.A",
+     "slo": "M1 T1",
+     "kind": "sibling",
+     "types": [
+      "G3-696"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:clear-up-misunderstandings",
+     "id": "zo-bedoelde-ik-het-niet-misverstanden-oplossen",
+     "title": "Zo bedoelde ik het niet: misverstanden oplossen",
+     "line": "K4.B",
+     "slo": "M1 T1",
+     "kind": "sibling",
+     "types": [
+      "G3-263"
+     ],
+     "from": [
+      "de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-taal-spelling-herhalen",
+   "slug": "spelling-groep-5-klankgroepen-duif-duiven",
+   "title": "Spelling: lange woorden en wisselende letters",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Spelling groep 5: klankgroepen en wisselletters | Lessen",
+   "metaDescription": "{L} lessen in {W} weken spelling: open en gesloten lettergrepen in langere woorden, duif en duiven, huis en huizen, langer maken bij d en t en een zinnendictee.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:sound-groups-in-longer-words",
+     "id": "klankgroepen-in-lange-woorden-tomaten-en-kapotte",
+     "title": "Klankgroepen in lange woorden: tomaten en kapotte",
+     "line": "K6.B",
+     "slo": "T3",
+     "kind": "needs",
+     "needs": "nl-literacy-37"
+    },
+    {
+     "point": "3:f-to-v-s-to-z",
+     "id": "duif-en-duiven-huis-en-huizen",
+     "title": "Duif en duiven, huis en huizen",
+     "line": "K6.B",
+     "slo": "T3",
+     "kind": "needs",
+     "needs": "nl-literacy-38"
+    },
+    {
+     "point": "2:lengthen-to-spell",
+     "id": "langer-maken-d-t-of-b-aan",
+     "title": "Langer maken: d, t of b aan het eind",
+     "line": "K6.B",
+     "slo": "T3",
+     "kind": "sibling",
+     "types": [
+      "G3-448"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:practise-with-a-word-card-file",
+     "id": "zelf-spelling-oefenen-met-een-woordkaartenbak",
+     "title": "Zelf spelling oefenen met een woordkaartenbak",
+     "line": "K6.B",
+     "slo": "T3 S2",
+     "kind": "sibling",
+     "types": [
+      "G3-444"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:sentence-dictation",
+     "id": "zinnendictee-luister-schrijf-en-kijk-na",
+     "title": "Zinnendictee: luister, schrijf en kijk na",
+     "line": "K6.B",
+     "slo": "T3 T5",
+     "kind": "needs",
+     "needs": "nl-literacy-39"
+    }
+   ]
+  },
+  {
+   "id": "nl3-taal-informatie-begrijpen",
+   "slug": "begrijpend-lezen-informatieve-teksten-groep-5",
+   "title": "Informatieve teksten begrijpen",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Begrijpend lezen groep 5: informatieve teksten | Lessen",
+   "metaDescription": "{L} lessen in {W} weken begrijpend lezen: voorkennis en leesdoel, sleutelwoorden, onbekende woorden, signaalwoorden, de hoofdgedachte en nagaan of het er staat.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:prior-knowledge",
+     "id": "voor-het-lezen-wat-weet-ik-al",
+     "title": "Voor het lezen: wat weet ik al?",
+     "line": "K2.A",
+     "slo": "L2",
+     "kind": "sibling",
+     "types": [
+      "G3-670"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:mark-key-words",
+     "id": "tijdens-het-lezen-sleutelwoorden-aanstrepen",
+     "title": "Tijdens het lezen: sleutelwoorden aanstrepen",
+     "line": "K2.A",
+     "slo": "L2",
+     "kind": "sibling",
+     "types": [
+      "G3-671"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:context-clues",
+     "id": "wat-betekent-dat-woord-zoek-het-in",
+     "title": "Wat betekent dat woord? Zoek het in de tekst",
+     "line": "K2.A",
+     "slo": "L2 T1",
+     "kind": "sibling",
+     "types": [
+      "G3-973"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:how-sentences-connect",
+     "id": "signaalwoorden-want-daarom-maar-daarna",
+     "title": "Signaalwoorden: want, daarom, maar, daarna",
+     "line": "K2.A",
+     "slo": "L2",
+     "kind": "sibling",
+     "types": [
+      "G3-829"
+     ],
+     "from": [
+      "en"
+     ]
+    },
+    {
+     "point": "3:main-idea-key-details",
+     "id": "het-belangrijkste-van-elke-alinea",
+     "title": "Het belangrijkste van elke alinea",
+     "line": "K2.A",
+     "slo": "L2",
+     "kind": "sibling",
+     "types": [
+      "G3-672"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:check-statements-against-text",
+     "id": "leesdetective-waar-niet-waar-of-staat-er",
+     "title": "Leesdetective: waar, niet waar of staat er niet",
+     "line": "K2.A",
+     "slo": "L2",
+     "kind": "sibling",
+     "types": [
+      "G3-465"
+     ],
+     "from": [
+      "de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-taal-boeken",
+   "slug": "boeken-kiezen-lezen-en-presenteren-groep-5",
+   "title": "Boeken kiezen, lezen en bespreken",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Boekbespreking groep 5: kiezen en presenteren | Lessen",
+   "metaDescription": "{L} lessen in {W} weken over boeken: kiezen, een leeslogboek, een luisterboek, praten over een verhaal, een schrijver, een recensie en de boekbespreking.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:choose-a-book",
+     "id": "welk-boek-past-bij-mij-kaft-en",
+     "title": "Welk boek past bij mij? Kaft en flaptekst",
+     "line": "K8.A",
+     "slo": "L1",
+     "kind": "sibling",
+     "types": [
+      "G3-676"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:chapter-book-log",
+     "id": "een-heel-boek-lezen-mijn-leeslogboek",
+     "title": "Een heel boek lezen: mijn leeslogboek",
+     "line": "K8.A",
+     "slo": "L1 L3",
+     "kind": "sibling",
+     "types": [
+      "G3-982"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:audiobook-log",
+     "id": "luisteren-naar-een-luisterboek",
+     "title": "Luisteren naar een luisterboek",
+     "line": "K8.A",
+     "slo": "M2 L1",
+     "kind": "sibling",
+     "types": [
+      "G3-680"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:story-discussion",
+     "id": "praten-over-een-verhaal-wat-zou-jij",
+     "title": "Praten over een verhaal: wat zou jij doen?",
+     "line": "K8.B",
+     "slo": "L3 M1",
+     "kind": "sibling",
+     "types": [
+      "G3-678"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:two-books-one-author",
+     "id": "twee-boeken-van-dezelfde-schrijver",
+     "title": "Twee boeken van dezelfde schrijver",
+     "line": "K8.B",
+     "slo": "L3 L1",
+     "kind": "sibling",
+     "types": [
+      "G3-981"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:book-review",
+     "id": "een-boekrecensie-schrijven",
+     "title": "Een boekrecensie schrijven",
+     "line": "K8.A",
+     "slo": "S1 L1",
+     "kind": "sibling",
+     "types": [
+      "G3-780"
+     ],
+     "from": [
+      "sv"
+     ]
+    },
+    {
+     "point": "3:book-presentation",
+     "id": "de-boekbespreking-voorbereiden",
+     "title": "De boekbespreking voorbereiden",
+     "line": "K8.A",
+     "slo": "M3 L1",
+     "kind": "sibling",
+     "types": [
+      "G3-677"
+     ],
+     "from": [
+      "de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-taal-leestekens",
+   "slug": "zinnen-komma-en-aanhalingstekens-groep-5",
+   "title": "Zinnen en leestekens: komma en aanhalingstekens",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Leestekens groep 5: komma en aanhalingstekens | Lessen",
+   "metaDescription": "{L} lessen in {W} weken: soorten zinnen en hun leesteken, komma’s in een opsomming, zinnen verbinden met omdat en als, en aanhalingstekens als iemand iets zegt.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:sentence-types-and-effect",
+     "id": "mededeling-vraag-bevel-of-uitroep",
+     "title": "Mededeling, vraag, bevel of uitroep",
+     "line": "K6.A",
+     "slo": "T5 T2",
+     "kind": "sibling",
+     "types": [
+      "G3-443"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:commas-in-lists",
+     "id": "de-komma-in-een-opsomming",
+     "title": "De komma in een opsomming",
+     "line": "K6.B",
+     "slo": "T5",
+     "kind": "sibling",
+     "types": [
+      "G3-662"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:joining-words",
+     "id": "zinnen-verbinden-omdat-als-maar-toen",
+     "title": "Zinnen verbinden: omdat, als, maar, toen",
+     "line": "K6.A",
+     "slo": "T2",
+     "kind": "sibling",
+     "types": [
+      "G3-971"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:dialogue-and-description",
+     "id": "wat-zegt-ze-aanhalingstekens",
+     "title": "Wat zegt ze? Aanhalingstekens",
+     "line": "K6.B",
+     "slo": "T5",
+     "kind": "sibling",
+     "types": [
+      "G3-663"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:dialogue-and-description",
+     "id": "wie-zegt-het-vooraan-achteraan-dubbele-punt",
+     "title": "Wie zegt het? Vooraan, achteraan, dubbele punt",
+     "line": "K6.B",
+     "slo": "T5",
+     "kind": "sibling",
+     "types": [
+      "G3-664"
+     ],
+     "from": [
+      "de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-taal-verhalen-ontleden",
+   "slug": "verhalen-fabels-en-sprookjes-lezen-groep-5",
+   "title": "Verhalen, fabels en sprookjes van dichtbij",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Begrijpend lezen groep 5: verhalen en fabels | Lessen",
+   "metaDescription": "{L} lessen in {W} weken: bewijs zoeken in een verhaal, gevoelens en gedachten, hoofdpersoon en bijfiguren, de verteller, de spanningsboog, plaats en fabels.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:story-evidence",
+     "id": "waar-staat-dat-in-het-verhaal",
+     "title": "Waar staat dat in het verhaal?",
+     "line": "K2.A",
+     "slo": "L3",
+     "kind": "sibling",
+     "types": [
+      "G3-502"
+     ],
+     "from": [
+      "en"
+     ]
+    },
+    {
+     "point": "3:characters-actions",
+     "id": "in-de-schoenen-van-de-hoofdpersoon",
+     "title": "In de schoenen van de hoofdpersoon",
+     "line": "K9.A",
+     "slo": "L3",
+     "kind": "sibling",
+     "types": [
+      "G3-679"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:major-minor-characters",
+     "id": "hoofdpersoon-en-bijfiguren",
+     "title": "Hoofdpersoon en bijfiguren",
+     "line": "K9.A",
+     "slo": "L3",
+     "kind": "sibling",
+     "types": [
+      "G3-941"
+     ],
+     "from": [
+      "en"
+     ]
+    },
+    {
+     "point": "3:point-of-view",
+     "id": "wie-vertelt-het-verhaal",
+     "title": "Wie vertelt het verhaal?",
+     "line": "K9.A",
+     "slo": "L3",
+     "kind": "sibling",
+     "types": [
+      "G3-574"
+     ],
+     "from": [
+      "en"
+     ]
+    },
+    {
+     "point": "3:story-arc",
+     "id": "de-spanningsboog",
+     "title": "De spanningsboog",
+     "line": "K9.A",
+     "slo": "L3 S1",
+     "kind": "sibling",
+     "types": [
+      "G3-697"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:setting-shapes-plot",
+     "id": "bos-zee-of-kasteel-de-plek-maakt",
+     "title": "Bos, zee of kasteel: de plek maakt het verhaal",
+     "line": "K9.A",
+     "slo": "L3",
+     "kind": "sibling",
+     "types": [
+      "G3-980"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:central-message",
+     "id": "de-les-van-de-fabel",
+     "title": "De les van de fabel",
+     "line": "K8.B",
+     "slo": "L3",
+     "kind": "sibling",
+     "types": [
+      "G3-978"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:kinds-of-traditional-tales",
+     "id": "sprookje-fabel-of-volksverhaal",
+     "title": "Sprookje, fabel of volksverhaal?",
+     "line": "K9.B",
+     "slo": "L3",
+     "kind": "sibling",
+     "types": [
+      "G3-979"
+     ],
+     "from": [
+      "de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-taal-werkwoorden",
+   "slug": "werkwoordspelling-tegenwoordige-tijd-groep-5",
+   "title": "Werkwoorden spellen: ik-vorm, plus t en verleden tijd",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Werkwoordspelling groep 5: ik-vorm en plus t | Lessen",
+   "metaDescription": "{L} lessen in {W} weken werkwoordspelling: het hele werkwoord, de ik-vorm, jij en hij met een t, loop je, hij wordt, en de verleden tijd: maakte, speelde, liep.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:verb-forms",
+     "id": "het-hele-werkwoord-en-de-vorm-in",
+     "title": "Het hele werkwoord en de vorm in de zin",
+     "line": "K6.B",
+     "slo": "T4",
+     "kind": "existing",
+     "types": [
+      "G2-338",
+      "G2-337"
+     ]
+    },
+    {
+     "point": "3:verb-stem",
+     "id": "van-lopen-naar-loop-de-ik-vorm",
+     "title": "Van lopen naar loop: de ik-vorm",
+     "line": "K6.B",
+     "slo": "T4",
+     "kind": "needs",
+     "needs": "nl-literacy-40"
+    },
+    {
+     "point": "3:stem-plus-t",
+     "id": "ik-werk-jij-werkt-hij-werkt-ik",
+     "title": "Ik werk, jij werkt, hij werkt: ik-vorm plus t",
+     "line": "K6.B",
+     "slo": "T4",
+     "kind": "needs",
+     "needs": "nl-literacy-41"
+    },
+    {
+     "point": "3:no-t-before-jij",
+     "id": "loop-jij-of-loopt-hij-als-jij",
+     "title": "Loop jij of loopt hij? Als jij achter het werkwoord staat",
+     "line": "K6.B",
+     "slo": "T4",
+     "kind": "needs",
+     "needs": "nl-literacy-42"
+    },
+    {
+     "point": "3:stem-on-d",
+     "id": "ik-word-hij-wordt-werkwoorden-met-een",
+     "title": "Ik word, hij wordt: werkwoorden met een d",
+     "line": "K6.B",
+     "slo": "T4",
+     "kind": "needs",
+     "needs": "nl-literacy-43"
+    },
+    {
+     "point": "3:past-tense-verbs",
+     "id": "nu-of-vroeger-tegenwoordige-en-verleden-tijd",
+     "title": "Nu of vroeger? Tegenwoordige en verleden tijd",
+     "line": "K6.B",
+     "slo": "T4 T2",
+     "kind": "sibling",
+     "types": [
+      "G3-654"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:past-tense-te-de",
+     "id": "maakte-of-speelde-verleden-tijd-met-te",
+     "title": "Maakte of speelde? Verleden tijd met te of de",
+     "line": "K6.B",
+     "slo": "T4",
+     "kind": "needs",
+     "needs": "nl-literacy-44"
+    },
+    {
+     "point": "3:past-tense-verbs",
+     "id": "liep-zag-en-at-sterke-werkwoorden",
+     "title": "Liep, zag en at: sterke werkwoorden",
+     "line": "K6.B",
+     "slo": "T4",
+     "kind": "sibling",
+     "types": [
+      "G3-655"
+     ],
+     "from": [
+      "de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-taal-gedichten-en-toneel",
+   "slug": "gedichten-elfje-en-toneel-groep-5",
+   "title": "Gedichten, een elfje en toneel",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Gedichten en toneel groep 5: elfje en voorlezen | Lessen",
+   "metaDescription": "{L} lessen in {W} weken rond de Poëzieweek: rijm, vergelijking en herhaling, een elfje schrijven, voorlezen voorbereiden, verhaal, gedicht of toneel, samen spelen.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:poem-rhyme-simile-repetition",
+     "id": "gedichten-ontdekken-rijm-vergelijking-herhaling",
+     "title": "Gedichten ontdekken: rijm, vergelijking, herhaling",
+     "line": "K9.B",
+     "slo": "L3",
+     "kind": "sibling",
+     "types": [
+      "G3-685"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:elfchen",
+     "id": "schrijf-een-elfje",
+     "title": "Schrijf een elfje",
+     "line": "K3.B",
+     "slo": "S1 L3",
+     "kind": "sibling",
+     "types": [
+      "G3-983"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:prepare-reading-aloud",
+     "id": "een-tekst-voorbereiden-om-voor-te-lezen",
+     "title": "Een tekst voorbereiden om voor te lezen",
+     "line": "K3.A",
+     "slo": "L5 M3",
+     "kind": "sibling",
+     "types": [
+      "G3-686"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:chapters-scenes-stanzas",
+     "id": "verhaal-gedicht-of-toneelstuk",
+     "title": "Verhaal, gedicht of toneelstuk?",
+     "line": "K9.B",
+     "slo": "L3",
+     "kind": "sibling",
+     "types": [
+      "G3-684"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:freeze-frames",
+     "id": "stilstaande-beelden-laat-zien-wat-er-gebeurt",
+     "title": "Stilstaande beelden: laat zien wat er gebeurt",
+     "line": "K9.B",
+     "slo": "M3 L3",
+     "kind": "sibling",
+     "types": [
+      "G3-688"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:perform-a-play",
+     "id": "een-klein-toneelstuk-de-leeuw-en-de",
+     "title": "Een klein toneelstuk: De leeuw en de muis",
+     "line": "K9.B",
+     "slo": "L3 M3",
+     "kind": "sibling",
+     "types": [
+      "G3-689"
+     ],
+     "from": [
+      "de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-taal-woorddelen",
+   "slug": "achtervoegsels-ig-lijk-ing-heid-verkleinwoorden-groep-5",
+   "title": "Achtervoegsels en verkleinwoorden",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Spelling groep 5: ig, lijk en verkleinwoorden | Lessen",
+   "metaDescription": "{L} lessen in {W} weken spelling: woorden op ig en lijk, ing en heid, verkleinwoorden zoals bloempje, balletje en kettinkje, en wandelen, tekenen en luisteren.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:adjective-suffixes-ig-lich",
+     "id": "zonnig-en-vriendelijk-woorden-op-ig-en",
+     "title": "Zonnig en vriendelijk: woorden op ig en lijk",
+     "line": "K6.B",
+     "slo": "T3 T2",
+     "kind": "sibling",
+     "types": [
+      "G3-984"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:noun-suffixes-ung-heit-keit",
+     "id": "van-woord-naar-naamwoord-ing-en-heid",
+     "title": "Van woord naar naamwoord: ing en heid",
+     "line": "K6.B",
+     "slo": "T3 T2",
+     "kind": "sibling",
+     "types": [
+      "G3-653"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:diminutives-etje-pje-kje",
+     "id": "balletje-bloempje-kettinkje-verkleinwoorden",
+     "title": "Balletje, bloempje, kettinkje: verkleinwoorden",
+     "line": "K6.B",
+     "slo": "T3",
+     "kind": "needs",
+     "needs": "nl-literacy-45"
+    },
+    {
+     "point": "3:elen-enen-eren",
+     "id": "wandelen-tekenen-luisteren-geen-dubbele-letter",
+     "title": "Wandelen, tekenen, luisteren: geen dubbele letter",
+     "line": "K6.B",
+     "slo": "T3",
+     "kind": "needs",
+     "needs": "nl-literacy-46"
+    },
+    {
+     "point": "3:prefix-stem-suffix",
+     "id": "woorden-in-stukken-voorvoegsel-stam-achtervoegsel",
+     "title": "Woorden in stukken: voorvoegsel, stam, achtervoegsel",
+     "line": "K6.A",
+     "slo": "T2 T3",
+     "kind": "sibling",
+     "types": [
+      "G3-450"
+     ],
+     "from": [
+      "de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-taal-zinsontleding",
+   "slug": "zinsontleding-persoonsvorm-en-onderwerp-groep-5",
+   "title": "Zinsontleding: persoonsvorm en onderwerp",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Zinsontleding groep 5: persoonsvorm, onderwerp | Lessen",
+   "metaDescription": "{L} lessen in {W} weken zinsontleding: zinsdelen verschuiven, de persoonsvorm vinden met de vraagproef en de tijdproef, het onderwerp, en enkelvoud of meervoud.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:sentence-parts",
+     "id": "zinsdelen-wat-hoort-bij-elkaar",
+     "title": "Zinsdelen: wat hoort bij elkaar?",
+     "line": "K6.A",
+     "slo": "T2",
+     "kind": "sibling",
+     "types": [
+      "G3-659"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:finite-verb",
+     "id": "de-persoonsvorm-vinden-maak-er-een-vraag",
+     "title": "De persoonsvorm vinden: maak er een vraag van",
+     "line": "K6.A",
+     "slo": "T2 T4",
+     "kind": "needs",
+     "needs": "nl-literacy-47"
+    },
+    {
+     "point": "3:subject",
+     "id": "het-onderwerp-wie-of-wat",
+     "title": "Het onderwerp: wie of wat?",
+     "line": "K6.A",
+     "slo": "T2",
+     "kind": "sibling",
+     "types": [
+      "G3-661"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:subject-verb-agreement",
+     "id": "onderwerp-en-persoonsvorm-passen-bij-elkaar",
+     "title": "Onderwerp en persoonsvorm passen bij elkaar",
+     "line": "K6.B",
+     "slo": "T4 T2",
+     "kind": "sibling",
+     "types": [
+      "G3-536"
+     ],
+     "from": [
+      "en"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-taal-verhaal-schrijven",
+   "slug": "een-spannend-verhaal-schrijven-groep-5",
+   "title": "Een verhaal schrijven, van plan tot nette versie",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Stellen groep 5: een verhaal schrijven | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken stellen: ideeën in een woordweb, een schrijfplan, tijdwoorden, spannend vertellen, je tekst controleren, elkaar tips geven, nette versie.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:collect-ideas-before-writing",
+     "id": "ideeen-verzamelen-in-een-woordweb",
+     "title": "Ideeën verzamelen in een woordweb",
+     "line": "K3.B",
+     "slo": "S2",
+     "kind": "sibling",
+     "types": [
+      "G3-458"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:plan-a-story",
+     "id": "samen-een-verhaal-bedenken",
+     "title": "Samen een verhaal bedenken",
+     "line": "K3.B",
+     "slo": "S2 M1",
+     "kind": "sibling",
+     "types": [
+      "G3-698"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:time-words-in-stories",
+     "id": "niet-steeds-en-toen-andere-tijdwoorden",
+     "title": "Niet steeds „en toen”: andere tijdwoorden",
+     "line": "K3.B",
+     "slo": "S1 S2",
+     "kind": "sibling",
+     "types": [
+      "G3-977"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:words-for-effect",
+     "id": "spannend-vertellen-met-sterke-woorden",
+     "title": "Spannend vertellen met sterke woorden",
+     "line": "K3.B",
+     "slo": "S1 M3",
+     "kind": "sibling",
+     "types": [
+      "G3-699"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:revise-a-story",
+     "id": "controlelijst-voor-je-verhaal",
+     "title": "Controlelijst voor je verhaal",
+     "line": "K5.A",
+     "slo": "S2",
+     "kind": "sibling",
+     "types": [
+      "G3-700"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:revise-a-story",
+     "id": "tips-en-tops-elkaars-verhaal-bespreken",
+     "title": "Tips en tops: elkaars verhaal bespreken",
+     "line": "K5.A",
+     "slo": "S2 M1",
+     "kind": "sibling",
+     "types": [
+      "G3-701"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:final-copy",
+     "id": "de-nette-versie-titel-kantlijn-en-alineas",
+     "title": "De nette versie: titel, kantlijn en alinea’s",
+     "line": "K3.A",
+     "slo": "S3",
+     "kind": "sibling",
+     "types": [
+      "G3-702"
+     ],
+     "from": [
+      "de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-taal-bronnen-en-media",
+   "slug": "bronnen-zoeken-en-beoordelen-groep-5",
+   "title": "Bronnen zoeken, vergelijken en beoordelen",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Mediawijsheid groep 5: bronnen beoordelen | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken: waar zoek ik het op, slim zoeken op internet, wie schreef het en waarom, informatie, reclame of mening, tekstsoorten en kaarten lezen.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:information-sources",
+     "id": "waar-zoek-ik-het-op",
+     "title": "Waar zoek ik het op?",
+     "line": "K2.C",
+     "slo": "L2",
+     "kind": "sibling",
+     "types": [
+      "G3-674"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:search-words",
+     "id": "slim-zoeken-op-internet-zoekwoorden",
+     "title": "Slim zoeken op internet: zoekwoorden",
+     "line": "K2.C",
+     "slo": "L2",
+     "kind": "sibling",
+     "types": [
+      "G3-469"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:who-wrote-it-and-why",
+     "id": "wie-schreef-de-tekst-en-waarom",
+     "title": "Wie schreef de tekst en waarom?",
+     "line": "K2.C",
+     "slo": "L2",
+     "kind": "sibling",
+     "types": [
+      "G3-763"
+     ],
+     "from": [
+      "sv"
+     ]
+    },
+    {
+     "point": "3:check-sources",
+     "id": "informatie-reclame-of-mening-bronnen-controleren",
+     "title": "Informatie, reclame of mening? Bronnen controleren",
+     "line": "K2.C",
+     "slo": "L2",
+     "kind": "sibling",
+     "types": [
+      "G3-468"
+     ],
+     "from": [
+      "de",
+      "sv"
+     ]
+    },
+    {
+     "point": "3:text-purposes",
+     "id": "weetje-stappenplan-of-regels-tekstsoorten",
+     "title": "Weetje, stappenplan of regels: tekstsoorten",
+     "line": "K2.B",
+     "slo": "L2",
+     "kind": "sibling",
+     "types": [
+      "G3-673"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:maps-diagrams-photos",
+     "id": "kaart-schema-en-tekst-samen-lezen",
+     "title": "Kaart, schema en tekst samen lezen",
+     "line": "K2.B",
+     "slo": "L2",
+     "kind": "sibling",
+     "types": [
+      "G3-975"
+     ],
+     "from": [
+      "de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-taal-woordsoorten",
+   "slug": "woordsoorten-bijvoeglijk-naamwoord-en-voorzetsel-groep-5",
+   "title": "Woordsoorten: bijvoeglijk naamwoord en voorzetsel",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Woordsoorten groep 5: oefenen en benoemen | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken woordsoorten: benoemen in de zin, de grote hond en een groot huis, groter en grootst, voorzetsels, bezittelijke woorden en gevoelswoorden.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:parts-of-speech",
+     "id": "benoem-de-woordsoorten",
+     "title": "Benoem de woordsoorten",
+     "line": "K6.A",
+     "slo": "T2",
+     "kind": "sibling",
+     "types": [
+      "G3-530"
+     ],
+     "from": [
+      "en"
+     ]
+    },
+    {
+     "point": "3:adjective-with-or-without-e",
+     "id": "een-groot-huis-een-grote-tuin-het",
+     "title": "Een groot huis, een grote tuin: het bijvoeglijk naamwoord",
+     "line": "K6.B",
+     "slo": "T2 T3",
+     "kind": "needs",
+     "needs": "nl-literacy-48"
+    },
+    {
+     "point": "3:comparing-adjectives-adverbs",
+     "id": "groot-groter-grootst",
+     "title": "Groot, groter, grootst",
+     "line": "K6.B",
+     "slo": "T2 T3",
+     "kind": "sibling",
+     "types": [
+      "G3-657"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:prepositional-phrases",
+     "id": "voorzetsels-in-onder-tijdens-zonder",
+     "title": "Voorzetsels: in, onder, tijdens, zonder",
+     "line": "K6.A",
+     "slo": "T2",
+     "kind": "sibling",
+     "types": [
+      "G3-934"
+     ],
+     "from": [
+      "en"
+     ]
+    },
+    {
+     "point": "2:pronouns",
+     "id": "van-wie-is-het-zijn-haar-of",
+     "title": "Van wie is het? Zijn, haar of hun",
+     "line": "K6.B",
+     "slo": "T2",
+     "kind": "existing",
+     "types": [
+      "G2-354"
+     ]
+    },
+    {
+     "point": "3:abstract-nouns",
+     "id": "woorden-voor-gevoel-de-vreugde-de-moed",
+     "title": "Woorden voor gevoel: de vreugde, de moed",
+     "line": "K6.A",
+     "slo": "T2 M3",
+     "kind": "sibling",
+     "types": [
+      "G3-658"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:parts-of-speech",
+     "id": "onzinwoorden-welke-woordsoort-is-het",
+     "title": "Onzinwoorden: welke woordsoort is het?",
+     "line": "K6.A",
+     "slo": "T2",
+     "kind": "sibling",
+     "types": [
+      "G3-454"
+     ],
+     "from": [
+      "de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-taal-woordenschat",
+   "slug": "woordenschat-uitdrukkingen-en-woordfamilies-groep-5",
+   "title": "Woordenschat: woordfamilies en uitdrukkingen",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Woordenschat groep 5: woorden en uitdrukkingen | Lessen",
+   "metaDescription": "{L} lessen in {W} weken woordenschat: woorden voor gaan en kijken, wie doet het, woordfamilies, verzamelwoorden, samenstellingen, uitdrukkingen en het woordenboek.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:word-fields",
+     "id": "woorden-voor-gaan-en-kijken",
+     "title": "Woorden voor gaan en kijken",
+     "line": "K2.A",
+     "slo": "M3",
+     "kind": "existing",
+     "types": [
+      "G3-397"
+     ]
+    },
+    {
+     "point": "3:person-words",
+     "id": "wie-doet-het-bakker-verkoopster-lerares",
+     "title": "Wie doet het? Bakker, verkoopster, lerares",
+     "line": "K6.A",
+     "slo": "T2 T1",
+     "kind": "existing",
+     "types": [
+      "G3-398"
+     ]
+    },
+    {
+     "point": "3:root-words-in-context",
+     "id": "woordfamilies-in-zinnen",
+     "title": "Woordfamilies in zinnen",
+     "line": "K6.A",
+     "slo": "T2 L5",
+     "kind": "existing",
+     "types": [
+      "G3-399"
+     ]
+    },
+    {
+     "point": "3:superordinate-words",
+     "id": "verzamelwoorden-en-wat-eronder-valt",
+     "title": "Verzamelwoorden en wat eronder valt",
+     "line": "K2.A",
+     "slo": "M3",
+     "kind": "sibling",
+     "types": [
+      "G3-442"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "2:compound-words",
+     "id": "samenstellingen-het-laatste-deel-beslist",
+     "title": "Samenstellingen: het laatste deel beslist",
+     "line": "K6.A",
+     "slo": "T2 T3",
+     "kind": "sibling",
+     "types": [
+      "G3-449"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:literal-nonliteral",
+     "id": "uitdrukkingen-wat-betekent-dat-echt",
+     "title": "Uitdrukkingen: wat betekent dat echt?",
+     "line": "K9.B",
+     "slo": "T1 L3",
+     "kind": "sibling",
+     "types": [
+      "G3-970"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:dictionary-glossary",
+     "id": "zoeken-in-het-woordenboek",
+     "title": "Zoeken in het woordenboek",
+     "line": "K6.B",
+     "slo": "L2 T1",
+     "kind": "sibling",
+     "types": [
+      "G3-665"
+     ],
+     "from": [
+      "de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-taal-taal-om-ons-heen",
+   "slug": "talen-streektaal-en-nieuwe-woorden-groep-5",
+   "title": "Taal om ons heen: talen, streektaal en nieuwe woorden",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Taalbeschouwing groep 5: talen en streektaal | Lessen",
+   "metaDescription": "{L} lessen in {W} weken over taal: één woord in veel talen, Fries, streektalen en Vlaams, oude en nieuwe woorden, en het verschil tussen spreken en schrijven.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:compare-languages",
+     "id": "een-woord-in-veel-talen",
+     "title": "Eén woord in veel talen",
+     "line": "K7.A",
+     "slo": "T1",
+     "kind": "sibling",
+     "types": [
+      "G3-986"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:dialect-colloquial-standard",
+     "id": "fries-streektaal-en-vlaams-hoe-zeg-jij",
+     "title": "Fries, streektaal en Vlaams: hoe zeg jij het?",
+     "line": "K7.B",
+     "slo": "T1",
+     "kind": "sibling",
+     "types": [
+      "G3-262"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:old-and-new-words",
+     "id": "oude-en-nieuwe-woorden",
+     "title": "Oude en nieuwe woorden",
+     "line": "K7.B",
+     "slo": "T1",
+     "kind": "needs",
+     "needs": "nl-literacy-49"
+    },
+    {
+     "point": "3:spoken-and-written",
+     "id": "praten-en-schrijven-wat-is-anders",
+     "title": "Praten en schrijven: wat is anders?",
+     "line": "K7.B",
+     "slo": "T1 S1",
+     "kind": "sibling",
+     "types": [
+      "G3-707"
+     ],
+     "from": [
+      "de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-taal-leenwoorden-en-apostrof",
+   "slug": "leenwoorden-tie-woorden-en-apostrof-groep-5",
+   "title": "Leenwoorden, woorden op tie en de apostrof",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Spelling groep 5: leenwoorden en apostrof | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken spelling: liter met één i, cent en cola met een c, politie en vakantie, foto’s en baby’s met een apostrof, en je eigen tekst nakijken.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:i-that-sounds-like-ie",
+     "id": "liter-kilo-benzine-je-hoort-ie-en",
+     "title": "Liter, kilo, benzine: je hoort ie en schrijft i",
+     "line": "K6.B",
+     "slo": "T3",
+     "kind": "needs",
+     "needs": "nl-literacy-50"
+    },
+    {
+     "point": "3:c-as-s-or-k",
+     "id": "cent-of-cola-de-c-klinkt-als",
+     "title": "Cent of cola? De c klinkt als s of k",
+     "line": "K6.B",
+     "slo": "T3",
+     "kind": "needs",
+     "needs": "nl-literacy-51"
+    },
+    {
+     "point": "3:words-on-tie",
+     "id": "politie-en-vakantie-woorden-op-tie",
+     "title": "Politie en vakantie: woorden op tie",
+     "line": "K6.B",
+     "slo": "T3",
+     "kind": "needs",
+     "needs": "nl-literacy-52"
+    },
+    {
+     "point": "3:apostrophe-s",
+     "id": "fotos-babys-en-s-ochtends-de-apostrof",
+     "title": "Foto’s, baby’s en ’s ochtends: de apostrof",
+     "line": "K6.B",
+     "slo": "T3 T5",
+     "kind": "needs",
+     "needs": "nl-literacy-53"
+    },
+    {
+     "point": "3:proofread-own-text",
+     "id": "de-foutendetective-ik-kijk-mijn-tekst-na",
+     "title": "De foutendetective: ik kijk mijn tekst na",
+     "line": "K6.B",
+     "slo": "T3 S2",
+     "kind": "sibling",
+     "types": [
+      "G3-668"
+     ],
+     "from": [
+      "de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-taal-zakelijk-schrijven",
+   "slug": "verslag-brief-en-betoog-schrijven-groep-5",
+   "title": "Een verslag, een brief en je mening schrijven",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Schrijven groep 5: verslag, brief en mening | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken: voor wie schrijf ik, een verslag met wie, wat en waar, een brief aan de directeur, je mening met argumenten, iets beschrijven en typen.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:write-for-a-reader",
+     "id": "voor-wie-schrijf-ik-denk-aan-je",
+     "title": "Voor wie schrijf ik? Denk aan je lezer",
+     "line": "K3.A",
+     "slo": "S1",
+     "kind": "sibling",
+     "types": [
+      "G3-704"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:write-a-report",
+     "id": "een-verslag-wie-wat-waar-wanneer-hoe",
+     "title": "Een verslag: wie, wat, waar, wanneer, hoe, waarom",
+     "line": "K3.A",
+     "slo": "S1",
+     "kind": "sibling",
+     "types": [
+      "G3-703"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:write-a-letter-or-invitation",
+     "id": "een-brief-aan-de-directeur-een-verzoek",
+     "title": "Een brief aan de directeur: een verzoek met reden",
+     "line": "K3.A",
+     "slo": "S1 S3",
+     "kind": "sibling",
+     "types": [
+      "G3-457"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:opinion-and-reasons",
+     "id": "mijn-mening-met-goede-argumenten",
+     "title": "Mijn mening met goede argumenten",
+     "line": "K3.A",
+     "slo": "S1 M1",
+     "kind": "sibling",
+     "types": [
+      "G3-694"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:describe-an-object",
+     "id": "gevonden-voorwerpen-beschrijf-het-precies",
+     "title": "Gevonden voorwerpen: beschrijf het precies",
+     "line": "K3.A",
+     "slo": "S1 M3",
+     "kind": "sibling",
+     "types": [
+      "G3-705"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:write-on-a-computer",
+     "id": "typen-een-tekst-maken-op-de-computer",
+     "title": "Typen: een tekst maken op de computer",
+     "line": "K3.A",
+     "slo": "S3 S2",
+     "kind": "sibling",
+     "types": [
+      "G3-781"
+     ],
+     "from": [
+      "sv"
+     ]
+    },
+    {
+     "point": "3:check-my-handwriting",
+     "id": "is-mijn-handschrift-goed-leesbaar",
+     "title": "Is mijn handschrift goed leesbaar?",
+     "line": "K3.A",
+     "slo": "S3",
+     "kind": "sibling",
+     "types": [
+      "G3-459"
+     ],
+     "from": [
+      "de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-taal-spreekbeurt",
+   "slug": "spreekbeurt-voorbereiden-groep-5",
+   "title": "Mijn spreekbeurt",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Spreekbeurt groep 5: onderwerp en spiekbriefje | Lessen",
+   "metaDescription": "{L} lessen in {W} weken: een interview houden, aantekeningen maken en ordenen, een informatieve tekst en je spreekbeurt voorbereiden, luisteren en een tip geven.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:interview",
+     "id": "een-interview-houden",
+     "title": "Een interview houden",
+     "line": "K4.B",
+     "slo": "M1 S1",
+     "kind": "sibling",
+     "types": [
+      "G3-683"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:listen-for-main-idea",
+     "id": "luisteren-wat-is-het-belangrijkste",
+     "title": "Luisteren: wat is het belangrijkste?",
+     "line": "K2.A",
+     "slo": "M2",
+     "kind": "sibling",
+     "types": [
+      "G3-976"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:take-notes-and-sort",
+     "id": "aantekeningen-maken-en-ordenen",
+     "title": "Aantekeningen maken en ordenen",
+     "line": "K3.C",
+     "slo": "S1 L2",
+     "kind": "sibling",
+     "types": [
+      "G3-974"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:introduce-and-group",
+     "id": "van-aantekeningen-naar-een-informatieve-tekst",
+     "title": "Van aantekeningen naar een informatieve tekst",
+     "line": "K3.C",
+     "slo": "S1",
+     "kind": "sibling",
+     "types": [
+      "G3-675"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:short-talk",
+     "id": "mijn-spreekbeurt-voorbereiden",
+     "title": "Mijn spreekbeurt voorbereiden",
+     "line": "K3.A",
+     "slo": "M3",
+     "kind": "sibling",
+     "types": [
+      "G3-681"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:feedback-on-a-talk",
+     "id": "luisteren-naar-een-spreekbeurt-top-en-tip",
+     "title": "Luisteren naar een spreekbeurt: top en tip",
+     "line": "K5.A",
+     "slo": "M2 M1",
+     "kind": "sibling",
+     "types": [
+      "G3-682"
+     ],
+     "from": [
+      "de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-taal-terugkijken",
+   "slug": "stripverhaal-maken-en-terugkijken-groep-5",
+   "title": "Een strip maken en terugkijken op het jaar",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Stripverhaal groep 5: lezen en maken | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken aan het eind van groep 5: een strip lezen en maken, een fabel als strip, een enquête over lezen in de klas en terugkijken op het schooljaar.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:comics-and-picture-books",
+     "id": "strips-lezen-tekstballon-denkwolkje-geluidswoord",
+     "title": "Strips lezen: tekstballon, denkwolkje, geluidswoord",
+     "line": "K9.B",
+     "slo": "L3",
+     "kind": "sibling",
+     "types": [
+      "G3-758"
+     ],
+     "from": [
+      "sv"
+     ]
+    },
+    {
+     "point": "3:comics-and-picture-books",
+     "id": "een-fabel-als-strip-tekenen",
+     "title": "Een fabel als strip tekenen",
+     "line": "K3.B",
+     "slo": "S1 L3",
+     "kind": "sibling",
+     "types": [
+      "G3-266"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:class-survey",
+     "id": "wat-lezen-wij-graag-een-enquete",
+     "title": "Wat lezen wij graag? Een enquête",
+     "line": "K8.A",
+     "slo": "L1 M1",
+     "kind": "sibling",
+     "types": [
+      "G3-439"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "3:reflect-on-learning",
+     "id": "mijn-leerkaart-dit-kan-ik-nu",
+     "title": "Mijn leerkaart: dit kan ik nu",
+     "line": "K5.A",
+     "slo": "S2 M1",
+     "kind": "sibling",
+     "types": [
+      "G3-690"
+     ],
+     "from": [
+      "de"
+     ]
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "3": [
+   "nl3-taal-samen-overleggen",
+   "nl3-taal-spelling-herhalen",
+   "nl3-taal-informatie-begrijpen",
+   "nl3-taal-boeken",
+   "nl3-taal-leestekens",
+   "nl3-taal-verhalen-ontleden",
+   "nl3-taal-werkwoorden",
+   "nl3-taal-gedichten-en-toneel",
+   "nl3-taal-woorddelen",
+   "nl3-taal-zinsontleding",
+   "nl3-taal-verhaal-schrijven",
+   "nl3-taal-bronnen-en-media",
+   "nl3-taal-woordsoorten",
+   "nl3-taal-woordenschat",
+   "nl3-taal-taal-om-ons-heen",
+   "nl3-taal-leenwoorden-en-apostrof",
+   "nl3-taal-zakelijk-schrijven",
+   "nl3-taal-spreekbeurt",
+   "nl3-taal-terugkijken"
+  ]
+ }
+}

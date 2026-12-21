@@ -1,0 +1,1905 @@
+{
+ "units": [
+  {
+   "id": "nlk-taal-ik-en-mijn-groep",
+   "slug": "kennismaken-en-kringgesprek-groep-2",
+   "title": "Ik en mijn groep: kennismaken in de kring",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Taal groep 2: Kennismaken en kringgesprek | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken voor de start van groep 2: dit ben ik, mijn naam, elkaar begroeten, afspraken in de kring, goed luisteren, uitleg volgen en thuistalen.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:all-about-me-personal",
+     "id": "dit-ben-ik",
+     "title": "Dit ben ik",
+     "line": "K3.B",
+     "slo": "M3",
+     "jk": [
+      "JK.K.TAAL.3.1",
+      "JK.K.TAAL.4.6"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-323",
+      "K-342"
+     ]
+    },
+    {
+     "point": "K:write-my-name",
+     "id": "mijn-naam-de-letters-van-mij",
+     "title": "Mijn naam: de letters van mij",
+     "line": "K3.A",
+     "slo": "L4 S3",
+     "jk": [
+      "JK.K.TAAL.10.2",
+      "JK.K.TAAL.10.1"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-921"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:greet-ask-and-tell",
+     "id": "hallo-ik-heet-begroeten-en-vragen",
+     "title": "Hallo, ik heet …: begroeten en vragen",
+     "line": "K4.A",
+     "slo": "M1",
+     "jk": [
+      "JK.K.TAAL.4.2",
+      "JK.K.TAAL.4.1"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-922"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:talk-rules",
+     "id": "praten-in-de-kring-onze-afspraken",
+     "title": "Praten in de kring: onze afspraken",
+     "line": "K4.A",
+     "slo": "M1",
+     "jk": [
+      "JK.K.TAAL.4.5",
+      "JK.K.TAAL.4.3"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-923"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:whole-body-listening",
+     "id": "luisteren-doe-je-met-je-hele-lijf",
+     "title": "Luisteren doe je met je hele lijf",
+     "line": "K2.A",
+     "slo": "M2",
+     "jk": [
+      "JK.K.TAAL.2.3",
+      "JK.K.TAAL.4.5"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-924"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:listen-to-an-explanation",
+     "id": "luister-naar-de-uitleg-wat-heb-je",
+     "title": "Luister naar de uitleg: wat heb je nodig?",
+     "line": "K2.A",
+     "slo": "M2",
+     "jk": [
+      "JK.K.TAAL.2.1"
+     ],
+     "kind": "needs",
+     "needs": "nl-literacy-1"
+    },
+    {
+     "point": "K:bilingual-cards",
+     "id": "een-ding-veel-woorden-mijn-talen-thuis",
+     "title": "Eén ding, veel woorden: mijn talen thuis",
+     "line": "K7.B",
+     "slo": "T1",
+     "jk": [
+      "JK.K.TAAL.5.1",
+      "JK.K.TAAL.5.2"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-906"
+     ],
+     "from": [
+      "de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlk-taal-eerste-schrijfpatronen",
+   "slug": "schrijfpatronen-strepen-zigzag-en-bogen-groep-2",
+   "title": "Schrijfpatronen: strepen, zigzag en bogen",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Schrijfpatronen groep 2: strepen en bogen | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken voorbereidend schrijven: beginnen bij de stip, rechte en schuine lijnen, zigzag, golven en bogen, eerst groot en dan steeds kleiner.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "waar-begin-ik-van-de-stip-de",
+     "title": "Waar begin ik? Van de stip de pijl achterna",
+     "line": "K3.A",
+     "slo": "S3",
+     "jk": [
+      "JK.K.TAAL.10.4"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-426",
+      "K-387"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "omlaag-opzij-en-schuin-rechte-lijnen",
+     "title": "Omlaag, opzij en schuin: rechte lijnen",
+     "line": "K3.A",
+     "slo": "S3",
+     "jk": [
+      "JK.K.TAAL.10.4"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-422",
+      "K-385"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "zigzag-bergen-en-onweer",
+     "title": "Zigzag: bergen en onweer",
+     "line": "K3.A",
+     "slo": "S3",
+     "jk": [
+      "JK.K.TAAL.10.4"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-423",
+      "K-244"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "golven-en-bogen",
+     "title": "Golven en bogen",
+     "line": "K3.A",
+     "slo": "S3",
+     "jk": [
+      "JK.K.TAAL.10.4"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-245",
+      "K-431"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlk-taal-luisteren-en-rijmen",
+   "slug": "luisteren-en-rijmen-groep-2",
+   "title": "Luisteren en rijmen",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Rijmen groep 2: luisteren en rijmen | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken fonologisch bewustzijn: geluiden herkennen, woorden precies horen, rijmwoorden vinden, versjes klappen en zelf een versje afmaken.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:listening-to-noises",
+     "id": "wat-hoor-je-geluiden-herkennen",
+     "title": "Wat hoor je? Geluiden herkennen",
+     "line": "K2.A",
+     "slo": "L4 M2",
+     "jk": [
+      "JK.K.TAAL.7.3"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-903"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:same-or-different-words",
+     "id": "hetzelfde-of-anders-woorden-precies-horen",
+     "title": "Hetzelfde of anders? Woorden precies horen",
+     "line": "K6.A",
+     "slo": "L4",
+     "jk": [
+      "JK.K.TAAL.7.3"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-914"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:make-the-sounds",
+     "id": "mondgymnastiek-zo-maak-je-de-klank",
+     "title": "Mondgymnastiek: zo maak je de klank",
+     "line": "K3.A",
+     "slo": "L4 M3",
+     "jk": [
+      "JK.K.TAAL.3.3",
+      "JK.K.TAAL.3.2"
+     ],
+     "kind": "needs",
+     "needs": "nl-literacy-2"
+    },
+    {
+     "point": "K:rhyme",
+     "id": "rijmt-het-of-niet",
+     "title": "Rijmt het of niet?",
+     "line": "K9.B",
+     "slo": "L4",
+     "jk": [
+      "JK.K.TAAL.7.5",
+      "JK.K.TAAL.7.3"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-352"
+     ]
+    },
+    {
+     "point": "K:rhyme",
+     "id": "rijmparen-zoeken",
+     "title": "Rijmparen zoeken",
+     "line": "K9.B",
+     "slo": "L4",
+     "jk": [
+      "JK.K.TAAL.7.5",
+      "JK.K.TAAL.7.3"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-232"
+     ]
+    },
+    {
+     "point": "K:rhyme",
+     "id": "rijmmemorie",
+     "title": "Rijmmemorie",
+     "line": "K9.B",
+     "slo": "L4",
+     "jk": [
+      "JK.K.TAAL.7.5",
+      "JK.K.TAAL.7.3"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-537"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:rhyme-and-beat-in-poems",
+     "id": "versjes-en-aftelrijmpjes-klappen",
+     "title": "Versjes en aftelrijmpjes klappen",
+     "line": "K6.A",
+     "slo": "L3 L4",
+     "jk": [
+      "JK.K.TAAL.8.3",
+      "JK.K.TAAL.7.3"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-910"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:finish-the-rhyme",
+     "id": "zelf-rijmen-maak-het-versje-af",
+     "title": "Zelf rijmen: maak het versje af",
+     "line": "K3.B",
+     "slo": "L4 L3",
+     "jk": [
+      "JK.K.TAAL.7.5",
+      "JK.K.TAAL.8.3"
+     ],
+     "kind": "needs",
+     "needs": "nl-literacy-3"
+    }
+   ]
+  },
+  {
+   "id": "nlk-taal-prentenboeken",
+   "slug": "prentenboek-voorlezen-en-navertellen-groep-2",
+   "title": "Prentenboeken: kijken, luisteren en navertellen",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Prentenboek groep 2: voorlezen en navertellen | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken bij het voorlezen: de kaft en de titel, de leesrichting, voorspellen, vragen bij een verhaal, een nieuw woord en plaatjes op volgorde.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:book-parts",
+     "id": "een-boek-van-voor-naar-achter-kaft",
+     "title": "Een boek van voor naar achter: kaft, titel en schrijver",
+     "line": "K8.A",
+     "slo": "T2 L1",
+     "jk": [
+      "JK.K.TAAL.6.1",
+      "JK.K.TAAL.8.1"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-925"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:left-to-right",
+     "id": "van-links-naar-rechts-van-boven-naar",
+     "title": "Van links naar rechts, van boven naar beneden",
+     "line": "K2.A",
+     "slo": "L4",
+     "jk": [
+      "JK.K.TAAL.7.6",
+      "JK.K.TAAL.9.4"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-917"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:predict-and-find-clues",
+     "id": "waar-gaat-het-boek-over-voorspellen",
+     "title": "Waar gaat het boek over? Voorspellen",
+     "line": "K2.A",
+     "slo": "L3 L1",
+     "jk": [
+      "JK.K.TAAL.2.7",
+      "JK.K.TAAL.8.10"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-940"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:story-questions",
+     "id": "een-verhaal-horen-wie-wat-en-waar",
+     "title": "Een verhaal horen: wie, wat en waar?",
+     "line": "K9.A",
+     "slo": "L3 M2",
+     "jk": [
+      "JK.K.TAAL.2.8",
+      "JK.K.TAAL.2.3",
+      "JK.K.TAAL.8.9"
+     ],
+     "kind": "sibling",
+     "types": [
+      "G1-687"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:story-who-where",
+     "id": "teken-bij-het-verhaal-zo-zie-ik",
+     "title": "Teken bij het verhaal: zo zie ik het voor me",
+     "line": "K9.A",
+     "slo": "L3",
+     "jk": [
+      "JK.K.TAAL.8.9",
+      "JK.K.TAAL.6.2"
+     ],
+     "kind": "sibling",
+     "types": [
+      "G1-700"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:new-word-in-a-story",
+     "id": "een-nieuw-woord-uit-het-prentenboek",
+     "title": "Een nieuw woord uit het prentenboek",
+     "line": "K2.A",
+     "slo": "M2 L3",
+     "jk": [
+      "JK.K.TAAL.1.1",
+      "JK.K.TAAL.2.9",
+      "JK.K.TAAL.8.10"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-926"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:story-sequencing",
+     "id": "het-verhaal-op-volgorde-leggen",
+     "title": "Het verhaal op volgorde leggen",
+     "line": "K9.A",
+     "slo": "L3 M3",
+     "jk": [
+      "JK.K.TAAL.8.8",
+      "JK.K.TAAL.2.10"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-379"
+     ]
+    },
+    {
+     "point": "K:story-sequencing",
+     "id": "eerst-dan-tot-slot",
+     "title": "Eerst, dan, tot slot",
+     "line": "K9.A",
+     "slo": "M3",
+     "jk": [
+      "JK.K.TAAL.8.8",
+      "JK.K.TAAL.2.10"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-381"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlk-taal-woorden-sorteren",
+   "slug": "woordenschat-sorteren-en-tegenstellingen-groep-2",
+   "title": "Woorden verzamelen en sorteren",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Woordenschat groep 2: sorteren en benoemen | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken woordenschat voor kleuters: woorden in groepen, wat hoort er niet bij, tegenstellingen, twee betekenissen, praatplaat en beeldwoordenboek.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:category-sort",
+     "id": "wat-hoort-bij-elkaar-dieren-fruit-en",
+     "title": "Wat hoort bij elkaar? Dieren, fruit en kleren",
+     "line": "K2.A",
+     "slo": "M3",
+     "jk": [
+      "JK.K.TAAL.1.3",
+      "JK.K.TAAL.1.1"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-235",
+      "K-042"
+     ]
+    },
+    {
+     "point": "K:category-sort",
+     "id": "knippen-sorteren-en-plakken",
+     "title": "Knippen, sorteren en plakken",
+     "line": "K2.A",
+     "slo": "M3",
+     "jk": [
+      "JK.K.TAAL.1.3",
+      "JK.K.TAAL.1.1"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-240",
+      "K-264"
+     ]
+    },
+    {
+     "point": "K:category-odd-one-out",
+     "id": "welke-hoort-er-niet-bij",
+     "title": "Welke hoort er niet bij?",
+     "line": "K2.A",
+     "slo": "M3",
+     "jk": [
+      "JK.K.TAAL.1.4"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-043"
+     ]
+    },
+    {
+     "point": "K:opposites",
+     "id": "tegenstellingen-groot-en-klein-warm-en-koud",
+     "title": "Tegenstellingen: groot en klein, warm en koud",
+     "line": "K2.A",
+     "slo": "M3 T2",
+     "jk": [
+      "JK.K.TAAL.1.4"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-351"
+     ]
+    },
+    {
+     "point": "K:two-meanings",
+     "id": "een-woord-twee-plaatjes",
+     "title": "Eén woord, twee plaatjes",
+     "line": "K6.A",
+     "slo": "T1 M3",
+     "jk": [
+      "JK.K.TAAL.1.4",
+      "JK.K.TAAL.5.2"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-909"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:picture-dictionary",
+     "id": "zoeken-in-het-beeldwoordenboek",
+     "title": "Zoeken in het beeldwoordenboek",
+     "line": "K2.A",
+     "slo": "L4 T3",
+     "jk": [
+      "JK.K.TAAL.1.1",
+      "JK.K.TAAL.7.4"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-913"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:my-new-words",
+     "id": "mijn-nieuwe-woorden-van-deze-week",
+     "title": "Mijn nieuwe woorden van deze week",
+     "line": "K2.A",
+     "slo": "M3 M2",
+     "jk": [
+      "JK.K.TAAL.1.2",
+      "JK.K.TAAL.1.1"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-895"
+     ],
+     "from": [
+      "en"
+     ]
+    },
+    {
+     "point": "K:use-new-words-in-talk",
+     "id": "praatplaat-gebruik-het-nieuwe-woord",
+     "title": "Praatplaat: gebruik het nieuwe woord",
+     "line": "K4.B",
+     "slo": "M3",
+     "jk": [
+      "JK.K.TAAL.1.2",
+      "JK.K.TAAL.4.9"
+     ],
+     "kind": "needs",
+     "needs": "nl-literacy-4"
+    }
+   ]
+  },
+  {
+   "id": "nlk-taal-briefjes-en-lijstjes",
+   "slug": "schrijven-met-een-doel-lijstje-en-kaart-groep-2",
+   "title": "Lijstjes, kaarten en briefjes: schrijven met een doel",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Ontluikend schrijven groep 2: lijstje en kaart | Lessen",
+   "metaDescription": "{L} lessen in {W} weken: kleuters ontdekken waar geschreven woorden voor dienen, maken een lijstje, een kaart en een eigen bericht en versieren een woord.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:print-around-us",
+     "id": "overal-staat-iets-letters-en-tekens-om",
+     "title": "Overal staat iets: letters en tekens om ons heen",
+     "line": "K2.A",
+     "slo": "L2 L4",
+     "jk": [
+      "JK.K.TAAL.8.1",
+      "JK.K.TAAL.9.4"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-905"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:make-a-list",
+     "id": "ik-maak-een-lijstje",
+     "title": "Ik maak een lijstje",
+     "line": "K3.A",
+     "slo": "S1",
+     "jk": [
+      "JK.K.TAAL.10.5",
+      "JK.K.TAAL.9.1"
+     ],
+     "kind": "needs",
+     "needs": "nl-literacy-5"
+    },
+    {
+     "point": "K:write-for-a-reason",
+     "id": "een-kaart-voor-iemand",
+     "title": "Een kaart voor iemand",
+     "line": "K3.A",
+     "slo": "S1",
+     "jk": [
+      "JK.K.TAAL.9.1",
+      "JK.K.TAAL.10.5"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-879"
+     ],
+     "from": [
+      "en",
+      "de"
+     ]
+    },
+    {
+     "point": "K:dictate-a-story",
+     "id": "ik-vertel-jij-schrijft-op",
+     "title": "Ik vertel, jij schrijft op",
+     "line": "K3.B",
+     "slo": "S1 M3",
+     "jk": [
+      "JK.K.TAAL.9.2",
+      "JK.K.TAAL.9.3"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-907"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:my-own-message",
+     "id": "dit-heb-ik-geschreven-mijn-eigen-bericht",
+     "title": "Dit heb ik geschreven: mijn eigen bericht",
+     "line": "K3.A",
+     "slo": "S1",
+     "jk": [
+      "JK.K.TAAL.10.6",
+      "JK.K.TAAL.10.4"
+     ],
+     "kind": "needs",
+     "needs": "nl-literacy-6"
+    },
+    {
+     "point": "K:decorate-a-word",
+     "id": "versier-het-woord",
+     "title": "Versier het woord",
+     "line": "K3.B",
+     "slo": "S3 T1",
+     "jk": [
+      "JK.K.TAAL.10.3"
+     ],
+     "kind": "needs",
+     "needs": "nl-literacy-7"
+    }
+   ]
+  },
+  {
+   "id": "nlk-taal-rondjes-en-lussen",
+   "slug": "schrijfpatronen-rondjes-lussen-en-vormen-groep-2",
+   "title": "Schrijfpatronen: rondjes, lussen en vormen",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Schrijfpatronen groep 2: rondjes en lussen | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken voorbereidend schrijven: rond en rond als de letter o, spiralen, lussen en achtjes, vormen natrekken en van groot naar klein werken.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "rond-en-rond-cirkels-en-spiralen",
+     "title": "Rond en rond: cirkels en spiralen",
+     "line": "K3.A",
+     "slo": "S3",
+     "jk": [
+      "JK.K.TAAL.10.4"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-421",
+      "K-424"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "lussen-en-achtjes",
+     "title": "Lussen en achtjes",
+     "line": "K3.A",
+     "slo": "S3",
+     "jk": [
+      "JK.K.TAAL.10.4"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-246",
+      "K-236"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "rondje-vierkant-en-driehoek-natrekken",
+     "title": "Rondje, vierkant en driehoek natrekken",
+     "line": "K3.A",
+     "slo": "S3",
+     "jk": [
+      "JK.K.TAAL.10.4"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-386",
+      "K-430"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "groot-middel-klein-precies-natrekken",
+     "title": "Groot, middel, klein: precies natrekken",
+     "line": "K3.A",
+     "slo": "S3",
+     "jk": [
+      "JK.K.TAAL.10.4"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-432",
+      "K-429"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlk-taal-zinnen-woorden-klankgroepen",
+   "slug": "zinnen-woorden-en-klankgroepen-groep-2",
+   "title": "Zinnen, woorden en klankgroepen",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Klankgroepen groep 2: klappen en tellen | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken: woorden in een zin tellen, lange en korte woorden vergelijken, van twee woorden één maken en klankgroepen klappen, sorteren en wisselen.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:how-many-words",
+     "id": "hoeveel-woorden-heeft-de-zin",
+     "title": "Hoeveel woorden heeft de zin?",
+     "line": "K6.A",
+     "slo": "L4",
+     "jk": [
+      "JK.K.TAAL.7.6"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-911"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:long-and-short-words",
+     "id": "lange-en-korte-woorden",
+     "title": "Lange en korte woorden",
+     "line": "K6.A",
+     "slo": "L4",
+     "jk": [
+      "JK.K.TAAL.7.3"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-904"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:two-words-make-one",
+     "id": "twee-woorden-een-nieuw-woord",
+     "title": "Twee woorden, één nieuw woord",
+     "line": "K6.A",
+     "slo": "L4 T1",
+     "jk": [
+      "JK.K.TAAL.1.5",
+      "JK.K.TAAL.7.3"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-915"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:count-syllables",
+     "id": "klankgroepen-klappen-en-tellen",
+     "title": "Klankgroepen klappen en tellen",
+     "line": "K6.A",
+     "slo": "L4",
+     "jk": [
+      "JK.K.TAAL.7.3"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-233"
+     ]
+    },
+    {
+     "point": "K:count-syllables",
+     "id": "sorteren-een-twee-of-drie-klappen",
+     "title": "Sorteren: één, twee of drie klappen",
+     "line": "K6.A",
+     "slo": "L4",
+     "jk": [
+      "JK.K.TAAL.7.3"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-234"
+     ]
+    },
+    {
+     "point": "K:syllable-blend-take-away-swap",
+     "id": "klankgroepen-plakken-weglaten-en-wisselen",
+     "title": "Klankgroepen plakken, weglaten en wisselen",
+     "line": "K6.A",
+     "slo": "L4",
+     "jk": [
+      "JK.K.TAAL.7.3",
+      "JK.K.TAAL.7.1"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-912"
+     ],
+     "from": [
+      "de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlk-taal-verhalen-en-poppenkast",
+   "slug": "sprookjes-verhalen-en-poppenkast-groep-2",
+   "title": "Verhalen, sprookjes en poppenkast",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Sprookjes groep 2: verhalen en poppenkast | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken rond de voorleesdagen: soorten teksten, fantasie of echt, een sprookje navertellen, probleem en oplossing, meeleven en poppenkast.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:types-of-texts",
+     "id": "verhaal-versje-of-weetjesboek",
+     "title": "Verhaal, versje of weetjesboek?",
+     "line": "K9.B",
+     "slo": "L3 L2",
+     "jk": [
+      "JK.K.TAAL.8.2",
+      "JK.K.TAAL.8.4"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-938"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:fairy-tale-fable-rhyme",
+     "id": "sprookje-dierenverhaal-of-versje",
+     "title": "Sprookje, dierenverhaal of versje?",
+     "line": "K9.B",
+     "slo": "L3",
+     "jk": [
+      "JK.K.TAAL.8.2",
+      "JK.K.TAAL.8.3"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-939"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:real-or-made-up",
+     "id": "kan-dat-echt-fantasie-of-echt-gebeurd",
+     "title": "Kan dat echt? Fantasie of echt gebeurd",
+     "line": "K9.B",
+     "slo": "L3",
+     "jk": [
+      "JK.K.TAAL.8.7"
+     ],
+     "kind": "needs",
+     "needs": "nl-literacy-8"
+    },
+    {
+     "point": "K:retell-beginning-middle-end",
+     "id": "navertellen-begin-midden-en-eind",
+     "title": "Navertellen: begin, midden en eind",
+     "line": "K9.A",
+     "slo": "L3 M3",
+     "jk": [
+      "JK.K.TAAL.8.8",
+      "JK.K.TAAL.2.10"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-941"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:problem-and-solution",
+     "id": "wat-is-het-probleem-en-hoe-loopt",
+     "title": "Wat is het probleem en hoe loopt het af?",
+     "line": "K9.A",
+     "slo": "L3",
+     "jk": [
+      "JK.K.TAAL.2.8",
+      "JK.K.TAAL.2.10"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-942"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:feel-with-a-character",
+     "id": "hoe-voelt-de-kleine-eend-zich-nu",
+     "title": "Hoe voelt de kleine eend zich nu?",
+     "line": "K8.B",
+     "slo": "L3 L1",
+     "jk": [
+      "JK.K.TAAL.6.4",
+      "JK.K.TAAL.6.5"
+     ],
+     "kind": "needs",
+     "needs": "nl-literacy-9"
+    },
+    {
+     "point": "K:compare-two-stories",
+     "id": "twee-verhalen-vergelijken",
+     "title": "Twee verhalen vergelijken",
+     "line": "K2.B",
+     "slo": "L3",
+     "jk": [
+      "JK.K.TAAL.2.6",
+      "JK.K.TAAL.6.7"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-943"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:characters-in-a-play",
+     "id": "poppenkast-de-bremer-stadsmuzikanten",
+     "title": "Poppenkast: De Bremer stadsmuzikanten",
+     "line": "K9.B",
+     "slo": "M3 L3",
+     "jk": [
+      "JK.K.TAAL.8.8",
+      "JK.K.TAAL.3.5"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-944"
+     ],
+     "from": [
+      "de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlk-taal-klanken-horen",
+   "slug": "klanken-horen-hakken-en-plakken-groep-2",
+   "title": "Klanken horen: vooraan, achteraan, hakken en plakken",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Klanken groep 2: hakken en plakken | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken fonemisch bewustzijn: beginklanken, waar hoor je de klank, oe of ui, klanken aan elkaar plakken en een woord in klanken hakken.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:beginning-sounds",
+     "id": "begint-het-met-dezelfde-klank",
+     "title": "Begint het met dezelfde klank?",
+     "line": "K6.A",
+     "slo": "L4",
+     "jk": [
+      "JK.K.TAAL.7.4",
+      "JK.K.TAAL.7.1"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-535"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:beginning-sounds",
+     "id": "sorteren-op-beginklank",
+     "title": "Sorteren op beginklank",
+     "line": "K6.A",
+     "slo": "L4",
+     "jk": [
+      "JK.K.TAAL.7.4",
+      "JK.K.TAAL.7.1"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-228"
+     ]
+    },
+    {
+     "point": "K:sound-position",
+     "id": "vooraan-in-het-midden-of-achteraan",
+     "title": "Vooraan, in het midden of achteraan?",
+     "line": "K6.B",
+     "slo": "L4",
+     "jk": [
+      "JK.K.TAAL.7.1"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-326"
+     ]
+    },
+    {
+     "point": "K:sound-position",
+     "id": "waar-hoor-je-de-klank-in-het",
+     "title": "Waar hoor je de klank in het woord?",
+     "line": "K6.B",
+     "slo": "L4",
+     "jk": [
+      "JK.K.TAAL.7.1"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-325"
+     ]
+    },
+    {
+     "point": "K:digraphs-k",
+     "id": "hoor-je-oe-of-ui",
+     "title": "Hoor je oe of ui?",
+     "line": "K6.A",
+     "slo": "L4",
+     "jk": [
+      "JK.K.TAAL.7.1",
+      "JK.K.TAAL.7.4"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-378"
+     ]
+    },
+    {
+     "point": "K:onset-rime-blend",
+     "id": "robottaal-het-begin-en-de-rest",
+     "title": "Robottaal: het begin en de rest",
+     "line": "K6.A",
+     "slo": "L4",
+     "jk": [
+      "JK.K.TAAL.7.1"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-908"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:push-the-sounds",
+     "id": "klanken-plakken-met-blokjes",
+     "title": "Klanken plakken met blokjes",
+     "line": "K6.B",
+     "slo": "L4",
+     "jk": [
+      "JK.K.TAAL.7.1"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-916"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:segment-phonemes",
+     "id": "hakken-hoeveel-klanken-hoor-je",
+     "title": "Hakken: hoeveel klanken hoor je?",
+     "line": "K6.B",
+     "slo": "L4",
+     "jk": [
+      "JK.K.TAAL.7.1"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-329"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlk-taal-letters-ontdekken",
+   "slug": "letters-ontdekken-letter-van-de-week-groep-2",
+   "title": "Letters ontdekken",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Letters groep 2: letter van de week | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken letterkennis in de kleutergroep: de letter van de week, letters zoeken, een klank bij een letter, letters natrekken en de eerste woordjes.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:beginning-sounds",
+     "id": "de-letter-van-de-week",
+     "title": "De letter van de week",
+     "line": "K2.A",
+     "slo": "L4",
+     "jk": [
+      "JK.K.TAAL.7.4",
+      "JK.K.TAAL.7.1"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-317"
+     ]
+    },
+    {
+     "point": "K:letter-identification",
+     "id": "zoek-de-letter",
+     "title": "Zoek de letter",
+     "line": "K2.A",
+     "slo": "L4 L5",
+     "jk": [
+      "JK.K.TAAL.7.4",
+      "JK.K.TAAL.10.1"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-229",
+      "K-327"
+     ]
+    },
+    {
+     "point": "K:beginning-sounds",
+     "id": "welke-letter-hoort-bij-de-eerste-klank",
+     "title": "Welke letter hoort bij de eerste klank?",
+     "line": "K6.A",
+     "slo": "L4",
+     "jk": [
+      "JK.K.TAAL.7.4",
+      "JK.K.TAAL.7.1"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-328",
+      "K-221"
+     ]
+    },
+    {
+     "point": "K:spoken-written-words",
+     "id": "is-het-een-letter-of-een-woord",
+     "title": "Is het een letter of een woord?",
+     "line": "K6.A",
+     "slo": "T2 L4",
+     "jk": [
+      "JK.K.TAAL.7.6",
+      "JK.K.TAAL.5.1"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-918"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:label-first-sounds",
+     "id": "zet-de-eerste-letter-erbij",
+     "title": "Zet de eerste letter erbij",
+     "line": "K6.B",
+     "slo": "S1 L4",
+     "jk": [
+      "JK.K.TAAL.7.2",
+      "JK.K.TAAL.10.5"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-883"
+     ],
+     "from": [
+      "en"
+     ]
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "mijn-eerste-kleine-letters-natrekken",
+     "title": "Mijn eerste kleine letters natrekken",
+     "line": "K3.A",
+     "slo": "S3",
+     "jk": [
+      "JK.K.TAAL.10.1"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-283",
+      "K-278"
+     ]
+    },
+    {
+     "point": "K:word-sentence-tracing",
+     "id": "eerste-woorden-natrekken",
+     "title": "Eerste woorden natrekken",
+     "line": "K3.A",
+     "slo": "S3",
+     "jk": [
+      "JK.K.TAAL.10.5"
+     ],
+     "kind": "existing",
+     "types": [
+      "G1-430",
+      "K-289"
+     ]
+    },
+    {
+     "point": "K:word-picture-match",
+     "id": "welk-woord-hoort-bij-het-plaatje",
+     "title": "Welk woord hoort bij het plaatje?",
+     "line": "K2.A",
+     "slo": "L5",
+     "jk": [
+      "JK.K.TAAL.7.2"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-347",
+      "K-225"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlk-taal-vertellen",
+   "slug": "vertellen-in-de-kring-groep-2",
+   "title": "Vertellen in de kring",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Vertellen groep 2: vertelhand en vertelkring | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken mondelinge taal: vertellen met de vertelhand, iets laten zien, bij je onderwerp blijven, letten op je luisteraars en je gevoel zeggen.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:tell-an-experience",
+     "id": "de-vertelhand-wie-waar-en-wat-gebeurde",
+     "title": "De vertelhand: wie, waar en wat gebeurde er?",
+     "line": "K3.B",
+     "slo": "M3",
+     "jk": [
+      "JK.K.TAAL.3.1",
+      "JK.K.TAAL.3.7"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-927"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:describe-and-say-more",
+     "id": "kijk-eens-wat-ik-heb-laten-zien",
+     "title": "Kijk eens wat ik heb: laten zien en vertellen",
+     "line": "K3.A",
+     "slo": "M3",
+     "jk": [
+      "JK.K.TAAL.3.1",
+      "JK.K.TAAL.3.10"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-928"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:stay-on-topic",
+     "id": "blijf-bij-je-verhaal-wat-hoort-erbij",
+     "title": "Blijf bij je verhaal: wat hoort erbij?",
+     "line": "K3.B",
+     "slo": "M3",
+     "jk": [
+      "JK.K.TAAL.3.6",
+      "JK.K.TAAL.4.7"
+     ],
+     "kind": "needs",
+     "needs": "nl-literacy-10"
+    },
+    {
+     "point": "K:watch-your-listeners",
+     "id": "snappen-ze-mij-kijken-naar-je-luisteraars",
+     "title": "Snappen ze mij? Kijken naar je luisteraars",
+     "line": "K3.A",
+     "slo": "M3",
+     "jk": [
+      "JK.K.TAAL.3.8",
+      "JK.K.TAAL.3.9",
+      "JK.K.TAAL.4.8"
+     ],
+     "kind": "needs",
+     "needs": "nl-literacy-11"
+    },
+    {
+     "point": "K:speak-clearly",
+     "id": "ik-voel-me-omdat",
+     "title": "Ik voel me …, omdat …",
+     "line": "K3.B",
+     "slo": "M3",
+     "jk": [
+      "JK.K.TAAL.3.2",
+      "JK.K.TAAL.3.7"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-931"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:listen-and-follow-directions",
+     "id": "kleurdictee-luister-en-kleur",
+     "title": "Kleurdictee: luister en kleur",
+     "line": "K2.A",
+     "slo": "M2",
+     "jk": [
+      "JK.K.TAAL.2.2"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-933"
+     ],
+     "from": [
+      "de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlk-taal-in-gesprek",
+   "slug": "samen-praten-gesprekken-voeren-groep-2",
+   "title": "Samen in gesprek",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Gesprekken groep 2: vragen, luisteren, mening | Lessen",
+   "metaDescription": "{L} lessen in {W} weken gesprekken met kleuters: doorvragen, je stem kiezen, waarom we praten, luisteren naar wat een ander vindt, hulp vragen en terugkijken.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:keep-a-conversation-going",
+     "id": "vragen-antwoorden-en-doorvragen",
+     "title": "Vragen, antwoorden en doorvragen",
+     "line": "K4.B",
+     "slo": "M1",
+     "jk": [
+      "JK.K.TAAL.4.2",
+      "JK.K.TAAL.4.7"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-929"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:voice-that-fits",
+     "id": "zachte-stem-harde-stem",
+     "title": "Zachte stem, harde stem",
+     "line": "K4.A",
+     "slo": "M1 M3",
+     "jk": [
+      "JK.K.TAAL.3.10",
+      "JK.K.TAAL.4.8"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-930"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:why-we-talk",
+     "id": "waarom-praten-we-lachen-uitleggen-vragen-goedmaken",
+     "title": "Waarom praten we? Lachen, uitleggen, vragen, goedmaken",
+     "line": "K4.A",
+     "slo": "M1",
+     "jk": [
+      "JK.K.TAAL.4.4",
+      "JK.K.TAAL.3.11"
+     ],
+     "kind": "needs",
+     "needs": "nl-literacy-12"
+    },
+    {
+     "point": "K:opinions-i-hear",
+     "id": "wat-vind-jij-wat-vindt-de-ander",
+     "title": "Wat vind jij? Wat vindt de ander?",
+     "line": "K4.B",
+     "slo": "M1 M2",
+     "jk": [
+      "JK.K.TAAL.2.4",
+      "JK.K.TAAL.2.11"
+     ],
+     "kind": "needs",
+     "needs": "nl-literacy-13"
+    },
+    {
+     "point": "K:ask-for-help",
+     "id": "wie-kan-mij-helpen-ik-vraag-het",
+     "title": "Wie kan mij helpen? Ik vraag het",
+     "line": "K4.B",
+     "slo": "M1",
+     "jk": [
+      "JK.K.TAAL.4.1"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-932"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:look-back-on-a-talk",
+     "id": "hoe-ging-het-in-de-kring-terugkijken",
+     "title": "Hoe ging het in de kring? Terugkijken",
+     "line": "K5.A",
+     "slo": "M1",
+     "jk": [
+      "JK.K.TAAL.4.10"
+     ],
+     "kind": "needs",
+     "needs": "nl-literacy-14"
+    }
+   ]
+  },
+  {
+   "id": "nlk-taal-precies-zeggen",
+   "slug": "woorden-en-zinnen-precies-zeggen-groep-2",
+   "title": "Zeg het precies: woorden en zinnen",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Taal groep 2: de of het, meervoud en zinnen | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken woord- en zinsbouw voor kleuters: één en meer, de of het, op, onder en naast, woorden voor bewegen en een zin steeds langer maken.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:singular-plural",
+     "id": "een-en-meer",
+     "title": "Eén en meer",
+     "line": "K6.A",
+     "slo": "T2",
+     "jk": [
+      "JK.K.TAAL.1.5"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-349",
+      "K-302"
+     ]
+    },
+    {
+     "point": "K:articles",
+     "id": "de-of-het",
+     "title": "De of het?",
+     "line": "K6.B",
+     "slo": "T1",
+     "jk": [
+      "JK.K.TAAL.5.3"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-288",
+      "K-348"
+     ]
+    },
+    {
+     "point": "K:say-it-right",
+     "id": "zeg-het-goed-een-ei-twee-eieren",
+     "title": "Zeg het goed: één ei, twee eieren",
+     "line": "K6.B",
+     "slo": "M3",
+     "jk": [
+      "JK.K.TAAL.5.3",
+      "JK.K.TAAL.1.5"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-875"
+     ],
+     "from": [
+      "en",
+      "de"
+     ]
+    },
+    {
+     "point": "K:place-words",
+     "id": "waar-is-de-poes-op-onder-naast",
+     "title": "Waar is de poes? Op, onder, naast, in, achter",
+     "line": "K2.A",
+     "slo": "M2 T2",
+     "jk": [
+      "JK.K.TAAL.1.3"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-548"
+     ],
+     "from": [
+      "en",
+      "de"
+     ]
+    },
+    {
+     "point": "K:act-out-verbs",
+     "id": "lopen-sluipen-huppelen-doe-het-voor",
+     "title": "Lopen, sluipen, huppelen: doe het voor",
+     "line": "K6.A",
+     "slo": "M3",
+     "jk": [
+      "JK.K.TAAL.1.4",
+      "JK.K.TAAL.3.5"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-935"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:make-the-sentence-longer",
+     "id": "maak-de-zin-langer",
+     "title": "Maak de zin langer",
+     "line": "K6.A",
+     "slo": "M3",
+     "jk": [
+      "JK.K.TAAL.3.4"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-937"
+     ],
+     "from": [
+      "de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlk-taal-weetjes-en-media",
+   "slug": "informatieboeken-en-media-groep-2",
+   "title": "Weetjesboeken, stappenplannen en media",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Informatieve teksten groep 2: weetjes en media | Lessen",
+   "metaDescription": "{L} lessen in {W} weken: een weetjestekst horen, plaatjes die iets uitleggen, een stappenplan volgen, boek, scherm en luisterboek vergelijken, iets uitzoeken.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:fact-text-key-details",
+     "id": "wat-leren-we-uit-het-weetjesboek",
+     "title": "Wat leren we uit het weetjesboek?",
+     "line": "K2.A",
+     "slo": "L2 M2",
+     "jk": [
+      "JK.K.TAAL.8.4",
+      "JK.K.TAAL.2.3"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-945"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:pictures-and-text",
+     "id": "plaatjes-die-iets-uitleggen-bloem-en-boom",
+     "title": "Plaatjes die iets uitleggen: bloem en boom",
+     "line": "K2.A",
+     "slo": "L2",
+     "jk": [
+      "JK.K.TAAL.8.4",
+      "JK.K.TAAL.8.10"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-946"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:numbered-steps-how-to",
+     "id": "stap-voor-stap-een-stappenplan",
+     "title": "Stap voor stap: een stappenplan",
+     "line": "K2.A",
+     "slo": "L2",
+     "jk": [
+      "JK.K.TAAL.8.5"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-947"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:books-screens-sounds",
+     "id": "prentenboek-scherm-of-luisterboek",
+     "title": "Prentenboek, scherm of luisterboek?",
+     "line": "K8.A",
+     "slo": "M2 L1",
+     "jk": [
+      "JK.K.TAAL.2.5",
+      "JK.K.TAAL.6.2"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-948"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:posters-persuade",
+     "id": "wat-wil-de-poster-van-mij",
+     "title": "Wat wil de poster van mij?",
+     "line": "K2.B",
+     "slo": "L2",
+     "jk": [
+      "JK.K.TAAL.8.6"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-949"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:class-research-plan",
+     "id": "wij-zoeken-het-uit-vragen-kijken-vinden",
+     "title": "Wij zoeken het uit: vragen, kijken, vinden",
+     "line": "K3.C",
+     "slo": "L2 M1",
+     "jk": [
+      "JK.K.TAAL.4.6",
+      "JK.K.TAAL.8.1"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-950"
+     ],
+     "from": [
+      "de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlk-taal-klaar-voor-groep-3",
+   "slug": "klaar-voor-groep-3-taal",
+   "title": "Klaar voor groep 3: ons boek en wat ik al kan",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Klaar voor groep 3: taal in de laatste weken | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken aan het eind van groep 2: je lievelingsboek, zelf een boek lezen, een belevenis tekenen, moeilijke schrijfpatronen en wat je al kunt.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:opinion-favorite-why",
+     "id": "mijn-lievelingsboek-omdat",
+     "title": "Mijn lievelingsboek, omdat …",
+     "line": "K8.A",
+     "slo": "L1 L3",
+     "jk": [
+      "JK.K.TAAL.6.6",
+      "JK.K.TAAL.2.11"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-919"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:choose-a-book-and-read",
+     "id": "zelf-een-boek-kiezen-en-alleen-lezen",
+     "title": "Zelf een boek kiezen en alleen lezen",
+     "line": "K8.A",
+     "slo": "L1",
+     "jk": [
+      "JK.K.TAAL.6.1",
+      "JK.K.TAAL.6.3"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-951"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:small-moment-draw-write",
+     "id": "dit-heb-ik-meegemaakt-tekenen-en-schrijven",
+     "title": "Dit heb ik meegemaakt: tekenen en schrijven",
+     "line": "K3.B",
+     "slo": "S1",
+     "jk": [
+      "JK.K.TAAL.10.5",
+      "JK.K.TAAL.10.6"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-920"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "moeilijke-schrijfpatronen-voor-kleuters-die-klaar-zijn",
+     "title": "Moeilijke schrijfpatronen voor kleuters die klaar zijn",
+     "line": "K3.A",
+     "slo": "S3",
+     "jk": [
+      "JK.K.TAAL.10.4"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-247",
+      "K-248"
+     ]
+    },
+    {
+     "point": "K:all-about-me-personal",
+     "id": "dit-kan-ik-al",
+     "title": "Dit kan ik al",
+     "line": "K5.A",
+     "slo": "M1",
+     "jk": [
+      "JK.K.TAAL.3.1",
+      "JK.K.TAAL.4.6"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-345"
+     ],
+     "routine": "Laat het zien: elk kind kiest een kaartje (knopen, veter, naam, versje) en doet het voor in de kring."
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "nlk-taal-ik-en-mijn-groep",
+   "nlk-taal-eerste-schrijfpatronen",
+   "nlk-taal-luisteren-en-rijmen",
+   "nlk-taal-prentenboeken",
+   "nlk-taal-woorden-sorteren",
+   "nlk-taal-briefjes-en-lijstjes",
+   "nlk-taal-rondjes-en-lussen",
+   "nlk-taal-zinnen-woorden-klankgroepen",
+   "nlk-taal-verhalen-en-poppenkast",
+   "nlk-taal-klanken-horen",
+   "nlk-taal-letters-ontdekken",
+   "nlk-taal-vertellen",
+   "nlk-taal-in-gesprek",
+   "nlk-taal-precies-zeggen",
+   "nlk-taal-weetjes-en-media",
+   "nlk-taal-klaar-voor-groep-3"
+  ]
+ }
+}

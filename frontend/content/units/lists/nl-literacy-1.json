@@ -1,0 +1,1429 @@
+{
+ "units": [
+  {
+   "id": "nl1-taal-start",
+   "slug": "start-taal-en-lezen-groep-3",
+   "title": "Start in groep 3: luisteren, praten en je potlood",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Start groep 3 taal: luisteren en potloodgreep | Lessen",
+   "metaDescription": "{L} lessen in {W} weken voor de eerste schoolweken van groep 3: afspraken voor praten in de klas, goed zitten en schrijven, en klanken vooraan en achteraan horen.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:talk-rules",
+     "id": "praten-in-de-klas-onze-afspraken",
+     "title": "Praten in de klas: onze afspraken",
+     "line": "K4.A",
+     "slo": "M1",
+     "kind": "sibling",
+     "types": [
+      "G1-679"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "1:sit-and-hold-the-pencil",
+     "id": "zo-zit-ik-zo-houd-ik-mijn",
+     "title": "Zo zit ik, zo houd ik mijn potlood",
+     "line": "K3.A",
+     "slo": "S3",
+     "kind": "sibling",
+     "types": [
+      "G1-964"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "schrijfpatronen-in-groep-3",
+     "title": "Schrijfpatronen in groep 3",
+     "line": "K3.A",
+     "slo": "S3",
+     "kind": "existing",
+     "types": [
+      "G1-429",
+      "G1-433"
+     ]
+    },
+    {
+     "point": "1:first-middle-last-sound",
+     "id": "eerste-middelste-en-laatste-klank",
+     "title": "Eerste, middelste en laatste klank",
+     "line": "K6.A",
+     "slo": "L4",
+     "kind": "sibling",
+     "types": [
+      "G1-624"
+     ],
+     "from": [
+      "en"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl1-taal-eerste-letters",
+   "slug": "eerste-letters-i-k-m-aa-s-v-e-r-groep-3",
+   "title": "De eerste letters: i, k, m, aa, s, v, e en r",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Letters leren groep 3: i, k, m, aa, s, v, e, r | Lessen",
+   "metaDescription": "{L} lessen in {W} weken aanvankelijk lezen: de eerste acht letters met een duidelijke klank, hakken en plakken en de eerste woordjes zoals ik, vis en maak.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "de-letters-i-en-k",
+     "title": "De letters i en k",
+     "line": "K2.A",
+     "slo": "L5 T3",
+     "kind": "sibling",
+     "types": [
+      "G1-681"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "de-letters-m-en-aa",
+     "title": "De letters m en aa",
+     "line": "K2.A",
+     "slo": "L5 T3",
+     "kind": "sibling",
+     "types": [
+      "G1-682"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "1:phoneme-boxes",
+     "id": "hakken-een-vakje-per-klank",
+     "title": "Hakken: één vakje per klank",
+     "line": "K6.B",
+     "slo": "L4",
+     "kind": "existing",
+     "types": [
+      "G1-312"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "de-letters-s-en-v",
+     "title": "De letters s en v",
+     "line": "K2.A",
+     "slo": "L5 T3",
+     "kind": "sibling",
+     "types": [
+      "G1-684"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:spoken-written-words",
+     "id": "letter-woord-en-zin",
+     "title": "Letter, woord en zin",
+     "line": "K6.A",
+     "slo": "T2",
+     "kind": "sibling",
+     "types": [
+      "G1-685"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "de-letters-e-en-r",
+     "title": "De letters e en r",
+     "line": "K2.A",
+     "slo": "L5 T3",
+     "kind": "sibling",
+     "types": [
+      "G1-686"
+     ],
+     "from": [
+      "de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl1-taal-nieuwe-letters",
+   "slug": "letters-oo-n-p-t-ee-b-oe-a-groep-3",
+   "title": "Nieuwe letters: oo, n, p, t, ee, b, oe en a",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Letters leren groep 3: oo, n, p, t, ee, b, oe, a | Lessen",
+   "metaDescription": "{L} lessen in {W} weken aanvankelijk lezen: acht nieuwe letters, de woordjes de, een, het en ziet, plakken en lezen, en zelf woorden bouwen met letters.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "de-letters-oo-en-n",
+     "title": "De letters oo en n",
+     "line": "K2.A",
+     "slo": "L5 T3",
+     "kind": "sibling",
+     "types": [
+      "G1-688"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "de-letters-p-en-t",
+     "title": "De letters p en t",
+     "line": "K2.A",
+     "slo": "L5 T3",
+     "kind": "sibling",
+     "types": [
+      "G1-690"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:sight-words-reading",
+     "id": "leeswoordjes-in-een-keer-de-een-het",
+     "title": "Leeswoordjes in één keer: de, een, het",
+     "line": "K2.A",
+     "slo": "L5",
+     "kind": "existing",
+     "types": [
+      "K-389",
+      "K-392"
+     ]
+    },
+    {
+     "point": "1:phoneme-boxes",
+     "id": "plakken-en-lezen-welk-plaatje-hoort-erbij",
+     "title": "Plakken en lezen: welk plaatje hoort erbij?",
+     "line": "K6.B",
+     "slo": "L5",
+     "kind": "existing",
+     "types": [
+      "G1-314"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "de-letters-ee-en-b",
+     "title": "De letters ee en b",
+     "line": "K2.A",
+     "slo": "L5 T3",
+     "kind": "sibling",
+     "types": [
+      "G1-691"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "de-letters-oe-en-a",
+     "title": "De letters oe en a",
+     "line": "K2.A",
+     "slo": "L5 T3",
+     "kind": "sibling",
+     "types": [
+      "G1-693"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:cvc-build",
+     "id": "woorden-bouwen-met-letters",
+     "title": "Woorden bouwen met letters",
+     "line": "K6.B",
+     "slo": "L5 T3",
+     "kind": "existing",
+     "types": [
+      "K-231",
+      "K-224"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl1-taal-letters-schrijven",
+   "slug": "letters-en-woorden-schrijven-groep-3",
+   "title": "Letters en woorden schrijven",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Schrijven groep 3: letters en woorden | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken handschrift: kleine letters met romp, stok en staart, letters en woorden overtrekken, ruimte tussen de woorden en netjes overschrijven.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:handwriting-start-and-line",
+     "id": "romp-stok-en-staart-letters-op-de",
+     "title": "Romp, stok en staart: letters op de lijn",
+     "line": "K3.A",
+     "slo": "S3",
+     "kind": "sibling",
+     "types": [
+      "G1-731"
+     ],
+     "from": [
+      "sv"
+     ]
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "kleine-letters-overtrekken-en-zelf-schrijven",
+     "title": "Kleine letters overtrekken en zelf schrijven",
+     "line": "K3.A",
+     "slo": "S3",
+     "kind": "existing",
+     "types": [
+      "K-279",
+      "K-280"
+     ]
+    },
+    {
+     "point": "K:word-sentence-tracing",
+     "id": "woorden-overtrekken-en-zelf-schrijven",
+     "title": "Woorden overtrekken en zelf schrijven",
+     "line": "K3.A",
+     "slo": "S3",
+     "kind": "existing",
+     "types": [
+      "K-290",
+      "K-284"
+     ]
+    },
+    {
+     "point": "1:finger-spaces-neat-printing",
+     "id": "ruimte-tussen-de-woorden",
+     "title": "Ruimte tussen de woorden",
+     "line": "K3.A",
+     "slo": "S3",
+     "kind": "sibling",
+     "types": [
+      "G1-903"
+     ],
+     "from": [
+      "de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl1-taal-letters-tot-de-kerst",
+   "slug": "letters-d-z-ie-h-o-l-w-ij-groep-3",
+   "title": "Letters tot de kerst: d, z, ie, h, o, l, w en ij",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Letters leren groep 3: d, z, ie, h, o, l, w, ij | Lessen",
+   "metaDescription": "{L} lessen in {W} weken aanvankelijk lezen: acht letters tot de kerstvakantie, rijtjes met mkm-woorden, rijmwoorden en woorden die maar één letter verschillen.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "de-letters-d-en-z",
+     "title": "De letters d en z",
+     "line": "K2.A",
+     "slo": "L5 T3",
+     "kind": "sibling",
+     "types": [
+      "G1-694"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "de-letters-ie-en-h",
+     "title": "De letters ie en h",
+     "line": "K2.A",
+     "slo": "L5 T3",
+     "kind": "sibling",
+     "types": [
+      "G1-695"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "mkm-woorden-lezen-in-rijtjes",
+     "title": "Mkm-woorden lezen in rijtjes",
+     "line": "K2.A",
+     "slo": "L5",
+     "kind": "existing",
+     "types": [
+      "G1-330",
+      "G1-306"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "de-letters-o-en-l",
+     "title": "De letters o en l",
+     "line": "K2.A",
+     "slo": "L5 T3",
+     "kind": "sibling",
+     "types": [
+      "G1-697"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "de-letters-w-en-ij",
+     "title": "De letters w en ij",
+     "line": "K2.A",
+     "slo": "L5 T3",
+     "kind": "sibling",
+     "types": [
+      "G1-698"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "1:rhyming",
+     "id": "rijmwoorden-lezen-en-schrijven",
+     "title": "Rijmwoorden lezen en schrijven",
+     "line": "K3.B",
+     "slo": "L4 L5",
+     "kind": "existing",
+     "types": [
+      "G1-309",
+      "G1-343"
+     ]
+    },
+    {
+     "point": "K:words-one-letter-apart",
+     "id": "een-letter-anders-zak-of-zaak",
+     "title": "Eén letter anders: zak of zaak?",
+     "line": "K6.B",
+     "slo": "L5 T3",
+     "kind": "sibling",
+     "types": [
+      "K-664"
+     ],
+     "from": [
+      "en"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl1-taal-luisteren-en-vertellen",
+   "slug": "luisteren-vertellen-en-een-versje-groep-3",
+   "title": "Luisteren, vertellen en een versje",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Spreken en luisteren groep 3: vertellen | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken mondelinge taal in groep 3: een winters versje uit je hoofd, luisteren en doen, iets laten zien, vragen wat je niet snapt en je taalportret.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:recite-poem",
+     "id": "een-versje-uit-je-hoofd",
+     "title": "Een versje uit je hoofd",
+     "line": "K9.B",
+     "slo": "L3 M3",
+     "kind": "sibling",
+     "types": [
+      "G1-692"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "1:follow-oral-instructions",
+     "id": "luister-goed-en-doe-het",
+     "title": "Luister goed en doe het",
+     "line": "K2.A",
+     "slo": "M2",
+     "kind": "sibling",
+     "types": [
+      "G1-738"
+     ],
+     "from": [
+      "sv"
+     ]
+    },
+    {
+     "point": "1:show-and-tell",
+     "id": "laat-zien-en-vertel-mijn-spreekkaart",
+     "title": "Laat zien en vertel: mijn spreekkaart",
+     "line": "K3.A",
+     "slo": "M3",
+     "kind": "sibling",
+     "types": [
+      "G1-737"
+     ],
+     "from": [
+      "sv"
+     ]
+    },
+    {
+     "point": "1:ask-to-clear-it-up",
+     "id": "vragen-als-je-iets-niet-snapt",
+     "title": "Vragen als je iets niet snapt",
+     "line": "K4.B",
+     "slo": "M1",
+     "kind": "sibling",
+     "types": [
+      "G1-795"
+     ],
+     "from": [
+      "en"
+     ]
+    },
+    {
+     "point": "1:language-portrait",
+     "id": "mijn-talen-het-taalportret",
+     "title": "Mijn talen: het taalportret",
+     "line": "K7.A",
+     "slo": "T1",
+     "kind": "sibling",
+     "types": [
+      "G1-680"
+     ],
+     "from": [
+      "de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl1-taal-laatste-letters",
+   "slug": "laatste-letters-ui-ou-eu-ei-au-groep-3",
+   "title": "De laatste letters: u, j, g, ui, uu, f, ou, eu, ei en au",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Tweetekenklanken groep 3: ui, ou, eu, ei, au | Lessen",
+   "metaDescription": "{L} lessen in {W} weken: de laatste letters en tweetekenklanken van groep 3, klanken die op elkaar lijken, korte en lange klanken en woorden met oe, ui en oo lezen.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "de-letters-u-en-j",
+     "title": "De letters u en j",
+     "line": "K2.A",
+     "slo": "L5 T3",
+     "kind": "sibling",
+     "types": [
+      "G1-701"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "de-letters-g-en-ui",
+     "title": "De letters g en ui",
+     "line": "K2.A",
+     "slo": "L5 T3",
+     "kind": "sibling",
+     "types": [
+      "G1-702"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "1:digraphs",
+     "id": "tweetekenklanken-oe-ui-of-oo",
+     "title": "Tweetekenklanken: oe, ui of oo?",
+     "line": "K6.B",
+     "slo": "L5 T2",
+     "kind": "existing",
+     "types": [
+      "G1-380",
+      "G1-392"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "de-letters-uu-f-en-ou",
+     "title": "De letters uu, f en ou",
+     "line": "K2.A",
+     "slo": "L5 T3",
+     "kind": "sibling",
+     "types": [
+      "G1-703"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "1:long-or-short-vowel",
+     "id": "korte-of-lange-klank-man-of-maan",
+     "title": "Korte of lange klank: man of maan?",
+     "line": "K6.A",
+     "slo": "T2 L4",
+     "kind": "sibling",
+     "types": [
+      "G1-495"
+     ],
+     "from": [
+      "en",
+      "de"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "de-letters-eu-ei-en-au",
+     "title": "De letters eu, ei en au",
+     "line": "K2.A",
+     "slo": "L5 T3",
+     "kind": "sibling",
+     "types": [
+      "G1-705"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "1:similar-sounds",
+     "id": "lijkt-op-elkaar-ui-eu-of-oe",
+     "title": "Lijkt op elkaar: ui, eu of oe? b of p?",
+     "line": "K6.B",
+     "slo": "L4",
+     "kind": "sibling",
+     "types": [
+      "G1-699"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:word-picture-match",
+     "id": "woorden-lezen-zoek-het-plaatje",
+     "title": "Woorden lezen: zoek het plaatje",
+     "line": "K2.A",
+     "slo": "L5",
+     "kind": "existing",
+     "types": [
+      "K-324"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl1-taal-woorden-opschrijven",
+   "slug": "klankzuivere-woorden-schrijven-spelling-groep-3",
+   "title": "Hakken en opschrijven: klankzuiver spellen",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Spelling groep 3: klankzuivere woorden schrijven | Lessen",
+   "metaDescription": "{L} lessen in {W} weken spelling: woorden in klanken hakken en opschrijven, eerst met hokjes en een woordbank, daarna zelf, een klank wisselen en een klankdictee.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:spell-picture-words",
+     "id": "schrijf-het-woord-elke-klank-een-hokje",
+     "title": "Schrijf het woord: elke klank een hokje",
+     "line": "K6.B",
+     "slo": "T3",
+     "kind": "existing",
+     "types": [
+      "G1-301",
+      "G1-303"
+     ]
+    },
+    {
+     "point": "1:spell-picture-words",
+     "id": "schrijf-het-woord-bij-het-plaatje",
+     "title": "Schrijf het woord bij het plaatje",
+     "line": "K6.B",
+     "slo": "T3",
+     "kind": "existing",
+     "types": [
+      "G1-258",
+      "G1-259"
+     ]
+    },
+    {
+     "point": "1:add-change-take-away-a-sound",
+     "id": "verander-een-klank-van-kat-naar-kar",
+     "title": "Verander één klank: van kat naar kar",
+     "line": "K6.B",
+     "slo": "L4 T3",
+     "kind": "sibling",
+     "types": [
+      "G1-882"
+     ],
+     "from": [
+      "en"
+     ]
+    },
+    {
+     "point": "1:sound-dictation",
+     "id": "klankdictee-luister-hak-en-schrijf",
+     "title": "Klankdictee: luister, hak en schrijf",
+     "line": "K6.B",
+     "slo": "T3",
+     "kind": "needs",
+     "needs": "nl-literacy-15"
+    },
+    {
+     "point": "1:spell-picture-words",
+     "id": "zelf-schrijven-zonder-woordbank",
+     "title": "Zelf schrijven zonder woordbank",
+     "line": "K6.B",
+     "slo": "T3",
+     "kind": "existing",
+     "types": [
+      "G1-260",
+      "G1-291"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl1-taal-zinnen-lezen",
+   "slug": "zinnen-lezen-en-doen-groep-3",
+   "title": "Zinnen lezen en doen",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Zinnen lezen groep 3: lees, doe en vul aan | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken: zinnen lezen en kleuren, waar of niet waar, het goede woord in de zin, husselzinnen en vraagwoorden, met oefeningen op papier en scherm.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:read-and-follow",
+     "id": "lees-en-kleur-lees-en-omcirkel",
+     "title": "Lees en kleur, lees en omcirkel",
+     "line": "K2.A",
+     "slo": "L5 L2",
+     "kind": "existing",
+     "types": [
+      "G1-338",
+      "G1-251"
+     ]
+    },
+    {
+     "point": "1:cloze",
+     "id": "welk-woord-past-in-de-zin",
+     "title": "Welk woord past in de zin?",
+     "line": "K2.A",
+     "slo": "L5",
+     "kind": "existing",
+     "types": [
+      "G1-350",
+      "G1-368"
+     ]
+    },
+    {
+     "point": "1:read-and-follow",
+     "id": "waar-of-niet-waar-lees-en-controleer",
+     "title": "Waar of niet waar? Lees en controleer",
+     "line": "K2.A",
+     "slo": "L5",
+     "kind": "existing",
+     "types": [
+      "G1-341",
+      "G1-308"
+     ]
+    },
+    {
+     "point": "1:unscramble-sentence",
+     "id": "husselzinnen-zet-de-woorden-goed",
+     "title": "Husselzinnen: zet de woorden goed",
+     "line": "K6.A",
+     "slo": "T2",
+     "kind": "existing",
+     "types": [
+      "G1-282",
+      "G1-249"
+     ]
+    },
+    {
+     "point": "1:question-words",
+     "id": "wie-wat-of-waar",
+     "title": "Wie, wat of waar?",
+     "line": "K2.A",
+     "slo": "L3 T2",
+     "kind": "existing",
+     "types": [
+      "G1-353",
+      "G1-373"
+     ]
+    },
+    {
+     "point": "1:cloze",
+     "id": "zinnen-aanvullen",
+     "title": "Zinnen aanvullen",
+     "line": "K2.A",
+     "slo": "L5",
+     "kind": "existing",
+     "types": [
+      "G1-367",
+      "G1-366"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl1-taal-hoofdletters-en-alfabet",
+   "slug": "hoofdletters-punt-en-alfabet-groep-3",
+   "title": "Hoofdletters, de punt en het alfabet",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Hoofdletters en alfabet groep 3 | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken: hoofdletters herkennen en schrijven, een zin met hoofdletter en punt, het alfabet op volgorde en woorden op alfabetische volgorde zetten.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:letter-case",
+     "id": "grote-en-kleine-letter-bij-elkaar",
+     "title": "Grote en kleine letter bij elkaar",
+     "line": "K2.A",
+     "slo": "T2",
+     "kind": "existing",
+     "types": [
+      "K-222"
+     ]
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "hoofdletters-schrijven-ook-de-ij",
+     "title": "Hoofdletters schrijven, ook de IJ",
+     "line": "K3.A",
+     "slo": "S3",
+     "kind": "existing",
+     "types": [
+      "K-238",
+      "K-257"
+     ]
+    },
+    {
+     "point": "K:capital-letter",
+     "id": "een-zin-begint-met-een-hoofdletter-en",
+     "title": "Een zin begint met een hoofdletter en eindigt met een punt",
+     "line": "K6.B",
+     "slo": "T5",
+     "kind": "sibling",
+     "types": [
+      "G1-718"
+     ],
+     "from": [
+      "sv"
+     ]
+    },
+    {
+     "point": "K:alphabet-order",
+     "id": "het-alfabet-van-a-tot-z",
+     "title": "Het alfabet: van a tot z",
+     "line": "K6.B",
+     "slo": "T2",
+     "kind": "existing",
+     "types": [
+      "K-223",
+      "K-309"
+     ]
+    },
+    {
+     "point": "1:alphabetical-order",
+     "id": "woorden-op-alfabetische-volgorde",
+     "title": "Woorden op alfabetische volgorde",
+     "line": "K6.B",
+     "slo": "L2 T2",
+     "kind": "existing",
+     "types": [
+      "G1-262",
+      "G1-245"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl1-taal-medeklinkers-bij-elkaar",
+   "slug": "twee-medeklinkers-mmkm-mkmm-sch-ng-nk-groep-3",
+   "title": "Medeklinkers bij elkaar: stop, kast, school en ring",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Spelling groep 3: mmkm, mkmm, sch, ng, nk | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken lezen en schrijven van woorden met twee medeklinkers vooraan of achteraan, melk en arm, woorden met sch en woorden met ng en nk.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:blends-start",
+     "id": "twee-medeklinkers-vooraan-stoel-krab-vlag",
+     "title": "Twee medeklinkers vooraan: stoel, krab, vlag",
+     "line": "K6.B",
+     "slo": "L5 T3",
+     "kind": "sibling",
+     "types": [
+      "G1-493"
+     ],
+     "from": [
+      "en",
+      "de"
+     ]
+    },
+    {
+     "point": "1:blends-end",
+     "id": "twee-medeklinkers-achteraan-kast-tent-eend",
+     "title": "Twee medeklinkers achteraan: kast, tent, eend",
+     "line": "K6.B",
+     "slo": "L5 T3",
+     "kind": "sibling",
+     "types": [
+      "G1-591"
+     ],
+     "from": [
+      "en"
+     ]
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "lezen-stap-kast-en-plant",
+     "title": "Lezen: stap, kast en plant",
+     "line": "K2.A",
+     "slo": "L5",
+     "kind": "existing",
+     "types": [
+      "G1-333",
+      "G1-332"
+     ]
+    },
+    {
+     "point": "1:melk-arm-words",
+     "id": "melk-arm-en-wolk-je-hoort-meer",
+     "title": "Melk, arm en wolk: je hoort meer dan je schrijft",
+     "line": "K6.B",
+     "slo": "T3",
+     "kind": "needs",
+     "needs": "nl-literacy-16"
+    },
+    {
+     "point": "1:sch-words",
+     "id": "school-schaap-en-schrift",
+     "title": "School, schaap en schrift",
+     "line": "K6.B",
+     "slo": "T3 L5",
+     "kind": "needs",
+     "needs": "nl-literacy-17"
+    },
+    {
+     "point": "1:ng-and-nk",
+     "id": "ring-of-bank-woorden-met-ng-en",
+     "title": "Ring of bank? Woorden met ng en nk",
+     "line": "K6.B",
+     "slo": "T3 L5",
+     "kind": "needs",
+     "needs": "nl-literacy-18"
+    }
+   ]
+  },
+  {
+   "id": "nl1-taal-haai-beer-leeuw",
+   "slug": "woorden-met-aai-ooi-oei-eer-oor-eur-eeuw-ieuw-groep-3",
+   "title": "Haai, beer en leeuw: klanken die samen horen",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Groep 3: aai, ooi, oei, eer, oor, eur, eeuw | Lessen",
+   "metaDescription": "{L} lessen in {W} weken lezen en schrijven van woorden met aai, ooi en oei, met eer, oor en eur en met eeuw, ieuw en uw, en vlot lezen van kleine woordjes.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:aai-ooi-oei",
+     "id": "haai-kooi-en-boei",
+     "title": "Haai, kooi en boei",
+     "line": "K6.B",
+     "slo": "T3 L5",
+     "kind": "needs",
+     "needs": "nl-literacy-19"
+    },
+    {
+     "point": "1:eer-oor-eur",
+     "id": "beer-oor-en-deur",
+     "title": "Beer, oor en deur",
+     "line": "K6.B",
+     "slo": "T3 L5",
+     "kind": "needs",
+     "needs": "nl-literacy-20"
+    },
+    {
+     "point": "1:eeuw-ieuw-uw",
+     "id": "leeuw-nieuw-en-duw",
+     "title": "Leeuw, nieuw en duw",
+     "line": "K6.B",
+     "slo": "T3 L5",
+     "kind": "needs",
+     "needs": "nl-literacy-21"
+    },
+    {
+     "point": "1:flash-words",
+     "id": "flitswoorden-vlot-lezen-en-terugvinden",
+     "title": "Flitswoorden: vlot lezen en terugvinden",
+     "line": "K2.A",
+     "slo": "L5",
+     "kind": "sibling",
+     "types": [
+      "G1-967"
+     ],
+     "from": [
+      "de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl1-taal-verhalen-lezen",
+   "slug": "verhalen-lezen-en-navertellen-groep-3",
+   "title": "Verhalen lezen en navertellen",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Lezen groep 3: verhalen lezen en navertellen | Lessen",
+   "metaDescription": "{L} lessen in {W} weken: zelf een boekje lezen, vragen beantwoorden uit het verhaal, wie, waar en wat er gebeurt, plaatjes en zinnen op volgorde en vlotter lezen.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:read-decodable-text",
+     "id": "ik-lees-een-boekje-en-teken-erbij",
+     "title": "Ik lees een boekje en teken erbij",
+     "line": "K8.A",
+     "slo": "L5 L1",
+     "kind": "sibling",
+     "types": [
+      "K-628"
+     ],
+     "from": [
+      "en",
+      "de",
+      "sv"
+     ]
+    },
+    {
+     "point": "1:story-key-details",
+     "id": "zoek-het-antwoord-in-het-verhaal",
+     "title": "Zoek het antwoord in het verhaal",
+     "line": "K2.A",
+     "slo": "L3",
+     "kind": "sibling",
+     "types": [
+      "G1-579"
+     ],
+     "from": [
+      "en"
+     ]
+    },
+    {
+     "point": "1:characters-setting-events",
+     "id": "wie-waar-en-wat-gebeurt-er",
+     "title": "Wie, waar en wat gebeurt er?",
+     "line": "K9.A",
+     "slo": "L3 T2",
+     "kind": "sibling",
+     "types": [
+      "G1-580"
+     ],
+     "from": [
+      "en"
+     ]
+    },
+    {
+     "point": "1:story-sequencing",
+     "id": "wat-gebeurt-er-daarna",
+     "title": "Wat gebeurt er daarna?",
+     "line": "K9.A",
+     "slo": "L3",
+     "kind": "existing",
+     "types": [
+      "G1-400",
+      "G1-402"
+     ]
+    },
+    {
+     "point": "1:story-sequencing",
+     "id": "begin-midden-en-eind-van-een-verhaal",
+     "title": "Begin, midden en eind van een verhaal",
+     "line": "K9.A",
+     "slo": "L3 T2",
+     "kind": "existing",
+     "types": [
+      "G1-401"
+     ]
+    },
+    {
+     "point": "1:repeated-reading",
+     "id": "drie-keer-lezen-steeds-vlotter",
+     "title": "Drie keer lezen: steeds vlotter",
+     "line": "K2.A",
+     "slo": "L5",
+     "kind": "sibling",
+     "types": [
+      "G1-786"
+     ],
+     "from": [
+      "en"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl1-taal-twee-lettergrepen",
+   "slug": "woorden-met-twee-lettergrepen-lezen-groep-3",
+   "title": "Woorden met twee lettergrepen",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Lettergrepen groep 3: lange woorden lezen | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken: woorden in lettergrepen verdelen, de klinker in elke lettergreep, lettergrepen plakken, samenstellingen, en bakker, moeder en water lezen.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:syllables-split",
+     "id": "woorden-in-lettergrepen-verdelen",
+     "title": "Woorden in lettergrepen verdelen",
+     "line": "K6.A",
+     "slo": "T2 L5",
+     "kind": "existing",
+     "types": [
+      "G1-305",
+      "G1-325"
+     ]
+    },
+    {
+     "point": "1:syllable-vowel",
+     "id": "elke-lettergreep-heeft-een-klinker",
+     "title": "Elke lettergreep heeft een klinker",
+     "line": "K6.A",
+     "slo": "T2",
+     "kind": "existing",
+     "types": [
+      "G1-329"
+     ]
+    },
+    {
+     "point": "1:syllables-split",
+     "id": "welke-lettergreep-ontbreekt",
+     "title": "Welke lettergreep ontbreekt?",
+     "line": "K6.B",
+     "slo": "L5",
+     "kind": "existing",
+     "types": [
+      "G1-326",
+      "G1-327"
+     ]
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "lettergrepen-plakken-en-lezen",
+     "title": "Lettergrepen plakken en lezen",
+     "line": "K2.A",
+     "slo": "L5",
+     "kind": "existing",
+     "types": [
+      "G1-331",
+      "G1-334"
+     ]
+    },
+    {
+     "point": "1:compound-and-two-part-words",
+     "id": "lange-woorden-in-twee-stukken-voet-bal",
+     "title": "Lange woorden in twee stukken: voet-bal",
+     "line": "K6.A",
+     "slo": "L5 T2",
+     "kind": "sibling",
+     "types": [
+      "G1-602"
+     ],
+     "from": [
+      "en"
+     ]
+    },
+    {
+     "point": "1:two-syllable-words-soft-e",
+     "id": "bakker-moeder-en-water-zo-lees-je",
+     "title": "Bakker, moeder en water: zo lees je lange woorden",
+     "line": "K2.A",
+     "slo": "L5",
+     "kind": "needs",
+     "needs": "nl-literacy-22"
+    }
+   ]
+  },
+  {
+   "id": "nl1-taal-woorden-en-betekenis",
+   "slug": "de-of-het-meervoud-tegenstellingen-groep-3",
+   "title": "De of het, meervoud en tegenstellingen",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Taal groep 3: de of het en tegenstellingen | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken woordenschat en taal: de of het voor het woord, één en meer, tegenstellingen, twee woorden met dezelfde betekenis en woorden in een groep.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:articles",
+     "id": "de-of-het-sorteer-de-woorden",
+     "title": "De of het? Sorteer de woorden",
+     "line": "K6.B",
+     "slo": "T2",
+     "kind": "existing",
+     "types": [
+      "G1-292"
+     ]
+    },
+    {
+     "point": "K:singular-plural",
+     "id": "een-en-meer-enkelvoud-en-meervoud",
+     "title": "Eén en meer: enkelvoud en meervoud",
+     "line": "K6.A",
+     "slo": "T2",
+     "kind": "existing",
+     "types": [
+      "K-287",
+      "K-303"
+     ]
+    },
+    {
+     "point": "1:opposites",
+     "id": "tegenstellingen-groot-en-klein",
+     "title": "Tegenstellingen: groot en klein",
+     "line": "K2.A",
+     "slo": "T2 L2",
+     "kind": "existing",
+     "types": [
+      "G1-307",
+      "G1-337"
+     ]
+    },
+    {
+     "point": "1:synonyms",
+     "id": "twee-woorden-een-plaatje",
+     "title": "Twee woorden, één plaatje",
+     "line": "K2.A",
+     "slo": "M3",
+     "kind": "existing",
+     "types": [
+      "G1-395"
+     ]
+    },
+    {
+     "point": "1:words-by-category",
+     "id": "een-merel-is-een-vogel-die-zingt",
+     "title": "Een merel is een vogel die zingt",
+     "line": "K2.A",
+     "slo": "M3",
+     "kind": "sibling",
+     "types": [
+      "G1-608"
+     ],
+     "from": [
+      "en"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl1-taal-weetjes-lezen",
+   "slug": "informatieve-teksten-lezen-groep-3",
+   "title": "Weetjes lezen en iets uitzoeken",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Informatieve teksten groep 3: weetjes lezen | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken: verhaal of weetjes herkennen, vragen bij een informatief tekstje, een stappenplan met plaatjes lezen en een antwoord opzoeken op een kaart.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:story-or-information",
+     "id": "verhaal-of-weetjes",
+     "title": "Verhaal of weetjes?",
+     "line": "K2.B",
+     "slo": "L2 L3",
+     "kind": "sibling",
+     "types": [
+      "G1-792"
+     ],
+     "from": [
+      "en"
+     ]
+    },
+    {
+     "point": "1:info-text-key-details",
+     "id": "zoek-het-antwoord-in-de-weetjestekst",
+     "title": "Zoek het antwoord in de weetjestekst",
+     "line": "K2.A",
+     "slo": "L2",
+     "kind": "sibling",
+     "types": [
+      "G1-575"
+     ],
+     "from": [
+      "en"
+     ]
+    },
+    {
+     "point": "1:read-picture-instructions",
+     "id": "lees-het-stappenplan",
+     "title": "Lees het stappenplan",
+     "line": "K2.A",
+     "slo": "L2",
+     "kind": "sibling",
+     "types": [
+      "G1-749"
+     ],
+     "from": [
+      "sv"
+     ]
+    },
+    {
+     "point": "1:research-card",
+     "id": "vraagkaart-ik-zoek-het-op",
+     "title": "Vraagkaart: ik zoek het op",
+     "line": "K3.C",
+     "slo": "L2 S1",
+     "kind": "sibling",
+     "types": [
+      "G1-801"
+     ],
+     "from": [
+      "en"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl1-taal-zelf-schrijven",
+   "slug": "zelf-zinnen-en-verhaaltjes-schrijven-groep-3",
+   "title": "Zelf zinnen en verhaaltjes schrijven",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Stellen groep 3: zinnen en verhaaltjes schrijven | Lessen",
+   "metaDescription": "{L} lessen in {W} weken: een zin bij een plaatje, een lijstje en een briefje, een rijmpje, een belevenis in drie stukjes, je mening en je eigen tekst nakijken.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:write-a-sentence",
+     "id": "een-zin-bij-een-plaatje",
+     "title": "Een zin bij een plaatje",
+     "line": "K3.A",
+     "slo": "S1 T5",
+     "kind": "sibling",
+     "types": [
+      "G1-708"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "1:list-and-note",
+     "id": "een-lijstje-en-een-briefje",
+     "title": "Een lijstje en een briefje",
+     "line": "K3.A",
+     "slo": "S1",
+     "kind": "sibling",
+     "types": [
+      "G1-741"
+     ],
+     "from": [
+      "sv"
+     ]
+    },
+    {
+     "point": "1:rhyming",
+     "id": "maak-zelf-een-rijmpje",
+     "title": "Maak zelf een rijmpje",
+     "line": "K3.B",
+     "slo": "L4 S1",
+     "kind": "existing",
+     "types": [
+      "G1-344",
+      "G1-345"
+     ]
+    },
+    {
+     "point": "1:true-story-plan-and-draft",
+     "id": "dit-is-echt-gebeurd-eerst-toen-tot",
+     "title": "Dit is echt gebeurd: eerst, toen, tot slot",
+     "line": "K3.B",
+     "slo": "S1 S2",
+     "kind": "sibling",
+     "types": [
+      "G1-616"
+     ],
+     "from": [
+      "en"
+     ]
+    },
+    {
+     "point": "1:opinion-and-reason",
+     "id": "ik-vind-omdat",
+     "title": "Ik vind …, omdat …",
+     "line": "K3.A",
+     "slo": "S1 M1",
+     "kind": "sibling",
+     "types": [
+      "G1-618"
+     ],
+     "from": [
+      "en"
+     ]
+    },
+    {
+     "point": "1:revise-and-edit-checklist",
+     "id": "lees-je-tekst-na-en-maak-hem",
+     "title": "Lees je tekst na en maak hem beter",
+     "line": "K5.A",
+     "slo": "S2",
+     "kind": "sibling",
+     "types": [
+      "G1-742"
+     ],
+     "from": [
+      "sv"
+     ]
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "nl1-taal-start",
+   "nl1-taal-eerste-letters",
+   "nl1-taal-nieuwe-letters",
+   "nl1-taal-letters-schrijven",
+   "nl1-taal-letters-tot-de-kerst",
+   "nl1-taal-luisteren-en-vertellen",
+   "nl1-taal-laatste-letters",
+   "nl1-taal-woorden-opschrijven",
+   "nl1-taal-zinnen-lezen",
+   "nl1-taal-hoofdletters-en-alfabet",
+   "nl1-taal-medeklinkers-bij-elkaar",
+   "nl1-taal-haai-beer-leeuw",
+   "nl1-taal-verhalen-lezen",
+   "nl1-taal-twee-lettergrepen",
+   "nl1-taal-woorden-en-betekenis",
+   "nl1-taal-weetjes-lezen",
+   "nl1-taal-zelf-schrijven"
+  ]
+ }
+}

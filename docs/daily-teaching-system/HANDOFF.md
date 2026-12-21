@@ -1,6 +1,6 @@
 # Daily Teaching System: handoff (rewritten 2026-12-13 for cost; history in LOG.md, traps in TRAPS.md)
 
-## START HERE (2026-12-21, Swedish NOSO-3 live) — replace this section at the end of every step; never stack notes
+## START HERE (2026-12-21, Swedish NO/SO units live) — replace this section at the end of every step; never stack notes
 
 1. **Measure:** `node scripts/daily/status.js` → `STATUS.md` (measured rows per language + the document index). The
    measurement wins over any prose.
@@ -19,8 +19,8 @@
    - Trap: stage the ignored data banks with `git add -f` FIRST, then check that every file the new types `require` is
      tracked (`Module._load` hook over the type files), then commit.
    **Order (PLAN §0.4): SWEDISH NOW** → French → Norwegian → Dutch → the long build (DEFECT-QUEUE batch + ONE maker
-   release) → fi, da, it, es-MX, pt-BR. Swedish today: 65 units (math 32, literacy 33) / 407 lessons; missing K/1-3
-   world (NO/SO), P theme, thinking; curriculum lines 64/143 (no units: lgr22-no, -so, -teknik, -idrott).
+   release) → fi, da, it, es-MX, pt-BR. Swedish today: 102 units (math 32, literacy 33, NO 18, SO 19) / 565 lessons;
+   Lgr22 lines taught: NO 14/14, SO 27/27, teknik 9/9, idrott 2/10; missing: NO/SO checks + sub days (e2), P theme, thinking.
    Recipes of the English + German batches (reuse for every language): Level Set publish (item 6); TRAPS "Adding a lesson
    to a live unit"; German G6 chain = `lcs-stage-d\stage-f\vorschule-de\g6\` (place-add, kita-defs, notes apply,
    cites-from-list, assemble, apply-pacing-to-defs, units gates, `build-checks --unit=` for each T3 fail, `--screen` +
@@ -38,7 +38,7 @@
    check changes). Open for the owner: the live walk with his own account (PART-9 §9 step 5). Numbers-only.
    **SEO of every new page (standing rule):** hubs indexable with unique titles; single books noindex under their hubs;
    new unit descriptions final at first publish; `scripts/daily/gate-visible.js` per product × language.
-   **SWEDISH items, in this order (NEXT = e; a, b, c, d are done):**
+   **SWEDISH items, in this order (NEXT = e2; a, b, c, d, e are done):**
    - (a) DONE 2026-12-13 (`d7a0d736e`, live): vikarielektioner svenska åk 3, 32 lessons, 14 units against a 25 budget.
      Reusable for any language: `byPack` (one lesson's own script text) and `scripts/sub-plans/skip-pages-lessons.json`
      (pages one year's lessons skip while their defect waits in DEFECT-QUEUE).
@@ -56,21 +56,25 @@
      Swedish, 15 drawings (server copy complete, 632), 26 teaching points, Level Set **yfv** 449 noindex pages (PDF only).
      Reusable: factory `types/_shared/noso-sv-3.js` (`makeNoso3Type`, `withSwedish3`), modes in `noso-sv-3-{no,so}.js`,
      gate `qa/verify-noso-sv-3.js`. Trap: a cloned points script keeps the old id range in its coverage check.
-   - (e) **NEXT — NO/SO units F–3. Budget ≤ 80 units** (PLAN §0.3 row 4, 40 per subject: note writers ≈ 45, one reviewer
-     ≈ 10, main ≈ 25). All worksheets exist. 157 lessons in `match.sv.{no,so}.json`: NO K 12, 1 22, 2 22, 3 21; SO K 12,
-     1 22, 2 24, 3 22 (`design.sv.{no,so}.json` holds the units, weeks and Lgr22 cites).
-     1. `final` in each match row = the types with a live Swedish page. Grade 3 is decided (mapped by hand); K–2 was filled by
-        script (the NOSO type of the lesson first, then the older match): check each against the lesson while drafting.
-     2. Six lessons have no `final`: so-1-013 (jag och min klass; K-705), 1-018 (familjers högtider; K-715), 1-028 (fråga
-        någon äldre; G1-657), 2-035 (klassråd; G3-709), 2-037 (barnkonventionen; G3-708), 2-055 (allemansrätten; K-746).
-        First look for a live Swedish page that fits (the NOSO-1/2 types); else teacher-led without a page.
-     3. Units by the row-4 chain of PLAN §0.3 (`draft-defs.js --repeat --write` → notes by 2 writers, `author-sheet.js` →
-        one reviewer, `dump-units-review.js` → fixes → `notes/apply.js`, `assemble.js`, pacing, gates, guides, packs, year
-        plans, uploads). Precedents: German Sachunterricht (`design.de.sachunterricht.json`), `place-ready.sv.math.js`.
-     4. Visible: homepage room, unit and plan hubs, menu, related pages for the new subjects (`gate-visible.js`), looks,
-        then deploy and verify live. Then `curriculum-breadth.js` (rows lgr22-no, -so, -teknik).
-   - (e2) After (e), its own session, ≤ 40 units: NO/SO sub plans, unit checks with screen forms, checks of the year,
-     checklist pages (the Sachunterricht order).
+   - (e) DONE 2026-12-21 (`c1ee874a2`, live): NO/SO units F–3: 37 units (NO 18, SO 19), 158 lessons, 8 year plans, guides and
+     plan PDFs uploaded (866 files). 17 units against 80. Subjects `science` = "NO", `social` = "SO". Placement =
+     `scripts/units/year/place-ready-noso.sv.js` (`--replace` writes the units again; then `apply-pacing-to-defs.js`,
+     `assemble.js --loc=sv`), notes `scripts/units/notes/sv-{no,so}-{k,1,2,3}.js`, taught lines
+     `scripts/units/year/crosswalk-noso.sv.js` (idempotent; then `build-sv.js`). Author sheets with the text every page
+     prints: `lcs-stage-d\stage-f\noso-sv\units\SHEET-{no,so}.md` (use them for the check items and the sub-day scripts).
+   - (e2) **NEXT — NO/SO unit checks, checks of the year, sub days, checklist pages. Budget ≤ 40 units** (one writer ≈ 15,
+     one reviewer ≈ 8, main ≈ 17). `coverage-known.sv.json` lists the exact gaps; at the end only
+     `placement:multiplication-facts` and `weeks:plan-k-literacy` may stand there.
+     1. 37 unit checks: `scripts/assessments/lists/sv.json` (part directions per type) → `assemble.js` → `build-checks.js
+        --loc=sv` (+ `--screen`, `build-teacher-pages.js`) → `upload-check-screens.sh sv` + `upload-teacher-files.sh sv`. A unit
+        needs 3 lessons with check cards. German precedent: LOG 2026-12-08, commit `4a76e565b`, `stage-f\sach-de\BRIEF-CHECKS.md`.
+     2. 24 checks of the year (K-3 × NO/SO × start, middle, end): `scripts/assessments/year/draft.js --loc=sv`. The page texts for
+        NO/SO stand in `assessments/ui.sv.json` already (yearMeta_*, yearLeadEntry_*, yearPageMetaTitle_*): make them true to the built checks.
+     3. Sub days for NO and SO per week (precedent commit `087a8cd01`, `texts/de-sach-weeks.js`, `BRIEF-SUBDAYS.md`; Swedish pattern
+        `texts/sv-3-weeks.js`), incl. the four weeks without any: K week 30, åk 2 weeks 32-34.
+     4. Checklist pages lgr22-no, -so, -teknik (`curriculum-pages/lists/build-sv-defs.js` → `assemble.js` → gates).
+     5. When live, name NO and SO in the hub texts that still say "matematik och svenska": `sub-plans/ui.sv.json` hubMetaTitle,
+        hubMetaDescription, hubWeeksLead (+ hubWeeksSubject_science/_social); `assessments/ui.sv.json` hubMetaDescription.
    - (f) **Part 11.8 Swedish** native audit of the product-page strings (German precedent `5db08306f`).
    - (g) Swedish readers 60 → 300; förskoleklass svenska 17/28 weeks; placement multiplication facts (the G1 ruling);
      sub-plans hubLead (as G3); Swedish defect items go in the six-language batch after nl.
@@ -97,11 +101,11 @@
 ## The prompt for the next session (operator 2026-12-21: written at the end of EVERY session, and given to him in the last message)
 
 ```
-/goal Complete the next step of the "indispensable daily teaching system": SWEDISH item (e) — the science and social studies UNITS for förskoleklass to åk 3 (NO and SO: lesson plans, teacher notes, guides, packs and year plans), live, verified and logged. The goal is met when this ONE step is finished and the prompt for the next session is written; the whole transformation is not this session's goal.
+/goal Complete the next step of the "indispensable daily teaching system": SWEDISH item (e2) — the CHECKS and SUB DAYS for NO and SO, förskoleklass to åk 3 (37 unit checks with their screen forms, 24 checks of the year, NO and SO lessons for the substitute teacher, the Lgr22 checklist pages for NO, SO and teknik), live, verified and logged. The goal is met when this ONE step is finished and the prompt for the next session is written; the whole transformation is not this session's goal.
 
 1. Start: run `node scripts/daily/status.js`. Read docs/daily-teaching-system/STATUS.md (Swedish), PLAN.md §0, HANDOFF.md START HERE and the last LOG.md entry, nothing more. Where they disagree, the measurement wins. Do not re-plan and do not redo what exists.
-2. Do the step as HANDOFF item (e) describes it: all 157 lessons of the Swedish NO/SO year placed in their units with the worksheets that are already live (the list is in the match files, field `final`); the 6 lessons without one get an existing page made Swedish, or run as a teacher-led lesson. No new worksheet batch and no new drawings. Reuse the German Sachunterricht and the Swedish mathematics/svenska unit recipes. One review (Swedish teacher + pedagogy) over all the notes, one round of fixes, one build. The new subjects are visible everywhere on the Swedish site (homepage, hubs, menu, related pages).
-3. Budget: at most 80 units for the step. State the cost in one line before any large job. At most 2 opus agents at a time, each with its own files and a PRIMER; no fan-outs. Measure with `node scripts/daily/session-cost.js` halfway and at the end. If the step is heading over budget, stop, take the cheaper way and tell me.
+2. Do the step as HANDOFF item (e2) describes it. Everything it needs exists: the 37 units, their notes, their worksheets and the sheets with every printed text. No new worksheet batch and no new drawings. Reuse the German Sachunterricht recipes for checks and sub days and the Swedish mathematics/svenska ones. One review (Swedish teacher + pedagogy) over all checks and sub-day scripts together, one round of fixes, one build. At the end the Swedish coverage list holds only its two old rulings, and the hub pages for checks and sub lessons name NO and SO.
+3. Budget: at most 40 units for the step. State the cost in one line before any large job. At most 2 opus agents at a time, each with its own files and a PRIMER; no fan-outs. Measure with `node scripts/daily/session-cost.js` halfway and at the end. If the step is heading over budget, stop, take the cheaper way and tell me.
 4. Quality never drops: native-speaker check and pedagogical check before publishing, one right answer, no answer tells, the picture shows what the word says, every gate run, sample pages read by you.
 5. All rules of CLAUDE.md, MEMORY.md and PLAN §0 apply. Decide technical things yourself and report in plain words. Ask me first only for what the rules reserve for me (unlocking protected files, removing live content, sign-in or e-mail code).
 6. End of session, always: everything deployed and checked live; LOG.md (max 10 lines, units against budget), HANDOFF START HERE, STATUS.md, DEFECT-QUEUE.md and the memory notes updated; everything committed and pushed; your own leftovers deleted. Then write me the prompt for the next session in the same form as this one, with its step and its budget, and tell me plainly what is done and what is left.

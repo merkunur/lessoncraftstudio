@@ -2926,3 +2926,12 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - `match.sv.{no,so}.json` now holds `final` (the live Swedish types) for 151 of the 157 NO/SO lessons F–3; six named in HANDOFF (e).
 - DEFECT-QUEUE: sv G2-749 (same map, islands missing on the live pages).
 - Next: SWEDISH (e) NO/SO units F–3, ≤ 80 units; then (e2) sub plans, checks, checklist pages.
+
+**2026-12-21 (night, 2) — Swedish NO/SO UNITS LIVE (`c1ee874a2`), förskoleklass–åk 3.** ≈ 17 units against 80 (main ≈ 8.5, two note writers 6, review 2.5).
+- 37 units (NO 18, SO 19), 158 lessons, 8 year plans, 37 guides + 8 plan PDFs; every lesson on worksheets that were already live, the six without one included (none teacher-led). No new worksheet or drawing.
+- Notes written from the text every page prints (`noso-sv\units\SHEET-*.md`); one review: 40 findings, 5 must, the 33 on notes applied, the 7 on pages in DEFECT-QUEUE. The animal lesson hands out level 3 only (level 2 of G1-202/G1-206 allows two answers).
+- Lgr22 lines taught: NO 14/14, SO 27/27, teknik 9/9. Homepage door, hub title and hub name NO and SO.
+- Live: 4,119 checks pass; 41 of 41 worksheet pages link to their NO/SO unit; 118 Swedish unit/plan pages in the sitemap; server teacher files = PC (866).
+- New gaps until (e2), listed in `coverage-known.sv.json`: 37 unit checks, 24 checks of the year, 4 sub weeks.
+- Trap: a new plan subject makes the assessments gate ask for its year-check texts (`ui.<l>.json` yearMeta_*, yearLeadEntry_*) at once.
+- Next: SWEDISH (e2) NO/SO checks, sub days, checklist pages, ≤ 40 units.

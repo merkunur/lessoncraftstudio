@@ -45,15 +45,15 @@ Prepared work in lcs-stage-d/stage-f: batch-de-1, batch-de-2a, batch-de-2b, batc
 
 | Content type | Measured | |
 |---|---|---|
-| Units (live, by subject) | math 32, literacy 33 | ✅ |
-| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 65 of 203 units, 407 of 1327 lessons; short (lessons, band subject): K literacy 35/96, K math 34/64, 1-3 literacy 176/282, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 0/6, 1-3 thinking 0/14 | ❌ |
-| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 64 of 143 objectives taught or ruled out in 7 frameworks; no units: lgr22-no, lgr22-so, lgr22-teknik, lgr22-idrott | ❌ |
-| Unit checks (live units with a check; preschool themes: observation checklist) | 65 of 65 | ✅ |
+| Units (live, by subject) | math 32, literacy 33, science 18, social 19 | ✅ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 102 of 203 units, 565 of 1327 lessons; short (lessons, band subject): K literacy 35/96, K math 34/64, 1-3 literacy 176/282, K world 24/100, 1-3 world 134/375, P theme 0/204, K thinking 0/6, 1-3 thinking 0/14 | ❌ |
+| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 123 of 143 objectives taught or ruled out in 7 frameworks | ❌ |
+| Unit checks (live units with a check; preschool themes: observation checklist) | 65 of 102 | ❌ |
 | Checks of the year | math 12, literacy 12 | ✅ |
 | Placement checks | 8 | ✅ |
 | Sub plans (Vertretung etc.) | math 138, literacy 116 | ✅ |
-| Checklist / curriculum pages | 2 live; owed by the taught subjects: none | ✅ |
-| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 2 gaps: placement 1, weeks 1. | ❌ |
+| Checklist / curriculum pages | 2 live; owed by the taught subjects: sv/lgr22-so (too few taught for a page: sv/lgr22-no, sv/lgr22-teknik) | ❌ |
+| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 67 gaps: check 37, placement 1, subday 4, weeks 1, year 24. | ❌ |
 | Readers (Part 8): 300 books | 60 of 300 books, hubs live | ❌ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 

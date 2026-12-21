@@ -1,0 +1,759 @@
+{
+ "$comment": "Dutch natuur en techniek year, groep 3 (grade 1), from docs/daily-teaching-system/year/YEAR-ADAPT.nl.science.md (2026-12-21). A lesson with \"needs\" waits for the new page of that number (its point is new when points.json does not hold it); kind sibling = a type that must first be made native for nl. kind and line are notes for the builder. draft-defs is run with --repeat --routines: a lesson with one page carries a hands-on routine in its note.",
+ "units": [
+  {
+   "id": "nl1-nt-het-bos-in-de-herfst",
+   "slug": "het-bos-in-de-herfst-groep-3",
+   "title": "Het bos in de herfst",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Herfst groep 3: bomen, blad en paddenstoelen",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 herkent bomen aan blad en vrucht, benoemt een paddenstoel, kijkt wanneer fruit rijp is en leert hoe dieren de winter doorkomen.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:tree-parts",
+     "types": [
+      "G1-754"
+     ],
+     "id": "de-boom",
+     "title": "De boom: wortel, stam, takken en kroon",
+     "kind": "sibling",
+     "line": "KD41 KD40"
+    },
+    {
+     "point": "1:tree-leaves-fruits",
+     "types": [
+      "G1-764"
+     ],
+     "id": "eikel-kastanje-beukennootje",
+     "title": "Eikel, kastanje, beukennootje: van welke boom?",
+     "kind": "sibling",
+     "line": "KD40"
+    },
+    {
+     "point": "1:conifers",
+     "types": [
+      "G1-951"
+     ],
+     "id": "naaldbomen",
+     "title": "Naaldbomen: spar, den en lariks",
+     "kind": "sibling",
+     "line": "KD40"
+    },
+    {
+     "point": "1:mushrooms-look-never-taste",
+     "types": [
+      "G1-769"
+     ],
+     "id": "paddenstoelen",
+     "title": "Paddenstoelen: kijken mag, eten niet",
+     "kind": "sibling",
+     "line": "KD40 KD41"
+    },
+    {
+     "point": "K:fruit-vegetable",
+     "types": [
+      "G1-763"
+     ],
+     "id": "wat-is-er-wanneer-rijp",
+     "title": "Wat is er wanneer rijp? De oogstkalender",
+     "kind": "sibling",
+     "line": "KD40 KD43"
+    },
+    {
+     "point": "K:seasons",
+     "types": [
+      "K-341"
+     ],
+     "id": "teken-de-boom-in-vier-seizoenen",
+     "title": "Teken de boom in vier seizoenen",
+     "kind": "existing",
+     "line": "KD46 KD40"
+    },
+    {
+     "point": "K:seasons",
+     "types": [
+      "G1-753"
+     ],
+     "id": "dieren-in-de-winter",
+     "title": "Dieren in de winter: slapen, blijven of vertrekken",
+     "kind": "sibling",
+     "line": "KD40"
+    }
+   ]
+  },
+  {
+   "id": "nl1-nt-dieren-dichtbij",
+   "slug": "dieren-dichtbij-groep-3",
+   "title": "Dieren dichtbij: huisdier en boerderij",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Dieren groep 3: huisdieren en de boerderij",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 zorgt voor een huisdier, let op wat hond en kat laten zien, sorteert dieren op hun huid en ontdekt wat we van dieren krijgen.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:pet-care",
+     "types": [
+      "G1-761"
+     ],
+     "id": "zorgen-voor-een-huisdier",
+     "title": "Zorgen voor een huisdier",
+     "kind": "sibling",
+     "line": "KD40 KD39"
+    },
+    {
+     "point": "1:dog-cat-body-language",
+     "types": [
+      "G1-768"
+     ],
+     "id": "wat-zegt-de-hond",
+     "title": "Wat zegt de hond? Wat zegt de kat?",
+     "kind": "sibling",
+     "line": "KD40 KD35"
+    },
+    {
+     "point": "1:animal-products",
+     "types": [
+      "G1-751"
+     ],
+     "id": "wat-krijgen-we-van-dieren",
+     "title": "Wat krijgen we van dieren? Melk, ei, wol, honing",
+     "kind": "sibling",
+     "line": "KD40 KD44"
+    },
+    {
+     "point": "1:animal-classes-coverings",
+     "types": [
+      "G1-201",
+      "G1-205"
+     ],
+     "id": "haren-veren-schubben",
+     "title": "Haren, veren, schubben: wie heeft wat?",
+     "kind": "existing",
+     "line": "KD41"
+    },
+    {
+     "point": "1:habitats-needs",
+     "types": [
+      "G1-202",
+      "G1-406",
+      "G1-398"
+     ],
+     "id": "waar-leven-de-dieren",
+     "title": "Waar leven de dieren?",
+     "kind": "existing",
+     "line": "KD40"
+    },
+    {
+     "point": "1:habitats-needs",
+     "types": [
+      "G1-206",
+      "G1-407"
+     ],
+     "id": "wat-eten-de-dieren-en-wat",
+     "title": "Wat eten de dieren en wat hebben ze nodig?",
+     "kind": "existing",
+     "line": "KD40"
+    }
+   ]
+  },
+  {
+   "id": "nl1-nt-licht-en-schaduw",
+   "slug": "licht-spiegels-en-schaduw-groep-3",
+   "title": "Licht, spiegels en schaduw",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Licht en schaduw groep 3: proefjes met licht",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 onderzoekt wat je zonder licht ziet, waar licht doorheen gaat, wat een spiegel doet en stuurt een geheim bericht met een zaklamp.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:see-with-light",
+     "types": [
+      "G1-629"
+     ],
+     "id": "de-kijkdoos",
+     "title": "De kijkdoos: kun je iets zien zonder licht?",
+     "kind": "sibling",
+     "line": "KD42"
+    },
+    {
+     "point": "1:light-through-materials",
+     "types": [
+      "G1-630"
+     ],
+     "id": "gaat-het-licht-erdoor",
+     "title": "Gaat het licht erdoor?",
+     "kind": "sibling",
+     "line": "KD42"
+    },
+    {
+     "point": "1:mirrors-bounce-light",
+     "types": [
+      "G1-631"
+     ],
+     "id": "een-spiegel-kaatst-het-licht-terug",
+     "title": "Een spiegel kaatst het licht terug",
+     "kind": "sibling",
+     "line": "KD42"
+    },
+    {
+     "point": "1:light-messages",
+     "types": [
+      "G1-633"
+     ],
+     "id": "een-bericht-seinen-met-de-zaklamp",
+     "title": "Een bericht seinen met de zaklamp",
+     "kind": "sibling",
+     "line": "KD42 KD45"
+    },
+    {
+     "point": "1:light-inventions",
+     "types": [
+      "G1-870"
+     ],
+     "id": "lampen-helpen-ons",
+     "title": "Lampen helpen ons: van kaars tot vuurtoren",
+     "kind": "sibling",
+     "line": "KD44"
+    }
+   ]
+  },
+  {
+   "id": "nl1-nt-winter-weer-en-vogels",
+   "slug": "winter-weer-en-vogels-groep-3",
+   "title": "Winter: het weer en de vogels",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Winter en weer groep 3: vogels, sporen, weer",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 leest een weerbericht, houdt het weer van het jaar bij, telt vogels bij de voederplank en zoekt uit welke vogels hier blijven.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:weather",
+     "types": [
+      "G1-362",
+      "G1-363"
+     ],
+     "id": "weerwoorden-en-het-weerbericht-van",
+     "title": "Weerwoorden en het weerbericht van de week",
+     "kind": "existing",
+     "line": "KD43"
+    },
+    {
+     "point": "1:weather-through-the-seasons",
+     "types": [
+      "G1-162"
+     ],
+     "id": "het-weer-door-het-jaar",
+     "title": "Het weer door het jaar",
+     "kind": "sibling",
+     "line": "KD43 KD46"
+    },
+    {
+     "point": "1:winter-birds",
+     "types": [
+      "G1-957"
+     ],
+     "id": "vogels-tellen-bij-de-voederplank",
+     "title": "Vogels tellen bij de voederplank",
+     "kind": "sibling",
+     "line": "KD40"
+    },
+    {
+     "point": "1:migrating-birds",
+     "types": [
+      "G1-952"
+     ],
+     "id": "trekvogels-en-standvogels",
+     "title": "Trekvogels en standvogels",
+     "kind": "sibling",
+     "line": "KD40"
+    },
+    {
+     "point": "1:animal-tracks",
+     "types": [
+      "G1-772"
+     ],
+     "id": "sporen",
+     "title": "Sporen: wie liep hier?",
+     "kind": "sibling",
+     "line": "KD40"
+    }
+   ]
+  },
+  {
+   "id": "nl1-nt-lichaam-en-gezond-eten",
+   "slug": "lichaam-zintuigen-gezond-eten-groep-3",
+   "title": "Mijn lichaam, zintuigen en gezond eten",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Lichaam en gezond eten groep 3: Schijf van Vijf",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 schrijft de lichaamsdelen, doet proefjes met de zintuigen, leert goed poetsen en vult de broodtrommel met de Schijf van Vijf.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "1:body-parts",
+     "types": [
+      "G1-356"
+     ],
+     "id": "de-delen-van-mijn-lichaam-schrijven",
+     "title": "De delen van mijn lichaam schrijven",
+     "kind": "existing",
+     "line": "KD41"
+    },
+    {
+     "point": "K:human-body",
+     "types": [
+      "K-344"
+     ],
+     "id": "mijn-gezicht",
+     "title": "Mijn gezicht: woorden erbij schrijven",
+     "kind": "existing",
+     "line": "KD41"
+    },
+    {
+     "point": "1:five-senses",
+     "types": [
+      "G1-357",
+      "G1-358"
+     ],
+     "id": "met-welk-zintuig-merk-je",
+     "title": "Met welk zintuig merk je het?",
+     "kind": "existing",
+     "line": "KD41"
+    },
+    {
+     "point": "1:five-senses",
+     "types": [
+      "G1-360",
+      "G1-359"
+     ],
+     "id": "zintuigwoorden",
+     "title": "Zintuigwoorden: ik zie, hoor, ruik, proef, voel",
+     "kind": "existing",
+     "line": "KD41"
+    },
+    {
+     "point": "1:five-senses",
+     "types": [
+      "G1-770"
+     ],
+     "id": "proefjes",
+     "title": "Proefjes: ruiken, voelen, proeven, horen",
+     "kind": "sibling",
+     "line": "KD41 KD42"
+    },
+    {
+     "point": "1:five-senses",
+     "types": [
+      "G1-361"
+     ],
+     "id": "buiten-hoor-ik",
+     "title": "Buiten hoor ik ...",
+     "kind": "existing",
+     "line": "KD41 KD40"
+    },
+    {
+     "point": "2:protect-five-senses",
+     "types": [
+      "G2-884"
+     ],
+     "id": "zuinig-op-je-ogen-en-oren",
+     "title": "Zuinig op je ogen en oren",
+     "kind": "sibling",
+     "line": "KD34"
+    },
+    {
+     "point": "1:healthy-habits",
+     "types": [
+      "G1-752",
+      "G1-403"
+     ],
+     "id": "tandenpoetsen",
+     "title": "Tandenpoetsen: binnenkant, buitenkant, bovenkant",
+     "kind": "sibling",
+     "line": "KD34"
+    },
+    {
+     "point": "1:healthy-habits",
+     "types": [
+      "G1-404",
+      "G1-405"
+     ],
+     "id": "zo-stop-je-bacterien",
+     "title": "Zo stop je bacteriën: mijn gewoonteweek",
+     "kind": "existing",
+     "line": "KD34"
+    },
+    {
+     "point": "1:schijf-van-vijf",
+     "needs": "nl-science-13",
+     "id": "de-schijf-van-vijf",
+     "title": "De Schijf van Vijf",
+     "kind": "needs",
+     "line": "KD34"
+    },
+    {
+     "point": "1:find-the-added-sugar",
+     "types": [
+      "G1-833"
+     ],
+     "id": "hoeveel-suiker-zit-erin",
+     "title": "Hoeveel suiker zit erin?",
+     "kind": "sibling",
+     "line": "KD34"
+    }
+   ]
+  },
+  {
+   "id": "nl1-nt-bol-zaad-bloem",
+   "slug": "van-bol-en-zaad-tot-bloem-groep-3",
+   "title": "Lente: van bol en zaad tot bloem",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Lente groep 3: van bol en zaad tot bloem",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 herkent voorjaarsbloemen, volgt de tulp van bol tot bloem, zaait tuinkers en onderzoekt wat een plant nodig heeft om te groeien.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:spring-flowers",
+     "types": [
+      "G1-765"
+     ],
+     "id": "sneeuwklokje-krokus-narcis",
+     "title": "Sneeuwklokje, krokus, narcis: voorjaarsbloemen",
+     "kind": "sibling",
+     "line": "KD40"
+    },
+    {
+     "point": "1:from-bulb-to-tulip",
+     "needs": "nl-science-14",
+     "id": "van-bol-tot-tulp",
+     "title": "Van bol tot tulp",
+     "kind": "needs",
+     "line": "KD40 KD41"
+    },
+    {
+     "point": "1:plant-parts",
+     "types": [
+      "G1-376"
+     ],
+     "id": "de-delen-van-een-plant",
+     "title": "De delen van een plant",
+     "kind": "existing",
+     "line": "KD41"
+    },
+    {
+     "point": "K:plant-needs",
+     "types": [
+      "G1-760"
+     ],
+     "id": "proef-met-tuinkers",
+     "title": "Proef met tuinkers: wat heeft een plant nodig?",
+     "kind": "sibling",
+     "line": "KD40 KD42"
+    },
+    {
+     "point": "1:sow-and-plant",
+     "types": [
+      "G1-955"
+     ],
+     "id": "zaaien-en-planten",
+     "title": "Zaaien en planten: de stappen en het gereedschap",
+     "kind": "sibling",
+     "line": "KD40"
+    },
+    {
+     "point": "1:life-cycles",
+     "types": [
+      "G1-388"
+     ],
+     "id": "van-zaad-tot-plant",
+     "title": "Van zaad tot plant: knippen en plakken",
+     "kind": "existing",
+     "line": "KD40"
+    }
+   ]
+  },
+  {
+   "id": "nl1-nt-dieren-groeien",
+   "slug": "dieren-groeien-groep-3",
+   "title": "Dieren groeien op",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Levenscyclus dieren groep 3: kip, vlinder, kikker",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 volgt kip, vlinder en kikker van ei tot groot dier, vergelijkt ouders met hun jongen en legt een eenvoudige voedselketen.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:life-cycles",
+     "types": [
+      "G1-203",
+      "G1-377"
+     ],
+     "id": "van-ei-tot-kip-van-rups",
+     "title": "Van ei tot kip, van rups tot vlinder",
+     "kind": "existing",
+     "line": "KD40"
+    },
+    {
+     "point": "1:life-cycles",
+     "types": [
+      "G1-389",
+      "G1-390"
+     ],
+     "id": "van-kikkerdril-tot-kikker",
+     "title": "Van kikkerdril tot kikker",
+     "kind": "existing",
+     "line": "KD40"
+    },
+    {
+     "point": "1:life-cycles-bird-mammal-fish",
+     "types": [
+      "G1-900"
+     ],
+     "id": "vogel-zoogdier-vis",
+     "title": "Vogel, zoogdier, vis: hoe groeien ze op?",
+     "kind": "sibling",
+     "line": "KD40"
+    },
+    {
+     "point": "1:like-parents",
+     "types": [
+      "G1-640"
+     ],
+     "id": "lijkt-het-jong-op-zijn-ouders",
+     "title": "Lijkt het jong op zijn ouders?",
+     "kind": "sibling",
+     "line": "KD40"
+    },
+    {
+     "point": "1:food-chains",
+     "types": [
+      "G1-877"
+     ],
+     "id": "wie-eet-wat",
+     "title": "Wie eet wat? Een voedselketen",
+     "kind": "sibling",
+     "line": "KD40"
+    }
+   ]
+  },
+  {
+   "id": "nl1-nt-geluid",
+   "slug": "geluid-groep-3",
+   "title": "Geluid maken en horen",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Geluid groep 3: proefjes met trillingen",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 voelt dat geluid trilt, ziet rijst dansen op een trommel, belt met een bekertelefoon en vergelijkt harde en zachte geluiden.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:vibrations-make-sound",
+     "types": [
+      "G1-626"
+     ],
+     "id": "geluid-trilt",
+     "title": "Geluid trilt: voel je het?",
+     "kind": "sibling",
+     "line": "KD42"
+    },
+    {
+     "point": "1:sound-moves-things",
+     "types": [
+      "G1-627"
+     ],
+     "id": "geluid-laat-dingen-bewegen",
+     "title": "Geluid laat dingen bewegen",
+     "kind": "sibling",
+     "line": "KD42"
+    },
+    {
+     "point": "1:cup-telephone",
+     "types": [
+      "G1-628"
+     ],
+     "id": "de-bekertelefoon",
+     "title": "De bekertelefoon",
+     "kind": "sibling",
+     "line": "KD42 KD45"
+    },
+    {
+     "point": "1:sounds-from-moving-air",
+     "types": [
+      "G1-161"
+     ],
+     "id": "blazen-en-fluiten",
+     "title": "Blazen en fluiten: geluid met lucht",
+     "kind": "sibling",
+     "line": "KD42"
+    },
+    {
+     "point": "2:quiet-loud-sounds",
+     "types": [
+      "G2-859"
+     ],
+     "id": "hard-en-zacht",
+     "title": "Hard en zacht: pas op je oren",
+     "kind": "sibling",
+     "line": "KD42 KD34"
+    }
+   ]
+  },
+  {
+   "id": "nl1-nt-drijven-en-materialen",
+   "slug": "drijven-zinken-en-materialen-groep-3",
+   "title": "Materialen, drijven en zinken",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Drijven en zinken groep 3: proefjes en vlot",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 sorteert op materiaal, voorspelt wat drijft of zinkt, controleert het in de waterbak en ontwerpt een vlot dat munten kan dragen.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:materials-recycling",
+     "types": [
+      "G1-364",
+      "G1-365"
+     ],
+     "id": "waarvan-is-het-gemaakt",
+     "title": "Waarvan is het gemaakt?",
+     "kind": "existing",
+     "line": "KD42 KD39"
+    },
+    {
+     "point": "1:sort-by-property",
+     "types": [
+      "G1-898"
+     ],
+     "id": "sorteren",
+     "title": "Sorteren: ruw of glad, zwaar of licht",
+     "kind": "sibling",
+     "line": "KD42"
+    },
+    {
+     "point": "1:sink-float",
+     "types": [
+      "G1-204",
+      "G1-399"
+     ],
+     "id": "drijft-het-of-zinkt",
+     "title": "Drijft het of zinkt het? Eerst voorspellen",
+     "kind": "existing",
+     "line": "KD42"
+    },
+    {
+     "point": "1:sink-float",
+     "types": [
+      "G1-408"
+     ],
+     "id": "zinkt-zwaar-altijd",
+     "title": "Zinkt zwaar altijd?",
+     "kind": "existing",
+     "line": "KD42"
+    },
+    {
+     "point": "1:design-a-raft",
+     "types": [
+      "G1-642"
+     ],
+     "id": "ik-ontwerp-een-vlot",
+     "title": "Ik ontwerp een vlot",
+     "kind": "sibling",
+     "line": "KD45"
+    },
+    {
+     "point": "1:test-two-rafts",
+     "types": [
+      "G2-909"
+     ],
+     "id": "twee-vlotten-testen",
+     "title": "Twee vlotten testen: hoeveel munten?",
+     "kind": "sibling",
+     "line": "KD45 KD42"
+    }
+   ]
+  },
+  {
+   "id": "nl1-nt-zon-maan-water",
+   "slug": "zon-maan-en-water-groep-3",
+   "title": "Zon, maan, bodem en water",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Zon, maan en aarde groep 3: natuur en techniek",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 volgt de schaduw op het plein, kijkt naar zon en maan, voelt zand, klei en veen en gaat van de sloot via de rivier naar de zee.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:sun-earth-moon",
+     "types": [
+      "G1-378",
+      "G1-391"
+     ],
+     "id": "zon-aarde-en-maan",
+     "title": "Zon, aarde en maan",
+     "kind": "existing",
+     "line": "KD46"
+    },
+    {
+     "point": "1:shadow-through-day",
+     "types": [
+      "G1-634"
+     ],
+     "id": "mijn-schaduw-door-de-dag",
+     "title": "Mijn schaduw door de dag",
+     "kind": "sibling",
+     "line": "KD46 KD42"
+    },
+    {
+     "point": "1:daylight-hours",
+     "types": [
+      "G1-637"
+     ],
+     "id": "hoelang-is-het-licht",
+     "title": "Hoelang is het licht?",
+     "kind": "sibling",
+     "line": "KD46"
+    },
+    {
+     "point": "1:soil-detectives",
+     "types": [
+      "G1-874"
+     ],
+     "id": "zand-klei-en-veen",
+     "title": "Zand, klei en veen: bodemspeurders",
+     "kind": "sibling",
+     "line": "KD42 KD47"
+    },
+    {
+     "point": "1:puddle-to-ocean",
+     "types": [
+      "G1-899"
+     ],
+     "id": "van-plas-naar-sloot-rivier",
+     "title": "Van plas naar sloot, rivier en zee",
+     "kind": "sibling",
+     "line": "KD47"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "nl1-nt-het-bos-in-de-herfst",
+   "nl1-nt-dieren-dichtbij",
+   "nl1-nt-licht-en-schaduw",
+   "nl1-nt-winter-weer-en-vogels",
+   "nl1-nt-lichaam-en-gezond-eten",
+   "nl1-nt-bol-zaad-bloem",
+   "nl1-nt-dieren-groeien",
+   "nl1-nt-geluid",
+   "nl1-nt-drijven-en-materialen",
+   "nl1-nt-zon-maan-water"
+  ]
+ }
+}

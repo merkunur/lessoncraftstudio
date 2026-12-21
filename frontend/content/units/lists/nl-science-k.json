@@ -1,0 +1,851 @@
+{
+ "$comment": "Dutch natuur en techniek year, groep 2 (K), from docs/daily-teaching-system/year/YEAR-ADAPT.nl.science.md (2026-12-21). A lesson with \"needs\" waits for the new page of that number (its point is new when points.json does not hold it); kind sibling = a type that must first be made native for nl. kind and line are notes for the builder. draft-defs is run with --repeat --routines: a lesson with one page carries a hands-on routine in its note.",
+ "units": [
+  {
+   "id": "nlk-nt-herfst",
+   "slug": "thema-herfst-groep-2",
+   "title": "Herfst: bladeren, vruchten en dieren",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Thema herfst kleuters: natuur in groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters zoeken herfstvruchten, volgen hun eigen boom, gebruiken buiten al hun zintuigen en zien wat dieren voor de winter doen.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:autumn-finds-sort",
+     "types": [
+      "K-745"
+     ],
+     "id": "herfstwandeling",
+     "title": "Herfstwandeling: wat hebben we gevonden?",
+     "kind": "sibling",
+     "line": "JK.K.OJW.15.1 JK.K.OJW.16.3"
+    },
+    {
+     "point": "K:our-tree-through-the-year",
+     "types": [
+      "K-962"
+     ],
+     "id": "onze-boom-door-het-jaar",
+     "title": "Onze boom door het jaar",
+     "kind": "sibling",
+     "line": "JK.K.OJW.15.4 JK.K.OJW.16.1"
+    },
+    {
+     "point": "K:nature-with-all-senses",
+     "needs": "nl-science-1",
+     "id": "buiten-met-al-je-zintuigen",
+     "title": "Buiten met al je zintuigen",
+     "kind": "needs",
+     "line": "JK.K.OJW.15.3 JK.K.OJW.15.2 JK.K.OJW.22.1"
+    },
+    {
+     "point": "K:animals-prepare-for-winter",
+     "types": [
+      "K-963"
+     ],
+     "id": "egel-eekhoorn-gans",
+     "title": "Egel, eekhoorn, gans: wat doen dieren voor de winter?",
+     "kind": "sibling",
+     "line": "JK.K.OJW.16.3 JK.K.OJW.11.1"
+    },
+    {
+     "point": "K:seasons",
+     "types": [
+      "K-338",
+      "K-340",
+      "K-339"
+     ],
+     "id": "welk-seizoen-is",
+     "title": "Welk seizoen is het?",
+     "kind": "existing",
+     "line": "JK.K.OJW.11.1 JK.K.OJW.15.4"
+    },
+    {
+     "point": "K:living-nonliving",
+     "types": [
+      "K-201"
+     ],
+     "id": "leeft-het-of-leeft-het-niet",
+     "title": "Leeft het of leeft het niet?",
+     "kind": "existing",
+     "line": "JK.K.OJW.18.1"
+    }
+   ]
+  },
+  {
+   "id": "nlk-nt-van-het-land",
+   "slug": "van-het-land-op-je-bord-groep-2",
+   "title": "Van het land op je bord",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Waar komt ons eten vandaan? Thema voor groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters ontdekken waar groente en fruit groeien, volgen melk van koe tot tafel, bakken pepernoten en dekken samen de tafel.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:harvest-festival",
+     "types": [
+      "K-964"
+     ],
+     "id": "waar-groeit",
+     "title": "Waar groeit het? In de grond, aan de plant, aan de boom",
+     "kind": "sibling",
+     "line": "JK.K.OJW.13.2 JK.K.OJW.13.1"
+    },
+    {
+     "point": "K:fruit-vegetable",
+     "types": [
+      "K-202"
+     ],
+     "id": "groente-en-fruit-sorteren",
+     "title": "Groente en fruit sorteren",
+     "kind": "existing",
+     "line": "JK.K.OJW.13.2"
+    },
+    {
+     "point": "K:from-the-farm-not-the-factory",
+     "needs": "nl-science-2",
+     "id": "van-de-koe-naar-de-tafel",
+     "title": "Van de koe naar de tafel: melk komt niet uit de fabriek",
+     "kind": "needs",
+     "line": "JK.K.OJW.13.1 JK.K.OJW.13.3 JK.K.OJW.13.4 JK.K.OJW.16.4"
+    },
+    {
+     "point": "P:baking-steps",
+     "types": [
+      "K-987"
+     ],
+     "id": "pepernoten-bakken",
+     "title": "Pepernoten bakken: wat doe je eerst?",
+     "kind": "sibling",
+     "line": "JK.K.OJW.18.2 JK.K.SEO.9.4"
+    },
+    {
+     "point": "K:shared-meal",
+     "types": [
+      "K-969"
+     ],
+     "id": "samen-lunchen",
+     "title": "Samen lunchen: tafel dekken en je boterham smeren",
+     "kind": "sibling",
+     "line": "JK.K.OJW.19.2 JK.K.OJW.18.2"
+    }
+   ]
+  },
+  {
+   "id": "nlk-nt-licht-en-donker",
+   "slug": "licht-en-donker-groep-2",
+   "title": "Licht en donker",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Thema licht en donker kleuters, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters vergelijken dag en nacht, spelen met schaduw en zaklamp, zoeken wat stroom nodig heeft en ontdekken wat de zon doet.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:day-night",
+     "types": [
+      "K-208"
+     ],
+     "id": "dag-en-nacht",
+     "title": "Dag en nacht: zon, maan en sterren",
+     "kind": "existing",
+     "line": "JK.K.OJW.11.3"
+    },
+    {
+     "point": "K:light-helps-us-see",
+     "types": [
+      "K-898"
+     ],
+     "id": "licht-schemer-donker",
+     "title": "Licht, schemer, donker: licht helpt je zien",
+     "kind": "sibling",
+     "line": "JK.K.OJW.22.2"
+    },
+    {
+     "point": "K:flashlight-shadows",
+     "types": [
+      "K-967"
+     ],
+     "id": "schaduwtoneel-met-de-zaklamp",
+     "title": "Schaduwtoneel met de zaklamp",
+     "kind": "sibling",
+     "line": "JK.K.OJW.22.2 JK.K.OJW.22.1"
+    },
+    {
+     "point": "K:sun-day-night-seasons",
+     "needs": "nl-science-3",
+     "id": "de-zon-komt-op-de-zon",
+     "title": "De zon komt op, de zon gaat onder",
+     "kind": "needs",
+     "line": "JK.K.OJW.11.4 JK.K.OJW.20.2"
+    },
+    {
+     "point": "K:electricity-detectives",
+     "types": [
+      "K-975"
+     ],
+     "id": "stroomspeurders",
+     "title": "Stroomspeurders: wat heeft stroom nodig?",
+     "kind": "sibling",
+     "line": "JK.K.OJW.22.2 JK.K.OJW.22.3"
+    }
+   ]
+  },
+  {
+   "id": "nlk-nt-weer-en-winter",
+   "slug": "thema-weer-en-winter-groep-2",
+   "title": "Weer en winter",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Thema winter en weer kleuters, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters houden een weerkaart bij, meten regen en wind, kiezen kleren die bij het weer passen en onderzoeken hoe ijs smelt.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:weather-temperature",
+     "types": [
+      "K-364",
+      "K-365"
+     ],
+     "id": "onze-weerkaart",
+     "title": "Onze weerkaart: wat voor weer is het vandaag?",
+     "kind": "existing",
+     "line": "JK.K.OJW.11.1"
+    },
+    {
+     "point": "K:weather-temperature",
+     "types": [
+      "K-356",
+      "K-211"
+     ],
+     "id": "zon-wolk-regen-sneeuw",
+     "title": "Zon, wolk, regen, sneeuw: warm of koud?",
+     "kind": "existing",
+     "line": "JK.K.OJW.11.1 JK.K.OJW.22.2"
+    },
+    {
+     "point": "K:seasons",
+     "types": [
+      "K-207",
+      "K-322"
+     ],
+     "id": "wat-trek-je-aan",
+     "title": "Wat trek je aan? Winterkleren en zomerkleren",
+     "kind": "existing",
+     "line": "JK.K.OJW.11.2 JK.K.OJW.11.1"
+    },
+    {
+     "point": "K:rain-gauge",
+     "types": [
+      "K-689"
+     ],
+     "id": "de-regenmeter",
+     "title": "De regenmeter: hoeveel regen viel er?",
+     "kind": "sibling",
+     "line": "JK.K.OJW.11.1"
+    },
+    {
+     "point": "K:wind-watch",
+     "types": [
+      "K-688"
+     ],
+     "id": "hoe-hard-waait",
+     "title": "Hoe hard waait het? Kijk naar de linten",
+     "kind": "sibling",
+     "line": "JK.K.OJW.11.1"
+    },
+    {
+     "point": "K:weather-ready",
+     "types": [
+      "K-690"
+     ],
+     "id": "regen-storm-gladheid",
+     "title": "Regen, storm, gladheid: wat doe je?",
+     "kind": "sibling",
+     "line": "JK.K.OJW.11.2 JK.K.SEO.6.6"
+    },
+    {
+     "point": "K:snow-ice-melt",
+     "types": [
+      "K-747"
+     ],
+     "id": "ijs-onderzoeken",
+     "title": "IJs onderzoeken: waar smelt het het eerst?",
+     "kind": "sibling",
+     "line": "JK.K.OJW.22.2 JK.K.OJW.11.1"
+    }
+   ]
+  },
+  {
+   "id": "nlk-nt-mijn-lichaam",
+   "slug": "thema-mijn-lichaam-groep-2",
+   "title": "Mijn lichaam en mijn zintuigen",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Thema mijn lichaam kleuters, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters benoemen hun lichaam, onderzoeken hun zintuigen, voelen wat hart en spieren doen en vergelijken zich met dieren.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:human-body",
+     "types": [
+      "K-354",
+      "K-363"
+     ],
+     "id": "dit-is-mijn-lichaam",
+     "title": "Dit is mijn lichaam",
+     "kind": "existing",
+     "line": "JK.K.OJW.17.1"
+    },
+    {
+     "point": "K:human-body",
+     "types": [
+      "K-362",
+      "K-360"
+     ],
+     "id": "wat-ontbreekt-er",
+     "title": "Wat ontbreekt er? Hoeveel heb je er?",
+     "kind": "existing",
+     "line": "JK.K.OJW.17.1"
+    },
+    {
+     "point": "K:human-body",
+     "types": [
+      "K-361"
+     ],
+     "id": "kleur-het-lichaam",
+     "title": "Kleur het lichaam",
+     "kind": "existing",
+     "line": "JK.K.OJW.17.1"
+    },
+    {
+     "point": "K:five-senses",
+     "types": [
+      "K-355"
+     ],
+     "id": "zien-horen-ruiken-proeven-voelen",
+     "title": "Zien, horen, ruiken, proeven, voelen",
+     "kind": "existing",
+     "line": "JK.K.OJW.17.3 JK.K.OJW.22.1"
+    },
+    {
+     "point": "K:what-my-body-does",
+     "needs": "nl-science-4",
+     "id": "wat-doet-mijn-lichaam",
+     "title": "Wat doet mijn lichaam? Hart, longen, spieren en botten",
+     "kind": "needs",
+     "line": "JK.K.OJW.17.2"
+    },
+    {
+     "point": "K:people-and-animal-bodies",
+     "needs": "nl-science-5",
+     "id": "handen-poten-vleugels",
+     "title": "Handen, poten, vleugels: ik en de dieren",
+     "kind": "needs",
+     "line": "JK.K.OJW.17.5 JK.K.OJW.16.1 JK.K.OJW.16.2"
+    },
+    {
+     "point": "K:body-needs",
+     "types": [
+      "K-687"
+     ],
+     "id": "wat-heeft-mijn-lichaam-nodig",
+     "title": "Wat heeft mijn lichaam nodig?",
+     "kind": "sibling",
+     "line": "JK.K.OJW.18.1 JK.K.OJW.19.4"
+    }
+   ]
+  },
+  {
+   "id": "nlk-nt-gezond-en-schoon",
+   "slug": "gezond-en-schoon-groep-2",
+   "title": "Gezond en schoon",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Gezondheid kleuters: thema voor groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters wassen hun handen goed, poetsen hun tanden, weten wie je beter maakt en praten over gezond eten, bewegen en slapen.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:hygiene-habits",
+     "types": [
+      "K-380",
+      "K-382"
+     ],
+     "id": "handen-wassen-stap-voor-stap",
+     "title": "Handen wassen, stap voor stap",
+     "kind": "existing",
+     "line": "JK.K.OJW.19.1 JK.K.OJW.19.2"
+    },
+    {
+     "point": "K:tooth-brushing",
+     "types": [
+      "K-968"
+     ],
+     "id": "tandenpoetsen",
+     "title": "Tandenpoetsen: 's morgens en 's avonds",
+     "kind": "sibling",
+     "line": "JK.K.OJW.19.1"
+    },
+    {
+     "point": "K:visit-the-doctor",
+     "needs": "nl-science-6",
+     "id": "naar-de-huisarts-en-de-tandarts",
+     "title": "Naar de huisarts en de tandarts",
+     "kind": "needs",
+     "line": "JK.K.OJW.19.3"
+    },
+    {
+     "point": "K:bug-bites-and-head-lice",
+     "types": [
+      "K-800"
+     ],
+     "id": "luizen-en-teken",
+     "title": "Luizen en teken: wie zoekt er mee?",
+     "kind": "sibling",
+     "line": "JK.K.OJW.19.4 JK.K.OJW.19.3"
+    },
+    {
+     "point": "K:healthy-food",
+     "types": [
+      "K-203"
+     ],
+     "id": "elke-dag-of-soms",
+     "title": "Elke dag of soms?",
+     "kind": "existing",
+     "line": "JK.K.OJW.19.2"
+    },
+    {
+     "point": "K:sleep-play",
+     "types": [
+      "K-706"
+     ],
+     "id": "slapen-spelen-en-bewegen",
+     "title": "Slapen, spelen en bewegen",
+     "kind": "sibling",
+     "line": "JK.K.OJW.19.4"
+    }
+   ]
+  },
+  {
+   "id": "nlk-nt-dieren-en-hun-jongen",
+   "slug": "dieren-en-hun-jongen-groep-2",
+   "title": "Dieren en hun jongen",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Thema lente en jonge dieren kleuters, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters sorteren dieren, zoeken bij elk dier het huis en het jong, en ontdekken wat uit een ei komt en wat uit de buik.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:animal-groups-homes",
+     "types": [
+      "K-204",
+      "K-209"
+     ],
+     "id": "huisdier-boerderijdier-of-wild-dier",
+     "title": "Huisdier, boerderijdier of wild dier?",
+     "kind": "existing",
+     "line": "JK.K.OJW.16.3"
+    },
+    {
+     "point": "K:animal-groups-homes",
+     "types": [
+      "K-383"
+     ],
+     "id": "wie-woont-waar",
+     "title": "Wie woont waar? Nest, hol, stal en web",
+     "kind": "existing",
+     "line": "JK.K.OJW.16.3 JK.K.OJW.18.1"
+    },
+    {
+     "point": "K:animal-food",
+     "types": [
+      "K-691"
+     ],
+     "id": "wat-eten-dieren",
+     "title": "Wat eten dieren?",
+     "kind": "sibling",
+     "line": "JK.K.OJW.16.4 JK.K.OJW.18.1"
+    },
+    {
+     "point": "K:animal-babies",
+     "types": [
+      "K-205"
+     ],
+     "id": "schaap-en-lam",
+     "title": "Schaap en lam: wie hoort bij wie?",
+     "kind": "existing",
+     "line": "JK.K.OJW.18.4"
+    },
+    {
+     "point": "K:from-egg-to-chick",
+     "needs": "nl-science-7",
+     "id": "van-ei-tot-kuiken",
+     "title": "Van ei tot kuiken",
+     "kind": "needs",
+     "line": "JK.K.OJW.18.5 JK.K.OJW.18.3"
+    },
+    {
+     "point": "K:baby-in-the-belly",
+     "needs": "nl-science-8",
+     "id": "de-baby-in-de-buik",
+     "title": "De baby in de buik",
+     "kind": "needs",
+     "line": "JK.K.OJW.18.6 JK.K.OJW.18.4 JK.K.OJW.18.3"
+    },
+    {
+     "point": "K:caring-for-animals",
+     "types": [
+      "K-971"
+     ],
+     "id": "zorgen-voor-dieren",
+     "title": "Zorgen voor dieren: wat vindt het dier fijn?",
+     "kind": "sibling",
+     "line": "JK.K.OJW.15.5"
+    }
+   ]
+  },
+  {
+   "id": "nlk-nt-moestuin-en-kriebelbeestjes",
+   "slug": "moestuin-en-kriebelbeestjes-groep-2",
+   "title": "Moestuin en kriebelbeestjes",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Thema kriebelbeestjes en moestuin, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters zaaien en oogsten in de schooltuin, houden een bonendagboek bij en bekijken worm, slak en kever met een loep.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:plant-needs",
+     "types": [
+      "K-376"
+     ],
+     "id": "wat-heeft-een-plant-nodig",
+     "title": "Wat heeft een plant nodig?",
+     "kind": "existing",
+     "line": "JK.K.OJW.18.1"
+    },
+    {
+     "point": "K:kita-garden",
+     "types": [
+      "K-972"
+     ],
+     "id": "zaaien-water-geven-oogsten-in",
+     "title": "Zaaien, water geven, oogsten in de schooltuin",
+     "kind": "sibling",
+     "line": "JK.K.OJW.18.3 JK.K.OJW.15.5"
+    },
+    {
+     "point": "K:predict-and-observe",
+     "types": [
+      "K-771"
+     ],
+     "id": "mijn-bonendagboek",
+     "title": "Mijn bonendagboek: ik denk, ik zie",
+     "kind": "sibling",
+     "line": "JK.K.OJW.18.3 JK.K.OJW.20.3"
+    },
+    {
+     "point": "K:garden-minibeasts",
+     "types": [
+      "K-973"
+     ],
+     "id": "kriebelbeestjes",
+     "title": "Kriebelbeestjes: worm, slak, kever",
+     "kind": "sibling",
+     "line": "JK.K.OJW.16.2 JK.K.OJW.16.3"
+    },
+    {
+     "point": "K:animal-home",
+     "types": [
+      "K-692"
+     ],
+     "id": "een-plek-voor-de-kikker",
+     "title": "Een plek voor de kikker",
+     "kind": "sibling",
+     "line": "JK.K.OJW.18.1 JK.K.OJW.12.3"
+    }
+   ]
+  },
+  {
+   "id": "nlk-nt-water-en-bootjes",
+   "slug": "drijven-zinken-bootjes-groep-2",
+   "title": "Drijven, zinken en bootjes bouwen",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Drijven en zinken kleuters: thema groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters testen wat drijft en wat zinkt, ontwerpen een bootje voor de beer, bouwen het en onderzoeken welk bootje het meeste draagt.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:sink-float",
+     "types": [
+      "K-384"
+     ],
+     "id": "wat-drijft-en-wat-zinkt",
+     "title": "Wat drijft en wat zinkt?",
+     "kind": "existing",
+     "line": "JK.K.OJW.22.1 JK.K.OJW.23.1"
+    },
+    {
+     "point": "K:boat-plan",
+     "types": [
+      "K-699"
+     ],
+     "id": "ik-ontwerp-een-bootje-voor",
+     "title": "Ik ontwerp een bootje voor de beer",
+     "kind": "sibling",
+     "line": "JK.K.OJW.23.3 JK.K.SEO.2.5"
+    },
+    {
+     "point": "K:boat-test",
+     "types": [
+      "K-700"
+     ],
+     "id": "blijft-de-beer-droog",
+     "title": "Blijft de beer droog? We testen onze bootjes",
+     "kind": "sibling",
+     "line": "JK.K.OJW.23.3 JK.K.OJW.22.2"
+    },
+    {
+     "point": "K:boat-compare",
+     "types": [
+      "K-974"
+     ],
+     "id": "welk-bootje-draagt-het-meest",
+     "title": "Welk bootje draagt het meest?",
+     "kind": "sibling",
+     "line": "JK.K.OJW.22.2 JK.K.OJW.23.1"
+    }
+   ]
+  },
+  {
+   "id": "nlk-nt-duwen-trekken-magneten",
+   "slug": "duwen-trekken-magneten-groep-2",
+   "title": "Duwen, trekken en magneten",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Magneten en krachten kleuters: groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters werken veilig als onderzoekers, duwen en trekken, vergelijken hellingbanen en zoeken uit wat een magneet aantrekt.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:safe-scientists",
+     "types": [
+      "K-825"
+     ],
+     "id": "zo-onderzoek-je-veilig",
+     "title": "Zo onderzoek je veilig",
+     "kind": "sibling",
+     "line": "JK.K.OJW.4.2 JK.K.SEO.6.6"
+    },
+    {
+     "point": "K:push-pull",
+     "types": [
+      "K-694"
+     ],
+     "id": "duwen-of-trekken",
+     "title": "Duwen of trekken?",
+     "kind": "sibling",
+     "line": "JK.K.OJW.22.2"
+    },
+    {
+     "point": "K:compare-ramps",
+     "types": [
+      "K-698"
+     ],
+     "id": "welke-helling-werkt-het-best",
+     "title": "Welke helling werkt het best?",
+     "kind": "sibling",
+     "line": "JK.K.OJW.24.3 JK.K.OJW.22.2"
+    },
+    {
+     "point": "K:magnets-push-and-pull",
+     "types": [
+      "K-897"
+     ],
+     "id": "wat-trekt-de-magneet-aan",
+     "title": "Wat trekt de magneet aan?",
+     "kind": "sibling",
+     "line": "JK.K.OJW.22.2 JK.K.OJW.23.1"
+    }
+   ]
+  },
+  {
+   "id": "nlk-nt-bouwen-en-techniek",
+   "slug": "bouwen-en-techniek-groep-2",
+   "title": "Bouwen, repareren en uitvinden",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Thema bouwen en techniek kleuters, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters bouwen stevige torens, werken met een stappenplan, onderzoeken een hijskraan en scharnieren en repareren iets kapots.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:build-towers-bridges",
+     "types": [
+      "K-749"
+     ],
+     "id": "torens-en-bruggen-die-blijven-staan",
+     "title": "Torens en bruggen die blijven staan",
+     "kind": "sibling",
+     "line": "JK.K.OJW.24.1"
+    },
+    {
+     "point": "K:build-by-steps",
+     "needs": "nl-science-9",
+     "id": "bouwen-met-een-stappenplan",
+     "title": "Bouwen met een stappenplan",
+     "kind": "needs",
+     "line": "JK.K.OJW.24.4 JK.K.OJW.23.3"
+    },
+    {
+     "point": "K:crane-and-hinge",
+     "needs": "nl-science-10",
+     "id": "de-hijskraan-en-het-scharnier",
+     "title": "De hijskraan en het scharnier",
+     "kind": "needs",
+     "line": "JK.K.OJW.24.3"
+    },
+    {
+     "point": "K:what-things-are-for",
+     "types": [
+      "K-748"
+     ],
+     "id": "waar-is-het-voor",
+     "title": "Waar is het voor? Dingen uit de keuken en de klas",
+     "kind": "sibling",
+     "line": "JK.K.OJW.23.2 JK.K.OJW.4.3"
+    },
+    {
+     "point": "K:build-instruments",
+     "types": [
+      "K-784"
+     ],
+     "id": "we-bouwen-een-instrument",
+     "title": "We bouwen een instrument",
+     "kind": "sibling",
+     "line": "JK.K.OJW.23.3 JK.K.OJW.22.2"
+    },
+    {
+     "point": "K:repair-not-throw-away",
+     "types": [
+      "K-976"
+     ],
+     "id": "kapot",
+     "title": "Kapot? We repareren het!",
+     "kind": "sibling",
+     "line": "JK.K.OJW.24.2 JK.K.OJW.12.4"
+    },
+    {
+     "point": "K:natural-made",
+     "types": [
+      "K-214"
+     ],
+     "id": "uit-de-natuur-of-door-mensen",
+     "title": "Uit de natuur of door mensen gemaakt?",
+     "kind": "existing",
+     "line": "JK.K.OJW.23.1 JK.K.OJW.23.2"
+    },
+    {
+     "point": "K:what-travels",
+     "needs": "nl-science-11",
+     "id": "pakjes-water-en-stroom",
+     "title": "Pakjes, water en stroom: hoe komt het bij ons?",
+     "kind": "needs",
+     "line": "JK.K.OJW.13.5 JK.K.OJW.4.3"
+    }
+   ]
+  },
+  {
+   "id": "nlk-nt-aarde-en-zon",
+   "slug": "aarde-zon-en-water-groep-2",
+   "title": "Zon, zand, water en onze aarde",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Thema zomer, zand en water kleuters, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters vergelijken zon en schaduw, onderzoeken zand en klei, praten over hoog water en leren hoe je afval goed scheidt.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:sun-warms",
+     "types": [
+      "K-703"
+     ],
+     "id": "zon-of-schaduw",
+     "title": "Zon of schaduw: wat is warmer?",
+     "kind": "sibling",
+     "line": "JK.K.OJW.22.2 JK.K.OJW.11.4"
+    },
+    {
+     "point": "K:make-shade",
+     "types": [
+      "K-704"
+     ],
+     "id": "schaduw-voor-een-ijsblokje",
+     "title": "Schaduw voor een ijsblokje",
+     "kind": "sibling",
+     "line": "JK.K.OJW.23.3 JK.K.OJW.11.2"
+    },
+    {
+     "point": "K:uses-of-rocks-soil-water",
+     "types": [
+      "K-850"
+     ],
+     "id": "zand-klei-stenen-en-water",
+     "title": "Zand, klei, stenen en water: wat doe je ermee?",
+     "kind": "sibling",
+     "line": "JK.K.OJW.10.1"
+    },
+    {
+     "point": "K:when-the-earth-moves",
+     "needs": "nl-science-12",
+     "id": "hoog-water-windhoos-aardbeving",
+     "title": "Hoog water, windhoos, aardbeving: wat gebeurt er?",
+     "kind": "needs",
+     "line": "JK.K.OJW.10.3 JK.K.OJW.10.2"
+    },
+    {
+     "point": "K:recycling",
+     "types": [
+      "K-357",
+      "K-366"
+     ],
+     "id": "afval-scheiden",
+     "title": "Afval scheiden: in welke bak?",
+     "kind": "existing",
+     "line": "JK.K.OJW.12.4"
+    },
+    {
+     "point": "K:good-for-tomorrow",
+     "types": [
+      "K-778"
+     ],
+     "id": "goed-voor-de-aarde",
+     "title": "Goed voor de aarde: wat kunnen wij doen?",
+     "kind": "sibling",
+     "line": "JK.K.OJW.12.3 JK.K.OJW.12.4"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "nlk-nt-herfst",
+   "nlk-nt-van-het-land",
+   "nlk-nt-licht-en-donker",
+   "nlk-nt-weer-en-winter",
+   "nlk-nt-mijn-lichaam",
+   "nlk-nt-gezond-en-schoon",
+   "nlk-nt-dieren-en-hun-jongen",
+   "nlk-nt-moestuin-en-kriebelbeestjes",
+   "nlk-nt-water-en-bootjes",
+   "nlk-nt-duwen-trekken-magneten",
+   "nlk-nt-bouwen-en-techniek",
+   "nlk-nt-aarde-en-zon"
+  ]
+ }
+}

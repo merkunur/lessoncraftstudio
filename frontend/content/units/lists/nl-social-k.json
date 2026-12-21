@@ -1,0 +1,842 @@
+{
+ "$comment": "Dutch mens, ruimte, tijd, burgerschap and verkeer year, groep 2 (K), from docs/daily-teaching-system/year/YEAR-ADAPT.nl.social.md (2026-12-21). A lesson with \"needs\" waits for the new page of that number (its point is new when points.json does not hold it); kind sibling = a type that must first be made native for nl. kind and line are notes for the builder. draft-defs is run with --repeat --routines: a lesson with one page carries a hands-on routine in its note.",
+ "units": [
+  {
+   "id": "nlk-mrt-samen-in-groep-2",
+   "slug": "samen-in-de-groep-groep-2",
+   "title": "Samen in groep 2",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Start schooljaar kleuters: samen in groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters leren alle namen, maken groepsafspraken, werken met het kiesbord, wachten op hun beurt en ruimen samen op.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:everyone-in-our-group",
+     "needs": "nl-social-1",
+     "id": "wie-zitten-er-in-onze-groep",
+     "title": "Wie zitten er in onze groep?",
+     "kind": "needs",
+     "line": "JK.K.SEO.11.2 JK.K.SEO.4.6"
+    },
+    {
+     "point": "K:kita-group-rules",
+     "types": [
+      "K-960"
+     ],
+     "id": "onze-groepsafspraken",
+     "title": "Onze groepsafspraken",
+     "kind": "sibling",
+     "line": "JK.K.OJW.5.2 JK.K.SEO.6.1 JK.K.SEO.6.5"
+    },
+    {
+     "point": "K:plan-do-review",
+     "types": [
+      "K-769"
+     ],
+     "id": "kiezen-op-het-kiesbord",
+     "title": "Kiezen op het kiesbord: plannen, doen, terugkijken",
+     "kind": "sibling",
+     "line": "JK.K.SEO.9.1 JK.K.SEO.9.2 JK.K.SEO.13.2 JK.K.SEO.13.4"
+    },
+    {
+     "point": "K:take-turns-share",
+     "types": [
+      "K-713"
+     ],
+     "id": "om-de-beurt-en-samen-delen",
+     "title": "Om de beurt en samen delen",
+     "kind": "sibling",
+     "line": "JK.K.SEO.5.7 JK.K.SEO.8.9 JK.K.SEO.5.6"
+    },
+    {
+     "point": "K:picture-signs-for-order",
+     "types": [
+      "K-782"
+     ],
+     "id": "alles-op-zijn-plek",
+     "title": "Alles op zijn plek: opruimen met plaatjes",
+     "kind": "sibling",
+     "line": "JK.K.SEO.9.4 JK.K.OJW.4.1"
+    },
+    {
+     "point": "K:school-helpers",
+     "types": [
+      "K-961"
+     ],
+     "id": "wie-werken-er-op-onze-school",
+     "title": "Wie werken er op onze school?",
+     "kind": "sibling",
+     "line": "JK.K.OJW.5.1 JK.K.OJW.6.3 JK.K.OJW.5.3"
+    },
+    {
+     "point": "K:places-on-the-school-map",
+     "types": [
+      "K-981"
+     ],
+     "id": "onze-school-van-boven",
+     "title": "Onze school van boven",
+     "kind": "sibling",
+     "line": "JK.K.OJW.14.2"
+    }
+   ]
+  },
+  {
+   "id": "nlk-mrt-gevoelens",
+   "slug": "thema-gevoelens-groep-2",
+   "title": "Wat voel ik, wat voel jij?",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Thema gevoelens en emoties kleuters, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters benoemen gevoelens, zien wat een gevoel oproept, letten op gezicht en stem en oefenen met rustig worden en eerst nadenken.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:feelings",
+     "types": [
+      "K-334",
+      "K-332"
+     ],
+     "id": "blij-boos-bang-verdrietig",
+     "title": "Blij, boos, bang, verdrietig: welk gezicht?",
+     "kind": "existing",
+     "line": "JK.K.SEO.1.1 JK.K.SEO.1.2 JK.K.SEO.10.2 JK.K.SEO.12.1"
+    },
+    {
+     "point": "K:what-made-me-feel",
+     "needs": "nl-social-2",
+     "id": "wat-gebeurde-er",
+     "title": "Wat gebeurde er? Zo voelde ik me",
+     "kind": "needs",
+     "line": "JK.K.SEO.1.4 JK.K.SEO.1.5 JK.K.SEO.1.6 JK.K.SEO.3.3 JK.K.SEO.8.2"
+    },
+    {
+     "point": "K:face-voice-body",
+     "needs": "nl-social-3",
+     "id": "hoe-zeg-je",
+     "title": "Hoe zeg je het? Gezicht, stem en handen",
+     "kind": "needs",
+     "line": "JK.K.SEO.4.3 JK.K.SEO.4.1"
+    },
+    {
+     "point": "K:feelings-and-what-helps",
+     "types": [
+      "K-872"
+     ],
+     "id": "jij-bang-ik-blij",
+     "title": "Jij bang, ik blij: wat helpt jou?",
+     "kind": "sibling",
+     "line": "JK.K.SEO.8.4 JK.K.SEO.10.1 JK.K.SEO.10.3 JK.K.OJW.1.2"
+    },
+    {
+     "point": "K:calm-down",
+     "types": [
+      "K-708"
+     ],
+     "id": "weer-rustig-worden",
+     "title": "Weer rustig worden",
+     "kind": "sibling",
+     "line": "JK.K.SEO.8.1 JK.K.SEO.1.3 JK.K.SEO.2.1 JK.K.OJW.1.1"
+    },
+    {
+     "point": "K:stop-think-do",
+     "needs": "nl-social-4",
+     "id": "stop-denk-doe",
+     "title": "Stop, denk, doe: ook als je moet wachten",
+     "kind": "needs",
+     "line": "JK.K.SEO.8.5 JK.K.SEO.8.7 JK.K.SEO.8.8"
+    },
+    {
+     "point": "K:a-new-situation",
+     "needs": "nl-social-5",
+     "id": "vandaag-gaat-het-anders",
+     "title": "Vandaag gaat het anders",
+     "kind": "needs",
+     "line": "JK.K.SEO.6.4 JK.K.SEO.8.6 JK.K.SEO.8.10"
+    }
+   ]
+  },
+  {
+   "id": "nlk-mrt-dit-ben-ik",
+   "slug": "thema-dit-ben-ik-groep-2",
+   "title": "Dit ben ik, dit kan ik",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Thema dit ben ik kleuters, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters vertellen wie ze zijn, wat ze al kunnen en nog leren, geven een compliment en zien dat iedereen anders is.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:me-and-a-friend",
+     "types": [
+      "K-750",
+      "K-887"
+     ],
+     "id": "dit-ben-ik",
+     "title": "Dit ben ik: mijn haar, mijn ogen, mijn lach",
+     "kind": "sibling",
+     "line": "JK.K.OJW.17.4 JK.K.SEO.3.1 JK.K.SEO.3.2 JK.K.SEO.11.5"
+    },
+    {
+     "point": "K:i-can",
+     "types": [
+      "K-705"
+     ],
+     "id": "dit-kan-ik-al-dit-leer",
+     "title": "Dit kan ik al, dit leer ik nog",
+     "kind": "sibling",
+     "line": "JK.K.SEO.2.2 JK.K.SEO.2.3 JK.K.SEO.9.7 JK.K.SEO.14.4"
+    },
+    {
+     "point": "P:dressing-order",
+     "types": [
+      "K-991"
+     ],
+     "id": "zelf-omkleden-voor-gym",
+     "title": "Zelf omkleden voor gym",
+     "kind": "sibling",
+     "line": "JK.K.SEO.9.5 JK.K.OJW.19.1"
+    },
+    {
+     "point": "K:keep-trying",
+     "types": [
+      "K-870"
+     ],
+     "id": "nog-niet-gelukt",
+     "title": "Nog niet gelukt? Ik probeer het nog eens",
+     "kind": "sibling",
+     "line": "JK.K.SEO.9.3 JK.K.SEO.14.1 JK.K.SEO.14.2"
+    },
+    {
+     "point": "K:we-found-out",
+     "types": [
+      "K-890"
+     ],
+     "id": "dat-wil-ik-weten-onze-onderzoeksvraag",
+     "title": "Dat wil ik weten! Onze onderzoeksvraag",
+     "kind": "sibling",
+     "line": "JK.K.SEO.9.6 JK.K.SEO.13.1"
+    },
+    {
+     "point": "K:everyone-does-it-differently",
+     "needs": "nl-social-6",
+     "id": "iedereen-doet-het-anders-en-dat",
+     "title": "Iedereen doet het anders, en dat is goed",
+     "kind": "needs",
+     "line": "JK.K.OJW.2.3 JK.K.OJW.1.3 JK.K.SEO.11.7 JK.K.SEO.12.2"
+    },
+    {
+     "point": "K:compliments",
+     "needs": "nl-social-7",
+     "id": "een-compliment-geven-en-krijgen",
+     "title": "Een compliment geven en krijgen",
+     "kind": "needs",
+     "line": "JK.K.SEO.4.4 JK.K.SEO.10.5"
+    },
+    {
+     "point": "K:everyone-learns-their-way",
+     "types": [
+      "K-852"
+     ],
+     "id": "ieder-leert-op-zijn-eigen-manier",
+     "title": "Ieder leert op zijn eigen manier",
+     "kind": "sibling",
+     "line": "JK.K.SEO.12.4 JK.K.SEO.4.7 JK.K.OJW.2.8"
+    }
+   ]
+  },
+  {
+   "id": "nlk-mrt-feesten-en-familie",
+   "slug": "feesten-en-familie-groep-2",
+   "title": "Mijn familie en onze feesten",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Sinterklaas, Kerst en andere feesten in groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters vieren Sinterklaas en Kerst, vertellen wie er bij hun gezin horen en ontdekken feesten en gebedshuizen in Nederland.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "K:sinterklaas-feast",
+     "needs": "nl-social-8",
+     "id": "sinterklaas",
+     "title": "Sinterklaas: schoen zetten, gedicht en cadeautjes",
+     "kind": "needs",
+     "line": "JK.K.OJW.9.1 JK.K.SEO.8.8"
+    },
+    {
+     "point": "K:family",
+     "types": [
+      "K-370"
+     ],
+     "id": "wie-hoort-bij-wie",
+     "title": "Wie hoort bij wie? Mijn familie",
+     "kind": "existing",
+     "line": "JK.K.OJW.21.4 JK.K.OJW.3.2"
+    },
+    {
+     "point": "K:many-kinds-of-families",
+     "types": [
+      "K-714"
+     ],
+     "id": "allerlei-gezinnen",
+     "title": "Allerlei gezinnen",
+     "kind": "sibling",
+     "line": "JK.K.OJW.2.6 JK.K.OJW.3.2"
+    },
+    {
+     "point": "K:festivals-of-the-world",
+     "types": [
+      "K-965"
+     ],
+     "id": "feesten-bij-ons-en-bij-jou",
+     "title": "Feesten bij ons en bij jou: Kerst, Suikerfeest, Divali",
+     "kind": "sibling",
+     "line": "JK.K.OJW.9.1 JK.K.OJW.9.2"
+    },
+    {
+     "point": "K:special-places-of-faith",
+     "types": [
+      "K-780"
+     ],
+     "id": "bijzondere-plekken",
+     "title": "Bijzondere plekken: kerk, moskee, synagoge en tempel",
+     "kind": "sibling",
+     "line": "JK.K.OJW.9.2"
+    },
+    {
+     "point": "K:songs-from-around-the-world",
+     "types": [
+      "K-791"
+     ],
+     "id": "hallo-merhaba-salam",
+     "title": "Hallo, merhaba, salam: talen en liedjes in onze groep",
+     "kind": "sibling",
+     "line": "JK.K.OJW.9.3 JK.K.OJW.9.1"
+    },
+    {
+     "point": "K:many-answers-to-big-questions",
+     "types": [
+      "K-790"
+     ],
+     "id": "een-grote-vraag-veel-antwoorden",
+     "title": "Een grote vraag, veel antwoorden",
+     "kind": "sibling",
+     "line": "JK.K.OJW.1.4 JK.K.OJW.1.3 JK.K.SEO.11.6 JK.K.SEO.8.3"
+    }
+   ]
+  },
+  {
+   "id": "nlk-mrt-tijd-en-vroeger",
+   "slug": "vroeger-en-nu-groep-2",
+   "title": "Dag, week en heel lang geleden",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Thema vroeger en nu kleuters, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters volgen de dagen op een kalender, ontdekken hoelang iets duurt, leggen hun levenslijn en vergelijken vroeger met nu.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:days-of-week",
+     "types": [
+      "K-321",
+      "K-337"
+     ],
+     "id": "de-dagen-van-de-week",
+     "title": "De dagen van de week",
+     "kind": "existing",
+     "line": "JK.K.OJW.20.1 JK.K.OJW.20.2"
+    },
+    {
+     "point": "K:simple-calendar",
+     "needs": "nl-social-9",
+     "id": "nog-hoeveel-nachtjes-slapen",
+     "title": "Nog hoeveel nachtjes slapen? De kalender",
+     "kind": "needs",
+     "line": "JK.K.OJW.20.4 JK.K.OJW.20.1"
+    },
+    {
+     "point": "K:how-long-does-it-take",
+     "needs": "nl-social-10",
+     "id": "hoelang-duurt",
+     "title": "Hoelang duurt het?",
+     "kind": "needs",
+     "line": "JK.K.OJW.20.3"
+    },
+    {
+     "point": "1:my-timeline",
+     "types": [
+      "G1-756"
+     ],
+     "id": "van-baby-tot-kleuter",
+     "title": "Van baby tot kleuter: mijn levenslijn",
+     "kind": "sibling",
+     "line": "JK.K.OJW.21.2 JK.K.OJW.20.2 JK.K.OJW.18.3"
+    },
+    {
+     "point": "K:long-ago-today",
+     "types": [
+      "K-716"
+     ],
+     "id": "vroeger-en-nu",
+     "title": "Vroeger en nu: wat doet hetzelfde?",
+     "kind": "sibling",
+     "line": "JK.K.OJW.21.3"
+    },
+    {
+     "point": "K:long-long-ago",
+     "needs": "nl-social-11",
+     "id": "heel-heel-lang-geleden",
+     "title": "Heel, heel lang geleden: de tijdlijn aan de muur",
+     "kind": "needs",
+     "line": "JK.K.OJW.21.1 JK.K.OJW.21.5"
+    }
+   ]
+  },
+  {
+   "id": "nlk-mrt-vrienden",
+   "slug": "thema-vriendschap-groep-2",
+   "title": "Vrienden en samen spelen",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Thema vriendschap kleuters, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters maken vrienden en houden ze, luisteren naar elkaar, werken samen aan iets groots en praten over verliefd zijn.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:making-a-new-friend",
+     "types": [
+      "K-807"
+     ],
+     "id": "mag-ik-meedoen",
+     "title": "Mag ik meedoen? Een nieuwe vriend maken",
+     "kind": "sibling",
+     "line": "JK.K.SEO.4.2 JK.K.SEO.4.9 JK.K.SEO.11.3"
+    },
+    {
+     "point": "K:staying-friends",
+     "needs": "nl-social-12",
+     "id": "vrienden-blijven",
+     "title": "Vrienden blijven: wat doen vrienden?",
+     "kind": "needs",
+     "line": "JK.K.SEO.4.8 JK.K.SEO.4.10 JK.K.OJW.3.1"
+    },
+    {
+     "point": "K:being-in-love",
+     "needs": "nl-social-13",
+     "id": "verliefd-zijn",
+     "title": "Verliefd zijn: kriebels in je buik",
+     "kind": "needs",
+     "line": "JK.K.OJW.3.3 JK.K.OJW.3.2"
+    },
+    {
+     "point": "K:kind-words",
+     "types": [
+      "K-709"
+     ],
+     "id": "lieve-woorden-zachte-handen",
+     "title": "Lieve woorden, zachte handen",
+     "kind": "sibling",
+     "line": "JK.K.OJW.2.2 JK.K.SEO.5.6"
+    },
+    {
+     "point": "K:good-science-listeners",
+     "types": [
+      "K-827"
+     ],
+     "id": "goed-luisteren-naar-elkaar-in",
+     "title": "Goed luisteren naar elkaar in de kring",
+     "kind": "sibling",
+     "line": "JK.K.SEO.4.1 JK.K.SEO.5.5"
+    },
+    {
+     "point": "K:make-it-together",
+     "needs": "nl-social-14",
+     "id": "samen-maken-we-iets-groots",
+     "title": "Samen maken we iets groots",
+     "kind": "needs",
+     "line": "JK.K.SEO.5.1 JK.K.SEO.5.2 JK.K.SEO.5.3 JK.K.SEO.5.4 JK.K.SEO.5.8 JK.K.SEO.5.9 JK.K.OJW.2.5"
+    },
+    {
+     "point": "K:my-groups",
+     "needs": "nl-social-15",
+     "id": "bij-welke-groepen-hoor-ik",
+     "title": "Bij welke groepen hoor ik?",
+     "kind": "needs",
+     "line": "JK.K.SEO.11.4 JK.K.OJW.2.9"
+    },
+    {
+     "point": "K:helping-others",
+     "types": [
+      "K-786"
+     ],
+     "id": "wie-heeft-hulp-nodig",
+     "title": "Wie heeft hulp nodig?",
+     "kind": "sibling",
+     "line": "JK.K.SEO.4.5 JK.K.SEO.12.3 JK.K.SEO.10.4"
+    }
+   ]
+  },
+  {
+   "id": "nlk-mrt-ruzie-en-kiezen",
+   "slug": "ruzie-oplossen-en-kiezen-groep-2",
+   "title": "Ruzie oplossen en zelf kiezen",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Ruzie oplossen en keuzes maken met kleuters, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters lossen een ruzie samen op, zeggen stop, maken het goed, stemmen in de kring en zien wat er na een keuze gebeurt.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:solve-a-toy-problem",
+     "types": [
+      "K-873"
+     ],
+     "id": "allebei-dezelfde-fiets",
+     "title": "Allebei dezelfde fiets: wat nu?",
+     "kind": "sibling",
+     "line": "JK.K.SEO.7.3 JK.K.OJW.2.4 JK.K.SEO.5.4"
+    },
+    {
+     "point": "K:solve-it-in-six-steps",
+     "types": [
+      "K-900"
+     ],
+     "id": "een-ruzie-oplossen-stap-voor-stap",
+     "title": "Een ruzie oplossen, stap voor stap",
+     "kind": "sibling",
+     "line": "JK.K.SEO.7.1 JK.K.SEO.7.2 JK.K.SEO.14.2"
+    },
+    {
+     "point": "K:by-accident-or-on-purpose",
+     "needs": "nl-social-16",
+     "id": "per-ongeluk-of-expres",
+     "title": "Per ongeluk of expres? En dan goedmaken",
+     "kind": "needs",
+     "line": "JK.K.SEO.12.5 JK.K.SEO.14.3 JK.K.SEO.7.2"
+    },
+    {
+     "point": "K:bullying-say-stop-help-tell",
+     "types": [
+      "K-808"
+     ],
+     "id": "stop-hou-op-opkomen-voor-jezelf",
+     "title": "Stop, hou op! Opkomen voor jezelf",
+     "kind": "sibling",
+     "line": "JK.K.SEO.11.1 JK.K.OJW.2.1 JK.K.SEO.12.6"
+    },
+    {
+     "point": "K:space-bubble",
+     "types": [
+      "K-710"
+     ],
+     "id": "eerst-vragen",
+     "title": "Eerst vragen: een knuffel, een high five of zwaaien?",
+     "kind": "sibling",
+     "line": "JK.K.OJW.3.4 JK.K.SEO.2.4"
+    },
+    {
+     "point": "K:fair-for-everyone",
+     "types": [
+      "K-721"
+     ],
+     "id": "eerlijk-voor-iedereen",
+     "title": "Eerlijk voor iedereen",
+     "kind": "sibling",
+     "line": "JK.K.OJW.2.7 JK.K.SEO.5.6"
+    },
+    {
+     "point": "K:if-i-choose-this",
+     "needs": "nl-social-17",
+     "id": "als-ik-dit-kies-dan",
+     "title": "Als ik dit kies, dan…",
+     "kind": "needs",
+     "line": "JK.K.SEO.13.3 JK.K.SEO.13.5 JK.K.SEO.9.8 JK.K.SEO.13.1"
+    },
+    {
+     "point": "K:choosing-one-thing",
+     "types": [
+      "K-717"
+     ],
+     "id": "ik-mag-een-ding-kiezen",
+     "title": "Ik mag één ding kiezen",
+     "kind": "sibling",
+     "line": "JK.K.OJW.8.1 JK.K.SEO.13.4"
+    },
+    {
+     "point": "K:children-conference",
+     "types": [
+      "K-966"
+     ],
+     "id": "we-stemmen",
+     "title": "We stemmen: wat doen we vrijdag?",
+     "kind": "sibling",
+     "line": "JK.K.OJW.4.5 JK.K.SEO.8.3"
+    }
+   ]
+  },
+  {
+   "id": "nlk-mrt-veilig",
+   "slug": "thema-verkeer-en-veiligheid-groep-2",
+   "title": "Veilig op straat en thuis",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Thema verkeer kleuters: veilig op straat, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters oefenen oversteken, lopen de weg naar school, kennen 112 en weten wie ze vertrouwen als er iets is, ook bij een scherm.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:road-safety",
+     "types": [
+      "K-369",
+      "K-373"
+     ],
+     "id": "rood-is-stop-groen-mag",
+     "title": "Rood is stop, groen mag je gaan",
+     "kind": "existing",
+     "line": "JK.K.OJW.7.1"
+    },
+    {
+     "point": "K:road-safety",
+     "types": [
+      "K-374"
+     ],
+     "id": "oversteken",
+     "title": "Oversteken: stop, kijk, luister",
+     "kind": "existing",
+     "line": "JK.K.OJW.7.1 JK.K.OJW.7.2"
+    },
+    {
+     "point": "K:school-way-practice",
+     "types": [
+      "K-977"
+     ],
+     "id": "mijn-weg-naar-school",
+     "title": "Mijn weg naar school",
+     "kind": "sibling",
+     "line": "JK.K.OJW.7.1 JK.K.OJW.7.2 JK.K.OJW.14.2"
+    },
+    {
+     "point": "K:safety-gear",
+     "types": [
+      "K-803"
+     ],
+     "id": "achterop-in-de-auto-op",
+     "title": "Achterop, in de auto, op het fietsje: zo zit je veilig",
+     "kind": "sibling",
+     "line": "JK.K.OJW.7.1 JK.K.SEO.6.6"
+    },
+    {
+     "point": "K:rules-at-home-school-street",
+     "needs": "nl-social-18",
+     "id": "thuis-op-school-op-straat",
+     "title": "Thuis, op school, op straat: welke regel hoort waar?",
+     "kind": "needs",
+     "line": "JK.K.SEO.6.3 JK.K.OJW.5.2"
+    },
+    {
+     "point": "K:sharp-and-dangerous-things",
+     "types": [
+      "K-902"
+     ],
+     "id": "dit-kan-pijn-doen",
+     "title": "Dit kan pijn doen: afblijven en zeggen",
+     "kind": "sibling",
+     "line": "JK.K.OJW.4.2 JK.K.SEO.6.6"
+    },
+    {
+     "point": "K:trusted-adults",
+     "types": [
+      "K-707"
+     ],
+     "id": "bij-wie-kan-ik-terecht",
+     "title": "Bij wie kan ik terecht?",
+     "kind": "sibling",
+     "line": "JK.K.SEO.6.2 JK.K.SEO.12.6 JK.K.SEO.4.6"
+    },
+    {
+     "point": "K:emergency-112",
+     "types": [
+      "K-970"
+     ],
+     "id": "hulp-halen",
+     "title": "Hulp halen: 112",
+     "kind": "sibling",
+     "line": "JK.K.OJW.5.3 JK.K.SEO.6.6"
+    },
+    {
+     "point": "K:screen-feels-bad-get-help",
+     "types": [
+      "K-854"
+     ],
+     "id": "een-naar-filmpje",
+     "title": "Een naar filmpje? Uitzetten en vertellen",
+     "kind": "sibling",
+     "line": "JK.K.OJW.4.4"
+    },
+    {
+     "point": "K:what-to-share-online",
+     "types": [
+      "K-787"
+     ],
+     "id": "eerst-vragen",
+     "title": "Eerst vragen: wat mag op de tablet?",
+     "kind": "sibling",
+     "line": "JK.K.OJW.4.4"
+    }
+   ]
+  },
+  {
+   "id": "nlk-mrt-onze-buurt",
+   "slug": "thema-onze-buurt-groep-2",
+   "title": "Onze buurt: wonen, werken, spelen",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Thema onze buurt en beroepen kleuters, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters verkennen de buurt, leren hun adres, spelen winkel met euro's en praten over verhuizen, beroepen en vrije tijd.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:neighborhood-map",
+     "types": [
+      "K-723"
+     ],
+     "id": "wandeling-door-de-buurt",
+     "title": "Wandeling door de buurt: kerktoren, brug, speeltuin",
+     "kind": "sibling",
+     "line": "JK.K.OJW.14.1 JK.K.OJW.14.2 JK.K.OJW.6.1"
+    },
+    {
+     "point": "K:my-home-address",
+     "types": [
+      "K-983"
+     ],
+     "id": "mijn-adres-ken-ik",
+     "title": "Mijn adres ken ik",
+     "kind": "sibling",
+     "line": "JK.K.OJW.6.1 JK.K.SEO.9.5"
+    },
+    {
+     "point": "K:moving-house",
+     "needs": "nl-social-19",
+     "id": "verhuizen",
+     "title": "Verhuizen: dozen, sleutels en een nieuwe kamer",
+     "kind": "needs",
+     "line": "JK.K.OJW.6.2 JK.K.SEO.6.4"
+    },
+    {
+     "point": "K:town-and-country",
+     "types": [
+      "K-777"
+     ],
+     "id": "stad-of-dorp",
+     "title": "Stad of dorp: wat vind je waar?",
+     "kind": "sibling",
+     "line": "JK.K.OJW.12.1 JK.K.OJW.6.1"
+    },
+    {
+     "point": "K:community-helpers",
+     "types": [
+      "K-213"
+     ],
+     "id": "wat-doet-de-bakker-wat-doet",
+     "title": "Wat doet de bakker, wat doet de brandweer?",
+     "kind": "existing",
+     "line": "JK.K.OJW.6.3 JK.K.OJW.5.3"
+    },
+    {
+     "point": "K:pretend-bakery",
+     "types": [
+      "K-888"
+     ],
+     "id": "winkeltje-spelen",
+     "title": "Winkeltje spelen: betalen met euro's",
+     "kind": "sibling",
+     "line": "JK.K.OJW.8.2 JK.K.OJW.8.1"
+    },
+    {
+     "point": "K:wants-needs",
+     "types": [
+      "K-212"
+     ],
+     "id": "nodig-hebben-of-graag-willen",
+     "title": "Nodig hebben of graag willen?",
+     "kind": "existing",
+     "line": "JK.K.OJW.8.1"
+    },
+    {
+     "point": "K:free-time",
+     "needs": "nl-social-20",
+     "id": "zaterdag-wat-doen-mensen-als-ze",
+     "title": "Zaterdag! Wat doen mensen als ze vrij zijn?",
+     "kind": "needs",
+     "line": "JK.K.OJW.6.4"
+    }
+   ]
+  },
+  {
+   "id": "nlk-mrt-op-reis",
+   "slug": "thema-op-reis-groep-2",
+   "title": "Op reis: Nederland en de wereld",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Thema op reis en vervoer kleuters, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters kiezen het juiste vervoer, zien land en water op de globe, ontdekken Nederland op de kaart en tekenen hun tafel van boven.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:transport-flying",
+     "types": [
+      "K-210",
+      "K-206"
+     ],
+     "id": "over-de-weg-over-het-water",
+     "title": "Over de weg, over het water, door de lucht",
+     "kind": "existing",
+     "line": "JK.K.OJW.13.6"
+    },
+    {
+     "point": "K:land-and-water",
+     "types": [
+      "K-980"
+     ],
+     "id": "land-en-water-op-de-globe",
+     "title": "Land en water op de globe",
+     "kind": "sibling",
+     "line": "JK.K.OJW.10.2"
+    },
+    {
+     "point": "K:our-country-on-the-map",
+     "needs": "nl-social-21",
+     "id": "landen-en-werelddelen",
+     "title": "Landen en werelddelen: waar wonen wij?",
+     "kind": "needs",
+     "line": "JK.K.OJW.12.2"
+    },
+    {
+     "point": "K:birds-eye-view",
+     "types": [
+      "K-377"
+     ],
+     "id": "van-boven-gezien",
+     "title": "Van boven gezien",
+     "kind": "existing",
+     "line": "JK.K.OJW.14.2"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "nlk-mrt-samen-in-groep-2",
+   "nlk-mrt-gevoelens",
+   "nlk-mrt-dit-ben-ik",
+   "nlk-mrt-feesten-en-familie",
+   "nlk-mrt-tijd-en-vroeger",
+   "nlk-mrt-vrienden",
+   "nlk-mrt-ruzie-en-kiezen",
+   "nlk-mrt-veilig",
+   "nlk-mrt-onze-buurt",
+   "nlk-mrt-op-reis"
+  ]
+ }
+}

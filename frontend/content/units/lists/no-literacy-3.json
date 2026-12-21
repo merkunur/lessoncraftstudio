@@ -1,0 +1,1068 @@
+{
+ "$comment": "3. trinn, Norsk: the Norwegian year authored 2026-12-21 from the Swedish, German and English pages. See docs/daily-teaching-system/year/YEAR-ADAPT.no.literacy.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Norwegian page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "no3-nor-lese",
+   "slug": "lese-fortellinger-og-velge-boker-3-trinn",
+   "title": "Lese fortellinger og velge bøker",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Leseforståelse 3. trinn: Fortellinger og bøker | Opplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker der elevene velger bok, finner den på hylla, leser med innlevelse, finner svar mellom linjene og fører leselogg.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:choose-a-book",
+     "types": [
+      "G3-676"
+     ],
+     "title": "Velg en bok som passer for deg",
+     "line": "KM14166"
+    },
+    {
+     "point": "3:find-a-book-in-the-library",
+     "types": [
+      "G3-269"
+     ],
+     "title": "Finn boka på biblioteket",
+     "line": "KM14166"
+    },
+    {
+     "point": "3:prepare-reading-aloud",
+     "types": [
+      "G3-737"
+     ],
+     "title": "Les med flyt og innlevelse",
+     "line": "KM14164 KM14158"
+    },
+    {
+     "point": "3:story-evidence",
+     "types": [
+      "G3-738"
+     ],
+     "title": "Svaret står i teksten eller mellom linjene",
+     "line": "KM14164"
+    },
+    {
+     "point": "3:characters-actions",
+     "types": [
+      "G3-739"
+     ],
+     "title": "Hva føler hovedpersonen?",
+     "line": "KM14153 KM14164"
+    },
+    {
+     "point": "3:central-message",
+     "types": [
+      "G3-740"
+     ],
+     "title": "Hva vil fortellingen si oss?",
+     "line": "KM14153"
+    },
+    {
+     "point": "3:story-discussion",
+     "types": [
+      "G3-678"
+     ],
+     "title": "Boksamtale: det jeg likte, og det jeg lurer på",
+     "line": "KM14153 KM14167"
+    },
+    {
+     "point": "3:chapter-book-log",
+     "types": [
+      "G3-741"
+     ],
+     "title": "Kapittelbok og leselogg",
+     "line": "KM14166 KM14164"
+    }
+   ]
+  },
+  {
+   "id": "no3-nor-lesestrategier",
+   "slug": "lesestrategier-3-trinn-lese-for-a-laere",
+   "title": "Lesestrategier for å lære",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Lesestrategier 3. trinn: Lese for å lære | Opplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker med lesestrategier i faktatekster: førkunnskap, nøkkelord, tankekart, ukjente ord, årsak og virkning, fakta og mening.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:prior-knowledge",
+     "types": [
+      "G3-670"
+     ],
+     "title": "Før jeg leser: hva vet jeg fra før?",
+     "line": "KM14164"
+    },
+    {
+     "point": "3:mark-key-words",
+     "types": [
+      "G3-671"
+     ],
+     "title": "Mens jeg leser: finn nøkkelordene",
+     "line": "KM14164"
+    },
+    {
+     "point": "3:main-idea-key-details",
+     "types": [
+      "G3-672"
+     ],
+     "title": "Hva handler avsnittet om?",
+     "line": "KM14164"
+    },
+    {
+     "point": "3:mind-map",
+     "types": [
+      "G3-003"
+     ],
+     "title": "Tankekart: samle, sortere og huske",
+     "line": "KM14164 KM14155"
+    },
+    {
+     "point": "3:context-clues",
+     "types": [
+      "G3-973"
+     ],
+     "title": "Ukjente ord: let etter ledetråder",
+     "line": "KM14164"
+    },
+    {
+     "point": "3:events-cause-effect",
+     "types": [
+      "G3-501"
+     ],
+     "title": "Årsak og virkning i en faktatekst",
+     "line": "KM14164"
+    },
+    {
+     "point": "3:opinion-and-reasons",
+     "types": [
+      "G3-548"
+     ],
+     "title": "Fakta eller mening?",
+     "line": "KM14163"
+    }
+   ]
+  },
+  {
+   "id": "no3-nor-handskrift",
+   "slug": "sammenhengende-skrift-3-trinn",
+   "title": "Sammenhengende skrift",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Sammenhengende skrift 3. trinn | Undervisningsopplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker der elevene binder bokstavene sammen, skriver ord og setninger, leser håndskrift og finner en håndskrift som virker.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:cursive-writing",
+     "types": [
+      "G2-377",
+      "G2-385"
+     ],
+     "title": "Bokstaver som henger sammen",
+     "line": "KM14156"
+    },
+    {
+     "point": "2:cursive-writing",
+     "id": "store-bokstaver-og-hele-ord",
+     "types": [
+      "G2-384",
+      "G2-386"
+     ],
+     "title": "Store bokstaver og hele ord",
+     "line": "KM14156"
+    },
+    {
+     "point": "2:read-cursive",
+     "types": [
+      "G2-387"
+     ],
+     "title": "Les sammenhengende skrift",
+     "line": "KM14156"
+    },
+    {
+     "point": "3:cursive-sentences",
+     "types": [
+      "G3-401"
+     ],
+     "title": "Skriv av setninger",
+     "line": "KM14156"
+    },
+    {
+     "point": "3:final-copy",
+     "types": [
+      "G3-782"
+     ],
+     "title": "En håndskrift andre kan lese",
+     "line": "KM14156"
+    }
+   ]
+  },
+  {
+   "id": "no3-nor-substantiv",
+   "slug": "boying-av-substantiv-og-adjektiv-3-trinn",
+   "title": "Bøye substantiv og adjektiv",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Bøyning av substantiv og adjektiv 3. trinn | Opplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker med substantivets fire former, bok og bøker, røde og rødt, mer og mest spennende, og jakt på ordklasser i en tekst.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:word-classes",
+     "id": "substantiv-verb-og-adjektiv",
+     "types": [
+      "G2-275",
+      "G2-286"
+     ],
+     "title": "Substantiv, verb og adjektiv",
+     "line": "KM14159"
+    },
+    {
+     "point": "3:noun-four-forms",
+     "needs": "no-literacy-16",
+     "title": "En bil, bilen, biler, bilene: substantivets fire former",
+     "line": "KM14159"
+    },
+    {
+     "point": "3:plural-nouns",
+     "types": [
+      "G3-533",
+      "G3-532"
+     ],
+     "title": "Bok – bøker, mann – menn: egne flertallsformer",
+     "line": "KM14159"
+    },
+    {
+     "point": "3:endings-that-agree",
+     "types": [
+      "G3-452"
+     ],
+     "title": "Rød bil, rødt hus, røde biler",
+     "line": "KM14159"
+    },
+    {
+     "point": "3:comparing-adjectives-adverbs",
+     "types": [
+      "G3-657"
+     ],
+     "title": "Mer spennende, mest spennende",
+     "line": "KM14159"
+    },
+    {
+     "point": "3:adjective-suffixes-ig-lich",
+     "types": [
+      "G3-984"
+     ],
+     "title": "Viktig og vennlig: adjektiv på -ig og -lig",
+     "line": "KM14159"
+    },
+    {
+     "point": "3:parts-of-speech",
+     "types": [
+      "G3-743"
+     ],
+     "title": "Jakt på ordklasser i en tekst",
+     "line": "KM14159"
+    }
+   ]
+  },
+  {
+   "id": "no3-nor-skrive",
+   "slug": "skrive-spennende-fortelling-3-trinn",
+   "title": "Skrive en spennende fortelling",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Skrive fortelling 3. trinn | Undervisningsopplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker fra innledning og miljøskildring til ferdig fortelling i avsnitt, med plan, tilbakemelding og en slutt som binder sammen.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:story-opening",
+     "types": [
+      "G3-744"
+     ],
+     "title": "En innledning som fenger",
+     "line": "KM14162"
+    },
+    {
+     "point": "3:describe-the-setting",
+     "types": [
+      "G3-745"
+     ],
+     "title": "Hvor er vi? Beskriv med sansene",
+     "line": "KM14162"
+    },
+    {
+     "point": "3:write-story-from-plan",
+     "types": [
+      "G3-748"
+     ],
+     "title": "Fra plan til fortelling",
+     "line": "KM14162 KM14156"
+    },
+    {
+     "point": "3:time-words-in-stories",
+     "types": [
+      "G3-746"
+     ],
+     "title": "Bindeord som driver fortellingen videre",
+     "line": "KM14162"
+    },
+    {
+     "point": "3:paragraphs",
+     "types": [
+      "G3-004"
+     ],
+     "title": "Del teksten i avsnitt",
+     "line": "KM14162 KM14159"
+    },
+    {
+     "point": "3:story-endings",
+     "types": [
+      "G3-837"
+     ],
+     "title": "En slutt som binder sammen",
+     "line": "KM14162"
+    },
+    {
+     "point": "3:revise-a-story",
+     "types": [
+      "G3-749"
+     ],
+     "title": "Gjør teksten bedre: legg til, stryk og bytt ut",
+     "line": "KM14162 KM14159"
+    },
+    {
+     "point": "3:revise-a-story",
+     "id": "to-stjerner-og-et-onske-tilbakemelding",
+     "types": [
+      "G3-750"
+     ],
+     "title": "To stjerner og et ønske: tilbakemelding",
+     "line": "KM14167"
+    }
+   ]
+  },
+  {
+   "id": "no3-nor-verb",
+   "slug": "verb-og-pronomen-3-trinn",
+   "title": "Verb, tid og pronomen",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Verb 3. trinn: Presens og preteritum | Undervisningsopplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker med presens og preteritum, hoppet, leste og bodde, verbtabell, framtid, pronomen, sin og hans, de og dem.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:verb-forms",
+     "id": "na-og-i-gar-presens-og",
+     "types": [
+      "G2-317",
+      "G2-336"
+     ],
+     "title": "Nå og i går: presens og preteritum",
+     "line": "KM14159"
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "verb-i-setninger",
+     "types": [
+      "G2-334",
+      "G2-335"
+     ],
+     "title": "Verb i setninger",
+     "line": "KM14159"
+    },
+    {
+     "point": "3:past-tense-endings",
+     "needs": "no-literacy-17",
+     "title": "Hoppet, leste, levde, bodde: fire endelser i preteritum",
+     "line": "KM14159"
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "verbtabellen-a-lese-leser-leste-har",
+     "types": [
+      "G2-485"
+     ],
+     "title": "Verbtabellen: å lese, leser, leste, har lest",
+     "line": "KM14159"
+    },
+    {
+     "point": "3:future-tense",
+     "types": [
+      "G3-742"
+     ],
+     "title": "Skal og vil: det som ikke har hendt ennå",
+     "line": "KM14159"
+    },
+    {
+     "point": "2:pronouns",
+     "types": [
+      "G2-353",
+      "G2-355"
+     ],
+     "title": "Hvem er «hun»? Pronomen i setninger",
+     "line": "KM14159"
+    },
+    {
+     "point": "3:sin-or-hans",
+     "types": [
+      "G3-001"
+     ],
+     "title": "Sin, hans eller hennes?",
+     "line": "KM14159"
+    },
+    {
+     "point": "3:de-or-dem",
+     "types": [
+      "G3-002"
+     ],
+     "title": "De eller dem?",
+     "line": "KM14159"
+    }
+   ]
+  },
+  {
+   "id": "no3-nor-eventyr-dikt",
+   "slug": "eventyr-sagn-og-dikt-3-trinn",
+   "title": "Eventyr, sagn og dikt",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Eventyr og sagn 3. trinn: Norske folkeeventyr | Opplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker med folkeeventyr, sagn, norrøne myter, eventyr fra andre land og fra Sápmi, dikt og barnebokforfattere.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:folk-tale-features",
+     "types": [
+      "G3-751"
+     ],
+     "title": "Slik kjenner du igjen et folkeeventyr",
+     "line": "KM14153"
+    },
+    {
+     "point": "3:kinds-of-traditional-tales",
+     "types": [
+      "G3-979"
+     ],
+     "title": "Eventyr, fabel eller sagn?",
+     "line": "KM14153"
+    },
+    {
+     "point": "3:tales-from-around-the-world",
+     "types": [
+      "G3-752"
+     ],
+     "title": "Eventyr fra flere land og fra Sápmi",
+     "line": "KM14153"
+    },
+    {
+     "point": "3:write-a-fairy-tale",
+     "types": [
+      "G3-753"
+     ],
+     "title": "Skriv ditt eget eventyr",
+     "line": "KM14162 KM14158"
+    },
+    {
+     "point": "3:norse-myths",
+     "types": [
+      "G3-754"
+     ],
+     "title": "Norrøne myter: Tor, Odin og Loke",
+     "line": "KM14153"
+    },
+    {
+     "point": "3:poem-rhyme-simile-repetition",
+     "types": [
+      "G3-755"
+     ],
+     "title": "Dikt: rim, rytme og bilder",
+     "line": "KM14153"
+    },
+    {
+     "point": "3:write-a-poem",
+     "types": [
+      "G3-756"
+     ],
+     "title": "Skriv et dikt",
+     "line": "KM14158 KM14162"
+    },
+    {
+     "point": "3:know-an-author",
+     "types": [
+      "G3-757"
+     ],
+     "title": "Barnebokforfattere: Thorbjørn Egner og Anne-Cath. Vestly",
+     "line": "KM14153 KM14166"
+    }
+   ]
+  },
+  {
+   "id": "no3-nor-rettskriving",
+   "slug": "rettskriving-3-trinn-og-eller-aa",
+   "title": "Rettskriving: ord vi må tenke på",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Rettskriving 3. trinn: Og eller å? | Undervisningsopplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker med og eller å, da eller når, hjul og jul, e og æ, kalle og kalte, skolesekk og årstid, og å slå opp i ordboka.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:och-or-att",
+     "types": [
+      "G3-759"
+     ],
+     "title": "Og eller å?",
+     "line": "KM14159"
+    },
+    {
+     "point": "3:words-that-sound-alike",
+     "types": [
+      "G3-771"
+     ],
+     "title": "Hjul eller jul? Ord som høres like ut",
+     "line": "KM14159 KM14156"
+    },
+    {
+     "point": "3:e-or-ae",
+     "needs": "no-literacy-18",
+     "title": "Er, her og være: e eller æ?",
+     "line": "KM14159 KM14156"
+    },
+    {
+     "point": "3:double-consonant-before-ending",
+     "needs": "no-literacy-19",
+     "title": "Kalle og kalte, gammel og gamle: når den doble forsvinner",
+     "line": "KM14159 KM14146"
+    },
+    {
+     "point": "3:spell-common-words",
+     "types": [
+      "G3-770"
+     ],
+     "title": "Vanlige ord: skriv dem riktig",
+     "line": "KM14156"
+    },
+    {
+     "point": "3:da-or-naar",
+     "needs": "no-literacy-20",
+     "title": "Da eller når?",
+     "line": "KM14159"
+    },
+    {
+     "point": "3:compound-nouns-and-linking-letters",
+     "types": [
+      "G3-441"
+     ],
+     "title": "Skolesekk og årstid: sammensatte ord med e og s",
+     "line": "KM14159 KM14156"
+    },
+    {
+     "point": "3:dictionary-glossary",
+     "types": [
+      "G3-772"
+     ],
+     "title": "Slå opp i ordboka",
+     "line": "KM14164 KM14156"
+    }
+   ]
+  },
+  {
+   "id": "no3-nor-tegn",
+   "slug": "komma-og-skilletegn-3-trinn",
+   "title": "Komma og andre skilletegn",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Kommaregler 3. trinn: Tegnsetting | Undervisningsopplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker med komma i oppramsing og foran men, replikker, punktum og spørsmålstegn i egne tekster, og stor eller liten forbokstav.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:end-marks-own-texts",
+     "types": [
+      "G3-767"
+     ],
+     "title": "Punktum, spørsmålstegn og utropstegn i egne tekster",
+     "line": "KM14157"
+    },
+    {
+     "point": "3:commas-in-lists",
+     "types": [
+      "G3-768"
+     ],
+     "title": "Komma når vi ramser opp",
+     "line": "KM14157"
+    },
+    {
+     "point": "3:comma-before-men",
+     "needs": "no-literacy-21",
+     "title": "Komma foran men",
+     "line": "KM14157"
+    },
+    {
+     "point": "3:dialogue-and-description",
+     "types": [
+      "G3-747"
+     ],
+     "title": "Replikker: når personene snakker",
+     "line": "KM14157 KM14162"
+    },
+    {
+     "point": "3:capital-or-small-letter",
+     "types": [
+      "G3-769"
+     ],
+     "title": "Stor eller liten forbokstav?",
+     "line": "KM14156 KM14159"
+    },
+    {
+     "point": "3:joining-words",
+     "types": [
+      "G3-971"
+     ],
+     "title": "Fordi, men, derfor: bind setningene sammen",
+     "line": "KM14159 KM14162"
+    }
+   ]
+  },
+  {
+   "id": "no3-nor-fakta",
+   "slug": "lese-og-skrive-faktatekst-3-trinn",
+   "title": "Lese og skrive faktatekster",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Faktatekst 3. trinn: Lese, søke og skrive | Opplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker der elevene leser fakta, bruker register, søker på nettet, noterer stikkord, intervjuer og skriver med egne ord.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:answer-with-evidence",
+     "types": [
+      "G3-760"
+     ],
+     "title": "Les og forstå en faktatekst",
+     "line": "KM14164 KM14153"
+    },
+    {
+     "point": "3:text-features-search-tools",
+     "types": [
+      "G3-761"
+     ],
+     "title": "Innholdsfortegnelse og register",
+     "line": "KM14164"
+    },
+    {
+     "point": "3:search-words",
+     "types": [
+      "G3-762"
+     ],
+     "title": "Søk på nettet med gode søkeord",
+     "line": "KM14164"
+    },
+    {
+     "point": "3:who-wrote-it-and-why",
+     "types": [
+      "G3-763"
+     ],
+     "title": "Hvem har skrevet teksten, og hvorfor?",
+     "line": "KM14163 KM14164"
+    },
+    {
+     "point": "3:take-notes-and-sort",
+     "types": [
+      "G3-764"
+     ],
+     "title": "Stikkord: noter det viktigste",
+     "line": "KM14164"
+    },
+    {
+     "point": "3:maps-diagrams-photos",
+     "types": [
+      "G3-765"
+     ],
+     "title": "Tabeller og diagrammer i faktatekster",
+     "line": "KM14164 KM14155"
+    },
+    {
+     "point": "3:interview",
+     "types": [
+      "G3-683"
+     ],
+     "title": "Intervju: gode spørsmål",
+     "line": "KM14167 KM14154"
+    },
+    {
+     "point": "3:write-a-fact-text",
+     "types": [
+      "G3-766"
+     ],
+     "title": "Skriv en faktatekst med egne ord",
+     "line": "KM14162 KM14156"
+    }
+   ]
+  },
+  {
+   "id": "no3-nor-muntlig",
+   "slug": "presentasjon-og-samtale-3-trinn",
+   "title": "Samtale, argumentere og presentere",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Muntlig presentasjon 3. trinn: Samtale | Opplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker der elevene begrunner meninger, spør oppklarende, gir veibeskrivelser og holder en presentasjon med stikkord og bilde.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:opinion-and-reason-in-talk",
+     "types": [
+      "G3-773"
+     ],
+     "title": "Mening og begrunnelse",
+     "line": "KM14162 KM14167"
+    },
+    {
+     "point": "3:group-discussion",
+     "types": [
+      "G3-005"
+     ],
+     "title": "Samtale i gruppe: spør, kommenter og bygg videre",
+     "line": "KM14167"
+    },
+    {
+     "point": "3:ask-and-summarize",
+     "types": [
+      "G3-774"
+     ],
+     "title": "Lytt aktivt og gjenfortell",
+     "line": "KM14167"
+    },
+    {
+     "point": "3:listen-for-main-idea",
+     "types": [
+      "G3-976"
+     ],
+     "title": "Lytt og hør det viktigste",
+     "line": "KM14164 KM14167"
+    },
+    {
+     "point": "3:give-and-follow-directions",
+     "types": [
+      "G3-775"
+     ],
+     "title": "Veibeskrivelse: gi og følg",
+     "line": "KM14162"
+    },
+    {
+     "point": "3:short-talk",
+     "types": [
+      "G3-776"
+     ],
+     "title": "Forbered en presentasjon med stikkord og bilde",
+     "line": "KM14154"
+    },
+    {
+     "point": "3:feedback-on-a-talk",
+     "types": [
+      "G3-777"
+     ],
+     "title": "Hold presentasjonen: stemme, blikk og kropp",
+     "line": "KM14154 KM14167"
+    },
+    {
+     "point": "3:tone-and-body-language",
+     "types": [
+      "G3-778"
+     ],
+     "title": "Samme setning på ulike måter",
+     "line": "KM14160"
+    }
+   ]
+  },
+  {
+   "id": "no3-nor-ordkunnskap",
+   "slug": "ordkunnskap-og-ordtak-3-trinn",
+   "title": "Ordene våre: røtter, forstavelser og ordtak",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Ordtak og uttrykk 3. trinn: Ordkunnskap | Opplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker med rotord, forstavelsene u-, gjen- og mis-, ord for å gå og se, ordtak og en språklekeside med bokstavrim og gåter.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:root-words",
+     "types": [
+      "G2-375",
+      "G2-359"
+     ],
+     "title": "Finn rotordet",
+     "line": "KM14159"
+    },
+    {
+     "point": "2:prefixes",
+     "types": [
+      "G2-320",
+      "G2-376"
+     ],
+     "title": "Forstavelser endrer betydningen",
+     "line": "KM14159"
+    },
+    {
+     "point": "3:person-words",
+     "types": [
+      "G3-398"
+     ],
+     "title": "Hvem gjør det? Baker, lærer, syklist",
+     "line": "KM14159"
+    },
+    {
+     "point": "3:root-words-in-context",
+     "types": [
+      "G3-399"
+     ],
+     "title": "Riktig form av ordet",
+     "line": "KM14159"
+    },
+    {
+     "point": "3:word-fields",
+     "types": [
+      "G3-397"
+     ],
+     "title": "Ord for å gå og ord for å se",
+     "line": "KM14162"
+    },
+    {
+     "point": "3:literal-nonliteral",
+     "types": [
+      "G3-970"
+     ],
+     "title": "Ordtak og uttrykk: hva betyr de egentlig?",
+     "line": "KM14162 KM14168"
+    },
+    {
+     "point": "3:wordplay",
+     "needs": "no-literacy-22",
+     "title": "Ibsens ripsbusker: bokstavrim, vitser og gåter",
+     "line": "KM14162"
+    }
+   ]
+  },
+  {
+   "id": "no3-nor-uttrykk",
+   "slug": "tegneserie-teater-og-sang-3-trinn",
+   "title": "Tegneserie, teater og sang",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Tegneserie og skuespill 3. trinn | Undervisningsopplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker der elevene forteller med tegneserie, plakat, frosne bilder, skuespill, sangtekst og høytlesing for andre.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:comics-and-picture-books",
+     "types": [
+      "G3-758"
+     ],
+     "title": "Tegneserier og bildebøker: ord og bilde sammen",
+     "line": "KM14155 KM14153"
+    },
+    {
+     "point": "3:comics-and-picture-books",
+     "id": "lag-en-tegneserie-av-en-fabel",
+     "types": [
+      "G3-266"
+     ],
+     "title": "Lag en tegneserie av en fabel",
+     "line": "KM14155 KM14158"
+    },
+    {
+     "point": "3:make-a-poster",
+     "types": [
+      "G3-783"
+     ],
+     "title": "Lag en plakat med ord og bilde",
+     "line": "KM14155"
+    },
+    {
+     "point": "3:freeze-frames",
+     "types": [
+      "G3-688"
+     ],
+     "title": "Frosne bilder: vis scenen med kroppen",
+     "line": "KM14158"
+    },
+    {
+     "point": "3:perform-a-play",
+     "types": [
+      "G3-689"
+     ],
+     "title": "Vi leser og spiller et lite skuespill",
+     "line": "KM14158"
+    },
+    {
+     "point": "3:song-lyrics",
+     "needs": "no-literacy-23",
+     "title": "Kjerringa med staven: en sangtekst er også et dikt",
+     "line": "KM14153 KM14158"
+    },
+    {
+     "point": "3:read-aloud-to-an-audience",
+     "types": [
+      "G3-687"
+     ],
+     "title": "Les favorittstykket ditt høyt",
+     "line": "KM14158 KM14164"
+    }
+   ]
+  },
+  {
+   "id": "no3-nor-mottaker",
+   "slug": "brev-bokanmeldelse-og-meldinger-3-trinn",
+   "title": "Skrive til noen: brev, anmeldelse og meldinger",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Bokanmeldelse og brev 3. trinn | Undervisningsopplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker der elevene skriver brev, bokanmeldelse, argumenterende tekst og meldinger og tilpasser språket til den som skal lese.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:write-a-letter-or-invitation",
+     "types": [
+      "G3-779"
+     ],
+     "title": "Skriv et brev eller en invitasjon",
+     "line": "KM14162 KM14160"
+    },
+    {
+     "point": "3:write-for-a-reader",
+     "types": [
+      "G3-704"
+     ],
+     "title": "Til rektor eller til en venn? Samme sak, ulik mottaker",
+     "line": "KM14160 KM14162"
+    },
+    {
+     "point": "3:book-review",
+     "types": [
+      "G3-780"
+     ],
+     "title": "Tips om en bok: bokanmeldelse",
+     "line": "KM14162 KM14163 KM14166"
+    },
+    {
+     "point": "3:opinion-and-reasons",
+     "id": "jeg-mener-at-skriv-og-argumenter",
+     "types": [
+      "G3-694"
+     ],
+     "title": "Jeg mener at …: skriv og argumenter",
+     "line": "KM14162 KM14163"
+    },
+    {
+     "point": "3:write-on-a-computer",
+     "types": [
+      "G3-781"
+     ],
+     "title": "Skriv og rediger på datamaskin",
+     "line": "KM14156"
+    },
+    {
+     "point": "3:write-for-a-reader",
+     "id": "tenk-pa-mottakeren-nar-du-skriver",
+     "types": [
+      "G3-784"
+     ],
+     "title": "Tenk på mottakeren når du skriver på nettet",
+     "line": "KM14160"
+    },
+    {
+     "point": "3:kind-words-online",
+     "types": [
+      "G3-816"
+     ],
+     "title": "Meldinger uten ansikt: hvordan blir de forstått?",
+     "line": "KM14160"
+    }
+   ]
+  },
+  {
+   "id": "no3-nor-sprak-i-norge",
+   "slug": "bokmal-nynorsk-og-dialekter-3-trinn",
+   "title": "Språk i Norge: bokmål, nynorsk, dialekter og naboer",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Bokmål og nynorsk 3. trinn: Språk i Norge | Opplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker med bokmål og nynorsk side om side, dialekter i nærmiljøet, svensk og dansk, mange språk i klassen og samiske stedsnavn.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:bokmaal-nynorsk-words",
+     "needs": "no-literacy-24",
+     "title": "Jeg og eg, hva og kva: bokmål og nynorsk",
+     "line": "KM14161 KM14168"
+    },
+    {
+     "point": "3:bokmaal-nynorsk-sentences",
+     "needs": "no-literacy-25",
+     "title": "Samme setning på bokmål og nynorsk",
+     "line": "KM14161"
+    },
+    {
+     "point": "3:read-nynorsk",
+     "needs": "no-literacy-26",
+     "title": "Les ein tekst på nynorsk",
+     "line": "KM14153 KM14164"
+    },
+    {
+     "point": "3:dialect-colloquial-standard",
+     "types": [
+      "G3-262"
+     ],
+     "title": "Dialekter i Norge og hos oss",
+     "line": "KM14165 KM14160"
+    },
+    {
+     "point": "3:compare-languages",
+     "types": [
+      "G3-986"
+     ],
+     "title": "Ett ord på mange språk",
+     "line": "KM14168"
+    },
+    {
+     "point": "3:nordic-neighbours",
+     "needs": "no-literacy-27",
+     "title": "Norsk, svensk og dansk: forstår vi hverandre?",
+     "line": "KM14168"
+    },
+    {
+     "point": "3:place-names-in-three-languages",
+     "needs": "no-literacy-28",
+     "title": "Tromsø, Romsa, Tromssa: steder med flere navn",
+     "line": "KM14165 KM14168"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "3": [
+   "no3-nor-lese",
+   "no3-nor-lesestrategier",
+   "no3-nor-handskrift",
+   "no3-nor-substantiv",
+   "no3-nor-skrive",
+   "no3-nor-verb",
+   "no3-nor-eventyr-dikt",
+   "no3-nor-rettskriving",
+   "no3-nor-tegn",
+   "no3-nor-fakta",
+   "no3-nor-muntlig",
+   "no3-nor-ordkunnskap",
+   "no3-nor-uttrykk",
+   "no3-nor-mottaker",
+   "no3-nor-sprak-i-norge"
+  ]
+ }
+}

@@ -1,0 +1,986 @@
+{
+ "$comment": "Barnehagens siste år, Norsk: the Norwegian year authored 2026-12-21 from the Swedish, German and English pages. See docs/daily-teaching-system/year/YEAR-ADAPT.no.literacy.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Norwegian page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "nok-nor-lyttelek",
+   "slug": "lyttelek-i-samlingsstunden-skolestart",
+   "title": "Lyttelek i samlingsstunden",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Språkleker i barnehagen: Lyttelek | Undervisningsopplegg",
+   "metaDescription": "Språkleker for skolestartere: {L} økter over {W} uker der barna lytter etter lyder, hilser, lager samtaleregler og finner bokstavene i navnet sitt.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:listening-to-noises",
+     "types": [
+      "K-903"
+     ],
+     "title": "Hva er det som lager lyd?",
+     "line": "RP.9.1.4 RP.9.1.8"
+    },
+    {
+     "point": "K:greet-ask-and-tell",
+     "types": [
+      "K-922"
+     ],
+     "title": "Hei, jeg heter …: hilse, spørre og fortelle",
+     "line": "RP.9.1.2 RP.3.6.1"
+    },
+    {
+     "point": "K:whole-body-listening",
+     "types": [
+      "K-924"
+     ],
+     "title": "Øyne, ører og kropp: slik lytter vi",
+     "line": "RP.9.1.8"
+    },
+    {
+     "point": "K:talk-rules",
+     "types": [
+      "K-735"
+     ],
+     "title": "Samtalereglene våre",
+     "line": "RP.3.6.1"
+    },
+    {
+     "point": "K:voice-that-fits",
+     "types": [
+      "K-930"
+     ],
+     "title": "Innestemme og utestemme",
+     "line": "RP.9.1.8"
+    },
+    {
+     "point": "K:listen-and-follow-directions",
+     "types": [
+      "K-933"
+     ],
+     "title": "Hør godt etter og fargelegg",
+     "line": "RP.3.6.1 RP.6.3.2"
+    },
+    {
+     "point": "K:write-my-name",
+     "types": [
+      "K-736"
+     ],
+     "title": "Navnet mitt: bokstaver og prikker",
+     "line": "RP.9.1.7 RP.6.3.2"
+    }
+   ]
+  },
+  {
+   "id": "nok-nor-rim",
+   "slug": "rim-regler-og-sanger-i-barnehagen",
+   "title": "Rim, regler og sanger",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Rim og regler i barnehagen | Undervisningsopplegg",
+   "metaDescription": "Rim og regler for førskolegruppa: {L} økter over {W} uker der barna klapper takten, finner rimord med bilder, spiller rim-memory og hører en kjent regle på nynorsk.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:rhyme-and-beat-in-poems",
+     "types": [
+      "K-910"
+     ],
+     "title": "Regler: klapp takten og finn rimet",
+     "line": "RP.9.1.4 RP.9.1.6 RP.9.1.9"
+    },
+    {
+     "point": "K:rhyme",
+     "types": [
+      "K-352",
+      "K-232"
+     ],
+     "title": "Rimer det?",
+     "line": "RP.9.1.4 RP.9.1.10"
+    },
+    {
+     "point": "K:rhyme",
+     "id": "rim-memory",
+     "types": [
+      "K-537"
+     ],
+     "title": "Rim-memory",
+     "line": "RP.9.1.4"
+    },
+    {
+     "point": "K:same-or-different-words",
+     "types": [
+      "K-914"
+     ],
+     "title": "Likt eller ulikt? Hør godt etter",
+     "line": "RP.9.1.4 RP.9.1.10"
+    },
+    {
+     "point": "K:finish-the-rhyme",
+     "needs": "no-literacy-1",
+     "title": "Gjør rimet ferdig",
+     "line": "RP.9.1.4 RP.9.1.10"
+    },
+    {
+     "point": "K:rhyme",
+     "id": "hvilket-ord-rimer-ikke",
+     "types": [
+      "K-538"
+     ],
+     "title": "Hvilket ord rimer ikke?",
+     "line": "RP.9.1.4 RP.9.1.10"
+    },
+    {
+     "point": "K:one-rhyme-two-ways",
+     "needs": "no-literacy-2",
+     "title": "Ro, ro til fiskeskjær: samme regle på to måter",
+     "line": "RP.9.1.9 RP.9.1.6"
+    }
+   ]
+  },
+  {
+   "id": "nok-nor-blyant",
+   "slug": "finmotorikk-streker-buer-og-lokker",
+   "title": "Blyanten på tur: streker, buer og løkker",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Finmotorikk i barnehagen: Blyanten på tur | Opplegg",
+   "metaDescription": "Finmotorikk for skolestartere: {L} økter over {W} uker med rette streker, sikksakk, bølger, sirkler og spiraler, så hånda er klar når bokstavene kommer.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-426",
+      "K-387"
+     ],
+     "title": "Hvor begynner jeg? Fra prikken og langs pila",
+     "line": "RP.9.1.7 RP.6.3.2"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "rette-streker-ned-bort-og-pa",
+     "types": [
+      "K-385",
+      "K-422"
+     ],
+     "title": "Rette streker: ned, bort og på skrå",
+     "line": "RP.9.1.7 RP.6.3.2"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "sikksakk-over-fjellet",
+     "types": [
+      "K-244",
+      "K-423"
+     ],
+     "title": "Sikksakk over fjellet",
+     "line": "RP.9.1.7 RP.6.3.2"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "bolger-pa-vannet",
+     "types": [
+      "K-245",
+      "K-431"
+     ],
+     "title": "Bølger på vannet",
+     "line": "RP.9.1.7 RP.6.3.2"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "rundt-og-rundt-sirkler-og-andre",
+     "types": [
+      "K-421",
+      "K-386"
+     ],
+     "title": "Rundt og rundt: sirkler og andre former",
+     "line": "RP.9.1.7 RP.6.3.2"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "lokker-og-spiraler",
+     "types": [
+      "K-246",
+      "K-424"
+     ],
+     "title": "Løkker og spiraler",
+     "line": "RP.9.1.7 RP.6.3.2"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "gjor-bildene-ferdige",
+     "types": [
+      "K-428",
+      "K-247"
+     ],
+     "title": "Gjør bildene ferdige",
+     "line": "RP.9.1.7 RP.6.3.2"
+    }
+   ]
+  },
+  {
+   "id": "nok-nor-stavelser",
+   "slug": "klappe-stavelser-og-dele-ord",
+   "title": "Klappe, hoppe og dele: ord og stavelser",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Klappe stavelser: Språkleker | Undervisningsopplegg",
+   "metaDescription": "Språkleker for førskolegruppa: {L} økter over {W} uker der barna klapper stavelser, finner det lengste ordet og setter sammen snø og mann til snømann.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:count-syllables",
+     "types": [
+      "K-233",
+      "K-234"
+     ],
+     "title": "Klapp stavelsene",
+     "line": "RP.9.1.4 RP.9.1.10"
+    },
+    {
+     "point": "K:long-and-short-words",
+     "types": [
+      "K-904"
+     ],
+     "title": "Lange ord og korte ord",
+     "line": "RP.9.1.4 RP.9.1.10"
+    },
+    {
+     "point": "K:two-words-make-one",
+     "types": [
+      "K-915"
+     ],
+     "title": "To ord blir ett nytt ord",
+     "line": "RP.9.1.4 RP.9.1.10"
+    },
+    {
+     "point": "K:syllable-blend-take-away-swap",
+     "types": [
+      "K-912"
+     ],
+     "title": "Stavelseslek: hva blir igjen?",
+     "line": "RP.9.1.4 RP.9.1.10"
+    },
+    {
+     "point": "K:how-many-words",
+     "types": [
+      "K-911"
+     ],
+     "title": "Hvor mange ord hører du?",
+     "line": "RP.9.1.4 RP.9.1.10"
+    }
+   ]
+  },
+  {
+   "id": "nok-nor-eventyr",
+   "slug": "eventyr-i-barnehagen-bukkene-bruse",
+   "title": "Eventyr for førskolegruppa",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Eventyr i barnehagen: Bukkene Bruse | Opplegg",
+   "metaDescription": "Eventyr for skolestartere: {L} økter over {W} uker med Bukkene Bruse, Pannekaka og Gullhår. Barna gjetter, gjenforteller, sammenligner og spiller dukketeater.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:story-sequencing",
+     "types": [
+      "K-743"
+     ],
+     "title": "Eventyr med tre: bukker og bjørner",
+     "line": "RP.9.1.5 RP.9.1.8"
+    },
+    {
+     "point": "K:predict-and-find-clues",
+     "types": [
+      "K-940"
+     ],
+     "title": "Hva skjer nå? Gjett og finn spor",
+     "line": "RP.9.1.6 RP.9.1.8"
+    },
+    {
+     "point": "K:retell-beginning-middle-end",
+     "types": [
+      "K-941"
+     ],
+     "title": "Fortell eventyret igjen",
+     "line": "RP.9.1.6 RP.9.1.8"
+    },
+    {
+     "point": "K:characters-in-a-play",
+     "types": [
+      "K-944"
+     ],
+     "title": "Dukketeater: hvem sier hva?",
+     "line": "RP.9.1.5 RP.9.1.11"
+    },
+    {
+     "point": "K:compare-two-stories",
+     "types": [
+      "K-943"
+     ],
+     "title": "To eventyr: hva er likt, og hva er ulikt?",
+     "line": "RP.9.1.5 RP.9.1.6"
+    },
+    {
+     "point": "K:fairy-tale-fable-rhyme",
+     "types": [
+      "K-939"
+     ],
+     "title": "Eventyr, fabel eller regle?",
+     "line": "RP.9.1.5 RP.9.1.9"
+    },
+    {
+     "point": "K:story-sequencing",
+     "id": "forst-sa-og-til-slutt",
+     "types": [
+      "K-379",
+      "K-381"
+     ],
+     "title": "Først, så og til slutt",
+     "line": "RP.9.1.8"
+    }
+   ]
+  },
+  {
+   "id": "nok-nor-boker",
+   "slug": "hoytlesing-i-barnehagen",
+   "title": "Høytlesing og gode bøker",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Høytlesing i barnehagen: Skolestartere | Opplegg",
+   "metaDescription": "Høytlesing for førskolegruppa: {L} økter over {W} uker om forsiden, personene, nye ord og problemet i boka, og om å velge en bok på biblioteket.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:book-parts",
+     "types": [
+      "K-741"
+     ],
+     "title": "Forsiden: tittel, forfatter og illustratør",
+     "line": "RP.9.1.7"
+    },
+    {
+     "point": "K:story-who-where",
+     "types": [
+      "K-742"
+     ],
+     "title": "Hvem er med, hvor er de, og hva skjer?",
+     "line": "RP.9.1.6 RP.9.1.8"
+    },
+    {
+     "point": "K:new-word-in-a-story",
+     "types": [
+      "K-926"
+     ],
+     "title": "Et nytt ord fra boka",
+     "line": "RP.9.1.3 RP.9.1.6"
+    },
+    {
+     "point": "K:problem-and-solution",
+     "types": [
+      "K-942"
+     ],
+     "title": "Hva er problemet, og hvordan løser de det?",
+     "line": "RP.9.1.6 RP.9.1.8"
+    },
+    {
+     "point": "K:story-reminds-me-of",
+     "types": [
+      "K-832"
+     ],
+     "title": "Boka minner meg om …",
+     "line": "RP.9.1.1 RP.9.1.6"
+    },
+    {
+     "point": "K:fact-book-or-story-book",
+     "types": [
+      "K-744"
+     ],
+     "title": "Fortelling eller faktabok?",
+     "line": "RP.9.1.7 RP.9.1.11"
+    },
+    {
+     "point": "K:opinion-favorite-why",
+     "types": [
+      "K-919"
+     ],
+     "title": "Yndlingsboka mi, fordi …",
+     "line": "RP.9.1.1"
+    },
+    {
+     "point": "K:choose-a-book-and-read",
+     "types": [
+      "K-951"
+     ],
+     "title": "Jeg velger en bok på biblioteket",
+     "line": "RP.9.1.6 RP.9.1.7"
+    }
+   ]
+  },
+  {
+   "id": "nok-nor-ord",
+   "slug": "ord-og-begreper-skolestartere",
+   "title": "Ord og begreper",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Begreper i barnehagen: Skolestartere | Undervisningsopplegg",
+   "metaDescription": "Ordforråd for skolestartere: {L} økter over {W} uker der barna sorterer, finner motsetninger, leker ord som krone og pære, og viser bevegelser med kroppen.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:category-sort",
+     "types": [
+      "K-042",
+      "K-235"
+     ],
+     "title": "Hva hører sammen? Vi sorterer",
+     "line": "RP.9.1.3"
+    },
+    {
+     "point": "K:category-odd-one-out",
+     "types": [
+      "K-043"
+     ],
+     "title": "Hvilken hører ikke hjemme?",
+     "line": "RP.9.1.3"
+    },
+    {
+     "point": "K:opposites",
+     "types": [
+      "K-351"
+     ],
+     "title": "Motsetninger",
+     "line": "RP.9.1.3"
+    },
+    {
+     "point": "K:place-words",
+     "types": [
+      "G1-672"
+     ],
+     "title": "Foran, bak, mellom og ved siden av",
+     "line": "RP.9.1.3"
+    },
+    {
+     "point": "K:two-meanings",
+     "types": [
+      "K-909"
+     ],
+     "title": "Ett ord, to bilder",
+     "line": "RP.9.1.3 RP.9.1.10"
+    },
+    {
+     "point": "K:real-life-word-connections",
+     "types": [
+      "K-936"
+     ],
+     "title": "Stille ting og bråkete ting",
+     "line": "RP.9.1.3"
+    },
+    {
+     "point": "K:act-out-verbs",
+     "types": [
+      "K-935"
+     ],
+     "title": "Smyge, hoppe, vralte: vis det med kroppen",
+     "line": "RP.9.1.3"
+    },
+    {
+     "point": "K:say-it-right",
+     "types": [
+      "K-875"
+     ],
+     "title": "Én bil, mange biler: slik sier vi det",
+     "line": "RP.9.1.8"
+    }
+   ]
+  },
+  {
+   "id": "nok-nor-sprak",
+   "slug": "mange-sprak-og-dialekter-i-barnehagen",
+   "title": "Mange språk og mange måter å snakke på",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Språkmangfold i barnehagen | Undervisningsopplegg",
+   "metaDescription": "Språkmangfold for førskolegruppa: {L} økter over {W} uker rundt morsmålsdagen 21. februar, med hjemmespråk, dialekter, gode spørsmål og ord som varmer.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:bilingual-cards",
+     "types": [
+      "K-906"
+     ],
+     "title": "Én ting, mange språk",
+     "line": "RP.9.1.9 RP.9.1.3"
+    },
+    {
+     "point": "K:bilingual-cards",
+     "id": "tospraklige-bildekort",
+     "types": [
+      "K-350"
+     ],
+     "title": "Tospråklige bildekort",
+     "line": "RP.9.1.3 RP.9.1.9"
+    },
+    {
+     "point": "K:ways-of-speaking",
+     "needs": "no-literacy-3",
+     "title": "Jeg, eg eller æ? Vi snakker på mange måter",
+     "line": "RP.9.1.9"
+    },
+    {
+     "point": "K:words-affect-others",
+     "types": [
+      "K-081"
+     ],
+     "title": "Ord som varmer, og ord som sårer",
+     "line": "RP.9.1.2 RP.1.1.2"
+    },
+    {
+     "point": "K:keep-a-conversation-going",
+     "types": [
+      "K-929"
+     ],
+     "title": "Spør videre: hvilket spørsmål passer?",
+     "line": "RP.9.1.2 RP.3.6.1"
+    }
+   ]
+  },
+  {
+   "id": "nok-nor-fortelle",
+   "slug": "fortelle-og-forklare-i-forskolegruppa",
+   "title": "Fortelle, forklare og spørre",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Muntlig språk i barnehagen: Fortelle | Undervisningsopplegg",
+   "metaDescription": "Muntlig språk for skolestartere: {L} økter over {W} uker der barna forteller med fortellerhånda, lager gåter, forklarer steg for steg og ber om hjelp.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:tell-an-experience",
+     "types": [
+      "K-737"
+     ],
+     "title": "Fortellerhånda",
+     "line": "RP.9.1.1 RP.9.1.8"
+    },
+    {
+     "point": "K:describe-and-say-more",
+     "types": [
+      "K-928"
+     ],
+     "title": "Gåter: hvem er jeg?",
+     "line": "RP.9.1.3"
+    },
+    {
+     "point": "K:make-the-sentence-longer",
+     "types": [
+      "K-937"
+     ],
+     "title": "Si mer: gjør setningen lengre",
+     "line": "RP.9.1.8"
+    },
+    {
+     "point": "K:follow-steps-in-order",
+     "types": [
+      "K-934"
+     ],
+     "title": "Lytt og gjør: tre ting etter hverandre",
+     "line": "RP.9.1.8 RP.6.3.2"
+    },
+    {
+     "point": "K:speak-clearly",
+     "types": [
+      "K-931"
+     ],
+     "title": "Jeg er glad fordi …",
+     "line": "RP.9.1.1"
+    },
+    {
+     "point": "K:ask-for-help",
+     "types": [
+      "K-932"
+     ],
+     "title": "Hvem kan hjelpe meg? Si hva jeg trenger",
+     "line": "RP.3.6.1 RP.9.1.2"
+    },
+    {
+     "point": "K:small-moment-draw-write",
+     "types": [
+      "K-920"
+     ],
+     "title": "Noe jeg har opplevd: tegn og fortell",
+     "line": "RP.9.1.1 RP.9.1.7"
+    }
+   ]
+  },
+  {
+   "id": "nok-nor-lyder",
+   "slug": "lydene-i-ordet-skolestart",
+   "title": "Lydene i ordet",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Første lyd og lydene i ord: Språkleker | Opplegg",
+   "metaDescription": "Språklig bevissthet for skolestartere: {L} økter over {W} uker der barna finner første lyd, snakker robotspråk og legger en kloss for hver lyd i ordet.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:beginning-sounds",
+     "types": [
+      "K-535"
+     ],
+     "title": "Begynner ordene med samme lyd?",
+     "line": "RP.9.1.4 RP.9.1.10"
+    },
+    {
+     "point": "K:beginning-sounds",
+     "id": "sorter-bildene-etter-forste-lyd",
+     "types": [
+      "K-228"
+     ],
+     "title": "Sorter bildene etter første lyd",
+     "line": "RP.9.1.4"
+    },
+    {
+     "point": "K:onset-rime-blend",
+     "types": [
+      "K-908"
+     ],
+     "title": "Robotspråk: hvilket ord er det?",
+     "line": "RP.9.1.4 RP.9.1.10"
+    },
+    {
+     "point": "K:push-the-sounds",
+     "types": [
+      "K-916"
+     ],
+     "title": "En kloss for hver lyd",
+     "line": "RP.9.1.4 RP.9.1.10"
+    },
+    {
+     "point": "K:segment-phonemes",
+     "types": [
+      "K-329"
+     ],
+     "title": "Hvor mange lyder hører du?",
+     "line": "RP.9.1.4"
+    },
+    {
+     "point": "K:sound-position",
+     "types": [
+      "K-326"
+     ],
+     "title": "Først, i midten eller sist?",
+     "line": "RP.9.1.4 RP.9.1.10"
+    }
+   ]
+  },
+  {
+   "id": "nok-nor-tegn",
+   "slug": "bokstaver-og-skilt-rundt-oss-barnehage",
+   "title": "Bokstaver og tegn rundt oss",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Bokstaver i barnehagen: Skolestartere | Undervisningsopplegg",
+   "metaDescription": "Bokstaver for skolestartere: {L} økter over {W} uker der barna leser skilt og symboler, leter etter bokstaver, teller ord i setninger og sporer navnet på ting.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:print-around-us",
+     "types": [
+      "K-905"
+     ],
+     "title": "Skilt og symboler rundt oss",
+     "line": "RP.9.1.7 RP.9.1.10"
+    },
+    {
+     "point": "K:left-to-right",
+     "types": [
+      "K-917"
+     ],
+     "title": "Hvor begynner vi å lese?",
+     "line": "RP.9.1.7"
+    },
+    {
+     "point": "K:letter-identification",
+     "types": [
+      "K-229",
+      "K-327"
+     ],
+     "title": "Bokstavjakt",
+     "line": "RP.9.1.7"
+    },
+    {
+     "point": "K:letter-case",
+     "types": [
+      "K-222"
+     ],
+     "title": "Store og små bokstaver",
+     "line": "RP.9.1.7"
+    },
+    {
+     "point": "K:letter-formation",
+     "types": [
+      "K-238",
+      "K-258"
+     ],
+     "title": "Spor de store bokstavene",
+     "line": "RP.9.1.7 RP.6.3.2"
+    },
+    {
+     "point": "K:spoken-written-words",
+     "types": [
+      "K-738"
+     ],
+     "title": "Ett ord, én rute",
+     "line": "RP.9.1.7"
+    },
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324",
+      "K-347"
+     ],
+     "title": "Bildekort med ord",
+     "line": "RP.9.1.7"
+    }
+   ]
+  },
+  {
+   "id": "nok-nor-skrive",
+   "slug": "lekeskriving-i-barnehagen",
+   "title": "Vi lekeskriver",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Lekeskriving i barnehagen: Skolestartere | Opplegg",
+   "metaDescription": "Lekeskriving for skolestartere: {L} økter over {W} uker der barna skriver lapper og lister på sin måte, lager takkekort og leser et hemmelig budskap.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:write-for-a-reason",
+     "types": [
+      "K-879"
+     ],
+     "title": "Jeg skriver på min måte: en lapp og en liste",
+     "line": "RP.9.1.7"
+    },
+    {
+     "point": "K:label-first-sounds",
+     "types": [
+      "K-883"
+     ],
+     "title": "Merkelapper: skriv den første lyden",
+     "line": "RP.9.1.7 RP.9.1.4"
+    },
+    {
+     "point": "1:secret-code",
+     "types": [
+      "G1-539"
+     ],
+     "title": "Hemmelig beskjed: bilder blir bokstaver",
+     "line": "RP.9.1.7 RP.9.1.10"
+    },
+    {
+     "point": "K:word-sentence-tracing",
+     "types": [
+      "K-289",
+      "K-310"
+     ],
+     "title": "Mine første ord",
+     "line": "RP.9.1.7 RP.6.3.2"
+    },
+    {
+     "point": "K:ways-to-send-a-message",
+     "types": [
+      "K-739"
+     ],
+     "title": "Hvordan sender vi en beskjed?",
+     "line": "RP.9.1.8"
+    },
+    {
+     "point": "K:class-thank-you-note",
+     "types": [
+      "K-880"
+     ],
+     "title": "Takkekort til noen som har hjulpet oss",
+     "line": "RP.9.1.7 RP.9.1.1"
+    }
+   ]
+  },
+  {
+   "id": "nok-nor-fakta",
+   "slug": "faktaboker-og-plakater-i-barnehagen",
+   "title": "Faktabøker, plakater og medier",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Faktabøker i barnehagen: Skolestartere | Opplegg",
+   "metaDescription": "Faktatekster for førskolegruppa: {L} økter over {W} uker der barna lærer av en faktabok, følger en bildeoppskrift, tolker plakater og spør før de deler bilder.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:fact-text-key-details",
+     "types": [
+      "K-945"
+     ],
+     "title": "Hva lærer vi av faktaboka?",
+     "line": "RP.9.1.6 RP.9.1.8"
+    },
+    {
+     "point": "K:pictures-and-text",
+     "types": [
+      "K-946"
+     ],
+     "title": "Bilder som forklarer",
+     "line": "RP.9.1.8"
+    },
+    {
+     "point": "K:numbered-steps-how-to",
+     "types": [
+      "K-947"
+     ],
+     "title": "Steg for steg: en bildeoppskrift",
+     "line": "RP.9.1.11"
+    },
+    {
+     "point": "K:posters-persuade",
+     "types": [
+      "K-949"
+     ],
+     "title": "Hva vil plakaten at vi skal gjøre?",
+     "line": "RP.9.1.11"
+    },
+    {
+     "point": "K:books-screens-sounds",
+     "types": [
+      "K-948"
+     ],
+     "title": "Bok, film eller lydbok?",
+     "line": "RP.9.1.11"
+    },
+    {
+     "point": "K:what-to-share-online",
+     "types": [
+      "K-740"
+     ],
+     "title": "Hva kan vi vise fram? Spør først!",
+     "line": "RP.8.2.1"
+    }
+   ]
+  },
+  {
+   "id": "nok-nor-skape",
+   "slug": "fortelle-med-bilde-lyd-og-lek",
+   "title": "Fortelle med bilde, lyd og lek",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Fortelle med bilde, lyd og lek: Barnehage | Opplegg",
+   "metaDescription": "Estetisk språkarbeid for skolestartere: {L} økter over {W} uker med bildesamtale, lydfortelling, bildebokkino, egen film og en lek barna lærer bort.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:picture-talk",
+     "types": [
+      "K-083"
+     ],
+     "title": "Bildesamtale: hva forteller bildet?",
+     "line": "RP.9.1.11 RP.9.1.1"
+    },
+    {
+     "point": "K:sound-story",
+     "types": [
+      "K-084"
+     ],
+     "title": "Vi spiller en lydfortelling",
+     "line": "RP.9.1.11 RP.9.1.6"
+    },
+    {
+     "point": "K:pictures-and-words",
+     "types": [
+      "G1-696"
+     ],
+     "title": "Bildebokkino: bilde, tekst og lyd",
+     "line": "RP.9.1.11 RP.9.1.8"
+    },
+    {
+     "point": "K:film-storyboard",
+     "types": [
+      "K-085"
+     ],
+     "title": "Vår egen film, bilde for bilde",
+     "line": "RP.9.1.11 RP.8.2.1"
+    },
+    {
+     "point": "K:teach-a-game",
+     "types": [
+      "K-086"
+     ],
+     "title": "Lær bort en lek",
+     "line": "RP.9.1.2 RP.9.1.8"
+    }
+   ]
+  },
+  {
+   "id": "nok-nor-boka",
+   "slug": "boka-om-meg-siste-aret-i-barnehagen",
+   "title": "Boka om meg",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Boka om meg: Siste år i barnehagen | Undervisningsopplegg",
+   "metaDescription": "Avslutning for skolestartere: {L} økter over {W} uker der barna lager boka om seg selv, viser hva de kan, forteller mens en voksen skriver, og feirer sammen.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:all-about-me-personal",
+     "types": [
+      "K-323",
+      "K-342"
+     ],
+     "title": "Alt om meg",
+     "line": "RP.9.1.1 RP.1.1.1"
+    },
+    {
+     "point": "K:all-about-me-personal",
+     "id": "jeg-kan",
+     "types": [
+      "K-345"
+     ],
+     "title": "Jeg kan!",
+     "line": "RP.1.1.1 RP.6.3.3"
+    },
+    {
+     "point": "K:dictate-a-story",
+     "types": [
+      "K-907"
+     ],
+     "title": "Jeg forteller, du skriver",
+     "line": "RP.9.1.1 RP.9.1.7"
+    },
+    {
+     "point": "K:share-and-celebrate",
+     "types": [
+      "K-881"
+     ],
+     "title": "Vi viser fram boka vår",
+     "line": "RP.9.1.1 RP.6.3.3"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "nok-nor-lyttelek",
+   "nok-nor-rim",
+   "nok-nor-blyant",
+   "nok-nor-stavelser",
+   "nok-nor-eventyr",
+   "nok-nor-boker",
+   "nok-nor-ord",
+   "nok-nor-sprak",
+   "nok-nor-fortelle",
+   "nok-nor-lyder",
+   "nok-nor-tegn",
+   "nok-nor-skrive",
+   "nok-nor-fakta",
+   "nok-nor-skape",
+   "nok-nor-boka"
+  ]
+ }
+}

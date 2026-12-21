@@ -126,6 +126,10 @@ function sentenceCase(s) {
   return lower.charAt(0).toLocaleUpperCase() + lower.slice(1);
 }
 
+function sentenceStart(s) {
+  return s.charAt(0).toLocaleUpperCase() + s.slice(1);
+}
+
 function composeTitle(opts) {
   var cfg = opts.titleConfig || {};
   var order = (Array.isArray(cfg.titleSegmentOrder) && cfg.titleSegmentOrder.length)
@@ -210,11 +214,19 @@ function composeTitle(opts) {
     }
     return typeName + (m ? ' ' + m : '') + wWordPart;
   }
+  // opts.exerciseTypeNameAuthored (default off; worksheet-gen sets it): the type name is the worksheet's own printed title,
+  // written by a native in its right case. Sentence-casing it again lost its names ("Berättelser ur bibeln", "Sverige och
+  // norden") and the capital after a question mark (2026-12-21), so the name comes back as written.
+  function keepAuthoredName(head) {
+    var at = opts.exerciseTypeNameAuthored && typeName ? head.toLocaleLowerCase().indexOf(typeName.toLocaleLowerCase()) : -1;
+    if (at !== 0 || head.toLocaleLowerCase().length !== head.length) return head;
+    return sentenceStart(typeName) + head.slice(typeName.length);
+  }
   function build(useShortDiff, dropLevel, dropMode) {
     var segVals = {
       // segCase applies to taxonomy/i18n-sourced segments (head/theme/level).
       // diff is already cased by the differentiator; disamb is a bare code.
-      head: segCase(headStr(dropMode)),
+      head: keepAuthoredName(segCase(headStr(dropMode))),
       theme: themeName ? segCase(themeName) : themeName,
       diff: useShortDiff ? diffShort : diffPhrase,
       // Level comes from i18n already correctly cased (incl. acronyms like "CP"/

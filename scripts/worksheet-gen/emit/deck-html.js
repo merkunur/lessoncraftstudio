@@ -190,6 +190,8 @@ function buildDeckHtml(o) {
     noWorksheetWordInDescription: !!spec.noWorksheetWord,
     language: locale,
     exerciseTypeName: (spec.seoName && spec.seoName(strings.title, locale)) || strings.title,
+    // some Brazilian titles are written With Every Word Capitalised: those keep the sentence-casing
+    exerciseTypeNameAuthored: !(locale === 'pt' && (String(strings.title).match(/(?<=[^.!?:] )\p{L}{4,}/gu) || ['x']).every((w) => /^\p{Lu}/u.test(w))),
     exerciseTypeSlug: spec.exerciseType,
     themeName: themeName,
     exerciseModeName: mode,

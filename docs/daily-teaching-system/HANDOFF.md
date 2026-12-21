@@ -44,17 +44,48 @@
    check changes). Open for the owner: the live walk with his own account (PART-9 §9 step 5). Numbers-only.
    **SEO of every new page (standing rule):** hubs indexable with unique titles; single books noindex under their hubs;
    new unit descriptions final at first publish; `scripts/daily/gate-visible.js` per product × language.
-   **SWEDISH items, in this order (NEXT = b):**
+   **SWEDISH items, in this order (NEXT = b+c; a is done):**
    - (a) DONE 2026-12-13 (`d7a0d736e`, live): vikarielektioner svenska åk 3, 32 lessons, 14 units against a 25 budget.
      Reusable for any language: `byPack` (one lesson's own script text) and `scripts/sub-plans/skip-pages-lessons.json`
      (pages one year's lessons skip while their defect waits in DEFECT-QUEUE).
-   - (b) **PARKED: review DONE** — `noso-sv\REVIEW-NOSO2-sv.tsv` (15 must, 48 should, 7 slot lines); config
-     `tools/level-set/year-noso-sv2.config.js` + `check-zips-yfu.js` ready. Apply every finding at the source, rerun
-     `qa/verify-noso-sv-2.js`, then publish every complete type as Level Set **yfu** (`after-publish.sh yfu <codes>`),
-     commit, deploy, verify. NOSO-2 (åk 2 NO/SO) is BUILT, committed `d34f09215`, teaching points DONE. Budget ≈ 40 units.
-   - (c) **Drawings for the 7 named slots only:** G2-746, G2-750, G2-751, G2-752, G2-754, G2-755, G3-712 (slots in
-     `noso-sv\PICTURES.json`). One artist (copy `noso-sv\BRIEF-ART-NOSO1.md`), judged beside the library, installed like
-     batch 1 (colour-art overlay + lock); then publish those types.
+   - (b+c) **NEXT — NOSO-2 (åk 2 NO/SO): apply the review + make its drawings + publish as Level Set yfu.** BUILT and
+     committed `d34f09215`, teaching points done; config `tools/level-set/year-noso-sv2.config.js` + `check-zips-yfu.js`
+     ready; gate `qa/verify-noso-sv-2.js` (its OWN fact tables: change them with the bank). Review
+     `lcs-stage-d\stage-f\noso-sv\REVIEW-NOSO2-sv.tsv` (64 rows: 15 must, 48 should, 7 slot lines; verdict "not ready").
+     Read 2026-12-21 (analysis done, nothing changed yet). Sources: `data/noso/noso-sv-2.js` (bank; figures
+     `P(pic)` library, `A(art)` page drawing, `Y(sym)` code drawing in `types/_shared/noso-sv-2-kit.js`, `D(slot)` to draw),
+     `data/noso/noso-sv-2-swedish.js` (Swedish labels of the 7 made-Swedish English types G1-626/630/667/668?, G2-600/601/
+     618/625), `types/_shared/noso-sv-2-modes.js` (instructions, teacher pages, layouts; leg task line ~133).
+     1. **Text rows (me, no agent):** apply every wording/number/order row at its source (bank, swedish.js, modes) and the
+        gate's tables in the same edit. Decided: G2-747 votes → winner > half (copy 1 3/4/10 key 7; copy 2 12/4/5 key 9) +
+        teacher note on plurality; G2-751 copy 2 r3 Koranen → bönematta; G2-752 every förr/i dag item in the present;
+        G1-667 „Vad kan en familj betala med sin lön?“ + „hyran“, „köra buss“, „laga tänder“, add the skatt item; G2-689
+        drawing „när lampan lyser på dig“; G2-743 sort „insekt | spindel | annat smådjur“; G3-585 cols „dras till
+        magneten | dras inte till magneten“; G2-698 two chains labelled „Kedja 1/2“ with a line between, „vissna löv“.
+     2. **Pictures (ONE art batch, 2 artist agents in parallel, own folders `noso-sv\art\batch-2a|2b`, theme
+        `sachunterricht`, model brief = `vorschule-de\g6\BRIEF-ART-G6.md` + `noso-sv\BRIEF-ART-NOSO1.md`; the review's
+        `# slot` lines are binding):**
+        - 2a SO slots (~37): bibel_skapelsen/noa/sonen cards 1-4 (confirm card slot names in the modes), minaret,
+          koranen, bonematta, synagoga (davidsstjärna, no cross), toran, kippa, dopfunt (stone), predikstol (on a pillar),
+          kyrkklocka (in the tower), gravsten, byteshandel (fish for eggs), silvermynt (old hand-struck), flyttblock,
+          as_rullstensas, israffla, istiden_serie_1-4 (panels 2 and 3 differ), skottkarra; judge the existing ramp
+          (must roll up to a door), kapsylopnare (opening a bottle), spett (prying a stone over a stödpunkt).
+        - 2b NO + fixes (~22): skog_genom (four clearly separated layers), en, hassel; REDRAW `bjork` (full tree, white
+          trunk, black marks — also on live NOSO-1 G1-754 pages → republish those in place) and `tall` (orange-red upper
+          trunk); new Swedish-bank drawings instead of library pictures that read wrong: radjur (adult), humla, spindel
+          (8 legs), snigel, and the leg-count animals SEEN FROM ABOVE with every leg countable at the row size (myra,
+          nyckelpiga, fjäril, trollslända; label „snäcka (snigel med skal)“), hav (with a horizon), bult (grey steel),
+          smasten (a few pebbles), blabar-kvist (small berries on a twig); REDRAW `alufolie` (a shiny roll) — it is also on
+          live German pages (su-de-2/3) → DEFECT-QUEUE; an ear diagram for G3-726 L2-3 (ytterörat, hörselgången,
+          örsnibben; artist gives the part coordinates, labels in code like the eye); busschauffor beside the bus and the
+          beach „efter“ with clearly less sand — both are ENGLISH bank pictures (G1-667, G2-618 via dk-social-2) → fix
+          there, English live pages → DEFECT-QUEUE.
+        - In code myself: `n2-manskara` (clear crescent + five-pointed star), `n2-sedel100` blue, empty-dish outline
+          (`n2-fat-tom`) in every kranvatten/saltvatten cell of G2-744 L2.
+     3. Install (colour-art.js source … --theme=sachunterricht, art-guard --set=colour --lock, colour-art.js install
+        --only=…), gate `verify-noso-sv-2.js` (+ poisons), contact sheets read by me, ONE native reviewer re-read of the
+        changed rows only, then Level Set **yfu** publish (item 6 recipe) + `after-publish.sh yfu <codes>`, units/notes of
+        the NOSO-2 lessons, commit (`git add -f` the data banks FIRST), deploy, verify. Budget ≈ 40 units + art ≈ 25.
    - (d) **NOSO-3** (åk 3): map the åk 3 lessons of `YEAR-DESIGN.sv.noso.md` / `match.sv.{no,so}.json` to existing
      English science/social/health types made Swedish (`noso-sv-2-swedish.js` pattern); new types only for NEEDS rows.
    - (e) **NO/SO units F–3** (`design.sv.{no,so}.json`: 42 units, 157 lessons), then their sub plans, unit checks, checks

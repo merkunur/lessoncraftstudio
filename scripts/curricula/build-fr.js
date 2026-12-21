@@ -1,8 +1,10 @@
 #!/usr/bin/env node
 /**
- * The French registry (Daily Teaching System, Part 2): the programmes of the école maternelle (from age 4) and of the
+ * The French registry (Daily Teaching System, Part 2): the programmes of the école maternelle and of the
  * cycle 2 (CP, CE1, CE2) for français and mathématiques (arrêté of 22 October 2024, in force from the rentrée 2025),
- * and the themes of the cycle 2 programme of histoire-géographie (2026).
+ * and the themes of the cycle 2 programme of histoire-géographie (2026). The other domains of the maternelle programme
+ * (2026), the enseignement moral et civique of the cycle 2 (2024) and the éducation à la vie affective et relationnelle
+ * (2025) are read by maternelle-fr.js (see its header).
  *
  *   node scripts/curricula/build-fr.js            → frontend/content/curricula/fr/framework.json (+ crosswalk.json when
  *                                                   crosswalk-authored.json exists)
@@ -19,8 +21,9 @@
  *
  * Only the LEFT column is read (the examples are illustrations). The programmes number nothing: the ids are this
  * registry's (document, year, place in the year); `domain` keeps the theme and the part the objective stands under.
- * Years: CP = 1, CE1 = 2, CE2 = 3; in the école maternelle the programme speaks of ages ("à partir de 4 ans",
- * "à partir de 5 ans"), kept as M4 and M5 (M5 is the grande section, the year before CP).
+ * Years: CP = 1, CE1 = 2, CE2 = 3; in the école maternelle the programme speaks of ages ("avant 4 ans",
+ * "à partir de 4 ans", "à partir de 5 ans"), kept in the ids as M3, M4 and M5 (M5 is the grande section, the year
+ * before CP); the grade of M3 is P.
  *
  * The columns are told apart by where each word stands on the page (scripts/curricula/pdf-words.py, Python with
  * PyMuPDF); the border of a table is where its own header prints "Exemples de réussite". Checks: every year of
@@ -49,7 +52,7 @@ const DOCS = [
 ];
 const HISTGEO = { key: 'programme-2026-histoire-geographie-cycle2', letter: 'HG', file: 'c2-histgeo.pdf', subject: 'social', title: 'Programme d’histoire-géographie pour le cycle 2', bo: 'BO n° 22 du 28 mai 2026, annexe 3', url: B + 'annexe-3-programme-d-histoire-geographie-cycle-2-516776.pdf' };
 const YEARS = [[/^Cours préparatoire\b/, 'CP', '1'], [/^Cours élémentaire première année\b/, 'CE1', '2'], [/^Cours élémentaire deuxième année\b/, 'CE2', '3']];
-const STAGES = [[/À aborder avant 4 ans/, 'M3', 'M3'], [/À partir de 4 ans/, 'M4', 'M4'], [/À partir de 5 ans/, 'M5', 'M5']];
+const STAGES = [[/À aborder avant 4 ans/, 'M3', 'P'], [/À partir de 4 ans/, 'M4', 'M4'], [/À partir de 5 ans/, 'M5', 'M5']];
 
 function sources(file) {
   const words = path.join(DIR, file.replace(/\.pdf$/, '.words.json'));
@@ -182,7 +185,7 @@ function parse(doc, pages) {
     const { pages, plain } = sources(doc.file);
     const r = parse(doc, pages);
     problems.push(...r.problems);
-    const wanted = doc.kind === 'cycle2' ? YEARS.map((y) => [y[1], y[2], 'cycle 2, ' + y[1]]) : STAGES.slice(1).map((s) => [s[1], s[2], s[1] === 'M4' ? 'école maternelle, à partir de 4 ans' : 'école maternelle, à partir de 5 ans']);
+    const wanted = doc.kind === 'cycle2' ? YEARS.map((y) => [y[1], y[2], 'cycle 2, ' + y[1]]) : STAGES.map((s) => [s[1], s[2], 'école maternelle, ' + { M3: 'avant 4 ans', M4: 'à partir de 4 ans', M5: 'à partir de 5 ans' }[s[1]]]);
     const kept = r.nodes.filter((n) => wanted.some((w) => n.parent === doc.letter + '.' + w[0]));
     const plainFlat = flat(plain);
     const notFound = kept.filter((n) => !plainFlat.includes(flat(n.text).slice(0, 14))).map((n) => n.id);
@@ -194,7 +197,7 @@ function parse(doc, pages) {
     }
     for (const n of kept) { if (n.text.length < 12) problems.push(n.id + ': wording too short: "' + n.text + '"'); if (!/^[A-ZÉÈÀÂÊÎÔÛÇ]/.test(n.text)) problems.push(n.id + ': an objective that does not open with a capital: "' + n.text.slice(0, 40) + '"'); }
     frameworks.push({ key: doc.key, short: 'Programmes', subject: doc.subject, title: doc.title, publisher: 'Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale)', year: '2024', officialDocument: 'https://www.education.gouv.fr/bo/2024/Hebdo41/MENE2415135A', readFrom: doc.url, accessed: ACCESSED, sha256: sha256(buf),
-      version: doc.bo + '; in force from the rentrée 2025', band: doc.kind === 'cycle2' ? 'single years: CP (1), CE1 (2), CE2 (3)' : 'the programme speaks of ages: from 4 (M4), from 5 (M5, the year before CP)', ids: 'this registry\'s own (the programme numbers nothing): document, year, place in the year; `domain` is the theme and the part the objective stands under',
+      version: doc.bo + '; in force from the rentrée 2025', band: doc.kind === 'cycle2' ? 'single years: CP (1), CE1 (2), CE2 (3)' : 'the programme speaks of ages: before 4 (M3, the petite section; grade P), from 4 (M4), from 5 (M5, the year before CP)', ids: 'this registry\'s own (the programme numbers nothing): document, year, place in the year; `domain` is the theme and the part the objective stands under',
       citation: doc.title + '. ' + doc.bo + '.', checkedAgainstPdf: kept.length + ' objectives read from the left column of ' + r.tables + ' tables (the examples of the right column are not read); every table the document prints stands under a theme and a year and gives at least one objective, also the tables printed without a header row; no line that looks like an objective stands outside a table; each objective begins as a printed line of a second reading of the PDF' });
   }
   // histoire-géographie: each theme prints a table "Objectifs d'apprentissage": the "Attendus (connaissances et
@@ -316,11 +319,16 @@ function parse(doc, pages) {
       version: 'BO n° 31 du 30 juillet 2020; for the rentrée 2026 the Ministry lists it beside the new programme "Sciences et technologie" (BO n° 24 du 11 juin 2026), which is published as a scan and could not be read', band: 'the cycle 2 as a whole (CP to CE2): 1-3', ids: 'this registry\'s own: section, A (attendu de fin de cycle) or C (connaissances et compétences associées), place',
       citation: 'Programme du cycle 2, en vigueur à la rentrée 2020. BO n° 31 du 30 juillet 2020.', checkedAgainstPdf: mine.filter((n) => n.kind === 'standard').length + ' attendus de fin de cycle and ' + mine.filter((n) => n.kind === 'content').length + ' statements of the left column read, in ' + mine.filter((n) => n.kind === 'area').length + ' sections' });
   }
+  // the rest of the maternelle programme (2026) and the enseignement moral et civique of the cycle 2 (maternelle-fr.js)
+  const more = require('./maternelle-fr.js');
+  for (const read of [more.maternelle, more.emcCycle2, more.evar]) { const r = await read({ sources, rowsOf }, problems); frameworks.push(...r.frameworks); nodes.push(...r.nodes); }
   const seen = new Set();
   for (const n of nodes) { if (seen.has(n.id)) problems.push('two nodes share the id ' + n.id); seen.add(n.id); }
   if (process.argv.includes('--list')) for (const n of nodes) console.log((n.kind === 'area' ? '' : '    ') + n.id + ' [' + n.grade + ']  ' + (n.domain ? '(' + n.domain + ') ' : '') + n.text);
   const cw = crosswalkFromAuthored(REG, nodes);
   problems.push(...cw.problems);
+  const pre = more.addPreschoolRows(cw.rows, nodes, problems), emc = more.addEmcRows(cw.rows, nodes, problems);
+  const ps = more.addPsRows(cw.rows, nodes, problems), ev = more.addEvarRows(cw.rows, nodes, problems);
   for (const m of problems.slice(0, 50)) console.log('FAIL  ' + m);
   const framework = { $comment: 'GENERATED by scripts/curricula/build-fr.js from the annexes of the Bulletin officiel named under `frameworks`. The wording of every node is the programme\'s own; it is stored for reference and is never shown to a visitor as a quotation. The ids are this registry\'s. Do not edit by hand.', locale: 'fr', country: 'FR', frameworks, nodes };
   const crosswalk = cw.rows ? { $comment: 'GENERATED by scripts/curricula/build-fr.js from crosswalk-authored.json (written from the official text by reviewers who teach in a French école primaire): every teaching point → the objectives it teaches, prepares or extends, with the year of each.', locale: 'fr', points: cw.rows } : null;
@@ -330,5 +338,6 @@ function parse(doc, pages) {
   for (const n of nodes) by[n.f + ' ' + n.kind] = (by[n.f + ' ' + n.kind] || 0) + 1;
   console.log('fr framework: ' + nodes.length + ' nodes (' + Object.entries(by).map(([k, v]) => k + ' ' + v).join(', ') + ')');
   console.log(cw.rows ? 'fr crosswalk: ' + cw.authored + ' points mapped, ' + cw.none + ' with no counterpart' : 'fr: no crosswalk yet');
+  console.log('fr maternelle crosswalk (authored): ' + pre.points + ' points, ' + pre.teaches + ' teaches, ' + pre.prepares + ' prepares; EMC: ' + emc.points + ' points, ' + emc.teaches + ' teaches, ' + emc.prepares + ' prepares; avant 4 ans (2024): ' + ps.points + ' points, ' + ps.teaches + ' teaches, ' + ps.prepares + ' prepares; EVAR: ' + ev.points + ' points, ' + ev.teaches + ' teaches, ' + ev.prepares + ' prepares');
   if (problems.length || diff) { console.log((problems.length + diff) + ' problem(s)'); process.exit(1); }
 })().catch((e) => { console.error(e.stack || e.message); process.exit(1); });

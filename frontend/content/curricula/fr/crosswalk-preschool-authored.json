@@ -1,0 +1,1721 @@
+{
+ "$comment": "French C1 (2026-12-21): the teaching points of the English preschool and kindergarten units and of the German Kita and Vorschule units → the objectives of the Programme d’enseignement de l’école maternelle (cycle 1, 2026) they teach or prepare, with a one-line why. Read by scripts/curricula/build-fr.js through maternelle-fr.js. Strict: `teaches` only where the sheets and their routine do what the objective says; objectives no point teaches stay unmapped. The language and the mathematics of the cycle (programmes of 2024) are in crosswalk-authored.json.",
+ "points": {
+  "K:school-helpers": {
+   "rows": [
+    {
+     "id": "C1.0.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The children meet the adults who work at the school, learn what each is in charge of and whom to ask: the roles of the different adults."
+  },
+  "K:helpers-who-keep-rules": {
+   "rows": [
+    {
+     "id": "C1.0.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The adults who see to the rules and why; most of them work outside the school, so it only leads to the adults' roles at school."
+  },
+  "K:class-rules": {
+   "rows": [
+    {
+     "id": "C1.0.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.0.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling the picture that keeps a class rule and what the rule is good for is learning the rules of the class; the rules are given, not worked out together."
+  },
+  "K:places-on-the-school-map": {
+   "rows": [
+    {
+     "id": "C1.0.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.5.2.M4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M5.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The places of a school are found on a map and located with next to, across from and between: new spatial markers; what each room is for is only named."
+  },
+  "K:class-vote": {
+   "rows": [
+    {
+     "id": "C1.0.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Every child votes once and the class counts together: the children take part in a decision that concerns them."
+  },
+  "K:children-conference": {
+   "rows": [
+    {
+     "id": "C1.0.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The group votes with one dot each and keeps to what it decided: a decision taken with the children, the ground of debate."
+  },
+  "K:solve-it-in-six-steps": {
+   "rows": [
+    {
+     "id": "C1.0.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.0.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A class problem is talked through and one idea is tried; it leads towards deciding and working together."
+  },
+  "K:helping-others": {
+   "rows": [
+    {
+     "id": "C1.0.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.0.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Seeing who needs help and collecting for an animal shelter together is a first common project and leads to empathy."
+  },
+  "K:take-turns-share": {
+   "rows": [
+    {
+     "id": "C1.0.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.0.8",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.5.1.M3.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Taking turns and sharing are told from unkind acts in pictures: this leads to the rules of the group and to waiting for one's turn."
+  },
+  "K:put-materials-back": {
+   "rows": [
+    {
+     "id": "C1.0.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.0.8",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.6.2.M5.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Putting things back and carrying scissors with the points down is a first task shared in the group, a class rule and a first precaution with a sharp tool."
+  },
+  "K:plan-do-review": {
+   "rows": [
+    {
+     "id": "C1.0.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.5.1.M3.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M3.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says before play what it will do and tells afterwards what it did: it projects itself into the chosen action; only one activity is planned."
+  },
+  "K:big-questions": {
+   "rows": [
+    {
+     "id": "C1.0.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Each child shares a thought on a big question and listens to those of the others: points of view are set side by side."
+  },
+  "K:many-answers-to-big-questions": {
+   "rows": [
+    {
+     "id": "C1.0.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Hearing that families answer one question in different ways and adding one's own answer leads to comparing points of view."
+  },
+  "K:opinion-favorite-why": {
+   "rows": [
+    {
+     "id": "C1.0.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Saying what one likes best and why is the first step to setting one's view beside that of another child."
+  },
+  "K:share-and-celebrate": {
+   "rows": [
+    {
+     "id": "C1.0.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Looking at a friend's work and saying what one likes in it and why leads to exchanging points of view."
+  },
+  "K:talk-rules": {
+   "rows": [
+    {
+     "id": "C1.0.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.0.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The class agrees on its talking rules with pictures (listen, raise a hand, wait for one's turn) and keeps them in a circle: rules of exchange, worked out together."
+  },
+  "K:whole-body-listening": {
+   "rows": [
+    {
+     "id": "C1.0.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Listening with eyes, ears, quiet mouth and hands is one of the rules of communication in a group."
+  },
+  "K:good-science-listeners": {
+   "rows": [
+    {
+     "id": "C1.0.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Looking at the speaker, waiting for a turn and asking a question are rules of exchange, practised in a science talk."
+  },
+  "K:keep-a-conversation-going": {
+   "rows": [
+    {
+     "id": "C1.0.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Asking, answering and asking again for three turns practises the rules of an exchange between two children."
+  },
+  "K:voice-that-fits": {
+   "rows": [
+    {
+     "id": "C1.0.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing the voice and the words that fit the place and the listener is a rule of communication."
+  },
+  "K:greet-ask-and-tell": {
+   "rows": [
+    {
+     "id": "C1.0.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Greeting, asking a name and asking politely are the first formulas of exchange with others."
+  },
+  "K:speak-clearly": {
+   "rows": [
+    {
+     "id": "C1.0.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.0.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Speaking so that others can hear and follow, with \"I feel ... because ...\", leads to exchanging and to putting an emotion into words."
+  },
+  "K:me-and-a-friend": {
+   "rows": [
+    {
+     "id": "C1.0.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling what one is like and what one shares with a friend leads to being recognised as a person of one's own in the group."
+  },
+  "K:all-about-me-personal": {
+   "rows": [
+    {
+     "id": "C1.0.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A page about oneself, one's likes and what one can do introduces each child to the group."
+  },
+  "K:i-can": {
+   "rows": [
+    {
+     "id": "C1.0.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Naming what one is good at, what one is learning and who helps leads to finding one's place among others."
+  },
+  "K:making-a-new-friend": {
+   "rows": [
+    {
+     "id": "C1.0.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The steps to a new friend (say hello, one's name, ask to play) lead to finding one's place in the group."
+  },
+  "K:kita-group-rules": {
+   "rows": [
+    {
+     "id": "C1.0.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The group's rules for the moments of the day are named and a new one is agreed on together: rules of life worked out by the group."
+  },
+  "K:fair-for-everyone": {
+   "rows": [
+    {
+     "id": "C1.0.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling a fair moment from an unfair one and putting it right is the expression of the just and the unjust."
+  },
+  "K:feelings-and-what-helps": {
+   "rows": [
+    {
+     "id": "C1.0.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.0.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Two children feel differently about the same moment, and why (empathy); then what helps with a big feeling is chosen (regulation)."
+  },
+  "K:kind-words": {
+   "rows": [
+    {
+     "id": "C1.0.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling a kind act from an unkind one and choosing kind words is a first sensitivity to what others feel."
+  },
+  "K:everyone-learns-their-way": {
+   "rows": [
+    {
+     "id": "C1.0.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Waiting for, including and helping a classmate who learns differently leads to empathy."
+  },
+  "K:bullying-say-stop-help-tell": {
+   "rows": [
+    {
+     "id": "C1.0.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling meanness on purpose from an accident and not joining in leads to the sense of the unjust and of the other's hurt."
+  },
+  "K:solve-a-toy-problem": {
+   "rows": [
+    {
+     "id": "C1.0.9",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.0.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.5.1.M3.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two children who want one toy choose a fair way, turns or a sand timer: it leads to fairness, cooperation and waiting."
+  },
+  "K:feelings": {
+   "rows": [
+    {
+     "id": "C1.0.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Feelings are recognised in faces, named, and the child says how it feels: putting emotions into words and sharing them."
+  },
+  "K:calm-down": {
+   "rows": [
+    {
+     "id": "C1.0.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Breathing, counting and squeezing are ways to regulate an emotion, and the child asks for a break or for help."
+  },
+  "K:my-day": {
+   "rows": [
+    {
+     "id": "C1.5.1.M3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M3.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.5.1.M3.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.5.1.M5.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Activities are placed in the morning, the afternoon and the night, with before and after lunch: first landmarks and the moments of the day; the birthday month is only coloured."
+  },
+  "K:day-night": {
+   "rows": [
+    {
+     "id": "C1.5.1.M3.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.5.1.M3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What belongs to the day and to the night is a first landmark, but the moments in between are not named."
+  },
+  "K:sleep-play": {
+   "rows": [
+    {
+     "id": "C1.5.1.M3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells its bedtime and puts the steps in order: ritual moments it lives every day, put in order."
+  },
+  "P:dressing-order": {
+   "rows": [
+    {
+     "id": "C1.5.1.M3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The clothes are put in the order in which they go on: a daily ritual in order, within one single moment."
+  },
+  "K:first-then": {
+   "rows": [
+    {
+     "id": "C1.5.1.M3.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.5.1.M4.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What comes first and what comes next is told with the words of order, from a text read aloud, not from the child's own day."
+  },
+  "K:story-sequencing": {
+   "rows": [
+    {
+     "id": "C1.5.1.M3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M5.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The pictures of a simple story are put in order and told: the course of events of a story is understood and given back."
+  },
+  "K:retell-beginning-middle-end": {
+   "rows": [
+    {
+     "id": "C1.5.1.M4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Retelling a story by its beginning, middle and end gives back the order of its main actions."
+  },
+  "K:problem-and-solution": {
+   "rows": [
+    {
+     "id": "C1.5.1.M4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The main events of a story read aloud are put in order (first, next, then)."
+  },
+  "1:retell-and-lesson": {
+   "rows": [
+    {
+     "id": "C1.5.1.M4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The story is retold by its beginning, middle and end: the order of its main actions."
+  },
+  "P:saint-martin-story": {
+   "rows": [
+    {
+     "id": "C1.5.1.M4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Three to five pictures of one simple legend are put in order and the story is told from them."
+  },
+  "K:seasons": {
+   "rows": [
+    {
+     "id": "C1.5.1.M3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M5.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The four seasons with their signs and clothes, their order and a tree through the year: from the first facts to knowing the seasons."
+  },
+  "K:our-tree-through-the-year": {
+   "rows": [
+    {
+     "id": "C1.5.1.M3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M5.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One tree is visited and drawn in every season: the season is seen in the plants themselves."
+  },
+  "K:weather-temperature": {
+   "rows": [
+    {
+     "id": "C1.5.1.M4.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Weather signs, warm and cold and a week of weather prepare the link between season and climate."
+  },
+  "K:days-of-week": {
+   "rows": [
+    {
+     "id": "C1.5.1.M4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M4.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.5.1.M5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The seven days are said and put in order; fixing certain days by what happens on them, or placing an event, is done in the room."
+  },
+  "K:say-it-right": {
+   "rows": [
+    {
+     "id": "C1.5.1.M4.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Saying what happened yesterday practises a past form aloud; the other tenses are not used."
+  },
+  "K:tell-an-experience": {
+   "rows": [
+    {
+     "id": "C1.5.1.M4.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.5.1.M5.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M5.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Something one has done is told in order with the story hand: the steps of a lived event are found and ordered; succession only, not anteriority or simultaneity."
+  },
+  "K:small-moment-draw-write": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M5.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One small moment is told, drawn and written in the order it happened: a lived event in its steps."
+  },
+  "K:follow-steps-in-order": {
+   "rows": [
+    {
+     "id": "C1.5.1.M4.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Two or three steps are carried out and then said back with first, then, last: an action is told with first connectors."
+  },
+  "K:numbered-steps-how-to": {
+   "rows": [
+    {
+     "id": "C1.5.1.M4.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.6.2.M5.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Why a how-to has numbered steps is found out; nothing is explained or made by the child itself."
+  },
+  "K:tooth-brushing": {
+   "rows": [
+    {
+     "id": "C1.5.1.M4.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.6.1.M3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.1.M4.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The steps of brushing teeth are put in order and done morning and evening for a week: a rule of hygiene known and kept."
+  },
+  "K:shared-meal": {
+   "rows": [
+    {
+     "id": "C1.5.1.M4.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.6.2.M5.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The steps of making a sandwich are ordered from pictures: a simple recipe is read, the making is left to the class."
+  },
+  "P:baking-steps": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M4.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.6.2.M3.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.6.2.M5.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The steps of the baking the group did are put in order; mixing the dough and following the recipe happen in the kitchen, not on the page."
+  },
+  "K:kita-garden": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.1.M3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.1.M4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.6.1.M5.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Seeds are sown in the order of the steps and watered by a calendar: a process lived through, and care for the plants of the bed."
+  },
+  "K:seed-journal": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.1.M4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.1.M5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A bean seed is watched and recorded day by day: the stages of a plant's growth, observed and put in order."
+  },
+  "K:choose-a-book-and-read": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Reading alone with the timer, a little longer each week, is a first activity held within a given time."
+  },
+  "K:long-ago-today": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.13",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Things from long ago are set beside those that do the same job today: there was a time before one's own life."
+  },
+  "1:ask-someone-older": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.13",
+     "rel": "teaches"
+    }
+   ],
+   "why": "An older person tells about their childhood, and the child says what this teaches about a time before it was born."
+  },
+  "K:build-towers-bridges": {
+   "rows": [
+    {
+     "id": "C1.5.2.M3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.2.M3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.2.M5.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A tower and a bridge between two towers are built and drawn: building with solid pieces, freely and to a condition; balance is met, no need is answered."
+  },
+  "K:compose-shapes": {
+   "rows": [
+    {
+     "id": "C1.5.2.M4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Tangram pieces are turned and laid until they make the figure: assembling flat shapes to a model."
+  },
+  "K:book-parts": {
+   "rows": [
+    {
+     "id": "C1.5.2.M3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding the front and the back cover helps to hold a book the right way round."
+  },
+  "K:position-words": {
+   "rows": [
+    {
+     "id": "C1.5.2.M3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M4.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "On, under, beside, inside, left and right are used to say where one thing is to another; one's own body as the reference is done in the room."
+  },
+  "K:place-words": {
+   "rows": [
+    {
+     "id": "C1.5.2.M3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In, on, under, next to, above, between, behind and in front of are used to tell where a thing is."
+  },
+  "K:ordinal-position": {
+   "rows": [
+    {
+     "id": "C1.5.2.M5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The place of a picture in a row is found and named from the marked end: an object located in an ordered set."
+  },
+  "K:left-to-right": {
+   "rows": [
+    {
+     "id": "C1.5.2.M4.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.5.2.M5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Following print from left to right with the return to the next line shows how a page is used; the child follows, it does not write."
+  },
+  "K:write-for-a-reason": {
+   "rows": [
+    {
+     "id": "C1.5.2.M5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Writing starts at the green dot and goes from left to right: a first norm of the written page."
+  },
+  "K:word-sentence-tracing": {
+   "rows": [
+    {
+     "id": "C1.5.2.M5.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Words and short sentences are traced and copied from left to right with spaces between the words: the page is used by the norms of writing."
+  },
+  "K:mazes": {
+   "rows": [
+    {
+     "id": "C1.5.2.M3.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding the way through a maze on paper leads to reproducing a path."
+  },
+  "K:school-way-practice": {
+   "rows": [
+    {
+     "id": "C1.5.2.M3.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.6.2.M5.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The way to school is practised with its safe and unsafe places to cross: the risks of the familiar surroundings are taken into account."
+  },
+  "K:arrow-code-paths": {
+   "rows": [
+    {
+     "id": "C1.5.2.M5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M4.8",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.5.2.M4.9",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.6.2.M5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "An arrow code is followed square by square and the child draws an arrow path of its own: a movement is reproduced and coded on a grid."
+  },
+  "K:birds-eye-view": {
+   "rows": [
+    {
+     "id": "C1.5.2.M4.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.5.2.M5.13",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Things are matched to their view from above and paper shapes are laid on a big plan: the first step to representing a space."
+  },
+  "K:treasure-map-for-a-friend": {
+   "rows": [
+    {
+     "id": "C1.5.2.M4.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M5.13",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child draws a map of a room with the things in their places so that a friend finds the treasure: a known space and its elements on a plan."
+  },
+  "K:neighborhood-map": {
+   "rows": [
+    {
+     "id": "C1.5.2.M5.14",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M5.9",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.5.2.M4.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "School, park, fire station and shop are found on the picture map of a neighborhood and a way is drawn along the streets: near places, their use and a path on a plan."
+  },
+  "K:town-and-country": {
+   "rows": [
+    {
+     "id": "C1.5.2.M5.15",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M4.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M5.16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What is typical of the town and of the country is told apart: less familiar spaces are known by their features."
+  },
+  "K:what-is-this-place-like": {
+   "rows": [
+    {
+     "id": "C1.5.2.M5.15",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M4.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M5.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A place is described by its land and water (mountain, plain, island, river, ocean): less familiar spaces are recognised and named."
+  },
+  "K:hot-cold-places": {
+   "rows": [
+    {
+     "id": "C1.5.2.M4.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How people dress and live in a hot and in a cold place opens the view to less familiar spaces."
+  },
+  "K:land-and-water": {
+   "rows": [
+    {
+     "id": "C1.5.2.M5.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Land and water are told apart on the globe; no continent or country is named and no planisphere is read."
+  },
+  "K:community-helpers": {
+   "rows": [
+    {
+     "id": "C1.5.2.M5.14",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.6.2.M4.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "People at work are joined to their tools and workplaces: this leads to the uses of the places near the school and to the right tool."
+  },
+  "K:garden-minibeasts": {
+   "rows": [
+    {
+     "id": "C1.6.1.M3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.1.M5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Small garden animals are looked at with a magnifier and told apart by their legs: features that belong to a kind."
+  },
+  "K:human-body": {
+   "rows": [
+    {
+     "id": "C1.6.1.M3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.1.M4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.1.M5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Parts of the body are shown on oneself, named, labelled and the missing one is drawn; elbow and knee are named without the idea of a joint."
+  },
+  "K:animal-babies": {
+   "rows": [
+    {
+     "id": "C1.6.1.M3.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.6.1.M4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Each grown animal is matched to its young; male and female are not told apart, and the stages between are not shown."
+  },
+  "K:caring-for-animals": {
+   "rows": [
+    {
+     "id": "C1.6.1.M3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.1.M4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.1.M4.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.1.M5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Small animals and pets are treated gently, put back where found and given water and food: care, needs and respect for life."
+  },
+  "K:five-senses": {
+   "rows": [
+    {
+     "id": "C1.6.1.M3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.1.M4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "For each experience the child finds the part of the body it perceives with: the senses and their organs."
+  },
+  "K:listening-to-noises": {
+   "rows": [
+    {
+     "id": "C1.6.1.M3.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.3.2.M3.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Noises are listened to closely and their source is told: an attitude of listening, and one of the senses at work."
+  },
+  "K:germ-busters": {
+   "rows": [
+    {
+     "id": "C1.6.1.M3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.1.M4.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "When and how to wash one's hands: a rule of hygiene, known and done."
+  },
+  "K:hygiene-habits": {
+   "rows": [
+    {
+     "id": "C1.6.1.M3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.1.M4.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The steps of hand-washing and the right tool for each care of the body are rules of cleanliness."
+  },
+  "K:germs-spread-vaccines-help": {
+   "rows": [
+    {
+     "id": "C1.6.1.M4.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How germs travel and the habit that stops each gives the reason for the rules of hygiene."
+  },
+  "K:bug-bites-and-head-lice": {
+   "rows": [
+    {
+     "id": "C1.6.1.M4.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Not sharing combs, brushes and hats is one rule of cleanliness among others."
+  },
+  "P:caterpillar-to-butterfly": {
+   "rows": [
+    {
+     "id": "C1.6.1.M4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.1.M5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Egg, caterpillar, pupa and butterfly are put in order as a line and as a circle: the stages of an animal's life."
+  },
+  "K:predict-and-observe": {
+   "rows": [
+    {
+     "id": "C1.6.1.M4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A planted bean is drawn day by day; the stages are seen but not named as a life cycle."
+  },
+  "K:plant-needs": {
+   "rows": [
+    {
+     "id": "C1.6.1.M4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.1.M5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What a plant needs to grow, water and light, is found and told."
+  },
+  "K:animal-home": {
+   "rows": [
+    {
+     "id": "C1.6.1.M4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.1.M5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A home is built that gives an animal food, water and a place to hide: its essential needs."
+  },
+  "K:animal-food": {
+   "rows": [
+    {
+     "id": "C1.6.1.M4.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.6.1.M5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What animals eat (plants, animals or both) is one of their needs."
+  },
+  "K:animal-groups-homes": {
+   "rows": [
+    {
+     "id": "C1.6.1.M4.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Animals are placed where they live; how they move there is not asked."
+  },
+  "P:forest-bingo": {
+   "rows": [
+    {
+     "id": "C1.6.1.M4.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.5.2.M4.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "On a day in the forest the children look for cone, leaf and beetle and only look at mushrooms: a less familiar place, met with respect for what lives there."
+  },
+  "P:snow-tracks": {
+   "rows": [
+    {
+     "id": "C1.6.1.M5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Tracks are told apart by the shape of the print: a feature of the animal's foot, not of the animal itself."
+  },
+  "K:autumn-finds-sort": {
+   "rows": [
+    {
+     "id": "C1.6.1.M5.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.5.2.M3.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Leaves, cones and seeds collected outside are sorted by the tree they come from: a feature of the kind, gathered near the school."
+  },
+  "K:good-for-tomorrow": {
+   "rows": [
+    {
+     "id": "C1.6.1.M5.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.6.2.M4.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.2.M5.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Everyday acts that help the earth are told from those that harm it: respectful gestures are recognised, the common action is left to the class."
+  },
+  "K:observe-rocks": {
+   "rows": [
+    {
+     "id": "C1.6.2.M3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Rocks are described by shape, color and texture: comparing by the senses, with one natural material only."
+  },
+  "K:magnets-push-and-pull": {
+   "rows": [
+    {
+     "id": "C1.6.2.M4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.2.M3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Things of iron, wood, plastic, rubber and cloth are tested with a magnet: materials are told apart by one of their properties."
+  },
+  "K:natural-made": {
+   "rows": [
+    {
+     "id": "C1.6.2.M4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling natural things from things made by people leads to asking what an object is made of."
+  },
+  "K:what-things-are-for": {
+   "rows": [
+    {
+     "id": "C1.6.2.M3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.2.M4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.2.M5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Everyday objects are named and joined to what they do (scissors cut, a spade digs); the part that does it is only looked for on the harder page."
+  },
+  "P:fire-brigade-kit": {
+   "rows": [
+    {
+     "id": "C1.6.2.M4.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.6.2.M5.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The tools of the fire brigade are sorted from those of the bakery and the doctor, and fire is for adults: the right tool and a first risk."
+  },
+  "K:build-instruments": {
+   "rows": [
+    {
+     "id": "C1.6.2.M3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.2.M5.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.3.2.M3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Simple instruments are made from household things step by step, and their sounds are explored."
+  },
+  "K:which-holds-more": {
+   "rows": [
+    {
+     "id": "C1.6.2.M3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Water and sand are poured from one container into another: how they flow is met, the question asked is how much."
+  },
+  "K:wind-watch": {
+   "rows": [
+    {
+     "id": "C1.6.2.M3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.2.M5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.2.M4.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A streamer shows each day whether the wind is still, weak or strong: the effect of moving air on a thing; the air is not set in motion by the child."
+  },
+  "P:kitchen-lab": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.2.M3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A picture recipe is read, its ingredients are counted and weighed and the dough is made after it."
+  },
+  "K:snow-ice-melt": {
+   "rows": [
+    {
+     "id": "C1.6.2.M4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.2.M3.8",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.6.2.M5.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Three cups of snow are compared and the warmest place melts it first: a condition of melting; freezing is not observed."
+  },
+  "K:make-shade": {
+   "rows": [
+    {
+     "id": "C1.6.2.M4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.2.M5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A shade is built that slows an ice cube melting in the sun: an object made for a need, and the warmth that melts ice."
+  },
+  "K:sun-warms": {
+   "rows": [
+    {
+     "id": "C1.6.2.M4.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The sunny side is warmer than the shade: the warmth that will explain melting."
+  },
+  "K:repair-not-throw-away": {
+   "rows": [
+    {
+     "id": "C1.6.2.M4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.2.M4.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.2.M5.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Each broken thing is joined to what mends it: the tool that fits the job, and a gesture that respects the environment."
+  },
+  "K:scientist-tools": {
+   "rows": [
+    {
+     "id": "C1.6.2.M4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A hand lens, a balance, a ruler or a measuring cup is chosen for what one wants to find out."
+  },
+  "K:recycling": {
+   "rows": [
+    {
+     "id": "C1.6.2.M4.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.2.M5.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Each finished thing goes into its bin: the sorting gesture the programme itself gives as an example."
+  },
+  "K:electricity-detectives": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.6.2.M5.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What needs electricity is found, with how to save it and stay safe near a socket."
+  },
+  "K:boat-problem": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What a boat must do (float, keep water out, be big enough) is set against what would make it work: a function and its solution."
+  },
+  "K:ramp-to-target": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.6.2.M5.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A ramp is built, tested and changed until the ball hits the cup: a technical solution found by trying."
+  },
+  "K:boat-plan": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The boat that must keep the bear dry is drawn before it is built."
+  },
+  "K:boat-test": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A boat is built, tested and improved so that it holds its load: an object made for a need."
+  },
+  "K:boat-compare": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two boats are compared by what they carried before they sank: it leads to choosing the better construction."
+  },
+  "K:sink-float": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.6.2.M4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Things that float are told from things that sink, but not by the one material they are made of."
+  },
+  "K:sharp-and-dangerous-things": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Things that cut, poke or burn are named with how they hurt and what to do: the risks of certain objects, prevented."
+  },
+  "K:keep-away-from-harmful-things": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.6.2.M5.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Pills, smoke and medicine are left alone and an adult is told: risks at home, known by the thing."
+  },
+  "K:road-safety": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The light is read and the street crossed in the right steps: a risk of the familiar surroundings."
+  },
+  "K:safe-places-to-play": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A safe place to play is told from an unsafe one by its cars, fire or deep water."
+  },
+  "K:emergency-112": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "An emergency is told from a small problem and the call for help is practised: alerting in case of danger."
+  },
+  "K:safety-gear": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The helmet or the seat belt is matched to the ride: protection against one risk of every day."
+  },
+  "P:be-seen": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Who a driver sees better in the dark, and what helps to be seen: one risk of the way to school."
+  },
+  "K:weather-ready": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The safe thing to do in each weather, storms included, is chosen."
+  },
+  "K:pre-writing-strokes": {
+   "rows": [
+    {
+     "id": "C1.3.1.M3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Lines, waves, loops and spirals are traced: gestures joined to kinds of strokes."
+  },
+  "K:patterns-around-us": {
+   "rows": [
+    {
+     "id": "C1.3.1.M3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.1.M4.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Repeating patterns are found on a fence, tiles, a jumper: graphic motifs of the child's surroundings."
+  },
+  "P:lantern-patterns": {
+   "rows": [
+    {
+     "id": "C1.3.1.M4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A pattern of lanterns is continued and one of one's own is made up: motifs reproduced and created."
+  },
+  "P:easter-egg-patterns": {
+   "rows": [
+    {
+     "id": "C1.3.1.M4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.1.M5.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The pattern on an egg is continued and a pattern of one's own is designed."
+  },
+  "K:turn-a-shape-into-a-picture": {
+   "rows": [
+    {
+     "id": "C1.3.1.M4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A starter shape is turned into a picture of one's own and told: drawing with an intention to represent."
+  },
+  "K:songs-from-around-the-world": {
+   "rows": [
+    {
+     "id": "C1.3.2.M4.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One song is learned with its picture card: it adds to the repertoire."
+  },
+  "K:rhyme-and-beat-in-poems": {
+   "rows": [
+    {
+     "id": "C1.3.2.M4.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The beat of a rhyme is clapped together, which leads to reproducing a simple rhythm."
+  },
+  "K:characters-in-a-play": {
+   "rows": [
+    {
+     "id": "C1.3.3.M3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A short puppet play is listened to and its characters are told: a work of the stage made for this age."
+  }
+ }
+}

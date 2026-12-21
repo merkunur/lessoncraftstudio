@@ -1,0 +1,1039 @@
+{
+ "$comment": "French literacy year, GS (K), from docs/daily-teaching-system/year/YEAR-ADAPT.fr.literacy.md. A lesson with \"needs\" waits for the new page of that number (unit = the sheet of that page, set by prefer once it exists); kind sibling = a type that must first be made native for fr. kind, unit and line are notes for the builder.",
+ "units": [
+  {
+   "id": "frk-lit-rentree-ecouter-parler",
+   "slug": "se-presenter-ecouter-parler-grande-section",
+   "title": "La rentrée : se présenter, écouter, parler",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Langage oral GS : se présenter, écouter, parler | Séquence",
+   "metaDescription": "Français GS : {L} leçons en {W} semaines pour se présenter, reconnaître son prénom, écouter les bruits, jouer avec sa voix, fixer les règles de parole.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:all-about-me-personal",
+     "types": [
+      "K-323",
+      "K-342"
+     ],
+     "id": "c-est-moi",
+     "title": "C'est moi : mon prénom, mon âge, ce que j'aime",
+     "kind": "existing",
+     "line": "ML.M5.9"
+    },
+    {
+     "point": "K:write-my-name",
+     "types": [
+      "K-921"
+     ],
+     "id": "mon-prenom",
+     "title": "Mon prénom : les lettres qui sont à moi",
+     "kind": "sibling",
+     "line": "ML.M4.17"
+    },
+    {
+     "point": "K:greet-ask-and-tell",
+     "types": [
+      "K-922"
+     ],
+     "id": "bonjour-je-m-appelle",
+     "title": "Bonjour, je m'appelle… : saluer, demander, répondre",
+     "kind": "sibling",
+     "line": "ML.M5.10"
+    },
+    {
+     "point": "K:talk-rules",
+     "types": [
+      "K-923"
+     ],
+     "id": "regles-de-parole",
+     "title": "Nos règles de parole au coin regroupement",
+     "kind": "sibling",
+     "line": "ML.M4.11"
+    },
+    {
+     "point": "K:listening-to-noises",
+     "types": [
+      "K-903"
+     ],
+     "id": "loto-sonore",
+     "title": "Loto sonore : quel bruit entends-tu ?",
+     "kind": "sibling",
+     "line": "ML.M5.13 ML.M4.12"
+    },
+    {
+     "point": "K:voice-that-fits",
+     "types": [
+      "K-930"
+     ],
+     "id": "chuchoter-parler-chanter",
+     "title": "Chuchoter, parler, chanter : jouer avec sa voix",
+     "kind": "sibling",
+     "line": "ML.M5.12 ML.M4.12"
+    }
+   ]
+  },
+  {
+   "id": "frk-lit-geste-graphisme",
+   "slug": "geste-d-ecriture-et-graphisme-grande-section",
+   "title": "Le geste d'écriture : bien tenir son crayon, tracer des lignes",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Graphisme GS : tenue du crayon, lignes et ponts | Séquence",
+   "metaDescription": "Français GS : {L} leçons en {W} semaines pour s'installer, tenir son crayon, puis tracer lignes droites, lignes brisées, vagues et ponts.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:sit-and-hold-the-pencil",
+     "types": [
+      "G1-964"
+     ],
+     "id": "je-m-installe-pour-ecrire",
+     "title": "Je m'installe pour écrire : le dos, la feuille, la pince",
+     "kind": "sibling",
+     "line": "ML.M5.28 ML.M4.27 ML.M4.28 ML.M4.29"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-422",
+      "K-385"
+     ],
+     "id": "lignes-droites-et-obliques",
+     "title": "Verticales, horizontales, obliques",
+     "kind": "existing",
+     "line": "ML.M5.28 ML.M4.29"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-244",
+      "K-423"
+     ],
+     "id": "lignes-brisees",
+     "title": "Lignes brisées : les montagnes en zigzag",
+     "kind": "existing",
+     "line": "ML.M5.28 ML.M4.28"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-245",
+      "K-431"
+     ],
+     "id": "vagues-et-ponts",
+     "title": "Vagues et ponts, de gauche à droite",
+     "kind": "existing",
+     "line": "ML.M4.31 ML.M4.28"
+    }
+   ]
+  },
+  {
+   "id": "frk-lit-syllabes",
+   "slug": "jouer-avec-les-syllabes-grande-section",
+   "title": "Jouer avec les mots et les syllabes",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Phonologie GS : les syllabes | Séquence",
+   "metaDescription": "Français GS : {L} leçons en {W} semaines pour compter les mots, scander et classer les syllabes, puis en enlever, en ajouter, en inverser une.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:how-many-words",
+     "types": [
+      "K-911"
+     ],
+     "id": "les-mots-de-la-phrase",
+     "title": "Combien de mots dans la phrase ?",
+     "kind": "sibling",
+     "line": "ML.M5.31"
+    },
+    {
+     "point": "K:count-syllables",
+     "types": [
+      "K-233"
+     ],
+     "id": "scander-et-compter",
+     "title": "Je frappe et je compte les syllabes",
+     "kind": "existing",
+     "line": "ML.M4.14 ML.M5.31"
+    },
+    {
+     "point": "K:count-syllables",
+     "types": [
+      "K-234"
+     ],
+     "id": "classer-par-syllabes",
+     "title": "Une, deux ou trois syllabes : je classe",
+     "kind": "existing",
+     "line": "ML.M4.14 ML.M5.31"
+    },
+    {
+     "point": "K:long-and-short-words",
+     "types": [
+      "K-904"
+     ],
+     "id": "mot-long-mot-court",
+     "title": "Mot long, mot court : le train et la coccinelle",
+     "kind": "sibling",
+     "line": "ML.M5.31 ML.M4.35"
+    },
+    {
+     "point": "K:same-syllable",
+     "needs": "fr-literacy-1",
+     "id": "la-meme-syllabe",
+     "title": "La même syllabe au début, la même à la fin",
+     "kind": "needs",
+     "line": "ML.M5.14"
+    },
+    {
+     "point": "K:syllable-blend-take-away-swap",
+     "types": [
+      "K-912"
+     ],
+     "id": "enlever-ajouter-inverser",
+     "title": "J'enlève, j'ajoute, j'inverse une syllabe",
+     "kind": "sibling",
+     "line": "ML.M5.14 ML.M4.15"
+    }
+   ]
+  },
+  {
+   "id": "frk-lit-mots-categories",
+   "slug": "vocabulaire-categories-et-contraires-grande-section",
+   "title": "Des mots pour parler : catégories, contraires, intrus",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Vocabulaire GS : catégories et contraires | Séquence",
+   "metaDescription": "Français GS : {L} leçons en {W} semaines pour dire les mots du corpus, les ranger par catégorie, trouver l'intrus et les contraires, mimer des verbes.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324",
+      "K-347"
+     ],
+     "id": "l-imagier-de-la-semaine",
+     "title": "L'imagier de la semaine : dire et réemployer les mots",
+     "kind": "existing",
+     "line": "ML.M5.1 ML.M4.1"
+    },
+    {
+     "point": "K:category-sort",
+     "types": [
+      "K-042",
+      "K-235"
+     ],
+     "id": "ranger-par-categorie",
+     "title": "Je range les mots par catégorie",
+     "kind": "existing",
+     "line": "ML.M5.2 ML.M4.2"
+    },
+    {
+     "point": "K:category-sort",
+     "types": [
+      "K-240",
+      "K-264"
+     ],
+     "id": "decouper-et-trier",
+     "title": "Je découpe, je trie, je justifie",
+     "kind": "existing",
+     "line": "ML.M5.2 ML.M4.2"
+    },
+    {
+     "point": "K:category-odd-one-out",
+     "types": [
+      "K-043"
+     ],
+     "id": "chercher-l-intrus",
+     "title": "Je cherche l'intrus et je dis pourquoi",
+     "kind": "existing",
+     "line": "ML.M5.2"
+    },
+    {
+     "point": "K:opposites",
+     "types": [
+      "K-351"
+     ],
+     "id": "les-contraires",
+     "title": "Les contraires en images",
+     "kind": "existing",
+     "line": "ML.M5.2"
+    },
+    {
+     "point": "K:act-out-verbs",
+     "types": [
+      "K-935"
+     ],
+     "id": "mimer-les-verbes",
+     "title": "Marcher, ramper, bondir : je mime les verbes",
+     "kind": "sibling",
+     "line": "ML.M5.1 ML.M5.7"
+    },
+    {
+     "point": "K:bilingual-cards",
+     "types": [
+      "K-350"
+     ],
+     "id": "un-mot-plusieurs-langues",
+     "title": "Un mot, plusieurs langues : le jeu de cartes",
+     "kind": "existing",
+     "line": "ML.M4.20"
+    }
+   ]
+  },
+  {
+   "id": "frk-lit-ecouter-des-histoires",
+   "slug": "ecouter-et-comprendre-une-histoire-grande-section",
+   "title": "Écouter et comprendre une histoire",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Compréhension GS : écouter une histoire | Séquence",
+   "metaDescription": "Français GS : {L} leçons en {W} semaines pour ouvrir un album, dire qui fait quoi, ordonner les images, nommer les émotions des personnages.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:book-parts",
+     "types": [
+      "K-925"
+     ],
+     "id": "je-decouvre-un-album",
+     "title": "Je découvre un album : titre, auteur, illustrateur",
+     "kind": "sibling",
+     "line": "ML.M5.22"
+    },
+    {
+     "point": "K:left-to-right",
+     "types": [
+      "K-917"
+     ],
+     "id": "de-gauche-a-droite",
+     "title": "De gauche à droite, de haut en bas",
+     "kind": "sibling",
+     "line": "ML.M4.36"
+    },
+    {
+     "point": "K:story-who-where",
+     "types": [
+      "K-742"
+     ],
+     "id": "qui-ou-quoi",
+     "title": "Qui ? Où ? Que se passe-t-il ?",
+     "kind": "sibling",
+     "line": "ML.M4.25 ML.M5.25"
+    },
+    {
+     "point": "K:story-that-repeats",
+     "needs": "fr-literacy-2",
+     "id": "le-conte-en-randonnee",
+     "title": "Le conte en randonnée : qui arrive ensuite ?",
+     "kind": "needs",
+     "line": "ML.M4.26"
+    },
+    {
+     "point": "K:story-sequencing",
+     "types": [
+      "K-379"
+     ],
+     "id": "dans-l-ordre",
+     "title": "Je remets l'histoire dans l'ordre",
+     "kind": "existing",
+     "line": "ML.M5.25"
+    },
+    {
+     "point": "K:story-sequencing",
+     "types": [
+      "K-381"
+     ],
+     "id": "d-abord-ensuite-enfin",
+     "title": "D'abord, ensuite, enfin",
+     "kind": "existing",
+     "line": "ML.M5.25 ML.M5.4"
+    },
+    {
+     "point": "K:character-feelings",
+     "needs": "fr-literacy-3",
+     "id": "que-ressent-le-personnage",
+     "title": "Que ressent le personnage ? Que veut-il ?",
+     "kind": "needs",
+     "line": "ML.M5.26 ML.M4.26"
+    },
+    {
+     "point": "K:story-questions",
+     "types": [
+      "G1-687"
+     ],
+     "id": "j-ecoute-et-je-reponds",
+     "title": "J'écoute une histoire et je réponds",
+     "kind": "sibling",
+     "line": "ML.M5.25 ML.M5.13"
+    }
+   ]
+  },
+  {
+   "id": "frk-lit-comptines-rimes",
+   "slug": "comptines-et-rimes-grande-section",
+   "title": "Comptines, rimes et mots bien prononcés",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Phonologie GS : comptines et rimes | Séquence",
+   "metaDescription": "Français GS : {L} leçons en {W} semaines pour dire des comptines, trouver des rimes, distinguer poule et boule et bien prononcer s, ch, br, bl.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:rhyme-and-beat-in-poems",
+     "types": [
+      "K-910"
+     ],
+     "id": "dire-des-comptines",
+     "title": "Dire et frapper des comptines",
+     "kind": "sibling",
+     "line": "ML.M4.16 ML.M4.10"
+    },
+    {
+     "point": "K:rhyme",
+     "types": [
+      "K-352"
+     ],
+     "id": "ca-rime-ou-pas",
+     "title": "Ça rime ou pas ?",
+     "kind": "existing",
+     "line": "ML.M5.15"
+    },
+    {
+     "point": "K:rhyme",
+     "types": [
+      "K-232"
+     ],
+     "id": "relier-les-rimes",
+     "title": "Je relie les mots qui riment",
+     "kind": "existing",
+     "line": "ML.M5.15"
+    },
+    {
+     "point": "K:rhyme",
+     "types": [
+      "K-537"
+     ],
+     "id": "memory-des-rimes",
+     "title": "Le memory des rimes",
+     "kind": "sibling",
+     "line": "ML.M5.15"
+    },
+    {
+     "point": "K:same-or-different-words",
+     "types": [
+      "K-914"
+     ],
+     "id": "pareil-ou-pas",
+     "title": "Poule ou boule ? Pareil ou pas pareil",
+     "kind": "sibling",
+     "line": "ML.M5.21 ML.M4.7"
+    },
+    {
+     "point": "K:say-close-sounds",
+     "needs": "fr-literacy-4",
+     "unit": "f/v, s/z, p/b, t/d, k/g",
+     "id": "consonnes-proches",
+     "title": "Bain ou pain, douche ou touche : des consonnes proches",
+     "kind": "needs",
+     "line": "ML.M4.7 ML.M5.21"
+    },
+    {
+     "point": "K:say-close-sounds",
+     "needs": "fr-literacy-4",
+     "unit": "ch/s, ch/j, ch/z ; br, cr, bl, pl",
+     "id": "s-ch-j-et-br-cr-bl",
+     "title": "Chou, sou, joue ; bras, blé, plume : je prononce bien",
+     "kind": "needs",
+     "line": "ML.M5.6 ML.M5.7"
+    }
+   ]
+  },
+  {
+   "id": "frk-lit-alphabet-trois-ecritures",
+   "slug": "alphabet-et-trois-ecritures-grande-section",
+   "title": "Les lettres : leur nom, leur son, leurs trois écritures",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "GS : l'alphabet et les trois écritures | Séquence",
+   "metaDescription": "Français GS : {L} leçons en {W} semaines pour nommer les lettres, relier capitale, scripte et cursive, ne plus confondre b et d.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:letter-identification",
+     "types": [
+      "K-229",
+      "K-327"
+     ],
+     "id": "retrouver-une-lettre",
+     "title": "Je nomme et je retrouve une lettre",
+     "kind": "existing",
+     "line": "ML.M5.17 ML.M4.17"
+    },
+    {
+     "point": "K:letter-case",
+     "types": [
+      "K-222"
+     ],
+     "id": "capitales-et-minuscules",
+     "title": "Capitales et minuscules",
+     "kind": "existing",
+     "line": "ML.M5.18 ML.M4.18"
+    },
+    {
+     "point": "K:letter-case",
+     "needs": "fr-literacy-5",
+     "id": "trois-ecritures",
+     "title": "Capitale, scripte, cursive : trois écritures, un seul mot",
+     "kind": "needs",
+     "line": "ML.M5.18 ML.M4.18"
+    },
+    {
+     "point": "K:beginning-sounds",
+     "types": [
+      "K-317"
+     ],
+     "id": "nom-et-son-de-la-lettre",
+     "title": "Le nom de la lettre, le son de la lettre",
+     "kind": "existing",
+     "line": "ML.M5.20 ML.M4.19"
+    },
+    {
+     "point": "K:letter-formation",
+     "types": [
+      "K-258",
+      "K-238"
+     ],
+     "id": "ecrire-en-capitales",
+     "title": "J'écris les lettres capitales dans le bon sens",
+     "kind": "existing",
+     "line": "ML.M4.30"
+    },
+    {
+     "point": "K:letter-identification",
+     "types": [
+      "G1-726"
+     ],
+     "id": "b-d-p-q",
+     "title": "b, d, p, q : la cursive m'aide à ne pas confondre",
+     "kind": "sibling",
+     "line": "ML.M5.19"
+    },
+    {
+     "point": "K:alphabet-order",
+     "types": [
+      "K-309",
+      "K-223"
+     ],
+     "id": "la-frise-alphabetique",
+     "title": "La frise alphabétique : je m'y repère",
+     "kind": "existing",
+     "line": "ML.M5.36"
+    }
+   ]
+  },
+  {
+   "id": "frk-lit-ecrire-en-cursive",
+   "slug": "ecriture-cursive-grande-section",
+   "title": "Écrire en cursive : des boucles aux premiers mots",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Écriture cursive GS : lettres et premiers mots | Séquence",
+   "metaDescription": "Français GS : {L} leçons en {W} semaines pour tracer des boucles, puis e, l, i, u, t, c, a, o, m, n, attacher deux lettres, écrire son prénom.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-246",
+      "K-424"
+     ],
+     "id": "boucles-et-spirales",
+     "title": "Boucles et spirales : préparer la main",
+     "kind": "existing",
+     "line": "ML.M4.31 ML.M5.28"
+    },
+    {
+     "point": "K:cursive-letters",
+     "needs": "fr-literacy-6",
+     "unit": "e, l",
+     "id": "les-boucles-e-l",
+     "title": "Les lettres à boucles : e et l",
+     "kind": "needs",
+     "line": "ML.M5.30 ML.M4.31"
+    },
+    {
+     "point": "K:cursive-letters",
+     "needs": "fr-literacy-6",
+     "unit": "i, u, t",
+     "id": "les-pointes-i-u-t",
+     "title": "Les lettres à pointes : i, u, t",
+     "kind": "needs",
+     "line": "ML.M5.30"
+    },
+    {
+     "point": "K:cursive-letters",
+     "needs": "fr-literacy-6",
+     "unit": "c, a, o, d",
+     "id": "les-rondes-c-a-o-d",
+     "title": "Les lettres rondes : c, a, o, d",
+     "kind": "needs",
+     "line": "ML.M5.30"
+    },
+    {
+     "point": "K:cursive-letters",
+     "needs": "fr-literacy-6",
+     "unit": "m, n, p",
+     "id": "les-ponts-m-n-p",
+     "title": "Les lettres à ponts : m, n, p",
+     "kind": "needs",
+     "line": "ML.M5.30"
+    },
+    {
+     "point": "K:cursive-joins",
+     "needs": "fr-literacy-7",
+     "unit": "el, le, il, lu, ou, mi, ma",
+     "id": "attacher-deux-lettres",
+     "title": "J'attache deux lettres sans lever le crayon",
+     "kind": "needs",
+     "line": "ML.M5.29 ML.M4.28"
+    },
+    {
+     "point": "K:cursive-joins",
+     "needs": "fr-literacy-7",
+     "unit": "mon prénom, ami, lune, moto, lilas",
+     "id": "mon-prenom-en-cursive",
+     "title": "Mon prénom et mes premiers mots en cursive",
+     "kind": "needs",
+     "line": "ML.M5.30 ML.M5.37"
+    }
+   ]
+  },
+  {
+   "id": "frk-lit-entendre-les-sons",
+   "slug": "entendre-les-sons-des-mots-grande-section",
+   "title": "Entendre les sons dans les mots",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Phonologie GS : les sons dans les mots | Séquence",
+   "metaDescription": "Français GS : {L} leçons en {W} semaines pour entendre le premier son, distinguer ou et on, situer un son dans le mot, compter les sons.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:beginning-sounds",
+     "types": [
+      "K-535"
+     ],
+     "id": "le-meme-premier-son",
+     "title": "Le même son au début ?",
+     "kind": "sibling",
+     "line": "ML.M5.16 ML.M4.13"
+    },
+    {
+     "point": "K:beginning-sounds",
+     "types": [
+      "K-328"
+     ],
+     "id": "l-ou-r",
+     "title": "l ou r, t ou d ? J'écoute la différence",
+     "kind": "existing",
+     "line": "ML.M5.16 ML.M5.21"
+    },
+    {
+     "point": "K:say-close-sounds",
+     "needs": "fr-literacy-4",
+     "unit": "a/an, o/on, é/in",
+     "id": "a-ou-an-o-ou-on",
+     "title": "a ou an, o ou on, é ou in ?",
+     "kind": "needs",
+     "line": "ML.M4.6 ML.M5.16"
+    },
+    {
+     "point": "K:digraphs-k",
+     "types": [
+      "K-378"
+     ],
+     "id": "ou-ou-on",
+     "title": "J'entends [ou] ou j'entends [on]",
+     "kind": "existing",
+     "line": "ML.M4.6 ML.M5.16"
+    },
+    {
+     "point": "K:sound-position",
+     "types": [
+      "K-325"
+     ],
+     "id": "je-l-entends-dans-le-mot",
+     "title": "Je l'entends ou je ne l'entends pas",
+     "kind": "existing",
+     "line": "ML.M5.16"
+    },
+    {
+     "point": "K:sound-position",
+     "types": [
+      "K-326"
+     ],
+     "id": "debut-milieu-fin",
+     "title": "Au début, au milieu ou à la fin du mot ?",
+     "kind": "existing",
+     "line": "ML.M5.31"
+    },
+    {
+     "point": "K:push-the-sounds",
+     "types": [
+      "K-916"
+     ],
+     "id": "fusionner-avec-des-jetons",
+     "title": "Des jetons pour les sons : j'assemble, je dis le mot",
+     "kind": "sibling",
+     "line": "ML.M5.16 ML.M4.33"
+    },
+    {
+     "point": "K:segment-phonemes",
+     "types": [
+      "K-329",
+      "K-330"
+     ],
+     "id": "un-point-par-son",
+     "title": "Un point pour chaque son",
+     "kind": "existing",
+     "line": "ML.M5.31"
+    }
+   ]
+  },
+  {
+   "id": "frk-lit-dire-raconter",
+   "slug": "dire-decrire-raconter-grande-section",
+   "title": "Dire, décrire, raconter : construire ses phrases",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Langage oral GS : dire, décrire, raconter | Séquence",
+   "metaDescription": "Français GS : {L} leçons en {W} semaines pour raconter, dire avant, pendant et après, décrire, employer il, elle, ils, elles, allonger ses phrases.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:tell-an-experience",
+     "types": [
+      "K-927"
+     ],
+     "id": "je-raconte",
+     "title": "Je raconte ce que j'ai vécu",
+     "kind": "sibling",
+     "line": "ML.M5.9 ML.M5.4"
+    },
+    {
+     "point": "K:say-what-i-did",
+     "needs": "fr-literacy-8",
+     "id": "avant-pendant-apres",
+     "title": "Ce que je vais faire, ce que je fais, ce que j'ai fait",
+     "kind": "needs",
+     "line": "ML.M4.8 ML.M4.9 ML.M5.8"
+    },
+    {
+     "point": "K:say-when",
+     "needs": "fr-literacy-9",
+     "id": "hier-aujourd-hui-demain",
+     "title": "Hier, aujourd'hui, demain : le verbe change",
+     "kind": "needs",
+     "line": "ML.M5.4 ML.M4.4"
+    },
+    {
+     "point": "K:say-who",
+     "needs": "fr-literacy-10",
+     "id": "il-elle-ils-elles",
+     "title": "Il, elle, ils, elles, nous : qui fait quoi ?",
+     "kind": "needs",
+     "line": "ML.M5.3 ML.M4.3"
+    },
+    {
+     "point": "K:articles",
+     "types": [
+      "K-288",
+      "K-348"
+     ],
+     "id": "le-ou-la",
+     "title": "Le ou la, un ou une : je parle bien",
+     "kind": "existing",
+     "line": "ML.M5.5 ML.M4.5"
+    },
+    {
+     "point": "K:describe-and-say-more",
+     "types": [
+      "K-928"
+     ],
+     "id": "devinettes",
+     "title": "Devinettes : je décris, tu trouves",
+     "kind": "sibling",
+     "line": "ML.M5.9 ML.M5.5"
+    },
+    {
+     "point": "K:make-the-sentence-longer",
+     "types": [
+      "K-937"
+     ],
+     "id": "j-allonge-ma-phrase",
+     "title": "J'allonge ma phrase : parce que, pour, quand, qui",
+     "kind": "sibling",
+     "line": "ML.M5.5 ML.M4.5"
+    }
+   ]
+  },
+  {
+   "id": "frk-lit-contes-et-personnages",
+   "slug": "contes-et-personnages-grande-section",
+   "title": "Contes et personnages : le loup, l'ogre, la sorcière, le renard",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Contes GS : personnages et histoires | Séquence",
+   "metaDescription": "Français GS : {L} leçons en {W} semaines pour faire le portrait du loup et de l'ogre, imaginer la suite, raconter, comparer deux contes.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:tale-characters",
+     "needs": "fr-literacy-11",
+     "id": "portraits-de-personnages",
+     "title": "Le loup, l'ogre, la sorcière, le renard : leurs portraits",
+     "kind": "needs",
+     "line": "ML.M5.24"
+    },
+    {
+     "point": "K:predict-and-find-clues",
+     "types": [
+      "K-940"
+     ],
+     "id": "que-va-t-il-se-passer",
+     "title": "Que va-t-il se passer ? Je fais une hypothèse",
+     "kind": "sibling",
+     "line": "ML.M5.11"
+    },
+    {
+     "point": "K:retell-beginning-middle-end",
+     "types": [
+      "K-941"
+     ],
+     "id": "je-raconte-le-conte",
+     "title": "Je raconte le conte : début, milieu, fin",
+     "kind": "sibling",
+     "line": "ML.M5.25 ML.M4.10"
+    },
+    {
+     "point": "K:characters-in-a-play",
+     "types": [
+      "K-944"
+     ],
+     "id": "theatre-de-marottes",
+     "title": "Le théâtre de marottes",
+     "kind": "sibling",
+     "line": "ML.M5.12 ML.M5.26"
+    },
+    {
+     "point": "K:compare-two-stories",
+     "types": [
+      "K-943"
+     ],
+     "id": "comparer-deux-contes",
+     "title": "Deux contes : ce qui est pareil, ce qui change",
+     "kind": "sibling",
+     "line": "ML.M5.25"
+    },
+    {
+     "point": "K:same-tale-two-languages",
+     "needs": "fr-literacy-12",
+     "id": "la-meme-histoire-en-deux-langues",
+     "title": "La même histoire en deux langues",
+     "kind": "needs",
+     "line": "ML.M4.21"
+    },
+    {
+     "point": "K:story-reminds-me-of",
+     "types": [
+      "K-832"
+     ],
+     "id": "cette-histoire-me-rappelle",
+     "title": "Cette histoire me rappelle…",
+     "kind": "sibling",
+     "line": "ML.M5.27"
+    }
+   ]
+  },
+  {
+   "id": "frk-lit-a-quoi-servent-les-ecrits",
+   "slug": "a-quoi-servent-les-ecrits-grande-section",
+   "title": "À quoi servent les écrits ?",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "GS : à quoi servent les écrits ? | Séquence",
+   "metaDescription": "Français GS : {L} leçons en {W} semaines pour reconnaître lettre, recette, conte et documentaire, et savoir à qui et pourquoi on écrit.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:print-around-us",
+     "types": [
+      "K-905"
+     ],
+     "id": "les-ecrits-autour-de-nous",
+     "title": "Les écrits autour de nous",
+     "kind": "sibling",
+     "line": "ML.M4.22"
+    },
+    {
+     "point": "K:class-tools",
+     "needs": "fr-literacy-13",
+     "id": "les-outils-de-la-classe",
+     "title": "Les outils de la classe : calendrier, étiquettes, frise",
+     "kind": "needs",
+     "line": "ML.M4.24 ML.M4.37"
+    },
+    {
+     "point": "K:types-of-texts",
+     "types": [
+      "K-938"
+     ],
+     "id": "album-poesie-documentaire",
+     "title": "Album, poésie ou documentaire ?",
+     "kind": "sibling",
+     "line": "ML.M5.22"
+    },
+    {
+     "point": "K:text-layouts",
+     "needs": "fr-literacy-14",
+     "id": "reconnaitre-a-la-mise-en-page",
+     "title": "Lettre, recette, conte : je les reconnais à leur mise en page",
+     "kind": "needs",
+     "line": "ML.M5.23"
+    },
+    {
+     "point": "K:numbered-steps-how-to",
+     "types": [
+      "K-947"
+     ],
+     "id": "suivre-une-recette",
+     "title": "Je suis une recette pas à pas",
+     "kind": "sibling",
+     "line": "ML.M5.23 ML.M4.22"
+    },
+    {
+     "point": "K:ways-to-send-a-message",
+     "types": [
+      "K-739"
+     ],
+     "id": "a-qui-j-ecris",
+     "title": "À qui écrit-on ? Pour dire quoi ?",
+     "kind": "sibling",
+     "line": "ML.M4.23 ML.M5.22"
+    }
+   ]
+  },
+  {
+   "id": "frk-lit-premiers-ecrits",
+   "slug": "dictee-a-l-adulte-et-premiers-ecrits-grande-section",
+   "title": "De la dictée à l'adulte aux premiers mots écrits",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "GS : dictée à l'adulte, premiers écrits | Séquence",
+   "metaDescription": "Français GS : {L} leçons en {W} semaines pour dicter un texte à l'adulte, encoder moto ou vélo, mémoriser un mot, finir sa phrase.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:dictate-a-story",
+     "types": [
+      "K-907"
+     ],
+     "id": "je-dicte-tu-ecris",
+     "title": "Je dicte, tu écris : notre texte ne change plus",
+     "kind": "sibling",
+     "line": "ML.M4.34 ML.M4.32 ML.M5.33"
+    },
+    {
+     "point": "K:spoken-written-words",
+     "types": [
+      "K-918"
+     ],
+     "id": "un-mot-dit-un-mot-ecrit",
+     "title": "Un mot dit, un mot écrit",
+     "kind": "sibling",
+     "line": "ML.M5.32 ML.M4.33 ML.M5.33"
+    },
+    {
+     "point": "K:cvc-build",
+     "needs": "fr-literacy-15",
+     "id": "j-ecris-moto-velo",
+     "title": "J'écris moto, vélo, lavabo avec les lettres mobiles",
+     "kind": "needs",
+     "line": "ML.M5.35 ML.M5.37 ML.M5.32"
+    },
+    {
+     "point": "K:spell-first-words",
+     "types": [
+      "K-837"
+     ],
+     "id": "je-memorise-un-mot",
+     "title": "Je regarde, je cache, j'écris, je vérifie",
+     "kind": "sibling",
+     "line": "ML.M5.34 ML.M5.37"
+    },
+    {
+     "point": "K:word-sentence-tracing",
+     "types": [
+      "K-310",
+      "K-315"
+     ],
+     "id": "copier-en-capitales",
+     "title": "Je copie des mots en capitales",
+     "kind": "existing",
+     "line": "ML.M4.30"
+    },
+    {
+     "point": "K:spaces-between-words",
+     "types": [
+      "G1-730"
+     ],
+     "id": "la-phrase-ecrite",
+     "title": "La phrase écrite : majuscule, espaces, point",
+     "kind": "sibling",
+     "line": "ML.M5.38"
+    },
+    {
+     "point": "K:small-moment-draw-write",
+     "types": [
+      "K-920"
+     ],
+     "id": "mon-dessin-et-ma-phrase",
+     "title": "Mon dessin et ma phrase, jusqu'au bout",
+     "kind": "sibling",
+     "line": "ML.M5.39"
+    },
+    {
+     "point": "K:choose-a-book-and-read",
+     "types": [
+      "K-951"
+     ],
+     "id": "mon-livre-prefere",
+     "title": "Mon livre préféré de l'année",
+     "kind": "sibling",
+     "line": "ML.M5.27 ML.M5.10"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "frk-lit-rentree-ecouter-parler",
+   "frk-lit-geste-graphisme",
+   "frk-lit-syllabes",
+   "frk-lit-mots-categories",
+   "frk-lit-ecouter-des-histoires",
+   "frk-lit-comptines-rimes",
+   "frk-lit-alphabet-trois-ecritures",
+   "frk-lit-ecrire-en-cursive",
+   "frk-lit-entendre-les-sons",
+   "frk-lit-dire-raconter",
+   "frk-lit-contes-et-personnages",
+   "frk-lit-a-quoi-servent-les-ecrits",
+   "frk-lit-premiers-ecrits"
+  ]
+ }
+}

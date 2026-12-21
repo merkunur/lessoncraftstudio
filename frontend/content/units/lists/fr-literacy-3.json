@@ -1,0 +1,1151 @@
+{
+ "$comment": "French literacy year, CE2 (3), from docs/daily-teaching-system/year/YEAR-ADAPT.fr.literacy.md. A lesson with \"needs\" waits for the new page of that number (unit = the sheet of that page, set by prefer once it exists); kind sibling = a type that must first be made native for fr. kind, unit and line are notes for the builder.",
+ "units": [
+  {
+   "id": "fr3-lit-lire-vite-et-avec-expression",
+   "slug": "fluence-liaisons-lecture-expressive-ce2",
+   "title": "Lire plus vite, avec les liaisons et l'expression",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Fluence CE2 : liaisons et expression | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour repérer les lettres muettes, faire les liaisons, mesurer sa vitesse, lire avec expression.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:spell-by-syllables",
+     "types": [
+      "G2-873"
+     ],
+     "id": "mots-longs",
+     "title": "Je lis sans hésiter les mots longs",
+     "kind": "sibling",
+     "line": "F.CE2.1 F.CE2.3"
+    },
+    {
+     "point": "2:silent-letters",
+     "types": [
+      "G2-872"
+     ],
+     "id": "lettres-muettes",
+     "title": "Les lettres muettes : h, t, d, s, x, p",
+     "kind": "sibling",
+     "line": "F.CE2.4"
+    },
+    {
+     "point": "3:liaisons",
+     "needs": "fr-literacy-41",
+     "id": "les-liaisons",
+     "title": "Les‿amis, un‿ours : je fais les liaisons",
+     "kind": "needs",
+     "line": "F.CE2.6"
+    },
+    {
+     "point": "3:measure-reading-fluency",
+     "types": [
+      "G3-267"
+     ],
+     "id": "mesurer-sa-vitesse",
+     "title": "Je mesure ma vitesse : vers 90 mots par minute",
+     "kind": "sibling",
+     "line": "F.CE2.5 F.CE2.2"
+    },
+    {
+     "point": "3:read-aloud-in-tandem",
+     "types": [
+      "G3-268"
+     ],
+     "id": "lire-en-tandem",
+     "title": "Lire en tandem : le lecteur et l'entraîneur",
+     "kind": "sibling",
+     "line": "F.CE2.5 F.CE2.2"
+    },
+    {
+     "point": "3:prepare-reading-aloud",
+     "types": [
+      "G3-686"
+     ],
+     "id": "preparer-une-lecture-expressive",
+     "title": "Je prépare une lecture expressive",
+     "kind": "sibling",
+     "line": "F.CE2.7 F.CE2.6"
+    }
+   ]
+  },
+  {
+   "id": "fr3-lit-phrase-sujet-verbe-complements",
+   "slug": "phrase-simple-sujet-verbe-complements-ce2",
+   "title": "La phrase simple : sujet, verbe, compléments",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Grammaire CE2 : sujet, verbe, compléments | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour trouver le verbe et le groupe sujet, déplacer les compléments, écrire ne… plus, ne… jamais.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:sentence-parts",
+     "types": [
+      "G3-659"
+     ],
+     "id": "decouper-la-phrase",
+     "title": "Je découpe et je déplace les groupes de la phrase",
+     "kind": "sibling",
+     "line": "F.CE2.44"
+    },
+    {
+     "point": "3:subject",
+     "types": [
+      "G3-661"
+     ],
+     "id": "le-groupe-sujet",
+     "title": "Qui est-ce qui ? Le groupe sujet, même loin du verbe",
+     "kind": "sibling",
+     "line": "F.CE2.44 F.CE2.50"
+    },
+    {
+     "point": "2:expansion-test",
+     "types": [
+      "G2-892"
+     ],
+     "id": "les-complements",
+     "title": "Où ? Quand ? Quoi ? Les compléments enrichissent la phrase",
+     "kind": "sibling",
+     "line": "F.CE2.44"
+    },
+    {
+     "point": "2:sentence-types",
+     "types": [
+      "G3-451"
+     ],
+     "id": "types-de-phrases",
+     "title": "Déclarative, interrogative, impérative",
+     "kind": "sibling",
+     "line": "F.CE2.45"
+    },
+    {
+     "point": "3:negative-and-exclamative",
+     "needs": "fr-literacy-42",
+     "id": "formes-de-phrases",
+     "title": "Ne… jamais, ne… plus, ne… rien ; Quelle chance !",
+     "kind": "needs",
+     "line": "F.CE2.46"
+    },
+    {
+     "point": "3:dialogue-and-description",
+     "types": [
+      "G3-663"
+     ],
+     "id": "les-guillemets",
+     "title": "Les guillemets : qui parle ?",
+     "kind": "sibling",
+     "line": "F.CE2.48"
+    }
+   ]
+  },
+  {
+   "id": "fr3-lit-comprendre-un-recit",
+   "slug": "comprendre-un-recit-ce2",
+   "title": "Comprendre un récit de vingt lignes",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Lecture compréhension CE2 : le récit | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour comprendre les sentiments d'un personnage, lire entre les lignes, élucider un mot, se corriger.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:characters-actions",
+     "types": [
+      "G3-679"
+     ],
+     "id": "dans-la-peau-du-personnage",
+     "title": "Dans la peau du personnage : ce qu'il sent, ce qu'il pense",
+     "kind": "sibling",
+     "line": "F.CE2.8 F.CE2.12"
+    },
+    {
+     "point": "3:who-is-it-chain",
+     "needs": "fr-literacy-43",
+     "id": "le-renard-il-ce-ruse",
+     "title": "Le renard, il, l'animal, ce rusé : la chaîne des reprises",
+     "kind": "needs",
+     "line": "F.CE2.10"
+    },
+    {
+     "point": "3:story-evidence",
+     "types": [
+      "G3-738"
+     ],
+     "id": "dans-le-texte-ou-entre-les-lignes",
+     "title": "Dans le texte ou entre les lignes ?",
+     "kind": "sibling",
+     "line": "F.CE2.12 F.CE2.13"
+    },
+    {
+     "point": "3:context-clues",
+     "types": [
+      "G3-973"
+     ],
+     "id": "comprendre-par-le-contexte",
+     "title": "Le mot inconnu : la phrase m'aide",
+     "kind": "sibling",
+     "line": "F.CE2.9"
+    },
+    {
+     "point": "3:reread-to-self-correct",
+     "types": [
+      "G3-826"
+     ],
+     "id": "je-relis-je-corrige",
+     "title": "Ça n'a pas de sens : je relis et je corrige",
+     "kind": "sibling",
+     "line": "F.CE2.2 F.CE2.13"
+    },
+    {
+     "point": "3:choose-a-reading-strategy",
+     "types": [
+      "G3-466"
+     ],
+     "id": "ou-est-ce-que-ca-bloque",
+     "title": "Où est-ce que ça bloque ? Je choisis ma stratégie",
+     "kind": "sibling",
+     "line": "F.CE2.9 F.CE2.13"
+    },
+    {
+     "point": "3:central-message",
+     "types": [
+      "G3-978"
+     ],
+     "id": "la-morale-de-la-fable",
+     "title": "La morale de la fable",
+     "kind": "sibling",
+     "line": "F.CE2.14 F.CE2.8"
+    }
+   ]
+  },
+  {
+   "id": "fr3-lit-present-verbes-irreguliers",
+   "slug": "present-verbes-du-3e-groupe-ce2",
+   "title": "Le présent : faire, aller, dire, venir, voir, pouvoir, vouloir, prendre",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Conjugaison CE2 : présent, 3e groupe | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour conjuguer faire, dire, aller, venir, voir, prendre, pouvoir et vouloir, trouver l'infinitif.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:verb-forms",
+     "types": [
+      "G2-338",
+      "G2-336",
+      "G2-317"
+     ],
+     "id": "infinitif-etre-avoir",
+     "title": "Je révise : infinitif, être, avoir et verbes en -er",
+     "kind": "existing",
+     "line": "F.CE2.51 F.CE2.52"
+    },
+    {
+     "point": "3:look-up-base-form",
+     "types": [
+      "G3-666"
+     ],
+     "id": "infinitif-dans-le-dictionnaire",
+     "title": "Ils vont, je viens : quel infinitif chercher ?",
+     "kind": "sibling",
+     "line": "F.CE2.52 F.CE2.31"
+    },
+    {
+     "point": "3:third-group-verbs",
+     "needs": "fr-literacy-44",
+     "unit": "présent de faire et dire",
+     "id": "present-faire-dire",
+     "title": "Faire et dire au présent : vous faites, vous dites",
+     "kind": "needs",
+     "line": "F.CE2.51"
+    },
+    {
+     "point": "3:third-group-verbs",
+     "needs": "fr-literacy-44",
+     "unit": "présent de aller et venir",
+     "id": "present-aller-venir",
+     "title": "Aller et venir au présent",
+     "kind": "needs",
+     "line": "F.CE2.51"
+    },
+    {
+     "point": "3:third-group-verbs",
+     "needs": "fr-literacy-44",
+     "unit": "présent de voir et prendre",
+     "id": "present-voir-prendre",
+     "title": "Voir et prendre au présent",
+     "kind": "needs",
+     "line": "F.CE2.51"
+    },
+    {
+     "point": "3:third-group-verbs",
+     "needs": "fr-literacy-44",
+     "unit": "présent de pouvoir et vouloir",
+     "id": "present-pouvoir-vouloir",
+     "title": "Pouvoir et vouloir au présent : je peux, tu veux",
+     "kind": "needs",
+     "line": "F.CE2.51"
+    },
+    {
+     "point": "3:dictation",
+     "needs": "fr-literacy-45",
+     "unit": "dictée avec verbes au présent",
+     "id": "dictee-present",
+     "title": "Dictée préparée : les verbes au présent",
+     "kind": "needs",
+     "line": "F.CE2.19 F.CE2.41"
+    }
+   ]
+  },
+  {
+   "id": "fr3-lit-classes-de-mots-et-accords",
+   "slug": "classes-de-mots-et-accords-ce2",
+   "title": "Classes de mots et accords dans le groupe nominal",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Grammaire CE2 : classes de mots, accords | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour nommer sept classes de mots, former journaux et heureuse, accorder tout le groupe nominal.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:parts-of-speech",
+     "types": [
+      "G3-743"
+     ],
+     "id": "la-chasse-aux-mots",
+     "title": "La chasse aux mots : sept classes, sept couleurs",
+     "kind": "sibling",
+     "line": "F.CE2.47"
+    },
+    {
+     "point": "3:adverbs",
+     "needs": "fr-literacy-46",
+     "id": "l-adverbe",
+     "title": "Lentement, souvent, ici : l'adverbe",
+     "kind": "needs",
+     "line": "F.CE2.47"
+    },
+    {
+     "point": "3:plural-nouns",
+     "needs": "fr-literacy-47",
+     "unit": "pluriels en -x, -aux, -eux",
+     "id": "des-journaux-des-bijoux",
+     "title": "Un journal, des journaux ; un bijou, des bijoux",
+     "kind": "needs",
+     "line": "F.CE2.49 F.CE2.19"
+    },
+    {
+     "point": "3:plural-nouns",
+     "needs": "fr-literacy-47",
+     "unit": "féminins des adjectifs et des noms",
+     "id": "les-feminins-difficiles",
+     "title": "heureux, heureuse ; vif, vive : les féminins difficiles",
+     "kind": "needs",
+     "line": "F.CE2.49"
+    },
+    {
+     "point": "3:endings-that-agree",
+     "types": [
+      "G3-452"
+     ],
+     "id": "j-accorde-tout-le-groupe",
+     "title": "J'accorde tout le groupe : ces grandes maisons blanches",
+     "kind": "sibling",
+     "line": "F.CE2.49"
+    },
+    {
+     "point": "3:proofread-own-text",
+     "types": [
+      "G3-668"
+     ],
+     "id": "je-traque-les-erreurs",
+     "title": "Le détective des accords : je corrige un texte",
+     "kind": "sibling",
+     "line": "F.CE2.49 F.CE2.21"
+    }
+   ]
+  },
+  {
+   "id": "fr3-lit-copier-et-presenter",
+   "slug": "copie-et-ecriture-cursive-ce2",
+   "title": "Copier vite et bien, soigner la présentation",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Écriture CE2 : copie et présentation | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour écrire sans modèle en cursive, copier dix lignes, présenter un poème, placer les accents.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:cursive-sentences",
+     "types": [
+      "G3-401"
+     ],
+     "id": "phrases-en-cursive",
+     "title": "Des phrases entières en cursive, avec les majuscules",
+     "kind": "existing",
+     "line": "F.CE2.18"
+    },
+    {
+     "point": "3:check-my-handwriting",
+     "types": [
+      "G3-459"
+     ],
+     "id": "mon-ecriture-est-elle-lisible",
+     "title": "Mon écriture est-elle lisible ?",
+     "kind": "sibling",
+     "line": "F.CE2.18"
+    },
+    {
+     "point": "3:copy-with-layout",
+     "needs": "fr-literacy-48",
+     "id": "copier-un-poeme-une-lettre",
+     "title": "Copier un poème, une lettre, un tableau",
+     "kind": "needs",
+     "line": "F.CE2.20"
+    },
+    {
+     "point": "3:frequent-words-by-heart",
+     "types": [
+      "G3-436"
+     ],
+     "id": "mots-invariables",
+     "title": "Toujours, beaucoup, parce que : les mots invariables",
+     "kind": "sibling",
+     "line": "F.CE2.41 F.CE2.19"
+    },
+    {
+     "point": "3:accents-in-closed-syllables",
+     "needs": "fr-literacy-49",
+     "id": "les-accents",
+     "title": "Les accents : pourquoi pas d'accent dans belle ?",
+     "kind": "needs",
+     "line": "F.CE2.42"
+    }
+   ]
+  },
+  {
+   "id": "fr3-lit-imparfait-et-futur",
+   "slug": "imparfait-et-futur-ce2",
+   "title": "L'imparfait et le futur",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Conjugaison CE2 : imparfait et futur | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour conjuguer à l'imparfait et au futur les verbes en -er et irréguliers, transposer un texte.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:past-tense-verbs",
+     "types": [
+      "G3-261"
+     ],
+     "id": "la-frise-du-temps",
+     "title": "La frise du temps : passé, présent, futur",
+     "kind": "sibling",
+     "line": "F.CE2.51"
+    },
+    {
+     "point": "2:verb-tenses",
+     "needs": "fr-literacy-38",
+     "unit": "imparfait",
+     "id": "imparfait-revision",
+     "title": "L'imparfait : mêmes terminaisons pour tous les verbes",
+     "kind": "needs",
+     "line": "F.CE2.51 F.CE2.52"
+    },
+    {
+     "point": "3:third-group-verbs",
+     "needs": "fr-literacy-44",
+     "unit": "imparfait de faire, dire, voir, prendre",
+     "id": "imparfait-verbes-irreguliers",
+     "title": "Je faisais, nous prenions : l'imparfait des verbes irréguliers",
+     "kind": "needs",
+     "line": "F.CE2.51"
+    },
+    {
+     "point": "2:verb-tenses",
+     "needs": "fr-literacy-38",
+     "unit": "futur",
+     "id": "futur-revision",
+     "title": "Le futur : -ai, -as, -a, -ons, -ez, -ont",
+     "kind": "needs",
+     "line": "F.CE2.51"
+    },
+    {
+     "point": "3:third-group-verbs",
+     "needs": "fr-literacy-44",
+     "unit": "futur de aller, venir, pouvoir, voir",
+     "id": "futur-verbes-irreguliers",
+     "title": "J'irai, tu viendras : le futur des verbes irréguliers",
+     "kind": "needs",
+     "line": "F.CE2.51"
+    },
+    {
+     "point": "3:transform-a-text",
+     "needs": "fr-literacy-50",
+     "id": "je-transpose-un-texte",
+     "title": "Je transpose un texte : au futur, à l'imparfait, avec nous",
+     "kind": "needs",
+     "line": "F.CE2.51 F.CE2.21"
+    }
+   ]
+  },
+  {
+   "id": "fr3-lit-ecrire-un-recit",
+   "slug": "ecrire-un-recit-ce2",
+   "title": "Écrire un récit",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Production d'écrit CE2 : le récit | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour chercher des idées, planifier, décrire le lieu, faire parler les personnages, réviser à deux.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:collect-ideas-before-writing",
+     "types": [
+      "G3-458"
+     ],
+     "id": "chercher-des-idees",
+     "title": "Je cherche mes idées et mes mots",
+     "kind": "sibling",
+     "line": "F.CE2.21 F.CE2.37"
+    },
+    {
+     "point": "3:plan-a-story",
+     "types": [
+      "G3-698"
+     ],
+     "id": "je-planifie",
+     "title": "Le plan : début, problème, solution, fin",
+     "kind": "sibling",
+     "line": "F.CE2.21"
+    },
+    {
+     "point": "3:describe-the-setting",
+     "types": [
+      "G3-745"
+     ],
+     "id": "decrire-le-lieu",
+     "title": "Je décris le lieu : ce qu'on voit, ce qu'on entend",
+     "kind": "sibling",
+     "line": "F.CE2.21 F.CE2.28"
+    },
+    {
+     "point": "3:dialogue-and-description",
+     "types": [
+      "G3-664"
+     ],
+     "id": "faire-parler-les-personnages",
+     "title": "Je fais parler mes personnages",
+     "kind": "sibling",
+     "line": "F.CE2.48 F.CE2.21"
+    },
+    {
+     "point": "3:time-words-in-stories",
+     "types": [
+      "G3-977"
+     ],
+     "id": "soudain-puis-enfin",
+     "title": "Soudain, pendant ce temps, enfin : je relie mes phrases",
+     "kind": "sibling",
+     "line": "F.CE2.21"
+    },
+    {
+     "point": "3:revise-a-story",
+     "types": [
+      "G3-700",
+      "G3-701"
+     ],
+     "id": "je-revise-a-deux",
+     "title": "Je révise mon récit avec un camarade",
+     "kind": "sibling",
+     "line": "F.CE2.21"
+    },
+    {
+     "point": "3:final-copy",
+     "types": [
+      "G3-702"
+     ],
+     "id": "mettre-au-propre",
+     "title": "Je mets au propre : titre, marge, paragraphes",
+     "kind": "sibling",
+     "line": "F.CE2.21 F.CE2.20"
+    }
+   ]
+  },
+  {
+   "id": "fr3-lit-construire-des-mots",
+   "slug": "radical-prefixe-suffixe-ce2",
+   "title": "Construire des mots : radical, préfixe, suffixe",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Vocabulaire CE2 : préfixe et suffixe | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour démonter un mot en préfixe, radical et suffixe, et l'écrire juste grâce à sa famille.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:root-words-in-context",
+     "types": [
+      "G3-399"
+     ],
+     "id": "le-mot-de-la-famille",
+     "title": "Le bon mot de la famille dans la phrase",
+     "kind": "existing",
+     "line": "F.CE2.30 F.CE2.36"
+    },
+    {
+     "point": "3:prefix-stem-suffix",
+     "types": [
+      "G3-450"
+     ],
+     "id": "prefixe-radical-suffixe",
+     "title": "Préfixe, radical, suffixe : je démonte le mot",
+     "kind": "sibling",
+     "line": "F.CE2.36 F.CE2.43"
+    },
+    {
+     "point": "3:person-words",
+     "types": [
+      "G3-398"
+     ],
+     "id": "boulanger-dessinatrice",
+     "title": "Danser, danseuse : les noms de métiers",
+     "kind": "sibling",
+     "line": "F.CE2.36"
+    },
+    {
+     "point": "3:noun-suffixes-ung-heit-keit",
+     "types": [
+      "G3-653"
+     ],
+     "id": "des-noms-avec-suffixes",
+     "title": "Gentil, gentillesse : fabriquer un nom",
+     "kind": "sibling",
+     "line": "F.CE2.36 F.CE2.30"
+    },
+    {
+     "point": "3:suffixes-able-ment-ness-ful-less",
+     "types": [
+      "G3-516"
+     ],
+     "id": "lavable-mangeable",
+     "title": "Lavable, maisonnette : le sens du suffixe",
+     "kind": "sibling",
+     "line": "F.CE2.30"
+    },
+    {
+     "point": "3:derive-from-the-word-stem",
+     "types": [
+      "G3-446"
+     ],
+     "id": "ecrire-grace-a-la-famille",
+     "title": "Dent, dentiste : la famille m'aide à écrire",
+     "kind": "sibling",
+     "line": "F.CE2.43 F.CE2.4"
+    }
+   ]
+  },
+  {
+   "id": "fr3-lit-accord-sujet-verbe-homophones",
+   "slug": "accord-sujet-verbe-et-homophones-ce2",
+   "title": "L'accord du verbe et les petits mots qui se ressemblent",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Orthographe CE2 : accord et homophones | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour accorder le verbe avec son sujet, choisir a ou à, et ou est, son ou sont, on ou ont.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:subject-verb-agreement",
+     "needs": "fr-literacy-51",
+     "unit": "un sujet, plusieurs sujets",
+     "id": "le-verbe-et-son-sujet",
+     "title": "Léa et Karim jouent : j'accorde le verbe",
+     "kind": "needs",
+     "line": "F.CE2.50"
+    },
+    {
+     "point": "3:subject-verb-agreement",
+     "needs": "fr-literacy-51",
+     "unit": "sujet éloigné ou pronom",
+     "id": "le-sujet-se-cache",
+     "title": "Le sujet se cache : je le cherche avant d'accorder",
+     "kind": "needs",
+     "line": "F.CE2.50"
+    },
+    {
+     "point": "3:homophones",
+     "needs": "fr-literacy-52",
+     "unit": "a ou à, et ou est",
+     "id": "a-a-et-est",
+     "title": "a ou à ? et ou est ?",
+     "kind": "needs",
+     "line": "F.CE2.19 F.CE2.41"
+    },
+    {
+     "point": "3:homophones",
+     "needs": "fr-literacy-52",
+     "unit": "son ou sont, on ou ont",
+     "id": "son-sont-on-ont",
+     "title": "son ou sont ? on ou ont ?",
+     "kind": "needs",
+     "line": "F.CE2.19 F.CE2.41"
+    },
+    {
+     "point": "3:words-that-sound-alike",
+     "types": [
+      "G3-771"
+     ],
+     "id": "le-maire-la-mer-la-mere",
+     "title": "La mer, la mère, le maire : le sens décide",
+     "kind": "sibling",
+     "line": "F.CE2.41 F.CE2.37"
+    },
+    {
+     "point": "2:spell-frequent-words",
+     "types": [
+      "G2-921"
+     ],
+     "id": "mots-irreguliers",
+     "title": "Monsieur, femme, longtemps : les mots à apprendre par cœur",
+     "kind": "sibling",
+     "line": "F.CE2.41"
+    },
+    {
+     "point": "3:dictation",
+     "needs": "fr-literacy-45",
+     "unit": "dictée avec accords",
+     "id": "dictee-accords",
+     "title": "Dictée : je raisonne sur les accords",
+     "kind": "needs",
+     "line": "F.CE2.19"
+    }
+   ]
+  },
+  {
+   "id": "fr3-lit-lire-et-exposer",
+   "slug": "lire-un-documentaire-et-faire-un-expose-ce2",
+   "title": "Lire pour apprendre et présenter un exposé",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "CE2 : lire un documentaire, faire un exposé | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour trouver l'essentiel d'un documentaire, lire un schéma, prendre des notes, préparer un exposé.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:text-purposes",
+     "types": [
+      "G3-673"
+     ],
+     "id": "raconter-informer-dire-de-faire",
+     "title": "Raconter, informer, dire de faire : trois sortes de textes",
+     "kind": "sibling",
+     "line": "F.CE2.11"
+    },
+    {
+     "point": "3:prior-knowledge",
+     "types": [
+      "G3-670"
+     ],
+     "id": "ce-que-je-sais-deja",
+     "title": "Avant de lire : ce que je sais déjà",
+     "kind": "sibling",
+     "line": "F.CE2.12"
+    },
+    {
+     "point": "3:main-idea-key-details",
+     "types": [
+      "G3-672"
+     ],
+     "id": "trouver-l-essentiel",
+     "title": "Je trouve l'essentiel de chaque paragraphe",
+     "kind": "sibling",
+     "line": "F.CE2.14 F.CE2.8"
+    },
+    {
+     "point": "3:maps-diagrams-photos",
+     "types": [
+      "G3-975"
+     ],
+     "id": "texte-carte-schema",
+     "title": "Je relie le texte, la carte et le schéma",
+     "kind": "sibling",
+     "line": "F.CE2.13"
+    },
+    {
+     "point": "3:listen-for-main-idea",
+     "types": [
+      "G3-976"
+     ],
+     "id": "ecouter-cinq-minutes",
+     "title": "J'écoute cinq minutes et je relie les informations",
+     "kind": "sibling",
+     "line": "F.CE2.22"
+    },
+    {
+     "point": "3:take-notes-and-sort",
+     "types": [
+      "G3-974"
+     ],
+     "id": "prendre-des-notes",
+     "title": "Je prends des notes et je les trie",
+     "kind": "sibling",
+     "line": "F.CE2.21 F.CE2.22"
+    },
+    {
+     "point": "3:short-talk",
+     "types": [
+      "G3-681"
+     ],
+     "id": "je-prepare-mon-expose",
+     "title": "Je prépare mon exposé",
+     "kind": "sibling",
+     "line": "F.CE2.23 F.CE2.24"
+    },
+    {
+     "point": "3:write-a-fact-text",
+     "types": [
+      "G3-766"
+     ],
+     "id": "ecrire-un-documentaire",
+     "title": "J'écris une page documentaire",
+     "kind": "sibling",
+     "line": "F.CE2.21"
+    }
+   ]
+  },
+  {
+   "id": "fr3-lit-jouer-avec-les-mots",
+   "slug": "sens-figure-niveaux-de-langue-dictionnaire-ce2",
+   "title": "Sens propre, sens figuré, niveaux de langue",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Vocabulaire CE2 : sens figuré, registres | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour expliquer une expression imagée, changer de niveau de langue, lire un article de dictionnaire.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:literal-nonliteral",
+     "types": [
+      "G3-576"
+     ],
+     "id": "expressions-imagees",
+     "title": "Avoir un cœur d'or : expliquer une expression",
+     "kind": "sibling",
+     "line": "F.CE2.29 F.CE2.38 F.CE2.27"
+    },
+    {
+     "point": "2:two-meanings-in-sentences",
+     "types": [
+      "G2-724"
+     ],
+     "id": "un-mot-plusieurs-sens",
+     "title": "Une feuille, une pièce : la phrase donne le sens",
+     "kind": "sibling",
+     "line": "F.CE2.37 F.CE2.29"
+    },
+    {
+     "point": "3:dictionary-glossary",
+     "types": [
+      "G3-665"
+     ],
+     "id": "l-article-de-dictionnaire",
+     "title": "Je lis un article de dictionnaire",
+     "kind": "sibling",
+     "line": "F.CE2.31"
+    },
+    {
+     "point": "3:superordinate-words",
+     "types": [
+      "G3-442"
+     ],
+     "id": "du-general-au-precis",
+     "title": "Outil, scie, scie sauteuse : du général au précis",
+     "kind": "sibling",
+     "line": "F.CE2.33 F.CE2.32"
+    },
+    {
+     "point": "2:language-levels",
+     "needs": "fr-literacy-53",
+     "id": "changer-de-niveau-de-langue",
+     "title": "Bouquin, livre, ouvrage : je change de niveau de langue",
+     "kind": "needs",
+     "line": "F.CE2.34 F.CE2.39 F.CE2.26"
+    },
+    {
+     "point": "3:word-fluency",
+     "needs": "fr-literacy-54",
+     "id": "le-plus-de-mots-possible",
+     "title": "Une minute, un thème : le plus de mots possible",
+     "kind": "needs",
+     "line": "F.CE2.40 F.CE2.28"
+    },
+    {
+     "point": "3:practise-with-a-word-card-file",
+     "types": [
+      "G3-444"
+     ],
+     "id": "mon-carnet-de-mots",
+     "title": "Mon carnet de mots",
+     "kind": "sibling",
+     "line": "F.CE2.35 F.CE2.27"
+    }
+   ]
+  },
+  {
+   "id": "fr3-lit-passe-compose",
+   "slug": "passe-compose-avec-avoir-et-etre-ce2",
+   "title": "Le passé composé avec avoir et être",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Conjugaison CE2 : le passé composé | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour choisir avoir ou être, écrire fait, vu, pris, allé, venu, raconter une sortie de classe.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:perfect-tense",
+     "types": [
+      "G3-656"
+     ],
+     "id": "avoir-ou-etre",
+     "title": "Il a joué, il est venu : avoir ou être ?",
+     "kind": "sibling",
+     "line": "F.CE2.51"
+    },
+    {
+     "point": "3:third-group-verbs",
+     "needs": "fr-literacy-44",
+     "unit": "passé composé avec avoir",
+     "id": "j-ai-fait-j-ai-pris",
+     "title": "J'ai fait, j'ai dit, j'ai vu, j'ai pris",
+     "kind": "needs",
+     "line": "F.CE2.51"
+    },
+    {
+     "point": "3:third-group-verbs",
+     "needs": "fr-literacy-44",
+     "unit": "passé composé avec être",
+     "id": "elle-est-allee",
+     "title": "Il est allé, elle est venue",
+     "kind": "needs",
+     "line": "F.CE2.51"
+    },
+    {
+     "point": "3:write-a-report",
+     "types": [
+      "G3-703"
+     ],
+     "id": "raconter-la-sortie",
+     "title": "Je raconte la sortie de classe au passé composé",
+     "kind": "sibling",
+     "line": "F.CE2.21 F.CE2.51"
+    }
+   ]
+  },
+  {
+   "id": "fr3-lit-poesie-theatre-legendes",
+   "slug": "poesie-theatre-contes-et-legendes-ce2",
+   "title": "Poésie, théâtre, contes et légendes",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Lecture CE2 : poésie, théâtre, légendes | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour distinguer récit, poème et théâtre, écrire un poème, jouer une saynète, comparer des contes.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:chapters-scenes-stanzas",
+     "types": [
+      "G3-684"
+     ],
+     "id": "recit-poeme-theatre",
+     "title": "Récit, poème ou pièce de théâtre ?",
+     "kind": "sibling",
+     "line": "F.CE2.8"
+    },
+    {
+     "point": "3:poem-rhyme-simile-repetition",
+     "types": [
+      "G3-685"
+     ],
+     "id": "rimes-et-images",
+     "title": "Rimes, répétitions, comparaisons",
+     "kind": "sibling",
+     "line": "F.CE2.8"
+    },
+    {
+     "point": "3:write-a-poem",
+     "types": [
+      "G3-756"
+     ],
+     "id": "j-ecris-un-poeme",
+     "title": "J'écris un poème",
+     "kind": "sibling",
+     "line": "F.CE2.21"
+    },
+    {
+     "point": "3:perform-a-play",
+     "types": [
+      "G3-689"
+     ],
+     "id": "jouer-une-saynete",
+     "title": "Je joue une saynète",
+     "kind": "sibling",
+     "line": "F.CE2.7 F.CE2.26 F.CE2.24"
+    },
+    {
+     "point": "3:kinds-of-traditional-tales",
+     "types": [
+      "G3-979"
+     ],
+     "id": "conte-fable-legende",
+     "title": "Conte, fable ou légende ?",
+     "kind": "sibling",
+     "line": "F.CE2.8 F.CE2.15"
+    },
+    {
+     "point": "3:tales-from-around-the-world",
+     "types": [
+      "G3-752"
+     ],
+     "id": "contes-d-ici-et-d-ailleurs",
+     "title": "Contes d'ici et d'ailleurs",
+     "kind": "sibling",
+     "line": "F.CE2.16"
+    },
+    {
+     "point": "3:find-a-book-in-the-library",
+     "types": [
+      "G3-269"
+     ],
+     "id": "a-la-mediatheque",
+     "title": "À la médiathèque : la cote, le rayon, le bibliothécaire",
+     "kind": "sibling",
+     "line": "F.CE2.17"
+    },
+    {
+     "point": "3:chapter-book-log",
+     "types": [
+      "G3-982"
+     ],
+     "id": "je-lis-un-roman",
+     "title": "Je lis un roman : mon carnet de lecteur",
+     "kind": "sibling",
+     "line": "F.CE2.15 F.CE2.16"
+    }
+   ]
+  },
+  {
+   "id": "fr3-lit-ecrire-pour-etre-lu-debattre",
+   "slug": "lettre-critique-de-livre-debat-ce2",
+   "title": "Écrire pour être lu, parler pour convaincre",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "CE2 : écrire une lettre, débattre | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour écrire à la mairie, faire la critique d'un livre, donner son avis avec des arguments.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:write-for-a-reader",
+     "types": [
+      "G3-704"
+     ],
+     "id": "a-qui-j-ecris",
+     "title": "À qui j'écris ? Je pense à mon lecteur",
+     "kind": "sibling",
+     "line": "F.CE2.21 F.CE2.34"
+    },
+    {
+     "point": "3:write-a-letter-or-invitation",
+     "types": [
+      "G3-457"
+     ],
+     "id": "ecrire-a-la-mairie",
+     "title": "Une lettre à la mairie : demander poliment",
+     "kind": "sibling",
+     "line": "F.CE2.21 F.CE2.39"
+    },
+    {
+     "point": "3:write-instructions",
+     "types": [
+      "G3-706"
+     ],
+     "id": "une-notice",
+     "title": "J'écris une fiche de fabrication",
+     "kind": "sibling",
+     "line": "F.CE2.21"
+    },
+    {
+     "point": "3:book-review",
+     "types": [
+      "G3-780"
+     ],
+     "id": "critique-de-livre",
+     "title": "Ma critique de livre",
+     "kind": "sibling",
+     "line": "F.CE2.16 F.CE2.21"
+    },
+    {
+     "point": "3:opinion-and-reasons",
+     "types": [
+      "G3-694"
+     ],
+     "id": "un-avis-des-arguments",
+     "title": "Un avis, des arguments",
+     "kind": "sibling",
+     "line": "F.CE2.23"
+    },
+    {
+     "point": "3:discussion-stay-on-topic",
+     "types": [
+      "G3-693"
+     ],
+     "id": "le-debat",
+     "title": "Le débat : je tiens compte de ce qui a été dit",
+     "kind": "sibling",
+     "line": "F.CE2.25"
+    },
+    {
+     "point": "3:interview",
+     "types": [
+      "G3-683"
+     ],
+     "id": "mener-une-interview",
+     "title": "Je mène une interview",
+     "kind": "sibling",
+     "line": "F.CE2.23 F.CE2.26"
+    },
+    {
+     "point": "3:feedback-on-a-talk",
+     "types": [
+      "G3-682"
+     ],
+     "id": "garder-l-attention",
+     "title": "Garder l'attention de son public",
+     "kind": "sibling",
+     "line": "F.CE2.24"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "3": [
+   "fr3-lit-lire-vite-et-avec-expression",
+   "fr3-lit-phrase-sujet-verbe-complements",
+   "fr3-lit-comprendre-un-recit",
+   "fr3-lit-present-verbes-irreguliers",
+   "fr3-lit-classes-de-mots-et-accords",
+   "fr3-lit-copier-et-presenter",
+   "fr3-lit-imparfait-et-futur",
+   "fr3-lit-ecrire-un-recit",
+   "fr3-lit-construire-des-mots",
+   "fr3-lit-accord-sujet-verbe-homophones",
+   "fr3-lit-lire-et-exposer",
+   "fr3-lit-jouer-avec-les-mots",
+   "fr3-lit-passe-compose",
+   "fr3-lit-poesie-theatre-legendes",
+   "fr3-lit-ecrire-pour-etre-lu-debattre"
+  ]
+ }
+}

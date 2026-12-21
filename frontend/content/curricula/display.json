@@ -159,12 +159,17 @@
     "elof-preschool": {
      "short": "Head Start ELOF",
      "show": "code",
-     "titleKinds": ["area", "subarea"]
+     "titleKinds": [
+      "area",
+      "subarea"
+     ]
     },
     "ccss-math": {
      "short": "Common Core",
      "show": "code",
-     "titleKinds": ["domain"]
+     "titleKinds": [
+      "domain"
+     ]
     },
     "ccss-ela": {
      "short": "Common Core",
@@ -173,12 +178,17 @@
     "ngss": {
      "short": "NGSS",
      "show": "code",
-     "titleKinds": ["topic"]
+     "titleKinds": [
+      "topic"
+     ]
     },
     "c3": {
      "short": "C3 Framework",
      "show": "code",
-     "titleKinds": ["area", "subarea"]
+     "titleKinds": [
+      "area",
+      "subarea"
+     ]
     },
     "nhes": {
      "short": "NHES",
@@ -221,7 +231,10 @@
     "tx-prek": {
      "short": "Texas PreK Guidelines",
      "show": "code",
-     "titleKinds": ["domain", "strand"]
+     "titleKinds": [
+      "domain",
+      "strand"
+     ]
     }
    }
   },
@@ -299,6 +312,26 @@
     "programme-2020-questionner-le-monde": {
      "short": "Programmes",
      "show": "area"
+    },
+    "programme-2026-maternelle": {
+     "short": "Programmes",
+     "show": "area"
+    },
+    "programme-2026-maternelle-arts": {
+     "short": "Programmes",
+     "show": "area"
+    },
+    "programme-2026-maternelle-pe": {
+     "short": "Programmes",
+     "show": "area"
+    },
+    "programme-2024-emc-cycle2": {
+     "short": "Programmes",
+     "show": "area"
+    },
+    "programme-2025-evar": {
+     "short": "Programmes",
+     "show": "area"
     }
    }
   },
@@ -357,6 +390,18 @@
     "kerndoelen-2006-kunstzinnige-orientatie": {
      "short": "Kerndoelen",
      "show": "label"
+    },
+    "slo-jonge-kind": {
+     "short": "SLO Jonge kind",
+     "show": "area"
+    },
+    "slo-jonge-kind-arts": {
+     "short": "SLO Jonge kind",
+     "show": "area"
+    },
+    "slo-jonge-kind-pe": {
+     "short": "SLO Jonge kind",
+     "show": "area"
     }
    }
   },
@@ -387,6 +432,22 @@
     },
     "lk20-kunst-og-handverk": {
      "short": "LK20",
+     "show": "area"
+    },
+    "lk20-krle": {
+     "short": "LK20",
+     "show": "area"
+    },
+    "rammeplan-barnehagen": {
+     "short": "Rammeplan for barnehagen",
+     "show": "area"
+    },
+    "rammeplan-barnehagen-arts": {
+     "short": "Rammeplan for barnehagen",
+     "show": "area"
+    },
+    "rammeplan-barnehagen-pe": {
+     "short": "Rammeplan for barnehagen",
      "show": "area"
     }
    }

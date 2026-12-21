@@ -1,0 +1,4047 @@
+{
+ "$comment": "no-c1 (2026-12-21): the teaching points of the English preschool and kindergarten units and of the German Kita and Vorschule units -> the goals of the Rammeplan for barnehagen they teach or prepare, with a one-line why. Read by scripts/curricula/build-no.js through barnehage-no.js addRows. A goal of the plan often names several things (\"rim, rytme, lyder og ord\"): a point teaches it when its worksheets and routines really do at least one of them in full, else it prepares it. Points that only train conventional reading, spelling, grammar or adding and taking away beyond play belong to 1. trinn and have no row; so do points about another country's flags, money and heroes. Goals nothing teaches stay open.",
+ "points": {
+  "K:position-words": {
+   "rows": [
+    {
+     "id": "RP.9.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children say with on, under, beside, left and right where a thing is: basic spatial words and \"plassering\", both named by the plan."
+  },
+  "K:scene-search": {
+   "rows": [
+    {
+     "id": "RP.9.5.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding every shape or picture like the target in a scene prepares recognising shapes among other things."
+  },
+  "K:arrow-code-paths": {
+   "rows": [
+    {
+     "id": "RP.9.5.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Choosing the arrow code that leads the figure to its goal is a problem solved by orientation; the body itself is not used."
+  },
+  "K:compare-size-extremes": {
+   "rows": [
+    {
+     "id": "RP.9.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the biggest, tallest or longest is comparing sizes with the basic words for them."
+  },
+  "K:order-by-size": {
+   "rows": [
+    {
+     "id": "RP.9.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Putting pictures in order from smallest to biggest compares sizes one with the next."
+  },
+  "K:measurable-attributes": {
+   "rows": [
+    {
+     "id": "RP.9.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Saying whether one asks how long, how heavy or how much it holds names the sizes the child meets around it."
+  },
+  "K:measure-fair": {
+   "rows": [
+    {
+     "id": "RP.9.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Laying blocks end to end and seeing why gaps give a wrong number is measuring, named by the plan."
+  },
+  "K:estimate-with-hands-and-feet": {
+   "rows": [
+    {
+     "id": "RP.9.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children guess and then measure a thing with their own hands or feet and compare guess and result."
+  },
+  "K:measure-material-for-crafts": {
+   "rows": [
+    {
+     "id": "RP.9.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Measuring chains with paper strips to know how many are needed is measuring that solves a real problem."
+  },
+  "K:which-holds-more": {
+   "rows": [
+    {
+     "id": "RP.9.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children pour sand and water and compare how much two containers hold with the words more, less, full and empty."
+  },
+  "K:patterns": {
+   "rows": [
+    {
+     "id": "RP.9.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Continuing a repeating pattern is finding its rule; \"mønster\" is named in the plan's content."
+  },
+  "K:patterns-around-us": {
+   "rows": [
+    {
+     "id": "RP.9.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children find patterns on fences, tiles and jumpers around them and tell them from rows without a rule."
+  },
+  "K:count-to-30": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting aloud while touching one circle for each number is \"telling\" itself."
+  },
+  "K:one-to-one": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Giving each one a partner compares two amounts without counting."
+  },
+  "K:compare-groups": {
+   "rows": [
+    {
+     "id": "RP.9.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling which group has more, fewer or the same compares amounts with the basic words for them."
+  },
+  "K:plan-count-measure": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One cup for each child and the dot card for the recipe are everyday problems solved with amounts."
+  },
+  "K:compare-numbers-to-20": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Comparing two written numbers and saying it in words plays with numbers and one way to express them."
+  },
+  "K:count-how-many": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.6.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting a set and naming or writing its number is number, amount and counting, and knowledge the child takes along to school."
+  },
+  "K:numbers-around-us": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children find numbers on clocks, buses and price tags and tell what each is for."
+  },
+  "K:subitize": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Seeing how many at a glance on dice, dots and frames is one of the different ways to express an amount."
+  },
+  "K:conservation": {
+   "rows": [
+    {
+     "id": "RP.9.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting a row and a scattered group shows the child that the number stays the same: a mathematical connection."
+  },
+  "K:count-out-n": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Making a set of a given number works with number and amount from the other side."
+  },
+  "K:shape-naming": {
+   "rows": [
+    {
+     "id": "RP.9.5.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children recognise circles, triangles and squares in any position by their properties."
+  },
+  "K:numeral-formation": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Writing the numerals is one way to express a number."
+  },
+  "K:count-and-mark": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Touching each picture once with its counting number, the last one telling how many, is counting an amount."
+  },
+  "K:colour-by-number": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Reading numerals to choose a colour uses numbers in a playful way."
+  },
+  "K:classify-count-kinds": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children sort a mixed scene by kind and count each kind: \"sortering\" and \"telling\"."
+  },
+  "K:make-a-picture-graph": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A picture graph with one picture for each thing is another way to express an amount after sorting."
+  },
+  "K:count-sides": {
+   "rows": [
+    {
+     "id": "RP.9.5.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting sides and sorting shapes by them examines the properties of shapes."
+  },
+  "K:faces-of-solids": {
+   "rows": [
+    {
+     "id": "RP.9.5.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling which flat shape a can or a box stamps examines the properties of solid shapes."
+  },
+  "K:count-forward-missing": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Filling the missing numbers of a strip practises the counting sequence."
+  },
+  "K:dot-to-dot-sequence": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Joining dots in counting order plays with the number sequence."
+  },
+  "K:one-more-one-less": {
+   "rows": [
+    {
+     "id": "RP.9.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Adding one and naming the new number shows how the counting numbers hang together."
+  },
+  "K:before-after-back": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Naming the number before and after and counting back works with the number sequence in both directions."
+  },
+  "K:ordinal-position": {
+   "rows": [
+    {
+     "id": "RP.9.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "First, second and third in a line are basic mathematical words for order."
+  },
+  "K:days-of-week": {
+   "rows": [
+    {
+     "id": "RP.9.5.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The days in order prepare the words for time; the plan names no content on time."
+  },
+  "K:my-day": {
+   "rows": [
+    {
+     "id": "RP.9.5.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Morning, afternoon and night prepare the words for time and the rhythm of meals and rest."
+  },
+  "K:tally-marks": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Tally marks are one more way to express a count."
+  },
+  "K:dice-tally-which-more-often": {
+   "rows": [
+    {
+     "id": "RP.9.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children roll, tally and wonder why another round comes out differently: a connection to discover and explain."
+  },
+  "K:estimate": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Guessing how many and then counting plays with amounts and tests one's own answer."
+  },
+  "K:heavy-light": {
+   "rows": [
+    {
+     "id": "RP.9.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Comparing which of two things is heavier meets weight in the child's surroundings."
+  },
+  "K:draw-shapes": {
+   "rows": [
+    {
+     "id": "RP.9.5.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Drawing shapes with their sides and corners examines what makes each shape."
+  },
+  "K:name-solid-shapes": {
+   "rows": [
+    {
+     "id": "RP.9.5.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Naming ball, cube, cylinder and cone and finding them in real things recognises solid shapes."
+  },
+  "K:combine-groups": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Putting two groups together and counting all solves a small number problem."
+  },
+  "K:take-away": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Crossing out some and counting what is left solves a small number problem."
+  },
+  "K:explain-how-i-solved": {
+   "rows": [
+    {
+     "id": "RP.9.5.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children solve a story and tell how they found the answer: reasoning and arguing about a solution."
+  },
+  "K:count-on": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting on from a known group is counting of an amount."
+  },
+  "K:number-bonds-k": {
+   "rows": [
+    {
+     "id": "RP.9.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Splitting a number into two parts shows how numbers hang together."
+  },
+  "K:compose-shapes": {
+   "rows": [
+    {
+     "id": "RP.9.5.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Laying a figure from pieces explores how shapes fit together."
+  },
+  "K:mirror-image": {
+   "rows": [
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.5.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Recognising a mirror image trains the \"visualisering\" the plan names."
+  },
+  "K:odd-even-pairing": {
+   "rows": [
+    {
+     "id": "RP.9.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Pairing up and finding one left over is a mathematical connection children discover by doing."
+  },
+  "K:teen-numbers": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Seeing 13 as ten and three more on two frames is another way to express an amount."
+  },
+  "P:harvest-table-count": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children count the things on the harvest table and compare two baskets; the feast is the setting."
+  },
+  "P:kitchen-lab": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.6.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children read a picture recipe, count ingredients and compare weights on a balance on the way from food to meal."
+  },
+  "P:lantern-patterns": {
+   "rows": [
+    {
+     "id": "RP.9.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Continuing a row of lanterns and making up one's own is pattern work."
+  },
+  "P:advent-wreath-count": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children count the burning candles and say how many burn next Sunday; the Advent custom is met, not explained."
+  },
+  "P:boot-pairs": {
+   "rows": [
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding the boot that matches by colour, pattern and marks is careful comparing."
+  },
+  "P:carnival-mask-mirror": {
+   "rows": [
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding and colouring the mirrored half of a mask is visualising symmetry."
+  },
+  "P:easter-egg-patterns": {
+   "rows": [
+    {
+     "id": "RP.9.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children continue the pattern on an egg and then design one of their own."
+  },
+  "1:make-10": {
+   "rows": [
+    {
+     "id": "RP.9.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the partner that makes 10 shows how numbers hang together."
+  },
+  "1:word-problems": {
+   "rows": [
+    {
+     "id": "RP.9.5.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Solving small picture stories within 10 gives experience with solving mathematical problems."
+  },
+  "1:measure-length-units": {
+   "rows": [
+    {
+     "id": "RP.9.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Laying cubes along a thing and ordering three things by length is measuring and comparing sizes."
+  },
+  "2:flat-or-solid": {
+   "rows": [
+    {
+     "id": "RP.9.5.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting shapes into flat and solid sorts them by a property."
+  },
+  "2:solids-in-real-life": {
+   "rows": [
+    {
+     "id": "RP.9.5.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Matching a solid to a real thing of the same shape recognises shapes in the child's surroundings."
+  },
+  "K:pre-writing-strokes": {
+   "rows": [
+    {
+     "id": "RP.9.1.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.6.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Lines, waves and loops with a crayon lead from drawing to writing and give the hand its first control."
+  },
+  "K:all-about-me-personal": {
+   "rows": [
+    {
+     "id": "RP.9.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.1.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.2.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Drawing oneself and one's favourite things tells others who one is."
+  },
+  "K:book-parts": {
+   "rows": [
+    {
+     "id": "RP.9.1.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the cover, the title and the author on a book explores what writing on a book is for."
+  },
+  "K:books-screens-sounds": {
+   "rows": [
+    {
+     "id": "RP.9.1.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling paper, sound and moving pictures apart compares the ways a text can reach us."
+  },
+  "K:my-favourite-media": {
+   "rows": [
+    {
+     "id": "RP.9.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.11",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.3.3.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.8.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children show which books, audio plays and films they like and listen to what another child likes."
+  },
+  "K:print-around-us": {
+   "rows": [
+    {
+     "id": "RP.9.1.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children find writing on signs and packages and write a list in their own play writing."
+  },
+  "K:left-to-right": {
+   "rows": [
+    {
+     "id": "RP.9.1.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Following print with a finger from left to right is experience with how writing works."
+  },
+  "K:letter-or-word": {
+   "rows": [
+    {
+     "id": "RP.9.1.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling a word from a letter and from a scribble explores what writing looks like."
+  },
+  "K:write-for-a-reason": {
+   "rows": [
+    {
+     "id": "RP.9.1.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Writing a card, a sign or a list with marks or letters is the play writing the plan names."
+  },
+  "K:spoken-written-words": {
+   "rows": [
+    {
+     "id": "RP.9.1.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Pointing to one written word for each spoken word links speech and writing."
+  },
+  "K:spaces-between-words": {
+   "rows": [
+    {
+     "id": "RP.9.1.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Seeing the spaces between printed words explores how writing is built."
+  },
+  "K:listening-to-noises": {
+   "rows": [
+    {
+     "id": "RP.9.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Listening closely to everyday noises comes before listening to the sounds of words."
+  },
+  "K:rhyme": {
+   "rows": [
+    {
+     "id": "RP.9.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children hear which words rhyme: play with \"rim\"."
+  },
+  "K:same-or-different-words": {
+   "rows": [
+    {
+     "id": "RP.9.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hearing that two words differ in one sound is play with sounds and words."
+  },
+  "K:how-many-words": {
+   "rows": [
+    {
+     "id": "RP.9.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Clapping once for each word of a sentence makes the child aware of words."
+  },
+  "K:long-and-short-words": {
+   "rows": [
+    {
+     "id": "RP.9.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Clapping two words and hearing which is longer turns attention from the thing to the word."
+  },
+  "K:category-sort": {
+   "rows": [
+    {
+     "id": "RP.9.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Sorting pictures into groups with a common name builds concepts."
+  },
+  "K:letter-identification": {
+   "rows": [
+    {
+     "id": "RP.9.1.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding a letter among look-alikes explores the letters."
+  },
+  "K:letter-formation": {
+   "rows": [
+    {
+     "id": "RP.9.1.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Tracing letters gives experience with writing them."
+  },
+  "K:write-my-name": {
+   "rows": [
+    {
+     "id": "RP.9.1.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.6.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Writing one's own name is the first writing most children do and one they take along to school."
+  },
+  "K:count-syllables": {
+   "rows": [
+    {
+     "id": "RP.9.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Clapping the syllables of a word plays with the rhythm of language."
+  },
+  "K:syllable-blend-take-away-swap": {
+   "rows": [
+    {
+     "id": "RP.9.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Putting word parts together and swapping one for another experiments with words."
+  },
+  "K:two-words-make-one": {
+   "rows": [
+    {
+     "id": "RP.9.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Making one word out of two with gestures experiments with words, a favourite game in a language of compounds."
+  },
+  "K:onset-rime-blend": {
+   "rows": [
+    {
+     "id": "RP.9.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hearing a first sound and the rest melt into a word is play with sounds."
+  },
+  "K:push-the-sounds": {
+   "rows": [
+    {
+     "id": "RP.9.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Saying a word slowly with one counter for each sound is play with sounds, without letters."
+  },
+  "K:letter-case": {
+   "rows": [
+    {
+     "id": "RP.9.1.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Matching big and small letters explores the forms of writing."
+  },
+  "K:beginning-sounds": {
+   "rows": [
+    {
+     "id": "RP.9.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hearing which words begin alike is play with sounds."
+  },
+  "K:label-first-sounds": {
+   "rows": [
+    {
+     "id": "RP.9.1.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Writing the first sound of a word beside its picture is early writing."
+  },
+  "K:category-odd-one-out": {
+   "rows": [
+    {
+     "id": "RP.9.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the one that does not belong and saying why sharpens a concept."
+  },
+  "K:opposites": {
+   "rows": [
+    {
+     "id": "RP.9.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Matching big and small, wet and dry gives words that belong together."
+  },
+  "K:two-meanings": {
+   "rows": [
+    {
+     "id": "RP.9.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding two meanings of one word plays with language and widens the vocabulary."
+  },
+  "K:act-out-verbs": {
+   "rows": [
+    {
+     "id": "RP.9.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Acting out tiptoe, march and stomp gives finer words for one movement."
+  },
+  "K:real-life-word-connections": {
+   "rows": [
+    {
+     "id": "RP.9.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding soft and noisy things around one ties the words to real life."
+  },
+  "K:story-sequencing": {
+   "rows": [
+    {
+     "id": "RP.9.1.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Putting story pictures in order shows that the child has understood what happens."
+  },
+  "K:story-who-where": {
+   "rows": [
+    {
+     "id": "RP.9.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Listening to a story and telling who it is about and where it happens is talk about a read-aloud."
+  },
+  "K:characters-in-a-play": {
+   "rows": [
+    {
+     "id": "RP.9.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A puppet play is a story told in another form, with characters who speak."
+  },
+  "K:retell-beginning-middle-end": {
+   "rows": [
+    {
+     "id": "RP.9.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children listen to a story and tell it again in order."
+  },
+  "K:problem-and-solution": {
+   "rows": [
+    {
+     "id": "RP.9.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Talking about the problem of a story and how it was solved follows the tension of a read-aloud."
+  },
+  "K:story-questions": {
+   "rows": [
+    {
+     "id": "RP.9.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Answering and asking questions about a story is conversation around a read-aloud."
+  },
+  "K:predict-and-find-clues": {
+   "rows": [
+    {
+     "id": "RP.9.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Guessing from the title and picture and then listening makes the read-aloud exciting."
+  },
+  "K:new-word-in-a-story": {
+   "rows": [
+    {
+     "id": "RP.9.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Asking what a new word means and finding its picture widens the vocabulary through a story."
+  },
+  "K:choose-a-book-and-read": {
+   "rows": [
+    {
+     "id": "RP.9.1.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Choosing a picture book and looking at it alone is a reading activity of the child's own."
+  },
+  "K:whole-body-listening": {
+   "rows": [
+    {
+     "id": "RP.9.1.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.3.6.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.1.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Listening with eyes, ears and quiet hands at story time is practised as a way to understand."
+  },
+  "K:listen-and-follow-directions": {
+   "rows": [
+    {
+     "id": "RP.9.1.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.3.6.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Listening and carrying out one, two or three steps shows understanding of spoken language."
+  },
+  "K:talk-rules": {
+   "rows": [
+    {
+     "id": "RP.3.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.3.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children agree on the rules of the talking circle and keep them: listen, wait, look at the speaker."
+  },
+  "K:voice-that-fits": {
+   "rows": [
+    {
+     "id": "RP.9.1.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.3.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Choosing a whisper or an outside voice explores the ways we communicate."
+  },
+  "K:keep-a-conversation-going": {
+   "rows": [
+    {
+     "id": "RP.3.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Asking, answering and asking again for three turns is dialogue."
+  },
+  "K:greet-ask-and-tell": {
+   "rows": [
+    {
+     "id": "RP.3.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Greeting, asking a name and inviting to play uses language to make a relation."
+  },
+  "K:follow-steps-in-order": {
+   "rows": [
+    {
+     "id": "RP.9.1.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.6.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Doing two or three spoken steps in order is understanding of language that the first school year builds on."
+  },
+  "K:ask-for-help": {
+   "rows": [
+    {
+     "id": "RP.3.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.1.6.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Choosing whom to ask and what to say is taking part through language."
+  },
+  "K:tell-an-experience": {
+   "rows": [
+    {
+     "id": "RP.9.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling the group about something one has done shares an experience."
+  },
+  "K:dictate-a-story": {
+   "rows": [
+    {
+     "id": "RP.9.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells, sees an adult write it down and hears it read back: from telling to writing."
+  },
+  "K:describe-and-say-more": {
+   "rows": [
+    {
+     "id": "RP.9.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Describing a thing and adding one more detail uses a varied vocabulary."
+  },
+  "K:my-new-words": {
+   "rows": [
+    {
+     "id": "RP.9.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Understanding new words from a read-aloud and using them in play widens the vocabulary."
+  },
+  "K:speak-clearly": {
+   "rows": [
+    {
+     "id": "RP.9.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.3.6.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "\"I feel … because …\" said so that others can hear expresses a feeling and a thought."
+  },
+  "K:pictures-and-words": {
+   "rows": [
+    {
+     "id": "RP.9.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Matching the parts of a story heard aloud to pictures shows understanding of the read-aloud."
+  },
+  "K:compare-two-stories": {
+   "rows": [
+    {
+     "id": "RP.9.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children hear two stories and talk about what happened in both."
+  },
+  "K:types-of-texts": {
+   "rows": [
+    {
+     "id": "RP.9.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling a storybook, a poem and a fact book apart meets different kinds of texts."
+  },
+  "K:fairy-tale-fable-rhyme": {
+   "rows": [
+    {
+     "id": "RP.9.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Hearing how a fairy tale, a fable and a nursery rhyme begin meets the variety of traditional tales."
+  },
+  "K:rhyme-and-beat-in-poems": {
+   "rows": [
+    {
+     "id": "RP.9.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Clapping the beat of a nursery rhyme and finding its rhymes is play with \"rim\" and \"regler\"."
+  },
+  "K:story-reminds-me-of": {
+   "rows": [
+    {
+     "id": "RP.9.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling what in one's own life a story reminds one of expresses an experience."
+  },
+  "K:naming-and-action-words": {
+   "rows": [
+    {
+     "id": "RP.9.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling naming words from action words is school grammar; it prepares a more exact use of words."
+  },
+  "K:place-words": {
+   "rows": [
+    {
+     "id": "RP.9.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Under, behind and between are words children need for language and for space."
+  },
+  "K:make-the-sentence-longer": {
+   "rows": [
+    {
+     "id": "RP.9.1.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Saying a whole sentence and adding where or when develops the child's language."
+  },
+  "K:sound-position": {
+   "rows": [
+    {
+     "id": "RP.9.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hearing where in a word a sound stands is play with sounds."
+  },
+  "K:bilingual-cards": {
+   "rows": [
+    {
+     "id": "RP.9.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One picture with the word in two languages lets every home language of the group be heard and widens the vocabulary."
+  },
+  "K:segment-phonemes": {
+   "rows": [
+    {
+     "id": "RP.9.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Splitting a word into its sounds, one box for each, is play with the sounds of words."
+  },
+  "K:word-picture-match": {
+   "rows": [
+    {
+     "id": "RP.9.1.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Matching a written word to its picture meets writing that means something."
+  },
+  "K:singular-plural": {
+   "rows": [
+    {
+     "id": "RP.9.1.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One and many are forms the child uses in its own speech."
+  },
+  "K:say-it-right": {
+   "rows": [
+    {
+     "id": "RP.9.1.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Saying the forms of words aloud develops the child's language competence."
+  },
+  "K:digraphs-k": {
+   "rows": [
+    {
+     "id": "RP.9.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Hearing one sound that is written with two letters builds on play with first sounds; the spelling belongs to school."
+  },
+  "K:picture-dictionary": {
+   "rows": [
+    {
+     "id": "RP.9.1.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding a word in a picture dictionary is a reading and writing activity with letters."
+  },
+  "K:read-picture-book": {
+   "rows": [
+    {
+     "id": "RP.9.1.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Reading along in a first book with a repeating sentence is a reading activity."
+  },
+  "K:fact-text-key-details": {
+   "rows": [
+    {
+     "id": "RP.9.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Listening to a short fact text and answering questions with a picture is talk around a read-aloud."
+  },
+  "K:new-word-in-a-fact-text": {
+   "rows": [
+    {
+     "id": "RP.9.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding what a new word in a fact text means widens the child's concepts."
+  },
+  "K:posters-persuade": {
+   "rows": [
+    {
+     "id": "RP.9.1.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.3.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling what a poster wants us to do meets a text with a purpose and begins critical thinking."
+  },
+  "K:pictures-and-text": {
+   "rows": [
+    {
+     "id": "RP.9.1.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling which picture belongs to a sentence shows understanding of what was read aloud."
+  },
+  "K:numbered-steps-how-to": {
+   "rows": [
+    {
+     "id": "RP.9.1.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Seeing why a how-to has numbered steps meets a different kind of text."
+  },
+  "K:opinion-favorite-why": {
+   "rows": [
+    {
+     "id": "RP.3.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Saying what one likes best and why expresses a point of view with a reason."
+  },
+  "K:fact-draw-label-write": {
+   "rows": [
+    {
+     "id": "RP.9.1.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Drawing a topic, labelling it and writing about it joins drawing and letters."
+  },
+  "K:class-research-plan": {
+   "rows": [
+    {
+     "id": "RP.3.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children choose a question, plan where to look and share what they found."
+  },
+  "K:small-moment-draw-write": {
+   "rows": [
+    {
+     "id": "RP.9.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children tell, draw and write one small moment and how they felt."
+  },
+  "K:what-to-share-online": {
+   "rows": [
+    {
+     "id": "RP.8.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Knowing what is fine to share and when to ask an adult is a first ethical understanding of digital media."
+  },
+  "K:share-and-celebrate": {
+   "rows": [
+    {
+     "id": "RP.9.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children show their own page and say what they like in a friend's and why."
+  },
+  "K:class-thank-you-note": {
+   "rows": [
+    {
+     "id": "RP.9.1.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The group writes a real thank-you note together and makes it better."
+  },
+  "K:word-sentence-tracing": {
+   "rows": [
+    {
+     "id": "RP.9.1.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Tracing whole words gives experience with writing."
+  },
+  "P:saint-martin-story": {
+   "rows": [
+    {
+     "id": "RP.9.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.1.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.1.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children hear and retell the legend of the man who shared his cloak, a story from the Christian tradition."
+  },
+  "P:carnival-word-cards": {
+   "rows": [
+    {
+     "id": "RP.9.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Naming the things of a feast on cards widens the vocabulary."
+  },
+  "1:phoneme-boxes": {
+   "rows": [
+    {
+     "id": "RP.9.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Splitting a word into sounds and putting sounds together is play with the sounds of words."
+  },
+  "1:retell-and-lesson": {
+   "rows": [
+    {
+     "id": "RP.9.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children retell a story and talk about what one can learn from it."
+  },
+  "1:feeling-and-sense-words": {
+   "rows": [
+    {
+     "id": "RP.9.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.6.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding the words for how a character feels gives more words for feelings."
+  },
+  "K:five-senses": {
+   "rows": [
+    {
+     "id": "RP.9.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Knowing which part of the body sees, hears, smells, tastes and feels is getting to know one's body."
+  },
+  "K:light-helps-us-see": {
+   "rows": [
+    {
+     "id": "RP.9.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Trying what one can see in bright, dim and no light explores a natural phenomenon."
+  },
+  "K:flashlight-shadows": {
+   "rows": [
+    {
+     "id": "RP.3.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Moving a toy towards a torch and watching its shadow grow is an experiment with light."
+  },
+  "K:safe-scientists": {
+   "rows": [
+    {
+     "id": "RP.9.4.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Knowing what is safe in an experiment prepares the child's own exploring."
+  },
+  "K:scientist-tools": {
+   "rows": [
+    {
+     "id": "RP.9.4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children use a hand lens, a balance and a measuring cup and tell what each tool is good for."
+  },
+  "K:human-body": {
+   "rows": [
+    {
+     "id": "RP.9.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Naming the parts of the body gives knowledge of the human body."
+  },
+  "K:fruit-vegetable": {
+   "rows": [
+    {
+     "id": "RP.9.2.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Which part of the plant we eat tells where the food on the plate comes from."
+  },
+  "K:harvest-festival": {
+   "rows": [
+    {
+     "id": "RP.9.2.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children learn where fruit, vegetables and grain grew and what the harvest feast gives thanks for."
+  },
+  "K:seasons": {
+   "rows": [
+    {
+     "id": "RP.9.4.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.4.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Following a tree and the clothes through the year gives knowledge of nature and its seasons."
+  },
+  "K:our-tree-through-the-year": {
+   "rows": [
+    {
+     "id": "RP.1.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The group goes out to the same tree in every season and draws what it shows."
+  },
+  "K:weather-temperature": {
+   "rows": [
+    {
+     "id": "RP.9.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Reading the week's weather and a thermometer observes a natural phenomenon."
+  },
+  "K:weather-ready": {
+   "rows": [
+    {
+     "id": "RP.9.4.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Choosing clothes for each weather is what the child needs to be outdoors all year."
+  },
+  "K:wind-watch": {
+   "rows": [
+    {
+     "id": "RP.9.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.3.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Watching a streamer day by day explores the wind."
+  },
+  "K:rain-gauge": {
+   "rows": [
+    {
+     "id": "RP.9.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Reading a rain gauge and comparing days explores rain and meets measuring."
+  },
+  "K:plant-needs": {
+   "rows": [
+    {
+     "id": "RP.9.4.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Knowing that plants need water and light is the start of looking after them."
+  },
+  "K:seed-journal": {
+   "rows": [
+    {
+     "id": "RP.3.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children watch a bean grow and record what changes: they learn from nature."
+  },
+  "K:kita-garden": {
+   "rows": [
+    {
+     "id": "RP.1.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children sow, water and look after a bed of their own."
+  },
+  "K:predict-and-observe": {
+   "rows": [
+    {
+     "id": "RP.3.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Saying what one thinks will happen, looking and telling what one found keeps curiosity at work."
+  },
+  "K:we-found-out": {
+   "rows": [
+    {
+     "id": "RP.3.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children look up the answer to their own question and tell the group."
+  },
+  "K:animal-groups-homes": {
+   "rows": [
+    {
+     "id": "RP.9.4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Pets, farm and wild animals and where they live is knowledge of animals."
+  },
+  "K:animal-food": {
+   "rows": [
+    {
+     "id": "RP.9.4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling what animals eat is knowledge of animal life."
+  },
+  "K:animal-home": {
+   "rows": [
+    {
+     "id": "RP.9.4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Building a home that gives an animal food, water and a hiding place uses knowledge of its life."
+  },
+  "K:animals-prepare-for-winter": {
+   "rows": [
+    {
+     "id": "RP.9.4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How squirrel, hedgehog and swallow get through the winter is animal life close to the child."
+  },
+  "K:caring-for-animals": {
+   "rows": [
+    {
+     "id": "RP.1.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children choose the gentle way with small animals and look after one."
+  },
+  "K:garden-minibeasts": {
+   "rows": [
+    {
+     "id": "RP.1.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children look at small animals through a magnifier and count their legs."
+  },
+  "K:what-a-model-shows": {
+   "rows": [
+    {
+     "id": "RP.9.4.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling a model from the real thing prepares the use of globes and toy models to find things out."
+  },
+  "K:animals-change-land": {
+   "rows": [
+    {
+     "id": "RP.9.4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Matching an anthill or a dam to its builder is knowledge of what animals do."
+  },
+  "K:living-nonliving": {
+   "rows": [
+    {
+     "id": "RP.9.4.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling living from non-living things is basic knowledge of nature."
+  },
+  "K:day-night": {
+   "rows": [
+    {
+     "id": "RP.9.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sun by day, moon and stars by night is a natural phenomenon children notice themselves."
+  },
+  "K:natural-made": {
+   "rows": [
+    {
+     "id": "RP.9.4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.4.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling natural things from things people made prepares looking at nature and at technology."
+  },
+  "K:good-for-tomorrow": {
+   "rows": [
+    {
+     "id": "RP.1.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children tell what helps the earth and what harms it: today's actions matter tomorrow."
+  },
+  "K:build-instruments": {
+   "rows": [
+    {
+     "id": "RP.9.4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.3.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.4.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children build a drum or a shaker from household things and hear what it can do."
+  },
+  "K:observe-rocks": {
+   "rows": [
+    {
+     "id": "RP.9.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Describing stones by size, shape and surface explores the variety of nature."
+  },
+  "K:uses-of-rocks-soil-water": {
+   "rows": [
+    {
+     "id": "RP.9.4.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Seeing what people use stone, soil and water for tells why nature matters to us."
+  },
+  "K:electricity-detectives": {
+   "rows": [
+    {
+     "id": "RP.9.4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.4.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children find what runs on a socket or a battery and how to save electricity."
+  },
+  "K:body-needs": {
+   "rows": [
+    {
+     "id": "RP.9.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Food, water and air are the needs of one's own body."
+  },
+  "K:push-pull": {
+   "rows": [
+    {
+     "id": "RP.9.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling a push from a pull explores forces."
+  },
+  "K:push-strength": {
+   "rows": [
+    {
+     "id": "RP.9.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Trying a gentle and a hard push shows how force works."
+  },
+  "K:change-direction": {
+   "rows": [
+    {
+     "id": "RP.9.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Bumping a ball off its way explores how things move."
+  },
+  "K:ramp-to-target": {
+   "rows": [
+    {
+     "id": "RP.9.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children build a ramp, test it and change it until it works."
+  },
+  "K:compare-ramps": {
+   "rows": [
+    {
+     "id": "RP.3.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Testing two ramps in the same way finds out why one works better."
+  },
+  "K:magnets-push-and-pull": {
+   "rows": [
+    {
+     "id": "RP.9.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children guess and test what a magnet pulls."
+  },
+  "K:good-science-listeners": {
+   "rows": [
+    {
+     "id": "RP.9.4.9",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.3.6.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Asking a friend \"How do you know?\" prepares talk about what one has discovered."
+  },
+  "K:autumn-finds-sort": {
+   "rows": [
+    {
+     "id": "RP.1.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children collect leaves and cones on a walk and sort the finds."
+  },
+  "K:boat-problem": {
+   "rows": [
+    {
+     "id": "RP.9.4.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.5.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Asking what a boat must do prepares building one that works."
+  },
+  "K:animal-babies": {
+   "rows": [
+    {
+     "id": "RP.9.4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Matching young animals and parents is knowledge of animals; a human life is not shown."
+  },
+  "K:what-things-are-for": {
+   "rows": [
+    {
+     "id": "RP.9.4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Knowing what scissors, a spade or a tap is for explores what tools can do and names them."
+  },
+  "K:snow-ice-melt": {
+   "rows": [
+    {
+     "id": "RP.3.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children guess where snow melts fastest, look after a while and find it is where it is warmest."
+  },
+  "K:build-towers-bridges": {
+   "rows": [
+    {
+     "id": "RP.9.4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children build a tower and a bridge and test what makes them stand."
+  },
+  "K:sink-float": {
+   "rows": [
+    {
+     "id": "RP.9.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Trying what floats and what sinks is an experiment with a physical law."
+  },
+  "K:boat-plan": {
+   "rows": [
+    {
+     "id": "RP.9.4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Drawing a plan for a boat is the first step of a construction."
+  },
+  "K:boat-test": {
+   "rows": [
+    {
+     "id": "RP.9.4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children build a boat, test it and choose a change."
+  },
+  "K:boat-compare": {
+   "rows": [
+    {
+     "id": "RP.9.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Counting how many coins each boat holds before it sinks compares two constructions."
+  },
+  "K:recycling": {
+   "rows": [
+    {
+     "id": "RP.9.4.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.5.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.1.5.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Putting each finished thing into the right bin is something children themselves do for nature."
+  },
+  "K:sun-warms": {
+   "rows": [
+    {
+     "id": "RP.9.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Feeling that the sunny side is warmer than the shade explores a natural phenomenon."
+  },
+  "K:make-shade": {
+   "rows": [
+    {
+     "id": "RP.9.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Building a shade that keeps an ice cube from melting is a construction that uses what the sun does."
+  },
+  "P:baking-steps": {
+   "rows": [
+    {
+     "id": "RP.9.2.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children put the steps of baking in order: from flour to something to eat."
+  },
+  "P:snow-tracks": {
+   "rows": [
+    {
+     "id": "RP.9.4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling hare, fox and bird from their tracks in the snow is knowledge of animals found outdoors."
+  },
+  "P:dressing-order": {
+   "rows": [
+    {
+     "id": "RP.9.4.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Putting on clothes in the right order for the cold is what a child needs to be out in winter."
+  },
+  "P:fire-brigade-kit": {
+   "rows": [
+    {
+     "id": "RP.9.7.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children meet the fire brigade as an occupation and an institution and know what 112 is for."
+  },
+  "P:caterpillar-to-butterfly": {
+   "rows": [
+    {
+     "id": "RP.9.4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The life cycle of the butterfly is knowledge of an animal; the human life cycle is not shown."
+  },
+  "P:be-seen": {
+   "rows": [
+    {
+     "id": "RP.9.7.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Knowing that a reflector and light clothes help drivers see one is moving about safely in the dark season."
+  },
+  "P:forest-bingo": {
+   "rows": [
+    {
+     "id": "RP.1.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children look for cone, moss and beetle on a day in the forest."
+  },
+  "K:birds-eye-view": {
+   "rows": [
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Seeing how a thing looks from above is \"visualisering\" and the first step to a map."
+  },
+  "K:treasure-map-for-a-friend": {
+   "rows": [
+    {
+     "id": "RP.9.5.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children draw a room as a map and test whether a friend finds the treasure by walking."
+  },
+  "K:places-on-the-school-map": {
+   "rows": [
+    {
+     "id": "RP.6.3.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.7.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding the library and the gym on a plan prepares getting to know a school from the inside."
+  },
+  "K:land-and-water": {
+   "rows": [
+    {
+     "id": "RP.9.7.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding land and sea on a globe makes the child acquainted with the world."
+  },
+  "K:what-is-this-place-like": {
+   "rows": [
+    {
+     "id": "RP.9.7.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children name mountains, islands, rivers and lakes and say what their own place is like: exploring landscapes."
+  },
+  "K:neighborhood-map": {
+   "rows": [
+    {
+     "id": "RP.9.7.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children read a map of a neighbourhood and find a way along its streets."
+  },
+  "K:town-and-country": {
+   "rows": [
+    {
+     "id": "RP.9.7.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling what belongs to the town and to the country and where one lives explores different landscapes."
+  },
+  "K:me-and-a-friend": {
+   "rows": [
+    {
+     "id": "RP.9.6.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children find what they share with a friend and what is different, and value both."
+  },
+  "K:family": {
+   "rows": [
+    {
+     "id": "RP.9.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.4.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The family words with a family tree; the variety of families and the course of a life are only touched."
+  },
+  "K:many-kinds-of-families": {
+   "rows": [
+    {
+     "id": "RP.1.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children see that families come in many kinds and every one is a family."
+  },
+  "K:family-traditions": {
+   "rows": [
+    {
+     "id": "RP.1.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children tell about the traditions of their own family and hear about those of others."
+  },
+  "K:special-places-of-faith": {
+   "rows": [
+    {
+     "id": "RP.9.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children learn where people pray (church, mosque, synagogue) and speak of every faith with respect."
+  },
+  "K:festivals-of-the-world": {
+   "rows": [
+    {
+     "id": "RP.9.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children match symbols to the feasts of different religions and tell about their own."
+  },
+  "K:songs-from-around-the-world": {
+   "rows": [
+    {
+     "id": "RP.9.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.3.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.6.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.7.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children sing a song from another country and make a song card for a song from home, in any language."
+  },
+  "K:food-from-around-the-world": {
+   "rows": [
+    {
+     "id": "RP.1.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children see that people eat with spoon, chopsticks or hands and that every way is right."
+  },
+  "K:long-ago-today": {
+   "rows": [
+    {
+     "id": "RP.9.7.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.7.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Comparing old and new things and asking at home prepares local history; no place of one's own is studied."
+  },
+  "K:class-rules": {
+   "rows": [
+    {
+     "id": "RP.3.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children tell how a rule helps everybody in the group."
+  },
+  "K:take-turns-share": {
+   "rows": [
+    {
+     "id": "RP.3.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.3.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Taking turns and sharing balances what I want and what the others need."
+  },
+  "K:fair-for-everyone": {
+   "rows": [
+    {
+     "id": "RP.3.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.7.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children judge which moment is fair and act out how to make the other one fair."
+  },
+  "K:solve-it-in-six-steps": {
+   "rows": [
+    {
+     "id": "RP.3.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children weigh ideas for a real problem of the group, choose one and check whether it worked."
+  },
+  "K:class-vote": {
+   "rows": [
+    {
+     "id": "RP.1.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.2.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.7.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.7.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Each child votes once, the votes are counted together and the group keeps to the result."
+  },
+  "K:children-conference": {
+   "rows": [
+    {
+     "id": "RP.1.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.2.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.3.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children take part in deciding something in their own day and keep to what was decided."
+  },
+  "K:big-questions": {
+   "rows": [
+    {
+     "id": "RP.9.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.3.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children wonder about friendship, fear and the wind, share a thought and listen to others."
+  },
+  "K:many-answers-to-big-questions": {
+   "rows": [
+    {
+     "id": "RP.9.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children hear how families of different faiths and none answer the same question and draw what they think."
+  },
+  "P:pictures-of-the-great": {
+   "rows": [
+    {
+     "id": "RP.9.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children draw what they think of when they look at the sky and what is precious to them, and tell about it."
+  },
+  "K:transport-flying": {
+   "rows": [
+    {
+     "id": "RP.9.7.8",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.4.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Sorting what drives, sails and flies prepares knowing how people and things get about."
+  },
+  "K:pretend-bakery": {
+   "rows": [
+    {
+     "id": "RP.9.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.9",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children take the roles of baker and shopper and talk to each other in play."
+  },
+  "K:community-helpers": {
+   "rows": [
+    {
+     "id": "RP.9.7.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children meet the people who work in their neighbourhood and the tools they use."
+  },
+  "K:helping-others": {
+   "rows": [
+    {
+     "id": "RP.1.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.1.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.6.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children see who needs help and help a younger child or an animal shelter."
+  },
+  "K:hot-cold-places": {
+   "rows": [
+    {
+     "id": "RP.9.7.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.7.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How people live in a hot and in a cold place makes the child acquainted with the world."
+  },
+  "K:goods-and-services": {
+   "rows": [
+    {
+     "id": "RP.9.7.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling who makes things and who does something for others gives knowledge of occupations."
+  },
+  "K:repair-not-throw-away": {
+   "rows": [
+    {
+     "id": "RP.1.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.4.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Mending a thing or making something new from it shows that what we do with things matters."
+  },
+  "K:school-helpers": {
+   "rows": [
+    {
+     "id": "RP.9.7.9",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.6.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Knowing the people who help in the house and what each one does prepares knowing the people at school."
+  },
+  "K:helpers-who-keep-rules": {
+   "rows": [
+    {
+     "id": "RP.9.7.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.3.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The bus driver, the police officer and the librarian and what they do are occupations of the neighbourhood."
+  },
+  "K:rights-of-every-child": {
+   "rows": [
+    {
+     "id": "RP.9.7.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.2.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.7.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children match pictures to the rights every child has: a first acquaintance with human rights."
+  },
+  "1:ask-someone-older": {
+   "rows": [
+    {
+     "id": "RP.9.7.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Asking an older person about childhood prepares local history; the child's own place is not asked about."
+  },
+  "1:jobs-earning-money": {
+   "rows": [
+    {
+     "id": "RP.9.7.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Matching workers to their work gives knowledge of occupations."
+  },
+  "K:road-safety": {
+   "rows": [
+    {
+     "id": "RP.9.7.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Stop, look, listen and cross in the right steps is moving about safely."
+  },
+  "K:school-way-practice": {
+   "rows": [
+    {
+     "id": "RP.6.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.6.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Practising the way to school before it starts gives a skill the oldest children need."
+  },
+  "K:safety-gear": {
+   "rows": [
+    {
+     "id": "RP.9.7.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Belt, car seat and helmet are what a child uses to travel safely."
+  },
+  "K:safe-places-to-play": {
+   "rows": [
+    {
+     "id": "RP.9.7.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling a safe place to play from an unsafe one near home is moving about safely."
+  },
+  "K:my-home-address": {
+   "rows": [
+    {
+     "id": "RP.9.7.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Knowing one's address prepares finding one's way and getting help in the neighbourhood."
+  },
+  "K:emergency-112": {
+   "rows": [
+    {
+     "id": "RP.9.7.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Knowing that 112 calls the fire brigade and the ambulance prepares knowing these institutions."
+  },
+  "K:hygiene-habits": {
+   "rows": [
+    {
+     "id": "RP.9.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Washing hands in order and using soap, comb and toothbrush are good habits for hygiene."
+  },
+  "K:tooth-brushing": {
+   "rows": [
+    {
+     "id": "RP.9.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Brushing morning and evening for a week builds the habit itself."
+  },
+  "K:bug-bites-and-head-lice": {
+   "rows": [
+    {
+     "id": "RP.9.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Not sharing combs and hats belongs to hygiene; the lesson is about lice and bites."
+  },
+  "K:sleep-play": {
+   "rows": [
+    {
+     "id": "RP.9.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children learn that the body needs sleep and active play."
+  },
+  "K:trusted-adults": {
+   "rows": [
+    {
+     "id": "RP.3.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding the grown-ups who can help prepares trust in others."
+  },
+  "K:germ-busters": {
+   "rows": [
+    {
+     "id": "RP.9.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Knowing when to wash one's hands is a good habit for hygiene."
+  },
+  "K:germs-spread-vaccines-help": {
+   "rows": [
+    {
+     "id": "RP.9.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Knowing how germs spread and which habit stops them explains why hygiene matters."
+  },
+  "K:what-makes-a-grown-up-trusted": {
+   "rows": [
+    {
+     "id": "RP.3.1.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.2.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Knowing that a safe grown-up never asks for a worrying secret prepares trust and one's own limits."
+  },
+  "K:i-can": {
+   "rows": [
+    {
+     "id": "RP.1.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.3.1.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.6.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Naming what one is good at and what one is learning gives belief in oneself."
+  },
+  "P:real-and-made-up-bodies": {
+   "rows": [
+    {
+     "id": "RP.9.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children see real bodies of many shapes and draw what they like about their own."
+  },
+  "K:calm-down": {
+   "rows": [
+    {
+     "id": "RP.1.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Breathing out slowly or counting to five is a way to handle a hard moment."
+  },
+  "K:kind-words": {
+   "rows": [
+    {
+     "id": "RP.9.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.1.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.6.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Kind words and kind hands keep a relation and are a value of the group."
+  },
+  "K:everyone-learns-their-way": {
+   "rows": [
+    {
+     "id": "RP.9.6.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.6.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children learn to wait for, include and never laugh at a child who learns in another way."
+  },
+  "K:making-a-new-friend": {
+   "rows": [
+    {
+     "id": "RP.9.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.3.5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children practise the words that make a new friend."
+  },
+  "K:space-bubble": {
+   "rows": [
+    {
+     "id": "RP.9.2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.3.5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Asking before touching and stopping at \"stop\" sets and respects limits."
+  },
+  "K:bullying-say-stop-help-tell": {
+   "rows": [
+    {
+     "id": "RP.3.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Saying \"Stop!\", not joining in and telling a grown-up is the ability to stand up against something."
+  },
+  "K:screen-feels-bad-get-help": {
+   "rows": [
+    {
+     "id": "RP.8.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Recognising when something on a screen is not right and showing it to an adult begins digital judgement."
+  },
+  "K:digital-tools-safely": {
+   "rows": [
+    {
+     "id": "RP.9.4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.8.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children name digital tools and what one can do with them, together with an adult."
+  },
+  "K:healthy-food": {
+   "rows": [
+    {
+     "id": "RP.9.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.6.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling everyday foods from sometimes foods is the start of knowing how food keeps us well."
+  },
+  "K:foods-that-help-me-grow": {
+   "rows": [
+    {
+     "id": "RP.9.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Naming the foods that help the body grow links food and health."
+  },
+  "K:water-and-just-right-portions": {
+   "rows": [
+    {
+     "id": "RP.9.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Drinking water and choosing a portion that is enough are good habits."
+  },
+  "K:shared-meal": {
+   "rows": [
+    {
+     "id": "RP.1.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children make a sandwich in steps and lay the table for a meal together."
+  },
+  "K:food-allergies-keep-friends-safe": {
+   "rows": [
+    {
+     "id": "RP.9.6.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.1.5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Eating safely with a friend who has an allergy is consideration for one another."
+  },
+  "1:habit-to-grow": {
+   "rows": [
+    {
+     "id": "RP.9.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children check the good habits they have and choose one to practise."
+  },
+  "1:say-no-go-tell": {
+   "rows": [
+    {
+     "id": "RP.9.2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Saying no, going away and telling an adult sets a limit for one's own body."
+  },
+  "K:turn-a-shape-into-a-picture": {
+   "rows": [
+    {
+     "id": "RP.9.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One circle becomes two different pictures: imagination at work."
+  },
+  "K:same-different-visual": {
+   "rows": [
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the twins and the one that differs is careful comparing."
+  },
+  "K:mazes": {
+   "rows": [
+    {
+     "id": "RP.9.5.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children look for the way, go back at a dead end and try another: a problem to solve with the hand under control."
+  },
+  "K:shadow-closure": {
+   "rows": [
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Recognising a thing by its shadow or by a part is \"visualisering\"."
+  },
+  "K:spot-the-difference": {
+   "rows": [
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Comparing two pictures detail by detail is \"sammenligning\"."
+  },
+  "K:what-is-missing": {
+   "rows": [
+    {
+     "id": "RP.9.5.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Remembering a row and telling what is gone prepares visualising what one does not see."
+  },
+  "K:matrix-logic": {
+   "rows": [
+    {
+     "id": "RP.9.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the piece that fits the gap means finding the rule of the rows."
+  },
+  "K:picture-signs-for-order": {
+   "rows": [
+    {
+     "id": "RP.9.1.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.1.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Reading picture signs and tidying each thing into its box works with symbols and sorting."
+  },
+  "K:grid-copy": {
+   "rows": [
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Copying a picture square by square is \"plassering\" and \"visualisering\"."
+  },
+  "K:put-materials-back": {
+   "rows": [
+    {
+     "id": "RP.1.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.3.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Putting each thing back where it lives is taking care of one's surroundings."
+  },
+  "K:feelings": {
+   "rows": [
+    {
+     "id": "RP.1.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children recognise feelings in faces and name how they feel themselves."
+  },
+  "K:plan-do-review": {
+   "rows": [
+    {
+     "id": "RP.9.7.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Choosing what to play, planning it and telling how it went is a say in one's own day."
+  },
+  "K:keep-trying": {
+   "rows": [
+    {
+     "id": "RP.1.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.6.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "\"Not yet\" and \"I can try another way\" are ways to meet something hard and trust oneself."
+  },
+  "K:feelings-and-what-helps": {
+   "rows": [
+    {
+     "id": "RP.1.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.1.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.2.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.6.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two children feel differently about one moment, and the child chooses what helps."
+  },
+  "K:solve-a-toy-problem": {
+   "rows": [
+    {
+     "id": "RP.3.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Two friends want one toy and find a fair way by talking."
+  },
+  "K:kita-group-rules": {
+   "rows": [
+    {
+     "id": "RP.3.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children tell the rules of their day and agree on a new one together."
+  }
+ }
+}

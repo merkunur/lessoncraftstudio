@@ -1,0 +1,4564 @@
+{
+ "$comment": "Dutch C1 (2026-12-21): the teaching points of the English and German preschool (P) and kindergarten (K) units → SLO's aanbodsdoelen for the young child (frameworks slo-jonge-kind, -arts, -pe) that they teach or prepare, each with a one-line why. Read by scripts/curricula/build-nl.js. Rules: a point `teaches` a goal only when its worksheets and their routine do what the goal says; a goal that lists several phenomena (light, sound, warmth, force, electricity) is taught by a point that explores one of them; a point is tied to a goal of the pre-fase (P) only when it stands in P units, to a goal of fase 1 (K) only when it stands in K units, so an open goal really is open for that age; decoding and spelling lines belong to groep 3 and are at most prepared; points about U.S. money, flags and persons have no row. Goals nothing teaches stay unmapped: they are the work list of the Dutch adapters.",
+ "points": {
+  "K:rhyme": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.7.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.7.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.7.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.7.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children hear which picture words rhyme and pair them: gaining experience with rhyme, recognising rhyme words, a word-and-sound game."
+  },
+  "K:how-many-words": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.9.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.TAAL.7.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Clapping once per spoken word shows that a sentence is made of words, part of discovering the structure of language."
+  },
+  "K:count-syllables": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.7.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.7.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.TAAL.7.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Clapping the parts of a word is a word-and-sound game; it makes a child listen to the word itself, before single sounds."
+  },
+  "K:syllable-blend-take-away-swap": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.7.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.7.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.1.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.TAAL.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Putting spoken parts together, leaving one out or swapping it is a sound game and readies the ear for building new words."
+  },
+  "K:onset-rime-blend": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.7.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.7.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.7.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Joining a first sound and the rest of a word is playing with sounds and hearing the sounds inside a word."
+  },
+  "K:beginning-sounds": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.7.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.7.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.7.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.7.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hearing the first sound and linking it to its letter is the discovery that letters and sounds belong together."
+  },
+  "K:sound-position": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.7.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Saying whether a sound stands at the start, in the middle or at the end is working with the phonemes of a spoken word."
+  },
+  "K:segment-phonemes": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.7.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.7.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One box per sound splits a word into phonemes, and writing the letter in the box links sound and letter."
+  },
+  "1:phoneme-boxes": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.7.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sound boxes make the child pull a word apart into sounds and join them again."
+  },
+  "K:cvc-build": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.7.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.7.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Laying a short word from letters shows that each letter stands for a sound."
+  },
+  "K:position-words": {
+   "rows": [
+    {
+     "id": "JK.P.REK.12.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.12.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.REK.15.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.15.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The pages use on, under, beside, in front of and behind to say where a thing is, the spatial terms both cards name."
+  },
+  "K:scene-search": {
+   "rows": [
+    {
+     "id": "JK.K.REK.17.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding the same picture or shape in a scene trains the looking that telling shapes apart asks for."
+  },
+  "K:compare-size-extremes": {
+   "rows": [
+    {
+     "id": "JK.P.REK.7.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.7.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.7.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.8.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.8.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.8.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Comparing a row and choosing the biggest, tallest or longest uses exactly the size words and opposites of the cards."
+  },
+  "K:order-by-size": {
+   "rows": [
+    {
+     "id": "JK.K.REK.8.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Putting three to five pictures from short to tall is ordering by length."
+  },
+  "K:measurable-attributes": {
+   "rows": [
+    {
+     "id": "JK.K.REK.8.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.REK.10.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.REK.12.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Naming what can be measured of a thing (length, content, weight) comes before the measuring itself."
+  },
+  "K:patterns": {
+   "rows": [
+    {
+     "id": "JK.P.REK.13.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.REK.16.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Continuing a repeating row is the pattern work of the fase 1 card; for peuters it leads up to designing a pattern."
+  },
+  "K:one-to-one": {
+   "rows": [
+    {
+     "id": "JK.K.REK.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Giving each thing one partner is the rule that counting a set rests on."
+  },
+  "K:numeral-formation": {
+   "rows": [
+    {
+     "id": "JK.P.REK.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children recognise, name, trace and write the numerals."
+  },
+  "K:count-how-many": {
+   "rows": [
+    {
+     "id": "JK.P.REK.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting a set and linking it to its number word and numeral is the resultative counting of the cards."
+  },
+  "K:count-out-n": {
+   "rows": [
+    {
+     "id": "JK.K.REK.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.2.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Making a set of a given number counts resultatively and represents the amount."
+  },
+  "K:conservation": {
+   "rows": [
+    {
+     "id": "JK.P.REK.2.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.REK.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Seeing that a number stays the same when the things are moved is one of the rules of counting."
+  },
+  "K:colour-by-number": {
+   "rows": [
+    {
+     "id": "JK.K.REK.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding each numeral of the key practises recognising numerals inside a colouring task."
+  },
+  "K:subitize": {
+   "rows": [
+    {
+     "id": "JK.P.REK.2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.2.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Small groups and dice or frame images are named at a glance without counting."
+  },
+  "K:compare-groups": {
+   "rows": [
+    {
+     "id": "JK.P.REK.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.2.8",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.REK.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Two groups are compared and called more, fewer or the same, at a glance or by pairing."
+  },
+  "K:one-more-one-less": {
+   "rows": [
+    {
+     "id": "JK.P.REK.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.5.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.REK.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One is added or taken away and the new number named, on the counting row: the neighbour number."
+  },
+  "K:shape-naming": {
+   "rows": [
+    {
+     "id": "JK.P.REK.14.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.17.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circle, square, triangle and other shapes are named and told apart in every position."
+  },
+  "K:count-sides": {
+   "rows": [
+    {
+     "id": "JK.K.REK.17.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.17.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Shapes are studied by their sides and sorted by that property."
+  },
+  "2:flat-or-solid": {
+   "rows": [
+    {
+     "id": "JK.K.REK.17.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Flat and solid figures are sorted and the difference is named."
+  },
+  "2:solids-in-real-life": {
+   "rows": [
+    {
+     "id": "JK.K.REK.17.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding the everyday thing with the form of a cube, ball or can prepares the comparison of solids with flat shapes."
+  },
+  "K:faces-of-solids": {
+   "rows": [
+    {
+     "id": "JK.K.REK.17.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The flat shape that a side of a solid prints links the solid figure to its flat figure."
+  },
+  "K:compose-shapes": {
+   "rows": [
+    {
+     "id": "JK.K.REK.17.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.16.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Laying a figure from smaller shapes studies the shapes and leads up to building after an example."
+  },
+  "K:mirror-image": {
+   "rows": [
+    {
+     "id": "JK.K.REK.17.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Recognising a mirrored picture prepares the experiments with real mirrors that the card asks for."
+  },
+  "K:draw-shapes": {
+   "rows": [
+    {
+     "id": "JK.P.REK.14.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.13.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.REK.17.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.16.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Drawing a named shape on dots makes its sides and corners visible and leads to designing on paper."
+  },
+  "K:count-and-mark": {
+   "rows": [
+    {
+     "id": "JK.K.REK.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Numbering each thing once, the last number telling how many, is learning the rules of counting."
+  },
+  "K:count-forward-missing": {
+   "rows": [
+    {
+     "id": "JK.K.REK.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Filling the gaps of a number strip practises the fixed order of the numbers."
+  },
+  "K:dot-to-dot-sequence": {
+   "rows": [
+    {
+     "id": "JK.P.REK.1.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.REK.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Joining dots in counting order follows the fixed order of the number row."
+  },
+  "K:before-after-back": {
+   "rows": [
+    {
+     "id": "JK.P.REK.1.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.REK.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The number before, after or between and counting back use the words and neighbours of the counting row."
+  },
+  "K:count-on": {
+   "rows": [
+    {
+     "id": "JK.K.REK.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.2.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting on from a known group starts at a number other than one and shortens the count."
+  },
+  "K:ordinal-position": {
+   "rows": [
+    {
+     "id": "JK.K.REK.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "First to tenth are used to point out a place in a line, from either end."
+  },
+  "K:classify-count-kinds": {
+   "rows": [
+    {
+     "id": "JK.K.REK.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.17.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Things in a scene are sorted by kind and each kind is counted."
+  },
+  "K:tally-marks": {
+   "rows": [
+    {
+     "id": "JK.K.REK.2.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Tally marks represent an amount and group it by five."
+  },
+  "K:make-a-picture-graph": {
+   "rows": [
+    {
+     "id": "JK.P.REK.15.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.18.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.18.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.18.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The class makes a picture graph from counted pictures and reads which row has the most."
+  },
+  "K:estimate": {
+   "rows": [
+    {
+     "id": "JK.K.REK.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child estimates an amount first and then checks by counting."
+  },
+  "K:heavy-light": {
+   "rows": [
+    {
+     "id": "JK.P.REK.9.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.9.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.12.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.12.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.12.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Things are compared by weight with the words heavy, light, heavier and lighter."
+  },
+  "K:days-of-week": {
+   "rows": [
+    {
+     "id": "JK.K.REK.13.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.20.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.13.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The days of the week are named and put in order."
+  },
+  "K:combine-groups": {
+   "rows": [
+    {
+     "id": "JK.K.REK.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Two groups are put together and counted, with the words together and altogether."
+  },
+  "K:take-away": {
+   "rows": [
+    {
+     "id": "JK.P.REK.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Things are crossed out or taken away and the rest is counted."
+  },
+  "1:word-problems": {
+   "rows": [
+    {
+     "id": "JK.K.REK.5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Picture stories of adding and taking away are solved in a meaningful situation."
+  },
+  "K:explain-how-i-solved": {
+   "rows": [
+    {
+     "id": "JK.K.REK.5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child solves a small number story and tells how, the reasoning the card names."
+  },
+  "K:number-bonds-k": {
+   "rows": [
+    {
+     "id": "JK.P.REK.5.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.REK.2.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A small amount is split into two parts and put together again."
+  },
+  "1:make-10": {
+   "rows": [
+    {
+     "id": "JK.K.REK.2.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the part that is missing to ten is splitting and joining a small amount."
+  },
+  "K:number-bonds-20": {
+   "rows": [
+    {
+     "id": "JK.K.REK.2.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Splitting numbers to twenty carries the splitting of small amounts further, mostly with numerals."
+  },
+  "K:odd-even-pairing": {
+   "rows": [
+    {
+     "id": "JK.K.REK.6.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Pairing up and seeing whether one is left over prepares the words for sharing fairly."
+  },
+  "K:teen-numbers": {
+   "rows": [
+    {
+     "id": "JK.K.REK.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Eleven to twenty are seen as a full ten and some more, an amount organised by structure."
+  },
+  "K:compare-numbers-to-20": {
+   "rows": [
+    {
+     "id": "JK.K.REK.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Two written numbers are compared with the words greater, smaller and equal."
+  },
+  "1:hundreds-chart": {
+   "rows": [
+    {
+     "id": "JK.K.REK.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The chart shows the fixed order of the numbers, far beyond the twenty of this card."
+  },
+  "1:skip-counting": {
+   "rows": [
+    {
+     "id": "JK.K.REK.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting by twos, fives and tens is named in the card word for word."
+  },
+  "K:pre-writing-strokes": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.8.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.TAAL.10.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Lines, waves and loops train the hand for the first letter-like forms and letters."
+  },
+  "K:letter-identification": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.10.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.7.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding and naming a letter among look-alikes is playing with letter signs."
+  },
+  "K:letter-case": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.10.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Matching the two forms of a letter supports naming letters."
+  },
+  "K:letter-formation": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.10.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children name and write the letters."
+  },
+  "K:alphabet-order": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.10.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The letter row makes children name letters, though its order is no aim of the card."
+  },
+  "K:word-sentence-tracing": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.8.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.10.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.10.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Whole words, and later short sentences, are traced and copied."
+  },
+  "K:all-about-me-personal": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.2.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child draws itself and tells what it likes and can do."
+  },
+  "K:book-parts": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.8.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Knowing cover, title and maker of a book supports knowing what reading is for."
+  },
+  "K:left-to-right": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.8.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.TAAL.9.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Following the direction of print is needed before the meaning of written language can be found."
+  },
+  "K:letter-or-word": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.7.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling a word from a letter discovers how written language is built."
+  },
+  "K:spoken-written-words": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.8.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.TAAL.9.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.7.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Each spoken word is matched to one written word, which sets spoken and written language side by side."
+  },
+  "K:spaces-between-words": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.7.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Seeing the spaces and counting the words shows that a sentence consists of words."
+  },
+  "K:books-screens-sounds": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.2.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.4.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling a book, a recording and a film apart prepares listening to digital stories and talking about media."
+  },
+  "K:word-picture-match": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.9.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Joining a word to its picture widens the store of words a child understands."
+  },
+  "K:sight-words-reading": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.6.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Reading a few known words alone gives the first pleasure of reading by oneself."
+  },
+  "K:spell-first-words": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.10.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Writing a word from memory goes toward writing separate words by oneself."
+  },
+  "K:picture-dictionary": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.9.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds out what a written word means with the help of its picture."
+  },
+  "K:read-picture-book": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.5.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.TAAL.6.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A first picture book is leafed through and read from its pictures, later by the child itself."
+  },
+  "K:singular-plural": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Making the word for more than one is forming words."
+  },
+  "K:articles": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing the right article improves the child's own language use."
+  },
+  "K:short-a-i": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.7.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Linking short vowels to their letters builds on the letter-sound link; reading the words belongs to groep 3."
+  },
+  "K:short-o-u-e": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.7.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Linking short vowels to their letters builds on the letter-sound link; reading the words belongs to groep 3."
+  },
+  "K:change-one-sound": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.7.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Changing one sound of a spoken word to make another word is playing with phonemes."
+  },
+  "K:words-one-letter-apart": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.7.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two words that differ in one letter show that a letter stands for a sound; reading them belongs to groep 3."
+  },
+  "K:digraphs-k": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.7.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Hearing a sound that two letters write goes one step beyond the first letter-sound links."
+  },
+  "K:read-decodable-text": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.6.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Reading a first small book oneself gives pleasure in reading; the decoding itself belongs to groep 3."
+  },
+  "K:category-sort": {
+   "rows": [
+    {
+     "id": "JK.P.REK.14.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.1.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.REK.17.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Pictures are sorted by a shared property and the groups are named."
+  },
+  "K:category-odd-one-out": {
+   "rows": [
+    {
+     "id": "JK.K.REK.17.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.TAAL.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding what does not belong uses one property of a group and its name."
+  },
+  "K:opposites": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Pairs such as big and small or full and empty teach new words through their contrast."
+  },
+  "K:two-meanings": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One word with two meanings widens meaning and makes children think about language."
+  },
+  "K:story-sequencing": {
+   "rows": [
+    {
+     "id": "JK.P.REK.10.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.20.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.3.8",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.REK.13.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.8.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Story pictures are put in order and the events are told in that order."
+  },
+  "K:act-out-verbs": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Acting out verbs of nearly the same meaning teaches finer words by movement and gesture."
+  },
+  "K:real-life-word-connections": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A word is tried on things in the classroom, so that it is used in a new situation."
+  },
+  "K:describe-and-say-more": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.2.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.TAAL.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A known person, place or thing is described in words or simple sentences with one more detail."
+  },
+  "K:story-who-where": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.2.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.8.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells who the story is about, where it happens and what happens."
+  },
+  "K:characters-in-a-play": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.2.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children listen to a short puppet play and name its characters."
+  },
+  "K:retell-beginning-middle-end": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.8.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.2.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A story heard aloud is told again in order: beginning, middle and end."
+  },
+  "K:problem-and-solution": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.2.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.8.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Naming the problem and how it was solved sums up what matters in the story."
+  },
+  "1:retell-and-lesson": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.8.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.2.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A story is told again and its lesson is named."
+  },
+  "K:story-questions": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.4.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.2.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.8.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Who, where, what and how questions about a story are answered, and the child asks one itself."
+  },
+  "K:predict-and-find-clues": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.3.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.TAAL.2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.8.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Cover and pictures are used to guess the story and clues in it to check the guess."
+  },
+  "K:fix-up-tools": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.2.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child learns what to do when it does not follow a story: listen again, look, ask."
+  },
+  "K:pictures-and-words": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Each part of a story heard aloud is matched to its picture, which shows that it was understood."
+  },
+  "1:feeling-and-sense-words": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.6.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Words for what a character feels are found in a story, with the feelings they stand for."
+  },
+  "K:compare-two-stories": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Two stories heard aloud are compared by what happens in them, which asks for understanding both."
+  },
+  "K:talk-rules": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.6.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.TAAL.4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.5.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The group agrees on talking rules such as waiting for a turn and looking at the speaker, and keeps them."
+  },
+  "K:keep-a-conversation-going": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.4.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Partners ask, answer and ask again and stay with the subject for three turns."
+  },
+  "K:greet-ask-and-tell": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.6.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Greeting, saying one's name, inviting to play and asking politely make contact with another child."
+  },
+  "K:follow-steps-in-order": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Two or three spoken directions are carried out in order."
+  },
+  "K:new-word-in-a-story": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.8.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.2.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child asks what a new word means and finds it with the pictures and the story."
+  },
+  "K:author-illustrator-story": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.8.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Knowing that somebody wrote and drew a book supports knowing what books are for."
+  },
+  "K:why-read-why-write": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.8.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.9.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The lesson is about why people read and why somebody writes."
+  },
+  "K:choose-a-book-and-read": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.6.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children choose a book themselves and look at or read it alone, longer each week."
+  },
+  "K:types-of-texts": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.8.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.8.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.8.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.TAAL.8.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Storybook, poem and fact book are met side by side and told apart by what they contain."
+  },
+  "K:fairy-tale-fable-rhyme": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.8.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.8.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Fairy tale, fable and nursery rhyme are met and recognised from their beginnings."
+  },
+  "K:rhyme-and-beat-in-poems": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.8.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.7.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The beat of a verse is clapped and its rhyme words are found."
+  },
+  "K:story-reminds-me-of": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.6.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child ties a story to its own life, relating it to its own experience."
+  },
+  "K:naming-and-action-words": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling naming words from action words is a first way of talking about language."
+  },
+  "K:pronouns-i-me-my": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing I, me, my, he or him improves the child's own language use."
+  },
+  "K:place-words": {
+   "rows": [
+    {
+     "id": "JK.K.REK.15.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says where a thing stands compared with another thing."
+  },
+  "K:period-or-question-mark": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Hearing a telling and an asking sentence draws attention to the tune of a question."
+  },
+  "K:make-the-sentence-longer": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A whole sentence is said about a picture and made longer with where or when."
+  },
+  "K:word-parts-s-un-less": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A part added to a word makes a new word with another meaning."
+  },
+  "K:ask-for-help": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.4.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child learns whom to ask, what to ask and to take the help."
+  },
+  "K:fact-text-key-details": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.3.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.TAAL.8.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children listen to a short fact text with pictures and answer questions about it."
+  },
+  "K:fact-text-main-topic": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.2.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.8.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child names what a whole fact text is about."
+  },
+  "K:pictures-and-text": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.8.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The pictures of a fact text are tied to what the text says."
+  },
+  "K:first-then": {
+   "rows": [
+    {
+     "id": "JK.K.REK.13.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.TAAL.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling what comes first and next in a change prepares time order and its linking words."
+  },
+  "K:numbered-steps-how-to": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.8.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A how-to with numbered steps is met and its purpose is told."
+  },
+  "K:two-texts-one-topic": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.8.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Two short fact texts about one subject are listened to and compared."
+  },
+  "K:new-word-in-a-fact-text": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.8.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The meaning of a new word is found with the picture and the text."
+  },
+  "K:author-illustrator-fact-book": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.8.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Knowing who made a fact book supports knowing what such books are for."
+  },
+  "K:authors-reasons": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.8.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding a writer's reason prepares meeting texts that want to convince."
+  },
+  "K:posters-persuade": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.8.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A poster is a persuading text: the child tells what it wants and why."
+  },
+  "K:find-the-answer": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.8.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Getting an answer from a card shows that one can read to find something out."
+  },
+  "K:class-research-plan": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.8.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The class settles on a question, what it wants to know and where to look."
+  },
+  "K:opinion-favorite-why": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.8.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.2.11",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.12.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what it likes best and gives its reason."
+  },
+  "K:fact-draw-label-write": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.10.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A drawing gets a label and a first short sentence of the child's own."
+  },
+  "K:small-moment-draw-write": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.10.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A lived moment is told in order, drawn and written with the child's own means."
+  },
+  "K:authors-chair-add-detail": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells the group about its own page and answers a question about it."
+  },
+  "K:speak-clearly": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says one idea audibly: I feel ... because ..."
+  },
+  "K:author-study": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.6.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Several books by one maker are read aloud and the children say what they think of them."
+  },
+  "K:five-senses": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.14.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.21.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.17.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.22.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Each experience is tied to the sense and the body part that notices it: I see, hear, feel, smell, taste."
+  },
+  "K:light-helps-us-see": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.21.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.22.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The children explore light and dark and what gives light."
+  },
+  "K:safe-scientists": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.22.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.4.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children learn that experiments can be dangerous and how to do them safely."
+  },
+  "K:human-body": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.16.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.17.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The parts of one's own body are pointed out and named."
+  },
+  "K:body-needs": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.18.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a body needs to live is named for people only; the card asks it of plants and animals as well."
+  },
+  "K:living-nonliving": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.18.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Knowing what lives comes before knowing what living things need."
+  },
+  "K:weather-temperature": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.11.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.11.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.11.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Weather is watched and named for a week, and warm and cold are compared."
+  },
+  "K:wind-watch": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.11.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.11.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The wind is watched with a streamer each day and talked about."
+  },
+  "K:rain-gauge": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.11.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.10.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The rain of several days is caught, read and compared."
+  },
+  "K:seasons": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.11.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.14.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.11.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.11.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.15.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.13.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.20.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The seasons are named in order with their weather, clothes and the tree that changes."
+  },
+  "K:weather-ready": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.11.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.11.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What one wears and does in each kind of weather shows its influence on people."
+  },
+  "K:animal-groups-homes": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.15.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.16.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Animals are named with where they live, among them the animals children know from home and farm."
+  },
+  "K:animal-food": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.14.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.16.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children learn that animals eat plants or other animals."
+  },
+  "K:animal-home": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.14.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.18.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.16.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A home is made that gives an animal food, water and a place, what it needs to live."
+  },
+  "K:animals-change-land": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.16.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Matching a hole or a nest to its animal adds to what children know of how animals live."
+  },
+  "K:push-pull": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.21.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.22.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children feel and tell what a push and a pull do: discovering force."
+  },
+  "K:push-strength": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.22.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A gentle and a hard push are compared by how far the ball rolls: discovering force."
+  },
+  "K:change-direction": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.22.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A bump changes the way a ball rolls: discovering force."
+  },
+  "K:ramp-to-target": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.24.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.23.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Building and changing a ramp prepares understanding of how movement is passed on."
+  },
+  "K:compare-ramps": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.24.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Testing two ramps the same way prepares understanding of movement principles."
+  },
+  "K:magnets-push-and-pull": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.22.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.23.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children test the pull of a magnet and find out which materials it attracts."
+  },
+  "K:good-science-listeners": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.4.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child looks at the speaker, waits and tells what a friend noticed: active listening."
+  },
+  "K:sink-float": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.23.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Testing what floats and sinks discovers a property of materials."
+  },
+  "K:boat-plan": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.23.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.24.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child draws its own design for a boat."
+  },
+  "K:boat-test": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.23.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.24.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The own design is built, tried and improved."
+  },
+  "K:boat-compare": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.23.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Comparing how much two boats carry gives experience of form and material."
+  },
+  "K:boat-problem": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.23.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child asks what a boat must do and which form makes that work: form and function."
+  },
+  "K:plant-needs": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.17.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.14.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.18.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A plant grows with water and light; children see what it needs."
+  },
+  "K:seed-journal": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.18.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The growth of a bean is watched and recorded from day to day."
+  },
+  "K:fruit-vegetable": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.13.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.13.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Fruits and vegetables are named with the part of the plant we eat: crops from the garden."
+  },
+  "K:animal-babies": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.17.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.18.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.18.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Young and parent are matched: a living thing comes from another of its own kind."
+  },
+  "K:day-night": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.11.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.10.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.11.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.13.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The sun belongs to the day sky, moon and stars to the night."
+  },
+  "K:sun-warms": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.21.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.22.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.11.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children feel that the sun side is warmer than the shade: discovering warmth."
+  },
+  "K:make-shade": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.22.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.11.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A self-made shade slows melting, a further look at warmth and at living with weather."
+  },
+  "K:natural-made": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.12.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.12.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling natural things from made ones prepares seeing what people do to their surroundings."
+  },
+  "K:observe-rocks": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.10.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.10.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Stones are looked at and described by size, form and feel."
+  },
+  "K:uses-of-rocks-soil-water": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.10.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.23.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What people use stone, soil and water for adds to knowing kinds of ground and materials."
+  },
+  "K:inventions-and-scientists": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children see how inventions change the daily life of people."
+  },
+  "K:recycling": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.12.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.12.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Waste goes into the right bin, a deed for the environment."
+  },
+  "K:feelings": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.11.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.10.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.12.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Glad, sad, angry and afraid are recognised in faces and in oneself and get their names."
+  },
+  "K:calm-down": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.8.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.8.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.8.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Breathing, counting or a break help the child get hold of a strong feeling."
+  },
+  "K:i-can": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.9.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child names what it is good at and what it is still learning."
+  },
+  "K:kind-words": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.6.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.4.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.5.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Kind and unkind acts are told apart and kind words are used."
+  },
+  "K:everyone-learns-their-way": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.4.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.5.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.2.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Differences between children are named and answered with respect, waiting and including."
+  },
+  "K:making-a-new-friend": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.4.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.11.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The steps of making a friend are told and played."
+  },
+  "K:space-bubble": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.8.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children ask before touching, say yes or no and accept a no."
+  },
+  "K:hygiene-habits": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.18.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.19.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.19.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hand washing and the tools for body care are learned step by step."
+  },
+  "K:germ-busters": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.19.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.19.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children learn when and how long to wash their hands."
+  },
+  "K:germs-spread-vaccines-help": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.19.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.19.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Habits that stop germs are linked to their reason, and the vaccination is named."
+  },
+  "K:bug-bites-and-head-lice": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.19.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children learn how to look after themselves with lice and bites."
+  },
+  "K:healthy-food": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.18.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.19.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Food for every day and for now and then belongs to habits of eating."
+  },
+  "K:foods-that-help-me-grow": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.19.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children explore which foods help the body grow."
+  },
+  "K:water-and-just-right-portions": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.19.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Drinking water and a fitting portion are habits of eating and drinking."
+  },
+  "K:sleep-play": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.18.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.19.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sleep and moving are looked at as care for one's own health."
+  },
+  "1:habit-to-grow": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.19.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child checks its healthy habits and chooses one to work on."
+  },
+  "K:trusted-adults": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.12.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child names adults who help and tells when to go to them."
+  },
+  "K:what-makes-a-grown-up-trusted": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.12.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The lesson says what makes a person one can trust."
+  },
+  "1:say-no-go-tell": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.12.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In an unsafe moment the child says no, goes away and tells: standing up for itself."
+  },
+  "K:road-safety": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.7.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.7.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Stop, look, listen and cross are practised for walking in the street."
+  },
+  "K:food-allergies-keep-friends-safe": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.10.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children take a friend with an allergy into account."
+  },
+  "K:safety-gear": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.7.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Belt, child seat and helmet belong to taking part in traffic safely."
+  },
+  "K:safe-places-to-play": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.7.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.6.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Safe and unsafe places are told apart and the dangers are named."
+  },
+  "K:my-home-address": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.14.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Knowing one's street and town prepares finding known points in the neighbourhood."
+  },
+  "K:keep-away-from-harmful-things": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.6.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children recognise things that harm and know to stay away and tell."
+  },
+  "K:sharp-and-dangerous-things": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children see the danger of tools and what to do with them."
+  },
+  "K:bullying-say-stop-help-tell": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.7.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.12.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Bullying is recognised and the child practises saying stop and getting help."
+  },
+  "K:screen-feels-bad-get-help": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.4.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children learn when a screen is not safe and what to do then."
+  },
+  "K:class-rules": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.6.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children tell what fits a rule of the group and why the rule helps."
+  },
+  "K:take-turns-share": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.6.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.4.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.8.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.5.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.5.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sharing and taking turns are recognised and practised."
+  },
+  "K:school-helpers": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.6.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The people who work at school and what each does are named."
+  },
+  "K:helpers-who-keep-rules": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children name who looks after the rules at school and in the street and what they do."
+  },
+  "K:birds-eye-view": {
+   "rows": [
+    {
+     "id": "JK.K.REK.15.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.14.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A thing seen from the side is matched to the view from above."
+  },
+  "K:places-on-the-school-map": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.14.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.15.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Places are found on a simple plan of the school."
+  },
+  "K:family": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.21.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Family members are placed on a simple family tree."
+  },
+  "K:many-kinds-of-families": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.2.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Families of different kinds are talked about as ways of living together."
+  },
+  "K:family-traditions": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.9.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.9.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.KO.14.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children tell and learn how families celebrate, each in its own way."
+  },
+  "K:long-ago-today": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.21.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.21.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Things from the past are compared with the things that do the same work now."
+  },
+  "1:ask-someone-older": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.21.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.21.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "An older person tells about childhood, and children compare then and now."
+  },
+  "K:community-helpers": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.6.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Occupations with their tools are named, among them police, fire brigade and doctor."
+  },
+  "K:wants-needs": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.8.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling what one needs from what one would like prepares sensible choices as a consumer."
+  },
+  "K:how-needs-and-wants-are-met": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.8.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.8.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.8.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Buying, growing, making and saving are seen as ways to get what one needs."
+  },
+  "K:choosing-one-thing": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.8.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.13.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.13.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child chooses one thing and tells what it gives up by that choice."
+  },
+  "K:goods-and-services": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.6.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.6.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.13.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What workers make or do prepares knowing jobs and where products come from."
+  },
+  "K:income-or-gift": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.8.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Knowing how money comes in prepares the role of money in society."
+  },
+  "1:jobs-earning-money": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.6.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.8.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Matching workers to paid work adds to knowing jobs and money."
+  },
+  "K:fair-for-everyone": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.5.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.2.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.6.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children tell what is fair and show how to make it fair."
+  },
+  "K:solve-it-in-six-steps": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.14.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.7.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.7.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A problem in the group is named, ideas are weighed and one is tried together."
+  },
+  "K:class-vote": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.14.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.13.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.4.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Each child makes one choice and the group counts the votes."
+  },
+  "K:land-and-water": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.10.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The globe shows land, seas and more water than land."
+  },
+  "K:what-is-this-place-like": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.10.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.12.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Mountains, rivers and seas and the look of a place are named."
+  },
+  "K:neighborhood-map": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.14.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.15.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.15.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A plan of a neighbourhood with a picture key is read and a path is found on it."
+  },
+  "K:transport-flying": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.13.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Vehicles are sorted by the way they travel: land, water or air."
+  },
+  "K:hot-cold-places": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.11.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.11.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children see how heat and cold change what people wear and do."
+  },
+  "K:voice-that-fits": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.9.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.4.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.3.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child notices how it speaks and chooses the voice that fits place and listener."
+  },
+  "K:plan-do-review": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.14.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.14.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.10.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child chooses a corner, says its choice and tells afterwards how it went."
+  },
+  "K:put-materials-back": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.10.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children put each thing back in its place and take care of the room."
+  },
+  "K:whole-body-listening": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.3.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.P.TAAL.3.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Looking, keeping still and listening are the bearing that listening to others needs."
+  },
+  "K:write-my-name": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.8.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.10.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child copies and writes its own name and knows it among other names."
+  },
+  "K:me-and-a-friend": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.16.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.4.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.11.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children find and tell what is the same and what is different between them and a friend."
+  },
+  "K:turn-a-shape-into-a-picture": {
+   "rows": [
+    {
+     "id": "JK.P.REK.13.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Making a picture out of a given line or shape prepares designing on paper."
+  },
+  "K:feelings-and-what-helps": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.8.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.11.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.13.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children see that two people feel differently and choose what helps with a big feeling."
+  },
+  "K:my-day": {
+   "rows": [
+    {
+     "id": "JK.P.REK.10.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.19.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.10.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Morning, afternoon, evening and night are named with what one does then."
+  },
+  "K:mazes": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.8.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.REK.15.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Drawing a way through a maze trains the pencil and the finding of a route."
+  },
+  "K:same-or-different-words": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.7.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.7.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hearing whether two words differ in a sound makes children aware of sounds in words."
+  },
+  "K:name-solid-shapes": {
+   "rows": [
+    {
+     "id": "JK.P.REK.14.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Naming ball, cube and can adds solid forms to the flat shapes the card names."
+  },
+  "K:keep-trying": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.15.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.15.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.10.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tries again, tries another way or says that it needs help."
+  },
+  "K:say-it-right": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Forms such as one and more, today and yesterday are formed aloud."
+  },
+  "K:class-thank-you-note": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.6.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.8.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The group makes a card for somebody and sees that drawing and writing carry a message."
+  },
+  "K:pretend-bakery": {
+   "rows": [
+    {
+     "id": "JK.P.REK.11.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.11.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.8.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.2.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.REK.14.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.8.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the class bakery children choose, buy, sell and pay."
+  },
+  "K:label-first-sounds": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.7.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.7.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The first sound of a picture word is heard and written with its letter."
+  },
+  "K:digital-tools-safely": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.3.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.4.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children name devices and what they do and learn how to use them safely."
+  },
+  "K:count-to-30": {
+   "rows": [
+    {
+     "id": "JK.P.REK.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The number words are said aloud in order together."
+  },
+  "K:listen-and-follow-directions": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Spoken directions of one to three steps are carried out."
+  },
+  "K:write-for-a-reason": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.6.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.8.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.8.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children scribble or write a card, a list or a sign and tell what it says."
+  },
+  "K:solve-a-toy-problem": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.7.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.6.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Two children want one toy and find a fair way together."
+  },
+  "K:two-words-make-one": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.7.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Two spoken words are joined into a new word."
+  },
+  "K:predict-and-observe": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.17.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.18.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A planted bean is watched and drawn while it grows."
+  },
+  "K:scientist-tools": {
+   "rows": [
+    {
+     "id": "JK.P.REK.9.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.REK.12.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Meeting the balance and other tools prepares weighing and measuring with them."
+  },
+  "K:share-and-celebrate": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.2.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.4.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells about its own page and says what it likes in another one."
+  },
+  "K:my-new-words": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "New words from the read-aloud are understood, then used in a sentence and in play."
+  },
+  "K:we-found-out": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.6.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.4.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "An answer is looked up in a book, on a tablet or with a person: different kinds of sources."
+  },
+  "K:push-the-sounds": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.7.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.7.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.7.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One counter per sound makes children hear the sounds of a word."
+  },
+  "K:which-holds-more": {
+   "rows": [
+    {
+     "id": "JK.P.REK.8.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.8.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.8.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children pour sand and water and tell which container holds more."
+  },
+  "K:grid-copy": {
+   "rows": [
+    {
+     "id": "JK.K.REK.16.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Copying a picture square by square prepares building after an example."
+  },
+  "K:matrix-logic": {
+   "rows": [
+    {
+     "id": "JK.K.REK.17.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A grid ordered by two properties asks the child to look at more than one feature."
+  },
+  "K:treasure-map-for-a-friend": {
+   "rows": [
+    {
+     "id": "JK.K.REK.15.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.14.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.15.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children read and draw a plan of the room so that a friend finds the treasure."
+  },
+  "K:measure-fair": {
+   "rows": [
+    {
+     "id": "JK.K.REK.8.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.8.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.8.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A length is laid out with equal blocks and children reason why gaps give a wrong number."
+  },
+  "1:measure-length-units": {
+   "rows": [
+    {
+     "id": "JK.K.REK.8.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.8.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Length is measured with blocks and three things are ordered by it."
+  },
+  "K:estimate-with-hands-and-feet": {
+   "rows": [
+    {
+     "id": "JK.K.REK.8.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.8.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hands and feet are used as measures and estimates are checked."
+  },
+  "K:numbers-around-us": {
+   "rows": [
+    {
+     "id": "JK.K.REK.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Numbers on clock, house, bus and price are found and their function is told."
+  },
+  "K:arrow-code-paths": {
+   "rows": [
+    {
+     "id": "JK.K.REK.15.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A route over a grid is followed and chosen with arrows."
+  },
+  "K:patterns-around-us": {
+   "rows": [
+    {
+     "id": "JK.K.REK.16.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Patterns on fences, tiles and necklaces are found, copied and continued."
+  },
+  "K:dice-tally-which-more-often": {
+   "rows": [
+    {
+     "id": "JK.K.REK.2.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.18.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Throws are recorded in tallies and read off, close to reading a first graph."
+  },
+  "K:bilingual-cards": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.9.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children meet the word of another language beside their own."
+  },
+  "K:listening-to-noises": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.7.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.22.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Everyday sounds are listened to closely and told apart: discovering sound, ready for speech sounds."
+  },
+  "K:long-and-short-words": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.7.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children think about the word itself: the longer word may name the smaller thing."
+  },
+  "K:tell-an-experience": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "An experience is told to the group in order, with and then."
+  },
+  "K:print-around-us": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.9.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.9.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.10.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Writing in the street and at home is found, its use is told and a list is written in the child's own way."
+  },
+  "K:my-favourite-media": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.4.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.TAAL.2.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Talking about books, films and games prepares looking at the influence of media on one's own life."
+  },
+  "K:dictate-a-story": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.9.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.9.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.10.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Spoken words are written down before the child's eyes and read back."
+  },
+  "K:kita-group-rules": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.6.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children tell the rules of the day and agree on a new one."
+  },
+  "K:picture-signs-for-order": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.9.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children tidy up by themselves with the picture signs on the boxes."
+  },
+  "K:autumn-finds-sort": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.16.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.17.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Leaves and fruits from a walk are named by their tree and sorted by a property."
+  },
+  "K:our-tree-through-the-year": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.15.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One tree is visited and drawn in every season."
+  },
+  "K:animals-prepare-for-winter": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.16.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children learn how animals from their own surroundings live through the winter."
+  },
+  "K:harvest-festival": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.13.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.P.OJW.9.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.13.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.13.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.9.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Harvest foods are sorted by where they grew and the feast around them is told."
+  },
+  "K:festivals-of-the-world": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.9.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.9.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Feasts from several cultures and faiths are met with their symbols."
+  },
+  "K:special-places-of-faith": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.9.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Church, mosque and synagogue are met with what people do there."
+  },
+  "K:many-answers-to-big-questions": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.11.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Families answer one big question differently, and children think about their own answer."
+  },
+  "K:songs-from-around-the-world": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.9.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.KO.6.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A song in another language lets children hear that people speak different languages."
+  },
+  "K:children-conference": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.5.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children speak and vote in a group talk where every opinion may be heard."
+  },
+  "K:helping-others": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.4.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.11.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children see who needs help and choose what helps."
+  },
+  "K:rights-of-every-child": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.4.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The right to be heard is one of the rights the pictures show."
+  },
+  "K:snow-ice-melt": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.22.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.11.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Snow melts fastest where it is warm: discovering temperature."
+  },
+  "K:flashlight-shadows": {
+   "rows": [
+    {
+     "id": "JK.P.REK.14.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.21.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.17.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.22.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children make shadows with a torch and a toy and see them grow and shrink."
+  },
+  "K:tooth-brushing": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.19.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The steps of brushing teeth are put in order and kept for a week."
+  },
+  "K:shared-meal": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.18.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Making a sandwich and setting the table prepares seeing how food is made ready, together."
+  },
+  "K:emergency-112": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.6.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children tell when to call 112 and what fire brigade and ambulance do."
+  },
+  "K:caring-for-animals": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.15.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children choose the gentle way with animals and look after one."
+  },
+  "K:kita-garden": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.18.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.15.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children sow, water and watch a plant grow."
+  },
+  "K:garden-minibeasts": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.15.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.16.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.16.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Small animals are watched and compared by their legs and form."
+  },
+  "K:good-for-tomorrow": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.12.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.12.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children tell what helps nature and what harms it."
+  },
+  "K:build-towers-bridges": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.24.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.16.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children build and test what makes a tower or bridge steady."
+  },
+  "K:plan-count-measure": {
+   "rows": [
+    {
+     "id": "JK.P.REK.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.8.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One cup for each child, the matching dot card and the longest chain use pairing and comparing in daily life."
+  },
+  "K:what-things-are-for": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.23.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Everyday things are matched to what they are for."
+  },
+  "K:build-instruments": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.23.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.KO.5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children make an instrument from household things and try how it sounds."
+  },
+  "K:electricity-detectives": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.22.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.22.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children look for what needs electricity and learn that it can be dangerous."
+  },
+  "K:repair-not-throw-away": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.24.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.12.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Broken things are mended with tape, thread or screws in place of being thrown away."
+  },
+  "K:what-to-share-online": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.4.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children tell what is safe to share on a screen and when to ask."
+  },
+  "K:measure-material-for-crafts": {
+   "rows": [
+    {
+     "id": "JK.K.REK.8.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.8.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Paper strips are used to measure chains and crowns."
+  },
+  "K:school-way-practice": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.7.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.7.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The way to school is practised and safe and unsafe crossings are talked about."
+  },
+  "K:town-and-country": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.12.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.6.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Town and country are compared by what one sees there and how one lives."
+  },
+  "P:real-and-made-up-bodies": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.16.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children see that real bodies differ and tell what they like about their own."
+  },
+  "K:big-questions": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children share a thought about a big question and listen to the thoughts of others."
+  },
+  "P:harvest-table-count": {
+   "rows": [
+    {
+     "id": "JK.P.REK.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Up to five things are counted and two baskets are compared with more and less."
+  },
+  "P:saint-martin-story": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.3.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.10.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.20.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.9.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Saint Martin story is heard and told again in order, with its feast."
+  },
+  "P:lantern-patterns": {
+   "rows": [
+    {
+     "id": "JK.P.REK.13.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children continue a row of lanterns and make up a pattern of their own."
+  },
+  "P:kitchen-lab": {
+   "rows": [
+    {
+     "id": "JK.P.REK.9.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.9.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.9.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.13.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Ingredients are counted from a picture recipe and weighed against each other on a balance."
+  },
+  "P:baking-steps": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.13.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.10.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The steps of baking are put in order: how our food is made."
+  },
+  "P:advent-wreath-count": {
+   "rows": [
+    {
+     "id": "JK.P.REK.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Candles are counted and each week one more burns."
+  },
+  "P:boot-pairs": {
+   "rows": [
+    {
+     "id": "JK.P.REK.14.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two boots are matched by colour, pattern and size, putting together what is alike."
+  },
+  "P:snow-tracks": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.15.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The form of a print tells the animal, a first look at the parts of animals."
+  },
+  "P:dressing-order": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.11.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.10.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Clothes are chosen for the cold and put on in the order that works."
+  },
+  "P:pictures-of-the-great": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.2.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells about a picture it has drawn itself."
+  },
+  "P:carnival-word-cards": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.9.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The things of the carnival are named on cards and told from things of other feasts."
+  },
+  "P:carnival-mask-mirror": {
+   "rows": [
+    {
+     "id": "JK.P.REK.14.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding the mirrored half of a mask prepares the play with real mirrors."
+  },
+  "K:food-from-around-the-world": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children see that people eat in different ways and that every way is good."
+  },
+  "P:fire-brigade-kit": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.6.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children tell what the fire brigade does and which tools it needs."
+  },
+  "P:easter-egg-patterns": {
+   "rows": [
+    {
+     "id": "JK.P.REK.13.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children continue the pattern of an egg and design one themselves."
+  },
+  "P:caterpillar-to-butterfly": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.17.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The butterfly begins as an egg; children lay its life in order."
+  },
+  "P:be-seen": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.7.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children learn how to be seen in the street in the dark."
+  },
+  "P:forest-bingo": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.14.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.14.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children look for and name many plants, animals and mushrooms in the wood."
+  }
+ }
+}

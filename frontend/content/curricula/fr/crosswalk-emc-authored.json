@@ -1,0 +1,759 @@
+{
+ "$comment": "French C1 (2026-12-21): the teaching points → the contents of the Programme d’enseignement moral et civique (CP, CE1, CE2; 2024) they teach or prepare, with a one-line why. Read by scripts/curricula/build-fr.js through maternelle-fr.js. Points about the symbols, the offices or the laws of another country teach nothing of the French Republic and are not mapped.",
+ "points": {
+  "K:feelings": {
+   "rows": [
+    {
+     "id": "EMC.CP.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Feelings are recognised in faces and named; where they come from is not asked."
+  },
+  "K:feelings-and-what-helps": {
+   "rows": [
+    {
+     "id": "EMC.CP.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EMC.CP.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "EMC.CE1.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two children feel differently about one moment, and why; then what helps is chosen: origin, signs and a fitting answer."
+  },
+  "K:calm-down": {
+   "rows": [
+    {
+     "id": "EMC.CP.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A way to calm down is chosen and help is asked for: a fitting answer to a need."
+  },
+  "3:big-feelings": {
+   "rows": [
+    {
+     "id": "EMC.CP.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EMC.CP.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A big feeling is named, calmed, and the child says what it feels and needs."
+  },
+  "2:thoughts-feelings-i-message": {
+   "rows": [
+    {
+     "id": "EMC.CP.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EMC.CP.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A thought changes a feeling, and what one feels and needs is said calmly: the origin of emotions and an answer to needs."
+  },
+  "1:big-feelings-and-stress": {
+   "rows": [
+    {
+     "id": "EMC.CP.1.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "EMC.CP.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Stopping, breathing and counting before acting is a fitting answer; of the signs, those of stress are named."
+  },
+  "K:i-can": {
+   "rows": [
+    {
+     "id": "EMC.CP.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EMC.CP.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Naming what one is good at and what one is learning builds confidence and esteem."
+  },
+  "K:keep-trying": {
+   "rows": [
+    {
+     "id": "EMC.CP.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EMC.CP.2.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "\"Not yet\" and another way instead of giving up: confidence, and no fear of getting it wrong."
+  },
+  "3:strengths-and-supports": {
+   "rows": [
+    {
+     "id": "EMC.CP.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EMC.CP.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells its strengths and who supports it."
+  },
+  "3:beauty-ideals": {
+   "rows": [
+    {
+     "id": "EMC.CP.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "After comparing a real and an edited photo the child says something it likes about itself."
+  },
+  "P:real-and-made-up-bodies": {
+   "rows": [
+    {
+     "id": "EMC.CP.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Real bodies are of many shapes, and the child draws what it likes about its own."
+  },
+  "K:class-rules": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What keeps a class rule and how the rule helps us is told: the rules of the school are made one's own."
+  },
+  "K:kita-group-rules": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Rules for the moments of the day are named and agreed on, in the years before school."
+  },
+  "1:rules-in-places": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Each rule is matched to its place with the reason for it."
+  },
+  "K:school-helpers": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The adults of the school and what each is there for."
+  },
+  "K:helpers-who-keep-rules": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The adults who see to the rules and what each does so that everyone is safe; most work outside the school."
+  },
+  "K:plan-do-review": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "EMC.CP.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child chooses what to do, does it and looks back on it: a choice and an initiative of its own."
+  },
+  "K:put-materials-back": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "EMC.CP.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Each thing goes back to its place in the classroom: care for what belongs to all."
+  },
+  "K:road-safety": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The light is read and the street crossed in the right steps."
+  },
+  "K:school-way-practice": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Safe and unsafe places to cross on the way to school, and the steps at the curb."
+  },
+  "K:safe-places-to-play": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A safe place to play is told from an unsafe one, and an adult is asked first."
+  },
+  "1:my-way-to-school-map": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A dangerous and a safe place are marked on the map of one's own way to school."
+  },
+  "1:road-signs": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Traffic signs and what they ask one to do."
+  },
+  "1:be-seen-in-the-dark": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What helps to be seen by a driver in the dark: one danger and the answer to it."
+  },
+  "1:safe-or-unsafe-stay-away": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Safe places are told from unsafe ones, and the child stays away and tells an adult."
+  },
+  "K:rights-of-every-child": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Pictures are matched to the rights of the Convention on the Rights of the Child."
+  },
+  "3:childrens-rights": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Examples are matched to the rights of the UN convention, and a right is told from a wish."
+  },
+  "1:my-body-belongs-to-me": {
+   "rows": [
+    {
+     "id": "EMC.CP.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EMC.CP.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "My body belongs to me, I may say no, and the private parts are private."
+  },
+  "K:space-bubble": {
+   "rows": [
+    {
+     "id": "EMC.CP.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EMC.CP.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Asking before touching, and stopping when someone says stop: each body is its owner's."
+  },
+  "3:boundaries": {
+   "rows": [
+    {
+     "id": "EMC.CP.3.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "EMC.CP.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Setting a boundary and respecting that of another child, in general and not about privacy."
+  },
+  "K:germ-busters": {
+   "rows": [
+    {
+     "id": "EMC.CP.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "When and how to wash one's hands."
+  },
+  "K:hygiene-habits": {
+   "rows": [
+    {
+     "id": "EMC.CP.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The steps of hand-washing and the right tool for each care of the body."
+  },
+  "K:tooth-brushing": {
+   "rows": [
+    {
+     "id": "EMC.CP.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Brushing one's teeth in the right steps, morning and evening."
+  },
+  "1:healthy-habits": {
+   "rows": [
+    {
+     "id": "EMC.CP.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Brushing teeth, stopping germs and a chart of the week's habits."
+  },
+  "2:reading-feelings-clues": {
+   "rows": [
+    {
+     "id": "EMC.CE1.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EMC.CE1.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What another person feels is read from face, body, words and voice, and a kind thing to do is chosen."
+  },
+  "K:everyone-learns-their-way": {
+   "rows": [
+    {
+     "id": "EMC.CE1.1.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "EMC.CE1.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A classmate who learns in another way is waited for, included and never laughed at."
+  },
+  "1:different-ways-to-learn": {
+   "rows": [
+    {
+     "id": "EMC.CE1.1.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "EMC.CE1.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Classmates who learn in different ways are treated with respect: a difference is no reason to laugh."
+  },
+  "3:support-and-acceptance": {
+   "rows": [
+    {
+     "id": "EMC.CE1.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "EMC.CE1.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Differences in looks, speech, learning and culture are accepted, and classmates are supported."
+  },
+  "2:equal-worth": {
+   "rows": [
+    {
+     "id": "EMC.CE1.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "EMC.CE1.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Every person has equal worth, and one acts when someone is treated badly: it leads to solidarity as a part of equality."
+  },
+  "K:many-kinds-of-families": {
+   "rows": [
+    {
+     "id": "EMC.CE1.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Families are of many kinds and every one is a family."
+  },
+  "K:bullying-say-stop-help-tell": {
+   "rows": [
+    {
+     "id": "EMC.CE1.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Bullying is told from an accident, with what the child who sees it can do."
+  },
+  "3:respond-to-bullying": {
+   "rows": [
+    {
+     "id": "EMC.CE1.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What to do against bullying, for oneself and for others; the differences behind it are not the subject."
+  },
+  "K:take-turns-share": {
+   "rows": [
+    {
+     "id": "EMC.CE1.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Taking turns, sharing and helping are told from acts that are not kind."
+  },
+  "K:helping-others": {
+   "rows": [
+    {
+     "id": "EMC.CE1.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EMC.CE1.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Who needs help and what helps is seen, and the class collects for others."
+  },
+  "1:make-friends-solve-conflicts": {
+   "rows": [
+    {
+     "id": "EMC.CE1.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sharing, taking turns, listening and settling a disagreement in a fair way."
+  },
+  "3:ask-and-offer-help": {
+   "rows": [
+    {
+     "id": "EMC.CE1.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Help is asked for and offered in words that work."
+  },
+  "2:service-to-community": {
+   "rows": [
+    {
+     "id": "EMC.CE1.1.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "EMC.CE2.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A collection or a clean-up is planned step by step: helping each other, and an action for everyone's good."
+  },
+  "2:respectful-words-kindness": {
+   "rows": [
+    {
+     "id": "EMC.CE1.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Please, thank you, excuse me and a calm voice: civility in words."
+  },
+  "K:talk-rules": {
+   "rows": [
+    {
+     "id": "EMC.CE1.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Listening, raising a hand and waiting for one's turn are the rules of exchange in a group."
+  },
+  "1:class-meeting": {
+   "rows": [
+    {
+     "id": "EMC.CE1.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A class meeting is held with talking rules, and what a classmate said is said back."
+  },
+  "3:active-listening": {
+   "rows": [
+    {
+     "id": "EMC.CE1.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Looking, nodding, asking and saying back show that one listens."
+  },
+  "K:voice-that-fits": {
+   "rows": [
+    {
+     "id": "EMC.CE1.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The voice and the greeting are fitted to the place and to the person."
+  },
+  "2:remove-accident-sources": {
+   "rows": [
+    {
+     "id": "EMC.CE1.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sources of accidents at school and at home are found and removed or told to an adult."
+  },
+  "2:fire-useful-dangerous": {
+   "rows": [
+    {
+     "id": "EMC.CE1.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Where fire helps and where it is dangerous, with the rules."
+  },
+  "3:anticipate-traffic-dangers": {
+   "rows": [
+    {
+     "id": "EMC.CE1.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What could happen next in a traffic situation is thought ahead."
+  },
+  "2:road-signs": {
+   "rows": [
+    {
+     "id": "EMC.CE1.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The sign that fits a situation tells what danger to expect."
+  },
+  "2:strangers-and-unsafe-situations": {
+   "rows": [
+    {
+     "id": "EMC.CE1.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A situation with a stranger is recognised as unsafe, with what to do."
+  },
+  "2:class-agreement": {
+   "rows": [
+    {
+     "id": "EMC.CE1.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EMC.CE2.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child writes the rule it thinks matters most and why, compares it and helps to write the agreement of the class."
+  },
+  "3:quick-or-careful-decision": {
+   "rows": [
+    {
+     "id": "EMC.CE1.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A quick choice is told from a decision that needs thinking."
+  },
+  "K:many-answers-to-big-questions": {
+   "rows": [
+    {
+     "id": "EMC.CE1.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Families of several faiths and of none answer one question, and the child draws what it thinks itself."
+  },
+  "2:religions-symbols-places": {
+   "rows": [
+    {
+     "id": "EMC.CE1.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Symbols and holy buildings of three religions: beliefs differ; freedom of conscience is not named."
+  },
+  "3:festivals-religions": {
+   "rows": [
+    {
+     "id": "EMC.CE1.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Customs are matched to the festivals of different religions and cultures."
+  },
+  "2:majority-decides-vote": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What the majority decided, and how the others can still be heard."
+  },
+  "3:deciding-together": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Reasons for and against are weighed until most can accept the decision."
+  },
+  "2:community-laws": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Each law is matched to the problem it prevents for everyone."
+  },
+  "3:sustainable-shopping": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "EMC.CE2.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What each buys has an effect on the environment of all."
+  },
+  "3:nonprofits-civic-groups": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Associations that serve the common good are told from businesses."
+  },
+  "3:who-helps-in-society": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Who helps in which situation, and that taxes pay for most of these services."
+  },
+  "2:government-services": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The public services of a town and who uses them."
+  },
+  "3:fire-brigade": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One institution for everyone's safety, with its tasks and its volunteers."
+  },
+  "3:taxes-services": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How taxes become services for all."
+  },
+  "3:see-a-question-differently": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Why people see a question of their town differently: interests beside the general one."
+  },
+  "3:mayor-and-council": {
+   "rows": [
+    {
+     "id": "EMC.CE2.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What the mayor and the council of a town do; the example is German, and the French mayor also represents the State."
+  },
+  "3:community-role-play": {
+   "rows": [
+    {
+     "id": "EMC.CE2.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A town council meeting is acted out: elected people decide for the town."
+  }
+ }
+}

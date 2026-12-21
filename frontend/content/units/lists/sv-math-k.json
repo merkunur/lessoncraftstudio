@@ -1,0 +1,285 @@
+{
+ "$comment": "Matematik, förskoleklass: five new units for the live year of six, and the plan order (2026-12-21). See docs/daily-teaching-system/year/YEAR-ADAPT.sv.math-k.md.",
+ "units": [
+  {
+   "id": "sv-f-ma-fler-farre-lika",
+   "slug": "fler-farre-och-lika-manga-forskoleklass",
+   "title": "Fler, färre och lika många",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Fler, färre, lika många: planering förskoleklass",
+   "metaDescription": "Antal i förskoleklass: barnen parar ihop och jämför grupper, ser att antalet är lika när sakerna flyttas och hittar en till och en färre. 4 lektioner.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:compare-groups",
+     "types": [
+      "K-641",
+      "K-010"
+     ],
+     "id": "para-ihop-och-jamfor",
+     "title": "Para ihop: fler, färre eller lika många?"
+    },
+    {
+     "point": "K:conservation",
+     "types": [
+      "K-445"
+     ],
+     "title": "Lika många, fast det ser annorlunda ut"
+    },
+    {
+     "point": "K:one-more-one-less",
+     "types": [
+      "K-443"
+     ],
+     "title": "En till och en färre"
+    },
+    {
+     "point": "K:compare-groups",
+     "types": [
+      "K-606"
+     ],
+     "id": "vilket-tal-ar-storst",
+     "title": "Vilket tal är störst?"
+    }
+   ]
+  },
+  {
+   "id": "sv-f-ma-monster-former",
+   "slug": "fler-monster-former-och-kroppar-forskoleklass",
+   "title": "Fler mönster, former och kroppar",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Mönster och former: lektionsplanering förskoleklass",
+   "metaDescription": "Mönster och geometri i förskoleklass: mönster med bilder och figurer, växande mönster, former och kroppar omkring oss och tangram. 5 lektioner med arbetsblad.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:patterns",
+     "types": [
+      "K-048",
+      "K-077"
+     ],
+     "id": "monster-med-bilder-och-figurer",
+     "title": "Mönster med bilder och figurer"
+    },
+    {
+     "point": "K:patterns",
+     "types": [
+      "K-053",
+      "K-049"
+     ],
+     "id": "vaxande-monster",
+     "title": "Mönster som växer"
+    },
+    {
+     "point": "K:scene-search",
+     "types": [
+      "K-371"
+     ],
+     "id": "former-omkring-oss",
+     "title": "Formjakt: former omkring oss"
+    },
+    {
+     "point": "K:compose-shapes",
+     "types": [
+      "K-353"
+     ],
+     "id": "tangram",
+     "title": "Tangram: lägg figurer av sju bitar"
+    },
+    {
+     "point": "2:solids-in-real-life",
+     "types": [
+      "K-644"
+     ],
+     "id": "kroppar-omkring-oss",
+     "title": "Geometriska kroppar omkring oss"
+    }
+   ]
+  },
+  {
+   "id": "sv-f-ma-talen-11-20",
+   "slug": "talen-11-20-och-att-rakna-vidare-forskoleklass",
+   "title": "Talen 11–20 och att räkna vidare",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Talen 11–20: lektionsplanering förskoleklass",
+   "metaDescription": "Talen 11–20 i förskoleklass: barnen räknar och skriver talen, ser dem som tio och några till, ritar i tiorutor och räknar vidare. 5 lektioner.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:count-how-many",
+     "types": [
+      "K-640"
+     ],
+     "id": "rakna-11-till-20",
+     "title": "Räkna upp till 20"
+    },
+    {
+     "point": "K:numeral-formation",
+     "types": [
+      "K-253"
+     ],
+     "id": "skriva-11-till-20",
+     "title": "Skriva talen 11 till 20"
+    },
+    {
+     "point": "K:teen-numbers",
+     "types": [
+      "K-627",
+      "K-634"
+     ],
+     "id": "tio-och-nagra-till",
+     "title": "Tio och några till"
+    },
+    {
+     "point": "K:teen-numbers",
+     "types": [
+      "K-448",
+      "K-637"
+     ],
+     "id": "tva-tiorutor",
+     "title": "Talet i två tiorutor"
+    },
+    {
+     "point": "K:count-on",
+     "types": [
+      "K-444"
+     ],
+     "title": "Räkna vidare från lådan"
+    }
+   ]
+  },
+  {
+   "id": "sv-f-ma-dela-upp-tal",
+   "slug": "dela-upp-tal-gomlekar-och-tiokompisar-forskoleklass",
+   "title": "Dela upp tal: gömlekar och tiokompisar",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Dela upp tal och tiokompisar: planering förskoleklass",
+   "metaDescription": "Taluppfattning i förskoleklass: barnen tar reda på hur många som gömmer sig, delar upp 6, 7 och 8, hittar tiokompisar och tar bort i tiorutan. 4 lektioner.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:number-bonds-k",
+     "types": [
+      "K-635"
+     ],
+     "id": "hur-manga-gommer-sig",
+     "title": "Hur många gömmer sig?"
+    },
+    {
+     "point": "K:number-bonds-k",
+     "types": [
+      "K-636",
+      "K-416"
+     ],
+     "id": "dela-upp-6-7-och-8",
+     "title": "Dela upp 6, 7 och 8"
+    },
+    {
+     "point": "K:number-bonds-k",
+     "types": [
+      "K-277",
+      "K-243"
+     ],
+     "id": "tiokompisar",
+     "title": "Tiokompisar"
+    },
+    {
+     "point": "K:take-away",
+     "types": [
+      "K-451"
+     ],
+     "title": "Ta bort i tiorutan"
+    }
+   ]
+  },
+  {
+   "id": "sv-f-ma-vardagsmatematik",
+   "slug": "vardagsmatematik-dagar-delar-och-rorelse-forskoleklass",
+   "title": "Vardagsmatematik: dagar, delar och rörelse",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Vardagsmatematik: lektionsplanering förskoleklass",
+   "metaDescription": "Matematik i vardagen för förskoleklass: en almanacka att måla, hel och halv, räkna med rörelse inne och ute och visa hur man löste ett problem. 4 lektioner.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:days-of-week",
+     "types": [
+      "K-613"
+     ],
+     "id": "mala-dagarna",
+     "title": "Måla dagarna: en månad i almanackan"
+    },
+    {
+     "point": "K:whole-and-half",
+     "needs": "sv-math-1",
+     "title": "Hel och halv: dela i två lika delar"
+    },
+    {
+     "point": "K:move-and-count",
+     "needs": "sv-math-2",
+     "title": "Rör dig och räkna: inne och ute"
+    },
+    {
+     "point": "K:explain-how-i-solved",
+     "types": [
+      "K-821"
+     ],
+     "title": "Visa och berätta hur du löste det"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "sv-f-ma-lage-storlek-monster",
+   "sv-f-ma-antal-0-10",
+   "sv-f-ma-fler-farre-lika",
+   "sv-f-ma-former",
+   "sv-f-ma-talraden-20",
+   "sv-f-ma-monster-former",
+   "sv-f-ma-sortera-dela-upp",
+   "sv-f-ma-talen-11-20",
+   "sv-f-ma-dela-upp-tal",
+   "sv-f-ma-lagga-till-ta-bort",
+   "sv-f-ma-vardagsmatematik"
+  ]
+ },
+ "crosswalk": [
+  {
+   "point": "2:solids-in-real-life",
+   "line": "F.3.3",
+   "rel": "teaches",
+   "why": "Barnen namnger klot, kub och andra kroppar och hittar dem i omgivningen: begrepp för form."
+  },
+  {
+   "point": "K:whole-and-half",
+   "line": "F.3.2",
+   "rel": "teaches",
+   "why": "Radens andra mening: del av helhet och del av antal."
+  },
+  {
+   "point": "K:move-and-count",
+   "line": "F.5.2",
+   "rel": "teaches",
+   "why": "Barnen gör rörelser inne och ute under olika årstider."
+  },
+  {
+   "point": "K:move-and-count",
+   "line": "F.3.2",
+   "rel": "teaches",
+   "why": "Tärningens prickar anger hur många gånger rörelsen görs."
+  },
+  {
+   "point": "K:explain-how-i-solved",
+   "line": "F.3.1",
+   "rel": "teaches",
+   "why": "Barnen visar och berättar hur de löste ett problem och ser att det finns flera sätt."
+  }
+ ],
+ "rulings": []
+}

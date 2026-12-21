@@ -1,0 +1,321 @@
+{
+ "$comment": "Problemlösning och logik (subject thinking), förskoleklass och årskurs 1-3: one unit per grade (2026-12-21). See docs/daily-teaching-system/year/YEAR-ADAPT.sv.thinking.md.",
+ "units": [
+  {
+   "id": "sv-f-tk-titta-och-klura",
+   "slug": "titta-noga-och-klura-forskoleklass",
+   "title": "Titta noga och klura",
+   "grade": "K",
+   "subject": "thinking",
+   "metaTitle": "Titta noga och klura: lektionsplanering förskoleklass",
+   "metaDescription": "Problemlösning i förskoleklass: lika och olika, finn felen, skuggor, labyrinter, rita av i rutnät och vad som passar i luckan. 6 lektioner med arbetsblad.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:same-different-visual",
+     "types": [
+      "K-039",
+      "K-058"
+     ],
+     "title": "Lika eller olika? Hitta paren"
+    },
+    {
+     "point": "K:spot-the-difference",
+     "types": [
+      "K-397",
+      "K-399"
+     ],
+     "title": "Finn felen: vad är annorlunda?"
+    },
+    {
+     "point": "K:shadow-closure",
+     "types": [
+      "K-057",
+      "K-069"
+     ],
+     "title": "Skuggor och bilder som gömmer sig"
+    },
+    {
+     "point": "K:mazes",
+     "types": [
+      "K-405",
+      "K-406"
+     ],
+     "title": "Hitta vägen genom labyrinten"
+    },
+    {
+     "point": "K:grid-copy",
+     "types": [
+      "K-286",
+      "K-298"
+     ],
+     "id": "forsta-rutnaten",
+     "title": "Rita av i rutnätet"
+    },
+    {
+     "point": "K:matrix-logic",
+     "types": [
+      "K-068"
+     ],
+     "title": "Vad passar i luckan?"
+    }
+   ]
+  },
+  {
+   "id": "sv-1-tk-sma-detektiver",
+   "slug": "sma-detektiver-titta-prova-och-forklara-ak-1",
+   "title": "Små detektiver: titta, prova och förklara",
+   "grade": "1",
+   "subject": "thinking",
+   "metaTitle": "Problemlösning åk 1: små detektiver – planering",
+   "metaDescription": "Problemlösning och logik i åk 1: finn fel, planera en väg, bildgåtor, bildsudoku och logikpussel där eleverna förklarar hur de tänker. 5 lektioner.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:find-the-differences",
+     "types": [
+      "G1-413",
+      "G1-415"
+     ],
+     "title": "Hur många fel hittar du?"
+    },
+    {
+     "point": "1:mazes",
+     "types": [
+      "G1-420",
+      "G1-423"
+     ],
+     "title": "Planera vägen: labyrint och trassliga snören"
+    },
+    {
+     "point": "1:picture-analogies",
+     "types": [
+      "G1-157"
+     ],
+     "title": "Bildgåtor: hur hör bilderna ihop?"
+    },
+    {
+     "point": "1:picture-sudoku",
+     "types": [
+      "G1-158"
+     ],
+     "title": "Bildsudoku: en av varje"
+    },
+    {
+     "point": "1:logic-picture-clues",
+     "types": [
+      "G1-349"
+     ],
+     "title": "Logikpussel: läs ledtråden och stryk"
+    }
+   ]
+  },
+  {
+   "id": "sv-2-tk-problemlosning",
+   "slug": "problemlosning-ledtradar-strategier-och-egna-fragor-ak-2",
+   "title": "Problemlösning: ledtrådar, strategier och egna frågor",
+   "grade": "2",
+   "subject": "thinking",
+   "metaTitle": "Problemlösning åk 2: lektionsplanering i matematik",
+   "metaDescription": "Problemlösning i åk 2: kortaste vägen, logikpussel, hitta alla sätt, gissa och pröva och hitta på egna räknehändelser med en fråga. 6 lektioner.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:find-differences",
+     "types": [
+      "G2-388",
+      "G2-389"
+     ],
+     "title": "Finn tio fel och berätta vad som skiljer"
+    },
+    {
+     "point": "1:mazes",
+     "types": [
+      "G1-422",
+      "G1-424"
+     ],
+     "id": "kortaste-vagen",
+     "title": "Kortaste vägen genom stan"
+    },
+    {
+     "point": "2:logic-grid",
+     "types": [
+      "G2-319",
+      "G2-345"
+     ],
+     "title": "Logikpussel: tre ledtrådar, ett svar"
+    },
+    {
+     "point": "2:find-all-combinations",
+     "types": [
+      "G2-943"
+     ],
+     "title": "Tröjor, byxor och glass: hitta alla sätt"
+    },
+    {
+     "point": "2:guess-and-check",
+     "needs": "sv-thinking-1",
+     "title": "Gissa, pröva och ändra"
+    },
+    {
+     "point": "2:ask-and-write-story-problems",
+     "types": [
+      "G2-961"
+     ],
+     "title": "Vilka frågor kan du räkna ut? Hitta på en egen"
+    }
+   ]
+  },
+  {
+   "id": "sv-3-tk-logik-problemlosning",
+   "slug": "logik-strategier-och-resonemang-ak-3",
+   "title": "Logik, strategier och resonemang",
+   "grade": "3",
+   "subject": "thinking",
+   "metaTitle": "Problemlösning åk 3: logik och strategier – planering",
+   "metaDescription": "Problemlösning i åk 3: sortera i två cirklar, logikpussel, sudoku, välja strategi, skriva egna problem, resonera och visa på fyra sätt. 7 lektioner.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:two-attribute-sort",
+     "types": [
+      "G3-353"
+     ],
+     "title": "Sortera i två cirklar"
+    },
+    {
+     "point": "3:logic-grids",
+     "types": [
+      "G3-378",
+      "G3-379"
+     ],
+     "title": "Logikpussel med sex ledtrådar"
+    },
+    {
+     "point": "3:latin-square-sudoku",
+     "types": [
+      "G3-348"
+     ],
+     "title": "Bildsudoku med sex bilder"
+    },
+    {
+     "point": "3:choose-a-strategy",
+     "needs": "sv-thinking-2",
+     "title": "Välj strategi: rita, pröva, gör en tabell eller börja bakifrån"
+    },
+    {
+     "point": "3:invent-word-problems",
+     "types": [
+      "G3-290"
+     ],
+     "title": "Skriv egna problem till en uträkning"
+    },
+    {
+     "point": "3:always-sometimes-never",
+     "needs": "sv-thinking-3",
+     "title": "Alltid, ibland eller aldrig?"
+    },
+    {
+     "point": "3:four-representations",
+     "needs": "sv-thinking-4",
+     "title": "Visa på fyra sätt: material, bild, ord och symboler"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "sv-1-tk-sma-detektiver"
+  ],
+  "2": [
+   "sv-2-tk-problemlosning"
+  ],
+  "3": [
+   "sv-3-tk-logik-problemlosning"
+  ],
+  "K": [
+   "sv-f-tk-titta-och-klura"
+  ]
+ },
+ "crosswalk": [
+  {
+   "point": "K:spot-the-difference",
+   "line": "F.3.1",
+   "rel": "prepares",
+   "why": "Att jämföra två bilder systematiskt tränar uthållighet men är inget matematiskt resonemang i sig."
+  },
+  {
+   "point": "K:mazes",
+   "line": "F.3.1",
+   "rel": "prepares",
+   "why": "Barnen provar en väg och ändrar sig; det förbereder problemlösning."
+  },
+  {
+   "point": "1:find-the-differences",
+   "line": "MA.1-3.6.1",
+   "rel": "prepares",
+   "why": "Systematisk jämförelse, en grund för problemlösning."
+  },
+  {
+   "point": "1:mazes",
+   "line": "MA.1-3.6.1",
+   "rel": "prepares",
+   "why": "Eleverna planerar en väg, prövar och ändrar."
+  },
+  {
+   "point": "1:picture-analogies",
+   "line": "MA.1-3.6.1",
+   "rel": "prepares",
+   "why": "Eleverna söker sambandet i ett par och för över det på nästa."
+  },
+  {
+   "point": "2:find-all-combinations",
+   "line": "MA.1-3.6.1",
+   "rel": "teaches",
+   "why": "Att pröva systematiskt och veta att man hittat alla sätt är en problemlösningsstrategi."
+  },
+  {
+   "point": "2:guess-and-check",
+   "line": "MA.1-3.6.1",
+   "rel": "teaches",
+   "why": "Lektionen lär ut en bestämd strategi: gissa, pröva och ändra."
+  },
+  {
+   "point": "2:ask-and-write-story-problems",
+   "line": "MA.1-3.6.2",
+   "rel": "teaches",
+   "why": "Eleverna formulerar egna matematiska frågor till en vardagssituation."
+  },
+  {
+   "point": "3:invent-word-problems",
+   "line": "MA.1-3.6.2",
+   "rel": "teaches",
+   "why": "Eleverna skriver egna räknehändelser med fråga och svar."
+  },
+  {
+   "point": "3:choose-a-strategy",
+   "line": "MA.K3.3",
+   "rel": "teaches",
+   "why": "Eleven väljer strategi efter problemet, beskriver hur hen gjorde och bedömer om svaret är rimligt: hela kriteriet."
+  },
+  {
+   "point": "3:always-sometimes-never",
+   "line": "MA.K3.4",
+   "rel": "teaches",
+   "why": "Eleven för och följer ett resonemang och ställer och besvarar frågor om det."
+  },
+  {
+   "point": "3:four-representations",
+   "line": "MA.K3.5",
+   "rel": "teaches",
+   "why": "Eleven visar samma tankegång med konkret material, bild, ord och symboler."
+  },
+  {
+   "point": "1:word-problems",
+   "line": "MA.1-3.6.2",
+   "rel": "teaches",
+   "why": "Raden kan stängas redan i dag: lektionen «Hitta på frågan» (G1-571) i sv-1-ma-raknehandelser-0-20 låter eleverna skriva egna frågor."
+  }
+ ],
+ "rulings": []
+}

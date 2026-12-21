@@ -1,0 +1,862 @@
+{
+ "$comment": "Svenska, årskurs 1-3: lessons added to live units, new units, the plan order per grade and proposed crosswalk rows (2026-12-21). See docs/daily-teaching-system/year/YEAR-ADAPT.sv.literacy.md. \"after\" names the lesson the new one follows.",
+ "add": [
+  {
+   "unit": "sv-1-sv-bokstaver-ljud-3",
+   "after": "K:read-decodable-text",
+   "point": "K:segment-phonemes",
+   "types": [
+    "K-318",
+    "K-330"
+   ],
+   "id": "ljuda-och-skriva-i-rutor",
+   "title": "Ett ljud i varje ruta: ljuda och skriva",
+   "line": "SV.1-3.1.1",
+   "why": "Eleverna kan nu nitton bokstäver och kan skriva hela ord ljud för ljud i rutor, före diktamen som ligger sist i arbetsområdet."
+  },
+  {
+   "unit": "sv-1-sv-bokstaver-ljud-3",
+   "after": "K:segment-phonemes#ljuda-och-skriva-i-rutor",
+   "point": "1:spell-picture-words",
+   "types": [
+    "G1-301",
+    "G1-303"
+   ],
+   "id": "ordbank-och-rutor",
+   "title": "Skriv ordet med ordbank och rutor",
+   "line": "SV.1-3.1.6",
+   "why": "Steget mellan ljudrutorna och diktamen: ordbanken hjälper den som ännu inte minns stavningen."
+  },
+  {
+   "unit": "sv-2-sv-faktatexter-instruktioner",
+   "after": "2:compare-two-animals",
+   "point": "2:animal-fact-file",
+   "types": [
+    "G2-341",
+    "G2-318"
+   ],
+   "id": "skriv-tre-meningar",
+   "title": "Från faktablad till tre egna meningar",
+   "line": "SV.1-3.3.4",
+   "why": "Eleverna går från att jämföra faktablad till att skriva egna meningar av stödord, innan de skriver en hel faktatext i stycken."
+  }
+ ],
+ "units": [
+  {
+   "id": "sv-1-sv-rim-stavelser",
+   "slug": "rim-stavelser-och-lasflyt-ak-1",
+   "title": "Rim, stavelser och läsflyt",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Rim, stavelser och läsflyt: lektionsplanering åk 1",
+   "metaDescription": "Lektionsplanering i svenska för åk 1: rimkedjor, egna rimord, stavelsepussel, att läsa ord i delar och ord med konsonanter som hör ihop. 5 lektioner.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:rhyming",
+     "types": [
+      "G1-344",
+      "G1-345"
+     ],
+     "id": "rimkedjor",
+     "title": "Rimkedjor: gör rimmet färdigt"
+    },
+    {
+     "point": "1:rhyming",
+     "types": [
+      "G1-346"
+     ],
+     "id": "egna-rimord",
+     "title": "Hitta på egna rimord"
+    },
+    {
+     "point": "1:syllables-split",
+     "types": [
+      "G1-326",
+      "G1-327"
+     ],
+     "id": "stavelsepussel",
+     "title": "Stavelsepussel: vilken stavelse saknas?"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "types": [
+      "G1-331",
+      "G1-334"
+     ],
+     "id": "lasa-ord-i-delar",
+     "title": "Läsa ord i delar"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "types": [
+      "G1-333",
+      "G1-332"
+     ],
+     "id": "konsonanter-som-hor-ihop",
+     "title": "Ord med konsonanter som hör ihop"
+    }
+   ]
+  },
+  {
+   "id": "sv-1-sv-handstil",
+   "slug": "handstil-bokstaver-ord-och-meningar-ak-1",
+   "title": "Handstil: bokstäver, ord och meningar",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Handstil åk 1: lektionsplanering i svenska",
+   "metaDescription": "Handstil i åk 1: eleverna formar små och stora bokstäver rätt, skriver av ord och skriver hela meningar på raden. 4 lektioner med arbetsblad.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:letter-formation",
+     "types": [
+      "K-279",
+      "K-280",
+      "K-281"
+     ],
+     "id": "sma-bokstaver-g-till-z",
+     "title": "Små bokstäver: börja rätt, stanna på raden"
+    },
+    {
+     "point": "K:letter-formation",
+     "types": [
+      "K-254",
+      "K-255",
+      "K-256"
+     ],
+     "id": "stora-bokstaver-g-till-z",
+     "title": "Stora bokstäver"
+    },
+    {
+     "point": "K:word-sentence-tracing",
+     "types": [
+      "K-311",
+      "K-290"
+     ],
+     "id": "skriva-av-ord",
+     "title": "Skriva av ord"
+    },
+    {
+     "point": "K:word-sentence-tracing",
+     "types": [
+      "K-391",
+      "K-388"
+     ],
+     "id": "hela-meningar",
+     "title": "Skriva hela meningar"
+    }
+   ]
+  },
+  {
+   "id": "sv-1-sv-lasa-meningar",
+   "slug": "lasa-meningar-och-folja-instruktioner-ak-1",
+   "title": "Läsa meningar och följa instruktioner",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Läsa meningar och instruktioner: planering åk 1",
+   "metaDescription": "Läsförståelse i åk 1: sant eller falskt, instruktioner i två steg, ord som saknas, omkastade meningar, frågeord, bildberättelser och små böcker. 7 lektioner.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:read-and-follow",
+     "types": [
+      "G1-341",
+      "G1-308"
+     ],
+     "id": "sant-eller-falskt",
+     "title": "Läs och svara: sant eller falskt?"
+    },
+    {
+     "point": "1:read-and-follow",
+     "types": [
+      "G1-339",
+      "G1-340"
+     ],
+     "id": "instruktioner-i-tva-steg",
+     "title": "Läs och gör: instruktioner i två steg"
+    },
+    {
+     "point": "1:cloze",
+     "types": [
+      "G1-367",
+      "G1-366"
+     ],
+     "id": "valj-ordet-som-passar",
+     "title": "Välj ordet som passar i meningen"
+    },
+    {
+     "point": "1:unscramble-sentence",
+     "types": [
+      "G1-302",
+      "G1-283"
+     ],
+     "id": "hitta-borjan",
+     "title": "Var börjar meningen? Ordna orden"
+    },
+    {
+     "point": "1:question-words",
+     "types": [
+      "G1-374",
+      "G1-375"
+     ],
+     "id": "fyll-i-frageordet",
+     "title": "Vem, vad eller var? Fyll i frågeordet"
+    },
+    {
+     "point": "1:story-sequencing",
+     "types": [
+      "G1-401"
+     ],
+     "id": "borjan-mitten-och-slutet",
+     "title": "Bildberättelsens början, mitt och slut"
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Läsa en liten bok och prata om den"
+    }
+   ]
+  },
+  {
+   "id": "sv-1-sv-berattelser-pjas",
+   "slug": "berattelser-kanslor-och-en-liten-pjas-ak-1",
+   "title": "Berättelser, känslor och en liten pjäs",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Berättelser och en liten pjäs: planering åk 1",
+   "metaDescription": "Eleverna i åk 1 läser med flyt, återberättar en fabel, hittar känsloord, jämför med egna erfarenheter och läser en liten pjäs med roller. 5 lektioner.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:repeated-reading",
+     "types": [
+      "G1-786"
+     ],
+     "title": "Läs tre gånger: med flyt och inlevelse"
+    },
+    {
+     "point": "1:retell-and-lesson",
+     "types": [
+      "G1-581"
+     ],
+     "title": "Återberätta en fabel: vad lär den oss?"
+    },
+    {
+     "point": "1:feeling-and-sense-words",
+     "types": [
+      "G1-582"
+     ],
+     "title": "Känsloord i berättelsen"
+    },
+    {
+     "point": "1:connections-and-comments",
+     "types": [
+      "G1-886"
+     ],
+     "title": "Det påminner mig om något jag varit med om"
+    },
+    {
+     "point": "1:characters-and-setting-in-a-play",
+     "types": [
+      "G1-888"
+     ],
+     "title": "Läsa en liten pjäs med roller"
+    }
+   ]
+  },
+  {
+   "id": "sv-2-sv-lasa-mera",
+   "slug": "lasa-mera-berattelser-dikter-och-webbsidor-ak-2",
+   "title": "Läsa mera: berättelser, dikter och webbsidor",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Läsförståelse åk 2: berättelser, dikter och webbsidor",
+   "metaDescription": "Läsförståelse i åk 2: eleverna svarar på frågor till fyra korta berättelser, läser en dikt, en bild med etiketter och en webbsida för barn. 5 lektioner.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:read-and-answer",
+     "types": [
+      "G2-270",
+      "G2-271"
+     ],
+     "id": "bullar-och-biblioteket",
+     "title": "Läs och svara: hos mormor och på biblioteket"
+    },
+    {
+     "point": "2:read-and-answer",
+     "types": [
+      "G2-272",
+      "G2-273"
+     ],
+     "id": "snolyktan-och-farjan",
+     "title": "Läs och svara: snölyktan och färjan"
+    },
+    {
+     "point": "2:rhyme-repeat-and-beat",
+     "types": [
+      "G2-768"
+     ],
+     "title": "Dikten låter: rim, rytm och upprepning"
+    },
+    {
+     "point": "2:diagram-and-text",
+     "types": [
+      "G2-521",
+      "G2-524"
+     ],
+     "title": "Text och förklarande bild hör ihop"
+    },
+    {
+     "point": "1:parts-of-digital-texts",
+     "types": [
+      "G1-890"
+     ],
+     "title": "Läsa en webbsida: länkar, bilder och filmer"
+    }
+   ]
+  },
+  {
+   "id": "sv-2-sv-verb-meningar",
+   "slug": "verb-meningar-och-bindeord-ak-2",
+   "title": "Verb, meningar och bindeord",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Verb, meningar och bindeord: lektionsplanering åk 2",
+   "metaDescription": "Språklära i åk 2: verbets grundform, presens och preteritum, ordklasser, punkt eller frågetecken, bindeord och hur man bygger ut en mening. 6 lektioner.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:verb-forms",
+     "types": [
+      "G2-338",
+      "G2-337"
+     ],
+     "id": "grundformen",
+     "title": "Hitta verbet och skriv grundformen"
+    },
+    {
+     "point": "2:verb-forms",
+     "types": [
+      "G2-334",
+      "G2-335"
+     ],
+     "id": "verb-i-meningar",
+     "title": "Nu eller i går? Verb i meningar"
+    },
+    {
+     "point": "2:word-classes",
+     "types": [
+      "G2-285",
+      "G2-287"
+     ],
+     "id": "sortera-fler-ord",
+     "title": "Ordklasser: sortera fler ord"
+    },
+    {
+     "point": "2:sentence-boundaries",
+     "types": [
+      "G2-281",
+      "G2-311"
+     ],
+     "id": "punkt-eller-fragetecken",
+     "title": "Punkt eller frågetecken?"
+    },
+    {
+     "point": "1:joining-words",
+     "types": [
+      "G1-594"
+     ],
+     "title": "Bindeord: och, men, för och så"
+    },
+    {
+     "point": "2:expansion-test",
+     "types": [
+      "G2-892"
+     ],
+     "title": "Bygg ut meningen: var, när och hur?"
+    }
+   ]
+  },
+  {
+   "id": "sv-2-sv-sammansatta-ord",
+   "slug": "sammansatta-ord-andelser-och-ordlistan-ak-2",
+   "title": "Sammansatta ord, ändelser och ordlistan",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Sammansatta ord och ordlistan: lektionsplanering åk 2",
+   "metaDescription": "Stavning i åk 2: sammansatta ord och särskrivning, ord i plural, stavningsregler och att hitta snabbt i ordlistan. 5 lektioner med arbetsblad.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:compound-words",
+     "types": [
+      "G2-332",
+      "G2-333"
+     ],
+     "id": "orddetektiven",
+     "title": "Orddetektiven: vilka ord är sammansatta?"
+    },
+    {
+     "point": "2:compound-or-two-words",
+     "needs": "sv-literacy-7",
+     "title": "Ihop eller isär? Se upp för särskrivning"
+    },
+    {
+     "point": "K:singular-plural",
+     "types": [
+      "K-314",
+      "K-303"
+     ],
+     "id": "skriv-pluralformen",
+     "title": "En och flera: skriv ordet i plural"
+    },
+    {
+     "point": "2:spelling-rules",
+     "types": [
+      "G2-325",
+      "G2-324"
+     ],
+     "id": "regeldetektiven",
+     "title": "Regeldetektiven: vilket är rätt stavat?"
+    },
+    {
+     "point": "1:alphabetical-order",
+     "types": [
+      "G1-263",
+      "G1-245"
+     ],
+     "id": "hitta-i-ordlistan",
+     "title": "Hitta snabbt i ordlistan"
+    }
+   ]
+  },
+  {
+   "id": "sv-3-sv-ratt-ord",
+   "slug": "ratt-ord-pa-ratt-plats-sin-dem-lig-och-talesatt-ak-3",
+   "title": "Rätt ord på rätt plats: sin, dem, -lig och talesätt",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Sin eller hans, de eller dem: lektionsplanering åk 3",
+   "metaDescription": "Språket i åk 3: sin eller hans, de eller dem, adjektiv på -ig och -lig, svåra ord som texten förklarar och svenska talesätt. 5 lektioner.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:sin-or-hans",
+     "needs": "sv-literacy-8",
+     "title": "Sin, hans eller hennes?"
+    },
+    {
+     "point": "3:de-or-dem",
+     "needs": "sv-literacy-9",
+     "title": "De eller dem?"
+    },
+    {
+     "point": "3:adjective-suffixes-ig-lich",
+     "types": [
+      "G3-984"
+     ],
+     "title": "Från sol till solig: adjektiv på -ig och -lig"
+    },
+    {
+     "point": "3:context-clues",
+     "types": [
+      "G3-973"
+     ],
+     "title": "Svåra ord: texten ger ledtrådar"
+    },
+    {
+     "point": "3:literal-nonliteral",
+     "types": [
+      "G3-970"
+     ],
+     "title": "Talesätt: vad menar man egentligen?"
+    }
+   ]
+  },
+  {
+   "id": "sv-3-sv-jamfora-texter",
+   "slug": "forsta-och-jamfora-texter-ak-3",
+   "title": "Förstå och jämföra texter",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Läsförståelse åk 3: förstå och jämföra texter",
+   "metaDescription": "Läsförståelse i åk 3: styckets huvudtanke, orsak och verkan, folksaga, fabel eller sägen, två böcker av samma författare och ett boksamtal. 5 lektioner.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:main-idea-key-details",
+     "types": [
+      "G3-672"
+     ],
+     "title": "Vad handlar stycket om? Huvudtanken"
+    },
+    {
+     "point": "3:events-cause-effect",
+     "types": [
+      "G3-501"
+     ],
+     "title": "Orsak och verkan i en faktatext"
+    },
+    {
+     "point": "3:kinds-of-traditional-tales",
+     "types": [
+      "G3-979"
+     ],
+     "title": "Folksaga, fabel eller sägen?"
+    },
+    {
+     "point": "3:two-books-one-author",
+     "types": [
+      "G3-981"
+     ],
+     "title": "Två böcker av samma författare"
+    },
+    {
+     "point": "3:story-discussion",
+     "types": [
+      "G3-678"
+     ],
+     "title": "Boksamtal: det jag gillar och det jag undrar"
+    }
+   ]
+  },
+  {
+   "id": "sv-3-sv-battre-texter",
+   "slug": "battre-texter-tankekarta-stycken-och-slut-ak-3",
+   "title": "Bättre texter: tankekarta, stycken och slut",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Skriva bättre texter: lektionsplanering åk 3",
+   "metaDescription": "Skrivstrategier i åk 3: samla ord i en tankekarta, binda ihop meningar, dela in texten i stycken och skriva ett slut som knyter ihop. 4 lektioner.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:mind-map",
+     "needs": "sv-literacy-10",
+     "title": "Tankekarta: samla, sortera och minnas"
+    },
+    {
+     "point": "3:joining-words",
+     "types": [
+      "G3-971"
+     ],
+     "title": "Eftersom, men, därför: bind ihop meningarna"
+    },
+    {
+     "point": "3:paragraphs",
+     "needs": "sv-literacy-11",
+     "title": "Dela in texten i stycken"
+    },
+    {
+     "point": "3:story-endings",
+     "types": [
+      "G3-837"
+     ],
+     "title": "Ett slut som knyter ihop berättelsen"
+    }
+   ]
+  },
+  {
+   "id": "sv-3-sv-samtal-pjas-meddelanden",
+   "slug": "samtal-pjas-och-meddelanden-ak-3",
+   "title": "Samtal, pjäs och meddelanden",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Gruppsamtal, pjäs och meddelanden: planering åk 3",
+   "metaDescription": "Muntligt i åk 3: lyssna och skriva stödord, samtala i grupp, spela en kort pjäs och förstå hur ett meddelande på nätet kan uppfattas. 4 lektioner.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:listen-for-main-idea",
+     "types": [
+      "G3-976"
+     ],
+     "title": "Lyssna och hör det viktigaste"
+    },
+    {
+     "point": "3:group-discussion",
+     "needs": "sv-literacy-12",
+     "title": "Samtala i grupp: fråga, kommentera och tycka"
+    },
+    {
+     "point": "3:perform-a-play",
+     "types": [
+      "G3-689"
+     ],
+     "title": "Vi läser och spelar en kort pjäs"
+    },
+    {
+     "point": "3:kind-words-online",
+     "types": [
+      "G3-816"
+     ],
+     "title": "Meddelanden på nätet: hur uppfattas det du skriver?"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "sv-1-sv-bokstaver-ljud-1",
+   "sv-1-sv-ljuda-stava",
+   "sv-1-sv-bokstaver-ljud-2",
+   "sv-1-sv-hoglasning-berattande",
+   "sv-1-sv-bokstaver-ljud-3",
+   "sv-1-sv-ord-meningar",
+   "sv-1-sv-rim-stavelser",
+   "sv-1-sv-bokstaver-ljud-4",
+   "sv-1-sv-handstil",
+   "sv-1-sv-skriva-egna-texter",
+   "sv-1-sv-lasa-meningar",
+   "sv-1-sv-faktatexter-lasfixare",
+   "sv-1-sv-berattelser-pjas"
+  ],
+  "2": [
+   "sv-2-sv-langa-korta-vokaler",
+   "sv-2-sv-ordkunskap",
+   "sv-2-sv-lasa-skriva-texter",
+   "sv-2-sv-lasfixarna",
+   "sv-2-sv-lasa-mera",
+   "sv-2-sv-substantiv",
+   "sv-2-sv-verb-meningar",
+   "sv-2-sv-ng-sj-tj-j-ljud",
+   "sv-2-sv-samtala-presentera",
+   "sv-2-sv-sammansatta-ord",
+   "sv-2-sv-berattande-text",
+   "sv-2-sv-faktatexter-instruktioner"
+  ],
+  "3": [
+   "sv-3-sv-lasa-forsta-berattelser",
+   "sv-3-sv-ordklasser",
+   "sv-3-sv-berattande-text",
+   "sv-3-sv-sagor-myter-dikter",
+   "sv-3-sv-ratt-ord",
+   "sv-3-sv-stavning-ordbildning",
+   "sv-3-sv-jamfora-texter",
+   "sv-3-sv-faktatexter",
+   "sv-3-sv-battre-texter",
+   "sv-3-sv-skiljetecken-stavning",
+   "sv-3-sv-samtal-pjas-meddelanden",
+   "sv-3-sv-muntliga-presentationer",
+   "sv-3-sv-texter-mottagare"
+  ]
+ },
+ "crosswalk": [
+  {
+   "point": "K:letter-formation",
+   "line": "SV.1-3.1.5",
+   "rel": "teaches",
+   "why": "I åk 1 är bokstavsformerna själva handstilsundervisningen; i dag är raden bara ”prepares”."
+  },
+  {
+   "point": "K:word-sentence-tracing",
+   "line": "SV.1-3.1.5",
+   "rel": "teaches",
+   "why": "Eleverna skriver av ord och meningar på raden för hand."
+  },
+  {
+   "point": "K:segment-phonemes",
+   "line": "SV.1-3.1.1",
+   "rel": "teaches",
+   "why": "När eleven skriver en bokstav för varje ljud i rutorna övas sambandet mellan ljud och bokstav."
+  },
+  {
+   "point": "K:singular-plural",
+   "line": "SV.1-3.1.6",
+   "rel": "teaches",
+   "why": "Pluraländelserna är en språklig struktur; arbetsbladen står redan i två arbetsområden i åk 2."
+  },
+  {
+   "point": "K:read-picture-book",
+   "line": "SV.1-3.1.1",
+   "rel": "teaches",
+   "why": "Gemensam och enskild läsning av en liten bok, med samtal om innehållet."
+  },
+  {
+   "point": "1:repeated-reading",
+   "line": "SV.1-3.1.1",
+   "rel": "teaches",
+   "why": "Upprepad läsning av samma text är den vanligaste vägen till läsflyt i åk 1."
+  },
+  {
+   "point": "1:retell-and-lesson",
+   "line": "SV.1-3.3.2",
+   "rel": "teaches",
+   "why": "Eleverna återberättar fabelns inledning, händelse och avslutning och säger budskapet."
+  },
+  {
+   "point": "1:feeling-and-sense-words",
+   "line": "SV.1-3.4.2",
+   "rel": "teaches",
+   "why": "Eleverna hittar och använder ord som uttrycker känslor."
+  },
+  {
+   "point": "1:connections-and-comments",
+   "line": "SV.1-3.1.2",
+   "rel": "teaches",
+   "why": "Raden säger ”jämföra med egna erfarenheter”; det är lektionens uppgift."
+  },
+  {
+   "point": "1:characters-and-setting-in-a-play",
+   "line": "SV.1-3.3.1",
+   "rel": "teaches",
+   "why": "Dramatik nämns i raden; eleverna läser en liten pjäs med roller."
+  },
+  {
+   "point": "2:rhyme-repeat-and-beat",
+   "line": "SV.1-3.3.1",
+   "rel": "teaches",
+   "why": "Lyrik nämns i raden; eleverna läser en dikt högt och hittar rim, rytm och upprepning."
+  },
+  {
+   "point": "2:diagram-and-text",
+   "line": "SV.1-3.3.5",
+   "rel": "teaches",
+   "why": "Eleverna läser en text där ord och förklarande bild samspelar."
+  },
+  {
+   "point": "1:parts-of-digital-texts",
+   "line": "SV.1-3.3.5",
+   "rel": "teaches",
+   "why": "Raden nämner texter i digitala miljöer för barn; lektionen visar hur en webbsida är byggd."
+  },
+  {
+   "point": "1:joining-words",
+   "line": "SV.1-3.1.6",
+   "rel": "teaches",
+   "why": "Bindeord är en språklig struktur som eleverna behöver för att skriva längre meningar."
+  },
+  {
+   "point": "2:expansion-test",
+   "line": "SV.1-3.1.6",
+   "rel": "teaches",
+   "why": "Eleverna undersöker meningens byggnad genom att lägga till när, var och hur."
+  },
+  {
+   "point": "2:compound-or-two-words",
+   "line": "SV.1-3.1.6",
+   "rel": "teaches",
+   "why": "Särskrivning är ett av de vanligaste felen i svenska elevtexter och hör till skrivreglerna."
+  },
+  {
+   "point": "3:sin-or-hans",
+   "line": "SV.1-3.1.6",
+   "rel": "teaches",
+   "why": "Reflexivt sin är en språklig struktur som ändrar meningens betydelse."
+  },
+  {
+   "point": "3:de-or-dem",
+   "line": "SV.1-3.1.6",
+   "rel": "teaches",
+   "why": "De och dem är vanliga ord i elevnära texter som uttalas lika och skrivs olika."
+  },
+  {
+   "point": "3:adjective-suffixes-ig-lich",
+   "line": "SV.1-3.1.6",
+   "rel": "teaches",
+   "why": "Ändelserna -ig och -lig låter nästan lika och stavas olika: ordbildning och stavning."
+  },
+  {
+   "point": "3:context-clues",
+   "line": "SV.1-3.1.1",
+   "rel": "teaches",
+   "why": "En strategi för att förstå och tolka ord och begrepp i en text."
+  },
+  {
+   "point": "3:literal-nonliteral",
+   "line": "SV.1-3.4.3",
+   "rel": "teaches",
+   "why": "Eleverna ser att ett yttrande kan betyda något annat än orden säger."
+  },
+  {
+   "point": "3:main-idea-key-details",
+   "line": "SV.1-3.1.2",
+   "rel": "teaches",
+   "why": "Eleverna återger det viktigaste i varje stycke av en text."
+  },
+  {
+   "point": "3:events-cause-effect",
+   "line": "SV.1-3.3.4",
+   "rel": "teaches",
+   "why": "Förklarande texter är ordnade efter orsak och verkan; raden gäller hur innehållet organiseras."
+  },
+  {
+   "point": "3:kinds-of-traditional-tales",
+   "line": "SV.1-3.3.1",
+   "rel": "teaches",
+   "why": "Eleverna skiljer sagor, fabler och sägner åt efter deras kännetecken."
+  },
+  {
+   "point": "3:two-books-one-author",
+   "line": "SV.1-3.3.3",
+   "rel": "teaches",
+   "why": "Eleverna jämför två böcker och ser vad som är typiskt för författaren."
+  },
+  {
+   "point": "3:story-discussion",
+   "line": "SV.1-3.1.2",
+   "rel": "teaches",
+   "why": "Eleverna resonerar om en berättelse i ett boksamtal och jämför med egna erfarenheter."
+  },
+  {
+   "point": "3:mind-map",
+   "line": "SV.1-3.4.1",
+   "rel": "teaches",
+   "why": "Raden nämner grafiska modeller för att minnas och lära; tankekartan är den vanligaste i lågstadiet."
+  },
+  {
+   "point": "3:joining-words",
+   "line": "SV.1-3.1.6",
+   "rel": "teaches",
+   "why": "Eleverna väljer bindeord efter hur meningarna hör ihop."
+  },
+  {
+   "point": "3:paragraphs",
+   "line": "SV.1-3.1.4",
+   "rel": "teaches",
+   "why": "Att dela in ett utkast i stycken är grundläggande textbearbetning."
+  },
+  {
+   "point": "3:story-endings",
+   "line": "SV.1-3.3.2",
+   "rel": "teaches",
+   "why": "Raden nämner avslutningen som en av berättelsens tre delar."
+  },
+  {
+   "point": "3:listen-for-main-idea",
+   "line": "SV.1-3.2.2",
+   "rel": "teaches",
+   "why": "Eleverna lyssnar aktivt och återger det viktigaste."
+  },
+  {
+   "point": "3:group-discussion",
+   "line": "SV.K3.1",
+   "rel": "teaches",
+   "why": "Eleven samtalar om ett elevnära ämne, frågar, kommenterar, tycker och berättar om något från vardagen: hela kriteriet."
+  },
+  {
+   "point": "3:perform-a-play",
+   "line": "SV.1-3.3.1",
+   "rel": "teaches",
+   "why": "Dramatik nämns i raden; eleverna läser sina repliker och spelar pjäsen."
+  },
+  {
+   "point": "3:kind-words-online",
+   "line": "SV.1-3.4.3",
+   "rel": "teaches",
+   "why": "Raden nämner möjligheter och risker vid egen kommunikation i digitala medier; i dag har den ingen svenskalektion i åk 3."
+  },
+  {
+   "point": "3:opinion-and-reason-in-talk",
+   "line": "SV.K3.1",
+   "rel": "teaches",
+   "why": "Raden kan stängas redan i dag: eleverna framför åsikter med skäl, frågar och kommenterar i sv-3-sv-muntliga-presentationer."
+  }
+ ],
+ "rulings": []
+}

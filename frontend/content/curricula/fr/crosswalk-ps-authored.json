@@ -1,0 +1,572 @@
+{
+ "$comment": "French C1 (2026-12-21): the teaching points → the objectives \"À aborder avant 4 ans\" (petite section) of the two programmes of 2024 for the école maternelle, language and mathematics, they teach or prepare, with a one-line why. Read by scripts/curricula/build-fr.js through maternelle-fr.js. Strict: `teaches` only where the sheets and their routine do what the objective says; objectives no point teaches stay open. The objectives from 4 and from 5 years are in crosswalk-authored.json.",
+ "points": {
+  "K:conservation": {
+   "rows": [
+    {
+     "id": "MM.M3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The same number of objects is shown lined up and spread out, and the child sees that the number stays: the objective itself."
+  },
+  "K:one-more-one-less": {
+   "rows": [
+    {
+     "id": "MM.M3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child counts a group, draws one more and names the new number, which is the next in the count."
+  },
+  "P:advent-wreath-count": {
+   "rows": [
+    {
+     "id": "MM.M3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M3.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One to four candles are counted, as many flames are drawn as the die shows, and one more burns next Sunday: the numbers of the petite section."
+  },
+  "P:harvest-table-count": {
+   "rows": [
+    {
+     "id": "MM.M3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Up to five things of one kind are counted, and the child tells which of two baskets holds more."
+  },
+  "K:compare-groups": {
+   "rows": [
+    {
+     "id": "MM.M3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Two groups are compared: which has more, which has fewer, or are they equal."
+  },
+  "K:number-bonds-k": {
+   "rows": [
+    {
+     "id": "MM.M3.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "MM.M3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Numbers are taken apart into two parts and put together, but on number bonds up to 10 with written numerals, beyond the two, three and four of this age."
+  },
+  "K:count-how-many": {
+   "rows": [
+    {
+     "id": "MM.M3.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A group is counted and joined to its written numeral and its name, first with the small numbers."
+  },
+  "K:count-to-30": {
+   "rows": [
+    {
+     "id": "MM.M3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The class says the numbers aloud from 1 in order, touching one circle for each: the string from one to six is its first part."
+  },
+  "K:combine-groups": {
+   "rows": [
+    {
+     "id": "MM.M3.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Two groups are put together and all are counted: the whole is found from its parts."
+  },
+  "K:take-away": {
+   "rows": [
+    {
+     "id": "MM.M3.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Some are crossed out and the rest counted; a change that takes away leads towards finding a part of a whole."
+  },
+  "K:name-solid-shapes": {
+   "rows": [
+    {
+     "id": "MM.M3.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Real things (a ball, a can, a party hat) are recognised by their form and put with the solid of the same shape."
+  },
+  "K:shape-naming": {
+   "rows": [
+    {
+     "id": "MM.M3.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M3.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A shape is recognised in every orientation: turning it does not change its form. The figures are printed, not objects to sort."
+  },
+  "K:compose-shapes": {
+   "rows": [
+    {
+     "id": "MM.M3.13",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A figure is laid again with the pieces so that they cover it exactly: an assembly of plane shapes is reproduced."
+  },
+  "K:compare-size-extremes": {
+   "rows": [
+    {
+     "id": "MM.M3.15",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The longest and the tallest of a row are found by comparing."
+  },
+  "K:order-by-size": {
+   "rows": [
+    {
+     "id": "MM.M3.15",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Three to five pictures are ordered from the shortest to the tallest, comparing two at a time."
+  },
+  "K:measure-material-for-crafts": {
+   "rows": [
+    {
+     "id": "MM.M3.15",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M3.14",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two paper chains are laid side by side and compared by length; a chain as long as another is not yet looked for."
+  },
+  "K:patterns-around-us": {
+   "rows": [
+    {
+     "id": "MM.M3.17",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M3.16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A repeating pattern found on a fence or a necklace is copied as it is and continued."
+  },
+  "K:patterns": {
+   "rows": [
+    {
+     "id": "MM.M3.17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child continues a repeating pattern and fills its gap; copying it exactly comes first."
+  },
+  "P:lantern-patterns": {
+   "rows": [
+    {
+     "id": "MM.M3.16",
+     "rel": "prepares"
+    },
+    {
+     "id": "MM.M3.17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The colours of a two-part pattern are said aloud and continued, which leads to keeping it in mind and copying it."
+  },
+  "K:my-new-words": {
+   "rows": [
+    {
+     "id": "ML.M3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A few words of the week's story are understood through their pictures and used again in a sentence and in play."
+  },
+  "P:carnival-word-cards": {
+   "rows": [
+    {
+     "id": "ML.M3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The words of one festival are named with their article, kept in mind in a memory game and told from the things of other festivals."
+  },
+  "K:bilingual-cards": {
+   "rows": [
+    {
+     "id": "ML.M3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Picture word cards for the word wall support learning a set of words; using them again is left to the class."
+  },
+  "K:category-sort": {
+   "rows": [
+    {
+     "id": "ML.M3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Pictures are sorted into groups by what they are: the words are ordered by category."
+  },
+  "K:category-odd-one-out": {
+   "rows": [
+    {
+     "id": "ML.M3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds the word that does not belong to the category of the others."
+  },
+  "K:pronouns-i-me-my": {
+   "rows": [
+    {
+     "id": "ML.M3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child chooses the pronoun for a printed sentence; using more pronouns when speaking comes after."
+  },
+  "K:say-it-right": {
+   "rows": [
+    {
+     "id": "ML.M3.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "ML.M3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What happens and what happened yesterday are said in the right form, and he, she and they are told apart, in set sentences."
+  },
+  "K:make-the-sentence-longer": {
+   "rows": [
+    {
+     "id": "ML.M3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A complete sentence about a picture is said and made longer with words that tell where or when."
+  },
+  "K:describe-and-say-more": {
+   "rows": [
+    {
+     "id": "ML.M3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Adding one more detail to a description leads towards longer statements."
+  },
+  "K:greet-ask-and-tell": {
+   "rows": [
+    {
+     "id": "ML.M3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child greets, says his or her name, asks another child's name and invites a friend to play."
+  },
+  "K:keep-a-conversation-going": {
+   "rows": [
+    {
+     "id": "ML.M3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Two children talk together: ask, answer and ask again for three turns."
+  },
+  "K:follow-steps-in-order": {
+   "rows": [
+    {
+     "id": "ML.M3.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child carries out two or three directions and says the steps back, close to saying what one is doing."
+  },
+  "K:plan-do-review": {
+   "rows": [
+    {
+     "id": "ML.M3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says what he or she is going to do in the chosen corner and afterwards tells a friend what was done."
+  },
+  "K:tell-an-experience": {
+   "rows": [
+    {
+     "id": "ML.M3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Something the child has done is told to the class in order: who, where, what happened, how it ended."
+  },
+  "K:rhyme-and-beat-in-poems": {
+   "rows": [
+    {
+     "id": "ML.M3.10",
+     "rel": "prepares"
+    },
+    {
+     "id": "ML.M3.14",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The children clap the beat of a rhyme that is read to them; saying it together from memory is the next step."
+  },
+  "K:same-or-different-words": {
+   "rows": [
+    {
+     "id": "ML.M3.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Two words are said that differ in one sound and the child tells by ear whether they are the same."
+  },
+  "K:beginning-sounds": {
+   "rows": [
+    {
+     "id": "ML.M3.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Attending to the first sound of a word is a later form of listening to the sounds of the language."
+  },
+  "K:listening-to-noises": {
+   "rows": [
+    {
+     "id": "ML.M3.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Listening closely to the noises around us trains the ear before it turns to the sounds of the language."
+  },
+  "K:how-many-words": {
+   "rows": [
+    {
+     "id": "ML.M3.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The words of a spoken sentence are clapped one by one, which leads to picking out a given word in it."
+  },
+  "K:count-syllables": {
+   "rows": [
+    {
+     "id": "ML.M3.13",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The syllables of a picture word are clapped and counted."
+  },
+  "K:long-and-short-words": {
+   "rows": [
+    {
+     "id": "ML.M3.13",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The syllables of two or three picture words are clapped and the longer word is found."
+  },
+  "K:write-my-name": {
+   "rows": [
+    {
+     "id": "ML.M3.15",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds and colours the letters of his or her own name; it is written with one capital only, not in capitals, and the letters are not named."
+  },
+  "K:print-around-us": {
+   "rows": [
+    {
+     "id": "ML.M3.17",
+     "rel": "prepares"
+    },
+    {
+     "id": "ML.M3.26",
+     "rel": "prepares"
+    },
+    {
+     "id": "ML.M3.27",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Places where something is written are found, and the child makes a shopping list in scribble or first letters: signs meant as writing, not as a drawing."
+  },
+  "K:types-of-texts": {
+   "rows": [
+    {
+     "id": "ML.M3.18",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A storybook, a poem and a fact book are told apart; the class's own writings (recipes, reading notebook) are not among them."
+  },
+  "K:story-who-where": {
+   "rows": [
+    {
+     "id": "ML.M3.19",
+     "rel": "teaches"
+    }
+   ],
+   "why": "After listening, the child finds the pictures of who was in the story and where they were."
+  },
+  "K:characters-in-a-play": {
+   "rows": [
+    {
+     "id": "ML.M3.19",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The characters of a short puppet play are named and the main one is found."
+  },
+  "K:pictures-and-words": {
+   "rows": [
+    {
+     "id": "ML.M3.19",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Each part of a story is matched to its picture, a step towards placing the characters in the illustrations."
+  },
+  "K:story-questions": {
+   "rows": [
+    {
+     "id": "ML.M3.20",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Questions about a story read aloud are answered with a picture; the stories are not chosen for the everyday actions the objective names."
+  },
+  "K:story-reminds-me-of": {
+   "rows": [
+    {
+     "id": "ML.M3.20",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child ties a story to his or her own life, which helps to understand its actions."
+  },
+  "K:pre-writing-strokes": {
+   "rows": [
+    {
+     "id": "ML.M3.21",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M3.22",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M3.23",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Lines are traced from a start dot in the direction of an arrow: an exercise of graphism, guided by the eye, with marks on the page to start from."
+  },
+  "K:left-to-right": {
+   "rows": [
+    {
+     "id": "ML.M3.23",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Following print from left to right and from the top down gives the first directions on a page."
+  },
+  "K:dictate-a-story": {
+   "rows": [
+    {
+     "id": "ML.M3.24",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells a story and watches an adult write it word for word, then hears it read back."
+  },
+  "K:spoken-written-words": {
+   "rows": [
+    {
+     "id": "ML.M3.24",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Each word that is said is matched to one written word: writing records what is spoken."
+  },
+  "K:write-for-a-reason": {
+   "rows": [
+    {
+     "id": "ML.M3.25",
+     "rel": "prepares"
+    },
+    {
+     "id": "ML.M3.26",
+     "rel": "prepares"
+    },
+    {
+     "id": "ML.M3.27",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child writes a card, a sign or a list with marks or letters and tells what it says: the marks are meant as writing."
+  },
+  "K:ways-to-send-a-message": {
+   "rows": [
+    {
+     "id": "ML.M3.26",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sends a message by drawing and play-writing, close to acting out how a grown-up writes."
+  },
+  "K:letter-or-word": {
+   "rows": [
+    {
+     "id": "ML.M3.27",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling a letter and a word from a scribble leads to making signs that are meant as letters."
+  }
+ }
+}

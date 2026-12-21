@@ -1,0 +1,566 @@
+{
+ "$comment": "no-c1 (2026-12-21): teaching points -> the competence aims of KRLE after year 4 (RLE01-04) they teach or prepare, with a one-line why. Read by scripts/curricula/build-no.js through barnehage-no.js addRows. The aims say what a pupil can do at the end of year 4: a point of the years before school teaches one only where its lesson already does what the aim says.",
+ "points": {
+  "K:special-places-of-faith": {
+   "rows": [
+    {
+     "id": "KM14586",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM14596",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM14595",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Church, mosque and synagogue with a sign of each are met as pictures; the pupil's own district and the subject's terms come later."
+  },
+  "K:festivals-of-the-world": {
+   "rows": [
+    {
+     "id": "KM14587",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Symbols are matched to festivals; comparing the festivals of several traditions is the next step."
+  },
+  "K:family-traditions": {
+   "rows": [
+    {
+     "id": "KM14587",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM14594",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling about one's own family's traditions prepares comparing festivals and ways of living."
+  },
+  "K:many-kinds-of-families": {
+   "rows": [
+    {
+     "id": "KM14594",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children describe different families and talk about every one being a family: ways of living together."
+  },
+  "K:family": {
+   "rows": [
+    {
+     "id": "KM14594",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The family words are what a talk about living together in a family needs."
+  },
+  "K:big-questions": {
+   "rows": [
+    {
+     "id": "KM14590",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children wonder together about a question, share a thought and listen to others: a philosophical conversation."
+  },
+  "K:many-answers-to-big-questions": {
+   "rows": [
+    {
+     "id": "KM14590",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14597",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM14598",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children hear how families of different faiths and none answer one question and say what they think; no central story is presented."
+  },
+  "P:pictures-of-the-great": {
+   "rows": [
+    {
+     "id": "KM14590",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Drawing and telling what is precious to oneself prepares a philosophical conversation with others."
+  },
+  "P:saint-martin-story": {
+   "rows": [
+    {
+     "id": "KM14597",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A legend of a saint is retold in order; it is not one of the central Bible stories."
+  },
+  "K:fair-for-everyone": {
+   "rows": [
+    {
+     "id": "KM14591",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling a fair moment from an unfair one is a first ethical question."
+  },
+  "K:take-turns-share": {
+   "rows": [
+    {
+     "id": "KM14591",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Kind and unkind acts are told apart; reflecting on why comes later."
+  },
+  "K:rights-of-every-child": {
+   "rows": [
+    {
+     "id": "KM14595",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Knowing that every child has the same rights prepares talk about human dignity."
+  },
+  "K:everyone-learns-their-way": {
+   "rows": [
+    {
+     "id": "KM14595",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Including a classmate who learns differently is respect in practice; the words are not yet discussed."
+  },
+  "K:martin-luther-king": {
+   "rows": [
+    {
+     "id": "KM14595",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A person who worked for equal treatment gives an example of human dignity."
+  },
+  "K:good-for-tomorrow": {
+   "rows": [
+    {
+     "id": "KM14593",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling what helps and harms the earth prepares the ethical side of how we use resources."
+  },
+  "K:repair-not-throw-away": {
+   "rows": [
+    {
+     "id": "KM14593",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Mending instead of throwing away is an example of a choice about resources."
+  },
+  "K:feelings": {
+   "rows": [
+    {
+     "id": "KM14592",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Naming feelings from faces is needed before one can put oneself in another's place."
+  },
+  "K:feelings-and-what-helps": {
+   "rows": [
+    {
+     "id": "KM14592",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children tell how two children feel differently about the same moment and why."
+  },
+  "1:christmas-story": {
+   "rows": [
+    {
+     "id": "KM14597",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Pupils put the Christmas story in order and tell it: a central story of the Christian tradition."
+  },
+  "2:bible-stories-order": {
+   "rows": [
+    {
+     "id": "KM14597",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Pupils order and draw well-known Bible stories: central stories of the Christian tradition."
+  },
+  "2:local-church-long-ago": {
+   "rows": [
+    {
+     "id": "KM14586",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14588",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A visit to the local church shows how Christianity is visible in the pupils' own place."
+  },
+  "2:religions-symbols-places": {
+   "rows": [
+    {
+     "id": "KM14596",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14586",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM14588",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Pupils use the names of holy buildings and objects of three religions and draw a building where people pray."
+  },
+  "3:festivals-religions": {
+   "rows": [
+    {
+     "id": "KM14587",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14596",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Pupils match and compare the customs of festivals of different religions."
+  },
+  "1:family-celebrations-traditions": {
+   "rows": [
+    {
+     "id": "KM14587",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14594",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Pupils compare how two families celebrate and tell why traditions matter."
+  },
+  "1:festivals-of-the-year": {
+   "rows": [
+    {
+     "id": "KM14587",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Festivals are placed in the year; the traditions behind them are not yet compared."
+  },
+  "1:advent-lucia-christmas": {
+   "rows": [
+    {
+     "id": "KM14587",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What belongs to Advent, Lucia and Christmas is sorted within one tradition."
+  },
+  "1:advent-nikolaus": {
+   "rows": [
+    {
+     "id": "KM14587",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The customs of December are matched to their days within one tradition."
+  },
+  "2:winter-traditions": {
+   "rows": [
+    {
+     "id": "KM14587",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Pupils match winter festivals of several religions and cultures to their symbols and origins."
+  },
+  "2:german-holidays": {
+   "rows": [
+    {
+     "id": "KM14587",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Why a holiday is celebrated is told for one country's calendar, not across traditions."
+  },
+  "3:cultural-celebrations": {
+   "rows": [
+    {
+     "id": "KM14587",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Comparing two celebrations in a table is the method of the aim, applied to community feasts."
+  },
+  "3:research-customs-and-food": {
+   "rows": [
+    {
+     "id": "KM14587",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM14589",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Researching a festival with interviews and books prepares both the comparison and the choice of sources."
+  },
+  "3:who-made-a-source": {
+   "rows": [
+    {
+     "id": "KM14589",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Asking who made a source and why is the skill the aim uses for sources about religions."
+  },
+  "3:primary-secondary": {
+   "rows": [
+    {
+     "id": "KM14589",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Sorting sources by kind prepares telling apart sources of knowledge about religions."
+  },
+  "1:family-generations": {
+   "rows": [
+    {
+     "id": "KM14594",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The generations of a family are the ground for describing ways of living together."
+  },
+  "1:how-families-meet-needs": {
+   "rows": [
+    {
+     "id": "KM14594",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Seeing that families meet the same need in different ways touches how families live."
+  },
+  "1:class-meeting": {
+   "rows": [
+    {
+     "id": "KM14590",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Saying back what a classmate said and deciding together prepares working together in a conversation."
+  },
+  "2:body-language-and-views": {
+   "rows": [
+    {
+     "id": "KM14590",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM14595",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Giving a reason and respecting a different opinion is what a philosophical conversation needs."
+  },
+  "1:good-citizen": {
+   "rows": [
+    {
+     "id": "KM14591",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Naming honest, kind and fair acts prepares seeing an ethical question."
+  },
+  "3:civic-virtues": {
+   "rows": [
+    {
+     "id": "KM14591",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Pupils say which value a situation calls for and write what one ought to do."
+  },
+  "3:solve-a-conflict": {
+   "rows": [
+    {
+     "id": "KM14591",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Looking for a fair solution to a quarrel contains an ethical question."
+  },
+  "2:fable-lesson": {
+   "rows": [
+    {
+     "id": "KM14591",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The lesson of a fable opens talk about right and wrong."
+  },
+  "3:sustainable-shopping": {
+   "rows": [
+    {
+     "id": "KM14593",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Pupils judge which purchase is better for the environment and what fair trade labels mean."
+  },
+  "3:mass-production-and-resources": {
+   "rows": [
+    {
+     "id": "KM14593",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Pupils follow a T-shirt from field to shop and judge what its use of resources means."
+  },
+  "3:weigh-food-waste": {
+   "rows": [
+    {
+     "id": "KM14593",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Measuring the food thrown away gives an example of how we use resources."
+  },
+  "3:class-environment-plan": {
+   "rows": [
+    {
+     "id": "KM14593",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A plan for the environment acts on a judgement the aim asks pupils to talk about."
+  },
+  "2:reading-feelings-clues": {
+   "rows": [
+    {
+     "id": "KM14592",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Pupils read how another person feels and choose what to do."
+  },
+  "2:thoughts-feelings-i-message": {
+   "rows": [
+    {
+     "id": "KM14592",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Pupils say what they feel and need so that another can understand it."
+  },
+  "3:i-messages": {
+   "rows": [
+    {
+     "id": "KM14592",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Pupils put their own feelings into words and answer in a way that shows they have listened."
+  },
+  "3:see-a-question-differently": {
+   "rows": [
+    {
+     "id": "KM14592",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Pupils explain why other people see the same question differently."
+  },
+  "3:point-of-view": {
+   "rows": [
+    {
+     "id": "KM14592",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling a character's view from one's own prepares seeing with another's eyes."
+  },
+  "3:freeze-frames": {
+   "rows": [
+    {
+     "id": "KM14592",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Showing a character's feeling and thought practises entering into another's experience."
+  },
+  "3:big-feelings": {
+   "rows": [
+    {
+     "id": "KM14592",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Naming a big feeling and saying what one needs conveys one's own feelings only."
+  },
+  "1:meet-tell-share-feelings": {
+   "rows": [
+    {
+     "id": "KM14592",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Saying how one feels and why conveys one's own feelings; another's come later."
+  },
+  "1:different-ways-to-learn": {
+   "rows": [
+    {
+     "id": "KM14595",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Pupils talk about what respect for a classmate who learns differently means in the class."
+  },
+  "1:people-made-fairer": {
+   "rows": [
+    {
+     "id": "KM14595",
+     "rel": "prepares"
+    }
+   ],
+   "why": "People who worked against unfair treatment are examples of human dignity."
+  },
+  "2:respectful-words-kindness": {
+   "rows": [
+    {
+     "id": "KM14595",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Respectful words are practised; what respect means is not yet discussed."
+  },
+  "3:childrens-rights": {
+   "rows": [
+    {
+     "id": "KM14595",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children's rights rest on the human dignity the aim asks pupils to talk about."
+  }
+ }
+}

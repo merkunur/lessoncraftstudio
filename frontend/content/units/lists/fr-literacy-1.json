@@ -1,0 +1,1261 @@
+{
+ "$comment": "French literacy year, CP (1), from docs/daily-teaching-system/year/YEAR-ADAPT.fr.literacy.md. A lesson with \"needs\" waits for the new page of that number (unit = the sheet of that page, set by prefer once it exists); kind sibling = a type that must first be made native for fr. kind, unit and line are notes for the builder.",
+ "units": [
+  {
+   "id": "fr1-lit-bienvenue-au-cp",
+   "slug": "bienvenue-au-cp-ecouter-parler-cp",
+   "title": "Bienvenue au CP : écouter, parler, entrer dans l'écrit",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Rentrée CP français : écouter, parler | Séquence",
+   "metaDescription": "Français CP : {L} leçons en {W} semaines pour parler et écouter en classe, distinguer lettre, mot et phrase, découper les mots en syllabes.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:talk-rules",
+     "types": [
+      "G1-679"
+     ],
+     "id": "regles-de-parole",
+     "title": "Écouter, attendre son tour, donner son avis",
+     "kind": "sibling",
+     "line": "F.CP.45"
+    },
+    {
+     "point": "K:all-about-me-personal",
+     "types": [
+      "K-345",
+      "K-342"
+     ],
+     "id": "je-sais-faire",
+     "title": "Ce que je sais faire, ce que je veux apprendre",
+     "kind": "existing",
+     "line": "F.CP.42"
+    },
+    {
+     "point": "K:spoken-written-words",
+     "types": [
+      "G1-685"
+     ],
+     "id": "lettre-mot-phrase",
+     "title": "Une lettre, un mot, une phrase",
+     "kind": "sibling",
+     "line": "F.CP.60"
+    },
+    {
+     "point": "K:vowels-consonants",
+     "types": [
+      "K-230"
+     ],
+     "id": "voyelles-et-consonnes",
+     "title": "Voyelles et consonnes",
+     "kind": "existing",
+     "line": "F.CP.25"
+    },
+    {
+     "point": "1:syllables-split",
+     "types": [
+      "G1-305",
+      "G1-326"
+     ],
+     "id": "les-syllabes-du-mot",
+     "title": "J'entends et je découpe les syllabes",
+     "kind": "existing",
+     "line": "F.CP.8"
+    },
+    {
+     "point": "K:story-questions",
+     "types": [
+      "G1-687"
+     ],
+     "id": "j-ecoute-une-histoire",
+     "title": "J'écoute une histoire et je retiens l'essentiel",
+     "kind": "sibling",
+     "line": "F.CP.41 F.CP.14"
+    }
+   ]
+  },
+  {
+   "id": "fr1-lit-premiers-sons",
+   "slug": "premiers-sons-et-syllabes-cp",
+   "title": "Les premiers sons : a, i, o, u, é, l, r, s, m, f, e, ch, ou, v, j",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Lecture CP période 1 : premiers sons | Séquence",
+   "metaDescription": "Français CP : {L} leçons en {W} semaines pour apprendre 15 correspondances, lire et écrire des syllabes, lire un premier petit livre.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "a, i, o",
+     "id": "son-a-i-o",
+     "title": "Les sons [a], [i], [o]",
+     "kind": "needs",
+     "line": "F.CP.1 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "u, é",
+     "id": "son-u-e-accent",
+     "title": "Les sons [u] et [é]",
+     "kind": "needs",
+     "line": "F.CP.1 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "l, r",
+     "id": "son-l-r",
+     "title": "Les sons [l] et [r] : la, li, ra, ri",
+     "kind": "needs",
+     "line": "F.CP.1 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "s, m",
+     "id": "son-s-m",
+     "title": "Les sons [s] et [m] : si, ami",
+     "kind": "needs",
+     "line": "F.CP.1 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "f, e",
+     "id": "son-f-e",
+     "title": "Le son [f] et la lettre e : le, fil, lune",
+     "kind": "needs",
+     "line": "F.CP.1 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "ch, ou",
+     "id": "son-ch-ou",
+     "title": "Les sons [ch] et [ou] : chou, roue",
+     "kind": "needs",
+     "line": "F.CP.1 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "v, j",
+     "id": "son-v-j",
+     "title": "Les sons [v] et [j] : vélo, joue",
+     "kind": "needs",
+     "line": "F.CP.1 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "K:segment-phonemes",
+     "types": [
+      "K-318",
+      "K-329"
+     ],
+     "id": "une-case-par-son",
+     "title": "Une case pour chaque son",
+     "kind": "existing",
+     "line": "F.CP.27"
+    },
+    {
+     "point": "K:sight-words-reading",
+     "types": [
+      "K-389",
+      "K-392"
+     ],
+     "id": "premiers-mots-outils",
+     "title": "Mes premiers mots-outils : et, est, un, une, les",
+     "kind": "existing",
+     "line": "F.CP.5"
+    },
+    {
+     "point": "1:dictation",
+     "needs": "fr-literacy-18",
+     "unit": "dictée de syllabes",
+     "id": "dictee-de-syllabes",
+     "title": "Dictée de syllabes et de petits mots",
+     "kind": "needs",
+     "line": "F.CP.29 F.CP.27"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "types": [
+      "K-628"
+     ],
+     "id": "mon-premier-livre",
+     "title": "Je lis tout seul mon premier petit livre",
+     "kind": "sibling",
+     "line": "F.CP.10 F.CP.9"
+    }
+   ]
+  },
+  {
+   "id": "fr1-lit-sons-n-p-t-d-b-on-an",
+   "slug": "sons-n-p-t-d-b-on-an-cp",
+   "title": "De nouveaux sons : n, p, t, d, b, on, an",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Lecture CP période 2 : p, t, d, b, on, an | Séquence",
+   "metaDescription": "Français CP : {L} leçons en {W} semaines pour lire et écrire n, p, t, d, b, on et an, retenir le mot du jour, puis lire et raconter un petit livre déchiffrable.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "n, p",
+     "id": "son-n-p",
+     "title": "Les sons [n] et [p]",
+     "kind": "needs",
+     "line": "F.CP.1 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "t",
+     "id": "son-t",
+     "title": "Le son [t]",
+     "kind": "needs",
+     "line": "F.CP.1 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "d, b",
+     "id": "son-d-b",
+     "title": "Les sons [d] et [b], sans les confondre",
+     "kind": "needs",
+     "line": "F.CP.1 F.CP.4 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "on, om",
+     "id": "son-on",
+     "title": "Le son [on] : on, om",
+     "kind": "needs",
+     "line": "F.CP.3 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "an, am",
+     "id": "son-an",
+     "title": "Le son [an] : an, am",
+     "kind": "needs",
+     "line": "F.CP.3 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "K:word-sentence-tracing",
+     "types": [
+      "K-388",
+      "K-391"
+     ],
+     "id": "le-mot-du-jour",
+     "title": "Le mot du jour : des, mes, dans, sur, pour",
+     "kind": "existing",
+     "line": "F.CP.5 F.CP.56"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "types": [
+      "K-628"
+     ],
+     "id": "un-livre-dechiffrable",
+     "title": "Je lis un petit livre et je le raconte",
+     "kind": "sibling",
+     "line": "F.CP.10 F.CP.9"
+    }
+   ]
+  },
+  {
+   "id": "fr1-lit-cursive-et-copie",
+   "slug": "ecriture-cursive-et-copie-cp",
+   "title": "Écrire en cursive et copier",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Écriture cursive CP : lettres et copie | Séquence",
+   "metaDescription": "Français CP : {L} leçons en {W} semaines pour écrire les minuscules cursives, attacher les lettres, copier un mot puis une phrase sans erreur.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:cursive-writing",
+     "types": [
+      "G2-377"
+     ],
+     "id": "minuscules-cursives",
+     "title": "Les minuscules cursives sur les lignes Seyès",
+     "kind": "existing",
+     "line": "F.CP.25"
+    },
+    {
+     "point": "2:cursive-writing",
+     "types": [
+      "G2-385",
+      "G2-386"
+     ],
+     "id": "attacher-les-lettres",
+     "title": "J'attache les lettres : ou, on, ch, br",
+     "kind": "existing",
+     "line": "F.CP.26"
+    },
+    {
+     "point": "2:read-cursive",
+     "types": [
+      "G2-387"
+     ],
+     "id": "lire-la-cursive",
+     "title": "Je lis un mot écrit en cursive",
+     "kind": "existing",
+     "line": "F.CP.25"
+    },
+    {
+     "point": "1:copy-words-and-sentences",
+     "needs": "fr-literacy-19",
+     "unit": "des mots",
+     "id": "copier-des-mots",
+     "title": "Copier un mot : je lis, je retiens, je cache, j'écris",
+     "kind": "needs",
+     "line": "F.CP.30 F.CP.32 F.CP.33"
+    },
+    {
+     "point": "1:copy-words-and-sentences",
+     "needs": "fr-literacy-19",
+     "unit": "une phrase",
+     "id": "copier-une-phrase",
+     "title": "Copier une phrase par groupes de mots",
+     "kind": "needs",
+     "line": "F.CP.31 F.CP.32 F.CP.33"
+    },
+    {
+     "point": "K:spaces-between-words",
+     "types": [
+      "G1-730"
+     ],
+     "id": "l-espace-entre-les-mots",
+     "title": "Un espace entre les mots",
+     "kind": "sibling",
+     "line": "F.CP.60"
+    }
+   ]
+  },
+  {
+   "id": "fr1-lit-sons-c-g-e-oi-eu-z",
+   "slug": "sons-c-qu-g-oi-eu-z-cp",
+   "title": "Encore des sons : c, qu, g, è, oi, eu, z",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Lecture CP période 3 : c, qu, g, oi, eu | Séquence",
+   "metaDescription": "Français CP : {L} leçons en {W} semaines pour lire et écrire c, qu, g, è, oi, eu, z, assembler les syllabes, repérer les lettres muettes.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "c, k, qu",
+     "id": "son-k",
+     "title": "Le son [k] : c, k, qu",
+     "kind": "needs",
+     "line": "F.CP.3 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "g, gu",
+     "id": "son-g",
+     "title": "Le son [g] : g, gu",
+     "kind": "needs",
+     "line": "F.CP.3 F.CP.58 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "è, ê, e de elle et mer",
+     "id": "son-e-ouvert",
+     "title": "Le son [è] : è, ê et le e de elle et de mer",
+     "kind": "needs",
+     "line": "F.CP.3 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "oi",
+     "id": "son-oi",
+     "title": "Le son [oi]",
+     "kind": "needs",
+     "line": "F.CP.3 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "eu, œu",
+     "id": "son-eu",
+     "title": "Le son [eu] : eu, œu",
+     "kind": "needs",
+     "line": "F.CP.3 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "z, s, y",
+     "id": "son-z",
+     "title": "z et s entre deux voyelles : zoo, rose ; y : stylo",
+     "kind": "needs",
+     "line": "F.CP.3 F.CP.58 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "1:digraphs",
+     "types": [
+      "G1-380",
+      "G1-392"
+     ],
+     "id": "ou-on-oi",
+     "title": "ou, on ou oi ?",
+     "kind": "existing",
+     "line": "F.CP.3"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "types": [
+      "G1-330",
+      "G1-306"
+     ],
+     "id": "lire-le-tableau-de-syllabes",
+     "title": "Je lis le tableau de syllabes",
+     "kind": "existing",
+     "line": "F.CP.2 F.CP.8"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "types": [
+      "G1-331",
+      "G1-332"
+     ],
+     "id": "assembler-deux-syllabes",
+     "title": "J'assemble deux syllabes, je lis le mot",
+     "kind": "existing",
+     "line": "F.CP.2 F.CP.27"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "types": [
+      "G1-333"
+     ],
+     "id": "syllabes-a-deux-consonnes",
+     "title": "bra, blé, cri, tro : deux consonnes au début",
+     "kind": "existing",
+     "line": "F.CP.2 F.CP.8"
+    },
+    {
+     "point": "K:cvc-build",
+     "types": [
+      "K-231",
+      "K-224"
+     ],
+     "id": "construire-le-mot",
+     "title": "Je construis le mot, je complète le mot",
+     "kind": "existing",
+     "line": "F.CP.27"
+    },
+    {
+     "point": "1:silent-final-letters",
+     "needs": "fr-literacy-23",
+     "id": "lettres-finales-muettes",
+     "title": "chat, chaton : la lettre que je n'entends pas",
+     "kind": "needs",
+     "line": "F.CP.4 F.CP.59 F.CP.28"
+    }
+   ]
+  },
+  {
+   "id": "fr1-lit-lire-des-phrases",
+   "slug": "lire-et-construire-des-phrases-cp",
+   "title": "Lire et construire des phrases",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Lecture CP : lire des phrases | Séquence",
+   "metaDescription": "Français CP : {L} leçons en {W} semaines pour lire des consignes, dire vrai ou faux, remettre les mots dans l'ordre, suivre la ponctuation.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:read-and-follow",
+     "types": [
+      "G1-251",
+      "G1-338"
+     ],
+     "id": "lis-et-colorie",
+     "title": "Je lis la phrase et je fais ce qu'elle dit",
+     "kind": "existing",
+     "line": "F.CP.2 F.CP.19"
+    },
+    {
+     "point": "1:read-and-follow",
+     "types": [
+      "G1-341",
+      "G1-308"
+     ],
+     "id": "vrai-ou-faux",
+     "title": "Vrai ou faux ? Je relis pour vérifier",
+     "kind": "existing",
+     "line": "F.CP.18 F.CP.2"
+    },
+    {
+     "point": "1:cloze",
+     "types": [
+      "G1-350",
+      "G1-368"
+     ],
+     "id": "phrases-a-trous",
+     "title": "Le mot qui manque",
+     "kind": "existing",
+     "line": "F.CP.2"
+    },
+    {
+     "point": "1:unscramble-sentence",
+     "types": [
+      "G1-282",
+      "G1-249"
+     ],
+     "id": "phrases-melangees",
+     "title": "Je remets la phrase dans l'ordre",
+     "kind": "existing",
+     "line": "F.CP.60 F.CP.35"
+    },
+    {
+     "point": "1:question-words",
+     "types": [
+      "G1-353",
+      "G1-373"
+     ],
+     "id": "qui-que-ou",
+     "title": "Qui ? Que ? Où ? Je comprends la question",
+     "kind": "existing",
+     "line": "F.CP.62"
+    },
+    {
+     "point": "2:sentence-types",
+     "types": [
+      "G2-638"
+     ],
+     "id": "point-question-exclamation",
+     "title": "Point, point d'interrogation, point d'exclamation",
+     "kind": "sibling",
+     "line": "F.CP.62 F.CP.12"
+    },
+    {
+     "point": "1:read-with-punctuation",
+     "needs": "fr-literacy-20",
+     "id": "lire-la-ponctuation",
+     "title": "Ma voix suit la ponctuation",
+     "kind": "needs",
+     "line": "F.CP.12 F.CP.13"
+    }
+   ]
+  },
+  {
+   "id": "fr1-lit-nom-determinant-accords",
+   "slug": "nom-determinant-genre-et-nombre-cp",
+   "title": "Le nom et ses compagnons : masculin, féminin, singulier, pluriel",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Grammaire CP : genre et nombre du nom | Séquence",
+   "metaDescription": "Français CP : {L} leçons en {W} semaines pour distinguer nom, verbe et adjectif, choisir un ou une, écrire le pluriel, accorder un groupe.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:word-classes",
+     "types": [
+      "G1-293"
+     ],
+     "id": "nom-ou-verbe",
+     "title": "Nom ou verbe ?",
+     "kind": "existing",
+     "line": "F.CP.64 F.CP.50"
+    },
+    {
+     "point": "1:word-classes",
+     "types": [
+      "G1-300"
+     ],
+     "id": "nom-ou-adjectif",
+     "title": "Nom ou adjectif ?",
+     "kind": "existing",
+     "line": "F.CP.64"
+    },
+    {
+     "point": "1:articles",
+     "types": [
+      "G1-292"
+     ],
+     "id": "un-ou-une",
+     "title": "Masculin ou féminin : un ou une ?",
+     "kind": "existing",
+     "line": "F.CP.65"
+    },
+    {
+     "point": "K:articles",
+     "types": [
+      "K-306",
+      "K-348"
+     ],
+     "id": "le-la-les-determinants",
+     "title": "Le, la, un, une : les petits mots devant le nom",
+     "kind": "existing",
+     "line": "F.CP.64 F.CP.61"
+    },
+    {
+     "point": "K:singular-plural",
+     "types": [
+      "K-287",
+      "K-314"
+     ],
+     "id": "singulier-pluriel",
+     "title": "Un chat, des chats : le s du pluriel",
+     "kind": "existing",
+     "line": "F.CP.66"
+    },
+    {
+     "point": "K:singular-plural",
+     "types": [
+      "K-313",
+      "K-316"
+     ],
+     "id": "du-pluriel-au-singulier",
+     "title": "Des fleurs, une fleur : retour au singulier",
+     "kind": "existing",
+     "line": "F.CP.66"
+    },
+    {
+     "point": "1:agreement-chain",
+     "needs": "fr-literacy-22",
+     "id": "la-chaine-d-accords",
+     "title": "Un petit chat, une petite chatte, des petits chats",
+     "kind": "needs",
+     "line": "F.CP.67 F.CP.61"
+    },
+    {
+     "point": "1:pronouns",
+     "types": [
+      "G1-352"
+     ],
+     "id": "je-tu-il-elle",
+     "title": "Il, elle, ils, elles : les pronoms personnels",
+     "kind": "existing",
+     "line": "F.CP.64"
+    }
+   ]
+  },
+  {
+   "id": "fr1-lit-sons-in-au-en-ai-c-g-doux",
+   "slug": "sons-in-ain-au-eau-en-ai-cp",
+   "title": "Un son, plusieurs écritures : in, ain, au, eau, en, ai, ç, ge",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Lecture CP période 4 : in, au, en, ai | Séquence",
+   "metaDescription": "Français CP : {L} leçons en {W} semaines pour lire et écrire in, ain, au, eau, en, ai, ç et ge, placer les accents, écrire des mots.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "in, im, un",
+     "id": "son-in",
+     "title": "Le son [in] : in, im ; un",
+     "kind": "needs",
+     "line": "F.CP.3 F.CP.58 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "ain, ein",
+     "id": "son-ain-ein",
+     "title": "Encore [in] : ain, ein",
+     "kind": "needs",
+     "line": "F.CP.3 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "au, eau",
+     "id": "son-o-au-eau",
+     "title": "Le son [o] : au, eau",
+     "kind": "needs",
+     "line": "F.CP.3 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "en, em",
+     "id": "son-en-em",
+     "title": "Encore [an] : en, em",
+     "kind": "needs",
+     "line": "F.CP.3 F.CP.58 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "ai, ei, h",
+     "id": "son-ai-ei",
+     "title": "Le son [è] : ai, ei ; la lettre h",
+     "kind": "needs",
+     "line": "F.CP.3 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "c, ç",
+     "id": "c-doux",
+     "title": "c qui fait [s] et ç",
+     "kind": "needs",
+     "line": "F.CP.3 F.CP.58 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "g, ge",
+     "id": "g-doux",
+     "title": "g qui fait [j] et ge",
+     "kind": "needs",
+     "line": "F.CP.3 F.CP.58 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "1:letters-that-change-sound",
+     "needs": "fr-literacy-21",
+     "id": "s-c-g-selon-la-lettre",
+     "title": "s, c, g : je regarde les lettres d'à côté",
+     "kind": "needs",
+     "line": "F.CP.58"
+    },
+    {
+     "point": "1:accents",
+     "needs": "fr-literacy-24",
+     "id": "les-accents",
+     "title": "Accent aigu, accent grave, accent circonflexe",
+     "kind": "needs",
+     "line": "F.CP.57"
+    },
+    {
+     "point": "1:spell-picture-words",
+     "types": [
+      "G1-258",
+      "G1-301"
+     ],
+     "id": "dictee-muette",
+     "title": "Dictée muette : j'écris le nom de l'image",
+     "kind": "existing",
+     "line": "F.CP.27 F.CP.56"
+    }
+   ]
+  },
+  {
+   "id": "fr1-lit-comprendre-des-histoires",
+   "slug": "comprendre-une-histoire-cp",
+   "title": "Comprendre une histoire lue ou entendue",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Compréhension CP : comprendre une histoire | Séquence",
+   "metaDescription": "Français CP : {L} leçons en {W} semaines pour suivre une histoire et ses personnages, savoir qui est « il », deviner, prouver sa réponse.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:story-sequencing",
+     "types": [
+      "G1-400",
+      "G1-402"
+     ],
+     "id": "que-se-passe-t-il-ensuite",
+     "title": "Que se passe-t-il ensuite ?",
+     "kind": "existing",
+     "line": "F.CP.14"
+    },
+    {
+     "point": "1:characters-setting-events",
+     "types": [
+      "G1-734"
+     ],
+     "id": "les-personnages",
+     "title": "Les personnages : le rusé, le peureux, le courageux",
+     "kind": "sibling",
+     "line": "F.CP.21"
+    },
+    {
+     "point": "1:pronouns",
+     "types": [
+      "G1-371",
+      "G1-372"
+     ],
+     "id": "qui-est-il",
+     "title": "Il, elle, le renard : de qui parle-t-on ?",
+     "kind": "existing",
+     "line": "F.CP.16 F.CP.64"
+    },
+    {
+     "point": "1:clues-and-smart-guesses",
+     "types": [
+      "G1-887"
+     ],
+     "id": "lire-entre-les-lignes",
+     "title": "Le texte ne le dit pas, mais je peux le deviner",
+     "kind": "sibling",
+     "line": "F.CP.17"
+    },
+    {
+     "point": "1:story-key-details",
+     "types": [
+      "G1-739"
+     ],
+     "id": "je-retourne-au-texte",
+     "title": "Je lis dix lignes et je prouve ma réponse",
+     "kind": "sibling",
+     "line": "F.CP.19 F.CP.18"
+    },
+    {
+     "point": "1:fix-up-strategies",
+     "types": [
+      "G1-747"
+     ],
+     "id": "un-mot-inconnu",
+     "title": "Un mot que je ne connais pas : que faire ?",
+     "kind": "sibling",
+     "line": "F.CP.15"
+    },
+    {
+     "point": "1:connections-and-comments",
+     "types": [
+      "G1-886"
+     ],
+     "id": "je-pense-a-un-autre-livre",
+     "title": "Cette histoire me fait penser à…",
+     "kind": "sibling",
+     "line": "F.CP.23"
+    }
+   ]
+  },
+  {
+   "id": "fr1-lit-vocabulaire",
+   "slug": "vocabulaire-cp-familles-contraires-synonymes-cp",
+   "title": "Des mots en familles, des mots contraires, des mots à deux sens",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Vocabulaire CP : familles et contraires | Séquence",
+   "metaDescription": "Français CP : {L} leçons en {W} semaines pour trouver familles, contraires et synonymes, suivre l'ordre alphabétique, choisir tu ou vous.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:words-by-category",
+     "types": [
+      "G2-651"
+     ],
+     "id": "ranger-et-justifier",
+     "title": "Je range les mots et j'explique mon tri",
+     "kind": "sibling",
+     "line": "F.CP.51 F.CP.53"
+    },
+    {
+     "point": "1:root-words",
+     "types": [
+      "G1-397"
+     ],
+     "id": "familles-de-mots",
+     "title": "Dent, dentiste, dentifrice : une famille de mots",
+     "kind": "existing",
+     "line": "F.CP.50 F.CP.59"
+    },
+    {
+     "point": "1:opposites",
+     "types": [
+      "G1-307",
+      "G1-335"
+     ],
+     "id": "les-contraires",
+     "title": "Les contraires",
+     "kind": "existing",
+     "line": "F.CP.52"
+    },
+    {
+     "point": "1:synonyms",
+     "types": [
+      "G1-395"
+     ],
+     "id": "les-synonymes",
+     "title": "Deux mots pour dire la même chose",
+     "kind": "existing",
+     "line": "F.CP.52"
+    },
+    {
+     "point": "1:shades-of-meaning",
+     "types": [
+      "G1-396"
+     ],
+     "id": "du-plus-faible-au-plus-fort",
+     "title": "Tiède, chaud, brûlant : je choisis le mot juste",
+     "kind": "existing",
+     "line": "F.CP.54 F.CP.47"
+    },
+    {
+     "point": "1:alphabetical-order",
+     "types": [
+      "G1-262",
+      "G1-264"
+     ],
+     "id": "ordre-alphabetique",
+     "title": "L'ordre alphabétique pour chercher dans le dictionnaire",
+     "kind": "existing",
+     "line": "F.CP.49"
+    },
+    {
+     "point": "K:two-meanings",
+     "types": [
+      "G2-652"
+     ],
+     "id": "mots-a-deux-sens",
+     "title": "La souris, la glace : un mot, deux sens",
+     "kind": "sibling",
+     "line": "F.CP.48"
+    },
+    {
+     "point": "1:tu-or-vous",
+     "needs": "fr-literacy-25",
+     "id": "tu-ou-vous",
+     "title": "Salut ou bonjour ? Tu ou vous ?",
+     "kind": "needs",
+     "line": "F.CP.46 F.CP.55"
+    }
+   ]
+  },
+  {
+   "id": "fr1-lit-sons-er-gn-ill-ail-ien",
+   "slug": "sons-er-gn-ill-ail-ien-ph-cp",
+   "title": "Les derniers sons : er, gn, ill, ail, ien, oin, ph, tion",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Lecture CP période 5 : er, gn, ill, ail | Séquence",
+   "metaDescription": "Français CP : {L} leçons en {W} semaines pour lire er, gn, ill, ail, ien, oin, ph et tion, lire plus vite et réussir une dictée de mots.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "er, ez, et",
+     "id": "son-er-ez-et",
+     "title": "À la fin du mot : er, ez, et",
+     "kind": "needs",
+     "line": "F.CP.3 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "gn",
+     "id": "son-gn",
+     "title": "Le son [gn]",
+     "kind": "needs",
+     "line": "F.CP.3 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "ill",
+     "id": "son-ill",
+     "title": "ill : fille, bille, papillon",
+     "kind": "needs",
+     "line": "F.CP.3 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "ail, eil, euil, ouil",
+     "id": "son-ail-eil-euil",
+     "title": "ail, eil, euil, ouil : portail, soleil, écureuil, grenouille",
+     "kind": "needs",
+     "line": "F.CP.3 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "ien, oin, ph",
+     "id": "son-ien-oin-ph",
+     "title": "ien, oin, ph : chien, foin, phare",
+     "kind": "needs",
+     "line": "F.CP.3 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "needs": "fr-literacy-16",
+     "needsAlso": "fr-literacy-17",
+     "unit": "y, x, w, tion",
+     "id": "y-x-w-tion",
+     "title": "y, x, w, tion : crayon, taxi, kiwi, addition",
+     "kind": "needs",
+     "line": "F.CP.3 F.CP.25 F.CP.8 F.CP.27"
+    },
+    {
+     "point": "1:syllables-split",
+     "types": [
+      "G1-327",
+      "G1-324"
+     ],
+     "id": "mots-longs",
+     "title": "Je lis les mots longs, syllabe par syllabe",
+     "kind": "existing",
+     "line": "F.CP.2 F.CP.8"
+    },
+    {
+     "point": "1:repeated-reading",
+     "types": [
+      "G1-786"
+     ],
+     "id": "lire-de-plus-en-plus-vite",
+     "title": "Trois lectures : je lis mieux, je lis plus vite",
+     "kind": "sibling",
+     "line": "F.CP.6 F.CP.7 F.CP.11"
+    },
+    {
+     "point": "1:dictation",
+     "needs": "fr-literacy-18",
+     "unit": "dictée de mots avec une lettre muette, puis une phrase",
+     "id": "dictee-de-mots",
+     "title": "Dictée de mots et d'une phrase",
+     "kind": "needs",
+     "line": "F.CP.28 F.CP.29 F.CP.56"
+    }
+   ]
+  },
+  {
+   "id": "fr1-lit-verbe-et-phrase",
+   "slug": "verbe-et-phrase-etre-et-avoir-cp",
+   "title": "Le verbe et la phrase : être, avoir, ne… pas",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Grammaire CP : être, avoir et la phrase | Séquence",
+   "metaDescription": "Français CP : {L} leçons en {W} semaines pour trouver qui fait l'action, conjuguer être et avoir au présent, écrire une phrase avec ne… pas.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:who-does-the-action",
+     "needs": "fr-literacy-26",
+     "unit": "le sujet et le verbe",
+     "id": "qui-fait-quoi",
+     "title": "Qui fait quoi ? Le chat dort, les chats dorment",
+     "kind": "needs",
+     "line": "F.CP.68 F.CP.61"
+    },
+    {
+     "point": "1:who-does-the-action",
+     "needs": "fr-literacy-26",
+     "unit": "hier, aujourd'hui, demain",
+     "id": "le-verbe-change",
+     "title": "Hier, aujourd'hui, demain : le verbe change",
+     "kind": "needs",
+     "line": "F.CP.68 F.CP.69"
+    },
+    {
+     "point": "1:to-be-and-to-have",
+     "needs": "fr-literacy-27",
+     "unit": "être",
+     "id": "etre-au-present",
+     "title": "Le verbe être au présent",
+     "kind": "needs",
+     "line": "F.CP.70 F.CP.69"
+    },
+    {
+     "point": "1:to-be-and-to-have",
+     "needs": "fr-literacy-27",
+     "unit": "avoir",
+     "id": "avoir-au-present",
+     "title": "Le verbe avoir au présent",
+     "kind": "needs",
+     "line": "F.CP.70 F.CP.69"
+    },
+    {
+     "point": "1:negative-sentences",
+     "needs": "fr-literacy-28",
+     "id": "ne-pas-et-exclamation",
+     "title": "Il pleut. Il ne pleut pas. Quelle pluie !",
+     "kind": "needs",
+     "line": "F.CP.63"
+    }
+   ]
+  },
+  {
+   "id": "fr1-lit-ecrire-ses-textes",
+   "slug": "production-d-ecrit-cp-premiers-textes-cp",
+   "title": "Écrire ses premiers textes",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Production d'écrit CP : premiers textes | Séquence",
+   "metaDescription": "Français CP : {L} leçons en {W} semaines pour écrire une phrase, une liste, un texte à la façon d'un auteur, une histoire en trois images.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:write-a-sentence",
+     "types": [
+      "G1-708"
+     ],
+     "id": "une-phrase-pour-une-image",
+     "title": "J'écris une phrase pour l'image",
+     "kind": "sibling",
+     "line": "F.CP.35 F.CP.36"
+    },
+    {
+     "point": "1:write-about-myself",
+     "types": [
+      "G1-740"
+     ],
+     "id": "j-ecris-sur-moi",
+     "title": "J'écris sur moi : je m'appelle, j'aime, je sais",
+     "kind": "sibling",
+     "line": "F.CP.36 F.CP.38"
+    },
+    {
+     "point": "1:list-and-note",
+     "types": [
+      "G1-741"
+     ],
+     "id": "une-liste-un-mot",
+     "title": "Une liste, un petit mot pour la maison",
+     "kind": "sibling",
+     "line": "F.CP.36 F.CP.34"
+    },
+    {
+     "point": "1:write-in-the-style-of",
+     "needs": "fr-literacy-29",
+     "id": "a-la-facon-de",
+     "title": "J'écris à la façon de… : une ritournelle de plus",
+     "kind": "needs",
+     "line": "F.CP.37"
+    },
+    {
+     "point": "1:story-writing",
+     "types": [
+      "G1-750"
+     ],
+     "id": "mon-histoire-en-trois-images",
+     "title": "Mon histoire en trois images",
+     "kind": "sibling",
+     "line": "F.CP.38 F.CP.39"
+    },
+    {
+     "point": "1:revise-and-edit-checklist",
+     "types": [
+      "G1-742"
+     ],
+     "id": "je-relis-j-ameliore",
+     "title": "Je relis, je corrige, j'améliore",
+     "kind": "sibling",
+     "line": "F.CP.40 F.CP.39"
+    }
+   ]
+  },
+  {
+   "id": "fr1-lit-livres-poesie-parole",
+   "slug": "livres-poesies-et-prise-de-parole-cp",
+   "title": "Livres, poésies et prise de parole",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "CP : poésie, livres et langage oral | Séquence",
+   "metaDescription": "Français CP : {L} leçons en {W} semaine pour réciter une poésie, présenter un objet, s'écouter, choisir un livre, tenir son carnet de lecteur.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "1:recite-poem",
+     "types": [
+      "G1-692"
+     ],
+     "id": "reciter-une-poesie",
+     "title": "Je récite une poésie",
+     "kind": "sibling",
+     "line": "F.CP.44 F.CP.13"
+    },
+    {
+     "point": "1:show-and-tell",
+     "types": [
+      "G1-737"
+     ],
+     "id": "quoi-de-neuf",
+     "title": "Quoi de neuf ? Je présente un objet",
+     "kind": "sibling",
+     "line": "F.CP.42 F.CP.44"
+    },
+    {
+     "point": "2:listen-and-comment",
+     "types": [
+      "G2-731"
+     ],
+     "id": "je-m-ecoute-je-progresse",
+     "title": "Je m'écoute, je reformule, je progresse",
+     "kind": "sibling",
+     "line": "F.CP.43"
+    },
+    {
+     "point": "2:library-visit",
+     "types": [
+      "G2-663"
+     ],
+     "id": "a-la-bibliotheque",
+     "title": "À la bibliothèque : je choisis mon livre",
+     "kind": "sibling",
+     "line": "F.CP.24 F.CP.22"
+    },
+    {
+     "point": "2:reading-journal",
+     "types": [
+      "G2-665"
+     ],
+     "id": "mon-carnet-de-lecteur",
+     "title": "Mon carnet de lecteur : les livres de l'année",
+     "kind": "sibling",
+     "line": "F.CP.20 F.CP.22"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "fr1-lit-bienvenue-au-cp",
+   "fr1-lit-premiers-sons",
+   "fr1-lit-sons-n-p-t-d-b-on-an",
+   "fr1-lit-cursive-et-copie",
+   "fr1-lit-sons-c-g-e-oi-eu-z",
+   "fr1-lit-lire-des-phrases",
+   "fr1-lit-nom-determinant-accords",
+   "fr1-lit-sons-in-au-en-ai-c-g-doux",
+   "fr1-lit-comprendre-des-histoires",
+   "fr1-lit-vocabulaire",
+   "fr1-lit-sons-er-gn-ill-ail-ien",
+   "fr1-lit-verbe-et-phrase",
+   "fr1-lit-ecrire-ses-textes",
+   "fr1-lit-livres-poesie-parole"
+  ]
+ }
+}

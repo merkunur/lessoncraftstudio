@@ -15,10 +15,10 @@
    "accessed": "2026-11-11",
    "sha256": "83321493e74b07cc4827aba17a1cd213e2de09fa3955ebea87148b7ae8aafa09",
    "version": "arrêté du 22-10-2024, BO n° 41 du 31 octobre 2024, annexe 1; in force from the rentrée 2025",
-   "band": "the programme speaks of ages: from 4 (M4), from 5 (M5, the year before CP)",
+   "band": "the programme speaks of ages: before 4 (M3, the petite section; grade P), from 4 (M4), from 5 (M5, the year before CP)",
    "ids": "this registry's own (the programme numbers nothing): document, year, place in the year; `domain` is the theme and the part the objective stands under",
    "citation": "Programme d’enseignement pour le développement et la structuration du langage oral et écrit de l’école maternelle (cycle 1). arrêté du 22-10-2024, BO n° 41 du 31 octobre 2024, annexe 1.",
-   "checkedAgainstPdf": "76 objectives read from the left column of 40 tables (the examples of the right column are not read); every table the document prints stands under a theme and a year and gives at least one objective, also the tables printed without a header row; no line that looks like an objective stands outside a table; each objective begins as a printed line of a second reading of the PDF"
+   "checkedAgainstPdf": "103 objectives read from the left column of 40 tables (the examples of the right column are not read); every table the document prints stands under a theme and a year and gives at least one objective, also the tables printed without a header row; no line that looks like an objective stands outside a table; each objective begins as a printed line of a second reading of the PDF"
   },
   {
    "key": "programme-2024-maternelle-mathematiques",
@@ -32,10 +32,10 @@
    "accessed": "2026-11-11",
    "sha256": "d1473025200ad2f5380d8c196b3099bf9d851f3d0eddaee1c0b2344a708c48fa",
    "version": "arrêté du 22-10-2024, BO n° 41 du 31 octobre 2024, annexe 2; in force from the rentrée 2025",
-   "band": "the programme speaks of ages: from 4 (M4), from 5 (M5, the year before CP)",
+   "band": "the programme speaks of ages: before 4 (M3, the petite section; grade P), from 4 (M4), from 5 (M5, the year before CP)",
    "ids": "this registry's own (the programme numbers nothing): document, year, place in the year; `domain` is the theme and the part the objective stands under",
    "citation": "Programme d’enseignement pour l’acquisition des premiers outils mathématiques de l’école maternelle (cycle 1). arrêté du 22-10-2024, BO n° 41 du 31 octobre 2024, annexe 2.",
-   "checkedAgainstPdf": "63 objectives read from the left column of 17 tables (the examples of the right column are not read); every table the document prints stands under a theme and a year and gives at least one objective, also the tables printed without a header row; no line that looks like an objective stands outside a table; each objective begins as a printed line of a second reading of the PDF"
+   "checkedAgainstPdf": "80 objectives read from the left column of 17 tables (the examples of the right column are not read); every table the document prints stands under a theme and a year and gives at least one objective, also the tables printed without a header row; no line that looks like an objective stands outside a table; each objective begins as a printed line of a second reading of the PDF"
   },
   {
    "key": "programme-2024-francais-cycle2",
@@ -104,9 +104,352 @@
    "ids": "this registry's own: section, A (attendu de fin de cycle) or C (connaissances et compétences associées), place",
    "citation": "Programme du cycle 2, en vigueur à la rentrée 2020. BO n° 31 du 30 juillet 2020.",
    "checkedAgainstPdf": "7 attendus de fin de cycle and 38 statements of the left column read, in 3 sections"
+  },
+  {
+   "key": "programme-2026-maternelle",
+   "short": "Programmes",
+   "subject": "preschool",
+   "title": "Programme d’enseignement de l’école maternelle (cycle 1)",
+   "part": "the domains \"Se repérer dans le temps et l’espace\" and \"Découvrir le monde du vivant, de la matière et des objets\", and the Préambule's section on living together",
+   "publisher": "Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale)",
+   "year": "2026",
+   "officialDocument": "https://www.education.gouv.fr/bo/2026/Hebdo19/MENE2608627A",
+   "readFrom": "https://www.education.gouv.fr/sites/default/files/document/annexe-programme-d-enseignement-de-l-ecole-maternelle-cycle-1-516107.pdf",
+   "accessed": "2026-12-21",
+   "sha256": "d4ef177c83542c287cd61b1be35b8cec2416b4a21e9396361623482e42905237",
+   "version": "arrêté du 16-4-2026 (JO du 6-5-2026), BO n° 19 du 7 mai 2026, annexe; in application from the rentrée 2026-2027 (it repeals the arrêté of 18 February 2015; the language and the mathematics of the cycle stay in the programmes of BO n° 41 of 31 October 2024)",
+   "band": "the programme speaks of ages: before 4 (M3) and from 4 (M4) are grade P, from 5 (M5, the year before CP) is grade K; the sentences of the Préambule hold for the whole cycle and stand in P",
+   "ids": "this registry's own (the programme numbers nothing): C1, the domain's place among the six (0 = Préambule), its part, the age, the place in that age; `domain` is the competence the objective stands under",
+   "objectives": "the left column \"Objectifs d’apprentissage\" of the tables (the \"Exemples de réussite\" are not read); of the Préambule, the sentences that say what the child learns by living and learning together",
+   "citation": "Programme d’enseignement de l’école maternelle (cycle 1). arrêté du 16-4-2026 (JO du 6-5-2026), BO n° 19 du 7 mai 2026, annexe.",
+   "checkedAgainstPdf": "129 objectives; the 69 tables of the four domains print 234 objectives (one dash each), all read, each table at least one; each wording stands in a second reading of the PDF (whole or line by line) and is found in the Bulletin officiel n° 19 itself, which also prints the arrêté"
+  },
+  {
+   "key": "programme-2026-maternelle-arts",
+   "short": "Programmes",
+   "subject": "arts",
+   "title": "Programme d’enseignement de l’école maternelle (cycle 1)",
+   "part": "the domain of the artistic activities (visual arts, sound and song, live performance): listed, not owed",
+   "publisher": "Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale)",
+   "year": "2026",
+   "officialDocument": "https://www.education.gouv.fr/bo/2026/Hebdo19/MENE2608627A",
+   "readFrom": "https://www.education.gouv.fr/sites/default/files/document/annexe-programme-d-enseignement-de-l-ecole-maternelle-cycle-1-516107.pdf",
+   "accessed": "2026-12-21",
+   "sha256": "d4ef177c83542c287cd61b1be35b8cec2416b4a21e9396361623482e42905237",
+   "version": "arrêté du 16-4-2026 (JO du 6-5-2026), BO n° 19 du 7 mai 2026, annexe; in application from the rentrée 2026-2027 (it repeals the arrêté of 18 February 2015; the language and the mathematics of the cycle stay in the programmes of BO n° 41 of 31 October 2024)",
+   "band": "the programme speaks of ages: before 4 (M3) and from 4 (M4) are grade P, from 5 (M5, the year before CP) is grade K; the sentences of the Préambule hold for the whole cycle and stand in P",
+   "ids": "this registry's own (the programme numbers nothing): C1, the domain's place among the six (0 = Préambule), its part, the age, the place in that age; `domain` is the competence the objective stands under",
+   "objectives": "the left column \"Objectifs d’apprentissage\" of the tables (the \"Exemples de réussite\" are not read)",
+   "citation": "Programme d’enseignement de l’école maternelle (cycle 1). arrêté du 16-4-2026 (JO du 6-5-2026), BO n° 19 du 7 mai 2026, annexe.",
+   "checkedAgainstPdf": "76 objectives; the 69 tables of the four domains print 234 objectives (one dash each), all read, each table at least one; each wording stands in a second reading of the PDF (whole or line by line) and is found in the Bulletin officiel n° 19 itself, which also prints the arrêté"
+  },
+  {
+   "key": "programme-2026-maternelle-pe",
+   "short": "Programmes",
+   "subject": "pe",
+   "title": "Programme d’enseignement de l’école maternelle (cycle 1)",
+   "part": "the domain of the physical activities: listed, not owed",
+   "publisher": "Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale)",
+   "year": "2026",
+   "officialDocument": "https://www.education.gouv.fr/bo/2026/Hebdo19/MENE2608627A",
+   "readFrom": "https://www.education.gouv.fr/sites/default/files/document/annexe-programme-d-enseignement-de-l-ecole-maternelle-cycle-1-516107.pdf",
+   "accessed": "2026-12-21",
+   "sha256": "d4ef177c83542c287cd61b1be35b8cec2416b4a21e9396361623482e42905237",
+   "version": "arrêté du 16-4-2026 (JO du 6-5-2026), BO n° 19 du 7 mai 2026, annexe; in application from the rentrée 2026-2027 (it repeals the arrêté of 18 February 2015; the language and the mathematics of the cycle stay in the programmes of BO n° 41 of 31 October 2024)",
+   "band": "the programme speaks of ages: before 4 (M3) and from 4 (M4) are grade P, from 5 (M5, the year before CP) is grade K; the sentences of the Préambule hold for the whole cycle and stand in P",
+   "ids": "this registry's own (the programme numbers nothing): C1, the domain's place among the six (0 = Préambule), its part, the age, the place in that age; `domain` is the competence the objective stands under",
+   "objectives": "the left column \"Objectifs d’apprentissage\" of the tables (the \"Exemples de réussite\" are not read)",
+   "citation": "Programme d’enseignement de l’école maternelle (cycle 1). arrêté du 16-4-2026 (JO du 6-5-2026), BO n° 19 du 7 mai 2026, annexe.",
+   "checkedAgainstPdf": "39 objectives; the 69 tables of the four domains print 234 objectives (one dash each), all read, each table at least one; each wording stands in a second reading of the PDF (whole or line by line) and is found in the Bulletin officiel n° 19 itself, which also prints the arrêté"
+  },
+  {
+   "key": "programme-2024-emc-cycle2",
+   "short": "Programmes",
+   "subject": "social",
+   "title": "Programme d’enseignement moral et civique du cours préparatoire à la classe terminale, cycle 2 (CP, CE1, CE2)",
+   "publisher": "Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale)",
+   "year": "2024",
+   "officialDocument": "https://www.education.gouv.fr/bo/2024/Hebdo24/MENE2413934A",
+   "readFrom": "https://www.education.gouv.fr/sites/default/files/ensel934_annexe_ok.pdf",
+   "accessed": "2026-12-21",
+   "sha256": "0f28566133a4d9b8a3da3ee5648fd3f2c1915fe25bea4d05aa8b9894a1544761",
+   "version": "arrêté du 29-5-2024 (JO du 12-6-2024), BO n° 24 du 13 juin 2024, annexe; in application for CP from the rentrée 2024, for CE1 from 2025, for CE2 from 2026-2027",
+   "band": "single years: CP (1), CE1 (2), CE2 (3)",
+   "ids": "this registry's own (the programme numbers nothing): year, section, place of the content in its section",
+   "objectives": "the middle column \"Contenus d’enseignement\" (the \"Notions abordées\" are key words, the \"Démarches et situations d’apprentissage possibles\" are suggestions to the teacher)",
+   "citation": "Programme d’enseignement moral et civique du cours préparatoire à la classe terminale des voies générale, technologique et professionnelle et des classes préparant au CAP. arrêté du 29-5-2024 (JO du 12-6-2024), BO n° 24 du 13 juin 2024, annexe.",
+   "checkedAgainstPdf": "35 contents read, one per bullet of the middle column, in 9 sections; each wording stands whole in a second reading of the PDF and is found in the Bulletin officiel n° 24 itself"
+  },
+  {
+   "key": "programme-2025-evar",
+   "short": "Programmes",
+   "subject": "social",
+   "title": "Programme d’éducation à la vie affective et relationnelle, école maternelle et cycle 2 (CP, CE1, CE2)",
+   "publisher": "Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale)",
+   "year": "2025",
+   "officialDocument": "https://www.education.gouv.fr/bo/2025/Hebdo6/MENE2503064A",
+   "readFrom": "https://www.education.gouv.fr/sites/default/files/Bulletin_officiel_MENJS_2025_02_06_BO6-1738835410.pdf",
+   "accessed": "2026-12-21",
+   "sha256": "65c1ab1f45201ad25ebc9d265d31b693996400776a8d7a80a6dfadf2f0979d7e",
+   "version": "arrêté du 3-2-2025 (JO du 5-2-2025), BO n° 6 du 6 février 2025, annexe; in application from the rentrée 2025-2026",
+   "band": "the ages and classes of the programme: before 4 (M3) and from 4 (M4) are grade P, from 5 (M5, the year before CP) is grade K, CP (1), CE1 (2), CE2 (3)",
+   "ids": "this registry's own (the programme numbers nothing): EV, age or class, the axis (1 to 3), place of the notion in its table; `domain` is the axis, the parent the \"Objectif d’apprentissage\"",
+   "objectives": "the left column \"Notions et compétences\" (the right column \"Propositions de démarches et d’activités\" is open suggestions to the teacher)",
+   "citation": "Un programme ambitieux : éduquer à la vie affective et relationnelle, et à la sexualité. arrêté du 3-2-2025 (JO du 5-2-2025), BO n° 6 du 6 février 2025, annexe.",
+   "checkedAgainstPdf": "68 notions and competences read, one per bullet of the left column (the pages print 68), under 18 objectives (three axes for each of the six ages and classes); each wording stands in a second reading of the Bulletin officiel (whole or line by line), those of the école maternelle also in the programme as the Ministry publishes it alone"
   }
  ],
  "nodes": [
+  {
+   "id": "ML.M3",
+   "f": "programme-2024-maternelle-langage",
+   "kind": "area",
+   "grade": "P",
+   "text": "Programme d’enseignement pour le développement et la structuration du langage oral et écrit de l’école maternelle (cycle 1) — école maternelle, avant 4 ans"
+  },
+  {
+   "id": "ML.M3.1",
+   "f": "programme-2024-maternelle-langage",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "ML.M3",
+   "domain": "Acquérir le langage oral › Enrichir son vocabulaire",
+   "text": "Comprendre, mémoriser, réemployer les mots des corpus enseignés (2 par période)."
+  },
+  {
+   "id": "ML.M3.2",
+   "f": "programme-2024-maternelle-langage",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "ML.M3",
+   "domain": "Acquérir le langage oral › Enrichir son vocabulaire",
+   "text": "Organiser les mots en catégorie et en réseau."
+  },
+  {
+   "id": "ML.M3.3",
+   "f": "programme-2024-maternelle-langage",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "ML.M3",
+   "domain": "Acquérir le langage oral › Développer sa syntaxe",
+   "text": "Diversifier les pronoms employés."
+  },
+  {
+   "id": "ML.M3.4",
+   "f": "programme-2024-maternelle-langage",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "ML.M3",
+   "domain": "Acquérir le langage oral › Développer sa syntaxe",
+   "text": "Construire à l’oral un système de temps de plus en plus efficace."
+  },
+  {
+   "id": "ML.M3.5",
+   "f": "programme-2024-maternelle-langage",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "ML.M3",
+   "domain": "Acquérir le langage oral › Développer sa syntaxe",
+   "text": "Formuler des énoncés de plus en plus complexes."
+  },
+  {
+   "id": "ML.M3.6",
+   "f": "programme-2024-maternelle-langage",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "ML.M3",
+   "domain": "Acquérir le langage oral › Articuler distinctement",
+   "text": "Articuler distinctement les couples de consonnes proches suivants : t/k, f/s, m/n."
+  },
+  {
+   "id": "ML.M3.7",
+   "f": "programme-2024-maternelle-langage",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "ML.M3",
+   "domain": "Acquérir le langage oral › Produire des discours variés",
+   "text": "Entrer en communication verbale avec un adulte ou un autre élève."
+  },
+  {
+   "id": "ML.M3.8",
+   "f": "programme-2024-maternelle-langage",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "ML.M3",
+   "domain": "Acquérir le langage oral › Produire des discours variés",
+   "text": "Dire ce qu’on fait."
+  },
+  {
+   "id": "ML.M3.9",
+   "f": "programme-2024-maternelle-langage",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "ML.M3",
+   "domain": "Acquérir le langage oral › Produire des discours variés",
+   "text": "Dire ce qu’on a fait et, peu à peu, ce qu’on va faire."
+  },
+  {
+   "id": "ML.M3.10",
+   "f": "programme-2024-maternelle-langage",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "ML.M3",
+   "domain": "Acquérir le langage oral › Produire des discours variés",
+   "text": "Prendre part à l’oralisation d’un court texte mémorisé."
+  },
+  {
+   "id": "ML.M3.11",
+   "f": "programme-2024-maternelle-langage",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "ML.M3",
+   "domain": "Passer de l’oral à l’écrit : se préparer à apprendre à lire › Acquérir les habiletés phonologiques et le principe alphabétique › Écouter, identifier, discriminer et reproduire des sons",
+   "text": "Identifier les sons de la langue, lors de situations d’écoute proposées par le professeur."
+  },
+  {
+   "id": "ML.M3.12",
+   "f": "programme-2024-maternelle-langage",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "ML.M3",
+   "domain": "Passer de l’oral à l’écrit : se préparer à apprendre à lire › Acquérir les habiletés phonologiques et le principe alphabétique › Écouter, identifier, discriminer et reproduire des sons",
+   "text": "Identifier un mot donné à l’oral dans une phrase, dans un texte."
+  },
+  {
+   "id": "ML.M3.13",
+   "f": "programme-2024-maternelle-langage",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "ML.M3",
+   "domain": "Passer de l’oral à l’écrit : se préparer à apprendre à lire › Acquérir les habiletés phonologiques et le principe alphabétique › Manipuler des syllabes orales puis des phonèmes",
+   "text": "Scander les syllabes d’un mot."
+  },
+  {
+   "id": "ML.M3.14",
+   "f": "programme-2024-maternelle-langage",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "ML.M3",
+   "domain": "Passer de l’oral à l’écrit : se préparer à apprendre à lire › Acquérir les habiletés phonologiques et le principe alphabétique › Manipuler des syllabes orales puis des phonèmes",
+   "text": "Dire des comptines courtes comprenant des phonèmes proches."
+  },
+  {
+   "id": "ML.M3.15",
+   "f": "programme-2024-maternelle-langage",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "ML.M3",
+   "domain": "Passer de l’oral à l’écrit : se préparer à apprendre à lire › Acquérir les habiletés phonologiques et le principe alphabétique › Connaitre le nom des lettres",
+   "text": "Reconnaitre et nommer certaines lettres de son prénom écrit en capitales."
+  },
+  {
+   "id": "ML.M3.16",
+   "f": "programme-2024-maternelle-langage",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "ML.M3",
+   "domain": "Passer de l’oral à l’écrit : se préparer à apprendre à lire › S’éveiller à la diversité linguistique › Écouter, identifier, discriminer et reproduire des sons",
+   "text": "Écouter des chants, des comptines, des histoires connues dans des versions en français et en langue étrangère."
+  },
+  {
+   "id": "ML.M3.17",
+   "f": "programme-2024-maternelle-langage",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "ML.M3",
+   "domain": "Passer de l’oral à l’écrit : se préparer à apprendre à lire › Initier un parcours de lecteur et une première culture littéraire › Découvrir les supports de l’écrit",
+   "text": "Repérer les outils fonctionnels utilisés quotidiennement en classe (étiquette du prénom, emploi du temps, affiches, etc.)."
+  },
+  {
+   "id": "ML.M3.18",
+   "f": "programme-2024-maternelle-langage",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "ML.M3",
+   "domain": "Passer de l’oral à l’écrit : se préparer à apprendre à lire › Initier un parcours de lecteur et une première culture littéraire › Découvrir les supports de l’écrit",
+   "text": "Reconnaitre quelques écrits utilisés et produits en classe (comptines, recettes, carnet de lecteur)."
+  },
+  {
+   "id": "ML.M3.19",
+   "f": "programme-2024-maternelle-langage",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "ML.M3",
+   "domain": "Passer de l’oral à l’écrit : se préparer à apprendre à lire › Initier un parcours de lecteur et une première culture littéraire › Comprendre des textes lus par le professeur",
+   "text": "Reconnaitre un personnage, le nommer et le situer dans les illustrations."
+  },
+  {
+   "id": "ML.M3.20",
+   "f": "programme-2024-maternelle-langage",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "ML.M3",
+   "domain": "Passer de l’oral à l’écrit : se préparer à apprendre à lire › Initier un parcours de lecteur et une première culture littéraire › Comprendre des textes lus par le professeur",
+   "text": "Comprendre des histoires où l’enchainement des actions peut être rattaché à des expériences connues de la vie quotidienne (le bain, le coucher, etc.)."
+  },
+  {
+   "id": "ML.M3.21",
+   "f": "programme-2024-maternelle-langage",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "ML.M3",
+   "domain": "Passer de l’oral à l’écrit : se préparer à apprendre à écrire › Apprendre le geste d’écriture",
+   "text": "Participer aux activités de motricité générale, de motricité fine et aux exercices de graphismes;"
+  },
+  {
+   "id": "ML.M3.22",
+   "f": "programme-2024-maternelle-langage",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "ML.M3",
+   "domain": "Passer de l’oral à l’écrit : se préparer à apprendre à écrire › Apprendre le geste d’écriture",
+   "text": "Guider son geste par le regard lorsqu’il trace ou écrit;"
+  },
+  {
+   "id": "ML.M3.23",
+   "f": "programme-2024-maternelle-langage",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "ML.M3",
+   "domain": "Passer de l’oral à l’écrit : se préparer à apprendre à écrire › Apprendre le geste d’écriture",
+   "text": "Prendre des repères spatiaux sur le support utilisé pour tracer."
+  },
+  {
+   "id": "ML.M3.24",
+   "f": "programme-2024-maternelle-langage",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "ML.M3",
+   "domain": "Passer de l’oral à l’écrit : se préparer à apprendre à écrire › Produire de premiers écrits › Passer de l’oral à l’écrit",
+   "text": "Percevoir que l’écrit encode l’oral."
+  },
+  {
+   "id": "ML.M3.25",
+   "f": "programme-2024-maternelle-langage",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "ML.M3",
+   "domain": "Passer de l’oral à l’écrit : se préparer à apprendre à écrire › Produire de premiers écrits › Passer de l’oral à l’écrit",
+   "text": "Utiliser un support écrit connu."
+  },
+  {
+   "id": "ML.M3.26",
+   "f": "programme-2024-maternelle-langage",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "ML.M3",
+   "domain": "Passer de l’oral à l’écrit : se préparer à apprendre à écrire › Produire de premiers écrits › Produire des écrits",
+   "text": "Mimer la posture et les gestes d’écriture de l’adulte lors de la production de traces qui s’apparentent à de l’écriture."
+  },
+  {
+   "id": "ML.M3.27",
+   "f": "programme-2024-maternelle-langage",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "ML.M3",
+   "domain": "Passer de l’oral à l’écrit : se préparer à apprendre à écrire › Produire de premiers écrits › Produire des écrits",
+   "text": "Tracer volontairement des signes abstraits dont on comprend qu’il ne s’agit pas de dessins, mais de lettres."
+  },
   {
    "id": "ML.M4",
    "f": "programme-2024-maternelle-langage",
@@ -804,6 +1147,166 @@
    "parent": "ML.M5",
    "domain": "Passer de l’oral à l’écrit : se préparer à apprendre à écrire › Produire de premiers écrits › Produire des écrits",
    "text": "Persévérer pour mener la production d’écrit à son terme : préparation, énonciation et révision."
+  },
+  {
+   "id": "MM.M3",
+   "f": "programme-2024-maternelle-mathematiques",
+   "kind": "area",
+   "grade": "P",
+   "text": "Programme d’enseignement pour l’acquisition des premiers outils mathématiques de l’école maternelle (cycle 1) — école maternelle, avant 4 ans"
+  },
+  {
+   "id": "MM.M3.1",
+   "f": "programme-2024-maternelle-mathematiques",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "MM.M3",
+   "domain": "Découvrir les nombres › Exprimer une quantité par un nombre",
+   "text": "Comprendre qu’une quantité d’objets ne dépend ni de la nature de ces objets ni de leur organisation spatiale."
+  },
+  {
+   "id": "MM.M3.2",
+   "f": "programme-2024-maternelle-mathematiques",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "MM.M3",
+   "domain": "Découvrir les nombres › Exprimer une quantité par un nombre",
+   "text": "Comprendre que :  si on ajoute un objet à une collection, le nombre qui désigne sa quantité est le suivant dans la suite orale des noms des nombres;  dans la suite orale des noms des nombres, chaque nombre s’obtient en ajoutant un au nombre précédent."
+  },
+  {
+   "id": "MM.M3.3",
+   "f": "programme-2024-maternelle-mathematiques",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "MM.M3",
+   "domain": "Découvrir les nombres › Exprimer une quantité par un nombre",
+   "text": "Dénombrer une collection d’objets (jusqu’à trois, voire quatre)."
+  },
+  {
+   "id": "MM.M3.4",
+   "f": "programme-2024-maternelle-mathematiques",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "MM.M3",
+   "domain": "Découvrir les nombres › Exprimer une quantité par un nombre",
+   "text": "Constituer une collection (jusqu’à trois, voire quatre objets) d’un cardinal donné."
+  },
+  {
+   "id": "MM.M3.5",
+   "f": "programme-2024-maternelle-mathematiques",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "MM.M3",
+   "domain": "Découvrir les nombres › Exprimer une quantité par un nombre",
+   "text": "Comparer des quantités."
+  },
+  {
+   "id": "MM.M3.6",
+   "f": "programme-2024-maternelle-mathematiques",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "MM.M3",
+   "domain": "Découvrir les nombres › Exprimer une quantité par un nombre",
+   "text": "Composer et décomposer des nombres (deux, trois, voire quatre)."
+  },
+  {
+   "id": "MM.M3.7",
+   "f": "programme-2024-maternelle-mathematiques",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "MM.M3",
+   "domain": "Découvrir les nombres › Exprimer une quantité par un nombre",
+   "text": "Manipuler et verbaliser des compositions et des décompositions de nombres. Cela permet d’installer le fait que, dans une composition, l’ordre ne compte pas; ces compositions et décompositions permettent de dénombrer plus efficacement que par le comptage un à un."
+  },
+  {
+   "id": "MM.M3.8",
+   "f": "programme-2024-maternelle-mathematiques",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "MM.M3",
+   "domain": "Découvrir les nombres › Exprimer une quantité par un nombre",
+   "text": "Associer une quantité, le nom d’un nombre et une écriture chiffrée."
+  },
+  {
+   "id": "MM.M3.9",
+   "f": "programme-2024-maternelle-mathematiques",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "MM.M3",
+   "domain": "Découvrir les nombres › Exprimer une quantité par un nombre",
+   "text": "Connaitre la comptine numérique de un à six."
+  },
+  {
+   "id": "MM.M3.10",
+   "f": "programme-2024-maternelle-mathematiques",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "MM.M3",
+   "domain": "Utiliser les nombres pour résoudre des problèmes",
+   "text": "Recherche du tout ou d’une partie dans un problème de parties-tout."
+  },
+  {
+   "id": "MM.M3.11",
+   "f": "programme-2024-maternelle-mathematiques",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "MM.M3",
+   "domain": "Explorer les solides et les formes planes",
+   "text": "Reconnaitre, trier et classer des objets selon leur forme."
+  },
+  {
+   "id": "MM.M3.12",
+   "f": "programme-2024-maternelle-mathematiques",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "MM.M3",
+   "domain": "Explorer les solides et les formes planes",
+   "text": "Percevoir l’invariance de la forme d’un objet par rapport aux déplacements qu’il peut subir."
+  },
+  {
+   "id": "MM.M3.13",
+   "f": "programme-2024-maternelle-mathematiques",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "MM.M3",
+   "domain": "Explorer les solides et les formes planes",
+   "text": "Reproduire des assemblages de solides ou de formes planes."
+  },
+  {
+   "id": "MM.M3.14",
+   "f": "programme-2024-maternelle-mathematiques",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "MM.M3",
+   "domain": "Explorer des grandeurs : la longueur, la masse › La longueur",
+   "text": "Reconnaitre un objet de même longueur qu’un objet donné."
+  },
+  {
+   "id": "MM.M3.15",
+   "f": "programme-2024-maternelle-mathematiques",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "MM.M3",
+   "domain": "Explorer des grandeurs : la longueur, la masse › La longueur",
+   "text": "Comparer des objets selon leur longueur."
+  },
+  {
+   "id": "MM.M3.16",
+   "f": "programme-2024-maternelle-mathematiques",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "MM.M3",
+   "domain": "Se familiariser avec les motifs organisés",
+   "text": "Mémoriser un motif répétitif très simple."
+  },
+  {
+   "id": "MM.M3.17",
+   "f": "programme-2024-maternelle-mathematiques",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "MM.M3",
+   "domain": "Se familiariser avec les motifs organisés",
+   "text": "Reproduire un motif répétitif à l’identique."
   },
   {
    "id": "MM.M4",
@@ -6333,6 +6836,3489 @@
    "grade": "1-3",
    "parent": "QM.3",
    "text": "Avoir acquis une familiarisation suffisante avec le traitement de texte et en faire un usage rationnel (en lien avec le français)."
+  },
+  {
+   "id": "C1.0",
+   "f": "programme-2026-maternelle",
+   "kind": "area",
+   "grade": "P",
+   "text": "Une école où les enfants apprennent et vivent ensemble"
+  },
+  {
+   "id": "C1.0.1",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.0",
+   "text": "Ils apprennent à repérer les rôles des différents adultes, la fonction des espaces dans la classe, dans l’école et les règles qui s’y rattachent."
+  },
+  {
+   "id": "C1.0.2",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.0",
+   "text": "Ils sont associés à certaines décisions les concernant et découvrent ainsi les fondements de la coopération et du débat."
+  },
+  {
+   "id": "C1.0.3",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.0",
+   "text": "Se construire comme personne singulière, c'est découvrir le rôle du groupe dans ses propres cheminements, participer à la réalisation de projets communs, apprendre à coopérer."
+  },
+  {
+   "id": "C1.0.4",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.0",
+   "text": "C'est progressivement partager des tâches et prendre des initiatives et des responsabilités au sein du groupe."
+  },
+  {
+   "id": "C1.0.5",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.0",
+   "text": "Par sa participation, l'élève acquiert le gout des activités collectives, prend du plaisir à confronter son point de vue à celui des autres."
+  },
+  {
+   "id": "C1.0.6",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.0",
+   "text": "Il apprend les règles de la communication et de l’échange."
+  },
+  {
+   "id": "C1.0.7",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.0",
+   "text": "Ainsi, l’élève peut trouver sa place dans le groupe, se faire reconnaitre comme une personne à part entière et éprouver le rôle des autres dans la construction des apprentissages."
+  },
+  {
+   "id": "C1.0.8",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.0",
+   "text": "Progressivement, les élèves sont conduits à participer à une élaboration collective de règles de vie adaptées à l’environnement local qu’il s’agisse de libertés régulées (s’exprimer, jouer, apprendre, faire des erreurs, etc.) ou d’instructions données (attendre son tour, partager les objets, ranger, respecter le matériel, etc.) au sein de la collectivité scolaire."
+  },
+  {
+   "id": "C1.0.9",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.0",
+   "text": "Une première sensibilité aux expériences sociales (sentiment d’empathie, expression du juste et de l’injuste) se construit."
+  },
+  {
+   "id": "C1.0.10",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.0",
+   "text": "Les professeurs développent la capacité des élèves à verbaliser, partager et réguler leurs émotions."
+  },
+  {
+   "id": "C1.2",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "area",
+   "grade": "P",
+   "text": "Agir, s’exprimer, comprendre à travers les activités physiques"
+  },
+  {
+   "id": "C1.2.1",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "C1.2",
+   "text": "Se déplacer"
+  },
+  {
+   "id": "C1.2.1.M3.1",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.2.1",
+   "domain": "Manipuler, courir, sauter, lancer, s’orienter",
+   "text": "Manipuler et lancer des objets avec des intentions motrices différentes."
+  },
+  {
+   "id": "C1.2.1.M3.2",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.2.1",
+   "domain": "Manipuler, courir, sauter, lancer, s’orienter",
+   "text": "Courir de manière variée et coordonnée."
+  },
+  {
+   "id": "C1.2.1.M3.3",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.2.1",
+   "domain": "Manipuler, courir, sauter, lancer, s’orienter",
+   "text": "Sauter sans élan un obstacle."
+  },
+  {
+   "id": "C1.2.1.M3.4",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.2.1",
+   "domain": "Manipuler, courir, sauter, lancer, s’orienter",
+   "text": "Se situer dans un espace proche et connu en utilisant des indices présents dans l’environnement."
+  },
+  {
+   "id": "C1.2.1.M4.1",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.2.1",
+   "domain": "Manipuler, courir, sauter, lancer, s’orienter",
+   "text": "Lancer loin de manière coordonnée."
+  },
+  {
+   "id": "C1.2.1.M4.2",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.2.1",
+   "domain": "Manipuler, courir, sauter, lancer, s’orienter",
+   "text": "Courir vite en ligne droite sur une distance ou une durée courte."
+  },
+  {
+   "id": "C1.2.1.M4.3",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.2.1",
+   "domain": "Manipuler, courir, sauter, lancer, s’orienter",
+   "text": "Sauter sans élan plusieurs obstacles."
+  },
+  {
+   "id": "C1.2.1.M4.4",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.2.1",
+   "domain": "Manipuler, courir, sauter, lancer, s’orienter",
+   "text": "Se situer dans un espace élargi et connu grâce à des indices prélevés dans l’environnement."
+  },
+  {
+   "id": "C1.2.1.M5.1",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.2.1",
+   "domain": "Manipuler, courir, sauter, lancer, s’orienter",
+   "text": "Lancer loin et avec précision différents objets."
+  },
+  {
+   "id": "C1.2.1.M5.2",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.2.1",
+   "domain": "Manipuler, courir, sauter, lancer, s’orienter",
+   "text": "Courir de plus en plus longtemps sans s’arrêter."
+  },
+  {
+   "id": "C1.2.1.M5.3",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.2.1",
+   "domain": "Manipuler, courir, sauter, lancer, s’orienter",
+   "text": "Courir vite et franchir un obstacle sur une distance courte."
+  },
+  {
+   "id": "C1.2.1.M5.4",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.2.1",
+   "domain": "Manipuler, courir, sauter, lancer, s’orienter",
+   "text": "Coordonner ses actions et ses déplacements pour lancer et pour sauter haut ou loin."
+  },
+  {
+   "id": "C1.2.1.M5.5",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.2.1",
+   "domain": "Manipuler, courir, sauter, lancer, s’orienter",
+   "text": "Se situer dans un milieu moins connu grâce à des indices prélevés dans l’environnement."
+  },
+  {
+   "id": "C1.2.2",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "C1.2",
+   "text": "Construire des équilibres"
+  },
+  {
+   "id": "C1.2.2.M3.1",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.2.2",
+   "domain": "Tourner, se suspendre, se renverser, grimper, rouler, glisser, nager",
+   "text": "Développer de nouveaux équilibres par des modes de déplacement variés."
+  },
+  {
+   "id": "C1.2.2.M3.2",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.2.2",
+   "domain": "Tourner, se suspendre, se renverser, grimper, rouler, glisser, nager",
+   "text": "Développer de nouveaux équilibres dans des environnements de pratiques inhabituels et sécurisés."
+  },
+  {
+   "id": "C1.2.2.M4.1",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.2.2",
+   "domain": "Tourner, se suspendre, se renverser, grimper, rouler, glisser, nager",
+   "text": "Développer de nouveaux équilibres par des déplacements impliquant une perte de repères habituels."
+  },
+  {
+   "id": "C1.2.2.M4.2",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.2.2",
+   "domain": "Tourner, se suspendre, se renverser, grimper, rouler, glisser, nager",
+   "text": "Comprendre l’intérêt des règles de sécurité dans des activités et environnements inhabituels."
+  },
+  {
+   "id": "C1.2.2.M5.1",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.2.2",
+   "domain": "Tourner, se suspendre, se renverser, grimper, rouler, glisser, nager",
+   "text": "Construire de nouveaux équilibres par des déplacements impliquant une combinaison d’actions."
+  },
+  {
+   "id": "C1.2.2.M5.2",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.2.2",
+   "domain": "Tourner, se suspendre, se renverser, grimper, rouler, glisser, nager",
+   "text": "Explorer le milieu aquatique et développer une nouvelle locomotion dans l’eau."
+  },
+  {
+   "id": "C1.2.2.M5.3",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.2.2",
+   "domain": "Tourner, se suspendre, se renverser, grimper, rouler, glisser, nager",
+   "text": "Respecter les règles de sécurité pour soi et pour les autres."
+  },
+  {
+   "id": "C1.2.3",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "C1.2",
+   "text": "S’exprimer avec son corps"
+  },
+  {
+   "id": "C1.2.3.M3.1",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.2.3",
+   "domain": "Explorer, s’exprimer, danser, observer",
+   "text": "Découvrir et explorer le mouvement comme vecteur d’expression."
+  },
+  {
+   "id": "C1.2.3.M3.2",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.2.3",
+   "domain": "Explorer, s’exprimer, danser, observer",
+   "text": "Oser s’exprimer avec son corps seul et avec les autres en répondant à une consigne simple."
+  },
+  {
+   "id": "C1.2.3.M3.3",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.2.3",
+   "domain": "Explorer, s’exprimer, danser, observer",
+   "text": "Observer pour produire et reproduire un ou plusieurs mouvements avec une intention d’expression."
+  },
+  {
+   "id": "C1.2.3.M4.1",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.2.3",
+   "domain": "Explorer, s’exprimer, danser, observer",
+   "text": "Découvrir et explorer le geste dansé."
+  },
+  {
+   "id": "C1.2.3.M4.2",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.2.3",
+   "domain": "Explorer, s’exprimer, danser, observer",
+   "text": "Découvrir l’espace scénique."
+  },
+  {
+   "id": "C1.2.3.M4.3",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.2.3",
+   "domain": "Explorer, s’exprimer, danser, observer",
+   "text": "Développer une posture de spectateur et de spectatrice actifs."
+  },
+  {
+   "id": "C1.2.3.M5.1",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.2.3",
+   "domain": "Explorer, s’exprimer, danser, observer",
+   "text": "Enrichir le geste dansé par de nouvelles coordinations motrices, issues également des arts du cirque."
+  },
+  {
+   "id": "C1.2.3.M5.2",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.2.3",
+   "domain": "Explorer, s’exprimer, danser, observer",
+   "text": "Explorer l’ensemble de l’espace scénique en variant les inducteurs (objets, mondes sonores, modes de déplacements, etc.) pour créer des effets."
+  },
+  {
+   "id": "C1.2.3.M5.3",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.2.3",
+   "domain": "Explorer, s’exprimer, danser, observer",
+   "text": "Danser, seul ou à plusieurs, en créant et en reproduisant un ou plusieurs gestes et déplacements."
+  },
+  {
+   "id": "C1.2.3.M5.4",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.2.3",
+   "domain": "Explorer, s’exprimer, danser, observer",
+   "text": "Adopter une posture de spectateur et de spectatrice actifs."
+  },
+  {
+   "id": "C1.2.4",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "C1.2",
+   "text": "Coopérer et s’opposer"
+  },
+  {
+   "id": "C1.2.4.M3.1",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.2.4",
+   "domain": "Coopérer, s’opposer, respecter",
+   "text": "Comprendre et s’approprier un rôle dans les formes de jeu les plus simples."
+  },
+  {
+   "id": "C1.2.4.M3.2",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.2.4",
+   "domain": "Coopérer, s’opposer, respecter",
+   "text": "Explorer différents jeux moteurs vécus en interindividuel ou en collectif."
+  },
+  {
+   "id": "C1.2.4.M3.3",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.2.4",
+   "domain": "Coopérer, s’opposer, respecter",
+   "text": "Éprouver le plaisir de jouer dans le respect des autres et des règles communes."
+  },
+  {
+   "id": "C1.2.4.M4.1",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.2.4",
+   "domain": "Coopérer, s’opposer, respecter",
+   "text": "Jouer en coopérant."
+  },
+  {
+   "id": "C1.2.4.M4.2",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.2.4",
+   "domain": "Coopérer, s’opposer, respecter",
+   "text": "Jouer en exerçant des rôles différents : attaquant, attaquante et défenseur, défenseuse."
+  },
+  {
+   "id": "C1.2.4.M4.3",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.2.4",
+   "domain": "Coopérer, s’opposer, respecter",
+   "text": "Coopérer dans le respect des autres et des règles communes."
+  },
+  {
+   "id": "C1.2.4.M5.1",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.2.4",
+   "domain": "Coopérer, s’opposer, respecter",
+   "text": "Élaborer seul ou à plusieurs des stratégies pour gagner un jeu."
+  },
+  {
+   "id": "C1.2.4.M5.2",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.2.4",
+   "domain": "Coopérer, s’opposer, respecter",
+   "text": "Jouer en exerçant des rôles différents : attaquant, attaquante, défenseur, défenseuse et arbitre."
+  },
+  {
+   "id": "C1.2.4.M5.3",
+   "f": "programme-2026-maternelle-pe",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.2.4",
+   "domain": "Coopérer, s’opposer, respecter",
+   "text": "Éprouver le plaisir de coopérer et de s’opposer dans le respect des autres et des règles communes."
+  },
+  {
+   "id": "C1.3",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "area",
+   "grade": "P",
+   "text": "Agir, s’exprimer, comprendre à travers les activités artistiques"
+  },
+  {
+   "id": "C1.3.1",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "C1.3",
+   "text": "Arts visuels"
+  },
+  {
+   "id": "C1.3.1.M3.1",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.1",
+   "domain": "Dessiner",
+   "text": "S’exercer au dessin pour développer son habileté motrice."
+  },
+  {
+   "id": "C1.3.1.M3.2",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.1",
+   "domain": "Dessiner",
+   "text": "S’exercer progressivement au dessin avec une intention de représentation."
+  },
+  {
+   "id": "C1.3.1.M3.3",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.1",
+   "domain": "S’exercer au graphisme artistique",
+   "text": "Explorer des gestes et commencer à les associer à des types de tracés précis."
+  },
+  {
+   "id": "C1.3.1.M3.4",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.1",
+   "domain": "S’exercer au graphisme artistique",
+   "text": "Repérer des motifs graphiques issus de son environnement proche."
+  },
+  {
+   "id": "C1.3.1.M3.5",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.1",
+   "domain": "S’exercer au graphisme artistique",
+   "text": "Découvrir des expressions graphiques dans des œuvres d’art."
+  },
+  {
+   "id": "C1.3.1.M3.6",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.1",
+   "domain": "Réaliser des compositions planes ou en volume",
+   "text": "Explorer l’usage des outils et observer leurs effets sur le geste."
+  },
+  {
+   "id": "C1.3.1.M3.7",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.1",
+   "domain": "Réaliser des compositions planes ou en volume",
+   "text": "Utiliser différents médiums et observer leurs effets sur les couleurs, les formes et les volumes."
+  },
+  {
+   "id": "C1.3.1.M3.8",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.1",
+   "domain": "Réaliser des compositions planes ou en volume",
+   "text": "Expérimenter la résistance de certains matériaux."
+  },
+  {
+   "id": "C1.3.1.M3.9",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.1",
+   "domain": "Réaliser des compositions planes ou en volume",
+   "text": "Réaliser individuellement ou collectivement une production plastique en volume."
+  },
+  {
+   "id": "C1.3.1.M3.10",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.1",
+   "domain": "Observer, comprendre et transformer des images",
+   "text": "Apprendre à regarder avec attention et à identifier des éléments visuels."
+  },
+  {
+   "id": "C1.3.1.M3.11",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.1",
+   "domain": "Observer, comprendre et transformer des images",
+   "text": "Découvrir quelques éléments constitutifs d’une illustration."
+  },
+  {
+   "id": "C1.3.1.M4.1",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.1",
+   "domain": "Dessiner",
+   "text": "Expérimenter la diversité des outils, des supports, des matériaux et faire des choix."
+  },
+  {
+   "id": "C1.3.1.M4.2",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.1",
+   "domain": "Dessiner",
+   "text": "S’exercer au dessin avec une intention de représentation."
+  },
+  {
+   "id": "C1.3.1.M4.3",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.1",
+   "domain": "S’exercer au graphisme artistique",
+   "text": "Exercer et développer sa motricité fine."
+  },
+  {
+   "id": "C1.3.1.M4.4",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.1",
+   "domain": "S’exercer au graphisme artistique",
+   "text": "Repérer des motifs graphiques issus de son environnement."
+  },
+  {
+   "id": "C1.3.1.M4.5",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.1",
+   "domain": "S’exercer au graphisme artistique",
+   "text": "Reproduire et créer des motifs de plus en plus élaborés."
+  },
+  {
+   "id": "C1.3.1.M4.6",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.1",
+   "domain": "Réaliser des compositions planes ou en volume",
+   "text": "S’approprier les constituants plastiques (couleurs, formes, matières, rythmes, etc.)."
+  },
+  {
+   "id": "C1.3.1.M4.7",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.1",
+   "domain": "Réaliser des compositions planes ou en volume",
+   "text": "Réaliser une composition en deux ou trois dimensions en fonction d’un projet individuel ou collectif."
+  },
+  {
+   "id": "C1.3.1.M4.8",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.1",
+   "domain": "Réaliser des compositions planes ou en volume",
+   "text": "Découvrir différentes formes d’expression artistique."
+  },
+  {
+   "id": "C1.3.1.M4.9",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.1",
+   "domain": "Observer, comprendre et transformer des images",
+   "text": "Différencier une image fixe d’une image animée."
+  },
+  {
+   "id": "C1.3.1.M4.10",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.1",
+   "domain": "Observer, comprendre et transformer des images",
+   "text": "Fabriquer des images à partir d’images existantes."
+  },
+  {
+   "id": "C1.3.1.M4.11",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.1",
+   "domain": "Observer, comprendre et transformer des images",
+   "text": "Identifier et nommer des éléments graphiques d’une illustration."
+  },
+  {
+   "id": "C1.3.1.M5.1",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.3.1",
+   "domain": "Dessiner",
+   "text": "Dessiner pour représenter sur la base d’un modèle."
+  },
+  {
+   "id": "C1.3.1.M5.2",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.3.1",
+   "domain": "Dessiner",
+   "text": "Dessiner pour représenter un personnage ou un évènement fictif."
+  },
+  {
+   "id": "C1.3.1.M5.3",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.3.1",
+   "domain": "Dessiner",
+   "text": "Participer à la réalisation d’une œuvre collective à partir d’une consigne ou d’un problème à résoudre."
+  },
+  {
+   "id": "C1.3.1.M5.4",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.3.1",
+   "domain": "Dessiner",
+   "text": "Utiliser le vocabulaire spécifique au dessin."
+  },
+  {
+   "id": "C1.3.1.M5.5",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.3.1",
+   "domain": "S’exercer au graphisme artistique",
+   "text": "Transformer ou détourner des motifs du répertoire de la classe pour observer les effets produits."
+  },
+  {
+   "id": "C1.3.1.M5.6",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.3.1",
+   "domain": "S’exercer au graphisme artistique",
+   "text": "Créer de nouveaux motifs."
+  },
+  {
+   "id": "C1.3.1.M5.7",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.3.1",
+   "domain": "S’exercer au graphisme artistique",
+   "text": "Réaliser une composition à partir de plusieurs contraintes."
+  },
+  {
+   "id": "C1.3.1.M5.8",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.3.1",
+   "domain": "Réaliser des compositions planes ou en volume",
+   "text": "Réaliser des compositions plastiques, seul ou en petit groupe, en choisissant et combinant des matériaux et en réinvestissant des techniques et des procédés."
+  },
+  {
+   "id": "C1.3.1.M5.9",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.3.1",
+   "domain": "Réaliser des compositions planes ou en volume",
+   "text": "Se familiariser avec différentes formes d’expression artistique."
+  },
+  {
+   "id": "C1.3.1.M5.10",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.3.1",
+   "domain": "Observer, comprendre et transformer des images",
+   "text": "Différencier des types d’images (portrait, paysage, nature morte, etc.)."
+  },
+  {
+   "id": "C1.3.1.M5.11",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.3.1",
+   "domain": "Observer, comprendre et transformer des images",
+   "text": "Identifier et nommer des éléments esthétiques d’une illustration."
+  },
+  {
+   "id": "C1.3.2",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "C1.3",
+   "text": "Les univers sonores"
+  },
+  {
+   "id": "C1.3.2.M3.1",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.2",
+   "domain": "Jouer avec sa voix et acquérir un répertoire de comptines et de chansons",
+   "text": "Dépasser les usages courants de la voix."
+  },
+  {
+   "id": "C1.3.2.M3.2",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.2",
+   "domain": "Jouer avec sa voix et acquérir un répertoire de comptines et de chansons",
+   "text": "Chanter en se faisant comprendre des autres."
+  },
+  {
+   "id": "C1.3.2.M3.3",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.2",
+   "domain": "Jouer avec sa voix et acquérir un répertoire de comptines et de chansons",
+   "text": "Dire ou chanter au moins cinq comptines."
+  },
+  {
+   "id": "C1.3.2.M3.4",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.2",
+   "domain": "Explorer des instruments, utiliser les sonorités du corps",
+   "text": "Explorer les possibilités sonores de son corps, d’objets et d’instruments."
+  },
+  {
+   "id": "C1.3.2.M3.5",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.2",
+   "domain": "Explorer des instruments, utiliser les sonorités du corps",
+   "text": "Découvrir les possibilités expressives de son corps, d’objets et d’instruments."
+  },
+  {
+   "id": "C1.3.2.M3.6",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.2",
+   "domain": "Explorer des instruments, utiliser les sonorités du corps",
+   "text": "Observer et commenter ce que font les camarades de classe pour produire des sons avec leur corps, des objets et des instruments."
+  },
+  {
+   "id": "C1.3.2.M3.7",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.2",
+   "domain": "Affiner son écoute",
+   "text": "Traduire la musique entendue en mouvements."
+  },
+  {
+   "id": "C1.3.2.M3.8",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.2",
+   "domain": "Affiner son écoute",
+   "text": "Développer une posture d’écoute."
+  },
+  {
+   "id": "C1.3.2.M4.1",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.2",
+   "domain": "Jouer avec sa voix et acquérir un répertoire de comptines et de chansons",
+   "text": "Découvrir et explorer la richesse de sa voix."
+  },
+  {
+   "id": "C1.3.2.M4.2",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.2",
+   "domain": "Jouer avec sa voix et acquérir un répertoire de comptines et de chansons",
+   "text": "Chanter en exprimant une émotion."
+  },
+  {
+   "id": "C1.3.2.M4.3",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.2",
+   "domain": "Jouer avec sa voix et acquérir un répertoire de comptines et de chansons",
+   "text": "Dire ou chanter au moins huit comptines ou chants, en réinvestissant les comptines apprises l’année précédente."
+  },
+  {
+   "id": "C1.3.2.M4.4",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.2",
+   "domain": "Explorer des instruments, utiliser les sonorités du corps",
+   "text": "Produire des sons à partir de son corps, d’objets et d’instruments."
+  },
+  {
+   "id": "C1.3.2.M4.5",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.2",
+   "domain": "Explorer des instruments, utiliser les sonorités du corps",
+   "text": "Adapter son geste pour produire un son en fonction d’une consigne."
+  },
+  {
+   "id": "C1.3.2.M4.6",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.2",
+   "domain": "Explorer des instruments, utiliser les sonorités du corps",
+   "text": "Reproduire un rythme simple collectivement."
+  },
+  {
+   "id": "C1.3.2.M4.7",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.2",
+   "domain": "Affiner son écoute",
+   "text": "Traduire la musique entendue en mouvements et en mots."
+  },
+  {
+   "id": "C1.3.2.M4.8",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.2",
+   "domain": "Affiner son écoute",
+   "text": "Exprimer ses émotions après l’écoute d’un extrait musical."
+  },
+  {
+   "id": "C1.3.2.M4.9",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.2",
+   "domain": "Affiner son écoute",
+   "text": "Découvrir au moins deux œuvres musicales patrimoniales."
+  },
+  {
+   "id": "C1.3.2.M5.1",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.3.2",
+   "domain": "Jouer avec sa voix et acquérir un répertoire de comptines et de chansons",
+   "text": "Développer et affirmer son inventivité avec sa voix."
+  },
+  {
+   "id": "C1.3.2.M5.2",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.3.2",
+   "domain": "Jouer avec sa voix et acquérir un répertoire de comptines et de chansons",
+   "text": "Trouver sa place dans un collectif chantant."
+  },
+  {
+   "id": "C1.3.2.M5.3",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.3.2",
+   "domain": "Jouer avec sa voix et acquérir un répertoire de comptines et de chansons",
+   "text": "Dire ou chanter au moins dix comptines ou chants, en réinvestissant ceux appris les années antérieures."
+  },
+  {
+   "id": "C1.3.2.M5.4",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.3.2",
+   "domain": "Explorer des instruments, utiliser les sonorités du corps",
+   "text": "Explorer le lien entre le son et le geste."
+  },
+  {
+   "id": "C1.3.2.M5.5",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.3.2",
+   "domain": "Explorer des instruments, utiliser les sonorités du corps",
+   "text": "Créer un paysage sonore en répondant à une consigne simple avec son corps, des objets ou des instruments."
+  },
+  {
+   "id": "C1.3.2.M5.6",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.3.2",
+   "domain": "Explorer des instruments, utiliser les sonorités du corps",
+   "text": "Créer collectivement une production musicale."
+  },
+  {
+   "id": "C1.3.2.M5.7",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.3.2",
+   "domain": "Affiner son écoute",
+   "text": "Traduire la musique entendue en dessin."
+  },
+  {
+   "id": "C1.3.2.M5.8",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.3.2",
+   "domain": "Affiner son écoute",
+   "text": "Écouter une œuvre musicale patrimoniale pour repérer des éléments musicaux significatifs."
+  },
+  {
+   "id": "C1.3.2.M5.9",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.3.2",
+   "domain": "Affiner son écoute",
+   "text": "Connaitre au moins trois œuvres musicales patrimoniales."
+  },
+  {
+   "id": "C1.3.3",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "C1.3",
+   "text": "Le spectacle vivant"
+  },
+  {
+   "id": "C1.3.3.M3.1",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.3",
+   "domain": "Pratiquer",
+   "text": "Découvrir différentes façons d’exprimer ses émotions par le corps."
+  },
+  {
+   "id": "C1.3.3.M3.2",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.3",
+   "domain": "Pratiquer",
+   "text": "Découvrir des rôles simples."
+  },
+  {
+   "id": "C1.3.3.M3.3",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.3",
+   "domain": "Pratiquer",
+   "text": "Découvrir le jeu dans une mise en scène collective."
+  },
+  {
+   "id": "C1.3.3.M3.4",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.3",
+   "domain": "Fréquenter et devenir spectateur et spectatrice",
+   "text": "Découvrir des œuvres adaptées."
+  },
+  {
+   "id": "C1.3.3.M3.5",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.3",
+   "domain": "Fréquenter et devenir spectateur et spectatrice",
+   "text": "Découvrir l’espace scénique."
+  },
+  {
+   "id": "C1.3.3.M4.1",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.3",
+   "domain": "Pratiquer",
+   "text": "Se familiariser avec l’expression des émotions par le corps et la voix."
+  },
+  {
+   "id": "C1.3.3.M4.2",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.3",
+   "domain": "Pratiquer",
+   "text": "Se familiariser avec des rôles simples."
+  },
+  {
+   "id": "C1.3.3.M4.3",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.3",
+   "domain": "Pratiquer",
+   "text": "Se familiariser avec le jeu dans une mise en scène collective."
+  },
+  {
+   "id": "C1.3.3.M4.4",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.3",
+   "domain": "Fréquenter et devenir spectateur et spectatrice",
+   "text": "Se familiariser avec l’espace scénique."
+  },
+  {
+   "id": "C1.3.3.M4.5",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.3",
+   "domain": "Fréquenter et devenir spectateur et spectatrice",
+   "text": "Se familiariser avec des œuvres adaptées."
+  },
+  {
+   "id": "C1.3.3.M4.6",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.3.3",
+   "domain": "Fréquenter et devenir spectateur et spectatrice",
+   "text": "Rencontrer des artistes."
+  },
+  {
+   "id": "C1.3.3.M5.1",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.3.3",
+   "domain": "Pratiquer",
+   "text": "Explorer des enchainements d’émotions par le corps et la voix."
+  },
+  {
+   "id": "C1.3.3.M5.2",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.3.3",
+   "domain": "Pratiquer",
+   "text": "Explorer des rôles simples."
+  },
+  {
+   "id": "C1.3.3.M5.3",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.3.3",
+   "domain": "Pratiquer",
+   "text": "Explorer le jeu dans une mise en scène collective."
+  },
+  {
+   "id": "C1.3.3.M5.4",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.3.3",
+   "domain": "Fréquenter et devenir spectateur et spectatrice",
+   "text": "Explorer l’espace scénique."
+  },
+  {
+   "id": "C1.3.3.M5.5",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.3.3",
+   "domain": "Fréquenter et devenir spectateur et spectatrice",
+   "text": "Explorer des œuvres adaptées."
+  },
+  {
+   "id": "C1.3.3.M5.6",
+   "f": "programme-2026-maternelle-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.3.3",
+   "domain": "Fréquenter et devenir spectateur et spectatrice",
+   "text": "Rencontrer des artistes et des professionnels."
+  },
+  {
+   "id": "C1.5",
+   "f": "programme-2026-maternelle",
+   "kind": "area",
+   "grade": "P",
+   "text": "Se repérer dans le temps et l’espace"
+  },
+  {
+   "id": "C1.5.1",
+   "f": "programme-2026-maternelle",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "C1.5",
+   "text": "Se repérer dans le temps"
+  },
+  {
+   "id": "C1.5.1.M3.1",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.1",
+   "text": "Acquérir les premiers repères temporels."
+  },
+  {
+   "id": "C1.5.1.M3.2",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.1",
+   "text": "Identifier les principaux moments d’une journée."
+  },
+  {
+   "id": "C1.5.1.M3.3",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.1",
+   "text": "Connaitre quelques marqueurs temporels."
+  },
+  {
+   "id": "C1.5.1.M3.4",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.1",
+   "text": "Aborder la notion de saison à partir de quelques faits observables."
+  },
+  {
+   "id": "C1.5.1.M3.5",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.1",
+   "domain": "S’approprier la notion de chronologie",
+   "text": "Situer des moments de la journée les uns par rapport aux autres et commencer à utiliser le présent, le passé composé, le présent à valeur de futur proche."
+  },
+  {
+   "id": "C1.5.1.M3.6",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.1",
+   "domain": "S’approprier la notion de chronologie",
+   "text": "Ordonner entre eux des moments rituels vécus."
+  },
+  {
+   "id": "C1.5.1.M3.7",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.1",
+   "domain": "S’approprier la notion de chronologie",
+   "text": "Comprendre et restituer le déroulement d’évènements quotidiens au sein d’une histoire simple."
+  },
+  {
+   "id": "C1.5.1.M3.8",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.1",
+   "domain": "S’approprier la notion de chronologie",
+   "text": "Se projeter dans l’action que l’on choisit d’effectuer."
+  },
+  {
+   "id": "C1.5.1.M3.9",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.1",
+   "domain": "S’approprier la notion de chronologie",
+   "text": "Commencer à planifier deux activités."
+  },
+  {
+   "id": "C1.5.1.M3.10",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.1",
+   "domain": "Construire la notion de durée",
+   "text": "Attendre avant d’obtenir ce que l’on souhaite."
+  },
+  {
+   "id": "C1.5.1.M3.11",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.1",
+   "domain": "Construire la notion de durée",
+   "text": "Repérer le début et la fin d’une activité."
+  },
+  {
+   "id": "C1.5.1.M3.12",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.1",
+   "domain": "Construire la notion de durée",
+   "text": "Connaitre quelques mots qui font référence à la durée."
+  },
+  {
+   "id": "C1.5.1.M4.1",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.1",
+   "text": "Énoncer le moment de la journée où l’on se situe."
+  },
+  {
+   "id": "C1.5.1.M4.2",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.1",
+   "text": "Établir des jours qui servent de repères dans la semaine."
+  },
+  {
+   "id": "C1.5.1.M4.3",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.1",
+   "text": "Savoir que la semaine est une suite de sept jours."
+  },
+  {
+   "id": "C1.5.1.M4.4",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.1",
+   "text": "Employer le présent, le futur, le passé composé et commencer éventuellement à employer l’imparfait pour évoquer des évènements et les resituer dans le temps."
+  },
+  {
+   "id": "C1.5.1.M4.5",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.1",
+   "text": "Approfondir la notion de saison par des observations sur la végétation et le climat."
+  },
+  {
+   "id": "C1.5.1.M4.6",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.1",
+   "domain": "S’approprier la notion de chronologie",
+   "text": "Restituer la chronologie des actions majeures d’une histoire simple."
+  },
+  {
+   "id": "C1.5.1.M4.7",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.1",
+   "domain": "S’approprier la notion de chronologie",
+   "text": "Relater et expliquer une action, une procédure en utilisant de premiers connecteurs structurants afin d’inscrire les activités récurrentes de leur vie quotidienne dans le temps."
+  },
+  {
+   "id": "C1.5.1.M4.8",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.1",
+   "domain": "Construire la notion de durée",
+   "text": "Percevoir que certaines durées sont stables."
+  },
+  {
+   "id": "C1.5.1.M4.9",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.1",
+   "domain": "Construire la notion de durée",
+   "text": "Enrichir le répertoire de mots qui font référence à la durée."
+  },
+  {
+   "id": "C1.5.1.M5.1",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.5.1",
+   "text": "Situer un évènement dans la semaine."
+  },
+  {
+   "id": "C1.5.1.M5.2",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.5.1",
+   "text": "Continuer à s’approprier les temps conjugués (futur simple et futur antérieur) et les jours pour situer les évènements dans la semaine et situer un évènement qui va se produire."
+  },
+  {
+   "id": "C1.5.1.M5.3",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.5.1",
+   "text": "Énoncer la date."
+  },
+  {
+   "id": "C1.5.1.M5.4",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.5.1",
+   "text": "Utiliser des mois qui servent de repères pour se situer dans l’année."
+  },
+  {
+   "id": "C1.5.1.M5.5",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.5.1",
+   "text": "Nommer la plupart des mois de l’année."
+  },
+  {
+   "id": "C1.5.1.M5.6",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.5.1",
+   "text": "Connaitre les saisons."
+  },
+  {
+   "id": "C1.5.1.M5.7",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.5.1",
+   "domain": "S’approprier la notion de chronologie",
+   "text": "Repérer les différentes étapes d’un processus ou d’un évènement vécu et les ordonner."
+  },
+  {
+   "id": "C1.5.1.M5.8",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.5.1",
+   "domain": "S’approprier la notion de chronologie",
+   "text": "Repérer l’antériorité d’une action par rapport à une autre dans un scénario: imparfait, plus-que-parfait, imparfait du verbe « aller » à valeur de futur proche dans le passé."
+  },
+  {
+   "id": "C1.5.1.M5.9",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.5.1",
+   "domain": "S’approprier la notion de chronologie",
+   "text": "Ordonner des évènements passés les uns par rapport aux autres, dans l’année scolaire."
+  },
+  {
+   "id": "C1.5.1.M5.10",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.5.1",
+   "domain": "S’approprier la notion de chronologie",
+   "text": "Relater des évènements passés ou à venir qui indiquent la succession, l’antériorité, la postériorité et la simultanéité."
+  },
+  {
+   "id": "C1.5.1.M5.11",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.5.1",
+   "domain": "Construire la notion de durée",
+   "text": "Commencer à utiliser les repères donnés par les professeurs pour organiser son activité dans un temps imparti."
+  },
+  {
+   "id": "C1.5.1.M5.12",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.5.1",
+   "domain": "Construire la notion de durée",
+   "text": "Comparer des durées."
+  },
+  {
+   "id": "C1.5.1.M5.13",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.5.1",
+   "domain": "Construire la notion de durée",
+   "text": "Comprendre progressivement qu’il existe un temps long, un passé très éloigné, des évènements antérieurs à notre propre vie."
+  },
+  {
+   "id": "C1.5.2",
+   "f": "programme-2026-maternelle",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "C1.5",
+   "text": "Se repérer dans l’espace"
+  },
+  {
+   "id": "C1.5.2.M3.1",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.2",
+   "domain": "Faire l’expérience de l’espace",
+   "text": "Réaliser des constructions simples à partir de pièces solides ou de formes planes."
+  },
+  {
+   "id": "C1.5.2.M3.2",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.2",
+   "domain": "Faire l’expérience de l’espace",
+   "text": "Orienter un objet ou une forme."
+  },
+  {
+   "id": "C1.5.2.M3.3",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.2",
+   "domain": "Faire l’expérience de l’espace",
+   "text": "Manipuler des objets volumineux."
+  },
+  {
+   "id": "C1.5.2.M3.4",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.2",
+   "domain": "Faire l’expérience de l’espace",
+   "text": "Orienter un livre ou un autre support d’écrit."
+  },
+  {
+   "id": "C1.5.2.M3.5",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.2",
+   "domain": "Faire l’expérience de l’espace",
+   "text": "Réaliser un trajet, un parcours simple dans l’école."
+  },
+  {
+   "id": "C1.5.2.M3.6",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.2",
+   "domain": "Faire l’expérience de l’espace",
+   "text": "Expérimenter les effets sensoriels de la proximité et de l’éloignement."
+  },
+  {
+   "id": "C1.5.2.M3.7",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.2",
+   "domain": "Faire l’expérience de l’espace",
+   "text": "Acquérir les premiers marqueurs qui permettent de se repérer dans l’espace."
+  },
+  {
+   "id": "C1.5.2.M3.8",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.2",
+   "domain": "Représenter l’espace",
+   "text": "Reproduire un parcours simple."
+  },
+  {
+   "id": "C1.5.2.M3.9",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.2",
+   "domain": "Représenter l’espace",
+   "text": "Restituer un déplacement à l’aide de représentations diverses."
+  },
+  {
+   "id": "C1.5.2.M3.10",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.2",
+   "domain": "Découvrir l’environnement proche",
+   "text": "Explorer les différents lieux de l’école et leur associer des éléments caractéristiques observés."
+  },
+  {
+   "id": "C1.5.2.M4.1",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.2",
+   "domain": "Faire l’expérience de l’espace",
+   "text": "Réaliser des constructions de pièces solides ou de formes planes à partir d’une contrainte."
+  },
+  {
+   "id": "C1.5.2.M4.2",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.2",
+   "domain": "Faire l’expérience de l’espace",
+   "text": "Situer des objets entre eux."
+  },
+  {
+   "id": "C1.5.2.M4.3",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.2",
+   "domain": "Faire l’expérience de l’espace",
+   "text": "Situer des objets par rapport à soi, différencier la proximité de l’éloignement."
+  },
+  {
+   "id": "C1.5.2.M4.4",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.2",
+   "domain": "Faire l’expérience de l’espace",
+   "text": "Orienter et utiliser correctement une feuille de papier."
+  },
+  {
+   "id": "C1.5.2.M4.5",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.2",
+   "domain": "Faire l’expérience de l’espace",
+   "text": "Se situer par rapport aux autres."
+  },
+  {
+   "id": "C1.5.2.M4.6",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.2",
+   "domain": "Faire l’expérience de l’espace",
+   "text": "Employer les marqueurs spatiaux précédemment acquis et en acquérir de nouveaux."
+  },
+  {
+   "id": "C1.5.2.M4.7",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.2",
+   "domain": "Représenter l’espace",
+   "text": "Représenter un espace connu."
+  },
+  {
+   "id": "C1.5.2.M4.8",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.2",
+   "domain": "Représenter l’espace",
+   "text": "Restituer oralement un déplacement à partir d’une représentation."
+  },
+  {
+   "id": "C1.5.2.M4.9",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.2",
+   "domain": "Représenter l’espace",
+   "text": "Représenter un déplacement."
+  },
+  {
+   "id": "C1.5.2.M4.10",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.2",
+   "domain": "Représenter l’espace",
+   "text": "Composer et représenter divers éléments."
+  },
+  {
+   "id": "C1.5.2.M4.11",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.2",
+   "domain": "Découvrir l’environnement proche",
+   "text": "Caractériser l’environnement extérieur proche de l’école."
+  },
+  {
+   "id": "C1.5.2.M4.12",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.5.2",
+   "domain": "Découvrir l’environnement proche",
+   "text": "Découvrir des espaces moins familiers."
+  },
+  {
+   "id": "C1.5.2.M5.1",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.5.2",
+   "domain": "Faire l’expérience de l’espace",
+   "text": "Réaliser des assemblages complexes."
+  },
+  {
+   "id": "C1.5.2.M5.2",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.5.2",
+   "domain": "Faire l’expérience de l’espace",
+   "text": "Situer des objets dans un ensemble ordonné."
+  },
+  {
+   "id": "C1.5.2.M5.3",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.5.2",
+   "domain": "Faire l’expérience de l’espace",
+   "text": "Situer des objets par rapport à soi, construire une image orientée de son corps."
+  },
+  {
+   "id": "C1.5.2.M5.4",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.5.2",
+   "domain": "Faire l’expérience de l’espace",
+   "text": "Réaliser un trajet, un parcours dans un environnement connu."
+  },
+  {
+   "id": "C1.5.2.M5.5",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.5.2",
+   "domain": "Faire l’expérience de l’espace",
+   "text": "Utiliser une page en respectant les normes d’écriture."
+  },
+  {
+   "id": "C1.5.2.M5.6",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.5.2",
+   "domain": "Faire l’expérience de l’espace",
+   "text": "Reconnaitre quelques espaces géographiques sur un planisphère."
+  },
+  {
+   "id": "C1.5.2.M5.7",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.5.2",
+   "domain": "Faire l’expérience de l’espace",
+   "text": "Enrichir le lexique relatif à l’espace de mots plus complexes ou désignant un espace plus éloigné."
+  },
+  {
+   "id": "C1.5.2.M5.8",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.5.2",
+   "domain": "Représenter l’espace",
+   "text": "Reproduire un parcours sur une représentation plane."
+  },
+  {
+   "id": "C1.5.2.M5.9",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.5.2",
+   "domain": "Représenter l’espace",
+   "text": "Représenter l’environnement proche."
+  },
+  {
+   "id": "C1.5.2.M5.10",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.5.2",
+   "domain": "Représenter l’espace",
+   "text": "Restituer oralement un déplacement mémorisé."
+  },
+  {
+   "id": "C1.5.2.M5.11",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.5.2",
+   "domain": "Représenter l’espace",
+   "text": "Représenter un déplacement."
+  },
+  {
+   "id": "C1.5.2.M5.12",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.5.2",
+   "domain": "Représenter l’espace",
+   "text": "Représenter la proximité ou l’éloignement d’un sujet."
+  },
+  {
+   "id": "C1.5.2.M5.13",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.5.2",
+   "domain": "Représenter l’espace",
+   "text": "Représenter divers éléments sur un plan."
+  },
+  {
+   "id": "C1.5.2.M5.14",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.5.2",
+   "domain": "Découvrir l’environnement proche",
+   "text": "Reconnaitre les espaces proches de l’école et leurs usages."
+  },
+  {
+   "id": "C1.5.2.M5.15",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.5.2",
+   "domain": "Découvrir l’environnement proche",
+   "text": "Reconnaitre des espaces moins familiers."
+  },
+  {
+   "id": "C1.5.2.M5.16",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.5.2",
+   "domain": "Découvrir l’environnement proche",
+   "text": "Observer l’habitat proche de l’école."
+  },
+  {
+   "id": "C1.6",
+   "f": "programme-2026-maternelle",
+   "kind": "area",
+   "grade": "P",
+   "text": "Découvrir le monde du vivant, de la matière et des objets"
+  },
+  {
+   "id": "C1.6.1",
+   "f": "programme-2026-maternelle",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "C1.6",
+   "text": "Découvrir le monde du vivant"
+  },
+  {
+   "id": "C1.6.1.M3.1",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.6.1",
+   "domain": "Découvrir les animaux et les végétaux",
+   "text": "Repérer et nommer les caractéristiques morphologiques générales des plantes et des animaux observés avec la classe."
+  },
+  {
+   "id": "C1.6.1.M3.2",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.6.1",
+   "domain": "Découvrir les animaux et les végétaux",
+   "text": "Reconnaitre et nommer le mâle et la femelle, le jeune et l'adulte pour plusieurs espèces animales."
+  },
+  {
+   "id": "C1.6.1.M3.3",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.6.1",
+   "domain": "Découvrir les animaux et les végétaux",
+   "text": "Prodiguer des soins nécessaires aux élevages et aux cultures."
+  },
+  {
+   "id": "C1.6.1.M3.4",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.6.1",
+   "domain": "Découvrir le corps humain et la santé",
+   "text": "Nommer et représenter quelques parties du corps humain."
+  },
+  {
+   "id": "C1.6.1.M3.5",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.6.1",
+   "domain": "Découvrir le corps humain et la santé",
+   "text": "Découvrir les sens utilisés lors d’expériences sensorielles variées."
+  },
+  {
+   "id": "C1.6.1.M3.6",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.6.1",
+   "domain": "Découvrir le corps humain et la santé",
+   "text": "Respecter quelques règles d’hygiène de vie, à l’invitation de l’adulte."
+  },
+  {
+   "id": "C1.6.1.M4.1",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.6.1",
+   "domain": "Découvrir les animaux et les végétaux",
+   "text": "Reconnaitre une ou plusieurs étapes d’un cycle de vie à partir de l’observation d’animaux et de plantes."
+  },
+  {
+   "id": "C1.6.1.M4.2",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.6.1",
+   "domain": "Découvrir les animaux et les végétaux",
+   "text": "Identifier et décrire les besoins essentiels de quelques animaux et de végétaux à partir d'observations d'élevage, de cultures de plantes, et des soins prodigués."
+  },
+  {
+   "id": "C1.6.1.M4.3",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.6.1",
+   "domain": "Découvrir les animaux et les végétaux",
+   "text": "Observer et nommer le mode de déplacement de quelques animaux en relation avec leur milieu de vie."
+  },
+  {
+   "id": "C1.6.1.M4.4",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.6.1",
+   "domain": "Découvrir les animaux et les végétaux",
+   "text": "Respecter la vie sous toutes ses formes."
+  },
+  {
+   "id": "C1.6.1.M4.5",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.6.1",
+   "domain": "Découvrir le corps humain et la santé",
+   "text": "Identifier et nommer les parties du corps humain."
+  },
+  {
+   "id": "C1.6.1.M4.6",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.6.1",
+   "domain": "Découvrir le corps humain et la santé",
+   "text": "Identifier et nommer des organes sensoriels et les modalités de perception associées."
+  },
+  {
+   "id": "C1.6.1.M4.7",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.6.1",
+   "domain": "Découvrir le corps humain et la santé",
+   "text": "Observer des changements liés à sa croissance."
+  },
+  {
+   "id": "C1.6.1.M4.8",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.6.1",
+   "domain": "Découvrir le corps humain et la santé",
+   "text": "Connaitre quelques règles d’hygiène corporelle et de propreté."
+  },
+  {
+   "id": "C1.6.1.M5.1",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.6.1",
+   "domain": "Découvrir les animaux et les végétaux",
+   "text": "Identifier des éléments morphologiques spécifiques à une espèce végétale ou animale."
+  },
+  {
+   "id": "C1.6.1.M5.2",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.6.1",
+   "domain": "Découvrir les animaux et les végétaux",
+   "text": "Reconnaitre les étapes de la vie d'un animal ou d'une plante."
+  },
+  {
+   "id": "C1.6.1.M5.3",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.6.1",
+   "domain": "Découvrir les animaux et les végétaux",
+   "text": "Décrire les besoins essentiels de quelques animaux ou de végétaux."
+  },
+  {
+   "id": "C1.6.1.M5.4",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.6.1",
+   "domain": "Découvrir les animaux et les végétaux",
+   "text": "Contribuer à une action collective favorable à la préservation de la biodiversité dans un milieu proche de l’école."
+  },
+  {
+   "id": "C1.6.1.M5.5",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.6.1",
+   "domain": "Découvrir le corps humain et la santé",
+   "text": "Identifier et nommer quelques articulations et la segmentation des membres."
+  },
+  {
+   "id": "C1.6.1.M5.6",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.6.1",
+   "domain": "Découvrir le corps humain et la santé",
+   "text": "Se représenter avec un corps articulé en mouvement."
+  },
+  {
+   "id": "C1.6.1.M5.7",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.6.1",
+   "domain": "Découvrir le corps humain et la santé",
+   "text": "Connaitre quelques étapes de la vie d’un enfant jusqu’à six ans."
+  },
+  {
+   "id": "C1.6.2",
+   "f": "programme-2026-maternelle",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "C1.6",
+   "text": "Découvrir le monde de la matière et des objets"
+  },
+  {
+   "id": "C1.6.2.M3.1",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.6.2",
+   "domain": "Découvrir les objets et les matériaux",
+   "text": "Reconnaitre et comparer des matériaux usuels à partir de perceptions sensorielles."
+  },
+  {
+   "id": "C1.6.2.M3.2",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.6.2",
+   "domain": "Découvrir les objets et les matériaux",
+   "text": "Repérer des transformations de matériaux sous l’effet d’actions mécaniques avec les mains ou avec des outils."
+  },
+  {
+   "id": "C1.6.2.M3.3",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.6.2",
+   "domain": "Découvrir les objets et les matériaux",
+   "text": "Utiliser des objets, connaitre leur nom et leur fonction."
+  },
+  {
+   "id": "C1.6.2.M3.4",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.6.2",
+   "domain": "Découvrir les objets et les matériaux",
+   "text": "Réaliser une construction, fabriquer un objet librement ou par un guidage pas à pas."
+  },
+  {
+   "id": "C1.6.2.M3.5",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.6.2",
+   "domain": "Découvrir les états de la matière et les mélanges",
+   "text": "Explorer quelques caractéristiques des solides et des liquides."
+  },
+  {
+   "id": "C1.6.2.M3.6",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.6.2",
+   "domain": "Découvrir les états de la matière et les mélanges",
+   "text": "Constater les effets d’un déplacement d’air sur des objets ou sur soi-même."
+  },
+  {
+   "id": "C1.6.2.M3.7",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.6.2",
+   "domain": "Découvrir les états de la matière et les mélanges",
+   "text": "Réaliser et observer des mélanges."
+  },
+  {
+   "id": "C1.6.2.M3.8",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.6.2",
+   "domain": "Découvrir les états de la matière et les mélanges",
+   "text": "Découvrir et observer la fusion et la solidification de l’eau."
+  },
+  {
+   "id": "C1.6.2.M4.1",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.6.2",
+   "domain": "Découvrir les objets et les matériaux",
+   "text": "Différencier des matériaux en fonction de leurs propriétés et différencier un objet du matériau qui le constitue."
+  },
+  {
+   "id": "C1.6.2.M4.2",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.6.2",
+   "domain": "Découvrir les objets et les matériaux",
+   "text": "Désigner et utiliser des outils ou des objets adaptés à une situation et à une action technique."
+  },
+  {
+   "id": "C1.6.2.M4.3",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.6.2",
+   "domain": "Découvrir les objets et les matériaux",
+   "text": "Réaliser une construction, fabriquer un objet à partir d’un modèle."
+  },
+  {
+   "id": "C1.6.2.M4.4",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.6.2",
+   "domain": "Découvrir les objets et les matériaux",
+   "text": "Reproduire quelques gestes respectueux de l’environnement montrés par l’adulte."
+  },
+  {
+   "id": "C1.6.2.M4.5",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.6.2",
+   "domain": "Découvrir les états de la matière et les mélanges",
+   "text": "Identifier une condition favorable à la fusion de la glace."
+  },
+  {
+   "id": "C1.6.2.M4.6",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.6.2",
+   "domain": "Découvrir les états de la matière et les mélanges",
+   "text": "Mettre en évidence la présence d’air en le mettant en mouvement."
+  },
+  {
+   "id": "C1.6.2.M4.7",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "C1.6.2",
+   "domain": "Découvrir les états de la matière et les mélanges",
+   "text": "Distinguer les solides qui se dissolvent dans l’eau de ceux qui ne se dissolvent pas."
+  },
+  {
+   "id": "C1.6.2.M5.1",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.6.2",
+   "domain": "Découvrir les objets et les matériaux",
+   "text": "Associer une solution technique à une fonction technique."
+  },
+  {
+   "id": "C1.6.2.M5.2",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.6.2",
+   "domain": "Découvrir les objets et les matériaux",
+   "text": "Fabriquer un objet en réponse à un besoin en exploitant des propriétés de matériaux ou des phénomènes physiques (équilibre, magnétisme, perméabilité, opacité ou transparence)."
+  },
+  {
+   "id": "C1.6.2.M5.3",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.6.2",
+   "domain": "Découvrir les objets et les matériaux",
+   "text": "Explorer la notion de flottabilité avec des objets pleins constitués d’une seule et même matière : observer que, plongés dans l’eau, ils flottent tous ou coulent tous."
+  },
+  {
+   "id": "C1.6.2.M5.4",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.6.2",
+   "domain": "Découvrir les objets et les matériaux",
+   "text": "Construire, fabriquer, réaliser en suivant une recette ou une fiche technique."
+  },
+  {
+   "id": "C1.6.2.M5.5",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.6.2",
+   "domain": "Découvrir les objets et les matériaux",
+   "text": "Élaborer une suite d’instructions pour réaliser une tâche simple."
+  },
+  {
+   "id": "C1.6.2.M5.6",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.6.2",
+   "domain": "Découvrir les objets et les matériaux",
+   "text": "Identifier et prévenir les risques liés à certains objets."
+  },
+  {
+   "id": "C1.6.2.M5.7",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.6.2",
+   "domain": "Découvrir les états de la matière et les mélanges",
+   "text": "Identifier et nommer l’état de l’eau dans différentes situations."
+  },
+  {
+   "id": "C1.6.2.M5.8",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.6.2",
+   "domain": "Découvrir les états de la matière et les mélanges",
+   "text": "Identifier la présence de l’air quand il est perceptible par les sens."
+  },
+  {
+   "id": "C1.6.2.M5.9",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.6.2",
+   "domain": "Découvrir les états de la matière et les mélanges",
+   "text": "Distinguer, parmi quelques solides, ceux qui peuvent se dissoudre dans l’eau."
+  },
+  {
+   "id": "C1.6.2.M5.10",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.6.2",
+   "domain": "Découvrir les états de la matière et les mélanges",
+   "text": "Commencer à agir de manière autonome pour le respect de l’environnement."
+  },
+  {
+   "id": "C1.6.2.M5.11",
+   "f": "programme-2026-maternelle",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "C1.6.2",
+   "domain": "Découvrir les états de la matière et les mélanges",
+   "text": "Prendre en compte les risques de l’environnement familier."
+  },
+  {
+   "id": "EMC.CP",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "area",
+   "grade": "1",
+   "text": "CP : Se reconnaitre comme individu et élève"
+  },
+  {
+   "id": "EMC.CP.1",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "subarea",
+   "grade": "1",
+   "parent": "EMC.CP",
+   "text": "Connaissance et maîtrise de soi"
+  },
+  {
+   "id": "EMC.CP.1.1",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EMC.CP.1",
+   "text": "Comprendre ses émotions et ses sentiments : leur origine et leurs manifestations"
+  },
+  {
+   "id": "EMC.CP.1.2",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EMC.CP.1",
+   "text": "trouver les réponses appropriées aux besoins exprimés"
+  },
+  {
+   "id": "EMC.CP.1.3",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EMC.CP.1",
+   "text": "consolider sa confiance en soi"
+  },
+  {
+   "id": "EMC.CP.1.4",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EMC.CP.1",
+   "text": "acquérir une estime de soi."
+  },
+  {
+   "id": "EMC.CP.2",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "subarea",
+   "grade": "1",
+   "parent": "EMC.CP",
+   "text": "Les règles collectives et l’autonomie"
+  },
+  {
+   "id": "EMC.CP.2.1",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EMC.CP.2",
+   "text": "S’approprier les règles de l’école (droits et devoirs), pour soi-même (son propre bien-être et sa propre sécurité)"
+  },
+  {
+   "id": "EMC.CP.2.2",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EMC.CP.2",
+   "text": "respecter les différents adultes de l’école en identifiant leur rôle"
+  },
+  {
+   "id": "EMC.CP.2.3",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EMC.CP.2",
+   "text": "développer son autonomie"
+  },
+  {
+   "id": "EMC.CP.2.4",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EMC.CP.2",
+   "text": "prendre des initiatives personnelles et faire des choix sans craindre de se tromper"
+  },
+  {
+   "id": "EMC.CP.2.5",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EMC.CP.2",
+   "text": "identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté"
+  },
+  {
+   "id": "EMC.CP.2.6",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EMC.CP.2",
+   "text": "respecter les équipements de la collectivité, condition du partage de biens communs"
+  },
+  {
+   "id": "EMC.CP.2.7",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EMC.CP.2",
+   "text": "savoir que les enfants ont des droits (Convention internationale des droits de l’enfant, 1989)."
+  },
+  {
+   "id": "EMC.CP.3",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "subarea",
+   "grade": "1",
+   "parent": "EMC.CP",
+   "text": "Règles d’hygiène et exigence d’intimité"
+  },
+  {
+   "id": "EMC.CP.3.1",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EMC.CP.3",
+   "text": "Avoir conscience de son intégrité"
+  },
+  {
+   "id": "EMC.CP.3.2",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EMC.CP.3",
+   "text": "connaître et appliquer les règles élémentaires d’hygiène personnelle"
+  },
+  {
+   "id": "EMC.CP.3.3",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EMC.CP.3",
+   "text": "connaître et respecter les règles élémentaires de l’intimité personnelle."
+  },
+  {
+   "id": "EMC.CP.4",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "subarea",
+   "grade": "1",
+   "parent": "EMC.CP",
+   "text": "Être élève à l’école de la République"
+  },
+  {
+   "id": "EMC.CP.4.1",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EMC.CP.4",
+   "text": "Identifier le drapeau français"
+  },
+  {
+   "id": "EMC.CP.4.2",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EMC.CP.4",
+   "text": "reconnaitre La Marseillaise."
+  },
+  {
+   "id": "EMC.CE1",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "area",
+   "grade": "2",
+   "text": "CE1 : Respecter les autres"
+  },
+  {
+   "id": "EMC.CE1.1",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "subarea",
+   "grade": "2",
+   "parent": "EMC.CE1",
+   "text": "Altérité et sociabilité"
+  },
+  {
+   "id": "EMC.CE1.1.1",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EMC.CE1.1",
+   "text": "Reconnaitre et prendre en compte les émotions et les sentiments d’autrui"
+  },
+  {
+   "id": "EMC.CE1.1.2",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EMC.CE1.1",
+   "text": "développer sa capacité d’empathie"
+  },
+  {
+   "id": "EMC.CE1.1.3",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EMC.CE1.1",
+   "text": "s’entraider et partager avec les autres"
+  },
+  {
+   "id": "EMC.CE1.1.4",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EMC.CE1.1",
+   "text": "reconnaitre la diversité comme richesse et ne pas faire des différences (sociales, physiques, culturelles, de genre) un motif de violence"
+  },
+  {
+   "id": "EMC.CE1.1.5",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EMC.CE1.1",
+   "text": "faire comprendre que la solidarité et l’entraide, en lien avec la notion de fraternité, permettent un renforcement de la notion d’égalité entre les personnes."
+  },
+  {
+   "id": "EMC.CE1.2",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "subarea",
+   "grade": "2",
+   "parent": "EMC.CE1",
+   "text": "Règles collectives et prise d’initiative"
+  },
+  {
+   "id": "EMC.CE1.2.1",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EMC.CE1.2",
+   "text": "Connaître et appliquer les règles élémentaires de vie, de communication et d’échange en collectivité : l’idée de civilité"
+  },
+  {
+   "id": "EMC.CE1.2.2",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EMC.CE1.2",
+   "text": "identifier les dangers au sein des situations dans lesquelles on se trouve"
+  },
+  {
+   "id": "EMC.CE1.2.3",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EMC.CE1.2",
+   "text": "prendre des initiatives (faire des choix, les justifier)."
+  },
+  {
+   "id": "EMC.CE1.3",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "subarea",
+   "grade": "2",
+   "parent": "EMC.CE1",
+   "text": "Principes et symboles de la République"
+  },
+  {
+   "id": "EMC.CE1.3.1",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EMC.CE1.3",
+   "text": "Identifier les symboles républicains"
+  },
+  {
+   "id": "EMC.CE1.3.2",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EMC.CE1.3",
+   "text": "apprendre à chanter le 1er couplet et le refrain de La Marseillaise"
+  },
+  {
+   "id": "EMC.CE1.3.3",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EMC.CE1.3",
+   "text": "comprendre la devise « Liberté, Égalité, Fraternité »"
+  },
+  {
+   "id": "EMC.CE1.3.4",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EMC.CE1.3",
+   "text": "aborder le principe de la liberté de conscience"
+  },
+  {
+   "id": "EMC.CE1.3.5",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EMC.CE1.3",
+   "text": "savoir que le français est la langue de la République."
+  },
+  {
+   "id": "EMC.CE2",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "area",
+   "grade": "3",
+   "text": "CE2 : Apprendre ensemble et vivre ensemble"
+  },
+  {
+   "id": "EMC.CE2.1",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "subarea",
+   "grade": "3",
+   "parent": "EMC.CE2",
+   "text": "L’engagement pour le bien commun"
+  },
+  {
+   "id": "EMC.CE2.1.1",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EMC.CE2.1",
+   "text": "Sensibiliser à la notion de bien commun et amener les élèves à prendre conscience que les actions individuelles doivent tenir compte de l’intérêt collectif"
+  },
+  {
+   "id": "EMC.CE2.1.2",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EMC.CE2.1",
+   "text": "savoir qu’il existe des institutions et des associations au service du bien commun"
+  },
+  {
+   "id": "EMC.CE2.1.3",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EMC.CE2.1",
+   "text": "aborder des enjeux d’intérêt collectif : l’éducation pour tous, l’environnement, la sécurité, l’information."
+  },
+  {
+   "id": "EMC.CE2.2",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "subarea",
+   "grade": "3",
+   "parent": "EMC.CE2",
+   "text": "La République et son fonctionnement"
+  },
+  {
+   "id": "EMC.CE2.2.1",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EMC.CE2.2",
+   "text": "Savoir qu’en France le chef de l’État est le président de la République et qu’il est élu"
+  },
+  {
+   "id": "EMC.CE2.2.2",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EMC.CE2.2",
+   "text": "savoir que le maire est un élu local, et le représentant de l’État dans la commune ; connaître son rôle à la tête de la collectivité (état civil, école, environnement)"
+  },
+  {
+   "id": "EMC.CE2.2.3",
+   "f": "programme-2024-emc-cycle2",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EMC.CE2.2",
+   "text": "approfondir la compréhension de la devise « Liberté, Égalité, Fraternité »."
+  },
+  {
+   "id": "EV.M3",
+   "f": "programme-2025-evar",
+   "kind": "area",
+   "grade": "P",
+   "text": "À aborder avant 4 ans"
+  },
+  {
+   "id": "EV.M3.1",
+   "f": "programme-2025-evar",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "EV.M3",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Connaître son corps et comprendre ce qu’est l’intimité."
+  },
+  {
+   "id": "EV.M3.1.1",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EV.M3.1",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Nommer les différentes parties du corps."
+  },
+  {
+   "id": "EV.M3.1.2",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EV.M3.1",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Prendre conscience de ce qu’est l’intimité : les parties intimes du corps ; les espaces d’intimité ; les mots, les gestes et les conduites associés."
+  },
+  {
+   "id": "EV.M3.1.3",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EV.M3.1",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Développer sa connaissance de soi."
+  },
+  {
+   "id": "EV.M3.1.4",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EV.M3.1",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Identifier les espaces où chacune et chacun a droit à son intimité par rapport aux adultes et aux autres élèves."
+  },
+  {
+   "id": "EV.M3.2",
+   "f": "programme-2025-evar",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "EV.M3",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Apprendre à exprimer son accord ou son refus, apprendre à envisager et à respecter un refus."
+  },
+  {
+   "id": "EV.M3.2.1",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EV.M3.2",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Développer la capacité de s’affirmer par le consentement et le refus."
+  },
+  {
+   "id": "EV.M3.2.2",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EV.M3.2",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Développer la capacité de respecter le refus de l’autre"
+  },
+  {
+   "id": "EV.M3.3",
+   "f": "programme-2025-evar",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "EV.M3",
+   "domain": "Trouver sa place dans la société, y être libre et responsable",
+   "text": "Appréhender et comprendre l’égalité entre les filles et les garçons et la liberté d’être soi-même."
+  },
+  {
+   "id": "EV.M3.3.1",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EV.M3.3",
+   "domain": "Trouver sa place dans la société, y être libre et responsable",
+   "text": "Comprendre qu’une activité ou un métier peuvent être choisis indifféremment par les filles ou les garçons, en fonction des compétences requises et de l’envie de l’exercer."
+  },
+  {
+   "id": "EV.M4",
+   "f": "programme-2025-evar",
+   "kind": "area",
+   "grade": "P",
+   "text": "À partir de 4 ans ou dès que les apprentissages précédents ont pu être observés"
+  },
+  {
+   "id": "EV.M4.1",
+   "f": "programme-2025-evar",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "EV.M4",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Connaître son corps et identifier des émotions."
+  },
+  {
+   "id": "EV.M4.1.1",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EV.M4.1",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Nommer les différentes parties du corps."
+  },
+  {
+   "id": "EV.M4.1.2",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EV.M4.1",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Découvrir ce qu’est une grossesse et la naissance."
+  },
+  {
+   "id": "EV.M4.1.3",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EV.M4.1",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Découvrir et identifier ses émotions (quatre des émotions de base : joie, tristesse, peur, colère), ses sentiments et les reconnaître quand on les ressent."
+  },
+  {
+   "id": "EV.M4.2",
+   "f": "programme-2025-evar",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "EV.M4",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Identifier une personne de confiance (adulte, enfant), apprendre à faire appel à eux."
+  },
+  {
+   "id": "EV.M4.2.1",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EV.M4.2",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Définir la notion de confiance."
+  },
+  {
+   "id": "EV.M4.2.2",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EV.M4.2",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Définir un adulte de confiance comme étant un adulte à qui on peut parler et qui est susceptible d’apporter une aide et avec qui on se sent bien (école, famille, environnement médical, sportif, etc.)."
+  },
+  {
+   "id": "EV.M4.2.3",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EV.M4.2",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Identifier un adulte de confiance."
+  },
+  {
+   "id": "EV.M4.2.4",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EV.M4.2",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Savoir qu’il existe des comportements interdits même avec un adulte de confiance."
+  },
+  {
+   "id": "EV.M4.2.5",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EV.M4.2",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Distinguer ce que l’on peut garder pour soi ou entre enfants (un secret), d’une situation de danger ou de violence qu’il est important de partager avec un adulte de confiance."
+  },
+  {
+   "id": "EV.M4.2.6",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EV.M4.2",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Renforcer son attention à ses sensations."
+  },
+  {
+   "id": "EV.M4.2.7",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EV.M4.2",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Savoir demander de l’aide pour soi ou pour les autres."
+  },
+  {
+   "id": "EV.M4.3",
+   "f": "programme-2025-evar",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "EV.M4",
+   "domain": "Trouver sa place dans la société, y être libre et responsable",
+   "text": "Vivre l’égalité entre les filles et les garçons. Découvrir les différentes structures familiales et les respecter."
+  },
+  {
+   "id": "EV.M4.3.1",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EV.M4.3",
+   "domain": "Trouver sa place dans la société, y être libre et responsable",
+   "text": "Prendre conscience qu’il est possible d’acquérir et de développer des compétences diversifiées, quel que soit son sexe."
+  },
+  {
+   "id": "EV.M4.3.2",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EV.M4.3",
+   "domain": "Trouver sa place dans la société, y être libre et responsable",
+   "text": "Appréhender, comprendre et respecter les différentes structures familiales à partir de ce que l’élève a observé dans son environnement proche à cet âge."
+  },
+  {
+   "id": "EV.M4.3.3",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EV.M4.3",
+   "domain": "Trouver sa place dans la société, y être libre et responsable",
+   "text": "Développer des liens sociaux (aller vers l’autre, entrer en relation, etc.)."
+  },
+  {
+   "id": "EV.M5",
+   "f": "programme-2025-evar",
+   "kind": "area",
+   "grade": "K",
+   "text": "À partir de 5 ans ou dès que les apprentissages précédents ont pu être observés"
+  },
+  {
+   "id": "EV.M5.1",
+   "f": "programme-2025-evar",
+   "kind": "subarea",
+   "grade": "K",
+   "parent": "EV.M5",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Connaître son corps, ses sensations et ses émotions."
+  },
+  {
+   "id": "EV.M5.1.1",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "EV.M5.1",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Identifier ses émotions et sentiments et celles des autres."
+  },
+  {
+   "id": "EV.M5.1.2",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "EV.M5.1",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Prendre conscience de la différence de sensations selon les personnes et du fait qu’un même évènement n’engendre pas la même réaction chez tous."
+  },
+  {
+   "id": "EV.M5.1.3",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "EV.M5.1",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Communiquer de façon efficace et constructive."
+  },
+  {
+   "id": "EV.M5.2",
+   "f": "programme-2025-evar",
+   "kind": "subarea",
+   "grade": "K",
+   "parent": "EV.M5",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Identifier différents types de sentiments dans sa relation à l’autre."
+  },
+  {
+   "id": "EV.M5.2.1",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "EV.M5.2",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Identifier différents types de sentiments (par exemple, l’amitié, l’amour)."
+  },
+  {
+   "id": "EV.M5.2.2",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "EV.M5.2",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Définir et prendre conscience de ce qu’est l’amitié."
+  },
+  {
+   "id": "EV.M5.2.3",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "EV.M5.2",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Développer des liens sociaux positifs (par exemple, aller vers l’autre, entrer en relation, nouer des amitiés)."
+  },
+  {
+   "id": "EV.M5.3",
+   "f": "programme-2025-evar",
+   "kind": "subarea",
+   "grade": "K",
+   "parent": "EV.M5",
+   "domain": "Trouver sa place dans la société, y être libre et responsable",
+   "text": "Découvrir les ressemblances et les différences entre les autres et soi, respecter les autres dans leur différence ; être respecté par eux."
+  },
+  {
+   "id": "EV.M5.3.1",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "EV.M5.3",
+   "domain": "Trouver sa place dans la société, y être libre et responsable",
+   "text": "Identifier les ressemblances et les différences physiques entre les filles et les garçons."
+  },
+  {
+   "id": "EV.M5.3.2",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "EV.M5.3",
+   "domain": "Trouver sa place dans la société, y être libre et responsable",
+   "text": "Décrire ce que signifie traiter quelqu’un avec respect et identifier les effets de ses paroles et de ses actes sur les autres."
+  },
+  {
+   "id": "EV.M5.3.3",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "EV.M5.3",
+   "domain": "Trouver sa place dans la société, y être libre et responsable",
+   "text": "Développer l’empathie et des relations sociales constructives (comportements tels que la collaboration, la coopération, l’entraide)."
+  },
+  {
+   "id": "EV.CP",
+   "f": "programme-2025-evar",
+   "kind": "area",
+   "grade": "1",
+   "text": "Cours préparatoire"
+  },
+  {
+   "id": "EV.CP.1",
+   "f": "programme-2025-evar",
+   "kind": "subarea",
+   "grade": "1",
+   "parent": "EV.CP",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Connaître son corps. Comprendre ce qu’est l’intimité."
+  },
+  {
+   "id": "EV.CP.1.1",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EV.CP.1",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Nommer les parties du corps, dont les parties intimes, avec un vocabulaire scientifique précis."
+  },
+  {
+   "id": "EV.CP.1.2",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EV.CP.1",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Identifier les points communs et les différences physiques entre les filles et les garçons."
+  },
+  {
+   "id": "EV.CP.1.3",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EV.CP.1",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Définir ce qu’est son intimité (corps, pensées, écrits) et celle des autres."
+  },
+  {
+   "id": "EV.CP.1.4",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EV.CP.1",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Comprendre que toute personne a le droit au respect de son intimité."
+  },
+  {
+   "id": "EV.CP.1.5",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EV.CP.1",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Développer sa connaissance de soi."
+  },
+  {
+   "id": "EV.CP.2",
+   "f": "programme-2025-evar",
+   "kind": "subarea",
+   "grade": "1",
+   "parent": "EV.CP",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Comprendre la diversité des émotions et des sentiments : les siens et ceux des autres."
+  },
+  {
+   "id": "EV.CP.2.1",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EV.CP.2",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Comprendre, identifier et nommer ses sentiments et ses émotions, savoir les gérer."
+  },
+  {
+   "id": "EV.CP.2.2",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EV.CP.2",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Exprimer ses sentiments et ses émotions de façon appropriée."
+  },
+  {
+   "id": "EV.CP.2.3",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EV.CP.2",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Résoudre des conflits de façon constructive."
+  },
+  {
+   "id": "EV.CP.3",
+   "f": "programme-2025-evar",
+   "kind": "subarea",
+   "grade": "1",
+   "parent": "EV.CP",
+   "domain": "Trouver sa place dans la société, y être libre et responsable",
+   "text": "Appartenir à une famille, comprendre la nature, la fonction et le sens des liens familiaux."
+  },
+  {
+   "id": "EV.CP.3.1",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EV.CP.3",
+   "domain": "Trouver sa place dans la société, y être libre et responsable",
+   "text": "Identifier différents liens familiaux, se rendre compte de la diversité des structures familiales."
+  },
+  {
+   "id": "EV.CP.3.2",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EV.CP.3",
+   "domain": "Trouver sa place dans la société, y être libre et responsable",
+   "text": "Respecter la diversité des structures familiales."
+  },
+  {
+   "id": "EV.CP.3.3",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EV.CP.3",
+   "domain": "Trouver sa place dans la société, y être libre et responsable",
+   "text": "Développer la connaissance de soi et les liens sociaux."
+  },
+  {
+   "id": "EV.CE1",
+   "f": "programme-2025-evar",
+   "kind": "area",
+   "grade": "2",
+   "text": "Cours élémentaire première année"
+  },
+  {
+   "id": "EV.CE1.1",
+   "f": "programme-2025-evar",
+   "kind": "subarea",
+   "grade": "2",
+   "parent": "EV.CE1",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Grandir, avoir une bonne connaissance et estime de soi, protéger son intimité."
+  },
+  {
+   "id": "EV.CE1.1.1",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EV.CE1.1",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Comprendre que la croissance entraîne des changements physiques."
+  },
+  {
+   "id": "EV.CE1.1.2",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EV.CE1.1",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Prendre conscience que chaque personne a un corps unique et qu’il existe des différences en termes de taille, de morphologie, de fonctionnement et de caractéristiques, etc."
+  },
+  {
+   "id": "EV.CE1.1.3",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EV.CE1.1",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Apprendre à respecter son corps, celui des autres, leurs différences, leur singularité."
+  },
+  {
+   "id": "EV.CE1.1.4",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EV.CE1.1",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Savoir protéger son intimité : préserver son intimité, c’est pouvoir créer un espace où l'on se sent bien, un espace à soi où l'on peut s’isoler."
+  },
+  {
+   "id": "EV.CE1.1.5",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EV.CE1.1",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Développer une bonne connaissance de soi."
+  },
+  {
+   "id": "EV.CE1.2",
+   "f": "programme-2025-evar",
+   "kind": "subarea",
+   "grade": "2",
+   "parent": "EV.CE1",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Comprendre les différentes dimensions (affectives, éthiques, sociales et légales) d’une relation humaine."
+  },
+  {
+   "id": "EV.CE1.2.1",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EV.CE1.2",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Identifier et différencier plusieurs types de sentiments et de relations amoureuses et amicales."
+  },
+  {
+   "id": "EV.CE1.2.2",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EV.CE1.2",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Décrire les principales composantes d’une relation positive (par exemple, la confiance, l’échange, le respect, le soutien, l’empathie et l’entraide)."
+  },
+  {
+   "id": "EV.CE1.2.3",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EV.CE1.2",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Prendre conscience que le genre, le handicap ou l’état de santé ne sont pas un obstacle pour nouer des amitiés."
+  },
+  {
+   "id": "EV.CE1.2.4",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EV.CE1.2",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Comprendre qu’il est possible d’apprécier et aimer qui on veut, d’avoir et d’exprimer ses préférences, et prendre conscience de l’importance de respecter les différences."
+  },
+  {
+   "id": "EV.CE1.2.5",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EV.CE1.2",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Identifier ses droits et ses devoirs au travers d’exemples simples."
+  },
+  {
+   "id": "EV.CE1.3",
+   "f": "programme-2025-evar",
+   "kind": "subarea",
+   "grade": "2",
+   "parent": "EV.CE1",
+   "domain": "Trouver sa place dans la société, y être libre et responsable",
+   "text": "Promouvoir des relations égalitaires, repérer des discriminations issues de stéréotypes, notamment de genre."
+  },
+  {
+   "id": "EV.CE1.3.1",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EV.CE1.3",
+   "domain": "Trouver sa place dans la société, y être libre et responsable",
+   "text": "Savoir définir et repérer des stéréotypes, notamment de genre, et des discriminations."
+  },
+  {
+   "id": "EV.CE1.3.2",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EV.CE1.3",
+   "domain": "Trouver sa place dans la société, y être libre et responsable",
+   "text": "Prendre conscience que les stéréotypes, notamment de genre, varient selon les lieux et les époques."
+  },
+  {
+   "id": "EV.CE1.3.3",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EV.CE1.3",
+   "domain": "Trouver sa place dans la société, y être libre et responsable",
+   "text": "Prendre conscience que les stéréotypes peuvent entraîner des préjugés et des discriminations."
+  },
+  {
+   "id": "EV.CE1.3.4",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EV.CE1.3",
+   "domain": "Trouver sa place dans la société, y être libre et responsable",
+   "text": "Développer des relations sociales constructives (comportements tels que l’acceptation, la collaboration, la coopération, l’entraide)."
+  },
+  {
+   "id": "EV.CE1.3.5",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EV.CE1.3",
+   "domain": "Trouver sa place dans la société, y être libre et responsable",
+   "text": "Savoir penser de façon critique (biais, influences)."
+  },
+  {
+   "id": "EV.CE2",
+   "f": "programme-2025-evar",
+   "kind": "area",
+   "grade": "3",
+   "text": "Cours élémentaire deuxième année"
+  },
+  {
+   "id": "EV.CE2.1",
+   "f": "programme-2025-evar",
+   "kind": "subarea",
+   "grade": "3",
+   "parent": "EV.CE2",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Se sentir bien dans son corps et en prendre soin."
+  },
+  {
+   "id": "EV.CE2.1.1",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EV.CE2.1",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Prendre conscience de l’importance d’apprécier et de prendre soin de son corps."
+  },
+  {
+   "id": "EV.CE2.1.2",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EV.CE2.1",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Développer sa capacité d’attention à soi."
+  },
+  {
+   "id": "EV.CE2.1.3",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EV.CE2.1",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Être capable de repérer les comportements favorables à sa santé et apprendre à faire des choix favorables à soi et aux autres."
+  },
+  {
+   "id": "EV.CE2.1.4",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EV.CE2.1",
+   "domain": "Se connaître, vivre et grandir avec son corps",
+   "text": "Savoir demander de l’aide."
+  },
+  {
+   "id": "EV.CE2.2",
+   "f": "programme-2025-evar",
+   "kind": "subarea",
+   "grade": "3",
+   "parent": "EV.CE2",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Comprendre ce qu’est le consentement, les différentes manières de le solliciter et de l’exprimer ou d’accepter et de respecter un refus."
+  },
+  {
+   "id": "EV.CE2.2.1",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EV.CE2.2",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Définir ce qu’est le consentement, savoir comment l’exprimer, comment refuser."
+  },
+  {
+   "id": "EV.CE2.2.2",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EV.CE2.2",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Savoir quoi faire lorsqu’on hésite entre « oui » et « non »."
+  },
+  {
+   "id": "EV.CE2.2.3",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EV.CE2.2",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Comprendre que chaque personne a droit au respect de son corps de la part de toute personne (jeune ou adulte, familière ou non familière) et prendre conscience qu’il existe des mots et des gestes déplacés ou abusifs, qui font violence à l’intégrité personnelle et corporelle."
+  },
+  {
+   "id": "EV.CE2.2.4",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EV.CE2.2",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Savoir identifier un adulte de confiance et où chercher de l’aide."
+  },
+  {
+   "id": "EV.CE2.2.5",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EV.CE2.2",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Savoir demander de l’aide."
+  },
+  {
+   "id": "EV.CE2.2.6",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EV.CE2.2",
+   "domain": "Rencontrer les autres et construire des relations, s’y épanouir",
+   "text": "Développer des relations sociales constructives."
+  },
+  {
+   "id": "EV.CE2.3",
+   "f": "programme-2025-evar",
+   "kind": "subarea",
+   "grade": "3",
+   "parent": "EV.CE2",
+   "domain": "Trouver sa place dans la société, y être libre et responsable",
+   "text": "Connaître ses droits."
+  },
+  {
+   "id": "EV.CE2.3.1",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EV.CE2.3",
+   "domain": "Trouver sa place dans la société, y être libre et responsable",
+   "text": "Connaître ses droits et reconnaître que chaque individu a des droits fondamentaux qui doivent être reconnus."
+  },
+  {
+   "id": "EV.CE2.3.2",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EV.CE2.3",
+   "domain": "Trouver sa place dans la société, y être libre et responsable",
+   "text": "Savoir ce qu’est la Convention internationale des droits de l’enfant."
+  },
+  {
+   "id": "EV.CE2.3.3",
+   "f": "programme-2025-evar",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EV.CE2.3",
+   "domain": "Trouver sa place dans la société, y être libre et responsable",
+   "text": "Prendre conscience du rôle que chacune et chacun peut avoir dans le respect de la diversité et de la différence."
   }
  ]
 }

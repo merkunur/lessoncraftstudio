@@ -1,0 +1,1033 @@
+{
+ "$comment": "French C1 (2026-12-21): the teaching points → the notions and competences of the Programme d’éducation à la vie affective et relationnelle (école maternelle, CP, CE1, CE2; 2025) they teach or prepare, with a one-line why. Read by scripts/curricula/build-fr.js through maternelle-fr.js. Very strict: `teaches` only where a sheet does it on the page (written from the sheets' own texts); what no sheet does (pregnancy and birth, the physical differences of girls and boys, love and friendship told apart, hesitating between yes and no, what stereotypes are) stays open.",
+ "points": {
+  "K:human-body": {
+   "rows": [
+    {
+     "id": "EV.M3.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M4.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CP.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names and labels the parts of the body on a drawn child (head, arm, hand, leg, foot, knee); the private parts are not named, so for CP it only prepares."
+  },
+  "1:my-body-belongs-to-me": {
+   "rows": [
+    {
+     "id": "EV.CP.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CP.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M4.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M4.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE2.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M3.1.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.CP.1.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.M3.2.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.CE2.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The sheet names the parts of the body and the private parts with the right words and says what the swimwear covers is private, that one may say no to a grown-up too, and that a secret that hurts is told; the places of privacy, thoughts and writings are not there."
+  },
+  "3:good-and-bad-secrets": {
+   "rows": [
+    {
+     "id": "EV.M4.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE2.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE2.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M4.2.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.CE2.2.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.CE2.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Good secrets are told from bad ones; the sentences say my body is mine, I need not hug anyone, and if one adult does not believe me I tell another; the helpline is that of another country."
+  },
+  "K:space-bubble": {
+   "rows": [
+    {
+     "id": "EV.M3.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M3.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE2.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child asks before a hug, says yes or no, thank you, and stops when a friend says stop: agreeing, refusing and respecting a refusal; consent is not defined."
+  },
+  "3:boundaries": {
+   "rows": [
+    {
+     "id": "EV.M3.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE2.2.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.CE2.2.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.CP.1.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.CP.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A clear and kind way to refuse is chosen (no hug, my notebook is private) and a friend's stop is respected at once; the word consent and the right behind it are not explained."
+  },
+  "P:real-and-made-up-bodies": {
+   "rows": [
+    {
+     "id": "EV.CE1.1.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.CE1.1.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.CE2.1.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.M3.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Real people of many body shapes are told from made-up figures and the child draws what his or her own body is good at: a first look at different bodies, at preschool level."
+  },
+  "3:beauty-ideals": {
+   "rows": [
+    {
+     "id": "EV.CE1.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE2.1.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.CE1.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A real photo is compared with the edited one of an advert and true sentences are told from advertising promises: thinking critically about an influence; liking one's own body is one sentence at the end."
+  },
+  "1:my-timeline": {
+   "rows": [
+    {
+     "id": "EV.CE1.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Pictures from baby to school child are put in order; what changes in the body as one grows is seen but not worked on."
+  },
+  "K:me-and-a-friend": {
+   "rows": [
+    {
+     "id": "EV.M3.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CP.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child draws himself or herself, tells what he or she is like and finds what is the same and what is different with a friend."
+  },
+  "K:all-about-me-personal": {
+   "rows": [
+    {
+     "id": "EV.M3.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CP.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A self-portrait, favourite things and things I can do: knowing oneself at the first level."
+  },
+  "K:i-can": {
+   "rows": [
+    {
+     "id": "EV.CP.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M3.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE1.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names something he or she is good at, something still being learned and who helps."
+  },
+  "1:write-about-myself": {
+   "rows": [
+    {
+     "id": "EV.CP.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE1.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child writes about himself or herself: name, what one is good at, what one likes best."
+  },
+  "3:strengths-and-supports": {
+   "rows": [
+    {
+     "id": "EV.CE1.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE2.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names his or her own strengths and the people who support him or her."
+  },
+  "3:reflect-on-learning": {
+   "rows": [
+    {
+     "id": "EV.CE1.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Looking back on what one does well and is proud of in school is one part of knowing oneself."
+  },
+  "K:feelings": {
+   "rows": [
+    {
+     "id": "EV.M4.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M5.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CP.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Faces are matched to feeling words, happy, sad, scared and angry among them, and the child marks how he or she feels today; dealing with a feeling comes later."
+  },
+  "K:feelings-and-what-helps": {
+   "rows": [
+    {
+     "id": "EV.M5.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M5.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CP.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two children feel differently about the same moment and the child tells how each one feels: one event, two reactions."
+  },
+  "K:calm-down": {
+   "rows": [
+    {
+     "id": "EV.CP.2.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.CE2.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tries out ways to calm down (breathe, count, squeeze and let go); naming the feeling is not part of it."
+  },
+  "K:five-senses": {
+   "rows": [
+    {
+     "id": "EV.M4.2.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells which sense is used for each experience, a first attention to what one senses."
+  },
+  "2:reading-feelings-clues": {
+   "rows": [
+    {
+     "id": "EV.M5.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M5.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CP.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What another child feels is read from the face, the body and the words, and a kind answer is chosen: the feelings of others and empathy."
+  },
+  "2:thoughts-feelings-i-message": {
+   "rows": [
+    {
+     "id": "EV.CP.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M5.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CP.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what he or she feels and needs in a calm voice with an I-message instead of yelling or grabbing."
+  },
+  "3:big-feelings": {
+   "rows": [
+    {
+     "id": "EV.CP.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CP.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A feeling is named, its strength shown, a way to calm down chosen and an I-message written: naming, handling and expressing it."
+  },
+  "1:big-feelings-and-stress": {
+   "rows": [
+    {
+     "id": "EV.CP.2.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.CE2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Good stress is told from hard stress by its signs, with stop, breathe and count: attention to what happens in oneself; the feelings are not all named."
+  },
+  "2:positive-and-negative-stressors": {
+   "rows": [
+    {
+     "id": "EV.CE2.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling what puts us under good or bad stress and how each feels leads to attending to oneself."
+  },
+  "K:speak-clearly": {
+   "rows": [
+    {
+     "id": "EV.CP.2.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.M5.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says one idea clearly to the listeners, with I feel … because …; the work is on the voice."
+  },
+  "K:what-makes-a-grown-up-trusted": {
+   "rows": [
+    {
+     "id": "EV.M4.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M4.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M4.2.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.M4.2.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.M4.2.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Each line asks whether a trusted grown-up does this (helps when hurt, tells the truth, never asks to keep a worrying secret) and the child draws one of his or her own."
+  },
+  "K:trusted-adults": {
+   "rows": [
+    {
+     "id": "EV.M4.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M4.2.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.CE2.2.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The grown-ups who could help are found and the child draws his or her own trusted grown-up and where to find that person."
+  },
+  "2:my-two-trusted-adults": {
+   "rows": [
+    {
+     "id": "EV.CE2.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M4.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M4.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Who can be a trusted adult and who cannot is sorted and the child names two of them outside the family and how to reach them."
+  },
+  "1:say-no-go-tell": {
+   "rows": [
+    {
+     "id": "EV.CE2.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE2.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M4.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M3.2.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.CE2.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Say no, go away, tell: the child writes whom to tell at school, at recess and at home, and what to do if the first grown-up does not listen."
+  },
+  "3:who-can-help": {
+   "rows": [
+    {
+     "id": "EV.CE2.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE2.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE2.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "For each problem the best helper is chosen and the child writes what he or she would say to ask for help."
+  },
+  "3:ask-and-offer-help": {
+   "rows": [
+    {
+     "id": "EV.CE2.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE2.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M4.2.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Asking for help and offering it in words that work, for oneself and for others."
+  },
+  "3:when-to-get-care": {
+   "rows": [
+    {
+     "id": "EV.CE2.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells when care is needed and from whom to ask for it."
+  },
+  "K:ask-for-help": {
+   "rows": [
+    {
+     "id": "EV.M4.2.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child chooses who can help and what to ask."
+  },
+  "K:bullying-say-stop-help-tell": {
+   "rows": [
+    {
+     "id": "EV.M4.2.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M3.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "If it happens the child says stop and tells; if he or she sees it, a grown-up is fetched: help for oneself and for others."
+  },
+  "2:reporting-or-tattling": {
+   "rows": [
+    {
+     "id": "EV.M4.2.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M4.2.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling a grown-up to keep someone safe is told from tattling over something small."
+  },
+  "3:respond-to-bullying": {
+   "rows": [
+    {
+     "id": "EV.CE2.2.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling a trusted adult is one of several answers to bullying, of oneself or of others."
+  },
+  "K:screen-feels-bad-get-help": {
+   "rows": [
+    {
+     "id": "EV.M4.2.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.M4.2.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A secret or scary message on a screen is shown to a grown-up; only the screen is spoken of."
+  },
+  "1:online-feels-wrong-get-help": {
+   "rows": [
+    {
+     "id": "EV.CE2.2.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The steps to get help are practised for one case only, something wrong online."
+  },
+  "2:strangers-and-unsafe-situations": {
+   "rows": [
+    {
+     "id": "EV.CE2.2.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "If a stranger asks or one is lost, the child knows whom to turn to; the stranger is one danger among those the programme means."
+  },
+  "3:every-child-deserves-care": {
+   "rows": [
+    {
+     "id": "EV.CE2.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE2.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The page says that hurting a child's body or feelings or an unsafe touch is abuse, never the child's fault, and is told to a trusted adult."
+  },
+  "3:say-no-walk-away": {
+   "rows": [
+    {
+     "id": "EV.CE2.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Saying no clearly with a reason is practised, about an unsafe choice and not about consent between people."
+  },
+  "K:making-a-new-friend": {
+   "rows": [
+    {
+     "id": "EV.M4.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M5.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Smile, say hi, tell your name, ask to play: going towards the other child step by step, acted out in pairs."
+  },
+  "K:greet-ask-and-tell": {
+   "rows": [
+    {
+     "id": "EV.M4.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child greets, asks a new friend's name and invites him or her to play."
+  },
+  "2:good-friends-fix-a-friendship": {
+   "rows": [
+    {
+     "id": "EV.M5.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE1.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CP.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What a good friend does is told from what a good friend does not do (honest, fair, listens, trust), and a fight is mended by calming down, talking and a plan together."
+  },
+  "3:healthy-unhealthy-friendships": {
+   "rows": [
+    {
+     "id": "EV.CE1.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M5.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Friendships with respect, honesty and support are told from those with bossing, lies and pressure."
+  },
+  "1:make-friends-solve-conflicts": {
+   "rows": [
+    {
+     "id": "EV.CP.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M5.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE2.2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M5.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What helps and what hurts a friendship is sorted and a fair way out of a quarrel is chosen: share, take turns, talk it out."
+  },
+  "3:solve-a-conflict": {
+   "rows": [
+    {
+     "id": "EV.CP.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CP.2.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.CE2.2.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Calm down, take turns telling, find a fair solution: the steps are put in order and an I-message is finished."
+  },
+  "K:solve-a-toy-problem": {
+   "rows": [
+    {
+     "id": "EV.CP.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M5.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two friends want one toy; a fair way is chosen over grabbing and yelling and acted out with a partner."
+  },
+  "3:active-listening": {
+   "rows": [
+    {
+     "id": "EV.M5.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE2.2.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Looking, nodding, asking and saying back what one heard: listening so that the talk succeeds."
+  },
+  "K:keep-a-conversation-going": {
+   "rows": [
+    {
+     "id": "EV.M5.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Three turns of asking and answering are a first step towards communicating well."
+  },
+  "K:talk-rules": {
+   "rows": [
+    {
+     "id": "EV.M5.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Waiting for one's turn and looking at the speaker are the ground of talking well together."
+  },
+  "K:helping-others": {
+   "rows": [
+    {
+     "id": "EV.M5.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child sees who needs help and what helps, and helps a younger child: empathy and mutual help."
+  },
+  "K:take-turns-share": {
+   "rows": [
+    {
+     "id": "EV.M5.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Taking turns, sharing and helping are told from acts that are not kind."
+  },
+  "K:kind-words": {
+   "rows": [
+    {
+     "id": "EV.M5.3.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.M5.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A kind act is told from an unkind one; what the act does to the other child is seen in the picture but not asked."
+  },
+  "2:respectful-words-kindness": {
+   "rows": [
+    {
+     "id": "EV.M5.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Respectful words are chosen; what words do to others is not looked at."
+  },
+  "1:teasing-or-bullying": {
+   "rows": [
+    {
+     "id": "EV.M5.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Joking is told from being mean on purpose, and the harm it does is named."
+  },
+  "K:everyone-learns-their-way": {
+   "rows": [
+    {
+     "id": "EV.M5.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE1.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Kind ways to treat a friend who uses a wheelchair or needs more time are told from ways that are not kind (laughing, leaving out): what treating with respect means."
+  },
+  "1:different-ways-to-learn": {
+   "rows": [
+    {
+     "id": "EV.M5.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE1.2.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.CE1.3.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.CE2.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Each card is helpful or hurtful to a classmate who learns in another way: respect and the effect of words and acts."
+  },
+  "3:support-and-acceptance": {
+   "rows": [
+    {
+     "id": "EV.CE1.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE2.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE1.2.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.CE1.2.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.CE1.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Acts that accept differences in looks, speech, movement, culture and family are told from those that do not, and what each child can do is named."
+  },
+  "2:equal-worth": {
+   "rows": [
+    {
+     "id": "EV.CE2.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE2.3.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.CE1.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "True sentences say that everyone is worth the same, girls and boys and whoever speaks another language, and the child chooses what to do when someone is treated badly."
+  },
+  "3:jobs-for-everyone": {
+   "rows": [
+    {
+     "id": "EV.M3.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M4.3.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.CE1.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The page says that every job is open to girls and boys and the child gives a reason for a job he or she would like; the word stereotype is not worked on."
+  },
+  "3:childrens-rights": {
+   "rows": [
+    {
+     "id": "EV.CE2.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE2.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CP.1.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.CE1.2.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Examples are matched to the rights of the convention, a right is told from a wish, and the sentences say whom the children's rights are for; duties are not there."
+  },
+  "K:rights-of-every-child": {
+   "rows": [
+    {
+     "id": "EV.CE2.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE2.3.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.CE1.2.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Pictures are matched to the rights every child has: to play, to go to school, to be safe, to be heard."
+  },
+  "K:many-kinds-of-families": {
+   "rows": [
+    {
+     "id": "EV.M4.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CP.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CP.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Several different families are shown, every one is a family, and the child draws everyone at home; the family links are not named."
+  },
+  "K:family": {
+   "rows": [
+    {
+     "id": "EV.CP.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The words for the members of a family are placed on a family tree; the tree shows one form of family."
+  },
+  "1:family-generations": {
+   "rows": [
+    {
+     "id": "EV.CP.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Family links are read on a family tree and put in order by generation; the diversity of families is not a subject."
+  },
+  "2:family-relationships": {
+   "rows": [
+    {
+     "id": "EV.CP.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The words for family links (aunt, cousin, grandmother) are found from riddles; the diversity of families is not a subject."
+  },
+  "2:stop-think-choose": {
+   "rows": [
+    {
+     "id": "EV.CE2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Stop, think what could happen, then choose the safe and healthy way: making choices that are good for oneself."
+  },
+  "3:options-and-outcomes": {
+   "rows": [
+    {
+     "id": "EV.CE2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The options of a health decision and what each leads to are listed before choosing."
+  },
+  "2:three-ways-healthy": {
+   "rows": [
+    {
+     "id": "EV.CE2.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Healthy acts are sorted by body, feelings and friendships: they are recognised, no choice is made."
+  },
+  "3:parts-of-wellness": {
+   "rows": [
+    {
+     "id": "EV.CE2.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Healthy habits are sorted into the parts of well-being: they are recognised, no choice is made."
+  },
+  "1:help-a-friend": {
+   "rows": [
+    {
+     "id": "EV.CE2.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Kind ways to help a friend make a healthy choice are found: a choice that is good for others."
+  },
+  "2:healthy-habits-why": {
+   "rows": [
+    {
+     "id": "EV.CE2.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What each healthy habit protects shows why one takes care of the body; appreciating one's own body is not part of it."
+  }
+ }
+}

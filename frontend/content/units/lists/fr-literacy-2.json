@@ -1,0 +1,1204 @@
+{
+ "$comment": "French literacy year, CE1 (2), from docs/daily-teaching-system/year/YEAR-ADAPT.fr.literacy.md. A lesson with \"needs\" waits for the new page of that number (unit = the sheet of that page, set by prefer once it exists); kind sibling = a type that must first be made native for fr. kind, unit and line are notes for the builder.",
+ "units": [
+  {
+   "id": "fr2-lit-reviser-les-sons",
+   "slug": "un-son-plusieurs-ecritures-ce1",
+   "title": "Bien lire et bien écrire : un son, plusieurs écritures",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Orthographe CE1 : un son, plusieurs écritures | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaines pour choisir entre é, er, ez, o, au, eau, s, ss, c, ç, g, ge, écrire m devant m, b, p, faire une dictée.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:digraphs",
+     "types": [
+      "G2-372"
+     ],
+     "id": "le-son-ou-dans-les-phrases",
+     "title": "Je retrouve le son [ou] dans les phrases",
+     "kind": "existing",
+     "line": "F.CE1.1"
+    },
+    {
+     "point": "2:one-sound-several-spellings",
+     "needs": "fr-literacy-30",
+     "unit": "[é] et [è]",
+     "id": "e-ferme-e-ouvert",
+     "title": "[é] ou [è] : é, er, ez ; è, ê, ai, ei, et",
+     "kind": "needs",
+     "line": "F.CE1.2 F.CE1.3 F.CE1.50"
+    },
+    {
+     "point": "2:one-sound-several-spellings",
+     "needs": "fr-literacy-30",
+     "unit": "[o] et [in]",
+     "id": "o-et-in",
+     "title": "[o] et [in] : au, eau ; ain, ein, im",
+     "kind": "needs",
+     "line": "F.CE1.2 F.CE1.3"
+    },
+    {
+     "point": "2:one-sound-several-spellings",
+     "needs": "fr-literacy-30",
+     "unit": "ail, eil, euil, ouil",
+     "id": "ail-eil-euil",
+     "title": "ail ou aille, eil ou eille ?",
+     "kind": "needs",
+     "line": "F.CE1.2 F.CE1.3"
+    },
+    {
+     "point": "2:spelling-rules",
+     "types": [
+      "G2-315",
+      "G2-324"
+     ],
+     "id": "m-devant-m-b-p",
+     "title": "m devant m, b, p",
+     "kind": "existing",
+     "line": "F.CE1.49 F.CE1.2"
+    },
+    {
+     "point": "2:spelling-rules",
+     "types": [
+      "G2-326",
+      "G2-325"
+     ],
+     "id": "s-ou-ss",
+     "title": "Poison ou poisson : s ou ss ?",
+     "kind": "existing",
+     "line": "F.CE1.51"
+    },
+    {
+     "point": "2:spelling-rules",
+     "needs": "fr-literacy-31",
+     "id": "c-cedille-g-ge-gu",
+     "title": "c ou ç, g, ge ou gu ?",
+     "kind": "needs",
+     "line": "F.CE1.51"
+    },
+    {
+     "point": "2:dictation",
+     "needs": "fr-literacy-32",
+     "unit": "dictée de mots",
+     "id": "dictee-preparee-de-mots",
+     "title": "Ma première dictée préparée",
+     "kind": "needs",
+     "line": "F.CE1.21 F.CE1.49"
+    }
+   ]
+  },
+  {
+   "id": "fr2-lit-phrase-et-ponctuation",
+   "slug": "phrase-ponctuation-types-de-phrases-ce1",
+   "title": "La phrase : ponctuation, types et formes",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Grammaire CE1 : types et formes de phrases | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaines pour ponctuer, reconnaître les trois types de phrases, passer à la forme négative ou exclamative.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:sentence-boundaries",
+     "types": [
+      "G2-274",
+      "G2-307"
+     ],
+     "id": "majuscule-et-point",
+     "title": "Où commence la phrase ? Où finit-elle ?",
+     "kind": "existing",
+     "line": "F.CE1.53 F.CE1.54"
+    },
+    {
+     "point": "2:sentence-boundaries",
+     "types": [
+      "G2-282",
+      "G2-311"
+     ],
+     "id": "le-bon-signe-a-la-fin",
+     "title": "Le bon signe à la fin",
+     "kind": "existing",
+     "line": "F.CE1.54"
+    },
+    {
+     "point": "2:sentence-types",
+     "types": [
+      "G2-638"
+     ],
+     "id": "les-trois-types-de-phrases",
+     "title": "Je raconte, je demande, j'ordonne : les types de phrases",
+     "kind": "sibling",
+     "line": "F.CE1.54"
+    },
+    {
+     "point": "2:question-words",
+     "types": [
+      "G2-356",
+      "G2-357"
+     ],
+     "id": "ecrire-une-question",
+     "title": "J'écris une question",
+     "kind": "existing",
+     "line": "F.CE1.54"
+    },
+    {
+     "point": "2:negative-exclamative",
+     "needs": "fr-literacy-33",
+     "id": "forme-negative-et-exclamative",
+     "title": "Forme négative, forme exclamative",
+     "kind": "needs",
+     "line": "F.CE1.55"
+    },
+    {
+     "point": "1:unscramble-sentence",
+     "types": [
+      "G1-283",
+      "G1-302"
+     ],
+     "id": "reconstruire-une-phrase",
+     "title": "Je reconstruis la phrase et je change des mots",
+     "kind": "existing",
+     "line": "F.CE1.28 F.CE1.53"
+    }
+   ]
+  },
+  {
+   "id": "fr2-lit-lire-et-comprendre-des-recits",
+   "slug": "lire-et-comprendre-un-recit-ce1",
+   "title": "Lire et comprendre un récit",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Lecture compréhension CE1 : le récit | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaines pour lire un récit, répondre avec le texte, savoir qui est « elle », deviner, élucider un mot.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:predict-and-check",
+     "types": [
+      "G2-711"
+     ],
+     "id": "je-devine-je-verifie",
+     "title": "Je devine, je lis, je vérifie",
+     "kind": "sibling",
+     "line": "F.CE1.8"
+    },
+    {
+     "point": "2:read-and-answer",
+     "types": [
+      "G2-254",
+      "G2-270"
+     ],
+     "id": "lecture-et-questions",
+     "title": "Je lis l'histoire et je réponds",
+     "kind": "existing",
+     "line": "F.CE1.8 F.CE1.13"
+    },
+    {
+     "point": "2:pronouns",
+     "types": [
+      "G2-353",
+      "G2-355"
+     ],
+     "id": "de-qui-parle-t-on",
+     "title": "Il, elle, ce coquin : de qui parle-t-on ?",
+     "kind": "existing",
+     "line": "F.CE1.10"
+    },
+    {
+     "point": "2:questions-on-and-between-lines",
+     "types": [
+      "G2-714"
+     ],
+     "id": "ecrit-ou-a-deviner",
+     "title": "C'est écrit ou c'est à deviner ?",
+     "kind": "sibling",
+     "line": "F.CE1.11"
+    },
+    {
+     "point": "3:check-statements-against-text",
+     "types": [
+      "G3-465"
+     ],
+     "id": "je-prouve-ma-reponse",
+     "title": "Vrai, faux, on ne sait pas : je prouve ma réponse",
+     "kind": "sibling",
+     "line": "F.CE1.12"
+    },
+    {
+     "point": "2:hard-words-detective",
+     "types": [
+      "G2-712"
+     ],
+     "id": "un-mot-difficile",
+     "title": "J'enquête sur un mot difficile",
+     "kind": "sibling",
+     "line": "F.CE1.9"
+    },
+    {
+     "point": "2:cloze-context",
+     "types": [
+      "G2-350"
+     ],
+     "id": "texte-a-trous",
+     "title": "Je complète l'histoire",
+     "kind": "existing",
+     "line": "F.CE1.8 F.CE1.47"
+    }
+   ]
+  },
+  {
+   "id": "fr2-lit-classes-de-mots",
+   "slug": "classes-de-mots-nom-verbe-determinant-adjectif-ce1",
+   "title": "Les classes de mots",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Grammaire CE1 : les classes de mots | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaines pour reconnaître nom commun, nom propre, déterminant, adjectif, verbe et pronom personnel sujet.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:word-classes",
+     "types": [
+      "G2-275",
+      "G2-285"
+     ],
+     "id": "nom-verbe-adjectif",
+     "title": "Nom, verbe ou adjectif ?",
+     "kind": "existing",
+     "line": "F.CE1.56"
+    },
+    {
+     "point": "2:capitals-special-names",
+     "types": [
+      "G2-726"
+     ],
+     "id": "nom-commun-nom-propre",
+     "title": "Nom commun, nom propre : la ville, Marseille",
+     "kind": "sibling",
+     "line": "F.CE1.56"
+    },
+    {
+     "point": "2:articles-definite-indefinite",
+     "types": [
+      "G2-639"
+     ],
+     "id": "les-determinants",
+     "title": "Le, un, mon, ce, trois : les déterminants",
+     "kind": "sibling",
+     "line": "F.CE1.56 F.CE1.57"
+    },
+    {
+     "point": "2:pronouns",
+     "types": [
+      "G2-354"
+     ],
+     "id": "son-sa-leur",
+     "title": "Son, sa ou leur ?",
+     "kind": "existing",
+     "line": "F.CE1.56"
+    },
+    {
+     "point": "2:describe-precisely-with-adjectives",
+     "types": [
+      "G2-983"
+     ],
+     "id": "l-adjectif-precise",
+     "title": "L'adjectif précise : un petit chat noir",
+     "kind": "sibling",
+     "line": "F.CE1.57 F.CE1.48"
+    },
+    {
+     "point": "1:pronouns",
+     "types": [
+      "G1-371",
+      "G1-352"
+     ],
+     "id": "pronoms-personnels-sujets",
+     "title": "Je, tu, il, nous, vous, elles",
+     "kind": "existing",
+     "line": "F.CE1.56 F.CE1.10"
+    },
+    {
+     "point": "2:word-classes",
+     "types": [
+      "G2-286",
+      "G2-287"
+     ],
+     "id": "je-classe-tous-les-mots",
+     "title": "Je classe tous les mots de la phrase",
+     "kind": "existing",
+     "line": "F.CE1.56"
+    }
+   ]
+  },
+  {
+   "id": "fr2-lit-verbe-au-present",
+   "slug": "present-etre-avoir-verbes-en-er-ce1",
+   "title": "Le verbe au présent : être, avoir, les verbes en -er",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Conjugaison CE1 : le présent | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaines pour trouver l'infinitif, conjuguer être, avoir et les verbes en -er, accorder le verbe avec le sujet.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:verb-forms",
+     "types": [
+      "G2-338"
+     ],
+     "id": "trouver-le-verbe-et-l-infinitif",
+     "title": "Je trouve le verbe et son infinitif",
+     "kind": "existing",
+     "line": "F.CE1.59"
+    },
+    {
+     "point": "2:verb-stem-ending",
+     "needs": "fr-literacy-34",
+     "id": "radical-et-terminaison",
+     "title": "chant-e, chant-ons : radical et terminaison",
+     "kind": "needs",
+     "line": "F.CE1.59"
+    },
+    {
+     "point": "2:verb-forms",
+     "types": [
+      "G2-317",
+      "G2-334"
+     ],
+     "id": "present-des-verbes-en-er",
+     "title": "Le présent des verbes en -er",
+     "kind": "existing",
+     "line": "F.CE1.60"
+    },
+    {
+     "point": "2:verb-forms",
+     "types": [
+      "G2-336"
+     ],
+     "id": "etre-et-avoir-au-present",
+     "title": "Être et avoir au présent",
+     "kind": "existing",
+     "line": "F.CE1.60"
+    },
+    {
+     "point": "2:verb-forms",
+     "types": [
+      "G2-337",
+      "G2-335"
+     ],
+     "id": "la-bonne-terminaison",
+     "title": "Je choisis la bonne terminaison dans la phrase",
+     "kind": "existing",
+     "line": "F.CE1.60 F.CE1.58"
+    },
+    {
+     "point": "3:subject",
+     "types": [
+      "G3-661"
+     ],
+     "id": "groupe-sujet-et-verbe",
+     "title": "Qui est-ce qui ? Le groupe sujet et le verbe",
+     "kind": "sibling",
+     "line": "F.CE1.53 F.CE1.58"
+    },
+    {
+     "point": "3:subject-verb-agreement",
+     "needs": "fr-literacy-35",
+     "id": "l-accord-du-verbe",
+     "title": "Le chien aboie, les chiens aboient : le -nt du pluriel",
+     "kind": "needs",
+     "line": "F.CE1.22 F.CE1.58"
+    }
+   ]
+  },
+  {
+   "id": "fr2-lit-cursive-et-copie",
+   "slug": "majuscules-cursives-et-copie-ce1",
+   "title": "Majuscules cursives et copie",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Écriture CE1 : majuscules cursives, copie | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaine pour tracer les majuscules cursives, passer de la scripte à la cursive, copier un texte sans erreur.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "2:cursive-writing",
+     "types": [
+      "G2-384"
+     ],
+     "id": "majuscules-cursives",
+     "title": "Les majuscules cursives par familles de gestes",
+     "kind": "existing",
+     "line": "F.CE1.20 F.CE1.19"
+    },
+    {
+     "point": "2:cursive-writing",
+     "types": [
+      "G2-386",
+      "G2-377"
+     ],
+     "id": "de-la-scripte-a-la-cursive",
+     "title": "De la scripte à la cursive",
+     "kind": "existing",
+     "line": "F.CE1.18 F.CE1.19"
+    },
+    {
+     "point": "2:copy-correctly",
+     "types": [
+      "G2-642"
+     ],
+     "id": "copier-par-groupes-de-mots",
+     "title": "Copier par groupes de mots, sans erreur",
+     "kind": "sibling",
+     "line": "F.CE1.24 F.CE1.25"
+    },
+    {
+     "point": "2:fair-copy",
+     "types": [
+      "G2-919"
+     ],
+     "id": "recopier-un-texte",
+     "title": "Recopier un texte de dix lignes, bien présenté",
+     "kind": "sibling",
+     "line": "F.CE1.26 F.CE1.27 F.CE1.23"
+    }
+   ]
+  },
+  {
+   "id": "fr2-lit-accords-groupe-nominal",
+   "slug": "accords-dans-le-groupe-nominal-ce1",
+   "title": "Le groupe nominal et ses accords",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Orthographe CE1 : accords du groupe nominal | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaines pour former le féminin et le pluriel, écrire bateaux, accorder déterminant, nom et adjectif.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:noun-group-agreement",
+     "needs": "fr-literacy-36",
+     "unit": "féminin",
+     "id": "le-feminin",
+     "title": "Un voisin bavard, une voisine bavarde : le féminin",
+     "kind": "needs",
+     "line": "F.CE1.22 F.CE1.57"
+    },
+    {
+     "point": "2:noun-group-agreement",
+     "needs": "fr-literacy-36",
+     "unit": "pluriel",
+     "id": "le-pluriel",
+     "title": "Des ballons rouges : le s du pluriel partout",
+     "kind": "needs",
+     "line": "F.CE1.22 F.CE1.57"
+    },
+    {
+     "point": "2:spelling-rules",
+     "types": [
+      "G2-328",
+      "G2-327"
+     ],
+     "id": "pluriel-en-x",
+     "title": "Un bateau, des bateaux : le pluriel en -x",
+     "kind": "existing",
+     "line": "F.CE1.22 F.CE1.49"
+    },
+    {
+     "point": "2:plural-nouns",
+     "types": [
+      "G2-349"
+     ],
+     "id": "le-pluriel-dans-la-phrase",
+     "title": "J'écris les noms au pluriel dans la phrase",
+     "kind": "existing",
+     "line": "F.CE1.22"
+    },
+    {
+     "point": "2:noun-group-agreement",
+     "needs": "fr-literacy-36",
+     "unit": "chaîne complète",
+     "id": "la-chaine-d-accords",
+     "title": "La chaîne d'accords : une fleur bleue, des fleurs bleues",
+     "kind": "needs",
+     "line": "F.CE1.57 F.CE1.22"
+    },
+    {
+     "point": "2:lengthen-to-spell",
+     "types": [
+      "G2-643"
+     ],
+     "id": "la-lettre-muette-a-la-fin",
+     "title": "grand, grande : je trouve la lettre muette",
+     "kind": "sibling",
+     "line": "F.CE1.52"
+    },
+    {
+     "point": "2:dictation",
+     "needs": "fr-literacy-32",
+     "unit": "dictée de phrases avec accords",
+     "id": "dictee-de-phrases",
+     "title": "Dictée : j'accorde et j'explique mes accords",
+     "kind": "needs",
+     "line": "F.CE1.21 F.CE1.22"
+    }
+   ]
+  },
+  {
+   "id": "fr2-lit-familles-prefixes-suffixes",
+   "slug": "familles-de-mots-prefixes-suffixes-ce1",
+   "title": "Familles de mots, préfixes et suffixes",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Vocabulaire CE1 : familles de mots | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaines pour trouver le radical commun, trier une famille de mots, employer in-, dé-, re- et des suffixes.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:root-words",
+     "types": [
+      "G2-375",
+      "G2-359"
+     ],
+     "id": "le-radical-commun",
+     "title": "Terre, terrain, terrasse : le radical commun",
+     "kind": "existing",
+     "line": "F.CE1.41 F.CE1.46"
+    },
+    {
+     "point": "2:compound-words",
+     "types": [
+      "G2-330",
+      "G2-332"
+     ],
+     "id": "mot-simple-ou-mot-construit",
+     "title": "Mot simple ou mot construit ?",
+     "kind": "existing",
+     "line": "F.CE1.41 F.CE1.46"
+    },
+    {
+     "point": "2:compound-words",
+     "types": [
+      "G2-316"
+     ],
+     "id": "les-suffixes",
+     "title": "Fleur, fleuriste : le suffixe fait un nouveau mot",
+     "kind": "existing",
+     "line": "F.CE1.46"
+    },
+    {
+     "point": "2:prefixes",
+     "types": [
+      "G2-320"
+     ],
+     "id": "le-prefixe-du-contraire",
+     "title": "Possible, impossible : le préfixe du contraire",
+     "kind": "existing",
+     "line": "F.CE1.46 F.CE1.41"
+    },
+    {
+     "point": "2:prefixes",
+     "types": [
+      "G2-376"
+     ],
+     "id": "re-pre-sur",
+     "title": "Relire, prévoir, surcharger : le sens du préfixe",
+     "kind": "existing",
+     "line": "F.CE1.41"
+    },
+    {
+     "point": "2:practise-learning-words",
+     "types": [
+      "G2-920"
+     ],
+     "id": "apprendre-ses-mots",
+     "title": "J'apprends mes mots de la semaine",
+     "kind": "sibling",
+     "line": "F.CE1.49"
+    }
+   ]
+  },
+  {
+   "id": "fr2-lit-ecrire-a-partir-d-images",
+   "slug": "production-d-ecrit-a-partir-d-images-ce1",
+   "title": "Écrire à partir d'images",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Production d'écrit CE1 : décrire, raconter | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaines pour décrire une image, relier ses phrases avec d'abord, ensuite, enfin, réécrire un petit texte.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:describe-a-picture",
+     "types": [
+      "G2-278",
+      "G2-299"
+     ],
+     "id": "trois-phrases-pour-une-image",
+     "title": "Trois phrases pour une image",
+     "kind": "existing",
+     "line": "F.CE1.29 F.CE1.28"
+    },
+    {
+     "point": "2:describe-a-picture",
+     "types": [
+      "G2-300"
+     ],
+     "id": "a-toi-d-ecrire",
+     "title": "À toi d'écrire : la scène en détail",
+     "kind": "existing",
+     "line": "F.CE1.29 F.CE1.47"
+    },
+    {
+     "point": "2:retell-with-starters",
+     "types": [
+      "G2-378"
+     ],
+     "id": "d-abord-ensuite-enfin",
+     "title": "D'abord, ensuite, soudain, enfin : je relie mes phrases",
+     "kind": "existing",
+     "line": "F.CE1.30"
+    },
+    {
+     "point": "1:joining-words",
+     "types": [
+      "G1-594"
+     ],
+     "id": "et-mais-parce-que",
+     "title": "Et, mais, parce que : je relie deux idées",
+     "kind": "sibling",
+     "line": "F.CE1.30"
+    },
+    {
+     "point": "2:describe-a-character",
+     "types": [
+      "G2-734"
+     ],
+     "id": "le-portrait",
+     "title": "Le portrait d'un personnage",
+     "kind": "sibling",
+     "line": "F.CE1.29 F.CE1.48"
+    },
+    {
+     "point": "2:rewrite-with-a-constraint",
+     "needs": "fr-literacy-37",
+     "id": "reecrire-avec-une-contrainte",
+     "title": "Je réécris le texte : elle au lieu de il",
+     "kind": "needs",
+     "line": "F.CE1.31"
+    }
+   ]
+  },
+  {
+   "id": "fr2-lit-futur-et-imparfait",
+   "slug": "imparfait-et-futur-ce1",
+   "title": "Hier, demain : l'imparfait et le futur",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Conjugaison CE1 : futur et imparfait | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaines pour situer dans le temps, conjuguer être, avoir et les verbes en -er à l'imparfait et au futur.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:past-tense-verbs",
+     "types": [
+      "G3-261"
+     ],
+     "id": "passe-present-futur",
+     "title": "Passé, présent ou futur ?",
+     "kind": "sibling",
+     "line": "F.CE1.58 F.CE1.35"
+    },
+    {
+     "point": "2:verb-tenses",
+     "needs": "fr-literacy-38",
+     "unit": "imparfait des verbes en -er",
+     "id": "imparfait-verbes-en-er",
+     "title": "L'imparfait des verbes en -er : je jouais",
+     "kind": "needs",
+     "line": "F.CE1.60"
+    },
+    {
+     "point": "2:verb-tenses",
+     "needs": "fr-literacy-38",
+     "unit": "imparfait de être et avoir",
+     "id": "imparfait-etre-avoir",
+     "title": "J'étais, j'avais : être et avoir à l'imparfait",
+     "kind": "needs",
+     "line": "F.CE1.60"
+    },
+    {
+     "point": "2:verb-tenses",
+     "needs": "fr-literacy-38",
+     "unit": "futur des verbes en -er",
+     "id": "futur-verbes-en-er",
+     "title": "Le futur des verbes en -er : je jouerai",
+     "kind": "needs",
+     "line": "F.CE1.60"
+    },
+    {
+     "point": "2:verb-tenses",
+     "needs": "fr-literacy-38",
+     "unit": "futur de être et avoir",
+     "id": "futur-etre-avoir",
+     "title": "Je serai, j'aurai : être et avoir au futur",
+     "kind": "needs",
+     "line": "F.CE1.60"
+    },
+    {
+     "point": "2:change-the-tense",
+     "needs": "fr-literacy-39",
+     "id": "changer-le-temps",
+     "title": "Je change le temps de la phrase",
+     "kind": "needs",
+     "line": "F.CE1.58 F.CE1.60"
+    },
+    {
+     "point": "2:tell-an-event-orally",
+     "types": [
+      "G2-728"
+     ],
+     "id": "raconter-hier-et-demain",
+     "title": "Je raconte hier, je raconte demain",
+     "kind": "sibling",
+     "line": "F.CE1.35"
+    }
+   ]
+  },
+  {
+   "id": "fr2-lit-lire-un-documentaire",
+   "slug": "lire-un-texte-documentaire-ce1",
+   "title": "Lire un documentaire et suivre un mode d'emploi",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Lecture CE1 : le texte documentaire | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaines pour distinguer histoire et documentaire, lire une fiche d'identité, suivre un mode d'emploi.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:story-or-information",
+     "types": [
+      "G2-887"
+     ],
+     "id": "histoire-ou-documentaire",
+     "title": "Histoire ou documentaire ?",
+     "kind": "sibling",
+     "line": "F.CE1.15"
+    },
+    {
+     "point": "2:text-features",
+     "types": [
+      "G2-660"
+     ],
+     "id": "titres-et-images",
+     "title": "Les titres et les images m'aident à comprendre",
+     "kind": "sibling",
+     "line": "F.CE1.13 F.CE1.15"
+    },
+    {
+     "point": "2:animal-fact-file",
+     "types": [
+      "G2-339",
+      "G2-340"
+     ],
+     "id": "la-fiche-d-identite",
+     "title": "La fiche d'identité d'un animal",
+     "kind": "existing",
+     "line": "F.CE1.13"
+    },
+    {
+     "point": "2:mystery-animal",
+     "types": [
+      "G2-343"
+     ],
+     "id": "qui-suis-je",
+     "title": "Qui suis-je ? L'animal mystère",
+     "kind": "existing",
+     "line": "F.CE1.12 F.CE1.11"
+    },
+    {
+     "point": "2:compare-two-animals",
+     "types": [
+      "G2-342"
+     ],
+     "id": "comparer-deux-animaux",
+     "title": "Je compare deux animaux",
+     "kind": "existing",
+     "line": "F.CE1.12"
+    },
+    {
+     "point": "2:steps-in-order",
+     "types": [
+      "G2-740"
+     ],
+     "id": "suivre-un-mode-d-emploi",
+     "title": "Je lis et je suis un mode d'emploi",
+     "kind": "sibling",
+     "line": "F.CE1.13 F.CE1.6"
+    },
+    {
+     "point": "2:listen-with-a-purpose",
+     "types": [
+      "G2-656"
+     ],
+     "id": "ecouter-pour-retenir",
+     "title": "J'écoute un exposé et je retiens les informations",
+     "kind": "sibling",
+     "line": "F.CE1.34"
+    }
+   ]
+  },
+  {
+   "id": "fr2-lit-le-sens-des-mots",
+   "slug": "synonymes-sens-figure-dictionnaire-ce1",
+   "title": "Le sens des mots",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Vocabulaire CE1 : le sens des mots | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaines pour trouver synonymes et contraires, comprendre le sens figuré, chercher dans le dictionnaire.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:synonyms",
+     "types": [
+      "G2-358",
+      "G2-373"
+     ],
+     "id": "les-synonymes",
+     "title": "Les synonymes",
+     "kind": "existing",
+     "line": "F.CE1.48"
+    },
+    {
+     "point": "2:synonyms~doing-stage",
+     "types": [
+      "G2-374"
+     ],
+     "id": "le-verbe-dire",
+     "title": "Chuchoter, crier, répondre : à la place de dire",
+     "kind": "existing",
+     "line": "F.CE1.48 F.CE1.40"
+    },
+    {
+     "point": "1:opposites",
+     "types": [
+      "G1-336",
+      "G1-337"
+     ],
+     "id": "les-contraires",
+     "title": "Les contraires, sans se tromper avec les synonymes",
+     "kind": "existing",
+     "line": "F.CE1.48"
+    },
+    {
+     "point": "3:superordinate-words",
+     "types": [
+      "G3-442"
+     ],
+     "id": "mots-etiquettes",
+     "title": "Fruit, pomme, reinette : du général au précis",
+     "kind": "sibling",
+     "line": "F.CE1.43"
+    },
+    {
+     "point": "3:word-fields",
+     "types": [
+      "G3-397"
+     ],
+     "id": "les-mots-d-un-meme-theme",
+     "title": "Un thème, des mots : aller, regarder",
+     "kind": "existing",
+     "line": "F.CE1.39 F.CE1.40"
+    },
+    {
+     "point": "3:literal-nonliteral",
+     "types": [
+      "G3-970"
+     ],
+     "id": "sens-propre-sens-figure",
+     "title": "Donner sa langue au chat : le sens figuré",
+     "kind": "sibling",
+     "line": "F.CE1.45 F.CE1.39"
+    },
+    {
+     "point": "3:dictionary-glossary",
+     "types": [
+      "G3-772"
+     ],
+     "id": "chercher-dans-le-dictionnaire",
+     "title": "Je cherche un mot dans le dictionnaire",
+     "kind": "sibling",
+     "line": "F.CE1.42"
+    },
+    {
+     "point": "2:language-levels",
+     "needs": "fr-literacy-40",
+     "id": "familier-courant-soutenu",
+     "title": "Bagnole, voiture, automobile : trois niveaux de langue",
+     "kind": "needs",
+     "line": "F.CE1.44 F.CE1.38"
+    }
+   ]
+  },
+  {
+   "id": "fr2-lit-passe-compose",
+   "slug": "passe-compose-ce1",
+   "title": "Le passé composé",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Conjugaison CE1 : le passé composé | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaines pour conjuguer être, avoir et les verbes en -er au passé composé, et réussir la dictée bilan.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:verb-tenses",
+     "needs": "fr-literacy-38",
+     "unit": "passé composé des verbes en -er",
+     "id": "un-temps-en-deux-mots",
+     "title": "J'ai joué, tu as joué : un temps en deux mots",
+     "kind": "needs",
+     "line": "F.CE1.60"
+    },
+    {
+     "point": "2:verb-tenses",
+     "needs": "fr-literacy-38",
+     "unit": "passé composé de être et avoir",
+     "id": "j-ai-ete-j-ai-eu",
+     "title": "J'ai été, j'ai eu",
+     "kind": "needs",
+     "line": "F.CE1.60"
+    },
+    {
+     "point": "2:change-the-tense",
+     "needs": "fr-literacy-39",
+     "id": "du-present-au-passe-compose",
+     "title": "Aujourd'hui je joue, hier j'ai joué",
+     "kind": "needs",
+     "line": "F.CE1.60 F.CE1.58"
+    },
+    {
+     "point": "2:dictation",
+     "needs": "fr-literacy-32",
+     "unit": "dictée bilan",
+     "id": "dictee-bilan",
+     "title": "Dictée bilan : les mots, les accords, le verbe",
+     "kind": "needs",
+     "line": "F.CE1.21 F.CE1.22"
+    }
+   ]
+  },
+  {
+   "id": "fr2-lit-contes-fables-poesie",
+   "slug": "contes-fables-poesies-lecture-a-voix-haute-ce1",
+   "title": "Contes, fables, poésies : lire à voix haute",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Lecture CE1 : contes, poésie, voix haute | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaines pour reconnaître conte et poème, lire par groupes de souffle, gagner en vitesse, mettre le ton.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:fairy-tale-features",
+     "types": [
+      "G2-666"
+     ],
+     "id": "il-etait-une-fois",
+     "title": "Il était une fois : reconnaître un conte",
+     "kind": "sibling",
+     "line": "F.CE1.15 F.CE1.14"
+    },
+    {
+     "point": "2:two-versions-of-a-tale",
+     "types": [
+      "G2-889"
+     ],
+     "id": "deux-versions-d-un-conte",
+     "title": "Deux versions d'un même conte",
+     "kind": "sibling",
+     "line": "F.CE1.17"
+    },
+    {
+     "point": "2:poem-parts",
+     "types": [
+      "G2-674"
+     ],
+     "id": "vers-strophe-rime",
+     "title": "Vers, strophe, rime : lire un poème",
+     "kind": "sibling",
+     "line": "F.CE1.15"
+    },
+    {
+     "point": "1:flash-words",
+     "types": [
+      "G1-967"
+     ],
+     "id": "mots-eclair",
+     "title": "Mots éclair : je les lis d'un coup d'œil",
+     "kind": "sibling",
+     "line": "F.CE1.4"
+    },
+    {
+     "point": "2:reading-in-phrases",
+     "types": [
+      "G2-653"
+     ],
+     "id": "groupes-de-souffle",
+     "title": "Je lis par groupes de souffle",
+     "kind": "sibling",
+     "line": "F.CE1.6"
+    },
+    {
+     "point": "2:partner-reading",
+     "types": [
+      "G2-654"
+     ],
+     "id": "lire-a-deux",
+     "title": "Lire à deux : 70 mots par minute",
+     "kind": "sibling",
+     "line": "F.CE1.5"
+    },
+    {
+     "point": "2:read-aloud-with-marks",
+     "types": [
+      "G2-930"
+     ],
+     "id": "mettre-le-ton",
+     "title": "Je mets le ton : lecture théâtralisée",
+     "kind": "sibling",
+     "line": "F.CE1.7"
+    },
+    {
+     "point": "2:reading-journal",
+     "types": [
+      "G2-665"
+     ],
+     "id": "carnet-de-lecteur",
+     "title": "Mon carnet de lecteur : j'emprunte, je lis, je note",
+     "kind": "sibling",
+     "line": "F.CE1.14 F.CE1.16"
+    },
+    {
+     "point": "2:self-text-world-connections",
+     "types": [
+      "G2-876"
+     ],
+     "id": "un-livre-et-moi",
+     "title": "Ce livre, un autre livre et moi",
+     "kind": "sibling",
+     "line": "F.CE1.17"
+    }
+   ]
+  },
+  {
+   "id": "fr2-lit-ecrire-et-parler-pour-quelqu-un",
+   "slug": "ecrire-une-lettre-un-recit-parler-ce1",
+   "title": "Écrire et parler pour quelqu'un",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Écrit et oral CE1 : lettre, récit, exposé | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaines pour écrire une lettre, une recette et un récit, réviser son texte, présenter un exposé.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:friendly-letter",
+     "types": [
+      "G2-673"
+     ],
+     "id": "ecrire-une-lettre",
+     "title": "J'écris une lettre",
+     "kind": "sibling",
+     "line": "F.CE1.33 F.CE1.38"
+    },
+    {
+     "point": "2:write-an-instruction",
+     "types": [
+      "G2-741"
+     ],
+     "id": "ecrire-une-recette",
+     "title": "J'écris une recette",
+     "kind": "sibling",
+     "line": "F.CE1.33 F.CE1.30"
+    },
+    {
+     "point": "2:plan-story-map",
+     "types": [
+      "G2-735"
+     ],
+     "id": "je-planifie-mon-recit",
+     "title": "Je prépare mon récit",
+     "kind": "sibling",
+     "line": "F.CE1.32"
+    },
+    {
+     "point": "2:write-story-three-parts",
+     "types": [
+      "G2-736"
+     ],
+     "id": "j-ecris-mon-recit",
+     "title": "J'écris mon récit en six phrases",
+     "kind": "sibling",
+     "line": "F.CE1.33"
+    },
+    {
+     "point": "2:revise-edit-story",
+     "types": [
+      "G2-670"
+     ],
+     "id": "je-revise-mon-texte",
+     "title": "Je relis à voix haute et je corrige",
+     "kind": "sibling",
+     "line": "F.CE1.32"
+    },
+    {
+     "point": "2:discussion-roles",
+     "types": [
+      "G2-657"
+     ],
+     "id": "les-roles-dans-l-echange",
+     "title": "Donneur de parole, gardien du temps : les rôles du débat",
+     "kind": "sibling",
+     "line": "F.CE1.37"
+    },
+    {
+     "point": "2:present-with-cue-cards",
+     "types": [
+      "G2-662"
+     ],
+     "id": "mon-expose",
+     "title": "Je présente mon animal à la classe",
+     "kind": "sibling",
+     "line": "F.CE1.35 F.CE1.36"
+    },
+    {
+     "point": "3:feedback-on-a-talk",
+     "types": [
+      "G2-978"
+     ],
+     "id": "je-m-evalue",
+     "title": "J'évalue une présentation : un point fort, un conseil",
+     "kind": "sibling",
+     "line": "F.CE1.36"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "2": [
+   "fr2-lit-reviser-les-sons",
+   "fr2-lit-phrase-et-ponctuation",
+   "fr2-lit-lire-et-comprendre-des-recits",
+   "fr2-lit-classes-de-mots",
+   "fr2-lit-verbe-au-present",
+   "fr2-lit-cursive-et-copie",
+   "fr2-lit-accords-groupe-nominal",
+   "fr2-lit-familles-prefixes-suffixes",
+   "fr2-lit-ecrire-a-partir-d-images",
+   "fr2-lit-futur-et-imparfait",
+   "fr2-lit-lire-un-documentaire",
+   "fr2-lit-le-sens-des-mots",
+   "fr2-lit-passe-compose",
+   "fr2-lit-contes-fables-poesie",
+   "fr2-lit-ecrire-et-parler-pour-quelqu-un"
+  ]
+ }
+}

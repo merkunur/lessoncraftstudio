@@ -1,0 +1,718 @@
+{
+ "$comment": "Svenska, förskoleklass: ten new units for the live year of six, and the plan order (2026-12-21). See docs/daily-teaching-system/year/YEAR-ADAPT.sv.literacy.md. A lesson with \"needs\" waits for its page; \"crosswalk\" holds proposed rows only.",
+ "units": [
+  {
+   "id": "sv-f-sv-lyssnalekar",
+   "slug": "lyssnalekar-ramsor-och-rim-forskoleklass",
+   "title": "Lyssnalekar, ramsor och rim",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Lyssnalekar och ramsor: lektionsplanering förskoleklass",
+   "metaDescription": "Språklekar i förskoleklass: barnen lyssnar efter ljud, följer muntliga instruktioner, klappar takten till ramsor och spelar rim-memory. 4 lektioner.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:listening-to-noises",
+     "types": [
+      "K-903"
+     ],
+     "title": "Vad är det som låter?"
+    },
+    {
+     "point": "K:follow-steps-in-order",
+     "types": [
+      "K-934"
+     ],
+     "title": "Lyssna och gör: tre saker i rad"
+    },
+    {
+     "point": "K:rhyme-and-beat-in-poems",
+     "types": [
+      "K-910"
+     ],
+     "title": "Ramsor: klappa takten och hitta rimmet"
+    },
+    {
+     "point": "K:rhyme",
+     "types": [
+      "K-537"
+     ],
+     "id": "rim-memory",
+     "title": "Rim-memory"
+    }
+   ]
+  },
+  {
+   "id": "sv-f-sv-pennan-pa-vag",
+   "slug": "pennan-pa-vag-streck-rundor-och-oglor-forskoleklass",
+   "title": "Pennan på väg: streck, rundor och öglor",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Finmotorik och pennövningar: planering förskoleklass",
+   "metaDescription": "Finmotorik i förskoleklass: barnen spårar raka streck, sicksack, vågor, cirklar, öglor och spiraler inför bokstäverna. 6 lektioner med arbetsblad.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-426",
+      "K-387"
+     ],
+     "id": "var-borjar-jag",
+     "title": "Var börjar jag? Från punkten längs pilen"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-385",
+      "K-422"
+     ],
+     "id": "raka-streck",
+     "title": "Raka streck: ner, åt sidan och snett"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-423",
+      "K-431"
+     ],
+     "id": "sicksack-och-vagor-i-bilder",
+     "title": "Sicksack och vågor i bilder"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-421",
+      "K-386"
+     ],
+     "id": "runt-runt",
+     "title": "Runt, runt: cirklar och andra former"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-246",
+      "K-424"
+     ],
+     "id": "oglor-och-spiraler",
+     "title": "Öglor, åttor och spiraler"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-428",
+      "K-247"
+     ],
+     "id": "gor-bilden-hel",
+     "title": "Gör bilden hel"
+    }
+   ]
+  },
+  {
+   "id": "sv-f-sv-sagor-dockteater",
+   "slug": "sagor-gator-och-dockteater-forskoleklass",
+   "title": "Sagor, gåtor och dockteater",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Sagor och dockteater: lektionsplanering förskoleklass",
+   "metaDescription": "Sagor i förskoleklass: barnen gissar vad som ska hända, återberättar, jämför två sagor, löser gåtor och spelar dockteater. 5 lektioner med arbetsblad.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:predict-and-find-clues",
+     "types": [
+      "K-940"
+     ],
+     "title": "Vad händer sedan? Gissa och leta ledtrådar"
+    },
+    {
+     "point": "K:retell-beginning-middle-end",
+     "types": [
+      "K-941"
+     ],
+     "title": "Återberätta sagan: början, mitten och slutet"
+    },
+    {
+     "point": "K:compare-two-stories",
+     "types": [
+      "K-943"
+     ],
+     "title": "Två sagor: vad är lika och vad är olika?"
+    },
+    {
+     "point": "K:describe-and-say-more",
+     "types": [
+      "K-928"
+     ],
+     "title": "Gåtor: vem är jag?"
+    },
+    {
+     "point": "K:characters-in-a-play",
+     "types": [
+      "K-944"
+     ],
+     "title": "Dockteater: vem säger vad?"
+    }
+   ]
+  },
+  {
+   "id": "sv-f-sv-langa-ord",
+   "slug": "langa-ord-sammansatta-ord-och-ljuden-i-orden-forskoleklass",
+   "title": "Långa ord, sammansatta ord och ljuden i orden",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Språklekar med ord och ljud: planering förskoleklass",
+   "metaDescription": "Fler språklekar i förskoleklass: långa och korta ord, två ord som blir ett, stavelser som försvinner och en kloss för varje ljud. 6 lektioner.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:long-and-short-words",
+     "types": [
+      "K-904"
+     ],
+     "title": "Långa ord och korta ord"
+    },
+    {
+     "point": "K:two-words-make-one",
+     "types": [
+      "K-915"
+     ],
+     "title": "Två ord blir ett nytt ord"
+    },
+    {
+     "point": "K:syllable-blend-take-away-swap",
+     "types": [
+      "K-912"
+     ],
+     "title": "Stavelselekar: vad blir kvar?"
+    },
+    {
+     "point": "K:beginning-sounds",
+     "types": [
+      "K-535"
+     ],
+     "id": "samma-forsta-ljud",
+     "title": "Börjar orden på samma ljud?"
+    },
+    {
+     "point": "K:sound-position",
+     "types": [
+      "K-326"
+     ],
+     "id": "forst-i-mitten-eller-sist",
+     "title": "Först, i mitten eller sist?"
+    },
+    {
+     "point": "K:push-the-sounds",
+     "types": [
+      "K-916"
+     ],
+     "title": "En kloss för varje ljud"
+    }
+   ]
+  },
+  {
+   "id": "sv-f-sv-skrift-symboler",
+   "slug": "skrift-och-symboler-omkring-oss-forskoleklass",
+   "title": "Skrift och symboler omkring oss",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Skrift och symboler: lektionsplanering förskoleklass",
+   "metaDescription": "Barnen upptäcker skyltar och symboler, löser ett hemligt meddelande, skriver egna lappar på sitt sätt och samlar ord på många språk. 4 lektioner.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:print-around-us",
+     "types": [
+      "K-905"
+     ],
+     "title": "Skyltar och symboler omkring oss"
+    },
+    {
+     "point": "1:secret-code",
+     "types": [
+      "G1-539"
+     ],
+     "id": "hemligt-meddelande",
+     "title": "Hemligt meddelande: bilder blir bokstäver"
+    },
+    {
+     "point": "K:write-for-a-reason",
+     "types": [
+      "K-879"
+     ],
+     "title": "Jag skriver på mitt sätt: en lapp och en lista"
+    },
+    {
+     "point": "K:bilingual-cards",
+     "types": [
+      "K-906"
+     ],
+     "id": "en-sak-manga-sprak",
+     "title": "En sak, många språk"
+    }
+   ]
+  },
+  {
+   "id": "sv-f-sv-samtal-om-viktigt",
+   "slug": "samtal-om-det-som-ar-viktigt-forskoleklass",
+   "title": "Samtal om det som är viktigt",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Samtal och kloka ord: lektionsplanering förskoleklass",
+   "metaDescription": "Samtal i förskoleklass: vad är rättvist, vilka ord gör någon glad, hur frågar man vidare och hur ber man om hjälp? 4 lektioner med arbetsblad.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:fair-for-everyone",
+     "types": [
+      "K-721"
+     ],
+     "title": "Vad är rättvist? Vi tänker och pratar"
+    },
+    {
+     "point": "K:words-affect-others",
+     "needs": "sv-literacy-1",
+     "title": "Ord som värmer och ord som sårar"
+    },
+    {
+     "point": "K:keep-a-conversation-going",
+     "types": [
+      "K-929"
+     ],
+     "title": "Fråga vidare: vilken fråga passar?"
+    },
+    {
+     "point": "K:ask-for-help",
+     "types": [
+      "K-932"
+     ],
+     "title": "Vem kan hjälpa mig? Att säga vad man behöver"
+    }
+   ]
+  },
+  {
+   "id": "sv-f-sv-fakta-medier",
+   "slug": "faktabocker-instruktioner-och-medier-forskoleklass",
+   "title": "Faktaböcker, instruktioner och medier",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Faktaböcker och medier: planering förskoleklass",
+   "metaDescription": "Barnen tar reda på fakta ur en högläst faktabok, följer en bildinstruktion, jämför bok, film och ljudbok och tolkar en affisch. 4 lektioner.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:fact-text-key-details",
+     "types": [
+      "K-945"
+     ],
+     "title": "Vad får vi veta av faktaboken?"
+    },
+    {
+     "point": "K:numbered-steps-how-to",
+     "types": [
+      "K-947"
+     ],
+     "title": "Steg för steg: en instruktion med bilder"
+    },
+    {
+     "point": "K:books-screens-sounds",
+     "types": [
+      "K-948"
+     ],
+     "title": "Bok, film eller ljudbok?"
+    },
+    {
+     "point": "K:posters-persuade",
+     "types": [
+      "K-949"
+     ],
+     "title": "Vad vill affischen att vi ska göra?"
+    }
+   ]
+  },
+  {
+   "id": "sv-f-sv-bokstavslekar",
+   "slug": "bokstavslekar-hela-alfabetet-forskoleklass",
+   "title": "Bokstavslekar: hela alfabetet",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Bokstavslekar: lektionsplanering förskoleklass",
+   "metaDescription": "Bokstäver i förskoleklass: veckans bokstav, bokstavsjakt, Å, Ä och Ö, rätt första bokstav och de första orden i stora bokstäver. 6 lektioner.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:beginning-sounds",
+     "types": [
+      "K-317"
+     ],
+     "id": "veckans-bokstav",
+     "title": "Veckans bokstav"
+    },
+    {
+     "point": "K:letter-identification",
+     "types": [
+      "K-327"
+     ],
+     "id": "bokstavsjakt",
+     "title": "Bokstavsjakt i orden"
+    },
+    {
+     "point": "K:letter-formation",
+     "types": [
+      "K-257",
+      "K-282"
+     ],
+     "id": "a-a-och-o",
+     "title": "Å, Ä och Ö: alfabetets tre sista"
+    },
+    {
+     "point": "K:beginning-sounds",
+     "types": [
+      "K-328"
+     ],
+     "id": "vilken-bokstav-borjar-ordet-pa",
+     "title": "Vilken bokstav börjar ordet på?"
+    },
+    {
+     "point": "K:sound-position",
+     "types": [
+      "K-325"
+     ],
+     "id": "hor-du-ljudet-i-ordet",
+     "title": "Hör du ljudet inne i ordet?"
+    },
+    {
+     "point": "K:word-sentence-tracing",
+     "types": [
+      "K-310",
+      "G1-430"
+     ],
+     "id": "ord-med-stora-bokstaver",
+     "title": "Mina första ord med stora bokstäver"
+    }
+   ]
+  },
+  {
+   "id": "sv-f-sv-skapa-leka",
+   "slug": "skapa-spela-och-leka-forskoleklass",
+   "title": "Skapa, spela och leka",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Skapa, spela och leka: lektionsplanering förskoleklass",
+   "metaDescription": "Bild, drama, ljud, film och lek i förskoleklass: rita steg för steg, välja material, samtala om en bild, spela en ljudsaga och lära ut en lek. 7 lektioner.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:how-to-draw",
+     "types": [
+      "K-396",
+      "K-403"
+     ],
+     "id": "steg-for-steg",
+     "title": "Rita steg för steg"
+    },
+    {
+     "point": "K:art-materials-and-tools",
+     "needs": "sv-literacy-2",
+     "title": "Vad behöver vi? Material och redskap"
+    },
+    {
+     "point": "K:picture-talk",
+     "needs": "sv-literacy-3",
+     "title": "Bildsamtal: vad berättar bilden?"
+    },
+    {
+     "point": "K:act-out-verbs",
+     "types": [
+      "K-935"
+     ],
+     "title": "Smyga, skutta, kliva: visa med kroppen"
+    },
+    {
+     "point": "K:sound-story",
+     "needs": "sv-literacy-4",
+     "title": "Vi spelar en ljudsaga"
+    },
+    {
+     "point": "K:film-storyboard",
+     "needs": "sv-literacy-5",
+     "title": "Vår egen film: planera bild för bild"
+    },
+    {
+     "point": "K:teach-a-game",
+     "needs": "sv-literacy-6",
+     "title": "Lär ut en lek"
+    }
+   ]
+  },
+  {
+   "id": "sv-f-sv-var-bok",
+   "slug": "var-bok-om-forskoleklassen",
+   "title": "Vår bok om förskoleklassen",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Avslutning: vår bok – planering förskoleklass",
+   "metaDescription": "Läsåret i förskoleklass avslutas med böcker: barnen väljer bok i biblioteket, tipsar om en favorit, berättar till bilder och visar vad de kan. 4 lektioner.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:choose-a-book-and-read",
+     "types": [
+      "K-951"
+     ],
+     "title": "Jag väljer en bok i biblioteket"
+    },
+    {
+     "point": "K:opinion-favorite-why",
+     "types": [
+      "K-919"
+     ],
+     "title": "Min favoritbok och varför jag gillar den"
+    },
+    {
+     "point": "K:dictate-a-story",
+     "types": [
+      "K-907"
+     ],
+     "title": "Jag berättar, du skriver: vår bok"
+    },
+    {
+     "point": "K:all-about-me-personal",
+     "types": [
+      "K-345"
+     ],
+     "id": "jag-kan",
+     "title": "Jag kan!"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "sv-f-sv-samtala-beratta",
+   "sv-f-sv-lyssnalekar",
+   "sv-f-sv-pennan-pa-vag",
+   "sv-f-sv-spraklekar",
+   "sv-f-sv-ord-berattande",
+   "sv-f-sv-sagor-dockteater",
+   "sv-f-sv-langa-ord",
+   "sv-f-sv-bokstaver",
+   "sv-f-sv-skrift-symboler",
+   "sv-f-sv-hoglasning-boksamtal",
+   "sv-f-sv-samtal-om-viktigt",
+   "sv-f-sv-forsta-bokstavsljuden",
+   "sv-f-sv-fakta-medier",
+   "sv-f-sv-bokstavslekar",
+   "sv-f-sv-skapa-leka",
+   "sv-f-sv-var-bok"
+  ]
+ },
+ "crosswalk": [
+  {
+   "point": "K:listening-to-noises",
+   "line": "F.1.5",
+   "rel": "teaches",
+   "why": "Att lyssna efter ljud utan bild är den första språkleken i förskoleklassens arbete med språklig medvetenhet."
+  },
+  {
+   "point": "K:follow-steps-in-order",
+   "line": "F.1.1",
+   "rel": "teaches",
+   "why": "Barnen lyssnar till slutet och gör tre saker i ordning: att lyssna är halva samtalet."
+  },
+  {
+   "point": "K:rhyme-and-beat-in-poems",
+   "line": "F.1.5",
+   "rel": "teaches",
+   "why": "Barnen läser ramsor i kör, klappar takten och hittar rimorden."
+  },
+  {
+   "point": "K:predict-and-find-clues",
+   "line": "F.1.2",
+   "rel": "teaches",
+   "why": "Barnen samtalar om vad som ska hända i en saga och pekar ut ledtråden i bild och text."
+  },
+  {
+   "point": "K:retell-beginning-middle-end",
+   "line": "F.1.3",
+   "rel": "teaches",
+   "why": "Barnen återberättar en berättande text i ordning med bilder som stöd."
+  },
+  {
+   "point": "K:compare-two-stories",
+   "line": "F.1.2",
+   "rel": "teaches",
+   "why": "Barnen samtalar om innehållet i två sagor och säger vad som är lika och olika."
+  },
+  {
+   "point": "K:describe-and-say-more",
+   "line": "F.1.5",
+   "rel": "teaches",
+   "why": "Gåtan är en ordlek: barnen lyssnar på ledtrådarna och gör sedan egna gåtor."
+  },
+  {
+   "point": "K:characters-in-a-play",
+   "line": "F.2.1",
+   "rel": "teaches",
+   "why": "Barnen spelar en saga med dockor och väljer röst och replik till varje figur: skapande genom drama."
+  },
+  {
+   "point": "K:long-and-short-words",
+   "line": "F.1.5",
+   "rel": "teaches",
+   "why": "Barnen jämför ordens längd i munnen, inte sakens storlek: kärnan i språklig medvetenhet."
+  },
+  {
+   "point": "K:two-words-make-one",
+   "line": "F.1.5",
+   "rel": "teaches",
+   "why": "Att sätta ihop två ord till ett nytt är en ordlek som passar svenskan med dess många sammansättningar."
+  },
+  {
+   "point": "K:syllable-blend-take-away-swap",
+   "line": "F.1.5",
+   "rel": "teaches",
+   "why": "Barnen leker med ordens delar: ta bort en stavelse och säg vad som blir kvar."
+  },
+  {
+   "point": "K:push-the-sounds",
+   "line": "F.1.5",
+   "rel": "teaches",
+   "why": "Barnen lyssnar ut varje ljud i ordet och lägger en kloss för varje ljud."
+  },
+  {
+   "point": "K:print-around-us",
+   "line": "F.1.4",
+   "rel": "teaches",
+   "why": "Skyltar och symboler i omgivningen är just ”bokstäver och andra symboler för att förmedla budskap”."
+  },
+  {
+   "point": "1:secret-code",
+   "line": "F.1.4",
+   "rel": "teaches",
+   "why": "Barnen upptäcker att ett tecken kan stå för en bokstav och läser ett budskap med hjälp av nyckeln."
+  },
+  {
+   "point": "K:write-for-a-reason",
+   "line": "F.1.4",
+   "rel": "teaches",
+   "why": "Barnen skriver en lapp och en lista på sitt eget sätt för att förmedla något till någon."
+  },
+  {
+   "point": "K:fair-for-everyone",
+   "line": "F.1.1",
+   "rel": "teaches",
+   "why": "Raden nämner etiska frågor som exempel; barnen säger vad som är rättvist och varför."
+  },
+  {
+   "point": "K:words-affect-others",
+   "line": "F.1.8",
+   "rel": "teaches",
+   "why": "Lektionen handlar om radens andra mening: hur ord uppfattas av och påverkar en själv och andra."
+  },
+  {
+   "point": "K:keep-a-conversation-going",
+   "line": "F.1.1",
+   "rel": "teaches",
+   "why": "Barnen övar att ställa en fråga som hör till det kompisen just berättade."
+  },
+  {
+   "point": "K:ask-for-help",
+   "line": "F.1.8",
+   "rel": "teaches",
+   "why": "Barnen lär sig ord för att uttrycka behov och vem man kan vända sig till."
+  },
+  {
+   "point": "K:fact-text-key-details",
+   "line": "F.1.3",
+   "rel": "teaches",
+   "why": "Barnen lyssnar på en sakprosatext och tar reda på vad den berättar."
+  },
+  {
+   "point": "K:numbered-steps-how-to",
+   "line": "F.1.3",
+   "rel": "teaches",
+   "why": "En instruktion med bilder är en text där ord och bild samspelar."
+  },
+  {
+   "point": "K:books-screens-sounds",
+   "line": "F.1.3",
+   "rel": "teaches",
+   "why": "Barnen jämför texter i ord, bild och ljud: bok, film och ljudbok."
+  },
+  {
+   "point": "K:posters-persuade",
+   "line": "F.1.2",
+   "rel": "teaches",
+   "why": "Barnen samtalar om vilket budskap en affisch har och vad den vill att man ska göra."
+  },
+  {
+   "point": "K:art-materials-and-tools",
+   "line": "F.2.2",
+   "rel": "teaches",
+   "why": "Barnen väljer material, redskap och teknik till ett eget verk."
+  },
+  {
+   "point": "K:picture-talk",
+   "line": "F.2.3",
+   "rel": "teaches",
+   "why": "Bildsamtalet är tolkning av och samtal om innehåll och budskap i en bild."
+  },
+  {
+   "point": "K:act-out-verbs",
+   "line": "F.2.1",
+   "rel": "teaches",
+   "why": "Barnen gestaltar rörelser med kroppen; orden för rörelserna kommer på köpet."
+  },
+  {
+   "point": "K:sound-story",
+   "line": "F.2.1",
+   "rel": "teaches",
+   "why": "Barnen skapar ljud och musik till en saga."
+  },
+  {
+   "point": "K:sound-story",
+   "line": "F.2.3",
+   "rel": "teaches",
+   "why": "Barnen bestämmer hur starkt och snabbt ett ljud ska vara för att berätta rätt sak: tolkning av musikaliska uttryck."
+  },
+  {
+   "point": "K:film-storyboard",
+   "line": "F.2.4",
+   "rel": "teaches",
+   "why": "Barnen planerar och gör en animerad film med surfplatta: ett digitalt verktyg för estetiskt uttryck."
+  },
+  {
+   "point": "K:teach-a-game",
+   "line": "F.5.1",
+   "rel": "teaches",
+   "why": "Barnen tar initiativ till en lek, organiserar den och deltar i den."
+  },
+  {
+   "point": "K:choose-a-book-and-read",
+   "line": "F.1.2",
+   "rel": "teaches",
+   "why": "Barnen samtalar om vad böcker handlar om för att välja en som passar."
+  },
+  {
+   "point": "K:opinion-favorite-why",
+   "line": "F.1.1",
+   "rel": "teaches",
+   "why": "Barnen framför en egen åsikt om en bok och ger ett skäl."
+  },
+  {
+   "point": "K:dictate-a-story",
+   "line": "F.1.3",
+   "rel": "teaches",
+   "why": "Barnen skapar en berättande text där bilden är deras och orden skrivs ner av en vuxen."
+  },
+  {
+   "point": "K:pre-writing-strokes",
+   "line": "F.1.4",
+   "rel": "prepares",
+   "why": "Raden finns redan som ”prepares” och det är riktigt: spårandet förbereder bokstäverna. Lektionerna är finmotorik, som lärare söker och behöver före bokstavsarbetet."
+  }
+ ],
+ "rulings": []
+}

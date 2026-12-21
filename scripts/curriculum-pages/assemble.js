@@ -16,6 +16,12 @@
  * A framework without them (the German Bildungsstandards and state plans): a line is a PART of the document with the
  * lessons under it (see partsPage below).
  *
+ * How a framework without codes is cut into parts is said by the page definition (`partBy`, 2026-12-21): by its headings
+ * (default: Germany, Sweden, Norway, the Dutch goals for the youngest), by the headings the registry keeps in `domain`
+ * ('domain': the French programmes, one area per school year), or by its numbered goals ('label': the Dutch kerndoelen, each
+ * named by its number and by a short name of OURS, `names` in the definition). `areas` keeps only the parts of these top
+ * nodes (one framework that holds every subject: the Dutch goals for the youngest, one area per subject).
+ *
  * What a line shows (Part 2 rule, scripts/curricula/show.js): the objective's own official code, never its wording.
  * The description of a line is OURS: the objective of the first lesson that teaches it, or the skill of the teaching
  * point. A line is "taught" when a crosswalk row says `teaches`, "near" when the content only prepares for it or goes
@@ -37,6 +43,10 @@ const MIN_TAUGHT = 15;
 // nearly all of it: a page also ships with at least MIN_COMPLETE taught objectives that are COMPLETE_SHARE of its lines
 const MIN_COMPLETE = 8, COMPLETE_SHARE = 0.8;
 const thin = (taught, lines) => taught < MIN_TAUGHT && !(taught >= MIN_COMPLETE && taught >= COMPLETE_SHARE * lines);
+// a page of numbered goals (the Dutch kerndoelen: 15 to 20 broad goals for the whole primary school) is measured by the
+// goals we teach AND the lessons that stand under them
+const MIN_NUMBERED = 6, MIN_LESSONS = 30;
+const thinParts = (partBy, c) => (partBy === 'label' ? c.taught < MIN_NUMBERED || c.lessons < MIN_LESSONS : thin(c.taught, c.objectives));
 // the strand names of the Common Core ELA standards by the letters their codes begin with (the site's own strand
 // labels, frontend/lib/seo/strand-names.ts, where the same names are keys)
 const ELA_STRANDS = { RL: 'Reading: Literature', RI: 'Reading: Informational Text', RF: 'Reading: Foundational Skills', W: 'Writing', SL: 'Speaking and Listening', L: 'Language' };
@@ -149,9 +159,26 @@ function assemble(loc, opts = {}) {
     const unitIndex = new Map(unitsFile.units.map((u, i) => [u.slug, i]));
     // the parts, in the order of the document, each with the objectives that stand under it in these grades
     const parts = new Map();
+    // parts that are no node of the registry: a heading kept in `domain` (its first two steps; "en fin d'année" below them
+    // is a time, not a part), or a numbered goal, whose members are its own components
+    const ascii = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g, 'oe').replace(/æ/g, 'ae');
+    const made = (n) => {
+      if (d.partBy === 'domain' && n.domain) { const [a, b] = n.domain.split(' › '); return { id: ascii(a + (b ? '-' + b : '')), kind: 'subarea', f: n.f, text: b || a, group: b ? a : null }; }
+      if (d.partBy === 'label') { let g = n; while (!g.label && up(g)) g = up(g); if (!g.label) return null; const name = (d.names || {})[g.id]; if (!name) { bad(where + ': no short name (names) for ' + g.id); return null; } return { id: g.id, kind: 'numbered', f: g.f, label: g.label[0].toUpperCase() + g.label.slice(1), text: name, group: g.domain ? g.domain[0].toUpperCase() + g.domain.slice(1) : null, own: g }; }
+      return null;
+    };
+    if (d.partBy && !['domain', 'label'].includes(d.partBy)) bad(where + ': unknown partBy "' + d.partBy + '"');
     for (const n of nodes) {
       if (HEADINGS.has(n.kind)) continue;
+      if (d.partBy) {
+        const m = made(n);
+        if (!m) { if (d.partBy === 'domain') bad(where + ': ' + n.id + ' has no heading (domain)'); continue; }
+        if (!parts.has(m.id)) { parts.set(m.id, { node: m, members: [], group: m.group }); if (!order.has(m.id)) order.set(m.id, order.get(n.id)); }
+        parts.get(m.id).members.push(n);
+        continue;
+      }
       const h = headOf(n);
+      if (h && d.areas && !d.areas.includes(topOf(h).id)) continue;
       if (!h) { bad(where + ': ' + n.id + ' stands under no part of the document'); continue; }
       if (!parts.has(h.id)) parts.set(h.id, { node: h, members: [] });
       parts.get(h.id).members.push(n);
@@ -162,8 +189,8 @@ function assemble(loc, opts = {}) {
     let objectives = 0, taught = 0, nTaught = 0, nNear = 0, nOpen = 0;
     const lessonKeys = new Set();
     for (const part of [...parts.values()].sort((a, b) => order.get(a.node.id) - order.get(b.node.id))) {
-      const top = topOf(part.node);
-      const gKey = top.id === part.node.id ? '_own' : top.id;
+      const top = d.partBy ? { id: part.group, text: part.group } : topOf(part.node);
+      const gKey = (d.partBy ? !part.group : top.id === part.node.id) ? '_own' : top.id;
       if (!byKey.has(gKey)) { const g = { title: gKey === '_own' ? d.partsTitle || meta.short : top.text, items: [], open: [] }; byKey.set(gKey, g); groups.push(g); }
       const g = byKey.get(gKey);
       const s = shown(R.registry, part.node);
@@ -215,7 +242,7 @@ function assemble(loc, opts = {}) {
         u.lessons.push({ n: l.n, title: l.title });
         lessonKeys.add(l.unit + '#' + l.n);
       }
-      const item = Object.assign({}, label, { state, counts: { objectives: leaves.length, taught: state === 'taught' ? partTaught : 0 } });
+      const item = Object.assign({}, label, part.node.kind === 'numbered' ? { numbered: true } : {}, { state, counts: { objectives: leaves.length, taught: state === 'taught' ? partTaught : 0 } });
       if (state === 'near') item.rel = nearRel === 'extends' ? 'extends' : 'prepares';
       if (ruling && ruling.text) item.text = ruling.text;
       if (units.length) item.units = units;
@@ -224,10 +251,10 @@ function assemble(loc, opts = {}) {
       if (state === 'taught') { nTaught++; taught += partTaught; } else nNear++;
     }
     const kept = groups.filter((g) => g.items.length || g.open.length).map((g) => { const o = { title: g.title, items: g.items }; if (g.open.length) o.openParts = g.open; return o; });
-    if (taught < MIN_TAUGHT) bad(where + ': ' + taught + ' taught objectives (a page needs ' + MIN_TAUGHT + ')');
+    if (thinParts(d.partBy, { taught, objectives, lessons: lessonKeys.size })) bad(where + ': ' + taught + ' taught objectives with ' + lessonKeys.size + ' lessons (a page needs ' + (d.partBy === 'label' ? MIN_NUMBERED + ' and ' + MIN_LESSONS + ' lessons' : MIN_TAUGHT) + ')');
     for (const k of ['gradeLabel']) if (!d[k]) bad(where + ': no ' + k);
     return {
-      id: d.id, slug: d.slug, status: d.status || 'pilot', mode: 'parts', registry: d.registry, framework: d.framework, frameworkShort: meta.short, frameworkTitle: meta.title, publisher: meta.publisher, year: meta.year, officialDocument: String(meta.officialDocument).split(' ')[grades.length === 1 && d.documentIndex ? d.documentIndex : 0],
+      id: d.id, slug: d.slug, status: d.status || 'pilot', mode: 'parts', ...(d.partBy ? { partBy: d.partBy } : {}), registry: d.registry, framework: d.framework, frameworkShort: meta.short, frameworkTitle: meta.title, publisher: meta.publisher, year: meta.year, officialDocument: String(meta.officialDocument).split(' ')[grades.length === 1 && d.documentIndex ? d.documentIndex : 0],
       grade: grades.join(','), gradeLabel: d.gradeLabel, subject: d.subject, title: d.title, metaTitle: d.metaTitle, metaDescription: d.metaDescription,
       counts: { objectives, taught, near: nNear, open: nOpen, lessons: lessonKeys.size, parts: nTaught + nNear + nOpen, partsTaught: nTaught }, groups: kept,
     };
@@ -367,4 +394,4 @@ if (require.main === module) {
     for (const p of file.pages) console.log('  ' + p.id.padEnd(16) + (p.mode === 'parts' ? ' parts ' + String(p.counts.partsTaught).padStart(2) + '/' + String(p.counts.parts).padEnd(3) : '') + ' taught ' + String(p.counts.taught).padStart(3) + ' · near ' + String(p.counts.near).padStart(2) + ' · open ' + String(p.counts.open).padStart(3) + ' · lessons ' + p.counts.lessons);
   }
 }
-module.exports = { assemble, fileText, MIN_TAUGHT, thin };
+module.exports = { thinParts, assemble, fileText, MIN_TAUGHT, thin };

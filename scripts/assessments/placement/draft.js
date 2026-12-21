@@ -124,8 +124,13 @@ const SLUG_SV = {
   'spelling-patterns': 'nivakoll-stavning',
   'sentence-writing': 'nivakoll-skriva-meningar',
 };
-const STEPS = loc === 'de' ? STEPS_DE : loc === 'sv' ? STEPS_SV : STEPS_EN;
-const SLUG = loc === 'de' ? SLUG_DE : loc === 'sv' ? SLUG_SV : SLUG_EN;
+// (2026-12-21) a language of its own content team writes its ladders in placement/steps.<loc>.json, { "<path>": [[unit,
+// lesson key, {startAt, reason}?], …] } as STEPS_EN above; its addresses stand in lib/lang.js (placementSlug). A path it
+// leaves out has no placement check; without the file the program stops (never the English ladders in its place).
+const STEPS_FILE = path.join(__dirname, 'steps.' + loc + '.json');
+const STEPS_OF = { en: STEPS_EN, de: STEPS_DE, sv: STEPS_SV }, SLUG_OF = { en: SLUG_EN, de: SLUG_DE, sv: SLUG_SV };
+const STEPS = STEPS_OF[loc] || (fs.existsSync(STEPS_FILE) ? Object.fromEntries(Object.entries(readJson(STEPS_FILE)).filter(([k, v]) => !k.startsWith('$') && v.length)) : (console.error('no ladders for ' + loc + ' (scripts/assessments/placement/steps.' + loc + '.json)'), process.exit(1)));
+const SLUG = SLUG_OF[loc] || require('../lib/lang').langOf(loc).placementSlug;
 // the sentence-writing path ends with a writing part where the language has its rubric (rubrics/<loc>.json)
 const RUBRICS = (() => { const f = path.join(__dirname, '..', 'rubrics', loc + '.json'); return fs.existsSync(f) ? readJson(f) : {}; })();
 const WRITING = RUBRICS['placement-sentence-writing'] ? 'placement-sentence-writing' : null;

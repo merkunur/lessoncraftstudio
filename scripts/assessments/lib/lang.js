@@ -1,0 +1,152 @@
+'use strict';
+/**
+ * What differs per language in the unit checks, the checks of the year and the placement checks, in ONE place
+ * (2026-12-21; before, the same tables stood in gates.js, year/draft.js, placement/draft.js and build-checks.js). A new
+ * language gets one entry here and its strings in frontend/content/assessments/ui.<loc>.json; nothing else in the
+ * programs names it. What a language's own content team decides stands in its data files, never here: lists/<loc>.json,
+ * rubrics/<loc>.json, year/entry.<loc>.json (the lessons of its entry checks), placement/steps.<loc>.json (its ladders).
+ *
+ *   alphabet         the letters of the on-screen keyboard of a write box
+ *   banned           words no string of a check may use: "free" (a download is metered), rank and diagnosis words, and the
+ *                    names of the country's official tests and materials (a check of ours is a classroom check)
+ *   stopRule         every pattern stands in ui.placeStop (stop after the first step in which the child misses two tasks)
+ *   entryWords       every pattern stands in the strings of an entry check (what a child already knows, not what was taught)
+ *   entryGrades      grades whose check of the beginning is an ENTRY check although they are not the language's first
+ *   notStandardized  the honest sentence; standardized: the claim, forbidden outside that sentence
+ *   yearSlug, placementSlug   the addresses of the pages
+ */
+const L = (words, flags = 'iu') => new RegExp('(?<!\\p{L})(?:' + words + ')(?!\\p{L})', flags);
+
+const LANG = {
+  en: {
+    alphabet: 'abcdefghijklmnopqrstuvwxyz',
+    banned: /\b(free|percentile\w*|mastery|diagnos\w*|norm-referenced|grade equivalent)\b/i,
+    stopRule: [/stop after the first step/i, /two tasks/i],
+    entryWords: [/already knows/i, /not what was taught/i],
+    entryGrades: [],
+    notStandardized: /\bnot a standardized test\b/i,
+    standardized: /\bstandardi[sz]ed\b/gi,
+    yearSlug: { grade: { K: 'kindergarten', 1: 'grade-1', 2: 'grade-2', 3: 'grade-3' }, subject: { math: 'math', literacy: 'ela', science: 'science', social: 'social-studies' }, of: (g, s) => g + '-' + s + '-beginning-middle-end-of-year' },
+  },
+  de: {
+    alphabet: 'abcdefghijklmnopqrstuvwxyzäöüß',
+    // no "kostenlos / gratis", no rank or diagnosis words, and none of the names of the official tests (VERA,
+    // Vergleichsarbeiten, Lernstandserhebung, Kompetenztest)
+    banned: /(?<!\p{L})(kostenlos\p{L}*|gratis|prozentrang\p{L}*|diagnos\p{L}*|vera|vergleichsarbeit\p{L}*|lernstandserhebung\p{L}*|kompetenztest\p{L}*)(?!\p{L})/iu,
+    stopRule: [L('nach dem ersten Schritt auf'), L('zwei Aufgaben')],
+    entryWords: [L('was ein Kind schon kann'), L('nicht, was im Unterricht schon dran war')],
+    // Klasse 1 opens with an ENTRY check: the year before school is not compulsory (Vorschule, 2026-12-17: many children
+    // come to Klasse 1 straight from the Kita)
+    entryGrades: ['1'],
+    notStandardized: L('kein standardisierter Test'),
+    standardized: /standardisiert\p{L}*/giu,
+    yearSlug: { grade: { K: 'vorschule', 1: 'klasse-1', 2: 'klasse-2', 3: 'klasse-3' }, subject: { math: 'mathe', literacy: 'deutsch', sachunterricht: 'sachunterricht' }, of: (g, s) => 'lernstand-' + s + '-' + g },
+  },
+  sv: {
+    alphabet: 'abcdefghijklmnopqrstuvwxyzåäö',
+    // also the names of Skolverket's own materials, and "avstämning": "Avstämning A / B / C" are the points of Skolverket's
+    // bedömningsstöd in reading and writing, so a page of ours with that name reads as a part of it (review sv.review-1;
+    // the check is called "kunskapskoll")
+    banned: /(?<!\p{L})(gratis|kostnadsfri\p{L}*|percentil\p{L}*|diagnos\p{L}*|nationell\p{L}* prov\p{L}*|bedömningsstöd\p{L}*|kartläggning\p{L}*|avstämning\p{L}*)(?!\p{L})/iu,
+    stopRule: [L('efter det första steget'), L('två uppgifter')],
+    entryWords: [L('vad barnet redan kan'), L('inte vad ni har arbetat med')],
+    // årskurs 1: its beginning check asks the first lessons of åk 1, what a child brings from förskoleklass
+    entryGrades: ['1'],
+    notStandardized: L('inget standardiserat test'),
+    standardized: /standardisera\p{L}*/giu,
+    yearSlug: { grade: { K: 'forskoleklass', 1: 'ak-1', 2: 'ak-2', 3: 'ak-3' }, subject: { math: 'matematik', literacy: 'svenska', science: 'no', social: 'so' }, of: (g, s) => 'kunskapskoll-' + s + '-' + g },
+  },
+  fr: {
+    alphabet: 'abcdefghijklmnopqrstuvwxyzàâæçéèêëîïôœùûüÿ',
+    // the ministry's own tests are the "évaluations nationales" (CP, CE1, CE2 …), given with "repères": a page of ours
+    // never borrows either name. "Évaluation diagnostique" is ordinary school French, but the word would promise more than
+    // a page of exercises can show: the check says "avant la séquence".
+    banned: L('gratuit\\p{L}*|gratis|sans frais|percentile\\p{L}*|diagnosti\\p{L}*|évaluations? nationales?|test de repérage|éduscol|eduscol|officiel\\p{L}*'),
+    stopRule: [L('après la première étape'), L('deux exercices')],
+    entryWords: [L('sait déjà'), L('et non ce que vous avez enseigné')],
+    // none: school is compulsory from the age of three, so every child arrives in CP from a grande section
+    entryGrades: [],
+    notStandardized: L('pas un test standardisé'),
+    standardized: /standardisé\p{L}*|étalonné\p{L}*/giu,
+    yearSlug: { grade: { K: 'grande-section', 1: 'cp', 2: 'ce1', 3: 'ce2' }, subject: { math: 'maths', literacy: 'francais', science: 'sciences', social: 'histoire-geographie-emc' }, of: (g, s) => 'evaluations-' + s + '-' + g },
+    placementSlug: {
+      'counting-number-sense': 'evaluation-de-positionnement-nombres',
+      'addition-subtraction-facts': 'evaluation-de-positionnement-additions-soustractions',
+      'place-value': 'evaluation-de-positionnement-numeration',
+      'multiplication-facts': 'evaluation-de-positionnement-tables-de-multiplication',
+      'letters-sounds': 'evaluation-de-positionnement-lettres-et-sons',
+      'blending-decoding': 'evaluation-de-positionnement-dechiffrage',
+      'sight-words': 'evaluation-de-positionnement-mots-outils',
+      'spelling-patterns': 'evaluation-de-positionnement-orthographe',
+      'sentence-writing': 'evaluation-de-positionnement-ecrire-des-phrases',
+    },
+  },
+  nl: {
+    alphabet: 'abcdefghijklmnopqrstuvwxyzéëïöü',
+    // the names of the tests of the leerlingvolgsysteem and of the reading levels are brands or official (Cito, IEP, Boom,
+    // DMT, AVI, doorstroomtoets, eindtoets, "de M-toets / de E-toets"); "kleutertoets" is the test schools may no longer give
+    banned: L('gratis|kosteloos|kosteloze|percentiel\\p{L}*|diagnos\\p{L}*|diagnostisch\\p{L}*|cito\\p{L}*|iep|dmt|avi|leerlingvolgsysteem|doorstroomtoets\\p{L}*|eindtoets\\p{L}*|kleutertoets\\p{L}*|officieel|officiële'),
+    stopRule: [L('na de eerste stap'), L('twee opgaven')],
+    entryWords: [L('wat het kind al kan'), L('niet wat je al hebt behandeld')],
+    // none: groep 2 is compulsory school (from the age of five), so every child arrives in groep 3 from groep 2
+    entryGrades: [],
+    notStandardized: L('geen gestandaardiseerde toets'),
+    standardized: /gestandaardiseerd\p{L}*|genormeerd\p{L}*/giu,
+    yearSlug: { grade: { K: 'groep-2', 1: 'groep-3', 2: 'groep-4', 3: 'groep-5' }, subject: { math: 'rekenen', literacy: 'taal-en-lezen', science: 'natuur-en-techniek', social: 'wereldorientatie' }, of: (g, s) => 'toets-' + s + '-' + g },
+    placementSlug: {
+      'counting-number-sense': 'instaptoets-rekenen-getallen-en-tellen',
+      'addition-subtraction-facts': 'instaptoets-rekenen-plus-en-min',
+      'place-value': 'instaptoets-rekenen-tientallen-en-eenheden',
+      'multiplication-facts': 'instaptoets-tafels',
+      'letters-sounds': 'instaptoets-letters-en-klanken',
+      'blending-decoding': 'instaptoets-woorden-lezen',
+      'sight-words': 'instaptoets-globaalwoorden',
+      'spelling-patterns': 'instaptoets-spelling',
+      'sentence-writing': 'instaptoets-zinnen-schrijven',
+    },
+  },
+  no: {
+    alphabet: 'abcdefghijklmnopqrstuvwxyzæøåéò',
+    // "kartlegging" is the everyday word; "kartleggingsprøve", "læringsstøttende prøve" and "nasjonale prøver" are the names
+    // of Utdanningsdirektoratet's own tests, and "bekymringsgrense" is their cut score: never on a page of ours
+    banned: L('gratis|kostnadsfri\\p{L}*|vederlagsfri\\p{L}*|persentil\\p{L}*|diagnos\\p{L}*|kartleggingsprøve\\p{L}*|læringsstøttende prøve\\p{L}*|nasjonale? prøve\\p{L}*|bekymringsgrense\\p{L}*|udir|utdanningsdirektoratet|offisiel\\p{L}*'),
+    stopRule: [L('etter det første steget'), L('to oppgaver')],
+    entryWords: [L('hva eleven kan fra før'), L('ikke hva dere har arbeidet med')],
+    // 1. trinn is the first year of compulsory school: "Skolestart" is the preparation before it, and not every child has it
+    entryGrades: ['1'],
+    notStandardized: L('ingen standardisert prøve'),
+    standardized: /standardiser\p{L}*|normert\p{L}*/giu,
+    yearSlug: { grade: { K: 'skolestart', 1: '1-trinn', 2: '2-trinn', 3: '3-trinn' }, subject: { math: 'matematikk', literacy: 'norsk', science: 'naturfag', social: 'samfunnsfag' }, of: (g, s) => 'kartlegging-' + s + '-' + g },
+    placementSlug: {
+      'counting-number-sense': 'nivakartlegging-matematikk-tall-og-telling',
+      'addition-subtraction-facts': 'nivakartlegging-matematikk-pluss-og-minus',
+      'place-value': 'nivakartlegging-matematikk-plassverdi',
+      'multiplication-facts': 'nivakartlegging-gangetabellen',
+      'letters-sounds': 'nivakartlegging-bokstaver-og-lyder',
+      'blending-decoding': 'nivakartlegging-lese-ord',
+      'sight-words': 'nivakartlegging-hoyfrekvente-ord',
+      'spelling-patterns': 'nivakartlegging-rettskriving',
+      'sentence-writing': 'nivakartlegging-skrive-setninger',
+    },
+  },
+};
+
+/** the entry of a language; a language without one stops the program that asks for it (never English in its place) */
+function langOf(loc) {
+  if (!LANG[loc]) throw new Error('scripts/assessments/lib/lang.js has no entry for the language "' + loc + '"');
+  return LANG[loc];
+}
+
+/**
+ * The grade of a unit id: 'K', '1', '2' or '3' ('P' preschool, '' unknown). English k-…, g1-…; German g1-…, de1-…, su1-…
+ * (and k-…); Swedish sv-f-…, sv-1-…; every language since: <loc><grade>-… (frk-…, fr1-…, nlp-…).
+ */
+function gradeOf(unitId) {
+  const id = String(unitId || '');
+  if (id.startsWith('k-') || id.startsWith('sv-f-')) return 'K';
+  const own = /^(?:fr|es|pt|it|nl|da|no|fi)([pk123])-/.exec(id);
+  if (own) return own[1].toUpperCase();
+  return (/^(?:g|de|sv-|sv|su)(\d)-/.exec(id) || [])[1] || '';
+}
+
+module.exports = { LANG, langOf, gradeOf };

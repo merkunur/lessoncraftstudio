@@ -5,7 +5,7 @@
  * from today's pools. A worksheet type changed since the form was printed (a picture fixed at its source, a word bank
  * corrected) no longer cuts some of those cards, so the printed card is not in today's pool. It is still in the cut
  * cache (out/assessments/_cut-cache keeps every entry it ever wrote): this finds it there, once, for every committed
- * fingerprint of en, de and sv that today's pools may miss, and writes the index
+ * fingerprint of every language that today's pools may miss, and writes the index
  * out/assessments/_screen-recover.json  { "<loc>|<sig>": { "f": <cache file>, "i": <card index> } }.
  *
  * A cache entry names its worksheet type by its title (the type's title in its language, i18n/strings.<loc>.json):
@@ -20,7 +20,8 @@ const crypto = require('crypto');
 
 const REPO = path.resolve(__dirname, '..', '..');
 const CACHE = path.join(REPO, 'out', 'assessments', '_cut-cache');
-const LOCS = ['en', 'de', 'sv'];
+// every language that has a committed checks file
+const LOCS = fs.readdirSync(path.join(REPO, 'frontend', 'content', 'assessments')).map((f) => (/^checks\.([a-z]{2})\.json$/.exec(f) || [])[1]).filter(Boolean).sort((a, b) => ['en', 'de', 'sv'].indexOf(b) - ['en', 'de', 'sv'].indexOf(a) || a.localeCompare(b));
 const sig = (type, key) => crypto.createHash('sha1').update(key.startsWith('n:') ? key : type + '|' + key).digest('hex').slice(0, 16);
 
 // every committed fingerprint, by language, with the type of its part

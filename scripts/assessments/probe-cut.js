@@ -32,7 +32,7 @@ for (const g of fs.readdirSync(path.join(WG, 'types'))) { if (g.startsWith('_'))
   let bad = 0;
   for (const id of TYPES) {
     if (!fileOf[id]) { console.log('?     ' + id + ': no such type'); bad++; continue; }
-    const type = require(fileOf[id]);
+    const type = require(path.join(WG, 'lib', 'native-pages.js')).apply(require(fileOf[id]));
     const s = strings[id] || (type.i18n && type.i18n[loc]) || null;
     try {
       const r = await cutCards(page, { type, strings: s, locale: loc, seed: arg('seed', 'probe'), theme: arg('theme', 'animals'), outDir: OUT, difficulty: Number(arg('level', 2)) });

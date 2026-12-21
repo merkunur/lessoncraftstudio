@@ -1,0 +1,4 @@
+{
+ "$comment": "What the readers of the checks ruled, for Dutch. The kinds of ruling are explained in lists/en.json, lists/de.json and lists/sv.json; rulings about numbers and pictures (the types draw the same ones in every language) may be carried over from there, rulings about words are the Dutch reader's own. sayWords: the key names the word of a picture that prints none.",
+ "sayWords": true
+}

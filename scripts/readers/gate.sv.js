@@ -27,6 +27,11 @@
  *   A word whose stressed vowel is short before one consonant (han, kan, den, hade) or whose o says å (som, kom, sova)
  *     cannot be told from its spelling: such a word carries its parse in words.sv.js (PARSES), and the parse puts it
  *     at stage 10, where the scope teaches it.
+ *   Words the spelling does not tell (review 2026-12-21; the frozen list of the 60 live books keeps its old readings):
+ *     HARD: a hard k, g or sk before a soft vowel (kö, kille, kex, Gittan, skiss) is in no stage: such a word is never read by
+ *     rule, only as a hjärtord, ordbild or picture word. SHORT_ONE: a short vowel before one consonant (vän, hos, tröja) or a
+ *     long one before a last m (kram) needs its parse in PARSES. o reads å before a doubled consonant (boll, hoppar) and in the
+ *     last syllable -on (ögon, lingon); any other stressed o is an o only in a word O_AS_O knows (sol, orm), else PARSES says it.
  *   Blends: two consonant sounds side by side (sten, Nils, salt) only from stage 3.
  *   Soft sk, k and g: at the START of a word before e, i, y, ä, ö they say sj, tj and j (sked, kyrka, get) and wait
  *     for stages 13, 14 and 15; before a, o, u, å they keep their hard sound (skola, katt, gata). g after l or r says j
@@ -45,8 +50,21 @@
  *   F2  a word outside the list is refused
  *   F4  a cover title and three pages; a page has one or two sentences and 2 to 14 words; from stage 7 on every page
  *       has two sentences; the title obeys F1 too
+ *       (steg 10 to 15, 2026-12-21: books of årskurs 2, so a page may have three sentences, 18 words and five lines)
  *   F5  a rare word or a word that needs care (words.sv.js RARE, CARE) stands only where the book allows it
- * Rules, småböcker med bilder (picture readers, nivå A, B or C): T1 to T3 as in the English gate (gate.js).
+ *   F6  the warm-up of the Read and Talk page is six words. The 60 first books take them from the word list of the 60
+ *       (LIVE: a word a later batch adds never changes a page that is live); every later book names its own six
+ *       (`warm`), each readable at its stage, at least three of the stage itself, none of them printed in the book
+ *   F8  the frame the child draws in keeps 110 px or more on the printed page
+ * Rules, småböcker med bilder (picture readers, nivå A to I in LEVELS): T1 to T3 as in the English gate (gate.js); a
+ *       book has its level's number of pages (three; G to I seven: the booklet of two sheets, reader-book.js)
+ * Rules of every book (2026-12-21, as the German gate):
+ *   F7  a page has at most four printed lines of at most 22 characters each; F to I and steg 10 to 15 five
+ *   T4  a picture-reader page of five lines, and every booklet page, keeps its picture at 140 px or more on the printed
+ *       page: a five-line page passes only when its longest line holds 21 or 22 characters
+ *   S1  an ordbild stands in one level only (a level reads those of every level before it)
+ *   Direct speech stands in ”…”: a mark inside it ends the sentence only when the next word has a capital
+ *       (”Kom!” ropar Leo. = one sentence; Leo ropar: ”Kom!” Alla kommer. = two)
  * Rules of the word list: L1 lexicon.sv.json is what the list writes; L2 every code is a correspondence of the scope
  * and the parse spells the word; L3 every word has a vowel sound.
  * In a page's text " | " marks the line break on the printed page.
@@ -89,9 +107,22 @@ const stageLines = (n) => {
   return out;
 };
 
-/** the parse by rule: { parse } or { refuse } with the reason */
-function parse(word) {
-  const w = word.toLowerCase(); const stressAt = STRESS[w] || 1;
+/** a hard k, g or sk before a soft vowel (and a hard g after l or r): exceptions no stage of the scope teaches */
+const HARD = new Set(('kö kön köer köerna köa köar kille killen killar killarna kex kexet kexen kiosk kiosken kilo kilon keps kepsen kepsar kennel kebab kiwi kivi keso kick kicka kickar ' +
+  'kiss kisset kisse kissen kissa kissar ketchup kit kim kevin kian kenny kelly gem gemet gittan gecko gecon olga helga algot birgitta margareta algebra skiss skissa skissar skissen skelett skelettet sketch skippa skippar').split(' '));
+/** the length of the stressed vowel is not what the rule says: short before one consonant, or long before a last m */
+const SHORT_ONE = new Set(('vän hos han man men den en in min din sin än kan mun hon hen igen april son sån nån hade cykel cykeln titel kapitel tröja tröjan tröjor höjer höja böjer böja ' +
+  'lim kram kräm dam lam tam stim problem system bekväm').split(' '));
+/** a sound no rule of the scope gives (sk or g inside the word, a silent letter) */
+const OTHERWISE = new Set('kanske människa människan människor maskin maskinen garage energi någon något några aldrig morgon morgonen'.split(' '));
+/** the stressed o that is an o (sol, orm), word by word heard; every other one needs its parse (storm, koja, korg are read å) */
+const O_AS_O = /^(sol|mor$|mormor|morfar|morot|moster|mos$|ros$|rose|roso|ost|stor$|stora|store|stort|stol$|stole|stolar|nos|mot|emot|fot|kos?$|kor$|korna$|kon$|skol|jo$|jord|ropa|skog|god|sopa|bok|bo$|bor$|bord|boet|bodde|bonde|citron|ror$|orm|torn|ont|tom$|tomt$|tomma|fort|skor$|skorna|skon$|krok|modig|nog$|blomm|skjort|kjol|gjort|horn|ihop|oro|bror|storebror|sota$|omar$|ton(en)?$|toan?$|sko$|skotjuv|koka|flod|stod$|ord(en|et)?$|domar|odla|tog$|ropet|prova|grod|blod|moas?$|noras?$|noel$|noas?$)/;
+/** the parse by rule: { parse } or { refuse } with the reason; `old`: as the 60 live books were read */
+function parse(word, stress = STRESS, old = false) {
+  const w = word.toLowerCase(); const stressAt = stress[w] || 1;
+  if (!old && HARD.has(w)) return { refuse: 'a hard k or g before a soft vowel (kö, Gittan): in no stage; hjärtord, ordbild or picture word only' };
+  if (!old && SHORT_ONE.has(w)) return { refuse: 'the length of the vowel does not show (vän short, kram long): give its parse in PARSES' };
+  if (!old && OTHERWISE.has(w)) return { refuse: 'sounds otherwise than it is spelled (kanske): a hjärtord or ordbild, or give its parse in PARSES' };
   if (/[^a-zåäö]/.test(w)) return { refuse: 'a letter outside the Swedish alphabet' };
   if (/ch/.test(w)) return { refuse: 'ch says sj (a loanword: not in the scope)' };
   if (/[ts]ion/.test(w)) return { refuse: '-tion and -sion say sj (not in the scope)' };
@@ -130,7 +161,13 @@ function parse(word) {
       else if (run.length === 0) short = false;                            // sol-a, ko
       else if (run.length === 1) short = run === 'x' || (atEnd && (run === 'm' || run === 'j'));
       else short = true;                                                   // double, ck, ng/nk or a cluster
-      out.push((vowelsSeen === stressAt && stressAt > 1 ? STRESS_MARK : '') + c + ':' + (short ? c : c + c)); i++; continue;
+      let snd = short ? c : c + c;
+      if (!old && c === 'o') {
+        if (vowelsSeen === stressAt && /^(ck|bb|ff|gg|ll|pp|rr|ss|tt)/.test(run)) snd = 'å';                     // boll, hoppar
+        else if (vowelsSeen === stressAt && !O_AS_O.test(w)) return { refuse: 'an o that is read o (orm) or å (storm): add the word to O_AS_O or give its parse in PARSES' };
+        else if (vowelsSeen > stressAt && run === 'n' && atEnd) snd = 'å';                                      // ögon, lingon
+      }
+      out.push((vowelsSeen === stressAt && stressAt > 1 ? STRESS_MARK : '') + c + ':' + snd); i++; continue;
     }
     let code = null;
     if (c === 'c') { if (!SOFT.includes(w[i + 1])) return { refuse: 'c before a, o, u says k (not in the scope)' }; code = 'c:s'; }
@@ -167,13 +204,13 @@ function stageOfParse(p) {
   if (blend) stage = Math.max(stage, BLEND_STAGE);
   return stage;
 }
-function buildLexicon() {
+function buildLexicon(L = { WORDS, NAMES, PARSES, STRESS }) {
   const lex = {}; const refused = [];
-  for (const word of [...WORDS, ...NAMES]) {
+  for (const word of [...L.WORDS, ...L.NAMES]) {
     const key = word.toLowerCase();
-    const r = PARSES[key] ? { parse: PARSES[key] } : parse(word);
+    const r = L.PARSES[key] && (L.old || !HARD.has(key)) ? { parse: L.PARSES[key] } : parse(word, L.STRESS, L.old);
     if (r.refuse) { refused.push('"' + word + '": ' + r.refuse); continue; }
-    lex[key] = Object.assign({ parse: r.parse, stage: stageOfParse(r.parse) }, NAMES.includes(word) ? { name: word } : {});
+    lex[key] = Object.assign({ parse: r.parse, stage: stageOfParse(r.parse) }, L.NAMES.includes(word) ? { name: word } : {});
   }
   if (refused.length) throw new Error('words.sv.js holds words the scope cannot read: ' + refused.join('; '));
   return lex;
@@ -181,7 +218,8 @@ function buildLexicon() {
 const tokens = (text) => text.replace(/[”“"’'!?.,:;–—…|()]/g, ' ').split(/\s+/).filter(Boolean);
 const norm = (t) => t.toLowerCase();
 const plain = (text) => text.replace(/\s*\|\s*/g, ' ');
-const sentences = (text) => plain(text).replace(/[”“"][^”“"]*[”“"]/g, 'Q').split(/[.!?]+/).map((x) => x.trim()).filter(Boolean).length;
+// a speech in ”…” counts as one word; its last mark ends the sentence only where a new one follows (a capital, or a new speech)
+const sentences = (text) => plain(text).replace(/[”“"]([^”“"]*)[”“"](?=(\s*.)?)/gu, (m, inner, next) => (/[.!?…]\s*$/.test(inner) && next && /[\p{Lu}”“"]/u.test(next) ? 'Q.' : 'Q')).split(/[.!?]+/).map((x) => x.trim()).filter(Boolean).length;
 
 function refuseFirst(tok, stage, lex) {
   const w = norm(tok); const hs = heartStage.get(w); const e = lex[w];
@@ -193,26 +231,79 @@ function refuseFirst(tok, stage, lex) {
 }
 // the picture readers: what a child of the level reads on sight (ordbilder); the level's stage for everything else.
 // A: åk 1 before the jullov (stage 4); B: after it (stage 7); C: the spring (stage 9).
+// D to I (2026-12-21): D and E åk 1 (the spring), F åk 1-2, G and H åk 2, I åk 2-3 (`grades`, for the hubs and the grade
+// of each book). D to F are one sheet (three pages), G to I a booklet (`pages`: a cover and seven); `lines`: F to I five.
+// Their ordbilder are frequent Swedish words the child meets in every book before, or without ever, reading them by rule:
+// the tj-, sj- and j-ljud (köper, själv, gör, igen), the ng-ljud (många), the silent letters (roligt, morgon, aldrig,
+// världen) and, from G on, loan words (choklad, station, museum). MEASURED FIT (stage-p/sv/rdr1/measure.js): a printed line
+// holds 22 characters, and Swedish of åk 1-3 has 5 to 6 characters a word with its space, so a line holds about four words.
+// Four lines hold D's 10 and E's 12 words (picture 150 px and more), five lines F's 14, G's 16 and H's 18 (141 px and
+// more); I's 20 fit only where the words are short. 22 words need six lines (111 px): F7 and T4 refuse that page.
 const LEVELS = {
   A: { stage: 4, words: 6, sentences: 1, sight: ['jag', 'en', 'ett', 'titta', 'här', 'är', 'det', 'och', 'min', 'mitt', 'mina', 'har', 'stor', 'stort', 'liten', 'litet'] },
   B: { stage: 7, words: 8, sentences: 1, sight: ['du', 'han', 'hon', 'vi', 'kan', 'vill', 'inte', 'också', 'ja', 'nej', 'på', 'i', 'med', 'till', 'dig', 'mig', 'vem', 'var', 'den', 'de', 'bor', 'kommer', 'alla', 'där', 'som'] },
   C: { stage: 9, words: 9, sentences: 2, sight: ['vad', 'idag', 'sedan', 'nu', 'men', 'uppe', 'nere', 'mycket', 'äter', 'dricker', 'sover', 'simmar', 'springer', 'hoppar', 'flyger', 'åker', 'gärna', 'när', 'säger', 'får', 'åt', 'sitter', 'tittar', 'finns'] },
+  D: { stage: 11, words: 10, sentences: 2, grades: [1, 1], sight: ['många', 'länge', 'gång', 'ger', 'gör', 'göra', 'kör', 'köper', 'sjunger', 'själv', 'sju', 'gillar', 'igen', 'något', 'några', 'morgon', 'roligt', 'djur', 'djuret'] },
+  E: { stage: 13, words: 12, sentences: 2, grades: [1, 1], sight: ['köpa', 'känner', 'känns', 'tjugo', 'ge', 'gick', 'genom', 'gjort', 'hjälp', 'hjälpa', 'hjälper', 'tjock', 'djuren', 'kanske', 'aldrig', 'tidigt', 'morgonen', 'färdigt', 'berg', 'färg', 'färger'] },
+  F: { stage: 15, words: 14, sentences: 3, lines: 5, grades: [1, 2], sight: ['viktigt', 'riktigt', 'försiktigt', 'plötsligt', 'människa', 'människor', 'värld', 'världen', 'trädgård', 'trädgården', 'godis', 'choklad', 'någonting', 'någonstans', 'ingenting'] },
+  G: { stage: 15, words: 16, sentences: 3, lines: 5, pages: 7, grades: [2, 2], sight: ['station', 'stationen', 'lektion', 'lektionen', 'maskin', 'maskinen', 'dusch', 'duschar', 'match', 'matchen', 'chef', 'chaufför', 'skridskor', 'farligt', 'vanligt', 'ledigt', 'härligt'] },
+  H: { stage: 15, words: 18, sentences: 4, lines: 5, pages: 7, grades: [2, 2], sight: ['bageri', 'bageriet', 'giraff', 'giraffen', 'schema', 'schemat', 'restaurang', 'garage', 'garaget', 'dessert', 'portion', 'kilo', 'kilometer', 'ordentligt', 'egentligen'] },
+  I: { stage: 15, words: 20, sentences: 4, lines: 5, pages: 7, grades: [2, 3], sight: ['museum', 'museet', 'energi', 'expedition', 'tradition', 'journalist', 'ingenjör', 'generation', 'religion', 'information', 'dinosaurie', 'dinosaurier', 'astronaut', 'astronauten', 'Europa', 'passagerare', 'clown'] },
 };
 const sightOf = (level) => { const out = new Set(); for (const k of Object.keys(LEVELS)) { for (const w of LEVELS[k].sight) out.add(w.toLowerCase()); if (k === level) break; } return out; };
-const special = (w, b) => ((RARE.includes(w) || CARE.includes(w)) && !(b.allow || []).includes(w) ? (RARE.includes(w) ? 'a rare word' : 'a word that needs care') : null);
+const special = (w, b) => { const L = isLive(b) ? LIVE : { RARE, CARE }; return (L.RARE.includes(w) || L.CARE.includes(w)) && !(b.allow || []).includes(w) ? (L.RARE.includes(w) ? 'a rare word' : 'a word that needs care') : null; };
 const TWO_FROM = 7;
+/** what a page of a decodable book holds at most: the books of årskurs 2 (steg 10 to 15) more than those of årskurs 1 */
+const LONG_FROM = 10;
+const roomOf = (stage) => (stage >= LONG_FROM ? { words: 18, sentences: 3, lines: 5 } : { words: 14, sentences: 2, lines: 4 });
+/** F7, F8 and T4: the printed lines of a page and the picture (or the frame to draw in) they leave (reader-book.js: sizeOf, textH) */
+const MAX_LINE = 22; const MAX_LINES = 4; const PAGE_H = 353; const PIC_MIN = 140; const FRAME_MIN = 110;
+const linesOfPage = (text) => text.split('|').map((x) => x.trim());
+const lineFit = (text, where, maxLines = MAX_LINES) => { const ls = linesOfPage(text); const bad = []; if (ls.length > maxLines) bad.push('F7 ' + where + ': ' + ls.length + ' lines (' + maxLines + ' at most)'); for (const l of ls) if ([...l].length > MAX_LINE) bad.push('F7 ' + where + ': the line "' + l + '" holds ' + [...l].length + ' characters (' + MAX_LINE + ' at most)'); return bad; };
+const pagePic = (text) => { const ls = linesOfPage(text); const longest = Math.max(...ls.map((l) => [...l].length)); const size = Math.max(22, Math.min(30, Math.floor(296 / (longest * 0.6)))); return Math.min(PAGE_H - 62 - Math.ceil(ls.length * size * 1.3), 290); };
+/** S1: an ordbild stands in one level only */
+function checkLevels() { const bad = []; const seen = new Map(); for (const [k, L] of Object.entries(LEVELS)) for (const w of L.sight) { const x = w.toLowerCase(); if (seen.has(x)) bad.push('S1 ordbild "' + w + '" stands in level ' + seen.get(x) + ' and level ' + k); else seen.set(x, k); } return bad; }
+/** THE 60 FIRST BOOKS ARE LIVE: what their pages print (warm-up, "Ljuda själv", "Hjärteord", a word with or without a capital) is
+ *  read from their own word list, never from what a part adds (a part with the name Bo once took «bo» from four live warm-ups).
+ *  A part's lists stand after the first ones (parts.js), so the first list ends at its last entry. */
+const upTo = (list, last) => { const k = list.indexOf(last); if (k < 0) throw new Error('words.sv.js: «' + last + '», the last entry of the first 60 books, is gone'); return list.slice(0, k + 1); };
+const firstOf = (map, last) => Object.fromEntries(upTo(Object.keys(map), last).map((k) => [k, map[k]]));
+const LIVE = { old: true, WORDS: upTo(WORDS, 'tunga'), NAMES: upTo(NAMES, 'Misse'), PARSES: firstOf(PARSES, 'cykeln'), STRESS: firstOf(STRESS, 'ändå'), RARE: upTo(RARE, 'sal'), CARE: upTo(CARE, 'pias') };
+const LIVE_LEX = buildLexicon(LIVE);
+const LIVE_IDS = new Set(upTo(require('./books.sv.js').map((b) => b.id), 'kalas'));
+const isLive = (b) => LIVE_IDS.has(b.id);
 
+/** F6: the six warm-up words a later book names itself */
+function checkWarm(b, lex) {
+  if (!b.warm) return warmUp(b, lex).length < 6 ? ['F6: no six warm-up words (a book after the first 60 names its own: warm)'] : [];
+  const bad = []; const inBook = new Set([b.title, ...(b.pages || [])].flatMap((t) => tokens(t).map(norm)));
+  if (b.warm.length !== 6 || new Set(b.warm.map(norm)).size !== 6) bad.push('F6: ' + b.warm.length + ' warm-up words (six different ones)');
+  for (const w of b.warm) { const e = lex[norm(w)]; if (!e) bad.push('F6: the warm-up word "' + w + '" is not in the word list'); else if (e.stage > b.stage) bad.push('F6: the warm-up word "' + w + '" is read from stage ' + e.stage); if (inBook.has(norm(w))) bad.push('F6: the warm-up word "' + w + '" stands in the book'); }
+  if (b.warm.filter((w) => lex[norm(w)] && lex[norm(w)].stage === b.stage).length < 3) bad.push('F6: fewer than three warm-up words of stage ' + b.stage);
+  return bad;
+}
 function checkBook(b, lex) {
+  if (isLive(b)) lex = { ...lex, ...LIVE_LEX };
   const bad = [];
-  if (!b.title || !Array.isArray(b.pages) || b.pages.length !== 3) bad.push('F4/T: a book has a title and three pages');
+  const LV = b.series === 'theme' ? LEVELS[b.level] : null; const nPages = (LV && LV.pages) || 3;
+  const maxLines = LV ? LV.lines || MAX_LINES : roomOf(b.stage).lines;
+  if (!b.title || !Array.isArray(b.pages) || b.pages.length !== nPages) bad.push('F4/T: a book has a title and ' + nPages + ' pages');
+  for (const [i, text] of (b.pages || []).entries()) {
+    bad.push(...lineFit(text, 'page ' + (i + 1), maxLines));
+    const px = pagePic(text);
+    if (LV && (LV.pages || linesOfPage(text).length > MAX_LINES) && px < PIC_MIN) bad.push('T4 page ' + (i + 1) + ': the text leaves the picture ' + px + ' px (' + PIC_MIN + ' at least: fewer lines, or a longest line of 21 or 22 characters)');
+    if (b.series === 'first' && px < FRAME_MIN) bad.push('F8 page ' + (i + 1) + ': the text leaves the frame ' + px + ' px (' + FRAME_MIN + ' at least: fewer or longer lines)');
+  }
   if (!Array.isArray(b.talk) || b.talk.length < 2 || b.talk.length > 3 || !b.note) bad.push('a book has two or three talk questions and a teacher note');
   for (const [i, text] of (b.pages || []).entries()) if (/\|\s*\S+[.!?"”]*\s*$/.test(text) && tokens(text.split('|').pop()).length < 2) bad.push('page ' + (i + 1) + ': the last line holds one word alone');
   if (b.series === 'first') {
     if (!SCOPE.stages.some((s) => s.n === b.stage)) bad.push('no stage ' + b.stage);
+    const room = roomOf(b.stage);
+    bad.push(...checkWarm(b, lex));
     for (const [i, text] of [b.title, ...(b.pages || [])].entries()) {
       const ts = tokens(text);
-      if (i > 0 && (ts.length < 2 || ts.length > 14)) bad.push('F4 page ' + i + ': ' + ts.length + ' words');
-      if (i > 0 && sentences(text) > 2) bad.push('F4 page ' + i + ': ' + sentences(text) + ' sentences');
+      if (i > 0 && (ts.length < 2 || ts.length > room.words)) bad.push('F4 page ' + i + ': ' + ts.length + ' words');
+      if (i > 0 && sentences(text) > room.sentences) bad.push('F4 page ' + i + ': ' + sentences(text) + ' sentences');
       if (i > 0 && b.stage >= TWO_FROM && sentences(text) < 2) bad.push('F4 page ' + i + ': one sentence (from stage ' + TWO_FROM + ' on a page has two)');
       for (const t of ts) {
         const r = refuseFirst(t, b.stage, lex); if (r) bad.push('F1 ' + (i ? 'page ' + i : 'title') + ': ' + r);
@@ -225,7 +316,7 @@ function checkBook(b, lex) {
     if (!L) { bad.push('no level ' + b.level); return bad; }
     const sight = sightOf(b.level); const nw = new Set((b.newWords || []).map((x) => x.toLowerCase()));
     if (nw.size > 3) bad.push('T1: ' + nw.size + ' new words (three at most)');
-    if (!b.cover || !Array.isArray(b.pics) || b.pics.length !== 3) bad.push('T2: a picture reader has a cover picture and one picture a page');
+    if (!b.cover || !Array.isArray(b.pics) || b.pics.length !== nPages) bad.push('T2: a picture reader has a cover picture and one picture a page');
     // the cover shows a picture that is IN the book (the early-reading reviewer, 2026-11-13)
     else if (!b.pics.some((p) => p.theme === b.cover.theme && p.noun === b.cover.noun)) bad.push('T2: the cover picture is not one of the pictures of the book');
     const usedNew = new Set();
@@ -260,6 +351,7 @@ function checkLexicon(lex) {
   return bad;
 }
 function wordsOf(b, lex) {
+  if (isLive(b)) lex = LIVE_LEX;
   const seen = new Set(); const out = { decodable: [], heart: [], sight: [], picture: [], new: [] };
   const stage = b.series === 'first' ? b.stage : LEVELS[b.level].stage; const sight = b.series === 'theme' ? sightOf(b.level) : new Set();
   const nw = new Set((b.newWords || []).map((x) => x.toLowerCase()));
@@ -274,12 +366,13 @@ function wordsOf(b, lex) {
 }
 function warmUp(b, lex) {
   if (b.series !== 'first') return [];
+  if (b.warm) return b.warm;
   const inBook = new Set([b.title, ...b.pages].flatMap((t) => tokens(t).map(norm)));
-  const pool = Object.keys(lex).filter((w) => lex[w].stage === b.stage && !lex[w].name && !inBook.has(w) && !RARE.includes(w) && !CARE.includes(w) && !heartStage.has(w));
+  const pool = Object.keys(LIVE_LEX).filter((w) => LIVE_LEX[w].stage === b.stage && !LIVE_LEX[w].name && !inBook.has(w) && !LIVE.RARE.includes(w) && !LIVE.CARE.includes(w) && !heartStage.has(w));
   const step = Math.max(1, Math.floor(pool.length / 6));
   return pool.filter((_, i) => i % step === 0).slice(0, 6);
 }
-module.exports = { stageLines, SCOPE, LEVELS, buildLexicon, checkBook, checkLexicon, wordsOf, warmUp, stageName, refuseFirst, tokens, plain, heartStage, parse, stageOfParse };
+module.exports = { stageLines, SCOPE, LEVELS, checkLevels, lineFit, pagePic, sentences, buildLexicon, checkBook, checkLexicon, wordsOf, warmUp, stageName, refuseFirst, tokens, plain, heartStage, parse, stageOfParse };
 
 if (require.main === module) {
   const arg = (k) => process.argv.includes('--' + k);
@@ -290,6 +383,7 @@ if (require.main === module) {
   if (!fs.existsSync(LEX_FILE) || fs.readFileSync(LEX_FILE, 'utf8').replace(/\r\n/g, '\n') !== text) fail('L1 lexicon.sv.json is not what the word list writes (node scripts/readers/gate.sv.js --write)');
   const lex = fs.existsSync(LEX_FILE) ? JSON.parse(fs.readFileSync(LEX_FILE, 'utf8')) : built;
   for (const m of checkLexicon(lex)) fail(m);
+  for (const m of checkLevels()) fail(m);
   const books = require('./books.sv.js');
   const ids = new Set();
   for (const b of books) { if (ids.has(b.id)) fail(b.id + ' stands twice'); ids.add(b.id); for (const m of checkBook(b, lex)) fail(b.id + ': ' + m); }
@@ -299,6 +393,8 @@ if (require.main === module) {
     const early = () => clone(books.find((b) => b.series === 'first' && b.stage <= 4));
     const late = () => clone(books.find((b) => b.series === 'first' && b.stage >= TWO_FROM));
     const theme = () => clone(books.find((b) => b.series === 'theme' && b.level === 'A'));
+    // a picture reader of a later level made from a level A book: its pages of plain words, a booklet with seven of them
+    const ofLevel = (lv, page) => { const b = theme(); const n = LEVELS[lv].pages || 3; b.level = lv; b.newWords = []; b.title = 'Här är den'; b.pics = Array.from({ length: n }, () => ({ ...b.cover, words: ['räv'] })); b.pages = Array.from({ length: n }, () => 'Här är en räv.'); if (page) b.pages[0] = page; return b; };
     const st = (word) => { const r = parse(word); return r.parse ? stageOfParse(r.parse) : 'refused'; };
     const P = [
       ['a word of a later stage (bil at an early stage)', 'F1', () => { const b = early(); b.pages[0] = 'Lisa ser bilen.'; return checkBook(b, lex); }],
@@ -315,6 +411,36 @@ if (require.main === module) {
       ['picture reader: the picture word is not in the text', 'T2', () => { const b = theme(); b.pages[1] = 'Titta, titta!'; return checkBook(b, lex); }],
       ['picture reader: seven words at level A', 'T3', () => { const b = theme(); b.pages[2] = 'Titta, en en en en en ' + b.pics[2].words[0] + '!'; return checkBook(b, lex); }],
       ['picture reader: four new words', 'T1', () => { const b = theme(); b.newWords = ['ett', 'två', 'tre', 'fyra']; return checkBook(b, lex); }],
+      // (2026-12-21) the line fit, the page counts, the levels D to I, the room and the warm-up of the later decodable books
+      ['a line of 23 characters', 'F7', () => { const b = early(); b.pages[0] = 'Solen är stor och röd nu. | Solen är stor.'; return checkBook(b, lex); }],
+      ['five printed lines at stage 9', 'F7', () => { const b = late(); b.stage = 9; b.pages[0] = 'Pia går | ut nu. | Pia går | ut nu | med Sota.'; return checkBook(b, lex); }],
+      ['six printed lines at stage 12', 'F7', () => { const b = late(); b.stage = 12; b.pages[0] = 'Pia går | ut nu. | Pia går | ut nu | med Sota | i parken.'; return checkBook(b, lex); }],
+      ['nineteen words on a page of stage 12', 'page 1: 19 words', () => { const b = late(); b.stage = 12; b.pages[0] = 'Pia går ut nu och Pia | går ut nu och Pia går | ut nu. Pia ler nu | och ler.'; return checkBook(b, lex); }],
+      ['four sentences on a page of stage 12', 'F4', () => { const b = late(); b.stage = 12; b.pages[0] = 'Pia går. Pia ler. | Pia går. Pia ler.'; return checkBook(b, lex); }],
+      ['three sentences at stage 9, one of them direct speech', 'F4', () => { const b = late(); b.stage = 9; b.pages[0] = 'Pia ropar: | ”Sota!” | Sota ser Pia. | Pia ler nu.'; return checkBook(b, lex); }],
+      ['five short lines at stage 12 (larger type: the frame under 110 px)', 'F8', () => { const b = late(); b.stage = 12; b.pages[0] = 'Pia går. | Pia ler. | Pia går | och går | med Sota.'; return checkBook(b, lex); }],
+      ['a book of stage 14 without its own warm-up words', 'F6', () => { const b = late(); b.stage = 14; delete b.warm; return checkBook(b, lex); }],
+      ['a warm-up word of a later stage', 'F6: the warm-up word "glass"', () => { const b = late(); b.stage = 7; b.warm = ['by', 'gul', 'park', 'dyka', 'tyg', 'glass']; return checkBook(b, lex); }],
+      ['a warm-up word that stands in the book', 'stands in the book', () => { const b = late(); b.stage = 7; b.warm = ['by', 'gul', 'park', 'dyka', 'tyg', 'mus']; b.pages[0] = 'Pia ser en mus. | Musen är gul.'; return checkBook(b, lex); }],
+      ['a warm-up with two words of the stage', 'fewer than three', () => { const b = late(); b.stage = 7; b.warm = ['by', 'gul', 'sol', 'mus', 'ris', 'hus']; return checkBook(b, lex); }],
+      ['picture reader: five printed lines at level D', 'F7', () => checkBook(ofLevel('D', 'Här | är en | räv nu. | Räven | är här.'), lex)],
+      ['picture reader: six printed lines at level F', 'F7', () => checkBook(ofLevel('F', 'Här | är en | räv nu. | Räven | är här | och där.'), lex)],
+      ['picture reader: eleven words at level D', 'page 1: 11 words', () => checkBook(ofLevel('D', 'Här är en räv och här | är en räv här nu.'), lex)],
+      ['picture reader: thirteen words at level E', 'page 1: 13 words', () => checkBook(ofLevel('E', 'Här är en räv och här | är en räv här | nu och där.'), lex)],
+      ['picture reader: fifteen words at level F', 'page 1: 15 words', () => checkBook(ofLevel('F', 'Här är en räv och här | är en räv här och | där är den nu.'), lex)],
+      ['picture reader: seventeen words at level G', 'page 1: 17 words', () => checkBook(ofLevel('G', 'Här är en räv och här | är en räv här och | där är den nu | och nu.'), lex)],
+      ['picture reader: nineteen words at level H', 'page 1: 19 words', () => checkBook(ofLevel('H', 'Här är en räv och här | är en räv här och | där är den nu här | och är där.'), lex)],
+      ['picture reader: twenty-one words at level I', 'page 1: 21 words', () => checkBook(ofLevel('I', 'Här är en räv och här | är en räv här och | där är den nu här | och är där och nu.'), lex)],
+      ['picture reader: three sentences at level E', 'T3', () => checkBook(ofLevel('E', 'Här är en räv. | Den är här. | Den är stor.'), lex)],
+      ['picture reader: four sentences at level G', 'T3', () => checkBook(ofLevel('G', 'Här är en räv. | Den är här. Den är där. | Den är stor.'), lex)],
+      ['picture reader: five sentences at level I', 'T3', () => checkBook(ofLevel('I', 'Här är en räv. | Den är här. | Den är där. Den är här. | Den är stor.'), lex)],
+      ['picture reader: a level G book of three pages', '7 pages', () => { const b = ofLevel('G'); b.pages = b.pages.slice(0, 3); b.pics = b.pics.slice(0, 3); return checkBook(b, lex); }],
+      ['picture reader: a level F book of seven pages', '3 pages', () => { const b = ofLevel('G'); b.level = 'F'; return checkBook(b, lex); }],
+      ['picture reader: five short lines at level F (the picture under 140 px)', 'T4', () => checkBook(ofLevel('F', 'Här är | en räv. | Den är | här nu | och där.'), lex)],
+      ['picture reader: five short lines at level H (the picture under 140 px)', 'T4', () => checkBook(ofLevel('H', 'Här är | en räv. | Den är | här nu | och där.'), lex)],
+      ['picture reader: an ordbild of level E at level D', 'T1', () => checkBook(ofLevel('D', 'Kanske är det en räv.'), lex)],
+      ['picture reader: an ordbild of level I at level H', 'T1', () => checkBook(ofLevel('H', 'Räven är på museum.'), lex)],
+      ['an ordbild in two levels', 'S1', () => { const keep = LEVELS.E.sight; LEVELS.E.sight = [...keep, 'många']; const r = checkLevels(); LEVELS.E.sight = keep; return r; }],
       ['lexicon: a parse with a correspondence the scope lacks', 'L2', () => checkLexicon(Object.assign(clone(lex), { sol: { parse: 's:s o:uu l:l', stage: 1 } }))],
       ['lexicon: a parse that spells another word', 'L2', () => checkLexicon(Object.assign(clone(lex), { sol: { parse: 's:s a:aa l:l', stage: 1 } }))],
       ['lexicon: a word without a vowel', 'L3', () => checkLexicon(Object.assign(clone(lex), { mm: { parse: 'mm:m', stage: 11 } }))],
@@ -334,7 +460,7 @@ if (require.main === module) {
       ['a word that needs care where the book does not allow it', 'F5', () => { const b = clone(books.find((x) => (x.allow || []).length)); b.allow = []; return checkBook(b, lex); }],
       ['o read as å (som) waits for stage 10', 'stage', () => (stageOfParse(PARSES.som) === 10 ? ['stage'] : ['got ' + stageOfParse(PARSES.som)])],
       ['o read as å before two consonants (post) waits for stage 10', 'stage', () => (stageOfParse(PARSES.post) === 10 ? ['stage'] : ['got ' + stageOfParse(PARSES.post)])],
-      ['a heart word is refused before its stage (också at stage 8)', 'heart word', () => [refuseFirst('också', 8, lex) || '']],
+      ['a heart word is refused before its stage (någon at stage 8)', 'heart word', () => [refuseFirst('någon', 8, lex) || '']],
       ['parse: choklad is refused (ch)', 'refuse', () => (parse('choklad').refuse ? ['refuse'] : [])],
       ['parse: zoo is refused (a doubled vowel)', 'refuse', () => (parse('zoo').refuse ? ['refuse'] : [])],
       ['parse: pizza is refused (zz)', 'refuse', () => (parse('pizza').refuse ? ['refuse'] : [])],
@@ -342,9 +468,23 @@ if (require.main === module) {
       ['parse: roligt is refused (silent g)', 'refuse', () => (parse('roligt').refuse ? ['refuse'] : [])],
     ];
     let caught = 0;
+    const refusal = (w) => { const r = parse(w); return r.refuse ? [r.refuse] : ['read ' + r.parse]; };
+    P.push(
+      ...['kö', 'kille', 'kex', 'Gittan', 'skiss'].map((w) => ['a hard k or g before a soft vowel is never read by rule: ' + w, 'a hard k or g', () => refusal(w)]),
+      ['a hard k stays out even with a parse of its own', 'a hard k or g', () => { try { buildLexicon({ WORDS: ['kö'], NAMES: [], PARSES: { kö: 'k:k ö:öö' }, STRESS: {} }); return []; } catch (e) { return [e.message]; } }],
+      ...['vän', 'hos', 'tröja', 'igen', 'kram'].map((w) => ['the length of the vowel does not show: ' + w, 'the length of the vowel', () => refusal(w)]),
+      ...['storm', 'korg', 'lova', 'kol'].map((w) => ['an o nobody has heard yet: ' + w, 'read o (orm) or å', () => refusal(w)]),
+      ['kanske by rule', 'sounds otherwise', () => refusal('kanske')],
+      ['an o read å (päron) waits for stage 10', 'stage 10', () => ['stage ' + stageOfParse(parse('päron').parse)]],
+      ['a short vowel before one consonant (vän, hos) waits for stage 10', 'stages 10 10', () => ['stages ' + lex['vän'].stage + ' ' + lex.hos.stage]]);
     for (const [name, rule, run] of P) { const got = run(); if (got.some((m) => m.includes(rule))) caught++; else fail('POISON not caught: ' + name + ' (wanted ' + rule + '; got ' + (got.join(' | ') || 'nothing') + ')'); }
     const want = (word, p, s) => () => { const r = parse(word); return r.parse === p && stageOfParse(r.parse) === s ? [] : [JSON.stringify(r) + ' stage ' + (r.parse ? stageOfParse(r.parse) : '-')]; };
     const OK = [
+      ['orm: an o heard as o', want('orm', 'o:o r:r m:m', 3)],
+      ['boll: o before a doubled consonant is read å', want('boll', 'b:b o:å ll:l', 11)],
+      ['ögon: the last syllable -on is read å', want('ögon', 'ö:öö g:g o:å n:n', 10)],
+      ['citron: a stressed -on stays a long o', want('citron', 'c:s i:i t:t r:r ˈo:oo n:n', 9)],
+      ['a name, a hjärtord and rare words added by a part leave the 60 live books as they are', () => { const L2 = { ...lex, bo: { ...lex.bo, name: 'Bo' }, sol: { ...lex.sol, name: 'Sol' }, kom: { parse: PARSES.som, stage: 1 } }; return books.filter(isLive).filter((b) => JSON.stringify([warmUp(b, L2), wordsOf(b, L2), checkBook(b, L2)]) !== JSON.stringify([warmUp(b, LIVE_LEX), wordsOf(b, LIVE_LEX), []])).map((b) => b.id); }],
       ['sol: a long o before one consonant, stage 1', want('sol', 's:s o:oo l:l', 1)],
       ['häst: the short ä before st counts as the ä of stage 5; h makes it stage 6', want('häst', 'h:h ä:ä s:s t:t', 6)],
       ['skola: sk before o keeps its hard sound, stage 5', want('skola', 's:s k:k o:oo l:l a:a', 5)],
@@ -358,6 +498,12 @@ if (require.main === module) {
       ['kanin: stressed on its second vowel, the first a unstressed (stage 5)', want('kanin', 'k:k a:a n:n ˈi:ii n:n', 5)],
       ['och: a heart word is read whole from its stage (stage 1)', () => (refuseFirst('och', 1, lex) ? ['refused'] : [])],
       ['är: a heart word that becomes readable counts as read from stage 5', () => (lex['är'] && lex['är'].stage === 5 && !refuseFirst('är', 2, lex) ? [] : ['är ' + JSON.stringify(lex['är'])])],
+      ['direct speech that goes on with its verb is one sentence', () => (sentences('”Kom!” ropar Pia.') === 1 ? [] : [String(sentences('”Kom!” ropar Pia.'))])],
+      ['direct speech that ends its sentence: two sentences', () => (sentences('Pia ropar: | ”Kom nu!” | Alla kommer.') === 2 ? [] : [String(sentences('Pia ropar: | ”Kom nu!” | Alla kommer.'))])],
+      ['a page of 18 words, three sentences and five lines at stage 12', () => { const b = late(); b.stage = 12; b.pages[0] = 'Pia går ut med Sota. | De går till parken nu | och Sota gräver | i sanden. | Pia ler nu.'; return checkBook(b, lex).filter((m) => /^(F4|F7|F8) page 1:/.test(m)); }],
+      ['a level H page of 18 words, four sentences and five lines', () => checkBook(ofLevel('H', 'Här är en stor räv nu. | Den är här nu. | Den är stor. | Den är där | och här.'), lex)],
+      ['a level I page of 20 words and four lines', () => checkBook(ofLevel('I', 'Här är en räv och här | är en räv. Den är nu | här och där. Den är | här nu.'), lex)],
+      ['an ordbild of level D at level E', () => checkBook(ofLevel('E', 'En räv sjunger själv.'), lex)],
       ['every real book passes (the books that pass F1-F5 and T1-T3)', () => books.flatMap((b) => checkBook(b, lex))],
     ];
     for (const [name, run] of OK) { const got = run(); if (got.length) fail('POISON (must pass) refused: ' + name + ' (' + got.join(' | ') + ')'); else caught++; }

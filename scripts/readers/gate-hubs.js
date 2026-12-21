@@ -26,6 +26,9 @@
  *   H7  visible text never says "free" (a download is metered; "free" may stand in metadata only) and never asks the
  *       child to guess from the picture; a level is named "about Level A", never "Level A" alone (the reviewer's rule)
  *   H8  every string of ui.en.json is used by the pages, and every string the pages use exists
+ *   H9  (2026-12-21) a level with a page has its eyebrow and its introduction (levelEyebrow<X>, levelLead<X>); while a
+ *       level of seven pages is live (a booklet of two sheets), foldBooklet says how to put the sheets together and
+ *       indexLead does not say that every book is one sheet
  *   R1  (--render) each page answers 200 with its title, description, canonical, index-follow robots, hreflang en +
  *       x-default only, one h1, BreadcrumbList + CollectionPage JSON-LD, and links to exactly its books' pages; every
  *       other address under /readers and every other language answers 404; /en/units links to the hub
@@ -43,20 +46,34 @@ const MIN_BOOKS = 3;
 const MINI = { first: 'K-628', theme: 'K-629' };
 const COLOR = 'K-630';
 const TALK = 'K-631';
+/** H9: how a language says that its longest books have two sheets, and a lead that claims one sheet for every book (the poison) */
+const SHEETS = {
+  en: { two: /\btwo sheets\b/i, one: 'Little books for children. Each book is one sheet of paper, folded into a cover and three pages.' },
+  de: { two: /\bzwei Blätter/i, one: 'Kleine Hefte für Kinder. Ein Heft ist ein Blatt Papier, gefaltet zu einem Titelblatt und drei Seiten.' },
+  sv: { two: /\btvå (?:papper|blad|ark)/i, one: 'Små böcker för barn. Varje bok är ett papper som viks till ett omslag och tre sidor.' },
+  fr: { two: /\bdeux feuilles/i, one: 'De petits livres. Chaque livre tient sur une feuille qui se plie en une couverture et trois pages.' },
+  nl: { two: /\btwee (?:vellen|bladen|blaadjes)/i, one: 'Kleine boekjes. Elk boekje is één vel papier dat je vouwt tot een voorkant en drie bladzijden.' },
+  no: { two: /\bto ark/i, one: 'Små bøker. Hver bok er ett ark som brettes til en forside og tre sider.' },
+};
 /** what differs per language: the deck prefix, the hub slugs, the metadata files of the site, the "about Level" rule */
 const LANG = {
   en: { prefix: 'readers', setSlug: (n) => `set-${n}`, levelSlug: (l) => `level-${String(l).toLowerCase()}`, aboutRule: true },
   de: { prefix: 'lesehefte', setSlug: (n) => `stufe-${n}`, levelSlug: (l) => `lesestufe-${String(l).toLowerCase()}`, aboutRule: false },
   sv: { prefix: 'smabocker', setSlug: (n) => `steg-${n}`, levelSlug: (l) => `niva-${String(l).toLowerCase()}`, aboutRule: false },
+  // (2026-12-21) `guess`: the words of the language for guessing, on top of the common ones below
+  fr: { prefix: 'petits-livres', setSlug: (n) => `etape-${n}`, levelSlug: (l) => `niveau-${String(l).toLowerCase()}`, aboutRule: false, guess: /(?<!\p{L})devin(?:e|es|ent|er|ez|ons|ant)(?!\p{L})/iu, poison: ['Livres gratuits.', 'Devine le mot avec l’image.'] },
+  nl: { prefix: 'leesboekjes', setSlug: (n) => `stap-${n}`, levelSlug: (l) => `niveau-${String(l).toLowerCase()}`, aboutRule: false, guess: /(?<!\p{L})(?:raad|raadt|raden|geraden|gok|gokt|gokken)(?!\p{L})/iu, poison: ['Kosteloos te printen.', 'Laat het kind het woord raden.'] },
+  no: { prefix: 'smaboker', setSlug: (n) => `steg-${n}`, levelSlug: (l) => `niva-${String(l).toLowerCase()}`, aboutRule: false, guess: /(?<!\p{L})gjett\p{L}*/iu, poison: ['Helt kostnadsfritt.', 'La barnet gjette ordet.'] },
 };
 let LOC = 'en';
 const L = () => LANG[LOC];
 /** the LEVELS of the language's gate */
 const levelsOfLoc = () => { const own = path.join(__dirname, `gate.${LOC}.js`); return require(fs.existsSync(own) ? own : path.join(__dirname, 'gate.js')).LEVELS; };
 /** "free" may stand in metadata only (a download is metered), in either language */
-const SAYS_FREE = /\bfree\b|\bkostenlos|\bgratis\b|\bumsonst\b|(?<!\p{L})avgiftsfri\p{L}*/iu;
+const SAYS_FREE = /\bfree\b|\bkostenlos|\bgratis\b|\bumsonst\b|(?<!\p{L})(?:avgiftsfri|gratuit|kosteloos|kosteloze|kostnadsfri|vederlagsfri)\p{L}*/iu;
 /** nothing asks the child to guess from the picture */
-const SAYS_GUESS = /\bguess|\berrat|\bratet\b|\braten\b|(?<!\p{L})giss\p{L}*/iu;
+const GUESS_WORDS = /\bguess|\berrat|\bratet\b|\braten\b|(?<!\p{L})giss\p{L}*/iu;
+const SAYS_GUESS = { test: (t) => GUESS_WORDS.test(t) || !!(L().guess && L().guess.test(t)) };
 const unitOf = (id) => id.replace(/-/g, '');
 const norm = (s) => String(s || '').toLowerCase().replace(/\s+/g, ' ').trim();
 
@@ -212,6 +229,14 @@ function check({ hubs, ui, books, live, existing, uiUse }) {
   const { used, prefixes } = uiUse;
   for (const k of Object.keys(ui)) if (!used.has(k) && ![...prefixes].some((p) => k.startsWith(p))) fail('H8', `ui.${k} is used by no page`);
   for (const k of used) if (!(k in ui)) fail('H8', `a page reads ui.${k}, which ui.${LOC}.json does not have`);
+  // H9: the introduction of every level page; booklets of two sheets
+  const has = (k) => typeof ui[k] === 'string' && !!ui[k].trim();
+  for (const l of hubs.levels) if (l.hasPage) for (const k of ['levelEyebrow', 'levelLead']) if (!has(k + l.level)) fail('H9', `${l.slug} has a page and ui.${k}${l.level} is empty or missing`);
+  const long = hubs.levels.filter((l) => (levelsOfLoc()[l.level] || {}).pages === 7).map((l) => l.level);
+  if (long.length) {
+    if (!has('foldBooklet')) fail('H9', `level ${long.join(', ')} holds booklets of two sheets and ui.foldBooklet is empty`);
+    if (!has('indexLead') || !SHEETS[LOC].two.test(ui.indexLead)) fail('H9', `level ${long.join(', ')} holds booklets of two sheets and ui.indexLead speaks of one sheet only: "${ui.indexLead}"`);
+  }
   return f;
 }
 
@@ -275,7 +300,7 @@ async function render(base, hubs) {
   const noLevel = String.fromCharCode(keys[keys.length - 1].charCodeAt(0) + 1).toLowerCase();
   const absent = [...hubs.sets, ...hubs.levels].filter((g) => !g.hasPage).map((g) => `/${LOC}/readers/${g.slug}`)
     .concat([`/${LOC}/readers/${L().setSlug(99)}`, `/${LOC}/readers/${L().levelSlug(noLevel)}`, `/${LOC}/readers/${L().setSlug(0)}`, `/${LOC}/readers/${LOC === 'en' ? 'stufe-4' : 'set-4'}`])
-    .concat(['fr', 'sv', 'es', 'fi'].filter((l) => !HUB_LOCALES.includes(l)).map((l) => `/${l}/readers`));
+    .concat(['fr', 'sv', 'nl', 'no', 'es', 'fi'].filter((l) => !HUB_LOCALES.includes(l)).map((l) => `/${l}/readers`));
   for (const p of absent) { const r = await get(p); if (r.status !== 404) f.push({ rule: 'R1', msg: `${p} answers ${r.status}, not 404` }); }
   const units = await get(`/${LOC}/units`);
   if (units.status === 200 && !new RegExp(`href="/${LOC}/readers"`).test(units.html)) f.push({ rule: 'R1', msg: `/${LOC}/units has no link to /${LOC}/readers` });
@@ -288,6 +313,14 @@ function poison(base) {
   const run = (mut) => { const c = { ...base, hubs: clone(base.hubs), ui: { ...base.ui }, live: new Map(base.live), uiUse: { used: new Set(base.uiUse.used), prefixes: new Set(base.uiUse.prefixes) } }; mut(c); return check(c); };
   const page = (c) => [...c.hubs.sets, ...c.hubs.levels].find((g) => g.hasPage);
   const anyBook = (c) => [...c.hubs.sets, ...c.hubs.levels].find((g) => g.books.length).books[0];
+  // a live level page of booklets with every string H9 asks for; a language without one yet gets it for the poison
+  const withBooklets = (c) => {
+    const X = Object.keys(levelsOfLoc()).find((k) => levelsOfLoc()[k].pages === 7);
+    if (!c.hubs.levels.some((l) => l.level === X && l.hasPage)) c.hubs.levels.push({ level: X, slug: L().levelSlug(X), hasPage: true, metaTitle: 'x', metaDescription: 'y', books: [] });
+    for (const k of [`levelEyebrow${X}`, `levelLead${X}`, 'foldBooklet']) if (!c.ui[k]) c.ui[k] = 'x';
+    if (!SHEETS[LOC].two.test(c.ui.indexLead)) c.ui.indexLead = SHEETS[LOC].two.source;
+    return X;
+  };
   const dropFromLive = (c, b) => { for (const k of ['book', 'color', 'talk']) if (b.pages[k]) c.live.delete(b.pages[k]); };
   const cases = [
     ['H1', 'a live book left off its page', (c) => { page(c).books.pop(); }],
@@ -316,8 +349,17 @@ function poison(base) {
     ['H7', '"kostenlos" in a visible string', (c) => { c.ui.indexLead = 'Kostenlose kleine Hefte für Kinder, die lesen lernen.'; }],
     ['H7', 'raten from the picture', (c) => { c.ui.howPicture2 = 'Ist ein Wort schwer, darf das Kind es am Bild erraten.'; }],
     ]),
+    ...(L().poison ? [
+    ['H7', `${LOC}: a word for free in a visible string`, (c) => { c.ui.indexLead = L().poison[0]; }],
+    ['H7', `${LOC}: guessing from the picture`, (c) => { c.ui.howPicture2 = L().poison[1]; }],
+    ] : []),
     ['H8', 'a string no page uses', (c) => { c.ui.orphan = 'A sentence nobody reads.'; }],
     ['H8', 'a string a page uses and the file lacks', (c) => { delete c.ui.talkLink; }],
+    ['H9', 'a level page without its introduction', (c) => { delete c.ui[`levelLead${withBooklets(c)}`]; }],
+    ['H9', 'a level page with an empty introduction', (c) => { c.ui[`levelLead${withBooklets(c)}`] = ' '; }],
+    ['H9', 'a level page without its eyebrow', (c) => { delete c.ui[`levelEyebrow${withBooklets(c)}`]; }],
+    ['H9', 'booklets of two sheets and an empty foldBooklet', (c) => { withBooklets(c); c.ui.foldBooklet = ''; }],
+    ['H9', 'booklets of two sheets and a lead that says every book is one sheet', (c) => { withBooklets(c); c.ui.indexLead = SHEETS[LOC].one; }],
   ];
   const controls = [
     ['the real data', () => {}],
@@ -330,6 +372,9 @@ function poison(base) {
     ['a level with 2 books and no page', (c) => { const g = page(c); while (g.books.length > 2) dropFromLive(c, g.books.pop()); g.hasPage = false; }],
   ];
   let bad = 0;
+  const h9 = run((c) => { withBooklets(c); c.ui.indexLead = { en: 'Some have two sheets.', de: 'Manche haben zwei Blätter.', sv: 'Några har två papper.', fr: 'Certains ont deux feuilles.', nl: 'Sommige hebben twee vellen.', no: 'Noen har to ark.' }[LOC]; }).filter((x) => x.rule === 'H9');
+  if (h9.length) bad++;
+  console.log(`${h9.length ? 'WRONGLY FAILED' : 'passes '} control: booklets of two sheets whose texts say so`);
   for (const [rule, name, mut] of cases) {
     const got = run(mut);
     const ok = got.some((x) => x.rule === rule);

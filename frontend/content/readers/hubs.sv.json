@@ -3,7 +3,7 @@
  "minBooks": 3,
  "index": {
   "metaTitle": "Småböcker att skriva ut för förskoleklass och åk 1",
-  "metaDescription": "Ljudenliga småböcker steg för steg och småböcker med bilder på nivå A–C. Varje bok skrivs ut på ett papper och viks ihop, med frågor att prata om till varje bok."
+  "metaDescription": "Ljudenliga småböcker steg för steg och småböcker med bilder från nivå A och uppåt. Skriv ut, vik ihop och läs, med frågor att prata om till varje bok."
  },
  "sets": [
   {
@@ -61,7 +61,7 @@
     }
    ],
    "metaTitle": "Ljudenliga småböcker att skriva ut, steg 3: N, E och T",
-   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 3: de nya bokstäverna N, E och T och hjärteorden de och som. För förskoleklass och åk 1.",
+   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 3: de nya bokstäverna N, E och T och hjärtorden de och som. För förskoleklass och åk 1.",
    "books": [
     {
      "id": "leo-ritar",
@@ -101,6 +101,26 @@
       "book": "smabocker-k628-liteost",
       "color": null,
       "talk": "smabocker-k631-liteost"
+     }
+    },
+    {
+     "id": "ormen",
+     "title": "Ormen",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-ormen",
+      "color": null,
+      "talk": "smabocker-k631-ormen"
+     }
+    },
+    {
+     "id": "moas-torn",
+     "title": "Moas torn",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-moastorn",
+      "color": null,
+      "talk": "smabocker-k631-moastorn"
      }
     }
    ]
@@ -174,7 +194,7 @@
     }
    ],
    "metaTitle": "Ljudenliga småböcker att skriva ut, steg 4: U, F och Å",
-   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 4: de nya bokstäverna U, F och Å och hjärteorden på och till. För förskoleklass och åk 1.",
+   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 4: de nya bokstäverna U, F och Å och hjärtorden på och till. För förskoleklass och åk 1.",
    "books": [
     {
      "id": "fia-och-osten",
@@ -214,6 +234,26 @@
       "book": "smabocker-k628-farfarmalar",
       "color": null,
       "talk": "smabocker-k631-farfarmalar"
+     }
+    },
+    {
+     "id": "masen",
+     "title": "Måsen",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-masen",
+      "color": null,
+      "talk": "smabocker-k631-masen"
+     }
+    },
+    {
+     "id": "uno-tutar",
+     "title": "Uno tutar",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-unotutar",
+      "color": null,
+      "talk": "smabocker-k631-unotutar"
      }
     }
    ]
@@ -301,7 +341,7 @@
     }
    ],
    "metaTitle": "Ljudenliga småböcker att skriva ut, steg 5: K, Ä och V",
-   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 5: de nya bokstäverna K, Ä och V och hjärteorden med och vad. För förskoleklass och åk 1.",
+   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 5: de nya bokstäverna K, Ä och V och hjärtorden med och vad. För förskoleklass och åk 1.",
    "books": [
     {
      "id": "var-ar-tuva",
@@ -341,6 +381,26 @@
       "book": "smabocker-k628-tuvaater",
       "color": null,
       "talk": "smabocker-k631-tuvaater"
+     }
+    },
+    {
+     "id": "raketen",
+     "title": "Raketen",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-raketen",
+      "color": null,
+      "talk": "smabocker-k631-raketen"
+     }
+    },
+    {
+     "id": "i-snaret",
+     "title": "I snåret",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-isnaret",
+      "color": null,
+      "talk": "smabocker-k631-isnaret"
      }
     }
    ]
@@ -443,7 +503,7 @@
     }
    ],
    "metaTitle": "Ljudenliga småböcker att skriva ut, steg 6: H, J och D",
-   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 6: de nya bokstäverna H, J och D och hjärteorden hon, mig och dig. För förskoleklass och åk 1.",
+   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 6: de nya bokstäverna H, J och D och hjärtorden hon, mig och dig. För förskoleklass och åk 1.",
    "books": [
     {
      "id": "julen-ar-har",
@@ -483,6 +543,26 @@
       "book": "smabocker-k628-tvahander",
       "color": null,
       "talk": "smabocker-k631-tvahander"
+     }
+    },
+    {
+     "id": "draken-har-ont",
+     "title": "Draken har ont",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-drakenharont",
+      "color": null,
+      "talk": "smabocker-k631-drakenharont"
+     }
+    },
+    {
+     "id": "harma-mig",
+     "title": "Härma mig!",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-harmamig",
+      "color": null,
+      "talk": "smabocker-k631-harmamig"
      }
     }
    ]
@@ -598,7 +678,7 @@
     }
    ],
    "metaTitle": "Ljudenliga småböcker att skriva ut, steg 7: G, Y och P",
-   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 7: de nya bokstäverna G, Y och P och hjärteorden kom och hade. För förskoleklass och åk 1.",
+   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 7: de nya bokstäverna G, Y och P och hjärtorden kom och hade. För förskoleklass och åk 1.",
    "books": [
     {
      "id": "sota-graver",
@@ -648,6 +728,16 @@
       "book": "smabocker-k628-sniglarna",
       "color": null,
       "talk": "smabocker-k631-sniglarna"
+     }
+    },
+    {
+     "id": "hugo-letar-spar",
+     "title": "Hugo letar spår",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-hugoletarspar",
+      "color": null,
+      "talk": "smabocker-k631-hugoletarspar"
      }
     }
    ]
@@ -774,7 +864,7 @@
     }
    ],
    "metaTitle": "Ljudenliga småböcker att skriva ut, steg 8: B och Ö",
-   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 8: de nya bokstäverna B och Ö och hjärteorden dem och mycket. För förskoleklass och åk 1.",
+   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 8: de nya bokstäverna B och Ö och hjärtorden dem och mycket. För förskoleklass och åk 1.",
    "books": [
     {
      "id": "det-snoar",
@@ -814,6 +904,26 @@
       "book": "smabocker-k628-host",
       "color": null,
       "talk": "smabocker-k631-host"
+     }
+    },
+    {
+     "id": "brevet",
+     "title": "Brevet",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-brevet",
+      "color": null,
+      "talk": "smabocker-k631-brevet"
+     }
+    },
+    {
+     "id": "honan-berta",
+     "title": "Hönan Berta",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-honanberta",
+      "color": null,
+      "talk": "smabocker-k631-honanberta"
      }
     }
    ]
@@ -960,7 +1070,7 @@
     }
    ],
    "metaTitle": "Ljudenliga småböcker att skriva ut, steg 9: C, X, Z, W och Q",
-   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 9: de nya bokstäverna C, X, Z, W och Q och hjärteorden också och någon. För förskoleklass och åk 1.",
+   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 9: de nya bokstäverna C, X, Z, W och Q och hjärtorden också och någon. För förskoleklass och åk 1.",
    "books": [
     {
      "id": "max-och-wilma-pa-cirkus",
@@ -1010,6 +1120,16 @@
       "book": "smabocker-k628-sexkakor",
       "color": null,
       "talk": "smabocker-k631-sexkakor"
+     }
+    },
+    {
+     "id": "nya-byxor",
+     "title": "Nya byxor",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-nyabyxor",
+      "color": null,
+      "talk": "smabocker-k631-nyabyxor"
      }
     }
    ]
@@ -1242,6 +1362,46 @@
       "book": "smabocker-k628-vibakar",
       "color": null,
       "talk": "smabocker-k631-vibakar"
+     }
+    },
+    {
+     "id": "stormen",
+     "title": "Stormen",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-stormen",
+      "color": null,
+      "talk": "smabocker-k631-stormen"
+     }
+    },
+    {
+     "id": "koftan",
+     "title": "Koftan",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-koftan",
+      "color": null,
+      "talk": "smabocker-k631-koftan"
+     }
+    },
+    {
+     "id": "en-tom-lada",
+     "title": "En tom låda",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-entomlada",
+      "color": null,
+      "talk": "smabocker-k631-entomlada"
+     }
+    },
+    {
+     "id": "kojan-under-bordet",
+     "title": "Kojan under bordet",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-kojanunderbordet",
+      "color": null,
+      "talk": "smabocker-k631-kojanunderbordet"
      }
     }
    ]
@@ -1516,13 +1676,73 @@
       "color": null,
       "talk": "smabocker-k631-elinsimmar"
      }
+    },
+    {
+     "id": "hissen",
+     "title": "Hissen",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-hissen",
+      "color": null,
+      "talk": "smabocker-k631-hissen"
+     }
+    },
+    {
+     "id": "nallen-pa-bussen",
+     "title": "Nallen på bussen",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-nallenpabussen",
+      "color": null,
+      "talk": "smabocker-k631-nallenpabussen"
+     }
+    },
+    {
+     "id": "det-bla-agget",
+     "title": "Det blå ägget",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-detblaagget",
+      "color": null,
+      "talk": "smabocker-k631-detblaagget"
+     }
+    },
+    {
+     "id": "olle-ar-sen",
+     "title": "Olle är sen",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-ollearsen",
+      "color": null,
+      "talk": "smabocker-k631-ollearsen"
+     }
+    },
+    {
+     "id": "nasan-ar-borta",
+     "title": "Näsan är borta",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-nasanarborta",
+      "color": null,
+      "talk": "smabocker-k631-nasanarborta"
+     }
+    },
+    {
+     "id": "den-torstiga-krakan",
+     "title": "Den törstiga kråkan",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-dentorstigakrakan",
+      "color": null,
+      "talk": "smabocker-k631-dentorstigakrakan"
+     }
     }
    ]
   },
   {
    "n": 12,
    "slug": "steg-12",
-   "hasPage": false,
+   "hasPage": true,
    "skill": "ng-ljudet",
    "sounds": [
     {
@@ -1773,6 +1993,1196 @@
       "color": null,
       "talk": "smabocker-k631-gunga"
      }
+    },
+    {
+     "id": "regnet-oser-ner",
+     "title": "Regnet öser ner",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-regnetoserner",
+      "color": null,
+      "talk": "smabocker-k631-regnetoserner"
+     }
+    },
+    {
+     "id": "kungen-kan-inte-sova",
+     "title": "Kungen kan inte sova",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-kungenkanintesova",
+      "color": null,
+      "talk": "smabocker-k631-kungenkanintesova"
+     }
+    },
+    {
+     "id": "i-tunneln",
+     "title": "I tunneln",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-itunneln",
+      "color": null,
+      "talk": "smabocker-k631-itunneln"
+     }
+    },
+    {
+     "id": "lingon-i-mossan",
+     "title": "Lingon i mossan",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-lingonimossan",
+      "color": null,
+      "talk": "smabocker-k631-lingonimossan"
+     }
+    },
+    {
+     "id": "den-sista-pannkakan",
+     "title": "Den sista pannkakan",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-densistapannkakan",
+      "color": null,
+      "talk": "smabocker-k631-densistapannkakan"
+     }
+    },
+    {
+     "id": "sex-ankungar",
+     "title": "Sex ankungar",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-sexankungar",
+      "color": null,
+      "talk": "smabocker-k631-sexankungar"
+     }
+    },
+    {
+     "id": "under-sangen",
+     "title": "Under sängen",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-undersangen",
+      "color": null,
+      "talk": "smabocker-k631-undersangen"
+     }
+    },
+    {
+     "id": "ingas-gris",
+     "title": "Ingas gris",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-ingasgris",
+      "color": null,
+      "talk": "smabocker-k631-ingasgris"
+     }
+    },
+    {
+     "id": "sangen",
+     "title": "Sången",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-sangen",
+      "color": null,
+      "talk": "smabocker-k631-sangen"
+     }
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "slug": "steg-13",
+   "hasPage": true,
+   "skill": "mjuka vokaler och sj-ljudet",
+   "sounds": [
+    {
+     "spelling": "sj"
+    },
+    {
+     "spelling": "sk"
+    },
+    {
+     "spelling": "skj"
+    },
+    {
+     "spelling": "stj"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "m"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "t"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "å"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "ä"
+      },
+      {
+       "spelling": "v"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "h"
+      },
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "d"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "ö"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "c"
+      },
+      {
+       "spelling": "x"
+      },
+      {
+       "spelling": "z"
+      },
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "q"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "a",
+       "example": "katt"
+      },
+      {
+       "spelling": "e",
+       "example": "en"
+      },
+      {
+       "spelling": "i",
+       "example": "sill"
+      },
+      {
+       "spelling": "o",
+       "example": "ost"
+      },
+      {
+       "spelling": "u",
+       "example": "buss"
+      },
+      {
+       "spelling": "y",
+       "example": "mygga"
+      },
+      {
+       "spelling": "å",
+       "example": "åtta"
+      },
+      {
+       "spelling": "ä",
+       "example": "häst"
+      },
+      {
+       "spelling": "ö",
+       "example": "mössa"
+      },
+      {
+       "spelling": "o",
+       "example": "som"
+      },
+      {
+       "spelling": "o",
+       "example": "sova"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "bb"
+      },
+      {
+       "spelling": "dd"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "gg"
+      },
+      {
+       "spelling": "ck"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "nn"
+      },
+      {
+       "spelling": "pp"
+      },
+      {
+       "spelling": "rr"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "tt"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "ng"
+      },
+      {
+       "spelling": "nk"
+      },
+      {
+       "spelling": "gn"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Ljudenliga småböcker, steg 13: mjuka vokaler och sj-ljudet",
+   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 13: mjuka vokaler och sj-ljudet. Varje bok viks av ett papper och har frågor till texten. För förskoleklass och åk 1.",
+   "books": [
+    {
+     "id": "elias-pa-skidor",
+     "title": "Elias på skidor",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-eliaspaskidor",
+      "color": null,
+      "talk": "smabocker-k631-eliaspaskidor"
+     }
+    },
+    {
+     "id": "haren-och-skoldpaddan",
+     "title": "Haren och sköldpaddan",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-harenochskoldpaddan",
+      "color": null,
+      "talk": "smabocker-k631-harenochskoldpaddan"
+     }
+    },
+    {
+     "id": "den-sista-skeden",
+     "title": "Den sista skeden",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-densistaskeden",
+      "color": null,
+      "talk": "smabocker-k631-densistaskeden"
+     }
+    },
+    {
+     "id": "skylten",
+     "title": "Skylten",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-skylten",
+      "color": null,
+      "talk": "smabocker-k631-skylten"
+     }
+    },
+    {
+     "id": "stjarnor-over-sjon",
+     "title": "Stjärnor över sjön",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-stjarnoroversjon",
+      "color": null,
+      "talk": "smabocker-k631-stjarnoroversjon"
+     }
+    },
+    {
+     "id": "ines-ar-sjuk",
+     "title": "Ines är sjuk",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-inesarsjuk",
+      "color": null,
+      "talk": "smabocker-k631-inesarsjuk"
+     }
+    },
+    {
+     "id": "kapten-skagg",
+     "title": "Kapten Skägg",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-kaptenskagg",
+      "color": null,
+      "talk": "smabocker-k631-kaptenskagg"
+     }
+    },
+    {
+     "id": "den-vita-skjortan",
+     "title": "Den vita skjortan",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-denvitaskjortan",
+      "color": null,
+      "talk": "smabocker-k631-denvitaskjortan"
+     }
+    },
+    {
+     "id": "sjon-svarar",
+     "title": "Sjön svarar",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-sjonsvarar",
+      "color": null,
+      "talk": "smabocker-k631-sjonsvarar"
+     }
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "slug": "steg-14",
+   "hasPage": true,
+   "skill": "tj-ljudet",
+   "sounds": [
+    {
+     "spelling": "tj"
+    },
+    {
+     "spelling": "k"
+    },
+    {
+     "spelling": "kj"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "m"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "t"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "å"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "ä"
+      },
+      {
+       "spelling": "v"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "h"
+      },
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "d"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "ö"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "c"
+      },
+      {
+       "spelling": "x"
+      },
+      {
+       "spelling": "z"
+      },
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "q"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "a",
+       "example": "katt"
+      },
+      {
+       "spelling": "e",
+       "example": "en"
+      },
+      {
+       "spelling": "i",
+       "example": "sill"
+      },
+      {
+       "spelling": "o",
+       "example": "ost"
+      },
+      {
+       "spelling": "u",
+       "example": "buss"
+      },
+      {
+       "spelling": "y",
+       "example": "mygga"
+      },
+      {
+       "spelling": "å",
+       "example": "åtta"
+      },
+      {
+       "spelling": "ä",
+       "example": "häst"
+      },
+      {
+       "spelling": "ö",
+       "example": "mössa"
+      },
+      {
+       "spelling": "o",
+       "example": "som"
+      },
+      {
+       "spelling": "o",
+       "example": "sova"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "bb"
+      },
+      {
+       "spelling": "dd"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "gg"
+      },
+      {
+       "spelling": "ck"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "nn"
+      },
+      {
+       "spelling": "pp"
+      },
+      {
+       "spelling": "rr"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "tt"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "ng"
+      },
+      {
+       "spelling": "nk"
+      },
+      {
+       "spelling": "gn"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "sj"
+      },
+      {
+       "spelling": "sk"
+      },
+      {
+       "spelling": "skj"
+      },
+      {
+       "spelling": "stj"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Ljudenliga småböcker att skriva ut, steg 14: tj-ljudet",
+   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 14: tj-ljudet. Varje bok viks av ett papper och har frågor till texten. För förskoleklass och åk 1.",
+   "books": [
+    {
+     "id": "tjugo-kottbullar",
+     "title": "Tjugo köttbullar",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-tjugokottbullar",
+      "color": null,
+      "talk": "smabocker-k631-tjugokottbullar"
+     }
+    },
+    {
+     "id": "adam-koper-glass",
+     "title": "Adam köper glass",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-adamkoperglass",
+      "color": null,
+      "talk": "smabocker-k631-adamkoperglass"
+     }
+    },
+    {
+     "id": "var-tjocka-katt",
+     "title": "Vår tjocka katt",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-vartjockakatt",
+      "color": null,
+      "talk": "smabocker-k631-vartjockakatt"
+     }
+    },
+    {
+     "id": "kikaren",
+     "title": "Kikaren",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-kikaren",
+      "color": null,
+      "talk": "smabocker-k631-kikaren"
+     }
+    },
+    {
+     "id": "kjolen",
+     "title": "Kjolen",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-kjolen",
+      "color": null,
+      "talk": "smabocker-k631-kjolen"
+     }
+    },
+    {
+     "id": "det-tjuter",
+     "title": "Det tjuter!",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-dettjuter",
+      "color": null,
+      "talk": "smabocker-k631-dettjuter"
+     }
+    },
+    {
+     "id": "kistan-pa-vinden",
+     "title": "Kistan på vinden",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-kistanpavinden",
+      "color": null,
+      "talk": "smabocker-k631-kistanpavinden"
+     }
+    },
+    {
+     "id": "islyktan",
+     "title": "Islyktan",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-islyktan",
+      "color": null,
+      "talk": "smabocker-k631-islyktan"
+     }
+    },
+    {
+     "id": "noras-lampa",
+     "title": "Noras lampa",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-noraslampa",
+      "color": null,
+      "talk": "smabocker-k631-noraslampa"
+     }
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "slug": "steg-15",
+   "hasPage": true,
+   "skill": "j-ljudet",
+   "sounds": [
+    {
+     "spelling": "g"
+    },
+    {
+     "spelling": "gj"
+    },
+    {
+     "spelling": "hj"
+    },
+    {
+     "spelling": "dj"
+    },
+    {
+     "spelling": "lj"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "m"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "t"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "å"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "ä"
+      },
+      {
+       "spelling": "v"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "h"
+      },
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "d"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "ö"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "c"
+      },
+      {
+       "spelling": "x"
+      },
+      {
+       "spelling": "z"
+      },
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "q"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "a",
+       "example": "katt"
+      },
+      {
+       "spelling": "e",
+       "example": "en"
+      },
+      {
+       "spelling": "i",
+       "example": "sill"
+      },
+      {
+       "spelling": "o",
+       "example": "ost"
+      },
+      {
+       "spelling": "u",
+       "example": "buss"
+      },
+      {
+       "spelling": "y",
+       "example": "mygga"
+      },
+      {
+       "spelling": "å",
+       "example": "åtta"
+      },
+      {
+       "spelling": "ä",
+       "example": "häst"
+      },
+      {
+       "spelling": "ö",
+       "example": "mössa"
+      },
+      {
+       "spelling": "o",
+       "example": "som"
+      },
+      {
+       "spelling": "o",
+       "example": "sova"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "bb"
+      },
+      {
+       "spelling": "dd"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "gg"
+      },
+      {
+       "spelling": "ck"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "nn"
+      },
+      {
+       "spelling": "pp"
+      },
+      {
+       "spelling": "rr"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "tt"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "ng"
+      },
+      {
+       "spelling": "nk"
+      },
+      {
+       "spelling": "gn"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "sj"
+      },
+      {
+       "spelling": "sk"
+      },
+      {
+       "spelling": "skj"
+      },
+      {
+       "spelling": "stj"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "sounds": [
+      {
+       "spelling": "tj"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "kj"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Ljudenliga småböcker att skriva ut, steg 15: j-ljudet",
+   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 15: j-ljudet. Varje bok viks av ett papper och har frågor till texten. För förskoleklass och åk 1.",
+   "books": [
+    {
+     "id": "geten-pa-berget",
+     "title": "Geten på berget",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-getenpaberget",
+      "color": null,
+      "talk": "smabocker-k631-getenpaberget"
+     }
+    },
+    {
+     "id": "algen-pa-garden",
+     "title": "Älgen på gården",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-algenpagarden",
+      "color": null,
+      "talk": "smabocker-k631-algenpagarden"
+     }
+    },
+    {
+     "id": "ljudet-under-trappan",
+     "title": "Ljudet under trappan",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-ljudetundertrappan",
+      "color": null,
+      "talk": "smabocker-k631-ljudetundertrappan"
+     }
+    },
+    {
+     "id": "utan-stodhjul",
+     "title": "Utan stödhjul",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-utanstodhjul",
+      "color": null,
+      "talk": "smabocker-k631-utanstodhjul"
+     }
+    },
+    {
+     "id": "nadja-ar-arg",
+     "title": "Nadja är arg",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-nadjaararg",
+      "color": null,
+      "talk": "smabocker-k631-nadjaararg"
+     }
+    },
+    {
+     "id": "ett-rott-hjarta",
+     "title": "Ett rött hjärta",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-ettrotthjarta",
+      "color": null,
+      "talk": "smabocker-k631-ettrotthjarta"
+     }
+    },
+    {
+     "id": "musik-pa-torget",
+     "title": "Musik på torget",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-musikpatorget",
+      "color": null,
+      "talk": "smabocker-k631-musikpatorget"
+     }
+    },
+    {
+     "id": "vargen-knackar-pa",
+     "title": "Vargen knackar på",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-vargenknackarpa",
+      "color": null,
+      "talk": "smabocker-k631-vargenknackarpa"
+     }
     }
    ]
   }
@@ -1929,6 +3339,112 @@
       "theme": "zoo animals",
       "noun": "elephant"
      }
+    },
+    {
+     "id": "mina-klader",
+     "title": "Mina kläder",
+     "pictureWords": [
+      "keps",
+      "tröja",
+      "byxor"
+     ],
+     "newWords": [
+      "kläder"
+     ],
+     "pages": {
+      "book": "smabocker-k629-minaklader",
+      "color": null,
+      "talk": "smabocker-k631-minaklader"
+     },
+     "cover": {
+      "theme": "clothing",
+      "noun": "cap"
+     }
+    },
+    {
+     "id": "mums-gronsaker",
+     "title": "Mums, grönsaker!",
+     "pictureWords": [
+      "morot",
+      "gurka",
+      "tomat"
+     ],
+     "newWords": [
+      "grönsaker",
+      "äter"
+     ],
+     "pages": {
+      "book": "smabocker-k629-mumsgronsaker",
+      "color": "smabocker-k630-mumsgronsaker",
+      "talk": "smabocker-k631-mumsgronsaker"
+     },
+     "cover": {
+      "theme": "vegetables",
+      "noun": "carrot"
+     }
+    },
+    {
+     "id": "mitt-rum",
+     "title": "Mitt rum",
+     "pictureWords": [
+      "säng",
+      "lampa",
+      "nalle"
+     ],
+     "newWords": [
+      "rum"
+     ],
+     "pages": {
+      "book": "smabocker-k629-mittrum",
+      "color": null,
+      "talk": "smabocker-k631-mittrum"
+     },
+     "cover": {
+      "theme": "furniture",
+      "noun": "bed"
+     }
+    },
+    {
+     "id": "pa-himlen",
+     "title": "På himlen",
+     "pictureWords": [
+      "solen",
+      "månen",
+      "stjärna"
+     ],
+     "newWords": [
+      "himlen"
+     ],
+     "pages": {
+      "book": "smabocker-k629-pahimlen",
+      "color": "smabocker-k630-pahimlen",
+      "talk": "smabocker-k631-pahimlen"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "moon"
+     }
+    },
+    {
+     "id": "snart-ar-det-jul",
+     "title": "Snart är det jul",
+     "pictureWords": [
+      "gran",
+      "ljus",
+      "tomte"
+     ],
+     "newWords": [
+      "jul"
+     ],
+     "pages": {
+      "book": "smabocker-k629-snartardetjul",
+      "color": null,
+      "talk": "smabocker-k631-snartardetjul"
+     },
+     "cover": {
+      "theme": "tree",
+      "noun": "fir"
+     }
     }
    ]
   },
@@ -2072,6 +3588,106 @@
      "cover": {
       "theme": "music",
       "noun": "drum"
+     }
+    },
+    {
+     "id": "var-bor-du",
+     "title": "Var bor du?",
+     "pictureWords": [
+      "björnen",
+      "valen",
+      "hus"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-varbordu",
+      "color": "smabocker-k630-varbordu",
+      "talk": "smabocker-k631-varbordu"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "bear"
+     }
+    },
+    {
+     "id": "rod-gul-och-gron",
+     "title": "Röd, gul och grön",
+     "pictureWords": [
+      "tomaten",
+      "citronen",
+      "grodan"
+     ],
+     "newWords": [
+      "röd",
+      "grön"
+     ],
+     "pages": {
+      "book": "smabocker-k629-rodgulochgron",
+      "color": "smabocker-k630-rodgulochgron",
+      "talk": "smabocker-k631-rodgulochgron"
+     },
+     "cover": {
+      "theme": "vegetables",
+      "noun": "tomato"
+     }
+    },
+    {
+     "id": "var-ar-min-katt",
+     "title": "Var är min katt?",
+     "pictureWords": [
+      "soffan",
+      "sängen",
+      "katt"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-vararminkatt",
+      "color": "smabocker-k630-vararminkatt",
+      "talk": "smabocker-k631-vararminkatt"
+     },
+     "cover": {
+      "theme": "animals",
+      "noun": "cat"
+     }
+    },
+    {
+     "id": "vi-dukar",
+     "title": "Vi dukar",
+     "pictureWords": [
+      "tallrik",
+      "glas",
+      "glass"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-vidukar",
+      "color": "smabocker-k630-vidukar",
+      "talk": "smabocker-k631-vidukar"
+     },
+     "cover": {
+      "theme": "kitchen tools",
+      "noun": "plate"
+     }
+    },
+    {
+     "id": "luciataget",
+     "title": "Luciatåget",
+     "pictureWords": [
+      "ljus",
+      "stjärna",
+      "pepparkaka"
+     ],
+     "newWords": [
+      "luciatåget"
+     ],
+     "pages": {
+      "book": "smabocker-k629-luciataget",
+      "color": null,
+      "talk": "smabocker-k631-luciataget"
+     },
+     "cover": {
+      "theme": "christmas",
+      "noun": "candle"
      }
     }
    ]
@@ -2219,6 +3835,1049 @@
      "cover": {
       "theme": "christmas",
       "noun": "present"
+     }
+    },
+    {
+     "id": "en-morot-i-snon",
+     "title": "En morot i snön",
+     "pictureWords": [
+      "morot",
+      "halsduk",
+      "snögubbe"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-enmorotisnon",
+      "color": "smabocker-k630-enmorotisnon",
+      "talk": "smabocker-k631-enmorotisnon"
+     },
+     "cover": {
+      "theme": "vegetables",
+      "noun": "carrot"
+     }
+    },
+    {
+     "id": "god-natt",
+     "title": "God natt!",
+     "pictureWords": [
+      "tandborste",
+      "pyjamasen",
+      "nalle"
+     ],
+     "newWords": [
+      "natt",
+      "borstar",
+      "tänderna"
+     ],
+     "pages": {
+      "book": "smabocker-k629-godnatt",
+      "color": null,
+      "talk": "smabocker-k631-godnatt"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "teddy_bear"
+     }
+    },
+    {
+     "id": "honans-agg",
+     "title": "Hönans ägg",
+     "pictureWords": [
+      "hönan",
+      "tuppen",
+      "kyckling"
+     ],
+     "newWords": [
+      "ägg"
+     ],
+     "pages": {
+      "book": "smabocker-k629-honansagg",
+      "color": null,
+      "talk": "smabocker-k631-honansagg"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "hen"
+     }
+    },
+    {
+     "id": "fredagsmys",
+     "title": "Fredagsmys",
+     "pictureWords": [
+      "popcorn",
+      "soffan",
+      "katten"
+     ],
+     "newWords": [
+      "fredagsmys",
+      "mysa"
+     ],
+     "pages": {
+      "book": "smabocker-k629-fredagsmys",
+      "color": "smabocker-k630-fredagsmys",
+      "talk": "smabocker-k631-fredagsmys"
+     },
+     "cover": {
+      "theme": "At the Supermarket",
+      "noun": "popcorn"
+     }
+    },
+    {
+     "id": "vi-plockar-blabar",
+     "title": "Vi plockar blåbär",
+     "pictureWords": [
+      "blåbär",
+      "hink"
+     ],
+     "newWords": [
+      "plockar",
+      "hinken",
+      "tom"
+     ],
+     "pages": {
+      "book": "smabocker-k629-viplockarblabar",
+      "color": null,
+      "talk": "smabocker-k631-viplockarblabar"
+     },
+     "cover": {
+      "theme": "fruits",
+      "noun": "blueberry"
+     }
+    }
+   ]
+  },
+  {
+   "level": "D",
+   "slug": "niva-d",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Lättlästa böcker, nivå D | åk 1 | att skriva ut",
+   "metaDescription": "Småböcker med bilder på nivå D att skriva ut: berättelser och faktaböcker med en eller två meningar på varje sida. Lättlästa texter för åk 1.",
+   "books": [
+    {
+     "id": "igelkotten-bygger-bo",
+     "title": "Igelkotten bygger bo",
+     "pictureWords": [
+      "igelkotten",
+      "löv",
+      "snöar"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-igelkottenbyggerbo",
+      "color": "smabocker-k630-igelkottenbyggerbo",
+      "talk": "smabocker-k631-igelkottenbyggerbo"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "hedgehog"
+     }
+    },
+    {
+     "id": "pa-biblioteket",
+     "title": "På biblioteket",
+     "pictureWords": [
+      "biblioteket",
+      "bok",
+      "ryggsäcken"
+     ],
+     "newWords": [
+      "biblioteket"
+     ],
+     "pages": {
+      "book": "smabocker-k629-pabiblioteket",
+      "color": null,
+      "talk": "smabocker-k631-pabiblioteket"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "book"
+     }
+    },
+    {
+     "id": "hos-tandlakaren",
+     "title": "Hos tandläkaren",
+     "pictureWords": [
+      "tand",
+      "tandborste",
+      "äpple"
+     ],
+     "newWords": [
+      "tandläkaren",
+      "inga"
+     ],
+     "pages": {
+      "book": "smabocker-k629-hostandlakaren",
+      "color": null,
+      "talk": "smabocker-k631-hostandlakaren"
+     },
+     "cover": {
+      "theme": "At the Supermarket",
+      "noun": "toothbrush"
+     }
+    },
+    {
+     "id": "pa-fritids",
+     "title": "På fritids",
+     "pictureWords": [
+      "schack",
+      "klossar",
+      "ryggsäck"
+     ],
+     "newWords": [
+      "fritids"
+     ],
+     "pages": {
+      "book": "smabocker-k629-pafritids",
+      "color": null,
+      "talk": "smabocker-k631-pafritids"
+     },
+     "cover": {
+      "theme": "activities",
+      "noun": "chess"
+     }
+    },
+    {
+     "id": "var-ar-bullarna",
+     "title": "Var är bullarna?",
+     "pictureWords": [
+      "kavel",
+      "ugnen",
+      "kanelbulle"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-vararbullarna",
+      "color": null,
+      "talk": "smabocker-k631-vararbullarna"
+     },
+     "cover": {
+      "theme": "bakery",
+      "noun": "cinnamon_roll"
+     }
+    },
+    {
+     "id": "glad-pask",
+     "title": "Glad påsk!",
+     "pictureWords": [
+      "fjäder",
+      "ägg",
+      "karamell"
+     ],
+     "newWords": [
+      "påskriset",
+      "färger",
+      "påskkärringar"
+     ],
+     "pages": {
+      "book": "smabocker-k629-gladpask",
+      "color": null,
+      "talk": "smabocker-k631-gladpask"
+     },
+     "cover": {
+      "theme": "easter",
+      "noun": "egg"
+     }
+    },
+    {
+     "id": "i-pulkabacken",
+     "title": "I pulkabacken",
+     "pictureWords": [
+      "pulkabacken",
+      "stövlar",
+      "choklad"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-ipulkabacken",
+      "color": null,
+      "talk": "smabocker-k631-ipulkabacken"
+     },
+     "cover": {
+      "theme": "winter",
+      "noun": "sledding"
+     }
+    },
+    {
+     "id": "mina-tva-hem",
+     "title": "Mina två hem",
+     "pictureWords": [
+      "hus",
+      "nyckel",
+      "nalle"
+     ],
+     "newWords": [
+      "lägenhet"
+     ],
+     "pages": {
+      "book": "smabocker-k629-minatvahem",
+      "color": null,
+      "talk": "smabocker-k631-minatvahem"
+     },
+     "cover": {
+      "theme": "miscellaneous",
+      "noun": "house"
+     }
+    },
+    {
+     "id": "min-lillebror",
+     "title": "Min lillebror",
+     "pictureWords": [
+      "bebis",
+      "boll",
+      "keps"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-minlillebror",
+      "color": null,
+      "talk": "smabocker-k631-minlillebror"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "baby"
+     }
+    },
+    {
+     "id": "vi-badar-i-sjon",
+     "title": "Vi badar i sjön",
+     "pictureWords": [
+      "båt",
+      "fisk",
+      "elden"
+     ],
+     "newWords": [
+      "sjön"
+     ],
+     "pages": {
+      "book": "smabocker-k629-vibadarisjon",
+      "color": null,
+      "talk": "smabocker-k631-vibadarisjon"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "boat"
+     }
+    },
+    {
+     "id": "midsommar",
+     "title": "Midsommar",
+     "pictureWords": [
+      "blommor",
+      "jordgubbe",
+      "groda"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-midsommar",
+      "color": null,
+      "talk": "smabocker-k631-midsommar"
+     },
+     "cover": {
+      "theme": "spring",
+      "noun": "garden"
+     }
+    },
+    {
+     "id": "nora-spelar-fotboll",
+     "title": "Nora spelar fotboll",
+     "pictureWords": [
+      "fotboll",
+      "strumpan",
+      "hoppar"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-noraspelarfotboll",
+      "color": null,
+      "talk": "smabocker-k631-noraspelarfotboll"
+     },
+     "cover": {
+      "theme": "activities",
+      "noun": "soccer"
+     }
+    },
+    {
+     "id": "kon-ska-ut",
+     "title": "Kon ska ut",
+     "pictureWords": [
+      "kon",
+      "gräset",
+      "kalven"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-konskaut",
+      "color": null,
+      "talk": "smabocker-k631-konskaut"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "cow"
+     }
+    },
+    {
+     "id": "katten-i-tradet",
+     "title": "Katten i trädet",
+     "pictureWords": [
+      "brandmannen",
+      "stege",
+      "katt"
+     ],
+     "newWords": [
+      "hjälm",
+      "trädet"
+     ],
+     "pages": {
+      "book": "smabocker-k629-kattenitradet",
+      "color": null,
+      "talk": "smabocker-k631-kattenitradet"
+     },
+     "cover": {
+      "theme": "occupations",
+      "noun": "firefighter"
+     }
+    },
+    {
+     "id": "ekorren-glommer",
+     "title": "Ekorren glömmer",
+     "pictureWords": [
+      "ekollon",
+      "ekorren",
+      "ek"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-ekorrenglommer",
+      "color": null,
+      "talk": "smabocker-k631-ekorrenglommer"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "squirrel"
+     }
+    },
+    {
+     "id": "vi-pantar",
+     "title": "Vi pantar",
+     "pictureWords": [
+      "flaskan",
+      "plånboken",
+      "boll"
+     ],
+     "newWords": [
+      "pengar",
+      "pengarna"
+     ],
+     "pages": {
+      "book": "smabocker-k629-vipantar",
+      "color": null,
+      "talk": "smabocker-k631-vipantar"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "water"
+     }
+    },
+    {
+     "id": "min-losa-tand",
+     "title": "Min lösa tand",
+     "pictureWords": [
+      "tand",
+      "äpple",
+      "glas"
+     ],
+     "newWords": [
+      "tandfén"
+     ],
+     "pages": {
+      "book": "smabocker-k629-minlosatand",
+      "color": null,
+      "talk": "smabocker-k631-minlosatand"
+     },
+     "cover": {
+      "theme": "body parts",
+      "noun": "tooth"
+     }
+    },
+    {
+     "id": "vaffeldagen",
+     "title": "Våffeldagen",
+     "pictureWords": [
+      "mjölk",
+      "våfflan",
+      "sylt"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-vaffeldagen",
+      "color": null,
+      "talk": "smabocker-k631-vaffeldagen"
+     },
+     "cover": {
+      "theme": "desserts and sweets",
+      "noun": "waffle"
+     }
+    },
+    {
+     "id": "aska",
+     "title": "Åska!",
+     "pictureWords": [
+      "åska",
+      "katt",
+      "regnbåge"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-aska",
+      "color": null,
+      "talk": "smabocker-k631-aska"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "thunderstorm"
+     }
+    },
+    {
+     "id": "draken-sitter-fast",
+     "title": "Draken sitter fast",
+     "pictureWords": [
+      "drake",
+      "björk",
+      "skata"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-drakensitterfast",
+      "color": null,
+      "talk": "smabocker-k631-drakensitterfast"
+     },
+     "cover": {
+      "theme": "spring",
+      "noun": "kite"
+     }
+    },
+    {
+     "id": "vi-passar-en-hund",
+     "title": "Vi passar en hund",
+     "pictureWords": [
+      "hund",
+      "skål",
+      "soffa"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-vipassarenhund",
+      "color": "smabocker-k630-vipassarenhund",
+      "talk": "smabocker-k631-vipassarenhund"
+     },
+     "cover": {
+      "theme": "animals",
+      "noun": "dog"
+     }
+    },
+    {
+     "id": "pa-isen",
+     "title": "På isen",
+     "pictureWords": [
+      "åker",
+      "stol",
+      "åka"
+     ],
+     "newWords": [
+      "skridskor"
+     ],
+     "pages": {
+      "book": "smabocker-k629-paisen",
+      "color": null,
+      "talk": "smabocker-k631-paisen"
+     },
+     "cover": {
+      "theme": "activities",
+      "noun": "skating"
+     }
+    },
+    {
+     "id": "kojan",
+     "title": "Kojan",
+     "pictureWords": [
+      "gran",
+      "kvist",
+      "rödhake"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-kojan",
+      "color": null,
+      "talk": "smabocker-k631-kojan"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "pine_tree"
+     }
+    },
+    {
+     "id": "till-manen",
+     "title": "Till månen",
+     "pictureWords": [
+      "raket",
+      "astronauten",
+      "jorden"
+     ],
+     "newWords": [
+      "ingen",
+      "långt"
+     ],
+     "pages": {
+      "book": "smabocker-k629-tillmanen",
+      "color": "smabocker-k630-tillmanen",
+      "talk": "smabocker-k631-tillmanen"
+     },
+     "cover": {
+      "theme": "space",
+      "noun": "rocket"
+     }
+    },
+    {
+     "id": "noa-talar-med-handerna",
+     "title": "Noas händer",
+     "pictureWords": [
+      "hand",
+      "fågel",
+      "boll"
+     ],
+     "newWords": [
+      "tecknet"
+     ],
+     "pages": {
+      "book": "smabocker-k629-noatalarmedhanderna",
+      "color": null,
+      "talk": "smabocker-k631-noatalarmedhanderna"
+     },
+     "cover": {
+      "theme": "body parts",
+      "noun": "hand"
+     }
+    }
+   ]
+  },
+  {
+   "level": "E",
+   "slug": "niva-e",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Lättlästa böcker, nivå E | åk 1 | att skriva ut",
+   "metaDescription": "Småböcker med bilder på nivå E att skriva ut: berättelser och faktaböcker med högst tolv ord på varje sida. Lättlästa texter för åk 1.",
+   "books": [
+    {
+     "id": "algen",
+     "title": "Älgen",
+     "pictureWords": [
+      "älgen",
+      "näckros",
+      "bussen"
+     ],
+     "newWords": [
+      "älgen",
+      "tjuren"
+     ],
+     "pages": {
+      "book": "smabocker-k629-algen",
+      "color": "smabocker-k630-algen",
+      "talk": "smabocker-k631-algen"
+     },
+     "cover": {
+      "theme": "zoo animals",
+      "noun": "moose"
+     }
+    },
+    {
+     "id": "pa-loppis",
+     "title": "På loppis",
+     "pictureWords": [
+      "nalle",
+      "flicka",
+      "bok"
+     ],
+     "newWords": [
+      "loppis"
+     ],
+     "pages": {
+      "book": "smabocker-k629-paloppis",
+      "color": null,
+      "talk": "smabocker-k631-paloppis"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "teddy_bear"
+     }
+    },
+    {
+     "id": "leo-ringer-farmor",
+     "title": "Leo ringer farmor",
+     "pictureWords": [
+      "surfplattan",
+      "månen",
+      "solen"
+     ],
+     "newWords": [
+      "ringer"
+     ],
+     "pages": {
+      "book": "smabocker-k629-leoringerfarmor",
+      "color": null,
+      "talk": "smabocker-k631-leoringerfarmor"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "tablet"
+     }
+    },
+    {
+     "id": "kartan",
+     "title": "Den röda nålen",
+     "pictureWords": [
+      "karta",
+      "sten",
+      "matsäck"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-kartan",
+      "color": null,
+      "talk": "smabocker-k631-kartan"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "map"
+     }
+    },
+    {
+     "id": "bjornens-vinter",
+     "title": "Björnens vinter",
+     "pictureWords": [
+      "björnen",
+      "snön",
+      "ekorre"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-bjornensvinter",
+      "color": "smabocker-k630-bjornensvinter",
+      "talk": "smabocker-k631-bjornensvinter"
+     },
+     "cover": {
+      "theme": "zoo animals",
+      "noun": "bear"
+     }
+    },
+    {
+     "id": "renen",
+     "title": "Renen",
+     "pictureWords": [
+      "renen",
+      "spade",
+      "skogen"
+     ],
+     "newWords": [
+      "samerna",
+      "klövarna",
+      "fjället"
+     ],
+     "pages": {
+      "book": "smabocker-k629-renen",
+      "color": null,
+      "talk": "smabocker-k631-renen"
+     },
+     "cover": {
+      "theme": "christmas",
+      "noun": "reindeer"
+     }
+    },
+    {
+     "id": "dinosaurierna",
+     "title": "Dinosaurierna",
+     "pictureWords": [
+      "tyrannosaurus rex",
+      "triceratops",
+      "höna"
+     ],
+     "newWords": [
+      "dinosaurierna",
+      "kött"
+     ],
+     "pages": {
+      "book": "smabocker-k629-dinosaurierna",
+      "color": null,
+      "talk": "smabocker-k631-dinosaurierna"
+     },
+     "cover": {
+      "theme": "dinosaurs",
+      "noun": "triceratops"
+     }
+    },
+    {
+     "id": "hugos-gips",
+     "title": "Hugos arm",
+     "pictureWords": [
+      "gips",
+      "penna",
+      "boll"
+     ],
+     "newWords": [
+      "gipset"
+     ],
+     "pages": {
+      "book": "smabocker-k629-hugosgips",
+      "color": null,
+      "talk": "smabocker-k631-hugosgips"
+     },
+     "cover": {
+      "theme": "hospital",
+      "noun": "cast"
+     }
+    },
+    {
+     "id": "brevet-till-morfar",
+     "title": "Brevet till morfar",
+     "pictureWords": [
+      "penna",
+      "kuvertet",
+      "brevbäraren"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-brevettillmorfar",
+      "color": null,
+      "talk": "smabocker-k631-brevettillmorfar"
+     },
+     "cover": {
+      "theme": "post office",
+      "noun": "envelope"
+     }
+    },
+    {
+     "id": "svalan-kommer",
+     "title": "Svalan",
+     "pictureWords": [
+      "svalan",
+      "skatan",
+      "mygga"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-svalankommer",
+      "color": null,
+      "talk": "smabocker-k631-svalankommer"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "swallow"
+     }
+    },
+    {
+     "id": "kungens-krona",
+     "title": "Klassens teater",
+     "pictureWords": [
+      "teater",
+      "kronan",
+      "mantel"
+     ],
+     "newWords": [
+      "publiken"
+     ],
+     "pages": {
+      "book": "smabocker-k629-kungenskrona",
+      "color": null,
+      "talk": "smabocker-k631-kungenskrona"
+     },
+     "cover": {
+      "theme": "activities",
+      "noun": "theater"
+     }
+    },
+    {
+     "id": "solrosen",
+     "title": "Leos solros",
+     "pictureWords": [
+      "vattenkanna",
+      "blad",
+      "solrosen"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-solrosen",
+      "color": null,
+      "talk": "smabocker-k631-solrosen"
+     },
+     "cover": {
+      "theme": "flowers",
+      "noun": "sunflower"
+     }
+    },
+    {
+     "id": "biet-hjalper",
+     "title": "Biet och blomman",
+     "pictureWords": [
+      "biet",
+      "blomma",
+      "jordgubbe"
+     ],
+     "newWords": [
+      "nektar",
+      "pollen"
+     ],
+     "pages": {
+      "book": "smabocker-k629-biethjalper",
+      "color": "smabocker-k630-biethjalper",
+      "talk": "smabocker-k631-biethjalper"
+     },
+     "cover": {
+      "theme": "spring",
+      "noun": "bee"
+     }
+    },
+    {
+     "id": "malik-ar-ny",
+     "title": "Malik är ny",
+     "pictureWords": [
+      "klassen",
+      "boll",
+      "fotboll"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-malikarny",
+      "color": null,
+      "talk": "smabocker-k631-malikarny"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "student"
+     }
+    },
+    {
+     "id": "i-skargarden",
+     "title": "I skärgården",
+     "pictureWords": [
+      "färjan",
+      "säl",
+      "fyren"
+     ],
+     "newWords": [
+      "skärgården"
+     ],
+     "pages": {
+      "book": "smabocker-k629-iskargarden",
+      "color": null,
+      "talk": "smabocker-k631-iskargarden"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "lighthouse"
+     }
+    },
+    {
+     "id": "mormors-holk",
+     "title": "Mormor bygger",
+     "pictureWords": [
+      "såg",
+      "hammare",
+      "holk"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-mormorsholk",
+      "color": null,
+      "talk": "smabocker-k631-mormorsholk"
+     },
+     "cover": {
+      "theme": "spring",
+      "noun": "birdhouse"
+     }
+    },
+    {
+     "id": "alma-ar-forkyld",
+     "title": "Alma är förkyld",
+     "pictureWords": [
+      "näsduk",
+      "mugg",
+      "kudde"
+     ],
+     "newWords": [
+      "förkyld"
+     ],
+     "pages": {
+      "book": "smabocker-k629-almaarforkyld",
+      "color": null,
+      "talk": "smabocker-k631-almaarforkyld"
+     },
+     "cover": {
+      "theme": "kitchen tools",
+      "noun": "mug"
+     }
+    },
+    {
+     "id": "fran-fro-till-brod",
+     "title": "Från frö till bröd",
+     "pictureWords": [
+      "traktor",
+      "bagaren",
+      "bröd"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-franfrotillbrod",
+      "color": null,
+      "talk": "smabocker-k631-franfrotillbrod"
+     },
+     "cover": {
+      "theme": "At the Supermarket",
+      "noun": "bread"
+     }
+    },
+    {
+     "id": "natt-i-taltet",
+     "title": "Natt i tältet",
+     "pictureWords": [
+      "tält",
+      "ficklampa",
+      "igelkott"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-nattitaltet",
+      "color": null,
+      "talk": "smabocker-k631-nattitaltet"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "tent"
+     }
+    },
+    {
+     "id": "inuti-kroppen",
+     "title": "Inuti kroppen",
+     "pictureWords": [
+      "skelett",
+      "hjärtat",
+      "hjärnan"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-inutikroppen",
+      "color": null,
+      "talk": "smabocker-k631-inutikroppen"
+     },
+     "cover": {
+      "theme": "body parts",
+      "noun": "skeleton"
      }
     }
    ]

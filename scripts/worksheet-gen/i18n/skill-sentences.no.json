@@ -458,5 +458,10 @@
   "picture-tracing": {
     "full": "Å tegne over linjene i hele bilder trener finmotorikk, en rolig blyantføring og samspillet mellom øye og hånd før barnet skal skrive.",
     "short": "Finmotorikk og blyantføring med hele bilder"
+  },
+  "readers": {
+    "full": "En liten bok barnet kan lese selv, gir leselyst: Hvert ord kan leses lyd for lyd med bokstavene barnet har lært, eller det er et ordbilde eller et bildeord som dere sier sammen først.",
+    "short": "En liten bok å brette, lese selv og ta med hjem.",
+    "levelSetShort": "En liten bok å brette, lese selv og ta med hjem."
   }
 }

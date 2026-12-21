@@ -19,14 +19,19 @@ const WORD = {
   en: ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'],
   de: ['', 'Eine', 'Zwei', 'Drei', 'Vier', 'Fünf', 'Sechs', 'Sieben', 'Acht', 'Neun', 'Zehn'],
   sv: ['', 'en', 'två', 'tre', 'fyra', 'fem', 'sex', 'sju', 'åtta', 'nio', 'tio'],
+  // French, Dutch and Norwegian descriptions write the number in digits (2026-12-21)
+  ...Object.fromEntries(['fr', 'nl', 'no'].map((l) => [l, ['', ...Array.from({ length: 10 }, (_, i) => String(i + 1))]])),
 };
 // how each language's descriptions name the length, and how to say it for n weeks
 const PHRASE = {
   en: [{ re: /\bA (one|two|three|four|five|six|seven|eight|nine|ten)-week\b/, say: (n) => 'A ' + WORD.en[n] + '-week' }, { re: /\bAn eight-week\b/, say: (n) => (n === 8 ? 'An eight-week' : 'A ' + WORD.en[n] + '-week') }],
   de: [{ re: /^(Eine Woche|(?:Zwei|Drei|Vier|Fünf|Sechs|Sieben|Acht|Neun|Zehn) Wochen)\b/, say: (n) => (n === 1 ? 'Eine Woche' : WORD.de[n] + ' Wochen') }],
   sv: [{ re: /cirka (en vecka|(?:två|tre|fyra|fem|sex|sju|åtta|nio|tio) veckor)/, say: (n) => 'cirka ' + (n === 1 ? 'en vecka' : WORD.sv[n] + ' veckor') }],
+  fr: [{ re: /\bsur \d+ semaines?\b/, say: (n) => 'sur ' + n + (n === 1 ? ' semaine' : ' semaines') }],
+  nl: [{ re: /\bin \d+ (?:week|weken)\b/, say: (n) => 'in ' + n + (n === 1 ? ' week' : ' weken') }],
+  no: [{ re: /\bover \d+ uker?\b/, say: (n) => 'over ' + n + (n === 1 ? ' uke' : ' uker') }],
 };
-const MENTIONS = { en: /week/i, de: /Woche/i, sv: /veck/i };
+const MENTIONS = { en: /week/i, de: /Woche/i, sv: /veck/i, fr: /semaine/i, nl: /\bwe(?:ek|ken)\b/i, no: /\buker?\b/i };
 const check = process.argv.includes('--check');
 let problems = 0, changed = 0;
 for (const loc of Object.keys(WORD)) {
@@ -43,7 +48,7 @@ for (const loc of Object.keys(WORD)) {
       // "{W}" is filled with the counted weeks when the page is built: nothing to put in (2026-12-17); a Kita theme of one
       // week says so in words ("für eine Woche"), right as long as the theme takes one week
       // a one-week unit cannot say "{W} Wochen" (it would read "1 Wochen"): reported, written in words by hand (2026-12-20)
-      if (t.includes('{W}') && n === 1 && /\{W\} (Wochen|weeks|veckor)/.test(t)) { problems++; console.log('PROBLEM  ' + loc + ' ' + d.id + ' ' + k + ': one week, but "{W}" stands before a plural'); continue; }
+      if (t.includes('{W}') && n === 1 && /\{W\} (Wochen|weeks|veckor|semaines|weken|uker)/.test(t)) { problems++; console.log('PROBLEM  ' + loc + ' ' + d.id + ' ' + k + ': one week, but "{W}" stands before a plural'); continue; }
       if (t.includes('{W}')) continue;
       const fuer = loc === 'de' && /für (\S+) Wochen?\b/.exec(t);
       if (fuer && fuer[1].toLowerCase() === String(WORD.de[n] || '').toLowerCase()) continue;

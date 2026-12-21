@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings the owner accepted (round 10; tools/colour-art.js source): the redrawn and new library pictures, by library key \"<theme>/<noun>\". Lock them with tools/art-guard.js --set=colour --lock.",
  "set": "colour",
- "count": 611,
+ "count": 646,
  "files": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -1516,6 +1516,13 @@
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/bijou": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/bjork": {
    "kind": "new",
    "vocabKey": null,
@@ -1543,6 +1550,13 @@
    "page": true,
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
+  },
+  "sachunterricht/blames-holk": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/blamussla": {
    "kind": "new",
@@ -1572,6 +1586,20 @@
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/brandman-norden": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/brannbil": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/bratfett-restmuell": {
    "kind": "new",
    "vocabKey": null,
@@ -1579,12 +1607,26 @@
    "row": "German Sachunterricht Klasse 3 page drawings, batch F (Klasse-3 teacher review 2026-12-09)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/brevbarare-norden": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/brotdose": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/brunost": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/buchecker": {
    "kind": "new",
@@ -1705,6 +1747,13 @@
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/ecole": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/eibe": {
    "kind": "new",
    "vocabKey": null,
@@ -1761,6 +1810,13 @@
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/enfargad-troja": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/erdgas": {
    "kind": "new",
    "vocabKey": null,
@@ -1802,6 +1858,20 @@
    "page": true,
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/fee": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/feu-tricolore": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/feuerzeug": {
    "kind": "new",
@@ -1852,6 +1922,13 @@
    "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
    "accepted": "2026-12-17"
   },
+  "sachunterricht/framtand": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/frau-kraeftig": {
    "kind": "new",
    "vocabKey": null,
@@ -1864,6 +1941,13 @@
    "vocabKey": null,
    "page": true,
    "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/frimarke": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
   "sachunterricht/frost-ruta": {
@@ -1907,6 +1991,13 @@
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/gaupe": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/geburtstagstorte": {
    "kind": "new",
@@ -2089,6 +2180,13 @@
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/hjartvaffla": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/hochhaus": {
    "kind": "new",
@@ -2412,6 +2510,13 @@
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/krake": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/kranich": {
    "kind": "new",
    "vocabKey": null,
@@ -2496,6 +2601,13 @@
    "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/lavvo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/lindenblatt": {
    "kind": "new",
    "vocabKey": null,
@@ -2531,12 +2643,26 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/los-tand": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/luciakrona": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
+  },
+  "sachunterricht/luciatag": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/lussekatt": {
    "kind": "new",
@@ -2615,6 +2741,13 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/midsommarstang": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/minarett": {
    "kind": "new",
    "vocabKey": null,
@@ -2664,6 +2797,13 @@
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/nasduk": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/nasenbluten": {
    "kind": "new",
    "vocabKey": null,
@@ -2699,6 +2839,13 @@
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/norsk-flagg": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/nyckelpiga-ovan": {
    "kind": "new",
    "vocabKey": null,
@@ -2712,6 +2859,13 @@
    "page": true,
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/ogre": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/ohrstoepsel-konzert": {
    "kind": "new",
@@ -2732,6 +2886,13 @@
    "vocabKey": null,
    "page": true,
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/pantautomat": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
   "sachunterricht/pessach": {
@@ -2846,6 +3007,13 @@
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/pulka-hjalm": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/pusteblume": {
    "kind": "new",
    "vocabKey": null,
@@ -2958,6 +3126,13 @@
    "row": "art batch D (Klasse 3: Kinderrechte, Gemeinderat, Situationskarten, Steinzeit-Jagd)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/refleks": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/regentonne": {
    "kind": "new",
    "vocabKey": null,
@@ -2993,6 +3168,13 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/roue": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/rullstensas": {
    "kind": "new",
    "vocabKey": null,
@@ -3020,6 +3202,13 @@
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/samisk-flagg": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/schafgarbe": {
    "kind": "new",
@@ -3112,6 +3301,13 @@
    "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
    "accepted": "2026-12-17"
   },
+  "sachunterricht/skargardsfarja": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/skog-genom": {
    "kind": "new",
    "vocabKey": null,
@@ -3124,6 +3320,20 @@
    "vocabKey": null,
    "page": true,
    "row": "Swedish NO grade 3 (NOSO-3): lake and sea species",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/skridskor-hjalm": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/skridskor-hjalm-2": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
   "sachunterricht/smasten": {
@@ -3160,6 +3370,13 @@
    "page": true,
    "row": "G1-955..959 Spaten, Nikolausstiefel, Sonnenblumenkerne, Radio, Kinderzeitschrift, Post (German Sachunterricht Klasse 1, SUB-2)",
    "accepted": "2026-12-16"
+  },
+  "sachunterricht/sorciere": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/spaghetti": {
    "kind": "new",
@@ -3230,6 +3447,13 @@
    "page": true,
    "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
    "accepted": "2026-12-17"
+  },
+  "sachunterricht/stavkirke": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/stiefel-mit-nuessen": {
    "kind": "new",
@@ -3322,6 +3546,13 @@
    "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
    "accepted": "2026-12-17"
   },
+  "sachunterricht/talgoxe-holk": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/tall": {
    "kind": "new",
    "vocabKey": null,
@@ -3385,6 +3616,13 @@
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/torsk-hjell": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/trinkflasche": {
    "kind": "new",
    "vocabKey": null,
@@ -3426,6 +3664,13 @@
    "page": true,
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
+  },
+  "sachunterricht/vikingskip": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/vitsippa": {
    "kind": "new",

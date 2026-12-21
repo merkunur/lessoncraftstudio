@@ -145,7 +145,7 @@ const TEXT = {
     // the grades and levels named come from the books that are live (the pilot: kindergarten and 1st grade, A to C)
     index: ({ top, firstLevel, lastLevel }) => ({
       metaTitle: top > 1 ? `Free Printable Decodable Readers for Kindergarten to ${ordinal(top)} Grade` : 'Free Printable Decodable Readers for Kindergarten and 1st Grade',
-      metaDescription: `Decodable readers by phonics set and picture readers about Levels ${firstLevel || 'A'} to ${lastLevel || 'C'}, as little books that fold from one sheet of paper. Each book has a Read and Talk page.`,
+      metaDescription: `Decodable readers by phonics set and picture readers about Levels ${firstLevel || 'A'} to ${lastLevel || 'C'} to print and fold. Each little book has a Read and Talk page.`,
     }),
   },
   de: {
@@ -176,7 +176,7 @@ const TEXT = {
     // the Lesestufen that are live (A–C until 2026-12-14)
     index: ({ firstLevel, lastLevel }) => ({
       metaTitle: 'Lesehefte Klasse 1 zum Ausdrucken: Erstlesehefte kostenlos',
-      metaDescription: `Erstlesehefte für Klasse 1 zum Ausdrucken: Lesehefte nach der Silbenmethode, Stufe für Stufe, und Bilderlesehefte (Lesestufe ${firstLevel}–${lastLevel}), aus einem Blatt gefaltet.`,
+      metaDescription: `Erstlesehefte für Klasse 1 zum Ausdrucken: Lesehefte nach der Silbenmethode, Stufe für Stufe, und Bilderlesehefte (Lesestufe ${firstLevel}–${lastLevel}), zum Falten.`,
     }),
   },
   // (2026-12-09) Swedish: "småböcker" + "ljudenliga" + "lättlästa texter för barn att skriva ut" (report.sv.md)
@@ -196,27 +196,46 @@ const TEXT = {
     setDescription: (st, sk) => {
       const letters = /^[A-ZÅÄÖ](, | och |$)/.test(sk.skill);
       const what = letters ? (sk.skill.includes(' och ') ? 'de nya bokstäverna ' : 'den nya bokstaven ') + sk.skill : sk.skill;
-      const hearts = st.heart.length ? (st.heart.length === 1 ? ` och hjärtordet ${st.heart[0]}` : ` och hjärteorden ${ochList(st.heart)}`).replace('hjärtordet', 'hjärteordet') : '';
+      const hearts = st.heart.length ? (st.heart.length === 1 ? ` och hjärtordet ${st.heart[0]}` : ` och hjärtorden ${ochList(st.heart)}`) : '';
       const heads = [`Ljudenliga småböcker att skriva ut, steg ${st.n}: ${what}${hearts}.`, `Ljudenliga småböcker att skriva ut, steg ${st.n}: ${what}.`];
       const tails = ['Varje bok viks av ett papper och har frågor till texten. För förskoleklass och åk 1.', 'För förskoleklass och åk 1.'];
       return heads.flatMap((h) => tails.map((t) => `${h} ${t}`)).find((x) => x.length <= 160) || `${heads[1]} ${tails[1]}`;
     },
     noteLine: /^Nytt i den här boken: .*?\.(?=\s|$)/,
-    levelTitle: (level) => fitTitle(`Småböcker med bilder, nivå ${level}`, ['lättlästa böcker att skriva ut', 'att skriva ut', 'åk 1']),
-    levelDescription: (level) => `Småböcker med bilder på nivå ${level} att skriva ut: ${LEVEL_ABOUT_SV[level]}. Lättlästa texter för förskoleklass och åk 1.`,
+    levelTitle: (level) => (PILOT_LEVELS.includes(level)
+      ? fitTitle(`Småböcker med bilder, nivå ${level}`, ['lättlästa böcker att skriva ut', 'att skriva ut', 'åk 1'])
+      : fitTitle(`Lättlästa böcker, nivå ${level}`, [`${arskursSv(level)} | att skriva ut`, arskursSv(level)])),
+    levelDescription: (level) => `Småböcker med bilder på nivå ${level} att skriva ut: ${LEVEL_ABOUT_SV[level]}. Lättlästa texter för ${arskursSv(level)}.`,
     notLetter: /[^a-zåäöé' ]+/g,
     index: {
       metaTitle: 'Småböcker att skriva ut för förskoleklass och åk 1',
-      metaDescription: 'Ljudenliga småböcker steg för steg och småböcker med bilder på nivå A–C. Varje bok skrivs ut på ett papper och viks ihop, med frågor att prata om till varje bok.',
+      metaDescription: 'Ljudenliga småböcker steg för steg och småböcker med bilder från nivå A och uppåt. Skriv ut, vik ihop och läs, med frågor att prata om till varje bok.',
     },
   },
 };
+/** a language whose texts have a file of their own: hub-text/<loc>.js (French, Dutch and Norwegian, 2026-12-21) */
+function textOf(locale) {
+  const own = path.join(__dirname, 'hub-text', `${locale}.js`);
+  return TEXT[locale] || (fs.existsSync(own) ? require(own) : null);
+}
 /** what a Swedish nivå asks of the child, for the meta description */
 const LEVEL_ABOUT_SV = {
   A: 'en kort rad på varje sida, ett meningsmönster som upprepas och en tydlig bild',
   B: 'korta meningar och ett mönster som ändras, ofta på sista sidan',
   C: 'korta berättelser och faktaböcker, några sidor med två meningar',
+  // (2026-12-21) nivå D to I: the figures are those of LEVELS in gate.sv.js
+  D: 'berättelser och faktaböcker med en eller två meningar på varje sida',
+  E: 'berättelser och faktaböcker med högst tolv ord på varje sida',
+  F: 'berättelser och faktaböcker med upp till tre meningar på varje sida',
+  G: 'häften med sju sidor text och upp till tre meningar på varje sida',
+  H: 'häften med sju sidor text och upp till fyra meningar på varje sida',
+  I: 'häften med sju sidor, längre texter och fler ämnesord',
 };
+/** the årskurser of a Swedish nivå, from its LEVELS grades (A to C name none: förskoleklass och åk 1) */
+function arskursSv(level) {
+  const g = (require('./gate.sv.js').LEVELS[level] || {}).grades;
+  return !g ? 'förskoleklass och åk 1' : g[0] === g[1] ? `åk ${g[0]}` : `åk ${g[0]} och ${g[1]}`;
+}
 /** what a German Lesestufe asks of the child, for the meta description */
 const LEVEL_ABOUT_DE = {
   A: 'eine kurze Zeile je Seite, ein wiederholtes Satzmuster, ein klares Bild',
@@ -245,11 +264,14 @@ const spellingsBefore = (scope, n) => new Set(scope.stages.filter((s) => s.n < n
 /** the spellings a set teaches; one the scope teaches twice (s, th) carries a key word for the sound it says here */
 function soundsOf(scope, st, ex = SOUND_EXAMPLE) {
   const before = spellingsBefore(scope, st.n);
+  // a stage without new letters is named by its kind of words: Dutch stap 10 "stop en kast" (2026-12-21)
+  if (!st.gpc.length && st.phrase) return [{ spelling: st.name }];
   return st.gpc.map((g) => {
     const [spelling, sound] = g.split(':');
     const twice = before.has(spelling) || st.gpc.filter((x) => x.split(':')[0] === spelling).length > 1;
     const word = exampleOf(ex, spelling, sound);
-    return twice && word ? { spelling, example: word } : { spelling };
+    // (2026-12-21) a silent letter always carries its key word (French "t (petit)")
+    return (twice || sound === '_') && word ? { spelling, example: word } : { spelling };
   }).concat((st.endings || []).map((e) => ({ spelling: `-${e}` })))
     // (2026-12-13) the prefixes, suffixes and contractions a set teaches, as US teachers write them
     .concat((st.prefixes || []).map((p) => ({ spelling: `${p}-` })), (st.suffixes || []).map((e) => ({ spelling: `-${e}` })))
@@ -283,7 +305,7 @@ function readLive(file, locale) {
 }
 
 function buildHubs({ books, scope, live, locale = 'en', levelData = levelsOf(locale) }) {
-  const T = TEXT[locale];
+  const T = textOf(locale);
   if (!T) throw new Error(`build-hubs: no text for the language ${locale}`);
   const unitOf = (id) => id.replace(/-/g, '');
   const units = new Map();
@@ -360,7 +382,8 @@ function buildHubs({ books, scope, live, locale = 'en', levelData = levelsOf(loc
           for (const w of ws.length > 1 && text.includes(` ${phrase.toLowerCase()} `) ? [phrase] : ws) if (w && !words.includes(w)) words.push(w);
         }
         // the cover picture (a picture that is in the book), for the readers room of the homepage
-        const cover = b.cover && b.cover.theme && b.cover.noun ? { theme: b.cover.theme, noun: b.cover.noun } : null;
+        // (2026-12-21) our own drawings (theme sachunterricht) are not served as files: such a book has no cover for that room
+        const cover = b.cover && b.cover.theme && b.cover.theme !== 'sachunterricht' && b.cover.noun ? { theme: b.cover.theme, noun: b.cover.noun } : null;
         return { id: b.id, title: b.title, pictureWords: words, newWords: b.newWords || [], pages, cover };
       }),
     });
@@ -383,8 +406,10 @@ function buildHubs({ books, scope, live, locale = 'en', levelData = levelsOf(loc
 function main() {
   const args = process.argv.slice(2);
   const liveFile = args.find((a) => !a.startsWith('--'));
-  if (!liveFile) { console.error('usage: node scripts/readers/build-hubs.js <live.jsonl> [--check] [--out=<path>]'); process.exit(2); }
-  const locale = (args.find((a) => a.startsWith('--locale=')) || '--locale=en').slice(9);
+  if (!liveFile) { console.error('usage: node scripts/readers/build-hubs.js <live.jsonl> --locale=<loc> [--check] [--out=<path>]'); process.exit(2); }
+  // the language is always named, and a file never shrinks to nothing (2026-12-21: a run without --locale wrote 0 books over hubs.en.json)
+  const locale = (args.find((a) => a.startsWith('--locale=')) || '').slice(9);
+  if (!locale) { console.error('[build-hubs] name the language: --locale=<loc>'); process.exit(2); }
   const out = (args.find((a) => a.startsWith('--out=')) || '').slice(6) || OUT_OF(locale);
   const books = require(`./books.${locale}.js`);
   const scope = require(`./scope.${locale}.js`);
@@ -392,10 +417,11 @@ function main() {
   const text = `${JSON.stringify(hubs, null, 1)}\n`;
   const nBooks = hubs.sets.concat(hubs.levels).reduce((n, g) => n + g.books.length, 0);
   const pages = hubs.sets.concat(hubs.levels).filter((g) => g.hasPage).map((g) => g.slug);
+  if (!nBooks) { console.error(`[build-hubs] no book of ${locale} is in ${liveFile}: nothing is written`); process.exit(1); }
   if (unused.length) console.warn(`[build-hubs] ${unused.length} live deck(s) belong to no book of books.${locale}.js: ${unused.join(', ')}`);
   if (args.includes('--check')) {
     const now = fs.existsSync(out) ? fs.readFileSync(out, 'utf8') : '';
-    if (now !== text) { console.error(`[build-hubs] ${path.relative(REPO, out)} is not up to date: run node scripts/readers/build-hubs.js ${liveFile}`); process.exit(1); }
+    if (now !== text) { console.error(`[build-hubs] ${path.relative(REPO, out)} is not up to date: run node scripts/readers/build-hubs.js ${liveFile} --locale=${locale}`); process.exit(1); }
     console.log(`[build-hubs] up to date: ${nBooks} books, pages ${pages.join(', ') || '(index only)'}`);
     return;
   }

@@ -3502,12 +3502,18 @@
     "readFirst": {
       "en": "Read each page out loud. Then tap Next.",
       "de": "Lies jede Seite laut vor. Tippe dann auf Weiter.",
-      "sv": "Läs varje sida högt. Tryck sedan på Nästa."
+      "sv": "Läs varje sida högt. Tryck sedan på Nästa.",
+      "nl": "Lees elke bladzijde hardop. Tik daarna op Volgende.",
+      "fr": "Lis chaque page à voix haute. Les lettres grises ne se prononcent pas. Puis touche Suivant.",
+      "no": "Les hver side høyt. Trykk så på Neste."
     },
     "readTheme": {
       "en": "Look at the picture. Then point to each word as you read it. Tap Next.",
       "de": "Benennt zuerst zusammen das Bild. Zeige beim Lesen auf jedes Wort. Tippe dann auf Weiter.",
-      "sv": "Säg först tillsammans vad bilden visar. Peka på varje ord när du läser. Tryck sedan på Nästa."
+      "sv": "Säg först tillsammans vad bilden visar. Peka på varje ord när du läser. Tryck sedan på Nästa.",
+      "nl": "Benoem eerst samen het plaatje. Wijs bij het lezen elk woord aan. Tik daarna op Volgende.",
+      "fr": "Nommez d’abord l’image ensemble. Lis en montrant chaque mot. Puis touche Suivant.",
+      "no": "Si først sammen hva bildet viser. Pek på hvert ord når du leser. Trykk så på Neste."
     }
   }
 }

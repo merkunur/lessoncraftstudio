@@ -92,8 +92,20 @@ const JS_PAGE_TURN = [
   '})();',
 ].join('\n');
 
+/* SILENT LETTERS (2026-12-21, French): a book that names them (`mute`: { word: [positions] }) prints them grey on the screen
+   as on paper. Only such a book gets this CSS and this drawing of a line; every other book keeps its bytes. */
+const CSS_MUTE = '.lcs-book i{font-style:normal;color:#767676}.lcs-book-title i{color:#5F9489}.lcs-book-dots i{color:inherit}';
+const JS_MUTE = 'function line(tag,cls,s){var e=el(tag,cls,""),re=/[^\\s!?.,:;()\\u00AB\\u00BB\\u2026\\u2019-]+/g,m,at=0;while((m=re.exec(s))){var p=K.mute[m[0].toLowerCase()];if(!p)continue;for(var j=0;j<p.length;j++){var k=m.index+p[j];if(k>at)e.appendChild(document.createTextNode(s.slice(at,k)));e.appendChild(el("i",null,s.charAt(k)));at=k+1}}if(at<s.length)e.appendChild(document.createTextNode(s.slice(at)));return e}';
+const muteJs = (js) => {
+  const out = js.replace('function text(lines,max)', () => JS_MUTE + '\nfunction text(lines,max)')
+    .replace('t.appendChild(el("span",null,ls[j]))', () => 't.appendChild(line("span",null,ls[j]))')
+    .replace('book.appendChild(el("p","lcs-book-title",K.title))', () => 'book.appendChild(line("p","lcs-book-title",K.title))');
+  if ((out.match(/line\("(span|p)"/g) || []).length !== 2 || !out.includes('function line(')) throw new Error('page-turn: the drawing of the silent letters lost its place in the script');
+  return out;
+};
+
 /**
- * @param {object} o { locale, ctx: { book: {title, tag, cover, retell, pages: [{lines, pic, scale}]}, ui } }
+ * @param {object} o { locale, ctx: { book: {title, tag, cover, retell, mute?, pages: [{lines, pic, scale}]}, ui } }
  *   pictures are inline images (data: URIs) — the deck page is self-contained.
  * @returns {{ css, stageOpen, stageClose, controls, script }}
  */
@@ -113,11 +125,11 @@ function buildPageTurn(o) {
     if (!(p.scale > 0.3 && p.scale < 2)) throw new Error('page-turn: page ' + (i + 2) + ' has the picture scale ' + p.scale);
   });
   if (typeof K.retell !== 'boolean') throw new Error('page-turn: the book must say whether the celebration asks for a retell');
-  const book = { title: K.title, tag: K.tag, cover: K.cover || null, retell: K.retell, pages: K.pages.map((p) => ({ lines: p.lines, pic: p.pic || null, scale: p.scale })) };
+  const book = { title: K.title, tag: K.tag, cover: K.cover || null, retell: K.retell, pages: K.pages.map((p) => ({ lines: p.lines, pic: p.pic || null, scale: p.scale })), ...(K.mute ? { mute: K.mute } : {}) };
   const bundle = { kind: 'page-turn', locale: o.locale, strings: U, ctx: { book }, items: [], answers: [] };
   const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
   return {
-    css: core.CSS + '\n' + CSS_PAGE_TURN,
+    css: core.CSS + '\n' + CSS_PAGE_TURN + (book.mute ? '\n' + CSS_MUTE : ''),
     stageOpen: '<div class="lcs-stage lcs-book-stage" id="lcs-stage">',
     stageClose: '<div class="lcs-book" id="lcs-book" role="region" aria-roledescription="book" hidden></div></div>',
     controls: [
@@ -136,7 +148,7 @@ function buildPageTurn(o) {
       '  <a class="lcs-btn lcs-btn--ghost" id="lcs-cele-print" href="__PDF_URL__">' + esc(U.print) + '</a>',
       '</div></div>',
     ].join('\n'),
-    script: '<script>window.DECK_BUNDLE=' + JSON.stringify(bundle).replace(/</g, '\\u003c') + ';</script>\n<script>' + JS_PAGE_TURN + '</script>',
+    script: '<script>window.DECK_BUNDLE=' + JSON.stringify(bundle).replace(/</g, '\\u003c') + ';</script>\n<script>' + (book.mute ? muteJs(JS_PAGE_TURN) : JS_PAGE_TURN) + '</script>',
   };
 }
 

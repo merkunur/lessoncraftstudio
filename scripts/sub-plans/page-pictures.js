@@ -17,7 +17,10 @@ const T = path.join(REPO, 'out', 'sub-plans', 'thumbs', 'text');
 const OUT = path.join(__dirname, 'page-pictures.json');
 // the English week days, the German week lessons (Stage F-5) and the Swedish week lessons (2026-12-09): picture words in the language of the pack
 const packs = [];
-for (const loc of ['en', 'de', 'sv']) for (const p of JSON.parse(fs.readFileSync(path.join(REPO, 'frontend', 'content', 'sub-plans', 'packs.' + loc + '.json'), 'utf8')).packs.filter((x) => x.week)) packs.push({ ...p, loc });
+// (every other language with packs comes after them, in the order of its code: fr, nl, no …, 2026-12-21)
+const SUB = path.join(REPO, 'frontend', 'content', 'sub-plans');
+const rest = fs.readdirSync(SUB).map((f) => (f.match(/^packs\.([a-z]{2})\.json$/) || [])[1]).filter((l) => l && !['en', 'de', 'sv'].includes(l)).sort();
+for (const loc of ['en', 'de', 'sv', ...rest]) for (const p of JSON.parse(fs.readFileSync(path.join(SUB, 'packs.' + loc + '.json'), 'utf8')).packs.filter((x) => x.week)) packs.push({ ...p, loc });
 const pages = {};
 let missing = 0;
 for (const p of packs) for (const b of p.blocks) {

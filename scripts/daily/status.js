@@ -32,9 +32,9 @@ function couldHavePage(loc, o, f) {
   try {
     const A = require(path.join(ROOT, 'scripts', 'curriculum-pages', 'assemble.js'));
     const grades = [...new Set(f.nodes.filter((n) => n.f === o.key && n.grade).map((n) => n.grade))];
-    const defs = grades.map((g, i) => ({ id: 'probe-' + i, slug: 'probe-' + i, status: 'pilot', registry: o.reg, framework: o.key, grade: g, subject: o.subject, title: 'x', metaTitle: 'x', metaDescription: 'x', gradeLabel: 'x' }));
+    const defs = grades.map((g, i) => ({ id: 'probe-' + i, slug: 'probe-' + i, status: 'pilot', registry: o.reg, framework: o.key, grade: g, subject: o.subject, ...(o.reg === 'fr' ? { partBy: 'domain' } : /^kerndoelen/.test(o.key) ? { partBy: 'label', names: new Proxy({}, { get: () => 'x' }) } : {}), title: 'x', metaTitle: 'x', metaDescription: 'x', gradeLabel: 'x' }));
     const { file } = A.assemble(loc, { defs });
-    return file.pages.some((p) => (p.mode === 'parts' ? p.counts.taught >= A.MIN_TAUGHT : !A.thin(p.counts.taught, p.counts.taught + p.counts.near + p.counts.open)));
+    return file.pages.some((p) => (p.mode === 'parts' ? !A.thinParts(p.partBy, p.counts) : !A.thin(p.counts.taught, p.counts.taught + p.counts.near + p.counts.open)));
   } catch (e) { return true; }
 }
 

@@ -1,0 +1,704 @@
+{
+ "id": "wave-rdr-nl",
+ "_note": "Leesboekjes (Daily Teaching System, Part 8.4): the Dutch series, written for groep 3 (first 60 books on 2026-12-21: 39 leesboekjes by stap, 21 leesboekjes met plaatjes), the picture books to colour (where every picture has its line-art twin), and the Lees en praat page of every book. Lesson pages: not for search engines. K-628 and K-629 carry a page-turn screen.",
+ "indexable": false,
+ "interactive": true,
+ "seedEpoch": 1,
+ "locales": [
+  "nl"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "K-628",
+  "K-629",
+  "K-630",
+  "K-631"
+ ],
+ "levels": {
+  "K-628": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "een-aap",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ik-kook",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "in-het-net",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nee-poes",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "boem",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "de-koe-en-het-boek",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "daan-is-ziek",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "zoek-de-haas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "de-doos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "op-de-dijk",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "de-sok-van-opa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ijs",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "de-mug",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "het-gat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wie-zit-daar",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "waar-is-de-juf",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "de-duif",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fien-is-vijf",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "de-reus-heeft-jeuk",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "het-ei",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "au",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "stop",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "plons",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "het-kalf",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "het-schaap-en-de-sloot",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wie-zingt-daar",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "een-stuk-kaas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "de-tand",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "de-hoed",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "klik",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "een-haai-in-bad",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mijn-beer",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hoor-je-dat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sneeuw",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "geeuw",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "de-meeuw",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pannenkoeken",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "de-kikker",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "de-winkel",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-629": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "op-de-boerderij",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mijn-speelgoed",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fruit",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "in-mijn-tas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "groot-en-klein",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mijn-ontbijt",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "op-het-water",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "naar-school",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "op-de-markt",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "zon-en-regen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "huisdieren",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "waar-is-beer",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "in-de-sloot",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ik-kan-het-al",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "de-schoen-van-opa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "op-het-strand",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "op-het-ijs",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ik-ben-jarig",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "herfst-in-het-bos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wie-helpt",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "waar-woon-jij",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-630": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "op-de-boerderij",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fruit",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "groot-en-klein",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "op-het-water",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "huisdieren",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "op-het-strand",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "in-mijn-tas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "naar-school",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "op-de-markt",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "waar-is-beer",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "herfst-in-het-bos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wie-helpt",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "waar-woon-jij",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-631": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "een-aap",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ik-kook",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "in-het-net",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nee-poes",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "boem",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "de-koe-en-het-boek",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "daan-is-ziek",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "zoek-de-haas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "de-doos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "op-de-dijk",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "de-sok-van-opa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ijs",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "de-mug",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "het-gat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wie-zit-daar",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "waar-is-de-juf",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "de-duif",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fien-is-vijf",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "de-reus-heeft-jeuk",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "het-ei",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "au",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "stop",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "plons",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "het-kalf",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "het-schaap-en-de-sloot",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wie-zingt-daar",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "een-stuk-kaas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "de-tand",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "de-hoed",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "klik",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "een-haai-in-bad",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mijn-beer",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hoor-je-dat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sneeuw",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "geeuw",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "de-meeuw",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pannenkoeken",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "de-kikker",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "de-winkel",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "op-de-boerderij",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mijn-speelgoed",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fruit",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "in-mijn-tas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "groot-en-klein",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mijn-ontbijt",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "op-het-water",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "naar-school",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "op-de-markt",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "zon-en-regen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "huisdieren",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "waar-is-beer",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "in-de-sloot",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ik-kan-het-al",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "de-schoen-van-opa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "op-het-strand",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "op-het-ijs",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ik-ben-jarig",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "herfst-in-het-bos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wie-helpt",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "waar-woon-jij",
+     "seedVariant": 1
+    }
+   ]
+  }
+ }
+}

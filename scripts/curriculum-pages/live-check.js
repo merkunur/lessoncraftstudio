@@ -74,7 +74,7 @@ const unescape = (s) => s.replace(/&amp;/g, '&').replace(/&#x27;/g, "'").replace
     else { check(/noindex/.test(robots), w + ': a pilot must be noindex'); check(!listed.includes(pp + '<'), w + ': a pilot is in the sitemap'); }
     const text = ((/<main[\s\S]*<\/main>/.exec(r.body) || [''])[0]).replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ');
     // the same rule as gates.js Q5: "a free prize" is the advertising trick a health lesson teaches children to spot
-    const FREE = { en: /\bfree\b(?! prizes?\b)/i, de: /\b(kostenlos|gratis|umsonst)\b/i, sv: /\b(gratis|kostnadsfri\w*)\b/i };
+    const FREE = { en: /\bfree\b(?! prizes?\b)/i, de: /\b(kostenlos|gratis|umsonst)\b/i, sv: /\b(gratis|kostnadsfri\w*)\b/i, fr: /\b(gratuit\w*|gratis)\b/i, nl: /\b(gratis|kosteloos)\b/i, no: /\b(gratis|kostnadsfri\w*|vederlagsfri\w*)\b/i };
     check(text.length > 1500 && !(FREE[loc] && FREE[loc].test(text)), w + ': its content is missing or says free');
     const items = p.groups.flatMap((g) => g.items);
     // a page of codes shows every code; a page of parts (a framework without public codes) has an anchor per part

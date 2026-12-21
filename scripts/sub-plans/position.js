@@ -123,7 +123,15 @@ const SKIP_PAGE = new Set(require('./skip-pages.json').pages.map((x) => x.slug))
 // write jul, påsk (pask), alla hjärtans dag and 4 juli; "4-juli" is also a German slug, and the German packs were
 // chosen without that test, so it holds for Swedish pages only (2026-12-09, the Swedish week lessons)
 // German (2026-12-17, the week lessons rebuilt): «4-juli» is the US Independence Day page, no German class keeps it
-const HOLIDAY_PAGE_OF = { sv: /(?:^|-)(?:jul|julafton|julenarhar|pask|alla-hjartans-dag|4-juli|lucia|midsommar)(?:-|$)/, de: /(?:^|-)4-juli(?:-|$)/ };
+// French, Dutch, Norwegian (2026-12-21): the holiday words of their page slugs. Sinterklaas,
+// Koningsdag, 17. mai and 14 juillet have no picture theme yet; their words stand here so that a page that gets one is left
+// out too
+const HOLIDAY_PAGE_OF = {
+  fr: /(?:^|-)(?:noel|paques|saint-valentin|halloween|action-de-grace|4-juillet|14-juillet|saint-nicolas|epiphanie|galette-des-rois|chandeleur|carnaval|toussaint|fete-des-meres|fete-des-peres|nouvel-an)(?:-|$)/,
+  nl: /(?:^|-)(?:kerst|kerstmis|kerstboom|pasen|paas|paasei|paaseieren|valentijnsdag|valentijn|4-juli|sinterklaas|sint-maarten|koningsdag|moederdag|vaderdag|carnaval|oud-en-nieuw|suikerfeest)(?:-|$)/,
+  no: /(?:^|-)(?:jul|julaften|juletre|paske|paskeegg|valentinsdag|4-juli|17-mai|fastelavn|lucia|sankthans|morsdag|farsdag|nyttar)(?:-|$)/,
+  sv: /(?:^|-)(?:jul|julafton|julenarhar|pask|alla-hjartans-dag|4-juli|lucia|midsommar)(?:-|$)/,
+  de: /(?:^|-)4-juli(?:-|$)/ };
 /** true when a page of this language belongs to a holiday (HOLIDAY_PAGE, and the language's own holiday words) */
 const holidayPage = (loc, slug) => HOLIDAY_PAGE.test(slug) || !!(HOLIDAY_PAGE_OF[loc] && HOLIDAY_PAGE_OF[loc].test(slug));
 /** the parts of a preschool theme day, in the order of the day (2026-12-14) */

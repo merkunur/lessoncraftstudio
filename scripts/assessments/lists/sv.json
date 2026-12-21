@@ -542,5 +542,67 @@
    "G2-704": 1,
    "G1-730": 1
   }
+ },
+ "units": {
+  "sv-f-no-naturen-runt-oss": {
+   "instruction": {
+    "K-745": "Lyssna och ringa in rätt svar. Bocken betyder att meningen stämmer, krysset att den inte stämmer.",
+    "K-202": "Lyssna och ringa in rätt svar. Bocken betyder att meningen stämmer, krysset att den inte stämmer.",
+    "K-204": "Lyssna och ringa in rätt svar. Bocken betyder att meningen stämmer, krysset att den inte stämmer.",
+    "K-201": "Lyssna och ringa in rätt svar. Bocken betyder att meningen stämmer, krysset att den inte stämmer."
+   },
+   "take": {
+    "K-745": 2,
+    "K-202": 2,
+    "K-204": 2,
+    "K-201": 2
+   },
+   "seeds": {
+    "K-745": 3,
+    "K-202": 3,
+    "K-204": 3,
+    "K-201": 3
+   }
+  },
+  "sv-f-no-kroppen-och-vintern": {
+   "instruction": {
+    "K-208": "Lyssna och ringa in rätt svar. Bocken betyder att meningen stämmer, krysset att den inte stämmer.",
+    "K-363": "Lyssna och ringa in rätt svar. Bocken betyder att meningen stämmer, krysset att den inte stämmer.",
+    "K-203": "Lyssna och ringa in rätt svar. Bocken betyder att meningen stämmer, krysset att den inte stämmer.",
+    "K-747": "Lyssna och ringa in rätt svar. Bocken betyder att meningen stämmer, krysset att den inte stämmer."
+   },
+   "take": {
+    "K-208": 2,
+    "K-363": 2,
+    "K-203": 2,
+    "K-747": 2
+   },
+   "seeds": {
+    "K-208": 3,
+    "K-363": 3,
+    "K-203": 3,
+    "K-747": 3
+   }
+  },
+  "sv-f-no-teknik-och-var": {
+   "instruction": {
+    "K-748": "Lyssna och ringa in rätt svar. Bocken betyder att meningen stämmer, krysset att den inte stämmer.",
+    "K-749": "Lyssna och ringa in rätt svar. Bocken betyder att meningen stämmer, krysset att den inte stämmer.",
+    "K-746": "Lyssna och ringa in rätt svar. Bocken betyder att meningen stämmer, krysset att den inte stämmer.",
+    "K-376": "Lyssna och ringa in rätt svar. Bocken betyder att meningen stämmer, krysset att den inte stämmer."
+   },
+   "take": {
+    "K-748": 2,
+    "K-749": 2,
+    "K-746": 2,
+    "K-376": 2
+   },
+   "seeds": {
+    "K-748": 3,
+    "K-749": 3,
+    "K-746": 3,
+    "K-376": 3
+   }
+  }
  }
 }

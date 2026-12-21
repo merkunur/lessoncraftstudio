@@ -6,7 +6,7 @@
  * --text) and written to scripts/sub-plans/page-titles.json, which lists/build-en-weeks.js reads to give such a block
  * its `title` (so the day at a glance and the guest teacher pages name the page the class holds).
  *
- *   node scripts/sub-plans/page-titles.js [--loc=de]   (--loc=de|sv: the pages of the German or Swedish week lessons,
+ *   node scripts/sub-plans/page-titles.js [--loc=de]   (--loc=de|sv|fr|nl|no: the pages of that language's week lessons,
  *                                                     out/sub-plans/weeks-plan-de.json; the other language's titles are kept)
  */
 'use strict';
@@ -30,7 +30,7 @@ for (const b of plan) {
   if (!fs.existsSync(f)) continue;
   const s = strings[b.type];
   const own = s.printTitle || s.title;
-  let printed = fs.readFileSync(f, 'utf8').split(/Name:|Namn:/)[0].replace(/\s+/g, ' ').trim();
+  let printed = fs.readFileSync(f, 'utf8').split(/Name:|Namn:|Prénom:|Prénom :|Naam:|Navn:/)[0].replace(/\s+/g, ' ').trim();
   // a page that prints its directions above the name line: the title is what comes before them (and no task number)
   const dir = (s.instruction || '').replace(/\s+/g, ' ').trim();
   if (dir && printed.includes(dir)) printed = printed.split(dir)[0].trim();

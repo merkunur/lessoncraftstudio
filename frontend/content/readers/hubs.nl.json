@@ -1,0 +1,3043 @@
+{
+ "locale": "nl",
+ "minBooks": 3,
+ "index": {
+  "metaTitle": "Leesboekjes groep 3 om te printen: eerste leesboekjes",
+  "metaDescription": "Eerste leesboekjes voor groep 3 om te printen en te vouwen: per stap met de letters die het kind al kent, en per niveau met plaatjes. Met een praatblad erbij."
+ },
+ "sets": [
+  {
+   "n": 3,
+   "slug": "stap-3",
+   "hasPage": true,
+   "skill": "oo, n, p en t",
+   "sounds": [
+    {
+     "spelling": "oo"
+    },
+    {
+     "spelling": "n"
+    },
+    {
+     "spelling": "p"
+    },
+    {
+     "spelling": "t"
+    }
+   ],
+   "heart": [
+    "het",
+    "ziet"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "aa"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "r"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Leesboekjes groep 3 om te printen, stap 3: oo, n, p en t",
+   "metaDescription": "Leesboekjes om te printen voor groep 3, stap 3: oo, n, p en t. Globaalwoorden: het en ziet. Elk boekje vouw je van één blad papier, met een praatblad erbij.",
+   "books": [
+    {
+     "id": "een-aap",
+     "title": "Een aap?",
+     "line": "Nieuw in stap 3: oo, n, p en t (“aap”, “aan”).",
+     "pages": {
+      "book": "leesboekjes-k628-eenaap",
+      "color": null,
+      "talk": "leesboekjes-k631-eenaap"
+     }
+    },
+    {
+     "id": "ik-kook",
+     "title": "Ik kook",
+     "line": "Nieuw in stap 3: oo, n, p en t (“kook”, “kip”, “nep”).",
+     "pages": {
+      "book": "leesboekjes-k628-ikkook",
+      "color": null,
+      "talk": "leesboekjes-k631-ikkook"
+     }
+    },
+    {
+     "id": "in-het-net",
+     "title": "In het net",
+     "line": "Nieuw in stap 3: oo, n, p en t (“net”, “pet”, “Tim”).",
+     "pages": {
+      "book": "leesboekjes-k628-inhetnet",
+      "color": null,
+      "talk": "leesboekjes-k631-inhetnet"
+     }
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "slug": "stap-4",
+   "hasPage": true,
+   "skill": "ee, b, oe en a",
+   "sounds": [
+    {
+     "spelling": "ee"
+    },
+    {
+     "spelling": "b"
+    },
+    {
+     "spelling": "oe"
+    },
+    {
+     "spelling": "a"
+    }
+   ],
+   "heart": [
+    "zit",
+    "zegt"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "aa"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "r"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "oo"
+      },
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "t"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Leesboekjes groep 3 om te printen, stap 4: ee, b, oe en a",
+   "metaDescription": "Leesboekjes om te printen voor groep 3, stap 4: ee, b, oe en a. Globaalwoorden: zit en zegt. Elk boekje vouw je van één blad papier, met een praatblad erbij.",
+   "books": [
+    {
+     "id": "nee-poes",
+     "title": "Nee, poes!",
+     "line": "Nieuw in stap 4: ee, b, oe en a (“poes”, “eet”, “nee”, “mam”).",
+     "pages": {
+      "book": "leesboekjes-k628-neepoes",
+      "color": null,
+      "talk": "leesboekjes-k631-neepoes"
+     }
+    },
+    {
+     "id": "boem",
+     "title": "Boem!",
+     "line": "Nieuw in stap 4: ee, b, oe en a (“boot”, “boem”, “Bas”, “nat”).",
+     "pages": {
+      "book": "leesboekjes-k628-boem",
+      "color": null,
+      "talk": "leesboekjes-k631-boem"
+     }
+    },
+    {
+     "id": "de-koe-en-het-boek",
+     "title": "De koe en het boek",
+     "line": "Nieuw in stap 4: ee, b, oe en a (“koe”, “boek”, “boer”, “eet”).",
+     "pages": {
+      "book": "leesboekjes-k628-dekoeenhetboek",
+      "color": null,
+      "talk": "leesboekjes-k631-dekoeenhetboek"
+     }
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "slug": "stap-5",
+   "hasPage": true,
+   "skill": "d, z, ie en h",
+   "sounds": [
+    {
+     "spelling": "d"
+    },
+    {
+     "spelling": "z"
+    },
+    {
+     "spelling": "ie"
+    },
+    {
+     "spelling": "h"
+    }
+   ],
+   "heart": [
+    "heb",
+    "ja",
+    "voor"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "aa"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "r"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "oo"
+      },
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "t"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "ee"
+      },
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "oe"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Leesboekjes groep 3 om te printen, stap 5: d, z, ie en h",
+   "metaDescription": "Leesboekjes om te printen voor groep 3, stap 5: d, z, ie en h. Globaalwoorden: heb, ja en voor. Elk boekje vouw je van één blad papier, met een praatblad erbij.",
+   "books": [
+    {
+     "id": "daan-is-ziek",
+     "title": "Daan is ziek",
+     "line": "Nieuw in stap 5: d, z, ie en h (“Daan”, “ziek”, “hier”).",
+     "pages": {
+      "book": "leesboekjes-k628-daanisziek",
+      "color": null,
+      "talk": "leesboekjes-k631-daanisziek"
+     }
+    },
+    {
+     "id": "zoek-de-haas",
+     "title": "Zoek de haas",
+     "line": "Nieuw in stap 5: d, z, ie en h (“zoek”, “haas”, “doos”, “niet”, “hier”).",
+     "pages": {
+      "book": "leesboekjes-k628-zoekdehaas",
+      "color": null,
+      "talk": "leesboekjes-k631-zoekdehaas"
+     }
+    },
+    {
+     "id": "de-doos",
+     "title": "De doos",
+     "line": "Nieuw in stap 5: d, z, ie en h (“doos”, “Daan”, “hier”).",
+     "pages": {
+      "book": "leesboekjes-k628-dedoos",
+      "color": null,
+      "talk": "leesboekjes-k631-dedoos"
+     }
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "slug": "stap-6",
+   "hasPage": true,
+   "skill": "o, l, w en ij",
+   "sounds": [
+    {
+     "spelling": "o"
+    },
+    {
+     "spelling": "l"
+    },
+    {
+     "spelling": "w"
+    },
+    {
+     "spelling": "ij"
+    }
+   ],
+   "heart": [
+    "oma",
+    "opa",
+    "zo"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "aa"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "r"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "oo"
+      },
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "t"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "ee"
+      },
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "oe"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "z"
+      },
+      {
+       "spelling": "ie"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Leesboekjes groep 3 om te printen, stap 6: o, l, w en ij",
+   "metaDescription": "Leesboekjes om te printen voor groep 3, stap 6: o, l, w en ij. Globaalwoorden: oma, opa en zo. Elk boekje vouw je van één blad papier, met een praatblad erbij.",
+   "books": [
+    {
+     "id": "op-de-dijk",
+     "title": "Op de dijk",
+     "line": "Nieuw in stap 6: o, l, w en ij (“op”, “Lot”, “wat”, “dijk”).",
+     "pages": {
+      "book": "leesboekjes-k628-opdedijk",
+      "color": null,
+      "talk": "leesboekjes-k631-opdedijk"
+     }
+    },
+    {
+     "id": "de-sok-van-opa",
+     "title": "De sok van opa",
+     "line": "Nieuw in stap 6: o, l, w en ij (“sok”, “was”, “waar”, “mijn”).",
+     "pages": {
+      "book": "leesboekjes-k628-desokvanopa",
+      "color": null,
+      "talk": "leesboekjes-k631-desokvanopa"
+     }
+    },
+    {
+     "id": "ijs",
+     "title": "IJs!",
+     "line": "Nieuw in stap 6: o, l, w en ij (“ijs”, “Tom”, “wil”, “op”).",
+     "pages": {
+      "book": "leesboekjes-k628-ijs",
+      "color": null,
+      "talk": "leesboekjes-k631-ijs"
+     }
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "slug": "stap-7",
+   "hasPage": true,
+   "skill": "u, j, g en ui",
+   "sounds": [
+    {
+     "spelling": "u"
+    },
+    {
+     "spelling": "j"
+    },
+    {
+     "spelling": "g"
+    },
+    {
+     "spelling": "ui"
+    }
+   ],
+   "heart": [
+    "je",
+    "ze",
+    "we"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "aa"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "r"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "oo"
+      },
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "t"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "ee"
+      },
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "oe"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "z"
+      },
+      {
+       "spelling": "ie"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "ij"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Leesboekjes groep 3 om te printen, stap 7: u, j, g en ui",
+   "metaDescription": "Leesboekjes om te printen voor groep 3, stap 7: u, j, g en ui. Globaalwoorden: je, ze en we. Elk boekje vouw je van één blad papier, met een praatblad erbij.",
+   "books": [
+    {
+     "id": "de-mug",
+     "title": "De mug",
+     "line": "Nieuw in stap 7: u, j, g en ui (“mug”, “rug”, “huis”, “uit”, “weg”).",
+     "pages": {
+      "book": "leesboekjes-k628-demug",
+      "color": null,
+      "talk": "leesboekjes-k631-demug"
+     }
+    },
+    {
+     "id": "het-gat",
+     "title": "Het gat",
+     "line": "Nieuw in stap 7: u, j, g en ui (“gat”, “tuin”, “muis”).",
+     "pages": {
+      "book": "leesboekjes-k628-hetgat",
+      "color": null,
+      "talk": "leesboekjes-k631-hetgat"
+     }
+    },
+    {
+     "id": "wie-zit-daar",
+     "title": "Wie zit daar?",
+     "line": "Nieuw in stap 7: u, j, g en ui (“weg”, “hoog”, “uil”).",
+     "pages": {
+      "book": "leesboekjes-k628-wiezitdaar",
+      "color": null,
+      "talk": "leesboekjes-k631-wiezitdaar"
+     }
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "slug": "stap-8",
+   "hasPage": true,
+   "skill": "uu, f en ou",
+   "sounds": [
+    {
+     "spelling": "uu"
+    },
+    {
+     "spelling": "f"
+    },
+    {
+     "spelling": "ou"
+    }
+   ],
+   "heart": [
+    "nu",
+    "heeft"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "aa"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "r"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "oo"
+      },
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "t"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "ee"
+      },
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "oe"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "z"
+      },
+      {
+       "spelling": "ie"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "ij"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "ui"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Leesboekjes groep 3 om te printen, stap 8: uu, f en ou",
+   "metaDescription": "Leesboekjes om te printen voor groep 3, stap 8: uu, f en ou. Globaalwoorden: nu en heeft. Elk boekje vouw je van één blad papier, met een praatblad erbij.",
+   "books": [
+    {
+     "id": "waar-is-de-juf",
+     "title": "Waar is de juf?",
+     "line": "Nieuw in stap 8: uu, f en ou; in dit boekje lees je de f (“juf”).",
+     "pages": {
+      "book": "leesboekjes-k628-waarisdejuf",
+      "color": null,
+      "talk": "leesboekjes-k631-waarisdejuf"
+     }
+    },
+    {
+     "id": "de-duif",
+     "title": "De duif",
+     "line": "Nieuw in stap 8: uu, f en ou; in dit boekje lees je uu en f (“Luuk”, “muur”, “duif”).",
+     "pages": {
+      "book": "leesboekjes-k628-deduif",
+      "color": null,
+      "talk": "leesboekjes-k631-deduif"
+     }
+    },
+    {
+     "id": "fien-is-vijf",
+     "title": "Fien is vijf",
+     "line": "Nieuw in stap 8: uu, f en ou; in dit boekje lees je de f (“Fien”, “vijf”).",
+     "pages": {
+      "book": "leesboekjes-k628-fienisvijf",
+      "color": null,
+      "talk": "leesboekjes-k631-fienisvijf"
+     }
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "slug": "stap-9",
+   "hasPage": true,
+   "skill": "eu, ei en au",
+   "sounds": [
+    {
+     "spelling": "eu"
+    },
+    {
+     "spelling": "ei"
+    },
+    {
+     "spelling": "au"
+    }
+   ],
+   "heart": [
+    "door",
+    "goed"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "aa"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "r"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "oo"
+      },
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "t"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "ee"
+      },
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "oe"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "z"
+      },
+      {
+       "spelling": "ie"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "ij"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "ui"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "uu"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "ou"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Leesboekjes groep 3 om te printen, stap 9: eu, ei en au",
+   "metaDescription": "Leesboekjes om te printen voor groep 3, stap 9: eu, ei en au. Globaalwoorden: door en goed. Elk boekje vouw je van één blad papier, met een praatblad erbij.",
+   "books": [
+    {
+     "id": "de-reus-heeft-jeuk",
+     "title": "De reus heeft jeuk",
+     "line": "Nieuw in stap 9: eu, ei en au; in dit boekje lees je eu (“reus”, “jeuk”).",
+     "pages": {
+      "book": "leesboekjes-k628-dereusheeftjeuk",
+      "color": null,
+      "talk": "leesboekjes-k631-dereusheeftjeuk"
+     }
+    },
+    {
+     "id": "het-ei",
+     "title": "Het ei",
+     "line": "Nieuw in stap 9: eu, ei en au; in dit boekje lees je ei en au (“ei”, “geit”, “Paul”).",
+     "pages": {
+      "book": "leesboekjes-k628-hetei",
+      "color": null,
+      "talk": "leesboekjes-k631-hetei"
+     }
+    },
+    {
+     "id": "au",
+     "title": "Au!",
+     "line": "Nieuw in stap 9: eu, ei en au; in dit boekje lees je au en eu (“au”, “Teun”).",
+     "pages": {
+      "book": "leesboekjes-k628-au",
+      "color": null,
+      "talk": "leesboekjes-k631-au"
+     }
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "slug": "stap-10",
+   "hasPage": true,
+   "skill": "woorden als stop en kast",
+   "sounds": [
+    {
+     "spelling": "stop en kast"
+    }
+   ],
+   "heart": [
+    "weer",
+    "me"
+   ],
+   "blends": true,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "aa"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "r"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "oo"
+      },
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "t"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "ee"
+      },
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "oe"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "z"
+      },
+      {
+       "spelling": "ie"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "ij"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "ui"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "uu"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "ou"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "eu"
+      },
+      {
+       "spelling": "ei"
+      },
+      {
+       "spelling": "au"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Leesboekjes groep 3, stap 10: woorden als stop en kast",
+   "metaDescription": "Leesboekjes om te printen voor groep 3, stap 10: woorden als stop en kast. Globaalwoorden: weer en me. Elk boekje vouw je van één blad papier.",
+   "books": [
+    {
+     "id": "stop",
+     "title": "Stop!",
+     "line": "Nieuw in stap 10: twee medeklinkers naast elkaar (“stop”, “fiets”, “snel”, “slak”, “staat”, “stil”).",
+     "pages": {
+      "book": "leesboekjes-k628-stop",
+      "color": null,
+      "talk": "leesboekjes-k631-stop"
+     }
+    },
+    {
+     "id": "plons",
+     "title": "Plons!",
+     "line": "Nieuw in stap 10: twee medeklinkers naast elkaar (“plons”, “plas”, “stoep”, “drup”).",
+     "pages": {
+      "book": "leesboekjes-k628-plons",
+      "color": null,
+      "talk": "leesboekjes-k631-plons"
+     }
+    },
+    {
+     "id": "het-kalf",
+     "title": "Het kalf",
+     "line": "Nieuw in stap 10: twee medeklinkers naast elkaar (“kalf”, “klein”, “staat”, “valt”, “loopt”).",
+     "pages": {
+      "book": "leesboekjes-k628-hetkalf",
+      "color": null,
+      "talk": "leesboekjes-k631-hetkalf"
+     }
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "slug": "stap-11",
+   "hasPage": true,
+   "skill": "sch, ng en nk",
+   "sounds": [
+    {
+     "spelling": "sch"
+    },
+    {
+     "spelling": "ng"
+    },
+    {
+     "spelling": "nk"
+    }
+   ],
+   "heart": [
+    "hond",
+    "kind"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "aa"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "r"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "oo"
+      },
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "t"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "ee"
+      },
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "oe"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "z"
+      },
+      {
+       "spelling": "ie"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "ij"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "ui"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "uu"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "ou"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "eu"
+      },
+      {
+       "spelling": "ei"
+      },
+      {
+       "spelling": "au"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "stop en kast"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Leesboekjes groep 3 om te printen, stap 11: sch, ng en nk",
+   "metaDescription": "Leesboekjes om te printen voor groep 3, stap 11: sch, ng en nk. Globaalwoorden: hond en kind. Elk boekje vouw je van één blad papier, met een praatblad erbij.",
+   "books": [
+    {
+     "id": "het-schaap-en-de-sloot",
+     "title": "Het schaap en de sloot",
+     "line": "Nieuw in stap 11: sch, ng en nk; in dit boekje lees je sch en ng (“schaap”, “bang”, “springt”).",
+     "pages": {
+      "book": "leesboekjes-k628-hetschaapendesloot",
+      "color": null,
+      "talk": "leesboekjes-k631-hetschaapendesloot"
+     }
+    },
+    {
+     "id": "wie-zingt-daar",
+     "title": "Wie zingt daar?",
+     "line": "Nieuw in stap 11: sch, ng en nk; in dit boekje lees je sch en ng (“schaap”, “schuur”, “zingt”).",
+     "pages": {
+      "book": "leesboekjes-k628-wiezingtdaar",
+      "color": null,
+      "talk": "leesboekjes-k631-wiezingtdaar"
+     }
+    },
+    {
+     "id": "een-stuk-kaas",
+     "title": "Een stuk kaas",
+     "line": "Nieuw in stap 11: sch, ng en nk; in dit boekje lees je nk (“dank”) en drie medeklinkers naast elkaar (“markt”).",
+     "pages": {
+      "book": "leesboekjes-k628-eenstukkaas",
+      "color": null,
+      "talk": "leesboekjes-k631-eenstukkaas"
+     }
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "slug": "stap-12",
+   "hasPage": true,
+   "skill": "ch, -d en -b",
+   "sounds": [
+    {
+     "spelling": "ch"
+    },
+    {
+     "spelling": "d",
+     "example": "hond"
+    },
+    {
+     "spelling": "dt"
+    },
+    {
+     "spelling": "b",
+     "example": "heb"
+    }
+   ],
+   "heart": [
+    "meer"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "aa"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "r"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "oo"
+      },
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "t"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "ee"
+      },
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "oe"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "z"
+      },
+      {
+       "spelling": "ie"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "ij"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "ui"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "uu"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "ou"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "eu"
+      },
+      {
+       "spelling": "ei"
+      },
+      {
+       "spelling": "au"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "stop en kast"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "sch"
+      },
+      {
+       "spelling": "ng"
+      },
+      {
+       "spelling": "nk"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Leesboekjes groep 3 om te printen, stap 12: ch, -d en -b",
+   "metaDescription": "Leesboekjes om te printen voor groep 3, stap 12: ch, -d en -b. Globaalwoord: meer. Elk boekje vouw je van één blad en heeft een praatblad voor na het lezen.",
+   "books": [
+    {
+     "id": "de-tand",
+     "title": "De tand",
+     "line": "Nieuw in stap 12: ch en de d en b aan het eind; in dit boekje lees je de d (“tand”, “brood”).",
+     "pages": {
+      "book": "leesboekjes-k628-detand",
+      "color": null,
+      "talk": "leesboekjes-k631-detand"
+     }
+    },
+    {
+     "id": "de-hoed",
+     "title": "De hoed",
+     "line": "Nieuw in stap 12: ch en de d en b aan het eind; in dit boekje lees je de d (“hoed”, “hond”, “wind”).",
+     "pages": {
+      "book": "leesboekjes-k628-dehoed",
+      "color": null,
+      "talk": "leesboekjes-k631-dehoed"
+     }
+    },
+    {
+     "id": "klik",
+     "title": "Klik!",
+     "line": "Nieuw in stap 12: ch en de d en b aan het eind (“nacht”, “bed”).",
+     "pages": {
+      "book": "leesboekjes-k628-klik",
+      "color": null,
+      "talk": "leesboekjes-k631-klik"
+     }
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "slug": "stap-13",
+   "hasPage": true,
+   "skill": "aai, ooi, oei, eer, oor en eur",
+   "sounds": [
+    {
+     "spelling": "aai"
+    },
+    {
+     "spelling": "ooi"
+    },
+    {
+     "spelling": "oei"
+    },
+    {
+     "spelling": "eer"
+    },
+    {
+     "spelling": "oor"
+    },
+    {
+     "spelling": "eur"
+    }
+   ],
+   "heart": [
+    "onder"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "aa"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "r"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "oo"
+      },
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "t"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "ee"
+      },
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "oe"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "z"
+      },
+      {
+       "spelling": "ie"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "ij"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "ui"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "uu"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "ou"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "eu"
+      },
+      {
+       "spelling": "ei"
+      },
+      {
+       "spelling": "au"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "stop en kast"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "sch"
+      },
+      {
+       "spelling": "ng"
+      },
+      {
+       "spelling": "nk"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "ch"
+      },
+      {
+       "spelling": "d",
+       "example": "hond"
+      },
+      {
+       "spelling": "dt"
+      },
+      {
+       "spelling": "b",
+       "example": "heb"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Leesboekjes groep 3, stap 13: aai, ooi, oei, eer, oor en eur",
+   "metaDescription": "Leesboekjes om te printen voor groep 3, stap 13: aai, ooi, oei, eer, oor en eur. Globaalwoord: onder. Elk boekje vouw je van één blad papier.",
+   "books": [
+    {
+     "id": "een-haai-in-bad",
+     "title": "Een haai in bad",
+     "line": "Nieuw in stap 13: aai, ooi, oei, eer, oor en eur (“haai”, “draait”, “foei”, “hoor”).",
+     "pages": {
+      "book": "leesboekjes-k628-eenhaaiinbad",
+      "color": null,
+      "talk": "leesboekjes-k631-eenhaaiinbad"
+     }
+    },
+    {
+     "id": "mijn-beer",
+     "title": "Mijn beer",
+     "line": "Nieuw in stap 13: aai, ooi, oei, eer, oor en eur (“beer”, “weer”, “oor”, “mooi”).",
+     "pages": {
+      "book": "leesboekjes-k628-mijnbeer",
+      "color": null,
+      "talk": "leesboekjes-k631-mijnbeer"
+     }
+    },
+    {
+     "id": "hoor-je-dat",
+     "title": "Hoor je dat?",
+     "line": "Nieuw in stap 13: aai, ooi, oei, eer, oor en eur (“hoor”, “deur”, “waait”, “weer”).",
+     "pages": {
+      "book": "leesboekjes-k628-hoorjedat",
+      "color": null,
+      "talk": "leesboekjes-k631-hoorjedat"
+     }
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "slug": "stap-14",
+   "hasPage": true,
+   "skill": "eeuw, ieuw, uw, auw en ouw",
+   "sounds": [
+    {
+     "spelling": "eeuw"
+    },
+    {
+     "spelling": "ieuw"
+    },
+    {
+     "spelling": "uw"
+    },
+    {
+     "spelling": "auw"
+    },
+    {
+     "spelling": "ouw"
+    }
+   ],
+   "heart": [
+    "over"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "aa"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "r"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "oo"
+      },
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "t"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "ee"
+      },
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "oe"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "z"
+      },
+      {
+       "spelling": "ie"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "ij"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "ui"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "uu"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "ou"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "eu"
+      },
+      {
+       "spelling": "ei"
+      },
+      {
+       "spelling": "au"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "stop en kast"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "sch"
+      },
+      {
+       "spelling": "ng"
+      },
+      {
+       "spelling": "nk"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "ch"
+      },
+      {
+       "spelling": "d",
+       "example": "hond"
+      },
+      {
+       "spelling": "dt"
+      },
+      {
+       "spelling": "b",
+       "example": "heb"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "aai"
+      },
+      {
+       "spelling": "ooi"
+      },
+      {
+       "spelling": "oei"
+      },
+      {
+       "spelling": "eer"
+      },
+      {
+       "spelling": "oor"
+      },
+      {
+       "spelling": "eur"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Leesboekjes groep 3, stap 14: eeuw, ieuw, uw, auw en ouw",
+   "metaDescription": "Leesboekjes om te printen voor groep 3, stap 14: eeuw, ieuw, uw, auw en ouw. Globaalwoord: over. Elk boekje vouw je van één blad papier.",
+   "books": [
+    {
+     "id": "sneeuw",
+     "title": "Sneeuw!",
+     "line": "Nieuw in stap 14: eeuw, ieuw, uw, auw en ouw (“sneeuw”, “sneeuwt”, “touw”).",
+     "pages": {
+      "book": "leesboekjes-k628-sneeuw",
+      "color": null,
+      "talk": "leesboekjes-k631-sneeuw"
+     }
+    },
+    {
+     "id": "geeuw",
+     "title": "Geeuw!",
+     "line": "Nieuw in stap 14: eeuw, ieuw, uw, auw en ouw (“leeuw”, “geeuw”, “geeuwt”, “pauw”).",
+     "pages": {
+      "book": "leesboekjes-k628-geeuw",
+      "color": null,
+      "talk": "leesboekjes-k631-geeuw"
+     }
+    },
+    {
+     "id": "de-meeuw",
+     "title": "De meeuw",
+     "line": "Nieuw in stap 14: eeuw, ieuw, uw, auw en ouw (“meeuw”, “sluw”).",
+     "pages": {
+      "book": "leesboekjes-k628-demeeuw",
+      "color": null,
+      "talk": "leesboekjes-k631-demeeuw"
+     }
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "slug": "stap-15",
+   "hasPage": true,
+   "skill": "woorden als bakker en moeder",
+   "sounds": [
+    {
+     "spelling": "e",
+     "example": "moeder"
+    },
+    {
+     "spelling": "bb"
+    },
+    {
+     "spelling": "dd"
+    },
+    {
+     "spelling": "ff"
+    },
+    {
+     "spelling": "gg"
+    },
+    {
+     "spelling": "kk"
+    },
+    {
+     "spelling": "ll"
+    },
+    {
+     "spelling": "mm"
+    },
+    {
+     "spelling": "nn"
+    },
+    {
+     "spelling": "pp"
+    },
+    {
+     "spelling": "rr"
+    },
+    {
+     "spelling": "ss"
+    },
+    {
+     "spelling": "tt"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "aa"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "r"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "oo"
+      },
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "t"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "ee"
+      },
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "oe"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "z"
+      },
+      {
+       "spelling": "ie"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "ij"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "ui"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "uu"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "ou"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "eu"
+      },
+      {
+       "spelling": "ei"
+      },
+      {
+       "spelling": "au"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "stop en kast"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "sch"
+      },
+      {
+       "spelling": "ng"
+      },
+      {
+       "spelling": "nk"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "ch"
+      },
+      {
+       "spelling": "d",
+       "example": "hond"
+      },
+      {
+       "spelling": "dt"
+      },
+      {
+       "spelling": "b",
+       "example": "heb"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "aai"
+      },
+      {
+       "spelling": "ooi"
+      },
+      {
+       "spelling": "oei"
+      },
+      {
+       "spelling": "eer"
+      },
+      {
+       "spelling": "oor"
+      },
+      {
+       "spelling": "eur"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "sounds": [
+      {
+       "spelling": "eeuw"
+      },
+      {
+       "spelling": "ieuw"
+      },
+      {
+       "spelling": "uw"
+      },
+      {
+       "spelling": "auw"
+      },
+      {
+       "spelling": "ouw"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Leesboekjes groep 3, stap 15: woorden als bakker en moeder",
+   "metaDescription": "Leesboekjes om te printen voor groep 3, stap 15: woorden als bakker en moeder. Elk boekje vouw je van één blad en heeft een praatblad voor na het lezen.",
+   "books": [
+    {
+     "id": "pannenkoeken",
+     "title": "Pannenkoeken",
+     "line": "Nieuw in stap 15: woorden met twee lettergrepen (“moeder”, “vandaag”, “lachen”).",
+     "pages": {
+      "book": "leesboekjes-k628-pannenkoeken",
+      "color": null,
+      "talk": "leesboekjes-k631-pannenkoeken"
+     }
+    },
+    {
+     "id": "de-kikker",
+     "title": "De kikker",
+     "line": "Nieuw in stap 15: woorden met twee lettergrepen (“kikker”, “emmer”).",
+     "pages": {
+      "book": "leesboekjes-k628-dekikker",
+      "color": null,
+      "talk": "leesboekjes-k631-dekikker"
+     }
+    },
+    {
+     "id": "de-winkel",
+     "title": "De winkel",
+     "line": "Nieuw in stap 15: woorden met twee lettergrepen (“winkel”, “appel”, “appels”).",
+     "pages": {
+      "book": "leesboekjes-k628-dewinkel",
+      "color": null,
+      "talk": "leesboekjes-k631-dewinkel"
+     }
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "level": "A",
+   "slug": "niveau-a",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Leesboekjes met plaatjes groep 3 om te printen, niveau A",
+   "metaDescription": "Leesboekjes met plaatjes om te printen, niveau A: één korte zin per bladzijde, een vast zinspatroon en een duidelijk plaatje. Voor groep 3.",
+   "books": [
+    {
+     "id": "op-de-boerderij",
+     "title": "Op de boerderij",
+     "pictureWords": [
+      "koe",
+      "schaap",
+      "varken"
+     ],
+     "newWords": [
+      "boerderij"
+     ],
+     "pages": {
+      "book": "leesboekjes-k629-opdeboerderij",
+      "color": "leesboekjes-k630-opdeboerderij",
+      "talk": "leesboekjes-k631-opdeboerderij"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "cow"
+     }
+    },
+    {
+     "id": "mijn-speelgoed",
+     "title": "Mijn speelgoed",
+     "pictureWords": [
+      "bal",
+      "auto",
+      "step"
+     ],
+     "newWords": [
+      "speelgoed"
+     ],
+     "pages": {
+      "book": "leesboekjes-k629-mijnspeelgoed",
+      "color": null,
+      "talk": "leesboekjes-k631-mijnspeelgoed"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "ball"
+     }
+    },
+    {
+     "id": "fruit",
+     "title": "Fruit",
+     "pictureWords": [
+      "appel",
+      "peer",
+      "banaan"
+     ],
+     "newWords": [
+      "fruit"
+     ],
+     "pages": {
+      "book": "leesboekjes-k629-fruit",
+      "color": "leesboekjes-k630-fruit",
+      "talk": "leesboekjes-k631-fruit"
+     },
+     "cover": {
+      "theme": "fruits",
+      "noun": "apple"
+     }
+    },
+    {
+     "id": "in-mijn-tas",
+     "title": "In mijn tas",
+     "pictureWords": [
+      "boek",
+      "potlood",
+      "schaar"
+     ],
+     "newWords": [
+      "tas"
+     ],
+     "pages": {
+      "book": "leesboekjes-k629-inmijntas",
+      "color": "leesboekjes-k630-inmijntas",
+      "talk": "leesboekjes-k631-inmijntas"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "backpack"
+     }
+    },
+    {
+     "id": "groot-en-klein",
+     "title": "Groot en klein",
+     "pictureWords": [
+      "olifant",
+      "muis",
+      "walvis"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-grootenklein",
+      "color": "leesboekjes-k630-grootenklein",
+      "talk": "leesboekjes-k631-grootenklein"
+     },
+     "cover": {
+      "theme": "zoo animals",
+      "noun": "elephant"
+     }
+    },
+    {
+     "id": "mijn-ontbijt",
+     "title": "Mijn ontbijt",
+     "pictureWords": [
+      "brood",
+      "kaas",
+      "melk"
+     ],
+     "newWords": [
+      "ontbijt"
+     ],
+     "pages": {
+      "book": "leesboekjes-k629-mijnontbijt",
+      "color": null,
+      "talk": "leesboekjes-k631-mijnontbijt"
+     },
+     "cover": {
+      "theme": "At the Supermarket",
+      "noun": "bread"
+     }
+    },
+    {
+     "id": "op-het-water",
+     "title": "Op het water",
+     "pictureWords": [
+      "boot",
+      "eend",
+      "zwaan"
+     ],
+     "newWords": [
+      "water"
+     ],
+     "pages": {
+      "book": "leesboekjes-k629-ophetwater",
+      "color": "leesboekjes-k630-ophetwater",
+      "talk": "leesboekjes-k631-ophetwater"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "sailboat"
+     }
+    }
+   ]
+  },
+  {
+   "level": "B",
+   "slug": "niveau-b",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Leesboekjes met plaatjes groep 3 om te printen, niveau B",
+   "metaDescription": "Leesboekjes met plaatjes om te printen, niveau B: korte zinnen en een patroon dat verandert, vaak op de laatste bladzijde. Voor groep 3.",
+   "books": [
+    {
+     "id": "naar-school",
+     "title": "Naar school",
+     "pictureWords": [
+      "fiets",
+      "step",
+      "bus"
+     ],
+     "newWords": [
+      "school"
+     ],
+     "pages": {
+      "book": "leesboekjes-k629-naarschool",
+      "color": "leesboekjes-k630-naarschool",
+      "talk": "leesboekjes-k631-naarschool"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "bicycle"
+     }
+    },
+    {
+     "id": "op-de-markt",
+     "title": "Op de markt",
+     "pictureWords": [
+      "kaas",
+      "vis",
+      "tulp"
+     ],
+     "newWords": [
+      "markt"
+     ],
+     "pages": {
+      "book": "leesboekjes-k629-opdemarkt",
+      "color": "leesboekjes-k630-opdemarkt",
+      "talk": "leesboekjes-k631-opdemarkt"
+     },
+     "cover": {
+      "theme": "spring",
+      "noun": "tulip"
+     }
+    },
+    {
+     "id": "zon-en-regen",
+     "title": "Zon en regen",
+     "pictureWords": [
+      "zon",
+      "regen",
+      "regenboog"
+     ],
+     "newWords": [
+      "regen"
+     ],
+     "pages": {
+      "book": "leesboekjes-k629-zonenregen",
+      "color": null,
+      "talk": "leesboekjes-k631-zonenregen"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "rainbow"
+     }
+    },
+    {
+     "id": "huisdieren",
+     "title": "Huisdieren",
+     "pictureWords": [
+      "cavia",
+      "papegaai",
+      "schildpad"
+     ],
+     "newWords": [
+      "huisdieren"
+     ],
+     "pages": {
+      "book": "leesboekjes-k629-huisdieren",
+      "color": "leesboekjes-k630-huisdieren",
+      "talk": "leesboekjes-k631-huisdieren"
+     },
+     "cover": {
+      "theme": "pets",
+      "noun": "guinea_pig"
+     }
+    },
+    {
+     "id": "waar-is-beer",
+     "title": "Waar is Beer?",
+     "pictureWords": [
+      "stoel",
+      "kast",
+      "bed"
+     ],
+     "newWords": [
+      "beer"
+     ],
+     "pages": {
+      "book": "leesboekjes-k629-waarisbeer",
+      "color": "leesboekjes-k630-waarisbeer",
+      "talk": "leesboekjes-k631-waarisbeer"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "teddy_bear"
+     }
+    },
+    {
+     "id": "in-de-sloot",
+     "title": "In de sloot",
+     "pictureWords": [
+      "kikker",
+      "eend",
+      "bal"
+     ],
+     "newWords": [
+      "sloot"
+     ],
+     "pages": {
+      "book": "leesboekjes-k629-indesloot",
+      "color": null,
+      "talk": "leesboekjes-k631-indesloot"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "frog"
+     }
+    },
+    {
+     "id": "ik-kan-het-al",
+     "title": "Ik kan het al",
+     "pictureWords": [
+      "vogel",
+      "vis",
+      "lezen"
+     ],
+     "newWords": [
+      "vliegen",
+      "zwemmen"
+     ],
+     "pages": {
+      "book": "leesboekjes-k629-ikkanhetal",
+      "color": null,
+      "talk": "leesboekjes-k631-ikkanhetal"
+     },
+     "cover": {
+      "theme": "activities",
+      "noun": "reading"
+     }
+    }
+   ]
+  },
+  {
+   "level": "C",
+   "slug": "niveau-c",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Leesboekjes met plaatjes groep 3 om te printen, niveau C",
+   "metaDescription": "Leesboekjes met plaatjes om te printen, niveau C: kleine verhalen en weetjesboekjes, soms twee zinnen op een bladzijde. Voor groep 3.",
+   "books": [
+    {
+     "id": "de-schoen-van-opa",
+     "title": "De schoen van opa",
+     "pictureWords": [
+      "schoen",
+      "wortel",
+      "cadeau"
+     ],
+     "newWords": [
+      "paard"
+     ],
+     "pages": {
+      "book": "leesboekjes-k629-deschoenvanopa",
+      "color": null,
+      "talk": "leesboekjes-k631-deschoenvanopa"
+     },
+     "cover": {
+      "theme": "clothing",
+      "noun": "shoe"
+     }
+    },
+    {
+     "id": "op-het-strand",
+     "title": "Op het strand",
+     "pictureWords": [
+      "zandkasteel",
+      "schelp",
+      "krab"
+     ],
+     "newWords": [
+      "strand"
+     ],
+     "pages": {
+      "book": "leesboekjes-k629-ophetstrand",
+      "color": "leesboekjes-k630-ophetstrand",
+      "talk": "leesboekjes-k631-ophetstrand"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "sandcastle"
+     }
+    },
+    {
+     "id": "op-het-ijs",
+     "title": "Op het ijs",
+     "pictureWords": [
+      "muts",
+      "schaats",
+      "chocolademelk"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-ophetijs",
+      "color": null,
+      "talk": "leesboekjes-k631-ophetijs"
+     },
+     "cover": {
+      "theme": "winter",
+      "noun": "skating"
+     }
+    },
+    {
+     "id": "ik-ben-jarig",
+     "title": "Ik ben jarig",
+     "pictureWords": [
+      "ballon",
+      "taart",
+      "cadeau"
+     ],
+     "newWords": [
+      "jarig"
+     ],
+     "pages": {
+      "book": "leesboekjes-k629-ikbenjarig",
+      "color": null,
+      "talk": "leesboekjes-k631-ikbenjarig"
+     },
+     "cover": {
+      "theme": "bakery",
+      "noun": "cake"
+     }
+    },
+    {
+     "id": "herfst-in-het-bos",
+     "title": "Herfst in het bos",
+     "pictureWords": [
+      "blad",
+      "eekhoorn",
+      "egel"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-herfstinhetbos",
+      "color": "leesboekjes-k630-herfstinhetbos",
+      "talk": "leesboekjes-k631-herfstinhetbos"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "hedgehog"
+     }
+    },
+    {
+     "id": "wie-helpt",
+     "title": "Wie helpt?",
+     "pictureWords": [
+      "dokter",
+      "brandweer",
+      "fiets"
+     ],
+     "newWords": [
+      "brand"
+     ],
+     "pages": {
+      "book": "leesboekjes-k629-wiehelpt",
+      "color": "leesboekjes-k630-wiehelpt",
+      "talk": "leesboekjes-k631-wiehelpt"
+     },
+     "cover": {
+      "theme": "occupations",
+      "noun": "firefighter"
+     }
+    },
+    {
+     "id": "waar-woon-jij",
+     "title": "Waar woon jij?",
+     "pictureWords": [
+      "konijn",
+      "slak",
+      "spin"
+     ],
+     "newWords": [
+      "web"
+     ],
+     "pages": {
+      "book": "leesboekjes-k629-waarwoonjij",
+      "color": "leesboekjes-k630-waarwoonjij",
+      "talk": "leesboekjes-k631-waarwoonjij"
+     },
+     "cover": {
+      "theme": "insects and bugs",
+      "noun": "snail"
+     }
+    }
+   ]
+  }
+ ]
+}

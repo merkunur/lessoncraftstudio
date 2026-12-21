@@ -95,7 +95,7 @@ export default async function ReadersHub({ locale, hubs, ui }: { locale: string;
         ) : null}
 
         <div className="rd-panels">
-          <FoldSteps ui={ui} id="fold" />
+          <FoldSteps ui={ui} id="fold" hubs={hubs} />
           <HowToUse ui={ui} show="both" />
         </div>
       </div>

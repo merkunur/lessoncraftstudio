@@ -5060,5 +5060,21 @@
   "G2-518": {
     "title": "Verhaalsommen met lengtes en het strookmodel",
     "instruction": "Lees elke verhaalsom. Schrijf in het strookmodel de twee lengtes die je weet en een vraagteken voor de lengte die je zoekt. De grootste lengte komt in de bovenste strook. Schrijf een som. Schrijf daarna het antwoord op."
+  },
+  "K-628": {
+    "title": "{U}",
+    "instruction": "Vouw eerst de bovenste helft naar achteren, dan de linkerhelft. Zo krijg je een klein boekje. Lees elke bladzijde. Teken daarna wat er staat."
+  },
+  "K-629": {
+    "title": "{U}",
+    "instruction": "Vouw eerst de bovenste helft naar achteren, dan de linkerhelft. Zo krijg je een klein boekje. Benoem samen de plaatjes. Lees dan en wijs elk woord aan."
+  },
+  "K-630": {
+    "title": "{U}",
+    "instruction": "Vouw eerst de bovenste helft naar achteren, dan de linkerhelft. Zo krijg je een klein boekje. Benoem samen de plaatjes. Lees en kleur elke bladzijde."
+  },
+  "K-631": {
+    "title": "{U}: Lees en praat",
+    "instruction": "Lees het boekje nog een keer. Praat er daarna over met een volwassene."
   }
 }

@@ -1,0 +1,664 @@
+{
+ "id": "wave-rdr-fr",
+ "_note": "Petits livres (Daily Teaching System, Part 8): the French series. The first 60 (2026-12-21): 39 petits livres déchiffrables, 21 petits livres illustrés, their versions to colour (where every picture has its line-art twin), and the « lire et en parler » page of every book. Lesson pages: not for search engines. The decodable and the picture books carry a page-turn screen; the decodable books print their silent letters grey.",
+ "indexable": false,
+ "interactive": true,
+ "seedEpoch": 1,
+ "locales": [
+  "fr"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "K-628",
+  "K-629",
+  "K-630",
+  "K-631"
+ ],
+ "levels": {
+  "K-628": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "la-rame",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sami-mime",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-sofa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-mouche",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-velo-sale",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-chou",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vive-la-soupe",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nour-et-la-lune",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-piano",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ou-dort-le-chat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-pluie",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-moto-de-noe",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-mouton-et-le-lion",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-ballon-de-nina",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bonjour-maman",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-sac-de-clara",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "cocorico",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-cabane",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "l-escargot-et-la-salade",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-crepe",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-trompette-d-adele",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "l-etoile-bleue",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-roi-a-froid",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "trois-poissons",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-valise-de-zoe",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-fusee-de-louise",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-lezard",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-lapin-de-robin",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-train-de-martin",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "les-copains",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-bateau-de-paul",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-gateau",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-dent-de-lila",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "une-maison-pour-l-hiver",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-chaussure",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-haricot",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-geant-de-neige",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-glace-d-alice",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "cinq-bougies",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-629": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "mon-cartable",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-la-ferme",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-la-plage",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "j-ai-froid",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pour-la-soupe",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "au-square",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mon-petit-dejeuner",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "qui-vole",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-route",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "les-petits-de-la-ferme",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-musique",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "dans-la-foret",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "apres-la-pluie",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "triste-ou-content",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ils-travaillent-la-nuit",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-la-piscine",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "dans-l-espace",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "qui-a-trois-cornes",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mon-potager",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-miel",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "quand-tu-dors",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-630": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "mon-cartable",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-la-ferme",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-la-plage",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-musique",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "qui-a-trois-cornes",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-631": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "la-rame",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sami-mime",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-sofa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-mouche",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-velo-sale",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-chou",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vive-la-soupe",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nour-et-la-lune",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-piano",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ou-dort-le-chat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-pluie",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-moto-de-noe",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-mouton-et-le-lion",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-ballon-de-nina",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bonjour-maman",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-sac-de-clara",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "cocorico",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-cabane",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "l-escargot-et-la-salade",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-crepe",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-trompette-d-adele",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "l-etoile-bleue",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-roi-a-froid",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "trois-poissons",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-valise-de-zoe",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-fusee-de-louise",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-lezard",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-lapin-de-robin",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-train-de-martin",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "les-copains",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-bateau-de-paul",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-gateau",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-dent-de-lila",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "une-maison-pour-l-hiver",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-chaussure",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-haricot",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-geant-de-neige",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-glace-d-alice",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "cinq-bougies",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mon-cartable",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-la-ferme",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-la-plage",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "j-ai-froid",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pour-la-soupe",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "au-square",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mon-petit-dejeuner",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "qui-vole",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-route",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "les-petits-de-la-ferme",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-musique",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "dans-la-foret",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "apres-la-pluie",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "triste-ou-content",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ils-travaillent-la-nuit",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-la-piscine",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "dans-l-espace",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "qui-a-trois-cornes",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mon-potager",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "le-miel",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "quand-tu-dors",
+     "seedVariant": 1
+    }
+   ]
+  }
+ }
+}

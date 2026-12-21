@@ -3,7 +3,7 @@
  * content/readers/hubs.<loc>.json; the prose is content/readers/ui.<loc>.json. Server components, no state. */
 import { CANONICAL_HOST, canonicalUrl } from '@/lib/seo/url';
 import { getHreflangCode } from '@/lib/seo/hreflang';
-import { ReaderBook, ReaderSet, ReaderUi, fillReader, readerDeckHref, readerThumb } from '@/lib/readers';
+import { ReaderBook, ReaderHubs, ReaderSet, ReaderUi, fillReader, readerDeckHref, readerThumb } from '@/lib/readers';
 import AssignToClass from '@/components/class-results/AssignToClass';
 
 const andJoin = (xs: string[]) => xs.join(', ');
@@ -62,7 +62,7 @@ export function SetSounds({ set, ui }: { set: ReaderSet; ui: ReaderUi }) {
   );
 }
 
-export function FoldSteps({ ui, id }: { ui: ReaderUi; id?: string }) {
+export function FoldSteps({ ui, id, hubs }: { ui: ReaderUi; id?: string; hubs: ReaderHubs }) {
   return (
     <section className="rd-panel" id={id} aria-labelledby={`${id || 'fold'}-title`}>
       <h2 id={`${id || 'fold'}-title`} className="rd-h2">{ui.foldTitle}</h2>
@@ -71,8 +71,8 @@ export function FoldSteps({ ui, id }: { ui: ReaderUi; id?: string }) {
         <li>{ui.fold2}</li>
         <li>{ui.fold3}</li>
       </ol>
-      {/* a book of two sheets (a booklet, from Level G): one line on keeping the sheets together; empty where a language has none yet */}
-      {ui.foldBooklet ? <p className="rd-print-note">{ui.foldBooklet}</p> : null}
+      {/* a book of two sheets (a booklet, from Level G): one line on keeping the sheets together; shown once the language has such a book */}
+      {ui.foldBooklet && hubs.levels.some((l) => l.level >= 'G' && l.books.length > 0) ? <p className="rd-print-note">{ui.foldBooklet}</p> : null}
     </section>
   );
 }

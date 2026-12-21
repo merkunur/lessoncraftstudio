@@ -114,7 +114,7 @@ async function renderInstance(o) {
       // the pictures travel inline (the deck page is self-contained): the library drawing, at most 520 px, as WebP
       const sharp = require('sharp');
       const inline = async (uri) => (uri ? 'data:image/webp;base64,' + (await sharp(require('url').fileURLToPath(uri)).resize(520, 520, { fit: 'inside', withoutEnlargement: true }).webp({ quality: 86, alphaQuality: 100 }).toBuffer()).toString('base64') : null);
-      const bookData = { title: got.title, tag: got.tag, cover: await inline(got.cover), retell: got.series === 'first', pages: [] };
+      const bookData = { title: got.title, tag: got.tag, cover: await inline(got.cover), retell: got.series === 'first', pages: [], ...(got.mute ? { mute: got.mute } : {}) };
       for (const p of got.pages) bookData.pages.push({ lines: p.lines, pic: await inline(p.pic), scale: p.scale || 1 });
       const screenPng = base + '.screen.png';
       await page.screenshot({ path: screenPng, clip: await page.evaluate(() => window.__lcsClip) });

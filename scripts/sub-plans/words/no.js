@@ -1,0 +1,32 @@
+'use strict';
+/**
+ * Norwegian (bokmål): the lists of the picture-word rule (scripts/sub-plans/picture-words.js, 2026-12-21). A script of a
+ * week lesson names only things its page shows. A Norwegian noun of the picture library found in a script is allowed
+ * without the page when it is one of these:
+ *   direction  a library word that is also a word of the directions (what to draw, where to write, people, actions)
+ *   generic    a thing of the classroom or the body, with the reason
+ *   examples   point id → word → reason: the example words of a point's rule, said or written on the board
+ *   drawn      worksheet type → the things the type draws itself (not library pictures), read from its pages
+ * The Norwegian team fills `examples` and `drawn` while it writes the scripts. Never widen `direction` to silence a
+ * finding about a picture.
+ */
+const generic = (list) => Object.fromEntries(list.map((w) => [w, 'the classroom or the body']));
+module.exports = {
+  letter: '[a-zæøåéèêòôó]',
+  letters: 'a-zæøåéèêòôó',
+  generic: generic(['tavle', 'tavla', 'tavlen', 'papir', 'papiret', 'ark', 'arket', 'blyant', 'blyanter', 'blyanten', 'fargeblyant', 'fargeblyanter', 'penn', 'penner', 'tusj', 'tusjer', 'fargestift', 'fargestifter', 'viskelær',
+    'bok', 'bøker', 'boka', 'skrivebok', 'stol', 'stoler', 'pult', 'pulter', 'pulten', 'bord', 'dør', 'dører', 'vindu', 'vinduer', 'klokke', 'klokka', 'klokken', 'kalender', 'linjal', 'linjaler', 'saks', 'sakser', 'lim',
+    'bokhylle', 'hånd', 'hender', 'finger', 'fingre', 'tommel', 'munn', 'leppe', 'lepper', 'tann', 'tenner', 'tunge', 'øye', 'øyne', 'øre', 'ører', 'hake', 'arm', 'armer', 'kne', 'knær', 'hode', 'kropp', 'fot', 'føtter']),
+  direction: new Set(['sirkel', 'sirkler', 'ring', 'ringer', 'kvadrat', 'kvadrater', 'rektangel', 'rektangler', 'trekant', 'trekanter', 'rombe', 'bokstav', 'bokstaver', 'rute', 'ruter', 'boks', 'bokser', 'eske', 'esker', 'kort',
+    'nøkkel', 'kryss', 'puslespill', 'familie', 'familier', 'linje', 'linjer', 'prikk', 'prikker', 'side', 'sider', 'bilde', 'bilder', 'ord', 'tall', 'vekt', 'vekter', 'trapp', 'tre', 'trær', 'flagg', 'hylle', 'kompass', 'kube',
+    'kuber', 'terning', 'terninger', 'hjerte', 'hjerter', 'speil', 'hus', 'sklie', 'oransje', 'vann', 'plante', 'planter', 'blad', 'blader', 'gutt', 'jente', 'baby', 'bror', 'søster', 'mamma', 'pappa', 'mor', 'far', 'bestemor',
+    'bestefar', 'tante', 'onkel', 'fetter', 'barn', 'lærer', 'klasse', 'skole', 'ansikt', 'gave', 'lys', 'mat', 'bein', 'hår', 'is', 'tårn', 'stjerne', 'stjerner', 'stein', 'steiner', 'vei', 'veier', 'pil', 'piler', 'skilt',
+    'tog', 'mål', 'rad', 'rader', 'spill', 'mynt', 'mynter', 'seddel', 'sedler', 'ball', 'sylinder', 'kule', 'kuler', 'pyramide', 'kjegle', 'snor', 'maskin', 'hjørne', 'hjørner', 'halvdel', 'viser', 'visere', 'termometer',
+    'søyle', 'søyler', 'trinn', 'kjede', 'krone', 'kroner', 'perle', 'perler', 'kant', 'kanter', 'mars', 'får', 'merke', 'rett', 'går', 'hopp',
+    // library entries that are Norwegian verbs or colours of the directions
+    'lese', 'skrive', 'tegne', 'male', 'gå', 'hoppe', 'løpe', 'stå', 'sitte', 'spise', 'leke', 'synge', 'telle', 'sove', 'drikke', 'rød', 'blå', 'grønn', 'gul', 'svart', 'hvit', 'rosa', 'lilla', 'brun', 'grå']),
+  // words of every script that are spelled like a library picture; only this form is let through, never the rest of the entry
+  homographs: new Set(['skje', 'timer', 'pass', 'rør', 'lime', 'koster', 'husker', 'huske', 'elev', 'elever']),
+  examples: {},
+  drawn: {},
+};

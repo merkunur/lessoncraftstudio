@@ -458,5 +458,10 @@
   "picture-tracing": {
     "full": "Repasser des dessins entiers affine la motricité fine, la tenue du crayon et la coordination œil-main, et prépare le geste d'écriture.",
     "short": "Motricité fine et préparation au geste d'écriture"
+  },
+  "readers": {
+    "full": "Un petit livre qu’un enfant peut lire tout seul donne le goût de lire. Dans un livre déchiffrable, chaque mot se lit avec les lettres déjà apprises, ou c’est un mot-outil. Avec un livre illustré, on nomme d’abord les images et on lit ensemble les mots nouveaux.",
+    "short": "Un petit livre à plier, à lire et à emporter.",
+    "levelSetShort": "Un petit livre à plier, à lire et à emporter."
   }
 }

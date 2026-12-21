@@ -5055,5 +5055,21 @@
   "G2-518": {
     "title": "Regnefortellinger med lengder",
     "instruction": "Les hver regnefortelling. Skriv i blokkmodellen de to lengdene du vet, og et spørsmålstegn for lengden du skal finne. Den største lengden skal stå i den øverste blokken. Skriv et regnestykke. Skriv så svaret."
+  },
+  "K-628": {
+    "title": "{U}",
+    "instruction": "Brett den øverste halvdelen bakover, så den venstre. Da får du en liten bok. Les hver side. Tegn så det som står der."
+  },
+  "K-629": {
+    "title": "{U}",
+    "instruction": "Brett den øverste halvdelen bakover, så den venstre. Da får du en liten bok. Si sammen hva bildene viser. Les så, og pek under hvert ord."
+  },
+  "K-630": {
+    "title": "{U}",
+    "instruction": "Brett den øverste halvdelen bakover, så den venstre. Da får du en liten bok. Si sammen hva bildene viser. Les så hver side og fargelegg bildene."
+  },
+  "K-631": {
+    "title": "{U}: Les og snakk",
+    "instruction": "Les boka en gang til. Snakk så om den med en voksen."
   }
 }

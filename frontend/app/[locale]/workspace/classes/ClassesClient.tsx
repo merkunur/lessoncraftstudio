@@ -14,7 +14,7 @@ import { mountClasses } from '@/lib/class-results/teacher-app';
  */
 const ORIGIN = 'https://www.lessoncraftstudio.com'; // the class link a teacher copies is always the www address
 
-export default function ClassesClient({ locale, strings, plan, pricingPublic }: { locale: string; strings: Record<string, string>; plan: string; pricingPublic: boolean }) {
+export default function ClassesClient({ locale, strings, plan, pricingPublic, hasChecks }: { locale: string; strings: Record<string, string>; plan: string; pricingPublic: boolean; hasChecks: boolean }) {
   const { user, loading } = useAuth();
   const ref = useRef<HTMLDivElement>(null);
   const signedIn = !!user;
@@ -32,13 +32,13 @@ export default function ClassesClient({ locale, strings, plan, pricingPublic }: 
       pricingUrl: pricingPublic ? `/${locale}/pricing` : null,
       signInUrl: `/${locale}/auth/signin`,
       worksheetsUrl: `/${locale}/worksheets`,
-      // the checks (Part 7) are published in these languages (= lib/assessments.ts PLACEMENT_LOCALES; not imported: it loads content)
-      checksUrl: ['en', 'de', 'sv'].includes(locale) ? `/${locale}/assessments` : undefined,
+      // the checks (Part 7), where the language has some (lib/assessments.ts hasLiveChecks, asked on the server: it loads content)
+      checksUrl: hasChecks ? `/${locale}/assessments` : undefined,
       qrUrl: (link: string) => '/api/qr?u=' + encodeURIComponent(link),
       learnUrl: `/${locale}/class-links`,
     });
     return () => app.destroy();
-  }, [loading, signedIn, usable, locale, strings, plan, pricingPublic]);
+  }, [loading, signedIn, usable, locale, strings, plan, pricingPublic, hasChecks]);
 
   return <div ref={ref} />;
 }

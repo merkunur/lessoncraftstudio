@@ -1,0 +1,183 @@
+/**
+ * The engine of the WEEK LESSONS of a language whose sub packs are lessons (Daily Teaching System, Part 5.4 in the lesson
+ * form): one 45-minute lesson of review for every week 1..N of each year plan of frontend/content/units/units.<loc>.json.
+ * Made on 2026-12-21 from lists/build-sv-weeks.js (its head explains how a lesson is chosen, week by week); French, Dutch
+ * and Norwegian share it. With the Swedish names and pools it gives the Swedish lessons block for block.
+ *
+ * Everything a language decides stands in two files of its own:
+ *   <loc>-lessons.js      the names, the order of the groups, the types left out, the lessons of the three times of year
+ *   <loc>-weeks-pools.js  the worksheet types each phase may take
+ * and it is started by build-<loc>-weeks.js [--plan] [--fresh] [--reuse=<n>].
+ *
+ * A NEW group (a school year or a subject) goes at the END of ORDER: the lessons before it keep their pages.
+ */
+'use strict';
+const fs = require('fs');
+const path = require('path');
+const REPO = path.join(__dirname, '..', '..', '..');
+const { pagesOf } = require('../../units/catalog.js');
+const { planWeeks, refused, holidayPage, SKIP_PAGE } = require('../position.js');
+const PLAN_ONLY = process.argv.includes('--plan');
+const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
+
+/** cfg: scripts/sub-plans/lists/<loc>-lessons.js */
+module.exports = function buildWeeks(cfg) {
+const loc = cfg.locale;
+const OUT = path.join(REPO, 'frontend', 'content', 'sub-plans', 'defs', loc + '.json');
+const { SUBJECTS, GRADES, SLOTS, ORDER, EXCLUDED } = cfg;
+const POOLS = require('./' + loc + '-weeks-pools.js');
+
+function parsePool(grade, subject) {
+  const out = [];
+  for (const [kind, text] of Object.entries(POOLS[grade][subject])) {
+    for (const raw of text.split(';').map((x) => x.trim()).filter(Boolean)) {
+      const [point, type, ...rest] = raw.split(/\s+/);
+      const e = { kind, point, type, order: out.length };
+      for (const r of rest) { if (r === 'once') e.once = true; else if (/^to\d+$/.test(r)) e.to = Number(r.slice(2)); else if (/^from\d+$/.test(r)) e.from = Number(r.slice(4)); else throw new Error(grade + ' ' + subject + ' ' + raw + ': unknown "' + r + '"'); }
+      out.push(e);
+    }
+  }
+  return out;
+}
+
+const C = path.join(REPO, 'frontend', 'content');
+const points = new Map(readJson(path.join(C, 'teaching-graph', 'points.json')).points.map((p) => [p.id, p]));
+const strings = readJson(path.join(REPO, 'scripts', 'worksheet-gen', 'i18n', 'strings.' + loc + '.json'));
+const unitsFile = readJson(path.join(C, 'units', 'units.' + loc + '.json'));
+const weeksOf = planWeeks(unitsFile);
+const pages = pagesOf(loc);
+const PAGE_TITLES = readJson(path.join(__dirname, '..', 'page-titles.json')).titles;
+const FAMILY = readJson(path.join(__dirname, '..', 'type-families.json')).types;
+const keysOf = (f) => [f.family, f.topic].filter(Boolean);
+const familyClash = (type, today) => { const a = FAMILY[type]; if (!a) return 'no family known for ' + type; for (const t of today) { const b = FAMILY[t]; if (!b || !keysOf(a).some((k) => keysOf(b).includes(k))) continue; if (a.family === 'reading-comprehension' && b.family === a.family && [a.kind, b.kind].sort().join() === 'info,story') continue; return true; } return false; };
+const CAP_CLOSING = 3, CAP_LOWER_G3 = 2;
+const KEEP = !process.argv.includes('--fresh');
+const file = readJson(OUT);
+const before = new Map(file.packs.filter((p) => p.position === 'week').map((p) => [p.id, p]));
+const problems = [];
+const planOf = (grade, subject) => unitsFile.plans.find((p) => p.id === 'plan-' + grade.toLowerCase() + '-' + subject);
+
+/** the assembler's way of handing out pages (scripts/sub-plans/assemble.js): core (or hard), then hard, then easy */
+// and the pages one school year's lessons of one subject do not hand out (skip-pages-lessons.json, as assemble.js)
+const SKIP_IN = (() => { const f = path.join(__dirname, '..', 'skip-pages-lessons.json'); const out = {}; if (!fs.existsSync(f)) return out; for (const [scope, list] of Object.entries(readJson(f)[loc] || {})) out[scope] = new Set(list.map((x) => x.slug)); return out; })();
+let SCOPE = '';
+const free = (used) => (y) => !used.has(y.slug) && !holidayPage(loc, y.slug) && !SKIP_PAGE.has(y.slug) && !(SKIP_IN[SCOPE] && SKIP_IN[SCOPE].has(y.slug));
+function takePages(used, type, level) {
+  const pg = pages.get(type);
+  const pick = (r) => { const x = pg[r].find(free(used)); if (x) used.add(x.slug); return x ? x.slug : null; };
+  const up = level === 'hard';
+  const core = pick(up ? 'hard' : 'core');
+  if (!core) return null;
+  return { core, hard: up ? null : pick('hard'), easy: pick(up ? 'core' : 'easy') };
+}
+const hasPage = (used, type) => { const pg = pages.get(type); return !!pg && pg.core.some(free(used)); };
+
+const out = [], plan = [], report = {};
+const TYPES_TAKEN = new Set(), POINTS_TAKEN = new Set(), REUSE = Number((process.argv.find((a) => a.startsWith('--reuse=')) || '=40').split('=')[1]);
+const YEAR = new Map();
+const yearOf = (grade) => { if (!YEAR.has(grade)) YEAR.set(grade, { used: new Set(), kindTypeUses: new Map() }); return YEAR.get(grade); };
+for (const [what, grade, subject] of ORDER) {
+  if (!planOf(grade, subject)) { console.log('note  ' + what + ' ' + grade + ' ' + subject + ': no plan in units.' + loc + '.json yet, skipped'); continue; }
+  const { used, kindTypeUses } = yearOf(grade);
+  SCOPE = grade + ' ' + subject;
+  const S = SUBJECTS[subject], G = GRADES[grade];
+  if (what === 'fixed') {
+    for (const d of file.packs.filter((x) => x.position !== 'week' && String(x.grade) === grade && x.subject === subject)) {
+      for (const b of d.blocks) {
+        const pg = takePages(used, b.type, b.level);
+        if (!pg) { problems.push(d.id + ' ' + b.key + ': no page of ' + b.type + ' is left'); continue; }
+        kindTypeUses.set(b.key + ' ' + b.type, (kindTypeUses.get(b.key + ' ' + b.type) || 0) + 1);
+        TYPES_TAKEN.add(b.type); POINTS_TAKEN.add(b.point);
+        plan.push({ grade, subject, id: d.id, position: d.position, key: b.key, minutes: b.minutes, point: b.point, type: b.type, ...pg });
+      }
+      out.push(d);
+    }
+    continue;
+  }
+  const N = planOf(grade, subject).weeks;
+  // a group nobody has filled yet is left out and named, so a team can work school year by school year (its pages come from the
+  // same store as the other subjects of that school year: fill the groups in the order of ORDER)
+  if (!POOLS[grade] || !POOLS[grade][subject]) { console.log('note  ' + grade + ' ' + subject + ': the plan exists and has no pool in lists/' + loc + '-weeks-pools.js, skipped'); continue; }
+  const pool = parsePool(grade, subject);
+  const had = problems.length;
+  const R = (report[grade + ' ' + subject] = { days: 0, points: new Set(), types: new Set(), ranOut: new Set(), fresh: 0 });
+  for (const e of pool) {
+    const p = points.get(e.point);
+    if (!p) { problems.push(grade + ' ' + subject + ' pool: no teaching point ' + e.point); continue; }
+    if (!p.types.includes(e.type)) problems.push(grade + ' ' + subject + ' pool: ' + e.type + ' is no type of ' + e.point);
+    if (EXCLUDED[e.type]) problems.push(grade + ' ' + subject + ' pool: ' + e.type + ' is on the list of types left out (' + EXCLUDED[e.type] + ')');
+    if (!pages.get(e.type) || !strings[e.type]) problems.push(grade + ' ' + subject + ' pool: ' + e.type + ' has no published page or no strings');
+    else if (/\{[A-Za-z_]+\}/.test(strings[e.type].printTitle || strings[e.type].title)) problems.push(grade + ' ' + subject + ' pool: the title of ' + e.type + ' carries a placeholder');
+    if (!FAMILY[e.type]) problems.push(grade + ' ' + subject + ' pool: no family known for ' + e.type + ' (scripts/sub-plans/type-families.js)');
+  }
+  if (problems.length > had) continue;
+  const firstWeek = new Map();
+  for (const e of pool) if (!firstWeek.has(e.point)) { let f = null; for (let w = 1; w <= N; w++) if (!refused(points.get(e.point), grade, 'week', weeksOf, w)) { f = w; break; } firstWeek.set(e.point, f); }
+  const lastUse = new Map(), entryUses = new Map();
+  let prev = new Set();
+  for (let w = 1; w <= N; w++) {
+    const today = new Set(), todayTypes = [], todayKinds = new Set(), blocks = [];
+    const id = S.id + G.id + '-' + cfg.weekSlug + '-' + w;
+    // a re-run keeps the type each slot had in the lessons already reviewed wherever that type is still allowed
+    const was = (before.get(id) || { blocks: [] }).blocks;
+    for (const [kinds, main, minutes] of SLOTS[subject]) {
+      const keep = KEEP ? (was[blocks.length] || {}).type : null;
+      const allowedKinds = kinds.split('|');
+      let best = null;
+      for (const e of pool) {
+        if (!allowedKinds.includes(e.kind) || todayKinds.has(e.kind)) continue;
+        const f = firstWeek.get(e.point);
+        if (f == null || w < f || (e.from && w < e.from) || (e.to && w > e.to)) continue;
+        if (today.has(e.point) || prev.has(e.point)) continue;
+        if (e.once && entryUses.get(e)) continue;
+        const ktu = kindTypeUses.get(e.kind + ' ' + e.type) || 0;
+        if (e.kind === 'closing' && ktu >= CAP_CLOSING) continue;
+        if (grade === '3' && !e.type.startsWith('G3-') && ktu >= CAP_LOWER_G3) continue;
+        const clash = familyClash(e.type, todayTypes);
+        if (typeof clash === 'string') { problems.push(grade + ' pool: ' + clash); continue; }
+        if (clash) continue;
+        if (!hasPage(used, e.type)) { R.ranOut.add(e.type); continue; }
+        const gap = lastUse.has(e.point) ? w - lastUse.get(e.point) : 99;
+        const taughtIn = (weeksOf.get(e.point) || {}).grade || points.get(e.point).grade;
+        const fresh = w - f <= 3 && taughtIn === grade && f > 1;
+        // a type that already has its script comes before a new one: fewer scripts, each read from its pages
+        const score = (main ? (fresh ? 200 : 0) : (fresh ? 8 : 0)) + Math.min(gap, 14) * 3 + (lastUse.has(e.point) ? 0 : 6) + ((TYPES_TAKEN.has(e.type) ? REUSE : 0) + (POINTS_TAKEN.has(e.point) ? REUSE : 0)) * (main ? 1 : 2) - e.order * 0.01 + (keep && keep === e.type ? 10000 : 0);
+        if (!best || score > best.score) best = { e, score, fresh };
+      }
+      if (!best) {
+        const why = pool.filter((e) => allowedKinds.includes(e.kind)).map((e) => e.type + (today.has(e.point) ? ' (point today)' : prev.has(e.point) ? ' (point last week)' : firstWeek.get(e.point) == null || w < firstWeek.get(e.point) ? ' (not taught yet)' : (e.from && w < e.from) || (e.to && w > e.to) ? ' (from/to)' : todayKinds.has(e.kind) ? ' (kind today)' : familyClash(e.type, todayTypes) === true ? ' (family today)' : !hasPage(used, e.type) ? ' (no page left)' : ' (cap or once)'));
+        problems.push(grade + ' ' + subject + ' week ' + w + ': no point is left for the phase ' + kinds + ': ' + why.join(', '));
+        continue;
+      }
+      const e = best.e;
+      if (main && best.fresh) R.fresh++;
+      const pg = takePages(used, e.type);
+      today.add(e.point); todayTypes.push(e.type); todayKinds.add(e.kind); lastUse.set(e.point, w); entryUses.set(e, (entryUses.get(e) || 0) + 1);
+      kindTypeUses.set(e.kind + ' ' + e.type, (kindTypeUses.get(e.kind + ' ' + e.type) || 0) + 1);
+      const printed = PAGE_TITLES[pg.core];
+      blocks.push({ key: e.kind, minutes, point: e.point, type: e.type, ...(printed ? { title: printed } : {}) });
+      plan.push({ grade, subject, id, week: w, key: e.kind, minutes, point: e.point, type: e.type, ...pg });
+      R.points.add(e.point); R.types.add(e.type); TYPES_TAKEN.add(e.type); POINTS_TAKEN.add(e.point);
+    }
+    prev = today;
+    R.days++;
+    out.push({
+      id, slug: cfg.slug(S, G) + '-' + cfg.weekSlug + '-' + w, status: (before.get(id) || {}).status || 'live', grade, position: 'week', week: w, form: 'lesson', subject,
+      ...cfg.week(S, G, w, blocks.length),
+      blocks,
+    });
+  }
+}
+for (const p of out) if (p.position === 'week') { if (p.metaTitle.length > 60) problems.push(p.id + ': metaTitle has ' + p.metaTitle.length + ' characters'); if (p.metaDescription.length < 120 || p.metaDescription.length > 160) problems.push(p.id + ': the meta description has ' + p.metaDescription.length + ' characters'); }
+const lost = file.packs.filter((p) => !out.includes(p) && p.position !== 'week');
+for (const p of lost) problems.push(p.id + ': a lesson of defs/' + loc + '.json that ORDER does not place');
+if (problems.length) { for (const p of problems) console.log('FAIL  ' + p); console.log(problems.length + ' problem(s); nothing written'); process.exit(1); }
+if (!out.length) { console.log(loc + ': no lessons yet (fill lists/' + loc + '-lessons.js and lists/' + loc + '-weeks-pools.js); nothing written'); return; }
+
+for (const [k, R] of Object.entries(report)) console.log(GRADES[k[0]].word + k.slice(1) + ': ' + R.days + ' lessons, ' + R.points.size + ' points, ' + R.types.size + ' worksheet types, main page taught in the last four weeks in ' + R.fresh + (R.ranOut.size ? '; ran out of pages: ' + [...R.ranOut].sort().join(', ') : ''));
+fs.mkdirSync(path.join(REPO, 'out', 'sub-plans'), { recursive: true });
+fs.writeFileSync(path.join(REPO, 'out', 'sub-plans', 'weeks-plan-' + loc + '.json'), JSON.stringify(plan, null, 1) + '\n');
+if (PLAN_ONLY) { console.log('plan only: out/sub-plans/weeks-plan-' + loc + '.json (' + plan.length + ' blocks); nothing written'); process.exit(0); }
+fs.writeFileSync(OUT, JSON.stringify({ $comment: file.$comment, packs: out }, null, 1) + '\n');
+console.log(loc + ': ' + out.filter((p) => p.position !== 'week').length + ' lessons of the times of year, ' + out.filter((p) => p.position === 'week').length + ' week lessons → ' + path.relative(REPO, OUT));
+};

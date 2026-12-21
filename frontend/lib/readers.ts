@@ -16,8 +16,8 @@
 import { deckAssets } from '@/lib/seo/landing-content';
 import type { TeachNav } from '@/lib/category-nav-data';
 
-/** the languages that have reader hubs */
-export const READER_HUB_LOCALES = ['en', 'de', 'sv'] as const;
+/** the languages that can have reader hubs: a page, a link or a sitemap line exists only with hubs.<loc>.json */
+export const READER_HUB_LOCALES = ['en', 'de', 'sv', 'fr', 'nl', 'no'] as const;
 
 export interface ReaderPages { book: string; color: string | null; talk: string | null }
 export interface ReaderBook {
@@ -149,8 +149,11 @@ export const readerThumb = (locale: string, slug: string) => deckAssets(locale, 
 /** "m, s, a, t, p" or "e, s as in is": the spellings of a set as the pages name them */
 export const soundsText = (sounds: ReaderSound[], ui: ReaderUi) => sounds.map((s) => (s.example ? fillReader(ui.soundExample, { spelling: s.spelling, word: s.example }) : s.spelling)).join(', ');
 /** "Grade 1", "Grades 1 and 2", "Kindergarten and Grade 1", "Kindergarten to Grade 2" (0 = kindergarten) */
-export const gradeLabel = ([a, b]: number[], ui: ReaderUi) =>
-  a === 0 ? (b === 1 ? ui.gradesK1 : fillReader(ui.gradesKTo, { b })) : a === b ? fillReader(ui.gradeOne, { a }) : fillReader(ui.gradesTwo, { a, b });
+export const gradeLabel = ([a, b]: number[], ui: ReaderUi) => {
+  // a country that does not count its grades 1, 2, 3 names them: gradeName1 "CP" (French), "3" (Dutch groep 3)
+  const name = (g: number) => ui[`gradeName${g}`] ?? g;
+  return a === 0 ? (b === 1 ? ui.gradesK1 : fillReader(ui.gradesKTo, { b: name(b) })) : a === b ? fillReader(ui.gradeOne, { a: name(a) }) : fillReader(ui.gradesTwo, { a: name(a), b: name(b) });
+};
 /** fills the hub-wide words from the levels and grades that are live: {levels} "A to C", {levelList} "A, B, and C",
  *  {grades} "Kindergarten and Grade 1" (the top grade of any set or level; the pilot's books stop at grade 1) */
 export function fillHub(s: string, hubs: ReaderHubs, ui: ReaderUi) {

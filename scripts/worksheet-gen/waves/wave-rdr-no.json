@@ -1,0 +1,664 @@
+{
+ "id": "wave-rdr-no",
+ "_note": "Småbøker (Daily Teaching System, Part 8): the Norwegian (bokmål) series, batch 1 of 2026-12-21: 39 lydrette småbøker (steg 2 to 14) and 21 småbøker med bilder (nivå A to C), their versions to colour (where every picture has its line-art twin), and the Read and Talk page of every book. Lesson pages: not for search engines. The books a child reads carry a page-turn screen.",
+ "indexable": false,
+ "interactive": true,
+ "seedEpoch": 1,
+ "locales": [
+  "no"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "K-628",
+  "K-629",
+  "K-630",
+  "K-631"
+ ],
+ "levels": {
+  "K-628": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "leo-leser",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-is",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "siri-rir",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nora-maler-mor",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tre-tomater",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "selma-og-lamaen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "er-det-en-al",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vera-venter",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bamsen-bo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fire-kaker",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "far-har-et-kart",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "skoene-til-mia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ida-og-adam-aker",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "frida-og-groten",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-drage-i-gata",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "spor-i-snoen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "gaven-til-farfar",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "haren-og-hona",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "blabaertur",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pus-har-et-sar",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tyra-er-ny",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "taxi-til-max",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "zara-vil-vaere-bla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "xylofonen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tog-til-bestefar",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "frosken-sover",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fem-blomster",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-gul-og-en-gronn",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sopptur",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "er-det-et-troll",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sau-pa-veien",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mauren-og-pinnen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "skatten-pa-oya",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ei-los-tann",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kongen-sover-ikke",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vennebenken",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "skitur-i-sola",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ella-er-sjef",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "jonas-og-tiril-ser-skyer",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-629": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "pa-tur",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pa-garden",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "i-fjaera",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "matpakka-mi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vinterklar",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "smakryp",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fugler",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vi-lager-suppe",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vinterferie",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "friminutt",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "i-korpset",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nar-jeg-blir-stor",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "rodt-gult-og-blatt",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvor-bor-de",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "dyr-i-nord",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvem-sover-om-vinteren",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "det-regner",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "jeg-har-bursdag",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pa-biblioteket",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fra-egg-til-hone",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pa-fisketur",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-630": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "pa-garden",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vi-lager-suppe",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "i-korpset",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "dyr-i-nord",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pa-biblioteket",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-631": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "leo-leser",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-is",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "siri-rir",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nora-maler-mor",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tre-tomater",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "selma-og-lamaen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "er-det-en-al",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vera-venter",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bamsen-bo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fire-kaker",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "far-har-et-kart",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "skoene-til-mia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ida-og-adam-aker",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "frida-og-groten",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-drage-i-gata",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "spor-i-snoen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "gaven-til-farfar",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "haren-og-hona",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "blabaertur",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pus-har-et-sar",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tyra-er-ny",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "taxi-til-max",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "zara-vil-vaere-bla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "xylofonen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tog-til-bestefar",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "frosken-sover",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fem-blomster",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-gul-og-en-gronn",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sopptur",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "er-det-et-troll",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sau-pa-veien",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mauren-og-pinnen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "skatten-pa-oya",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ei-los-tann",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kongen-sover-ikke",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vennebenken",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "skitur-i-sola",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ella-er-sjef",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "jonas-og-tiril-ser-skyer",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pa-tur",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pa-garden",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "i-fjaera",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "matpakka-mi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vinterklar",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "smakryp",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fugler",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vi-lager-suppe",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vinterferie",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "friminutt",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "i-korpset",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nar-jeg-blir-stor",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "rodt-gult-og-blatt",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvor-bor-de",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "dyr-i-nord",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvem-sover-om-vinteren",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "det-regner",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "jeg-har-bursdag",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pa-biblioteket",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fra-egg-til-hone",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pa-fisketur",
+     "seedVariant": 1
+    }
+   ]
+  }
+ }
+}

@@ -5,7 +5,7 @@
  * per teaching point the guest teacher's script: each of say / first / stuck once per distinct text, with the
  * worksheet types and pages that get it (a type's own sentences, or one page's picture words). Plain text.
  *
- *   node scripts/sub-plans/dump-weeks.js --loc=en|de|sv --out=<file>
+ *   node scripts/sub-plans/dump-weeks.js --loc=en|de|sv|fr|nl|no --out=<file>
  *   (de, Stage F-5: the German week lessons, one Mathe and one Deutsch per week; headed by the guest teacher pages' own
  *   strings, the overview and the class form, which every lesson shares)
  */
@@ -19,13 +19,20 @@ const out = arg('out', path.join(REPO, 'out', 'sub-plans', 'weeks-dump.txt'));
 const S = path.join(REPO, 'frontend', 'content', 'sub-plans');
 const packs = JSON.parse(fs.readFileSync(path.join(S, 'packs.' + loc + '.json'), 'utf8')).packs.filter((p) => p.week);
 const ui = JSON.parse(fs.readFileSync(path.join(S, 'ui.' + loc + '.json'), 'utf8'));
-const GRADE = loc === 'de' ? { 1: 'Klasse 1', 2: 'Klasse 2', 3: 'Klasse 3' } : loc === 'sv' ? { K: 'Förskoleklass', 1: 'Åk 1', 2: 'Åk 2', 3: 'Åk 3' } : { K: 'Kindergarten', 1: 'Grade 1', 2: 'Grade 2', 3: 'Grade 3' };
-const SUBJECT = loc === 'sv' ? { math: 'Matematik', literacy: 'Svenska' } : { math: 'Mathe', literacy: 'Deutsch', sachunterricht: 'Sachunterricht' };
+// what the reviewer reads as the names of the school years and subjects, per language (a language whose packs are lessons)
+const NAMES = {
+  fr: { grade: { K: 'Grande section', 1: 'CP', 2: 'CE1', 3: 'CE2' }, subject: { math: 'Mathématiques', literacy: 'Français', science: 'Questionner le monde', social: 'Questionner le monde: le temps et l’espace' }, head: 'FRENCH WEEK LESSONS (séances de remplacement, one Mathématiques and one Français per school week)' },
+  nl: { grade: { K: 'Groep 2', 1: 'Groep 3', 2: 'Groep 4', 3: 'Groep 5' }, subject: { math: 'Rekenen', literacy: 'Taal', science: 'Natuur en techniek', social: 'Mens en samenleving' }, head: 'DUTCH WEEK LESSONS (invallessen, one Rekenen and one Taal per school week)' },
+  no: { grade: { K: 'Skolestart', 1: '1. trinn', 2: '2. trinn', 3: '3. trinn' }, subject: { math: 'Matematikk', literacy: 'Norsk', science: 'Naturfag', social: 'Samfunnsfag' }, head: 'NORWEGIAN WEEK LESSONS (vikartimer, one Matematikk and one Norsk per school week)' },
+};
+const GRADE = NAMES[loc] ? NAMES[loc].grade : loc === 'de' ? { 1: 'Klasse 1', 2: 'Klasse 2', 3: 'Klasse 3' } : loc === 'sv' ? { K: 'Förskoleklass', 1: 'Åk 1', 2: 'Åk 2', 3: 'Åk 3' } : { K: 'Kindergarten', 1: 'Grade 1', 2: 'Grade 2', 3: 'Grade 3' };
+const SUBJECT = NAMES[loc] ? NAMES[loc].subject : loc === 'sv' ? { math: 'Matematik', literacy: 'Svenska' } : { math: 'Mathe', literacy: 'Deutsch', sachunterricht: 'Sachunterricht' };
 // point → field → text → set of "type (page)" that get it
 const byPoint = new Map();
 const L = [];
-if (loc === 'de' || loc === 'sv') {
-  L.push(loc === 'sv' ? 'SWEDISH WEEK LESSONS (vikarielektioner, one Matematik and one Svenska per school week of the plans) — review dump (' + packs.length + ' lessons)' : 'GERMAN WEEK LESSONS (Vertretungsstunden, one Mathe and one Deutsch per school week) — review dump (' + packs.length + ' lessons)');
+const LESSONS = loc !== 'en';
+if (LESSONS) {
+  L.push(NAMES[loc] ? NAMES[loc].head + ' — review dump (' + packs.length + ' lessons)' : loc === 'sv' ? 'SWEDISH WEEK LESSONS (vikarielektioner, one Matematik and one Svenska per school week of the plans) — review dump (' + packs.length + ' lessons)' : 'GERMAN WEEK LESSONS (Vertretungsstunden, one Mathe and one Deutsch per school week) — review dump (' + packs.length + ' lessons)');
   L.push('');
   L.push('PART 0, what every lesson shares: the strings of the guest teacher pages (the overview, the class form, the report form) and of the web page.');
   for (const [k, v] of Object.entries(ui).filter(([k]) => /^(pdf|week|hubWeek|block_)/.test(k))) L.push('  ' + k + ': ' + v);
@@ -38,7 +45,7 @@ let grade = '';
 for (const p of packs) {
   const head = GRADE[p.grade] + (p.subject ? ', ' + SUBJECT[p.subject] : '');
   if (head !== grade) { grade = head; L.push('', '=================== ' + head + ' ===================='); }
-  L.push('', p.title + ' — ' + p.minutes + ' minutes, ' + p.blocks.length + ' blocks' + (loc === 'de' || loc === 'sv' ? ' · meta title: ' + p.metaTitle + ' · meta description: ' + p.metaDescription : ''));
+  L.push('', p.title + ' — ' + p.minutes + ' minutes, ' + p.blocks.length + ' blocks' + (LESSONS ? ' · meta title: ' + p.metaTitle + ' · meta description: ' + p.metaDescription : ''));
   for (const b of p.blocks) {
     const t = b.type + (b.level ? '+' : '');
     L.push('  ' + ui['block_' + b.key] + ' ' + b.minutes + ' min · ' + b.point + ' · ' + t + ' · ' + b.core + ' · "' + b.title + '" · ' + b.instruction);

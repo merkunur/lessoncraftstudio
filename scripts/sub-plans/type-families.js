@@ -24,17 +24,19 @@ const INFO = ['G1-575', 'G1-576', 'G1-577', 'G1-578', 'G2-519', 'G2-520', 'G2-52
 // two types of different families that teach the same thing (read from their pages): a day takes one of them
 // (review of Part 5.4: a size page beside a size page, two blends pages, two subtraction pages)
 const TOPIC = { 'K-044': 'comparing-sizes', 'G1-333': 'blends', 'G1-493': 'blends', 'G1-104': 'subtraction-to-20', 'G1-119': 'subtraction-to-20', 'G1-217': 'subtraction-to-20', 'G1-432': 'symmetry', 'G2-247': 'symmetry', 'G2-248': 'symmetry' };
-// the German lessons (lists/build-de-defs.js, lists/de-weeks-pools.js; Stage F-5): a type that has no English page
-// takes its family from the German rows of the table
-const deDefs = path.join(REPO, 'frontend', 'content', 'sub-plans', 'defs', 'de.json');
-if (fs.existsSync(deDefs)) for (const p of JSON.parse(fs.readFileSync(deDefs, 'utf8')).packs) for (const b of p.blocks) types.add(b.type);
-for (const g of Object.values(require('./lists/de-weeks-pools.js'))) for (const s of Object.values(g)) for (const text of Object.values(s)) for (const raw of text.split(';')) { const t = raw.trim().split(/\s+/)[1]; if (t) types.add(t); }
-// the Swedish lessons (lists/build-sv-defs.js, lists/sv-weeks-pools.js; 2026-12-09): a type that has no English or
-// German page takes its family from the Swedish rows of the table
-const svDefs = path.join(REPO, 'frontend', 'content', 'sub-plans', 'defs', 'sv.json');
-if (fs.existsSync(svDefs)) for (const p of JSON.parse(fs.readFileSync(svDefs, 'utf8')).packs) for (const b of p.blocks) types.add(b.type);
-for (const g of Object.values(require('./lists/sv-weeks-pools.js'))) for (const s of Object.values(g)) for (const text of Object.values(s)) for (const raw of text.split(';')) { const t = raw.trim().split(/\s+/)[1]; if (t) types.add(t); }
-const famOf = { en: new Map(), de: new Map(), sv: new Map() };
+// Every other language (de, sv, and since 2026-12-21 fr, nl, no): its lessons (defs/<loc>.json) and its pools
+// (lists/<loc>-weeks-pools.js). A type with no English page takes its family from the next language's rows of the table.
+// The German lessons (lists/build-de-defs.js, lists/de-weeks-pools.js; Stage F-5): a type that has no English page
+// takes its family from the German rows of the table; the Swedish ones (lists/build-sv-defs.js, 2026-12-09) likewise
+const POOL_LOCALES = fs.readdirSync(path.join(__dirname, 'lists')).map((f) => (f.match(/^([a-z]{2})-weeks-pools\.js$/) || [])[1]).filter(Boolean).sort();
+const OTHERS = ['de', 'sv', ...POOL_LOCALES.filter((l) => !['en', 'de', 'sv'].includes(l))];
+for (const loc of OTHERS) {
+  const f = path.join(REPO, 'frontend', 'content', 'sub-plans', 'defs', loc + '.json');
+  if (fs.existsSync(f)) for (const p of JSON.parse(fs.readFileSync(f, 'utf8')).packs) for (const b of p.blocks) types.add(b.type);
+  for (const g of Object.values(require('./lists/' + loc + '-weeks-pools.js'))) for (const s of Object.values(g)) for (const text of Object.values(s)) for (const raw of text.split(';')) { const t = raw.trim().split(/\s+/)[1]; if (t) types.add(t); }
+}
+types.delete(undefined);   // a block the guest teacher leads without a page (the preschool days)
+const famOf = Object.fromEntries(['en', ...OTHERS].map((l) => [l, new Map()]));
 for (const line of fs.readFileSync(path.join(REPO, 'out', 'teaching-graph', 'decks.tsv'), 'utf8').split('\n')) {
   const fam = famOf[line.slice(0, 2)];
   if (!fam || line[2] !== '\t') continue;
@@ -50,7 +52,7 @@ for (const line of fs.readFileSync(path.join(REPO, 'out', 'teaching-graph', 'dec
 }
 const out = {};
 for (const t of [...types].sort()) {
-  const f = famOf.en.get(t) || famOf.de.get(t) || famOf.sv.get(t);
+  const f = ['en', ...OTHERS].map((l) => famOf[l].get(t)).find(Boolean);
   if (!f) { console.log('FAIL  ' + t + ': no page in the catalogue table'); process.exitCode = 1; continue; }
   const family = [...f].sort((a, b) => b[1] - a[1])[0][0];
   out[t] = family === 'reading-comprehension' ? { family, kind: STORY.includes(t) ? 'story' : INFO.includes(t) ? 'info' : 'lesson' } : { family };

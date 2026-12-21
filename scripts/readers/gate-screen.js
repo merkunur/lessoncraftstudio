@@ -39,6 +39,8 @@ function bookFor(man) {
   const books = require(path.join(__dirname, 'books.' + loc + '.js'));
   const b = books.find((x) => x.id === man.unit);
   if (!b) throw new Error('no book "' + man.unit + '" in books.' + loc + '.js');
+  // a Dutch book from before the capitals are taught prints its cover in small letters (coverLines): the screen must too
+  if (loc === 'nl' && b.coverLines) return { ...b, title: norm(b.coverLines).replace(/ \| /g, ' ') };
   return b;
 }
 

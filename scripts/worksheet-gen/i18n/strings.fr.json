@@ -5050,5 +5050,21 @@
   "G2-518": {
     "title": "Problèmes de longueurs avec un schéma en barres",
     "instruction": "Lis chaque problème. Dans le schéma en barres, écris les deux longueurs que tu connais et un point d’interrogation pour la longueur que tu cherches. La plus grande longueur va dans la barre du haut. Écris un calcul. Puis écris la réponse."
+  },
+  "K-628": {
+    "title": "{U}",
+    "instruction": "Plie la moitié du haut vers l’arrière, puis la moitié gauche vers l’arrière : voilà un petit livre. Lis chaque page. Les lettres grises ne se prononcent pas. Dessine ce que tu as lu."
+  },
+  "K-629": {
+    "title": "{U}",
+    "instruction": "Plie la moitié du haut vers l’arrière, puis la moitié gauche vers l’arrière : voilà un petit livre. Nommez d’abord les images ensemble. Puis lis en montrant chaque mot du doigt."
+  },
+  "K-630": {
+    "title": "{U}",
+    "instruction": "Plie la moitié du haut vers l’arrière, puis la moitié gauche vers l’arrière : voilà un petit livre. Nommez d’abord les images ensemble. Puis lis chaque page et colorie les images."
+  },
+  "K-631": {
+    "title": "Lire et en parler : {U}",
+    "instruction": "Relis le petit livre. Puis parles-en avec un adulte."
   }
 }

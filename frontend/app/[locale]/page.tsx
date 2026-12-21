@@ -494,6 +494,10 @@ const READERS_ROOM_TEXT: Record<string, { title: string; tag: string; cta: strin
   en: { title: 'Little books for children learning to read', tag: 'Set {n}', cta: 'See all {n} readers', picks: [2, 6, 8, 10] },
   de: { title: 'Kleine Hefte für Kinder, die lesen lernen', tag: 'Stufe {n}', cta: 'Alle {n} Lesehefte ansehen' },
   sv: { title: 'Småböcker för barn som lär sig läsa', tag: 'Steg {n}', cta: 'Se alla {n} småböcker' },
+  // shown with the language's hubs.<loc>.json, never before (2026-12-21)
+  fr: { title: 'De petits livres pour les enfants qui apprennent à lire', tag: 'Étape {n}', cta: 'Voir les {n} petits livres' },
+  nl: { title: 'Leesboekjes voor kinderen die leren lezen', tag: 'Stap {n}', cta: 'Bekijk alle {n} leesboekjes' },
+  no: { title: 'Småbøker for barn som lærer å lese', tag: 'Steg {n}', cta: 'Se alle {n} småbøkene' },
 };
 async function readersRoom(locale: string): Promise<ReadersRoomData | null> {
   const R = READERS_ROOM_TEXT[locale];
@@ -512,7 +516,7 @@ async function readersRoom(locale: string): Promise<ReadersRoomData | null> {
   const levelPage = (l: string) => { const g = levels.find((x) => x.level === l); return g ? groupHref(g) : '/' + locale + '/readers'; };
   // a cover opens its own book: on a group page at the book's anchor, on the index at the group (one anchor per link)
   const bookHref = (groupPage: string, id: string) => (groupPage.includes('#') ? groupPage : groupPage + '#' + id);
-  const level = (l: string, i: number) => { const g = levels.find((x) => x.level === l); const b = g && (g.books[i] || g.books[0]); return b ? { title: b.title, href: bookHref(levelPage(l), b.id), kind: 'picture' as const, tag: fill(ui.levelHeading, { level: l }), cover: b.cover ? pic(b.cover.theme, b.cover.noun) : null } : null; };
+  const level = (l: string, i: number) => { const g = levels.find((x) => x.level === l); const bs = g ? g.books.filter((x) => x.cover) : []; const b = bs[i] || bs[0] || (g && g.books[0]); return b ? { title: b.title, href: bookHref(levelPage(l), b.id), kind: 'picture' as const, tag: fill(ui.levelHeading, { level: l }), cover: b.cover ? pic(b.cover.theme, b.cover.noun) : null } : null; };
   const set = (n: number) => { const g = sets.find((x) => x.n === n); const b = g && g.books[0]; return b ? { title: b.title, href: bookHref(setPage(n), b.id), kind: 'decodable' as const, tag: fill(R.tag, { n }), letters: [...new Set(g.sounds.map((x) => x.spelling))].slice(0, 5) } : null; };
   // four decodable sets across the series: the language's own picks while the series ends at the last of them and all
   // have books, else four spread evenly from the first set to the last

@@ -81,7 +81,7 @@ export default async function ReaderGroupPage({ locale, hubs, group, ui }: { loc
 
         <div className="rd-panels">
           <HowToUse ui={ui} show={kind} />
-          <FoldSteps ui={ui} id="fold" />
+          <FoldSteps ui={ui} id="fold" hubs={hubs} />
         </div>
 
         <nav className="rd-others" aria-label={kind === 'set' ? ui.otherSets : ui.otherLevels}>

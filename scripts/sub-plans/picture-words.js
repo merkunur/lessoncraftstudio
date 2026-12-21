@@ -12,7 +12,7 @@
  * or written on the board as examples, never as pictures of the page), each with its reason. A script that names the
  * things of one page is a `byPage` text of that page.
  *
- *   node scripts/sub-plans/picture-words.js [--loc=de|sv]   lists every finding of the week days (exit 1 when there is one)
+ *   node scripts/sub-plans/picture-words.js [--loc=de|sv|fr|nl|no]   lists every finding of the week days (exit 1 when there is one)
  *   used by gate P4 (scripts/units/gates.js), with a poison in each direction
  */
 'use strict';
@@ -162,6 +162,9 @@ const LANG = {
   de: { letter: '[a-zäöüß]', letters: 'a-zäöüß', direction: DIRECTION_DE, generic: GENERIC_DE, examples: EXAMPLES_DE, drawn: DRAWN_DE },
   sv: { letter: '[a-zåäöé]', letters: 'a-zåäöé', direction: DIRECTION_SV, generic: GENERIC_SV, examples: EXAMPLES_SV, drawn: DRAWN_SV },
 };
+// every other language (fr, nl, no since 2026-12-21) keeps its lists in a file of its own, words/<loc>.js, with the same
+// six fields and `homographs` (words like French "vers", Dutch "want": a form that is mostly not the picture), so that several languages can be worked on at the same time
+for (const f of fs.readdirSync(path.join(__dirname, 'words'))) { const m = f.match(/^([a-z]{2})\.js$/); if (m && !LANG[m[1]]) LANG[m[1]] = require('./words/' + f); }
 const VOCAB = {};
 /** the picture library's nouns in one language (en, de since Stage F-5, sv since Stage F 2026-12-09): each key's singular and plural, lowercased */
 function vocab(loc = 'en') {
@@ -180,7 +183,7 @@ function vocab(loc = 'en') {
     keyForms.set(m[0], forms);
     for (const f of forms) { if (!formKeys.has(f)) formKeys.set(f, new Set()); formKeys.get(f).add(m[0]); }
   }
-  const all = [...formKeys.keys()].filter((f) => f.length >= 3 && new RegExp('^' + L.letter + '[' + L.letters + ' ]*' + L.letter + '$').test(f));
+  const all = [...formKeys.keys()].filter((f) => f.length >= 3 && !(L.homographs && L.homographs.has(f)) && new RegExp('^' + L.letter + '[' + L.letters + ' ]*' + L.letter + '$').test(f));
   const re = new RegExp('(?<!' + L.letter + ')(' + all.sort((a, b) => b.length - a.length).map((f) => f.replace(/ /g, '[- ]')).join('|') + ')(?!' + L.letter + ')', 'g');
   VOCAB[loc] = { keyForms, formKeys, re };
   return VOCAB[loc];
@@ -188,7 +191,7 @@ function vocab(loc = 'en') {
 /** the picture words a text names (lowercased, in their library form) */
 function named(text, loc = 'en') {
   const { re } = vocab(loc);
-  return [...new Set([...String(text).toLowerCase().matchAll(re)].map((m) => m[1].replace(/-/g, ' ')))];
+  return [...new Set([...String(text).toLowerCase().replace(/’/g, "'").matchAll(re)].map((m) => m[1].replace(/-/g, ' ')))];
 }
 /** every form of the library entries a word belongs to (a page that prints "cups" shows a "cup") */
 function formsOf(w, loc = 'en') {

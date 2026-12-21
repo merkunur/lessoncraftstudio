@@ -1,0 +1,4 @@
+{
+ "$comment": "Guest teacher scripts of the sub packs, language nl: one per teaching point (say, first, stuck; byType for one worksheet type). Written by scripts/sub-plans/apply-texts.js from scripts/sub-plans/texts/nl-<grade>-weeks.js.",
+ "points": {}
+}

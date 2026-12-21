@@ -36,6 +36,7 @@ const { PDFDocument } = require('pdf-lib');
 const REPO = path.join(__dirname, '..', '..');
 const WG = path.join(REPO, 'scripts', 'worksheet-gen');
 const { buildPage } = require(path.join(WG, 'page', 'shell.js'));
+const { apply: nativePages } = require(path.join(WG, 'lib', 'native-pages.js'));   // a language's own page and check cards of a type (types/_shared/native/)
 const { cutCards } = require('./lib/cut-cards.js');
 const { splitShared } = require('./lib/reads');
 const arg = (k, d) => { const a = process.argv.find((x) => x.startsWith('--' + k + '=')); return a ? a.split('=').slice(1).join('=') : d; };
@@ -84,7 +85,7 @@ const THEMES = { A: 'animals', B: 'fruits' };  // the picture theme of a form's 
 const ui = JSON.parse(fs.readFileSync(path.join(REPO, 'frontend', 'content', 'assessments', 'ui.' + loc + '.json'), 'utf8'));
 // what a reader of the checks ruled: sections left out, directions reworded for cut cards, units without a check
 const rulesFile = path.join(__dirname, 'lists', loc + '.json');
-const baseRules = fs.existsSync(rulesFile) ? JSON.parse(fs.readFileSync(rulesFile, 'utf8')) : { drop: {}, instruction: {}, noCheck: {} };
+const baseRules = { drop: {}, instruction: {}, noCheck: {}, ...(fs.existsSync(rulesFile) ? JSON.parse(fs.readFileSync(rulesFile, 'utf8')) : {}) };
 // A ruling may hold for ONE unit only (`units: { <unit id>: { <kind>: … } }`): the same worksheet type can stand in the
 // checks of two grades, and what is too easy for Grade 2 (4 + 5 as a near double) is right for Grade 1. Inside its unit
 // the unit's rulings are laid over the language's: a map is merged key by key, a list is extended.
@@ -205,7 +206,7 @@ const writingHtml = (s, n, key) => {
 function writingOf(u, R) {
   const file = typeFiles.get(R.type);
   if (!file) throw new Error(u.id + ': the rubric names the type ' + R.type + ', which does not exist');
-  const type = require(file);
+  const type = nativePages(require(file));
   if (typeof type.checkWrite !== 'function') throw new Error(u.id + ': the rubric names ' + R.type + ', which has no checkWrite');
   const tasks = (type.checkWrite({ theme: null, difficulty: R.level, locale: loc, unit: null }, { check: true }) || {}).tasks || [];
   if (R.taskA === R.taskB) throw new Error(u.id + ': the rubric gives both forms the task ' + R.taskA);
@@ -290,6 +291,9 @@ const DEPS = new Map();
 function depsOf(file) {
   if (DEPS.has(file)) return DEPS.get(file);
   const seen = new Set(), todo = [file];
+  // (2026-12-21) … and the batch files of THIS language that hold the type's own page or check cards (types/_shared/native/):
+  // a changed item is cut again
+  try { const np = require(path.join(WG, 'lib', 'native-pages.js')); for (const x of np.batches().get(require(file).id) || []) if (x.loc === loc) todo.push(path.join(np.DIR, x.loc + '.' + x.batch + '.js')); } catch (e) { /* refused where the type is built */ }
   while (todo.length) {
     const f = todo.pop(); if (seen.has(f)) continue; seen.add(f);
     if (!f.endsWith('.js')) continue;
@@ -304,7 +308,7 @@ function depsOf(file) {
   // require: they are found by the type's family name. (A corrected German syllable bank left its old card in a check
   // that a reviewer then read: the snake beside "ko / ke / ku".)
   try {
-    const et = require(file).exerciseType;
+    const et = nativePages(require(file)).exerciseType;
     if (et) for (const b of fs.readdirSync(path.join(WG, 'data'))) for (const cand of [path.join(WG, 'data', b, 'locales', et + '.' + loc + '.json'), path.join(WG, 'data', b, et + '-levelset.json'), path.join(WG, 'data', b, et + '-levelset.js')]) if (fs.existsSync(cand)) seen.add(cand);
   } catch (e) { /* a type that cannot be loaded here is refused where it is built */ }
   // (the strings files and the level instructions are read through the type's own texts, below: their time stamps
@@ -753,7 +757,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
         if ((rules.dropType || {})[p.type]) { why.push(p.type + ': left out by a ruling (' + rules.dropType[p.type].slice(0, 60) + '…)'); continue; }
         // the cards a form may choose from: the worksheet page of a type built with SEEDS seeds of the form
         const poolOf = async (typeId, form) => {
-          const file = typeFiles.get(typeId), type = require(file), p = { type: typeId };
+          const file = typeFiles.get(typeId), type = nativePages(require(file)), p = { type: typeId };
           // the level the lesson hands out to everyone (its page for everyone is level 2 unless the lesson names another)
           // (fix round 2026-11-23) a ruling `level` (checks of the year and placement only): the page of another level of the lesson's
           // own worksheet (its hard page, where the end of the year asks more than the lesson's first page)
@@ -1071,7 +1075,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
         read[form].title = title;
       }
       // the letters a write box may need: the language's alphabet, then what the answers of the part use beyond it
-      const ALPHA = { en: 'abcdefghijklmnopqrstuvwxyz', de: 'abcdefghijklmnopqrstuvwxyzäöüß', sv: 'abcdefghijklmnopqrstuvwxyzåäö' }[loc] || 'abcdefghijklmnopqrstuvwxyz';
+      const ALPHA = require('./lib/lang').langOf(loc).alphabet;
       const padOf = (cards) => { const ans = cards.flatMap((c) => c.boxes.filter((b) => b.k === 'w').map((b) => b.a)); if (!ans.length) return null; const all = ans.join('');
         return { digits: /\d/.test(all), lower: /\p{Ll}/u.test(all), upper: /\p{Lu}/u.test(all), letters: /\p{L}/u.test(all) ? ALPHA : '', extra: [...new Set(all.replace(/[\p{L}\d\s]/gu, ''))].join(''), space: /\S\s+\S/.test(ans.join('|')) }; };
       for (const form of ['A', 'B']) {

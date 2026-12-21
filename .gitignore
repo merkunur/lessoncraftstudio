@@ -324,3 +324,6 @@ out/makers-release/
 out/maker-previews/
 out/maker-previews-cache/
 frontend/public/maker-previews
+
+# local builds of checks and sub plans (PDFs); never in git
+/out/

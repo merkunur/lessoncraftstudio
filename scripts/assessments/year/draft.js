@@ -89,7 +89,12 @@ const ENTRY_BY_LOC = {
       'K:cvc-build', '1:phoneme-boxes', '1:syllables-split'],
   },
 };
-const ENTRY_POINTS = ENTRY_BY_LOC[loc] || ENTRY_BY_LOC.en;
+// (2026-12-21) a language of its own content team names its entry lessons in year/entry.<loc>.json: { "points": { "math":
+// [keys], … }, "byGrade": { "K": { "math": [keys] } } } (keys as above). Never the English list in its place: a language
+// without its own list stops at its first entry check.
+const ENTRY_FILE = path.join(__dirname, 'entry.' + loc + '.json');
+const ENTRY_OWN = fs.existsSync(ENTRY_FILE) ? readJson(ENTRY_FILE) : {};
+const ENTRY_POINTS = ENTRY_BY_LOC[loc] || ENTRY_OWN.points || {};
 // (Stage G5, 2026-12-17) a grade whose entry check asks other lessons than its language's list: German Vorschule (the
 // first year of the German plans for Mathe and Deutsch) asks what a child brings from the Kita, through the first lessons
 // of the Vorschule year (where things are, counting what is there, sizes; greeting and listening, noises, same or
@@ -104,13 +109,12 @@ const ENTRY_BY_GRADE = {
     },
   },
 };
-const entryPoints = (g, s) => (((ENTRY_BY_GRADE[loc] || {})[g] || {})[s]) || ENTRY_POINTS[s];
-const SLUGS = {
-  en: { grade: { K: 'kindergarten', 1: 'grade-1', 2: 'grade-2', 3: 'grade-3' }, subject: { math: 'math', literacy: 'ela', science: 'science', social: 'social-studies' }, of: (g, s) => g + '-' + s + '-beginning-middle-end-of-year' },
-  de: { grade: { K: 'vorschule', 1: 'klasse-1', 2: 'klasse-2', 3: 'klasse-3' }, subject: { math: 'mathe', literacy: 'deutsch', sachunterricht: 'sachunterricht' }, of: (g, s) => 'lernstand-' + s + '-' + g },
-  sv: { grade: { K: 'forskoleklass', 1: 'ak-1', 2: 'ak-2', 3: 'ak-3' }, subject: { math: 'matematik', literacy: 'svenska' }, of: (g, s) => 'kunskapskoll-' + s + '-' + g },
+const entryPoints = (g, s) => {
+  const keys = (((ENTRY_BY_GRADE[loc] || ENTRY_OWN.byGrade || {})[g] || {})[s]) || ENTRY_POINTS[s];
+  if (!Array.isArray(keys) || !keys.length) throw new Error('no entry lessons for ' + loc + ' ' + g + ' ' + s + ' (scripts/assessments/year/entry.' + loc + '.json: points.' + s + ')');
+  return keys;
 };
-const SL = SLUGS[loc] || SLUGS.en;
+const { yearSlug: SL, entryGrades: ENTRY_GRADES } = require('../lib/lang').langOf(loc);
 const SLUG_GRADE = SL.grade;
 const SLUG_SUBJECT = SL.subject;
 
@@ -165,10 +169,8 @@ function middleOf(plan) {
 const firstGrade = (s) => GRADES.find((g) => planOf(g, s));
 // (Stage F-6) a grade whose check of the beginning is an entry check too: Swedish årskurs 1 (förskoleklass is a year of its
 // own, not the first grade of school: the check of the start of åk 1 asks the first lessons of åk 1, what a child brings)
-// Klasse 1 opens with an ENTRY check where the year before school is not compulsory (Swedish förskoleklass; German
-// Vorschule, 2026-12-17: many children come to Klasse 1 straight from the Kita)
-const ENTRY_GRADES = { sv: ['1'], de: ['1'] };
-const isEntry = (g, s) => g === firstGrade(s) || (ENTRY_GRADES[loc] || []).includes(g);
+// (which grades: `entryGrades` of lib/lang.js, with the reason of each language)
+const isEntry = (g, s) => g === firstGrade(s) || ENTRY_GRADES.includes(g);
 // (Stage F-6) a plan whose checks of the year wait (Swedish svenska åk 3 waited for its new units until Stage F-5,
 // 2026-12-10: none waits now)
 const WAITING = {};

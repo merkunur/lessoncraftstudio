@@ -11,7 +11,7 @@ import { buildBreadcrumbSchema } from '@/lib/seo/breadcrumb-schema';
 import { ogLocaleMap } from '@/lib/schema-generator';
 import { TEACHER_STRINGS } from '@/lib/class-results/teacher-strings';
 import { CLASS_LINK_LOCALES, classLinksEnabled, classLinksLook, classLinksUi, fillIn, type ClassLinksLook, type ClassLinksShot } from '@/lib/class-links';
-import { PLACEMENT_LOCALES } from '@/lib/assessments';
+import { hasLiveChecks } from '@/lib/assessments';
 import '@/components/homepage-v10/homepage-v10.css';
 import '@/components/class-links/class-links.css';
 
@@ -105,7 +105,7 @@ export default async function ClassLinksPage({ params }: { params: { locale: str
   const url = canonicalUrl(localePath(locale, 'class-links'));
   const classesHref = `/${locale}/workspace/classes`;
   const lvl = (n: number) => fillIn(s.levelShort, { n });
-  const hasChecks = (PLACEMENT_LOCALES as readonly string[]).includes(locale);
+  const hasChecks = await hasLiveChecks(locale);
 
   const kinds: Array<{ key: string; name: string; see: string; note?: string; chips: ReactNode }> = [
     { key: 'deck', name: u.deckName, see: u.deckSee, note: u.deckNote, chips: <><Chip band="high">6/6</Chip><Chip band="mid">4/6</Chip><Chip band="none">{s.cellFinished}</Chip></> },

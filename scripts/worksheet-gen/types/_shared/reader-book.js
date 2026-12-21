@@ -38,6 +38,7 @@ const fs = require('fs');
 const tokens = require('../../primitives/_tokens.js');
 const { fileUri } = require('../../lib/b2-common.js');
 const { manifest } = require('../../image-cache/resolve.js');
+const colourArt = require('../../lib/colour-art.js');
 
 const READERS = path.join(__dirname, '..', '..', '..', 'readers');
 const booksOf = (loc) => { const f = path.join(READERS, 'books.' + loc + '.js'); return fs.existsSync(f) ? require(f) : []; };
@@ -52,15 +53,26 @@ const linesOf = (text) => text.split('|').map((x) => x.trim());
 // a book may name the line-art drawing itself (`bw`: a theme), where the twin of the colour picture is not the clearer one
 const twin = (p) => { const th = manifest().themes; if (p.bw) return th[p.bw] && th[p.bw].nouns[p.noun] ? p.bw : undefined; return Object.keys(th).find((t) => t.toLowerCase() === (p.theme + ' bw').toLowerCase() && th[t].nouns[p.noun]); };
 
+/** SILENT LETTERS (2026-12-21, French): a gate with `mute(book, lex)` names the letters of each word that are not heard
+ *  ({ word: [positions] }); they print grey, on paper and on screen (interactive-page-turn.js), as French CP books print
+ *  them. A gate without `mute` prints its text as before. */
+const greyed = (mute, grey) => (s) => (mute ? String(s).split(/([^\s!?.,:;()«»…’-]+)/).map((x) => { const at = mute[x.toLowerCase()]; return at ? [...x].map((c, k) => (at.includes(k) ? `<span style="color:${grey}" data-lcs-mute>${esc(c)}</span>` : esc(c))).join('') : esc(x); }).join('') : esc(s));
+
+const ownArt = (theme, noun) => { const t = manifest().themes[theme]; if (t && t.nouns[noun]) return false; try { return !!colourArt.pageArtUri(theme, noun); } catch (e) { return false; } };
+const uriOf = (pic) => (ownArt(pic.theme, pic.noun) ? colourArt.pageArtUri(pic.theme, pic.noun) : fileUri(pic.theme, pic.noun));
+/** the heading of a second sheet: «Vem snarkar? Blad 2 (…)», never «Vem snarkar?: blad 2» (2026-12-21) */
+const sheetTitle = (t, title) => (/[?!.…]$/.test(title) ? title + ' ' + t.replace(/^\{T\}\s*:\s*/, '').replace(/^./u, (c) => c.toUpperCase()) : t.replace('{T}', title));
 /** the picture a page prints: the colour drawing, or its line-art twin (theme "<name> bw") for the version to colour */
 function pictureOf(p, bw, id) {
   const themes = manifest().themes;
   const theme = bw ? twin(p) : p.theme;
   if (bw && !theme) throw new Error(`${id}: no line-art drawing of ${p.theme}/${p.noun} — the book is refused in the version to colour`);
+  // (2026-12-21) a page drawing of our own (theme sachunterricht: helmet on the ice, Nordic post and fire service …) is no library file
+  if (!bw && ownArt(p.theme, p.noun)) return { theme: p.theme, noun: p.noun };
   if (!themes[theme] || !themes[theme].nouns[p.noun]) throw new Error(`${id}: no picture ${theme}/${p.noun} in the library — refused`);
   return { theme, noun: p.noun };
 }
-const img = (pic, px, word) => `<img class="ws-icon" src="${fileUri(pic.theme, pic.noun)}" alt="" data-lcs-pic="${esc(word || pic.noun)}" style="width:${px}px;height:${px}px;object-fit:contain">`;
+const img = (pic, px, word) => `<img class="ws-icon" src="${uriOf(pic)}" alt="" data-lcs-pic="${esc(word || pic.noun)}" style="width:${px}px;height:${px}px;object-fit:contain">`;
 
 /* The screen version (2026-11-22, kind 'page-turn', emit/interactive-page-turn.js): the book one page at a time, upright,
    with Back and Next; "The end" after the last page opens the page's celebration, which the class reporter records as
@@ -86,6 +98,24 @@ const SCREEN_UI = {
     done: 'Du har läst hela boken!', again: 'Läs igen', print: 'Skriv ut boken',
     retell: 'Berätta nu för någon vad som hände i boken.',
   },
+  // Norwegian bokmål (2026-12-21)
+  no: {
+    back: 'Tilbake', next: 'Neste', end: 'Slutt', page: 'Side {n} av {total}', cover: 'Forside',
+    done: 'Du har lest hele boka!', again: 'Les igjen', print: 'Skriv ut boka',
+    retell: 'Fortell noen hva boka handler om.',
+  },
+  // Dutch (2026-12-21)
+  nl: {
+    back: 'Terug', next: 'Volgende', end: 'Einde', page: 'Bladzijde {n} van {total}', cover: 'Voorkant',
+    done: 'Je hebt het hele boekje gelezen!', again: 'Nog een keer lezen', print: 'Boekje printen',
+    retell: 'Vertel nu aan iemand wat er in het boekje gebeurt.',
+  },
+  // French (2026-12-21)
+  fr: {
+    back: 'Retour', next: 'Suivant', end: 'Fin', page: 'Page {n} sur {total}', cover: 'Couverture',
+    done: 'Tu as lu tout le livre !', again: 'Relire le livre', print: 'Imprimer le petit livre',
+    retell: 'Maintenant, raconte à quelqu’un de quoi parle le livre.',
+  },
 };
 /* The booklet's paper strings (2026-12-13): the fold-and-nest instruction of the picture reader and of its version to
    colour, the heading of sheet 2, the heading of the second page of Read and Talk. Only a language with booklets has them. */
@@ -102,6 +132,34 @@ const BOOKLET_UI = {
     color: 'Jedes Blatt falten: zuerst die obere Hälfte nach hinten, dann die linke Hälfte nach hinten. Blatt 2 in Blatt 1 legen; eine Heftklammer oder ein Klebepunkt am Falz hält die beiden Blätter zusammen. Die Bilder benennen, jede Seite lesen und ausmalen.',
     sheet2: '{T}: Blatt 2 (kommt in Blatt 1)',
     words: '{T}: Die Wörter des Heftes',
+  },
+  // Swedish (2026-12-21: nivå G to I)
+  sv: {
+    theme: 'Vik varje blad: först den övre halvan bakåt, sedan den vänstra halvan bakåt. Lägg blad 2 inuti blad 1 och häfta eller limma i ryggen. Benämn bilderna tillsammans. Läs sedan och peka under varje ord.',
+    color: 'Vik varje blad: först den övre halvan bakåt, sedan den vänstra halvan bakåt. Lägg blad 2 inuti blad 1 och häfta eller limma i ryggen. Benämn bilderna, läs varje sida och måla.',
+    sheet2: '{T}: blad 2 (läggs inuti blad 1)',
+    words: '{T}: orden i boken',
+  },
+  // Norwegian bokmål (2026-12-21: nivå G to I)
+  no: {
+    theme: 'Brett hvert ark: først den øverste halvdelen bakover, så den venstre halvdelen bakover. Legg ark 2 inni ark 1; en stift eller litt lim i ryggen holder arkene sammen. Si sammen hva bildene viser. Les så, og pek under hvert ord.',
+    color: 'Brett hvert ark: først den øverste halvdelen bakover, så den venstre halvdelen bakover. Legg ark 2 inni ark 1; en stift eller litt lim i ryggen holder arkene sammen. Si sammen hva bildene viser, les hver side og fargelegg.',
+    sheet2: '{T}: ark 2 (legges inni ark 1)',
+    words: '{T}: ordene i boka',
+  },
+  // French (2026-12-21: niveaux G to I)
+  fr: {
+    theme: 'Plie chaque feuille : d’abord la moitié du haut vers l’arrière, puis la moitié gauche vers l’arrière. Glisse la feuille 2 dans la feuille 1 et agrafe au milieu. Nommez les images ensemble. Puis lis en montrant chaque mot du doigt.',
+    color: 'Plie chaque feuille : d’abord la moitié du haut vers l’arrière, puis la moitié gauche vers l’arrière. Glisse la feuille 2 dans la feuille 1 et agrafe au milieu. Nommez les images, lis chaque page et colorie.',
+    sheet2: '{T} : feuille\u00a02 (à glisser dans la feuille\u00a01)',
+    words: '{T} : les mots du livre',
+  },
+  // Dutch (2026-12-21: niveau G to I)
+  nl: {
+    theme: 'Vouw elk blad: eerst de bovenste helft naar achteren, dan de linkerhelft naar achteren. Leg blad 2 in blad 1; een nietje of een beetje lijm in de vouw houdt de bladen bij elkaar. Benoem samen de plaatjes. Lees dan en wijs elk woord aan.',
+    color: 'Vouw elk blad: eerst de bovenste helft naar achteren, dan de linkerhelft naar achteren. Leg blad 2 in blad 1; een nietje of een beetje lijm in de vouw houdt de bladen bij elkaar. Benoem de plaatjes, lees elke bladzijde en kleur.',
+    sheet2: '{T}: blad 2 (komt in blad 1)',
+    words: '{T}: de woorden van het boekje',
   },
 };
 const bookletUi = (loc) => {
@@ -160,6 +218,7 @@ function makeReaderBook(cfg) {
       const b = unit ? books.find((x) => x.id === unit) : books[0];
       if (!b) throw new Error(`${cfg.id}: no book "${unit}" in "${loc}"`);
       const gate = gateOf(loc); const lex = lexOf(loc);
+      const mute = gate.mute ? gate.mute(b, lex) : null; const grey = greyed(mute, '#767676'); const greyTeal = greyed(mute, '#5F9489');   // the silent letters (French)
       const problems = gate.checkBook(b, lex);
       if (problems.length) throw new Error(`${cfg.id}: the book ${b.id} does not pass the gate — ${problems.join('; ')}`);
       for (const [i, t] of b.pages.entries()) for (const ln of linesOf(t)) if ([...ln].length > MAX_LINE) throw new Error(`${cfg.id}: ${b.id} page ${i + 2}: the line "${ln}" holds ${[...ln].length} characters (${MAX_LINE} at most: break it with " | ")`);
@@ -174,23 +233,34 @@ function makeReaderBook(cfg) {
         // (a set that names its skill in words, below, shows four warm-up words: its words are long)
         const st = b.series === 'first' && gate.SCOPE ? gate.SCOPE.stages.find((s) => s.n === b.stage) : null;
         const wordy = !!(st && (st.endings || st.syllables || st.contractions || st.prefixes || st.suffixes));
+        // Swedish (2026-12-21), the ljudenliga books after the first 60 (they name their own warm-up): "Hjärtord", the school term;
+        // from steg 10 on the step is named in words, so "Nytt i steg 13" stands over it, not "Nya bokstäver"
+        const svNew = loc === 'sv' && b.series === 'first' && !!b.warm; const svNamed = svNew && b.stage >= 10;
         const warm = gate.warmUp(b, lex).slice(0, wordy ? 4 : 6);
         // German from stage 15 and Lesestufe D on (G2a, 2026-12-14): longer words and more of them; the page prints its word
         // chips, its new sounds and its text a size smaller so it stays above the attribution band (every other book: as before)
-        const dense = loc === 'de' && (b.series === 'first' ? b.stage >= 15 : !['A', 'B', 'C'].includes(b.level));
-        const kinds = b.series === 'first' ? [['decodable', S('wSound')], ['heart', S('wHeart')]] : [['new', (w.new && w.new.length === 1 && (cfg.i18n[loc] || {}).wNew1) || S('wNew')], ['picture', S('wPicture')], ['sight', S('wSight')], ['decodable', S('wSound')]];
-        const chip = (x, kind) => `<span style="display:inline-block;padding:${dense ? '1px 9px' : '2px 11px'};margin:${dense ? '2px 3px' : '3px 4px'};border:2px solid ${GRID};border-radius:14px;font:800 ${dense ? 16 : 19}px ${BODY};color:${INK};background:#FFFFFF" data-lcs-word="${esc(x)}" data-lcs-kind="${kind}">${esc(x)}</span>`;
+        // Swedish (2026-12-21): nivå D on, and the ljudenliga books of åk 2 with more text than the first 60 have (142 characters)
+        const dense = (loc === 'de' && (b.series === 'first' ? b.stage >= 15 : !['A', 'B', 'C'].includes(b.level))) ||
+          (loc === 'sv' && (b.series === 'first' ? b.pages.join('').length > 150 : !['A', 'B', 'C'].includes(b.level))) ||
+          // Dutch (2026-12-21): niveau D on, and the leesboekjes from stap 15 on (long words)
+          (loc === 'nl' && (b.series === 'first' ? b.stage >= 15 : !['A', 'B', 'C'].includes(b.level))) ||
+          // French (2026-12-21): niveau D on, and the decodable books with more text than 130 characters or of étape 15 on
+          (loc === 'fr' && (b.series === 'first' ? b.stage >= 15 || b.pages.join('').length > 130 : !['A', 'B', 'C'].includes(b.level)));
+        const kinds = b.series === 'first' ? [['decodable', S('wSound')], ['heart', svNew ? 'Hjärtord' : S('wHeart')]] : [['new', (w.new && w.new.length === 1 && (cfg.i18n[loc] || {}).wNew1) || S('wNew')], ['picture', S('wPicture')], ['sight', S('wSight')], ['decodable', S('wSound')]];
+        // French niveau F (three pages of five lines, some forty different words on one sheet): the smallest chips
+        const tight = loc === 'fr' && b.level === 'F';
+        const chip = (x, kind) => `<span style="display:inline-block;padding:${tight ? '0 7px' : dense ? '1px 9px' : '2px 11px'};margin:${tight ? '1px 2px' : dense ? '2px 3px' : '3px 4px'};border:2px solid ${GRID};border-radius:14px;font:800 ${tight ? 15 : dense ? 16 : 19}px ${BODY};color:${INK};background:#FFFFFF" data-lcs-word="${esc(x)}" data-lcs-kind="${kind}">${grey(x)}</span>`;
         const head = (t) => `<div style="font:700 18px ${DISPLAY};color:${TEAL};margin:0 0 3px">${esc(t)}</div>`;
         // a book with two sentences a page prints its text a size smaller here, so the page keeps room for the questions
         const long = Math.max(...b.pages.map((t) => gate.plain(t).length)) > 34;
         // a set that teaches an ending or two-syllable words names its skill in words, not letters ("endings -s and
         // -es"): that name prints smaller and may wrap, so the warm-up words keep their room (2026-12-13, E2)
         const lines = b.pages.map((t, i) => `<div style="display:flex;align-items:baseline;gap:14px;margin:6px 0"><span style="flex:0 0 26px;height:26px;border-radius:50%;background:${TEAL};color:#FFFFFF;font:700 15px ${DISPLAY};display:inline-flex;align-items:center;justify-content:center">${i + 2}</span>` +
-          `<span style="font:800 ${dense ? 19 : long ? 21 : 25}px/1.25 ${BODY};color:${INK}" data-lcs-text="${i + 2}">${esc(gate.plain(t))}</span></div>`).join('');
+          `<span style="font:800 ${dense ? 19 : long ? 21 : 25}px/1.25 ${BODY};color:${INK}" data-lcs-text="${i + 2}">${grey(gate.plain(t))}</span></div>`).join('');
         const boxes = `<span style="display:inline-flex;align-items:center;gap:8px;font:700 16px ${BODY};color:${INK}" data-lcs-read-boxes>${esc(S('readIt'))}${[1, 2, 3].map(() => `<span style="display:inline-block;width:22px;height:22px;border:2.5px solid ${TEAL};border-radius:6px;background:#FFFFFF"></span>`).join('')}</span>`;
         const first = b.series === 'first'
           ? `<div class="ws-card" style="padding:12px 22px;display:grid;grid-template-columns:auto 1fr;gap:4px 26px;align-items:center" data-lcs-warm>` +
-            `<div>${head(S('wNewSounds'))}<div style="${wordy ? `font:800 22px/1.15 ${BODY};max-width:190px` : `font:800 28px ${BODY};letter-spacing:0.1em`};color:${CORAL}" data-lcs-new-sounds>${gate.stageLines ? (dense ? gate.stageLines(b.stage).reduce((a, x, i) => (i % 2 ? (a[a.length - 1] += '\u2003' + esc(x), a) : [...a, esc(x)]), []).join('<br>') : gate.stageLines(b.stage).map(esc).join("<br>")) : (wordy ? esc(gate.stageName(b.stage)).replace(/-/g, '\u2011') : esc(gate.stageName(b.stage)))}</div></div>` +
+            `<div>${head(svNamed ? 'Nytt i steg ' + b.stage : S('wNewSounds'))}<div style="${wordy || svNamed ?`font:800 22px/1.15 ${BODY};max-width:190px` : `font:800 28px ${BODY};letter-spacing:0.1em`};color:${CORAL}" data-lcs-new-sounds>${gate.stageLines ? (dense ? gate.stageLines(b.stage).reduce((a, x, i) => (i % 2 ? (a[a.length - 1] += '\u2003' + esc(x), a) : [...a, esc(x)]), []).join('<br>') : gate.stageLines(b.stage).map(esc).join("<br>")) : (wordy ? esc(gate.stageName(b.stage)).replace(/-/g, '\u2011') : esc(gate.stageName(b.stage)))}</div></div>` +
             `<div>${head(S('warm'))}<div>${warm.map((x) => chip(x, 'warm')).join('')}</div></div></div>` : '';
         const present = kinds.filter(([k]) => w[k].length);
         const story = `<div class="ws-card" style="padding:12px 22px" data-lcs-story><div style="display:flex;justify-content:space-between;align-items:baseline">${head(b.title)}<span style="font:700 13px ${BODY};color:${SOFT}">${esc(tag)}</span></div>${lines}</div>`;
@@ -203,7 +273,7 @@ function makeReaderBook(cfg) {
         if (booklet) {
           const body = `<div style="flex:1;display:flex;flex-direction:column;gap:${long ? 7 : 10}px;width:660px;margin:0 auto" data-ws-content data-lcs-reader-talk="${esc(b.id)}" data-lcs-pages="${b.pages.length}">` + first + story + talk + note + '</div>';
           const second = `<div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:10px;width:660px;margin:0 auto" data-lcs-reader-words="${esc(b.id)}">${words}</div>`;
-          return { bodyHtml: body, extraPages: [{ title: bookletUi(loc).words.replace('{T}', b.title), bodyHtml: second }], meta };
+          return { bodyHtml: body, extraPages: [{ title: sheetTitle(bookletUi(loc).words, b.title), bodyHtml: second }], meta };
         }
         const body = `<div style="flex:1;display:flex;flex-direction:column;gap:${long ? 7 : 10}px;width:660px;margin:0 auto" data-ws-content data-lcs-reader-talk="${esc(b.id)}">` +
           first + story + words + talk + note + '</div>';
@@ -218,14 +288,17 @@ function makeReaderBook(cfg) {
         const pics = cfg.mode === 'theme' ? b.pics.map((p) => pictureOf(p, false, cfg.id)) : [];
         // German picture readers from Lesestufe D on (G2a): a page of four lines shows its picture smaller on the screen, so
         // the lines stay in the square card on a phone (gate-screen S4 at 320-412 px); every other page as before
-        const screenSmall = (t) => loc === 'de' && b.series === 'theme' && !['A', 'B', 'C'].includes(b.level) && linesOf(t).length >= 4;
+        // (Swedish nivå D on the same, 2026-12-21)
+        const screenSmall = (t) => (loc === 'de' || loc === 'sv' || loc === 'nl' || loc === 'fr') && b.series === 'theme' && !['A', 'B', 'C'].includes(b.level) && linesOf(t).length >= 4;
+        // Dutch books before the capitals are taught print their cover in small letters (coverLines): the screen cover too
+        const screenTitle = loc === 'nl' && b.coverLines ? gate.plain(b.coverLines) : b.title;
         const book = {
-          id: b.id, title: b.title, tag, series: b.series,
-          cover: coverPic ? fileUri(coverPic.theme, coverPic.noun) : null,
-          pages: b.pages.map((t, i) => ({ lines: linesOf(t), pic: pics[i] ? fileUri(pics[i].theme, pics[i].noun) : null, word: pics[i] ? b.pics[i].words[0] : null, scale: pics[i] ? (b.pics[i].scale || 1) * (screenSmall(t) ? 0.7 : 1) : 1 })),
+          id: b.id, title: screenTitle, tag, series: b.series, ...(mute ? { mute } : {}),
+          cover: coverPic ? uriOf(coverPic) : null,
+          pages: b.pages.map((t, i) => ({ lines: linesOf(t), pic: pics[i] ? uriOf(pics[i]) : null, word: pics[i] ? b.pics[i].words[0] : null, scale: pics[i] ? (b.pics[i].scale || 1) * (screenSmall(t) ? 0.7 : 1) : 1 })),
         };
         const coverHtml = `<div style="box-sizing:border-box;width:560px;height:560px;margin:0 auto;border:2px solid #E6DCCB;border-radius:22px;background:#FFFFFF;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:30px" data-lcs-screen-cover>` +
-          `<div style="font:700 ${[...b.title].length > 14 ? 46 : 56}px/1.1 ${DISPLAY};color:${TEAL};text-align:center">${esc(b.title)}</div>` +
+          `<div style="font:700 ${[...b.title].length > 14 ? 46 : 56}px/1.1 ${DISPLAY};color:${TEAL};text-align:center">${greyTeal(screenTitle)}</div>` +
           (coverPic ? img(coverPic, 260) : `<div style="font:800 30px ${BODY};color:${CORAL};letter-spacing:0.08em">${esc(gate.stageName(b.stage))}</div>`) +
           `<div style="font:700 18px ${BODY};color:${SOFT}">${esc(tag)}</div></div>`;
         const body = `<div style="flex:1;display:flex;align-items:center;justify-content:center" data-ws-content data-lcs-screen-book="${esc(JSON.stringify(book))}">${coverHtml}</div>`;
@@ -238,8 +311,8 @@ function makeReaderBook(cfg) {
       // the type size follows the longest line the book sets: a line never wraps by itself
       const sizeOf = (t) => { const longest = Math.max(...linesOf(t).map((l) => [...l].length)); return Math.max(22, Math.min(30, Math.floor(296 / (longest * 0.6)))); };
       const textH = (t) => Math.ceil(linesOf(t).length * sizeOf(t) * 1.3);
-      const sentence = (t, k) => `<div style="font:800 ${sizeOf(t)}px/1.3 ${BODY};color:${INK};text-align:center;word-spacing:0.12em" data-lcs-text="${k}" data-lcs-lines="${linesOf(t).length}">${linesOf(t).map((l) => `<span style="display:block;white-space:nowrap" data-lcs-line>${esc(l)}</span>`).join('')}</div>`;
-      const titleHtml = `<div style="font:700 ${[...b.title].length > 14 ? 30 : 36}px/1.1 ${DISPLAY};color:${TEAL};text-align:center" data-lcs-cover-name>${b.coverLines ? linesOf(b.coverLines).map(esc).join('<br>') : esc(b.title)}</div>`;
+      const sentence = (t, k) => `<div style="font:800 ${sizeOf(t)}px/1.3 ${BODY};color:${INK};text-align:center;word-spacing:0.12em" data-lcs-text="${k}" data-lcs-lines="${linesOf(t).length}">${linesOf(t).map((l) => `<span style="display:block;white-space:nowrap" data-lcs-line>${grey(l)}</span>`).join('')}</div>`;
+      const titleHtml = `<div style="font:700 ${[...b.title].length > 14 ? 30 : 36}px/1.1 ${DISPLAY};color:${TEAL};text-align:center" data-lcs-cover-name>${b.coverLines ? linesOf(b.coverLines).map(greyTeal).join('<br>') : greyTeal(b.title)}</div>`;
       const tagHtml = `<span style="position:absolute;left:10px;bottom:7px;font:700 12.5px ${BODY};color:${SOFT}" data-lcs-book-tag>${esc(tag)}</span>`;
       let pages; let pictures = [];
       if (cfg.mode === 'first') {
@@ -266,7 +339,7 @@ function makeReaderBook(cfg) {
         const U = bookletUi(loc);
         const body = `<div style="flex:1;display:flex;align-items:center;justify-content:center" data-ws-content data-lcs-pictures="${pictures.length}">${sheetOf([[7, true], [2, true], [8, false], [1, false]], 1)}</div>`;
         const second = `<div style="flex:1;display:flex;align-items:center;justify-content:center" data-lcs-sheet-two>${sheetOf([[5, true], [4, true], [6, false], [3, false]], 2)}</div>`;
-        return { bodyHtml: body, extraPages: [{ title: U.sheet2.replace('{T}', b.title), bodyHtml: second }], strings: { instruction: cfg.bw ? U.color : U.theme }, meta };
+        return { bodyHtml: body, extraPages: [{ title: sheetTitle(U.sheet2, b.title), bodyHtml: second }], strings: { instruction: cfg.bw ? U.color : U.theme }, meta };
       }
       const sheet = sheetOf([[3, true], [2, true], [4, false], [1, false]], 0);
       const body = `<div style="flex:1;display:flex;align-items:center;justify-content:center" data-ws-content data-lcs-pictures="${pictures.length}">${sheet}</div>`;
@@ -308,7 +381,8 @@ function makeReaderBook(cfg) {
           p.querySelectorAll('img,[data-lcs-line],[data-lcs-cover-name],[data-lcs-draw-frame],[data-lcs-by],[data-lcs-book-tag]').forEach((x) => { const r = x.getBoundingClientRect(); if (r.left < R0.left + 3 || r.right > R0.right - 3 || r.top < R0.top + 3 || r.bottom > R0.bottom - 3) fails.push('page ' + k + ': something leaves the page (' + (x.textContent || x.tagName).slice(0, 24) + ')'); });
           if (k !== '1') {
             const t = p.querySelector('[data-lcs-text]'); if (!t) { fails.push('page ' + k + ' has no text'); return; }
-            if (t.textContent !== texts[Number(k) - 2]) fails.push('page ' + k + ' prints another text than the book');
+            // (the French page shell ties "est-il" with an invisible word joiner, U+2060)
+            if (t.textContent.replace(/\u2060/g, '') !== texts[Number(k) - 2]) fails.push('page ' + k + ' prints another text than the book');
             if (parseFloat(getComputedStyle(t).fontSize) < 22) fails.push('page ' + k + ': the type is smaller than 22 px');
             const lines = [...t.querySelectorAll('[data-lcs-line]')];
             if (lines.length > 1 && lines[lines.length - 1].textContent.trim().split(' ').length < 2) fails.push('page ' + k + ': the last line holds one word alone');

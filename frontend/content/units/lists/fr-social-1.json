@@ -1,0 +1,671 @@
+{
+ "$comment": "French social year, CP (1), from docs/daily-teaching-system/year/YEAR-ADAPT.fr.social.md. A lesson with \"needs\" waits for the new page of that number (unit = the sheet of that page, set by prefer once it exists); kind sibling = a type that must first be made native for fr. kind, unit and line are notes for the builder; ST.* in line = goals of the 2026 programme Sciences et technologie, not yet in the registry.",
+ "units": [
+  {
+   "id": "fr1-soc-devenir-eleve",
+   "slug": "devenir-eleve-regles-droits-devoirs-cp",
+   "title": "Devenir élève : règles, droits et devoirs",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "EMC CP : règles, droits et devoirs | Séquence",
+   "metaDescription": "Enseignement moral et civique CP : {L} leçons en {W} semaines pour comprendre les règles, connaître les adultes de l'école et prendre des responsabilités.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:rules-in-places",
+     "types": [
+      "G1-653"
+     ],
+     "id": "une-regle-pour-chaque-lieu",
+     "title": "Classe, cour, cantine : une règle pour chaque lieu",
+     "kind": "sibling",
+     "line": "EMC.CP.2.1"
+    },
+    {
+     "point": "1:rights-and-duties-at-school",
+     "needs": "fr-social-14",
+     "id": "mes-droits-mes-devoirs",
+     "title": "Mes droits, mes devoirs à l'école",
+     "kind": "needs",
+     "line": "EMC.CP.2.1"
+    },
+    {
+     "point": "1:adults-at-school",
+     "needs": "fr-social-15",
+     "id": "les-adultes-de-l-ecole",
+     "title": "Les adultes de l'école : qui fait quoi ?",
+     "kind": "needs",
+     "line": "EMC.CP.2.2"
+    },
+    {
+     "point": "1:good-citizen",
+     "types": [
+      "G1-654"
+     ],
+     "id": "je-rends-service",
+     "title": "Je rends service à la classe",
+     "kind": "sibling",
+     "line": "EMC.CP.2.3 EMC.CP.2.6"
+    },
+    {
+     "point": "K:keep-trying",
+     "types": [
+      "K-870"
+     ],
+     "id": "je-me-trompe-j-essaie-encore",
+     "title": "Je me trompe, j'essaie encore",
+     "kind": "sibling",
+     "line": "EMC.CP.2.4 EMC.CP.1.3"
+    }
+   ]
+  },
+  {
+   "id": "fr1-soc-ma-classe-mon-ecole",
+   "slug": "plan-classe-ecole-se-reperer-cp",
+   "title": "Ma classe, mon école : se repérer et lire un plan",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Le plan de la classe au CP : se repérer | Séquence",
+   "metaDescription": "Géographie CP : {L} leçons en {W} semaines pour situer les objets de la classe, passer de la vue au plan, comparer deux classes et suivre un plan d'école.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:where-in-the-classroom",
+     "types": [
+      "G1-852"
+     ],
+     "id": "ou-est-ce-dans-la-classe",
+     "title": "Où est-ce dans la classe ?",
+     "kind": "sibling",
+     "line": "HG.CP.G1.5 HG.CP.G1.1"
+    },
+    {
+     "point": "K:birds-eye-view",
+     "types": [
+      "K-783"
+     ],
+     "id": "de-face-de-cote-de-dessus",
+     "title": "De face, de côté, de dessus",
+     "kind": "sibling",
+     "line": "HG.CP.G1.10 HG.CP.G1.2"
+    },
+    {
+     "point": "K:birds-eye-view",
+     "types": [
+      "G2-678"
+     ],
+     "id": "le-plan-de-la-classe",
+     "title": "Le plan de la classe",
+     "kind": "sibling",
+     "line": "HG.CP.G1.2 HG.CP.G1.6"
+    },
+    {
+     "point": "1:compare-two-classroom-plans",
+     "needs": "fr-social-16",
+     "id": "deux-classes-deux-plans",
+     "title": "Deux classes, deux plans : je compare",
+     "kind": "needs",
+     "line": "HG.CP.G1.6"
+    },
+    {
+     "point": "1:rooms-of-the-school",
+     "needs": "fr-social-17",
+     "id": "les-lieux-de-l-ecole-sur-le-plan",
+     "title": "Les lieux de l'école sur le plan",
+     "kind": "needs",
+     "line": "HG.CP.G1.3 HG.CP.G1.7 HG.CP.G1.8"
+    },
+    {
+     "point": "1:map-key",
+     "types": [
+      "G1-528",
+      "G1-379"
+     ],
+     "id": "je-suis-le-plan",
+     "title": "Je me déplace en suivant le plan",
+     "kind": "existing",
+     "line": "HG.CP.G1.7 HG.CP.G1.2"
+    }
+   ]
+  },
+  {
+   "id": "fr1-soc-jours-et-calendrier",
+   "slug": "jours-semaine-calendrier-date-cp",
+   "title": "Les jours, la semaine, le calendrier",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Jours, semaine et calendrier au CP | Séquence",
+   "metaDescription": "Se repérer dans le temps CP : {L} leçons en {W} semaines pour comprendre le jour et la nuit, ranger jours et mois, lire un emploi du temps et un calendrier.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:day-and-night",
+     "types": [
+      "G2-368"
+     ],
+     "id": "pourquoi-fait-il-nuit",
+     "title": "Pourquoi fait-il nuit ? Le globe et la lampe",
+     "kind": "existing",
+     "line": "HG.CP.H1.2 HG.CP.H1.1"
+    },
+    {
+     "point": "1:days-months-seasons",
+     "types": [
+      "G1-319",
+      "G1-322"
+     ],
+     "id": "hier-aujourd-hui-demain",
+     "title": "Hier, aujourd'hui, demain : les jours de la semaine",
+     "kind": "existing",
+     "line": "HG.CP.H2.5 HG.CP.H3.3"
+    },
+    {
+     "point": "1:days-months-seasons",
+     "types": [
+      "G1-320",
+      "G1-321"
+     ],
+     "id": "les-douze-mois",
+     "title": "Les douze mois de l'année",
+     "kind": "existing",
+     "line": "HG.CP.H2.4 HG.CP.H2.1"
+    },
+    {
+     "point": "2:calendar",
+     "types": [
+      "G2-296"
+     ],
+     "id": "je-lis-le-calendrier",
+     "title": "Je lis le calendrier du mois",
+     "kind": "existing",
+     "line": "HG.CP.H2.6 HG.CP.H2.1"
+    },
+    {
+     "point": "1:many-kinds-of-calendars",
+     "needs": "fr-social-18",
+     "id": "ephemeride-roue-emploi-du-temps",
+     "title": "Éphéméride, roue des jours, emploi du temps",
+     "kind": "needs",
+     "line": "HG.CP.H2.6"
+    },
+    {
+     "point": "1:class-events-on-the-calendar",
+     "needs": "fr-social-19",
+     "id": "les-evenements-de-la-classe",
+     "title": "Les évènements de la classe sur le calendrier",
+     "kind": "needs",
+     "line": "HG.CP.H3.3"
+    }
+   ]
+  },
+  {
+   "id": "fr1-soc-droits-et-republique",
+   "slug": "droits-enfant-drapeau-marseillaise-cp",
+   "title": "Droits de l'enfant, drapeau et Marseillaise",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "EMC CP : drapeau, Marseillaise, droits | Séquence",
+   "metaDescription": "Enseignement moral et civique CP : {L} leçons en {W} semaines pour découvrir ses droits, reconnaître le drapeau et La Marseillaise, comprendre le 11 novembre.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:rights-of-every-child",
+     "types": [
+      "K-751"
+     ],
+     "id": "j-ai-des-droits",
+     "title": "J'ai des droits, comme tous les enfants",
+     "kind": "sibling",
+     "line": "EMC.CP.2.7"
+    },
+    {
+     "point": "1:french-flag",
+     "needs": "fr-social-20",
+     "id": "bleu-blanc-rouge",
+     "title": "Bleu, blanc, rouge : le drapeau français",
+     "kind": "needs",
+     "line": "EMC.CP.4.1"
+    },
+    {
+     "point": "1:la-marseillaise",
+     "needs": "fr-social-21",
+     "id": "j-ecoute-la-marseillaise",
+     "title": "J'écoute et je reconnais La Marseillaise",
+     "kind": "needs",
+     "line": "EMC.CP.4.2"
+    },
+    {
+     "point": "1:remembrance-days",
+     "needs": "fr-social-22",
+     "id": "le-11-novembre-le-14-juillet",
+     "title": "Le 11 novembre, le 14 juillet : se souvenir, faire la fête",
+     "kind": "needs",
+     "line": "HG.CP.H3.3 EMC.CP.4.1"
+    }
+   ]
+  },
+  {
+   "id": "fr1-soc-saisons-et-temps-qui-passe",
+   "slug": "saisons-outils-mesure-temps-cp",
+   "title": "Les saisons et les outils pour mesurer le temps",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Saisons et mesure du temps au CP | Séquence",
+   "metaDescription": "Se repérer dans le temps CP : {L} leçons en {W} semaines pour décrire les saisons, distinguer temps qui revient et temps qui passe, essayer sablier et montre.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:days-months-seasons~season-wheel",
+     "types": [
+      "G1-323"
+     ],
+     "id": "la-roue-des-saisons",
+     "title": "La roue des saisons",
+     "kind": "existing",
+     "line": "HG.CP.H1.3 HG.CP.H2.2"
+    },
+    {
+     "point": "1:seasons-where-i-live",
+     "needs": "fr-social-23",
+     "id": "les-saisons-la-ou-je-vis",
+     "title": "Les saisons là où je vis : à Lille, à Saint-Denis de La Réunion",
+     "kind": "needs",
+     "line": "HG.CP.H1.3 HG.CP.H1.1"
+    },
+    {
+     "point": "1:shadow-through-day",
+     "types": [
+      "G1-634"
+     ],
+     "id": "mon-ombre-dans-la-journee",
+     "title": "Mon ombre au fil de la journée",
+     "kind": "sibling",
+     "line": "HG.CP.H1.1"
+    },
+    {
+     "point": "1:time-comes-back-time-goes-on",
+     "needs": "fr-social-24",
+     "id": "la-roue-et-la-frise",
+     "title": "La roue et la frise : le temps qui revient, le temps qui passe",
+     "kind": "needs",
+     "line": "HG.CP.H2.2 HG.CP.H3.2"
+    },
+    {
+     "point": "1:tools-that-measure-time",
+     "needs": "fr-social-25",
+     "id": "sablier-pendule-montre-reveil",
+     "title": "Sablier, pendule, montre, réveil",
+     "kind": "needs",
+     "line": "HG.CP.H2.3 HG.CP.H2.7"
+    },
+    {
+     "point": "1:before-after-same-time",
+     "needs": "fr-social-26",
+     "id": "avant-apres-en-meme-temps",
+     "title": "Avant, après, en même temps",
+     "kind": "needs",
+     "line": "HG.CP.H3.1"
+    }
+   ]
+  },
+  {
+   "id": "fr1-soc-ma-vie-ma-famille",
+   "slug": "frise-de-vie-generations-famille-cp",
+   "title": "Ma vie, ma famille, les générations",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Frise de vie CP : famille, générations | Séquence",
+   "metaDescription": "Histoire CP : {L} leçons en {W} semaines pour construire la frise de sa vie, lire un arbre généalogique et découvrir l'école d'autrefois.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:my-day",
+     "types": [
+      "G1-755"
+     ],
+     "id": "la-frise-de-ma-journee",
+     "title": "La frise de ma journée",
+     "kind": "sibling",
+     "line": "HG.CP.H3.5 HG.CP.H2.4"
+    },
+    {
+     "point": "1:my-timeline",
+     "types": [
+      "G1-802"
+     ],
+     "id": "la-frise-de-ma-vie",
+     "title": "La frise de ma vie, de ma naissance au CP",
+     "kind": "sibling",
+     "line": "HG.CP.H3.5 HG.CP.H3.2"
+    },
+    {
+     "point": "1:family-generations",
+     "types": [
+      "G1-385",
+      "G1-386"
+     ],
+     "id": "les-generations",
+     "title": "Les générations et l'arbre généalogique",
+     "kind": "existing",
+     "line": "HG.CP.H3.4 EV.CP.3.1"
+    },
+    {
+     "point": "1:family-ties-many-families",
+     "needs": "fr-social-27",
+     "id": "des-familles-differentes",
+     "title": "Des familles différentes, des liens forts",
+     "kind": "needs",
+     "line": "EV.CP.3.1 EV.CP.3.2"
+    },
+    {
+     "point": "1:family-generations",
+     "types": [
+      "G1-387"
+     ],
+     "id": "ceux-qui-comptent-pour-moi",
+     "title": "Ceux qui comptent pour moi",
+     "kind": "existing",
+     "line": "EV.CP.3.3"
+    },
+    {
+     "point": "1:ask-someone-older",
+     "types": [
+      "G1-657"
+     ],
+     "id": "quand-tu-etais-petite",
+     "title": "« Quand tu étais petite… » : j'interroge une personne âgée",
+     "kind": "sibling",
+     "line": "HG.CP.H3.2 HG.CP.H3.4"
+    },
+    {
+     "point": "1:school-play-long-ago",
+     "types": [
+      "G1-658"
+     ],
+     "id": "l-ecole-d-autrefois",
+     "title": "L'école et les jeux d'autrefois",
+     "kind": "sibling",
+     "line": "HG.CP.H3.2"
+    }
+   ]
+  },
+  {
+   "id": "fr1-soc-emotions-et-confiance",
+   "slug": "emotions-confiance-message-clair-cp",
+   "title": "Mes émotions, ma confiance, nos disputes",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "EMC CP : émotions et confiance en soi | Séquence",
+   "metaDescription": "Enseignement moral et civique CP : {L} leçons en {W} semaines pour reconnaître six émotions, voir ses réussites et régler une dispute avec des mots.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:six-emotions",
+     "needs": "fr-social-28",
+     "id": "six-emotions",
+     "title": "Joie, tristesse, peur, colère, dégoût, surprise",
+     "kind": "needs",
+     "line": "EMC.CP.1.1 EV.CP.2.1"
+    },
+    {
+     "point": "1:big-feelings-and-stress",
+     "types": [
+      "G1-835"
+     ],
+     "id": "quand-l-emotion-est-trop-forte",
+     "title": "Quand l'émotion est trop forte",
+     "kind": "sibling",
+     "line": "EMC.CP.1.2 EV.CP.2.1"
+    },
+    {
+     "point": "K:i-can",
+     "types": [
+      "K-705"
+     ],
+     "id": "mes-reussites",
+     "title": "Mes réussites, ce que je sais faire",
+     "kind": "sibling",
+     "line": "EMC.CP.1.3 EMC.CP.1.4 EV.CP.1.5"
+    },
+    {
+     "point": "1:clear-message",
+     "needs": "fr-social-29",
+     "id": "le-message-clair",
+     "title": "Le message clair",
+     "kind": "needs",
+     "line": "EV.CP.2.2 EMC.CP.1.2"
+    },
+    {
+     "point": "1:make-friends-solve-conflicts",
+     "types": [
+      "G1-836"
+     ],
+     "id": "se-disputer-se-reconcilier",
+     "title": "Se disputer, se réconcilier",
+     "kind": "sibling",
+     "line": "EV.CP.2.3"
+    }
+   ]
+  },
+  {
+   "id": "fr1-soc-quartier-et-chemin-de-l-ecole",
+   "slug": "quartier-trajet-securite-routiere-cp",
+   "title": "Autour de l'école : le quartier et le bon chemin",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Autour de l'école au CP : trajet, APER | Séquence",
+   "metaDescription": "Géographie CP : {L} leçons en {W} semaines pour relever les repères du quartier, décrire un trajet et choisir où traverser, première éducation à la route.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:explore-the-neighbourhood",
+     "types": [
+      "G1-778"
+     ],
+     "id": "la-promenade-dans-le-quartier",
+     "title": "La promenade dans le quartier : je relève ce que je vois",
+     "kind": "sibling",
+     "line": "HG.CP.G1.4"
+    },
+    {
+     "point": "1:our-town-places",
+     "types": [
+      "G1-959"
+     ],
+     "id": "les-lieux-de-la-commune",
+     "title": "Mairie, poste, stade : les lieux de la commune",
+     "kind": "sibling",
+     "line": "HG.CP.G1.4"
+    },
+    {
+     "point": "1:my-way-to-school-map",
+     "types": [
+      "G1-777"
+     ],
+     "id": "mon-trajet",
+     "title": "Mon trajet de la maison à l'école",
+     "kind": "sibling",
+     "line": "HG.CP.G1.9 EMC.CP.2.5"
+    },
+    {
+     "point": "1:map-key",
+     "types": [
+      "G1-529"
+     ],
+     "id": "je-decris-le-chemin",
+     "title": "Je décris le chemin : tout droit, à gauche, à droite",
+     "kind": "existing",
+     "line": "HG.CP.G1.9"
+    },
+    {
+     "point": "K:road-safety",
+     "types": [
+      "G1-767"
+     ],
+     "id": "ou-traverser",
+     "title": "Où traverser ? Endroits sûrs, endroits dangereux",
+     "kind": "sibling",
+     "line": "EMC.CP.2.5"
+    },
+    {
+     "point": "1:road-signs",
+     "types": [
+      "G1-384"
+     ],
+     "id": "les-panneaux-du-pieton",
+     "title": "Les panneaux que je rencontre",
+     "kind": "existing",
+     "line": "EMC.CP.2.5"
+    },
+    {
+     "point": "1:be-seen-in-the-dark",
+     "types": [
+      "G1-758"
+     ],
+     "id": "etre-vu",
+     "title": "Être vu quand il fait sombre",
+     "kind": "sibling",
+     "line": "EMC.CP.2.5"
+    }
+   ]
+  },
+  {
+   "id": "fr1-soc-mon-corps-est-a-moi",
+   "slug": "corps-intimite-dire-non-cp",
+   "title": "Mon corps est à moi : l'intimité et le respect",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "EVAR CP : le corps, l'intimité, le respect | Séquence",
+   "metaDescription": "Vie affective et relationnelle CP : {L} leçons en {W} semaines pour nommer son corps avec les mots justes, respecter l'intimité et savoir dire non et en parler.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:my-body-belongs-to-me",
+     "types": [
+      "G1-953"
+     ],
+     "id": "les-mots-justes-pour-mon-corps",
+     "title": "Les mots justes pour mon corps",
+     "kind": "sibling",
+     "line": "EV.CP.1.1 EMC.CP.3.1"
+    },
+    {
+     "point": "1:bodies-of-girls-and-boys",
+     "needs": "fr-social-30",
+     "id": "filles-et-garcons",
+     "title": "Filles et garçons : points communs et différences",
+     "kind": "needs",
+     "line": "EV.CP.1.2"
+    },
+    {
+     "point": "1:my-privacy",
+     "needs": "fr-social-31",
+     "id": "mon-intimite",
+     "title": "Mon intimité : mon corps, mes pensées, mes écrits",
+     "kind": "needs",
+     "line": "EV.CP.1.3 EV.CP.1.4 EMC.CP.3.3"
+    },
+    {
+     "point": "1:say-no-go-tell",
+     "types": [
+      "G1-651"
+     ],
+     "id": "dire-non-partir-en-parler",
+     "title": "Dire non, partir, en parler",
+     "kind": "sibling",
+     "line": "EMC.CP.3.1 EV.CP.1.4"
+    }
+   ]
+  },
+  {
+   "id": "fr1-soc-le-monde",
+   "slug": "globe-planisphere-continents-oceans-cp",
+   "title": "Du globe au planisphère : continents et océans",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Continents et océans au CP : planisphère | Séquence",
+   "metaDescription": "Géographie CP : {L} leçons en {W} semaines pour passer du globe au planisphère, nommer continents et océans, trouver la France et les lieux très peuplés.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "2:globe-toss",
+     "types": [
+      "G2-590"
+     ],
+     "id": "plus-de-mer-ou-plus-de-terre",
+     "title": "Plus de mer ou plus de terre ?",
+     "kind": "sibling",
+     "line": "HG.CP.G2.1"
+    },
+    {
+     "point": "1:from-globe-to-planisphere",
+     "needs": "fr-social-32",
+     "id": "du-globe-au-planisphere",
+     "title": "Du globe au planisphère",
+     "kind": "needs",
+     "line": "HG.CP.G2.2 HG.CP.G2.4 HG.CP.G2.6"
+    },
+    {
+     "point": "2:continents",
+     "types": [
+      "G2-370"
+     ],
+     "id": "les-continents",
+     "title": "Les continents",
+     "kind": "existing",
+     "line": "HG.CP.G2.5"
+    },
+    {
+     "point": "3:continents-oceans",
+     "types": [
+      "G3-396"
+     ],
+     "id": "continents-et-oceans",
+     "title": "Continents et océans sur la carte",
+     "kind": "existing",
+     "line": "HG.CP.G2.1 HG.CP.G2.5"
+    },
+    {
+     "point": "2:cardinal-directions",
+     "types": [
+      "G2-369"
+     ],
+     "id": "nord-sud-est-ouest",
+     "title": "Nord, sud, est, ouest",
+     "kind": "existing",
+     "line": "HG.CP.G2.4"
+    },
+    {
+     "point": "1:find-france-on-the-map",
+     "needs": "fr-social-33",
+     "id": "ou-est-la-france",
+     "title": "Où est la France ? En Europe et outre-mer",
+     "kind": "needs",
+     "line": "HG.CP.G2.7"
+    },
+    {
+     "point": "1:the-world-is-peopled",
+     "needs": "fr-social-34",
+     "id": "la-ou-vivent-beaucoup-d-humains",
+     "title": "Là où vivent beaucoup d'êtres humains",
+     "kind": "needs",
+     "line": "HG.CP.G2.3 HG.CP.G2.8"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "fr1-soc-devenir-eleve",
+   "fr1-soc-ma-classe-mon-ecole",
+   "fr1-soc-jours-et-calendrier",
+   "fr1-soc-droits-et-republique",
+   "fr1-soc-saisons-et-temps-qui-passe",
+   "fr1-soc-ma-vie-ma-famille",
+   "fr1-soc-emotions-et-confiance",
+   "fr1-soc-quartier-et-chemin-de-l-ecole",
+   "fr1-soc-mon-corps-est-a-moi",
+   "fr1-soc-le-monde"
+  ]
+ }
+}

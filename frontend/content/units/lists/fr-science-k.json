@@ -1,0 +1,746 @@
+{
+ "$comment": "French science year, GS (K), from docs/daily-teaching-system/year/YEAR-ADAPT.fr.science.md. A lesson with \"needs\" waits for the new page of that number (unit = the sheet of that page, set by prefer once it exists); kind sibling = a type that must first be made native for fr. kind, unit and line are notes for the builder; ST.* in line = goals of the 2026 programme Sciences et technologie, not yet in the registry.",
+ "units": [
+  {
+   "id": "frk-sci-automne-petites-betes",
+   "slug": "automne-feuilles-fruits-petites-betes-grande-section",
+   "title": "L'automne : feuilles, fruits et petites bêtes",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "L'automne en GS : feuilles, petites bêtes | Séquence",
+   "metaDescription": "Explorer le monde GS : {L} leçons en {W} semaines pour trier feuilles, graines et fruits, compter les pattes des petites bêtes et suivre l'arbre de la cour.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:autumn-finds-sort",
+     "types": [
+      "K-745"
+     ],
+     "id": "promenade-d-automne",
+     "title": "Promenade d'automne : feuille, graine ou fruit ?",
+     "kind": "sibling",
+     "line": "C1.6.1.M5.1"
+    },
+    {
+     "point": "K:our-tree-through-the-year",
+     "types": [
+      "K-962"
+     ],
+     "id": "l-arbre-de-la-cour",
+     "title": "L'arbre de la cour, une saison après l'autre",
+     "kind": "sibling",
+     "line": "C1.5.1.M5.6 C1.6.1.M5.1"
+    },
+    {
+     "point": "K:fruit-vegetable",
+     "types": [
+      "K-202"
+     ],
+     "id": "fruits-et-legumes-du-marche",
+     "title": "Fruits et légumes du marché",
+     "kind": "existing",
+     "line": "C1.6.1.M5.1"
+    },
+    {
+     "point": "K:harvest-festival",
+     "types": [
+      "K-964"
+     ],
+     "id": "ou-ca-pousse",
+     "title": "Où ça pousse ? Sous la terre, sur la plante, sur l'arbre",
+     "kind": "sibling",
+     "line": "C1.6.1.M5.1"
+    },
+    {
+     "point": "K:garden-minibeasts",
+     "types": [
+      "K-973"
+     ],
+     "id": "petites-betes-combien-de-pattes",
+     "title": "Les petites bêtes : combien de pattes ?",
+     "kind": "sibling",
+     "line": "C1.6.1.M5.1"
+    },
+    {
+     "point": "K:animals-prepare-for-winter",
+     "types": [
+      "K-963"
+     ],
+     "id": "se-preparer-pour-l-hiver",
+     "title": "Les animaux se préparent pour l'hiver",
+     "kind": "sibling",
+     "line": "C1.6.1.M5.3 C1.5.1.M5.6"
+    }
+   ]
+  },
+  {
+   "id": "frk-sci-mon-corps-bouge",
+   "slug": "mon-corps-articulations-mouvement-grande-section",
+   "title": "Mon corps bouge : articulations et mouvement",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Le corps humain en GS : articulations | Séquence",
+   "metaDescription": "Explorer le monde GS : {L} leçons en {W} semaines pour nommer les articulations, fabriquer un pantin et voir comment on grandit jusqu'à six ans.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:human-body",
+     "types": [
+      "K-354",
+      "K-361"
+     ],
+     "id": "les-parties-de-mon-corps",
+     "title": "Les parties de mon corps",
+     "kind": "existing",
+     "line": "C1.6.1.M5.5 C1.6.1.M4.5"
+    },
+    {
+     "point": "K:human-body",
+     "types": [
+      "K-362",
+      "K-363"
+     ],
+     "id": "il-manque-une-partie",
+     "title": "Il manque une partie ! Le bonhomme à compléter",
+     "kind": "existing",
+     "line": "C1.6.1.M5.6 C1.6.1.M4.5"
+    },
+    {
+     "point": "K:joints-where-i-bend",
+     "needs": "fr-science-1",
+     "id": "ou-mon-corps-se-plie",
+     "title": "Où mon corps se plie : cou, coude, poignet, genou, cheville",
+     "kind": "needs",
+     "line": "C1.6.1.M5.5"
+    },
+    {
+     "point": "K:body-in-motion",
+     "needs": "fr-science-2",
+     "id": "le-pantin-qui-bouge",
+     "title": "Le pantin articulé : je cours, je saute, je m'assois",
+     "kind": "needs",
+     "line": "C1.6.1.M5.6"
+    },
+    {
+     "point": "K:five-senses",
+     "types": [
+      "K-355"
+     ],
+     "id": "mes-cinq-sens",
+     "title": "Mes cinq sens",
+     "kind": "existing",
+     "line": "C1.6.1.M4.6"
+    },
+    {
+     "point": "1:my-timeline",
+     "types": [
+      "G1-756"
+     ],
+     "id": "de-bebe-a-six-ans",
+     "title": "De bébé à six ans : comme j'ai grandi !",
+     "kind": "sibling",
+     "line": "C1.6.1.M5.7"
+    }
+   ]
+  },
+  {
+   "id": "frk-sci-des-objets-pour-faire",
+   "slug": "objets-outils-recettes-montages-grande-section",
+   "title": "Des objets pour faire : outils, montages, recettes",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Objets et outils en GS : à quoi ça sert ? | Séquence",
+   "metaDescription": "Explorer le monde GS : {L} leçons en {W} semaines pour dire à quoi sert un objet, suivre une recette ou une fiche technique et donner des consignes.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:what-things-are-for",
+     "types": [
+      "K-748"
+     ],
+     "id": "a-quoi-sert-cet-objet",
+     "title": "À quoi sert cet objet ? Qu'est-ce qui bouge ?",
+     "kind": "sibling",
+     "line": "C1.6.2.M5.1"
+    },
+    {
+     "point": "K:build-towers-bridges",
+     "types": [
+      "K-749"
+     ],
+     "id": "tours-et-ponts",
+     "title": "Tours et ponts : que ça tienne debout !",
+     "kind": "sibling",
+     "line": "C1.6.2.M5.2"
+    },
+    {
+     "point": "K:follow-a-build-sheet",
+     "needs": "fr-science-3",
+     "id": "le-moulin-a-vent",
+     "title": "Suivre une fiche technique : le moulin à vent",
+     "kind": "needs",
+     "line": "C1.6.2.M5.4"
+    },
+    {
+     "point": "P:baking-steps",
+     "types": [
+      "K-987"
+     ],
+     "id": "les-sables-dans-l-ordre",
+     "title": "Les sablés : la recette dans l'ordre",
+     "kind": "sibling",
+     "line": "C1.6.2.M5.4 C1.5.1.M5.7"
+    },
+    {
+     "point": "K:build-instruments",
+     "types": [
+      "K-784"
+     ],
+     "id": "fabriquer-un-instrument",
+     "title": "Fabriquer un instrument de musique",
+     "kind": "sibling",
+     "line": "C1.6.2.M5.2 C1.6.2.M5.4"
+    },
+    {
+     "point": "K:give-the-steps",
+     "needs": "fr-science-4",
+     "id": "je-donne-les-consignes",
+     "title": "Je donne les consignes, mon camarade les suit",
+     "kind": "needs",
+     "line": "C1.6.2.M5.5"
+    },
+    {
+     "point": "K:electricity-detectives",
+     "types": [
+      "K-975"
+     ],
+     "id": "les-detectives-de-l-electricite",
+     "title": "Les détectives de l'électricité",
+     "kind": "sibling",
+     "line": "C1.6.2.M5.6 C1.6.2.M5.10"
+    }
+   ]
+  },
+  {
+   "id": "frk-sci-prendre-soin-de-moi",
+   "slug": "hygiene-sommeil-repas-grande-section",
+   "title": "Prendre soin de moi : me laver, manger, dormir",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Hygiène en GS : mains, dents, sommeil | Séquence",
+   "metaDescription": "Explorer le monde GS : {L} leçons en {W} semaines pour se laver les mains, tousser dans son coude, se brosser les dents, goûter de tout et bien dormir.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:hygiene-habits",
+     "types": [
+      "K-382",
+      "K-380"
+     ],
+     "id": "je-me-lave-les-mains",
+     "title": "Je me lave les mains : les gestes dans l'ordre",
+     "kind": "existing",
+     "line": "C1.6.1.M4.8"
+    },
+    {
+     "point": "K:germ-busters",
+     "types": [
+      "K-711"
+     ],
+     "id": "stop-aux-microbes",
+     "title": "Stop aux microbes : tousser dans son coude",
+     "kind": "sibling",
+     "line": "C1.6.1.M4.8 C1.6.2.M5.11"
+    },
+    {
+     "point": "K:tooth-brushing",
+     "types": [
+      "K-968"
+     ],
+     "id": "les-dents-matin-et-soir",
+     "title": "Je me brosse les dents, matin et soir",
+     "kind": "sibling",
+     "line": "C1.6.1.M4.8"
+    },
+    {
+     "point": "K:foods-that-help-me-grow",
+     "types": [
+      "K-853"
+     ],
+     "id": "gouter-de-tout",
+     "title": "Goûter de tout pour bien grandir",
+     "kind": "sibling",
+     "line": "C1.6.1.M4.8 C1.6.1.M5.7"
+    },
+    {
+     "point": "K:shared-meal",
+     "types": [
+      "K-969"
+     ],
+     "id": "je-mets-la-table",
+     "title": "Je mets la table pour le goûter",
+     "kind": "sibling",
+     "line": "C1.6.2.M5.4"
+    },
+    {
+     "point": "K:sleep-play",
+     "types": [
+      "K-706"
+     ],
+     "id": "dormir-jouer-se-reposer",
+     "title": "Dormir, jouer, se reposer",
+     "kind": "sibling",
+     "line": "C1.6.1.M4.8"
+    }
+   ]
+  },
+  {
+   "id": "frk-sci-hiver-eau-et-glace",
+   "slug": "hiver-eau-glace-dissoudre-grande-section",
+   "title": "L'hiver : l'eau, la neige et la glace",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "L'eau et la glace en GS : sciences d'hiver | Séquence",
+   "metaDescription": "Explorer le monde GS : {L} leçons en {W} semaines pour observer la glace qui fond, reconnaître l'eau liquide et l'eau solide et chercher ce qui se dissout.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:seasons",
+     "types": [
+      "K-207",
+      "K-340"
+     ],
+     "id": "s-habiller-en-hiver",
+     "title": "Vêtements d'été, vêtements d'hiver",
+     "kind": "existing",
+     "line": "C1.5.1.M5.6"
+    },
+    {
+     "point": "K:snow-ice-melt",
+     "types": [
+      "K-747"
+     ],
+     "id": "ou-la-glace-fond-elle",
+     "title": "Où la glace fond-elle le plus vite ?",
+     "kind": "sibling",
+     "line": "C1.6.2.M4.5 C1.6.2.M5.7"
+    },
+    {
+     "point": "K:water-liquid-or-solid",
+     "needs": "fr-science-5",
+     "id": "eau-liquide-ou-glace",
+     "title": "L'eau autour de moi : liquide ou solide ?",
+     "kind": "needs",
+     "line": "C1.6.2.M5.7"
+    },
+    {
+     "point": "K:what-dissolves",
+     "needs": "fr-science-6",
+     "id": "sucre-sel-sable",
+     "title": "Sucre, sel, sable, riz : qu'est-ce qui se dissout ?",
+     "kind": "needs",
+     "line": "C1.6.2.M5.9"
+    },
+    {
+     "point": "K:make-shade",
+     "types": [
+      "K-704"
+     ],
+     "id": "proteger-le-glacon",
+     "title": "Protéger un glaçon du soleil",
+     "kind": "sibling",
+     "line": "C1.6.2.M5.2"
+    }
+   ]
+  },
+  {
+   "id": "frk-sci-air-ombre-aimants",
+   "slug": "air-lumiere-ombres-aimants-grande-section",
+   "title": "L'air, les ombres et les aimants",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "L'air, les ombres, les aimants en GS | Séquence",
+   "metaDescription": "Explorer le monde GS : {L} leçons en {W} semaines pour sentir l'air, jouer avec les ombres et tester aimants, tissus imperméables et matières transparentes.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:wind-watch",
+     "types": [
+      "K-688"
+     ],
+     "id": "le-vent-c-est-de-l-air",
+     "title": "Le vent, c'est de l'air qui bouge",
+     "kind": "sibling",
+     "line": "C1.6.2.M5.8 C1.6.2.M4.6"
+    },
+    {
+     "point": "K:air-is-there",
+     "needs": "fr-science-7",
+     "id": "l-air-est-la",
+     "title": "L'air est là : le sac, la paille, le ballon",
+     "kind": "needs",
+     "line": "C1.6.2.M5.8"
+    },
+    {
+     "point": "K:flashlight-shadows",
+     "types": [
+      "K-967"
+     ],
+     "id": "jeux-d-ombres",
+     "title": "Jeux d'ombres avec une lampe de poche",
+     "kind": "sibling",
+     "line": "C1.6.2.M5.2"
+    },
+    {
+     "point": "K:see-through-or-not",
+     "needs": "fr-science-8",
+     "id": "transparent-ou-opaque",
+     "title": "Je vois à travers ? Transparent ou opaque",
+     "kind": "needs",
+     "line": "C1.6.2.M5.2"
+    },
+    {
+     "point": "K:magnets-push-and-pull",
+     "types": [
+      "K-897"
+     ],
+     "id": "attire-par-l-aimant",
+     "title": "Attiré par l'aimant ou non ?",
+     "kind": "sibling",
+     "line": "C1.6.2.M5.2"
+    },
+    {
+     "point": "K:keeps-water-out",
+     "needs": "fr-science-9",
+     "id": "un-manteau-pour-l-ours",
+     "title": "Imperméable ou non ? Un manteau de pluie pour l'ours",
+     "kind": "needs",
+     "line": "C1.6.2.M5.2 C1.6.2.M5.1"
+    }
+   ]
+  },
+  {
+   "id": "frk-sci-flotte-ou-coule",
+   "slug": "flotte-coule-construire-bateau-grande-section",
+   "title": "Flotte ou coule ? Construire un bateau",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Flotte ou coule en GS : défi bateau | Séquence",
+   "metaDescription": "Explorer le monde GS : {L} leçons en {W} semaines pour prévoir et vérifier ce qui flotte, comparer des matières, puis dessiner, construire et tester un bateau.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:sink-float",
+     "types": [
+      "K-384"
+     ],
+     "id": "je-teste-dans-l-eau",
+     "title": "Je teste : ce qui flotte, ce qui coule",
+     "kind": "existing",
+     "line": "C1.6.2.M5.3"
+    },
+    {
+     "point": "K:one-material-sinks-or-floats",
+     "needs": "fr-science-10",
+     "id": "tout-en-bois-tout-en-metal",
+     "title": "Tout en bois, tout en métal : même matière, même résultat",
+     "kind": "needs",
+     "line": "C1.6.2.M5.3"
+    },
+    {
+     "point": "K:boat-plan",
+     "types": [
+      "K-699"
+     ],
+     "id": "je-dessine-mon-bateau",
+     "title": "Je dessine mon bateau avant de le construire",
+     "kind": "sibling",
+     "line": "C1.6.2.M5.2"
+    },
+    {
+     "point": "K:boat-compare",
+     "types": [
+      "K-974"
+     ],
+     "id": "le-bateau-qui-porte-le-plus",
+     "title": "Quel bateau porte le plus de billes ?",
+     "kind": "sibling",
+     "line": "C1.6.2.M5.2"
+    },
+    {
+     "point": "K:ramp-to-target",
+     "types": [
+      "K-697"
+     ],
+     "id": "la-balle-et-la-pente",
+     "title": "La balle et la pente : atteindre la cible",
+     "kind": "sibling",
+     "line": "C1.6.2.M5.1 C1.6.2.M5.2"
+    }
+   ]
+  },
+  {
+   "id": "frk-sci-jardin-de-la-classe",
+   "slug": "jardin-semer-arroser-observer-grande-section",
+   "title": "Le jardin de la classe : semer, arroser, observer",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Semer en GS : le jardin de la classe | Séquence",
+   "metaDescription": "Explorer le monde GS : {L} leçons en {W} semaines pour semer des graines, trouver ce dont une plante a besoin et noter chaque étape dans un carnet.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:seed-journal",
+     "types": [
+      "K-702"
+     ],
+     "id": "mon-carnet-de-la-graine",
+     "title": "Mon carnet de la graine de haricot",
+     "kind": "sibling",
+     "line": "C1.6.1.M5.2 C1.5.1.M5.7"
+    },
+    {
+     "point": "K:plant-needs",
+     "types": [
+      "K-376"
+     ],
+     "id": "de-quoi-la-plante-a-besoin",
+     "title": "De quoi une plante a-t-elle besoin ?",
+     "kind": "existing",
+     "line": "C1.6.1.M5.3"
+    },
+    {
+     "point": "1:plant-parts",
+     "types": [
+      "G1-376"
+     ],
+     "id": "racine-tige-feuille-fleur",
+     "title": "Racine, tige, feuille, fleur",
+     "kind": "existing",
+     "line": "C1.6.1.M5.1"
+    },
+    {
+     "point": "K:kita-garden",
+     "types": [
+      "K-972"
+     ],
+     "id": "semer-arroser-recolter",
+     "title": "Semer, arroser, récolter : à qui le tour ?",
+     "kind": "sibling",
+     "line": "C1.6.1.M5.4 C1.6.1.M5.3"
+    }
+   ]
+  },
+  {
+   "id": "frk-sci-attention-danger",
+   "slug": "dangers-maison-ecole-dehors-grande-section",
+   "title": "Attention, danger ! À la maison et dehors",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Les dangers en GS : maison et dehors | Séquence",
+   "metaDescription": "Explorer le monde GS : {L} leçons en {W} semaines pour reconnaître les objets et produits dangereux, choisir un endroit sûr pour jouer, appeler les secours.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:sharp-and-dangerous-things",
+     "types": [
+      "K-902"
+     ],
+     "id": "ca-pique-ca-coupe-ca-brule",
+     "title": "Ça pique, ça coupe, ça brûle : j'appelle un adulte",
+     "kind": "sibling",
+     "line": "C1.6.2.M5.6"
+    },
+    {
+     "point": "K:keep-away-from-harmful-things",
+     "types": [
+      "K-806"
+     ],
+     "id": "produits-et-medicaments",
+     "title": "Produits ménagers, médicaments : je n'y touche pas",
+     "kind": "sibling",
+     "line": "C1.6.2.M5.6 C1.6.2.M5.11"
+    },
+    {
+     "point": "K:safe-places-to-play",
+     "types": [
+      "K-804"
+     ],
+     "id": "un-endroit-sur-pour-jouer",
+     "title": "Un endroit sûr pour jouer",
+     "kind": "sibling",
+     "line": "C1.6.2.M5.11"
+    },
+    {
+     "point": "K:emergency-112",
+     "types": [
+      "K-970"
+     ],
+     "id": "j-appelle-les-secours",
+     "title": "J'appelle les secours : le 15, le 18, le 112",
+     "kind": "sibling",
+     "line": "C1.6.2.M5.11"
+    }
+   ]
+  },
+  {
+   "id": "frk-sci-les-animaux",
+   "slug": "animaux-petits-besoins-elevage-grande-section",
+   "title": "Les animaux : leur corps, leurs petits, leurs besoins",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Les animaux en GS : petits et besoins | Séquence",
+   "metaDescription": "Explorer le monde GS : {L} leçons en {W} semaines pour décrire un animal, trouver son petit, son abri et sa nourriture, et s'occuper d'un élevage en classe.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:animal-classes-coverings",
+     "types": [
+      "G1-205"
+     ],
+     "id": "poils-plumes-ecailles",
+     "title": "Poils, plumes ou écailles ?",
+     "kind": "existing",
+     "line": "C1.6.1.M5.1"
+    },
+    {
+     "point": "K:animal-groups-homes",
+     "types": [
+      "K-204",
+      "K-209"
+     ],
+     "id": "maison-ferme-nature",
+     "title": "À la maison, à la ferme, dans la nature",
+     "kind": "existing",
+     "line": "C1.6.1.M5.1 C1.6.1.M5.3"
+    },
+    {
+     "point": "K:animal-babies",
+     "types": [
+      "K-205"
+     ],
+     "id": "les-petits-des-animaux",
+     "title": "Les animaux et leurs petits",
+     "kind": "existing",
+     "line": "C1.6.1.M5.2"
+    },
+    {
+     "point": "P:caterpillar-to-butterfly",
+     "types": [
+      "K-996"
+     ],
+     "id": "de-l-oeuf-au-papillon",
+     "title": "De l'œuf au papillon",
+     "kind": "sibling",
+     "line": "C1.6.1.M5.2"
+    },
+    {
+     "point": "K:animal-food",
+     "types": [
+      "K-691"
+     ],
+     "id": "que-mangent-ils",
+     "title": "Que mangent les animaux ?",
+     "kind": "sibling",
+     "line": "C1.6.1.M5.3"
+    },
+    {
+     "point": "K:animal-groups-homes",
+     "types": [
+      "K-383"
+     ],
+     "id": "nid-terrier-ruche",
+     "title": "Le nid, le terrier, la ruche",
+     "kind": "existing",
+     "line": "C1.6.1.M5.3"
+    },
+    {
+     "point": "K:caring-for-animals",
+     "types": [
+      "K-971"
+     ],
+     "id": "l-elevage-de-la-classe",
+     "title": "Je prends soin de l'élevage de la classe",
+     "kind": "sibling",
+     "line": "C1.6.1.M5.3 C1.6.1.M4.4"
+    }
+   ]
+  },
+  {
+   "id": "frk-sci-proteger-la-nature",
+   "slug": "proteger-nature-tri-reparer-grande-section",
+   "title": "Prendre soin de la nature, près de l'école",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Protéger la nature en GS : tri et gestes | Séquence",
+   "metaDescription": "Explorer le monde GS : {L} leçons en {W} semaines pour trier les déchets, réparer, économiser l'eau et installer un abri pour les petites bêtes.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "P:forest-bingo",
+     "types": [
+      "K-998"
+     ],
+     "id": "le-bingo-de-la-nature",
+     "title": "Le bingo de la nature",
+     "kind": "sibling",
+     "line": "C1.6.1.M5.1 C1.5.2.M5.15"
+    },
+    {
+     "point": "K:recycling",
+     "types": [
+      "K-357",
+      "K-366"
+     ],
+     "id": "le-tri-des-dechets",
+     "title": "Le tri des déchets : dans quelle poubelle ?",
+     "kind": "existing",
+     "line": "C1.6.2.M5.10"
+    },
+    {
+     "point": "K:good-for-tomorrow",
+     "types": [
+      "K-778"
+     ],
+     "id": "bon-pour-la-planete",
+     "title": "Les bons gestes : l'eau, la lumière, les déchets",
+     "kind": "sibling",
+     "line": "C1.6.2.M5.10"
+    },
+    {
+     "point": "K:repair-not-throw-away",
+     "types": [
+      "K-976"
+     ],
+     "id": "reparer-au-lieu-de-jeter",
+     "title": "Réparer au lieu de jeter",
+     "kind": "sibling",
+     "line": "C1.6.2.M5.10"
+    },
+    {
+     "point": "K:home-for-minibeasts",
+     "needs": "fr-science-11",
+     "id": "un-abri-pour-les-petites-betes",
+     "title": "Un abri pour les petites bêtes de la cour",
+     "kind": "needs",
+     "line": "C1.6.1.M5.4 C1.6.2.M5.4"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "frk-sci-automne-petites-betes",
+   "frk-sci-mon-corps-bouge",
+   "frk-sci-des-objets-pour-faire",
+   "frk-sci-prendre-soin-de-moi",
+   "frk-sci-hiver-eau-et-glace",
+   "frk-sci-air-ombre-aimants",
+   "frk-sci-flotte-ou-coule",
+   "frk-sci-jardin-de-la-classe",
+   "frk-sci-attention-danger",
+   "frk-sci-les-animaux",
+   "frk-sci-proteger-la-nature"
+  ]
+ }
+}

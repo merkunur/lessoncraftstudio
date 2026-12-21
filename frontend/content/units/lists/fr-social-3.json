@@ -1,0 +1,754 @@
+{
+ "$comment": "French social year, CE2 (3), from docs/daily-teaching-system/year/YEAR-ADAPT.fr.social.md. A lesson with \"needs\" waits for the new page of that number (unit = the sheet of that page, set by prefer once it exists); kind sibling = a type that must first be made native for fr. kind, unit and line are notes for the builder; ST.* in line = goals of the 2026 programme Sciences et technologie, not yet in the registry.",
+ "units": [
+  {
+   "id": "fr3-soc-prehistoire",
+   "slug": "paleolithique-neolithique-prehistoire-ce2",
+   "title": "La Préhistoire : Paléolithique et Néolithique",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Préhistoire CE2 : Paléolithique, Néolithique | Séquence",
+   "metaDescription": "Histoire CE2 : {L} leçons en {W} semaines pour suivre les chasseurs-cueilleurs, lire une peinture de grotte et comprendre ce que l'agriculture a changé.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:timeline-thousands-of-years",
+     "types": [
+      "G3-232"
+     ],
+     "id": "avant-et-apres-jesus-christ",
+     "title": "Avant et après Jésus-Christ : lire les dates",
+     "kind": "sibling",
+     "line": "HG.CE2.H1.2"
+    },
+    {
+     "point": "3:paleolithic-hunter-gatherers",
+     "needs": "fr-social-67",
+     "id": "chasseurs-cueilleurs-et-nomades",
+     "title": "Chasseurs-cueilleurs et nomades au Paléolithique",
+     "kind": "needs",
+     "line": "HG.CE2.H1.1 HG.CE2.H1.3"
+    },
+    {
+     "point": "3:fire-and-stone-tools",
+     "needs": "fr-social-68",
+     "id": "le-feu-et-les-outils",
+     "title": "Le feu et les outils de pierre",
+     "kind": "needs",
+     "line": "HG.CE2.H1.3"
+    },
+    {
+     "point": "3:read-a-cave-painting",
+     "needs": "fr-social-69",
+     "id": "lire-une-peinture-de-grotte",
+     "title": "Lascaux, Chauvet : lire une peinture de grotte",
+     "kind": "needs",
+     "line": "HG.CE2.H1.4"
+    },
+    {
+     "point": "3:first-farmers",
+     "needs": "fr-social-70",
+     "id": "les-premiers-paysans",
+     "title": "Les premiers paysans : villages, champs, troupeaux",
+     "kind": "needs",
+     "line": "HG.CE2.H1.2"
+    },
+    {
+     "point": "3:stone-age",
+     "types": [
+      "G3-734"
+     ],
+     "id": "paleolithique-ou-neolithique",
+     "title": "Paléolithique ou Néolithique ? Je compare",
+     "kind": "sibling",
+     "line": "HG.CE2.H1.5"
+    },
+    {
+     "point": "3:otzi-and-first-metals",
+     "needs": "fr-social-71",
+     "id": "otzi",
+     "title": "Ötzi, l'homme des glaces, et les premiers métaux",
+     "kind": "needs",
+     "line": "HG.CE2.H1.2"
+    }
+   ]
+  },
+  {
+   "id": "fr3-soc-ou-vit-on-en-france",
+   "slug": "population-france-villes-fleuves-montagnes-ce2",
+   "title": "Où vit-on en France ?",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Carte de France CE2 : fleuves et villes | Séquence",
+   "metaDescription": "Géographie CE2 : {L} leçons en {W} semaines pour placer montagnes, fleuves et grandes villes, situer l'outre-mer et lire où vivent beaucoup ou peu d'habitants.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:mountains-of-france",
+     "needs": "fr-social-72",
+     "id": "les-montagnes-de-france",
+     "title": "Les montagnes de France",
+     "kind": "needs",
+     "line": "HG.CE2.G1.4"
+    },
+    {
+     "point": "3:rivers-of-france",
+     "needs": "fr-social-73",
+     "id": "les-grands-fleuves-de-france",
+     "title": "Garonne, Loire, Seine, Rhône, Rhin, Maroni",
+     "kind": "needs",
+     "line": "HG.CE2.G1.4"
+    },
+    {
+     "point": "3:five-biggest-cities-of-france",
+     "needs": "fr-social-74",
+     "id": "les-cinq-plus-grandes-agglomerations",
+     "title": "Les cinq plus grandes agglomérations",
+     "kind": "needs",
+     "line": "HG.CE2.G1.3"
+    },
+    {
+     "point": "3:overseas-france",
+     "needs": "fr-social-75",
+     "id": "la-france-d-outre-mer",
+     "title": "La France d'outre-mer",
+     "kind": "needs",
+     "line": "HG.CE2.G1.1 HG.CE2.G1.4"
+    },
+    {
+     "point": "3:many-or-few-people-in-france",
+     "needs": "fr-social-76",
+     "id": "beaucoup-ou-peu-d-habitants",
+     "title": "Beaucoup ou peu d'habitants ?",
+     "kind": "needs",
+     "line": "HG.CE2.G1.1 HG.CE2.G1.2"
+    }
+   ]
+  },
+  {
+   "id": "fr3-soc-president-maire-devise",
+   "slug": "president-maire-devise-vote-ce2",
+   "title": "Le président, le maire et la devise",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "EMC CE2 : le maire et le président | Séquence",
+   "metaDescription": "Enseignement moral et civique CE2 : {L} leçons en {W} semaines pour savoir qui est élu et pourquoi, découvrir la mairie, voter en classe et relire la devise.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:president-of-the-republic",
+     "needs": "fr-social-77",
+     "id": "le-president-de-la-republique",
+     "title": "Le président de la République",
+     "kind": "needs",
+     "line": "EMC.CE2.2.1"
+    },
+    {
+     "point": "3:mayor-and-council",
+     "types": [
+      "G3-415"
+     ],
+     "id": "le-maire-et-le-conseil-municipal",
+     "title": "Le maire et le conseil municipal",
+     "kind": "sibling",
+     "line": "EMC.CE2.2.2"
+    },
+    {
+     "point": "3:at-the-town-hall",
+     "needs": "fr-social-78",
+     "id": "a-la-mairie",
+     "title": "À la mairie : état civil, école, environnement",
+     "kind": "needs",
+     "line": "EMC.CE2.2.2 EMC.CE2.1.2"
+    },
+    {
+     "point": "3:ways-to-decide",
+     "types": [
+      "G3-709"
+     ],
+     "id": "elire-un-delegue",
+     "title": "Élire une déléguée, un délégué",
+     "kind": "sibling",
+     "line": "EMC.CE2.1.1 EMC.CE2.2.1"
+    },
+    {
+     "point": "3:the-three-words-together",
+     "needs": "fr-social-79",
+     "id": "trois-mots-qui-vont-ensemble",
+     "title": "Liberté, Égalité, Fraternité : trois mots qui vont ensemble",
+     "kind": "needs",
+     "line": "EMC.CE2.2.3"
+    }
+   ]
+  },
+  {
+   "id": "fr3-soc-vivre-a-rome",
+   "slug": "rome-antique-monuments-vie-quotidienne-ce2",
+   "title": "Vivre à Rome",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Rome antique CE2 : vie quotidienne | Séquence",
+   "metaDescription": "Histoire CE2 : {L} leçons en {W} semaines pour entrer dans une maison romaine, dire à quoi servait chaque monument et découvrir une société inégale.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:daily-life-in-rome",
+     "needs": "fr-social-80",
+     "id": "se-loger-se-nourrir-se-divertir",
+     "title": "Se loger, se nourrir, se déplacer, se divertir",
+     "kind": "needs",
+     "line": "HG.CE2.H2.1"
+    },
+    {
+     "point": "3:monuments-of-rome",
+     "needs": "fr-social-81",
+     "id": "forum-thermes-aqueduc",
+     "title": "Forum, thermes, amphithéâtre, aqueduc : à quoi ça sert ?",
+     "kind": "needs",
+     "line": "HG.CE2.H2.5"
+    },
+    {
+     "point": "3:roman-society",
+     "needs": "fr-social-82",
+     "id": "citoyens-femmes-esclaves",
+     "title": "Citoyens, femmes, étrangers, esclaves : une société inégale",
+     "kind": "needs",
+     "line": "HG.CE2.H2.2"
+    },
+    {
+     "point": "3:map-of-the-roman-empire",
+     "needs": "fr-social-83",
+     "id": "la-carte-de-l-empire",
+     "title": "La carte de l'Empire romain",
+     "kind": "needs",
+     "line": "HG.CE2.H2.3 HG.CE2.H2.6 HG.CE2.H2.7"
+    }
+   ]
+  },
+  {
+   "id": "fr3-soc-gaule-romaine",
+   "slug": "gaule-romaine-alesia-gallo-romain-ce2",
+   "title": "La Gaule romaine",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Gaule romaine CE2 : Alésia, gallo-romain | Séquence",
+   "metaDescription": "Histoire CE2 : {L} leçons en {W} semaines pour raconter Alésia, visiter une ville de la Gaule romaine et trouver ce qui est gaulois, romain ou les deux.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:alesia-caesar-augustus",
+     "needs": "fr-social-84",
+     "id": "alesia-de-cesar-a-auguste",
+     "title": "Alésia, 52 av. J.-C. : de César à Auguste",
+     "kind": "needs",
+     "line": "HG.CE2.H2.7 HG.CE2.H2.8"
+    },
+    {
+     "point": "3:towns-of-roman-gaul",
+     "needs": "fr-social-85",
+     "id": "une-ville-de-la-gaule-romaine",
+     "title": "Une ville et une villa de la Gaule romaine",
+     "kind": "needs",
+     "line": "HG.CE2.H2.4"
+    },
+    {
+     "point": "3:gaulish-roman-or-both",
+     "needs": "fr-social-86",
+     "id": "gaulois-romain-ou-les-deux",
+     "title": "Gaulois, romain ou les deux ?",
+     "kind": "needs",
+     "line": "HG.CE2.H2.8"
+    },
+    {
+     "point": "3:site-visit-sheet",
+     "needs": "fr-social-87",
+     "id": "ma-fiche-de-visite",
+     "title": "Ma fiche de visite : un site près de chez nous",
+     "kind": "needs",
+     "line": "HG.CE2.H2.4 HG.CE2.H1.4"
+    }
+   ]
+  },
+  {
+   "id": "fr3-soc-se-loger-en-france",
+   "slug": "se-loger-centre-ville-lotissement-village-ce2",
+   "title": "Se loger en France",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Se loger en France CE2 : paysages | Séquence",
+   "metaDescription": "Géographie CE2 : {L} leçons en {W} semaines pour lire cinq paysages où l'on habite, du centre-ville au village, puis décrire et comparer son propre quartier.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:where-people-live-landscapes",
+     "needs": "fr-social-88",
+     "unit": "Centre-ville",
+     "id": "le-centre-ville-historique",
+     "title": "Le centre-ville historique",
+     "kind": "needs",
+     "line": "HG.CE2.G2.1 HG.CE2.G2.2"
+    },
+    {
+     "point": "3:where-people-live-landscapes",
+     "needs": "fr-social-88",
+     "unit": "Grand ensemble et quartier récent",
+     "id": "grand-ensemble-et-quartier-recent",
+     "title": "Le grand ensemble et le quartier récent",
+     "kind": "needs",
+     "line": "HG.CE2.G2.1 HG.CE2.G2.2"
+    },
+    {
+     "point": "3:where-people-live-landscapes",
+     "needs": "fr-social-88",
+     "unit": "Lotissement",
+     "id": "le-lotissement-pavillonnaire",
+     "title": "Le lotissement pavillonnaire",
+     "kind": "needs",
+     "line": "HG.CE2.G2.1 HG.CE2.G2.2"
+    },
+    {
+     "point": "3:where-people-live-landscapes",
+     "needs": "fr-social-88",
+     "unit": "Village",
+     "id": "le-village",
+     "title": "Le village",
+     "kind": "needs",
+     "line": "HG.CE2.G2.1 HG.CE2.G2.2"
+    },
+    {
+     "point": "3:compare-two-neighbourhoods",
+     "needs": "fr-social-89",
+     "id": "deux-quartiers-deux-paysages",
+     "title": "Deux quartiers, deux paysages : je compare avec le mien",
+     "kind": "needs",
+     "line": "HG.CE2.G2.1 HG.CE2.G2.2"
+    },
+    {
+     "point": "3:our-district",
+     "types": [
+      "G3-413"
+     ],
+     "id": "notre-quartier-sur-le-plan",
+     "title": "Notre quartier sur le plan",
+     "kind": "sibling",
+     "line": "HG.CE2.G2.2"
+    }
+   ]
+  },
+  {
+   "id": "fr3-soc-premiers-capetiens",
+   "slug": "hugues-capet-capetiens-sacre-royaume-ce2",
+   "title": "Le royaume de France : les Capétiens",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Les Capétiens CE2 : Hugues Capet, sacre | Séquence",
+   "metaDescription": "Histoire CE2 : {L} leçons en {W} semaines pour comprendre l'élection de 987, décrire le sacre et suivre sur les cartes un domaine royal qui grandit.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:hugues-capet-987",
+     "needs": "fr-social-90",
+     "id": "987-hugues-capet",
+     "title": "987 : Hugues Capet devient roi",
+     "kind": "needs",
+     "line": "HG.CE2.H3.1 HG.CE2.H3.6"
+    },
+    {
+     "point": "3:coronation-at-reims",
+     "needs": "fr-social-91",
+     "id": "le-sacre-a-reims",
+     "title": "Le sacre à Reims",
+     "kind": "needs",
+     "line": "HG.CE2.H3.4 HG.CE2.H3.2"
+    },
+    {
+     "point": "3:royal-lands-on-three-maps",
+     "needs": "fr-social-92",
+     "id": "le-domaine-royal-grandit",
+     "title": "Le domaine royal grandit : trois cartes",
+     "kind": "needs",
+     "line": "HG.CE2.H3.3 HG.CE2.H3.1"
+    },
+    {
+     "point": "3:figures-of-the-kingdom",
+     "needs": "fr-social-93",
+     "unit": "Philippe Auguste",
+     "id": "philippe-auguste",
+     "title": "Philippe Auguste, un roi bâtisseur",
+     "kind": "needs",
+     "line": "HG.CE2.H3.6 HG.CE2.H3.5"
+    },
+    {
+     "point": "3:figures-of-the-kingdom",
+     "needs": "fr-social-93",
+     "unit": "Aliénor d'Aquitaine et Blanche de Castille",
+     "id": "alienor-et-blanche",
+     "title": "Aliénor d'Aquitaine et Blanche de Castille",
+     "kind": "needs",
+     "line": "HG.CE2.H3.6"
+    }
+   ]
+  },
+  {
+   "id": "fr3-soc-travailler-en-france",
+   "slug": "travailler-usine-champs-commerces-tourisme-ce2",
+   "title": "Travailler en France",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Travailler en France CE2 : paysages | Séquence",
+   "metaDescription": "Géographie CE2 : {L} leçons en {W} semaines pour lire les paysages de l'usine, des champs, des magasins, des bureaux et des vacances, et les métiers qu'on voit.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:work-landscapes",
+     "needs": "fr-social-94",
+     "unit": "Paysage agricole",
+     "id": "le-paysage-agricole",
+     "title": "Champs, vignes, élevages : le paysage agricole",
+     "kind": "needs",
+     "line": "HG.CE2.G3.1 HG.CE2.G3.2"
+    },
+    {
+     "point": "3:grain-to-bread",
+     "types": [
+      "G3-716"
+     ],
+     "id": "du-ble-au-pain",
+     "title": "Du blé au pain : du champ à la boulangerie",
+     "kind": "sibling",
+     "line": "HG.CE2.G3.1"
+    },
+    {
+     "point": "3:work-landscapes",
+     "needs": "fr-social-94",
+     "unit": "Paysage industriel",
+     "id": "le-paysage-industriel",
+     "title": "Usine et port : le paysage industriel",
+     "kind": "needs",
+     "line": "HG.CE2.G3.1 HG.CE2.G3.2"
+    },
+    {
+     "point": "3:work-landscapes",
+     "needs": "fr-social-94",
+     "unit": "Commerces et bureaux",
+     "id": "zone-commerciale-et-quartier-d-affaires",
+     "title": "Zone commerciale et quartier d'affaires",
+     "kind": "needs",
+     "line": "HG.CE2.G3.1 HG.CE2.G3.2"
+    },
+    {
+     "point": "3:work-landscapes",
+     "needs": "fr-social-94",
+     "unit": "Station touristique",
+     "id": "la-station-touristique",
+     "title": "À la mer, à la montagne : la station touristique",
+     "kind": "needs",
+     "line": "HG.CE2.G3.1 HG.CE2.G3.2"
+    },
+    {
+     "point": "3:jobs-for-everyone",
+     "types": [
+      "G3-429"
+     ],
+     "id": "tous-les-metiers-pour-tous",
+     "title": "Tous les métiers, pour les femmes et les hommes",
+     "kind": "sibling",
+     "line": "HG.CE2.G3.1 EV.CE2.3.3"
+    }
+   ]
+  },
+  {
+   "id": "fr3-soc-roi-et-guerre-de-cent-ans",
+   "slug": "pouvoir-roi-guerre-de-cent-ans-valois-ce2",
+   "title": "Le roi affirme son autorité : Capétiens et Valois",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Guerre de Cent Ans CE2 : rois, Valois | Séquence",
+   "metaDescription": "Histoire CE2 : {L} leçons en {W} semaines pour citer les moyens du pouvoir royal, raconter la guerre de Cent Ans et placer rois et reines sur la frise.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:how-the-king-ruled",
+     "needs": "fr-social-95",
+     "id": "impots-monnaie-justice-armee",
+     "title": "Impôts, monnaie, justice, armée : comment le roi gouverne",
+     "kind": "needs",
+     "line": "HG.CE2.H3.2 HG.CE2.H3.5"
+    },
+    {
+     "point": "3:hundred-years-war",
+     "needs": "fr-social-96",
+     "id": "la-guerre-de-cent-ans",
+     "title": "La guerre de Cent Ans",
+     "kind": "needs",
+     "line": "HG.CE2.H3.1"
+    },
+    {
+     "point": "3:figures-of-the-kingdom",
+     "needs": "fr-social-93",
+     "unit": "Jeanne d'Arc et Charles VII",
+     "id": "jeanne-d-arc-et-charles-vii",
+     "title": "Jeanne d'Arc et Charles VII",
+     "kind": "needs",
+     "line": "HG.CE2.H3.6 HG.CE2.H3.1"
+    },
+    {
+     "point": "3:capetians-and-valois-frieze",
+     "needs": "fr-social-97",
+     "id": "capetiens-et-valois-sur-la-frise",
+     "title": "Capétiens et Valois sur la frise",
+     "kind": "needs",
+     "line": "HG.CE2.H3.6"
+    },
+    {
+     "point": "3:history-in-media",
+     "types": [
+      "G3-418"
+     ],
+     "id": "les-chevaliers-au-cinema",
+     "title": "Les chevaliers au cinéma : vrai ou inventé ?",
+     "kind": "sibling",
+     "line": "HG.CE2.H3.6"
+    }
+   ]
+  },
+  {
+   "id": "fr3-soc-bien-commun",
+   "slug": "bien-commun-associations-information-ce2",
+   "title": "Le bien commun : agir pour tout le monde",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "EMC CE2 : le bien commun, l'information | Séquence",
+   "metaDescription": "Enseignement moral et civique CE2 : {L} leçons en {W} semaines pour distinguer son intérêt et celui de tous, connaître ceux qui aident et s'informer.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:majority-decides-vote",
+     "types": [
+      "G2-747"
+     ],
+     "id": "la-majorite-et-les-autres",
+     "title": "La majorité décide : et les autres ?",
+     "kind": "sibling",
+     "line": "EMC.CE2.1.1"
+    },
+    {
+     "point": "3:see-a-question-differently",
+     "types": [
+      "G3-789"
+     ],
+     "id": "une-question-plusieurs-avis",
+     "title": "Une question, plusieurs avis : l'intérêt de tous",
+     "kind": "sibling",
+     "line": "EMC.CE2.1.1 EMC.CE2.1.3"
+    },
+    {
+     "point": "3:who-helps-in-society",
+     "types": [
+      "G3-238"
+     ],
+     "id": "qui-est-au-service-de-tous",
+     "title": "Pompiers, police, hôpital, école : au service de tous",
+     "kind": "sibling",
+     "line": "EMC.CE2.1.2 EMC.CE2.1.3"
+    },
+    {
+     "point": "3:nonprofits-civic-groups",
+     "types": [
+      "G3-898"
+     ],
+     "id": "les-associations",
+     "title": "Les associations : s'engager ensemble",
+     "kind": "sibling",
+     "line": "EMC.CE2.1.2"
+    },
+    {
+     "point": "3:school-for-every-child",
+     "needs": "fr-social-98",
+     "id": "l-ecole-pour-tous",
+     "title": "L'école pour toutes et tous : hier, aujourd'hui, ailleurs",
+     "kind": "needs",
+     "line": "EMC.CE2.1.3 EV.CE2.3.1"
+    },
+    {
+     "point": "3:news-five-questions",
+     "types": [
+      "G3-241"
+     ],
+     "id": "qui-quoi-ou-quand-pourquoi",
+     "title": "Qui, quoi, où, quand, pourquoi : une information",
+     "kind": "sibling",
+     "line": "EMC.CE2.1.3"
+    }
+   ]
+  },
+  {
+   "id": "fr3-soc-mes-droits-mon-corps",
+   "slug": "droits-enfant-consentement-aide-119-ce2",
+   "title": "Mes droits, mon corps, mon accord",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "EVAR CE2 : consentement et droits | Séquence",
+   "metaDescription": "Vie affective et relationnelle CE2 : {L} leçons en {W} semaines pour connaître ses droits, dire oui ou non, respecter un refus et savoir demander de l'aide.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:strengths-and-supports",
+     "types": [
+      "G3-802"
+     ],
+     "id": "mes-forces-mes-appuis",
+     "title": "Mes forces, mes appuis",
+     "kind": "sibling",
+     "line": "EV.CE2.1.2 EV.CE2.1.1"
+    },
+    {
+     "point": "3:parts-of-wellness",
+     "types": [
+      "G3-803"
+     ],
+     "id": "etre-en-bonne-sante",
+     "title": "Être en bonne santé : le corps, la tête, les autres",
+     "kind": "sibling",
+     "line": "EV.CE2.1.1 EV.CE2.1.3"
+    },
+    {
+     "point": "3:childrens-rights",
+     "types": [
+      "G3-708"
+     ],
+     "id": "la-convention-des-droits-de-l-enfant",
+     "title": "La Convention internationale des droits de l'enfant",
+     "kind": "sibling",
+     "line": "EV.CE2.3.1 EV.CE2.3.2"
+    },
+    {
+     "point": "3:consent-yes-no-not-sure",
+     "needs": "fr-social-99",
+     "id": "oui-non-je-ne-sais-pas",
+     "title": "Oui, non, je ne sais pas : le consentement",
+     "kind": "needs",
+     "line": "EV.CE2.2.1 EV.CE2.2.2"
+    },
+    {
+     "point": "3:good-and-bad-secrets",
+     "types": [
+      "G3-728"
+     ],
+     "id": "bon-secret-mauvais-secret",
+     "title": "Bon secret, mauvais secret : j'en parle",
+     "kind": "sibling",
+     "line": "EV.CE2.2.3 EV.CE2.2.5"
+    },
+    {
+     "point": "3:who-can-help",
+     "types": [
+      "G3-608"
+     ],
+     "id": "a-qui-demander-de-l-aide",
+     "title": "À qui demander de l'aide ?",
+     "kind": "sibling",
+     "line": "EV.CE2.2.4 EV.CE2.1.4 EV.CE2.2.5"
+    },
+    {
+     "point": "3:support-and-acceptance",
+     "types": [
+      "G3-878"
+     ],
+     "id": "chacun-a-sa-place",
+     "title": "Chacune, chacun a sa place dans le groupe",
+     "kind": "sibling",
+     "line": "EV.CE2.3.3 EV.CE2.2.6"
+    },
+    {
+     "point": "3:respond-to-bullying",
+     "types": [
+      "G3-969"
+     ],
+     "id": "cible-auteur-temoin",
+     "title": "Cible, auteur, témoin : agir contre le harcèlement",
+     "kind": "sibling",
+     "line": "EV.CE2.2.5 EV.CE2.2.6"
+    }
+   ]
+  },
+  {
+   "id": "fr3-soc-en-securite",
+   "slug": "velo-route-premiers-secours-incendie-ce2",
+   "title": "À vélo, à la maison : prévenir et porter secours",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Sécurité routière CE2 : vélo et secours | Séquence",
+   "metaDescription": "Enseignement moral et civique CE2 : {L} leçons en {W} semaines pour vérifier son vélo, prévoir les dangers de la rue et soigner une petite blessure.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:safe-bicycle",
+     "types": [
+      "G3-731"
+     ],
+     "id": "un-velo-bien-equipe",
+     "title": "Un vélo bien équipé",
+     "kind": "sibling",
+     "line": "EMC.CE2.1.3"
+    },
+    {
+     "point": "3:cycling-signs-and-rules",
+     "types": [
+      "G3-214"
+     ],
+     "id": "les-panneaux-du-cycliste",
+     "title": "Les panneaux et les règles du cycliste",
+     "kind": "sibling",
+     "line": "EMC.CE2.1.3"
+    },
+    {
+     "point": "3:anticipate-traffic-dangers",
+     "types": [
+      "G3-732"
+     ],
+     "id": "prevoir-le-danger",
+     "title": "Prévoir le danger : l'angle mort, la portière",
+     "kind": "sibling",
+     "line": "EMC.CE2.1.3"
+    },
+    {
+     "point": "3:first-aid-small-injuries",
+     "types": [
+      "G3-887"
+     ],
+     "id": "les-premiers-gestes",
+     "title": "Les premiers gestes pour une petite blessure",
+     "kind": "sibling",
+     "line": "EMC.CE2.1.3"
+    },
+    {
+     "point": "3:fire-escape-plan",
+     "types": [
+      "G3-607"
+     ],
+     "id": "en-cas-d-incendie",
+     "title": "En cas d'incendie : sortir ou se protéger",
+     "kind": "sibling",
+     "line": "EMC.CE2.1.3"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "3": [
+   "fr3-soc-prehistoire",
+   "fr3-soc-ou-vit-on-en-france",
+   "fr3-soc-president-maire-devise",
+   "fr3-soc-vivre-a-rome",
+   "fr3-soc-gaule-romaine",
+   "fr3-soc-se-loger-en-france",
+   "fr3-soc-premiers-capetiens",
+   "fr3-soc-travailler-en-france",
+   "fr3-soc-roi-et-guerre-de-cent-ans",
+   "fr3-soc-bien-commun",
+   "fr3-soc-mes-droits-mon-corps",
+   "fr3-soc-en-securite"
+  ]
+ }
+}

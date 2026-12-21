@@ -1,0 +1,672 @@
+{
+ "$comment": "French social year, GS (K), from docs/daily-teaching-system/year/YEAR-ADAPT.fr.social.md. A lesson with \"needs\" waits for the new page of that number (unit = the sheet of that page, set by prefer once it exists); kind sibling = a type that must first be made native for fr. kind, unit and line are notes for the builder; ST.* in line = goals of the 2026 programme Sciences et technologie, not yet in the registry.",
+ "units": [
+  {
+   "id": "frk-soc-vivre-ensemble-a-l-ecole",
+   "slug": "rentree-vivre-ensemble-ecole-grande-section",
+   "title": "La rentrée : vivre ensemble à l'école",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "La rentrée en GS : règles de vie | Séquence",
+   "metaDescription": "Vivre ensemble GS : {L} leçons en {W} semaines pour découvrir qui travaille à l'école, à quoi sert chaque lieu, et décider ensemble des règles de vie.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:class-rules",
+     "types": [
+      "K-712"
+     ],
+     "id": "nos-regles-de-vie",
+     "title": "Nos règles de vie",
+     "kind": "sibling",
+     "line": "C1.0.8"
+    },
+    {
+     "point": "K:school-helpers",
+     "types": [
+      "K-961"
+     ],
+     "id": "qui-travaille-a-l-ecole",
+     "title": "Qui travaille à l'école ?",
+     "kind": "sibling",
+     "line": "C1.0.1"
+    },
+    {
+     "point": "K:places-on-the-school-map",
+     "types": [
+      "K-981"
+     ],
+     "id": "les-lieux-de-l-ecole",
+     "title": "Les lieux de l'école : qu'y fait-on ?",
+     "kind": "sibling",
+     "line": "C1.0.1 C1.5.2.M5.14"
+    },
+    {
+     "point": "K:take-turns-share",
+     "types": [
+      "K-713"
+     ],
+     "id": "chacun-son-tour",
+     "title": "Chacun son tour, on partage",
+     "kind": "sibling",
+     "line": "C1.0.8 EV.M5.3.3"
+    },
+    {
+     "point": "K:put-materials-back",
+     "types": [
+      "K-871"
+     ],
+     "id": "je-range-je-prends-soin",
+     "title": "Je range et je prends soin du matériel",
+     "kind": "sibling",
+     "line": "C1.0.4 C1.0.8"
+    },
+    {
+     "point": "K:children-conference",
+     "types": [
+      "K-966"
+     ],
+     "id": "on-vote",
+     "title": "On choisit ensemble : le vote de la classe",
+     "kind": "sibling",
+     "line": "C1.0.2 C1.0.5"
+    }
+   ]
+  },
+  {
+   "id": "frk-soc-le-jour-la-semaine",
+   "slug": "jour-nuit-jours-semaine-date-grande-section",
+   "title": "Ma journée, ma semaine, la date",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Jours de la semaine en GS : la date | Séquence",
+   "metaDescription": "Se repérer dans le temps GS : {L} leçons en {W} semaines pour ranger les moments de la journée et les jours, dire hier, aujourd'hui, demain et lire la date.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:day-night",
+     "types": [
+      "K-208"
+     ],
+     "id": "le-jour-et-la-nuit",
+     "title": "Le jour et la nuit",
+     "kind": "existing",
+     "line": "C1.5.1.M5.7 C1.5.1.M4.1"
+    },
+    {
+     "point": "K:my-day",
+     "types": [
+      "K-886"
+     ],
+     "id": "ma-journee",
+     "title": "Ma journée, du matin au soir",
+     "kind": "sibling",
+     "line": "C1.5.1.M5.7 C1.5.1.M5.10"
+    },
+    {
+     "point": "K:days-of-week",
+     "types": [
+      "K-321",
+      "K-337"
+     ],
+     "id": "les-sept-jours",
+     "title": "Les sept jours de la semaine",
+     "kind": "existing",
+     "line": "C1.5.1.M5.1 C1.5.1.M4.3"
+    },
+    {
+     "point": "K:yesterday-today-tomorrow",
+     "needs": "fr-social-1",
+     "id": "hier-aujourd-hui-demain",
+     "title": "Hier, aujourd'hui, demain",
+     "kind": "needs",
+     "line": "C1.5.1.M5.2 C1.5.1.M5.1"
+    },
+    {
+     "point": "K:say-the-date",
+     "needs": "fr-social-2",
+     "id": "la-date-du-jour",
+     "title": "La date : le jour, le nombre, le mois",
+     "kind": "needs",
+     "line": "C1.5.1.M5.3 C1.5.1.M5.4"
+    }
+   ]
+  },
+  {
+   "id": "frk-soc-mes-emotions-mes-amis",
+   "slug": "emotions-amitie-mots-gentils-grande-section",
+   "title": "Mes émotions, mes amis",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Les émotions en GS : amis et sentiments | Séquence",
+   "metaDescription": "Vivre ensemble GS : {L} leçons en {W} semaines pour nommer ses émotions, retrouver son calme, se faire un ami et comprendre ce que font les mots.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:feelings",
+     "types": [
+      "K-319",
+      "K-334"
+     ],
+     "id": "je-nomme-mes-emotions",
+     "title": "Joie, colère, peur, tristesse : je nomme mes émotions",
+     "kind": "existing",
+     "line": "EV.M5.1.1 EV.M4.1.3"
+    },
+    {
+     "point": "K:feelings-and-what-helps",
+     "types": [
+      "K-872"
+     ],
+     "id": "nous-ne-ressentons-pas-pareil",
+     "title": "Nous ne ressentons pas tous la même chose",
+     "kind": "sibling",
+     "line": "EV.M5.1.2 C1.0.10"
+    },
+    {
+     "point": "K:calm-down",
+     "types": [
+      "K-708"
+     ],
+     "id": "retrouver-mon-calme",
+     "title": "Retrouver mon calme et demander de l'aide",
+     "kind": "sibling",
+     "line": "C1.0.10 EV.M5.1.3"
+    },
+    {
+     "point": "K:making-a-new-friend",
+     "types": [
+      "K-807"
+     ],
+     "id": "aller-vers-l-autre",
+     "title": "Aller vers l'autre : « Tu veux jouer ? »",
+     "kind": "sibling",
+     "line": "EV.M5.2.3"
+    },
+    {
+     "point": "K:friendship-and-other-feelings",
+     "needs": "fr-social-3",
+     "id": "c-est-quoi-un-ami",
+     "title": "C'est quoi, un ami ? L'amitié, l'amour",
+     "kind": "needs",
+     "line": "EV.M5.2.1 EV.M5.2.2"
+    },
+    {
+     "point": "K:kind-words",
+     "types": [
+      "K-709"
+     ],
+     "id": "les-mots-qui-font-du-bien",
+     "title": "Les mots qui font du bien, les mots qui blessent",
+     "kind": "sibling",
+     "line": "EV.M5.3.2 C1.0.9"
+    }
+   ]
+  },
+  {
+   "id": "frk-soc-me-reperer-dans-l-ecole",
+   "slug": "se-reperer-classe-plan-parcours-grande-section",
+   "title": "Se repérer dans la classe et dans l'école",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Se repérer dans l'espace en GS : le plan | Séquence",
+   "metaDescription": "Se repérer dans l'espace GS : {L} leçons en {W} semaines pour situer sa gauche et sa droite, passer de l'objet au plan, coder un parcours et le raconter.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:my-left-my-right",
+     "needs": "fr-social-4",
+     "id": "ma-gauche-ma-droite",
+     "title": "Ma gauche, ma droite",
+     "kind": "needs",
+     "line": "C1.5.2.M5.3 C1.5.2.M5.5"
+    },
+    {
+     "point": "K:birds-eye-view",
+     "types": [
+      "K-377"
+     ],
+     "id": "vu-de-cote-vu-de-dessus",
+     "title": "Vu de côté, vu de dessus",
+     "kind": "existing",
+     "line": "C1.5.2.M5.13"
+    },
+    {
+     "point": "K:birds-eye-view",
+     "types": [
+      "K-563",
+      "K-794"
+     ],
+     "id": "le-plan-de-la-chambre",
+     "title": "De la maquette au plan : la chambre vue de dessus",
+     "kind": "sibling",
+     "line": "C1.5.2.M5.9 C1.5.2.M5.13"
+    },
+    {
+     "point": "K:treasure-map-for-a-friend",
+     "types": [
+      "K-183"
+     ],
+     "id": "la-carte-au-tresor",
+     "title": "Une carte au trésor pour un camarade",
+     "kind": "sibling",
+     "line": "C1.5.2.M5.13 C1.5.2.M5.10"
+    },
+    {
+     "point": "K:arrow-code-paths",
+     "types": [
+      "K-958"
+     ],
+     "id": "le-parcours-flechu",
+     "title": "Le parcours fléché",
+     "kind": "sibling",
+     "line": "C1.5.2.M5.8 C1.5.2.M5.11"
+    },
+    {
+     "point": "K:gym-course-on-paper",
+     "needs": "fr-social-5",
+     "id": "le-parcours-de-motricite",
+     "title": "Notre parcours de motricité : je le fais, je le dessine, je le raconte",
+     "kind": "needs",
+     "line": "C1.5.2.M5.4 C1.5.2.M5.8 C1.5.2.M5.10"
+    }
+   ]
+  },
+  {
+   "id": "frk-soc-l-annee-et-ses-saisons",
+   "slug": "mois-saisons-frise-annee-grande-section",
+   "title": "Les saisons, les mois, la frise de l'année",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Saisons et mois en GS : la frise | Séquence",
+   "metaDescription": "Se repérer dans le temps GS : {L} leçons en {W} semaines pour nommer les saisons et les mois, placer les moments de l'année sur une frise et les raconter.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:seasons",
+     "types": [
+      "K-322",
+      "K-338"
+     ],
+     "id": "les-quatre-saisons",
+     "title": "Les quatre saisons",
+     "kind": "existing",
+     "line": "C1.5.1.M5.6"
+    },
+    {
+     "point": "K:seasons",
+     "types": [
+      "K-339",
+      "K-341"
+     ],
+     "id": "la-roue-des-saisons",
+     "title": "La roue des saisons",
+     "kind": "existing",
+     "line": "C1.5.1.M5.6"
+    },
+    {
+     "point": "K:weather-temperature",
+     "types": [
+      "K-364",
+      "K-365"
+     ],
+     "id": "la-meteo-de-la-classe",
+     "title": "La météo de la classe",
+     "kind": "existing",
+     "line": "C1.5.1.M5.6 C1.6.2.M4.5"
+    },
+    {
+     "point": "K:months-and-birthdays",
+     "needs": "fr-social-6",
+     "id": "les-mois-et-les-anniversaires",
+     "title": "Les mois et les anniversaires de la classe",
+     "kind": "needs",
+     "line": "C1.5.1.M5.5 C1.5.1.M5.4"
+    },
+    {
+     "point": "K:school-year-frieze",
+     "needs": "fr-social-7",
+     "id": "la-frise-de-notre-annee",
+     "title": "La frise de notre année : rentrée, photo, galette, carnaval",
+     "kind": "needs",
+     "line": "C1.5.1.M5.9 C1.5.1.M5.10"
+    }
+   ]
+  },
+  {
+   "id": "frk-soc-avant-apres-longtemps",
+   "slug": "avant-apres-durees-sablier-grande-section",
+   "title": "Avant, après, longtemps",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Avant, après en GS : temps et durées | Séquence",
+   "metaDescription": "Se repérer dans le temps GS : {L} leçons en {W} semaines pour remettre une histoire en ordre, comparer des durées au sablier, découvrir un temps très lointain.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:story-sequencing",
+     "types": [
+      "K-379",
+      "K-381"
+     ],
+     "id": "l-histoire-dans-l-ordre",
+     "title": "L'histoire dans l'ordre",
+     "kind": "existing",
+     "line": "C1.5.1.M5.7 C1.5.1.M5.8"
+    },
+    {
+     "point": "K:already-done-when",
+     "needs": "fr-social-8",
+     "id": "ce-qui-etait-deja-fait",
+     "title": "Avant de partir, il avait déjà…",
+     "kind": "needs",
+     "line": "C1.5.1.M5.8 C1.5.1.M5.10"
+    },
+    {
+     "point": "K:long-or-short-time",
+     "needs": "fr-social-9",
+     "id": "avec-le-sablier",
+     "title": "Long ou court ? Avec le sablier",
+     "kind": "needs",
+     "line": "C1.5.1.M5.12 C1.5.1.M5.11"
+    },
+    {
+     "point": "K:long-ago-today",
+     "types": [
+      "K-716"
+     ],
+     "id": "autrefois-aujourd-hui",
+     "title": "Autrefois et aujourd'hui",
+     "kind": "sibling",
+     "line": "C1.5.1.M5.13"
+    },
+    {
+     "point": "K:very-long-ago",
+     "needs": "fr-social-10",
+     "id": "il-y-a-tres-longtemps",
+     "title": "Il y a très, très longtemps : dinosaure, château, grand-mère, moi",
+     "kind": "needs",
+     "line": "C1.5.1.M5.13"
+    }
+   ]
+  },
+  {
+   "id": "frk-soc-familles-et-differences",
+   "slug": "familles-ressemblances-differences-grande-section",
+   "title": "Ma famille, toi et moi",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "La famille en GS : pareils et différents | Séquence",
+   "metaDescription": "Vivre ensemble GS : {L} leçons en {W} semaines pour dire qui compte dans sa famille, voir que les familles sont variées et respecter ce qui nous distingue.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:family",
+     "types": [
+      "K-370",
+      "K-375"
+     ],
+     "id": "les-membres-de-la-famille",
+     "title": "Les membres de la famille",
+     "kind": "existing",
+     "line": "C1.5.1.M5.13 EV.M4.3.2"
+    },
+    {
+     "point": "K:many-kinds-of-families",
+     "types": [
+      "K-714"
+     ],
+     "id": "toutes-sortes-de-familles",
+     "title": "Toutes sortes de familles",
+     "kind": "sibling",
+     "line": "EV.M4.3.2"
+    },
+    {
+     "point": "K:me-and-a-friend",
+     "types": [
+      "K-887"
+     ],
+     "id": "toi-et-moi",
+     "title": "Toi et moi : pareils et différents",
+     "kind": "sibling",
+     "line": "EV.M5.3.1 EV.M5.3.2"
+    },
+    {
+     "point": "K:girls-and-boys-alike",
+     "needs": "fr-social-11",
+     "id": "filles-et-garcons",
+     "title": "Filles et garçons : ce qui est pareil, ce qui est différent",
+     "kind": "needs",
+     "line": "EV.M5.3.1"
+    },
+    {
+     "point": "K:everyone-learns-their-way",
+     "types": [
+      "K-852"
+     ],
+     "id": "chacun-sa-facon",
+     "title": "Chacun sa façon d'apprendre",
+     "kind": "sibling",
+     "line": "EV.M5.3.2 EV.M5.3.3 C1.0.7"
+    }
+   ]
+  },
+  {
+   "id": "frk-soc-autour-de-l-ecole",
+   "slug": "autour-ecole-rue-quartier-metiers-grande-section",
+   "title": "Autour de l'école : la rue, le quartier, le village",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Le quartier en GS : rue, métiers, plan | Séquence",
+   "metaDescription": "Se repérer dans l'espace GS : {L} leçons en {W} semaines pour observer maisons et commerces, lire un plan du quartier et traverser la rue avec un adulte.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:neighborhood-map",
+     "types": [
+      "K-723"
+     ],
+     "id": "le-plan-du-quartier",
+     "title": "Le plan du quartier",
+     "kind": "sibling",
+     "line": "C1.5.2.M5.14 C1.5.2.M5.9"
+    },
+    {
+     "point": "K:homes-near-school",
+     "needs": "fr-social-12",
+     "id": "maison-immeuble-ferme",
+     "title": "Maison, immeuble, ferme : où habite-t-on ?",
+     "kind": "needs",
+     "line": "C1.5.2.M5.16"
+    },
+    {
+     "point": "K:community-helpers",
+     "types": [
+      "K-213"
+     ],
+     "id": "les-metiers-et-leurs-outils",
+     "title": "Les métiers et leurs outils",
+     "kind": "existing",
+     "line": "C1.5.2.M5.14 EV.M4.3.1"
+    },
+    {
+     "point": "K:road-safety",
+     "types": [
+      "K-374",
+      "K-369"
+     ],
+     "id": "je-traverse-avec-un-adulte",
+     "title": "Je traverse la rue avec un adulte",
+     "kind": "existing",
+     "line": "C1.6.2.M5.11"
+    },
+    {
+     "point": "K:school-way-practice",
+     "types": [
+      "K-977"
+     ],
+     "id": "sur-le-chemin-de-l-ecole",
+     "title": "Sur le chemin de l'école : où traverser ?",
+     "kind": "sibling",
+     "line": "C1.6.2.M5.11 C1.5.2.M5.4"
+    },
+    {
+     "point": "K:safety-gear",
+     "types": [
+      "K-803"
+     ],
+     "id": "casque-ceinture-rehausseur",
+     "title": "Casque, ceinture, rehausseur",
+     "kind": "sibling",
+     "line": "C1.6.2.M5.11"
+    }
+   ]
+  },
+  {
+   "id": "frk-soc-la-terre-de-loin",
+   "slug": "terre-mer-montagne-planisphere-grande-section",
+   "title": "La Terre : mers, montagnes, pays chauds, pays froids",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Le planisphère en GS : terre et mer | Séquence",
+   "metaDescription": "Se repérer dans l'espace GS : {L} leçons en {W} semaines pour trouver terre et mer sur le globe, reconnaître des paysages et dessiner près et loin.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:land-and-water",
+     "types": [
+      "K-980"
+     ],
+     "id": "la-terre-et-la-mer",
+     "title": "La terre et la mer sur le globe et le planisphère",
+     "kind": "sibling",
+     "line": "C1.5.2.M5.6"
+    },
+    {
+     "point": "K:what-is-this-place-like",
+     "types": [
+      "K-982"
+     ],
+     "id": "mer-montagne-campagne-ville",
+     "title": "Mer, montagne, campagne, ville",
+     "kind": "sibling",
+     "line": "C1.5.2.M5.15 C1.5.2.M5.7"
+    },
+    {
+     "point": "K:hot-cold-places",
+     "types": [
+      "K-724"
+     ],
+     "id": "pays-chauds-pays-froids",
+     "title": "Régions chaudes, régions froides",
+     "kind": "sibling",
+     "line": "C1.5.2.M5.6 C1.5.2.M5.7"
+    },
+    {
+     "point": "K:transport-flying",
+     "types": [
+      "K-210"
+     ],
+     "id": "sur-terre-sur-l-eau-dans-l-air",
+     "title": "Voyager sur terre, sur l'eau, dans l'air",
+     "kind": "existing",
+     "line": "C1.5.2.M5.7"
+    },
+    {
+     "point": "K:near-and-far-in-a-picture",
+     "needs": "fr-social-13",
+     "id": "pres-et-loin",
+     "title": "Près et loin : dessiner un paysage",
+     "kind": "needs",
+     "line": "C1.5.2.M5.12"
+    }
+   ]
+  },
+  {
+   "id": "frk-soc-je-me-protege-je-coopere",
+   "slug": "dire-non-cooperer-adultes-confiance-grande-section",
+   "title": "Dire non, coopérer, demander de l'aide",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Dire non en GS : respect et confiance | Séquence",
+   "metaDescription": "Vivre ensemble GS : {L} leçons en {W} semaines pour demander avant de toucher, dire stop, trouver un adulte de confiance et réussir quelque chose ensemble.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "K:space-bubble",
+     "types": [
+      "K-710"
+     ],
+     "id": "ma-bulle",
+     "title": "Ma bulle : je demande avant",
+     "kind": "sibling",
+     "line": "EV.M5.3.2 EV.M4.2.6"
+    },
+    {
+     "point": "K:bullying-say-stop-help-tell",
+     "types": [
+      "K-808"
+     ],
+     "id": "je-dis-stop",
+     "title": "Je dis stop, j'aide, j'en parle",
+     "kind": "sibling",
+     "line": "EV.M4.2.7 EV.M5.3.3 C1.0.9"
+    },
+    {
+     "point": "K:trusted-adults",
+     "types": [
+      "K-707"
+     ],
+     "id": "mes-adultes-de-confiance",
+     "title": "Mes adultes de confiance",
+     "kind": "sibling",
+     "line": "EV.M4.2.2 EV.M4.2.3 EV.M4.2.5"
+    },
+    {
+     "point": "K:solve-a-toy-problem",
+     "types": [
+      "K-873"
+     ],
+     "id": "un-jouet-pour-deux",
+     "title": "Un jouet pour deux : trouver une solution",
+     "kind": "sibling",
+     "line": "C1.0.3 EV.M5.1.3 EV.M5.3.3"
+    },
+    {
+     "point": "K:helping-others",
+     "types": [
+      "K-786"
+     ],
+     "id": "aider-les-autres",
+     "title": "Aider les autres : qui a besoin de quoi ?",
+     "kind": "sibling",
+     "line": "EV.M5.3.3 C1.0.9"
+    },
+    {
+     "point": "K:big-questions",
+     "types": [
+      "K-785"
+     ],
+     "id": "l-atelier-philo",
+     "title": "L'atelier philo : grandir, c'est quoi ?",
+     "kind": "sibling",
+     "line": "C1.0.5 C1.0.6"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "frk-soc-vivre-ensemble-a-l-ecole",
+   "frk-soc-le-jour-la-semaine",
+   "frk-soc-mes-emotions-mes-amis",
+   "frk-soc-me-reperer-dans-l-ecole",
+   "frk-soc-l-annee-et-ses-saisons",
+   "frk-soc-avant-apres-longtemps",
+   "frk-soc-familles-et-differences",
+   "frk-soc-autour-de-l-ecole",
+   "frk-soc-la-terre-de-loin",
+   "frk-soc-je-me-protege-je-coopere"
+  ]
+ }
+}

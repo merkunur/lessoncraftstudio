@@ -1,0 +1,637 @@
+{
+ "$comment": "French science year, CE2 (3), from docs/daily-teaching-system/year/YEAR-ADAPT.fr.science.md. A lesson with \"needs\" waits for the new page of that number (unit = the sheet of that page, set by prefer once it exists); kind sibling = a type that must first be made native for fr. kind, unit and line are notes for the builder; ST.* in line = goals of the 2026 programme Sciences et technologie, not yet in the registry.",
+ "units": [
+  {
+   "id": "fr3-sci-solides-liquides-eau",
+   "slug": "solides-liquides-cycle-de-l-eau-ce2",
+   "title": "Solides, liquides et voyage de l'eau",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "États de l'eau CE2 : cycle de l'eau | Séquence",
+   "metaDescription": "Sciences CE2 : {L} leçons en {W} semaines pour dire ce qui distingue un solide d'un liquide, nommer les changements d'état et suivre l'eau dans la nature.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:solid-or-liquid",
+     "needs": "fr-science-52",
+     "id": "solide-ou-liquide",
+     "title": "Solide ou liquide ? Le miel, le sable, la farine",
+     "kind": "needs",
+     "line": "QM.1.C4 QM.1.A1 ST.CE2.M5"
+    },
+    {
+     "point": "3:level-water",
+     "needs": "fr-science-53",
+     "id": "la-surface-de-l-eau",
+     "title": "La surface de l'eau au repos est toujours horizontale",
+     "kind": "needs",
+     "line": "QM.1.C4 QM.1.C3 ST.CE2.M5"
+    },
+    {
+     "point": "3:changes-of-state",
+     "types": [
+      "G3-719"
+     ],
+     "id": "glace-eau-vapeur",
+     "title": "Glace, eau, vapeur : les changements d'état",
+     "kind": "sibling",
+     "line": "QM.1.A1 QM.1.C5 QM.1.C6 ST.CE2.M5"
+    },
+    {
+     "point": "2:evaporation-diary",
+     "types": [
+      "G2-744"
+     ],
+     "id": "ou-va-l-eau-de-la-flaque",
+     "title": "Où va l'eau de la flaque ?",
+     "kind": "sibling",
+     "line": "QM.1.C5 QM.1.A2 ST.CE2.M5"
+    },
+    {
+     "point": "3:water-cycle",
+     "types": [
+      "G3-385"
+     ],
+     "id": "le-cycle-de-l-eau",
+     "title": "Le cycle de l'eau",
+     "kind": "existing",
+     "line": "QM.1.C2 QM.1.C6 QM.1.A2 ST.CE2.V10"
+    },
+    {
+     "point": "2:filter-water",
+     "types": [
+      "G2-745"
+     ],
+     "id": "filtrer-une-eau-trouble",
+     "title": "Filtrer une eau trouble",
+     "kind": "sibling",
+     "line": "QM.1.C3 ST.CE2.V10"
+    },
+    {
+     "point": "3:save-water",
+     "types": [
+      "G3-721"
+     ],
+     "id": "l-eau-est-precieuse",
+     "title": "L'eau est précieuse : combien de litres ?",
+     "kind": "sibling",
+     "line": "EMC.CE2.2.2 EMC.CE2.1.3 ST.CE2.V13"
+    }
+   ]
+  },
+  {
+   "id": "fr3-sci-classer-le-vivant",
+   "slug": "classification-vivant-fiche-identite-sol-ce2",
+   "title": "Classer les êtres vivants, explorer le sol",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Classification du vivant CE2 : fiches | Séquence",
+   "metaDescription": "Sciences CE2 : {L} leçons en {W} semaines pour rédiger des fiches d'identité, ranger les animaux selon ce qu'ils ont, déterminer une plante et observer le sol.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:living-thing-id-card",
+     "needs": "fr-science-54",
+     "id": "la-fiche-d-identite",
+     "title": "La fiche d'identité d'un être vivant",
+     "kind": "needs",
+     "line": "QM.2.A1 QM.2.C7 ST.CE2.V1"
+    },
+    {
+     "point": "3:sort-by-what-they-have",
+     "needs": "fr-science-55",
+     "id": "qui-a-quoi",
+     "title": "Qui a quoi ? Ranger les animaux selon leurs attributs",
+     "kind": "needs",
+     "line": "QM.2.A1 QM.2.C1 ST.CE2.V1"
+    },
+    {
+     "point": "3:identify-meadow-plants",
+     "types": [
+      "G3-213"
+     ],
+     "id": "une-cle-pour-trouver-la-plante",
+     "title": "Une clé pour trouver le nom d'une plante",
+     "kind": "sibling",
+     "line": "QM.2.A1 ST.CE2.V7"
+    },
+    {
+     "point": "3:life-in-the-soil",
+     "needs": "fr-science-56",
+     "id": "le-sol-est-vivant",
+     "title": "Le sol est vivant : vers, cloportes, mille-pattes",
+     "kind": "needs",
+     "line": "QM.2.C7 QM.2.C8 ST.CE2.V9"
+    },
+    {
+     "point": "3:what-becomes-of-a-dead-leaf",
+     "needs": "fr-science-57",
+     "id": "que-devient-la-feuille-morte",
+     "title": "Que devient la feuille morte ?",
+     "kind": "needs",
+     "line": "QM.2.C8 QM.2.C6 ST.CE2.V9"
+    }
+   ]
+  },
+  {
+   "id": "fr3-sci-milieux-et-chaines",
+   "slug": "milieux-foret-mare-littoral-chaine-alimentaire-ce2",
+   "title": "Forêt, mare, bord de mer : qui mange qui ?",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Chaîne alimentaire CE2 : forêt, mare, mer | Séquence",
+   "metaDescription": "Sciences CE2 : {L} leçons en {W} semaines pour explorer trois milieux de France, nommer ceux qui y vivent et construire de courtes chaînes alimentaires.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:habitats-adaptations",
+     "types": [
+      "G3-712"
+     ],
+     "id": "les-etages-de-la-foret",
+     "title": "Les étages de la forêt",
+     "kind": "sibling",
+     "line": "QM.2.C7 ST.CE2.V7"
+    },
+    {
+     "point": "3:life-in-a-lake",
+     "types": [
+      "G3-224"
+     ],
+     "id": "la-vie-dans-la-mare",
+     "title": "La vie dans la mare et l'étang",
+     "kind": "sibling",
+     "line": "QM.2.C7 QM.2.C8 ST.CE2.V7"
+    },
+    {
+     "point": "3:life-by-the-sea",
+     "types": [
+      "G3-225"
+     ],
+     "id": "l-estran",
+     "title": "Au bord de la mer : la vie de l'estran",
+     "kind": "sibling",
+     "line": "QM.2.C7 ST.CE2.V7"
+    },
+    {
+     "point": "2:food-chains",
+     "types": [
+      "G2-698"
+     ],
+     "id": "la-chaine-alimentaire",
+     "title": "Qui mange qui ? La chaîne alimentaire",
+     "kind": "sibling",
+     "line": "QM.2.C8 QM.2.C9 ST.CE2.V8"
+    },
+    {
+     "point": "3:forest-food-web",
+     "types": [
+      "G3-713"
+     ],
+     "id": "le-reseau-de-la-foret",
+     "title": "Le réseau alimentaire de la forêt",
+     "kind": "sibling",
+     "line": "QM.2.C9 QM.2.C6 ST.CE2.V8 ST.CE2.V10"
+    },
+    {
+     "point": "3:camouflage",
+     "types": [
+      "G3-598"
+     ],
+     "id": "se-cacher",
+     "title": "Se cacher pour manger ou ne pas être mangé",
+     "kind": "sibling",
+     "line": "QM.2.C6 QM.2.C9 ST.CE2.V7"
+    }
+   ]
+  },
+  {
+   "id": "fr3-sci-bouger",
+   "slug": "locomotion-animaux-muscles-pouls-ce2",
+   "title": "Bouger : les animaux et moi",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Locomotion CE2 : ailes, pattes, muscles | Séquence",
+   "metaDescription": "Sciences CE2 : {L} leçons en {W} semaines pour relier l'organe et le déplacement, fabriquer un bras articulé et mesurer son pouls avant et après l'effort.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:organs-that-move-animals",
+     "needs": "fr-science-58",
+     "id": "aile-patte-nageoire",
+     "title": "Aile, patte, nageoire : marcher, sauter, voler, nager",
+     "kind": "needs",
+     "line": "QM.2.A1 QM.2.C6 ST.CE2.V5"
+    },
+    {
+     "point": "3:shape-fits-the-place",
+     "needs": "fr-science-59",
+     "id": "des-formes-qui-se-ressemblent",
+     "title": "Des formes qui se ressemblent pour un même milieu",
+     "kind": "needs",
+     "line": "QM.2.C6 ST.CE2.V6"
+    },
+    {
+     "point": "3:skeleton-muscles",
+     "types": [
+      "G3-215"
+     ],
+     "id": "les-os-et-les-muscles",
+     "title": "Les os et les muscles",
+     "kind": "sibling",
+     "line": "QM.2.C11 ST.CE2.S1"
+    },
+    {
+     "point": "3:model-of-an-arm",
+     "needs": "fr-science-60",
+     "id": "le-bras-articule",
+     "title": "Le bras articulé : biceps et triceps",
+     "kind": "needs",
+     "line": "QM.2.C11 QM.3.C3 ST.CE2.S1"
+    },
+    {
+     "point": "3:measure-pulse",
+     "types": [
+      "G3-216"
+     ],
+     "id": "mon-pouls-apres-l-effort",
+     "title": "Mon pouls au repos et après l'effort",
+     "kind": "sibling",
+     "line": "QM.2.C19 ST.CE2.S2 ST.CE2.S3"
+    },
+    {
+     "point": "3:breaths-per-minute",
+     "needs": "fr-science-61",
+     "id": "inspirer-expirer",
+     "title": "Inspirer, expirer : combien de fois par minute ?",
+     "kind": "needs",
+     "line": "QM.2.C19 QM.1.C7 ST.CE2.S3"
+    }
+   ]
+  },
+  {
+   "id": "fr3-sci-corps-cerveau-bien-etre",
+   "slug": "cerveau-sommeil-sport-etiquettes-ce2",
+   "title": "Mon cerveau, mon sommeil, mon bien-être",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Le cerveau au CE2 : bien apprendre | Séquence",
+   "metaDescription": "Sciences CE2 : {L} leçons en {W} semaines pour comprendre comment on apprend, tester des méthodes, équilibrer sommeil et écrans et lire une étiquette.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:your-growing-brain",
+     "types": [
+      "G3-873"
+     ],
+     "id": "mon-cerveau-apprend",
+     "title": "Mon cerveau apprend",
+     "kind": "sibling",
+     "line": "QM.2.A2 ST.CE2.S5"
+    },
+    {
+     "point": "3:ways-to-learn-well",
+     "needs": "fr-science-62",
+     "id": "mes-methodes-pour-apprendre",
+     "title": "Relire, se tester, recommencer : mes méthodes",
+     "kind": "needs",
+     "line": "QM.2.A2 ST.CE2.S5"
+    },
+    {
+     "point": "3:sleep-screens-play",
+     "types": [
+      "G3-604"
+     ],
+     "id": "sommeil-ecrans-sport",
+     "title": "Sommeil, écrans, sport : ma semaine",
+     "kind": "sibling",
+     "line": "QM.2.C15 QM.2.C19 QM.2.C20 ST.CE2.S4"
+    },
+    {
+     "point": "3:read-the-label",
+     "types": [
+      "G3-419"
+     ],
+     "id": "lire-une-etiquette",
+     "title": "Lire une étiquette : sucres et allergènes",
+     "kind": "sibling",
+     "line": "QM.2.C18 QM.2.C17 ST.CE2.S4"
+    }
+   ]
+  },
+  {
+   "id": "fr3-sci-mesurer-et-experimenter",
+   "slug": "mesurer-volumes-durees-sablier-ce2",
+   "title": "Mesurer pour comprendre : volumes et durées",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Mesures CE2 : volumes, durées, sablier | Séquence",
+   "metaDescription": "Sciences CE2 : {L} leçons en {W} semaines pour transvaser et comparer des contenances, fabriquer un sablier et rédiger un compte rendu d'expérience.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:same-volume-new-shape",
+     "needs": "fr-science-63",
+     "id": "meme-volume-autre-forme",
+     "title": "Même volume, autre forme : on transvase",
+     "kind": "needs",
+     "line": "QM.1.C4 QM.1.C1 ST.CE2.M2 ST.CE2.M3 ST.CE2.M5"
+    },
+    {
+     "point": "3:build-an-hourglass",
+     "needs": "fr-science-64",
+     "id": "fabriquer-un-sablier",
+     "title": "Fabriquer un sablier : qu'est-ce qui change la durée ?",
+     "kind": "needs",
+     "line": "QM.3.C3 ST.CE2.M4"
+    },
+    {
+     "point": "3:investigation",
+     "types": [
+      "G3-400"
+     ],
+     "id": "mon-compte-rendu-d-experience",
+     "title": "Mon compte rendu d'expérience",
+     "kind": "existing",
+     "line": "QM.1.C3 ST.CE2.M5"
+    }
+   ]
+  },
+  {
+   "id": "fr3-sci-naitre-grandir",
+   "slug": "cycle-de-vie-graine-fruit-metamorphose-ce2",
+   "title": "Naître, grandir, se transformer",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Cycle de vie CE2 : plantes, métamorphose | Séquence",
+   "metaDescription": "Sciences CE2 : {L} leçons en {W} semaines pour suivre une plante de la graine au fruit, mesurer sa croissance et comparer mue et métamorphose.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "3:flower-parts",
+     "types": [
+      "G3-392"
+     ],
+     "id": "les-parties-de-la-fleur",
+     "title": "Les parties de la fleur",
+     "kind": "existing",
+     "line": "QM.2.C2 QM.2.A1 ST.CE2.V2"
+    },
+    {
+     "point": "3:from-seed-to-fruit",
+     "needs": "fr-science-65",
+     "id": "de-la-graine-au-fruit",
+     "title": "De la graine au fruit : la frise de la plante",
+     "kind": "needs",
+     "line": "QM.2.C2 QM.2.C3 ST.CE2.V2"
+    },
+    {
+     "point": "2:seeds-on-the-move",
+     "types": [
+      "G2-600"
+     ],
+     "id": "le-voyage-des-graines",
+     "title": "Le voyage des graines",
+     "kind": "sibling",
+     "line": "QM.2.C2 QM.2.C6 ST.CE2.V2"
+    },
+    {
+     "point": "3:graph-a-growing-plant",
+     "needs": "fr-science-66",
+     "id": "mesurer-la-croissance",
+     "title": "Mesurer la croissance d'un haricot",
+     "kind": "needs",
+     "line": "QM.2.C2 ST.CE2.V3"
+    },
+    {
+     "point": "2:life-cycles",
+     "types": [
+      "G2-366",
+      "G2-365"
+     ],
+     "id": "la-metamorphose",
+     "title": "La métamorphose",
+     "kind": "existing",
+     "line": "QM.2.C3 QM.2.C2 ST.CE2.V4"
+    },
+    {
+     "point": "3:life-cycles-compare",
+     "types": [
+      "G3-393"
+     ],
+     "id": "papillon-et-grenouille",
+     "title": "Le papillon et la grenouille : larve et adulte",
+     "kind": "existing",
+     "line": "QM.2.C3 QM.2.C2 ST.CE2.V4"
+    },
+    {
+     "point": "3:moult-or-steady-growth",
+     "needs": "fr-science-67",
+     "id": "avec-ou-sans-mue",
+     "title": "Grandir par bonds ou peu à peu : avec ou sans mue",
+     "kind": "needs",
+     "line": "QM.2.C2 QM.2.C3 ST.CE2.V4"
+    }
+   ]
+  },
+  {
+   "id": "fr3-sci-objets-demonter-programmer",
+   "slug": "demonter-assembler-programmer-robot-ce2",
+   "title": "Démonter, assembler, programmer",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Objets techniques CE2 : programmation | Séquence",
+   "metaDescription": "Sciences CE2 : {L} leçons en {W} semaines pour démonter un objet simple, comparer des solutions, construire un pont de papier et programmer un robot.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:take-apart-put-together",
+     "needs": "fr-science-68",
+     "id": "le-stylo-et-la-pince-a-linge",
+     "title": "Le stylo, la pince à linge : démonter, remonter",
+     "kind": "needs",
+     "line": "QM.3.A1 QM.3.C3 ST.CE2.O4 ST.CE2.O5"
+    },
+    {
+     "point": "3:one-need-many-objects",
+     "needs": "fr-science-69",
+     "id": "un-besoin-plusieurs-objets",
+     "title": "Un besoin, plusieurs objets : lampes et cordes à sauter",
+     "kind": "needs",
+     "line": "QM.3.C1 QM.3.A1 ST.CE2.O6"
+    },
+    {
+     "point": "3:how-a-device-works",
+     "types": [
+      "G3-428"
+     ],
+     "id": "la-sonnette-et-la-lampe-torche",
+     "title": "La sonnette de vélo, la lampe torche : comment ça marche ?",
+     "kind": "sibling",
+     "line": "QM.3.A1 QM.3.C6 ST.CE2.O5"
+    },
+    {
+     "point": "3:levers-spin-and-gears",
+     "types": [
+      "G3-203"
+     ],
+     "id": "leviers-et-engrenages",
+     "title": "Leviers et engrenages : l'essoreuse, le casse-noix",
+     "kind": "sibling",
+     "line": "QM.3.A1 ST.CE2.O5"
+    },
+    {
+     "point": "3:paper-profiles",
+     "types": [
+      "G3-421"
+     ],
+     "id": "un-pont-de-papier",
+     "title": "Un pont de papier solide : plier, rouler",
+     "kind": "sibling",
+     "line": "QM.3.C3 QM.3.A1 ST.CE2.O6"
+    },
+    {
+     "point": "3:program-a-sequence",
+     "types": [
+      "G3-210"
+     ],
+     "id": "quel-programme-pour-ce-trajet",
+     "title": "Quel programme pour ce trajet ?",
+     "kind": "sibling",
+     "line": "QM.3.A3 ST.CE2.O7"
+    },
+    {
+     "point": "3:controlled-by-a-program",
+     "types": [
+      "G3-222"
+     ],
+     "id": "commande-par-un-programme",
+     "title": "Commandé par un programme : lave-linge, feu, portail",
+     "kind": "sibling",
+     "line": "QM.3.A3 QM.3.C2 ST.CE2.O7"
+    }
+   ]
+  },
+  {
+   "id": "fr3-sci-numerique",
+   "slug": "ordinateur-traitement-de-texte-recherche-ce2",
+   "title": "L'ordinateur : écrire, chercher, se protéger",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Numérique CE2 : ordinateur et recherche | Séquence",
+   "metaDescription": "Sciences CE2 : {L} leçons en {W} semaines pour nommer les éléments d'un ordinateur, mettre en forme un texte, chercher une information et protéger ses données.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:computer-in-out-store",
+     "types": [
+      "G3-221"
+     ],
+     "id": "les-elements-de-l-ordinateur",
+     "title": "Clavier, processeur, écran : les éléments de l'ordinateur",
+     "kind": "sibling",
+     "line": "QM.3.C10 QM.3.A3 ST.CE2.O1"
+    },
+    {
+     "point": "3:type-correct-save",
+     "needs": "fr-science-70",
+     "id": "saisir-corriger-enregistrer",
+     "title": "Saisir, corriger, enregistrer un texte",
+     "kind": "needs",
+     "line": "QM.3.C11 QM.3.A3 ST.CE2.O2"
+    },
+    {
+     "point": "3:search-with-key-words",
+     "needs": "fr-science-71",
+     "id": "chercher-avec-des-mots-cles",
+     "title": "Chercher avec des mots-clés, vérifier la source",
+     "kind": "needs",
+     "line": "QM.3.A3 EMC.CE2.1.3 ST.CE2.O3"
+    },
+    {
+     "point": "3:media-safety",
+     "types": [
+      "G3-711"
+     ],
+     "id": "ce-que-je-ne-donne-pas-en-ligne",
+     "title": "Ce que je ne donne pas en ligne",
+     "kind": "sibling",
+     "line": "QM.3.A3 EMC.CE2.1.3 ST.CE2.O3"
+    }
+   ]
+  },
+  {
+   "id": "fr3-sci-agir-environnement",
+   "slug": "environnement-actions-humaines-projet-ce2",
+   "title": "Les humains et l'environnement : comprendre et agir",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Environnement CE2 : agir, gaspillage | Séquence",
+   "metaDescription": "Sciences CE2 : {L} leçons en {W} semaines pour juger les effets d'une activité humaine, protéger l'eau, peser le gaspillage et bâtir un projet de classe.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:effects-of-what-people-do",
+     "needs": "fr-science-72",
+     "id": "effets-positifs-effets-negatifs",
+     "title": "Une haie, une route : effets positifs, effets négatifs",
+     "kind": "needs",
+     "line": "QM.2.C6 EMC.CE2.1.3 ST.CE2.V10"
+    },
+    {
+     "point": "3:water-pollution",
+     "types": [
+      "G3-886"
+     ],
+     "id": "dans-l-evier-ou-a-la-dechetterie",
+     "title": "Dans l'évier ou à la déchetterie ?",
+     "kind": "sibling",
+     "line": "EMC.CE2.1.3 QM.2.C6 ST.CE2.V10"
+    },
+    {
+     "point": "3:weigh-food-waste",
+     "types": [
+      "G3-227"
+     ],
+     "id": "le-gaspillage-a-la-cantine",
+     "title": "Le gaspillage à la cantine : on pèse",
+     "kind": "sibling",
+     "line": "EMC.CE2.1.1 QM.2.C16 ST.CE2.V11"
+    },
+    {
+     "point": "3:class-environment-plan",
+     "types": [
+      "G3-228"
+     ],
+     "id": "notre-projet-pour-l-environnement",
+     "title": "Notre projet pour l'environnement",
+     "kind": "sibling",
+     "line": "EMC.CE2.1.1 QM.2.C10 ST.CE2.V11 ST.CE2.V13"
+    },
+    {
+     "point": "1:feel-nature",
+     "needs": "fr-science-17",
+     "unit": "Fiche CE2",
+     "id": "un-lieu-que-j-aime",
+     "title": "Un lieu de nature que j'aime",
+     "kind": "needs",
+     "line": "QM.2.C10 ST.CE2.V12"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "3": [
+   "fr3-sci-solides-liquides-eau",
+   "fr3-sci-classer-le-vivant",
+   "fr3-sci-milieux-et-chaines",
+   "fr3-sci-bouger",
+   "fr3-sci-corps-cerveau-bien-etre",
+   "fr3-sci-mesurer-et-experimenter",
+   "fr3-sci-naitre-grandir",
+   "fr3-sci-objets-demonter-programmer",
+   "fr3-sci-numerique",
+   "fr3-sci-agir-environnement"
+  ]
+ }
+}

@@ -55,9 +55,9 @@
      `types/_shared/noso-sv-2-modes.js`. Traps: 8 German types build from the Swedish bank and translate by the EXACT
      Swedish sentence (`data/sach/su-de-2c-dk.js`, `su-de-3d-tx.js`): a reworded Swedish sentence needs its German key; the
      gate's part A builds both. `build-waves.js` takes the config NAME (`year-noso-sv2`), not its path.
-     Open: the server's second copy of the colour drawings (`upload-colour-art.sh`) refuses since 8 Dec: three masters
-     there (muell-am-bach, bjork, tall) are older versions, and unlocking them needs the owner's yes. The PC copy + backup
-     are complete; nothing on the site is served from that store.
+     The server's spare copy of the drawings is complete again (617 of 617, 2026-12-21, unlocked with the owner's yes). After
+     drawings change: `bash scripts/ops/upload-colour-art.sh`. It refuses when a REDRAWN picture is already locked there;
+     each such unlock (`chattr -i` on that one file) needs the owner's yes first.
    - (d) **NEXT — NOSO-3** (åk 3): map the åk 3 lessons of `YEAR-DESIGN.sv.noso.md` / `match.sv.{no,so}.json` to existing
      English science/social/health types made Swedish (`noso-sv-2-swedish.js` pattern); new types only for NEEDS rows.
    - (e) **NO/SO units F–3** (`design.sv.{no,so}.json`: 42 units, 157 lessons), then their sub plans, unit checks, checks

@@ -2897,3 +2897,10 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - All worksheet pages are live noindex; units (123 pilot), checks and sub weeks go live together after: 176 types hooked into the checks (141 lessons), the C4 lists placed, the Klasse 1-2 Sachunterricht sub weeks rebuilt (25 × P8), one checks rebuild + review. Steps: HANDOFF START HERE.
 - DEFECT-QUEUE: G2c missing pictures (8), LIT-C4 knee/shoulder pictures + K-793 scenes, K-028 symbol-free Vorschule pages.
 - Evening 12-20: G5b hooks (`f620efeb5`: 154 types give German check cards, 22 left by reason, pages identical) and the C4 lists placed (`7355f6245`: 72 lessons, 2 new Klasse-2 units, pilot). Next: HANDOFF step 2 rest (Kita K-795/K-796, notes).
+
+**2026-12-21 — German G5 LIVE (`bf5effb9f`, deployed + verified): every unit, check, sub week and teacher file.** 74.5 units this session (main 38.1, 7 agents 36.5); German G5 total ≈ 777 against ≈ 500-650 for a whole language: over budget.
+- Live: 202 units (Kita 36, Vorschule 40, Kl. 1-3 126; 1433 lessons), 166 unit + 33 year + 9 placement checks (screen forms de 416 files; one German review: 6 must, 14 should applied; K-039 position tell fixed in en + de), 412 sub-plan packs, 1692 teacher files, readers 300 (G2d, Lesestufe I hub).
+- Fixes: guide checklists compact, year plans ≤ 3 pages with month names in the plan's language (PDF + page), de2-daten-kombinieren check (partner cards), year-2-math-middle 6 parts, 2 placement rulings.
+- Deploy gate found: the 67 C4 teaching points were in no crosswalk → rows to their state lines (de/de-by/de-nw/de-sn), "not yet read" elsewhere; German curriculum pages reassembled (0 open).
+- Verified live: units hub, Vorschule + Kita unit, 11 year + 9 placement check pages, a sub week, Lesestufe G/H/I: 200 + indexable; teacher files on the server (208 check folders); plan page shows German months.
+- STATUS German: every row ✅ except curriculum lines 1456/1657 (state Sachunterricht mostly) → next step G6 triage (HANDOFF).

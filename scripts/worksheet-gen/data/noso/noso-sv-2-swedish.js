@@ -28,7 +28,7 @@ const SWEDISH = {
     html: (h) => h.split('<div class="dk-row" style="gap:18px;"><span class="dk-head" data-dk-box="">Ordbank:</span>').join('<style>.n2-bank .dk-word{font-size:15px}.n2-bank > .dk-row{gap:5px !important}</style><div class="dk-row n2-bank" style="gap:10px;"><span class="dk-head" data-dk-box="">Ordbank:</span>'),
     labels: {
     'all light': 'allt ljus', 'some light': 'lite ljus', 'no light': 'inget ljus',
-    'thick cloth': 'tjockt tyg', foil: 'aluminiumfolie', 'plastic wrap': 'plastfolie', 'clear cup': 'dricksglas',
+    'thick cloth': 'tjock filt', foil: 'aluminiumfolie', 'plastic wrap': 'plastfolie', 'clear cup': 'dricksglas',
     'wax paper': 'bakplåtspapper', cardboard: 'kartong', 'Word bank:': 'Ordbank:',
     clear: 'genomskinlig', cloudy: 'halvgenomskinlig', blocks: 'ogenomskinlig',
     'draw it': 'rita den', 'my material:': 'mitt material:', 'the light:': 'ljuset:', 'writing lines': 'skrivrader',
@@ -37,7 +37,7 @@ const SWEDISH = {
   'G1-626': { labels: {
     'humming, fingers on my throat': 'nynna med fingrarna på halsen', 'I felt it shake': 'Jag kände det darra',
     'I saw it shake': 'Jag såg det darra', 'rubber bands on a box': 'gummiband på en låda',
-    'a ruler on a desk': 'en linjal på en bänk', 'a drum with rice on it': 'en trumma med riskorn på',
+    'a ruler on a desk': 'en linjal du knäpper mot bänken', 'a drum with rice on it': 'en trumma med riskorn på',
     'the part that moved': 'delen som rörde sig', 'The sound came when the': 'Ljudet kom när', 'shook.': 'darrade.',
     'writing lines': 'skrivrader',
   } },
@@ -48,7 +48,7 @@ const SWEDISH = {
     'our garden: 2 sunflowers': 'vår trädgård: 2 solrosor', 'our garden: 4 sunflowers': 'vår trädgård: 4 solrosor',
     'got pollen from another flower': 'fick pollen från en annan blomma',
     'Draw yellow dots of pollen on one flower. Write the word pollen here:': 'Rita gula prickar av pollen på en blomma. Skriv ordet pollen här:',
-    'Many flowers need a visitor to make seeds because': 'Många blommor behöver besök för att få frön eftersom',
+    'Many flowers need a visitor to make seeds because': 'Många blommor behöver bin för att få frön, eftersom',
     'writing lines': 'skrivrader',
   } },
   // no-2-056 Hur frön sprids
@@ -67,6 +67,8 @@ const SWEDISH = {
       B.PLACE_CHANGES = all.filter((x) => x.id !== 'desert');
       return () => { B.PLACE_CHANGES = all; };
     },
+    // levels 2 and 3 ask WHY it changed, so the caption no longer says it
+    labelsAt: (lv) => (lv === 1 ? {} : Object.fromEntries(Object.entries(numbered).map(([k, v]) => [k, v.replace(/: .*$/, '.')]))),
     labels: {
       ...numbered, before: 'före', after: 'efter',
       'Nature changed this place.': 'Naturen ändrade platsen.', 'People changed this place.': 'Människor ändrade platsen.',
@@ -85,14 +87,17 @@ const SWEDISH = {
     'How could we find out? We could': 'Hur kan vi ta reda på det? Vi kan', 'writing lines': 'skrivrader',
   } },
   // so-2-053 Yrken och lön
-  'G1-667': { labels: {
-    '“I am paid to check teeth.”': '”Jag får lön för att titta på tänder.”',
+  'G1-667': {
+    // level 3 (so-2-053: lön och skatt): what the tax pays for, a closed sentence with one right word
+    html: (h, lv) => (lv === 3 ? h.replace(/<\/div>\s*$/, '<div class="dk-tile dk-tile--white" data-dk-box data-n2-skatt="1" style="padding:6px 14px;font-weight:700;font-size:15px;text-align:center">En del av lönen blir skatt. Skatten betalar till exempel skolor, sjukhus och vägar.</div></div>') : h),
+    labels: {
+    '“I am paid to check teeth.”': '”Jag får lön för att laga tänder.”',
     '“I am paid to bake bread.”': '”Jag får lön för att baka bröd.”',
     '“I am paid for the food I grow and sell.”': '”Jag får betalt för maten som jag odlar och säljer.”',
-    '“I am paid to drive people.”': '”Jag får lön för att köra människor.”',
-    'What can a family spend its pay on? Circle.': 'Vad kan en familj köpa för sin lön? Ringa in.',
+    '“I am paid to drive people.”': '”Jag får lön för att köra buss.”',
+    'What can a family spend its pay on? Circle.': 'Vad kan en familj betala med sin lön? Ringa in.',
     food: 'mat', clothes: 'kläder', 'a hug': 'en kram', 'the sun': 'solen', shoes: 'skor',
-    'rent for a home': 'hyra för bostaden', 'a rainbow': 'en regnbåge',
+    'rent for a home': 'hyran', 'a rainbow': 'en regnbåge',
     'I would like to be a': 'Jag skulle vilja bli', 'I would be paid to': 'Jag skulle få lön för att', 'writing lines': 'skrivrader',
   } },
 };

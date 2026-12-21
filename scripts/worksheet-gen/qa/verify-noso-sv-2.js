@@ -39,7 +39,7 @@ const NEW = { 'G2-742': 'artjakt', 'G2-743': 'smadjur', 'G2-744': 'avdunst', 'G2
 const M = { 'G3-712': 'skikt', 'G2-698': 'kedja', 'G2-682': 'luft', 'G2-691': 'losa', 'G2-689': 'skugga', 'G3-726': 'oga', 'G3-722': 'magnet', 'G2-701': 'fordon', 'G1-670': 'priser', 'G1-668': 'spara', 'G3-718': 'maten', 'G3-585': 'drar' };
 const S = ['G1-630', 'G1-626', 'G2-601', 'G2-600', 'G2-618', 'G2-625', 'G1-667'];
 // the types that wait for drawings (their named slots are the only render failures allowed)
-const WAIT_MODES = new Set(['mekanism', 'bibel', 'religion', 'kyrkan', 'pengarforr', 'istiden', 'skikt']);
+const WAIT_MODES = new Set();
 const MODE = { ...NEW, ...M };
 
 /* ================================================================ this gate's own tables */
@@ -47,91 +47,96 @@ const kv = (key, words) => Object.fromEntries(words.map((w) => [w, [].concat(key
 const FACT = {
   artjakt: { ...kv('träd', ['gran', 'tall', 'björk']), ...kv('annan växt', ['blåbärsris', 'mossa']), ...kv('djur', ['myra', 'nyckelpiga', 'koltrast', 'ekorre', 'hare', 'hackspett', 'rådjur']), ...kv('svamp', ['kantarell']) },
   // an insect has six legs; a spider eight; worms, slugs and snails none
-  smadjur: { ...kv(['insekt', '6'], ['myra', 'nyckelpiga', 'fjäril', 'humla', 'trollslända']), spindel: ['inte insekt', '8'], ...kv(['inte insekt', '0'], ['daggmask', 'snigel', 'snäcka']) },
+  // (the sorting prints the picture without its word, so its answer is read off the picture)
+  smadjur: { ...kv(['insekt', '6'], ['myra', 'nyckelpiga', 'fjäril', 'humla', 'trollslända']), spindel: ['spindel', '8'], ...kv(['annat smådjur', '0'], ['daggmask', 'snigel', 'snäcka (snigel med skal)']),
+    ...kv('insekt', ['icon:myra-ovan', 'icon:nyckelpiga-ovan', 'icon:fjaril-ovan', 'icon:humla-ovan', 'icon:trollslanda-ovan']), 'icon:spindel-ovan': ['spindel'], ...kv('annat smådjur', ['icon:earthworm', 'icon:snigel', 'icon:snail']) },
   avdunst: { 'icon:n2-fat-full': ['1'], 'icon:n2-fat-halv': ['2'], 'icon:n2-fat-lite': ['3'], 'icon:n2-fat-tom': ['4'] },
   // the filter drawing: 1 gravel on top, 2 sand, 3 the coffee filter
   filter: { grus: ['1'], sand: ['2'], kaffefilter: ['3'] },
-  mekanism: { ...kv('hävstång', ['gungbräda', 'kapsylöppnare', 'spett']), ...kv('hjul och axel', ['cykel', 'leksaksbil']), ...kv('lutande plan', ['rutschkana', 'ramp']) },
+  mekanism: { ...kv('hävstång', ['gungbräda', 'kapsylöppnare', 'sax']), ...kv('hjul och axel', ['cykel', 'leksaksbil']), ...kv('lutande plan', ['rutschkana', 'ramp']) },
   religion: { ...kv('kristendom', ['kyrka', 'kors']), ...kv('islam', ['moské', 'minaret', 'Koranen', 'bönematta', 'månskära och stjärna', 'id al-fitr']), ...kv('judendom', ['synagoga', 'Toran', 'kippa', 'davidsstjärna', 'chanukkaljusstake', 'pesach']) },
-  kyrkan: { ...kv('förr', ['Prästen bestämde över skolan.', 'Alla var tvungna att gå i kyrkan på söndagar.', 'Prästen kollade att alla kunde läsa.']), ...kv('i dag', ['Man väljer själv om man vill gå i kyrkan.', 'Många affärer är öppna på söndagar.', 'Skolan har lärare som inte är präster.']) },
+  kyrkan: { ...kv('förr', ['Prästen bestämmer över skolan.', 'Alla måste gå i kyrkan på söndagar.', 'Prästen kollar att alla kan läsa.']), ...kv('i dag', ['Man väljer själv om man vill gå i kyrkan.', 'Många affärer är öppna på söndagar.', 'Rektorn bestämmer över skolan.']) },
   landskap: { ...kv('natur', ['berg', 'sjö', 'å', 'hav']), ...kv('kultur', ['åker', 'hus', 'bro', 'kyrka', 'väderkvarn']) },
   skikt: { ...kv('markskiktet', ['mossa', 'kantarell']), ...kv('fältskiktet', ['blåbärsris', 'vitsippa']), ...kv('buskskiktet', ['en', 'hassel']), ...kv('trädskiktet', ['gran', 'tall', 'björk']) },
-  losa: { ...kv('löser sig', ['socker', 'salt']), ...kv('löser sig inte', ['sand', 'stenar', 'olja']) },
-  maten: { ...kv('odlas i Sverige', ['potatis', 'morot', 'äpple', 'havre']), ...kv('fraktas hit', ['banan', 'apelsin', 'ananas']) },
+  losa: { ...kv('löser sig', ['socker', 'salt']), ...kv('löser sig inte', ['sand', 'småsten', 'olja']) },
+  maten: { ...kv('växer i Sverige', ['potatis', 'morot', 'äpple', 'havre']), ...kv('måste fraktas hit', ['banan', 'apelsin', 'ananas']) },
   // iron and steel are pulled; aluminium, rubber, plastic and wood are not
-  drar: { ...kv('dras till', ['gem', 'bult']), ...kv('dras inte till', ['aluminiumfolie', 'suddgummi', 'plastlinjal', 'penna']) },
+  drar: { ...kv('dras till magneten', ['gem', 'bult']), ...kv('dras inte till magneten', ['aluminiumfolie', 'suddgummi', 'plastlinjal', 'blyertspenna']) },
 };
 // true / false sentences (every Swedish sentence a page can print)
 const TF = {
-  ...kv('sant', ['Granen har barr.', 'Mossan växer på marken i skogen.', 'Ekorren bor i träden.', 'Kantarellen är en svamp.',
-    'En insekt har sex ben.', 'En spindel har åtta ben.', 'Daggmasken har inga ben.', 'Fjärilen är en insekt.',
-    'Vattnet avdunstar snabbare i solen än i skuggan.', 'När vattnet avdunstar blir det vattenånga.', 'Vattenånga kan man inte se.',
-    'Gruset tar bort de stora bitarna.', 'Sanden tar bort mindre bitar.', 'Vattnet blir klarare efter filtret.',
-    'En hävstång hjälper dig att lyfta något tungt.', 'Det är lättare att rulla upp något för en ramp än att lyfta det rakt upp.', 'Skottkärran har både en hävstång och ett hjul med en axel.',
-    'Majoriteten är de flesta.', 'Alla får säga vad de tycker.', 'Det som får flest röster vinner.',
+  ...kv('sant', ['Granen har barr.', 'Mossa växer på marken i skogen.', 'Haren är ett däggdjur.', 'Ekorren bor i träden.', 'Kantarellen är en svamp.',
+    'Spindeln har fler ben än humlan.', 'Humlan är en insekt.', 'Fjärilen är en insekt.',
+    'Vattnet avdunstar snabbare i solen än i skuggan.', 'Vatten kan avdunsta utan att koka.', 'Vattenånga kan man inte se.',
+    'Gruset tar bort de stora bitarna.', 'Sanden fångar små smutsbitar som gruset släpper igenom.', 'Vattnet blir klarare efter filtret.',
+    'En hävstång hjälper dig att lyfta något tungt.', 'Ett hjul snurrar runt en axel.', 'Skottkärran har både en hävstång och ett hjul med en axel.',
+    'Majoriteten är de flesta.', 'Varje elev har en röst.', 'Det som får flest röster vinner.',
     'Alla människor är lika mycket värda.', 'Du kan säga ifrån när någon blir illa behandlad.', 'Den som pratar ett annat språk är lika mycket värd.', 'Flickor och pojkar är lika mycket värda.',
-    'Under ramadan fastar många muslimer när det är ljust ute.', 'Id al-fitr firas när ramadan är slut.', 'Pesach påminner om när Mose ledde folket ut ur Egypten.', 'Koranen är islams heliga bok.', 'Judar firar sabbat varje vecka.',
-    'En åker är en del av kulturlandskapet.', 'Människor har byggt vägen.', 'En sjö är en del av naturlandskapet.',
-    'Innan det fanns pengar bytte man varor med varandra.', 'Sveriges pengar heter kronor.', 'I dag kan man betala med mobilen.', 'Med ett bankkort betalar man med pengar som finns på banken.',
-    'För länge sedan var Sverige täckt av is.', 'Isen tog med sig stora stenar.', 'Ett flyttblock är en sten som isen har flyttat.', 'Isen var tjockare än ett hus.',
-    'Mossan växer i markskiktet.', 'Granen hör till trädskiktet.', 'I buskskiktet växer buskar och unga träd.',
-    'Haren äter gräs.', 'Ugglan äter möss.', 'Daggmasken äter vissna löv.', 'Koltrasten äter daggmaskar.', 'En näringskedja börjar med en växt.',
+    'Under ramadan fastar många muslimer när det är ljust ute.', 'Id al-fitr firas när ramadan är slut.', 'Pesach påminner om när Mose ledde israeliterna ut ur slaveriet i Egypten.', 'Många kristna firar jul och påsk.', 'Koranen är islams heliga bok.', 'Judar firar sabbat varje vecka.',
+    'En åker är en del av kulturlandskapet.', 'Människor har byggt vägen.', 'En sjö är en del av naturlandskapet.', 'En stenmur är en del av kulturlandskapet.', 'Kulturlandskapet har människor format.', 'Naturlandskapet har naturen själv gjort.',
+    'När man byter varor med varandra behövs inga pengar.', 'Sveriges pengar heter kronor.', 'I dag kan man betala med mobilen.', 'Med ett bankkort betalar man med pengar som finns på banken.',
+    'För länge sedan var Sverige täckt av is.', 'Isen tog med sig stora stenar.', 'Ett flyttblock är en sten som isen har flyttat.', 'Isen var tjockare än ett hus.', 'En rullstensås är en lång rygg av sand och sten som isen lämnade.',
+    'Mossan växer i markskiktet.', 'Granen hör till trädskiktet.', 'I buskskiktet växer buskar och unga träd.', 'Markskiktet är det lägsta skiktet.',
+    'Haren äter gräs.', 'Ugglan äter möss.', 'Daggmasken äter vissna löv.', 'Koltrasten äter daggmaskar.', 'Pilen i en näringskedja pekar mot den som äter.', 'Djuren behöver växterna för att få mat.',
     'Luft tar plats.', 'En tom flaska är full av luft.', 'Vind är luft som rör sig.', 'Vi behöver luft för att andas.',
-    'Sockret syns inte längre när det har löst sig.', 'Sanden sjunker till botten.', 'Oljan lägger sig överst på vattnet.', 'Om du rör om löser sig sockret snabbare.',
-    'Skuggan blir där ljuset inte kommer fram.', 'Nära lampan blir skuggan stor.', 'Långt från lampan blir skuggan liten.', 'På kvällen blir skuggorna långa.',
-    'Ljuset kommer in i ögat genom pupillen.', 'I mörker blir pupillen större.', 'Ögonfransarna skyddar ögat mot damm.', 'Ytterörat fångar upp ljudet.', 'Ljudet går in i örat genom hörselgången.', 'Hög musik i hörlurarna kan skada hörseln.', 'Solglasögon skyddar ögonen.',
-    'Två nordpoler stöter bort varandra.', 'En nordpol och en sydpol drar till sig varandra.', 'Magneten drar starkast vid polerna.', 'Magnetkraften går igenom papper.',
-    'Runda hjul rullar lätt.', 'Från en hög ramp rullar bilen längre.', 'Hjulen sitter på en axel.',
+    'Vissa ämnen syns inte längre när de har löst sig.', 'Sanden sjunker till botten.', 'Oljan lägger sig överst på vattnet.', 'Det som löser sig i vatten löser sig snabbare om du rör om.', 'Det som löser sig i vatten löser sig fortare om vattnet är varmt.',
+    'Skuggan blir där ljuset inte kommer fram.', 'Nära lampan blir skuggan stor.', 'Långt från lampan blir skuggan liten.', 'När solen står lågt blir skuggorna långa.',
+    'Ljuset kommer in i ögat genom pupillen.', 'I mörker blir pupillen större.', 'Ögonfransarna skyddar ögat mot damm.', 'Öronmusslan fångar upp ljudet.', 'Ljudet går in i örat genom hörselgången.', 'Solglasögon skyddar ögonen.',
+    'En nordpol och en sydpol drar till sig varandra.', 'Magneten drar starkast vid polerna.', 'En magnet kan dra till sig ett gem genom ett papper.',
+    'Runda hjul rullar lätt.', 'Hjulen måste kunna snurra.', 'Bilen rullar längre på ett slätt golv än på en tjock matta.', 'Hjulen sitter på en axel.',
     'Att spara är att lägga undan pengar till senare.', 'Om du sparar varje vecka får du mer pengar i burken.', 'Man kan spara pengar på banken.',
-    'Bananer kan inte växa utomhus i Sverige.', 'Potatis odlas i Sverige.', 'Mat som fraktas långt åker med båt, lastbil eller flyg.', 'Äpplen kan växa i Sverige.',
-    'Magneten drar till sig saker av järn.', 'Aluminiumfolie är en metall som magneten inte drar till sig.', 'Ett gem av järn dras till magneten.']),
+    'Bananer kan inte växa utomhus i Sverige.', 'Potatis odlas i Sverige.', 'Mat som fraktas långt åker med båt, lastbil eller flyg.', 'Äpplen kan växa i Sverige.', 'Maten vi äter kan komma från hela världen.',
+    'Magneten drar till sig saker av järn.', 'En magnet kan dra till sig en annan magnet.', 'Ett gem av järn dras till magneten.', 'En spik av järn dras till magneten.']),
   ...kv('falskt', ['En svamp är en växt.', 'Blåbärsriset är ett träd.', 'Björken har barr.', 'Rådjuret är en fågel.',
     'En spindel är en insekt.', 'Myran har åtta ben.', 'Snigeln är en insekt.',
     'Saltet avdunstar också.', 'Vattnet i fatet blir mer och mer.',
-    'Filtret tar bort allt som är farligt i vattnet.', 'Det filtrerade vattnet kan man dricka.',
+    'Filtret tar bort allt som är farligt i vattnet.', 'Gruset fångar de allra minsta smutsbitarna.',
     'Hjul gör det svårare att flytta saker.', 'En rutschkana är en hävstång.',
-    'De som röstade på något annat får inte säga vad de tycker.', 'Minoriteten är de flesta.',
+    'Den som röstar först får två röster.', 'Minoriteten är de flesta.',
     'Den som ser annorlunda ut är mindre värd.', 'Man får behandla någon sämre för vad den tror på.',
     'Synagogan är judendomens heliga bok.', 'Människor har byggt berget.', 'Ett hus är en del av naturlandskapet.', 'Förr betalade alla med mobilen.',
     'Isen smälte för hundra år sedan.', 'Blåbärsriset växer i trädskiktet.', 'Trädskiktet är det lägsta skiktet.',
     'Räven äter gräs.', 'Musen äter ugglor.', 'Luft är ingenting.', 'Man kan se luften.', 'Saltet försvinner för alltid när det löser sig.',
-    'Skuggan hamnar alltid på samma sida som lampan.', 'Ljus kan gå igenom en träkloss.', 'Det är bra att titta rakt in i solen.', 'Du ska peta i örat med en penna.',
-    'Två sydpoler drar till sig varandra.', 'Fyrkantiga hjul rullar lätt.', 'En bil utan hjul rullar längst.', 'Pengar du har handlat för finns kvar i burken.',
+    'Skuggan hamnar alltid på samma sida som lampan.', 'Ljus kan gå igenom en träkloss.', 'Det är bra att titta rakt in i solen.',
+    'Två sydpoler drar till sig varandra.', 'Fyrkantiga hjul rullar lätt.', 'En bil utan hjul rullar längst.', 'När du har handlat för pengarna finns de kvar i burken.',
     'Apelsiner växer på svenska åkrar.', 'Magneten drar till sig alla metaller.', 'Magneten drar till sig plast.',
     'Bara den som pratar svenska får vara med i leken.', 'Kyrkan är muslimernas bönehus.', 'De första pengarna var sedlar av papper.', 'I dag är hela Sverige täckt av is.',
-    'Vind är vatten som rör sig.', 'Olja löser sig i vatten.', 'Man hör med näsan.', 'Magneten drar till sig en träbit.', 'Ananas växer i svenska skogar.']),
+    'Vind är vatten som rör sig.', 'Olja löser sig i vatten.', 'Man hör med näsan.', 'Magneten drar till sig en träbit.', 'Ananas växer i svenska skogar.',
+    'Tallen är en svamp.', 'En daggmask är en insekt.', 'Alla religioner har samma högtider.', 'Människor har gjort havet.', 'En motorväg är en del av naturlandskapet.', 'En parkering är en del av naturlandskapet.', 'Buskskiktet är högre än trädskiktet.', 'Växter äter djur i en näringskedja.', 'Alla ämnen löser sig i vatten.', 'Det blir skugga även när det är helt mörkt.', 'Magneten är starkast på mitten.', 'Bilen rullar bäst i tjock sand.', 'All mat i affären kommer från Sverige.', 'Magneten drar till sig trä.']),
 };
 // questions with ticked options: the one right answer
 const Q = {
   'Vad finns kvar i fatet med saltvatten när vattnet är borta?': 'salt', 'Vart tar vattnet vägen?': 'Det blir vattenånga i luften.',
-  'Får du dricka vattnet efter filtret?': 'Nej, det kan finnas bakterier kvar.',
+  'Varför får du inte dricka vattnet efter filtret?': 'Det kan finnas bakterier kvar.',
   'Några säger att Ali inte får vara med i leken för att han pratar ett annat språk. Vad gör du?': 'Jag säger ifrån och berättar för en vuxen.',
   'Någon retar Ella för hennes kläder. Vad gör du?': 'Jag säger stopp och hjälper Ella.', 'En ny elev sitter ensam på rasten. Vad gör du?': 'Jag frågar om hen vill vara med.',
   'Någon säger att Noor inte får spela fotboll för att hon är flicka. Vad gör du?': 'Jag säger att alla får vara med.',
   'Vilket land ligger väster om Sverige?': 'Norge', 'Vilket land ligger öster om Sverige?': 'Finland', 'Vilket land ligger söder om Sverige?': 'Danmark',
   'Vilket land i Norden är en ö långt ute i havet?': 'Island', 'Vad heter Sveriges huvudstad?': 'Stockholm', 'Vad heter Sveriges största sjö?': 'Vänern',
-  'Vad skapas sist i berättelsen?': 'människorna', 'Vad kommer duvan tillbaka med?': 'ett olivblad', 'Vad gör pappan när sonen kommer hem?': 'Han springer emot honom och blir glad.',
+  'Vad skapas sist i berättelsen?': 'människorna', 'Vad kommer duvan tillbaka med?': 'ett olivblad', 'Varför blir pappan glad?': 'Sonen har kommit hem igen.',
   'Vad heter islams heliga bok?': 'Koranen', 'Vad heter judendomens heliga skrift?': 'Toran', 'Var ber muslimer tillsammans?': 'i moskén', 'När firas sabbaten?': 'från fredag kväll till lördag kväll',
   'Vad visar pilen i en näringskedja?': 'Pilen pekar mot den som äter.',
-  'Glaset trycks ner i vattnet. Varför blir pappret längst upp inte blött?': 'Luften i glaset tar plats.', 'Flaskan läggs ner i vattnet. Vad är bubblorna?': 'luft',
+  'Glaset trycks ner i vattnet. Varför blir pappret längst upp inte blött?': 'Luften i glaset tar plats.', 'En tom flaska trycks ner i vattnet. Vad är bubblorna som kommer upp?': 'luft',
   'Ballongen i flaskan går inte att blåsa upp. Varför?': 'Luften i flaskan tar plats.',
-  'Kan du plocka äpplen i Sverige i september?': 'ja', 'Kan du plocka äpplen i Sverige i januari?': 'nej', 'Kan du ta upp potatis i Sverige i augusti?': 'ja', 'Kan du plocka jordgubbar på friland i Sverige i februari?': 'nej',
+  'Kan du plocka äpplen i Sverige i september?': 'ja', 'Kan du plocka äpplen i Sverige i januari?': 'nej', 'Kan du ta upp potatis i Sverige i augusti?': 'ja', 'Kan du plocka jordgubbar utomhus i Sverige i februari?': 'nej',
 };
 // numbered cards: the true order (a card's number = its place among the cards shown)
 const ORDER = {
-  filter: [['Klipp av en petflaska och vänd toppen nedåt.', 'Lägg ett kaffefilter i flaskhalsen.', 'Häll i ett lager sand.', 'Häll i ett lager grus överst.', 'Häll det smutsiga vattnet genom filtret.']],
+  filter: [['En vuxen klipper av en petflaska och vänder toppen nedåt.', 'Lägg ett kaffefilter i flaskhalsen.', 'Häll i ett lager sand.', 'Häll i ett lager grus överst.', 'Häll det smutsiga vattnet genom filtret.']],
   bibel: [['ljus och mörker', 'hav och land', 'djuren', 'människorna'], ['Noa bygger arken', 'djuren går in två och två', 'det regnar länge', 'duvan och regnbågen'], ['sonen ger sig av', 'han slösar bort pengarna', 'han vaktar grisar', 'pappan springer emot honom']],
   pengarforr: [['byteshandel', 'silvermynt', 'sedlar', 'bankkort', 'betala med mobilen']],
   istiden: [['isen täcker Sverige', 'isen smälter', 'stenar och sand blir kvar', 'så ser det ut i dag']],
-  kedja: [['gräs', 'hare', 'räv'], ['blåbär', 'mus', 'uggla'], ['löv', 'daggmask', 'koltrast']],
+  kedja: [['gräs', 'hare', 'räv'], ['blåbär', 'mus', 'uggla'], ['vissna löv', 'daggmask', 'koltrast']],
   avdunst: [],
 };
 // prices in the class shop and the saving goals (whole kronor)
 const PRICES = { mjölk: 16, bröd: 30, äpple: 5, banan: 4, morot: 2, boll: 45, bok: 59, drake: 70 };
-const OBJ = { 'ett paket mjölk': 'mjölk', 'ett bröd': 'bröd', 'ett äpple': 'äpple', 'en banan': 'banan', 'en morot': 'morot', 'en boll': 'boll', 'en bok': 'bok', 'en drake': 'drake' };
+const OBJ = { 'en flaska mjölk': 'mjölk', 'ett bröd': 'bröd', 'ett äpple': 'äpple', 'en banan': 'banan', 'en morot': 'morot', 'en boll': 'boll', 'en bok': 'bok', 'en drake': 'drake' };
 const SPAR = { boll: 40, drake: 60, bok: 50 };
 // the parts of the eye drawing (su-de-3 AUGE_PARTS keys) in Swedish
 const EYE = { Augenbraue: 'ögonbryn', Wimpern: 'ögonfransar', Lid: 'ögonlock', Iris: 'iris', Pupille: 'pupill' };
+// the parts of the ear drawing: the area (x0, x1, y0, y1 in % of the drawing) where each one's number badge is
+const EAR = { öronmusslan: [70, 100, 0, 35], hörselgången: [0, 35, 40, 66], örsnibben: [0, 35, 76, 100] };
 // the investigations and walks: a safety rule on the page or the teacher page
 const SAFETY = new Set(['artjakt', 'smadjur', 'avdunst', 'filter', 'luft', 'losa', 'skugga', 'magnet', 'fordon', 'drar', 'landskap', 'kyrkan', 'istiden', 'skikt']);
 // English a Swedish page must never print (whole words; «i», «på» … are Swedish too and are not listed)
@@ -140,10 +145,10 @@ const ENGLISH = /(?<!\p{L})(the|and|with|circle|check|color|draw|write|cut out|g
 const BW = /(?:^|[\s_])(bw|sw|bn|nb|zw|sh|pb|mv|sv)(?:[\s_]\d+)?$/i;
 // pictures a Swedish child names otherwise (opened at print size, 2026-12-10): the only words each may carry
 const READS = {
-  'insects and bugs/bee': ['humla'],                    // round, furry, striped: a bumblebee
+  'insects and bugs/bee': ['bi'],                       // slim, striped: a bee, never a humla
   'tree/spruce': ['gran'],
   'camping/pinecone': ['kotte', 'tallkotte'],
-  'beach/wave': ['hav'],                                 // a wave: the sea, never «strand»
+  'beach/wave': ['våg'],                                 // a wave, never «hav»
   'camping/river': ['å'],                                // a small stream through grass
   'At the Supermarket/oil': ['olja'],
 };
@@ -218,7 +223,9 @@ function checkPage(mode, out, lv) {
   const shelf = {}; $('[data-n2-pris]').each((i, e) => { const card = $(e).parent(); const w = norm(card.find('.s1-word').first().text()); shelf[w] = Number((/(\d+) kr/.exec($(e).text()) || [])[1]); });
   for (const [w, p] of Object.entries(shelf)) { const want = mode === 'spara' ? SPAR[w] : PRICES[w]; if (want !== p) f.push(`${mode}: «${w}» is priced ${p} kr, the table says ${want}`); }
   const have = Number((/Du har (\d+) kr\./.exec(page) || [])[1]);
+  const asked = PRICES[OBJ[(/Räcker pengarna till ([^?]+)\?/.exec(page) || [])[1]]];
   const eyeTags = {}; $r('[data-s3-part]').each((i, g) => { eyeTags[EYE[$r(g).attr('data-s3-part')]] = norm($r(g).find('text').text()); });
+  const earTags = {}; $r('[data-ns-pt]').each((i, e) => { const st = $r(e).attr('style'), box = Number((/width:(\d+)px/.exec($r(e).parent().attr('style')) || [])[1]); const x = (Number(/left:(-?\d+)px/.exec(st)[1]) + 14) / box * 100, y = (Number(/top:(-?\d+)px/.exec(st)[1]) + 14) / box * 100; const hit = Object.keys(EAR).filter((k) => x >= EAR[k][0] && x <= EAR[k][1] && y >= EAR[k][2] && y <= EAR[k][3]); if (hit.length === 1) earTags[hit[0]] = $r(e).attr('data-ns-pt'); });
   const cm = {}; for (const m of page.matchAll(/(den \p{L}+?) ?(\d+) cm/gu)) cm[m[1]] = +m[2];
   // numbered cards: each card's number is its place in the true order among the cards shown
   const rank = {};
@@ -245,26 +252,26 @@ function checkPage(mode, out, lv) {
     else if ((m = /^Hur många röstade på (.+)\?$/.exec(q))) want = [String(votes[m[1]])];
     else if ((m = /^Hur många röstade INTE på (.+)\?$/.exec(q))) want = [String(Object.values(votes).reduce((a, b) => a + b, 0) - votes[m[1]])];
     else if (q === 'Hur många röstade sammanlagt?') want = [String(Object.values(votes).reduce((a, b) => a + b, 0))];
-    else if (/^Vad vann omröstningen\?/.test(q)) { const mx = Math.max(...Object.values(votes)); want = Object.keys(votes).filter((k) => votes[k] === mx); if (want.length !== 1) f.push(`${mode}: the vote is a tie`); }
+    else if (/^Vad vann omröstningen\?/.test(q)) { const mx = Math.max(...Object.values(votes)); want = Object.keys(votes).filter((k) => votes[k] === mx); if (want.length !== 1) f.push(`${mode}: the vote is a tie`); if (2 * mx <= Object.values(votes).reduce((a, b) => a + b, 0)) f.push(`${mode}: the winner has no majority`); }
     else if (/Vilken bokstav står på Sverige\?/.test(q)) want = [map && map.Sverige];
     else if (map && map[it.text] !== undefined && /^k\d/.test(it.id)) want = [map[it.text]];
     else if ((m = /^Vad kostar (.+) och (.+) tillsammans\?$/.exec(q))) want = [String(PRICES[OBJ[m[1]]] + PRICES[OBJ[m[2]]])];
     else if ((m = /^Du har (\d+) kr\. Räcker pengarna till (.+)\?$/.exec(q))) want = [+m[1] >= PRICES[OBJ[m[2]]] ? 'ja' : 'nej'];
-    else if ((m = /^Du köper (.+) och betalar med (\d+) kr\. Hur mycket får du tillbaka\?$/.exec(q))) want = [String(+m[2] - PRICES[OBJ[m[1]]])];
-    else if ((m = /^Hur mycket mer behöver du för att köpa (.+)\?$/.exec(q))) want = [String(PRICES[OBJ[m[1]]] - have)];
+    else if (q === 'Hur många kronor skiljer det mellan dina pengar och priset?') want = [String(Math.abs(asked - have))];
     else if (q === 'Vad kostar mest?') { const ws = it.opts.map((o) => o.lab); const mx = Math.max(...ws.map((w) => PRICES[w])); want = ws.filter((w) => PRICES[w] === mx); }
     else if (it.icons.some((x) => /^n2-kr\d+$/.test(x))) want = [String(it.icons.filter((x) => /^n2-kr\d+$/.test(x)).reduce((a, x) => a + Number(x.slice(5)), 0))];
     else if ((m = /^Du sparar (\d+) kr i veckan till en (\p{L}+) för (\d+) kr\. Hur många veckor tar det\?$/u.exec(q))) { if (SPAR[m[2]] !== +m[3] || +m[3] % +m[1]) f.push(`${mode}: a saving goal «${m[2]}» ${m[3]} kr at ${m[1]} kr a week`); want = [String(+m[3] / +m[1])]; }
     else if (mode === 'oga' && Object.values(EYE).includes(it.text)) want = [eyeTags[it.text]];
+    else if (mode === 'oga' && EAR[it.text]) want = [earTags[it.text]];
     else if (it.icons.some((x) => /^magnete-/.test(x))) { const ends = {}; $r(`[data-c3-item="${it.id}"]`).parent().find('text[data-s3-end]').each((j, x) => { ends[$r(x).attr('data-s3-end')] = norm($r(x).text()); }); want = [ends.L && ends.R ? (ends.L === ends.R ? 'stöter bort' : 'drar till sig') : '?']; }
-    else if (/^Vilken magnet drog till sig gemet från längst avstånd\?/.test(q)) { const mx = Math.max(...Object.values(cm)); want = Object.keys(cm).filter((k) => cm[k] === mx); }
+    else if (/^Vilken magnet kunde dra till sig gemet på längst avstånd\?/.test(q)) { const mx = Math.max(...Object.values(cm)); want = Object.keys(cm).filter((k) => cm[k] === mx); }
     else if (it.el.find('.l2-card').length) {
       // a picture choice: the ticked card must hold the right picture for the question above it
       const above = norm(it.el.prev().text());
       const rightCard = it.el.find('.l2-card').filter((j, c) => $(c).find('[data-c3-right="1"]').length).first();
       const pic = rightCard.find('[data-s1-icon]').map((j, x) => $(x).attr('data-s1-icon')).get().join(' ');
       const all = it.el.find('[data-s1-icon]').map((j, x) => $(x).attr('data-s1-icon')).get().join(' ');
-      const need = /starkt ljus/.test(above) ? /auge-pupille-klein/ : /mörker/.test(above) ? /auge-pupille-gross/ : /största skuggan/.test(above) ? /schatten-wand-near/ : /minsta skuggan/.test(above) ? /schatten-wand-far/
+      const need = /starkt ljus/.test(above) ? /auge-pupille-klein/ : /mörker/.test(above) ? /auge-pupille-gross/ : /väggen störst/.test(above) ? /schatten-wand-near/ : /väggen minst/.test(above) ? /schatten-wand-far/
         : /Vilket fordon rullar/.test(above) ? /raeder-rund/ : /ramp rullar bilen längst/.test(above) ? /rampe-hoch/ : /schatten-boden/.test(all) ? /schatten-boden-\w+-richtig/ : null;
       if (!need) f.push(`${mode}: a picture choice this gate cannot read («${above}»)`);
       else if (!need.test(pic)) f.push(`${mode}: the ticked picture (${pic}) is not the right one for «${above}»`);
@@ -321,12 +328,14 @@ function partA() {
   for (const [id, mode] of Object.entries(NEW)) {
     const t = byId[id];
     if (!t) { fail(`A ${id}: not loaded`); continue; }
-    if (JSON.stringify(t.onlyLocales) !== '["sv"]') fail(`A ${id}: onlyLocales ${JSON.stringify(t.onlyLocales)}`);
+    if (!['["sv"]', '["sv","de"]'].includes(JSON.stringify(t.onlyLocales))) fail(`A ${id}: onlyLocales ${JSON.stringify(t.onlyLocales)}`);
     if (Object.keys(t.difficulty).join() !== '1,2,3') fail(`A ${id}: levels ${Object.keys(t.difficulty)}`);
     if (t.nosoMode !== mode) fail(`A ${id}: mode ${t.nosoMode}`);
     if (!EN[id] || EN[id].title.length > 70) fail(`A ${id}: no English strings (or a title over 70)`);
     for (const lv of [1, 2, 3]) { const e = (LI[id] || {})[lv] || {}; if (!e.sv || !e.en) fail(`A ${id}: level ${lv} without its Swedish and English line`); }
-    for (const loc of ['en', 'de', 'fi']) { try { build(t, 2, 1, loc); fail(`A ${id}: builds a ${loc} page`); } catch (e) { if (!/Swedish only/.test(e.message)) fail(`A ${id}: refuses ${loc} for the wrong reason (${e.message})`); } }
+    // German pages of eight of these types are live (2026-12-17): they read this bank, so every Swedish sentence needs its German one
+    if (t.onlyLocales.includes('de')) for (const lv of [1, 2, 3]) for (let v = 1; v <= Math.min(SEEDS, 40); v++) { try { build(t, lv, v, 'de'); } catch (e) { fail(`A ${id} L${lv} v${v}: the German page broke (${e.message.slice(0, 160)})`); break; } }
+    for (const loc of ['en', 'de', 'fi'].filter((l) => !t.onlyLocales.includes(l))) { try { build(t, 2, 1, loc); fail(`A ${id}: builds a ${loc} page`); } catch (e) { if (!/Swedish only/.test(e.message)) fail(`A ${id}: refuses ${loc} for the wrong reason (${e.message})`); } }
   }
   for (const [id, mode] of Object.entries(M)) {
     const t = byId[id];
@@ -356,7 +365,7 @@ function partB(bank) {
   const f = [];
   const chk = (mode, list, text, key) => list.forEach((x) => { const w = FACT[mode][text(x)]; if (!w) f.push(`B ${mode}: «${text(x)}» not in this gate's table`); else if (!w.includes(key(x))) f.push(`B ${mode}: «${text(x)}» → «${key(x)}», this gate says «${w.join(' / ')}»`); });
   chk('artjakt', b.SKOG_ARTER, (x) => x.text, (x) => b.SKOG_COLS[x.k]);
-  chk('smadjur', b.SMADJUR, (x) => x.text, (x) => (x.ins ? 'insekt' : 'inte insekt'));
+  chk('smadjur', b.SMADJUR, (x) => x.text, (x) => (x.ins ? 'insekt' : x.ben === 8 ? 'spindel' : 'annat smådjur'));
   chk('smadjur', b.SMADJUR, (x) => x.text, (x) => String(x.ben));
   chk('mekanism', b.MEKANISMER, (x) => x.text, (x) => b.MEK_COLS[x.k]);
   chk('religion', b.REL_SAKER.concat(b.REL_HOGTID), (x) => x.text, (x) => b.REL_COLS[x.k]);
@@ -502,7 +511,7 @@ function poisonsNode() {
   P('P16 a story out of order', () => { const b = copy(); const s = b.BIBEL[1].bilder; [s[1], s[2]] = [s[2], s[1]]; return partB(b); }, /Noas ark/);
   P('P17 a picture not in the library', () => { const b = copy(); b.SKOG_ARTER[0].f = { pic: 'tree/no-such-spruce' }; return partB(b); }, /not in the library/);
   P('P18 a black-and-white theme', () => { const b = copy(); b.SKOG_ARTER[0].f = { pic: 'animals bw/spruce' }; return partB(b); }, /black-and-white/);
-  P('P19 a picture labelled with a word a child does not say (the bumblebee as «bi»)', () => { const b = copy(); b.SMADJUR.find((x) => x.text === 'humla').text = 'bi'; FACT.smadjur.bi = ['insekt', '6']; try { return partB(b); } finally { delete FACT.smadjur.bi; } }, /reads as something else/);
+  P('P19 a picture labelled with a word a child does not say (the bee as «humla»)', () => { const b = copy(); b.SMADJUR.find((x) => x.text === 'humla').f = { pic: 'insects and bugs/bee' }; return partB(b); }, /reads as something else/);
   P('P20 a price in the shop changed', () => { const b = copy(); b.VAROR[0].pris = 17; return partB(b); }, /priser/);
   // tells
   const pages = []; for (let v = 1; v <= 60; v++) pages.push(page('G2-748', 1, v).bodyHtml);

@@ -15,14 +15,17 @@
 const path = require('path');
 const DK = require('./dk-kinder.js');
 const N = require('./noso-sv-2-kit.js');
-const { MODES, WAITS } = require('./noso-sv-2-modes.js');
+const { MODES, WAITS, setCopy } = require('./noso-sv-2-modes.js');
 const WG = path.join(__dirname, '..', '..');
 
 const isSv = (locale) => String(locale || 'en').slice(0, 2) === 'sv';
 
 function buildSv(id, mode, lv, ctx) {
   const level = Number(lv) || 2;
-  N.S.startPage(ctx.seedVariant || ctx.variant || 1);
+  // the mixed orders follow the copy AND the level, so no two pages of a lesson share an order
+  const v = Number(ctx.seedVariant || ctx.variant || 1);
+  N.S.startPage((v - 1) * 3 + level);
+  setCopy(v, level);
   const out = MODES[mode](level, ctx.rng, ctx);
   return {
     bodyHtml: `<style>${DK.CSS}${N.S.CSS}</style><div class="dk-root" data-ws-content data-dk="c3-s1-noso-${mode}" data-c3-level="${level}" data-noso2="1" lang="sv" style="justify-content:space-between;gap:9px">${out.html}</div>`,
@@ -100,8 +103,9 @@ function swedify2(type) {
       let out;
       try { out = build.call(this, { ...args, locale: 'en' }, ctx); } finally { if (restore) restore(); }
       const look = spec.html || ((h) => h);
-      const sv = { ...out, bodyHtml: look(tr(out.bodyHtml, spec.labels)) };
-      if (out.extraPages) sv.extraPages = out.extraPages.map((p) => ({ ...p, bodyHtml: look(tr(p.bodyHtml, spec.labels)), ...(p.title ? { title: spec.labels[String(p.title).replace(/\s+/g, ' ').trim()] || p.title } : {}) }));
+      const labels = spec.labelsAt ? { ...spec.labels, ...spec.labelsAt(Number(args.difficulty) || 2) } : spec.labels;
+      const sv = { ...out, bodyHtml: look(tr(out.bodyHtml, labels), Number(args.difficulty) || 2) };
+      if (out.extraPages) sv.extraPages = out.extraPages.map((p) => ({ ...p, bodyHtml: look(tr(p.bodyHtml, labels), 0), ...(p.title ? { title: spec.labels[String(p.title).replace(/\s+/g, ' ').trim()] || p.title } : {}) }));
       return sv;
     },
   });

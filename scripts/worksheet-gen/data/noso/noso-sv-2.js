@@ -26,31 +26,32 @@ module.exports = {
     { text: 'ekorre', f: A('ekorre'), k: 2 },
     { text: 'hare', f: A('hare'), k: 2 },
     { text: 'hackspett', f: P('forest creatures/woodpecker'), k: 2 },
-    { text: 'rådjur', f: P('forest creatures/deer'), k: 2 },
+    { text: 'rådjur', f: A('radjur'), k: 2 },
     { text: 'kantarell', f: A('kantarell'), k: 3 },
   ],
   SKOG_COLS: ['träd', 'annan växt', 'djur', 'svamp'],
   SKOG_SANT: [
-    ['En svamp är en växt.', false], ['Granen har barr.', true], ['Blåbärsriset är ett träd.', false], ['Mossan växer på marken i skogen.', true],
+    ['En svamp är en växt.', false], ['Granen har barr.', true], ['Blåbärsriset är ett träd.', false], ['Mossa växer på marken i skogen.', true], ['Haren är ett däggdjur.', true], ['Tallen är en svamp.', false],
     ['Ekorren bor i träden.', true], ['Kantarellen är en svamp.', true], ['Björken har barr.', false], ['Rådjuret är en fågel.', false],
   ],
 
   /* ---------------------------------------------------------------- G2-743 Smådjur i gräset (sv-no-2-054) */
   // ben: how many legs; ins: an insect (six legs)
   SMADJUR: [
-    { text: 'myra', f: P('insects and bugs/ant'), ben: 6, ins: true },
-    { text: 'nyckelpiga', f: P('insects and bugs/ladybug'), ben: 6, ins: true },
-    { text: 'fjäril', f: P('insects and bugs/butterfly'), ben: 6, ins: true },
-    { text: 'humla', f: P('insects and bugs/bee'), ben: 6, ins: true },
-    { text: 'trollslända', f: P('insects and bugs/dragonfly'), ben: 6, ins: true },
-    { text: 'spindel', f: P('insects and bugs/spider'), ben: 8, ins: false },
+    { text: 'myra', f: A('myra-ovan'), ben: 6, ins: true },
+    { text: 'nyckelpiga', f: A('nyckelpiga-ovan'), ben: 6, ins: true },
+    { text: 'fjäril', f: A('fjaril-ovan'), ben: 6, ins: true },
+    { text: 'humla', f: A('humla-ovan'), ben: 6, ins: true },
+    { text: 'trollslända', f: A('trollslanda-ovan'), ben: 6, ins: true },
+    { text: 'spindel', f: A('spindel-ovan'), ben: 8, ins: false },
     { text: 'daggmask', f: P('forest creatures/earthworm'), ben: 0, ins: false },
-    { text: 'snigel', f: P('insects and bugs/slug'), ben: 0, ins: false },
-    { text: 'snäcka', f: P('insects and bugs/snail'), ben: 0, ins: false },
+    { text: 'snigel', f: A('snigel'), ben: 0, ins: false },
+    { text: 'snäcka (snigel med skal)', f: P('forest creatures/snail'), ben: 0, ins: false },
   ],
-  SMADJUR_COLS: ['insekt', 'inte insekt'],
+  // the sorting shows the picture without its word (the column «spindel» would name the spider)
+  SMADJUR_COLS: ['insekt', 'spindel', 'annat smådjur'],
   SMADJUR_SANT: [
-    ['En insekt har sex ben.', true], ['En spindel har åtta ben.', true], ['En spindel är en insekt.', false], ['Daggmasken har inga ben.', true],
+    ['Spindeln har fler ben än humlan.', true], ['En daggmask är en insekt.', false], ['En spindel är en insekt.', false], ['Humlan är en insekt.', true],
     ['Myran har åtta ben.', false], ['Snigeln är en insekt.', false], ['Fjärilen är en insekt.', true],
   ],
 
@@ -63,25 +64,25 @@ module.exports = {
     { q: 'Vart tar vattnet vägen?', opts: ['Det blir vattenånga i luften.', 'Det sjunker ner genom fatet.', 'Det blir till salt.'], right: 0 },
   ],
   AVDUNST_SANT: [
-    ['Vattnet avdunstar snabbare i solen än i skuggan.', true], ['När vattnet avdunstar blir det vattenånga.', true], ['Saltet avdunstar också.', false],
+    ['Vattnet avdunstar snabbare i solen än i skuggan.', true], ['Vatten kan avdunsta utan att koka.', true], ['Saltet avdunstar också.', false],
     ['Vattenånga kan man inte se.', true], ['Vattnet i fatet blir mer och mer.', false],
   ],
 
   /* ---------------------------------------------------------------- G2-745 Vi filtrerar vatten (sv-no-2-043) */
-  FILTER_STEG: ['Klipp av en petflaska och vänd toppen nedåt.', 'Lägg ett kaffefilter i flaskhalsen.', 'Häll i ett lager sand.', 'Häll i ett lager grus överst.', 'Häll det smutsiga vattnet genom filtret.'],
+  FILTER_STEG: ['En vuxen klipper av en petflaska och vänder toppen nedåt.', 'Lägg ett kaffefilter i flaskhalsen.', 'Häll i ett lager sand.', 'Häll i ett lager grus överst.', 'Häll det smutsiga vattnet genom filtret.'],
   FILTER_DELAR: ['grus', 'sand', 'kaffefilter'],
   FILTER_SANT: [
-    ['Gruset tar bort de stora bitarna.', true], ['Sanden tar bort mindre bitar.', true], ['Filtret tar bort allt som är farligt i vattnet.', false],
-    ['Vattnet blir klarare efter filtret.', true], ['Det filtrerade vattnet kan man dricka.', false],
+    ['Gruset tar bort de stora bitarna.', true], ['Sanden fångar små smutsbitar som gruset släpper igenom.', true], ['Filtret tar bort allt som är farligt i vattnet.', false],
+    ['Vattnet blir klarare efter filtret.', true], ['Gruset fångar de allra minsta smutsbitarna.', false],
   ],
-  FILTER_FRAGA: { q: 'Får du dricka vattnet efter filtret?', opts: ['Nej, det kan finnas bakterier kvar.', 'Ja, nu är det rent.'], right: 0 },
+  FILTER_FRAGA: { q: 'Varför får du inte dricka vattnet efter filtret?', opts: ['Det kan finnas bakterier kvar.', 'Det är för kallt.'], right: 0 },
 
   /* ---------------------------------------------------------------- G2-746 Enkla mekanismer (sv-no-2-051) */
   // k: 0 hävstång, 1 hjul och axel, 2 lutande plan
   MEKANISMER: [
     { text: 'gungbräda', f: { art: 'gungbrada' }, k: 0 },
     { text: 'kapsylöppnare', f: { art: 'kapsylopnare' }, k: 0 },
-    { text: 'spett', f: { art: 'spett' }, k: 0 },
+    { text: 'sax', f: P('classroom/scissors'), k: 0 },
     { text: 'cykel', f: P('vehicles/bicycle'), k: 1 },
     { text: 'leksaksbil', f: P('toys/car'), k: 1 },
     { text: 'rutschkana', f: P('toys/slide'), k: 2 },
@@ -89,20 +90,19 @@ module.exports = {
   ],
   MEK_COLS: ['hävstång', 'hjul och axel', 'lutande plan'],
   MEK_SANT: [
-    ['En hävstång hjälper dig att lyfta något tungt.', true], ['Det är lättare att rulla upp något för en ramp än att lyfta det rakt upp.', true],
+    ['En hävstång hjälper dig att lyfta något tungt.', true], ['Ett hjul snurrar runt en axel.', true],
     ['Hjul gör det svårare att flytta saker.', false], ['Skottkärran har både en hävstång och ett hjul med en axel.', true], ['En rutschkana är en hävstång.', false],
   ],
-  SKOTTKARRA: D('skottkarra', 'skottkärra'),
 
   /* ---------------------------------------------------------------- G2-747 Majoriteten bestämmer (sv-so-2-036) */
   OMROSTNING: [
     { fraga: 'Vad ska klassen göra på fredag?', val: ['fotboll', 'brännboll', 'kurragömma'] },
-    { fraga: 'Vad ska klassens fiskar heta?', val: ['Bubbla', 'Simon', 'Glitter'] },
+    { fraga: 'Vad ska klassens fisk heta?', val: ['Bubbla', 'Simon', 'Glitter'] },
     { fraga: 'Vilken bok ska vi läsa högt?', val: ['spökboken', 'djurboken', 'rymdboken'] },
     { fraga: 'Vad ska vi plantera i lådan?', val: ['solrosor', 'morötter', 'jordgubbar'] },
   ],
   MAJORITET_SANT: [
-    ['Majoriteten är de flesta.', true], ['De som röstade på något annat får inte säga vad de tycker.', false], ['Alla får säga vad de tycker.', true],
+    ['Majoriteten är de flesta.', true], ['Den som röstar först får två röster.', false], ['Varje elev har en röst.', true],
     ['Det som får flest röster vinner.', true], ['Minoriteten är de flesta.', false],
   ],
 
@@ -112,10 +112,10 @@ module.exports = {
     ['Du kan säga ifrån när någon blir illa behandlad.', true], ['Den som pratar ett annat språk är lika mycket värd.', true], ['Flickor och pojkar är lika mycket värda.', true], ['Bara den som pratar svenska får vara med i leken.', false],
   ],
   LIKA_SITUATIONER: [
-    { q: 'Några säger att Ali inte får vara med i leken för att han pratar ett annat språk. Vad gör du?', opts: ['Jag säger ifrån och berättar för en vuxen.', 'Jag skrattar med de andra.', 'Jag säger att Ali får gå hem.'], right: 0 },
-    { q: 'Någon retar Ella för hennes kläder. Vad gör du?', opts: ['Jag säger stopp och hjälper Ella.', 'Jag retar också.', 'Jag tar Ellas mössa.'], right: 0 },
-    { q: 'En ny elev sitter ensam på rasten. Vad gör du?', opts: ['Jag frågar om hen vill vara med.', 'Jag pekar och skrattar.', 'Jag säger att hen ska gå.'], right: 0 },
-    { q: 'Någon säger att Noor inte får spela fotboll för att hon är flicka. Vad gör du?', opts: ['Jag säger att alla får vara med.', 'Jag håller med.', 'Jag tar bollen och springer.'], right: 0 },
+    { q: 'Några säger att Ali inte får vara med i leken för att han pratar ett annat språk. Vad gör du?', opts: ['Jag säger ifrån och berättar för en vuxen.', 'Jag skrattar tillsammans med de andra barnen.', 'Jag säger att Ali får leka någon annanstans.'], right: 0 },
+    { q: 'Någon retar Ella för hennes kläder. Vad gör du?', opts: ['Jag säger stopp och hjälper Ella.', 'Jag retar också Ella för kläderna.', 'Jag tar Ellas mössa och springer.'], right: 0 },
+    { q: 'En ny elev sitter ensam på rasten. Vad gör du?', opts: ['Jag frågar om hen vill vara med.', 'Jag pekar på eleven och skrattar.', 'Jag säger att hen ska gå därifrån.'], right: 0 },
+    { q: 'Någon säger att Noor inte får spela fotboll för att hon är flicka. Vad gör du?', opts: ['Jag säger att alla får vara med.', 'Jag säger att hon får gå hem.', 'Jag tar bollen och springer iväg.'], right: 0 },
   ],
 
   /* ---------------------------------------------------------------- G2-749 Sverige och Norden på kartan (sv-so-2-041) */
@@ -131,12 +131,12 @@ module.exports = {
 
   /* ---------------------------------------------------------------- G2-750 Berättelser ur Bibeln (sv-so-2-043) */
   BIBEL: [
-    { namn: 'Skapelsen', slot: 'bibel_skapelsen', bilder: ['ljus och mörker', 'hav och land', 'djuren', 'människorna'],
+    { namn: 'Skapelsen', art: 'bibel-skapelsen', bilder: ['ljus och mörker', 'hav och land', 'djuren', 'människorna'],
       fraga: { q: 'Vad skapas sist i berättelsen?', opts: ['människorna', 'ljuset', 'havet'], right: 0 } },
-    { namn: 'Noas ark', slot: 'bibel_noa', bilder: ['Noa bygger arken', 'djuren går in två och två', 'det regnar länge', 'duvan och regnbågen'],
+    { namn: 'Noas ark', art: 'bibel-noa', bilder: ['Noa bygger arken', 'djuren går in två och två', 'det regnar länge', 'duvan och regnbågen'],
       fraga: { q: 'Vad kommer duvan tillbaka med?', opts: ['ett olivblad', 'en fisk', 'en sten'], right: 0 } },
-    { namn: 'Den förlorade sonen', slot: 'bibel_sonen', bilder: ['sonen ger sig av', 'han slösar bort pengarna', 'han vaktar grisar', 'pappan springer emot honom'],
-      fraga: { q: 'Vad gör pappan när sonen kommer hem?', opts: ['Han springer emot honom och blir glad.', 'Han stänger dörren.', 'Han skickar bort honom.'], right: 0 } },
+    { namn: 'Den förlorade sonen', art: 'bibel-sonen', bilder: ['sonen ger sig av', 'han slösar bort pengarna', 'han vaktar grisar', 'pappan springer emot honom'],
+      fraga: { q: 'Varför blir pappan glad?', opts: ['Sonen har kommit hem igen.', 'Sonen har blivit rik.', 'Sonen har köpt grisar.'], right: 0 } },
   ],
 
   /* ---------------------------------------------------------------- G2-751 Religionernas symboler och platser (sv-so-2-044, 045) */
@@ -146,13 +146,13 @@ module.exports = {
     { text: 'kyrka', f: A('kirche'), k: 0 },
     { text: 'kors', f: Y('n2-kors'), k: 0 },
     { text: 'moské', f: A('moske'), k: 1 },
-    { text: 'minaret', f: D('minaret', 'minaret'), k: 1 },
-    { text: 'Koranen', f: D('koranen', 'Koranen på ett ställ'), k: 1 },
-    { text: 'bönematta', f: D('bonematta', 'bönematta'), k: 1 },
+    { text: 'minaret', f: A('minarett'), k: 1 },
+    { text: 'Koranen', f: A('koranen'), k: 1 },
+    { text: 'bönematta', f: A('bonematta'), k: 1 },
     { text: 'månskära och stjärna', f: Y('n2-manskara'), k: 1 },
-    { text: 'synagoga', f: D('synagoga', 'synagoga'), k: 2 },
-    { text: 'Toran', f: D('toran', 'Torarulle'), k: 2 },
-    { text: 'kippa', f: D('kippa', 'kippa'), k: 2 },
+    { text: 'synagoga', f: A('synagoge'), k: 2 },
+    { text: 'Toran', f: A('torarulle'), k: 2 },
+    { text: 'kippa', f: A('kippa'), k: 2 },
     { text: 'davidsstjärna', f: Y('n2-davidsstjarna'), k: 2 },
     { text: 'chanukkaljusstake', f: A('chanukkia'), k: 2 },
   ],
@@ -160,12 +160,12 @@ module.exports = {
     { q: 'Vad heter islams heliga bok?', opts: ['Koranen', 'Toran', 'Bibeln'], right: 0 },
     { q: 'Vad heter judendomens heliga skrift?', opts: ['Toran', 'Koranen', 'Bibeln'], right: 0 },
     { q: 'Var ber muslimer tillsammans?', opts: ['i moskén', 'i synagogan', 'i kyrkan'], right: 0 },
-    { q: 'När firas sabbaten?', opts: ['från fredag kväll till lördag kväll', 'på måndag morgon', 'en gång om året'], right: 0 },
+    { q: 'När firas sabbaten?', opts: ['från fredag kväll till lördag kväll', 'från måndag morgon till tisdag morgon', 'en enda kväll varje år, på vintern'], right: 0 },
   ],
   REL_SANT: [
     ['Under ramadan fastar många muslimer när det är ljust ute.', true], ['Id al-fitr firas när ramadan är slut.', true],
-    ['Pesach påminner om när Mose ledde folket ut ur Egypten.', true], ['Synagogan är judendomens heliga bok.', false],
-    ['Koranen är islams heliga bok.', true], ['Judar firar sabbat varje vecka.', true], ['Kyrkan är muslimernas bönehus.', false],
+    ['Pesach påminner om när Mose ledde israeliterna ut ur slaveriet i Egypten.', true], ['Synagogan är judendomens heliga bok.', false],
+    ['Koranen är islams heliga bok.', true], ['Judar firar sabbat varje vecka.', true], ['Kyrkan är muslimernas bönehus.', false], ['Alla religioner har samma högtider.', false], ['Många kristna firar jul och påsk.', true],
   ],
   REL_HOGTID: [
     { text: 'id al-fitr', f: A('eidkort'), k: 1 },
@@ -174,16 +174,16 @@ module.exports = {
 
   /* ---------------------------------------------------------------- G2-752 Kyrkan på hemorten (sv-so-2-046) */
   KYRKAN_SE: [
-    { text: 'kyrka', f: A('kirche') },
-    { text: 'dopfunt', f: D('dopfunt', 'dopfunt av sten') },
-    { text: 'predikstol', f: D('predikstol', 'predikstol') },
-    { text: 'kyrkklocka', f: D('kyrkklocka', 'kyrkklocka i tornet') },
-    { text: 'gammal gravsten', f: D('gravsten', 'gammal gravsten') },
+    { text: 'altare', f: A('altare') },
+    { text: 'dopfunt', f: A('dopfunt') },
+    { text: 'predikstol', f: A('predikstol') },
+    { text: 'kyrkklocka', f: A('kyrkklocka') },
+    { text: 'gammal gravsten', f: A('gravsten') },
   ],
-  // forr: true = förr, false = i dag
+  // forr: true = förr, false = i dag; every sentence in the present, so its tense never gives the answer away
   KYRKAN_FORR: [
-    ['Prästen bestämde över skolan.', true], ['Alla var tvungna att gå i kyrkan på söndagar.', true], ['Prästen kollade att alla kunde läsa.', true],
-    ['Man väljer själv om man vill gå i kyrkan.', false], ['Många affärer är öppna på söndagar.', false], ['Skolan har lärare som inte är präster.', false],
+    ['Prästen bestämmer över skolan.', true], ['Alla måste gå i kyrkan på söndagar.', true], ['Prästen kollar att alla kan läsa.', true],
+    ['Man väljer själv om man vill gå i kyrkan.', false], ['Många affärer är öppna på söndagar.', false], ['Rektorn bestämmer över skolan.', false],
   ],
   KYRKAN_COLS: ['förr', 'i dag'],
 
@@ -193,7 +193,7 @@ module.exports = {
     { text: 'berg', f: P('camping/mountain'), k: 0 },
     { text: 'sjö', f: P('camping/lake'), k: 0 },
     { text: 'å', f: P('camping/river'), k: 0 },
-    { text: 'hav', f: P('beach/wave'), k: 0 },
+    { text: 'hav', f: A('hav'), k: 0 },
     { text: 'åker', f: A('getreide-waechst'), k: 1 },
     { text: 'hus', f: P('miscellaneous/house'), k: 1 },
     { text: 'bro', f: A('holzbruecke'), k: 1 },
@@ -204,32 +204,34 @@ module.exports = {
   LANDSKAP_SANT: [
     ['En åker är en del av kulturlandskapet.', true], ['Människor har byggt vägen.', true], ['Människor har byggt berget.', false],
     ['En sjö är en del av naturlandskapet.', true], ['Ett hus är en del av naturlandskapet.', false],
+    ['Människor har gjort havet.', false], ['En stenmur är en del av kulturlandskapet.', true], ['Kulturlandskapet har människor format.', true],
+    ['Naturlandskapet har naturen själv gjort.', true], ['En motorväg är en del av naturlandskapet.', false], ['En parkering är en del av naturlandskapet.', false],
   ],
   LANDSKAP_KOLLA: ['skog', 'berg', 'sjö eller å', 'åker', 'väg', 'hus', 'stenmur', 'bro'],
 
   /* ---------------------------------------------------------------- G2-754 Pengar förr och nu (sv-so-2-051) */
   PENGAR_ORDNING: [
-    { text: 'byteshandel', f: D('byteshandel', 'byteshandel: fisk mot ägg') },
-    { text: 'silvermynt', f: D('silvermynt', 'gamla silvermynt') },
+    { text: 'byteshandel', f: A('byteshandel') },
+    { text: 'silvermynt', f: A('silvermynt') },
     { text: 'sedlar', f: Y('n2-sedel100') },
     { text: 'bankkort', f: Y('n2-kort') },
     { text: 'betala med mobilen', f: Y('n2-mobil') },
   ],
   PENGAR_SANT: [
-    ['Innan det fanns pengar bytte man varor med varandra.', true], ['Sveriges pengar heter kronor.', true], ['I dag kan man betala med mobilen.', true],
+    ['När man byter varor med varandra behövs inga pengar.', true], ['Sveriges pengar heter kronor.', true], ['I dag kan man betala med mobilen.', true],
     ['Med ett bankkort betalar man med pengar som finns på banken.', true], ['Förr betalade alla med mobilen.', false], ['De första pengarna var sedlar av papper.', false],
   ],
 
   /* ---------------------------------------------------------------- G2-755 Spår av istiden (sv-so-2-057) */
   ISTID_ORDNING: ['isen täcker Sverige', 'isen smälter', 'stenar och sand blir kvar', 'så ser det ut i dag'],
   ISTID_SPAR: [
-    { text: 'flyttblock', f: D('flyttblock', 'flyttblock på en åker') },
-    { text: 'ås', f: D('as_rullstensas', 'rullstensås med tallar') },
-    { text: 'isräfflad häll', f: D('israffla', 'isräfflad berghäll') },
+    { text: 'flyttblock', f: A('flyttblock') },
+    { text: 'ås', f: A('rullstensas') },
+    { text: 'isräfflad häll', f: A('israfflad-hall') },
   ],
   ISTID_SANT: [
     ['För länge sedan var Sverige täckt av is.', true], ['Isen tog med sig stora stenar.', true], ['Ett flyttblock är en sten som isen har flyttat.', true],
-    ['Isen smälte för hundra år sedan.', false], ['Isen var tjockare än ett hus.', true], ['I dag är hela Sverige täckt av is.', false],
+    ['Isen smälte för hundra år sedan.', false], ['Isen var tjockare än ett hus.', true], ['En rullstensås är en lång rygg av sand och sten som isen lämnade.', true], ['I dag är hela Sverige täckt av is.', false],
   ],
 
   /* ---------------------------------------------------------------- M G3-712 Skogens våningar (sv-no-2-035) */
@@ -241,34 +243,34 @@ module.exports = {
     { text: 'kantarell', f: A('kantarell'), k: 0 },
     { text: 'blåbärsris', f: A('blabarsris'), k: 1 },
     { text: 'vitsippa', f: A('vitsippa'), k: 1 },
-    { text: 'en', f: D('en', 'en'), k: 2 },
-    { text: 'hassel', f: D('hassel', 'hassel'), k: 2 },
+    { text: 'en', f: A('en'), k: 2 },
+    { text: 'hassel', f: A('hassel'), k: 2 },
     { text: 'gran', f: P('tree/spruce'), k: 3 },
     { text: 'tall', f: A('tall'), k: 3 },
     { text: 'björk', f: A('bjork'), k: 3 },
   ],
   SKIKT_SANT: [
     ['Mossan växer i markskiktet.', true], ['Granen hör till trädskiktet.', true], ['Blåbärsriset växer i trädskiktet.', false],
-    ['I buskskiktet växer buskar och unga träd.', true], ['Trädskiktet är det lägsta skiktet.', false],
+    ['I buskskiktet växer buskar och unga träd.', true], ['Trädskiktet är det lägsta skiktet.', false], ['Markskiktet är det lägsta skiktet.', true], ['Buskskiktet är högre än trädskiktet.', false],
   ],
-  SKOG_GENOM: D('skog_genom', 'skog i genomskärning med fyra skikt'),
+  SKOG_GENOM: A('skog-genom'),
 
   /* ---------------------------------------------------------------- M G2-698 Näringskedjor (sv-no-2-038) */
   KEDJOR: [
     [{ text: 'gräs', f: P('spring/grass') }, { text: 'hare', f: A('hare') }, { text: 'räv', f: P('forest creatures/fox') }],
-    [{ text: 'blåbär', f: P('fruits/blueberry') }, { text: 'mus', f: P('forest creatures/mouse') }, { text: 'uggla', f: P('forest creatures/owl') }],
-    [{ text: 'löv', f: P('miscellaneous/leaf') }, { text: 'daggmask', f: P('forest creatures/earthworm') }, { text: 'koltrast', f: A('amsel') }],
+    [{ text: 'blåbär', f: A('blabarsris') }, { text: 'mus', f: P('forest creatures/mouse') }, { text: 'uggla', f: P('forest creatures/owl') }],
+    [{ text: 'vissna löv', f: P('miscellaneous/leaf') }, { text: 'daggmask', f: P('forest creatures/earthworm') }, { text: 'koltrast', f: A('amsel') }],
   ],
   KEDJA_PIL: { q: 'Vad visar pilen i en näringskedja?', opts: ['Pilen pekar mot den som äter.', 'Pilen pekar mot den som blir uppäten.'], right: 0 },
   KEDJA_SANT: [
     ['Haren äter gräs.', true], ['Räven äter gräs.', false], ['Ugglan äter möss.', true], ['Daggmasken äter vissna löv.', true],
-    ['Koltrasten äter daggmaskar.', true], ['Musen äter ugglor.', false], ['En näringskedja börjar med en växt.', true],
+    ['Koltrasten äter daggmaskar.', true], ['Musen äter ugglor.', false], ['Pilen i en näringskedja pekar mot den som äter.', true], ['Växter äter djur i en näringskedja.', false], ['Djuren behöver växterna för att få mat.', true],
   ],
 
   /* ---------------------------------------------------------------- M G2-682 Luft (sv-no-2-040) */
   LUFT_BILDER: [
     { kind: 'glas', q: 'Glaset trycks ner i vattnet. Varför blir pappret längst upp inte blött?', opts: ['Luften i glaset tar plats.', 'Glaset är för litet.', 'Vattnet är för kallt.'], right: 0 },
-    { kind: 'blasen', q: 'Flaskan läggs ner i vattnet. Vad är bubblorna?', opts: ['luft', 'vatten', 'sand'], right: 0 },
+    { kind: 'blasen', q: 'En tom flaska trycks ner i vattnet. Vad är bubblorna som kommer upp?', opts: ['luft', 'vatten', 'sand'], right: 0 },
     { kind: 'ballon', q: 'Ballongen i flaskan går inte att blåsa upp. Varför?', opts: ['Luften i flaskan tar plats.', 'Ballongen är trasig.', 'Flaskan är tom.'], right: 0 },
   ],
   LUFT_SANT: [
@@ -278,50 +280,53 @@ module.exports = {
 
   /* ---------------------------------------------------------------- M G2-691 Vad löser sig i vatten? (sv-no-2-044) */
   LOSER: [
-    { text: 'socker', f: A('zucker'), los: true },
-    { text: 'salt', f: P('kitchen tools/salt_shaker'), los: true },
-    { text: 'sand', f: P('summer/sand'), los: false },
-    { text: 'stenar', f: P('camping/rock'), los: false },
-    { text: 'olja', f: P('At the Supermarket/oil'), los: false },
+    { text: 'socker', def: 'sockret', f: A('zucker'), los: true },
+    { text: 'salt', def: 'saltet', f: P('kitchen tools/salt_shaker'), los: true },
+    { text: 'sand', def: 'sanden', f: P('summer/sand'), los: false },
+    { text: 'småsten', def: 'småstenen', f: A('smasten'), los: false },
+    { text: 'olja', def: 'oljan', f: P('At the Supermarket/oil'), los: false },
   ],
   LOSER_COLS: ['löser sig', 'löser sig inte'],
   LOSER_SANT: [
-    ['Sockret syns inte längre när det har löst sig.', true], ['Sanden sjunker till botten.', true], ['Oljan lägger sig överst på vattnet.', true],
-    ['Saltet försvinner för alltid när det löser sig.', false], ['Om du rör om löser sig sockret snabbare.', true], ['Olja löser sig i vatten.', false],
+    ['Vissa ämnen syns inte längre när de har löst sig.', true], ['Sanden sjunker till botten.', true], ['Oljan lägger sig överst på vattnet.', true],
+    ['Saltet försvinner för alltid när det löser sig.', false], ['Det som löser sig i vatten löser sig snabbare om du rör om.', true], ['Olja löser sig i vatten.', false], ['Alla ämnen löser sig i vatten.', false], ['Det som löser sig i vatten löser sig fortare om vattnet är varmt.', true],
   ],
 
   /* ---------------------------------------------------------------- M G2-689 Ljus och skugga (sv-no-2-045) */
   SKUGGA_SANT: [
     ['Skuggan blir där ljuset inte kommer fram.', true], ['Skuggan hamnar alltid på samma sida som lampan.', false], ['Nära lampan blir skuggan stor.', true],
-    ['Långt från lampan blir skuggan liten.', true], ['Ljus kan gå igenom en träkloss.', false], ['På kvällen blir skuggorna långa.', true],
+    ['Långt från lampan blir skuggan liten.', true], ['Ljus kan gå igenom en träkloss.', false], ['När solen står lågt blir skuggorna långa.', true], ['Det blir skugga även när det är helt mörkt.', false],
   ],
 
   /* ---------------------------------------------------------------- M G3-726 Ögat och örat (sv-no-2-048) */
   // the eye drawing's parts (su-de-3-art.js AUGE_PARTS) and their Swedish names
   OGA_DELAR: { Augenbraue: 'ögonbryn', Wimpern: 'ögonfransar', Lid: 'ögonlock', Iris: 'iris', Pupille: 'pupill' },
+  // the parts of the ear drawing (art «ora»): where the number badge sits and the point its line ends on, in % of the drawing
+  ORA_DELAR: { öronmusslan: [91, 12, 74, 25], hörselgången: [15, 55, 44, 55], örsnibben: [15, 87, 43, 84] },
   OGA_ORA_SANT: [
     ['Ljuset kommer in i ögat genom pupillen.', true], ['I mörker blir pupillen större.', true], ['Ögonfransarna skyddar ögat mot damm.', true],
-    ['Ytterörat fångar upp ljudet.', true], ['Ljudet går in i örat genom hörselgången.', true], ['Det är bra att titta rakt in i solen.', false],
-    ['Hög musik i hörlurarna kan skada hörseln.', true], ['Du ska peta i örat med en penna.', false], ['Solglasögon skyddar ögonen.', true], ['Man hör med näsan.', false],
+    ['Öronmusslan fångar upp ljudet.', true], ['Ljudet går in i örat genom hörselgången.', true], ['Det är bra att titta rakt in i solen.', false],
+    // no sentence about loud music or poking in the ear: level 3 asks how to protect the ears
+    ['Solglasögon skyddar ögonen.', true], ['Man hör med näsan.', false],
   ],
 
   /* ---------------------------------------------------------------- M G3-722 Magnetens poler (sv-no-2-050) */
   MAGNET_SANT: [
-    ['Två nordpoler stöter bort varandra.', true], ['En nordpol och en sydpol drar till sig varandra.', true], ['Två sydpoler drar till sig varandra.', false],
-    ['Magneten drar starkast vid polerna.', true], ['Magnetkraften går igenom papper.', true], ['Magneten drar till sig en träbit.', false],
+    ['En nordpol och en sydpol drar till sig varandra.', true], ['Två sydpoler drar till sig varandra.', false],
+    ['Magneten drar starkast vid polerna.', true], ['En magnet kan dra till sig ett gem genom ett papper.', true], ['Magneten är starkast på mitten.', false], ['Magneten drar till sig en träbit.', false],
   ],
   MAGNETER: ['den röda', 'den blå', 'den gröna'],
 
   /* ---------------------------------------------------------------- M G2-701 Vi bygger ett fordon (sv-no-2-052) */
   FORDON_SANT: [
-    ['Runda hjul rullar lätt.', true], ['Fyrkantiga hjul rullar lätt.', false], ['Från en hög ramp rullar bilen längre.', true],
-    ['Hjulen sitter på en axel.', true], ['En bil utan hjul rullar längst.', false],
+    ['Runda hjul rullar lätt.', true], ['Fyrkantiga hjul rullar lätt.', false], ['Hjulen måste kunna snurra.', true],
+    ['Hjulen sitter på en axel.', true], ['En bil utan hjul rullar längst.', false], ['Bilen rullar längre på ett slätt golv än på en tjock matta.', true], ['Bilen rullar bäst i tjock sand.', false],
   ],
 
   /* ---------------------------------------------------------------- M G1-670 Vad kostar det? (sv-so-2-052) */
   // priser i klassens affär (låtsaspriser, hela kronor)
   VAROR: [
-    { text: 'mjölk', obj: 'ett paket mjölk', f: P('At the Supermarket/milk'), pris: 16 },
+    { text: 'mjölk', obj: 'en flaska mjölk', f: P('At the Supermarket/milk'), pris: 16 },
     { text: 'bröd', obj: 'ett bröd', f: P('At the Supermarket/bread'), pris: 30 },
     { text: 'äpple', obj: 'ett äpple', f: P('fruits/apple'), pris: 5 },
     { text: 'banan', obj: 'en banan', f: P('fruits/banana'), pris: 4 },
@@ -341,7 +346,7 @@ module.exports = {
   ],
   SPARA_SANT: [
     ['Att spara är att lägga undan pengar till senare.', true], ['Om du sparar varje vecka får du mer pengar i burken.', true],
-    ['Pengar du har handlat för finns kvar i burken.', false], ['Man kan spara pengar på banken.', true],
+    ['När du har handlat för pengarna finns de kvar i burken.', false], ['Man kan spara pengar på banken.', true],
   ],
 
   /* ---------------------------------------------------------------- M G3-718 Varifrån kommer maten? (sv-so-2-058) */
@@ -355,31 +360,31 @@ module.exports = {
     { text: 'apelsin', f: P('fruits/orange'), sv: false },
     { text: 'ananas', f: P('fruits/pineapple'), sv: false },
   ],
-  MAT_COLS: ['odlas i Sverige', 'fraktas hit'],
+  MAT_COLS: ['växer i Sverige', 'måste fraktas hit'],
   MAT_SANT: [
     ['Bananer kan inte växa utomhus i Sverige.', true], ['Potatis odlas i Sverige.', true], ['Mat som fraktas långt åker med båt, lastbil eller flyg.', true],
-    ['Apelsiner växer på svenska åkrar.', false], ['Äpplen kan växa i Sverige.', true], ['Ananas växer i svenska skogar.', false],
+    ['Apelsiner växer på svenska åkrar.', false], ['Äpplen kan växa i Sverige.', true], ['Ananas växer i svenska skogar.', false], ['All mat i affären kommer från Sverige.', false], ['Maten vi äter kan komma från hela världen.', true],
   ],
   // månader: the clearly-in and clearly-out months of a Swedish harvest
   SKORD: [
     { q: 'Kan du plocka äpplen i Sverige i september?', opts: ['ja', 'nej'], right: 0 },
     { q: 'Kan du plocka äpplen i Sverige i januari?', opts: ['ja', 'nej'], right: 1 },
     { q: 'Kan du ta upp potatis i Sverige i augusti?', opts: ['ja', 'nej'], right: 0 },
-    { q: 'Kan du plocka jordgubbar på friland i Sverige i februari?', opts: ['ja', 'nej'], right: 1 },
+    { q: 'Kan du plocka jordgubbar utomhus i Sverige i februari?', opts: ['ja', 'nej'], right: 1 },
   ],
 
   /* ---------------------------------------------------------------- G3-585 Vad drar magneten till sig? (sv-no-2-049) */
   DRAR: [
     { text: 'gem', f: A('bueroklammer'), drar: true },
-    { text: 'bult', f: P('tools/bolt'), drar: true },
-    { text: 'aluminiumfolie', f: A('alufolie'), drar: false },
+    { text: 'bult', f: A('bult'), drar: true },
+    { text: 'aluminiumfolie', f: A('aluminiumrulle'), drar: false },
     { text: 'suddgummi', f: A('radiergummi'), drar: false },
     { text: 'plastlinjal', f: A('plastiklineal'), drar: false },
-    { text: 'penna', f: P('classroom/pencil'), drar: false },
+    { text: 'blyertspenna', f: P('classroom/pencil'), drar: false },
   ],
-  DRAR_COLS: ['dras till', 'dras inte till'],
+  DRAR_COLS: ['dras till magneten', 'dras inte till magneten'],
   DRAR_SANT: [
-    ['Magneten drar till sig saker av järn.', true], ['Magneten drar till sig alla metaller.', false], ['Aluminiumfolie är en metall som magneten inte drar till sig.', true],
-    ['Magneten drar till sig plast.', false], ['Ett gem av järn dras till magneten.', true],
+    ['Magneten drar till sig saker av järn.', true], ['Magneten drar till sig alla metaller.', false], ['En magnet kan dra till sig en annan magnet.', true],
+    ['Magneten drar till sig plast.', false], ['Ett gem av järn dras till magneten.', true], ['Magneten drar till sig trä.', false], ['En spik av järn dras till magneten.', true],
   ],
 };

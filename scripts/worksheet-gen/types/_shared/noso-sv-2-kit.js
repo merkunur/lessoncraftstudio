@@ -23,7 +23,7 @@ const SYM2 = {
   'n2-kr10': () => coin(10, 46, true),
   'n2-sedel20': () => note(20, '#E9DCC2'),
   'n2-sedel50': () => note(50, '#F3E2B5'),
-  'n2-sedel100': () => note(100, '#CDE8C0'),
+  'n2-sedel100': () => note(100, '#9CC3E6'),
   // a bank card: blue, a gold chip, two lines of numbers
   'n2-kort': () => `<rect x="6" y="22" width="88" height="56" rx="7" fill="#3B6FB6" stroke="${INK}" stroke-width="2.5"/><rect x="16" y="36" width="18" height="13" rx="2" fill="#E0B44C" stroke="#8A6A3A" stroke-width="1"/>` +
     `<rect x="16" y="58" width="62" height="5" rx="2" fill="#BFDDF2"/><rect x="16" y="67" width="34" height="4" rx="2" fill="#BFDDF2"/>`,
@@ -35,7 +35,7 @@ const SYM2 = {
     `<path d="M22 22 H78 Q86 22 86 32 V84 Q86 94 76 94 H24 Q14 94 14 84 V32 Q14 22 22 22 Z" fill="#E3F0FA" stroke="#6B6B73" stroke-width="2.5"/>` +
     [[30, 84], [46, 86], [62, 84], [38, 76], [56, 76], [72, 82], [47, 68]].map(([x, y], i) => `<ellipse cx="${x}" cy="${y}" rx="9" ry="4.5" fill="${i % 3 ? '#E0B44C' : '#C9C2B6'}" stroke="${i % 3 ? '#8A6A3A' : '#6B6B73'}" stroke-width="1.4"/>`).join(''),
   // religious symbols (no person is ever drawn)
-  'n2-manskara': () => `<path d="M58 14 A36 36 0 1 0 58 86 A28 28 0 1 1 58 14 Z" fill="#3E7D3A"/><path d="M74 36 L77 46 L87 46 L79 52 L82 62 L74 56 L66 62 L69 52 L61 46 L71 46 Z" fill="#3E7D3A"/>`,
+  'n2-manskara': () => `<path d="M56 10 A40 40 0 1 0 56 90 A46 46 0 0 1 56 10 Z" fill="#3E7D3A"/><path d="${Array.from({ length: 10 }, (_, i) => { const a = -Math.PI / 2 + i * Math.PI / 5, r = i % 2 ? 8 : 19; return (i ? 'L' : 'M') + (70 + r * Math.cos(a)).toFixed(1) + ' ' + (50 + r * Math.sin(a)).toFixed(1); }).join(' ')} Z" fill="#3E7D3A"/>`,
   'n2-davidsstjarna': () => `<path d="M50 10 L85 70 H15 Z" fill="none" stroke="#3B6FB6" stroke-width="6" stroke-linejoin="round"/><path d="M50 90 L15 30 H85 Z" fill="none" stroke="#3B6FB6" stroke-width="6" stroke-linejoin="round"/>`,
   'n2-kors': () => `<rect x="42" y="8" width="16" height="84" rx="2" fill="#7A5230"/><rect x="20" y="28" width="60" height="16" rx="2" fill="#7A5230"/>`,
 };
@@ -65,6 +65,9 @@ Object.assign(SYM2, {
 });
 for (const [k, fn] of Object.entries(SYM2)) { if (N.SYM[k] && N.SYM[k] !== fn) throw new Error('noso-sv-2: symbol taken ' + k); N.SYM[k] = fn; }
 
+/** an empty dish for a diary cell: the child draws the water line in it (the red mark = where the water was on day 1) */
+const dishRow = (w, h) => `<svg width="${w}" height="${h}" viewBox="0 37 100 43" preserveAspectRatio="none" data-lcs-prim="ns-art" data-s1-icon="n2-fat-rad" xmlns="http://www.w3.org/2000/svg">${dish(0, false)}</svg>`;
+
 /* ---------------------------------------------------------------- a vote: tally marks (fives crossed) */
 function tallyHtml(n, h = 40) {
   const groups = Math.ceil(n / 5); const w = Math.max(30, groups * 44);
@@ -80,7 +83,7 @@ function tallyHtml(n, h = 40) {
 /* ---------------------------------------------------------------- the Nordic countries (outline map) */
 // lon, lat; simplified outlines a K-2 child reads as the countries (not a survey map)
 const B_SN = [[20.5, 69.06], [20.1, 68.5], [18.6, 68.4], [18.0, 68.5], [17.6, 68.0], [16.7, 67.6], [16.0, 67.0], [15.4, 66.3], [14.5, 65.8], [14.4, 65.1], [13.9, 64.4], [12.7, 64.0], [12.1, 63.4], [12.2, 62.6], [12.3, 61.8], [12.8, 61.2], [12.4, 60.5], [11.9, 59.9], [11.6, 59.4], [11.3, 59.1]];
-const C_SE = [[11.3, 59.1], [11.2, 58.9], [11.3, 58.3], [11.8, 57.7], [12.1, 57.2], [12.6, 56.7], [12.9, 56.2], [12.6, 56.0], [12.9, 55.4], [14.2, 55.4], [14.4, 56.0], [15.9, 56.1], [16.5, 56.8], [16.6, 57.6], [16.8, 58.3], [17.9, 58.9], [18.9, 59.7], [18.3, 60.3], [17.3, 60.7], [17.2, 61.7], [17.6, 62.5], [18.6, 63.2], [20.3, 63.8], [21.3, 64.5], [21.4, 65.3], [22.3, 65.8]];
+const C_SE = [[11.3, 59.1], [11.2, 58.9], [11.3, 58.3], [11.8, 57.7], [12.1, 57.2], [12.6, 56.7], [13.0, 56.25], [12.95, 55.95], [13.15, 55.4], [14.2, 55.4], [14.4, 56.0], [15.9, 56.1], [16.5, 56.8], [16.6, 57.6], [16.8, 58.3], [17.9, 58.9], [18.9, 59.7], [18.3, 60.3], [17.3, 60.7], [17.2, 61.7], [17.6, 62.5], [18.6, 63.2], [20.3, 63.8], [21.3, 64.5], [21.4, 65.3], [22.3, 65.8]];
 const B_SF = [[24.1, 65.8], [23.7, 66.4], [23.6, 67.0], [23.9, 67.6], [23.4, 68.1], [22.0, 68.5], [20.5, 69.06]];
 const C_NO = [[11.3, 59.1], [10.6, 59.9], [10.2, 59.0], [9.5, 58.9], [8.3, 58.2], [7.0, 58.0], [5.6, 58.6], [5.2, 59.4], [5.0, 60.4], [4.9, 61.3], [5.3, 62.2], [6.2, 62.7], [7.9, 63.3], [9.0, 63.9], [10.5, 64.5], [11.6, 65.4], [12.4, 66.3], [13.4, 67.1], [14.6, 68.1], [15.8, 68.6], [17.2, 69.3], [18.8, 69.9], [20.5, 70.2], [22.5, 70.7], [25.0, 71.1], [27.5, 71.0], [29.5, 70.7], [31.0, 70.3], [30.6, 69.8]];
 const B_NF = [[29.1, 69.7], [28.2, 69.9], [27.0, 69.9], [26.0, 69.7], [25.7, 69.0], [24.9, 68.6], [23.6, 68.7], [22.4, 68.7], [21.3, 69.3], [20.5, 69.06]];
@@ -91,7 +94,7 @@ const COUNTRIES = {
   Finland: [...C_FI, ...B_NF.slice(1), ...B_SF.slice().reverse().slice(1)],
   Danmark: [[8.1, 55.5], [8.2, 56.6], [8.6, 57.1], [9.9, 57.6], [10.6, 57.7], [10.3, 56.6], [10.9, 56.4], [10.2, 56.0], [9.8, 55.4], [9.6, 54.9], [8.6, 54.9]],
 };
-const DK_ISLANDS = [[[11.1, 55.7], [11.9, 55.9], [12.6, 56.0], [12.6, 55.6], [12.1, 55.2], [11.2, 55.2]], [[9.85, 55.5], [10.6, 55.6], [10.8, 55.1], [10.1, 55.0]]];
+const DK_ISLANDS = [[[11.1, 55.7], [11.7, 55.95], [12.15, 55.95], [12.2, 55.6], [11.9, 55.15], [11.2, 55.2]], [[9.85, 55.5], [10.6, 55.6], [10.8, 55.1], [10.1, 55.0]]];
 const ICELAND = [[-24.0, 65.5], [-22.0, 66.4], [-18.0, 66.2], [-15.0, 66.4], [-13.6, 65.2], [-14.5, 64.4], [-18.0, 63.4], [-21.0, 63.8], [-22.7, 64.0], [-24.0, 64.8]];
 const LAKES = { Vänern: [[12.4, 59.2], [13.3, 59.35], [14.0, 59.0], [13.8, 58.6], [13.1, 58.6], [12.7, 58.4], [12.4, 58.8]], Vättern: [[14.2, 58.85], [14.5, 58.8], [14.8, 58.3], [14.6, 57.85], [14.25, 57.9], [14.4, 58.4]] };
 /** where each country's letter sits (lon, lat; Island: in its box) */
@@ -127,4 +130,4 @@ function nordenHtml(w, letters = {}, { lakes = false, city = false, fjall = fals
   return `<svg width="${w}" height="${h}" viewBox="0 0 ${MAP.w} ${MAP.h}" data-lcs-prim="ns-art" data-s1-icon="norden" data-n2-letters="${esc(stamp)}" xmlns="http://www.w3.org/2000/svg">${b}</svg>`;
 }
 
-module.exports = { ...N, INK, tallyHtml, nordenHtml, SYM2, COUNTRIES };
+module.exports = { ...N, INK, tallyHtml, dishRow, nordenHtml, SYM2, COUNTRIES };

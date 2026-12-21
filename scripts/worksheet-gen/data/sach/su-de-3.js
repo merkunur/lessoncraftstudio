@@ -359,7 +359,7 @@ const MAGNET_SAETZE = [
 const SCHALTZEICHEN = { batterie: 'Batterie', lampe: 'Lampe', 'schalter-auf': 'offener Schalter', 'schalter-zu': 'geschlossener Schalter' };
 /** a conductor or not (pictures opened at print size; words where no picture is clear) */
 const LEITER = [
-  { f: P('tools/nail', 'Eisennagel'), leitet: true }, { f: V('s3-muenze', 'Münze'), leitet: true }, { f: D('alufolie', 'Alufolie'), leitet: true }, { f: D('bueroklammer', 'Büroklammer'), leitet: true },
+  { f: P('tools/nail', 'Eisennagel'), leitet: true }, { f: V('s3-muenze', 'Münze'), leitet: true }, { f: D('aluminiumrulle', 'Alufolie'), leitet: true }, { f: D('bueroklammer', 'Büroklammer'), leitet: true },
   { f: D('radiergummi', 'Radiergummi'), leitet: false }, { f: P('camping/log', 'Holz'), leitet: false }, { f: D('glas', 'Glas'), leitet: false },
   { f: D('plastiklineal', 'Plastiklineal'), leitet: false }, { f: D('wollfaden', 'Wollfaden'), leitet: false },
 ];

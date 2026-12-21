@@ -5806,11 +5806,11 @@
   },
   "G2-743": {
     "title": "Smådjur i gräset: håv och lupp",
-    "instruction": "Räkna benen på smådjuren och skriv hur många. Kryssa om djuret är en insekt."
+    "instruction": "Räkna benen på smådjuren och skriv hur många. Kryssa om djuret är en insekt, en spindel eller ett annat smådjur."
   },
   "G2-744": {
     "title": "Mätdagbok: vart tar vattnet vägen?",
-    "instruction": "Rita ett streck där vattnet är varje dag. Kryssa vad som finns kvar när vattnet har avdunstat."
+    "instruction": "Rita ett streck där vattnet är i fatet varje dag. Kryssa vad som finns kvar när vattnet har avdunstat."
   },
   "G2-745": {
     "title": "Undersökning: vi filtrerar vatten",
@@ -5842,7 +5842,7 @@
   },
   "G2-752": {
     "title": "Kyrkan på hemorten förr i tiden",
-    "instruction": "Pricka av det du hittar i kyrkan. Kryssa om det var så förr eller om det är så i dag."
+    "instruction": "Pricka av det du hittar i och runt kyrkan. Kryssa om det var så förr eller om det är så i dag."
   },
   "G2-753": {
     "title": "Natur- och kulturlandskapet runt skolan",
@@ -5886,7 +5886,7 @@
   },
   "G2-701": {
     "title": "Vi bygger ett fordon som rullar",
-    "instruction": "Kryssa vilket fordon som rullar och från vilken ramp bilen rullar längst."
+    "instruction": "Kryssa vilket fordon som rullar och från vilken ramp bilen rullar längst bort."
   },
   "G1-670": {
     "title": "Vad kostar det? I klassens affär",
@@ -5898,7 +5898,7 @@
   },
   "G3-718": {
     "title": "Varifrån kommer maten?",
-    "instruction": "Kryssa om maten kan odlas i Sverige eller fraktas hit från andra länder."
+    "instruction": "Kryssa om maten kan växa i Sverige eller måste fraktas hit från andra länder."
   },
   "G3-585": {
     "title": "Vad drar magneten till sig?",
@@ -5906,14 +5906,14 @@
   },
   "G1-630": {
     "title": "Går ljuset igenom?",
-    "instruction": "Lys med ficklampan på varje sak. Färglägg rutan som visar vad ljuset gjorde."
+    "instruction": "Lys med ficklampan på varje sak, aldrig i någons ögon. Färglägg rutan som visar vad ljuset gjorde."
   },
   "G1-626": {
     "title": "Ljudstationer: vad darrar?",
-    "instruction": "Ringa in ”Jag kände det darra”, ”Jag såg det darra” eller båda vid varje station. Rita delen som rörde sig."
+    "instruction": "Ringa in ”Jag kände det darra”, ”Jag såg det darra” eller båda vid varje station (att darra snabbt heter att vibrera). Rita delen som rörde sig."
   },
   "G2-601": {
-    "title": "Var en pollinerare",
+    "title": "Lek att du är en pollinerare",
     "instruction": "Rita biets väg från blomma till blomma. Har en blomma fått krita från en annan blomma? Måla då ringen i den kritans färg."
   },
   "G2-600": {
@@ -5930,6 +5930,6 @@
   },
   "G1-667": {
     "title": "Yrken och att tjäna pengar",
-    "instruction": "Dra ett streck från varje mening till den som säger den. Ringa sedan in vad en familj kan köpa för sin lön."
+    "instruction": "Dra ett streck från varje mening till den som säger den. Ringa sedan in vad en familj kan betala med sin lön."
   }
 }

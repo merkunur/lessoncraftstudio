@@ -300,11 +300,11 @@ MORE_TX['G2-746'] = (de) => {
 MORE_TX['G2-747'] = (de) => {
   const b = de.bodyHtml, own = [];
   if (/für die Kinder tun, die für etwas anderes gestimmt haben/.test(b)) own.push('Es zählt jede faire Idee für die anderen Kinder, z. B. dass beim nächsten Mal ihr Vorschlag zum Zug kommt, oder abwechseln.');
-  if (/Warum sollen alle sagen dürfen/.test(b)) own.push('Bei «Warum» zählt: Jede Meinung ist wichtig, und jeder darf sagen, was er denkt, auch wer in der Minderheit ist.');
+  if (/Warum sollen alle sagen dürfen/.test(b)) own.push('Bei „Warum“ zählt: Jede Meinung ist wichtig, und jeder darf sagen, was er denkt, auch wer in der Minderheit ist.');
   return own.length ? [OWN_TX(own.join(' '))] : [];
 };
 /* G2-748 (review 2026-12-17): the line beside the picture of level 1 no longer prints the answer of a «richtig/falsch» item */
-MORE_TX['G2-748'] = (de) => (/Schreibe/.test(de.bodyHtml) ? [OWN_TX('Es zählt jeder klare, freundliche Satz, der dem anderen Kind hilft, z. B. «Stopp, hör auf!», «Lass ihn in Ruhe!» oder «Komm, spiel mit uns.» Gut ist, wenn das Kind dazu schreibt, dass es einem Erwachsenen Bescheid sagt.')] : []);
+MORE_TX['G2-748'] = (de) => (/Schreibe/.test(de.bodyHtml) ? [OWN_TX('Es zählt jeder klare, freundliche Satz, der dem anderen Kind hilft, z. B. „Stopp, hör auf!“, „Lass ihn in Ruhe!“ oder „Komm, spiel mit uns.“ Gut ist, wenn das Kind dazu schreibt, dass es einem Erwachsenen Bescheid sagt.')] : []);
 MORE_TX['G3-841'] = () => [{ label: 'Sicherheit', text: 'Nur ein Ventilator mit Schutzgitter; niemand steckt Finger oder Stifte hinein. Das Kabel liegt so, dass niemand darüber stolpert, und nur ein Erwachsener steckt den Stecker ein.' }];
 
 const P777 = {
@@ -391,6 +391,10 @@ const NOSO = (extra, allowWords) => ({ inner: 4, labels: { ...WL, ...TF, ...extr
 const SKOG = { gran: 'Fichte', tall: 'Kiefer', 'björk': 'Birke', 'blåbärsris': 'Heidelbeerstrauch', mossa: 'Moos', myra: 'Ameise', nyckelpiga: 'Marienkäfer', koltrast: 'Amsel', ekorre: 'Eichhörnchen', hare: 'Hase', hackspett: 'Specht', 'rådjur': 'Reh', kantarell: 'Pfifferling',
   'träd': 'Baum', 'annan växt': 'andere Pflanze', djur: 'Tier', svamp: 'Pilz' };
 GERMAN_TX['G2-742'] = NOSO({ ...SKOG,
+    "Smaka aldrig på bär eller svampar i skogen. Släpp smådjuren där du hittade dem.": "Probiere im Wald nie Beeren oder Pilze. Lass die kleinen Tiere dort frei, wo du sie gefunden hast.",
+    "Haren är ett däggdjur.": "Der Hase ist ein Säugetier.",
+    "Mossa växer på marken i skogen.": "Moos wächst im Wald auf dem Boden.",
+    "Tallen är en svamp.": "Die Kiefer ist ein Pilz.",
   'Är det ett träd, en annan växt, ett djur eller en svamp? Kryssa.': 'Ist es ein Baum, eine andere Pflanze, ein Tier oder ein Pilz? Kreuze an.',
   'Barnen smakar aldrig på bär eller svampar. Alla smådjur släpps där de hittades. Gör fästingkoll efter skogen.': 'Die Kinder probieren nie Beeren oder Pilze. Alle kleinen Tiere werden dort freigelassen, wo sie gefunden wurden. Nach dem Waldgang suchen alle ihre Haut nach Zecken ab.',
   'Bildnyckel: pricka av varje art du hittar i skogen.': 'Bildschlüssel: Hake jede Art ab, die du im Wald findest.',
@@ -410,23 +414,30 @@ GERMAN_TX['G2-742'].html = (h) => {
   return h.slice(0, c) + head + h.slice(i);
 };
 const MEK = { 'gungbräda': 'Wippe', 'kapsylöppnare': 'Flaschenöffner', spett: 'Brechstange', cykel: 'Fahrrad', leksaksbil: 'Spielzeugauto', rutschkana: 'Rutsche', ramp: 'Rampe', 'hävstång': 'Hebel', 'hjul och axel': 'Rad und Achse', 'lutande plan': 'schiefe Ebene', 'skottkärra': 'Schubkarre' };
-GERMAN_TX['G2-746'] = NOSO({ ...MEK,
+GERMAN_TX['G2-746'] = NOSO({ ...MEK, sax: 'Schere',
+    "Rita en sak som har hjul.": "Male etwas, das Räder hat.",
+    "Rampen: det blir lättare att få upp något tungt, man rullar eller skjuter i stället för att lyfta.": "Rampe: Man rollt oder schiebt etwas Schweres hinauf, statt es hochzuheben; das ist leichter.",
+    "Visa en gungbräda, en kapsylöppnare och en sax (hävstänger), en cykel och en leksaksbil (hjul och axel) och en ramp och en rutschkana (lutande plan). Visa gärna också hur ett spett lyfter en tung sten. En sak kan ha flera mekanismer: cykeln har också hävstänger (bromshandtagen), och skottkärran har både en hävstång och ett hjul med en axel.": "Zeigen Sie eine Wippe, einen Flaschenöffner und eine Schere (Hebel), ein Fahrrad und ein Spielzeugauto (Rad und Achse) sowie eine Rampe und eine Rutsche (schiefe Ebene). Zeigen Sie gern auch, wie eine Brechstange einen schweren Stein hebt. Ein Gegenstand kann mehrere einfache Maschinen enthalten: Das Fahrrad hat auch Hebel (die Bremsgriffe), und die Schubkarre hat einen Hebel und dazu ein Rad mit einer Achse.",
   'Teckning kommer: gungbräda': 'Zeichnung folgt: Wippe', 'Teckning kommer: kapsylöppnare': 'Zeichnung folgt: Flaschenöffner', 'Teckning kommer: ramp upp till en dörr': 'Zeichnung folgt: Rampe zu einer Tür',
   'Teckning kommer: spett som lyfter en sten': 'Zeichnung folgt: Brechstange, die einen Stein hebt', 'Teckning kommer: skottkärra': 'Zeichnung folgt: Schubkarre',
-  'Det är lättare att rulla upp något för en ramp än att lyfta det rakt upp.': 'Es ist leichter, etwas eine Rampe hinaufzurollen, als es gerade hochzuheben.', 'En hävstång hjälper dig att lyfta något tungt.': 'Ein Hebel hilft dir, etwas Schweres hochzuheben.',
+  'Ett hjul snurrar runt en axel.': 'Ein Rad dreht sich um eine Achse.', 'En hävstång hjälper dig att lyfta något tungt.': 'Ein Hebel hilft dir, etwas Schweres hochzuheben.',
   'En rutschkana är en hävstång.': 'Eine Rutsche ist ein Hebel.', 'Hjul gör det svårare att flytta saker.': 'Räder machen es schwerer, Dinge zu bewegen.', 'Hur hjälper en ramp dig? Skriv.': 'Wie hilft dir eine Rampe? Schreibe.',
   'Rita en sak i klassrummet som har hjul.': 'Male etwas, das Räder hat.', 'Rita saken.': 'Male den Gegenstand.', 'Skottkärran har både en hävstång och ett hjul med en axel.': 'Die Schubkarre hat einen Hebel und dazu ein Rad mit einer Achse.',
   'Skriv en sak hemma som har hjul och axel.': 'Schreibe etwas von zu Hause auf, das Rad und Achse hat.', 'Vad är det? Kryssa.': 'Was ist es? Kreuze an.', 'Vad är det? Kryssa: hävstång, hjul och axel eller lutande plan.': 'Was ist es? Kreuze an: Hebel, Rad und Achse oder schiefe Ebene.',
   'Visa en gungbräda, en kapsylöppnare och ett spett (hävstänger), en cykel och en leksaksbil (hjul och axel) och en ramp och en rutschkana (lutande plan). Skottkärran har både en hävstång och ett hjul med en axel: den sorteras inte, den får en egen mening på nivå 3.':
     'Zeigen Sie eine Wippe, einen Flaschenöffner und eine Brechstange (Hebel), ein Fahrrad und ein Spielzeugauto (Rad und Achse) sowie eine Rampe und eine Rutsche (schiefe Ebene). Die Schubkarre hat einen Hebel und dazu ein Rad mit einer Achse: Sie gehört in keine einzelne Spalte.',
   'Till läraren: Enkla mekanismer': 'Für die Lehrkraft: Einfache Maschinen',
-}, '');
+}, 'Rampe Man rollt oder schiebt etwas Schweres hinauf statt es hochzuheben das ist leichter');
+GERMAN_TX['G2-746'].rules.push([/\bsax\b/g, 'Schere']);   // three letters: under NOSO's shortest inner label
 const VOTE = { fotboll: 'Fußball', 'brännboll': 'Brennball', 'kurragömma': 'Verstecken', Bubbla: 'Blubber', Simon: 'Simon', Glitter: 'Glitzer', 'spökboken': 'das Gespensterbuch', djurboken: 'das Tierbuch', rymdboken: 'das Weltraumbuch',
   solrosor: 'Sonnenblumen', 'morötter': 'Möhren', jordgubbar: 'Erdbeeren' };
 GERMAN_TX['G2-747'] = NOSO({ ...VOTE,
+    "Vad ska klassens fisk heta?": "Wie soll der Fisch der Klasse heißen?",
+    "fråga 4, till exempel: de får välja nästa gång; klassen gör deras förslag en annan dag": "Aufgabe 4, zum Beispiel: Sie dürfen das nächste Mal wählen; die Klasse macht ihren Vorschlag an einem anderen Tag",
+    "Rösta i klassen med handuppräckning och rita ett streck för varje röst. Prata om att det som får flest röster vinner, och att de som röstade på något annat också får säga vad de tycker (yttrandefrihet). Majoritet betyder mer än hälften. När det finns fler än två förslag kan det som vinner ha färre än hälften av rösterna.": "Stimmen Sie in der Klasse per Handzeichen ab und machen Sie für jede Stimme einen Strich. Sprechen Sie darüber, dass gewinnt, was die meisten Stimmen bekommt, und dass auch die, die für etwas anderes gestimmt haben, sagen dürfen, was sie denken (Meinungsfreiheit). Mehrheit heißt hier: mehr als die Hälfte. Bei mehr als zwei Vorschlägen kann der Gewinner weniger als die Hälfte der Stimmen haben.",
   ...Object.fromEntries(Object.entries(VOTE).flatMap(([sv, de]) => [[`Hur många röstade på ${sv}?`, `Wie viele haben für ${de} gestimmt?`], [`Hur många röstade INTE på ${sv}?`, `Wie viele haben NICHT für ${de} gestimmt?`]])),
   'Vad ska klassen göra på fredag?': 'Was soll die Klasse am Freitag spielen?', 'Vad ska klassens fiskar heta?': 'Wie soll der Fisch der Klasse heißen?', 'Vilken bok ska vi läsa högt?': 'Welches Buch sollen wir vorlesen?', 'Vad ska vi plantera i lådan?': 'Was sollen wir in den Blumenkasten pflanzen?',
-  'Alla får säga vad de tycker.': 'Alle dürfen sagen, was sie denken.', 'De som röstade på något annat får inte säga vad de tycker.': 'Wer für etwas anderes gestimmt hat, darf nicht sagen, was er denkt.', 'Det som får flest röster vinner.': 'Was die meisten Stimmen bekommt, gewinnt.',
+  'Varje elev har en röst.': 'Jedes Kind hat eine Stimme.', 'Den som röstar först får två röster.': 'Wer zuerst abstimmt, hat zwei Stimmen.', 'Det som får flest röster vinner.': 'Was die meisten Stimmen bekommt, gewinnt.',
   'Majoriteten är de flesta.': 'Die Mehrheit, das sind die meisten.', 'Minoriteten är de flesta.': 'Die Minderheit, das sind die meisten.', 'Hur många röstade sammanlagt?': 'Wie viele haben insgesamt abgestimmt?', 'Klassen har röstat. Räkna strecken.': 'Die Klasse hat abgestimmt. Zähle die Striche.',
   'Läs omröstningen.': 'Lies die Abstimmung.', 'Räkna.': 'Zähle.', 'Rita det som vann.': 'Male, was gewonnen hat.', 'Till läraren: Majoriteten bestämmer': 'Für die Lehrkraft: Die Mehrheit entscheidet',
   'Rösta i klassen med handuppräckning och rita ett streck för varje röst. Prata om att det som får flest röster vinner, och att de som röstade på något annat också får säga vad de tycker (yttrandefrihet).':
@@ -435,6 +446,15 @@ GERMAN_TX['G2-747'] = NOSO({ ...VOTE,
   'Varför ska alla få säga vad de tycker? Skriv.': 'Warum sollen alle sagen dürfen, was sie denken? Schreibe.',
 }, '');
 GERMAN_TX['G2-748'] = NOSO({
+    "Titta på bilden. Vad är lika och vad är olika? Prata med varandra.": "Schaut euch das Bild an. Was ist gleich und was ist verschieden? Sprecht darüber.",
+    "Jag pekar på eleven och skrattar.": "Ich zeige auf das Kind und lache.",
+    "Jag säger att hen ska gå därifrån.": "Ich sage, es soll weggehen.",
+    "Jag retar också Ella för kläderna.": "Ich ärgere Ella auch wegen der Kleidung.",
+    "Jag tar Ellas mössa och springer.": "Ich nehme Ellas Mütze und renne weg.",
+    "Jag tar bollen och springer iväg.": "Ich nehme den Ball und renne weg.",
+    "Jag säger att hon får gå hem.": "Ich sage, sie soll nach Hause gehen.",
+    "Jag säger att Ali får leka någon annanstans.": "Ich sage, Ali soll woanders spielen.",
+    "Jag skrattar tillsammans med de andra barnen.": "Ich lache mit den anderen Kindern.",
   'Alla människor är lika mycket värda.': 'Alle Menschen sind gleich viel wert.', 'Den som ser annorlunda ut är mindre värd.': 'Wer anders aussieht, ist weniger wert.', 'Man får behandla någon sämre för vad den tror på.': 'Man darf jemanden schlechter behandeln, weil er an etwas anderes glaubt.',
   'Du kan säga ifrån när någon blir illa behandlad.': 'Du kannst Stopp sagen, wenn jemand schlecht behandelt wird.', 'Den som pratar ett annat språk är lika mycket värd.': 'Wer eine andere Sprache spricht, ist genauso viel wert.',
   'Flickor och pojkar är lika mycket värda.': 'Mädchen und Jungen sind gleich viel wert.', 'Bara den som pratar svenska får vara med i leken.': 'Nur wer Deutsch spricht, darf mitspielen.',

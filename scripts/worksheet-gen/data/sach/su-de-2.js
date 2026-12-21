@@ -278,7 +278,7 @@ const GEFAHR_SAETZE = [
 /* ---------------------------------------------------------------- G2-693 Müll vermeiden (#026, drawn: art batch B) */
 const PAUSE = [
   { f: D('brotdose', 'Brotdose'), vermeidet: true }, { f: D('trinkflasche', 'Trinkflasche'), vermeidet: true },
-  { f: D('alufolie', 'Alufolie'), vermeidet: false }, { f: D('plastikbeutel', 'Plastikbeutel'), vermeidet: false },
+  { f: D('aluminiumrulle', 'Alufolie'), vermeidet: false }, { f: D('plastikbeutel', 'Plastikbeutel'), vermeidet: false },
   { f: P('At the Supermarket/juice', 'Saftpäckchen'), vermeidet: false }, { f: P('beach/juice_box', 'Saftkarton'), vermeidet: false },
 ];
 const MUELL_SAETZE = [

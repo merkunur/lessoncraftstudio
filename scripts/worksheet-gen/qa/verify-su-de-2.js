@@ -155,7 +155,7 @@ const F = {
   loest: { 'kitchen tools/salt_shaker': 1, zucker: 1, 'summer/sand': 0, 'At the Supermarket/oil': 0, 'At the Supermarket/rice': 0, 'camping/rock': 0 },
   trinken: { 'flasche-wasser': 1, 'flasche-saft': 1, 'flasche-tee': 1, 'breakfast/milk': 1, 'flasche-ausrufezeichen': 0, 'flasche-flamme': 0, 'flasche-totenkopf': 0 },
   ghs: { 'ghs-flamme': /brennen/, 'ghs-totenkopf': /giftig/, 'ghs-ausrufezeichen': /Haut/ },
-  muell: { brotdose: 1, trinkflasche: 1, alufolie: 0, plastikbeutel: 0, 'At the Supermarket/juice': 0, 'beach/juice_box': 0 },
+  muell: { brotdose: 1, trinkflasche: 1, aluminiumrulle: 0, plastikbeutel: 0, 'At the Supermarket/juice': 0, 'beach/juice_box': 0 },
   strom: { 'around the house/television': 'braucht Strom', 'around the house/computer': 'braucht Strom', 'around the house/fridge': 'braucht Strom', 'around the house/toaster': 'braucht Strom', 'around the house/lamp': 'braucht Strom', 'around the house/vacuum_cleaner': 'braucht Strom', 'around the house/faucet': 'braucht Wasser', 'around the house/bathtub': 'braucht Wasser', 'around the house/toilet': 'braucht Wasser', 'around the house/sink': 'braucht Wasser' },
   insekt: { 'forest creatures/bee': 1, 'forest creatures/ladybug': 1, 'forest creatures/butterfly': 1, 'forest creatures/ant': 1, 'forest creatures/grasshopper': 1, 'forest creatures/spider': 0, 'forest creatures/snail': 0, 'forest creatures/earthworm': 0, 'forest creatures/hedgehog': 0, 'forest creatures/mouse': 0 },
   riddle: [[/Stacheln/, 'Igel'], [/Haus auf dem Rücken/, 'Schnecke'], [/schwarze Punkte/, 'Marienkäfer'], [/keine Beine/, 'Regenwurm'], [/Honig/, 'Biene'], [/orangerote Brust/, 'Rotkehlchen'], [/acht Beine/, 'Spinne'], [/springe weit/, 'Heuschrecke']],
@@ -181,7 +181,7 @@ const F = {
   // what each page drawing of art batch B shows (opened one by one 2026-12-08; never read from the bank)
   art: { hoerspiel: 'Hörspiel', 'werbung-schuhe': 'Werbung für Turnschuhe', 'werbung-riegel': 'Werbung für einen Schokoriegel', 'werbung-saft': 'Werbung für Orangensaft', 'werbung-spielzeug': 'Werbung für ein Spielzeugauto',
     dorf: 'ein Dorf', stadt: 'eine Stadt', rathaus: 'Rathaus', 'buecherei': 'Bücherei', schulterblick: 'Schulterblick', handzeichen: 'Handzeichen',
-    zucker: 'Zucker', brotdose: 'Brotdose', trinkflasche: 'Trinkflasche', alufolie: 'Alufolie', plastikbeutel: 'Plastikbeutel',
+    zucker: 'Zucker', brotdose: 'Brotdose', trinkflasche: 'Trinkflasche', aluminiumrulle: 'Alufolie', plastikbeutel: 'Plastikbeutel',
     loewenzahn: 'Löwenzahn', gaensebluemchen: 'Gänseblümchen', schafgarbe: 'Schafgarbe', wiesenschaumkraut: 'Wiesenschaumkraut', spitzwegerich: 'Spitzwegerich', hahnenfuss: 'Hahnenfuß', herbstzeitlose: 'Herbstzeitlose',
     burg: 'Burg', kirche: 'Kirche', holzbruecke: 'Brücke', stadtmauer: 'Stadtmauer', ziegel: 'Ziegel',
     'kerze-am-vorhang': 'Kerze am Vorhang', streichhoelzer: 'Streichhölzer', feuerzeug: 'Feuerzeug' },
@@ -650,7 +650,7 @@ const newT = () => ({ pos: {}, first: {}, cols: {}, colFirst: {}, straight: {}, 
     ok(t.s1Mode === MODE[id], `${id}: mode ${t.s1Mode}, the gate expects ${MODE[id]}`);
     ok(t.s1Waits === WAITS.has(MODE[id]), `${id}: waits-for-drawings is ${t.s1Waits}`);
     ok(t.gradeBand === 'G2', `${id}: grade band ${t.gradeBand}`);
-    ok(JSON.stringify(t.onlyLocales) === '["de"]', `${id}: onlyLocales is ${JSON.stringify(t.onlyLocales)}`);
+    ok(['["de"]', '["de","sv"]'].includes(JSON.stringify(t.onlyLocales)), `${id}: onlyLocales is ${JSON.stringify(t.onlyLocales)}`);
     let refused = false; try { t.build({ theme: null, difficulty: 2, locale: 'en', unit: null }, { rng: makeRng('en'), variant: 1, seedVariant: 1 }); } catch (e) { refused = /German only/.test(e.message); }
     ok(refused, `${id}: an English page is built`);
     for (const [S, loc] of [[SE, 'en'], [SD, 'de']]) ok(S[id] && S[id].title && S[id].title.length <= 70 && S[id].instruction, `${id}: the ${loc} title is missing or over 70 characters, or no instruction`);

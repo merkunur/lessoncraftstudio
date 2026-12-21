@@ -71,15 +71,6 @@ function post618(de) {
   return { ...de, bodyHtml: de.bodyHtml.slice(0, i) + tail };
 }
 
-/** G2-743 (review DE-SU-C row 6): the leg count is knowledge (or counted on the real animal in the Becherlupe), never
- * counted on a small side-view icon that shows fewer legs: the icons leave the leg-count rows, the word stays */
-function post743(de) {
-  let n = 0;
-  const html = de.bodyHtml.replace(/(<div style="flex:1;display:flex;align-items:center;gap:10px">)<div data-dk-box(?:="")? style="line-height:0;flex-shrink:0"><img class="ws-icon"[^>]*><\/div>(<span class="s1-word" data-dk-box(?:="")?>[^<]*<\/span><\/div><div data-c3-item="b\d")/g, (m, a, b) => { n++; return a + b; });
-  if (n !== 3) throw new Error('G2-743: ' + n + ' leg-count rows found, not 3');
-  return { ...de, bodyHtml: html };
-}
-
 const GERMAN_DK = {
   /* ---------------------------------------------------------------- G2-618 Wie sich Orte verändern */
   'G2-618': { post: post618, swap: K.swapField('data/social/dk-social-2.js', 'PLACE_CHANGES', (all) => all.filter((p) => p.id !== 'desert')), labels: { ...WL,
@@ -363,14 +354,24 @@ const GERMAN_DK = {
   /* G2-753 Natur und Gebautes rund um die Schule: the church picture out (a church only on a Fest page) */
   'G2-753': { split: SVK, inner: 20, rules: SANT, swap: K.swapField('data/noso/noso-sv-2.js', 'LANDSKAP', (all) => Object.assign(all.filter((x) => x.text !== 'kyrka'), { min: 1 })), labels: { ...SVT,
     'Har naturen eller människor gjort det? Kryssa natur eller kultur.': 'Hat das die Natur gemacht oder Menschen? Kreuze an: Natur oder von Menschen gemacht.',
-    natur: 'Natur', kultur: 'von Menschen gemacht', bro: 'Brücke', 'å': 'Fluss', berg: 'Berg', 'åker': 'Feld', hus: 'Haus', 'sjö': 'See', 'väderkvarn': 'Windmühle', hav: 'Meer',
+    natur: 'Natur', kultur: 'von Menschen gemacht',
+    "Gå tillsammans med en vuxen. Stanna innan ni går över en väg.": "Geh nur mit einem Erwachsenen. Bleib stehen, bevor ihr über eine Straße geht.",
+    "Ett berg är en del av kulturlandskapet.": "Einen Berg haben Menschen gemacht.",
+    "Kulturlandskapet har människor format.": "Felder und Straßen haben Menschen angelegt.",
+    "Människor har gjort havet.": "Menschen haben das Meer gemacht.",
+    "En stenmur är en del av kulturlandskapet.": "Eine Steinmauer haben Menschen gebaut.",
+    "Naturlandskapet har naturen själv gjort.": "Manche Dinge macht die Natur ganz allein.",
+    "En motorväg är en del av naturlandskapet.": "Die Natur hat eine Autobahn gemacht.",
+    "En parkering är en del av naturlandskapet.": "Die Natur hat einen Parkplatz gemacht.",
+    bro: 'Brücke', 'å': 'Fluss', berg: 'Berg', 'åker': 'Feld', hus: 'Haus', 'sjö': 'See', 'väderkvarn': 'Windmühle', hav: 'Meer',
     'Rita något runt skolan som människor har byggt.': 'Male etwas rund um die Schule, das Menschen gebaut haben.', 'Gå tillsammans med en vuxen och stanna vid vägen.': 'Geh nur mit einem Erwachsenen und bleib an jeder Straße stehen.',
     'Natur eller kultur? Kryssa.': 'Natur oder von Menschen gemacht? Kreuze an.', 'Stämmer det? Kryssa.': 'Stimmt das? Kreuze an.', sant: 'stimmt', falskt: 'stimmt nicht',
-    'En åker är en del av kulturlandskapet.': 'Ein Feld haben Menschen angelegt.', 'Människor har byggt berget.': 'Menschen haben den Berg gebaut.', 'Rita en sak från kulturlandskapet runt skolan.': 'Male etwas von Menschen Gemachtes rund um die Schule.',
-    'En sjö är en del av naturlandskapet.': 'Einen Bergsee hat die Natur gemacht.', 'Människor har byggt vägen.': 'Menschen haben die Straße gebaut.', 'Ett hus är en del av naturlandskapet.': 'Ein Haus hat die Natur gemacht.',
+    'En åker är en del av kulturlandskapet.': 'Ein Feld haben Menschen angelegt.', 'Människor har byggt berget.': 'Menschen haben den Berg gebaut.', 'Rita en sak från kulturlandskapet runt skolan.': 'Male etwas rund um die Schule, das Menschen gemacht haben.',
+    'En sjö är en del av naturlandskapet.': 'Einen Bergsee hat die Natur gemacht.', 'Människor har byggt vägen.': 'Menschen haben die Straße gebaut.', 'Ett hus är en del av naturlandskapet.': 'Die Natur hat ein Haus gemacht.',
     'Skriv två saker i kulturlandskapet runt skolan.': 'Schreibe zwei Dinge rund um die Schule auf, die Menschen gemacht haben.',
     'Naturlandskapet har naturen själv gjort: berg, sjöar, åar och hav. Kulturlandskapet har människor format: åkrar, vägar, hus, broar och stenmurar. Skogen kan vara båda (en planterad skog är kultur), så den sorteras inte. Gå en runda runt skolan och pricka av.':
       'Die Natur hat Berge, Seen, Flüsse und das Meer gemacht (ein Baggersee oder ein Stausee ist von Menschen gemacht). Menschen haben Felder, Straßen, Häuser, Brücken und Mauern angelegt. Ein Wald kann beides sein (einen gepflanzten Forst haben Menschen angelegt), deshalb wird er nicht sortiert. Machen Sie einen Rundgang um die Schule; die Kinder haken ab.',
+    'Barnen går tillsammans med en vuxen och stannar innan de går över en väg.': 'Die Kinder gehen mit einem Erwachsenen und bleiben stehen, bevor sie über eine Straße gehen.',
     'Barnen går tillsammans med en vuxen och stannar vid varje väg.': 'Die Kinder gehen mit einem Erwachsenen und bleiben an jeder Straße stehen.',
     'Natur- och kulturlandskapet': 'Natur und von Menschen Gemachtes',
   } },
@@ -378,14 +379,14 @@ const GERMAN_DK = {
   'G2-745': { split: SVK, inner: 20, rules: [...SANT, [/\bgrus\b/g, 'Kies'], [/\bsand\b/g, 'Sand'], [/\bkaffefilter\b/g, 'Kaffeefilter']], labels: { ...SVT,
     'Titta på filtret. Skriv rätt nummer vid varje ord.': 'Schau dir den Filter an. Schreibe die richtige Nummer zu jedem Wort.', kaffefilter: 'Kaffeefilter', sand: 'Sand', grus: 'Kies',
     'Gissa först. Ringa in.': 'Vermute zuerst. Kreise ein.', 'Jag tror att vattnet blir:': 'Ich glaube, das Wasser wird:', 'mycket klarare': 'viel klarer', 'lite klarare': 'ein bisschen klarer', 'lika smutsigt': 'genauso schmutzig',
-    'Rita vattnet före och efter filtret.': 'Male das Wasser vor und nach dem Filter.', 'före': 'vorher', efter: 'nachher', 'Drick aldrig vattnet, inte ens när det ser rent ut.': 'Trink das Wasser nie, auch wenn es sauber aussieht.',
+    'Rita vattnet före och efter filtret.': 'Male das Wasser vor und nach dem Filtern.', 'före': 'vorher', efter: 'nachher', 'Drick aldrig vattnet, inte ens när det ser rent ut.': 'Trink das Wasser nie, auch wenn es sauber aussieht.',
     'Hur bygger du filtret? Skriv 1 till 5 i rätt ordning.': 'Wie baust du den Filter? Schreibe 1 bis 5 in der richtigen Reihenfolge.', 'Häll i ett lager sand.': 'Schütte eine Schicht Sand hinein.',
     'Häll det smutsiga vattnet genom filtret.': 'Gieß das schmutzige Wasser durch den Filter.', 'Häll i ett lager grus överst.': 'Schütte oben eine Schicht Kies darauf.',
-    'Lägg ett kaffefilter i flaskhalsen.': 'Leg einen Kaffeefilter in den Flaschenhals.', 'Klipp av en petflaska och vänd toppen nedåt.': 'Die Plastikflasche wird durchgeschnitten und das Oberteil umgedreht.',
-    'Kryssa.': 'Kreuze an.', 'Får du dricka vattnet efter filtret?': 'Darfst du das Wasser nach dem Filter trinken?', 'Ja, nu är det rent.': 'Ja, jetzt ist es sauber.', 'Nej, det kan finnas bakterier kvar.': 'Nein, es können noch Keime darin sein.',
-    'Rita vattnet efter filtret.': 'Male das Wasser nach dem Filter.', 'Skriv rätt nummer vid varje ord.': 'Schreibe die richtige Nummer zu jedem Wort.', 'Stämmer det? Kryssa.': 'Stimmt das? Kreuze an.',
-    'Filtret tar bort allt som är farligt i vattnet.': 'Der Filter holt alles Gefährliche aus dem Wasser.', sant: 'stimmt', falskt: 'stimmt nicht', 'Vattnet blir klarare efter filtret.': 'Nach dem Filter ist das Wasser klarer.',
-    'Sanden tar bort mindre bitar.': 'Der Sand hält kleinere Teilchen zurück.', 'Varför blir vattnet klarare? Skriv.': 'Warum wird das Wasser klarer? Schreibe.', 'Det filtrerade vattnet kan man dricka.': 'Das gefilterte Wasser kann man trinken.',
+    'Lägg ett kaffefilter i flaskhalsen.': 'Leg einen Kaffeefilter in den Flaschenhals.', 'En vuxen klipper av en petflaska och vänder toppen nedåt.': 'Ein Erwachsener schneidet die Plastikflasche durch und dreht das Oberteil um.',
+    'Kryssa.': 'Kreuze an.', 'Varför får du inte dricka vattnet efter filtret?': 'Warum darfst du das gefilterte Wasser nicht trinken?', 'Det kan finnas bakterier kvar.': 'Es können noch Keime darin sein.', 'Det är för kallt.': 'Es ist zu kalt.', 'Ja, nu är det rent.': 'Ja, jetzt ist es sauber.', 'Ja, nu är vattnet helt rent.': 'Ja, jetzt ist das Wasser ganz sauber.', 'Sanden fångar små smutsbitar som gruset släpper igenom.': 'Der Sand hält kleine Schmutzteilchen fest, die der Kies durchlässt.', 'Nej, det kan finnas bakterier kvar.': 'Nein, es können noch Keime darin sein.',
+    'Rita vattnet efter filtret.': 'Male das Wasser nach dem Filtern.', 'Skriv rätt nummer vid varje ord.': 'Schreibe die richtige Nummer zu jedem Wort.', 'Stämmer det? Kryssa.': 'Stimmt das? Kreuze an.',
+    'Filtret tar bort allt som är farligt i vattnet.': 'Der Filter holt alles Gefährliche aus dem Wasser.', sant: 'stimmt', falskt: 'stimmt nicht', 'Vattnet blir klarare efter filtret.': 'Nach dem Filtern ist das Wasser klarer.',
+    'Sanden tar bort mindre bitar.': 'Der Sand hält kleinere Teilchen zurück.', 'Varför blir vattnet klarare? Skriv.': 'Warum wird das Wasser klarer? Schreibe.', 'Gruset fångar de allra minsta smutsbitarna.': 'Der Kies hält die allerkleinsten Schmutzteilchen fest.',
     'Gruset tar bort de stora bitarna.': 'Der Kies hält die großen Teile zurück.', 'Vi filtrerar vatten': 'Wir filtern Wasser',
     'Klipp en petflaska, vänd toppen nedåt och ställ den i en burk. Lägg kaffefilter, sand och grus i lager. Barnen gissar först, häller sedan det smutsiga vattnet genom filtret och ritar före och efter.':
       'Schneiden Sie eine Plastikflasche durch, drehen Sie das Oberteil um und stellen Sie es in ein Glas. Legen Sie Kaffeefilter, Sand und Kies in Schichten hinein. Die Kinder vermuten zuerst, gießen dann das schmutzige Wasser durch den Filter und malen es vorher und nachher.',
@@ -394,29 +395,31 @@ const GERMAN_DK = {
   /* G2-744 Wohin verschwindet das Wasser? */
   'G2-744': { split: SVK, inner: 20, rules: [...SANT, [/halvfullt fat/g, 'halb volle Schale'], [/nästan tomt fat/g, 'fast leere Schale'], [/fullt fat/g, 'volle Schale'], [/tomt fat/g, 'leere Schale']], labels: { ...SVT,
     'Vattnet försvinner ur fatet. Skriv 1, 2, 3, 4 i rätt ordning.': 'Das Wasser verschwindet aus der Schale. Schreibe 1, 2, 3, 4 in der richtigen Reihenfolge.', 'Rita fatet som det ser ut i dag.': 'Male die Schale so, wie sie heute aussieht.',
-    'Smaka inte på vattnet i faten.': 'Probiere das Wasser in den Schalen nicht.', 'Rita ett streck där vattnet är varje dag.': 'Zeichne jeden Tag einen Strich, wo das Wasser steht.', dag: 'Tag', kranvatten: 'Leitungswasser', saltvatten: 'Salzwasser',
+    'Rita ett streck där vattnet är i fatet varje dag.': 'Zeichne jeden Tag einen Strich, wo das Wasser in der Schale steht.', 'Smaka inte på vattnet i faten.': 'Probiere das Wasser in den Schalen nicht.', 'Rita ett streck där vattnet är varje dag.': 'Zeichne jeden Tag einen Strich, wo das Wasser steht.', dag: 'Tag', kranvatten: 'Leitungswasser', saltvatten: 'Salzwasser',
     ...Object.fromEntries(Array.from({ length: 7 }, (x, i) => [`dag ${i + 1}`, `Tag ${i + 1}`])), 'Kryssa.': 'Kreuze an.',
     'Vad finns kvar i fatet med saltvatten när vattnet är borta?': 'Was bleibt in der Schale mit Salzwasser, wenn das Wasser weg ist?', salt: 'Salz', ingenting: 'nichts', sand: 'Sand',
     'Så ser fatet med saltvatten ut till sist:': 'So sieht die Schale mit Salzwasser am Ende aus:', 'Vart tar vattnet vägen?': 'Wohin verschwindet das Wasser?', 'Det blir till salt.': 'Es wird zu Salz.',
     'Det sjunker ner genom fatet.': 'Es sickert durch die Schale.', 'Det blir vattenånga i luften.': 'Es wird zu Wasserdampf in der Luft.', 'Stämmer det? Kryssa.': 'Stimmt das? Kreuze an.',
     'Vattnet avdunstar snabbare i solen än i skuggan.': 'In der Sonne verdunstet das Wasser schneller als im Schatten.', sant: 'stimmt', falskt: 'stimmt nicht', 'Vattnet i fatet blir mer och mer.': 'Das Wasser in der Schale wird immer mehr.',
     'Saltet avdunstar också.': 'Das Salz verdunstet auch.', 'Vad hände med vattnet i faten? Skriv.': 'Was ist mit dem Wasser in den Schalen passiert? Schreibe.',
-    'När vattnet avdunstar blir det vattenånga.': 'Wenn Wasser verdunstet, wird es zu Wasserdampf.', 'Vattenånga kan man inte se.': 'Wasserdampf kann man nicht sehen.', 'Mätdagbok': 'Messtagebuch', avdunstning: 'Verdunstung',
+    'Vatten kan avdunsta utan att koka.': 'Wasser kann verdunsten, ohne zu kochen.', 'Vattenånga kan man inte se.': 'Wasserdampf kann man nicht sehen.', 'Mätdagbok': 'Messtagebuch', avdunstning: 'Verdunstung',
     'Ställ två fat på en ljus plats: ett med kranvatten och ett med saltvatten. Märk vattenytan med en penna. Barnen tittar varje dag och ritar ett streck där vattnet är. När vattnet har avdunstat ligger saltet kvar i det ena fatet.':
       'Stellen Sie zwei Schalen an einen hellen Platz: eine mit Leitungswasser, eine mit Salzwasser. Markieren Sie den Wasserstand mit einem Stift. Die Kinder schauen jeden Tag nach und zeichnen einen Strich, wo das Wasser steht. Wenn das Wasser verdunstet ist, bleibt in der einen Schale das Salz zurück.',
+    "Ställ två fat på en ljus plats: ett med kranvatten och ett med saltvatten. Märk vattenytan med en tuschpenna på kanten. Barnen tittar varje dag och ritar ett streck i det lilla fatet på bladet där vattnet är. Det röda märket visar var vattnet var från början. När vattnet har avdunstat ligger saltet kvar i det ena fatet.": "Stellen Sie zwei Schalen an einen hellen Platz: eine mit Leitungswasser, eine mit Salzwasser. Markieren Sie den Wasserstand mit einem Folienstift am Rand. Die Kinder schauen jeden Tag nach und zeichnen in die kleine Schale auf dem Blatt einen Strich, wo das Wasser steht. Die rote Marke zeigt, wo das Wasser am Anfang stand. Wenn das Wasser verdunstet ist, bleibt in der einen Schale das Salz zurück.",
     'Barnen smakar inte på vattnet. En vuxen häller upp vattnet.': 'Die Kinder probieren das Wasser nicht. Ein Erwachsener gießt das Wasser ein.',
   } },
   /* G2-743 Kleintiere im Gras */
-  'G2-743': { post: post743, split: SVK, inner: 20, rules: [...SANT, [/(\d+) ben\b/g, '$1 Beine']], labels: { ...SVT,
-    'Pricka av de smådjur du hittar.': 'Hake die Kleintiere ab, die du findest.', 'snäcka': 'Schnecke', 'trollslända': 'Libelle', myra: 'Ameise', spindel: 'Spinne', nyckelpiga: 'Marienkäfer', snigel: 'Nacktschnecke',
+  'G2-743': { split: SVK, inner: 20, rules: [...SANT, [/(\d+) ben\b/g, '$1 Beine']], labels: { ...SVT,
+    'Pricka av de smådjur du hittar.': 'Hake die Kleintiere ab, die du findest.', 'snäcka': 'Schnecke', 'snäcka (snigel med skal)': 'Schnecke mit Haus', 'annat smådjur': 'anderes Kleintier', 'Är det en insekt, en spindel eller ett annat smådjur? Kryssa.': 'Ist es ein Insekt, eine Spinne oder ein anderes Kleintier? Kreuze an.', 'En daggmask är en insekt.': 'Ein Regenwurm ist ein Insekt.',  'Humlan är en insekt.': 'Die Hummel ist ein Insekt.', 'trollslända': 'Libelle', myra: 'Ameise', spindel: 'Spinne', nyckelpiga: 'Marienkäfer', snigel: 'Nacktschnecke',
     'Räkna benen. Skriv hur många.': 'Wie viele Beine hat jedes Tier? Schreibe, wie viele.', ben: 'Beine', daggmask: 'Regenwurm', 'Rita ett smådjur du såg i luppen.': 'Male ein Kleintier, das du in der Becherlupe gesehen hast.',
-    'Var varsam med djuren. Släpp dem där du hittade dem.': 'Geh vorsichtig mit den Tieren um. Lass sie dort frei, wo du sie gefunden hast.', 'fjäril': 'Schmetterling', humla: 'Biene',
+    'Var varsam med djuren. Släpp dem där du hittade dem.': 'Geh vorsichtig mit den Tieren um. Lass sie dort frei, wo du sie gefunden hast.', 'fjäril': 'Schmetterling', humla: 'Hummel',
     'Är det en insekt? Kryssa.': 'Ist es ein Insekt? Kreuze an.', insekt: 'Insekt', 'inte insekt': 'kein Insekt', 'Rita ett smådjur med alla sina ben.': 'Male ein Kleintier mit allen seinen Beinen.',
     'Stämmer det? Kryssa.': 'Stimmt das? Kreuze an.', 'En spindel är en insekt.': 'Eine Spinne ist ein Insekt.', sant: 'stimmt', falskt: 'stimmt nicht', 'Daggmasken har inga ben.': 'Der Regenwurm hat keine Beine.',
     'En spindel har åtta ben.': 'Eine Spinne hat acht Beine.', 'Hur vet du att myran är en insekt? Skriv.': 'Woran erkennst du, dass die Ameise ein Insekt ist? Schreibe.', 'Snigeln är en insekt.': 'Die Nacktschnecke ist ein Insekt.',
-    'En insekt har sex ben.': 'Ein Insekt hat sechs Beine.', 'Myran har åtta ben.': 'Die Ameise hat acht Beine.', 'Fjärilen är en insekt.': 'Der Schmetterling ist ein Insekt.', 'Smådjur i gräset': 'Kleintiere im Gras', 'myran har sex ben': 'Die Ameise hat sechs Beine.',
+    'Spindeln har fler ben än humlan.': 'Die Spinne hat mehr Beine als die Hummel.', 'Myran har åtta ben.': 'Die Ameise hat acht Beine.', 'Fjärilen är en insekt.': 'Der Schmetterling ist ein Insekt.', 'Smådjur i gräset': 'Kleintiere im Gras', 'myran har sex ben': 'Die Ameise hat sechs Beine.',
     'Barnen letar i gräset med håv och lupp, tittar på djuren i en burk med lufthål och räknar benen. En insekt har sex ben, en spindel åtta.':
       'Die Kinder suchen mit Kescher und Becherlupe im Gras, betrachten die Tiere in einem Glas mit Luftlöchern und zählen die Beine. Ein Insekt hat sechs Beine, eine Spinne acht.',
+    "Barnen letar i gräset med håv och lupp, tittar på djuren i en burk med lufthål och räknar benen. En insekt har sex ben, en spindel åtta. Daggmaskar, sniglar och snäckor har inga ben. På bilderna syns djuren uppifrån, så att alla ben går att räkna.": "Die Kinder suchen mit Kescher und Becherlupe im Gras, betrachten die Tiere in einem Glas mit Luftlöchern und zählen die Beine. Ein Insekt hat sechs Beine, eine Spinne acht. Regenwürmer und Schnecken haben keine Beine. Die Bilder zeigen die Tiere von oben, so kann man alle Beine zählen.",
     'Var varsam med djuren och släpp alla där de hittades. Burken har lufthål och står i skuggan.': 'Gehen Sie vorsichtig mit den Tieren um und lassen Sie alle dort frei, wo sie gefunden wurden. Das Glas hat Luftlöcher und steht im Schatten.',
   } },
 };

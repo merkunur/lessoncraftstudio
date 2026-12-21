@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings the owner accepted (round 10; tools/colour-art.js source): the redrawn and new library pictures, by library key \"<theme>/<noun>\". Lock them with tools/art-guard.js --set=colour --lock.",
  "set": "colour",
- "count": 550,
+ "count": 596,
  "files": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -1327,6 +1327,13 @@
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/altare": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/altoel-gully": {
    "kind": "new",
    "vocabKey": null,
@@ -1354,6 +1361,13 @@
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/aluminiumrulle": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/amsel": {
    "kind": "new",
@@ -1411,11 +1425,95 @@
    "row": "K-985 Die Geschichte von Sankt Martin (German Kita, KITA-1)",
    "accepted": "2026-12-16"
   },
+  "sachunterricht/bibel-noa-1": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/bibel-noa-2": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/bibel-noa-3": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/bibel-noa-4": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/bibel-skapelsen-1": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/bibel-skapelsen-2": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/bibel-skapelsen-3": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/bibel-skapelsen-4": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/bibel-sonen-1": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/bibel-sonen-2": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/bibel-sonen-3": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/bibel-sonen-4": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/bjork": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
-   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
    "accepted": "2026-12-10"
   },
   "sachunterricht/bjorkhange": {
@@ -1445,6 +1543,13 @@
    "page": true,
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
+  },
+  "sachunterricht/bonematta": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/bratfett-restmuell": {
    "kind": "new",
@@ -1502,12 +1607,26 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/bult": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/burg": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/byteshandel": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/chanukkia": {
    "kind": "new",
@@ -1521,6 +1640,13 @@
    "vocabKey": null,
    "page": true,
    "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/dopfunt": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
    "accepted": "2026-12-21"
   },
   "sachunterricht/dorf": {
@@ -1600,6 +1726,13 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/en": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/erdgas": {
    "kind": "new",
    "vocabKey": null,
@@ -1669,6 +1802,20 @@
    "page": true,
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
+  },
+  "sachunterricht/fjaril-ovan": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/flyttblock": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/foto-verschicken": {
    "kind": "new",
@@ -1803,6 +1950,13 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/gravsten": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/gruenkohl": {
    "kind": "new",
    "vocabKey": null,
@@ -1873,6 +2027,20 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/hassel": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/hav": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/herbstzeitlose": {
    "kind": "new",
    "vocabKey": null,
@@ -1922,6 +2090,13 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/humla-ovan": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/hund-freut-sich": {
    "kind": "new",
    "vocabKey": null,
@@ -1956,6 +2131,41 @@
    "page": true,
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
+  },
+  "sachunterricht/israfflad-hall": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/istiden-1": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/istiden-2": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/istiden-3": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/istiden-4": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/jagd": {
    "kind": "new",
@@ -2097,6 +2307,13 @@
    "row": "G1-955..959 Spaten, Nikolausstiefel, Sonnenblumenkerne, Radio, Kinderzeitschrift, Post (German Sachunterricht Klasse 1, SUB-2)",
    "accepted": "2026-12-16"
   },
+  "sachunterricht/kippa": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/kirche": {
    "kind": "new",
    "vocabKey": null,
@@ -2139,6 +2356,13 @@
    "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/koranen": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/kranich": {
    "kind": "new",
    "vocabKey": null,
@@ -2173,6 +2397,13 @@
    "page": true,
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/kyrkklocka": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/laerm": {
    "kind": "new",
@@ -2377,6 +2608,13 @@
    "row": "German Sachunterricht Klasse 3 page drawings, batch F (Klasse-3 teacher review 2026-12-09)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/myra-ovan": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/nasenbluten": {
    "kind": "new",
    "vocabKey": null,
@@ -2405,6 +2643,13 @@
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/nyckelpiga-ovan": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/oel-in-den-abfluss": {
    "kind": "new",
    "vocabKey": null,
@@ -2424,6 +2669,13 @@
    "vocabKey": null,
    "page": true,
    "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/ora": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
    "accepted": "2026-12-21"
   },
   "sachunterricht/pessach": {
@@ -2531,6 +2783,13 @@
    "row": "G1-955..959 Spaten, Nikolausstiefel, Sonnenblumenkerne, Radio, Kinderzeitschrift, Post (German Sachunterricht Klasse 1, SUB-2)",
    "accepted": "2026-12-16"
   },
+  "sachunterricht/predikstol": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/pusteblume": {
    "kind": "new",
    "vocabKey": null,
@@ -2558,6 +2817,13 @@
    "page": true,
    "row": "G1-955..959 Spaten, Nikolausstiefel, Sonnenblumenkerne, Radio, Kinderzeitschrift, Post (German Sachunterricht Klasse 1, SUB-2)",
    "accepted": "2026-12-16"
+  },
+  "sachunterricht/radjur": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/ramp": {
    "kind": "new",
@@ -2671,6 +2937,13 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/rullstensas": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/saeen": {
    "kind": "new",
    "vocabKey": null,
@@ -2712,6 +2985,13 @@
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/silvermynt": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/situation-ball-weg": {
    "kind": "new",
@@ -2769,6 +3049,27 @@
    "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
    "accepted": "2026-12-17"
   },
+  "sachunterricht/skog-genom": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/smasten": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/snigel": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/solaranlage": {
    "kind": "new",
    "vocabKey": null,
@@ -2810,6 +3111,13 @@
    "page": true,
    "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
    "accepted": "2026-12-17"
+  },
+  "sachunterricht/spindel-ovan": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/spitzwegerich": {
    "kind": "new",
@@ -2934,7 +3242,7 @@
    "kind": "new",
    "vocabKey": null,
    "page": true,
-   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
    "accepted": "2026-12-10"
   },
   "sachunterricht/tallkvist": {
@@ -2979,12 +3287,26 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/torarulle": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/trinkflasche": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/trollslanda-ovan": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/tussilago": {
    "kind": "new",

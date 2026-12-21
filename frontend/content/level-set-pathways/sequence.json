@@ -11,12 +11,14 @@
         "comparing-groups",
         "comparing-numbers",
         "number-words",
+        "find-objects",
         "ordinal-numbers"
       ]
     },
     {
       "strand": "Operations & Algebraic Thinking",
       "types": [
+        "patterns",
         "picture-arithmetic",
         "number-bonds",
         "word-problems",
@@ -27,7 +29,8 @@
         "odd-and-even",
         "arrays-multiplication",
         "multiplication-tables",
-        "division-with-remainder"
+        "division-with-remainder",
+        "math-puzzle"
       ]
     },
     {
@@ -56,6 +59,7 @@
         "calendar",
         "telling-time",
         "money",
+        "tally-counting",
         "graphing-data"
       ]
     },
@@ -64,6 +68,7 @@
       "types": [
         "2d-shapes",
         "geometry",
+        "symmetry",
         "grid-coordinates"
       ]
     }
@@ -114,7 +119,11 @@
         "feelings",
         "opposites",
         "synonyms",
-        "picture-vocabulary"
+        "picture-vocabulary",
+        "picture-sort",
+        "bingo",
+        "odd-one-out",
+        "word-guess"
       ]
     },
     {
@@ -131,7 +140,8 @@
         "prepositions",
         "compound-words",
         "spelling-rules",
-        "word-parts"
+        "word-parts",
+        "cryptogram"
       ]
     },
     {

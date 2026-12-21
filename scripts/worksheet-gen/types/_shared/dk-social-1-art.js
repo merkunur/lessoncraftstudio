@@ -1000,17 +1000,18 @@ function jobArt(id, look) {
   if (id === 'bus-driver') {
     // review round 1 (a yellow frame with a person read as a TV or a picture frame): the bus seen from the SIDE, like the
     // bus of the goods-and-services page, the driver at the wheel in its big front window, riders in the windows behind
-    let s = rect(0, 0, 100, 100, '#EEF6F8') + rect(0, 84, 100, 16, '#B9B4AC');
-    s += g('data-s1-drawn="bus-side"', path('M2,26 L84,26 Q96,26 97,38 L98,80 L2,80 Z', C.busYellow, 1.8) + [0, 1, 2].map((q) => orect(6 + q * 17, 32, 14, 18, '#DDEFF5', 1)).join('') + orect(57, 54, 10, 24, '#DDEFF5', 1) + line(2, 62, 56, 62, OUT, 1) + line(67, 62, 98, 62, OUT, 1) +
+    // review 2026-12-21: the page asks WHO says the sentence, so the driver stands beside the bus (a person like the others)
+    const back = rect(0, 0, 100, 100, '#EEF6F8') + rect(0, 84, 100, 16, '#B9B4AC');
+    let s = g('data-s1-drawn="bus-side"', path('M2,26 L84,26 Q96,26 97,38 L98,80 L2,80 Z', C.busYellow, 1.8) + [0, 1, 2].map((q) => orect(6 + q * 17, 32, 14, 18, '#DDEFF5', 1)).join('') + orect(57, 54, 10, 24, '#DDEFF5', 1) + line(2, 62, 56, 62, OUT, 1) + line(67, 62, 98, 62, OUT, 1) +
       `<circle cx="18" cy="82" r="8" fill="${OUT}"/><circle cx="18" cy="82" r="3.4" fill="#A7B3BE"/><circle cx="80" cy="82" r="8" fill="${OUT}"/><circle cx="80" cy="82" r="3.4" fill="#A7B3BE"/>` + orect(94, 66, 4, 6, '#F7C948', 0.8));
     // riders: a head and shoulders in two windows
     s += [[13, 1], [47, 2]].map(([x, q]) => { const t = { s1: '#F7D9C4', s2: '#F0C08F', s3: '#D9A066', s4: '#B97A45', s5: '#8A5530', s6: '#5E3A22' }[look.riders && look.riders[q - 1] || (q === 1 ? 's1' : 's4')]; return `<g data-sk-skin="${look.riders && look.riders[q - 1] || (q === 1 ? 's1' : 's4')}">` + circ(x, 41, 4, t, 0.9) + '</g>' + `<path d="M${x - 5},50 Q${x},45 ${x + 5},50" fill="${q === 1 ? '#2A9D8F' : '#8E6CC5'}" stroke="${OUT}" stroke-width="0.8"/>`; }).join('');
     // the big front window and the driver at the wheel (cap, both hands on the wheel)
     s += path('M70,30 L84,30 Q93,31 94,40 L94,52 L70,52 Z', '#DDEFF5', 1.4, ' data-s1-drawn="front-window"');
-    const o = { age: 'adult', s: 0.5, x: 79, y: 83, ...look, top: '#3F5372', look: 1, turn: 1 };
-    o.la = armTo(o, 'l', 87, 52); o.ra = armTo(o, 'r', 89, 50);
+    s += `<ellipse cx="89" cy="47" rx="2.4" ry="5" fill="none" stroke="${OUT}" stroke-width="1.8" data-s1-drawn="steering-wheel"/>`;
+    const o = { ...base, s: 0.66, x: 82, y: 97, top: '#3F5372', bottomColor: 'denim' };
     const p = person(o), h = p.head();
-    return s + `<svg x="70" y="30" width="24" height="22" viewBox="70 30 24 22" overflow="hidden">${p.svg}${g('data-s1-drawn="driver-cap"', `<path d="M${f1(h.x - h.r * 1.05)},${f1(h.y - h.r * 0.3)} Q${f1(h.x)},${f1(h.y - h.r * 1.5)} ${f1(h.x + h.r * 1.05)},${f1(h.y - h.r * 0.3)} Z" fill="#3F5372" stroke="${OUT}" stroke-width="0.9"/><path d="M${f1(h.x - h.r * 0.2)},${f1(h.y - h.r * 0.35)} L${f1(h.x + h.r * 1.5)},${f1(h.y - h.r * 0.3)} L${f1(h.x + h.r * 1.2)},${f1(h.y - h.r * 0.05)} Z" fill="#3F5372" stroke="${OUT}" stroke-width="0.8"/>`)}<ellipse cx="89" cy="50" rx="2.4" ry="5" fill="none" stroke="${OUT}" stroke-width="1.8" data-s1-drawn="steering-wheel"/></svg>`;
+    return back + `<g transform="translate(-1 18.9) scale(0.77)">${s}</g>` + p.svg + g('data-s1-drawn="driver-cap"', `<path d="M${f1(h.x - h.r * 1.05)},${f1(h.y - h.r * 0.35)} Q${f1(h.x)},${f1(h.y - h.r * 1.6)} ${f1(h.x + h.r * 1.05)},${f1(h.y - h.r * 0.35)} Z" fill="#3F5372" stroke="${OUT}" stroke-width="0.9"/><path d="M${f1(h.x - h.r * 0.9)},${f1(h.y - h.r * 0.38)} Q${f1(h.x)},${f1(h.y - h.r * 0.05)} ${f1(h.x + h.r * 0.9)},${f1(h.y - h.r * 0.38)} Z" fill="#3F5372" stroke="${OUT}" stroke-width="0.8"/>`);
   }
   if (id === 'dentist') {
     const o = { ...base, x: 40, top: '#FFFFFF', bottomColor: '#7EC8E3', ra: [6, 2, 14, -8] };

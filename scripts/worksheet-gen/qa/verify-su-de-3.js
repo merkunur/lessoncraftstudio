@@ -194,7 +194,7 @@ const F = {
     'situation-geheimnis': 'Schlechtes Geheimnis', 'situation-fremder-auto': 'Fremder im Auto', 'situation-ball-weg': 'Ball weggenommen',
     // batch E (2026-12-09)
     'getreide-reif': 'reifes Getreide', 'teig-kneten': 'Teig kneten', ackerbau: 'Ackerbau und Viehzucht',
-    alufolie: 'Alufolie', bueroklammer: 'Büroklammer', radiergummi: 'Radiergummi', glas: 'Glas', plastiklineal: 'Plastiklineal', wollfaden: 'Wollfaden',
+    aluminiumrulle: 'Alufolie', bueroklammer: 'Büroklammer', radiergummi: 'Radiergummi', glas: 'Glas', plastiklineal: 'Plastiklineal', wollfaden: 'Wollfaden',
     laufmaschine: 'Laufmaschine', hochrad: 'Hochrad', niederrad: 'Niederrad', 'e-bike': 'Elektrofahrrad',
     'ohrstoepsel-konzert': 'Ohrstöpsel', 'kopfhoerer-leise': 'Kopfhörer leise', 'kopfhoerer-laut': 'Kopfhörer laut', 'lautsprecher-nah': 'nah am Lautsprecher',
     dusche: 'duschen', 'wasserhahn-zudrehen': 'Wasserhahn zudrehen', 'spueltaste-klein': 'kleine Spültaste', 'waschmaschine-voll': 'volle Waschmaschine',
@@ -202,7 +202,7 @@ const F = {
     'altoel-gully': 'Altöl in den Gully', 'farbreste-ausguss': 'Farbreste in den Ausguss', 'medikamente-toilette': 'Medikamente in die Toilette', 'muell-am-bach': 'Müll in den Bach',
     'bratfett-restmuell': 'Bratfett in den Restmüll', 'altoel-sammelstelle': 'Altöl zur Sammelstelle', 'medikamente-apotheke': 'Medikamente in die Apotheke' },
   /** what the row beside each batch-E sort drawing must say (the picture shows its own row, never another) */
-  rowBild: { alufolie: /^Alufolie$/, bueroklammer: /^Büroklammer$/, radiergummi: /^Radiergummi$/, glas: /^Glas$/, plastiklineal: /^Plastiklineal$/, wollfaden: /^Wollfaden$/,
+  rowBild: { aluminiumrulle: /^Alufolie$/, bueroklammer: /^Büroklammer$/, radiergummi: /^Radiergummi$/, glas: /^Glas$/, plastiklineal: /^Plastiklineal$/, wollfaden: /^Wollfaden$/,
     'ohrstoepsel-konzert': /Konzert Ohrstöpsel/, 'kopfhoerer-leise': /Kopfhörer leise/, 'kopfhoerer-laut': /laute Musik lange über Kopfhörer/, 'lautsprecher-nah': /nah vor einem lauten Lautsprecher/,
     dusche: /kurz duschen/, 'wasserhahn-zudrehen': /Zähneputzen den Wasserhahn zudrehen/, 'spueltaste-klein': /kleine Spültaste/, 'waschmaschine-voll': /Waschmaschine nur voll/,
     regentonne: /Regenwasser/, 'hahn-reparieren': /tropfenden Wasserhahn/, 'einseifen-wasser-laeuft': /beim Einseifen/, 'auto-schlauch': /Auto .*Schlauch/, 'glas-wegschuetten': /Glas Wasser wegschütten/,
@@ -952,7 +952,7 @@ const newT = () => ({ pos: {}, first: {}, cols: {}, colFirst: {}, straight: {}, 
     ok(t.s1Mode === MODE[id], `${id}: mode ${t.s1Mode}, the gate expects ${MODE[id]}`);
     ok(t.s1Waits === WAITS.has(MODE[id]), `${id}: waits-for-drawings is ${t.s1Waits}`);
     ok(t.gradeBand === 'G3', `${id}: grade band ${t.gradeBand}`);
-    ok(JSON.stringify(t.onlyLocales) === '["de"]', `${id}: onlyLocales is ${JSON.stringify(t.onlyLocales)}`);
+    ok(['["de"]', '["de","sv"]'].includes(JSON.stringify(t.onlyLocales)), `${id}: onlyLocales is ${JSON.stringify(t.onlyLocales)}`);
     let refused = false; try { t.build({ theme: null, difficulty: 2, locale: 'en', unit: null }, { rng: makeRng('en'), variant: 1, seedVariant: 1 }); } catch (e) { refused = /German only/.test(e.message); }
     ok(refused, `${id}: an English page is built`);
     for (const [S, loc] of [[SE, 'en'], [SD, 'de']]) ok(S[id] && S[id].title && S[id].title.length <= 70 && S[id].instruction, `${id}: the ${loc} title is missing or over 70 characters, or no instruction`);

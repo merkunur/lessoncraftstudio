@@ -376,7 +376,7 @@ function changeArt(id, which) {
   }
   if (id === 'beach') {
     // the lighthouse on its dune: long ago a wide beach between it and the sea; today the waves have washed the sand away
-    const shore = after ? 50 : 104;
+    const shore = after ? 40 : 112;
     let s = rect(0, 0, 140, 100, skyC) + rect(0, 54, 140, 46, C.sea) + path(`M0,58 L${shore},58 Q${shore + 6},72 ${shore - 2},100 L0,100 Z`, '#F1DDA6', 1.2) + path('M0,58 Q20,40 44,56 L44,60 L0,60 Z', C.dune, 1.1);
     s += g('data-s2-drawn="lighthouse"', path('M18,50 L28,50 L26,22 L20,22 Z', '#FFFFFF', 1.1) + rect(19.5, 30, 7, 5, '#D9534F') + rect(19.2, 40, 7.6, 5, '#D9534F') + orect(19, 16, 8, 6, '#F4C542', 1) + path('M18,16 L23,11 L28,16 Z', '#D9534F', 1));
     s += [0, 1, 2].map((q) => `<path d="M${shore + 4 + q * 10},${64 + q * 10} q4,-3 8,0" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>`).join('');

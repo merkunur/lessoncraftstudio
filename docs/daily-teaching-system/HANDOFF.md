@@ -1,6 +1,6 @@
 # Daily Teaching System: handoff (rewritten 2026-12-13 for cost; history in LOG.md, traps in TRAPS.md)
 
-## START HERE (2026-12-21) — replace this section at the end of every step; never stack notes
+## START HERE (2026-12-21, German complete) — replace this section at the end of every step; never stack notes
 
 1. **Measure:** `node scripts/daily/status.js` → `STATUS.md` (measured rows per language + the document index). The
    measurement wins over any prose.
@@ -11,54 +11,40 @@
    `build-bundles.js` ~2 h) runs once, after nl is complete — never per language.
 4. **Reuse prepared work:** `C:\Users\rkgen\lcs-stage-d\stage-f\` (briefs, designs, dumps per language),
    `scripts/readers/scope.<loc>.js`, `frontend/content/curricula/<loc>*`, `docs/daily-teaching-system/year/`.
-5. **State (2026-12-21).** The bar is PLAN §0 rule 9b + 9c: zero coverage gaps + readers 300 + every STATUS row +
+5. **State (2026-12-21, evening).** The bar is PLAN §0 rule 9b + 9c: zero coverage gaps + readers 300 + every STATUS row +
    visible (`gate-visible.js`) + each language its own curriculum exhaustively (`curriculum-breadth.js`, STATUS rows
-   "Breadth like English" / "Curriculum lines"). **ENGLISH IS COMPLETE AGAINST THE WHOLE BAR (2026-12-16, `ee935be81`,
-   live):** every STATUS row ✅ — 203 units / 1327 lessons, curriculum lines 1867/1867 in 12 frameworks (CCSS, NGSS,
-   C3, NHES, ELOF, Texas TEKS math/ELAR/science/social/health, Texas PreK Guidelines 116 taught + 12 ruled), 173 unit
-   checks, 48 checks of the year, 9 placement checks, sub days every week, 34 checklist pages, readers 303, coverage 0
-   gaps. English is the reference: German must reach ≥ 80 % of it per band and subject group.
-   **Order (PLAN §0.4): GERMAN NOW** → Swedish → French → Norwegian → Dutch → the long build (DEFECT-QUEUE batch + ONE
-   maker release) → fi, da, it, es-MX, pt-BR.
-   Recipes of the English batches (reuse for every language): Level Set publish `tx-c2\tx3\place\` + `tx7\`
-   (checks.sh, year-place.sh, screens.sh, remap-placement2.js); TRAPS "Adding a lesson to a live unit" (placement
-   ladders by KEY, year rulings after splits, split units' checks before `--unit-tasks`, `assemble --year/--placement`
-   separately, looseOfYear when a ladder skips a step, screen forms rebuilt after any check change).
-   **GERMAN — state 2026-12-21: LIVE (`bf5effb9f`, deployed + verified live).** 202 units live (Kita 36,
-   Vorschule 40, Klasse 1-3 126; 1433 lessons ≥ English's 1327), 166 unit checks + 33 year + 9 placement checks (live;
-   screen forms uploaded, de 416 files), sub plans 412 packs, teacher files 1692 (guides, plans, check PDFs), 17
-   curriculum pages (0 open), readers 300 (Lesestufe G/H/I), coverage 0 gaps. Every German STATUS row is ✅ but ONE:
-   - **Curriculum lines 1456 of 1657** (`node scripts/daily/curriculum-breadth.js --loc=de` lists them): mostly
-     Sachunterricht of the state plans — de-by lpplus-hsu 57, de-sn lp-sn-sachunterricht 28, de-nw lp-nrw-sachunterricht
-     12; then de-sn math 6, de-by Deutsch 6, de-sn/de-nw Deutsch 3+3, BG-NRW 1, KMK math 1. Many look taught by live
-     Sachunterricht units but lack a crosswalk row (e.g. SU.1-2.4.5.1 Wasser als flüssiger Stoff).
-   **NEXT = German G6 (one step): triage every open objective.** Per objective: a crosswalk row to the live lesson that
-   teaches it (`frontend/content/curricula/<state>/crosswalk-authored.json` → `scripts/curricula/build-<state>.js`), or a
-   ruling with its reason, or — only when truly missing — a lesson added to a live unit (TRAPS "Adding a lesson to a
-   live unit"). ONE native reviewer over the triage table + my own read. Then `curricula/gates.js`,
-   `curriculum-pages/assemble.js --loc=de`, status.js, `gate-visible.js` for de, judge the German homepage + hubs at
-   360-1366, local deploy gates, deploy, verify → GERMAN COMPLETE → LOG → SWEDISH (items below).
-   - 2026-12-21: the 67 C4 teaching points are rows of de/de-by/de-nw/de-sn (the line each lesson was written for) and
-     "not yet read against this curriculum" in every other registry: read them when that language's units use them.
-   - Placement `placement-addition-subtraction-facts`: one part stays on paper on screen ("a card changed since print");
-     harmless — the next placement rebuild prints it again.
-   **Cost German G5: 702 units to 12-20 + 74.5 on 12-21** against ≈ 500-650 for a whole language (§0.3): over budget.
-   G6 stays lean: no builder agent; at most ONE reviewer.
+   "Breadth like English" / "Curriculum lines"). **ENGLISH COMPLETE (2026-12-16, `ee935be81`)** — the reference: 203
+   units / 1327 lessons, curriculum lines 1867/1867 in 12 frameworks.
+   **GERMAN COMPLETE (2026-12-21, `c58e41ad7` + `d6428cba1` data banks, deployed + verified live).** Every German STATUS row ✅:
+   202 units (Kita 36, Vorschule 40, Klasse 1-3 126; 1458 lessons), curriculum lines **1657/1657** in 14 frameworks, 166
+   unit + 33 year + 9 placement checks (screen forms 416 files uploaded), 412 sub packs, 1706 teacher files, 17 curriculum
+   pages (0 open), readers 300, coverage 0 gaps, gate-visible clean. G6 = triage of 201 open lines (173 taught by live
+   lessons → crosswalk rows, 12 ruled out) + 25 new types for the last 28 (K-183/184, G1-161/162, G2-412…417,
+   G3-200…214; Level Set **ygi**, 298 noindex pages; 18 new drawings locked) placed as 24 lessons in 19 units.
+   - Lesson: `git add` stops on an ignored path BEFORE a chained `git add -f` runs → the data banks of a new batch were
+     missing and the deploy's content-graph gate crashed (no release switched). Stage `git add -f` FIRST, then check
+     every file the new types `require` is tracked (`Module._load` hook over the type files) before the commit.
+   **Order (PLAN §0.4): SWEDISH NOW** → French → Norwegian → Dutch → the long build (DEFECT-QUEUE batch + ONE maker
+   release) → fi, da, it, es-MX, pt-BR. Swedish today: 65 units (math 32, literacy 33) / 407 lessons; missing K/1-3
+   world (NO/SO), P theme, thinking; curriculum lines 64/143 (no units: lgr22-no, -so, -teknik, -idrott).
+   Recipes of the English + German batches (reuse for every language): Level Set publish (item 6); TRAPS "Adding a lesson
+   to a live unit"; German G6 chain = `lcs-stage-d\stage-f\vorschule-de\g6\` (place-add, kita-defs, notes apply,
+   cites-from-list, assemble, apply-pacing-to-defs, units gates, `build-checks --unit=` for each T3 fail, `--screen` +
+   upload-check-screens, build-guide `--unit=` / build-pack `--pack=` for changed ones + upload-teacher-files).
+   **Cost:** G6 143 units (main 57, 13 agents 86); German total ≈ 920 against ≈ 500-650 for a whole language: over
+   budget. Swedish must be leaner: adapt the German/English types (never build what exists), one builder per subject.
    **Readers publish recipe (any language):** generate `wave-rdr-<l>` → screen gate (a protocol-timeout crash = a busy
    machine, rerun) → scp to `/var/www/lcs-media/_staging/rdr/` → publish-wave dry run → delete the ZIPs named in the
    batch's `_collisions.txt` (already-live books) → `--noindex --confirm` → `bash scripts/units/year/after-publish.sh rdr
    <codes>` FROM THE PC → live list on the server (deck folders `decks/<l>/readers-k6xx-<unit>` WITHOUT `-vN`) →
    `build-hubs.js <live>` → `gate-hubs --live --locale=<l>` (+`--poison`) → gate-homepage-room → commit, deploy, verify
-   hubs 200 + indexable + sitemap. English LEVELS H/I: 21/22 words, 4 sentences, 5 lines a page (gate T4 ≥ 140 px).
-   **Tracking (Part 9) — LIVE since 2026-12-14** (`CLASS_RESULTS_ENABLED=1` in the server's `frontend/.env.production`,
-   backup `/root/.env.production.before-class-results-2026-12-14`). Every new language's checks need their screen forms:
+   hubs 200 + indexable + sitemap.
+   **Tracking (Part 9) — LIVE since 2026-12-14.** Every new language's checks need their screen forms:
    `build-checks.js --screen` + `bash scripts/assessments/upload-check-screens.sh <l>` (rebuild + re-upload whenever a
-   check changes). Open for the owner: the live walk with his own account (PART-9 §9 step 5); `tests/all.js --live` and
-   live-hosts (browser headers against www) are refused by this session's safety check. First week: read
-   `/var/log/lcs-class-retention.log`. Numbers-only: first names stay off (legal decision).
+   check changes). Open for the owner: the live walk with his own account (PART-9 §9 step 5). Numbers-only.
    **SEO of every new page (standing rule):** hubs indexable with unique titles; single books noindex under their hubs;
    new unit descriptions final at first publish; `scripts/daily/gate-visible.js` per product × language.
-   **SWEDISH items (after German), in this order:**
+   **SWEDISH items, in this order (NEXT = b):**
    - (a) DONE 2026-12-13 (`d7a0d736e`, live): vikarielektioner svenska åk 3, 32 lessons, 14 units against a 25 budget.
      Reusable for any language: `byPack` (one lesson's own script text) and `scripts/sub-plans/skip-pages-lessons.json`
      (pages one year's lessons skip while their defect waits in DEFECT-QUEUE).

@@ -2904,3 +2904,9 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Deploy gate found: the 67 C4 teaching points were in no crosswalk → rows to their state lines (de/de-by/de-nw/de-sn), "not yet read" elsewhere; German curriculum pages reassembled (0 open).
 - Verified live: units hub, Vorschule + Kita unit, 11 year + 9 placement check pages, a sub week, Lesestufe G/H/I: 200 + indexable; teacher files on the server (208 check folders); plan page shows German months.
 - STATUS German: every row ✅ except curriculum lines 1456/1657 (state Sachunterricht mostly) → next step G6 triage (HANDOFF).
+
+**2026-12-21 (evening) — GERMAN COMPLETE: G6 (`c58e41ad7` + `d6428cba1`, deployed + verified live).** 143 units this step (main 57, 13 agents 86); German total ≈ 920 against ≈ 500-650 for a whole language: over budget.
+- G6a: 201 open curriculum lines triaged — 173 taught by live lessons (crosswalk rows), 12 ruled out. G6b: 25 new types for the last 28 (K-183/184, G1-161/162, G2-412…417, G3-200…214), 18 drawings locked, Level Set ygi 298 noindex pages, 24 lessons placed in 19 units, notes reviewed (1 must: StVO red border; 14 should), K-183 republished in place twice (cross on rug, "Zimmer oder Gruppenraum").
+- STATUS German: every row ✅ — curriculum lines 1657/1657, 202 units / 1458 lessons, checks 166+33+9, sub packs 412, teacher files 1706, readers 300, coverage 0, gate-visible clean; live-check units 7029 pass.
+- Found live: 14 unit checks (dek-*, thinking, 3 Deutsch) had never had teacher pages → built + uploaded. Trap: a chained `git add -f` never ran after an ignored-path refusal → data banks missing → deploy's content-graph gate stopped it before the switch (no live harm).
+- Next: SWEDISH (HANDOFF item b, NOSO-2 review apply + publish yfu).

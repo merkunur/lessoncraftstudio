@@ -91,7 +91,8 @@ async function main() {
   process.on('exit', stop); process.on('SIGINT', () => process.exit(1)); process.on('SIGTERM', () => process.exit(1));
   if (REL) {
     if ((await get({ port: PORT, path: '/en' })).status) { console.log('FAIL  something already listens on :' + PORT); process.exit(1); }
-    child = spawn('node', ['node_modules/next/dist/bin/next', 'start', '-p', String(PORT), '-H', '127.0.0.1'], { cwd: path.resolve(REL), env: { ...process.env, NODE_ENV: 'production' }, detached: true, stdio: 'ignore' });
+    // -H localhost (it listens on 127.0.0.1 only): with -H 127.0.0.1 Next sends every page request back to itself → 500
+    child = spawn('node', ['node_modules/next/dist/bin/next', 'start', '-p', String(PORT), '-H', 'localhost'], { cwd: path.resolve(REL), env: { ...process.env, NODE_ENV: 'production' }, detached: true, stdio: 'ignore' });
     let up = false;
     for (let i = 0; i < 90 && !up; i++) { await new Promise((r) => setTimeout(r, 1000)); up = (await get({ port: PORT, path: '/api/health/database' })).status === 200; }
     if (!up) { console.log('FAIL  the new release did not start on :' + PORT); process.exit(1); }

@@ -2911,7 +2911,7 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Found live: 14 unit checks (dek-*, thinking, 3 Deutsch) had never had teacher pages → built + uploaded. Trap: a chained `git add -f` never ran after an ignored-path refusal → data banks missing → deploy's content-graph gate stopped it before the switch (no live harm).
 - Next: SWEDISH (HANDOFF item b, NOSO-2 review apply + publish yfu).
 
-**2026-12-21 (night) — Swedish NOSO-2 LIVE (`1a03f2bed`) + German homepage card fixed (`3a6a10185`, `7bc83ada1`).** 17.5 units against ≈ 65 (40 + art 25).
+**2026-12-21 (night) — Swedish NOSO-2 LIVE (`1a03f2bed`) + German homepage card fixed (`3a6a10185`, `7bc83ada1`).** 18.8 units against ≈ 65 (40 + art 25).
 - NOSO-2: review (64 rows) + one native re-read applied, 48 drawings, gate 32,484 built + 198 rendered pages 0 failures, Level Set yfu 239 noindex pages (19 identical copies dropped). Lessons wait for item (e): no NO/SO unit exists yet.
 - German homepage "Lernkontrollen" had an empty frame (its picture was looked for in Kindergarten, which has no check). Each card now takes the first grade that HAS a picture; `scripts/homepage/check-homepage-pictures.js` runs in deploy.sh on the new release before the switch (11 languages, 244 frames, every image answers).
 - Trap: `next start -H 127.0.0.1` answers 500 on every page here; use `-H localhost`. The first deploy stopped on it before the switch.

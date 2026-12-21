@@ -138,6 +138,63 @@
    "ids": "this registry's own (the syllabus numbers neither headings nor points)",
    "citation": "Kursplan i bild, Läroplan för grundskolan samt för förskoleklassen och fritidshemmet (Lgr22). Skolverket.",
    "checkedAgainstPdf": "20 points read; the texts' 20 list items are all there"
+  },
+  {
+   "key": "lpfo18-forskolan",
+   "short": "Lpfö 18",
+   "title": "Läroplan för förskolan, Lpfö 18",
+   "publisher": "Skolverket (fastställd av regeringen som förordning)",
+   "year": "2018",
+   "officialDocument": "https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2025:23/pdf",
+   "readFrom": "https://api.skolverket.se/syllabus/v1/curriculums/F%C3%962011",
+   "accessed": "2026-12-21",
+   "sha256": "1a8f3db2233429b4aff03e8ec1d6cada7b43ae662f033b9d66c7081c1171e4e5",
+   "version": "SKOLFS 2018:50 as given its present wording by SKOLFS 2025:23 (in force from 2025-07-01) and last changed by SKOLFS 2025:354; version 8 of the service, in force from 2025-08-01",
+   "band": "one set of goals for all children of the förskola, ages 1-5 (none per age): grade P; the förskoleklass has its own content in Lgr22",
+   "ids": "the numbers 2.1, 2.2 and 2.3 are the curriculum's own; the numbers of the headings of chapter 1 (their place) and of the goals inside a section are this registry's",
+   "objectives": "every item of the three lists \"Förskolan ska ge varje barn förutsättningar att utveckla\" of chapter 2, and the sentences of chapter 1 and of the opening of 2.3 that name something the child is to meet, learn or experience which no goal of chapter 2 says; the guidelines for the staff (\"Riktlinjer\") are not objectives",
+   "citation": "Läroplan för förskolan, Lpfö 18 (SKOLFS 2018:50, ändrad genom SKOLFS 2025:354). Skolverket.",
+   "checkedAgainstPdf": "33 goals (all items of the three lists) and 13 sentences read from the service; each found again whole in the printed regulation (SKOLFS 2025:23 and 2025:354, PDF)",
+   "subject": "preschool",
+   "part": "every other goal"
+  },
+  {
+   "key": "lpfo18-forskolan-arts",
+   "short": "Lpfö 18",
+   "title": "Läroplan för förskolan, Lpfö 18",
+   "publisher": "Skolverket (fastställd av regeringen som förordning)",
+   "year": "2018",
+   "officialDocument": "https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2025:23/pdf",
+   "readFrom": "https://api.skolverket.se/syllabus/v1/curriculums/F%C3%962011",
+   "accessed": "2026-12-21",
+   "sha256": "1a8f3db2233429b4aff03e8ec1d6cada7b43ae662f033b9d66c7081c1171e4e5",
+   "version": "SKOLFS 2018:50 as given its present wording by SKOLFS 2025:23 (in force from 2025-07-01) and last changed by SKOLFS 2025:354; version 8 of the service, in force from 2025-08-01",
+   "band": "one set of goals for all children of the förskola, ages 1-5 (none per age): grade P; the förskoleklass has its own content in Lgr22",
+   "ids": "the numbers 2.1, 2.2 and 2.3 are the curriculum's own; the numbers of the headings of chapter 1 (their place) and of the goals inside a section are this registry's",
+   "objectives": "every item of the three lists \"Förskolan ska ge varje barn förutsättningar att utveckla\" of chapter 2, and the sentences of chapter 1 and of the opening of 2.3 that name something the child is to meet, learn or experience which no goal of chapter 2 says; the guidelines for the staff (\"Riktlinjer\") are not objectives",
+   "citation": "Läroplan för förskolan, Lpfö 18 (SKOLFS 2018:50, ändrad genom SKOLFS 2025:354). Skolverket.",
+   "checkedAgainstPdf": "33 goals (all items of the three lists) and 13 sentences read from the service; each found again whole in the printed regulation (SKOLFS 2025:23 and 2025:354, PDF)",
+   "subject": "arts",
+   "part": "the goal of 2.2 for bild, form, drama, rörelse, sång, musik och dans: listed, not owed"
+  },
+  {
+   "key": "lpfo18-forskolan-pe",
+   "short": "Lpfö 18",
+   "title": "Läroplan för förskolan, Lpfö 18",
+   "publisher": "Skolverket (fastställd av regeringen som förordning)",
+   "year": "2018",
+   "officialDocument": "https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2025:23/pdf",
+   "readFrom": "https://api.skolverket.se/syllabus/v1/curriculums/F%C3%962011",
+   "accessed": "2026-12-21",
+   "sha256": "1a8f3db2233429b4aff03e8ec1d6cada7b43ae662f033b9d66c7081c1171e4e5",
+   "version": "SKOLFS 2018:50 as given its present wording by SKOLFS 2025:23 (in force from 2025-07-01) and last changed by SKOLFS 2025:354; version 8 of the service, in force from 2025-08-01",
+   "band": "one set of goals for all children of the förskola, ages 1-5 (none per age): grade P; the förskoleklass has its own content in Lgr22",
+   "ids": "the numbers 2.1, 2.2 and 2.3 are the curriculum's own; the numbers of the headings of chapter 1 (their place) and of the goals inside a section are this registry's",
+   "objectives": "every item of the three lists \"Förskolan ska ge varje barn förutsättningar att utveckla\" of chapter 2, and the sentences of chapter 1 and of the opening of 2.3 that name something the child is to meet, learn or experience which no goal of chapter 2 says; the guidelines for the staff (\"Riktlinjer\") are not objectives",
+   "citation": "Läroplan för förskolan, Lpfö 18 (SKOLFS 2018:50, ändrad genom SKOLFS 2025:354). Skolverket.",
+   "checkedAgainstPdf": "33 goals (all items of the three lists) and 13 sentences read from the service; each found again whole in the printed regulation (SKOLFS 2025:23 and 2025:354, PDF)",
+   "subject": "pe",
+   "part": "the sentences of chapter 1 on motor skills and the joy of movement: listed, not owed"
   }
  ],
  "nodes": [
@@ -2450,6 +2507,430 @@
    "grade": "4-6",
    "parent": "BL.4-6.3",
    "text": "Hur bilder påverkar och förmedlar budskap. Ord och begrepp för att kunna samtala om bilders innehåll, uttryck och funktioner."
+  },
+  {
+   "id": "LPFO.1.1",
+   "f": "lpfo18-forskolan",
+   "kind": "area",
+   "grade": "P",
+   "text": "Grundläggande värden"
+  },
+  {
+   "id": "LPFO.1.1.1",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.1.1",
+   "text": "Utbildningen ska därför utgå från vad som bedöms vara barnets bästa, att barn har rätt till delaktighet och inflytande och att barnen ska få kännedom om sina rättigheter."
+  },
+  {
+   "id": "LPFO.1.2",
+   "f": "lpfo18-forskolan",
+   "kind": "area",
+   "grade": "P",
+   "text": "Förståelse och medmänsklighet"
+  },
+  {
+   "id": "LPFO.1.2.1",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.1.2",
+   "text": "Utbildningen i förskolan ska lägga grunden för barnens förståelse för olika språk och kulturer, inklusive de nationella minoriteternas språk och kulturer."
+  },
+  {
+   "id": "LPFO.1.7",
+   "f": "lpfo18-forskolan",
+   "kind": "area",
+   "grade": "P",
+   "text": "Språk, kommunikation och skapande"
+  },
+  {
+   "id": "LPFO.1.7.1",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.1.7",
+   "text": "De ska få lyssna till högläsning och ges möjlighet till delaktighet genom att samtala om texter och bilder."
+  },
+  {
+   "id": "LPFO.1.7.2",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.1.7",
+   "text": "I förskolans uppdrag ingår att överföra och utveckla ett kulturarv – värden, traditioner och historia, språk och kunskaper – från en generation till nästa."
+  },
+  {
+   "id": "LPFO.1.7.3",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.1.7",
+   "text": "Utbildningen ska också ge barnen förutsättningar att utveckla en förståelse för den teknikutveckling de möter i vardagen."
+  },
+  {
+   "id": "LPFO.1.8",
+   "f": "lpfo18-forskolan",
+   "kind": "area",
+   "grade": "P",
+   "text": "Hållbar utveckling samt hälsa och välbefinnande"
+  },
+  {
+   "id": "LPFO.1.8.1",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.1.8",
+   "text": "Utbildningen ska ge barnen möjlighet att tillägna sig ett ekologiskt och varsamt förhållningssätt till sin omgivande miljö och till natur och samhälle."
+  },
+  {
+   "id": "LPFO.1.8.2",
+   "f": "lpfo18-forskolan-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.1.8",
+   "text": "Barnen ska få förutsättningar att utveckla sin motorik och en allsidig rörelseförmåga genom att de ges möjlighet att delta i varierade fysiska aktiviteter återkommande under dagen."
+  },
+  {
+   "id": "LPFO.1.8.3",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.1.8",
+   "text": "De ska även regelbundet få vistas i olika naturmiljöer."
+  },
+  {
+   "id": "LPFO.1.8.4",
+   "f": "lpfo18-forskolan-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.1.8",
+   "text": "Utbildningen ska ge barnen möjlighet att uppleva rörelseglädje och därigenom utveckla sitt intresse för att vara fysiskt aktiva."
+  },
+  {
+   "id": "LPFO.1.8.5",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.1.8",
+   "text": "När fysisk aktivitet, näringsriktiga måltider och hälsosam livsstil är en naturlig del av barnens dag kan utbildningen bidra till att barnen förstår hur detta kan påverka hälsa och välbefinnande."
+  },
+  {
+   "id": "LPFO.1.9",
+   "f": "lpfo18-forskolan",
+   "kind": "area",
+   "grade": "P",
+   "text": "Omsorg, utveckling och lärande"
+  },
+  {
+   "id": "LPFO.1.9.1",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.1.9",
+   "text": "Alla barn ska få uppleva den tillfredsställelse och glädje det ger att göra framsteg, övervinna svårigheter och att vara en tillgång i gruppen."
+  },
+  {
+   "id": "LPFO.1.9.2",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.1.9",
+   "text": "Utbildningen ska uppmuntra och utmana barnen att pröva sina egna och andras idéer, lösa problem och omsätta idéerna i handling."
+  },
+  {
+   "id": "LPFO.2.1",
+   "f": "lpfo18-forskolan",
+   "kind": "area",
+   "grade": "P",
+   "text": "Normer och värden"
+  },
+  {
+   "id": "LPFO.2.1.1",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.1",
+   "text": "öppenhet, respekt, solidaritet och ansvarstagande"
+  },
+  {
+   "id": "LPFO.2.1.2",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.1",
+   "text": "förmåga att ta hänsyn till och leva sig in i andra människors situation samt vilja att hjälpa andra"
+  },
+  {
+   "id": "LPFO.2.1.3",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.1",
+   "text": "förmåga att upptäcka, reflektera över och ta ställning till etiska dilemman och livsfrågor i vardagen"
+  },
+  {
+   "id": "LPFO.2.1.4",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.1",
+   "text": "respekt och förståelse för alla människors lika värde och de mänskliga rättigheterna"
+  },
+  {
+   "id": "LPFO.2.1.5",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.1",
+   "text": "ett växande ansvar och intresse för hållbar utveckling och att aktivt delta i samhället"
+  },
+  {
+   "id": "LPFO.2.2",
+   "f": "lpfo18-forskolan",
+   "kind": "area",
+   "grade": "P",
+   "text": "Omsorg, utveckling och lärande"
+  },
+  {
+   "id": "LPFO.2.2.1",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.2",
+   "text": "sin identitet och känna trygghet i den samt medvetenhet om rätten till sin kroppsliga och personliga integritet"
+  },
+  {
+   "id": "LPFO.2.2.2",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.2",
+   "text": "självständighet och tillit till sin egen förmåga"
+  },
+  {
+   "id": "LPFO.2.2.3",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.2",
+   "text": "nyfikenhet, kreativitet och lust att leka och lära"
+  },
+  {
+   "id": "LPFO.2.2.4",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.2",
+   "text": "förmåga att fungera enskilt och i grupp, samarbeta, hantera konflikter och förstå rättigheter och skyldigheter samt att ta ansvar för gemensamma regler"
+  },
+  {
+   "id": "LPFO.2.2.5",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.2",
+   "text": "förmåga att lyssna på och reflektera över andras uppfattningar samt att reflektera och ge uttryck för egna uppfattningar"
+  },
+  {
+   "id": "LPFO.2.2.6",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.2",
+   "text": "fantasi och föreställningsförmåga"
+  },
+  {
+   "id": "LPFO.2.2.7",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.2",
+   "text": "motorik, koordinationsförmåga och kroppsuppfattning samt förståelse för hur viktigt det är med rörelse och att ta hand om sin hälsa och sitt välbefinnande"
+  },
+  {
+   "id": "LPFO.2.2.8",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.2",
+   "text": "förmåga att använda och förstå begrepp, se samband och upptäcka nya sätt att förstå sin omvärld"
+  },
+  {
+   "id": "LPFO.2.2.9",
+   "f": "lpfo18-forskolan-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.2",
+   "text": "förmåga att skapa samt förmåga att uttrycka och kommunicera upplevelser, tankar och erfarenheter i olika uttrycksformer som bild, form, drama, rörelse, sång, musik och dans"
+  },
+  {
+   "id": "LPFO.2.2.10",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.2",
+   "text": "intresse för litteratur, berättelser, bilder och texter samt sin förmåga att använda sig av, tolka, ifrågasätta och samtala om dessa"
+  },
+  {
+   "id": "LPFO.2.2.11",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.2",
+   "text": "ett nyanserat talspråk och ordförråd samt förmåga att leka med ord, berätta, uttrycka tankar, ställa frågor, argumentera och kommunicera med andra i olika sammanhang och med skilda syften"
+  },
+  {
+   "id": "LPFO.2.2.12",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.2",
+   "text": "intresse för bokstäver och för att lära sig läsa samt förståelse för hur skriftspråk och symboler kan användas för att förmedla budskap"
+  },
+  {
+   "id": "LPFO.2.2.13",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.2",
+   "text": "sin kulturella identitet samt kunskap om och intresse för olika kulturer och förståelse för värdet av att leva i ett samhälle präglat av mångfald samt intresse för det lokala kulturlivet"
+  },
+  {
+   "id": "LPFO.2.2.14",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.2",
+   "text": "både det svenska språket och det egna nationella minoritetsspråket, om barnet tillhör en nationell minoritet"
+  },
+  {
+   "id": "LPFO.2.2.15",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.2",
+   "text": "både det svenska språket och sitt modersmål, om barnet har ett annat modersmål än svenska"
+  },
+  {
+   "id": "LPFO.2.2.16",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.2",
+   "text": "svenskt teckenspråk, om barnet har hörselnedsättning, är dövt eller av andra skäl har behov av teckenspråk"
+  },
+  {
+   "id": "LPFO.2.2.17",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.2",
+   "text": "förmåga att använda matematik för att undersöka, reflektera över och pröva olika lösningar av egna och andras problemställningar"
+  },
+  {
+   "id": "LPFO.2.2.18",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.2",
+   "text": "förståelse för rum, tid och form, och grundläggande egenskaper hos mängder, mönster, antal, ordning, tal, mätning och förändring, samt att resonera matematiskt om detta"
+  },
+  {
+   "id": "LPFO.2.2.19",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.2",
+   "text": "förmåga att urskilja, uttrycka, undersöka och använda matematiska begrepp och samband mellan begrepp"
+  },
+  {
+   "id": "LPFO.2.2.20",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.2",
+   "text": "förståelse för samband i naturen och för naturens olika kretslopp samt för hur människor, natur och samhälle påverkar varandra"
+  },
+  {
+   "id": "LPFO.2.2.21",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.2",
+   "text": "förståelse för hur människors olika val i vardagen kan bidra till en hållbar utveckling"
+  },
+  {
+   "id": "LPFO.2.2.22",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.2",
+   "text": "förståelse för naturvetenskap, kunskaper om växter och djur samt enkla kemiska processer och fysikaliska fenomen"
+  },
+  {
+   "id": "LPFO.2.2.23",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.2",
+   "text": "förmåga att utforska, beskriva med olika uttrycksformer, ställa frågor om och samtala om naturvetenskap och teknik"
+  },
+  {
+   "id": "LPFO.2.2.24",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.2",
+   "text": "förmåga att upptäcka och utforska teknik i vardagen"
+  },
+  {
+   "id": "LPFO.2.2.25",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.2",
+   "text": "förmåga att bygga, skapa och konstruera med hjälp av olika tekniker, material och redskap"
+  },
+  {
+   "id": "LPFO.2.3",
+   "f": "lpfo18-forskolan",
+   "kind": "area",
+   "grade": "P",
+   "text": "Barns delaktighet och inflytande"
+  },
+  {
+   "id": "LPFO.2.3.1",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.3",
+   "text": "intresse för och förmåga att uttrycka tankar och åsikter så att de kan påverka sin situation"
+  },
+  {
+   "id": "LPFO.2.3.2",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.3",
+   "text": "förmåga att ta ansvar för sina egna handlingar och för miljön i förskolan"
+  },
+  {
+   "id": "LPFO.2.3.3",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.3",
+   "text": "förståelse för demokratiska principer och förmåga att samarbeta och fatta beslut i enlighet med dem"
+  },
+  {
+   "id": "LPFO.2.3.4",
+   "f": "lpfo18-forskolan",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "LPFO.2.3",
+   "text": "Utbildningen i förskolan ska lägga grunden för att barnen ska förstå vad demokrati är."
   }
  ]
 }

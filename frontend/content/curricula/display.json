@@ -523,6 +523,18 @@
     "lgr22-bild": {
      "short": "Lgr22",
      "show": "area"
+    },
+    "lpfo18-forskolan": {
+     "short": "Lpfö 18",
+     "show": "area"
+    },
+    "lpfo18-forskolan-arts": {
+     "short": "Lpfö 18",
+     "show": "area"
+    },
+    "lpfo18-forskolan-pe": {
+     "short": "Lpfö 18",
+     "show": "area"
     }
    }
   }

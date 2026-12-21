@@ -11681,5 +11681,109 @@
   "G3-214": {
     "title": "Traffic Signs and Rules for Cyclists (German)",
     "instruction": "Tick what the sign means and who goes first at the crossing."
+  },
+  "G3-215": {
+    "title": "Skeleton and Muscles (Swedish)",
+    "instruction": "Write the names of the bones. Match each bone to what it protects. Check which muscle pulls."
+  },
+  "G3-216": {
+    "title": "Heart and Pulse (Swedish)",
+    "instruction": "Count your pulse three times, write and color. Number the steps that bring oxygen to the muscles."
+  },
+  "G3-217": {
+    "title": "The Way of the Food Through the Body (Swedish)",
+    "instruction": "Write the names of the organs in order. Match each organ to what happens there."
+  },
+  "G3-218": {
+    "title": "Gravity: Which Ball Lands First? (Swedish)",
+    "instruction": "Guess, watch and check. Draw arrows from the balls around the earth and write what happened."
+  },
+  "G3-219": {
+    "title": "The Ramp: How Far Does the Car Roll? (Swedish)",
+    "instruction": "Check what makes the test fair. Measure three times for each ramp and fill in the table."
+  },
+  "G3-220": {
+    "title": "People in Space: A Timeline (Swedish)",
+    "instruction": "Match each event to its year. Check whether the sentences are true. Write a question to an astronaut."
+  },
+  "G3-221": {
+    "title": "Parts of a Computer: In, Out or Store (Swedish)",
+    "instruction": "Write the names of the parts. Check whether they send in, send out or store."
+  },
+  "G3-222": {
+    "title": "Things Run by a Program (Swedish)",
+    "instruction": "Check whether a program runs the thing. Number the steps of the washing machine."
+  },
+  "G3-223": {
+    "title": "Program a Traffic Light (Swedish)",
+    "instruction": "Number the steps of the program. Then steer the robot to the flag with arrows."
+  },
+  "G3-224": {
+    "title": "Life in the Lake (Swedish)",
+    "instruction": "Check where in the lake they live. Write the food chain in words."
+  },
+  "G3-225": {
+    "title": "Life by the Sea (Swedish)",
+    "instruction": "Write the names. Check whether it is an animal or an alga. Number the food chain in the right order."
+  },
+  "G3-226": {
+    "title": "Pond Dipping by the Shore (Swedish)",
+    "instruction": "Count the animals you find with your net. Check whether the animal is an insect."
+  },
+  "G3-227": {
+    "title": "Food Waste at School (Swedish)",
+    "instruction": "Read the chart and find the difference. Weigh your food waste, write the weight and color."
+  },
+  "G3-228": {
+    "title": "Our Class Plan for the Environment (Swedish)",
+    "instruction": "Check what the class can do itself. Write your plan and tick it off for two weeks."
+  },
+  "G3-230": {
+    "title": "The First People: out of Africa (Swedish)",
+    "instruction": "Write the letter of each continent. Match each tool to its use."
+  },
+  "G3-231": {
+    "title": "The Ice Melts: the First People in the North (Swedish)",
+    "instruction": "Number the pictures and write the missing words."
+  },
+  "G3-232": {
+    "title": "The Timeline: BC and AD (Swedish)",
+    "instruction": "Write the letter and tick what came first."
+  },
+  "G3-233": {
+    "title": "The Bronze Age: Reading Rock Carvings (Swedish)",
+    "instruction": "Write what the carving shows. Tick what bronze is made of."
+  },
+  "G3-234": {
+    "title": "Runes and the Iron Age Farm (Swedish)",
+    "instruction": "Read the rune words and write your name in runes."
+  },
+  "G3-235": {
+    "title": "The Vikings: Journeys, Finds and Myths (Swedish)",
+    "instruction": "Match each find to what it tells us. Tick true or myth."
+  },
+  "G3-236": {
+    "title": "Norse and Greek Gods (Swedish)",
+    "instruction": "Match the gods and tick Norse or Greek."
+  },
+  "G3-237": {
+    "title": "The Sami: an Indigenous People in Sápmi (Swedish)",
+    "instruction": "Write the letter of each country and the missing words."
+  },
+  "G3-238": {
+    "title": "Who Helps in the Community? (Swedish)",
+    "instruction": "Read the event and write who helps."
+  },
+  "G3-239": {
+    "title": "Why Do People Move? (Swedish)",
+    "instruction": "Write the reason and tick whether they move abroad."
+  },
+  "G3-240": {
+    "title": "Where Do People Live in Sweden? (Swedish)",
+    "instruction": "Write the letter of each city. Tick where many and few people live."
+  },
+  "G3-241": {
+    "title": "News for Children: Read and Write a News Story (Swedish)",
+    "instruction": "Answer who, what, where, when and why in a few words."
   }
 }

@@ -753,4 +753,6 @@ MODES.drar = (lv, rng) => {
     meta: { saker: r.rows.map((x) => x.text), meningar: t.rows.map((x) => x[0]) }, extraPages: [tp('Vad drar magneten till sig?', [facit(r.key + ' · ' + t.key + ' · nej, inte aluminium'), ...T])] };
 };
 
-module.exports = { MODES, WAITS, setCopy };
+// PARTS: the helpers the NOSO-3 pages (noso-sv-3-no.js, noso-sv-3-so.js) build with (additive, 2026-12-21)
+const PARTS = { take, pick, unsorted, page, tp, facit, saf, fill, lines, joinF, turn, sides, without, named, sortPart, tfPart, askPart, orderPart, stepPart, matchPart, numbered, wordBoxes, figBox };
+module.exports = { MODES, WAITS, setCopy, PARTS };

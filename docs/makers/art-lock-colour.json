@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings (redrawn and new library pictures, r10/INTEGRATION.md) the owner accepted, locked like the image library (tools/art-guard.js --set=colour). Keys are \"<theme>/<noun>\" (art-src/colour/<theme>/<noun>.svg). Never delete, move or overwrite one; a deliberate fix goes --set=colour --unlock=<theme>/<noun> → change → --lock.",
  "set": "colour",
- "count": 596,
+ "count": 611,
  "files": {
   "4th of July/balloon": "8e1df030c5ceb76557945a5904582b661b9bf6cf",
   "4th of July/drum": "c18e00eed7e07e7c49e7a59392eae0d52184ec94",
@@ -219,6 +219,7 @@
   "post office/tape": "3090c24885e2d40de6e1982ba509b730f5a8727f",
   "post office/truck": "e29b3bb9e15de988c792a5430f825ad96a9b9e0b",
   "reptiles and Amphibians/cobra": "ff4ed7305d1d8c8a18c2a3f0a79c7eaa508a4233",
+  "sachunterricht/abborre": "89019191214db26f23ba636ee5c8474a30a2b039",
   "sachunterricht/ackerbau": "613318f9538e8fe3c3a0566d1433327843d23b07",
   "sachunterricht/actionfigur": "599bc4b3ef74b93c7a1cc743058a8b06ac7696e0",
   "sachunterricht/adventsstjarna": "44800573aaf16ff2c4bc3f103c1e65330460a8b9",
@@ -253,7 +254,9 @@
   "sachunterricht/bjorkhange": "775714d4af0e38a5c2ca772926c5d17a250f3203",
   "sachunterricht/bjorklov": "8dcaa7bd15e001ad85132ac05f472fa1f40e5a69",
   "sachunterricht/blabarsris": "4b67d7bfe2da1f259db7f268a2abee51ec413022",
+  "sachunterricht/blamussla": "2ed615d7dce41084b27c83d8d17799ac3be7c759",
   "sachunterricht/blasippa": "2a6a89514ffb78f440410f22cb1a534d56f80e51",
+  "sachunterricht/blastang": "beb5365287808ea8c91398f1995a921dd940033f",
   "sachunterricht/bonematta": "600f926d50fe72663bf5a13b4f29fb2bdd32cc21",
   "sachunterricht/bratfett-restmuell": "003e588816f91b6711339f6218e4cc1cae2c6d8c",
   "sachunterricht/brotdose": "f5b14e1d6d6c280a1642b2a33a22517f119c0a5a",
@@ -268,6 +271,7 @@
   "sachunterricht/byteshandel": "b89a02a24d124d18562abccb693528498188ec17",
   "sachunterricht/chanukkia": "aff32a7a46e9185872038878b8aa5b012820315a",
   "sachunterricht/comic-heldin": "55538547c93d3d84b6252e20f0f058deb87d7667",
+  "sachunterricht/dammsnacka": "f4d27c57e7a9fe1efc6b3d55a9efb0ae4d771579",
   "sachunterricht/dopfunt": "d4ee296213d02b519d045c04c508a9f6db788229",
   "sachunterricht/dorf": "f6c65a1e0d5cbc4894bf9a5d9c17bfc98d4c0257",
   "sachunterricht/dreidel": "7a1783df38c5ad3e1706073c77af71cd691aea75",
@@ -300,6 +304,7 @@
   "sachunterricht/fuesse-baumeln": "5cdc03a02bca14c2b4a16fa2ac606a98f7cac0ea",
   "sachunterricht/fuesse-gut": "fcaa1cf8d2679d7f500ded7b60bd8f6b45bb15bc",
   "sachunterricht/futtersack": "b654382e189d0f0fb17af8c9799d246aa43feb27",
+  "sachunterricht/gadda": "4ae98c70a515861d027b20750df89de74343d40b",
   "sachunterricht/gaensebluemchen": "8532f10dbae6eff08882342e77c7bb1b26300f5c",
   "sachunterricht/geburtstagstorte": "fee508b71964107118256dad609de1b0af5f5502",
   "sachunterricht/gemeinderat": "8742dacd967039fae5253bcd57ead6ed069a72a8",
@@ -313,6 +318,7 @@
   "sachunterricht/glas-wegschuetten": "22d443e8d2c3dd5dc0f6ae0643f15d97eb9ca238",
   "sachunterricht/grankotte": "ca5bbed77250d162a0ac90bb0691d6684e02af4b",
   "sachunterricht/gravsten": "cba38a53e6925d6ebe752714202b1d7ba35a993d",
+  "sachunterricht/grodyngel": "382a7aab6dbf0747b69dda7502dda14690bb95df",
   "sachunterricht/gruenkohl": "26fed950aacae2933c49495b3a8ce6fc1350762c",
   "sachunterricht/gummibaender": "efb98194c188d3ecafbc1d9e6ae9595c557090b6",
   "sachunterricht/gungbrada": "85b0685668895f575b3ff0cf63c77039c9e9c558",
@@ -336,6 +342,7 @@
   "sachunterricht/hund-freut-sich": "4440b26ccd73ec0ba2a6f5873c869e9345164514",
   "sachunterricht/hund-hat-angst": "1efe8af21957183aa405a1330d76ef9fa07cf320",
   "sachunterricht/hund-knurrt": "39dfd8d194e580f43b4699fbc57eca8df12d5b90",
+  "sachunterricht/igel": "bbe0f0b0710c28d6beb4f7389bf928a23637c5e3",
   "sachunterricht/im-bus-festhalten": "40947966eed5d98c71f4f3acbc9306d5e77f0f1f",
   "sachunterricht/isbit-hand": "3fcec0366791021a10cba166f69b6a684062c3b2",
   "sachunterricht/israfflad-hall": "00c08180cdb7ffdae9736d0ce070146f25c8d5a2",
@@ -408,6 +415,7 @@
   "sachunterricht/muell-am-bach": "6fd94ad734b80f6a2f703e907f2fc84550a18eab",
   "sachunterricht/myra-ovan": "efb38ff2f843807512c85b87a911f059b7de2bfd",
   "sachunterricht/nasenbluten": "2511662a36b1ac5700cc36ff9c9e88f830db7acc",
+  "sachunterricht/nattslandelarv": "6a20f70baaa44cea2673e55b64b8388bdd667afb",
   "sachunterricht/neujahr": "4e23b4e3b8a8ae1f80da8f1ea2c2d89577accd6a",
   "sachunterricht/niederrad": "3a8823abc254f99118b4af399f6ecd1f525aec80",
   "sachunterricht/nikolaus": "7ae1fe11b80b047543b888443a4a241efe61e38e",
@@ -454,6 +462,7 @@
   "sachunterricht/ronnbar": "27e967970986c12305142c071eab013c254cc5bf",
   "sachunterricht/ronnlov": "4082c283d328ff7215273540902fb1285e6f7e42",
   "sachunterricht/rullstensas": "67537ce554ff4a7d325df9318e42918ea0b53ca8",
+  "sachunterricht/ryggsimmare": "36ec288ef1c1da92cc62738dad0d2485e9c3a286",
   "sachunterricht/saeen": "84ec525f75c345eb9197a78b5935a8f647e8f31a",
   "sachunterricht/salz": "8430ff5c40782b33183b2c820c582c6e6edd9652",
   "sachunterricht/schafgarbe": "6f5c9e9d5d1fd132e7d247daf904bbfde9a5895c",
@@ -470,8 +479,10 @@
   "sachunterricht/sitzen-gut": "ad585d225667c3e93cb59f669a28b96f01a31c73",
   "sachunterricht/sitzen-schief": "d745d40d1218863c21d5098fa117f9d60d21647b",
   "sachunterricht/skog-genom": "2563afbb86917592d8f19750e0457bad966fb49c",
+  "sachunterricht/skraddare": "183332411f247aff06b67046e7e5866a0d181964",
   "sachunterricht/smasten": "158754920ace01a5a85824510f90ed9429ec98e4",
   "sachunterricht/snigel": "c0b5bbc5ec0265603ba723ba1a55cbcbef85dbac",
+  "sachunterricht/sockertang": "386408d91c6269f8f02ed7dde6aafcb7420e84b4",
   "sachunterricht/solaranlage": "5271eef4b43c4f674fa1beef37965d48bc406a5c",
   "sachunterricht/sonnenblumenkerne": "7d8420de4d12f3e8b0c4d000fb1e483b9fc74d8d",
   "sachunterricht/spaghetti": "4a2398479b3ea6092ccd78b68a65fc2dda25848d",
@@ -488,6 +499,7 @@
   "sachunterricht/stift-faust": "82d8b96339b9f3d5e8628f6674d40267141e4c90",
   "sachunterricht/stift-gut": "75fbdd48a91b8e89d6ef99847d87cbafc7da692a",
   "sachunterricht/stjarngosse": "9b2083186bb52108cccafe40a22fb4a4de52eb9c",
+  "sachunterricht/strandkrabba": "27267459b4209a3a4704dcefcb44f9458110243c",
   "sachunterricht/strasse-mit-abgasen": "bb0dca937dc1dd47cdd6f58b757645963e360208",
   "sachunterricht/strassenbahn": "56fbb619c45c125e1786aadab6acf64bf95d0768",
   "sachunterricht/streichhoelzer": "ddbc6dc35df92158cf076af238c7f1b198f80f4a",
@@ -498,6 +510,7 @@
   "sachunterricht/tablet-klick": "4467b5b6ccdd4324b73839d96aa131196e6e8ad5",
   "sachunterricht/tall": "fe3691f6a6db0caa1adc22887614fef8528e8572",
   "sachunterricht/tallkvist": "c763300b67befe2757fb967fdf1027fe5f1744c5",
+  "sachunterricht/tanglake": "1d48a6d01fff5eab835cc71b47c36fc28b83f3e6",
   "sachunterricht/tanne": "0bf3a03c606671d2f7710b3af23b8abf121cf190",
   "sachunterricht/tannenzapfen": "97f57f1f298575aa349b3853c76c353ee7db776c",
   "sachunterricht/tannenzweig": "3c194dc4f831a97a8c40e0bf5b31bb4f625cbdbc",
@@ -506,7 +519,9 @@
   "sachunterricht/torarulle": "5d062f0b6a942b4e975f410a55a4f09be2f39997",
   "sachunterricht/trinkflasche": "6aed6101e2a1dda548a7f6dffd9c3c257ab5be08",
   "sachunterricht/trollslanda-ovan": "06f7ed58a69ac1558924af2b33901b6a5c5373c5",
+  "sachunterricht/trollslandelarv": "f9b1c31e5bcd837f7189e8d206725596b1d2049e",
   "sachunterricht/tussilago": "467d1ec48ca63f3fa8ea1cffa796def34eaa8e69",
+  "sachunterricht/vattenloppa": "32159fcfd6b665f6f75244717e04216cacdc66d0",
   "sachunterricht/videkissar": "0d098be528d80c5583e02acc526c7a01abc2c46d",
   "sachunterricht/vitsippa": "b93af33429d9be9c20db95f77c8e3957521fc84c",
   "sachunterricht/wald": "7d89a0f4d6f73854c42cdc78f17c925a21d97345",
@@ -1897,6 +1912,13 @@
    "row": "#75 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
+  "sachunterricht/abborre": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO grade 3 (NOSO-3): lake and sea species",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/ackerbau": {
    "kind": "new",
    "vocabKey": null,
@@ -2135,12 +2157,26 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/blamussla": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO grade 3 (NOSO-3): lake and sea species",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/blasippa": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
+  },
+  "sachunterricht/blastang": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO grade 3 (NOSO-3): lake and sea species",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/bonematta": {
    "kind": "new",
@@ -2238,6 +2274,13 @@
    "vocabKey": null,
    "page": true,
    "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/dammsnacka": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO grade 3 (NOSO-3): lake and sea species",
    "accepted": "2026-12-21"
   },
   "sachunterricht/dopfunt": {
@@ -2464,6 +2507,13 @@
    "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
    "accepted": "2026-12-17"
   },
+  "sachunterricht/gadda": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO grade 3 (NOSO-3): lake and sea species",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/gaensebluemchen": {
    "kind": "new",
    "vocabKey": null,
@@ -2553,6 +2603,13 @@
    "vocabKey": null,
    "page": true,
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/grodyngel": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO grade 3 (NOSO-3): lake and sea species",
    "accepted": "2026-12-21"
   },
   "sachunterricht/gruenkohl": {
@@ -2715,6 +2772,13 @@
    "page": true,
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/igel": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO grade 3 (NOSO-3): lake and sea species",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/im-bus-festhalten": {
    "kind": "new",
@@ -3220,6 +3284,13 @@
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/nattslandelarv": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO grade 3 (NOSO-3): lake and sea species",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/neujahr": {
    "kind": "new",
    "vocabKey": null,
@@ -3542,6 +3613,13 @@
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/ryggsimmare": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO grade 3 (NOSO-3): lake and sea species",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/saeen": {
    "kind": "new",
    "vocabKey": null,
@@ -3654,6 +3732,13 @@
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/skraddare": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO grade 3 (NOSO-3): lake and sea species",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/smasten": {
    "kind": "new",
    "vocabKey": null,
@@ -3666,6 +3751,13 @@
    "vocabKey": null,
    "page": true,
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
+   "accepted": "2026-12-21"
+  },
+  "sachunterricht/sockertang": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO grade 3 (NOSO-3): lake and sea species",
    "accepted": "2026-12-21"
   },
   "sachunterricht/solaranlage": {
@@ -3780,6 +3872,13 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/strandkrabba": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO grade 3 (NOSO-3): lake and sea species",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/strasse-mit-abgasen": {
    "kind": "new",
    "vocabKey": null,
@@ -3850,6 +3949,13 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/tanglake": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO grade 3 (NOSO-3): lake and sea species",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/tanne": {
    "kind": "new",
    "vocabKey": null,
@@ -3906,12 +4012,26 @@
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/trollslandelarv": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO grade 3 (NOSO-3): lake and sea species",
+   "accepted": "2026-12-21"
+  },
   "sachunterricht/tussilago": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
+  },
+  "sachunterricht/vattenloppa": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Swedish NO grade 3 (NOSO-3): lake and sea species",
+   "accepted": "2026-12-21"
   },
   "sachunterricht/videkissar": {
    "kind": "new",

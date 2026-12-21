@@ -6360,11 +6360,35 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:pond-dipping-field-sheet": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:life-in-a-lake": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:life-by-the-sea": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:the-eye": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:what-our-senses-do": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:skeleton-muscles": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:measure-pulse": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:way-of-the-food": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6529,6 +6553,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:gravity-falling-balls": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:levers-spin-and-gears": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6542,6 +6570,10 @@
    "by": "authored"
   },
   "3:friction": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:fair-test-ramp": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6590,6 +6622,18 @@
    "by": "authored"
   },
   "3:input-processing-output": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:computer-in-out-store": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:controlled-by-a-program": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:program-a-traffic-light": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6650,6 +6694,10 @@
    ],
    "by": "authored"
   },
+  "3:people-in-space-timeline": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:models-sun-earth-moon": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6659,6 +6707,10 @@
    "by": "authored"
   },
   "3:use-save-resources": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:weigh-food-waste": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -7397,6 +7449,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:where-people-live-sweden": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:why-people-move": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:people-goods-ideas-move": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7569,6 +7629,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:who-helps-in-society": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:three-branches": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7585,7 +7649,39 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:first-humans": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:ice-melts-first-people-north": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:stone-age": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:timeline-thousands-of-years": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:bronze-age-rock-carvings": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:runes-younger-futhark": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:vikings-journeys-and-myths": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:norse-and-greek-gods": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:sami-stories-and-beliefs": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -7605,7 +7701,15 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:news-five-questions": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:sustainable-shopping": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:class-environment-plan": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },

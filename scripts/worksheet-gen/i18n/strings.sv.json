@@ -5931,5 +5931,149 @@
   "G1-667": {
     "title": "Yrken och att tjäna pengar",
     "instruction": "Dra ett streck från varje mening till den som säger den. Ringa sedan in vad en familj kan betala med sin lön."
+  },
+  "G3-215": {
+    "title": "Skelettet och musklerna: benens namn och muskeln som drar",
+    "instruction": "Skriv benens namn. Dra streck till det de skyddar. Kryssa vilken muskel som drar."
+  },
+  "G3-216": {
+    "title": "Hjärtat och pulsen: mät pulsen i vila och efter hopp",
+    "instruction": "Räkna dina pulsslag tre gånger, skriv och färga. Skriv i vilken ordning syret kommer till musklerna."
+  },
+  "G3-217": {
+    "title": "Matens väg genom kroppen: från munnen till tjocktarmen",
+    "instruction": "Skriv organens namn i matens ordning. Dra streck till det som händer där."
+  },
+  "G3-218": {
+    "title": "Tyngdkraften: vilken boll landar först?",
+    "instruction": "Gissa, titta och kryssa. Rita pilar från bollarna runt jorden och skriv vad som hände."
+  },
+  "G3-219": {
+    "title": "Rampen: hur långt rullar bilen? Ett rättvist test",
+    "instruction": "Kryssa vad som gör testet rättvist. Mät tre gånger för varje ramp och skriv i tabellen."
+  },
+  "G3-220": {
+    "title": "Människan i rymden: tidslinje från Galilei till Fuglesang",
+    "instruction": "Dra streck från händelsen till rätt år. Kryssa om meningarna stämmer. Skriv en fråga till en astronaut."
+  },
+  "G3-221": {
+    "title": "Datorns delar: matar in, matar ut eller lagrar",
+    "instruction": "Skriv delarnas namn. Kryssa om de matar in, matar ut eller lagrar."
+  },
+  "G3-222": {
+    "title": "Saker som styrs av program: tvättmaskin, mobil och trafikljus",
+    "instruction": "Kryssa om saken styrs av ett program. Skriv tvättmaskinens steg i rätt ordning."
+  },
+  "G3-223": {
+    "title": "Programmera ett trafikljus: steg, upprepning och buggar",
+    "instruction": "Skriv programmets steg i rätt ordning. Styr sedan roboten till flaggan med pilar."
+  },
+  "G3-224": {
+    "title": "Livet i sjön: djur, växter och en näringskedja",
+    "instruction": "Kryssa var i sjön de finns. Skriv näringskedjan med ord."
+  },
+  "G3-225": {
+    "title": "Livet vid havet: djur och alger på västkusten",
+    "instruction": "Skriv namnen. Kryssa om det är ett djur eller en alg. Skriv näringskedjan i rätt ordning."
+  },
+  "G3-226": {
+    "title": "Håvning vid stranden: fältblad med bildnyckel",
+    "instruction": "Räkna djuren du hittar när du håvar. Kryssa om djuret är en insekt."
+  },
+  "G3-227": {
+    "title": "Matsvinn i skolan: väg maten som slängs i en vecka",
+    "instruction": "Läs diagrammet och räkna ut skillnaden. Väg maten som ni slänger, skriv vikten och färga."
+  },
+  "G3-228": {
+    "title": "Miljöplan för klassen: vad, vem och hur ofta",
+    "instruction": "Kryssa vad klassen kan göra själv. Skriv er plan och pricka av i två veckor."
+  },
+  "G3-422": {
+    "title": "Balans och tyngdpunkt: när väger gungbrädan jämnt?",
+    "instruction": "Kryssa vilken sida som går ner. Rita var klossarna ska stå för att gungbrädan ska väga jämnt."
+  },
+  "G3-583": {
+    "title": "Friktion: halt eller strävt underlag?",
+    "instruction": "Gissa och mät hur långt klossen glider. Skriv var den gled kortast och kryssa om friktionen."
+  },
+  "G3-724": {
+    "title": "Säker med el och på nätet: regler för barn",
+    "instruction": "Dra streck från faran till rätt regel. Kryssa vad som är säkert på nätet. Skriv två egna regler."
+  },
+  "G3-725": {
+    "title": "Energi i skolan: förnybar energi och hur vi sparar el",
+    "instruction": "Dra streck till det som ger el. Kryssa om vi sparar eller slösar energi."
+  },
+  "G3-230": {
+    "title": "De första människorna: från Afrika ut i världen",
+    "instruction": "Skriv bokstaven för varje världsdel. Dra streck från verktyget till det man gjorde med det."
+  },
+  "G3-231": {
+    "title": "Isen smälter: de första människorna i Norden",
+    "instruction": "Ordna bilderna och skriv rätt ord i meningarna."
+  },
+  "G3-232": {
+    "title": "Tidslinjen: före och efter Kristus",
+    "instruction": "Skriv rätt bokstav och kryssa vad som kom först."
+  },
+  "G3-233": {
+    "title": "Bronsåldern: tolka hällristningar",
+    "instruction": "Skriv vad hällristningen visar. Kryssa vad brons är gjort av."
+  },
+  "G3-234": {
+    "title": "Runor och järnåldersgården",
+    "instruction": "Läs orden med runor och skriv ditt namn med runor."
+  },
+  "G3-235": {
+    "title": "Vikingarna: resor, fynd och myter",
+    "instruction": "Dra streck från fyndet till det vi vet. Kryssa sant eller myt."
+  },
+  "G3-236": {
+    "title": "Nordiska och grekiska gudar: Tor och Zeus",
+    "instruction": "Dra streck och kryssa om guden är nordisk eller grekisk."
+  },
+  "G3-237": {
+    "title": "Samerna: ett urfolk i Sápmi",
+    "instruction": "Skriv bokstaven för varje land och rätt ord i meningarna."
+  },
+  "G3-238": {
+    "title": "Samhällets viktiga funktioner: vem hjälper dig?",
+    "instruction": "Läs händelsen och skriv vem som hjälper."
+  },
+  "G3-239": {
+    "title": "Varför flyttar människor inom och mellan länder?",
+    "instruction": "Skriv orsaken och kryssa om de flyttar till ett annat land."
+  },
+  "G3-240": {
+    "title": "Var bor människorna i Sverige?",
+    "instruction": "Skriv bokstaven för varje stad. Kryssa var många och få bor."
+  },
+  "G3-241": {
+    "title": "Nyheter för barn: läs och skriv en nyhet",
+    "instruction": "Svara på vem, vad, var, när och varför med några ord."
+  },
+  "G3-734": {
+    "title": "Stenåldern: från jägare till bönder",
+    "instruction": "Kryssa och skriv rätt ord om böndernas liv."
+  },
+  "G2-686": {
+    "title": "Ring 112: nödsamtal och första hjälpen",
+    "instruction": "Kryssa rätt nummer och skriv vad du svarar när du ringer 112."
+  },
+  "G3-607": {
+    "title": "Om det brinner: rita din utrymningsväg",
+    "instruction": "Skriv rätt ordning och rita två vägar ut och brandvarnaren."
+  },
+  "G3-882": {
+    "title": "Trygg på nätet: okej eller inte okej?",
+    "instruction": "Kryssa och skriv rätt ord i nätreglerna."
+  },
+  "G3-468": {
+    "title": "Källkritik: kan man lita på texten?",
+    "instruction": "Skriv vem som har skrivit och kryssa varför."
+  },
+  "G3-731": {
+    "title": "Cykla säkert: cykelns delar, hjälm och trafikregler",
+    "instruction": "Skriv vad cykelns delar heter och kryssa vad som stämmer."
   }
 }

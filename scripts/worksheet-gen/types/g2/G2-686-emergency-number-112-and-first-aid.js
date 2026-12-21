@@ -5,3 +5,5 @@ module.exports = makeSuDe2Type({
   id: "G2-686", slug: "emergency-number-112-and-first-aid", mode: "notruf", exerciseType: "science-match",
   i18n: { en: { title: "Emergency Number 112 and First Aid (German)", instruction: "What goes with the W questions of an emergency call? Draw a line. Then check which number you call." } },
 });
+// NOSO-3 (2026-12-21): a Swedish build prints the Swedish NO/SO page of lesson sv-so-3-069; every other build is unchanged.
+module.exports = require('../_shared/noso-sv-3.js').withSwedish3(module.exports, "larm112");

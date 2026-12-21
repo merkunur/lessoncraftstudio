@@ -5,3 +5,5 @@ module.exports = makeSuDe3Type({
   id: "G3-731", slug: "the-roadworthy-bicycle", mode: "fahrrad", exerciseType: "road-safety",
   i18n: { en: { title: "The Roadworthy Bicycle (German)", instruction: "Label the whole bicycle with the numbers. Answer the question, and check whether the sentence is true." } },
 });
+// NOSO-3 (2026-12-21): a Swedish build prints the Swedish NO/SO page of lesson sv-so-3-079; every other build is unchanged.
+module.exports = require('../_shared/noso-sv-3.js').withSwedish3(module.exports, "cykel");

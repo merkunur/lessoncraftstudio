@@ -9054,11 +9054,16 @@
   "G3-583": {
     "1": {
       "en": "Roll the car onto two surfaces. Write how far it went. Circle where it went farther.",
-      "de": "Lass das Auto auf zwei Böden rollen. Schreibe auf, wie weit es gerollt ist. Kreise ein, wo es weiter gerollt ist."
+      "de": "Lass das Auto auf zwei Böden rollen. Schreibe auf, wie weit es gerollt ist. Kreise ein, wo es weiter gerollt ist.",
+      "sv": "Gissa och mät hur långt klossen glider på fyra underlag. Kryssa var du behöver mycket friktion."
+    },
+    "2": {
+      "sv": "Gissa och mät hur långt klossen glider. Skriv var den gled kortast och kryssa om friktionen."
     },
     "3": {
       "en": "Test three surfaces, find the middle distances and color the bar graph. Explain your results with the word friction.",
-      "de": "Teste drei Böden, finde die mittleren Strecken und male das Säulendiagramm aus. Erkläre deine Ergebnisse mit dem Wort Reibung."
+      "de": "Teste drei Böden, finde die mittleren Strecken und male das Säulendiagramm aus. Erkläre deine Ergebnisse mit dem Wort Reibung.",
+      "sv": "Läs tabellen, gör testet själv och skriv varför man sandar när det är halt."
     }
   },
   "G3-584": {
@@ -9262,11 +9267,16 @@
   "G3-607": {
     "1": {
       "en": "Draw one room with two ways out. Draw the smoke alarm and the meeting place.",
-      "de": "Male ein Zimmer mit zwei Wegen nach draußen. Male den Rauchmelder und den Treffpunkt."
+      "de": "Male ein Zimmer mit zwei Wegen nach draußen. Male den Rauchmelder und den Treffpunkt.",
+      "sv": "Räkna vägarna ut och rita en väg ut hemma."
+    },
+    "2": {
+      "sv": "Skriv rätt ordning och rita två vägar ut och brandvarnaren."
     },
     "3": {
       "en": "Draw your home escape plan. On the checklist, write your practice day and who tests the smoke alarms.",
-      "de": "Male euren Fluchtplan. Schreibe auf die Liste euren Übungstag und wer die Rauchmelder prüft."
+      "de": "Male euren Fluchtplan. Schreibe auf die Liste euren Übungstag und wer die Rauchmelder prüft.",
+      "sv": "Kryssa och skriv vad du gör om det är rök i trappan."
     }
   },
   "G3-608": {
@@ -13302,15 +13312,18 @@
   "G2-686": {
     "1": {
       "en": "Which number do you call? Check. Then match what helps, and draw the phone with 112.",
-      "de": "Welche Nummer wählst du? Kreuze an. Verbinde dann, was hilft, und male das Telefon mit der 112."
+      "de": "Welche Nummer wählst du? Kreuze an. Verbinde dann, was hilft, und male das Telefon mit der 112.",
+      "sv": "Kryssa när du ska ringa 112 och vad du gör som första hjälp."
     },
     "2": {
       "en": "What goes with the W questions of an emergency call? Draw a line. Then check which number you call.",
-      "de": "Was passt zu den W-Fragen beim Notruf? Verbinde. Kreuze dann an, welche Nummer du wählst."
+      "de": "Was passt zu den W-Fragen beim Notruf? Verbinde. Kreuze dann an, welche Nummer du wählst.",
+      "sv": "Kryssa rätt nummer och skriv vad du svarar när du ringer 112."
     },
     "3": {
       "en": "Is each sentence true? Check. Check the number. Then practice the emergency call and write: Where? What? How many?",
-      "de": "Stimmt der Satz? Kreuze an. Kreuze die Nummer an. Übe dann den Notruf und schreibe auf: Wo? Was? Wie viele?"
+      "de": "Stimmt der Satz? Kreuze an. Kreuze die Nummer an. Übe dann den Notruf und schreibe auf: Wo? Was? Wie viele?",
+      "sv": "Skriv vad du säger till 112 och vad du gör medan du väntar."
     }
   },
   "G2-687": {
@@ -13800,29 +13813,35 @@
   "G3-724": {
     "1": {
       "en": "Find the four dangers in the picture and circle them. Then match each danger to the rule that fits.",
-      "de": "Suche die vier Gefahren im Bild und kreise sie ein. Verbinde dann jede Gefahr mit der passenden Regel."
+      "de": "Suche die vier Gefahren im Bild und kreise sie ein. Verbinde dann jede Gefahr mit der passenden Regel.",
+      "sv": "Kryssa om det är säkert eller farligt med el och på nätet. Rita hur man gör rätt."
     },
     "2": {
       "en": "Find the four dangers in the picture and circle them. Match each danger to its rule, and check whether the sentence is true.",
-      "de": "Suche die vier Gefahren im Bild und kreise sie ein. Verbinde jede Gefahr mit ihrer Regel und kreuze an, ob der Satz stimmt."
+      "de": "Suche die vier Gefahren im Bild und kreise sie ein. Verbinde jede Gefahr mit ihrer Regel und kreuze an, ob der Satz stimmt.",
+      "sv": "Dra streck från faran till rätt regel. Kryssa vad som är säkert på nätet. Skriv två egna regler."
     },
     "3": {
       "en": "Find the four dangers in the picture and circle them. Check whether each sentence is true, and write an answer.",
-      "de": "Suche die vier Gefahren im Bild und kreise sie ein. Kreuze an, ob der Satz stimmt, und schreibe eine Antwort."
+      "de": "Suche die vier Gefahren im Bild und kreise sie ein. Kreuze an, ob der Satz stimmt, und schreibe eine Antwort.",
+      "sv": "Kryssa om det är säkert och skriv varför el och vatten aldrig ska blandas."
     }
   },
   "G3-725": {
     "1": {
       "en": "Check: is it renewable, or will it run out one day? Then check whether it saves energy.",
-      "de": "Kreuze an: Ist das erneuerbar, oder geht es einmal zu Ende? Kreuze dann an, ob das Energie spart."
+      "de": "Kreuze an: Ist das erneuerbar, oder geht es einmal zu Ende? Kreuze dann an, ob das Energie spart.",
+      "sv": "Gå på energijakt i skolan och kryssa. Kryssa sedan om energin är förnybar."
     },
     "2": {
       "en": "Check each one: is it renewable, or will it run out one day? Answer the question and check whether it saves energy or wastes it.",
-      "de": "Kreuze bei jedem an: Ist das erneuerbar, oder geht es einmal zu Ende? Beantworte die Frage und kreuze an, ob das Energie spart oder verschwendet."
+      "de": "Kreuze bei jedem an: Ist das erneuerbar, oder geht es einmal zu Ende? Beantworte die Frage und kreuze an, ob das Energie spart oder verschwendet.",
+      "sv": "Dra streck till det som ger el. Kryssa om vi sparar eller slösar energi."
     },
     "3": {
       "en": "Is each sentence true? Check. Then check whether it saves energy, and write one energy-saving idea for school.",
-      "de": "Stimmt der Satz? Kreuze an. Kreuze dann an, ob das Energie spart, und schreibe eine Sparidee für die Schule auf."
+      "de": "Stimmt der Satz? Kreuze an. Kreuze dann an, ob das Energie spart, und schreibe eine Sparidee für die Schule auf.",
+      "sv": "Kryssa om energin är förnybar och om meningarna stämmer. Skriv ett sparråd till klassen."
     }
   },
   "G3-726": {
@@ -13904,15 +13923,18 @@
   "G3-731": {
     "1": {
       "en": "Write the number for each part of the bicycle. Then match each traffic sign to its meaning.",
-      "de": "Schreibe die Nummer zu den Teilen des Fahrrads. Verbinde dann jedes Verkehrszeichen mit seiner Bedeutung."
+      "de": "Schreibe die Nummer zu den Teilen des Fahrrads. Verbinde dann jedes Verkehrszeichen mit seiner Bedeutung.",
+      "sv": "Skriv numret på cykelns delar. Kryssa vad som är säkert."
     },
     "2": {
       "en": "Label the whole bicycle with the numbers. Answer the question, and check whether the sentence is true.",
-      "de": "Beschrifte das ganze Fahrrad mit den Nummern. Beantworte die Frage und kreuze an, ob der Satz stimmt."
+      "de": "Beschrifte das ganze Fahrrad mit den Nummern. Beantworte die Frage und kreuze an, ob der Satz stimmt.",
+      "sv": "Skriv vad cykelns delar heter och kryssa vad som stämmer."
     },
     "3": {
       "en": "Check the bicycle: check what is missing. Match the traffic signs, and check whether each sentence is true.",
-      "de": "Prüfe das Fahrrad: Kreuze an, was fehlt. Verbinde die Verkehrszeichen und kreuze an, ob der Satz stimmt."
+      "de": "Prüfe das Fahrrad: Kreuze an, was fehlt. Verbinde die Verkehrszeichen und kreuze an, ob der Satz stimmt.",
+      "sv": "Kryssa och skriv vad du gör i en korsning."
     }
   },
   "G3-732": {
@@ -13946,15 +13968,18 @@
   "G3-734": {
     "1": {
       "en": "Check: was it in the Stone Age, or is it like that today? Then number from 1 to 3.",
-      "de": "Kreuze an: War das in der Steinzeit, oder ist das heute so? Bringe dann die drei Sätze in die richtige Reihenfolge."
+      "de": "Kreuze an: War das in der Steinzeit, oder ist das heute so? Bringe dann die drei Sätze in die richtige Reihenfolge.",
+      "sv": "Kryssa vem som lever så och ordna bilderna."
     },
     "2": {
       "en": "Check: was it in the Stone Age, or is it like that today? Then number from 1 to 3: how did people settle down?",
-      "de": "Kreuze an: War das in der Steinzeit, oder ist das heute so? Bringe dann in die richtige Reihenfolge, wie die Menschen sesshaft wurden."
+      "de": "Kreuze an: War das in der Steinzeit, oder ist das heute so? Bringe dann in die richtige Reihenfolge, wie die Menschen sesshaft wurden.",
+      "sv": "Kryssa och skriv rätt ord om böndernas liv."
     },
     "3": {
       "en": "Is each sentence true? Check. Then number from 1 to 3, and write a question for a Stone Age child.",
-      "de": "Stimmt der Satz? Kreuze an. Bringe dann die Sätze in die richtige Reihenfolge und schreibe eine Frage an ein Kind aus der Steinzeit auf."
+      "de": "Stimmt der Satz? Kreuze an. Bringe dann die Sätze in die richtige Reihenfolge und schreibe eine Frage an ein Kind aus der Steinzeit auf.",
+      "sv": "Kryssa och skriv varför livet ändrades när människorna började odla."
     }
   },
   "G3-735": {
@@ -17810,15 +17835,18 @@
   "G3-882": {
     "1": {
       "en": "Read the box. Okay to share or keep private? Circle one.",
-      "de": "Lies den Kasten. Darf ich das sagen, oder behalte ich es für mich? Kreise ein."
+      "de": "Lies den Kasten. Darf ich das sagen, oder behalte ich es für mich? Kreise ein.",
+      "sv": "Kryssa okej eller inte okej. Rita en vuxen som kan hjälpa."
     },
     "2": {
       "en": "Sort the cards. Then check what to do in each problem.",
-      "de": "Kreise bei jeder Karte ein. Kreuze dann an, was du bei jedem Problem tust."
+      "de": "Kreise bei jeder Karte ein. Kreuze dann an, was du bei jedem Problem tust.",
+      "sv": "Kryssa och skriv rätt ord i nätreglerna."
     },
     "3": {
       "en": "Sort the cards, check what to do, and write.",
-      "de": "Kreise bei jeder Karte ein, kreuze an, was du tust, und schreibe."
+      "de": "Kreise bei jeder Karte ein, kreuze an, was du tust, und schreibe.",
+      "sv": "Kryssa, skriv varför man frågar om bilder och skriv egna nätregler."
     }
   },
   "G3-883": {
@@ -23886,15 +23914,18 @@
   "G3-422": {
     "1": {
       "en": "Check which side goes down on four seesaws.",
-      "de": "Kreuze bei vier Wippen an, welche Seite nach unten geht."
+      "de": "Kreuze bei vier Wippen an, welche Seite nach unten geht.",
+      "sv": "Kryssa vilken sida av gungbrädan som går ner. Balansera en linjal på ett finger och rita."
     },
     "2": {
       "en": "Check which side goes down on three seesaws. Check the sentences.",
-      "de": "Kreuze bei drei Wippen an, welche Seite nach unten geht. Prüfe die Sätze."
+      "de": "Kreuze bei drei Wippen an, welche Seite nach unten geht. Prüfe die Sätze.",
+      "sv": "Kryssa vilken sida som går ner. Rita var klossarna ska stå för att gungbrädan ska väga jämnt."
     },
     "3": {
       "en": "Check and write where the blocks must stand.",
-      "de": "Kreuze an und schreibe, wo die Klötze stehen müssen."
+      "de": "Kreuze an und schreibe, wo die Klötze stehen müssen.",
+      "sv": "Skriv var klossarna ska stå, kryssa om meningarna stämmer och skriv en regel om balans."
     }
   },
   "G3-423": {
@@ -24418,15 +24449,18 @@
   "G3-468": {
     "1": {
       "en": "Tick: information, advert or opinion? Write whom you believe.",
-      "de": "Kreuze an: Information, Werbung oder Meinung? Schreib, wem du glaubst."
+      "de": "Kreuze an: Information, Werbung oder Meinung? Schreib, wem du glaubst.",
+      "sv": "Läs tre texter och kryssa var de kommer ifrån."
     },
     "2": {
       "en": "Tick: information, advert or opinion? Compare two sources.",
-      "de": "Kreuze an: Information, Werbung oder Meinung? Vergleiche zwei Quellen."
+      "de": "Kreuze an: Information, Werbung oder Meinung? Vergleiche zwei Quellen.",
+      "sv": "Skriv vem som har skrivit och kryssa varför."
     },
     "3": {
       "en": "Read two sources. Tick what is in both and what is in only one.",
-      "de": "Lies zwei Quellen. Kreuze an, was in beiden und was nur in einer steht."
+      "de": "Lies zwei Quellen. Kreuze an, was in beiden und was nur in einer steht.",
+      "sv": "Skriv vilken text du litar mest på och varför."
     }
   },
   "G3-467": {
@@ -26289,6 +26323,370 @@
     "3": {
       "en": "Tick who goes first and which rule is right. Describe a dangerous spot on your way.",
       "de": "Kreuze an, wer zuerst fährt und welche Regel stimmt. Beschreibe eine gefährliche Stelle deines Weges."
+    }
+  },
+  "G3-215": {
+    "1": {
+      "en": "Write the right number next to each bone. Color the muscle that pulls when the arm bends and straightens.",
+      "sv": "Skriv rätt nummer vid benens namn. Färga muskeln som drar när armen böjs och sträcks."
+    },
+    "2": {
+      "en": "Write the names of the bones. Match each bone to what it protects. Check which muscle pulls.",
+      "sv": "Skriv benens namn. Dra streck till det de skyddar. Kryssa vilken muskel som drar."
+    },
+    "3": {
+      "en": "Write the names of the bones, check whether the sentences are true and write which organs the skull and the ribs protect.",
+      "sv": "Skriv benens namn, kryssa om meningarna stämmer och skriv vilka organ som skallen och revbenen skyddar."
+    }
+  },
+  "G3-216": {
+    "1": {
+      "en": "Count your pulse at rest and after jumping and color the bars. Color the heart and the lungs.",
+      "sv": "Räkna dina pulsslag i vila och efter hopp och färga staplarna. Färga hjärtat och lungorna."
+    },
+    "2": {
+      "en": "Count your pulse three times, write and color. Number the steps that bring oxygen to the muscles.",
+      "sv": "Räkna dina pulsslag tre gånger, skriv och färga. Skriv i vilken ordning syret kommer till musklerna."
+    },
+    "3": {
+      "en": "Count your pulse three times, check whether the sentences are true and write why your pulse went up.",
+      "sv": "Räkna dina pulsslag tre gånger, kryssa om meningarna stämmer och skriv varför pulsen steg."
+    }
+  },
+  "G3-217": {
+    "1": {
+      "en": "Follow the food in the picture. Write the right number next to each organ. Check whether the sentences are true.",
+      "sv": "Följ matens väg på bilden. Skriv rätt nummer vid varje organ. Kryssa om meningarna stämmer."
+    },
+    "2": {
+      "en": "Write the names of the organs in order. Match each organ to what happens there.",
+      "sv": "Skriv organens namn i matens ordning. Dra streck till det som händer där."
+    },
+    "3": {
+      "en": "Number the steps in order, check whether the sentences are true and write what the stomach does.",
+      "sv": "Skriv i vilken ordning det händer, kryssa om meningarna stämmer och skriv vad magsäcken gör."
+    }
+  },
+  "G3-218": {
+    "1": {
+      "en": "Guess which ball lands first. Check what you see. Draw arrows the way the things fall.",
+      "sv": "Gissa vilken boll som landar först. Kryssa det du ser. Rita pilar åt det håll sakerna faller."
+    },
+    "2": {
+      "en": "Guess, watch and check. Draw arrows from the balls around the earth and write what happened.",
+      "sv": "Gissa, titta och kryssa. Rita pilar från bollarna runt jorden och skriv vad som hände."
+    },
+    "3": {
+      "en": "Check what you see, check whether the sentences are true and write what gravity does.",
+      "sv": "Kryssa det du ser, kryssa om meningarna stämmer och skriv vad tyngdkraften gör."
+    }
+  },
+  "G3-219": {
+    "1": {
+      "en": "Read the table and answer. Then measure how far your car rolls from three ramps.",
+      "sv": "Läs tabellen och svara. Mät sedan hur långt din bil rullar från tre ramper."
+    },
+    "2": {
+      "en": "Check what makes the test fair. Measure three times for each ramp and fill in the table.",
+      "sv": "Kryssa vad som gör testet rättvist. Mät tre gånger för varje ramp och skriv i tabellen."
+    },
+    "3": {
+      "en": "Find the number in the middle. Do your own test and write what you found out.",
+      "sv": "Hitta talet i mitten. Gör ditt eget test och skriv vad du kom fram till."
+    }
+  },
+  "G3-220": {
+    "1": {
+      "en": "Read the cards and number them in the order they happened. Draw what you want to see in space.",
+      "sv": "Läs korten och skriv 1 till 5 i den ordning det hände. Rita vad du vill se i rymden."
+    },
+    "2": {
+      "en": "Match each event to its year. Check whether the sentences are true. Write a question to an astronaut.",
+      "sv": "Dra streck från händelsen till rätt år. Kryssa om meningarna stämmer. Skriv en fråga till en astronaut."
+    },
+    "3": {
+      "en": "Number the events in order, check whether the sentences are true and answer in a sentence.",
+      "sv": "Skriv 1 till 5 i den ordning det hände, kryssa om meningarna stämmer och svara med en mening."
+    }
+  },
+  "G3-221": {
+    "1": {
+      "en": "Check whether the part sends in, sends out or stores. Draw a computer with three parts.",
+      "sv": "Kryssa om delen matar in, matar ut eller lagrar. Rita en dator med tre delar."
+    },
+    "2": {
+      "en": "Write the names of the parts. Check whether they send in, send out or store.",
+      "sv": "Skriv delarnas namn. Kryssa om de matar in, matar ut eller lagrar."
+    },
+    "3": {
+      "en": "Number what happens when you press a key, check whether the sentences are true and give your own example.",
+      "sv": "Skriv vad som händer när du trycker på en tangent, kryssa om meningarna stämmer och ge ett eget exempel."
+    }
+  },
+  "G3-222": {
+    "1": {
+      "en": "Check whether a program runs the thing. Draw another thing at home that has a program.",
+      "sv": "Kryssa om saken styrs av ett program. Rita en annan sak hemma som gör det."
+    },
+    "2": {
+      "en": "Check whether a program runs the thing. Number the steps of the washing machine.",
+      "sv": "Kryssa om saken styrs av ett program. Skriv tvättmaskinens steg i rätt ordning."
+    },
+    "3": {
+      "en": "Check whether the sentences are true. Write the steps of a dishwasher program.",
+      "sv": "Kryssa om meningarna stämmer. Skriv stegen i diskmaskinens program."
+    }
+  },
+  "G3-223": {
+    "1": {
+      "en": "Number the lights in the order they shine. Match each light to what it means.",
+      "sv": "Skriv 1 till 4 i den ordning trafikljuset lyser. Dra streck till det ljuset betyder."
+    },
+    "2": {
+      "en": "Number the steps of the program. Then steer the robot to the flag with arrows.",
+      "sv": "Skriv programmets steg i rätt ordning. Styr sedan roboten till flaggan med pilar."
+    },
+    "3": {
+      "en": "Find the bug in the program and fix it. Then write your own program.",
+      "sv": "Hitta buggen i programmet och rätta den. Skriv sedan ett eget program."
+    }
+  },
+  "G3-224": {
+    "1": {
+      "en": "Write where in the lake the animals and plants live. Number the food chain in the right order.",
+      "sv": "Skriv var i sjön djuren och växterna finns. Skriv näringskedjan i rätt ordning."
+    },
+    "2": {
+      "en": "Check where in the lake they live. Write the food chain in words.",
+      "sv": "Kryssa var i sjön de finns. Skriv näringskedjan med ord."
+    },
+    "3": {
+      "en": "Number the food chain, check whether the sentences are true and write what happens if the pike disappear.",
+      "sv": "Skriv näringskedjan i ordning, kryssa om meningarna stämmer och skriv vad som händer om gäddorna försvinner."
+    }
+  },
+  "G3-225": {
+    "1": {
+      "en": "Check whether it is an animal or an alga. Draw a beach by the sea.",
+      "sv": "Kryssa om det är ett djur eller en alg. Rita en strand vid havet."
+    },
+    "2": {
+      "en": "Write the names. Check whether it is an animal or an alga. Number the food chain in the right order.",
+      "sv": "Skriv namnen. Kryssa om det är ett djur eller en alg. Skriv näringskedjan i rätt ordning."
+    },
+    "3": {
+      "en": "Number the food chain, check whether the sentences are true and write why bladder wrack matters.",
+      "sv": "Skriv näringskedjan i ordning, kryssa om meningarna stämmer och skriv varför blåstången är viktig."
+    }
+  },
+  "G3-226": {
+    "1": {
+      "en": "Check the animals you find with your net. Draw your best find and write what it is.",
+      "sv": "Pricka av de djur du hittar när du håvar. Rita det bästa fyndet och skriv vad det är."
+    },
+    "2": {
+      "en": "Count the animals you find with your net. Check whether the animal is an insect.",
+      "sv": "Räkna djuren du hittar när du håvar. Kryssa om djuret är en insekt."
+    },
+    "3": {
+      "en": "Count the animals, check how to treat them right and describe your best find.",
+      "sv": "Räkna djuren, kryssa hur man gör rätt mot dem och beskriv det bästa fyndet."
+    }
+  },
+  "G3-227": {
+    "1": {
+      "en": "Read the chart and answer. Then weigh your food waste for a week and color the bars.",
+      "sv": "Läs diagrammet och svara. Väg sedan maten som ni slänger i en vecka och färga staplarna."
+    },
+    "2": {
+      "en": "Read the chart and find the difference. Weigh your food waste, write the weight and color.",
+      "sv": "Läs diagrammet och räkna ut skillnaden. Väg maten som ni slänger, skriv vikten och färga."
+    },
+    "3": {
+      "en": "Add up the food waste of the week, write your own weights and give two ideas.",
+      "sv": "Räkna ihop veckans matsvinn, skriv era egna vikter och ge två förslag."
+    }
+  },
+  "G3-228": {
+    "1": {
+      "en": "Check what the class can do itself. Draw what you want to do and tick it off for two weeks.",
+      "sv": "Kryssa vad klassen kan göra själv. Rita vad ni vill göra och pricka av i två veckor."
+    },
+    "2": {
+      "en": "Check what the class can do itself. Write your plan and tick it off for two weeks.",
+      "sv": "Kryssa vad klassen kan göra själv. Skriv er plan och pricka av i två veckor."
+    },
+    "3": {
+      "en": "Check which plan is best. Write your plan, tick it off for two weeks and write how it went.",
+      "sv": "Kryssa vilken plan som är bäst. Skriv er plan, pricka av i två veckor och skriv hur det gick."
+    }
+  },
+  "G3-230": {
+    "1": {
+      "en": "Follow the arrows on the map. Match each tool to its use.",
+      "sv": "Följ pilarna på kartan. Dra streck från verktyget till det man gjorde med det."
+    },
+    "2": {
+      "en": "Write the letter of each continent. Match each tool to its use.",
+      "sv": "Skriv bokstaven för varje världsdel. Dra streck från verktyget till det man gjorde med det."
+    },
+    "3": {
+      "en": "Read the map, tick, and explain why people moved on.",
+      "sv": "Läs kartan, kryssa och skriv varför människorna vandrade vidare."
+    }
+  },
+  "G3-231": {
+    "1": {
+      "en": "Number the pictures. Color the ice and the land on the map.",
+      "sv": "Ordna bilderna. Måla isen och landet på kartan."
+    },
+    "2": {
+      "en": "Number the pictures and write the missing words.",
+      "sv": "Ordna bilderna och skriv rätt ord i meningarna."
+    },
+    "3": {
+      "en": "Read the map, tick, and explain why people followed the reindeer.",
+      "sv": "Läs kartan, kryssa och skriv varför människorna följde renarna."
+    }
+  },
+  "G3-232": {
+    "1": {
+      "en": "Find it on the timeline. Tick past, present or future.",
+      "sv": "Leta på tidslinjen och skriv rätt bokstav. Kryssa dåtid, nutid eller framtid."
+    },
+    "2": {
+      "en": "Write the letter and tick what came first.",
+      "sv": "Skriv rätt bokstav och kryssa vad som kom först."
+    },
+    "3": {
+      "en": "Work out how many years ago it was and write about a time to visit.",
+      "sv": "Räkna hur många år sedan det var och skriv om en tid du vill besöka."
+    }
+  },
+  "G3-233": {
+    "1": {
+      "en": "Tick what the carving shows. Draw your own.",
+      "sv": "Kryssa vad hällristningen visar. Rita en egen."
+    },
+    "2": {
+      "en": "Write what the carving shows. Tick what bronze is made of.",
+      "sv": "Skriv vad hällristningen visar. Kryssa vad brons är gjort av."
+    },
+    "3": {
+      "en": "Write what the carvings tell about life in the Bronze Age.",
+      "sv": "Skriv vad hällristningarna berättar om livet på bronsåldern."
+    }
+  },
+  "G3-234": {
+    "1": {
+      "en": "Trace the runes, read a word and label the longhouse.",
+      "sv": "Spåra runorna, läs ett ord och märk ut delarna i långhuset."
+    },
+    "2": {
+      "en": "Read the rune words and write your name in runes.",
+      "sv": "Läs orden med runor och skriv ditt namn med runor."
+    },
+    "3": {
+      "en": "Read a sentence in runes and write about life on the farm.",
+      "sv": "Läs en mening med runor och skriv om livet på gården."
+    }
+  },
+  "G3-235": {
+    "1": {
+      "en": "Follow the journeys on the map. Tick west or east.",
+      "sv": "Följ resorna på kartan. Kryssa västerut eller österut."
+    },
+    "2": {
+      "en": "Match each find to what it tells us. Tick true or myth.",
+      "sv": "Dra streck från fyndet till det vi vet. Kryssa sant eller myt."
+    },
+    "3": {
+      "en": "Tick true or myth and write how we can know it.",
+      "sv": "Kryssa sant eller myt och skriv hur vi kan veta det."
+    }
+  },
+  "G3-236": {
+    "1": {
+      "en": "Order the story of the stolen hammer. Match each god to what it rules.",
+      "sv": "Ordna berättelsen om Tors hammare. Dra streck till det guden styr över."
+    },
+    "2": {
+      "en": "Match the gods and tick Norse or Greek.",
+      "sv": "Dra streck och kryssa om guden är nordisk eller grekisk."
+    },
+    "3": {
+      "en": "Compare Thor and Zeus. Write how thunder was explained then and now.",
+      "sv": "Jämför Tor och Zeus. Skriv hur åskan förklarades förr och i dag."
+    }
+  },
+  "G3-237": {
+    "1": {
+      "en": "Color Sápmi on the map. Tick what is true.",
+      "sv": "Måla Sápmi på kartan. Kryssa vad som stämmer."
+    },
+    "2": {
+      "en": "Write the letter of each country and the missing words.",
+      "sv": "Skriv bokstaven för varje land och rätt ord i meningarna."
+    },
+    "3": {
+      "en": "Tick, retell a Sami story and write about the drums.",
+      "sv": "Kryssa, återberätta en samisk berättelse och skriv om trummorna."
+    }
+  },
+  "G3-238": {
+    "1": {
+      "en": "Match each event to the service that helps.",
+      "sv": "Dra streck från händelsen till den som hjälper."
+    },
+    "2": {
+      "en": "Read the event and write who helps.",
+      "sv": "Läs händelsen och skriv vem som hjälper."
+    },
+    "3": {
+      "en": "Tick, and write what would happen without the service.",
+      "sv": "Kryssa och skriv vad som skulle hända utan hjälpen."
+    }
+  },
+  "G3-239": {
+    "1": {
+      "en": "Read the stories and match each to its reason.",
+      "sv": "Läs berättelserna och dra streck till orsaken."
+    },
+    "2": {
+      "en": "Write the reason and tick whether they move abroad.",
+      "sv": "Skriv orsaken och kryssa om de flyttar till ett annat land."
+    },
+    "3": {
+      "en": "Write what can be hard and good about moving.",
+      "sv": "Skriv vad som kan vara svårt och bra med att flytta."
+    }
+  },
+  "G3-240": {
+    "1": {
+      "en": "Read the map and tick. Match each place to what it gives.",
+      "sv": "Läs kartan och kryssa. Dra streck till det platsen ger."
+    },
+    "2": {
+      "en": "Write the letter of each city. Tick where many and few people live.",
+      "sv": "Skriv bokstaven för varje stad. Kryssa var många och få bor."
+    },
+    "3": {
+      "en": "Read the map and explain why many live in the south and few in the mountains.",
+      "sv": "Läs kartan och skriv varför många bor i söder och få i fjällen."
+    }
+  },
+  "G3-241": {
+    "1": {
+      "en": "Read the news story and tick the answers. Draw a picture for it.",
+      "sv": "Läs nyheten och kryssa svaren. Rita en bild till den."
+    },
+    "2": {
+      "en": "Answer who, what, where, when and why in a few words.",
+      "sv": "Svara på vem, vad, var, när och varför med några ord."
+    },
+    "3": {
+      "en": "Tick news, opinion or advert and write your own news story.",
+      "sv": "Kryssa nyhet, åsikt eller reklam och skriv en egen nyhet."
     }
   }
 }

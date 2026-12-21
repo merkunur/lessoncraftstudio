@@ -95,6 +95,8 @@ const COUNTRIES = {
   Danmark: [[8.1, 55.5], [8.2, 56.6], [8.6, 57.1], [9.9, 57.6], [10.6, 57.7], [10.3, 56.6], [10.9, 56.4], [10.2, 56.0], [9.8, 55.4], [9.6, 54.9], [8.6, 54.9]],
 };
 const DK_ISLANDS = [[[11.1, 55.7], [11.7, 55.95], [12.15, 55.95], [12.2, 55.6], [11.9, 55.15], [11.2, 55.2]], [[9.85, 55.5], [10.6, 55.6], [10.8, 55.1], [10.1, 55.0]]];
+// Gotland and Öland (2026-12-21, review NOSO-3: a map of Sweden shows them; Öland drawn a little clear of the coast)
+const SE_ISLANDS = [[[18.1, 57.35], [18.2, 56.92], [18.65, 57.2], [18.9, 57.5], [19.3, 57.95], [18.75, 57.95], [18.2, 57.7]], [[16.75, 56.2], [17.15, 56.45], [17.55, 57.1], [17.55, 57.38], [17.2, 57.15], [16.95, 56.7]]];
 const ICELAND = [[-24.0, 65.5], [-22.0, 66.4], [-18.0, 66.2], [-15.0, 66.4], [-13.6, 65.2], [-14.5, 64.4], [-18.0, 63.4], [-21.0, 63.8], [-22.7, 64.0], [-24.0, 64.8]];
 const LAKES = { Vänern: [[12.4, 59.2], [13.3, 59.35], [14.0, 59.0], [13.8, 58.6], [13.1, 58.6], [12.7, 58.4], [12.4, 58.8]], Vättern: [[14.2, 58.85], [14.5, 58.8], [14.8, 58.3], [14.6, 57.85], [14.25, 57.9], [14.4, 58.4]] };
 /** where each country's letter sits (lon, lat; Island: in its box) */
@@ -117,6 +119,7 @@ function nordenHtml(w, letters = {}, { lakes = false, city = false, fjall = fals
   b += poly([[21.0, 57.0], [22.0, 58.6], [23.5, 59.3], [28.0, 59.4], [28.0, 56.2], [21.0, 56.2]], px, '#E9DCC2');
   for (const [c, pts] of Object.entries(COUNTRIES)) b += poly(pts, px, '#F4F1EA', ` data-n2-country="${c}"`);
   for (const pts of DK_ISLANDS) b += poly(pts, px, '#F4F1EA');
+  for (const pts of SE_ISLANDS) b += poly(pts, px, '#F4F1EA');
   if (fjall) for (const [lon, lat] of [[13.2, 63.0], [14.0, 64.8], [15.2, 66.2], [16.8, 67.4], [18.6, 68.1]]) { const [x, y] = px([lon, lat]); b += `<path d="M${(x - 2.4 * Z).toFixed(1)} ${(y + 2 * Z).toFixed(1)} L${x.toFixed(1)} ${(y - 2.4 * Z).toFixed(1)} L${(x + 2.4 * Z).toFixed(1)} ${(y + 2 * Z).toFixed(1)} Z" fill="#9FB4C4" stroke="#6B6B73" stroke-width="${0.3 * Z}" data-n2-fjall="1"/>`; }
   if (lakes) for (const [n, pts] of Object.entries(LAKES)) b += poly(pts, px, '#9CC3E6', ` data-n2-lake="${n}"`);
   if (city) { const [x, y] = px([18.07, 59.33]); b += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${1.6 * Z}" fill="#C0392B" stroke="${INK}" stroke-width="${0.3 * Z}" data-n2-city="Stockholm"/>`; }
@@ -130,4 +133,4 @@ function nordenHtml(w, letters = {}, { lakes = false, city = false, fjall = fals
   return `<svg width="${w}" height="${h}" viewBox="0 0 ${MAP.w} ${MAP.h}" data-lcs-prim="ns-art" data-s1-icon="norden" data-n2-letters="${esc(stamp)}" xmlns="http://www.w3.org/2000/svg">${b}</svg>`;
 }
 
-module.exports = { ...N, INK, tallyHtml, dishRow, nordenHtml, SYM2, COUNTRIES };
+module.exports = { ...N, INK, tallyHtml, dishRow, nordenHtml, SYM2, COUNTRIES, SE_ISLANDS };

@@ -5,3 +5,5 @@ module.exports = makeSuDe3Type({
   id: "G3-734", slug: "life-in-the-stone-age", mode: "steinzeit", exerciseType: "science-sort",
   i18n: { en: { title: "Life in the Stone Age (German)", instruction: "Check: was it in the Stone Age, or is it like that today? Then number from 1 to 3: how did people settle down?" } },
 });
+// NOSO-3 (2026-12-21): a Swedish build prints the Swedish NO/SO page of lesson sv-so-3-061; every other build is unchanged.
+module.exports = require('../_shared/noso-sv-3.js').withSwedish3(module.exports, "bonder");

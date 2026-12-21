@@ -5836,7 +5836,18 @@
    "by": "authored"
   },
   "3:check-sources": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "SO.1-3.4.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.1.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:opinion-and-reasons": {
@@ -7400,12 +7411,97 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:pond-dipping-field-sheet": {
+   "rows": [
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:life-in-a-lake": {
+   "rows": [
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "NO.1-3.1.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:life-by-the-sea": {
+   "rows": [
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "NO.1-3.1.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:the-eye": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:what-our-senses-do": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:skeleton-muscles": {
+   "rows": [
+    {
+     "id": "NO.1-3.2.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:measure-pulse": {
+   "rows": [
+    {
+     "id": "NO.1-3.2.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "NO.1-3.2.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:way-of-the-food": {
+   "rows": [
+    {
+     "id": "NO.1-3.2.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:water-cycle": {
@@ -7551,7 +7647,33 @@
    "by": "authored"
   },
   "3:balance-devices": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "NO.1-3.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:gravity-falling-balls": {
+   "rows": [
+    {
+     "id": "NO.1-3.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:levers-spin-and-gears": {
@@ -7567,7 +7689,28 @@
    "by": "authored"
   },
   "3:friction": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "NO.1-3.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:fair-test-ramp": {
+   "rows": [
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "NO.1-3.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:ramps-speed-energy": {
@@ -7618,8 +7761,54 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:computer-in-out-store": {
+   "rows": [
+    {
+     "id": "TK.1-3.2.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:controlled-by-a-program": {
+   "rows": [
+    {
+     "id": "TK.1-3.2.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "TK.1-3.1.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:program-a-traffic-light": {
+   "rows": [
+    {
+     "id": "TK.1-3.3.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "TK.1-3.3.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:energy-sources": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "SO.1-3.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:changes-of-state": {
@@ -7675,6 +7864,21 @@
    ],
    "by": "authored"
   },
+  "3:people-in-space-timeline": {
+   "rows": [
+    {
+     "id": "NO.1-3.5.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "NO.1-3.3.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:models-sun-earth-moon": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7685,6 +7889,16 @@
   },
   "3:use-save-resources": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:weigh-food-waste": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:fossils": {
@@ -8584,6 +8798,31 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:where-people-live-sweden": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:why-people-move": {
+   "rows": [
+    {
+     "id": "SO.1-3.1.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.3.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:people-goods-ideas-move": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8756,6 +8995,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:who-helps-in-society": {
+   "rows": [
+    {
+     "id": "SO.1-3.2.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:three-branches": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8772,8 +9021,114 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:first-humans": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:ice-melts-first-people-north": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.5",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.2.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:stone-age": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "SO.1-3.3.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.3.5",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:timeline-thousands-of-years": {
+   "rows": [
+    {
+     "id": "SO.1-3.4.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:bronze-age-rock-carvings": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.5",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:runes-younger-futhark": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.5",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:vikings-journeys-and-myths": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.5",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.4.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:norse-and-greek-gods": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.6",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:sami-stories-and-beliefs": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.6",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.1.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:working-together-benefits-challenges": {
@@ -8792,8 +9147,38 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:news-five-questions": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.11",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.4.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:sustainable-shopping": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:class-environment-plan": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.3.9",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:supply-demand-scarcity": {
@@ -9184,7 +9569,13 @@
    "by": "authored"
   },
   "2:emergency-call": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "SO.1-3.2.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "2:tool-safety": {
@@ -9338,7 +9729,18 @@
    "by": "authored"
   },
   "3:safe-bicycle": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "SO.1-3.1.5",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:cycling-signs-and-rules": {
@@ -9354,11 +9756,23 @@
    "by": "authored"
   },
   "3:media-safety": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "SO.1-3.1.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:electricity-safety": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "TK.1-3.1.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:how-germs-spread": {
@@ -9406,7 +9820,13 @@
    "by": "authored"
   },
   "3:fire-escape-plan": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "SO.1-3.2.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:extinguish": {

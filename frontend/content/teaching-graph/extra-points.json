@@ -8597,6 +8597,188 @@
    "strand": "Life Science",
    "code": "DE HSU1/2.3.1.3",
    "skill": "Match meadow and hedge animals and plants to the body features that help them live there and tell what each feature is for"
+  },
+  {
+   "tp": "3:skeleton-muscles",
+   "grade": "3",
+   "strand": "Life Science",
+   "code": "READINESS:skeleton-muscles",
+   "skill": "Name the big bones of the skeleton, tell what they protect, and show which arm muscle pulls when the arm bends and stretches"
+  },
+  {
+   "tp": "3:measure-pulse",
+   "grade": "3",
+   "strand": "Life Science",
+   "code": "READINESS:measure-pulse",
+   "skill": "Count the pulse at rest and after jumping, colour the bars, and explain why the heart beats faster when the body works"
+  },
+  {
+   "tp": "3:way-of-the-food",
+   "grade": "3",
+   "strand": "Life Science",
+   "code": "READINESS:way-of-the-food",
+   "skill": "Follow the food from the mouth through the gullet and the stomach to the intestines and tell what happens on the way"
+  },
+  {
+   "tp": "3:gravity-falling-balls",
+   "grade": "3",
+   "strand": "Physical Science",
+   "code": "READINESS:gravity-falling-balls",
+   "skill": "Test how a heavy and a light ball of the same size fall, and draw gravity as an arrow towards the ground"
+  },
+  {
+   "tp": "3:fair-test-ramp",
+   "grade": "3",
+   "strand": "Physical Science",
+   "code": "READINESS:fair-test-ramp",
+   "skill": "Measure how far a toy car rolls from three ramp heights, keep everything else the same, and draw a conclusion"
+  },
+  {
+   "tp": "3:people-in-space-timeline",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:people-in-space-timeline",
+   "skill": "Put the steps of how people have explored the sky and space in order, from sailors and the first telescopes to the space station"
+  },
+  {
+   "tp": "3:computer-in-out-store",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:computer-in-out-store",
+   "skill": "Sort the parts of a computer by what they do: take information in, give it out or store it"
+  },
+  {
+   "tp": "3:controlled-by-a-program",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:controlled-by-a-program",
+   "skill": "Tell which everyday things are controlled by a program and put the steps of a program in order"
+  },
+  {
+   "tp": "3:program-a-traffic-light",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:program-a-traffic-light",
+   "skill": "Write a program with steps and a repeat for a traffic light and find the bug in a program"
+  },
+  {
+   "tp": "3:life-in-a-lake",
+   "grade": "3",
+   "strand": "Life Science",
+   "code": "READINESS:life-in-a-lake",
+   "skill": "Tell where animals and plants live in a Swedish lake and build a food chain in the water"
+  },
+  {
+   "tp": "3:life-by-the-sea",
+   "grade": "3",
+   "strand": "Life Science",
+   "code": "READINESS:life-by-the-sea",
+   "skill": "Recognize animals and seaweed on a Swedish sea shore and tell how they live"
+  },
+  {
+   "tp": "3:pond-dipping-field-sheet",
+   "grade": "3",
+   "strand": "Life Science",
+   "code": "READINESS:pond-dipping-field-sheet",
+   "skill": "Catch small water animals with a net, name them with a picture key, count them and put them back"
+  },
+  {
+   "tp": "3:weigh-food-waste",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:weigh-food-waste",
+   "skill": "Weigh the food waste of a week, colour the bars and suggest how the school can waste less"
+  },
+  {
+   "tp": "3:class-environment-plan",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:class-environment-plan",
+   "skill": "Make a plan with the class for the environment: what, who and how often, and follow it up"
+  },
+  {
+   "tp": "3:first-humans",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:first-humans",
+   "skill": "Tell that people came from Africa and spread over the earth, and match the first tools to their use"
+  },
+  {
+   "tp": "3:ice-melts-first-people-north",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:ice-melts-first-people-north",
+   "skill": "Put in order how the ice melted and the first people followed the reindeer to the north"
+  },
+  {
+   "tp": "3:timeline-thousands-of-years",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:timeline-thousands-of-years",
+   "skill": "Place events on a timeline with hundreds and thousands of years, before and after Christ"
+  },
+  {
+   "tp": "3:bronze-age-rock-carvings",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:bronze-age-rock-carvings",
+   "skill": "Read rock carvings from the Bronze Age and tell what they can say about life then"
+  },
+  {
+   "tp": "3:runes-younger-futhark",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:runes-younger-futhark",
+   "skill": "Read and write short words with the sixteen runes of the younger futhark and tell about an Iron Age farm"
+  },
+  {
+   "tp": "3:vikings-journeys-and-myths",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:vikings-journeys-and-myths",
+   "skill": "Tell where the Vikings travelled and tell what finds show from what is a myth"
+  },
+  {
+   "tp": "3:norse-and-greek-gods",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:norse-and-greek-gods",
+   "skill": "Match Norse and Greek gods with what they ruled over and compare how the stories explain nature"
+  },
+  {
+   "tp": "3:sami-stories-and-beliefs",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:sami-stories-and-beliefs",
+   "skill": "Tell that the Sami are an indigenous people, find Sápmi on the map and tell about the drum and the holy places"
+  },
+  {
+   "tp": "3:who-helps-in-society",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:who-helps-in-society",
+   "skill": "Choose who helps in which situation and tell that taxes pay for most of these services"
+  },
+  {
+   "tp": "3:why-people-move",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:why-people-move",
+   "skill": "Match stories of people who move with the reason and tell what a move can mean"
+  },
+  {
+   "tp": "3:where-people-live-sweden",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:where-people-live-sweden",
+   "skill": "Read a population map of Sweden and explain why many people live in some places and few in others"
+  },
+  {
+   "tp": "3:news-five-questions",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:news-five-questions",
+   "skill": "Read a short news item, answer what, where, when, who and why, and write a piece of news"
   }
  ]
 }

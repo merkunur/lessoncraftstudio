@@ -9444,12 +9444,36 @@
    "none": "the point names no standard of these documents (\"DE:animals-in-water\")",
    "by": "code"
   },
+  "3:pond-dipping-field-sheet": {
+   "none": "the point names no standard of these documents (\"READINESS:pond-dipping-field-sheet\")",
+   "by": "code"
+  },
+  "3:life-in-a-lake": {
+   "none": "the point names no standard of these documents (\"READINESS:life-in-a-lake\")",
+   "by": "code"
+  },
+  "3:life-by-the-sea": {
+   "none": "the point names no standard of these documents (\"READINESS:life-by-the-sea\")",
+   "by": "code"
+  },
   "3:the-eye": {
    "none": "the point names no standard of these documents (\"READINESS:the-eye\")",
    "by": "code"
   },
   "3:what-our-senses-do": {
    "none": "the point names no standard of these documents (\"DE SU.3.2.1.1\")",
+   "by": "code"
+  },
+  "3:skeleton-muscles": {
+   "none": "the point names no standard of these documents (\"READINESS:skeleton-muscles\")",
+   "by": "code"
+  },
+  "3:measure-pulse": {
+   "none": "the point names no standard of these documents (\"READINESS:measure-pulse\")",
+   "by": "code"
+  },
+  "3:way-of-the-food": {
+   "none": "the point names no standard of these documents (\"READINESS:way-of-the-food\")",
    "by": "code"
   },
   "3:water-cycle": {
@@ -9710,6 +9734,10 @@
    "none": "the point names no standard of these documents (\"DE:balance-devices\")",
    "by": "code"
   },
+  "3:gravity-falling-balls": {
+   "none": "the point names no standard of these documents (\"READINESS:gravity-falling-balls\")",
+   "by": "code"
+  },
   "3:levers-spin-and-gears": {
    "none": "the point names no standard of these documents (\"DE HSU3/4.6.1.i1\")",
    "by": "code"
@@ -9742,6 +9770,10 @@
      "grade": "3"
     }
    ],
+   "by": "code"
+  },
+  "3:fair-test-ramp": {
+   "none": "the point names no standard of these documents (\"READINESS:fair-test-ramp\")",
    "by": "code"
   },
   "3:ramps-speed-energy": {
@@ -9828,6 +9860,18 @@
    "none": "the point names no standard of these documents (\"DE SU.5.1.k3\")",
    "by": "code"
   },
+  "3:computer-in-out-store": {
+   "none": "the point names no standard of these documents (\"READINESS:computer-in-out-store\")",
+   "by": "code"
+  },
+  "3:controlled-by-a-program": {
+   "none": "the point names no standard of these documents (\"READINESS:controlled-by-a-program\")",
+   "by": "code"
+  },
+  "3:program-a-traffic-light": {
+   "none": "the point names no standard of these documents (\"READINESS:program-a-traffic-light\")",
+   "by": "code"
+  },
   "3:energy-sources": {
    "none": "the point names no standard of these documents (\"READINESS:energy-sources\")",
    "by": "code"
@@ -9902,6 +9946,10 @@
    "none": "No K-5 NGSS performance expectation asks for the order or kinds of planets; the solar system is a middle-school topic, and grade 5 Earth-and-space standards are about star brightness and shadow/day-night patterns.",
    "by": "review"
   },
+  "3:people-in-space-timeline": {
+   "none": "the point names no standard of these documents (\"READINESS:people-in-space-timeline\")",
+   "by": "code"
+  },
   "3:models-sun-earth-moon": {
    "none": "NGSS sets the Earth-Sun-Moon orbit model in middle school (MS-ESS1-1).",
    "by": "review"
@@ -9930,6 +9978,10 @@
     }
    ],
    "by": "review"
+  },
+  "3:weigh-food-waste": {
+   "none": "the point names no standard of these documents (\"READINESS:weigh-food-waste\")",
+   "by": "code"
   },
   "3:fossils": {
    "rows": [
@@ -11357,6 +11409,14 @@
    ],
    "by": "review"
   },
+  "3:where-people-live-sweden": {
+   "none": "the point names no standard of these documents (\"READINESS:where-people-live-sweden\")",
+   "by": "code"
+  },
+  "3:why-people-move": {
+   "none": "the point names no standard of these documents (\"READINESS:why-people-move\")",
+   "by": "code"
+  },
   "3:people-goods-ideas-move": {
    "rows": [
     {
@@ -11729,6 +11789,10 @@
    "none": "the point names no standard of these documents (\"DE SU.6.2.k3\")",
    "by": "code"
   },
+  "3:who-helps-in-society": {
+   "none": "the point names no standard of these documents (\"READINESS:who-helps-in-society\")",
+   "by": "code"
+  },
   "3:three-branches": {
    "rows": [
     {
@@ -11769,8 +11833,40 @@
    ],
    "by": "review"
   },
+  "3:first-humans": {
+   "none": "the point names no standard of these documents (\"READINESS:first-humans\")",
+   "by": "code"
+  },
+  "3:ice-melts-first-people-north": {
+   "none": "the point names no standard of these documents (\"READINESS:ice-melts-first-people-north\")",
+   "by": "code"
+  },
   "3:stone-age": {
    "none": "the point names no standard of these documents (\"READINESS:stone-age\")",
+   "by": "code"
+  },
+  "3:timeline-thousands-of-years": {
+   "none": "the point names no standard of these documents (\"READINESS:timeline-thousands-of-years\")",
+   "by": "code"
+  },
+  "3:bronze-age-rock-carvings": {
+   "none": "the point names no standard of these documents (\"READINESS:bronze-age-rock-carvings\")",
+   "by": "code"
+  },
+  "3:runes-younger-futhark": {
+   "none": "the point names no standard of these documents (\"READINESS:runes-younger-futhark\")",
+   "by": "code"
+  },
+  "3:vikings-journeys-and-myths": {
+   "none": "the point names no standard of these documents (\"READINESS:vikings-journeys-and-myths\")",
+   "by": "code"
+  },
+  "3:norse-and-greek-gods": {
+   "none": "the point names no standard of these documents (\"READINESS:norse-and-greek-gods\")",
+   "by": "code"
+  },
+  "3:sami-stories-and-beliefs": {
+   "none": "the point names no standard of these documents (\"READINESS:sami-stories-and-beliefs\")",
    "by": "code"
   },
   "3:working-together-benefits-challenges": {
@@ -11807,8 +11903,16 @@
    "none": "the point names no standard of these documents (\"DE:media-functions\")",
    "by": "code"
   },
+  "3:news-five-questions": {
+   "none": "the point names no standard of these documents (\"READINESS:news-five-questions\")",
+   "by": "code"
+  },
   "3:sustainable-shopping": {
    "none": "the point names no standard of these documents (\"DE:sustainable-shopping\")",
+   "by": "code"
+  },
+  "3:class-environment-plan": {
+   "none": "the point names no standard of these documents (\"READINESS:class-environment-plan\")",
    "by": "code"
   },
   "3:supply-demand-scarcity": {

@@ -29,6 +29,9 @@ const CONTENT_AREAS = new Set(['science', 'social', 'health', 'sachunterricht'])
 // the lines of the Länder curricula its row of the year design cites (`cites` in the unit definition), one per Land,
 // in this order: Nordrhein-Westfalen, Bayern, Sachsen (option (a) of the year design's record)
 const LAENDER_OF = { sachunterricht: [['nw', 'de-nw'], ['by', 'de-by'], ['sn', 'de-sn']] };
+// Swedish NO and SO (2026-12-21): the year designs cite the Lgr22 lines each lesson teaches (`cites.lgr22`, up to three):
+// the lesson shows exactly those, not every line its teaching point touches in the crosswalk
+const OWN_CITES = { 'sv:science': ['lgr22', 'sv'], 'sv:social': ['lgr22', 'sv'] };
 /** the reader books with a page-turn screen (types/_shared/reader-book.js): on screen they are read, not checked */
 const READER_BOOK_TYPES = new Set(['K-628', 'K-629']);
 const fs = require('fs');
@@ -149,8 +152,16 @@ function assemble(loc, opt = {}) {
     if (!rows.length) bad(lw + ': no Länder line to show');
     return rows;
   }
+  function ownStandards(d, L, lw) {
+    const [key, reg2] = OWN_CITES[loc + ':' + d.subject], ids = (L.cites || {})[key] || [], R = laenderRegistry(reg2);
+    if (!ids.length) bad(lw + ': a ' + d.subject + ' lesson names the curriculum lines of its design row (`cites.' + key + '`)');
+    for (const id of ids) if (!R.nodes.has(id)) bad(lw + ': ' + id + ' is not a line of ' + reg2);
+    return ids.filter((id) => R.nodes.has(id)).slice(0, 3).map((id) => { const s = shown(R.registry, R.nodes.get(id)); return { rel: 'teaches', framework: s.framework, code: s.code, title: s.titles[s.titles.length - 1] || null }; })
+      .filter((x, i, all) => all.findIndex((y) => y.code === x.code && y.title === x.title) === i);
+  }
   function lessonStandards(d, L, lw) {
     if (LAENDER_OF[d.subject]) return citedStandards(d, L, lw);
+    if (OWN_CITES[loc + ':' + d.subject]) return ownStandards(d, L, lw);
     const e = cw[L.point] || {};
     const YEARS = ['P', 'K', '1', '2', '3', '4', '5', '6'];
     // 2026-11-30: Lgr22's förskoleklass rows carry the grade "F" — the K year. Unknown, it read as "teaches" in every

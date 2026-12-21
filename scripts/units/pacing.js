@@ -75,7 +75,9 @@ const SUBJECT_SESSIONS = { science: 3, social: 2, health: 1, sachunterricht: 3 }
 // English literacy (2026-12-15, Texas batch TX4, 103 TEKS ELAR lines as lessons of their own): the Texas ELAR block is
 // a reading and a writing part (often 120 minutes or more), so most days carry two literacy lessons: K 7, G1 8, G2 7,
 // G3 7.75 a week. At 6/7/6/6 the four plans ran 38, 34, 38 and 39 weeks; now 30, 30, 29 and 29 (within the sub-day weeks).
-const GRADE_SESSIONS = { 'en:health:K': 2, 'en:health:1': 2, 'en:health:2': 2, 'en:health:3': 2, 'en:social:K': 2.7, 'en:social:1': 2.95, 'en:social:2': 3.65, 'en:social:3': 4.45, 'en:literacy:K': 7.7, 'en:literacy:1': 8.5, 'en:literacy:2': 7, 'en:literacy:3': 7.75, 'en:math:K': 5.25, 'en:math:1': 6, 'en:math:2': 6, 'en:math:3': 5.5, 'en:science:K': 3.4, 'en:science:1': 3.9, 'en:science:2': 3.5, 'en:science:3': 4 };
+// Swedish NO and SO (2026-12-21): the year designs' `pacing.daysPerWeek` (design.sv.no.json, design.sv.so.json, from the
+// timplan): one session a week in förskoleklass (a second one every tenth week), two in åk 1 to 3, each subject.
+const GRADE_SESSIONS = { 'sv:science:K': 1.1, 'sv:science:1': 2, 'sv:science:2': 2, 'sv:science:3': 2, 'sv:social:K': 1.1, 'sv:social:1': 2, 'sv:social:2': 2, 'sv:social:3': 2, 'en:health:K': 2, 'en:health:1': 2, 'en:health:2': 2, 'en:health:3': 2, 'en:social:K': 2.7, 'en:social:1': 2.95, 'en:social:2': 3.65, 'en:social:3': 4.45, 'en:literacy:K': 7.7, 'en:literacy:1': 8.5, 'en:literacy:2': 7, 'en:literacy:3': 7.75, 'en:math:K': 5.25, 'en:math:1': 6, 'en:math:2': 6, 'en:math:3': 5.5, 'en:science:K': 3.4, 'en:science:1': 3.9, 'en:science:2': 3.5, 'en:science:3': 4 };
 const sessionsAWeek = (grade, ctx) => {
   if (ctx && GRADE_SESSIONS[ctx.loc + ':' + ctx.subject + ':' + grade]) return GRADE_SESSIONS[ctx.loc + ':' + ctx.subject + ':' + grade];
   if (ctx && SUBJECT_SESSIONS[ctx.subject]) return SUBJECT_SESSIONS[ctx.subject];

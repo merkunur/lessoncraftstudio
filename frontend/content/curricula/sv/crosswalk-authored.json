@@ -3038,9 +3038,13 @@
     {
      "id": "NO.1-3.1.2",
      "rel": "prepares"
+    },
+    {
+     "id": "F.4.1",
+     "rel": "teaches"
     }
    ],
-   "why": "Setting plants and animals apart from things that are not alive is the first «Sortering och gruppering av växter och djur» (F.4.7); it prepares how living things «kan grupperas» in årskurs 1–3.",
+   "why": "Setting plants and animals apart from things that are not alive is the first «Sortering och gruppering av växter och djur» (F.4.7); it prepares how living things «kan grupperas» in årskurs 1–3. The Swedish NO/SO unit sv-f-no-naturen-runt-oss teaches the cited line with it (2026-12-21).",
    "review": "author-all"
   },
   "K:fruit-vegetable": {
@@ -3083,10 +3087,10 @@
     },
     {
      "id": "NO.1-3.1.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Pairing young and parent groups animals and names them (F.4.7) and is the first look at «djurs ... livscykler».",
+   "why": "Pairing young and parent groups animals and names them (F.4.7) and is the first look at «djurs ... livscykler». The Swedish NO/SO unit sv-1-no-varen-i-naturen teaches the cited line with it (2026-12-21).",
    "review": "author-all"
   },
   "K:seasons": {
@@ -3101,10 +3105,14 @@
     },
     {
      "id": "NO.1-3.1.1",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "teaches"
     }
    ],
-   "why": "The seasons are a «företeelse ... i natur» described with pictures (F.4.1) and a cycle of «tid och förändring» (F.3.3); årskurs 1–3 names «Årstidsväxlingar i naturen».",
+   "why": "The seasons are a «företeelse ... i natur» described with pictures (F.4.1) and a cycle of «tid och förändring» (F.3.3); årskurs 1–3 names «Årstidsväxlingar i naturen». The Swedish NO/SO unit sv-1-no-hosten-i-naturen teaches the cited line with it (2026-12-21).",
    "review": "author-all"
   },
   "K:day-night": {
@@ -3190,9 +3198,13 @@
     {
      "id": "NO.1-3.1.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F.4.7",
+     "rel": "teaches"
     }
    ],
-   "why": "Water and light for growth is a «samband i natur» (F.4.1). Lgr22 1–3 does not name plant needs; the nearest line is plants' «livscykler och anpassningar».",
+   "why": "Water and light for growth is a «samband i natur» (F.4.1). Lgr22 1–3 does not name plant needs; the nearest line is plants' «livscykler och anpassningar». The Swedish NO/SO unit sv-f-no-teknik-och-var teaches the cited line with it (2026-12-21).",
    "review": "author-all"
   },
   "K:sink-float": {
@@ -3228,9 +3240,13 @@
     {
      "id": "NO.1-3.1.3",
      "rel": "prepares"
+    },
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "teaches"
     }
    ],
-   "why": "Where animals live is «anpassningar till olika livsmiljöer»; who eats what is the step before «Enkla näringskedjor».",
+   "why": "Where animals live is «anpassningar till olika livsmiljöer»; who eats what is the step before «Enkla näringskedjor». The Swedish NO/SO unit sv-2-no-skogen teaches the cited line with it (2026-12-21).",
    "review": "author-all"
   },
   "1:life-cycles": {
@@ -3238,9 +3254,13 @@
     {
      "id": "NO.1-3.1.1",
      "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches"
     }
    ],
-   "why": "The wording names it: «Några djurs och växters livscykler».",
+   "why": "The wording names it: «Några djurs och växters livscykler». The Swedish NO/SO unit sv-1-no-varen-i-naturen teaches the cited line with it (2026-12-21).",
    "review": "author-all"
   },
   "1:sink-float": {
@@ -3251,20 +3271,20 @@
     },
     {
      "id": "NO.1-3.5.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "«Hur material kan sorteras efter ... om de flyter eller sjunker i vatten». Predict-then-test on paper prepares «Enkla ... experiment», which need the real test.",
+   "why": "«Hur material kan sorteras efter ... om de flyter eller sjunker i vatten». Predict-then-test on paper prepares «Enkla ... experiment», which need the real test. The Swedish NO/SO unit sv-1-no-is-sno-och-vatten teaches the cited line with it (2026-12-21).",
    "review": "author-all"
   },
   "1:body-parts": {
    "rows": [
     {
      "id": "NO.1-3.2.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "The wording is «Några av människans organ, deras namn och översiktliga funktion». Labelling outer body parts (arm, knee, shoulder) comes before organs, so it only prepares.",
+   "why": "The wording is «Några av människans organ, deras namn och översiktliga funktion». Labelling outer body parts (arm, knee, shoulder) comes before organs, so it only prepares. The Swedish NO/SO unit sv-1-no-kroppen-och-sinnena teaches the cited line with it (2026-12-21).",
    "review": "author-all"
   },
   "1:five-senses": {
@@ -3272,9 +3292,13 @@
     {
      "id": "NO.1-3.2.2",
      "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches"
     }
    ],
-   "why": "«Människans upplevelser av ljus, ljud, värme, smak och doft med hjälp av olika sinnen».",
+   "why": "«Människans upplevelser av ljus, ljud, värme, smak och doft med hjälp av olika sinnen». The Swedish NO/SO unit sv-1-no-kroppen-och-sinnena teaches the cited line with it (2026-12-21).",
    "review": "author-all"
   },
   "1:weather": {
@@ -3313,10 +3337,10 @@
     },
     {
      "id": "NO.1-3.1.2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Lgr22 1–3 names no plant structure. Root, stem, leaf and flower are needed to describe plants' «livscykler och anpassningar» and to tell plants apart, so the sheet prepares both points without teaching either.",
+   "why": "Lgr22 1–3 names no plant structure. Root, stem, leaf and flower are needed to describe plants' «livscykler och anpassningar» and to tell plants apart, so the sheet prepares both points without teaching either. The Swedish NO/SO unit sv-1-no-varen-i-naturen teaches the cited line with it (2026-12-21).",
    "review": "author-all"
   },
   "1:sun-earth-moon": {
@@ -3392,9 +3416,13 @@
     {
      "id": "NO.1-3.1.1",
      "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "teaches"
     }
    ],
-   "why": "The wording names it: «anpassningar till olika livsmiljöer».",
+   "why": "The wording names it: «anpassningar till olika livsmiljöer». The Swedish NO/SO unit sv-2-no-skogen teaches the cited line with it (2026-12-21).",
    "review": "author-all"
   },
   "2:sink-float": {
@@ -3425,10 +3453,14 @@
    "rows": [
     {
      "id": "NO.1-3.1.1",
-     "rel": "extends"
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "teaches"
     }
    ],
-   "why": "The parts of a flower and their role in making seeds go beyond «växters livscykler» in 1–3; in Sweden this is normally årskurs 4–6 biology (not in PART 2).",
+   "why": "The parts of a flower and their role in making seeds go beyond «växters livscykler» in 1–3; in Sweden this is normally årskurs 4–6 biology (not in PART 2). The Swedish NO/SO unit sv-3-no-sjon-och-havet teaches the cited line with it (2026-12-21).",
    "review": "author-all"
   },
   "3:life-cycles-compare": {
@@ -3478,19 +3510,27 @@
     {
      "id": "IDH.1-3.2.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F.4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.1",
+     "rel": "teaches"
     }
    ],
-   "why": "Seeing an object from above is «rum, läge, form» (F.3.3) and the readiness step for maps: «analoga ... kartor» (SO) and «enkla kartors uppbyggnad» (IDH).",
+   "why": "Seeing an object from above is «rum, läge, form» (F.3.3) and the readiness step for maps: «analoga ... kartor» (SO) and «enkla kartors uppbyggnad» (IDH). The Swedish NO/SO unit sv-f-so-var-hemort teaches the cited line with it (2026-12-21).",
    "review": "author-all"
   },
   "K:family": {
    "rows": [
     {
      "id": "F.4.6",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Lgr22 names family nowhere in the förskoleklass or SO 1–3 content. The nearest wording is «människors levnadsvillkor ... utifrån elevernas erfarenheter» (F.4.6), which family words only prepare.",
+   "why": "Lgr22 names family nowhere in the förskoleklass or SO 1–3 content. The nearest wording is «människors levnadsvillkor ... utifrån elevernas erfarenheter» (F.4.6), which family words only prepare. The Swedish NO/SO unit sv-f-so-rattigheter-och-familj teaches the cited line with it (2026-12-21).",
    "review": "author-all"
   },
   "K:transport-flying": {
@@ -3502,9 +3542,17 @@
     {
      "id": "TK.1-3.1.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F.4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.11",
+     "rel": "teaches"
     }
    ],
-   "why": "Vehicles are «vanliga tekniska lösningar i elevernas vardag» (F.4.9); the sheet names and sorts them but does not go into how they work, which the TK point would ask.",
+   "why": "Vehicles are «vanliga tekniska lösningar i elevernas vardag» (F.4.9); the sheet names and sorts them but does not go into how they work, which the TK point would ask. The Swedish NO/SO unit sv-f-so-var-hemort teaches the cited line with it (2026-12-21).",
    "review": "author-all"
   },
   "K:wants-needs": {
@@ -3515,14 +3563,18 @@
     },
     {
      "id": "F.4.11",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "SO.1-3.3.10",
      "rel": "prepares"
+    },
+    {
+     "id": "F.4.5",
+     "rel": "teaches"
     }
    ],
-   "why": "The concept «behov» is in F.1.8 («Ord och begrepp som uttrycker behov»). Choosing between need and want prepares everyday choices (F.4.11) and «Pengars användning och värde».",
+   "why": "The concept «behov» is in F.1.8 («Ord och begrepp som uttrycker behov»). Choosing between need and want prepares everyday choices (F.4.11) and «Pengars användning och värde». The Swedish NO/SO unit sv-f-so-var-hemort teaches the cited line with it (2026-12-21).",
    "review": "author-all"
   },
   "K:community-helpers": {
@@ -3533,14 +3585,18 @@
     },
     {
      "id": "SO.1-3.2.5",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "SO.1-3.2.4",
      "rel": "prepares"
+    },
+    {
+     "id": "F.4.6",
+     "rel": "teaches"
     }
    ],
-   "why": "Helpers and their tools describe connections in «samhälle» with pictures (F.4.1); årskurs 1–3 names «Yrken och verksamheter i närområdet» and «sjukvård, räddningstjänst».",
+   "why": "Helpers and their tools describe connections in «samhälle» with pictures (F.4.1); årskurs 1–3 names «Yrken och verksamheter i närområdet» and «sjukvård, räddningstjänst». The Swedish NO/SO unit sv-f-so-var-hemort teaches the cited line with it (2026-12-21).",
    "review": "author-all"
   },
   "1:map-key": {
@@ -3556,9 +3612,13 @@
     {
      "id": "MA.1-3.2.4",
      "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.4.3",
+     "rel": "teaches"
     }
    ],
-   "why": "Reading symbols from a key is work with «analoga ... kartor» (SO) and «enkla kartors uppbyggnad» (IDH). The pages Follow the Steps and Describe the Path (arrows and a number of squares in a grid) are «entydiga stegvisa instruktioner» and their symbols (MA): the year design places them in mathematics.",
+   "why": "Reading symbols from a key is work with «analoga ... kartor» (SO) and «enkla kartors uppbyggnad» (IDH). The pages Follow the Steps and Describe the Path (arrows and a number of squares in a grid) are «entydiga stegvisa instruktioner» and their symbols (MA): the year design places them in mathematics. The Swedish NO/SO unit sv-1-so-naromradet-och-yrken teaches the cited line with it (2026-12-21).",
    "review": "author-all"
   },
   "1:family-generations": {
@@ -3569,10 +3629,22 @@
     },
     {
      "id": "SO.1-3.4.4",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.3.8",
+     "rel": "teaches"
     }
    ],
-   "why": "SO 1–3 does not name family. Filling a tree from written clues is reading for understanding (SV); oldest-to-youngest generations are a first step toward «Tidslinjer och tidsbegreppen dåtid, nutid».",
+   "why": "SO 1–3 does not name family. Filling a tree from written clues is reading for understanding (SV); oldest-to-youngest generations are a first step toward «Tidslinjer och tidsbegreppen dåtid, nutid». The Swedish NO/SO unit sv-1-so-familj-forr-och-nu teaches the cited line with it (2026-12-21).",
    "review": "author-all"
   },
   "2:cardinal-directions": {
@@ -3594,9 +3666,13 @@
     {
      "id": "SO.1-3.3.3",
      "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.4.2",
+     "rel": "teaches"
     }
    ],
-   "why": "«Namn och läge på världsdelarna». Swedish schools count the world parts their own way (Europa, Asien, Afrika, Nordamerika, Sydamerika, Oceanien, Antarktis).",
+   "why": "«Namn och läge på världsdelarna». Swedish schools count the world parts their own way (Europa, Asien, Afrika, Nordamerika, Sydamerika, Oceanien, Antarktis). The Swedish NO/SO unit sv-2-so-sverige-pa-kartan teaches the cited line with it (2026-12-21).",
    "review": "author-all"
   },
   "2:family-relationships": {
@@ -3604,9 +3680,17 @@
     {
      "id": "SV.1-3.1.1",
      "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.4.4",
+     "rel": "teaches"
     }
    ],
-   "why": "SO 1–3 has no family content. Working out moster / kusin / farmor from a riddle is «förstå och tolka ord, begrepp och texter». Swedish kinship words differ from English (mormor/farmor, moster/faster), so the riddles must be written for Swedish.",
+   "why": "SO 1–3 has no family content. Working out moster / kusin / farmor from a riddle is «förstå och tolka ord, begrepp och texter». Swedish kinship words differ from English (mormor/farmor, moster/faster), so the riddles must be written for Swedish. The Swedish NO/SO unit sv-2-so-hemortens-historia teaches the cited line with it (2026-12-21).",
    "review": "author-all"
   },
   "3:continents-oceans": {
@@ -3655,10 +3739,10 @@
     },
     {
      "id": "SO.1-3.1.5",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Crossing rules are «Normer och regler i elevernas vardag ... varför regler kan behövas» (F.4.2); the red and green figures are «andra symboler för att förmedla budskap» (F.1.4). Årskurs 1–3 names «Trafikregler».",
+   "why": "Crossing rules are «Normer och regler i elevernas vardag ... varför regler kan behövas» (F.4.2); the red and green figures are «andra symboler för att förmedla budskap» (F.1.4). Årskurs 1–3 names «Trafikregler». The Swedish NO/SO unit sv-1-so-trafiken-och-skolvagen teaches the cited line with it (2026-12-21).",
    "review": "author-all"
   },
   "1:food-groups": {
@@ -3966,9 +4050,13 @@
     {
      "id": "SV.1-3.4.2",
      "rel": "prepares"
+    },
+    {
+     "id": "F.4.5",
+     "rel": "teaches"
     }
    ],
-   "why": "«Ord och begrepp som uttrycker behov, känslor» (F.1.8); årskurs 1–3 continues with «Ord och begrepp för att på ett varierat sätt uttrycka känslor».",
+   "why": "«Ord och begrepp som uttrycker behov, känslor» (F.1.8); årskurs 1–3 continues with «Ord och begrepp för att på ett varierat sätt uttrycka känslor». The Swedish NO/SO unit sv-f-so-jag-du-och-vi teaches the cited line with it (2026-12-21).",
    "review": "author-all"
   },
   "K:measurable-attributes": {
@@ -4977,9 +5065,18 @@
    "review": "batch-k 2026-11-23"
   },
   "1:vibrations-make-sound": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 1 science and health pages of the English year (Stage D-5 batch 1); no unit teaches it yet. Read it against the wording when the Grade 1 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "NO.1-3.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-2-no-ljus-och-ljud.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "1:sound-moves-things": {
    "none": "not yet read against this curriculum",
@@ -4997,9 +5094,14 @@
    "review": "batch-k 2026-11-23"
   },
   "1:light-through-materials": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 1 science and health pages of the English year (Stage D-5 batch 1); no unit teaches it yet. Read it against the wording when the Grade 1 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "NO.1-3.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-2-no-ljus-och-ljud.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "1:mirrors-bounce-light": {
    "none": "not yet read against this curriculum",
@@ -5007,9 +5109,14 @@
    "review": "batch-k 2026-11-23"
   },
   "1:shadows-near-far": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 1 science and health pages of the English year (Stage D-5 batch 1); no unit teaches it yet. Read it against the wording when the Grade 1 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "NO.1-3.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-2-no-ljus-och-ljud.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "1:light-messages": {
    "none": "not yet read against this curriculum",
@@ -5167,9 +5274,18 @@
    "review": "batch-k 2026-11-23"
   },
   "2:ice-melt-fastest": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "NO.1-3.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-1-no-is-sno-och-vatten.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "2:melt-freeze-back": {
    "none": "not yet read against this curriculum",
@@ -5192,14 +5308,28 @@
    "review": "batch-k 2026-11-23"
   },
   "2:seeds-on-the-move": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "NO.1-3.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-2-no-smadjur-och-blommor.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "2:be-a-pollinator": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "NO.1-3.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-2-no-smadjur-och-blommor.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "2:schoolyard-survey": {
    "none": "not yet read against this curriculum",
@@ -5287,9 +5417,14 @@
    "review": "batch-k 2026-11-23"
   },
   "3:what-magnets-pull": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 3 science and health pages of the English year (Stage D-5 batch 3); no unit teaches it yet. Read it against the wording when the Grade 3 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "NO.1-3.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-2-no-magneter-och-mekanismer.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "3:magnet-distance": {
    "none": "not yet read against this curriculum",
@@ -5417,9 +5552,18 @@
    "review": "batch-k 2026-11-23"
   },
   "3:solve-a-conflict": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 3 science and health pages of the English year (Stage D-5 batch 3); no unit teaches it yet. Read it against the wording when the Grade 3 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "SO.1-3.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-1-so-vi-i-klassen.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "3:say-no-walk-away": {
    "none": "not yet read against this curriculum",
@@ -5427,14 +5571,32 @@
    "review": "batch-k 2026-11-23"
   },
   "K:class-rules": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Kindergarten social studies pages of the English year (Stage D-5 batch SK); no unit teaches it yet. Read it against the wording when the Kindergarten social studies units are placed and this language gets its pages.",
-   "review": "batch-sk 2026-11-24"
+   "rows": [
+    {
+     "id": "F.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-f-so-jag-du-och-vi.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "K:take-turns-share": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Kindergarten social studies pages of the English year (Stage D-5 batch SK); no unit teaches it yet. Read it against the wording when the Kindergarten social studies units are placed and this language gets its pages.",
-   "review": "batch-sk 2026-11-24"
+   "rows": [
+    {
+     "id": "F.4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-f-so-jag-du-och-vi.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "K:many-kinds-of-families": {
    "none": "not yet read against this curriculum",
@@ -5447,9 +5609,18 @@
    "review": "batch-sk 2026-11-24"
   },
   "K:long-ago-today": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Kindergarten social studies pages of the English year (Stage D-5 batch SK); no unit teaches it yet. Read it against the wording when the Kindergarten social studies units are placed and this language gets its pages.",
-   "review": "batch-sk 2026-11-24"
+   "rows": [
+    {
+     "id": "F.4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-f-so-rattigheter-och-familj.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "K:choosing-one-thing": {
    "none": "not yet read against this curriculum",
@@ -5497,9 +5668,18 @@
    "review": "batch-sk 2026-11-24"
   },
   "K:class-vote": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Kindergarten social studies pages of the English year (Stage D-5 batch SK); no unit teaches it yet. Read it against the wording when the Kindergarten social studies units are placed and this language gets its pages.",
-   "review": "batch-sk 2026-11-24"
+   "rows": [
+    {
+     "id": "F.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-f-so-rattigheter-och-familj.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "1:rules-in-places": {
    "none": "not yet read against this curriculum",
@@ -5507,9 +5687,14 @@
    "review": "batch-s1 2026-11-24"
   },
   "1:class-meeting": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "rows": [
+    {
+     "id": "SO.1-3.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-2-so-demokrati-barnkonventionen.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "1:good-citizen": {
    "none": "not yet read against this curriculum",
@@ -5527,14 +5712,32 @@
    "review": "batch-s1 2026-11-24"
   },
   "1:ask-someone-older": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "rows": [
+    {
+     "id": "SO.1-3.3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-1-so-hogtider-och-traditioner.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "1:school-play-long-ago": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "rows": [
+    {
+     "id": "SO.1-3.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-1-so-familj-forr-och-nu.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "1:city-suburb-town": {
    "none": "not yet read against this curriculum",
@@ -5547,9 +5750,14 @@
    "review": "batch-s1 2026-11-24"
   },
   "1:caring-for-places": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "rows": [
+    {
+     "id": "SO.1-3.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-1-so-naromradet-och-yrken.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "1:us-symbols": {
    "none": "not yet read against this curriculum",
@@ -5577,19 +5785,38 @@
    "review": "batch-s1 2026-11-24"
   },
   "1:jobs-earning-money": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "rows": [
+    {
+     "id": "SO.1-3.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.3.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-2-so-pengar-och-arbete.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "1:prices-market": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "rows": [
+    {
+     "id": "SO.1-3.3.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-2-so-pengar-och-arbete.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "1:saving-goal": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "rows": [
+    {
+     "id": "SO.1-3.3.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-2-so-pengar-och-arbete.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "2:class-agreement": {
    "none": "not yet read against this curriculum",
@@ -5612,9 +5839,14 @@
    "review": "batch-s2 2026-11-25"
   },
   "2:places-change": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 2 social studies pages of the English year (Stage D-5 batch S2); no unit teaches it yet. Read it against the wording when the Grade 2 social studies units are placed and this language gets its pages.",
-   "review": "batch-s2 2026-11-25"
+   "rows": [
+    {
+     "id": "SO.1-3.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-2-so-hemortens-historia.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "2:disaster-ready": {
    "none": "not yet read against this curriculum",
@@ -5627,9 +5859,18 @@
    "review": "batch-s2 2026-11-25"
   },
   "2:where-it-comes-from": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 2 social studies pages of the English year (Stage D-5 batch S2); no unit teaches it yet. Read it against the wording when the Grade 2 social studies units are placed and this language gets its pages.",
-   "review": "batch-s2 2026-11-25"
+   "rows": [
+    {
+     "id": "SO.1-3.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-2-so-allemansratten-och-landskapet.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "2:made-here-sold-there": {
    "none": "not yet read against this curriculum",
@@ -5647,9 +5888,18 @@
    "review": "batch-s2 2026-11-25"
   },
   "2:old-photo-questions": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 2 social studies pages of the English year (Stage D-5 batch S2); no unit teaches it yet. Read it against the wording when the Grade 2 social studies units are placed and this language gets its pages.",
-   "review": "batch-s2 2026-11-25"
+   "rows": [
+    {
+     "id": "SO.1-3.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-2-so-hemortens-historia.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "2:why-town-changed": {
    "none": "not yet read against this curriculum",
@@ -6401,19 +6651,38 @@
    "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
   },
   "1:be-seen-in-the-dark": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "SO.1-3.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-1-so-trafiken-och-skolvagen.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "1:tree-parts": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-1-no-hosten-i-naturen.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "1:tree-leaves-fruits": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-1-no-hosten-i-naturen.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "1:my-day": {
    "none": "not yet read against this curriculum",
@@ -6426,9 +6695,14 @@
    "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
   },
   "1:my-timeline": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "SO.1-3.4.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-1-so-familj-forr-och-nu.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "1:fact-or-fiction": {
    "none": "not yet read against this curriculum",
@@ -6436,9 +6710,18 @@
    "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
   },
   "1:spring-flowers": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-1-no-varen-i-naturen.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "1:pet-care": {
    "none": "not yet read against this curriculum",
@@ -6476,9 +6759,18 @@
    "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
   },
   "2:air-takes-space": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "NO.1-3.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-2-no-vatten-och-luft.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "2:fire-useful-dangerous": {
    "none": "not yet read against this curriculum",
@@ -6506,9 +6798,14 @@
    "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
   },
   "2:dissolving": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "NO.1-3.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-2-no-vatten-och-luft.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "2:avoid-waste": {
    "none": "not yet read against this curriculum",
@@ -6526,9 +6823,14 @@
    "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
   },
   "2:food-chains": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "NO.1-3.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-2-no-skogen.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "2:tool-safety": {
    "none": "not yet read against this curriculum",
@@ -6536,14 +6838,36 @@
    "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
   },
   "2:stable-tower": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "TK.1-3.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "TK.1-3.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-1-no-teknik-i-vardagen.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "2:rolling-vehicles": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "TK.1-3.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "TK.1-3.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "TK.1-3.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-2-no-magneter-och-mekanismer.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "2:build-to-plan": {
    "none": "not yet read against this curriculum",
@@ -6556,9 +6880,14 @@
    "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
   },
   "3:festivals-religions": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "SO.1-3.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-1-so-hogtider-och-traditioner.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "3:media-safety": {
    "rows": [
@@ -6591,9 +6920,14 @@
    "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
   },
   "3:changes-of-state": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "NO.1-3.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-1-no-is-sno-och-vatten.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "3:save-water": {
    "none": "not yet read against this curriculum",
@@ -6601,9 +6935,18 @@
    "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
   },
   "3:magnet-poles": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "NO.1-3.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-2-no-magneter-och-mekanismer.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "3:electric-circuit": {
    "none": "not yet read against this curriculum",
@@ -6631,14 +6974,32 @@
    "review": "Swedish NO/SO åk 3, 2026-12-21: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
   },
   "3:the-eye": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "NO.1-3.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-2-no-ljus-och-ljud.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "3:good-and-bad-secrets": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "SO.1-3.3.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-1-so-vi-i-klassen.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "3:safe-bicycle": {
    "rows": [
@@ -6679,9 +7040,22 @@
    "review": "Swedish NO/SO åk 3, 2026-12-21: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
   },
   "3:inventions": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "TK.1-3.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point in the unit sv-1-no-teknik-i-vardagen.",
+   "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "2:vowel-length-word-pairs": {
    "rows": [
@@ -7206,9 +7580,21 @@
     {
      "id": "F.4.11",
      "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "IDH.1-3.2.3",
+     "rel": "teaches"
     }
    ],
-   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-no-k-005 on F.5.3 and F.4.11.",
+   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-no-k-005 on F.5.3 and F.4.11. The Swedish NO/SO unit sv-2-so-allemansratten-och-landskapet teaches the cited line with it (2026-12-21).",
    "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
   },
   "K:snow-ice-melt": {
@@ -7230,9 +7616,17 @@
     {
      "id": "F.4.9",
      "rel": "teaches"
+    },
+    {
+     "id": "TK.1-3.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "TK.1-3.3.1",
+     "rel": "teaches"
     }
    ],
-   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-no-k-010 on F.4.9.",
+   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-no-k-010 on F.4.9. The Swedish NO/SO unit sv-1-no-teknik-i-vardagen teaches the cited line with it (2026-12-21).",
    "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
   },
   "K:build-towers-bridges": {
@@ -7250,9 +7644,13 @@
     {
      "id": "F.4.5",
      "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.1.3",
+     "rel": "teaches"
     }
    ],
-   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-so-k-001 on F.4.5.",
+   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-so-k-001 on F.4.5. The Swedish NO/SO unit sv-1-so-vi-i-klassen teaches the cited line with it (2026-12-21).",
    "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
   },
   "K:rights-of-every-child": {
@@ -7260,9 +7658,13 @@
     {
      "id": "F.4.4",
      "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.3.8",
+     "rel": "teaches"
     }
    ],
-   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-so-k-005 on F.4.4.",
+   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-so-k-005 on F.4.4. The Swedish NO/SO unit sv-2-so-demokrati-barnkonventionen teaches the cited line with it (2026-12-21).",
    "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
   },
   "1:mushrooms-look-never-taste": {
@@ -9542,9 +9944,13 @@
     {
      "id": "SO.1-3.1.4",
      "rel": "teaches"
+    },
+    {
+     "id": "SO.K3.2",
+     "rel": "teaches"
     }
    ],
-   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-so-3-072 on SO.1-3.4.1 and SO.1-3.1.4.",
+   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-so-3-072 on SO.1-3.4.1 and SO.1-3.1.4. The Swedish NO/SO unit sv-3-so-trygghet-i-samhallet teaches the cited line with it (2026-12-21).",
    "review": "Swedish NO/SO åk 3, 2026-12-21: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
   },
   "3:endings-that-agree": {
@@ -10487,9 +10893,13 @@
     {
      "id": "NO.1-3.3.1",
      "rel": "teaches"
+    },
+    {
+     "id": "NO.K3.1",
+     "rel": "teaches"
     }
    ],
-   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-no-3-064 on NO.1-3.5.1 and NO.1-3.3.1.",
+   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-no-3-064 on NO.1-3.5.1 and NO.1-3.3.1. The Swedish NO/SO unit sv-3-no-kraft-och-rorelse teaches the cited line with it (2026-12-21).",
    "review": "Swedish NO/SO åk 3, 2026-12-21: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
   },
   "3:people-in-space-timeline": {
@@ -10581,9 +10991,13 @@
     {
      "id": "NO.1-3.1.2",
      "rel": "teaches"
+    },
+    {
+     "id": "NO.K3.1",
+     "rel": "teaches"
     }
    ],
-   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-no-3-077 on NO.1-3.5.1 and NO.1-3.1.2.",
+   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-no-3-077 on NO.1-3.5.1 and NO.1-3.1.2. The Swedish NO/SO unit sv-3-no-sjon-och-havet teaches the cited line with it (2026-12-21).",
    "review": "Swedish NO/SO åk 3, 2026-12-21: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
   },
   "3:weigh-food-waste": {
@@ -10639,9 +11053,13 @@
     {
      "id": "SO.1-3.4.4",
      "rel": "teaches"
+    },
+    {
+     "id": "SO.K3.2",
+     "rel": "teaches"
     }
    ],
-   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-so-3-062 on SO.1-3.4.4.",
+   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-so-3-062 on SO.1-3.4.4. The Swedish NO/SO unit sv-3-so-stenaldern teaches the cited line with it (2026-12-21).",
    "review": "Swedish NO/SO åk 3, 2026-12-21: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
   },
   "3:bronze-age-rock-carvings": {
@@ -10721,9 +11139,13 @@
     {
      "id": "SO.1-3.3.3",
      "rel": "teaches"
+    },
+    {
+     "id": "SO.K3.1",
+     "rel": "teaches"
     }
    ],
-   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-so-3-074 on SO.1-3.1.1 and SO.1-3.3.3.",
+   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-so-3-074 on SO.1-3.1.1 and SO.1-3.3.3. The Swedish NO/SO unit sv-3-so-varlden-och-flytten teaches the cited line with it (2026-12-21).",
    "review": "Swedish NO/SO åk 3, 2026-12-21: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
   },
   "3:where-people-live-sweden": {
@@ -10731,9 +11153,13 @@
     {
      "id": "SO.1-3.3.2",
      "rel": "teaches"
+    },
+    {
+     "id": "SO.K3.1",
+     "rel": "teaches"
     }
    ],
-   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-so-3-075 on SO.1-3.3.2.",
+   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-so-3-075 on SO.1-3.3.2. The Swedish NO/SO unit sv-3-so-varlden-och-flytten teaches the cited line with it (2026-12-21).",
    "review": "Swedish NO/SO åk 3, 2026-12-21: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
   },
   "3:news-five-questions": {

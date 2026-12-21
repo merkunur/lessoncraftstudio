@@ -25,7 +25,7 @@
     "taught": 20,
     "near": 0,
     "open": 0,
-    "lessons": 160,
+    "lessons": 162,
     "parts": 6,
     "partsTaught": 6
    },
@@ -712,6 +712,28 @@
            "title": "Talmaskiner"
           }
          ]
+        },
+        {
+         "unit": "naromradet-och-yrken-so-ak-1",
+         "unitTitle": "Närområdet och yrken",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kartan: platser sedda ovanifrån"
+          }
+         ]
+        },
+        {
+         "unit": "sverige-pa-kartan-so-ak-2",
+         "unitTitle": "Sverige på kartan",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Kartans tecken och skala"
+          }
+         ]
         }
        ]
       },
@@ -1223,7 +1245,7 @@
     "taught": 22,
     "near": 0,
     "open": 0,
-    "lessons": 135,
+    "lessons": 138,
     "parts": 5,
     "partsTaught": 5
    },
@@ -1829,6 +1851,32 @@
           {
            "n": 3,
            "title": "Skriva och redigera på dator"
+          }
+         ]
+        },
+        {
+         "unit": "min-familj-forr-och-nu-so-ak-1",
+         "unitTitle": "Min familj förr och nu",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Släktträd: tre generationer"
+          },
+          {
+           "n": 2,
+           "title": "Familjer ser olika ut"
+          }
+         ]
+        },
+        {
+         "unit": "hemortens-historia-so-ak-2",
+         "unitTitle": "Hemortens historia",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Släktgåtor och släktforskning"
           }
          ]
         }

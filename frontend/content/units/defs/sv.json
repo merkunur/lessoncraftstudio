@@ -4132,6 +4132,2748 @@
      "activity": null
     }
    ]
+  },
+  {
+   "id": "sv-f-no-naturen-runt-oss",
+   "slug": "naturen-runt-oss-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Naturen runt oss",
+   "metaTitle": "Naturen runt oss – lektionsplanering förskoleklass",
+   "metaDescription": "Förskoleklass: lektionsplanering om höstpromenaden, frukt och grönsaker, djur i skogen och på gården och levande och inte levande. 4 lektioner med arbetsblad.",
+   "weeks": 10,
+   "lessons": [
+    {
+     "point": "K:autumn-finds-sort",
+     "types": [
+      "K-745"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.7",
+       "F.4.1"
+      ]
+     }
+    },
+    {
+     "point": "K:fruit-vegetable",
+     "types": [
+      "K-202"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.7"
+      ]
+     }
+    },
+    {
+     "point": "K:animal-groups-homes",
+     "types": [
+      "K-204",
+      "K-209"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.7"
+      ]
+     }
+    },
+    {
+     "point": "K:living-nonliving",
+     "types": [
+      "K-201"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.1",
+       "F.4.7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-f-no-kroppen-och-vintern",
+   "slug": "kroppen-och-vintern-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Kroppen och vintern",
+   "metaTitle": "Kroppen och vintern – lektionsplanering förskoleklass",
+   "metaDescription": "Förskoleklass: lektionsplanering om dag och natt, kroppen och sinnena, mat, sömn och rörelse och var snön smälter. 4 lektioner med arbetsblad.",
+   "weeks": 10,
+   "lessons": [
+    {
+     "point": "K:day-night",
+     "types": [
+      "K-208"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.8"
+      ]
+     }
+    },
+    {
+     "point": "K:human-body",
+     "types": [
+      "K-363",
+      "K-360"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.1"
+      ]
+     }
+    },
+    {
+     "point": "K:healthy-food",
+     "types": [
+      "K-203"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.5.4"
+      ]
+     }
+    },
+    {
+     "point": "K:snow-ice-melt",
+     "types": [
+      "K-747"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.8",
+       "F.4.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-f-no-teknik-och-var",
+   "slug": "teknik-och-var-i-naturen-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Teknik och vår i naturen",
+   "metaTitle": "Teknik och vår i naturen – planering förskoleklass",
+   "metaDescription": "Förskoleklass: lektionsplanering om vad saker är till för, torn och broar, hur vi är rädda om naturen och frön som gror. 4 lektioner med arbetsblad.",
+   "weeks": 10,
+   "lessons": [
+    {
+     "point": "K:what-things-are-for",
+     "types": [
+      "K-748"
+     ],
+     "noHard": [
+      "K-748"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.9"
+      ]
+     }
+    },
+    {
+     "point": "K:build-towers-bridges",
+     "types": [
+      "K-749"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.10"
+      ]
+     }
+    },
+    {
+     "point": "K:right-of-public-access",
+     "types": [
+      "K-746"
+     ],
+     "noHard": [
+      "K-746"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.5.3",
+       "F.4.11"
+      ]
+     }
+    },
+    {
+     "point": "K:plant-needs",
+     "types": [
+      "K-376"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.7",
+       "F.4.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-1-no-hosten-i-naturen",
+   "slug": "hosten-i-naturen-no-ak-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Hösten i naturen",
+   "metaTitle": "Hösten i naturen – lektionsplanering NO åk 1",
+   "metaDescription": "NO åk 1: lektionsplanering om årstiderna, trädets delar, löv och kottar, svampar i skogen och hur djuren gör sig redo för vintern. 5 lektioner med arbetsblad.",
+   "weeks": 7,
+   "lessons": [
+    {
+     "point": "K:seasons",
+     "types": [
+      "K-322",
+      "K-339"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.1.1"
+      ]
+     }
+    },
+    {
+     "point": "1:tree-parts",
+     "types": [
+      "G1-754"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.1.2"
+      ]
+     }
+    },
+    {
+     "point": "1:tree-leaves-fruits",
+     "types": [
+      "G1-764"
+     ],
+     "tool": null,
+     "days": 3,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.1.2",
+       "NO.1-3.5.1"
+      ]
+     }
+    },
+    {
+     "point": "1:mushrooms-look-never-taste",
+     "types": [
+      "G1-769"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.1.2"
+      ]
+     }
+    },
+    {
+     "point": "K:seasons",
+     "id": "K:seasons#djuren-pa-vintern",
+     "types": [
+      "G1-753"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.1.1",
+       "NO.1-3.1.2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-1-no-kroppen-och-sinnena",
+   "slug": "kroppen-och-sinnena-no-ak-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Kroppen och våra sinnen",
+   "metaTitle": "Kroppen och våra sinnen – lektionsplanering NO åk 1",
+   "metaDescription": "NO åk 1: lektionsplanering om kroppens delar, våra fem sinnen, sinnesstationer, handtvätt och tänder, mat och sömn. 5 lektioner med arbetsblad.",
+   "weeks": 7,
+   "lessons": [
+    {
+     "point": "1:body-parts",
+     "types": [
+      "G1-356"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.2.1"
+      ]
+     }
+    },
+    {
+     "point": "1:five-senses",
+     "types": [
+      "G1-357",
+      "G1-358"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.2.2"
+      ]
+     }
+    },
+    {
+     "point": "1:five-senses",
+     "id": "1:five-senses#sinnesstationer",
+     "types": [
+      "G1-770"
+     ],
+     "tool": null,
+     "days": 3,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.2.2",
+       "NO.1-3.5.1"
+      ]
+     }
+    },
+    {
+     "point": "1:healthy-habits",
+     "types": [
+      "G1-403",
+      "G1-404"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.2.3"
+      ]
+     }
+    },
+    {
+     "point": "1:plate-model-lunch",
+     "types": [
+      "G1-771"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.2.3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-1-no-is-sno-och-vatten",
+   "slug": "is-sno-och-vatten-no-ak-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Is, snö och vatten",
+   "metaTitle": "Is, snö och vatten – lektionsplanering NO åk 1",
+   "metaDescription": "NO åk 1: lektionsplanering om is, vatten och ånga, var isen smälter fortast, djurspår i snön och vad som flyter eller sjunker. 4 lektioner med arbetsblad.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "3:changes-of-state",
+     "types": [
+      "G3-719"
+     ],
+     "core": {
+      "G3-719": 1
+     },
+     "noHard": [
+      "G3-719"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.4.3"
+      ]
+     }
+    },
+    {
+     "point": "2:ice-melt-fastest",
+     "types": [
+      "G2-595"
+     ],
+     "tool": null,
+     "days": 3,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.4.3",
+       "NO.1-3.5.1"
+      ]
+     }
+    },
+    {
+     "point": "1:animal-tracks",
+     "types": [
+      "G1-772"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.1.2"
+      ]
+     }
+    },
+    {
+     "point": "1:sink-float",
+     "types": [
+      "G1-204",
+      "G1-399"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.4.1",
+       "NO.1-3.5.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-1-no-teknik-i-vardagen",
+   "slug": "teknik-i-vardagen-ak-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Teknik i vardagen",
+   "metaTitle": "Teknik i vardagen – lektionsplanering teknik åk 1",
+   "metaDescription": "Teknik åk 1: lektionsplanering om vad saker är till för, trä, metall och plast, telefonen förr och nu och torn som står. 4 lektioner med arbetsblad.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "K:what-things-are-for",
+     "id": "K:what-things-are-for#uppfinn-battre",
+     "types": [
+      "K-748"
+     ],
+     "core": {
+      "K-748": 3
+     },
+     "noEasy": [
+      "K-748"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "TK.1-3.1.1",
+       "TK.1-3.3.1"
+      ]
+     }
+    },
+    {
+     "point": "1:materials-recycling",
+     "types": [
+      "G1-364"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "TK.1-3.2.3",
+       "NO.1-3.4.1"
+      ]
+     }
+    },
+    {
+     "point": "3:inventions",
+     "types": [
+      "G3-736"
+     ],
+     "core": {
+      "G3-736": 1
+     },
+     "noHard": [
+      "G3-736"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "TK.1-3.1.1"
+      ]
+     }
+    },
+    {
+     "point": "2:stable-tower",
+     "types": [
+      "G2-700"
+     ],
+     "tool": null,
+     "days": 3,
+     "cites": {
+      "lgr22": [
+       "TK.1-3.2.3",
+       "TK.1-3.3.4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-1-no-varen-i-naturen",
+   "slug": "varen-i-naturen-no-ak-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Våren i naturen",
+   "metaTitle": "Våren i naturen – lektionsplanering NO åk 1",
+   "metaDescription": "NO åk 1: lektionsplanering om vårtecken som tussilago och blåsippa, växtens delar, från frö till planta och djurens ungar. 4 lektioner med arbetsblad.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "1:spring-flowers",
+     "types": [
+      "G1-765"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.1.2",
+       "NO.1-3.1.1"
+      ]
+     }
+    },
+    {
+     "point": "1:plant-parts",
+     "types": [
+      "G1-376"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.1.2"
+      ]
+     }
+    },
+    {
+     "point": "1:life-cycles",
+     "types": [
+      "G1-388"
+     ],
+     "tool": null,
+     "days": 3,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.1.1",
+       "NO.1-3.5.1"
+      ]
+     }
+    },
+    {
+     "point": "K:animal-babies",
+     "types": [
+      "K-205"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.1.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-2-no-skogen",
+   "slug": "skogen-no-ak-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Skogen",
+   "metaTitle": "Skogen – lektionsplanering NO åk 2",
+   "metaDescription": "NO åk 2: lektionsplanering om skogens våningar, djurens livsmiljöer, djurgrupper, näringskedjor och en fältstudie i skogen. 5 lektioner med arbetsblad.",
+   "weeks": 7,
+   "lessons": [
+    {
+     "point": "2:habitats-adaptations",
+     "types": [
+      "G3-712"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.1.2"
+      ]
+     }
+    },
+    {
+     "point": "1:habitats-needs",
+     "types": [
+      "G1-202",
+      "G1-206"
+     ],
+     "core": {
+      "G1-202": 3,
+      "G1-206": 3
+     },
+     "noEasy": [
+      "G1-202",
+      "G1-206"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.1.2"
+      ]
+     }
+    },
+    {
+     "point": "1:animal-classes-coverings",
+     "types": [
+      "G1-201",
+      "G1-205"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.1.2"
+      ]
+     }
+    },
+    {
+     "point": "2:food-chains",
+     "types": [
+      "G2-698"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.1.3"
+      ]
+     }
+    },
+    {
+     "point": "2:forest-species-hunt",
+     "types": [
+      "G2-742"
+     ],
+     "tool": null,
+     "days": 3,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.5.1",
+       "NO.1-3.1.2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-2-no-vatten-och-luft",
+   "slug": "vatten-och-luft-no-ak-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Vatten och luft",
+   "metaTitle": "Vatten och luft – lektionsplanering NO åk 2",
+   "metaDescription": "NO åk 2: lektionsplanering om luft som tar plats, is, vatten och ånga, avdunstning, att filtrera vatten och vad som löser sig. 5 lektioner med arbetsblad.",
+   "weeks": 8,
+   "lessons": [
+    {
+     "point": "2:air-takes-space",
+     "types": [
+      "G2-682"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.4.3",
+       "NO.1-3.5.1"
+      ]
+     }
+    },
+    {
+     "point": "3:changes-of-state",
+     "id": "3:changes-of-state#vattnet-byter-form",
+     "types": [
+      "G3-719"
+     ],
+     "noEasy": [
+      "G3-719"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.4.3"
+      ]
+     }
+    },
+    {
+     "point": "2:evaporation-diary",
+     "types": [
+      "G2-744"
+     ],
+     "tool": null,
+     "days": 3,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.4.2",
+       "NO.1-3.4.3",
+       "NO.1-3.5.1"
+      ]
+     }
+    },
+    {
+     "point": "2:filter-water",
+     "types": [
+      "G2-745"
+     ],
+     "tool": null,
+     "days": 3,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.4.2",
+       "NO.1-3.5.1"
+      ]
+     }
+    },
+    {
+     "point": "2:dissolving",
+     "types": [
+      "G2-691"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.4.2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-2-no-ljus-och-ljud",
+   "slug": "ljus-och-ljud-no-ak-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Ljus och ljud",
+   "metaTitle": "Ljus och ljud – lektionsplanering NO åk 2",
+   "metaDescription": "NO åk 2: lektionsplanering om skuggor, material som släpper igenom ljus, vad som darrar när det låter och ögat och örat. 4 lektioner med arbetsblad.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "1:shadows-near-far",
+     "types": [
+      "G2-689"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.2.2"
+      ]
+     }
+    },
+    {
+     "point": "1:light-through-materials",
+     "types": [
+      "G1-630"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.2.2"
+      ]
+     }
+    },
+    {
+     "point": "1:vibrations-make-sound",
+     "types": [
+      "G1-626"
+     ],
+     "tool": null,
+     "days": 3,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.2.2",
+       "NO.1-3.5.1"
+      ]
+     }
+    },
+    {
+     "point": "3:the-eye",
+     "types": [
+      "G3-726"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.2.1",
+       "NO.1-3.2.2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-2-no-magneter-och-mekanismer",
+   "slug": "magneter-och-enkla-mekanismer-ak-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Magneter och enkla mekanismer",
+   "metaTitle": "Magneter och enkla mekanismer – NO och teknik åk 2",
+   "metaDescription": "NO och teknik åk 2: lektionsplanering om vad magneten drar till sig, magnetens poler, hävstång och hjul och fordon som rullar. 4 lektioner med arbetsblad.",
+   "weeks": 7,
+   "lessons": [
+    {
+     "point": "3:what-magnets-pull",
+     "types": [
+      "G3-585"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.4.1"
+      ]
+     }
+    },
+    {
+     "point": "3:magnet-poles",
+     "types": [
+      "G3-722"
+     ],
+     "tool": null,
+     "days": 3,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.4.1",
+       "NO.1-3.5.1"
+      ]
+     }
+    },
+    {
+     "point": "2:simple-machines",
+     "types": [
+      "G2-746"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "TK.1-3.2.1"
+      ]
+     }
+    },
+    {
+     "point": "2:rolling-vehicles",
+     "types": [
+      "G2-701"
+     ],
+     "tool": null,
+     "days": 3,
+     "cites": {
+      "lgr22": [
+       "TK.1-3.3.2",
+       "TK.1-3.3.4",
+       "TK.1-3.2.3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-2-no-smadjur-och-blommor",
+   "slug": "smadjur-och-blommor-no-ak-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Smådjur och blommor",
+   "metaTitle": "Smådjur och blommor – lektionsplanering NO åk 2",
+   "metaDescription": "NO åk 2: lektionsplanering om fjärilens livscykel, smådjur i gräset med håv och lupp, pollinering och hur frön sprids. 4 lektioner med arbetsblad.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "2:life-cycles",
+     "types": [
+      "G2-365",
+      "G2-366"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.1.1"
+      ]
+     }
+    },
+    {
+     "point": "2:small-animals-in-the-grass",
+     "types": [
+      "G2-743"
+     ],
+     "tool": null,
+     "days": 3,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.5.1",
+       "NO.1-3.1.2"
+      ]
+     }
+    },
+    {
+     "point": "2:be-a-pollinator",
+     "types": [
+      "G2-601"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.1.3",
+       "NO.1-3.1.1"
+      ]
+     }
+    },
+    {
+     "point": "2:seeds-on-the-move",
+     "types": [
+      "G2-600"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.1.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-3-no-kroppens-organ",
+   "slug": "kroppens-organ-och-halsa-no-ak-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Kroppens organ och hälsa",
+   "metaTitle": "Kroppens organ och hälsa – lektionsplanering NO åk 3",
+   "metaDescription": "NO åk 3: lektionsplanering om skelett och muskler, hjärta och puls, matens väg genom kroppen och goda vanor. 4 lektioner med lärarkommentar och arbetsblad.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "3:skeleton-muscles",
+     "types": [
+      "G3-215"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.2.1"
+      ]
+     }
+    },
+    {
+     "point": "3:measure-pulse",
+     "types": [
+      "G3-216"
+     ],
+     "tool": null,
+     "days": 3,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.2.1",
+       "NO.1-3.2.3",
+       "NO.1-3.5.1"
+      ]
+     }
+    },
+    {
+     "point": "3:way-of-the-food",
+     "types": [
+      "G3-217"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.2.1"
+      ]
+     }
+    },
+    {
+     "point": "2:healthy-habits-why",
+     "types": [
+      "G2-379"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.2.3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-3-no-kraft-och-rorelse",
+   "slug": "kraft-och-rorelse-no-ak-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Kraft och rörelse",
+   "metaTitle": "Kraft och rörelse – lektionsplanering NO åk 3",
+   "metaDescription": "NO åk 3: lektionsplanering om tyngdkraft, balans och tyngdpunkt, friktion och ett rättvist test med en ramp. 4 lektioner med lärarkommentar och arbetsblad.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "3:gravity-falling-balls",
+     "types": [
+      "G3-218"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.3.1",
+       "NO.1-3.5.1"
+      ]
+     }
+    },
+    {
+     "point": "3:balance-devices",
+     "types": [
+      "G3-422"
+     ],
+     "tool": null,
+     "days": 3,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.3.1",
+       "NO.1-3.5.1"
+      ]
+     }
+    },
+    {
+     "point": "3:friction",
+     "types": [
+      "G3-583"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.3.1"
+      ]
+     }
+    },
+    {
+     "point": "3:fair-test-ramp",
+     "types": [
+      "G3-219"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.5.1",
+       "NO.1-3.3.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-3-no-rymden",
+   "slug": "rymden-no-ak-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Rymden",
+   "metaTitle": "Rymden – lektionsplanering NO åk 3",
+   "metaDescription": "NO åk 3: lektionsplanering om dag och natt, månens faser, planeterna i solsystemet och människan i rymden. 4 lektioner med lärarkommentar och arbetsblad.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "2:day-and-night",
+     "types": [
+      "G2-368"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.3.2"
+      ]
+     }
+    },
+    {
+     "point": "2:moon-phases",
+     "types": [
+      "G2-367"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.3.2"
+      ]
+     }
+    },
+    {
+     "point": "3:planets",
+     "types": [
+      "G3-394",
+      "G3-395"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.3.2"
+      ]
+     }
+    },
+    {
+     "point": "3:people-in-space-timeline",
+     "types": [
+      "G3-220"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.5.2",
+       "NO.1-3.3.2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-3-no-programmering-och-teknik",
+   "slug": "programmering-och-teknik-ak-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Programmering och teknik",
+   "metaTitle": "Programmering och teknik – lektionsplanering åk 3",
+   "metaDescription": "Teknik åk 3: lektionsplanering om datorns delar, saker som styrs av program, att programmera ett trafikljus och säkerhet med el. 4 lektioner med arbetsblad.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "3:computer-in-out-store",
+     "types": [
+      "G3-221"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "TK.1-3.2.2"
+      ]
+     }
+    },
+    {
+     "point": "3:controlled-by-a-program",
+     "types": [
+      "G3-222"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "TK.1-3.2.2",
+       "TK.1-3.1.1"
+      ]
+     }
+    },
+    {
+     "point": "3:program-a-traffic-light",
+     "types": [
+      "G3-223"
+     ],
+     "tool": null,
+     "days": 3,
+     "cites": {
+      "lgr22": [
+       "TK.1-3.3.3",
+       "TK.1-3.3.4"
+      ]
+     }
+    },
+    {
+     "point": "3:electricity-safety",
+     "types": [
+      "G3-724"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "TK.1-3.1.2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-3-no-sjon-och-havet",
+   "slug": "sjon-och-havet-no-ak-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Sjön och havet",
+   "metaTitle": "Sjön och havet – lektionsplanering NO åk 3",
+   "metaDescription": "NO åk 3: lektionsplanering om vattnets kretslopp, livet i sjön och vid havet, livscykler, blommans delar och håvning. 6 lektioner med arbetsblad.",
+   "weeks": 8,
+   "lessons": [
+    {
+     "point": "3:water-cycle",
+     "types": [
+      "G3-385"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.4.3"
+      ]
+     }
+    },
+    {
+     "point": "3:life-in-a-lake",
+     "types": [
+      "G3-224"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.1.2",
+       "NO.1-3.1.3"
+      ]
+     }
+    },
+    {
+     "point": "3:life-by-the-sea",
+     "types": [
+      "G3-225"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.1.2",
+       "NO.1-3.1.3"
+      ]
+     }
+    },
+    {
+     "point": "3:life-cycles-compare",
+     "types": [
+      "G3-393"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.1.1"
+      ]
+     }
+    },
+    {
+     "point": "3:flower-parts",
+     "types": [
+      "G3-392"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.1.1",
+       "NO.1-3.1.2"
+      ]
+     }
+    },
+    {
+     "point": "3:pond-dipping-field-sheet",
+     "types": [
+      "G3-226"
+     ],
+     "tool": null,
+     "days": 3,
+     "cites": {
+      "lgr22": [
+       "NO.1-3.5.1",
+       "NO.1-3.1.2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-f-so-jag-du-och-vi",
+   "slug": "jag-du-och-vi-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Jag, du och vi",
+   "metaTitle": "Jag, du och vi – lektionsplanering förskoleklass",
+   "metaDescription": "Förskoleklass: lektionsplanering om vem jag är, känslor och kompisar, att turas om och dela och regler i leken. 4 lektioner med lärarkommentar och arbetsblad.",
+   "weeks": 10,
+   "lessons": [
+    {
+     "point": "K:me-and-a-friend",
+     "types": [
+      "K-750"
+     ],
+     "noHard": [
+      "K-750"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.5"
+      ]
+     }
+    },
+    {
+     "point": "K:feelings",
+     "id": "K:feelings#jag-du-och-vi",
+     "types": [
+      "K-319",
+      "K-331"
+     ],
+     "tool": "feelings-check-in",
+     "cites": {
+      "lgr22": [
+       "F.4.5"
+      ]
+     }
+    },
+    {
+     "point": "K:take-turns-share",
+     "types": [
+      "K-713"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.5",
+       "F.4.2"
+      ]
+     }
+    },
+    {
+     "point": "K:class-rules",
+     "types": [
+      "K-712"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.2"
+      ]
+     },
+     "prefer": [
+      "kanslor-latt-k712-6",
+      "kanslor-latt-k712-7",
+      "kanslor-latt-k712-8",
+      "kanslor-k712",
+      "kanslor-k712-2",
+      "kanslor-k712-3",
+      "kanslor-svar-k712-11",
+      "kanslor-svar-k712-12",
+      "kanslor-svar-k712-13"
+     ],
+     "avoid": [
+      "kanslor-latt-k712-9",
+      "kanslor-latt-k712-10",
+      "kanslor-k712-4",
+      "kanslor-k712-5",
+      "kanslor-svar-k712-14",
+      "kanslor-svar-k712-15"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sv-f-so-rattigheter-och-familj",
+   "slug": "barns-rattigheter-och-min-familj-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Barns rättigheter och min familj",
+   "metaTitle": "Barns rättigheter och min familj – förskoleklass",
+   "metaDescription": "Förskoleklass: lektionsplanering om alla barns rättigheter, att rösta tillsammans, min familj och när mormor var liten. 4 lektioner med arbetsblad.",
+   "weeks": 10,
+   "lessons": [
+    {
+     "point": "K:rights-of-every-child",
+     "types": [
+      "K-751"
+     ],
+     "noHard": [
+      "K-751"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.4"
+      ]
+     }
+    },
+    {
+     "point": "K:class-vote",
+     "types": [
+      "K-726"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.3"
+      ]
+     },
+     "prefer": [
+      "diagram-latt-k726-6",
+      "diagram-latt-k726-7",
+      "diagram-latt-k726-8",
+      "diagram-k726",
+      "diagram-k726-2",
+      "diagram-k726-3",
+      "diagram-svar-k726-11",
+      "diagram-svar-k726-12",
+      "diagram-svar-k726-13"
+     ],
+     "avoid": [
+      "diagram-latt-k726-9",
+      "diagram-latt-k726-10",
+      "diagram-k726-4",
+      "diagram-k726-5",
+      "diagram-svar-k726-14",
+      "diagram-svar-k726-15"
+     ]
+    },
+    {
+     "point": "K:family",
+     "types": [
+      "K-370",
+      "K-375"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.6"
+      ]
+     }
+    },
+    {
+     "point": "K:long-ago-today",
+     "types": [
+      "K-716"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.6",
+       "F.4.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-f-so-var-hemort",
+   "slug": "var-hemort-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Vår hemort",
+   "metaTitle": "Vår hemort – lektionsplanering förskoleklass",
+   "metaDescription": "Förskoleklass: lektionsplanering om yrken på hemorten, buss, båt och flyg, saker sedda uppifrån och behov och önskningar. 4 lektioner med arbetsblad.",
+   "weeks": 10,
+   "lessons": [
+    {
+     "point": "K:community-helpers",
+     "types": [
+      "K-213"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.6"
+      ]
+     }
+    },
+    {
+     "point": "K:transport-flying",
+     "types": [
+      "K-210",
+      "K-206"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.6",
+       "F.4.11"
+      ]
+     }
+    },
+    {
+     "point": "K:birds-eye-view",
+     "types": [
+      "K-377"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.6",
+       "F.4.1"
+      ]
+     }
+    },
+    {
+     "point": "K:wants-needs",
+     "types": [
+      "K-212"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.11",
+       "F.4.5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-1-so-vi-i-klassen",
+   "slug": "vi-i-klassen-so-ak-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Vi i klassen",
+   "metaTitle": "Vi i klassen – lektionsplanering SO åk 1",
+   "metaDescription": "SO åk 1: lektionsplanering om vilka vi är, klassregler, klassråd med omröstning, att bli sams igen och att min kropp är min. 5 lektioner med arbetsblad.",
+   "weeks": 7,
+   "lessons": [
+    {
+     "point": "K:me-and-a-friend",
+     "id": "K:me-and-a-friend#jag-och-min-klass",
+     "types": [
+      "K-750"
+     ],
+     "core": {
+      "K-750": 3
+     },
+     "noEasy": [
+      "K-750"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.1.3"
+      ]
+     }
+    },
+    {
+     "point": "K:class-rules",
+     "id": "K:class-rules#vara-klassregler",
+     "types": [
+      "K-712"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.1.4"
+      ]
+     },
+     "prefer": [
+      "kanslor-latt-k712-9",
+      "kanslor-latt-k712-10",
+      "kanslor-k712-4",
+      "kanslor-k712-5",
+      "kanslor-svar-k712-14",
+      "kanslor-svar-k712-15"
+     ],
+     "avoid": [
+      "kanslor-latt-k712-6",
+      "kanslor-latt-k712-7",
+      "kanslor-latt-k712-8",
+      "kanslor-k712",
+      "kanslor-k712-2",
+      "kanslor-k712-3",
+      "kanslor-svar-k712-11",
+      "kanslor-svar-k712-12",
+      "kanslor-svar-k712-13"
+     ]
+    },
+    {
+     "point": "K:class-vote",
+     "id": "K:class-vote#klassrad-vi-rostar",
+     "types": [
+      "K-726"
+     ],
+     "tool": null,
+     "days": 3,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.9"
+      ]
+     },
+     "prefer": [
+      "diagram-latt-k726-9",
+      "diagram-latt-k726-10",
+      "diagram-k726-4",
+      "diagram-k726-5",
+      "diagram-svar-k726-14",
+      "diagram-svar-k726-15"
+     ],
+     "avoid": [
+      "diagram-latt-k726-6",
+      "diagram-latt-k726-7",
+      "diagram-latt-k726-8",
+      "diagram-k726",
+      "diagram-k726-2",
+      "diagram-k726-3",
+      "diagram-svar-k726-11",
+      "diagram-svar-k726-12",
+      "diagram-svar-k726-13"
+     ]
+    },
+    {
+     "point": "3:solve-a-conflict",
+     "types": [
+      "G3-610"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.1.3",
+       "SO.1-3.1.4"
+      ]
+     }
+    },
+    {
+     "point": "3:good-and-bad-secrets",
+     "types": [
+      "G3-728"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.8",
+       "SO.1-3.1.3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-1-so-hogtider-och-traditioner",
+   "slug": "hogtider-och-traditioner-so-ak-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Högtider och traditioner",
+   "metaTitle": "Högtider och traditioner – lektionsplanering SO åk 1",
+   "metaDescription": "SO åk 1: lektionsplanering om familjernas högtider, id och chanukka, advent och lucia och berättelsen om Jesus födelse. 4 lektioner med arbetsblad.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "1:ask-someone-older",
+     "id": "1:ask-someone-older#familjens-hogtider",
+     "types": [
+      "G1-774"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.7",
+       "SO.1-3.4.1"
+      ]
+     },
+     "prefer": [
+      "familj-och-slakt-latt-g1774-3",
+      "familj-och-slakt-g1774",
+      "familj-och-slakt-svar-g1774-5"
+     ],
+     "avoid": [
+      "familj-och-slakt-latt-g1774-4",
+      "familj-och-slakt-g1774-2",
+      "familj-och-slakt-svar-g1774-6"
+     ]
+    },
+    {
+     "point": "3:festivals-religions",
+     "types": [
+      "G3-710"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.7"
+      ]
+     }
+    },
+    {
+     "point": "1:advent-lucia-christmas",
+     "types": [
+      "G1-775"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.7"
+      ]
+     }
+    },
+    {
+     "point": "1:christmas-story",
+     "types": [
+      "G1-776"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-1-so-trafiken-och-skolvagen",
+   "slug": "trafiken-och-skolvagen-so-ak-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Trafiken och skolvägen",
+   "metaTitle": "Trafiken och skolvägen – lektionsplanering SO åk 1",
+   "metaDescription": "SO åk 1: lektionsplanering om trafikljus och övergångsställe, trafikmärken, en karta över skolvägen och reflexen i mörkret. 4 lektioner med arbetsblad.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "K:road-safety",
+     "types": [
+      "K-369",
+      "K-374"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.1.5"
+      ]
+     }
+    },
+    {
+     "point": "1:road-signs",
+     "types": [
+      "G1-384"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.1.5"
+      ]
+     }
+    },
+    {
+     "point": "1:my-way-to-school-map",
+     "types": [
+      "G1-777"
+     ],
+     "tool": null,
+     "days": 3,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.4.3",
+       "SO.1-3.1.5"
+      ]
+     }
+    },
+    {
+     "point": "1:be-seen-in-the-dark",
+     "types": [
+      "G1-758"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.1.5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-1-so-familj-forr-och-nu",
+   "slug": "min-familj-forr-och-nu-so-ak-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Min familj förr och nu",
+   "metaTitle": "Min familj förr och nu – lektionsplanering SO åk 1",
+   "metaDescription": "SO åk 1: lektionsplanering om släktträdet, olika familjer, att intervjua någon äldre, barns liv förr och min tidslinje. 5 lektioner med arbetsblad.",
+   "weeks": 7,
+   "lessons": [
+    {
+     "point": "1:family-generations",
+     "types": [
+      "G1-385",
+      "G1-386"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.4.4",
+       "SO.1-3.1.2"
+      ]
+     }
+    },
+    {
+     "point": "1:family-generations",
+     "id": "1:family-generations#familjer-ser-olika-ut",
+     "types": [
+      "G1-387"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.1.3",
+       "SO.1-3.3.8"
+      ]
+     }
+    },
+    {
+     "point": "1:ask-someone-older",
+     "types": [
+      "G1-774"
+     ],
+     "tool": null,
+     "days": 3,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.1.2",
+       "SO.1-3.4.1"
+      ]
+     },
+     "prefer": [
+      "familj-och-slakt-latt-g1774-4",
+      "familj-och-slakt-g1774-2",
+      "familj-och-slakt-svar-g1774-6"
+     ],
+     "avoid": [
+      "familj-och-slakt-latt-g1774-3",
+      "familj-och-slakt-g1774",
+      "familj-och-slakt-svar-g1774-5"
+     ]
+    },
+    {
+     "point": "1:school-play-long-ago",
+     "types": [
+      "G1-658"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.1.2"
+      ]
+     }
+    },
+    {
+     "point": "1:my-timeline",
+     "types": [
+      "G1-756"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.4.4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-1-so-naromradet-och-yrken",
+   "slug": "naromradet-och-yrken-so-ak-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Närområdet och yrken",
+   "metaTitle": "Närområdet och yrken – lektionsplanering SO åk 1",
+   "metaDescription": "SO åk 1: lektionsplanering om kartan, en upptäcktsfärd i närområdet, yrken nära skolan och hur vi är rädda om vår plats. 4 lektioner med arbetsblad.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "1:map-key",
+     "id": "1:map-key#naromradet-och-yrken",
+     "types": [
+      "G1-379"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.4.2",
+       "SO.1-3.4.3"
+      ]
+     },
+     "prefer": [
+      "kartor-och-vaderstreck-latt-g1379-7",
+      "kartor-och-vaderstreck-latt-g1379-8",
+      "kartor-och-vaderstreck-latt-g1379-9",
+      "kartor-och-vaderstreck-g1379",
+      "kartor-och-vaderstreck-g1379-2",
+      "kartor-och-vaderstreck-g1379-3",
+      "kartor-och-vaderstreck-svar-g1379-12",
+      "kartor-och-vaderstreck-svar-g1379-13",
+      "kartor-och-vaderstreck-svar-g1379-14"
+     ],
+     "avoid": [
+      "kartor-och-vaderstreck-latt-g1379-10",
+      "kartor-och-vaderstreck-latt-g1379-11",
+      "kartor-och-vaderstreck-g1379-4",
+      "kartor-och-vaderstreck-g1379-5",
+      "kartor-och-vaderstreck-g1379-6",
+      "kartor-och-vaderstreck-svar-g1379-15",
+      "kartor-och-vaderstreck-svar-g1379-16"
+     ]
+    },
+    {
+     "point": "1:explore-the-neighbourhood",
+     "types": [
+      "G1-778"
+     ],
+     "tool": null,
+     "days": 3,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.2.1",
+       "SO.1-3.4.1",
+       "SO.1-3.2.2"
+      ]
+     }
+    },
+    {
+     "point": "K:community-helpers",
+     "id": "K:community-helpers#yrken-i-naromradet",
+     "types": [
+      "G2-687"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.2.5"
+      ]
+     }
+    },
+    {
+     "point": "1:caring-for-places",
+     "types": [
+      "G2-695"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-2-so-demokrati-barnkonventionen",
+   "slug": "demokrati-och-barnkonventionen-so-ak-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Demokrati och barnkonventionen",
+   "metaTitle": "Demokrati och barnkonventionen – planering SO åk 2",
+   "metaDescription": "SO åk 2: lektionsplanering om klassråd, majoritet och minoritet, barnkonventionen och alla människors lika värde. 4 lektioner med lärarkommentar och arbetsblad.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "1:class-meeting",
+     "types": [
+      "G1-773"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.9"
+      ]
+     }
+    },
+    {
+     "point": "2:majority-decides-vote",
+     "types": [
+      "G2-747"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.9",
+       "SO.1-3.1.3"
+      ]
+     }
+    },
+    {
+     "point": "K:rights-of-every-child",
+     "id": "K:rights-of-every-child#barnkonventionen",
+     "types": [
+      "K-751"
+     ],
+     "core": {
+      "K-751": 3
+     },
+     "noEasy": [
+      "K-751"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.8"
+      ]
+     }
+    },
+    {
+     "point": "2:equal-worth",
+     "types": [
+      "G2-748"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.8",
+       "SO.1-3.1.3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-2-so-sverige-pa-kartan",
+   "slug": "sverige-pa-kartan-so-ak-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Sverige på kartan",
+   "metaTitle": "Sverige på kartan – lektionsplanering SO åk 2",
+   "metaDescription": "SO åk 2: lektionsplanering om väderstrecken, kartans tecken, Sverige och Norden på kartan och jordens världsdelar. 4 lektioner med arbetsblad.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "2:cardinal-directions",
+     "types": [
+      "G2-369",
+      "G2-371"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.4.2"
+      ]
+     }
+    },
+    {
+     "point": "1:map-key",
+     "id": "1:map-key#karttecken",
+     "types": [
+      "G1-379"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.4.2"
+      ]
+     },
+     "prefer": [
+      "kartor-och-vaderstreck-latt-g1379-10",
+      "kartor-och-vaderstreck-latt-g1379-11",
+      "kartor-och-vaderstreck-g1379-4",
+      "kartor-och-vaderstreck-g1379-5",
+      "kartor-och-vaderstreck-g1379-6",
+      "kartor-och-vaderstreck-svar-g1379-15",
+      "kartor-och-vaderstreck-svar-g1379-16"
+     ],
+     "avoid": [
+      "kartor-och-vaderstreck-latt-g1379-7",
+      "kartor-och-vaderstreck-latt-g1379-8",
+      "kartor-och-vaderstreck-latt-g1379-9",
+      "kartor-och-vaderstreck-g1379",
+      "kartor-och-vaderstreck-g1379-2",
+      "kartor-och-vaderstreck-g1379-3",
+      "kartor-och-vaderstreck-svar-g1379-12",
+      "kartor-och-vaderstreck-svar-g1379-13",
+      "kartor-och-vaderstreck-svar-g1379-14"
+     ]
+    },
+    {
+     "point": "2:sweden-nordic-map",
+     "types": [
+      "G2-749"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.3",
+       "SO.1-3.4.2"
+      ]
+     }
+    },
+    {
+     "point": "2:continents",
+     "types": [
+      "G2-370"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.4.2",
+       "SO.1-3.3.3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-2-so-religionernas-berattelser",
+   "slug": "religionernas-berattelser-och-hogtider-ak-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Religionernas berättelser och högtider",
+   "metaTitle": "Religionernas berättelser – lektionsplanering SO åk 2",
+   "metaDescription": "SO åk 2: lektionsplanering om berättelser ur Bibeln, islam och moskén, judendomen och synagogan och kyrkan förr i tiden. 4 lektioner med arbetsblad.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "2:bible-stories-order",
+     "types": [
+      "G2-750"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.7"
+      ]
+     }
+    },
+    {
+     "point": "2:religions-symbols-places",
+     "types": [
+      "G2-751"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.7"
+      ]
+     },
+     "prefer": [
+      "para-ihop-i-naturen-latt-g2751-6",
+      "para-ihop-i-naturen-latt-g2751-7",
+      "para-ihop-i-naturen-latt-g2751-8",
+      "para-ihop-i-naturen-g2751",
+      "para-ihop-i-naturen-g2751-2",
+      "para-ihop-i-naturen-g2751-3",
+      "para-ihop-i-naturen-svar-g2751-11",
+      "para-ihop-i-naturen-svar-g2751-12",
+      "para-ihop-i-naturen-svar-g2751-13"
+     ],
+     "avoid": [
+      "para-ihop-i-naturen-latt-g2751-9",
+      "para-ihop-i-naturen-latt-g2751-10",
+      "para-ihop-i-naturen-g2751-4",
+      "para-ihop-i-naturen-g2751-5",
+      "para-ihop-i-naturen-svar-g2751-14",
+      "para-ihop-i-naturen-svar-g2751-15"
+     ]
+    },
+    {
+     "point": "2:religions-symbols-places",
+     "id": "2:religions-symbols-places#judendomen",
+     "types": [
+      "G2-751"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.7"
+      ]
+     },
+     "prefer": [
+      "para-ihop-i-naturen-latt-g2751-9",
+      "para-ihop-i-naturen-latt-g2751-10",
+      "para-ihop-i-naturen-g2751-4",
+      "para-ihop-i-naturen-g2751-5",
+      "para-ihop-i-naturen-svar-g2751-14",
+      "para-ihop-i-naturen-svar-g2751-15"
+     ],
+     "avoid": [
+      "para-ihop-i-naturen-latt-g2751-6",
+      "para-ihop-i-naturen-latt-g2751-7",
+      "para-ihop-i-naturen-latt-g2751-8",
+      "para-ihop-i-naturen-g2751",
+      "para-ihop-i-naturen-g2751-2",
+      "para-ihop-i-naturen-g2751-3",
+      "para-ihop-i-naturen-svar-g2751-11",
+      "para-ihop-i-naturen-svar-g2751-12",
+      "para-ihop-i-naturen-svar-g2751-13"
+     ]
+    },
+    {
+     "point": "2:local-church-long-ago",
+     "types": [
+      "G2-752"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.2.3",
+       "SO.1-3.2.2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-2-so-hemortens-historia",
+   "slug": "hemortens-historia-so-ak-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Hemortens historia",
+   "metaTitle": "Hemortens historia – lektionsplanering SO åk 2",
+   "metaDescription": "SO åk 2: lektionsplanering om hur platser förändras, vad gamla föremål berättar, gamla bilder som källa och släkten. 4 lektioner med arbetsblad.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "2:places-change",
+     "types": [
+      "G2-618"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.2.2"
+      ]
+     }
+    },
+    {
+     "point": "3:inventions",
+     "id": "3:inventions#gamla-foremal",
+     "types": [
+      "G3-736"
+     ],
+     "core": {
+      "G3-736": 3
+     },
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.2.2",
+       "SO.1-3.4.1"
+      ]
+     }
+    },
+    {
+     "point": "2:old-photo-questions",
+     "types": [
+      "G2-625"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.4.1",
+       "SO.1-3.2.2"
+      ]
+     }
+    },
+    {
+     "point": "2:family-relationships",
+     "types": [
+      "G2-362"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.1.2",
+       "SO.1-3.4.4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-2-so-pengar-och-arbete",
+   "slug": "pengar-och-arbete-so-ak-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Pengar och arbete",
+   "metaTitle": "Pengar och arbete – lektionsplanering SO åk 2",
+   "metaDescription": "SO åk 2: lektionsplanering om pengar förr och nu, vad saker kostar, arbete och lön och att spara till något. 4 lektioner med lärarkommentar och arbetsblad.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "2:money-then-now",
+     "types": [
+      "G2-754"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.10"
+      ]
+     }
+    },
+    {
+     "point": "1:prices-market",
+     "types": [
+      "G1-670"
+     ],
+     "tool": "money-mat",
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.10"
+      ]
+     }
+    },
+    {
+     "point": "1:jobs-earning-money",
+     "types": [
+      "G1-667"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.2.5",
+       "SO.1-3.3.10"
+      ]
+     }
+    },
+    {
+     "point": "1:saving-goal",
+     "types": [
+      "G1-668"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-2-so-allemansratten-och-landskapet",
+   "slug": "allemansratten-och-landskapet-so-ak-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Allemansrätten och landskapet",
+   "metaTitle": "Allemansrätten och landskapet – planering SO åk 2",
+   "metaDescription": "SO åk 2: lektionsplanering om allemansrätten, natur- och kulturlandskap, spår av istiden och varifrån maten kommer. 4 lektioner med arbetsblad.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "K:right-of-public-access",
+     "id": "K:right-of-public-access#allemansratten",
+     "types": [
+      "K-746"
+     ],
+     "core": {
+      "K-746": 3
+     },
+     "noEasy": [
+      "K-746"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.1.4",
+       "SO.1-3.2.1"
+      ]
+     }
+    },
+    {
+     "point": "2:natural-cultural-landscape",
+     "types": [
+      "G2-753"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.2.1"
+      ]
+     }
+    },
+    {
+     "point": "2:ice-age-traces",
+     "types": [
+      "G2-755"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.2.1"
+      ]
+     }
+    },
+    {
+     "point": "2:where-it-comes-from",
+     "types": [
+      "G3-718"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.1",
+       "SO.1-3.3.2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-3-so-stenaldern",
+   "slug": "stenaldern-so-ak-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Stenåldern",
+   "metaTitle": "Stenåldern – lektionsplanering SO åk 3",
+   "metaDescription": "SO åk 3: lektionsplanering om de första människorna, hur Norden befolkades, från jägare till bönder och tidslinjen. 4 lektioner med arbetsblad.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "3:first-humans",
+     "types": [
+      "G3-230"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.4"
+      ]
+     }
+    },
+    {
+     "point": "3:ice-melts-first-people-north",
+     "types": [
+      "G3-231"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.5",
+       "SO.1-3.2.1"
+      ]
+     }
+    },
+    {
+     "point": "3:stone-age",
+     "types": [
+      "G3-734"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.4",
+       "SO.1-3.3.5"
+      ]
+     }
+    },
+    {
+     "point": "3:timeline-thousands-of-years",
+     "types": [
+      "G3-232"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.4.4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-3-so-bronsalder-jarnalder-vikingar",
+   "slug": "bronsaldern-jarnaldern-och-vikingarna-ak-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Bronsåldern, järnåldern och vikingarna",
+   "metaTitle": "Bronsåldern, järnåldern och vikingarna – SO åk 3",
+   "metaDescription": "SO åk 3: lektionsplanering om hällristningar, runor, vikingar, nordiska och grekiska gudar och samiska berättelser. 5 lektioner med arbetsblad.",
+   "weeks": 7,
+   "lessons": [
+    {
+     "point": "3:bronze-age-rock-carvings",
+     "types": [
+      "G3-233"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.5"
+      ]
+     }
+    },
+    {
+     "point": "3:runes-younger-futhark",
+     "types": [
+      "G3-234"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.5"
+      ]
+     }
+    },
+    {
+     "point": "3:vikings-journeys-and-myths",
+     "types": [
+      "G3-235"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.5",
+       "SO.1-3.4.1"
+      ]
+     }
+    },
+    {
+     "point": "3:norse-and-greek-gods",
+     "types": [
+      "G3-236"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.6"
+      ]
+     }
+    },
+    {
+     "point": "3:sami-stories-and-beliefs",
+     "types": [
+      "G3-237"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.6",
+       "SO.1-3.1.3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-3-so-trygghet-i-samhallet",
+   "slug": "trygghet-i-samhallet-so-ak-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Trygghet i samhället",
+   "metaTitle": "Trygghet i samhället – lektionsplanering SO åk 3",
+   "metaDescription": "SO åk 3: lektionsplanering om samhällets viktiga funktioner, att ringa 112, utrymning vid brand, trygghet på nätet och källkritik. 5 lektioner med arbetsblad.",
+   "weeks": 7,
+   "lessons": [
+    {
+     "point": "3:who-helps-in-society",
+     "types": [
+      "G3-238"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.2.4"
+      ]
+     }
+    },
+    {
+     "point": "2:emergency-call",
+     "types": [
+      "G2-686"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.2.4"
+      ]
+     }
+    },
+    {
+     "point": "3:fire-escape-plan",
+     "types": [
+      "G3-607"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.2.4"
+      ]
+     }
+    },
+    {
+     "point": "3:media-safety",
+     "types": [
+      "G3-882"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.1.4"
+      ]
+     }
+    },
+    {
+     "point": "3:check-sources",
+     "types": [
+      "G3-468"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.4.1",
+       "SO.1-3.1.4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-3-so-varlden-och-flytten",
+   "slug": "varlden-och-manniskor-som-flyttar-so-ak-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Världen och människor som flyttar",
+   "metaTitle": "Världen och människor som flyttar – SO åk 3",
+   "metaDescription": "SO åk 3: lektionsplanering om världsdelar och världshav, varför människor flyttar, var i Sverige vi bor och nyheter för barn. 4 lektioner med arbetsblad.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "3:continents-oceans",
+     "types": [
+      "G3-396"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.3"
+      ]
+     }
+    },
+    {
+     "point": "3:why-people-move",
+     "types": [
+      "G3-239"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.1.1",
+       "SO.1-3.3.3"
+      ]
+     }
+    },
+    {
+     "point": "3:where-people-live-sweden",
+     "types": [
+      "G3-240"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.2"
+      ]
+     }
+    },
+    {
+     "point": "3:news-five-questions",
+     "types": [
+      "G3-241"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.11",
+       "SO.1-3.4.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-3-so-hallbar-framtid",
+   "slug": "hallbar-framtid-so-ak-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Hållbar framtid",
+   "metaTitle": "Hållbar framtid – lektionsplanering SO åk 3",
+   "metaDescription": "SO åk 3: lektionsplanering om energi i skolan, matsvinn, att cykla säkert och en miljöplan för klassen. 4 lektioner med lärarkommentar och arbetsblad.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "3:energy-sources",
+     "types": [
+      "G3-725"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.1"
+      ]
+     }
+    },
+    {
+     "point": "3:weigh-food-waste",
+     "types": [
+      "G3-227"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.1"
+      ]
+     }
+    },
+    {
+     "point": "3:safe-bicycle",
+     "types": [
+      "G3-731"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.1.5",
+       "SO.1-3.3.1"
+      ]
+     }
+    },
+    {
+     "point": "3:class-environment-plan",
+     "types": [
+      "G3-228"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SO.1-3.3.1",
+       "SO.1-3.3.9"
+      ]
+     }
+    }
+   ]
   }
  ],
  "plans": [
@@ -4286,6 +7028,131 @@
     "sv-3-ma-algebra",
     "sv-3-ma-geometri",
     "sv-3-ma-samband-slump-statistik"
+   ]
+  },
+  {
+   "id": "plan-k-science",
+   "slug": "planering-no-och-teknik-forskoleklass",
+   "grade": "K",
+   "subject": "science",
+   "title": "NO och teknik förskoleklass: planering för {weeks} veckor",
+   "metaTitle": "Planering NO och teknik förskoleklass – {weeks} veckor",
+   "metaDescription": "{units} arbetsområden i NO och teknik för förskoleklass i den ordning ni arbetar med dem, cirka {weeks} veckor, med veckorna och lektionerna för varje arbetsområde.",
+   "units": [
+    "sv-f-no-naturen-runt-oss",
+    "sv-f-no-kroppen-och-vintern",
+    "sv-f-no-teknik-och-var"
+   ]
+  },
+  {
+   "id": "plan-1-science",
+   "slug": "planering-no-och-teknik-ak-1",
+   "grade": "1",
+   "subject": "science",
+   "title": "NO och teknik åk 1: planering för {weeks} veckor",
+   "metaTitle": "Planering NO och teknik åk 1 – {weeks} veckor",
+   "metaDescription": "{units} arbetsområden i NO och teknik för åk 1 i den ordning ni arbetar med dem, cirka {weeks} veckor, med veckorna och lektionerna för varje arbetsområde.",
+   "units": [
+    "sv-1-no-hosten-i-naturen",
+    "sv-1-no-kroppen-och-sinnena",
+    "sv-1-no-is-sno-och-vatten",
+    "sv-1-no-teknik-i-vardagen",
+    "sv-1-no-varen-i-naturen"
+   ]
+  },
+  {
+   "id": "plan-2-science",
+   "slug": "planering-no-och-teknik-ak-2",
+   "grade": "2",
+   "subject": "science",
+   "title": "NO och teknik åk 2: planering för {weeks} veckor",
+   "metaTitle": "Planering NO och teknik åk 2 – {weeks} veckor",
+   "metaDescription": "{units} arbetsområden i NO och teknik för åk 2 i den ordning ni arbetar med dem, cirka {weeks} veckor, med veckorna och lektionerna för varje arbetsområde.",
+   "units": [
+    "sv-2-no-skogen",
+    "sv-2-no-vatten-och-luft",
+    "sv-2-no-ljus-och-ljud",
+    "sv-2-no-magneter-och-mekanismer",
+    "sv-2-no-smadjur-och-blommor"
+   ]
+  },
+  {
+   "id": "plan-3-science",
+   "slug": "planering-no-och-teknik-ak-3",
+   "grade": "3",
+   "subject": "science",
+   "title": "NO och teknik åk 3: planering för {weeks} veckor",
+   "metaTitle": "Planering NO och teknik åk 3 – {weeks} veckor",
+   "metaDescription": "{units} arbetsområden i NO och teknik för åk 3 i den ordning ni arbetar med dem, cirka {weeks} veckor, med veckorna och lektionerna för varje arbetsområde.",
+   "units": [
+    "sv-3-no-kroppens-organ",
+    "sv-3-no-kraft-och-rorelse",
+    "sv-3-no-rymden",
+    "sv-3-no-programmering-och-teknik",
+    "sv-3-no-sjon-och-havet"
+   ]
+  },
+  {
+   "id": "plan-k-social",
+   "slug": "planering-so-forskoleklass",
+   "grade": "K",
+   "subject": "social",
+   "title": "SO förskoleklass: planering för {weeks} veckor",
+   "metaTitle": "Planering SO förskoleklass – {weeks} veckor",
+   "metaDescription": "{units} arbetsområden i SO för förskoleklass i den ordning ni arbetar med dem, cirka {weeks} veckor, med veckorna och lektionerna för varje arbetsområde.",
+   "units": [
+    "sv-f-so-jag-du-och-vi",
+    "sv-f-so-rattigheter-och-familj",
+    "sv-f-so-var-hemort"
+   ]
+  },
+  {
+   "id": "plan-1-social",
+   "slug": "planering-so-ak-1",
+   "grade": "1",
+   "subject": "social",
+   "title": "SO åk 1: planering för {weeks} veckor",
+   "metaTitle": "Planering SO åk 1 – {weeks} veckor",
+   "metaDescription": "{units} arbetsområden i SO för åk 1 i den ordning ni arbetar med dem, cirka {weeks} veckor, med veckorna och lektionerna för varje arbetsområde.",
+   "units": [
+    "sv-1-so-vi-i-klassen",
+    "sv-1-so-hogtider-och-traditioner",
+    "sv-1-so-trafiken-och-skolvagen",
+    "sv-1-so-familj-forr-och-nu",
+    "sv-1-so-naromradet-och-yrken"
+   ]
+  },
+  {
+   "id": "plan-2-social",
+   "slug": "planering-so-ak-2",
+   "grade": "2",
+   "subject": "social",
+   "title": "SO åk 2: planering för {weeks} veckor",
+   "metaTitle": "Planering SO åk 2 – {weeks} veckor",
+   "metaDescription": "{units} arbetsområden i SO för åk 2 i den ordning ni arbetar med dem, cirka {weeks} veckor, med veckorna och lektionerna för varje arbetsområde.",
+   "units": [
+    "sv-2-so-demokrati-barnkonventionen",
+    "sv-2-so-sverige-pa-kartan",
+    "sv-2-so-religionernas-berattelser",
+    "sv-2-so-hemortens-historia",
+    "sv-2-so-pengar-och-arbete",
+    "sv-2-so-allemansratten-och-landskapet"
+   ]
+  },
+  {
+   "id": "plan-3-social",
+   "slug": "planering-so-ak-3",
+   "grade": "3",
+   "subject": "social",
+   "title": "SO åk 3: planering för {weeks} veckor",
+   "metaTitle": "Planering SO åk 3 – {weeks} veckor",
+   "metaDescription": "{units} arbetsområden i SO för åk 3 i den ordning ni arbetar med dem, cirka {weeks} veckor, med veckorna och lektionerna för varje arbetsområde.",
+   "units": [
+    "sv-3-so-stenaldern",
+    "sv-3-so-bronsalder-jarnalder-vikingar",
+    "sv-3-so-trygghet-i-samhallet",
+    "sv-3-so-varlden-och-flytten",
+    "sv-3-so-hallbar-framtid"
    ]
   }
  ]

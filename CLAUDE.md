@@ -57,6 +57,7 @@ Operator ruling, verbatim: *"Lesson plans should be built. Progress tracking sho
 
 - **Lesson plans are rebuilt** inside curriculum units. The "STOP and ask" instruction of the 2026-05-17 amendment below does not apply to this programme. The bar from 2026-10-28 holds: a plan is assembled from the real content it links to; no generic filler.
 - **Progress tracking is built**: optional, a paid account creates a session link, children's results on interactive sheets go to a teacher dashboard. This supersedes "NO progress tracking" / "no session tracking" in §3.4, §4.4, §11 and the historical games text. Still in force: no student accounts, and no score, streak, timer or ranking on the child's screen.
+- **One session = one whole language (operator 2026-12-21, standing):** the goal of every session is to complete the whole transformation for ONE language (sv → fr → no → nl → fi → da → it → es-MX → pt-BR) before the session ends. **The 300 readers per language are a core part of it, started first, never forgotten.** Quality and completeness always come before cost: unit figures are estimates, never a reason to stop, cut or postpone. Rule #1 still forbids waste (no agent fan-outs, at most 2 agents at a time). PLAN.md §0 rules 6 + 10.
 - **Master plan + trigger:** `docs/daily-teaching-system/PLAN.md`; "implement Part N" starts a part. PLANNED ONLY as of 2026-11-11; the remaining activities are built last.
 
 ---

@@ -2934,4 +2934,5 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Live: 4,119 checks pass; 41 of 41 worksheet pages link to their NO/SO unit; 118 Swedish unit/plan pages in the sitemap; server teacher files = PC (866).
 - New gaps until (e2), listed in `coverage-known.sv.json`: 37 unit checks, 24 checks of the year, 4 sub weeks.
 - Trap: a new plan subject makes the assessments gate ask for its year-check texts (`ui.<l>.json` yearMeta_*, yearLeadEntry_*) at once.
-- Next: SWEDISH (e2) NO/SO checks, sub days, checklist pages, ≤ 40 units.
+- Next session: the WHOLE rest of Swedish: readers 60 → 300 beside HANDOFF items (e2) to (m).
+- **Operator rules from this evening (standing):** one session = one WHOLE language, quality and completeness before cost, figures are estimates only; the 300 readers are a core part, started first and named in every goal (PLAN §0 rules 6, 7, 9, 10). STATUS.md now shows the readers first and says per language what is open.

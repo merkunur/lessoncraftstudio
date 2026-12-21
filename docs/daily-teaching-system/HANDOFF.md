@@ -6,9 +6,11 @@
    measurement wins over any prose.
 2. **Read PLAN.md §0 first** (cost discipline, the per-language recipe and budgets), then §13 and only the Part section of
    what you build (offset/limit). Never read `LOG.md` beyond its last entry; never read the old memory archive.
-3. **One step per session** (PLAN §0.3; operator confirmed 2026-12-21: substantial steps, small ones combined). End it deployed, verified live, `node scripts/daily/session-cost.js` run, one LOG
-   line (≤ 10 lines, units against budget), this section replaced. The long build (DEFECT-QUEUE batch + one maker release,
-   `build-bundles.js` ~2 h) runs once, after nl is complete — never per language.
+3. **ONE SESSION = ONE WHOLE LANGUAGE; quality and completeness before cost** (operator 2026-12-21, standing; PLAN §0 rules
+   6 + 10). The items below are milestones: finish one (reviewed, deployed, verified live, one LOG entry ≤ 10 lines with its
+   units, this section current), then go straight on to the next. Stop only when every STATUS row of the language is ✅.
+   Unit figures are estimates, never limits. The long build (one maker release, `build-bundles.js` ~2 h) runs once, after
+   nl is complete; the language's own worksheet-page defects are its last milestone.
 4. **Reuse prepared work:** `C:\Users\rkgen\lcs-stage-d\stage-f\` (briefs, designs, dumps per language),
    `scripts/readers/scope.<loc>.js`, `frontend/content/curricula/<loc>*`, `docs/daily-teaching-system/year/`.
 5. **State (2026-12-21, evening).** The bar is PLAN §0 rule 9b + 9c: zero coverage gaps + readers 300 + every STATUS row +
@@ -25,8 +27,8 @@
    to a live unit"; German G6 chain = `lcs-stage-d\stage-f\vorschule-de\g6\` (place-add, kita-defs, notes apply,
    cites-from-list, assemble, apply-pacing-to-defs, units gates, `build-checks --unit=` for each T3 fail, `--screen` +
    upload-check-screens, build-guide `--unit=` / build-pack `--pack=` for changed ones + upload-teacher-files).
-   **Cost:** German ran ≈ 920 units against ≈ 500-650 for a whole language. Swedish must stay inside: adapt, never build
-   what exists, one builder per subject. NOSO-2 finish cost 18 units against 65; NOSO-3 cost 33 against 60.
+   **Cost (to know, not to stop):** German ≈ 920 units in all; NOSO-2 finish 18, NOSO-3 33, NO/SO units 17. Adapt, never build
+   what exists.
    **Readers publish recipe (any language):** generate `wave-rdr-<l>` → screen gate (a protocol-timeout crash = a busy
    machine, rerun) → scp to `/var/www/lcs-media/_staging/rdr/` → publish-wave dry run → delete the ZIPs named in the
    batch's `_collisions.txt` (already-live books) → `--noindex --confirm` → `bash scripts/units/year/after-publish.sh rdr
@@ -38,7 +40,13 @@
    check changes). Open for the owner: the live walk with his own account (PART-9 §9 step 5). Numbers-only.
    **SEO of every new page (standing rule):** hubs indexable with unique titles; single books noindex under their hubs;
    new unit descriptions final at first publish; `scripts/daily/gate-visible.js` per product × language.
-   **SWEDISH items, in this order (NEXT = e2; a, b, c, d, e are done):**
+   **SWEDISH items, in this order (TWO LANES IN THE SAME SESSION: lane R = the readers, from the first hour; lane U = e2, then f to m; a to e are done):**
+   - (R) **READERS 60 → 300 — STARTS FIRST, runs beside everything below until 300 are live** (operator 2026-12-21: the readers
+     are a core part, never forgotten). Four batches of 60: one writer + one native reviewer each, decodability gate
+     `scripts/readers/gate.sv.js`, my own read of a sample, publish by the recipe above, hubs + homepage room. Same stories
+     and pictures as the German set rewritten natively in the Swedish scope: `stage-f\readers-de\PLAN-300.md`,
+     `scripts/readers/books.de.js` → `books.sv.js`, `scope.sv.js`, `lexicon.sv.json`; brief `stage-f\readers-sv\BRIEF-RDR-SV.md`,
+     `readers-de\BRIEF-60.md`. German police/fire/school pictures get Swedish ones where the story shows the country.
    - (a) DONE 2026-12-13 (`d7a0d736e`, live): vikarielektioner svenska åk 3, 32 lessons, 14 units against a 25 budget.
      Reusable for any language: `byPack` (one lesson's own script text) and `scripts/sub-plans/skip-pages-lessons.json`
      (pages one year's lessons skip while their defect waits in DEFECT-QUEUE).
@@ -62,8 +70,7 @@
      `assemble.js --loc=sv`), notes `scripts/units/notes/sv-{no,so}-{k,1,2,3}.js`, taught lines
      `scripts/units/year/crosswalk-noso.sv.js` (idempotent; then `build-sv.js`). Author sheets with the text every page
      prints: `lcs-stage-d\stage-f\noso-sv\units\SHEET-{no,so}.md` (use them for the check items and the sub-day scripts).
-   - (e2) **NEXT — NO/SO unit checks, checks of the year, sub days, checklist pages. Budget ≤ 40 units** (one writer ≈ 15,
-     one reviewer ≈ 8, main ≈ 17). `coverage-known.sv.json` lists the exact gaps; at the end only
+   - (e2) **NEXT — NO/SO unit checks, checks of the year, sub days, checklist pages** (≈ 40 units). `coverage-known.sv.json` lists the exact gaps; at the end only
      `placement:multiplication-facts` and `weeks:plan-k-literacy` may stand there.
      1. 37 unit checks: `scripts/assessments/lists/sv.json` (part directions per type) → `assemble.js` → `build-checks.js
         --loc=sv` (+ `--screen`, `build-teacher-pages.js`) → `upload-check-screens.sh sv` + `upload-teacher-files.sh sv`. A unit
@@ -75,9 +82,26 @@
      4. Checklist pages lgr22-no, -so, -teknik (`curriculum-pages/lists/build-sv-defs.js` → `assemble.js` → gates).
      5. When live, name NO and SO in the hub texts that still say "matematik och svenska": `sub-plans/ui.sv.json` hubMetaTitle,
         hubMetaDescription, hubWeeksLead (+ hubWeeksSubject_science/_social); `assessments/ui.sv.json` hubMetaDescription.
-   - (f) **Part 11.8 Swedish** native audit of the product-page strings (German precedent `5db08306f`).
-   - (g) Swedish readers 60 → 300; förskoleklass svenska 17/28 weeks; placement multiplication facts (the G1 ruling);
-     sub-plans hubLead (as G3); Swedish defect items go in the six-language batch after nl.
+   - **What is missing (measured 2026-12-21; the bar is ≥ 80 % of the English lessons in every band and subject group):**
+     preschool themes 0 of 204 lessons (bar 164) · förskoleklass svenska 35 of 96 (77), matematik 34 of 64 (52), world 24 of
+     100 (80), thinking 0 of 6 (5) · åk 1-3 svenska 176 of 282 (226), world 134 of 375 (300), thinking 0 of 14 (12) · 20 open
+     Lgr22 lines (förskoleklass 6, matematik 4+1, svenska 1, idrott 8) · readers 60 of 300. Every new unit gets notes,
+     guide, check with screen form, sub days and its place in a year plan, like (e) and (e2).
+   - (f) **Förskoleklass and åk 1-3 thinking, and the open Lgr22 lines** (matematik, svenska, förskoleklass; most need a
+     crosswalk row or one lesson: German precedent G6a, LOG 2026-12-21).
+   - (g) **Förskoleklass to the bar:** svenska (its plan holds 17 of 28 weeks), matematik, world. Precedent: German Vorschule,
+     `stage-f\vorschule-de\`.
+   - (h) **Åk 1-3 svenska to the bar**, every week of the plans filled.
+   - (i) **Åk 1-3 world to the bar:** more NO/SO/teknik and **idrott och hälsa** (its 8 open lines, health lessons from the
+     English and German health units made Swedish). A lesson only where Lgr22 owns the content; what Sweden does not teach
+     is ruled out in `curriculum-rulings/sv.json`, never filled with padding.
+   - (j) **Förskola 3-5 (preschool themes, Lpfö 18):** register the framework, theme weeks with four daily blocks and
+     observation checklists. Precedent: German Kita/Vorschule themes (36 units), English theme units (30).
+   - (k) = lane R above.
+   - (l) **Part 11.8** native audit of the Swedish product-page strings (precedent `5db08306f`); placement multiplication
+     facts (the G1 ruling); sub-plans hubLead (as G3); looks rebuilt; every product visible (`gate-visible.js`).
+   - (m) **Swedish page defects** of DEFECT-QUEUE.md in one republish batch (first: G2-749, the map without Gotland and Öland,
+     handed out in `sv-2-so-sverige-pa-kartan`), TRAPS "Republish" chain. Then STATUS all ✅ → write the prompt for FRENCH.
 6. **Level Set publish recipe:** config `tools/level-set/<name>.config.js` + `check-zips-<prefix>.js` →
    `node tools/level-set/build-waves.js <config>` → `node cli.js generate --wave waves/wave-<prefix>-<loc>.json` →
    `node tools/level-set/drop-same-pages.js <prefix>` → `node tools/level-set/check-zips-<prefix>.js` →
@@ -101,14 +125,16 @@
 ## The prompt for the next session (operator 2026-12-21: written at the end of EVERY session, and given to him in the last message)
 
 ```
-/goal Complete the next step of the "indispensable daily teaching system": SWEDISH item (e2) — the CHECKS and SUB DAYS for NO and SO, förskoleklass to åk 3 (37 unit checks with their screen forms, 24 checks of the year, NO and SO lessons for the substitute teacher, the Lgr22 checklist pages for NO, SO and teknik), live, verified and logged. The goal is met when this ONE step is finished and the prompt for the next session is written; the whole transformation is not this session's goal.
+/goal Complete the WHOLE "indispensable daily teaching system" transformation for SWEDISH before this session ends: every STATUS.md row of Swedish is done, live and verified, INCLUDING THE 300 READERS (60 today), and the prompt for the next language (French) is written. Quality and completeness always come before cost. One finished step is not the goal; the finished language is.
 
-1. Start: run `node scripts/daily/status.js`. Read docs/daily-teaching-system/STATUS.md (Swedish), PLAN.md §0, HANDOFF.md START HERE and the last LOG.md entry, nothing more. Where they disagree, the measurement wins. Do not re-plan and do not redo what exists.
-2. Do the step as HANDOFF item (e2) describes it. Everything it needs exists: the 37 units, their notes, their worksheets and the sheets with every printed text. No new worksheet batch and no new drawings. Reuse the German Sachunterricht recipes for checks and sub days and the Swedish mathematics/svenska ones. One review (Swedish teacher + pedagogy) over all checks and sub-day scripts together, one round of fixes, one build. At the end the Swedish coverage list holds only its two old rulings, and the hub pages for checks and sub lessons name NO and SO.
-3. Budget: at most 40 units for the step. State the cost in one line before any large job. At most 2 opus agents at a time, each with its own files and a PRIMER; no fan-outs. Measure with `node scripts/daily/session-cost.js` halfway and at the end. If the step is heading over budget, stop, take the cheaper way and tell me.
-4. Quality never drops: native-speaker check and pedagogical check before publishing, one right answer, no answer tells, the picture shows what the word says, every gate run, sample pages read by you.
-5. All rules of CLAUDE.md, MEMORY.md and PLAN §0 apply. Decide technical things yourself and report in plain words. Ask me first only for what the rules reserve for me (unlocking protected files, removing live content, sign-in or e-mail code).
-6. End of session, always: everything deployed and checked live; LOG.md (max 10 lines, units against budget), HANDOFF START HERE, STATUS.md, DEFECT-QUEUE.md and the memory notes updated; everything committed and pushed; your own leftovers deleted. Then write me the prompt for the next session in the same form as this one, with its step and its budget, and tell me plainly what is done and what is left.
+1. Start: run `node scripts/daily/status.js`. Read docs/daily-teaching-system/STATUS.md (Swedish), PLAN.md §0, HANDOFF.md START HERE and the last LOG.md entry. Where they disagree, the measurement wins. Do not re-plan and do not redo what exists.
+2. Work in two lanes from the first hour. Lane 1, THE READERS: from 60 to 300 books, in batches, beside everything else until all 300 are live on their hubs and the homepage. They are a core part of the transformation, never an extra. Lane 2, all other open Swedish items of HANDOFF START HERE in their order, (e2) to (m): the NO/SO checks, sub days and checklist pages; thinking and the open Lgr22 lines; förskoleklass to the bar; svenska åk 1-3 to the bar; NO, SO, teknik and idrott och hälsa to the bar; the preschool themes for förskola; the native audit of the product pages; the Swedish page defects. Each item is a milestone: reviewed, deployed, checked live, logged, HANDOFF current. Then go straight on to the next without stopping.
+3. The goal is met only when: 300 Swedish readers are live, and every other Swedish STATUS row is ✅ (units, breadth like English, every curriculum line taught or ruled out with a reason, all checks, sub plans, checklist pages, year coverage 0 gaps, product pages), everything is visible on the Swedish homepage, hubs, menu and related pages, and no known mistake is left on a live Swedish page (only what needs the maker release waits for the long build after Dutch).
+4. Quality first: native-speaker check and pedagogical check before every publish, one right answer, no answer tells, the picture shows what the word says, every gate run, sample pages read by you. Never cut, thin or postpone anything because of cost. No padding either: every lesson teaches something the Swedish curriculum asks for.
+5. Cost: no limit that stops the work. Avoid waste that adds no quality: reuse before building new, at most 2 opus agents at a time, each with its own files and a PRIMER, no fan-outs. Measure with `node scripts/daily/session-cost.js` at each milestone and write it in the log.
+6. All rules of CLAUDE.md, MEMORY.md and PLAN §0 apply. Decide technical things yourself and report in plain words. Ask me first only for what the rules reserve for me (unlocking protected files, removing live content, sign-in or e-mail code); go on with the other items while you wait.
+7. If the session is interrupted, continue with the same language from HANDOFF START HERE; never start another language before Swedish is complete.
+8. At the end: LOG.md, HANDOFF START HERE, STATUS.md, DEFECT-QUEUE.md and the memory notes updated; everything committed, pushed, deployed and checked live; your own leftovers deleted. Then write me the prompt for the next session in the same form as this one, for the whole of FRENCH (its 300 readers named first), and tell me plainly what is done and what is left.
 ```
 
 ## Not without the owner

@@ -70,15 +70,24 @@ Unit = the price of 1 M uncached input tokens (cache read ×0.1, cache write ×1
    300 lines (offset/limit, never re-read a chunk); images only for the sheets under review. **Jobs over 5 minutes (wave
    generation, gate suites, uploads, deploys) are never waited on inside an agent** — it hands back; the main session runs
    them in the background.
-6. **One session per step.** A step (table 0.3) ends deployed, verified live and logged; the next step starts in a fresh
-   session with the resume prompt. The main session reads only STATUS.md, HANDOFF START HERE, this §0, §13 and the Part
+6. **ONE SESSION = ONE WHOLE LANGUAGE (operator 2026-12-21, standing; replaces "one session per step").** *"The goal should
+   be to complete the whole transformation for one language before ending the session and the quality and completeness
+   should always be prioritized over the cost."* The session's /goal is the language complete (rule 9b + 9c), not a step of
+   it. The steps of table 0.3 are milestones inside the session: each one ends reviewed, deployed, verified live and
+   logged, with HANDOFF START HERE current (so a compaction or a usage pause loses nothing), and the session goes straight
+   on to the next. It ends only when every STATUS row of the language is ✅. An interrupted session is resumed on the SAME
+   language. The main session reads only STATUS.md, HANDOFF START HERE, this §0, §13 and the Part
    section it builds (with offset/limit); waits with Monitor/background notifications (no sleep loops, no peeks while an
    agent runs); reads images only for the final personal read (360/768/1024 of a sample).
-7. **No fix rounds on live pages.** Only FALSE content is fixed the same day; everything else goes to `DEFECT-QUEUE.md`,
-   one batch per language at its end.
+7. **No fix rounds on live pages.** Only FALSE content is fixed the same day; everything else goes to `DEFECT-QUEUE.md`.
+   The language's worksheet-page defects are republished in ONE batch as the last milestone of its own session (2026-12-21:
+   a language with known page mistakes is not complete). Only what needs the maker release waits for the long build after nl.
 8. **Checks, checks of the year, placement and sub plans: one agent per language** after its units, reusing the en and
    sibling check hooks for shared types (per-language hooks only for that language's new types) + one reviewer.
-9. **Readers: 300 per language is the bar (§13; operator 2026-12-13: "There are supposed to be more than 300 books for
+9. **THE READERS ARE A CORE PART OF THE TRANSFORMATION, NEVER AN EXTRA (operator 2026-12-21: "sometimes you forget about
+   the readers as if it is not a part of the transformation").** They start FIRST in every language and run as their own
+   lane beside the units: one of the two agents writes readers from the first milestone until 300 are live. Every goal,
+   prompt, report and "what is left" list names them. **300 per language is the bar (§13; operator 2026-12-13: "There are supposed to be more than 300 books for
    each language according to the original plan").** The earlier line here ("60 is the bar, 150/300 later") contradicted
    the operator's ruling of 2026-11-12 (line "as comprehensive as possible" below) and is struck. A language is not
    complete below 300 books, in both series (about 40 % first reading, 60 % theme readers). Built in batches of 60: one
@@ -93,7 +102,7 @@ Unit = the price of 1 M uncached input tokens (cache read ×0.1, cache write ×1
    "Breadth like English" and "Curriculum lines". `coverage.js` "0 gaps" alone never means complete again.
 9b. **A language is complete only at the full §13 bar, measured:** `coverage.js --loc=<l>` with **zero** gaps (a frozen
    `coverage-known.<l>.json` list is open work, not a ruling, and must be emptied), readers ≥ 300, every STATUS row ✅,
-   its science/health/social built; its defect items queued for the batch after nl (DEFECT-QUEUE.md). STATUS.md measures the rest.
+   its science/health/social built; its worksheet-page defects republished (rule 7; only maker items wait for the long build after nl). STATUS.md measures the rest.
    **And visible (operator 2026-12-13: "As soon as a language is 100 procent complete everything should be reflected on the
    homepage and related hubs and pages of the corresponding language. You cannot build something and keep it hidden. Do it
    in a professional way and your design should always be top quality."):** every product live in the language (units
@@ -103,14 +112,16 @@ Unit = the price of 1 M uncached input tokens (cache read ×0.1, cache write ×1
    at 360/768/1024/1366 beside the existing homepage rooms. A gate fails a deploy when a product is live in a language
    but its homepage room or hub link is missing (`scripts/readers/gate-homepage-room.js` is the first; it grows to every
    product).
-10. **Measure every step.** `node scripts/daily/session-cost.js` at the end of each step; its units go into the LOG line
-    next to the budget. Over budget → one line saying why before going on.
+10. **Quality and completeness before cost (operator 2026-12-21).** The figures of table 0.3 are ESTIMATES, never limits: no
+    milestone is cut, thinned, postponed or ended because of its cost. Measure each with
+    `node scripts/daily/session-cost.js` and write the units in the LOG line, to know, not to stop. What stays is waste
+    avoidance that costs no quality: rules 1-5 and 8, at most 2 agents at a time, no fan-outs.
 11. **Documents stay small.** LOG entry ≤ 10 lines; HANDOFF START HERE ≤ 60 lines, replaced never stacked; no progress log
     in memory; CLAUDE.md ≤ 80 KB (programme detail goes to `docs/claude-md/`).
 
-### 0.3 The per-language recipe and its budgets
+### 0.3 The per-language recipe and its estimated cost (estimates, never limits: rule 10)
 
-| Step | Agents | Budget (units) |
+| Milestone | Agents | Estimate (units) |
 |---|---|---|
 | 1. Adapt each missing subject's year (literacy; science/health/social; math + thinking where missing) to the country; each lesson → existing / sibling-made / NEEDS type (`scripts/units/year/dump-adapt.js`, `type-work-list.js`; briefs `year/ADAPT-BRIEF.*.math.md`) | 1 teacher per subject | 30 per subject |
 | 2. Build: sibling types made in this language + the NEEDS types, family gate, one Level Set per subject | 1 builder + 1 reviewer per subject | 150 per subject |
@@ -118,15 +129,15 @@ Unit = the price of 1 M uncached input tokens (cache read ×0.1, cache write ×1
 | 4. Units, notes, guides: `draft-defs.js --repeat --write` → 2 note writers (`author-sheet.js`) → 1 reviewer (`dump-units-review.js`) → fix → `notes/apply.js`, `assemble.js`, `gates.js`, `build-guide.js`, `build-year-plan.js` | 4 | 40 per subject |
 | 5. Unit checks, checks of the year, placement, sub plans | 1 + 1 reviewer | 60 |
 | 6. Checklist pages, 11.8 native audit, teaching section + looks | 2-3 | 50 |
-| 6b. Readers to 300 (scope + lexicon if new, then batches of 60: 1 writer + 1 reviewer each) | 2 per batch | 40 per batch of 60 (≈ 200 per language from zero, 160 from 60) |
-| 7. That language's DEFECT-QUEUE items, deploy, verify live, LOG line | 1 | 30 |
+| **0 (starts first, runs beside 1-7). READERS to 300** (scope + lexicon if new, then batches of 60: 1 writer + 1 reviewer each) | 2 per batch | 40 per batch of 60 (≈ 200 per language from zero, 160 from 60) |
+| 7. That language's DEFECT-QUEUE pages, deploy, verify live, LOG line | 1 | 30 |
 
 **≈ 500-650 units per language, against ≈ 1,500 for German or Swedish.** Two deploys per language (after step 4, after
 step 7), the local deploy gates once before each. **The long build is NOT per language:** the defect batch of
 DEFECT-QUEUE.md with its one **maker release** (a full `scripts/makers/build-bundles.js`, ~2 h 10 min, + its gates and
 `release-pack.js`) runs ONCE when the first six languages (en, de, sv, fr, no, nl) are complete, and once more after the
 last five (operator 2026-12-07, confirmed 2026-12-13: "we had decided to do it less often and scheduled it after the
-Dutch completion"). A language's defect items wait for that batch; FALSE content is fixed the same day.
+Dutch completion"). Only defects that need the maker release wait for it; a language's page defects are done in its own session (rule 7).
 
 ### 0.4 Order and what is left
 
@@ -143,12 +154,7 @@ readers to 300), then **German** (the 2 placement checks, readers to 300), then 
 svenska to 28 weeks, placement, readers to 300), then fr → no → nl, **then the defect batch + maker release of the six**, then fi → da → it → es-MX → pt-BR, each to the full bar
 (rule 9b) and live before the next. The tracking system (Part 9) is part of English's 100 % (operator 2026-12-13): switched on (numbers-only, as the legal decision allows), every content kind reporting, checks on screen. Then Part 10, Part 13.
 
-**Swedish, re-planned under these rules:** (a) vikarielektioner svenska åk 3 (brief ready); (b) NOSO-2: one review, then
-publish every complete type (Level Set yfu) without waiting for the drawing types; (c) draw only the 7 named slots
-(G2-746, G2-750, G2-751, G2-752, G2-754, G2-755, G3-712) — the 78 + 142 drawing inventory in `noso-sv/PICTURES.md` is
-dropped; a row gets a drawing only when a built type's gate names its slot; (d) NOSO-3: first map åk 3 NO/SO lessons to
-existing English science/social/health types made Swedish, new types only for NEEDS rows; (e) NO/SO units F-3 with their
-sub plans, checks and checklist; (f) 11.8 sv; (g) the Swedish defect batch.
+**Swedish, what is left (measured 2026-12-21, after the NO/SO units):** the list with its order is HANDOFF START HERE, item 5.
 
 ---
 

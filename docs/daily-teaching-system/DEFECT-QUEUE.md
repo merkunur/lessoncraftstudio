@@ -1,5 +1,8 @@
 # Defect queue: fixed in ONE batch per language group
 
+**Since 2026-12-21:** the worksheet-page items of a language are republished in one batch as the last milestone of that
+language's own session (PLAN §0 rule 7); only items that need the maker release wait for the long build after nl.
+
 Operator rulings 2026-12-07: a defect found in an existing page (a picture a child names differently, a weak picture,
 a style problem) is recorded here, not fixed one round at a time. When the daily teaching system is complete in the
 first six languages (en, de, sv, fr, no, nl), everything below for those languages is fixed together AT THE SOURCE

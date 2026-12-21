@@ -27,7 +27,7 @@ for (const f of ['de-lit-c4-add.json', 'de-math-c4-add.json']) {
       const bad = p.types.filter((t) => !published(t));
       if (bad.length) { problems++; console.log('ERROR  ' + u.id + ': ' + p.point + ' has no German page for ' + bad.join(' ')); continue; }
       const l = { point: p.point };
-      if (p.id) l.id = p.id;
+      if (p.id) l.id = p.point + '#' + p.id;   // a lesson key is <point>#<name> (apply.js, assemble.js)
       l.types = p.types.slice();
       lessons.push(l);
     }

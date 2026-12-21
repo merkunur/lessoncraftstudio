@@ -6,3 +6,5 @@ module.exports = makeMathC4Type({
   i18n: { en: { title: "Trousers, T-shirts, ice-cream cups: finding all combinations (German)", instruction: "Find all combinations in the table and all ice-cream cups with two scoops." } },
   skill: { full: "Die Kinder finden alle Kombinationen aus Hosen und T-Shirts mit einer Tabelle und alle Eisbecher, bei denen die Reihenfolge egal ist.", short: "Alle Kombinationen finden und zählen." },
 });
+// its German check cards (2026-12-21): scripts/worksheet-gen/types/_shared/de-check-items-g5c4.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G2-943'));

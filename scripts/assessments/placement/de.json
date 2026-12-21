@@ -158,7 +158,8 @@
       }
      ]
     }
-   ]
+   ],
+   "looseOfUnits": "(G5c 2026-12-21, measured) The doubles story page G1-287 holds six boxes a form, and the unit check and the checks of the year ask four of them; even with the boxes of the year, form B finds no box of the same kind and size. A placement check of facts learned by heart is given once, at the start of the year or when a child joins, so a step may take a fact a unit check asks (the two forms never share)."
   },
   {
    "id": "placement-place-value",
@@ -750,7 +751,8 @@
      "type": "G3-663",
      "grade": "3"
     }
-   ]
+   ],
+   "looseOfYear": "(G5c 2026-12-21, measured) The Umstellprobe page G3-659 holds ten sentences, and the unit checks and the checks of the year ask all ten: the step has no box left. A placement check is given once, at the start of the year or when a child joins, months from the checks of the year, so a step may take a box a check of the year asks (never a unit check's; the two forms never share)."
   }
  ],
  "rulings": {
@@ -770,6 +772,12 @@
   },
   "placement-letters-sounds": {
    "looseOfUnits": "(G1 2026-12-14, measured) The letter worksheets of Klasse 1 hold few picture words a letter: U u und N n has four boxes in all, and the unit check asks every one of them. A placement check is given once, at the start of the year or when a child arrives, months from the unit check and the checks of the year: where no box is left clear, a step may take a box a unit check or a check of the year also asks; its two forms never share a box."
+  },
+  "placement-addition-subtraction-facts": {
+   "looseOfUnits": "(G5c 2026-12-21, measured) The doubles story page G1-287 holds six boxes a form, and the unit check and the checks of the year ask four of them; even with the boxes of the year, form B finds no box of the same kind and size. A placement check of facts learned by heart is given once, at the start of the year or when a child joins, so a step may take a fact a unit check asks (the two forms never share)."
+  },
+  "placement-sentence-writing": {
+   "looseOfYear": "(G5c 2026-12-21, measured) The Umstellprobe page G3-659 holds ten sentences, and the unit checks and the checks of the year ask all ten: the step has no box left. A placement check is given once, at the start of the year or when a child joins, months from the checks of the year, so a step may take a box a check of the year asks (never a unit check's; the two forms never share)."
   }
  }
 }

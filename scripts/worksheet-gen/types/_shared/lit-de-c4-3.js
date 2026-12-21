@@ -53,7 +53,7 @@ function vortrag(lv, rng) {
   if (lv !== 2) o.push(sec('Welches Präsentationsmittel passt? Kreise ein.', () => vert(rng, take(rng, D.MEDIA, lv === 1 ? 3 : 1).map((m) => [m[0], m[1], m[2], undefined, `media:${m[0]}`]), 'chip')));
   if (lv === 2) {
     o.push(sec('Was hilft beim Vortrag? Kreuze an.', () => sortOf(rng, 'HELPS', D.HELPS_COLS, 5, 96)));
-    o.push(sec('Welche Stichwortkarte hat die Pausenzeichen an der richtigen Stelle? Kreuze an.', () => vert(rng, take(rng, D.CUES, 2).map((c) => { const [r, w] = cueOpts(c); return [null, r, w, undefined, `cue:${c[0]}`]; }))));
+    o.push(sec('Welche Vortragskarte hat die Pausenzeichen an der richtigen Stelle? Kreuze an.', () => vert(rng, take(rng, D.CUES, 2).map((c) => { const [r, w] = cueOpts(c); return [null, r, w, undefined, `cue:${c[0]}`]; }))));
     KIT.note('Pausenzeichen: Der Schrägstrich steht am Ende eines Satzes oder Sinnabschnitts, nie mitten in einer Wortgruppe.');
   }
   if (lv === 3) {
@@ -503,7 +503,7 @@ function buecherei(lv, rng) {
   o.push(sec('In welchem Regal steht das Buch? Kreise ein.', () => col(books.map((b, i) => {
     const sig = `${b[1]} ${b[2].split(' ').pop().slice(0, 3)}`, right = letters[sh.findIndex((s) => s[0] === b[1])];
     const pl = KIT.place(rng, right, take(rng, letters.filter((l) => l !== right), 2), pos[i]);
-    return chipRow(KIT.sent(`„${b[0]}“ von ${b[2]} – Signatur: ${sig}`, 330), pl.opts, pl.right, `shelf:${b[1]}`);
+    return chipRow(KIT.sent(`„${b[0]}“ von ${b[2].replace(/^Brüder /, 'den Brüdern ')} – Signatur: ${sig}`, 330), pl.opts, pl.right, `shelf:${b[1]}`);
   }), 6)));
   KIT.note('Signatur: Die ersten Buchstaben sagen das Regal, die nächsten drei sind die Anfangsbuchstaben vom Nachnamen der Autorin oder des Autors (bei den Brüdern Grimm: Gri). Im Regal stehen die Bücher nach dem Abc der Namen.');
   if (lv >= 2) {

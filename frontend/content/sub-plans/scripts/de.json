@@ -443,6 +443,16 @@
      "say": "„In jeder Zeile stehen zwei Sätze ohne Satzzeichen hintereinander. Trennt die beiden Sätze mit einem Strich und setzt an das Ende jedes Satzes das richtige Zeichen. Einer der beiden Sätze ist eine Frage.“",
      "first": "Schreiben Sie die erste Zeile so an die Tafel, wie sie gedruckt ist, und lesen Sie sie langsam vor. Fragen Sie: „Wo ist der erste Satz zu Ende?“ Setzen Sie den Strich und die Zeichen gemeinsam. Oben erinnert das Blatt an die großen Satzanfänge und Nomen; wer mag, verbessert die Anfangsbuchstaben auch.",
      "stuck": "Das Kind liest die Zeile laut und macht dort eine Pause, wo ein Gedanke fertig ist. Beginnt ein Satz mit einem Fragewort oder mit dem Verb, ist er wahrscheinlich die Frage."
+    },
+    "G2-282@w": {
+     "say": "„In diesen Sätzen fehlen die großen Buchstaben und die Satzzeichen. Manche Sätze sind Fragen. Schreibt jeden Satz richtig auf die Linien: Satzanfang groß, Namen und Nomen groß, und am Ende ein Punkt oder ein Fragezeichen.“",
+     "first": "Schreiben Sie den ersten Satz des Blattes so an die Tafel, wie er gedruckt ist. Verbessern Sie gemeinsam den Satzanfang, die Namen und die Nomen. Fragen Sie dann: „Wird hier etwas erzählt oder etwas gefragt?“ Danach setzen Sie zusammen das passende Zeichen.",
+     "stuck": "Das Kind liest den Satz laut. Es fragt sich: Beginnt der Satz mit einem Fragewort (wer, was, wo, wann, wie, warum) oder mit dem Verb? Dann ist es eine Frage und bekommt ein Fragezeichen. Für die großen Buchstaben legt es den Finger auf das erste Wort, auf jeden Namen und auf jedes Wort, vor das man der, die oder das setzen kann."
+    },
+    "G2-307@w": {
+     "say": "„In jedem Kasten stehen zwei Sätze ohne Punkt hintereinander. Findet heraus, wo der erste Satz zu Ende ist, und schreibt beide Sätze richtig auf: Satzanfang groß, Namen und Nomen groß, am Ende ein Punkt.“",
+     "first": "Schreiben Sie den ersten Kasten so an die Tafel, wie er gedruckt ist, und lesen Sie ihn langsam vor. Fragen Sie: „Wo ist der erste Gedanke fertig?“ Setzen Sie dort gemeinsam den Punkt und schreiben Sie das nächste Wort groß; verbessern Sie dann die Namen und Nomen (Probe mit der, die, das).",
+     "stuck": "Das Kind liest den Kasten laut und macht eine Pause, wo ein Gedanke fertig ist. Es fragt sich: „Ist der Satz hier vollständig?“ Dort setzt es den Punkt, und das nächste Wort beginnt groß."
     }
    }
   },
@@ -3180,6 +3190,11 @@
    "say": "„Über jeder Form seht ihr die Teile, aus denen sie gelegt ist. Wo liegen die Teile in der Form? Zeichnet die Linien ein, wo zwei Teile aneinanderstoßen.“",
    "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Zeigen Sie bei der ersten Form die Teile darüber und fragen Sie: „Wo könnte dieses Teil in der Form liegen?“ Fahren Sie die Kante, an der zwei Teile aneinanderstoßen, mit dem Finger vor; dann zeichnen alle diese Linie ein.",
    "stuck": "Das Kind sucht zuerst das größte Teil und zeigt mit dem Finger, wo es in der Form liegt: Seine Ecken passen in Ecken der Form. Dann zeichnet es die Kante dieses Teils ein. Was übrig bleibt, ist das nächste Teil."
+  },
+  "3:prefixes-ver-vor": {
+   "say": "„Baut die Wörter aus ver- oder vor- und dem Verb und schreibt sie auf. Wo Sätze mit einer Lücke stehen, lest ihr jeden Satz und setzt ver oder vor ein.“",
+   "first": "Schreiben Sie „ver + packen“ und „vor + lesen“ an die Tafel und setzen Sie die beiden Wörter gemeinsam zusammen: verpacken, vorlesen. Zeigen Sie: ver- und vor- schreibt man immer mit v. Dann löst jedes Kind die erste Aufgabe des Blattes allein.",
+   "stuck": "Das Kind setzt beide Bausteine ein und spricht beide Wörter laut, zum Beispiel „verpacken, vorpacken“. Fragen Sie: „Welches Wort passt zum Sinn des Satzes?“ Oft gibt es beide Wörter, aber sie bedeuten etwas anderes (vorlesen: jemandem laut lesen; sich verlesen: falsch lesen). Ist es unsicher, sieht es im Wörterbuch nach, was das Wort bedeutet."
   }
  }
 }

@@ -56,6 +56,12 @@ module.exports = {
       first: 'Lesen Sie die Wörter im Wortspeicher vor. Lesen Sie die erste Gruppe gemeinsam und fragen Sie: „Was sind diese Dinge alle? Welches Wort passt nicht dazu?“ Zeigen Sie dann unten: Zu jedem Oberbegriff sammeln die Kinder eigene Wörter.',
       stuck: 'Das Kind liest jedes Wort der Gruppe und fragt sich: „Was ist das: etwas zum Anziehen, zum Essen, zum Fahren?“ Das Wort, bei dem die Antwort anders ist, ist das Kuckucksei. Den Oberbegriff findet es im Wortspeicher.',
     },
+    // (2026-12-20, C4 rebuild of the weeks: the Klasse-3 morning pool had no other page left for week 40)
+    '3:prefixes-ver-vor': {
+      say: '„Baut die Wörter aus ver- oder vor- und dem Verb und schreibt sie auf. Wo Sätze mit einer Lücke stehen, lest ihr jeden Satz und setzt ver oder vor ein.“',
+      first: 'Schreiben Sie „ver + packen“ und „vor + lesen“ an die Tafel und setzen Sie die beiden Wörter gemeinsam zusammen: verpacken, vorlesen. Zeigen Sie: ver- und vor- schreibt man immer mit v. Dann löst jedes Kind die erste Aufgabe des Blattes allein.',
+      stuck: 'Das Kind setzt beide Bausteine ein und spricht beide Wörter laut, zum Beispiel „verpacken, vorpacken“. Fragen Sie: „Welches Wort passt zum Sinn des Satzes?“ Oft gibt es beide Wörter, aber sie bedeuten etwas anderes (vorlesen: jemandem laut lesen; sich verlesen: falsch lesen). Ist es unsicher, sieht es im Wörterbuch nach, was das Wort bedeutet.',
+    },
     '3:abc-order-third-letter': {
       say: '„Nummeriert die Wörter jeder Reihe nach dem Abc. Sind die ersten zwei Buchstaben gleich, entscheidet der dritte.“',
       first: 'Lesen Sie das Beispiel im Kasten vor und sprechen Sie das Abc gemeinsam. Nehmen Sie die erste Reihe des Blattes: Die Kinder unterstreichen die gleichen Anfangsbuchstaben und kreisen den ersten Buchstaben ein, der anders ist. Dann wird nummeriert.',

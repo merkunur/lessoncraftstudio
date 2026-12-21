@@ -31,7 +31,10 @@ export default async function UnitPlanPage({ locale, plan, ui }: { locale: strin
   const lessons = plan.units.reduce((n, r) => n + r.lessons.length, 0);
   const weekText = (r: { from: number; to: number }) => (r.from === r.to ? fill(ui.planWeekOne, { n: r.from }) : fill(ui.planWeeksRange, { from: r.from, to: r.to }));
   // a preschool theme plan (Stage D-4) runs through the months of the school year: each week says its month
-  const weeksOf = (r: { from: number; to: number; month?: string }) => (r.month ? r.month + ' · ' + weekText(r) : weekText(r));
+  // (2026-12-21) the month is stored as an English key (assemble.js SCHOOL_MONTHS); the page names it in its own language
+  const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  const monthName = (m: string) => (MONTHS.includes(m) ? new Intl.DateTimeFormat(getHreflangCode(locale), { month: 'long' }).format(new Date(Date.UTC(2001, MONTHS.indexOf(m), 15))) : m);
+  const weeksOf = (r: { from: number; to: number; month?: string }) => (r.month ? monthName(r.month) + ' · ' + weekText(r) : weekText(r));
   const theme = plan.subject === THEME_SUBJECT;
   // a plan of further units to choose from (German Sachunterricht): no week numbers, each unit's own length, its own texts
   const choice = !!plan.choice;

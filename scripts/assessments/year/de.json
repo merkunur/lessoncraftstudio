@@ -138,6 +138,12 @@
      "rank": 1,
      "alts": [
       {
+       "lesson": "K:dot-to-dot-sequence",
+       "n": 3,
+       "title": "Von Punkt zu Punkt",
+       "type": "K-294"
+      },
+      {
        "lesson": "K:before-after-back#countdown",
        "n": 5,
        "title": "Countdown: rückwärts von 10",
@@ -148,6 +154,12 @@
        "n": 6,
        "title": "Zahlen-Detektive: Wo stehen Zahlen?",
        "type": "K-955"
+      },
+      {
+       "lesson": "K:colour-by-number",
+       "n": 2,
+       "title": "Malen nach Zahlen",
+       "type": "K-393"
       },
       {
        "lesson": "K:count-forward-missing",
@@ -480,6 +492,12 @@
      "rank": 1,
      "alts": [
       {
+       "lesson": "K:dot-to-dot-sequence",
+       "n": 3,
+       "title": "Von Punkt zu Punkt",
+       "type": "K-294"
+      },
+      {
        "lesson": "K:before-after-back#countdown",
        "n": 5,
        "title": "Countdown: rückwärts von 10",
@@ -492,6 +510,12 @@
        "type": "K-955"
       },
       {
+       "lesson": "K:colour-by-number",
+       "n": 2,
+       "title": "Malen nach Zahlen",
+       "type": "K-393"
+      },
+      {
        "lesson": "K:count-forward-missing",
        "n": 4,
        "title": "Fehlende Zahlen bis 10",
@@ -501,8 +525,8 @@
     }
    ],
    "taughtBy": {
-    "half": 66.5,
-    "of": 133,
+    "half": 69.5,
+    "of": 139,
     "units": [
      {
       "unit": "dek-oben-unten-links-rechts",
@@ -514,11 +538,11 @@
      },
      {
       "unit": "dek-groessen-vergleichen",
-      "lastDay": 49
+      "lastDay": 51
      },
      {
       "unit": "dek-ziffern-bis-10",
-      "lastDay": 64
+      "lastDay": 66
      }
     ]
    }
@@ -578,7 +602,7 @@
     }
    ],
    "from": "entry",
-   "firstWeeks": 9
+   "firstWeeks": 10
   },
   {
    "id": "year-k-literacy-end",
@@ -607,6 +631,12 @@
        "n": 4,
        "title": "Unsere Gesprächsregeln im Morgenkreis",
        "type": "K-923"
+      },
+      {
+       "lesson": "K:whole-body-listening",
+       "n": 5,
+       "title": "Zuhören mit Augen, Ohren und Körper",
+       "type": "K-924"
       }
      ]
     },
@@ -687,6 +717,12 @@
        "type": "K-913"
       },
       {
+       "lesson": "K:category-sort#nach-oberbegriffen",
+       "n": 2,
+       "title": "Oberbegriffe: Tiere, Obst und Fahrzeuge",
+       "type": "K-235"
+      },
+      {
        "lesson": "K:opposites",
        "n": 5,
        "title": "Gegensätze: groß und klein, heiß und kalt",
@@ -715,16 +751,34 @@
        "type": "K-917"
       },
       {
+       "lesson": "K:pictures-and-words#bilderbuchkino-vorschule",
+       "n": 5,
+       "title": "Bilderbuchkino: Bild, Text und Ton",
+       "type": "G1-696"
+      },
+      {
        "lesson": "K:new-word-in-a-story",
        "n": 8,
        "title": "Ein neues Wort aus dem Bilderbuch",
        "type": "K-926"
       },
       {
+       "lesson": "K:story-questions#geschichte-hoeren-vorschule",
+       "n": 3,
+       "title": "Eine Geschichte hören und verstehen",
+       "type": "G1-687"
+      },
+      {
        "lesson": "K:story-sequencing#bildergeschichte-ordnen",
        "n": 6,
        "title": "Bildergeschichte ordnen",
        "type": "K-379"
+      },
+      {
+       "lesson": "K:story-sequencing#zuerst-dann-zum-schluss",
+       "n": 7,
+       "title": "Zuerst, dann, zum Schluss",
+       "type": "K-381"
       }
      ]
     },
@@ -783,6 +837,12 @@
        "type": "K-915"
       },
       {
+       "lesson": "K:count-syllables#nach-silben-sortieren",
+       "n": 5,
+       "title": "Nach Silben sortieren",
+       "type": "K-234"
+      },
+      {
        "lesson": "K:syllable-blend-take-away-swap",
        "n": 6,
        "title": "Silbenspiele: zusammensetzen, weglassen, tauschen",
@@ -792,12 +852,18 @@
     },
     {
      "unit": "dek-erzaehlen-und-zuhoeren",
-     "lesson": "K:describe-and-say-more",
-     "n": 2,
-     "title": "Ich zeige und erzähle",
-     "type": "K-928",
+     "lesson": "K:tell-an-experience",
+     "n": 1,
+     "title": "Die Erzählhand: Wer? Wo? Was ist passiert?",
+     "type": "K-927",
      "rank": 1,
      "alts": [
+      {
+       "lesson": "K:describe-and-say-more",
+       "n": 2,
+       "title": "Ich zeige und erzähle",
+       "type": "K-928"
+      },
       {
        "lesson": "K:keep-a-conversation-going",
        "n": 3,
@@ -805,10 +871,28 @@
        "type": "K-929"
       },
       {
+       "lesson": "K:voice-that-fits",
+       "n": 4,
+       "title": "Leise Stimme, laute Stimme",
+       "type": "K-930"
+      },
+      {
        "lesson": "K:ask-for-help",
        "n": 6,
        "title": "Wer kann mir helfen? Ich frage nach",
        "type": "K-932"
+      },
+      {
+       "lesson": "K:listen-and-follow-directions",
+       "n": 7,
+       "title": "Mal-Diktat: Hör zu und male",
+       "type": "K-933"
+      },
+      {
+       "lesson": "K:follow-steps-in-order",
+       "n": 8,
+       "title": "Hör zu und tu es: Schritt für Schritt",
+       "type": "K-934"
       },
       {
        "lesson": "K:speak-clearly",
@@ -820,12 +904,18 @@
     },
     {
      "unit": "dek-anlaute-und-laute",
-     "lesson": "K:onset-rime-blend",
-     "n": 5,
-     "title": "Robotersprache: Anlaut und Rest verbinden",
-     "type": "K-908",
+     "lesson": "K:beginning-sounds#m-oder-n",
+     "n": 2,
+     "title": "M oder N? Genau hinhören",
+     "type": "K-328",
      "rank": 1,
      "alts": [
+      {
+       "lesson": "K:onset-rime-blend",
+       "n": 5,
+       "title": "Robotersprache: Anlaut und Rest verbinden",
+       "type": "K-908"
+      },
       {
        "lesson": "K:segment-phonemes",
        "n": 6,
@@ -837,17 +927,29 @@
        "n": 7,
        "title": "Laute legen mit Klötzchen",
        "type": "K-916"
+      },
+      {
+       "lesson": "K:sound-position",
+       "n": 3,
+       "title": "Wo hörst du den Laut? Anfang, Mitte, Ende",
+       "type": "K-326"
       }
      ]
     },
     {
      "unit": "dek-genau-gesagt",
-     "lesson": "K:place-words",
-     "n": 2,
-     "title": "Wo ist die Katze? Auf, unter, neben, in",
-     "type": "K-548",
+     "lesson": "K:singular-plural",
+     "n": 1,
+     "title": "Eins und viele",
+     "type": "K-349",
      "rank": 1,
      "alts": [
+      {
+       "lesson": "K:place-words",
+       "n": 2,
+       "title": "Wo ist die Katze? Auf, unter, neben, in",
+       "type": "K-548"
+      },
       {
        "lesson": "K:act-out-verbs",
        "n": 3,
@@ -861,10 +963,10 @@
        "type": "K-936"
       },
       {
-       "lesson": "K:singular-plural",
-       "n": 1,
-       "title": "Eins und viele",
-       "type": "K-302"
+       "lesson": "K:make-the-sentence-longer",
+       "n": 5,
+       "title": "Sag mehr: Sätze länger machen",
+       "type": "K-937"
       }
      ]
     },
@@ -883,10 +985,28 @@
        "type": "K-940"
       },
       {
+       "lesson": "K:retell-beginning-middle-end",
+       "n": 4,
+       "title": "Nacherzählen: Anfang, Mitte, Schluss",
+       "type": "K-941"
+      },
+      {
        "lesson": "K:problem-and-solution",
        "n": 5,
        "title": "Was ist das Problem? Wie wird es gelöst?",
        "type": "K-942"
+      },
+      {
+       "lesson": "K:types-of-texts",
+       "n": 1,
+       "title": "Geschichte, Sachbuch oder Gedicht?",
+       "type": "K-938"
+      },
+      {
+       "lesson": "K:compare-two-stories",
+       "n": 6,
+       "title": "Zwei Märchen vergleichen",
+       "type": "K-943"
       },
       {
        "lesson": "K:characters-in-a-play",
@@ -933,6 +1053,12 @@
      "rank": 1,
      "alts": [
       {
+       "lesson": "K:pictures-and-text",
+       "n": 2,
+       "title": "Bilder, die etwas erklären: Blume und Baum",
+       "type": "K-946"
+      },
+      {
        "lesson": "K:numbered-steps-how-to",
        "n": 3,
        "title": "Schritt für Schritt: eine Bildanleitung",
@@ -943,6 +1069,12 @@
        "n": 6,
        "title": "Was will das Plakat von mir?",
        "type": "K-949"
+      },
+      {
+       "lesson": "K:class-research-plan",
+       "n": 7,
+       "title": "Unser Projekt: fragen, suchen, finden, zeigen",
+       "type": "K-950"
       },
       {
        "lesson": "K:books-screens-sounds",
@@ -1003,6 +1135,12 @@
        "n": 4,
        "title": "Unsere Gesprächsregeln im Morgenkreis",
        "type": "K-923"
+      },
+      {
+       "lesson": "K:whole-body-listening",
+       "n": 5,
+       "title": "Zuhören mit Augen, Ohren und Körper",
+       "type": "K-924"
       }
      ]
     },
@@ -1083,6 +1221,12 @@
        "type": "K-913"
       },
       {
+       "lesson": "K:category-sort#nach-oberbegriffen",
+       "n": 2,
+       "title": "Oberbegriffe: Tiere, Obst und Fahrzeuge",
+       "type": "K-235"
+      },
+      {
        "lesson": "K:opposites",
        "n": 5,
        "title": "Gegensätze: groß und klein, heiß und kalt",
@@ -1111,16 +1255,34 @@
        "type": "K-917"
       },
       {
+       "lesson": "K:pictures-and-words#bilderbuchkino-vorschule",
+       "n": 5,
+       "title": "Bilderbuchkino: Bild, Text und Ton",
+       "type": "G1-696"
+      },
+      {
        "lesson": "K:new-word-in-a-story",
        "n": 8,
        "title": "Ein neues Wort aus dem Bilderbuch",
        "type": "K-926"
       },
       {
+       "lesson": "K:story-questions#geschichte-hoeren-vorschule",
+       "n": 3,
+       "title": "Eine Geschichte hören und verstehen",
+       "type": "G1-687"
+      },
+      {
        "lesson": "K:story-sequencing#bildergeschichte-ordnen",
        "n": 6,
        "title": "Bildergeschichte ordnen",
        "type": "K-379"
+      },
+      {
+       "lesson": "K:story-sequencing#zuerst-dann-zum-schluss",
+       "n": 7,
+       "title": "Zuerst, dann, zum Schluss",
+       "type": "K-381"
       }
      ]
     },
@@ -1179,6 +1341,12 @@
        "type": "K-915"
       },
       {
+       "lesson": "K:count-syllables#nach-silben-sortieren",
+       "n": 5,
+       "title": "Nach Silben sortieren",
+       "type": "K-234"
+      },
+      {
        "lesson": "K:syllable-blend-take-away-swap",
        "n": 6,
        "title": "Silbenspiele: zusammensetzen, weglassen, tauschen",
@@ -1188,8 +1356,8 @@
     }
    ],
    "taughtBy": {
-    "half": 107,
-    "of": 214,
+    "half": 108,
+    "of": 216,
     "units": [
      {
       "unit": "dek-ich-du-wir",
@@ -1236,6 +1404,15 @@
      "n": 3,
      "title": "Hallo, ich heiße …: begrüßen, fragen, erzählen",
      "type": "K-922",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "dek-ich-du-wir",
+     "lesson": "K:whole-body-listening",
+     "n": 5,
+     "title": "Zuhören mit Augen, Ohren und Körper",
+     "type": "K-924",
      "rank": null,
      "level": 1
     },
@@ -1709,20 +1886,20 @@
     }
    ],
    "taughtBy": {
-    "half": 81.5,
-    "of": 163,
+    "half": 85.5,
+    "of": 171,
     "units": [
      {
       "unit": "de1-zahlen-bis-10",
-      "lastDay": 23
+      "lastDay": 25
      },
      {
       "unit": "g1-add-subtract-within-10",
-      "lastDay": 39
+      "lastDay": 41
      },
      {
       "unit": "de1-aufgabenfamilien-rechengeschichten",
-      "lastDay": 63
+      "lastDay": 65
      }
     ]
    }
@@ -1764,7 +1941,7 @@
     }
    ],
    "from": "entry",
-   "firstWeeks": 11
+   "firstWeeks": 12
   },
   {
    "id": "year-1-literacy-end",
@@ -1787,6 +1964,24 @@
        "n": 11,
        "title": "Anlaute hören: die Anlauttabelle",
        "type": "K-221"
+      },
+      {
+       "lesson": "K:print-around-us#schrift-um-uns",
+       "n": 4,
+       "title": "Schrift um uns herum",
+       "type": "K-905"
+      },
+      {
+       "lesson": "K:pre-writing-strokes",
+       "n": 8,
+       "title": "Schwungübungen: Linien, Bögen und Schleifen",
+       "type": "K-245"
+      },
+      {
+       "lesson": "K:rhyme",
+       "n": 9,
+       "title": "Reime hören und finden",
+       "type": "K-232"
       }
      ]
     },
@@ -1837,6 +2032,12 @@
        "n": 2,
        "title": "Die Buchstaben K k und B b",
        "type": "G1-695"
+      },
+      {
+       "lesson": "K:pictures-and-words",
+       "n": 3,
+       "title": "Bilderbuchkino: Bild, Text und Ton",
+       "type": "G1-696"
       },
       {
        "lesson": "1:letter-sound-intro#sch-und-g",
@@ -1974,12 +2175,18 @@
     },
     {
      "unit": "de1-lesen-ueben",
-     "lesson": "1:cloze#das-richtige-wort",
-     "n": 4,
-     "title": "Lückensätze: das richtige Wort einsetzen",
-     "type": "G1-367",
+     "lesson": "K:spell-first-words#haeufige-woerter",
+     "n": 3,
+     "title": "Häufige Wörter: und, ist, die …",
+     "type": "G1-965",
      "rank": 1,
      "alts": [
+      {
+       "lesson": "1:cloze#das-richtige-wort",
+       "n": 4,
+       "title": "Lückensätze: das richtige Wort einsetzen",
+       "type": "G1-367"
+      },
       {
        "lesson": "1:unscramble-sentence#wo-beginnt-der-satz",
        "n": 5,
@@ -2079,7 +2286,27 @@
      "n": 10,
      "title": "Silben klatschen und zählen",
      "type": "K-233",
-     "rank": 1
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:print-around-us#schrift-um-uns",
+       "n": 4,
+       "title": "Schrift um uns herum",
+       "type": "K-905"
+      },
+      {
+       "lesson": "K:pre-writing-strokes",
+       "n": 8,
+       "title": "Schwungübungen: Linien, Bögen und Schleifen",
+       "type": "K-245"
+      },
+      {
+       "lesson": "K:rhyme",
+       "n": 9,
+       "title": "Reime hören und finden",
+       "type": "K-232"
+      }
+     ]
     },
     {
      "unit": "de1-ankommen",
@@ -2087,7 +2314,27 @@
      "n": 11,
      "title": "Anlaute hören: die Anlauttabelle",
      "type": "K-221",
-     "rank": 2
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "K:print-around-us#schrift-um-uns",
+       "n": 4,
+       "title": "Schrift um uns herum",
+       "type": "K-905"
+      },
+      {
+       "lesson": "K:pre-writing-strokes",
+       "n": 8,
+       "title": "Schwungübungen: Linien, Bögen und Schleifen",
+       "type": "K-245"
+      },
+      {
+       "lesson": "K:rhyme",
+       "n": 9,
+       "title": "Reime hören und finden",
+       "type": "K-232"
+      }
+     ]
     },
     {
      "unit": "de1-erste-buchstaben",
@@ -2114,6 +2361,12 @@
        "n": 8,
        "title": "Die Buchstaben E e und R r",
        "type": "G1-686"
+      },
+      {
+       "lesson": "K:story-questions",
+       "n": 10,
+       "title": "Eine Geschichte hören und verstehen",
+       "type": "G1-687"
       }
      ]
     },
@@ -2159,6 +2412,12 @@
        "type": "G1-695"
       },
       {
+       "lesson": "K:pictures-and-words",
+       "n": 3,
+       "title": "Bilderbuchkino: Bild, Text und Ton",
+       "type": "G1-696"
+      },
+      {
        "lesson": "1:letter-sound-intro#sch-und-g",
        "n": 4,
        "title": "Die Buchstaben Sch sch und G g",
@@ -2174,24 +2433,24 @@
     }
    ],
    "taughtBy": {
-    "half": 108.5,
-    "of": 217,
+    "half": 112.5,
+    "of": 225,
     "units": [
      {
       "unit": "de1-ankommen",
-      "lastDay": 25
+      "lastDay": 29
      },
      {
       "unit": "de1-erste-buchstaben",
-      "lastDay": 50
+      "lastDay": 56
      },
      {
       "unit": "de1-buchstaben-bis-weihnachten",
-      "lastDay": 73
+      "lastDay": 79
      },
      {
       "unit": "de1-neue-laute-nach-weihnachten",
-      "lastDay": 95
+      "lastDay": 101
      }
     ]
    },
@@ -2245,7 +2504,7 @@
     }
    ],
    "from": "entry",
-   "firstWeeks": 15
+   "firstWeeks": 16
   },
   {
    "id": "year-1-sachunterricht-end",
@@ -2414,6 +2673,12 @@
      "rank": 1,
      "alts": [
       {
+       "lesson": "1:media-in-my-day#teach-media-in-my-day",
+       "n": 2,
+       "title": "Medien in meinem Alltag",
+       "type": "G1-958"
+      },
+      {
        "lesson": "1:festivals-of-the-year",
        "n": 4,
        "title": "Feste im Jahreslauf",
@@ -2562,12 +2827,6 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "1:be-seen-in-the-dark",
-       "n": 3,
-       "title": "Sehen und gesehen werden",
-       "type": "G1-758"
-      },
-      {
        "lesson": "1:road-signs",
        "n": 4,
        "title": "Mein Schulweg: Zeichen und gefährliche Stellen",
@@ -2576,53 +2835,37 @@
      ]
     },
     {
-     "unit": "su1-koerper-und-sinne",
-     "lesson": "1:body-parts",
-     "n": 1,
-     "title": "Mein Körper: Teile benennen",
-     "type": "G1-356",
-     "rank": 1,
+     "unit": "su1-sicher-auf-dem-schulweg",
+     "lesson": "1:be-seen-in-the-dark",
+     "n": 3,
+     "title": "Sehen und gesehen werden",
+     "type": "G1-758",
+     "rank": 2,
      "alts": [
       {
-       "lesson": "1:five-senses",
-       "n": 2,
-       "title": "Unsere fünf Sinne",
-       "type": "G1-357"
-      },
-      {
-       "lesson": "1:five-senses#sinne-erforschen",
-       "n": 3,
-       "title": "Sinne erforschen: tasten, riechen, hören, schmecken",
-       "type": "G1-361"
-      },
-      {
-       "lesson": "1:say-no-go-tell",
+       "lesson": "1:road-signs",
        "n": 4,
-       "title": "Mein Körper gehört mir: Nein sagen",
-       "type": "G1-651"
+       "title": "Mein Schulweg: Zeichen und gefährliche Stellen",
+       "type": "G1-759"
       }
      ]
     }
    ],
    "taughtBy": {
-    "half": 68.5,
-    "of": 137,
+    "half": 69.5,
+    "of": 139,
     "units": [
      {
       "unit": "su1-wir-sind-eine-klasse",
-      "lastDay": 19
+      "lastDay": 21
      },
      {
       "unit": "su1-herbst-baeume-blaetter-fruechte",
-      "lastDay": 37
+      "lastDay": 39
      },
      {
       "unit": "su1-sicher-auf-dem-schulweg",
-      "lastDay": 50
-     },
-     {
-      "unit": "su1-koerper-und-sinne",
-      "lastDay": 68
+      "lastDay": 52
      }
     ]
    }
@@ -2853,6 +3096,12 @@
        "n": 3,
        "title": "Euro und Cent, Stunden und Minuten umwandeln",
        "type": "G2-970"
+      },
+      {
+       "lesson": "2:shopping-money#einkaufen-vier-fragen",
+       "n": 4,
+       "title": "Einkaufen: vier verschiedene Fragen",
+       "type": "G2-290"
       }
      ]
     },
@@ -2881,6 +3130,34 @@
        "n": 3,
        "title": "Tauschaufgaben beim Malnehmen",
        "type": "G3-314"
+      }
+     ]
+    },
+    {
+     "unit": "de2-daten-kombinieren",
+     "lesson": "2:chart-words-and-own-questions#tabelle-und-diagramm-fachwoerter-und",
+     "n": 1,
+     "title": "Tabelle und Diagramm: Fachwörter und eigene Fragen",
+     "type": "G2-940",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:pocket-money-survey#taschengeld-umfrage-wofuer-geben-kinder",
+       "n": 2,
+       "title": "Taschengeld-Umfrage: Wofür geben Kinder Geld aus?",
+       "type": "G2-941"
+      },
+      {
+       "lesson": "2:find-all-combinations#hosen-t-shirts-eisbecher-alle",
+       "n": 3,
+       "title": "Hosen, T-Shirts, Eisbecher: alle Kombinationen finden",
+       "type": "G2-943"
+      },
+      {
+       "lesson": "2:combinations-system-and-word#kombinationen-der-reihe-nach-suchen",
+       "n": 4,
+       "title": "Kombinationen: der Reihe nach suchen und prüfen",
+       "type": "G2-944"
       }
      ]
     },
@@ -3034,27 +3311,11 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "1:mental-math-to-100#plus-mit-zehneruebergang",
-       "n": 4,
-       "title": "Plus mit Zehnerübergang: 47 + 8",
-       "type": "G1-557"
+       "lesson": "1:mental-math-to-100#einer-dazu-und-weg",
+       "n": 2,
+       "title": "Einer dazu und weg ohne Zehnerübergang: 43 + 5 und 68 − 4",
+       "type": "G1-559"
       },
-      {
-       "lesson": "1:fluency-within-20#minus-mit-zehneruebergang-bis-100",
-       "n": 5,
-       "title": "Minus mit Zehnerübergang: 53 − 6",
-       "type": "G1-556"
-      }
-     ]
-    },
-    {
-     "unit": "de2-plus-minus-bis-100",
-     "lesson": "1:mental-math-to-100#einer-dazu-und-weg",
-     "n": 2,
-     "title": "Einer dazu und weg ohne Zehnerübergang: 43 + 5 und 68 − 4",
-     "type": "G1-559",
-     "rank": 2,
-     "alts": [
       {
        "lesson": "1:mental-math-to-100#plus-mit-zehneruebergang",
        "n": 4,
@@ -3148,11 +3409,39 @@
        "type": "G3-344"
       }
      ]
+    },
+    {
+     "unit": "de2-zeit-geld-umwandeln",
+     "lesson": "1:units-give-different-numbers",
+     "n": 1,
+     "title": "Körpermaße: Warum verschiedene Zahlen?",
+     "type": "G2-968",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:benchmark-quantities",
+       "n": 2,
+       "title": "Kann das stimmen? Preise, Zeiten und Längen",
+       "type": "G2-969"
+      },
+      {
+       "lesson": "2:convert-money-time-units",
+       "n": 3,
+       "title": "Euro und Cent, Stunden und Minuten umwandeln",
+       "type": "G2-970"
+      },
+      {
+       "lesson": "2:shopping-money#einkaufen-vier-fragen",
+       "n": 4,
+       "title": "Einkaufen: vier verschiedene Fragen",
+       "type": "G2-290"
+      }
+     ]
     }
    ],
    "taughtBy": {
-    "half": 101,
-    "of": 202,
+    "half": 109.5,
+    "of": 219,
     "units": [
      {
       "unit": "de2-zahlen-bis-100",
@@ -3164,11 +3453,15 @@
      },
      {
       "unit": "de2-plus-minus-zweistellig",
-      "lastDay": 56
+      "lastDay": 58
      },
      {
       "unit": "de2-groessen-daten",
-      "lastDay": 93
+      "lastDay": 95
+     },
+     {
+      "unit": "de2-zeit-geld-umwandeln",
+      "lastDay": 109
      }
     ]
    }
@@ -3461,6 +3754,18 @@
        "type": "G2-659"
       },
       {
+       "lesson": "3:feedback-on-a-talk#rueckmeldung-zum-redebeitrag",
+       "n": 10,
+       "title": "Rückmeldung geben: erst Lob, dann Tipp",
+       "type": "G2-978"
+      },
+      {
+       "lesson": "3:reflect-on-learning#ueber-das-lernen-sprechen",
+       "n": 11,
+       "title": "Das kann ich schon: über das Lernen sprechen",
+       "type": "G2-977"
+      },
+      {
        "lesson": "2:ask-to-clarify",
        "n": 1,
        "title": "Nachfragen, wenn ich etwas nicht verstehe",
@@ -3651,6 +3956,34 @@
      ]
     },
     {
+     "unit": "de2-lesestrategien",
+     "lesson": "2:predict-and-check#vor-dem-lesen",
+     "n": 1,
+     "title": "Vor dem Lesen: Überschrift, Bild und Textform",
+     "type": "G2-922",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:hard-words-detective#unklare-woerter-klaeren",
+       "n": 2,
+       "title": "Unklare Wörter klären: Satz, Bild oder Nachfragen",
+       "type": "G2-923"
+      },
+      {
+       "lesson": "2:what-i-knew-what-i-learned#was-weiss-ich-jetzt-neues-vorher-und-nachher",
+       "n": 3,
+       "title": "Was weiß ich jetzt Neues? Vorher und nachher",
+       "type": "G2-924"
+      },
+      {
+       "lesson": "2:research-questions-and-sources#wo-finde-ich-das-lexikon-sachbuch-kinderseite-plakat",
+       "n": 4,
+       "title": "Wo finde ich das? Lexikon, Sachbuch, Kinderseite, Plakat",
+       "type": "G2-925"
+      }
+     ]
+    },
+    {
      "unit": "de2-buecher-und-maerchen",
      "lesson": "2:library-visit",
      "n": 1,
@@ -3743,6 +4076,18 @@
        "type": "G2-984"
       },
       {
+       "lesson": "2:spelling-rules#welche-schreibweise-stimmt",
+       "n": 4,
+       "title": "Welche Schreibweise stimmt? Der Regel-Detektiv",
+       "type": "G2-324"
+      },
+      {
+       "lesson": "K:spell-first-words#haeufige-woerter-klasse-2",
+       "n": 5,
+       "title": "Häufige Wörter und Merkwörter sicher schreiben",
+       "type": "G1-965"
+      },
+      {
        "lesson": "2:check-spelling-in-a-dictionary",
        "n": 6,
        "title": "Im Wörterbuch nachschlagen: Leitwörter und Grundform",
@@ -3752,12 +4097,18 @@
     },
     {
      "unit": "de2-erzaehlen-und-briefe",
-     "lesson": "3:revise-a-story#schreibkonferenz-klasse-2",
-     "n": 6,
-     "title": "Checkliste und Schreibkonferenz",
-     "type": "G3-701",
+     "lesson": "3:feedback-on-a-talk#mein-schreibziel",
+     "n": 5,
+     "title": "Rückmeldung zum Text: mein nächstes Schreibziel",
+     "type": "G2-978",
      "rank": 1,
      "alts": [
+      {
+       "lesson": "3:revise-a-story#schreibkonferenz-klasse-2",
+       "n": 6,
+       "title": "Checkliste und Schreibkonferenz",
+       "type": "G3-701"
+      },
       {
        "lesson": "2:friendly-letter",
        "n": 9,
@@ -3785,6 +4136,12 @@
        "n": 2,
        "title": "Ein Gedicht auswendig lernen",
        "type": "G2-675"
+      },
+      {
+       "lesson": "3:reflect-on-learning#mein-uebeplan",
+       "n": 6,
+       "title": "Mein Übeplan: Was hilft mir beim Lesenlernen?",
+       "type": "G2-977"
       },
       {
        "lesson": "2:read-and-answer#lesen-und-verstehen-feuerwehr-meer",
@@ -3819,6 +4176,18 @@
      "rank": 1,
      "alts": [
       {
+       "lesson": "3:feedback-on-a-talk#rueckmeldung-zum-redebeitrag",
+       "n": 10,
+       "title": "Rückmeldung geben: erst Lob, dann Tipp",
+       "type": "G2-978"
+      },
+      {
+       "lesson": "3:reflect-on-learning#ueber-das-lernen-sprechen",
+       "n": 11,
+       "title": "Das kann ich schon: über das Lernen sprechen",
+       "type": "G2-977"
+      },
+      {
        "lesson": "2:ask-to-clarify",
        "n": 1,
        "title": "Nachfragen, wenn ich etwas nicht verstehe",
@@ -3834,6 +4203,18 @@
      "type": "G2-659",
      "rank": 2,
      "alts": [
+      {
+       "lesson": "3:feedback-on-a-talk#rueckmeldung-zum-redebeitrag",
+       "n": 10,
+       "title": "Rückmeldung geben: erst Lob, dann Tipp",
+       "type": "G2-978"
+      },
+      {
+       "lesson": "3:reflect-on-learning#ueber-das-lernen-sprechen",
+       "n": 11,
+       "title": "Das kann ich schon: über das Lernen sprechen",
+       "type": "G2-977"
+      },
       {
        "lesson": "2:ask-to-clarify",
        "n": 1,
@@ -3987,28 +4368,28 @@
     }
    ],
    "taughtBy": {
-    "half": 127.5,
-    "of": 255,
+    "half": 145,
+    "of": 290,
     "units": [
      {
       "unit": "de2-miteinander-sprechen",
-      "lastDay": 25
+      "lastDay": 31
      },
      {
       "unit": "g2-sentences-and-grammar",
-      "lastDay": 46
+      "lastDay": 52
      },
      {
       "unit": "de2-wortarten-und-saetze",
-      "lastDay": 63
+      "lastDay": 71
      },
      {
       "unit": "g2-spelling-and-word-building",
-      "lastDay": 82
+      "lastDay": 90
      },
      {
       "unit": "de2-wortschatz",
-      "lastDay": 101
+      "lastDay": 111
      }
     ]
    },
@@ -4041,6 +4422,24 @@
        "n": 11,
        "title": "Anlaute hören: die Anlauttabelle",
        "type": "K-221"
+      },
+      {
+       "lesson": "K:print-around-us#schrift-um-uns",
+       "n": 4,
+       "title": "Schrift um uns herum",
+       "type": "K-905"
+      },
+      {
+       "lesson": "K:pre-writing-strokes",
+       "n": 8,
+       "title": "Schwungübungen: Linien, Bögen und Schleifen",
+       "type": "K-245"
+      },
+      {
+       "lesson": "K:rhyme",
+       "n": 9,
+       "title": "Reime hören und finden",
+       "type": "K-232"
       }
      ]
     },
@@ -4081,6 +4480,12 @@
        "n": 5,
        "title": "Die Buchstaben O o und S s",
        "type": "G1-684"
+      },
+      {
+       "lesson": "K:story-questions",
+       "n": 10,
+       "title": "Eine Geschichte hören und verstehen",
+       "type": "G1-687"
       }
      ]
     },
@@ -4131,6 +4536,12 @@
        "n": 2,
        "title": "Die Buchstaben K k und B b",
        "type": "G1-695"
+      },
+      {
+       "lesson": "K:pictures-and-words",
+       "n": 3,
+       "title": "Bilderbuchkino: Bild, Text und Ton",
+       "type": "G1-696"
       },
       {
        "lesson": "1:letter-sound-intro#sch-und-g",
@@ -4268,12 +4679,18 @@
     },
     {
      "unit": "de1-lesen-ueben",
-     "lesson": "1:cloze#das-richtige-wort",
-     "n": 4,
-     "title": "Lückensätze: das richtige Wort einsetzen",
-     "type": "G1-367",
+     "lesson": "K:spell-first-words#haeufige-woerter",
+     "n": 3,
+     "title": "Häufige Wörter: und, ist, die …",
+     "type": "G1-965",
      "rank": 1,
      "alts": [
+      {
+       "lesson": "1:cloze#das-richtige-wort",
+       "n": 4,
+       "title": "Lückensätze: das richtige Wort einsetzen",
+       "type": "G1-367"
+      },
       {
        "lesson": "1:unscramble-sentence#wo-beginnt-der-satz",
        "n": 5,
@@ -4860,6 +5277,12 @@
      "rank": 1,
      "alts": [
       {
+       "lesson": "1:media-in-my-day#teach-media-in-my-day",
+       "n": 2,
+       "title": "Medien in meinem Alltag",
+       "type": "G1-958"
+      },
+      {
        "lesson": "1:festivals-of-the-year",
        "n": 4,
        "title": "Feste im Jahreslauf",
@@ -5363,24 +5786,24 @@
     }
    ],
    "taughtBy": {
-    "half": 96,
-    "of": 192,
+    "half": 116,
+    "of": 232,
     "units": [
      {
       "unit": "de3-zahlen-bis-1000",
-      "lastDay": 18
+      "lastDay": 22
      },
      {
       "unit": "de3-halbschriftlich-plus-minus",
-      "lastDay": 31
+      "lastDay": 39
      },
      {
       "unit": "de3-runden-schriftlich",
-      "lastDay": 58
+      "lastDay": 68
      },
      {
       "unit": "de3-mal-geteilt-gleichungen",
-      "lastDay": 93
+      "lastDay": 105
      }
     ]
    }
@@ -5554,6 +5977,12 @@
        "n": 3,
        "title": "Euro und Cent, Stunden und Minuten umwandeln",
        "type": "G2-970"
+      },
+      {
+       "lesson": "2:shopping-money#einkaufen-vier-fragen",
+       "n": 4,
+       "title": "Einkaufen: vier verschiedene Fragen",
+       "type": "G2-290"
       }
      ]
     },
@@ -5586,6 +6015,34 @@
      ]
     },
     {
+     "unit": "de2-daten-kombinieren",
+     "lesson": "2:chart-words-and-own-questions#tabelle-und-diagramm-fachwoerter-und",
+     "n": 1,
+     "title": "Tabelle und Diagramm: Fachwörter und eigene Fragen",
+     "type": "G2-940",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:pocket-money-survey#taschengeld-umfrage-wofuer-geben-kinder",
+       "n": 2,
+       "title": "Taschengeld-Umfrage: Wofür geben Kinder Geld aus?",
+       "type": "G2-941"
+      },
+      {
+       "lesson": "2:find-all-combinations#hosen-t-shirts-eisbecher-alle",
+       "n": 3,
+       "title": "Hosen, T-Shirts, Eisbecher: alle Kombinationen finden",
+       "type": "G2-943"
+      },
+      {
+       "lesson": "2:combinations-system-and-word#kombinationen-der-reihe-nach-suchen",
+       "n": 4,
+       "title": "Kombinationen: der Reihe nach suchen und prüfen",
+       "type": "G2-944"
+      }
+     ]
+    },
+    {
      "unit": "de2-einmaleins-reihen",
      "lesson": "3:times-tables#vierer-und-achter",
      "n": 3,
@@ -5606,44 +6063,15 @@
        "type": "G3-405"
       }
      ]
-    },
-    {
-     "unit": "de2-teilen",
-     "lesson": "2:share-and-group",
-     "n": 1,
-     "title": "Verteilen und Aufteilen",
-     "type": "G2-216",
-     "rank": 1,
-     "alts": [
-      {
-       "lesson": "2:odd-even",
-       "n": 5,
-       "title": "Gerade und ungerade: zwei gleiche Teile",
-       "type": "G2-351"
-      },
-      {
-       "lesson": "2:fraction-of-a-set",
-       "n": 7,
-       "title": "Die Hälfte, ein Drittel, ein Viertel einer Menge",
-       "type": "G2-233"
-      },
-      {
-       "lesson": "3:mult-div-relationship#umkehraufgaben",
-       "n": 4,
-       "title": "Umkehraufgaben: Mal und Geteilt gehören zusammen",
-       "type": "G3-311"
-      },
-      {
-       "lesson": "2:equal-shares-shapes",
-       "n": 6,
-       "title": "Hälften, Drittel und Viertel",
-       "type": "G2-232"
-      }
-     ]
     }
    ],
    "from": "end-of-2",
    "cut": [
+    {
+     "unit": "de2-teilen",
+     "lesson": "2:share-and-group",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
     {
      "unit": "g2-shapes-solids-symmetry",
      "lesson": "2:symmetry-complete",
@@ -5827,6 +6255,12 @@
        "type": "G3-445"
       },
       {
+       "lesson": "K:spell-first-words",
+       "n": 5,
+       "title": "Merkwörter sicher schreiben: lesen, abdecken, schreiben, prüfen",
+       "type": "G1-965"
+      },
+      {
        "lesson": "3:practise-with-a-word-card-file",
        "n": 6,
        "title": "Lernwörterkartei und richtig abschreiben",
@@ -5964,6 +6398,12 @@
        "n": 5,
        "title": "Zwei Bücher einer Autorin oder eines Autors vergleichen",
        "type": "G3-981"
+      },
+      {
+       "lesson": "3:comics-and-picture-books#fabel-als-comic",
+       "n": 3,
+       "title": "Eine Fabel als Comic erzählen",
+       "type": "G3-455"
       }
      ]
     }
@@ -6168,6 +6608,12 @@
        "type": "G3-445"
       },
       {
+       "lesson": "K:spell-first-words",
+       "n": 5,
+       "title": "Merkwörter sicher schreiben: lesen, abdecken, schreiben, prüfen",
+       "type": "G1-965"
+      },
+      {
        "lesson": "3:practise-with-a-word-card-file",
        "n": 6,
        "title": "Lernwörterkartei und richtig abschreiben",
@@ -6177,32 +6623,32 @@
     }
    ],
    "taughtBy": {
-    "half": 137,
-    "of": 274,
+    "half": 156,
+    "of": 312,
     "units": [
      {
       "unit": "de3-gespraeche-fuehren",
-      "lastDay": 31
+      "lastDay": 35
      },
      {
       "unit": "g3-words-and-their-meanings",
-      "lastDay": 54
+      "lastDay": 62
      },
      {
       "unit": "de3-wortarten-genauer",
-      "lastDay": 75
+      "lastDay": 85
      },
      {
       "unit": "de3-saetze-untersuchen",
-      "lastDay": 96
+      "lastDay": 108
      },
      {
       "unit": "de3-woerterbuch-und-rechtschreibung",
-      "lastDay": 113
+      "lastDay": 125
      },
      {
       "unit": "de3-rechtschreibung-trainieren",
-      "lastDay": 128
+      "lastDay": 144
      }
     ]
    }
@@ -6228,6 +6674,18 @@
        "n": 8,
        "title": "Höflich bitten: Wie wirkt mein Satz?",
        "type": "G2-659"
+      },
+      {
+       "lesson": "3:feedback-on-a-talk#rueckmeldung-zum-redebeitrag",
+       "n": 10,
+       "title": "Rückmeldung geben: erst Lob, dann Tipp",
+       "type": "G2-978"
+      },
+      {
+       "lesson": "3:reflect-on-learning#ueber-das-lernen-sprechen",
+       "n": 11,
+       "title": "Das kann ich schon: über das Lernen sprechen",
+       "type": "G2-977"
       },
       {
        "lesson": "2:ask-to-clarify",
@@ -6392,6 +6850,34 @@
      ]
     },
     {
+     "unit": "de2-lesestrategien",
+     "lesson": "2:predict-and-check#vor-dem-lesen",
+     "n": 1,
+     "title": "Vor dem Lesen: Überschrift, Bild und Textform",
+     "type": "G2-922",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:hard-words-detective#unklare-woerter-klaeren",
+       "n": 2,
+       "title": "Unklare Wörter klären: Satz, Bild oder Nachfragen",
+       "type": "G2-923"
+      },
+      {
+       "lesson": "2:what-i-knew-what-i-learned#was-weiss-ich-jetzt-neues-vorher-und-nachher",
+       "n": 3,
+       "title": "Was weiß ich jetzt Neues? Vorher und nachher",
+       "type": "G2-924"
+      },
+      {
+       "lesson": "2:research-questions-and-sources#wo-finde-ich-das-lexikon-sachbuch-kinderseite-plakat",
+       "n": 4,
+       "title": "Wo finde ich das? Lexikon, Sachbuch, Kinderseite, Plakat",
+       "type": "G2-925"
+      }
+     ]
+    },
+    {
      "unit": "de2-buecher-und-maerchen",
      "lesson": "2:library-visit",
      "n": 1,
@@ -6412,26 +6898,15 @@
        "type": "G2-667"
       }
      ]
-    },
-    {
-     "unit": "de2-schreibschrift",
-     "lesson": "2:cursive-writing#kleine-buchstaben",
-     "n": 1,
-     "title": "Schreibschrift: die kleinen Buchstaben",
-     "type": "G2-640",
-     "rank": 1,
-     "alts": [
-      {
-       "lesson": "2:cursive-writing#grosse-buchstaben",
-       "n": 2,
-       "title": "Schreibschrift: die großen Buchstaben",
-       "type": "G2-641"
-      }
-     ]
     }
    ],
    "from": "end-of-2",
    "cut": [
+    {
+     "unit": "de2-schreibschrift",
+     "lesson": "2:cursive-writing#kleine-buchstaben",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
     {
      "unit": "de2-rechtschreibstrategien",
      "lesson": "2:lengthen-to-spell",
@@ -6444,7 +6919,7 @@
     },
     {
      "unit": "de2-erzaehlen-und-briefe",
-     "lesson": "3:revise-a-story#schreibkonferenz-klasse-2",
+     "lesson": "3:feedback-on-a-talk#mein-schreibziel",
      "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
     },
     {

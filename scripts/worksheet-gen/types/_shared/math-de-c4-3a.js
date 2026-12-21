@@ -333,7 +333,8 @@ MODES.netze = (lv, rng) => {
     note(`Das gezeichnete Quadernetz (${d[0]} · ${d[1]} · ${d[2]} Kästchen): sechs Rechtecke, je zwei gleiche (${d[0]} · ${d[2]}, ${d[0]} · ${d[1]}, ${d[1]} · ${d[2]}), die Seitenflächen an verschiedenen Seiten, zusammenhängend an ganzen Kanten.`);
   }
   const ex = teacher('Würfelnetz oder Quadernetz? Netze erkennen und zeichnen', 'Ein Würfelnetz besteht aus sechs gleich großen Quadraten, ein Quadernetz aus sechs Rechtecken, von denen je zwei gleich sind. Nicht jede Figur aus sechs Flächen lässt sich falten. Deckungsgleiche Netze sind gleich, nur gedreht oder umgeklappt.',
-    'Lassen Sie die Netze ausschneiden und falten. Fragen Sie: Welche Flächen liegen sich gegenüber? Ein Würfel ist ein besonderer Quader; darum stehen in den Antworten bei jedem Körper seine Maße.');
+    // (2026-12-20) the sentence on the bodies' measurements only where the page asks which body a net folds to (levels 2, 3)
+    'Lassen Sie die Netze ausschneiden und falten. Fragen Sie: Welche Flächen liegen sich gegenüber?' + (lv >= 2 ? ' Ein Würfel ist ein besonderer Quader; darum stehen in den Antworten bei jedem Körper seine Maße.' : ''));
   return { html, extraPages: ex };
 };
 
@@ -416,6 +417,7 @@ function weekPlan(rng) {
 const hm = (m) => `${Math.floor(m / 60)}.${String(m % 60).padStart(2, '0')}`, hmT = (m) => `${Math.floor(m / 60)}:${String(m % 60).padStart(2, '0')}`;
 MODES.datenfragen = (lv, rng) => {
   let html = '';
+  let firstBus = null;   // the first departure of the page's timetable (levels 2 and 3), named in the adults' tip
   if (lv === 1) {
   const { plan, cnt } = weekPlan(rng);
   html += part('Der Stundenplan der Klasse 3b. Lies ab und beantworte die Fragen.');
@@ -433,6 +435,7 @@ MODES.datenfragen = (lv, rng) => {
     html += part('Der Busfahrplan. Lies ab.');
     const stops = ['Bahnhof', 'Markt', 'Schule'], d0 = 7 * 60 + rng.pick([5, 10, 15]), gap = rng.pick([15, 20]), t1 = rng.int(4, 7), t2 = rng.int(5, 9);
     const deps = [0, 1, 2, 3].map((k) => d0 + k * gap);
+    firstBus = deps[0];
     html += table([['Haltestelle', ...deps.map((_, k) => `Bus ${k + 1}`)], ...stops.map((s, i) => [s, ...deps.map((d) => hmT(d + (i === 0 ? 0 : i === 1 ? t1 : t1 + t2)))])], { colW: [140, 120, 120, 120, 120], rowH: 30, size: 14 });
     const arr = d0 + rng.int(1, 2) * gap - rng.int(3, gap - 3), nextB = deps.find((d) => d >= arr);
     const cand = deps.filter((d) => d !== nextB), pn = rng.int(0, 2), on = put(`${hm(nextB)} Uhr`, rng.shuffle(cand).slice(0, 2).map((d) => `${hm(d)} Uhr`), pn);
@@ -453,7 +456,8 @@ MODES.datenfragen = (lv, rng) => {
     html += write(3, W, 'Die eigenen Fragen: Es zählt jede Frage, deren Antwort im Fahrplan oder im Diagramm steht, mit der richtigen Antwort.');
   }
   const ex = teacher('Fragen an Stundenplan, Fahrplan und Diagramm', 'Tabellen und Diagramme beantworten Fragen: Die Kinder lesen den Stundenplan, den Busfahrplan und ein Säulendiagramm, prüfen Aussagen und begründen ihre Antwort mit den Zahlen.',
-    'Fragen Sie nach jeder Antwort: „Wo hast du das gesehen?“ Im Fahrplan steht 7:35. Wir schreiben 7.35 Uhr und sagen: sieben Uhr fünfunddreißig.');
+    // (2026-12-20) the tip names a time of THIS page's timetable; level 1 has none (it read «7:35» on every level)
+    'Fragen Sie nach jeder Antwort: „Wo hast du das gesehen?“' + (firstBus === null ? '' : ` Im Fahrplan steht ${hmT(firstBus)}. Wir schreiben ${hm(firstBus)} Uhr.`));
   return { html, extraPages: ex };
 };
 

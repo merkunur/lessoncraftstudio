@@ -257,6 +257,18 @@ module.exports = {
     },
     '2:sentence-boundaries': {
       byType: {
+        // (2026-12-20) week scripts true of EVERY page of the type: the C4 rebuild of the weeks hands out other pages
+        // than the fruit and vehicle pages the first scripts name
+        'G2-282@w': {
+          say: '„In diesen Sätzen fehlen die großen Buchstaben und die Satzzeichen. Manche Sätze sind Fragen. Schreibt jeden Satz richtig auf die Linien: Satzanfang groß, Namen und Nomen groß, und am Ende ein Punkt oder ein Fragezeichen.“',
+          first: 'Schreiben Sie den ersten Satz des Blattes so an die Tafel, wie er gedruckt ist. Verbessern Sie gemeinsam den Satzanfang, die Namen und die Nomen. Fragen Sie dann: „Wird hier etwas erzählt oder etwas gefragt?“ Danach setzen Sie zusammen das passende Zeichen.',
+          stuck: 'Das Kind liest den Satz laut. Es fragt sich: Beginnt der Satz mit einem Fragewort (wer, was, wo, wann, wie, warum) oder mit dem Verb? Dann ist es eine Frage und bekommt ein Fragezeichen. Für die großen Buchstaben legt es den Finger auf das erste Wort, auf jeden Namen und auf jedes Wort, vor das man der, die oder das setzen kann.',
+        },
+        'G2-307@w': {
+          say: '„In jedem Kasten stehen zwei Sätze ohne Punkt hintereinander. Findet heraus, wo der erste Satz zu Ende ist, und schreibt beide Sätze richtig auf: Satzanfang groß, Namen und Nomen groß, am Ende ein Punkt.“',
+          first: 'Schreiben Sie den ersten Kasten so an die Tafel, wie er gedruckt ist, und lesen Sie ihn langsam vor. Fragen Sie: „Wo ist der erste Gedanke fertig?“ Setzen Sie dort gemeinsam den Punkt und schreiben Sie das nächste Wort groß; verbessern Sie dann die Namen und Nomen (Probe mit der, die, das).',
+          stuck: 'Das Kind liest den Kasten laut und macht eine Pause, wo ein Gedanke fertig ist. Es fragt sich: „Ist der Satz hier vollständig?“ Dort setzt es den Punkt, und das nächste Wort beginnt groß.',
+        },
         'G2-311@w': {
           say: '„In jeder Zeile stehen zwei Sätze ohne Satzzeichen hintereinander. Trennt die beiden Sätze mit einem Strich und setzt an das Ende jedes Satzes das richtige Zeichen. Einer der beiden Sätze ist eine Frage.“',
           first: 'Schreiben Sie die erste Zeile so an die Tafel, wie sie gedruckt ist, und lesen Sie sie langsam vor. Fragen Sie: „Wo ist der erste Satz zu Ende?“ Setzen Sie den Strich und die Zeichen gemeinsam. Oben erinnert das Blatt an die großen Satzanfänge und Nomen; wer mag, verbessert die Anfangsbuchstaben auch.',

@@ -47,12 +47,13 @@ const FB_ASK = [
   ['Wie bittest du um eine Rückmeldung?', 'Was hat dir gefallen, und hast du einen Tipp für mich?', ['Sag bloß nichts Schlechtes, sonst bin ich sauer auf dich!', 'Ich war doch gut, oder?']],
   ['Wie antwortest du auf einen Tipp?', 'Danke, das probiere ich beim nächsten Mal.', ['Das ist mir egal, ich mache es so wie immer.', 'Du kannst das auch nicht besser.']],
 ];
-// stories with their parts; a page drops ONE part (wo | ende) or names no speaker (rede)
+// stories with their parts; a page drops ONE part (wo | ende) or names no speaker (rede). Only the `wo` sentence says where
+// the story plays (no place in the title or another sentence), so «Man erfährt, wo die Geschichte spielt» has one answer
 const STORIES = [
-  { wer: 'Ella und ihr Hund Bello gehen spazieren.', wo: 'Sie laufen durch den Stadtpark.', was: 'Plötzlich rennt Bello einem Ball hinterher und springt in den Teich.', rede: ['„Bello, komm sofort zurück!“, ruft Ella.', '„Komm sofort zurück!“'], ende: 'Zum Schluss ist Bello klatschnass, und beide lachen.', titel: 'Bello im Teich' },
-  { wer: 'Tim findet auf dem Schulweg eine kleine Katze.', wo: 'Sie sitzt unter einer Bank an der Bushaltestelle.', was: 'Die Katze miaut und zittert.', rede: ['„Ich nehme dich mit“, sagt Tim leise.', '„Ich nehme dich mit.“'], ende: 'Am Ende darf die Katze bei Tims Familie bleiben.', titel: 'Die kleine Katze' },
+  { wer: 'Ella und ihr Hund Bello gehen spazieren.', wo: 'Sie laufen durch den Stadtpark.', was: 'Plötzlich sieht Bello einen Ball und rennt hinterher.', rede: ['„Bello, komm sofort zurück!“, ruft Ella.', '„Komm sofort zurück!“'], ende: 'Zum Schluss bringt Bello den Ball zurück, und beide lachen.', titel: 'Bello und der Ball' },
+  { wer: 'Tim findet eine kleine Katze.', wo: 'Sie sitzt unter einer Bank an der Bushaltestelle.', was: 'Die Katze miaut und zittert.', rede: ['„Ich nehme dich mit“, sagt Tim leise.', '„Ich nehme dich mit.“'], ende: 'Am Ende darf die Katze bei Tims Familie bleiben.', titel: 'Die kleine Katze' },
   { wer: 'Mila backt mit Opa einen Kuchen.', wo: 'In der kleinen Küche riecht es nach Zimt.', was: 'Auf einmal fällt die Schüssel mit dem Teig herunter.', rede: ['„Oh nein!“, ruft Mila.', '„Oh nein!“'], ende: 'Zum Schluss backen die beiden einfach Waffeln.', titel: 'Der Kuchen fällt' },
-  { wer: 'Paul baut mit seiner Schwester eine Höhle.', wo: 'Sie bauen sie im Kinderzimmer aus Decken und Stühlen.', was: 'Da klingelt es, und Oma steht vor der Tür.', rede: ['„Darf ich mit in die Höhle?“, fragt Oma.', '„Darf ich mit in die Höhle?“'], ende: 'Am Ende sitzen alle drei in der Höhle und essen Kekse.', titel: 'Die Höhle' },
+  { wer: 'Paul baut mit seiner Schwester eine Höhle.', wo: 'Sie bauen sie im Kinderzimmer aus Decken und Stühlen.', was: 'Da klingelt es, und Oma kommt zu Besuch.', rede: ['„Darf ich mit in die Höhle?“, fragt Oma.', '„Darf ich mit in die Höhle?“'], ende: 'Am Ende essen alle drei zusammen Kekse.', titel: 'Die Höhle' },
 ];
 const STORY_CHECK = [['wer', 'Man erfährt, wer in der Geschichte vorkommt.'], ['wo', 'Man erfährt, wo die Geschichte spielt.'], ['rede', 'Man weiß bei der wörtlichen Rede, wer spricht.'], ['ende', 'Die Geschichte hat einen Schluss.']];
 const STORY_TIP = { wo: 'Schreib dazu, wo die Geschichte spielt.', rede: 'Hier verstehe ich nicht, wer spricht. Schreib den Namen dazu.', ende: 'Schreib einen Schluss: Wie geht die Geschichte aus?' };

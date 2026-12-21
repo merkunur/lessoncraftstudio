@@ -77,6 +77,14 @@
    "none": "the point names no standard of these documents (\"DE BG 7.2.4 / 7.2.8\")",
    "by": "code"
   },
+  "K:estimate-with-hands-and-feet": {
+   "none": "the point names no standard of these documents (\"DE NW BG.7.2.8\")",
+   "by": "code"
+  },
+  "K:measure-material-for-crafts": {
+   "none": "the point names no standard of these documents (\"DE BG 7.2.7\")",
+   "by": "code"
+  },
   "K:which-holds-more": {
    "rows": [
     {
@@ -104,6 +112,10 @@
     }
    ],
    "by": "review"
+  },
+  "K:patterns-around-us": {
+   "none": "the point names no standard of these documents (\"DE NW BG.7.5.5\")",
+   "by": "code"
   },
   "K:count-to-30": {
    "rows": [
@@ -483,6 +495,10 @@
    ],
    "by": "review"
   },
+  "K:dice-tally-which-more-often": {
+   "none": "the point names no standard of these documents (\"DE NW BG.7.4.5\")",
+   "by": "code"
+  },
   "K:estimate": {
    "rows": [
     {
@@ -691,6 +707,10 @@
    "none": "the point names no standard of these documents (\"READINESS:harvest-table-count\")",
    "by": "code"
   },
+  "P:kitchen-lab": {
+   "none": "the point names no standard of these documents (\"READINESS:kitchen-lab\")",
+   "by": "code"
+  },
   "P:lantern-patterns": {
    "none": "the point names no standard of these documents (\"READINESS:lantern-patterns\")",
    "by": "code"
@@ -726,6 +746,10 @@
    ],
    "by": "code"
   },
+  "1:write-digits-clearly": {
+   "none": "the point names no standard of these documents (\"DE BY M1/2.1.1.7\")",
+   "by": "code"
+  },
   "1:quick-looks": {
    "rows": [
     {
@@ -735,6 +759,10 @@
     }
    ],
    "by": "review"
+  },
+  "1:quick-look-say-how": {
+   "none": "the point names no standard of these documents (\"DE BY M1/2.1.1.3\")",
+   "by": "code"
   },
   "1:subtract-cross-out": {
    "rows": [
@@ -830,6 +858,10 @@
     }
    ],
    "by": "review"
+  },
+  "1:position-words-in-pictures": {
+   "none": "the point names no standard of these documents (\"DE BY M1/2.2.1.1 / SN MA.1-2.1.1.1 / MA.1-2.1.1.3\")",
+   "by": "code"
   },
   "1:ordinal-numbers": {
    "none": "Ordinal numbers and ordinal words are not in the Common Core State Standards for Mathematics at any grade.",
@@ -1268,6 +1300,10 @@
    ],
    "by": "code"
   },
+  "1:change-money": {
+   "none": "the point names no standard of these documents (\"DE BY M1/2.3.2.3 / SN MA.1-2.3.1.3\")",
+   "by": "code"
+  },
   "1:spend-save-give": {
    "rows": [
     {
@@ -1479,6 +1515,10 @@
    ],
    "by": "code"
   },
+  "2:body-measures-and-centimetres": {
+   "none": "the point names no standard of these documents (\"DE BY M1/2.3.1.5\")",
+   "by": "code"
+  },
   "2:inches-feet-centimeters": {
    "rows": [
     {
@@ -1653,6 +1693,10 @@
    ],
    "by": "code"
   },
+  "2:cube-and-cuboid-compared": {
+   "none": "the point names no standard of these documents (\"DE BY M1/2.2.2.6\")",
+   "by": "code"
+  },
   "2:views-of-objects": {
    "none": "the point names no standard of these documents (\"DE M1/2.2.1.3\")",
    "by": "code"
@@ -1809,6 +1853,10 @@
    ],
    "by": "code"
   },
+  "2:estimate-then-calculate": {
+   "none": "the point names no standard of these documents (\"DE NW M.1.6.s1\")",
+   "by": "code"
+  },
   "2:mass-grams": {
    "rows": [
     {
@@ -1932,8 +1980,24 @@
    ],
    "by": "review"
   },
+  "2:chart-words-and-own-questions": {
+   "none": "the point names no standard of these documents (\"DE BY M1/2.4.1.3 / SN MA.1-2.4.1.4\")",
+   "by": "code"
+  },
+  "2:pocket-money-survey": {
+   "none": "the point names no standard of these documents (\"DE NW M.4.1.g1\")",
+   "by": "code"
+  },
   "2:chance-certain-possible": {
    "none": "the point names no standard of these documents (\"READINESS:chance\")",
+   "by": "code"
+  },
+  "2:find-all-combinations": {
+   "none": "the point names no standard of these documents (\"DE BY M1/2.1.3.6 / SN MA.1-2.4.3.1\")",
+   "by": "code"
+  },
+  "2:combinations-system-and-word": {
+   "none": "the point names no standard of these documents (\"DE SN MA.1-2.4.3.2 / MA.1-2.4.3.3\")",
    "by": "code"
   },
   "2:share-and-group": {
@@ -2034,6 +2098,14 @@
    ],
    "by": "code"
   },
+  "3:thousand-bundled": {
+   "none": "the point names no standard of these documents (\"DE BY M3/4.1.1.2\")",
+   "by": "code"
+  },
+  "3:represent-numbers-to-1000": {
+   "none": "the point names no standard of these documents (\"DE SN MA.3.2.1.1 / MA.3.2.2.2 / MA.3.2.3.2\")",
+   "by": "code"
+  },
   "3:place-value-to-100000": {
    "rows": [
     {
@@ -2097,6 +2169,10 @@
    ],
    "by": "review"
   },
+  "3:explain-written-addition": {
+   "none": "the point names no standard of these documents (\"DE NW M.1.5.k1\")",
+   "by": "code"
+  },
   "3:estimate-by-rounding": {
    "rows": [
     {
@@ -2114,6 +2190,10 @@
   },
   "3:choose-method-exact-or-estimate": {
    "none": "the point names no standard of these documents (\"DE M.1.7.k1\")",
+   "by": "code"
+  },
+  "3:check-results": {
+   "none": "the point names no standard of these documents (\"DE SN MA.3.2.4.3 / MA.3.2.11.2\")",
    "by": "code"
   },
   "3:magic-squares": {
@@ -2211,6 +2291,10 @@
    ],
    "by": "review"
   },
+  "3:operation-words": {
+   "none": "the point names no standard of these documents (\"DE NW M.1.2.k1\")",
+   "by": "code"
+  },
   "3:multiply-multiples-of-10": {
    "rows": [
     {
@@ -2245,6 +2329,10 @@
    ],
    "by": "code"
   },
+  "3:misleading-charts": {
+   "none": "the point names no standard of these documents (\"DE M.5.1.3\")",
+   "by": "code"
+  },
   "3:thermometer": {
    "rows": [
     {
@@ -2265,6 +2353,14 @@
    ],
    "by": "review"
   },
+  "3:weights-benchmarks-weighing": {
+   "none": "the point names no standard of these documents (\"DE SN MA.3.3.4.2 / MA.3.3.4.3 / MA.3.3.4.4\")",
+   "by": "code"
+  },
+  "3:weight-word-problems": {
+   "none": "the point names no standard of these documents (\"DE SN MA.3.3.4.6\")",
+   "by": "code"
+  },
   "3:kilometres-and-metres": {
    "rows": [
     {
@@ -2283,6 +2379,10 @@
      "grade": "4"
     }
    ],
+   "by": "code"
+  },
+  "3:quantity-and-price": {
+   "none": "the point names no standard of these documents (\"DE M.3.2.1 / M.3.2.3 / SN MA.3.3.1.2\")",
    "by": "code"
   },
   "3:convert-and-order-quantities": {
@@ -2352,6 +2452,10 @@
    ],
    "by": "code"
   },
+  "3:does-the-result-fit": {
+   "none": "the point names no standard of these documents (\"DE SN MA.3.2.12.3\")",
+   "by": "code"
+  },
   "3:order-of-operations": {
    "none": "the point names no standard of these documents (\"DE MA.3.2.9.2\")",
    "by": "code"
@@ -2407,6 +2511,10 @@
   },
   "3:word-problems-with-sketch": {
    "none": "the point names no standard of these documents (\"DE M3/4.3.3.2\")",
+   "by": "code"
+  },
+  "3:invent-word-problems": {
+   "none": "the point names no standard of these documents (\"DE NW M.3.2.k4\")",
    "by": "code"
   },
   "3:input-output": {
@@ -2475,6 +2583,10 @@
   },
   "3:timetables": {
    "none": "the point names no standard of these documents (\"DE M3/4.4.1.4\")",
+   "by": "code"
+  },
+  "3:questions-about-data": {
+   "none": "the point names no standard of these documents (\"DE BY M3/4.4.1.3 / SN MA.3.4.2.1\")",
    "by": "code"
   },
   "3:unit-squares": {
@@ -2576,6 +2688,10 @@
    ],
    "by": "code"
   },
+  "3:geodreieck-parallel-perpendicular": {
+   "none": "the point names no standard of these documents (\"DE SN MA.3.1.2\")",
+   "by": "code"
+  },
   "3:classify-quadrilaterals": {
    "rows": [
     {
@@ -2596,8 +2712,24 @@
    ],
    "by": "review"
   },
+  "3:sort-solids-and-models": {
+   "none": "the point names no standard of these documents (\"DE BY M3/4.2.2.2 / NW M.2.3.k1 / SN MA.3.1.5.4\")",
+   "by": "code"
+  },
+  "3:views-of-solids": {
+   "none": "the point names no standard of these documents (\"DE SN MA.3.1.5.3\")",
+   "by": "code"
+  },
   "3:cube-nets-and-tipping": {
    "none": "the point names no standard of these documents (\"DE M3/4.2.2.3\")",
+   "by": "code"
+  },
+  "3:cube-and-cuboid-nets": {
+   "none": "the point names no standard of these documents (\"DE BY M3/4.2.2.3 / SN MA.3.1.6.3\")",
+   "by": "code"
+  },
+  "3:cube-buildings-plans": {
+   "none": "the point names no standard of these documents (\"DE NW M.2.3.k2 / SN MA.3.1.1.3\")",
    "by": "code"
   },
   "3:symmetry": {
@@ -2608,6 +2740,10 @@
      "grade": "4"
     }
    ],
+   "by": "code"
+  },
+  "3:draw-mirror-images": {
+   "none": "the point names no standard of these documents (\"DE BY M3/4.2.3.3 / NW M.2.4.k1\")",
    "by": "code"
   },
   "3:frieze-patterns-tilings": {
@@ -2746,8 +2882,16 @@
    "none": "the point names no standard of these documents (\"READINESS:combinatorics\")",
    "by": "code"
   },
+  "3:pairings-and-codes": {
+   "none": "the point names no standard of these documents (\"DE SN MA.3.4.3.2\")",
+   "by": "code"
+  },
   "3:chance-more-likely": {
    "none": "the point names no standard of these documents (\"READINESS:chance\")",
+   "by": "code"
+  },
+  "3:chance-experiments": {
+   "none": "the point names no standard of these documents (\"DE BY M3/4.4.2.2 / SN MA.3.4.4.2\")",
    "by": "code"
   },
   "3:volume-cubes": {
@@ -2823,6 +2967,10 @@
   "K:books-screens-sounds": {
    "none": "The Common Core names no Kindergarten standard on what print, sound and screen texts use; SL.K.2 asks only to understand information presented through media.",
    "by": "review"
+  },
+  "K:my-favourite-media": {
+   "none": "the point names no standard of these documents (\"DE BG 10.2.4\")",
+   "by": "code"
   },
   "K:print-around-us": {
    "none": "the point names no standard of these documents (\"READINESS:print-around-us\")",
@@ -4254,6 +4402,14 @@
    ],
    "by": "code"
   },
+  "1:flash-words": {
+   "none": "the point names no standard of these documents (\"DE D.3.1.s2 / DE.1-2.3.2.4\")",
+   "by": "code"
+  },
+  "1:write-function-words": {
+   "none": "the point names no standard of these documents (\"DE DE.1-2.2.7\")",
+   "by": "code"
+  },
   "1:word-families-syllable-reading": {
    "rows": [
     {
@@ -4546,6 +4702,10 @@
     }
    ],
    "by": "review"
+  },
+  "1:my-reading-story": {
+   "none": "the point names no standard of these documents (\"DE D1/2.2.1.1\")",
+   "by": "code"
   },
   "1:connections-and-comments": {
    "none": "The Common Core names no K-3 standard for connections to one's own life, to other texts and to the world.",
@@ -5051,6 +5211,10 @@
    "none": "the point names no standard of these documents (\"READINESS:read-picture-instructions\")",
    "by": "code"
   },
+  "1:writing-tells-something": {
+   "none": "the point names no standard of these documents (\"DE DE.1-2.3.1.1\")",
+   "by": "code"
+  },
   "1:main-topic-key-details": {
    "rows": [
     {
@@ -5220,6 +5384,10 @@
    ],
    "by": "review"
   },
+  "2:word-groups": {
+   "none": "the point names no standard of these documents (\"DE DE.1-2.5.7.3\")",
+   "by": "code"
+  },
   "2:join-with-and-or": {
    "rows": [
     {
@@ -5238,8 +5406,16 @@
    "none": "A Grade 2 cursive lesson does not address a standard about printing letters, and Common Core has no cursive standard to go beyond.",
    "by": "review"
   },
+  "2:writing-tools-and-legible-script": {
+   "none": "the point names no standard of these documents (\"DE D1/2.3.1.6 / DE.1-2.2.1.3 / DE.1-2.2.2.2\")",
+   "by": "code"
+  },
   "2:copy-correctly": {
    "none": "the point names no standard of these documents (\"READINESS:copy-correctly\")",
+   "by": "code"
+  },
+  "2:fair-copy": {
+   "none": "the point names no standard of these documents (\"DE D1/2.3.3.6\")",
    "by": "code"
   },
   "2:cloze-context": {
@@ -5333,6 +5509,10 @@
   },
   "2:predict-and-check": {
    "none": "the point names no standard of these documents (\"READINESS:predict-and-check\")",
+   "by": "code"
+  },
+  "2:what-i-knew-what-i-learned": {
+   "none": "the point names no standard of these documents (\"DE D1/2.2.4.2 / D1/2.2.3.9\")",
    "by": "code"
   },
   "2:hard-words-detective": {
@@ -5490,6 +5670,10 @@
   },
   "2:spelling-talk": {
    "none": "the point names no standard of these documents (\"READINESS:spelling-talk\")",
+   "by": "code"
+  },
+  "2:practise-learning-words": {
+   "none": "the point names no standard of these documents (\"DE D1/2.4.4.1 / DE.1-2.2.6.1 / DE.1-2.2.6.2\")",
    "by": "code"
   },
   "2:synonyms": {
@@ -5679,9 +5863,17 @@
    ],
    "by": "code"
   },
+  "2:spell-frequent-words": {
+   "none": "the point names no standard of these documents (\"DE D1/2.4.4.6\")",
+   "by": "code"
+  },
   "2:read-cursive": {
    "none": "Common Core has no standard for reading cursive script; RF.2.3 is about phonics and word analysis, not letter style.",
    "by": "review"
+  },
+  "2:read-aloud-with-marks": {
+   "none": "the point names no standard of these documents (\"DE D1/2.2.4.7 / DE.1-2.4.6.2\")",
+   "by": "code"
   },
   "2:compound-words": {
    "rows": [
@@ -5831,6 +6023,10 @@
      "grade": "2"
     }
    ],
+   "by": "code"
+  },
+  "2:feedback-and-writing-goal": {
+   "none": "the point names no standard of these documents (\"DE D1/2.1.2.6 / D1/2.3.3.1 / D1/2.3.3.2 / D1/2.3.3.4\")",
    "by": "code"
   },
   "2:publish-and-share": {
@@ -6035,6 +6231,10 @@
   },
   "2:spoken-and-written-language": {
    "none": "the point names no standard of these documents (\"READINESS:spoken-and-written-language\")",
+   "by": "code"
+  },
+  "2:everyday-and-school-language": {
+   "none": "the point names no standard of these documents (\"DE D1/2.4.2.1 / DE.1-2.1.1.4 / DE.1-2.5.2.1\")",
    "by": "code"
   },
   "2:plan-informative-piece": {
@@ -6248,6 +6448,14 @@
    "none": "the point names no standard of these documents (\"DE D.4.1.s1 / s2 / k1 / DE.3.5.2.1\")",
    "by": "code"
   },
+  "2:talk-about-my-learning": {
+   "none": "the point names no standard of these documents (\"DE D1/2.1.4.2 / D1/2.1.4.4 / D1/2.1.4.7\")",
+   "by": "code"
+  },
+  "2:my-practice-plan": {
+   "none": "the point names no standard of these documents (\"DE D1/2.1.4.6 / D1/2.1.4.3\")",
+   "by": "code"
+  },
   "2:formal-and-informal-english": {
    "rows": [
     {
@@ -6384,12 +6592,20 @@
    "none": "the point names no standard of these documents (\"READINESS:spell-common-words\")",
    "by": "code"
   },
+  "3:frequent-words-by-heart": {
+   "none": "the point names no standard of these documents (\"DE DE.3.2.6\")",
+   "by": "code"
+  },
   "3:double-consonant-or-ie": {
    "none": "the point names no standard of these documents (\"DE D3/4.4.4.a.2\")",
    "by": "code"
   },
   "3:derive-from-the-word-stem": {
    "none": "the point names no standard of these documents (\"DE D3/4.4.4.b.1\")",
+   "by": "code"
+  },
+  "3:lengthen-for-every-case": {
+   "none": "the point names no standard of these documents (\"DE D3/4.4.4.2 / D3/4.4.4.d.2\")",
    "by": "code"
   },
   "3:adding-endings-spelling": {
@@ -6435,6 +6651,10 @@
     }
    ],
    "by": "review"
+  },
+  "3:compound-nouns-and-linking-letters": {
+   "none": "the point names no standard of these documents (\"DE D3/4.4.3.4 / DE.3.5.6.1 / D3/4.4.4.d.1\")",
+   "by": "code"
   },
   "3:words-that-sound-alike": {
    "none": "the point names no standard of these documents (\"READINESS:words-that-sound-alike\")",
@@ -6530,6 +6750,10 @@
   },
   "3:prefix-stem-suffix": {
    "none": "the point names no standard of these documents (\"DE D3/4.4.3.1\")",
+   "by": "code"
+  },
+  "3:superordinate-words": {
+   "none": "the point names no standard of these documents (\"DE DE.3.5.7.3\")",
    "by": "code"
   },
   "3:root-clue-to-new-word": {
@@ -6701,6 +6925,10 @@
    "none": "the point names no standard of these documents (\"READINESS:choose-a-book\")",
    "by": "code"
   },
+  "3:find-a-book-in-the-library": {
+   "none": "the point names no standard of these documents (\"DE D3/4.2.1.10\")",
+   "by": "code"
+  },
   "3:chapter-book-log": {
    "none": "The Common Core names no standard for choosing one's own chapter book and keeping a reading log; RL.3.10 asks for reading grade-level texts proficiently.",
    "by": "review"
@@ -6803,6 +7031,18 @@
   },
   "3:feedback-on-a-talk": {
    "none": "the point names no standard of these documents (\"READINESS:feedback-on-a-talk\")",
+   "by": "code"
+  },
+  "3:compare-solutions-and-team-feedback": {
+   "none": "the point names no standard of these documents (\"DE D3/4.1.4.2 / D3/4.1.4.3\")",
+   "by": "code"
+  },
+  "3:describe-thinking-steps": {
+   "none": "the point names no standard of these documents (\"DE D3/4.1.4.1\")",
+   "by": "code"
+  },
+  "3:clear-up-misunderstandings": {
+   "none": "the point names no standard of these documents (\"DE D.4.1.k1 / DE.3.5.2.1\")",
    "by": "code"
   },
   "3:tone-and-body-language": {
@@ -7191,6 +7431,10 @@
    ],
    "by": "code"
   },
+  "3:sentence-types-and-effect": {
+   "none": "the point names no standard of these documents (\"DE D3/4.4.3.9\")",
+   "by": "code"
+  },
   "3:complete-sentences-with-detail": {
    "rows": [
     {
@@ -7463,6 +7707,10 @@
    ],
    "by": "review"
   },
+  "3:dialect-colloquial-standard": {
+   "none": "the point names no standard of these documents (\"DE DE.3.1.2.3\")",
+   "by": "code"
+  },
   "3:chapters-scenes-stanzas": {
    "rows": [
     {
@@ -7516,8 +7764,16 @@
    ],
    "by": "review"
   },
+  "3:read-aloud-in-tandem": {
+   "none": "the point names no standard of these documents (\"DE D.3.1.k1 / DE.3.3.1.2\")",
+   "by": "code"
+  },
   "3:read-aloud-to-an-audience": {
    "none": "the point names no standard of these documents (\"READINESS:read-aloud-to-an-audience\")",
+   "by": "code"
+  },
+  "3:measure-reading-fluency": {
+   "none": "the point names no standard of these documents (\"DE D3/4.2.2.5 / D3/4.2.2.6\")",
    "by": "code"
   },
   "3:freeze-frames": {
@@ -9799,6 +10055,10 @@
    "none": "the point names no standard of these documents (\"READINESS:festivals-of-the-world\")",
    "by": "code"
   },
+  "K:songs-from-around-the-world": {
+   "none": "the point names no standard of these documents (\"DE BG 6.6.3\")",
+   "by": "code"
+  },
   "K:food-from-around-the-world": {
    "none": "the point names no standard of these documents (\"DE BG 3.6.5\")",
    "by": "code"
@@ -9928,6 +10188,14 @@
   },
   "K:big-questions": {
    "none": "the point names no standard of these documents (\"DE BG 6.1.2 / 6.1.3 / 6.5.2\")",
+   "by": "code"
+  },
+  "K:many-answers-to-big-questions": {
+   "none": "the point names no standard of these documents (\"DE BG 6.2.2\")",
+   "by": "code"
+  },
+  "P:pictures-of-the-great": {
+   "none": "the point names no standard of these documents (\"READINESS:pictures-of-the-great\")",
    "by": "code"
   },
   "K:transport-flying": {

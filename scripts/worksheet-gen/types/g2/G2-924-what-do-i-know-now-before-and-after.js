@@ -6,3 +6,5 @@ module.exports = makeLitC4Type({
   i18n: { en: { title: "What Do I Know Now? Before and After (German)", instruction: "Tick what is new for Tom and what is really in the text." } },
   skillSentence: { de: { full: "Die Kinder notieren vor dem Lesen, was sie schon wissen, schreiben danach das Neue dazu und schauen zurück, was beim Verstehen geholfen hat.", short: "Vorher wissen, nachher Neues dazulernen." } },
 });
+// its German check cards (2026-12-21): scripts/worksheet-gen/types/_shared/de-check-items-g5c4.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G2-924'));

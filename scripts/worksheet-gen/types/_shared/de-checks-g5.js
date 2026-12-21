@@ -55,6 +55,19 @@ function picHtml(p, px) {
 const TICK = (s) => `<svg width="${s}" height="${s}" viewBox="0 0 40 40" aria-label="stimmt"><circle cx="20" cy="20" r="18" fill="#E8F5EC" stroke="#2E8B57" stroke-width="3"/><path d="M11 21 L18 28 L30 13" fill="none" stroke="#2E8B57" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const CROSS = (s) => `<svg width="${s}" height="${s}" viewBox="0 0 40 40" aria-label="stimmt nicht"><circle cx="20" cy="20" r="18" fill="#FBEAEA" stroke="#C0392B" stroke-width="3"/><path d="M13 13 L27 27 M27 13 L13 27" fill="none" stroke="#C0392B" stroke-width="5" stroke-linecap="round"/></svg>`;
 
+/** (2026-12-21, the Denken units) a grid of pictures, as en-checks.js draws it: rows; null is an empty box, '?' the box
+ *  the question asks about, '-' a line between two rows, { p: 'theme/noun', z: 0.5 } a picture at a share of the box.
+ *  Only a page whose type has a grid item carries GRID_CSS, so every other German check page stays as it was. */
+const GRID_CSS = `
+[data-dec] .g5-grid{display:flex;flex-direction:column;gap:4px;align-self:flex-start;padding:6px;border:2px solid #C8BFAE;border-radius:12px;background:#FFFDF8}
+[data-dec] .g5-grid .g5-row{display:flex;gap:4px}
+[data-dec] .g5-grid .g5-cell{box-sizing:border-box;display:flex;align-items:center;justify-content:center;border:1.5px solid #E3DACB;border-radius:6px;background:#FFFFFF;font-family:'Nunito',sans-serif;font-weight:800;color:${KIT.INK}}
+[data-dec] .g5-grid .g5-gap{border-style:dashed;border-color:#B5A88F;background:#FBF7EE}
+[data-dec] .g5-grid .g5-sep{height:0;border-top:2px dashed #C8BFAE;margin:4px 0}`;
+function gridHtml(rows, px) {
+  return '<div class="g5-grid">' + rows.map((r) => (r === '-' ? '<div class="g5-sep"></div>' : '<div class="g5-row">' + r.map((c) => `<span class="g5-cell${c == null || c === '?' ? ' g5-gap' : ''}" style="width:${px + 6}px;height:${px + 6}px;font-size:${Math.round(px * 0.6)}px">${c == null ? '' : c === '?' ? '?' : typeof c === 'object' ? KIT.picImg(keyOf(c.p), Math.round(px * c.z)) : KIT.picImg(keyOf(c), px)}</span>`).join('') + '</div>')).join('') + '</div>';
+}
+
 const ITEMS = {};        // type id → its items
 const MAKERS = {};       // type id → (rng, level) → cards
 const COL = {};          // type id → true when its word options stand in a column
@@ -89,9 +102,9 @@ function card(rng, it, col) {
   }
   if (opts.filter((o) => o.ok).length !== 1) throw new Error('de-checks-g5: a card needs exactly one right option');
   const right = it.pics ? wordOf(it.pics[0]) : it.yn !== undefined ? (it.yn ? 'stimmt' : 'stimmt nicht') : it.right;
-  const body = `${KIT.p(KIT.esc(it.q), 'dec-q')}${it.s ? `<div class="g5-s">${KIT.esc(it.s)}</div>` : ''}<div class="dec-opts${col && !row ? ' col' : ''}${row ? ' g5-pics' : ''}">${opts.map(KIT.opt).join('')}</div>`;
+  const body = `${KIT.p(KIT.esc(it.q), 'dec-q')}${it.grid ? gridHtml(it.grid, it.gpx || 34) : ''}${it.s ?`<div class="g5-s">${KIT.esc(it.s)}</div>` : ''}<div class="dec-opts${col && !row ? ' col' : ''}${row ? ' g5-pics' : ''}">${opts.map(KIT.opt).join('')}</div>`;
   // (the item is named on the card: two cards that ask «Stimmt das?» about two different sentences are two tasks)
-  const attrs = `data-g5-item="${hash(it.q + '|' + (it.s || '') + '|' + (it.f ? keyOf(it.f) : '') + '|' + right)}"`;
+  const attrs = `data-g5-item="${hash(it.q + '|' + (it.s || '') + '|' + (it.f ? keyOf(it.f) : '') + '|' + right + (it.grid ? '|' + JSON.stringify(it.grid) : ''))}"`;
   if (!it.f) return KIT.card(`<div style="display:flex;flex-direction:column;gap:8px">${body}</div>`, attrs);
   return KIT.card(`<div style="display:flex;align-items:center;gap:14px">${picHtml(it.f, it.fpx || FIG_PX)}<div style="display:flex;flex-direction:column;gap:8px;min-width:0;flex:1">${body}</div></div>`, attrs);
 }
@@ -101,7 +114,7 @@ function reg(id, list) {
   const items = list.map((x) => norm(id, x));
   const asked = new Set();
   for (const it of items) {
-    const k = it.q + '|' + (it.s || '') + '|' + (it.f ? keyOf(it.f) : '') + '|' + (it.pics ? it.pics.map(keyOf).sort().join() : '') + '|' + (it.right !== undefined ? [it.right].concat(it.wrong || []).sort().join('/') : '');
+    const k = it.q + '|' + (it.s || '') + '|' + (it.f ? keyOf(it.f) : '') + '|' + (it.pics ? it.pics.map(keyOf).sort().join() : '') + '|' + (it.right !== undefined ? [it.right].concat(it.wrong || []).sort().join('/') : '') + (it.grid ? '|' + JSON.stringify(it.grid) : '');
     if (asked.has(k)) throw new Error('de-checks-g5 ' + id + ': the same question twice: ' + k);
     asked.add(k);
   }
@@ -122,6 +135,8 @@ function load() {
   require('./de-check-items-g5k.js')(api);
   require('./de-check-items-g5s.js')(api);
   require('./de-check-items-g5g.js')(api);
+  require('./de-check-items-g5t.js')(api);
+  require('./de-check-items-g5c4.js')(api);
 }
 
 function page(id, args, ctx) {
@@ -134,7 +149,7 @@ function page(id, args, ctx) {
     const items = hard ? all.filter((it) => (lv === 3) === (it.lv === 3)) : all;
     cards = rng.shuffle(items.slice()).map((it) => card(rng, it, COL[id]));
   }
-  return KIT.page(cards, { cols: 1, css: CSS });
+  return KIT.page(cards, { cols: 1, css: CSS + ((ITEMS[id] || []).some((it) => it.grid) ? GRID_CSS : '') });
 }
 
 /** the hook of a type: these cards in German; every other language as before (see the header) */

@@ -1171,6 +1171,12 @@ module.exports = function (api) {
     ['Zwei Kinder messen dieselbe Bank mit Stiften. Ein Stift ist lang, einer kurz. Wer braucht mehr Stifte?', 'das Kind mit dem kurzen Stift', 'das Kind mit dem langen Stift', 'beide brauchen gleich viele'],
     ['Beim Messen mit Büroklammern legst du sie …', 'ohne Lücken hintereinander', 'mit großen Lücken', 'übereinander'],
     ['Womit misst du am besten, wie lang ein Radiergummi ist?', 'mit dem Lineal', 'mit dem Maßband für den Schulhof', 'mit Schritten'],
+    ['Ein Schrank ist 6 Spannen von Papa breit. Wie viele Spannen braucht Ben mit seiner kleineren Hand ungefähr?', 'mehr als 6', 'weniger als 6', 'genau 6'],
+    ['Mama misst das Sofa mit Spannen: 7 Spannen. Wie viele Spannen braucht Emma mit ihrer kleineren Hand ungefähr?', 'mehr als 7', 'weniger als 7', 'genau 7'],
+    ['Das Bett ist 9 Fußlängen von Oma lang. Wie viele Fußlängen braucht Paul mit seinen kleineren Füßen ungefähr?', 'mehr als 9', 'weniger als 9', 'genau 9'],
+    ['Jonas misst die Tafel mit Spannen: 10 Spannen. Seine Lehrerin hat eine größere Hand. Wie viele Spannen braucht sie ungefähr?', 'weniger als 10', 'mehr als 10', 'genau 10'],
+    ['Zwei Kinder messen dasselbe Regal: eins mit Stiften, eins mit Radiergummis. Ein Radiergummi ist kürzer als ein Stift. Wer braucht mehr?', 'das Kind mit den Radiergummis', 'das Kind mit den Stiften', 'beide brauchen gleich viele'],
+    ['Zwei Kinder messen denselben Tisch mit dem Maßband. Warum kommen beide auf dieselbe Zahl?', 'Ein Zentimeter ist auf jedem Maßband gleich lang.', 'Die Kinder sind gleich groß.', 'Der Tisch ist ganz neu.'],
   ]);
   reg('G2-969', [
     ['Kann das stimmen? „Eine Tür ist etwa 2 m hoch.“', 'Ja, das kann stimmen.', 'Nein, sie ist etwa 2 cm hoch.', 'Nein, sie ist etwa 20 m hoch.'],
@@ -1185,6 +1191,12 @@ module.exports = function (api) {
     ['Ein Lied singen dauert etwa …', '3 Minuten', '3 Sekunden', '3 Stunden'],
     ['Ein Ei hart kochen dauert etwa …', '10 Minuten', '10 Sekunden', '10 Stunden'],
     ['Ein Kinderfilm im Kino dauert etwa …', '90 Minuten', '90 Sekunden', '9 Stunden'],
+    ['Frühstücken dauert etwa …', '20 Minuten', '20 Sekunden', '20 Tage'],
+    ['Ein Kinderbuch kostet etwa …', '10 €', '10 ct', '1000 €'],
+    ['Ein Schultisch ist etwa … hoch.', '70 cm', '70 m', '7 mm'],
+    ['Die Sommerferien dauern etwa …', '6 Wochen', '6 Minuten', '6 Stunden'],
+    ['Eine Kugel Eis kostet etwa …', '1 € 50 ct', '150 €', '15 ct'],
+    ['Eine Fahrt mit dem Bus zur Schule dauert etwa …', '15 Minuten', '15 Sekunden', '15 Tage'],
   ]);
   reg('G2-970', [
     ['Wie viele Cent sind ein Euro?', '100 ct', '10 ct', '1000 ct'],
@@ -1196,6 +1208,14 @@ module.exports = function (api) {
     ['Wie viel sind 1 € 5 ct in Cent?', '105 ct', '150 ct', '15 ct'],
     ['Wie viele Minuten sind eine Viertelstunde?', '15 Minuten', '25 Minuten', '4 Minuten'],
     ['Wie viel sind 450 ct in Euro und Cent?', '4 € 50 ct', '45 € 0 ct', '40 € 5 ct'],
+    ['Wie viel sind 3 € 20 ct in Cent?', '320 ct', '32 ct', '3020 ct'],
+    ['Wie viel sind 500 ct in Euro?', '5 €', '50 €', '500 €'],
+    ['Wie viele Minuten sind 3 Stunden?', '180 Minuten', '300 Minuten', '90 Minuten'],
+    ['Wie viel sind 1 € 70 ct in Cent?', '170 ct', '107 ct', '17 ct'],
+    ['Wie viel sind 650 ct in Euro und Cent?', '6 € 50 ct', '65 € 0 ct', '60 € 5 ct'],
+    ['Wie viele Minuten sind eine Dreiviertelstunde?', '45 Minuten', '34 Minuten', '75 Minuten'],
+    ['Wie viele Minuten sind eineinhalb Stunden?', '90 Minuten', '130 Minuten', '60 Minuten'],
+    ['Wie viel sind 2 € 5 ct in Cent?', '205 ct', '250 ct', '25 ct'],
   ]);
   // g3-raum-und-form
   reg('G3-997', [

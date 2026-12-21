@@ -232,8 +232,8 @@
    "subject": "math",
    "title": "Zahlen bis 20: Zehner, Einer und Zahlenstrahl",
    "metaTitle": "Mathe Klasse 1: Zahlen bis 20 – Zehner, Einer und Zahlenstrahl",
-   "metaDescription": "Vier Wochen Mathe Klasse 1: 6 Stunden zu den Zahlen bis 20 in zwei Zehnerfeldern, zur Zahl des Tages von 11 bis 19, zu Zahlwörtern bis zwanzig und zum Zahlenstrahl.",
-   "weeks": 4,
+   "metaDescription": "Fünf Wochen Mathe Klasse 1: 6 Stunden zu den Zahlen bis 20 in zwei Zehnerfeldern, zur Zahl des Tages von 11 bis 19, zu Zahlwörtern bis zwanzig und zum Zahlenstrahl.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "K:teen-numbers",
@@ -1381,8 +1381,8 @@
    "subject": "math",
    "title": "Runden und schriftlich rechnen bis 1000",
    "metaTitle": "Mathe Klasse 3: Runden und schriftlich rechnen bis 1000",
-   "metaDescription": "Fünf Wochen Mathe Klasse 3: 8 Stunden zum Runden auf Zehner und Hunderter, zum Überschlagen und zum schriftlichen Addieren und Subtrahieren ohne und mit Übertrag.",
-   "weeks": 5,
+   "metaDescription": "Sechs Wochen Mathe Klasse 3: 8 Stunden zum Runden auf Zehner und Hunderter, zum Überschlagen und zum schriftlichen Addieren und Subtrahieren ohne und mit Übertrag.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "2:round-to-ten",
@@ -1600,8 +1600,8 @@
    "subject": "math",
    "title": "Längen und Geld: Millimeter, Kilometer und Kommaschreibweise",
    "metaTitle": "Mathe Klasse 3: Längen und Geld | Unterrichtseinheit",
-   "metaDescription": "Vier Wochen Mathe Klasse 3: 6 Stunden zu Millimetern und Kilometern, zur Kommaschreibweise bei Euro und Cent, zum Überschlagen beim Einkaufen und zu Preistabellen.",
-   "weeks": 4,
+   "metaDescription": "Fünf Wochen Mathe Klasse 3: 6 Stunden zu Millimetern und Kilometern, zur Kommaschreibweise bei Euro und Cent, zum Überschlagen beim Einkaufen und zu Preistabellen.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "2:measure-with-ruler",
@@ -1693,8 +1693,8 @@
    "subject": "math",
    "title": "Zeit, Temperatur, Gewicht und Hohlmaße",
    "metaTitle": "Mathe Klasse 3: Zeit, Temperatur, Gewicht und Hohlmaße",
-   "metaDescription": "Fünf Wochen Mathe Klasse 3: 7 Stunden zur Uhr auf die Minute genau, zur 24-Stunden-Zeit, zu Zeitspannen, zum Thermometer, zu Millilitern und Gramm.",
-   "weeks": 5,
+   "metaDescription": "Sechs Wochen Mathe Klasse 3: 7 Stunden zur Uhr auf die Minute genau, zur 24-Stunden-Zeit, zu Zeitspannen, zum Thermometer, zu Millilitern und Gramm.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "3:time-to-minute",
@@ -1830,8 +1830,8 @@
    "subject": "math",
    "title": "Rechte Winkel, Vierecke, Symmetrie und Diagramme",
    "metaTitle": "Mathe Klasse 3: Rechte Winkel, Vierecke, Symmetrie und Diagramme",
-   "metaDescription": "Sechs Wochen Mathe Klasse 3: 9 Stunden zu rechten Winkeln, Rechtecken und Quadraten, Spiegelachsen, Diagrammen mit Skala und zur Wahrscheinlichkeit.",
-   "weeks": 6,
+   "metaDescription": "Acht Wochen Mathe Klasse 3: 9 Stunden zu rechten Winkeln, Rechtecken und Quadraten, Spiegelachsen, Diagrammen mit Skala und zur Wahrscheinlichkeit.",
+   "weeks": 8,
    "lessons": [
     {
      "point": "3:right-angles",
@@ -1958,8 +1958,8 @@
    "subject": "literacy",
    "title": "Ankommen: zuhören, erzählen und Laute hören",
    "metaTitle": "Deutsch Klasse 1: Ankommen – zuhören, erzählen und Laute hören",
-   "metaDescription": "Fünf Wochen Deutsch Klasse 1: 7 Stunden zu Gesprächsregeln, dem Sprachenporträt, Schwungübungen, Reimen, Silben und Anlauten, jede mit Lehrerhinweis.",
-   "weeks": 5,
+   "metaDescription": "Sechs Wochen Deutsch Klasse 1: 7 Stunden zu Gesprächsregeln, dem Sprachenporträt, Schwungübungen, Reimen, Silben und Anlauten, jede mit Lehrerhinweis.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "1:talk-rules",
@@ -2690,8 +2690,8 @@
    "subject": "literacy",
    "title": "Miteinander sprechen und zuhören",
    "metaTitle": "Deutsch Klasse 2: Miteinander sprechen und zuhören",
-   "metaDescription": "Fünf Wochen Deutsch Klasse 2: 5 Stunden zu Rückfragen, Zuhören mit Hörauftrag, Gesprächsrollen, Stimme und Wirkung und höflichen Bitten, jede mit Lehrerhinweis.",
-   "weeks": 5,
+   "metaDescription": "Sechs Wochen Deutsch Klasse 2: 5 Stunden zu Rückfragen, Zuhören mit Hörauftrag, Gesprächsrollen, Stimme und Wirkung und höflichen Bitten, jede mit Lehrerhinweis.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "2:ask-to-clarify",
@@ -3137,8 +3137,8 @@
    "subject": "literacy",
    "title": "Rechtschreibstrategien: nachdenken und merken",
    "metaTitle": "Deutsch Klasse 2: Rechtschreibstrategien – nachdenken und merken",
-   "metaDescription": "Vier Wochen Deutsch Klasse 2: 8 Stunden zu Verlängern und Ableiten, doppelten Mitlauten, ck und tz, ie, Dehnungs-h, ß und dem Rechtschreibgespräch.",
-   "weeks": 4,
+   "metaDescription": "Fünf Wochen Deutsch Klasse 2: 8 Stunden zu Verlängern und Ableiten, doppelten Mitlauten, ck und tz, ie, Dehnungs-h, ß und dem Rechtschreibgespräch.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "2:lengthen-to-spell",
@@ -3454,8 +3454,8 @@
    "subject": "literacy",
    "title": "Erzählen, einladen und Briefe schreiben",
    "metaTitle": "Deutsch Klasse 2: Erzählen, einladen und Briefe schreiben",
-   "metaDescription": "Vier Wochen Deutsch Klasse 2: 6 Stunden zum Erzählen eines Erlebnisses, zu Anfang und Ende, zum Überarbeiten, zur Schreibkonferenz und zum Brief.",
-   "weeks": 4,
+   "metaDescription": "Fünf Wochen Deutsch Klasse 2: 6 Stunden zum Erzählen eines Erlebnisses, zu Anfang und Ende, zum Überarbeiten, zur Schreibkonferenz und zum Brief.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "2:true-story-plan-draft",
@@ -3550,8 +3550,8 @@
    "subject": "literacy",
    "title": "Gedichte und flüssig lesen",
    "metaTitle": "Deutsch Klasse 2: Gedichte und flüssig lesen",
-   "metaDescription": "Vier Wochen Deutsch Klasse 2: 6 Stunden zu Strophe, Vers und Reim, zum Auswendiglernen, zum Lesen in Sinnschritten und zum Verstehen kurzer Texte.",
-   "weeks": 4,
+   "metaDescription": "Fünf Wochen Deutsch Klasse 2: 6 Stunden zu Strophe, Vers und Reim, zum Auswendiglernen, zum Lesen in Sinnschritten und zum Verstehen kurzer Texte.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "2:poem-parts",
@@ -3640,8 +3640,8 @@
    "subject": "literacy",
    "title": "Gespräche führen: Klassenrat, Meinung und Diskussion",
    "metaTitle": "Deutsch Klasse 3: Gespräche führen – Klassenrat, Meinung, Diskussion",
-   "metaDescription": "Sechs Wochen Deutsch Klasse 3: 8 Stunden zum Klassenrat, zu Ich-Botschaften, zum Diskutieren, zum Zuhören, zu du oder Sie und zum Sprachvergleich.",
-   "weeks": 6,
+   "metaDescription": "Sieben Wochen Deutsch Klasse 3: 8 Stunden zum Klassenrat, zu Ich-Botschaften, zum Diskutieren, zum Zuhören, zu du oder Sie und zum Sprachvergleich.",
+   "weeks": 7,
    "lessons": [
     {
      "point": "3:class-council",
@@ -3866,8 +3866,8 @@
    "subject": "literacy",
    "title": "Wortarten genauer: Zeitformen und Steigerung",
    "metaTitle": "Deutsch Klasse 3: Wortarten genauer – Zeitformen und Steigerung",
-   "metaDescription": "Vier Wochen Deutsch Klasse 3: 6 Stunden zu Präsens und Präteritum, unregelmäßigen Verben, Perfekt, Adjektiven mit -ig und -lich und ihrer Steigerung.",
-   "weeks": 4,
+   "metaDescription": "Fünf Wochen Deutsch Klasse 3: 6 Stunden zu Präsens und Präteritum, unregelmäßigen Verben, Perfekt, Adjektiven mit -ig und -lich und ihrer Steigerung.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "3:past-tense-verbs",
@@ -3954,8 +3954,8 @@
    "subject": "literacy",
    "title": "Sätze untersuchen: Satzglieder, Komma und wörtliche Rede",
    "metaTitle": "Deutsch Klasse 3: Satzglieder, Komma und wörtliche Rede",
-   "metaDescription": "Vier Wochen Deutsch Klasse 3: 7 Stunden zur Umstellprobe, zu Prädikat und Subjekt, zu und, aber, weil, denn, zum Komma und zur wörtlichen Rede.",
-   "weeks": 4,
+   "metaDescription": "Fünf Wochen Deutsch Klasse 3: 7 Stunden zur Umstellprobe, zu Prädikat und Subjekt, zu und, aber, weil, denn, zum Komma und zur wörtlichen Rede.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "3:sentence-parts",
@@ -4371,8 +4371,8 @@
    "subject": "literacy",
    "title": "Bücher lesen, vorstellen und präsentieren",
    "metaTitle": "Deutsch Klasse 3: Bücher lesen, vorstellen und präsentieren",
-   "metaDescription": "Vier Wochen Deutsch Klasse 3: 8 Stunden zur Buchauswahl, Buchvorstellung, zum literarischen Gespräch, zu Figuren, zum Hörbuch, zum Kurzreferat und zum Interview.",
-   "weeks": 4,
+   "metaDescription": "Fünf Wochen Deutsch Klasse 3: 8 Stunden zur Buchauswahl, Buchvorstellung, zum literarischen Gespräch, zu Figuren, zum Hörbuch, zum Kurzreferat und zum Interview.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "3:choose-a-book",
@@ -4462,8 +4462,8 @@
    "subject": "literacy",
    "title": "Gedichte, Vorlesen und Theater",
    "metaTitle": "Deutsch Klasse 3: Gedichte, Vorlesen und Theater",
-   "metaDescription": "Vier Wochen Deutsch Klasse 3: 8 Stunden zu Textarten, Reim und Vergleich im Gedicht, zum Elfchen, zum Vorlesen, zu Standbildern und zum Theaterstück.",
-   "weeks": 4,
+   "metaDescription": "Fünf Wochen Deutsch Klasse 3: 8 Stunden zu Textarten, Reim und Vergleich im Gedicht, zum Elfchen, zum Vorlesen, zu Standbildern und zum Theaterstück.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "3:chapters-scenes-stanzas",
@@ -4565,8 +4565,8 @@
    "subject": "sachunterricht",
    "title": "Wir sind eine Klasse",
    "metaTitle": "Wir sind eine Klasse – Sachunterricht Klasse 1",
-   "metaDescription": "Sechs Wochen Sachunterricht Klasse 1: 4 Stunden zum Steckbrief „Das bin ich“, zu Gefühlen, zu unseren Klassenregeln und zum fairen Abstimmen.",
-   "weeks": 6,
+   "metaDescription": "Sieben Wochen Sachunterricht Klasse 1: 4 Stunden zum Steckbrief „Das bin ich“, zu Gefühlen, zu unseren Klassenregeln und zum fairen Abstimmen.",
+   "weeks": 7,
    "lessons": [
     {
      "point": "K:human-body",
@@ -4704,7 +4704,12 @@
      "id": "1:meet-tell-share-feelings#gefuehle-zeigen",
      "types": [
       "G1-969"
-     ]
+     ],
+     "cites": {
+      "nw": [
+       "D.1.1.s3"
+      ]
+     }
     }
    ]
   },
@@ -7590,7 +7595,7 @@
   {
    "id": "dek-oben-unten-links-rechts",
    "slug": "oben-unten-links-und-rechts-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "math",
    "title": "Oben, unten, links und rechts",
@@ -7637,7 +7642,7 @@
   {
    "id": "dek-zaehlen-bis-10",
    "slug": "zaehlen-bis-10-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "math",
    "title": "Zählen bis 10",
@@ -7696,7 +7701,7 @@
   {
    "id": "dek-groessen-vergleichen",
    "slug": "gross-und-klein-lang-und-kurz-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "math",
    "title": "Groß und klein, lang und kurz",
@@ -7772,7 +7777,7 @@
   {
    "id": "dek-ziffern-bis-10",
    "slug": "zahlen-bis-10-kennen-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "math",
    "title": "Zahlen bis 10 kennen",
@@ -7830,7 +7835,7 @@
   {
    "id": "dek-mehr-weniger-gleich-viele",
    "slug": "mehr-weniger-gleich-viele-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "math",
    "title": "Mehr, weniger, gleich viele",
@@ -7876,7 +7881,7 @@
   {
    "id": "dek-formen-entdecken",
    "slug": "formen-entdecken-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "math",
    "title": "Formen entdecken",
@@ -7930,13 +7935,13 @@
   {
    "id": "dek-muster-und-reihenfolgen",
    "slug": "muster-und-reihenfolgen-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "math",
    "title": "Muster und Reihenfolgen",
    "metaTitle": "Mathe Vorschule: Muster und Reihenfolgen | Einheit",
    "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder setzen Bilder-, Groß-klein- und Auf-und-ab-Muster fort und sagen, wer Erster, Zweiter oder Dritter ist.",
-   "weeks": 3,
+   "weeks": 4,
    "lessons": [
     {
      "point": "K:patterns",
@@ -8001,7 +8006,7 @@
   {
    "id": "dek-sortieren-strichlisten-woche",
    "slug": "sortieren-strichlisten-und-die-woche-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "math",
    "title": "Sortieren, Strichlisten und die Woche",
@@ -8055,7 +8060,7 @@
   {
    "id": "dek-genau-hinschauen",
    "slug": "genau-hinschauen-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "thinking",
    "title": "Genau hinschauen",
@@ -8103,7 +8108,7 @@
   {
    "id": "de1-kleine-detektive",
    "slug": "kleine-detektive-klasse-1",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "subject": "thinking",
    "title": "Kleine Detektive",
@@ -8158,7 +8163,7 @@
   {
    "id": "de2-knobeln-und-begruenden",
    "slug": "knobeln-und-begruenden-klasse-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "subject": "thinking",
    "title": "Knobeln und Begründen",
@@ -8199,7 +8204,7 @@
   {
    "id": "de3-logik-werkstatt",
    "slug": "logik-werkstatt-klasse-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "subject": "thinking",
    "title": "Logik-Werkstatt",
@@ -8238,7 +8243,7 @@
   {
    "id": "dek-ich-du-wir",
    "slug": "ich-du-wir-ankommen-und-miteinander-sprechen-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "literacy",
    "title": "Ich, du, wir: ankommen und miteinander sprechen",
@@ -8296,7 +8301,7 @@
   {
    "id": "dek-stift-und-schwung",
    "slug": "stift-und-schwung-striche-zacken-und-wellen-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "literacy",
    "title": "Stift und Schwung: Striche, Zacken und Wellen",
@@ -8341,7 +8346,7 @@
   {
    "id": "dek-lauschen-und-reimen",
    "slug": "lauschen-und-reimen-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "literacy",
    "title": "Lauschen und Reimen",
@@ -8393,7 +8398,7 @@
   {
    "id": "dek-woerter-sammeln-und-sortieren",
    "slug": "woerter-sammeln-und-sortieren-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "literacy",
    "title": "Wörter sammeln und sortieren",
@@ -8455,7 +8460,7 @@
   {
    "id": "dek-bilderbuch-und-geschichten",
    "slug": "bilderbuecher-anschauen-und-geschichten-hoeren-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "literacy",
    "title": "Bilderbücher anschauen und Geschichten hören",
@@ -8524,7 +8529,7 @@
   {
    "id": "dek-kreise-schleifen-formen",
    "slug": "kreise-schleifen-und-formen-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "literacy",
    "title": "Kreise, Schleifen und Formen",
@@ -8569,7 +8574,7 @@
   {
    "id": "dek-saetze-woerter-silben",
    "slug": "saetze-woerter-und-silben-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "literacy",
    "title": "Sätze, Wörter und Silben",
@@ -8620,7 +8625,7 @@
   {
    "id": "dek-erzaehlen-und-zuhoeren",
    "slug": "erzaehlen-fragen-und-zuhoeren-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "literacy",
    "title": "Erzählen, fragen und zuhören",
@@ -8681,7 +8686,7 @@
   {
    "id": "dek-anlaute-und-laute",
    "slug": "anlaute-und-laute-hoeren-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "literacy",
    "title": "Anlaute und Laute hören",
@@ -8745,7 +8750,7 @@
   {
    "id": "dek-genau-gesagt",
    "slug": "genau-gesagt-woerter-und-saetze-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "literacy",
    "title": "Genau gesagt: Wörter und Sätze",
@@ -8792,7 +8797,7 @@
   {
    "id": "dek-maerchen-und-puppenspiel",
    "slug": "maerchen-reime-und-puppenspiel-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "literacy",
    "title": "Märchen, Reime und Puppenspiel",
@@ -8847,7 +8852,7 @@
   {
    "id": "dek-vom-schwung-zum-buchstaben",
    "slug": "vom-schwung-zum-buchstaben-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "literacy",
    "title": "Vom Schwung zum Buchstaben",
@@ -8912,13 +8917,13 @@
   {
    "id": "dek-sachbuch-und-medien",
    "slug": "sachbilderbuecher-und-medien-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "literacy",
    "title": "Sachbilderbücher und Medien",
    "metaTitle": "Vorschule Deutsch: Sachbilderbücher und Medien | Einheit",
    "metaDescription": "{L} Angebote in {W} Wochen: Vorschulkinder entdecken Sachbilderbücher und Bildanleitungen, vergleichen Buch, Bildschirm und Hörbuch und prüfen Plakate.",
-   "weeks": 3,
+   "weeks": 4,
    "lessons": [
     {
      "point": "K:fact-text-key-details",
@@ -8975,7 +8980,7 @@
   {
    "id": "dek-unser-buch",
    "slug": "unser-buch-zum-abschied-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "literacy",
    "title": "Unser Buch zum Abschied",
@@ -9012,7 +9017,7 @@
   {
    "id": "dek-ich-und-die-anderen",
    "slug": "ich-und-die-anderen-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "sachunterricht",
    "title": "Ich und die anderen: Gefühle und Freundschaft",
@@ -9133,13 +9138,13 @@
   {
    "id": "dek-unser-kindergarten",
    "slug": "unser-kindergarten-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "sachunterricht",
    "title": "Unser Kindergarten: Regeln, Helfer und Räume",
    "metaTitle": "Sachthemen Vorschule: Regeln, Helfer, Räume | Einheit",
    "metaDescription": "{L} Angebote in {W} Wochen: Kinder vereinbaren Gruppenregeln, teilen und wechseln sich ab, lernen die Helfer im Haus kennen und lesen einen Plan der Kita.",
-   "weeks": 6,
+   "weeks": 7,
    "lessons": [
     {
      "point": "K:kita-group-rules",
@@ -9247,14 +9252,19 @@
      "id": "K:birds-eye-view#schatzkarte",
      "types": [
       "K-794"
-     ]
+     ],
+     "cites": {
+      "nw": [
+       "BG.7.3.5"
+      ]
+     }
     }
    ]
   },
   {
    "id": "dek-herbst",
    "slug": "herbst-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "sachunterricht",
    "title": "Herbst: Blätter, Früchte und Tiere",
@@ -9337,13 +9347,13 @@
   {
    "id": "dek-meine-familie",
    "slug": "meine-familie-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "sachunterricht",
    "title": "Meine Familie und unsere Feste",
    "metaTitle": "Sachthemen Vorschule: Familie und Feste | Einheit",
    "metaDescription": "{L} Angebote in {W} Wochen: Kinder erzählen von ihrer Familie, sehen, dass Familien verschieden sind, vergleichen früher und heute und lernen Feste kennen.",
-   "weeks": 5,
+   "weeks": 6,
    "lessons": [
     {
      "point": "K:family",
@@ -9425,21 +9435,31 @@
      "id": "K:many-answers-to-big-questions#eine-grosse-frage-viele-antworten",
      "types": [
       "K-790"
-     ]
+     ],
+     "cites": {
+      "nw": [
+       "BG.6.2.2"
+      ]
+     }
     },
     {
      "point": "K:songs-from-around-the-world",
      "id": "K:songs-from-around-the-world#lieder-aus-aller-welt",
      "types": [
       "K-791"
-     ]
+     ],
+     "cites": {
+      "nw": [
+       "BG.6.6.3"
+      ]
+     }
     }
    ]
   },
   {
    "id": "dek-fair-teilen-wuenschen",
    "slug": "fair-teilen-und-mitbestimmen-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "sachunterricht",
    "title": "Fair teilen, wünschen und mitbestimmen",
@@ -9568,7 +9588,7 @@
   {
    "id": "dek-wetter-winter",
    "slug": "wetter-winter-tag-und-nacht-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "sachunterricht",
    "title": "Wetter, Winter, Tag und Nacht",
@@ -9681,7 +9701,7 @@
   {
    "id": "dek-mein-koerper",
    "slug": "mein-koerper-sinne-und-sauberkeit-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "sachunterricht",
    "title": "Mein Körper: Sinne und Sauberkeit",
@@ -9818,7 +9838,7 @@
   {
    "id": "dek-essen-und-trinken",
    "slug": "essen-und-trinken-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "sachunterricht",
    "title": "Essen und Trinken",
@@ -9875,7 +9895,7 @@
   {
    "id": "dek-sicher-und-stark",
    "slug": "sicher-und-stark-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "sachunterricht",
    "title": "Sicher und stark",
@@ -9979,7 +9999,7 @@
   {
    "id": "dek-tiere-und-ihr-zuhause",
    "slug": "tiere-und-ihr-zuhause-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "sachunterricht",
    "title": "Tiere und ihr Zuhause",
@@ -10077,7 +10097,7 @@
   {
    "id": "dek-fruehling-im-garten",
    "slug": "fruehling-im-garten-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "sachunterricht",
    "title": "Frühling im Garten",
@@ -10144,7 +10164,7 @@
   {
    "id": "dek-kleine-forscher",
    "slug": "kleine-forscher-schieben-ziehen-rollen-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "sachunterricht",
    "title": "Kleine Forscher: schieben, ziehen, rollen",
@@ -10268,7 +10288,7 @@
   {
    "id": "dek-wasser-und-boote",
    "slug": "schwimmen-sinken-boote-bauen-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "sachunterricht",
    "title": "Schwimmen, sinken, Boote bauen",
@@ -10344,7 +10364,7 @@
   {
    "id": "dek-sonne-steine-erde",
    "slug": "sonne-steine-und-unsere-erde-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "sachunterricht",
    "title": "Sonne, Steine und unsere Erde",
@@ -10443,13 +10463,13 @@
   {
    "id": "dek-bauen-und-erfinden",
    "slug": "bauen-und-erfinden-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "sachunterricht",
    "title": "Bauen, erfinden, reparieren",
    "metaTitle": "Sachthemen Vorschule: bauen und erfinden | Einheit",
    "metaDescription": "{L} Angebote in {W} Wochen: Kinder bauen Türme und Brücken, finden heraus, wozu Alltagsdinge da sind, suchen Geräte mit Strom und reparieren statt wegzuwerfen.",
-   "weeks": 7,
+   "weeks": 8,
    "lessons": [
     {
      "point": "K:build-towers-bridges",
@@ -10566,21 +10586,31 @@
      "id": "K:measure-material-for-crafts#bastelwerkstatt",
      "types": [
       "K-792"
-     ]
+     ],
+     "cites": {
+      "nw": [
+       "BG.7.2.7"
+      ]
+     }
     },
     {
      "point": "K:what-to-share-online",
      "id": "K:what-to-share-online#foto-name-tonaufnahme",
      "types": [
       "K-793"
-     ]
+     ],
+     "cites": {
+      "nw": [
+       "BG.10.2.6"
+      ]
+     }
     }
    ]
   },
   {
    "id": "dek-unterwegs",
    "slug": "unterwegs-in-unserem-ort-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "sachunterricht",
    "title": "Unterwegs in unserem Ort",
@@ -10708,7 +10738,7 @@
   {
    "id": "de1-laute-reime-silben",
    "slug": "genau-hinhoeren-laute-reime-und-silben-klasse-1",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "subject": "literacy",
    "title": "Genau hinhören: Laute, Reime und Silben",
@@ -10768,7 +10798,7 @@
   {
    "id": "de1-lesen-ueben",
    "slug": "lesen-ueben-lesehefte-leseauftraege-und-saetze-klasse-1",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "subject": "literacy",
    "title": "Lesen üben: Lesehefte, Leseaufträge und Sätze",
@@ -10843,13 +10873,13 @@
   {
    "id": "de2-wortarten-und-saetze",
    "slug": "wortarten-und-saetze-untersuchen-klasse-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "subject": "literacy",
    "title": "Wortarten und Sätze untersuchen",
    "metaTitle": "Deutsch Klasse 2: Wortarten und Sätze untersuchen",
    "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder sortieren Nomen, Verben und Adjektive, finden Verbformen und Grundform und machen Sätze mit der Erweiterungsprobe genauer.",
-   "weeks": 3,
+   "weeks": 4,
    "lessons": [
     {
      "point": "1:word-classes",
@@ -10914,7 +10944,7 @@
   {
    "id": "de2-richtig-schreiben",
    "slug": "richtig-schreiben-lang-oder-kurz-endungen-woerterbuch-klasse-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "subject": "literacy",
    "title": "Richtig schreiben: lang oder kurz, Endungen und Wörterbuch",
@@ -10977,7 +11007,7 @@
   {
    "id": "de3-maerchen-fabeln-sagen",
    "slug": "maerchen-fabeln-und-sagen-klasse-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "subject": "literacy",
    "title": "Märchen, Fabeln und Sagen",
@@ -11027,7 +11057,7 @@
   {
    "id": "dek-dazu-und-weg",
    "slug": "dazu-und-weg-vorschule",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "subject": "math",
    "title": "Dazu und weg: zusammen, weiter und übrig",
@@ -11065,13 +11095,13 @@
   {
    "id": "de2-zeit-geld-umwandeln",
    "slug": "zeit-geld-umwandeln-und-schaetzen-klasse-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "subject": "math",
    "title": "Geld und Zeit: umwandeln, schätzen, prüfen",
    "metaTitle": "Mathe Klasse 2: Geld und Zeit umwandeln und schätzen",
    "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder wandeln Euro und Cent, Stunden und Minuten um, prüfen Preise, Zeiten und Gewichte mit Stützpunkten und messen mit Körpermaßen.",
-   "weeks": 2,
+   "weeks": 3,
    "lessons": [
     {
      "point": "1:units-give-different-numbers",
@@ -11110,13 +11140,13 @@
   {
    "id": "g3-raum-und-form",
    "slug": "raum-und-form-netze-ansichten-plaene-klasse-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "subject": "math",
    "title": "Raum und Form: Netze, Muster und Pläne",
    "metaTitle": "Mathe Klasse 3: Würfelnetze, Bandornamente, Lagepläne",
    "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder falten Würfelnetze, kippen Würfel, vergrößern im Gitter, spiegeln, setzen Bandornamente fort und lesen Lagepläne.",
-   "weeks": 2,
+   "weeks": 4,
    "lessons": [
     {
      "point": "3:frieze-patterns-tilings",
@@ -11182,7 +11212,7 @@
   {
    "id": "de1-su-hoeren-und-schall",
    "slug": "hoeren-und-schall-sachunterricht-klasse-1",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "subject": "sachunterricht",
    "title": "Hören und Schall",
@@ -11261,7 +11291,7 @@
   {
    "id": "de1-su-licht-und-spiegel",
    "slug": "licht-schatten-spiegel-sachunterricht-klasse-1",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "subject": "sachunterricht",
    "title": "Licht, Schatten und Spiegel",
@@ -11342,7 +11372,7 @@
   {
    "id": "de1-su-sonne-mond-sterne",
    "slug": "sonne-mond-und-sterne-sachunterricht-klasse-1",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "subject": "sachunterricht",
    "title": "Sonne, Mond und Sterne",
@@ -11426,7 +11456,7 @@
   {
    "id": "de1-su-winterzeit",
    "slug": "winterzeit-sachunterricht-klasse-1",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "subject": "sachunterricht",
    "title": "Winterzeit: Advent, Vögel, Spuren und Wetter",
@@ -11500,7 +11530,7 @@
   {
    "id": "de1-su-gefuehle-und-hilfe",
    "slug": "gefuehle-freunde-hilfe-holen-sachunterricht-klasse-1",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "subject": "sachunterricht",
    "title": "Gefühle, Freunde und Hilfe holen",
@@ -11636,7 +11666,7 @@
   {
    "id": "de1-su-schule-und-umgebung",
    "slug": "schule-und-umgebung-erkunden-sachunterricht-klasse-1",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "subject": "sachunterricht",
    "title": "Schule und Umgebung erkunden",
@@ -11736,7 +11766,7 @@
   {
    "id": "de1-su-stoffe-untersuchen",
    "slug": "stoffe-untersuchen-sachunterricht-klasse-1",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "subject": "sachunterricht",
    "title": "Stoffe untersuchen: Boden, Steine, Wasser",
@@ -11801,7 +11831,7 @@
   {
    "id": "de1-su-tiere-pflanzen-wachsen",
    "slug": "tiere-und-pflanzen-wachsen-sachunterricht-klasse-1",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "subject": "sachunterricht",
    "title": "Tiere und Pflanzen wachsen",
@@ -11896,7 +11926,7 @@
   {
    "id": "de2-su-zusammen-in-klasse-und-gemeinde",
    "slug": "zusammen-in-klasse-und-gemeinde-sachunterricht-klasse-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "subject": "sachunterricht",
    "title": "Zusammen in Klasse und Gemeinde",
@@ -11980,7 +12010,7 @@
   {
    "id": "de2-su-materialien",
    "slug": "materialien-pruefen-und-nutzen-sachunterricht-klasse-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "subject": "sachunterricht",
    "title": "Materialien prüfen und nutzen",
@@ -12059,7 +12089,7 @@
   {
    "id": "de2-su-warm-und-kalt",
    "slug": "warm-und-kalt-sachunterricht-klasse-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "subject": "sachunterricht",
    "title": "Warm und kalt: schmelzen und erstarren",
@@ -12142,7 +12172,7 @@
   {
    "id": "de2-su-land-und-wasser",
    "slug": "land-und-wasser-auf-der-erde-sachunterricht-klasse-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "subject": "sachunterricht",
    "title": "Land und Wasser auf der Erde",
@@ -12221,7 +12251,7 @@
   {
    "id": "de2-su-pflanzen",
    "slug": "pflanzen-und-tiere-wachsen-sachunterricht-klasse-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "subject": "sachunterricht",
    "title": "Pflanzen und Tiere: wachsen, blühen, sich verwandeln",
@@ -12316,7 +12346,7 @@
   {
    "id": "de2-su-gesund-bleiben",
    "slug": "gesund-bleiben-ziele-aerzte-keime-sachunterricht-klasse-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "subject": "sachunterricht",
    "title": "Gesund bleiben: Ziele, Ärzte und Keime",
@@ -12400,7 +12430,7 @@
   {
    "id": "de2-su-was-im-essen-steckt",
    "slug": "was-in-unserem-essen-steckt-sachunterricht-klasse-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "subject": "sachunterricht",
    "title": "Was in unserem Essen steckt",
@@ -12465,7 +12495,7 @@
   {
    "id": "de2-su-gefuehle-und-schutz",
    "slug": "gefuehle-freundschaft-schutz-sachunterricht-klasse-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "subject": "sachunterricht",
    "title": "Gefühle, Freundschaft und Schutz",
@@ -12560,7 +12590,7 @@
   {
    "id": "de2-su-kaufen-und-verkaufen",
    "slug": "kaufen-verkaufen-sparen-sachunterricht-klasse-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "subject": "sachunterricht",
    "title": "Kaufen, verkaufen und entscheiden",
@@ -12642,7 +12672,7 @@
   {
    "id": "de2-su-frueher-heute-morgen",
    "slug": "frueher-heute-morgen-sachunterricht-klasse-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "subject": "sachunterricht",
    "title": "Früher, heute, morgen",
@@ -12761,7 +12791,7 @@
   {
    "id": "de3-su-medien-und-konsum",
    "slug": "medien-werbung-konsum-sachunterricht-klasse-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "subject": "sachunterricht",
    "title": "Medien, Werbung und Konsum",
@@ -12858,7 +12888,7 @@
   {
    "id": "de3-su-wetter",
    "slug": "wetter-beobachten-und-vorhersagen-sachunterricht-klasse-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "subject": "sachunterricht",
    "title": "Wetter beobachten und vorhersagen",
@@ -12937,7 +12967,7 @@
   {
    "id": "de3-su-wie-tiere-ueberleben",
    "slug": "wie-tiere-ueberleben-sachunterricht-klasse-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "subject": "sachunterricht",
    "title": "Wie Tiere überleben",
@@ -13025,7 +13055,7 @@
   {
    "id": "de3-su-teich-und-bach",
    "slug": "lebensraum-teich-und-bach-sachunterricht-klasse-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "subject": "sachunterricht",
    "title": "Lebensraum Teich und Bach",
@@ -13089,7 +13119,7 @@
   {
    "id": "de2-su-schwimmen-und-sinken",
    "slug": "schwimmen-und-sinken-sachunterricht-klasse-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "subject": "sachunterricht",
    "title": "Schwimmen und Sinken",
@@ -13173,7 +13203,7 @@
   {
    "id": "de3-su-unser-landkreis",
    "slug": "unser-landkreis-und-bundesland-sachunterricht-klasse-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "subject": "sachunterricht",
    "title": "Unser Landkreis und Deutschland",
@@ -13266,7 +13296,7 @@
   {
    "id": "de3-su-unsere-gemeinde",
    "slug": "unsere-gemeinde-mitreden-sachunterricht-klasse-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "subject": "sachunterricht",
    "title": "Unsere Gemeinde: mitreden und mitgestalten",
@@ -13335,7 +13365,7 @@
   {
    "id": "de3-su-spuren-der-vergangenheit",
    "slug": "spuren-der-vergangenheit-sachunterricht-klasse-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "subject": "sachunterricht",
    "title": "Spuren der Vergangenheit",
@@ -13431,7 +13461,7 @@
   {
    "id": "de3-su-unser-koerper",
    "slug": "unser-koerper-knochen-muskeln-herz-lunge-sachunterricht-klasse-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "subject": "sachunterricht",
    "title": "Unser Körper: Knochen, Muskeln, Herz und Lunge",
@@ -13493,7 +13523,7 @@
   {
    "id": "de3-su-streit-und-grenzen",
    "slug": "streit-loesen-grenzen-setzen-sachunterricht-klasse-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "subject": "sachunterricht",
    "title": "Streit lösen, Grenzen setzen, Nein sagen",
@@ -13602,7 +13632,7 @@
   {
    "id": "de3-su-kraefte-und-bewegung",
    "slug": "kraefte-und-bewegung-sachunterricht-klasse-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "subject": "sachunterricht",
    "title": "Kräfte und Bewegung",
@@ -13671,7 +13701,7 @@
   {
    "id": "de3-su-bruecken-und-balance",
    "slug": "bruecken-und-balance-sachunterricht-klasse-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "subject": "sachunterricht",
    "title": "Brücken und Balance: stabil bauen",
@@ -13740,7 +13770,7 @@
   {
    "id": "de3-su-feuer",
    "slug": "feuer-verbrennen-und-loeschen-sachunterricht-klasse-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "subject": "sachunterricht",
    "title": "Feuer: verbrennen und löschen",
@@ -13811,7 +13841,7 @@
   {
    "id": "de3-su-arbeit-und-technik",
    "slug": "arbeit-und-technik-sachunterricht-klasse-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "subject": "sachunterricht",
    "title": "Arbeit und Technik: vom Werkzeug zur Maschine",
@@ -13895,7 +13925,7 @@
   {
    "id": "de3-su-menschen-und-waren",
    "slug": "menschen-und-waren-in-der-welt-sachunterricht-klasse-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "subject": "sachunterricht",
    "title": "Menschen und Waren in der Welt",
@@ -13989,7 +14019,7 @@
   {
    "id": "de3-su-sonne-erde-planeten",
    "slug": "sonne-erde-mond-planeten-sachunterricht-klasse-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "subject": "sachunterricht",
    "title": "Sonne, Erde, Mond und Planeten",
@@ -14055,7 +14085,7 @@
   {
    "id": "de3-medien-und-quellen",
    "slug": "medien-und-quellen-pruefen-klasse-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "subject": "literacy",
    "title": "Medien nutzen und Quellen prüfen",
@@ -14105,13 +14135,13 @@
   {
    "id": "de3-lernen-und-praesentieren",
    "slug": "lernen-und-praesentieren-klasse-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "subject": "literacy",
    "title": "Über das Lernen sprechen und präsentieren",
    "metaTitle": "Deutsch Klasse 3: Lernen und Präsentieren",
    "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder sprechen über ihr Lernen, geben Rückmeldung, bereiten einen Vortrag vor und werten eine Klassenumfrage aus.",
-   "weeks": 2,
+   "weeks": 4,
    "lessons": [
     {
      "point": "3:reflect-on-learning",
@@ -14174,13 +14204,13 @@
   {
    "id": "de3-rechtschreibung-trainieren",
    "slug": "rechtschreibung-trainieren-klasse-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "subject": "literacy",
    "title": "Rechtschreibung trainieren",
    "metaTitle": "Deutsch Klasse 3: Rechtschreibung trainieren",
    "metaDescription": "{L} Stunden in {W} Wochen: Verlängern, kurzer und langer Vokal, Wortstamm, Trennen am Zeilenende, Merkwörter und die Lernwörterkartei.",
-   "weeks": 3,
+   "weeks": 4,
    "lessons": [
     {
      "point": "2:lengthen-to-spell",
@@ -14236,9 +14266,91 @@
    ]
   },
   {
+   "id": "de2-lesestrategien",
+   "slug": "lesestrategien-klasse-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Lesestrategien: vorhersagen, klären, nachschlagen",
+   "metaTitle": "Deutsch Klasse 2: Lesestrategien und Nachschlagen",
+   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder sagen aus Überschrift und Bild voraus, klären unklare Wörter, notieren Neues und finden die passende Quelle.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "2:predict-and-check",
+     "id": "2:predict-and-check#vor-dem-lesen",
+     "types": [
+      "G2-922"
+     ]
+    },
+    {
+     "point": "2:hard-words-detective",
+     "id": "2:hard-words-detective#unklare-woerter-klaeren",
+     "types": [
+      "G2-923"
+     ]
+    },
+    {
+     "point": "2:what-i-knew-what-i-learned",
+     "id": "2:what-i-knew-what-i-learned#was-weiss-ich-jetzt-neues-vorher-und-nachher",
+     "types": [
+      "G2-924"
+     ]
+    },
+    {
+     "point": "2:research-questions-and-sources",
+     "id": "2:research-questions-and-sources#wo-finde-ich-das-lexikon-sachbuch-kinderseite-plakat",
+     "types": [
+      "G2-925"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "de2-daten-kombinieren",
+   "slug": "daten-diagramme-kombinationen-klasse-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Daten und Kombinationen: Diagramme, Umfrage, alle Möglichkeiten",
+   "metaTitle": "Mathe Klasse 2: Diagramme, Umfrage und Kombinationen",
+   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder benennen Teile von Tabelle und Diagramm, werten eine Taschengeld-Umfrage aus und finden alle Kombinationen der Reihe nach.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "2:chart-words-and-own-questions",
+     "id": "2:chart-words-and-own-questions#tabelle-und-diagramm-fachwoerter-und",
+     "types": [
+      "G2-940"
+     ]
+    },
+    {
+     "point": "2:pocket-money-survey",
+     "id": "2:pocket-money-survey#taschengeld-umfrage-wofuer-geben-kinder",
+     "types": [
+      "G2-941"
+     ]
+    },
+    {
+     "point": "2:find-all-combinations",
+     "id": "2:find-all-combinations#hosen-t-shirts-eisbecher-alle",
+     "types": [
+      "G2-943"
+     ]
+    },
+    {
+     "point": "2:combinations-system-and-word",
+     "id": "2:combinations-system-and-word#kombinationen-der-reihe-nach-suchen",
+     "types": [
+      "G2-944"
+     ]
+    }
+   ]
+  },
+  {
    "id": "dep-ankommen",
    "slug": "ankommen-in-der-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "September",
@@ -14323,7 +14435,7 @@
   {
    "id": "dep-ich-bin-ich",
    "slug": "ich-bin-ich-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "September",
@@ -14408,7 +14520,7 @@
   {
    "id": "dep-gefuehle",
    "slug": "gefuehle-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "September",
@@ -14477,7 +14589,7 @@
   {
    "id": "dep-familie",
    "slug": "familie-und-zuhause-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "September",
@@ -14545,7 +14657,7 @@
   {
    "id": "dep-apfel",
    "slug": "apfel-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "October",
@@ -14613,7 +14725,7 @@
   {
    "id": "dep-erntedank",
    "slug": "erntedank-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "October",
@@ -14681,7 +14793,7 @@
   {
    "id": "dep-herbst",
    "slug": "herbst-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "October",
@@ -14742,7 +14854,7 @@
   {
    "id": "dep-bauernhof",
    "slug": "bauernhof-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "October",
@@ -14810,7 +14922,7 @@
   {
    "id": "dep-sankt-martin",
    "slug": "sankt-martin-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "November",
@@ -14876,7 +14988,7 @@
   {
    "id": "dep-haustiere",
    "slug": "haustiere-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "November",
@@ -14944,7 +15056,7 @@
   {
    "id": "dep-baustelle",
    "slug": "baustelle-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "November",
@@ -15013,7 +15125,7 @@
   {
    "id": "dep-baecker",
    "slug": "baecker-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "December",
@@ -15069,6 +15181,19 @@
      ]
     },
     {
+     "strand": "math",
+     "point": "P:kitchen-lab",
+     "id": "P:kitchen-lab#kueche-als-labor",
+     "pages": [
+      "bilder-zaehlen-leicht-k796-2",
+      "bilder-zaehlen-k796"
+     ],
+     "titles": {
+      "bilder-zaehlen-leicht-k796-2": "Küche als Labor: Zutaten zählen",
+      "bilder-zaehlen-k796": "Küche als Labor: Bildrezept und Waage"
+     }
+    },
+    {
      "strand": "science",
      "point": "K:weather-temperature",
      "id": "K:weather-temperature#kita-baecker",
@@ -15099,7 +15224,7 @@
   {
    "id": "dep-advent",
    "slug": "advent-und-weihnachten-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "December",
@@ -15174,7 +15299,7 @@
   {
    "id": "dep-winter",
    "slug": "winter-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "January",
@@ -15243,7 +15368,7 @@
   {
    "id": "dep-spielzeug",
    "slug": "spielzeug-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "January",
@@ -15327,7 +15452,7 @@
   {
    "id": "dep-kleidung",
    "slug": "kleidung-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "January",
@@ -15383,7 +15508,7 @@
   {
    "id": "dep-weltall",
    "slug": "weltall-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "February",
@@ -15427,6 +15552,19 @@
      }
     },
     {
+     "strand": "literacy",
+     "point": "P:pictures-of-the-great",
+     "id": "P:pictures-of-the-great#meine-bilder-vom-grossen",
+     "pages": [
+      "das-bin-ich-leicht-k795-2",
+      "das-bin-ich-k795"
+     ],
+     "titles": {
+      "das-bin-ich-leicht-k795-2": "Himmel und Herz: Woran ich denke",
+      "das-bin-ich-k795": "Himmel und Herz: Woran ich denke, was mir kostbar ist"
+     }
+    },
+    {
      "strand": "math",
      "point": "K:before-after-back",
      "id": "K:before-after-back#kita-weltall",
@@ -15457,7 +15595,7 @@
   {
    "id": "dep-fasching",
    "slug": "fasching-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "February",
@@ -15525,7 +15663,7 @@
   {
    "id": "dep-freundschaft",
    "slug": "freundschaft-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "February",
@@ -15606,7 +15744,7 @@
   {
    "id": "dep-gesund-essen",
    "slug": "gesunde-ernaehrung-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "February",
@@ -15687,7 +15825,7 @@
   {
    "id": "dep-gesund-bleiben",
    "slug": "gesund-bleiben-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "March",
@@ -15755,7 +15893,7 @@
   {
    "id": "dep-wetter",
    "slug": "wetter-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "March",
@@ -15824,7 +15962,7 @@
   {
    "id": "dep-post",
    "slug": "post-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "March",
@@ -15878,7 +16016,7 @@
   {
    "id": "dep-berufe",
    "slug": "berufe-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "March",
@@ -15946,7 +16084,7 @@
   {
    "id": "dep-feuerwehr",
    "slug": "feuerwehr-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "March",
@@ -16005,7 +16143,7 @@
   {
    "id": "dep-ostern",
    "slug": "ostern-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "April",
@@ -16073,7 +16211,7 @@
   {
    "id": "dep-fruehling",
    "slug": "fruehling-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "April",
@@ -16132,7 +16270,7 @@
   {
    "id": "dep-garten",
    "slug": "garten-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "April",
@@ -16202,7 +16340,7 @@
   {
    "id": "dep-krabbeltiere",
    "slug": "krabbeltiere-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "May",
@@ -16261,7 +16399,7 @@
   {
    "id": "dep-teich",
    "slug": "teich-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "May",
@@ -16329,7 +16467,7 @@
   {
    "id": "dep-fahrzeuge",
    "slug": "fahrzeuge-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "May",
@@ -16391,7 +16529,7 @@
   {
    "id": "dep-verkehr",
    "slug": "verkehrserziehung-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "May",
@@ -16458,7 +16596,7 @@
   {
    "id": "dep-zoo",
    "slug": "zoo-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "June",
@@ -16534,7 +16672,7 @@
   {
    "id": "dep-meer",
    "slug": "meer-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "June",
@@ -16595,7 +16733,7 @@
   {
    "id": "dep-sommer",
    "slug": "sommer-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "June",
@@ -16671,7 +16809,7 @@
   {
    "id": "dep-wald",
    "slug": "wald-kita",
-   "status": "pilot",
+   "status": "live",
    "grade": "P",
    "subject": "theme",
    "month": "June",
@@ -16724,88 +16862,6 @@
      "pages": [
       "bilder-nachspuren-g1433",
       "bilder-nachspuren-leicht-k426-3"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "de2-lesestrategien",
-   "slug": "lesestrategien-klasse-2",
-   "status": "pilot",
-   "grade": "2",
-   "subject": "literacy",
-   "title": "Lesestrategien: vorhersagen, klären, nachschlagen",
-   "metaTitle": "Deutsch Klasse 2: Lesestrategien | Unterrichtseinheit",
-   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder sagen aus Überschrift und Bild voraus, klären unklare Wörter, halten fest, was sie Neues erfahren, und finden die passende Quelle.",
-   "weeks": 1,
-   "lessons": [
-    {
-     "point": "2:predict-and-check",
-     "id": "vor-dem-lesen",
-     "types": [
-      "G2-922"
-     ]
-    },
-    {
-     "point": "2:hard-words-detective",
-     "id": "unklare-woerter-klaeren",
-     "types": [
-      "G2-923"
-     ]
-    },
-    {
-     "point": "2:what-i-knew-what-i-learned",
-     "id": "was-weiss-ich-jetzt-neues-vorher-und-nachher",
-     "types": [
-      "G2-924"
-     ]
-    },
-    {
-     "point": "2:research-questions-and-sources",
-     "id": "wo-finde-ich-das-lexikon-sachbuch-kinderseite-plakat",
-     "types": [
-      "G2-925"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "de2-daten-kombinieren",
-   "slug": "daten-diagramme-kombinationen-klasse-2",
-   "status": "pilot",
-   "grade": "2",
-   "subject": "math",
-   "title": "Daten und Kombinationen: Diagramme, Umfrage, alle Möglichkeiten",
-   "metaTitle": "Mathe Klasse 2: Diagramme, Umfrage, Kombinationen | Einheit",
-   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder benennen Teile von Tabelle und Diagramm, werten eine Taschengeld-Umfrage aus und finden alle Kombinationen der Reihe nach.",
-   "weeks": 2,
-   "lessons": [
-    {
-     "point": "2:chart-words-and-own-questions",
-     "id": "tabelle-und-diagramm-fachwoerter-und",
-     "types": [
-      "G2-940"
-     ]
-    },
-    {
-     "point": "2:pocket-money-survey",
-     "id": "taschengeld-umfrage-wofuer-geben-kinder",
-     "types": [
-      "G2-941"
-     ]
-    },
-    {
-     "point": "2:find-all-combinations",
-     "id": "hosen-t-shirts-eisbecher-alle",
-     "types": [
-      "G2-943"
-     ]
-    },
-    {
-     "point": "2:combinations-system-and-word",
-     "id": "kombinationen-der-reihe-nach-suchen",
-     "types": [
-      "G2-944"
      ]
     }
    ]
@@ -16964,9 +17020,9 @@
     "de2-plus-minus-bis-100",
     "de2-plus-minus-zweistellig",
     "de2-groessen-daten",
-    "de2-daten-kombinieren",
     "de2-zeit-geld-umwandeln",
     "de2-malnehmen",
+    "de2-daten-kombinieren",
     "de2-einmaleins-reihen",
     "de2-teilen",
     "g2-shapes-solids-symmetry"

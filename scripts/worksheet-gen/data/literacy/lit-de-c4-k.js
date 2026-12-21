@@ -126,18 +126,18 @@ const FEEL_WORDS = ['froh', 'traurig', 'wütend', 'ängstlich'];
 const FEEL_KEY = { froh: 'froh', traurig: 'traurig', wütend: 'wuetend', ängstlich: 'aengstlich' };
 const FEEL_SIT = [
   ['Lea bekommt zum Geburtstag ein Fahrrad.', 'froh', 'traurig'], ['Ben hat sein Kuscheltier verloren.', 'traurig', 'froh'],
-  ['Ein großer Hund bellt laut und rennt auf Emma zu.', 'ängstlich', 'froh'], ['Jonas hat lange an einem Turm gebaut. Ein Kind tritt ihn absichtlich um.', 'wütend', 'froh'],
+  ['Ein großer Hund bellt laut und rennt auf Emma zu.', 'ängstlich', 'froh'], ['Jonas hat lange an einem Turm gebaut. Jemand tritt ihn absichtlich um.', 'wütend', 'froh'],
   ['Mila darf mit Opa in den Zirkus. Sie klatscht laut.', 'froh', 'ängstlich'], ['Paul ist im Dunkeln allein und hört ein Knarren.', 'ängstlich', 'froh'],
-  ['Idas Opa ist weit weggezogen. Ida vermisst ihn sehr.', 'traurig', 'froh'], ['Tim drängelt sich vor Ali und lacht ihn aus.', 'wütend', 'froh'],
+  ['Idas Opa ist weit weggezogen. Ida vermisst ihn sehr.', 'traurig', 'froh'], ['Jemand drängelt sich vor Ali und lacht ihn aus.', 'wütend', 'froh'],
   ['Die ganze Klasse singt für Nele ein Geburtstagslied.', 'froh', 'wütend'], ['Max hat Fieber und darf nicht mit zum Ausflug.', 'traurig', 'froh'],
   ['Oma kommt zu Besuch und bringt einen Kuchen mit.', 'froh', 'wütend'], ['Elif findet ihren verlorenen Schal wieder.', 'froh', 'traurig'],
-  ['Finn kann endlich ohne Hilfe schwimmen. Er strahlt.', 'froh', 'ängstlich'], ['Die Sonne scheint, und alle dürfen in den Garten.', 'froh', 'ängstlich'],
+  ['Finn kann endlich ohne Hilfe schwimmen. Er strahlt.', 'froh', 'ängstlich'], ['Die Sonne scheint, und Lotta darf in den Garten.', 'froh', 'ängstlich'],
 ];
 // level 3: four feelings to choose from, so each situation shows its feeling in what the child does (one answer of four)
 const FEEL_SIT4 = [
   ['Finn kann endlich ohne Hilfe schwimmen. Er strahlt und lacht.', 'froh'], ['Mila darf mit Opa in den Zirkus. Sie hüpft vor Freude.', 'froh'], ['Oma kommt zu Besuch. Elif lacht und klatscht in die Hände.', 'froh'],
   ['Ben hat sein Kuscheltier verloren. Er weint leise.', 'traurig'], ['Idas Opa ist weit weggezogen. Ida vermisst ihn und weint.', 'traurig'], ['Max hat Fieber und darf nicht mit zum Ausflug. Er lässt den Kopf hängen.', 'traurig'],
-  ['Ein Kind tritt Jonas’ Turm absichtlich um. Jonas stampft mit dem Fuß.', 'wütend'], ['Tim drängelt sich vor Ali und lacht ihn aus. Ali ballt die Fäuste.', 'wütend'],
+  ['Jemand tritt Jonas’ Turm absichtlich um. Jonas stampft mit dem Fuß.', 'wütend'], ['Jemand drängelt sich vor Ali und lacht ihn aus. Ali ballt die Fäuste.', 'wütend'],
   ['Ein großer Hund bellt laut und rennt auf Emma zu. Emma zittert.', 'ängstlich'], ['Ein Gewitter donnert laut. Lena hält sich die Ohren zu und zittert.', 'ängstlich'], ['Paul ist im Dunkeln allein und hört ein Knarren. Er zieht die Decke über den Kopf.', 'ängstlich'],
 ];
 

@@ -672,12 +672,12 @@ module.exports = {
     { q: 'It is your birthday party with all your friends. Which face shows how you might feel?', pics: ['emotions/happy', 'emotions/sad', 'emotions/scared'] },
   ],
   'K-039': [
-    {"q":"Look at the row. Which picture is different from the others?","grid":[["farm animals/cow","farm animals/cow","farm animals/goat","farm animals/cow"]],"gpx":40,"pics":["farm animals/goat","farm animals/cow"]},
-    {"q":"Look at the row. Which picture is different from the others?","grid":[["fruits/cherry","fruits/cherry","fruits/strawberry","fruits/cherry"]],"gpx":40,"pics":["fruits/strawberry","fruits/cherry"]},
-    {"q":"Look at the row. Which picture is different from the others?","grid":[["vehicles/truck","vehicles/truck","vehicles/van","vehicles/truck"]],"gpx":40,"pics":["vehicles/van","vehicles/truck"]},
+    {"q":"Look at the row. Which picture is different from the others?","grid":[["farm animals/cow","farm animals/goat","farm animals/cow","farm animals/cow"]],"gpx":40,"pics":["farm animals/goat","farm animals/cow"]},
+    {"q":"Look at the row. Which picture is different from the others?","grid":[["fruits/cherry","fruits/cherry","fruits/cherry","fruits/strawberry"]],"gpx":40,"pics":["fruits/strawberry","fruits/cherry"]},
+    {"q":"Look at the row. Which picture is different from the others?","grid":[["vehicles/van","vehicles/truck","vehicles/truck","vehicles/truck"]],"gpx":40,"pics":["vehicles/van","vehicles/truck"]},
     {"q":"Look at the row. Which picture is different from the others?","grid":[["insects and bugs/ladybug","insects and bugs/ladybug","insects and bugs/bee","insects and bugs/ladybug"]],"gpx":40,"pics":["insects and bugs/bee","insects and bugs/ladybug"]},
-    {"q":"Look at the row. Which picture is different from the others?","grid":[["birds 2/robin","birds 2/robin","birds 2/sparrow","birds 2/robin"]],"gpx":40,"pics":["birds 2/sparrow","birds 2/robin"]},
-    {"q":"Look at the row. Which picture is different from the others?","grid":[["vegetables/carrot","vegetables/carrot","vegetables/corn","vegetables/carrot"]],"gpx":40,"pics":["vegetables/corn","vegetables/carrot"]},
+    {"q":"Look at the row. Which picture is different from the others?","grid":[["birds 2/sparrow","birds 2/robin","birds 2/robin","birds 2/robin"]],"gpx":40,"pics":["birds 2/sparrow","birds 2/robin"]},
+    {"q":"Look at the row. Which picture is different from the others?","grid":[["vegetables/carrot","vegetables/carrot","vegetables/carrot","vegetables/corn"]],"gpx":40,"pics":["vegetables/corn","vegetables/carrot"]},
   ],
   'K-286': [
     {"q":"The bottom grid copies the top grid. Which picture goes in the square with the question mark?","grid":[["pets/hamster","pets/goldfish"],["pets/parrot","pets/turtle"],"-",["pets/hamster","pets/goldfish"],["pets/parrot","?"]],"gpx":38,"pics":["pets/turtle","pets/hamster","pets/parrot"]},

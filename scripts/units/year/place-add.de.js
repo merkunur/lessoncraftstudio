@@ -52,7 +52,7 @@ const PLAN_PLACES = {
     ['plan-2-literacy', 'de2-lesestrategien', 'g2-stories-facts-and-writing'],
   ],
   'de-math-c4-add.json': [
-    ['plan-2-math', 'de2-daten-kombinieren', 'de2-groessen-daten'],
+    ['plan-2-math', 'de2-daten-kombinieren', 'de2-malnehmen'],   // its combinations count "Hosen mal T-Shirts"
   ],
   'de-literacy-add.json': [
     ['plan-1-literacy', 'de1-laute-reime-silben', 'de1-umlaute-und-seltene-buchstaben'],

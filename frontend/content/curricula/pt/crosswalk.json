@@ -79,6 +79,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:estimate-with-hands-and-feet": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:measure-material-for-crafts": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:which-holds-more": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -101,6 +109,10 @@
      "grade": "1"
     }
    ],
+   "by": "authored"
+  },
+  "K:patterns-around-us": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:count-to-30": {
@@ -398,6 +410,10 @@
    ],
    "by": "authored"
   },
+  "K:dice-tally-which-more-often": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:estimate": {
    "rows": [
     {
@@ -599,6 +615,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "P:kitchen-lab": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "P:lantern-patterns": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -634,7 +654,15 @@
    ],
    "by": "authored"
   },
+  "1:write-digits-clearly": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:quick-looks": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:quick-look-say-how": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -719,6 +747,10 @@
    "by": "authored"
   },
   "1:shapes-on-dot-paper": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:position-words-in-pictures": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -1178,6 +1210,10 @@
    ],
    "by": "authored"
   },
+  "1:change-money": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:spend-save-give": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -1368,6 +1404,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "2:body-measures-and-centimetres": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:inches-feet-centimeters": {
@@ -1562,6 +1602,10 @@
    ],
    "by": "authored"
   },
+  "2:cube-and-cuboid-compared": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:views-of-objects": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -1699,6 +1743,10 @@
    ],
    "by": "authored"
   },
+  "2:estimate-then-calculate": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:mass-grams": {
    "rows": [
     {
@@ -1826,6 +1874,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:chart-words-and-own-questions": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:pocket-money-survey": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:chance-certain-possible": {
    "rows": [
     {
@@ -1839,6 +1895,14 @@
      "grade": "2"
     }
    ],
+   "by": "authored"
+  },
+  "2:find-all-combinations": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:combinations-system-and-word": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:share-and-group": {
@@ -1964,6 +2028,14 @@
    ],
    "by": "authored"
   },
+  "3:thousand-bundled": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:represent-numbers-to-1000": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:place-value-to-100000": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2009,6 +2081,10 @@
    ],
    "by": "authored"
   },
+  "3:explain-written-addition": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:estimate-by-rounding": {
    "rows": [
     {
@@ -2025,6 +2101,10 @@
    "by": "authored"
   },
   "3:choose-method-exact-or-estimate": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:check-results": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -2137,6 +2217,10 @@
    ],
    "by": "authored"
   },
+  "3:operation-words": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:multiply-multiples-of-10": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2169,6 +2253,10 @@
    ],
    "by": "authored"
   },
+  "3:misleading-charts": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:thermometer": {
    "rows": [
     {
@@ -2188,11 +2276,23 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:weights-benchmarks-weighing": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:weight-word-problems": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:kilometres-and-metres": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:comma-notation-money-length": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:quantity-and-price": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -2267,6 +2367,10 @@
    ],
    "by": "authored"
   },
+  "3:does-the-result-fit": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:order-of-operations": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2308,6 +2412,10 @@
    "by": "authored"
   },
   "3:word-problems-with-sketch": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:invent-word-problems": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -2391,6 +2499,10 @@
    "by": "authored"
   },
   "3:timetables": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:questions-about-data": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -2486,6 +2598,10 @@
    ],
    "by": "authored"
   },
+  "3:geodreieck-parallel-perpendicular": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:classify-quadrilaterals": {
    "rows": [
     {
@@ -2500,7 +2616,23 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:sort-solids-and-models": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:views-of-solids": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:cube-nets-and-tipping": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:cube-and-cuboid-nets": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:cube-buildings-plans": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -2512,6 +2644,10 @@
      "grade": "4"
     }
    ],
+   "by": "authored"
+  },
+  "3:draw-mirror-images": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:frieze-patterns-tilings": {
@@ -2634,6 +2770,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:pairings-and-codes": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:chance-more-likely": {
    "rows": [
     {
@@ -2647,6 +2787,10 @@
      "grade": "4"
     }
    ],
+   "by": "authored"
+  },
+  "3:chance-experiments": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:volume-cubes": {
@@ -2694,6 +2838,10 @@
    "by": "authored"
   },
   "K:books-screens-sounds": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:my-favourite-media": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -3496,6 +3644,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:flash-words": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:write-function-words": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:word-families-syllable-reading": {
    "rows": [
     {
@@ -3708,6 +3864,10 @@
    "by": "authored"
   },
   "1:book-talk": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:my-reading-story": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -3988,6 +4148,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:writing-tells-something": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:main-topic-key-details": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4081,6 +4245,10 @@
    ],
    "by": "authored"
   },
+  "2:word-groups": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:join-with-and-or": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4104,7 +4272,15 @@
    ],
    "by": "authored"
   },
+  "2:writing-tools-and-legible-script": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:copy-correctly": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:fair-copy": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4179,6 +4355,10 @@
    "by": "authored"
   },
   "2:predict-and-check": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:what-i-knew-what-i-learned": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4296,6 +4476,10 @@
    "by": "authored"
   },
   "2:spelling-talk": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:practise-learning-words": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4430,6 +4614,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:spell-frequent-words": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:read-cursive": {
    "rows": [
     {
@@ -4443,6 +4631,10 @@
      "grade": "2"
     }
    ],
+   "by": "authored"
+  },
+  "2:read-aloud-with-marks": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:compound-words": {
@@ -4554,6 +4746,10 @@
    "by": "authored"
   },
   "2:revise-edit-story": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:feedback-and-writing-goal": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4683,6 +4879,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:everyday-and-school-language": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:plan-informative-piece": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4795,6 +4995,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:talk-about-my-learning": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:my-practice-plan": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:formal-and-informal-english": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4855,11 +5063,19 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:frequent-words-by-heart": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:double-consonant-or-ie": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:derive-from-the-word-stem": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:lengthen-for-every-case": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4876,6 +5092,10 @@
    "by": "authored"
   },
   "3:compound-contractions-abbreviations": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:compound-nouns-and-linking-letters": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4955,6 +5175,10 @@
    "by": "authored"
   },
   "3:prefix-stem-suffix": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:superordinate-words": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -5050,6 +5274,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:find-a-book-in-the-library": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:chapter-book-log": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5115,6 +5343,18 @@
    "by": "authored"
   },
   "3:feedback-on-a-talk": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:compare-solutions-and-team-feedback": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:describe-thinking-steps": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:clear-up-misunderstandings": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -5310,6 +5550,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:sentence-types-and-effect": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:complete-sentences-with-detail": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5458,6 +5702,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:dialect-colloquial-standard": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:chapters-scenes-stanzas": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5482,7 +5730,15 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:read-aloud-in-tandem": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:read-aloud-to-an-audience": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:measure-reading-fluency": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6878,6 +7134,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:songs-from-around-the-world": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:food-from-around-the-world": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6919,6 +7179,14 @@
    "by": "authored"
   },
   "K:big-questions": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:many-answers-to-big-questions": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "P:pictures-of-the-great": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },

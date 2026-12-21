@@ -19,8 +19,8 @@
    },
    "plan": {
     "slug": "stoffverteilung-mathe-klasse-1",
-    "title": "Mathe Klasse 1: Stoffverteilung für 31 Wochen",
-    "src": "/teaching-looks/de/g1-plan.90fa562d.webp",
+    "title": "Mathe Klasse 1: Stoffverteilungsplan",
+    "src": "/teaching-looks/de/g1-plan.24609cd8.webp",
     "width": 640,
     "height": 906
    },
@@ -34,7 +34,7 @@
    "standards": {
     "slug": "bildungsstandards-mathematik-grundschule",
     "title": "Bildungsstandards Mathematik Grundschule: Übersicht mit Unterrichtsstunden",
-    "src": "/teaching-looks/de/standards-bildungsstandards-mathematik-grundschule.e589a7ec.webp",
+    "src": "/teaching-looks/de/standards-bildungsstandards-mathematik-grundschule.43fc998e.webp",
     "width": 640,
     "height": 828
    }
@@ -56,8 +56,8 @@
    },
    "plan": {
     "slug": "stoffverteilung-mathe-klasse-2",
-    "title": "Mathe Klasse 2: Stoffverteilung für 33 Wochen",
-    "src": "/teaching-looks/de/g2-plan.0d001b2b.webp",
+    "title": "Mathe Klasse 2: Stoffverteilungsplan",
+    "src": "/teaching-looks/de/g2-plan.995d95a2.webp",
     "width": 640,
     "height": 906
    },
@@ -71,7 +71,7 @@
    "standards": {
     "slug": "bildungsstandards-mathematik-grundschule",
     "title": "Bildungsstandards Mathematik Grundschule: Übersicht mit Unterrichtsstunden",
-    "src": "/teaching-looks/de/standards-bildungsstandards-mathematik-grundschule.e589a7ec.webp",
+    "src": "/teaching-looks/de/standards-bildungsstandards-mathematik-grundschule.43fc998e.webp",
     "width": 640,
     "height": 828
    }
@@ -93,22 +93,68 @@
    },
    "plan": {
     "slug": "stoffverteilung-mathe-klasse-3",
-    "title": "Mathe Klasse 3: Stoffverteilung für 30 Wochen",
-    "src": "/teaching-looks/de/g3-plan.d896932b.webp",
+    "title": "Mathe Klasse 3: Stoffverteilungsplan",
+    "src": "/teaching-looks/de/g3-plan.27604781.webp",
     "width": 640,
     "height": 906
    },
    "check": {
     "slug": "zahlen-bis-1000-klasse-3",
     "title": "Zahlen bis 1000",
-    "src": "/teaching-looks/de/g3-check.7fa6cc4f.webp",
+    "src": "/teaching-looks/de/g3-check.daadcad3.webp",
     "width": 640,
     "height": 906
    },
    "standards": {
     "slug": "bildungsstandards-mathematik-grundschule",
     "title": "Bildungsstandards Mathematik Grundschule: Übersicht mit Unterrichtsstunden",
-    "src": "/teaching-looks/de/standards-bildungsstandards-mathematik-grundschule.e589a7ec.webp",
+    "src": "/teaching-looks/de/standards-bildungsstandards-mathematik-grundschule.43fc998e.webp",
+    "width": 640,
+    "height": 828
+   }
+  },
+  "P": {
+   "unit": {
+    "slug": "ankommen-in-der-kita",
+    "title": "Ankommen in der Kita: Unsere Gruppe",
+    "src": "/teaching-looks/de/gp-unit.46b5d556.webp",
+    "width": 640,
+    "height": 906
+   },
+   "plan": {
+    "slug": "kita-themen-jahresplan",
+    "title": "Kita-Themen im Jahreslauf",
+    "src": "/teaching-looks/de/gp-plan.c9a9aa75.webp",
+    "width": 640,
+    "height": 906
+   }
+  },
+  "K": {
+   "unit": {
+    "slug": "oben-unten-links-und-rechts-vorschule",
+    "title": "Oben, unten, links und rechts",
+    "src": "/teaching-looks/de/gk-unit.2d7b0212.webp",
+    "width": 640,
+    "height": 906
+   },
+   "pack": {
+    "slug": "vertretung-vorschule-woche-1",
+    "title": "Vertretung in der Vorschulgruppe: Woche 1",
+    "src": "/teaching-looks/de/gk-pack.bdda883a.webp",
+    "width": 640,
+    "height": 906
+   },
+   "plan": {
+    "slug": "jahresplan-mathe-vorschule",
+    "title": "Mathe Vorschule: Jahresplan für 28 Wochen",
+    "src": "/teaching-looks/de/gk-plan.3519d009.webp",
+    "width": 640,
+    "height": 906
+   },
+   "standards": {
+    "slug": "bildungsstandards-mathematik-grundschule",
+    "title": "Bildungsstandards Mathematik Grundschule: Übersicht mit Unterrichtsstunden",
+    "src": "/teaching-looks/de/standards-bildungsstandards-mathematik-grundschule.43fc998e.webp",
     "width": 640,
     "height": 828
    }

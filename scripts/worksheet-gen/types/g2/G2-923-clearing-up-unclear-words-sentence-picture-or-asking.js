@@ -6,3 +6,5 @@ module.exports = makeLitC4Type({
   i18n: { en: { title: "Clearing Up Unclear Words: Sentence, Picture or Asking (German)", instruction: "Read two texts. Tick for every marked word how you clear it up and what it means." } },
   skillSentence: { de: { full: "Die Kinder markieren beim Lesen unklare Wörter und klären sie aus dem Satz, mit dem Bild oder durch Nachfragen.", short: "Unklare Wörter beim Lesen klären." } },
 });
+// its German check cards (2026-12-21): scripts/worksheet-gen/types/_shared/de-check-items-g5c4.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G2-923'));

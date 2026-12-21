@@ -2217,6 +2217,69 @@
     }
    ],
    "why": "BG.9.4.1: what belongs to the town and what to the country, and where one lives: 'Kinder vergleichen Lebenswelten von Stadt und Land'."
+  },
+  "K:estimate-with-hands-and-feet": {
+   "rows": [
+    {
+     "id": "BG.7.2.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Wie viele Hände lang? Erst schätzen, dann messen\" was written for this line and teaches it."
+  },
+  "K:measure-material-for-crafts": {
+   "rows": [
+    {
+     "id": "BG.7.2.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Bastelwerkstatt: Wie viele Streifen braucht die Kette?\" was written for this line and teaches it."
+  },
+  "K:patterns-around-us": {
+   "rows": [
+    {
+     "id": "BG.7.5.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Muster um uns herum: finden, abmalen, weitermalen\" was written for this line and teaches it."
+  },
+  "K:dice-tally-which-more-often": {
+   "rows": [
+    {
+     "id": "BG.7.4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Würfeln mit Strichliste: Welche Zahl kommt öfter?\" was written for this line and teaches it."
+  },
+  "K:my-favourite-media": {
+   "rows": [
+    {
+     "id": "BG.10.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Was ich gern lese, höre und schaue\" was written for this line and teaches it."
+  },
+  "K:songs-from-around-the-world": {
+   "rows": [
+    {
+     "id": "BG.6.6.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Lieder aus aller Welt: unsere Liedkarte\" was written for this line and teaches it."
+  },
+  "K:many-answers-to-big-questions": {
+   "rows": [
+    {
+     "id": "BG.6.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Eine große Frage, viele Antworten\" was written for this line and teaches it."
   }
  }
 }

@@ -1183,6 +1183,23 @@
      "pages": [
       "mengen-vergleichen-k781"
      ]
+    },
+    {
+     "point": "P:kitchen-lab",
+     "types": [
+      "K-796"
+     ],
+     "strand": "math",
+     "hint": "Bildrezept: Zutaten zählen, Waage lesen",
+     "id": "kueche-als-labor",
+     "pages": [
+      "bilder-zaehlen-leicht-k796-2",
+      "bilder-zaehlen-k796"
+     ],
+     "titles": {
+      "bilder-zaehlen-leicht-k796-2": "Küche als Labor: Zutaten zählen",
+      "bilder-zaehlen-k796": "Küche als Labor: Bildrezept und Waage"
+     }
     }
    ]
   },
@@ -1682,6 +1699,23 @@
      "titles": {
       "das-bin-ich-leicht-k785-9": "Große Frage: Was ist Zeit?",
       "das-bin-ich-k785-4": "Große Fragen: Zeit, und können Tiere denken?"
+     }
+    },
+    {
+     "point": "P:pictures-of-the-great",
+     "types": [
+      "K-795"
+     ],
+     "strand": "literacy",
+     "hint": "Himmel und Herz: malen und erzählen",
+     "id": "meine-bilder-vom-grossen",
+     "pages": [
+      "das-bin-ich-leicht-k795-2",
+      "das-bin-ich-k795"
+     ],
+     "titles": {
+      "das-bin-ich-leicht-k795-2": "Himmel und Herz: Woran ich denke",
+      "das-bin-ich-k795": "Himmel und Herz: Woran ich denke, was mir kostbar ist"
      }
     }
    ]

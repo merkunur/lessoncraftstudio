@@ -6,3 +6,5 @@ module.exports = makeMathC4Type({
   i18n: { en: { title: "Combinations: searching in order and checking (German)", instruction: "Check lists, find missing and doubled combinations and work out the number." } },
   skill: { full: "Die Kinder suchen Kombinationen der Reihe nach, finden fehlende und doppelte in einer Liste und benutzen das Wort Kombination.", short: "Kombinationen der Reihe nach suchen und prüfen." },
 });
+// its German check cards (2026-12-21): scripts/worksheet-gen/types/_shared/de-check-items-g5c4.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G2-944'));

@@ -487,6 +487,18 @@
     },
     {
      "step": 5,
+     "slot": 5,
+     "unit": "g1-doubles-three-addends-number-walls",
+     "unitSlug": "verdoppeln-drei-summanden-und-zahlenmauern-klasse-1",
+     "lesson": 2,
+     "key": "1:doubles-halves",
+     "title": "Verdoppeln und Halbieren",
+     "type": "G1-287",
+     "grade": "1",
+     "tasks": 1
+    },
+    {
+     "step": 6,
      "slot": 6,
      "unit": "de1-zehneruebergang",
      "unitSlug": "plus-und-minus-bis-20-mit-zehneruebergang-klasse-1",
@@ -498,7 +510,7 @@
      "tasks": 1
     },
     {
-     "step": 6,
+     "step": 7,
      "slot": 7,
      "unit": "de1-zehneruebergang",
      "unitSlug": "plus-und-minus-bis-20-mit-zehneruebergang-klasse-1",
@@ -510,18 +522,9 @@
      "tasks": 1
     }
    ],
-   "notBuilt": [
-    {
-     "slot": 5,
-     "unit": "g1-doubles-three-addends-number-walls",
-     "lesson": 2,
-     "key": "1:doubles-halves",
-     "title": "Verdoppeln und Halbieren"
-    }
-   ],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "58c9ecd07d734c4f"
@@ -534,6 +537,9 @@
       ],
       [
        "ad9754026e918932"
+      ],
+      [
+       "5003c137f3845f4d"
       ],
       [
        "2315ebf384c13f8f"
@@ -554,6 +560,9 @@
       ],
       [
        "116ba23da8a0d28f"
+      ],
+      [
+       "6f3b2d48d8611753"
       ],
       [
        "d84411cc8474b335"
@@ -585,6 +594,11 @@
       ],
       [
        [
+        "tk:63e4b45c20c853cc"
+       ]
+      ],
+      [
+       [
         "tk:d301ac97e59d5fc1"
        ]
       ],
@@ -595,6 +609,9 @@
       ]
      ],
      "pos": [
+      [
+       null
+      ],
       [
        null
       ],
@@ -628,6 +645,9 @@
        "w − ? = w"
       ],
       [
+       "w w + w = ?"
+      ],
+      [
        "w + w = w + ? + ? = ? w w w w w"
       ],
       [
@@ -648,6 +668,9 @@
        8
       ],
       [
+       10
+      ],
+      [
        20
       ],
       [
@@ -656,7 +679,7 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "2763cc0dd652cb6f"
@@ -669,6 +692,9 @@
       ],
       [
        "4ee814b810c99b1d"
+      ],
+      [
+       "4f5f910cd323bc3e"
       ],
       [
        "5a27432f75b98e38"
@@ -689,6 +715,9 @@
       ],
       [
        "81e6e2b1bd73f687"
+      ],
+      [
+       "49418a2cc619f0c5"
       ],
       [
        "b1b835efa27ee908"
@@ -720,6 +749,11 @@
       ],
       [
        [
+        "tk:5ce578486851954e"
+       ]
+      ],
+      [
+       [
         "tk:e7d5f3e80b42459f"
        ]
       ],
@@ -730,6 +764,9 @@
       ]
      ],
      "pos": [
+      [
+       null
+      ],
       [
        null
       ],
@@ -763,6 +800,9 @@
        "w − ? = w"
       ],
       [
+       "w w + w = ?"
+      ],
+      [
        "w + w = w + ? + ? = ? w w w w w"
       ],
       [
@@ -781,6 +821,9 @@
       ],
       [
        9
+      ],
+      [
+       12
       ],
       [
        20
@@ -1388,7 +1431,7 @@
        "6235b6075d59045c"
       ],
       [
-       "3b6594b37ff3f8b1"
+       "54c96ecf2dfcee0a"
       ],
       [
        "c58b5a0130fc53b0"
@@ -1411,7 +1454,7 @@
        "79e85ac42330c5b3"
       ],
       [
-       "567b73f241db9718"
+       "5f9c93a26cb74a54"
       ],
       [
        "d95a3033b3907a09"
@@ -1449,7 +1492,7 @@
       ],
       [
        [
-        "tk:aa26f4d1a4cc63a6"
+        "tk:7f5d62cf226495da"
        ]
       ],
       [
@@ -1521,7 +1564,7 @@
        49
       ],
       [
-       8
+       10
       ],
       [
        21
@@ -1547,7 +1590,7 @@
        "acc93510c6a7f104"
       ],
       [
-       "5561204943ea9c82"
+       "91a5321796fda9da"
       ],
       [
        "3f63d9dc06e4e7b0"
@@ -1570,7 +1613,7 @@
        "2c3d19e41d7dc1b6"
       ],
       [
-       "cd5a13b0f8fa188b"
+       "6839646f170cd572"
       ],
       [
        "f35f0828d5ede7b9"
@@ -1608,7 +1651,7 @@
       ],
       [
        [
-        "tk:21407e4217712200"
+        "tk:659dfac7fa17a397"
        ]
       ],
       [
@@ -1680,7 +1723,7 @@
        42
       ],
       [
-       6
+       12
       ],
       [
        24
@@ -3591,6 +3634,18 @@
     },
     {
      "step": 3,
+     "slot": 3,
+     "unit": "de3-saetze-untersuchen",
+     "unitSlug": "saetze-untersuchen-satzglieder-komma-und-woertliche-rede-klasse-3",
+     "lesson": 1,
+     "key": "3:sentence-parts",
+     "title": "Die Umstellprobe: Satzglieder finden",
+     "type": "G3-659",
+     "grade": "3",
+     "tasks": 1
+    },
+    {
+     "step": 4,
      "slot": 4,
      "unit": "de3-saetze-untersuchen",
      "unitSlug": "saetze-untersuchen-satzglieder-komma-und-woertliche-rede-klasse-3",
@@ -3602,7 +3657,7 @@
      "tasks": 2
     },
     {
-     "step": 4,
+     "step": 5,
      "slot": 5,
      "unit": "de3-saetze-untersuchen",
      "unitSlug": "saetze-untersuchen-satzglieder-komma-und-woertliche-rede-klasse-3",
@@ -3614,15 +3669,6 @@
      "tasks": 2
     }
    ],
-   "notBuilt": [
-    {
-     "slot": 3,
-     "unit": "de3-saetze-untersuchen",
-     "lesson": 1,
-     "key": "3:sentence-parts",
-     "title": "Die Umstellprobe: Satzglieder finden"
-    }
-   ],
    "forms": {
     "A": {
      "pages": 2,
@@ -3632,6 +3678,9 @@
       ],
       [
        "4cd350e944688449"
+      ],
+      [
+       "d65ac725bd2546d2"
       ],
       [
        "5a70b2d8dc74ff93",
@@ -3648,6 +3697,9 @@
       ],
       [
        "ef4453360db96dc5"
+      ],
+      [
+       "2ec7a99b3fe59919"
       ],
       [
        "d8cf8cf5eaa3c08d",
@@ -3673,6 +3725,12 @@
         "tk:8abcd61db5dc6a0c",
         "sa:1b7d96ea417030ae",
         "pa:405d6cc9dccb093d"
+       ]
+      ],
+      [
+       [
+        "wa:0c0912d4e2c588fb",
+        "tk:36fa5b111b1d44f6"
        ]
       ],
       [
@@ -3704,6 +3762,9 @@
        null
       ],
       [
+       null
+      ],
+      [
        0,
        2
       ],
@@ -3720,6 +3781,9 @@
        "write 1"
       ],
       [
+       "write 1"
+      ],
+      [
        "choose 1",
        "choose 1"
       ],
@@ -3729,6 +3793,9 @@
       ]
      ],
      "sizes": [
+      [
+       0
+      ],
       [
        0
       ],
@@ -3755,6 +3822,9 @@
        "ba28ea73be331ce0"
       ],
       [
+       "08b00b368577503f"
+      ],
+      [
        "8b82a340c518f21e",
        "11998e9c38ff211a"
       ],
@@ -3769,6 +3839,9 @@
       ],
       [
        "3a30f12736698e17"
+      ],
+      [
+       "3d38cd89c041a529"
       ],
       [
        "9eb51ec93288508c",
@@ -3794,6 +3867,12 @@
         "tk:62f48a931680c8cd",
         "sa:0ff5ec5d5b608a1f",
         "pa:c081c2d201f3a125"
+       ]
+      ],
+      [
+       [
+        "wa:e0ac1a42fe73db7e",
+        "tk:7273105135fc21c9"
        ]
       ],
       [
@@ -3825,6 +3904,9 @@
        null
       ],
       [
+       null
+      ],
+      [
        0,
        2
       ],
@@ -3841,6 +3923,9 @@
        "write 1"
       ],
       [
+       "write 1"
+      ],
+      [
        "choose 1",
        "choose 1"
       ],
@@ -3850,6 +3935,9 @@
       ]
      ],
      "sizes": [
+      [
+       0
+      ],
       [
        0
       ],

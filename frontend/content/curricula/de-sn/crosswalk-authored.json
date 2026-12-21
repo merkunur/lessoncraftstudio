@@ -11615,6 +11615,468 @@
     }
    ],
    "why": "SU.1-2.5.1: saying where one lives and what is there prepares 'Kennen der Lernumgebung und des regionalen Umfeldes'."
+  },
+  "K:estimate-with-hands-and-feet": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "K:measure-material-for-crafts": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "K:patterns-around-us": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "K:dice-tally-which-more-often": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "P:kitchen-lab": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "1:write-digits-clearly": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "1:quick-look-say-how": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "1:position-words-in-pictures": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "1:change-money": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "2:body-measures-and-centimetres": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "2:cube-and-cuboid-compared": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "2:estimate-then-calculate": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "2:chart-words-and-own-questions": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "2:pocket-money-survey": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "2:find-all-combinations": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "2:combinations-system-and-word": {
+   "rows": [
+    {
+     "id": "MA.1-2.4.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Kombinationen: der Reihe nach suchen und prüfen\" was written for this line and teaches it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:thousand-bundled": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:represent-numbers-to-1000": {
+   "rows": [
+    {
+     "id": "MA.3.2.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Zahlen bis 1000: lesen, schreiben und darstellen\" was written for this line and teaches it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:explain-written-addition": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:check-results": {
+   "rows": [
+    {
+     "id": "MA.3.2.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Probe: mit Umkehraufgabe und Überschlag prüfen\" was written for this line and teaches it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:operation-words": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:misleading-charts": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:weights-benchmarks-weighing": {
+   "rows": [
+    {
+     "id": "MA.3.3.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Wie schwer ungefähr? Stützpunkte, schätzen, wiegen\" was written for this line and teaches it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:weight-word-problems": {
+   "rows": [
+    {
+     "id": "MA.3.3.4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Sachaufgaben mit Gewichten: Einkauf, Paket, Tiere\" was written for this line and teaches it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:quantity-and-price": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:does-the-result-fit": {
+   "rows": [
+    {
+     "id": "MA.3.2.12.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Passt das Ergebnis? Lösungswege prüfen und bewerten\" was written for this line and teaches it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:invent-word-problems": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:questions-about-data": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:geodreieck-parallel-perpendicular": {
+   "rows": [
+    {
+     "id": "MA.3.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Mit dem Geodreieck: parallel und senkrecht zeichnen\" was written for this line and teaches it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:sort-solids-and-models": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:views-of-solids": {
+   "rows": [
+    {
+     "id": "MA.3.1.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Ansichten: Körper von vorne, von oben, von der Seite\" was written for this line and teaches it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:cube-and-cuboid-nets": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:cube-buildings-plans": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:draw-mirror-images": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:pairings-and-codes": {
+   "rows": [
+    {
+     "id": "MA.3.4.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Spielpaarungen und Zahlenschlösser systematisch zählen\" was written for this line and teaches it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:chance-experiments": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "K:my-favourite-media": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "1:flash-words": {
+   "rows": [
+    {
+     "id": "DE.1-2.3.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Blitzwörter: schnell lesen und wiederfinden\" was written for this line and teaches it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "1:write-function-words": {
+   "rows": [
+    {
+     "id": "DE.1-2.2.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Kleine Wörter: lesen, abdecken, schreiben, vergleichen\" was written for this line and teaches it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "1:my-reading-story": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "1:writing-tells-something": {
+   "rows": [
+    {
+     "id": "DE.1-2.3.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Schrift sagt etwas: Schilder und Zettel\" was written for this line and teaches it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "2:word-groups": {
+   "rows": [
+    {
+     "id": "DE.1-2.5.7.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Wortgruppen: Was bleibt beim Umstellen zusammen?\" was written for this line and teaches it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "2:writing-tools-and-legible-script": {
+   "rows": [
+    {
+     "id": "DE.1-2.2.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DE.1-2.2.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Schreibgeräte erproben und meine Schrift prüfen\" was written for this line and teaches it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "2:fair-copy": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "2:what-i-knew-what-i-learned": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "2:practise-learning-words": {
+   "rows": [
+    {
+     "id": "DE.1-2.2.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DE.1-2.2.6.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Lernwörter üben: Abschreiben und Partnerdiktat\" was written for this line and teaches it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "2:spell-frequent-words": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "2:read-aloud-with-marks": {
+   "rows": [
+    {
+     "id": "DE.1-2.4.6.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Vorlesen mit Zeichen: Takt, Pause, laut und leise\" was written for this line and teaches it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "2:feedback-and-writing-goal": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "2:everyday-and-school-language": {
+   "rows": [
+    {
+     "id": "DE.1-2.1.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DE.1-2.5.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Alltagssprache und Schulsprache\" was written for this line and teaches it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "2:talk-about-my-learning": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "2:my-practice-plan": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:frequent-words-by-heart": {
+   "rows": [
+    {
+     "id": "DE.3.2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Merkwörter sicher schreiben: denn, wenn, weil, nämlich\" was written for this line and teaches it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:lengthen-for-every-case": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:compound-nouns-and-linking-letters": {
+   "rows": [
+    {
+     "id": "DE.3.5.6.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Zusammengesetzte Nomen: Grundwort und Fugen-s\" was written for this line and teaches it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:superordinate-words": {
+   "rows": [
+    {
+     "id": "DE.3.5.7.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Oberbegriffe und Unterbegriffe\" was written for this line and teaches it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:find-a-book-in-the-library": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:compare-solutions-and-team-feedback": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:describe-thinking-steps": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:clear-up-misunderstandings": {
+   "rows": [
+    {
+     "id": "DE.3.5.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Missverständnisse klären: Worte, Tonfall, Mimik\" was written for this line and teaches it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:sentence-types-and-effect": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:dialect-colloquial-standard": {
+   "rows": [
+    {
+     "id": "DE.3.1.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Dialekt, Umgangssprache, Standardsprache: Wann spricht man wie?\" was written for this line and teaches it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:read-aloud-in-tandem": {
+   "rows": [
+    {
+     "id": "DE.3.3.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German C4 lesson \"Lautlese-Tandem: Chor, Echo, Partner\" was written for this line and teaches it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "3:measure-reading-fluency": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "K:songs-from-around-the-world": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "K:many-answers-to-big-questions": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
+  },
+  "P:pictures-of-the-great": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
+   "review": "de-c4 2026-12-17"
   }
  }
 }

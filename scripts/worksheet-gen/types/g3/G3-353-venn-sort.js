@@ -287,3 +287,5 @@ Object.defineProperty(module.exports, 'testHooks', { value: testHooks, enumerabl
 // the diagram's geometry, regions, key numbers and tap areas, for the other two-circle sorts (G1-485 shapes and colours)
 Object.defineProperty(module.exports, 'venn', { value: { geom, regionOf, keyNumbers, regionTargets, REGION_WORDS, REGIONS } });
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-353'));
+// its German check cards (the Denken units, 2026-12-21): scripts/worksheet-gen/types/_shared/de-check-items-g5t.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G3-353'));

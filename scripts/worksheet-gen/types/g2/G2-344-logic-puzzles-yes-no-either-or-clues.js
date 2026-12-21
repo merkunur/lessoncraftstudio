@@ -14,3 +14,5 @@ module.exports = {
   difficulty: base.levelsFor('G2-344', D),
   i18n: { en: { title: "Logic Grid Puzzles with Yes, No and Either-Or Clues", instruction: "A yes clue gets a check mark, a no clue gets an X and an either-or clue crosses out the third picture. Finish the grid, then circle each answer." } },
 };
+// its German check cards (the Denken units, 2026-12-21): scripts/worksheet-gen/types/_shared/de-check-items-g5t.js
+Object.assign(module.exports, require('../_shared/de-checks.js').chain(module.exports, 'G2-344'));

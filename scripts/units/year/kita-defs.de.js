@@ -25,6 +25,8 @@ const ids = new Set(list.units.map((u) => u.id));
 const save = (d) => fs.writeFileSync(F, JSON.stringify(d, null, 1) + '\n');
 
 let defs = JSON.parse(fs.readFileSync(F, 'utf8'));
+// (2026-12-20) a redrafted unit keeps the status it had (draft-defs writes `pilot`; a live Kita unit stays live)
+const statusBefore = new Map(defs.units.filter((u) => ids.has(u.id)).map((u) => [u.id, u.status]));
 defs.units = defs.units.filter((u) => !ids.has(u.id));
 defs.plans = defs.plans.filter((p) => p.id !== 'plan-p-theme');
 save(defs);
@@ -37,6 +39,7 @@ let problems = 0;
 for (const lu of list.units) {
   const u = defs.units.find((x) => x.id === lu.id);
   if (!u) { problems++; console.log('ERROR  ' + lu.id + ' was not drafted'); continue; }
+  if (statusBefore.get(lu.id)) u.status = statusBefore.get(lu.id);
   if (lu.month) {
     const { id, slug, status, grade, subject, ...rest } = u;
     Object.keys(u).forEach((k) => delete u[k]);

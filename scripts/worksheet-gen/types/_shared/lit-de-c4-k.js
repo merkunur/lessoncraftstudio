@@ -107,7 +107,7 @@ function zeigen(lv, rng) {
   const o = [];
   const n = lv === 1 ? 4 : 6;
   o.push(sec('Hör zu. Darf man das? Kreuze an: ja oder nein.', () => X.yesNo(rng, D.ASK, n, { fig: lv === 1 ? 60 : 50 })));
-  if (lv === 3) o.push(KIT.fill('draw', 'Wen fragst du, bevor du ein Foto zeigst? Male.', 'Das freie Feld: Ein Mensch, den man vorher fragt (das Kind auf dem Foto, Mama, Papa, die Erzieherin).', 80));
+  if (lv === 3) o.push(KIT.fill('draw', 'Wen fragst du, bevor du ein Foto zeigst? Male.', 'Das freie Feld: Ein Mensch, den man vorher fragt (das Kind auf dem Foto, ein Erwachsener aus der Familie, die Erzieherin).', 80));
   else o.push(KIT.fill('draw', 'Male dich, wie du jemanden fragst.', 'Das freie Feld: Ein Bild vom Fragen zählt.', 80));
   return done(o, 'Foto, Name, Tonaufnahme: Darf man das zeigen?', 'Die Kinder lernen: Ein Foto, eine Tonaufnahme oder ein Name gehört dem Menschen, der darauf zu sehen oder zu hören ist. Wer etwas zeigen oder verschicken will, fragt zuerst. Den eigenen Namen und die Adresse tippt man nicht allein ins Internet.', 'Lesen Sie jede Situation vor und zeigen Sie auf das Bild. Der grüne Haken heißt ja, das rote Kreuz heißt nein. Fragen Sie nach: „Warum?“');
 }
@@ -159,7 +159,11 @@ function bildrezept(lv, rng) {
     o.push(sec('Was ist schwerer? Kreuze an.', () => KIT.cardAuto(`<div style="display:flex;align-items:center;justify-content:space-around">${KIT.fig(L[0], lv === 3 ? 48 : 56)}${ART.balance(left ? 'left' : 'right', lv === 3 ? 128 : 150)}${KIT.fig(R[0], lv === 3 ? 48 : 56)}</div>${KIT.pick([X.picOpt(L[0], L[1], 48), X.picOpt(R[0], R[1], 48)], left ? 0 : 1, { kind: 'tick', gap: 60, calc: `heavy:${left ? 'left' : 'right'}` })}`, lv === 3 ? 'padding:3px 14px;align-items:center' : 'padding:8px 14px;align-items:center')));
   }
   if (lv === 3) {
-    const x = ing[0], n2 = rng.int(1, 3);
+    // (2026-12-20) the doubled ingredient keeps its RECIPE amount (it took a new random 1-3: the recipe said 4 butter, the
+    // doubling showed 3 + 3); the smallest amount of the recipe (≤ 3 of three different amounts 1-5), so 2 · n ≤ 6 fits the
+    // dot card. The rng draw stays so the rest of the page is unchanged.
+    rng.int(1, 3);
+    const x = ing.reduce((a, b) => (b[2] < a[2] ? b : a)), n2 = x[2];
     const y = [x[0], x[1], n2];
     o.push(sec('Wir machen doppelt so viel Teig. Wie viel brauchen wir dann?', () => KIT.cardAuto(`<div style="display:flex;align-items:center;gap:12px">${rRow(y)}${rRow(y)}<div style="margin-left:auto">${dotPick(rng, 2 * n2, pos[ing.length + 1], `count:${2 * n2}`)}</div></div>`, 'padding:6px 14px')));
   }
@@ -239,6 +243,7 @@ function gefuehle(lv, rng) {
     o.push(sec('Welches Gefühl zeigt das Gesicht? Kreise das Wort ein.', () => `<div style="display:flex;flex-wrap:wrap;gap:6px 10px;width:${W}px">${rng.shuffle(fw).map((f, i) => { const pl = KIT.place(rng, f, D.FEEL_WORDS.filter((x) => x !== f), pos[i]); return KIT.cardAuto(`<div style="display:flex;align-items:center;gap:10px">${ART.feelFace(D.FEEL_KEY[f], 54)}${KIT.pick(pl.opts, pl.right, { kind: 'chip', gap: 5, calc: `face:${D.FEEL_KEY[f]}` })}</div>`, `padding:6px 10px;width:${Math.floor((W - 10) / 2)}px`); }).join('')}</div>`));
   }
   if (lv >= 2) {
+    // (2026-12-20) every situation has ONE child, the one whose feeling is asked («Wie fühlt sich das Kind?»)
     // level 2: three situations, two feelings to choose from; level 3: four situations of at least three feelings, and all four
     // feelings to choose from (the situation names what the child does, so one feeling fits)
     const sits = lv === 2 ? P_sits(rng, 3) : (() => { for (let t = 0; t < 100; t++) { const q = take(rng, D.FEEL_SIT4, 4); if (new Set(q.map((x) => x[1])).size >= 3) return q; } return take(rng, D.FEEL_SIT4, 4); })(); // at least three feelings, not always one of each (no answer by elimination)

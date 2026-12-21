@@ -3049,6 +3049,32 @@
     }
    ],
    "why": "GR.3.2.2.3 and GR.3.2.2.4: places where people pray and speaking of every faith with respect: 'Thematisierung religiöser und interreligiöser Fragen' and 'Erwerb kultursensitiver Kompetenzen'."
+  },
+  "P:kitchen-lab": {
+   "rows": [
+    {
+     "id": "GR.3.2.0.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Reading a picture recipe, preparing a dough and counting and weighing its ingredients is the preparing of food and the early sense of numbers and quantities the frame names."
+  },
+  "P:pictures-of-the-great": {
+   "rows": [
+    {
+     "id": "GR.3.2.5.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "GR.3.2.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Drawing what one sees in the sky and what is precious to oneself, then telling about it, is the bildnerisches Gestalten of aesthetic education and strengthens the self-concept."
   }
  }
 }

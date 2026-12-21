@@ -538,8 +538,8 @@
    "title": "Lesestrategien: vorhersagen, klären, nachschlagen",
    "grade": "2",
    "subject": "literacy",
-   "metaTitle": "Deutsch Klasse 2: Lesestrategien | Unterrichtseinheit",
-   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder sagen aus Überschrift und Bild voraus, klären unklare Wörter, halten fest, was sie Neues erfahren, und finden die passende Quelle.",
+   "metaTitle": "Deutsch Klasse 2: Lesestrategien und Nachschlagen",
+   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder sagen aus Überschrift und Bild voraus, klären unklare Wörter, notieren Neues und finden die passende Quelle.",
    "weeks": 1,
    "points": [
     {
@@ -583,30 +583,6 @@
      "why": "Die Kinder wählen zu einer Frage das passende Informationsangebot (Kinderlexikon, Sachbuch, Kinderseite, Plakat) und finden die Antwort."
     }
    ]
-  }
- ],
- "kitaThemen": [
-  {
-   "unit": "dep-weltall",
-   "point": "P:pictures-of-the-great",
-   "id": "meine-bilder-vom-grossen",
-   "types": [
-    "K-795"
-   ],
-   "title": "Meine Bilder vom Großen: Himmel und Herz",
-   "line": "BG.6.5.2",
-   "why": "Die Kinder malen, woran sie beim Blick in den Himmel denken und was ihnen wichtig oder heilig ist, und erzählen davon."
-  },
-  {
-   "unit": "dep-baecker",
-   "point": "P:kitchen-lab",
-   "id": "kueche-als-labor",
-   "types": [
-    "K-796"
-   ],
-   "title": "Küche als Labor: unser Bildrezept",
-   "line": "BG.8.3.2",
-   "why": "Die Kinder lesen ein Bildrezept, zählen die Zutaten, lesen eine Waage und malen den Teig vorher und nachher."
   }
  ]
 }

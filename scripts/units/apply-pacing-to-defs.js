@@ -42,6 +42,8 @@ for (const loc of Object.keys(WORD)) {
       const t = d[k]; if (typeof t !== 'string' || !MENTIONS[loc].test(t)) continue;
       // "{W}" is filled with the counted weeks when the page is built: nothing to put in (2026-12-17); a Kita theme of one
       // week says so in words ("für eine Woche"), right as long as the theme takes one week
+      // a one-week unit cannot say "{W} Wochen" (it would read "1 Wochen"): reported, written in words by hand (2026-12-20)
+      if (t.includes('{W}') && n === 1 && /\{W\} (Wochen|weeks|veckor)/.test(t)) { problems++; console.log('PROBLEM  ' + loc + ' ' + d.id + ' ' + k + ': one week, but "{W}" stands before a plural'); continue; }
       if (t.includes('{W}')) continue;
       const fuer = loc === 'de' && /für (\S+) Wochen?\b/.exec(t);
       if (fuer && fuer[1].toLowerCase() === String(WORD.de[n] || '').toLowerCase()) continue;

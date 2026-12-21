@@ -271,6 +271,9 @@ footer { position: absolute; bottom: 0; left: 0; right: 0; font-size: 8.5pt; col
       await page.evaluate((list, c) => { const all = [...document.querySelectorAll('section.page')]; for (const n of list) if (all[n - 1].classList.contains('lesson')) all[n - 1].classList.add(c); }, sheets, cls);
       over = await runsOver();
     }
+    // (2026-12-21) an observation checklist whose column heads run long (a block's checklist line of two or three lines)
+    // takes the compact heads of a checklist with many blocks, then is measured again
+    if (over.length) { await page.evaluate((list) => { const all = [...document.querySelectorAll('section.page')]; for (const n of list) if (all[n - 1].classList.contains('checklist')) all[n - 1].classList.add('many'); }, over.map((o) => o.sheet)); over = await runsOver(); }
     if (over.length) { console.log('FAIL  ' + unit.id + ': ' + over.map((o) => 'sheet ' + o.sheet + ' runs ' + o.by + ' px past its foot').join('; ')); process.exitCode = 1; await page.close(); continue; }
     const dir = path.join(REPO, 'out', 'teacher-files', loc, 'units', unit.id);
     fs.mkdirSync(dir, { recursive: true });

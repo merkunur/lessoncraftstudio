@@ -37,7 +37,10 @@ function html(plan, dense) {
   const lessons = plan.units.reduce((n, r) => n + r.lessons.length, 0);
   const weekText = (r) => (r.from === r.to ? fill(ui.planWeekOne, { n: r.from }) : fill(ui.planWeeksRange, { from: r.from, to: r.to }));
   // a preschool theme plan (Stage D-4) runs through the months of the school year: each week says its month
-  const weeksOf = (r) => (r.month ? r.month + ' · ' + weekText(r) : weekText(r));
+  // (2026-12-21) the month is stored as an English key (assemble.js SCHOOL_MONTHS): named in the plan's own language
+  const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  const monthName = (m) => (MONTHS.includes(m) ? new Intl.DateTimeFormat(loc === 'no' ? 'nb' : loc, { month: 'long' }).format(new Date(Date.UTC(2001, MONTHS.indexOf(m), 15))) : m);
+  const weeksOf = (r) => (r.month ? monthName(r.month) + ' · ' + weekText(r) : weekText(r));
   const theme = plan.subject === 'theme';
   // the standards column is printed only when a unit of the plan names a standard (a framework without codes names
   // none in a plan row: an empty column under a heading reads as something left out)
@@ -52,7 +55,7 @@ function html(plan, dense) {
     + '<style>' + CSS + '</style></head><body>'
     + '<header><p class="brand">LessonCraftStudio</p><p class="eyebrow">' + esc([grade, subject, ui.planEyebrow].join(' · ')) + '</p><h1>' + esc(plan.title) + '</h1>'
     + '<p class="lead">' + esc(fill(theme && ui.themePlanLead ? ui.themePlanLead : ui.planLead, { units: plan.units.length, lessons, weeks: plan.weeks })) + ' ' + esc(theme && ui.themePlanHonest ? ui.themePlanHonest : ui.planHonest) + '</p></header>'
-    + '<table' + (theme ? ' class="theme"' : dense ? ' class="dense"' : '') + '><thead><tr><th>' + esc(ui.planColWeeks) + '</th><th>' + esc(ui.planColUnit) + ' · ' + esc(ui.planColLessons) + '</th>' + (withStandards ? '<th>' + esc([ui.planColStandards, plan.framework].filter(Boolean).join(', ')) + '</th>' : '') + '<th>' + esc(ui.planPdfColDates) + '</th><th>' + esc(ui.planPdfColDone) + '</th></tr></thead><tbody>' + rows + '</tbody></table>'
+    + '<table class="' + [theme ? 'theme' : dense ? 'dense' : '', dense > 1 ? 'denser' : ''].filter(Boolean).join(' ') + '"><thead><tr><th>' + esc(ui.planColWeeks) + '</th><th>' + esc(ui.planColUnit) + ' · ' + esc(ui.planColLessons) + '</th>' + (withStandards ? '<th>' + esc([ui.planColStandards, plan.framework].filter(Boolean).join(', ')) + '</th>' : '') + '<th>' + esc(ui.planPdfColDates) + '</th><th>' + esc(ui.planPdfColDone) + '</th></tr></thead><tbody>' + rows + '</tbody></table>'
     + '<p class="where">' + esc(HOST.replace('https://', '') + '/' + loc + '/units/' + plan.slug) + '</p></body></html>';
 }
 
@@ -94,6 +97,17 @@ th:nth-child(4), th:nth-child(5) { padding-left: 2mm; }
 .dense td.u ol { font-size: 9pt; line-height: 1.25; }
 .dense td.s { width: 32mm; }
 .dense td.d { width: 24mm; }
+/* (2026-12-21) still over three sheets (the German Vorschule year of 40 theme weeks, a long plan after its new units):
+   less air and a step smaller type, every row still whole */
+.denser td { padding-top: 0.5mm; padding-bottom: 0.5mm; }
+.denser header .lead { margin-top: 1.5mm; }
+.denser .theme-gap, .denser + .where { margin-top: 3mm; }
+.denser td.u b { font-size: 10.5pt; }
+.denser td.u ol, .denser .blocks { font-size: 8pt; line-height: 1.18; }
+.denser td.w { font-size: 8.5pt; }
+.denser td.t i { width: 4.5mm; height: 4.5mm; }
+.denser td.d { width: 18mm; }
+.denser .blocks { font-size: 7.5pt; }
 .where { margin-top: 5mm; font-size: 9pt; color: #46625b; }
 `;
 
@@ -106,11 +120,15 @@ th:nth-child(4), th:nth-child(5) { padding-left: 2mm; }
     await page.evaluate(() => document.fonts.ready);
     // more than three sheets in the plain layout: the dense one (two columns of lessons)
     const plain = await page.pdf({ format: PAPER, printBackground: true, preferCSSPageSize: true });
-    if ((Buffer.from(plain).toString('latin1').match(/\/Type\s*\/Page[^s]/g) || []).length > 3) {
+    const sheets = (b) => (Buffer.from(b).toString('latin1').match(/\/Type\s*\/Page[^s]/g) || []).length;
+    let buf0 = plain;
+    for (let level = 1; level <= 2 && sheets(buf0) > 3; level++) {
+      if (level === 1 && plan.subject === 'theme') continue;   // a theme plan has no two-column step: its blocks stand on one line
       await page.close();
       page = await browser.newPage();
-      await page.setContent(html(plan, true), { waitUntil: 'networkidle0', timeout: 120000 });
+      await page.setContent(html(plan, level), { waitUntil: 'networkidle0', timeout: 120000 });
       await page.evaluate(() => document.fonts.ready);
+      buf0 = await page.pdf({ format: PAPER, printBackground: true, preferCSSPageSize: true });
     }
     const dir = path.join(REPO, 'out', 'teacher-files', loc, 'units', plan.id);
     fs.mkdirSync(dir, { recursive: true });

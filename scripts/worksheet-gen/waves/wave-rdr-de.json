@@ -1,6 +1,6 @@
 {
  "id": "wave-rdr-de",
- "_note": "Lesehefte (Daily Teaching System, Part 8.4): the German series, 240 books (pilot of 12, extended to 60 on 2026-12-09, to 120 with Lesestufe D and E on 2026-12-14, to 180 with Lesestufe F and every stage 4 to 14 at six on 2026-12-16, to 240 with 60 Bilderlesebücher of Lesestufe D to H on 2026-12-16): Erstlesebücher, Bilderlesebücher, their versions to colour, and the Read and Talk page of every book. Lesson pages: not for search engines. The Erstlesebücher and Bilderlesebücher carry a page-turn screen.",
+ "_note": "Lesehefte (Daily Teaching System, Part 8.4): the German series, 300 books (pilot of 12, extended to 60 on 2026-12-09, to 120 with Lesestufe D and E on 2026-12-14, to 180 with Lesestufe F and every stage 4 to 14 at six on 2026-12-16, to 240 with 60 Bilderlesebücher of Lesestufe D to H on 2026-12-16, to 300 with 28 more of Lesestufe H and 32 of Lesestufe I on 2026-12-21): Erstlesebücher, Bilderlesebücher, their versions to colour, and the Read and Talk page of every book. Lesson pages: not for search engines. The Erstlesebücher and Bilderlesebücher carry a page-turn screen.",
  "indexable": false,
  "interactive": true,
  "seedEpoch": 1,
@@ -1223,6 +1223,306 @@
     {
      "copy": 1,
      "unit": "wer-lebt-auf-der-wiese",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wir-basteln-laternen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "plaetzchen-backen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "auf-dem-schlittenberg",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fasching-in-der-klasse",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "die-ostereiersuche",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lottes-sonnenblume",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mit-opa-im-freibad",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "die-schatzsuche",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bei-regen-zur-schule",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wer-spielt-mit",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "in-der-turnhalle",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wo-ist-das-buch",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ausflug-mit-dem-schiff",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "das-vogelhaus",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "zwei-kaninchen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wo-sind-die-nuesse",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "von-der-kuh-zur-milch",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "der-specht",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "die-entenfamilie",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "knochen-und-muskeln",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "das-pausenbrot",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ole-auf-dem-stadtfest",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ein-neuer-spielplatz",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "in-der-backstube",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "am-bahnhof",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tiere-aus-afrika",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ein-tag-am-strand",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "gewitter-am-berg",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "warum-fallen-die-blaetter",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "der-adventskalender",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wenn-wasser-gefriert",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "der-faschingsumzug",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "eier-faerben-mit-oma",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wer-kommt-zuerst",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "schutz-vor-der-sonne",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "eine-party-mit-pizza",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "unsere-klasse-im-theater",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "unser-baby",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ein-igel-im-november",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "das-eichhoernchen-im-kobel",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "die-reise-der-stoerche",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "die-fuechsin-am-waldrand",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vom-korn-zum-brot",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "was-der-wald-uns-gibt",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "der-marienkaefer",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "im-bienenstock",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vom-laich-zum-frosch",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "was-der-wind-kann",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mila-ist-erkaeltet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wie-viel-zucker",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "das-muellauto-kommt",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "der-notruf",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "die-polizei-hilft",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "was-waechst-wann",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "opas-eisenbahn",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pinguine",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wale-sind-keine-fische",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "auf-die-zugspitze",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "acht-planeten",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "die-zeit-der-dinosaurier",
      "seedVariant": 1
     }
    ]
@@ -2481,6 +2781,306 @@
     {
      "copy": 1,
      "unit": "wer-lebt-auf-der-wiese",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wir-basteln-laternen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "plaetzchen-backen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "auf-dem-schlittenberg",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fasching-in-der-klasse",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "die-ostereiersuche",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lottes-sonnenblume",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mit-opa-im-freibad",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "die-schatzsuche",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bei-regen-zur-schule",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wer-spielt-mit",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "in-der-turnhalle",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wo-ist-das-buch",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ausflug-mit-dem-schiff",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "das-vogelhaus",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "zwei-kaninchen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wo-sind-die-nuesse",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "von-der-kuh-zur-milch",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "der-specht",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "die-entenfamilie",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "knochen-und-muskeln",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "das-pausenbrot",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ole-auf-dem-stadtfest",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ein-neuer-spielplatz",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "in-der-backstube",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "am-bahnhof",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tiere-aus-afrika",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ein-tag-am-strand",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "gewitter-am-berg",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "warum-fallen-die-blaetter",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "der-adventskalender",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wenn-wasser-gefriert",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "der-faschingsumzug",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "eier-faerben-mit-oma",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wer-kommt-zuerst",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "schutz-vor-der-sonne",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "eine-party-mit-pizza",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "unsere-klasse-im-theater",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "unser-baby",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ein-igel-im-november",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "das-eichhoernchen-im-kobel",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "die-reise-der-stoerche",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "die-fuechsin-am-waldrand",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vom-korn-zum-brot",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "was-der-wald-uns-gibt",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "der-marienkaefer",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "im-bienenstock",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vom-laich-zum-frosch",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "was-der-wind-kann",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mila-ist-erkaeltet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wie-viel-zucker",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "das-muellauto-kommt",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "der-notruf",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "die-polizei-hilft",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "was-waechst-wann",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "opas-eisenbahn",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pinguine",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wale-sind-keine-fische",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "auf-die-zugspitze",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "acht-planeten",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "die-zeit-der-dinosaurier",
      "seedVariant": 1
     }
    ]

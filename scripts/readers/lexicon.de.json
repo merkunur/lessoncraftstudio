@@ -5283,6 +5283,1685 @@
   "parse": "z:ts u:u s:z a:a m:m m:m e:schwa n:n",
   "stage": 12
  },
+ "acht": {
+  "parse": "a:a ch:ach t:t",
+  "stage": 12,
+  "noun": true
+ },
+ "algen": {
+  "parse": "a:a l:l g:g e:schwa n:n",
+  "stage": 11,
+  "noun": true
+ },
+ "altglas": {
+  "parse": "a:a l:l t:t g:k l:l a:a s:s",
+  "stage": 11,
+  "noun": true
+ },
+ "anruf": {
+  "parse": "a:a n:n r:r u:u f:f",
+  "stage": 7,
+  "noun": true
+ },
+ "arm": {
+  "parse": "a:a r:r m:m",
+  "stage": 4,
+  "noun": true
+ },
+ "arme": {
+  "parse": "a:a r:r m:m e:schwa",
+  "stage": 4,
+  "noun": true
+ },
+ "atem": {
+  "parse": "a:a t:t e:schwa m:m",
+  "stage": 6,
+  "noun": true
+ },
+ "atmen": {
+  "parse": "a:a t:t m:m e:schwa n:n",
+  "stage": 6,
+  "noun": true
+ },
+ "atmet": {
+  "parse": "a:a t:t m:m e:schwa t:t",
+  "stage": 6
+ },
+ "aufgabe": {
+  "parse": "au:au f:f g:g a:a b:b e:schwa",
+  "stage": 11,
+  "noun": true
+ },
+ "auftauchen": {
+  "parse": "au:au f:f t:t au:au ch:ach e:schwa n:n",
+  "stage": 12
+ },
+ "ausgerollt": {
+  "parse": "au:au s:s g:g e:e r:r o:o l:l l:l t:t",
+  "stage": 11
+ },
+ "außer": {
+  "parse": "au:au ß:s e:schwa r:r",
+  "stage": 18
+ },
+ "ballen": {
+  "parse": "b:b a:a l:l l:l e:schwa n:n",
+  "stage": 10,
+  "noun": true
+ },
+ "becken": {
+  "parse": "b:b e:e ck:k e:schwa n:n",
+  "stage": 17,
+  "noun": true
+ },
+ "beides": {
+  "parse": "b:b ei:ai d:d e:schwa s:s",
+  "stage": 10
+ },
+ "bereit": {
+  "parse": "b:b e:e r:r ei:ai t:t",
+  "stage": 10
+ },
+ "berge": {
+  "parse": "b:b e:e r:r g:g e:schwa",
+  "stage": 11,
+  "noun": true
+ },
+ "besondere": {
+  "parse": "b:b e:e s:z o:o n:n d:d e:e r:r e:schwa",
+  "stage": 10
+ },
+ "besser": {
+  "parse": "b:b e:e s:s s:z e:schwa r:r",
+  "stage": 10
+ },
+ "bessert": {
+  "parse": "b:b e:e s:s s:z e:schwa r:r t:t",
+  "stage": 10
+ },
+ "besten": {
+  "parse": "b:b e:e s:s t:t e:schwa n:n",
+  "stage": 10
+ },
+ "besuch": {
+  "parse": "b:b e:e s:z u:u ch:ach",
+  "stage": 12,
+  "noun": true
+ },
+ "besucht": {
+  "parse": "b:b e:e s:z u:u ch:ach t:t",
+  "stage": 12
+ },
+ "bewegen": {
+  "parse": "b:b e:e w:v e:e g:g e:schwa n:n",
+  "stage": 11
+ },
+ "bewegt": {
+  "parse": "b:b e:e w:v e:schwa g:k t:t",
+  "stage": 11
+ },
+ "bilder": {
+  "parse": "b:b i:i l:l d:d e:schwa r:r",
+  "stage": 10,
+  "noun": true
+ },
+ "blattgrün": {
+  "parse": "b:b l:l a:a t:t t:t g:k r:r ü:ue n:n",
+  "stage": 13,
+  "noun": true
+ },
+ "blaues": {
+  "parse": "b:b l:l au:au e:schwa s:s",
+  "stage": 10
+ },
+ "blech": {
+  "parse": "b:b l:l e:e ch:ich",
+  "stage": 12,
+  "noun": true
+ },
+ "blind": {
+  "parse": "b:b l:l i:i n:n d:t",
+  "stage": 10
+ },
+ "blubbert": {
+  "parse": "b:b l:l u:u b:p b:b e:schwa r:r t:t",
+  "stage": 10
+ },
+ "böse": {
+  "parse": "b:b ö:oe s:z e:schwa",
+  "stage": 13
+ },
+ "braune": {
+  "parse": "b:b r:r au:au n:n e:schwa",
+  "stage": 10
+ },
+ "breite": {
+  "parse": "b:b r:r ei:ai t:t e:schwa",
+  "stage": 10
+ },
+ "bremsen": {
+  "parse": "b:b r:r e:e m:m s:z e:schwa n:n",
+  "stage": 10,
+  "noun": true
+ },
+ "bremst": {
+  "parse": "b:b r:r e:e m:m s:s t:t",
+  "stage": 10
+ },
+ "bring": {
+  "parse": "b:b r:r i:i ng:ng",
+  "stage": 18,
+  "noun": true
+ },
+ "bringe": {
+  "parse": "b:b r:r i:i ng:ng e:schwa",
+  "stage": 18
+ },
+ "busse": {
+  "parse": "b:b u:u s:s s:z e:schwa",
+  "stage": 10,
+  "noun": true
+ },
+ "dachboden": {
+  "parse": "d:d a:a ch:ach b:b o:o d:d e:schwa n:n",
+  "stage": 12,
+  "noun": true
+ },
+ "dafür": {
+  "parse": "d:d a:a f:f ü:ue r:r",
+  "stage": 13,
+  "noun": true
+ },
+ "deine": {
+  "parse": "d:d ei:ai n:n e:schwa",
+  "stage": 8
+ },
+ "deinen": {
+  "parse": "d:d ei:ai n:n e:schwa n:n",
+  "stage": 8
+ },
+ "deutschland": {
+  "parse": "d:d eu:oi t:t sch:sch l:l a:a n:n d:t",
+  "stage": 14,
+  "noun": true
+ },
+ "dezember": {
+  "parse": "d:d e:e z:ts e:e m:m b:b e:schwa r:r",
+  "stage": 12,
+  "noun": true
+ },
+ "dicht": {
+  "parse": "d:d i:i ch:ich t:t",
+  "stage": 12
+ },
+ "dicken": {
+  "parse": "d:d i:i ck:k e:schwa n:n",
+  "stage": 17
+ },
+ "dicker": {
+  "parse": "d:d i:i ck:k e:schwa r:r",
+  "stage": 17
+ },
+ "dienstag": {
+  "parse": "d:d ie:ii n:n s:s t:t a:a g:k",
+  "stage": 15,
+  "noun": true
+ },
+ "diesem": {
+  "parse": "d:d ie:ii s:z e:schwa m:m",
+  "stage": 15
+ },
+ "direkt": {
+  "parse": "d:d i:i r:r e:schwa k:k t:t",
+  "stage": 10
+ },
+ "donner": {
+  "parse": "d:d o:o n:n n:n e:schwa r:r",
+  "stage": 8,
+  "noun": true
+ },
+ "donnert": {
+  "parse": "d:d o:o n:n n:n e:schwa r:r t:t",
+  "stage": 8
+ },
+ "dreitausend": {
+  "parse": "d:d r:r ei:ai t:t au:au s:z e:schwa n:n d:t",
+  "stage": 9
+ },
+ "drückt": {
+  "parse": "d:d r:r ü:ue ck:k t:t",
+  "stage": 17
+ },
+ "dünnes": {
+  "parse": "d:d ü:ue n:n n:n e:schwa s:s",
+  "stage": 13
+ },
+ "durstig": {
+  "parse": "d:d u:u r:r s:s t:t i:i g:k",
+  "stage": 11
+ },
+ "duscht": {
+  "parse": "d:d u:u sch:sch t:t",
+  "stage": 11
+ },
+ "echter": {
+  "parse": "e:e ch:ich t:t e:schwa r:r",
+  "stage": 12
+ },
+ "ecke": {
+  "parse": "e:e ck:k e:schwa",
+  "stage": 17,
+  "noun": true
+ },
+ "eiche": {
+  "parse": "ei:ai ch:ich e:schwa",
+  "stage": 12,
+  "noun": true
+ },
+ "eigenen": {
+  "parse": "ei:ai g:g e:e n:n e:schwa n:n",
+  "stage": 11
+ },
+ "eingänge": {
+  "parse": "ei:ai ng:ng ä:ae ng:ng e:schwa",
+  "stage": 18,
+  "noun": true
+ },
+ "einziges": {
+  "parse": "ei:ai n:n z:ts i:i g:g e:schwa s:s",
+  "stage": 12
+ },
+ "eng": {
+  "parse": "e:e ng:ng",
+  "stage": 18
+ },
+ "enten": {
+  "parse": "e:e n:n t:t e:schwa n:n",
+  "stage": 6,
+  "noun": true
+ },
+ "entenmutter": {
+  "parse": "e:e n:n t:t e:e n:n m:m u:u t:t t:t e:schwa r:r",
+  "stage": 6,
+  "noun": true
+ },
+ "erkältet": {
+  "parse": "e:e r:r k:k ä:ae l:l t:t e:schwa t:t",
+  "stage": 13
+ },
+ "erntet": {
+  "parse": "e:e r:r n:n t:t e:schwa t:t",
+  "stage": 6
+ },
+ "euch": {
+  "parse": "eu:oi ch:ach",
+  "stage": 14
+ },
+ "fangen": {
+  "parse": "f:f a:a ng:ng e:schwa n:n",
+  "stage": 18
+ },
+ "färben": {
+  "parse": "f:f ä:ae r:r b:b e:schwa n:n",
+  "stage": 13
+ },
+ "fasching": {
+  "parse": "f:f a:a sch:sch i:i ng:ng",
+  "stage": 18,
+  "noun": true
+ },
+ "faschingsumzug": {
+  "parse": "f:f a:a sch:sch i:i ng:ng s:z u:u m:m z:ts u:u g:k",
+  "stage": 18,
+  "noun": true
+ },
+ "fasern": {
+  "parse": "f:f a:a s:z e:schwa r:r n:n",
+  "stage": 7,
+  "noun": true
+ },
+ "feiert": {
+  "parse": "f:f ei:ai e:schwa r:r t:t",
+  "stage": 7
+ },
+ "festem": {
+  "parse": "f:f e:e s:s t:t e:schwa m:m",
+  "stage": 7
+ },
+ "finden": {
+  "parse": "f:f i:i n:n d:d e:schwa n:n",
+  "stage": 8
+ },
+ "fische": {
+  "parse": "f:f i:i sch:sch e:schwa",
+  "stage": 11,
+  "noun": true
+ },
+ "flach": {
+  "parse": "f:f l:l a:a ch:ach",
+  "stage": 12
+ },
+ "flachen": {
+  "parse": "f:f l:l a:a ch:ach e:schwa n:n",
+  "stage": 12
+ },
+ "fleißig": {
+  "parse": "f:f l:l ei:ai ß:s i:i g:k",
+  "stage": 18
+ },
+ "flossen": {
+  "parse": "f:f l:l o:o s:s s:z e:schwa n:n",
+  "stage": 7,
+  "noun": true
+ },
+ "flügelschlag": {
+  "parse": "f:f l:l ü:ue g:g e:e l:l sch:sch l:l a:a g:k",
+  "stage": 13,
+  "noun": true
+ },
+ "flüstert": {
+  "parse": "f:f l:l ü:ue s:s t:t e:schwa r:r t:t",
+  "stage": 13
+ },
+ "folgen": {
+  "parse": "f:f o:o l:l g:g e:schwa n:n",
+  "stage": 11
+ },
+ "freibad": {
+  "parse": "f:f r:r ei:ai b:b a:a d:t",
+  "stage": 10,
+  "noun": true
+ },
+ "freitag": {
+  "parse": "f:f r:r ei:ai t:t a:a g:k",
+  "stage": 11,
+  "noun": true
+ },
+ "freuen": {
+  "parse": "f:f r:r eu:oi e:schwa n:n",
+  "stage": 14
+ },
+ "freundin": {
+  "parse": "f:f r:r eu:oi n:n d:d i:i n:n",
+  "stage": 14,
+  "noun": true
+ },
+ "frisch": {
+  "parse": "f:f r:r i:i sch:sch",
+  "stage": 11
+ },
+ "frische": {
+  "parse": "f:f r:r i:i sch:sch e:schwa",
+  "stage": 11
+ },
+ "frost": {
+  "parse": "f:f r:r o:o s:s t:t",
+  "stage": 7,
+  "noun": true
+ },
+ "füße": {
+  "parse": "f:f ü:ue ß:s e:schwa",
+  "stage": 18,
+  "noun": true
+ },
+ "füßen": {
+  "parse": "f:f ü:ue ß:s e:schwa n:n",
+  "stage": 18,
+  "noun": true
+ },
+ "gab": {
+  "parse": "g:g a:a b:p",
+  "stage": 11
+ },
+ "gar": {
+  "parse": "g:g a:a r:r",
+  "stage": 11
+ },
+ "gefallen": {
+  "parse": "g:g e:e f:f a:a l:l l:l e:schwa n:n",
+  "stage": 11
+ },
+ "gefriert": {
+  "parse": "g:g e:e f:f r:r ie:ii r:r t:t",
+  "stage": 15
+ },
+ "gefrorenes": {
+  "parse": "g:g e:e f:f r:r o:o r:r e:e n:n e:schwa s:s",
+  "stage": 11
+ },
+ "gefunden": {
+  "parse": "g:g e:e f:f u:u n:n d:d e:schwa n:n",
+  "stage": 11
+ },
+ "gelbes": {
+  "parse": "g:g e:e l:l b:b e:schwa s:s",
+  "stage": 11
+ },
+ "genug": {
+  "parse": "g:g e:e n:n u:u g:k",
+  "stage": 11
+ },
+ "geschlafen": {
+  "parse": "g:g e:e sch:sch l:l a:a f:f e:schwa n:n",
+  "stage": 11
+ },
+ "gestern": {
+  "parse": "g:g e:e s:s t:t e:schwa r:r n:n",
+  "stage": 11
+ },
+ "gewitter": {
+  "parse": "g:g e:e w:v i:i t:t t:t e:schwa r:r",
+  "stage": 11,
+  "noun": true
+ },
+ "geworden": {
+  "parse": "g:g e:e w:v o:o r:r d:d e:schwa n:n",
+  "stage": 11
+ },
+ "gießt": {
+  "parse": "g:g ie:ii ß:s t:t",
+  "stage": 18
+ },
+ "glänzen": {
+  "parse": "g:g l:l ä:ae n:n z:ts e:schwa n:n",
+  "stage": 13
+ },
+ "gleiche": {
+  "parse": "g:g l:l ei:ai ch:ich e:schwa",
+  "stage": 12
+ },
+ "glücklich": {
+  "parse": "g:g l:l ü:ue ck:k l:l i:i ch:ich",
+  "stage": 17
+ },
+ "gold": {
+  "parse": "g:g o:o l:l d:t",
+  "stage": 11,
+  "noun": true
+ },
+ "grad": {
+  "parse": "g:g r:r a:a d:t",
+  "stage": 11,
+  "noun": true
+ },
+ "großer": {
+  "parse": "g:g r:r o:o ß:s e:schwa r:r",
+  "stage": 18
+ },
+ "größte": {
+  "parse": "g:g r:r ö:oe ß:s t:t e:schwa",
+  "stage": 18
+ },
+ "größten": {
+  "parse": "g:g r:r ö:oe ß:s t:t e:schwa n:n",
+  "stage": 18
+ },
+ "grüne": {
+  "parse": "g:g r:r ü:ue n:n e:schwa",
+  "stage": 13
+ },
+ "grünen": {
+  "parse": "g:g r:r ü:ue n:n e:schwa n:n",
+  "stage": 13
+ },
+ "gruppen": {
+  "parse": "g:g r:r u:u p:p p:p e:schwa n:n",
+  "stage": 11,
+  "noun": true
+ },
+ "hälften": {
+  "parse": "h:h ä:ae l:l f:f t:t e:schwa n:n",
+  "stage": 13,
+  "noun": true
+ },
+ "halme": {
+  "parse": "h:h a:a l:l m:m e:schwa",
+  "stage": 7,
+  "noun": true
+ },
+ "halten": {
+  "parse": "h:h a:a l:l t:t e:schwa n:n",
+  "stage": 7
+ },
+ "hämmert": {
+  "parse": "h:h ä:ae m:m m:m e:schwa r:r t:t",
+  "stage": 13
+ },
+ "hast": {
+  "parse": "h:h a:a s:s t:t",
+  "stage": 7,
+  "noun": true
+ },
+ "häufen": {
+  "parse": "h:h äu:oi f:f e:schwa n:n",
+  "stage": 14
+ },
+ "häuser": {
+  "parse": "h:h äu:oi s:z e:schwa r:r",
+  "stage": 14,
+  "noun": true
+ },
+ "haustür": {
+  "parse": "h:h au:au s:s t:t ü:ue r:r",
+  "stage": 13,
+  "noun": true
+ },
+ "herrlich": {
+  "parse": "h:h e:e r:r r:r l:l i:i ch:ich",
+  "stage": 12
+ },
+ "hinterbeine": {
+  "parse": "h:h i:i n:n t:t e:e r:r b:b ei:ai n:n e:schwa",
+  "stage": 10,
+  "noun": true
+ },
+ "hinüber": {
+  "parse": "h:h i:i n:n ü:ue b:b e:schwa r:r",
+  "stage": 13
+ },
+ "jacke": {
+  "parse": "j:j a:a ck:k e:schwa",
+  "stage": 17,
+  "noun": true
+ },
+ "jagen": {
+  "parse": "j:j a:a g:g e:schwa n:n",
+  "stage": 14
+ },
+ "juli": {
+  "parse": "j:j u:u l:l i:i",
+  "stage": 14,
+  "noun": true
+ },
+ "jungen": {
+  "parse": "j:j u:u ng:ng e:schwa n:n",
+  "stage": 18,
+  "noun": true
+ },
+ "kalten": {
+  "parse": "k:k a:a l:l t:t e:schwa n:n",
+  "stage": 10
+ },
+ "kaninchen": {
+  "parse": "k:k a:a n:n i:i n:n ch:ich e:schwa n:n",
+  "stage": 12,
+  "noun": true
+ },
+ "kapitän": {
+  "parse": "k:k a:a p:p i:i t:t ä:ae n:n",
+  "stage": 13,
+  "noun": true
+ },
+ "kaulquappe": {
+  "parse": "k:k au:au l:l qu:kv a:a p:p p:p e:schwa",
+  "stage": 19,
+  "noun": true
+ },
+ "keiner": {
+  "parse": "k:k ei:ai n:n e:schwa r:r",
+  "stage": 10
+ },
+ "keines": {
+  "parse": "k:k ei:ai n:n e:schwa s:s",
+  "stage": 10,
+  "noun": true
+ },
+ "kern": {
+  "parse": "k:k e:e r:r n:n",
+  "stage": 10,
+  "noun": true
+ },
+ "kerne": {
+  "parse": "k:k e:e r:r n:n e:schwa",
+  "stage": 10,
+  "noun": true
+ },
+ "kiemen": {
+  "parse": "k:k ie:ii m:m e:schwa n:n",
+  "stage": 15,
+  "noun": true
+ },
+ "kinder": {
+  "parse": "k:k i:i n:n d:d e:schwa r:r",
+  "stage": 10,
+  "noun": true
+ },
+ "kirsche": {
+  "parse": "k:k i:i r:r sch:sch e:schwa",
+  "stage": 11,
+  "noun": true
+ },
+ "kissen": {
+  "parse": "k:k i:i s:s s:z e:schwa n:n",
+  "stage": 10,
+  "noun": true
+ },
+ "klatschen": {
+  "parse": "k:k l:l a:a t:t sch:sch e:schwa n:n",
+  "stage": 11
+ },
+ "klaut": {
+  "parse": "k:k l:l au:au t:t",
+  "stage": 10
+ },
+ "klettergerüst": {
+  "parse": "k:k l:l e:e t:t t:t e:e r:r g:g e:e r:r ü:ue s:s t:t",
+  "stage": 13,
+  "noun": true
+ },
+ "klug": {
+  "parse": "k:k l:l u:u g:k",
+  "stage": 11
+ },
+ "knetet": {
+  "parse": "k:k n:n e:e t:t e:schwa t:t",
+  "stage": 10
+ },
+ "knopf": {
+  "parse": "k:k n:n o:o pf:pf",
+  "stage": 17,
+  "noun": true
+ },
+ "knospen": {
+  "parse": "k:k n:n o:o s:s p:p e:schwa n:n",
+  "stage": 10,
+  "noun": true
+ },
+ "knurrt": {
+  "parse": "k:k n:n u:u r:r r:r t:t",
+  "stage": 10
+ },
+ "kobel": {
+  "parse": "k:k o:o b:b e:schwa l:l",
+  "stage": 10,
+  "noun": true
+ },
+ "kocht": {
+  "parse": "k:k o:o ch:ach t:t",
+  "stage": 12
+ },
+ "könig": {
+  "parse": "k:k ö:oe n:n i:i g:k",
+  "stage": 13,
+  "noun": true
+ },
+ "können": {
+  "parse": "k:k ö:oe n:n n:n e:schwa n:n",
+  "stage": 13
+ },
+ "konnte": {
+  "parse": "k:k o:o n:n n:n t:t e:schwa",
+  "stage": 10
+ },
+ "korn": {
+  "parse": "k:k o:o r:r n:n",
+  "stage": 10,
+  "noun": true
+ },
+ "körper": {
+  "parse": "k:k ö:oe r:r p:p e:schwa r:r",
+  "stage": 13,
+  "noun": true
+ },
+ "kreisen": {
+  "parse": "k:k r:r ei:ai s:z e:schwa n:n",
+  "stage": 10
+ },
+ "kreuz": {
+  "parse": "k:k r:r eu:oi z:ts",
+  "stage": 14,
+  "noun": true
+ },
+ "krumm": {
+  "parse": "k:k r:r u:u m:m m:m",
+  "stage": 10
+ },
+ "kurz": {
+  "parse": "k:k u:u r:r z:ts",
+  "stage": 12,
+  "noun": true
+ },
+ "kürzer": {
+  "parse": "k:k ü:ue r:r z:ts e:schwa r:r",
+  "stage": 13
+ },
+ "kuscheltier": {
+  "parse": "k:k u:u sch:sch e:e l:l t:t ie:ii r:r",
+  "stage": 15,
+  "noun": true
+ },
+ "lächelt": {
+  "parse": "l:l ä:ae ch:ich e:schwa l:l t:t",
+  "stage": 13
+ },
+ "lagern": {
+  "parse": "l:l a:a g:g e:schwa r:r n:n",
+  "stage": 11
+ },
+ "lagert": {
+  "parse": "l:l a:a g:g e:schwa r:r t:t",
+  "stage": 11
+ },
+ "länger": {
+  "parse": "l:l ä:ae ng:ng e:schwa r:r",
+  "stage": 18
+ },
+ "larven": {
+  "parse": "l:l a:a r:r v:f e:schwa n:n",
+  "stage": 15,
+  "noun": true
+ },
+ "lastwagen": {
+  "parse": "l:l a:a s:s t:t w:v a:a g:g e:schwa n:n",
+  "stage": 11,
+  "noun": true
+ },
+ "lebten": {
+  "parse": "l:l e:e b:p t:t e:schwa n:n",
+  "stage": 10
+ },
+ "leckt": {
+  "parse": "l:l e:e ck:k t:t",
+  "stage": 17
+ },
+ "leicht": {
+  "parse": "l:l ei:ai ch:ich t:t",
+  "stage": 12
+ },
+ "leuchten": {
+  "parse": "l:l eu:oi ch:ach t:t e:schwa n:n",
+  "stage": 14
+ },
+ "lieder": {
+  "parse": "l:l ie:ii d:d e:schwa r:r",
+  "stage": 15,
+  "noun": true
+ },
+ "löcher": {
+  "parse": "l:l ö:oe ch:ich e:schwa r:r",
+  "stage": 13,
+  "noun": true
+ },
+ "lok": {
+  "parse": "l:l o:o k:k",
+  "stage": 10,
+  "noun": true
+ },
+ "löwen": {
+  "parse": "l:l ö:oe w:v e:schwa n:n",
+  "stage": 13,
+  "noun": true
+ },
+ "manche": {
+  "parse": "m:m a:a n:n ch:ich e:schwa",
+  "stage": 12,
+  "noun": true
+ },
+ "mancher": {
+  "parse": "m:m a:a n:n ch:ich e:schwa r:r",
+  "stage": 12,
+  "noun": true
+ },
+ "märz": {
+  "parse": "m:m ä:ae r:r z:ts",
+  "stage": 13,
+  "noun": true
+ },
+ "maschine": {
+  "parse": "m:m a:a sch:sch i:i n:n e:schwa",
+  "stage": 11,
+  "noun": true
+ },
+ "menschen": {
+  "parse": "m:m e:e n:n sch:sch e:schwa n:n",
+  "stage": 11,
+  "noun": true
+ },
+ "meter": {
+  "parse": "m:m e:e t:t e:schwa r:r",
+  "stage": 6,
+  "noun": true
+ },
+ "minuten": {
+  "parse": "m:m i:i n:n u:u t:t e:schwa n:n",
+  "stage": 6,
+  "noun": true
+ },
+ "mittag": {
+  "parse": "m:m i:i t:t t:t a:a g:k",
+  "stage": 11,
+  "noun": true
+ },
+ "möbel": {
+  "parse": "m:m ö:oe b:b e:schwa l:l",
+  "stage": 13,
+  "noun": true
+ },
+ "molkerei": {
+  "parse": "m:m o:o l:l k:k e:e r:r ei:ai",
+  "stage": 10,
+  "noun": true
+ },
+ "monate": {
+  "parse": "m:m o:o n:n a:a t:t e:schwa",
+  "stage": 6,
+  "noun": true
+ },
+ "müllauto": {
+  "parse": "m:m ü:ue l:l l:l au:au t:t o:o",
+  "stage": 13,
+  "noun": true
+ },
+ "muskel": {
+  "parse": "m:m u:u s:s k:k e:schwa l:l",
+  "stage": 10,
+  "noun": true
+ },
+ "muskeln": {
+  "parse": "m:m u:u s:s k:k e:schwa l:l n:n",
+  "stage": 10,
+  "noun": true
+ },
+ "muss": {
+  "parse": "m:m u:u s:s s:s",
+  "stage": 5
+ },
+ "nachmittag": {
+  "parse": "n:n a:a ch:ach m:m i:i t:t t:t a:a g:k",
+  "stage": 12,
+  "noun": true
+ },
+ "nacken": {
+  "parse": "n:n a:a ck:k e:schwa n:n",
+  "stage": 17,
+  "noun": true
+ },
+ "nackt": {
+  "parse": "n:n a:a ck:k t:t",
+  "stage": 17
+ },
+ "nennt": {
+  "parse": "n:n e:e n:n n:n t:t",
+  "stage": 6
+ },
+ "nichts": {
+  "parse": "n:n i:i ch:ich t:t s:s",
+  "stage": 12
+ },
+ "niemanden": {
+  "parse": "n:n ie:ii m:m a:a n:n d:d e:schwa n:n",
+  "stage": 15
+ },
+ "niesen": {
+  "parse": "n:n ie:ii s:z e:schwa n:n",
+  "stage": 15,
+  "noun": true
+ },
+ "niest": {
+  "parse": "n:n ie:ii s:s t:t",
+  "stage": 15
+ },
+ "ninas": {
+  "parse": "n:n i:i n:n a:a s:s",
+  "stage": 5,
+  "noun": true
+ },
+ "notfall": {
+  "parse": "n:n o:o t:t f:f a:a l:l l:l",
+  "stage": 7,
+  "noun": true
+ },
+ "notruf": {
+  "parse": "n:n o:o t:t r:r u:u f:f",
+  "stage": 7,
+  "noun": true
+ },
+ "null": {
+  "parse": "n:n u:u l:l l:l",
+  "stage": 5
+ },
+ "nummer": {
+  "parse": "n:n u:u m:m m:m e:schwa r:r",
+  "stage": 5,
+  "noun": true
+ },
+ "ob": {
+  "parse": "o:o b:p",
+  "stage": 10
+ },
+ "öffnet": {
+  "parse": "ö:oe f:f f:f n:n e:schwa t:t",
+  "stage": 13
+ },
+ "öl": {
+  "parse": "ö:oe l:l",
+  "stage": 13,
+  "noun": true
+ },
+ "ostereiersuche": {
+  "parse": "o:o s:s t:t e:e r:r ei:ai e:e r:r s:z u:u ch:ach e:schwa",
+  "stage": 12,
+  "noun": true
+ },
+ "österreich": {
+  "parse": "ö:oe s:s t:t e:e r:r r:r ei:ai ch:ich",
+  "stage": 13,
+  "noun": true
+ },
+ "papas": {
+  "parse": "p:p a:a p:p a:a s:s",
+  "stage": 9,
+  "noun": true
+ },
+ "passen": {
+  "parse": "p:p a:a s:s s:z e:schwa n:n",
+  "stage": 9
+ },
+ "pausenbrot": {
+  "parse": "p:p au:au s:z e:e n:n b:p r:r o:o t:t",
+  "stage": 10,
+  "noun": true
+ },
+ "perlmutt": {
+  "parse": "p:p e:e r:r l:l m:m u:u t:t t:t",
+  "stage": 9,
+  "noun": true
+ },
+ "pfosten": {
+  "parse": "pf:pf o:o s:s t:t e:schwa n:n",
+  "stage": 17,
+  "noun": true
+ },
+ "pinguine": {
+  "parse": "p:p i:i ng:ng u:u i:i n:n e:schwa",
+  "stage": 18,
+  "noun": true
+ },
+ "planet": {
+  "parse": "p:p l:l a:a n:n e:schwa t:t",
+  "stage": 9,
+  "noun": true
+ },
+ "planeten": {
+  "parse": "p:p l:l a:a n:n e:e t:t e:schwa n:n",
+  "stage": 9,
+  "noun": true
+ },
+ "plätzchen": {
+  "parse": "p:p l:l ä:ae t:t z:ts ch:ich e:schwa n:n",
+  "stage": 13,
+  "noun": true
+ },
+ "plätze": {
+  "parse": "p:p l:l ä:ae t:t z:ts e:schwa",
+  "stage": 13,
+  "noun": true
+ },
+ "polizei": {
+  "parse": "p:p o:o l:l i:i z:ts ei:ai",
+  "stage": 12,
+  "noun": true
+ },
+ "polizist": {
+  "parse": "p:p o:o l:l i:i z:ts i:i s:s t:t",
+  "stage": 12,
+  "noun": true
+ },
+ "probiert": {
+  "parse": "p:p r:r o:o b:b ie:ii r:r t:t",
+  "stage": 15
+ },
+ "prüft": {
+  "parse": "p:p r:r ü:ue f:f t:t",
+  "stage": 13
+ },
+ "pudding": {
+  "parse": "p:p u:u d:t d:d i:i ng:ng",
+  "stage": 18,
+  "noun": true
+ },
+ "punkte": {
+  "parse": "p:p u:u nk:ngk t:t e:schwa",
+  "stage": 18,
+  "noun": true
+ },
+ "reiben": {
+  "parse": "r:r ei:ai b:b e:schwa n:n",
+  "stage": 10
+ },
+ "reife": {
+  "parse": "r:r ei:ai f:f e:schwa",
+  "stage": 7
+ },
+ "reiter": {
+  "parse": "r:r ei:ai t:t e:schwa r:r",
+  "stage": 6,
+  "noun": true
+ },
+ "riesiger": {
+  "parse": "r:r ie:ii s:z i:i g:g e:schwa r:r",
+  "stage": 15
+ },
+ "riesiges": {
+  "parse": "r:r ie:ii s:z i:i g:g e:schwa s:s",
+  "stage": 15
+ },
+ "rinde": {
+  "parse": "r:r i:i n:n d:d e:schwa",
+  "stage": 8,
+  "noun": true
+ },
+ "rosenmontag": {
+  "parse": "r:r o:o s:z e:e n:n m:m o:o n:n t:t a:a g:k",
+  "stage": 11,
+  "noun": true
+ },
+ "rotbraun": {
+  "parse": "r:r o:o t:t b:p r:r au:au n:n",
+  "stage": 10
+ },
+ "roter": {
+  "parse": "r:r o:o t:t e:schwa r:r",
+  "stage": 6
+ },
+ "rückt": {
+  "parse": "r:r ü:ue ck:k t:t",
+  "stage": 17
+ },
+ "sägt": {
+  "parse": "s:z ä:ae g:k t:t",
+  "stage": 13
+ },
+ "sammlerinnen": {
+  "parse": "s:z a:a m:m m:m l:l e:e r:r i:i n:n n:n e:schwa n:n",
+  "stage": 5,
+  "noun": true
+ },
+ "sät": {
+  "parse": "s:z ä:ae t:t",
+  "stage": 13
+ },
+ "saugen": {
+  "parse": "s:z au:au g:g e:schwa n:n",
+  "stage": 11
+ },
+ "saugt": {
+  "parse": "s:z au:au g:k t:t",
+  "stage": 11
+ },
+ "schaden": {
+  "parse": "sch:sch a:a d:d e:schwa n:n",
+  "stage": 11
+ },
+ "schalen": {
+  "parse": "sch:sch a:a l:l e:schwa n:n",
+  "stage": 11,
+  "noun": true
+ },
+ "schatz": {
+  "parse": "sch:sch a:a t:t z:ts",
+  "stage": 12,
+  "noun": true
+ },
+ "schatzsuche": {
+  "parse": "sch:sch a:a t:t z:ts s:z u:u ch:ach e:schwa",
+  "stage": 12,
+  "noun": true
+ },
+ "scheibe": {
+  "parse": "sch:sch ei:ai b:b e:schwa",
+  "stage": 11,
+  "noun": true
+ },
+ "schenkt": {
+  "parse": "sch:sch e:e nk:ngk t:t",
+  "stage": 18
+ },
+ "schiebt": {
+  "parse": "sch:sch ie:ii b:p t:t",
+  "stage": 15
+ },
+ "schienen": {
+  "parse": "sch:sch ie:ii n:n e:schwa n:n",
+  "stage": 15,
+  "noun": true
+ },
+ "schiff": {
+  "parse": "sch:sch i:i f:f f:f",
+  "stage": 11,
+  "noun": true
+ },
+ "schlaf": {
+  "parse": "sch:sch l:l a:a f:f",
+  "stage": 11,
+  "noun": true
+ },
+ "schlittenberg": {
+  "parse": "sch:sch l:l i:i t:t t:t e:e n:n b:b e:schwa r:r g:k",
+  "stage": 11,
+  "noun": true
+ },
+ "schmiert": {
+  "parse": "sch:sch m:m ie:ii r:r t:t",
+  "stage": 15
+ },
+ "schnappt": {
+  "parse": "sch:sch n:n a:a p:p p:p t:t",
+  "stage": 11
+ },
+ "schöner": {
+  "parse": "sch:sch ö:oe n:n e:schwa r:r",
+  "stage": 13
+ },
+ "schutz": {
+  "parse": "sch:sch u:u t:t z:ts",
+  "stage": 12,
+  "noun": true
+ },
+ "schützen": {
+  "parse": "sch:sch ü:ue t:t z:ts e:schwa n:n",
+  "stage": 13
+ },
+ "schwamm": {
+  "parse": "sch:sch w:v a:a m:m m:m",
+  "stage": 11,
+  "noun": true
+ },
+ "sekunden": {
+  "parse": "s:z e:e k:k u:u n:n d:d e:schwa n:n",
+  "stage": 10,
+  "noun": true
+ },
+ "spart": {
+  "parse": "sp:schp a:a r:r t:t",
+  "stage": 16
+ },
+ "specht": {
+  "parse": "sp:schp e:e ch:ich t:t",
+  "stage": 16,
+  "noun": true
+ },
+ "spielplatz": {
+  "parse": "sp:schp ie:ii l:l p:p l:l a:a t:t z:ts",
+  "stage": 16,
+  "noun": true
+ },
+ "spielst": {
+  "parse": "sp:schp ie:ii l:l s:s t:t",
+  "stage": 16,
+  "noun": true
+ },
+ "sport": {
+  "parse": "sp:schp o:o r:r t:t",
+  "stage": 16,
+  "noun": true
+ },
+ "sprechen": {
+  "parse": "sp:schp r:r e:e ch:ich e:schwa n:n",
+  "stage": 16
+ },
+ "spross": {
+  "parse": "sp:schp r:r o:o s:s s:s",
+  "stage": 16,
+  "noun": true
+ },
+ "spürst": {
+  "parse": "sp:schp ü:ue r:r s:s t:t",
+  "stage": 16
+ },
+ "stadtfest": {
+  "parse": "st:scht a:a d:t t:t f:f e:schwa s:s t:t",
+  "stage": 16,
+  "noun": true
+ },
+ "stammt": {
+  "parse": "st:scht a:a m:m m:m t:t",
+  "stage": 16
+ },
+ "stängeln": {
+  "parse": "st:scht ä:ae ng:ng e:schwa l:l n:n",
+  "stage": 18,
+  "noun": true
+ },
+ "starben": {
+  "parse": "st:scht a:a r:r b:b e:schwa n:n",
+  "stage": 16
+ },
+ "starker": {
+  "parse": "st:scht a:a r:r k:k e:schwa r:r",
+  "stage": 16
+ },
+ "stärksten": {
+  "parse": "st:scht ä:ae r:r k:k s:s t:t e:schwa n:n",
+  "stage": 16
+ },
+ "staub": {
+  "parse": "st:scht au:au b:p",
+  "stage": 16,
+  "noun": true
+ },
+ "steinen": {
+  "parse": "st:scht ei:ai n:n e:schwa n:n",
+  "stage": 16,
+  "noun": true
+ },
+ "stellt": {
+  "parse": "st:scht e:e l:l l:l t:t",
+  "stage": 16
+ },
+ "steuert": {
+  "parse": "st:scht eu:oi e:schwa r:r t:t",
+  "stage": 16
+ },
+ "sticht": {
+  "parse": "st:scht i:i ch:ich t:t",
+  "stage": 16
+ },
+ "stiel": {
+  "parse": "st:scht ie:ii l:l",
+  "stage": 16,
+  "noun": true
+ },
+ "stimmt": {
+  "parse": "st:scht i:i m:m m:m t:t",
+  "stage": 16
+ },
+ "stößt": {
+  "parse": "st:scht ö:oe ß:s t:t",
+  "stage": 18
+ },
+ "strom": {
+  "parse": "st:scht r:r o:o m:m",
+  "stage": 16,
+  "noun": true
+ },
+ "stück": {
+  "parse": "st:scht ü:ue ck:k",
+  "stage": 17,
+  "noun": true
+ },
+ "stürzte": {
+  "parse": "st:scht ü:ue r:r z:ts t:t e:schwa",
+  "stage": 16
+ },
+ "südeuropa": {
+  "parse": "s:z ü:ue d:d eu:oi r:r o:o p:p a:a",
+  "stage": 14,
+  "noun": true
+ },
+ "süßigkeiten": {
+  "parse": "s:z ü:ue ß:s i:i g:k k:k ei:ai t:t e:schwa n:n",
+  "stage": 18,
+  "noun": true
+ },
+ "tank": {
+  "parse": "t:t a:a nk:ngk",
+  "stage": 18,
+  "noun": true
+ },
+ "tanz": {
+  "parse": "t:t a:a n:n z:ts",
+  "stage": 12,
+  "noun": true
+ },
+ "tanzen": {
+  "parse": "t:t a:a n:n z:ts e:schwa n:n",
+  "stage": 12
+ },
+ "tausende": {
+  "parse": "t:t au:au s:z e:e n:n d:d e:schwa",
+  "stage": 9
+ },
+ "tausendmal": {
+  "parse": "t:t au:au s:z e:e n:n d:t m:m a:a l:l",
+  "stage": 9
+ },
+ "tierärztin": {
+  "parse": "t:t ie:ii r:r ä:ae r:r z:ts t:t i:i n:n",
+  "stage": 15,
+  "noun": true
+ },
+ "tipp": {
+  "parse": "t:t i:i p:p p:p",
+  "stage": 9,
+  "noun": true
+ },
+ "tobt": {
+  "parse": "t:t o:o b:p t:t",
+  "stage": 10
+ },
+ "tot": {
+  "parse": "t:t o:o t:t",
+  "stage": 6
+ },
+ "tragen": {
+  "parse": "t:t r:r a:a g:g e:schwa n:n",
+  "stage": 11
+ },
+ "trifft": {
+  "parse": "t:t r:r i:i f:f f:f t:t",
+  "stage": 7
+ },
+ "tropfst": {
+  "parse": "t:t r:r o:o pf:pf s:s t:t",
+  "stage": 17
+ },
+ "tropft": {
+  "parse": "t:t r:r o:o pf:pf t:t",
+  "stage": 17
+ },
+ "trotzdem": {
+  "parse": "t:t r:r o:o t:t z:ts d:d e:schwa m:m",
+  "stage": 12,
+  "noun": true
+ },
+ "türchen": {
+  "parse": "t:t ü:ue r:r ch:ich e:schwa n:n",
+  "stage": 13,
+  "noun": true
+ },
+ "tut": {
+  "parse": "t:t u:u t:t",
+  "stage": 6
+ },
+ "üben": {
+  "parse": "ü:ue b:b e:schwa n:n",
+  "stage": 13
+ },
+ "umwerfen": {
+  "parse": "u:u m:m w:v e:e r:r f:f e:schwa n:n",
+  "stage": 8
+ },
+ "umzug": {
+  "parse": "u:u m:m z:ts u:u g:k",
+  "stage": 12,
+  "noun": true
+ },
+ "unfallort": {
+  "parse": "u:u n:n f:f a:a l:l l:l o:o r:r t:t",
+  "stage": 7,
+  "noun": true
+ },
+ "uniform": {
+  "parse": "u:u n:n i:i f:f o:o r:r m:m",
+  "stage": 7,
+  "noun": true
+ },
+ "vater": {
+  "parse": "v:f a:a t:t e:schwa r:r",
+  "stage": 15,
+  "noun": true
+ },
+ "verbrannt": {
+  "parse": "v:f e:e r:r b:p r:r a:a n:n n:n t:t",
+  "stage": 15
+ },
+ "vergessen": {
+  "parse": "v:f e:e r:r g:g e:e s:s s:z e:schwa n:n",
+  "stage": 15
+ },
+ "vergisst": {
+  "parse": "v:f e:e r:r g:g i:i s:s s:s t:t",
+  "stage": 15
+ },
+ "verloren": {
+  "parse": "v:f e:e r:r l:l o:o r:r e:schwa n:n",
+  "stage": 15
+ },
+ "verteilt": {
+  "parse": "v:f e:e r:r t:t ei:ai l:l t:t",
+  "stage": 15
+ },
+ "verträgt": {
+  "parse": "v:f e:e r:r t:t r:r ä:ae g:k t:t",
+  "stage": 15
+ },
+ "vierten": {
+  "parse": "v:f ie:ii r:r t:t e:schwa n:n",
+  "stage": 15
+ },
+ "vögel": {
+  "parse": "v:f ö:oe g:g e:schwa l:l",
+  "stage": 15,
+  "noun": true
+ },
+ "vorderbeine": {
+  "parse": "v:f o:o r:r d:d e:e r:r b:b ei:ai n:n e:schwa",
+  "stage": 15,
+  "noun": true
+ },
+ "vorne": {
+  "parse": "v:f o:o r:r n:n e:schwa",
+  "stage": 15,
+  "noun": true
+ },
+ "vorsicht": {
+  "parse": "v:f o:o r:r s:z i:i ch:ich t:t",
+  "stage": 15,
+  "noun": true
+ },
+ "vorsichtig": {
+  "parse": "v:f o:o r:r s:z i:i ch:ich t:t i:i g:k",
+  "stage": 15
+ },
+ "waben": {
+  "parse": "w:v a:a b:b e:schwa n:n",
+  "stage": 10,
+  "noun": true
+ },
+ "wagen": {
+  "parse": "w:v a:a g:g e:schwa n:n",
+  "stage": 11,
+  "noun": true
+ },
+ "waldboden": {
+  "parse": "w:v a:a l:l d:t b:b o:o d:d e:schwa n:n",
+  "stage": 10,
+  "noun": true
+ },
+ "wale": {
+  "parse": "w:v a:a l:l e:schwa",
+  "stage": 8,
+  "noun": true
+ },
+ "walnuss": {
+  "parse": "w:v a:a l:l n:n u:u s:s s:s",
+  "stage": 8,
+  "noun": true
+ },
+ "wanderer": {
+  "parse": "w:v a:a n:n d:d e:e r:r e:schwa r:r",
+  "stage": 8,
+  "noun": true
+ },
+ "wandert": {
+  "parse": "w:v a:a n:n d:d e:schwa r:r t:t",
+  "stage": 8
+ },
+ "wären": {
+  "parse": "w:v ä:ae r:r e:schwa n:n",
+  "stage": 13
+ },
+ "wärmer": {
+  "parse": "w:v ä:ae r:r m:m e:schwa r:r",
+  "stage": 13
+ },
+ "warten": {
+  "parse": "w:v a:a r:r t:t e:schwa n:n",
+  "stage": 8
+ },
+ "warum": {
+  "parse": "w:v a:a r:r u:u m:m",
+  "stage": 8,
+  "noun": true
+ },
+ "wäscht": {
+  "parse": "w:v ä:ae sch:sch t:t",
+  "stage": 13
+ },
+ "weibchen": {
+  "parse": "w:v ei:ai b:p ch:ich e:schwa n:n",
+  "stage": 12,
+  "noun": true
+ },
+ "weint": {
+  "parse": "w:v ei:ai n:n t:t",
+  "stage": 8
+ },
+ "weizen": {
+  "parse": "w:v ei:ai z:ts e:schwa n:n",
+  "stage": 12,
+  "noun": true
+ },
+ "welt": {
+  "parse": "w:v e:e l:l t:t",
+  "stage": 8,
+  "noun": true
+ },
+ "wenige": {
+  "parse": "w:v e:e n:n i:i g:g e:schwa",
+  "stage": 11
+ },
+ "werfen": {
+  "parse": "w:v e:e r:r f:f e:schwa n:n",
+  "stage": 8
+ },
+ "winkt": {
+  "parse": "w:v i:i nk:ngk t:t",
+  "stage": 18
+ },
+ "wirbelt": {
+  "parse": "w:v i:i r:r b:b e:schwa l:l t:t",
+  "stage": 10
+ },
+ "wissen": {
+  "parse": "w:v i:i s:s s:z e:schwa n:n",
+  "stage": 8
+ },
+ "zacken": {
+  "parse": "z:ts a:a ck:k e:schwa n:n",
+  "stage": 17,
+  "noun": true
+ },
+ "zeig": {
+  "parse": "z:ts ei:ai g:k",
+  "stage": 12,
+  "noun": true
+ },
+ "zeitungspapier": {
+  "parse": "z:ts ei:ai t:t u:u ng:ng s:s p:p a:a p:p ie:ii r:r",
+  "stage": 18,
+  "noun": true
+ },
+ "zuckt": {
+  "parse": "z:ts u:u ck:k t:t",
+  "stage": 17
+ },
+ "züge": {
+  "parse": "z:ts ü:ue g:g e:schwa",
+  "stage": 13,
+  "noun": true
+ },
+ "zündet": {
+  "parse": "z:ts ü:ue n:n d:d e:schwa t:t",
+  "stage": 13
+ },
+ "zweig": {
+  "parse": "z:ts w:v ei:ai g:k",
+  "stage": 12,
+  "noun": true
+ },
+ "zweigen": {
+  "parse": "z:ts w:v ei:ai g:g e:schwa n:n",
+  "stage": 12,
+  "noun": true
+ },
+ "zweimal": {
+  "parse": "z:ts w:v ei:ai m:m a:a l:l",
+  "stage": 12
+ },
+ "zwischen": {
+  "parse": "z:ts w:v i:i sch:sch e:schwa n:n",
+  "stage": 12
+ },
+ "adresse": {
+  "parse": "a:a d:t r:r e:e s:s s:z e:schwa",
+  "stage": 8,
+  "noun": true
+ },
+ "alten": {
+  "parse": "a:a l:l t:t e:schwa n:n",
+  "stage": 6
+ },
+ "armbeuge": {
+  "parse": "a:a r:r m:m b:b eu:oi g:g e:schwa",
+  "stage": 14,
+  "noun": true
+ },
+ "beuge": {
+  "parse": "b:b eu:oi g:g e:schwa",
+  "stage": 14,
+  "noun": true
+ },
+ "dieselbe": {
+  "parse": "d:d ie:ii s:z e:e l:l b:b e:schwa",
+  "stage": 15,
+  "noun": true
+ },
+ "falsch": {
+  "parse": "f:f a:a l:l sch:sch",
+  "stage": 11
+ },
+ "gelbem": {
+  "parse": "g:g e:e l:l b:b e:schwa m:m",
+  "stage": 11
+ },
+ "halbes": {
+  "parse": "h:h a:a l:l b:b e:schwa s:s",
+  "stage": 10
+ },
+ "karte": {
+  "parse": "k:k a:a r:r t:t e:schwa",
+  "stage": 10,
+  "noun": true
+ },
+ "karton": {
+  "parse": "k:k a:a r:r t:t o:o n:n",
+  "stage": 10,
+  "noun": true
+ },
+ "lindenweg": {
+  "parse": "l:l i:i n:n d:d e:e n:n w:v e:schwa g:k",
+  "stage": 11,
+  "noun": true
+ },
+ "müllwerker": {
+  "parse": "m:m ü:ue l:l l:l w:v e:e r:r k:k e:schwa r:r",
+  "stage": 13,
+  "noun": true
+ },
+ "rosenweg": {
+  "parse": "r:r o:o s:z e:e n:n w:v e:schwa g:k",
+  "stage": 11,
+  "noun": true
+ },
+ "trocknet": {
+  "parse": "t:t r:r o:o ck:k n:n e:schwa t:t",
+  "stage": 17
+ },
+ "weiße": {
+  "parse": "w:v ei:ai ß:s e:schwa",
+  "stage": 18
+ },
+ "weißes": {
+  "parse": "w:v ei:ai ß:s e:schwa s:s",
+  "stage": 18
+ },
+ "zeichen": {
+  "parse": "z:ts ei:ai ch:ich e:schwa n:n",
+  "stage": 12,
+  "noun": true
+ },
  "mila": {
   "parse": "m:m i:i l:l a:a",
   "stage": 2,

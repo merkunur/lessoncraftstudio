@@ -3,7 +3,7 @@
  "minBooks": 3,
  "index": {
   "metaTitle": "Lesehefte Klasse 1 zum Ausdrucken: Erstlesehefte kostenlos",
-  "metaDescription": "Erstlesehefte für Klasse 1 zum Ausdrucken: Lesehefte nach der Silbenmethode, Stufe für Stufe, und Bilderlesehefte (Lesestufe A–H), aus einem Blatt gefaltet."
+  "metaDescription": "Erstlesehefte für Klasse 1 zum Ausdrucken: Lesehefte nach der Silbenmethode, Stufe für Stufe, und Bilderlesehefte (Lesestufe A–I), aus einem Blatt gefaltet."
  },
  "sets": [
   {
@@ -6686,6 +6686,1391 @@
      "cover": {
       "theme": "forest creatures",
       "noun": "lizard"
+     }
+    },
+    {
+     "id": "wir-basteln-laternen",
+     "title": "Wir basteln Laternen",
+     "pictureWords": [
+      "Papier",
+      "Schere",
+      "Kleber",
+      "Herbstblatt",
+      "Blatt",
+      "Pferd",
+      "Mond",
+      "Stern"
+     ],
+     "newWords": [
+      "Laternenumzug"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-wirbastelnlaternen",
+      "color": null,
+      "talk": "lesehefte-k631-wirbastelnlaternen"
+     },
+     "cover": {
+      "theme": "christmas",
+      "noun": "star"
+     }
+    },
+    {
+     "id": "plaetzchen-backen",
+     "title": "Plätzchen backen",
+     "pictureWords": [
+      "Schüssel",
+      "Nudelholz",
+      "Förmchen",
+      "Blech",
+      "Ofen",
+      "Kerze",
+      "Geschenk"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-plaetzchenbacken",
+      "color": null,
+      "talk": "lesehefte-k631-plaetzchenbacken"
+     },
+     "cover": {
+      "theme": "kitchen tools",
+      "noun": "cookie_cutter"
+     }
+    },
+    {
+     "id": "auf-dem-schlittenberg",
+     "title": "Auf dem Schlittenberg",
+     "pictureWords": [
+      "Mütze",
+      "Handschuhe",
+      "Schlitten",
+      "Stiefel",
+      "Schneemann",
+      "Kakao"
+     ],
+     "newWords": [
+      "Schlittenberg"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-aufdemschlittenberg",
+      "color": null,
+      "talk": "lesehefte-k631-aufdemschlittenberg"
+     },
+     "cover": {
+      "theme": "winter",
+      "noun": "sledding"
+     }
+    },
+    {
+     "id": "fasching-in-der-klasse",
+     "title": "Fasching in der Klasse",
+     "pictureWords": [
+      "Krone",
+      "Zauberstab",
+      "Astronaut",
+      "Roboter",
+      "Trommel",
+      "Lutscher"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-faschinginderklasse",
+      "color": null,
+      "talk": "lesehefte-k631-faschinginderklasse"
+     },
+     "cover": {
+      "theme": "accessories",
+      "noun": "crown"
+     }
+    },
+    {
+     "id": "die-ostereiersuche",
+     "title": "Die Ostereiersuche",
+     "pictureWords": [
+      "Garten",
+      "Korb",
+      "Osterglocke",
+      "Tulpe",
+      "Ei",
+      "Schokolade",
+      "Hase"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-dieostereiersuche",
+      "color": null,
+      "talk": "lesehefte-k631-dieostereiersuche"
+     },
+     "cover": {
+      "theme": "easter",
+      "noun": "basket"
+     }
+    },
+    {
+     "id": "lottes-sonnenblume",
+     "title": "Lottes Sonnenblume",
+     "pictureWords": [
+      "Schaufel",
+      "Sonnenblume",
+      "Gießkanne",
+      "Sonne",
+      "Regen",
+      "Biene",
+      "Vogel"
+     ],
+     "newWords": [
+      "Frühling"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-lottessonnenblume",
+      "color": null,
+      "talk": "lesehefte-k631-lottessonnenblume"
+     },
+     "cover": {
+      "theme": "flowers",
+      "noun": "sunflower"
+     }
+    },
+    {
+     "id": "mit-opa-im-freibad",
+     "title": "Mit Opa im Freibad",
+     "pictureWords": [
+      "Sonnenhut",
+      "Sonnencreme",
+      "Badelatschen",
+      "Becken",
+      "Schwimmbrille",
+      "schwimmt",
+      "Schwimmen",
+      "Eis"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-mitopaimfreibad",
+      "color": null,
+      "talk": "lesehefte-k631-mitopaimfreibad"
+     },
+     "cover": {
+      "theme": "summer",
+      "noun": "pool"
+     }
+    },
+    {
+     "id": "die-schatzsuche",
+     "title": "Die Schatzsuche",
+     "pictureWords": [
+      "Luftballon",
+      "Partyhut",
+      "Kuchen",
+      "Schatzkarte",
+      "Fernglas",
+      "Schaufel",
+      "Schokolade"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-dieschatzsuche",
+      "color": null,
+      "talk": "lesehefte-k631-dieschatzsuche"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "map"
+     }
+    },
+    {
+     "id": "bei-regen-zur-schule",
+     "title": "Bei Regen zur Schule",
+     "pictureWords": [
+      "Regenjacke",
+      "Gummistiefel",
+      "Pfütze",
+      "Bus",
+      "Schülerlotsin",
+      "Schirm",
+      "Lehrerin"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-beiregenzurschule",
+      "color": null,
+      "talk": "lesehefte-k631-beiregenzurschule"
+     },
+     "cover": {
+      "theme": "spring",
+      "noun": "rain_boots"
+     }
+    },
+    {
+     "id": "wer-spielt-mit",
+     "title": "Wer spielt mit?",
+     "pictureWords": [
+      "Bank",
+      "Ball",
+      "Rutsche",
+      "hüpft",
+      "Schaukel",
+      "Sandkasten",
+      "Lehrerin"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-werspieltmit",
+      "color": null,
+      "talk": "lesehefte-k631-werspieltmit"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "swing"
+     }
+    },
+    {
+     "id": "in-der-turnhalle",
+     "title": "In der Turnhalle",
+     "pictureWords": [
+      "Pfeife",
+      "rennt",
+      "turnen",
+      "Seil",
+      "Ball",
+      "Korb",
+      "Wasser"
+     ],
+     "newWords": [
+      "Turnhalle"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-inderturnhalle",
+      "color": null,
+      "talk": "lesehefte-k631-inderturnhalle"
+     },
+     "cover": {
+      "theme": "activities",
+      "noun": "basketball"
+     }
+    },
+    {
+     "id": "wo-ist-das-buch",
+     "title": "Wo ist das Buch?",
+     "pictureWords": [
+      "Regal",
+      "Buch",
+      "Wal",
+      "Bett",
+      "Sofa"
+     ],
+     "newWords": [
+      "leiht"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-woistdasbuch",
+      "color": null,
+      "talk": "lesehefte-k631-woistdasbuch"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "book"
+     }
+    },
+    {
+     "id": "ausflug-mit-dem-schiff",
+     "title": "Ausflug mit dem Schiff",
+     "pictureWords": [
+      "Schiff",
+      "Schwimmweste",
+      "See",
+      "Fernglas",
+      "Schwan",
+      "Möwe"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-ausflugmitdemschiff",
+      "color": null,
+      "talk": "lesehefte-k631-ausflugmitdemschiff"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "ship"
+     }
+    },
+    {
+     "id": "das-vogelhaus",
+     "title": "Das Vogelhaus",
+     "pictureWords": [
+      "Vogelhaus",
+      "Säge",
+      "Nagel",
+      "Hammer",
+      "Pinsel",
+      "Spatz"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-dasvogelhaus",
+      "color": null,
+      "talk": "lesehefte-k631-dasvogelhaus"
+     },
+     "cover": {
+      "theme": "spring",
+      "noun": "birdhouse"
+     }
+    },
+    {
+     "id": "zwei-kaninchen",
+     "title": "Zwei Kaninchen",
+     "pictureWords": [
+      "Kaninchen",
+      "Heu",
+      "Möhre",
+      "Salat",
+      "Schüssel",
+      "Tierärztin"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-zweikaninchen",
+      "color": null,
+      "talk": "lesehefte-k631-zweikaninchen"
+     },
+     "cover": {
+      "theme": "vegetables",
+      "noun": "carrot"
+     }
+    },
+    {
+     "id": "wo-sind-die-nuesse",
+     "title": "Wo sind die Nüsse?",
+     "pictureWords": [
+      "Eichhörnchen",
+      "Baum",
+      "Eichel",
+      "Zapfen",
+      "Schneeflocke"
+     ],
+     "newWords": [
+      "Eichhörnchen",
+      "Frühling"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-wosinddienuesse",
+      "color": null,
+      "talk": "lesehefte-k631-wosinddienuesse"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "squirrel"
+     }
+    },
+    {
+     "id": "von-der-kuh-zur-milch",
+     "title": "Von der Kuh zur Milch",
+     "pictureWords": [
+      "Kuh",
+      "Kalb",
+      "Bauer",
+      "Milch",
+      "Käse",
+      "Butter",
+      "Joghurt"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-vonderkuhzurmilch",
+      "color": null,
+      "talk": "lesehefte-k631-vonderkuhzurmilch"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "cow"
+     }
+    },
+    {
+     "id": "der-specht",
+     "title": "Der Specht",
+     "pictureWords": [
+      "Specht",
+      "Baum",
+      "Käfer",
+      "Eule",
+      "Eichhörnchen"
+     ],
+     "newWords": [
+      "Frühling"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-derspecht",
+      "color": null,
+      "talk": "lesehefte-k631-derspecht"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "woodpecker"
+     }
+    },
+    {
+     "id": "die-entenfamilie",
+     "title": "Die Entenfamilie",
+     "pictureWords": [
+      "Teich",
+      "Erpel",
+      "Küken",
+      "Seerose",
+      "Libelle",
+      "Brot"
+     ],
+     "newWords": [
+      "Entenfamilie"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-dieentenfamilie",
+      "color": null,
+      "talk": "lesehefte-k631-dieentenfamilie"
+     },
+     "cover": {
+      "theme": "spring",
+      "noun": "duckling"
+     }
+    },
+    {
+     "id": "knochen-und-muskeln",
+     "title": "Knochen und Muskeln",
+     "pictureWords": [
+      "Skelett",
+      "Muskeln",
+      "Arm",
+      "Herz",
+      "Fuß",
+      "Milch"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-knochenundmuskeln",
+      "color": null,
+      "talk": "lesehefte-k631-knochenundmuskeln"
+     },
+     "cover": {
+      "theme": "body parts",
+      "noun": "skeleton"
+     }
+    },
+    {
+     "id": "das-pausenbrot",
+     "title": "Das Pausenbrot",
+     "pictureWords": [
+      "Brotdose",
+      "Brot",
+      "Käse",
+      "Gurke",
+      "Tomate",
+      "Apfel",
+      "Paprika"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-daspausenbrot",
+      "color": null,
+      "talk": "lesehefte-k631-daspausenbrot"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "lunchbox"
+     }
+    },
+    {
+     "id": "ole-auf-dem-stadtfest",
+     "title": "Ole auf dem Stadtfest",
+     "pictureWords": [
+      "Luftballon",
+      "Gitarre",
+      "Polizist",
+      "Haus",
+      "Eis"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-oleaufdemstadtfest",
+      "color": null,
+      "talk": "lesehefte-k631-oleaufdemstadtfest"
+     },
+     "cover": {
+      "theme": "occupations",
+      "noun": "police_officer"
+     }
+    },
+    {
+     "id": "ein-neuer-spielplatz",
+     "title": "Ein neuer Spielplatz",
+     "pictureWords": [
+      "Bagger",
+      "Lastwagen",
+      "Bauarbeiter",
+      "Kran",
+      "Rutsche",
+      "Sandkasten",
+      "Schaukel"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-einneuerspielplatz",
+      "color": null,
+      "talk": "lesehefte-k631-einneuerspielplatz"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "excavator"
+     }
+    },
+    {
+     "id": "in-der-backstube",
+     "title": "In der Backstube",
+     "pictureWords": [
+      "Bäcker",
+      "Brot",
+      "Brezel",
+      "Brötchen",
+      "Ofen"
+     ],
+     "newWords": [
+      "Backstube"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-inderbackstube",
+      "color": null,
+      "talk": "lesehefte-k631-inderbackstube"
+     },
+     "cover": {
+      "theme": "bakery",
+      "noun": "pretzel"
+     }
+    },
+    {
+     "id": "am-bahnhof",
+     "title": "Am Bahnhof",
+     "pictureWords": [
+      "Zug",
+      "Rucksack",
+      "Fenster",
+      "Kuh",
+      "Apfel",
+      "Bank"
+     ],
+     "newWords": [
+      "Bahnhof"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-ambahnhof",
+      "color": null,
+      "talk": "lesehefte-k631-ambahnhof"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "subway"
+     }
+    },
+    {
+     "id": "tiere-aus-afrika",
+     "title": "Tiere aus Afrika",
+     "pictureWords": [
+      "Erdmännchen",
+      "Zebra",
+      "Löwe",
+      "Nilpferd",
+      "Nashorn",
+      "Elefant",
+      "Gorilla"
+     ],
+     "newWords": [
+      "Zoo"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-tiereausafrika",
+      "color": null,
+      "talk": "lesehefte-k631-tiereausafrika"
+     },
+     "cover": {
+      "theme": "zoo animals",
+      "noun": "zebra"
+     }
+    },
+    {
+     "id": "ein-tag-am-strand",
+     "title": "Ein Tag am Strand",
+     "pictureWords": [
+      "Liegestuhl",
+      "Sandburg",
+      "Muschel",
+      "Krabbe",
+      "Seestern",
+      "Möwe",
+      "Leuchtturm"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-eintagamstrand",
+      "color": null,
+      "talk": "lesehefte-k631-eintagamstrand"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "sandcastle"
+     }
+    },
+    {
+     "id": "gewitter-am-berg",
+     "title": "Gewitter am Berg",
+     "pictureWords": [
+      "Berg",
+      "Wolke",
+      "Blitz",
+      "Hütte",
+      "Gewitter",
+      "Regenbogen"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-gewitteramberg",
+      "color": null,
+      "talk": "lesehefte-k631-gewitteramberg"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "thunderstorm"
+     }
+    }
+   ]
+  },
+  {
+   "level": "I",
+   "slug": "lesestufe-i",
+   "hasPage": true,
+   "grades": [
+    2,
+    3
+   ],
+   "metaTitle": "Bilderlesehefte Lesestufe I | Lesetexte Klasse 2 und 3",
+   "metaDescription": "Bilderlesehefte der Lesestufe I zum Ausdrucken: Hefte aus zwei Blättern mit sieben Seiten, längere Texte und Fremdwörter. Hefte für Klasse 2 und 3.",
+   "books": [
+    {
+     "id": "warum-fallen-die-blaetter",
+     "title": "Warum fallen die Blätter?",
+     "pictureWords": [
+      "Baum",
+      "Sonne",
+      "Blatt",
+      "Rechen",
+      "Igel"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-warumfallendieblaetter",
+      "color": null,
+      "talk": "lesehefte-k631-warumfallendieblaetter"
+     },
+     "cover": {
+      "theme": "tree",
+      "noun": "maple"
+     }
+    },
+    {
+     "id": "der-adventskalender",
+     "title": "Der Adventskalender",
+     "pictureWords": [
+      "Geschenk",
+      "Stern",
+      "Kerze",
+      "Glocke",
+      "Baum",
+      "Kugel"
+     ],
+     "newWords": [
+      "Adventskalender",
+      "Adventskranz"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-deradventskalender",
+      "color": null,
+      "talk": "lesehefte-k631-deradventskalender"
+     },
+     "cover": {
+      "theme": "christmas",
+      "noun": "present"
+     }
+    },
+    {
+     "id": "wenn-wasser-gefriert",
+     "title": "Wenn Wasser gefriert",
+     "pictureWords": [
+      "Thermometer",
+      "Eis",
+      "Eiszapfen",
+      "Schneeflocke",
+      "Iglu",
+      "Sonne"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-wennwassergefriert",
+      "color": null,
+      "talk": "lesehefte-k631-wennwassergefriert"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "snowflake"
+     }
+    },
+    {
+     "id": "der-faschingsumzug",
+     "title": "Der Faschingsumzug",
+     "pictureWords": [
+      "Trommel",
+      "Trompete",
+      "Luftballon",
+      "Krone",
+      "Lutscher",
+      "Pferd"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-derfaschingsumzug",
+      "color": null,
+      "talk": "lesehefte-k631-derfaschingsumzug"
+     },
+     "cover": {
+      "theme": "music",
+      "noun": "drum"
+     }
+    },
+    {
+     "id": "eier-faerben-mit-oma",
+     "title": "Eier färben mit Oma",
+     "pictureWords": [
+      "Ei",
+      "Zwiebel",
+      "Topf",
+      "Uhr",
+      "Löffel",
+      "Schüssel"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-eierfaerbenmitoma",
+      "color": null,
+      "talk": "lesehefte-k631-eierfaerbenmitoma"
+     },
+     "cover": {
+      "theme": "vegetables",
+      "noun": "onion"
+     }
+    },
+    {
+     "id": "wer-kommt-zuerst",
+     "title": "Wer kommt zuerst?",
+     "pictureWords": [
+      "Krokus",
+      "Knospe",
+      "Biene",
+      "Storch",
+      "Osterglocke",
+      "Schmetterling",
+      "Lamm"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-werkommtzuerst",
+      "color": null,
+      "talk": "lesehefte-k631-werkommtzuerst"
+     },
+     "cover": {
+      "theme": "flowers",
+      "noun": "crocus"
+     }
+    },
+    {
+     "id": "schutz-vor-der-sonne",
+     "title": "Schutz vor der Sonne",
+     "pictureWords": [
+      "Sonne",
+      "Sonnencreme",
+      "Sonnenhut",
+      "Sonnenbrille",
+      "Sonnenschirm",
+      "Wasser",
+      "Baum"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-schutzvordersonne",
+      "color": null,
+      "talk": "lesehefte-k631-schutzvordersonne"
+     },
+     "cover": {
+      "theme": "summer",
+      "noun": "sun_hat"
+     }
+    },
+    {
+     "id": "eine-party-mit-pizza",
+     "title": "Eine Party mit Pizza",
+     "pictureWords": [
+      "Luftballon",
+      "Pizza",
+      "Tomate",
+      "Pilz",
+      "Käse",
+      "Ofen",
+      "Geschenk"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-einepartymitpizza",
+      "color": null,
+      "talk": "lesehefte-k631-einepartymitpizza"
+     },
+     "cover": {
+      "theme": "At the Supermarket",
+      "noun": "pizza"
+     }
+    },
+    {
+     "id": "unsere-klasse-im-theater",
+     "title": "Unsere Klasse im Theater",
+     "pictureWords": [
+      "Bus",
+      "Theater",
+      "Vorhang",
+      "Schauspieler",
+      "Drache",
+      "Krone"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-unsereklasseimtheater",
+      "color": null,
+      "talk": "lesehefte-k631-unsereklasseimtheater"
+     },
+     "cover": {
+      "theme": "activities",
+      "noun": "theater"
+     }
+    },
+    {
+     "id": "unser-baby",
+     "title": "Unser Baby",
+     "pictureWords": [
+      "Baby",
+      "Bettchen",
+      "Kuscheltier",
+      "Geschenk"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-unserbaby",
+      "color": null,
+      "talk": "lesehefte-k631-unserbaby"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "baby"
+     }
+    },
+    {
+     "id": "ein-igel-im-november",
+     "title": "Ein Igel im November",
+     "pictureWords": [
+      "Igel",
+      "Waage",
+      "Telefon",
+      "Tierärztin"
+     ],
+     "newWords": [
+      "Frühling",
+      "November"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-einigelimnovember",
+      "color": null,
+      "talk": "lesehefte-k631-einigelimnovember"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "hedgehog"
+     }
+    },
+    {
+     "id": "das-eichhoernchen-im-kobel",
+     "title": "Das Eichhörnchen im Kobel",
+     "pictureWords": [
+      "Baum",
+      "Eichhörnchen",
+      "Zapfen",
+      "Pilz",
+      "Habicht"
+     ],
+     "newWords": [
+      "Eichhörnchen",
+      "Frühling"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-daseichhoernchenimkobel",
+      "color": null,
+      "talk": "lesehefte-k631-daseichhoernchenimkobel"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "squirrel"
+     }
+    },
+    {
+     "id": "die-reise-der-stoerche",
+     "title": "Die Reise der Störche",
+     "pictureWords": [
+      "Storch",
+      "Frosch",
+      "Karte",
+      "Sonne"
+     ],
+     "newWords": [
+      "Frühling"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-diereisederstoerche",
+      "color": null,
+      "talk": "lesehefte-k631-diereisederstoerche"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "stork"
+     }
+    },
+    {
+     "id": "die-fuechsin-am-waldrand",
+     "title": "Die Füchsin am Waldrand",
+     "pictureWords": [
+      "Füchsin",
+      "Fuchs",
+      "Maus",
+      "Regenwurm",
+      "Brombeere"
+     ],
+     "newWords": [
+      "Füchsin",
+      "Frühling"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-diefuechsinamwaldrand",
+      "color": null,
+      "talk": "lesehefte-k631-diefuechsinamwaldrand"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "fox"
+     }
+    },
+    {
+     "id": "vom-korn-zum-brot",
+     "title": "Vom Korn zum Brot",
+     "pictureWords": [
+      "Traktor",
+      "Regen",
+      "Sonne",
+      "Bauer",
+      "Stroh",
+      "Bäcker",
+      "Brot"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-vomkornzumbrot",
+      "color": null,
+      "talk": "lesehefte-k631-vomkornzumbrot"
+     },
+     "cover": {
+      "theme": "bakery",
+      "noun": "bread"
+     }
+    },
+    {
+     "id": "was-der-wald-uns-gibt",
+     "title": "Was der Wald uns gibt",
+     "pictureWords": [
+      "Wald",
+      "Baum",
+      "Regen",
+      "Holz",
+      "Reh",
+      "Sonne"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-wasderwaldunsgibt",
+      "color": null,
+      "talk": "lesehefte-k631-wasderwaldunsgibt"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "forest"
+     }
+    },
+    {
+     "id": "der-marienkaefer",
+     "title": "Der Marienkäfer",
+     "pictureWords": [
+      "Marienkäfer",
+      "Rose",
+      "Gärtner",
+      "Blatt"
+     ],
+     "newWords": [
+      "Jahre"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-dermarienkaefer",
+      "color": null,
+      "talk": "lesehefte-k631-dermarienkaefer"
+     },
+     "cover": {
+      "theme": "spring",
+      "noun": "ladybug"
+     }
+    },
+    {
+     "id": "im-bienenstock",
+     "title": "Im Bienenstock",
+     "pictureWords": [
+      "Biene",
+      "Sonnenblume",
+      "Honig",
+      "Apfel",
+      "Schneeflocke"
+     ],
+     "newWords": [
+      "Bienenstock"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-imbienenstock",
+      "color": null,
+      "talk": "lesehefte-k631-imbienenstock"
+     },
+     "cover": {
+      "theme": "breakfast",
+      "noun": "honey"
+     }
+    },
+    {
+     "id": "vom-laich-zum-frosch",
+     "title": "Vom Laich zum Frosch",
+     "pictureWords": [
+      "Frosch",
+      "Teich",
+      "Fisch",
+      "Seerose",
+      "Storch"
+     ],
+     "newWords": [
+      "Frühling",
+      "Laich"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-vomlaichzumfrosch",
+      "color": null,
+      "talk": "lesehefte-k631-vomlaichzumfrosch"
+     },
+     "cover": {
+      "theme": "pets",
+      "noun": "frog"
+     }
+    },
+    {
+     "id": "was-der-wind-kann",
+     "title": "Was der Wind kann",
+     "pictureWords": [
+      "Windrad",
+      "Blatt",
+      "Wolke",
+      "Drachen",
+      "Segelboot",
+      "Baum",
+      "Haus"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-wasderwindkann",
+      "color": null,
+      "talk": "lesehefte-k631-wasderwindkann"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "kite"
+     }
+    },
+    {
+     "id": "mila-ist-erkaeltet",
+     "title": "Mila ist erkältet",
+     "pictureWords": [
+      "Taschentuch",
+      "Thermometer",
+      "Bett",
+      "Kanne Tee",
+      "Arm",
+      "Spüle",
+      "Lehrerin"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-milaisterkaeltet",
+      "color": null,
+      "talk": "lesehefte-k631-milaisterkaeltet"
+     },
+     "cover": {
+      "theme": "hospital",
+      "noun": "tissue"
+     }
+    },
+    {
+     "id": "wie-viel-zucker",
+     "title": "Wie viel Zucker?",
+     "pictureWords": [
+      "Wasser",
+      "Saft",
+      "Limonade",
+      "Apfel",
+      "Keks",
+      "Zahn"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-wievielzucker",
+      "color": null,
+      "talk": "lesehefte-k631-wievielzucker"
+     },
+     "cover": {
+      "theme": "summer",
+      "noun": "lemonade"
+     }
+    },
+    {
+     "id": "das-muellauto-kommt",
+     "title": "Das Müllauto kommt",
+     "pictureWords": [
+      "Müllauto",
+      "Tonne",
+      "Papier",
+      "Glas",
+      "Regenwurm"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-dasmuellautokommt",
+      "color": null,
+      "talk": "lesehefte-k631-dasmuellautokommt"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "garbage_truck"
+     }
+    },
+    {
+     "id": "der-notruf",
+     "title": "Der Notruf",
+     "pictureWords": [
+      "Feuerwehrmann",
+      "Telefon",
+      "Krankenwagen",
+      "Haus",
+      "Leiter"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-dernotruf",
+      "color": null,
+      "talk": "lesehefte-k631-dernotruf"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "telephone"
+     }
+    },
+    {
+     "id": "die-polizei-hilft",
+     "title": "Die Polizei hilft",
+     "pictureWords": [
+      "Polizist",
+      "Telefon",
+      "Motorrad",
+      "Hubschrauber",
+      "Pferd",
+      "Fahrrad"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-diepolizeihilft",
+      "color": null,
+      "talk": "lesehefte-k631-diepolizeihilft"
+     },
+     "cover": {
+      "theme": "occupations",
+      "noun": "police_officer"
+     }
+    },
+    {
+     "id": "was-waechst-wann",
+     "title": "Was wächst wann?",
+     "pictureWords": [
+      "Spargel",
+      "Erdbeere",
+      "Kirschen",
+      "Pflaume",
+      "Kürbis",
+      "Kohl",
+      "Kartoffel"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-waswaechstwann",
+      "color": null,
+      "talk": "lesehefte-k631-waswaechstwann"
+     },
+     "cover": {
+      "theme": "vegetables",
+      "noun": "pumpkin"
+     }
+    },
+    {
+     "id": "opas-eisenbahn",
+     "title": "Opas Eisenbahn",
+     "pictureWords": [
+      "Eisenbahn",
+      "Lok",
+      "Brücke",
+      "Haus",
+      "Kuh"
+     ],
+     "newWords": [
+      "Bahnhof"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-opaseisenbahn",
+      "color": null,
+      "talk": "lesehefte-k631-opaseisenbahn"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "train"
+     }
+    },
+    {
+     "id": "pinguine",
+     "title": "Pinguine",
+     "pictureWords": [
+      "Pinguin",
+      "Fisch",
+      "Ei"
+     ],
+     "newWords": [
+      "Kaiserpinguin"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-pinguine",
+      "color": null,
+      "talk": "lesehefte-k631-pinguine"
+     },
+     "cover": {
+      "theme": "animals",
+      "noun": "penguin"
+     }
+    },
+    {
+     "id": "wale-sind-keine-fische",
+     "title": "Wale sind keine Fische",
+     "pictureWords": [
+      "Wal",
+      "Fisch",
+      "Delfin",
+      "Schwertwal",
+      "Blauwal"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-walesindkeinefische",
+      "color": null,
+      "talk": "lesehefte-k631-walesindkeinefische"
+     },
+     "cover": {
+      "theme": "ocean life",
+      "noun": "whale"
+     }
+    },
+    {
+     "id": "auf-die-zugspitze",
+     "title": "Auf die Zugspitze",
+     "pictureWords": [
+      "Berg",
+      "Kuh",
+      "Schneeflocke",
+      "Fernglas",
+      "Hütte"
+     ],
+     "newWords": [
+      "Zugspitze",
+      "höchste",
+      "Seilbahn"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-aufdiezugspitze",
+      "color": null,
+      "talk": "lesehefte-k631-aufdiezugspitze"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "mountain"
+     }
+    },
+    {
+     "id": "acht-planeten",
+     "title": "Acht Planeten",
+     "pictureWords": [
+      "Sonne",
+      "Erde",
+      "Mars",
+      "Jupiter",
+      "Saturn",
+      "Fernrohr"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-achtplaneten",
+      "color": null,
+      "talk": "lesehefte-k631-achtplaneten"
+     },
+     "cover": {
+      "theme": "space",
+      "noun": "saturn"
+     }
+    },
+    {
+     "id": "die-zeit-der-dinosaurier",
+     "title": "Die Zeit der Dinosaurier",
+     "pictureWords": [
+      "Dinosaurier",
+      "Brachiosaurus",
+      "Triceratops",
+      "Tyrannosaurus",
+      "Stegosaurus",
+      "Asteroid",
+      "Vogel"
+     ],
+     "newWords": [
+      "Dinosaurier"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-diezeitderdinosaurier",
+      "color": null,
+      "talk": "lesehefte-k631-diezeitderdinosaurier"
+     },
+     "cover": {
+      "theme": "dinosaurs",
+      "noun": "tyrannosaurus_rex"
      }
     }
    ]

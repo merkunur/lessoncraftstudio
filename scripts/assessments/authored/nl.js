@@ -90,8 +90,10 @@ P['nl2-verhaaltjessommen-tot-100|2:two-step-word-problems#verhaaltjessommen-tot-
   A: [K.story({ text: 'Mila heeft 35 kralen. Ze krijgt er 20 bij. Daarna rijgt ze er 18 aan een ketting. Hoeveel kralen heeft ze over?', steps: ['35 + 20 = 55', '55 − 18 = 37'], answer: '37', unit: 'kralen' })],
   B: [K.story({ text: 'Omar heeft 24 knikkers. Hij wint er 30. Daarna geeft hij er 15 aan zijn zusje. Hoeveel knikkers heeft hij nog?', steps: ['24 + 30 = 54', '54 − 15 = 39'], answer: '39', unit: 'knikkers' })] };
 
-pak('nl3-gewicht-inhoud-temperatuur|2:mass-grams#gewicht-inhoud-temperatuur', ['→ 750$'], ['→ 650$']);
+pak('nl3-gewicht-inhoud-temperatuur|2:mass-grams#gewicht-inhoud-temperatuur', ['→ 550$'], ['→ 650$'], { instr: 'Lees de maatbeker af. Let op de kleine streepjes. Schrijf op hoeveel milliliter erin zit.' });
 pak('nl1-klok-kalender-geld|1:days-months-seasons#klok-kalender-geld', ['mei\\s*januari'], ['december\\s*september']);
-pak('nl2-meten|2:compare-lengths', ['.'], ['.']);
+pak('nl2-meten|2:compare-lengths', ['.'], ['.'], { instr: 'Tel de hokjes onder de twee voorwerpen. Schrijf op hoeveel hokjes het ene langer is dan het andere.' });
+
+pak('nl3-verhaaltjessommen-en-geld|3:muldiv-word-problems', ['^Er zijn 40 kinderen', '^In elke zak zitten 9 knikkers'], ['^Er liggen 35 tulpen', '^In elke la liggen 9 lepels']);
 
 module.exports = { P };

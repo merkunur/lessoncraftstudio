@@ -1,7 +1,7 @@
 {
   "counting-pictures": {
-    "full": "Compter des collections d'images amusantes installe la correspondance terme à terme et le sens du nombre des débuts.",
-    "short": "Développe le comptage et le sens du nombre."
+    "full": "Compter de petites collections d’images : dire un nombre pour chaque objet et comprendre que le dernier nombre dit la quantité.",
+    "short": "Compter une collection et écrire son nombre."
   },
   "counting-frames": {
     "full": "Les boîtes de dix offrent un repère visuel clair pour compter, faire cinq et faire dix, au cœur du sens du nombre.",
@@ -36,8 +36,8 @@
     "short": "Rend la numération concrète et visible."
   },
   "telling-time": {
-    "full": "Lire l'horloge à l'heure, à la demi-heure et aux cinq minutes construit un savoir-faire dont les enfants sont fiers.",
-    "short": "S'entraîner à lire l'horloge à aiguilles."
+    "full": "Lire l’horloge à l’heure pile, à la demie, puis de 5 en 5 minutes : l’élève apprend le rôle de la petite et de la grande aiguille.",
+    "short": "S’entraîner à lire l’horloge à aiguilles."
   },
   "fractions": {
     "full": "Colorier, nommer et comparer les demis, les tiers et les quarts offre aux enfants un premier regard concret sur les fractions.",
@@ -48,8 +48,8 @@
     "short": "Développe la lecture de graphiques et tableaux."
   },
   "arrays-multiplication": {
-    "full": "Les réseaux d'images en lignes et colonnes transforment l'addition répétée en base du raisonnement multiplicatif.",
-    "short": "Construit la multiplication avec des réseaux."
+    "full": "Des images rangées en lignes et en colonnes montrent la multiplication : l’élève passe de l’addition répétée au produit, puis à la table.",
+    "short": "Comprendre la multiplication avec des lignes et des colonnes."
   },
   "geometry": {
     "full": "Nommer les formes, compter les côtés et les sommets et explorer la symétrie installe le langage de la géométrie.",
@@ -164,8 +164,8 @@
     "short": "Travaille la lecture des nombres en lettres."
   },
   "money": {
-    "full": "Compter les pièces de la plus grande à la plus petite valeur construit le sens de la monnaie utile dans la vie de tous les jours.",
-    "short": "Apprend à compter les pièces et la monnaie."
+    "full": "Compter les pièces en commençant par les plus grandes valeurs : l’élève apprend à se servir de la monnaie de tous les jours.",
+    "short": "Compter les pièces et utiliser la monnaie."
   },
   "word-problems": {
     "full": "Lire une petite histoire, s'aider de l'image et écrire la réponse transforme le calcul en une vraie résolution de problème.",
@@ -176,8 +176,8 @@
     "short": "Installe la technique des opérations posées."
   },
   "symmetry": {
-    "full": "Compléter la moitié miroir d'un dessin, case après case, construit la notion de symétrie et la précision du repérage sur quadrillage.",
-    "short": "Travaille la symétrie sur quadrillage."
+    "full": "Compléter un dessin de l’autre côté de l’axe, case après case : l’élève comprend la symétrie et se repère avec précision.",
+    "short": "Travailler la symétrie et l’axe de symétrie."
   },
   "reading-comprehension": {
     "full": "Lire un petit texte puis répondre à des questions construit la compréhension fine dont dépendent tous les apprentissages.",

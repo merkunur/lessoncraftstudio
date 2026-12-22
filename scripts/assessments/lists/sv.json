@@ -37,6 +37,15 @@
   },
   "sv-3-so-livsfragor-och-berattelser": {
    "3:dilemma-cards": "[sv-units-noso] A dilemma: the reasons count, not the choice."
+  },
+  "sv-1-sv-rim-stavelser": {
+   "1:rhyming#egna-rimord": "[sv-units-last] The child thinks of rhyme words of its own: every word that rhymes is right."
+  },
+  "sv-2-sv-bild-text": {
+   "2:drawing": "[sv-units-last] Drawing step by step: the teacher looks at the drawing, a card cannot."
+  },
+  "sv-1-tk-sma-detektiver": {
+   "1:find-the-differences": "[sv-units-last] The odd one out with a reason: more than one answer can be defended."
   }
  },
  "dropType": {
@@ -3146,6 +3155,444 @@
      "mango"
     ]
    }
+  },
+  "sv-2-sv-faktatexter-instruktioner": {
+   "instruction": {
+    "G2-341": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "G2-341": 2
+   },
+   "seeds": {
+    "G2-341": 3
+   },
+   "shapesOk": [
+    "G2-341"
+   ]
+  },
+  "sv-1-sv-rim-stavelser": {
+   "instruction": {
+    "G1-333": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "G1-333": 2
+   },
+   "seeds": {
+    "G1-333": 3
+   },
+   "shapesOk": [
+    "G1-333"
+   ]
+  },
+  "sv-1-sv-handstil": {
+   "instruction": {
+    "K-279": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-254": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-311": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-391": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "K-279": 2,
+    "K-254": 2,
+    "K-311": 2,
+    "K-391": 2
+   },
+   "seeds": {
+    "K-279": 3,
+    "K-254": 3,
+    "K-311": 3,
+    "K-391": 3
+   },
+   "shapesOk": [
+    "K-279",
+    "K-254",
+    "K-311",
+    "K-391"
+   ]
+  },
+  "sv-1-sv-lasa-meningar": {
+   "instruction": {
+    "G1-341": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G1-339": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G1-374": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G1-401": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-629": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "G1-341": 2,
+    "G1-339": 2,
+    "G1-374": 2,
+    "G1-401": 2,
+    "K-629": 2
+   },
+   "seeds": {
+    "G1-341": 3,
+    "G1-339": 3,
+    "G1-374": 3,
+    "G1-401": 3,
+    "K-629": 3
+   },
+   "shapesOk": [
+    "G1-341",
+    "G1-339",
+    "G1-374",
+    "G1-401",
+    "K-629"
+   ]
+  },
+  "sv-1-sv-berattelser-pjas": {
+   "instruction": {
+    "G1-786": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G1-581": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G1-582": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G1-886": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G1-888": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "G1-786": 2,
+    "G1-581": 2,
+    "G1-582": 2,
+    "G1-886": 2,
+    "G1-888": 2
+   },
+   "seeds": {
+    "G1-786": 3,
+    "G1-581": 3,
+    "G1-582": 3,
+    "G1-886": 3,
+    "G1-888": 3
+   },
+   "shapesOk": [
+    "G1-786",
+    "G1-581",
+    "G1-582",
+    "G1-886",
+    "G1-888"
+   ]
+  },
+  "sv-2-sv-lasa-mera": {
+   "instruction": {
+    "G2-768": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G2-521": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G1-890": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "G2-768": 2,
+    "G2-521": 2,
+    "G1-890": 2
+   },
+   "seeds": {
+    "G2-768": 3,
+    "G2-521": 3,
+    "G1-890": 3
+   },
+   "shapesOk": [
+    "G2-768",
+    "G2-521",
+    "G1-890"
+   ]
+  },
+  "sv-2-sv-verb-meningar": {
+   "instruction": {
+    "G1-594": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G2-892": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "G1-594": 2,
+    "G2-892": 2
+   },
+   "seeds": {
+    "G1-594": 3,
+    "G2-892": 3
+   },
+   "shapesOk": [
+    "G1-594",
+    "G2-892"
+   ]
+  },
+  "sv-2-sv-sammansatta-ord": {
+   "instruction": {
+    "G2-332": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G2-001": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-314": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G2-325": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G1-263": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "G2-332": 2,
+    "G2-001": 2,
+    "K-314": 2,
+    "G2-325": 2,
+    "G1-263": 2
+   },
+   "seeds": {
+    "G2-332": 3,
+    "G2-001": 3,
+    "K-314": 3,
+    "G2-325": 3,
+    "G1-263": 3
+   },
+   "shapesOk": [
+    "G2-332",
+    "G2-001",
+    "K-314",
+    "G2-325",
+    "G1-263"
+   ]
+  },
+  "sv-3-sv-ratt-ord": {
+   "instruction": {
+    "G3-001": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G3-002": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G3-984": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G3-973": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G3-970": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "G3-001": 2,
+    "G3-002": 2,
+    "G3-984": 2,
+    "G3-973": 2,
+    "G3-970": 2
+   },
+   "seeds": {
+    "G3-001": 3,
+    "G3-002": 3,
+    "G3-984": 3,
+    "G3-973": 3,
+    "G3-970": 3
+   },
+   "shapesOk": [
+    "G3-001",
+    "G3-002",
+    "G3-984",
+    "G3-973",
+    "G3-970"
+   ]
+  },
+  "sv-3-sv-jamfora-texter": {
+   "instruction": {
+    "G3-672": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G3-501": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G3-979": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G3-981": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G3-678": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "G3-672": 2,
+    "G3-501": 2,
+    "G3-979": 2,
+    "G3-981": 2,
+    "G3-678": 2
+   },
+   "seeds": {
+    "G3-672": 3,
+    "G3-501": 3,
+    "G3-979": 3,
+    "G3-981": 3,
+    "G3-678": 3
+   },
+   "shapesOk": [
+    "G3-672",
+    "G3-501",
+    "G3-979",
+    "G3-981",
+    "G3-678"
+   ]
+  },
+  "sv-3-sv-battre-texter": {
+   "instruction": {
+    "G3-003": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G3-971": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G3-004": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G3-837": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "G3-003": 2,
+    "G3-971": 2,
+    "G3-004": 2,
+    "G3-837": 2
+   },
+   "seeds": {
+    "G3-003": 3,
+    "G3-971": 3,
+    "G3-004": 3,
+    "G3-837": 3
+   },
+   "shapesOk": [
+    "G3-003",
+    "G3-971",
+    "G3-004",
+    "G3-837"
+   ]
+  },
+  "sv-3-sv-samtal-pjas-meddelanden": {
+   "instruction": {
+    "G3-976": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G3-005": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G3-689": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G3-816": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "G3-976": 2,
+    "G3-005": 2,
+    "G3-689": 2,
+    "G3-816": 2
+   },
+   "seeds": {
+    "G3-976": 3,
+    "G3-005": 3,
+    "G3-689": 3,
+    "G3-816": 3
+   },
+   "shapesOk": [
+    "G3-976",
+    "G3-005",
+    "G3-689",
+    "G3-816"
+   ]
+  },
+  "sv-2-sv-bild-text": {
+   "instruction": {
+    "G2-037": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G2-038": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G2-039": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "G2-037": 2,
+    "G2-038": 2,
+    "G2-039": 2
+   },
+   "seeds": {
+    "G2-037": 3,
+    "G2-038": 3,
+    "G2-039": 3
+   },
+   "shapesOk": [
+    "G2-037",
+    "G2-038",
+    "G2-039"
+   ]
+  },
+  "sv-3-sv-bilder-berattar": {
+   "instruction": {
+    "G3-009": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G3-010": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G3-011": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G3-012": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "G3-009": 2,
+    "G3-010": 2,
+    "G3-011": 2,
+    "G3-012": 2
+   },
+   "seeds": {
+    "G3-009": 3,
+    "G3-010": 3,
+    "G3-011": 3,
+    "G3-012": 3
+   },
+   "shapesOk": [
+    "G3-009",
+    "G3-010",
+    "G3-011",
+    "G3-012"
+   ]
+  },
+  "sv-1-tk-sma-detektiver": {
+   "instruction": {
+    "G1-420": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G1-158": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G1-349": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "G1-420": 2,
+    "G1-158": 2,
+    "G1-349": 2
+   },
+   "seeds": {
+    "G1-420": 3,
+    "G1-158": 3,
+    "G1-349": 3
+   },
+   "shapesOk": [
+    "G1-420",
+    "G1-158",
+    "G1-349"
+   ]
+  },
+  "sv-2-tk-problemlosning": {
+   "instruction": {
+    "G2-388": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G1-422": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G2-319": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G2-943": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G2-002": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G2-961": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "G2-388": 2,
+    "G1-422": 2,
+    "G2-319": 2,
+    "G2-943": 2,
+    "G2-002": 2,
+    "G2-961": 2
+   },
+   "seeds": {
+    "G2-388": 3,
+    "G1-422": 3,
+    "G2-319": 3,
+    "G2-943": 3,
+    "G2-002": 3,
+    "G2-961": 3
+   },
+   "shapesOk": [
+    "G2-388",
+    "G1-422",
+    "G2-319",
+    "G2-943",
+    "G2-002",
+    "G2-961"
+   ]
+  },
+  "sv-3-tk-logik-problemlosning": {
+   "instruction": {
+    "G3-353": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G3-378": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G3-348": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G3-006": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G3-290": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G3-007": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G3-008": "Läs och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "G3-353": 2,
+    "G3-378": 2,
+    "G3-348": 2,
+    "G3-006": 2,
+    "G3-290": 2,
+    "G3-007": 2,
+    "G3-008": 2
+   },
+   "seeds": {
+    "G3-353": 3,
+    "G3-378": 3,
+    "G3-348": 3,
+    "G3-006": 3,
+    "G3-290": 3,
+    "G3-007": 3,
+    "G3-008": 3
+   },
+   "shapesOk": [
+    "G3-353",
+    "G3-378",
+    "G3-348",
+    "G3-006",
+    "G3-290",
+    "G3-007",
+    "G3-008"
+   ]
   }
  },
  "listenMark": "^(sv-f-|year-k-|placement-(counting-number-sense|addition-subtraction-facts|letters-sounds)$)",

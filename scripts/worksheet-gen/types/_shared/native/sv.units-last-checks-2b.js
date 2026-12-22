@@ -1,0 +1,97 @@
+/** Kontrollkort svenska och problemlösning årskurs 2, andra delen: kort till blad som inte går att klippa isär (2026-12-22, batch sv-units-last).
+ *  Motor och former: _sv-noso-check-kit.js. */
+'use strict';
+const { batch, Y, Q } = require('./_sv-noso-check-kit.js');
+
+module.exports = batch('units-last-2b', false, {
+  /* ------------------------------------------------ Faktatexter */
+  'G2-341': { items: [
+    Q('Vilken mening är en hel mening om fakta?', 'Älgen äter blad och kvistar.', ['Blad och kvistar i skogen.', 'Mat: blad, kvistar och bark']),
+    Q('Faktabladet säger: Bor: i skogen. Vilken mening passar?', 'Djuret bor i skogen.', ['Djuret äter skogen.', 'Skogen bor i djuret.']),
+    Q('Faktabladet säger: Vikt: 3 kilo. Vilken mening passar?', 'Haren väger tre kilo.', ['Haren är tre år.', 'Haren äter tre kilo.']),
+    Q('Vilken mening passar inte i en faktatext?', 'Jag tycker att den är söt.', ['Den har taggar på ryggen.', 'Den sover hela vintern.'], null, 'Texten handlar om igelkotten.'),
+    Q('Vad står först i en kort faktatext?', 'vad texten handlar om', ['vem som ska läsa den', 'det du inte vet']),
+    Y('Fakta är sådant som går att ta reda på.', true),
+    Y('En faktatext ska ha hela meningar med stor bokstav och punkt.', true),
+    Y('I en faktatext får man hitta på.', false),
+    Y('När man skriver om ett djur ska man skriva av faktabladet ord för ord.', false),
+  ] },
+  /* ------------------------------------------------ Sammansatta ord, ändelser och ordlistan */
+  'G2-332': { items: [
+    Q('Vilket ord är sammansatt?', 'fågelbo', ['fåglar', 'flyger']),
+    Q('Vilket ord är sammansatt?', 'regnrock', ['regnade', 'rockar']),
+    Q('Vilka två ord finns i ”snögubbe”?', 'snö och gubbe', ['snögu och bbe', 'sn och ögubbe']),
+    Q('Vad är ett glasögonfodral?', 'ett fodral', ['ett öga', 'ett glas']),
+    Q('Vilket ord blir det?', 'bokhylla', ['hyllbok', 'boken'], null, 'en hylla för böcker'),
+    Y('Ordet ”fotboll” är gjort av två ord.', true),
+    Y('Det sista ordet berättar vad det är för sak: en jordgubbstårta är en tårta.', true),
+    Y('Ordet ”banan” är ett sammansatt ord.', false),
+    Y('Ordet ”springer” är ett sammansatt ord.', false),
+  ] },
+  'K-314': { items: [
+    Q('Vilket ord passar?', 'bilar', ['biler', 'bilor'], null, 'En bil, flera …'),
+    Q('Vilket ord passar?', 'blommor', ['blommer', 'blommar'], null, 'En blomma, flera …'),
+    Q('Vilket ord passar?', 'äpplen', ['äpplar', 'äpplor'], null, 'Ett äpple, flera …'),
+    Q('Vilket ord passar?', 'hus', ['husar', 'huser'], null, 'Ett hus, flera …'),
+    Q('Vilket ord passar?', 'fötter', ['fotar', 'foter'], null, 'En fot, två …'),
+    Q('Vilket ord passar?', 'möss', ['musar', 'muser'], null, 'En mus, flera …'),
+    Y('Det heter en bok och flera böcker.', true),
+    Y('Det heter ett barn och flera barn.', true),
+    Y('Det heter en hand och två handar.', false),
+    Y('Det heter en stol och två stolor.', false),
+  ] },
+  'G2-325': { items: [
+    Q('Vilket ord är rätt stavat?', 'katt', ['kat', 'kkat']),
+    Q('Vilket ord är rätt stavat?', 'boll', ['bol', 'bboll']),
+    Q('Vilket ord är rätt stavat?', 'glas', ['glass', 'gllas'], null, 'Jag dricker mjölk ur ett …'),
+    Q('Vilket ord är rätt stavat?', 'matta', ['mata', 'maatta'], null, 'På golvet ligger en röd …'),
+    Q('Vilket ord är rätt stavat?', 'säck', ['säk', 'säkk']),
+    Y('Efter en kort vokal är det ofta dubbel konsonant.', true),
+    Y('Dubbel k skrivs ck, som i ordet ”bock”.', true),
+    Y('Ordet ”vit” ska skrivas ”vitt” i ”en vit hund”.', false),
+    Y('Ordet ”buss” ska skrivas ”bus” när man menar en buss att åka med.', false),
+  ] },
+  'G1-263': { items: [
+    Q('Vilket ord står först i ordlistan?', 'björn', ['ko', 'räv']),
+    Q('Vilket ord står sist i ordlistan?', 'ö', ['mössa', 'tåg']),
+    Q('Vilket ord står mellan ”fisk” och ”lampa”?', 'hus', ['apa', 'sol']),
+    Q('Vilket ord står först?', 'bada', ['bil', 'boll']),
+    Q('Du letar efter ordet ”zebra”. Var slår du upp?', 'nära slutet', ['i början', 'mitt i']),
+    Y('Orden i en ordlista står i alfabetisk ordning.', true),
+    Y('Å, ä och ö är de tre sista bokstäverna i alfabetet.', true),
+    Y('Ordet ”äpple” står före ordet ”banan”.', false),
+    Y('Ordet ”ko” står före ”björn”, för det är kortare.', false),
+  ] },
+  /* ------------------------------------------------ Problemlösning */
+  'G2-388': { items: [
+    Q('Hur letar du för att hitta alla fel?', 'en bit i taget, i ordning', ['lite här och där', 'bara i mitten av bilden']),
+    Q('Vad skiljer bilderna åt?', 'antalet äpplen', ['trädets färg', 'antalet träd'], null, 'Bild 1: ett grönt träd med fyra äpplen. Bild 2: ett grönt träd med tre äpplen.'),
+    Q('Vad skiljer bilderna åt?', 'var katten sitter', ['kattens färg', 'hur många katter det är'], null, 'Bild 1: en svart katt sitter på stolen. Bild 2: en svart katt sitter under stolen.'),
+    Q('Vilken mening berättar tydligast vad som skiljer?', 'I bild 2 saknas en knapp på jackan.', ['Det är något konstigt med bild 2.', 'Bild 2 är inte alls lika fin som bild 1.']),
+    Y('Man kan sätta ett kryss vid varje fel man har hittat.', true),
+    Y('Det är lättare att hitta felen om man delar bilden i rutor.', true),
+    Y('När man har hittat ett fel finns det inga fler.', false),
+    Y('Två bilder är lika om de har samma färger.', false),
+  ] },
+  'G1-422': { items: [
+    Q('Vilken väg är kortast?', 'väg B', ['väg A', 'väg C'], null, 'Väg A är 9 rutor. Väg B är 6 rutor. Väg C är 8 rutor.'),
+    Q('Hur mycket kortare är den korta vägen?', '3 rutor', ['7 rutor', '5 rutor'], null, 'Den långa vägen är 10 rutor. Den korta vägen är 7 rutor.'),
+    Q('Du går 4 rutor till affären och sedan 5 rutor vidare till skolan. Hur långt går du?', '9 rutor', ['1 ruta', '8 rutor']),
+    Q('Hur vet du säkert vilken väg som är kortast?', 'Jag räknar rutorna på alla vägar.', ['Jag tar den som ser rakast ut.', 'Jag tar den som jag hittade först.']),
+    Y('Två olika vägar kan vara lika långa.', true),
+    Y('Den kortaste vägen har minst antal rutor.', true),
+    Y('En rak väg på 9 rutor är kortare än en krokig på 6 rutor.', false),
+    Y('Den väg man hittar först är den kortaste.', false),
+  ] },
+  'G2-319': { items: [
+    Q('Vem äger cykeln?', 'Vera', ['Omar', 'Noa'], null, 'Omar, Noa eller Vera äger cykeln. Den är inte Noas. Omar har ingen cykel.'),
+    Q('Vilket tal är det?', 'talet 14', ['talet 13', 'talet 18'], null, 'Talet är 13, 14 eller 18. Det är jämnt. Det är mindre än 15.'),
+    Q('Vilket djur är det?', 'ankan', ['hunden', 'fisken'], null, 'Det är ankan, hunden eller fisken. Djuret har fjädrar. Det kan simma.'),
+    Q('Vem är äldst?', 'Tim', ['Lea', 'Sam'], null, 'Lea är äldre än Sam. Tim är äldre än Lea.'),
+    Q('Vem kom sist i mål?', 'Ada', ['Elis', 'Kim'], null, 'Elis kom före Kim. Ada kom efter Kim.'),
+    Y('Det rätta svaret måste stämma med alla ledtrådar.', true),
+    Y('Man kan stryka det som inte stämmer med en ledtråd.', true),
+    Y('Om två svar finns kvar är man klar.', false),
+    Y('Lea är längre än Sam. Då är Sam längre än Lea.', false),
+  ] },
+});

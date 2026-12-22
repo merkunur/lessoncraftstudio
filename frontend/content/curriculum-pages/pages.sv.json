@@ -22,10 +22,10 @@
    "metaDescription": "Det centrala innehållet i matematik för åk 1–3 enligt Lgr22, kunskapsområde för kunskapsområde, med våra lektioner och arbetsblad och hur mycket de täcker.",
    "counts": {
     "objectives": 22,
-    "taught": 20,
+    "taught": 22,
     "near": 0,
     "open": 0,
-    "lessons": 172,
+    "lessons": 178,
     "parts": 6,
     "partsTaught": 6
    },
@@ -40,7 +40,7 @@
        "state": "taught",
        "counts": {
         "objectives": 8,
-        "taught": 7
+        "taught": 8
        },
        "units": [
         {
@@ -564,6 +564,17 @@
           {
            "n": 4,
            "title": "Mäta i halva centimeter och visa i diagram"
+          }
+         ]
+        },
+        {
+         "unit": "logik-strategier-och-resonemang-ak-3",
+         "unitTitle": "Logik, strategier och resonemang",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Välj strategi: rita, pröva, gör en tabell eller börja bakifrån"
           }
          ]
         }
@@ -1156,6 +1167,17 @@
            "title": "Papper blir starkt: vik, rulla, vecka"
           }
          ]
+        },
+        {
+         "unit": "logik-strategier-och-resonemang-ak-3",
+         "unitTitle": "Logik, strategier och resonemang",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Sortera i två cirklar"
+          }
+         ]
         }
        ]
       },
@@ -1233,7 +1255,7 @@
        "state": "taught",
        "counts": {
         "objectives": 2,
-        "taught": 1
+        "taught": 2
        },
        "units": [
         {
@@ -1329,6 +1351,40 @@
            "title": "Räknehändelser med multiplikation och division"
           }
          ]
+        },
+        {
+         "unit": "problemlosning-ledtradar-strategier-och-egna-fragor-ak-2",
+         "unitTitle": "Problemlösning: ledtrådar, strategier och egna frågor",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Tröjor, byxor och glass: hitta alla sätt"
+          },
+          {
+           "n": 5,
+           "title": "Gissa, pröva och ändra"
+          },
+          {
+           "n": 6,
+           "title": "Vilka frågor kan du räkna ut? Hitta på en egen"
+          }
+         ]
+        },
+        {
+         "unit": "logik-strategier-och-resonemang-ak-3",
+         "unitTitle": "Logik, strategier och resonemang",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Välj strategi: rita, pröva, gör en tabell eller börja bakifrån"
+          },
+          {
+           "n": 5,
+           "title": "Skriv egna problem till en uträkning"
+          }
+         ]
         }
        ]
       }
@@ -1359,7 +1415,7 @@
     "taught": 22,
     "near": 0,
     "open": 0,
-    "lessons": 183,
+    "lessons": 250,
     "parts": 5,
     "partsTaught": 5
    },
@@ -1377,6 +1433,43 @@
         "taught": 7
        },
        "units": [
+        {
+         "unit": "spraklekar-rim-stavelser-och-ljud-forskoleklass",
+         "unitTitle": "Språklekar: rim, stavelser och ljud",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Räkna ljuden i ordet"
+          }
+         ]
+        },
+        {
+         "unit": "bokstaver-och-forsta-skrivandet-forskoleklass",
+         "unitTitle": "Bokstäver och första skrivandet",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Skriva bokstäver"
+          },
+          {
+           "n": 5,
+           "title": "Spåra och skriva ord"
+          }
+         ]
+        },
+        {
+         "unit": "de-forsta-bokstavsljuden-forskoleklass",
+         "unitTitle": "De första bokstavsljuden",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Ljuda ihop: sol, sal och Ola"
+          }
+         ]
+        },
         {
          "unit": "talen-0-20-dubbelt-halften-udda-och-jamnt-ak-1",
          "unitTitle": "Talen 0–20: dubbelt, hälften, udda och jämnt",
@@ -1511,6 +1604,14 @@
           },
           {
            "n": 5,
+           "title": "Ett ljud i varje ruta: ljuda och skriva"
+          },
+          {
+           "n": 6,
+           "title": "Skriv ordet med ordbank och rutor"
+          },
+          {
+           "n": 7,
            "title": "Diktamen: skriva ord som jag hör dem"
           }
          ]
@@ -1773,6 +1874,10 @@
            "title": "Sortera en-ord och ett-ord"
           },
           {
+           "n": 3,
+           "title": "En och flera"
+          },
+          {
            "n": 4,
            "title": "Fler än en: substantiv i plural"
           },
@@ -1850,11 +1955,15 @@
            "title": "Vem är jag? Gåtor om djur"
           },
           {
-           "n": 4,
+           "n": 3,
+           "title": "Från faktablad till tre egna meningar"
+          },
+          {
+           "n": 5,
            "title": "Faktatext i stycken"
           },
           {
-           "n": 6,
+           "n": 7,
            "title": "Skriva en instruktion: så gör du"
           }
          ]
@@ -2093,6 +2202,21 @@
          ]
         },
         {
+         "unit": "bokstavslekar-hela-alfabetet-forskoleklass",
+         "unitTitle": "Bokstavslekar: hela alfabetet",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Å, Ä och Ö: alfabetets tre sista"
+          },
+          {
+           "n": 6,
+           "title": "Mina första ord med stora bokstäver"
+          }
+         ]
+        },
+        {
          "unit": "lek-vattenvana-och-karta-ak-2",
          "unitTitle": "Lek, vattenvana och karta",
          "unitGrade": "2",
@@ -2111,6 +2235,274 @@
           {
            "n": 1,
            "title": "Den barmhärtige samariern"
+          }
+         ]
+        },
+        {
+         "unit": "rim-stavelser-och-lasflyt-ak-1",
+         "unitTitle": "Rim, stavelser och läsflyt",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Rimkedjor: gör rimmet färdigt"
+          },
+          {
+           "n": 2,
+           "title": "Hitta på egna rimord"
+          },
+          {
+           "n": 3,
+           "title": "Stavelsepussel: vilken stavelse saknas?"
+          },
+          {
+           "n": 4,
+           "title": "Läsa ord i delar"
+          },
+          {
+           "n": 5,
+           "title": "Ord med konsonanter som hör ihop"
+          }
+         ]
+        },
+        {
+         "unit": "handstil-bokstaver-ord-och-meningar-ak-1",
+         "unitTitle": "Handstil: bokstäver, ord och meningar",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Små bokstäver: börja rätt, stanna på raden"
+          },
+          {
+           "n": 2,
+           "title": "Stora bokstäver"
+          },
+          {
+           "n": 3,
+           "title": "Skriva av ord"
+          },
+          {
+           "n": 4,
+           "title": "Skriva hela meningar"
+          }
+         ]
+        },
+        {
+         "unit": "lasa-meningar-och-folja-instruktioner-ak-1",
+         "unitTitle": "Läsa meningar och följa instruktioner",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Läs och svara: sant eller falskt?"
+          },
+          {
+           "n": 2,
+           "title": "Läs och gör: instruktioner i två steg"
+          },
+          {
+           "n": 3,
+           "title": "Välj ordet som passar i meningen"
+          },
+          {
+           "n": 4,
+           "title": "Var börjar meningen? Ordna orden"
+          },
+          {
+           "n": 5,
+           "title": "Vem, vad eller var? Fyll i frågeordet"
+          },
+          {
+           "n": 6,
+           "title": "Bildberättelsens början, mitt och slut"
+          },
+          {
+           "n": 7,
+           "title": "Läsa en liten bok och prata om den"
+          }
+         ]
+        },
+        {
+         "unit": "berattelser-kanslor-och-en-liten-pjas-ak-1",
+         "unitTitle": "Berättelser, känslor och en liten pjäs",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Läs tre gånger: med flyt och inlevelse"
+          },
+          {
+           "n": 2,
+           "title": "Återberätta en fabel: vad lär den oss?"
+          },
+          {
+           "n": 4,
+           "title": "Det påminner mig om något jag varit med om"
+          },
+          {
+           "n": 5,
+           "title": "Läsa en liten pjäs med roller"
+          }
+         ]
+        },
+        {
+         "unit": "lasa-mera-berattelser-dikter-och-webbsidor-ak-2",
+         "unitTitle": "Läsa mera: berättelser, dikter och webbsidor",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Läs och svara: korta berättelser 3 och 4"
+          },
+          {
+           "n": 2,
+           "title": "Läs och svara: korta berättelser 5 och 6"
+          }
+         ]
+        },
+        {
+         "unit": "verb-meningar-och-bindeord-ak-2",
+         "unitTitle": "Verb, meningar och bindeord",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hitta verbet och skriv grundformen"
+          },
+          {
+           "n": 2,
+           "title": "Nu eller i går? Verb i meningar"
+          },
+          {
+           "n": 3,
+           "title": "Ordklasser: sortera fler ord"
+          },
+          {
+           "n": 4,
+           "title": "Punkt eller frågetecken?"
+          },
+          {
+           "n": 5,
+           "title": "Bindeord: och, men, för och så"
+          },
+          {
+           "n": 6,
+           "title": "Bygg ut meningen: var, när och hur?"
+          }
+         ]
+        },
+        {
+         "unit": "sammansatta-ord-andelser-och-ordlistan-ak-2",
+         "unitTitle": "Sammansatta ord, ändelser och ordlistan",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Orddetektiven: vilka ord är sammansatta?"
+          },
+          {
+           "n": 2,
+           "title": "Ihop eller isär? Se upp för särskrivning"
+          },
+          {
+           "n": 3,
+           "title": "En och flera: skriv ordet i plural"
+          },
+          {
+           "n": 4,
+           "title": "Regeldetektiven: vilket är rätt stavat?"
+          },
+          {
+           "n": 5,
+           "title": "Hitta snabbt i ordlistan"
+          }
+         ]
+        },
+        {
+         "unit": "ratt-ord-pa-ratt-plats-sin-dem-lig-och-talesatt-ak-3",
+         "unitTitle": "Rätt ord på rätt plats: sin, dem, -lig och talesätt",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Sin, hans eller hennes?"
+          },
+          {
+           "n": 2,
+           "title": "De eller dem?"
+          },
+          {
+           "n": 3,
+           "title": "Från sol till solig: adjektiv på -ig och -lig"
+          },
+          {
+           "n": 4,
+           "title": "Svåra ord: texten ger ledtrådar"
+          },
+          {
+           "n": 5,
+           "title": "Talesätt: vad menar man egentligen?"
+          }
+         ]
+        },
+        {
+         "unit": "forsta-och-jamfora-texter-ak-3",
+         "unitTitle": "Förstå och jämföra texter",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vad handlar stycket om? Huvudtanken"
+          },
+          {
+           "n": 5,
+           "title": "Boksamtal: det jag gillar och det jag undrar"
+          }
+         ]
+        },
+        {
+         "unit": "battre-texter-tankekarta-stycken-och-slut-ak-3",
+         "unitTitle": "Bättre texter: tankekarta, stycken och slut",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Tankekarta: samla, sortera och minnas"
+          },
+          {
+           "n": 2,
+           "title": "Eftersom, men, därför: bind ihop meningarna"
+          },
+          {
+           "n": 3,
+           "title": "Dela in texten i stycken"
+          },
+          {
+           "n": 4,
+           "title": "Ett slut som knyter ihop berättelsen"
+          }
+         ]
+        },
+        {
+         "unit": "bilder-som-berattar-ak-2",
+         "unitTitle": "Bilder som berättar",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Rita steg för steg och ur minnet"
+          }
+         ]
+        },
+        {
+         "unit": "problemlosning-ledtradar-strategier-och-egna-fragor-ak-2",
+         "unitTitle": "Problemlösning: ledtrådar, strategier och egna frågor",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Finn tio fel och berätta vad som skiljer"
           }
          ]
         }
@@ -2253,6 +2645,32 @@
            "title": "Dilemma: vad skulle du göra?"
           }
          ]
+        },
+        {
+         "unit": "forsta-och-jamfora-texter-ak-3",
+         "unitTitle": "Förstå och jämföra texter",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Boksamtal: det jag gillar och det jag undrar"
+          }
+         ]
+        },
+        {
+         "unit": "samtal-pjas-och-meddelanden-ak-3",
+         "unitTitle": "Samtal, pjäs och meddelanden",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Lyssna och hör det viktigaste"
+          },
+          {
+           "n": 2,
+           "title": "Samtala i grupp: fråga, kommentera och tycka"
+          }
+         ]
         }
        ]
       },
@@ -2390,10 +2808,14 @@
          "lessons": [
           {
            "n": 3,
+           "title": "Från faktablad till tre egna meningar"
+          },
+          {
+           "n": 4,
            "title": "Hitta fakta i en faktabok"
           },
           {
-           "n": 5,
+           "n": 6,
            "title": "Läsa och följa en instruktion"
           }
          ]
@@ -2507,6 +2929,119 @@
            "title": "Ikaros flyger för nära solen"
           }
          ]
+        },
+        {
+         "unit": "rim-stavelser-och-lasflyt-ak-1",
+         "unitTitle": "Rim, stavelser och läsflyt",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Rimkedjor: gör rimmet färdigt"
+          },
+          {
+           "n": 2,
+           "title": "Hitta på egna rimord"
+          }
+         ]
+        },
+        {
+         "unit": "lasa-meningar-och-folja-instruktioner-ak-1",
+         "unitTitle": "Läsa meningar och följa instruktioner",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Läs och svara: sant eller falskt?"
+          },
+          {
+           "n": 2,
+           "title": "Läs och gör: instruktioner i två steg"
+          },
+          {
+           "n": 6,
+           "title": "Bildberättelsens början, mitt och slut"
+          }
+         ]
+        },
+        {
+         "unit": "berattelser-kanslor-och-en-liten-pjas-ak-1",
+         "unitTitle": "Berättelser, känslor och en liten pjäs",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Återberätta en fabel: vad lär den oss?"
+          },
+          {
+           "n": 5,
+           "title": "Läsa en liten pjäs med roller"
+          }
+         ]
+        },
+        {
+         "unit": "lasa-mera-berattelser-dikter-och-webbsidor-ak-2",
+         "unitTitle": "Läsa mera: berättelser, dikter och webbsidor",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Dikten låter: rim, rytm och upprepning"
+          },
+          {
+           "n": 4,
+           "title": "Text och förklarande bild hör ihop"
+          },
+          {
+           "n": 5,
+           "title": "Läsa en webbsida: länkar, bilder och filmer"
+          }
+         ]
+        },
+        {
+         "unit": "forsta-och-jamfora-texter-ak-3",
+         "unitTitle": "Förstå och jämföra texter",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vad handlar stycket om? Huvudtanken"
+          },
+          {
+           "n": 2,
+           "title": "Orsak och verkan i en faktatext"
+          },
+          {
+           "n": 3,
+           "title": "Folksaga, fabel eller sägen?"
+          },
+          {
+           "n": 4,
+           "title": "Två böcker av samma författare"
+          }
+         ]
+        },
+        {
+         "unit": "battre-texter-tankekarta-stycken-och-slut-ak-3",
+         "unitTitle": "Bättre texter: tankekarta, stycken och slut",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Ett slut som knyter ihop berättelsen"
+          }
+         ]
+        },
+        {
+         "unit": "samtal-pjas-och-meddelanden-ak-3",
+         "unitTitle": "Samtal, pjäs och meddelanden",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Vi läser och spelar en kort pjäs"
+          }
+         ]
         }
        ]
       },
@@ -2591,6 +3126,10 @@
           {
            "n": 2,
            "title": "Jämför två djur"
+          },
+          {
+           "n": 3,
+           "title": "Från faktablad till tre egna meningar"
           }
          ]
         },
@@ -2650,6 +3189,50 @@
           {
            "n": 4,
            "title": "Starka känslor: sätt ord och lugna ner"
+          }
+         ]
+        },
+        {
+         "unit": "berattelser-kanslor-och-en-liten-pjas-ak-1",
+         "unitTitle": "Berättelser, känslor och en liten pjäs",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Känsloord i berättelsen"
+          }
+         ]
+        },
+        {
+         "unit": "ratt-ord-pa-ratt-plats-sin-dem-lig-och-talesatt-ak-3",
+         "unitTitle": "Rätt ord på rätt plats: sin, dem, -lig och talesätt",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "De eller dem?"
+          }
+         ]
+        },
+        {
+         "unit": "battre-texter-tankekarta-stycken-och-slut-ak-3",
+         "unitTitle": "Bättre texter: tankekarta, stycken och slut",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Tankekarta: samla, sortera och minnas"
+          }
+         ]
+        },
+        {
+         "unit": "samtal-pjas-och-meddelanden-ak-3",
+         "unitTitle": "Samtal, pjäs och meddelanden",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Meddelanden på nätet: hur uppfattas det du skriver?"
           }
          ]
         }
@@ -5753,7 +6336,7 @@
     "taught": 30,
     "near": 0,
     "open": 0,
-    "lessons": 229,
+    "lessons": 234,
     "parts": 5,
     "partsTaught": 5
    },
@@ -5953,6 +6536,17 @@
           {
            "n": 6,
            "title": "Vokaler och konsonanter"
+          }
+         ]
+        },
+        {
+         "unit": "bokstaver-och-ljud-k-a-v-h-j-d-ak-1",
+         "unitTitle": "Bokstäver och ljud: k, ä, v, h, j och d",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Ett ljud i varje ruta: ljuda och skriva"
           }
          ]
         },
@@ -6235,6 +6829,29 @@
           {
            "n": 8,
            "title": "Något otäckt på skärmen? Visa en vuxen"
+          }
+         ]
+        },
+        {
+         "unit": "handstil-bokstaver-ord-och-meningar-ak-1",
+         "unitTitle": "Handstil: bokstäver, ord och meningar",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Små bokstäver: börja rätt, stanna på raden"
+          },
+          {
+           "n": 2,
+           "title": "Stora bokstäver"
+          },
+          {
+           "n": 3,
+           "title": "Skriva av ord"
+          },
+          {
+           "n": 4,
+           "title": "Skriva hela meningar"
           }
          ]
         }

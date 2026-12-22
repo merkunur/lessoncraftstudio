@@ -76,7 +76,7 @@ const levelSetPool = (pool, theme, loc) => pool.filter((e) => !refusedPicture(th
 const twoWays = (e, loc) => UNAIDED_KEYS.has(e.vocabKey) ||
   (loc === 'de' && e.rows.length >= 2 && e.chunks.length >= 2 && e.chunks[e.chunks.length - 2] === 'e' && e.chunks[e.chunks.length - 1] === 'r');
 /** (2026-12-22, the Swedish defect batch) the floor is a stock of words for a whole set; a Swedish page needs its own cards only */
-const floorOf = (d, loc) => (loc === 'sv' ? Math.min(d.poolFloor || 0, d.cards) : d.poolFloor);
+const floorOf = (d, loc) => (loc === 'sv' || loc === 'fr' ? Math.min(d.poolFloor || 0, d.cards) : d.poolFloor);
 const oneWay = (pool, loc, d) => { const p = pool.filter((e) => !twoWays(e, loc)); return p.length >= Math.max(d.cards, d.poolFloor || 0) ? p : pool; };
 /** The sounds as the page shows them: de keeps the vocab capital in box 1. */
 const shownChunks = (e, cfg, loc) => (cfg.capitalBox1 ? [displayWord(e.word, loc).slice(0, [...e.chunks[0]].length), ...e.chunks.slice(1)] : e.chunks.slice());
@@ -228,13 +228,16 @@ module.exports = {
 
   /** The gate's seam: build against an explicit locale block (a poisoned bank never touches data/). */
   _buildWith(cfg, { theme, difficulty, locale }, ctx) {
-    const d = this.difficulty[difficulty];
+    let d = this.difficulty[difficulty];
     const face = faceOf(d);
     if (face !== 'base') return this._buildFace(face, cfg, d, { theme, locale }, { ...ctx, fresh: isFresh(difficulty, ctx) });
     const rng = ctx.rng;
     const loc = (locale || 'en').slice(0, 2);
     const fresh = isFresh(difficulty, ctx);
-    const pool0 = eligible({ theme, loc, cfg, d, inner: CARD_INNER });
+    let pool0 = eligible({ theme, loc, cfg, d, inner: CARD_INNER });
+    // (fr-defects, 2026-12-22) « taxi » left the bank (its x is two sounds in one box): the easy vehicles page then has three words
+    // of one letter a sound, so one word with a sound of two letters (avion, train) joins them
+    if (loc === 'fr' && !d.maxWide && pool0.length < d.cards) { d = { ...d, maxWide: 1 }; pool0 = eligible({ theme, loc, cfg, d, inner: CARD_INNER }); }
     const pool = oneWay(fresh ? levelSetPool(pool0, theme, loc) : pool0, loc, d);
     // the theme floor is the FACE pool after segmentation (design §1), enforced
     // at the shipping difficulty; d1/d3 keep the sample-or-throw guard only

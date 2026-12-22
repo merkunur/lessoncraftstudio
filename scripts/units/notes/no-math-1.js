@@ -51,7 +51,7 @@ module.exports = {
       note: {
         mistake: 'Elevene teller prikkene i tierruta fra 1 hver gang i stedet for å se på de tomme rutene. De ser ikke at 3 og 7 og 7 og 3 er samme par, så hvert par blir en ny oppgave.',
         words: 'Spør: «Hvor mange ruter er tomme? Det er det som mangler til 10.» Si parene i kor hver morgen: «én og ni, to og åtte, tre og sju …» Spør: «Når du vet 3 og 7, hva vet du da om 7?»',
-        watch: '«Lag 10!» kjenner elevene fra Skolestart; bruk det som en rask sjekk og noter hvilke tiervenner hver elev fortsatt teller på. I labyrinten ser du hvem som vet parene: den som må telle på fingrene ved hver stein, trenger tiervennene i den daglige hoderegningen.',
+        watch: '«Lag 10!» kjenner elevene fra året før skolestart; bruk det som en rask sjekk og noter hvilke tiervenner hver elev fortsatt teller på. I labyrinten ser du hvem som vet parene: den som må telle på fingrene ved hver stein, trenger tiervennene i den daglige hoderegningen.',
       },
     },
     '1:count-on-back-hops': {

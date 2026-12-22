@@ -238,10 +238,10 @@ const places = (p) => p.items.map((it) => (it.multi ? it.key : it.opts.length ? 
     for (const id of ['G1-065', 'G1-754', 'G1-769', 'G1-074', 'G2-695', 'G2-678', 'G1-084', 'G1-953', 'G1-099']) { const lv = [1, 2, 3].find((l) => clean[id + '|' + l] && /data-w1-part="letters"/.test(clean[id + '|' + l].bodyHtml)); first(id, lv || 1, LET, /is not at/); }
     for (const id of ['G1-876', 'G1-751', 'G1-077', 'G1-955', 'G1-641', 'K-870', 'G1-087', 'G1-634', 'G1-755', 'G1-802', 'G1-835', 'G1-095', 'G1-836', 'G1-767', 'G1-651', 'G1-075']) { const lv = [1, 2, 3].find((l) => clean[id + '|' + l] && /data-w1-part="(order|steps)"/.test(clean[id + '|' + l].bodyHtml)); first(id, lv || 1, NUM, /out of order/); }
     for (const [id, lv] of [['G1-958', 3], ['G1-071', 3], ['G1-076', 3], ['G1-080', 2], ['G1-768', 3], ['G1-089', 2]]) first(id, lv, Q1, /stamp says|right answers|wrong:/);
-    for (const [id, lv] of [['G1-092', 2], ['G1-083', 1], ['G1-778', 1], ['G1-100', 2], ['G1-066', 3], ['G1-097', 1], ['G1-096', 1], ['G1-082', 1], ['K-751', 2], ['G1-081', 1]]) first(id, lv, S1K, /wrong:|the drawing says/);
+    for (const [id, lv] of [['G1-092', 2], ['G1-083', 1], ['G1-778', 1], ['G1-100', 2], ['G1-066', 3], ['G1-097', 1], ['G1-096', 1], ['K-751', 2]]) first(id, lv, S1K, /wrong:|the drawing says/);
     first('G1-162', 1, VAL, /the drawing says/); first('G2-590', 2, swapKeys(/data-c3-item="w\d" data-c3-key="(\d+)"/g), /the drawing says/);
     first('G1-162', 1, (h) => { const c = [...h.matchAll(/<span[^>]*>\d+<\/span><svg[\s\S]*?<\/svg>/g)].map((m) => m[0]), sv = (x) => x.replace(/^<span[^>]*>\d+<\/span>/, ''), b = c.find((x) => sv(x) !== sv(c[0])); return h.replace(c[0], c[0].replace(sv(c[0]), sv(b))); }, /the drawing says/);
-    first('G1-085', 1, (h) => { const t = [...h.matchAll(/data-dk-box[^>]*>(sport|musique|dessin|sciences|chorale|jardin|jeux|bibliothèque)</g)].map((m) => m[1]); const [a, b] = [t[0], t[4]]; let r = h; for (const [i, j] of [[0, 1], [2, 3], [4, 5], [6, 7]]) r = r.split(`>${t[i]}<`).join('>\u0001<').split(`>${t[j]}<`).join(`>${t[i]}<`).split('>\u0001<').join(`>${t[j]}<`); void a; void b; return r; }, /the drawing says/);
+    first('G1-085', 3, (h) => { const re = />(sport|musique|dessin|sciences|chorale|jardin|jeux|bibliothèque)</g, t = [...new Set([...h.matchAll(re)].map((m) => m[1]))]; return h.replace(re, (z, w) => `>${t[(t.indexOf(w) + 1) % t.length]}<`); }, /the drawing says/);
     first('G1-086', 1, (h) => h.replace(/>(\d+)<\/span><div data-dk-box/, (z, n) => z.replace(n, String(+n + 7))), /the drawing says/);
     first('G1-086', 2, (h) => h.replace('background:#FFE27A', 'background:#FFFFFF'), /jaune|drawing says/); first('G1-086', 3, Q1, /stamp|right answers/);
     first('G2-902', 1, (h) => h.replace(/data-c3-item="g1" data-c3-key="(\d+)/, (z, n) => z.replace(n, String(+n + 5))), /the drawing says|stamp/); first('G2-902', 2, swapKeys(/data-c3-item="g\d" data-c3-key="([^"]+)"/g), /the drawing says/);
@@ -254,16 +254,16 @@ const places = (p) => p.items.map((it) => (it.multi ? it.key : it.opts.length ? 
     first('G1-028', 1, (h) => h.replace(/(<rect x="13" y="16" width="27.3"[^>]*fill=")(#\w+)"/g, '$1#D9534F"'), /wrong:/);
     first('G1-069', 1, (h) => h.replace(/data-c3-item="q1" data-c3-key="[^"]+"/, 'data-c3-item="q1" data-c3-key="sur la Lune"'), /stamp|drawing/);
     first('G1-834', 1, (h) => h.replace(/data-c3-multi="1" data-c3-key="([01]+)"/, (z, k) => z.replace(k, [...k].map((x) => 1 - x).join(''))), /marks and the boxes/);
-    first('G1-764', 1, VAL, /wrong:/); first('G1-076', 1, VAL, /wrong:/);
+    for (const id of ['G1-764', 'G1-076', 'G1-082', 'G1-081']) first(id, 1, VAL, /wrong:/);
     first('G1-071', 1, (h) => h.replace(/data-c3-item="t11"([\s\S]*?)(?=data-c3-item="t12")/, (z) => z.replace(/data-c3-right="(\d)"/g, (_, d) => `data-c3-right="${1 - d}"`)), /stamp|wrong/);
-    first('G1-958', 3, (h) => h.replace(/data-c3-opt="([^"]+)" data-c3-right="0"/, 'data-c3-opt="on mange la tablette" data-c3-right="0"'), /nobody has read|twice/);
+    first('G1-958', 3, (h) => h.replace(/data-c3-opt="(?!vrai|faux)([^"]+)" data-c3-right="0"/, 'data-c3-opt="on mange la tablette" data-c3-right="0"'), /nobody has read|twice/);
     first('G1-079', 1, (h) => h.replace(/>(le [^<]{3,20}|la [^<]{3,20}|les [^<]{3,20})<\/div>/, '>le caillou bleu</div>'), /no fact|stands 0/);
-    first('G1-081', 1, (h) => h.replace(/>Vrai|>Coche|coche/, '>undefined '), /hole/); first('G1-081', 1, (h) => h.replace(/<\/div>/, ' \u{1F600}</div>'), /emoji/); first('G1-081', 1, (h) => h.replace(/<\/div>/, ' www.ecole.fr</div>'), /web address/); first('G1-081', 1, (h) => h.replace(/<\/div>/, ' och inte</div>'), /Swedish/); first('G1-081', 1, (h) => h.replace('fill="', 'fill="#4E7F9E" data-x="'), /headscarf/);
+    first('G1-081', 1, (h) => h.replace(/>Écoute le/, '>undefined '), /hole/); first('G1-081', 1, (h) => h.replace(/<\/div>/, ' \u{1F600}</div>'), /emoji/); first('G1-081', 1, (h) => h.replace(/<\/div>/, ' www.ecole.fr</div>'), /web address/); first('G1-081', 1, (h) => h.replace(/<\/div>/, ' och inte</div>'), /Swedish/); first('G1-081', 1, (h) => h.replace('fill="', 'fill="#4E7F9E" data-x="'), /headscarf/);
     first('G1-162', 1, (h) => h.replace(/Qu’y a-t-il eu le \d+ octobre/, 'Qu’y a-t-il eu le 40 octobre'), /the drawing says/); first('G1-086', 3, (h) => h.replace(/<\/div>/, '<div style="background:#FFE27A"></div></div>'), /empty day/);
-    first('G1-073', 2, (h) => h.replace(/Quelle température lit-on \S+ \?/, 'Quelle température lit-on dimanche ?'), /the drawing says/);
+    first('G1-073', 2, (h) => h.replace(/Quelle température lit-on [^\s?]+/, 'Quelle température lit-on dimanche'), /the drawing says/);
     first('G1-089', 1, (h) => h.replace(/(class="c3-num"[^>]*>)1</, '$10<'), /number 0/);
-    first('G1-065', 1, null, /not whole/, (e) => e.replace(/(data-c3-teacher="1"[^>]*>)[^<]*</, '$1<')); first('G1-767', 2, null, /does not name|no key/, (e) => e.replace(/Je [^<·]*/g, 'x')); first('G1-764', 1, null, /same on both sides/, (e) => e.replace(/(ligne|image) (\d) – ([^·<\n]+)/, 'ligne $2 – $3 · a. $3 – $3'));
-    first('G1-767', 2, null, /two marks/, (e) => e.replace(/Je m’arrête/, 'Je m’arrête., '));
+    first('G1-065', 1, null, /not whole/, (e) => e.replace(/(data-c3-teacher="1"[^>]*>)[^<]*</, '$1<')); first('G1-767', 2, null, /does not name|no key/, (e) => e.replace(/Je [^<·]*/g, 'x')); first('G1-764', 1, null, /same on both sides/, (e) => e.replace(/>1\. ([^–<]+?)\s–\s[^·<]+/, '>1. $1 – $1 '));
+    first('G1-767', 2, null, /two marks/, (e) => e.replace(/adulte\.\s·/, 'adulte., ·'));
   }
   console.log(`verify-fr-world-1: ${pass} passed, ${fails.length} failed | ${IDS.length} types, ${pages} pages read, ${shots} rendered, ${poisons} poisons | ${Math.round((Date.now() - t0) / 1000)} s`);
   fails.slice(0, Number(opt('show', 60))).forEach((f) => console.log('  FAIL ' + f.slice(0, 420))); process.exit(fails.length ? 1 : 0);

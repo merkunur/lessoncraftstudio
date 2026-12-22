@@ -976,7 +976,9 @@ const TYPE = {
       const stale = [...new Set([...pubSets.exemplar, ...pubSets.k])].filter((t) => !asked.has(t) && word(t).test(instruction) && !(loc === 'fr' && t === 'ou'));
       if (stale.length) throw new Error(`${this.id} ${loc}: the instruction still names ${stale.join(', ')}: ${instruction}`);
     }
-    return { ...strings, title, instruction };
+    // (fr-defects, 2026-12-22) a heading of its own, « ou » et « on », follows the page's two sounds as the title does
+    const own = strings.printTitle ? { printTitle: tpl.replace('{TEAMS_AND}', list(teams.map((t) => `« ${t} »`), L.and)).replace('{K_AND}', list(teams.map((t) => `« ${t} »`), L.and)) } : {};
+    return { ...strings, title, instruction, ...own };
   },
 
   /** THE ITEM BANK (Part 7.6; docs/daily-teaching-system/PART-7-DESIGN.md), for three of the family's pages (the gap,

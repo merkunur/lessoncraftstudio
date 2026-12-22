@@ -66,7 +66,7 @@ function html(pack, ver) {
   // an extra one for children who finish early, listed after the closing and given a card of its own
   // (the French grande section, 2026-12-22, has two such moments: it opens in the circle and ends calmly, `verSpare_pdfMorningDo`)
   const spares = blocks.filter((b) => b.spare), spare = spares[0];
-  const lead = (k) => (spare && (ui['verSpare_' + k + '_' + pack.grade] || ui['verSpare_' + k])) || t(k);   // (+ '_1': the CP, fr-units-1)
+  const lead = (k) => (spare && (ui['verSpare_' + k + '_' + pack.grade + '_' + pack.subject] || ui['verSpare_' + k + '_' + pack.grade] || ui['verSpare_' + k])) || t(k);   // (+ '_1': the CP, fr-units-1)
   for (const b of blocks) rows.push([blockName(b), b.spare ? (b.key === 'morning' && ui.verRingPage) || ui.verTogetherPage : b.title, b.minutes]);
   if (kind === 'lesson') rows.push([ui.verBlockClose, ui.verClosePage, ver.close]);
   const day = rows.map((r, i) => row(i + 1, r[0], r[1], r[2])).join('') + spares.map((s) => '<tr><td class="n"></td><td><b>' + esc(ui.verSpareName) + '</b></td><td>' + esc(s.title) + '</td><td class="m"></td><td class="box"></td></tr>').join('');

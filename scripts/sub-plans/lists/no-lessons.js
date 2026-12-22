@@ -51,9 +51,15 @@ module.exports = {
   // The order of the file. 'fixed' = the three times of year (LESSONS below), 'weeks' = the weeks of the plan. A group whose
   // plan, lessons or pool do not exist yet is skipped; a NEW group goes at the END, so the lessons before it keep their pages.
   ORDER: [
-    ...['K', '1', '2', '3'].flatMap((g) => [['fixed', g, 'math'], ['fixed', g, 'literacy']]),
-    ...['K', '1', '2', '3'].flatMap((g) => [['weeks', g, 'literacy'], ['weeks', g, 'math']]),
+    ...['K', '1', '2', '3'].flatMap((g) => [['fixed', g, 'math'], ['fixed', g, 'literacy']]).filter(([, g, s]) => !(g === '1' && s === 'literacy')),
+    ...['K', '1', '2', '3'].flatMap((g) => [['weeks', g, 'literacy'], ['weeks', g, 'math']]).filter(([, g, s]) => !(g === '1' && s === 'literacy')),
+    // (no-units-1) norsk of 1. trinn came after the mathematics: at the end, so the lessons before it keep their pages
+    ['fixed', '1', 'literacy'], ['weeks', '1', 'literacy'],
   ],
+  // (no-units-1) norsk of 1. trinn: a game in the ring and an ending together, two sheets between them, two spare ones
+  oral: require('./no-rings.js'),
+  // a picture task stands under «Ord og språk», not under «Lesing» (review 2026-12-22)
+  keyOf: (subject, e) => (subject === 'literacy' && e.kind === 'reading' && ['K:category-sort', 'K:opposites', 'K:story-sequencing'].includes(e.point) ? 'phonics' : e.kind),
   EXCLUDED: { ...require('./_lesson-excluded.js') },
   // LESSONS[school year][subject][early|middle|late] = [[kind, minutes, teaching point, worksheet type] × 4]; the first block
   // opens the lesson, the last one closes it, 35 to 45 minutes. Every block is review (scripts/sub-plans/position.js). Model:
@@ -64,7 +70,11 @@ module.exports = {
       middle: [['morning', 10, 'K:compare-size-extremes', 'K-032'], ['math', 15, 'K:count-out-n', 'K-011'], ['numbers', 10, 'K:count-sides', 'K-075'], ['closing', 10, 'K:mazes', 'K-413']],
       late: [['morning', 10, 'K:before-after-back', 'K-021'], ['math', 15, 'K:combine-groups', 'K-028'], ['numbers', 10, 'K:compare-groups', 'K-008'], ['closing', 10, 'K:patterns', 'K-049']],
     } },
-    1: { math: {
+    1: { literacy: {
+      early: [['morning', 10, 'K:shadow-closure', 'K-069'], ['phonics', 15, 'K:rhyme', 'K-232'], ['writing', 10, 'K:pre-writing-strokes', 'K-245'], ['closing', 10, 'K:grid-copy', 'K-286']],
+      middle: [['morning', 10, 'K:letter-case', 'K-222'], ['phonics', 15, 'K:segment-phonemes', 'K-318'], ['writing', 10, 'K:cvc-build', 'K-224'], ['closing', 10, 'K:pre-writing-strokes', 'K-424']],
+      late: [['morning', 10, 'K:alphabet-order', 'K-223'], ['reading', 15, '1:story-key-details', 'G1-739'], ['writing', 10, '1:unscramble-sentence', 'G1-282'], ['closing', 10, '1:read-and-follow', 'G1-252']],
+    }, math: {
       early: [['morning', 10, 'K:count-how-many', 'K-002'], ['math', 15, 'K:count-out-n', 'K-011'], ['numbers', 10, 'K:compare-groups', 'K-008'], ['closing', 10, 'K:same-different-visual', 'K-039']],
       middle: [['morning', 10, '1:doubles-halves', 'G1-287'], ['math', 15, '1:fact-families', 'G1-220'], ['numbers', 10, '1:number-line-placement', 'G1-275'], ['closing', 10, '1:find-the-differences', 'G1-413']],
       late: [['morning', 10, '1:missing-number-equations', 'G1-215'], ['math', 15, '1:word-problems', 'G1-238'], ['numbers', 10, '1:hundreds-chart', 'K-633'], ['closing', 10, '1:mazes', 'G1-421']],

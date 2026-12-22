@@ -5,7 +5,7 @@
   {
    "unit": "nok-storrelse-og-plassering",
    "slug": "storrelse-og-plassering-skolestart",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -182,7 +182,7 @@
   {
    "unit": "nok-tallene-til-10",
    "slug": "tallene-til-10-skolestart",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -370,7 +370,7 @@
   {
    "unit": "nok-flere-faerre-like-mange",
    "slug": "flere-faerre-og-like-mange-skolestart",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -555,7 +555,7 @@
   {
    "unit": "nok-geometriske-figurer",
    "slug": "geometriske-figurer-skolestart",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -733,7 +733,7 @@
   {
    "unit": "nok-monstre-og-ukedager",
    "slug": "monstre-og-ukedager-skolestart",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -886,7 +886,7 @@
   {
    "unit": "nok-tallene-til-20",
    "slug": "tallene-til-20-skolestart",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -1066,7 +1066,7 @@
   {
    "unit": "nok-ti-og-noen-til",
    "slug": "ti-og-noen-til-skolestart",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -1201,7 +1201,7 @@
   {
    "unit": "nok-legge-til-og-trekke-fra",
    "slug": "legge-til-og-trekke-fra-skolestart",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -1367,7 +1367,7 @@
   {
    "unit": "nok-tallvenner",
    "slug": "tallvenner-og-tiervenner-skolestart",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -1536,7 +1536,7 @@
   {
    "unit": "no1-addisjon-og-subtraksjon-til-10",
    "slug": "addisjon-og-subtraksjon-til-10-1-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -1706,7 +1706,7 @@
   {
    "unit": "no1-tallene-til-20",
    "slug": "tallene-til-20-og-tallinja-1-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -1875,7 +1875,7 @@
   {
    "unit": "no1-dobling-og-tallpyramider",
    "slug": "det-dobbelte-tre-tall-og-tallpyramider-1-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -2024,7 +2024,7 @@
   {
    "unit": "no1-klokka-og-kalenderen",
    "slug": "klokka-og-kalenderen-1-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -2192,7 +2192,7 @@
   {
    "unit": "no1-regnefortellinger-til-20",
    "slug": "regnefortellinger-til-20-1-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -2360,7 +2360,7 @@
   {
    "unit": "no1-telle-til-100",
    "slug": "telle-til-100-1-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -2542,7 +2542,7 @@
   {
    "unit": "no1-maling-og-penger",
    "slug": "maling-og-penger-1-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -2678,7 +2678,7 @@
   {
    "unit": "no1-figurer-sortering-diagram",
    "slug": "figurer-sortering-og-diagram-1-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -2855,7 +2855,7 @@
   {
    "unit": "no2-regnestrategier-til-20",
    "slug": "regnestrategier-til-20-2-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -3061,7 +3061,7 @@
   {
    "unit": "no2-tiere-og-enere",
    "slug": "tiere-og-enere-tallene-til-100-2-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -3259,7 +3259,7 @@
   {
    "unit": "no2-hundrerruta-og-tallinja",
    "slug": "hundrerruta-og-tallinja-2-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -3406,7 +3406,7 @@
   {
    "unit": "no2-addisjon-og-subtraksjon-til-100",
    "slug": "addisjon-og-subtraksjon-til-100-2-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -3592,7 +3592,7 @@
   {
    "unit": "no2-regnefortellinger-til-100",
    "slug": "regnefortellinger-og-oppstilling-til-100-2-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -3789,7 +3789,7 @@
   {
    "unit": "no2-klokka-kalenderen-penger",
    "slug": "klokka-kalenderen-og-penger-2-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -4020,7 +4020,7 @@
   {
    "unit": "no2-lengde-og-masse",
    "slug": "lengde-og-masse-2-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -4215,7 +4215,7 @@
   {
    "unit": "no2-figurer-romfigurer-symmetri",
    "slug": "figurer-romfigurer-og-symmetri-2-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -4374,7 +4374,7 @@
   {
    "unit": "no2-tellestreker-og-diagram",
    "slug": "tellestreker-og-diagram-2-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -4530,7 +4530,7 @@
   {
    "unit": "no2-partall-oddetall-halvparten",
    "slug": "partall-oddetall-og-halvparten-2-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -4710,7 +4710,7 @@
   {
    "unit": "no3-tallene-til-1000",
    "slug": "tallene-til-1000-plassverdi-3-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -4924,7 +4924,7 @@
   {
    "unit": "no3-addisjon-og-subtraksjon-til-1000",
    "slug": "addisjon-og-subtraksjon-til-1000-3-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -5146,7 +5146,7 @@
   {
    "unit": "no3-avrunding-og-likevekt",
    "slug": "avrunding-overslag-og-likevekt-3-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -5352,7 +5352,7 @@
   {
    "unit": "no3-multiplikasjon",
    "slug": "multiplikasjon-like-grupper-og-rutenett-3-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -5520,7 +5520,7 @@
   {
    "unit": "no3-gangetabellen",
    "slug": "den-lille-gangetabellen-3-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -5712,7 +5712,7 @@
   {
    "unit": "no3-divisjon",
    "slug": "divisjon-dele-likt-og-lage-grupper-3-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -5839,7 +5839,7 @@
   {
    "unit": "no3-regnefortellinger-fire-regnearter",
    "slug": "regnefortellinger-med-alle-fire-regneartene-3-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -6003,7 +6003,7 @@
   {
    "unit": "no3-klokka-og-tid",
    "slug": "klokka-og-tid-3-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -6183,7 +6183,7 @@
   {
    "unit": "no3-areal-og-omkrets",
    "slug": "areal-og-omkrets-3-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -6367,7 +6367,7 @@
   {
    "unit": "no3-maling-og-diagram",
    "slug": "volum-vekt-og-diagram-3-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -6565,7 +6565,7 @@
   {
    "unit": "no3-vinkler-symmetri-koordinater",
    "slug": "vinkler-symmetri-og-koordinater-3-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -6709,7 +6709,7 @@
   {
    "unit": "nok-se-noye-og-tenk",
    "slug": "se-noye-og-tenk-skolestart",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -6852,7 +6852,7 @@
   {
    "unit": "no1-sma-detektiver",
    "slug": "sma-detektiver-1-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -6987,7 +6987,7 @@
   {
    "unit": "no2-ledetrader-og-grunner",
    "slug": "ledetrader-og-grunner-2-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -7122,7 +7122,7 @@
   {
    "unit": "no3-logikkverksted",
    "slug": "logikkverksted-3-trinn",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,

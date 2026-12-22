@@ -52,6 +52,7 @@ OWN.pasteur = () => F('M29,46 Q28,26 50,26 Q72,26 71,46 L66,50 L34,50 Z', '#8C85
 OWN.curie = () => F('M27,48 Q22,20 50,18 Q78,20 73,48 Q74,58 68,58 L32,58 Q26,58 27,48 Z', '#8B7355', 2.2) + E(50, 16, 14, 9, '#8B7355', 2.2) + L('M40,16 Q50,22 60,15', '#6B573E', 1.8) + epaules('#26303E', F('M40,76 L60,76 L58,84 L42,84 Z', '#26303E', 1.8) + L('M42,78 h16', '#DDE3EA', 2)) + visage('#F3D3B2') + F('M31,44 Q32,26 50,28 Q68,26 69,44 Q60,34 50,36 Q40,34 31,44 Z', '#8B7355', 1.6) + G(84, 76, 0.9, F('M-5,-20 h10 v10 l8,18 q1,6 -5,6 h-16 q-6,0 -5,-6 l8,-18 Z', '#E9F4F8', 1.8) + F('M-8,2 h16 l4,8 q0,3 -4,3 h-16 q-4,0 -4,-3 Z', '#8FD18A', 0));
 /* ---- what they did */
 OWN.alesia = () => R(0, 0, 100, 100, '#CFE6F4', 8, 0) + F('M4,92 Q30,40 50,40 Q70,40 96,92 Z', GREEN, 2.2) + range(7, (i) => R(27 + i * 7, 48 + Math.abs(i - 3) * 3, 6, 16, WOOD, 1, 1.6)) + F('M44,40 L50,28 L56,40 Z', '#D9B36A', 1.8) + range(9, (i) => R(8 + i * 9.6, 80, 7, 12, '#A07A4E', 1, 1.6));
+OWN.traces = () => R(6, 10, 88, 80, '#CDBB9A', 6, 2.2) + [[26, 72, 8], [44, 52, -6], [58, 66, 8], [76, 40, -6]].map(([x, y, a]) => rot(x, y, a + 28, F('M-5,12 Q-8,0 -6,-8 Q0,-13 6,-8 Q8,0 5,12 Q0,16 -5,12 Z', '#8C7650', 1.6) + [-5, -1.5, 1.8, 4.8].map((k, i) => E(k, -13 + i * 0.8, 1.7, 2, '#8C7650', 1)).join(''))).join('');
 OWN.barque = () => R(0, 0, 100, 100, '#F7E8C2', 8, 0) + F('M0,66 h100 v34 h-100 Z', WATER, 0) + F('M58,40 L78,62 L38,62 Z', '#E0B968', 2) + F('M12,66 Q50,78 88,60 Q84,84 62,84 L36,84 Q18,82 12,66 Z', '#B9773C', 2.2) + L('M46,70 L46,26', OUT, 3) + F('M46,28 L72,34 L68,60 L46,60 Z', '#FDF7E6', 2);
 OWN.ecolecharle = () => R(16, 22, 68, 56, '#F4E6C4', 3, 2.4) + L('M50,22 L50,78', OUT, 2) + L('M22,34 h22 M22,42 h22 M22,50 h20 M22,58 h22 M56,34 h22 M56,42 h22 M56,50 h20 M56,58 h22', '#8A6A44', 2) + T(34, 73, 'abc', 13, RED) + rot(76, 70, 30, F('M-3,18 L0,-26 Q8,-20 3,18 Z', '#FDFBF4', 1.8));
 OWN.orleans = () => R(0, 0, 100, 100, '#CFE6F4', 8, 0) + F('M0,78 h100 v22 h-100 Z', WATER, 0) + R(10, 40, 20, 40, '#C9BFAE', 0, 2.2) + R(70, 40, 20, 40, '#C9BFAE', 0, 2.2) + R(28, 52, 44, 28, '#D8CFBF', 0, 2.2) + range(3, (i) => R(8 + i * 9, 32, 6, 9, '#C9BFAE', 0, 1.8) + R(68 + i * 9, 32, 6, 9, '#C9BFAE', 0, 1.8)) + F('M42,80 L42,66 Q50,58 58,66 L58,80 Z', '#5B4330', 2) + L('M50,52 L50,22', OUT, 2.4) + F('M50,22 L74,27 L50,34 Z', '#F8F3E2', 1.8);
@@ -140,7 +141,7 @@ function carteFr(at = {}) {
   let s = R(0, 0, 620, 280, '#9CCDE8', 0, 0) + F(poly(cote) + ' L620,320 L620,-20 L400,-20 Z', '#F4EBD2', 2.2);
   s += riv([[4.2, 44.9], [4.05, 45.6], [4.1, 46.3], [3.2, 47.0], [2.9, 47.6], [1.9, 47.87], [0.7, 47.4], [-0.5, 47.35], [-1.6, 47.2], [-2.15, 47.27]], 5) + riv([[3.6, 44.75], [3.3, 45.4], [3.35, 46.1], [3.1, 46.93]], 3.4) + riv([[4.7, 47.5], [4.1, 48.25], [3.3, 48.45], [2.45, 48.82], [1.6, 49.05], [0.9, 49.35], [0.25, 49.45]], 5) + riv([[5.3, 47.95], [4.9, 48.6], [4.0, 49.05], [3.2, 48.98], [2.45, 48.82]], 3.4);
   s += [[2.35, 48.86, 'Paris', 10, -8], [1.9, 47.9, 'Orléans', 12, -8], [-1.55, 47.22, 'Nantes', 10, -10]].map(([a, b, n, dx, dy]) => { const [x, y] = q(a, b); return E(x, y, 4.4, 4.4, RED, 1.6) + T(x + dx, y + dy, n, 15, OUT, 'start'); }).join('') + T(98, 236, 'océan Atlantique', 15, '#1F5F88') + T(176, 32, 'Manche', 15, '#1F5F88');
-  return s + marks(at, { 'la Loire': [...q(0.1, 46.86), ...q(0.3, 47.33)], 'l’Allier': [...q(2.6, 46.0), ...q(3.32, 45.9)], 'la Seine': [...q(0.9, 48.62), ...q(1.45, 49.08)], 'la Marne': [...q(4.7, 49.4), ...q(4.2, 49.0)] });
+  return s + marks(at, { 'la Loire': [...q(0.1, 46.86), ...q(0.3, 47.33)], 'l’Allier': [...q(2.5, 46.75), ...q(3.3, 46.35)], 'la Seine': [...q(0.9, 48.62), ...q(1.45, 49.08)], 'la Marne': [...q(4.7, 49.4), ...q(4.2, 49.0)] });
 }
 /** the cut through a dig, frame 620 x 280; n = 3 or 4 or 5 layers from the top */
 const COUCHES = [['#B9A27E', '1. aujourd’hui', 'billes'], ['#A88A5E', '2. il y a 150 ans', 'carreau'], ['#94713F', '3. Moyen Âge', 'potmedieval'], ['#7E5A2E', '4. Antiquité', 'piecerom'], ['#694824', '5. Préhistoire', 'silex']];
@@ -209,7 +210,7 @@ function planisphere(h, { bandes = null, lignes = false, foyers = null, relief: 
 /** the coat of arms with four fields, frame 620 x 330 */
 function blason(labs) {
   const s0 = 'M110,14 L510,14 L510,190 Q510,280 310,322 Q110,280 110,190 Z';
-  return R(0, 0, 620, 330, W1, 0, 0) + F(s0, '#FFFDF6', 4) + L('M310,14 L310,322 M110,166 L510,166', OUT, 2.4) + labs.map((t, i) => T([210, 410, 210, 410][i], [36, 36, 188, 188][i], t, 16, '#1F6F66')).join('');
+  return R(0, 0, 620, 330, W1, 0, 0) + F(s0, '#FFFDF6', 4) + L('M310,14 L310,322 M110,166 L510,166', OUT, 2.4) + labs.map((t, i) => T([210, 410, 210, 410][i], [36, 36, 190, 190][i] + 2, t, 21, '#1F6F66')).join('');
 }
 /** four children of the same age, side by side, all different; frame 620 x 170 */
 function enfants(v = 0) {
@@ -230,4 +231,19 @@ function friseAns(y0, y1, ev, pas = 1) {
   for (let y = y0; y <= y1; y++) s += L(`M${f1(X(y))},92 v18`, OUT, y % pas ? 1.4 : 2.8) + (y % pas === 0 ? T(X(y), 130, y, 15) : '');
   return s + ev.map(([y, t], i) => { const x = X(y), up = t ? (i % 2 ? 34 : 64) : 62; return L(`M${f1(x)},92 L${f1(x)},${up + 6}`, CORAL, 2.4) + (t ? T(Math.max(4, Math.min(x, 616)), up, t, 15, OUT, x < 70 ? 'start' : x > 540 ? 'end' : 'middle') : R(x - 13, 38, 26, 28, W1, 4, 2)); }).join('');
 }
-module.exports = { OWN, SC, facade, paysage, relief, profil, fleuve, carteFr, fouille, COUCHES, photoclasse, frise5, PER, planisphere, P, VILLES, TERR, blason, enfants, catalogue, bandeSiecle, friseAns };
+SC.ageenfant = () => R(0, 0, 160, 120, '#F4E9FA', 0, 0) + R(0, 96, 160, 24, '#E2C9A0', 0, 0) + kid(3, 80, { y: 112, s: 1.05 });
+SC.ageadulte = () => R(0, 0, 160, 120, '#F4E9FA', 0, 0) + R(0, 96, 160, 24, '#E2C9A0', 0, 0) + person({ age: 'adult', skin: 's2', hair: 'pony', hairColor: 'brown', top: 'teal', bottomColor: 'navy', x: 80, y: 114, s: 1.02 }).svg;
+/** one sight of each big city (100 x 100), drawn for these pages */
+const ciel = (c = '#D5EAF6') => R(0, 0, 100, 100, c, 8, 0), eau = (y) => F(`M0,${y} h100 v${92 - y} q0,8 -8,8 h-84 q-8,0 -8,-8 Z`, WATER, 0) + L(`M8,${y + 8} q6,-4 12,0 t12,0 M60,${y + 12} q6,-4 12,0 t12,0`, '#FFFFFF', 1.8), tour = (x, y, w, h, c) => R(x, y, w, h, c, 0, 1.8) + range(Math.floor(h / 11), (r) => range(Math.floor(w / 7), (k) => R(x + 3 + k * 6.4, y + 4 + r * 11, 3.4, 5, '#EAF4FA', 0, 0.8)));
+OWN.tourparis = () => ciel() + eau(82) + F('M44,8 L50,2 L56,8 L56,30 L64,54 L80,82 L66,82 Q50,62 34,82 L20,82 L36,54 L44,30 Z', '#A9825A', 2.2) + L('M40,30 h20 M33,54 h34 M46,12 L54,28 M54,12 L46,28 M42,34 L60,50 M58,34 L40,50', '#6E5030', 1.8);
+OWN.vtokyo = () => ciel() + tour(6, 48, 20, 44, '#9DB6CC') + tour(76, 40, 18, 52, '#C9B7A0') + F('M50,4 L54,26 L62,58 L72,92 L58,92 Q50,76 42,92 L28,92 L38,58 L46,26 Z', '#E0523C', 2.2) + R(42, 26, 16, 7, W1, 0, 1.6) + R(35, 56, 30, 9, W1, 0, 1.6) + L('M46,36 L58,54 M54,36 L42,54', W1, 2) + R(0, 90, 100, 10, '#B9C4A8', 4, 0);
+OWN.vlagos = () => ciel('#FBE3B8') + sun(80, 20, 9) + tour(10, 30, 16, 40, '#D9826B') + tour(30, 22, 18, 48, '#9DB6CC') + tour(52, 36, 16, 34, '#F0D9A8') + eau(66) + R(0, 60, 100, 8, '#8A8F96', 0, 1.8) + [12, 36, 60, 84].map((x) => R(x, 68, 5, 16, '#8A8F96', 0, 1.6)).join('') + R(18, 53, 16, 7, '#F2C14E', 2, 1.6) + R(62, 53, 12, 7, '#4E9A7E', 2, 1.6);
+OWN.vnewyork = () => ciel() + tour(62, 34, 16, 44, '#C9B7A0') + tour(80, 22, 16, 56, '#9DB6CC') + eau(78) + R(22, 70, 34, 14, '#C9BFAE', 0, 2) + R(28, 60, 22, 11, '#D8CFBF', 0, 2) + F('M30,60 Q34,38 34,32 L44,32 Q46,44 48,60 Z', '#7FBFA8', 2) + E(39, 26, 5, 6, '#7FBFA8', 1.8) + L('M33,22 l-3,-5 M37,20 l-1,-6 M42,20 l2,-6 M45,23 l4,-4', '#4F8F7A', 2) + L('M44,34 L52,14', '#7FBFA8', 5) + F('M49,12 L56,12 Q58,4 52,1 Q47,5 49,12 Z', '#F4C542', 1.4) + R(28, 40, 7, 10, '#A9D8C6', 1, 1.6);
+OWN.vsaopaulo = () => ciel() + [[2, 30, 16, 62, '#D9826B'], [20, 14, 16, 78, '#9DB6CC'], [38, 36, 14, 56, '#F0D9A8'], [54, 20, 18, 72, '#B7A6D6'], [74, 40, 12, 52, '#E9C99B'], [86, 26, 12, 66, '#9DB6CC']].map((a) => tour(...a)).join('') + R(0, 86, 100, 14, '#8FCB7A', 4, 0) + [14, 46, 80].map((x) => E(x, 86, 9, 6, DG, 1.6)).join('');
+OWN.vsydney = () => ciel() + L('M4,54 Q50,10 96,54 M4,54 h92', '#6C7A8C', 3.4) + range(7, (i) => L(`M${14 + i * 12},54 v-${[10, 20, 27, 30, 27, 20, 10][i]}`, '#6C7A8C', 1.8)) + eau(74) + R(14, 68, 72, 9, '#E4D3AF', 1, 2) + F('M20,68 Q18,46 38,36 Q46,54 42,68 Z M36,68 Q36,40 58,30 Q64,52 58,68 Z M54,68 Q56,48 74,42 Q80,56 74,68 Z', '#FDFBF4', 2.2);
+/** two charts of the mean temperature of the twelve months, A and B; frame 660 x 230 */
+function deuxClimats(a, b) {
+  const un = (x0, V, t) => { let s = R(x0, 0, 320, 230, '#FFFFFF', 6, 1.8) + T(x0 + 160, 22, t, 20); const Y = (v) => 200 - v * 5.6; for (let v = 0; v <= 30; v += 10) s += L(`M${x0 + 40},${Y(v)} h268`, v ? '#CFC6B4' : OUT, v ? 1.2 : 2) + T(x0 + 34, Y(v) + 5, v, 14, OUT, 'end'); return s + V.map((v, i) => R(x0 + 46 + i * 21.8, Y(v), 15, v * 5.6, '#F2994A', 0, 1.6) + T(x0 + 53.5 + i * 21.8, 217, 'JFMAMJJASOND'[i], 14)).join(''); };
+  return un(2, a, 'A') + un(338, b, 'B');
+}
+module.exports = { OWN, SC, facade, paysage, relief, profil, fleuve, carteFr, fouille, COUCHES, photoclasse, frise5, PER, planisphere, P, VILLES, TERR, blason, enfants, catalogue, bandeSiecle, friseAns, deuxClimats };

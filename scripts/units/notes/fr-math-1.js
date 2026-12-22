@@ -438,42 +438,6 @@ module.exports = {
     },
 
     // ── La monnaie ───────────────────────────────────────────────────────────────────────────────────────────────
-    '1:coins': {
-      title: "Compter la monnaie",
-      objective: "Les élèves comptent les pièces de chaque porte-monnaie (pièces de 1, 2, 5, 10, 20 et 50 centimes) et écrivent le total en centimes.",
-      note: {
-        mistake: "Les élèves comptent le nombre de pièces au lieu de leur valeur : trois pièces, « ça fait 3 centimes ». Ils pensent qu'une grosse pièce vaut plus qu'une petite.",
-        words: "« Chaque pièce a sa valeur, écrite dessus. Celle-ci vaut 10 centimes. » Commencez par la pièce qui vaut le plus et surcomptez : « 20, 30, 35, 36. » Apportez de vraies pièces ou des pièces factices à manipuler.",
-        watch: "Repérez ceux qui comptent les pièces une par une. Faites-leur trier les pièces par valeur avant de compter. Celui qui réussit peut faire une même somme avec des pièces différentes.",
-      },
-    },
-    '1:coins#monnaie': {
-      title: "Compter toutes les pièces, comparer deux porte-monnaie",
-      objective: "Les élèves comptent toutes les pièces de porte-monnaie mélangés, écrivent le total en centimes et entourent le porte-monnaie qui contient le plus d'argent.",
-      note: {
-        mistake: "Les élèves choisissent le porte-monnaie qui a le plus de pièces, pas le plus d'argent. Quand les pièces sont mélangées, ils perdent le fil en surcomptant.",
-        words: "« Plus de pièces, ça ne veut pas dire plus d'argent. Compte la valeur de chaque porte-monnaie. » Pour les pièces mélangées : « Range-les de la plus grande valeur à la plus petite, puis compte. »",
-        watch: "Repérez les choix faits au nombre de pièces. Faites comparer un porte-monnaie avec une pièce de 50 centimes et un autre avec cinq pièces de 1 centime. Celui qui réussit peut dire combien un porte-monnaie a de plus que l'autre.",
-      },
-    },
-    '2:shopping-money': {
-      title: "Payer le prix exact",
-      objective: "Les élèves lisent un prix en centimes et entourent des pièces pour payer exactement ce prix.",
-      note: {
-        mistake: "Les élèves entourent assez de pièces pour dépasser le prix, ou ajoutent des pièces au hasard. Ils comptent mal en mélangeant les valeurs.",
-        words: "« Le prix, c'est 35 centimes. Prends d'abord la pièce la plus grande qui ne dépasse pas : 20. Il manque 15. Ensuite 10, puis 5. » Jouez à la marchande en classe avec des pièces factices.",
-        watch: "Vérifiez que l'élève redit la somme entourée et la compare au prix. Celui qui dépasse reprend avec les pièces en main. Celui qui réussit peut trouver une deuxième façon de payer le même prix.",
-      },
-    },
-    '2:shopping-money#monnaie': {
-      title: "Jouer à la marchande",
-      objective: "Les élèves retrouvent des objets sur l'étagère, lisent leur prix en centimes et répondent à des questions d'achat (combien pour deux objets, est-ce assez, combien rend-on).",
-      note: {
-        mistake: "Les élèves additionnent tous les prix de l'étagère au lieu de ceux qui sont demandés. Pour « combien rend-on », ils ajoutent au lieu de chercher l'écart.",
-        words: "« Quels objets achète-t-on ? Entoure-les sur l'étagère. » Pour rendre la monnaie : « Je donne 50 centimes, l'objet coûte 35. Je compte à partir de 35 jusqu'à 50 : on me rend 15. » Jouez la scène en classe avec un marchand et un client.",
-        watch: "Écoutez l'élève raconter l'achat avant de calculer. Rendre la monnaie est la question difficile : faites-la jouer avec des pièces factices. Celui qui réussit peut inventer une question pour l'étagère.",
-      },
-    },
 
     // ── Calculer jusqu'à 100 ─────────────────────────────────────────────────────────────────────────────────────
     '1:mental-math-to-100': {
@@ -593,15 +557,6 @@ module.exports = {
         mistake: "Les élèves utilisent seulement les deux premiers nombres du texte et oublient le troisième. Ils dessinent chaque objet avec beaucoup de détails et perdent du temps.",
         words: "« Combien de nombres dans l'histoire ? Souligne-les. » « Un rond ou un trait suffit pour chaque objet. » Pour calculer : « Cherche deux nombres qui font 10 et ajoute-les d'abord. »",
         watch: "Vérifiez que les trois nombres sont écrits avant le calcul. Celui qui en oublie un barre chaque nombre utilisé. Demandez quels nombres ont été ajoutés en premier et pourquoi.",
-      },
-    },
-    '2:equal-groups-times': {
-      title: "Des groupes égaux : premiers problèmes multiplicatifs",
-      objective: "Les élèves comptent des groupes égaux de 2, 5 ou 10 objets, disent « tant de fois tant » et écrivent la multiplication imprimée qui correspond, jusqu'à 30.",
-      note: {
-        mistake: "Les élèves confondent le nombre de groupes et le nombre d'objets par groupe : 3 groupes de 4 deviennent 3 + 4. Ils comptent tous les objets un par un sans profiter des groupes.",
-        words: "Posez toujours deux questions : « Combien de groupes ? Combien dans CHAQUE groupe ? » Dites : « 3 groupes de 4 : 4 + 4 + 4. Trois fois quatre. » Lisez le signe × imprimé sur la fiche comme « fois » : le sens compte plus que le signe en CP.",
-        watch: "La fiche imprime le signe ×, qui n'est étudié qu'au CE1 : faites d'abord écrire l'addition répétée, puis lisez la multiplication ensemble. Vérifiez que l'addition a autant de termes qu'il y a de groupes. Demandez de dessiner « 2 groupes de 5 » puis « 5 groupes de 2 » : même total, deux dessins.",
       },
     },
 

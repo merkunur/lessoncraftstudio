@@ -900,6 +900,10 @@
    "family": "reading-comprehension",
    "kind": "story"
   },
+  "G1-582": {
+   "family": "reading-comprehension",
+   "kind": "story"
+  },
   "G1-588": {
    "family": "digraphs"
   },
@@ -1006,6 +1010,9 @@
   "G1-705": {
    "family": "letter-of-the-week"
   },
+  "G1-706": {
+   "family": "letter-of-the-week"
+  },
   "G1-708": {
    "family": "picture-writing"
   },
@@ -1027,11 +1034,20 @@
   "G1-716": {
    "family": "letter-of-the-week"
   },
+  "G1-717": {
+   "family": "sight-words"
+  },
+  "G1-718": {
+   "family": "capitals-punctuation"
+  },
   "G1-719": {
    "family": "letter-of-the-week"
   },
   "G1-720": {
    "family": "letter-of-the-week"
+  },
+  "G1-721": {
+   "family": "sight-words"
   },
   "G1-724": {
    "family": "letter-of-the-week"
@@ -1072,6 +1088,10 @@
    "family": "write-the-word"
   },
   "G1-745": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G1-746": {
    "family": "reading-comprehension",
    "kind": "lesson"
   },
@@ -1140,6 +1160,9 @@
    "family": "reading-comprehension",
    "kind": "lesson"
   },
+  "G1-806": {
+   "family": "spelling-rules"
+  },
   "G1-833": {
    "family": "healthy-habits"
   },
@@ -1174,6 +1197,43 @@
    "family": "reading-comprehension",
    "kind": "lesson"
   },
+  "G1-890": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G1-905": {
+   "family": "ordinal-numbers"
+  },
+  "G1-906": {
+   "family": "mental-math"
+  },
+  "G1-907": {
+   "family": "mental-math"
+  },
+  "G1-908": {
+   "family": "word-problems"
+  },
+  "G1-909": {
+   "family": "measurement"
+  },
+  "G1-912": {
+   "family": "money"
+  },
+  "G1-913": {
+   "family": "telling-time"
+  },
+  "G1-914": {
+   "family": "geometry"
+  },
+  "G1-918": {
+   "family": "grid-copy"
+  },
+  "G1-921": {
+   "family": "money"
+  },
+  "G1-922": {
+   "family": "word-problems"
+  },
   "G1-959": {
    "family": "maps"
   },
@@ -1182,6 +1242,12 @@
   },
   "G1-967": {
    "family": "sight-words"
+  },
+  "G1-970": {
+   "family": "read-and-do"
+  },
+  "G2-001": {
+   "family": "spelling-rules"
   },
   "G2-051": {
    "family": "spelling-rules"
@@ -1212,6 +1278,30 @@
   },
   "G2-062": {
    "family": "capitals-punctuation"
+  },
+  "G2-152": {
+   "family": "comparing-numbers"
+  },
+  "G2-153": {
+   "family": "ordinal-numbers"
+  },
+  "G2-154": {
+   "family": "fractions"
+  },
+  "G2-156": {
+   "family": "multiplication-tables"
+  },
+  "G2-157": {
+   "family": "mental-math"
+  },
+  "G2-160": {
+   "family": "measurement"
+  },
+  "G2-161": {
+   "family": "measurement"
+  },
+  "G2-162": {
+   "family": "money"
   },
   "G2-207": {
    "family": "number-charts"
@@ -1781,6 +1871,10 @@
    "family": "reading-comprehension",
    "kind": "info"
   },
+  "G2-524": {
+   "family": "reading-comprehension",
+   "kind": "info"
+  },
   "G2-526": {
    "family": "reading-comprehension",
    "kind": "story"
@@ -2137,6 +2231,10 @@
   "G2-755": {
    "family": "science-sequence"
   },
+  "G2-768": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
   "G2-872": {
    "family": "spelling-rules"
   },
@@ -2167,6 +2265,19 @@
   },
   "G2-983": {
    "family": "word-classes"
+  },
+  "G3-001": {
+   "family": "pronouns"
+  },
+  "G3-002": {
+   "family": "pronouns"
+  },
+  "G3-003": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-004": {
+   "family": "sentence-building"
   },
   "G3-033": {
    "family": "reading-comprehension",
@@ -2211,6 +2322,21 @@
   },
   "G3-063": {
    "family": "synonyms"
+  },
+  "G3-173": {
+   "family": "mental-math"
+  },
+  "G3-174": {
+   "family": "doubles-halves"
+  },
+  "G3-178": {
+   "family": "measurement"
+  },
+  "G3-181": {
+   "family": "money"
+  },
+  "G3-184": {
+   "family": "multiplication-tables"
   },
   "G3-215": {
    "family": "science-match"
@@ -2817,6 +2943,9 @@
   "G3-634": {
    "family": "number-lines"
   },
+  "G3-635": {
+   "family": "multiplication-tables"
+  },
   "G3-636": {
    "family": "arrays-multiplication"
   },
@@ -3121,6 +3250,10 @@
   "G3-784": {
    "family": "feelings"
   },
+  "G3-837": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
   "G3-867": {
    "family": "science-match"
   },
@@ -3133,11 +3266,24 @@
   "G3-882": {
    "family": "healthy-habits"
   },
+  "G3-910": {
+   "family": "multiplication-tables"
+  },
+  "G3-912": {
+   "family": "fractions"
+  },
   "G3-919": {
    "family": "science-sort"
   },
   "G3-920": {
    "family": "science-sort"
+  },
+  "G3-970": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-971": {
+   "family": "word-classes"
   },
   "G3-972": {
    "family": "alphabetical-order"
@@ -3158,6 +3304,17 @@
   "G3-978": {
    "family": "reading-comprehension",
    "kind": "lesson"
+  },
+  "G3-979": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-981": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-984": {
+   "family": "word-parts"
   },
   "K-002": {
    "family": "counting-pictures"
@@ -3415,6 +3572,21 @@
   "K-125": {
    "family": "word-building"
   },
+  "K-160": {
+   "family": "number-lines"
+  },
+  "K-161": {
+   "family": "picture-arithmetic"
+  },
+  "K-162": {
+   "family": "comparing-groups"
+  },
+  "K-166": {
+   "family": "patterns"
+  },
+  "K-167": {
+   "family": "number-bonds"
+  },
   "K-201": {
    "family": "science-sort"
   },
@@ -3547,6 +3719,12 @@
   "K-252": {
    "family": "number-tracing"
   },
+  "K-254": {
+   "family": "letter-tracing"
+  },
+  "K-255": {
+   "family": "letter-tracing"
+  },
   "K-257": {
    "family": "letter-tracing"
   },
@@ -3592,6 +3770,12 @@
   "K-278": {
    "family": "lowercase-letter-tracing"
   },
+  "K-279": {
+   "family": "lowercase-letter-tracing"
+  },
+  "K-280": {
+   "family": "lowercase-letter-tracing"
+  },
   "K-284": {
    "family": "word-tracing"
   },
@@ -3632,6 +3816,9 @@
    "family": "grid-copy"
   },
   "K-302": {
+   "family": "singular-plural"
+  },
+  "K-303": {
    "family": "singular-plural"
   },
   "K-306": {
@@ -4114,6 +4301,9 @@
   "K-731": {
    "family": "letter-of-the-week"
   },
+  "K-732": {
+   "family": "sound-boxes"
+  },
   "K-733": {
    "family": "letter-of-the-week"
   },
@@ -4196,6 +4386,9 @@
   },
   "K-808": {
    "family": "healthy-habits"
+  },
+  "K-822": {
+   "family": "geometry"
   },
   "K-832": {
    "family": "reading-comprehension",

@@ -554,7 +554,7 @@
     },
     {
       "id": "f04",
-      "text": "Nous {form} à l'école.",
+      "text": "Nous {form} à l’école.",
       "col": "nous",
       "unit": "present",
       "fits": [
@@ -787,7 +787,7 @@
     },
     {
       "id": "f21",
-      "text": "Aujourd'hui, Léa {form} contente.",
+      "text": "Aujourd’hui, Léa {form} contente.",
       "col": "il",
       "unit": "present",
       "fits": [
@@ -929,7 +929,7 @@
   "strings": {
     "G2-317": {
       "title": "Conjugaison au présent : verbes en -er",
-      "instruction": "Regarde l'image et lis le verbe. Écris les formes qui manquent dans les cases, puis complète les phrases."
+      "instruction": "Regarde l’image et lis le verbe. Écris les formes qui manquent dans les cases, puis complète les phrases."
     },
     "F2": {
       "title": "Relie le pronom à la bonne forme du verbe",
@@ -937,7 +937,7 @@
     },
     "F3": {
       "title": "Complète les phrases avec le verbe au présent",
-      "instruction": "Regarde l'image et lis le verbe dans l'étiquette. Écris la forme qui convient dans la case."
+      "instruction": "Regarde l’image et lis le verbe dans l’étiquette. Écris la forme qui convient dans la case."
     },
     "F4": {
       "title": "Être et avoir au présent",

@@ -5,7 +5,7 @@
 0. **THE 2x USAGE PERIOD IS ON (operator 2026-12-21): PLAN §0.0 first.** Swedish, French, Norwegian and Dutch in parallel, up to
    12 Opus agents (12 render places). Where a line below says "2 agents" or "Swedish only / next language after", §0.0 wins.
    Ready: `scripts/daily/shared-put.js` (tested), `lcs-stage-d/stage-p/` (RESERVED.md, PRIMER-COMMON.md, folders per language).
-   **State after round 10 (LOG 2026-12-22 (8)).** Who runs and who waits: `stage-p/publish/AGENTS.md`. Register of every batch, its agent, numbers and state: `lcs-stage-d/stage-p/RESERVED.md`
+   **State after round 11 (LOG 2026-12-22 (9)): Swedish year and French GS/CP/CE1 language live, Norwegian maths checks in release.** Who runs and who waits: `stage-p/publish/AGENTS.md`. Register of every batch, its agent, numbers and state: `lcs-stage-d/stage-p/RESERVED.md`
    (read it first, also its sections "Owed"); briefs `stage-p/briefs/`, progress `stage-p/progress/<batch>.md`, review findings `stage-p/<loc>/<batch>/REVIEW*.tsv`.
    - **Readers: COMPLETE, 300 live in each of sv, fr, no, nl.** Publishing recipe (also for Finnish): `stage-p/publish/pubq-own.sh "<name> <loc> <READY-ids> <zip folder>"` (own server folder, trial, then live only when
      the trial is clean; in place: `updman.js` + `pub-upd-own.sh`; `wait-idle.sh` before every queue) → in the clean copy `C:/Users/rkgen/lcs-wt` `after-publish.sh rdx k628,k629,k630,k631` (NOT the prefix rdr) → `live-list.sh <loc>`

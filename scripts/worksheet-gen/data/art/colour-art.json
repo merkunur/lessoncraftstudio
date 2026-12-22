@@ -1,6 +1,6 @@
 {
  "note": "Round 10 overlay (lib/colour-art.js, tools/colour-art.js install; livefix-1130/r10/INTEGRATION.md): the redrawn and new library drawings. `review` = where the native read passed the NEW drawing ({ lang: [role | \"*\"] }); empty = no rule is lifted and no new drawing appears. Never write a review here by hand without the read.",
- "count": 791,
+ "count": 793,
  "entries": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -8066,6 +8066,86 @@
      "w": 0.723,
      "h": 0.952,
      "foot": 0.169
+    }
+   },
+   "review": {},
+   "since": "2026-12-22"
+  },
+  "fr-images/myrtille": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "myrtille@3x.webp",
+   "page": true,
+   "svgSha1": "8c5018bebc98e4f7d8b494baa06d166b59f34b41",
+   "render": {
+    "512": "54ffa3895de5f21ed7b58bbe8ac36092fcded50d",
+    "3x": "bb52b06a3a8d10ded4474a784f8de2a937f8d10c"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.0234375,
+     0.9518229166666666,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "00180001ff8007ffe00ffff01ffff83ffffc3ffffc7ffffe7ffffe7ffffeffffffffffffffffffffffff7ffffe7ffffe7ffffe3ffffc3ffffc1ffff80ffff007ffe001ff80003c00",
+     "i": "00ff0003ffc00ffff01ffff83ffffc3ffffc7ffffe7ffffeffffffffffffffffffffffffffffffffffffffffffffffff7ffffe7ffffe3ffffc3ffffc1ffff80ffff003ffc000ff00"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.028,
+     "w": 0.951,
+     "h": 0.952,
+     "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-22"
+  },
+  "fr-images/pasteque": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "pasteque@3x.webp",
+   "page": true,
+   "svgSha1": "a2e80c9a77c4e794356b5beb6d64d2fffcc7e6d6",
+   "render": {
+    "512": "a476048294ccbe5279262334d5baa82c1d96b99a",
+    "3x": "758bf7bef6b5c0929ba64bf9d99d68ab37c5d233"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9524739583333334,
+     0.0234375,
+     0.4602864583333333,
+     0.2734375
+    ],
+    "masks": {
+     "a": "0000000000000000000000000000000000007ffffeffffff7ffffe7ffffe7ffffe3ffffc3ffffc1ffff80ffff007ffe001ff80007e00000000000000000000000000000000000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffff7ffffe7ffffe7ffffe7ffffe7ffffe3ffffc3ffffc1ffff81ffff80ffff00ffff007ffe007ffe003ffc001ff80007e00"
+    },
+    "ink": {
+     "l": 0.023,
+     "t": 0.273,
+     "w": 0.952,
+     "h": 0.46,
+     "foot": 0.499
     }
    },
    "review": {},

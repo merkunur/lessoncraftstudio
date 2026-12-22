@@ -304,7 +304,7 @@ function clockCheckPage({ difficulty, locale }, ctx, mode) {
 
 function makeClockType(cfg) {
   const { id, slug, mode, stepM, gradeBand, i18n } = cfg;
-  return {
+  return withFrTimes({
     id,
     slug,
     gradeBand: gradeBand || 'G1',
@@ -780,7 +780,7 @@ function makeClockType(cfg) {
             const chip = card.querySelector('[data-lcs-target]');
             const want = `${svg.dataset.lcsH}:${String(svg.dataset.lcsM).padStart(2, '0')}`;
             if (!chip || chip.dataset.lcsTarget !== want) fails.push(`card ${i + 1}: chip != clock target ${want}`);
-            if (chip && chip.textContent.trim() !== (chip.dataset.lcsShown || chip.dataset.lcsTarget)) fails.push(`card ${i + 1}: chip text != target`);
+            if (chip && chip.textContent.trim().replace(/^(\d+)\u00a0h(?:\u00a0(\d\d))?$/, (z, a, b) => a + ':' + (b || '00')) !== (chip.dataset.lcsShown || chip.dataset.lcsTarget)) fails.push(`card ${i + 1}: chip text != target`);
             if (chip && chip.dataset.lcsShown) { const [sh, sm] = chip.dataset.lcsShown.split(':').map(Number), [th, tm] = chip.dataset.lcsTarget.split(':').map(Number); if (sh % 12 !== th % 12 || sm !== tm || sh < 13) fails.push(`card ${i + 1}: the 24-hour time is not the face's time`); }
           } else if (mode === 'read-circle') {
             const svg = card.querySelector('[data-lcs-prim="clock"]');
@@ -856,7 +856,7 @@ function makeClockType(cfg) {
       };
       return page.evaluate(`(${inPage.toString()})(${JSON.stringify(m)}, (${convKit.toString()})())`);
     },
-  };
+  });
 }
 
 /* ------------------------------------------------------------------ screens: interactive declarations + oracles ------------------------------------------------------------------ */
@@ -870,8 +870,26 @@ function pickOption(it, want) {
   if (hits.length !== 1) throw new Error(`telling-time oracle: ${hits.length} options read "${want}"`);
   return hits[0];
 }
+/** (fr-defects, 2026-12-22) a French school page writes « 8 h » and « 8 h 30 », never 8:00: every time printed as text (never a
+ *  digital-clock drawing: these pages have none) is written so; the marks a gate or the screen reads keep h:mm. */
+const FR_TIME = /(?<![\d:])(\d{1,2}):(\d{2})(?![\d:])/g;
+const frTime = (s) => String(s).replace(FR_TIME, (m, h, x) => `${+h}\u00a0h${x === '00' ? '' : '\u00a0' + x}`);
+const frTimes = (html) => String(html).replace(/>([^<>]+)</g, (m, t) => '>' + frTime(t) + '<').replace(/ data-lcs-label="([^"]*)"/g, (m, t) => ` data-lcs-label="${frTime(t)}"`);
+const plainTime = (s) => String(s).replace(/^(\d{1,2})[ \u00a0]h(?:[ \u00a0](\d{2}))?$/, (m, h, x) => `${h}:${x || '00'}`);
+/** the spec with its French pages (and unit-check pages) printing their times the French way */
+function withFrTimes(spec) {
+  for (const k of ['build', 'checkPage']) {
+    if (typeof spec[k] !== 'function') continue;
+    const own = spec[k];
+    spec[k] = function (args, ctx) {
+      const r = own.call(this, args, ctx);
+      return r && r.bodyHtml && String((args && args.locale) || '').slice(0, 2) === 'fr' ? { ...r, bodyHtml: frTimes(r.bodyHtml) } : r;
+    };
+  }
+  return spec;
+}
 const ORACLE = {
-  choose(items) { return items.map((it) => pickOption(it, (it.meta || {})['data-lcs-tq'])); },
+  choose(items) { return items.map((it) => pickOption({ ...it, options: it.options.map((o) => plainTime(typeof o === 'object' ? o.label : o)) }, (it.meta || {})['data-lcs-tq'])); },
   convert(items, locale) {
     const loc = String(locale || 'en').slice(0, 2);
     return items.map((it) => {
@@ -933,4 +951,4 @@ function interactiveFor(mode) {
   throw new Error('clock-tasks: no interactive declaration for mode ' + mode);
 }
 
-module.exports = { makeClockType, levelsFor, rankOf, numValue, convKit, FACE_LEVELS, foilsFor, interactiveFor, ORACLE, swapOf, hourAdd };
+module.exports = { makeClockType, levelsFor, rankOf, numValue, convKit, FACE_LEVELS, foilsFor, interactiveFor, ORACLE, swapOf, hourAdd, frTime, withFrTimes };

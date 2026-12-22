@@ -523,7 +523,8 @@
       {
         "theme": "vehicles",
         "noun": "jet",
-        "word": "jet"
+        "word": "jet",
+        "retired": "l’image (vehicles/jet) est un avion : un enfant dit « avion », et « jet » se lit aussi comme le jet d’eau (fr-defects 2026-12-22)"
       },
       {
         "theme": "At the Supermarket",

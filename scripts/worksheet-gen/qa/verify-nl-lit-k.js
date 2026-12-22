@@ -229,7 +229,7 @@ const pattern = (p) => p.rows.map((r) => r.opts.map((o) => o.order || (o.right ?
         let r; try { r = await renderInstance({ type: t, theme: null, difficulty: lv, locale: 'nl', unit: null, strings: { title: s.title, instruction: s.instruction, source: 'locale' }, variant: 1, page, outDir: OUT, baseName: 'x' }); } catch (e) { ok(false, nm + ' render: ' + e.message); continue; }
         ren++; const f = [].concat(r.qa.lints || [], r.qa.verify || []); ok(!f.length, nm + ' render: ' + f.slice(0, 3).join(' | '));
         const bad = []; for (let v = 2; v <= SWEEP; v++) { const b = build(t, lv, v); await put(b.bodyHtml, b.extraPages[0].bodyHtml); swept++; for (const x of await t.verify(page)) bad.push('copy ' + v + ': ' + x); } ok(!bad.length, nm + ' layout: ' + bad.slice(0, 3).join(' | '));
-        if (id === 'K-928' && lv === 2 && !args.includes('--no-poison')) {
+        if (id === 'K-928' && lv === 1 && !args.includes('--no-poison')) {
           const b = build(t, lv, 1), P = async (n, fn, re) => { await put(b.bodyHtml, b.extraPages[0].bodyHtml); await page.evaluate(fn); const g = await t.verify(page); judge('render: ' + n, g.some((x) => re.test(x))); };
           await put(b.bodyHtml, b.extraPages[0].bodyHtml); ok(!(await t.verify(page)).length, 'CONTROL render is not clean');
           await P('a picture of 30 px', () => { const i = document.querySelector('[data-vk-opt] img'); i.style.width = i.style.height = '30px'; }, /a picture 30 px/);

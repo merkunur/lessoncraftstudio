@@ -3320,6 +3320,30 @@
     "pen"
    ]
   },
+  "carte-d-identite-animal-g3974-3": {
+   "pictures": [],
+   "words": [
+    "chat",
+    "forêts",
+    "nourriture",
+    "oreilles"
+   ]
+  },
+  "carte-d-identite-animal-g3974-4": {
+   "pictures": [],
+   "words": [
+    "branches",
+    "cheminée",
+    "cigogne",
+    "cigognes",
+    "grenouilles",
+    "nid",
+    "nourriture",
+    "oiseau",
+    "poissons",
+    "œufs"
+   ]
+  },
   "cijfers-schrijven-dinosaurussen-k467-5": {
    "pictures": [
     "dimetrodon",
@@ -4235,6 +4259,18 @@
     "piscine"
    ]
   },
+  "conjugaison-au-present-g2337-3": {
+   "pictures": [
+    "dancing",
+    "hiking",
+    "singer"
+   ],
+   "words": [
+    "ballon",
+    "jardin",
+    "pomme"
+   ]
+  },
   "conjugaison-au-present-g2337-4": {
    "pictures": [
     "dancing",
@@ -4270,23 +4306,102 @@
     "jardin"
    ]
   },
-  "conjugaison-au-present-g3261-4": {
+  "conjugaison-au-present-g3054-3-allervenir": {
+   "pictures": [],
+   "words": []
+  },
+  "conjugaison-au-present-g3054-3-fairedire": {
    "pictures": [],
    "words": [
-    "bateau",
-    "jardin",
-    "lac",
-    "téléphone",
-    "vélo"
+    "boulanger",
+    "gâteau",
+    "pain"
    ]
   },
-  "conjugaison-au-present-g3261-5": {
+  "conjugaison-au-present-g3054-3-imparfait": {
+   "pictures": [],
+   "words": [
+    "bus",
+    "châteaux de sable"
+   ]
+  },
+  "conjugaison-au-present-g3054-3-pouvoirvouloir": {
+   "pictures": [],
+   "words": [
+    "jardin",
+    "pain"
+   ]
+  },
+  "conjugaison-au-present-g3054-3-voirprendre": {
+   "pictures": [],
+   "words": [
+    "arc en ciel",
+    "chat",
+    "pomme"
+   ]
+  },
+  "conjugaison-au-present-g3060-3": {
+   "pictures": [],
+   "words": [
+    "crêpe",
+    "crêpes",
+    "cuisine",
+    "sac",
+    "terre",
+    "œufs"
+   ]
+  },
+  "conjugaison-au-present-g3060-4": {
+   "pictures": [],
+   "words": [
+    "chien",
+    "couvercle",
+    "sac"
+   ]
+  },
+  "conjugaison-au-present-g3261": {
    "pictures": [],
    "words": [
     "bateau",
     "crêpes",
+    "téléphone"
+   ]
+  },
+  "conjugaison-au-present-g3261-2": {
+   "pictures": [],
+   "words": [
     "jardin",
-    "scène"
+    "lac",
+    "scène",
+    "vélo"
+   ]
+  },
+  "conjugaison-au-present-g3452-4": {
+   "pictures": [],
+   "words": [
+    "cheval",
+    "chevaux",
+    "écharpe",
+    "écharpes"
+   ]
+  },
+  "conjugaison-au-present-g3452-5": {
+   "pictures": [],
+   "words": [
+    "pantalon",
+    "pantalons"
+   ]
+  },
+  "conjugaison-au-present-g3656-4": {
+   "pictures": [],
+   "words": [
+    "chat",
+    "gâteau",
+    "jardin",
+    "piscine",
+    "renard",
+    "règle",
+    "trottinette"
    ]
   },
   "conjugaison-au-present-k118": {
@@ -4481,6 +4596,34 @@
     "renard",
     "singe",
     "tortue"
+   ]
+  },
+  "conscience-phonologique-g3051-3": {
+   "pictures": [],
+   "words": [
+    "hamsters",
+    "hôtel",
+    "poire",
+    "pomme"
+   ]
+  },
+  "conscience-phonologique-g3051-4": {
+   "pictures": [],
+   "words": [
+    "hamsters",
+    "hiboux",
+    "oreilles",
+    "ours",
+    "âne"
+   ]
+  },
+  "conscience-phonologique-g3051-5": {
+   "pictures": [],
+   "words": [
+    "hamsters",
+    "hérissons",
+    "hôtel",
+    "âne"
    ]
   },
   "conscience-phonologique-k226": {
@@ -5100,18 +5243,6 @@
     "ladder"
    ]
   },
-  "de-fyra-arstiderna-k322": {
-   "pictures": [
-    "bud",
-    "pumpkin",
-    "seashell",
-    "skating",
-    "sled"
-   ],
-   "words": [
-    "höst"
-   ]
-  },
   "de-fyra-arstiderna-k338": {
    "pictures": [
     "acorn",
@@ -5246,6 +5377,32 @@
    "words": [
     "castor",
     "mains"
+   ]
+  },
+  "decouper-les-mots-en-syllabes-g2873-3": {
+   "pictures": [],
+   "words": [
+    "automne",
+    "bibliothèque",
+    "champignon",
+    "forêt",
+    "hippopotame",
+    "livres",
+    "radiateur",
+    "réfrigérateur",
+    "ver",
+    "vétérinaire"
+   ]
+  },
+  "decouper-les-mots-en-syllabes-g2873-4": {
+   "pictures": [],
+   "words": [
+    "aspirateur",
+    "bibliothèque",
+    "hélicoptère",
+    "réfrigérateur",
+    "tapis",
+    "vétérinaire"
    ]
   },
   "decouper-les-mots-en-syllabes-k111": {
@@ -5450,6 +5607,30 @@
    ],
    "words": []
   },
+  "dela-upp-ord-i-stavelser-faglar-2-g1327-5": {
+   "pictures": [
+    "heron",
+    "peacock",
+    "penguin",
+    "robin",
+    "seagull",
+    "woodpecker"
+   ],
+   "words": [
+    "fisk"
+   ]
+  },
+  "dela-upp-ord-i-stavelser-former-g1329-5": {
+   "pictures": [
+    "circle",
+    "heart",
+    "hexagon",
+    "rectangle",
+    "star",
+    "trapezoid"
+   ],
+   "words": []
+  },
   "dela-upp-ord-i-stavelser-frukost-g1326-3": {
    "pictures": [
     "apple",
@@ -5488,6 +5669,28 @@
    ],
    "words": [
     "tand"
+   ]
+  },
+  "dela-upp-ord-i-stavelser-i-snabbkopet-g1328": {
+   "pictures": [
+    "garlic",
+    "muffin",
+    "peach",
+    "pepper",
+    "pizza",
+    "potato",
+    "pumpkin",
+    "toothbrush"
+   ],
+   "words": [
+    "muffins",
+    "paprika",
+    "persika",
+    "pizza",
+    "potatis",
+    "pumpa",
+    "tandborste",
+    "vitlök"
    ]
   },
   "dela-upp-ord-i-stavelser-k904": {
@@ -5642,6 +5845,19 @@
     "underpants"
    ],
    "words": []
+  },
+  "dela-upp-ord-i-stavelser-koksredskap-g1327-4": {
+   "pictures": [
+    "apron",
+    "peeler",
+    "plate",
+    "pot",
+    "refrigerator"
+   ],
+   "words": [
+    "skåp",
+    "tall"
+   ]
   },
   "dela-upp-ord-i-stavelser-leksaker-g1326-4": {
    "pictures": [
@@ -8256,6 +8472,46 @@
     "table"
    ]
   },
+  "ecriture-cursive-g2385-3": {
+   "pictures": [],
+   "words": [
+    "crayon",
+    "mouton",
+    "piano"
+   ]
+  },
+  "ecriture-cursive-g2385-4": {
+   "pictures": [],
+   "words": [
+    "citron",
+    "koala"
+   ]
+  },
+  "ecriture-cursive-g2386-4": {
+   "pictures": [
+    "cake",
+    "doll",
+    "fish",
+    "sheep"
+   ],
+   "words": [
+    "mouton",
+    "poisson"
+   ]
+  },
+  "ecriture-cursive-g2386-5": {
+   "pictures": [
+    "cake",
+    "chair",
+    "lemon",
+    "robot"
+   ],
+   "words": [
+    "chaise",
+    "citron",
+    "robot"
+   ]
+  },
   "ecriture-cursive-g2387": {
    "pictures": [
     "cake",
@@ -8269,6 +8525,60 @@
     "chat",
     "citron",
     "lion"
+   ]
+  },
+  "ecriture-cursive-g2387-3": {
+   "pictures": [
+    "chair",
+    "fish",
+    "mouse",
+    "owl"
+   ],
+   "words": [
+    "chaise",
+    "cochon",
+    "hibou",
+    "poisson",
+    "soleil",
+    "souris"
+   ]
+  },
+  "ecriture-cursive-g2387-4": {
+   "pictures": [
+    "apple",
+    "cat",
+    "cup",
+    "doll",
+    "owl",
+    "pear"
+   ],
+   "words": [
+    "chat",
+    "hibou",
+    "poire",
+    "tasse"
+   ]
+  },
+  "ecriture-cursive-g3401-3": {
+   "pictures": [],
+   "words": [
+    "bonnet",
+    "jardin"
+   ]
+  },
+  "ecriture-cursive-g3401-4": {
+   "pictures": [],
+   "words": [
+    "gâteau",
+    "pomme"
+   ]
+  },
+  "ecriture-cursive-g3401-5": {
+   "pictures": [],
+   "words": [
+    "gâteau",
+    "jardin",
+    "poisson"
    ]
   },
   "ecriture-des-chiffres-accessoires-k467-2": {
@@ -9700,6 +10010,17 @@
     "lada",
     "moln",
     "sol"
+   ]
+  },
+  "finn-fem-fel-g1414-10": {
+   "pictures": [],
+   "words": [
+    "bläckfisk",
+    "delfin",
+    "fisk",
+    "krabba",
+    "manet",
+    "sjöhäst"
    ]
   },
   "finn-fem-fel-g1414-9": {
@@ -19920,6 +20241,18 @@
     "kon"
    ]
   },
+  "las-och-gor-djurparksdjur-g1339-4": {
+   "pictures": [
+    "elephant",
+    "giraffe",
+    "hippopotamus",
+    "kangaroo",
+    "rhinoceros"
+   ],
+   "words": [
+    "giraffer"
+   ]
+  },
   "las-och-gor-djurparksdjur-g1342-2": {
    "pictures": [],
    "words": [
@@ -20193,6 +20526,24 @@
     "pizzor"
    ]
   },
+  "lasforstaelse-g1581": {
+   "pictures": [
+    "lion"
+   ],
+   "words": [
+    "lejon",
+    "mus",
+    "nät"
+   ]
+  },
+  "lasforstaelse-g1786": {
+   "pictures": [
+    "dog"
+   ],
+   "words": [
+    "hund"
+   ]
+  },
   "lasforstaelse-g2254": {
    "pictures": [],
    "words": [
@@ -20319,6 +20670,35 @@
     "sniglar"
    ]
   },
+  "lasforstaelse-g2768": {
+   "pictures": [],
+   "words": [
+    "båt",
+    "hoppa",
+    "mus",
+    "pöl"
+   ]
+  },
+  "lasforstaelse-g2768-2": {
+   "pictures": [],
+   "words": [
+    "bro",
+    "mus",
+    "sjö",
+    "sko",
+    "skog"
+   ]
+  },
+  "lasforstaelse-g2768-3": {
+   "pictures": [
+    "moon"
+   ],
+   "words": [
+    "häst",
+    "mus",
+    "tår"
+   ]
+  },
   "lasforstaelse-g3241": {
    "pictures": [],
    "words": [
@@ -20348,6 +20728,27 @@
     "glassar"
    ]
   },
+  "lasforstaelse-g3672": {
+   "pictures": [
+    "beaver"
+   ],
+   "words": [
+    "grenar",
+    "tänder"
+   ]
+  },
+  "lasforstaelse-g3672-2": {
+   "pictures": [
+    "lighthouse"
+   ],
+   "words": [
+    "båtar",
+    "fiskar",
+    "fyr",
+    "museer",
+    "sova"
+   ]
+  },
   "lasforstaelse-g3737": {
    "pictures": [],
    "words": []
@@ -20357,6 +20758,10 @@
    "words": [
     "hund"
    ]
+  },
+  "lasforstaelse-g3737-3": {
+   "pictures": [],
+   "words": []
   },
   "lasforstaelse-g3738-2": {
    "pictures": [],
@@ -20370,6 +20775,10 @@
     "fisk",
     "smör"
    ]
+  },
+  "lasforstaelse-g3738-4": {
+   "pictures": [],
+   "words": []
   },
   "lasforstaelse-g3740": {
    "pictures": [],
@@ -20415,14 +20824,6 @@
    ],
    "words": [
     "händer"
-   ]
-  },
-  "lasforstaelse-g3760": {
-   "pictures": [
-    "hedgehog"
-   ],
-   "words": [
-    "gräs"
    ]
   },
   "lasforstaelse-g3761": {
@@ -21083,6 +21484,15 @@
     "salade"
    ]
   },
+  "lecture-comprehension-g2254-3": {
+   "pictures": [],
+   "words": [
+    "pomme",
+    "pommes",
+    "tarte",
+    "tarte aux pommes"
+   ]
+  },
   "lecture-comprehension-g2714-4": {
    "pictures": [],
    "words": [
@@ -21174,6 +21584,37 @@
     "écharpe"
    ]
   },
+  "lecture-comprehension-g3053-3": {
+   "pictures": [],
+   "words": [
+    "assiette",
+    "baguette",
+    "montagne",
+    "montre",
+    "renard"
+   ]
+  },
+  "lecture-comprehension-g3053-4": {
+   "pictures": [],
+   "words": [
+    "bras",
+    "montre",
+    "parapluie",
+    "porte",
+    "renard"
+   ]
+  },
+  "lecture-comprehension-g3053-5": {
+   "pictures": [],
+   "words": [
+    "chanteur",
+    "hibou",
+    "lune",
+    "montre",
+    "oiseau",
+    "renard"
+   ]
+  },
   "lecture-comprehension-g3465-3": {
    "pictures": [],
    "words": [
@@ -21200,6 +21641,153 @@
     "nid",
     "terre",
     "écureuil"
+   ]
+  },
+  "lecture-comprehension-g3672-4": {
+   "pictures": [],
+   "words": [
+    "artistes",
+    "télévision"
+   ]
+  },
+  "lecture-comprehension-g3672-5": {
+   "pictures": [],
+   "words": [
+    "fleur",
+    "récolte",
+    "sel",
+    "soleil"
+   ]
+  },
+  "lecture-comprehension-g3673-3": {
+   "pictures": [],
+   "words": [
+    "feuilles",
+    "hérisson",
+    "hérissons",
+    "jardin",
+    "lait",
+    "lune",
+    "montre",
+    "musée",
+    "porte",
+    "yeux"
+   ]
+  },
+  "lecture-comprehension-g3738-4": {
+   "pictures": [],
+   "words": [
+    "branche",
+    "cabane",
+    "cabanes",
+    "casque",
+    "corde",
+    "doigt",
+    "fenêtre",
+    "fleurs",
+    "grand père",
+    "gâteau",
+    "jardin",
+    "montre",
+    "pied",
+    "terre",
+    "échelle"
+   ]
+  },
+  "lecture-comprehension-g3738-5": {
+   "pictures": [],
+   "words": [
+    "banc",
+    "couverture",
+    "doigt",
+    "doigts",
+    "genoux",
+    "grand mère",
+    "lunettes",
+    "main",
+    "montre",
+    "natation",
+    "piscine"
+   ]
+  },
+  "lecture-comprehension-g3973-3": {
+   "pictures": [],
+   "words": [
+    "chaise",
+    "chapeau",
+    "cheval",
+    "couvercle",
+    "couverture",
+    "crayon",
+    "fenêtre",
+    "grand mère",
+    "porte",
+    "serrure",
+    "tête"
+   ]
+  },
+  "lecture-comprehension-g3973-4": {
+   "pictures": [],
+   "words": [
+    "bouche",
+    "casques",
+    "crayon",
+    "gouttes",
+    "lampe",
+    "main",
+    "menton",
+    "terre",
+    "tête",
+    "éclair",
+    "église"
+   ]
+  },
+  "lecture-comprehension-g3973-5": {
+   "pictures": [],
+   "words": [
+    "baguettes",
+    "boulanger",
+    "crayon",
+    "fenêtre",
+    "fenêtres",
+    "four",
+    "mains",
+    "pain",
+    "porte",
+    "voiture",
+    "œil"
+   ]
+  },
+  "lecture-comprehension-g3978-3": {
+   "pictures": [],
+   "words": [
+    "fontaine",
+    "jean",
+    "tortue",
+    "élans"
+   ]
+  },
+  "lecture-comprehension-g3978-4": {
+   "pictures": [],
+   "words": [
+    "chant",
+    "corbeau",
+    "fontaine",
+    "fromage",
+    "jean",
+    "renard"
+   ]
+  },
+  "lecture-comprehension-g3978-5": {
+   "pictures": [],
+   "words": [
+    "dents",
+    "filet",
+    "fontaine",
+    "forêts",
+    "jean",
+    "lion",
+    "terre"
    ]
   },
   "lecture-comprehension-k742-2": {
@@ -21545,6 +22133,51 @@
     "poussin",
     "vélo",
     "œuf"
+   ]
+  },
+  "les-emotions-g3679-3": {
+   "pictures": [],
+   "words": [
+    "auteur",
+    "automne",
+    "boîte aux lettres",
+    "calendrier",
+    "cerisier",
+    "enveloppe",
+    "escalier",
+    "feuille",
+    "jardin",
+    "mains",
+    "montre",
+    "érable"
+   ]
+  },
+  "les-emotions-g3679-4": {
+   "pictures": [],
+   "words": [
+    "auteur",
+    "branches",
+    "bras",
+    "doigts",
+    "feuilles",
+    "montre",
+    "papier",
+    "scène",
+    "table",
+    "tête"
+   ]
+  },
+  "les-emotions-g3679-5": {
+   "pictures": [],
+   "words": [
+    "auteur",
+    "berceau",
+    "dent",
+    "doigt",
+    "montre",
+    "pieds",
+    "porte",
+    "yeux"
    ]
   },
   "les-emotions-k113": {
@@ -22001,6 +22634,25 @@
   "lire-l-heure-g3355-4": {
    "pictures": [],
    "words": []
+  },
+  "lire-une-carte-g3975-3": {
+   "pictures": [],
+   "words": [
+    "gouttes",
+    "ponts",
+    "terre"
+   ]
+  },
+  "lire-une-carte-g3975-4": {
+   "pictures": [],
+   "words": [
+    "bancs",
+    "père",
+    "sable",
+    "sel",
+    "tente",
+    "vélo"
+   ]
   },
   "lis-et-colorie-animaux-nb-2-g1242-53": {
    "pictures": [
@@ -22811,12 +23463,36 @@
    ],
    "words": []
   },
+  "logigrammes-animaux-de-compagnie-g3378-4": {
+   "pictures": [
+    "cat",
+    "dog",
+    "frog",
+    "hamster",
+    "mouse",
+    "parrot",
+    "rabbit",
+    "turtle"
+   ],
+   "words": []
+  },
   "logigrammes-animaux-de-la-ferme-g2319-7": {
    "pictures": [
     "bee",
     "pig",
     "rooster",
     "turkey"
+   ],
+   "words": []
+  },
+  "logigrammes-animaux-du-zoo-g3379-5": {
+   "pictures": [
+    "apple",
+    "camel",
+    "elephant",
+    "kiwi",
+    "koala",
+    "strawberry"
    ],
    "words": []
   },
@@ -22831,6 +23507,28 @@
    ],
    "words": []
   },
+  "logigrammes-fruits-g2345-3": {
+   "pictures": [
+    "banana",
+    "cherry",
+    "kiwi",
+    "lemon",
+    "pineapple",
+    "watermelon"
+   ],
+   "words": []
+  },
+  "logigrammes-fruits-g3379-4": {
+   "pictures": [
+    "banana",
+    "lemon",
+    "mouse",
+    "parrot",
+    "pear",
+    "rabbit"
+   ],
+   "words": []
+  },
   "logigrammes-jouets-g2344-2": {
    "pictures": [
     "dice",
@@ -22839,6 +23537,16 @@
     "kite",
     "robot",
     "rocket"
+   ],
+   "words": []
+  },
+  "logigrammes-jouets-g2345-2": {
+   "pictures": [
+    "dice",
+    "dinosaur",
+    "doll",
+    "kite",
+    "train"
    ],
    "words": []
   },
@@ -22917,6 +23625,17 @@
    ],
    "words": []
   },
+  "logikpussel-bondgardsdjur-g2345-2": {
+   "pictures": [
+    "bee",
+    "chicken",
+    "cow",
+    "pig",
+    "rabbit",
+    "rooster"
+   ],
+   "words": []
+  },
   "logikpussel-bondgardsdjur-g3378-3": {
    "pictures": [
     "bee",
@@ -22925,6 +23644,39 @@
     "pig",
     "rabbit",
     "turkey"
+   ],
+   "words": []
+  },
+  "logikpussel-bondgardsdjur-g3379-2": {
+   "pictures": [
+    "horse",
+    "lemon",
+    "pig",
+    "pineapple",
+    "rooster",
+    "watermelon"
+   ],
+   "words": []
+  },
+  "logikpussel-djurparksdjur-g2344-2": {
+   "pictures": [
+    "camel",
+    "koala",
+    "lion",
+    "rhinoceros",
+    "tiger",
+    "zebra"
+   ],
+   "words": []
+  },
+  "logikpussel-djurparksdjur-g2345": {
+   "pictures": [
+    "bear",
+    "elephant",
+    "lion",
+    "monkey",
+    "tiger",
+    "zebra"
    ],
    "words": []
   },
@@ -22956,6 +23708,17 @@
     "banana",
     "kiwi",
     "lemon",
+    "pear",
+    "pineapple",
+    "watermelon"
+   ],
+   "words": []
+  },
+  "logikpussel-frukter-g2344": {
+   "pictures": [
+    "apple",
+    "banana",
+    "kiwi",
     "pear",
     "pineapple",
     "watermelon"
@@ -22994,6 +23757,17 @@
     "frog",
     "mouse",
     "parrot",
+    "rabbit",
+    "turtle"
+   ],
+   "words": []
+  },
+  "logikpussel-husdjur-g3379": {
+   "pictures": [
+    "banana",
+    "fish",
+    "kiwi",
+    "lemon",
     "rabbit",
     "turtle"
    ],
@@ -23231,6 +24005,14 @@
     "montre"
    ]
   },
+  "logique-visuelle-animaux-g3348": {
+   "pictures": [
+    "camel",
+    "koala",
+    "seagull"
+   ],
+   "words": []
+  },
   "logique-visuelle-animaux-g3353": {
    "pictures": [
     "camel",
@@ -23239,6 +24021,15 @@
    "words": [
     "antilopes"
    ]
+  },
+  "logique-visuelle-couleurs-g3351-2": {
+   "pictures": [
+    "black",
+    "scarlet",
+    "turquoise",
+    "white"
+   ],
+   "words": []
   },
   "logique-visuelle-ferme-nb-k068-3": {
    "pictures": [
@@ -23250,6 +24041,15 @@
    "words": [
     "montre"
    ]
+  },
+  "logique-visuelle-formes-g3351": {
+   "pictures": [
+    "circle",
+    "cone",
+    "parallelogram",
+    "sphere"
+   ],
+   "words": []
   },
   "logique-visuelle-formes-g3353": {
    "pictures": [
@@ -23272,6 +24072,16 @@
     "montre"
    ]
   },
+  "logique-visuelle-fruits-g3348": {
+   "pictures": [
+    "blackberry",
+    "lemon",
+    "peach",
+    "pear",
+    "raspberry"
+   ],
+   "words": []
+  },
   "logique-visuelle-g3350": {
    "pictures": [],
    "words": []
@@ -23282,6 +24092,15 @@
     "cards",
     "chess",
     "scooter"
+   ],
+   "words": []
+  },
+  "logique-visuelle-jouets-g3351": {
+   "pictures": [
+    "crayons",
+    "dice",
+    "helicopter",
+    "shovel"
    ],
    "words": []
   },
@@ -23350,6 +24169,17 @@
     "construction-crane",
     "excavator",
     "submarine"
+   ],
+   "words": []
+  },
+  "logique-visuelle-vie-marine-nb-g3348-2": {
+   "pictures": [
+    "orca",
+    "penguin",
+    "seahorse",
+    "squid",
+    "stingray",
+    "whale"
    ],
    "words": []
   },
@@ -23941,6 +24771,23 @@
     "tor"
    ]
   },
+  "majuscules-et-ponctuation-fruits-g2274-3": {
+   "pictures": [
+    "apple",
+    "avocado",
+    "banana",
+    "lemon",
+    "strawberry"
+   ],
+   "words": [
+    "avocats",
+    "bananes",
+    "citrons",
+    "fraises",
+    "pommes",
+    "table"
+   ]
+  },
   "majuscules-et-ponctuation-g1055": {
    "pictures": [],
    "words": [
@@ -24015,6 +24862,46 @@
     "gomme",
     "porte",
     "vélo"
+   ]
+  },
+  "majuscules-et-ponctuation-g3451-3": {
+   "pictures": [],
+   "words": [
+    "gâteau",
+    "manteau",
+    "porte"
+   ]
+  },
+  "majuscules-et-ponctuation-g3451-4": {
+   "pictures": [],
+   "words": [
+    "gâteau",
+    "porte"
+   ]
+  },
+  "majuscules-et-ponctuation-g3663-3": {
+   "pictures": [],
+   "words": [
+    "bus",
+    "gâteau",
+    "melons",
+    "écharpe"
+   ]
+  },
+  "majuscules-et-ponctuation-g3663-4": {
+   "pictures": [],
+   "words": [
+    "gâteau",
+    "musée",
+    "peinture"
+   ]
+  },
+  "majuscules-et-ponctuation-g3663-5": {
+   "pictures": [],
+   "words": [
+    "bus",
+    "melons",
+    "écharpe"
    ]
   },
   "mala-efter-siffror-k265": {
@@ -26241,6 +27128,13 @@
    ],
    "words": []
   },
+  "mots-interrogatifs-g2892-3": {
+   "pictures": [],
+   "words": [
+    "chien",
+    "renard"
+   ]
+  },
   "mots-interrogatifs-k937": {
    "pictures": [
     "airplane",
@@ -27005,6 +27899,33 @@
    "pictures": [],
    "words": []
   },
+  "nature-des-mots-animaux-g2275-4": {
+   "pictures": [
+    "fox",
+    "iguana",
+    "rabbit",
+    "woodpecker"
+   ],
+   "words": [
+    "iguane",
+    "lapin",
+    "renard"
+   ]
+  },
+  "nature-des-mots-creatures-de-la-foret-g2275-3": {
+   "pictures": [
+    "bee",
+    "deer",
+    "dragonfly",
+    "eagle"
+   ],
+   "words": [
+    "abeille",
+    "aigle",
+    "cerf",
+    "libellule"
+   ]
+  },
   "nature-des-mots-g2983-3": {
    "pictures": [],
    "words": [
@@ -27044,6 +27965,25 @@
     "écharpe"
    ]
   },
+  "nature-des-mots-g3056-3": {
+   "pictures": [],
+   "words": [
+    "pompier"
+   ]
+  },
+  "nature-des-mots-g3743-3": {
+   "pictures": [],
+   "words": [
+    "ciel",
+    "saturne"
+   ]
+  },
+  "nature-des-mots-g3743-4": {
+   "pictures": [],
+   "words": [
+    "souris"
+   ]
+  },
   "nature-des-mots-jouets-g1293": {
    "pictures": [],
    "words": [
@@ -27051,6 +27991,29 @@
     "camion",
     "skateboard",
     "voiture"
+   ]
+  },
+  "nature-des-mots-metiers-g2285-2": {
+   "pictures": [
+    "barber",
+    "carpenter",
+    "cook"
+   ],
+   "words": [
+    "barbier",
+    "charpentier",
+    "cuisinier"
+   ]
+  },
+  "nature-des-mots-petit-dejeuner-g2285-3": {
+   "pictures": [
+    "apple",
+    "cereal"
+   ],
+   "words": [
+    "biscuit",
+    "céréales",
+    "pomme"
    ]
   },
   "nombre-du-jour-g1255": {
@@ -27892,6 +28855,38 @@
     "öra"
    ]
   },
+  "ordklasser-g2717-5": {
+   "pictures": [
+    "bus",
+    "cup",
+    "egg",
+    "eye",
+    "fish",
+    "glass",
+    "jacket",
+    "lion",
+    "pear",
+    "pencil",
+    "tent",
+    "tomato"
+   ],
+   "words": [
+    "buss",
+    "fisk",
+    "glas",
+    "hund",
+    "jacka",
+    "katt",
+    "kopp",
+    "lejon",
+    "penna",
+    "päron",
+    "tomat",
+    "tält",
+    "ägg",
+    "öga"
+   ]
+  },
   "ordklasser-g3743": {
    "pictures": [],
    "words": [
@@ -28456,6 +29451,40 @@
     "père",
     "serpent",
     "singe",
+    "table",
+    "tigre",
+    "tomate",
+    "tête"
+   ]
+  },
+  "ordre-alphabetique-g3772-4": {
+   "pictures": [],
+   "words": [
+    "bus",
+    "doigt",
+    "fusée",
+    "lapin",
+    "lion",
+    "loup",
+    "pain",
+    "plume",
+    "pomme",
+    "prune",
+    "père"
+   ]
+  },
+  "ordre-alphabetique-g3772-5": {
+   "pictures": [],
+   "words": [
+    "bus",
+    "cerise",
+    "citron",
+    "doigt",
+    "sel",
+    "serpent",
+    "singe",
+    "soupe",
+    "souris",
     "table",
     "tigre",
     "tomate",
@@ -29526,6 +30555,21 @@
     "rochers"
    ]
   },
+  "phrases-a-trous-g2349-4": {
+   "pictures": [
+    "car",
+    "dog",
+    "fox",
+    "lemon",
+    "penguin",
+    "robot",
+    "submarine",
+    "whale"
+   ],
+   "words": [
+    "jet"
+   ]
+  },
   "phrases-a-trous-g2350": {
    "pictures": [
     "airplane",
@@ -29607,6 +30651,14 @@
     "éléphant"
    ]
   },
+  "phrases-a-trous-g3977-3": {
+   "pictures": [],
+   "words": [
+    "ballon",
+    "montre",
+    "sifflet"
+   ]
+  },
   "phrases-melangees-fruits-g1282": {
    "pictures": [
     "nectarine",
@@ -29675,6 +30727,33 @@
     "télévision"
    ]
   },
+  "phrases-melangees-g3052-3": {
+   "pictures": [],
+   "words": [
+    "chien",
+    "gâteau",
+    "porte"
+   ]
+  },
+  "phrases-melangees-g3052-4": {
+   "pictures": [],
+   "words": [
+    "bus",
+    "dents",
+    "plage",
+    "robes"
+   ]
+  },
+  "phrases-melangees-g3052-5": {
+   "pictures": [],
+   "words": [
+    "bus",
+    "dents",
+    "four",
+    "gâteau",
+    "porte"
+   ]
+  },
   "phrases-melangees-g3661": {
    "pictures": [],
    "words": [
@@ -29686,22 +30765,22 @@
     "rivière"
    ]
   },
+  "phrases-melangees-g3661-2": {
+   "pictures": [],
+   "words": [
+    "branche",
+    "chien",
+    "oiseaux",
+    "piano",
+    "porte"
+   ]
+  },
   "phrases-melangees-g3661-3": {
    "pictures": [],
    "words": [
     "bus",
     "ciel",
     "facteur"
-   ]
-  },
-  "phrases-melangees-g3661-4": {
-   "pictures": [],
-   "words": [
-    "fraises",
-    "jardin",
-    "piano",
-    "porte",
-    "rivière"
    ]
   },
   "phrases-melangees-g3661-5": {
@@ -30443,6 +31522,12 @@
     "poterie"
    ]
   },
+  "prefixes-et-suffixes-g2375-3": {
+   "pictures": [],
+   "words": [
+    "chanteur"
+   ]
+  },
   "prefixes-et-suffixes-g2375-4": {
    "pictures": [],
    "words": [
@@ -30464,6 +31549,138 @@
    "pictures": [],
    "words": [
     "camion"
+   ]
+  },
+  "prefixes-et-suffixes-g3398-3": {
+   "pictures": [],
+   "words": [
+    "acteur",
+    "boulanger",
+    "cuisinier",
+    "infirmière",
+    "musicien",
+    "mécanicien",
+    "médicaments",
+    "pharmacien",
+    "pompier"
+   ]
+  },
+  "prefixes-et-suffixes-g3398-4": {
+   "pictures": [],
+   "words": [
+    "acteur",
+    "boulanger",
+    "cuisinier",
+    "mécanicien",
+    "pharmacien",
+    "pompier"
+   ]
+  },
+  "prefixes-et-suffixes-g3399-3": {
+   "pictures": [],
+   "words": [
+    "bureaux",
+    "clou",
+    "pain",
+    "pluie",
+    "soleil",
+    "table"
+   ]
+  },
+  "prefixes-et-suffixes-g3399-4": {
+   "pictures": [],
+   "words": [
+    "chaussures",
+    "crayon",
+    "doigt",
+    "forêt",
+    "lampe de poche",
+    "sentier"
+   ]
+  },
+  "prefixes-et-suffixes-g3399-5": {
+   "pictures": [],
+   "words": [
+    "avions",
+    "bretelles",
+    "bureaux",
+    "pluie",
+    "sac",
+    "soleil"
+   ]
+  },
+  "prefixes-et-suffixes-g3399-6": {
+   "pictures": [],
+   "words": [
+    "forêt",
+    "lac",
+    "lampe de poche",
+    "sentier"
+   ]
+  },
+  "prefixes-et-suffixes-g3446-3": {
+   "pictures": [],
+   "words": [
+    "chant",
+    "chanteuse",
+    "dent",
+    "fleuriste",
+    "fleurs",
+    "jardinier",
+    "main",
+    "pain",
+    "panier",
+    "salière",
+    "sel"
+   ]
+  },
+  "prefixes-et-suffixes-g3450-3": {
+   "pictures": [],
+   "words": [
+    "porte"
+   ]
+  },
+  "prefixes-et-suffixes-g3450-4": {
+   "pictures": [],
+   "words": [
+    "porte"
+   ]
+  },
+  "prefixes-et-suffixes-g3516-3": {
+   "pictures": [],
+   "words": [
+    "camion",
+    "camionnette",
+    "cerises",
+    "cerisier",
+    "pommier",
+    "pompier"
+   ]
+  },
+  "prefixes-et-suffixes-g3516-4": {
+   "pictures": [],
+   "words": [
+    "abricots",
+    "citronnier",
+    "citrons",
+    "cloche",
+    "jupe",
+    "poires",
+    "poirier",
+    "pommier",
+    "pompier"
+   ]
+  },
+  "prefixes-et-suffixes-g3653-3": {
+   "pictures": [],
+   "words": []
+  },
+  "prefixes-et-suffixes-g3653-4": {
+   "pictures": [],
+   "words": [
+    "chat",
+    "cuisine",
+    "infirmière"
    ]
   },
   "prick-till-prick-g1294": {
@@ -30650,6 +31867,36 @@
    "pictures": [],
    "words": []
   },
+  "production-d-ecrit-accessoires-g2278-107": {
+   "pictures": [
+    "apron",
+    "scarf",
+    "wand"
+   ],
+   "words": [
+    "baguette magique",
+    "bretelles",
+    "tablier",
+    "écharpe"
+   ]
+  },
+  "production-d-ecrit-choses-qui-volent-g2278-106": {
+   "pictures": [
+    "beetle",
+    "butterfly",
+    "frisbee",
+    "grasshopper",
+    "toucan"
+   ],
+   "words": [
+    "frisbee",
+    "mouette",
+    "papillon",
+    "sauterelle",
+    "scarabée",
+    "toucan"
+   ]
+  },
   "production-d-ecrit-cuisine-nb-g2299-2": {
    "pictures": [
     "blender",
@@ -30707,6 +31954,41 @@
     "cuisine",
     "pommes",
     "tarte"
+   ]
+  },
+  "production-d-ecrit-meubles-nb-g2300-4": {
+   "pictures": [
+    "bed",
+    "chair",
+    "couch",
+    "dresser",
+    "stool",
+    "table"
+   ],
+   "words": [
+    "canapé",
+    "chaise",
+    "commode",
+    "table",
+    "tabouret"
+   ]
+  },
+  "production-d-ecrit-oiseaux-g2300-5": {
+   "pictures": [
+    "flamingo",
+    "ostrich",
+    "owl",
+    "peacock",
+    "penguin",
+    "toucan"
+   ],
+   "words": [
+    "autruche",
+    "flamant",
+    "hibou",
+    "manchot",
+    "paon",
+    "toucan"
    ]
   },
   "production-d-ecrit-outils-nb-g2299-4": {
@@ -33248,6 +34530,110 @@
    "words": [
     "dent",
     "montre"
+   ]
+  },
+  "regles-d-orthographe-g2872-3": {
+   "pictures": [],
+   "words": [
+    "cahier",
+    "chat",
+    "cou",
+    "théâtre"
+   ]
+  },
+  "regles-d-orthographe-g2872-4": {
+   "pictures": [],
+   "words": [
+    "cahier",
+    "chat",
+    "théâtre"
+   ]
+  },
+  "regles-d-orthographe-g3059-3": {
+   "pictures": [],
+   "words": [
+    "règle"
+   ]
+  },
+  "regles-d-orthographe-g3059-4": {
+   "pictures": [],
+   "words": [
+    "assiette",
+    "escargot",
+    "règle"
+   ]
+  },
+  "regles-d-orthographe-g3436-3": {
+   "pictures": [],
+   "words": [
+    "bonbon",
+    "bougie",
+    "chat",
+    "feuille",
+    "pluie",
+    "porte"
+   ]
+  },
+  "regles-d-orthographe-g3436-4": {
+   "pictures": [],
+   "words": [
+    "bus",
+    "feuille",
+    "livre",
+    "manteau",
+    "pommes",
+    "pull"
+   ]
+  },
+  "regles-d-orthographe-g3668-3": {
+   "pictures": [],
+   "words": [
+    "acteur",
+    "acteurs",
+    "couronne",
+    "détective",
+    "lumières",
+    "rideau"
+   ]
+  },
+  "regles-d-orthographe-g3668-4": {
+   "pictures": [],
+   "words": [
+    "détective",
+    "montagne"
+   ]
+  },
+  "regles-d-orthographe-g3771-3": {
+   "pictures": [],
+   "words": [
+    "mère",
+    "pain",
+    "pin",
+    "père",
+    "terre",
+    "ver",
+    "ver de terre",
+    "verre",
+    "écharpe",
+    "écureuil"
+   ]
+  },
+  "regles-d-orthographe-g3771-4": {
+   "pictures": [],
+   "words": [
+    "agneau",
+    "cou",
+    "coude",
+    "loup",
+    "manteau",
+    "mère",
+    "pain",
+    "peinture",
+    "pin",
+    "poissons",
+    "porte",
+    "père",
+    "ver de terre"
    ]
   },
   "regne-med-bilder-dyr-g1103": {
@@ -36578,6 +37964,49 @@
     "brev"
    ]
   },
+  "sammansatta-ord-g2331": {
+   "pictures": [
+    "angel",
+    "cabinet",
+    "car",
+    "fish",
+    "foot",
+    "melon",
+    "rose",
+    "star",
+    "water"
+   ],
+   "words": []
+  },
+  "sammansatta-ord-g2332": {
+   "pictures": [
+    "bookcase",
+    "buttercup",
+    "camel",
+    "earthworm",
+    "elephant",
+    "gingerbread",
+    "pumpkin",
+    "starfish",
+    "telephone",
+    "tuna",
+    "zebra"
+   ],
+   "words": [
+    "bokhylla",
+    "daggmask",
+    "elefant",
+    "hamster",
+    "kamel",
+    "pepparkaka",
+    "pumpa",
+    "sebra",
+    "sjöstjärna",
+    "smörblomma",
+    "telefon",
+    "tonfisk"
+   ]
+  },
   "sammansatta-ord-k915": {
    "pictures": [
     "bookshelf",
@@ -38731,6 +40160,34 @@
     "robots"
    ]
   },
+  "singulier-et-pluriel-g3057-3-feminin": {
+   "pictures": [],
+   "words": [
+    "robe",
+    "règle"
+   ]
+  },
+  "singulier-et-pluriel-g3057-3-pluriel": {
+   "pictures": [],
+   "words": [
+    "bocal",
+    "bocaux",
+    "bras",
+    "cheval",
+    "chevaux",
+    "genou",
+    "genoux",
+    "gâteau",
+    "gâteaux",
+    "hibou",
+    "hiboux",
+    "nez",
+    "oreille",
+    "règle",
+    "souris",
+    "tapis"
+   ]
+  },
   "sink-or-float-g2382": {
    "pictures": [
     "nail",
@@ -38853,6 +40310,19 @@
     "surfplatta"
    ]
   },
+  "skriv-ordet-kok-sv-g1260-4": {
+   "pictures": [
+    "blender",
+    "bottle",
+    "fork",
+    "plate",
+    "pot",
+    "spatula",
+    "teacup",
+    "teapot"
+   ],
+   "words": []
+  },
   "skriv-ordet-leksaker-g1260": {
    "pictures": [
     "baby",
@@ -38863,6 +40333,16 @@
     "doll",
     "kite",
     "rocket"
+   ],
+   "words": []
+  },
+  "skriv-ordet-saker-som-flyger-g1260-3": {
+   "pictures": [
+    "airplane",
+    "balloon",
+    "butterfly",
+    "dragon",
+    "toucan"
    ],
    "words": []
   },
@@ -39154,6 +40634,16 @@
    ],
    "words": []
   },
+  "sons-complexes-g2372-4": {
+   "pictures": [],
+   "words": [
+    "bateau",
+    "corbeau",
+    "marteau",
+    "râteau",
+    "seau"
+   ]
+  },
   "sons-complexes-k378": {
    "pictures": [
     "drum",
@@ -39290,6 +40780,15 @@
    ],
    "words": []
   },
+  "sortera-i-naturen-g1204-3": {
+   "pictures": [
+    "apple",
+    "duck",
+    "fork",
+    "leaf"
+   ],
+   "words": []
+  },
   "sortera-i-naturen-g1205": {
    "pictures": [
     "alligator",
@@ -39300,22 +40799,6 @@
     "peacock",
     "rabbit",
     "turtle"
-   ],
-   "words": [
-    "fjädrar"
-   ]
-  },
-  "sortera-i-naturen-g1205-2": {
-   "pictures": [
-    "bear",
-    "chameleon",
-    "fish",
-    "fox",
-    "gecko",
-    "lion",
-    "owl",
-    "parrot",
-    "peacock"
    ],
    "words": [
     "fjädrar"
@@ -40336,6 +41819,14 @@
    "pictures": [],
    "words": []
   },
+  "spara-bokstaver-k238-19-r": {
+   "pictures": [],
+   "words": []
+  },
+  "spara-bokstaver-k238-2-a": {
+   "pictures": [],
+   "words": []
+  },
   "spara-linjer-frukost-k245-3": {
    "pictures": [
     "apple",
@@ -40376,6 +41867,15 @@
     "moose",
     "whale",
     "woodpecker"
+   ],
+   "words": []
+  },
+  "spara-ord-faglar-k284-116": {
+   "pictures": [
+    "ostrich",
+    "parrot",
+    "penguin",
+    "vulture"
    ],
    "words": []
   },
@@ -40666,6 +42166,42 @@
   "splitsen-k414-3": {
    "pictures": [],
    "words": []
+  },
+  "stavningsregler-g2001": {
+   "pictures": [],
+   "words": [
+    "flaska",
+    "hals",
+    "halsduk",
+    "händer",
+    "jacka",
+    "krabba",
+    "påse",
+    "regn",
+    "snögubbe",
+    "soppa",
+    "stuga",
+    "svan",
+    "vattenflaska",
+    "äppelträd",
+    "äpple"
+   ]
+  },
+  "stavningsregler-g2001-2": {
+   "pictures": [],
+   "words": [
+    "böcker",
+    "händer",
+    "jacka",
+    "katt",
+    "påse",
+    "regn",
+    "snögubbe",
+    "svan",
+    "tand",
+    "äppelträd",
+    "äpple"
+   ]
   },
   "stavningsregler-g2704": {
    "pictures": [
@@ -41024,13 +42560,6 @@
     "jul"
    ]
   },
-  "stavningsregler-g3771": {
-   "pictures": [],
-   "words": [
-    "jul",
-    "kål"
-   ]
-  },
   "stellenwert-g1563": {
    "pictures": [],
    "words": []
@@ -41201,13 +42730,6 @@
    "pictures": [],
    "words": [
     "mars",
-    "påsk"
-   ]
-  },
-  "stor-bokstav-och-skiljetecken-g3769-4": {
-   "pictures": [],
-   "words": [
-    "jul",
     "påsk"
    ]
   },
@@ -41790,6 +43312,34 @@
    "words": [
     "boire"
    ]
+  },
+  "synonymes-g2358-3": {
+   "pictures": [],
+   "words": []
+  },
+  "synonymes-g2358-4": {
+   "pictures": [],
+   "words": []
+  },
+  "synonymes-g2373-3": {
+   "pictures": [],
+   "words": []
+  },
+  "synonymes-g2373-4": {
+   "pictures": [],
+   "words": []
+  },
+  "synonymes-g2373-5": {
+   "pictures": [],
+   "words": []
+  },
+  "synonymes-g3397-3": {
+   "pictures": [],
+   "words": []
+  },
+  "synonymes-g3397-4": {
+   "pictures": [],
+   "words": []
   },
   "synonymes-k935": {
    "pictures": [
@@ -46850,6 +48400,32 @@
     "souris"
    ]
   },
+  "vocabulaire-en-images-g2724-3": {
+   "pictures": [],
+   "words": [
+    "chenille",
+    "crayon",
+    "feuille",
+    "infirmière",
+    "montre",
+    "papier",
+    "platane",
+    "poignet"
+   ]
+  },
+  "vocabulaire-en-images-g2724-4": {
+   "pictures": [],
+   "words": [
+    "ampoule",
+    "avocat",
+    "chaussures",
+    "cuisine",
+    "feuille",
+    "fraise",
+    "papier",
+    "talon"
+   ]
+  },
   "vocabulaire-en-images-k121": {
    "pictures": [
     "broom",
@@ -49074,1277 +50650,6 @@
     "rabbit",
     "raccoon",
     "whale"
-   ],
-   "words": []
-  },
-  "phrases-melangees-g3661-2": {
-   "pictures": [],
-   "words": [
-    "branche",
-    "chien",
-    "oiseaux",
-    "piano",
-    "porte"
-   ]
-  },
-  "conjugaison-au-present-g3261": {
-   "pictures": [],
-   "words": [
-    "bateau",
-    "crêpes",
-    "téléphone"
-   ]
-  },
-  "conjugaison-au-present-g3261-2": {
-   "pictures": [],
-   "words": [
-    "jardin",
-    "lac",
-    "scène",
-    "vélo"
-   ]
-  },
-  "sons-complexes-g2372-4": {
-   "pictures": [],
-   "words": [
-    "bateau",
-    "corbeau",
-    "marteau",
-    "râteau",
-    "seau"
-   ]
-  },
-  "ecriture-cursive-g2385-3": {
-   "pictures": [],
-   "words": [
-    "crayon",
-    "mouton",
-    "piano"
-   ]
-  },
-  "synonymes-g2373-3": {
-   "pictures": [],
-   "words": []
-  },
-  "phrases-a-trous-g2349-4": {
-   "pictures": [
-    "car",
-    "dog",
-    "fox",
-    "lemon",
-    "penguin",
-    "robot",
-    "submarine",
-    "whale"
-   ],
-   "words": [
-    "jet"
-   ]
-  },
-  "logigrammes-animaux-de-compagnie-g3378-4": {
-   "pictures": [
-    "cat",
-    "dog",
-    "frog",
-    "hamster",
-    "mouse",
-    "parrot",
-    "rabbit",
-    "turtle"
-   ],
-   "words": []
-  },
-  "prefixes-et-suffixes-g2375-3": {
-   "pictures": [],
-   "words": [
-    "chanteur"
-   ]
-  },
-  "conjugaison-au-present-g2337-3": {
-   "pictures": [
-    "dancing",
-    "hiking",
-    "singer"
-   ],
-   "words": [
-    "ballon",
-    "jardin",
-    "pomme"
-   ]
-  },
-  "ecriture-cursive-g2387-3": {
-   "pictures": [
-    "chair",
-    "fish",
-    "mouse",
-    "owl"
-   ],
-   "words": [
-    "chaise",
-    "cochon",
-    "hibou",
-    "poisson",
-    "soleil",
-    "souris"
-   ]
-  },
-  "mots-interrogatifs-g2892-3": {
-   "pictures": [],
-   "words": [
-    "chien",
-    "renard"
-   ]
-  },
-  "ecriture-cursive-g2385-4": {
-   "pictures": [],
-   "words": [
-    "citron",
-    "koala"
-   ]
-  },
-  "phrases-melangees-g3052-3": {
-   "pictures": [],
-   "words": [
-    "chien",
-    "gâteau",
-    "porte"
-   ]
-  },
-  "majuscules-et-ponctuation-g3451-3": {
-   "pictures": [],
-   "words": [
-    "gâteau",
-    "manteau",
-    "porte"
-   ]
-  },
-  "majuscules-et-ponctuation-g3663-3": {
-   "pictures": [],
-   "words": [
-    "bus",
-    "gâteau",
-    "melons",
-    "écharpe"
-   ]
-  },
-  "ecriture-cursive-g2387-4": {
-   "pictures": [
-    "apple",
-    "cat",
-    "cup",
-    "doll",
-    "owl",
-    "pear"
-   ],
-   "words": [
-    "chat",
-    "hibou",
-    "poire",
-    "tasse"
-   ]
-  },
-  "majuscules-et-ponctuation-g3451-4": {
-   "pictures": [],
-   "words": [
-    "gâteau",
-    "porte"
-   ]
-  },
-  "phrases-melangees-g3052-4": {
-   "pictures": [],
-   "words": [
-    "bus",
-    "dents",
-    "plage",
-    "robes"
-   ]
-  },
-  "lecture-comprehension-g2254-3": {
-   "pictures": [],
-   "words": [
-    "pomme",
-    "pommes",
-    "tarte",
-    "tarte aux pommes"
-   ]
-  },
-  "logigrammes-jouets-g2345-2": {
-   "pictures": [
-    "dice",
-    "dinosaur",
-    "doll",
-    "kite",
-    "train"
-   ],
-   "words": []
-  },
-  "lecture-comprehension-g3973-3": {
-   "pictures": [],
-   "words": [
-    "chaise",
-    "chapeau",
-    "cheval",
-    "couvercle",
-    "couverture",
-    "crayon",
-    "fenêtre",
-    "grand mère",
-    "porte",
-    "serrure",
-    "tête"
-   ]
-  },
-  "majuscules-et-ponctuation-g3663-4": {
-   "pictures": [],
-   "words": [
-    "gâteau",
-    "musée",
-    "peinture"
-   ]
-  },
-  "lecture-comprehension-g3978-3": {
-   "pictures": [],
-   "words": [
-    "fontaine",
-    "jean",
-    "tortue",
-    "élans"
-   ]
-  },
-  "phrases-melangees-g3052-5": {
-   "pictures": [],
-   "words": [
-    "bus",
-    "dents",
-    "four",
-    "gâteau",
-    "porte"
-   ]
-  },
-  "logigrammes-fruits-g2345-3": {
-   "pictures": [
-    "banana",
-    "cherry",
-    "kiwi",
-    "lemon",
-    "pineapple",
-    "watermelon"
-   ],
-   "words": []
-  },
-  "lecture-comprehension-g3738-4": {
-   "pictures": [],
-   "words": [
-    "branche",
-    "cabane",
-    "cabanes",
-    "casque",
-    "corde",
-    "doigt",
-    "fenêtre",
-    "fleurs",
-    "grand père",
-    "gâteau",
-    "jardin",
-    "montre",
-    "pied",
-    "terre",
-    "échelle"
-   ]
-  },
-  "majuscules-et-ponctuation-g3663-5": {
-   "pictures": [],
-   "words": [
-    "bus",
-    "melons",
-    "écharpe"
-   ]
-  },
-  "synonymes-g2358-3": {
-   "pictures": [],
-   "words": []
-  },
-  "lecture-comprehension-g3973-4": {
-   "pictures": [],
-   "words": [
-    "bouche",
-    "casques",
-    "crayon",
-    "gouttes",
-    "lampe",
-    "main",
-    "menton",
-    "terre",
-    "tête",
-    "éclair",
-    "église"
-   ]
-  },
-  "majuscules-et-ponctuation-fruits-g2274-3": {
-   "pictures": [
-    "apple",
-    "avocado",
-    "banana",
-    "lemon",
-    "strawberry"
-   ],
-   "words": [
-    "avocats",
-    "bananes",
-    "citrons",
-    "fraises",
-    "pommes",
-    "table"
-   ]
-  },
-  "production-d-ecrit-meubles-nb-g2300-4": {
-   "pictures": [
-    "bed",
-    "chair",
-    "couch",
-    "dresser",
-    "stool",
-    "table"
-   ],
-   "words": [
-    "canapé",
-    "chaise",
-    "commode",
-    "table",
-    "tabouret"
-   ]
-  },
-  "lecture-comprehension-g3978-4": {
-   "pictures": [],
-   "words": [
-    "chant",
-    "corbeau",
-    "fontaine",
-    "fromage",
-    "jean",
-    "renard"
-   ]
-  },
-  "conjugaison-au-present-g3054-3-fairedire": {
-   "pictures": [],
-   "words": [
-    "boulanger",
-    "gâteau",
-    "pain"
-   ]
-  },
-  "synonymes-g2358-4": {
-   "pictures": [],
-   "words": []
-  },
-  "regles-d-orthographe-g3059-3": {
-   "pictures": [],
-   "words": [
-    "règle"
-   ]
-  },
-  "conjugaison-au-present-g3452-4": {
-   "pictures": [],
-   "words": [
-    "cheval",
-    "chevaux",
-    "écharpe",
-    "écharpes"
-   ]
-  },
-  "lecture-comprehension-g3738-5": {
-   "pictures": [],
-   "words": [
-    "banc",
-    "couverture",
-    "doigt",
-    "doigts",
-    "genoux",
-    "grand mère",
-    "lunettes",
-    "main",
-    "montre",
-    "natation",
-    "piscine"
-   ]
-  },
-  "production-d-ecrit-oiseaux-g2300-5": {
-   "pictures": [
-    "flamingo",
-    "ostrich",
-    "owl",
-    "peacock",
-    "penguin",
-    "toucan"
-   ],
-   "words": [
-    "autruche",
-    "flamant",
-    "hibou",
-    "manchot",
-    "paon",
-    "toucan"
-   ]
-  },
-  "regles-d-orthographe-g3436-3": {
-   "pictures": [],
-   "words": [
-    "bonbon",
-    "bougie",
-    "chat",
-    "feuille",
-    "pluie",
-    "porte"
-   ]
-  },
-  "singulier-et-pluriel-g3057-3-feminin": {
-   "pictures": [],
-   "words": [
-    "robe",
-    "règle"
-   ]
-  },
-  "lecture-comprehension-g3973-5": {
-   "pictures": [],
-   "words": [
-    "baguettes",
-    "boulanger",
-    "crayon",
-    "fenêtre",
-    "fenêtres",
-    "four",
-    "mains",
-    "pain",
-    "porte",
-    "voiture",
-    "œil"
-   ]
-  },
-  "logigrammes-fruits-g3379-4": {
-   "pictures": [
-    "banana",
-    "lemon",
-    "mouse",
-    "parrot",
-    "pear",
-    "rabbit"
-   ],
-   "words": []
-  },
-  "nature-des-mots-creatures-de-la-foret-g2275-3": {
-   "pictures": [
-    "bee",
-    "deer",
-    "dragonfly",
-    "eagle"
-   ],
-   "words": [
-    "abeille",
-    "aigle",
-    "cerf",
-    "libellule"
-   ]
-  },
-  "regles-d-orthographe-g3668-3": {
-   "pictures": [],
-   "words": [
-    "acteur",
-    "acteurs",
-    "couronne",
-    "détective",
-    "lumières",
-    "rideau"
-   ]
-  },
-  "lecture-comprehension-g3978-5": {
-   "pictures": [],
-   "words": [
-    "dents",
-    "filet",
-    "fontaine",
-    "forêts",
-    "jean",
-    "lion",
-    "terre"
-   ]
-  },
-  "synonymes-g2373-4": {
-   "pictures": [],
-   "words": []
-  },
-  "decouper-les-mots-en-syllabes-g2873-3": {
-   "pictures": [],
-   "words": [
-    "automne",
-    "bibliothèque",
-    "champignon",
-    "forêt",
-    "hippopotame",
-    "livres",
-    "radiateur",
-    "réfrigérateur",
-    "ver",
-    "vétérinaire"
-   ]
-  },
-  "conjugaison-au-present-g3054-3-allervenir": {
-   "pictures": [],
-   "words": []
-  },
-  "conscience-phonologique-g3051-3": {
-   "pictures": [],
-   "words": [
-    "hamsters",
-    "hôtel",
-    "poire",
-    "pomme"
-   ]
-  },
-  "logigrammes-animaux-du-zoo-g3379-5": {
-   "pictures": [
-    "apple",
-    "camel",
-    "elephant",
-    "kiwi",
-    "koala",
-    "strawberry"
-   ],
-   "words": []
-  },
-  "nature-des-mots-animaux-g2275-4": {
-   "pictures": [
-    "fox",
-    "iguana",
-    "rabbit",
-    "woodpecker"
-   ],
-   "words": [
-    "iguane",
-    "lapin",
-    "renard"
-   ]
-  },
-  "conjugaison-au-present-g3060-3": {
-   "pictures": [],
-   "words": [
-    "crêpe",
-    "crêpes",
-    "cuisine",
-    "sac",
-    "terre",
-    "œufs"
-   ]
-  },
-  "les-emotions-g3679-3": {
-   "pictures": [],
-   "words": [
-    "auteur",
-    "automne",
-    "boîte aux lettres",
-    "calendrier",
-    "cerisier",
-    "enveloppe",
-    "escalier",
-    "feuille",
-    "jardin",
-    "mains",
-    "montre",
-    "érable"
-   ]
-  },
-  "synonymes-g2373-5": {
-   "pictures": [],
-   "words": []
-  },
-  "decouper-les-mots-en-syllabes-g2873-4": {
-   "pictures": [],
-   "words": [
-    "aspirateur",
-    "bibliothèque",
-    "hélicoptère",
-    "réfrigérateur",
-    "tapis",
-    "vétérinaire"
-   ]
-  },
-  "regles-d-orthographe-g3059-4": {
-   "pictures": [],
-   "words": [
-    "assiette",
-    "escargot",
-    "règle"
-   ]
-  },
-  "conscience-phonologique-g3051-4": {
-   "pictures": [],
-   "words": [
-    "hamsters",
-    "hiboux",
-    "oreilles",
-    "ours",
-    "âne"
-   ]
-  },
-  "ecriture-cursive-g2386-4": {
-   "pictures": [
-    "cake",
-    "doll",
-    "fish",
-    "sheep"
-   ],
-   "words": [
-    "mouton",
-    "poisson"
-   ]
-  },
-  "nature-des-mots-metiers-g2285-2": {
-   "pictures": [
-    "barber",
-    "carpenter",
-    "cook"
-   ],
-   "words": [
-    "barbier",
-    "charpentier",
-    "cuisinier"
-   ]
-  },
-  "conjugaison-au-present-g3060-4": {
-   "pictures": [],
-   "words": [
-    "chien",
-    "couvercle",
-    "sac"
-   ]
-  },
-  "les-emotions-g3679-4": {
-   "pictures": [],
-   "words": [
-    "auteur",
-    "branches",
-    "bras",
-    "doigts",
-    "feuilles",
-    "montre",
-    "papier",
-    "scène",
-    "table",
-    "tête"
-   ]
-  },
-  "production-d-ecrit-choses-qui-volent-g2278-106": {
-   "pictures": [
-    "beetle",
-    "butterfly",
-    "frisbee",
-    "grasshopper",
-    "toucan"
-   ],
-   "words": [
-    "frisbee",
-    "mouette",
-    "papillon",
-    "sauterelle",
-    "scarabée",
-    "toucan"
-   ]
-  },
-  "regles-d-orthographe-g2872-3": {
-   "pictures": [],
-   "words": [
-    "cahier",
-    "chat",
-    "cou",
-    "théâtre"
-   ]
-  },
-  "prefixes-et-suffixes-g3446-3": {
-   "pictures": [],
-   "words": [
-    "chant",
-    "chanteuse",
-    "dent",
-    "fleuriste",
-    "fleurs",
-    "jardinier",
-    "main",
-    "pain",
-    "panier",
-    "salière",
-    "sel"
-   ]
-  },
-  "conscience-phonologique-g3051-5": {
-   "pictures": [],
-   "words": [
-    "hamsters",
-    "hérissons",
-    "hôtel",
-    "âne"
-   ]
-  },
-  "ecriture-cursive-g2386-5": {
-   "pictures": [
-    "cake",
-    "chair",
-    "lemon",
-    "robot"
-   ],
-   "words": [
-    "chaise",
-    "citron",
-    "robot"
-   ]
-  },
-  "nature-des-mots-petit-dejeuner-g2285-3": {
-   "pictures": [
-    "apple",
-    "cereal"
-   ],
-   "words": [
-    "biscuit",
-    "céréales",
-    "pomme"
-   ]
-  },
-  "phrases-a-trous-g3977-3": {
-   "pictures": [],
-   "words": [
-    "ballon",
-    "montre",
-    "sifflet"
-   ]
-  },
-  "les-emotions-g3679-5": {
-   "pictures": [],
-   "words": [
-    "auteur",
-    "berceau",
-    "dent",
-    "doigt",
-    "montre",
-    "pieds",
-    "porte",
-    "yeux"
-   ]
-  },
-  "production-d-ecrit-accessoires-g2278-107": {
-   "pictures": [
-    "apron",
-    "scarf",
-    "wand"
-   ],
-   "words": [
-    "baguette magique",
-    "bretelles",
-    "tablier",
-    "écharpe"
-   ]
-  },
-  "regles-d-orthographe-g2872-4": {
-   "pictures": [],
-   "words": [
-    "cahier",
-    "chat",
-    "théâtre"
-   ]
-  },
-  "conjugaison-au-present-g3452-5": {
-   "pictures": [],
-   "words": [
-    "pantalon",
-    "pantalons"
-   ]
-  },
-  "lecture-comprehension-g3053-3": {
-   "pictures": [],
-   "words": [
-    "assiette",
-    "baguette",
-    "montagne",
-    "montre",
-    "renard"
-   ]
-  },
-  "prefixes-et-suffixes-g3399-3": {
-   "pictures": [],
-   "words": [
-    "bureaux",
-    "clou",
-    "pain",
-    "pluie",
-    "soleil",
-    "table"
-   ]
-  },
-  "prefixes-et-suffixes-g3398-3": {
-   "pictures": [],
-   "words": [
-    "acteur",
-    "boulanger",
-    "cuisinier",
-    "infirmière",
-    "musicien",
-    "mécanicien",
-    "médicaments",
-    "pharmacien",
-    "pompier"
-   ]
-  },
-  "regles-d-orthographe-g3436-4": {
-   "pictures": [],
-   "words": [
-    "bus",
-    "feuille",
-    "livre",
-    "manteau",
-    "pommes",
-    "pull"
-   ]
-  },
-  "nature-des-mots-g3743-3": {
-   "pictures": [],
-   "words": [
-    "ciel",
-    "saturne"
-   ]
-  },
-  "ecriture-cursive-g3401-3": {
-   "pictures": [],
-   "words": [
-    "bonnet",
-    "jardin"
-   ]
-  },
-  "prefixes-et-suffixes-g3399-4": {
-   "pictures": [],
-   "words": [
-    "chaussures",
-    "crayon",
-    "doigt",
-    "forêt",
-    "lampe de poche",
-    "sentier"
-   ]
-  },
-  "regles-d-orthographe-g3771-3": {
-   "pictures": [],
-   "words": [
-    "mère",
-    "pain",
-    "pin",
-    "père",
-    "terre",
-    "ver",
-    "ver de terre",
-    "verre",
-    "écharpe",
-    "écureuil"
-   ]
-  },
-  "lecture-comprehension-g3053-4": {
-   "pictures": [],
-   "words": [
-    "bras",
-    "montre",
-    "parapluie",
-    "porte",
-    "renard"
-   ]
-  },
-  "logique-visuelle-animaux-g3348": {
-   "pictures": [
-    "camel",
-    "koala",
-    "seagull"
-   ],
-   "words": []
-  },
-  "prefixes-et-suffixes-g3398-4": {
-   "pictures": [],
-   "words": [
-    "acteur",
-    "boulanger",
-    "cuisinier",
-    "mécanicien",
-    "pharmacien",
-    "pompier"
-   ]
-  },
-  "singulier-et-pluriel-g3057-3-pluriel": {
-   "pictures": [],
-   "words": [
-    "bocal",
-    "bocaux",
-    "bras",
-    "cheval",
-    "chevaux",
-    "genou",
-    "genoux",
-    "gâteau",
-    "gâteaux",
-    "hibou",
-    "hiboux",
-    "nez",
-    "oreille",
-    "règle",
-    "souris",
-    "tapis"
-   ]
-  },
-  "nature-des-mots-g3743-4": {
-   "pictures": [],
-   "words": [
-    "souris"
-   ]
-  },
-  "ecriture-cursive-g3401-4": {
-   "pictures": [],
-   "words": [
-    "gâteau",
-    "pomme"
-   ]
-  },
-  "prefixes-et-suffixes-g3399-5": {
-   "pictures": [],
-   "words": [
-    "avions",
-    "bretelles",
-    "bureaux",
-    "pluie",
-    "sac",
-    "soleil"
-   ]
-  },
-  "lire-une-carte-g3975-3": {
-   "pictures": [],
-   "words": [
-    "gouttes",
-    "ponts",
-    "terre"
-   ]
-  },
-  "regles-d-orthographe-g3668-4": {
-   "pictures": [],
-   "words": [
-    "détective",
-    "montagne"
-   ]
-  },
-  "logique-visuelle-fruits-g3348": {
-   "pictures": [
-    "blackberry",
-    "lemon",
-    "peach",
-    "pear",
-    "raspberry"
-   ],
-   "words": []
-  },
-  "prefixes-et-suffixes-g3516-3": {
-   "pictures": [],
-   "words": [
-    "camion",
-    "camionnette",
-    "cerises",
-    "cerisier",
-    "pommier",
-    "pompier"
-   ]
-  },
-  "carte-d-identite-animal-g3974-3": {
-   "pictures": [],
-   "words": [
-    "chat",
-    "forêts",
-    "nourriture",
-    "oreilles"
-   ]
-  },
-  "conjugaison-au-present-g3054-3-voirprendre": {
-   "pictures": [],
-   "words": [
-    "arc en ciel",
-    "chat",
-    "pomme"
-   ]
-  },
-  "ecriture-cursive-g3401-5": {
-   "pictures": [],
-   "words": [
-    "gâteau",
-    "jardin",
-    "poisson"
-   ]
-  },
-  "prefixes-et-suffixes-g3450-3": {
-   "pictures": [],
-   "words": [
-    "porte"
-   ]
-  },
-  "lecture-comprehension-g3672-4": {
-   "pictures": [],
-   "words": [
-    "artistes",
-    "télévision"
-   ]
-  },
-  "regles-d-orthographe-g3771-4": {
-   "pictures": [],
-   "words": [
-    "agneau",
-    "cou",
-    "coude",
-    "loup",
-    "manteau",
-    "mère",
-    "pain",
-    "peinture",
-    "pin",
-    "poissons",
-    "porte",
-    "père",
-    "ver de terre"
-   ]
-  },
-  "logique-visuelle-vie-marine-nb-g3348-2": {
-   "pictures": [
-    "orca",
-    "penguin",
-    "seahorse",
-    "squid",
-    "stingray",
-    "whale"
-   ],
-   "words": []
-  },
-  "conjugaison-au-present-g3656-4": {
-   "pictures": [],
-   "words": [
-    "chat",
-    "gâteau",
-    "jardin",
-    "piscine",
-    "renard",
-    "règle",
-    "trottinette"
-   ]
-  },
-  "lecture-comprehension-g3053-5": {
-   "pictures": [],
-   "words": [
-    "chanteur",
-    "hibou",
-    "lune",
-    "montre",
-    "oiseau",
-    "renard"
-   ]
-  },
-  "prefixes-et-suffixes-g3399-6": {
-   "pictures": [],
-   "words": [
-    "forêt",
-    "lac",
-    "lampe de poche",
-    "sentier"
-   ]
-  },
-  "prefixes-et-suffixes-g3653-3": {
-   "pictures": [],
-   "words": []
-  },
-  "lire-une-carte-g3975-4": {
-   "pictures": [],
-   "words": [
-    "bancs",
-    "père",
-    "sable",
-    "sel",
-    "tente",
-    "vélo"
-   ]
-  },
-  "conjugaison-au-present-g3054-3-pouvoirvouloir": {
-   "pictures": [],
-   "words": [
-    "jardin",
-    "pain"
-   ]
-  },
-  "logique-visuelle-formes-g3351": {
-   "pictures": [
-    "circle",
-    "cone",
-    "parallelogram",
-    "sphere"
-   ],
-   "words": []
-  },
-  "ordre-alphabetique-g3772-4": {
-   "pictures": [],
-   "words": [
-    "bus",
-    "doigt",
-    "fusée",
-    "lapin",
-    "lion",
-    "loup",
-    "pain",
-    "plume",
-    "pomme",
-    "prune",
-    "père"
-   ]
-  },
-  "carte-d-identite-animal-g3974-4": {
-   "pictures": [],
-   "words": [
-    "branches",
-    "cheminée",
-    "cigogne",
-    "cigognes",
-    "grenouilles",
-    "nid",
-    "nourriture",
-    "oiseau",
-    "poissons",
-    "œufs"
-   ]
-  },
-  "prefixes-et-suffixes-g3516-4": {
-   "pictures": [],
-   "words": [
-    "abricots",
-    "citronnier",
-    "citrons",
-    "cloche",
-    "jupe",
-    "poires",
-    "poirier",
-    "pommier",
-    "pompier"
-   ]
-  },
-  "synonymes-g3397-3": {
-   "pictures": [],
-   "words": []
-  },
-  "vocabulaire-en-images-g2724-3": {
-   "pictures": [],
-   "words": [
-    "chenille",
-    "crayon",
-    "feuille",
-    "infirmière",
-    "montre",
-    "papier",
-    "platane",
-    "poignet"
-   ]
-  },
-  "lecture-comprehension-g3672-5": {
-   "pictures": [],
-   "words": [
-    "fleur",
-    "récolte",
-    "sel",
-    "soleil"
-   ]
-  },
-  "prefixes-et-suffixes-g3450-4": {
-   "pictures": [],
-   "words": [
-    "porte"
-   ]
-  },
-  "logique-visuelle-jouets-g3351": {
-   "pictures": [
-    "crayons",
-    "dice",
-    "helicopter",
-    "shovel"
-   ],
-   "words": []
-  },
-  "ordre-alphabetique-g3772-5": {
-   "pictures": [],
-   "words": [
-    "bus",
-    "cerise",
-    "citron",
-    "doigt",
-    "sel",
-    "serpent",
-    "singe",
-    "soupe",
-    "souris",
-    "table",
-    "tigre",
-    "tomate",
-    "tête"
-   ]
-  },
-  "conjugaison-au-present-g3054-3-imparfait": {
-   "pictures": [],
-   "words": [
-    "bus",
-    "châteaux de sable"
-   ]
-  },
-  "nature-des-mots-g3056-3": {
-   "pictures": [],
-   "words": [
-    "pompier"
-   ]
-  },
-  "synonymes-g3397-4": {
-   "pictures": [],
-   "words": []
-  },
-  "vocabulaire-en-images-g2724-4": {
-   "pictures": [],
-   "words": [
-    "ampoule",
-    "avocat",
-    "chaussures",
-    "cuisine",
-    "feuille",
-    "fraise",
-    "papier",
-    "talon"
-   ]
-  },
-  "prefixes-et-suffixes-g3653-4": {
-   "pictures": [],
-   "words": [
-    "chat",
-    "cuisine",
-    "infirmière"
-   ]
-  },
-  "lecture-comprehension-g3673-3": {
-   "pictures": [],
-   "words": [
-    "feuilles",
-    "hérisson",
-    "hérissons",
-    "jardin",
-    "lait",
-    "lune",
-    "montre",
-    "musée",
-    "porte",
-    "yeux"
-   ]
-  },
-  "logique-visuelle-couleurs-g3351-2": {
-   "pictures": [
-    "black",
-    "scarlet",
-    "turquoise",
-    "white"
    ],
    "words": []
   }

@@ -1297,8 +1297,8 @@
    "subject": "literacy",
    "title": "Bokstäver och ljud: s, o, l, a, r, i och m",
    "metaTitle": "Svenska åk 1: Bokstäver och ljud – s, o, l, a, r, i och m",
-   "metaDescription": "Svenska åk 1: bokstäverna s, o, l, a, r, i och m, hjärtorden och, jag, är och det, de första orden att läsa och handstil. 5 lektioner, cirka tre veckor.",
-   "weeks": 3,
+   "metaDescription": "Svenska åk 1: bokstäverna s, o, l, a, r, i och m, hjärtorden och, jag, är och det, de första orden att läsa och handstil. 5 lektioner, cirka två veckor.",
+   "weeks": 2,
    "lessons": [
     {
      "point": "1:letter-sound-intro",
@@ -1360,8 +1360,8 @@
    "subject": "literacy",
    "title": "Ljuda, läsa och stava ord",
    "metaTitle": "Svenska åk 1: Ljuda, läsa och stava ord | Lektionsplanering",
-   "metaDescription": "Lektionsplanering i svenska för åk 1, arbetsområdet ”Ljuda, läsa och stava ord”: 7 lektioner med lärarkommentar och arbetsblad, cirka fyra veckor.",
-   "weeks": 4,
+   "metaDescription": "Lektionsplanering i svenska för åk 1, arbetsområdet ”Ljuda, läsa och stava ord”: 7 lektioner med lärarkommentar och arbetsblad, cirka tre veckor.",
+   "weeks": 3,
    "lessons": [
     {
      "point": "K:cvc-build",
@@ -1437,8 +1437,8 @@
    "subject": "literacy",
    "title": "Bokstäver och ljud: n, e, t, u, f och å",
    "metaTitle": "Svenska åk 1: Bokstäver och ljud – n, e, t, u, f och å",
-   "metaDescription": "Svenska åk 1: n, e, t, u, f och å, ord som börjar med två konsonanter, fyra hjärtord samt stor bokstav och punkt. 5 lektioner, cirka tre veckor.",
-   "weeks": 3,
+   "metaDescription": "Svenska åk 1: n, e, t, u, f och å, ord som börjar med två konsonanter, fyra hjärtord samt stor bokstav och punkt. 5 lektioner, cirka två veckor.",
+   "weeks": 2,
    "lessons": [
     {
      "point": "1:letter-sound-intro",
@@ -1572,7 +1572,7 @@
    "subject": "literacy",
    "title": "Bokstäver och ljud: k, ä, v, h, j och d",
    "metaTitle": "Svenska åk 1: Bokstäver och ljud – k, ä, v, h, j och d",
-   "metaDescription": "Svenska åk 1: k, ä, v, h, j och d, hjärtorden med, vad, hon, mig och dig, en liten text att läsa med flyt och diktamen. 5 lektioner, cirka tre veckor.",
+   "metaDescription": "Svenska åk 1: k, ä, v, h, j och d, hjärtorden med, vad, hon, mig och dig, ljudrutor, en liten text att läsa och diktamen. {L} lektioner, cirka {W} veckor.",
    "weeks": 3,
    "lessons": [
     {
@@ -1611,6 +1611,34 @@
      "activity": null
     },
     {
+     "point": "K:segment-phonemes",
+     "id": "K:segment-phonemes#ljuda-och-skriva-i-rutor",
+     "types": [
+      "K-318",
+      "K-330"
+     ],
+     "tool": "sound-boxes",
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.1"
+      ]
+     }
+    },
+    {
+     "point": "1:spell-picture-words",
+     "id": "1:spell-picture-words#ordbank-och-rutor",
+     "types": [
+      "G1-301",
+      "G1-303"
+     ],
+     "tool": "letter-tiles",
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.6"
+      ]
+     }
+    },
+    {
      "point": "1:spell-picture-words",
      "id": "1:spell-picture-words#diktamen",
      "types": [
@@ -1630,7 +1658,7 @@
    "title": "Läsa och skriva ord och meningar",
    "metaTitle": "Läsa och skriva ord och meningar – lektionsplanering åk 1",
    "metaDescription": "Lektionsplanering i svenska för åk 1, arbetsområdet ”Läsa och skriva ord och meningar”: 8 lektioner med lärarkommentar och arbetsblad till varje lektion.",
-   "weeks": 4,
+   "weeks": 3,
    "lessons": [
     {
      "point": "K:word-picture-match",
@@ -1808,8 +1836,8 @@
    "subject": "literacy",
    "title": "Skriva egna texter",
    "metaTitle": "Svenska åk 1: Skriva egna texter | Lektionsplanering",
-   "metaDescription": "Svenska åk 1: skriva om sig själv, en lista, en lapp och en berättelse, mellanrum, tangentbordet samt läsa upp och lägga till. 6 lektioner, cirka tre veckor.",
-   "weeks": 3,
+   "metaDescription": "Svenska åk 1: skriva om sig själv, en lista, en lapp och en berättelse, mellanrum, tangentbordet samt läsa upp och lägga till. 6 lektioner, cirka två veckor.",
+   "weeks": 2,
    "lessons": [
     {
      "point": "K:spaces-between-words",
@@ -1869,8 +1897,8 @@
    "subject": "literacy",
    "title": "Läsa för att lära: faktatexter och läsfixare",
    "metaTitle": "Svenska åk 1: Läsa för att lära – faktatexter och läsfixare",
-   "metaDescription": "Svenska åk 1: berättelse eller faktatext, läsa och skriva om ett djur, rubrik och bildtext, läsfixarna och en bildinstruktion. 6 lektioner, cirka tre veckor.",
-   "weeks": 3,
+   "metaDescription": "Svenska åk 1: berättelse eller faktatext, läsa och skriva om ett djur, rubrik och bildtext, läsfixarna och en bildinstruktion. 6 lektioner, cirka två veckor.",
+   "weeks": 2,
    "lessons": [
     {
      "point": "1:story-or-fact-text",
@@ -2536,7 +2564,7 @@
    "title": "Ordkunskap och alfabetisk ordning",
    "metaTitle": "Ordkunskap och alfabetisk ordning – lektionsplanering åk 2",
    "metaDescription": "Lektionsplanering i svenska för åk 2, arbetsområdet ”Ordkunskap och alfabetisk ordning”: 8 lektioner med lärarkommentar och arbetsblad till varje lektion.",
-   "weeks": 4,
+   "weeks": 3,
    "lessons": [
     {
      "point": "1:alphabetical-order",
@@ -2824,7 +2852,7 @@
    "title": "Ljud som stavas på flera sätt: ng, sj, tj och j",
    "metaTitle": "Ng-, sj-, tj- och j-ljudet – lektionsplanering åk 2",
    "metaDescription": "Svenska åk 2: lektionsplanering om ng-ljudet, hårda och mjuka vokaler och hur sj-, tj- och j-ljudet stavas. 6 lektioner med lärarkommentar och arbetsblad.",
-   "weeks": 3,
+   "weeks": 2,
    "lessons": [
     {
      "point": "1:digraphs",
@@ -2888,7 +2916,7 @@
    "title": "Samtala, berätta och presentera",
    "metaTitle": "Samtala, berätta och presentera – lektionsplanering åk 2",
    "metaDescription": "Svenska åk 2: lektionsplanering om samtal i grupp, att berätta och presentera, talspråk och skriftspråk. 6 lektioner med lärarkommentar och arbetsblad.",
-   "weeks": 3,
+   "weeks": 2,
    "lessons": [
     {
      "point": "2:build-on-others-talk",
@@ -2949,7 +2977,7 @@
    "title": "Berättande text: inledning, händelse och avslutning",
    "metaTitle": "Berättande text – lektionsplanering åk 2",
    "metaDescription": "Svenska åk 2: lektionsplanering om berättelsens tre delar, personbeskrivning, berättelsekarta och respons. 5 lektioner med lärarkommentar och arbetsblad.",
-   "weeks": 3,
+   "weeks": 2,
    "lessons": [
     {
      "point": "2:story-beginning-ending",
@@ -3001,7 +3029,7 @@
    "subject": "literacy",
    "title": "Faktatexter och instruktioner",
    "metaTitle": "Faktatexter och instruktioner – lektionsplanering åk 2",
-   "metaDescription": "Svenska åk 2: lektionsplanering om djurgåtor, att jämföra djur, faktaböcker, faktatexter och instruktioner. 6 lektioner med lärarkommentar och arbetsblad.",
+   "metaDescription": "Svenska åk 2: lektionsplanering om djurgåtor, att jämföra djur, faktablad, faktaböcker, faktatexter och instruktioner. {L} lektioner med lärarkommentar och arbetsblad.",
    "weeks": 3,
    "lessons": [
     {
@@ -3019,6 +3047,24 @@
      ],
      "tool": null,
      "activity": null
+    },
+    {
+     "point": "2:animal-fact-file",
+     "id": "2:animal-fact-file#skriv-tre-meningar",
+     "types": [
+      "G2-341",
+      "G2-318"
+     ],
+     "titles": {
+      "G2-341": "Faktablad om ett djur: skriv tre meningar",
+      "G2-318": "Eget faktablad om ett djur"
+     },
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.3.4"
+      ]
+     }
     },
     {
      "point": "2:text-features",
@@ -3566,7 +3612,7 @@
    "title": "Läsa och förstå berättelser",
    "metaTitle": "Läsa och förstå berättelser – lektionsplanering åk 3",
    "metaDescription": "Svenska åk 3: lektionsplanering om läsflyt, att läsa mellan raderna, personernas känslor, budskap och läslogg. 5 lektioner med lärarkommentar och arbetsblad.",
-   "weeks": 3,
+   "weeks": 2,
    "lessons": [
     {
      "point": "3:prepare-reading-aloud",
@@ -3618,8 +3664,8 @@
    "subject": "literacy",
    "title": "Ordklasser, tempus och pronomen",
    "metaTitle": "Ordklasser, tempus och pronomen – lektionsplanering åk 3",
-   "metaDescription": "Lektionsplanering i svenska för åk 3, arbetsområdet ”Ordklasser, tempus och pronomen”: 6 lektioner med lärarkommentar och arbetsblad, cirka tre veckor.",
-   "weeks": 3,
+   "metaDescription": "Lektionsplanering i svenska för åk 3, arbetsområdet ”Ordklasser, tempus och pronomen”: 6 lektioner med lärarkommentar och arbetsblad, cirka två veckor.",
+   "weeks": 2,
    "lessons": [
     {
      "point": "2:word-classes",
@@ -3750,7 +3796,7 @@
    "title": "Sagor, myter och dikter",
    "metaTitle": "Sagor, myter och dikter – lektionsplanering åk 3",
    "metaDescription": "Svenska åk 3: lektionsplanering om folksagor, nordiska myter, dikter, Astrid Lindgren, Elsa Beskow och serier. 8 lektioner med lärarkommentar och arbetsblad.",
-   "weeks": 4,
+   "weeks": 3,
    "lessons": [
     {
      "point": "3:folk-tale-features",
@@ -3827,7 +3873,7 @@
    "title": "Stavning, ordbildning och ordval",
    "metaTitle": "Stavning, ordbildning och ordval – lektionsplanering åk 3",
    "metaDescription": "Lektionsplanering i svenska för åk 3, arbetsområdet ”Stavning, ordbildning och ordval”: 8 lektioner med lärarkommentar och arbetsblad till varje lektion.",
-   "weeks": 4,
+   "weeks": 3,
    "lessons": [
     {
      "point": "2:spelling-rules",
@@ -3966,7 +4012,7 @@
    "title": "Skiljetecken och stavning",
    "metaTitle": "Skiljetecken och stavning – lektionsplanering åk 3",
    "metaDescription": "Svenska åk 3: lektionsplanering om skiljetecken, stor bokstav, vanliga ord, ord som låter lika och ordlistan. 6 lektioner med lärarkommentar och arbetsblad.",
-   "weeks": 3,
+   "weeks": 2,
    "lessons": [
     {
      "point": "3:end-marks-own-texts",
@@ -4027,7 +4073,7 @@
    "title": "Muntliga presentationer och samtal",
    "metaTitle": "Muntliga presentationer och samtal – lektionsplanering åk 3",
    "metaDescription": "Svenska åk 3: lektionsplanering om åsikt och skäl, aktivt lyssnande, vägbeskrivningar och presentationer. 6 lektioner med lärarkommentar och arbetsblad.",
-   "weeks": 3,
+   "weeks": 2,
    "lessons": [
     {
      "point": "3:opinion-and-reason-in-talk",
@@ -4088,7 +4134,7 @@
    "title": "Texter för olika mottagare",
    "metaTitle": "Texter för olika mottagare – lektionsplanering åk 3",
    "metaDescription": "Svenska åk 3: lektionsplanering om brev och inbjudan, bokrecension, handstil, affischer och att skriva på nätet. 6 lektioner med lärarkommentar och arbetsblad.",
-   "weeks": 3,
+   "weeks": 2,
    "lessons": [
     {
      "point": "3:write-a-letter-or-invitation",
@@ -15222,6 +15268,1292 @@
      "goal": "förståelse för rum"
     }
    ]
+  },
+  {
+   "id": "sv-1-sv-rim-stavelser",
+   "slug": "rim-stavelser-och-lasflyt-ak-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Rim, stavelser och läsflyt",
+   "metaTitle": "Rim, stavelser och läsflyt: lektionsplanering åk 1",
+   "metaDescription": "Lektionsplanering i svenska för åk 1: rimkedjor, egna rimord, stavelsepussel, att läsa ord i delar och ord med konsonanter som hör ihop. {L} lektioner.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "1:rhyming",
+     "id": "1:rhyming#rimkedjor",
+     "types": [
+      "G1-344",
+      "G1-345"
+     ],
+     "activity": "rhyme-shop.rhyme.rf-k-2-a",
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.1",
+       "SV.1-3.3.1"
+      ]
+     }
+    },
+    {
+     "point": "1:rhyming",
+     "id": "1:rhyming#egna-rimord",
+     "types": [
+      "G1-346"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.1",
+       "SV.1-3.3.1"
+      ]
+     }
+    },
+    {
+     "point": "1:syllables-split",
+     "id": "1:syllables-split#stavelsepussel",
+     "types": [
+      "G1-326",
+      "G1-327"
+     ],
+     "tool": "syllable-splitter",
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.1"
+      ]
+     }
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "1:word-families-syllable-reading#lasa-ord-i-delar",
+     "types": [
+      "G1-331",
+      "G1-334"
+     ],
+     "tool": "blending-board",
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.1"
+      ]
+     }
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "1:word-families-syllable-reading#konsonanter-som-hor-ihop",
+     "types": [
+      "G1-333",
+      "G1-332"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-1-sv-handstil",
+   "slug": "handstil-bokstaver-ord-och-meningar-ak-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Handstil: bokstäver, ord och meningar",
+   "metaTitle": "Handstil åk 1: lektionsplanering i svenska",
+   "metaDescription": "Handstil i åk 1: eleverna formar små och stora bokstäver rätt, skriver av ord och skriver hela meningar på raden. {L} lektioner med arbetsblad.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:letter-formation",
+     "id": "K:letter-formation#sma-bokstaver-g-till-z",
+     "types": [
+      "K-279",
+      "K-280",
+      "K-281"
+     ],
+     "tool": "letter-studio",
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.5"
+      ]
+     }
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "K:letter-formation#stora-bokstaver-g-till-z",
+     "types": [
+      "K-254",
+      "K-255",
+      "K-256"
+     ],
+     "tool": "letter-studio",
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.5"
+      ]
+     }
+    },
+    {
+     "point": "K:word-sentence-tracing",
+     "id": "K:word-sentence-tracing#skriva-av-ord",
+     "types": [
+      "K-311",
+      "K-290"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.5"
+      ]
+     }
+    },
+    {
+     "point": "K:word-sentence-tracing",
+     "id": "K:word-sentence-tracing#hela-meningar",
+     "types": [
+      "K-391",
+      "K-388"
+     ],
+     "titles": {
+      "K-391": "Spåra och skriv meningar",
+      "K-388": "Dagens ord: läs, spåra och skriv"
+     },
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-1-sv-lasa-meningar",
+   "slug": "lasa-meningar-och-folja-instruktioner-ak-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Läsa meningar och följa instruktioner",
+   "metaTitle": "Läsa meningar och instruktioner: planering åk 1",
+   "metaDescription": "Läsförståelse i åk 1: sant eller falskt, instruktioner i två steg, ord som saknas, omkastade meningar, frågeord, bildberättelser och små böcker. {L} lektioner.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "1:read-and-follow",
+     "id": "1:read-and-follow#sant-eller-falskt",
+     "types": [
+      "G1-341",
+      "G1-308"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.1",
+       "SV.1-3.3.4"
+      ]
+     }
+    },
+    {
+     "point": "1:read-and-follow",
+     "id": "1:read-and-follow#instruktioner-i-tva-steg",
+     "types": [
+      "G1-339",
+      "G1-340"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.1",
+       "SV.1-3.3.4"
+      ]
+     }
+    },
+    {
+     "point": "1:cloze",
+     "id": "1:cloze#valj-ordet-som-passar",
+     "types": [
+      "G1-367",
+      "G1-366"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.1"
+      ]
+     }
+    },
+    {
+     "point": "1:unscramble-sentence",
+     "id": "1:unscramble-sentence#hitta-borjan",
+     "types": [
+      "G1-302",
+      "G1-283"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.6",
+       "SV.1-3.1.3"
+      ]
+     }
+    },
+    {
+     "point": "1:question-words",
+     "id": "1:question-words#fyll-i-frageordet",
+     "types": [
+      "G1-374",
+      "G1-375"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.1"
+      ]
+     }
+    },
+    {
+     "point": "1:story-sequencing",
+     "id": "1:story-sequencing#borjan-mitten-och-slutet",
+     "types": [
+      "G1-401"
+     ],
+     "tool": "story-line",
+     "cites": {
+      "lgr22": [
+       "SV.1-3.3.2",
+       "SV.1-3.1.1"
+      ]
+     }
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "titles": {
+      "K-629": "Läs en liten bok",
+      "K-631": "En liten bok: läs och prata"
+     },
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-1-sv-berattelser-pjas",
+   "slug": "berattelser-kanslor-och-en-liten-pjas-ak-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Berättelser, känslor och en liten pjäs",
+   "metaTitle": "Berättelser och en liten pjäs: planering åk 1",
+   "metaDescription": "Eleverna i åk 1 läser med flyt, återberättar en fabel, hittar känsloord, jämför med egna erfarenheter och läser en liten pjäs med roller. {L} lektioner.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "1:repeated-reading",
+     "types": [
+      "G1-786"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.1"
+      ]
+     }
+    },
+    {
+     "point": "1:retell-and-lesson",
+     "types": [
+      "G1-581"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.2",
+       "SV.1-3.3.2"
+      ]
+     }
+    },
+    {
+     "point": "1:feeling-and-sense-words",
+     "types": [
+      "G1-582"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.4.2"
+      ]
+     }
+    },
+    {
+     "point": "1:connections-and-comments",
+     "types": [
+      "G1-886"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.2"
+      ]
+     }
+    },
+    {
+     "point": "1:characters-and-setting-in-a-play",
+     "types": [
+      "G1-888"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.3.1",
+       "SV.1-3.1.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-2-sv-lasa-mera",
+   "slug": "lasa-mera-berattelser-dikter-och-webbsidor-ak-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Läsa mera: berättelser, dikter och webbsidor",
+   "metaTitle": "Läsförståelse åk 2: berättelser, dikter och webbsidor",
+   "metaDescription": "Läsförståelse i åk 2: eleverna svarar på frågor till fyra korta berättelser, läser en dikt, en bild med etiketter och en webbsida för barn. {L} lektioner.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "2:read-and-answer",
+     "id": "2:read-and-answer#bullar-och-biblioteket",
+     "types": [
+      "G2-270",
+      "G2-271"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.1",
+       "SV.1-3.1.2"
+      ]
+     }
+    },
+    {
+     "point": "2:read-and-answer",
+     "id": "2:read-and-answer#snolyktan-och-farjan",
+     "types": [
+      "G2-272",
+      "G2-273"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.1",
+       "SV.1-3.1.2"
+      ]
+     }
+    },
+    {
+     "point": "2:rhyme-repeat-and-beat",
+     "types": [
+      "G2-768"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.3.1"
+      ]
+     }
+    },
+    {
+     "point": "2:diagram-and-text",
+     "types": [
+      "G2-521",
+      "G2-524"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.3.5"
+      ]
+     }
+    },
+    {
+     "point": "1:parts-of-digital-texts",
+     "types": [
+      "G1-890"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.3.5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-2-sv-verb-meningar",
+   "slug": "verb-meningar-och-bindeord-ak-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Verb, meningar och bindeord",
+   "metaTitle": "Verb, meningar och bindeord: lektionsplanering åk 2",
+   "metaDescription": "Språklära i åk 2: verbets grundform, presens och preteritum, ordklasser, punkt eller frågetecken, bindeord och hur man bygger ut en mening. {L} lektioner.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "2:verb-forms",
+     "id": "2:verb-forms#grundformen",
+     "types": [
+      "G2-338",
+      "G2-337"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.6"
+      ]
+     }
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "2:verb-forms#verb-i-meningar",
+     "types": [
+      "G2-334",
+      "G2-335"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.6"
+      ]
+     }
+    },
+    {
+     "point": "2:word-classes",
+     "id": "2:word-classes#sortera-fler-ord",
+     "types": [
+      "G2-285",
+      "G2-287"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.6"
+      ]
+     }
+    },
+    {
+     "point": "2:sentence-boundaries",
+     "id": "2:sentence-boundaries#punkt-eller-fragetecken",
+     "types": [
+      "G2-281",
+      "G2-311"
+     ],
+     "activity": "sentence-clinic.fix-it.l-2-1",
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.6",
+       "SV.K3.2"
+      ]
+     }
+    },
+    {
+     "point": "1:joining-words",
+     "types": [
+      "G1-594"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.6"
+      ]
+     }
+    },
+    {
+     "point": "2:expansion-test",
+     "types": [
+      "G2-892"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-2-sv-sammansatta-ord",
+   "slug": "sammansatta-ord-andelser-och-ordlistan-ak-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Sammansatta ord, ändelser och ordlistan",
+   "metaTitle": "Sammansatta ord och ordlistan: lektionsplanering åk 2",
+   "metaDescription": "Stavning i åk 2: sammansatta ord och särskrivning, ord i plural, stavningsregler och att hitta snabbt i ordlistan. {L} lektioner med arbetsblad.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "2:compound-words",
+     "id": "2:compound-words#orddetektiven",
+     "types": [
+      "G2-332",
+      "G2-333"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.1",
+       "SV.1-3.1.6"
+      ]
+     }
+    },
+    {
+     "point": "2:compound-or-two-words",
+     "types": [
+      "G2-001"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.6"
+      ]
+     }
+    },
+    {
+     "point": "K:singular-plural",
+     "id": "K:singular-plural#skriv-pluralformen",
+     "types": [
+      "K-314",
+      "K-303"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.6"
+      ]
+     }
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "2:spelling-rules#regeldetektiven",
+     "types": [
+      "G2-325",
+      "G2-324"
+     ],
+     "titles": {
+      "G2-325": "Regeldetektiven: ringa in de dubbla bokstäverna",
+      "G2-324": "En eller två bokstäver? Välj rätt"
+     },
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.6"
+      ]
+     }
+    },
+    {
+     "point": "1:alphabetical-order",
+     "id": "1:alphabetical-order#hitta-i-ordlistan",
+     "types": [
+      "G1-263",
+      "G1-245"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-3-sv-ratt-ord",
+   "slug": "ratt-ord-pa-ratt-plats-sin-dem-lig-och-talesatt-ak-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Rätt ord på rätt plats: sin, dem, -lig och talesätt",
+   "metaTitle": "Sin eller hans, de eller dem: lektionsplanering åk 3",
+   "metaDescription": "Språket i åk 3: sin eller hans, de eller dem, adjektiv på -ig och -lig, svåra ord som texten förklarar och svenska talesätt. {L} lektioner.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "3:sin-or-hans",
+     "types": [
+      "G3-001"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.6"
+      ]
+     }
+    },
+    {
+     "point": "3:de-or-dem",
+     "types": [
+      "G3-002"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.6",
+       "SV.1-3.4.4"
+      ]
+     }
+    },
+    {
+     "point": "3:adjective-suffixes-ig-lich",
+     "types": [
+      "G3-984"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.6"
+      ]
+     }
+    },
+    {
+     "point": "3:context-clues",
+     "types": [
+      "G3-973"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.1"
+      ]
+     }
+    },
+    {
+     "point": "3:literal-nonliteral",
+     "types": [
+      "G3-970"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-3-sv-jamfora-texter",
+   "slug": "forsta-och-jamfora-texter-ak-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Förstå och jämföra texter",
+   "metaTitle": "Läsförståelse åk 3: förstå och jämföra texter",
+   "metaDescription": "Läsförståelse i åk 3: styckets huvudtanke, orsak och verkan, folksaga, fabel eller sägen, två böcker av samma författare och ett boksamtal. {L} lektioner.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "3:main-idea-key-details",
+     "types": [
+      "G3-672"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.2",
+       "SV.1-3.3.4"
+      ]
+     }
+    },
+    {
+     "point": "3:events-cause-effect",
+     "types": [
+      "G3-501"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.3.4"
+      ]
+     }
+    },
+    {
+     "point": "3:kinds-of-traditional-tales",
+     "types": [
+      "G3-979"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.3.1"
+      ]
+     }
+    },
+    {
+     "point": "3:two-books-one-author",
+     "types": [
+      "G3-981"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.3.2"
+      ]
+     }
+    },
+    {
+     "point": "3:story-discussion",
+     "types": [
+      "G3-678"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.2",
+       "SV.1-3.2.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-3-sv-battre-texter",
+   "slug": "battre-texter-tankekarta-stycken-och-slut-ak-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Bättre texter: tankekarta, stycken och slut",
+   "metaTitle": "Skriva bättre texter: lektionsplanering åk 3",
+   "metaDescription": "Skrivstrategier i åk 3: samla ord i en tankekarta, binda ihop meningar, dela in texten i stycken och skriva ett slut som knyter ihop. {L} lektioner.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "3:mind-map",
+     "types": [
+      "G3-003"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.4.1",
+       "SV.1-3.1.2"
+      ]
+     }
+    },
+    {
+     "point": "3:joining-words",
+     "types": [
+      "G3-971"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.6"
+      ]
+     }
+    },
+    {
+     "point": "3:paragraphs",
+     "types": [
+      "G3-004"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.3",
+       "SV.1-3.1.4"
+      ]
+     }
+    },
+    {
+     "point": "3:story-endings",
+     "types": [
+      "G3-837"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.3.2",
+       "SV.1-3.1.3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-3-sv-samtal-pjas-meddelanden",
+   "slug": "samtal-pjas-och-meddelanden-ak-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Samtal, pjäs och meddelanden",
+   "metaTitle": "Gruppsamtal, pjäs och meddelanden: planering åk 3",
+   "metaDescription": "Muntligt i åk 3: lyssna och skriva stödord, samtala i grupp, spela en kort pjäs och förstå hur ett meddelande på nätet kan uppfattas. {L} lektioner.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "3:listen-for-main-idea",
+     "types": [
+      "G3-976"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.2.2"
+      ]
+     }
+    },
+    {
+     "point": "3:group-discussion",
+     "types": [
+      "G3-005"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.2.1",
+       "SV.K3.1"
+      ]
+     }
+    },
+    {
+     "point": "3:perform-a-play",
+     "types": [
+      "G3-689"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.3.1"
+      ]
+     }
+    },
+    {
+     "point": "3:kind-words-online",
+     "types": [
+      "G3-816"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.4.3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-2-sv-bild-text",
+   "slug": "bilder-som-berattar-ak-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Bilder som berättar",
+   "metaTitle": "Bild och berättande: lektionsplanering åk 2",
+   "metaDescription": "Lektionsplanering i bild och svenska för åk 2: rita steg för steg, rita till en saga, välj material och gör ett kollage. {L} lektioner med arbetsblad.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "2:drawing",
+     "types": [
+      "G2-390",
+      "G2-391"
+     ],
+     "titles": {
+      "G2-390": "Rita steg för steg och skriv om djuret",
+      "G2-391": "Rita ett djur ur minnet"
+     },
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "BL.1-3.1.2",
+       "SV.1-3.1.3"
+      ]
+     }
+    },
+    {
+     "point": "2:draw-a-story-picture",
+     "types": [
+      "G2-037"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "BL.1-3.1.1",
+       "BL.1-3.2.1"
+      ]
+     }
+    },
+    {
+     "point": "2:art-materials-what-for",
+     "types": [
+      "G2-038"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "BL.1-3.2.2"
+      ]
+     }
+    },
+    {
+     "point": "2:collage-from-old-pictures",
+     "types": [
+      "G2-039"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "BL.1-3.1.3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-3-sv-bilder-berattar",
+   "slug": "foton-bilder-och-normer-ak-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Foton, bilder och normer",
+   "metaTitle": "Foton, bilder och normer: lektionsplanering åk 3",
+   "metaDescription": "Lektionsplanering i bild för åk 3: fotouppdrag, bilder då och nu, normer i reklam och frågan om du får använda en bild. {L} lektioner med arbetsblad.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "3:photo-assignment",
+     "types": [
+      "G3-009"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "BL.1-3.1.4",
+       "BL.1-3.2.2"
+      ]
+     }
+    },
+    {
+     "point": "3:pictures-then-and-now",
+     "types": [
+      "G3-010"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "BL.1-3.3.1"
+      ]
+     }
+    },
+    {
+     "point": "3:pictures-and-norms",
+     "types": [
+      "G3-011"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "BL.1-3.3.2"
+      ]
+     }
+    },
+    {
+     "point": "3:may-i-use-the-picture",
+     "types": [
+      "G3-012"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "BL.1-3.1.5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-1-tk-sma-detektiver",
+   "slug": "sma-detektiver-titta-prova-och-forklara-ak-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "thinking",
+   "title": "Små detektiver: titta, prova och förklara",
+   "metaTitle": "Problemlösning åk 1: små detektiver – planering",
+   "metaDescription": "Problemlösning och logik i åk 1: finn fel, planera en väg, bildgåtor, bildsudoku och logikpussel där eleverna förklarar hur de tänker. {L} lektioner.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "1:find-the-differences",
+     "types": [
+      "G1-413",
+      "G1-415"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [],
+      "prepares": []
+     }
+    },
+    {
+     "point": "1:mazes",
+     "types": [
+      "G1-420",
+      "G1-423"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [],
+      "prepares": []
+     }
+    },
+    {
+     "point": "1:picture-analogies",
+     "types": [
+      "G1-157"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [],
+      "prepares": []
+     }
+    },
+    {
+     "point": "1:picture-sudoku",
+     "types": [
+      "G1-158"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [],
+      "prepares": [
+       "MA.1-3.6.1"
+      ]
+     }
+    },
+    {
+     "point": "1:logic-picture-clues",
+     "types": [
+      "G1-349"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [],
+      "prepares": [
+       "MA.1-3.6.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-2-tk-problemlosning",
+   "slug": "problemlosning-ledtradar-strategier-och-egna-fragor-ak-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "thinking",
+   "title": "Problemlösning: ledtrådar, strategier och egna frågor",
+   "metaTitle": "Problemlösning åk 2: lektionsplanering i matematik",
+   "metaDescription": "Problemlösning i åk 2: kortaste vägen, logikpussel, hitta alla sätt, gissa och pröva och hitta på egna räknehändelser med en fråga. {L} lektioner.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "2:find-differences",
+     "types": [
+      "G2-388",
+      "G2-389"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "SV.1-3.1.3"
+      ]
+     }
+    },
+    {
+     "point": "1:mazes",
+     "id": "1:mazes#kortaste-vagen",
+     "types": [
+      "G1-422",
+      "G1-424"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [],
+      "prepares": []
+     }
+    },
+    {
+     "point": "2:logic-grid",
+     "types": [
+      "G2-319",
+      "G2-345"
+     ],
+     "activity": null,
+     "tool": null,
+     "cites": {
+      "lgr22": [],
+      "prepares": [
+       "MA.1-3.6.1"
+      ]
+     }
+    },
+    {
+     "point": "2:find-all-combinations",
+     "types": [
+      "G2-943"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "MA.1-3.6.1"
+      ]
+     }
+    },
+    {
+     "point": "2:guess-and-check",
+     "types": [
+      "G2-002"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "MA.1-3.6.1"
+      ]
+     }
+    },
+    {
+     "point": "2:ask-and-write-story-problems",
+     "types": [
+      "G2-961"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "MA.1-3.6.2",
+       "MA.1-3.6.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-3-tk-logik-problemlosning",
+   "slug": "logik-strategier-och-resonemang-ak-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "thinking",
+   "title": "Logik, strategier och resonemang",
+   "metaTitle": "Problemlösning åk 3: logik och strategier – planering",
+   "metaDescription": "Problemlösning i åk 3: sortera i två cirklar, logikpussel, sudoku, välja strategi, skriva egna problem, resonera och visa på fyra sätt. {L} lektioner.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "3:two-attribute-sort",
+     "types": [
+      "G3-353"
+     ],
+     "tool": "sorting-hoops",
+     "activity": null,
+     "cites": {
+      "lgr22": [
+       "MA.1-3.4.2"
+      ]
+     }
+    },
+    {
+     "point": "3:logic-grids",
+     "types": [
+      "G3-378",
+      "G3-379"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [],
+      "prepares": [
+       "MA.1-3.6.1"
+      ]
+     }
+    },
+    {
+     "point": "3:latin-square-sudoku",
+     "types": [
+      "G3-348"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [],
+      "prepares": [
+       "MA.1-3.6.1"
+      ]
+     }
+    },
+    {
+     "point": "3:choose-a-strategy",
+     "types": [
+      "G3-006"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "MA.K3.3",
+       "MA.1-3.6.1"
+      ]
+     }
+    },
+    {
+     "point": "3:invent-word-problems",
+     "types": [
+      "G3-290"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "MA.1-3.6.2",
+       "MA.1-3.6.1"
+      ]
+     }
+    },
+    {
+     "point": "3:always-sometimes-never",
+     "types": [
+      "G3-007"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "MA.K3.4"
+      ]
+     }
+    },
+    {
+     "point": "3:four-representations",
+     "types": [
+      "G3-008"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "MA.K3.5"
+      ]
+     }
+    }
+   ]
   }
  ],
  "plans": [
@@ -15310,9 +16642,13 @@
     "sv-1-sv-hoglasning-berattande",
     "sv-1-sv-bokstaver-ljud-3",
     "sv-1-sv-ord-meningar",
+    "sv-1-sv-rim-stavelser",
     "sv-1-sv-bokstaver-ljud-4",
+    "sv-1-sv-handstil",
     "sv-1-sv-skriva-egna-texter",
-    "sv-1-sv-faktatexter-lasfixare"
+    "sv-1-sv-lasa-meningar",
+    "sv-1-sv-faktatexter-lasfixare",
+    "sv-1-sv-berattelser-pjas"
    ]
   },
   {
@@ -15343,12 +16679,16 @@
    "metaDescription": "{units} arbetsområden i svenska för åk 2 i den ordning de undervisas, cirka {weeks} veckor, med veckorna och lektionerna för varje arbetsområde.",
    "units": [
     "sv-2-sv-langa-korta-vokaler",
+    "sv-2-sv-bild-text",
     "sv-2-sv-ordkunskap",
     "sv-2-sv-lasa-skriva-texter",
     "sv-2-sv-lasfixarna",
+    "sv-2-sv-lasa-mera",
     "sv-2-sv-substantiv",
+    "sv-2-sv-verb-meningar",
     "sv-2-sv-ng-sj-tj-j-ljud",
     "sv-2-sv-samtala-presentera",
+    "sv-2-sv-sammansatta-ord",
     "sv-2-sv-berattande-text",
     "sv-2-sv-faktatexter-instruktioner"
    ]
@@ -15366,9 +16706,14 @@
     "sv-3-sv-ordklasser",
     "sv-3-sv-berattande-text",
     "sv-3-sv-sagor-myter-dikter",
+    "sv-3-sv-ratt-ord",
     "sv-3-sv-stavning-ordbildning",
+    "sv-3-sv-jamfora-texter",
     "sv-3-sv-faktatexter",
+    "sv-3-sv-battre-texter",
     "sv-3-sv-skiljetecken-stavning",
+    "sv-3-sv-samtal-pjas-meddelanden",
+    "sv-3-sv-bilder-berattar",
     "sv-3-sv-muntliga-presentationer",
     "sv-3-sv-texter-mottagare"
    ]

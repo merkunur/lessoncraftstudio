@@ -111,5 +111,35 @@
    "no3-gangetabellen",
    "3:times-tables#gangetabellen-3"
   ]
+ ],
+ "blending-decoding": [
+  [
+   "no1-nor-bokstaver-1",
+   "1:letter-sound-intro"
+  ],
+  [
+   "no1-nor-bokstaver-1",
+   "K:segment-phonemes#trekk-lydene-sammen-sol-ris-og"
+  ],
+  [
+   "no1-nor-bokstaver-3",
+   "1:word-families-syllable-reading"
+  ],
+  [
+   "no1-nor-vokal-diftong",
+   "1:letter-sound-intro#ng-og-nk-seng-og-benk"
+  ],
+  [
+   "no1-nor-ord",
+   "K:word-picture-match#koble-ord-og-bilde"
+  ],
+  [
+   "no1-nor-setninger",
+   "1:cloze"
+  ],
+  [
+   "no1-nor-fortellinger",
+   "1:story-key-details"
+  ]
  ]
 }

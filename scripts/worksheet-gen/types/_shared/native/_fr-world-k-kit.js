@@ -131,7 +131,7 @@ const meme = (p) => String(p || '').replace(/~\d+$/, '').replace(/^o:spraysol$/,
 const ecoute = ({ n, k = 3, bank, h, leadW }) => (env) => {
   const got = deal(bank, n, env.ctx, env.tag, (x, out) => !out.some((o) => (o.lead && meme(o.lead) === meme(x.lead)) || o.r === x.r)), pos = spots(n, k, env.ctx, env.tag), { own, sg } = heads(got, env), S = sayer(own, sg);
   const three = got.map((q, i) => { const a = env.rng.shuffle(q.x.slice()).slice(0, k - 1); a.splice(pos[i], 0, q.r); return a; });
-  return { rows: n, html: SV.rows(got.map((q, i) => ({ lead: own ? lookLead(q.lead) : signLead(sg[i]), opts: SV.numOpts(k, pos[i]) })), { k, leadW: leadW || (own ? 150 : 78), avail: h, first: env.first }), say: got.map((q, i) => S(i, `${q.q}\n    ${three[i].map((s, j) => `${j + 1} : ${s}`).join('   ')}`)), key: got.map((q, i) => `numéro ${pos[i] + 1}, ${q.r}`), words: got.map((q) => q.q), noms: '' };
+  return { rows: n, html: SV.rows(got.map((q, i) => ({ lead: own ? lookLead(q.lead) : signLead(sg[i]), opts: SV.numOpts(k, pos[i]) })), { k, leadW: leadW || (own ? 150 : 78), avail: h, first: env.first }), say: got.map((q, i) => S(i, `${q.q}\n    ${three[i].map((s, j) => `${j + 1} : ${s}`).join(' · ')}`)), key: got.map((q, i) => `numéro ${pos[i] + 1}, ${q.r}`), words: got.map((q) => q.q), noms: '' };
 };
 /** ordre: number the pictures. seqs: stories [{ w, p }]; one of them for this copy; shown so that nothing stands at its own place */
 const ordre = ({ seqs, cols, h, last = '', given = 0 }) => (env) => {

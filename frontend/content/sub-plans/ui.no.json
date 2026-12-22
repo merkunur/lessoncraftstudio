@@ -231,5 +231,19 @@
  "gradeName_K": "Før skolestart",
  "position_early_K": "Starten av barnehageåret",
  "position_middle_K": "Midten av barnehageåret",
- "position_late_K": "Slutten av barnehageåret"
+ "position_late_K": "Slutten av barnehageåret",
+ "verRingTitle": "I ringen",
+ "verRingPage": "I ringen, uten ark",
+ "verTogetherTitle": "Alle sammen",
+ "verTogetherPage": "Felles avslutning, uten ark",
+ "verSpareName": "Ekstraark",
+ "verSpareLink": "Ekstraark, hvis dere får tid til overs: {title}",
+ "verSpareHandOut": "{title}: bare til elever som er ferdige med begge arkene sine, eller til en annen del av dagen. Noen få kopier på pulten er nok. Arket trenger ikke å bli ferdig.",
+ "verSpareInside": "{n} arbeidsark: ett til hver av de to delene der elevene arbeider selv, og to ekstraark. Der det finnes, er det også et lettere ark og et ark til dem som blir tidlig ferdige",
+ "verSpare_pdfIntro": "Alt i timen er kjent stoff; du skal ikke undervise i noe nytt. Timen har fire deler: oppstart i ringen, to deler der elevene arbeider selv med hvert sitt ark, og en felles avslutning. Hver elev får altså to ark. På de neste sidene står det en kort gjennomgang til hver del. Tidene er veiledende for 45 minutter. De to ekstraarkene trenger du bare hvis dere får tid til overs. Sidene om klassen bakerst forteller hvordan vi pleier å gjøre det.",
+ "verSpare_pdfBefore2": "Legg de kopierte arkene til de to arbeidsdelene i bunker i samme rekkefølge som lista under: én bunke til alle, ofte også noen kopier av et lettere ark og en bunke til dem som blir tidlig ferdige. Legg ekstraarkene for seg. Mangler det kopier, spør du på kontoret eller en kollega.",
+ "verSpare_pdfAny2": "En elev som blir tidlig ferdig, får arket til dem som blir tidlig ferdige, hvis det finnes et, og ellers et ekstraark. Eleven kan også lese eller tegne på baksiden. Er nesten hele klassen ferdig før tiden, samler du inn arkene og velger noe fra lista «Hvis dere får tid til overs».",
+ "verSpare_pdfMorningDo": "Ta opprop ved hjelp av klasselista: Den som hører navnet sitt, vinker eller svarer. Tell så sammen hvor mange dere er.",
+ "verSpare_pdfBefore4": "Les gjennom leken til oppstarten og den til avslutningen på forhånd. Du trenger ingenting til dem, eller bare noen få ting fra klasserommet.",
+ "verSpare_pdfBell": "Samle inn arkene, og la elevene rydde plassen sin før dere avslutter sammen. Sidene om klassen forteller hva som skjer etterpå: friminutt, en ny time, matpause eller skoleslutt. Er dette den siste timen for dagen, og du ikke vet hvordan et barn kommer seg hjem, om det skal på SFO, eller hvem som kan hente det, spør du på kontoret; ikke gjett."
 }

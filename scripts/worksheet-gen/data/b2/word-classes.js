@@ -906,7 +906,7 @@ const WORD_CLASSES = {
         "tier": 2
       },
       {
-        "w": "rire",
+        "w": "plonger",
         "tier": 2
       },
       {
@@ -926,7 +926,7 @@ const WORD_CLASSES = {
         "tier": 2
       },
       {
-        "w": "lancer",
+        "w": "coller",
         "tier": 2
       },
       {
@@ -984,19 +984,19 @@ const WORD_CLASSES = {
         "tier": 1
       },
       {
-        "w": "rouge",
+        "w": "joli",
         "tier": 1
       },
       {
-        "w": "bleu",
+        "w": "triste",
         "tier": 1
       },
       {
-        "w": "chaud",
+        "w": "fatigué",
         "tier": 1
       },
       {
-        "w": "froid",
+        "w": "léger",
         "tier": 1
       },
       {
@@ -1004,7 +1004,7 @@ const WORD_CLASSES = {
         "tier": 1
       },
       {
-        "w": "haut",
+        "w": "énorme",
         "tier": 1
       },
       {
@@ -1016,11 +1016,11 @@ const WORD_CLASSES = {
         "tier": 1
       },
       {
-        "w": "calme",
+        "w": "amusant",
         "tier": 2
       },
       {
-        "w": "brillant",
+        "w": "épais",
         "tier": 2
       },
       {
@@ -1028,7 +1028,7 @@ const WORD_CLASSES = {
         "tier": 2
       },
       {
-        "w": "sucré",
+        "w": "fragile",
         "tier": 2
       },
       {
@@ -1048,11 +1048,11 @@ const WORD_CLASSES = {
         "tier": 2
       },
       {
-        "w": "curieux",
+        "w": "silencieux",
         "tier": 3
       },
       {
-        "w": "malin",
+        "w": "prudent",
         "tier": 3
       },
       {
@@ -1060,7 +1060,7 @@ const WORD_CLASSES = {
         "tier": 3
       },
       {
-        "w": "rond",
+        "w": "pointu",
         "tier": 2
       },
       {
@@ -1072,11 +1072,11 @@ const WORD_CLASSES = {
         "tier": 1
       },
       {
-        "w": "vert",
+        "w": "beau",
         "tier": 1
       },
       {
-        "w": "jaune",
+        "w": "heureux",
         "tier": 1
       },
       {
@@ -1088,7 +1088,7 @@ const WORD_CLASSES = {
         "tier": 2
       },
       {
-        "w": "vieux",
+        "w": "dangereux",
         "tier": 2
       },
       {

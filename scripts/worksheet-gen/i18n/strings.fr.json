@@ -78,12 +78,12 @@
     "instruction": "Écris le nombre qui vient avant et celui qui vient après."
   },
   "K-022": {
-    "title": "Coincé au milieu",
+    "title": "Le nombre entre deux nombres",
     "instruction": "Écris le nombre qui vient entre les deux."
   },
   "K-023": {
-    "title": "Décollage ! 10, 9, 8…",
-    "instruction": "Compte à l'envers. Écris chaque nombre manquant."
+    "title": "Compter à rebours : 10, 9, 8…",
+    "instruction": "Compte à rebours. Écris chaque nombre manquant."
   },
   "K-024": {
     "title": "Relier à la grille",
@@ -94,7 +94,7 @@
     "instruction": "Trace un trait de chaque nombre vers ses bâtons."
   },
   "K-027": {
-    "title": "Compter le quadrillage",
+    "title": "Compter des images rangées en lignes",
     "instruction": "Compte toutes les images. Écris combien il y en a en tout.",
     "printTitle": "Compter les images rangées en lignes"
   },
@@ -151,8 +151,8 @@
     "instruction": "Entoure chaque GRANDE image. Laisse les petites de côté."
   },
   "K-042": {
-    "title": "Faire le tri",
-    "instruction": "Trace un trait de chaque image vers le bac où elle va."
+    "title": "Trier des images en deux groupes",
+    "instruction": "Trace un trait de chaque image vers la boîte où elle va."
   },
   "K-043": {
     "title": "Lequel est différent ?",
@@ -211,11 +211,11 @@
     "instruction": "Compare les deux images. Entoure ce qui a changé à droite."
   },
   "K-062": {
-    "title": "Trouver les jumeaux",
+    "title": "Trouver les deux images identiques",
     "instruction": "Deux images sont exactement pareilles. Trouve-les et entoure-les."
   },
   "K-063": {
-    "title": "Miroir, miroir",
+    "title": "Le reflet dans le miroir",
     "instruction": "Entoure l'image qui montre le reflet dans le miroir."
   },
   "K-064": {
@@ -235,8 +235,8 @@
     "instruction": "Entoure chaque image qui est DANS la grande forme."
   },
   "K-068": {
-    "title": "Qu'est-ce qui complète ?",
-    "instruction": "Chaque rangée montre une sorte d'image. Entoure la pièce qui va dans la case vide."
+    "title": "Tableau d’images : quelle image manque ?",
+    "instruction": "Dans chaque rangée, c’est toujours la même image. Entoure l’image qui va dans la case vide."
   },
   "K-069": {
     "title": "Qu'est-ce que c'est ?",
@@ -260,8 +260,8 @@
     "instruction": "Regarde la suite. Entoure la forme qui vient ensuite."
   },
   "K-078": {
-    "title": "Formes jumelles",
-    "instruction": "Chaque forme a sa jumelle. Relie les deux formes de chaque paire."
+    "title": "Relier les formes identiques",
+    "instruction": "Chaque forme est là deux fois. Relie les deux formes pareilles."
   },
   "K-079": {
     "title": "Grandes et petites formes",
@@ -296,7 +296,7 @@
     "instruction": "Combien de points en plus pour faire 10 ? Écris le nombre manquant."
   },
   "G1-110": {
-    "title": "Maths des dominos",
+    "title": "Additionner avec les dominos",
     "instruction": "Compte les deux côtés du domino. Écris la somme."
   },
   "G1-111": {
@@ -320,19 +320,19 @@
     "instruction": "Compte le groupe. Écris le nombre manquant pour atteindre le total."
   },
   "G1-116": {
-    "title": "Avance en comptant !",
-    "instruction": "Pars du point. Saute en avant et écris où tu atterris."
+    "title": "Avancer sur la ligne des nombres",
+    "instruction": "Pars du point. Saute en avant et écris où tu arrives."
   },
   "G1-117": {
-    "title": "Recule en comptant !",
-    "instruction": "Pars du point. Saute en arrière et écris où tu atterris."
+    "title": "Reculer sur la ligne des nombres",
+    "instruction": "Pars du point. Saute en arrière et écris où tu arrives."
   },
   "G1-118": {
-    "title": "Saute sur la ligne !",
+    "title": "Additionner sur la ligne des nombres",
     "instruction": "Pars du point. Compte les sauts. Écris le résultat de l'addition."
   },
   "G1-119": {
-    "title": "Saute en arrière",
+    "title": "Soustraire sur la ligne des nombres",
     "instruction": "Suis les sauts en arrière. Écris le résultat de la soustraction."
   },
   "G1-120": {
@@ -340,7 +340,7 @@
     "instruction": "Compte les dizaines et les unités. Écris le nombre."
   },
   "G1-121": {
-    "title": "Bien construit",
+    "title": "Représenter un nombre : dizaines et unités",
     "instruction": "Entoure les blocs qui montrent le nombre."
   },
   "G1-122": {
@@ -380,7 +380,7 @@
     "instruction": "Écris le nombre qui a 10 de moins et celui qui a 10 de plus."
   },
   "G1-133": {
-    "title": "Étirer le nombre",
+    "title": "Décomposer un nombre en dizaines et unités",
     "instruction": "Regarde les blocs. Entoure la décomposition qui correspond."
   },
   "G1-135": {
@@ -398,11 +398,11 @@
     "instruction": "Compare les nombres. Entoure le bon signe."
   },
   "G1-138": {
-    "title": "Où habite-t-il ?",
+    "title": "Trouver un nombre sur la ligne des nombres",
     "instruction": "Trouve le nombre sur la ligne. Entoure son point."
   },
   "G1-139": {
-    "title": "Carreau par carreau",
+    "title": "Mesurer une longueur avec des carreaux",
     "instruction": "Chaque objet repose sur des carreaux. Compte-les et écris la longueur."
   },
   "G1-140": {
@@ -414,7 +414,7 @@
     "instruction": "Compte les images dans chaque rangée. Écris les nombres."
   },
   "G1-142": {
-    "title": "Le plus de tous",
+    "title": "Lire un graphique : où y en a-t-il le plus ?",
     "instruction": "Regarde le graphique. Entoure celui qui en a le PLUS."
   },
   "G1-143": {
@@ -435,23 +435,23 @@
     "instruction": "Lis les résultats du comptage. Colorie dans le graphique autant de cases que chaque résultat l'indique."
   },
   "G1-148": {
-    "title": "À l'heure pile",
+    "title": "Lire l’heure : les heures piles",
     "instruction": "Lis chaque horloge. Entoure l'heure qui correspond."
   },
   "G1-149": {
-    "title": "Et demie ?",
+    "title": "Lire l’heure : heures piles et demies",
     "instruction": "Lis chaque horloge. Entoure l'heure qui correspond."
   },
   "G1-150": {
-    "title": "Horloges en paires",
-    "instruction": "Trace un trait de chaque horloge vers son heure numérique."
+    "title": "Relier l’horloge à l’heure",
+    "instruction": "Trace un trait de chaque horloge vers l’heure qu’elle indique."
   },
   "G1-155": {
     "title": "Il en manque deux !",
     "instruction": "Deux images manquent. Trace un trait de chaque image vers sa case vide."
   },
   "G1-157": {
-    "title": "Casse-têtes en images",
+    "title": "Analogies en images : complète de la même façon",
     "instruction": "Regarde la première paire. Entoure ce qui complète la deuxième de la même façon."
   },
   "G1-158": {
@@ -459,15 +459,15 @@
     "instruction": "Chaque ligne, chaque colonne et chaque région doit contenir les quatre images : remplis chaque case vide."
   },
   "G1-160": {
-    "title": "Trois groupes",
-    "instruction": "Trace un trait de chaque image vers le bac où elle va."
+    "title": "Trier des images en trois groupes",
+    "instruction": "Trace un trait de chaque image vers la boîte où elle va."
   },
   "G2-203": {
-    "title": "Additionner les blocs",
+    "title": "Additionner des dizaines et des unités",
     "instruction": "Additionne les deux groupes de blocs. Écris le total."
   },
   "G2-205": {
-    "title": "Enlever les blocs",
+    "title": "Soustraire des dizaines et des unités",
     "instruction": "Soustrais le deuxième groupe du premier. Écris la réponse."
   },
   "G2-206": {
@@ -483,29 +483,29 @@
     "instruction": "Compte de 4 en 4. Écris chaque nombre manquant."
   },
   "G2-209": {
-    "title": "Additionner encore",
-    "instruction": "Chaque anneau contient la même quantité. Termine l'addition."
+    "title": "Additionner plusieurs fois le même nombre",
+    "instruction": "Chaque anneau contient la même quantité. Complète l’addition."
   },
   "G2-210": {
-    "title": "De l'addition au produit",
-    "instruction": "Compte les groupes égaux. Finis la multiplication."
+    "title": "De l’addition à la multiplication",
+    "instruction": "Compte les groupes égaux. Complète la multiplication."
   },
   "G2-211": {
     "title": "Lignes et colonnes",
     "instruction": "Compte les lignes et les colonnes. Finis la multiplication."
   },
   "G2-212": {
-    "title": "Choisir le quadrillage",
-    "instruction": "Entoure la disposition rectangulaire qui correspond à la multiplication.",
-    "printTitle": "Choisir la disposition rectangulaire"
+    "title": "Multiplication : lignes et colonnes",
+    "instruction": "Entoure les images rangées en lignes et en colonnes comme le dit la multiplication.",
+    "printTitle": "Multiplication : lignes et colonnes"
   },
   "G2-213": {
-    "title": "Groupes faciles",
-    "instruction": "Compte les groupes égaux. Finis la multiplication."
+    "title": "Multiplication : les groupes égaux",
+    "instruction": "Compte les groupes égaux. Complète la multiplication."
   },
   "G2-216": {
-    "title": "Partager équitablement",
-    "instruction": "Partage le tas également dans les bacs. Écris combien chacun reçoit."
+    "title": "Partager en parts égales",
+    "instruction": "Partage les objets en parts égales entre les boîtes. Écris combien il y en a dans chaque boîte."
   },
   "G2-217": {
     "title": "Combien de groupes ?",
@@ -516,7 +516,7 @@
     "instruction": "Entoure chaque nombre IMPAIR. Regarde le dernier chiffre pour décider."
   },
   "G2-219": {
-    "title": "Bataille de nombres",
+    "title": "Comparer des nombres à trois chiffres",
     "instruction": "Compare les nombres. Entoure le bon signe."
   },
   "G2-220": {
@@ -528,20 +528,20 @@
     "instruction": "Regarde le point. Entoure la dizaine la plus proche."
   },
   "G2-222": {
-    "title": "Lire les blocs",
-    "instruction": "Compte les centaines, dizaines et unités. Écris le nombre qu'ils montrent."
+    "title": "Lire un nombre : centaines, dizaines, unités",
+    "instruction": "Compte les centaines, les dizaines et les unités. Écris le nombre que montrent les blocs."
   },
   "G2-223": {
     "title": "Centaines, dizaines, unités",
     "instruction": "Regarde les blocs. Entoure la décomposition qui correspond."
   },
   "G2-224": {
-    "title": "Trier les positions",
+    "title": "Remplir le tableau de numération",
     "instruction": "Compte les blocs. Remplis le tableau de numération.",
     "printTitle": "Remplir le tableau de numération"
   },
   "G2-225": {
-    "title": "Détective des chiffres",
+    "title": "La valeur d’un chiffre dans un nombre",
     "instruction": "Regarde le chiffre souligné. Entoure sa valeur."
   },
   "G2-226": {
@@ -549,7 +549,7 @@
     "instruction": "Écris le nombre qui a 100 de moins et celui qui a 100 de plus."
   },
   "G2-227": {
-    "title": "Relier aux blocs",
+    "title": "Trouver les blocs qui montrent le nombre",
     "instruction": "Entoure les blocs qui montrent le nombre.",
     "printTitle": "Trouver les bons blocs"
   },
@@ -566,7 +566,7 @@
     "instruction": "Entoure la forme qui montre la fraction."
   },
   "G2-231": {
-    "title": "Amis des fractions",
+    "title": "Relier l’image et la fraction",
     "instruction": "Trace un trait de chaque image vers sa fraction."
   },
   "G2-232": {
@@ -578,37 +578,37 @@
     "instruction": "Entoure la fraction des images. Écris combien cela fait."
   },
   "G2-234": {
-    "title": "Bien découper",
+    "title": "Reconnaître une fraction",
     "instruction": "Entoure la forme qui montre la fraction."
   },
   "G2-235": {
-    "title": "Mesure-le !",
-    "instruction": "Chaque objet part de 0. Lis la règle et écris sa longueur en unités."
+    "title": "Mesurer une longueur avec la règle",
+    "instruction": "Chaque objet commence au 0. Lis la règle et écris la longueur de l’objet."
   },
   "G2-236": {
-    "title": "Combien plus long ?",
-    "instruction": "Mesure les deux objets. Écris de combien d'unités l'un est plus long.",
+    "title": "Comparer deux longueurs : de combien plus long ?",
+    "instruction": "Mesure les deux objets avec la règle. Écris combien d’unités l’un a de plus que l’autre.",
     "printTitle": "De combien plus long ?"
   },
   "G2-237": {
-    "title": "Détective des graphiques",
+    "title": "Lire un graphique : réponds aux questions",
     "instruction": "Utilise le graphique pour répondre aux deux questions en images."
   },
   "G2-238": {
-    "title": "Chaque image compte double",
-    "instruction": "Chaque image vaut 2 ! Écris le vrai compte de chaque rangée."
+    "title": "Lire un graphique : une image vaut 2",
+    "instruction": "Chaque image vaut 2 ! Écris combien il y en a vraiment dans chaque rangée."
   },
   "G2-239": {
-    "title": "Des bâtons au graphique",
-    "instruction": "Lis le tableau des bâtons. Colorie une barre pour chaque compte."
+    "title": "Du tableau au diagramme en barres",
+    "instruction": "Lis le tableau. Pour chaque ligne du tableau, colorie une barre jusqu’au bon nombre."
   },
   "G2-240": {
     "title": "Lire le diagramme",
     "instruction": "Compte les croix au-dessus de chaque nombre. Écris combien il y en a."
   },
   "G2-241": {
-    "title": "Trieur de formes",
-    "instruction": "Trace un trait de chaque forme vers son nombre de côtés."
+    "title": "Figures planes : compter les côtés",
+    "instruction": "Trace un trait de chaque figure vers son nombre de côtés."
   },
   "G2-242": {
     "title": "Compter les faces",
@@ -619,8 +619,8 @@
     "instruction": "Trace un trait de chaque solide vers l'objet qui a la même forme."
   },
   "G2-244": {
-    "title": "Plat ou solide ?",
-    "instruction": "Trace un trait de chaque forme vers son bac : figures planes à gauche, solides à droite."
+    "title": "Figure plane ou solide ?",
+    "instruction": "Trace un trait de chaque forme vers sa boîte : figures planes à gauche, solides à droite."
   },
   "G2-245": {
     "title": "Compter les arêtes",
@@ -639,50 +639,50 @@
     "instruction": "Entoure l'image qui est pareille des deux côtés."
   },
   "G2-249": {
-    "title": "Quelle heure est-il ?",
+    "title": "Lire l’heure de 5 en 5 minutes",
     "instruction": "Lis chaque horloge. Entoure l'heure qui correspond."
   },
   "G2-250": {
-    "title": "Et quart, et demie ?",
+    "title": "Lire l’heure : et quart, et demie, moins le quart",
     "instruction": "Lis chaque horloge. Entoure l'heure qui correspond."
   },
   "G3-301": {
-    "title": "Grands quadrillages",
+    "title": "Multiplier : des images en lignes et en colonnes",
     "instruction": "Compte toutes les images. Écris combien il y en a en tout.",
-    "printTitle": "Grandes dispositions rectangulaires"
+    "printTitle": "Des images en lignes et en colonnes"
   },
   "G3-302": {
-    "title": "Groupes rusés",
-    "instruction": "Compte les groupes égaux. Finis la multiplication."
+    "title": "Multiplication : des groupes de 3 à 9",
+    "instruction": "Compte les groupes égaux. Complète la multiplication."
   },
   "G3-308": {
-    "title": "Sauts de multiplication",
+    "title": "Les multiples sur la ligne des nombres",
     "instruction": "Suis les sauts égaux depuis zéro. Écris chaque nombre d'arrivée."
   },
   "G3-309": {
-    "title": "Diviser le tas",
-    "instruction": "Partage le tas également dans les bacs. Écris combien chacun reçoit."
+    "title": "Division : partager en parts égales",
+    "instruction": "Partage les objets en parts égales entre les boîtes. Écris combien il y en a dans chaque boîte."
   },
   "G3-310": {
-    "title": "Sauter jusqu'à zéro",
+    "title": "Diviser en reculant jusqu’à zéro",
     "instruction": "Compte les sauts égaux jusqu'à zéro. Écris combien de sauts il faut."
   },
   "G3-311": {
-    "title": "Familles de multiplication",
-    "instruction": "Utilise la disposition rectangulaire pour finir les quatre opérations."
+    "title": "Multiplications et divisions d’une même famille",
+    "instruction": "Regarde les images rangées en lignes et en colonnes. Complète les quatre opérations."
   },
   "G3-312": {
-    "title": "Le facteur manquant",
-    "instruction": "Regarde la disposition rectangulaire. Écris le facteur manquant."
+    "title": "Multiplication à trou : le nombre qui manque",
+    "instruction": "Regarde les images rangées en lignes et en colonnes. Écris le nombre qui manque."
   },
   "G3-313": {
-    "title": "Compter les carrés",
-    "instruction": "Compte les carrés du rectangle. Finis la multiplication."
+    "title": "Multiplication : compter les carreaux du rectangle",
+    "instruction": "Compte les carreaux du rectangle. Complète la multiplication."
   },
   "G3-314": {
-    "title": "Retourner le quadrillage",
-    "instruction": "Les deux dispositions rectangulaires ont le même total. Finis les deux opérations.",
-    "printTitle": "Tourner la disposition rectangulaire"
+    "title": "Multiplier dans les deux sens : 3 × 4 = 4 × 3",
+    "instruction": "Les deux images montrent le même nombre, rangé autrement. Complète les deux opérations.",
+    "printTitle": "Multiplier dans les deux sens"
   },
   "G3-315": {
     "title": "Nomme la fraction",
@@ -693,45 +693,45 @@
     "instruction": "Colorie le bon nombre de parts pour montrer chaque fraction."
   },
   "G3-317": {
-    "title": "Fractions sur la ligne",
+    "title": "Fractions sur la droite graduée",
     "instruction": "Le point marque une fraction. Entoure cette fraction.",
     "printTitle": "Fractions sur la droite graduée"
   },
   "G3-318": {
-    "title": "Fractions jumelles",
-    "instruction": "Trace un trait de chaque image vers la fraction équivalente."
+    "title": "Fractions égales",
+    "instruction": "Trace un trait de chaque image vers la fraction égale."
   },
   "G3-319": {
-    "title": "Laquelle est plus grande ?",
+    "title": "Comparer deux fractions : laquelle est la plus grande ?",
     "instruction": "Regarde les deux barres. Entoure la plus grande fraction."
   },
   "G3-320": {
-    "title": "Fraction du groupe",
+    "title": "Fraction d’une collection",
     "instruction": "Entoure la fraction des images. Écris combien cela fait."
   },
   "G3-321": {
-    "title": "Trouver le tout",
+    "title": "Fractions : retrouver l’unité",
     "instruction": "La petite barre est une part. Entoure la barre qui montre l'UNITÉ.",
-    "printTitle": "Trouver l'unité"
+    "printTitle": "Trouver l’unité"
   },
   "G3-322": {
-    "title": "Partenaires égaux",
-    "instruction": "Trace un trait de chaque image vers la fraction équivalente."
+    "title": "Relier les fractions égales",
+    "instruction": "Trace un trait de chaque image vers la fraction égale."
   },
   "G3-323": {
     "title": "Arrondir à la centaine",
     "instruction": "Regarde le point. Entoure la centaine la plus proche."
   },
   "G3-325": {
-    "title": "Duel des milliers",
+    "title": "Comparer des nombres à quatre chiffres",
     "instruction": "Compare les nombres. Entoure le bon signe."
   },
   "G3-326": {
-    "title": "Trouve le motif",
+    "title": "Suites de nombres : trouve la règle",
     "instruction": "Trouve la règle de chaque rangée. Écris les nombres manquants."
   },
   "G3-327": {
-    "title": "Ça descend !",
+    "title": "Suites de nombres qui descendent",
     "instruction": "Les nombres baissent de la même quantité. Écris les nombres manquants."
   },
   "G3-328": {
@@ -739,41 +739,41 @@
     "instruction": "Chaque machine applique sa règle à chaque nombre. Écris ceux qui manquent."
   },
   "G3-329": {
-    "title": "Grands bonds de comptage",
+    "title": "Compter de 25 en 25, de 50 en 50, de 100 en 100",
     "instruction": "Trouve la règle de comptage. Écris chaque nombre manquant."
   },
   "G3-332": {
-    "title": "Barres à grande échelle",
-    "instruction": "Attention — l'échelle compte de 5 en 5 ! Écris la valeur de chaque barre.",
+    "title": "Lire un diagramme en barres gradué de 5 en 5",
+    "instruction": "Attention, l’échelle compte de 5 en 5 ! Écris la valeur de chaque barre.",
     "printTitle": "Barres de 5 en 5"
   },
   "G3-333": {
-    "title": "Chaque image vaut 5",
-    "instruction": "Chaque image vaut 5 ! Écris le vrai compte de chaque rangée."
+    "title": "Lire un graphique : une image vaut 5",
+    "instruction": "Chaque image vaut 5 ! Écris combien il y en a vraiment dans chaque rangée."
   },
   "G3-334": {
     "title": "Construire le graphique",
     "instruction": "Utilise le tableau. Colorie une barre pour chaque valeur."
   },
   "G3-335": {
-    "title": "Marques de mi-chemin",
+    "title": "Lire un graphique avec des demis",
     "instruction": "Compte les croix au-dessus de chaque nombre. Écris combien il y en a.",
     "printTitle": "Les demis"
   },
   "G3-337": {
-    "title": "Le tour du contour",
+    "title": "Le périmètre d’un rectangle",
     "instruction": "Compte les unités autour de chaque rectangle. Écris le périmètre."
   },
   "G3-338": {
-    "title": "Même espace, autre forme",
+    "title": "Même aire : des rectangles différents",
     "instruction": "Entoure le rectangle qui couvre le MÊME nombre de carrés."
   },
   "G3-339": {
-    "title": "Même clôture, autre jardin",
-    "instruction": "Entoure le rectangle qui a le MÊME tour."
+    "title": "Même périmètre : des rectangles différents",
+    "instruction": "Entoure le rectangle qui a le MÊME périmètre."
   },
   "G3-340": {
-    "title": "L'équipe des quadrilatères",
+    "title": "Rectangle ou pas ? Classer les quadrilatères",
     "instruction": "Est-ce un rectangle ? Les carrés sont aussi des rectangles. Relie chaque forme à la bonne boîte."
   },
   "G3-341": {
@@ -802,7 +802,7 @@
     "instruction": "Compte tous les cubes de chaque tour. Écris le total."
   },
   "G3-354": {
-    "title": "À la minute près",
+    "title": "Lire l’heure à la minute près",
     "instruction": "Lis chaque horloge. Entoure l'heure qui correspond."
   },
   "G3-355": {
@@ -822,11 +822,11 @@
     "instruction": "Chaque ligne et colonne fait le nombre magique. Remplis les cases vides."
   },
   "G3-350": {
-    "title": "Faire l'équilibre",
-    "instruction": "Les deux côtés doivent peser pareil. Écris le nombre manquant."
+    "title": "La balance en équilibre : trouve le nombre",
+    "instruction": "Les deux côtés doivent avoir la même valeur. Écris le nombre manquant."
   },
   "G3-351": {
-    "title": "Qu'est-ce qui complète ?",
+    "title": "Tableau à double entrée : quelle image manque ?",
     "instruction": "Sur chaque ligne, c'est la même image ; dans chaque colonne, c'est la même taille. Entoure ce qui va dans la case vide."
   },
   "G3-353": {
@@ -1268,8 +1268,8 @@
     "instruction": "Compte les pièces de chaque porte-monnaie. Écris le total dans la case."
   },
   "G1-232": {
-    "title": "Quel porte-monnaie a le plus ?",
-    "instruction": "Compte la monnaie des deux porte-monnaie. Entoure celui qui a le plus d'argent."
+    "title": "Quel porte-monnaie contient le plus d’argent ?",
+    "instruction": "Compte la monnaie des deux porte-monnaie. Entoure celui qui contient le plus d’argent."
   },
   "G1-233": {
     "title": "Dessiner les aiguilles : heures piles",
@@ -1333,14 +1333,14 @@
   },
   "G2-261": {
     "title": "Lire la balance en grammes",
-    "instruction": "Regarde les poids sur chaque balance. Écris combien de grammes pèse l'objet."
+    "instruction": "Regarde les masses marquées sur chaque balance. Écris combien de grammes pèse l’objet."
   },
   "G2-262": {
     "title": "Lire les petites graduations",
     "instruction": "Lis chaque verre doseur et chaque balance. Écris la mesure avec son unité."
   },
   "G2-263": {
-    "title": "Verres doseurs jusqu'à 2000 ml",
+    "title": "Verres doseurs jusqu’à 2 000 mL",
     "instruction": "Lis la graduation de chaque verre doseur. Écris combien de millilitres il contient."
   },
   "G2-264": {
@@ -1361,7 +1361,7 @@
   },
   "G2-268": {
     "title": "Symétrie : axe horizontal",
-    "instruction": "Les dessins sont couchés sur le côté. Chacun est à moitié terminé : colorie les cases sous l'axe pour le rendre symétrique."
+    "instruction": "L’axe est horizontal. Chaque dessin est à moitié terminé : colorie les cases sous l’axe pour le rendre symétrique."
   },
   "G2-269": {
     "title": "Lecture : le crabe de la plage",
@@ -1501,7 +1501,7 @@
   },
   "G1-249": {
     "title": "Phrases mélangées",
-    "instruction": "Les mots sont mélangés. Remets-les dans l'ordre et écris la phrase sur la ligne, avec une majuscule et un point."
+    "instruction": "Les mots sont mélangés. Remets-les dans l’ordre et écris la phrase sur la ligne, avec une majuscule et un point ou un point d’interrogation."
   },
   "G2-274": {
     "title": "Majuscules et ponctuation : corrige la phrase",
@@ -1681,7 +1681,7 @@
   },
   "G1-282": {
     "title": "Phrases mélangées avec indices",
-    "instruction": "Remets les mots dans l'ordre et écris la phrase. Deux indices t'aident : la majuscule et le point final."
+    "instruction": "Remets les mots dans l’ordre et écris la phrase. Deux indices t’aident : la majuscule et le signe de la fin."
   },
   "G1-283": {
     "title": "Phrases mélangées sans majuscule ni point",
@@ -1922,7 +1922,7 @@
   },
   "G1-302": {
     "title": "Phrases mélangées : quel début ?",
-    "instruction": "Une étiquette porte le point : c'est la fin de la phrase. Trouve le premier mot et remets les mots dans l'ordre."
+    "instruction": "Une étiquette porte le signe de la fin de la phrase. Trouve le premier mot et remets les mots dans l’ordre."
   },
   "G1-303": {
     "title": "Dictée muette : une case par lettre",
@@ -2418,7 +2418,7 @@
     "instruction": "Chaque objet est vide ou usé. Trace un trait entre cet objet et la poubelle où il faut le jeter."
   },
   "G1-350": {
-    "title": "Phrases à trous",
+    "title": "Phrases à trous : choisis le mot dans la liste",
     "instruction": "Regarde l'image. Cherche dans la liste le mot qui complète la phrase et écris-le dans la case."
   },
   "G1-351": {
@@ -3227,9 +3227,9 @@
     "printTitle": "Les images qui commencent comme lion"
   },
   "G2-393": {
-    "title": "Labyrinthe maths CE1 : additions et soustractions",
-    "instruction": "Pars du nombre du camion et écris le nouveau nombre dans la case de chaque panneau. Trouve la route qui finit sur le nombre de la grue.",
-    "printTitle": "Apporte à la grue son nombre"
+    "title": "Labyrinthe de calculs CE1 : additions et soustractions",
+    "instruction": "Pars du nombre du camion et écris le nouveau nombre dans la case de chaque panneau. Trouve le chemin qui finit sur le nombre de la grue.",
+    "printTitle": "Labyrinthe de calculs : additions et soustractions"
   },
   "K-413": {
     "title": "Labyrinthe à colorier : le crabe à la plage",
@@ -3663,7 +3663,7 @@
     "instruction": "Regarde le calcul en haut. Remplis chaque case : compte par bonds, multiplie dans les deux sens et divise dans les deux sens."
   },
   "G2-411": {
-    "title": "Colorie la disposition rectangulaire",
+    "title": "Multiplication : colorie des lignes et des colonnes",
     "instruction": "Pour chaque multiplication, colorie un rectangle de points : le premier nombre donne les lignes, le second les points de chaque ligne."
   },
   "G3-410": {
@@ -4244,7 +4244,7 @@
     "instruction": "Lis la phrase. Découpe les mots, mélange-les et reconstitue la phrase. Colle-la sur la bande vide."
   },
   "G1-500": {
-    "title": "Phrases à trous",
+    "title": "Phrases à trous : écris le nom de l’image",
     "instruction": "Lis chaque phrase. Regarde l'image et écris le mot qui manque."
   },
   "K-553": {

@@ -2463,6 +2463,105 @@
      "reason": "The written method with plus and minus, carrying and exchange: the middle of the year comes after these lessons."
     }
    ]
+  },
+  "year-1-literacy-beginning": {
+   "order": {
+    "reason": "What a child has met before school first: rhyme, syllables, then the first sound as listening, then two or three sounds.",
+    "lessons": [
+     "1:rhyming",
+     "1:syllables-split",
+     "1:letter-sound-intro",
+     "1:phoneme-boxes"
+    ]
+   }
+  },
+  "year-1-literacy-end": {
+   "drop": [
+    {
+     "unit": "no1-nor-bokstaver-1",
+     "lesson": "1:letter-sound-intro",
+     "reason": "A check of 1. trinn stays at nine short parts; the first letters are asked in the check of the middle of the year and in every word the child reads here."
+    },
+    {
+     "unit": "no1-nor-bokstaver-2",
+     "lesson": "1:letter-sound-intro#a-t-og-n",
+     "reason": "A check of 1. trinn stays at nine short parts; the first letters are asked in the check of the middle of the year and in every word the child reads here."
+    },
+    {
+     "unit": "no1-nor-hoytlesing",
+     "lesson": "1:book-talk",
+     "reason": "Listening is asked in the check of the middle of the year; at the end the child reads the stories itself."
+    }
+   ],
+   "place": [
+    {
+     "unit": "no1-nor-ord",
+     "lessons": [
+      "1:spell-picture-words#diktat-skriv-ordene-du-horer"
+     ],
+     "reason": "The later half of the year asks the step in which the child reads or writes itself."
+    },
+    {
+     "unit": "no1-nor-setninger",
+     "lessons": [
+      "1:cloze"
+     ],
+     "reason": "The later half of the year asks the step in which the child reads or writes itself."
+    },
+    {
+     "unit": "no1-nor-fortellinger",
+     "lessons": [
+      "1:story-key-details"
+     ],
+     "reason": "The later half of the year asks the step in which the child reads or writes itself."
+    },
+    {
+     "unit": "no1-nor-skrive",
+     "lessons": [
+      "1:revise-and-edit-checklist"
+     ],
+     "reason": "The later half of the year asks the step in which the child reads or writes itself."
+    },
+    {
+     "unit": "no1-nor-fakta",
+     "lessons": [
+      "1:info-text-key-details"
+     ],
+     "reason": "The later half of the year asks the step in which the child reads or writes itself."
+    }
+   ]
+  },
+  "year-1-literacy-middle": {
+   "drop": [
+    {
+     "unit": "no1-nor-bokstaver-1",
+     "lesson": "1:letter-sound-intro",
+     "reason": "The first sound s or l was asked in August; in January the child hears later letters."
+    }
+   ],
+   "add": [
+    {
+     "unit": "no1-nor-bokstaver-2",
+     "lesson": "1:letter-sound-intro#a-t-og-n",
+     "reason": "The first sounds a and t in place of s and l."
+    }
+   ],
+   "place": [
+    {
+     "unit": "no1-nor-bokstaver-2",
+     "lessons": [
+      "1:letter-sound-intro#u-f-og-k"
+     ],
+     "reason": "The later half of the year asks the step in which the child reads or writes itself."
+    },
+    {
+     "unit": "no1-nor-bokstaver-3",
+     "lessons": [
+      "1:word-families-syllable-reading"
+     ],
+     "reason": "The later half of the year asks the step in which the child reads or writes itself."
+    }
+   ]
   }
  }
 }

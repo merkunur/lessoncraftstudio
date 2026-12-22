@@ -7392,8 +7392,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:synonyms",
-     "type": "G2-358"
+     "point": "1:syllables-split",
+     "type": "G1-326"
     },
     {
      "key": "phonics",
@@ -7432,8 +7432,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:compound-words",
-     "type": "G2-330"
+     "point": "2:synonyms",
+     "type": "G2-358"
     },
     {
      "key": "phonics",
@@ -7471,14 +7471,14 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:synonyms",
-     "type": "G2-358"
+     "point": "2:compound-words",
+     "type": "G2-330"
     },
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "2:two-meanings-in-sentences",
-     "type": "G2-724"
+     "point": "2:vowel-length-word-pairs",
+     "type": "G2-706"
     },
     {
      "key": "writing",
@@ -7523,8 +7523,8 @@
     {
      "key": "phonics",
      "minutes": 10,
-     "point": "2:vowel-length-word-pairs",
-     "type": "G2-706"
+     "point": "2:m-or-mm",
+     "type": "G2-708"
     },
     {
      "key": "closing",
@@ -7561,10 +7561,10 @@
      "type": "G2-254"
     },
     {
-     "key": "writing",
+     "key": "phonics",
      "minutes": 10,
-     "point": "2:describe-a-picture",
-     "type": "G2-299"
+     "point": "2:spelling-rules",
+     "type": "G2-704"
     },
     {
      "key": "closing",
@@ -7825,8 +7825,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:syllables-split",
-     "type": "G1-326"
+     "point": "2:compound-words",
+     "type": "G2-330"
     },
     {
      "key": "reading",
@@ -7837,8 +7837,8 @@
     {
      "key": "phonics",
      "minutes": 10,
-     "point": "2:spelling-rules",
-     "type": "G2-704"
+     "point": "2:vowel-length-word-pairs",
+     "type": "G2-706"
     },
     {
      "key": "closing",
@@ -7865,20 +7865,20 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:compound-words",
-     "type": "G2-330"
-    },
-    {
-     "key": "phonics",
-     "minutes": 15,
-     "point": "2:articles-definite-indefinite",
-     "type": "G2-717"
+     "point": "1:long-or-short-vowel",
+     "type": "G1-729"
     },
     {
      "key": "reading",
+     "minutes": 15,
+     "point": "2:rhyme-repeat-and-beat",
+     "type": "G2-768"
+    },
+    {
+     "key": "writing",
      "minutes": 10,
-     "point": "2:read-and-answer",
-     "type": "G2-254"
+     "point": "2:describe-a-picture",
+     "type": "G2-299"
     },
     {
      "key": "closing",
@@ -7904,8 +7904,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:long-or-short-vowel",
-     "type": "G1-729"
+     "point": "2:synonyms",
+     "type": "G2-358"
     },
     {
      "key": "phonics",
@@ -7914,16 +7914,16 @@
      "type": "G2-349"
     },
     {
-     "key": "writing",
+     "key": "reading",
      "minutes": 10,
-     "point": "2:describe-a-picture",
-     "type": "G2-299"
+     "point": "1:read-and-follow",
+     "type": "G1-339"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:read-and-follow",
-     "type": "G1-342"
+     "point": "1:mazes",
+     "type": "G1-423"
     }
    ]
   },
@@ -7943,8 +7943,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:synonyms",
-     "type": "G2-358"
+     "point": "2:compound-words",
+     "type": "G2-330"
     },
     {
      "key": "phonics",
@@ -7982,14 +7982,14 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:compound-words",
-     "type": "G2-330"
+     "point": "2:synonyms",
+     "type": "G2-358"
     },
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "2:hard-and-soft-vowels",
-     "type": "G2-719"
+     "point": "2:plural-nouns",
+     "type": "G2-349"
     },
     {
      "key": "writing",
@@ -8027,8 +8027,8 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "2:sj-sound",
-     "type": "G2-720"
+     "point": "2:articles-definite-indefinite",
+     "type": "G2-717"
     },
     {
      "key": "reading",
@@ -8040,7 +8040,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-423"
+     "type": "G1-423",
+     "title": "Vems drake eller ballong?"
     }
    ]
   },
@@ -8196,9 +8197,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-423",
-     "title": "Vems drake eller ballong?"
+     "point": "1:syllables-split",
+     "type": "G1-328"
     }
    ]
   },
@@ -8222,16 +8222,16 @@
      "type": "G1-260"
     },
     {
-     "key": "writing",
+     "key": "phonics",
      "minutes": 15,
-     "point": "2:describe-a-character",
-     "type": "G2-734"
+     "point": "2:tj-sound",
+     "type": "G2-721"
     },
     {
-     "key": "phonics",
+     "key": "reading",
      "minutes": 10,
-     "point": "2:vowel-length-word-pairs",
-     "type": "G2-706"
+     "point": "2:rhyme-repeat-and-beat",
+     "type": "G2-768"
     },
     {
      "key": "closing",
@@ -8262,16 +8262,16 @@
      "type": "G1-327"
     },
     {
-     "key": "reading",
+     "key": "phonics",
      "minutes": 15,
-     "point": "2:mystery-animal",
-     "type": "G2-343"
+     "point": "2:spoken-and-written-language",
+     "type": "G2-729"
     },
     {
-     "key": "phonics",
+     "key": "writing",
      "minutes": 10,
-     "point": "2:two-meanings-in-sentences",
-     "type": "G2-724"
+     "point": "2:describe-a-picture",
+     "type": "G2-299"
     },
     {
      "key": "closing",
@@ -8301,16 +8301,16 @@
      "type": "G1-260"
     },
     {
-     "key": "reading",
+     "key": "phonics",
      "minutes": 15,
-     "point": "2:text-features",
-     "type": "G2-738"
+     "point": "2:compound-or-two-words",
+     "type": "G2-001"
     },
     {
-     "key": "phonics",
+     "key": "reading",
      "minutes": 10,
-     "point": "2:m-or-mm",
-     "type": "G2-708"
+     "point": "2:read-and-answer",
+     "type": "G2-254"
     },
     {
      "key": "closing",
@@ -8341,10 +8341,10 @@
      "type": "G1-327"
     },
     {
-     "key": "reading",
+     "key": "writing",
      "minutes": 15,
-     "point": "2:compare-two-animals",
-     "type": "G2-342"
+     "point": "2:describe-a-character",
+     "type": "G2-734"
     },
     {
      "key": "phonics",
@@ -10381,8 +10381,8 @@
     {
      "key": "reading",
      "minutes": 15,
-     "point": "3:answer-with-evidence",
-     "type": "G3-760"
+     "point": "3:main-idea-key-details",
+     "type": "G3-672"
     },
     {
      "key": "phonics",
@@ -10531,8 +10531,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "3:commas-in-lists",
-     "type": "G3-768"
+     "point": "2:compound-or-two-words",
+     "type": "G2-001"
     },
     {
      "key": "reading",
@@ -10549,8 +10549,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "2:m-or-mm",
-     "type": "G2-708"
+     "point": "K:spot-the-difference",
+     "type": "K-399"
     }
    ]
   },
@@ -10570,8 +10570,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "3:words-that-sound-alike",
-     "type": "G3-771"
+     "point": "2:spelling-rules",
+     "type": "G2-704"
     },
     {
      "key": "reading",
@@ -10582,14 +10582,14 @@
     {
      "key": "phonics",
      "minutes": 10,
-     "point": "3:capital-or-small-letter",
-     "type": "G3-769"
+     "point": "2:two-meanings-in-sentences",
+     "type": "G2-724"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:spot-the-difference",
-     "type": "K-399"
+     "point": "2:logic-grid",
+     "type": "G2-345"
     }
    ]
   },
@@ -10769,10 +10769,10 @@
      "type": "G2-717"
     },
     {
-     "key": "writing",
+     "key": "phonics",
      "minutes": 15,
-     "point": "3:book-review",
-     "type": "G3-780"
+     "point": "3:commas-in-lists",
+     "type": "G3-768"
     },
     {
      "key": "reading",
@@ -10783,8 +10783,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "3:capital-or-small-letter",
-     "type": "G3-769"
+     "point": "2:logic-grid",
+     "type": "G2-345"
     }
    ]
   },
@@ -10843,26 +10843,26 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:spelling-rules",
-     "type": "G2-704"
-    },
-    {
-     "key": "writing",
-     "minutes": 15,
-     "point": "3:write-for-a-reader",
-     "type": "G3-784"
+     "point": "2:compound-or-two-words",
+     "type": "G2-001"
     },
     {
      "key": "reading",
-     "minutes": 10,
+     "minutes": 15,
      "point": "2:text-features",
      "type": "G2-738"
     },
     {
-     "key": "closing",
+     "key": "phonics",
      "minutes": 10,
      "point": "3:capital-or-small-letter",
      "type": "G3-769"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-344"
     }
    ]
   },
@@ -16334,9 +16334,8 @@
     {
      "key": "closing",
      "minutes": 5,
-     "point": "2:drawing",
-     "type": "G2-390",
-     "title": "Rita en björn och skriv om den",
+     "point": "K:seasons",
+     "type": "K-341",
      "spare": true,
      "together": "Fråga: ”Vad behöver alla djur, stora som små?” Samla svaren på fingrarna: mat, vatten, luft och någonstans att bo. Fråga: ”Vad ska jag skriva till er lärare om lektionen?” Skriv ner ett av förslagen, och tacka klassen."
     }
@@ -16358,14 +16357,14 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:seasons",
-     "type": "K-322"
+     "point": "1:sink-float",
+     "type": "G1-204"
     },
     {
      "key": "science",
      "minutes": 15,
-     "point": "1:animal-classes-coverings",
-     "type": "G1-205"
+     "point": "2:habitats-adaptations",
+     "type": "G2-380"
     },
     {
      "key": "logic",
@@ -16379,7 +16378,7 @@
      "point": "1:mazes",
      "type": "G1-425",
      "spare": true,
-     "together": "Säg ett djur i taget: ”svan, varg, orm, hackspett”. Klassen visar vad det har på kroppen: flaxa för fjädrar, stryk på armen för päls, håll ihop handflatorna för fjäll. Låt barnen tacka den som sitter bredvid för sällskapet. Tacka själv klassen för lektionen."
+     "together": "Låt ett barn visa utan ord hur ett djur rör sig eller tar sin mat. Klassen gissar djuret och säger var det bor. Låt ett barn till prova. Låt barnen tacka den som sitter bredvid för sällskapet. Tacka själv klassen för lektionen."
     }
    ]
   },
@@ -16503,7 +16502,7 @@
      "type": "G1-418",
      "title": "Ordna stegen: rita en uggla",
      "spare": true,
-     "together": "Säg en ledtråd i taget: ”Det har päls. Det dricker di när det är litet. Det kan flyga.” Klassen gissar. (Fladdermusen, som är ett däggdjur.) Låt klassen ge varandra en tyst applåd: händerna i luften och vinka med fingrarna. Tacka för lektionen."
+     "together": "Säg ett djur i taget: ”svan, varg, orm, hackspett”. Klassen visar vad det har på kroppen: flaxa för fjädrar, stryk på armen för päls, håll ihop handflatorna för fjäll. Låt klassen ge varandra en tyst applåd: händerna i luften och vinka med fingrarna. Tacka för lektionen."
     }
    ]
   },
@@ -16545,7 +16544,7 @@
      "type": "K-393",
      "title": "Måla efter nummer: Igelkott i trädgården",
      "spare": true,
-     "together": "Låt ett barn visa utan ord hur ett djur rör sig eller tar sin mat. Klassen gissar djuret och säger var det bor. Låt ett barn till prova. Säg en sak som klassen gjorde bra i dag, och tacka för lektionen."
+     "together": "Säg en kroppsdel i taget: ”simhud, tjock päls, vassa klor, lång näbb”. Klassen svarar vad djuret kan göra tack vare den. (Simma, hålla värmen, klättra eller gräva, nå mat som sitter djupt.) Säg en sak som klassen gjorde bra i dag, och tacka för lektionen."
     }
    ]
   },
@@ -16750,7 +16749,7 @@
      "minutes": 5,
      "point": "2:drawing",
      "type": "G2-390",
-     "title": "Rita ett bi och skriv några meningar om teckningen",
+     "title": "Rita en björn och skriv om den",
      "spare": true,
      "together": "Säg tre grönsaker och låt klassen fylla på tills ni har tio. Räkna på fingrarna. Tacka klassen för att de visade dig hur de arbetar."
     }
@@ -16876,7 +16875,7 @@
      "point": "K:matrix-logic",
      "type": "K-068",
      "spare": true,
-     "together": "Säg en kroppsdel i taget: ”simhud, tjock päls, vassa klor, lång näbb”. Klassen svarar vad djuret kan göra tack vare den. (Simma, hålla värmen, klättra eller gräva, nå mat som sitter djupt.) Fråga: ”Vad kom du ihåg i dag som du nästan hade glömt?” Låt två barn svara; ingen måste. Tacka klassen."
+     "together": "Säg en plats i taget: skogen, sjön, fjället, öknen. Klassen nämner ett djur som bor där och berättar vad i kroppen som gör att det klarar sig. Fråga: ”Vad kom du ihåg i dag som du nästan hade glömt?” Låt två barn svara; ingen måste. Tacka klassen."
     }
    ]
   },
@@ -17164,8 +17163,8 @@
     {
      "key": "closing",
      "minutes": 5,
-     "point": "K:seasons",
-     "type": "K-341",
+     "point": "K:mazes",
+     "type": "K-407",
      "spare": true,
      "together": "Låt ett barn visa en bra vana utan ord. Klassen gissar vilken och säger varför den är bra. Låt två barn till prova. Fråga: ”Vad kom du ihåg i dag som du nästan hade glömt?” Låt två barn svara; ingen måste. Tacka klassen."
     }
@@ -17207,7 +17206,7 @@
      "minutes": 5,
      "point": "2:drawing",
      "type": "G2-390",
-     "title": "Rita en struts och skriv några meningar om teckningen",
+     "title": "Rita ett bi och skriv några meningar om teckningen",
      "spare": true,
      "together": "Säg ett material i taget. Klassen har fem sekunder att peka på något i rummet som är gjort av det: trä, metall, plast, glas. Fråga: ”Vad ska jag skriva till er lärare om lektionen?” Skriv ner ett av förslagen, och tacka klassen."
     }
@@ -17291,6 +17290,7 @@
      "minutes": 5,
      "point": "K:mazes",
      "type": "K-407",
+     "title": "Styr kajaken till stugan",
      "spare": true,
      "together": "Säg ett djur och låt klassen svara vad som hjälper det där det bor: ”fisken” (gälar och fenor), ”ekorren” (vassa klor och lång svans), ”mullvaden” (breda framtassar). Fråga: ”Vilken uppgift var knepigast i dag, och hur löste ni den?” Låt ett barn svara, och tacka klassen."
     }
@@ -17627,7 +17627,7 @@
      "minutes": 5,
      "point": "K:mazes",
      "type": "K-407",
-     "title": "Styr kajaken till stugan",
+     "title": "Hjälp ankan att simma till badbollen",
      "spare": true,
      "together": "Säg ett sinne och låt klassen svara med kroppsdelen: ”syn” (ögonen), ”hörsel” (öronen), ”lukt” (näsan), ”smak” (tungan), ”känsel” (huden). Säg dem en gång till i en annan ordning. Tacka klassen för att de visade dig hur de arbetar."
     }
@@ -18086,7 +18086,7 @@
      "minutes": 5,
      "point": "K:mazes",
      "type": "K-407",
-     "title": "Hjälp ankan att simma till badbollen",
+     "title": "Hjälp sköldpaddan att simma till grodan",
      "spare": true,
      "together": "Säg en världsdel i taget och låt klassen svara med något de vet om den, till exempel ett djur eller ett land. Hinn med tre. Säg till sist alla världsdelar på bladet tillsammans. Säg en sak som klassen gjorde bra i dag, och tacka för lektionen."
     }
@@ -21756,6 +21756,400 @@
      "type": "G1-414",
      "spare": true,
      "together": "Fråga: ”Vad är likadant i alla tre högtiderna på bladet?” Låt tre barn svara. (Till exempel ljus, god mat och att man träffar andra.) Avsluta med en tyst applåd: händerna i luften och vinka med fingrarna. Tacka för i dag."
+    }
+   ]
+  },
+  {
+   "id": "sv1-vecka-30",
+   "slug": "vikarielektion-svenska-ak-1-vecka-30",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 1: vecka 30",
+   "metaTitle": "Vikarielektion svenska åk 1, vecka 30: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 1, vecka 30 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-formation",
+     "type": "K-238",
+     "title": "Spåra bokstaven R r"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:syllable-vowel",
+     "type": "G1-329"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-339"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:rhyming",
+     "type": "G1-346"
+    }
+   ]
+  },
+  {
+   "id": "sv1-vecka-31",
+   "slug": "vikarielektion-svenska-ak-1-vecka-31",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 1: vecka 31",
+   "metaTitle": "Vikarielektion svenska åk 1, vecka 31: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 1, vecka 31 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "K-284"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:repeated-reading",
+     "type": "G1-786"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:syllables-split",
+     "type": "G1-327"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-410",
+     "title": "Från a till ö med snigeln till salladen"
+    }
+   ]
+  },
+  {
+   "id": "sv1-vecka-32",
+   "slug": "vikarielektion-svenska-ak-1-vecka-32",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 1: vecka 32",
+   "metaTitle": "Vikarielektion svenska åk 1, vecka 32: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 1, vecka 32 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-formation",
+     "type": "K-238",
+     "title": "Spåra bokstaven A a"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:retell-and-lesson",
+     "type": "G1-581"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:long-or-short-vowel",
+     "type": "G1-729"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:rhyming",
+     "type": "G1-346"
+    }
+   ]
+  },
+  {
+   "id": "sv2-vecka-30",
+   "slug": "vikarielektion-svenska-ak-2-vecka-30",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 2: vecka 30",
+   "metaTitle": "Vikarielektion svenska åk 2, vecka 30: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 2, vecka 30 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-260"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:compound-or-two-words",
+     "type": "G2-001"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:rhyme-repeat-and-beat",
+     "type": "G2-768"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:drawing",
+     "type": "G2-391",
+     "title": "Rita en ekorre ur minnet"
+    }
+   ]
+  },
+  {
+   "id": "sv2-vecka-31",
+   "slug": "vikarielektion-svenska-ak-2-vecka-31",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 2: vecka 31",
+   "metaTitle": "Vikarielektion svenska åk 2, vecka 31: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 2, vecka 31 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:syllables-split",
+     "type": "G1-327"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:mystery-animal",
+     "type": "G2-343"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:hard-and-soft-vowels",
+     "type": "G2-719"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414"
+    }
+   ]
+  },
+  {
+   "id": "sv2-vecka-32",
+   "slug": "vikarielektion-svenska-ak-2-vecka-32",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 2: vecka 32",
+   "metaTitle": "Vikarielektion svenska åk 2, vecka 32: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 2, vecka 32 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-260"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:text-features",
+     "type": "G2-738"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:sj-sound",
+     "type": "G2-720"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-342"
+    }
+   ]
+  },
+  {
+   "id": "sv2-vecka-33",
+   "slug": "vikarielektion-svenska-ak-2-vecka-33",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 2: vecka 33",
+   "metaTitle": "Vikarielektion svenska åk 2, vecka 33: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 2, vecka 33 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:syllables-split",
+     "type": "G1-327"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:compare-two-animals",
+     "type": "G2-342"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:two-meanings-in-sentences",
+     "type": "G2-724"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:compound-words",
+     "type": "G2-331"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-30",
+   "slug": "vikarielektion-svenska-ak-3-vecka-30",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 30",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 30: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 30 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:m-or-mm",
+     "type": "G2-708"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:main-idea-key-details",
+     "type": "G3-672"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:articles-definite-indefinite",
+     "type": "G2-717"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:logic-grids",
+     "type": "G3-379"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-31",
+   "slug": "vikarielektion-svenska-ak-3-vecka-31",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 31",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 31: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 31 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:capital-or-small-letter",
+     "type": "G3-769"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:book-review",
+     "type": "G3-780"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:story-evidence",
+     "type": "G3-738"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-344"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-32",
+   "slug": "vikarielektion-svenska-ak-3-vecka-32",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 32",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 32: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 32 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:compound-words",
+     "type": "G2-332"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:write-for-a-reader",
+     "type": "G3-784"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:prepare-reading-aloud",
+     "type": "G3-737"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:logic-grids",
+     "type": "G3-379"
     }
    ]
   }

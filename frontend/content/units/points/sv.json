@@ -13046,6 +13046,846 @@
     "Havskalas: alla fiskar äter tillsammans."
    ],
    "check": "Vilka vägar uppfinner barnen när de får bygga havet själva?"
+  },
+  "1:rhyming#rimkedjor": {
+   "title": "Rimkedjor: gör rimmet färdigt",
+   "objective": "Eleverna läser korta verser och hittar rimordet som gör versen färdig. De hör att rimord låter lika på slutet men börjar olika.",
+   "note": {
+    "mistake": "Några väljer ordet som passar i meningen i stället för det som rimmar. Andra letar efter ord med samma första ljud: sol och saft får vara rim för att båda börjar på s.",
+    "words": "Säg: ”Läs versen till slutet och lyssna på de två sista orden.” ”Gör de lika på slutet?” Fråga: ”Vad ändrade vi när gås blev lås?”",
+    "watch": "Lättare blad: tre ord att välja mellan. Grundblad: bilden hjälper till och eleven skriver rimordet själv. Svårare blad: orden står i en ruta där två blir över. Rimkedjorna har en bild och två ord som ska till den. Stavas det fel men rimmet är rätt räknas rimmet, stavningen tar ni efteråt."
+   },
+   "routine": "Läs versen om gåsen: ”Bonden stänger in sin gås, grinden har ett stort …” och tystna. Klassen ropar ordet. Säg nu ”grinden har ett stort lock”. Varför skrattar vi? Gås och lås slutar likadant, gås och lock gör det inte. Ställ er sedan i ring och skicka en mjuk boll: den som får bollen säger ett ord som rimmar på hus, tills orden tar slut. Då börjar ni om med sol. På bladet läser paren varje vers högt två gånger innan de skriver. Avsluta med att varje par läser upp sin roligaste vers för grannparet, som får gissa sista ordet."
+  },
+  "1:rhyming#egna-rimord": {
+   "title": "Hitta på egna rimord",
+   "objective": "Eleverna kommer på egna ord som rimmar på ett givet ord och skriver dem ljud för ljud. De prövar sig fram genom att byta det första ljudet.",
+   "note": {
+    "mistake": "Ett påhittat ord som ”latt” känns rätt eftersom det faktiskt rimmar. Några skriver samma ord en gång till med stor bokstav, eller byter det sista ljudet i stället för det första.",
+    "words": "Fråga: ”Finns ordet? Kan du säga det i en mening?” Säg: ”Behåll slutet och byt början.” ”Gå igenom bokstäverna en i taget om det tar stopp.”",
+    "watch": "Lättare blad: ett rimord till varje ord. Grundblad: två. Svårare blad: tre rimord till varje ord och inga bilder. Låt den som skriver långsamt säga orden först, så att fantasin inte stoppas av pennan. Ord på andra språk som rimmar är roliga att höra: låt eleven säga vad de betyder."
+   },
+   "routine": "Skriv katt på tavlan och täck k med en lapp. Pröva alfabetet framför ”att”: batt, datt, fatt, hatt! Varje gång det blir ett riktigt ord slår klassen en trumvirvel på bänken. Skriv bara upp de riktiga orden. På bladet arbetar eleverna först ensamma i några minuter och jämför sedan med en kamrat. Har ni fått olika ord är det bara bra, för här finns många rätta svar. Samla till sist alla ord på sol på ett stort papper och sätt upp det. Under veckan får den som kommer på ett nytt ord skriva dit det."
+  },
+  "1:syllables-split#stavelsepussel": {
+   "title": "Stavelsepussel: vilken stavelse saknas?",
+   "objective": "Eleverna delar långa ord i stavelser, hör vilken stavelse som fattas och skriver den. De lägger blandade stavelser i rätt ordning.",
+   "note": {
+    "mistake": "Den stavelse som fattas får bara en bokstav, ofta den första. När stavelserna är blandade läser många från vänster och nöjer sig med ”mås fisk” utan att titta på bilden.",
+    "words": "Säg: ”Säg hela ordet, klappa det och håll upp så många fingrar som du klappade.” Fråga: ”Vilket finger har ingen stavelse än?” ”Låter det som bilden nu?”",
+    "watch": "Lättare blad: ord med två och tre stavelser. Grundblad och svårare blad: fler ord och längre. På det andra bladet ligger stavelserna i fel ordning. Klapparna är viktigast. Var gränsen går i skrift kan diskuteras i några ord, så rätta inte den som hör rätt men delar på en annan bokstav när ni pratar."
+   },
+   "routine": "Klappa elefant tillsammans: e, le, fant. Tre elever ställer sig framme och får en stavelse var. Peka på dem i tur och ordning och klassen läser. Skicka sedan ut den mittersta eleven. Vad hör vi nu? ”E, fant.” Vilken stavelse gick ut? Gör likadant med krokodil. Låt till sist eleverna stå i fel ordning och klassen dirigera dem rätt. På bladet säger eleven alltid hela ordet till bilden först, klappar det och fyller i det som fattas. Avsluta med klassens namn: vem har lika många stavelser som du?"
+  },
+  "1:word-families-syllable-reading#lasa-ord-i-delar": {
+   "title": "Läsa ord i delar",
+   "objective": "Eleverna läser långa ord stavelse för stavelse och drar ihop delarna till ett ord. De parar ihop ordet med rätt bild och skriver det helt.",
+   "note": {
+    "mistake": "Den första stavelsen läses, sedan gissar eleven resten: ”pann, panna!” när det står pannkaka. En del läser alla delar rätt men hör inte vilket ord det blev.",
+    "words": "Säg: ”Läs delarna långsamt. Läs dem en gång till, fortare, utan paus.” Fråga: ”Vilket ord hörde du?” ”Finns det en del till som du inte har läst?”",
+    "watch": "Lättare blad: korta ord i två delar. Grundblad och svårare blad: fler ord, och på bildbladet ord med tre delar. Den som läser korta ord med flyt men kör fast på de långa behöver just det här: vik och läs några ord varje dag. Säg till hemma att det går bra att läsa en del i taget."
+   },
+   "routine": "Skriv flodhäst på en lång remsa. Vik in slutet så att bara flod syns. Klassen läser. Vik ut: häst. Läs båda i ett andetag. Vad blev det för djur? Gör en egen remsa per par av ordet jordglob och låt dem vika och läsa. På bladet ligger ett finger över den andra delen medan den första läses, sedan flyttas fingret. Läsa, dra ihop, hitta bilden: i den ordningen, så att ingen gissar på bilden. Till sist läser du tre långa ord ur klassrummet, till exempel klädhängare, del för del, och eleverna pekar på saken så fort de har hört hela ordet."
+  },
+  "1:word-families-syllable-reading#konsonanter-som-hor-ihop": {
+   "title": "Ord med konsonanter som hör ihop",
+   "objective": "Eleverna läser korta ord med två konsonanter i början, som glas och kran, utan att tappa ett ljud. De skriver orden till bilderna.",
+   "note": {
+    "mistake": "Ett av de två ljuden faller bort: ”gas” för glas, ”bev” för brev. Andra lägger in en vokal mellan dem och läser ”gelas”. I skriften blir det sedan samma fel.",
+    "words": "Säg: ”Gör munnen klar för nästa ljud redan när du säger det första.” Fråga: ”Hör du l i glas? Var?” ”Läs ordet utan att stanna efter g.”",
+    "watch": "Lättare blad: fyra bilder. Grundblad: sex. Svårare blad: åtta. Läsmattan är lika lång för alla på skrivbladet. På färgläggningsbladet växer mattan med svårigheten. Skriver eleven ”gas” till glasbilden: låt eleven läsa sitt eget ord högt, då hörs det. Mät inte tid, här ska det låta rätt först."
+   },
+   "routine": "Säg ris. Säg gris. Vad hände i munnen? Gör likadant med lock och flock, rev och brev. Låt eleverna känna på tungan: g och r kommer så tätt att man nästan missar det ena. Läs sedan läsmattan högt i kör, en rad i taget: först med robotröst, sedan som en viskning, till sist som en nyhetsuppläsare. Paren läser mattan för varandra och ställer upp tummen när kamraten har fått med båda ljuden. Därefter letar de fram bildernas ord och skriver. Avsluta med att du säger fyra ord och eleverna visar ett eller två fingrar: hur många konsonanter hörde du först?"
+  },
+  "K:letter-formation#sma-bokstaver-g-till-z": {
+   "title": "Små bokstäver: börja rätt, stanna på raden",
+   "objective": "Eleverna formar de små bokstäverna från g till z med rätt start och riktning. De ser vilka som är korta, vilka som når högt upp och vilka som går under raden.",
+   "note": {
+    "mistake": "Bokstäver som p och g sätts ovanpå raden, så att texten hoppar. Många börjar nerifrån, för det ser likadant ut när det är klart, men det går långsamt när orden blir längre.",
+    "words": "Säg: ”Börja vid pricken och följ pilen.” ”Källarbokstäverna får gå ner under raden.” Fråga: ”Vilken av dina tycker du är lättast att läsa? Vad gjorde du där?”",
+    "watch": "Bladen går från g till l, från m till r och från s till z. Dela ut ett åt gången, tio minuter räcker. Titta på handen medan eleven skriver, inte bara på raden efteråt. Vänsterhänta: lägg bladet lite snett åt höger och sitt så att armbågarna inte krockar. Grepp och sittställning rättas vänligt och ett i taget."
+   },
+   "routine": "Rita tre våningar på tavlan: vind, bottenvåning och källare. Var bor h? Den når upp till vinden. Var bor g? Den hänger ner i källaren. Eleverna ställer sig upp: armarna upp för höga bokstäver, händerna på magen för korta, ner på huk för dem som går under raden. Säg n, k, p, j, l, m. Visa sedan dagens bokstav stort med ryggen mot klassen, så att alla skriver åt samma håll i luften. På bladet börjar pennan vid pricken. Till sist ringar varje elev in sin bästa bokstav på varje rad och säger varför just den blev bra."
+  },
+  "K:letter-formation#stora-bokstaver-g-till-z": {
+   "title": "Stora bokstäver",
+   "objective": "Eleverna formar de stora bokstäverna från G till Z uppifrån och ner. De vet att alla stora bokstäver är lika höga och var de används.",
+   "note": {
+    "mistake": "N och Z vänds, för de ser nästan likadana ut åt båda hållen. Stora och små blandas mitt i ord, så att det står ”kaTT”, eftersom den stora bokstaven är den man kan bäst.",
+    "words": "Fråga: ”Var börjar det första strecket?” ”Åt vilket håll lutar det sneda?” Säg: ”Stor bokstav först i meningen och i namn. Annars skriver vi litet.”",
+    "watch": "Lättare blad (G till L och M till R): siffror och pilar visar strecken i ordning. Grundblad: pilar. Svårare blad: två egna bokstäver på slutet av raden. Bladen är delade i G till L, M till R och S till Z. Välj det blad där elevens egna namnbokstäver finns först, det vill alla bli bra på."
+   },
+   "routine": "Klipp fram fyra skyltar ur en tidning eller visa egna bilder: STOPP, UTGÅNG, HISS, KIOSK. Vad är gemensamt? Alla bokstäver är lika höga och ingen går under raden. Bygg H, N och Z av pennor eller smala pappersremsor i par. Vilka har bara raka streck? Vilka har en båge? Sortera G till Z på tavlan efter det. Visa sedan i vilken ordning strecken kommer, och låt eleverna spåra och skriva på bladet. Avsluta med att varje elev skriver en skylt till klassrummet med stora bokstäver, till exempel VILA eller LÄSHÖRNA, och sätter upp den."
+  },
+  "K:word-sentence-tracing#skriva-av-ord": {
+   "title": "Skriva av ord",
+   "objective": "Eleverna läser ett ord, minns det och skriver av det två gånger med jämna bokstäver. De jämför med förlagan och rättar själva.",
+   "note": {
+    "mistake": "Ordet ritas av bokstav för bokstav med blicken fram och tillbaka, och till slut fattas en i mitten. När det andra ordet skrivs av från det första följer felet med.",
+    "words": "Säg: ”Läs ordet innan du skriver.” ”Titta på förlagan, inte på ditt eget första ord.” Fråga: ”Har du lika många bokstäver? Räkna.”",
+    "watch": "Det ena bladet har ordet att spåra först, det andra har ingen hjälp alls. Börja med det första för den som ännu är osäker på bokstavsformerna. Fler ord finns på de svårare bladen. Hellre fyra ord med jämn höjd än åtta i rusning. Gör det ont i handen är det dags att skaka loss och byta aktivitet."
+   },
+   "routine": "Visa ett kort med ordet häst i tre sekunder och lägg det upp och ner. Vad stod det? Vilka bokstäver? Alla skriver på sin lilla tavla, sedan vänder du kortet och ni jämför bokstav för bokstav. Så gör den som skriver av smart: titta, säg ordet, täck och skriv, titta igen. På bladet används ett suddgummi eller en papperslapp som lock. Första gången skriver eleven lugnt. Andra gången tittar eleven först efter vad som kan bli bättre: höjden, avståndet eller raden. Avsluta med att paren byter blad och pekar ut ett ord hos varandra som är lätt att läsa."
+  },
+  "K:word-sentence-tracing#hela-meningar": {
+   "title": "Skriva hela meningar",
+   "objective": "Eleverna spårar och skriver meningar med stor bokstav, mellanrum och punkt. De läser ett vanligt ord, skriver det och använder det i en mening.",
+   "note": {
+    "mistake": "Orden växer ihop, eller så delas ett ord när raden tar slut. Punkten glöms, eller sätts efter varje rad i stället för efter meningen.",
+    "words": "Fråga: ”Hur vet jag var ordet slutar?” ”Var tar meningen slut?” Säg: ”Ett litet finger luft mellan orden.” ”Läs meningen högt medan du pekar.”",
+    "watch": "Alla blad har meningar att spåra och skriva på linjen under. På de svårare bladen skriver eleven också en egen mening. Det finns många ord och ämnen att välja bland: låt eleven välja. Den som inte hinner alla meningar gör två med omsorg. Beröm mellanrummen högt, de gör störst skillnad för läsaren."
+   },
+   "routine": "Skriv en mening utan mellanrum på tavlan: Jagochduspringer. Vem kan läsa den? Klipp isär en likadan remsa mellan orden och låt fyra elever hålla var sitt ord med en armlängds luft emellan. En femte elev är punkten och ställer sig sist, nära det sista ordet. Nu läser alla. På bladet lägger eleverna ett smalt finger efter varje ord innan de skriver nästa. Öva dagens ord: läs det, spåra det, skriv det och sätt in det i meningarna. Avsluta med att varje elev läser sin egen mening för någon som inte har sett den. Gick det att läsa? Då är meningen klar."
+  },
+  "1:read-and-follow#sant-eller-falskt": {
+   "title": "Läs och svara: sant eller falskt?",
+   "objective": "Eleverna läser en mening, letar efter beviset i bilden och avgör om meningen är sann eller falsk. De förstår ord som färre än, precis, första och sista.",
+   "note": {
+    "mistake": "Eleven läser ”3 lamor” och hoppar över ”färre än”. Finns det lamor i bilden får det vara sant. Första och sista byter plats när man inte vet från vilket håll raden räknas.",
+    "words": "Fråga: ”Visa mig i bilden hur du vet.” ”Vilket litet ord bestämmer?” Säg: ”Precis tre betyder tre, varken fler eller färre.”",
+    "watch": "Lättare blad: hur många det finns. Grundblad: också den tredje och den sista bilden. Svårare blad: fler meningar och raden slutar med. Det andra bladet har korta uppdrag som ska utföras i samma sorts bildrad: det visar direkt om eleven har förstått. Vet eleven svaret men inte orden, läs meningen högt för eleven."
+   },
+   "routine": "Ställ sex saker i rad på en bänk: tre pennor, två böcker och en mugg. Säg: ”Det finns färre än fyra pennor.” Eleverna ställer sig om det är sant och sitter kvar om det är falskt. Någon går fram och bevisar med fingret. Säg sedan en mening som nästan stämmer: ”Den sista saken är en bok.” Låt en elev hitta på nästa mening. På bladet läser eleven meningen, pekar i bildraden och ringar in. Paren jämför och där de är oense läser de om meningen tillsammans. Till sist gör varje par en falsk mening till en sann genom att byta ett enda ord."
+  },
+  "1:read-and-follow#instruktioner-i-tva-steg": {
+   "title": "Läs och gör: instruktioner i två steg",
+   "objective": "Eleverna läser en instruktion med två delar till slutet innan de börjar och utför båda. De följer lägesord som första, andra och mellan.",
+   "note": {
+    "mistake": "Första halvan görs direkt och resten blir aldrig läst. Den andra geten blir bilden på andra plats i raden, fast det är en ko som står där.",
+    "words": "Säg: ”Läs till punkten. Lägg ner pennan så länge.” Fråga: ”Hur många saker ska du göra?” ”Räkna bara getterna. Vilken är den andra?”",
+    "watch": "Bladet i två steg: tre instruktioner på det lättare bladet, fyra på grundbladet. Bladet om första, andra och mellan har ett uppdrag i varje mening och passar som start. Titta på bildraden, inte på om det är snyggt gjort. Ett kryss i stället för ett streck är ett läsfel, prata om just det ordet."
+   },
+   "routine": "Lägg tre lappar i en låda. På varje lapp står två saker, till exempel ”Klappa två gånger och sätt dig på golvet.” En elev läser tyst och utför. Klassen säger vad som stod på lappen. Glömdes något? Då läser hela klassen lappen högt. Prata om det lilla ordet och: det betyder att något mer kommer. På bladet stryker eleverna under och i varje mening innan de börjar rita. Sedan gör de uppgiften i bildraden. Avsluta med att paren skriver en egen lapp i två steg och byter med ett annat par."
+  },
+  "1:cloze#valj-ordet-som-passar": {
+   "title": "Välj ordet som passar i meningen",
+   "objective": "Eleverna använder hela meningen och bilden för att välja rätt ord och skriver det. De läser om meningen och hör om den stämmer.",
+   "note": {
+    "mistake": "Ordet väljs efter bilden utan att meningen läses. När båda orden är djur gissar eleven på det som börjar med en bokstav hen kan, och då blir det giraff som jamar.",
+    "words": "Fråga: ”Vilket ord i meningen hjälpte dig?” Säg: ”Läs meningen med ditt ord i. Låter det rätt?” ”Pröva det andra ordet också.”",
+    "watch": "Bladet med två ord finns i två svårigheter: eleven väljer ett av två och skriver av det, på grundbladet är orden mer lika varandra. Bladet med bokstavsrutor: ordbank på den lättare nivån, bara rutor på de andra. Rutorna visar hur långt ordet är. Den som stavar fel men väljer rätt djur har förstått meningen, säg det."
+   },
+   "routine": "Skriv: ”En … hackar hål i trädstammen.” Täck resten så att bara ordet ”En” syns och låt eleverna gissa vilt. Visa ett ord till i taget. När vet man säkert? Ringa in de ord som avslöjade fågeln: hackar, trädstammen. Kalla dem ledtrådar. På bladet letar eleverna upp minst en ledtråd i varje mening och stryker under den, väljer ordet och skriver det i rutan. Sedan läses hela meningen högt för en kamrat. Till sist gör klassen en egen lucktext om ett djur, och en annan grupp får lösa den."
+  },
+  "1:unscramble-sentence#hitta-borjan": {
+   "title": "Var börjar meningen? Ordna orden",
+   "objective": "Eleverna ordnar blandade ord till en mening som låter rätt. De använder stor bokstav och skiljetecken som ledtrådar och skriver sedan utan dem.",
+   "note": {
+    "mistake": "Orden skrivs av i den ordning de ligger. Några får till början men tappar ett ord på vägen, och då låter meningen ändå nästan rätt.",
+    "words": "Säg: ”Läs alla orden först.” ”Bocka av varje ord när du har skrivit det.” Fråga: ”Vem gör något? Vad gör den?” ”Är det en fråga? Vad börjar en fråga med?”",
+    "watch": "Bladet där skiljetecknet hänger kvar vid sista ordet är lättast. Det andra har varken stor bokstav eller punkt: där sätter eleven dit båda. Läs upp meningen när du är osäker på om den godkänns. Låter den som svenska och har alla ord med är den rätt, även om facit börjar med ett annat ord."
+   },
+   "routine": "Ge fem elever var sitt ordkort: jag, tre, ser, hönor, små. De ställer sig huller om buller. Klassen läser högt som det står och skrattar. En regissör flyttar en person i taget tills det låter rätt. Pröva att börja med ett annat ord: ”Tre små hönor ser jag.” Det går också! Lägg till den stora bokstaven och punkten sist, på egna kort. På bladet läser eleverna alla ord först, hittar ordet som börjar och bygger vidare. Avsluta med att paren klipper isär en egen mening i ord och låter ett annat par ordna den."
+  },
+  "1:question-words#fyll-i-frageordet": {
+   "title": "Vem, vad eller var? Fyll i frågeordet",
+   "objective": "Eleverna väljer frågeord efter vad svaret berättar: en person, en sak, en plats, en tid eller ett antal. De sorterar svar under rätt fråga.",
+   "note": {
+    "mistake": "Vem och vad blandas ihop när svaret är ett djur. Vart och var krockar också: många säger ”vart är du” och det går igen i skriften.",
+    "words": "Fråga: ”Är svaret en person, en sak eller en plats?” Säg: ”Var är du? Jag är hemma. Vart ska du? Jag ska hem.” ”När får alltid en tid till svar.”",
+    "watch": "Lättare blad: vem, vad och var ur en ordlista. Grundblad: också när och hur många. Svårare blad: eleven skriver frågeordet själv. Sorteringsbladet har samma trappa. Elever som lär sig svenska: gör frågorna till en egen liten vägg med en bild till varje frågeord, den används hela året."
+   },
+   "routine": "Göm en mjukisapa i klassrummet och låt klassen ställa frågor tills den hittas. Du svarar bara med ett par ord: ”Under bordet.” Vilken fråga passade till det svaret? Skriv Vem? Vad? Var? på tre skyltar i tre hörn. Säg ett svar: ”i köket”, ”Elsa”, ”äpplet”. Eleverna går till frågan och säger den högt tillsammans. På bladet läser de svaret först, tittar på de markerade orden och skriver frågeordet. Till sist ställer varje elev en egen fråga till en kamrat och får svar med en hel mening."
+  },
+  "1:story-sequencing#borjan-mitten-och-slutet": {
+   "title": "Bildberättelsens början, mitt och slut",
+   "objective": "Eleverna ser hur en berättelse börjar och slutar och ritar något i mitten som gör att det hänger ihop. De berättar hela historien med först, sedan och till sist.",
+   "note": {
+    "mistake": "Mitten blir en kopia av början, eller en helt ny historia med andra personer. Slutet hänger i luften, för eleven har bara tittat på den första bilden.",
+    "words": "Fråga: ”Vad är annorlunda i den sista bilden? Hur kan det ha blivit så?” Säg: ”Berätta med först, sedan och till sist.”",
+    "watch": "Lättare blad: en berättelse. Grundblad: två. Svårare blad: tre. Bedöm tanken, inte teckningen: en streckgubbe som halkar räcker. Den som är snabb skriver en mening eller en pratbubbla till sin ruta. Låt den som inte vill visa sin bild berätta för bara dig."
+   },
+   "routine": "Berätta en historia med ett hål i: ”Först gick Ali ut med en röd ballong. Till sist kom han hem utan ballong och skrattade.” Vad hände där emellan? Samla tre förslag. Alla kan vara rätt, men passar de till slutet? Skrattade han om den gick sönder? Låt tre elever spela början, mitt och slut som stillbilder. På bladet tittar eleverna på första och sista bilden, berättar för en kamrat vad som kan ha hänt och ritar det. Sedan går ni runt på utställning, och konstnären berättar sin mitt för två besökare."
+  },
+  "K:read-picture-book": {
+   "title": "Läsa en liten bok och prata om den",
+   "objective": "Eleverna läser en kort bok på egen hand eller i par, återberättar den och säger vad de tycker. De hittar ett ställe i boken som visar vad de menar.",
+   "note": {
+    "mistake": "Boken läses som en ordlista, sida för sida, utan att eleven minns vad som hände. Frågan om vad boken handlade om får svaret ”en katt”, och där tar det stopp.",
+    "words": "Fråga: ”Vad ville katten? Hur gick det?” ”Vilken sida visar det?” Säg: ”Berätta för mig som inte har läst den.” ”Du får tycka att den var tråkig, om du säger varför.”",
+    "watch": "Välj bok efter eleven: hellre en för lätt bok med flyt än en för svår. Känner eleven igen sig i texten går det lättare, så låt ämnet bestämma. Läser eleven fel på mer än vart tionde ord byter ni till en lättare bok. Boken får gärna följa med hem och läsas en gång till där, på svenska eller berättas på ett annat språk."
+   },
+   "routine": "Lägg fram fem av de små böckerna som en bokhandel. Bläddra, titta på framsidan och välj: vad tror du att den handlar om? Paren sätter sig och läser varannan sida. Den som lyssnar följer med ett finger. Efter läsningen ställer ni bokens tre vanliga frågor: Vem handlar den om? Vad hände? Vilken sida tyckte du bäst om? Eleven bläddrar fram sidan och läser den högt. Till sist får varje bok en lapp med en tumme och en mening: ”Läs den för att …” Lapparna sitter kvar i bokhyllan till nästa läsare."
+  },
+  "1:repeated-reading": {
+   "title": "Läs tre gånger: med flyt och inlevelse",
+   "objective": "Eleverna läser samma korta text tre gånger och hör hur läsningen blir jämnare. Repliker läses så att det hörs vem som talar och hur personen känner sig.",
+   "note": {
+    "mistake": "Snabbt förväxlas med bra. Eleverna rusar genom tredje läsningen, hoppar över punkterna och tappar innehållet. Repliker läses i samma ton som resten.",
+    "words": "Säg: ”Vila vid punkten.” ”Låt som personen låter.” Fråga: ”Vad blev lättare den här gången?” ”Vem pratar nu? Hur vet du det?”",
+    "watch": "Lättare blad: en kort text, svaret ringas in och något ritas. Grundblad: repliker, vem säger det, och en egen replik. Svårare blad: en längre text och en egen replik att läsa med inlevelse. Ta aldrig tid och jämför inte elever med varandra. Den som inte vill läsa högt för en kamrat läser för dig eller spelar in sig själv och lyssnar."
+   },
+   "routine": "Läs två meningar som en robot, ord för ord. Läs dem sedan så som du brukar läsa. Vad var skillnaden? Klassen provar båda sätten. På bladet är första läsningen långsam och svåra ord får hjälp, den andra går mening för mening, den tredje är till för en lyssnare. En ring fylls i efter varje gång. Lyssnaren har en uppgift: säg en sak som lät bättre nu än förut. Öva repliken ”Nu blev det saft till hunden också” på tre sätt: argt, förvånat och skrattande. Vilket passar? Avsluta med att några frivilliga läser sin bästa mening högt, bara en mening."
+  },
+  "1:retell-and-lesson": {
+   "title": "Återberätta en fabel: vad lär den oss?",
+   "objective": "Eleverna återberättar en fabel i rätt ordning med egna ord. De säger vad fabeln vill lära oss och pekar på det i berättelsen som visar det.",
+   "note": {
+    "mistake": "Lärdomen blir en mening ur berättelsen: ”Musen bet i nätet.” Andra säger ”man ska vara snäll”, vilket är sant men gäller varje saga. I återberättandet kommer slutet ofta först, för det är roligast.",
+    "words": "Fråga: ”Vad händer först, sedan och till sist?” ”Vad förstod lejonet på slutet som det inte visste i början?” Säg: ”Fabeln handlar om djur men menar oss.”",
+    "watch": "Lättare blad: tre händelser numreras, en lärdom kryssas och slutet ritas. Grundblad: återberätta med hjälp av orden i rutan. Svårare blad: egna ord och en egen lärdom. Bladen har olika fabler. Låt den som skriver långsamt berätta för dig medan du antecknar tre ord att hänga upp texten på."
+   },
+   "routine": "Lägg ett rep eller ett snöre på golvet: det är lejonets nät. Läs Lejonet och musen högt och låt tre elever göra stillbilder av början, mitten och slutet medan du läser. Stanna där lejonet släpper musen: vad kan en så liten mus göra för ett lejon? Efter läsningen berättar paren fabeln för varandra, en börjar och den andra tar vid. Skriv upp barnens förslag på vad fabeln lär oss och pröva dem mot texten: var i berättelsen ser vi det? Gör sedan bladet. Avsluta med frågan när någon mindre har hjälpt någon större, i en bok eller på riktigt."
+  },
+  "1:feeling-and-sense-words": {
+   "title": "Känsloord i berättelsen",
+   "objective": "Eleverna hittar känsloord i en kort berättelse och förstår vad en person känner också när texten bara visar det. De säger hur de vet.",
+   "note": {
+    "mistake": "Allt blir glad eller ledsen, för det är orden man har. Eleven svarar med vad hen själv skulle ha känt i stället för att leta i texten.",
+    "words": "Fråga: ”Vad gör Omar som visar det?” ”Finns det ett ord som passar ännu bättre än glad?” Säg: ”Läs meningen som gav dig svaret.”",
+    "watch": "Lättare blad: känsloorden står i texten. Grundblad: texten visar känslan, ordet ringas in och ett svar motiveras. Svårare blad: eleven väljer ord ur rutan och skriver hur hen vet det. Där kan flera ord vara rätt, det är motiveringen som räknas. Fråga om personerna i texten, inte hur eleverna själva mår inför alla."
+   },
+   "routine": "Gå in genom dörren tre gånger: med hängande huvud, med stora steg och högt huvud, och på tå med handen för munnen. Säg inget. Vad kände jag? Hur såg ni det? Skriv bladets känsloord på tavlan: glad, sur, ledsen, stolt, nervös, besviken och pirrig. Förklara besviken: det blev inte som man hade hoppats. Dra ett ord och låt en grupp visa det utan ljud. Läs sedan berättelsen och stanna varje gång något ändras för barnet. Till sist läser ni en mening där det inte står något känsloord, till exempel ”Omar ler och ler”, och eleverna säger ordet som fattas."
+  },
+  "1:connections-and-comments": {
+   "title": "Det påminner mig om något jag varit med om",
+   "objective": "Eleverna jämför en text med något eget: vad är likt? De skiljer på det som står i texten, det som påminner om den och det som handlar om något annat.",
+   "note": {
+    "mistake": "Ett enda ord räcker som koppling: det står skor i texten och eleven berättar om sina nya skor. Andra berättar om texten en gång till och säger att det påminner om texten.",
+    "words": "Fråga: ”Vad är likt?” ”Var det samma känsla eller samma händelse?” Säg: ”Det där står i boken. Vad har du varit med om?”",
+    "watch": "Lättare blad: likt eller inte likt, och en teckning. Grundblad: tre sorter att skilja på. Svårare blad: hitta den meningen som är något eget och skriv om dig själv. Att vara ny eller ensam kan röra vid något: låt eleven välja en bok eller en film i stället och låt ingen behöva läsa upp. Hör du något som oroar dig tar du det i lugn och ro efteråt."
+   },
+   "routine": "Läs texten om Omars första skoldag. Lägg handen på bröstet och tänk högt: ”Det påminner mig om när jag började på mitt jobb. Jag visste inte var kaffekoppen stod.” Säg sedan: ”Jag åt gröt i morse.” Är det likt texten? Eleverna visar tummen. Låt paren hitta något eget som liknar, och hjälp till med början: ”Det påminner mig om när jag …” På bladet sorteras barnens repliker. Avsluta i ring: den som vill delar sitt minne med en mening, alla andra säger bara tack. En bok eller en film går lika bra som något man varit med om själv."
+  },
+  "1:characters-and-setting-in-a-play": {
+   "title": "Läsa en liten pjäs med roller",
+   "objective": "Eleverna läser en pjäs i roller, vet vems tur det är och säger var den utspelar sig. De provar hur en roll kan låta och röra sig.",
+   "note": {
+    "mistake": "Namnen läses högt som en del av repliken: ”Haren hej får jag bo här.” Många väntar inte in den som talar före, eller läser bara sin egen rad och vet inte vad pjäsen handlar om.",
+    "words": "Säg: ”Namnet är en skylt, den läser vi tyst.” Fråga: ”Var är vi? Vad ser man där?” ”Vad vill din figur?” ”Hur hör man att den fryser?”",
+    "watch": "Lättare blad: ringa in var, vem och vad. Grundblad: leta i pjäsen och skriv. Svårare blad: tips till den som spelar och två egna repliker till slutet. Är ni inte jämnt fyra i grupperna får två dela på en roll. Den som inte vill spela kan vara regissör eller läsa vad som står om platsen. Ha pjäsen kvar till en morgonsamling."
+   },
+   "routine": "Visa hur en pjäs ser ut: namnet står framför och läses inte högt, det säger bara vem som pratar. Läs den lilla texten om platsen först, det är scenen. Dela klassen i fyra körer, en för varje roll, och läs pjäsen tillsammans en gång. Sedan läser grupper om fyra med egna roller och byter. Hur låter en uv? Och en hare som fryser om nosen? Eleverna stryker under sina egna repliker. Till sist spelar två grupper samma pjäs. Vad gjorde de olika? Båda är teater, och publiken applåderar båda."
+  },
+  "K:segment-phonemes#ljuda-och-skriva-i-rutor": {
+   "title": "Ett ljud i varje ruta: ljuda och skriva",
+   "objective": "Eleverna säger ett ord långsamt, hör varje ljud och skriver ett ljud i varje ruta. De upptäcker att ett ljud ibland skrivs med två bokstäver.",
+   "note": {
+    "mistake": "Vokalen i mitten försvinner, så att mus blir ”ms”. Några skriver bokstavens namn i stället för ljudet och får in en extra vokal, som när k blir ”kå”.",
+    "words": "Säg: ”Dra ut ordet som ett gummiband.” ”Säg ljudet, inte namnet på bokstaven.” Fråga: ”Vilket ljud hör du i mitten?” ”Hur många rutor har du kvar?”",
+    "watch": "Lättare blad: fyra ord med ett ljud i varje ruta. Grundblad och svårare blad: fler ord, och en bred ruta med båge där två bokstäver blir ett ljud. På det andra bladet står första ljudet redan där. Räcker inte rutorna till har eleven oftast tänkt på bokstavsnamnen. Lyssna på munnen innan du rättar pennan."
+   },
+   "routine": "Rita tre rutor på golvet med tejp. Säg sol. En elev hoppar en ruta för varje ljud medan klassen säger s, o, l. Hoppa sedan mus och fisk: räcker rutorna? Rita en till. Gör samma sak i det lilla på tavlan med en knapp eller en magnet i varje ruta, och byt därefter ut magneterna mot bokstäver. På bladet säger eleven ordet till bilden, sätter en prick i varje ruta och skriver först när prickarna stämmer. Till sist läser ni bladets ord baklänges, från sista bilden till den första, för att höra att de verkligen är lästa."
+  },
+  "1:spell-picture-words#ordbank-och-rutor": {
+   "title": "Skriv ordet med ordbank och rutor",
+   "objective": "Eleverna skriver namnet på det bilden visar med en bokstav i varje ruta. De använder antalet rutor och en ordbank för att kontrollera att ordet stämmer.",
+   "note": {
+    "mistake": "Dubbelteckningen glöms, så att katt lämnar en tom ruta på slutet. Då fyller eleven ut med en bokstav på måfå i stället för att läsa om ordet.",
+    "words": "Fråga: ”Blev det en ruta över? Vad kan det betyda?” ”Är vokalen kort eller lång?” Säg: ”Läs ordet du har skrivit, inte det du tänkte skriva.”",
+    "watch": "Lättare blad: fyra bilder. Grundblad: sex. Svårare blad: åtta. Det ena bladet har en ordbank, det andra bara den första bokstaven, så dela ut dem i den ordningen. Säger eleven unge i stället för kalv är det bilden som är otydlig, inte eleven som har fel: säg ordet. Spara ett ord per elev till veckans övning."
+   },
+   "routine": "Skriv åtta tomma rutor på tavlan. Säg att det är ett djur på bondgården. Ko? För kort. Häst? För kort. Eleverna räknar bokstäver på fingrarna och föreslår. Kyckling har åtta bokstäver, den passar! Så blir rutorna en ledtråd. På bladet säger eleven ordet, räknar rutorna, letar i ordbanken och skriver utan att titta efter varje bokstav. Bocka av ordet i banken när det är använt. Sluta med ordbanken täckt: vilket ord från bladet kan du skriva utantill? Prova på baksidan och jämför själv."
+  },
+  "1:find-the-differences": {
+   "title": "Hur många fel hittar du?",
+   "objective": "Eleverna jämför två bilder del för del, ringar in skillnaderna och räknar dem. De vet att något också kan ha försvunnit.",
+   "note": {
+    "mistake": "Det som är borta räknas inte som ett fel. På spegelbladet ringas allt in, för allt ser ju ut att ha bytt plats.",
+    "words": "Fråga: ”Finns den här saken i båda bilderna?” ”Hur vet du att du har letat överallt?” Säg: ”Ett ställe kan vara tomt också.”",
+    "watch": "På det första bladet är antalet fel inte utskrivet, det är en del av uppgiften. Spegelbladet har fyra fel och en linje att vika längs: då hamnar bilderna mot varandra och eleven kan kontrollera själv. Där är bilden vänd, så börja med det vanliga bladet. Berättar eleven hur hen letade har lektionen lyckats, även med ett fel kvar."
+   },
+   "routine": "Bygg två likadana torn av klossar bakom en skärm. Byt en kloss i det ena och ta bort en i det andra. Lyft skärmen. Vad skiljer? Det som fattas är svårast att se, för där finns inget att peka på. Säg att ögonen behöver en plan: börja högst upp, gå åt höger, hoppa ner. Eleverna provar planen på bladet med ett finger på varje bild samtidigt. När de tror att de är klara skriver de antalet, byter blad med en kamrat och letar en gång till. Avsluta med spegelbilden: håll upp handen mot en spegel. Vilken hand lyfter spegelbilden?"
+  },
+  "1:mazes": {
+   "title": "Planera vägen: labyrint och trassliga snören",
+   "objective": "Eleverna tittar över hela labyrinten innan de ritar och provar en väg i taget. De följer ett snöre utan att byta spår där snören korsar varandra.",
+   "note": {
+    "mistake": "Pennan startar direkt och går rakt genom en vägg när det tar slut. Vid en korsning mellan två snören byter eleven snöre utan att märka det.",
+    "words": "Säg: ”Fingret först, pennan sen.” Fråga: ”Var kan du välja väg?” ”Vad händer om du börjar från målet?”",
+    "watch": "Labyrinten har större rutnät på de svårare nivåerna. Snörena är fyra och siffran från djuret ska till rätt drake. Låt den som tappar bort sig följa varje snöre med en egen färg. Den som är klar ritar en egen labyrint med en rätt väg och två återvändsgränder. Den är svårare att göra än att lösa."
+   },
+   "routine": "Lägg tre långa hopprep i en härva på golvet. Vem håller i andra änden av det röda? Låt eleverna följa repet med ögonen, sedan med en pekpinne. Där repen korsar varandra saktar ni ner: snöret fortsätter rakt fram, det svänger inte av till ett annat. Lös labyrinten baklänges på tavlan som ett trick: börja vid målet. Var blir det lättare? På bladet går fingret först hela vägen och pennan sedan. Kör någon in i en återvändsgränd är det bara att backa till senaste korsningen. Avsluta med frågan: vad gjorde du när du körde fast?"
+  },
+  "1:picture-analogies": {
+   "title": "Bildgåtor: hur hör bilderna ihop?",
+   "objective": "Eleverna kommer på hur två bilder hör ihop och hittar en bild som gör ett nytt par på samma sätt. De säger sambandet med ord.",
+   "note": {
+    "mistake": "Eleven väljer en bild som liknar den sista, eller den som är finast, i stället för den som hör ihop på samma sätt. Det första paret tittar hen inte ens på.",
+    "words": "Fråga: ”Hur hör de två första ihop? Säg det med en mening.” Säg: ”Använd samma mening en gång till.” ”Passar bilden i den?”",
+    "watch": "Alla blad i lektionen är på samma nivå, med fyra gåtor. Gör därför den första tillsammans. Kan eleven inte ordet för sambandet hjälper du till: bor i, använder, är en del av. Väljer någon ett annat svar och kan förklara det väl är det tänkande på riktigt, prata om det innan du tittar i facit."
+   },
+   "routine": "Håll upp en sko och peka på din fot. ”Sko hör till fot.” Håll upp en vante. ”Då hör vante till …” Hand! Säg det alltid som en hel mening, för i meningen sitter tanken. Gör tre sådana par med saker i rummet. Lura sedan klassen: en strumpa. Den hör också ihop med vanten, den värmer ju. Men gör den ett par på samma sätt som sko och fot? På bladet säger paren sambandet högt för det första paret, sedan samma mening för det andra, och ringar in. Avsluta med att varje par ritar en egen gåta med ett frågetecken i sista rutan."
+  },
+  "1:picture-sudoku": {
+   "title": "Bildsudoku: en av varje",
+   "objective": "Eleverna fyller i ett sudoku med fyra bilder så att varje rad, kolumn och ruta har alla fyra. De säger varför en bild måste stå just där.",
+   "note": {
+    "mistake": "Raden blir rätt men kolumnen glöms bort. En del fyller i en bild i taget överallt, tills det tar stopp och de inte vet vad som gick snett.",
+    "words": "Säg: ”Börja där bara en fattas.” Fråga: ”Vad finns redan i raden? Och i kolumnen?” ”Är du säker eller gissar du?”",
+    "watch": "På de svårare bladen är fler rutor tomma. Rita enkelt: en prick, en ring, ett streck och ett kryss duger som tecken för de fyra bilderna. Klipp annars ut små lappar att lägga och flytta. Blir det fel suddar ni inte allt: leta efter två lika i samma rad och börja därifrån."
+   },
+   "routine": "Tejpa ett rutnät på golvet, fyra gånger fyra. Fyra sorters saker ska in: penna, kloss, bok, sax. Lägg ut några på plats och låt eleverna stå runt om. Peka på en rad där bara en ruta är tom. Vad fattas? Alla kan säga det säkert, ingen behöver gissa. Hitta nästa rad eller kolumn där bara en saknas. På bladet börjar eleven där det är fullast. En bild ritas in först när hen kan säga varför. Avsluta med att kontrollera tillsammans: följ raderna med fingret, sedan kolumnerna, sist de fyra rutorna med tjock kant."
+  },
+  "1:logic-picture-clues": {
+   "title": "Logikpussel: läs ledtråden och stryk",
+   "objective": "Eleverna använder bildledtrådar för att ta reda på vem som har vad. De kryssar det som inte kan stämma och ser att det som blir kvar är svaret.",
+   "note": {
+    "mistake": "Överstruken bild tolkas som att den är färdig, inte som nej. När ett barn har fått sin sak glömmer eleven att ingen annan kan ha den.",
+    "words": "Fråga: ”Betyder ledtråden ja eller nej?” ”Vem är kvar?” Säg: ”Om Wilma har bilen kan ingen annan ha den. Kryssa.”",
+    "watch": "Lättare blad: inringade bilder, alltså ja. Grundblad: både ja och nej. Svårare blad: bara nej, så att svaret är det som blir kvar. Bladen har flera små pussel med två eller tre barn. Lägg gärna namnlappar och små bilder på bänken för den som vill flytta med händerna. Låt eleven förklara, det visar mer än ringarna."
+   },
+   "routine": "Två elever får var sin sak bakom ryggen, en boll och en bil. Säg: ”Astrid har inte bollen.” Vad har Astrid? Vad har då den andra? Hur kan ni veta det utan att se? Ta med en tredje elev och en tredje sak. Nu räcker det inte med en ledtråd. Rita ett litet rutnät med namnen och sätt kryss för det som är omöjligt. På bladet är en inringad bild ett ja och en överstruken ett nej. För varje ledtråd gör eleven något i rutnätet innan nästa läses. Avsluta med att ett par förklarar sista steget för klassen med ordet därför."
+  },
+  "2:read-and-answer#bullar-och-biblioteket": {
+   "title": "Läs och svara: korta berättelser 3 och 4",
+   "objective": "Eleverna läser en kort berättelse själva och svarar på frågor. De visar vilken mening som gav svaret och förklarar sådant som texten bara antyder.",
+   "note": {
+    "mistake": "Svaret hämtas ur den egna erfarenheten: hemma bakar man på söndagar, alltså ringar eleven in söndag. På frågor med varför skrivs en mening av från texten som handlar om något annat.",
+    "words": "Fråga: ”Vilken mening säger det?” ”Står det där eller räknade du ut det?” Säg: ”Läs frågan en gång till och sedan bara den meningen.”",
+    "watch": "Lättare blad: siffran visar i vilken mening svaret finns. Grundblad: en egen berättelse utan siffror. Svårare blad: varför och hur någon känner sig, och ett svar skrivs med egna ord. Det finns två blad, så ta ett i dag och spara det andra till läsläxan. Lyssna på två tre elever medan de läser högt."
+   },
+   "routine": "Säg: ”Morfar kommer in med gräs på skorna.” Vad har han gjort? Ingen har sagt det, ändå vet alla. Så är det ofta i berättelser: en del står på raden, en del får man räkna ut. Läs berättelsen tyst först och sedan högt i par, varannan mening. På det lättare bladet har meningarna nummer: sätt fingret på rätt nummer innan svaret ringas in. Efteråt ställer ni frågorna i två högar på tavlan: Det står där, och Det räknar vi ut. Avsluta med att varje par skriver en egen fråga till berättelsen och ger den till paret bredvid."
+  },
+  "2:read-and-answer#snolyktan-och-farjan": {
+   "title": "Läs och svara: korta berättelser 5 och 6",
+   "objective": "Eleverna läser en längre berättelse, minns var saker står och letar tillbaka i texten. De drar slutsatser om hur personerna känner sig.",
+   "note": {
+    "mistake": "Hela berättelsen läses om för varje fråga, och då tar orken slut. Andra svarar ur minnet och blandar ihop vem som vinkade och vem som höll i kepsen.",
+    "words": "Säg: ”Var i berättelsen är vi då: i början, i mitten eller i slutet?” Fråga: ”Hur vet du att Nora var blyg? Vad gjorde hon?”",
+    "watch": "Texterna är längre än i förra lektionen, med fem eller sex numrerade meningar på det lättare bladet. Läser eleven med möda: läs första halvan högt och låt eleven ta resten. Snabba läsare skriver vad som händer dagen efter. Snölyktan i texten tänds av en vuxen, säg gärna det om ni bygger en egen."
+   },
+   "routine": "Läs första meningen i berättelsen och stanna. Vad vet vi redan? Rita en tidslinje på tavlan: natten, rasten, eftermiddagen. Eleverna läser vidare i par och sätter ett ord på tidslinjen varje gång något nytt händer. Nu går det fort att hitta tillbaka när frågorna kommer. Vid frågor om känslor frågar ni alltid en gång till: vad i texten visar det? Sluta med ett kort läsprov på skoj: du läser en mening ur berättelsen men byter ut ett ord. Den som hör felet reser sig och säger det rätta ordet."
+  },
+  "2:rhyme-repeat-and-beat": {
+   "title": "Dikten låter: rim, rytm och upprepning",
+   "objective": "Eleverna läser en dikt högt, hör takten, hittar rimmen och upptäcker raden som kommer tillbaka. De provar samma knep i en egen dikt.",
+   "note": {
+    "mistake": "Att rimma blir viktigare än att mena något, så dikten handlar plötsligt om en gris för att den rimmar på is. Några tror att varje rad måste rimma på raden precis före.",
+    "words": "Fråga: ”Vad händer om vi tar bort den raden?” ”Hör du takten? Klappa den.” Säg: ”Rimmen kan sitta på varannan rad.”",
+    "watch": "Lättare blad: ringa in rimmet, hitta raden och rita. Grundblad: skriv rimorden och hitta på fler. Svårare blad: en egen dikt där raden som kommer tillbaka redan står. Läs hellre i kör än en och en, då vågar alla. Sätt upp dikterna och läs en av dem varje morgon i en vecka."
+   },
+   "routine": "Trumma en jämn takt på låren innan någon har sagt ett ord. När alla är med lägger du dikten ovanpå. Hela klassen tar den rad som kommer tillbaka, och du tar resten. Läs sedan dikten utan den raden. Vad saknas? Det blir platt, säger någon, och har rätt: upprepningen är diktens refräng. Leta rimmen genom att stanna precis före slutordet och låta klassen fylla i. Skriv sedan två nya rader tillsammans till dikten om regnet, med samma takt. Avsluta med att läsa er version med trumman igen. Håller takten? Annars byter ni ett ord."
+  },
+  "2:diagram-and-text": {
+   "title": "Text och förklarande bild hör ihop",
+   "objective": "Eleverna läser en faktatext tillsammans med en bild med etiketter. De avgör vad texten berättar, vad bilden visar och vad man bara får veta av den ena.",
+   "note": {
+    "mistake": "Bilden ses som en dekoration och hoppas över. Eleven svarar på frågan om färgen med ”det står inte” och slutar leta, fast svaret finns mitt framför ögonen.",
+    "words": "Fråga: ”Kan du läsa dig till det, eller måste du titta?” ”Vilket streck går dit?” Säg: ”En bildtext talar om vad du ska titta på.”",
+    "watch": "Bladet med etiketter: lättare med ordlista, grundblad utan, svårare med två saker som bara texten berättar. Bladet om texten eller bilden har samma ämne. Har ni gjort det ena går det andra mycket fortare. Gör likadant i NO-boken nästa gång: läs bilden först, sedan texten."
+   },
+   "routine": "Dela klassen i två lag. Lag Text får bara texten om cykeln, lag Bild får bara bilden. Ställ frågor: Vad drar runt bakhjulet? Vilken färg har ramen? Lagen upptäcker snart att de behöver varandra. Byt sedan så att alla ser båda. Följ strecken från etiketten till delen med fingret. Gå ut till cykelstället om det är nära och peka ut styre, sadel, ram, pedal och kedja på en riktig cykel. På bladet stryker eleven under namnen i texten innan de skrivs vid strecken. Avsluta med en ny fråga som bara bilden kan svara på."
+  },
+  "1:parts-of-digital-texts": {
+   "title": "Läsa en webbsida: länkar, bilder och filmer",
+   "objective": "Eleverna hittar rubrik, sökruta, länk, bildtext och film på en webbsida och säger vad de har dem till. De väljer rätt del för att få veta det de undrar.",
+   "note": {
+    "mistake": "Allt som är blått eller har en bild är en länk, tror många. Andra börjar klicka direkt och läser aldrig rubriken, så de vet inte vad sidan handlar om.",
+    "words": "Säg: ”Läs rubriken först, då vet du om du är rätt.” Fråga: ”Vad tror du händer om du klickar där?” ”Var skriver du om djuret inte finns på sidan?”",
+    "watch": "Lättare blad: skriv rätt bokstav vid delarnas namn. Grundblad: vart går du för att få veta mer? Svårare blad: svara med hjälp av sidan och planera en egen. Webbsidan på bladet finns inte på nätet. Vill ni prova på riktigt väljer du sidan i förväg och går igenom den själv först."
+   },
+   "routine": "Säg tre saker du vill veta: hur räven låter, var den bor, vad en grävling äter. Var skulle ni klicka? Visa bladets påhittade webbsida och låt ögonen vandra en stund. Var hamnade de först? Dela ut fem lappar med rubrik, sökruta, länk, bildtext och film och låt eleverna sätta dem på en webbsida som du visar på tavlan, till exempel skolans egen. Öva sedan muntligt: jag läser en undran, ni pekar på delen. På det svårare bladet ritas en egen sida om ett djur. Avsluta med frågan vad som skiljer sidan från en boksida, och vad som är likadant."
+  },
+  "2:verb-forms#grundformen": {
+   "title": "Hitta verbet och skriv grundformen",
+   "objective": "Eleverna hittar verbet i en mening och skriver dess grundform, den som passar efter att. De väljer den form som passar tiden i meningen.",
+   "note": {
+    "mistake": "Personen eller saken stryks under i stället för verbet. Grundformen av sprang blir ”spranga”, för eleven sätter bara dit ett a.",
+    "words": "Säg: ”Sätt att framför och lyssna: att …” Fråga: ”Vad gör Hugo i meningen?” ”Hände det i går eller händer det nu? Hur hör du det?”",
+    "watch": "Bladet om grundformen har sex meningar på den lättare nivån och nio på den svårare. Bladet om rätt verbform har två former att välja mellan på den lättare nivån och tre på de andra. Sprang, sjöng och bar behöver mest tid. Elever med ett annat modersmål har nytta av att skriva de oregelbundna verben på en egen lista."
+   },
+   "routine": "Spela en pantomim: baka. Vad gör jag? ”Du bakar.” Vad gjorde jag, om det var i går? ”Du bakade.” Och vad är det roligt att göra? ”Att baka.” Skriv de tre formerna under varandra och ringa in den efter att: det är grundformen, namnet på verbet. Låt eleverna dra ett kort och visa ett nytt verb. De andra säger grundformen med att framför. På bladet letar de först efter verbet i meningen genom att fråga: vad gör någon? Avsluta med en kedja: jag säger sprang, ni svarar att springa. Så många varv ni hinner på två minuter."
+  },
+  "2:verb-forms#verb-i-meningar": {
+   "title": "Nu eller i går? Verb i meningar",
+   "objective": "Eleverna parar ihop verbets grundform med formen för det som har hänt och använder rätt form i en mening. De hör på tidsorden om det är nu eller då.",
+   "note": {
+    "mistake": "Alla verb får samma ändelse: ”springde”, ”sjungde”. Det visar att eleven har förstått regeln men inte undantaget. Nyss tolkas som nu, och då blir det fel form trots att verbet är rätt.",
+    "words": "Säg: ”Leta upp tidsordet först.” Fråga: ”Har det redan hänt?” ”Säg meningen högt. Skulle du säga så till en kompis?”",
+    "watch": "Bladet med streck: på den lättare nivån finns former för både nu och då att välja bland, på de svårare är verben fler. Bladet med bilder: fyra, sex eller åtta meningar. Rätta ett oregelbundet verb genom att säga det rätt i en mening, inte genom att förklara. Ordet hittas lättare nästa gång om det har hörts tre gånger."
+   },
+   "routine": "Lägg ett rep på golvet. På den ena sidan är det nu, på den andra är det i går. En elev står på nu-sidan och säger: ”Jag hoppar.” Hoppa över repet: ”Jag hoppade.” Ta springa, läsa, sjunga och bära. Vilka får -de på slutet, och vilka byter hela ljudet i mitten? Skriv upp dem i två spalter. På bladet stryker eleverna först under tidsordet: just nu, nyss, i går, i söndags. Det bestämmer formen. Till sist berättar varje elev för sin bänkkamrat en sak från i lördags, med minst två verb i rätt form."
+  },
+  "2:word-classes#sortera-fler-ord": {
+   "title": "Ordklasser: sortera fler ord",
+   "objective": "Eleverna sorterar ord som substantiv, verb och adjektiv och motiverar med ett prov. De klarar ord utan bild och ord som är lite svårare att placera.",
+   "note": {
+    "mistake": "Eleverna går efter vad ordet handlar om. Snabb hamnar bland verben, för den som är snabb springer ju. Leka och lek ser likadana ut för den som inte prövar.",
+    "words": "Fråga: ”Vilket prov använde du?” Säg: ”Sätt en eller ett framför. Går det?” ”Ett adjektiv berättar hur något är.”",
+    "watch": "Bladet med nio ord: på den lättare nivån står ett exempel i varje låda. Bladet med femton ord har inga bilder och passar när proven sitter. Den som kan motivera ett fel på ett klokt sätt har kommit längre än den som har rätt av en slump. Spara osäkra ord på en lapp och ta dem i morgon."
+   },
+   "routine": "Ställ fram tre lådor med ett prov på varje: En eller ett framför? Att framför? Mycket eller väldigt framför? Dra ett ord ur en påse, till exempel modig. En modig? Att modig? Väldigt modig! Då är det adjektiv. Låt varje par dra fem ord och pröva dem högt, sedan lägga dem. Ta gärna ord från veckans bok. Hitta ett ord som ni blir oense om och låt båda sidor visa sitt prov. På bladet sorteras nio ord eller femton. Avsluta med tre ord på en rad: en katt, springa, blöt. Vem får ihop dem till en mening?"
+  },
+  "2:sentence-boundaries#punkt-eller-fragetecken": {
+   "title": "Punkt eller frågetecken?",
+   "objective": "Eleverna avgör om en mening berättar eller frågar och sätter punkt eller frågetecken. De delar upp två meningar som har vuxit ihop och skriver stor bokstav.",
+   "note": {
+    "mistake": "Alla rader slutar med punkt eftersom det är vanligast. Eleven sätter dit skiljetecknet men glömmer att nästa mening behöver en stor bokstav.",
+    "words": "Fråga: ”Väntar meningen på ett svar?” ”Var tog du andan?” Säg: ”Nytt tecken, ny stor bokstav.”",
+    "watch": "På bladet med en mening i taget har grundbladet punkter och frågetecken och det svårare dessutom namn. På bladet med två meningar är gränsen markerad på den lättare nivån. På de andra hittar eleven den själv. Den svårare nivån kan också ha utropstecken. Använd elevens egen text nästa dag: ett enda ställe att laga räcker."
+   },
+   "routine": "Säg samma ord på två sätt: ”Du kommer.” ”Du kommer?” Vad hände med rösten? Alla visar med handen: rakt fram för punkt, uppåt för fråga. Läs sex meningar och låt handen svara. Läs sedan två meningar utan paus: ”Var är mina kaniner mina kaniner är jättefina.” Var ska vi andas? En elev går fram och ställer sig som skiljetecken mellan orden. På bladet läser eleverna högt med låg röst innan de skriver. Avsluta med att paren skriver en fråga och ett svar till varandra på en lapp, med rätt tecken."
+  },
+  "1:joining-words": {
+   "title": "Bindeord: och, men, för och så",
+   "objective": "Eleverna väljer det bindeord som passar mellan två satser och kan säga vad ordet gör: lägger till, ändrar riktning, berättar varför eller vad det ledde till.",
+   "note": {
+    "mistake": "För och så byter plats: ”Det regnade, för jag tog paraplyet.” I egna texter står och mellan allting, så att hela berättelsen blir en enda mening.",
+    "words": "Fråga: ”Vad kom först, regnet eller paraplyet?” ”Berättar den andra delen varför?” Säg: ”Men betyder att det inte blev som man trodde.”",
+    "watch": "Lättare blad: ringa in ett av tre ord. Grundblad: skriv men, för eller så. Svårare blad: samma två händelser i båda riktningarna, sedan egna meningar. Den som kör fast på orden spelar upp händelsen först. I elevernas skrivböcker kan ni ringa in ett och byta ut det mot ett bättre ord."
+   },
+   "routine": "Skriv på två stora papper: Jag frös. Jag hade glömt jackan. Två elever håller i dem. En tredje ställer sig emellan med ordet för. Läs. Byt plats på meningarna. Nu fungerar inte för längre. Vilket ord behövs? Så! Prova fler par ur elevernas egen dag. Kalla för varför-ordet och så för det-ledde-till-ordet. På bladet läses hela meningen högt med det valda ordet innan det skrivs. Avsluta med en mening som ni bygger på i en ring, där varje elev får lägga till men, för eller så. Hur lång blir den innan den spricker?"
+  },
+  "2:expansion-test": {
+   "title": "Bygg ut meningen: var, när och hur?",
+   "objective": "Eleverna gör en kort mening längre genom att svara på var, när och hur. De provar att börja med tiden eller platsen och hör var verbet hamnar.",
+   "note": {
+    "mistake": "Falskt och snabbt får svara på frågan var, eftersom eleven bara fyller i nästa ord. När tiden flyttas fram stannar verbet kvar: ”I går vi åt glass.”",
+    "words": "Fråga: ”Är det en plats, en tid eller ett sätt?” Säg: ”Verbet vill stå på plats två.” ”Säg den nya meningen högt innan du skriver.”",
+    "watch": "Lättare blad: ringa in svaret och skriv två längre meningar. Grundblad: sortera var, när och hur och bygg en mening. Svårare blad: börja meningen med tiden eller platsen. För elever som lär sig svenska är just verbets plats det svåraste: öva den muntligt varje dag en liten stund."
+   },
+   "routine": "Skriv ”Hunden skäller.” på en remsa. Dela ut tre remsor till: på gården, på kvällen, högt. Eleverna hänger på dem en i taget och läser. Flytta sedan remsan på kvällen längst fram. ”På kvällen hunden skäller.” Det låter konstigt! Vad måste flytta på sig? Verbet hoppar fram till plats två. Pröva med en ny mening från klassen: ”Farfar sjunger.” På bladet svarar eleverna på frågorna och skriver den långa meningen. Avsluta med en tävling utan vinnare: vilken är den längsta mening om en katt som man fortfarande kan läsa i ett andetag?"
+  },
+  "2:compound-words#orddetektiven": {
+   "title": "Orddetektiven: vilka ord är sammansatta?",
+   "objective": "Eleverna avgör vilka långa ord som är sammansatta av två ord och delar dem på rätt ställe. De bygger många ord kring ett och samma ord.",
+   "note": {
+    "mistake": "Långt betyder sammansatt, tror eleverna, och ringar in elefant. Andra delar på fel ställe: ”dagg” plus ”mask” går bra, men ”björ” plus ”nbär” gör det inte.",
+    "words": "Fråga: ”Är båda delarna riktiga ord?” ”Vad är en bokhylla för slags hylla?” Säg: ”Sista ordet talar om vad det är. Första ordet talar om vilken sort.”",
+    "watch": "Detektivbladet har tolv ord och sex av dem är sammansatta. På den svårare nivån finns inga bilder. I ordspindeln är mittordet detsamma och bilderna byggs på. Orden pepparkaka och nyckelpiga är roliga att prata om: där hör man delarna, men betydelsen är något nytt."
+   },
+   "routine": "Hitta på ett ord: sockerstövel. Finns den? Nej, men alla förstår vad det skulle kunna vara, för två riktiga ord sitter ihop. Skriv nu giraff. Kan vi klippa den i två ord? Gir och aff? Nej. Klipp isär bokhylla, guldfisk och hårband på riktigt och lägg dem i en hög med ord att bygga av. Paren bygger två ord som finns och ett som inte finns. På bladet prövas varje långt ord med handen över den ena halvan: är det som syns ett eget ord? Och den andra halvan? Sluta med en rond där klassen hittar så många ord som möjligt med fisk."
+  },
+  "2:compound-or-two-words": {
+   "title": "Ihop eller isär? Se upp för särskrivning",
+   "objective": "Eleverna hör på betoningen om två ord hör ihop och skriver dem som ett ord eller två. De förklarar hur betydelsen ändras när ett ord skrivs isär.",
+   "note": {
+    "mistake": "Eleverna skriver isär där de hör två ord inuti, så att skolgård blir ”skol gård”. När de har lärt sig skriva ihop gör de det för mycket och skriver ”gulbanan”.",
+    "words": "Säg: ”Säg det i ett svep. Går det?” Fråga: ”Är det en egen sak, eller berättar första ordet bara hur saken är?” ”Vad betyder det om du skriver isär?”",
+    "watch": "Lättare blad: ihop eller isär för åtta ord. Grundblad: rätt ord i meningen. Svårare blad: vad betyder orden, och en lapp med fem särskrivna ord att rätta. Telefoner och datorer rättar ofta fel här, så det är värt att kunna själv. Leta efter ett exempel i elevernas egna texter och fira när någon hittar det på egen hand."
+   },
+   "routine": "Rita två bilder på tavlan: en korv som ryker, och en korv i bröd med senap. En är en varm korv, en är en varmkorv. Vilken är vilken? Säg orden och låt klassen klappa hårt på den starka stavelsen: varmkorv har en topp i början, varm korv har två. Samla sedan skyltar som har blivit fel, till exempel kyckling lever och barn cykel, och låt eleverna rita vad det faktiskt står. På bladet säger de varje ord högt, två gånger, innan de väljer. Avsluta med att varje elev skriver ett kort: rätt ord på framsidan, det tokiga på baksidan med teckning."
+  },
+  "K:singular-plural#skriv-pluralformen": {
+   "title": "En och flera: skriv ordet i plural",
+   "objective": "Eleverna skriver ord för en och för flera och upptäcker att svenska har flera sätt att göra det: blommor, bilar, katter, äpplen och hus.",
+   "note": {
+    "mistake": "Alla ord får samma ändelse: ”hunder”, ”bokar”. Ord på ett som inte ändras alls får ändå ett tillägg, ”två huser”.",
+    "words": "Säg: ”Säg två framför och lyssna på vad du säger.” Fråga: ”Är det en eller ett? Ändras det i mitten också?”",
+    "watch": "Det ena bladet har ett ord att spåra för flera, det andra låter eleven skriva själv. Börja med spåret för den som är osäker. Den som har svenska som första språk hör ofta rätt svar men stavar det fel. Den som lär sig svenska behöver lära ordet med båda formerna från början: en bok, flera böcker."
+   },
+   "routine": "Lägg en penna på bänken, sedan tre. Vad säger ni nu? Pennor. En bok, två … böcker! Där hände något med ordet självt. Ett bord, två bord: inget hände alls. Gör fem kolumner på tavlan med -or, -ar, -er, -n och inget. Gå på jakt i klassrummet i par och samla ord till varje kolumn. Den som hittar ett ord som inte passar någonstans får skriva det i en egen ruta med ett utropstecken. På bladet skriver eleven ordet och läser båda formerna högt. Avsluta med fel på skoj: ”två hunder”. Alla rättar i kör."
+  },
+  "2:spelling-rules#regeldetektiven": {
+   "title": "Regeldetektiven: vilket är rätt stavat?",
+   "objective": "Eleverna hör om vokalen är kort eller lång, hittar bokstäverna efter den och väljer mellan en och två. De stavar ordet och säger varför.",
+   "note": {
+    "mistake": "Betonad vokal förväxlas med lång vokal. Ck skrivs som kk, och ord som kam och hem får två m, trots att de skrivs med ett, för där hör man en kort vokal.",
+    "words": "Säg: ”Dra ut vokalen. Går det utan att det blir ett annat ord?” Fråga: ”Klapp eller drag?” ”Efter kort vokal skriver vi ck, aldrig kk.”",
+    "watch": "På det ena bladet ringar eleven in de dubbla bokstäverna i ordet och skriver av dem. På det andra väljer hen själv en eller två. Det andra finns i färre varianter, så använd det sist. Några ord följer inte regeln, som hem och kam. Skriv upp dem på väggen som klassens undantag i stället för att förklara dem."
+   },
+   "routine": "Säg glas och glass, tak och tack, vit och vitt. Eleverna drar ut händerna när vokalen är lång och klappar när den är kort. Skriv paren under varandra. Vad är olika efter vokalen? Efter den korta kommer två konsonanter. Låt eleverna sedan leta efter dubbla konsonanter i en läsebok under tre minuter och skriva upp fem. Stämmer det att vokalen är kort i alla? På bladet säger de ordet högt, känner efter och ringar in. Avsluta med tre ord du säger och eleverna skriver på sin lilla tavla: lock, bulle, gröt. Visa på en gång."
+  },
+  "1:alphabetical-order#hitta-i-ordlistan": {
+   "title": "Hitta snabbt i ordlistan",
+   "objective": "Eleverna ordnar ord efter alfabetet och använder ordningen för att hitta ett ord i en ordlista. De vet att å, ä och ö kommer sist.",
+   "note": {
+    "mistake": "Hela alfabetet sjungs från a varje gång, även för t. Å, ä och ö läggs vid a och o, för de ser ut som släktingar till dem.",
+    "words": "Fråga: ”Är r i början, i mitten eller i slutet av alfabetet?” ”Vad gör vi när två ord börjar på samma bokstav?” Säg: ”Börja där du tror och hoppa sedan.”",
+    "watch": "Det ena bladet har fyra ord med alfabetet överst, det andra sex. Alfabetet finns på båda, så den som är osäker kan peka sig fram. Har ni en digital ordlista: visa den också, men låt eleverna pröva pappersboken först. Då ser de ordningen, och de hittar andra ord på vägen."
+   },
+   "routine": "Öppna en ordlista mitt i. Vilken bokstav hamnade vi på? Ska vi framåt eller bakåt för att hitta räv? Låt eleverna säga framåt, bakåt, stopp medan du bläddrar. Ge sedan varje elev en ordlapp. De ställer sig i alfabetisk ordning längs väggen utan att prata. Två börjar på samma bokstav: då får ni titta på nästa. På bladet numreras korten först och skrivs av sedan. Till sist får paren en ordlista och tre ord att slå upp. De skriver sidnumret. Det gäller att hitta, inte att vara först."
+  },
+  "2:animal-fact-file#skriv-tre-meningar": {
+   "title": "Från faktablad till tre egna meningar",
+   "objective": "Eleverna läser korta fakta i ett faktablad och gör dem till hela meningar. De fyller ett eget faktablad om ett djur med det de vet eller tar reda på.",
+   "note": {
+    "mistake": "Telegrammet skrivs av som det står: ”Igelkotten är land.” Eleven fyller i ett eget påstående utan att kunna säga var hen fick det ifrån, till exempel att igelkotten bär äpplen på taggarna.",
+    "words": "Fråga: ”Hur vet vi det?” ”Kan du säga raden som en hel mening?” Säg: ”Börja med Igelkotten. Vad säger faktabladet sedan?”",
+    "watch": "Bladen finns i en svårighet. För den som behöver stöd skriver du upp tre små ord att använda: i, på, med. Den som är klar skriver en fjärde mening med men eller också. Igelkotten äter mest insekter, larver och daggmaskar. Ge aldrig en igelkott mjölk, den tål den inte: säg det när ni ändå pratar om mat."
+   },
+   "routine": "Läs upp igelkottens faktablad som ett telegram: ”Däggdjur. Land. Taggar. Fyra ben.” Vem förstår? Så pratar ingen. Gör en mening tillsammans av den första raden: ”Igelkotten är ett däggdjur.” Vilka små ord fick vi lägga till? Paren gör nästa. På det första bladet skriver eleverna färdigt tre meningar med Igelkotten är, har och äter, och en egen till. På det andra bladet är raderna tomma och en stor ruta väntar på en teckning. Den som inte vet letar i en djurbok. Avsluta med att läsa meningarna för en kamrat som gissar vilken rad i faktabladet de kom från."
+  },
+  "2:drawing": {
+   "title": "Rita steg för steg och ur minnet",
+   "objective": "Eleverna tecknar ett djur med enkla former i steg och skriver tre meningar till bilden. De tittar noga, gömmer förlagan och tecknar ur minnet.",
+   "note": {
+    "mistake": "Detaljerna kommer först: ögonen ritas stora mitt på papperet och sedan får kroppen inte plats. Eleven jämför med kamratens teckning och vill börja om.",
+    "words": "Säg: ”Tryck löst, då får du ändra dig.” ”Vilken form är störst? Börja med den.” Fråga: ”Vad är din björn för en björn? Hur syns det?”",
+    "watch": "Båda bladen finns med många olika djur, så eleverna kan välja. Stegen är en hjälp, ingen regel: den som vill rita en björn med hatt gör det. Minnesbladet visar vad eleven har sett, inte hur begåvad hen är. En elev som fastnar kan vika fram förlagan en gång till i fem sekunder."
+   },
+   "routine": "Lägg en sax och en gaffel under ett tyg. Lyft på tyget i fem sekunder. Eleverna ritar det de såg. Lyft igen: vad missade ni? Titta efter det och rita vidare. Så tränar man ögat. På stegbladet börjar pennan löst och tunt, med de stora formerna först och detaljerna sist. Säg att ingen suddar de första minuterna. Därefter får djuret tre meningar: Min björn är, den kan, den tycker om. På minnesbladet viks förlagan bakåt innan pennan får röra papperet. Avsluta med att lägga två teckningar av samma djur bredvid varandra. Vad blev olika, och varför är det bra?"
+  },
+  "2:draw-a-story-picture": {
+   "title": "Rita en bild till sagan",
+   "objective": "Eleverna läser eller lyssnar på ett stycke ur en saga och tecknar en bild som berättar samma sak. De väljer vad som måste synas och använder förgrund och bakgrund.",
+   "note": {
+    "mistake": "Alla figurer står på rad längst ner och är lika stora. Eleven ritar det som är roligast att rita, till exempel en bil, och glömmer det som sagan handlar om.",
+    "words": "Fråga: ”Hur vet jag att det är den här sagan?” ”Vem är närmast oss?” Säg: ”Det som är nära blir stort och får täcka det som är långt bort.”",
+    "watch": "Lättare blad: kryssa tre saker som måste synas och rita. Grundblad: förgrund och bakgrund, läs och rita. Svårare blad: planera med stödord, rita och skriv en mening. Trollet ser ut som eleven vill, där finns inget facit. Den som tycker att det är svårt att rita får klippa ut figurer och flytta dem tills de sitter rätt."
+   },
+   "routine": "Blunda. Läs stycket om bocken på bron långsamt. Vad ser ni innanför ögonlocken? Var är det mörkt? Vem är stor? Läs en gång till, nu med pennan i handen för tre stödord. Prata om vad som måste vara med för att någon ska förstå att det är just den här sagan: utan bron är det bara en get. Visa sedan förgrund och bakgrund med händerna: en hand nära ansiktet, en långt bort. Den nära döljer nästan allt! När bilderna är klara läser ni stycket en sista gång och tittar på dem under tiden. Vilken bild får er att höra trollet?"
+  },
+  "2:art-materials-what-for": {
+   "title": "Vilket material passar till bilden?",
+   "objective": "Eleverna vet vad penna, krita, pensel, lera och kamera används till, provar tre material på samma motiv och säger vilket som passade bäst och varför.",
+   "note": {
+    "mistake": "Det material som är roligast vinner alltid, vad bilden än ska föreställa. Penseln får stå på borsten i vattenglaset, och nästa gång pekar håren åt alla håll.",
+    "words": "Fråga: ”Vad vill du att bilden ska kännas som?” ”Vilket material ger det?” Säg: ”Jag valde krita, för jag ville ha breda streck.”",
+    "watch": "Lättare blad: vad gör man med saken, och stämmer det. Grundblad: teckna, måla, forma eller fotografera. Svårare blad: tre material på riktigt, så ta fram blyertspenna, krita och vattenfärg innan. Lägg målningarna plant på tork. Lera sköljs i en hink, inte i vasken, för där stelnar den i röret."
+   },
+   "routine": "Ställ fram fem saker på ett bord med tidningspapper: blyertspenna, krita, pensel med vattenfärg, en klump lera och en surfplatta. Vad kan den här göra som de andra inte kan? Eleverna provar i stationer, tre minuter på varje, på små pappersbitar. Skriv upp deras ord: kletigt, tunt, mjukt, breder ut sig. På det svårare bladet gör eleverna samma löv tre gånger med tre olika material. Då syns skillnaden på en gång. Städa ihop: penslarna ur vattnet, locken på. Avsluta med att var och en håller upp sin bästa ruta och säger ett material och ett därför."
+  },
+  "2:collage-from-old-pictures": {
+   "title": "Kollage: gamla bilder blir en ny bild",
+   "objective": "Eleverna klipper isär gamla bilder och papper och sätter ihop dem till en ny bild. De säger vad en gammal bild berättar när den hamnar på en ny plats.",
+   "note": {
+    "mistake": "Limmet kommer fram direkt och första bästa bild hamnar mitt på. Bitarna läggs bredvid varandra som i ett album, utan att något överlappar eller hör ihop.",
+    "words": "Fråga: ”Vad var den här biten förut? Vad är den nu?” ”Vad ska ligga underst?” Säg: ”Flytta tills du blir förvånad. Limma sedan.”",
+    "watch": "Lättare blad: vilket papper är delen av, och bitar att klippa ut. Grundblad: stegen i ordning och en egen plan. Svårare blad: vad berättar bilden på sin nya plats. Klipp bara i sådant som ska kastas eller som du har delat ut, aldrig i biblioteksböcker eller kamraters teckningar. Riv i stället för att klippa om saxen är svår. Rivna kanter blir vackra."
+   },
+   "routine": "Klipp ut en katt ur en reklam för kattmat och lägg den på ett foto av månen. Vad hände? Nyss sålde den mat, nu är den astronaut. Det är hela idén med ett kollage. Låt eleverna välja två bilder ur en hög med gamla tidningar, kartor och omslagspapper och lägga dem tillsammans på tre olika sätt innan de tar limmet. Viktigast är att prova: ingenting klistras på de första fem minuterna. Underst kommer det stora, överst det lilla. Häng upp bilderna och låt varje elev välja en kamrats bild och säga vad en bit var förut och vad den är nu."
+  },
+  "2:find-differences": {
+   "title": "Finn tio fel och berätta vad som skiljer",
+   "objective": "Eleverna jämför två bilder ordnat, hittar skillnaderna och beskriver dem med hela meningar så att någon annan förstår.",
+   "note": {
+    "mistake": "Blicken hoppar runt, och samma fel hittas två gånger. I meningarna står det bara ”fågeln”, och läsaren vet inte om den har flugit bort eller blivit större.",
+    "words": "Säg: ”Börja högst upp till vänster.” Fråga: ”Vad har hänt med fågeln?” ”Skulle jag förstå om jag inte såg bilden?”",
+    "watch": "Det ena bladet har två bildpar med fem fel i varje. Det andra har få fel, men till varje fel hör en mening med hjälp av orden i remsorna. Ibland är det något som fattas i bild 2, tipsa om det när det tar stopp. Hittar eleven fyra av fem: visa vilken del av bilden det sista finns i, inte var."
+   },
+   "routine": "Låt klassen blunda medan du ändrar tre saker hos dig själv: kavla upp en ärm, flytta klockan, vänd på en bricka. Vad är annorlunda? Kräv en hel mening: ”Klockan har flyttat till din högra arm.” Prata om hur man letar för att inte missa något: rad för rad, som när man läser. På bladet täcker eleven bilderna med ett papper och drar det neråt lite i taget. För varje skillnad ett kryss. På skrivbladet hjälper orden har kommit till, saknas och är större. Avsluta rygg mot rygg: en beskriver en skillnad, den andra hittar den i sin bild."
+  },
+  "1:mazes#kortaste-vagen": {
+   "title": "Kortaste vägen genom stan",
+   "objective": "Eleverna jämför flera möjliga vägar, räknar bitarna och väljer den kortaste. De planerar en rutt innan de ritar och kan förklara varför en annan väg är längre.",
+   "note": {
+    "mistake": "Den första vägen som når fram tas för den kortaste. Eleven räknar gatuhörnen i stället för bitarna mellan dem och får ett för mycket.",
+    "words": "Fråga: ”Hur vet du att det inte finns en kortare?” ”Vad räknar du, hörnen eller bitarna?” Säg: ”Pröva med fingret två gånger innan du ritar.”",
+    "watch": "På stadsbladet ska eleven både rita och skriva hur många gatubitar det blir. På morotsbladet finns ett kryss för varje morot. Där fastnar man om man går fel tidigt, så använd blyerts. Två vägar kan vara lika långa, då är båda rätt. Den som är klar ritar en egen liten stad med fyra kvarter till en kamrat."
+   },
+   "routine": "Gå från dörren till fönstret i klassrummet på tre olika sätt. En elev räknar steg. Vilken väg var kortast? Kan någon hitta en ännu kortare? Låt sedan paren göra samma sak på ett rutat papper: två prickar, tre vägar, räkna bitarna. På stadsbladet leder många gator fram. Rita med fingret först och räkna gatubitarna för minst två vägar innan pennan kommer fram. På morotsbladet gäller en annan regel: alla morötter ska med och ingen väg gås två gånger. Avsluta med att två elever visar olika vägar på tavlan. Är de lika långa?"
+  },
+  "2:logic-grid": {
+   "title": "Logikpussel: tre ledtrådar, ett svar",
+   "objective": "Eleverna använder ledtrådar för att utesluta det som inte kan stämma och hittar det enda svaret. De läser ett färdigt rutnät och avgör om en mening är sann.",
+   "note": {
+    "mistake": "Eleven gissar efter den första ledtråden och slutar läsa. Eller så kommer bocken på plats men kryssen runt den glöms, så att två barn får samma sak.",
+    "words": "Fråga: ”Vad vet vi säkert nu?” ”Vad kan det inte vara längre?” Säg: ”En bock ger kryss åt båda hållen.”",
+    "watch": "Lättare blad: två ledtrådar. Grundblad och svårare blad: tre, och på den svårare nivån är meningarna vända: barnet med bollen är inte Ebba. På det andra bladet är rutnätet redan löst och eleven läser av det. Börja där om rutnätet är nytt för klassen. Läs ledtrådarna högt för den som läser långsamt, det är tänkandet som övas."
+   },
+   "routine": "Ställ tre elever framme med var sitt föremål bakom ryggen: boll, bok och sko. Ge ledtrådar: ”Vera har inte bollen. Boken tillhör Arvid.” Rita ett rutnät på tavlan med namnen och sakerna. Vad kan vi kryssa? Vad kan vi bocka av? När Arvid får en bock måste resten av hans rad och bokens kolumn få kryss. Det är hela tricket. Vem har då bollen? Eleverna visar vad de hade bakom ryggen. På bladet läses en ledtråd i taget och förs in direkt. Avsluta med att läsa ledtrådarna en gång till mot svaret. Stämmer alla tre?"
+  },
+  "2:find-all-combinations": {
+   "title": "Tröjor, byxor och glass: hitta alla sätt",
+   "objective": "Eleverna hittar alla sätt att kombinera kläder eller glass genom att arbeta i en bestämd ordning. De kan säga hur de vet att inget sätt saknas.",
+   "note": {
+    "mistake": "Sätten skrivs i den ordning de dyker upp, och då kommer ett två gånger och ett inte alls. V C och C V räknas som två olika glassar.",
+    "words": "Säg: ”Håll fast byxorna och byt bara tröja.” Fråga: ”Vilka har du med vanilj i? Är alla med?” ”Hur skulle du övertyga mig?”",
+    "watch": "Lättare blad: två par byxor och tre tröjor, glass med tre smaker. Grundblad: fler tröjor och fyra smaker. Svårare blad: räkna utan att skriva alla, och två lika kulor är tillåtna. Raderna kan vara fler än svaren, säg det. Behåll pappersplaggen framme för den som vill lägga i stället för att skriva."
+   },
+   "routine": "Lägg två par byxor och tre tröjor på golvet, eller klipp till dem av papper. En elev klär ut en stol, en annan ritar av varje sätt på tavlan. När någon säger att det är slut frågar du: hur vet du det? Ordna om bilderna: först alla med blå byxor, sedan alla med röda. Nu ser man det. Byt till glass med två kulor. Är vanilj och choklad samma glass som choklad och vanilj? I dag säger vi ja. Eleverna skriver bokstäver på bladet i stället för att rita, det går fortare. Avsluta med att räkna klädsätten som en multiplikation: två gånger tre."
+  },
+  "2:guess-and-check": {
+   "title": "Gissa, pröva och ändra",
+   "objective": "Eleverna löser problem genom att gissa, räkna efter och ändra gissningen åt rätt håll. De för in försöken i en tabell och ser vad de lärde sig av dem.",
+   "note": {
+    "mistake": "Eleverna suddar fel gissningar, som om de vore misstag. Nästa gissning görs på måfå, utan att använda att den förra blev för hög.",
+    "words": "Fråga: ”Blev det för mycket eller för lite?” ”Vad ändrar du då?” Säg: ”Låt gissningen stå kvar. Den hjälper dig.”",
+    "watch": "Lättare blad: en gissning står redan i tabellen. Grundblad: eleven gissar själv, med ben och hjul att räkna. Svårare blad: större tal och ett eget problem till en kamrat. Kontrollera att båda villkoren stämmer, både antalet djur och antalet ben. Den som ser svaret direkt visar hur man kan kontrollera det."
+   },
+   "routine": "Tänk på ett tal mellan 1 och 50. Klassen gissar, du svarar bara för mycket eller för lite. Hur många gissningar behövdes? Vilken gissning var smartast? En fel gissning ger alltid något. Ta sedan ett problem med djur: 5 djur, hästar och höns, 14 ben. Gissa 1 häst och 4 höns. Räkna benen: 12. För lite! Vad måste vi ha fler av? Låt klassen fylla nästa rad. På bladet skrivs varje försök, också de felaktiga, för det är de som visar vägen. Avsluta med att någon visar sin tabell och berättar vad den andra gissningen lärde hen."
+  },
+  "2:ask-and-write-story-problems": {
+   "title": "Vilka frågor kan du räkna ut? Hitta på en egen",
+   "objective": "Eleverna avgör vilka frågor en text ger svar på med hjälp av räkning och vilka den inte gör. De formulerar egna frågor och räknar ut svaret.",
+   "note": {
+    "mistake": "Finns det två tal i texten läggs de ihop, vad frågan än handlar om. Klockan tre på loppisen räknas in bland kronorna. Egna frågor blir ofta sådana som man bara kan läsa av: ”Vad kostar boken?”",
+    "words": "Fråga: ”Vilka tal behöver du? Vilket tal behöver du inte?” ”Kan jag svara utan att räkna?” Säg: ”Då är det en läsfråga. Gör den till en räknefråga.”",
+    "watch": "Lättare blad: fyra frågor att sortera och två att räkna. Grundblad: sex frågor och en egen. Svårare blad: två egna frågor och en som inte går. Skriv gärna en text om klassens egen vecka nästa gång. Den som vill skriva mer än räkna får göra det, bara någon annan kan lösa problemet."
+   },
+   "routine": "Berätta: ”Jag gick till affären med 50 kronor och köpte ett äpple för 6 kronor.” Hur mycket har jag kvar? Hur många kunder var där? Var äpplet gott? Eleverna ställer sig om det går att räkna ut och sätter sig om det inte gör det. Vad behövs för att en fråga ska gå att räkna ut? Tal som hör ihop. På bladet stryker eleverna under talen i texten innan de sorterar frågorna. De som är räknebara löses med uträkning och svar. Avsluta med att byta egna frågor med en kamrat. Går den att räkna ut? Annars lagar ni den tillsammans."
+  },
+  "3:sin-or-hans": {
+   "title": "Sin, hans eller hennes?",
+   "objective": "Eleverna avgör vem som äger saken i en mening och väljer sin, hans eller hennes. De vet att sin alltid syftar på den som gör något i meningen.",
+   "note": {
+    "mistake": "”Leo och sin syster” känns rätt, för systern är ju hans. Men sin kan inte stå ihop med den som gör något. Många skriver hans överallt, för det går ju nästan alltid att förstå.",
+    "words": "Fråga: ”Vem gör något? Vem äger saken? Är det samma person?” Säg: ”Samma person, då blir det sin. En annan person, då blir det hans eller hennes.”",
+    "watch": "Lättare blad: två ord att välja mellan. Grundblad: skriv ordet själv. Svårare blad: sin, sitt eller sina, och tre meningar att rätta. Många språk har bara ett ord här, så för elever med ett annat modersmål är det nytt och inte slarv. Låt dem spela upp meningen innan de svarar. Ta ett exempel om dagen resten av veckan."
+   },
+   "routine": "Två elever fram, var och en med sin mössa i handen. Elin tar på sig sin egen: ”Elin tar på sig sin mössa.” Sedan tar hon på sig Omars: ”Elin tar på sig hans mössa.” Byt ett enda ord i meningen och låt eleverna spela upp vad som då händer. Vems mössa är det nu? Rita en pil på tavlan från sin tillbaka till den som gör något. På bladet ritar eleverna samma pil i de första meningarna. Går pilen till någon annan blir det hans eller hennes. Avsluta med en mening att skratta åt: ”Farfar åt upp hans tårta.” Vems tårta var det, och vem blir arg?"
+  },
+  "3:de-or-dem": {
+   "title": "De eller dem?",
+   "objective": "Eleverna byter ut ordet mot vi eller oss för att höra om det ska stå de eller dem. De använder provet i en egen text.",
+   "note": {
+    "mistake": "Dem låter finare och skrivs därför för säkerhets skull: ”Dem cyklar till skolan.” De röda skorna blir ”dem röda skorna”, fast där hör ordet ihop med skorna.",
+    "words": "Säg: ”Byt mot vi. Byt mot oss. Vilket går?” Fråga: ”Står det en sak efter, som i de röda skorna? Då är det de.”",
+    "watch": "Lättare blad: provordet står redan där. Grundblad: eleven skriver provordet själv. Svårare blad: en hel berättelse, och talspråk att skriva om. Skriver eleven dom i ett eget utkast är det inte värre än ett stavfel, laga det när texten ska läsas av andra. Fortsätt med provordet: även vuxna använder det."
+   },
+   "routine": "Skriv ”Dom vann!” på tavlan. Så säger vi, men hur skriver vi? Avslöja knepet: byt mot vi eller oss. ”Vi vann!” Då är det de. ”Jag såg oss.” Då är det dem. Dela klassen i ett vi-lag och ett oss-lag. Läs meningar, och det lag vars ord passar reser sig och säger hela meningen med rätt ord. Det låter ibland tokigt med vi, men det visar ändå rätt. På bladet skrivs provordet först. Avsluta med att leta upp tre de eller dem i boken ni läser och pröva författaren: hade hen rätt?"
+  },
+  "3:adjective-suffixes-ig-lich": {
+   "title": "Från sol till solig: adjektiv på -ig och -lig",
+   "objective": "Eleverna gör adjektiv av substantiv med -ig och -lig och böjer dem efter ordet de hör ihop med. De hittar substantivet som gömmer sig i ett adjektiv.",
+   "note": {
+    "mistake": "Adjektivet låter rätt men böjs inte: ”Golvet är sandig.” Slutet stavas som det låter, och solig blir ”soli”, eftersom g knappt hörs.",
+    "words": "Fråga: ”Har du hört ordet förut?” ”Vad är det som är soligt?” Säg: ”Ett rum, soligt. Många dagar, soliga. Då hörs g.”",
+    "watch": "Lättare blad: ringa in det ord som finns. Grundblad: säg samma sak med ett enda adjektiv. Svårare blad: bygg och böj. Det finns ingen regel som alltid avgör mellan -ig och -lig, så låt örat och ordlistan bestämma. Hör eleven inte vilket som finns: säg båda i en mening."
+   },
+   "routine": "Lägg sand i en burk och skaka. Hur blir golvet om jag häller ut det här? Sandigt! Hur är en granne som är som en vän? Vänlig. Skriv sand och vän, och häng på -ig och -lig på lappar. Pröva fel lapp: vänig, sandlig. Örat säger nej direkt. Låt paren få fyra substantiv, till exempel sten, dag, lera och fest, och bygga adjektiv som de hört förut. Sök sedan åt andra hållet: vilket ord gömmer sig i hungrig? Avsluta med en väderrapport där varje elev lägger till en mening med ett nytt adjektiv."
+  },
+  "3:context-clues": {
+   "title": "Svåra ord: texten ger ledtrådar",
+   "objective": "Eleverna räknar ut vad ett okänt ord betyder med hjälp av meningarna runt omkring. De pekar ut ledtråden och prövar sin gissning i texten.",
+   "note": {
+    "mistake": "Eleven stirrar på själva ordet och hittar något som liknar: vindfälld har med vind att göra, så det blåser. Andra hoppar över ordet och säger inget.",
+    "words": "Säg: ”Läs meningen före och meningen efter.” Fråga: ”Vilka ord avslöjade det?” ”Byt ut ordet mot din gissning. Går meningen att läsa?”",
+    "watch": "Lättare blad: välj en av tre förklaringar. Grundblad: para ihop ord och betydelse, en blir över, och skriv ledtråden. Svårare blad: förklara med egna ord. Ledtråden är viktigare än förklaringen. Den som läser på ett nytt språk behöver få slå upp ordet efteråt för att vara säker."
+   },
+   "routine": "Skriv: ”Mormor tog fram sin flunka och hällde upp kaffe.” Ordet flunka är påhittat, ändå vet alla att det är något att hälla ur. Hur? Hällde upp, kaffe. Stryk under det. Så gör den som läser mycket: gissar, prövar, läser vidare. Läs bladets text högt utan att förklara något. Stanna sedan vid det första understrukna ordet och låt paren leta framåt och bakåt i två minuter. Vilka ledtrådar hittade de? Sätt in gissningen i meningen och läs om. Avsluta med att varje par skriver en mening med ett påhittat ord som de andra ska lista ut."
+  },
+  "3:literal-nonliteral": {
+   "title": "Talesätt: vad menar man egentligen?",
+   "objective": "Eleverna förstår att ett talesätt inte betyder det orden säger och förklarar vad man menar. De väljer ett talesätt som passar till en händelse.",
+   "note": {
+    "mistake": "Eleven förklarar orden: ”han har fått tummen på fel ställe”. Andra kan talesättet men använder det i fel situation, så att den som är sen glider in på en räkmacka.",
+    "words": "Fråga: ”Vad har hänt när någon säger så?” ”Vad skulle du säga i stället med vanliga ord?” Säg: ”Orden säger en sak, personen menar en annan.”",
+    "watch": "Lättare blad: händelse och tre förklaringar. Grundblad: para ihop sex talesätt, en betydelse blir över. Svårare blad: vilket talesätt passar, och två teckningar. Talesätt måste man ha hört, de går inte att tänka ut. Den som inte har svenska hemma behöver få dem förklarade, inte bara frågade."
+   },
+   "routine": "Kom in, sätt dig tungt och säg: ”I dag har jag många järn i elden.” Ser någon en eld? Vad kan jag mena? Skriv upp gissningarna. Dela ut ett talesätt till varje grupp. De spelar det först precis som orden säger och sedan som man menar det. De andra gissar. På bladet hjälper händelsen till: läs vad som hände innan ni läser förklaringarna. Fråga om någon kan ett talesätt på ett annat språk och låt den eleven översätta det ord för ord. Det brukar bli lika tokigt åt det hållet. Avsluta med veckans talesätt på en skylt, som alla ska få in minst en gång före fredag."
+  },
+  "3:main-idea-key-details": {
+   "title": "Vad handlar stycket om? Huvudtanken",
+   "objective": "Eleverna läser ett stycke i taget och säger med en mening vad hela stycket handlar om. De skiljer huvudtanken från detaljerna.",
+   "note": {
+    "mistake": "Den roligaste detaljen blir huvudtanke: orange tänder! Eller så blir svaret för stort: ”Det handlar om bävern.” Det gäller hela texten, inte just det här stycket.",
+    "words": "Fråga: ”Handlar alla meningar om det?” ”Om du bara får säga en sak om stycket, vilken?” Säg: ”Sant, men bara en detalj. Vad hör alla ihop med?”",
+    "watch": "Lättare blad: kryssa huvudtanken. Grundblad: välj rubrik, en blir över, och skriv en detalj. Svårare blad: skriv huvudtanken själv för varje stycke och för hela texten. Använd samma fråga i NO och SO: vad står på lappen utanpå? Den som läser långsamt gör ett stycke ordentligt i stället för tre i farten."
+   },
+   "routine": "Ställ fram en ryggsäck och plocka upp sakerna en efter en: badbyxor, handduk, solkräm, simglasögon. Vad handlar väskan om? ”Bad.” Ingen sak var ett bad, men alla hörde dit. Så är det med ett stycke. Läs stycket om bäverns kropp och låt varje mening bli en sak ur väskan. Vad står på lappen utanpå? Pröva svaret mot varje mening: hör den dit? På bladet gör eleverna samma sak med de andra styckena. Avsluta med att vika bort texten och berätta om bävern för en kamrat med bara tre meningar, en per stycke."
+  },
+  "3:events-cause-effect": {
+   "title": "Orsak och verkan i en faktatext",
+   "objective": "Eleverna hittar vad som händer i en faktatext och varför det händer. De binder ihop orsak och verkan med eftersom och därför.",
+   "note": {
+    "mistake": "Orsak och verkan byter plats: bladen blir gula, därför slutar björken göra klorofyll. Det som kom före i texten tas för orsaken, även när det bara råkade stå där.",
+    "words": "Fråga: ”Varför hände det?” ”Vad ledde det till?” Säg: ”Pröva med eftersom. Pröva att vända på meningen. Stämmer den fortfarande?”",
+    "watch": "Lättare blad: varför händer det, kryssa. Grundblad: fyll i det som saknas i tabellen. Svårare blad: numrera kedjan och förklara den för någon som inte har läst. Titta på en riktig björk om det är höst. Den som blandar ihop leden får korten på bänken och flyttar runt dem."
+   },
+   "routine": "Ställ upp en rad dominobrickor och knuffa den första. Varför föll den sista? För att den näst sista föll. Och varför föll den? Eleverna backar bricka för bricka. Läs sedan texten om björken och bygg samma rad på tavlan: dagarna blir kortare och kallare, björken slutar göra klorofyll, det gröna försvinner, det gula syns. Skriv varje del på ett kort och låt fyra elever stå i ordning. Ta bort ett kort. Hänger kedjan ihop? På bladet letar eleverna efter orden därför, då och eftersom i texten. Avsluta med en kedja ur elevernas morgon, minst tre led lång."
+  },
+  "3:kinds-of-traditional-tales": {
+   "title": "Folksaga, fabel eller sägen?",
+   "objective": "Eleverna känner igen en folksaga, en fabel och en sägen på vad som är typiskt för dem. De pekar på bevis i texten och planerar en egen sägen.",
+   "note": {
+    "mistake": "Allt gammalt är sagor. Ett djur i texten räcker för att det ska bli en fabel, även när djuret inte säger något och ingen lär sig något.",
+    "words": "Fråga: ”Var händer det? Finns platsen?” ”Vad ska vi lära oss?” Säg: ”Peka på ordet som avslöjar det.”",
+    "watch": "Lättare blad: läs och ringa in. Grundblad: vad är typiskt, och skriv hur du vet. Svårare blad: en egen sägen, planerad först. Sägnen berättas som om den har hänt, men det betyder inte att den har gjort det. Säg det tydligt till den som blir rädd för jätten. Berättelser från andra länder passar in i samma tre spalter."
+   },
+   "routine": "Läs tre första meningar: ”Det var en gång en kung …”, ”En räv såg röda rönnbär …”, ”Vid Tuna kyrka ligger en stor sten …” Bara av början: vilken slags berättelse är det? Hur vet ni? Gör tre spalter med kännetecken på tavlan och fyll dem med det eleverna redan kan: tretalet, djur som talar, en riktig plats. Läs texterna och låt paren sätta ett kryss i kanten varje gång de hittar ett kännetecken. Avsluta med platsen där ni bor. Finns det en stor sten, en djup sjö eller en backe med ett konstigt namn? Då finns det säkert en sägen, eller så hittar ni på den."
+  },
+  "3:two-books-one-author": {
+   "title": "Två böcker av samma författare",
+   "objective": "Eleverna jämför två böcker av samma författare: personer, plats, händelser och sådant som kommer tillbaka. De säger vad författaren verkar tycka om att skriva om.",
+   "note": {
+    "mistake": "Eleverna jämför framsidorna eller vilken bok som är bäst. Likheterna blir sådant som gäller alla böcker: båda har en början och ett slut.",
+    "words": "Fråga: ”Vad kommer tillbaka?” ”Skulle det kunna stå i vilken bok som helst?” Säg: ”Peka på var i texten du ser det.”",
+    "watch": "Lättare blad: bok 1, bok 2 eller båda. Grundblad: två likheter, skillnader och ett val med skäl. Svårare blad: vad tycker författaren om, och idén till en tredje bok. Fortsätt med två riktiga böcker i högläsningen. En elev som inte orkar läsa två böcker lyssnar på dem i stället: jämförelsen blir densamma."
+   },
+   "routine": "Lägg fram fyra böcker av två författare ni har läst eller känner till. Eleverna parar ihop dem utan att läsa namnen. Hur visste ni? Samma figurer, samma slags bilder, samma sorts äventyr. Läs sedan om de två böckerna på bladet, som är påhittade liksom författaren. Rita två cirklar som går in i varandra på tavlan och fyll dem tillsammans: vad är bara i den första, bara i den andra, i båda? Därefter arbetar eleverna själva. Avsluta med ett tips till skolbiblioteket: om du gillade den här boken, läs …, för …"
+  },
+  "3:story-discussion": {
+   "title": "Boksamtal: det jag gillar och det jag undrar",
+   "objective": "Eleverna förbereder och för ett samtal om en berättelse: vad de gillar, inte gillar, undrar över och vad som kommer tillbaka. De svarar på varandras tankar.",
+   "note": {
+    "mistake": "Svaren blir ”den var bra”, och där tar det slut. Eleverna tittar på läraren när de pratar, inte på varandra, och väntar på att få veta vem som hade rätt.",
+    "words": "Fråga: ”Vad fick dig att tänka det?” ”Vem vill bygga vidare på det Ali sa?” Säg: ”En undran behöver inte få ett svar.”",
+    "watch": "Lättare blad: vad berättar barnen, kryssa. Grundblad: kryssa och skriv egna tankar. Svårare blad: allt eleven vill ta upp, och en fråga till de andra. Den som sällan säger något får veta sin tur i förväg eller läser upp från bladet. Fyra eller fem i gruppen är lagom, annars hinner inte alla."
+   },
+   "routine": "Läs berättelsen om bron högt. Var tyst i en halv minut efteråt, det är meningen att det ska kännas långt. Sedan får alla säga en sak, utan att någon svarar än. Skriv upp allt i fyra fält: gillar, gillar inte, undrar, mönster. Välj den undran som flest vill prata om och bygg samtalet runt den. Du ställer bara en fråga till: ”Vad i berättelsen fick dig att tänka så?” Bladet används som minneslapp i gruppsamtalet. Avsluta med ett varv till: har någon ändrat sig, eller sett något ni inte såg när vi började?"
+  },
+  "3:mind-map": {
+   "title": "Tankekarta: samla, sortera och minnas",
+   "objective": "Eleverna samlar stödord ur en text och sorterar dem på grenar i en tankekarta. De berättar innehållet med hjälp av kartan utan att titta i texten.",
+   "note": {
+    "mistake": "Hela meningar skrivs på grenarna, och då blir kartan en avskrift. Ord hamnar på första bästa gren där det finns plats i stället för där de hör hemma.",
+    "words": "Fråga: ”Vilket ord räcker för att du ska minnas resten?” ”Vilken gren vill ordet sitta på?” Säg: ”Kartan är till för dig, den behöver inte vara snygg.”",
+    "watch": "Lättare blad: orden finns, de ska till rätt gren. Grundblad: eleven hittar orden själv. Svårare blad: en egen karta om ett ämne ni arbetar med, med fyra grenar. Den som hellre ritar än skriver ritar små bilder på grenarna. Använd kartan som start nästa gång ni skriver faktatext, då syns nyttan."
+   },
+   "routine": "Kasta ut tolv saker på ett bord i en enda röra och låt klassen titta i tio sekunder. Hur många minns ni? Sortera dem sedan i tre högar med namn och gör om det. Nu minns alla fler. Det är vad en tankekarta gör med ord. Rita ämnet i mitten och tre grenar. Läs texten om igelkotten och låt eleverna viska ett stödord till varandra efter varje stycke. Hör det till utseende, mat eller vinter? På bladet fylls kartan i. Sedan kommer provet: vik bort texten och berätta. Vad glömde du? Sätt dit det ordet med en annan färg."
+  },
+  "3:joining-words": {
+   "title": "Eftersom, men, därför: bind ihop meningarna",
+   "objective": "Eleverna binder ihop meningar med eftersom, men och därför och förstår hur ordet ändrar betydelsen. De sätter verbet på rätt plats efter därför.",
+   "note": {
+    "mistake": "Efter därför stannar ordningen kvar från vanliga meningar: ”Därför vi stannade inne.” Eftersom inleder en mening som sedan aldrig blir färdig: ”Eftersom det regnade.”",
+    "words": "Fråga: ”Berättar du varför eller vad det ledde till?” Säg: ”Efter därför kommer verbet.” ”Meningen med eftersom väntar på en del till.”",
+    "watch": "Lättare blad: ringa in ordet. Grundblad: skriv det, med stor bokstav när det inleder. Svårare blad: samma händelse på två sätt, med eftersom och med därför. Säg meningen högt innan den skrivs. I skrivandet räcker det med ett sådant ord i varje stycke, alla meningar behöver inte vara långa."
+   },
+   "routine": "Läs en text med bara korta meningar: Det regnade. Matchen ställdes in. Alla var ledsna. Hur låter den? Hackig som en gammal traktor. Skriv nu eftersom, men och därför på tre stora kort. Håll upp ett kort i taget och låt klassen binda ihop de två första meningarna. Med men blir det konstigt. Varför? Lyssna extra på därför: ”Därför matchen ställdes in”, vad är fel där? Verbet måste komma direkt efter. På bladet arbetar eleverna vidare. Avsluta med deras egna utkast: hitta två korta meningar som vill hänga ihop och laga just det stället."
+  },
+  "3:paragraphs": {
+   "title": "Dela in texten i stycken",
+   "objective": "Eleverna hör var en text börjar handla om något nytt och börjar ett nytt stycke där. De skriver en text med två stycken och en tom rad emellan.",
+   "note": {
+    "mistake": "Nytt stycke görs efter ett visst antal rader, eller efter varje mening. Några byter bara rad utan att lämna luft, och då ser ingen annan att det är ett stycke.",
+    "words": "Fråga: ”När började texten handla om något annat?” ”Vilken rubrik får stycket?” Säg: ”En sak, ett stycke. Sedan en tom rad.”",
+    "watch": "Lättare blad: A, B eller C, och rubriker. Grundblad: tre stycken i en berättelse med numrerade meningar. Svårare blad: en mening har hamnat fel, och sedan en egen text. I berättelser byter man stycke också när tiden eller platsen byts. Skriver eleven på dator är det två tryck på returtangenten."
+   },
+   "routine": "Visa samma text på två sätt: i ett enda grått block och med tomma rader. Vilken vill ni läsa? Så mycket gör en tom rad. Läs texten om älgen långsamt. Eleverna sitter ner så länge den handlar om samma sak och reser sig när den byter ämne. Reste sig alla på samma ställe? Där börjar stycket. Pröva med en rubrik: ”Så ser älgen ut.” Passar den till meningen om kvistarna? Nej, då hör den till nästa stycke. Avsluta med att varje elev tar fram en egen text och sätter en pil där ett nytt stycke borde börja."
+  },
+  "3:story-endings": {
+   "title": "Ett slut som knyter ihop berättelsen",
+   "objective": "Eleverna hör skillnad på ett slut som löser problemet och ett som bara tar slut. De planerar och skriver ett slut som hänger ihop med början.",
+   "note": {
+    "mistake": "Det blir en dröm, eller ”och så var det slut”, för orken tog slut före berättelsen. Ett nytt problem dyker upp i sista meningen och löses aldrig.",
+    "words": "Fråga: ”Hur gick det med problemet?” ”Vad från början kan få komma tillbaka på slutet?” Säg: ”Vet du slutet innan du börjar blir det lättare att skriva.”",
+    "watch": "Lättare blad: vilket slut berättar hur det gick. Grundblad: fyra slut, vad gör vart och ett. Svårare blad: planera och skriv ett eget. Den som har svårt att komma igång säger slutet högt och får det nedskrivet som en första mening. Låt eleverna byta ut slutet i en berättelse de redan har skrivit."
+   },
+   "routine": "Berätta om nyckeln som försvann och sluta med: ”Då vaknade Hugo, allt var en dröm.” Hur kändes det? Lurad, säger klassen. Prova några andra slut på samma berättelse: en cirkus kommer, alla går hem och lägger sig. Varför är inget av dem bra? För att ingen vet var nyckeln är. Läs berättelsen igen och leta efter ett ställe som inte är kontrollerat än. Trädet, dammen … och bänken! Författaren har redan lagt ut spåret. På bladet planerar eleverna innan de skriver: problemet är, det löser sig när. Avsluta med att läsa två slut högt efter samma berättelse."
+  },
+  "3:listen-for-main-idea": {
+   "title": "Lyssna och hör det viktigaste",
+   "objective": "Eleverna lyssnar på en kort faktatext två gånger, väljer ut det viktigaste och antecknar enstaka ord. De återger vad texten vill säga med egna ord.",
+   "note": {
+    "mistake": "Eleverna försöker skriva ner allt, hinner med första meningen och missar resten. Det som de redan visste blir viktigast, även om texten inte sa det.",
+    "words": "Säg: ”Första gången lyssnar du bara.” ”Ett ord räcker.” Fråga: ”Behöver man veta det för att förstå texten, eller var det bara roligt?”",
+    "watch": "Lättare blad: vilka ord är viktiga, och vad vill texten säga. Grundblad: två svar, tre nyckelord. Svårare blad: egna stödord och en sammanfattning. Sätt den som har svårt att höra nära och med ansiktet mot dig. Läs en tredje gång om många behöver, det är lyssnandet som tränas, inte minnet."
+   },
+   "routine": "Läs upp ett kort meddelande bara en gång: ”I morgon åker vi buss klockan nio. Bussen är blå. Ta på er stövlar.” Vad måste man minnas? Vad kan man släppa? Så lyssnar man klokt. Förklara ordningen: första gången ligger pennan på bänken, andra gången får den användas. Texten som du läser finns på lärarsidan, eleverna ser den inte. Läs lugnt och titta upp ibland. Låt dem jämföra sina ord två och två mellan gångerna. Avsluta med att en elev som har antecknat bara tre ord berättar hela texten med dem."
+  },
+  "3:group-discussion": {
+   "title": "Samtala i grupp: fråga, kommentera och tycka",
+   "objective": "Eleverna förbereder vad de vill säga, ställer frågor och kommenterar det andra säger i ett gruppsamtal. De säger emot på ett sätt som håller samtalet i gång.",
+   "note": {
+    "mistake": "Samtalet blir fyra små föredrag efter varandra. Att inte hålla med uppfattas som att vara osams, så de flesta säger bara ”jag tycker likadant”.",
+    "words": "Säg: ”Jag håller inte med, för …” ”Hur menar du?” ”Jag vill lägga till en sak.” Fråga: ”Vad sa Tuva nyss? Vad tycker du om det?”",
+    "watch": "Lättare blad: är det en fråga eller en kommentar. Grundblad: tre sorters fraser, och förbered din åsikt. Svårare blad: välj ämne, skriv skäl och titta tillbaka på vad du gjorde. Gå runt och lyssna, anteckna en bra fras per grupp och läs upp den efteråt. Den som behöver tid får läsa innantill från sitt blad."
+   },
+   "routine": "Spela ett dåligt samtal med en vuxen eller en modig elev: båda pratar samtidigt, ingen svarar på det den andra sa, någon tittar ut genom fönstret. Vad gick fel? Klassen ger er tre råd, och ni spelar det igen. Dela sedan in i grupper om fyra med frågan om vad som gör en rast riktigt bra. Varje elev har två lappar: en för en fråga och en för en kommentar. Lappen läggs på bordet när den är använd. Alla ska ha använt båda innan tiden är slut. Avsluta med att gruppen berättar en sak de är överens om och en de inte är det om."
+  },
+  "3:perform-a-play": {
+   "title": "Vi läser och spelar en kort pjäs",
+   "objective": "Eleverna läser en pjäs i roller, följer anvisningarna inom parentes och spelar upp den i grupp. De provar hur röst och kropp visar vad rollen känner.",
+   "note": {
+    "mistake": "Alla tittar ner i papperet och pratar in i det. Den som inte har nästa replik slutar spela och vinkar till kompisar i publiken.",
+    "words": "Fråga: ”Vad vill trollet, egentligen?” ”Hur står en som är rädd?” Säg: ”Titta upp på den du pratar med.” ”Räkna till två innan du svarar, det gör inget.”",
+    "watch": "Lättare blad: läs och kryssa. Grundblad: svara på frågor och välj roll. Svårare blad: skriv hur pjäsen fortsätter. Går det inte jämnt upp får två dela på berättaren. Den som inte vill stå på scen gör ljud, är sufflör eller läser rösten uppifrån. Spela gärna för en yngre klass, då övar alla en gång till av sig själva."
+   },
+   "routine": "Säg repliken ”Stopp! Ingen går över min bro!” först viskande, sedan rytande, sedan sorgset. Vilken passar trollet i början? Och på slutet? Visa parentesen i texten: den säger hur, den läses inte högt. Grupperna om sex läser pjäsen två gånger och byter roller mellan gångerna. Innan de spelar bestämmer de var bron är på golvet, det räcker med två tejpremsor. En sak per roll, till exempel ett par raggsockor. Publiken får en uppgift: när ändrade sig trollet? Avsluta med applåder och en fråga till varje grupp om något den valde själv."
+  },
+  "3:kind-words-online": {
+   "title": "Meddelanden på nätet: hur uppfattas det du skriver?",
+   "objective": "Eleverna ser hur ett kort meddelande kan läsas på två sätt och skriver om det så att det blir tydligt och vänligt. De vet vad de gör om någon blir illa behandlad.",
+   "note": {
+    "mistake": "”Det var ju bara på skoj” får räcka som förklaring. Eleverna tror att en glad gubbe på slutet gör vad som helst snällt.",
+    "words": "Fråga: ”Hur kan den som läser ha uppfattat det?” ”Vad kunde du skriva till?” Säg: ”Är du osäker, fråga hur det var menat innan du blir arg.”",
+    "watch": "Lättare blad: vilken version är tydlig och vänlig. Grundblad: hur kan det missförstås, och skriv om. Svårare blad: båda tolkningarna, och vad man kan göra när någon har fått ett elakt meddelande. Den som har fått ett elakt meddelande berättar för en vuxen och sparar det. Hos Bris kan barn ringa eller chatta: 116 111. Hör du att något har hänt, ta tag i det samma dag."
+   },
+   "routine": "Skriv ”Ok.” på tavlan. Läs det glatt. Läs det surt. Vilket menade jag? Det syns inte. Eleverna lyfter en grön eller röd penna: så här läste jag det. Klassen blir nästan alltid oense, och det är hela poängen. Ta meddelandena från bladet ett i taget. Vad ville den som skrev? Vad trodde den som läste? Skriv om det så att alla lyfter grönt. Hitta aldrig på exempel om någon i klassen. Avsluta med tre frågor att ställa innan ett meddelande skickas, och skriv upp dem där ni laddar plattorna: Är det tydligt? Skulle jag säga det öga mot öga? Har jag frågat om bilden?"
+  },
+  "3:photo-assignment": {
+   "title": "Fotouppdrag: nära, långt bort och uppifrån",
+   "objective": "Eleverna fotograferar med ett syfte: de väljer avstånd och vinkel, sparar bilderna och väljer ut den bästa. De planerar tre foton som berättar något tillsammans.",
+   "note": {
+    "mistake": "Tjugo bilder på samma sak, och alla sparas. Det viktiga hamnar mitt i en stor bild, så litet att ingen ser det, för att fotografen inte gick närmare.",
+    "words": "Fråga: ”Vad ska man titta på i bilden?” ”Vad händer om du sätter dig på huk?” Säg: ”Gå närmare i stället för att zooma.” ”Välj en. Varför just den?”",
+    "watch": "Lättare blad: hur är fotot taget, och en jakt. Grundblad: från kameran till mappen, och vad man gör när fotot blev fel. Svårare blad: tre foton som berättar. Använd skolans surfplattor, inte egna telefoner. Fota saker, växter och skuggor. Ska en människa vara med frågar man först, och ett nej räcker. Bilderna stannar i klassens mapp."
+   },
+   "routine": "Forma en ram med tumme och pekfinger på båda händerna. Titta på din egen sko på nära håll, på långt håll och uppifrån. Blev det tre olika skor? Så arbetar en fotograf innan hen trycker av. Visa hur ni håller surfplattan med två händer och var bilderna sparas. Gå ut på fotojakt i par med bladet: en fotar, en kryssar, sedan byter ni. Inomhus igen är det dags att välja. Av åtta bilder behålls två, och det ska gå att säga varför. Avsluta med en utställning på tavlan där alla gissar: Var stod fotografen? Nära, långt bort eller rakt ovanför?"
+  },
+  "3:pictures-then-and-now": {
+   "title": "Bilder berättar: då och nu",
+   "objective": "Eleverna jämför bilder från olika tider och skiljer på det de ser, det de tror och det de undrar. De skiljer en konstbild från en dokumentär bild.",
+   "note": {
+    "mistake": "”De är ledsna, för de ler inte.” Eleven ser stela ansikten och drar en slutsats direkt. Det som är svartvitt tas för sant, och det som är målat tas för påhittat.",
+    "words": "Fråga: ”Kan du peka på det?” ”Då ser du det. Kan du inte peka, då tror du det.” ”Vem har gjort bilden, och varför?”",
+    "watch": "Lättare blad: den gamla, den nya eller båda. Grundblad: ser vi det eller tror vi det. Svårare blad: konstbild eller dokumentär bild. Bilderna på bladet är tecknade efter hur gamla bilder kan se ut, så visa gärna ett äkta foto från ert museum eller arkiv. Ingen behöver ta med familjebilder. Också ett foto är valt av någon, säg det."
+   },
+   "routine": "Visa en enda bild på tavlan och täck allt utom ett hörn. Vad ser ni? Dra undan täcket bit för bit. Varje gång säger någon ”jag ser”, inte ”det är”. När hela bilden syns byter ni till ”jag tror”, och då måste ordet för vara med. Gör sedan samma sak med bladets två bilder, den gamla och den nya. Vad kan ingen av bilderna svara på? Skriv de frågorna på lappar och spara dem till SO-lektionen. Avsluta med att varje elev föreslår en bild från i dag som någon om hundra år skulle bli glad att hitta."
+  },
+  "3:pictures-and-norms": {
+   "title": "Bilder och normer: vem är med på bilden?",
+   "objective": "Eleverna undersöker vilka som syns i reklam, vad de gör och vilka som saknas. De förklarar vad en norm är och gör om en bild så att den passar fler.",
+   "note": {
+    "mistake": "Eleverna tror att det är fel att gilla det som reklamen visar. Andra säger att det är så det är, flickor sitter still, fast de själva just har sprungit hela rasten.",
+    "words": "Fråga: ”Vilka är med? Vilka saknas?” ”Vad kan den som tittar tro?” Säg: ”Bilden är vald av någon. Den hade kunnat se ut på ett annat sätt.”",
+    "watch": "Lättare blad: vem vänder sig reklamen till. Grundblad: läs om klassen, räkna i tabellen och skriv vad du ser. Svårare blad: undersök och gör om. Håll samtalet kring bilderna, aldrig kring hur någon i klassen ser ut, klär sig eller leker. Alla får tycka om vad de vill, också det som reklamen visar."
+   },
+   "routine": "Ta fram en leksakskatalog eller två reklamblad och låt grupperna räkna, inte tycka. Hur många barn? Vilka är i rörelse? Vilka sitter still? Skriv siffrorna i en tabell på tavlan. Först när siffrorna står där frågar du: vad lägger ni märke till? Berätta om klassen i Växjö som granskade en katalog och skrev till Reklamombudsmannen. Förklara norm: en oskriven regel om hur man ska vara eller vad man ska göra. Till sist gör eleverna om bladets reklam så att alla barn känner sig välkomna. Häng upp dem bredvid originalet. Vilken leksak skulle ni själva vilja prova nu?"
+  },
+  "3:may-i-use-the-picture": {
+   "title": "Får jag använda bilden?",
+   "objective": "Eleverna vet att den som har gjort en bild bestämmer över den och att den som syns på en bild ska tillfrågas. De skriver vem som har gjort bilden när de använder den.",
+   "note": {
+    "mistake": "Ligger den på nätet är den fri att ta. Barn har inga rättigheter till sina teckningar, tror många, för det har bara konstnärer på riktigt.",
+    "words": "Fråga: ”Vem har gjort bilden? Vem är med på den?” ”Har du frågat båda?” Säg: ”Ett ja i går kan bli ett nej i dag. Då tar vi bort bilden.”",
+    "watch": "Lättare blad: går det bra, eller fråga först. Grundblad: läs, skriv rätt ord och para ihop med den du ska fråga. Svårare blad: skriv källor och fråga om lov i ett litet brev. Bilder på barn läggs bara ut om barnet vill och vårdnadshavarna har sagt ja, och det är skolan som frågar dem. Berättar en elev att en bild har spridits: lyssna, och kontakta hemmet och rektorn samma dag. Säg att barn också kan ringa eller chatta med Bris: 116 111. Är det en bild på någons kropp ska ingen spara eller visa den: då är det polisen som hjälper till."
+   },
+   "routine": "Ta fram en elevteckning som du har frågat om i förväg. Säg: ”Den här vill jag trycka på tröjor och sälja.” Får jag det? Vem bestämmer? Låt eleven svara ja eller nej, och låt klassen se att svaret gäller. Byt till ett foto: där finns två att fråga, den som fotade och den som är med. Sortera fem situationer på golvet mellan två skyltar: Det går bra, och Fråga först. Öva sedan själva frågan i par: ”Får jag använda din bild till …?” Avsluta med att varje elev skriver under en egen bild: titel, namn och år. Så anger man källan."
+  },
+  "3:two-attribute-sort": {
+   "title": "Sortera i två cirklar",
+   "objective": "Eleverna sorterar efter två egenskaper samtidigt och placerar rätt i mitten, i en av cirklarna eller utanför. De förklarar varför något hör hemma på en plats.",
+   "note": {
+    "mistake": "En stor kalv skrivs i båda cirklarna i stället för i mitten. Det som inte passar någonstans lämnas bort helt, för eleven tror att allt ska in i en ring.",
+    "words": "Fråga: ”Är det en kalv? Är den stor?” ”Två ja, var hamnar den då?” Säg: ”Två nej har också en plats. Utanför.”",
+    "watch": "Fler bilder att sortera på de svårare bladen. Ställ samma två frågor i samma ordning varje gång, då blir det en metod. Den som är klar hittar på egna rubriker till samma bilder. Tabeller och diagram i matematik bygger på samma tanke. Fråga aldrig efter familj, pengar eller sådant som kan kännas jobbigt för någon."
+   },
+   "routine": "Lägg två hopprep som ringar på golvet så att de går in i varandra. Den ena är för er som har strumpor med färg, den andra för er som har något blått på er. Hur ställer sig den som har båda? Den som inte har något av det ställer sig utanför, och den platsen är lika viktig. Byt till föremål ur pennskrinet: blå saker och saker att skriva med. Låt eleverna lägga och de andra protestera om det blir fel. På bladet skrivs bara numret på rätt plats. Avsluta med att du lägger tre saker i ringarna utan att säga reglerna. Vad ska det stå på skyltarna vid ringarna?"
+  },
+  "3:logic-grids": {
+   "title": "Logikpussel med sex ledtrådar",
+   "objective": "Eleverna för in ledtrådar i ett större rutnät, drar slutsatser och vet när ett svar är säkert. De går tillbaka till en ledtråd när de har fått veta mer.",
+   "note": {
+    "mistake": "Ledtråden stryks när den är läst och läses aldrig igen. När det bara är en tom ruta kvar i raden ser eleven den inte, för blicken går bara till ledtrådarna.",
+    "words": "Fråga: ”Finns det en rad där bara en ruta är kvar?” ”Vad vet du nu som du inte visste då?” Säg: ”Läs ledtrådarna ett varv till.”",
+    "watch": "Bladet med fyra barn har sex ledtrådar i varje pussel. Det andra har två saker per barn och tre rutnät som hänger ihop: ta det som en utmaning när det första går lätt. Arbeta gärna i par där en läser och en för in, och byt vid nästa pussel. Titta inte i facit i förväg, kontrollera svaret mot ledtrådarna."
+   },
+   "routine": "Gör ett pussel med fyra elever på riktigt: vem har den röda, den blå, den gröna och den gula pennan bakom ryggen? Klassen får sex ledtrådar som alla säger inte. Efter den fjärde är det många kryss i rutnätet men inget säkert svar ännu. Vad gör man när det tar stopp? Läs ledtrådarna en gång till! Den som inte sa något förut säger något nu. Skriv det rådet på tavlan. På bladet bockar eleverna av varje ledtråd när den är förd in, men stryker den inte. Avsluta med att två elever som har löst samma pussel jämför: i vilken ordning hittade ni svaren?"
+  },
+  "3:latin-square-sudoku": {
+   "title": "Bildsudoku med sex bilder",
+   "objective": "Eleverna löser ett sudoku med sex bilder genom att kombinera rad, kolumn och ruta. De säger vad som är uteslutet innan de fyller i.",
+   "note": {
+    "mistake": "Två möjligheter finns, och eleven väljer den ena. Fem rutor senare går det inte ihop, och ingen vet var felet är. Rutan med tjock kant glöms bort.",
+    "words": "Fråga: ”Vad är redan taget?” ”Är det säkert eller en gissning?” Säg: ”Gå till en annan ruta om det finns två möjligheter. Kom tillbaka sen.”",
+    "watch": "Fler tomma rutor på de svårare bladen. Bestäm ett enkelt tecken för varje bild så att ingen sitter och ritar. Den som vill arbeta med händerna klipper små lappar. Sex bilder är mycket att hålla i huvudet: skriv dem överst och stryk med fingret. Den som lyckas får göra ett eget sudoku genom att ta bort rutor ur ett färdigt."
+   },
+   "routine": "Visa en tom ruta på tavlan och fråga inte vad som ska stå där, utan vad som inte kan stå där. Raden säger tre saker, kolumnen två till. Vad finns kvar? Peka ut den ruta där bara en möjlighet återstår och fyll i den tillsammans. Låt sedan paren leta efter nästa. Regeln för i dag: ingen får skriva utan att ha sagt därför. Den som är osäker skriver en liten prick i hörnet i stället. Avsluta efter en stund även om någon inte är klar och låt ett par visa det svåraste steget. Resten av pusslet får ligga kvar till en ledig stund."
+  },
+  "3:choose-a-strategy": {
+   "title": "Välj strategi: rita, pröva, gör en tabell eller börja bakifrån",
+   "objective": "Eleverna läser ett problem, väljer en strategi och löser det. De jämför olika lösningar och avgör om ett svar är rimligt.",
+   "note": {
+    "mistake": "Eleven räknar med alla tal i texten på en gång utan att veta vad som söks. Blommor och mellanrum blandas ihop, så rabatten på 6 meter får bara sex blommor.",
+    "words": "Fråga: ”Vad ska du ta reda på?” ”Var i bilden ser du talet i tabellen?” Säg: ”Kan svaret stämma? Tänk dig in i det på riktigt.”",
+    "watch": "Lättare blad: välj mellan två strategier. Grundblad: fyra att välja på, och ett orimligt svar att förklara. Svårare blad: problem i två steg och ett som löses på två sätt. Ett klokt val som inte leder fram är värt att visa. Den som ser svaret direkt visar hur man kan övertyga en som inte gör det."
+   },
+   "routine": "Läs problemet om handslagen och sätt i gång det på riktigt med fem elever. Hur håller vi reda på dem? En ritar streck, en gör en tabell, en räknar högt. Alla kommer fram till samma tal på olika vägar. Vilken var enklast att lita på? Sätt upp fyra skyltar i rummet: rita, pröva, gör en tabell, börja bakifrån. Läs nästa problem, och eleverna ställer sig vid den strategi de tror på. Några byter plats efter en minut, och det är tillåtet. På bladet är valet ett kryss, men lösningen visas. Avsluta med Tims tre bussar: vad glömde han?"
+  },
+  "3:invent-word-problems": {
+   "title": "Skriv egna problem till en uträkning",
+   "objective": "Eleverna avgör vilken händelse som passar till en uträkning och skriver egna problem. De kontrollerar att en kamrat kommer fram till samma uträkning.",
+   "note": {
+    "mistake": "Händelsen passar till ett annat räknesätt: talen 6 och 8 finns med, men man ska lägga ihop dem. Frågan saknas, eller så står svaret redan i texten.",
+    "words": "Fråga: ”Vad händer i berättelsen: läggs det till, tas det bort, delas det lika?” ”Hur vet läsaren vad den ska räkna ut?” Säg: ”Läs den högt och räkna själv.”",
+    "watch": "Lättare blad: välj rätt händelse. Grundblad: skriv frågan. Svårare blad: hela problemet. Svaret ska vara rimligt: en buss med 465 passagerare är det inte, men ett tåg går bra. Samla problemen i en låda, de räcker till många starter på mattelektionen. Den som har svårt att skriva berättar och får det antecknat."
+   },
+   "routine": "Skriv 6 · 8 på tavlan. Säg: ”Jag har 6 äpplen och får 8 till.” Stämmer det? Klassen protesterar. Rätta till det tillsammans: sex påsar med åtta äpplen i varje. Vad gör ordet varje? Skriv 42 / 7 och låt paren hitta på en händelse på en minut, muntligt. Lyssna på tre. Var finns frågan? Utan fråga är det bara en berättelse. På bladet arbetar eleverna vidare. Avsluta med bytet: ge ditt problem till någon annan och titta tyst på när hen löser det. Blev det en annan uträkning än du tänkte? Då finns det ett ord att ändra."
+  },
+  "3:always-sometimes-never": {
+   "title": "Alltid, ibland eller aldrig?",
+   "objective": "Eleverna prövar ett påstående med egna exempel och avgör om det stämmer alltid, ibland eller aldrig. De förklarar varför så att någon annan blir övertygad.",
+   "note": {
+    "mistake": "Ett exempel som stämmer får räcka: två plus fyra är sex, alltså alltid. Ibland väljs när eleven är osäker, som ett sätt att gardera sig.",
+    "words": "Fråga: ”Kan du hitta ett där det inte stämmer?” ”Varför blir det så, vilka tal du än väljer?” Säg: ”Visa mig ett ja och ett nej. Då är det ibland.”",
+    "watch": "Lättare blad: ringa in och pröva. Grundblad: fem påståenden med förklaring. Svårare blad: tre påståenden och två egna. Månaden med 30 dagar är bra att börja med för den som är osäker på tal. Påståendet om fyrhörningen avslöjar om eleven vet att en kvadrat också är en fyrhörning. Rita och pröva i stället för att säga svaret."
+   },
+   "routine": "Säg: ”Barn i trean är åtta år.” Alltid, ibland eller aldrig? Eleverna hittar direkt någon som är nio. Ett enda exempel räcker för att alltid ska falla. Ta nästa: ”Ett jämnt tal plus ett jämnt tal blir ett jämnt tal.” Nu hittar ingen ett motexempel. Betyder det att det alltid stämmer, eller att vi inte har letat nog? Lägg fram klossar i par: två högar utan någon ensam kloss läggs ihop, och fortfarande blir ingen ensam. Där är förklaringen. På bladet skrivs minst två exempel till varje påstående. Avsluta med elevernas egna påståenden, ett per par."
+  },
+  "3:four-representations": {
+   "title": "Visa på fyra sätt: material, bild, ord och symboler",
+   "objective": "Eleverna visar samma uträkning med material, bild, ord och symboler och pekar ut samma tal i alla fyra. De förklarar hur de har tänkt steg för steg.",
+   "note": {
+    "mistake": "Bilden blir en teckning av siffrorna. I 3 · 4 ritas tre prickar och fyra prickar, och då är det en addition. Meningen handlar om något helt annat än bilden.",
+    "words": "Fråga: ”Var ser du trean i bilden?” ”Vad betyder strecket i 15 / 3?” Säg: ”Tre gånger fyra: tre påsar, fyra i varje.” ”Först tänkte jag, sedan, därför.”",
+    "watch": "Lättare blad: tre uträkningar, bilder och ord. Grundblad: bild och mening till varje. Svårare blad: bygg, rita och berätta själv. Ha klossar eller knappar framme åt alla, inte bara åt dem som brukar behöva det. Den som räknar snabbt i huvudet har ofta svårast att rita det. Där finns dagens utmaning för just den eleven."
+   },
+   "routine": "Dela in i grupper om fyra och ge varje grupp samma hemliga uträkning, till exempel 15 / 3. En bygger med klossar, en ritar, en skriver en mening, en skriver med symboler. Lägg allt på bordet. Hör det ihop? Peka på femton i alla fyra. Peka på tre. Var är svaret i bilden? Rotera sedan ett steg med en ny uträkning, så att alla provar allt. På bladet paras uträkningar ihop med bilder och meningar. Avsluta med att en grupp visar tre av sina sätt och gömmer det fjärde. Klassen får gissa hur det såg ut."
   }
  }
 }

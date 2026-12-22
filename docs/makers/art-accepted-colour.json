@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings the owner accepted (round 10; tools/colour-art.js source): the redrawn and new library pictures, by library key \"<theme>/<noun>\". Lock them with tools/art-guard.js --set=colour --lock.",
  "set": "colour",
- "count": 770,
+ "count": 772,
  "files": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -1032,6 +1032,20 @@
    "vocabKey": null,
    "page": true,
    "row": "French pages: French flag, true cone, cube with equal edges, thin crepe, two-humped camel (lib/colour-art.js LOC_PICTURES)",
+   "accepted": "2026-12-22"
+  },
+  "fr-images/myrtille": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "French symmetry pages: half watermelon and blueberry whose two halves mirror (lib/colour-art.js LOC_PICTURES)",
+   "accepted": "2026-12-22"
+  },
+  "fr-images/pasteque": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "French symmetry pages: half watermelon and blueberry whose two halves mirror (lib/colour-art.js LOC_PICTURES)",
    "accepted": "2026-12-22"
   },
   "fruits/blueberry": {

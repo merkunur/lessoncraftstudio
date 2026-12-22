@@ -1969,15 +1969,6 @@
    ],
    "why": "The child puts the pictures of a singing game in order: the bear sleeps, the children tiptoe, the bear wakes up, the bear chases."
   },
-  "K:pour-and-compare": {
-   "rows": [
-    {
-     "id": "C1.6.2.M3.5",
-     "rel": "extends"
-    }
-   ],
-   "why": "The child says whether the amount of water stays the same when it is poured into a taller or wider glass and measures with cups. A goal marked as prepared comes later or asks for more than this page. A goal marked as extended is already passed: the page goes further."
-  },
   "K:simple-calendar": {
    "rows": [
     {

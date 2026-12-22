@@ -219,13 +219,16 @@ const LOC_PICTURES = {
     'animals/camel': 'fr-images/chameau', 'zoo animals/camel': 'fr-images/chameau',
     'animals bw/camel': 'safari friends bw/camel', 'animals bw 3/camel': 'safari friends bw/camel',
     'animals bw 5/camel': 'safari friends bw/camel', 'farm animals bw/camel': 'safari friends bw/camel',
+    // only where the picture is asked for its mirror line: the library slice has more seeds on one side, the blueberry one leaf
+    'fruits/watermelon': { to: 'fr-images/pasteque', types: ['G2-247', 'G2-248'] }, 'fruits/blueberry': { to: 'fr-images/myrtille', types: ['G2-247', 'G2-248'] },
   },
 };
 /** { theme, noun, page } of the picture the language of the page building now shows instead of theme/noun, or null */
 function localPicture(theme, noun) {
   const c = ctxNow();
   if (!c || !LOC_PICTURES[c.loc] || platform.kind !== 'node') return null;
-  const to = LOC_PICTURES[c.loc][(String(theme) + '/' + String(noun)).toLowerCase()];
+  const row = LOC_PICTURES[c.loc][(String(theme) + '/' + String(noun)).toLowerCase()];
+  const to = row && row.types ? (row.types.includes(c.type) ? row.to : null) : row;
   if (!to) return null;
   const j = to.indexOf('/'), e = entry(to.slice(0, j), to.slice(j + 1));
   return { theme: to.slice(0, j), noun: to.slice(j + 1), page: !!(e && e.page), file: e ? e.file : null };

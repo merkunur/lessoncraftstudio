@@ -372,10 +372,18 @@
     {
      "id": "M.CP.39",
      "rel": "prepares"
+    },
+    {
+     "id": "MM.M5.31",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M5.32",
+     "rel": "teaches"
     }
    ],
-   "why": "The cycle 2 mass objectives are now in the list: the sheets lead to « Comparer des objets selon leur masse » and to « Utiliser le lexique associé aux masses » (heavier, lighter) of CP. The maternelle row of the first reading stays.",
-   "review": "second-reading",
+   "why": "The cycle 2 mass objectives are now in the list: the sheets lead to « Comparer des objets selon leur masse » and to « Utiliser le lexique associé aux masses » (heavier, lighter) of CP. The maternelle row of the first reading stays. 2026-12-22 (fr-math-gaps): MM.M5.31 K-165: orders three objects from two weighings and says the result. MM.M5.32 K-165: recognises a balance that stays level: same mass.",
+   "review": "fr-math-gaps, 2026-12-22",
    "was": {
     "rows": [
      {
@@ -452,10 +460,14 @@
     {
      "id": "M.CP.18",
      "rel": "prepares"
+    },
+    {
+     "id": "MM.M5.8",
+     "rel": "teaches"
     }
    ],
-   "why": "« Composer et décomposer des nombres inférieurs ou égaux à dix » and finding « le tout ou une partie » are the grande section objectives; knowing these bonds by heart is the CP « tables d'addition ».",
-   "review": "author-math"
+   "why": "« Composer et décomposer des nombres inférieurs ou égaux à dix » and finding « le tout ou une partie » are the grande section objectives; knowing these bonds by heart is the CP « tables d'addition ». 2026-12-22 (fr-math-gaps): MM.M5.8 K-167: turns a bar of cubes round, says and writes 3 et 2, 2 et 3; the whole stays the same.",
+   "review": "fr-math-gaps, 2026-12-22"
   },
   "K:compose-shapes": {
    "rows": [
@@ -644,10 +656,18 @@
     {
      "id": "M.CP.11",
      "rel": "teaches"
+    },
+    {
+     "id": "M.CP.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.13",
+     "rel": "teaches"
     }
    ],
-   "why": "The three CP ordinal objectives: knowing the ordinals (« jusqu'à vingtième »; the skill line gives no range, judged by the year), understanding and using them, and finding a place in an oriented line (the race).",
-   "review": "author-math"
+   "why": "The three CP ordinal objectives: knowing the ordinals (« jusqu'à vingtième »; the skill line gives no range, judged by the year), understanding and using them, and finding a place in an oriented line (the race). 2026-12-22 (fr-math-gaps): M.CP.12 G1-905: goes from the rank to the number of elements before it, and back. M.CP.13 G1-905: finds the 10th and the 17th sign of a repeating row.",
+   "review": "fr-math-gaps, 2026-12-22"
   },
   "1:number-line-placement": {
    "rows": [
@@ -892,10 +912,14 @@
     {
      "id": "M.CP.35",
      "rel": "prepares"
+    },
+    {
+     "id": "M.CP.34",
+     "rel": "teaches"
     }
    ],
-   "why": "Ordering three objects is « Comparer des objets selon leur longueur ». Measuring with cubes is the step before « mesurer la longueur d'un segment en utilisant une règle graduée ».",
-   "review": "author-math"
+   "why": "Ordering three objects is « Comparer des objets selon leur longueur ». Measuring with cubes is the step before « mesurer la longueur d'un segment en utilisant une règle graduée ». 2026-12-22 (fr-math-gaps): M.CP.34 G1-910: compares segments with a strip and with the ruler, puts them in order.",
+   "review": "fr-math-gaps, 2026-12-22"
   },
   "1:time-read": {
    "rows": [
@@ -910,10 +934,14 @@
     {
      "id": "HG.CP.H2.7",
      "rel": "teaches"
+    },
+    {
+     "id": "M.CP.48",
+     "rel": "teaches"
     }
    ],
-   "why": "The two mathematics rows stay (whole hours in CP, half hours in CE1). Added: « Observer et utiliser des outils de mesure du temps : ... pendule, montre et réveil (analogiques et numériques) » is the only objective that names the digital display, and the sheets match the analog clock to the digital one.",
-   "review": "second-reading-hg",
+   "why": "The two mathematics rows stay (whole hours in CP, half hours in CE1). Added: « Observer et utiliser des outils de mesure du temps : ... pendule, montre et réveil (analogiques et numériques) » is the only objective that names the digital display, and the sheets match the analog clock to the digital one. 2026-12-22 (fr-math-gaps): M.CP.48 G1-913: matches whole hours with moments of the day, morning, afternoon, evening.",
+   "review": "fr-math-gaps, 2026-12-22",
    "was": {
     "rows": [
      {
@@ -990,10 +1018,14 @@
     {
      "id": "M.CP.4",
      "rel": "teaches"
+    },
+    {
+     "id": "M.CP.2",
+     "rel": "teaches"
     }
    ],
-   "why": "« Connaitre la valeur des chiffres en fonction de leur position (unités, dizaines) » and passing between representations (rods and cubes, numeral, expanded form).",
-   "review": "author-math"
+   "why": "« Connaitre la valeur des chiffres en fonction de leur position (unités, dizaines) » and passing between representations (rods and cubes, numeral, expanded form). 2026-12-22 (fr-math-gaps): M.CP.2 G1-904: prepares 44 counters with packs of ten and ones, draws the collection.",
+   "review": "fr-math-gaps, 2026-12-22"
   },
   "1:number-words": {
    "rows": [
@@ -1132,10 +1164,22 @@
     {
      "id": "M.CE1.55",
      "rel": "prepares"
+    },
+    {
+     "id": "M.CP.41",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.44",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.45",
+     "rel": "teaches"
     }
    ],
-   "why": "« Déterminer la valeur en euro d'un ensemble constitué de pièces et de billets » and « Comparer les valeurs de deux ensembles » hold if the purses are in whole euros. Purses with cent coins lead to the CE1 « valeur en euro et centime d'euro ».",
-   "review": "author-math"
+   "why": "« Déterminer la valeur en euro d'un ensemble constitué de pièces et de billets » and « Comparer les valeurs de deux ensembles » hold if the purses are in whole euros. Purses with cent coins lead to the CE1 « valeur en euro et centime d'euro ». 2026-12-22 (fr-math-gaps): M.CP.41 G1-921: changes coins for a note of the same value and says what it is worth. M.CP.44 G1-921: makes the same amount in two ways. M.CP.45 G1-921: decides whether the money is enough and pays the exact price in whole euros.",
+   "review": "fr-math-gaps, 2026-12-22"
   },
   "1:open-number-line": {
    "rows": [
@@ -1171,11 +1215,15 @@
     },
     {
      "id": "M.CP.28",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.25",
+     "rel": "teaches"
     }
    ],
-   "why": "56 − 4 is « Soustraire un nombre inférieur à 9 à un nombre », a CE1 mental-calculation objective that was missing; CP only names subtracting from a whole number of tens (M.CP.28). The three rows of the first reading stay.",
-   "review": "second-reading",
+   "why": "56 − 4 is « Soustraire un nombre inférieur à 9 à un nombre », a CE1 mental-calculation objective that was missing; CP only names subtracting from a whole number of tens (M.CP.28). The three rows of the first reading stay. 2026-12-22 (fr-math-gaps): M.CP.25 G1-906: adds 10, takes 1 away. M.CP.28 G1-907: takes a number below 10 from whole tens by breaking one ten.",
+   "review": "fr-math-gaps, 2026-12-22",
    "was": {
     "rows": [
      {
@@ -1312,10 +1360,14 @@
     {
      "id": "M.CE1.38",
      "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.40",
+     "rel": "teaches"
     }
    ],
-   "why": "« Résoudre des problèmes additifs en une étape de type parties-tout » and « … en deux étapes ».",
-   "review": "author-math"
+   "why": "« Résoudre des problèmes additifs en une étape de type parties-tout » and « … en deux étapes ». 2026-12-22 (fr-math-gaps): M.CE1.40 G2-159: one multiplication, then one addition or subtraction.",
+   "review": "fr-math-gaps, 2026-12-22"
   },
   "2:measure-with-ruler": {
    "rows": [
@@ -1362,10 +1414,18 @@
     {
      "id": "M.CE1.3",
      "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.2",
+     "rel": "teaches"
     }
    ],
-   "why": "Value of the digits by position, passing between blocks, chart and numeral (« diverses représentations »), and the relations between ones, tens and hundreds.",
-   "review": "author-math"
+   "why": "Value of the digits by position, passing between blocks, chart and numeral (« diverses représentations »), and the relations between ones, tens and hundreds. 2026-12-22 (fr-math-gaps): M.CE1.1 G2-151: counts large collections in hundreds, tens and ones. M.CE1.2 G2-151: prepares 474 stamps with sheets, booklets and single stamps.",
+   "review": "fr-math-gaps, 2026-12-22"
   },
   "2:expanded-form-digit-value": {
    "rows": [
@@ -1414,10 +1474,14 @@
     {
      "id": "M.CE1.8",
      "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.9",
+     "rel": "teaches"
     }
    ],
-   "why": "« Comparer … en utilisant les symboles (=, <, >) » and « Ordonner des nombres dans l'ordre croissant ou décroissant ».",
-   "review": "author-math"
+   "why": "« Comparer … en utilisant les symboles (=, <, >) » and « Ordonner des nombres dans l'ordre croissant ou décroissant ». 2026-12-22 (fr-math-gaps): M.CE1.9 G2-152: uses « inférieur à », « supérieur à », « égal à », « compris entre ».",
+   "review": "fr-math-gaps, 2026-12-22"
   },
   "2:hundred-more-less": {
    "rows": [
@@ -1532,10 +1596,18 @@
     {
      "id": "M.CE1.67",
      "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.65",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.68",
+     "rel": "teaches"
     }
    ],
-   "why": "« Décrire un cube, un pavé ou une pyramide en utilisant les termes face, sommet et arête » and the number of faces of a cube or pavé. The wording stops at these three solids: counting on cylinders and cones goes past it.",
-   "review": "author-math"
+   "why": "« Décrire un cube, un pavé ou une pyramide en utilisant les termes face, sommet et arête » and the number of faces of a cube or pavé. The wording stops at these three solids: counting on cylinders and cones goes past it. 2026-12-22 (fr-math-gaps): M.CE1.65 G2-164: names six solids. M.CE1.68 G2-164: builds a cube and a pyramid with straws and modelling clay.",
+   "review": "fr-math-gaps, 2026-12-22"
   },
   "2:add-with-blocks": {
    "rows": [
@@ -1588,10 +1660,26 @@
     {
      "id": "M.CE2.55",
      "rel": "prepares"
+    },
+    {
+     "id": "M.CE1.53",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.54",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.55",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.56",
+     "rel": "teaches"
     }
    ],
-   "why": "« Simuler des achats … Rendre la monnaie » names the content; 'how much more' is a comparison problem. Adding several prices comes before the CE2 « additions de montants en euro ».",
-   "review": "author-math"
+   "why": "« Simuler des achats … Rendre la monnaie » names the content; 'how much more' is a comparison problem. Adding several prices comes before the CE2 « additions de montants en euro ». 2026-12-22 (fr-math-gaps): M.CE1.53 G2-162: 100 c = 1 €. M.CE1.54 G2-162: compares two purses with coins and notes. M.CE1.55 G2-162: writes the value in euros and cents. M.CE1.56 G2-162 and G2-472: makes an exact amount.",
+   "review": "fr-math-gaps, 2026-12-22"
   },
   "2:bar-graphs": {
    "rows": [
@@ -1632,10 +1720,26 @@
     {
      "id": "M.CE1.49",
      "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.48",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.50",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.51",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.52",
+     "rel": "teaches"
     }
    ],
-   "why": "The point had no home because the mass objectives were missing. Reading a mass in grams on a balance or a scale is « Connaitre et utiliser les unités gramme et kilogramme et les symboles associés (g, kg) », CE1, the year of the sheets.",
-   "review": "second-reading",
+   "why": "The point had no home because the mass objectives were missing. Reading a mass in grams on a balance or a scale is « Connaitre et utiliser les unités gramme et kilogramme et les symboles associés (g, kg) », CE1, the year of the sheets. 2026-12-22 (fr-math-gaps): M.CE1.48 Routine of the lesson (weighs in the hands, then on the balance) and G2-161, exercise 2. M.CE1.50 G2-161: 1 kg = 1 000 g, completes to 1 kg. M.CE1.51 G2-161: puts masses in g and kg in order. M.CE1.52 G2-161: a paper clip, a litre of water; chooses the possible mass.",
+   "review": "fr-math-gaps, 2026-12-22",
    "was": {
     "rows": [],
     "none": "PART 2 holds no mass objective for cycle 2 (only the maternelle comparisons of masses).",
@@ -1672,10 +1776,18 @@
     {
      "id": "M.CE2.46",
      "rel": "prepares"
+    },
+    {
+     "id": "M.CE1.41",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.43",
+     "rel": "teaches"
     }
    ],
-   "why": "The g-or-kg items now have a home: they use « les unités gramme et kilogramme » (CE1) and lead to « Choisir l’unité la mieux adaptée pour exprimer une masse », which the text places at CE2 with the tonne. The length row stays; mL or L has no cycle 2 objective that names the millilitre.",
-   "review": "second-reading",
+   "why": "The g-or-kg items now have a home: they use « les unités gramme et kilogramme » (CE1) and lead to « Choisir l’unité la mieux adaptée pour exprimer une masse », which the text places at CE2 with the tonne. The length row stays; mL or L has no cycle 2 objective that names the millilitre. 2026-12-22 (fr-math-gaps): M.CE1.41 G2-160: chooses m, cm or km and writes lengths with the symbols. M.CE1.43 G2-160: 1 m = 100 cm, 1 km = 1 000 m, one or two units.",
+   "review": "fr-math-gaps, 2026-12-22",
    "was": {
     "rows": [
      {
@@ -1748,10 +1860,14 @@
     {
      "id": "M.CE2.18",
      "rel": "prepares"
+    },
+    {
+     "id": "MM.M5.22",
+     "rel": "teaches"
     }
    ],
-   "why": "Equal sharing and making equal groups are one-step « problèmes multiplicatifs » solved by acting on pictures; the division itself (« le sens de la division … le symbole ÷ ») is CE2.",
-   "review": "author-math"
+   "why": "Equal sharing and making equal groups are one-step « problèmes multiplicatifs » solved by acting on pictures; the division itself (« le sens de la division … le symbole ÷ ») is CE2. 2026-12-22 (fr-math-gaps): MM.M5.22 K-639: shares a pile of objects fairly into trays, writes what each one gets.",
+   "review": "fr-math-gaps, 2026-12-22"
   },
   "2:equal-shares-shapes": {
    "rows": [
@@ -1995,10 +2111,14 @@
     {
      "id": "M.CE1.27",
      "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.22",
+     "rel": "teaches"
     }
    ],
-   "why": "« Connaitre dans les deux sens les tables de multiplication » stands in CE1 and again in CE2; the wording does not say which tables belong to which year.",
-   "review": "author-math"
+   "why": "« Connaitre dans les deux sens les tables de multiplication » stands in CE1 and again in CE2; the wording does not say which tables belong to which year. 2026-12-22 (fr-math-gaps): M.CE2.22 G3-184: doubles, halves, ways to make 60 and 100.",
+   "review": "fr-math-gaps, 2026-12-22"
   },
   "3:scaled-graphs": {
    "rows": [
@@ -2126,10 +2246,18 @@
     {
      "id": "M.CE2.59",
      "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.62",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.63",
+     "rel": "teaches"
     }
    ],
-   "why": "« Comparer et mesurer des durées écoulées entre deux instants affichés sur une horloge (… dans une même journée) ».",
-   "review": "author-math"
+   "why": "« Comparer et mesurer des durées écoulées entre deux instants affichés sur une horloge (… dans une même journée) ». 2026-12-22 (fr-math-gaps): M.CE1.62 G2-633: h and min, 1 h = 60 min. M.CE1.63 G2-633: finds the time between two clocks of the same day.",
+   "review": "fr-math-gaps, 2026-12-22"
   },
   "3:time-12-24": {
    "rows": [
@@ -2174,11 +2302,15 @@
     },
     {
      "id": "M.CE2.44",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.43",
+     "rel": "teaches"
     }
    ],
-   "why": "« Savoir ce qu'est le périmètre d'une figure plane ». Adding given side lengths is half of « Déterminer le périmètre d'un polygone en utilisant une règle graduée »: the measuring with the ruler is not asked.",
-   "review": "author-math"
+   "why": "« Savoir ce qu'est le périmètre d'une figure plane ». Adding given side lengths is half of « Déterminer le périmètre d'un polygone en utilisant une règle graduée »: the measuring with the ruler is not asked. 2026-12-22 (fr-math-gaps): M.CE2.43 G3-179: compares two outlines with the compass, without a scale. M.CE2.44 G3-179: measures the sides, adds.",
+   "review": "fr-math-gaps, 2026-12-22"
   },
   "3:same-perimeter": {
    "rows": [
@@ -5049,9 +5181,18 @@
    "review": "year-design 2026-11-13"
   },
   "2:estimate-lengths": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-13 for a lesson of the US school year that the teacher leads without a page; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
-   "review": "year-design 2026-11-13"
+   "why": "The point was added on 2026-11-13 for a lesson of the US school year that the teacher leads without a page; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it. 2026-12-22 (fr-math-gaps): M.CE1.46 G2-636: uses a finger, a big step, a door as references. M.CE1.47 G2-636: writes an estimate first, then measures.",
+   "review": "fr-math-gaps, 2026-12-22",
+   "rows": [
+    {
+     "id": "M.CE1.46",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.47",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:explain-strategies": {
    "none": "not yet read against this curriculum",
@@ -7354,9 +7495,18 @@
    "review": "year-design 2026-11-25"
   },
   "3:mental-math-hundreds-tens": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-26 for the German year design of mathematics (Stage E-3); no unit of this language teaches it yet. Read it against the wording when one does.",
-   "review": "year-design 2026-11-26"
+   "why": "2026-12-22 (fr-math-gaps): M.CE2.24 G3-173: adds 8, 9, 18, 19, 28, 29, 38, 39. M.CE2.25 G3-173: subtracts 9, 19, 29, 39.",
+   "review": "fr-math-gaps, 2026-12-22",
+   "rows": [
+    {
+     "id": "M.CE2.24",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.25",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:add-sub-by-place-value": {
    "none": "not yet read against this curriculum",
@@ -7369,14 +7519,28 @@
    "review": "year-design 2026-11-26"
   },
   "3:multiply-multiples-of-10": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-26 for the German year design of mathematics (Stage E-3); no unit of this language teaches it yet. Read it against the wording when one does.",
-   "review": "year-design 2026-11-26"
+   "why": "2026-12-22 (fr-math-gaps): M.CE2.23 G3-635: times 10 and times 100. M.CE2.27 G3-635: 9 × 40 as 9 × 4 tens.",
+   "review": "fr-math-gaps, 2026-12-22",
+   "rows": [
+    {
+     "id": "M.CE2.23",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.27",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:multiply-in-steps": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-26 for the German year design of mathematics (Stage E-3); no unit of this language teaches it yet. Read it against the wording when one does.",
-   "review": "year-design 2026-11-26"
+   "why": "2026-12-22 (fr-math-gaps): M.CE2.28 G3-636: splits into tens and ones.",
+   "review": "fr-math-gaps, 2026-12-22",
+   "rows": [
+    {
+     "id": "M.CE2.28",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:divide-in-steps": {
    "none": "not yet read against this curriculum",
@@ -7389,9 +7553,18 @@
    "review": "year-design 2026-11-26"
   },
   "3:kilometres-and-metres": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-26 for the German year design of mathematics (Stage E-3); no unit of this language teaches it yet. Read it against the wording when one does.",
-   "review": "year-design 2026-11-26"
+   "why": "2026-12-22 (fr-math-gaps): M.CE2.35 G3-639: km and m. M.CE2.36 G3-639: 1 km = 1 000 m.",
+   "review": "fr-math-gaps, 2026-12-22",
+   "rows": [
+    {
+     "id": "M.CE2.35",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.36",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:comma-notation-money-length": {
    "none": "not yet read against this curriculum",
@@ -7409,9 +7582,14 @@
    "review": "year-design 2026-11-26"
   },
   "3:count-all-possibilities": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-26 for the German year design of mathematics (Stage E-3); no unit of this language teaches it yet. Read it against the wording when one does.",
-   "review": "year-design 2026-11-26"
+   "why": "2026-12-22 (fr-math-gaps): M.CE2.34 G3-646: table and tree, then the product.",
+   "review": "fr-math-gaps, 2026-12-22",
+   "rows": [
+    {
+     "id": "M.CE2.34",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:compare-capacity": {
    "none": "not yet read against this curriculum",
@@ -10416,8 +10594,14 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
   },
   "K:faces-of-solids": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "why": "2026-12-22 (fr-math-gaps): MM.M5.23 K-822: says which solids roll, have a point or flat faces, matches a face with its print, solves riddles.",
+   "rows": [
+    {
+     "id": "MM.M5.23",
+     "rel": "teaches"
+    }
+   ],
+   "review": "fr-math-gaps, 2026-12-22"
   },
   "K:make-a-picture-graph": {
    "none": "not yet read against this curriculum",
@@ -10632,16 +10816,46 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
   },
   "3:times-as-many": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "why": "2026-12-22 (fr-math-gaps): M.CE2.33 G3-910: « fois plus », « fois moins ».",
+   "rows": [
+    {
+     "id": "M.CE2.33",
+     "rel": "teaches"
+    }
+   ],
+   "review": "fr-math-gaps, 2026-12-22"
   },
   "3:faces-edges-vertices": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "why": "2026-12-22 (fr-math-gaps): M.CE2.61 G3-911: names six solids. M.CE2.62 G3-911: counts and describes with face, arête, sommet. M.CE2.63 G3-911: the faces of cube and cuboid. M.CE2.64 G3-911: base and triangular faces of a pyramid.",
+   "rows": [
+    {
+     "id": "M.CE2.61",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.62",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.63",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.64",
+     "rel": "teaches"
+    }
+   ],
+   "review": "fr-math-gaps, 2026-12-22"
   },
   "3:fractions-sums-of-unit-fractions": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "why": "2026-12-22 (fr-math-gaps): M.CE2.14 G3-912: adds and subtracts, also when one denominator is a multiple of the other.",
+   "rows": [
+    {
+     "id": "M.CE2.14",
+     "rel": "teaches"
+    }
+   ],
+   "review": "fr-math-gaps, 2026-12-22"
   },
   "3:safety-equipment": {
    "none": "not yet read against this curriculum",
@@ -11578,9 +11792,14 @@
    "review": "g5-de 2026-12-17"
   },
   "2:cube-buildings-plans": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "2026-12-22 (fr-math-gaps): M.CE1.79 G2-967: builds from a model and from a plan with numbers.",
+   "review": "fr-math-gaps, 2026-12-22",
+   "rows": [
+    {
+     "id": "M.CE1.79",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:math-vocabulary": {
    "none": "not yet read against this curriculum",
@@ -11598,19 +11817,42 @@
    "review": "g5-de 2026-12-17"
   },
   "2:times-table-strategies": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "2026-12-22 (fr-math-gaps): M.CE1.28 G2-155: doubles, halves and the multiples of 25.",
+   "review": "fr-math-gaps, 2026-12-22",
+   "rows": [
+    {
+     "id": "M.CE1.28",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:routes-on-a-plan": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "2026-12-22 (fr-math-gaps): M.CE1.76 G2-962: en face de, entre, à côté de, la deuxième porte à gauche. M.CE1.77 G2-962: says where rooms and places are in relation to others. M.CE1.78 G2-962: places a missing building on the plan and describes a way.",
+   "review": "fr-math-gaps, 2026-12-22",
+   "rows": [
+    {
+     "id": "M.CE1.76",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.77",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.78",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:clever-calculating": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "2026-12-22 (fr-math-gaps): M.CE2.26 G3-174: doubles twice or three times.",
+   "review": "fr-math-gaps, 2026-12-22",
+   "rows": [
+    {
+     "id": "M.CE2.26",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:choose-method-exact-or-estimate": {
    "none": "not yet read against this curriculum",
@@ -11618,14 +11860,36 @@
    "review": "g5-de 2026-12-17"
   },
   "3:written-multiplication": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "2026-12-22 (fr-math-gaps): M.CE2.19 G3-989: by one and by two figures.",
+   "review": "fr-math-gaps, 2026-12-22",
+   "rows": [
+    {
+     "id": "M.CE2.19",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:convert-and-order-quantities": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "2026-12-22 (fr-math-gaps): M.CE2.35 G3-176: m, dm, cm, mm. M.CE2.36 G3-176: 1 m = 10 dm = 100 cm = 1 000 mm. M.CE2.38 G3-176: compares and orders lengths. M.CE2.39 G3-176: draws segments of a given length to the millimetre.",
+   "review": "fr-math-gaps, 2026-12-22",
+   "rows": [
+    {
+     "id": "M.CE2.35",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.36",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.38",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.39",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:divisibility-rules": {
    "none": "not yet read against this curriculum",
@@ -11643,9 +11907,14 @@
    "review": "g5-de 2026-12-17"
   },
   "3:word-problems-with-sketch": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "2026-12-22 (fr-math-gaps): M.CE2.29 G3-175: parts and whole, comparison, numbers up to 10 000.",
+   "review": "fr-math-gaps, 2026-12-22",
+   "rows": [
+    {
+     "id": "M.CE2.29",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:timetables": {
    "none": "not yet read against this curriculum",
@@ -11658,9 +11927,18 @@
    "review": "g5-de 2026-12-17"
   },
   "3:cube-nets-and-tipping": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "2026-12-22 (fr-math-gaps): M.CE2.65 G3-994 and routine: builds a cube from six squares. M.CE2.66 G3-994: copies a net, cuts it out and folds the cube.",
+   "review": "fr-math-gaps, 2026-12-22",
+   "rows": [
+    {
+     "id": "M.CE2.65",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.66",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:frieze-patterns-tilings": {
    "none": "not yet read against this curriculum",
@@ -12590,9 +12868,18 @@
    "review": "de-c4 2026-12-17"
   },
   "K:patterns-around-us": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "2026-12-22 (fr-math-gaps): MM.M5.33 K-166: continues a growing necklace and says how many beads come next. MM.M5.35 K-166: invents a pattern with three colours and dictates its rule.",
+   "review": "fr-math-gaps, 2026-12-22",
+   "rows": [
+    {
+     "id": "MM.M5.33",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M5.35",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:dice-tally-which-more-often": {
    "none": "not yet read against this curriculum",
@@ -12620,9 +12907,22 @@
    "review": "de-c4 2026-12-17"
   },
   "1:change-money": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "2026-12-22 (fr-math-gaps): M.CP.41 G1-912: names coins and notes, reads prices, says which costs more. M.CP.44 G1-912: makes a price with the fewest notes and coins. M.CP.45 G1-912: buys, pays and gives change with toy money and on the page.",
+   "review": "fr-math-gaps, 2026-12-22",
+   "rows": [
+    {
+     "id": "M.CP.41",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.44",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.45",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:body-measures-and-centimetres": {
    "none": "not yet read against this curriculum",
@@ -12660,9 +12960,26 @@
    "review": "de-c4 2026-12-17"
   },
   "3:thousand-bundled": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "2026-12-22 (fr-math-gaps): M.CE2.1 G3-170: counts collections up to 10 000. M.CE2.2 G3-170: prepares a collection in thousands, hundreds, tens and ones. M.CE2.3 G3-171: 1 millier = 10 centaines = 100 dizaines. M.CE2.5 G3-171: goes from figures to words, sums and groups.",
+   "review": "fr-math-gaps, 2026-12-22",
+   "rows": [
+    {
+     "id": "M.CE2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.5",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:represent-numbers-to-1000": {
    "none": "not yet read against this curriculum",
@@ -12680,9 +12997,14 @@
    "review": "de-c4 2026-12-17"
   },
   "3:operation-words": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "2026-12-22 (fr-math-gaps): M.CE2.15 G3-297: terme, somme, différence.",
+   "review": "fr-math-gaps, 2026-12-22",
+   "rows": [
+    {
+     "id": "M.CE2.15",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:misleading-charts": {
    "none": "not yet read against this curriculum",
@@ -12690,9 +13012,18 @@
    "review": "de-c4 2026-12-17"
   },
   "3:weights-benchmarks-weighing": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "2026-12-22 (fr-math-gaps): M.CE2.49 G3-294: reference masses. M.CE2.50 G3-294: estimates by hand, then weighs.",
+   "review": "fr-math-gaps, 2026-12-22",
+   "rows": [
+    {
+     "id": "M.CE2.49",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.50",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:weight-word-problems": {
    "none": "not yet read against this curriculum",
@@ -15253,11 +15584,15 @@
     },
     {
      "id": "M.CP.65",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.64",
+     "rel": "teaches"
     }
    ],
-   "why": "The child reads a plan of the classroom seen from above, says who sits in front, behind, left and right, and draws a plan of its own class. A goal marked as prepared comes later or asks for more than this page.",
-   "review": "crosswalk-new-4, 2026-12-22"
+   "why": "The child reads a plan of the classroom seen from above, says who sits in front, behind, left and right, and draws a plan of its own class. A goal marked as prepared comes later or asks for more than this page. 2026-12-22 (fr-math-gaps): M.CP.64 Routine of the lesson: a child says a way through the classroom with the board, the door and the windows, another one walks it. M.CP.65 G1-919 and routine: draws a way on the plan of the class for a classmate who then walks it.",
+   "review": "fr-math-gaps, 2026-12-22"
   },
   "1:code-a-path": {
    "rows": [
@@ -15918,8 +16253,8 @@
    "review": "crosswalk-new-4, 2026-12-22"
   },
   "3:pictures-and-norms": {
-   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
-   "review": "crosswalk-new-4, 2026-12-22"
+   "none": "The sex and relationships education programme 2025 names stereotypes at CE1 (EV.CE1.3.1); this page is for the class after it and goes further, and no goal of CE2 asks for advertisements and films.",
+   "review": "crosswalk-new-4, 2026-12-22, lead"
   }
  }
 }

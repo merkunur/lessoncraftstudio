@@ -44,7 +44,7 @@ const SETS = {
   'eausolide L1|eausolide L2': [['liq', /flaque|pluie|verre d'eau|arrosoir|robinet|gouttes|rivière|mer\b/], ['sol', /patinoire|gelée|stalactite|glaçon|bonhomme|givre|igloo|flocon/]],
   'dissout L1|dissout L2|dissout L3': [['dis', /sucre|\bsel\b/], ['reste', /lentilles|riz|semoule|sable/], ['couleur', /encre|betterave|menthe|grenadine/]],
   'matiere L1|matiere L2': [['flotte', /planchette|bâton|bois|perle|liège|branche/], ['coule', /clé|clou|cuillère en métal|écrou|bille|vis\b/]],
-  'autrefois L2': [['av', /cheval de bois|radio en bois|plume|poêle|cadran|charrette|ardoise|huile|lavoir/], ['au', /camionnette|lave-linge|tablette|télécommandée|électrique|radiateur|enceinte|portable|aspirateur|bille/]],
+  'autrefois L2': [['av', /cheval de bois|radio en bois|plume|poêle|cadran|charrette|ardoise|huile|lavoir|puits|vapeur/], ['au', /camionnette|lave-linge|tablette|télécommandée|électrique|radiateur|enceinte|portable|aspirateur|bille/]],
   'terremer L1': [['terre', /maison|arbre|train|vache|voiture|tracteur|vélo/], ['mer', /bateau|baleine|poisson|dauphin|pieuvre|voilier|méduse|requin|crabe/]],
   'chaudfroid L1': [['froid', /ours blanc|manchot|phoque|iceberg|renne/], ['chaud', /dromadaire|cactus|palmier|lézard|orang/]],
   'chaudfroid L2': [['banquise', /ours blanc|phoque|iceberg/], ['desert', /dromadaire|cactus|scorpion/], ['foret', /orang|perroquet|toucan/]],
@@ -146,7 +146,7 @@ function faults(html, extra, lvl) {
     if (r.need === 1 && r.opts.length > 1) {
       const s = p.say[r.n], k = p.key[r.n], w = right(r); if (s === undefined && p.rows.length > 1) bad(at + 'nothing is read aloud'); if (k === undefined && p.rows.length > 1) bad(at + 'no line in the key');
       const nth = /^\d$/.test(w) && s && /\n1 : /.test(s) ? Number(w) : 0;
-      if (nth) { const L = s.split('\n')[1].split(/\s{2,}(?=\d : )/).map((x) => x.replace(/^\d : /, '')); if (L.length !== r.opts.length || new Set(L).size !== L.length) bad(at + 'the spoken answers ' + L.length); if (k !== 'numéro ' + nth + ', ' + L[nth - 1] && k !== 'numéro ' + nth + ', ' + String(L[nth - 1]).replace(/\.$/, '')) bad(at + 'the key says ' + k + ', the page ' + L[nth - 1]); r.ans = L[nth - 1]; r.wr = L.filter((_, i) => i !== nth - 1); }
+      if (nth) { const L = s.split('\n')[1].split(/ · (?=\d : )/).map((x) => x.replace(/^\d : /, '')); if (L.length !== r.opts.length || new Set(L).size !== L.length) bad(at + 'the spoken answers ' + L.length); if (k !== 'numéro ' + nth + ', ' + L[nth - 1] && k !== 'numéro ' + nth + ', ' + String(L[nth - 1]).replace(/\.$/, '')) bad(at + 'the key says ' + k + ', the page ' + L[nth - 1]); r.ans = L[nth - 1]; r.wr = L.filter((_, i) => i !== nth - 1); }
       else { r.ans = w; r.wr = wrong(r); }
       if (s && !nth && !SAIDOK.includes(p.mode) && !/pomme de terre/.test(s) && said(s, w) && !r.wr.some((x) => said(s, x))) bad(at + 'the line read aloud names the answer: ' + w + ' in ' + s);
       const T = setOf(p.mode + ' L' + p.lv); if (T) { const q = low(s), cls = T.filter(([, re]) => re.test(q)).map(([c]) => c); if (cls.length !== 1 || cls[0] !== w) bad(at + s + ' is ' + cls + ', the page says ' + w); }

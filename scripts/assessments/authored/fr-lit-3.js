@@ -57,7 +57,7 @@ const D3 = CSS + '[data-dec] .f3-u{text-decoration:underline;text-decoration-thi
 const carte = (haut, o, q) => {
   const ok = o.findIndex((x) => x[0] === '*'), list = o.map((x) => x.replace(/^\*/, ''));
   if (o.filter((x) => x[0] === '*').length !== 1 || new Set(list).size !== list.length) throw new Error('fr-lit-3: ' + o.join(' / '));
-  const long = o.some((x) => x.length > 12) || o.join('').length > 24, h = nb(haut).replace(/_/g, () => `<span class="fl-gap" style="width:${/ _ /.test(haut) ? 84 : 36}px"></span>`).replace(/&lt;(.+?)&gt;/g, '<span class="f3-u">$1</span>');
+  const long = o.some((x) => x.length > 12) || o.join('').length > 16, h = nb(haut).replace(/_/g, () => `<span class="fl-gap" style="width:${/ _ /.test(haut) ? 84 : 36}px"></span>`).replace(/&lt;(.+?)&gt;/g, '<span class="f3-u">$1</span>');
   const f = () => KIT.card(`<div style="display:flex;flex-direction:column;gap:7px"><div class="fl-box fl-t${o.every((x) => x.length < 5) ? ' f3-m' : ''}"><div>${h}</div></div>${q ? `<div class="fl-q"><span>${nb(q)}</span></div>` : ''}<div class="dec-opts${long ? ' col' : ''}">${list.map((w, i) => KIT.opt({ html: nb(w), choice: w, ok: i === ok, style: '' })).join('')}</div></div>`);
   f.ok = ok; return f;
 };

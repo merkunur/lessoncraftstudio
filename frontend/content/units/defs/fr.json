@@ -1369,8 +1369,8 @@
    "subject": "math",
    "title": "Dénombrer jusqu'à 10",
    "metaTitle": "Maths GS : Dénombrer jusqu'à 10 | Séquence",
-   "metaDescription": "Maths grande section : 9 leçons, 18 séances sur 4 semaines, pour dénombrer, constituer une collection, voir sans compter, écrire les chiffres de 0 à 4.",
-   "weeks": 4,
+   "metaDescription": "Maths grande section : {L} leçons sur {W} semaines pour dénombrer, constituer une collection, voir sans compter, écrire les chiffres de 0 à 4.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "K:one-to-one",
@@ -1444,8 +1444,8 @@
    "subject": "math",
    "title": "Les formes planes : reconnaître, nommer, trier",
    "metaTitle": "Maths GS : Les formes planes | Séquence",
-   "metaDescription": "Maths grande section : 5 leçons, 10 séances sur 3 semaines, pour reconnaître, nommer et trier carré, rectangle, triangle et disque.",
-   "weeks": 3,
+   "metaDescription": "Maths grande section : {L} leçons sur {W} semaines pour reconnaître, nommer et trier le carré, le rectangle, le triangle et le disque.",
+   "weeks": 7,
    "lessons": [
     {
      "point": "K:shape-naming",
@@ -1493,8 +1493,8 @@
    "subject": "math",
    "title": "Comparer des quantités",
    "metaTitle": "Maths GS : Comparer des quantités | Séquence",
-   "metaDescription": "Maths grande section : 8 leçons, 16 séances sur 4 semaines, pour comparer des collections, un de plus, un de moins, écrire les chiffres de 5 à 9.",
-   "weeks": 4,
+   "metaDescription": "Maths grande section : {L} leçons sur {W} semaines pour comparer des collections, trouver un de plus et un de moins, écrire les chiffres de 5 à 9.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "K:compare-groups",
@@ -1562,8 +1562,8 @@
    "subject": "math",
    "title": "Comparer des longueurs et des masses",
    "metaTitle": "Maths GS : Longueurs et masses | Séquence",
-   "metaDescription": "Maths grande section : 6 leçons, 12 séances sur 3 semaines, pour comparer et ranger des objets selon leur longueur, comparer des masses.",
-   "weeks": 3,
+   "metaDescription": "Maths grande section : {L} leçons sur {W} semaines pour ranger des objets selon leur longueur, comparer avec une bande de papier et peser sur la balance.",
+   "weeks": 10,
    "lessons": [
     {
      "point": "K:compare-size-extremes",
@@ -1602,9 +1602,34 @@
      ]
     },
     {
+     "point": "K:compare-with-a-strip",
+     "types": [
+      "K-164"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "MM.M5.28",
+      "MM.M5.30"
+     ]
+    },
+    {
      "point": "K:heavy-light",
      "types": [
       "K-038"
+     ]
+    },
+    {
+     "point": "K:heavy-light",
+     "id": "K:heavy-light#plus-lourd-meme-masse",
+     "types": [
+      "K-165"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "MM.M5.31",
+      "MM.M5.32"
      ]
     }
    ]
@@ -1617,8 +1642,8 @@
    "subject": "math",
    "title": "Composer et décomposer les nombres jusqu'à 10",
    "metaTitle": "Maths GS : Décomposer les nombres jusqu'à 10 | Séquence",
-   "metaDescription": "Maths grande section : 10 leçons, 20 séances sur 5 semaines, pour composer et décomposer les nombres jusqu'à 10 : compléments et maisons des nombres.",
-   "weeks": 5,
+   "metaDescription": "Maths grande section : {L} leçons sur {W} semaines pour composer et décomposer les nombres jusqu'à 10 : compléments, barres de cubes, maisons des nombres.",
+   "weeks": 8,
    "lessons": [
     {
      "point": "K:number-bonds-k",
@@ -1639,6 +1664,18 @@
      "id": "K:number-bonds-k#composer-decomposer-2",
      "types": [
       "K-636"
+     ]
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#on-retourne-la-barre",
+     "types": [
+      "K-167"
+     ],
+     "tool": "part-whole-frame",
+     "activity": null,
+     "standards": [
+      "MM.M5.8"
      ]
     },
     {
@@ -1703,8 +1740,8 @@
    "subject": "math",
    "title": "Motifs et suites organisées",
    "metaTitle": "Maths GS : Motifs et suites | Séquence",
-   "metaDescription": "Maths grande section : 5 leçons, 10 séances sur 3 semaines, pour prolonger, compléter et décrire des motifs répétitifs et évolutifs.",
-   "weeks": 3,
+   "metaDescription": "Maths grande section : {L} leçons sur {W} semaines pour prolonger, compléter, décrire et inventer des motifs qui se répètent ou qui grandissent.",
+   "weeks": 9,
    "lessons": [
     {
      "point": "K:patterns",
@@ -1742,6 +1779,19 @@
      "types": [
       "K-053"
      ]
+    },
+    {
+     "point": "K:patterns-around-us",
+     "id": "K:patterns-around-us#colliers-a-inventer",
+     "types": [
+      "K-166"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "MM.M5.33",
+      "MM.M5.35"
+     ]
     }
    ]
   },
@@ -1753,8 +1803,8 @@
    "subject": "math",
    "title": "La suite des nombres : comptine, bande numérique et rang",
    "metaTitle": "Maths GS : Suite des nombres et rang | Séquence",
-   "metaDescription": "Maths grande section : 11 leçons, 22 séances sur 5 semaines, pour la comptine jusqu'à 30, la bande numérique, surcompter, compter à rebours, le rang.",
-   "weeks": 5,
+   "metaDescription": "Maths grande section : {L} leçons sur {W} semaines pour la comptine jusqu'à 30, la piste du jeu de l'oie, surcompter, compter à rebours, le rang.",
+   "weeks": 8,
    "lessons": [
     {
      "point": "K:count-forward-missing",
@@ -1781,6 +1831,19 @@
      "id": "K:before-after-back#suite-des-nombres-2",
      "types": [
       "K-308"
+     ]
+    },
+    {
+     "point": "K:moves-on-a-track",
+     "types": [
+      "K-160"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "MM.M5.14",
+      "MM.M5.15",
+      "MM.M5.19"
      ]
     },
     {
@@ -1844,8 +1907,8 @@
    "subject": "math",
    "title": "Résoudre des problèmes : ajouter, retirer, partager",
    "metaTitle": "Maths GS : Problèmes : ajouter, retirer, partager | Séquence",
-   "metaDescription": "Maths grande section : 5 leçons, 10 séances sur 3 semaines, pour résoudre des problèmes en manipulant : réunir, ajouter, retirer, partager.",
-   "weeks": 3,
+   "metaDescription": "Maths grande section : {L} leçons sur {W} semaines pour résoudre des problèmes en manipulant : réunir, ajouter, retirer, comparer avant et après, partager.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "K:combine-groups",
@@ -1860,6 +1923,17 @@
      ]
     },
     {
+     "point": "K:find-the-change",
+     "types": [
+      "K-161"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "MM.M5.18"
+     ]
+    },
+    {
      "point": "1:word-problems",
      "types": [
       "K-643"
@@ -1870,6 +1944,18 @@
      "id": "1:word-problems#problemes",
      "types": [
       "K-642"
+     ]
+    },
+    {
+     "point": "K:two-more-two-fewer",
+     "types": [
+      "K-162"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "MM.M5.20",
+      "MM.M5.21"
      ]
     },
     {
@@ -1888,8 +1974,8 @@
    "subject": "math",
    "title": "Trier, compter et représenter",
    "metaTitle": "Maths GS : Trier, compter et représenter | Séquence",
-   "metaDescription": "Maths grande section : 5 leçons, 10 séances sur 3 semaines, pour trier, dénombrer chaque sorte, représenter par des bâtons, estimer.",
-   "weeks": 3,
+   "metaDescription": "Maths grande section : {L} leçons sur {W} semaines pour trier, dénombrer chaque sorte, représenter par des bâtons, estimer.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "K:classify-count-kinds",
@@ -1933,10 +2019,10 @@
    "status": "live",
    "grade": "K",
    "subject": "math",
-   "title": "Solides et assemblages",
-   "metaTitle": "Maths GS : Solides et assemblages | Séquence",
-   "metaDescription": "Maths grande section : 4 leçons, 8 séances sur 2 semaines, pour distinguer formes planes et solides, reconnaître les solides, le tangram.",
-   "weeks": 2,
+   "title": "Solides, assemblages et premiers traits à la règle",
+   "metaTitle": "Maths GS : Solides, assemblages, règle | Séquence",
+   "metaDescription": "Maths grande section : {L} leçons sur {W} semaines pour reconnaître et décrire les solides, assembler le tangram et tracer ses premiers traits à la règle.",
+   "weeks": 9,
    "lessons": [
     {
      "point": "2:flat-or-solid",
@@ -1951,6 +2037,17 @@
      ]
     },
     {
+     "point": "K:faces-of-solids",
+     "types": [
+      "K-822"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "MM.M5.23"
+     ]
+    },
+    {
      "point": "K:compose-shapes",
      "types": [
       "K-358"
@@ -1961,6 +2058,17 @@
      "id": "K:compose-shapes#solides-assemblages",
      "types": [
       "K-353"
+     ]
+    },
+    {
+     "point": "K:draw-with-a-ruler",
+     "types": [
+      "K-163"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "MM.M5.27"
      ]
     }
    ]
@@ -7183,7 +7291,7 @@
    "title": "Lire plus vite, avec les liaisons et l'expression",
    "metaTitle": "Fluence CE2 : liaisons et expression | Séquence",
    "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour repérer les lettres muettes, faire les liaisons, mesurer sa vitesse, lire avec expression.",
-   "weeks": 2,
+   "weeks": 6,
    "lessons": [
     {
      "point": "2:spell-by-syllables",
@@ -7250,7 +7358,7 @@
    "title": "La phrase simple : sujet, verbe, compléments",
    "metaTitle": "Grammaire CE2 : sujet, verbe, compléments | Séquence",
    "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour trouver le verbe et le groupe sujet, déplacer les compléments, écrire ne… plus, ne… jamais.",
-   "weeks": 3,
+   "weeks": 4,
    "lessons": [
     {
      "point": "3:sentence-parts",
@@ -7323,7 +7431,7 @@
    "title": "Comprendre un récit de vingt lignes",
    "metaTitle": "Lecture compréhension CE2 : le récit | Séquence",
    "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour comprendre les sentiments d'un personnage, lire entre les lignes, élucider un mot, se corriger.",
-   "weeks": 2,
+   "weeks": 5,
    "lessons": [
     {
      "point": "3:characters-actions",
@@ -7399,7 +7507,7 @@
    "title": "Le présent : faire, aller, dire, venir, voir, pouvoir, vouloir, prendre",
    "metaTitle": "Conjugaison CE2 : présent, 3e groupe | Séquence",
    "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour conjuguer faire, dire, aller, venir, voir, prendre, pouvoir et vouloir, trouver l'infinitif.",
-   "weeks": 3,
+   "weeks": 5,
    "lessons": [
     {
      "point": "2:verb-forms",
@@ -8038,7 +8146,7 @@
    "title": "Copier vite et bien, soigner la présentation",
    "metaTitle": "Écriture CE2 : copie et présentation | Séquence",
    "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour écrire sans modèle en cursive, copier dix lignes, présenter un poème, placer les accents.",
-   "weeks": 2,
+   "weeks": 5,
    "lessons": [
     {
      "point": "3:cursive-sentences",
@@ -8096,7 +8204,7 @@
    "title": "Classes de mots et accords dans le groupe nominal",
    "metaTitle": "Grammaire CE2 : classes de mots, accords | Séquence",
    "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour nommer sept classes de mots, former journaux et heureuse, accorder tout le groupe nominal.",
-   "weeks": 2,
+   "weeks": 3,
    "lessons": [
     {
      "point": "3:parts-of-speech",
@@ -8237,7 +8345,7 @@
    "title": "L'imparfait et le futur",
    "metaTitle": "Conjugaison CE2 : imparfait et futur | Séquence",
    "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour conjuguer à l'imparfait et au futur les verbes en -er et irréguliers, transposer un texte.",
-   "weeks": 3,
+   "weeks": 4,
    "lessons": [
     {
      "point": "3:past-tense-verbs",
@@ -8986,7 +9094,7 @@
    "title": "Construire des mots : radical, préfixe, suffixe",
    "metaTitle": "Vocabulaire CE2 : préfixe et suffixe | Séquence",
    "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour démonter un mot en préfixe, radical et suffixe, et l'écrire juste grâce à sa famille.",
-   "weeks": 2,
+   "weeks": 6,
    "lessons": [
     {
      "point": "3:root-words-in-context",
@@ -9053,7 +9161,7 @@
    "title": "Écrire un récit",
    "metaTitle": "Production d'écrit CE2 : le récit | Séquence",
    "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour chercher des idées, planifier, décrire le lieu, faire parler les personnages, réviser à deux.",
-   "weeks": 2,
+   "weeks": 4,
    "lessons": [
     {
      "point": "3:collect-ideas-before-writing",
@@ -9130,7 +9238,7 @@
    "title": "L'accord du verbe et les petits mots qui se ressemblent",
    "metaTitle": "Orthographe CE2 : accord et homophones | Séquence",
    "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour accorder le verbe avec son sujet, choisir a ou à, et ou est, son ou sont, on ou ont.",
-   "weeks": 3,
+   "weeks": 5,
    "lessons": [
     {
      "point": "3:subject-verb-agreement",
@@ -9391,7 +9499,7 @@
    "title": "Lire pour apprendre et présenter un exposé",
    "metaTitle": "CE2 : lire un documentaire, faire un exposé | Séquence",
    "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour trouver l'essentiel d'un documentaire, lire un schéma, prendre des notes, préparer un exposé.",
-   "weeks": 2,
+   "weeks": 5,
    "lessons": [
     {
      "point": "3:text-purposes",
@@ -9476,7 +9584,7 @@
    "title": "Sens propre, sens figuré, niveaux de langue",
    "metaTitle": "Vocabulaire CE2 : sens figuré, registres | Séquence",
    "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour expliquer une expression imagée, changer de niveau de langue, lire un article de dictionnaire.",
-   "weeks": 2,
+   "weeks": 5,
    "lessons": [
     {
      "point": "3:literal-nonliteral",
@@ -9558,7 +9666,7 @@
    "title": "Le passé composé avec avoir et être",
    "metaTitle": "Conjugaison CE2 : le passé composé | Séquence",
    "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour choisir avoir ou être, écrire fait, vu, pris, allé, venu, raconter une sortie de classe.",
-   "weeks": 2,
+   "weeks": 3,
    "lessons": [
     {
      "point": "3:perfect-tense",
@@ -9971,7 +10079,7 @@
    "title": "Poésie, théâtre, contes et légendes",
    "metaTitle": "Lecture CE2 : poésie, théâtre, légendes | Séquence",
    "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour distinguer récit, poème et théâtre, écrire un poème, jouer une saynète, comparer des contes.",
-   "weeks": 3,
+   "weeks": 6,
    "lessons": [
     {
      "point": "3:chapters-scenes-stanzas",
@@ -10056,7 +10164,7 @@
    "title": "Écrire pour être lu, parler pour convaincre",
    "metaTitle": "CE2 : écrire une lettre, débattre | Séquence",
    "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour écrire à la mairie, faire la critique d'un livre, donner son avis avec des arguments.",
-   "weeks": 3,
+   "weeks": 6,
    "lessons": [
     {
      "point": "3:write-for-a-reader",
@@ -10140,8 +10248,8 @@
    "subject": "math",
    "title": "Les nombres jusqu'à 10 : ajouter et retirer",
    "metaTitle": "Maths CP : Nombres jusqu'à 10, ajouter et retirer | Séquence",
-   "metaDescription": "Maths CP : 7 leçons, 18 séances sur 4 semaines, pour ajouter, retirer, les signes +, − et =, les compléments à 10, la droite graduée.",
-   "weeks": 4,
+   "metaDescription": "Maths CP : {L} leçons sur {W} semaines pour ajouter, retirer, employer les signes +, − et =, les compléments à 10 et la droite graduée.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "1:fluency-within-20",
@@ -10202,10 +10310,10 @@
    "status": "live",
    "grade": "1",
    "subject": "math",
-   "title": "Se repérer dans l'espace, reconnaître les figures planes",
+   "title": "Se repérer dans la classe, reconnaître et tracer les figures planes",
    "metaTitle": "Maths CP : Espace et figures planes | Séquence",
-   "metaDescription": "Maths CP : 4 leçons, 10 séances sur 3 semaines, pour les positions, reconnaître, nommer et décrire carré, rectangle, triangle et disque.",
-   "weeks": 3,
+   "metaDescription": "Maths CP : {L} leçons sur {W} semaines pour les positions, les figures planes, la règle, le quadrillage, le plan de la classe et le robot.",
+   "weeks": 9,
    "lessons": [
     {
      "point": "K:position-words",
@@ -10234,6 +10342,65 @@
      "id": "1:shape-attributes#espace-figures-planes",
      "types": [
       "G1-383"
+     ],
+     "planDays": 2
+    },
+    {
+     "point": "1:ruler-and-alignment",
+     "types": [
+      "G1-917"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CP.56",
+      "M.CP.57",
+      "M.CP.58"
+     ]
+    },
+    {
+     "point": "K:draw-shapes",
+     "id": "K:draw-shapes#reproduire-sur-des-points",
+     "types": [
+      "K-372"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CP.59"
+     ]
+    },
+    {
+     "point": "1:shapes-on-dot-paper",
+     "id": "1:shapes-on-dot-paper#carre-rectangle-triangle",
+     "types": [
+      "G1-918"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:plan-of-the-classroom",
+     "types": [
+      "G1-919"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CP.61",
+      "M.CP.62",
+      "M.CP.65"
+     ]
+    },
+    {
+     "point": "1:code-a-path",
+     "types": [
+      "G1-920"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CP.66"
      ]
     }
    ]
@@ -10246,7 +10413,7 @@
    "subject": "math",
    "title": "Les nombres jusqu'à 20 : la dizaine",
    "metaTitle": "Maths CP : Nombres jusqu'à 20 : la dizaine | Séquence",
-   "metaDescription": "Maths CP : 10 leçons, 25 séances sur 6 semaines, pour la dizaine et les unités, le nombre du jour, lire et écrire les nombres jusqu'à 20, les ordinaux.",
+   "metaDescription": "Maths CP : {L} leçons sur {W} semaines pour la dizaine et les unités, le nombre du jour, lire et écrire les nombres jusqu'à 20, le rang.",
    "weeks": 6,
    "lessons": [
     {
@@ -10262,7 +10429,8 @@
      "types": [
       "K-448",
       "K-637"
-     ]
+     ],
+     "planDays": 2
     },
     {
      "point": "K:count-how-many",
@@ -10295,7 +10463,8 @@
      "id": "K:count-forward-missing#nombres-jusqu-a-20",
      "types": [
       "K-020"
-     ]
+     ],
+     "planDays": 2
     },
     {
      "point": "1:number-line-placement",
@@ -10303,7 +10472,8 @@
      "types": [
       "G1-275",
       "G1-276"
-     ]
+     ],
+     "planDays": 2
     },
     {
      "point": "1:number-words",
@@ -10319,6 +10489,19 @@
       "G1-316",
       "G1-317"
      ]
+    },
+    {
+     "point": "1:ordinal-numbers",
+     "id": "1:ordinal-numbers#combien-devant-moi",
+     "types": [
+      "G1-905"
+     ],
+     "tool": "the-queue",
+     "activity": null,
+     "standards": [
+      "M.CP.12",
+      "M.CP.13"
+     ]
     }
    ]
   },
@@ -10330,8 +10513,8 @@
    "subject": "math",
    "title": "Calculer jusqu'à 20 : doubles, compléments, droite graduée",
    "metaTitle": "Maths CP : Calculer jusqu'à 20 | Séquence",
-   "metaDescription": "Maths CP : 5 leçons, 13 séances sur 3 semaines, pour doubles et moitiés, presque-doubles, droite graduée, compléments à 20.",
-   "weeks": 3,
+   "metaDescription": "Maths CP : {L} leçons sur {W} semaines pour les doubles et les moitiés, les presque-doubles, la droite graduée, les compléments à 20.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "1:doubles-halves",
@@ -10376,8 +10559,8 @@
    "subject": "math",
    "title": "Les tables d'addition et la soustraction",
    "metaTitle": "Maths CP : Tables d'addition et soustraction | Séquence",
-   "metaDescription": "Maths CP : 7 leçons, 18 séances sur 4 semaines, pour les tables d'addition, familles d'opérations, nombre manquant, le signe =.",
-   "weeks": 4,
+   "metaDescription": "Maths CP : {L} leçons sur {W} semaines pour les tables d'addition, les familles d'opérations, le nombre manquant, le signe =.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "1:fluency-within-20",
@@ -10435,10 +10618,10 @@
    "status": "live",
    "grade": "1",
    "subject": "math",
-   "title": "Mesurer des longueurs, lire l'heure",
-   "metaTitle": "Maths CP : Longueurs et heures | Séquence",
-   "metaDescription": "Maths CP : 5 leçons, 15 séances sur 4 semaines, pour comparer et mesurer des longueurs (unités, puis centimètre à la règle), lire et placer les heures entières.",
-   "weeks": 4,
+   "title": "Longueurs, masses et heures",
+   "metaTitle": "Maths CP : Longueurs, masses et heures | Séquence",
+   "metaDescription": "Maths CP : {L} leçons sur {W} semaines pour mesurer à la règle, choisir le mètre ou le centimètre, comparer des masses et lire les heures entières.",
+   "weeks": 10,
    "lessons": [
     {
      "point": "1:measure-length-units",
@@ -10461,6 +10644,44 @@
      ]
     },
     {
+     "point": "1:measure-length-units",
+     "id": "1:measure-length-units#comparer-des-segments",
+     "types": [
+      "G1-910"
+     ],
+     "tool": "measurement-bench",
+     "activity": null,
+     "standards": [
+      "M.CP.34"
+     ]
+    },
+    {
+     "point": "1:metre-and-centimetre",
+     "types": [
+      "G1-909"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CP.32",
+      "M.CP.36",
+      "M.CP.37",
+      "M.CP.38"
+     ]
+    },
+    {
+     "point": "1:compare-weights",
+     "types": [
+      "G1-911"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CP.39",
+      "M.CP.40"
+     ]
+    },
+    {
      "point": "1:time-read",
      "types": [
       "G1-148"
@@ -10470,6 +10691,19 @@
      "point": "1:time-set-hands",
      "types": [
       "G1-233"
+     ],
+     "planDays": 2
+    },
+    {
+     "point": "1:time-read",
+     "id": "1:time-read#moments-de-la-journee",
+     "types": [
+      "G1-913"
+     ],
+     "tool": "learning-clock",
+     "activity": null,
+     "standards": [
+      "M.CP.48"
      ]
     }
    ]
@@ -10482,8 +10716,8 @@
    "subject": "math",
    "title": "Les nombres jusqu'à 100",
    "metaTitle": "Maths CP : Nombres jusqu'à 100 | Séquence",
-   "metaDescription": "Maths CP : 8 leçons, 20 séances sur 5 semaines, pour dizaines et unités, tableau des nombres, compter par 10, 5 et 2, comparer.",
-   "weeks": 5,
+   "metaDescription": "Maths CP : {L} leçons sur {W} semaines pour les dizaines et les unités, préparer une collection, compter par 10, 5 et 2, comparer.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "1:tens-and-ones",
@@ -10501,6 +10735,18 @@
      ]
     },
     {
+     "point": "1:tens-and-ones",
+     "id": "1:tens-and-ones#preparer-une-collection",
+     "types": [
+      "G1-904"
+     ],
+     "tool": "counting-cups",
+     "activity": null,
+     "standards": [
+      "M.CP.2"
+     ]
+    },
+    {
      "point": "1:hundreds-chart",
      "types": [
       "K-633"
@@ -10512,7 +10758,8 @@
      "types": [
       "G1-129",
       "G1-310"
-     ]
+     ],
+     "planDays": 2
     },
     {
      "point": "1:skip-counting",
@@ -10552,37 +10799,142 @@
    "status": "live",
    "grade": "1",
    "subject": "math",
-   "title": "La monnaie : compter et payer avec des pièces",
-   "metaTitle": "Maths CP : La monnaie, compter et payer | Séquence",
-   "metaDescription": "Maths CP : 4 leçons, 12 séances sur 3 semaines, pour compter des pièces, comparer deux porte-monnaie, payer le prix exact et jouer à la marchande.",
-   "weeks": 3,
+   "title": "La monnaie : compter, payer et rendre des euros",
+   "metaTitle": "Maths CP : La monnaie en euros | Séquence",
+   "metaDescription": "Maths CP : {L} leçons sur {W} semaines avec des euros entiers : compter pièces et billets, comparer deux porte-monnaie, payer et rendre la monnaie.",
+   "weeks": 7,
    "lessons": [
+    {
+     "point": "1:change-money",
+     "types": [
+      "G1-912"
+     ],
+     "tool": null,
+     "activity": null,
+     "core": {
+      "G1-912": 1
+     },
+     "noEasy": [
+      "G1-912"
+     ],
+     "noHard": [
+      "G1-912"
+     ],
+     "standards": [
+      "M.CP.41",
+      "M.CP.44",
+      "M.CP.45"
+     ]
+    },
     {
      "point": "1:coins",
      "types": [
-      "G1-228",
-      "G1-211"
+      "G1-921"
+     ],
+     "tool": "money-mat",
+     "activity": null,
+     "core": {
+      "G1-921": 1
+     },
+     "noEasy": [
+      "G1-921"
+     ],
+     "noHard": [
+      "G1-921"
+     ],
+     "standards": [
+      "M.CP.44",
+      "M.CP.45"
      ]
     },
     {
      "point": "1:coins",
      "id": "1:coins#monnaie",
      "types": [
-      "G1-229",
-      "G1-232"
+      "G1-921"
+     ],
+     "tool": "money-mat",
+     "activity": null,
+     "core": {
+      "G1-921": 2
+     },
+     "noEasy": [
+      "G1-921"
+     ],
+     "noHard": [
+      "G1-921"
+     ],
+     "standards": [
+      "M.CP.44",
+      "M.CP.45"
      ]
     },
     {
-     "point": "2:shopping-money",
+     "point": "1:change-money",
+     "id": "1:change-money#payer",
      "types": [
-      "G2-472"
+      "G1-912"
+     ],
+     "tool": null,
+     "activity": null,
+     "core": {
+      "G1-912": 2
+     },
+     "noEasy": [
+      "G1-912"
+     ],
+     "noHard": [
+      "G1-912"
+     ],
+     "standards": [
+      "M.CP.41",
+      "M.CP.44",
+      "M.CP.45"
      ]
     },
     {
-     "point": "2:shopping-money",
-     "id": "2:shopping-money#monnaie",
+     "point": "1:coins",
+     "id": "1:coins#composer-une-somme",
      "types": [
-      "G2-276"
+      "G1-921"
+     ],
+     "tool": "money-mat",
+     "activity": null,
+     "core": {
+      "G1-921": 3
+     },
+     "noEasy": [
+      "G1-921"
+     ],
+     "noHard": [
+      "G1-921"
+     ],
+     "standards": [
+      "M.CP.44",
+      "M.CP.45"
+     ]
+    },
+    {
+     "point": "1:change-money",
+     "id": "1:change-money#rendre-la-monnaie",
+     "types": [
+      "G1-912"
+     ],
+     "tool": null,
+     "activity": null,
+     "core": {
+      "G1-912": 3
+     },
+     "noEasy": [
+      "G1-912"
+     ],
+     "noHard": [
+      "G1-912"
+     ],
+     "standards": [
+      "M.CP.41",
+      "M.CP.44",
+      "M.CP.45"
      ]
     }
    ]
@@ -10595,8 +10947,8 @@
    "subject": "math",
    "title": "Calculer jusqu'à 100 : calcul en ligne et calcul posé",
    "metaTitle": "Maths CP : Calculer jusqu'à 100 | Séquence",
-   "metaDescription": "Maths CP : 8 leçons, 18 séances sur 4 semaines, pour calcul en ligne sur les dizaines et les unités, droite vide, addition posée.",
-   "weeks": 4,
+   "metaDescription": "Maths CP : {L} leçons sur {W} semaines pour calculer en ligne, ajouter 9, enlever un petit nombre à des dizaines et poser une addition avec retenue.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "1:mental-math-to-100",
@@ -10626,6 +10978,30 @@
      ]
     },
     {
+     "point": "1:mental-math-to-100",
+     "id": "1:mental-math-to-100#ajouter-9",
+     "types": [
+      "G1-906"
+     ],
+     "tool": "open-number-line",
+     "activity": null,
+     "standards": [
+      "M.CP.25"
+     ]
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "id": "1:mental-math-to-100#enlever-a-des-dizaines",
+     "types": [
+      "G1-907"
+     ],
+     "tool": "place-value-lab",
+     "activity": null,
+     "standards": [
+      "M.CP.28"
+     ]
+    },
+    {
      "point": "1:open-number-line",
      "types": [
       "G1-438"
@@ -10649,6 +11025,17 @@
      "types": [
       "G2-255"
      ]
+    },
+    {
+     "point": "1:column-addition-with-a-carry",
+     "types": [
+      "G1-923"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CP.16"
+     ]
     }
    ]
   },
@@ -10660,8 +11047,8 @@
    "subject": "math",
    "title": "Résoudre des problèmes",
    "metaTitle": "Maths CP : Résoudre des problèmes | Séquence",
-   "metaDescription": "Maths CP : 6 leçons, 14 séances sur 3 semaines, pour parties-tout, schéma en barres, deux étapes, premiers problèmes multiplicatifs.",
-   "weeks": 3,
+   "metaDescription": "Maths CP : {L} leçons sur {W} semaines pour les problèmes à une et deux étapes, le schéma en barres et les groupes égaux jusqu'à 30.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "1:word-problems",
@@ -10699,9 +11086,25 @@
      ]
     },
     {
-     "point": "2:equal-groups-times",
+     "point": "1:two-step-word-problems",
      "types": [
-      "G2-213"
+      "G1-908"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CP.30"
+     ]
+    },
+    {
+     "point": "1:equal-group-stories",
+     "types": [
+      "G1-922"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CP.31"
      ]
     }
    ]
@@ -10714,13 +11117,48 @@
    "subject": "math",
    "title": "Solides, suites et données",
    "metaTitle": "Maths CP : Solides, suites et données | Séquence",
-   "metaDescription": "Maths CP : 6 leçons, 14 séances sur 3 semaines, pour faces du cube et du pavé, tangram, suites, trier, lire un diagramme en barres.",
-   "weeks": 3,
+   "metaDescription": "Maths CP : {L} leçons sur {W} semaines pour nommer et construire cube et pavé, reproduire un assemblage, le tangram, les suites et les diagrammes.",
+   "weeks": 10,
    "lessons": [
+    {
+     "point": "1:solids-and-their-faces",
+     "types": [
+      "G1-914"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CP.49",
+      "M.CP.50",
+      "M.CP.51"
+     ]
+    },
     {
      "point": "2:3d-faces-edges-vertices",
      "types": [
       "G2-242"
+     ]
+    },
+    {
+     "point": "1:build-cube-and-cuboid",
+     "types": [
+      "G1-915"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CP.52"
+     ]
+    },
+    {
+     "point": "1:build-from-a-model",
+     "types": [
+      "G1-916"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CP.63"
      ]
     },
     {
@@ -10766,7 +11204,7 @@
    "subject": "math",
    "title": "Calcul mental : les tables d'addition",
    "metaTitle": "Maths CE1 : Calcul mental : tables d'addition | Séquence",
-   "metaDescription": "Maths CE1 : 4 leçons, 10 séances sur 3 semaines, pour le rituel de calcul mental, les tables d'addition, doubles et familles d'opérations.",
+   "metaDescription": "Maths CE1 : {L} leçons sur {W} semaines pour le rituel de calcul mental, les tables d'addition dans les deux sens, les doubles et les familles d'opérations.",
    "weeks": 3,
    "lessons": [
     {
@@ -10775,7 +11213,8 @@
      "types": [
       "G1-216",
       "G1-217"
-     ]
+     ],
+     "planDays": 2
     },
     {
      "point": "1:fluency-within-20",
@@ -10798,6 +11237,18 @@
      "types": [
       "G1-220",
       "G1-222"
+     ],
+     "planDays": 2
+    },
+    {
+     "point": "2:addition-tables-both-ways",
+     "types": [
+      "G2-168"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE1.26"
      ]
     }
    ]
@@ -10810,8 +11261,8 @@
    "subject": "math",
    "title": "Les nombres jusqu'à 1 000",
    "metaTitle": "Maths CE1 : Nombres jusqu'à 1 000 | Séquence",
-   "metaDescription": "Maths CE1 : 9 leçons, 23 séances sur 5 semaines, pour centaines, dizaines, unités, valeur des chiffres, comparer, encadrer.",
-   "weeks": 5,
+   "metaDescription": "Maths CE1 : {L} leçons sur {W} semaines pour les centaines, les grandes collections, comparer, encadrer, arrondir et les nombres ordinaux jusqu'à cent.",
+   "weeks": 7,
    "lessons": [
     {
      "point": "2:bundle-ten-ones",
@@ -10832,6 +11283,19 @@
      "types": [
       "G2-222",
       "G2-224"
+     ]
+    },
+    {
+     "point": "2:read-build-3-digit",
+     "id": "2:read-build-3-digit#grandes-collections",
+     "types": [
+      "G2-151"
+     ],
+     "tool": "place-value-lab",
+     "activity": null,
+     "standards": [
+      "M.CE1.1",
+      "M.CE1.2"
      ]
     },
     {
@@ -10863,6 +11327,18 @@
      ]
     },
     {
+     "point": "2:compare-order-3-digit",
+     "id": "2:compare-order-3-digit#compris-entre",
+     "types": [
+      "G2-152"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE1.9"
+     ]
+    },
+    {
      "point": "2:number-line-not-from-zero",
      "types": [
       "G2-305",
@@ -10876,6 +11352,21 @@
       "G2-346",
       "G2-221"
      ]
+    },
+    {
+     "point": "2:ordinal-numbers-to-100",
+     "types": [
+      "G2-153"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE1.11",
+      "M.CE1.12",
+      "M.CE1.13",
+      "M.CE1.14",
+      "M.CE1.15"
+     ]
     }
    ]
   },
@@ -10887,8 +11378,8 @@
    "subject": "math",
    "title": "Additionner et soustraire jusqu'à 100",
    "metaTitle": "Maths CE1 : Additionner et soustraire jusqu'à 100 | Séquence",
-   "metaDescription": "Maths CE1 : 7 leçons, 16 séances sur 4 semaines, pour calcul en ligne, droite vide, casser une dizaine, calcul posé en colonnes.",
-   "weeks": 4,
+   "metaDescription": "Maths CE1 : {L} leçons sur {W} semaines pour le calcul en ligne, ajouter 9, 19 ou 29, casser une dizaine et poser les opérations en colonnes.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "2:hundreds-chart-moves",
@@ -10911,6 +11402,18 @@
      "types": [
       "G2-504",
       "G1-446"
+     ]
+    },
+    {
+     "point": "2:add-9-19-29",
+     "types": [
+      "G2-157"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE1.31",
+      "M.CE1.32"
      ]
     },
     {
@@ -10952,7 +11455,7 @@
    "subject": "math",
    "title": "Résoudre des problèmes jusqu'à 100",
    "metaTitle": "Maths CE1 : Problèmes jusqu'à 100 | Séquence",
-   "metaDescription": "Maths CE1 : 5 leçons, 11 séances sur 3 semaines, pour parties-tout et comparaison avec un schéma en barres, problèmes en deux étapes.",
+   "metaDescription": "Maths CE1 : {L} leçons sur {W} semaines pour les problèmes de parties et de comparaison avec un schéma en barres, puis en deux étapes.",
    "weeks": 3,
    "lessons": [
     {
@@ -11000,7 +11503,7 @@
    "subject": "math",
    "title": "Calcul posé jusqu'à 1 000",
    "metaTitle": "Maths CE1 : Calcul posé jusqu'à 1 000 | Séquence",
-   "metaDescription": "Maths CE1 : 4 leçons, 10 séances sur 3 semaines, pour 100 de plus, 100 de moins, additions et soustractions posées avec retenue.",
+   "metaDescription": "Maths CE1 : {L} leçons sur {W} semaines pour 100 de plus, 100 de moins, les additions et les soustractions posées avec retenue.",
    "weeks": 3,
    "lessons": [
     {
@@ -11028,7 +11531,8 @@
      "types": [
       "G2-259",
       "G2-257"
-     ]
+     ],
+     "planDays": 2
     }
    ]
   },
@@ -11038,10 +11542,10 @@
    "status": "live",
    "grade": "2",
    "subject": "math",
-   "title": "Figures planes, angle droit et solides",
-   "metaTitle": "Maths CE1 : Figures, angle droit et solides | Séquence",
-   "metaDescription": "Maths CE1 : 6 leçons, 13 séances sur 3 semaines, pour trier les figures, l'angle droit et l'équerre, faces, arêtes et sommets.",
-   "weeks": 3,
+   "title": "Figures planes, tracés aux instruments et solides",
+   "metaTitle": "Maths CE1 : Figures, tracés et solides | Séquence",
+   "metaDescription": "Maths CE1 : {L} leçons sur {W} semaines pour l'angle droit, les mots de la géométrie, la règle, l'équerre, le compas, les solides et les assemblages.",
+   "weeks": 10,
    "lessons": [
     {
      "point": "2:2d-attributes",
@@ -11053,6 +11557,31 @@
      "point": "3:right-angles",
      "types": [
       "G3-341"
+     ]
+    },
+    {
+     "point": "2:geometry-words",
+     "types": [
+      "G2-165"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE1.69",
+      "M.CE1.71",
+      "M.CE1.75"
+     ]
+    },
+    {
+     "point": "2:draw-with-instruments",
+     "types": [
+      "G2-166"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE1.72",
+      "M.CE1.74"
      ]
     },
     {
@@ -11071,9 +11600,34 @@
      ]
     },
     {
+     "point": "2:3d-faces-edges-vertices",
+     "id": "2:3d-faces-edges-vertices#le-tableau-des-solides",
+     "types": [
+      "G2-164"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE1.65",
+      "M.CE1.68"
+     ]
+    },
+    {
      "point": "3:volume-cubes",
      "types": [
       "G3-346"
+     ]
+    },
+    {
+     "point": "2:cube-buildings-plans",
+     "id": "2:cube-buildings-plans#modele-et-plan",
+     "types": [
+      "G2-967"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE1.79"
      ]
     },
     {
@@ -11092,8 +11646,8 @@
    "subject": "math",
    "title": "La multiplication : groupes, quadrillages, tables de 2, 5 et 10",
    "metaTitle": "Maths CE1 : Multiplication : tables de 2, 5 et 10 | Séquence",
-   "metaDescription": "Maths CE1 : 8 leçons, 22 séances sur 5 semaines, pour groupes égaux, quadrillages, le signe ×, commutativité, tables de 2, 5 et 10.",
-   "weeks": 5,
+   "metaDescription": "Maths CE1 : {L} leçons sur {W} semaines pour les groupes égaux, les quadrillages, les tables de 2, 5 et 10, multiplier par 10 et calculer 13 × 7.",
+   "weeks": 8,
    "lessons": [
     {
      "point": "2:equal-groups-times",
@@ -11146,6 +11700,52 @@
      ]
     },
     {
+     "point": "2:multiply-by-10",
+     "types": [
+      "G2-156"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE1.30"
+     ]
+    },
+    {
+     "point": "2:times-table-strategies",
+     "id": "2:times-table-strategies#doubles-et-multiples-de-25",
+     "types": [
+      "G2-155"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE1.28"
+     ]
+    },
+    {
+     "point": "2:split-to-multiply",
+     "types": [
+      "G2-158"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE1.35"
+     ]
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "id": "2:two-step-word-problems#multiplier-puis-ajouter",
+     "types": [
+      "G2-159"
+     ],
+     "tool": "comparison-planks",
+     "activity": null,
+     "standards": [
+      "M.CE1.40"
+     ]
+    },
+    {
      "point": "2:share-and-group",
      "id": "2:share-and-group#multiplication",
      "types": [
@@ -11163,8 +11763,8 @@
    "subject": "math",
    "title": "Pair, impair, moitiés et fractions",
    "metaTitle": "Maths CE1 : Pair, impair et fractions | Séquence",
-   "metaDescription": "Maths CE1 : 10 leçons, 26 séances sur 6 semaines, pour la parité, la moitié d'un nombre, parts égales, nommer et comparer des fractions.",
-   "weeks": 6,
+   "metaDescription": "Maths CE1 : {L} leçons sur {W} semaines pour la parité, la moitié d'un nombre, les parts égales, numérateur et dénominateur, premières sommes de fractions.",
+   "weeks": 7,
    "lessons": [
     {
      "point": "K:odd-even-pairing",
@@ -11177,7 +11777,8 @@
      "types": [
       "G1-370",
       "G1-369"
-     ]
+     ],
+     "planDays": 2
     },
     {
      "point": "2:odd-even",
@@ -11196,7 +11797,8 @@
      "point": "2:equal-shares-shapes",
      "types": [
       "G2-232"
-     ]
+     ],
+     "planDays": 2
     },
     {
      "point": "2:equal-shares-shapes",
@@ -11210,13 +11812,26 @@
      "point": "3:partition-equal-areas",
      "types": [
       "G3-343"
-     ]
+     ],
+     "planDays": 2
     },
     {
      "point": "3:fraction-unit-build",
      "types": [
       "G3-315",
       "G3-316"
+     ]
+    },
+    {
+     "point": "2:fractions-same-denominator",
+     "types": [
+      "G2-154"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE1.18",
+      "M.CE1.21"
      ]
     },
     {
@@ -11241,14 +11856,27 @@
    "subject": "math",
    "title": "Longueurs et masses : mesurer, comparer, choisir l'unité",
    "metaTitle": "Maths CE1 : Longueurs et masses | Séquence",
-   "metaDescription": "Maths CE1 : 4 leçons, 10 séances sur 3 semaines, pour mesurer une longueur avec deux unités, comparer des longueurs, lire une balance en grammes.",
-   "weeks": 3,
+   "metaDescription": "Maths CE1 : {L} leçons sur {W} semaines pour estimer et mesurer, employer cm, m et km, comparer des longueurs, peser en grammes et en kilogrammes.",
+   "weeks": 9,
    "lessons": [
     {
      "point": "1:measure-length-units",
      "id": "1:measure-length-units#longueurs-masses",
      "types": [
       "G2-517"
+     ]
+    },
+    {
+     "point": "2:estimate-lengths",
+     "id": "2:estimate-lengths#reperes-et-estimations",
+     "types": [
+      "G2-636"
+     ],
+     "tool": "ruler",
+     "activity": null,
+     "standards": [
+      "M.CE1.46",
+      "M.CE1.47"
      ]
     },
     {
@@ -11265,9 +11893,48 @@
      ]
     },
     {
+     "point": "2:choose-units",
+     "types": [
+      "G2-477"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE1.42"
+     ]
+    },
+    {
+     "point": "2:choose-units",
+     "id": "2:choose-units#metre-centimetre-kilometre",
+     "types": [
+      "G2-160"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE1.41",
+      "M.CE1.43"
+     ]
+    },
+    {
      "point": "2:mass-grams",
      "types": [
       "G2-261"
+     ]
+    },
+    {
+     "point": "2:mass-grams",
+     "id": "2:mass-grams#gramme-et-kilogramme",
+     "types": [
+      "G2-161"
+     ],
+     "tool": "measurement-bench",
+     "activity": null,
+     "standards": [
+      "M.CE1.48",
+      "M.CE1.50",
+      "M.CE1.51",
+      "M.CE1.52"
      ]
     }
    ]
@@ -11280,8 +11947,8 @@
    "subject": "math",
    "title": "Lire l'heure et rendre la monnaie",
    "metaTitle": "Maths CE1 : L'heure et la monnaie | Séquence",
-   "metaDescription": "Maths CE1 : 7 leçons, 20 séances sur 5 semaines, pour demi-heures et quarts d'heure, matin et après-midi, compter des pièces en centimes et rendre la monnaie.",
-   "weeks": 5,
+   "metaDescription": "Maths CE1 : {L} leçons sur {W} semaines pour les demi-heures et les quarts d'heure, les durées, les euros et les centimes, les prix à virgule.",
+   "weeks": 11,
    "lessons": [
     {
      "point": "1:time-read",
@@ -11289,7 +11956,8 @@
      "types": [
       "G1-149",
       "G1-150"
-     ]
+     ],
+     "planDays": 2
     },
     {
      "point": "1:time-set-hands",
@@ -11297,7 +11965,8 @@
      "types": [
       "G1-234",
       "G1-235"
-     ]
+     ],
+     "planDays": 2
     },
     {
      "point": "2:time-5-min-quarter",
@@ -11312,11 +11981,52 @@
      ]
     },
     {
+     "point": "3:elapsed-duration",
+     "id": "3:elapsed-duration#combien-de-temps-dure",
+     "types": [
+      "G2-633"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE1.62",
+      "M.CE1.63"
+     ]
+    },
+    {
      "point": "1:coins",
      "id": "1:coins#heure-monnaie",
      "types": [
       "G1-231",
       "G1-230"
+     ],
+     "planDays": 2
+    },
+    {
+     "point": "2:shopping-money",
+     "id": "2:shopping-money#euros-et-centimes",
+     "types": [
+      "G2-162",
+      "G2-472"
+     ],
+     "tool": "money-mat",
+     "activity": null,
+     "standards": [
+      "M.CE1.53",
+      "M.CE1.54",
+      "M.CE1.55",
+      "M.CE1.56"
+     ]
+    },
+    {
+     "point": "2:price-with-a-comma",
+     "types": [
+      "G2-163"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE1.58"
      ]
     },
     {
@@ -11343,10 +12053,10 @@
    "status": "live",
    "grade": "2",
    "subject": "math",
-   "title": "Tableaux, diagrammes et quadrillages",
-   "metaTitle": "Maths CE1 : Diagrammes et quadrillages | Séquence",
-   "metaDescription": "Maths CE1 : 4 leçons, 10 séances sur 3 semaines, pour des bâtons au diagramme en barres, pictogrammes, repérage sur quadrillage.",
-   "weeks": 3,
+   "title": "Diagrammes, quadrillages, plans et déplacements",
+   "metaTitle": "Maths CE1 : Diagrammes, plans, déplacements | Séquence",
+   "metaDescription": "Maths CE1 : {L} leçons sur {W} semaines pour les diagrammes en barres, les pictogrammes, les quadrillages, le plan de l'école et la programmation du robot.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "2:bar-graphs",
@@ -11360,7 +12070,8 @@
      "id": "2:bar-graphs#donnees-quadrillages",
      "types": [
       "G1-481"
-     ]
+     ],
+     "planDays": 2
     },
     {
      "point": "2:scaled-pictograph",
@@ -11374,6 +12085,31 @@
       "G2-279",
       "G2-308"
      ]
+    },
+    {
+     "point": "2:routes-on-a-plan",
+     "id": "2:routes-on-a-plan#plan-de-l-ecole",
+     "types": [
+      "G2-962"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE1.76",
+      "M.CE1.77",
+      "M.CE1.78"
+     ]
+    },
+    {
+     "point": "2:program-a-path",
+     "types": [
+      "G2-167"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE1.80"
+     ]
     }
    ]
   },
@@ -11383,22 +12119,61 @@
    "status": "live",
    "grade": "3",
    "subject": "math",
-   "title": "Les nombres à trois et quatre chiffres : comparer, suites, arrondis",
-   "metaTitle": "Maths CE2 : Nombres à trois et quatre chiffres | Séquence",
-   "metaDescription": "Maths CE2 : 6 leçons, 17 séances sur 4 semaines : rituel des tables, comparer des nombres à quatre chiffres, suites jusqu'à 1 000, arrondis à la dizaine et à la centaine.",
-   "weeks": 4,
+   "title": "Les nombres jusqu'à 10 000",
+   "metaTitle": "Maths CE2 : Les nombres jusqu'à 10 000 | Séquence",
+   "metaDescription": "Maths CE2 : {L} leçons sur {W} semaines pour les milliers, les écritures d'un nombre, comparer et ranger jusqu'à 10 000, les suites, les arrondis.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "3:times-tables",
      "id": "3:times-tables#nombres-jusqu-a-10000",
      "types": [
       "G3-358"
+     ],
+     "planDays": 2
+    },
+    {
+     "point": "3:thousand-bundled",
+     "id": "3:thousand-bundled#grandes-collections",
+     "types": [
+      "G3-170"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE2.1",
+      "M.CE2.2"
+     ]
+    },
+    {
+     "point": "3:thousand-bundled",
+     "id": "3:thousand-bundled#plusieurs-ecritures",
+     "types": [
+      "G3-171"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE2.3",
+      "M.CE2.5"
      ]
     },
     {
      "point": "3:compare-4-digit",
      "types": [
       "G3-325"
+     ]
+    },
+    {
+     "point": "3:compare-order-to-10000",
+     "types": [
+      "G3-172"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE2.8",
+      "M.CE2.9"
      ]
     },
     {
@@ -11420,7 +12195,8 @@
      "types": [
       "G3-323",
       "G3-388"
-     ]
+     ],
+     "planDays": 2
     },
     {
      "point": "3:rounding",
@@ -11438,11 +12214,24 @@
    "status": "live",
    "grade": "3",
    "subject": "math",
-   "title": "Additions et soustractions posées",
-   "metaTitle": "Maths CE2 : Additions et soustractions posées | Séquence",
-   "metaDescription": "Maths CE2 : 5 leçons, 13 séances sur 3 semaines, pour additions et soustractions posées avec retenue, l'égalité, la parité d'une somme.",
-   "weeks": 3,
+   "title": "Additionner et soustraire : calcul posé et calcul mental",
+   "metaTitle": "Maths CE2 : Additionner et soustraire | Séquence",
+   "metaDescription": "Maths CE2 : {L} leçons sur {W} semaines pour les opérations posées avec retenue, ajouter 19 ou soustraire 29 de tête, terme, somme et différence.",
+   "weeks": 5,
    "lessons": [
+    {
+     "point": "3:mental-math-hundreds-tens",
+     "id": "3:mental-math-hundreds-tens#ajouter-19-soustraire-29",
+     "types": [
+      "G3-173"
+     ],
+     "tool": "place-value-lab",
+     "activity": null,
+     "standards": [
+      "M.CE2.24",
+      "M.CE2.25"
+     ]
+    },
     {
      "point": "3:column-regrouping",
      "id": "3:column-regrouping#calcul-pose",
@@ -11464,12 +12253,35 @@
      "id": "3:column-regrouping#calcul-pose-3",
      "types": [
       "G3-363"
+     ],
+     "planDays": 2
+    },
+    {
+     "point": "3:operation-words",
+     "types": [
+      "G3-297"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE2.15"
      ]
     },
     {
      "point": "3:balance-equations",
      "types": [
       "G3-350"
+     ]
+    },
+    {
+     "point": "3:magic-squares",
+     "types": [
+      "G3-349"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE2.20"
      ]
     },
     {
@@ -11488,8 +12300,8 @@
    "subject": "math",
    "title": "Les tables de multiplication",
    "metaTitle": "Maths CE2 : Les tables de multiplication | Séquence",
-   "metaDescription": "Maths CE2 : 8 leçons, 21 séances sur 5 semaines, pour les tables de 3 à 9, la table de Pythagore, multiplier par 10, décomposer.",
-   "weeks": 5,
+   "metaDescription": "Maths CE2 : {L} leçons sur {W} semaines pour les tables de 3 à 9, la table de Pythagore et les produits à savoir par cœur.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "3:mult-number-line",
@@ -11549,6 +12361,104 @@
      "types": [
       "G3-483"
      ]
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#produits-a-savoir-par-coeur",
+     "types": [
+      "G3-184"
+     ],
+     "tool": "baking-tray",
+     "activity": null,
+     "standards": [
+      "M.CE2.22"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr3-multiplier-de-grands-nombres",
+   "slug": "multiplier-de-grands-nombres-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Multiplier de grands nombres : calcul mental et multiplication posée",
+   "metaTitle": "Maths CE2 : Multiplier de grands nombres | Séquence",
+   "metaDescription": "Maths CE2 : {L} leçons sur {W} semaines pour multiplier par 10, 100, 4 et 8, couper un nombre en deux et poser une multiplication à un, puis deux chiffres.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "3:multiply-multiples-of-10",
+     "id": "3:multiply-multiples-of-10#dix-cent-et-dizaines",
+     "types": [
+      "G3-635"
+     ],
+     "tool": "place-value-lab",
+     "activity": null,
+     "standards": [
+      "M.CE2.23",
+      "M.CE2.27"
+     ]
+    },
+    {
+     "point": "3:clever-calculating",
+     "id": "3:clever-calculating#multiplier-par-4-et-par-8",
+     "types": [
+      "G3-174"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE2.26"
+     ]
+    },
+    {
+     "point": "3:multiply-in-steps",
+     "id": "3:multiply-in-steps#dizaines-et-unites",
+     "types": [
+      "G3-636"
+     ],
+     "tool": "baking-tray",
+     "activity": null,
+     "standards": [
+      "M.CE2.28"
+     ]
+    },
+    {
+     "point": "3:written-multiplication",
+     "id": "3:written-multiplication#par-un-chiffre",
+     "types": [
+      "G3-989"
+     ],
+     "tool": null,
+     "activity": null,
+     "core": {
+      "G3-989": 1
+     },
+     "noEasy": [
+      "G3-989"
+     ],
+     "noHard": [
+      "G3-989"
+     ],
+     "standards": [
+      "M.CE2.19"
+     ]
+    },
+    {
+     "point": "3:written-multiplication",
+     "id": "3:written-multiplication#par-deux-chiffres",
+     "types": [
+      "G3-989"
+     ],
+     "tool": null,
+     "activity": null,
+     "noEasy": [
+      "G3-989"
+     ],
+     "standards": [
+      "M.CE2.19"
+     ]
     }
    ]
   },
@@ -11560,8 +12470,8 @@
    "subject": "math",
    "title": "La division",
    "metaTitle": "Maths CE2 : La division | Séquence",
-   "metaDescription": "Maths CE2 : 5 leçons, 13 séances sur 3 semaines, pour le sens de la division (partage et groupement) et le signe « : », le facteur manquant, la division avec reste.",
-   "weeks": 3,
+   "metaDescription": "Maths CE2 : {L} leçons sur {W} semaines pour le sens de la division (partage et groupement), le facteur manquant et la division avec reste.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "3:division-sharing",
@@ -11608,9 +12518,21 @@
    "subject": "math",
    "title": "Résoudre des problèmes : quatre opérations et diagrammes",
    "metaTitle": "Maths CE2 : Problèmes et diagrammes | Séquence",
-   "metaDescription": "Maths CE2 : 8 leçons, 16 séances sur 4 semaines, pour problèmes multiplicatifs, en deux étapes et mixtes, diagrammes en barres.",
-   "weeks": 4,
+   "metaDescription": "Maths CE2 : {L} leçons sur {W} semaines pour les problèmes des quatre opérations, « fois plus », les dénombrements, les tableaux et les diagrammes.",
+   "weeks": 7,
    "lessons": [
+    {
+     "point": "3:word-problems-with-sketch",
+     "id": "3:word-problems-with-sketch#grands-nombres-et-schemas",
+     "types": [
+      "G3-175"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE2.29"
+     ]
+    },
     {
      "point": "3:muldiv-word-problems",
      "types": [
@@ -11625,6 +12547,18 @@
      "types": [
       "G3-374",
       "G3-376"
+     ]
+    },
+    {
+     "point": "3:times-as-many",
+     "id": "3:times-as-many#fois-plus-fois-moins",
+     "types": [
+      "G3-910"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE2.33"
      ]
     },
     {
@@ -11645,6 +12579,29 @@
      "id": "3:muldiv-word-problems#problemes-donnees-2",
      "types": [
       "G3-375"
+     ]
+    },
+    {
+     "point": "3:count-all-possibilities",
+     "id": "3:count-all-possibilities#tableau-et-arbre",
+     "types": [
+      "G3-646"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE2.34"
+     ]
+    },
+    {
+     "point": "3:two-way-table",
+     "types": [
+      "G3-183"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE2.76"
      ]
     },
     {
@@ -11677,8 +12634,8 @@
    "subject": "math",
    "title": "L'heure et les durées",
    "metaTitle": "Maths CE2 : L'heure et les durées | Séquence",
-   "metaDescription": "Maths CE2 : 6 leçons, 16 séances sur 4 semaines, pour lire l'heure à la minute près, placer les aiguilles, durées écoulées.",
-   "weeks": 4,
+   "metaDescription": "Maths CE2 : {L} leçons sur {W} semaines pour lire l'heure à la minute près, placer les aiguilles et calculer des durées.",
+   "weeks": 7,
    "lessons": [
     {
      "point": "2:time-5-min-quarter",
@@ -11730,13 +12687,25 @@
    "subject": "math",
    "title": "Masses, contenances, graduations et monnaie",
    "metaTitle": "Maths CE2 : Masses, contenances et monnaie | Séquence",
-   "metaDescription": "Maths CE2 : 5 leçons, 13 séances sur 3 semaines : lire des graduations (thermomètre, balance, verre doseur en décilitres), résoudre des problèmes de monnaie en centimes.",
-   "weeks": 3,
+   "metaDescription": "Maths CE2 : {L} leçons sur {W} semaines pour gramme, kilogramme et tonne, litre, décilitre et centilitre, la température et les prix à virgule.",
+   "weeks": 9,
    "lessons": [
     {
      "point": "3:thermometer",
      "types": [
       "G3-345"
+     ]
+    },
+    {
+     "point": "3:weights-benchmarks-weighing",
+     "types": [
+      "G3-294"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE2.49",
+      "M.CE2.50"
      ]
     },
     {
@@ -11748,9 +12717,44 @@
      ]
     },
     {
+     "point": "3:gram-kilogram-tonne",
+     "types": [
+      "G3-178"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE2.45",
+      "M.CE2.46",
+      "M.CE2.47",
+      "M.CE2.48"
+     ]
+    },
+    {
+     "point": "3:weight-word-problems",
+     "types": [
+      "G3-295"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
      "point": "2:read-jugs",
      "types": [
       "G2-503"
+     ]
+    },
+    {
+     "point": "3:litre-decilitre-centilitre",
+     "types": [
+      "G3-180"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE2.51",
+      "M.CE2.52",
+      "M.CE2.53"
      ]
     },
     {
@@ -11767,6 +12771,19 @@
      "types": [
       "G2-295"
      ]
+    },
+    {
+     "point": "3:add-subtract-prices",
+     "types": [
+      "G3-181"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE2.54",
+      "M.CE2.55",
+      "M.CE2.56"
+     ]
     }
    ]
   },
@@ -11776,15 +12793,69 @@
    "status": "live",
    "grade": "3",
    "subject": "math",
-   "title": "Périmètre et figures planes",
-   "metaTitle": "Maths CE2 : Périmètre et figures planes | Séquence",
-   "metaDescription": "Maths CE2 : 4 leçons, 11 séances sur 3 semaines, pour le périmètre, comparer des périmètres, l'angle droit, reconnaître carré et rectangle à l'équerre.",
-   "weeks": 3,
+   "title": "Longueurs, périmètre et figures planes",
+   "metaTitle": "Maths CE2 : Longueurs, périmètre, figures | Séquence",
+   "metaDescription": "Maths CE2 : {L} leçons sur {W} semaines pour les unités du millimètre au kilomètre, le périmètre, l'angle droit et le programme de construction.",
+   "weeks": 9,
    "lessons": [
+    {
+     "point": "3:convert-and-order-quantities",
+     "id": "3:convert-and-order-quantities#metre-au-millimetre",
+     "types": [
+      "G3-176"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE2.35",
+      "M.CE2.36",
+      "M.CE2.38",
+      "M.CE2.39"
+     ]
+    },
+    {
+     "point": "3:choose-length-unit",
+     "types": [
+      "G3-177"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE2.37",
+      "M.CE2.40",
+      "M.CE2.41"
+     ]
+    },
+    {
+     "point": "3:kilometres-and-metres",
+     "id": "3:kilometres-and-metres#mille-metres",
+     "types": [
+      "G3-639"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE2.35",
+      "M.CE2.36"
+     ]
+    },
     {
      "point": "3:perimeter",
      "types": [
       "G3-337"
+     ]
+    },
+    {
+     "point": "3:perimeter",
+     "id": "3:perimeter#mesurer-et-reporter",
+     "types": [
+      "G3-179"
+     ],
+     "tool": "unroll-tape",
+     "activity": null,
+     "standards": [
+      "M.CE2.43",
+      "M.CE2.44"
      ]
     },
     {
@@ -11805,6 +12876,19 @@
      "types": [
       "G3-340"
      ]
+    },
+    {
+     "point": "3:construction-program",
+     "types": [
+      "G3-182"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE2.67",
+      "M.CE2.70",
+      "M.CE2.71"
+     ]
     }
    ]
   },
@@ -11816,8 +12900,8 @@
    "subject": "math",
    "title": "La symétrie",
    "metaTitle": "Maths CE2 : La symétrie | Séquence",
-   "metaDescription": "Maths CE2 : 5 leçons, 13 séances sur 3 semaines, pour reconnaître un axe de symétrie par pliage, compléter une figure sur quadrillage.",
-   "weeks": 3,
+   "metaDescription": "Maths CE2 : {L} leçons sur {W} semaines pour reconnaître un axe de symétrie par pliage et compléter une figure sur quadrillage.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "2:symmetry-line",
@@ -11858,6 +12942,99 @@
    ]
   },
   {
+   "id": "fr3-solides-patrons",
+   "slug": "solides-et-patrons-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Les solides et leurs patrons",
+   "metaTitle": "Maths CE2 : Les solides et leurs patrons | Séquence",
+   "metaDescription": "Maths CE2 : {L} leçons sur {W} semaines pour nommer et décrire les solides, compter faces, arêtes et sommets, reconnaître et tracer un patron.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "3:faces-edges-vertices",
+     "id": "3:faces-edges-vertices#nommer-les-solides",
+     "types": [
+      "G3-911"
+     ],
+     "tool": null,
+     "activity": null,
+     "core": {
+      "G3-911": 1
+     },
+     "noEasy": [
+      "G3-911"
+     ],
+     "noHard": [
+      "G3-911"
+     ],
+     "standards": [
+      "M.CE2.61",
+      "M.CE2.62",
+      "M.CE2.63",
+      "M.CE2.64"
+     ]
+    },
+    {
+     "point": "3:faces-edges-vertices",
+     "id": "3:faces-edges-vertices#compter-et-deviner",
+     "types": [
+      "G3-911"
+     ],
+     "tool": null,
+     "activity": null,
+     "noEasy": [
+      "G3-911"
+     ],
+     "standards": [
+      "M.CE2.61",
+      "M.CE2.62",
+      "M.CE2.63",
+      "M.CE2.64"
+     ]
+    },
+    {
+     "point": "3:cube-nets-and-tipping",
+     "id": "3:cube-nets-and-tipping#patron-du-cube",
+     "types": [
+      "G3-994"
+     ],
+     "tool": null,
+     "activity": null,
+     "core": {
+      "G3-994": 1
+     },
+     "noEasy": [
+      "G3-994"
+     ],
+     "noHard": [
+      "G3-994"
+     ],
+     "standards": [
+      "M.CE2.65",
+      "M.CE2.66"
+     ]
+    },
+    {
+     "point": "3:cube-nets-and-tipping",
+     "id": "3:cube-nets-and-tipping#faces-opposees-et-pave",
+     "types": [
+      "G3-994"
+     ],
+     "tool": null,
+     "activity": null,
+     "noEasy": [
+      "G3-994"
+     ],
+     "standards": [
+      "M.CE2.65",
+      "M.CE2.66"
+     ]
+    }
+   ]
+  },
+  {
    "id": "fr3-fractions",
    "slug": "les-fractions-ce2",
    "status": "live",
@@ -11865,8 +13042,8 @@
    "subject": "math",
    "title": "Les fractions",
    "metaTitle": "Maths CE2 : Les fractions | Séquence",
-   "metaDescription": "Maths CE2 : 5 leçons, 12 séances sur 3 semaines, pour fractions sur la droite graduée, les demis, fractions égales, fraction d'une collection.",
-   "weeks": 3,
+   "metaDescription": "Maths CE2 : {L} leçons sur {W} semaines pour les fractions sur la droite graduée, les fractions égales, additionner et soustraire des fractions.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "3:fraction-number-line",
@@ -11899,6 +13076,18 @@
      "point": "3:fraction-of-set",
      "types": [
       "G3-320"
+     ]
+    },
+    {
+     "point": "3:fractions-sums-of-unit-fractions",
+     "id": "3:fractions-sums-of-unit-fractions#additionner-et-soustraire",
+     "types": [
+      "G3-912"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "M.CE2.14"
      ]
     }
    ]
@@ -12112,8 +13301,8 @@
     "frk-motifs",
     "frk-suite-des-nombres",
     "frk-problemes",
-    "frk-trier-representer",
-    "frk-solides-assemblages"
+    "frk-solides-assemblages",
+    "frk-trier-representer"
    ]
   },
   {
@@ -12153,14 +13342,14 @@
     "fr1-nombres-jusqu-a-10",
     "fr1-espace-figures-planes",
     "fr1-nombres-jusqu-a-20",
+    "fr1-solides-suites-donnees",
     "fr1-calculer-jusqu-a-20",
     "fr1-tables-addition",
     "fr1-longueurs-et-heures",
     "fr1-nombres-jusqu-a-100",
-    "fr1-monnaie",
     "fr1-calculer-jusqu-a-100",
-    "fr1-problemes",
-    "fr1-solides-suites-donnees"
+    "fr1-monnaie",
+    "fr1-problemes"
    ]
   },
   {
@@ -12225,15 +13414,15 @@
    "metaDescription": "{units} séquences de maths en CE1 dans l'ordre de l'année, environ {weeks} semaines, avec les séances et les fiches de chaque séquence.",
    "units": [
     "fr2-tables-addition",
+    "fr2-figures-solides",
     "fr2-nombres-jusqu-a-1000",
     "fr2-additionner-soustraire-100",
-    "fr2-problemes-100",
-    "fr2-calcul-pose-1000",
-    "fr2-figures-solides",
-    "fr2-multiplication",
-    "fr2-pair-impair-fractions",
     "fr2-longueurs-masses",
+    "fr2-problemes-100",
+    "fr2-multiplication",
     "fr2-heure-monnaie",
+    "fr2-calcul-pose-1000",
+    "fr2-pair-impair-fractions",
     "fr2-donnees-quadrillages"
    ]
   },
@@ -12247,15 +13436,17 @@
    "metaDescription": "{units} séquences de maths en CE2 dans l'ordre de l'année, environ {weeks} semaines, avec les séances et les fiches de chaque séquence.",
    "units": [
     "fr3-nombres-jusqu-a-10000",
-    "fr3-calcul-pose",
-    "fr3-tables-multiplication",
-    "fr3-division",
-    "fr3-problemes-donnees",
     "fr3-heure-durees",
-    "fr3-grandeurs-monnaie",
+    "fr3-calcul-pose",
     "fr3-perimetre-figures",
+    "fr3-tables-multiplication",
     "fr3-symetrie",
-    "fr3-fractions"
+    "fr3-multiplier-de-grands-nombres",
+    "fr3-division",
+    "fr3-grandeurs-monnaie",
+    "fr3-problemes-donnees",
+    "fr3-fractions",
+    "fr3-solides-patrons"
    ]
   }
  ],

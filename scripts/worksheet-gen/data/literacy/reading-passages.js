@@ -833,10 +833,10 @@ const READING_PASSAGES = {
     {
       "id": "fr-p1",
       "title": "Le chat de Léa",
-      "text": "Léa a un petit chat gris qui s'appelle Mimi. Chaque matin, Mimi boit de l'eau dans un bol bleu, près de la fenêtre de la cuisine. Ensuite, il va dormir sur le canapé du salon.",
+      "text": "Léa a un petit chat gris qui s’appelle Mimi. Chaque matin, Mimi boit de l’eau dans un bol bleu, près de la fenêtre de la cuisine. Ensuite, il va dormir sur le canapé du salon.",
       "questions": [
         {
-          "q": "Comment s'appelle le chat de Léa ?",
+          "q": "Comment s’appelle le chat de Léa ?",
           "choices": [
             "Mimi",
             "Gribouille",
@@ -857,7 +857,7 @@ const READING_PASSAGES = {
           "q": "Que peut-on dire du chat de Léa ?",
           "choices": [
             "Il vit dans la maison",
-            "Il n'aime pas dormir",
+            "Il n’aime pas dormir",
             "Il vit dehors, dans la rue"
           ],
           "correct": 0
@@ -867,7 +867,7 @@ const READING_PASSAGES = {
     {
       "id": "fr-p2",
       "title": "Le vélo de Hugo",
-      "text": "Hugo a reçu un vélo rouge pour son anniversaire. Samedi, il va au parc avec son papa pour s'entraîner. Au début, Hugo tombe deux fois dans l'herbe. Son papa tient la selle et l'encourage. À la fin de l'après-midi, Hugo roule tout seul et il est très fier.",
+      "text": "Hugo a reçu un vélo rouge pour son anniversaire. Samedi, il va au parc avec son papa pour s’entraîner. Au début, Hugo tombe deux fois dans l’herbe. Son papa tient la selle et l’encourage. À la fin de l’après-midi, Hugo roule tout seul et il est très fier.",
       "questions": [
         {
           "q": "De quelle couleur est le vélo de Hugo ?",
@@ -879,7 +879,7 @@ const READING_PASSAGES = {
           "correct": 2
         },
         {
-          "q": "Combien de fois Hugo tombe-t-il dans l'herbe ?",
+          "q": "Combien de fois Hugo tombe-t-il dans l’herbe ?",
           "choices": [
             "Deux fois",
             "Trois fois",
@@ -890,9 +890,9 @@ const READING_PASSAGES = {
         {
           "q": "Pourquoi Hugo est-il fier à la fin ?",
           "choices": [
-            "Parce qu'il a gagné une course",
-            "Parce qu'il roule sans aide",
-            "Parce qu'il a un nouveau casque"
+            "Parce qu’il a gagné une course",
+            "Parce qu’il roule sans aide",
+            "Parce qu’il a un nouveau casque"
           ],
           "correct": 1
         }
@@ -949,7 +949,7 @@ const READING_PASSAGES = {
         {
           "q": "Où le crabe se cache-t-il ?",
           "choices": [
-            "Dans l'eau",
+            "Dans l’eau",
             "Sous un rocher",
             "Dans un seau"
           ],
@@ -968,11 +968,11 @@ const READING_PASSAGES = {
     },
     {
       "id": "fr-p5-escargot",
-      "title": "L'escargot du potager",
-      "text": "Dans le potager de Papi, un escargot se promène sur une feuille de salade. Après la pluie, il sort sa petite tête et avance tout doucement. Papi le pose près des fraises, mais l'escargot préfère retourner sur la salade.",
+      "title": "L’escargot du potager",
+      "text": "Dans le potager de Papi, un escargot se promène sur une feuille de salade. Après la pluie, il sort sa petite tête et avance tout doucement. Papi le pose près des fraises, mais l’escargot préfère retourner sur la salade.",
       "questions": [
         {
-          "q": "Où se promène l'escargot ?",
+          "q": "Où se promène l’escargot ?",
           "choices": [
             "Sur une feuille de salade",
             "Sur une carotte",
@@ -981,7 +981,7 @@ const READING_PASSAGES = {
           "correct": 0
         },
         {
-          "q": "Quand l'escargot sort-il sa tête ?",
+          "q": "Quand l’escargot sort-il sa tête ?",
           "choices": [
             "Quand il fait très chaud",
             "Après la pluie",
@@ -990,7 +990,7 @@ const READING_PASSAGES = {
           "correct": 1
         },
         {
-          "q": "Comment est l'escargot ?",
+          "q": "Comment est l’escargot ?",
           "choices": [
             "Il est lent",
             "Il est rapide",
@@ -1060,9 +1060,9 @@ const READING_PASSAGES = {
         {
           "q": "Pourquoi portent-elles le panier ensemble ?",
           "choices": [
-            "Parce qu'il est très lourd",
-            "Parce qu'il pleut",
-            "Parce qu'il est cassé au fond"
+            "Parce qu’il est très lourd",
+            "Parce qu’il pleut",
+            "Parce qu’il est cassé au fond"
           ],
           "correct": 0
         }
@@ -1070,8 +1070,8 @@ const READING_PASSAGES = {
     },
     {
       "id": "fr-p8-spectacle",
-      "title": "Le spectacle de l'école",
-      "text": "Vendredi, c'est le grand spectacle de l'école. Depuis un mois, la classe de Malo répète une danse et deux chansons. Malo a un peu le trac : il doit dire la première phrase, tout seul, devant tout le monde. Le soir, la salle est pleine. Quand le rideau s'ouvre, Malo respire un grand coup et parle d'une voix claire. Les parents applaudissent très fort. Après le spectacle, la maîtresse félicite toute la classe, et Malo sourit jusqu'aux oreilles : il est fier de lui.",
+      "title": "Le spectacle de l’école",
+      "text": "Vendredi, c’est le grand spectacle de l’école. Depuis un mois, la classe de Malo répète une danse et deux chansons. Malo a un peu le trac : il doit dire la première phrase, tout seul, devant tout le monde. Le soir, la salle est pleine. Quand le rideau s’ouvre, Malo respire un grand coup et parle d’une voix claire. Les parents applaudissent très fort. Après le spectacle, la maîtresse félicite toute la classe, et Malo sourit jusqu’aux oreilles : il est fier de lui.",
       "questions": [
         {
           "q": "Que doit faire Malo tout seul ?",

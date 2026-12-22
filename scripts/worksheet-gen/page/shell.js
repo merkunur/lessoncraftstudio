@@ -46,6 +46,8 @@ const CHROME = {
 };
 
 const ATTRIBUTION = 'Made with LessonCraftStudio.com';
+const ATTRIBUTION_BY_LOC = { fr: 'Créé avec LessonCraftStudio.com' };   // (fr-defects, 2026-12-22: the only English line of a French page)
+const attribution = (locale) => ATTRIBUTION_BY_LOC[String(locale || '').slice(0, 2)] || ATTRIBUTION;
 
 // Small white star inside the coral instruction badge (a friendly "look here").
 const INSTRUCTION_BADGE_SVG =
@@ -114,7 +116,7 @@ ${isFr(locale) ? frTypoHtml(x.bodyHtml) : x.bodyHtml}
   </main>
   <footer class="ws-foot">
     <span class="ws-foot-rule"></span>
-    <span>${esc(ATTRIBUTION)}</span>
+    <span>${esc(attribution(locale))}</span>
     <span class="ws-foot-rule"></span>
   </footer>
 </div>`).join('');
@@ -148,7 +150,7 @@ ${isFr(locale) ? frTypoHtml(bodyHtml) : bodyHtml}
   </main>
   <footer class="ws-foot">
     <span class="ws-foot-rule"></span>
-    <span>${esc(ATTRIBUTION)}</span>
+    <span>${esc(attribution(locale))}</span>
     <span class="ws-foot-rule"></span>
   </footer>
 </div>${extra}

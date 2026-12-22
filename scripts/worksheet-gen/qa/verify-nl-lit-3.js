@@ -19,6 +19,8 @@
  *   6 poisons    every check fed a broken page must fail; a clean page must pass
  *
  *   node scripts/worksheet-gen/qa/verify-nl-lit-3.js [--seeds=400] [--only=G3-101,…] [--no-render] [--render-ids=…] [--no-poison] [--words=<file>]
+ *   node scripts/daily/render-slot.js -- node scripts/worksheet-gen/qa/verify-nl-lit-3.js --heights [--only=…]   only the page height: every page of the wave file,
+ *   built with the wave's own copies, measured in the browser (620-740 px). Run it after EVERY change of a text or a layout.
  */
 'use strict';
 const fs = require('fs'), path = require('path');
@@ -223,7 +225,23 @@ function tells(T) {
   for (const [f, [a, n, z]] of Object.entries(T.len)) { const k = Number(f.split('|')[3]), top = k === 2 ? 0.75 : 0.62; if (n >= 120 && !FIXED.test(f) && !LENOK.test(f)) { ok(a / n < top, `the right option is the only longest one in ${Math.round((a / n) * 100)} % (${f})`); ok(z / n < top, `the right option is the only shortest one in ${Math.round((z / n) * 100)} % (${f})`); } }
 }
 
+/** the height of every page the wave makes (all types, levels and copies), with the page check of the generator itself; two poisons */
+async function heights() {
+  const puppeteer = require(require.resolve('puppeteer', { paths: [WG] })), { buildPage } = require(path.join(WG, 'page', 'shell.js')), W = J(path.join(WG, 'waves', 'wave-yjd-nl.json'));
+  const F = path.join(require('os').tmpdir(), `heights-nl-lit-3-${process.pid}.html`), url = require('url').pathToFileURL(F).href, browser = await puppeteer.launch({ headless: 'new' }), pg = await browser.newPage(); let n = 0, low = 999, high = 0;
+  await pg.setViewport({ width: 703, height: 945, deviceScaleFactor: 2 });
+  const look = async (id, lv, q) => { const t = types[id], r = t.build({ theme: null, difficulty: lv, locale: 'nl', unit: null }, { rng: makeRng(instanceSeed({ typeId: id, theme: null, difficulty: lv, seedEpoch: W.seedEpoch, variant: q.seedVariant, unit: null })), variant: q.copy, seedVariant: q.seedVariant }), s = withLevelInstruction(resolveStrings(id, 'nl', t), id, lv, 'nl'); fs.writeFileSync(F, buildPage({ title: s.printTitle || s.title, instruction: s.instruction, bodyHtml: r.bodyHtml, locale: 'nl', pageSize: 'a4', ...(r.extraPages ? { extraPages: r.extraPages } : {}) })); await pg.goto(url, { waitUntil: 'load' }); await pg.evaluate(() => document.fonts.ready); };
+  const stack = () => pg.evaluate(() => { const R = document.querySelector('[data-dk]'), top = R.getBoundingClientRect().top; return Math.round(Math.max(...[...R.querySelectorAll('[data-dk-box], svg, img')].map((e) => e.getBoundingClientRect()).filter((r) => r.width > 1 && r.height > 1).map((r) => r.bottom)) - top); });
+  try {
+    for (const id of W.types.filter((k) => IDS.includes(k))) for (const lv of [1, 2, 3]) for (const q of W.levels[id][lv]) { await look(id, lv, q); const h = await stack(); n++; low = Math.min(low, h); high = Math.max(high, h); const f = await types[id].verify(pg); if (!(h >= 620 && h <= 740) && !f.some((x) => /stack/.test(x))) f.push(`the stack is ${h} px (620-740)`); ok(!f.length, `${id} L${lv} copy ${q.copy}: ${f.slice(0, 3).join('; ')}`); }
+    const id = W.types.filter((k) => IDS.includes(k))[0], q = W.levels[id][1][0], P = async (name, fn) => { await look(id, 1, q); const c = await types[id].verify(pg); await pg.evaluate(fn); const f = await types[id].verify(pg); const hit = !c.length && f.some((x) => /the stack is/.test(x)); ok(hit, `poison not killed: ${name}`); return hit; };
+    const k = [await P('a page too tall', () => { const d = document.createElement('div'); d.setAttribute('data-dk-box', ''); d.style.cssText = 'height:200px;width:90px;flex:none'; document.querySelector('[data-dk]').appendChild(d); }), await P('a page too short', () => { const r = document.querySelector('[data-dk]'); r.style.minHeight = '0'; [...r.children].filter((c) => c.tagName !== 'STYLE').slice(1).forEach((c) => c.remove()); })];
+    console.log(`heights: ${n} pages measured, ${low}-${high} px; poisons ${k.filter(Boolean).length}/2 killed`);
+  } finally { await browser.close(); fs.rmSync(F, { force: true }); }
+  console.log(fails ? `verify-nl-lit-3 --heights: ${fails} fault(s)` : 'verify-nl-lit-3 --heights: all pages fit'); process.exit(fails ? 1 : 0);
+}
 (async () => {
+  if (args.includes('--heights')) return heights();
   registry(); console.log(`registry: ${IDS.length} types, ${fails} faults`);
   for (const id of IDS) if (STR[id] && types[id]) { const s = STR[id]; stressed(id + ' strings', id, [s.title, ...[1, 2, 3].map((l) => withLevelInstruction(resolveStrings(id, 'nl', types[id]), id, l, 'nl').instruction), (types[id].skillSentence || {}).nl.full].join(' ')); }
   const T = { pos: {}, len: {}, vijf: {} }; let built = 0, A = {}, last = '';
@@ -278,7 +296,7 @@ function tells(T) {
     const OUTD = path.join(require('os').tmpdir(), 'verify-nl-lit-3-' + process.pid); fs.mkdirSync(OUTD, { recursive: true });
     let browser = await puppeteer.launch({ headless: 'new' }), pg = await browser.newPage(), rendered = 0;
     const clipped = () => pg.evaluate(() => { const out = []; for (const el of document.querySelectorAll('main.ws-body *')) { if (el.closest('svg')) continue; const cs = getComputedStyle(el); if (cs.whiteSpace !== 'nowrap' || cs.display === 'inline' || !el.clientWidth) continue; if (el.scrollWidth > el.clientWidth + 2) out.push(`a one-line text cut off: "${(el.textContent || '').trim().slice(0, 50)}"`); } return out.slice(0, 3); });
-    const shot = async (id, lv, v) => renderInstance({ type: types[id], theme: null, unit: null, difficulty: lv, locale: 'nl', strings: withLevelInstruction(resolveStrings(id, 'nl', types[id]), id, lv, 'nl'), variant: v, page: pg, outDir: OUTD, baseName: 'page' });
+    const shot = async (id, lv, v) => renderInstance({ type: types[id], theme: null, unit: null, difficulty: lv, locale: 'nl', strings: withLevelInstruction(resolveStrings(id, 'nl', types[id]), id, lv, 'nl'), variant: v, seedVariant: v, page: pg, outDir: OUTD, baseName: 'page' });
     try {
       for (const id of IDS.filter((k) => !RENDER_IDS.length || RENDER_IDS.includes(k))) for (const lv of [1, 2, 3]) for (const v of [1, 2, 3, 4, 5]) {
         let r, err; for (let go = 0; go < 3; go++) { err = null; try { r = await shot(id, lv, v); } catch (e) { err = e; if (!/clos|detach|crash/i.test(e.message)) break; try { await browser.close(); } catch (x) { /* gone */ } browser = await puppeteer.launch({ headless: 'new' }); pg = await browser.newPage(); continue; } break; }
@@ -300,5 +318,6 @@ function tells(T) {
   }
   if (!NO_POISON && !ONLY.length) console.log(`poisons: ${killed}/${poisons} killed; controls: ${clean}/${controls} clean`);
   for (const [k, n] of seenMsg) if (n > 1 && seenMsg.size < 30) console.log(`  x${n} ${k.slice(0, 110)}`);
+  if (NO_RENDER) console.log('NOT measured: the page height (run --heights before the batch is handed over)');
   console.log(fails ? `verify-nl-lit-3: ${fails} fault(s)` : 'verify-nl-lit-3: all checks pass'); process.exit(fails ? 1 : 0);
 })().catch((e) => { console.error(e); process.exit(2); });

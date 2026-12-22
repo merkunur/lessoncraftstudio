@@ -4,7 +4,7 @@
   {
    "id": "mas-early",
    "slug": "vikartime-matematikk-skolestart-starten-av-skolearet",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "early",
    "form": "lesson",
@@ -42,7 +42,7 @@
   {
    "id": "mas-middle",
    "slug": "vikartime-matematikk-skolestart-midten-av-skolearet",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "middle",
    "form": "lesson",
@@ -80,7 +80,7 @@
   {
    "id": "mas-late",
    "slug": "vikartime-matematikk-skolestart-slutten-av-skolearet",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "late",
    "form": "lesson",
@@ -118,7 +118,7 @@
   {
    "id": "ma1-early",
    "slug": "vikartime-matematikk-1-trinn-starten-av-skolearet",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "early",
    "form": "lesson",
@@ -156,7 +156,7 @@
   {
    "id": "ma1-middle",
    "slug": "vikartime-matematikk-1-trinn-midten-av-skolearet",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "middle",
    "form": "lesson",
@@ -194,7 +194,7 @@
   {
    "id": "ma1-late",
    "slug": "vikartime-matematikk-1-trinn-slutten-av-skolearet",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "late",
    "form": "lesson",
@@ -232,7 +232,7 @@
   {
    "id": "ma2-early",
    "slug": "vikartime-matematikk-2-trinn-starten-av-skolearet",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "early",
    "form": "lesson",
@@ -270,7 +270,7 @@
   {
    "id": "ma2-middle",
    "slug": "vikartime-matematikk-2-trinn-midten-av-skolearet",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "middle",
    "form": "lesson",
@@ -308,7 +308,7 @@
   {
    "id": "ma2-late",
    "slug": "vikartime-matematikk-2-trinn-slutten-av-skolearet",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "late",
    "form": "lesson",
@@ -346,7 +346,7 @@
   {
    "id": "ma3-early",
    "slug": "vikartime-matematikk-3-trinn-starten-av-skolearet",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "early",
    "form": "lesson",
@@ -384,7 +384,7 @@
   {
    "id": "ma3-middle",
    "slug": "vikartime-matematikk-3-trinn-midten-av-skolearet",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "middle",
    "form": "lesson",
@@ -422,7 +422,7 @@
   {
    "id": "ma3-late",
    "slug": "vikartime-matematikk-3-trinn-slutten-av-skolearet",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "late",
    "form": "lesson",
@@ -460,7 +460,7 @@
   {
    "id": "mas-uke-1",
    "slug": "vikartime-matematikk-skolestart-uke-1",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 1,
@@ -492,14 +492,15 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:mazes",
-     "type": "K-405"
+     "type": "K-405",
+     "title": "Hjelp musa fram til gresskaret"
     }
    ]
   },
   {
    "id": "mas-uke-2",
    "slug": "vikartime-matematikk-skolestart-uke-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 2,
@@ -538,7 +539,7 @@
   {
    "id": "mas-uke-3",
    "slug": "vikartime-matematikk-skolestart-uke-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 3,
@@ -570,14 +571,15 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:mazes",
-     "type": "K-405"
+     "type": "K-405",
+     "title": "Hjelp kamelen fram til palmen"
     }
    ]
   },
   {
    "id": "mas-uke-4",
    "slug": "vikartime-matematikk-skolestart-uke-4",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 4,
@@ -616,7 +618,7 @@
   {
    "id": "mas-uke-5",
    "slug": "vikartime-matematikk-skolestart-uke-5",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 5,
@@ -656,7 +658,7 @@
   {
    "id": "mas-uke-6",
    "slug": "vikartime-matematikk-skolestart-uke-6",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 6,
@@ -695,7 +697,7 @@
   {
    "id": "mas-uke-7",
    "slug": "vikartime-matematikk-skolestart-uke-7",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 7,
@@ -735,7 +737,7 @@
   {
    "id": "mas-uke-8",
    "slug": "vikartime-matematikk-skolestart-uke-8",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 8,
@@ -774,7 +776,7 @@
   {
    "id": "mas-uke-9",
    "slug": "vikartime-matematikk-skolestart-uke-9",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 9,
@@ -813,7 +815,7 @@
   {
    "id": "mas-uke-10",
    "slug": "vikartime-matematikk-skolestart-uke-10",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 10,
@@ -852,7 +854,7 @@
   {
    "id": "mas-uke-11",
    "slug": "vikartime-matematikk-skolestart-uke-11",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 11,
@@ -891,7 +893,7 @@
   {
    "id": "mas-uke-12",
    "slug": "vikartime-matematikk-skolestart-uke-12",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 12,
@@ -930,7 +932,7 @@
   {
    "id": "mas-uke-13",
    "slug": "vikartime-matematikk-skolestart-uke-13",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 13,
@@ -969,7 +971,7 @@
   {
    "id": "mas-uke-14",
    "slug": "vikartime-matematikk-skolestart-uke-14",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 14,
@@ -1008,7 +1010,7 @@
   {
    "id": "mas-uke-15",
    "slug": "vikartime-matematikk-skolestart-uke-15",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 15,
@@ -1048,7 +1050,7 @@
   {
    "id": "mas-uke-16",
    "slug": "vikartime-matematikk-skolestart-uke-16",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 16,
@@ -1087,7 +1089,7 @@
   {
    "id": "mas-uke-17",
    "slug": "vikartime-matematikk-skolestart-uke-17",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 17,
@@ -1127,7 +1129,7 @@
   {
    "id": "mas-uke-18",
    "slug": "vikartime-matematikk-skolestart-uke-18",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 18,
@@ -1166,7 +1168,7 @@
   {
    "id": "mas-uke-19",
    "slug": "vikartime-matematikk-skolestart-uke-19",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 19,
@@ -1205,7 +1207,7 @@
   {
    "id": "mas-uke-20",
    "slug": "vikartime-matematikk-skolestart-uke-20",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 20,
@@ -1244,7 +1246,7 @@
   {
    "id": "mas-uke-21",
    "slug": "vikartime-matematikk-skolestart-uke-21",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 21,
@@ -1284,7 +1286,7 @@
   {
    "id": "mas-uke-22",
    "slug": "vikartime-matematikk-skolestart-uke-22",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 22,
@@ -1323,7 +1325,7 @@
   {
    "id": "mas-uke-23",
    "slug": "vikartime-matematikk-skolestart-uke-23",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 23,
@@ -1363,7 +1365,7 @@
   {
    "id": "mas-uke-24",
    "slug": "vikartime-matematikk-skolestart-uke-24",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 24,
@@ -1402,7 +1404,7 @@
   {
    "id": "mas-uke-25",
    "slug": "vikartime-matematikk-skolestart-uke-25",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 25,
@@ -1441,7 +1443,7 @@
   {
    "id": "mas-uke-26",
    "slug": "vikartime-matematikk-skolestart-uke-26",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 26,
@@ -1480,7 +1482,7 @@
   {
    "id": "mas-uke-27",
    "slug": "vikartime-matematikk-skolestart-uke-27",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 27,
@@ -1519,7 +1521,7 @@
   {
    "id": "mas-uke-28",
    "slug": "vikartime-matematikk-skolestart-uke-28",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 28,
@@ -1558,7 +1560,7 @@
   {
    "id": "mas-uke-29",
    "slug": "vikartime-matematikk-skolestart-uke-29",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 29,
@@ -1597,7 +1599,7 @@
   {
    "id": "mas-uke-30",
    "slug": "vikartime-matematikk-skolestart-uke-30",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 30,
@@ -1636,7 +1638,7 @@
   {
    "id": "mas-uke-31",
    "slug": "vikartime-matematikk-skolestart-uke-31",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 31,
@@ -1675,7 +1677,7 @@
   {
    "id": "mas-uke-32",
    "slug": "vikartime-matematikk-skolestart-uke-32",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 32,
@@ -1715,7 +1717,7 @@
   {
    "id": "mas-uke-33",
    "slug": "vikartime-matematikk-skolestart-uke-33",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 33,
@@ -1754,7 +1756,7 @@
   {
    "id": "mas-uke-34",
    "slug": "vikartime-matematikk-skolestart-uke-34",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 34,
@@ -1794,7 +1796,7 @@
   {
    "id": "ma1-uke-1",
    "slug": "vikartime-matematikk-1-trinn-uke-1",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 1,
@@ -1833,7 +1835,7 @@
   {
    "id": "ma1-uke-2",
    "slug": "vikartime-matematikk-1-trinn-uke-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 2,
@@ -1865,14 +1867,15 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-420"
+     "type": "G1-420",
+     "title": "Hjelp skilpadden med å finne vannmelonen"
     }
    ]
   },
   {
    "id": "ma1-uke-3",
    "slug": "vikartime-matematikk-1-trinn-uke-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 3,
@@ -1911,7 +1914,7 @@
   {
    "id": "ma1-uke-4",
    "slug": "vikartime-matematikk-1-trinn-uke-4",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 4,
@@ -1950,7 +1953,7 @@
   {
    "id": "ma1-uke-5",
    "slug": "vikartime-matematikk-1-trinn-uke-5",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 5,
@@ -1989,7 +1992,7 @@
   {
    "id": "ma1-uke-6",
    "slug": "vikartime-matematikk-1-trinn-uke-6",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 6,
@@ -2028,7 +2031,7 @@
   {
    "id": "ma1-uke-7",
    "slug": "vikartime-matematikk-1-trinn-uke-7",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 7,
@@ -2068,7 +2071,7 @@
   {
    "id": "ma1-uke-8",
    "slug": "vikartime-matematikk-1-trinn-uke-8",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 8,
@@ -2100,14 +2103,15 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-420"
+     "type": "G1-420",
+     "title": "Hjelp måken med å finne båten"
     }
    ]
   },
   {
    "id": "ma1-uke-9",
    "slug": "vikartime-matematikk-1-trinn-uke-9",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 9,
@@ -2146,7 +2150,7 @@
   {
    "id": "ma1-uke-10",
    "slug": "vikartime-matematikk-1-trinn-uke-10",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 10,
@@ -2185,7 +2189,7 @@
   {
    "id": "ma1-uke-11",
    "slug": "vikartime-matematikk-1-trinn-uke-11",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 11,
@@ -2224,7 +2228,7 @@
   {
    "id": "ma1-uke-12",
    "slug": "vikartime-matematikk-1-trinn-uke-12",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 12,
@@ -2263,7 +2267,7 @@
   {
    "id": "ma1-uke-13",
    "slug": "vikartime-matematikk-1-trinn-uke-13",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 13,
@@ -2302,7 +2306,7 @@
   {
    "id": "ma1-uke-14",
    "slug": "vikartime-matematikk-1-trinn-uke-14",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 14,
@@ -2341,7 +2345,7 @@
   {
    "id": "ma1-uke-15",
    "slug": "vikartime-matematikk-1-trinn-uke-15",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 15,
@@ -2380,7 +2384,7 @@
   {
    "id": "ma1-uke-16",
    "slug": "vikartime-matematikk-1-trinn-uke-16",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 16,
@@ -2420,7 +2424,7 @@
   {
    "id": "ma1-uke-17",
    "slug": "vikartime-matematikk-1-trinn-uke-17",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 17,
@@ -2459,7 +2463,7 @@
   {
    "id": "ma1-uke-18",
    "slug": "vikartime-matematikk-1-trinn-uke-18",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 18,
@@ -2499,7 +2503,7 @@
   {
    "id": "ma1-uke-19",
    "slug": "vikartime-matematikk-1-trinn-uke-19",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 19,
@@ -2538,7 +2542,7 @@
   {
    "id": "ma1-uke-20",
    "slug": "vikartime-matematikk-1-trinn-uke-20",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 20,
@@ -2570,14 +2574,15 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-422"
+     "type": "G1-422",
+     "title": "Den korteste veien til mekanikeren"
     }
    ]
   },
   {
    "id": "ma1-uke-21",
    "slug": "vikartime-matematikk-1-trinn-uke-21",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 21,
@@ -2616,7 +2621,7 @@
   {
    "id": "ma1-uke-22",
    "slug": "vikartime-matematikk-1-trinn-uke-22",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 22,
@@ -2656,7 +2661,7 @@
   {
    "id": "ma1-uke-23",
    "slug": "vikartime-matematikk-1-trinn-uke-23",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 23,
@@ -2695,7 +2700,7 @@
   {
    "id": "ma1-uke-24",
    "slug": "vikartime-matematikk-1-trinn-uke-24",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 24,
@@ -2735,7 +2740,7 @@
   {
    "id": "ma1-uke-25",
    "slug": "vikartime-matematikk-1-trinn-uke-25",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 25,
@@ -2775,7 +2780,7 @@
   {
    "id": "ma1-uke-26",
    "slug": "vikartime-matematikk-1-trinn-uke-26",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 26,
@@ -2814,7 +2819,7 @@
   {
    "id": "ma1-uke-27",
    "slug": "vikartime-matematikk-1-trinn-uke-27",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 27,
@@ -2854,7 +2859,7 @@
   {
    "id": "ma1-uke-28",
    "slug": "vikartime-matematikk-1-trinn-uke-28",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 28,
@@ -2893,7 +2898,7 @@
   {
    "id": "ma1-uke-29",
    "slug": "vikartime-matematikk-1-trinn-uke-29",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 29,
@@ -2933,7 +2938,7 @@
   {
    "id": "ma1-uke-30",
    "slug": "vikartime-matematikk-1-trinn-uke-30",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 30,
@@ -2972,7 +2977,7 @@
   {
    "id": "ma1-uke-31",
    "slug": "vikartime-matematikk-1-trinn-uke-31",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 31,
@@ -3012,7 +3017,7 @@
   {
    "id": "ma1-uke-32",
    "slug": "vikartime-matematikk-1-trinn-uke-32",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 32,
@@ -3051,7 +3056,7 @@
   {
    "id": "ma1-uke-33",
    "slug": "vikartime-matematikk-1-trinn-uke-33",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 33,
@@ -3090,7 +3095,7 @@
   {
    "id": "ma1-uke-34",
    "slug": "vikartime-matematikk-1-trinn-uke-34",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 34,
@@ -3129,7 +3134,7 @@
   {
    "id": "ma1-uke-35",
    "slug": "vikartime-matematikk-1-trinn-uke-35",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 35,
@@ -3168,7 +3173,7 @@
   {
    "id": "ma1-uke-36",
    "slug": "vikartime-matematikk-1-trinn-uke-36",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 36,
@@ -3207,7 +3212,7 @@
   {
    "id": "ma2-uke-1",
    "slug": "vikartime-matematikk-2-trinn-uke-1",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 1,
@@ -3239,14 +3244,15 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-420"
+     "type": "G1-420",
+     "title": "Hjelp måken med å finne båten"
     }
    ]
   },
   {
    "id": "ma2-uke-2",
    "slug": "vikartime-matematikk-2-trinn-uke-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 2,
@@ -3285,7 +3291,7 @@
   {
    "id": "ma2-uke-3",
    "slug": "vikartime-matematikk-2-trinn-uke-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 3,
@@ -3324,7 +3330,7 @@
   {
    "id": "ma2-uke-4",
    "slug": "vikartime-matematikk-2-trinn-uke-4",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 4,
@@ -3363,7 +3369,7 @@
   {
    "id": "ma2-uke-5",
    "slug": "vikartime-matematikk-2-trinn-uke-5",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 5,
@@ -3402,7 +3408,7 @@
   {
    "id": "ma2-uke-6",
    "slug": "vikartime-matematikk-2-trinn-uke-6",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 6,
@@ -3442,7 +3448,7 @@
   {
    "id": "ma2-uke-7",
    "slug": "vikartime-matematikk-2-trinn-uke-7",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 7,
@@ -3481,7 +3487,7 @@
   {
    "id": "ma2-uke-8",
    "slug": "vikartime-matematikk-2-trinn-uke-8",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 8,
@@ -3520,7 +3526,7 @@
   {
    "id": "ma2-uke-9",
    "slug": "vikartime-matematikk-2-trinn-uke-9",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 9,
@@ -3559,7 +3565,7 @@
   {
    "id": "ma2-uke-10",
    "slug": "vikartime-matematikk-2-trinn-uke-10",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 10,
@@ -3599,7 +3605,7 @@
   {
    "id": "ma2-uke-11",
    "slug": "vikartime-matematikk-2-trinn-uke-11",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 11,
@@ -3638,7 +3644,7 @@
   {
    "id": "ma2-uke-12",
    "slug": "vikartime-matematikk-2-trinn-uke-12",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 12,
@@ -3678,7 +3684,7 @@
   {
    "id": "ma2-uke-13",
    "slug": "vikartime-matematikk-2-trinn-uke-13",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 13,
@@ -3717,7 +3723,7 @@
   {
    "id": "ma2-uke-14",
    "slug": "vikartime-matematikk-2-trinn-uke-14",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 14,
@@ -3757,7 +3763,7 @@
   {
    "id": "ma2-uke-15",
    "slug": "vikartime-matematikk-2-trinn-uke-15",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 15,
@@ -3796,7 +3802,7 @@
   {
    "id": "ma2-uke-16",
    "slug": "vikartime-matematikk-2-trinn-uke-16",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 16,
@@ -3836,7 +3842,7 @@
   {
    "id": "ma2-uke-17",
    "slug": "vikartime-matematikk-2-trinn-uke-17",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 17,
@@ -3875,7 +3881,7 @@
   {
    "id": "ma2-uke-18",
    "slug": "vikartime-matematikk-2-trinn-uke-18",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 18,
@@ -3915,7 +3921,7 @@
   {
    "id": "ma2-uke-19",
    "slug": "vikartime-matematikk-2-trinn-uke-19",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 19,
@@ -3954,7 +3960,7 @@
   {
    "id": "ma2-uke-20",
    "slug": "vikartime-matematikk-2-trinn-uke-20",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 20,
@@ -3986,14 +3992,15 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-422"
+     "type": "G1-422",
+     "title": "Den korteste veien til mekanikeren"
     }
    ]
   },
   {
    "id": "ma2-uke-21",
    "slug": "vikartime-matematikk-2-trinn-uke-21",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 21,
@@ -4032,7 +4039,7 @@
   {
    "id": "ma2-uke-22",
    "slug": "vikartime-matematikk-2-trinn-uke-22",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 22,
@@ -4072,7 +4079,7 @@
   {
    "id": "ma2-uke-23",
    "slug": "vikartime-matematikk-2-trinn-uke-23",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 23,
@@ -4111,7 +4118,7 @@
   {
    "id": "ma2-uke-24",
    "slug": "vikartime-matematikk-2-trinn-uke-24",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 24,
@@ -4143,14 +4150,15 @@
      "key": "closing",
      "minutes": 10,
      "point": "2:find-differences",
-     "type": "G2-388"
+     "type": "G2-388",
+     "title": "Finn ti feil: I hagen"
     }
    ]
   },
   {
    "id": "ma2-uke-25",
    "slug": "vikartime-matematikk-2-trinn-uke-25",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 25,
@@ -4189,7 +4197,7 @@
   {
    "id": "ma2-uke-26",
    "slug": "vikartime-matematikk-2-trinn-uke-26",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 26,
@@ -4228,7 +4236,7 @@
   {
    "id": "ma2-uke-27",
    "slug": "vikartime-matematikk-2-trinn-uke-27",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 27,
@@ -4267,7 +4275,7 @@
   {
    "id": "ma2-uke-28",
    "slug": "vikartime-matematikk-2-trinn-uke-28",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 28,
@@ -4307,7 +4315,7 @@
   {
    "id": "ma2-uke-29",
    "slug": "vikartime-matematikk-2-trinn-uke-29",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 29,
@@ -4346,7 +4354,7 @@
   {
    "id": "ma2-uke-30",
    "slug": "vikartime-matematikk-2-trinn-uke-30",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 30,
@@ -4378,14 +4386,15 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-423"
+     "type": "G1-423",
+     "title": "Hvem eier dragen eller ballongen?"
     }
    ]
   },
   {
    "id": "ma2-uke-31",
    "slug": "vikartime-matematikk-2-trinn-uke-31",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 31,
@@ -4424,7 +4433,7 @@
   {
    "id": "ma2-uke-32",
    "slug": "vikartime-matematikk-2-trinn-uke-32",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 32,
@@ -4463,7 +4472,7 @@
   {
    "id": "ma2-uke-33",
    "slug": "vikartime-matematikk-2-trinn-uke-33",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 33,
@@ -4502,7 +4511,7 @@
   {
    "id": "ma2-uke-34",
    "slug": "vikartime-matematikk-2-trinn-uke-34",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 34,
@@ -4541,7 +4550,7 @@
   {
    "id": "ma2-uke-35",
    "slug": "vikartime-matematikk-2-trinn-uke-35",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 35,
@@ -4580,7 +4589,7 @@
   {
    "id": "ma2-uke-36",
    "slug": "vikartime-matematikk-2-trinn-uke-36",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 36,
@@ -4620,7 +4629,7 @@
   {
    "id": "ma2-uke-37",
    "slug": "vikartime-matematikk-2-trinn-uke-37",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 37,
@@ -4659,7 +4668,7 @@
   {
    "id": "ma3-uke-1",
    "slug": "vikartime-matematikk-3-trinn-uke-1",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 1,
@@ -4691,14 +4700,15 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-420"
+     "type": "G1-420",
+     "title": "Hjelp skilpadden med å finne vannmelonen"
     }
    ]
   },
   {
    "id": "ma3-uke-2",
    "slug": "vikartime-matematikk-3-trinn-uke-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 2,
@@ -4738,7 +4748,7 @@
   {
    "id": "ma3-uke-3",
    "slug": "vikartime-matematikk-3-trinn-uke-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 3,
@@ -4777,7 +4787,7 @@
   {
    "id": "ma3-uke-4",
    "slug": "vikartime-matematikk-3-trinn-uke-4",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 4,
@@ -4816,7 +4826,7 @@
   {
    "id": "ma3-uke-5",
    "slug": "vikartime-matematikk-3-trinn-uke-5",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 5,
@@ -4848,14 +4858,15 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-420"
+     "type": "G1-420",
+     "title": "Hjelp måken med å finne båten"
     }
    ]
   },
   {
    "id": "ma3-uke-6",
    "slug": "vikartime-matematikk-3-trinn-uke-6",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 6,
@@ -4887,14 +4898,15 @@
      "key": "closing",
      "minutes": 10,
      "point": "2:find-differences",
-     "type": "G2-388"
+     "type": "G2-388",
+     "title": "Finn ti feil: I hagen"
     }
    ]
   },
   {
    "id": "ma3-uke-7",
    "slug": "vikartime-matematikk-3-trinn-uke-7",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 7,
@@ -4933,7 +4945,7 @@
   {
    "id": "ma3-uke-8",
    "slug": "vikartime-matematikk-3-trinn-uke-8",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 8,
@@ -4972,7 +4984,7 @@
   {
    "id": "ma3-uke-9",
    "slug": "vikartime-matematikk-3-trinn-uke-9",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 9,
@@ -5011,7 +5023,7 @@
   {
    "id": "ma3-uke-10",
    "slug": "vikartime-matematikk-3-trinn-uke-10",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 10,
@@ -5051,7 +5063,7 @@
   {
    "id": "ma3-uke-11",
    "slug": "vikartime-matematikk-3-trinn-uke-11",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 11,
@@ -5090,7 +5102,7 @@
   {
    "id": "ma3-uke-12",
    "slug": "vikartime-matematikk-3-trinn-uke-12",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 12,
@@ -5129,7 +5141,7 @@
   {
    "id": "ma3-uke-13",
    "slug": "vikartime-matematikk-3-trinn-uke-13",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 13,
@@ -5168,7 +5180,7 @@
   {
    "id": "ma3-uke-14",
    "slug": "vikartime-matematikk-3-trinn-uke-14",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 14,
@@ -5207,7 +5219,7 @@
   {
    "id": "ma3-uke-15",
    "slug": "vikartime-matematikk-3-trinn-uke-15",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 15,
@@ -5246,7 +5258,7 @@
   {
    "id": "ma3-uke-16",
    "slug": "vikartime-matematikk-3-trinn-uke-16",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 16,
@@ -5285,7 +5297,7 @@
   {
    "id": "ma3-uke-17",
    "slug": "vikartime-matematikk-3-trinn-uke-17",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 17,
@@ -5325,7 +5337,7 @@
   {
    "id": "ma3-uke-18",
    "slug": "vikartime-matematikk-3-trinn-uke-18",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 18,
@@ -5364,7 +5376,7 @@
   {
    "id": "ma3-uke-19",
    "slug": "vikartime-matematikk-3-trinn-uke-19",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 19,
@@ -5403,7 +5415,7 @@
   {
    "id": "ma3-uke-20",
    "slug": "vikartime-matematikk-3-trinn-uke-20",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 20,
@@ -5443,7 +5455,7 @@
   {
    "id": "ma3-uke-21",
    "slug": "vikartime-matematikk-3-trinn-uke-21",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 21,
@@ -5483,7 +5495,7 @@
   {
    "id": "ma3-uke-22",
    "slug": "vikartime-matematikk-3-trinn-uke-22",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 22,
@@ -5515,14 +5527,15 @@
      "key": "closing",
      "minutes": 10,
      "point": "2:add-sub-within-100-practice",
-     "type": "G2-393"
+     "type": "G2-393",
+     "title": "Regn underveis fram til ryggsekken"
     }
    ]
   },
   {
    "id": "ma3-uke-23",
    "slug": "vikartime-matematikk-3-trinn-uke-23",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 23,
@@ -5562,7 +5575,7 @@
   {
    "id": "ma3-uke-24",
    "slug": "vikartime-matematikk-3-trinn-uke-24",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 24,
@@ -5601,7 +5614,7 @@
   {
    "id": "ma3-uke-25",
    "slug": "vikartime-matematikk-3-trinn-uke-25",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 25,
@@ -5633,14 +5646,15 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-423"
+     "type": "G1-423",
+     "title": "Hvem eier dragen eller ballongen?"
     }
    ]
   },
   {
    "id": "ma3-uke-26",
    "slug": "vikartime-matematikk-3-trinn-uke-26",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 26,
@@ -5679,7 +5693,7 @@
   {
    "id": "ma3-uke-27",
    "slug": "vikartime-matematikk-3-trinn-uke-27",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 27,
@@ -5718,7 +5732,7 @@
   {
    "id": "ma3-uke-28",
    "slug": "vikartime-matematikk-3-trinn-uke-28",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 28,
@@ -5758,7 +5772,7 @@
   {
    "id": "ma3-uke-29",
    "slug": "vikartime-matematikk-3-trinn-uke-29",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 29,
@@ -5797,7 +5811,7 @@
   {
    "id": "ma3-uke-30",
    "slug": "vikartime-matematikk-3-trinn-uke-30",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 30,
@@ -5829,14 +5843,15 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-425"
+     "type": "G1-425",
+     "title": "Få sommerfuglen trygt fram til rosen"
     }
    ]
   },
   {
    "id": "ma3-uke-31",
    "slug": "vikartime-matematikk-3-trinn-uke-31",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 31,
@@ -5875,7 +5890,7 @@
   {
    "id": "ma3-uke-32",
    "slug": "vikartime-matematikk-3-trinn-uke-32",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 32,
@@ -5914,7 +5929,7 @@
   {
    "id": "ma3-uke-33",
    "slug": "vikartime-matematikk-3-trinn-uke-33",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 33,
@@ -5953,7 +5968,7 @@
   {
    "id": "ma3-uke-34",
    "slug": "vikartime-matematikk-3-trinn-uke-34",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 34,
@@ -5992,7 +6007,7 @@
   {
    "id": "ma3-uke-35",
    "slug": "vikartime-matematikk-3-trinn-uke-35",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 35,
@@ -6031,7 +6046,7 @@
   {
    "id": "ma3-uke-36",
    "slug": "vikartime-matematikk-3-trinn-uke-36",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 36,
@@ -6070,7 +6085,7 @@
   {
    "id": "ma3-uke-37",
    "slug": "vikartime-matematikk-3-trinn-uke-37",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 37,
@@ -6109,7 +6124,7 @@
   {
    "id": "ma3-uke-38",
    "slug": "vikartime-matematikk-3-trinn-uke-38",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 38,
@@ -6142,6 +6157,1772 @@
      "minutes": 10,
      "point": "3:logic-grids",
      "type": "G3-378"
+    }
+   ]
+  },
+  {
+   "id": "no1-early",
+   "slug": "vikartime-norsk-1-trinn-starten-av-skolearet",
+   "status": "live",
+   "grade": "1",
+   "position": "early",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: starten av skoleåret",
+   "metaTitle": "Vikartime norsk 1. trinn: starten av skoleåret",
+   "metaDescription": "Vikartime i norsk for 1. trinn tidlig i skoleåret: 45 minutter, 4 arbeidsark å velge blant, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "spare": true,
+     "together": "Robotspråk: Snakk som en robot, og del ordet i lyder: «s - o - l». Klassen trekker lydene sammen og sier «sol». Fortsett med is, mus, bil og båt. Si lyden og ikke navnet på bokstaven. Etterpå hvisker du et ord til et barn, som får være robot."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme",
+     "type": "K-232"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-245"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "spare": true,
+     "together": "Tegn i lufta: Barna tegner sakte et hus, ei bølge og en sol i lufta med fingeren. Si hva streken gjør: opp, ned, rundt. Etterpå gjør de det med lukkede øyne. Til slutt tegner ett barn noe, og klassen gjetter."
+    }
+   ]
+  },
+  {
+   "id": "no1-middle",
+   "slug": "vikartime-norsk-1-trinn-midten-av-skolearet",
+   "status": "live",
+   "grade": "1",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: midten av skoleåret",
+   "metaTitle": "Vikartime norsk 1. trinn: midten av skoleåret",
+   "metaDescription": "Vikartime i norsk for 1. trinn midt i skoleåret: 45 minutter, 4 arbeidsark å velge blant, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-case",
+     "type": "K-222",
+     "spare": true,
+     "together": "Lytt med lukkede øyne: Alle lukker øynene i et halvt minutt. Etterpå forteller barna hva de hørte: en stol, en bil, noen som hostet. Lag så tre lyder bak ryggen din med nøkler, et ark og en blyant. Hvem kjenner dem igjen?"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:segment-phonemes",
+     "type": "K-318"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:cvc-build",
+     "type": "K-224"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-424",
+     "spare": true,
+     "together": "Gode ord: Begynn selv: «Jeg så at dere ventet på hverandre.» Den som vil, forteller om noe bra et annet barn gjorde i timen. Tre eller fire er nok. Gi alle en tommel opp før dere rydder."
+    }
+   ]
+  },
+  {
+   "id": "no1-late",
+   "slug": "vikartime-norsk-1-trinn-slutten-av-skolearet",
+   "status": "live",
+   "grade": "1",
+   "position": "late",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: slutten av skoleåret",
+   "metaTitle": "Vikartime norsk 1. trinn: slutten av skoleåret",
+   "metaDescription": "Vikartime i norsk for 1. trinn mot slutten av skoleåret: 45 minutter, 4 arbeidsark å velge blant, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-223",
+     "spare": true,
+     "together": "Snakkesteinen: Ta en liten ting i hånda. Bare den som har tingen, snakker, og alle andre lytter. Spør: «Hva liker du å leke ute?» Send tingen rundt. Det er lov å sende den videre uten å si noe. Spør til slutt: «Hva husker du at en annen sa?»"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:story-key-details",
+     "type": "G1-739"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:unscramble-sentence",
+     "type": "G1-282"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-252",
+     "spare": true,
+     "together": "Fortell det igjen: Hvem kan fortelle i tre setninger hva et av arkene handlet om? De andre lytter og viser tommelen opp hvis de er enige. Et barn til forteller hva som var morsomst."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-1",
+   "slug": "vikartime-norsk-1-trinn-uke-1",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 1",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 1: kjent stoff",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 1: 45 minutter, 4 arbeidsark å velge blant, bare det de fleste barna kjenner fra før, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "spare": true,
+     "together": "Hvem er her? Si navnet ditt, og klapp det: «Ka-ri», to klapp. Så går turen rundt i ringen: Hvert barn sier navnet sitt, og alle klapper det sammen. Den som heller vil være stille, vinker, og du sier navnet. Hvem har like mange klapp som deg?"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme",
+     "type": "K-352"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-385"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "title": "Løs labyrinten, og fargelegg blomsterenga",
+     "spare": true,
+     "together": "Høytlesing: Velg ei bildebok fra klasserommet, og les de første sidene. Stopp når det blir spennende. To barn forteller hva de tror skjer. Les videre så langt dere rekker, og legg igjen et merke i boka til læreren."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-2",
+   "slug": "vikartime-norsk-1-trinn-uke-2",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 2",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 2: kjent stoff",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 2: 45 minutter, 4 arbeidsark å velge blant, bare det de fleste barna kjenner fra før, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-058",
+     "spare": true,
+     "together": "Lytt med lukkede øyne: Alle lukker øynene i et halvt minutt. Etterpå forteller barna hva de hørte: en stol, en bil, noen som hostet. Lag så tre lyder bak ryggen din med nøkler, et ark og en blyant. Hvem kjenner dem igjen?"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:count-syllables",
+     "type": "K-233"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-235"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:scene-search",
+     "type": "K-070",
+     "spare": true,
+     "together": "Fingrene sover: Alle legger hendene på pulten. Si med lav stemme: «Tommelen sover. Pekefingeren sover …» Finger for finger blir det stille. Når alle ti sover, hvisker du: «Hva var fint i denne timen?» Tre barn hvisker et svar."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-3",
+   "slug": "vikartime-norsk-1-trinn-uke-3",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 3",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 3: kjent stoff",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 3: 45 minutter, 4 arbeidsark å velge blant, bare det de fleste barna kjenner fra før, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398",
+     "spare": true,
+     "together": "Robotspråk: Snakk som en robot, og del ordet i lyder: «s - o - l». Klassen trekker lydene sammen og sier «sol». Fortsett med is, mus, bil og båt. Si lyden og ikke navnet på bokstaven. Etterpå hvisker du et ord til et barn, som får være robot."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme",
+     "type": "K-352"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:opposites",
+     "type": "K-351"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "title": "Hvem eier dragen eller ballongen?",
+     "spare": true,
+     "together": "En regle: Be barna lære deg en regle eller en sang de kan. Si den sammen høyt, så hviskende, så bare med leppene. Kan ikke klassen noen sammen, sier du «Bake kake søte», og de lager bevegelser til."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-4",
+   "slug": "vikartime-norsk-1-trinn-uke-4",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 4",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 4: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 4: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "spare": true,
+     "together": "Mitt skip er lastet med: «Mitt skip er lastet med noe som begynner med lyden sss.» Hold på lyden. Barna foreslår: saft, sekker, sitroner. Etter seks ord bytter dere last. Ta en lyd klassen har lært; se på bokstavene som henger på veggen."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:count-syllables",
+     "type": "K-234"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-042"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "spare": true,
+     "together": "Høytlesing: Velg ei bildebok fra klasserommet, og les de første sidene. Stopp når det blir spennende. To barn forteller hva de tror skjer. Les videre så langt dere rekker, og legg igjen et merke i boka til læreren."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-5",
+   "slug": "vikartime-norsk-1-trinn-uke-5",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 5",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 5: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 5: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "spare": true,
+     "together": "Rimstafett: Si «hus». Hvem vet et ord som rimer? Mus, lus. Fortsett med ball, katt og sol. Tulleord er også lov så lenge de rimer. Når ingen vet flere, velger et barn et nytt ord å starte med."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme",
+     "type": "K-232"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-244"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "title": "Hvem eier dragen eller ballongen?",
+     "spare": true,
+     "together": "Tegn i lufta: Barna tegner sakte et hus, ei bølge og en sol i lufta med fingeren. Si hva streken gjør: opp, ned, rundt. Etterpå gjør de det med lukkede øyne. Til slutt tegner ett barn noe, og klassen gjetter."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-6",
+   "slug": "vikartime-norsk-1-trinn-uke-6",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 6",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 6: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 6: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-058",
+     "spare": true,
+     "together": "Hviskeleken: Hvisk en kort setning til barnet ved siden av deg: «Katten sover i senga.» Setningen går fra øre til øre rundt i ringen. Den siste sier den høyt. Ble den den samme? Prøv en gang til med en setning som et barn finner på."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:letter-sound-intro",
+     "type": "G1-711"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-235"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "spare": true,
+     "together": "Hva er borte? Legg fem ting fra klasserommet på et bord: et viskelær, en linjal, ei bok, en blyant og en kopp. Si navnene sammen. Alle lukker øynene, og du tar bort én. Hvem ser hva som mangler? Et barn får ta bort den neste."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-7",
+   "slug": "vikartime-norsk-1-trinn-uke-7",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 7",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 7: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 7: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "spare": true,
+     "together": "Snakkesteinen: Ta en liten ting i hånda. Bare den som har tingen, snakker, og alle andre lytter. Spør: «Hva liker du å leke ute?» Send tingen rundt. Det er lov å sende den videre uten å si noe. Spør til slutt: «Hva husker du at en annen sa?»"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:count-syllables",
+     "type": "K-233"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:story-sequencing",
+     "type": "K-379"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-424",
+     "spare": true,
+     "together": "Tegn i lufta: Barna tegner sakte et hus, ei bølge og en sol i lufta med fingeren. Si hva streken gjør: opp, ned, rundt. Etterpå gjør de det med lukkede øyne. Til slutt tegner ett barn noe, og klassen gjetter."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-8",
+   "slug": "vikartime-norsk-1-trinn-uke-8",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 8",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 8: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 8: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:category-odd-one-out",
+     "type": "K-043",
+     "spare": true,
+     "together": "Gåter: «Jeg er rund og gul. Jeg skinner om dagen. Hva er jeg?» Alle venter til du har sagt ferdig. Lag tre til om dyr og ting i klasserommet. Så tenker et barn på et dyr og gir klassen tre hint."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:segment-phonemes",
+     "type": "K-732"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-235"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "spare": true,
+     "together": "Hva er borte? Legg fem ting fra klasserommet på et bord: et viskelær, en linjal, ei bok, en blyant og en kopp. Si navnene sammen. Alle lukker øynene, og du tar bort én. Hvem ser hva som mangler? Et barn får ta bort den neste."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-9",
+   "slug": "vikartime-norsk-1-trinn-uke-9",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 9",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 9: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 9: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "spare": true,
+     "together": "Kongen befaler: Du er kongen, og klassen gjør bare det som begynner med «Kongen befaler». «Kongen befaler: Ta deg på nesa!» Sier du bare «Hopp!», skal alle stå stille. Ingen går ut av leken. Bytt konge etter seks befalinger."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "K:pre-writing-strokes",
+     "type": "K-245"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-714"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "spare": true,
+     "together": "Ut av vinduet: Still dere ved vinduet. Den som vil, sier én setning som begynner med «Jeg ser» eller «Jeg hører». Gjenta noen av setningene rolig. Strekk dere sammen mot taket, og gå stille tilbake til plassene."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-10",
+   "slug": "vikartime-norsk-1-trinn-uke-10",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 10",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 10: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 10: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:category-odd-one-out",
+     "type": "K-043",
+     "spare": true,
+     "together": "Bokstav i lufta: Snu ryggen til klassen, og tegn en stor bokstav i lufta, så ser alle den riktig vei. Klassen sier lyden. Ta fire bokstaver klassen har lært. Deretter tegner barna for hverandre to og to, også med ryggen til den som gjetter."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme",
+     "type": "K-232"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-235"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "spare": true,
+     "together": "En regle: Be barna lære deg en regle eller en sang de kan. Si den sammen høyt, så hviskende, så bare med leppene. Kan ikke klassen noen sammen, sier du «Bake kake søte», og de lager bevegelser til."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-11",
+   "slug": "vikartime-norsk-1-trinn-uke-11",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 11",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 11: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 11: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "spare": true,
+     "together": "Gåter: «Jeg er rund og gul. Jeg skinner om dagen. Hva er jeg?» Alle venter til du har sagt ferdig. Lag tre til om dyr og ting i klasserommet. Så tenker et barn på et dyr og gir klassen tre hint."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:story-sequencing",
+     "type": "K-379"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-716"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-424",
+     "spare": true,
+     "together": "Ut av vinduet: Still dere ved vinduet. Den som vil, sier én setning som begynner med «Jeg ser» eller «Jeg hører». Gjenta noen av setningene rolig. Strekk dere sammen mot taket, og gå stille tilbake til plassene."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-12",
+   "slug": "vikartime-norsk-1-trinn-uke-12",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 12",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 12: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 12: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:rhyme",
+     "type": "K-232",
+     "spare": true,
+     "together": "Tell lydene: Si «is» sakte, og løft en finger for hver lyd: to. Klassen gjør det sammen med deg: sol, båt, tre, fisk. Be alle vise fingrene samtidig. Er noen uenige, sier dere ordet en gang til, enda saktere."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:category-sort",
+     "type": "K-042"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:segment-phonemes",
+     "type": "K-329"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Hjelp bia med å samle alle solsikkene",
+     "spare": true,
+     "together": "Les med tegn: Les en kort fortelling eller et dikt høyt. Avtal to tegn på forhånd: Hører barna om et dyr, lager de ører. Hører de en farge, peker de på noe med den fargen. Etterpå spør du hvilket dyr de husker."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-13",
+   "slug": "vikartime-norsk-1-trinn-uke-13",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 13",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 13: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 13: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "spare": true,
+     "together": "Bokstav i lufta: Snu ryggen til klassen, og tegn en stor bokstav i lufta, så ser alle den riktig vei. Klassen sier lyden. Ta fire bokstaver klassen har lært. Deretter tegner barna for hverandre to og to, også med ryggen til den som gjetter."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:letter-sound-intro",
+     "type": "G1-719"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-246"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "spare": true,
+     "together": "Fingrene sover: Alle legger hendene på pulten. Si med lav stemme: «Tommelen sover. Pekefingeren sover …» Finger for finger blir det stille. Når alle ti sover, hvisker du: «Hva var fint i denne timen?» Tre barn hvisker et svar."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-14",
+   "slug": "vikartime-norsk-1-trinn-uke-14",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 14",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 14: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 14: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:phoneme-boxes",
+     "type": "G1-312",
+     "spare": true,
+     "together": "Kofferten: «Jeg pakker kofferten og legger ned en genser.» Den neste sier setningen om igjen og legger ned én ting til. Stopp når det er seks ting i kofferten, og begynn på nytt et annet sted i ringen. Glemmer noen noe, viser de andre det med hendene."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:story-sequencing",
+     "type": "K-379"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:blends-start",
+     "type": "G1-715"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "spare": true,
+     "together": "Les med tegn: Les en kort fortelling eller et dikt høyt. Avtal to tegn på forhånd: Hører barna om et dyr, lager de ører. Hører de en farge, peker de på noe med den fargen. Etterpå spør du hvilket dyr de husker."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-15",
+   "slug": "vikartime-norsk-1-trinn-uke-15",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 15",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 15: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 15: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-223",
+     "spare": true,
+     "together": "Tell lydene: Si «is» sakte, og løft en finger for hver lyd: to. Klassen gjør det sammen med deg: sol, båt, tre, fisk. Be alle vise fingrene samtidig. Er noen uenige, sier dere ordet en gang til, enda saktere."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-330"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:cvc-build",
+     "type": "K-224"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-410",
+     "spare": true,
+     "together": "Gode ord: Begynn selv: «Jeg så at dere ventet på hverandre.» Den som vil, forteller om noe bra et annet barn gjorde i timen. Tre eller fire er nok. Gi alle en tommel opp før dere rydder."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-16",
+   "slug": "vikartime-norsk-1-trinn-uke-16",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 16",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 16: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 16: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-case",
+     "type": "K-222",
+     "spare": true,
+     "together": "Bytt første lyd: Skriv «mus» på tavla, og les det sammen. Visk ut m-en, og skriv h. Hva står det nå? Fortsett: sil, bil; katt, hatt; ball, fall. Hver gang sier klassen hvilken bokstav som er ny. Et barn får viske ut."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:count-syllables",
+     "type": "K-233"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:tricky-words-said-was-of-could",
+     "type": "G1-717"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Få fisken trygt fram til korallen",
+     "spare": true,
+     "together": "Les med tegn: Les en kort fortelling eller et dikt høyt. Avtal to tegn på forhånd: Hører barna om et dyr, lager de ører. Hører de en farge, peker de på noe med den fargen. Etterpå spør du hvilket dyr de husker."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-17",
+   "slug": "vikartime-norsk-1-trinn-uke-17",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 17",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 17: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 17: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-223",
+     "spare": true,
+     "together": "Kofferten: «Jeg pakker kofferten og legger ned en genser.» Den neste sier setningen om igjen og legger ned én ting til. Stopp når det er seks ting i kofferten, og begynn på nytt et annet sted i ringen. Glemmer noen noe, viser de andre det med hendene."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme",
+     "type": "K-352"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-330"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-410",
+     "spare": true,
+     "together": "Gode ord: Begynn selv: «Jeg så at dere ventet på hverandre.» Den som vil, forteller om noe bra et annet barn gjorde i timen. Tre eller fire er nok. Gi alle en tommel opp før dere rydder."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-18",
+   "slug": "vikartime-norsk-1-trinn-uke-18",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 18",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 18: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 18: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:story-sequencing",
+     "type": "K-379",
+     "spare": true,
+     "together": "Alfabetet på rad: Si alfabetet sammen, én bokstav hver. Den som sier bokstaven sin, reiser seg. Klarer dere å komme helt til å? Ta en runde til, og hvisk. Spør til slutt: «Hvilken bokstav kommer rett etter m? Og rett før s?»"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:segment-phonemes",
+     "type": "K-329"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:cvc-build",
+     "type": "K-224"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Få sommerfuglen trygt fram til rosen",
+     "spare": true,
+     "together": "Ut av vinduet: Still dere ved vinduet. Den som vil, sier én setning som begynner med «Jeg ser» eller «Jeg hører». Gjenta noen av setningene rolig. Strekk dere sammen mot taket, og gå stille tilbake til plassene."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-19",
+   "slug": "vikartime-norsk-1-trinn-uke-19",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 19",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 19: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 19: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-case",
+     "type": "K-222",
+     "spare": true,
+     "together": "Bytt første lyd: Skriv «mus» på tavla, og les det sammen. Visk ut m-en, og skriv h. Hva står det nå? Fortsett: sil, bil; katt, hatt; ball, fall. Hver gang sier klassen hvilken bokstav som er ny. Et barn får viske ut."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:count-syllables",
+     "type": "K-233"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:tricky-words-said-was-of-could",
+     "type": "G1-717"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-410",
+     "spare": true,
+     "together": "Gode ord: Begynn selv: «Jeg så at dere ventet på hverandre.» Den som vil, forteller om noe bra et annet barn gjorde i timen. Tre eller fire er nok. Gi alle en tommel opp før dere rydder."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-20",
+   "slug": "vikartime-norsk-1-trinn-uke-20",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 20",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 20: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 20: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-223",
+     "spare": true,
+     "together": "Alfabetet på rad: Si alfabetet sammen, én bokstav hver. Den som sier bokstaven sin, reiser seg. Klarer dere å komme helt til å? Ta en runde til, og hvisk. Spør til slutt: «Hvilken bokstav kommer rett etter m? Og rett før s?»"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme",
+     "type": "K-352"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-330"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "spare": true,
+     "together": "Lesekos: Hvert barn velger ei bok det har lest før, og leser i fem minutter, alene eller med en læringsvenn. Å se på bildene er også bra. Gå rundt, og la to barn lese en setning for deg."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-21",
+   "slug": "vikartime-norsk-1-trinn-uke-21",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 21",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 21: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 21: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-case",
+     "type": "K-222",
+     "spare": true,
+     "together": "Lang eller kort: Si «sol», og dra hendene fra hverandre: lang vokal. Si «katt», og klapp: kort vokal. La klassen vise det med hendene: bil, ball, hus, buss, båt. Si ordene slik du pleier. Hører noen det på en annen måte hjemme, er det også riktig."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:long-or-short-vowel",
+     "type": "G1-729"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:cvc-build",
+     "type": "K-224"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-429",
+     "spare": true,
+     "together": "Hva er borte? Legg fem ting fra klasserommet på et bord: et viskelær, en linjal, ei bok, en blyant og en kopp. Si navnene sammen. Alle lukker øynene, og du tar bort én. Hvem ser hva som mangler? Et barn får ta bort den neste."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-22",
+   "slug": "vikartime-norsk-1-trinn-uke-22",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 22",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 22: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 22: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-332",
+     "spare": true,
+     "together": "Hviskeleken: Hvisk en kort setning til barnet ved siden av deg: «Katten sover i senga.» Setningen går fra øre til øre rundt i ringen. Den siste sier den høyt. Ble den den samme? Prøv en gang til med en setning som et barn finner på."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "K:word-sentence-tracing",
+     "type": "K-289"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:phoneme-boxes",
+     "type": "G1-312"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-409",
+     "spare": true,
+     "together": "Lesekos: Hvert barn velger ei bok det har lest før, og leser i fem minutter, alene eller med en læringsvenn. Å se på bildene er også bra. Gå rundt, og la to barn lese en setning for deg."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-23",
+   "slug": "vikartime-norsk-1-trinn-uke-23",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 23",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 23: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 23: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-identification",
+     "type": "K-229",
+     "spare": true,
+     "together": "Lang eller kort: Si «sol», og dra hendene fra hverandre: lang vokal. Si «katt», og klapp: kort vokal. La klassen vise det med hendene: bil, ball, hus, buss, båt. Si ordene slik du pleier. Hører noen det på en annen måte hjemme, er det også riktig."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:segment-phonemes",
+     "type": "K-329"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:tricky-words-said-was-of-could",
+     "type": "G1-721"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-429",
+     "spare": true,
+     "together": "Tegn i lufta: Barna tegner sakte et hus, ei bølge og en sol i lufta med fingeren. Si hva streken gjør: opp, ned, rundt. Etterpå gjør de det med lukkede øyne. Til slutt tegner ett barn noe, og klassen gjetter."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-24",
+   "slug": "vikartime-norsk-1-trinn-uke-24",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 24",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 24: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 24: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-332",
+     "spare": true,
+     "together": "Hemmelig ord: Tenk på et ord med fire bokstaver, og tegn fire streker på tavla. Klassen foreslår én bokstav om gangen. Finnes den i ordet, skriver du den på rett plass. Prøv «fisk» først. Etterpå velger et barn et ord og hvisker det til deg."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "K:word-sentence-tracing",
+     "type": "K-289"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:long-or-short-vowel",
+     "type": "G1-729"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-409",
+     "spare": true,
+     "together": "Fullfør setningen: Si en setning fra et av arkene i dag, men stopp før det siste ordet. Klassen sier det som mangler. Ta fire setninger. Så velger et barn en setning fra arket sitt og leser den på samme måte."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-25",
+   "slug": "vikartime-norsk-1-trinn-uke-25",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 25",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 25: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 25: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-identification",
+     "type": "K-229",
+     "spare": true,
+     "together": "Rimstafett: Si «hus». Hvem vet et ord som rimer? Mus, lus. Fortsett med ball, katt og sol. Tulleord er også lov så lenge de rimer. Når ingen vet flere, velger et barn et nytt ord å starte med."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:flash-words",
+     "type": "G1-967"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:phoneme-boxes",
+     "type": "G1-312"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-429",
+     "spare": true,
+     "together": "Lesekos: Hvert barn velger ei bok det har lest før, og leser i fem minutter, alene eller med en læringsvenn. Å se på bildene er også bra. Gå rundt, og la to barn lese en setning for deg."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-26",
+   "slug": "vikartime-norsk-1-trinn-uke-26",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 26",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 26: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 26: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-332",
+     "spare": true,
+     "together": "Ordet som forsvant: Skriv fem korte ord på tavla, for eksempel bok, is, tre, lampe og buss. Les dem sammen. Alle lukker øynene, og du visker ut ett. Hvilket mangler? Den som vet det, hjelper deg med å skrive det på nytt."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:segment-phonemes",
+     "type": "K-318"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "K-289"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-409",
+     "spare": true,
+     "together": "Fullfør setningen: Si en setning fra et av arkene i dag, men stopp før det siste ordet. Klassen sier det som mangler. Ta fire setninger. Så velger et barn en setning fra arket sitt og leser den på samme måte."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-27",
+   "slug": "vikartime-norsk-1-trinn-uke-27",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 27",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 27: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 27: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-identification",
+     "type": "K-229",
+     "spare": true,
+     "together": "Hemmelig ord: Tenk på et ord med fire bokstaver, og tegn fire streker på tavla. Klassen foreslår én bokstav om gangen. Finnes den i ordet, skriver du den på rett plass. Prøv «fisk» først. Etterpå velger et barn et ord og hvisker det til deg."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:long-or-short-vowel",
+     "type": "G1-729"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:flash-words",
+     "type": "G1-967"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-309",
+     "spare": true,
+     "together": "En regle: Be barna lære deg en regle eller en sang de kan. Si den sammen høyt, så hviskende, så bare med leppene. Kan ikke klassen noen sammen, sier du «Bake kake søte», og de lager bevegelser til."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-28",
+   "slug": "vikartime-norsk-1-trinn-uke-28",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 28",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 28: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 28: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-332",
+     "spare": true,
+     "together": "Fortell videre: «En morgen sto det en elg i skolegården.» Fem barn legger til én setning hver. Gjenta sammen: Hvem var med? Hvor var de? Hva skjedde? Finn på en slutt i fellesskap."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:segment-phonemes",
+     "type": "K-318"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:cvc-build",
+     "type": "K-231"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-431",
+     "spare": true,
+     "together": "Dagens ord: Hvilket ord i dag var fint, rart eller langt? Skriv tre forslag på tavla. Les dem i deler, og klapp. Klassen velger ett og lager en setning med det. Visk ut tavla når dere er ferdige."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-29",
+   "slug": "vikartime-norsk-1-trinn-uke-29",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 29",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 29: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 29: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:question-words",
+     "type": "G1-375",
+     "spare": true,
+     "together": "Ordet som forsvant: Skriv fem korte ord på tavla, for eksempel bok, is, tre, lampe og buss. Les dem sammen. Alle lukker øynene, og du visker ut ett. Hvilket mangler? Den som vet det, hjelper deg med å skrive det på nytt."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:unscramble-sentence",
+     "type": "G1-282"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:flash-words",
+     "type": "G1-967"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-252",
+     "spare": true,
+     "together": "Fullfør setningen: Si en setning fra et av arkene i dag, men stopp før det siste ordet. Klassen sier det som mangler. Ta fire setninger. Så velger et barn en setning fra arket sitt og leser den på samme måte."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-30",
+   "slug": "vikartime-norsk-1-trinn-uke-30",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 30",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 30: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 30: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-334",
+     "spare": true,
+     "together": "Sant eller tull? Si en setning om klasserommet: «Klokka henger over døra.» Er det sant, viser alle tommelen opp. Er det tull, retter klassen setningen. Etter fem setninger lager et barn en ny."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:cloze",
+     "type": "G1-350"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:cvc-build",
+     "type": "K-231"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-309",
+     "spare": true,
+     "together": "Dagens ord: Hvilket ord i dag var fint, rart eller langt? Skriv tre forslag på tavla. Les dem i deler, og klapp. Klassen velger ett og lager en setning med det. Visk ut tavla når dere er ferdige."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-31",
+   "slug": "vikartime-norsk-1-trinn-uke-31",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 31",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 31: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 31: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:question-words",
+     "type": "G1-375",
+     "spare": true,
+     "together": "Fortell videre: «En morgen sto det en elg i skolegården.» Fem barn legger til én setning hver. Gjenta sammen: Hvem var med? Hvor var de? Hva skjedde? Finn på en slutt i fellesskap."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:flash-words",
+     "type": "G1-967"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:unscramble-sentence",
+     "type": "G1-282"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-431",
+     "spare": true,
+     "together": "Fortell det igjen: Hvem kan fortelle i tre setninger hva et av arkene handlet om? De andre lytter og viser tommelen opp hvis de er enige. Et barn til forteller hva som var morsomst."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-32",
+   "slug": "vikartime-norsk-1-trinn-uke-32",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 32",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 32: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 32: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-334",
+     "spare": true,
+     "together": "Setninger som vokser: Si «Hunden løper.» Hvor løper den? «Hunden løper i skogen.» Når? «Hunden løper i skogen om kvelden.» La setningen bli så lang som mulig, og si den sammen. Begynn på nytt med «Bestefar baker.»"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:story-key-details",
+     "type": "G1-739"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:cloze",
+     "type": "G1-366"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-252",
+     "spare": true,
+     "together": "Dagens ord: Hvilket ord i dag var fint, rart eller langt? Skriv tre forslag på tavla. Les dem i deler, og klapp. Klassen velger ett og lager en setning med det. Visk ut tavla når dere er ferdige."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-33",
+   "slug": "vikartime-norsk-1-trinn-uke-33",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 33",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 33: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 33: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:question-words",
+     "type": "G1-375",
+     "spare": true,
+     "together": "Sant eller tull? Si en setning om klasserommet: «Klokka henger over døra.» Er det sant, viser alle tommelen opp. Er det tull, retter klassen setningen. Etter fem setninger lager et barn en ny."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:repeated-reading",
+     "type": "G1-786"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:unscramble-sentence",
+     "type": "G1-282"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-309",
+     "spare": true,
+     "together": "Fortell det igjen: Hvem kan fortelle i tre setninger hva et av arkene handlet om? De andre lytter og viser tommelen opp hvis de er enige. Et barn til forteller hva som var morsomst."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-34",
+   "slug": "vikartime-norsk-1-trinn-uke-34",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 34",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 34: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 34: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-334",
+     "spare": true,
+     "together": "Først, så, til slutt: Gjør tre ting uten å snakke: Ta ei bok, bla i den, og legg den på plass. Klassen forteller i tre setninger: «Først … Så … Til slutt …» Etterpå finner et barn på tre ting og viser dem."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:cloze",
+     "type": "G1-350"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-301"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-431",
+     "spare": true,
+     "together": "Høytlesing: Velg ei bildebok fra klasserommet, og les de første sidene. Stopp når det blir spennende. To barn forteller hva de tror skjer. Les videre så langt dere rekker, og legg igjen et merke i boka til læreren."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-35",
+   "slug": "vikartime-norsk-1-trinn-uke-35",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 35",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 35: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 35: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:question-words",
+     "type": "G1-375",
+     "spare": true,
+     "together": "Setninger som vokser: Si «Hunden løper.» Hvor løper den? «Hunden løper i skogen.» Når? «Hunden løper i skogen om kvelden.» La setningen bli så lang som mulig, og si den sammen. Begynn på nytt med «Bestefar baker.»"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "K:spaces-between-words",
+     "type": "G1-730"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:story-key-details",
+     "type": "G1-739"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "G1-430",
+     "spare": true,
+     "together": "En hilsen til læreren: Hva vil klassen fortelle om timen? Skriv to setninger fra barna på et ark, med stor bokstav og punktum. Les dem sammen, og legg arket på lærerens pult."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-36",
+   "slug": "vikartime-norsk-1-trinn-uke-36",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 36",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 36: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 36: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-334",
+     "spare": true,
+     "together": "Først, så, til slutt: Gjør tre ting uten å snakke: Ta ei bok, bla i den, og legg den på plass. Klassen forteller i tre setninger: «Først … Så … Til slutt …» Etterpå finner et barn på tre ting og viser dem."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:list-and-note",
+     "type": "G1-741"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:repeated-reading",
+     "type": "G1-786"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-409",
+     "spare": true,
+     "together": "Fortell det igjen: Hvem kan fortelle i tre setninger hva et av arkene handlet om? De andre lytter og viser tommelen opp hvis de er enige. Et barn til forteller hva som var morsomst."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-37",
+   "slug": "vikartime-norsk-1-trinn-uke-37",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 37",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 37: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 37: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:cloze",
+     "type": "G1-368",
+     "spare": true,
+     "together": "Motsatt: Du sier «stor», klassen svarer «liten». Fortsett med varm, full, lang og åpen. Ta så med kroppen: Du går tungt, de går lett. Noen ord har to svar: Det motsatte av gammel kan være både ny og ung. Godta begge."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:info-text-key-details",
+     "type": "G1-745"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-301"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "G1-430",
+     "spare": true,
+     "together": "En hilsen til læreren: Hva vil klassen fortelle om timen? Skriv to setninger fra barna på et ark, med stor bokstav og punktum. Les dem sammen, og legg arket på lærerens pult."
+    }
+   ]
+  },
+  {
+   "id": "no1-uke-38",
+   "slug": "vikartime-norsk-1-trinn-uke-38",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 1. trinn: skoleuke 38",
+   "metaTitle": "Vikartime norsk 1. trinn, skoleuke 38: repetisjon",
+   "metaDescription": "Vikartime i norsk for 1. trinn, skoleuke 38: 45 minutter, 4 arbeidsark å velge blant, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:articles",
+     "type": "K-306",
+     "spare": true,
+     "together": "Mitt skip er lastet med: «Mitt skip er lastet med noe som begynner med lyden sss.» Hold på lyden. Barna foreslår: saft, sekker, sitroner. Etter seks ord bytter dere last. Ta en lyd klassen har lært; se på bokstavene som henger på veggen."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:text-features",
+     "type": "G1-746"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:spaces-between-words",
+     "type": "G1-730"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-409",
+     "spare": true,
+     "together": "Fingrene sover: Alle legger hendene på pulten. Si med lav stemme: «Tommelen sover. Pekefingeren sover …» Finger for finger blir det stille. Når alle ti sover, hvisker du: «Hva var fint i denne timen?» Tre barn hvisker et svar."
     }
    ]
   }

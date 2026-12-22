@@ -4096,7 +4096,7 @@
     "id": "bus-stop",
     "noun": "bus",
     "form": "sg",
-    "text": "À l'arrêt, les gens montent dans le {gap}.",
+    "text": "À l’arrêt, les gens montent dans le {gap}.",
     "fits": [
      "bus"
     ],
@@ -4233,7 +4233,7 @@
     "id": "rocket-astronauts",
     "noun": "rocket",
     "form": "sg",
-    "text": "La {gap} emmène les astronautes dans l'espace.",
+    "text": "La {gap} emmène les astronautes dans l’espace.",
     "fits": [
      "rocket"
     ],
@@ -4335,7 +4335,7 @@
     "id": "helicopter-roof",
     "noun": "helicopter",
     "form": "sg",
-    "text": "Un {gap} se pose sur le toit de l'hôpital.",
+    "text": "Un {gap} se pose sur le toit de l’hôpital.",
     "fits": [
      "helicopter"
     ],
@@ -4352,7 +4352,7 @@
     "id": "ambulance-injured",
     "noun": "ambulance",
     "form": "sg",
-    "text": "Une {gap} emmène le blessé à l'hôpital.",
+    "text": "Une {gap} emmène le blessé à l’hôpital.",
     "fits": [
      "ambulance"
     ],
@@ -4404,7 +4404,7 @@
     "id": "dinosaur-long-ago",
     "noun": "dinosaur",
     "form": "sg",
-    "text": "Le {gap} vivait il y a des millions d'années.",
+    "text": "Le {gap} vivait il y a des millions d’années.",
     "fits": [
      "dinosaur"
     ],
@@ -4632,7 +4632,7 @@
     "id": "bulls-arena",
     "noun": "bull",
     "form": "pl",
-    "text": "Deux {gap} foncent dans l'arène.",
+    "text": "Deux {gap} foncent dans l’arène.",
     "clones": 2,
     "fits": [
      "bull"
@@ -4908,7 +4908,7 @@
     "id": "whales-spout",
     "noun": "whale",
     "form": "pl",
-    "text": "Deux {gap} soufflent un jet d'eau.",
+    "text": "Deux {gap} soufflent un jet d’eau.",
     "clones": 2,
     "fits": [
      "whale"
@@ -5006,7 +5006,7 @@
      "sg"
     ],
     "text": [
-     "Léa pédale jusqu'au parc sur son {gap}.",
+     "Léa pédale jusqu’au parc sur son {gap}.",
      "Elle lance le {gap} à son ami Tom.",
      "Puis ils glissent sur le {gap}."
     ],
@@ -5186,7 +5186,7 @@
      "sg"
     ],
     "text": [
-     "La {gap} souffle un grand jet d'eau.",
+     "La {gap} souffle un grand jet d’eau.",
      "Le {gap} a des moustaches et nage.",
      "Une {gap} crie au-dessus des vagues."
     ],
@@ -5281,7 +5281,7 @@
     "text": [
      "Le {gap} est un oiseau qui ne vole pas.",
      "Le {gap} mâche du bambou.",
-     "Le {gap} bondit dans le désert d'Australie."
+     "Le {gap} bondit dans le désert d’Australie."
     ],
     "fits": [
      [

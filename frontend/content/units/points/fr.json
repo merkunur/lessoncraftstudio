@@ -2145,40 +2145,24 @@
    }
   },
   "1:coins": {
-   "title": "Compter la monnaie",
-   "objective": "Les élèves comptent les pièces de chaque porte-monnaie (pièces de 1, 2, 5, 10, 20 et 50 centimes) et écrivent le total en centimes.",
+   "title": "Dix pièces de 1 € ou un billet : échanger",
+   "objective": "Les élèves échangent des pièces contre un billet de même valeur et disent ce que valent 5 €, 10 € et 20 € en pièces.",
    "note": {
-    "mistake": "Les élèves comptent le nombre de pièces au lieu de leur valeur : trois pièces, « ça fait 3 centimes ». Ils pensent qu'une grosse pièce vaut plus qu'une petite.",
-    "words": "« Chaque pièce a sa valeur, écrite dessus. Celle-ci vaut 10 centimes. » Commencez par la pièce qui vaut le plus et surcomptez : « 20, 30, 35, 36. » Apportez de vraies pièces ou des pièces factices à manipuler.",
-    "watch": "Repérez ceux qui comptent les pièces une par une. Faites-leur trier les pièces par valeur avant de compter. Celui qui réussit peut faire une même somme avec des pièces différentes."
-   }
+    "mistake": "Une poignée de pièces paraît valoir davantage qu'un seul billet. Pour 20 € en pièces de 2 €, l'élève répond 20, comme si chaque pièce valait un euro.",
+    "words": "« Compte les euros, pas les pièces. » « Je te donne un billet de 10 €. Combien de pièces de 1 € dois-tu me rendre pour que personne ne perde ? »",
+    "watch": "L'échange rappelle celui des dizaines et des unités, dites-le : dix pièces de 1 €, une dizaine. Un joueur qui échange trop tôt, à neuf pièces, a surtout besoin qu'on recompte avec lui. Gardez les dés dans la boîte de monnaie, le jeu fait un bon atelier d'accueil."
+   },
+   "routine": "Séance 1 : le jeu du banquier. À tour de rôle, on lance deux dés et l'on reçoit autant de pièces de 1 €. Dès qu'un joueur possède dix pièces, il va à la banque : « Je voudrais échanger. » Dix pièces contre un billet de 10 €. Est-il plus riche, moins riche ? Pareil. Au bout d'un quart d'heure, chacun compte ce qu'il a. Séance 2 : sur la fiche, on entoure le billet qui a la même valeur que les pièces dessinées, puis on complète : un billet de 20 €, c'est combien de pièces de 2 € ? La monnaie factice sert à vérifier, pas à trouver tout de suite. Gardez cinq minutes pour chercher toutes les façons d'obtenir 5 € avec des pièces de 1 € et de 2 €, et écrivez-les au tableau."
   },
   "1:coins#monnaie": {
-   "title": "Compter toutes les pièces, comparer deux porte-monnaie",
-   "objective": "Les élèves comptent toutes les pièces de porte-monnaie mélangés, écrivent le total en centimes et entourent le porte-monnaie qui contient le plus d'argent.",
+   "title": "Deux porte-monnaie : lequel contient le plus ?",
+   "objective": "Les élèves calculent la valeur de deux porte-monnaie, les comparent et trouvent combien d'euros il manque pour atteindre une somme.",
    "note": {
-    "mistake": "Les élèves choisissent le porte-monnaie qui a le plus de pièces, pas le plus d'argent. Quand les pièces sont mélangées, ils perdent le fil en surcomptant.",
-    "words": "« Plus de pièces, ça ne veut pas dire plus d'argent. Compte la valeur de chaque porte-monnaie. » Pour les pièces mélangées : « Range-les de la plus grande valeur à la plus petite, puis compte. »",
-    "watch": "Repérez les choix faits au nombre de pièces. Faites comparer un porte-monnaie avec une pièce de 50 centimes et un autre avec cinq pièces de 1 centime. Celui qui réussit peut dire combien un porte-monnaie a de plus que l'autre."
-   }
-  },
-  "2:shopping-money": {
-   "title": "Payer le prix exact",
-   "objective": "Les élèves lisent un prix en centimes et entourent des pièces pour payer exactement ce prix.",
-   "note": {
-    "mistake": "Les élèves entourent assez de pièces pour dépasser le prix, ou ajoutent des pièces au hasard. Ils comptent mal en mélangeant les valeurs.",
-    "words": "« Le prix, c'est 35 centimes. Prends d'abord la pièce la plus grande qui ne dépasse pas : 20. Il manque 15. Ensuite 10, puis 5. » Jouez à la marchande en classe avec des pièces factices.",
-    "watch": "Vérifiez que l'élève redit la somme entourée et la compare au prix. Celui qui dépasse reprend avec les pièces en main. Celui qui réussit peut trouver une deuxième façon de payer le même prix."
-   }
-  },
-  "2:shopping-money#monnaie": {
-   "title": "Jouer à la marchande",
-   "objective": "Les élèves retrouvent des objets sur l'étagère, lisent leur prix en centimes et répondent à des questions d'achat (combien pour deux objets, est-ce assez, combien rend-on).",
-   "note": {
-    "mistake": "Les élèves additionnent tous les prix de l'étagère au lieu de ceux qui sont demandés. Pour « combien rend-on », ils ajoutent au lieu de chercher l'écart.",
-    "words": "« Quels objets achète-t-on ? Entoure-les sur l'étagère. » Pour rendre la monnaie : « Je donne 50 centimes, l'objet coûte 35. Je compte à partir de 35 jusqu'à 50 : on me rend 15. » Jouez la scène en classe avec un marchand et un client.",
-    "watch": "Écoutez l'élève raconter l'achat avant de calculer. Rendre la monnaie est la question difficile : faites-la jouer avec des pièces factices. Celui qui réussit peut inventer une question pour l'étagère."
-   }
+    "mistake": "Le porte-monnaie qui contient le plus de pièces est entouré sans calcul. Pour ce qui manque, certains donnent la somme à atteindre, 18, ou additionnent les deux nombres.",
+    "words": "« Écris combien il y a dans chacun. Et maintenant, lequel choisis-tu ? » « Tu as déjà 14. Avance jusqu'à 18 : combien as-tu ajouté ? »",
+    "watch": "Demandez de justifier avec les deux sommes, « 35 est plus grand que 32 », plutôt qu'avec les pièces. Pour les sommes au-delà de 30 €, faites regrouper les billets d'abord. Les enfants n'ont pas tous de l'argent de poche : parlez du porte-monnaie de l'histoire, jamais du leur."
+   },
+   "routine": "Séance 1 : deux enveloppes sous les yeux de la classe. Dans la première, six pièces de 1 €. Dans la seconde, un billet de 5 € et une pièce de 2 €. On parie à main levée sur la plus riche, on ouvre, on compte. L'enveloppe la mieux remplie a perdu ! Les binômes préparent à leur tour deux enveloppes pour piéger les voisins. Séance 2 : la fiche en propose trois paires. L'élève écrit les deux sommes avant d'entourer la plus grande, jamais l'inverse. La deuxième partie change de question : j'ai 14 €, il me faut 18 €. On avance à partir de 14, en comptant ce que l'on ajoute. En sortant, chacun répond à une question : tu as 6 €, le livre en coûte 9, combien te manque-t-il ?"
   },
   "1:mental-math-to-100": {
    "title": "Ajouter et retirer des dizaines",
@@ -2295,15 +2279,6 @@
     "mistake": "Les élèves utilisent seulement les deux premiers nombres du texte et oublient le troisième. Ils dessinent chaque objet avec beaucoup de détails et perdent du temps.",
     "words": "« Combien de nombres dans l'histoire ? Souligne-les. » « Un rond ou un trait suffit pour chaque objet. » Pour calculer : « Cherche deux nombres qui font 10 et ajoute-les d'abord. »",
     "watch": "Vérifiez que les trois nombres sont écrits avant le calcul. Celui qui en oublie un barre chaque nombre utilisé. Demandez quels nombres ont été ajoutés en premier et pourquoi."
-   }
-  },
-  "2:equal-groups-times": {
-   "title": "Des groupes égaux : premiers problèmes multiplicatifs",
-   "objective": "Les élèves comptent des groupes égaux de 2, 5 ou 10 objets, disent « tant de fois tant » et écrivent la multiplication imprimée qui correspond, jusqu'à 30.",
-   "note": {
-    "mistake": "Les élèves confondent le nombre de groupes et le nombre d'objets par groupe : 3 groupes de 4 deviennent 3 + 4. Ils comptent tous les objets un par un sans profiter des groupes.",
-    "words": "Posez toujours deux questions : « Combien de groupes ? Combien dans CHAQUE groupe ? » Dites : « 3 groupes de 4 : 4 + 4 + 4. Trois fois quatre. » Lisez le signe × imprimé sur la fiche comme « fois » : le sens compte plus que le signe en CP.",
-    "watch": "La fiche imprime le signe ×, qui n'est étudié qu'au CE1 : faites d'abord écrire l'addition répétée, puis lisez la multiplication ensemble. Vérifiez que l'addition a autant de termes qu'il y a de groupes. Demandez de dessiner « 2 groupes de 5 » puis « 5 groupes de 2 » : même total, deux dessins."
    }
   },
   "2:3d-faces-edges-vertices": {
@@ -6541,6 +6516,866 @@
     "watch": "Reprendre un ancien travail évite une nouvelle préparation en ces dernières semaines et montre le chemin parcouru depuis le premier exposé. Un accent, un bégaiement, une voix douce ne figurent dans aucune grille. Prévoyez trois groupes en parallèle dans trois coins, l'attente use tout le monde. Ces retours, ainsi que le récit de l'hiver, peuvent rejoindre le dossier de l'élève : l'enseignant du CM1 y lira ce dont chacun est capable."
    },
    "routine": "Séance 1 : deux entrées en matière au choix de la classe, « Je vais lire ma feuille » et « Savez-vous quel oiseau dort sur une seule patte ? ». Oreilles dressées ! Par trois, trouvez un début qui étonne, une question, un nombre, une petite histoire, pour un sujet déjà travaillé. Séance 2 : chacun refait en trois minutes un exposé, une critique ou une fiche de l'année, devant un groupe de six. Un seul observateur remplit la grille, regard, voix, pauses, support, et rend deux phrases, bravo pour, la prochaine fois tu pourrais. L'orateur recommence sa première minute avec le conseil en tête."
+  },
+  "1:ruler-and-alignment": {
+   "title": "Trois points sur une même ligne : la règle vérifie",
+   "objective": "Les élèves repèrent des points alignés à l'œil, vérifient avec la règle, puis tracent le trait qui passe par deux points.",
+   "note": {
+    "mistake": "« Alignés » est compris comme « couchés » : trois points en biais seraient faux, parce que la ligne penche. D'autres posent la règle près des points, sans la faire toucher les deux premiers, et la réponse change à chaque essai.",
+    "words": "« La règle touche A et B en même temps. Qui d'autre touche-t-elle ? » « La ligne penche. Est-ce que cela gêne la règle ? »",
+    "watch": "Un point tout près de la règle sans la toucher n'est pas aligné : c'est là que l'œil se trompe et que l'instrument sert. La fiche facile demande oui ou non pour trois croix. Avec la difficile, on trace deux traits, on place un point M aligné avec A et B, puis on relie des points de 1 à 6 en revenant au premier."
+   },
+   "routine": "Séance 1 : dans la cour, deux élèves se placent face à face, assez loin l'un de l'autre. Un troisième vient se mettre entre eux, « pile sur la ligne ». Est-il bien aligné ? On ferme un œil et l'on vise, puis on tend une corde entre les deux premiers : le troisième la touche, ou pas. De retour en classe, trois aimants au tableau et la grande règle jouent la même scène. Séance 2 : sur la fiche, la règle se pose le long de A et de B, et l'on regarde quelles autres croix elle touche. D'abord on parie, ensuite on vérifie. Ceux qui terminent placent sur leur cahier deux points et cherchent où mettre le troisième. On termine en visant dans la classe : la poignée de la porte, le coin du bureau et la poubelle sont-ils alignés ?"
+  },
+  "K:draw-shapes#reproduire-sur-des-points": {
+   "title": "Tracer une figure de point en point",
+   "objective": "Les élèves lisent le nom d'une figure et la tracent sur un réseau de points, en plaçant d'abord les sommets.",
+   "note": {
+    "mistake": "L'élève relie les points au fur et à mesure sans savoir où il va : le carré se ferme mal, avec un côté plus long. En comptant, il compte les points au lieu des pas, et chaque côté se retrouve trop court d'un.",
+    "words": "« Montre-moi tes quatre sommets avant de tracer. » « Entre ce point et celui-là, combien de pas fais-tu ? Et de l'autre côté ? »",
+    "watch": "Lisez les mots avec ceux qui déchiffrent encore, le nom de la figure n'est pas l'obstacle ici. Les côtés penchés du triangle sont permis, cela surprend quelques élèves. Qui réussit sans marquer les sommets peut construire la figure en partant d'un seul côté donné. Cette leçon prépare le quadrillage de la suivante."
+   },
+   "routine": "Séance 1 : une planche à clous et des élastiques par groupe, ou un réseau de points au tableau et de la ficelle. « Je voudrais un carré. » Quels points choisir ? On en propose quatre, on compte les pas entre deux points d'un même côté, on vérifie que les quatre côtés en ont autant. Avec un pas de plus sur deux côtés, le carré devient rectangle. Séance 2 : sur la fiche, le nom est écrit sous le cadre et un trait plus épais donne parfois le départ. L'élève pose un petit rond sur chaque sommet avant de tracer, à la règle ou à main levée appuyée. Un camarade nomme la figure sans regarder le mot écrit. Gardez deux minutes pour comparer les triangles de la classe : ils sont tous différents, et tous justes."
+  },
+  "1:shapes-on-dot-paper#carre-rectangle-triangle": {
+   "title": "Carré, rectangle, triangle : compter les carreaux et tracer",
+   "objective": "Les élèves terminent et construisent un carré, un rectangle ou un triangle sur quadrillage, à la règle.",
+   "note": {
+    "mistake": "Le comptage part du carreau déjà occupé par le trait, ou s'arrête sur la mauvaise ligne : le dernier côté se retrouve en biais. Le rectangle est parfois terminé comme un carré, par habitude.",
+    "words": "« Compte les carreaux que tu traverses, pas les lignes. » « Comment sais-tu que ton rectangle est fini ? Compare les deux côtés qui sont face à face. »",
+    "watch": "Vérifiez la tenue de la règle avant la justesse de la figure. La fiche facile donne le modèle entier à reproduire à côté. La difficile propose un assemblage de figures, puis deux constructions sans modèle et un triangle dont les sommets sont sur des points. Proposez du papier à gros carreaux à ceux dont la main fatigue."
+   },
+   "routine": "Séance 1 : au tableau quadrillé, dessinez deux côtés d'un carré de quatre carreaux et posez le feutre : « Il me manque quoi ? » Un élève compte quatre carreaux, place le sommet, trace. Faites la même chose avec un rectangle de quatre sur trois et laissez un élève se tromper volontairement d'un carreau : à quoi voit-on que ce n'est plus un rectangle ? Séance 2 : la fiche propose des figures commencées. Compter, marquer le sommet, tracer : on garde cet ordre. Les binômes échangent ensuite leurs feuilles et recomptent les carreaux du camarade, côté par côté. Pour clore la leçon, dictez une figure : « Un rectangle, six carreaux de long, trois de large. » Tout le monde a-t-il le même ? Certains l'ont mis debout, et il reste juste."
+  },
+  "1:plan-of-the-classroom": {
+   "title": "Le plan de la classe : qui est assis où ?",
+   "objective": "Les élèves lisent un plan de classe vu d'en haut, y placent un camarade grâce à un indice et décrivent un chemin.",
+   "note": {
+    "mistake": "La gauche et la droite se renversent dès que l'élève tient la feuille à l'envers du tableau. « Devant » devient « en haut de la feuille », même lorsque le plan est tourné.",
+    "words": "« Assieds-toi en pensée à la place de Zoé. Tu regardes le tableau. De quel côté est ta main droite ? » « Qui vois-tu quand tu regardes devant toi ? »",
+    "watch": "Avant toute question, faites montrer le tableau sur le plan. Tourner la feuille dans le sens de la classe aide beaucoup. La fiche facile se répond en entourant un prénom. La difficile parle de la porte et de la fenêtre, puis demande de tracer un chemin entre les tables. Affichez le plan de votre classe : il servira au moindre changement de place."
+   },
+   "routine": "Séance 1 : « Je pense à quelqu'un qui est assis juste derrière Emma. » Commencez par des devinettes dans la vraie classe : devant, derrière, à gauche, à droite, entre. Puis dessinez le plan avec les élèves, comme si l'on volait au plafond : le tableau, la porte, les fenêtres, une table par élève. Chacun retrouve la sienne et pose dessus une étiquette à son prénom. Un élève trace du doigt le chemin de sa table au coin lecture, un autre le parcourt pour de vrai. Séance 2 : la fiche montre une autre classe. On cherche d'abord de quel côté est le tableau. Les élèves placent un prénom, puis répondent aux questions. Rangez en jouant : un élève décrit un chemin (« je sors de ma place, je passe devant la fenêtre… ») et la classe dit où il arrive."
+  },
+  "1:code-a-path": {
+   "title": "Le robot de la classe : avance, pivote",
+   "objective": "Les élèves suivent, choisissent et écrivent une suite d'instructions pour aller d'une case à une autre.",
+   "note": {
+    "mistake": "« Pivote à droite » est exécuté comme un pas vers la droite : le robot change de case sans avoir avancé. Quand il regarde vers le bas de la feuille, sa droite est confondue avec la nôtre.",
+    "words": "« Le robot tourne, ses pieds ne bougent pas. Où regarde-t-il maintenant ? » « Mets-toi derrière lui : où est sa main droite ? »",
+    "watch": "Repérez ceux qui comptent la case de départ, l'erreur ressemble à celle du jeu de l'oie. La fiche facile fait suivre un programme jusqu'à une lettre. La difficile fait écrire les nombres et les lettres D ou G, puis un programme entier. Aucun appareil n'est nécessaire ; si l'école possède un robot de sol, il prend la relève."
+   },
+   "routine": "Séance 1 : un quadrillage au sol, des dalles ou du ruban adhésif, et un élève-robot. Il n'exécute que trois ordres : « avance de 2 », « pivote à droite », « pivote à gauche ». Pivoter, c'est tourner sur place, sans changer de case. La classe veut l'envoyer jusqu'à la chaise ; on dicte, il obéit, même quand l'ordre est mauvais. Où faut-il corriger ? Notez au tableau le programme qui a marché. Séance 2 : la fiche dessine le chemin du robot, son nez rouge montre où il regarde. Les élèves comparent les programmes proposés ligne par ligne et entourent le bon. Ils ont le droit de tourner la feuille ou de pousser un petit personnage. Pour terminer, chaque binôme écrit un programme de trois ordres et le fait jouer à un autre binôme dans la classe."
+  },
+  "1:ordinal-numbers#combien-devant-moi": {
+   "title": "Je suis le 6e : combien sont devant moi ?",
+   "objective": "Les élèves passent du rang au nombre d'éléments qui précèdent, et inversement, puis retrouvent un signe éloigné dans une suite régulière.",
+   "note": {
+    "mistake": "Le 6e aurait six élèves devant lui : rang et nombre se confondent. Dans l'autre sens, onze élèves devant donnent « je suis le 11e ».",
+    "words": "« Compte-toi : si tu es le 6e, tu fais partie des six. Combien restent devant ? » « Le premier, combien en a-t-il devant lui ? »",
+    "watch": "La question du coureur au milieu (cinq devant, sept derrière) piège les plus rapides, qui répondent douze : il manque le coureur lui-même. La fiche facile s'appuie sur une file d'animaux à compter. La difficile cherche le 17e signe d'une suite qui se répète, on peut la prolonger au crayon."
+   },
+   "routine": "Séance 1 : la file pour aller à la cantine fait très bien l'affaire. « Lina, à quelle place es-tu ? Sixième. Et combien d'élèves y a-t-il devant toi ? » On compte, cinq. Essayez avec le premier : devant lui, personne. Les élèves remarquent vite le lien, faites-le formuler par eux. Puis masquez le début de la file avec un grand carton : « Il y a huit élèves derrière le carton, je suis juste après. Quel est mon rang ? » Séance 2 : la fiche demande la même gymnastique avec des nombres plus grands, sans dessin. Une file de ronds au brouillon dépanne toujours. Si le temps le permet, accrochez au tableau une suite A, B, A, B et demandez la dixième lettre. Dernière question avant la sortie : ce soir, le 12e à passer la porte aura combien de camarades devant lui ?"
+  },
+  "1:tens-and-ones#preparer-une-collection": {
+   "title": "Préparer 44 jetons sans les compter un par un",
+   "objective": "Les élèves préparent une collection d'un nombre donné avec des paquets de dix et des unités, et disent combien de paquets il faut.",
+   "note": {
+    "mistake": "Dans « 7 jetons et 6 paquets de 10 », l'élève écrit 76 parce qu'il note les nombres dans l'ordre où il les entend. Au moment de préparer 65, il prend parfois 5 paquets et 6 jetons.",
+    "words": "« Combien de paquets de dix faut-il ? Et combien de jetons tout seuls ? » « Ce 7, ce sont des paquets ou des jetons ? »",
+    "watch": "Laissez les bûchettes sur la table pendant la fiche : celui qui les touche encore a besoin de sentir le paquet. La fiche facile propose des tas à entourer. La difficile demande combien ajouter pour obtenir 50 ou 33, puis fait ouvrir un paquet : 73, c'est aussi six paquets et treize jetons."
+   },
+   "routine": "Séance 1 : installez une réserve de bûchettes, des paquets de dix attachés et une boîte de bûchettes seules. Un élève passe commande : « Il m'en faut 44. » Le magasinier ne compte pas de un en un, il annonce avant de se servir : quatre paquets et quatre bûchettes. Le client vérifie. Changez les rôles, puis compliquez : la réserve n'a plus que trois paquets, comment faire quand même ? On complète avec quatorze bûchettes seules. Séance 2 : la fiche passe la même commande avec des jetons. Les élèves écrivent les paquets et les jetons, puis dessinent la collection, un trait pour dix et un point pour un. Attention à la dernière partie, où les jetons seuls sont annoncés en premier. Rangez la réserve en vérifiant ensemble que chaque paquet compte bien dix bûchettes."
+  },
+  "1:mental-math-to-100#ajouter-9": {
+   "title": "Ajouter 9 : un saut de dix, un pas en arrière",
+   "objective": "Les élèves ajoutent 9 de tête en ajoutant 10 puis en enlevant 1.",
+   "note": {
+    "mistake": "Le pas se fait dans le mauvais sens : 34 + 9 devient 45, parce qu'on ajoute encore 1 après avoir ajouté 10. D'autres continuent à compter neuf fois sur leurs doigts, souvent avec un doigt de trop.",
+    "words": "« J'ai ajouté 10. Est-ce trop ou pas assez ? Alors, que dois-tu faire du 1 ? » « Dis-moi seulement les deux nombres où tu passes. »",
+    "watch": "Vérifiez d'abord que l'élève sait ajouter 10 sans compter, sinon l'astuce ne lui sert à rien : le tableau des nombres l'aide, une ligne plus bas puis une case en arrière. La fiche facile dessine les deux sauts. La difficile cache un des nombres, fait avancer de 9 en 9 et demande quel chemin est juste."
+   },
+   "routine": "Séance 1 : écrivez 24 + 10, puis 24 + 9, et taisez-vous. Les élèves calculent le premier sans peine. Que change le deuxième ? Un de moins à ajouter, donc un de moins au résultat. Sur la droite numérique vide, un grand saut jusqu'à 34 et un petit pas en arrière jusqu'à 33. Essayez aussitôt avec 17 + 9 et 58 + 9, en faisant dire le chemin : « 58, 68, 67. » Séance 2 : la fiche donne une douzaine d'additions à faire de tête et deux petits problèmes, des croissants et des livres. Les élèves chuchotent leur chemin au voisin avant d'écrire. Reprenez ensuite trois calculs dans le désordre, ardoise levée. À partir de demain, un « plus 9 » entre dans le rituel de calcul mental, chaque jour un seul."
+  },
+  "1:mental-math-to-100#enlever-a-des-dizaines": {
+   "title": "50 − 6 : casser une dizaine",
+   "objective": "Les élèves soustraient de tête un petit nombre à des dizaines entières en s'appuyant sur les compléments à 10.",
+   "note": {
+    "mistake": "La dizaine cassée est oubliée : 50 − 6 donne 54, l'élève a bien trouvé 4 mais il a gardé les cinq dizaines. À l'inverse, 80 − 7 devient 13 quand les deux nombres se mélangent.",
+    "words": "« Tu as cassé une dizaine. Combien t'en reste-t-il d'entières ? » « Ton résultat peut-il être plus grand que 50 ? »",
+    "watch": "Une hésitation sur 10 − 8 suffit à bloquer 40 − 8 : revenez aux compléments à 10 plutôt qu'à la règle. La fiche facile dessine la dizaine cassée et fait barrer les cubes. La difficile cache un nombre, puis fait chercher les égalités fausses, comme 70 − 1 = 79."
+   },
+   "routine": "Séance 1 : cinq barres de dix sur la table. « J'en veux enlever six. » Impossible, tout est attaché ! Un élève propose de casser une barre : il reste quatre barres et dix petits cubes. On retire six cubes, il en reste quatre, donc 44. Refaites-le avec 30 − 4 et 80 − 7, puis cachez le matériel et demandez de l'imaginer. Séance 2 : commencez par une minute de compléments, 10 − 7, 10 − 2, 10 − 5, réponses sur l'ardoise. Ces résultats suffisent pour toute la fiche. Les élèves calculent de tête, puis lisent deux problèmes, un parking et des œufs. À la correction, gardez une soustraction par élève et demandez-lui de la raconter : « 60, c'est 50 et 10. 10 moins 7, 3. Il reste 53. »"
+  },
+  "1:column-addition-with-a-carry": {
+   "title": "Poser une addition : la dizaine que l'on retient",
+   "objective": "Les élèves alignent les unités et les dizaines, additionnent en commençant par les unités et écrivent la retenue quand il y en a une.",
+   "note": {
+    "mistake": "L'élève écrit 12 dans la colonne des unités et obtient 712, ou note le 2 et oublie d'ajouter la dizaine retenue. En posant 76 + 6 lui-même, il place le 6 sous le 7.",
+    "words": "« Douze unités, c'est une dizaine et combien d'unités ? Où va la dizaine ? » « Dans quelle colonne range-t-on le 6 : c'est six quoi ? »",
+    "watch": "Une retenue écrite partout, même là où il n'y en a pas, montre un geste appris sans le sens : revenez aux barres. La fiche facile prévoit une petite case pour la retenue. La difficile additionne trois nombres, comme 5 + 27 + 31. Un quadrillage bien marqué évite les colonnes qui glissent."
+   },
+   "routine": "Séance 1 : 45 + 37 avec le matériel et au tableau en même temps. Cinq cubes et sept cubes, douze. On échange dix cubes contre une barre, et cette barre rejoint les autres : voilà la petite dizaine que l'on écrit en haut de la colonne. Un élève manipule, un autre écrit, la classe raconte. Puis 42 + 35 : rien à échanger, donc rien à retenir. Séance 2 : avant de calculer, les élèves parcourent la fiche et mettent un point à côté des additions qui auront une retenue. Ils regardent seulement les unités. Ensuite ils calculent et vérifient leur pari. Pour les deux dernières, ils posent eux-mêmes l'opération sur les carreaux. On finit par une addition fausse écrite au tableau, 57 + 24 = 71 : qu'a oublié celui qui l'a faite ?"
+  },
+  "1:two-step-word-problems": {
+   "title": "Il se passe deux choses : deux calculs",
+   "objective": "Les élèves résolvent un problème en deux étapes, avec des nombres jusqu'à 30, et utilisent le premier résultat pour le deuxième calcul.",
+   "note": {
+    "mistake": "L'élève s'arrête après le premier calcul et écrit 22 comme réponse. Il lui arrive aussi d'additionner les trois nombres qu'il voit, quoi que raconte l'histoire.",
+    "words": "« Qu'as-tu trouvé là ? Est-ce que cela répond à la question ? » « Raconte-moi l'histoire avec tes mots, sans les nombres. »",
+    "watch": "Le problème des tulipes et des roses commence par une réunion, celui des croquettes ajoute deux fois : ils n'ont pas la même forme, prenez le temps d'en parler. La fiche facile donne les deux calculs à compléter. La difficile demande de choisir le premier calcul. Lisez l'énoncé à qui bute sur les mots, la difficulté est ailleurs."
+   },
+   "routine": "Séance 1 : quatorze jetons dans une boîte. « Lina a 14 images. Sa sœur lui en donne 8. » Arrêtez l'histoire : où en est-on ? 22. « Puis Lina en donne 4 à Tom. » Un élève joue chaque moment avec les jetons, un autre écrit le calcul en dessous de l'image. Relisez ensuite tout le problème et demandez ce que chaque calcul raconte. Séance 2 : les élèves lisent les trois problèmes de la fiche, à deux si la lecture est encore lente. Ils soulignent ce qui arrive en premier, puis ce qui arrive ensuite. Laissez-les dessiner. À la mise en commun, un binôme présente ses deux calculs sans dire la réponse, la classe la trouve. Terminez en faisant inventer la fin d'une histoire : « Dans le bus, il y a 9 personnes. Il en monte 6, puis… »"
+  },
+  "1:equal-group-stories": {
+   "title": "Des groupes égaux : combien en tout, combien de groupes ?",
+   "objective": "Les élèves résolvent des problèmes de groupes égaux jusqu'à 30 en dessinant ou en additionnant plusieurs fois le même nombre.",
+   "note": {
+    "mistake": "Quatre paquets de cinq biscuits donnent 4 + 5 = 9 : les deux nombres sont pris, l'histoire est perdue. Dans le problème des œufs, l'élève répond parfois 18, le nombre qu'il a sous les yeux.",
+    "words": "« Dessine un seul paquet. Combien de paquets comme celui-là ? » « Tu cherches des biscuits ou des paquets ? »",
+    "watch": "Un rond pour le groupe, des points dedans : ce dessin suffit, les beaux biscuits prennent toute la séance. La fiche facile montre les groupes et l'addition à compléter. La difficile demande quelle addition va avec l'histoire. Le signe × attendra le CE1 ; si un élève le connaît, accueillez-le sans l'imposer aux autres."
+   },
+   "routine": "Séance 1 : quatre enveloppes, cinq jetons dans chacune. On n'ouvre que la première et l'on annonce que les autres sont pareilles. Combien de jetons en tout ? Certains dessinent les quatre paquets, d'autres écrivent 5 + 5 + 5 + 5, d'autres comptent de 5 en 5. Affichez les trois façons côte à côte, elles disent la même chose. Puis retournez la question : 18 œufs, des boîtes de 6, combien de boîtes ? On fait des paquets de six jusqu'à épuisement. Séance 2 : la fiche mélange les deux questions. Avant de chercher, les élèves disent ce qu'ils connaissent déjà : le nombre de groupes, ou ce qu'il y a dans un groupe. Aucun signe nouveau n'est à apprendre, l'addition suffit. En fin de leçon, un élève pose à la classe un problème sur les tables de la classe."
+  },
+  "1:measure-length-units#comparer-des-segments": {
+   "title": "Quel segment est le plus long ? Bande de papier et règle",
+   "objective": "Les élèves mesurent des segments à la règle graduée en partant du zéro et les rangent du plus court au plus long.",
+   "note": {
+    "mistake": "La mesure commence au bord de la règle ou au trait du 1, et tous les résultats sont décalés de la même façon. Un segment penché paraît plus long à certains, simplement parce qu'il occupe plus de place.",
+    "words": "« Où est le zéro sur ta règle ? Pose-le au début du segment. » « Que lis-tu à l'autre bout ? »",
+    "watch": "Regardez les règles du matériel de classe : si le zéro est usé ou placé au bord, prévenez les élèves. Fiche facile : comparer deux segments sans mesurer, avec la réponse « même longueur » possible. Fiche difficile : retrouver tous les segments de 4 cm, puis en tracer de 6 cm et de 7 cm."
+   },
+   "routine": "Séance 1 : tracez au tableau deux segments, l'un droit, l'autre penché, presque de la même longueur. Votez. L'œil ne suffit pas : on reporte la longueur du premier sur une bande de papier, puis on la porte sur l'autre. Et si l'on voulait dire de combien il est plus long ? On sort la règle, et l'on cherche le zéro, qui n'est pas toujours au bord. Un élève mesure volontairement à partir du 1, la classe proteste. Séance 2 : cinq segments à mesurer sur la fiche. L'élève pose le zéro, lit le nombre à l'autre bout, écrit « cm » avec le nombre. Ensuite il range ses mesures. En binôme, on se contrôle : deux mesures différentes pour le même segment, l'un des deux recommence. Pour finir, chacun trace un segment de 7 cm et le fait vérifier."
+  },
+  "1:metre-and-centimetre": {
+   "title": "Le mètre et le centimètre : m ou cm ?",
+   "objective": "Les élèves choisissent l'unité qui convient, connaissent quelques longueurs de repère et savent que 1 m égale 100 cm.",
+   "note": {
+    "mistake": "Le nombre décide à la place de l'unité : 100 cm paraît plus long que 2 m, parce que 100 est plus grand que 2. Sur la fiche, le dessin d'une fourmi et celui d'un lit ont la même taille, et certains répondent d'après l'image.",
+    "words": "« Montre-moi avec tes mains. Est-ce que cela tient dans la classe ? » « Dans un mètre, combien de centimètres ? Il y en a déjà 70, combien en manque-t-il ? »",
+    "watch": "Laissez au mur trois repères, avec leur dessin : le doigt, 1 cm ; la largeur de la porte, un peu moins de 1 m ; la hauteur de la porte, 2 m. La fiche facile fait seulement choisir entre m et cm. La difficile demande de juger des phrases vraies ou fausses et de ranger des longueurs écrites dans les deux unités."
+   },
+   "routine": "Séance 1 : déroulez un mètre de couturière ou posez la grande règle du tableau. Combien de centimètres là-dessus ? On les montre dizaine par dizaine, jusqu'à 100. Puis chacun cherche sur lui un centimètre, la largeur d'un doigt, et cherche dans la classe quelque chose qui mesure à peu près un mètre. Le crayon, le couloir, la fourmi, le bus : m ou cm ? On répond en levant la bonne étiquette. Séance 2 : la fiche propose trois longueurs par objet, une seule est possible. Une voiture de 4 cm existe, mais c'est un jouet : ici, on parle des vraies choses. Suivent des compléments à 100, avec des dizaines entières. On termine par la chasse demandée en bas de page, un objet de la classe plus long que 1 m, à vérifier avec le mètre."
+  },
+  "1:compare-weights": {
+   "title": "Lourd, léger, même masse",
+   "objective": "Les élèves comparent des objets sur une balance, emploient plus lourd, plus léger et même masse, et rangent trois objets.",
+   "note": {
+    "mistake": "Gros veut dire lourd pour beaucoup d'élèves, qui n'attendent pas la pesée. D'autres lisent la balance à l'envers et donnent l'avantage au plateau du haut.",
+    "words": "« Quel plateau est descendu ? » « Tu sais que la citrouille est plus lourde que la noix de coco, et la noix de coco plus lourde que l'orange. As-tu besoin de peser la citrouille et l'orange ? »",
+    "watch": "L'accord au féminin (lourde, légère) se travaille ici sans faire de leçon de grammaire. Prévenez les familles si vous utilisez des fruits à coque ou des aliments, des objets de la classe conviennent aussi bien. La fiche facile fait choisir entre plus lourd et plus léger. La difficile juge des phrases vraies ou fausses d'après deux pesées, avec le cas de deux objets de même masse."
+   },
+   "routine": "Séance 1 : une citrouille ou un gros chou, une orange, une noix de coco, un citron. À main levée, puis à deux mains, les élèves donnent leur ordre. La balance vérifie, deux objets à la fois. Chaque pesée se dit en deux phrases, une dans chaque sens : « Le chou est plus lourd que l'orange. L'orange est plus légère que le chou. » Écrivez les quatre mots au tableau, lourd, lourde, léger, légère. Séance 2 : deux pesées dessinées, trois fruits, et il faut trouver l'ordre. Certains en ont besoin pour de vrai, laissez la balance à disposition. Les phrases à compléter demandent le bon mot et le bon accord. À la fin, posez une question sans balance : un sac de billes et le même sac vidé de moitié, qui penche ? Et comment obtenir l'équilibre ?"
+  },
+  "1:time-read#moments-de-la-journee": {
+   "title": "Quelle heure est-il quand je goûte ?",
+   "objective": "Les élèves associent une heure entière à un moment de la journée et disent s'il s'agit du matin, de l'après-midi ou du soir.",
+   "note": {
+    "mistake": "L'élève lit bien 7 heures et répond « le matin » pour le dîner. La petite et la grande aiguille s'échangent encore chez quelques-uns : midi se lit alors « 12 » sans aucun lien avec le repas.",
+    "words": "« Fait-il jour ou nuit quand tu te couches ? Alors, 8 heures du matin ou 8 heures du soir ? » « Et chez toi, est-ce à peu près à cette heure-là ? »",
+    "watch": "Les horaires changent d'une famille à l'autre, on dit donc « à peu près » : écartez seulement l'impossible. La fiche facile relie des moments à des horloges. La difficile fait numéroter cinq moments dans l'ordre, puis écrire l'heure avec « du matin » ou « du soir ». Gardez la frise affichée, elle servira aux élèves qui demandent sans cesse quand c'est l'heure de sortir."
+   },
+   "routine": "Séance 1 : toute la journée, à chaque changement d'activité, arrêtez-vous dix secondes devant l'horloge : « Il est 10 heures, c'est la récréation. » L'après-midi, accrochez au tableau une frise de la journée avec cinq dessins faits par les élèves et l'heure sous chacun. Puis une question qui dérange : à 8 heures, on arrive à l'école… ou l'on se couche ? Les deux ! L'aiguille passe deux fois par jour au même endroit. Séance 2 : la fiche demande quelle heure va avec quelle action. Deux propositions tombent toujours au mauvais moment de la journée. Les élèves cherchent d'abord le moment, ensuite l'heure. Pour finir, un élève mime une action, la classe annonce une heure possible en précisant matin, après-midi ou soir."
+  },
+  "1:solids-and-their-faces": {
+   "title": "Cube, pavé, boule, cylindre, cône",
+   "objective": "Les élèves reconnaissent cinq solides, nomment le cube, le pavé et la boule, et comptent les faces du cube et du pavé.",
+   "note": {
+    "mistake": "Les faces cachées sont oubliées : l'élève regarde le dessin du cube et répond trois. Le pavé s'appelle « rectangle » et le cube « carré », les noms des figures planes étant plus familiers.",
+    "words": "« Touche chaque face avec ta main. Celle du dessous aussi. » « Le carré est une face. L'objet entier, comment s'appelle-t-il ? »",
+    "watch": "Montrez aussi un pavé qui a deux faces carrées, c'est encore un pavé. Le cône et le cylindre se reconnaissent, on n'exige pas leur description. La fiche facile fait entourer des noms. La difficile propose des devinettes et trie les solides qui ne roulent pas. Conservez les boîtes, elles seront démontées à la prochaine leçon."
+   },
+   "routine": "Séance 1 : la semaine précédente, faites remplir un carton d'emballages propres. On trie, sans donner de consigne d'abord : qui va avec qui, et pourquoi ? Les noms arrivent ensuite, avec un modèle de chaque. Prenez un dé et une boîte de céréales : combien de faces ? Une gommette sur chaque face déjà comptée, et l'on s'arrête quand il n'en manque plus. Six, pour les deux ! Alors, qu'est-ce qui les distingue ? Séance 2 : sur la fiche, il faut dire à quel solide un objet ressemble, puis compléter les phrases sur les faces. Les boîtes restent sur les tables pour vérifier. La fin de la leçon se joue à l'aveugle : un élève tient un objet derrière son dos et le décrit, ses camarades le nomment."
+  },
+  "1:build-cube-and-cuboid": {
+   "title": "Fabriquer un cube et un pavé avec leurs faces",
+   "objective": "Les élèves choisissent les six faces d'un cube ou d'un pavé, repèrent celles qui se font face et construisent le solide.",
+   "note": {
+    "mistake": "Quatre carrés suffiraient pour un cube : l'élève fait le tour et oublie le haut et le bas. Pour la face en face, il montre souvent une face voisine, celle qui touche la face coloriée.",
+    "words": "« Pose ta boîte sur la table. Quelle face ne vois-tu plus ? » « Si je pousse cette face tout droit, laquelle vais-je rencontrer ? »",
+    "watch": "Prédécoupez les faces, l'objet de la leçon n'est pas la découpe. Un pavé d'aspect cubique embarrasse, mesurez alors un côté. La fiche facile fait choisir le bon lot de faces. La difficile donne un premier patron à découper et à plier, puis un cube en pailles et en pâte à modeler : huit boules, douze pailles."
+   },
+   "routine": "Séance 1 : chaque groupe démonte une petite boîte en carton le long des plis. Étalées sur la table, les faces vont deux par deux : le dessus et le dessous, l'avant et l'arrière, les deux côtés. On les superpose pour s'en assurer. Distribuez alors six carrés pareils en carton et du ruban adhésif, le groupe monte un cube. Il manquait un carré à un groupe ? La boîte reste ouverte. Séance 2 : la fiche demande combien de faces de chaque sorte et quelle face est pareille à celle qui manque. Les élèves reprennent leur boîte et la tournent. Le problème de Nina, deux cubes avec des carrés, se dessine ou s'additionne. Exposez les constructions, et demandez à chaque groupe de dire de quoi il a eu besoin : « six carrés pareils », rien de moins."
+  },
+  "1:build-from-a-model": {
+   "title": "Construire comme sur le modèle",
+   "objective": "Les élèves reproduisent un assemblage de cubes d'après un dessin et comptent tous les cubes, même ceux qu'on ne voit pas.",
+   "note": {
+    "mistake": "Seuls les cubes visibles sont comptés, l'escalier de deux étages en perd un. En reproduisant, des élèves mettent à gauche ce qui est à droite, comme dans un miroir.",
+    "words": "« Ce cube est en haut. Sur quoi est-il posé ? » « Mets ta construction à côté du dessin, dans le même sens. Voit-on la même chose ? »",
+    "watch": "Une dizaine de cubes emboîtables par binôme suffit. Le dessin en perspective s'apprend, laissez construire avant de faire compter. La fiche facile demande de retrouver la construction identique au modèle. La difficile montre une tour de solides différents : on écrit leurs noms, puis on dessine un pavé en bas, un cylindre dessus et une boule tout en haut."
+   },
+   "routine": "Séance 1 : construisez derrière un livre un petit assemblage de cinq cubes, puis découvrez-le. Les binômes le refont à l'identique ; ils ont le droit de se lever pour en faire le tour. Remplacez ensuite l'objet par une photo ou un dessin, on ne peut plus tourner autour. Un cube posé en hauteur : qu'y a-t-il dessous ? Il ne tient pas en l'air. Séance 2 : six constructions sur la fiche, à monter avant de compter. L'élève écrit le nombre de cubes, puis dessine une tour de six cubes vue de face. Les plus à l'aise annoncent le nombre avant de construire et vérifient ensuite. On démonte ensemble la dernière construction, étage par étage, en comptant : le nombre du dessin et celui du tas doivent être les mêmes."
+  },
+  "1:change-money": {
+   "title": "Pièces et billets : combien d'argent y a-t-il ?",
+   "objective": "Les élèves distinguent les pièces et les billets en euros et comptent une somme en commençant par la plus grande valeur.",
+   "note": {
+    "mistake": "Une pièce de 2 € compte pour un : l'élève compte les pièces, pas leur valeur. En changeant de sorte de monnaie, il repart de zéro ou garde l'ancien pas, 10, 20, 22 devenant 10, 20, 30.",
+    "words": "« Que dit le nombre sur cette pièce ? Alors, de combien avances-tu ? » « Commence par le billet le plus grand. »",
+    "watch": "Séparez les deux questions, combien de pièces et combien d'euros, car elles se mélangent longtemps. Toutes les sommes de cette séquence sont en euros entiers, les centimes viendront au CE1. Celui qui hésite touche chaque pièce en disant la somme où il est arrivé. Vous pouvez ouvrir dès maintenant un coin marchand dans la classe."
+   },
+   "routine": "Séance 1 : une boîte de monnaie factice par groupe, triée d'abord en deux tas, pièces et billets. Pièces de 1 € et de 2 €, billets de 5 €, 10 € et 20 € : on lit le nombre, on cherche le signe €. Posez un billet de 10 et trois pièces de 2 : « Combien d'argent ? » On montre le billet, dix, puis on avance, douze, quatorze, seize. Combien y a-t-il de morceaux de monnaie sur la table ? Quatre, mais seize euros. Séance 2 : la fiche présente quatre porte-monnaie à compter et deux objets avec leur prix, il faut dire lequel est le plus cher. L'élève peut reproduire chaque porte-monnaie avec la monnaie factice. Rangez en caisse : un élève annonce une somme, ses camarades la composent avant de la remettre dans la boîte."
+  },
+  "1:change-money#payer": {
+   "title": "Payer avec le moins de billets et de pièces",
+   "objective": "Les élèves composent un prix donné avec le moins possible de billets et de pièces, et calculent le prix de deux achats.",
+   "note": {
+    "mistake": "L'élève dépasse le prix, 30 € pour 28 €, en se disant que l'on rendra : la consigne demande ici la somme exacte. D'autres dessinent chaque détail du billet et n'arrivent pas au bout.",
+    "words": "« Quel est le plus grand billet que tu peux donner sans dépasser ? Il te reste combien à payer ? » « Est-ce qu'une seule pièce peut en remplacer deux ? »",
+    "watch": "Pour vérifier, l'élève recompte à voix haute ce qu'il a dessiné. Si 51 € effraie, commencez par 28 €. Les totaux se calculent comme n'importe quelle addition, 12 + 13 puis 9 + 27, avec le symbole € derrière le résultat. Les rôles de client et de marchand tournent, tout le monde passe à la caisse."
+   },
+   "routine": "Séance 1 : le magasin de la classe ouvre. Cinq objets, cinq étiquettes en euros entiers. Le client paie le prix exact, le marchand recompte. Un livre à 28 € : quelqu'un aligne vingt-huit pièces de 1 €, c'est juste, mais le marchand soupire. Qui peut payer avec moins ? Un billet de 20, un de 5, une pièce de 2, une de 1. Comment s'y prendre à coup sûr ? On prend le plus grand billet possible, puis on regarde ce qui reste. Séance 2 : la fiche fait dessiner la monnaie. Un rectangle avec 10 pour un billet, un rond avec 2 pour une pièce, inutile d'en faire davantage. Viennent ensuite deux totaux à calculer. On compare pour finir les deux façons de faire 10 € trouvées par chacun, et l'on compte combien la classe en a trouvé."
+  },
+  "1:coins#composer-une-somme": {
+   "title": "Une même somme, deux façons",
+   "objective": "Les élèves composent une même somme en euros de plusieurs façons et disent si l'argent suffit pour un achat.",
+   "note": {
+    "mistake": "La deuxième façon est la première dans un autre ordre : un billet de 10 et une pièce de 2, puis une pièce de 2 et un billet de 10. Dans le problème des pièces de 2 €, l'élève répond 12.",
+    "words": "« Est-ce que tu as pris d'autres billets, ou les mêmes rangés autrement ? » « Avec combien d'euros Lina arrive-t-elle à la caisse ? Et le livre, il coûte ? »",
+    "watch": "Passer d'une solution à une autre par échange, un billet contre deux de 5, est plus sûr que de tout recommencer. La liste au tableau peut rester plusieurs jours, avec un nouvel essai chaque matin. Certains élèves chercheront toutes les façons : encouragez-les à les ranger pour n'en oublier aucune."
+   },
+   "routine": "Séance 1 : écrivez 12 € au milieu du tableau. Chaque binôme cherche avec la monnaie factice et vient dessiner une solution différente de celles qui sont déjà là. Deux billets de 5 et une pièce de 2, un billet de 10 et deux pièces de 1, six pièces de 2… Combien en trouverons-nous ? L'intérêt est de vérifier celles des autres. Séance 2 : la fiche demande deux compositions pour 12 €, puis pour 25 €, et un paiement exact à entourer. Elle se termine par deux petits problèmes : l'argent de Lina suffit-il pour un livre à 17 € ? Combien de pièces de 2 € pour payer 12 € ? Les élèves gardent la monnaie à portée de main. Mettez en commun la réponse « non » et sa raison, car c'est la justification qui compte : il manque…"
+  },
+  "1:change-money#rendre-la-monnaie": {
+   "title": "Rendre la monnaie en avançant",
+   "objective": "Les élèves trouvent la monnaie à rendre en avançant du prix jusqu'à la somme donnée.",
+   "note": {
+    "mistake": "Le marchand rend le prix : 6 € pour un cahier à 6 €. Ou bien l'élève écrit 10, la valeur du billet donné. En avançant, il compte le nombre de départ et rend un euro de trop.",
+    "words": "« Le client a donné plus que le prix. Combien de plus ? » « Pars de 6 sans le compter, avance jusqu'à 10. »",
+    "watch": "Avancer est plus sûr ici que soustraire, et c'est ainsi que font beaucoup de commerçants. Restez aux billets de 10 € et de 20 €. Pour un élève qui se perd, posez le prix en pièces d'un côté et le billet de l'autre, puis complétez jusqu'à l'égalité. L'opération 20 − 14 viendra à ceux qui la voient, sans obligation."
+   },
+   "routine": "Séance 1 : au magasin de la classe, un cahier coûte 6 € et le client n'a qu'un billet de 10 €. Que fait le marchand ? Il rend la monnaie, et il la rend en comptant : « Six… sept, huit, neuf, dix. » Quatre pièces de 1 € ont glissé vers le client. Le client a son cahier et 4 €, le marchand a son billet, chacun est content. Refaites la scène avec 17 € et un billet de 20, puis jouez par trois : client, marchand, et un contrôleur qui recompte. Séance 2 : la fiche écrit la même chose avec un trou, 6 € + … = 10 €. Les élèves avancent à partir du prix. Le problème des deux jouets demande d'abord un total. Fermez le magasin en faisant dire à quoi sert de recompter sa monnaie avant de quitter la caisse."
+  },
+  "2:addition-tables-both-ways": {
+   "title": "8 + 6, c'est 14 ; et 14, c'est 8 et combien ?",
+   "objective": "Les élèves connaissent les tables d'addition dans les deux sens et trouvent vite le nombre qui manque.",
+   "note": {
+    "mistake": "Devant 13 = 8 + …, l'élève additionne ce qu'il voit et écrit 21. Le résultat placé avant le signe = le déroute, comme si l'opération était écrite à l'envers.",
+    "words": "« 13, c'est 8 et encore combien ? » « De 8, va jusqu'à 10. Combien as-tu déjà ajouté ? Et jusqu'à 13 ? »",
+    "watch": "Chronométrer n'apporte rien ; écoutez plutôt si la réponse vient sans compter sur les doigts. La fiche facile montre la partie cachée dans une barre et relie l'addition à la soustraction. La difficile donne une table d'addition à trous, où il faut parfois retrouver le nombre du bord avant celui de la case."
+   },
+   "routine": "Séance 1 : des cartes avec 14 au recto et 8 + 6 au verso. Montrez un côté, la classe donne l'autre. Le verso est facile, le recto beaucoup moins : 14, c'est 8 et… ? Laissez les élèves raconter comment ils font : l'un passe par 10, l'autre connaît 7 + 7 et se décale. Chaque binôme fabrique six cartes et s'interroge. Séance 2 : la fiche demande le nombre caché, à droite, à gauche, parfois avec le résultat écrit en premier : 16 = 7 + … Rappelez que le signe = se lit dans les deux sens. Deux problèmes suivent, des couverts et des photos ; ils posent la même question avec des mots. Reprenez les cartes en fin de leçon et mettez de côté celles qui résistent. Ce sont elles qui ouvriront le calcul mental de demain."
+  },
+  "2:read-build-3-digit#grandes-collections": {
+   "title": "Plaques de 100, carnets de 10 : préparer 474 timbres",
+   "objective": "Les élèves dénombrent et préparent de grandes collections avec des centaines, des dizaines et des unités, même données dans le désordre.",
+   "note": {
+    "mistake": "Les chiffres sont recopiés dans l'ordre de la phrase : 9 dizaines, 5 unités et 2 centaines donnent 952. Quand il y a plus de neuf unités, l'élève écrit les deux chiffres à la suite des autres.",
+    "words": "« Range d'abord : les centaines, les dizaines, les unités. » « Avec 15 timbres seuls, peux-tu remplir un carnet ? »",
+    "watch": "Demandez la valeur, pas le chiffre : cinq dizaines, combien de timbres ? La fiche facile montre les collections dessinées. La difficile pose la question sans plaques : combien de carnets pour 273 timbres ? Elle finit sur les cahiers vendus par paquets de dix, où il en faut un paquet de plus pour ne manquer de rien."
+   },
+   "routine": "Séance 1 : la poste de la classe. Des feuilles quadrillées de cent cases sont les plaques, des bandes de dix les carnets, et il y a des timbres seuls. Un client demande 235 timbres, le guichetier prépare et annonce. Puis arrive un client étourdi : « Je voudrais 11 timbres, 5 carnets et 1 plaque. » Combien cela fait-il ? Onze timbres, c'est un carnet et un timbre, donc 161. Séance 2 : les élèves retrouvent ces commandes sur la fiche, d'abord en désordre, ensuite à préparer. Ils peuvent dessiner une plaque, un carnet, un timbre avec un carré, un trait, un point. Rassemblez-les sur une question qui divise : « 16 unités, 1 dizaine et 8 centaines », pourquoi n'est-ce pas 8 116 ? Un guichetier volontaire vient le montrer."
+  },
+  "2:compare-order-3-digit#compris-entre": {
+   "title": "Inférieur, supérieur, compris entre",
+   "objective": "Les élèves emploient inférieur à, supérieur à et compris entre pour des nombres jusqu'à 1 000.",
+   "note": {
+    "mistake": "Inférieur et supérieur s'échangent, les deux mots étant longs et nouveaux. « Compris entre 450 et 500 » ne retient que la première borne : 505 est accepté parce qu'il est supérieur à 450.",
+    "words": "« Est-il assez grand pour dépasser la première borne ? Et reste-t-il avant la seconde ? » « Inférieur, comme en dessous. »",
+    "watch": "Les deux conditions se vérifient l'une après l'autre, un doigt sur chaque borne. La fiche facile propose les trois expressions, « égal à » compris. La difficile contient une phrase à discuter : un nombre supérieur à 500 commence-t-il toujours par 5 ? Demandez un exemple qui prouve que non."
+   },
+   "routine": "Séance 1 : une longue corde, des étiquettes 400 et 500 aux deux bouts. Distribuez des nombres, 472, 397, 505, 450. Chacun vient se placer : entre les deux, avant, ou après ? La classe le dit avec les mots exacts, « 397 est inférieur à 400 ». Resserrez les bornes, 450 et 500, qui doit sortir ? Séance 2 : sur la fiche, les élèves entourent tous les nombres compris entre deux autres, il y en a plusieurs. Ils encadrent ensuite des nombres entre deux centaines. Pour la dernière ligne, trois nombres inférieurs à 500 et supérieurs à 480, les réponses diffèrent : on les échange avec un voisin qui contrôle. Clôturez par une devinette dont vous donnez les indices un à un, en demandant après chacun combien de nombres restent possibles."
+  },
+  "2:ordinal-numbers-to-100": {
+   "title": "Le quarante-huitième : les rangs jusqu'à cent",
+   "objective": "Les élèves lisent et écrivent les nombres ordinaux jusqu'à cent et trouvent un rang éloigné dans une suite régulière.",
+   "note": {
+    "mistake": "Le 65e a 65 coureurs devant lui, erreur déjà rencontrée avec de petits nombres. Pour les suites, l'élève continue un dessin jusqu'à perdre le compte, ou s'arrête à la fin d'un groupe sans aller jusqu'au rang demandé.",
+    "words": "« Le 48e est-il devant lui-même ? » « Où finit le dernier groupe entier avant 86 ? Avance ensuite d'un signe à la fois. »",
+    "watch": "Dire les rangs à voix haute reste utile, quatre-vingt-deuxième est un mot difficile. La fiche facile s'appuie sur le dessin de la course. La difficile présente une suite dont l'écart grandit, puis deux problèmes : combien de coureurs derrière le 82e, combien de personnes entre le 24e et le 62e ? Un schéma aide à ne pas compter les bornes."
+   },
+   "routine": "Séance 1 : parlez du cross de l'école. « Je suis arrivé quarante-huitième. » Comment l'écrit-on, en lettres, en chiffres ? 48e. Combien de coureurs avant lui ? Essayez avec le vingt et unième, puis avec le premier, qui ne dit pas « unième ». Frappez ensuite un rythme, main, table, main, table : que fait-on au 20e coup ? Et au 57e ? Les élèves trouvent que tous les coups de rang pair se ressemblent. Séance 2 : la fiche commence par une suite de deux signes et passe à trois lettres, A, B, C. Personne ne dessine 86 lettres ! On compte par trois, 84 finit un groupe, donc la 86e est un B. Laissez deux élèves expliquer leur chemin, puis demandez à la classe d'inventer une suite dont la dixième lettre serait un A."
+  },
+  "2:add-9-19-29": {
+   "title": "Ajouter 9, 19 ou 29, soustraire 9",
+   "objective": "Les élèves ajoutent 9, 19 ou 29 et soustraient 9 de tête en passant par la dizaine entière la plus proche.",
+   "note": {
+    "mistake": "Le même petit pas est fait dans tous les cas : 225 − 9 devient 225 − 10 − 1, soit 214. Pour + 29, certains ajoutent 20 puis 9 et se trompent au passage de la dizaine.",
+    "words": "« Tu as enlevé 10 au lieu de 9. As-tu enlevé trop, ou pas assez ? » « Quelle dizaine entière est la plus proche de 29 ? »",
+    "watch": "La question « trop ou pas assez » remplace n'importe quelle règle apprise. Vérifiez que 338 + 20 est rapide avant d'exiger la suite. La fiche facile guide les deux sauts pour les additions seulement. La difficile cache un nombre, fait avancer de 19 en 19 et parle d'un livre dont les 9 dernières pages n'ont pas été lues."
+   },
+   "routine": "Séance 1 : « J'achète un livre à 19 €, j'avais déjà pour 145 € dans le panier. » Un élève pose l'opération, un autre dit 164 avant qu'il ait fini. Comment a-t-il fait ? 145 + 20, puis un de moins. On trace les deux sauts sur une droite vide. Faites ensuite 145 + 29 de la même façon. La vraie surprise arrive avec 158 − 9 : on enlève 10, 148, et cette fois on ajoute 1. Pourquoi ? Parce qu'on a enlevé un de trop. Séance 2 : les élèves cherchent sur la fiche neuf additions, puis des soustractions d'abord guidées par les sauts. Corrigez en demandant le chemin et non le résultat. Pour finir, chacun invente pour son voisin un calcul où cette astuce est pratique, et un autre où elle ne sert à rien."
+  },
+  "2:multiply-by-10": {
+   "title": "Multiplier par 10 : les unités deviennent des dizaines",
+   "objective": "Les élèves multiplient par 10 un nombre de deux chiffres et expliquent ce que devient chaque chiffre.",
+   "note": {
+    "mistake": "« On ajoute un zéro » est une phrase commode qui trompera les élèves plus tard, avec les prix par exemple. Certains la prennent au mot et confondent × 10 avec + 10 : 42 × 10 = 52.",
+    "words": "« 46 unités deviennent 46 dizaines. Combien cela fait-il ? » « Le 4 valait quarante. Combien vaut-il maintenant ? »",
+    "watch": "Insistez pour que les chiffres bougent, et non la virgule ou le zéro. La fiche facile se fait dans le tableau. La difficile cache un facteur et retourne la question : 240 bouteilles rangées par 10, combien de caisses ? L'élève qui répond 24 sans hésiter peut écrire le problème demandé en bas de page."
+   },
+   "routine": "Séance 1 : 24 enveloppes, 10 images dans chacune. Combien d'images ? Vingt-quatre paquets de dix, donc vingt-quatre dizaines : 240. Affichez le tableau des centaines, des dizaines et des unités, avec les chiffres 2 et 4 sur des cartons. On multiplie par 10, les cartons glissent d'une colonne vers la gauche. Et la colonne des unités ? Elle est vide, on y met un zéro pour le dire. Un élève refait le geste avec 89. Séance 2 : calcul de tête sur la fiche, y compris 10 × 54, dans l'autre ordre. La ligne « 17 dizaines = … unités » pose la même question autrement. Deux problèmes concluent la page, des carnets de timbres et des rangées de théâtre. En partant, une question à emporter : que devient 100 si on le multiplie par 10 ?"
+  },
+  "2:times-table-strategies#doubles-et-multiples-de-25": {
+   "title": "25, 50, 75, 100 : des résultats à savoir par cœur",
+   "objective": "Les élèves mémorisent les doubles et les moitiés de nombres courants et les premiers multiples de 25.",
+   "note": {
+    "mistake": "Le double de 35 devient 60, la retenue des unités est perdue. Double et moitié s'échangent dans une phrase tournée autrement : « … est la moitié de 26 ».",
+    "words": "« Le double de 30, le double de 5. Ajoute les deux. » « Combien de boîtes de 25 faut-il pour arriver à 100 ? Et à 200 ? »",
+    "watch": "Mémoriser prend plusieurs semaines, cette leçon ne fait que lancer le travail. La fiche facile donne les tableaux des doubles et des moitiés. La difficile demande des réponses rapides et montre que multiplier par 4, c'est doubler deux fois. Avec un élève lent mais juste, réduisez la liste au lieu de presser le rythme."
+   },
+   "routine": "Séance 1 : jeu du double. Vous dites 15, les élèves lèvent 30 ; vous dites « moitié de 60 », ils lèvent 30 aussi. Notez au tableau ceux que tout le monde connaît et ceux qui font hésiter, 35, 45, 150. Venez-en à 25. Deux fois, 50 ; quatre fois, 100. Et trois fois ? Dessinez un carré de cent cases partagé en quatre, chaque quart vaut 25. Séance 2 : des boîtes de 25 craies ouvrent la fiche, puis on avance de 25 en 25 à partir de 300. Le dernier problème, sept élèves et vingt-cinq gommettes, se résout en regroupant : quatre font 100, il en reste trois. Mettez cette idée en valeur si un élève la trouve. Les résultats hésitants s'écrivent sur une affiche, on les relit deux minutes par jour cette semaine."
+  },
+  "2:split-to-multiply": {
+   "title": "Calculer 13 × 7 en coupant 13 en 10 et 3",
+   "objective": "Les élèves multiplient un nombre de 11 à 19 par un nombre d'un chiffre en le coupant en 10 et le reste.",
+   "note": {
+    "mistake": "Seule la dizaine est multipliée : 13 × 9 = 90 + 3. Dans une écriture à compléter, l'élève coupe le deuxième nombre au lieu du premier.",
+    "words": "« Chaque rangée a 13 carreaux. Dans le petit morceau, combien y en a-t-il par rangée, et combien de rangées ? » « As-tu compté tous les carreaux ? »",
+    "watch": "Il faut les tables de 2 à 5 et la multiplication par 10, sinon le découpage devient une charge de plus. La table affichée est permise. La fiche facile dessine le rectangle coupé. La difficile ne donne que le calcul, puis deux problèmes, des étagères de 18 livres et un car de 17 élèves."
+   },
+   "routine": "Séance 1 : un rectangle de 7 rangées de 13 carreaux sur une grande feuille quadrillée. Combien de carreaux ? Compter un par un serait long. Un élève coupe la feuille aux ciseaux : 10 carreaux d'un côté, 3 de l'autre. 7 × 10, 70 ; 7 × 3, 21 ; en tout, 91. Recommencez avec 12 × 4. Où faut-il couper, et pourquoi à 10 ? Séance 2 : la fiche écrit les étapes en ligne, les élèves remplissent. Dans la deuxième partie, ils écrivent eux-mêmes les deux morceaux. Un rectangle à main levée, coupé d'un trait, remplace le matériel. Pour conclure, proposez deux réponses pour 13 × 9, 117 et 93. L'une est fausse : quel morceau n'a pas été multiplié ? Un élève vient le montrer sur un rectangle."
+  },
+  "2:two-step-word-problems#multiplier-puis-ajouter": {
+   "title": "Multiplier d'abord, ajouter ou soustraire ensuite",
+   "objective": "Les élèves résolvent un problème en deux étapes, dont l'une est une multiplication, et disent ce que chaque calcul leur apprend.",
+   "note": {
+    "mistake": "Tous les nombres de l'énoncé sont additionnés, 4 + 6 + 3. Ou bien l'élève multiplie correctement, puis écrit ce premier résultat comme réponse à la question.",
+    "words": "« Qu'as-tu trouvé avec ce calcul ? Écris le mot. » « Dans cette histoire, qu'est-ce qui se répète ? »",
+    "watch": "Le mot écrit derrière chaque nombre (images collées, images qui restent) évite la plupart des oublis. La fiche facile donne les deux étapes à remplir. La difficile fait choisir le premier calcul et demande d'inventer la question. Lisez l'énoncé pour les lecteurs lents, c'est le raisonnement que l'on observe ici."
+   },
+   "routine": "Séance 1 : apportez 4 sachets de 6 billes et 3 billes seules. « Combien de billes ? » Avant de calculer, demandez ce que l'on voit : des groupes pareils, et un reste. Les groupes pareils appellent une multiplication, 4 × 6 = 24. Mais 24 quoi ? Les billes des sachets seulement. Puis 24 + 3. Changez l'histoire : trois billes sont perdues, qu'est-ce qui change dans les calculs ? Séance 2 : à deux, les élèves lisent les problèmes de la fiche et tracent pour chacun un schéma très simple. Ils écrivent les deux calculs, avec un mot derrière chaque résultat. La mise en commun se fait sur le problème des œufs, où l'on enlève à la fin. Terminez en donnant le calcul 5 × 4 + 7 : qui peut raconter une histoire qui lui convient ?"
+  },
+  "2:fractions-same-denominator": {
+   "title": "Un cinquième plus deux cinquièmes",
+   "objective": "Les élèves emploient numérateur et dénominateur et additionnent ou soustraient des fractions de même dénominateur, sans dépasser l'unité.",
+   "note": {
+    "mistake": "Les dénominateurs sont additionnés aussi : 2/5 + 1/5 = 3/10. Le bas de la fraction est lu comme un nombre ordinaire, qui devrait suivre le mouvement.",
+    "words": "« Deux cinquièmes et encore un cinquième. Est-ce que la taille des parts a changé ? » « Combien de parts faut-il pour avoir la bande entière ? »",
+    "watch": "Numérateur, dénominateur : les mots s'installent par l'usage, employez-les vous-même sans exiger de définition. La fiche facile fait nommer et colorier des fractions. La difficile complète jusqu'à 1 et se termine par une tarte partagée en six parts, dont il faut trouver ce qui reste."
+   },
+   "routine": "Séance 1 : une bande de papier pliée en cinq parts égales. On en colorie deux : deux cinquièmes. Écrivez la fraction et nommez les nombres, le dénominateur en bas, qui dit le nombre de parts égales, le numérateur en haut, qui compte celles que l'on prend. Coloriez une part de plus. « Deux cinquièmes et un cinquième, combien de cinquièmes ? » Trois, comme deux pommes et une pomme. Séance 2 : les élèves suivent les bandes de la fiche, puis calculent sans elles. Lire à voix haute aide davantage que n'importe quelle règle. Écrivez pour finir 2/5 + 1/5 = 3/10 et laissez la classe juger : trois dixièmes, est-ce plus ou moins que deux cinquièmes ? On plie une bande en dix pour en avoir le cœur net."
+  },
+  "2:estimate-lengths#reperes-et-estimations": {
+   "title": "À peu près combien ? Estimer avant de mesurer",
+   "objective": "Les élèves estiment une longueur à l'aide de repères connus, puis la vérifient avec la règle ou le mètre.",
+   "note": {
+    "mistake": "L'élève mesure d'abord et recopie la mesure à la place de son estimation, de peur de se tromper. L'unité est oubliée, ou choisie au hasard : une table haute de 7 cm.",
+    "words": "« Combien de doigts tiendraient sur ce ruban ? » « Ton estimation n'a pas besoin d'être exacte, elle doit être possible. »",
+    "watch": "Un écart de deux ou trois centimètres sur un ruban de treize est un très bon résultat. La fiche facile propose trois longueurs, une seule est possible. La difficile fait mesurer la table, la trousse, le pied, puis raisonner : dix livres de 2 cm d'épaisseur, quelle hauteur ? Gardez l'affiche des repères sous les yeux."
+   },
+   "routine": "Séance 1 : constituez avec la classe une petite collection de repères : la largeur d'un doigt, 1 cm ; la hauteur de la porte, à peu près 2 m ; un grand pas d'adulte, 1 m. Demandez ensuite la longueur du couloir. Personne ne sort de mètre, on imagine des pas. Chacun écrit son estimation, puis un binôme mesure. On ne cherche pas le gagnant : une estimation est bonne quand elle est raisonnable. Séance 2 : cinq rubans dessinés sur la fiche. L'élève écrit d'abord ce qu'il pense, au stylo, puis mesure. Rien ne se gomme. Les rubans suivants sont presque toujours mieux estimés que les premiers, faites-le remarquer. Reprenez enfin un objet de la classe, un livre épais ou une étagère, et comparez les estimations avec celles du début."
+  },
+  "2:choose-units": {
+   "title": "Quelle unité pour mesurer cela ?",
+   "objective": "Les élèves choisissent l'unité qui convient à ce que l'on veut savoir d'un objet, longueur ou masse.",
+   "note": {
+    "mistake": "Centimètre et gramme sont choisis parce que l'image est petite sur la feuille. Quelques élèves associent « lourd » à « mètre », l'unité la plus grande qu'ils connaissent, sans se demander ce qu'on mesure.",
+    "words": "« Que veux-tu savoir : s'il est long ou s'il est lourd ? » « Si tu comptais en grammes, le nombre serait-il énorme ? »",
+    "watch": "La phrase complète révèle les confusions que l'entourage cache. La fiche facile n'a que m et cm. La difficile ajoute le litre et le millilitre, que l'on n'étudie pas encore : montrez une bouteille d'un litre et une cuillère, puis laissez deviner. Les unités de contenance reviendront au CE2."
+   },
+   "routine": "Séance 1 : posez sur la table une règle, un mètre ruban et une balance. « Je veux savoir si ce colis est trop lourd. » Quel instrument prend-on ? Et quelle unité dira-t-on, des grammes ou des kilogrammes ? Continuez avec la longueur du colis. Les élèves comprennent qu'il y a deux décisions : ce que l'on mesure, puis une unité ni trop petite ni trop grande. Séance 2 : la fiche montre six dessins et deux unités pour chacun. En binôme, on dit une phrase entière avant d'entourer : « On pèse une pastèque en kilogrammes. » Le dessin ne donne pas la vraie taille, l'élève pense à l'objet qu'il connaît. Au retour, chaque élève cherche dans la classe un objet que l'on mesurerait en centimètres et un autre en mètres, et les autres approuvent ou non."
+  },
+  "2:choose-units#metre-centimetre-kilometre": {
+   "title": "Mètre, centimètre, kilomètre : écrire une longueur",
+   "objective": "Les élèves passent d'une longueur en mètres et centimètres à une longueur en centimètres, savent que 1 km égale 1 000 m, et comparent des longueurs.",
+   "note": {
+    "mistake": "Les nombres se collent sans réfléchir : 3 m 5 cm devient 35 cm. Pour le kilomètre, l'élève garde 100 en tête et complète 600 m avec 40.",
+    "words": "« Trois mètres, combien de centimètres ? Et les cinq ? Ajoute-les. » « Dans un kilomètre, il y a mille mètres. Il te manque combien de centaines ? »",
+    "watch": "Mesurer un élève devant les autres peut gêner, prenez la hauteur d'une armoire si le groupe s'y prête mal. La fiche facile fait choisir l'unité avant de compléter. La difficile compare des longueurs écrites de deux façons et fait nommer trois lieux à plus d'un kilomètre de la maison ; un plan du quartier permet de vérifier."
+   },
+   "routine": "Séance 1 : mesurez la taille d'un élève volontaire contre le mur : 1 m 24 cm. « Et en centimètres seulement ? » Un mètre, cent centimètres ; et vingt-quatre. Pas de tableau de conversion, on pense à ce que vaut un mètre. Demandez l'inverse avec 267 cm. Pour le kilomètre, prenez un trajet connu, de l'école à la piscine : 1 000 grands pas d'adulte. Où irait-on en 500 m ? Séance 2 : la fiche suit le même ordre et finit sur la différence de taille entre Yanis et sa sœur. Les élèves convertissent d'abord les deux tailles dans la même unité. Reprenez-la ensemble au tableau avec une bande dessinée. Avant de ranger, posez une dernière question : 2 m ou 185 cm, lequel est le plus long, et comment le sais-tu ?"
+  },
+  "2:mass-grams#gramme-et-kilogramme": {
+   "title": "Gramme et kilogramme : 1 kg = 1 000 g",
+   "objective": "Les élèves choisissent entre gramme et kilogramme, lisent une pesée et complètent à 1 kg.",
+   "note": {
+    "mistake": "Le nombre l'emporte sur l'unité : 400 g paraît plus lourd que 1 kg. Sur la balance, l'élève compte les poids au lieu d'ajouter leurs valeurs.",
+    "words": "« Dans un kilogramme, combien de grammes ? » « Que dit chaque poids ? Commence par le plus grand et ajoute. »",
+    "watch": "La devinette des plumes divise toujours la classe : même masse, mais un sac bien plus gros. La fiche facile fait choisir entre g et kg, puis la masse possible. La difficile range des masses écrites dans les deux unités et propose deux problèmes de fruits et de farine. Une balance de cuisine convient si l'école n'a pas de poids marqués."
+   },
+   "routine": "Séance 1 : faites passer un trombone, à peu près 1 g, puis un litre d'eau en bouteille, 1 kg. Entre les deux, où placer une pomme, un dictionnaire, une lettre ? On les range sur une corde, de plus en plus lourd, puis la balance vérifie. Montrez les poids marqués, 100 g, 50 g, 10 g, et équilibrez la pomme en commençant par le plus grand. On additionne ce qui est sur le plateau. Séance 2 : quatre pesées à lire, puis on compare la plus lourde et la plus légère. Les compléments à 1 kg se font comme des compléments à 1 000, un dessin de barre peut aider. Pour finir, devinette : un kilo de plumes ou un kilo de sable, lequel est le plus lourd ? Laissez parler avant de peser les mots."
+  },
+  "3:elapsed-duration#combien-de-temps-dure": {
+   "title": "Combien de temps dure… ?",
+   "objective": "Les élèves calculent une durée entre deux heures en passant par l'heure ronde et connaissent 1 h = 60 min.",
+   "note": {
+    "mistake": "De 15 h 45 à 16 h 15, l'élève soustrait comme avec des nombres ordinaires et trouve 70 ou 30 au hasard. Une heure compte parfois cent minutes, par habitude des centaines.",
+    "words": "« Va d'abord jusqu'à l'heure ronde. Combien de minutes ? Et après ? » « Quand la grande aiguille fait un tour entier, combien de minutes ont passé ? »",
+    "watch": "Séparez l'heure (à quel moment) et la durée (pendant combien de temps), les deux s'écrivent presque pareil. La fiche facile avance sur une ligne du temps déjà tracée. La difficile compare 1 h et 90 min, puis fait calculer la durée d'une matinée d'école et celle d'un voyage en train."
+   },
+   "routine": "Séance 1 : quelle activité dure une minute, laquelle dure une heure ? Fermez les yeux et levez la main quand vous pensez qu'une minute a passé. Les écarts sont grands, et l'on comprend pourquoi il faut une montre. Tracez ensuite une ligne du temps au tableau : la récréation commence à 15 h 45 et finit à 16 h 15. On saute jusqu'à 16 h, quinze minutes, puis encore quinze. Séance 2 : les élèves lisent deux horloges et écrivent la durée entre elles. Ceux qui en ont besoin tracent leur ligne en dessous. La question de la leçon de piano est différente : on connaît le début et la durée, il faut l'heure de fin. Gardez un moment pour calculer ensemble combien il reste avant la cantine ou la sortie, à l'horloge de la classe."
+  },
+  "2:shopping-money#euros-et-centimes": {
+   "title": "Euros et centimes : 100 centimes font 1 euro",
+   "objective": "Les élèves comptent des euros et des centimes, comparent deux porte-monnaie et composent une somme exacte.",
+   "note": {
+    "mistake": "Le nombre écrit sur la pièce est comparé sans l'unité : 50 centimes contre 2 euros, 50 gagne. Dans le même porte-monnaie, euros et centimes sont additionnés ensemble, 5 € et 30 c donnant 35.",
+    "words": "« C'est cinquante quoi ? » « Fais deux tas, les euros ici, les centimes là. Compte-les l'un après l'autre. »",
+    "watch": "Sur les fiches, la lettre c veut dire centime ; écrivez-le au tableau. Les pièces dorées ou cuivrées de la monnaie factice se reconnaissent vite à la couleur. La page facile compte deux sortes de sommes, la difficile demande de préparer 19 € 25 c et de rendre la monnaie en centimes. Un élève qui réussit peut chercher la solution avec le moins de pièces."
+   },
+   "routine": "Séance 1 : jusqu'ici, tout se payait en euros entiers. Montrez une pièce de 50 centimes : vaut-elle plus qu'une pièce de 1 € ? Non, il en faut deux. Avec la monnaie factice, chaque groupe cherche des façons de faire exactement 1 €, par exemple 50 + 20 + 20 + 10. On vérifie, toujours cent centimes. Puis on compte un porte-monnaie en deux temps, les euros, ensuite les centimes. Séance 2 : sur la fiche, il faut écrire la valeur de chaque porte-monnaie avant de les comparer. La deuxième feuille demande d'entourer les pièces qui font le prix exact, et plusieurs choix sont possibles. Les binômes confrontent leurs pièces. En fin de leçon, un élève met un prix sur un objet, un autre le paie, un troisième dit « le compte est bon » ou non."
+  },
+  "2:price-with-a-comma": {
+   "title": "2,05 € : que dit la virgule ?",
+   "objective": "Les élèves lisent, écrivent et comparent des prix avec une virgule en distinguant les euros et les centimes.",
+   "note": {
+    "mistake": "13 € 8 c devient 13,8 €, et 14 c devient 14 €. Pour comparer, 3,07 € passe devant 3,60 €, ou l'élève ne regarde que les centimes.",
+    "words": "« Huit centimes : combien de chiffres après la virgule dans un prix ? » « Compare d'abord les euros. S'ils sont pareils, regarde les centimes. »",
+    "watch": "Nous n'étudions pas les nombres décimaux ici, seulement l'écriture des prix : évitez les mots dixième et centième. La fiche facile montre les pièces à côté du prix. La difficile fait ranger des prix proches et demande si 5 € suffisent pour un cahier et un stylo. Couvrez les marques sur les prospectus que vous affichez."
+   },
+   "routine": "Séance 1 : apportez des prospectus et des tickets de caisse. Où sont les euros, où sont les centimes ? 3,45 € se lit « trois euros quarante-cinq ». Écrivez alors 2,5 € et 2,05 € et demandez de préparer les deux sommes avec la monnaie factice. La première surprend : un prix porte toujours deux chiffres après la virgule, on écrit 2,50 €. Un zéro oublié, et l'on perd quarante-cinq centimes. Séance 2 : la fiche passe d'une écriture à l'autre dans les deux sens. Les cas à surveiller sont 13 € 8 c et 14 c tout seuls. Les élèves qui hésitent posent les pièces. Pour conclure, dictez trois prix, on compare les ardoises, et l'on range les trois du moins cher au plus cher en expliquant d'abord avec les euros."
+  },
+  "2:geometry-words": {
+   "title": "Point, segment, milieu, angle droit : les mots exacts",
+   "objective": "Les élèves emploient les mots de la géométrie, lisent le codage d'une figure et décrivent le carré, le rectangle et le triangle rectangle.",
+   "note": {
+    "mistake": "Un carré tourné sur la pointe devient un « losange », ses angles droits ne sont plus reconnus. Le milieu est placé à l'œil, puis défendu contre la règle.",
+    "words": "« Vérifie avec le coin de ton équerre. Est-ce droit ou presque ? » « Que te dit ce petit carré rouge ? »",
+    "watch": "Faites nommer plutôt que réciter : « quatre angles droits et quatre côtés de même longueur » dit tout du carré. La fiche facile travaille le segment, le milieu et la comparaison d'angles. La difficile demande des longueurs sans mesurer, d'après les codes, et le tour d'un carré. Rangez les équerres abîmées, leur coin n'est plus juste."
+   },
+   "routine": "Séance 1 : tracez au tableau un segment et ses deux extrémités, A et B. Où est le milieu ? Un élève propose, on mesure des deux côtés, on corrige. Pliez ensuite une feuille deux fois pour obtenir un angle droit et partez à sa recherche dans la classe : le coin d'une fenêtre, celui d'un livre. L'équerre fait la même chose, en plus sûr. Dites aux élèves que le petit carré rouge dessiné dans un coin signifie « ici, angle droit ». Séance 2 : la fiche demande de nommer les figures d'après leurs codes, et non d'après leur allure. Un rectangle posé de travers en fait partie. Un élève décrit enfin une figure cachée derrière une feuille, avec les mots du jour, et la classe la dessine à main levée."
+  },
+  "2:draw-with-instruments": {
+   "title": "Tracer avec la règle, l'équerre et le compas",
+   "objective": "Les élèves tracent un carré, un rectangle, un triangle rectangle et un cercle avec les instruments, puis codent les angles droits.",
+   "note": {
+    "mistake": "L'équerre est posée sans suivre le trait, et le rectangle penche. Au compas, l'écartement change pendant que l'élève tourne, le cercle ne se ferme pas. « 3 cm de rayon » devient parfois 3 cm d'un bord à l'autre.",
+    "words": "« Un côté de l'équerre reste collé au trait. Lequel ? » « Entre la pointe et la mine, combien de centimètres ? »",
+    "watch": "Trois élèves avec un compas à la fois autour de vous, les autres à la règle : la séance reste calme et sûre. Vérifiez les vis avant de distribuer. La fiche facile fait terminer des figures commencées. La difficile fait reproduire un assemblage, puis suivre un programme de trois étapes. Tolérez un ou deux millimètres d'écart."
+   },
+   "routine": "Séance 1 : une démonstration lente vaut mieux que dix consignes. Un trait de 5 cm, l'équerre posée le long du trait, son coin sur l'extrémité, et le deuxième côté monte tout droit. Les élèves font de même, au même rythme. Puis le compas : la pointe ne bouge pas, on penche un peu l'instrument, on tourne d'un seul geste. Cinq cercles d'essai sur une feuille de brouillon posée sur un carton. Séance 2 : la fiche demande un carré, un rectangle de 8 cm sur 4 cm, un triangle rectangle et un cercle. Chaque figure se contrôle avant la suivante, à l'équerre et à la règle. Exposez ensuite quelques tracés et parlez du geste, pas de l'élève : où l'équerre a-t-elle glissé ? Une figure ratée se refait demain, sans la gommer aujourd'hui."
+  },
+  "2:3d-faces-edges-vertices#le-tableau-des-solides": {
+   "title": "Le tableau des solides : faces, sommets, arêtes",
+   "objective": "Les élèves nomment six solides, comptent les faces, les sommets et les arêtes, puis remplissent un tableau.",
+   "note": {
+    "mistake": "Sur le dessin, les arêtes cachées manquent : neuf au lieu de douze pour le cube. Sommet et arête s'échangent, ou le mot sommet ne désigne que la pointe du haut de la pyramide.",
+    "words": "« Compte celles du haut, celles du milieu, celles du bas. » « Suis l'arête avec ton doigt. Où s'arrête-t-elle ? C'est un sommet. »",
+    "watch": "Compter dans un ordre fixe résout presque toutes les erreurs. La boule, le cylindre et le cône se nomment, sans que l'on compte leurs arêtes. La fiche facile écrit les noms et décrit les faces. La difficile fait construire un cube et une pyramide avec des pailles et de la pâte à modeler : combien de pailles couper ? On le sait avant de commencer."
+   },
+   "routine": "Séance 1 : un solide par groupe, cube, pavé ou pyramide à base carrée, et des gommettes de trois couleurs. Une couleur pour les faces, une pour les sommets, une pour les arêtes. On colle, puis on décolle en comptant, et rien n'est oublié ni compté deux fois. Remplissez le tableau de la classe avec les résultats. Le cube et le pavé ont les mêmes nombres : qu'est-ce qui les distingue donc ? Séance 2 : la fiche présente le même tableau avec des dessins. Les solides restent disponibles, car le dessin ne montre pas tout. Les élèves comparent ensuite les solides entre eux, une face de plus, trois sommets de moins. On finit par « Qui suis-je ? » : un élève donne un indice à la fois, les autres désignent le solide sur l'étagère."
+  },
+  "2:cube-buildings-plans#modele-et-plan": {
+   "title": "Le plan dit combien de cubes sont empilés",
+   "objective": "Les élèves construisent un assemblage de cubes d'après un modèle ou un plan et comptent les cubes d'un pavé par étages.",
+   "note": {
+    "mistake": "Les cubes du dessous et de derrière sont invisibles sur le dessin et disparaissent du compte. Sur le plan, l'élève écrit 1 partout, un pour chaque case occupée.",
+    "words": "« Combien de cubes dans l'étage du bas ? Les autres étages sont-ils pareils ? » « Sur cette case, combien de cubes l'un sur l'autre ? »",
+    "watch": "La ligne du bas du plan représente ce qui est devant : montrez-le avec une construction réelle, orientée comme la feuille. Prévoyez une quinzaine de cubes par binôme. La fiche facile écrit des plans. La difficile associe plan et construction, puis demande si 28 cubes peuvent former un grand cube : 27 suffisent, il en reste un."
+   },
+   "routine": "Séance 1 : dessinez un plan de six cases au tableau et écrivez 1, 2, 1 dans une rangée, 1, 1, 0 dans l'autre. Les binômes construisent, puis se lèvent et regardent leur construction d'en haut : on voit les cases, mais plus les hauteurs. Voilà pourquoi il faut les nombres. Inversez les rôles, l'un construit, l'autre écrit le plan. Séance 2 : la fiche compte les cubes de pavés entiers. Une seule méthode suffit, combien par étage, combien d'étages, et la multiplication arrive d'elle-même. Les élèves construisent ensuite deux solides différents avec huit cubes. Rassemblez-les pour les comparer : un cube de deux sur deux sur deux, un pavé long, un autre plat, et toujours huit petits cubes. Combien faudrait-il de cubes pour le grand cube suivant ?"
+  },
+  "2:routes-on-a-plan#plan-de-l-ecole": {
+   "title": "Le plan de l'école et du quartier",
+   "objective": "Les élèves lisent un plan, situent un lieu par rapport à un autre et suivent ou décrivent un chemin.",
+   "note": {
+    "mistake": "À droite sur la feuille n'est pas toujours à droite du promeneur. L'élève qui descend une rue vers le bas du plan tourne du mauvais côté.",
+    "words": "« Mets-toi dans la rue, dans le sens où tu marches. Où est ta main droite ? » « Quel lieu as-tu devant toi, quel lieu est à côté ? »",
+    "watch": "Autorisez à tourner la feuille, beaucoup d'adultes le font. La fiche facile est le plan d'une école vue depuis l'entrée. La difficile fait tracer un chemin de carrefour en carrefour, puis l'expliquer à un visiteur par écrit : attendez trois phrases claires, avec tourner, prendre, jusqu'à. Le plan de votre quartier prolonge très bien la leçon."
+   },
+   "routine": "Séance 1 : le plan d'évacuation affiché dans le couloir est un vrai plan, allons le voir. Où sommes-nous ? Quelle est la troisième porte à droite ? Un élève guide la classe jusqu'à la bibliothèque en ne parlant que de portes et de côtés, la classe exécute. De retour, on rejoue le trajet avec le doigt. Séance 2 : la fiche montre un quartier. Commencez par lire ensemble le nom des rues et des lieux, cela évite bien des erreurs. Les élèves placent ensuite un lieu qui manque et répondent aux questions. Avec ceux qui avancent vite, comparez deux chemins entre les mêmes points. Pour finir, une minute de dictée : « Je pars de l'école, je tourne à droite dans la rue de la Poste… », et la classe annonce le lieu d'arrivée."
+  },
+  "2:program-a-path": {
+   "title": "Programmer le robot, trouver l'erreur",
+   "objective": "Les élèves suivent, choisissent et écrivent un programme de déplacement avec plusieurs quarts de tour.",
+   "note": {
+    "mistake": "Quand le robot descend, sa gauche et sa droite sont lues du point de vue du lecteur. D'autres font avancer le robot en même temps qu'il pivote, et tout le chemin se décale d'une case.",
+    "words": "« Installe-toi derrière le robot. De quel côté tournes-tu ? » « Pivoter, c'est rester sur la même case. »",
+    "watch": "Chercher une erreur vaut autant que réussir du premier coup, dites-le aux élèves. La fiche facile fait suivre un programme jusqu'à une lettre. La difficile fait écrire neuf instructions, puis un programme libre. Pour certains, tourner la feuille à chaque virage suffit à tout débloquer. Une activité débranchée comme celle-ci prépare bien l'usage d'un robot de sol."
+   },
+   "routine": "Séance 1 : un élève-robot sur un quadrillage au sol. La classe lui prépare un programme écrit sur des bandes, une instruction par bande : avance de 2, pivote à gauche, avance de 3… Il l'exécute sans parler. Il arrive à côté de la chaise. Où est l'erreur ? On rejoue bande par bande jusqu'à la trouver, puis on n'en change qu'une. Séance 2 : la fiche demande de choisir le programme du chemin rouge. Trois se ressemblent, les élèves les comparent ligne à ligne et repèrent la première différence. Ils suivent ensuite un programme plus long avec le doigt, ou un pion à nez pointu. Reprenez au tableau un programme volontairement faux : la classe doit dire à quelle instruction le robot quitte le chemin, et comment réparer."
+  },
+  "3:thousand-bundled#grandes-collections": {
+   "title": "4 milliers, 27 centaines : dénombrer de grandes collections",
+   "objective": "Les élèves dénombrent et préparent des collections jusqu'à 10 000 et savent que dix centaines font un millier.",
+   "note": {
+    "mistake": "Les chiffres suivent l'ordre de la phrase, ou « 27 centaines » s'écrit 27 dans la colonne des centaines. Il arrive aussi que les groupes qui manquent soient oubliés : 26 centaines et 4 unités deviennent 264.",
+    "words": "« 11 centaines, combien d'unités ? Écris-le avant d'additionner. » « Aucune dizaine : que mets-tu dans cette colonne ? »",
+    "watch": "L'élève qui écrit 1 100 + 4 000 + 90 + 15 sous la ligne a une méthode sûre, ne lui demandez pas d'aller plus vite. La fiche facile montre le matériel dessiné. La difficile parle de lots : 5 547 gommettes vendues par cent, il faut 56 lots, et l'on discute du dernier, qui ne sera pas vidé."
+   },
+   "routine": "Séance 1 : combien de feuilles dans une ramette ? Cinq cents. Et dans deux ? Mille. Montrez ce que représente un millier, puis demandez de commander 3 200 feuilles par paquets de cent. Trente-deux paquets, ou trois milliers et deux centaines : c'est la même pile. Au tableau, écrivez 27 centaines et laissez les élèves regrouper, vingt centaines d'abord, deux milliers. Séance 2 : la fiche donne les groupes dans le désordre, parfois avec quinze unités ou onze centaines. Les élèves écrivent la valeur de chaque groupe, puis additionnent. Prenez le temps de comparer deux copies où le même nombre a été trouvé autrement. Pour conclure, chacun écrit au dos une commande embrouillée pour son voisin, garde le résultat secret et le contrôle ensuite."
+  },
+  "3:thousand-bundled#plusieurs-ecritures": {
+   "title": "Un nombre, plusieurs écritures",
+   "objective": "Les élèves passent des chiffres aux lettres, à la somme et aux groupes, et repèrent une écriture qui ne convient pas.",
+   "note": {
+    "mistake": "Deux-mille-vingt-cinq devient 200025 ou 225 : le nombre s'écrit comme il s'entend. Pour 32 centaines et 37 dizaines, l'élève colle 32 et 37.",
+    "words": "« Combien de chiffres a un nombre qui commence par mille ? » « Écris d'abord 3 200. Que valent 37 dizaines ? »",
+    "watch": "Les traits d'union partout suivent les rectifications de 1990 ; l'écriture ancienne, sans tous les traits, est juste aussi. La fiche facile s'appuie sur l'égalité 1 millier = 10 centaines = 100 dizaines. La difficile fait barrer l'étiquette fausse et compter des billets de 100 €. Lisez les nombres à voix haute avec les élèves qui les inversent."
+   },
+   "routine": "Séance 1 : 3 405 au centre du tableau. De combien de façons peut-on l'écrire ? En lettres, trois-mille-quatre-cent-cinq ; en somme, 3 000 + 400 + 5 ; en groupes, 34 centaines et 5 unités. La classe remplit l'affiche. Glissez une fausse étiquette, 34 dizaines et 5 unités : qui la trouve ? Séance 2 : les élèves relient sur la fiche les écritures du même nombre, puis écrivent en chiffres des nombres à zéros, deux-mille-vingt-cinq, six-mille-soixante-et-un. On finit par un jeu de portraits. Un élève choisit un nombre de quatre chiffres et en donne une écriture inhabituelle ; les autres l'écrivent en chiffres sur l'ardoise. Demandez laquelle des écritures ils préfèrent pour calculer, et laquelle pour recopier un numéro."
+  },
+  "3:compare-order-to-10000": {
+   "title": "Comparer, encadrer, ranger jusqu'à 10 000",
+   "objective": "Les élèves comparent, encadrent et rangent des nombres jusqu'à 10 000 dans l'ordre croissant et décroissant.",
+   "note": {
+    "mistake": "559 est placé après 5 498 parce qu'il commence par deux 5. Dans un rangement, un nombre disparaît et un autre est écrit deux fois. Croissant et décroissant se confondent.",
+    "words": "« Combien de chiffres a-t-il ? Et l'autre ? » « Les milliers sont pareils. Où regardes-tu ensuite ? »",
+    "watch": "Croissant, comme quelque chose qui grandit : un croquis d'escalier à côté de la consigne suffit. La fiche facile compare des paires avant de ranger. La difficile propose des devinettes, dont un nombre de quatre chiffres pareils. Faites justifier les encadrements : entre 8 000 et 9 000, à quelle distance de chacun ?"
+   },
+   "routine": "Séance 1 : cinq élèves reçoivent chacun un nombre, 5 958, 5 598, 5 589, 559, 5 498. La classe les range sans parler, par gestes. Qui se place en premier, et pourquoi 559 est-il tout de suite à part ? Il n'a que trois chiffres. Pour départager les autres, on compare les milliers, puis les centaines, puis les dizaines. Nommez l'ordre obtenu, croissant ou décroissant. Séance 2 : la fiche ajoute les encadrements au millier et les nombres juste avant et juste après, 4 999 et 5 001. Les élèves barrent les nombres déjà rangés afin de n'en perdre aucun. En fin de leçon, donnez quatre chiffres, 6, 2, 4, 7 : qui forme le plus grand nombre possible ? Et celui qui s'approche le plus de 5 000 ?"
+  },
+  "3:mental-math-hundreds-tens#ajouter-19-soustraire-29": {
+   "title": "Ajouter 38, soustraire 29 : passer par la dizaine",
+   "objective": "Les élèves ajoutent ou soustraient de tête un nombre qui finit par 8 ou 9 en passant par la dizaine entière la plus proche.",
+   "note": {
+    "mistake": "Le réglage se fait toujours dans le même sens, 268 − 29 donne 237. Avec 38, l'élève enlève 1 au lieu de 2, par habitude des nombres qui finissent par 9.",
+    "words": "« Tu as retiré 30 et l'on te demandait 29. Que dois-tu rendre ? » « De 38 à 40, combien ? »",
+    "watch": "Un petit exemple vaut mieux qu'une règle, l'élève peut le refaire seul quand il doute. Sur la fiche facile, les deux sauts sont dessinés et l'on ne fait qu'ajouter. La difficile demande le nombre caché et le chemin juste. Si l'addition de dizaines hésite encore, 545 + 40, travaillez-la avant."
+   },
+   "routine": "Séance 1 : trois calculs au tableau, 256 + 40, 256 + 38, 342 − 29. Les élèves expliquent le deuxième avec le premier, deux de moins. Pour le troisième, faites choisir : on enlève 30, puis on ajoute ou on enlève 1 ? Votez, puis vérifiez avec un exemple si petit que chacun le voit, 12 − 9. Dix de moins font 2, il en faut 3 : on rend 1. Séance 2 : la fiche mélange additions et soustractions, avec 8 et avec 9. Demandez de noter le nombre intermédiaire, rien de plus. Corrigez en donnant seulement ce nombre-là, l'élève finit. Prolongez en deux minutes d'ardoise les jours suivants : la dernière question de la leçon est de savoir pour quels nombres ce détour ne fait rien gagner, 24 par exemple."
+  },
+  "3:operation-words": {
+   "title": "Terme, somme, différence",
+   "objective": "Les élèves emploient les mots terme, somme et différence, traduisent une phrase en calcul et cherchent un terme inconnu.",
+   "note": {
+    "mistake": "La différence est comprise comme dans la vie courante, « ce qui n'est pas pareil », et l'élève répond par une phrase. Le mot somme fait penser à de l'argent. Quand la somme est connue, elle est ajoutée au terme.",
+    "words": "« Est-ce que l'on te donne le résultat ou un terme ? Place les nombres dans le calcul. » « La somme, c'est le nombre après le signe égale. »",
+    "watch": "Relevez les moments où ces mots reviennent dans les énoncés de l'année, c'est là qu'ils s'apprennent. La fiche facile complète des phrases avec les trois mots. La difficile fait chercher deux nombres dont on connaît la somme et la différence : les essais notés comptent autant que le résultat. L'inversion des termes se discute, possible dans une somme seulement."
+   },
+   "routine": "Séance 1 : écrivez 450 + 120 = 570 et cachez tour à tour chaque nombre. « La somme est 570, un terme est 450. Quel est l'autre ? » Présentez les mots sur des étiquettes, que les élèves viennent poser au bon endroit. Même chose avec une soustraction, dont le résultat s'appelle la différence. Séance 2 : chaque phrase de la fiche se traduit d'abord en calcul, au crayon, ensuite on compte. « La différence entre 80 et 30 » : 80 − 30. Un moment de recherche occupe la fin de la leçon : la somme de deux nombres est 10, leur différence est 4. Les élèves essaient, notent leurs essais, corrigent. Celui qui a trouvé explique comment, puis en prépare une autre pour la classe."
+  },
+  "3:magic-squares": {
+   "title": "Le carré magique : la même somme partout",
+   "objective": "Les élèves complètent un carré magique en cherchant le terme qui manque dans une ligne ou une colonne.",
+   "note": {
+    "mistake": "L'élève commence par une ligne où deux cases sont vides et place des nombres au hasard. Une ligne tombe juste, il s'arrête sans regarder les colonnes, qui ne donnent plus la même somme.",
+    "words": "« Où ne manque-t-il qu'un seul nombre ? » « Ces deux nombres font 12. Combien faut-il encore pour arriver à la somme magique ? »",
+    "watch": "Avant de distribuer la fiche, assurez-vous que chacun a trouvé le nombre magique de chaque carré. Il n'existe qu'une page sur ce sujet : pour ceux qui peinent, laissez une calculette pour vérifier ; pour les plus rapides, proposez d'ajouter 10 à chaque case d'un carré terminé. Est-il encore magique ? Et si l'on double tout ?"
+   },
+   "routine": "Séance 1 : dessinez un carré de neuf cases au tableau et placez 2, 7, 6 sur la première ligne, 9, 5, 1 sur la deuxième, 4, 3, 8 sur la troisième. Que remarquez-vous ? Chacun additionne une ligne ou une colonne, tout le monde annonce 15. Et les diagonales ? 15 aussi. Effacez trois nombres pendant que les élèves ferment les yeux. Par où commencer ? Par une ligne où il ne manque qu'un seul nombre. Séance 2 : la fiche présente deux carrés à terminer. Les élèves cherchent d'abord la ligne la plus remplie, écrivent leurs additions à côté et vérifient avec une colonne. À la fin, un élève efface un nombre d'un carré terminé, son voisin le retrouve et donne le calcul qui l'a aidé."
+  },
+  "3:times-tables#produits-a-savoir-par-coeur": {
+   "title": "Faire 60, faire 100 : des produits à connaître",
+   "objective": "Les élèves mémorisent les doubles et les moitiés de grands nombres et plusieurs façons de faire 60 et 100.",
+   "note": {
+    "mistake": "La moitié de 90 ou de 150 est cherchée au hasard, parce que les dizaines sont en nombre impair. 6 × 15 est posé alors que 4 × 15 est affiché devant l'élève.",
+    "words": "« La moitié de 80, la moitié de 10. Ajoute. » « Tu connais 4 × 15. De combien es-tu encore loin de 6 × 15 ? »",
+    "watch": "La mémorisation se poursuit après la leçon, un ou deux résultats par jour. La fiche facile donne les tableaux de doubles et de moitiés. La difficile pose des questions inverses : la moitié de quel nombre est 35 ? Un élève qui calcule juste sans savoir par cœur n'est pas en échec, il lui faut simplement d'autres rencontres."
+   },
+   "routine": "Séance 1 : combien de quarts d'heure dans une heure ? Quatre, donc 4 × 15 = 60. Et de pièces de 20 centimes dans un euro ? Cinq, 5 × 20 = 100. Les élèves cherchent dans la vie courante d'autres façons de faire 60 et 100, les écrivent sur deux affiches. Rappelez ensuite les doubles utiles, 45, 75, 150. Séance 2 : la fiche entraîne ces résultats sans matériel, puis demande combien de minutes durent six séances d'un quart d'heure. En passant par 4 × 15, il reste deux quarts d'heure. Pour finir, le jeu des 60 : vous dites un nombre, 12, la classe répond par celui qui l'accompagne, 5. Chaque élève repart avec trois résultats qu'il ne connaissait pas encore, notés dans son cahier."
+  },
+  "3:multiply-multiples-of-10#dix-cent-et-dizaines": {
+   "title": "35 × 100 et 9 × 40 : les chiffres changent de rang",
+   "objective": "Les élèves multiplient par 10 et par 100 et calculent un produit comme 9 × 40 en pensant en dizaines.",
+   "note": {
+    "mistake": "Le nombre de zéros se met à flotter : 6 × 50 = 30, ou 64 × 10 = 6 400. La phrase « on ajoute un zéro » cache le changement de rang et n'aide pas à repérer l'erreur.",
+    "words": "« Six fois cinq dizaines, combien de dizaines ? Et en unités ? » « Le 6 valait soixante. Et maintenant ? »",
+    "watch": "Penser en dizaines, en disant le mot, protège mieux que compter les zéros. La fiche facile fait glisser les chiffres dans le tableau. La difficile cache un facteur et parle d'un stade et d'un train. Sans cette leçon, la deuxième ligne de la multiplication posée restera une recette : ne passez pas dessus trop vite."
+   },
+   "routine": "Séance 1 : quatre colonnes au sol, milliers, centaines, dizaines, unités. Deux élèves portent 3 et 5 et se placent, trente-cinq. « Fois dix ! » Ils avancent d'une colonne vers la gauche, un troisième vient tenir le zéro de la colonne vide. « Fois cent » : deux colonnes. Et 9 × 40 ? Quarante, c'est quatre dizaines ; neuf fois quatre dizaines, trente-six dizaines. Séance 2 : la fiche écrit cette phrase et les élèves la complètent, puis calculent de tête. Le problème des cahiers en cartons de soixante permet de vérifier que l'idée sert. Donnez pour terminer 64 × 10 = 6 400, écrit par un élève imaginaire. Vrai ou faux ? On attend l'explication : soixante-quatre dizaines, cela fait combien ?"
+  },
+  "3:clever-calculating#multiplier-par-4-et-par-8": {
+   "title": "Multiplier par 4 et par 8 en doublant",
+   "objective": "Les élèves multiplient de tête par 4 en doublant deux fois et par 8 en doublant trois fois.",
+   "note": {
+    "mistake": "Pour multiplier par 8, l'élève double huit fois, ou double deux fois et multiplie encore par 4. Un double intermédiaire faux, 38 qui donne 66, entraîne tout le reste.",
+    "words": "« Double une fois, tu as deux fois 23. Double encore, combien de fois 23 as-tu ? » « Vérifie ce double avant de continuer. »",
+    "watch": "Le calcul 38 → 76 → 152 mérite d'être écrit, il ne s'agit pas d'un exercice de mémoire. La fiche facile donne les flèches à remplir. La difficile cache un facteur et propose un problème de marches d'escalier. Ceux qui préfèrent couper 38 en 30 et 8 ont raison aussi, la leçon suivante leur donnera de l'avance."
+   },
+   "routine": "Séance 1 : pliez une feuille en deux, puis encore en deux : quatre épaisseurs. Une troisième fois, huit. Doubler deux fois, c'est multiplier par 4. Essayez avec 23, on écrit 46 puis 92 l'un sous l'autre. Que donnera 23 × 8 ? Un élève double encore, 184. Les autres vérifient avec 20 × 8 et 3 × 8. Séance 2 : la fiche propose des calculs dans les deux ordres, 4 × 16 ou 38 × 8, puis des boîtes de feutres et des bouquets. Demandez aux élèves de noter chaque double, la mémoire est vite pleine. Terminez par un choix : pour 25 × 4, faut-il doubler deux fois ou connaît-on déjà la réponse ? Un bon calculateur prend le chemin le plus court."
+  },
+  "3:multiply-in-steps#dizaines-et-unites": {
+   "title": "Calculer 23 × 7 en deux morceaux",
+   "objective": "Les élèves multiplient un nombre de deux chiffres par un nombre d'un chiffre en coupant les dizaines et les unités.",
+   "note": {
+    "mistake": "Le deuxième morceau est ajouté sans être multiplié : 55 × 3 = 150 + 5. Ou l'élève multiplie 5 par 7 au lieu de 50 par 7 et trouve un résultat dix fois trop petit.",
+    "words": "« Dans chaque ligne il y a vingt carreaux, et encore trois. Combien de lignes ? » « Ce 5, c'est cinq ou cinquante ? »",
+    "watch": "Un ordre de grandeur annoncé avant le calcul, « un peu plus que 140 », écarte beaucoup d'erreurs. La fiche facile dessine les rectangles. La difficile demande le découpage et finit par neuf caisses de trente-sept salades. Les tables affichées sont permises, on travaille ici la distributivité sans prononcer le mot."
+   },
+   "routine": "Séance 1 : un rectangle de 7 lignes et 23 colonnes, dessiné à main levée. On n'en compte pas les carreaux, on le coupe d'un trait, vingt d'un côté, trois de l'autre. 7 × 20 = 140, 7 × 3 = 21, cela fait 161. Recommencez avec 58 × 5, un élève dicte où couper. Séance 2 : la fiche fournit d'abord les deux morceaux, ensuite seulement le calcul. À la mise en commun, présentez un autre chemin pour 49 × 8 : cinquante fois huit, moins huit. Dans quels cas est-il plus commode ? Les élèves cherchent deux nombres pour lesquels ils passeraient par le nombre rond. Gardez au tableau un rectangle coupé en deux, il expliquera la multiplication posée, qui fait exactement la même chose en colonnes."
+  },
+  "3:written-multiplication#par-un-chiffre": {
+   "title": "Poser une multiplication par un nombre à un chiffre",
+   "objective": "Les élèves posent une multiplication par un nombre à un chiffre et gèrent les retenues.",
+   "note": {
+    "mistake": "La retenue est ajoutée avant de multiplier : dans 4 × 23, l'élève fait 2 + 1 = 3, puis 4 × 3 = 12. D'autres oublient la retenue, ou la gardent pour la colonne suivante alors qu'elle a déjà servi.",
+    "words": "« Multiplie d'abord, ajoute ensuite ce qui attend. » « À peu près combien ? Ton résultat en est-il proche ? »",
+    "watch": "Notez avec la classe où l'on écrit les retenues, et faites toujours de même : un petit nombre au-dessus, barré après usage. Une table mal sue se confond vite avec une erreur de technique, donnez la table de Pythagore. Tous les élèves travaillent cette même page, car la multiplication par deux chiffres arrive juste après."
+   },
+   "routine": "Séance 1 : 4 × 23 en deux morceaux au tableau, 12 et 80, total 92. Écrivez le même calcul en colonnes, à côté. Quatre fois trois, douze : le 2 reste dans les unités, la dizaine attend au-dessus. Quatre fois deux dizaines, huit, et une qui attendait, neuf. Où retrouve-t-on 12 et 80 dans l'opération posée ? Les élèves refont le lien avec 6 × 55. Séance 2 : la fiche passe de deux à trois chiffres. Avant chaque opération, une estimation au crayon : 288 × 6, c'est moins que 300 × 6. Deux multiplications sont à poser entièrement, sur le quadrillage. Vérifiez ensuite ensemble celle que la classe juge la plus difficile, et laissez un élève raconter ses retenues sans toucher la craie."
+  },
+  "3:written-multiplication#par-deux-chiffres": {
+   "title": "Multiplier par un nombre à deux chiffres",
+   "objective": "Les élèves posent une multiplication par un nombre à deux chiffres : le produit par les unités, le produit par les dizaines, puis la somme.",
+   "note": {
+    "mistake": "La deuxième ligne oublie qu'il s'agit de dizaines : 43 au lieu de 430. Les retenues de la première ligne sont réutilisées dans la seconde, faute d'avoir été barrées.",
+    "words": "« Cette ligne, c'est 1 fois 43 ou 10 fois 43 ? » « Relis ton estimation. 215, est-ce possible pour 43 fois 14 ? »",
+    "watch": "Comptez plusieurs semaines avant que la technique soit sûre ; aujourd'hui, le sens des deux lignes suffit. La fiche pour tous guide les trois étapes. L'autre propose une salle de spectacle, des dictionnaires et le calcul à corriger. À un élève que les colonnes perdent, permettez le rectangle coupé en deux : le résultat est le même."
+   },
+   "routine": "Séance 1 : 26 rangées de 31 fauteuils. On dessine un rectangle et on le coupe en 20 rangées et 6 rangées. 6 × 31 = 186, 20 × 31 = 620 ; la somme donne 806. En colonnes, ce sont les deux lignes de l'opération. Pourquoi la seconde finit-elle par un zéro ? Parce qu'on multiplie par des dizaines. Écrivez à droite de chaque ligne ce qu'elle calcule, 6 × 31, puis 20 × 31. Séance 2 : les élèves estiment d'abord 475 × 17, choisissent entre trois ordres de grandeur, puis calculent. Laissez les étiquettes à droite des lignes aussi longtemps qu'il le faut. Pour terminer, un calcul faux circule : 43 × 14, 172 et 43 donnent 215. Les élèves disent quelle ligne ment, et ce qu'elle aurait dû être."
+  },
+  "3:word-problems-with-sketch#grands-nombres-et-schemas": {
+   "title": "« De plus » ne veut pas toujours dire ajouter",
+   "objective": "Les élèves résolvent des problèmes d'addition et de soustraction avec de grands nombres en s'appuyant sur un schéma en barres.",
+   "note": {
+    "mistake": "Le mot « plus » déclenche une addition, le mot « moins » une soustraction, sans lire la suite. Le schéma est dessiné après le calcul, pour faire plaisir, et ne correspond pas à l'histoire.",
+    "words": "« Qui a le plus, d'après la phrase ? Dessine la barre la plus longue pour lui. » « Que cherches-tu : le tout, une partie, ou l'écart ? »",
+    "watch": "Un schéma approximatif suffit, la longueur exacte des barres n'a pas d'importance. La fiche facile donne les schémas tout faits. La difficile propose trois calculs pour un énoncé, puis un schéma sans histoire, à inventer. Si la lecture freine, lisez le texte deux fois à voix haute et cachez les nombres la première fois."
+   },
+   "routine": "Séance 1 : deux énoncés côte à côte. « Un vélo coûte 520 €. Une trottinette coûte 60 € de plus. » « Un vélo coûte 520 €, il coûte 60 € de plus qu'une trottinette. » Les nombres sont les mêmes, les mots presque aussi. Dessinez deux barres à chaque fois : laquelle est la plus longue ? L'un des problèmes demande une addition, l'autre une soustraction. Séance 2 : les élèves dessinent un schéma avant d'écrire le calcul. Contrôlez les schémas, pas les résultats, en passant dans les rangs. On rassemble les idées sur le problème des villages, où l'on cherche une différence. Pour finir, chaque binôme invente un énoncé qui contient « de plus » et se résout par une soustraction. Trois d'entre eux le lisent, la classe dit ce que montrerait la barre."
+  },
+  "3:times-as-many#fois-plus-fois-moins": {
+   "title": "3 de plus ou 3 fois plus ?",
+   "objective": "Les élèves distinguent « de plus » et « fois plus », « de moins » et « fois moins », et résolvent des problèmes de comparaison.",
+   "note": {
+    "mistake": "3 fois plus que 9 devient 12. « Lola a 15 images, 3 fois plus que Sami » conduit à 45, parce que l'élève multiplie dès qu'il lit « fois plus ».",
+    "words": "« Combien de fois la petite barre tient-elle dans la grande ? » « Qui en a le plus, Lola ou Sami ? Alors Sami en a-t-il plus ou moins de 15 ? »",
+    "watch": "Les barres dessinées ensemble, bout à bout, valent toutes les explications. La fiche facile les fournit. La difficile demande combien de fois un père est plus âgé que sa fille, puis un problème à deux étapes avec des billes. Écoutez la langue des élèves : « trois fois moins » se dit aussi « trois fois plus petit »."
+   },
+   "routine": "Séance 1 : une tour de quatre cubes. Construisez-en une qui a trois cubes de plus, puis une qui en a trois fois plus. Posez-les côte à côte, sept et douze. Les élèves dessinent les deux situations en barres : dans la seconde, la barre de quatre se répète. Retournez la question avec 27 : trois de moins, trois fois moins. Séance 2 : la fiche fait alterner les quatre expressions. Avant de calculer, on souligne le mot « fois » s'il est là. Attention à la phrase « Lola a 3 fois plus d'images que Sami », où l'on connaît Lola et cherche Sami. Rassemblez les réponses à ce problème, un schéma tranche. Un dernier défi à l'oral : deux fois plus que la moitié de dix, cela fait combien ?"
+  },
+  "3:count-all-possibilities#tableau-et-arbre": {
+   "title": "Combien de tenues ? Le tableau et l'arbre",
+   "objective": "Les élèves trouvent toutes les combinaisons à l'aide d'un tableau ou d'un arbre et relient leur nombre à une multiplication.",
+   "note": {
+    "mistake": "Trois pantalons et quatre tee-shirts font sept : l'élève additionne les vêtements. Dans l'arbre, il compte toutes les branches, celles du premier choix comprises.",
+    "words": "« Prends le pantalon gris. Combien de tenues avec lui ? Et avec le suivant ? » « Une tenue, c'est un chemin entier. Où finissent les chemins ? »",
+    "watch": "Une liste bien rangée est tout aussi valable qu'un tableau. La fiche facile complète le tableau. La difficile enchaîne trois choix, puis fait compter les matchs entre deux équipes de cinq. Utilisez des initiales de couleur pour écrire vite : G–O pour gris et orange. L'organisation importe plus que la multiplication, qui vient ensuite."
+   },
+   "routine": "Séance 1 : trois pantalons et quatre tee-shirts découpés dans du papier. Combien de tenues différentes ? Laissez la classe en énumérer au hasard, au tableau. Au bout d'un moment, on ne sait plus lesquelles manquent. Comment s'organiser ? Garder le même pantalon et changer de tee-shirt, puis passer au pantalon suivant. Rangez les trouvailles dans un tableau : trois lignes, quatre colonnes, douze. Séance 2 : la fiche dessine un arbre. Une branche par pantalon, et sur chacune une branche par tee-shirt. On compte les bouts. Les élèves comparent les deux présentations et disent laquelle ils préfèrent. Clôture : si l'on ajoute un seul tee-shirt, combien de tenues gagne-t-on ? Trois, une par pantalon, et non une."
+  },
+  "3:two-way-table": {
+   "title": "Une ligne, une colonne, une case",
+   "objective": "Les élèves lisent un tableau à double entrée, retrouvent des nombres manquants et calculent les totaux.",
+   "note": {
+    "mistake": "La bonne ligne, mais la colonne d'à côté : l'œil glisse. Le total est pris pour une donnée comme les autres et ajouté une seconde fois.",
+    "words": "« Mets un doigt sur la ligne, un doigt sur la colonne, et fais-les se rejoindre. » « Dans quelle ligne ne manque-t-il qu'un nombre ? »",
+    "watch": "Une bande de papier sous la ligne lue aide beaucoup d'élèves. La vérification par les deux totaux est l'outil le plus utile de cette leçon, prenez-la comme habitude. La fiche facile lit un tableau complet. La difficile part d'un texte : « autant de romans que les CP, mais 4 BD de plus » demande de tout relire deux fois."
+   },
+   "routine": "Séance 1 : faites un vrai sondage dans la classe : préfères-tu les BD, les romans ou les documentaires, et viens-tu à l'école à pied ou autrement ? Une seule croix par élève. Où la mettre ? À la rencontre de deux réponses. Comptez les croix, écrivez les nombres, puis les totaux au bout de chaque ligne et de chaque colonne. Le nombre en bas à droite est celui des élèves, par les deux chemins. Séance 2 : dans le tableau de la fiche, des nombres sont effacés. On commence par une ligne où il n'en manque qu'un seul. Chaque case trouvée en débloque une autre. Relisez ensuite ensemble une question : « Combien de plus ? » demande deux cases, « en tout » demande un total. Un élève pose la dernière question de la leçon à partir du sondage."
+  },
+  "3:weights-benchmarks-weighing": {
+   "title": "Peser : des repères, puis la balance",
+   "objective": "Les élèves connaissent des masses de repère, estiment une masse, lisent une pesée et l'écrivent en kilogrammes et en grammes.",
+   "note": {
+    "mistake": "5 kg 50 g devient 550 g ou 5 500 g, les zéros se perdent. Pour estimer, l'élève se fie à la taille : une boîte vide mais volumineuse est annoncée à 2 kg.",
+    "words": "« Est-ce plus lourd que la brique de lait ? Plus lourd que deux briques ? » « Cinq kilogrammes, combien de grammes ? Ajoute les autres ensuite. »",
+    "watch": "Une balance de cuisine électronique donne le nombre sans l'expliquer ; gardez si possible une balance à plateaux pour cette leçon. La fiche facile propose trois masses, une seule possible. La difficile fait choisir les poids, 370 g avec 200, 100, 50 et 20. Lisez avec la classe la question de la boîte vide et de la boîte pleine."
+   },
+   "routine": "Séance 1 : une brique de lait d'un litre pèse à peu près 1 kg, un trombone 1 g, un œuf 60 g. Faites passer un dictionnaire et une trousse, les élèves soupèsent en tenant la brique dans l'autre main et notent leur estimation. Ensuite on pèse. Le jeu consiste à s'approcher, non à tomber juste. Avec les poids marqués, équilibrez un objet : 1 kg, 500 g, 200 g, cela fait 1 kg 700 g. Séance 2 : la fiche montre des balances en équilibre à lire, puis des masses à écrire en grammes. En parallèle, un groupe à la fois pèse trois objets de la classe. Mettez en commun ces mesures dans un tableau, estimation et pesée côte à côte. De quel objet étions-nous le plus loin, et pour quelle raison ?"
+  },
+  "3:gram-kilogram-tonne": {
+   "title": "Gramme, kilogramme, tonne",
+   "objective": "Les élèves choisissent entre gramme, kilogramme et tonne, savent que 1 t égale 1 000 kg et écrivent une masse avec une ou deux unités.",
+   "note": {
+    "mistake": "6 020 kg devient 6 t 2 kg ou 60 t 20 kg. Pour choisir l'unité, l'élève pense « très lourd » et met en tonnes le sac de ciment ou le vélo.",
+    "words": "« Dans 6 020, combien de milliers ? Que reste-t-il ? » « Combien de kilogrammes un adulte peut-il porter ? Au-dessus d'un millier, on parle en tonnes. »",
+    "watch": "Demandez le nombre de kilogrammes et non le nombre de zéros. Évitez de prendre le poids des élèves comme exemple, parlez d'un enfant imaginaire de 25 kg. La fiche facile commence par le choix de l'unité. La difficile range des masses et parle d'un ascenseur : peut-il porter les deux caisses ? La réponse est oui ou non, avec un calcul."
+   },
+   "routine": "Séance 1 : « Un éléphant pèse 5. » Cinq quoi ? Une petite voiture pèse environ 1 tonne, mille kilogrammes. Combien faudrait-il d'élèves de 25 kg pour faire une tonne ? On cherche, quatre élèves pour 100 kg, quarante pour 1 000. Écrivez les deux égalités l'une sous l'autre, 1 kg = 1 000 g et 1 t = 1 000 kg : que remarque-t-on ? Séance 2 : sur la fiche, on passe de 5 350 kg à 5 t 350 kg, puis en sens inverse. Pas de tableau de conversion, les élèves disent la phrase. La ligne difficile est 6 020 kg. Reprenez-la ensemble : six tonnes et vingt kilogrammes. En fin de leçon, chaque élève écrit une devinette, « Je pèse 12 t, qui suis-je ? », et trois d'entre elles sont lues."
+  },
+  "3:weight-word-problems": {
+   "title": "Problèmes de masses : le colis, la recette, le sac",
+   "objective": "Les élèves résolvent des problèmes de masses avec les quatre opérations et choisissent l'unité de la réponse.",
+   "note": {
+    "mistake": "Grammes et kilogrammes sont calculés ensemble, 450 − 3 par exemple. Dans la recette, l'élève ajoute 4 aux masses parce qu'il y a quatre personnes de plus.",
+    "words": "« Tes deux nombres sont-ils dans la même unité ? » « Deux fois plus de personnes : combien de farine pour chacun des deux groupes ? »",
+    "watch": "La question « est-ce possible ? » s'installe vite si vous la posez à chaque réponse. La fiche facile commence par un échauffement, 2 × 250 g ou 1 kg − 900 g. La difficile demande deux étapes et une recette pour huit. Si vous cuisinez avec la classe, vérifiez d'abord les allergies ; du papier et une balance suffisent pour la leçon."
+   },
+   "routine": "Séance 1 : une recette pour quatre personnes sur une affiche : 300 g de farine, 120 g de sucre, 50 g de beurre. Nous serons huit. Que faut-il changer ? Les élèves répondent « le double » sans effort. Et pour deux personnes ? Puis un colis : la boîte vide pèse 450 g, pleine elle pèse 3 kg. On dessine une barre pour le tout et une pour la boîte. Il faut la même unité avant de soustraire. Séance 2 : trois problèmes sur la fiche, une opération différente à chaque fois. Les élèves annoncent l'opération au voisin et disent pourquoi. En rassemblant les réponses, demandez si elles sont possibles : une boule de pâte de 60 g, oui ; de 60 kg, non. On note au tableau une phrase qui resservira : même unité d'abord."
+  },
+  "3:litre-decilitre-centilitre": {
+   "title": "Litre, décilitre, centilitre",
+   "objective": "Les élèves estiment une contenance, lisent une graduation et savent que 1 L égale 10 dL et 100 cL.",
+   "note": {
+    "mistake": "Un vase haut et étroit semble contenir plus qu'un bol large. 3 dL s'écrit 3 cL, ou 350 cL est jugé plus petit que 3 L parce que l'unité est plus petite.",
+    "words": "« Trois litres, combien de centilitres ? Compare maintenant. » « Baisse-toi, l'œil à la hauteur de l'eau. Quel trait touche-t-elle ? »",
+    "watch": "Le décilitre se rencontre peu dans la vie de tous les jours, un petit verre lui sert de repère. Prévoyez des plateaux et une serpillière. La fiche facile fait choisir la contenance possible et lire des graduations. La difficile range des contenances et calcule un mélange de jus. Demandez l'unité à chaque réponse dite à voix haute."
+   },
+   "routine": "Séance 1 : de l'eau colorée, une bouteille d'un litre, des verres, un seau, un pot gradué. Combien de verres remplit-on avec la bouteille ? Les élèves parient, versent et comptent : cinq verres de 20 cL. Lisez ensemble la graduation du pot, à hauteur des yeux. Écrivez les égalités, 1 L = 10 dL = 100 cL, et rapprochez ces mots de ceux du mètre : décimètre, centimètre, le même début. Séance 2 : la fiche passe de 780 cL à 7 L 80 cL et demande ce qui manque pour remplir une carafe d'un litre. Un groupe continue les transvasements à tour de rôle. Pour finir, vous versez de l'eau dans un récipient opaque, verre par verre, et la classe annonce la contenance totale."
+  },
+  "3:add-subtract-prices": {
+   "title": "La virgule sous la virgule : additionner des prix",
+   "objective": "Les élèves posent des additions et des soustractions de prix en alignant les virgules et calculent la monnaie à rendre.",
+   "note": {
+    "mistake": "L'élève aligne à droite sans regarder la virgule, 5 sous les centimes de 3,68. D'autres calculent à part les centimes et les euros et écrivent 8,115 € au lieu de passer l'euro.",
+    "words": "« Cinq euros, c'est cinq euros et combien de centimes ? Écris-les. » « Où est ta virgule ? Celle du résultat vient juste en dessous. »",
+    "watch": "L'estimation en euros entiers repère presque toutes les erreurs d'alignement, faites-la écrire à côté. La fiche facile ne comporte que des additions. La difficile complète un ticket de caisse et calcule un prix baissé. La monnaie factice reste sur la table pour celui qui veut vérifier en vrai. Restons aux prix, les nombres décimaux viendront au CM1."
+   },
+   "routine": "Séance 1 : le ticket de caisse du marché de la classe, 6,99 €, 1,15 €, 5,90 €. Combien en tout, à peu près ? 7 + 1 + 6, autour de 14 €. On pose ensuite : la virgule sous la virgule, les centimes entre eux, les euros entre eux. Quand les centimes dépassent cent, un euro passe de l'autre côté. Rendre la monnaie sur 5 € demande d'écrire 5,00. Séance 2 : les élèves calculent les additions ou les soustractions de la fiche et vérifient avec leur estimation. Pour 8,90 € payés avec un billet de 10 €, comparez deux façons, poser ou avancer jusqu'à 9 €, puis 10 €. La plus rapide n'est pas la même pour tous les prix. Finissez en faisant rendre 1,42 € avec des pièces, de deux manières."
+  },
+  "3:convert-and-order-quantities#metre-au-millimetre": {
+   "title": "Du mètre au millimètre",
+   "objective": "Les élèves relient mètre, décimètre, centimètre et millimètre, mesurent et tracent au millimètre près.",
+   "note": {
+    "mistake": "89 mm se lit 8 cm 9 mm sans peine, mais 4 cm 1 mm devient 14 ou 401 mm. En mesurant, l'élève compte les petits traits à partir du 1, ou part du bord de la règle.",
+    "words": "« Quatre centimètres, combien de millimètres ? Ajoute le dernier. » « Pose le zéro sur le début du segment. Au-delà de 5 cm, combien de petits espaces ? »",
+    "watch": "Les règles dont le zéro n'est pas au bord posent problème, regardez-les ensemble au début. La fiche facile entraîne les égalités avant la mesure. La difficile compare et range des longueurs écrites dans quatre unités. Pour ceux dont la main tremble, tracez au stylo le point de départ : c'est la lecture que l'on évalue."
+   },
+   "routine": "Séance 1 : quelle est l'épaisseur de ton cahier ? Trop petite pour des centimètres. On regarde la règle de près, dix petits espaces dans un centimètre, ce sont les millimètres. Puis on découpe des bandes d'un décimètre, dix centimètres, et l'on en aligne dix le long du mètre. Accrochez cette frise, elle remplace tout tableau. Séance 2 : sur la fiche, 215 cm se lit 2 m 1 dm 5 cm. Les élèves décomposent, mesurent des segments et en tracent un de 6 cm et 8 mm. Un crayon bien taillé change tout. Les voisins se contrôlent : un millimètre d'écart est accepté. Terminez par un problème à dire et non à écrire : six cahiers empilés font 18 mm, quelle est l'épaisseur d'un seul ?"
+  },
+  "3:choose-length-unit": {
+   "title": "« Mon crayon mesure 18 mm » : chercher l'erreur",
+   "objective": "Les élèves choisissent l'unité de longueur qui convient, estiment un ordre de grandeur et corrigent une mesure impossible.",
+   "note": {
+    "mistake": "L'élève se laisse guider par le nombre : 150 lui semble grand, donc c'est loin, même en mètres. Décimètre et millimètre se confondent, l'un et l'autre étant peu employés.",
+    "words": "« Montre-moi cette longueur avec tes mains. » « Compare avec la porte, 2 m. C'est plus, moins, beaucoup plus ? »",
+    "watch": "Plusieurs unités sont parfois possibles, un adulte de 17 dm surprend mais c'est exact, prenez le temps d'en parler. La fiche facile choisit seulement l'unité. La difficile corrige des phrases et demande de compléter 690 pour le trajet de Lille à Lyon. Une carte de France au mur aide pour les grandes distances."
+   },
+   "routine": "Séance 1 : lisez d'une voix très sérieuse : « Ce matin, j'ai marché 25 km dans le couloir, ouvert une porte de 2 cm et taillé mon crayon de 18 mm. » La classe corrige phrase par phrase, avec les mains ou avec le mètre. À quoi ressemblent vraiment 18 mm ? Un ongle, à peu près. Affichez cinq repères, un par unité, choisis par les élèves. Séance 2 : la fiche demande l'ordre de grandeur, une chaise de 90 cm, un moustique de 6 mm, Paris et Marseille à 800 km par la route. Les binômes disent leur raison avant d'entourer. En fin de leçon, chacun écrit une phrase fausse comme celles du début, l'échange avec un camarade et la répare. Gardez les meilleures pour l'affichage."
+  },
+  "3:kilometres-and-metres#mille-metres": {
+   "title": "1 km = 1 000 m : trajets et promenades",
+   "objective": "Les élèves écrivent une distance en kilomètres et en mètres, comparent des distances et calculent la longueur d'un trajet.",
+   "note": {
+    "mistake": "3 km 50 m devient 350 m. Pour comparer, 7 km 5 m paraît plus court que 710 m, puisque l'élève lit 75.",
+    "words": "« Trois kilomètres, cela fait déjà combien de mètres ? » « Combien de chiffres a une distance de plus d'un kilomètre, écrite en mètres ? »",
+    "watch": "Le trajet de la maison à l'école est un bon repère, sans demander aux élèves où ils habitent. La fiche facile décide si une longueur dépasse un kilomètre. La difficile lit une promenade à vélo avec deux étapes et compte des tours de piste. Faites lire « trois mille cinquante » à voix haute, le zéro s'entend dans l'écriture."
+   },
+   "routine": "Séance 1 : combien de tours de cour faut-il pour faire un kilomètre ? Mesurez un tour avec une roue ou un décamètre, puis calculez ensemble. Si la cour fait 200 m, cinq tours. Écrivez 3 km 50 m et 3 050 m côte à côte : à quoi sert le zéro ? Un élève propose 350, on compte, il manque des milliers de mètres. Séance 2 : les élèves convertissent les distances de la fiche et les rangent. Un problème parle d'une course de 2 km dont Alice a déjà couru 1 100 m, une droite graduée au tableau aide à voir ce qui reste. Prolongez en éducation physique si l'occasion se présente : on court, on compte les tours, et l'on écrit la distance en mètres, puis en kilomètres."
+  },
+  "3:perimeter#mesurer-et-reporter": {
+   "title": "Le périmètre : reporter les côtés au compas",
+   "objective": "Les élèves trouvent le périmètre d'une figure en additionnant ses côtés ou en les reportant au compas sur une droite.",
+   "note": {
+    "mistake": "Un côté est oublié, ou compté deux fois au moment de fermer la figure. Le périmètre du rectangle se réduit à longueur plus largeur. L'écartement du compas bouge pendant le trajet.",
+    "words": "« De quel sommet pars-tu ? Fais le tour et reviens-y. » « Barre chaque côté quand il est reporté. »",
+    "watch": "Le mot tour rassure plus que le mot périmètre, employez les deux. La fiche facile additionne des longueurs écrites. La difficile s'appuie sur les codes, des traits pareils pour des côtés de même longueur, puis demande la clôture d'un jardin et le côté d'un carré de 28 cm. Prévoyez des compas dont la vis serre bien."
+   },
+   "routine": "Séance 1 : une fourmi fait le tour d'un triangle affiché au tableau. Quelle longueur parcourt-elle ? Collez une ficelle le long du bord, puis dépliez-la, c'est le périmètre. Peut-on comparer deux figures sans aucun nombre ? Montrez le compas : on prend l'écartement d'un côté, on le reporte sur une droite, puis le côté suivant, bout à bout. Séance 2 : les élèves mesurent d'abord, comparent ensuite au compas. Chaque côté reporté est marqué d'un petit trait, et l'on sait où l'on en est. Avec les plus rapides, cherchez deux rectangles différents de 14 cm de périmètre. La classe se retrouve autour d'une question : une figure plus grande a-t-elle toujours un plus grand tour ? Un long rectangle très mince sème le doute."
+  },
+  "3:construction-program": {
+   "title": "Suivre et écrire un programme de construction",
+   "objective": "Les élèves suivent un programme de construction, emploient les mots centre, rayon, diamètre et diagonale, puis écrivent leur propre programme.",
+   "note": {
+    "mistake": "Rayon et diamètre s'échangent, « 3 cm de rayon » donne un cercle de 3 cm de large. Dans les programmes écrits par les élèves, il manque les longueurs, ou l'ordre rend la construction impossible.",
+    "words": "« Pour tracer ce cercle, où poses-tu la pointe ? Jusqu'où ouvres-tu ? » « Lis ta phrase comme si tu n'avais jamais vu la figure. »",
+    "watch": "Un bon programme est court et ne laisse aucun choix. Acceptez les tournures simples, l'infinitif ou l'impératif conviennent, pourvu qu'on s'y tienne. La fiche facile travaille le vocabulaire et les codes. La difficile remet des étapes dans l'ordre avant l'écriture. Deux millimètres d'écart entre les figures ne méritent aucune remarque."
+   },
+   "routine": "Séance 1 : dessin sous la dictée. « Trace un carré ABCD de 5 cm de côté. Trace le cercle de centre A qui passe par B. » Comparez les figures : elles se superposent, sauf quelques-unes. Laquelle des phrases a été comprise autrement ? Reprenez les mots du cercle sur un grand dessin, le rayon part du centre, le diamètre le traverse. Séance 2 : la fiche contient deux programmes. On lit tout une fois, puis on trace étape par étape, en cochant. Ensuite les rôles changent : chacun dessine une figure simple et rédige trois ou quatre étapes. Le voisin l'exécute sans voir le modèle. On superpose les deux feuilles devant la fenêtre. Si elles diffèrent, ce n'est pas forcément le traceur qui s'est trompé : que faut-il préciser ?"
+  },
+  "3:faces-edges-vertices#nommer-les-solides": {
+   "title": "Six solides et leurs faces planes",
+   "objective": "Les élèves nomment le cube, le pavé, la pyramide, la boule, le cylindre et le cône et trient ceux qui n'ont que des faces planes.",
+   "note": {
+    "mistake": "Le nom de la figure plane remplace celui du solide, carré pour cube, triangle pour pyramide. La pyramide et le cône sont confondus parce que tous deux ont une pointe.",
+    "words": "« Pose la main à plat sur cette face. Est-elle plate partout ? » « La pointe est pareille. Regarde le dessous : carré ou disque ? »",
+    "watch": "Beaucoup d'élèves ont vu ces noms au CE1, allez vite sur ce qui est su. Les pointillés demandent un moment, un solide en pailles les explique mieux qu'un dessin. Toute la classe utilise la même page aujourd'hui ; la suivante compte faces, arêtes et sommets. Gardez les objets sous la main."
+   },
+   "routine": "Séance 1 : dix objets sur une table, dont un dé, une boîte de conserve sans bord coupant, un ballon, un cornet en papier, une pyramide en carton. Deux élèves les séparent en deux groupes sans dire leur règle, la classe la devine. Souvent, il y a ceux qui roulent et ceux qui ne roulent pas. Affinez : lesquels ont seulement des faces planes ? Le cylindre en a deux, mais une surface arrondie aussi. Séance 2 : sur la fiche, on nomme les solides dessinés. Les traits en pointillés montrent les arêtes que l'on ne verrait pas. Tournez une pyramide en paille devant la classe, le même solide change d'allure. En fin de leçon, chaque élève dessine de mémoire le solide qu'il préfère, sans chercher la perfection, et le voisin le nomme."
+  },
+  "3:faces-edges-vertices#compter-et-deviner": {
+   "title": "Qui suis-je ? Faces, arêtes, sommets",
+   "objective": "Les élèves comptent les faces, les arêtes et les sommets d'un solide, décrivent la pyramide et résolvent des devinettes.",
+   "note": {
+    "mistake": "Les arêtes cachées sont oubliées, neuf pour le cube au lieu de douze. La base de la pyramide n'est pas comptée comme une face, puisqu'on ne la voit pas quand elle est posée.",
+    "words": "« D'abord la base, puis ce qui monte, puis le haut. » « Soulève la pyramide. As-tu compté cette face-là ? »",
+    "watch": "« J'ai six faces » ne suffit pas, le cube et le pavé conviennent tous les deux : c'est l'indice suivant qui tranche. La seconde page propose les devinettes et des phrases vraies ou fausses, puis une description à faire. L'élève qui compte juste mais mélange les noms peut garder une étiquette avec un petit dessin."
+   },
+   "routine": "Séance 1 : par groupe, un solide en carton et des pastilles. On numérote les faces, on suit les arêtes du doigt, on pince les sommets. Le tableau de la classe se remplit : cube 6, 12, 8. Pour la pyramide, présentez trois mots, la base en dessous, les faces latérales, le sommet principal où elles se rejoignent. Et si la base est un triangle ? On recompte, tout change, quatre faces seulement. Séance 2 : sur la fiche, les élèves remplissent le tableau, solides en main au besoin. Ensuite place aux devinettes : « J'ai douze arêtes de même longueur. » Chaque binôme en rédige une et l'essaie sur un autre groupe. Une devinette est réussie quand elle ne laisse qu'une seule réponse, voilà ce que l'on vérifie ensemble pour finir."
+  },
+  "3:cube-nets-and-tipping#patron-du-cube": {
+   "title": "Est-ce le patron d'un cube ?",
+   "objective": "Les élèves reconnaissent les patrons du cube parmi des assemblages de six carrés et vérifient par pliage.",
+   "note": {
+    "mistake": "Six carrés suffisent pour certains, quelle que soit leur place : six carrés en ligne sont acceptés. D'autres ne reconnaissent que la croix, vue sur toutes les boîtes, et refusent les autres patrons.",
+    "words": "« Choisis le carré qui reste sur la table. Replie les autres un par un. » « Est-ce que deux carrés arrivent au même endroit ? »",
+    "watch": "Plier dans sa tête s'apprend en pliant pour de vrai, laissez les carrés à disposition jusqu'au bout. Toute la classe fait la même page. Observez la stratégie : ceux qui fixent un carré comme fond réussissent mieux. Prévoyez des carrés déjà découpés, d'environ cinq centimètres de côté, et du papier quadrillé pour recopier."
+   },
+   "routine": "Séance 1 : dépliez une boîte cubique en coupant quelques arêtes, il reste une surface plane d'un seul morceau, c'est un patron. Donnez six carrés de carton et du ruban adhésif à chaque binôme : trouvez un patron, puis un autre. Les essais ratés sont précieux. Deux carrés se recouvrent, un côté reste ouvert, pourquoi ? Exposez les réussites côte à côte ; deux patrons que l'on peut tourner pour les superposer n'en font qu'un. Séance 2 : la fiche montre six assemblages. On imagine le pliage, on répond, puis on vérifie l'un d'eux aux ciseaux. Comptez ensemble combien de patrons différents la classe a découverts. Il en existe onze, le savoir donne envie de chercher encore à la maison ou en temps libre."
+  },
+  "3:cube-nets-and-tipping#faces-opposees-et-pave": {
+   "title": "Faces opposées, patron du pavé",
+   "objective": "Les élèves trouvent les faces opposées sur un patron de cube, reconnaissent le patron d'un pavé et tracent un patron.",
+   "note": {
+    "mistake": "La face voisine est prise pour la face opposée, puisqu'elle la touche. Sur le patron du pavé, l'élève met six rectangles pareils, ou oublie que deux côtés collés ont la même longueur.",
+    "words": "« Si la face coloriée est posée sur la table, laquelle sera en haut ? » « Ces deux bords vont se toucher. Ont-ils la même longueur ? »",
+    "watch": "Un petit cube marqué de lettres aide à passer du plat au solide, et inversement. L'autre page complète le patron d'un dé, choisit celui d'un pavé et en trace un. Les languettes de collage ne font pas partie du patron, dites-le avant qu'on les dessine. Une boîte que l'on découpe et que l'on remonte vaut mieux qu'un long discours."
+   },
+   "routine": "Séance 1 : sur un dé, le 6 est en face du 1, le 5 en face du 2. La somme fait toujours 7. Écrivez les nombres sur un patron à plat : où placer le 1 si le 6 est ici ? Pliez pour vérifier, et cherchez une règle. Dans une rangée, la face opposée se trouve deux carrés plus loin. Démontez ensuite une boîte de biscuits : trois paires de rectangles, chacune à sa taille. Séance 2 : les élèves écrivent la lettre de la face opposée, puis ajoutent le carré qui manque. Il y a parfois plusieurs places justes, on compare. Pour terminer, tracez ensemble sur quadrillage un patron de cube de deux carreaux de côté. Chacun le découpe, le plie, et la classe obtient de quoi bâtir une petite tour."
+  },
+  "3:fractions-sums-of-unit-fractions#additionner-et-soustraire": {
+   "title": "Additionner des fractions : des parts de même taille",
+   "objective": "Les élèves additionnent et soustraient des fractions de même dénominateur, puis de dénominateurs dont l'un est multiple de l'autre.",
+   "note": {
+    "mistake": "Numérateurs et dénominateurs sont additionnés séparément, 1/2 + 1/4 = 2/6. Pour transformer 2/3 en douzièmes, seul le dénominateur change, et l'élève écrit 2/12.",
+    "words": "« Des tiers et des sixièmes : les parts sont-elles pareilles ? » « Tu as coupé chaque part en quatre. Combien de parts coloriées as-tu maintenant ? »",
+    "watch": "Dire « cinq huitièmes » plutôt que « cinq sur huit » soutient tout le raisonnement. La fiche facile reste au même dénominateur et complète jusqu'à 1. La difficile demande d'écrire l'étape seul et se termine par un jardin à moitié planté de tomates. Les bandes pliées gardent leur place sur la table, même pour les élèves à l'aise."
+   },
+   "routine": "Séance 1 : deux bandes de même longueur. L'une est pliée en deux, on colorie un demi ; l'autre en quatre, on colorie un quart. Combien en tout ? Les parts n'ont pas la même taille, on ne peut pas encore compter. Un élève replie la première bande : un demi, c'est aussi deux quarts. Trois quarts, voilà. Écrivez les étapes sans les commenter trop. Séance 2 : les élèves calculent avec le même dénominateur pour s'échauffer. Ensuite, ils cherchent une fraction égale avant d'additionner, la bande à portée de main. Écrivez pour finir 1/3 + 1/6 = 2/9 : la classe explique ce qui ne va pas, et la règle s'énonce avec ses mots à elle : il faut d'abord des parts de même taille."
+  },
+  "K:number-bonds-k#on-retourne-la-barre": {
+   "title": "Trois et deux, deux et trois : on retourne la barre",
+   "objective": "Les élèves lisent une barre de cubes dans les deux sens et disent que le tout ne change pas quand on échange les deux parties.",
+   "note": {
+    "mistake": "L'enfant voit deux barres différentes et recompte tout depuis un pour chacune. Quand les deux parties sont proches, trois et quatre par exemple, il écrit parfois les nombres dans l'ordre de la première barre, sans regarder la deuxième.",
+    "words": "« Est-ce que j'ai ajouté un cube ? Est-ce que j'en ai enlevé un ? Alors, combien y en a-t-il ? » Et la phrase à faire dire : « Quatre et deux, six ; deux et quatre, six aussi. »",
+    "watch": "Celui qui annonce le deuxième tout sans recompter a compris. Sur la fiche plus facile, on choisit seulement la bonne barre retournée, il n'y a rien à écrire. Sur la plus difficile, l'enfant relie les barres jumelles puis colorie quatre barres de cinq cubes différentes : demandez-lui s'il peut en trouver d'autres."
+   },
+   "routine": "Séance 1 : en petit groupe, chacun emboîte trois cubes rouges et deux cubes bleus. « Dis-moi ta barre. » Trois et deux, cinq. On la fait tourner lentement sur la table, comme une aiguille : « Et maintenant, qu'est-ce que tu vois en premier ? » Deux et trois. Personne n'a ajouté ni retiré de cube, on recompte pour en être sûr. Recommencez avec quatre et un, puis laissez les enfants choisir leurs deux nombres et interroger le voisin. Séance 2 : sur la fiche, chaque barre est dessinée deux fois, avant et après le demi-tour. Les enfants écrivent les nombres dans l'ordre où ils les voient, puis le tout. Ceux qui ont besoin de tourner pour de vrai gardent une barre en main. Pour finir, cachez une barre derrière votre dos, annoncez « un et cinq » et demandez comment on la dira de l'autre côté."
+  },
+  "K:moves-on-a-track": {
+   "title": "Le jeu de l'oie : avancer, reculer",
+   "objective": "Les élèves trouvent la case d'arrivée après avoir avancé ou reculé, et relient avancer à ajouter, reculer à enlever.",
+   "note": {
+    "mistake": "La case de départ est comptée comme premier saut : l'oie posée sur 4 avance de 3 et arrive à 6. Pour reculer, certains comptent bien les sauts mais partent du mauvais côté.",
+    "words": "« Pose ton doigt sur l'oie. Il n'a pas encore bougé, il n'a donc encore rien compté. Saute : un, deux, trois. » « Elle avance : son nombre va-t-il grandir ou diminuer ? »",
+    "watch": "Écoutez qui anticipe : « ça va être plus petit » vaut autant que la bonne case. La fiche facile n'a que des avancées. La difficile demande la case de départ, puis le nombre de sauts : proposez de refaire le chemin à l'envers avec un pion. En récréation, la piste à la craie se rejoue toute seule."
+   },
+   "routine": "Séance 1 : dans la cour ou en salle de motricité, tracez une piste de dix cases à la craie ou au ruban. Un enfant est l'oie, un autre lance un grand dé qui porte seulement 1, 2 et 3. « Tu es sur la case 4, avance de 3. » Toute la classe compte les sauts à voix haute, un saut par case, et la case de départ ne compte pas. Au bout de quelques tours, on tire d'abord une carte « avance » ou « recule ». Séance 2 : montrez la piste de la fiche, l'oie et la flèche. Vous lisez la ligne du rond, les enfants suivent du doigt avant de colorier la case d'arrivée. Avant chaque déplacement, une question : est-ce qu'elle va vers les grands nombres ou vers les petits ? Rangez la piste en jouant une dernière fois, avec un défi : partir de 9 et revenir à 6, de combien faut-il reculer ?"
+  },
+  "K:find-the-change": {
+   "title": "Avant, après : que s'est-il passé ?",
+   "objective": "Les élèves comparent une collection avant et après, disent si on a ajouté ou enlevé des objets, et combien.",
+   "note": {
+    "mistake": "L'enfant répond par le nombre de l'image « après » : il dit combien il y en a, pas combien on en a ajouté. D'autres disent « moins » dès qu'ils voient des objets changer de place.",
+    "words": "« Combien y en avait-il ? Combien y en a-t-il maintenant ? Il y en a donc plus. Combien sont arrivés ? » Montrez du doigt ceux qui étaient déjà là, puis les nouveaux.",
+    "watch": "Séparez les deux questions, plus ou moins, puis combien : si la première est juste, l'histoire est comprise. La fiche facile ne montre que des ajouts, avec trois réponses au choix ; sur la difficile, l'enfant écrit le nombre. Les écarts restent petits, de un à quatre, et se voient souvent sans recompter."
+   },
+   "routine": "Séance 1 : posez cinq petites voitures sur un plateau, tout le monde compte. Les enfants ferment les yeux, vous en ajoutez deux ou en retirez une, puis vous découvrez le plateau. D'abord on dit s'il y en a plus ou moins qu'avant, ensuite seulement on cherche combien. Pour vérifier, on remet la collection de départ et on refait le geste. Les enfants prennent vite votre place : le meneur de jeu doit garder sa réponse secrète. Séance 2 : la fiche raconte la même chose en deux images, avant et après. Vous lisez la ligne du triangle : « Avant, il y a cinq papillons. Après, il y a deux papillons. Combien en a-t-on enlevé ? » Des jetons sont à disposition pour refaire l'histoire. Au regroupement final, un enfant invente un avant et un après avec ses doigts, les autres trouvent."
+  },
+  "K:two-more-two-fewer": {
+   "title": "Une de plus, deux de moins, et combien en tout ?",
+   "objective": "Les élèves construisent une collection à partir d'une autre (« une bille de plus que Zoé ») et trouvent le tout quand plusieurs assiettes portent le même nombre d'objets.",
+   "note": {
+    "mistake": "« Deux de plus » devient « deux » : l'enfant dessine deux billes et s'arrête. Pour les biscuits, il compte les assiettes au lieu de ce qu'il y a dedans.",
+    "words": "« Fais d'abord comme Zoé. Et maintenant, une de plus. » Pour le goûter : « Dans chaque assiette, combien ? Combien d'assiettes ? Alors, combien de biscuits en tout ? »",
+    "watch": "Sur la fiche, la flèche vers le bas veut dire « de moins » : montrez-la avant de commencer. L'enfant qui dessine la même quantité puis barre une bille s'y prend très bien. Certaines lignes montrent deux assiettes, d'autres trois ; la fiche difficile fait dessiner aussi les biscuits. Gardez les jetons pour ceux qui ne savent plus où ils en sont."
+   },
+   "routine": "Séance 1 : deux enfants, deux boîtes, des jetons pour les billes. « Zoé a six billes. Sami en a une de plus que Zoé. Prépare la boîte de Sami. » L'enfant prend d'abord autant de jetons que Zoé, on les place face à face, puis il en ajoute un. Avec « de moins », il fait pareil et en retire. Changez les prénoms et les nombres jusqu'à dix, chacun passe à la commande. Séance 2 : le goûter des poupées. Trois assiettes, deux biscuits en carton dans chacune : combien de biscuits en tout ? On les montre assiette par assiette avant de compter la totalité. La fiche reprend les deux histoires, vous lisez, les enfants dessinent puis écrivent. On termine à la table du goûter : si l'on ajoute une assiette pareille, combien de biscuits cela fait-il ?"
+  },
+  "K:compare-with-a-strip": {
+   "title": "La bande de papier qui voyage",
+   "objective": "Les élèves comparent deux longueurs qu'on ne peut pas mettre côte à côte en utilisant une bande de papier, et préparent un ruban aussi long qu'un modèle.",
+   "note": {
+    "mistake": "La bande n'est pas posée au bout du ruban, ou bien elle glisse pendant le trajet et la marque ne veut plus rien dire. Quelques-uns comparent à l'œil et ne se servent pas de la bande.",
+    "words": "« Où commence le ruban ? Mets le bout de la bande juste là. » « Ta marque arrive-t-elle avant la fin, à la fin ou après la fin de l'autre ruban ? »",
+    "watch": "Tenir, marquer, transporter : ce sont trois gestes, montrez-les un par un. Préparez les bandes d'avance pour les enfants que le découpage fatigue. La fiche facile fournit la bande jaune à découper. La difficile demande de ranger trois rubans, puis d'en colorier un aussi long que le modèle."
+   },
+   "routine": "Séance 1 : « Le tableau est-il plus large que la porte ? » On ne peut pas les porter l'un contre l'autre. Laissez chercher : les bras, les pas, une ficelle. Proposez une longue bande de papier, marquez dessus la largeur de la porte d'un trait bien visible, puis transportez-la jusqu'au tableau. La marque dépasse, ou n'arrive pas au bout. Par deux, les enfants comparent ensuite un banc et une étagère. Séance 2 : même voyage en petit, sur la fiche. On pose la bande au bout du premier ruban, on marque, on déplace, on entoure le plus long ; si la marque tombe juste au bout, on entoure les deux barres égales. Avant de ranger, chacun découpe un ruban exactement aussi long que celui de son voisin et le lui offre : le voisin vérifie en les superposant."
+  },
+  "K:heavy-light#plus-lourd-meme-masse": {
+   "title": "Trois paquets sur la balance",
+   "objective": "Les élèves lisent une balance, reconnaissent deux objets de même masse et rangent trois objets du plus léger au plus lourd.",
+   "note": {
+    "mistake": "Le plateau qui monte est pris pour le plus lourd, parce qu'il est en haut. Ou bien le plus gros gagne d'office, avant toute pesée.",
+    "words": "« Le plateau descend : c'est lui qui porte le plus lourd. » « Le rouge est plus lourd que le bleu, le bleu est plus lourd que le jaune. Alors, qui est le plus léger des trois ? »",
+    "watch": "Faites mimer la balance avec les bras, un sac dans chaque main, pour ceux qui lisent le plateau à l'envers. Sur la fiche facile, une seule pesée à la fois et le cas « même masse ». Sur la difficile, l'enfant prévoit ce que fera la troisième balance : demandez-lui de le dire avant d'entourer."
+   },
+   "routine": "Séance 1 : trois boîtes fermées, de même taille, plus ou moins remplies de sable ou de cubes. On les soupèse, une dans chaque main, et chacun donne son avis. Puis la balance à plateaux tranche : elle penche du côté du plus lourd. Préparez aussi deux boîtes exactement pareilles, pour que la balance reste droite. Séance 2 : comment ranger trois boîtes quand la balance n'en prend que deux ? Pesez la rouge et la bleue, puis la bleue et la jaune. Les enfants posent les boîtes par terre dans l'ordre au fur et à mesure. La fiche montre deux pesées de la même façon ; on écrit 1 sous le plus léger, 3 sous le plus lourd. Finissez par une surprise : un gros bloc de mousse et une petite pierre. Lequel fera pencher la balance ?"
+  },
+  "K:patterns-around-us#colliers-a-inventer": {
+   "title": "Des colliers à continuer et à inventer",
+   "objective": "Les élèves disent la règle d'un motif qui se répète ou qui grandit, le continuent, puis en inventent un à eux.",
+   "note": {
+    "mistake": "L'enfant alterne deux couleurs quoi qu'il arrive : rouge, bleu, rouge, bleu, même quand le modèle fait rouge, bleu, bleu. Dans son propre collier, il met de jolies couleurs, mais aucune règle ne revient.",
+    "words": "« Où est-ce que ça recommence ? Entoure le premier morceau. » « Dis-moi ta règle, pour que je puisse continuer ton collier sans toi. »",
+    "watch": "Un enfant qui peut dicter son collier en connaît la règle, même si le coloriage déborde. La fiche facile se joue avec deux couleurs. La difficile présente le collier qui grandit et demande combien de perles aura le morceau suivant. Gommettes ou grosses perles sur une tige, sous vos yeux, pour ceux qui préfèrent manipuler."
+   },
+   "routine": "Séance 1 : dessinez au tableau un collier de gommettes rouge, bleu, bleu, rouge, bleu, bleu. On le dit ensemble en frappant dans les mains pour le rouge et sur les genoux pour le bleu. Quelle perle vient après ? Puis changez les couleurs, vert et jaune, en gardant la règle : c'est le même collier, habillé autrement. Montrez alors un collier qui grandit, une rouge et une bleue, deux rouges et deux bleues… Que fera-t-il ensuite ? Séance 2 : la fiche demande de refaire un collier avec d'autres couleurs et de barrer la perle qui ne va pas. Chacun invente enfin le sien avec trois couleurs et le dicte à un camarade, qui le colorie sans l'avoir vu. On compare les deux : sont-ils pareils ? Accrochez les colliers au mur, avec leur règle dite par l'enfant et écrite par vous."
+  },
+  "K:faces-of-solids": {
+   "title": "Il roule, il a une pointe, il a des faces plates",
+   "objective": "Les élèves décrivent quelques solides : ils roulent ou non, ils ont une pointe, des faces plates, et ils reconnaissent la trace d'une face.",
+   "note": {
+    "mistake": "La face est confondue avec l'objet entier : l'enfant dit que le cube laisse « un cube » sur la feuille. Le nom de la forme plane, carré ou disque, arrive à la place du nom du solide.",
+    "words": "« Touche une face avec ta main bien à plat. Quelle forme a-t-elle ? » « Sur la feuille, c'est un carré. Dans ta main, c'est un cube. »",
+    "watch": "Le cylindre intéresse tout le monde, parce qu'il roule et qu'il a pourtant des faces plates : faites-le tester debout, puis couché. La fiche facile trie ce qui roule et ce qui a une pointe. Sur la difficile, vous lisez une devinette et l'enfant entoure l'objet. Les photos d'emballages apportés de la maison enrichissent le coin des solides, sans que ce soit obligatoire."
+   },
+   "routine": "Séance 1 : une planche inclinée posée sur deux gros livres. Avant de lâcher chaque objet, on annonce : il va rouler, glisser ou rester là ? Passent un ballon, une boîte de conserve sans bord coupant, un dé en mousse, une boîte de mouchoirs, un cône en papier. La boîte de conserve met tout le monde d'accord, elle roule couchée et glisse debout. Donnez leurs noms aux solides, sans exiger qu'on les retienne tous : la boule, le cube, le pavé, le cylindre, le cône, la pyramide. Séance 2 : peinture épaisse dans une assiette, on y trempe une face et on la pose sur une feuille. Quelle forme reste ? La fiche pose la même question avec des dessins. Au regroupement, glissez un solide dans un sac : l'enfant le décrit du bout des doigts et les autres le nomment."
+  },
+  "K:draw-with-a-ruler": {
+   "title": "Ma première règle : je trace des traits droits",
+   "objective": "Les élèves posent la règle sous deux points, la tiennent d'une main et tracent un trait droit de l'autre.",
+   "note": {
+    "mistake": "La règle est posée sur les croix, qui disparaissent dessous, ou elle pivote au milieu du trait. Souvent, la main qui tient se trouve tout au bout, et la règle tourne comme une aiguille.",
+    "words": "« Est-ce que tu vois encore tes deux croix ? Le crayon passe juste au-dessus de la règle. » « Appuie au milieu, avec toute la main. »",
+    "watch": "Une règle courte et un crayon bien taillé facilitent tout. Tournez la feuille plutôt que l'enfant quand le trait penche. Les gauchers tracent volontiers de droite à gauche, c'est très bien ainsi. Fiche facile : relier deux croix de même couleur. Fiche difficile : tracer la pluie, puis relier librement et dire ce que l'on voit."
+   },
+   "routine": "Séance 1 : tracez au tableau un trait à main levée, puis un trait à la grande règle. Lequel est bien droit ? Montrez les gestes lentement : je pose la règle juste sous les deux croix, j'appuie avec la main ouverte, doigts loin du bord, je glisse le crayon sans quitter la règle. Les enfants essaient sur une grande feuille avec des croix de couleur, à deux si besoin : l'un tient, l'autre trace. Séance 2 : la fiche demande de relier les croix comme sur le modèle, et une forme apparaît, un losange par exemple. On trace un trait, on lève la règle, on la repose pour le suivant. Rassemblez les feuilles et cherchez les traits réussis : qu'ont-ils de commun ? La règle n'a pas bougé. Laissez règles et feuilles à croix au coin dessin pour les jours suivants."
   }
  }
 }

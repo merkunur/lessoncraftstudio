@@ -323,7 +323,7 @@ module.exports = {
 // only, so the older lessons stay as they are. resolve() reads a point's script as assemble.js builds it for a week
 // lesson (the point, its type, the type's week script, the page's own script) from the Swedish text files.
 const path = require('path');
-const FILES = [module.exports].concat(['sv-f-weeks.js', 'sv-1-weeks.js', 'sv-2-weeks.js'].map((f) => require(path.join(__dirname, f))));
+const FILES = [module.exports].concat(['sv-f-weeks.js', 'sv-1-weeks.js', 'sv-2-weeks.js', 'sv-last-weeks.js'].map((f) => require(path.join(__dirname, f))));
 function resolve(point, type, core) {
   const out = {};
   const layers = [(s) => s, (s) => (s.byType || {})[type], (s) => (s.byType || {})[type + '@w'], (s) => (s.byPage || {})[core]];
@@ -372,9 +372,7 @@ const FEWER = [
   ['sv3-vecka-19', '3:och-or-att', 'G3-759', 'fyll-i-ratt-ord-g3759-2', 'no-hard'],
   ['sv3-vecka-20', '2:spoken-and-written-language', 'G2-729', 'meningsbyggnad-g2729-3', 'no-hard'],
   ['sv3-vecka-20', '2:synonyms', 'G2-358', 'synonymer-g2358-5', 'no-easy'],
-  ['sv3-vecka-21', '3:commas-in-lists', 'G3-768', 'stor-bokstav-och-skiljetecken-g3768-2', 'no-hard'],
   ['sv3-vecka-21', '2:articles-definite-indefinite', 'G2-717', 'ordklasser-g2717-3', 'no-easy'],
-  ['sv3-vecka-21', '2:m-or-mm', 'G2-708', 'stavningsregler-g2708-4', 'no-easy'],
   ['sv3-vecka-23', '2:spoken-and-written-language', 'G2-729', 'meningsbyggnad-g2729-4', 'no-hard'],
   ['sv3-vecka-23', '2:m-or-mm', 'G2-708', 'stavningsregler-g2708-5', 'no-easy'],
   ['sv3-vecka-24', '3:story-evidence', 'G3-738', 'lasforstaelse-g3738-3', 'no-easy'],
@@ -384,7 +382,12 @@ const FEWER = [
   ['sv3-vecka-27', '2:articles-definite-indefinite', 'G2-717', 'ordklasser-g2717-4', 'no-easy'],
   ['sv3-vecka-28', '2:spoken-and-written-language', 'G2-729', 'meningsbyggnad-g2729-5', 'no-hard'],
   ['sv3-vecka-28', '2:hard-and-soft-vowels', 'G2-719', 'stavningsregler-g2719-5', 'no-easy'],
-  ['sv3-vecka-29', '2:spelling-rules', 'G2-704', 'stavningsregler-g2704-4', 'no-hard'],
+  ['sv3-vecka-22', '2:spelling-rules', 'G2-704', 'stavningsregler-g2704-4', 'no-hard'],
+  ['sv3-vecka-27', '3:commas-in-lists', 'G3-768', 'stor-bokstav-och-skiljetecken-g3768-2', 'no-hard'],
+  ['sv3-vecka-30', '2:m-or-mm', 'G2-708', 'stavningsregler-g2708-5', 'no-easy'],
+  ['sv3-vecka-30', '2:articles-definite-indefinite', 'G2-717', 'ordklasser-g2717-5', 'no-easy'],
+  ['sv3-vecka-31', '3:story-evidence', 'G3-738', 'lasforstaelse-g3738-4', 'no-easy'],
+  ['sv3-vecka-32', '2:compound-words', 'G2-332', 'sammansatta-ord-g2332', 'no-easy'],
 ];
 const BY_PACK = {};
 const put = (pack, point, parts) => { BY_PACK[point] = BY_PACK[point] || {}; BY_PACK[point][pack] = Object.assign(BY_PACK[point][pack] || {}, parts); };

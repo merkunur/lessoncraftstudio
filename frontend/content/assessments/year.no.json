@@ -9,7 +9,7 @@
    "time": "end",
    "slug": "kartlegging-matematikk-skolestart",
    "plan": "plan-k-math",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -553,7 +553,7 @@
    "time": "middle",
    "slug": "kartlegging-matematikk-skolestart",
    "plan": "plan-k-math",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -990,7 +990,7 @@
    "time": "beginning",
    "slug": "kartlegging-matematikk-skolestart",
    "plan": "plan-k-math",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -1297,7 +1297,7 @@
    "time": "end",
    "slug": "kartlegging-matematikk-1-trinn",
    "plan": "plan-1-math",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -1824,7 +1824,7 @@
    "time": "middle",
    "slug": "kartlegging-matematikk-1-trinn",
    "plan": "plan-1-math",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -2181,7 +2181,7 @@
    "time": "beginning",
    "slug": "kartlegging-matematikk-1-trinn",
    "plan": "plan-1-math",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -2614,7 +2614,7 @@
    "time": "end",
    "slug": "kartlegging-matematikk-2-trinn",
    "plan": "plan-2-math",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -3235,7 +3235,7 @@
    "time": "middle",
    "slug": "kartlegging-matematikk-2-trinn",
    "plan": "plan-2-math",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -3608,7 +3608,7 @@
    "time": "beginning",
    "slug": "kartlegging-matematikk-2-trinn",
    "plan": "plan-2-math",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -4123,7 +4123,7 @@
    "time": "end",
    "slug": "kartlegging-matematikk-3-trinn",
    "plan": "plan-3-math",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -4835,7 +4835,7 @@
    "time": "middle",
    "slug": "kartlegging-matematikk-3-trinn",
    "plan": "plan-3-math",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -5296,7 +5296,7 @@
    "time": "beginning",
    "slug": "kartlegging-matematikk-3-trinn",
    "plan": "plan-3-math",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,

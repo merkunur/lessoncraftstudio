@@ -35,6 +35,9 @@ const { refusedPicture } = require('../../lib/picture-refusals.js');
 const SP_EXCLUDE = new Set(["glue","paper","juice","jam","lemonade","harvest","durian","lego","ufo","dimetrodon","mosasaurus","oviraptor","maiasaura","sunscreen","evergreen","sauce","delivery","pottery","rain","shampoo","celery","sky","cast","soup","science","liberty","rudolph","cheese","cabbage","phlox","hornbill","iguanodon","ichthyosaurus","apatosaurus","carnotaurus","deinonychus","persimmon","macaron","cranberry","trillium","suv","jumpsuit","television","scallop","heptagon","cauliflower","beetroot","painting","thunderstorm","toast","sun","squid","nativity","wave","skeleton","syringe","tank"]);
 // words wrong for one locale only.
 const SP_EXCLUDE_LOC = {"pt":["mitten","icicle"]};
+// (fr-defects, 2026-12-22) refused pictures that were redrawn as their word (the rubber stamp « tampon »): taken only where a page
+// has too few words without them
+const SP_REDRAWN_LOC = { fr: ['stamp'] };
 
 // en: the L.K.1.c prefix rule (cat→cats, box→boxes). Other locales: the locale's own
 // default pattern — the stem (all but the last letter, diacritics folded) carries over
@@ -82,12 +85,14 @@ module.exports = {
     }
     const L = LABELS[loc] && LABELS[loc].singularPlural;
     if (!L) throw new Error(`K-287: no labels for locale ${loc}`);
-    let pool = entriesFor(theme, loc)
+    const words = entriesFor(theme, loc)
       .filter((e) => e.plural && isRegular(e.singular, e.plural, loc))
       .map((e) => ({ ...e, sing: displayWord(e.singular, loc), plur: displayWord(e.plural, loc) }))
       .filter((e) => traceable(e.sing) && traceable(e.plur))
-      .filter((e) => [...e.plur].length >= d.minLetters && [...e.plur].length <= d.maxLetters)
+      .filter((e) => [...e.plur].length >= d.minLetters && [...e.plur].length <= d.maxLetters);
+    let pool = words
       .filter((e) => published || !(SP_EXCLUDE.has(e.vocabKey) || refusedPicture(theme, e.noun) || (SP_EXCLUDE_LOC[loc] || []).includes(e.vocabKey)));
+    if (pool.length < d.rows && SP_REDRAWN_LOC[loc]) pool = words.filter((e) => pool.includes(e) || SP_REDRAWN_LOC[loc].includes(e.noun));
     pool = distinctByWord(pool, (e) => e.sing);
     if (pool.length < d.rows) throw new Error(`K-287: theme ${theme}/${loc} has ${pool.length} regular traceable plurals < ${d.rows}`);
     // live fix round 4 (2026-11-30, BRIEF-4 item 17, lib/picture-rules-r4.js): a one-or-many page never counts an abstract

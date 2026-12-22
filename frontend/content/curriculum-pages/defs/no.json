@@ -3,7 +3,7 @@
  "pages": [
   {
    "id": "lk20-matematikk-1-3",
-   "status": "pilot",
+   "status": "live",
    "registry": "no",
    "framework": "lk20-matematikk",
    "partsTitle": "Matematikk",
@@ -71,7 +71,7 @@
   },
   {
    "id": "rammeplan-antall-rom-form",
-   "status": "pilot",
+   "status": "live",
    "registry": "no",
    "framework": "rammeplan-barnehagen",
    "areas": [

@@ -329,6 +329,7 @@ const FACTS = {
  "G1-758": {
   "tf|Voit-on bien cet enfant la nuit ? Coche.": {
   "avec des vêtements clairs #barn-ljust": "oui",
+  "avec un manteau bleu foncé #fr1-sm-bleunuit": "non",
   "avec des vêtements tout noirs #barn-morkt": "non",
   "avec un gilet jaune #barn-vast": "oui"
   },
@@ -2180,6 +2181,7 @@ const FACTS = {
   "la forêt très dense #fr1-sm-foretdense": "presque personne",
   "la banquise #fr1-sm-banquise": "presque personne",
   "une grande ville #fr1-sm-ville": "beaucoup",
+  "une grande ville au bord de la mer #fr1-sm-villemer": "beaucoup",
   "le désert de sable #fr1-sm-desert": "presque personne",
   "la très haute montagne #fr1-sm-hautemontagne": "presque personne"
   },

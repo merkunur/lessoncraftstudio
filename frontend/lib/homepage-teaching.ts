@@ -57,7 +57,7 @@ export async function getHomepageTeaching(locale: string): Promise<HomepageTeach
   // a language without sub plans hangs the scope and sequence in their place, so the room keeps its four frames
   else if (look.plan && t.unitUi.planEyebrow && g['what_year-plan']) doors.push({ key: 'plan', title: t.unitUi.planEyebrow, text: g['what_year-plan'], href: `/${locale}/units/${look.plan.slug}`, look: look.plan });
   if (t.checks > 0 && checks?.hubLead) doors.push({ key: 'checks', title: g.link_checks, text: firstSentence(checks.hubLead), href: `/${locale}/assessments`, look: look.check ?? null });
-  if (t.hasStandards && curriculum?.hubLead && curriculum.hubCrumb) doors.push({ key: 'standards', title: curriculum.hubCrumb, text: firstSentence(curriculum.hubLead), href: `/${locale}/curriculum`, look: look.standards ?? null });
+  if (t.hasStandards && curriculum?.hubLead && curriculum.hubCrumb) doors.push({ key: 'standards', title: curriculum.hubCrumb, text: firstSentence(curriculum.hubLead), href: `/${locale}/curriculum`, look: look.standards ?? look.plan ?? null }); // a new language: its checklist page can be photographed only once it is live
   if (doors.length < 2 || !t.myUi.lead || !g.pricingTitle) return null;
   if (classLinksEnabled()) {
     const c = classLinksUi(locale), shot = classLinksLook(locale, 'results');

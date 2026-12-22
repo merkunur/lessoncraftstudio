@@ -6583,9 +6583,9 @@
     "printTitle": "Je rends service à la classe"
   },
   "G1-657": {
-    "title": "« Quand tu étais petite… » : j’interroge une personne âgée",
-    "instruction": "Choisis tes questions. Écris la réponse. Autrefois ou aujourd’hui ? Coche.",
-    "printTitle": "« Quand tu étais petite… » : j’interroge une personne âgée"
+    "title": "Autrefois : j’interroge une personne âgée",
+    "instruction": "Pose les questions. Écris les réponses. Autrefois ou aujourd’hui ? Coche.",
+    "printTitle": "Autrefois : j’interroge une personne âgée"
   },
   "G1-658": {
     "title": "L’école et les jeux d’autrefois",
@@ -6594,7 +6594,7 @@
   },
   "G1-751": {
     "title": "Lait, œuf, laine, miel : de quel animal ?",
-    "instruction": "Que donne chaque animal ? Relie. De quel animal vient-il ? Coche.",
+    "instruction": "Que donne chaque animal ? Relie. Lis et coche.",
     "printTitle": "Lait, œuf, laine, miel : de quel animal ?"
   },
   "G1-754": {
@@ -6652,9 +6652,9 @@
     "printTitle": "Mon trajet de la maison à l’école"
   },
   "G1-778": {
-    "title": "La promenade dans le quartier : je relève ce que je vois",
+    "title": "La promenade dans le quartier",
     "instruction": "Observe la rue. Compte et écris les nombres. Lis et coche.",
-    "printTitle": "La promenade dans le quartier : je relève ce que je vois"
+    "printTitle": "La promenade dans le quartier"
   },
   "G1-802": {
     "title": "La frise de ma vie, de ma naissance au CP",
@@ -6693,7 +6693,7 @@
   },
   "G1-954": {
     "title": "Mon goûter varié",
-    "instruction": "Dans quelle famille est l’aliment ? Coche. Choisis un goûter varié.",
+    "instruction": "Dans quelle famille est l’aliment ? Coche. Que manque-t-il ? Coche.",
     "printTitle": "Mon goûter varié"
   },
   "G1-955": {
@@ -6712,9 +6712,9 @@
     "printTitle": "Mairie, poste, stade : les lieux de la commune"
   },
   "G2-584": {
-    "title": "Lisse, rugueux, mou ou dur ? Les matières",
+    "title": "Les matières : lisse, rugueux, mou ou dur",
     "instruction": "Lisse ou rugueux ? Coche. En quelle matière est l’objet ? Relie.",
-    "printTitle": "Lisse, rugueux, mou ou dur ? Les matières"
+    "printTitle": "Les matières : lisse, rugueux, mou ou dur"
   },
   "G2-590": {
     "title": "Le ballon globe : plus de mer ou plus de terre ?",
@@ -6723,12 +6723,12 @@
   },
   "G2-678": {
     "title": "Le plan de la classe",
-    "instruction": "Lis la légende. Écris la bonne lettre. Compte les tables. Coche.",
+    "instruction": "Observe le plan. Écris la bonne lettre. Compte les tables. Coche.",
     "printTitle": "Le plan de la classe"
   },
   "G2-694": {
     "title": "Eau, lumière, piles : je ne gaspille pas",
-    "instruction": "Bonne idée ou gaspillage ? Coche. Que fais-tu ? Coche.",
+    "instruction": "Bonne idée ou à éviter ? Coche. Lis les deux questions et coche.",
     "printTitle": "Eau, lumière, piles : je ne gaspille pas"
   },
   "G2-695": {
@@ -6747,7 +6747,7 @@
   },
   "K-751": {
     "title": "J’ai des droits, comme tous les enfants",
-    "instruction": "Quel droit vois-tu ? Relie. Un droit ou une envie ? Coche.",
+    "instruction": "Relie chaque image à son droit. Un droit ou une envie ? Coche.",
     "printTitle": "J’ai des droits, comme tous les enfants"
   },
   "K-783": {
@@ -6793,7 +6793,7 @@
   "K-748": {
     "title": "À quoi sert cet objet ? Qu’est-ce qui bouge ?",
     "instruction": "Cet objet a-t-il une partie qui bouge ? Colorie le rond.",
-    "printTitle": "À quoi sert cet objet ? Qu’est-ce qui bouge ?"
+    "printTitle": "À quoi sert cet objet ? Qu’est-⁠ce qui bouge ?"
   },
   "K-749": {
     "title": "Tours et ponts : que ça tienne debout !",
@@ -6843,7 +6843,7 @@
   "K-747": {
     "title": "Où la glace fond-elle le plus vite ?",
     "instruction": "La glace fond. Remets les images dans l’ordre. Puis essaie toi-même.",
-    "printTitle": "Où la glace fond-elle le plus vite ?"
+    "printTitle": "Où la glace fond-⁠elle le plus vite ?"
   },
   "K-704": {
     "title": "Protéger un glaçon du soleil",
@@ -6918,7 +6918,7 @@
   "K-691": {
     "title": "Plantes, animaux ou les deux : que mangent-ils ?",
     "instruction": "Il mange des plantes, des animaux ou les deux ? Colorie le rond.",
-    "printTitle": "Plantes, animaux ou les deux : que mangent-ils ?"
+    "printTitle": "Plantes, animaux ou les deux : que mangent-⁠ils ?"
   },
   "K-971": {
     "title": "Je prends soin de l’élevage de la classe",
@@ -6953,7 +6953,7 @@
   "K-981": {
     "title": "Les lieux de l’école : qu’y fait-on ?",
     "instruction": "Où fait-on cela dans l’école ? Relie.",
-    "printTitle": "Les lieux de l’école : qu’y fait-on ?"
+    "printTitle": "Les lieux de l’école : qu’y fait-⁠on ?"
   },
   "K-713": {
     "title": "Chacun son tour, on partage",
@@ -7010,6 +7010,11 @@
     "instruction": "Dessine les flèches pour aller de l’abeille à la fleur.",
     "printTitle": "Le parcours fléché : l’abeille et la fleur"
   },
+  "K-138": {
+    "title": "Long ou court ? Avec le sablier",
+    "instruction": "Pense d’abord, fais-le ensuite avec le sablier. Colorie les ronds.",
+    "printTitle": "Long ou court ? Avec le sablier"
+  },
   "K-716": {
     "title": "Autrefois et aujourd’hui",
     "instruction": "Autrefois ou aujourd’hui ? Colorie le rond.",
@@ -7050,9 +7055,9 @@
     "instruction": "Est-il bien protégé ? Entoure le pouce."
   },
   "K-980": {
-    "title": "La terre et la mer sur le globe et le planisphère",
+    "title": "Globe et planisphère : la terre et la mer",
     "instruction": "Regarde le planisphère. L’épingle est sur la terre ou dans la mer ? Colorie.",
-    "printTitle": "La terre et la mer sur le globe et le planisphère"
+    "printTitle": "Globe et planisphère : la terre et la mer"
   },
   "K-982": {
     "title": "Mer, montagne, campagne, ville",

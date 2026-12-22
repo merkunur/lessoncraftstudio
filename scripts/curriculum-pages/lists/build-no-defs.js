@@ -9,7 +9,8 @@
  *   then node scripts/curriculum-pages/assemble.js --loc=no
  *
  * The matematikk page can be built today (the emner are live). Norsk, naturfag and samfunnsfag follow with their emner: a page
- * needs 15 mål with lessons, or 8 when that is at least 80 % of its mål.
+ * needs 15 mål with lessons, or 8 when that is at least 80 % of its mål. (2026-12-22) The page for skolestart shows the
+ * fagområde «Antall, rom og form» of the Rammeplan for barnehagen, which holds for every child before school starts.
  */
 'use strict';
 const PAGES = [
@@ -19,6 +20,25 @@ const PAGES = [
     title: 'Kompetansemål i matematikk etter 2. og 3. trinn, med våre økter',
     metaTitle: 'Kompetansemål matematikk etter 2. og 3. trinn (LK20)',
     metaDescription: 'Kompetansemålene i matematikk etter 2. og 3. trinn i LK20: hvor mange av målene øktene våre dekker, og alle økter og arbeidsark ordnet etter emne.',
+    // (the review of 2026-12-22) two aims after 3. trinn stood without lessons although these lessons teach them
+    place: [
+      ['no1-addisjon-og-subtraksjon-til-10', 7, 'KM13244', 'teaches', 'the four facts of a family: addition and subtraction belong together'],
+      ['no1-dobling-og-tallpyramider', 4, 'KM13244', 'teaches', 'thinks addition to subtract'],
+      ['no1-dobling-og-tallpyramider', 5, 'KM13244', 'teaches', 'the four facts of a family within 20'],
+      ['no2-regnestrategier-til-20', 6, 'KM13244', 'teaches', 'finds 13 − 8 by thinking 8 + ? = 13'],
+      ['no2-regnestrategier-til-20', 2, 'KM13254', 'teaches', 'uses a known double in mental arithmetic'],
+      ['no3-gangetabellen', 4, 'KM13254', 'teaches', 'doubling and halving'],
+      ['no3-gangetabellen', 5, 'KM13254', 'teaches', 'finds the table of 8 by doubling three times'],
+    ],
+  },
+  {
+    id: 'rammeplan-antall-rom-form', registry: 'no', framework: 'rammeplan-barnehagen', areas: ['RP.9.5'], partsTitle: 'Fagområdet', subject: 'math', grades: ['P'], gradeLabel: 'barnehagens siste år',
+    slug: 'rammeplan-antall-rom-og-form',
+    title: 'Antall, rom og form i rammeplanen, med våre økter til de eldste barna i barnehagen',
+    metaTitle: 'Antall, rom og form i rammeplanen: økter til barnehagen',
+    metaDescription: 'Fagområdet antall, rom og form i Rammeplan for barnehagen: hvor mange av punktene øktene våre arbeider med, og alle økter og arbeidsark til de eldste barna.',
+    // (the review of 2026-12-22, forskrift om rammeplan for barnehagen on lovdata.no: seven points under «skal barnehagen bidra til at barna»)
+    notGoals: { 'RP.9.5.8': 'a sentence of the introduction of the fagområde, no point under «skal barnehagen bidra til at barna»', 'RP.9.5.9': 'a sentence of the introduction of the fagområde, no point under «skal barnehagen bidra til at barna»' },
   },
 ];
 module.exports = PAGES;

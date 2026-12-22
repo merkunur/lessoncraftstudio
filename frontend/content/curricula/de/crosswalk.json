@@ -57,6 +57,21 @@
    ],
    "by": "authored"
   },
+  "K:what-is-in-the-wrong-place": {
+   "rows": [
+    {
+     "id": "M.4.1.1",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:compare-size-extremes": {
    "rows": [
     {
@@ -87,6 +102,17 @@
    ],
    "by": "authored"
   },
+  "K:grows-along": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
   "K:measurable-attributes": {
    "rows": [
     {
@@ -106,6 +132,21 @@
    "rows": [
     {
      "id": "M.2.2.2",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:compare-area": {
+   "rows": [
+    {
+     "id": "M.2.2.1",
      "rel": "prepares",
      "grade": "1-4"
     },
@@ -150,6 +191,21 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "K:pour-and-compare": {
+   "rows": [
+    {
+     "id": "M.2.2.2",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
   },
   "K:patterns": {
    "rows": [
@@ -347,11 +403,41 @@
    ],
    "by": "authored"
   },
+  "K:check-more-fewer-same": {
+   "rows": [
+    {
+     "id": "M.1.1.3",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:count-out-n": {
    "rows": [
     {
      "id": "M.1.1.2",
      "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:zero": {
+   "rows": [
+    {
+     "id": "M.1.1.2",
+     "rel": "prepares",
      "grade": "1-4"
     },
     {
@@ -460,6 +546,21 @@
   },
   "K:name-the-coins": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:pay-with-whole-euros": {
+   "rows": [
+    {
+     "id": "M.2.1.2",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "authored"
   },
   "K:count-sides": {
@@ -573,6 +674,36 @@
    ],
    "by": "authored"
   },
+  "K:near-and-far-numbers": {
+   "rows": [
+    {
+     "id": "M.1.1.3",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:find-the-counting-mistake": {
+   "rows": [
+    {
+     "id": "M.1.1.3",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:ordinal-position": {
    "rows": [
     {
@@ -603,6 +734,21 @@
    ],
    "by": "authored"
   },
+  "K:simple-calendar": {
+   "rows": [
+    {
+     "id": "M.2.1.2",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:my-day": {
    "rows": [
     {
@@ -613,6 +759,51 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "K:read-a-day-plan": {
+   "rows": [
+    {
+     "id": "M.5.1.2",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:how-long-does-it-take": {
+   "rows": [
+    {
+     "id": "M.2.1.1",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:tell-full-hours": {
+   "rows": [
+    {
+     "id": "M.2.2.2",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
   },
   "K:tally-marks": {
    "rows": [
@@ -673,6 +864,26 @@
    ],
    "by": "authored"
   },
+  "K:weigh-with-a-balance": {
+   "rows": [
+    {
+     "id": "M.2.1.1",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "M.2.2.2",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "GR.3.2.3.4",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:compare-capacity": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -718,6 +929,21 @@
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
   },
+  "K:build-by-steps": {
+   "rows": [
+    {
+     "id": "M.4.1.2",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "M.4.2.3",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
   "K:combine-groups": {
    "rows": [
     {
@@ -742,6 +968,36 @@
     },
     {
      "id": "GR.3.2.3.4",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:fair-shares": {
+   "rows": [
+    {
+     "id": "M.1.2.1",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:recipe-for-two": {
+   "rows": [
+    {
+     "id": "M.1.3.1",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "GR.3.2.3.3",
      "rel": "teaches",
      "grade": "P"
     }
@@ -804,6 +1060,26 @@
     {
      "id": "M.4.2.3",
      "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "GR.3.2.3.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:fold-and-cut-shapes": {
+   "rows": [
+    {
+     "id": "M.4.1.3",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "M.4.2.3",
+     "rel": "prepares",
      "grade": "1-4"
     },
     {
@@ -14005,6 +14281,20 @@
    "none": "drawing a picture belongs to Kunst, for which the KMK has no Bildungsstandards",
    "by": "authored"
   },
+  "2:draw-a-story-picture": {
+   "rows": [
+    {
+     "id": "D.4.3.5",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:art-materials-what-for": {
+   "none": "the German standards registered here are German, mathematics and preschool; no art programme is part of this registry, and no goal of the other subjects asks for knowing drawing and painting materials",
+   "by": "authored"
+  },
   "2:drawing": {
    "rows": [
     {
@@ -14013,6 +14303,26 @@
      "grade": "1-4"
     }
    ],
+   "by": "authored"
+  },
+  "2:collage-from-old-pictures": {
+   "none": "the German standards registered here are German, mathematics and preschool; no art programme is part of this registry, and no goal of the other subjects asks for a collage",
+   "by": "authored"
+  },
+  "3:photo-assignment": {
+   "none": "the German standards registered here are German, mathematics and preschool; no art programme is part of this registry, and no goal of the other subjects asks for taking photographs on purpose",
+   "by": "authored"
+  },
+  "3:pictures-and-norms": {
+   "none": "the German standards registered here are German, mathematics and preschool; no goal is about norms and stereotypes in pictures",
+   "by": "authored"
+  },
+  "3:may-i-use-the-picture": {
+   "none": "the German standards registered here are German, mathematics and preschool; no art programme is part of this registry, and no goal of the other subjects asks for rights to pictures or naming a source",
+   "by": "authored"
+  },
+  "3:pictures-then-and-now": {
+   "none": "the German standards registered here are German, mathematics and preschool; no goal asks for reading old and new pictures",
    "by": "authored"
   },
   "K:same-different-visual": {

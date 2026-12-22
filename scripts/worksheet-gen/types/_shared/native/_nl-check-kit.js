@@ -7,7 +7,10 @@
  *
  *   batch({ 'K-397': { say: true, items: [...] } })
  *   an item: { q: 'Vraag?', s?: text the question is about, fig?: { key, html() }, pics: ['theme/noun=het woord', …] the right one first }
- *            or { …, right, wrong: [...], order?: [...] }  or { …, opts: [{ html, choice }] the right one first }: drawn options
+ *            or { …, right, wrong: [...], order?: [...] }  or { …, opts: [{ html, choice }] the right one first }: drawn options (a library picture: { pic: [name, px], choice }, read only when the card is drawn)
+ *            flip: the picture options are drawn mirrored (the row they belong to is a mirror image)
+ *            kind: 'x' names the kind of task (a check takes one of each kind: lists kindOnly nckind + mixKinds)
+ *   say on a page of groep 2 (K-…): the ear stands in the slot of the picture mark (scripts/assessments/lib/listen-marks.js)
  *   puzzel(kids, things, clues) solves a logic puzzle: an item whose clues leave more than one answer is refused at load
  */
 'use strict';
@@ -16,6 +19,8 @@ const { grid, mirror, svg } = require('./_fr-check-kit.js');
 const CSS = `[data-dec] .nc-s{font-family:'Nunito',sans-serif;font-weight:700;font-size:15px;line-height:1.38;color:${KIT.INK};padding:6px 12px;border:2px solid #C8BFAE;border-radius:12px;background:#FFFDF8}
 [data-dec] .nc-q{font-family:'Nunito',sans-serif;font-weight:800;font-size:16px;line-height:1.3;color:${KIT.TEAL};display:flex;gap:6px;align-items:flex-start}
 [data-dec] .nc-q svg{flex:0 0 auto;margin-top:2px}
+[data-dec] .nc-q .ns-mark{flex:0 0 30px;width:30px;height:30px;display:flex;align-items:center;justify-content:center;line-height:0}
+[data-dec] .nc-q .ns-mark svg{margin-top:0}
 [data-dec] .nc-pics .dec-o{padding:3px 8px;border-radius:14px}
 [data-dec] .fc-grid{display:flex;flex-direction:column;gap:4px;align-self:flex-start;padding:6px;border:2px solid #C8BFAE;border-radius:12px;background:#FFFDF8}
 [data-dec] .fc-row{display:flex;gap:4px;align-items:stretch}
@@ -32,16 +37,16 @@ function test(id, it) {
   const at = 'nl-check ' + id + ' ‘' + it.q + '’: ';
   if (!it.q || !/[.?!:]$/.test(it.q)) throw new Error(at + 'a question with its end mark');
   if (it.pics) { if (new Set(it.pics.map((p) => cut(p)[0])).size !== it.pics.length || it.pics.length < 2 || it.pics.some((p) => !cut(p)[1])) throw new Error(at + 'two or more different pictures, each with its word'); }
-  else if (it.opts) { if (it.opts.length < 2 || new Set(it.opts.map((o) => o.choice)).size !== it.opts.length || it.opts.some((o) => !o.html || !o.choice)) throw new Error(at + 'two or more different drawn options'); }
+  else if (it.opts) { if (it.opts.length < 2 || new Set(it.opts.map((o) => o.choice)).size !== it.opts.length || it.opts.some((o) => !('html' in o || o.pic) || !o.choice)) throw new Error(at + 'two or more different drawn options'); }
   else if (!it.right || !it.wrong || !it.wrong.length || new Set([it.right, ...it.wrong]).size !== it.wrong.length + 1 || /^\d+$/.test(it.right)) throw new Error(at + 'a right and wrong options, all different');
 }
 function card(rng, it, say) {
   const opts = it.pics
-    ? rng.shuffle(it.pics.map((p, i) => ({ html: KIT.picImg(cut(p)[0], 48), choice: cut(p)[1], ok: i === 0 })))
-    : it.opts ? rng.shuffle(it.opts.map((o, i) => ({ html: o.html, choice: o.choice, ok: i === 0 })))
+    ? rng.shuffle(it.pics.map((p, i) => ({ html: (it.flip ? '<span style="display:inline-block;line-height:0;transform:scaleX(-1)">' + KIT.picImg(cut(p)[0], 48) + '</span>' : KIT.picImg(cut(p)[0], 48)), choice: cut(p)[1], ok: i === 0 })))
+    : it.opts ? rng.shuffle(it.opts.map((o, i) => ({ html: o.pic ? KIT.picImg(...o.pic) : o.html, choice: o.choice, ok: i === 0 })))
     : it.order ? it.order.map((t) => ({ text: t, ok: t === it.right })) : KIT.mix(rng, { text: it.right }, it.wrong.map((text) => ({ text })));
   const col = !it.pics && !it.opts && opts.some((o) => o.text.length > 18);
-  return KIT.card(`<div style="display:flex;flex-direction:column;gap:8px">${it.s ? `<div class="nc-s">${KIT.esc(it.s)}</div>` : ''}<div class="nc-q">${say ? EAR : ''}<span>${KIT.esc(it.q)}</span></div>${it.fig ? it.fig.html() : ''}<div class="dec-opts${it.pics || it.opts ? ' nc-pics' : ''}${col ? ' col' : ''}">${opts.map(KIT.opt).join('')}</div></div>`, `data-nc-item="${hash(keyOf(it))}"`);
+  return KIT.card(`<div style="display:flex;flex-direction:column;gap:8px">${it.s ? `<div class="nc-s">${KIT.esc(it.s)}</div>` : ''}<div class="nc-q"${say === 'f' ? ' style="align-items:center;gap:8px"' : ''}>${say === 'f' ? '<span class="ns-mark">' + EAR + '</span>' : say ? EAR : ''}<span>${KIT.esc(it.q)}</span></div>${it.fig ? it.fig.html() : ''}<div class="dec-opts${it.pics || it.opts ? ' nc-pics' : ''}${col ? ' col' : ''}">${opts.map(KIT.opt).join('')}</div></div>`, `data-nc-item="${hash(keyOf(it))}"${it.kind ? ` data-lcs-nckind="${it.kind}"` : ''}`);
 }
 function batch(defs) {
   const out = {};
@@ -52,7 +57,7 @@ function batch(defs) {
       const own = typeof spec.checkPage === 'function' ? spec.checkPage : null;
       return { checkPage(args, ctx) {
         const a = args || {}, x = ctx || {};
-        if (String(a.locale || 'en').slice(0, 2) === 'nl' && (!this || !this.id || this.id === id)) return KIT.page(x.rng.shuffle(def.items.slice()).map((it) => card(x.rng, it, def.say)), { cols: def.cols || 2, css: CSS });
+        if (String(a.locale || 'en').slice(0, 2) === 'nl' && (!this || !this.id || this.id === id)) return KIT.page(x.rng.shuffle(def.items.slice()).map((it) => card(x.rng, it, def.say && id[0] === 'K' ? 'f' : def.say)), { cols: def.cols || 2, css: CSS });
         if (own) return own.call(this, a, x);
         return this.build(a, x.answerKey ? Object.assign({}, x, { check: false }) : x);
       } };

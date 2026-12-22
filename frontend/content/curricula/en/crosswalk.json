@@ -32,6 +32,21 @@
    "none": "the point names no standard of these documents (\"DE BG 7.5.2\")",
    "by": "code"
   },
+  "K:what-is-in-the-wrong-place": {
+   "rows": [
+    {
+     "id": "K.G.A.1",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "P-MATH 10",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "review"
+  },
   "K:compare-size-extremes": {
    "rows": [
     {
@@ -63,6 +78,16 @@
    ],
    "by": "review"
   },
+  "K:grows-along": {
+   "rows": [
+    {
+     "id": "1.G.A.3",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "K:measurable-attributes": {
    "rows": [
     {
@@ -76,6 +101,21 @@
   "K:measure-fair": {
    "none": "the point names no standard of these documents (\"DE BG 7.2.4 / 7.2.8\")",
    "by": "code"
+  },
+  "K:compare-area": {
+   "rows": [
+    {
+     "id": "3.MD.C.6",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "2.G.A.2",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
   },
   "K:compare-with-a-strip": {
    "rows": [
@@ -111,6 +151,21 @@
    ],
    "by": "review",
    "noneSchool": "Comparing what containers hold by pouring is a goal of the Head Start ELOF (P-MATH 8); the Kindergarten standard K.MD.A.2 is taught by K:compare-capacity, which also counts the cups that fill a jar."
+  },
+  "K:pour-and-compare": {
+   "rows": [
+    {
+     "id": "K.MD.A.2",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "P-MATH 8",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "review"
   },
   "K:patterns": {
    "rows": [
@@ -314,6 +369,21 @@
    ],
    "by": "code"
   },
+  "K:check-more-fewer-same": {
+   "rows": [
+    {
+     "id": "K.CC.C.6",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "P-MATH 4",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "review"
+  },
   "K:count-out-n": {
    "rows": [
     {
@@ -323,6 +393,16 @@
     }
    ],
    "by": "code"
+  },
+  "K:zero": {
+   "rows": [
+    {
+     "id": "K.CC.A.3",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
   },
   "K:shape-naming": {
    "rows": [
@@ -414,6 +494,16 @@
   },
   "K:name-the-coins": {
    "none": "The Common Core names no Kindergarten standard on coins; coins come first in grade 2 (2.MD.C.8, word problems with money).",
+   "by": "review"
+  },
+  "K:pay-with-whole-euros": {
+   "rows": [
+    {
+     "id": "2.MD.C.8",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
    "by": "review"
   },
   "K:count-sides": {
@@ -542,6 +632,31 @@
    ],
    "by": "review"
   },
+  "K:near-and-far-numbers": {
+   "rows": [
+    {
+     "id": "2.MD.B.6",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
+  "K:find-the-counting-mistake": {
+   "rows": [
+    {
+     "id": "K.CC.B.4.a",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "P-MATH 1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "review"
+  },
   "K:ordinal-position": {
    "rows": [
     {
@@ -558,8 +673,36 @@
    "none": "the point names no standard of these documents (\"SS:calendar\")",
    "by": "code"
   },
+  "K:simple-calendar": {
+   "none": "the Common Core and the C3 framework have no goal about reading a calendar",
+   "by": "review"
+  },
   "K:my-day": {
    "none": "The Head Start ELOF names no goal for the times of the day; the Common Core takes up time in grade 1 (1.MD.B.3, time in hours).",
+   "by": "review"
+  },
+  "K:read-a-day-plan": {
+   "none": "the Common Core data goals of these grades count sorted things; none asks for reading a day plan or a table with words",
+   "by": "review"
+  },
+  "K:how-long-does-it-take": {
+   "rows": [
+    {
+     "id": "3.MD.A.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
+  "K:tell-full-hours": {
+   "rows": [
+    {
+     "id": "1.MD.B.3",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
    "by": "review"
   },
   "K:tally-marks": {
@@ -607,6 +750,21 @@
    ],
    "by": "code"
   },
+  "K:weigh-with-a-balance": {
+   "rows": [
+    {
+     "id": "K.MD.A.2",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "P-MATH 8",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "review"
+  },
   "K:compare-capacity": {
    "rows": [
     {
@@ -643,6 +801,21 @@
    "by": "review",
    "noneSchool": "Naming solid shapes is a goal of the Head Start ELOF (P-MATH 9); the Common Core asks it of Kindergarten (K.G.A.2), where the lesson Name the Solid Shapes of k-shapes teaches it."
   },
+  "K:build-by-steps": {
+   "rows": [
+    {
+     "id": "K.G.B.5",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "1.G.A.2",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "K:combine-groups": {
    "rows": [
     {
@@ -675,6 +848,31 @@
      "rel": "teaches",
      "grade": "P",
      "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
+  "K:fair-shares": {
+   "rows": [
+    {
+     "id": "3.OA.A.2",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
+  "K:recipe-for-two": {
+   "rows": [
+    {
+     "id": "K.OA.A.2",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "3.OA.A.1",
+     "rel": "prepares",
+     "grade": "3"
     }
    ],
    "by": "review"
@@ -728,6 +926,16 @@
     }
    ],
    "by": "code"
+  },
+  "K:fold-and-cut-shapes": {
+   "rows": [
+    {
+     "id": "4.G.A.3",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
   },
   "K:whole-and-half": {
    "rows": [
@@ -15822,9 +16030,54 @@
    "none": "the point names no standard of these documents (\"ART\")",
    "by": "code"
   },
+  "2:draw-a-story-picture": {
+   "rows": [
+    {
+     "id": "SL.2.5",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:art-materials-what-for": {
+   "none": "no visual arts standards are part of this registry, and no goal of reading, mathematics, science, social studies or health asks for knowing drawing and painting materials",
+   "by": "review"
+  },
   "2:drawing": {
    "none": "the point names no standard of these documents (\"ART\")",
    "by": "code"
+  },
+  "2:collage-from-old-pictures": {
+   "none": "no visual arts standards are part of this registry, and no goal of reading, mathematics, science, social studies or health asks for a collage",
+   "by": "review"
+  },
+  "3:photo-assignment": {
+   "none": "no visual arts standards are part of this registry, and no goal of reading, mathematics, science, social studies or health asks for taking photographs on purpose",
+   "by": "review"
+  },
+  "3:pictures-and-norms": {
+   "none": "no visual arts standards are part of this registry, and no goal of reading, social studies or health to grade 3 is about stereotypes in pictures",
+   "by": "review"
+  },
+  "3:may-i-use-the-picture": {
+   "none": "no visual arts standards are part of this registry, and no goal of reading, mathematics, science, social studies or health asks for rights to pictures or naming a source",
+   "by": "review"
+  },
+  "3:pictures-then-and-now": {
+   "rows": [
+    {
+     "id": "D2.His.12.K-2",
+     "rel": "extends",
+     "grade": "K-2"
+    },
+    {
+     "id": "D2.His.10.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
   },
   "K:same-different-visual": {
    "none": "the point names no standard of these documents (\"readiness: visual discrimination\")",

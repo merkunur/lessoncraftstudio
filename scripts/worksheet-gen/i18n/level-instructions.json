@@ -8904,7 +8904,7 @@
     "1": {
       "en": "Draw the stick’s shadow in each picture. Circle when the shadow was shortest.",
       "de": "Male in jedes Bild den Schatten des Stabs. Kreise ein, wann der Schatten am kürzesten war.",
-      "fr": "Où est le soleil ? Relie le moment à l’image. Vrai ou faux ? Coche."
+      "fr": "Où est le soleil ? Relie la phrase à l’image. Vrai ou faux ? Coche."
     },
     "2": {
       "fr": "Range les images : écris 1, 2, 3. Mesure ton ombre. Vrai ou faux ? Coche."
@@ -9076,7 +9076,7 @@
     "1": {
       "en": "Write 1, 2, 3 under the steps and trace them. Then draw yourself saying No!",
       "de": "Schreibe 1, 2, 3 unter die Schritte und spure sie nach. Male dann, wie du Nein! sagst.",
-      "fr": "L’enfant est-il d’accord ? Coche. Range : écris 1, 2, 3."
+      "fr": "D’accord tous les deux ? Coche. Range : écris 1, 2, 3."
     },
     "2": {
       "fr": "Range les trois gestes. Que peux-tu faire ? Coche."
@@ -9875,7 +9875,7 @@
   "G1-653": {
     "1": {
       "sv": "Lyssna på regeln. Dra streck till rätt plats. Varför finns regeln? Kryssa.",
-      "fr": "Écoute la règle. Relie-la à son lieu. Cet élève suit-il la règle ? Coche."
+      "fr": "Écoute la règle. Relie-la à son lieu. Suit-on la règle ? Coche."
     },
     "2": {
       "sv": "Dra streck från regeln till platsen. Varför finns regeln? Kryssa.",
@@ -9928,7 +9928,7 @@
       "fr": "Est-ce une question sur autrefois ? Coche. Dessine ce que tu as appris."
     },
     "2": {
-      "fr": "Choisis tes questions. Écris la réponse. Autrefois ou aujourd’hui ? Coche."
+      "fr": "Pose les questions. Écris les réponses. Autrefois ou aujourd’hui ? Coche."
     },
     "3": {
       "en": "Ask an older person you know. Write the answers and your own question. Then write what you learned.",
@@ -14107,13 +14107,13 @@
       "en": "Which animal does it come from? Check one animal in each row. Then check which animal gives us wool.",
       "de": "Von welchem Tier kommt es? Kreuze in jeder Reihe ein Tier an. Kreuze dann an, welches Tier uns Wolle gibt.",
       "sv": "Vad får vi från djuret? Dra streck. Kryssa rätt svar.",
-      "fr": "Que donne chaque animal ? Relie. De quel animal vient-il ? Coche."
+      "fr": "Que donne chaque animal ? Relie. Lis et coche."
     },
     "3": {
       "en": "What comes first? Write the numbers in the boxes. Then draw your own chain from the animal to your plate.",
       "de": "Was kommt zuerst? Schreibe die Zahlen in die Kästchen. Male dann deine eigene Kette vom Tier auf deinen Teller.",
       "sv": "Skriv 1 till 4. Kryssa rätt svar. Skriv vad du har hemma från ett djur.",
-      "fr": "Numérote les étapes. De quel animal vient-il ? Coche. Termine la phrase."
+      "fr": "Numérote les étapes. Lis et coche. Termine la phrase."
     }
   },
   "G1-752": {
@@ -14382,7 +14382,7 @@
       "en": "Where can you cross the street safely? Check. Then draw where you cross the street.",
       "de": "Wo kannst du sicher über die Straße gehen? Kreuze an. Male dann, wo du über die Straße gehst.",
       "sv": "Är det en bra plats att gå över på? Kryssa. Rita en plats där du går över.",
-      "fr": "Est-ce un endroit sûr pour traverser ? Coche. Colorie le petit bonhomme."
+      "fr": "Sûr ou dangereux pour traverser ? Coche. Colorie le petit bonhomme."
     },
     "2": {
       "en": "Is the place safe or dangerous? Check in each row.",
@@ -14460,7 +14460,7 @@
     "2": {
       "en": "Look at the plan. Count the tables and the cabinets. Then check where the door, the windows and the teacher's desk are.",
       "de": "Schau dir den Plan an. Zähle die Tische und die Schränke. Kreuze dann an, wo die Tür, die Fenster und das Pult sind.",
-      "fr": "Lis la légende. Écris la bonne lettre. Compte les tables. Coche."
+      "fr": "Observe le plan. Écris la bonne lettre. Compte les tables. Coche."
     },
     "3": {
       "en": "Look at the plan. Is each sentence true? Check. Then draw a table with two chairs as seen from above.",
@@ -14709,12 +14709,12 @@
     "1": {
       "en": "What does the thing need: electricity or water? Check. Then draw something you used today.",
       "de": "Braucht es Strom oder Wasser? Kreuze an. Male dann ein Gerät, das du heute benutzt hast.",
-      "fr": "Bonne idée ou gaspillage ? Coche. Que fais-tu ? Coche."
+      "fr": "Bonne idée ou à éviter ? Coche. Que fais-tu ? Coche."
     },
     "2": {
       "en": "What does the thing need: electricity or water? Check. Then check how you can save.",
       "de": "Braucht es Strom oder Wasser? Kreuze an. Kreuze dann an, wie du sparen kannst.",
-      "fr": "Bonne idée ou gaspillage ? Coche. Que fais-tu ? Coche."
+      "fr": "Bonne idée ou à éviter ? Coche. Lis les deux questions et coche."
     },
     "3": {
       "en": "Is each sentence true? Check. Check how you save electricity and water, and write down your saving promise.",
@@ -16862,7 +16862,7 @@
       "en": "Is it a right every child has, or something you would like to have? Check.",
       "sv": "Är det en rättighet som alla barn har, eller något du vill ha? Kryssa.",
       "de": "Ist es ein Recht, das jedes Kind hat, oder etwas, das du dir wünschst? Kreuze an.",
-      "fr": "Quel droit vois-tu ? Relie. Un droit ou une envie ? Coche."
+      "fr": "Relie chaque image à son droit. Un droit ou une envie ? Coche."
     },
     "3": {
       "en": "Is it a right every child has, or something you would like to have? Check. Then write which right matters most to you.",
@@ -22256,7 +22256,7 @@
     },
     "3": {
       "en": "Write the first letter. Then draw your own space picture and label it.",
-      "nl": "De eerste letter staat er al. Schrijf de letters die je nog meer hoort."
+      "nl": "Welke klanken hoor je? Schrijf de letters die je al kent in de vakjes."
     }
   },
   "K-884": {
@@ -23154,7 +23154,7 @@
       "en": "Circle the word in each row. Listen to the sentence and fill in a dot under each word.",
       "de": "Kreise in jeder Reihe das Wort ein. Hör den Satz und male unter jedes Wort einen Punkt aus.",
       "fr": "Trouve le mot demandé dans une longue phrase. Dicte ensuite ta phrase.",
-      "nl": "Zeg wat je ziet. Is het een lang of een kort woord? Zet een kring om het geschreven woord."
+      "nl": "Zeg wat je ziet. Is dat een lang of een kort woord? Zet een kring."
     }
   },
   "K-919": {
@@ -25094,12 +25094,12 @@
     "2": {
       "en": "Check which part of the food circle each food belongs to. Then check the sweet.",
       "de": "Kreuze an, in welches Feld vom Ernährungskreis es gehört. Kreuze dann die Süßigkeit an.",
-      "fr": "Dans quelle famille est l’aliment ? Coche. Choisis un goûter varié."
+      "fr": "Dans quelle famille est l’aliment ? Coche. Que manque-t-il ? Coche."
     },
     "3": {
       "en": "Pack your snack box: check where each food belongs. Then write why it is good.",
       "de": "Pack deine Brotdose: Kreuze an, in welches Feld es gehört oder ob es nicht in die Brotdose kommt. Schreibe dann, warum sie gut ist.",
-      "fr": "Complète trois goûters. Lis et coche. Écris ton goûter."
+      "fr": "Complète les goûters. Lis et coche. Écris ton goûter."
     }
   },
   "G1-955": {
@@ -25315,7 +25315,7 @@
       "en": "Read each thermometer in steps of ten. Match each temperature.",
       "de": "Lies die Thermometer in Zehnerschritten ab. Verbinde jede Temperatur mit dem, was passt.",
       "sv": "Hur många grader är det? Kryssa. Titta ute och rita vädret.",
-      "fr": "Quelle température ? Coche. Où fait-il le plus chaud ? Coche."
+      "fr": "Quelle température lis-tu ? Coche. Vrai ou faux ? Coche."
     },
     "2": {
       "en": "Read each thermometer in steps of two, also below zero. Check true or false.",
@@ -33583,6 +33583,387 @@
     "3": {
       "en": "Complete the addition table with gaps.",
       "fr": "Complète la table d’addition à trous."
+    }
+  },
+  "K-126": {
+    "1": {
+      "en": "Which number is closest to the yellow card? Circle it.",
+      "nl": "Welk getal ligt het dichtst bij het gele kaartje? Omcirkel het."
+    },
+    "2": {
+      "en": "Count the steps. Circle the number closest to the yellow card.",
+      "nl": "Tel de stappen. Omcirkel het getal dat het dichtst bij het gele kaartje ligt."
+    },
+    "3": {
+      "en": "Near or far? Look at the jump and circle the number.",
+      "nl": "Dichtbij of ver weg? Kijk naar de sprong en omcirkel het getal."
+    }
+  },
+  "K-127": {
+    "1": {
+      "en": "Count the row. Is the row right? Circle the thumb.",
+      "nl": "Tel de rij. Ligt de rij goed? Omcirkel de duim."
+    },
+    "2": {
+      "en": "Count the row. Circle the card that is wrong.",
+      "nl": "Tel de rij. Omcirkel het kaartje dat verkeerd ligt."
+    },
+    "3": {
+      "en": "Which number did Bear forget? Is Bear right? Circle.",
+      "nl": "Welk getal is Beer vergeten? Klopt het wat Beer zegt? Omcirkel."
+    }
+  },
+  "K-128": {
+    "1": {
+      "en": "Draw lines from top to bottom. Is Bear right?",
+      "nl": "Trek lijntjes van boven naar beneden. Klopt het wat Beer zegt?"
+    },
+    "2": {
+      "en": "Do not trust the long row: count! Is Bear right?",
+      "nl": "Kijk niet alleen naar de lange rij: tel! Klopt het wat Beer zegt?"
+    },
+    "3": {
+      "en": "Count for yourself. Who is right? Then make it the same.",
+      "nl": "Tel zelf. Wie heeft gelijk? Maak het daarna evenveel."
+    }
+  },
+  "K-129": {
+    "1": {
+      "en": "Where do you see zero? Circle. Trace the zeros.",
+      "nl": "Waar zie je er nul? Omcirkel. Trek de nullen na."
+    },
+    "2": {
+      "en": "How many are there? Circle the number.",
+      "nl": "Hoeveel zijn het er? Omcirkel het getal."
+    },
+    "3": {
+      "en": "How many are left? Circle. Then count down with the rocket.",
+      "nl": "Hoeveel zijn er nog? Omcirkel. Tel dan af met de raket."
+    }
+  },
+  "K-130": {
+    "1": {
+      "en": "Do they both have the same? Circle the thumb.",
+      "nl": "Hebben ze allebei evenveel? Omcirkel de duim."
+    },
+    "2": {
+      "en": "One plate has too many. Circle that plate.",
+      "nl": "Op één bord ligt te veel. Omcirkel dat bord."
+    },
+    "3": {
+      "en": "Where does every child get the same? Circle. Then draw it yourself.",
+      "nl": "Waar krijgt ieder kind evenveel? Omcirkel. Teken dan zelf."
+    }
+  },
+  "K-131": {
+    "1": {
+      "en": "Look at the animal. What fits small and what fits big? Circle.",
+      "nl": "Kijk naar het dier. Wat past bij klein en wat past bij groot? Omcirkel."
+    },
+    "2": {
+      "en": "Small, middle or big: circle what fits the animal.",
+      "nl": "Klein, middelgroot of groot: omcirkel wat bij het dier past."
+    },
+    "3": {
+      "en": "Whose is it? Which piece is the biggest or the smallest? Circle.",
+      "nl": "Van wie is het? Welk stuk is het grootst of het kleinst? Omcirkel."
+    }
+  },
+  "K-132": {
+    "1": {
+      "en": "You make two. How many do you need? Circle.",
+      "nl": "Je maakt er twee. Hoeveel heb je nodig? Omcirkel."
+    },
+    "2": {
+      "en": "Look at the recipe. How many do you need in all? Circle.",
+      "nl": "Kijk naar het recept. Hoeveel heb je in totaal nodig? Omcirkel."
+    },
+    "3": {
+      "en": "For two or for three: how many do you need? Circle.",
+      "nl": "Voor twee of voor drie: hoeveel heb je nodig? Omcirkel."
+    }
+  },
+  "K-133": {
+    "1": {
+      "en": "Count the tiles. Which rug is bigger or smaller? Circle.",
+      "nl": "Tel de tegels. Welk kleed is groter of kleiner? Omcirkel."
+    },
+    "2": {
+      "en": "Count the tiles. Write 1 by the smallest rug, then 2 and 3.",
+      "nl": "Tel de tegels. Schrijf 1 bij het kleinste kleed, dan 2 en 3."
+    },
+    "3": {
+      "en": "How many more tiles fit in? Are the two rugs the same size?",
+      "nl": "Hoeveel tegels passen er nog bij? Zijn de twee kleden even groot?"
+    }
+  },
+  "K-134": {
+    "1": {
+      "en": "Count the cups. Where is the most, or is it the same?",
+      "nl": "Tel de bekers. Waar zit het meeste in, of is het evenveel?"
+    },
+    "2": {
+      "en": "The water goes into another glass. Is it true what you hear?",
+      "nl": "Het water gaat naar een ander glas. Klopt het wat je hoort?"
+    },
+    "3": {
+      "en": "Count the cups. Then measure: first think, then do.",
+      "nl": "Tel de bekers. Meet daarna zelf: eerst denken, dan doen."
+    }
+  },
+  "K-135": {
+    "1": {
+      "en": "Look at the balance. What is heavier, what is lighter? Circle.",
+      "nl": "Kijk naar de balans. Wat is zwaarder, wat is lichter? Omcirkel."
+    },
+    "2": {
+      "en": "Think first. Which balance is right? Circle.",
+      "nl": "Denk eerst na. Welke balans klopt? Omcirkel."
+    },
+    "3": {
+      "en": "How many blocks is it? What is the heaviest or the lightest? Weigh things.",
+      "nl": "Hoeveel blokjes is het? Wat is het zwaarst of het lichtst? Weeg zelf."
+    }
+  },
+  "K-136": {
+    "1": {
+      "en": "What shows the time? What time is it? Circle.",
+      "nl": "Waarop zie je de tijd? Hoe laat is het? Omcirkel."
+    },
+    "2": {
+      "en": "Look at the hands. Circle the alarm clock with the same time.",
+      "nl": "Kijk naar de wijzers. Omcirkel de wekker met dezelfde tijd."
+    },
+    "3": {
+      "en": "Look at the alarm clock. Find the right clock and draw the short hand.",
+      "nl": "Kijk naar de wekker. Zoek de goede klok en teken de kleine wijzer."
+    }
+  },
+  "K-137": {
+    "1": {
+      "en": "Start at the red frame. How many more sleeps? Circle.",
+      "nl": "Begin bij de rode rand. Hoeveel nachtjes nog? Omcirkel."
+    },
+    "2": {
+      "en": "Find the picture on the calendar. Which date? How many sleeps?",
+      "nl": "Zoek het plaatje op de kalender. Welke datum? Hoeveel nachtjes?"
+    },
+    "3": {
+      "en": "Count on in the next row. How many sleeps, which day?",
+      "nl": "Tel door op de volgende rij. Hoeveel nachtjes, welke dag?"
+    }
+  },
+  "K-138": {
+    "1": {
+      "en": "What takes long, what takes a short time? Circle.",
+      "nl": "Wat duurt lang, wat duurt kort? Omcirkel.",
+      "fr": "Fini avant le sablier, ou après ? Fais-le et colorie le rond."
+    },
+    "2": {
+      "en": "Count the claps. For whom does it take longer or shorter?",
+      "nl": "Tel de klappen. Bij wie duurt het langer of korter?",
+      "fr": "Pense d’abord, fais-le ensuite avec le sablier. Colorie les ronds."
+    },
+    "3": {
+      "en": "Look at the sand. Then try the one-minute test yourself.",
+      "nl": "Kijk naar het zand. Doe daarna zelf de minuutproef.",
+      "fr": "Qu’est-ce qui dure le plus longtemps ? Entoure. Puis range du plus court au plus long."
+    }
+  },
+  "K-139": {
+    "1": {
+      "en": "How many 1 euro coins do you need? Color them.",
+      "nl": "Hoeveel munten van 1 euro heb je nodig? Kleur ze."
+    },
+    "2": {
+      "en": "Which coins pay the exact price? Circle.",
+      "nl": "Met welke munten betaal je precies? Omcirkel."
+    },
+    "3": {
+      "en": "Pay the exact price. Then see if there is enough money.",
+      "nl": "Betaal precies. Kijk daarna of er genoeg geld is."
+    }
+  },
+  "K-140": {
+    "1": {
+      "en": "One thing is in the wrong place. Circle it in the right cupboard.",
+      "nl": "Eén ding staat op de verkeerde plek. Omcirkel het in de rechterkast."
+    },
+    "2": {
+      "en": "Two things have changed places. Circle both in the right cupboard.",
+      "nl": "Twee dingen zijn omgewisseld. Omcirkel ze allebei in de rechterkast."
+    },
+    "3": {
+      "en": "Listen: above, below or next to? Circle the cupboard that is right.",
+      "nl": "Luister: boven, onder of naast? Omcirkel de kast die klopt."
+    }
+  },
+  "K-106": {
+    "1": {
+      "en": "Build it with blocks. Then find the block that is missing.",
+      "nl": "Bouw na met blokken. Zoek dan het blok dat ontbreekt."
+    },
+    "2": {
+      "en": "What comes first? Write 1, 2, 3, 4 and build it.",
+      "nl": "Wat komt eerst? Schrijf 1, 2, 3, 4 en bouw het na."
+    },
+    "3": {
+      "en": "How many blocks do you need? Count, build and think.",
+      "nl": "Hoeveel blokken heb je nodig? Tel, bouw en denk na."
+    }
+  },
+  "K-107": {
+    "1": {
+      "en": "Fold along the dotted line. Which shape do you get? Circle.",
+      "nl": "Vouw langs de stippellijn. Welke vorm krijg je? Omcirkel."
+    },
+    "2": {
+      "en": "Cut and unfold. Which shape do you see? Circle.",
+      "nl": "Knip en vouw open. Welke vorm zie je dan? Omcirkel."
+    },
+    "3": {
+      "en": "Which shape do you get when you unfold it? Circle. Make a pattern.",
+      "nl": "Welke vorm krijg je als je het openvouwt? Omcirkel. Maak een patroon."
+    }
+  },
+  "K-108": {
+    "1": {
+      "en": "Put the mirror on the red line. What do you see? Circle.",
+      "nl": "Zet het spiegeltje op de rode lijn. Wat zie je? Omcirkel."
+    },
+    "2": {
+      "en": "Is it a true mirror image? Look with the mirror. Circle the thumb.",
+      "nl": "Is het goed gespiegeld? Kijk met het spiegeltje. Omcirkel de duim."
+    },
+    "3": {
+      "en": "How many dots do you see in all? Then draw the other half.",
+      "nl": "Hoeveel stippen zie je met het spiegeltje? Teken daarna de andere helft."
+    }
+  },
+  "K-109": {
+    "1": {
+      "en": "Which piece fits the empty place exactly? Circle.",
+      "nl": "Welk stuk past precies op de lege plek? Omcirkel."
+    },
+    "2": {
+      "en": "Make the shadow. Which piece is left over? Circle.",
+      "nl": "Leg de schaduw. Welk stuk is over? Omcirkel."
+    },
+    "3": {
+      "en": "Which pieces make the shadow? Circle.",
+      "nl": "Met welke stukken kun je de schaduw leggen? Omcirkel."
+    }
+  },
+  "K-110": {
+    "1": {
+      "en": "Find the picture in the plan. What comes next? Circle.",
+      "nl": "Zoek het plaatje in de planning. Wat komt daarna? Omcirkel."
+    },
+    "2": {
+      "en": "Follow the arrow: what comes before or after? Circle.",
+      "nl": "Volg de pijl: wat komt ervoor of erna? Omcirkel."
+    },
+    "3": {
+      "en": "Find the day and go down. What is there? Circle.",
+      "nl": "Zoek de dag en ga omlaag. Wat staat daar? Omcirkel."
+    }
+  },
+  "G2-037": {
+    "1": {
+      "en": "Read or listen. Tick three things that must be in the picture. Draw it.",
+      "sv": "Läs eller lyssna. Kryssa tre saker som måste synas. Rita bilden."
+    },
+    "2": {
+      "en": "What is near and what is far away? Write the letter. Read the passage and draw.",
+      "sv": "Vad är nära och vad är långt bort? Skriv bokstaven. Läs stycket och rita."
+    },
+    "3": {
+      "en": "Read. Plan the picture in short notes. Draw it and write a sentence.",
+      "sv": "Läs. Planera bilden med stödord. Rita den och skriv en mening."
+    }
+  },
+  "G2-038": {
+    "1": {
+      "en": "What do you do with the thing? Draw lines. Are the sentences true? Tick.",
+      "sv": "Vad gör man med saken? Dra streck. Stämmer meningarna? Kryssa."
+    },
+    "2": {
+      "en": "Draw, paint, model or photograph? Tick. Answer the question.",
+      "sv": "Teckna, måla, forma eller fotografera? Kryssa. Svara på frågan."
+    },
+    "3": {
+      "en": "Make the same picture with three materials. Write how it turned out.",
+      "sv": "Gör samma bild med tre material. Skriv hur det blev."
+    }
+  },
+  "G2-039": {
+    "1": {
+      "en": "Which paper is each part made of? Write the letter. Cut out the pieces and make a picture.",
+      "sv": "Vilket papper är varje del gjord av? Skriv bokstaven. Klipp ut bitarna och gör en bild."
+    },
+    "2": {
+      "en": "Write 1 to 5. Answer the question. Plan a collage of your own.",
+      "sv": "Skriv 1 till 5. Svara på frågan. Planera ett eget kollage."
+    },
+    "3": {
+      "en": "What does the picture tell in a new place? Write. Draw your own collage.",
+      "sv": "Vad berättar bilden på en ny plats? Skriv. Rita ditt eget kollage."
+    }
+  },
+  "G3-009": {
+    "1": {
+      "en": "Near, far away or from above? Tick. Go on a photo hunt.",
+      "sv": "På nära håll, på långt håll eller uppifrån? Kryssa. Gå på fotojakt."
+    },
+    "2": {
+      "en": "Write 1 to 6. Draw lines. Write about two of your photographs.",
+      "sv": "Skriv 1 till 6. Dra streck. Skriv om två av dina foton."
+    },
+    "3": {
+      "en": "Answer the question. Plan three photographs. Write which one turned out best.",
+      "sv": "Svara på frågan. Planera tre foton. Skriv vilket som blev bäst."
+    }
+  },
+  "G3-010": {
+    "1": {
+      "en": "Look closely. The old picture, the new one or both? Tick. Write a question.",
+      "sv": "Titta noga. Den gamla bilden, den nya eller båda? Kryssa. Skriv en fråga."
+    },
+    "2": {
+      "en": "Do we see it or do we think it? Tick. Write what you see, think and wonder.",
+      "sv": "Ser vi det eller tror vi det? Kryssa. Skriv vad du ser, tror och undrar."
+    },
+    "3": {
+      "en": "Work of art or documentary picture? Tick. Write how the night feels.",
+      "sv": "Konstbild eller dokumentär bild? Kryssa. Skriv hur natten känns."
+    }
+  },
+  "G3-011": {
+    "1": {
+      "en": "Whom does the advertisement speak to? Tick. Read and answer the question.",
+      "sv": "Vilka vänder sig reklamen till? Kryssa. Läs och svara på frågan."
+    },
+    "2": {
+      "en": "Read about the class in Växjö. Answer and count. Write what you see.",
+      "sv": "Läs om klassen i Växjö. Svara och räkna. Skriv vad du ser."
+    },
+    "3": {
+      "en": "Who is shown and who is missing? Write. Remake the advertisement for all children.",
+      "sv": "Vilka syns och vilka saknas? Skriv. Gör om reklamen för alla barn."
+    }
+  },
+  "G3-012": {
+    "1": {
+      "en": "Is it fine right away, or must you ask first? Tick.",
+      "sv": "Går det bra direkt, eller måste du fråga först? Kryssa."
+    },
+    "2": {
+      "en": "Read. Write the right word. Whom must you ask? Draw lines.",
+      "sv": "Läs. Skriv rätt ord. Vem ska du fråga? Dra streck."
+    },
+    "3": {
+      "en": "Write the source of the pictures. Work it out. Write and ask for leave.",
+      "sv": "Skriv källan till bilderna. Räkna. Skriv och fråga om lov."
     }
   }
 }

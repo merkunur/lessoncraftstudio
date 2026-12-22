@@ -42,6 +42,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:what-is-in-the-wrong-place": {
+   "rows": [
+    {
+     "id": "SS.K.3.A",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "PK4.V.C.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:compare-size-extremes": {
    "rows": [
     {
@@ -82,6 +97,16 @@
    ],
    "by": "authored"
   },
+  "K:grows-along": {
+   "rows": [
+    {
+     "id": "2.3.B",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:measurable-attributes": {
    "rows": [
     {
@@ -94,6 +119,16 @@
   },
   "K:measure-fair": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:compare-area": {
+   "rows": [
+    {
+     "id": "2.9.F",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "K:compare-with-a-strip": {
@@ -121,6 +156,21 @@
   },
   "K:which-holds-more": {
    "rows": [
+    {
+     "id": "PK4.V.D.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:pour-and-compare": {
+   "rows": [
+    {
+     "id": "K.7.B",
+     "rel": "teaches",
+     "grade": "K"
+    },
     {
      "id": "PK4.V.D.2",
      "rel": "teaches",
@@ -331,6 +381,26 @@
    ],
    "by": "authored"
   },
+  "K:check-more-fewer-same": {
+   "rows": [
+    {
+     "id": "K.2.G",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "K.1.G",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "PK4.V.A.8",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:count-out-n": {
    "rows": [
     {
@@ -342,6 +412,21 @@
      "id": "K.2.E",
      "rel": "teaches",
      "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:zero": {
+   "rows": [
+    {
+     "id": "K.2.B",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "PK4.V.A.5",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -466,6 +551,16 @@
      "id": "K.4",
      "rel": "teaches",
      "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:pay-with-whole-euros": {
+   "rows": [
+    {
+     "id": "1.4.C",
+     "rel": "prepares",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -615,6 +710,31 @@
    ],
    "by": "authored"
   },
+  "K:near-and-far-numbers": {
+   "rows": [
+    {
+     "id": "2.9.C",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:find-the-counting-mistake": {
+   "rows": [
+    {
+     "id": "K.2.A",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "K.2.C",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:ordinal-position": {
    "rows": [
     {
@@ -639,6 +759,16 @@
    "none": "days of the week are not in the Texas mathematics wording",
    "by": "authored"
   },
+  "K:simple-calendar": {
+   "rows": [
+    {
+     "id": "SS.K.14.B",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:my-day": {
    "rows": [
     {
@@ -650,6 +780,41 @@
      "id": "PK4.VII.A.3",
      "rel": "teaches",
      "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:read-a-day-plan": {
+   "rows": [
+    {
+     "id": "SS.K.14.B",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "PK4.V.D.4",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:how-long-does-it-take": {
+   "rows": [
+    {
+     "id": "PK4.V.D.4",
+     "rel": "extends",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:tell-full-hours": {
+   "rows": [
+    {
+     "id": "1.7.E",
+     "rel": "prepares",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -728,6 +893,21 @@
    ],
    "by": "authored"
   },
+  "K:weigh-with-a-balance": {
+   "rows": [
+    {
+     "id": "K.7.B",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "PK4.V.D.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:compare-capacity": {
    "rows": [
     {
@@ -782,6 +962,16 @@
    ],
    "by": "authored"
   },
+  "K:build-by-steps": {
+   "rows": [
+    {
+     "id": "2.8.D",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:combine-groups": {
    "rows": [
     {
@@ -813,6 +1003,31 @@
      "id": "PK4.V.B.2",
      "rel": "teaches",
      "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:fair-shares": {
+   "rows": [
+    {
+     "id": "2.6.B",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:recipe-for-two": {
+   "rows": [
+    {
+     "id": "K.3.B",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "2.6.A",
+     "rel": "prepares",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -888,6 +1103,21 @@
      "id": "1.6.F",
      "rel": "teaches",
      "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:fold-and-cut-shapes": {
+   "rows": [
+    {
+     "id": "K.6.F",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "4.6.B",
+     "rel": "prepares",
+     "grade": "4"
     }
    ],
    "by": "authored"
@@ -22003,12 +22233,63 @@
    "none": "Texas places this in its art TEKS, which this registry does not hold",
    "by": "authored"
   },
+  "2:draw-a-story-picture": {
+   "rows": [
+    {
+     "id": "ELAR.2.7.E",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:art-materials-what-for": {
+   "none": "the Texas art standards are not part of this registry, and no goal of its other subjects asks for knowing drawing and painting materials",
+   "by": "authored"
+  },
   "2:drawing": {
    "rows": [
     {
      "id": "ELAR.2.11.A",
      "rel": "prepares",
      "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:collage-from-old-pictures": {
+   "none": "the Texas art standards are not part of this registry, and no goal of its other subjects asks for a collage",
+   "by": "authored"
+  },
+  "3:photo-assignment": {
+   "none": "the Texas art standards are not part of this registry, and no goal of its other subjects asks for taking photographs on purpose",
+   "by": "authored"
+  },
+  "3:pictures-and-norms": {
+   "none": "the Texas art standards are not part of this registry, and no goal of grade 3 is about norms and stereotypes in pictures",
+   "by": "authored"
+  },
+  "3:may-i-use-the-picture": {
+   "rows": [
+    {
+     "id": "ELAR.2.13.F",
+     "rel": "extends",
+     "grade": "2"
+    },
+    {
+     "id": "ELAR.3.13.G",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:pictures-then-and-now": {
+   "rows": [
+    {
+     "id": "SS.3.14.C",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"

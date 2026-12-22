@@ -95,7 +95,7 @@ for (const f of fs.existsSync(path.dirname(rulesFile)) ? fs.readdirSync(path.dir
     if (had === undefined) baseRules[k] = v;
     else if (Array.isArray(had) && Array.isArray(v)) baseRules[k] = [...new Set([...had, ...v])];
     else if (had && v && typeof had === 'object' && typeof v === 'object') baseRules[k] = { ...had, ...v };
-    else if (['listenMark', 'balancePages'].includes(k)) baseRules[k] = '(?:' + had + ')|(?:' + v + ')';
+    else if (['listenMark', 'balancePages', 'otherOrder'].includes(k)) baseRules[k] = '(?:' + had + ')|(?:' + v + ')';
     else if (had !== v) throw new Error('lists/' + f + ': ' + k + ' has another value in lists/' + loc + '.json');
   }
 }
@@ -1122,10 +1122,13 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
     // the parts allows, so that the last page is not one small part on an empty sheet
     if (baseRules.balancePages && pages.length > 1 && new RegExp(baseRules.balancePages).test(u.id)) {
       const n = heights.length, sum = (i, j) => heights.slice(i, j).reduce((a, x) => a + x, 0) + GAP * (j - i - 1);
-      const cut = (i, k) => { if (k === 1) return sum(i, n) <= cap ? { max: sum(i, n), at: [] } : null; let best = null; for (let j = i + 1; j <= n - k + 1; j++) { if (sum(i, j) > cap) break; const r = cut(j, k - 1); if (r) { const m = Math.max(sum(i, j), r.max); if (!best || m < best.max) best = { max: m, at: [j].concat(r.at) }; } } return best; };
+      const cut = (i, k) => { if (k === 1) return sum(i, n) <= cap ? { max: sum(i, n), sq: sum(i, n) ** 2, at: [] } : null; let best = null; for (let j = i + 1; j <= n - k + 1; j++) { if (sum(i, j) > cap) break; const r = cut(j, k - 1); if (r) { const m = Math.max(sum(i, j), r.max), sq = sum(i, j) ** 2 + r.sq; /* (fr-units-3) a full writing sheet sets the same max for every cut: then the other sheets decide */ if (!best || m < best.max || (m === best.max && sq < best.sq)) best = { max: m, sq, at: [j].concat(r.at) }; } } return best; };
       const b = cut(0, pages.length); if (b) { const at = [0].concat(b.at, n); pages.splice(0, pages.length, ...at.slice(0, -1).map((x, k) => Array.from({ length: at[k + 1] - x }, (_, m) => x + m))); }
     }
 
+    // (fr-units-3, 2026-12-22) list otherOrder (a pattern of check ids): form B never has the answers of form A in the order of form A
+    // (a neighbour with the other form, or a child who takes the check again, would know what comes next)
+    if (baseRules.otherOrder && new RegExp(baseRules.otherOrder).test(u.id)) sections.A.forEach((s, i) => { const [x, y] = [s, sections.B[i]].map((z) => z.cards.map((c) => String(c.ans))); if (x.length > 1 && x.join('|') === y.join('|')) throw new Error(u.id + ' part ' + (i + 1) + ' (' + s.type + '): form B has the answers of form A in the same order: ' + x.join(' ; ')); });
     // (2026-11-19) what only the teacher reads never stands on the child's form: a card that carries a text to read aloud
     // and also prints a sentence of it (four words or more) stops the build
     for (const f of ['A', 'B']) for (const s of sections[f]) for (const c of s.cards) {

@@ -109,6 +109,7 @@ const sessionsAWeek = (grade, ctx) => {
 // letter-sounds, 15 of them before the autumn holidays (week 7). School weeks are counted, never dates: the holidays of
 // the three zones differ. 275 sessions in 36 weeks, at most eleven a week. A plan with a calendar shows overlapping weeks.
 const CALENDAR = {
+  'fr3-lit-lire-vite-et-avec-expression': [1, 6], 'fr3-lit-phrase-sujet-verbe-complements': [1, 4], 'fr3-lit-comprendre-un-recit': [5, 9], 'fr3-lit-present-verbes-irreguliers': [7, 11], 'fr3-lit-copier-et-presenter': [10, 14], 'fr3-lit-classes-de-mots-et-accords': [12, 14], 'fr3-lit-imparfait-et-futur': [15, 18], 'fr3-lit-construire-des-mots': [15, 20], 'fr3-lit-ecrire-un-recit': [19, 22], 'fr3-lit-accord-sujet-verbe-homophones': [21, 25], 'fr3-lit-lire-et-exposer': [23, 27], 'fr3-lit-jouer-avec-les-mots': [26, 30], 'fr3-lit-passe-compose': [28, 30], 'fr3-lit-poesie-theatre-legendes': [31, 36], 'fr3-lit-ecrire-pour-etre-lu-debattre': [31, 36],
   'fr1-lit-bienvenue-au-cp': [1, 2], 'fr1-lit-premiers-sons': [3, 7], 'fr1-lit-sons-n-p-t-d-b-on-an': [8, 12], 'fr1-lit-cursive-et-copie': [10, 13],
   'fr1-lit-sons-c-g-e-oi-eu-z': [13, 17], 'fr1-lit-sons-in-au-en-ai-c-g-doux': [18, 22], 'fr1-lit-nom-determinant-accords': [18, 22], 'fr1-lit-sons-er-gn-ill-ail-ien': [23, 27],
   'fr1-lit-comprendre-des-histoires': [23, 27], 'fr1-lit-vocabulaire': [28, 31], 'fr1-lit-lire-des-phrases': [28, 32], 'fr1-lit-verbe-et-phrase': [32, 34],

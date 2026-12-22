@@ -1,0 +1,2468 @@
+{
+ "$comment": "The blueprint of the checks of the year (no). DRAFTED by scripts/assessments/year/draft.js from the plans (units.no.json) and the live unit checks (checks.no.json); read by scripts/assessments/build-checks.js --year. Do not edit `checks` by hand: a hand ruling goes in `rulings` (per check id: drop / add, each with a reason) and is applied on every draft.",
+ "locale": "no",
+ "rules": {
+  "end": "one part per unit: the part with the most tasks in its unit check (tie: the earlier part)",
+  "middle": "one part per unit whose last class day (lessons days||2, +3 per unit) is within the first half of the plan; topped up to 6 with second-best parts",
+  "beginning": "Grades 1-3: the previous grade's end list, at most 8 parts; Kindergarten: an entry check of K:position-words, K:count-how-many, K:subitize, K:compare-size-extremes, K:compare-groups, K:shape-naming at level 1"
+ },
+ "checks": [
+  {
+   "id": "year-k-math-end",
+   "grade": "K",
+   "subject": "math",
+   "time": "end",
+   "slug": "kartlegging-matematikk-skolestart",
+   "plan": "plan-k-math",
+   "parts": [
+    {
+     "unit": "nok-storrelse-og-plassering",
+     "lesson": "K:position-words",
+     "n": 1,
+     "title": "Hvor er den? På, under, ved siden av",
+     "type": "K-064",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:position-words#storrelse-og-plassering",
+       "n": 2,
+       "title": "Venstre og høyre, inni og utenfor",
+       "type": "K-065"
+      },
+      {
+       "lesson": "K:compare-size-extremes",
+       "n": 3,
+       "title": "Stor og liten, høy og lav",
+       "type": "K-032"
+      },
+      {
+       "lesson": "K:order-by-size",
+       "n": 5,
+       "title": "Fra minst til størst",
+       "type": "K-033"
+      }
+     ]
+    },
+    {
+     "unit": "nok-tallene-til-10",
+     "lesson": "K:count-how-many",
+     "n": 2,
+     "title": "Tell og sett ring",
+     "type": "K-002",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:subitize",
+       "n": 3,
+       "title": "Hvor mange? Et raskt blikk",
+       "type": "K-018"
+      },
+      {
+       "lesson": "K:count-how-many#tallene-til-10",
+       "n": 4,
+       "title": "Tell og skriv antallet",
+       "type": "K-006"
+      },
+      {
+       "lesson": "K:count-out-n",
+       "n": 5,
+       "title": "Lag en mengde med så mange",
+       "type": "K-011"
+      }
+     ]
+    },
+    {
+     "unit": "nok-flere-faerre-like-mange",
+     "lesson": "K:compare-groups#flere-faerre-like-mange",
+     "n": 2,
+     "title": "Flere eller færre?",
+     "type": "K-008",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:one-more-one-less",
+       "n": 4,
+       "title": "Én til, én færre",
+       "type": "K-443"
+      },
+      {
+       "lesson": "K:compare-groups#flere-faerre-like-mange-3",
+       "n": 5,
+       "title": "Hvilket tall er størst?",
+       "type": "K-606"
+      },
+      {
+       "lesson": "K:compare-groups#flere-faerre-like-mange-2",
+       "n": 3,
+       "title": "Finn grupper med like mange",
+       "type": "K-010"
+      }
+     ]
+    },
+    {
+     "unit": "nok-geometriske-figurer",
+     "lesson": "K:shape-naming",
+     "n": 1,
+     "title": "Hva heter figuren?",
+     "type": "K-368",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:scene-search#geometriske-figurer",
+       "n": 3,
+       "title": "Figurer i nærmiljøet",
+       "type": "K-371"
+      },
+      {
+       "lesson": "K:count-sides",
+       "n": 4,
+       "title": "Tell sidene og sorter",
+       "type": "K-075"
+      },
+      {
+       "lesson": "2:solids-in-real-life",
+       "n": 8,
+       "title": "Romfigurer rundt oss",
+       "type": "K-644"
+      }
+     ]
+    },
+    {
+     "unit": "nok-monstre-og-ukedager",
+     "lesson": "K:patterns",
+     "n": 1,
+     "title": "Hva kommer etter? AB- og ABC-mønstre",
+     "type": "K-046",
+     "rank": null,
+     "placed": "The unit is about patterns; the drafter chose odd and even numbers because that part has the most tasks.",
+     "alts": [
+      {
+       "lesson": "K:patterns#monstre-og-ukedager",
+       "n": 2,
+       "title": "AABB-mønstre og mønstre som mangler",
+       "type": "K-048"
+      },
+      {
+       "lesson": "K:patterns#monstre-og-ukedager-2",
+       "n": 3,
+       "title": "Mønstre med størrelse og retning",
+       "type": "K-052"
+      }
+     ]
+    },
+    {
+     "unit": "nok-tallene-til-20",
+     "lesson": "K:count-how-many#tallene-til-20",
+     "n": 2,
+     "title": "Tell og skriv: 11 til 20",
+     "type": "K-640",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:before-after-back",
+       "n": 7,
+       "title": "Før og etter, telle baklengs",
+       "type": "K-021"
+      },
+      {
+       "lesson": "K:count-forward-missing",
+       "n": 3,
+       "title": "Tall som mangler",
+       "type": "K-020"
+      },
+      {
+       "lesson": "K:ordinal-position",
+       "n": 10,
+       "title": "Første, andre, tredje",
+       "type": "K-030"
+      }
+     ]
+    },
+    {
+     "unit": "nok-ti-og-noen-til",
+     "lesson": "K:teen-numbers#ti-og-noen-til-2",
+     "n": 3,
+     "title": "Tegn tallet i to tierruter",
+     "type": "K-637",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:teen-numbers",
+       "n": 1,
+       "title": "Ti og noen til",
+       "type": "K-627"
+      },
+      {
+       "lesson": "K:teen-numbers#ti-og-noen-til",
+       "n": 2,
+       "title": "Tall til 20 i to tierruter",
+       "type": "K-448"
+      }
+     ]
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "nok-legge-til-og-trekke-fra",
+     "lesson": "K:take-away",
+     "reason": "A number sentence with signs on paper is work of 1. trinn; the last year of the barnehage meets adding and taking away with things and stories (the unit check and the observation of the unit see it)."
+    },
+    {
+     "unit": "nok-tallvenner",
+     "lesson": "K:number-bonds-k#tallvenner-6",
+     "reason": "The number house on paper is work of 1. trinn; seven short parts are enough for a small group."
+    }
+   ]
+  },
+  {
+   "id": "year-k-math-middle",
+   "grade": "K",
+   "subject": "math",
+   "time": "middle",
+   "slug": "kartlegging-matematikk-skolestart",
+   "plan": "plan-k-math",
+   "parts": [
+    {
+     "unit": "nok-storrelse-og-plassering",
+     "lesson": "K:position-words",
+     "n": 1,
+     "title": "Hvor er den? På, under, ved siden av",
+     "type": "K-064",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:compare-size-extremes",
+       "n": 3,
+       "title": "Stor og liten, høy og lav",
+       "type": "K-032"
+      },
+      {
+       "lesson": "K:order-by-size",
+       "n": 5,
+       "title": "Fra minst til størst",
+       "type": "K-033"
+      }
+     ]
+    },
+    {
+     "unit": "nok-storrelse-og-plassering",
+     "lesson": "K:position-words#storrelse-og-plassering",
+     "n": 2,
+     "title": "Venstre og høyre, inni og utenfor",
+     "type": "K-065",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "K:compare-size-extremes",
+       "n": 3,
+       "title": "Stor og liten, høy og lav",
+       "type": "K-032"
+      },
+      {
+       "lesson": "K:order-by-size",
+       "n": 5,
+       "title": "Fra minst til størst",
+       "type": "K-033"
+      }
+     ]
+    },
+    {
+     "unit": "nok-tallene-til-10",
+     "lesson": "K:count-how-many",
+     "n": 2,
+     "title": "Tell og sett ring",
+     "type": "K-002",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:count-how-many#tallene-til-10",
+       "n": 4,
+       "title": "Tell og skriv antallet",
+       "type": "K-006"
+      },
+      {
+       "lesson": "K:count-out-n",
+       "n": 5,
+       "title": "Lag en mengde med så mange",
+       "type": "K-011"
+      }
+     ]
+    },
+    {
+     "unit": "nok-tallene-til-10",
+     "lesson": "K:subitize",
+     "n": 3,
+     "title": "Hvor mange? Et raskt blikk",
+     "type": "K-018",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "K:count-how-many#tallene-til-10",
+       "n": 4,
+       "title": "Tell og skriv antallet",
+       "type": "K-006"
+      },
+      {
+       "lesson": "K:count-out-n",
+       "n": 5,
+       "title": "Lag en mengde med så mange",
+       "type": "K-011"
+      }
+     ]
+    },
+    {
+     "unit": "nok-flere-faerre-like-mange",
+     "lesson": "K:compare-groups#flere-faerre-like-mange",
+     "n": 2,
+     "title": "Flere eller færre?",
+     "type": "K-008",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:compare-groups#flere-faerre-like-mange-3",
+       "n": 5,
+       "title": "Hvilket tall er størst?",
+       "type": "K-606"
+      },
+      {
+       "lesson": "K:compare-groups#flere-faerre-like-mange-2",
+       "n": 3,
+       "title": "Finn grupper med like mange",
+       "type": "K-010"
+      }
+     ]
+    },
+    {
+     "unit": "nok-flere-faerre-like-mange",
+     "lesson": "K:one-more-one-less",
+     "n": 4,
+     "title": "Én til, én færre",
+     "type": "K-443",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "K:compare-groups#flere-faerre-like-mange-3",
+       "n": 5,
+       "title": "Hvilket tall er størst?",
+       "type": "K-606"
+      },
+      {
+       "lesson": "K:compare-groups#flere-faerre-like-mange-2",
+       "n": 3,
+       "title": "Finn grupper med like mange",
+       "type": "K-010"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 83.5,
+    "of": 167,
+    "units": [
+     {
+      "unit": "nok-storrelse-og-plassering",
+      "lastDay": 19
+     },
+     {
+      "unit": "nok-tallene-til-10",
+      "lastDay": 44
+     },
+     {
+      "unit": "nok-flere-faerre-like-mange",
+      "lastDay": 63
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-k-math-beginning",
+   "grade": "K",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "kartlegging-matematikk-skolestart",
+   "plan": "plan-k-math",
+   "parts": [
+    {
+     "unit": "nok-storrelse-og-plassering",
+     "lesson": "K:position-words",
+     "n": 1,
+     "title": "Hvor er den? På, under, ved siden av",
+     "type": "K-064",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "nok-storrelse-og-plassering",
+     "lesson": "K:compare-size-extremes",
+     "n": 3,
+     "title": "Stor og liten, høy og lav",
+     "type": "K-032",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "nok-tallene-til-10",
+     "lesson": "K:count-how-many",
+     "n": 2,
+     "title": "Tell og sett ring",
+     "type": "K-002",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "nok-tallene-til-10",
+     "lesson": "K:subitize",
+     "n": 3,
+     "title": "Hvor mange? Et raskt blikk",
+     "type": "K-018",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 12
+  },
+  {
+   "id": "year-1-math-end",
+   "grade": "1",
+   "subject": "math",
+   "time": "end",
+   "slug": "kartlegging-matematikk-1-trinn",
+   "plan": "plan-1-math",
+   "parts": [
+    {
+     "unit": "no1-addisjon-og-subtraksjon-til-10",
+     "lesson": "1:missing-number-equations",
+     "n": 8,
+     "title": "Finn tallet som mangler",
+     "type": "G1-218",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:add-within-10-models",
+       "n": 1,
+       "title": "Legg sammen to grupper",
+       "type": "G1-110"
+      },
+      {
+       "lesson": "1:subtract-cross-out",
+       "n": 3,
+       "title": "Strek over og trekk fra",
+       "type": "G1-104"
+      },
+      {
+       "lesson": "1:make-10#addisjon-og-subtraksjon-til-10",
+       "n": 5,
+       "title": "Tiervenner: lag 10",
+       "type": "G1-106"
+      }
+     ]
+    },
+    {
+     "unit": "no1-tallene-til-20",
+     "lesson": "1:number-line-placement",
+     "n": 3,
+     "title": "Tallinja til 20",
+     "type": "G1-275",
+     "rank": null,
+     "placed": "At the end of 1. trinn the children place numbers to 20 on the number line; two small groups with a sign between them is a task of the autumn.",
+     "alts": [
+      {
+       "lesson": "1:tens-and-ones",
+       "n": 1,
+       "title": "Tallene 11 til 19: én tier og enere",
+       "type": "G1-564"
+      },
+      {
+       "lesson": "1:compare-order-two-digit",
+       "n": 8,
+       "title": "Større, mindre eller lik?",
+       "type": "G1-114"
+      }
+     ]
+    },
+    {
+     "unit": "no1-dobling-og-tallpyramider",
+     "lesson": "1:doubles-halves",
+     "n": 1,
+     "title": "Det dobbelte og halvparten",
+     "type": "G1-287",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:number-walls",
+       "n": 9,
+       "title": "Tallpyramider",
+       "type": "G1-266"
+      },
+      {
+       "lesson": "1:add-three-addends",
+       "n": 8,
+       "title": "Legg sammen tre tall",
+       "type": "G1-112"
+      }
+     ]
+    },
+    {
+     "unit": "no1-klokka-og-kalenderen",
+     "lesson": "1:time-set-hands",
+     "n": 2,
+     "title": "Tegn viserne",
+     "type": "G1-233",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:time-read",
+       "n": 1,
+       "title": "Hel time og halv time",
+       "type": "G1-148"
+      },
+      {
+       "lesson": "1:days-months-seasons",
+       "n": 5,
+       "title": "I går, i dag, i morgen og månedene",
+       "type": "G1-319"
+      },
+      {
+       "lesson": "1:ordinal-numbers",
+       "n": 7,
+       "title": "Ordenstall til tiende",
+       "type": "G1-315"
+      }
+     ]
+    },
+    {
+     "unit": "no1-regnefortellinger-til-20",
+     "lesson": "1:word-problems#regnefortellinger-til-20-3",
+     "n": 3,
+     "title": "Hvilken del mangler?",
+     "type": "G1-567",
+     "rank": null,
+     "placed": "At the end of 1. trinn the story reaches 20 (the drafter took the lesson with sums to 10).",
+     "alts": [
+      {
+       "lesson": "1:word-problems#regnefortellinger-til-20-5",
+       "n": 5,
+       "title": "Hvor mange flere? Hvor mange færre?",
+       "type": "G1-511"
+      }
+     ]
+    },
+    {
+     "unit": "no1-telle-til-100",
+     "lesson": "K:count-forward-missing#telle-til-100",
+     "n": 3,
+     "title": "Tell videre til 100",
+     "type": "K-632",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:skip-counting",
+       "n": 4,
+       "title": "Tell med tiere",
+       "type": "G1-123"
+      },
+      {
+       "lesson": "1:skip-counting#telle-til-100",
+       "n": 5,
+       "title": "Tell med toere og femmere",
+       "type": "G1-125"
+      },
+      {
+       "lesson": "1:hundreds-chart#telle-til-100",
+       "n": 2,
+       "title": "Hundrerruta: tell til 100",
+       "type": "G1-129"
+      }
+     ]
+    },
+    {
+     "unit": "no1-maling-og-penger",
+     "lesson": "1:coins",
+     "n": 4,
+     "title": "Telle kroner",
+     "type": "G1-228",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:measure-length-units",
+       "n": 1,
+       "title": "Mål med klosser",
+       "type": "G1-139"
+      },
+      {
+       "lesson": "1:coins#maling-og-penger",
+       "n": 5,
+       "title": "Hvilken lommebok har mest penger?",
+       "type": "G1-232"
+      }
+     ]
+    },
+    {
+     "unit": "no1-figurer-sortering-diagram",
+     "lesson": "1:shape-attributes#figurer-sortering-diagram",
+     "n": 2,
+     "title": "Gåter om geometriske figurer",
+     "type": "G1-383",
+     "rank": null,
+     "placed": "The end check asks the names of the shapes, a competence aim after 2. trinn, instead of sorting pictures.",
+     "alts": [
+      {
+       "lesson": "1:sort-three-groups",
+       "n": 6,
+       "title": "Sorter i tre grupper",
+       "type": "G1-160"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-1-math-middle",
+   "grade": "1",
+   "subject": "math",
+   "time": "middle",
+   "slug": "kartlegging-matematikk-1-trinn",
+   "plan": "plan-1-math",
+   "parts": [
+    {
+     "unit": "no1-addisjon-og-subtraksjon-til-10",
+     "lesson": "1:add-within-10-models",
+     "n": 1,
+     "title": "Legg sammen to grupper",
+     "type": "G1-110",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:subtract-cross-out",
+       "n": 3,
+       "title": "Strek over og trekk fra",
+       "type": "G1-104"
+      },
+      {
+       "lesson": "1:make-10#addisjon-og-subtraksjon-til-10",
+       "n": 5,
+       "title": "Tiervenner: lag 10",
+       "type": "G1-106"
+      }
+     ]
+    },
+    {
+     "unit": "no1-addisjon-og-subtraksjon-til-10",
+     "lesson": "1:missing-number-equations",
+     "n": 8,
+     "title": "Finn tallet som mangler",
+     "type": "G1-218",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:subtract-cross-out",
+       "n": 3,
+       "title": "Strek over og trekk fra",
+       "type": "G1-104"
+      },
+      {
+       "lesson": "1:make-10#addisjon-og-subtraksjon-til-10",
+       "n": 5,
+       "title": "Tiervenner: lag 10",
+       "type": "G1-106"
+      }
+     ]
+    },
+    {
+     "unit": "no1-tallene-til-20",
+     "lesson": "1:tens-and-ones",
+     "n": 1,
+     "title": "Tallene 11 til 19: én tier og enere",
+     "type": "G1-564",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:number-line-placement",
+       "n": 3,
+       "title": "Tallinja til 20",
+       "type": "G1-275"
+      },
+      {
+       "lesson": "1:count-on-back-hops#tallene-til-20",
+       "n": 4,
+       "title": "Hopp langs tallinja",
+       "type": "G1-118"
+      }
+     ]
+    },
+    {
+     "unit": "no1-tallene-til-20",
+     "lesson": "1:compare-order-two-digit",
+     "n": 8,
+     "title": "Større, mindre eller lik?",
+     "type": "G1-114",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:number-line-placement",
+       "n": 3,
+       "title": "Tallinja til 20",
+       "type": "G1-275"
+      },
+      {
+       "lesson": "1:count-on-back-hops#tallene-til-20",
+       "n": 4,
+       "title": "Hopp langs tallinja",
+       "type": "G1-118"
+      }
+     ]
+    },
+    {
+     "unit": "no1-dobling-og-tallpyramider",
+     "lesson": "1:doubles-halves",
+     "n": 1,
+     "title": "Det dobbelte og halvparten",
+     "type": "G1-287",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:add-three-addends",
+       "n": 8,
+       "title": "Legg sammen tre tall",
+       "type": "G1-112"
+      }
+     ]
+    },
+    {
+     "unit": "no1-dobling-og-tallpyramider",
+     "lesson": "1:number-walls",
+     "n": 9,
+     "title": "Tallpyramider",
+     "type": "G1-266",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:add-three-addends",
+       "n": 8,
+       "title": "Legg sammen tre tall",
+       "type": "G1-112"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 88.5,
+    "of": 177,
+    "units": [
+     {
+      "unit": "no1-addisjon-og-subtraksjon-til-10",
+      "lastDay": 26
+     },
+     {
+      "unit": "no1-tallene-til-20",
+      "lastDay": 49
+     },
+     {
+      "unit": "no1-dobling-og-tallpyramider",
+      "lastDay": 78
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-1-math-beginning",
+   "grade": "1",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "kartlegging-matematikk-1-trinn",
+   "plan": "plan-1-math",
+   "parts": [
+    {
+     "unit": "nok-geometriske-figurer",
+     "lesson": "K:shape-naming",
+     "n": 1,
+     "title": "Hva heter figuren?",
+     "type": "K-368",
+     "rank": null,
+     "ruled": "Skolestart: a child in Norway comes from the barnehage, where the kindergarten year is no school year. The entry check of 1. trinn asks what most children bring: counting, seeing small amounts, comparing, shapes and patterns. These lessons stand in the plan of the last year of the barnehage, so they are added here.",
+     "level": 1
+    },
+    {
+     "unit": "nok-monstre-og-ukedager",
+     "lesson": "K:patterns",
+     "n": 1,
+     "title": "Hva kommer etter? AB- og ABC-mønstre",
+     "type": "K-046",
+     "rank": null,
+     "ruled": "Skolestart: a child in Norway comes from the barnehage, where the kindergarten year is no school year. The entry check of 1. trinn asks what most children bring: counting, seeing small amounts, comparing, shapes and patterns. These lessons stand in the plan of the last year of the barnehage, so they are added here.",
+     "level": 1
+    },
+    {
+     "unit": "nok-tallene-til-10",
+     "lesson": "K:subitize",
+     "n": 3,
+     "title": "Hvor mange? Et raskt blikk",
+     "type": "K-018",
+     "rank": null,
+     "ruled": "Skolestart: a child in Norway comes from the barnehage, where the kindergarten year is no school year. The entry check of 1. trinn asks what most children bring: counting, seeing small amounts, comparing, shapes and patterns. These lessons stand in the plan of the last year of the barnehage, so they are added here.",
+     "level": 1
+    },
+    {
+     "unit": "nok-tallene-til-10",
+     "lesson": "K:count-how-many#tallene-til-10",
+     "n": 4,
+     "title": "Tell og skriv antallet",
+     "type": "K-006",
+     "rank": null,
+     "ruled": "Skolestart: a child in Norway comes from the barnehage, where the kindergarten year is no school year. The entry check of 1. trinn asks what most children bring: counting, seeing small amounts, comparing, shapes and patterns. These lessons stand in the plan of the last year of the barnehage, so they are added here.",
+     "level": 1
+    },
+    {
+     "unit": "nok-flere-faerre-like-mange",
+     "lesson": "K:compare-groups#flere-faerre-like-mange-3",
+     "n": 5,
+     "title": "Hvilket tall er størst?",
+     "type": "K-606",
+     "rank": null,
+     "ruled": "Skolestart: a child in Norway comes from the barnehage, where the kindergarten year is no school year. The entry check of 1. trinn asks what most children bring: counting, seeing small amounts, comparing, shapes and patterns. These lessons stand in the plan of the last year of the barnehage, so they are added here.",
+     "level": 1
+    },
+    {
+     "unit": "no1-addisjon-og-subtraksjon-til-10",
+     "lesson": "1:add-within-10-models",
+     "n": 1,
+     "title": "Legg sammen to grupper",
+     "type": "G1-110",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 12
+  },
+  {
+   "id": "year-2-math-end",
+   "grade": "2",
+   "subject": "math",
+   "time": "end",
+   "slug": "kartlegging-matematikk-2-trinn",
+   "plan": "plan-2-math",
+   "parts": [
+    {
+     "unit": "no2-regnestrategier-til-20",
+     "lesson": "1:near-doubles",
+     "n": 2,
+     "title": "Det dobbelte og nesten dobbelt",
+     "type": "G1-449",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:doubles-halves#regnestrategier-til-20",
+       "n": 3,
+       "title": "Det dobbelte og halvparten til 20",
+       "type": "G1-296"
+      },
+      {
+       "lesson": "1:fluency-within-20#regnestrategier-til-20",
+       "n": 1,
+       "title": "Pluss over tieren: først til hel tier",
+       "type": "G1-439"
+      },
+      {
+       "lesson": "1:fluency-within-20#regnestrategier-til-20-3",
+       "n": 5,
+       "title": "Minus over tieren",
+       "type": "G1-556"
+      },
+      {
+       "lesson": "1:fact-families#regnestrategier-til-20",
+       "n": 6,
+       "title": "Tenk pluss når du regner minus",
+       "type": "G1-566"
+      }
+     ]
+    },
+    {
+     "unit": "no2-tiere-og-enere",
+     "lesson": "1:number-words#tiere-og-enere",
+     "n": 5,
+     "title": "Tallord: tierne og tallene til 50",
+     "type": "G1-224",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:bundle-ten-ones",
+       "n": 1,
+       "title": "Bunt ti enere til en tier",
+       "type": "G1-560"
+      },
+      {
+       "lesson": "1:tens-and-ones#tiere-og-enere-2",
+       "n": 3,
+       "title": "Tiere og enere",
+       "type": "G1-120"
+      },
+      {
+       "lesson": "1:tens-and-ones#tiere-og-enere-3",
+       "n": 4,
+       "title": "Hvor mange tiere? Del opp tallet",
+       "type": "G1-122"
+      },
+      {
+       "lesson": "1:compare-order-two-digit#tiere-og-enere",
+       "n": 6,
+       "title": "Minst først og størst først",
+       "type": "G1-135"
+      }
+     ]
+    },
+    {
+     "unit": "no2-hundrerruta-og-tallinja",
+     "lesson": "1:one-ten-more-less",
+     "n": 2,
+     "title": "1 mer, 1 mindre, 10 mer, 10 mindre",
+     "type": "G1-131",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:hundreds-chart-moves",
+       "n": 3,
+       "title": "Hopp i hundrerruta",
+       "type": "G2-321"
+      },
+      {
+       "lesson": "2:number-line-not-from-zero",
+       "n": 6,
+       "title": "Tallinja som ikke starter på null",
+       "type": "G2-305"
+      }
+     ]
+    },
+    {
+     "unit": "no2-addisjon-og-subtraksjon-til-100",
+     "lesson": "1:open-number-line#addisjon-og-subtraksjon-til-100",
+     "n": 6,
+     "title": "Pluss og minus på den tomme tallinja",
+     "type": "G2-500",
+     "rank": null,
+     "placed": "The end of 2. trinn asks plus and minus over a ten with two-digit numbers, not only whole tens.",
+     "alts": [
+      {
+       "lesson": "1:mental-math-to-100#addisjon-og-subtraksjon-til-100-3",
+       "n": 4,
+       "title": "Pluss over neste tier",
+       "type": "G1-557"
+      }
+     ]
+    },
+    {
+     "unit": "no2-regnefortellinger-til-100",
+     "lesson": "2:two-step-word-problems",
+     "n": 2,
+     "title": "Regnefortellinger med blokkmodell",
+     "type": "G2-509",
+     "rank": null,
+     "placed": "A competence aim after 2. trinn asks for sums from stories: the end check asks one story problem with its number sentence, the written method stays in the unit check.",
+     "alts": [
+      {
+       "lesson": "2:two-step-word-problems#regnefortellinger-til-100",
+       "n": 3,
+       "title": "Hvor mange var det til å begynne med?",
+       "type": "G2-510"
+      },
+      {
+       "lesson": "2:two-step-word-problems#regnefortellinger-til-100-3",
+       "n": 5,
+       "title": "Regnefortellinger i to steg",
+       "type": "G2-511"
+      }
+     ]
+    },
+    {
+     "unit": "no2-klokka-kalenderen-penger",
+     "lesson": "2:time-5-min-quarter#klokka-kalenderen-penger",
+     "n": 2,
+     "title": "Kvart over og kvart på",
+     "type": "G2-250",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:time-set-hands#klokka-kalenderen-penger",
+       "n": 3,
+       "title": "Tegn viserne: kvart og hvert femte minutt",
+       "type": "G1-235"
+      },
+      {
+       "lesson": "2:calendar",
+       "n": 4,
+       "title": "Les kalenderen",
+       "type": "G2-296"
+      },
+      {
+       "lesson": "1:coins#klokka-kalenderen-penger",
+       "n": 5,
+       "title": "Telle penger: alle myntene",
+       "type": "G1-229"
+      },
+      {
+       "lesson": "2:shopping-money#klokka-kalenderen-penger",
+       "n": 7,
+       "title": "Hvor mye får du igjen? Er det nok?",
+       "type": "G2-293"
+      }
+     ]
+    },
+    {
+     "unit": "no2-lengde-og-masse",
+     "lesson": "2:compare-lengths#lengde-og-masse",
+     "n": 3,
+     "title": "Regnefortellinger med lengder",
+     "type": "G2-518",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:measure-with-ruler",
+       "n": 1,
+       "title": "Mål med linjal",
+       "type": "G2-235"
+      },
+      {
+       "lesson": "2:compare-lengths",
+       "n": 2,
+       "title": "Hvor mye lengre?",
+       "type": "G2-236"
+      },
+      {
+       "lesson": "2:mass-grams",
+       "n": 4,
+       "title": "Skålvekt i gram",
+       "type": "G2-261"
+      },
+      {
+       "lesson": "2:mass-grams#lengde-og-masse",
+       "n": 5,
+       "title": "Les av skalaen: små steg",
+       "type": "G2-262"
+      }
+     ]
+    },
+    {
+     "unit": "no2-figurer-romfigurer-symmetri",
+     "lesson": "2:2d-attributes",
+     "n": 1,
+     "title": "Sorter figurer etter sider",
+     "type": "G2-241",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:3d-faces-edges-vertices",
+       "n": 3,
+       "title": "Flater, kanter og hjørner",
+       "type": "G2-242"
+      },
+      {
+       "lesson": "2:symmetry-line",
+       "n": 4,
+       "title": "Er det en speillinje?",
+       "type": "G2-248"
+      },
+      {
+       "lesson": "2:symmetry-complete#figurer-romfigurer-symmetri",
+       "n": 5,
+       "title": "Fullfør symmetribildet",
+       "type": "G2-264"
+      }
+     ]
+    },
+    {
+     "unit": "no2-tellestreker-og-diagram",
+     "lesson": "2:bar-graphs",
+     "n": 1,
+     "title": "Fra tellestrek til diagram",
+     "type": "G2-239",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:line-plots",
+       "n": 2,
+       "title": "Les punktdiagrammet",
+       "type": "G2-240"
+      },
+      {
+       "lesson": "2:line-plots#tellestreker-og-diagram",
+       "n": 3,
+       "title": "Mål og lag et diagram",
+       "type": "G2-516"
+      },
+      {
+       "lesson": "2:scaled-pictograph",
+       "n": 4,
+       "title": "Hvert bilde teller dobbelt",
+       "type": "G2-238"
+      }
+     ]
+    },
+    {
+     "unit": "no2-partall-oddetall-halvparten",
+     "lesson": "2:odd-even",
+     "n": 1,
+     "title": "Partall og oddetall",
+     "type": "G2-352",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:odd-even#partall-oddetall-halvparten",
+       "n": 2,
+       "title": "Oddetalljakt",
+       "type": "G2-218"
+      },
+      {
+       "lesson": "2:equal-shares-shapes",
+       "n": 4,
+       "title": "Halvparten og like deler",
+       "type": "G2-232"
+      },
+      {
+       "lesson": "1:odd-even-pairs#partall-oddetall-halvparten",
+       "n": 3,
+       "title": "Partall og oddetall: hvilket hus?",
+       "type": "G1-351"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-2-math-middle",
+   "grade": "2",
+   "subject": "math",
+   "time": "middle",
+   "slug": "kartlegging-matematikk-2-trinn",
+   "plan": "plan-2-math",
+   "parts": [
+    {
+     "unit": "no2-regnestrategier-til-20",
+     "lesson": "1:near-doubles",
+     "n": 2,
+     "title": "Det dobbelte og nesten dobbelt",
+     "type": "G1-449",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:fluency-within-20#regnestrategier-til-20",
+       "n": 1,
+       "title": "Pluss over tieren: først til hel tier",
+       "type": "G1-439"
+      },
+      {
+       "lesson": "1:fluency-within-20#regnestrategier-til-20-3",
+       "n": 5,
+       "title": "Minus over tieren",
+       "type": "G1-556"
+      },
+      {
+       "lesson": "1:fact-families#regnestrategier-til-20",
+       "n": 6,
+       "title": "Tenk pluss når du regner minus",
+       "type": "G1-566"
+      }
+     ]
+    },
+    {
+     "unit": "no2-regnestrategier-til-20",
+     "lesson": "1:doubles-halves#regnestrategier-til-20",
+     "n": 3,
+     "title": "Det dobbelte og halvparten til 20",
+     "type": "G1-296",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:fluency-within-20#regnestrategier-til-20",
+       "n": 1,
+       "title": "Pluss over tieren: først til hel tier",
+       "type": "G1-439"
+      },
+      {
+       "lesson": "1:fluency-within-20#regnestrategier-til-20-3",
+       "n": 5,
+       "title": "Minus over tieren",
+       "type": "G1-556"
+      },
+      {
+       "lesson": "1:fact-families#regnestrategier-til-20",
+       "n": 6,
+       "title": "Tenk pluss når du regner minus",
+       "type": "G1-566"
+      }
+     ]
+    },
+    {
+     "unit": "no2-tiere-og-enere",
+     "lesson": "2:bundle-ten-ones",
+     "n": 1,
+     "title": "Bunt ti enere til en tier",
+     "type": "G1-560",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:tens-and-ones#tiere-og-enere-2",
+       "n": 3,
+       "title": "Tiere og enere",
+       "type": "G1-120"
+      },
+      {
+       "lesson": "1:tens-and-ones#tiere-og-enere-3",
+       "n": 4,
+       "title": "Hvor mange tiere? Del opp tallet",
+       "type": "G1-122"
+      },
+      {
+       "lesson": "1:compare-order-two-digit#tiere-og-enere",
+       "n": 6,
+       "title": "Minst først og størst først",
+       "type": "G1-135"
+      }
+     ]
+    },
+    {
+     "unit": "no2-tiere-og-enere",
+     "lesson": "1:number-words#tiere-og-enere",
+     "n": 5,
+     "title": "Tallord: tierne og tallene til 50",
+     "type": "G1-224",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:tens-and-ones#tiere-og-enere-2",
+       "n": 3,
+       "title": "Tiere og enere",
+       "type": "G1-120"
+      },
+      {
+       "lesson": "1:tens-and-ones#tiere-og-enere-3",
+       "n": 4,
+       "title": "Hvor mange tiere? Del opp tallet",
+       "type": "G1-122"
+      },
+      {
+       "lesson": "1:compare-order-two-digit#tiere-og-enere",
+       "n": 6,
+       "title": "Minst først og størst først",
+       "type": "G1-135"
+      }
+     ]
+    },
+    {
+     "unit": "no2-hundrerruta-og-tallinja",
+     "lesson": "1:one-ten-more-less",
+     "n": 2,
+     "title": "1 mer, 1 mindre, 10 mer, 10 mindre",
+     "type": "G1-131",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:hundreds-chart-moves",
+       "n": 3,
+       "title": "Hopp i hundrerruta",
+       "type": "G2-321"
+      },
+      {
+       "lesson": "2:number-line-not-from-zero",
+       "n": 6,
+       "title": "Tallinja som ikke starter på null",
+       "type": "G2-305"
+      }
+     ]
+    },
+    {
+     "unit": "no2-addisjon-og-subtraksjon-til-100",
+     "lesson": "1:mental-math-to-100",
+     "n": 1,
+     "title": "Legg til og trekk fra hele tiere",
+     "type": "G1-558",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:mental-math-to-100#addisjon-og-subtraksjon-til-100-2",
+       "n": 3,
+       "title": "Legg til og trekk fra enere",
+       "type": "G1-559"
+      },
+      {
+       "lesson": "1:open-number-line#addisjon-og-subtraksjon-til-100",
+       "n": 6,
+       "title": "Pluss og minus på den tomme tallinja",
+       "type": "G2-500"
+      },
+      {
+       "lesson": "1:mental-math-to-100#addisjon-og-subtraksjon-til-100-3",
+       "n": 4,
+       "title": "Pluss over neste tier",
+       "type": "G1-557"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 96,
+    "of": 192,
+    "units": [
+     {
+      "unit": "no2-regnestrategier-til-20",
+      "lastDay": 20
+     },
+     {
+      "unit": "no2-tiere-og-enere",
+      "lastDay": 38
+     },
+     {
+      "unit": "no2-hundrerruta-og-tallinja",
+      "lastDay": 65
+     },
+     {
+      "unit": "no2-addisjon-og-subtraksjon-til-100",
+      "lastDay": 87
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-2-math-beginning",
+   "grade": "2",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "kartlegging-matematikk-2-trinn",
+   "plan": "plan-2-math",
+   "parts": [
+    {
+     "unit": "no1-addisjon-og-subtraksjon-til-10",
+     "lesson": "1:missing-number-equations",
+     "n": 8,
+     "title": "Finn tallet som mangler",
+     "type": "G1-218",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:add-within-10-models",
+       "n": 1,
+       "title": "Legg sammen to grupper",
+       "type": "G1-110"
+      },
+      {
+       "lesson": "1:subtract-cross-out",
+       "n": 3,
+       "title": "Strek over og trekk fra",
+       "type": "G1-104"
+      },
+      {
+       "lesson": "1:make-10#addisjon-og-subtraksjon-til-10",
+       "n": 5,
+       "title": "Tiervenner: lag 10",
+       "type": "G1-106"
+      }
+     ]
+    },
+    {
+     "unit": "no1-tallene-til-20",
+     "lesson": "1:number-line-placement",
+     "n": 3,
+     "title": "Tallinja til 20",
+     "type": "G1-275",
+     "rank": null,
+     "placed": "At the end of 1. trinn the children place numbers to 20 on the number line; two small groups with a sign between them is a task of the autumn.",
+     "alts": [
+      {
+       "lesson": "1:tens-and-ones",
+       "n": 1,
+       "title": "Tallene 11 til 19: én tier og enere",
+       "type": "G1-564"
+      },
+      {
+       "lesson": "1:compare-order-two-digit",
+       "n": 8,
+       "title": "Større, mindre eller lik?",
+       "type": "G1-114"
+      }
+     ]
+    },
+    {
+     "unit": "no1-dobling-og-tallpyramider",
+     "lesson": "1:doubles-halves",
+     "n": 1,
+     "title": "Det dobbelte og halvparten",
+     "type": "G1-287",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:number-walls",
+       "n": 9,
+       "title": "Tallpyramider",
+       "type": "G1-266"
+      },
+      {
+       "lesson": "1:add-three-addends",
+       "n": 8,
+       "title": "Legg sammen tre tall",
+       "type": "G1-112"
+      }
+     ]
+    },
+    {
+     "unit": "no1-klokka-og-kalenderen",
+     "lesson": "1:time-set-hands",
+     "n": 2,
+     "title": "Tegn viserne",
+     "type": "G1-233",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:time-read",
+       "n": 1,
+       "title": "Hel time og halv time",
+       "type": "G1-148"
+      },
+      {
+       "lesson": "1:days-months-seasons",
+       "n": 5,
+       "title": "I går, i dag, i morgen og månedene",
+       "type": "G1-319"
+      },
+      {
+       "lesson": "1:ordinal-numbers",
+       "n": 7,
+       "title": "Ordenstall til tiende",
+       "type": "G1-315"
+      }
+     ]
+    },
+    {
+     "unit": "no1-regnefortellinger-til-20",
+     "lesson": "1:word-problems#regnefortellinger-til-20-3",
+     "n": 3,
+     "title": "Hvilken del mangler?",
+     "type": "G1-567",
+     "rank": null,
+     "placed": "At the end of 1. trinn the story reaches 20 (the drafter took the lesson with sums to 10).",
+     "alts": [
+      {
+       "lesson": "1:word-problems#regnefortellinger-til-20-5",
+       "n": 5,
+       "title": "Hvor mange flere? Hvor mange færre?",
+       "type": "G1-511"
+      }
+     ]
+    },
+    {
+     "unit": "no1-telle-til-100",
+     "lesson": "K:count-forward-missing#telle-til-100",
+     "n": 3,
+     "title": "Tell videre til 100",
+     "type": "K-632",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:skip-counting",
+       "n": 4,
+       "title": "Tell med tiere",
+       "type": "G1-123"
+      },
+      {
+       "lesson": "1:skip-counting#telle-til-100",
+       "n": 5,
+       "title": "Tell med toere og femmere",
+       "type": "G1-125"
+      },
+      {
+       "lesson": "1:hundreds-chart#telle-til-100",
+       "n": 2,
+       "title": "Hundrerruta: tell til 100",
+       "type": "G1-129"
+      }
+     ]
+    },
+    {
+     "unit": "no1-maling-og-penger",
+     "lesson": "1:coins",
+     "n": 4,
+     "title": "Telle kroner",
+     "type": "G1-228",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:measure-length-units",
+       "n": 1,
+       "title": "Mål med klosser",
+       "type": "G1-139"
+      },
+      {
+       "lesson": "1:coins#maling-og-penger",
+       "n": 5,
+       "title": "Hvilken lommebok har mest penger?",
+       "type": "G1-232"
+      }
+     ]
+    },
+    {
+     "unit": "no1-figurer-sortering-diagram",
+     "lesson": "1:shape-attributes#figurer-sortering-diagram",
+     "n": 2,
+     "title": "Gåter om geometriske figurer",
+     "type": "G1-383",
+     "rank": null,
+     "placed": "The end check asks the names of the shapes, a competence aim after 2. trinn, instead of sorting pictures.",
+     "alts": [
+      {
+       "lesson": "1:sort-three-groups",
+       "n": 6,
+       "title": "Sorter i tre grupper",
+       "type": "G1-160"
+      }
+     ]
+    }
+   ],
+   "from": "end-of-1"
+  },
+  {
+   "id": "year-3-math-end",
+   "grade": "3",
+   "subject": "math",
+   "time": "end",
+   "slug": "kartlegging-matematikk-3-trinn",
+   "plan": "plan-3-math",
+   "parts": [
+    {
+     "unit": "no3-tallene-til-1000",
+     "lesson": "2:expanded-form-digit-value#tallene-til-1000",
+     "n": 5,
+     "title": "Del opp og sett sammen tall, også med null",
+     "type": "G2-401",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:compare-order-3-digit",
+       "n": 6,
+       "title": "Sammenlign og ordne tresifrede tall",
+       "type": "G2-219"
+      },
+      {
+       "lesson": "2:hundred-more-less",
+       "n": 7,
+       "title": "100 mer, 100 mindre",
+       "type": "G2-226"
+      },
+      {
+       "lesson": "2:read-build-3-digit",
+       "n": 3,
+       "title": "Hundrere, tiere og enere",
+       "type": "G2-222"
+      },
+      {
+       "lesson": "2:expanded-form-digit-value",
+       "n": 4,
+       "title": "Sifferets verdi",
+       "type": "G2-223"
+      }
+     ]
+    },
+    {
+     "unit": "no3-addisjon-og-subtraksjon-til-1000",
+     "lesson": "3:column-regrouping#addisjon-og-subtraksjon-til-1000-2",
+     "n": 7,
+     "title": "Tierovergang: blandet øving",
+     "type": "G3-357",
+     "rank": null,
+     "placed": "The written method with plus and minus, carrying and exchange, as 3. trinn ends.",
+     "alts": [
+      {
+       "lesson": "3:column-regrouping",
+       "n": 3,
+       "title": "Tresifret addisjon med tierovergang",
+       "type": "G3-361"
+      }
+     ]
+    },
+    {
+     "unit": "no3-avrunding-og-likevekt",
+     "lesson": "3:estimate-by-rounding",
+     "n": 3,
+     "title": "Overslag: rund av og legg sammen",
+     "type": "G3-389",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:arithmetic-patterns",
+       "n": 6,
+       "title": "Finn regelen i tallmønsteret",
+       "type": "G3-326"
+      },
+      {
+       "lesson": "2:round-to-ten",
+       "n": 1,
+       "title": "Avrund til nærmeste tier",
+       "type": "G2-346"
+      },
+      {
+       "lesson": "3:rounding",
+       "n": 2,
+       "title": "Avrund til nærmeste hundrer",
+       "type": "G3-388"
+      },
+      {
+       "lesson": "3:balance-equations",
+       "n": 4,
+       "title": "Få det i balanse",
+       "type": "G3-350"
+      }
+     ]
+    },
+    {
+     "unit": "no3-multiplikasjon",
+     "lesson": "2:skip-count-3-4",
+     "n": 4,
+     "title": "Tell med treere og firere",
+     "type": "G2-207",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:equal-groups-times",
+       "n": 1,
+       "title": "Like grupper: fra pluss til ganger",
+       "type": "G2-209"
+      },
+      {
+       "lesson": "2:arrays",
+       "n": 2,
+       "title": "Rader og kolonner",
+       "type": "G2-211"
+      },
+      {
+       "lesson": "3:commutative",
+       "n": 7,
+       "title": "Snu det rundt",
+       "type": "G3-314"
+      }
+     ]
+    },
+    {
+     "unit": "no3-gangetabellen",
+     "lesson": "3:times-tables#gangetabellen-3",
+     "n": 6,
+     "title": "Fyll ut gangetabellen",
+     "type": "G3-407",
+     "rank": null,
+     "placed": "The end check asks facts from the whole multiplication table, not only 2 and 5.",
+     "alts": [
+      {
+       "lesson": "3:times-tables#gangetabellen-2",
+       "n": 3,
+       "title": "3-gangen og 4-gangen",
+       "type": "G3-367"
+      },
+      {
+       "lesson": "3:times-tables",
+       "n": 1,
+       "title": "2-gangen og 5-gangen",
+       "type": "G3-364"
+      }
+     ]
+    },
+    {
+     "unit": "no3-divisjon",
+     "lesson": "3:division-sharing",
+     "n": 2,
+     "title": "Del det opp",
+     "type": "G3-309",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:division-repeated-subtraction",
+       "n": 3,
+       "title": "Hopp ned til null",
+       "type": "G3-310"
+      },
+      {
+       "lesson": "3:mult-div-relationship",
+       "n": 4,
+       "title": "Faktoren som mangler og gangefamilier",
+       "type": "G3-312"
+      }
+     ]
+    },
+    {
+     "unit": "no3-regnefortellinger-fire-regnearter",
+     "lesson": "3:muldiv-word-problems#regnefortellinger-fire-regnearter",
+     "n": 2,
+     "title": "Gange og dele blandet",
+     "type": "G3-376",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:muldiv-word-problems",
+       "n": 1,
+       "title": "Regnefortellinger med ganging og deling",
+       "type": "G3-371"
+      },
+      {
+       "lesson": "3:two-step-word-problems",
+       "n": 3,
+       "title": "To steg: pluss og minus",
+       "type": "G3-485"
+      },
+      {
+       "lesson": "3:two-step-word-problems#regnefortellinger-fire-regnearter",
+       "n": 4,
+       "title": "To steg: gange og dele",
+       "type": "G3-486"
+      }
+     ]
+    },
+    {
+     "unit": "no3-klokka-og-tid",
+     "lesson": "1:time-set-hands#klokka-og-tid",
+     "n": 1,
+     "title": "Tegn viserne: blandede klokkeslett",
+     "type": "G1-237",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:time-to-minute",
+       "n": 2,
+       "title": "Klokka på minuttet",
+       "type": "G3-354"
+      },
+      {
+       "lesson": "2:calendar#klokka-og-tid",
+       "n": 4,
+       "title": "Kalenderen: datoer og antall dager",
+       "type": "G2-312"
+      },
+      {
+       "lesson": "3:time-12-24",
+       "n": 3,
+       "title": "12-timersklokka og 24-timersklokka",
+       "type": "G3-355"
+      }
+     ]
+    },
+    {
+     "unit": "no3-areal-og-omkrets",
+     "lesson": "3:area-model#areal-og-omkrets",
+     "n": 2,
+     "title": "Arealet av rektangelet",
+     "type": "G3-488",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:perimeter",
+       "n": 5,
+       "title": "Omkrets: gå rundt kanten",
+       "type": "G3-337"
+      },
+      {
+       "lesson": "3:volume-cubes",
+       "n": 7,
+       "title": "Klosstårn: tell kubene",
+       "type": "G3-346"
+      },
+      {
+       "lesson": "3:same-perimeter",
+       "n": 6,
+       "title": "Samme omkrets, nytt areal",
+       "type": "G3-339"
+      }
+     ]
+    },
+    {
+     "unit": "no3-maling-og-diagram",
+     "lesson": "2:read-jugs",
+     "n": 1,
+     "title": "Les av litermål",
+     "type": "G2-260",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:read-jugs#maling-og-diagram",
+       "n": 2,
+       "title": "Litermål i desiliter",
+       "type": "G2-503"
+      },
+      {
+       "lesson": "2:mass-grams#maling-og-diagram",
+       "n": 3,
+       "title": "Litermål og skålvekt",
+       "type": "G2-252"
+      },
+      {
+       "lesson": "3:line-plot-halves#maling-og-diagram",
+       "n": 5,
+       "title": "Halvveismerker: punktdiagram",
+       "type": "G3-335"
+      },
+      {
+       "lesson": "3:scaled-graphs",
+       "n": 6,
+       "title": "Diagram med skala",
+       "type": "G3-333"
+      }
+     ]
+    },
+    {
+     "unit": "no3-vinkler-symmetri-koordinater",
+     "lesson": "3:symmetry",
+     "n": 3,
+     "title": "Hvor mange speillinjer?",
+     "type": "G3-342",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:right-angles",
+       "n": 1,
+       "title": "Rettvinkeljakt",
+       "type": "G3-341"
+      },
+      {
+       "lesson": "2:grid-coordinates",
+       "n": 4,
+       "title": "Koordinater i rutenett",
+       "type": "G2-279"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-3-math-middle",
+   "grade": "3",
+   "subject": "math",
+   "time": "middle",
+   "slug": "kartlegging-matematikk-3-trinn",
+   "plan": "plan-3-math",
+   "parts": [
+    {
+     "unit": "no3-tallene-til-1000",
+     "lesson": "2:expanded-form-digit-value#tallene-til-1000",
+     "n": 5,
+     "title": "Del opp og sett sammen tall, også med null",
+     "type": "G2-401",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:hundred-more-less",
+       "n": 7,
+       "title": "100 mer, 100 mindre",
+       "type": "G2-226"
+      },
+      {
+       "lesson": "2:read-build-3-digit",
+       "n": 3,
+       "title": "Hundrere, tiere og enere",
+       "type": "G2-222"
+      },
+      {
+       "lesson": "2:expanded-form-digit-value",
+       "n": 4,
+       "title": "Sifferets verdi",
+       "type": "G2-223"
+      }
+     ]
+    },
+    {
+     "unit": "no3-tallene-til-1000",
+     "lesson": "2:compare-order-3-digit",
+     "n": 6,
+     "title": "Sammenlign og ordne tresifrede tall",
+     "type": "G2-219",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "2:hundred-more-less",
+       "n": 7,
+       "title": "100 mer, 100 mindre",
+       "type": "G2-226"
+      },
+      {
+       "lesson": "2:read-build-3-digit",
+       "n": 3,
+       "title": "Hundrere, tiere og enere",
+       "type": "G2-222"
+      },
+      {
+       "lesson": "2:expanded-form-digit-value",
+       "n": 4,
+       "title": "Sifferets verdi",
+       "type": "G2-223"
+      }
+     ]
+    },
+    {
+     "unit": "no3-addisjon-og-subtraksjon-til-1000",
+     "lesson": "2:column-method#addisjon-og-subtraksjon-til-1000-3",
+     "n": 6,
+     "title": "Legg sammen tre og fire tall",
+     "type": "G2-514",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:column-regrouping",
+       "n": 3,
+       "title": "Tresifret addisjon med tierovergang",
+       "type": "G3-361"
+      },
+      {
+       "lesson": "2:column-method#addisjon-og-subtraksjon-til-1000",
+       "n": 2,
+       "title": "Tresifrede tall i oppstilling",
+       "type": "G2-257"
+      },
+      {
+       "lesson": "3:column-regrouping#addisjon-og-subtraksjon-til-1000",
+       "n": 5,
+       "title": "Subtraksjon med veksling over null",
+       "type": "G3-362"
+      }
+     ]
+    },
+    {
+     "unit": "no3-addisjon-og-subtraksjon-til-1000",
+     "lesson": "3:column-regrouping#addisjon-og-subtraksjon-til-1000-2",
+     "n": 7,
+     "title": "Tierovergang: blandet øving",
+     "type": "G3-357",
+     "rank": null,
+     "placed": "The written method with plus and minus, carrying and exchange: the middle of the year comes after these lessons.",
+     "alts": [
+      {
+       "lesson": "3:column-regrouping",
+       "n": 3,
+       "title": "Tresifret addisjon med tierovergang",
+       "type": "G3-361"
+      }
+     ]
+    },
+    {
+     "unit": "no3-avrunding-og-likevekt",
+     "lesson": "3:estimate-by-rounding",
+     "n": 3,
+     "title": "Overslag: rund av og legg sammen",
+     "type": "G3-389",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:arithmetic-patterns",
+       "n": 6,
+       "title": "Finn regelen i tallmønsteret",
+       "type": "G3-326"
+      },
+      {
+       "lesson": "2:round-to-ten",
+       "n": 1,
+       "title": "Avrund til nærmeste tier",
+       "type": "G2-346"
+      },
+      {
+       "lesson": "3:rounding",
+       "n": 2,
+       "title": "Avrund til nærmeste hundrer",
+       "type": "G3-388"
+      },
+      {
+       "lesson": "3:balance-equations",
+       "n": 4,
+       "title": "Få det i balanse",
+       "type": "G3-350"
+      }
+     ]
+    },
+    {
+     "unit": "no3-multiplikasjon",
+     "lesson": "2:skip-count-3-4",
+     "n": 4,
+     "title": "Tell med treere og firere",
+     "type": "G2-207",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:equal-groups-times",
+       "n": 1,
+       "title": "Like grupper: fra pluss til ganger",
+       "type": "G2-209"
+      },
+      {
+       "lesson": "2:arrays",
+       "n": 2,
+       "title": "Rader og kolonner",
+       "type": "G2-211"
+      },
+      {
+       "lesson": "3:commutative",
+       "n": 7,
+       "title": "Snu det rundt",
+       "type": "G3-314"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 98.5,
+    "of": 197,
+    "units": [
+     {
+      "unit": "no3-tallene-til-1000",
+      "lastDay": 19
+     },
+     {
+      "unit": "no3-addisjon-og-subtraksjon-til-1000",
+      "lastDay": 40
+     },
+     {
+      "unit": "no3-avrunding-og-likevekt",
+      "lastDay": 60
+     },
+     {
+      "unit": "no3-multiplikasjon",
+      "lastDay": 81
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-3-math-beginning",
+   "grade": "3",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "kartlegging-matematikk-3-trinn",
+   "plan": "plan-3-math",
+   "parts": [
+    {
+     "unit": "no2-regnestrategier-til-20",
+     "lesson": "1:near-doubles",
+     "n": 2,
+     "title": "Det dobbelte og nesten dobbelt",
+     "type": "G1-449",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:doubles-halves#regnestrategier-til-20",
+       "n": 3,
+       "title": "Det dobbelte og halvparten til 20",
+       "type": "G1-296"
+      },
+      {
+       "lesson": "1:fluency-within-20#regnestrategier-til-20",
+       "n": 1,
+       "title": "Pluss over tieren: først til hel tier",
+       "type": "G1-439"
+      },
+      {
+       "lesson": "1:fluency-within-20#regnestrategier-til-20-3",
+       "n": 5,
+       "title": "Minus over tieren",
+       "type": "G1-556"
+      },
+      {
+       "lesson": "1:fact-families#regnestrategier-til-20",
+       "n": 6,
+       "title": "Tenk pluss når du regner minus",
+       "type": "G1-566"
+      }
+     ]
+    },
+    {
+     "unit": "no2-tiere-og-enere",
+     "lesson": "1:number-words#tiere-og-enere",
+     "n": 5,
+     "title": "Tallord: tierne og tallene til 50",
+     "type": "G1-224",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:bundle-ten-ones",
+       "n": 1,
+       "title": "Bunt ti enere til en tier",
+       "type": "G1-560"
+      },
+      {
+       "lesson": "1:tens-and-ones#tiere-og-enere-2",
+       "n": 3,
+       "title": "Tiere og enere",
+       "type": "G1-120"
+      },
+      {
+       "lesson": "1:tens-and-ones#tiere-og-enere-3",
+       "n": 4,
+       "title": "Hvor mange tiere? Del opp tallet",
+       "type": "G1-122"
+      },
+      {
+       "lesson": "1:compare-order-two-digit#tiere-og-enere",
+       "n": 6,
+       "title": "Minst først og størst først",
+       "type": "G1-135"
+      }
+     ]
+    },
+    {
+     "unit": "no2-hundrerruta-og-tallinja",
+     "lesson": "1:one-ten-more-less",
+     "n": 2,
+     "title": "1 mer, 1 mindre, 10 mer, 10 mindre",
+     "type": "G1-131",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:hundreds-chart-moves",
+       "n": 3,
+       "title": "Hopp i hundrerruta",
+       "type": "G2-321"
+      },
+      {
+       "lesson": "2:number-line-not-from-zero",
+       "n": 6,
+       "title": "Tallinja som ikke starter på null",
+       "type": "G2-305"
+      }
+     ]
+    },
+    {
+     "unit": "no2-addisjon-og-subtraksjon-til-100",
+     "lesson": "1:open-number-line#addisjon-og-subtraksjon-til-100",
+     "n": 6,
+     "title": "Pluss og minus på den tomme tallinja",
+     "type": "G2-500",
+     "rank": null,
+     "placed": "As the end check of 2. trinn: plus and minus over a ten.",
+     "alts": [
+      {
+       "lesson": "1:mental-math-to-100#addisjon-og-subtraksjon-til-100-3",
+       "n": 4,
+       "title": "Pluss over neste tier",
+       "type": "G1-557"
+      }
+     ]
+    },
+    {
+     "unit": "no2-regnefortellinger-til-100",
+     "lesson": "2:two-step-word-problems",
+     "n": 2,
+     "title": "Regnefortellinger med blokkmodell",
+     "type": "G2-509",
+     "rank": null,
+     "placed": "As the end check of 2. trinn: one story problem.",
+     "alts": [
+      {
+       "lesson": "2:two-step-word-problems#regnefortellinger-til-100",
+       "n": 3,
+       "title": "Hvor mange var det til å begynne med?",
+       "type": "G2-510"
+      },
+      {
+       "lesson": "2:two-step-word-problems#regnefortellinger-til-100-3",
+       "n": 5,
+       "title": "Regnefortellinger i to steg",
+       "type": "G2-511"
+      }
+     ]
+    },
+    {
+     "unit": "no2-klokka-kalenderen-penger",
+     "lesson": "2:time-5-min-quarter#klokka-kalenderen-penger",
+     "n": 2,
+     "title": "Kvart over og kvart på",
+     "type": "G2-250",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:time-set-hands#klokka-kalenderen-penger",
+       "n": 3,
+       "title": "Tegn viserne: kvart og hvert femte minutt",
+       "type": "G1-235"
+      },
+      {
+       "lesson": "2:calendar",
+       "n": 4,
+       "title": "Les kalenderen",
+       "type": "G2-296"
+      },
+      {
+       "lesson": "1:coins#klokka-kalenderen-penger",
+       "n": 5,
+       "title": "Telle penger: alle myntene",
+       "type": "G1-229"
+      },
+      {
+       "lesson": "2:shopping-money#klokka-kalenderen-penger",
+       "n": 7,
+       "title": "Hvor mye får du igjen? Er det nok?",
+       "type": "G2-293"
+      }
+     ]
+    },
+    {
+     "unit": "no2-lengde-og-masse",
+     "lesson": "2:compare-lengths#lengde-og-masse",
+     "n": 3,
+     "title": "Regnefortellinger med lengder",
+     "type": "G2-518",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:measure-with-ruler",
+       "n": 1,
+       "title": "Mål med linjal",
+       "type": "G2-235"
+      },
+      {
+       "lesson": "2:compare-lengths",
+       "n": 2,
+       "title": "Hvor mye lengre?",
+       "type": "G2-236"
+      },
+      {
+       "lesson": "2:mass-grams",
+       "n": 4,
+       "title": "Skålvekt i gram",
+       "type": "G2-261"
+      },
+      {
+       "lesson": "2:mass-grams#lengde-og-masse",
+       "n": 5,
+       "title": "Les av skalaen: små steg",
+       "type": "G2-262"
+      }
+     ]
+    },
+    {
+     "unit": "no2-figurer-romfigurer-symmetri",
+     "lesson": "2:2d-attributes",
+     "n": 1,
+     "title": "Sorter figurer etter sider",
+     "type": "G2-241",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:3d-faces-edges-vertices",
+       "n": 3,
+       "title": "Flater, kanter og hjørner",
+       "type": "G2-242"
+      },
+      {
+       "lesson": "2:symmetry-line",
+       "n": 4,
+       "title": "Er det en speillinje?",
+       "type": "G2-248"
+      },
+      {
+       "lesson": "2:symmetry-complete#figurer-romfigurer-symmetri",
+       "n": 5,
+       "title": "Fullfør symmetribildet",
+       "type": "G2-264"
+      }
+     ]
+    }
+   ],
+   "from": "end-of-2",
+   "cut": [
+    {
+     "unit": "no2-tellestreker-og-diagram",
+     "lesson": "2:bar-graphs",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "no2-partall-oddetall-halvparten",
+     "lesson": "2:odd-even",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    }
+   ]
+  }
+ ],
+ "rulings": {
+  "year-1-math-beginning": {
+   "add": [
+    {
+     "unit": "nok-tallene-til-10",
+     "lesson": "K:count-how-many#tallene-til-10",
+     "reason": "Skolestart: a child in Norway comes from the barnehage, where the kindergarten year is no school year. The entry check of 1. trinn asks what most children bring: counting, seeing small amounts, comparing, shapes and patterns. These lessons stand in the plan of the last year of the barnehage, so they are added here.",
+     "level": 1
+    },
+    {
+     "unit": "nok-tallene-til-10",
+     "lesson": "K:subitize",
+     "reason": "Skolestart: a child in Norway comes from the barnehage, where the kindergarten year is no school year. The entry check of 1. trinn asks what most children bring: counting, seeing small amounts, comparing, shapes and patterns. These lessons stand in the plan of the last year of the barnehage, so they are added here.",
+     "level": 1
+    },
+    {
+     "unit": "nok-flere-faerre-like-mange",
+     "lesson": "K:compare-groups#flere-faerre-like-mange-3",
+     "reason": "Skolestart: a child in Norway comes from the barnehage, where the kindergarten year is no school year. The entry check of 1. trinn asks what most children bring: counting, seeing small amounts, comparing, shapes and patterns. These lessons stand in the plan of the last year of the barnehage, so they are added here.",
+     "level": 1
+    },
+    {
+     "unit": "nok-geometriske-figurer",
+     "lesson": "K:shape-naming",
+     "reason": "Skolestart: a child in Norway comes from the barnehage, where the kindergarten year is no school year. The entry check of 1. trinn asks what most children bring: counting, seeing small amounts, comparing, shapes and patterns. These lessons stand in the plan of the last year of the barnehage, so they are added here.",
+     "level": 1
+    },
+    {
+     "unit": "nok-monstre-og-ukedager",
+     "lesson": "K:patterns",
+     "reason": "Skolestart: a child in Norway comes from the barnehage, where the kindergarten year is no school year. The entry check of 1. trinn asks what most children bring: counting, seeing small amounts, comparing, shapes and patterns. These lessons stand in the plan of the last year of the barnehage, so they are added here.",
+     "level": 1
+    }
+   ]
+  },
+  "year-k-math-end": {
+   "place": [
+    {
+     "unit": "nok-monstre-og-ukedager",
+     "lessons": [
+      "K:patterns",
+      "K:patterns#monstre-og-ukedager",
+      "K:patterns#monstre-og-ukedager-2"
+     ],
+     "reason": "The unit is about patterns; the drafter chose odd and even numbers because that part has the most tasks."
+    }
+   ],
+   "drop": [
+    {
+     "unit": "nok-legge-til-og-trekke-fra",
+     "lesson": "K:take-away",
+     "reason": "A number sentence with signs on paper is work of 1. trinn; the last year of the barnehage meets adding and taking away with things and stories (the unit check and the observation of the unit see it)."
+    },
+    {
+     "unit": "nok-tallvenner",
+     "lesson": "K:number-bonds-k#tallvenner-6",
+     "reason": "The number house on paper is work of 1. trinn; seven short parts are enough for a small group."
+    }
+   ]
+  },
+  "year-2-math-end": {
+   "place": [
+    {
+     "unit": "no2-regnefortellinger-til-100",
+     "lessons": [
+      "2:two-step-word-problems",
+      "2:two-step-word-problems#regnefortellinger-til-100",
+      "2:two-step-word-problems#regnefortellinger-til-100-3"
+     ],
+     "reason": "A competence aim after 2. trinn asks for sums from stories: the end check asks one story problem with its number sentence, the written method stays in the unit check."
+    },
+    {
+     "unit": "no2-addisjon-og-subtraksjon-til-100",
+     "lessons": [
+      "1:open-number-line#addisjon-og-subtraksjon-til-100",
+      "1:mental-math-to-100#addisjon-og-subtraksjon-til-100-3"
+     ],
+     "reason": "The end of 2. trinn asks plus and minus over a ten with two-digit numbers, not only whole tens."
+    }
+   ]
+  },
+  "year-3-math-beginning": {
+   "place": [
+    {
+     "unit": "no2-regnefortellinger-til-100",
+     "lessons": [
+      "2:two-step-word-problems",
+      "2:two-step-word-problems#regnefortellinger-til-100",
+      "2:two-step-word-problems#regnefortellinger-til-100-3"
+     ],
+     "reason": "As the end check of 2. trinn: one story problem."
+    },
+    {
+     "unit": "no2-addisjon-og-subtraksjon-til-100",
+     "lessons": [
+      "1:open-number-line#addisjon-og-subtraksjon-til-100",
+      "1:mental-math-to-100#addisjon-og-subtraksjon-til-100-3"
+     ],
+     "reason": "As the end check of 2. trinn: plus and minus over a ten."
+    }
+   ]
+  },
+  "year-3-math-end": {
+   "place": [
+    {
+     "unit": "no3-gangetabellen",
+     "lessons": [
+      "3:times-tables#gangetabellen-3",
+      "3:times-tables#gangetabellen-2",
+      "3:times-tables"
+     ],
+     "reason": "The end check asks facts from the whole multiplication table, not only 2 and 5."
+    },
+    {
+     "unit": "no3-addisjon-og-subtraksjon-til-1000",
+     "lessons": [
+      "3:column-regrouping#addisjon-og-subtraksjon-til-1000-2",
+      "3:column-regrouping"
+     ],
+     "reason": "The written method with plus and minus, carrying and exchange, as 3. trinn ends."
+    }
+   ]
+  },
+  "year-1-math-end": {
+   "place": [
+    {
+     "unit": "no1-figurer-sortering-diagram",
+     "lessons": [
+      "1:shape-attributes#figurer-sortering-diagram",
+      "1:sort-three-groups"
+     ],
+     "reason": "The end check asks the names of the shapes, a competence aim after 2. trinn, instead of sorting pictures."
+    },
+    {
+     "unit": "no1-regnefortellinger-til-20",
+     "lessons": [
+      "1:word-problems#regnefortellinger-til-20-3",
+      "1:word-problems#regnefortellinger-til-20-5"
+     ],
+     "reason": "At the end of 1. trinn the story reaches 20 (the drafter took the lesson with sums to 10)."
+    },
+    {
+     "unit": "no1-tallene-til-20",
+     "lessons": [
+      "1:number-line-placement",
+      "1:tens-and-ones",
+      "1:compare-order-two-digit"
+     ],
+     "reason": "At the end of 1. trinn the children place numbers to 20 on the number line; two small groups with a sign between them is a task of the autumn."
+    }
+   ]
+  },
+  "year-2-math-beginning": {
+   "place": [
+    {
+     "unit": "no1-figurer-sortering-diagram",
+     "lessons": [
+      "1:shape-attributes#figurer-sortering-diagram",
+      "1:sort-three-groups"
+     ],
+     "reason": "The end check asks the names of the shapes, a competence aim after 2. trinn, instead of sorting pictures."
+    },
+    {
+     "unit": "no1-regnefortellinger-til-20",
+     "lessons": [
+      "1:word-problems#regnefortellinger-til-20-3",
+      "1:word-problems#regnefortellinger-til-20-5"
+     ],
+     "reason": "At the end of 1. trinn the story reaches 20 (the drafter took the lesson with sums to 10)."
+    },
+    {
+     "unit": "no1-tallene-til-20",
+     "lessons": [
+      "1:number-line-placement",
+      "1:tens-and-ones",
+      "1:compare-order-two-digit"
+     ],
+     "reason": "At the end of 1. trinn the children place numbers to 20 on the number line; two small groups with a sign between them is a task of the autumn."
+    }
+   ]
+  },
+  "year-3-math-middle": {
+   "place": [
+    {
+     "unit": "no3-addisjon-og-subtraksjon-til-1000",
+     "lessons": [
+      "3:column-regrouping#addisjon-og-subtraksjon-til-1000-2",
+      "3:column-regrouping"
+     ],
+     "reason": "The written method with plus and minus, carrying and exchange: the middle of the year comes after these lessons."
+    }
+   ]
+  }
+ }
+}

@@ -1968,6 +1968,51 @@
     }
    ],
    "why": "The child puts the pictures of a singing game in order: the bear sleeps, the children tiptoe, the bear wakes up, the bear chases."
+  },
+  "K:simple-calendar": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds today, a day and a date on a week and a month calendar and counts how many sleeps are left. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:how-long-does-it-take": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says which of two things takes longer and measures time with claps in a steady beat and with a sand timer. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:what-is-in-the-wrong-place": {
+   "rows": [
+    {
+     "id": "C1.5.2.M5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares two cupboards and says what stands in the wrong place with above, below, next to and between. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:build-by-steps": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child builds a construction of blocks from a card, step by step, and says which blocks are needed. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:read-a-day-plan": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a day plan and a simple week table: what comes first, what comes next and on which day. A goal marked as prepared comes later or asks for more than this page."
   }
  }
 }

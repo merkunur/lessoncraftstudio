@@ -20,7 +20,7 @@ its science/health/social subject is built, and its DEFECT-QUEUE items are done.
 | Placement checks | 9 | ✅ |
 | Sub plans (Vertretung etc.) | whole days by grade: 1 36, 2 38, 3 37, K 36, P 30 | ✅ |
 | Checklist / curriculum pages | 34 live; owed by the taught subjects: none | ✅ |
-| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 0 gaps: . | ✅ |
+| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 0 gaps: . | ✅ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 
 Prepared work in lcs-stage-d/stage-f: cb-en.md, checks-en, curr-en, readers-en, subdays-en, year-en-28
@@ -40,7 +40,7 @@ Prepared work in lcs-stage-d/stage-f: cb-en.md, checks-en, curr-en, readers-en, 
 | Placement checks | 9 | ✅ |
 | Sub plans (Vertretung etc.) | math 123, literacy 129, sachunterricht 120, vorschule 40 | ✅ |
 | Checklist / curriculum pages | 17 live; owed by the taught subjects: none | ✅ |
-| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 0 gaps: . | ✅ |
+| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 0 gaps: . | ✅ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 
 Prepared work in lcs-stage-d/stage-f: batch-de-1, batch-de-2a, batch-de-2b, batch-de-3a, batch-de-3b, batch-de-3c, BRIEF-DESIGN.de.md, BRIEF-MATCH.de.md, curr-de, f4-de-1, f4-de-2, f4-de-3, FINDINGS-DESIGN.de.md, LINES-de-1.md, LINES-de-2.md, LINES-de-3.md, LINES-de-K.md, place-de, readers-de, sach-de, vorschule-de
@@ -72,15 +72,15 @@ Prepared work in lcs-stage-d/stage-f: batch-sv-2a, batch-sv-2b, batch-sv-3a, bat
 | Content type | Measured | |
 |---|---|---|
 | Readers (Part 8): 300 books | 300 of 300 books online, hubs live | ✅ |
-| Units (live, by subject) | literacy 42, math 42, thinking 4 | ✅ |
-| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 88 of 203 units, 581 of 1327 lessons; short (lessons, band subject): 1-3 literacy 213/282, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 4/6 | ❌ |
-| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 362 of 1031 objectives taught or ruled out in 10 frameworks; no units: programme-2026-histoire-geographie-cycle2, programme-2020-questionner-le-monde, programme-2024-emc-cycle2, programme-2025-evar, programme-2026-sciences-technologie-cycle2 | ❌ |
-| Unit checks (live units with a check; preschool themes: observation checklist) | 86 of 88 | ❌ |
+| Units (live, by subject) | literacy 57, math 42, thinking 4 | ✅ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 103 of 203 units, 682 of 1327 lessons; short (lessons, band subject): K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 4/6 | ❌ |
+| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 393 of 1031 objectives taught or ruled out in 10 frameworks; no units: programme-2026-histoire-geographie-cycle2, programme-2020-questionner-le-monde, programme-2024-emc-cycle2, programme-2025-evar, programme-2026-sciences-technologie-cycle2 | ❌ |
+| Unit checks (live units with a check; preschool themes: observation checklist) | 86 of 103 | ❌ |
 | Checks of the year | math 12, literacy 9 | ✅ |
 | Placement checks | 4 | ✅ |
-| Sub plans (Vertretung etc.) | math 154, literacy 117 | ✅ |
+| Sub plans (Vertretung etc.) | math 154, literacy 156 | ✅ |
 | Checklist / curriculum pages | 7 live; owed by the taught subjects: none | ✅ |
-| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 193 gaps: check 84, placement 9, subday 79, year 21. | ❌ |
+| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 33 gaps: check 17, placement 5, subday 8, year 3. | ❌ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 
 Prepared work in lcs-stage-d/stage-f: none
@@ -100,14 +100,14 @@ Prepared work in lcs-stage-d/stage-f: none
 | Placement checks | 0 | ❌ |
 | Sub plans (Vertretung etc.) | whole days by grade: 0 | ❌ |
 | Checklist / curriculum pages | 0 live; owed by the taught subjects: no/lk20-matematikk | ❌ |
-| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.no.md) | ❌ |
+| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 206 gaps: check 38, placement 9, subday 147, year 12. | ❌ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 
 Prepared work in lcs-stage-d/stage-f: none
 
 ## Dutch (nl)
 
-**Not complete. Open: Breadth like English · Curriculum lines · Unit checks · Checks of the year · Placement checks · Sub plans · Checklist / curriculum pages · Year coverage**
+**Not complete. Open: Breadth like English · Curriculum lines · Unit checks · Checks of the year · Placement checks · Checklist / curriculum pages · Year coverage**
 
 | Content type | Measured | |
 |---|---|---|
@@ -118,9 +118,9 @@ Prepared work in lcs-stage-d/stage-f: none
 | Unit checks (live units with a check; preschool themes: observation checklist) | 0 of 47 | ❌ |
 | Checks of the year | 0 | ❌ |
 | Placement checks | 0 | ❌ |
-| Sub plans (Vertretung etc.) | whole days by grade: 0 | ❌ |
+| Sub plans (Vertretung etc.) | math 11 | ✅ |
 | Checklist / curriculum pages | 0 live; owed by the taught subjects: nl/kerndoelen-2026-rekenen-wiskunde | ❌ |
-| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.nl.md) | ❌ |
+| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 213 gaps: check 43, placement 9, subday 149, year 12. | ❌ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 
 Prepared work in lcs-stage-d/stage-f: none
@@ -256,7 +256,7 @@ Prepared work in lcs-stage-d/stage-f: none
 
 **Part 9 legal (read only for Part 9):** `DECISION-2026-11-14.md`, `FACTS.md`, `parent-note.en.md`, `privacy-policy-section.en.md`, `school-data-processing-agreement.en.md`
 
-**Unit coverage and gaps per language:** `COVERAGE.de.md`, `COVERAGE.en.md`, `COVERAGE.fr.md`, `COVERAGE.sv.md`, `GAPS.en.md`, `GAPS.sv.md`, `TEACHER-FINDINGS.sv.md`
+**Unit coverage and gaps per language:** `COVERAGE.de.md`, `COVERAGE.en.md`, `COVERAGE.fr.md`, `COVERAGE.nl.md`, `COVERAGE.no.md`, `COVERAGE.sv.md`, `GAPS.en.md`, `GAPS.sv.md`, `TEACHER-FINDINGS.sv.md`
 
 **Copyable briefs for a new language (adapt → notes → review → fix):** `ADAPT-BRIEF.de.kita-themen.md`, `ADAPT-BRIEF.de.literacy-vorschule.md`, `ADAPT-BRIEF.de.sachunterricht.md`, `ADAPT-BRIEF.de.vorschule-math.md`, `ADAPT-BRIEF.fr.math.md`, `ADAPT-BRIEF.nl.math.md`, `ADAPT-BRIEF.no.math.md`, `FIX-BRIEF.fr.math.md`, `NOTES-BRIEF.fr.math.md`, `NOTES-BRIEF.nl.math.md`, `NOTES-BRIEF.no.math.md`, `REVIEW-BRIEF.fr.math.md`, `REVIEW-FIX-BRIEF.nl.math.md`, `REVIEW-FIX-BRIEF.no.math.md`
 

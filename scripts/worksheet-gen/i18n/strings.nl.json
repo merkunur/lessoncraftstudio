@@ -5978,6 +5978,106 @@
     "title": "Mijn leerkaart: dit kan ik nu",
     "instruction": "Kleur het rondje bij elke zin en maak de zinnen over dit jaar af."
   },
+  "K-126": {
+    "title": "Dichtbij of ver weg? Getallen op de telrij",
+    "instruction": "Tel de stappen. Omcirkel het getal dat het dichtst bij het gele kaartje ligt.",
+    "printTitle": "Dichtbij of ver weg? Getallen op de telrij"
+  },
+  "K-127": {
+    "title": "Telt Beer goed? Fouten in de telrij",
+    "instruction": "Tel de rij. Omcirkel het kaartje dat verkeerd ligt.",
+    "printTitle": "Telt Beer goed? Fouten in de telrij"
+  },
+  "K-128": {
+    "title": "Klopt dat? Meer, minder of evenveel",
+    "instruction": "Kijk niet alleen naar de lange rij: tel! Klopt het wat Beer zegt?",
+    "printTitle": "Klopt dat? Meer, minder of evenveel"
+  },
+  "K-129": {
+    "title": "Het getal 0: niets, leeg, op",
+    "instruction": "Hoeveel zijn het er? Omcirkel het getal.",
+    "printTitle": "Het getal 0: niets, leeg, op"
+  },
+  "K-130": {
+    "title": "Is dat eerlijk verdeeld?",
+    "instruction": "Op één bord ligt te veel. Omcirkel dat bord.",
+    "printTitle": "Is dat eerlijk verdeeld?"
+  },
+  "K-131": {
+    "title": "Groot, groter: groeit alles mee?",
+    "instruction": "Klein, middelgroot of groot: omcirkel wat bij het dier past.",
+    "printTitle": "Groot, groter: groeit alles mee?"
+  },
+  "K-132": {
+    "title": "Het recept: voor één en voor twee",
+    "instruction": "Kijk naar het recept. Hoeveel heb je in totaal nodig? Omcirkel.",
+    "printTitle": "Het recept: voor één en voor twee"
+  },
+  "K-133": {
+    "title": "Welk kleed is groter? Oppervlakte vergelijken",
+    "instruction": "Tel de tegels. Schrijf 1 bij het kleinste kleed, dan 2 en 3.",
+    "printTitle": "Welk kleed is groter? Oppervlakte vergelijken"
+  },
+  "K-134": {
+    "title": "Hoog glas, breed glas: waar zit het meeste in?",
+    "instruction": "Het water gaat naar een ander glas. Klopt het wat je hoort?",
+    "printTitle": "Hoog glas, breed glas: waar zit het meeste in?"
+  },
+  "K-135": {
+    "title": "Zwaar of licht? Wegen met een balans",
+    "instruction": "Denk eerst na. Welke balans klopt? Omcirkel.",
+    "printTitle": "Zwaar of licht? Wegen met een balans"
+  },
+  "K-136": {
+    "title": "Hoe laat is het? Hele uren op de klok",
+    "instruction": "Kijk naar de wijzers. Omcirkel de wekker met dezelfde tijd.",
+    "printTitle": "Hoe laat is het? Hele uren op de klok"
+  },
+  "K-137": {
+    "title": "De kalender: hoeveel nachtjes slapen?",
+    "instruction": "Zoek het plaatje op de kalender. Welke datum? Hoeveel nachtjes?",
+    "printTitle": "De kalender: hoeveel nachtjes slapen?"
+  },
+  "K-138": {
+    "title": "Hoelang duurt het? Tijd meten",
+    "instruction": "Tel de klappen. Bij wie duurt het langer of korter?",
+    "printTitle": "Hoelang duurt het? Tijd meten"
+  },
+  "K-139": {
+    "title": "Winkeltje spelen: betaal met hele euro’s",
+    "instruction": "Met welke munten betaal je precies? Omcirkel.",
+    "printTitle": "Winkeltje spelen: betaal met hele euro’s"
+  },
+  "K-140": {
+    "title": "De speelgoedkast: wat staat er verkeerd?",
+    "instruction": "Twee dingen zijn omgewisseld. Omcirkel ze allebei in de rechterkast.",
+    "printTitle": "De speelgoedkast: wat staat er verkeerd?"
+  },
+  "K-106": {
+    "title": "Bouwkaarten: nabouwen met blokken",
+    "instruction": "Wat komt eerst? Schrijf 1, 2, 3, 4 en bouw het na.",
+    "printTitle": "Bouwkaarten: nabouwen met blokken"
+  },
+  "K-107": {
+    "title": "Vouwen en knippen met een vouwblaadje",
+    "instruction": "Knip en vouw open. Welke vorm zie je dan? Omcirkel.",
+    "printTitle": "Vouwen en knippen met een vouwblaadje"
+  },
+  "K-108": {
+    "title": "Spiegelen: kijk met een spiegeltje",
+    "instruction": "Is het goed gespiegeld? Kijk met het spiegeltje. Omcirkel de duim.",
+    "printTitle": "Spiegelen: kijk met een spiegeltje"
+  },
+  "K-109": {
+    "title": "Vormen leggen: welk stuk past?",
+    "instruction": "Leg de schaduw. Welk stuk is over? Omcirkel.",
+    "printTitle": "Vormen leggen: welk stuk past?"
+  },
+  "K-110": {
+    "title": "De dagplanning: wat doen we vandaag?",
+    "instruction": "Volg de pijl: wat komt ervoor of erna? Omcirkel.",
+    "printTitle": "De dagplanning: wat doen we vandaag?"
+  },
   "K-820": {
     "title": "Groter, kleiner of gelijk? Getallen vergelijken",
     "instruction": "Van klein naar groot: schrijf 1, 2 en 3.",
@@ -6064,9 +6164,9 @@
     "printTitle": "Versjes en aftelrijmpjes klappen"
   },
   "K-925": {
-    "title": "Een boek van voor naar achter: kaft, titel en schrijver",
+    "title": "Een boek bekijken: kaft, titel en schrijver",
     "instruction": "De oranje lijn wijst iets aan. Waar zie je wat ik zeg? Zet een kring.",
-    "printTitle": "Een boek van voor naar achter: kaft, titel en schrijver"
+    "printTitle": "Een boek bekijken: kaft, titel en schrijver"
   },
   "K-917": {
     "title": "Van links naar rechts, van boven naar beneden",
@@ -6109,9 +6209,9 @@
     "printTitle": "Mijn nieuwe woorden van deze week"
   },
   "K-905": {
-    "title": "Overal staat iets: letters en tekens om ons heen",
+    "title": "Overal staat iets: letters en tekens",
     "instruction": "Luister. Welk bord of pak helpt je? Zet een kring.",
-    "printTitle": "Overal staat iets: letters en tekens om ons heen"
+    "printTitle": "Overal staat iets: letters en tekens"
   },
   "K-879": {
     "title": "Een kaart voor iemand",
@@ -6170,7 +6270,7 @@
   "K-944": {
     "title": "Poppenkast: De Bremer stadsmuzikanten",
     "instruction": "Luister goed. Welk dier zegt dat? Kleur het rondje.",
-    "printTitle": "Poppenkast: De Bremer stadsmuzikanten"
+    "printTitle": "Poppenkast: De Bremer stadsmuzikanten"
   },
   "K-908": {
     "title": "Robottaal: het begin en de rest",
@@ -6193,9 +6293,9 @@
     "printTitle": "Zet de eerste letter erbij"
   },
   "K-927": {
-    "title": "De vertelhand: wie, waar en wat gebeurde er?",
+    "title": "De vertelhand: wie, waar en wat?",
     "instruction": "Vertel iets wat je hebt meegemaakt. Kleur een rondje bij elke vinger.",
-    "printTitle": "De vertelhand: wie, waar en wat gebeurde er?"
+    "printTitle": "De vertelhand: wie, waar en wat?"
   },
   "K-928": {
     "title": "Kijk eens wat ik heb: laten zien en vertellen",
@@ -6234,7 +6334,7 @@
   "K-935": {
     "title": "Lopen, sluipen, huppelen: doe het voor",
     "instruction": "Luister en doe mee. Wie ben je? Zet een kring om het dier.",
-    "printTitle": "Lopen, sluipen, huppelen: doe het voor"
+    "printTitle": "Lopen, sluipen, huppelen: doe het voor"
   },
   "K-937": {
     "title": "Maak de zin langer: waar, wanneer, waarom?",
@@ -6249,7 +6349,7 @@
   "K-946": {
     "title": "Plaatjes die iets uitleggen: bloem en boom",
     "instruction": "Luister naar de vraag. Welk deel is het? Zet een kring om het cijfer.",
-    "printTitle": "Plaatjes die iets uitleggen: bloem en boom"
+    "printTitle": "Plaatjes die iets uitleggen: bloem en boom"
   },
   "K-947": {
     "title": "Stap voor stap: een stappenplan",

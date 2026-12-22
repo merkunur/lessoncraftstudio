@@ -56,6 +56,7 @@ const FRESH_YEARS = new Set(readJson(path.join(__dirname, 'fresh-copies.json')).
 // the type has one (fresh-copies.json acrossYears): the same children come back to the type a few weeks or a year later
 const ACROSS = new Set(readJson(path.join(__dirname, 'fresh-copies.json')).acrossYears || []);
 // what a page itself prints as its direction, where it is not the type's first page's (page-instructions.js): "help the pig to the mud"
+const PAGE_TITLES = readJson(path.join(__dirname, 'page-titles.json')).titles;   // (with PRINTED: a lesson of the times of year names its own page, not the type's first one)
 const PRINTED = (() => { const f = path.join(__dirname, 'page-instructions.json'); return fs.existsSync(f) ? readJson(f) : {}; })();
 const lessonPages = (units) => { const out = new Set(); const add = (v) => { const x = v && (v.slug || v); if (typeof x === 'string') out.add(x); }; for (const u of units || []) for (const l of u.lessons || []) { for (const p of l.paper || []) for (const r of ['core', 'easy', 'hard']) add(p[r]); add(l.exit); } return out; };
 const skippedIn = (loc, grade, subject, slug) => { const s = SKIP_IN[loc + ' ' + grade + ' ' + subject]; return !!(s && s.has(slug)); };
@@ -176,7 +177,7 @@ function assemble(loc, opt = {}) {
       // script is shared with older lessons, a block that hands out fewer levels), over everything else
       const forPack = base && base.byPack && base.byPack[d.id];
       if (forPack) { Object.assign(sc, forPack); pagesScripted.add(b.point + ' #' + d.id); }
-      const block = { key: b.key, minutes: b.minutes, point: b.point, type: b.type, title: b.title || s.printTitle || s.title, instruction: (PRINTED[loc] || {})[core] || s.instruction, core };
+      const block = { key: b.key, minutes: b.minutes, point: b.point, type: b.type, title: b.title || (PRINTED[loc] && PAGE_TITLES[core]) || s.printTitle || s.title, instruction: (PRINTED[loc] || {})[core] || s.instruction, core };
       if (up) block.level = 'hard';
       const hard = up || b.spare ? null : pick('hard'), easy = b.spare ? null : pick(up ? 'core' : 'easy');
       if (b.spare && !b.together) bad(bw + ': a spare page, and no closing for the class (together)');

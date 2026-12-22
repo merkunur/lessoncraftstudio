@@ -9850,6 +9850,250 @@
   "2:read-nynorsk-text": {
    "none": "a text in nynorsk, the second written form of Norwegian; no other language is met",
    "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:near-and-far-numbers": {
+   "rows": [
+    {
+     "id": "2.MD.B.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds on a number line to 20 which number stands close to a given number and which far away, and counts the steps between them. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:find-the-counting-mistake": {
+   "rows": [
+    {
+     "id": "K.CC.B.4.a",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-MATH 1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child hears and sees that somebody counts wrong (a number left out, two numbers swapped, one thing counted twice), finds the mistake and puts it right.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:check-more-fewer-same": {
+   "rows": [
+    {
+     "id": "K.CC.C.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-MATH 4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child checks what somebody says about two groups (more, fewer, the same) by pairing or counting, also when the longer row has fewer.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:zero": {
+   "rows": [
+    {
+     "id": "K.CC.A.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child writes 0 for a set with nothing in it and for what is left when all are gone, and meets 0 at the end of a countdown.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:fair-shares": {
+   "rows": [
+    {
+     "id": "3.OA.A.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child shares up to ten things among two or three children, sees when a share is not fair and says what is left over. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:grows-along": {
+   "rows": [
+    {
+     "id": "1.G.A.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child links small, middle and big things that belong together (big animal, big hat) and says that more children get smaller pieces. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:recipe-for-two": {
+   "rows": [
+    {
+     "id": "K.OA.A.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "3.OA.A.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a picture recipe for one and finds how much is needed when it is made two or three times. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:compare-area": {
+   "rows": [
+    {
+     "id": "3.MD.C.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "2.G.A.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child compares two or three rugs by counting equal tiles and says which is the biggest, the smallest or the same size. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:pour-and-compare": {
+   "rows": [
+    {
+     "id": "K.MD.A.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-MATH 8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says whether the amount of water stays the same when it is poured into a taller or wider glass and measures with cups.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:weigh-with-a-balance": {
+   "rows": [
+    {
+     "id": "K.MD.A.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-MATH 8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a balance (heavier, lighter, the same), sees that big is not always heavy and weighs a thing with blocks.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:tell-full-hours": {
+   "rows": [
+    {
+     "id": "1.MD.B.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what shows the time and reads full hours from a clock with hands and from a digital alarm clock. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:simple-calendar": {
+   "none": "the Common Core and the C3 framework have no goal about reading a calendar",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:how-long-does-it-take": {
+   "rows": [
+    {
+     "id": "3.MD.A.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says which of two things takes longer and measures time with claps in a steady beat and with a sand timer. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:pay-with-whole-euros": {
+   "rows": [
+    {
+     "id": "2.MD.C.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child pays a price of whole units exactly with coins and notes and says whether there is enough money and how much is missing. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:what-is-in-the-wrong-place": {
+   "rows": [
+    {
+     "id": "K.G.A.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-MATH 10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares two cupboards and says what stands in the wrong place with above, below, next to and between.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:build-by-steps": {
+   "rows": [
+    {
+     "id": "K.G.B.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "1.G.A.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child builds a construction of blocks from a card, step by step, and says which blocks are needed. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:fold-and-cut-shapes": {
+   "rows": [
+    {
+     "id": "4.G.A.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says before unfolding which shape comes out when a paper square is folded, or folded and cut, and tries it. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:read-a-day-plan": {
+   "none": "the Common Core data goals of these grades count sorted things; none asks for reading a day plan or a table with words",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:draw-a-story-picture": {
+   "rows": [
+    {
+     "id": "SL.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a passage of a tale, chooses what must be seen, draws the picture with a foreground and a background and writes one sentence to it.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:art-materials-what-for": {
+   "none": "no visual arts standards are part of this registry, and no goal of reading, mathematics, science, social studies or health asks for knowing drawing and painting materials",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:collage-from-old-pictures": {
+   "none": "no visual arts standards are part of this registry, and no goal of reading, mathematics, science, social studies or health asks for a collage",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:photo-assignment": {
+   "none": "no visual arts standards are part of this registry, and no goal of reading, mathematics, science, social studies or health asks for taking photographs on purpose",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:pictures-then-and-now": {
+   "rows": [
+    {
+     "id": "D2.His.12.K-2",
+     "rel": "extends"
+    },
+    {
+     "id": "D2.His.10.3-5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child compares old and new pictures, tells what it sees from what it believes, asks a question about the old picture and tells a work of art from a documentary picture. A goal marked as prepared comes later or asks for more than this page. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:pictures-and-norms": {
+   "none": "no visual arts standards are part of this registry, and no goal of reading, social studies or health to grade 3 is about stereotypes in pictures",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:may-i-use-the-picture": {
+   "none": "no visual arts standards are part of this registry, and no goal of reading, mathematics, science, social studies or health asks for rights to pictures or naming a source",
+   "review": "crosswalk-new-4, 2026-12-22"
   }
  }
 }

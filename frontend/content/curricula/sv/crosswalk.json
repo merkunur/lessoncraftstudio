@@ -68,6 +68,26 @@
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
   },
+  "K:what-is-in-the-wrong-place": {
+   "rows": [
+    {
+     "id": "F.3.3",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "MA.1-3.3.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:compare-size-extremes": {
    "rows": [
     {
@@ -118,6 +138,21 @@
    ],
    "by": "authored"
   },
+  "K:grows-along": {
+   "rows": [
+    {
+     "id": "F.3.3",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:measurable-attributes": {
    "rows": [
     {
@@ -148,6 +183,26 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "K:compare-area": {
+   "rows": [
+    {
+     "id": "F.4.1",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "MA.4-6.3.2",
+     "rel": "prepares",
+     "grade": "4-6"
+    },
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
   },
   "K:compare-with-a-strip": {
    "rows": [
@@ -225,6 +280,26 @@
     },
     {
      "id": "LPFO.2.2.19",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:pour-and-compare": {
+   "rows": [
+    {
+     "id": "F.4.1",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "MA.1-3.3.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.18",
      "rel": "teaches",
      "grade": "P"
     }
@@ -501,7 +576,52 @@
    ],
    "by": "authored"
   },
+  "K:check-more-fewer-same": {
+   "rows": [
+    {
+     "id": "F.3.2",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "F.3.1",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "MA.1-3.1.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:count-out-n": {
+   "rows": [
+    {
+     "id": "F.3.2",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "MA.1-3.1.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:zero": {
    "rows": [
     {
      "id": "F.3.2",
@@ -680,6 +800,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:pay-with-whole-euros": {
+   "rows": [
+    {
+     "id": "F.3.2",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "SO.1-3.3.10",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:count-sides": {
    "rows": [
     {
@@ -831,6 +971,51 @@
    ],
    "by": "authored"
   },
+  "K:near-and-far-numbers": {
+   "rows": [
+    {
+     "id": "F.3.2",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "MA.1-3.1.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:find-the-counting-mistake": {
+   "rows": [
+    {
+     "id": "F.3.2",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "F.3.1",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "MA.1-3.1.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:ordinal-position": {
    "rows": [
     {
@@ -876,12 +1061,97 @@
    ],
    "by": "authored"
   },
+  "K:simple-calendar": {
+   "rows": [
+    {
+     "id": "F.3.3",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "MA.1-3.3.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:my-day": {
    "rows": [
     {
      "id": "F.3.3",
      "rel": "prepares",
      "grade": "F"
+    },
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:read-a-day-plan": {
+   "rows": [
+    {
+     "id": "F.3.3",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "MA.1-3.4.2",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:how-long-does-it-take": {
+   "rows": [
+    {
+     "id": "F.4.1",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "F.3.3",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "MA.1-3.3.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:tell-full-hours": {
+   "rows": [
+    {
+     "id": "F.3.3",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "MA.1-3.3.3",
+     "rel": "prepares",
+     "grade": "1-3"
     },
     {
      "id": "LPFO.2.2.18",
@@ -987,6 +1257,26 @@
    ],
    "by": "authored"
   },
+  "K:weigh-with-a-balance": {
+   "rows": [
+    {
+     "id": "F.4.1",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "MA.1-3.3.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:compare-capacity": {
    "rows": [
     {
@@ -1058,6 +1348,26 @@
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
   },
+  "K:build-by-steps": {
+   "rows": [
+    {
+     "id": "F.4.10",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "MA.1-3.2.4",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.25",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:combine-groups": {
    "rows": [
     {
@@ -1099,6 +1409,51 @@
      "id": "LPFO.2.2.17",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:fair-shares": {
+   "rows": [
+    {
+     "id": "F.3.2",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "F.3.1",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "MA.1-3.1.6",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:recipe-for-two": {
+   "rows": [
+    {
+     "id": "F.3.2",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "MA.1-3.1.6",
+     "rel": "prepares",
+     "grade": "1-3"
     },
     {
      "id": "LPFO.2.2.18",
@@ -1187,6 +1542,26 @@
     },
     {
      "id": "LPFO.2.2.17",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:fold-and-cut-shapes": {
+   "rows": [
+    {
+     "id": "F.3.3",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "MA.1-3.3.5",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.18",
      "rel": "teaches",
      "grade": "P"
     }
@@ -19322,6 +19697,41 @@
    ],
    "by": "authored"
   },
+  "2:draw-a-story-picture": {
+   "rows": [
+    {
+     "id": "BL.1-3.1.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "BL.1-3.2.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SV.1-3.1.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:art-materials-what-for": {
+   "rows": [
+    {
+     "id": "BL.1-3.2.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "BL.1-3.1.2",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:drawing": {
    "rows": [
     {
@@ -19331,6 +19741,61 @@
     },
     {
      "id": "SV.1-3.1.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:collage-from-old-pictures": {
+   "rows": [
+    {
+     "id": "BL.1-3.1.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:photo-assignment": {
+   "rows": [
+    {
+     "id": "BL.1-3.1.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "BL.1-3.2.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:pictures-and-norms": {
+   "rows": [
+    {
+     "id": "BL.1-3.3.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:may-i-use-the-picture": {
+   "rows": [
+    {
+     "id": "BL.1-3.1.5",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:pictures-then-and-now": {
+   "rows": [
+    {
+     "id": "BL.1-3.3.1",
      "rel": "teaches",
      "grade": "1-3"
     }

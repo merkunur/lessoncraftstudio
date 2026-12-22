@@ -1,6 +1,8 @@
 {
  "$comment": "languages whose substitute lessons take a copy that no lesson of the year hands out (assemble.js, 2026-12-22); years = one school year and subject of a language, \"fr 2 literacy\"",
- "locales": [],
+ "locales": [
+  "no"
+ ],
  "acrossYears": [
   "nl"
  ],

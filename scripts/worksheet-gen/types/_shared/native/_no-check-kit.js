@@ -7,6 +7,8 @@
  *
  *   batch({ 'K-397': { say: true, items: [...] } })
  *   an item: { q: 'Spørsmål?', s?: text the question is about, fig?: { key, html() }, pics: ['theme/noun=ordet', …] the right one first }
+ *            (say: 'f' = a card for children who do not read: the ear stands in the slot of the picture mark, lib/listen-marks.js)
+ *            kind?: a word for the kind of task (data-lcs-nckind): a part with the ruling mixKinds takes two different kinds
  *            or { …, right, wrong: [...], order?: [...] }  or { …, opts: [{ html, choice }] the right one first }: drawn options
  *   puslespill(kids, things, clues) solves a logic puzzle: an item whose clues leave more than one answer is refused at load
  */
@@ -16,6 +18,8 @@ const { grid, mirror, svg } = require('./_fr-check-kit.js');
 const CSS = `[data-dec] .nc-s{font-family:'Nunito',sans-serif;font-weight:700;font-size:15px;line-height:1.38;color:${KIT.INK};padding:6px 12px;border:2px solid #C8BFAE;border-radius:12px;background:#FFFDF8}
 [data-dec] .nc-q{font-family:'Nunito',sans-serif;font-weight:800;font-size:16px;line-height:1.3;color:${KIT.TEAL};display:flex;gap:6px;align-items:flex-start}
 [data-dec] .nc-q svg{flex:0 0 auto;margin-top:2px}
+[data-dec] .nc-q .ns-mark{flex:0 0 30px;width:30px;height:30px;display:flex;align-items:center;justify-content:center;line-height:0}
+[data-dec] .nc-q .ns-mark svg{margin-top:0}
 [data-dec] .nc-pics .dec-o{padding:3px 8px;border-radius:14px}
 [data-dec] .fc-grid{display:flex;flex-direction:column;gap:4px;align-self:flex-start;padding:6px;border:2px solid #C8BFAE;border-radius:12px;background:#FFFDF8}
 [data-dec] .fc-row{display:flex;gap:4px;align-items:stretch}
@@ -41,7 +45,7 @@ function card(rng, it, say) {
     : it.opts ? rng.shuffle(it.opts.map((o, i) => ({ html: o.html, choice: o.choice, ok: i === 0 })))
     : it.order ? it.order.map((t) => ({ text: t, ok: t === it.right })) : KIT.mix(rng, { text: it.right }, it.wrong.map((text) => ({ text })));
   const col = !it.pics && !it.opts && opts.some((o) => o.text.length > 18);
-  return KIT.card(`<div style="display:flex;flex-direction:column;gap:8px">${it.s ? `<div class="nc-s">${KIT.esc(it.s)}</div>` : ''}<div class="nc-q">${say ? EAR : ''}<span>${KIT.esc(it.q)}</span></div>${it.fig ? it.fig.html() : ''}<div class="dec-opts${it.pics || it.opts ? ' nc-pics' : ''}${col ? ' col' : ''}">${opts.map(KIT.opt).join('')}</div></div>`, `data-nc-item="${hash(keyOf(it))}"`);
+  return KIT.card(`<div style="display:flex;flex-direction:column;gap:8px">${it.s ? `<div class="nc-s">${KIT.esc(it.s)}</div>` : ''}<div class="nc-q"${say === 'f' ? ' style="align-items:center;gap:8px"' : ''}>${say === 'f' ? '<span class="ns-mark">' + EAR + '</span>' : say ? EAR : ''}<span>${KIT.esc(it.q)}</span></div>${it.fig ? it.fig.html() : ''}<div class="dec-opts${it.pics || it.opts ? ' nc-pics' : ''}${col ? ' col' : ''}">${opts.map(KIT.opt).join('')}</div></div>`, `data-nc-item="${hash(keyOf(it))}"${it.kind ? ` data-lcs-nckind="${it.kind}"` : ''}`);
 }
 function batch(defs) {
   const out = {};

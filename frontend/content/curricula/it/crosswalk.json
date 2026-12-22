@@ -31,6 +31,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:what-is-in-the-wrong-place": {
+   "rows": [
+    {
+     "id": "MAT.3.7",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "K:compare-size-extremes": {
    "rows": [
     {
@@ -56,12 +66,26 @@
    ],
    "by": "authored"
   },
+  "K:grows-along": {
+   "none": "no goal of class 3 is about two sizes that grow together; proportion comes in classes 4 and 5",
+   "by": "authored"
+  },
   "K:measurable-attributes": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:measure-fair": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:compare-area": {
+   "rows": [
+    {
+     "id": "MAT.5.19",
+     "rel": "prepares",
+     "grade": "4-5"
+    }
+   ],
    "by": "authored"
   },
   "K:compare-with-a-strip": {
@@ -84,6 +108,16 @@
   },
   "K:which-holds-more": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:pour-and-compare": {
+   "rows": [
+    {
+     "id": "MAT.3.14",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "K:patterns": {
@@ -211,10 +245,30 @@
    ],
    "by": "authored"
   },
+  "K:check-more-fewer-same": {
+   "rows": [
+    {
+     "id": "MAT.3.2",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "K:count-out-n": {
    "rows": [
     {
      "id": "MAT.3.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:zero": {
+   "rows": [
+    {
+     "id": "MAT.3.2",
      "rel": "prepares",
      "grade": "1-3"
     }
@@ -285,6 +339,16 @@
   },
   "K:name-the-coins": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:pay-with-whole-euros": {
+   "rows": [
+    {
+     "id": "MAT.3.5",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "K:count-sides": {
@@ -376,6 +440,26 @@
    ],
    "by": "authored"
   },
+  "K:near-and-far-numbers": {
+   "rows": [
+    {
+     "id": "MAT.3.2",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:find-the-counting-mistake": {
+   "rows": [
+    {
+     "id": "MAT.3.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "K:ordinal-position": {
    "rows": [
     {
@@ -401,8 +485,63 @@
    ],
    "by": "authored"
   },
+  "K:simple-calendar": {
+   "rows": [
+    {
+     "id": "STO.3.5",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "K:my-day": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:read-a-day-plan": {
+   "rows": [
+    {
+     "id": "MAT.3.13",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "STO.3.7",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:how-long-does-it-take": {
+   "rows": [
+    {
+     "id": "STO.3.4",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.14",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:tell-full-hours": {
+   "rows": [
+    {
+     "id": "STO.3.5",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.14",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "K:tally-marks": {
@@ -449,6 +588,16 @@
    ],
    "by": "authored"
   },
+  "K:weigh-with-a-balance": {
+   "rows": [
+    {
+     "id": "MAT.3.14",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "K:compare-capacity": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -477,6 +626,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:build-by-steps": {
+   "rows": [
+    {
+     "id": "MAT.3.10",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "K:combine-groups": {
    "rows": [
     {
@@ -501,6 +660,26 @@
     },
     {
      "id": "MAT.3.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:fair-shares": {
+   "rows": [
+    {
+     "id": "MAT.3.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:recipe-for-two": {
+   "rows": [
+    {
+     "id": "MAT.3.3",
      "rel": "prepares",
      "grade": "1-3"
     }
@@ -547,6 +726,16 @@
      "id": "MAT.3.9",
      "rel": "prepares",
      "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:fold-and-cut-shapes": {
+   "rows": [
+    {
+     "id": "MAT.5.10",
+     "rel": "prepares",
+     "grade": "4-5"
     }
    ],
    "by": "authored"
@@ -10193,6 +10382,26 @@
    ],
    "by": "authored"
   },
+  "2:draw-a-story-picture": {
+   "rows": [
+    {
+     "id": "ART.5.1",
+     "rel": "prepares",
+     "grade": "4-5"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:art-materials-what-for": {
+   "rows": [
+    {
+     "id": "ART.5.3",
+     "rel": "prepares",
+     "grade": "4-5"
+    }
+   ],
+   "by": "authored"
+  },
   "2:drawing": {
    "rows": [
     {
@@ -10204,6 +10413,54 @@
      "id": "ITA.3.15",
      "rel": "teaches",
      "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:collage-from-old-pictures": {
+   "rows": [
+    {
+     "id": "ART.5.2",
+     "rel": "prepares",
+     "grade": "4-5"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:photo-assignment": {
+   "rows": [
+    {
+     "id": "ART.5.3",
+     "rel": "prepares",
+     "grade": "4-5"
+    },
+    {
+     "id": "TEC.5.1",
+     "rel": "prepares",
+     "grade": "4-5"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:pictures-and-norms": {
+   "none": "the art goals of class 5 look at line, colour and style; no goal of these classes is about norms and stereotypes in pictures",
+   "by": "authored"
+  },
+  "3:may-i-use-the-picture": {
+   "none": "no goal of classes 3 or 5 names the right to a picture or its source",
+   "by": "authored"
+  },
+  "3:pictures-then-and-now": {
+   "rows": [
+    {
+     "id": "STO.3.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ART.5.8",
+     "rel": "prepares",
+     "grade": "4-5"
     }
    ],
    "by": "authored"

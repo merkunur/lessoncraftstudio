@@ -31,6 +31,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:what-is-in-the-wrong-place": {
+   "rows": [
+    {
+     "id": "MA.1-2.S3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:compare-size-extremes": {
    "rows": [
     {
@@ -56,12 +66,32 @@
    ],
    "by": "authored"
   },
+  "K:grows-along": {
+   "rows": [
+    {
+     "id": "MA.1-2.S1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:measurable-attributes": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:measure-fair": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:compare-area": {
+   "rows": [
+    {
+     "id": "MA.1-2.T10",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "K:compare-with-a-strip": {
@@ -84,6 +114,21 @@
   },
   "K:which-holds-more": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:pour-and-compare": {
+   "rows": [
+    {
+     "id": "MA.1-2.S3",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "MA.1-2.T10",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "K:patterns": {
@@ -195,7 +240,27 @@
    ],
    "by": "authored"
   },
+  "K:check-more-fewer-same": {
+   "rows": [
+    {
+     "id": "MA.1-2.S2",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:count-out-n": {
+   "rows": [
+    {
+     "id": "MA.1-2.S2",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:zero": {
    "rows": [
     {
      "id": "MA.1-2.S2",
@@ -269,6 +334,16 @@
   },
   "K:name-the-coins": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:pay-with-whole-euros": {
+   "rows": [
+    {
+     "id": "MA.1-2.S2",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "K:count-sides": {
@@ -345,6 +420,26 @@
    ],
    "by": "authored"
   },
+  "K:near-and-far-numbers": {
+   "rows": [
+    {
+     "id": "MA.1-2.S2",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:find-the-counting-mistake": {
+   "rows": [
+    {
+     "id": "MA.1-2.S2",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:ordinal-position": {
    "rows": [
     {
@@ -365,8 +460,58 @@
    ],
    "by": "authored"
   },
+  "K:simple-calendar": {
+   "rows": [
+    {
+     "id": "MA.1-2.S3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:my-day": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:read-a-day-plan": {
+   "rows": [
+    {
+     "id": "MA.1-2.T11",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "MA.1-2.S4",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:how-long-does-it-take": {
+   "rows": [
+    {
+     "id": "MA.1-2.S3",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "MA.1-2.T10",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:tell-full-hours": {
+   "rows": [
+    {
+     "id": "MA.1-2.S3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "K:tally-marks": {
@@ -399,6 +544,21 @@
    "by": "authored"
   },
   "K:heavy-light": {
+   "rows": [
+    {
+     "id": "MA.1-2.S3",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "MA.1-2.T10",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:weigh-with-a-balance": {
    "rows": [
     {
      "id": "MA.1-2.S3",
@@ -446,6 +606,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:build-by-steps": {
+   "rows": [
+    {
+     "id": "MA.1-2.S3",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "MA.1-2.T12",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:combine-groups": {
    "rows": [
     {
@@ -470,6 +645,31 @@
     },
     {
      "id": "MA.1-2.T7",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:fair-shares": {
+   "rows": [
+    {
+     "id": "MA.1-2.S2",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "MA.1-2.T7",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:recipe-for-two": {
+   "rows": [
+    {
+     "id": "MA.1-2.S2",
      "rel": "prepares",
      "grade": "1-2"
     }
@@ -506,6 +706,16 @@
    "by": "authored"
   },
   "K:compose-shapes": {
+   "rows": [
+    {
+     "id": "MA.1-2.S3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:fold-and-cut-shapes": {
    "rows": [
     {
      "id": "MA.1-2.S3",
@@ -10587,6 +10797,36 @@
    ],
    "by": "authored"
   },
+  "2:draw-a-story-picture": {
+   "rows": [
+    {
+     "id": "KU.1-2.T3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "KU.1-2.T7",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:art-materials-what-for": {
+   "rows": [
+    {
+     "id": "KU.1-2.T4",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "KU.1-2.T7",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:drawing": {
    "rows": [
     {
@@ -10603,6 +10843,71 @@
      "id": "AI.1-2.S3",
      "rel": "teaches",
      "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:collage-from-old-pictures": {
+   "rows": [
+    {
+     "id": "KU.1-2.T3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "KU.1-2.T4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:photo-assignment": {
+   "rows": [
+    {
+     "id": "KU.3-6.T4",
+     "rel": "teaches",
+     "grade": "3-6"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:pictures-and-norms": {
+   "rows": [
+    {
+     "id": "KU.3-6.T10",
+     "rel": "teaches",
+     "grade": "3-6"
+    },
+    {
+     "id": "KU.3-6.T6",
+     "rel": "prepares",
+     "grade": "3-6"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:may-i-use-the-picture": {
+   "rows": [
+    {
+     "id": "AI.3-6.T12",
+     "rel": "teaches",
+     "grade": "3-6"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:pictures-then-and-now": {
+   "rows": [
+    {
+     "id": "KU.3-6.T7",
+     "rel": "teaches",
+     "grade": "3-6"
+    },
+    {
+     "id": "KU.3-6.T8",
+     "rel": "teaches",
+     "grade": "3-6"
     }
    ],
    "by": "authored"

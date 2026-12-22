@@ -16,7 +16,7 @@ module.exports = {
   letters: 'a-zæøåéèêòôó',
   generic: generic(['tavle', 'tavla', 'tavlen', 'papir', 'papiret', 'ark', 'arket', 'blyant', 'blyanter', 'blyanten', 'fargeblyant', 'fargeblyanter', 'penn', 'penner', 'tusj', 'tusjer', 'fargestift', 'fargestifter', 'viskelær',
     'bok', 'bøker', 'boka', 'skrivebok', 'stol', 'stoler', 'pult', 'pulter', 'pulten', 'bord', 'dør', 'dører', 'vindu', 'vinduer', 'klokke', 'klokka', 'klokken', 'kalender', 'linjal', 'linjaler', 'saks', 'sakser', 'lim',
-    'bokhylle', 'hånd', 'hender', 'finger', 'fingre', 'tommel', 'munn', 'leppe', 'lepper', 'tann', 'tenner', 'tunge', 'øye', 'øyne', 'øre', 'ører', 'hake', 'arm', 'armer', 'kne', 'knær', 'hode', 'kropp', 'fot', 'føtter']),
+    'bokhylle', 'hånd', 'hender', 'finger', 'fingre', 'tommel', 'munn', 'leppe', 'lepper', 'tann', 'tenner', 'tunge', 'øye', 'øyne', 'øre', 'ører', 'hake', 'arm', 'armer', 'kne', 'knær', 'hode', 'kropp', 'fot', 'føtter', 'kloss', 'klosser']),
   direction: new Set(['sirkel', 'sirkler', 'ring', 'ringer', 'kvadrat', 'kvadrater', 'rektangel', 'rektangler', 'trekant', 'trekanter', 'rombe', 'bokstav', 'bokstaver', 'rute', 'ruter', 'boks', 'bokser', 'eske', 'esker', 'kort',
     'nøkkel', 'kryss', 'puslespill', 'familie', 'familier', 'linje', 'linjer', 'prikk', 'prikker', 'side', 'sider', 'bilde', 'bilder', 'ord', 'tall', 'vekt', 'vekter', 'trapp', 'tre', 'trær', 'flagg', 'hylle', 'kompass', 'kube',
     'kuber', 'terning', 'terninger', 'hjerte', 'hjerter', 'speil', 'hus', 'sklie', 'oransje', 'vann', 'plante', 'planter', 'blad', 'blader', 'gutt', 'jente', 'baby', 'bror', 'søster', 'mamma', 'pappa', 'mor', 'far', 'bestemor',
@@ -26,7 +26,20 @@ module.exports = {
     // library entries that are Norwegian verbs or colours of the directions
     'lese', 'skrive', 'tegne', 'male', 'gå', 'hoppe', 'løpe', 'stå', 'sitte', 'spise', 'leke', 'synge', 'telle', 'sove', 'drikke', 'rød', 'blå', 'grønn', 'gul', 'svart', 'hvit', 'rosa', 'lilla', 'brun', 'grå']),
   // words of every script that are spelled like a library picture; only this form is let through, never the rest of the entry
-  homographs: new Set(['skje', 'timer', 'pass', 'rør', 'lime', 'koster', 'husker', 'huske', 'elev', 'elever']),
-  examples: {},
-  drawn: {},
+  homographs: new Set(['skje', 'timer', 'pass', 'rør', 'lime', 'koster', 'husker', 'huske', 'elev', 'elever', 'regn', 'telt', 'ender', 'høy']),
+  examples: {
+    'K:position-words': { tau: 'a rope laid in a ring on the floor, used before the page' },
+    '1:coins': { lommebok: 'the frame round each group of coins; the page itself says «pung», which no Norwegian teacher reads aloud (review 2026-12-22)' },
+    '1:make-10': { kopp: 'the cup that hides some of ten blocks on the table; the page prints the word too' },
+    'K:shadow-closure': { lampe: 'the lamp of the classroom that makes the shadow of a hand' },
+  },
+  drawn: {
+    'G2-244': ['kurv', 'kurver', 'kurven', 'kurvene'], // the two baskets the shapes are sorted into
+    'G1-422': ['gjerde', 'gjerder'], // the barriers that close a street of the maze
+    'G2-216': ['kurv', 'kurver', 'kurven', 'kurvene'], // the baskets the pile is shared between
+    'G3-309': ['kurv', 'kurver', 'kurven', 'kurvene'],
+    'G2-291': ['prislapp', 'prislapper'], // the price tags under the things
+    'G2-292': ['prislapp', 'prislapper'],
+    'G2-293': ['prislapp', 'prislapper'],
+  },
 };

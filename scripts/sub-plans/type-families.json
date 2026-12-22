@@ -1285,9 +1285,6 @@
   "G2-233": {
    "family": "fractions"
   },
-  "G2-234": {
-   "family": "fractions"
-  },
   "G2-235": {
    "family": "measurement"
   },
@@ -2140,9 +2137,18 @@
   "G2-755": {
    "family": "science-sequence"
   },
+  "G2-872": {
+   "family": "spelling-rules"
+  },
+  "G2-873": {
+   "family": "syllable-split"
+  },
   "G2-887": {
    "family": "reading-comprehension",
    "kind": "lesson"
+  },
+  "G2-892": {
+   "family": "question-words"
   },
   "G2-900": {
    "family": "science-sort"
@@ -2168,6 +2174,43 @@
   },
   "G3-034": {
    "family": "story-sequencing"
+  },
+  "G3-051": {
+   "family": "phonological-awareness"
+  },
+  "G3-052": {
+   "family": "sentence-building"
+  },
+  "G3-053": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-054": {
+   "family": "verb-forms"
+  },
+  "G3-056": {
+   "family": "word-classes"
+  },
+  "G3-057": {
+   "family": "singular-plural"
+  },
+  "G3-058": {
+   "family": "cursive-writing"
+  },
+  "G3-059": {
+   "family": "spelling-rules"
+  },
+  "G3-060": {
+   "family": "verb-forms"
+  },
+  "G3-061": {
+   "family": "verb-forms"
+  },
+  "G3-062": {
+   "family": "spelling-rules"
+  },
+  "G3-063": {
+   "family": "synonyms"
   },
   "G3-215": {
    "family": "science-match"
@@ -2497,6 +2540,9 @@
   "G3-399": {
    "family": "word-parts"
   },
+  "G3-401": {
+   "family": "cursive-writing"
+  },
   "G3-402": {
    "family": "multiplication-tables"
   },
@@ -2521,8 +2567,23 @@
   "G3-422": {
    "family": "science-match"
   },
+  "G3-436": {
+   "family": "spelling-rules"
+  },
   "G3-442": {
    "family": "odd-one-out"
+  },
+  "G3-446": {
+   "family": "word-parts"
+  },
+  "G3-450": {
+   "family": "word-parts"
+  },
+  "G3-451": {
+   "family": "capitals-punctuation"
+  },
+  "G3-452": {
+   "family": "verb-forms"
   },
   "G3-465": {
    "family": "reading-comprehension",
@@ -2686,6 +2747,10 @@
   "G3-569": {
    "family": "story-sequencing"
   },
+  "G3-576": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
   "G3-604": {
    "family": "healthy-habits"
   },
@@ -2837,9 +2902,16 @@
    "family": "reading-comprehension",
    "kind": "lesson"
   },
+  "G3-672": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
   "G3-673": {
    "family": "reading-comprehension",
    "kind": "lesson"
+  },
+  "G3-679": {
+   "family": "feelings"
   },
   "G3-692": {
    "family": "feelings"
@@ -3069,6 +3141,23 @@
   },
   "G3-972": {
    "family": "alphabetical-order"
+  },
+  "G3-973": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-974": {
+   "family": "animal-fact-file"
+  },
+  "G3-975": {
+   "family": "maps"
+  },
+  "G3-977": {
+   "family": "cloze"
+  },
+  "G3-978": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
   },
   "K-002": {
    "family": "counting-pictures"

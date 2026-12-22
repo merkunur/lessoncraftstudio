@@ -31,6 +31,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:what-is-in-the-wrong-place": {
+   "rows": [
+    {
+     "id": "F2.SPC.5.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F3.SPC.3.G1.4",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "K:compare-size-extremes": {
    "rows": [
     {
@@ -61,12 +76,26 @@
    ],
    "by": "authored"
   },
+  "K:grows-along": {
+   "none": "no content of preschool to 3rd grade is about two sizes that grow together",
+   "by": "authored"
+  },
   "K:measurable-attributes": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:measure-fair": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:compare-area": {
+   "rows": [
+    {
+     "id": "F2.SPC.6.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "K:compare-with-a-strip": {
@@ -94,6 +123,21 @@
   },
   "K:which-holds-more": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:pour-and-compare": {
+   "rows": [
+    {
+     "id": "F2.SPC.6.GP3.4",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F3.SPC.14.G2.2",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "K:patterns": {
@@ -236,6 +280,21 @@
    ],
    "by": "authored"
   },
+  "K:check-more-fewer-same": {
+   "rows": [
+    {
+     "id": "F2.SPC.4.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.SPC.4.GP3.5",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
+   "by": "authored"
+  },
   "K:count-out-n": {
    "rows": [
     {
@@ -247,6 +306,21 @@
      "id": "F2.SPC.4.GP3.2",
      "rel": "teaches",
      "grade": "P3"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:zero": {
+   "rows": [
+    {
+     "id": "F2.SPC.4.GP3.4",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F3.SPC.9.G1.2",
+     "rel": "prepares",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -325,6 +399,16 @@
   },
   "K:name-the-coins": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:pay-with-whole-euros": {
+   "rows": [
+    {
+     "id": "F2.SPC.4.GP3.9",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "K:count-sides": {
@@ -426,6 +510,31 @@
    ],
    "by": "authored"
   },
+  "K:near-and-far-numbers": {
+   "rows": [
+    {
+     "id": "F3.SPC.10.G2.2",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:find-the-counting-mistake": {
+   "rows": [
+    {
+     "id": "F2.SPC.4.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F3.SPC.9.G1.1",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "K:ordinal-position": {
    "rows": [
     {
@@ -461,8 +570,58 @@
    ],
    "by": "authored"
   },
+  "K:simple-calendar": {
+   "rows": [
+    {
+     "id": "F2.SPC.6.GP3.6",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F3.SPC.15.G2.1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:my-day": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:read-a-day-plan": {
+   "rows": [
+    {
+     "id": "F2.SPC.7.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F3.SPC.15.G2.1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:how-long-does-it-take": {
+   "rows": [
+    {
+     "id": "F2.SPC.6.GP3.6",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:tell-full-hours": {
+   "rows": [
+    {
+     "id": "F2.SPC.6.GP3.6",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "K:tally-marks": {
@@ -519,6 +678,21 @@
    ],
    "by": "authored"
   },
+  "K:weigh-with-a-balance": {
+   "rows": [
+    {
+     "id": "F2.SPC.6.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F3.SPC.14.G2.2",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:compare-capacity": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -544,6 +718,21 @@
   },
   "K:name-solid-shapes": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:build-by-steps": {
+   "rows": [
+    {
+     "id": "F2.SPC.5.GP3.5",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F3.SPC.12.G2.1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "K:combine-groups": {
@@ -572,6 +761,36 @@
      "id": "F3.SPC.10.G1.1",
      "rel": "prepares",
      "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:fair-shares": {
+   "rows": [
+    {
+     "id": "F2.SPC.4.GP3.8",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F3.SPC.11.G2.4",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:recipe-for-two": {
+   "rows": [
+    {
+     "id": "F2.SPC.4.GP3.8",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F3.SPC.11.G2.1",
+     "rel": "prepares",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -631,6 +850,21 @@
      "id": "F3.SPC.13.G1.1",
      "rel": "prepares",
      "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:fold-and-cut-shapes": {
+   "rows": [
+    {
+     "id": "F2.SPC.5.GP3.7",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.SPC.5.GP3.5",
+     "rel": "prepares",
+     "grade": "P3"
     }
    ],
    "by": "authored"
@@ -10703,6 +10937,26 @@
    ],
    "by": "authored"
   },
+  "2:draw-a-story-picture": {
+   "rows": [
+    {
+     "id": "F3.LEN.22.G2.4",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:art-materials-what-for": {
+   "rows": [
+    {
+     "id": "F3.LEN.19.G1.2",
+     "rel": "extends",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "2:drawing": {
    "rows": [
     {
@@ -10716,6 +10970,43 @@
      "grade": "2"
     }
    ],
+   "by": "authored"
+  },
+  "2:collage-from-old-pictures": {
+   "rows": [
+    {
+     "id": "F4.LEN.17.G3.3",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:photo-assignment": {
+   "none": "no content of grades 3 and 4 asks for taking photographs; photos are named only as pictures to look at or to use",
+   "by": "authored"
+  },
+  "3:pictures-and-norms": {
+   "rows": [
+    {
+     "id": "F4.ENS.18.G3.1",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "F4.ENS.12.G3.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:may-i-use-the-picture": {
+   "none": "no content of grade 3 is about the right to a picture or naming its source",
+   "by": "authored"
+  },
+  "3:pictures-then-and-now": {
+   "none": "no content of grade 3 asks for telling what is seen from what is believed in old and new pictures",
    "by": "authored"
   },
   "K:same-different-visual": {

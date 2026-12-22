@@ -36,6 +36,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:what-is-in-the-wrong-place": {
+   "rows": [
+    {
+     "id": "EF01MA12",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "K:compare-size-extremes": {
    "rows": [
     {
@@ -71,12 +81,42 @@
    ],
    "by": "authored"
   },
+  "K:grows-along": {
+   "rows": [
+    {
+     "id": "EI03ET01",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "EF01MA09",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "K:measurable-attributes": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:measure-fair": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:compare-area": {
+   "rows": [
+    {
+     "id": "EI03ET01",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "EF03MA21",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "K:compare-with-a-strip": {
@@ -104,6 +144,21 @@
   },
   "K:which-holds-more": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:pour-and-compare": {
+   "rows": [
+    {
+     "id": "EI03ET01",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "EF01MA15",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "K:patterns": {
@@ -256,6 +311,16 @@
    ],
    "by": "authored"
   },
+  "K:check-more-fewer-same": {
+   "rows": [
+    {
+     "id": "EF01MA03",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "K:count-out-n": {
    "rows": [
     {
@@ -265,6 +330,21 @@
     },
     {
      "id": "EF01MA01",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:zero": {
+   "rows": [
+    {
+     "id": "EI03ET07",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "EF01MA04",
      "rel": "prepares",
      "grade": "1"
     }
@@ -352,6 +432,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:pay-with-whole-euros": {
+   "rows": [
+    {
+     "id": "EF01MA19",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "K:count-sides": {
    "rows": [
     {
@@ -436,6 +526,31 @@
    ],
    "by": "authored"
   },
+  "K:near-and-far-numbers": {
+   "rows": [
+    {
+     "id": "EF01MA05",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:find-the-counting-mistake": {
+   "rows": [
+    {
+     "id": "EI03ET07",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "EF01MA10",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "K:ordinal-position": {
    "rows": [
     {
@@ -456,8 +571,63 @@
    ],
    "by": "authored"
   },
+  "K:simple-calendar": {
+   "rows": [
+    {
+     "id": "EF01MA17",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "EF01MA18",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "K:my-day": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:read-a-day-plan": {
+   "rows": [
+    {
+     "id": "EF01MA16",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "EF01MA21",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:how-long-does-it-take": {
+   "rows": [
+    {
+     "id": "EF02MA19",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:tell-full-hours": {
+   "rows": [
+    {
+     "id": "EF01MA16",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "EF02MA19",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "K:tally-marks": {
@@ -519,6 +689,21 @@
    ],
    "by": "authored"
   },
+  "K:weigh-with-a-balance": {
+   "rows": [
+    {
+     "id": "EI03ET01",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "EF01MA15",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "K:compare-capacity": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -552,6 +737,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:build-by-steps": {
+   "none": "the preschool goals and the skills of the first years ask for naming and comparing solids; none asks for building from a card in steps",
+   "by": "authored"
+  },
   "K:combine-groups": {
    "rows": [
     {
@@ -578,6 +767,26 @@
      "id": "EF01MA08",
      "rel": "prepares",
      "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:fair-shares": {
+   "rows": [
+    {
+     "id": "EF02MA08",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:recipe-for-two": {
+   "rows": [
+    {
+     "id": "EF02MA07",
+     "rel": "prepares",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -622,6 +831,16 @@
      "id": "EF01MA14",
      "rel": "prepares",
      "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:fold-and-cut-shapes": {
+   "rows": [
+    {
+     "id": "EF04MA19",
+     "rel": "prepares",
+     "grade": "4"
     }
    ],
    "by": "authored"
@@ -10824,6 +11043,31 @@
    ],
    "by": "authored"
   },
+  "2:draw-a-story-picture": {
+   "rows": [
+    {
+     "id": "EF15AR04",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "EF15AR02",
+     "rel": "teaches",
+     "grade": "1-5"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:art-materials-what-for": {
+   "rows": [
+    {
+     "id": "EF15AR04",
+     "rel": "teaches",
+     "grade": "1-5"
+    }
+   ],
+   "by": "authored"
+  },
   "2:drawing": {
    "rows": [
     {
@@ -10835,6 +11079,65 @@
      "id": "EF15AR06",
      "rel": "prepares",
      "grade": "1-5"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:collage-from-old-pictures": {
+   "rows": [
+    {
+     "id": "EF15AR04",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "EF15AR06",
+     "rel": "prepares",
+     "grade": "1-5"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:photo-assignment": {
+   "rows": [
+    {
+     "id": "EF15AR26",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "EF15AR04",
+     "rel": "teaches",
+     "grade": "1-5"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:pictures-and-norms": {
+   "rows": [
+    {
+     "id": "EF03LP19",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:may-i-use-the-picture": {
+   "none": "no skill of these years names the right to a picture or its source",
+   "by": "authored"
+  },
+  "3:pictures-then-and-now": {
+   "rows": [
+    {
+     "id": "EF15AR01",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "EF02GE05",
+     "rel": "extends",
+     "grade": "2"
     }
    ],
    "by": "authored"

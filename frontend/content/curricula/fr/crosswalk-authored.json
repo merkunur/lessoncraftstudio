@@ -15506,6 +15506,260 @@
   "2:words-do-something": {
    "none": "its goal stands in the moral and civic education programme of this registry, which is mapped in a file of its own; the French programme for CE1 does not ask how words work on another person",
    "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:near-and-far-numbers": {
+   "rows": [
+    {
+     "id": "M.CP.8",
+     "rel": "prepares"
+    },
+    {
+     "id": "M.CP.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds on a number line to 20 which number stands close to a given number and which far away, and counts the steps between them. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:find-the-counting-mistake": {
+   "rows": [
+    {
+     "id": "MM.M5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child hears and sees that somebody counts wrong (a number left out, two numbers swapped, one thing counted twice), finds the mistake and puts it right. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:check-more-fewer-same": {
+   "rows": [
+    {
+     "id": "MM.M5.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child checks what somebody says about two groups (more, fewer, the same) by pairing or counting, also when the longer row has fewer. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:zero": {
+   "rows": [
+    {
+     "id": "MM.M5.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child writes 0 for a set with nothing in it and for what is left when all are gone, and meets 0 at the end of a countdown.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:fair-shares": {
+   "rows": [
+    {
+     "id": "MM.M5.22",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.31",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child shares up to ten things among two or three children, sees when a share is not fair and says what is left over. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:grows-along": {
+   "none": "no goal of the last kindergarten year or of the first classes is about two sizes that grow together; proportion comes later",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:recipe-for-two": {
+   "rows": [
+    {
+     "id": "MM.M5.21",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.31",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a picture recipe for one and finds how much is needed when it is made two or three times. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:compare-area": {
+   "none": "the programmes from kindergarten to CE2 compare lengths, masses and capacities; area comes after CE2",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:pour-and-compare": {
+   "rows": [
+    {
+     "id": "M.CE2.51",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says whether the amount of water stays the same when it is poured into a taller or wider glass and measures with cups. A goal marked as prepared comes later or asks for more than this page. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:weigh-with-a-balance": {
+   "rows": [
+    {
+     "id": "MM.M5.32",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M4.24",
+     "rel": "extends"
+    },
+    {
+     "id": "M.CP.40",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a balance (heavier, lighter, the same), sees that big is not always heavy and weighs a thing with blocks. A goal marked as prepared comes later or asks for more than this page. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:tell-full-hours": {
+   "rows": [
+    {
+     "id": "M.CP.46",
+     "rel": "prepares"
+    },
+    {
+     "id": "HG.CP.H2.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what shows the time and reads full hours from a clock with hands and from a digital alarm clock. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:simple-calendar": {
+   "rows": [
+    {
+     "id": "HG.CP.H2.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds today, a day and a date on a week and a month calendar and counts how many sleeps are left. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:how-long-does-it-take": {
+   "rows": [
+    {
+     "id": "HG.CP.H2.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says which of two things takes longer and measures time with claps in a steady beat and with a sand timer. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:pay-with-whole-euros": {
+   "rows": [
+    {
+     "id": "M.CP.44",
+     "rel": "prepares"
+    },
+    {
+     "id": "M.CP.45",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child pays a price of whole units exactly with coins and notes and says whether there is enough money and how much is missing. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:what-is-in-the-wrong-place": {
+   "rows": [
+    {
+     "id": "M.CP.60",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child compares two cupboards and says what stands in the wrong place with above, below, next to and between. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:build-by-steps": {
+   "rows": [
+    {
+     "id": "MM.M5.26",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.63",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child builds a construction of blocks from a card, step by step, and says which blocks are needed. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:fold-and-cut-shapes": {
+   "rows": [
+    {
+     "id": "M.CE2.72",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says before unfolding which shape comes out when a paper square is folded, or folded and cut, and tries it. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:read-a-day-plan": {
+   "rows": [
+    {
+     "id": "HG.CP.H2.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a day plan and a simple week table: what comes first, what comes next and on which day. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:draw-a-story-picture": {
+   "none": "the programme for arts plastiques is not part of this registry, and the French programme for CE1 does not ask for a picture drawn to a tale",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:art-materials-what-for": {
+   "none": "the programme for arts plastiques is not part of this registry, and no goal of its other subjects asks for knowing drawing and painting materials",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:collage-from-old-pictures": {
+   "none": "the programme for arts plastiques is not part of this registry, and no goal of its other subjects asks for a collage",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:photo-assignment": {
+   "none": "the programme for arts plastiques is not part of this registry, and no goal of its other subjects asks for taking photographs on purpose",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:pictures-then-and-now": {
+   "rows": [
+    {
+     "id": "HG.CE1.H3.2",
+     "rel": "extends"
+    },
+    {
+     "id": "HG.CE2.H1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child compares old and new pictures, tells what it sees from what it believes, asks a question about the old picture and tells a work of art from a documentary picture. A goal marked as prepared comes later or asks for more than this page. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:may-i-use-the-picture": {
+   "none": "the programme for arts plastiques is not part of this registry, and no goal of its other subjects asks for rights to pictures or naming a source",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:pictures-and-norms": {
+   "none": "The sex and relationships education programme 2025 names stereotypes at CE1 (EV.CE1.3.1); this page is for the class after it and goes further, and no goal of CE2 asks for advertisements and films.",
+   "review": "crosswalk-new-4, 2026-12-22, lead"
   }
  }
 }

@@ -87,6 +87,21 @@
    ],
    "by": "authored"
   },
+  "K:what-is-in-the-wrong-place": {
+   "rows": [
+    {
+     "id": "M.CP.60",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "C1.5.2.M5.2",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:compare-size-extremes": {
    "rows": [
     {
@@ -122,12 +137,20 @@
    ],
    "by": "authored"
   },
+  "K:grows-along": {
+   "none": "no goal of the last kindergarten year or of the first classes is about two sizes that grow together; proportion comes later",
+   "by": "authored"
+  },
   "K:measurable-attributes": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:measure-fair": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:compare-area": {
+   "none": "the programmes from kindergarten to CE2 compare lengths, masses and capacities; area comes after CE2",
    "by": "authored"
   },
   "K:compare-with-a-strip": {
@@ -175,6 +198,16 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "K:pour-and-compare": {
+   "rows": [
+    {
+     "id": "M.CE2.51",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
   },
   "K:patterns": {
    "rows": [
@@ -385,6 +418,26 @@
    ],
    "by": "authored"
   },
+  "K:check-more-fewer-same": {
+   "rows": [
+    {
+     "id": "MM.M5.6",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "MM.M5.1",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "M.CP.1",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "K:count-out-n": {
    "rows": [
     {
@@ -396,6 +449,16 @@
      "id": "M.CP.2",
      "rel": "prepares",
      "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:zero": {
+   "rows": [
+    {
+     "id": "MM.M5.10",
+     "rel": "teaches",
+     "grade": "M5"
     }
    ],
    "by": "authored"
@@ -489,6 +552,21 @@
   },
   "K:name-the-coins": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:pay-with-whole-euros": {
+   "rows": [
+    {
+     "id": "M.CP.44",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "M.CP.45",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "K:count-sides": {
@@ -600,6 +678,41 @@
    ],
    "by": "authored"
   },
+  "K:near-and-far-numbers": {
+   "rows": [
+    {
+     "id": "M.CP.8",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "M.CP.3",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:find-the-counting-mistake": {
+   "rows": [
+    {
+     "id": "MM.M5.12",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "MM.M5.3",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "M.CP.3",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "K:ordinal-position": {
    "rows": [
     {
@@ -655,6 +768,21 @@
    ],
    "by": "authored"
   },
+  "K:simple-calendar": {
+   "rows": [
+    {
+     "id": "HG.CP.H2.6",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "C1.5.1.M5.1",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:my-day": {
    "rows": [
     {
@@ -701,6 +829,51 @@
      "id": "C1.5.1.M5.4",
      "rel": "prepares",
      "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:read-a-day-plan": {
+   "rows": [
+    {
+     "id": "HG.CP.H2.6",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "C1.5.1.M5.1",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:how-long-does-it-take": {
+   "rows": [
+    {
+     "id": "HG.CP.H2.7",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "C1.5.1.M5.12",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:tell-full-hours": {
+   "rows": [
+    {
+     "id": "M.CP.46",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "HG.CP.H2.7",
+     "rel": "prepares",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -754,6 +927,26 @@
    ],
    "by": "authored"
   },
+  "K:weigh-with-a-balance": {
+   "rows": [
+    {
+     "id": "MM.M5.32",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "MM.M4.24",
+     "rel": "extends",
+     "grade": "M4"
+    },
+    {
+     "id": "M.CP.40",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "K:compare-capacity": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -799,6 +992,26 @@
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
   },
+  "K:build-by-steps": {
+   "rows": [
+    {
+     "id": "MM.M5.26",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "M.CP.63",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "C1.6.2.M5.4",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:combine-groups": {
    "rows": [
     {
@@ -835,6 +1048,36 @@
      "id": "MM.M3.10",
      "rel": "prepares",
      "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:fair-shares": {
+   "rows": [
+    {
+     "id": "MM.M5.22",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "M.CP.31",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:recipe-for-two": {
+   "rows": [
+    {
+     "id": "MM.M5.21",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "M.CP.31",
+     "rel": "prepares",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -909,6 +1152,16 @@
      "id": "MM.M3.13",
      "rel": "teaches",
      "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:fold-and-cut-shapes": {
+   "rows": [
+    {
+     "id": "M.CE2.72",
+     "rel": "prepares",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -18270,12 +18523,51 @@
    "none": "Drawing: the registry holds no arts programme.",
    "by": "authored"
   },
+  "2:draw-a-story-picture": {
+   "none": "the programme for arts plastiques is not part of this registry, and the French programme for CE1 does not ask for a picture drawn to a tale",
+   "by": "authored"
+  },
+  "2:art-materials-what-for": {
+   "none": "the programme for arts plastiques is not part of this registry, and no goal of its other subjects asks for knowing drawing and painting materials",
+   "by": "authored"
+  },
   "2:drawing": {
    "rows": [
     {
      "id": "F.CE1.29",
      "rel": "teaches",
      "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:collage-from-old-pictures": {
+   "none": "the programme for arts plastiques is not part of this registry, and no goal of its other subjects asks for a collage",
+   "by": "authored"
+  },
+  "3:photo-assignment": {
+   "none": "the programme for arts plastiques is not part of this registry, and no goal of its other subjects asks for taking photographs on purpose",
+   "by": "authored"
+  },
+  "3:pictures-and-norms": {
+   "none": "The sex and relationships education programme 2025 names stereotypes at CE1 (EV.CE1.3.1); this page is for the class after it and goes further, and no goal of CE2 asks for advertisements and films.",
+   "by": "authored"
+  },
+  "3:may-i-use-the-picture": {
+   "none": "the programme for arts plastiques is not part of this registry, and no goal of its other subjects asks for rights to pictures or naming a source",
+   "by": "authored"
+  },
+  "3:pictures-then-and-now": {
+   "rows": [
+    {
+     "id": "HG.CE1.H3.2",
+     "rel": "extends",
+     "grade": "2"
+    },
+    {
+     "id": "HG.CE2.H1.4",
+     "rel": "prepares",
+     "grade": "3"
     }
    ],
    "by": "authored"

@@ -26,7 +26,7 @@ const die = (m) => { throw new Error('authored: ' + m); };
 // ------------------------------------------------------------------------------------------------- numbers
 /** 1 000 with its space; the two-letter minus sign is a real minus */
 const num = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, NB);
-const plain = (s) => String(s).replace(/[\u00a0\s]/g, '').replace(/−/g, '-').replace(/×/g, '*').replace(/÷/g, '/');
+const plain = (s) => String(s).replace(/[\u00a0\s]/g, '').replace(/−/g, '-').replace(/×/g, '*').replace(/÷|(?<=\d):(?=\d)/g, '/');   // (nl: a division is written with a colon)
 /** "35 + 20 = 40 + 15": both sides are computed; only digits and + − × ÷ */
 function trueEq(s) {
   const sides = plain(s).split('=');
@@ -83,7 +83,7 @@ const story = (o) => {
   if (last !== plain(o.answer)) die('story: the last step gives ' + last + ', not ' + o.answer + ': ' + o.text);
   if (o.bar && Number(o.bar[0]) !== [o.bar[1], o.bar[2]].reduce((k, x) => k + (x === '?' ? Number(plain(o.answer)) : Number(x)), 0) && o.bar[0] !== '?') die('story bar: ' + o.text);
   if (o.bar && o.bar[0] === '?' && Number(o.bar[1]) + Number(o.bar[2]) !== Number(plain(o.answer))) die('story bar: ' + o.text);
-  const parts = (s) => { const m = /^([\d\u00a0 ]+) ([+−×÷]) ([\d\u00a0 ]+) = ([\d\u00a0 ]+)$/.exec(s); if (!m) die('story step: ' + s); return m.slice(1); };
+  const parts = (s) => { const m = /^([\d\u00a0 ]+) ([+−×÷:]) ([\d\u00a0 ]+) = ([\d\u00a0 ]+)$/.exec(s); if (!m) die('story step: ' + s); return m.slice(1); };
   return (ctx) => {
     const cell = (v, op) => `<span class="fa-c${op ? ' op' : ''}">${ctx.key ? esc(v) : ''}</span>`;
     const row = (s, i) => { const [a, op, b, r] = parts(s); return `<div class="fa-row" style="gap:7px">${o.steps.length > 1 ? `<b style="font-family:'Baloo 2';color:${TEAL};font-size:19px">${'ab'[i]})</b>` : ''}${cell(a)}${cell(op, 1)}${cell(b)}<b style="font-family:'Baloo 2';font-size:21px">=</b>${cell(r)}</div>`; };

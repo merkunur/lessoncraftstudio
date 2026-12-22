@@ -11490,6 +11490,284 @@
   "2:read-nynorsk-text": {
    "none": "a text in nynorsk, the second written form of Norwegian; no other language is met",
    "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:near-and-far-numbers": {
+   "rows": [
+    {
+     "id": "F3.SPC.10.G2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds on a number line to 20 which number stands close to a given number and which far away, and counts the steps between them. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:find-the-counting-mistake": {
+   "rows": [
+    {
+     "id": "F2.SPC.4.GP3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.9.G1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child hears and sees that somebody counts wrong (a number left out, two numbers swapped, one thing counted twice), finds the mistake and puts it right. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:check-more-fewer-same": {
+   "rows": [
+    {
+     "id": "F2.SPC.4.GP3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.4.GP3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child checks what somebody says about two groups (more, fewer, the same) by pairing or counting, also when the longer row has fewer.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:zero": {
+   "rows": [
+    {
+     "id": "F2.SPC.4.GP3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.9.G1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child writes 0 for a set with nothing in it and for what is left when all are gone, and meets 0 at the end of a countdown. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:fair-shares": {
+   "rows": [
+    {
+     "id": "F2.SPC.4.GP3.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.11.G2.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child shares up to ten things among two or three children, sees when a share is not fair and says what is left over. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:grows-along": {
+   "none": "no content of preschool to 3rd grade is about two sizes that grow together",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:recipe-for-two": {
+   "rows": [
+    {
+     "id": "F2.SPC.4.GP3.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.11.G2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a picture recipe for one and finds how much is needed when it is made two or three times. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:compare-area": {
+   "rows": [
+    {
+     "id": "F2.SPC.6.GP3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares two or three rugs by counting equal tiles and says which is the biggest, the smallest or the same size.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:pour-and-compare": {
+   "rows": [
+    {
+     "id": "F2.SPC.6.GP3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.14.G2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says whether the amount of water stays the same when it is poured into a taller or wider glass and measures with cups. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:weigh-with-a-balance": {
+   "rows": [
+    {
+     "id": "F2.SPC.6.GP3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.14.G2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a balance (heavier, lighter, the same), sees that big is not always heavy and weighs a thing with blocks. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:tell-full-hours": {
+   "rows": [
+    {
+     "id": "F2.SPC.6.GP3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says what shows the time and reads full hours from a clock with hands and from a digital alarm clock.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:simple-calendar": {
+   "rows": [
+    {
+     "id": "F2.SPC.6.GP3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.15.G2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds today, a day and a date on a week and a month calendar and counts how many sleeps are left. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:how-long-does-it-take": {
+   "rows": [
+    {
+     "id": "F2.SPC.6.GP3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says which of two things takes longer and measures time with claps in a steady beat and with a sand timer.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:pay-with-whole-euros": {
+   "rows": [
+    {
+     "id": "F2.SPC.4.GP3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child pays a price of whole units exactly with coins and notes and says whether there is enough money and how much is missing.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:what-is-in-the-wrong-place": {
+   "rows": [
+    {
+     "id": "F2.SPC.5.GP3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.3.G1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child compares two cupboards and says what stands in the wrong place with above, below, next to and between. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:build-by-steps": {
+   "rows": [
+    {
+     "id": "F2.SPC.5.GP3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.12.G2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child builds a construction of blocks from a card, step by step, and says which blocks are needed. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:fold-and-cut-shapes": {
+   "rows": [
+    {
+     "id": "F2.SPC.5.GP3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.5.GP3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says before unfolding which shape comes out when a paper square is folded, or folded and cut, and tries it. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:read-a-day-plan": {
+   "rows": [
+    {
+     "id": "F2.SPC.7.GP3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.15.G2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a day plan and a simple week table: what comes first, what comes next and on which day. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:draw-a-story-picture": {
+   "rows": [
+    {
+     "id": "F3.LEN.22.G2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a passage of a tale, chooses what must be seen, draws the picture with a foreground and a background and writes one sentence to it.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:art-materials-what-for": {
+   "rows": [
+    {
+     "id": "F3.LEN.19.G1.2",
+     "rel": "extends"
+    }
+   ],
+   "why": "The child matches brush, chalk, clay, glue and camera to what they are used for, makes the same picture with three materials and says which one fits best. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:collage-from-old-pictures": {
+   "rows": [
+    {
+     "id": "F4.LEN.17.G3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child cuts old pictures and papers, makes a new picture of them and tells what an old picture says in its new place. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:photo-assignment": {
+   "none": "no content of grades 3 and 4 asks for taking photographs; photos are named only as pictures to look at or to use",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:pictures-then-and-now": {
+   "none": "no content of grade 3 asks for telling what is seen from what is believed in old and new pictures",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:pictures-and-norms": {
+   "rows": [
+    {
+     "id": "F4.ENS.18.G3.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "F4.ENS.12.G3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds who is shown and who is missing in advertisements, games and films, learns what a norm and a stereotype are and makes a picture that includes everyone. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:may-i-use-the-picture": {
+   "none": "no content of grade 3 is about the right to a picture or naming its source",
+   "review": "crosswalk-new-4, 2026-12-22"
   }
  }
 }
